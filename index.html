@@ -83,6 +83,9 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 .item b { display: block; font-size: 15px; }
 .item small { color: var(--muted); }
 .item.active { box-shadow: inset 0 0 0 2px var(--gold); }
+.listhead { margin: 6px 2px 0; font: 700 11px Michroma, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.listhead span { display: block; margin-top: 3px; font: 500 12px Manrope, sans-serif; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.item .tag { font: 700 10px Michroma, sans-serif; letter-spacing: .1em; color: #111; background: linear-gradient(135deg, #f6e27a, #c9a227); padding: 4px 7px; border-radius: 999px; }
 .item .del { border: 0; background: none; color: var(--muted); font: 700 13px Manrope, sans-serif; padding: 10px; cursor: pointer; }
 .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .pick { position: relative; aspect-ratio: 3 / 5; border-radius: 12px; display: grid; place-items: center; overflow: hidden; cursor: pointer; box-shadow: inset 0 0 0 1.5px rgba(217,190,134,.55); color: var(--gold); font-weight: 800; text-align: center; padding: 8px; }
@@ -141,7 +144,7 @@ body.fitting .bottom, body.fitting #pill { display: none; }
     <div class="stage3d" aria-hidden="true"><div class="card3d"><img class="f" src="slabs/home-front.jpg" alt=""><img class="b" src="slabs/home-back.jpg" alt=""><span class="sheen"></span></div></div>
     <h1>Your slab, in your hand</h1>
     <p class="lede">Hold up your hand and your slab appears in it, at real size. Take it anywhere, snap it, share it.</p>
-    <ul class="specs"><li>Hand-tracked</li><li>Real size</li><li>Pinch to flip</li></ul>
+    <ul class="specs"><li>Hand-tracked</li><li>Real size</li><li>Pinch to flip</li><li>3 grails to try</li></ul>
     <button class="btn startbtn" id="go" type="button">Start</button>
     <button id="goTilt" type="button" hidden></button>
     <p class="err" id="startErr" role="alert"></p>
@@ -390,10 +393,12 @@ function trackPalm(lm, fresh) {
   const az = (perp(palm[0]) + perp(palm[1])) / 2 / span;
   // Only trust the twist when the whole palm is in view. Up close the hand runs off the screen edges and the
   // palm shape distorts, which used to squash the slab edge-on.
-  const inView = palm.every((q) => q[0] > W * 0.04 && q[0] < W * 0.96 && q[1] > H * 0.04 && q[1] < H * 0.96) && scale < Math.min(W, H) * 0.55;
-  zRef = fresh ? az : Math.max(zRef * 0.98, az);          // forgets old poses within about a second
-  const sq = inView ? Math.max(0.6, Math.min(1, az / Math.max(1e-4, zRef))) : 1;
-  squeeze += (sq - squeeze) * 0.25;
+  const inView = palm.every((q) => q[0] > W * 0.01 && q[0] < W * 0.99 && q[1] > H * 0.01 && q[1] < H * 0.99) && scale < Math.min(W, H) * 0.8;
+  // The face-on width is learned only from clean, in-view frames, and fades slowly (about 10 s), so a held
+  // wrist turn keeps its slight tilt. Close-up frames never feed it, so it can't get stuck after a close look.
+  if (fresh) zRef = az; else if (inView) zRef = Math.max(zRef * 0.997, az);
+  const sq = inView ? Math.max(0.45, Math.min(1, az / Math.max(1e-4, zRef))) : 1;
+  squeeze += (sq - squeeze) * (inView ? 0.25 : 0.4);
   if (twist === "flat" && az < zRef * 0.32) { twist = "edge"; twistAt = now; twistSign = Math.sign(sa); }
   else if (twist === "edge") {
     if (az > zRef * 0.55) {
@@ -482,7 +487,9 @@ function selectSlab(id) {
 }
 function renderList() {
   const list = $("list"); list.textContent = "";
-  slabs.forEach((s) => {
+  const head = (t, sub) => { const h = document.createElement("div"); h.className = "listhead"; h.textContent = t; if (sub) { const sp = document.createElement("span"); sp.textContent = sub; h.append(sp); } list.append(h); };
+  const grails = slabs.filter((s) => s.grail), rest = slabs.filter((s) => !s.grail);
+  [[grails, "Grail trials", "Hold a grail. Some of the rarest slabs ever graded"], [rest, "Your vault", ""]].forEach(([group, t, sub]) => { if (!group.length) return; head(t, sub); group.forEach((s) => {
     const b = document.createElement("div"); b.className = "item" + (s.id === currentId ? " active" : ""); b.tabIndex = 0; b.setAttribute("role", "button");
     const im = document.createElement("img"); im.alt = ""; im.src = urlOf(s, "front");
     const tx = document.createElement("div"); const nm = document.createElement("b"); nm.textContent = s.name; const sm = document.createElement("small"); sm.textContent = s.id === currentId ? "Showing now" : (s.sub || "Tap to show"); tx.append(nm, sm);
@@ -491,11 +498,12 @@ function renderList() {
       const del = document.createElement("button"); del.type = "button"; del.className = "del"; del.textContent = "Remove";
       del.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id) selectSlab(slabs[0].id); else renderList(); toast("Removed"); });
       b.append(del);
-    } else b.append(document.createElement("span"));
+    } else if (s.grail) { const tg = document.createElement("span"); tg.className = "tag"; tg.textContent = "GRAIL"; b.append(tg); }
+    else b.append(document.createElement("span"));
     const pick = () => { selectSlab(s.id); closeSheets(); toast(s.name); };
     b.addEventListener("click", pick); b.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
     list.append(b);
-  });
+  }); });
 }
 function closeSheets() { $("slabSheet").hidden = $("addSheet").hidden = $("scrim").hidden = true; }
 $("slabsBtn").addEventListener("click", () => { renderList(); $("slabSheet").hidden = false; $("scrim").hidden = false; });
