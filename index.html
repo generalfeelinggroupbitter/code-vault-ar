@@ -312,6 +312,7 @@ const hApply = (Hm, x, y) => { const w = Hm[6] * x + Hm[7] * y + 1; return [(Hm[
 const QN = 16, quadGeo = new THREE.PlaneGeometry(1, 1, QN, QN), quadBase = quadGeo.attributes.position.array.slice();
 const quad = new THREE.Mesh(quadGeo, frontMat); quad.visible = false; quad.frustumCulled = false; scene.add(quad);
 let palm = null, palmRaw = null, tplMirror = false, palmSign = 1, lastH = null, quadVis = 0;
+let zRef = 0, twist = "flat", twistAt = 0, twistSign = 1, instantFlip = false;
 function trackPalm(lm, fresh) {
   const raw = [0, 1, 5, 17].map((i) => toScreen(lm[i].x, lm[i].y));
   const scale = Math.max(40, Math.hypot(raw[2][0] - raw[3][0], raw[2][1] - raw[3][1]));
@@ -326,6 +327,19 @@ function trackPalm(lm, fresh) {
   const z = sa * palmSign;
   if (!handBack && z < -0.06) { handBack = 1; if (performance.now() - lastFlick < 450) manual ^= 1; lastTurn = performance.now(); }
   else if (handBack && z > 0.06) { handBack = 0; if (performance.now() - lastFlick < 450) manual ^= 1; lastTurn = performance.now(); }
+  // Wrist twist flips it, like your video: the slab turns edge-on and comes back the same way within about a second,
+  // and it has spun round to the other side. (Turning your hand right over shows the back too.)
+  const now = performance.now(), az = Math.abs(sa);
+  zRef = fresh ? az : Math.max(zRef * 0.995, az);
+  if (twist === "flat" && az < zRef * 0.32) { twist = "edge"; twistAt = now; twistSign = Math.sign(sa); }
+  else if (twist === "edge") {
+    if (az > zRef * 0.55) {
+      if (now - twistAt < 1300 && Math.sign(sa) === twistSign && now - lastFlick > 700) {
+        manual ^= 1; instantFlip = true; lastFlick = now; try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
+      }
+      twist = "flat";
+    } else if (now - twistAt > 1600) twist = "wait";
+  } else if (twist === "wait" && az > zRef * 0.55) twist = "flat";
 }
 function drawPinned(onHand) {
   quadVis += ((onHand ? 1 : 0) - quadVis) * (onHand ? 0.25 : 0.15);
@@ -622,10 +636,12 @@ function loop(now) {
   const onHand = now - handT.at < 350;
   if (onHand !== wasHand && landmarker) {
     wasHand = onHand; $("hint").style.opacity = onHand ? "0" : "1";
-    setPill(onHand ? "Turn your hand over to see the back" : "Hold your hand up like you're holding a slab", onHand);
+    setPill(onHand ? "Twist your wrist to flip it" : "Hold your hand up like you're holding a slab", onHand);
     if (!onHand) { dctx.clearRect(0, 0, W, H); handBack = 0; manual = 0; thumbState = "none"; }
   }
-  const want = (mode === "hand" ? 0 : handBack) ^ manual; if (want !== shownSide) { shownSide = want; flipTarget += Math.PI; }
+  const want = (mode === "hand" ? 0 : handBack) ^ manual;
+  if (want !== shownSide) { shownSide = want; flipTarget += Math.PI; if (instantFlip) flip = flipTarget; }   // a twist has already turned it: switch sides at once
+  instantFlip = false;
   flip += (flipTarget - flip) * 0.14;
   // appear only on your hand: grow in when it's seen, shrink away when it's gone
   cur.vis += ((onHand ? 1 : 0) - cur.vis) * (onHand ? 0.18 : 0.12);
