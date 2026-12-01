@@ -165,6 +165,8 @@ body.fitting .bottom, body.fitting #pill { display: none; }
 .info .tabs button[aria-selected="true"] { color: #031015; background: var(--c); border-color: var(--c); box-shadow: 0 0 12px rgba(94,242,255,.55); }
 .info .body { overflow-y: auto; -webkit-overflow-scrolling: touch; display: grid; gap: 8px; align-content: start; min-height: 0; }
 .info .k { font-size: 8.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(94,242,255,.75); }
+.info .lbl { font: 500 11px/1.45 ui-monospace, Menlo, monospace; color: #e6fbff; background: rgba(255,255,255,.05); border: 1px solid rgba(94,242,255,.2); border-radius: 4px; padding: 6px 8px; display: grid; gap: 1px; }
+.info .lbl .bc { margin-top: 4px; color: #63e29b; }
 .info .big { font: 700 24px/1.05 "JetBrains Mono", ui-monospace, monospace; color: #fff; text-shadow: 0 0 14px rgba(94,242,255,.55); }
 .info .rng { font-size: 9.5px; color: rgba(223,249,255,.6); }
 .info .conf { display: inline-flex; gap: 2px; margin-left: 4px; vertical-align: middle; } .info .conf b { width: 10px; height: 4px; background: rgba(94,242,255,.2); } .info .conf b.on { background: var(--c); box-shadow: 0 0 5px var(--c); }
@@ -321,7 +323,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
   </div>
 </div>
 <div class="flash" id="flash"></div>
-<div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realPick" type="button">Choose</button></div>
+<div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
   <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small><small class="srtip">Tip: on iPhone, tap a box and choose <b>Scan Text</b> to fill it with the camera.</small>
     <img class="srlabel" id="srLabel" alt="">
@@ -818,7 +820,7 @@ function placeFrame() {   // no hand in view (or still scanning): pointers ancho
   placeInfo((fx, fy) => [cx + fx * fw, cy + fy * fh], [x, x + fw, y, y + fh], realId && !canFollow ? 1 : 0);
 }
 function setReal(on) {
-  realMode = on; realId = null; document.body.classList.toggle("real", on);
+  realMode = on; realId = null; document.body.classList.toggle("real", on); $("realClear").hidden = true; $("realPick").hidden = false;
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
@@ -1195,7 +1197,7 @@ function histSave(s, thumb) {
   let h = histAll(); const old = h.find((x) => x.key === key);
   const pick = (k, dflt) => (d[k] == null ? dflt : d[k]);
   const e = { key, at: Date.now(), name: s.name, grader: d.grader || "", grade: d.grade || "", cert, inVault: !String(s.id).startsWith("scan-"), thumb: thumb || (old && old.thumb) || "",
-    info: JSON.parse(JSON.stringify({ grader: d.grader || "", grade: d.grade || "", cert, sales: pick("sales", []), market: pick("market", null), story: pick("story", []), note: pick("note", ""), live: pick("live", []), liveAsOf: pick("liveAsOf", ""), pop: pick("pop", []), popHigher: pick("popHigher", null), source: pick("source", ""), asOf: pick("asOf", ""), links: pick("links", null), pending: !!d.pending })) };
+    info: JSON.parse(JSON.stringify({ grader: d.grader || "", grade: d.grade || "", cert, sales: pick("sales", []), market: pick("market", null), story: pick("story", []), note: pick("note", ""), live: pick("live", []), liveAsOf: pick("liveAsOf", ""), pop: pick("pop", []), popHigher: pick("popHigher", null), source: pick("source", ""), asOf: pick("asOf", ""), links: pick("links", null), labelRead: pick("labelRead", null), pending: !!d.pending })) };
   h = [e, ...h.filter((x) => x.key !== key)].slice(0, 60);
   for (let n = h.length; n > 0; n = Math.floor(n * 0.7)) { try { localStorage.setItem(HIST, JSON.stringify(h.slice(0, n))); break; } catch (x) {} }   // drop the oldest if the phone's storage is full
   if (!$("vault").hidden && vaultTab === "scans") renderList();
@@ -1274,6 +1276,8 @@ function vaultMatch(L) {   // a slab you already have. With a cert, only the cer
     const theirs = words(x.name + " " + (x.sub || "")), core = words(x.name);
     return [...mine].every((w) => theirs.has(w)) && [...core].every((w) => mine.has(w)); }) || null;
 }
+const readOf = (L) => ({ lines: L.lines || [], barcode: L.barcodeRead || L.barcode || "", cert: L.cert || "" });   // everything read off the label
+let lastRead = null;
 async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {src, box} a camera frame showing the slab, to follow it at once
   const name = f.name.trim(), L = parseLabel(name + "\n" + f.grader + " " + f.grade);
   Object.assign(L, { name: name.toUpperCase(), grader: (f.grader || "PSA").trim().toUpperCase(), grade: String(f.grade || "").trim(), cert: String(f.cert || "").replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
@@ -1286,6 +1290,7 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
     data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); }); }   // comps already checked on Alt load at once; only new cards go to the web check
   if (known && known.info) known.info.links = data.links;
   snapClose(); if (!known) { infoTab = null; drawDetail(); }
+  if (f.read && (f.read.lines.length || f.read.barcode)) s.info.labelRead = f.read;
   histSave(s, look ? thumbOf(look.src, look.box) : (known && known.front) || "");
   if (look) {   // the frame we read the label from shows the slab: lock on to it straight away
     const b = look.box; let tpl = null; try { tpl = tplRect(look.src, b.x, b.y, b.w, b.h); } catch (e) {}
@@ -1297,7 +1302,7 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
 }
 $("srGo").addEventListener("click", async () => {
   const btn = $("srGo"); btn.disabled = true; btn.textContent = "Checking…";
-  try { await goMarket({ name: $("srName").value, grader: $("srGrader").value, grade: $("srGrade").value, cert: $("srCert").value }, snapShot && snapBox ? { src: snapShot, box: snapBox } : null); }
+  try { await goMarket({ name: $("srName").value, grader: $("srGrader").value, grade: $("srGrade").value, cert: $("srCert").value, read: lastRead }, snapShot && snapBox ? { src: snapShot, box: snapBox } : null); }
   finally { btn.disabled = false; btn.textContent = "Check market"; }
 });
 // Live label reading from the app's own camera: hold the slab in the frame and it reads itself, no second photo
@@ -1328,14 +1333,16 @@ function visionL(o) {
   const L = parseLabel(""), g = String(o.grade || "").trim();
   Object.assign(L, { grader: String(o.grader || "").toUpperCase().trim(), grade: /auth|^au$/i.test(g) ? "AU" : g.replace(/^[A-Z\/\- ]*?(?=(pristine\s*)?\d)/i, "").trim(), cert: String(o.cert || "").replace(/\D/g, ""),
     name: String(o.name || "").toUpperCase().trim(), year: String(o.year || "").replace(/\D/g, "").slice(0, 4), num: String(o.num || "").replace(/^#/, "").trim(), set: String(o.set || "").trim(),
-    text: [o.year, o.set, o.name, o.num].filter(Boolean).join(" ").toUpperCase(), vision: true });
+    text: [o.year, o.set, o.name, o.num].filter(Boolean).join(" ").toUpperCase(), vision: true,
+    lines: Array.isArray(o.lines) ? o.lines.map((x) => String(x).trim()).filter(Boolean).slice(0, 12) : [], barcode: String(o.barcode || "").replace(/\D/g, "") });
+  if (!L.cert && L.barcode.length >= 7) L.cert = L.barcode;   // the number printed under the barcode is the cert
   return L;
 }
 async function readFrameLabel(full, status) {
   const vw = video.videoWidth, vh = video.videoHeight, frame = document.createElement("canvas"); frame.width = vw; frame.height = vh; frame.getContext("2d").drawImage(video, 0, 0);
   const b = videoBox(), lb = labelBox(b, vw, vh);
   const label = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1600, false);
-  const [code, v] = await Promise.all([(async () => { loadScanner(); try { await scanLoading; } catch (e) {} return readCode(label); })(), visionRead(frame, b, vw, vh)]);
+  const [code, v] = await Promise.all([(async () => { loadScanner(); try { await scanLoading; } catch (e) {} return (await readCode(label)) || (await readCode(cropOf(frame, b.x, b.y, b.w, b.h * 0.4, Math.min(1400, b.w * 1.5), false))); })(), visionRead(frame, b, vw, vh)]);
   let L;
   if (v && !v.none && (v.name || v.cert)) L = visionL(v);
   else if (v && v.none && !full) L = parseLabel("");   // Claude saw no label: no need to try again on the phone
@@ -1345,6 +1352,7 @@ async function readFrameLabel(full, status) {
     L = await bestReading(crops, status);
   }
   const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];   // the barcode is exact
+  if (code) L.barcodeRead = String(code);
   return { L, label, frame, box: b };
 }
 // the phone's light: on by itself when the label is too dark or can't be read, off again if it only causes glare
@@ -1357,6 +1365,8 @@ async function setTorch(on, auto) {
 }
 function torchUI() { $("torchBtn").hidden = !(realMode && torchTrack()); if (!realMode && torchOn) setTorch(false); }
 $("torchBtn").addEventListener("click", () => setTorch(!torchOn, false));
+// Clear: let go of this slab and start scanning again
+$("realClear").addEventListener("click", () => { visionWait = 0; setReal(true); autoT = performance.now() + 1500; setRealText("Cleared · hold up the next slab", false); });   // a moment to swap slabs before it reads again
 async function autoScan(now) {
   if (!realMode || realId || snapping || autoBusy || now - autoT < 1200 || !video.videoWidth || video.readyState < 2) return;
   autoT = now; autoBusy = true;
@@ -1372,7 +1382,7 @@ async function autoScan(now) {
     const L = r.L, known = vaultMatch(L);
     if (known || (L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 3 && (L.cert || L.vision))) {
       setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
-      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert } : { name: titleCase(L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : "")), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num }, { src: r.frame, box: r.box });
+      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert, read: readOf(L) } : { name: titleCase(L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : "")), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num, read: readOf(L) }, { src: r.frame, box: r.box });
     } else {
       if (++unread >= 2 && !torchOn && (await setTorch(true, true))) { unread = 0; setRealText("Couldn't read it · light on, trying again", false); return; }   // can't read the words: try with the light
       if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
@@ -1389,14 +1399,14 @@ async function snapLive() {
     if (!torchOn) { const b = videoBox(); sharpness(video, b.x, b.y, b.w, b.h * 0.3); if (sharpness.mean < 80 && (await setTorch(true, true))) await new Promise((r) => setTimeout(r, 450)); }   // dark: light on before the photo
     const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; });
     if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
-    if (!snapping) return; showReading(r.L, r.label);
+    if (!snapping) return; lastRead = readOf(r.L); showReading(r.L, r.label);
   } catch (e) { snapClose(); toast("Couldn't read that. Try again"); }
 }
 $("srRetake").addEventListener("click", snapClose);
 
 if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
-  realId = s.id; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
+  realId = s.id; $("realClear").hidden = false; $("realPick").hidden = true; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
   if (!coOn) setPointers(true, true);
   try { if (navigator.vibrate) navigator.vibrate(how === "scan" ? [25, 40, 25] : 12); } catch (e) {}
@@ -1513,6 +1523,13 @@ function drawDetail() {
     else body.append(el("div", "empty", sales.length ? "No sales in this grade yet, so no estimate." : "No public sales yet, so no estimate."));
     if (data.market && data.market.note) body.append(el("div", "note", data.market.note));
     if (data.note && !mk && !est) body.append(el("div", "note", data.note));
+    if (data.labelRead && (data.labelRead.lines.length || data.labelRead.barcode)) {   // every word and the barcode, as read off this slab
+      body.append(el("div", "k", "Read from the label"));
+      const box = el("div", "lbl"); data.labelRead.lines.forEach((t) => box.append(el("div", "", t)));
+      const bc = data.labelRead.barcode, cert = String(data.cert || data.labelRead.cert || "");
+      if (bc) box.append(el("div", "bc", "Barcode · " + bc + (cert ? (bc.includes(cert) || cert.includes(bc) ? " · matches the cert ✓" : " · cert " + cert + " (check)") : "")));
+      body.append(box);
+    }
     if (data.links && data.links.length) body.append(el("div", "k", "Check the platforms · live"));
     (data.links || []).forEach(([t, u]) => { const a = el("a", "lk"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.append(el("span", "", t), el("span", "", "↗")); body.append(a); });
     if (data.pending && data.ask) { const c = el("button", "lk", "COPY FOR CLAUDE"); c.type = "button";
