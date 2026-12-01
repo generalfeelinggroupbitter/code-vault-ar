@@ -1071,7 +1071,7 @@ async function pptLookup(L) {
   let cands = ((parsed && parsed.matches) || []).map((c) => [c, score(c)]).sort((a, b) => b[1] - a[1]);
   const nameGuess = cands.length && cands[0][1] >= 2 ? cands[0][0].name : (parsed && parsed.parsed && parsed.parsed.cardName) || L.name.split(/\s+/).slice(0, 2).join(" ");
   // 2) its graded sales, by searching that card
-  const r = await get("limit=10&q=" + encodeURIComponent(String(nameGuess).replace(/\s*-\s*\d+\/\d+$/, "").slice(0, 60)) + (cands.length && cands[0][1] >= 2 && cands[0][0].setName ? "&set=" + encodeURIComponent(cands[0][0].setName) : ""));
+  const r = await get("limit=4&q=" + encodeURIComponent(String(nameGuess).replace(/\s*-\s*\d+\/\d+$/, "").slice(0, 60)) + (cands.length && cands[0][1] >= 2 && cands[0][0].setName ? "&set=" + encodeURIComponent(cands[0][0].setName) : ""));
   const list = ((r && r.data && r.data.data) || []).map((c) => [c, score(c)]).sort((a, b) => b[1] - a[1]);
   const best = list[0]; if (!best || best[1] < 2.5) return null;   // not sure it's the same card: better no number than a wrong one
   const c = best[0], g = (L.grader + " " + L.grade).trim().toLowerCase(), byG = (c.ebay && c.ebay.salesByGrade) || {};
