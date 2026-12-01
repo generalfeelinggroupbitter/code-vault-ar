@@ -63,7 +63,7 @@ export default {
 async function research(env, p) {
   const grade = (p.grader + " " + p.grade).trim();
   const card = [p.year, p.name, p.num ? "#" + p.num : ""].filter(Boolean).join(" ");
-  const prompt = `A collector just scanned a graded Pokémon card slab. The label was read by text recognition, so the name may contain stray words.
+  const prompt = `A collector just scanned a graded trading card slab (any game or sport). The card line below is copied from the slab label.
 Card: ${card}
 Grade: ${grade}${p.cert ? "\nCert: " + p.cert : ""}
 

@@ -1123,7 +1123,7 @@ async function snapCheck() {
     sv.classList.add("done"); $("snapStat").hidden = true;
     $("srLabel").src = label.toDataURL("image/jpeg", 0.8);
     const known = vaultMatch(L);
-    $("srName").value = known ? known.name : titleCase(L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
+    $("srName").value = known ? known.name : titleCase(L.full || L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
     $("srGrade").value = known && known.info ? known.info.grade : L.grade; $("srCert").value = L.cert;
     $("srTitle").textContent = L.name || L.cert ? "Read from the label" : "Couldn't read the label";
     $("srSub").textContent = L.name || L.cert ? "Fix anything it misread, then check the market." : "Type the card and grade, or retake with the label inside the dashed box.";
@@ -1252,7 +1252,7 @@ $("camShot").addEventListener("change", async () => {
 function showReading(L, preview) {
   $("snapV").classList.add("done"); $("snapStat").hidden = true; $("srLabel").src = preview.toDataURL("image/jpeg", 0.8);
   const known = vaultMatch(L);
-  $("srName").value = known ? known.name : titleCase(L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
+  $("srName").value = known ? known.name : titleCase(L.full || L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
   $("srGrade").value = known && known.info ? known.info.grade : L.grade; $("srCert").value = (known && certOf(known)) || L.cert || "";
   const ok = L.name || L.cert; $("srTitle").textContent = ok ? "Read from the label" : "Couldn't read the label";
   $("srSub").textContent = ok ? "Fix anything it misread, then check the market." : "Retake closer to the label, or type the card and grade below.";
@@ -1322,8 +1322,8 @@ function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math
 let visionN = 0, visionWait = 0;   // at most 30 label reads a session, and a pause after a photo with no label
 async function visionRead(frame, b, vw, vh) {
   if (visionN >= 30 || performance.now() < visionWait) return null; visionN++;
-  const x = Math.max(0, b.x - b.w * 0.12), y = Math.max(0, b.y - b.h * 0.1), w = Math.min(vw - x, b.w * 1.24), h = Math.min(vh - y, b.h * 0.5);
-  const c = cropOf(frame, x, y, w, h, Math.min(1400, w), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
+  // the whole picture, so the label is read even when the slab isn't lined up with the frame
+  const c = cropOf(frame, 0, 0, vw, vh, Math.min(1280, vw), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
   try {
     const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.85) }), signal: ctl.signal });
     if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none) visionWait = performance.now() + 2500; return o && !o.error ? o : null;
@@ -1335,6 +1335,10 @@ function visionL(o) {
     name: String(o.name || "").toUpperCase().trim(), year: String(o.year || "").replace(/\D/g, "").slice(0, 4), num: String(o.num || "").replace(/^#/, "").trim(), set: String(o.set || "").trim(),
     text: [o.year, o.set, o.name, o.num].filter(Boolean).join(" ").toUpperCase(), vision: true,
     lines: Array.isArray(o.lines) ? o.lines.map((x) => String(x).trim()).filter(Boolean).slice(0, 12) : [], barcode: String(o.barcode || "").replace(/\D/g, "") });
+  // the card's full description: every line on the label except the grader, grade words and numbers, and the cert
+  const skip = /^(PSA|CGC|BGS|SGC|TAG|ACE|BECKETT|CERTIFIED GUARANTY COMPANY|PROFESSIONAL SPORTS AUTHENTICATOR|(GEM\s*M(IN)?T|MINT|NM-MT|NM|EX-MT|EX\/NM|EX|VG-EX|VG|GOOD|FAIR|POOR|PRISTINE|PERFECT|AUTHENTIC|AU)\s*\+?\s*(10|\d(\.5)?)?|\d+(\.5)?|\d{7,12})$/i;
+  const desc = L.lines.filter((t) => !skip.test(t.trim())).join(" ").replace(/\s+/g, " ").trim();
+  L.full = desc.length > (L.name || "").length ? desc : [o.year, o.set, o.name, o.num ? "#" + String(o.num).replace(/^#/, "") : ""].filter(Boolean).join(" ");
   if (!L.cert && L.barcode.length >= 7) L.cert = L.barcode;   // the number printed under the barcode is the cert
   return L;
 }
@@ -1382,7 +1386,7 @@ async function autoScan(now) {
     const L = r.L, known = vaultMatch(L);
     if (known || (L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 3 && (L.cert || L.vision))) {
       setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
-      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert, read: readOf(L) } : { name: titleCase(L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : "")), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num, read: readOf(L) }, { src: r.frame, box: r.box });
+      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert, read: readOf(L) } : { name: titleCase(L.full || (L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : ""))), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num, read: readOf(L) }, { src: r.frame, box: r.box });
     } else {
       if (++unread >= 2 && !torchOn && (await setTorch(true, true))) { unread = 0; setRealText("Couldn't read it · light on, trying again", false); return; }   // can't read the words: try with the light
       if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
@@ -1400,6 +1404,7 @@ async function snapLive() {
     const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; });
     if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
     if (!snapping) return; lastRead = readOf(r.L); showReading(r.L, r.label);
+    if (r.L.vision && r.L.grade && (r.L.cert || vaultMatch(r.L)) && (r.L.full || r.L.name)) setTimeout(() => { if (snapping && !$("snapRes").hidden) $("srGo").click(); }, 700);   // a clear read goes straight on
   } catch (e) { snapClose(); toast("Couldn't read that. Try again"); }
 }
 $("srRetake").addEventListener("click", snapClose);
