@@ -116,6 +116,13 @@ body.fitting .bottom, body.fitting #pill { display: none; }
 .co small { display: block; margin-top: 1px; font-size: 8.5px; color: rgba(230,251,255,.6); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .co.gold { --c: #f3d46a; } .co.gold b { text-shadow: 0 0 10px rgba(243,212,106,.5); }
 .co.text b { font: 700 11px/1.25 Manrope, sans-serif; white-space: normal; }
+.co.live { --c: #ff4d6d; } .co.live b { text-shadow: 0 0 10px rgba(255,77,109,.6); } .co.live i::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 5px; border-radius: 50%; background: #ff4d6d; box-shadow: 0 0 8px #ff4d6d; animation: blink 1s infinite; vertical-align: 1px; }
+.co.shop { --c: #9be37a; }
+.info .tabs.four { grid-template-columns: repeat(4, 1fr); }
+.info a.lv { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px; padding: 8px 9px; border: 1px solid rgba(94,242,255,.22); border-radius: 3px; color: #e6fbff; text-decoration: none; background: rgba(94,242,255,.04); }
+.info a.lv.auc { border-color: rgba(255,77,109,.55); background: rgba(255,77,109,.07); }
+.info a.lv b { font-size: 13px; color: #fff; } .info a.lv span { font-size: 10.5px; } .info a.lv small { grid-column: 1 / -1; font-size: 9px; color: rgba(223,249,255,.6); }
+.info a.lv em { font-style: normal; color: #ff8aa0; font-weight: 700; }
 #link { position: fixed; inset: 0; z-index: 2; pointer-events: none; width: 100%; height: 100%; }
 #link g { opacity: 0; transition: opacity .35s; } #link g.on { opacity: 1; }
 #link .ring { transform-box: fill-box; transform-origin: center; animation: ping 1.8s ease-out infinite; }
@@ -578,7 +585,9 @@ const gnum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? par
 function estimate(sales, grader, grade) {
   const my = gnum(grade); if (isNaN(my) || !sales.length) return null;
   const now = Date.now(), yrs = (x) => (now - new Date(String(x.d).length === 7 ? x.d + "-15" : x.d)) / 3.156e10;
-  const pool = sales.filter((x) => String(x.g).startsWith(grader) && !isNaN(gnum(x.g)) && Math.abs(gnum(x.g) - my) <= 1 && yrs(x) <= 6);
+  let pool = sales.filter((x) => String(x.g).startsWith(grader) && !isNaN(gnum(x.g)) && Math.abs(gnum(x.g) - my) <= 1 && yrs(x) <= 6);
+  const fresh = pool.filter((x) => gnum(x.g) === my && yrs(x) < 0.5);
+  if (fresh.length >= 2) pool = fresh;          // the market moves fast: two or more sales in your grade in the last 6 months win
   if (!pool.length) return null;
   const hasSame = pool.some((x) => gnum(x.g) === my), comps = pool.map((x) => ({ ...x, w: (gnum(x.g) === my ? 1 : hasSame ? 0.15 : 0.4) * Math.exp(-yrs(x) / 3) }));
   const Wt = comps.reduce((a, c) => a + c.w, 0), v = Math.exp(comps.reduce((a, c) => a + c.w * Math.log(c.usd), 0) / Wt);
@@ -599,6 +608,8 @@ function spark(sales, me) {
   return svg;
 }
 // the detail drawer, opened from a pointer
+const left = (iso) => { const ms = new Date(iso) - Date.now(); if (!(ms > 0)) return "ended"; const h = Math.floor(ms / 36e5), dd = Math.floor(h / 24); return dd ? dd + "d " + (h % 24) + "h" : h + "h " + Math.floor(ms % 36e5 / 6e4) + "m"; };
+const liveNow = (data) => (data.live || []).filter((x) => !x.ends || new Date(x.ends) > Date.now());
 function drawDetail() {
   if (!infoTab || !infoData) { info.hidden = true; return; }
   const s = infoSlab, { data, live } = infoData, me = (data.grader + " " + data.grade).toLowerCase(), sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
@@ -607,8 +618,8 @@ function drawDetail() {
   const x = el("button", "x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => { infoTab = null; drawDetail(); });
   const meta = el("div", "meta"); meta.append(el("span", "badge", (data.grader + " " + data.grade).trim() || "Slab")); if (data.cert) meta.append(el("span", "", "CERT " + data.cert));
   hd.append(sc, x, el("h3", "", s.name), meta); info.append(hd);
-  const tabs = el("div", "tabs");
-  [["value", "Value"], ["history", "History"], ["sales", "Sales"]].forEach(([id, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-selected", String(infoTab === id)); b.addEventListener("click", () => { infoTab = id; drawDetail(); }); tabs.append(b); });
+  const lv = liveNow(data), tabs = el("div", "tabs" + (lv.length ? " four" : ""));
+  [["value", "Value"], ["history", "History"], ["sales", "Sales"]].concat(lv.length ? [["live", "Live"]] : []).forEach(([id, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-selected", String(infoTab === id)); b.addEventListener("click", () => { infoTab = id; drawDetail(); }); tabs.append(b); });
   info.append(tabs);
   const body = el("div", "body"); info.append(body);
   if (infoTab === "value") {
@@ -630,6 +641,16 @@ function drawDetail() {
   } else if (infoTab === "history") {
     if (data.story && data.story.length) { const tl = el("ol", "tl"); data.story.forEach(([y, t]) => { const li = el("li"), dv = el("div"); dv.append(el("b", "", y), el("p", "", t)); li.append(dv); tl.append(li); }); body.append(tl); }
     else body.append(el("div", "empty", "No history on file for this slab yet."));
+  } else if (infoTab === "live") {
+    body.append(el("div", "k", "Live now · tap to open"));
+    lv.slice().sort((a, b) => (a.type === "Auction" ? -1 : 1) - (b.type === "Auction" ? -1 : 1)).forEach((x) => {
+      const a = el("a", "lv" + (x.type === "Auction" ? " auc" : "")); a.href = x.url; a.target = "_blank"; a.rel = "noopener";
+      const when = x.type === "Auction" ? "ends in " + left(x.ends) : x.type === "Upcoming auction" ? "starts in " + left(x.starts) : "buy now";
+      const t = el("span"); t.append(el("em", "", x.type.toUpperCase()), document.createTextNode(" · " + x.g));
+      a.append(t, el("b", "", x.type === "Upcoming auction" ? "opens " + money(x.usd) : money(x.usd)), el("small", "", x.site + " · " + (x.bids != null ? x.bids + " bids · " : "") + when + " ↗"));
+      body.append(a);
+    });
+    body.append(el("div", "foot", "Listings checked " + nice(String(data.liveAsOf || "").slice(0, 10)) + ". Prices move; the listing page has the latest."));
   } else {
     const top = sales.slice(0, 10); body.append(el("div", "k", top.length ? "Last " + top.length + " sales" : "Recent sales"));
     if (top.length) { const ol = el("ol"); top.forEach((x) => { const li = el("li", x.g.toLowerCase() === me ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)), el("small", "", nice(x.d) + " · " + x.v)); ol.append(li); }); body.append(ol); }
@@ -648,18 +669,23 @@ function buildCallouts() {
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
   const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards
-  if (own[0]) list.push({ side: 1, a: [0.46, 0.22], k: "Last sale", v: money(own[0].usd), s: own[0].g + " · " + nice(own[0].d), tab: "sales" });
+  const mine = own.find((x) => x.g.toLowerCase() === me);
+  if (mine) list.push({ side: 1, a: [0.46, 0.22], k: "Last " + data.grader + " " + data.grade, v: money(mine.usd), s: nice(mine.d) + " · " + mine.v, tab: "sales" });
+  else if (own[0]) list.push({ side: 1, a: [0.46, 0.22], k: "Last sale", v: money(own[0].usd), s: own[0].g + " · " + nice(own[0].d), tab: "sales" });
   const myPop = (data.pop || []).find(([g]) => g.toLowerCase() === me);
   if (myPop) { const higher = data.popHigher != null ? data.popHigher : data.pop.filter(([g]) => g.startsWith(data.grader) && gnum(g) > gnum(data.grade)).reduce((a, r) => a + r[1], 0); list.push({ side: -1, a: [-0.42, -0.4], k: "Pop " + data.grader + " " + data.grade, v: String(myPop[1]), s: higher ? higher + " graded higher" : "none graded higher", tab: "value" }); }
   else if (data.grader) list.push({ side: -1, a: [-0.42, -0.4], k: "Grade", v: (data.grader + " " + data.grade).trim(), s: data.cert ? "cert " + data.cert : "graded slab", tab: "value" });
   if (data.story && data.story.length) list.push({ side: -1, a: [-0.44, 0.12], k: "History", v: data.story[0][0], s: data.story[0][1], tab: "history", cls: "text" });
+  const lv = liveNow(data), auc = lv.filter((x) => x.type === "Auction").sort((a, b) => new Date(a.ends) - new Date(b.ends))[0];
+  if (auc) list.push({ side: -1, a: [-0.4, 0.38], k: /^Sister/.test(auc.g) ? "Sister auction" : "Live auction", v: money(auc.usd), s: auc.site + " · " + auc.g + " · " + left(auc.ends), tab: "live", cls: "live" });
+  else if (lv.length) { const forSale = lv.filter((x) => x.type === "Buy now"), cheap = (forSale.length ? forSale : lv).slice().sort((a, b) => a.usd - b.usd)[0]; list.push({ side: -1, a: [-0.4, 0.38], k: lv.some((x) => x.type === "Upcoming auction") ? "Auction soon" : "For sale now", v: lv.length + " listing" + (lv.length > 1 ? "s" : ""), s: "from " + money(cheap.usd) + " · " + cheap.site, tab: "live", cls: "shop" }); }
   const ns = "http://www.w3.org/2000/svg";
   list.forEach((c, i) => {
     const n = el("button", "co" + (c.cls ? " " + c.cls : "")); n.type = "button"; n.append(el("i", "", c.k), el("b", "", c.v), el("small", "", c.s));
     n.addEventListener("click", (e) => { e.stopPropagation(); infoTab = infoTab === c.tab ? null : c.tab; drawDetail(); });
     document.body.append(n);
     const g = document.createElementNS(ns, "g"), mk = (tag, at) => { const e = document.createElementNS(ns, tag); for (const k in at) e.setAttribute(k, at[k]); g.append(e); return e; };
-    const col = c.cls && c.cls.includes("gold") ? "#f3d46a" : "#5ef2ff";
+    const col = c.cls && c.cls.includes("gold") ? "#f3d46a" : c.cls === "live" ? "#ff4d6d" : c.cls === "shop" ? "#9be37a" : "#5ef2ff";
     const glow = mk("polyline", { fill: "none", stroke: col, "stroke-width": 3, opacity: 0.35, filter: "url(#lg)" }), line = mk("polyline", { fill: "none", stroke: col, "stroke-width": 1 });
     const ring = mk("circle", { r: 4, fill: "none", stroke: col, "stroke-width": 1, class: "ring" }), dot = mk("circle", { r: 2.6, fill: col });
     link.append(g); chips.push({ ...c, node: n, g, glow, line, ring, dot, x: -1, y: -1, delay: i * 120 });
