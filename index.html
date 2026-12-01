@@ -99,7 +99,7 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
     <ol class="steps">
       <li><b>1.</b> Tap <b>Start</b> and allow the camera.</li>
       <li><b>2.</b> Hold up your <b>open hand</b>, palm to the camera. The slab jumps onto it.</li>
-      <li><b>3.</b> Tap <b>Flip</b> for the back. Tap a slab at the bottom to switch, or <b>+</b> to add one.</li>
+      <li><b>3.</b> <b>Turn your hand over</b> or flick your fingers sideways to see the back. Tap a slab at the bottom to switch, or <b>+</b> to add one.</li>
     </ol>
     <button class="btn" id="go" type="button">Start</button>
     <p class="err" id="startErr" role="alert"></p>
@@ -130,6 +130,8 @@ function toast(t) { const el = $("toast"); el.textContent = t; el.hidden = false
 
 let THREE;
 let flip = 0, flipTarget = 0, dragYaw = 0, drag = null;
+// which side shows = (back of hand toward camera) XOR (flips you asked for with the button or a finger flick)
+let manual = 0, handBack = 0, shownSide = 0, lastFlick = -1e9, lastTurn = -1e9; const tipHist = [];
 try { THREE = await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"); }
 catch (e) { $("startErr").textContent = "Couldn't load. Check your connection and reload the page."; $("go").disabled = true; }
 
@@ -228,7 +230,7 @@ function selectSlab(id) {
   loader.load(urlOf(s, "front"), (t) => { frontMat.uniforms.map.value = t; build(t.image.width / t.image.height); slab.visible = true; });
   loader.load(urlOf(s, "back") || PLAIN_BACK, (t) => { backMat.uniforms.map.value = t; });
   frontMat.uniforms.art.value.set(...(s.art || [0, 0, 0, 0])); frontMat.uniforms.holo.value = s.art ? 1 : 0;
-  flipTarget = 0; flip = flip % (Math.PI * 2);
+  flipTarget = 0; flip = flip % (Math.PI * 2); manual = handBack; shownSide = 0;
   try { localStorage.setItem("cvar.current", s.id); } catch (e) {}
   renderTray();
 }
@@ -334,12 +336,21 @@ function track(lm, wl, label) {
   const across = v(17).sub(v(5)), up = v(9).sub(v(0)).normalize();
   const sign = label === "Left" ? -1 : 1;        // MediaPipe names hands as if mirrored, so "Left" is a right hand
   const n = new THREE.Vector3().crossVectors(across, up).normalize().multiplyScalar(sign);
+  const now = performance.now();
+  // turning your hand over flips the slab (a dead zone stops it flickering mid-turn)
+  if (!handBack && n.z < -0.3) { handBack = 1; if (now - lastFlick < 450) manual ^= 1; lastTurn = now; }
+  else if (handBack && n.z > 0.3) { handBack = 0; if (now - lastFlick < 450) manual ^= 1; lastTurn = now; }
+  if (n.z < 0) n.negate();   // keep the slab square to you; the flip animation shows the other side
   const x = new THREE.Vector3().crossVectors(up, n).normalize(), y = new THREE.Vector3().crossVectors(n, x);
   basis.makeBasis(x, y, n); handT.q.setFromRotationMatrix(basis);
   if (facing === "user") handT.q.set(handT.q.x, -handT.q.y, -handT.q.z, handT.q.w);
   const dl = Math.max(1, palmLen), dx = (S9[0] - S0[0]) / dl, dy = (S9[1] - S0[1]) / dl;
   handT.pos.set(px + dx * size * 0.12, H - (py + dy * size * 0.12), 0);
-  handT.size = size; handT.at = performance.now();
+  handT.size = size; handT.at = now;
+  // a quick sideways flick of your fingers flips it too
+  const tip = toScreen(lm[8].x, lm[8].y); tipHist.push([now, tip[0]]);
+  while (tipHist.length && now - tipHist[0][0] > 260) tipHist.shift();
+  if (tipHist.length > 2 && Math.abs(tip[0] - tipHist[0][1]) > W * 0.22 && now - lastFlick > 900 && now - lastTurn > 500) { manual ^= 1; lastFlick = now; tipHist.length = 0; }
   // feedback: faint gold dots on the hand, so you can see it's being tracked
   dctx.clearRect(0, 0, W, H); dctx.fillStyle = "rgba(217,190,134,.75)";
   for (const p of lm) { const vw = video.videoWidth || 960, vh = video.videoHeight || 720, s = Math.max(W / vw, H / vh);
@@ -347,13 +358,14 @@ function track(lm, wl, label) {
 }
 
 /* ---------- Flip + drag to spin ---------- */
-$("flipBtn").addEventListener("click", () => { flipTarget += Math.PI; });
+$("flipBtn").addEventListener("click", () => { manual ^= 1; });
 canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, yaw: dragYaw }; canvas.setPointerCapture(e.pointerId); });
 canvas.addEventListener("pointermove", (e) => { if (drag) dragYaw = drag.yaw + (e.clientX - drag.x) * 0.012; });
 const endDrag = () => {
   if (!drag) return; drag = null;
   // settle on whichever side is facing you
   const total = flipTarget + dragYaw, snapTo = Math.round(total / Math.PI) * Math.PI; flipTarget = snapTo; flip += dragYaw; dragYaw = 0;
+  shownSide = ((Math.round(snapTo / Math.PI) % 2) + 2) % 2; manual = shownSide ^ handBack;
 };
 canvas.addEventListener("pointerup", endDrag); canvas.addEventListener("pointercancel", endDrag);
 
@@ -373,7 +385,9 @@ function loop(now) {
     } catch (e) { /* skip this frame */ }
   }
   const onHand = now - handT.at < 300;
-  if (onHand !== wasHand && landmarker) { wasHand = onHand; setPill(onHand ? "Got it. Tap Flip to see the back" : "Hold up your open hand", onHand); if (!onHand) dctx.clearRect(0, 0, W, H); }
+  if (onHand !== wasHand && landmarker) { wasHand = onHand; setPill(onHand ? "Got it. Turn your hand over to flip" : "Hold up your open hand", onHand); if (!onHand) dctx.clearRect(0, 0, W, H); }
+  if (!onHand) { handBack = 0; tipHist.length = 0; }
+  const want = handBack ^ manual; if (want !== shownSide) { shownSide = want; flipTarget += Math.PI; }
   flip += (flipTarget - flip) * 0.14;
   flipQ.setFromAxisAngle(Y, flip + dragYaw);
   let tPos, tSize, k;
