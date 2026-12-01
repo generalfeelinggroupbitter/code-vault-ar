@@ -110,7 +110,7 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
     <ol class="steps">
       <li><b>1.</b> Tap <b>Start</b> and allow the camera.</li>
       <li><b>2.</b> <b>Lift your open palm</b> to the camera. Your slab appears on it.</li>
-      <li><b>3.</b> Rotate your hand and the slab turns with it. Tap <b>Flip</b> (or swipe your hand sideways) for the back, and <b>Slabs</b> to pick any card from your vault.</li>
+      <li><b>3.</b> Rotate your hand and the slab turns with it. <b>Flick your thumb</b> in toward your palm to flip it, like a real slab. Tap <b>Slabs</b> to pick any card from your vault.</li>
     </ol>
     <button class="btn" id="go" type="button">Start</button>
     <p class="err" id="startErr" role="alert"></p>
@@ -153,7 +153,7 @@ function toast(t) { const el = $("toast"); el.textContent = t; el.hidden = false
 let THREE;
 let flip = 0, flipTarget = 0, dragYaw = 0, drag = null;
 // which side shows = (back of hand toward camera) XOR (flips asked for with the button or a finger flick)
-let manual = 0, handBack = 0, shownSide = 0, lastFlick = -1e9, lastTurn = -1e9; const tipHist = [];
+let manual = 0, handBack = 0, shownSide = 0, lastFlick = -1e9, lastTurn = -1e9, thumbState = "none", thumbRef = 1; const tipHist = [];
 try { THREE = await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"); }
 catch (e) { $("startErr").textContent = "Couldn't load. Check your connection and reload the page."; $("go").disabled = true; }
 
@@ -436,11 +436,20 @@ function track(lm, wl) {
   const dl = Math.max(1, palmLen), dx = (S9[0] - S0[0]) / dl, dy = (S9[1] - S0[1]) / dl;
   handT.pos.set(px + dx * size * 0.12, H - (py + dy * size * 0.12), 0);
   handT.size = size; handT.at = now;
-  // a quick sideways swipe of your hand flips it too
-  // (a whole-hand swipe, so just rotating your hand never flips it by accident)
-  const tip = toScreen(lm[8].x, lm[8].y); tipHist.push([now, tip[0], px]);
-  while (tipHist.length && now - tipHist[0][0] > 280) tipHist.shift();
-  if (tipHist.length > 2 && Math.abs(tip[0] - tipHist[0][1]) > W * 0.28 && Math.abs(px - tipHist[0][2]) > W * 0.22 && now - lastFlick > 900) { manual ^= 1; lastFlick = now; tipHist.length = 0; }
+  // Thumb flick flips it, like flipping a real slab in your hand: the thumb folds in toward the palm
+  // (or pinches the fingertips) and opens again. Measured in 3D so it works at any angle, and compared with
+  // your own open-thumb position, so it adapts to how you hold your hand.
+  const c3 = v(0).add(v(5)).add(v(9)).add(v(13)).add(v(17)).multiplyScalar(0.2);
+  const pl = Math.max(1e-4, v(9).distanceTo(v(0)));
+  const rPalm = v(4).distanceTo(c3) / pl, rPinch = v(4).distanceTo(v(8)) / pl;
+  if (thumbState === "none") thumbRef = rPalm;
+  thumbRef = Math.max(thumbRef * 0.997, rPalm);
+  const closed = rPalm < thumbRef * 0.6 || rPinch < 0.3, open = rPalm > thumbRef * 0.8 && rPinch > 0.45;
+  if (thumbState === "open" && closed && now - lastFlick > 600) {
+    thumbState = "closed"; manual ^= 1; lastFlick = now;
+    try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
+  } else if (thumbState !== "open" && open) thumbState = "open";
+  else if (thumbState === "none") thumbState = "closed";   // hand arrived with the thumb tucked: wait for it to open first
   // faint gold dots on your hand, so you can see it's tracked
   dctx.clearRect(0, 0, W, H); dctx.fillStyle = "rgba(217,190,134,.6)";
   const vw = video.videoWidth || 960, vh = video.videoHeight || 720, s = Math.max(W / vw, H / vh);
@@ -476,8 +485,8 @@ function loop(now) {
   const onHand = now - handT.at < 350;
   if (onHand !== wasHand && landmarker) {
     wasHand = onHand; $("hint").style.opacity = onHand ? "0" : "1";
-    setPill(onHand ? "Turn your hand to turn it. Flip for the back" : "Lift your open palm to the camera", onHand);
-    if (!onHand) { dctx.clearRect(0, 0, W, H); handBack = 0; manual = 0; tipHist.length = 0; }
+    setPill(onHand ? "Flick your thumb to flip it" : "Lift your open palm to the camera", onHand);
+    if (!onHand) { dctx.clearRect(0, 0, W, H); handBack = 0; manual = 0; thumbState = "none"; }
   }
   const want = handBack ^ manual; if (want !== shownSide) { shownSide = want; flipTarget += Math.PI; }
   flip += (flipTarget - flip) * 0.14;
