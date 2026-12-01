@@ -67,16 +67,17 @@ Find its recent SOLD prices. Search eBay sold listings (ebay.com, 130point.com),
 Rules:
 - Only completed sales. No asking prices, no live bids, no "best offer accepted" sales unless the accepted price is shown.
 - Every sale must come from a page you actually saw, with that page's URL.
-- Focus on ${grade}; also include the nearest grades. Up to 15 sales, newest first.
+- Focus on ${grade}; also include the nearest grades. Up to 12 sales, newest first, preferring the last 90 days; check eBay sold results and 130point first.
 - Never invent a sale. If you find none, return an empty list.
+Also give 2 to 4 short facts about the card's history (its background, not prices: when and how it was released or given out, the artist, what makes it special or rare), each from a page you saw.
 Reply with ONLY a JSON object, no other text:
-{"card":"exact card name, set, number","sales":[{"d":"YYYY-MM-DD","g":"PSA 10","usd":1234.5,"v":"eBay","url":"https://..."}],"note":"one short sentence on how sure you are"}`;
+{"card":"exact card name, set, number","sales":[{"d":"YYYY-MM-DD","g":"PSA 10","usd":1234.5,"v":"eBay","url":"https://..."}],"story":[["1999","one-sentence fact about the card"]],"note":"one short sentence on how sure you are"}`;
   let messages = [{ role: "user", content: prompt }], msg = null;
   for (let turn = 0; turn < 4; turn++) {
     const res = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
       headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-      body: JSON.stringify({ model: MODEL, max_tokens: 3000, messages, tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 6 }, { type: "web_fetch_20250910", name: "web_fetch", max_uses: 6 }] }),
+      body: JSON.stringify({ model: MODEL, max_tokens: 12000, messages, tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 6 }, { type: "web_fetch_20250910", name: "web_fetch", max_uses: 6 }] }),
     });
     msg = await res.json();
     if (!res.ok) throw new Error((msg.error && msg.error.message) || "API error " + res.status);
@@ -87,9 +88,12 @@ Reply with ONLY a JSON object, no other text:
   const m = text.match(/\{[\s\S]*\}/);
   let out = { card: "", sales: [], note: "" };
   try { if (m) out = JSON.parse(m[0]); } catch (e) {}
+  // a reply cut off by the length limit: keep every complete sale and history fact
+  if (!Array.isArray(out.sales) || !out.sales.length) out.sales = (text.match(/\{"d":"[^"]*","g":"[^"]*","usd":[\d.]+,"v":"[^"]*","url":"[^"]*"\}/g) || []).map((x) => { try { return JSON.parse(x); } catch (e) { return null; } }).filter(Boolean);
+  if (!Array.isArray(out.story)) { const si = text.indexOf('"story"'); out.story = si < 0 ? [] : (text.slice(si).match(/\["[^"]{1,20}","[^"]{10,300}"\]/g) || []).map((x) => { try { return JSON.parse(x); } catch (e) { return null; } }).filter(Boolean); }
   const sales = (Array.isArray(out.sales) ? out.sales : [])
     .filter((s) => s && /^\d{4}-\d{2}(-\d{2})?$/.test(String(s.d)) && +s.usd > 0 && /^https?:\/\//.test(String(s.url || "")))
     .slice(0, 20).map((s) => ({ d: String(s.d), g: String(s.g || grade).slice(0, 40), usd: Math.round(+s.usd * 100) / 100, v: String(s.v || "Sale").slice(0, 40), url: String(s.url).slice(0, 400) }));
   const dbg = sales.length ? undefined : { stop: msg.stop_reason, use: msg.usage && msg.usage.server_tool_use, tail: text.slice(-600) };
-  return { dbg, cert: p.cert, name: String(out.card || p.name).slice(0, 120), sales, note: String(out.note || "").slice(0, 300), source: "Claude web check · " + [...new Set(sales.map((s) => s.v))].join(" · "), asOf: new Date().toISOString().slice(0, 10) };
+  return { dbg, cert: p.cert, story: (Array.isArray(out.story) ? out.story : []).filter((x) => Array.isArray(x) && x.length >= 2).slice(0, 4).map((x) => [String(x[0]).slice(0, 20), String(x[1]).slice(0, 240)]), name: String(out.card || p.name).slice(0, 120), sales, note: String(out.note || "").slice(0, 300), source: "Claude web check · " + [...new Set(sales.map((s) => s.v))].join(" · "), asOf: new Date().toISOString().slice(0, 10) };
 }
