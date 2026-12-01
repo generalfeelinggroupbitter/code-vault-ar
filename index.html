@@ -218,6 +218,9 @@ body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 .vtabs button.g[aria-selected="true"] { background: linear-gradient(135deg, #f6e27a, #c9a227); }
 .vgrid { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 2px 18px calc(env(safe-area-inset-bottom, 0px) + 28px); display: grid; grid-template-columns: repeat(auto-fill, minmax(152px, 1fr)); gap: 12px; align-content: start; max-width: 760px; width: 100%; margin: 0 auto; box-sizing: border-box; }
 .vnote { grid-column: 1 / -1; color: var(--muted); font-size: 13px; margin: -2px 2px 2px; }
+.vgrid.moving { touch-action: none; overflow: hidden; }
+.vt { -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+.vt.lift { z-index: 20; box-shadow: 0 18px 40px rgba(0,0,0,.6), 0 0 0 2px #d9be86; transition: none; cursor: grabbing; }
 .vt { position: relative; display: grid; gap: 4px; align-content: start; padding: 9px 9px 11px; border-radius: 16px; border: 1px solid rgba(255,255,255,.08); background: linear-gradient(170deg, rgba(255,255,255,.07), rgba(255,255,255,.015)); color: var(--fg); text-align: left; cursor: pointer; font: inherit; }
 .vt:active { transform: scale(.98); }
 .vt .ph { position: relative; aspect-ratio: .62; border-radius: 10px; overflow: hidden; background: radial-gradient(ellipse at 50% 30%, #1a1f29, #0a0c10); margin-bottom: 4px; }
@@ -732,6 +735,42 @@ function openVault(pick) {
   vaultPick = !!pick; if (pick) vaultTab = "mine";
   renderList(); $("vault").hidden = false; $("vGrid").scrollTop = 0;
 }
+// Your own order for the vault: press and hold a slab, then drag it to a new place
+function orderOf(tab) { try { return JSON.parse(localStorage.getItem("cvar.order." + tab) || "[]"); } catch (e) { return []; } }
+function byOrder(list, tab) { const o = orderOf(tab), at = (id) => { const i = o.indexOf(id); return i < 0 ? 1e6 : i; }; return list.slice().sort((a, b) => at(a.id) - at(b.id)); }
+function holdToMove(t, grid, tab) {
+  let timer = 0, start = null, drag = null;
+  const tiles = () => [...grid.querySelectorAll(".vt[data-id]")];
+  const end = () => {
+    clearTimeout(timer); start = null; if (!drag) return;
+    t.classList.remove("lift"); t.style.transform = ""; grid.classList.remove("moving"); t._dragged = true; setTimeout(() => (t._dragged = false), 400);
+    try { localStorage.setItem("cvar.order." + tab, JSON.stringify(tiles().map((x) => x.dataset.id))); } catch (e) {}
+    drag = null; toast("Order saved");
+  };
+  t.addEventListener("pointerdown", (e) => {
+    if (e.target.closest(".rm")) return; start = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    timer = setTimeout(() => {   // held still for half a second: pick it up
+      drag = { x: start.x, y: start.y }; t.classList.add("lift"); grid.classList.add("moving");
+      try { t.setPointerCapture(start.id); } catch (x) {} try { navigator.vibrate && navigator.vibrate(15); } catch (x) {}
+    }, 450);
+  });
+  t.addEventListener("pointermove", (e) => {
+    if (!drag) { if (start && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 8) { clearTimeout(timer); start = null; } return; }   // a scroll, not a hold
+    e.preventDefault(); t.style.transform = `translate(${e.clientX - drag.x}px, ${e.clientY - drag.y}px) scale(1.06)`;
+    t.style.visibility = "hidden"; const under = document.elementFromPoint(e.clientX, e.clientY); t.style.visibility = "";
+    const o = under && under.closest(".vt[data-id]");
+    if (o && o !== t && o.parentNode === grid) {   // slide it into that place, and keep it under the finger
+      const before = t.getBoundingClientRect(), list = tiles(), after = list.indexOf(o) > list.indexOf(t);
+      grid.insertBefore(t, after ? o.nextSibling : o);
+      const now = t.getBoundingClientRect(); drag.x += now.left - before.left; drag.y += now.top - before.top;
+      t.style.transform = `translate(${e.clientX - drag.x}px, ${e.clientY - drag.y}px) scale(1.06)`;
+    }
+  });
+  t.addEventListener("touchmove", (e) => { if (drag) e.preventDefault(); }, { passive: false });   // iPhone: while moving a slab, the list doesn't scroll
+  t.addEventListener("pointerup", end); t.addEventListener("pointercancel", end);
+  t.addEventListener("contextmenu", (e) => e.preventDefault());
+  t.addEventListener("dragstart", (e) => e.preventDefault()); t.querySelectorAll("img").forEach((im) => (im.draggable = false));
+}
 function renderList() {
   const grid = $("vGrid"); if (!grid) return; grid.textContent = "";
   const mine = slabs.filter((s) => !s.grail), grails = slabs.filter((s) => s.grail), g = vaultTab === "grail";
@@ -739,7 +778,7 @@ function renderList() {
   const hist = histAll(); $("vtScans").textContent = "Scans · " + hist.length; $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grails · " + grails.length;
   if (vaultTab === "scans" && !vaultPick) { renderScans(grid, hist); return; }
   $("vEyebrow").textContent = vaultPick ? "Scan & Check" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
-  const group = g ? grails : mine, vals = group.map(valueOf), tot = vals.reduce((a, v) => a + (v ? v.v : 0), 0), plus = vals.some((v) => v && /\+$/.test(v.t));
+  const group = byOrder(g ? grails : mine, g ? "grail" : "mine"), vals = group.map(valueOf), tot = vals.reduce((a, v) => a + (v ? v.v : 0), 0), plus = vals.some((v) => v && /\+$/.test(v.t));
   $("vStatK").textContent = g ? "Grail trials · combined" : "Vault value"; $("vStatV").textContent = tot ? money(tot) + (plus ? "+" : "") : "—";
   $("vStatS").textContent = group.length + (g ? " grails" : " slab" + (group.length === 1 ? "" : "s")) + (tot ? " · latest comps" : "");
   if (g) grid.append(el("div", "vnote", "Hold some of the rarest slabs ever graded. Pick one, then hold out your hand."));
@@ -754,7 +793,8 @@ function renderList() {
     if (!s.builtin) { const rm = el("button", "rm", "Remove"); rm.type = "button";
       rm.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id) selectSlab(slabs[0].id); else renderList(); toast("Removed"); });
       t.append(rm); }
-    const pick = () => { if (vaultPick) { selectSlab(s.id); closeSheets(); foundReal(s, "picked"); } else openShowcase(s); };
+    const pick = () => { if (t._dragged) { t._dragged = false; return; } if (vaultPick) { selectSlab(s.id); closeSheets(); foundReal(s, "picked"); } else openShowcase(s); };
+    t.dataset.id = s.id; if (!vaultPick) holdToMove(t, grid, g ? "grail" : "mine");
     t.addEventListener("click", pick); t.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
     grid.append(t);
   });

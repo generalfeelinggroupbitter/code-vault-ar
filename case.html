@@ -2858,6 +2858,7 @@ async function connect() {
       return { id: "app-" + x.id, builtin: true, kind: "scan", name: L.name || x.name, grader: i.grader || "PSA", grade: L.grade || i.grade || "", cert, label: L.label || [x.name, x.sub || ""], set: L.set || x.sub || "",
         frontUrl: x.front, backUrl: x.back, holo: { front: appHolo((x.foil || {}).front, i.grader), back: appHolo((x.foil || {}).back, i.grader) }, pop: null };
     });
+    try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}   // the order you set in the vault
     cvFor = null; setStatus(userSlabs.length + " slabs from your vault");
   } catch (e) { setStatus("Couldn't load your vault. Check your connection."); }
   renderShelf(); showFirst();
