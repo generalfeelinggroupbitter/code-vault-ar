@@ -583,8 +583,15 @@ const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) 
 const gnum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; };
 // Estimate: sales of the same grader in your grade (neighbouring grades count a little), newer sales weigh more
 function estimate(sales, grader, grade) {
-  const my = gnum(grade); if (isNaN(my) || !sales.length) return null;
+  const my = gnum(grade); if (!sales.length) return null;
   const now = Date.now(), yrs = (x) => (now - new Date(String(x.d).length === 7 ? x.d + "-15" : x.d)) / 3.156e10;
+  if (isNaN(my)) {     // non-numeric grades (Authentic, AU): only sales in exactly that grade count
+    const k = (grader + " " + grade).toLowerCase(), same = sales.filter((x) => String(x.g).toLowerCase() === k && yrs(x) <= 6);
+    if (!same.length) return null;
+    const ws = same.map((x) => Math.exp(-yrs(x) / 3)), Wt = ws.reduce((a, b) => a + b, 0), v = Math.exp(same.reduce((a, x, i) => a + ws[i] * Math.log(x.usd), 0) / Wt);
+    const lo = same.length > 1 ? Math.min(...same.map((x) => x.usd)) : v * 0.85, hi = same.length > 1 ? Math.max(...same.map((x) => x.usd)) : v * 1.15;
+    return { v, lo: Math.min(lo, v), hi: Math.max(hi, v), n: same.length, conf: Math.min(3, same.length + (same.some((x) => yrs(x) < 1) ? 1 : 0)), same: true };
+  }
   let pool = sales.filter((x) => String(x.g).startsWith(grader) && !isNaN(gnum(x.g)) && Math.abs(gnum(x.g) - my) <= 1 && yrs(x) <= 6);
   const fresh = pool.filter((x) => gnum(x.g) === my && yrs(x) < 0.5);
   if (fresh.length >= 2) pool = fresh;          // the market moves fast: two or more sales in your grade in the last 6 months win
