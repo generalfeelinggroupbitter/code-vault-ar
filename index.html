@@ -406,6 +406,12 @@ img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filt
 .realbar.guide .dot, .realbar.guide #realText { display: none; }
 .realbar.guide #torchBtn { pointer-events: auto; }
 .rframe .lz { display: none; }
+
+/* home button on the camera views */
+.homebtn { width: 40px; height: 40px; flex: none; background: rgba(255,255,255,.92) !important; color: #111 !important; }
+.homebtn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.homebtn[hidden] { display: none; }
+body.showcase #homeBtn { display: none; }
 </style>
 </head>
 <body>
@@ -414,7 +420,7 @@ img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filt
 <canvas id="gl" aria-label="Your slab. Drag to spin it."></canvas>
 
 <header class="top">
-  <div class="brand">Code <span>Vault</span></div>
+  <div style="display:flex;align-items:center;gap:10px"><button class="iconbtn glass homebtn" id="homeBtn" type="button" aria-label="Home" hidden><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10v9h11v-9"/><path d="M10 19v-5h4v5"/></svg></button><div class="brand">Code <span>Vault</span></div></div>
   <div style="display:flex;gap:10px"><button class="iconbtn glass fitbtn" id="infoBtn" type="button" hidden aria-pressed="true">Pointers</button><button class="iconbtn glass fitbtn" id="fitBtn" type="button" hidden>Fit</button>
   <button class="iconbtn glass" id="camBtn" type="button" aria-label="Switch camera" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 1 5.2-2M15 13a3 3 0 0 1-5.2 2"/><path d="M14 9.5v1.7h-1.7M10 16.5v-1.7h1.7"/></svg></button></div>
 </header>
@@ -2010,7 +2016,7 @@ $("go").addEventListener("click", async (ev) => {
   try {
     if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw Object.assign(new Error(""), { name: "Insecure" });
     lab.textContent = "Opening camera…"; await startCamera();
-    $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("infoBtn").hidden = false; $("hint").hidden = false;
+    $("start").hidden = true; $("homeBtn").hidden = false; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("infoBtn").hidden = false; $("hint").hidden = false;
     setPill("Loading hand tracking…", false);
     requestAnimationFrame(loop); if (wantScan) setReal(true);
     loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
@@ -2042,13 +2048,16 @@ $("goTilt").addEventListener("click", () => {
     if (rs.some((r) => r.status === "fulfilled" && r.value !== "granted")) toast("Motion is off. Drag the slab to turn it instead");
   });
   addEventListener("deviceorientation", onOrient); addEventListener("devicemotion", onMotion);
-  $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false;
+  $("start").hidden = true; $("homeBtn").hidden = false; $("bottom").hidden = false; $("pill").hidden = false;
   setPill("Tilt your phone. Flick it sideways to flip", true);
   setTimeout(() => { $("pill").style.opacity = "0"; }, 4500);
   requestAnimationFrame(loop);
 });
 // double-tap the slab to make the current phone angle "straight" again
 canvas.addEventListener("dblclick", () => { if (mode === "tilt" && tiltS.beta != null) { tiltS.b0 = tiltS.beta; tiltS.g0 = tiltS.gamma; } });
+
+// home: switch the camera and torch off and go back to the start screen
+$("homeBtn").addEventListener("click", () => { try { if (stream) stream.getTracks().forEach((t) => t.stop()); } catch (e) {} location.replace(location.pathname + "?home=1" + (/[?&]debug=1/.test(location.search) ? "&debug=1" : "")); });
 function setPill(text, ok) { $("pillText").textContent = text; $("pill").classList.toggle("ok", ok); }
 
 function toScreen(x, y) {
