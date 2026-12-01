@@ -387,6 +387,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 </div>
 
 <script type="module">
+import { gray as kGray, SlabTracker } from "./klt.js?v=1";
 {
 const $ = (id) => document.getElementById(id);
 const MP = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14";
@@ -628,8 +629,9 @@ function trackPalm(lm, fresh) {
 function drawPinned(onHand) {
   quadVis += ((onHand ? 1 : 0) - quadVis) * (onHand ? 0.25 : 0.15);
   if (realMode) { quad.visible = false; glow.material.opacity = 0;
-    if (realId && follow && follow.ok) { const b = trackScreen(), f = $("rFrame"); showFrame(true); f.classList.add("ok"); $("rFrameText").textContent = ""; f.style.cssText = `left:${b.cx - b.w / 2}px;top:${b.cy - b.h / 2}px;width:${b.w}px;height:${b.h}px`;
-      placeInfo((fx, fy) => [b.cx + fx * b.w, b.cy + fy * b.h], [b.cx - b.w / 2, b.cx + b.w / 2, b.cy - b.h / 2, b.cy + b.h / 2], 1); }
+    if (realId && follow && follow.ok) { const b = trackScreen(), f = $("rFrame"); showFrame(true); f.classList.add("ok"); $("rFrameText").textContent = ""; f.style.cssText = `left:${b.cx - b.w / 2}px;top:${b.cy - b.h / 2}px;width:${b.w}px;height:${b.h}px;transform:rotate(${b.ang}rad)`;
+      const co = Math.cos(b.ang), si = Math.sin(b.ang), ex = (Math.abs(co) * b.w + Math.abs(si) * b.h) / 2, ey = (Math.abs(si) * b.w + Math.abs(co) * b.h) / 2;
+      placeInfo((fx, fy) => [b.cx + fx * b.w * co - fy * b.h * si, b.cy + fx * b.w * si + fy * b.h * co], [b.cx - ex, b.cx + ex, b.cy - ey, b.cy + ey], 1); }
     else { showFrame(true); placeFrame(); }
     return; }
   if (onHand && palm) {
@@ -919,15 +921,32 @@ async function findSlabs(src, sw, sh, cands, fracs, angles) {
 }
 // follow the slab you're holding, live, so the pointers stay on it
 let follow = null;
-function startTrack(s, at, tpl) { follow = { s, tpl, cx: at ? at.cx : 0, cy: at ? at.cy : 0, h: at ? at.h : 0, ok: !!at, miss: 0, at: 0, reacq: 0, busy: false }; }
+function startTrack(s, at, tpl) { follow = { s, tpl, cx: at ? at.cx : 0, cy: at ? at.cy : 0, h: at ? at.h : 0, w: at ? at.h * 0.62 : 0, ang: 0, ok: !!at, miss: 0, at: 0, reacq: 0, busy: false, klt: null, vt: -1 }; }
+// following the slab: corner points tracked frame to frame (klt.js), so the pointers stay on it as it moves, turns and comes closer
+const kCv = document.createElement("canvas"), kCtx = kCv.getContext("2d", { willReadFrequently: true }); let kG = null;
+function kltTick() {
+  if (video.currentTime === follow.vt) return; follow.vt = video.currentTime;
+  const vw = video.videoWidth, vh = video.videoHeight, k = 360 / vw, w = 360, h = Math.round(vh * k);
+  if (kCv.width !== w || kCv.height !== h) { kCv.width = w; kCv.height = h; }
+  kCtx.drawImage(video, 0, 0, w, h); kG = kGray(kCtx.getImageData(0, 0, w, h).data, w, h, kG);
+  if (!follow.klt) {
+    const t = new SlabTracker();
+    if (!t.start(kG, w, h, { cx: follow.cx * k, cy: follow.cy * k, w: (follow.w || follow.h * 0.62) * k, h: follow.h * k, ang: follow.ang || 0 })) { follow.ok = false; return; }
+    follow.klt = t; return;
+  }
+  if (!follow.klt.update(kG)) { follow.klt = null; follow.ok = false; return; }   // lost it: the finder below looks for it again
+  const st = follow.klt.state();
+  follow.cx = st.cx / k; follow.cy = st.cy / k; follow.h = st.h / k; follow.w = st.w / k; follow.ang = st.ang;
+}
 async function trackTick(now) {
+  if (follow && follow.ok && !follow.busy && video.readyState >= 2 && video.videoWidth) { try { kltTick(); } catch (e) { follow.klt = null; } return; }
   if (!follow || follow.busy || now - follow.at < 70 || video.readyState < 2 || !video.videoWidth) return;
   const t = follow.tpl || tplFor(follow.s); if (!t) return; follow.at = now;
   const vw = video.videoWidth, vh = video.videoHeight;
   if (!follow.ok) {   // lost it: look for it again across the picture now and then
     if (now - follow.reacq < 400) return; follow.reacq = now; follow.busy = true;
     try { const r = (await findSlabs(video, vw, vh, [{ s: follow.s, t: t.a }], [0.3, 0.4, 0.52, 0.66, 0.82], [-0.12, 0, 0.12]))[0];
-      if (follow && r.score > 0.55) Object.assign(follow, { cx: r.cx, cy: r.cy, h: r.h, ok: true, miss: 0 }); } finally { if (follow) follow.busy = false; }
+      if (follow && r.score > 0.55) Object.assign(follow, { cx: r.cx, cy: r.cy, h: r.h, w: r.h * 0.62, ang: 0, ok: true, miss: 0, klt: null }); } finally { if (follow) follow.busy = false; }
     return;
   }
   const TW = 24, TH = 40, v = new Float32Array(TW * TH * 3); let best = { sc: -1 };
@@ -945,8 +964,8 @@ async function trackTick(now) {
 }
 function trackScreen() {   // the followed slab's box on screen
   const vw = video.videoWidth, vh = video.videoHeight, sc = Math.max(W / vw, H / vh), ox = (W - vw * sc) / 2, oy = (H - vh * sc) / 2;
-  let cx = ox + follow.cx * sc; const cy = oy + follow.cy * sc, h = follow.h * sc, w = h * 0.6; if (facing === "user") cx = W - cx;
-  return { cx, cy, w, h };
+  let cx = ox + follow.cx * sc; const cy = oy + follow.cy * sc, h = follow.h * sc, w = (follow.w || follow.h * 0.62) * sc; let ang = follow.ang || 0; if (facing === "user") { cx = W - cx; ang = -ang; }
+  return { cx, cy, w, h, ang };
 }
 // Read a slab label's text: grader, grade, cert, year, card number and the card's name words
 const GW = { "GEM MT": "10", "GEM MINT": "10", "PRISTINE": "10", "PERFECT": "10", "MINT": "9", "NM-MT": "8", "NM": "7", "EX-MT": "6", "EX": "5", "VG-EX": "4", "VG": "3", "GOOD": "2", "PR": "1" };
@@ -1310,7 +1329,7 @@ async function snapLive() {
 }
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
