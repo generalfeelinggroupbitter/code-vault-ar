@@ -414,11 +414,11 @@ function toScreen(x, y) {
   if (facing === "user") px = W - px;
   return [px, py];
 }
-const IDENT = new THREE.Quaternion(), prevQ = new THREE.Quaternion();
+const IDENT = new THREE.Quaternion(), prevQ = new THREE.Quaternion(), rawQ = new THREE.Quaternion(), q0inv = new THREE.Quaternion();
 const handT = { at: -1e9, pos: new THREE.Vector3(), size: 0, q: new THREE.Quaternion() };
 const basis = new THREE.Matrix4();
 function track(lm, wl) {
-  const now = performance.now();
+  const now = performance.now(), fresh = now - handT.at > 700;   // the hand has just come into view
   let cx = 0, cy = 0; for (const i of [0, 5, 9, 13, 17]) { cx += lm[i].x / 5; cy += lm[i].y / 5; }
   const [px, py] = toScreen(cx, cy), S0 = toScreen(lm[0].x, lm[0].y), S9 = toScreen(lm[9].x, lm[9].y);
   const S5 = toScreen(lm[5].x, lm[5].y), S17 = toScreen(lm[17].x, lm[17].y);
@@ -426,35 +426,27 @@ function track(lm, wl) {
   const size = Math.max(palmLen, palmW * 1.25) * 2.1;
   // orientation from the 3D hand points (MediaPipe: y down, z away -> here: y up, z toward you)
   const v = (i) => new THREE.Vector3(wl[i].x, -wl[i].y, -wl[i].z);
-  const across = v(17).sub(v(5)), up = v(9).sub(v(0)).normalize();
-  const n = new THREE.Vector3().crossVectors(across, up).normalize();
-  if (n.z < 0) n.negate();   // the slab turns with your hand but stays facing you; only Flip shows the back
-  // Held like your real slab: its long side runs along your knuckle line (pinky knuckle -> index knuckle),
-  // its edge against your fingers, and its face toward the thumb. Measured from your photo and video.
-  const yk = v(5).sub(v(17)); yk.addScaledVector(n, -yk.dot(n)).normalize();
+  // The hand's own frame: its knuckle line (pinky -> index knuckle) and the palm's facing direction.
+  const yk = v(5).sub(v(17)).normalize();
+  const n = new THREE.Vector3().crossVectors(v(17).sub(v(5)), v(9).sub(v(0)));
+  n.addScaledVector(yk, -n.dot(yk)).normalize();
   const x = new THREE.Vector3().crossVectors(yk, n).normalize();
-  basis.makeBasis(x, yk, n); handT.q.setFromRotationMatrix(basis);
-  // how fast the hand is turning: while you rotate it, thumb flicks are ignored so it can't flip by accident
-  const turn = prevQ.angleTo(handT.q); prevQ.copy(handT.q);
-  turnSpeed = turnSpeed * 0.7 + turn * 0.3; if (turnSpeed > 0.045) lastTurn = now;
-  if (facing === "user") handT.q.set(handT.q.x, -handT.q.y, -handT.q.z, handT.q.w);
-  handT.q.slerp(IDENT, 0.08);  // stabiliser: trims the jittery extremes of the tilt
-  // Stay upright, the way you naturally show a slab (your photo): keep only a little of the hand's roll on screen,
-  // while the 3D tilt toward / away from you still follows your hand.
-  const upW = new THREE.Vector3(0, 1, 0).applyQuaternion(handT.q);
-  const roll = Math.atan2(-upW.x, upW.y), keep = Math.max(-0.26, Math.min(0.26, roll * 0.25));
-  handT.q.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), keep - roll));
-  // keep the slab's true proportions: it only tips a little toward / away from you (half your hand's tilt, 16 degrees at most)
-  const tilt = 2 * Math.acos(Math.min(1, Math.abs(handT.q.w)));
-  if (tilt > 1e-4) handT.q.slerp(IDENT, 1 - Math.min(0.28, tilt * 0.5) / tilt);
-  const span = Math.hypot(S5[0] - S17[0], S5[1] - S17[1]);
-  const slabH = Math.max(span, palmLen * 0.85) * 1.8;               // a real slab is about 1.8x your knuckle width tall
-  const ux = -Math.sin(keep), uy = -Math.cos(keep);                 // the slab's up, on screen
-  let rx = Math.cos(keep), ry = Math.sin(-keep);                     // the slab's across, on screen
+  basis.makeBasis(x, yk, n); rawQ.setFromRotationMatrix(basis);
+  if (facing === "user") rawQ.set(rawQ.x, -rawQ.y, -rawQ.z, rawQ.w);
+  // how fast the hand is turning: thumb flicks made mid-turn are ignored
+  const turn = prevQ.angleTo(rawQ); prevQ.copy(rawQ);
+  turnSpeed = turnSpeed * 0.7 + turn * 0.3; if (turnSpeed > 0.09) lastTurn = now;
+  // Like a real slab in your hand: when you lift your hand the slab starts upright and face-on, then it copies
+  // every turn of your hand from there (twist, tilt, roll), so rotating your hand all the way over shows the back.
+  if (fresh) q0inv.copy(rawQ).invert();
+  handT.q.copy(rawQ).multiply(q0inv);
+  // True size: the hand tracker measures your hand in real millimetres, and a graded slab is about 152 mm tall.
+  const d2 = (A, B) => Math.hypot(A[0] - B[0], A[1] - B[1]), d3 = (a, b) => Math.max(1e-4, v(a).distanceTo(v(b)));
+  const ppm = Math.max(d2(S0, S9) / d3(0, 9), d2(S5, S17) / d3(5, 17));   // screen pixels per metre at the hand
+  const slabH = 0.152 * ppm;
+  // Where it sits: across the palm, between the knuckles and the base of the thumb (from your photo).
   const T2 = toScreen(lm[2].x, lm[2].y), mx = (S5[0] + S17[0]) / 2, my = (S5[1] + S17[1]) / 2;
-  if ((T2[0] - mx) * rx + (T2[1] - my) * ry < 0) { rx = -rx; ry = -ry; }   // its face spans from your fingers toward your thumb
-  const sx = mx + rx * slabH * 0.3 + ux * slabH * 0.06, sy = my + ry * slabH * 0.3 + uy * slabH * 0.06;
-  handT.pos.set(sx, H - sy, 0);
+  handT.pos.set(mx + (T2[0] - mx) * 0.45, H - (my + (T2[1] - my) * 0.45 - slabH * 0.04), 0);
   handT.size = slabH; handT.at = now;
   // Thumb flick flips it, like flipping a real slab in your hand: the thumb folds in toward the palm
   // (or pinches the fingertips) and opens again. Measured in 3D so it works at any angle, and compared with
@@ -466,11 +458,11 @@ function track(lm, wl) {
   thumbRef = Math.max(thumbRef * 0.997, rPalm);
   // A flick is quick: the thumb tucks in and springs back out within 0.7 s, while the hand itself holds steady.
   // Slow curls, grips and turning your hand don't count.
-  const closed = rPalm < thumbRef * 0.5 || rPinch < 0.22, open = rPalm > thumbRef * 0.8 && rPinch > 0.4;
-  const steady = now - lastTurn > 350;
+  const closed = rPalm < thumbRef * 0.62 || rPinch < 0.28, open = rPalm > thumbRef * 0.78 && rPinch > 0.36;
+  const steady = now - lastTurn > 250;
   if (thumbState === "open" && closed) { thumbState = "closed"; thumbClosedAt = now; thumbSteady = steady; }
   else if (thumbState === "closed" && open) {
-    if (thumbSteady && steady && now - thumbClosedAt < 700 && now - lastFlick > 800) {
+    if (thumbSteady && steady && now - thumbClosedAt < 900 && now - lastFlick > 700) {
       manual ^= 1; lastFlick = now; try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
     }
     thumbState = "open";
@@ -512,7 +504,7 @@ function loop(now) {
   const onHand = now - handT.at < 350;
   if (onHand !== wasHand && landmarker) {
     wasHand = onHand; $("hint").style.opacity = onHand ? "0" : "1";
-    setPill(onHand ? "Flick your thumb to flip it" : "Lift your open palm to the camera", onHand);
+    setPill(onHand ? "Rotate your hand to turn it. Flick your thumb to flip" : "Lift your open palm to the camera", onHand);
     if (!onHand) { dctx.clearRect(0, 0, W, H); handBack = 0; manual = 0; thumbState = "none"; }
   }
   const want = handBack ^ manual; if (want !== shownSide) { shownSide = want; flipTarget += Math.PI; }
@@ -526,7 +518,7 @@ function loop(now) {
     const k = Math.min(0.55, 0.05 + speed * speed * 2.5);
     cur.pos.lerp(handT.pos, k);
     cur.size += (handT.size - cur.size) * Math.min(0.4, 0.04 + Math.abs(handT.size - cur.size) / cur.size * 0.8);
-    cur.q.slerp(handT.q, 0.12);
+    cur.q.slerp(handT.q, 0.3);   // follows your hand's turns closely, smoothing only the jitter
   }
   flipQ.setFromAxisAngle(Y, flip + dragYaw);
   slab.quaternion.copy(cur.q).multiply(flipQ);
