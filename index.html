@@ -258,6 +258,12 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .snapres { position: absolute; z-index: 2; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); max-width: 520px; margin: 0 auto; padding: 16px; border-radius: 20px; display: grid; gap: 10px; }
 .snapres[hidden] { display: none; }
 .snapres b { font-size: 16px; } .snapres small { color: var(--muted); font-size: 12.5px; margin-top: -6px; }
+.srlabel { width: 100%; max-height: 90px; object-fit: contain; border-radius: 8px; background: #000; }
+.srf { display: grid; gap: 4px; font: 700 10px Michroma, sans-serif; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
+.srf input { font: 600 15px Manrope, sans-serif; color: var(--fg); background: rgba(0,0,0,.45); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; min-width: 0; }
+.srrow { display: grid; grid-template-columns: 1fr 1.2fr 1.6fr; gap: 8px; }
+.rframe .lz { position: absolute; left: 3%; right: 3%; top: 2%; height: 21%; border: 1.5px dashed rgba(94,242,255,.75); border-radius: 6px; display: grid; place-items: center; font: 700 9px Michroma, sans-serif; font-style: normal; letter-spacing: .3em; color: rgba(94,242,255,.85); }
+.rframe.ok .lz { display: none; }
 .srlist { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .srlist button { display: grid; gap: 3px; padding: 6px; border-radius: 12px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.05); color: var(--fg); font: 700 11px/1.25 Manrope, sans-serif; text-align: left; cursor: pointer; }
 .srlist button:first-child { border-color: #63e29b; }
@@ -301,10 +307,13 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 <div class="flash" id="flash"></div>
 <div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
-  <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Is this your slab?</b><small id="srSub"></small><div class="srlist" id="srList"></div>
-    <div class="row"><button class="btn ghost" id="srRetake" type="button">Retake</button><button class="btn ghost" id="srChoose" type="button">Choose from vault</button></div></div>
+  <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small>
+    <img class="srlabel" id="srLabel" alt="">
+    <label class="srf">Card<input id="srName" type="text" autocomplete="off"></label>
+    <div class="srrow"><label class="srf">Grader<input id="srGrader" type="text" autocomplete="off" maxlength="6"></label><label class="srf">Grade<input id="srGrade" type="text" autocomplete="off" maxlength="14"></label><label class="srf">Cert<input id="srCert" type="text" inputmode="numeric" autocomplete="off" maxlength="12"></label></div>
+    <div class="row"><button class="btn ghost" id="srRetake" type="button">Retake</button><button class="btn" id="srGo" type="button">Check market</button></div></div>
   <div class="snapstat glass" id="snapStat">Analysing your photo…</div></div>
-<div class="rframe" id="rFrame" hidden><span id="rFrameText">Fill the frame with your slab</span></div>
+<div class="rframe" id="rFrame" hidden><i class="lz">LABEL</i><span id="rFrameText">Fill the frame · label at the top</span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
@@ -750,7 +759,7 @@ $("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; 
 /* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
 let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
 const scanCv = document.createElement("canvas");
-function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Fill the frame with your slab"; }
+function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Fill the frame · label at the top"; }
 function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
 function frameBox() {   // the guide frame: bigger while scanning so the slab fills more of the camera picture
   const big = !realId, fw = big ? Math.min(W * 0.64, H * 0.52 * 0.62) : Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * (big ? 0.46 : 0.44);
@@ -767,7 +776,7 @@ function setReal(on) {
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
   if (stream && camHi !== on) startCamera().catch(() => {});
-  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Fill the frame, or tap ◯ to snap & check", false); loadScanner(); slabs.forEach(slabSig); slabs.forEach(tplFor); }
+  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Label in the dashed box, then tap ◯", false); loadScanner(); }
   else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
   try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {}
 }
@@ -885,10 +894,10 @@ async function findSlabs(src, sw, sh, cands, fracs, angles) {
 }
 // follow the slab you're holding, live, so the pointers stay on it
 let follow = null;
-function startTrack(s, at) { follow = { s, cx: at ? at.cx : 0, cy: at ? at.cy : 0, h: at ? at.h : 0, ok: !!at, miss: 0, at: 0, reacq: 0, busy: false }; }
+function startTrack(s, at, tpl) { follow = { s, tpl, cx: at ? at.cx : 0, cy: at ? at.cy : 0, h: at ? at.h : 0, ok: !!at, miss: 0, at: 0, reacq: 0, busy: false }; }
 async function trackTick(now) {
   if (!follow || follow.busy || now - follow.at < 70 || video.readyState < 2 || !video.videoWidth) return;
-  const t = tplFor(follow.s); if (!t) return; follow.at = now;
+  const t = follow.tpl || tplFor(follow.s); if (!t) return; follow.at = now;
   const vw = video.videoWidth, vh = video.videoHeight;
   if (!follow.ok) {   // lost it: look for it again across the picture now and then
     if (now - follow.reacq < 600) return; follow.reacq = now; follow.busy = true;
@@ -914,57 +923,146 @@ function trackScreen() {   // the followed slab's box on screen
   let cx = ox + follow.cx * sc; const cy = oy + follow.cy * sc, h = follow.h * sc, w = h * 0.6; if (facing === "user") cx = W - cx;
   return { cx, cy, w, h };
 }
-// Snap & Check: freeze a sharp photo, search all of it for your slabs and the label barcode, then follow the slab live
-let snapping = false;
+// Read a slab label's text: grader, grade, cert, year, card number and the card's name words
+const GW = { "GEM MT": "10", "GEM MINT": "10", "PRISTINE": "10", "PERFECT": "10", "MINT": "9", "NM-MT": "8", "NM": "7", "EX-MT": "6", "EX": "5", "VG-EX": "4", "VG": "3", "GOOD": "2", "PR": "1" };
+function parseLabel(raw) {
+  const U = String(raw).toUpperCase().replace(/[|_~«»“”"‘’`]/g, " ").replace(/[ \t]+/g, " ");
+  const flat = U.replace(/\s+/g, " ").trim();
+  const grader = /\bCGC\b|CERTIFIED GUARANTY/.test(flat) ? "CGC" : /BECKETT|\bBGS\b/.test(flat) ? "BGS" : /\bSGC\b/.test(flat) ? "SGC" : /\bTAG\b/.test(flat) ? "TAG" : /\bACE\b/.test(flat) ? "ACE" : "PSA";
+  const certs = (flat.match(/\b\d{7,10}\b/g) || []).sort((a, b) => b.length - a.length), cert = certs[0] || "";
+  const year = (flat.match(/\b(199\d|20[0-3]\d)\b/) || [])[1] || "";
+  const num = (flat.match(/#\s?([A-Z]{0,4}\d{1,4}[A-Z]?)\b/) || flat.match(/\b(\d{1,3})\s?\/\s?\d{2,3}\b/) || flat.match(/\b(\d{3}\/[A-Z]{1,3}-P|SM\d+|SWSH\d+|XY\d+|BW\d+)\b/) || [])[1] || "";
+  let grade = "", m;
+  const gwRe = /(PRISTINE|PERFECT|GEM\s?-?\s?MI?N?T|MINT|NM\s?-?\s?MT\+?|NM\+?|EX\s?-?\s?MT|VG\s?-?\s?EX|EX|VG|GOOD|FAIR|POOR)\s?\+?\s?(10|[1-9](?:\.5)?)\b(?!\s?\/)/;
+  if ((m = flat.match(gwRe))) grade = (/PRISTINE/.test(m[1]) && grader !== "PSA" ? "Pristine " : "") + m[2];
+  else if (/\bAUTHENTIC\b|\bAUTH\b/.test(flat)) grade = "Authentic";
+  else {
+    const w = flat.match(/(GEM\s?MT|GEM\s?MINT|PRISTINE|NM-MT|NM|EX-MT|MINT|VG-EX|EX|VG)\b/);
+    // a lone grade on its own line, as PSA prints it under the grade word
+    const lone = U.split(/\n/).map((l) => l.trim()).filter((l) => /^(10|[1-9](\.5)?)$/.test(l));
+    grade = lone.length ? lone[lone.length - 1] : w ? GW[w[1].replace(/\s/g, " ").replace("GEM MINT", "GEM MT")] || "" : "";
+  }
+  if (/\bAUTHENTIC\b|\bAU\b/.test(flat) && !/\d/.test(grade)) grade = "Authentic";
+  const stop = new Set(["POKEMON", "POKÉMON", "P.M.", "PM", "CARD", "GAME", "THE", "AND", "OF", "PSA", "CGC", "BGS", "SGC", "TAG", "GEM", "MT", "MINT", "NM", "EX", "VG", "NM-MT", "EX-MT", "VG-EX", "PRISTINE", "AUTHENTIC", "CERTIFIED", "GUARANTY", "COMPANY", "BECKETT", "GRADING", "SERVICES", "SUBGRADES", "CENTERING", "CORNERS", "EDGES", "SURFACE", "AU", "AUTH", "HOLO", "REV.FOIL", "FA", "TCG"]);
+  const words = flat.replace(/[^A-Z0-9É\-\/ ]/g, " ").split(/\s+/).filter((x) => x.length > 1 && !stop.has(x) && !/^\d+$/.test(x) && x !== cert && !/^\d{1,3}\/\d{2,3}$/.test(x));
+  const name = words.join(" ").replace(/-HOLO\b/g, "").replace(/\s+/g, " ").trim();
+  return { grader, grade, cert, year, num, name, words, text: flat };
+}
+
+// Snap & Check: freeze a sharp photo, read the label (barcode + text), look the card up in public sales data, then follow the slab live
+let snapping = false, snapShot = null, snapBox = null, ocrW = null;
+const loadJS = (src) => new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = src; sc.onload = res; sc.onerror = rej; document.head.append(sc); });
 async function readCode(cv) {
   if (bd) { try { const r = await bd.detect(cv); return r.length ? r.map((x) => x.rawValue).join(" ") : null; } catch (e) { return null; } }
   if (!zx) return null; try { return zx.r.decode(new zx.Z.BinaryBitmap(new zx.Z.HybridBinarizer(new zx.Z.HTMLCanvasElementLuminanceSource(cv)))).getText(); } catch (e) { return null; }
 }
-function snapClose() { snapping = false; $("snapV").hidden = true; $("snapV").classList.remove("done"); $("snapRes").hidden = true; $("snapV").querySelectorAll("canvas,.hit").forEach((e) => e.remove()); }
+async function readText(cv) {
+  if (!window.Tesseract) await loadJS("https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js");
+  if (!ocrW) ocrW = await window.Tesseract.createWorker("eng");
+  const r = await ocrW.recognize(cv); return (r && r.data && r.data.text) || "";
+}
+function cropOf(src, x, y, w, h, outW, ink) {   // a crop, enlarged; ink: greyscale with stretched contrast, which text reading likes
+  const c = document.createElement("canvas"), k = outW / w; c.width = Math.max(1, outW | 0); c.height = Math.max(1, h * k | 0);
+  const g = c.getContext("2d", { willReadFrequently: true }); g.imageSmoothingQuality = "high"; g.drawImage(src, x, y, w, h, 0, 0, c.width, c.height);
+  if (ink) { const im = g.getImageData(0, 0, c.width, c.height), d = im.data; let lo = 255, hi = 0; const L = new Uint8ClampedArray(d.length / 4);
+    for (let i = 0; i < L.length; i++) { const v = 0.3 * d[i * 4] + 0.59 * d[i * 4 + 1] + 0.11 * d[i * 4 + 2]; L[i] = v; }
+    const sorted = Array.from(L).sort((p, q) => p - q); lo = sorted[(sorted.length * 0.03) | 0]; hi = sorted[(sorted.length * 0.97) | 0]; const sc = 255 / Math.max(20, hi - lo);
+    for (let i = 0; i < L.length; i++) { const v = Math.max(0, Math.min(255, (L[i] - lo) * sc)); d[i * 4] = d[i * 4 + 1] = d[i * 4 + 2] = v; } g.putImageData(im, 0, 0); }
+  return c;
+}
+function snapClose() { snapping = false; $("snapV").hidden = true; $("snapV").classList.remove("done"); $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapV").querySelectorAll("canvas,.hit").forEach((e) => e.remove()); }
 async function snapCheck() {
   if (snapping || !video.videoWidth) return; snapping = true;
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
   const vw = video.videoWidth, vh = video.videoHeight, shot = document.createElement("canvas"); shot.width = vw; shot.height = vh; shot.getContext("2d").drawImage(video, 0, 0);
   if (facing === "user") shot.classList.add("mirror");
-  const sv = $("snapV"); sv.prepend(shot); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Reading the label…";
+  snapShot = shot; snapBox = videoBox();
+  const sv = $("snapV"); sv.prepend(shot); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false;
   try {
-    loadScanner(); await pause();
-    // 1) the barcode on the label: the whole photo, then the top half and its corners zoomed in
-    const crops = [[0, 0, vw, vh, Math.min(1, 2000 / vw)], [0, 0, vw, vh * 0.55, Math.min(2, 2000 / vw)], [0, 0, vw * 0.6, vh * 0.5, 2], [vw * 0.4, 0, vw * 0.6, vh * 0.5, 2], [vw * 0.15, vh * 0.1, vw * 0.7, vh * 0.4, 2]];
-    let code = null; const cc = document.createElement("canvas"), cg = cc.getContext("2d", { willReadFrequently: true });
-    for (const [x, y, w, h, k] of crops) { cc.width = w * k | 0; cc.height = h * k | 0; cg.drawImage(shot, x, y, w, h, 0, 0, cc.width, cc.height); code = await readCode(cc); if (code) break; await pause(); }
-    const nums = code ? (String(code).match(/\d{6,}/g) || []) : [];
-    const byCert = nums.length ? slabs.find((s) => { const c = certOf(s); return c.length >= 6 && nums.some((n) => n.includes(c) || (n.length >= 7 && c.includes(n))); }) : null;
-    // 2) the picture, against every slab in your vault
-    $("snapStat").textContent = "Matching against your vault…";
-    const cands = slabs.filter((s) => !String(s.id).startsWith("cert-")).map((s) => ({ s, t: (tplFor(s) || {}).a })).filter((c) => c.t);
-    const res = cands.length ? await findSlabs(shot, vw, vh, cands, [0.3, 0.38, 0.47, 0.58, 0.7, 0.84, 0.97], [-0.14, 0, 0.14]) : [];
+    const b = snapBox, lx = Math.max(0, b.x - b.w * 0.06), ly = Math.max(0, b.y - b.h * 0.05), lw = Math.min(vw - lx, b.w * 1.12), lh = Math.min(vh - ly, b.h * 0.33);
+    const label = cropOf(shot, lx, ly, lw, lh, 1600, false), ink = cropOf(shot, lx, ly, lw, lh, 1600, true);
+    $("snapStat").textContent = "Reading the barcode…"; loadScanner(); await scanLoading; await pause();
+    let code = await readCode(label); if (!code) code = await readCode(cropOf(shot, 0, 0, vw, vh * 0.6, Math.min(2000, vw * 1.5), false));
+    $("snapStat").textContent = ocrW ? "Reading the label…" : "Loading the label reader (first time only)…";
+    let text = ""; try { text = await readText(ink); } catch (e) { /* reader couldn't load: barcode + manual entry still work */ }
+    let L = parseLabel(text);
+    if (!L.grade && L.words.length < 2) { try { text += "\n" + await readText(cropOf(shot, 0, 0, vw, vh * 0.5, 1800, true)); L = parseLabel(text); } catch (e) {} }
+    const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];
     if (!snapping) return;
     sv.classList.add("done"); $("snapStat").hidden = true;
-    const top = res[0], margin = top ? top.score - (res[1] ? res[1].score : 0) : 0;
-    const pick = (s, r) => { snapClose(); selectSlab(s.id); foundReal(s, "snap", r && r.score > 0.4 ? r : null); };
-    if (byCert) { const r = res.find((x) => x.s.id === byCert.id); showHit(shot, r); setTimeout(() => pick(byCert, r), 700); return; }
-    if (nums.length && !byCert) { snapClose(); onCode(nums.join(" ")); return; }
-    if (top && ((top.score > 0.6 && margin > 0.06) || (top.score > 0.47 && margin > 0.1))) { showHit(shot, top); setTimeout(() => pick(top.s, top), 700); return; }
-    // not sure: let you confirm from the closest matches
-    if (top) showHit(shot, top);
-    $("srTitle").textContent = top && top.score > 0.45 ? "Is this your slab?" : "Couldn't tell which slab this is";
-    $("srSub").textContent = top && top.score > 0.45 ? "Tap the right one. Next time, fill more of the photo with the slab." : "Hold it closer with the label and card in view, or pick it below.";
-    const list = $("srList"); list.textContent = "";
-    res.slice(0, 3).forEach((r) => { const b = el("button"); b.type = "button"; const im = el("img"); im.alt = ""; im.src = urlOf(r.s, "front"); b.append(im, document.createTextNode(r.s.name), el("i", "", Math.max(0, Math.round(r.score * 100)) + "% match")); b.addEventListener("click", () => pick(r.s, r)); list.append(b); });
-    $("snapRes").hidden = false;
-  } catch (e) { snapClose(); toast("Couldn't analyse that photo. Try again"); }
+    $("srLabel").src = label.toDataURL("image/jpeg", 0.8);
+    const known = slabs.find((x) => { const c = certOf(x); return L.cert && c && c === L.cert; });
+    $("srName").value = known ? known.name : titleCase(L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
+    $("srGrade").value = known && known.info ? known.info.grade : L.grade; $("srCert").value = L.cert;
+    $("srTitle").textContent = L.name || L.cert ? "Read from the label" : "Couldn't read the label";
+    $("srSub").textContent = L.name || L.cert ? "Fix anything it misread, then check the market." : "Type the card and grade, or retake with the label inside the dashed box.";
+    $("snapRes").hidden = false; snapping = "ready";
+  } catch (e) { snapClose(); toast("Couldn't read that photo. Try again"); }
 }
-function showHit(shot, r) {   // outline where the slab was found in the photo
-  if (!r || r.score < 0.4) return; const vw = shot.width, vh = shot.height, sc = Math.max(W / vw, H / vh), ox = (W - vw * sc) / 2, oy = (H - vh * sc) / 2;
-  const h = r.h * sc, w = h * 0.6; let cx = ox + r.cx * sc; if (facing === "user") cx = W - cx; const cy = oy + r.cy * sc;
-  const d = el("div", "hit"); d.style.cssText = `left:${cx - w / 2}px;top:${cy - h / 2}px;width:${w}px;height:${h}px`; $("snapV").append(d);
+const titleCase = (t) => String(t || "").toLowerCase().replace(/\b([a-zé])/g, (m) => m.toUpperCase()).replace(/\b(Psa|Cgc|Bgs|Ex|Gx|Vmax|Vstar|Sv|Xy|Bw|Sm|Swsh|Tg|Gg)\b/g, (m) => m.toUpperCase());
+// public sales data (CardVolume logs verified sales from eBay, Goldin, Heritage, Fanatics, Alt and others)
+let cvIdx = null;
+const toks = (t) => String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9 /]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !/^(holo|the|of|and|card|pokemon|promo)$/.test(w));
+async function cvFind(L) {
+  if (!cvIdx) { const j = await (await fetch("https://cardvolume.com/api/v1/cards.json")).json(); cvIdx = (Array.isArray(j) ? j : j.cards || j.items || j.data || []).filter((c) => !c.category || c.category === "pokemon"); }
+  const lt = new Set(toks(L.name + " " + L.text)); let best = null, bs = 0;
+  for (const c of cvIdx) {
+    const nt = toks(c.name || ""); if (!nt.length || !nt.every((w) => lt.has(w))) continue;
+    const num = String(c.number || "").toLowerCase().split("/")[0].replace(/^0+/, ""), ln = String(L.num || "").toLowerCase().replace(/^0+/, "");
+    let sc = 1 + (ln && num && ln === num ? 2 : 0) + (L.year && +L.year === +c.year ? 1 : 0) + 0.5 * toks(c.set || "").filter((w) => lt.has(w)).length;
+    if (/japanese/i.test(c.language || "") === lt.has("japanese")) sc += 0.5;
+    if (sc > bs) { bs = sc; best = c; }
+  }
+  return bs >= 2 ? best : null;
 }
+async function marketFor(L) {
+  const g = (L.grader + " " + L.grade).trim(), short = L.name.split(/\s+/).slice(0, 7).join(" "), q = [L.year, short].filter(Boolean).join(" ");
+  const data = { grader: L.grader, grade: L.grade, cert: L.cert, sales: [], pop: [], source: "label scan", asOf: new Date().toISOString().slice(0, 10),
+    links: [["Alt · sold", "https://alt.xyz/browse?query=" + encodeURIComponent(short + " " + g) + "&soldListings=true&sortBy=newest_first"], ["eBay · sold", "https://www.ebay.com/sch/i.html?_nkw=" + encodeURIComponent(q + " " + g) + "&LH_Sold=1&LH_Complete=1"],
+      ["Goldin · sold", "https://goldin.co/buy/?search=" + encodeURIComponent(short) + "&show_only=Sold+Items"], ["Heritage · archive", "https://comics.ha.com/c/search/results.zx?term=" + encodeURIComponent(q) + "&mode=archive"]] };
+  if (L.cert) data.links.push(L.grader === "CGC" ? ["CGC cert " + L.cert, "https://www.cgccards.com/certlookup/" + L.cert + "/"] : L.grader === "BGS" ? ["Beckett cert lookup", "https://www.beckett.com/grading/card-lookup"] : ["PSA cert " + L.cert, "https://www.psacard.com/cert/" + L.cert]);
+  data.addCert = L.cert || "-"; data.addName = (titleCase(L.name) + " " + g).trim();
+  try {
+    const c = await cvFind(L);
+    if (c) {
+      const j = await (await fetch(c.json_url || "https://cardvolume.com/api/v1/cards/" + String(c.id).replace(/\//g, "--") + ".json")).json(), lt = new Set(toks(L.text + " " + L.name));
+      const vs = j.versions || []; let ver = vs.length === 1 ? vs[0] : null, vb = 0;
+      for (const v of vs) { const o = toks(v.label).filter((w) => lt.has(w)).length; if (o > vb) { vb = o; ver = v; } }
+      if (!ver && vs.length) ver = vs.find((v) => /unlimited/i.test(v.label) && !lt.has("1st")) || vs[0];
+      const vk = ver ? ver.key : null, sameV = (x) => !vk || !(x.version_key || x.version) || x.version_key === vk || x.version === ver.label;
+      data.sales = (j.verified_sales || []).filter((x) => x.price_usd && x.date && x.status !== "rejected").map((x) => ({ d: String(x.date).slice(0, 10), g: (sameV(x) ? "" : (x.version || "Other") + " · ") + ((x.grader || "") + " " + (x.grade || "")).trim(), usd: +x.price_usd, v: String(x.venue || "").replace(/ Auctions?$/, "") || "Sale" }));
+      const gr = (j.grades || []).filter(sameV);
+      data.pop = gr.filter((x) => x.population && x.population.count != null).map((x) => [x.label || (x.grader + " " + x.grade), +x.population.count]);
+      const mine = gr.find((x) => (x.label || x.grader + " " + x.grade).toLowerCase() === g.toLowerCase());
+      if (mine && mine.market_price_usd) data.market = { label: "Market", text: money(mine.market_price_usd), v: mine.market_price_usd, sub: (mine.market_sales_n || "") + " recent sales" + (mine.market_window ? " · " + mine.market_window : ""), basis: "Market price for " + g + " from verified recent sales (CardVolume)." };
+      data.story = (j.key_facts || []).slice(0, 3).map((t, i) => [i ? "Fact" : (j.year || "About"), t]); if (j.summary) data.story.unshift([String(j.year || "About"), j.summary]);
+      data.source = "CardVolume · live"; data.asOf = j.as_of || data.asOf; data.title = j.title; data.links.push(["CardVolume page", j.url]);
+    } else data.note = "No public sales record for this card yet. Tap a platform below to see its latest sales.";
+  } catch (e) { data.note = "Couldn't reach the sales data right now. Tap a platform below to see its latest sales."; }
+  return data;
+}
+$("srGo").addEventListener("click", async () => {
+  const btn = $("srGo"); btn.disabled = true; btn.textContent = "Checking…";
+  try {
+    const name = $("srName").value.trim(), L = parseLabel(name + "\n" + $("srGrader").value + " " + $("srGrade").value);
+    Object.assign(L, { name: name.toUpperCase(), grader: $("srGrader").value.trim().toUpperCase() || "PSA", grade: $("srGrade").value.trim(), cert: $("srCert").value.replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
+    const known = L.cert && slabs.find((x) => certOf(x) === L.cert);
+    const data = await marketFor(L), shot = snapShot, b = snapBox;
+    let s;
+    if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
+    else { s = { id: "scan-" + (L.cert || Date.now()), name: data.title ? titleCase(name) : titleCase(name) || "Scanned slab", builtin: true, info: data }; renderInfo(s); }
+    if (known && known.info) known.info.links = data.links;
+    // follow the slab using the photo you just took as its look
+    let tpl = null; try { const mk = (tw, th) => { fCv.width = tw; fCv.height = th; fCtx.drawImage(shot, b.x, b.y, b.w, b.h, 0, 0, tw, th); const o = new Float32Array(tw * th * 3); feats(fCtx.getImageData(0, 0, tw, th).data, tw, 0, 0, tw, th, o); return o; }; tpl = { a: mk(12, 20), b: mk(24, 40) }; } catch (e) {}
+    snapClose(); foundReal(s, "snap", { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl);
+    if (!known) { infoTab = null; drawDetail(); }
+  } finally { btn.disabled = false; btn.textContent = "Check market"; }
+});
 $("srRetake").addEventListener("click", snapClose);
-$("srChoose").addEventListener("click", () => { snapClose(); openVault(true); });
-if (location.hostname === "localhost") { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
-function foundReal(s, how, at) {
-  realId = s.id; const d = s.info || {}; startTrack(s, at && at.h ? at : null);
+
+if (location.hostname === "localhost") { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+function foundReal(s, how, at, tpl) {
+  realId = s.id; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
   if (!coOn) setPointers(true, true);
   try { if (navigator.vibrate) navigator.vibrate(how === "scan" ? [25, 40, 25] : 12); } catch (e) {}
@@ -1066,8 +1164,9 @@ function drawDetail() {
     else body.append(el("div", "empty", sales.length ? "No sales in this grade yet, so no estimate." : "No public sales yet, so no estimate."));
     if (data.market && data.market.note) body.append(el("div", "note", data.market.note));
     if (data.note && !mk && !est) body.append(el("div", "note", data.note));
+    if (data.links && data.links.length) body.append(el("div", "k", "Check the platforms · live"));
     (data.links || []).forEach(([t, u]) => { const a = el("a", "lk"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.append(el("span", "", t), el("span", "", "↗")); body.append(a); });
-    if (data.addCert) { const b = el("button", "lk", "ADD TO MY VAULT"); b.type = "button"; b.addEventListener("click", () => openAdd(data.addCert)); body.append(b); }
+    if (data.addCert) { const b = el("button", "lk", "ADD TO MY VAULT"); b.type = "button"; b.addEventListener("click", () => openAdd(data.addCert === "-" ? "" : data.addCert, data.addName)); body.append(b); }
     const last = sales.filter((x) => !String(x.g).includes("·"))[0], lastMine = sales.find((x) => closeness(x.g, data) === 0);
     if (last) { const row = el("div", "row2");
       const c1 = el("div", "cell"); c1.append(el("span", "k", "Last sale"), el("b", "", money(last.usd)), el("small", "", last.g + " · " + nice(last.d))); row.append(c1);
@@ -1112,6 +1211,7 @@ function buildCallouts() {
   const mk = data.market && data.market.text ? data.market : null;
   if (mk) list.push({ side: 1, a: [0.42, -0.3], k: mk.label || "Est. value", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
+  else if (data.links && data.links.length) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Check prices", s: "Alt · eBay · Goldin · Heritage", tab: "value", cls: "gold text" });
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
   const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards
   const mine = own.find((x) => closeness(x.g, data) === 0);
@@ -1223,9 +1323,9 @@ setPick("aFront", "aFrontPrev", (f) => (addFront = f)); setPick("aBack", "aBackP
 $("aFront").addEventListener("change", () => {   // picked front and back together: the second photo is the back
   const fs = $("aFront").files; if (fs.length < 2) return; addBack = fs[1]; const im = $("aBackPrev"); im.src = URL.createObjectURL(fs[1]); im.hidden = false;
 });
-function openAdd(cert) {
+function openAdd(cert, name) {
   addFront = addBack = null; ["aFrontPrev", "aBackPrev"].forEach((id) => { $(id).hidden = true; $(id).removeAttribute("src"); });
-  $("aFront").value = $("aBack").value = $("aName").value = ""; $("aCert").value = cert || ""; $("addSave").disabled = true;
+  $("aFront").value = $("aBack").value = $("aName").value = ""; $("aCert").value = cert || ""; $("aName").value = name || ""; $("addSave").disabled = true;
   $("vault").hidden = true; info.hidden = true; $("addSheet").hidden = false; $("scrim").hidden = false;
 }
 $("addCancel").addEventListener("click", closeSheets);
@@ -1508,7 +1608,7 @@ function loop(now) {
   slab.scale.setScalar(Math.max(1, cur.size * (0.55 + 0.45 * cur.vis)));
   glow.position.set(cur.pos.x, cur.pos.y - cur.size * 0.05, -2500); glow.scale.setScalar(cur.size * 1.7);
   glow.material.opacity = 0.55 * cur.vis;
-  if (mode === "hand") { slab.visible = false; drawPinned(onHand); if (realMode) { scanTick(now); trackTick(now); } } else quad.visible = false;
+  if (mode === "hand") { slab.visible = false; drawPinned(onHand); if (realMode) trackTick(now); } else quad.visible = false;
   frontMat.uniforms.time.value = backMat.uniforms.time.value = t;
   renderer.render(scene, cam3);
 }
