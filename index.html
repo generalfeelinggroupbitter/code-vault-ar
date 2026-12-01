@@ -316,7 +316,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
     <div class="row"><button class="btn ghost" id="srRetake" type="button">Retake</button><button class="btn" id="srGo" type="button">Check market</button></div></div>
   <div class="snapstat glass" id="snapStat">Analysing your photo…</div></div>
 <input type="file" id="camShot" accept="image/*" capture="environment" hidden>
-<div class="rframe" id="rFrame" hidden><span id="rFrameText">Tap ◯ to photograph the label</span></div>
+<div class="rframe" id="rFrame" hidden><span id="rFrameText">Tap ◯ · photo of the whole slab</span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
@@ -762,7 +762,7 @@ $("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; 
 /* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
 let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
 const scanCv = document.createElement("canvas");
-function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Tap ◯ to photograph the label"; }
+function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Tap ◯ · photo of the whole slab"; }
 function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
 function frameBox() {   // the guide frame: bigger while scanning so the slab fills more of the camera picture
   const big = !realId, fw = big ? Math.min(W * 0.64, H * 0.52 * 0.62) : Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * (big ? 0.46 : 0.44);
@@ -779,7 +779,7 @@ function setReal(on) {
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
   if (stream && camHi !== on) startCamera().catch(() => {});
-  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Tap ◯ to photograph the label", false); loadScanner(); }
+  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Tap ◯ and photograph the whole slab", false); loadScanner(); }
   else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
   try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {}
 }
@@ -903,15 +903,15 @@ async function trackTick(now) {
   const t = follow.tpl || tplFor(follow.s); if (!t) return; follow.at = now;
   const vw = video.videoWidth, vh = video.videoHeight;
   if (!follow.ok) {   // lost it: look for it again across the picture now and then
-    if (now - follow.reacq < 600) return; follow.reacq = now; follow.busy = true;
-    try { const r = (await findSlabs(video, vw, vh, [{ s: follow.s, t: t.a }], [0.34, 0.46, 0.6, 0.78], [0]))[0];
+    if (now - follow.reacq < 400) return; follow.reacq = now; follow.busy = true;
+    try { const r = (await findSlabs(video, vw, vh, [{ s: follow.s, t: t.a }], [0.3, 0.4, 0.52, 0.66, 0.82], [-0.12, 0, 0.12]))[0];
       if (follow && r.score > 0.55) Object.assign(follow, { cx: r.cx, cy: r.cy, h: r.h, ok: true, miss: 0 }); } finally { if (follow) follow.busy = false; }
     return;
   }
   const TW = 24, TH = 40, v = new Float32Array(TW * TH * 3); let best = { sc: -1 };
-  for (const m of [0.93, 1, 1.07]) {
+  for (const m of [0.9, 1, 1.1]) {
     const k = TH / (follow.h * m), w = Math.round(vw * k), h = Math.round(vh * k); if (w < TW || h < TH) continue;
-    const x0 = Math.round(follow.cx * k - TW / 2), y0 = Math.round(follow.cy * k - TH / 2), R = 4;
+    const x0 = Math.round(follow.cx * k - TW / 2), y0 = Math.round(follow.cy * k - TH / 2), R = 6;
     const sx = Math.max(0, x0 - R), sy = Math.max(0, y0 - R), ex = Math.min(w - TW, x0 + R), ey = Math.min(h - TH, y0 + R); if (ex < sx || ey < sy) continue;
     fCv.width = ex - sx + TW; fCv.height = ey - sy + TH; fCtx.drawImage(video, sx / k, sy / k, fCv.width / k, fCv.height / k, 0, 0, fCv.width, fCv.height);
     const d = fCtx.getImageData(0, 0, fCv.width, fCv.height).data;
@@ -960,7 +960,28 @@ function parseLabel(raw) {
 // how complete a reading is, to pick the better of two passes
 const labelScore = (L) => (L.grade ? 3 : 0) + (L.cert ? 3 : 0) + (L.year ? 1 : 0) + (L.num ? 1 : 0) + Math.min(5, L.words.filter((w) => /^[A-ZÉ]{4,}$/.test(w)).length) - L.words.filter((w) => /^[A-Z]{3}$/.test(w) && !/[AEIOU]/.test(w)).length;
 // Snap & Check: freeze a sharp photo, read the label (barcode + text), look the card up in public sales data, then follow the slab live
-let snapping = false, snapShot = null, snapBox = null, ocrW = null;
+let snapping = false, snapShot = null, snapBox = null, ocrW = null, lastPhoto = null;
+function tplRect(src, x, y, w, h) {   // a slab's look (two fingerprint sizes) from part of a picture
+  const mk = (tw, th) => { fCv.width = tw; fCv.height = th; fCtx.drawImage(src, x, y, w, h, 0, 0, tw, th); const o = new Float32Array(tw * th * 3); feats(fCtx.getImageData(0, 0, tw, th).data, tw, 0, 0, tw, th, o); return o; };
+  return { a: mk(12, 20), b: mk(24, 40) };
+}
+// find the slab from your photo anywhere in the live view, then follow it with its live look
+async function acquire(s, photo) {
+  const cands = [];
+  if (photo) { const pw = photo.width, ph = photo.height; for (const f of [0.62, 0.78, 0.94]) { const h = ph * f, w = Math.min(pw * 0.98, h * 0.6); try { cands.push({ s, t: tplRect(photo, (pw - w) / 2, (ph - h) / 2, w, h).a }); } catch (e) {} } }
+  for (let i = 0; photo && i < 24 && realId === s.id; i++) {
+    if (video.videoWidth) {
+      const r = (await findSlabs(video, video.videoWidth, video.videoHeight, cands, [0.3, 0.4, 0.52, 0.66, 0.82], [-0.12, 0, 0.12]))[0];
+      if (realId !== s.id) return;
+      if (r && r.score > 0.42) { const w = r.h * 0.6; let tpl = null; try { tpl = tplRect(video, r.cx - w / 2, r.cy - r.h / 2, w, r.h); } catch (e) {}
+        startTrack(s, { cx: r.cx, cy: r.cy, h: r.h }, tpl); foundReal(s, "snap", { cx: r.cx, cy: r.cy, h: r.h }, tpl); return; }
+    }
+    setRealText("Point the camera at your slab…", false); await new Promise((res) => setTimeout(res, 450));
+  }
+  if (realId !== s.id || !video.videoWidth) return;   // no photo of the whole slab: learn its look inside the frame
+  const b = videoBox(); let tpl = null; try { tpl = tplRect(video, b.x, b.y, b.w, b.h); } catch (e) {}
+  startTrack(s, { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl); foundReal(s, "snap", { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl);
+}
 const loadJS = (src) => new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = src; sc.onload = res; sc.onerror = rej; document.head.append(sc); });
 async function readCode(cv) {
   if (bd) { try { const r = await bd.detect(cv); return r.length ? r.map((x) => x.rawValue).join(" ") : null; } catch (e) { return null; } }
@@ -1102,7 +1123,7 @@ $("camShot").addEventListener("change", async () => {
     const L = await bestReading(crops, (i) => { $("snapStat").textContent = ocrW ? "Reading the label… " + i + "/3" : "Loading the label reader (first time only)…"; });
     const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];
     if (!snapping) return;
-    showReading(L, tall ? top : photo);
+    lastPhoto = tall ? photo : null; showReading(L, tall ? top : photo);
     // a clear reading goes straight to the market check: no extra tap
     if ((L.cert && L.grade && L.name) || slabs.some((x) => L.cert && certOf(x) === L.cert)) { $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Checking the market…"; $("srGo").click(); }
   } catch (e) { snapClose(); toast("Couldn't open that photo. Try again"); }
@@ -1133,11 +1154,9 @@ $("srGo").addEventListener("click", async () => {
       data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); }
     if (known && known.info) known.info.links = data.links;
     snapClose(); foundReal(s, "snap", null, null); if (!known) { infoTab = null; drawDetail(); }
-    // follow the slab: after a moment, learn its look from the live camera inside the frame
-    setRealText("Hold your slab in the frame…", false);
-    setTimeout(() => { if (realId !== s.id || !video.videoWidth) return; const b = videoBox(); let tpl = null;
-      try { const mk = (tw, th) => { fCv.width = tw; fCv.height = th; fCtx.drawImage(video, b.x, b.y, b.w, b.h, 0, 0, tw, th); const o = new Float32Array(tw * th * 3); feats(fCtx.getImageData(0, 0, tw, th).data, tw, 0, 0, tw, th, o); return o; }; tpl = { a: mk(12, 20), b: mk(24, 40) }; } catch (e) {}
-      startTrack(s, { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl); foundReal(s, "snap", { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl); }, 1300);
+    // follow the slab: find it in the live view from your photo (or, for a close-up of the label, inside the frame)
+    setRealText(lastPhoto ? "Point the camera at your slab…" : "Hold your slab in the frame…", false);
+    const ph = lastPhoto; lastPhoto = null; setTimeout(() => acquire(s, ph), ph ? 200 : 1300);
   } finally { btn.disabled = false; btn.textContent = "Check market"; }
 });
 $("srRetake").addEventListener("click", snapClose);
