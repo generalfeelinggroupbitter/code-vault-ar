@@ -105,6 +105,27 @@ body.tilt #cam, body.tilt #dots { display: none; }
 .fitbar { position: fixed; z-index: 6; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); max-width: 520px; margin: 0 auto; display: grid; gap: 8px; padding: 16px; border-radius: 18px; }
 .fitbar b { font-size: 16px; } .fitbar span { color: var(--muted); font-size: 13.5px; }
 body.fitting .bottom, body.fitting #pill { display: none; }
+/* Slab info panel: floats beside the slab in your hand */
+.info { position: fixed; z-index: 3; left: 0; top: 0; width: min(214px, 47vw); max-height: 60svh; overflow-y: auto; padding: 12px 12px 10px; border-radius: 16px; display: grid; gap: 9px; opacity: 0; pointer-events: none; transition: opacity .25s; will-change: transform; -webkit-overflow-scrolling: touch; }
+.info.on { opacity: 1; pointer-events: auto; }
+.info h3 { margin: 0; font: 700 13.5px/1.25 Manrope, sans-serif; }
+.info .gr { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 11.5px; color: var(--muted); }
+.info .badge { font: 700 10.5px Michroma, sans-serif; letter-spacing: .06em; color: #111; background: linear-gradient(135deg, #f6e27a, #c9a227); padding: 3px 7px; border-radius: 999px; }
+.info .sec { font: 700 9.5px Michroma, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-top: 2px; }
+.info .pop { display: grid; gap: 4px; }
+.info .bar { display: grid; grid-template-columns: 62px 1fr 30px; align-items: center; gap: 6px; font-size: 11px; }
+.info .bar i { display: block; height: 6px; border-radius: 3px; background: rgba(255,255,255,.18); }
+.info .bar i b { display: block; height: 100%; border-radius: 3px; background: rgba(255,255,255,.55); }
+.info .bar.me { color: var(--gold); font-weight: 800; } .info .bar.me i b { background: linear-gradient(90deg, #f6e27a, #c9a227); }
+.info .bar span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.info ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 5px; }
+.info li { display: grid; grid-template-columns: 1fr auto; gap: 0 6px; font-size: 11px; padding-bottom: 5px; border-bottom: 1px solid rgba(255,255,255,.07); }
+.info li b { font-size: 12px; font-variant-numeric: tabular-nums; } .info li small { grid-column: 1 / -1; color: var(--muted); font-size: 10px; }
+.info li.me b { color: var(--gold); }
+.info .empty { font-size: 11px; color: var(--muted); }
+.info .foot { font-size: 9.5px; color: var(--muted); display: flex; align-items: center; gap: 5px; }
+.info .live { width: 6px; height: 6px; border-radius: 50%; background: #5ad17a; box-shadow: 0 0 6px #5ad17a; }
+body.fitting .info { display: none; }
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .flash, .pill, .hint { transition: none; } .hint svg { animation: none; } }
 </style>
@@ -116,7 +137,7 @@ body.fitting .bottom, body.fitting #pill { display: none; }
 
 <header class="top">
   <div class="brand">Code <span>Vault</span> AR</div>
-  <div style="display:flex;gap:10px"><button class="iconbtn glass fitbtn" id="fitBtn" type="button" hidden>Fit</button>
+  <div style="display:flex;gap:10px"><button class="iconbtn glass fitbtn" id="infoBtn" type="button" hidden aria-pressed="true">Info</button><button class="iconbtn glass fitbtn" id="fitBtn" type="button" hidden>Fit</button>
   <button class="iconbtn glass" id="camBtn" type="button" aria-label="Switch camera" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 1 5.2-2M15 13a3 3 0 0 1-5.2 2"/><path d="M14 9.5v1.7h-1.7M10 16.5v-1.7h1.7"/></svg></button></div>
 </header>
 <div class="pill glass" id="pill" hidden><span class="dot"></span><span id="pillText">Lift your open palm to the camera</span></div>
@@ -135,6 +156,7 @@ body.fitting .bottom, body.fitting #pill { display: none; }
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
   <div class="row"><button class="btn ghost" id="fitReset" type="button">Reset</button><button class="btn" id="fitDone" type="button">Done</button></div>
 </div>
+<aside class="info glass" id="info" aria-live="polite"></aside>
 <div class="toast" id="toast" hidden></div>
 
 <div class="start" id="start">
@@ -417,7 +439,7 @@ function drawPinned(onHand) {
     const Hm = similarity(tp, palm); if (Hm) lastH = Hm;
   }
   quad.visible = !!lastH && quadVis > 0.04 && !!frontMat.uniforms.map.value;
-  if (!quad.visible) { glow.material.opacity = 0; return; }
+  if (!quad.visible) { glow.material.opacity = 0; placeInfo(null, 0); return; }
   const c = Math.cos(flip + dragYaw), showBack = c < 0;   // only a pinch or the Flip button turns it over
   const mat = showBack ? backMat : frontMat; quad.material = mat; mat.uniforms.flipU.value = c < 0 ? 1 : 0;
   const img = frontMat.uniforms.map.value.image, asp = img ? img.width / img.height : 0.6;
@@ -439,6 +461,7 @@ function drawPinned(onHand) {
   const lft = L(tl, bl), rgt = L(tr, br), top = L(tl, tr), bot = L(bl, br);
   mat.uniforms.tiltOff.value.set((1 - squeeze) * 3.2 * (handBack ? -1 : 1), 0);   // the foil shifts as the slab turns
   const ctr = P(0, 0); glow.position.set(ctr[0], H - ctr[1], -2500); glow.scale.setScalar(Math.max(lft, rgt) * 1.7); glow.material.opacity = 0.5 * quadVis;
+  placeInfo([tl, tr, bl, br], quadVis);
 }
 function plainBack() {
   const c = document.createElement("canvas"); c.width = 600; c.height = 1000; const g = c.getContext("2d");
@@ -482,6 +505,7 @@ function selectSlab(id) {
   applyFoil(frontMat, s.foil && s.foil.front, s.id + ":f"); applyFoil(backMat, s.foil && s.foil.back, s.id + ":b");
   manual = handBack; shownSide = 0; flipTarget = Math.round(flip / (2 * Math.PI)) * 2 * Math.PI;
   $("slabsThumb").src = urlOf(s, "front");
+  renderInfo(s);
   try { localStorage.setItem("cvar.current", s.id); } catch (e) {}
   renderList();
 }
@@ -505,6 +529,73 @@ function renderList() {
     list.append(b);
   }); });
 }
+
+/* ---------- Slab info beside the slab: grade, population, last 10 sales ---------- */
+const info = $("info"); let infoOn = true, infoX = -1, infoY = -1, infoFor = null;
+try { infoOn = localStorage.getItem("cvar.info") !== "0"; } catch (e) {}
+const money = (v) => v >= 1e6 ? "$" + (v / 1e6).toFixed(v >= 1e7 ? 1 : 2) + "M" : v >= 1e4 ? "$" + (v / 1e3).toFixed(v >= 1e5 ? 0 : 1) + "K" : "$" + Math.round(v).toLocaleString("en-US");
+const nice = (d) => { const t = new Date(d + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+function drawInfo(s, data, live) {
+  const me = (data.grader + " " + data.grade).toLowerCase();
+  info.textContent = "";
+  info.append(el("h3", "", s.name));
+  const gr = el("div", "gr"); gr.append(el("span", "badge", data.grader + " " + data.grade)); if (data.cert) gr.append(el("span", "", "Cert " + data.cert)); info.append(gr);
+  // population
+  info.append(el("div", "sec", "Population"));
+  if (data.pop && data.pop.length) {
+    const box = el("div", "pop"), max = Math.max(...data.pop.map((r) => r[1]), 1);
+    let higher = 0, seen = false; const myNum = parseFloat(data.grade);
+    data.pop.forEach(([g, n]) => {
+      const row = el("div", "bar" + (g.toLowerCase() === me ? " me" : "")); if (g.toLowerCase() === me) seen = true;
+      const tr = el("i"), fill = el("b"); fill.style.width = Math.max(4, 100 * n / max) + "%"; tr.append(fill);
+      row.append(el("span", "", g), tr, el("span", "", String(n))); box.append(row);
+      const gn = parseFloat(g.replace(/[^0-9.]/g, "")); if (g.startsWith(data.grader) && !isNaN(myNum) && gn > myNum) higher += n;
+    });
+    info.append(box);
+    if (!seen && !isNaN(myNum)) info.append(el("div", "empty", (higher ? higher + " graded higher. " : "") + data.grader + " " + data.grade + " count not listed yet."));
+    if (data.popAsOf) info.append(el("div", "foot", "Pop as of " + nice(data.popAsOf)));
+  } else info.append(el("div", "empty", "Population not on record yet."));
+  // sales
+  const sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 10);
+  info.append(el("div", "sec", sales.length ? "Last " + sales.length + " sales" : "Recent sales"));
+  if (sales.length) {
+    const ol = el("ol");
+    sales.forEach((x) => { const li = el("li", x.g.toLowerCase() === me ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)), el("small", "", nice(x.d) + " · " + x.v)); ol.append(li); });
+    info.append(ol);
+  } else info.append(el("div", "empty", data.note || "No public sales on record yet."));
+  if (data.source || live) { const f = el("div", "foot"); if (live) f.append(el("span", "live")); f.append(el("span", "", (live ? "Live · " : "") + (data.source || "") + (data.asOf && !live ? " · " + nice(data.asOf) : ""))); info.append(f); }
+}
+function fromCV(j, base) {
+  const out = { ...base, live: true };
+  const vs = (j.verified_sales || []).filter((x) => x.price_usd && x.date && x.status !== "rejected");
+  if (vs.length) out.sales = vs.map((x) => ({ d: String(x.date).slice(0, 10), g: (x.grader || "") + " " + (x.grade || ""), usd: +x.price_usd, v: String(x.venue || "").split(/ via | Premier| Auctions?\b/)[0].trim() || "Sale" }));
+  const pops = (j.grades || []).map((g) => { const p = g.population; const n = p == null ? null : typeof p === "object" ? (p.count ?? p.n ?? p.value ?? p.total) : p; return n == null ? null : [(g.grader || "") + " " + (g.grade || ""), +n, typeof p === "object" ? (p.as_of || p.date) : null]; }).filter(Boolean);
+  if (pops.length) { out.pop = pops.map((r) => [r[0], r[1]]); out.popAsOf = pops[0][2] || base.popAsOf; }
+  out.source = "CardVolume"; return out;
+}
+function renderInfo(s) {
+  infoFor = s.id; const base = s.info || { grader: "", grade: "", pop: [], sales: [] };
+  if (!s.info) { info.textContent = ""; info.append(el("h3", "", s.name), el("div", "empty", "Add the grade and cert to see its population and sales.")); }
+  else drawInfo(s, base, false);
+  // refresh from the live sales database when the card is listed there
+  if (s.info && s.info.cv) fetch("https://cardvolume.com/api/v1/cards/" + s.info.cv + ".json").then((r) => (r.ok ? r.json() : Promise.reject())).then((j) => { if (infoFor === s.id) drawInfo(s, fromCV(j, base), true); }).catch(() => {});
+}
+function placeInfo(c, vis) {
+  const show = infoOn && c && vis > 0.5 && !document.body.classList.contains("fitting");
+  info.classList.toggle("on", !!show); if (!show) return;
+  const xs = c.map((p) => p[0]), ys = c.map((p) => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const pw = info.offsetWidth, ph = info.offsetHeight, gap = 12, m = 10;
+  const right = W - x1, left = x0; let tx;
+  if (right >= pw + gap + m) tx = x1 + gap; else if (left >= pw + gap + m) tx = x0 - gap - pw;
+  else tx = right >= left ? W - pw - m : m;            // not enough room: dock on the roomier edge
+  let ty = (y0 + y1) / 2 - ph / 2; ty = Math.max(70, Math.min(H - ph - 120, ty));
+  if (infoX < 0) { infoX = tx; infoY = ty; } else { infoX += (tx - infoX) * 0.18; infoY += (ty - infoY) * 0.18; }
+  info.style.transform = `translate(${Math.round(infoX)}px, ${Math.round(infoY)}px)`;
+}
+$("infoBtn").setAttribute("aria-pressed", String(infoOn)); $("infoBtn").style.opacity = infoOn ? 1 : 0.55;
+$("infoBtn").addEventListener("click", () => { infoOn = !infoOn; try { localStorage.setItem("cvar.info", infoOn ? "1" : "0"); } catch (e) {} $("infoBtn").setAttribute("aria-pressed", String(infoOn)); $("infoBtn").style.opacity = infoOn ? 1 : 0.55; toast(infoOn ? "Info on" : "Info off"); });
 function closeSheets() { $("slabSheet").hidden = $("addSheet").hidden = $("scrim").hidden = true; }
 $("slabsBtn").addEventListener("click", () => { renderList(); $("slabSheet").hidden = false; $("scrim").hidden = false; });
 $("scrim").addEventListener("click", closeSheets);
@@ -562,7 +653,7 @@ $("go").addEventListener("click", async () => {
   try {
     if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw Object.assign(new Error(""), { name: "Insecure" });
     go.textContent = "Opening camera…"; await startCamera();
-    $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("hint").hidden = false;
+    $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("infoBtn").hidden = false; $("hint").hidden = false;
     setPill("Loading hand tracking…", false);
     requestAnimationFrame(loop);
     loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
