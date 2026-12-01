@@ -306,7 +306,7 @@ const urlOf = (s, side) => {
 function applyFoil(mat, f, key) {
   const u = mat.uniforms;
   if (!f) { u.holo.value = 0; u.useMask.value = 0; u.mask.value = whiteTex; return; }
-  u.holo.value = 1; u.pattern.value = PAT[f.pattern] != null ? PAT[f.pattern] : 3;
+  u.holo.value = f.strength != null ? f.strength : 1; u.pattern.value = PAT[f.pattern] != null ? PAT[f.pattern] : 3;
   const r = f.mask ? f.mask.rect : f.rect; u.art.value.set(r[0], r[1], r[2], r[3]);
   if (f.mask) { if (!masks.has(key)) masks.set(key, maskTexture(f.mask)); u.mask.value = masks.get(key); u.useMask.value = 1; }
   else { u.mask.value = whiteTex; u.useMask.value = 0; }
@@ -429,13 +429,22 @@ function track(lm, wl) {
   const across = v(17).sub(v(5)), up = v(9).sub(v(0)).normalize();
   const n = new THREE.Vector3().crossVectors(across, up).normalize();
   if (n.z < 0) n.negate();   // the slab turns with your hand but stays facing you; only Flip shows the back
-  const x = new THREE.Vector3().crossVectors(up, n).normalize(), y = new THREE.Vector3().crossVectors(n, x);
-  basis.makeBasis(x, y, n); handT.q.setFromRotationMatrix(basis);
+  // Held like your real slab: its long side runs along your knuckle line (pinky knuckle -> index knuckle),
+  // its edge against your fingers, and its face toward the thumb. Measured from your photo and video.
+  const yk = v(5).sub(v(17)); yk.addScaledVector(n, -yk.dot(n)).normalize();
+  const x = new THREE.Vector3().crossVectors(yk, n).normalize();
+  basis.makeBasis(x, yk, n); handT.q.setFromRotationMatrix(basis);
   if (facing === "user") handT.q.set(handT.q.x, -handT.q.y, -handT.q.z, handT.q.w);
-  handT.q.slerp(IDENT, 0.12);  // stabiliser: follow almost all of the hand's turn, trimming only the jittery extremes
-  const dl = Math.max(1, palmLen), dx = (S9[0] - S0[0]) / dl, dy = (S9[1] - S0[1]) / dl;
-  handT.pos.set(px + dx * size * 0.12, H - (py + dy * size * 0.12), 0);
-  handT.size = size; handT.at = now;
+  handT.q.slerp(IDENT, 0.08);  // stabiliser: trims the jittery extremes of the tilt
+  const span = Math.hypot(S5[0] - S17[0], S5[1] - S17[1]), sp1 = Math.max(1, span);
+  const slabH = Math.max(span, palmLen * 0.85) * 1.8;               // a real slab is about 1.8x your knuckle width tall
+  const ux = (S5[0] - S17[0]) / sp1, uy = (S5[1] - S17[1]) / sp1;   // up the knuckle line, on screen
+  let rx = -uy, ry = ux;
+  const T2 = toScreen(lm[2].x, lm[2].y), mx = (S5[0] + S17[0]) / 2, my = (S5[1] + S17[1]) / 2;
+  if ((T2[0] - mx) * rx + (T2[1] - my) * ry < 0) { rx = -rx; ry = -ry; }   // across the palm, toward the thumb
+  const sx = mx + rx * slabH * 0.3 + ux * slabH * 0.08, sy = my + ry * slabH * 0.3 + uy * slabH * 0.08;
+  handT.pos.set(sx, H - sy, 0);
+  handT.size = slabH; handT.at = now;
   // Thumb flick flips it, like flipping a real slab in your hand: the thumb folds in toward the palm
   // (or pinches the fingertips) and opens again. Measured in 3D so it works at any angle, and compared with
   // your own open-thumb position, so it adapts to how you hold your hand.
