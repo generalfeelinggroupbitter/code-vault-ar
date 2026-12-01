@@ -469,7 +469,6 @@ body.showcase #homeBtn { display: none; }
       <a class="fn" id="goCase" href="case.html"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 9l8-5 8 5v8l-8 4-8-4z"/><path d="M4 9l8 4 8-4M12 13v8"/></svg></span><span class="tx"><b>Display Case</b><small>The 3D case with the Poké Ball wheel</small></span><span class="ar">›</span></a>
     </div>
     <p class="inst" id="instHint" hidden>Get the app: tap <b>Share</b> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11v9h12v-9"/></svg> then <b>Add to Home Screen</b></p>
-    <p class="inst" id="useLine" hidden></p>
     <button id="goTilt" type="button" hidden></button>
     <p class="err" id="startErr" role="alert"></p>
   </div>
@@ -2004,8 +2003,6 @@ async function loadModel() {
 let wantScan = false;
 $("goScan").addEventListener("click", () => { wantScan = true; $("go").click(); });
 $("goVault").addEventListener("click", () => openVault(false));
-// what Claude has done today with your API credits (the scan service counts every paid call)
-fetch(SCAN_INBOX + "/usage?t=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((u) => { if (u && u.day) { $("useLine").textContent = "Claude today: " + u.reads + " label read" + (u.reads === 1 ? "" : "s") + " · " + u.checks + " web check" + (u.checks === 1 ? "" : "s") + " (daily caps 300 / 40)"; $("useLine").hidden = false; } }).catch(() => {});
 // the home-screen app: works offline for the vault, and shows how to install when opened in the browser
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 if (!standalone && /iPhone|iPad|iPod/.test(navigator.userAgent)) $("instHint").hidden = false;
