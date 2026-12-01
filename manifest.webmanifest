@@ -3,7 +3,7 @@
   "short_name": "Code Vault",
   "description": "Your graded slabs: vault, AR in your hand, and live Scan & Check comps.",
   "id": "./",
-  "start_url": "./?app=1",
+  "start_url": "./case.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",

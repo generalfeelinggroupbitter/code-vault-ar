@@ -11,6 +11,8 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <meta name="theme-color" content="#000000">
+<script>/* the app opens on the display case; the case's home button comes back here with ?home */
+if (!location.search && (matchMedia("(display-mode: standalone)").matches || navigator.standalone === true)) location.replace("case.html");</script>
 <title>Code Vault</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
