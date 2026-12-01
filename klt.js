@@ -132,11 +132,17 @@ export function ransacSim(P, Q, thr = 2.5, iters = 80) {
 }
 
 // The tracker. Coordinates are in the working image (e.g. 360 px wide).
+function norm(g) {   // even out brightness and contrast, so a change of light or exposure doesn't break the flow
+  let m = 0, v = 0; const n = g.length; for (let i = 0; i < n; i += 4) m += g[i]; m /= Math.ceil(n / 4);
+  for (let i = 0; i < n; i += 4) { const d = g[i] - m; v += d * d; } const k = 50 / (Math.sqrt(v / Math.ceil(n / 4)) + 1e-3), o = new Float32Array(n);
+  for (let i = 0; i < n; i++) o[i] = (g[i] - m) * k + 128; return o;
+}
 export class SlabTracker {
   constructor() { this.prev = null; this.pts = []; this.ref = []; this.T = null; this.box = null; }
   start(g, w, h, box) {   // box: {cx, cy, w, h, ang} where the slab is now
+    g = norm(g);
     this.box = { ...box, ang: box.ang || 0 }; this.T = [1, 0, 0, 0]; this.prev = pyramid(g, w, h); this.w = w; this.h = h;
-    this.ref = []; this.pts = []; this.lost = 0; this.add(g, 110); return this.pts.length >= 8;
+    this.ref = []; this.pts = []; this.lost = 0; this.inner = 0.36; this.add(g, 110); this.inner = 0.44; this.n0 = this.pts.length; return this.pts.length >= 8;
   }
   quad() {   // the slab's corners now
     const b = this.box, c = Math.cos(b.ang), s = Math.sin(b.ang);
@@ -144,7 +150,7 @@ export class SlabTracker {
   }
   add(g, want) {   // new corners inside the slab (inner 88%), stored in reference coordinates
     const b = this.box, c = Math.cos(b.ang), s = Math.sin(b.ang), q = this.quad(), xs = q.map((p) => p[0]), ys = q.map((p) => p[1]);
-    const inv = this.inv(), inside = (x, y) => { const [rx, ry] = simApply(inv, x, y), dx = rx - b.cx, dy = ry - b.cy, u = dx * c + dy * s, v = -dx * s + dy * c; return Math.abs(u) < b.w * 0.44 && Math.abs(v) < b.h * 0.44; };
+    const inv = this.inv(), inside = (x, y) => { const [rx, ry] = simApply(inv, x, y), dx = rx - b.cx, dy = ry - b.cy, u = dx * c + dy * s, v = -dx * s + dy * c; return Math.abs(u) < b.w * this.inner && Math.abs(v) < b.h * this.inner; };
     const have = this.pts.map(([x, y]) => [x, y]);
     const fresh = corners(g, this.w, this.h, { x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) }, want, inside)
       .filter(([x, y]) => have.every(([hx, hy]) => Math.abs(hx - x) + Math.abs(hy - y) > 5)).slice(0, Math.max(0, want - have.length));
@@ -152,6 +158,7 @@ export class SlabTracker {
   }
   inv() { const [a, b, tx, ty] = this.T, d = a * a + b * b, ia = a / d, ib = -b / d; return [ia, ib, -(ia * tx - ib * ty), -(ib * tx + ia * ty)]; }
   update(g) {   // returns true while the slab is followed
+    g = norm(g);
     const cur = pyramid(g, this.w, this.h), flat = new Float32Array(this.pts.length * 2);
     this.pts.forEach(([x, y], i) => { flat[2 * i] = x; flat[2 * i + 1] = y; });
     const fw = lk(this.prev, cur, flat), bw = lk(cur, this.prev, fw);
@@ -163,10 +170,12 @@ export class SlabTracker {
     }
     this.prev = cur;
     const fit = Q.length >= 6 ? ransacSim(P, Q, 2.5) : null;
-    if (!fit || fit.inl.length < Math.max(6, Q.length * 0.45)) {
+    // too few of the slab's points agree any more (it left, or only background is left): lost
+    if (!fit || fit.inl.length < Math.max(6, Q.length * 0.45, this.n0 * 0.1)) {
       this.pts = Q; this.ref = P; if (++this.lost > 4) return false; return true;   // a few bad frames are tolerated
     }
     this.lost = 0; this.T = fit.T;
+    { const st = this.state(); if (st.cx < -st.w * 0.25 || st.cx > this.w + st.w * 0.25 || st.cy < -st.h * 0.25 || st.cy > this.h + st.h * 0.25) return false; }   // mostly out of the picture
     this.pts = fit.inl.map((k) => Q[k]); this.ref = fit.inl.map((k) => P[k]);
     if (this.pts.length < 60) this.add(g, 110);   // top up as points fall away
     return true;

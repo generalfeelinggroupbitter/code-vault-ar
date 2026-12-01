@@ -305,7 +305,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 <canvas id="gl" aria-label="Your slab. Drag to spin it."></canvas>
 
 <header class="top">
-  <div class="brand">Code <span>Vault</span> AR</div>
+  <div class="brand">Code <span>Vault</span></div>
   <div style="display:flex;gap:10px"><button class="iconbtn glass fitbtn" id="infoBtn" type="button" hidden aria-pressed="true">Pointers</button><button class="iconbtn glass fitbtn" id="fitBtn" type="button" hidden>Fit</button>
   <button class="iconbtn glass" id="camBtn" type="button" aria-label="Switch camera" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 1 5.2-2M15 13a3 3 0 0 1-5.2 2"/><path d="M14 9.5v1.7h-1.7M10 16.5v-1.7h1.7"/></svg></button></div>
 </header>
@@ -387,7 +387,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 </div>
 
 <script type="module">
-import { gray as kGray, SlabTracker } from "./klt.js?v=1";
+import { gray as kGray, SlabTracker } from "./klt.js?v=2";
 {
 const $ = (id) => document.getElementById(id);
 const MP = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14";
@@ -958,9 +958,11 @@ function kltTick() {
   if (!follow.klt.update(kG)) { follow.klt = null; follow.ok = false; follow.lostAt = performance.now(); return; }   // lost it: the finder below looks for it again
   const st = follow.klt.state();
   follow.cx = st.cx / k; follow.cy = st.cy / k; follow.h = st.h / k; follow.w = st.w / k; follow.ang = st.ang;
-  if (++follow.nChk % 12 === 0 && Math.abs(st.ang) < 0.35) {   // now and then: is it still the slab under the points (not the background)?
-    const t = follow.tpl || tplFor(follow.s), sc = t ? boxScore(t.b, { x: follow.cx - follow.w / 2, y: follow.cy - follow.h / 2, w: follow.w, h: follow.h }) : 1;
-    follow.bad = sc < 0.2 ? (follow.bad || 0) + 1 : 0; if (follow.bad >= 2) { follow.klt = null; follow.ok = false; follow.bad = 0; follow.lostAt = performance.now(); }
+  if (++follow.nChk % 6 === 0) {   // several times a second: is it still the slab under the points (not the background or your hand)?
+    const t = follow.tpl || tplFor(follow.s), sc = t ? boxScore(t.b, { x: follow.cx - follow.w / 2, y: follow.cy - follow.h / 2, w: follow.w, h: follow.h }, follow.ang) : 1;
+    if (follow.nChk === 6) follow.sc0 = sc;   // how well it matched right after locking on
+    const bar = Math.min(0.3, (follow.sc0 || 0.5) * 0.5);
+    follow.bad = sc < bar ? (follow.bad || 0) + 1 : 0; if (follow.bad >= 2) { follow.klt = null; follow.ok = false; follow.bad = 0; follow.lostAt = performance.now(); }
   }
 }
 async function trackTick(now) {
@@ -1000,9 +1002,11 @@ async function trackTick(now) {
   if (best.sc > 0.4) { follow.cx += (best.cx - follow.cx) * 0.6; follow.cy += (best.cy - follow.cy) * 0.6; follow.h += (best.h - follow.h) * 0.35; follow.miss = 0; }
   else if (++follow.miss > 12) follow.ok = false;
 }
-function boxScore(tb, b) {   // how much the picture inside box b looks like the slab's fingerprint (-1..1)
+function boxScore(tb, b, ang) {   // how much the picture inside box b (turned by ang) looks like the slab's fingerprint (-1..1)
   if (!tb || b.w < 8 || b.h < 8) return -1; const TW = 24, TH = 40, v = new Float32Array(TW * TH * 3);
-  fCv.width = TW; fCv.height = TH; fCtx.drawImage(video, b.x, b.y, b.w, b.h, 0, 0, TW, TH);
+  fCv.width = TW; fCv.height = TH;
+  if (ang) { fCtx.setTransform(TW / b.w, 0, 0, TH / b.h, TW / 2, TH / 2); fCtx.rotate(-ang); fCtx.drawImage(video, -(b.x + b.w / 2), -(b.y + b.h / 2)); fCtx.setTransform(1, 0, 0, 1, 0, 0); }
+  else fCtx.drawImage(video, b.x, b.y, b.w, b.h, 0, 0, TW, TH);
   return feats(fCtx.getImageData(0, 0, TW, TH).data, TW, 0, 0, TW, TH, v) ? dot3(v, tb) : -1;
 }
 function trackScreen() {   // the followed slab's box on screen
