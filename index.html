@@ -83,6 +83,10 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 /* Tilt mode: no camera, the slab floats in a dark showcase under a soft spotlight */
 body.tilt { background: radial-gradient(ellipse 70% 45% at 50% 30%, #262a35 0%, #0d0e13 60%, #000 100%); }
 body.tilt #cam, body.tilt #dots { display: none; }
+.fitbtn { width: auto; padding: 0 16px; border-radius: 999px; font: 800 13px Manrope, sans-serif; letter-spacing: .04em; }
+.fitbar { position: fixed; z-index: 6; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); max-width: 520px; margin: 0 auto; display: grid; gap: 8px; padding: 16px; border-radius: 18px; }
+.fitbar b { font-size: 16px; } .fitbar span { color: var(--muted); font-size: 13.5px; }
+body.fitting .bottom, body.fitting #pill { display: none; }
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .flash, .pill, .hint { transition: none; } .hint svg { animation: none; } }
 </style>
@@ -94,7 +98,8 @@ body.tilt #cam, body.tilt #dots { display: none; }
 
 <header class="top">
   <div class="brand">Code <span>Vault</span> AR</div>
-  <button class="iconbtn glass" id="camBtn" type="button" aria-label="Switch camera" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 1 5.2-2M15 13a3 3 0 0 1-5.2 2"/><path d="M14 9.5v1.7h-1.7M10 16.5v-1.7h1.7"/></svg></button>
+  <div style="display:flex;gap:10px"><button class="iconbtn glass fitbtn" id="fitBtn" type="button" hidden>Fit</button>
+  <button class="iconbtn glass" id="camBtn" type="button" aria-label="Switch camera" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 1 5.2-2M15 13a3 3 0 0 1-5.2 2"/><path d="M14 9.5v1.7h-1.7M10 16.5v-1.7h1.7"/></svg></button></div>
 </header>
 <div class="pill glass" id="pill" hidden><span class="dot"></span><span id="pillText">Lift your open palm to the camera</span></div>
 <div class="hint" id="hint" hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.8-2.4 6.5-5.8 6.5-2.4 0-3.9-1.1-5-3L4.2 13.6a1.5 1.5 0 0 1 2.5-1.6L8 14"/></svg></div>
@@ -107,6 +112,11 @@ body.tilt #cam, body.tilt #dots { display: none; }
   </div>
 </div>
 <div class="flash" id="flash"></div>
+<div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
+  <b>Fit it to your hand</b>
+  <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
+  <div class="row"><button class="btn ghost" id="fitReset" type="button">Reset</button><button class="btn" id="fitDone" type="button">Done</button></div>
+</div>
 <div class="toast" id="toast" hidden></div>
 
 <div class="start" id="start">
@@ -325,6 +335,16 @@ const QN = 16, quadGeo = new THREE.PlaneGeometry(1, 1, QN, QN), quadBase = quadG
 const quad = new THREE.Mesh(quadGeo, frontMat); quad.visible = false; quad.frustumCulled = false; scene.add(quad);
 let palm = null, palmRaw = null, tplMirror = false, palmSign = 1, lastH = null, quadVis = 0;
 let zRef = 0, twist = "flat", twistAt = 0, twistSign = 1, instantFlip = false, squeeze = 1;
+// How the slab sits on your hand. The default comes from your two photos (bigger, upright, over the knuckles);
+// "Fit" lets you fine-tune it once and it's remembered.
+const FIT_DEFAULT = { ox: 0.14, oy: 0.1, sc: 1.55, rot: -0.15 };
+let fit = { ...FIT_DEFAULT };
+try { const f = JSON.parse(localStorage.getItem("cvar.fit") || "null"); if (f && isFinite(f.sc)) fit = f; } catch (e) {}
+let fitting = false;
+function toTpl(x, y) {
+  const m = tplMirror ? -1 : 1, r = fit.rot * m, cr = Math.cos(r), sr = Math.sin(r), x0 = x * fit.sc, y0 = y * fit.sc;
+  return [x0 * cr - y0 * sr + fit.ox * m, x0 * sr + y0 * cr + fit.oy];
+}
 function trackPalm(lm, fresh) {
   const raw = [0, 1, 5, 17].map((i) => toScreen(lm[i].x, lm[i].y));
   const scale = Math.max(40, Math.hypot(raw[2][0] - raw[3][0], raw[2][1] - raw[3][1]));
@@ -374,13 +394,13 @@ function drawPinned(onHand) {
   for (let i = 0; i < pos.count; i++) {
     const bx = quadBase[i * 3], by = quadBase[i * 3 + 1];
     const xt = bx * sw * c * squeeze, yt = -by * sh;       // slab space: narrows as your wrist twists, and as it flips
-    const [sx, sy, w] = hApply(lastH, xt, yt); if (w <= 0.05) { ok = false; break; }
+    const tq = toTpl(xt, yt), [sx, sy, w] = hApply(lastH, tq[0], tq[1]); if (w <= 0.05) { ok = false; break; }
     out[i * 3] = sx; out[i * 3 + 1] = H - sy; out[i * 3 + 2] = 0;
   }
   if (!ok) return;
   pos.array.set(out); pos.needsUpdate = true;
   // foil: the slab's on-screen perspective tells the foil which way it is tilted
-  const P = (x, y) => hApply(lastH, x, y), L = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  const P = (x, y) => { const q = toTpl(x, y); return hApply(lastH, q[0], q[1]); }, L = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
   const tl = P(-sw / 2, -sh / 2), tr = P(sw / 2, -sh / 2), bl = P(-sw / 2, sh / 2), br = P(sw / 2, sh / 2);
   const lft = L(tl, bl), rgt = L(tr, br), top = L(tl, tr), bot = L(bl, br);
   mat.uniforms.tiltOff.value.set((1 - squeeze) * 3.2 * (handBack ? -1 : 1), 0);   // the foil shifts as the slab turns
@@ -505,7 +525,7 @@ $("go").addEventListener("click", async () => {
   try {
     if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw Object.assign(new Error(""), { name: "Insecure" });
     go.textContent = "Opening camera…"; await startCamera();
-    $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("hint").hidden = false;
+    $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("hint").hidden = false;
     setPill("Loading hand tracking…", false);
     requestAnimationFrame(loop);
     loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
@@ -616,9 +636,55 @@ function track(lm, wl) {
 
 /* ---------- Flip + drag to spin ---------- */
 $("flipBtn").addEventListener("click", () => { manual ^= 1; });
-canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, yaw: dragYaw }; canvas.setPointerCapture(e.pointerId); });
-canvas.addEventListener("pointermove", (e) => { if (drag) dragYaw = drag.yaw + (e.clientX - drag.x) * 0.012; });
+const fitPts = new Map(); let fitG = null;
+function fitGesture() {
+  const pts = [...fitPts.values()];
+  if (!pts.length) { fitG = null; return; }
+  const c = pts.reduce((a, q) => [a[0] + q[0] / pts.length, a[1] + q[1] / pts.length], [0, 0]);
+  const d = pts.length > 1 ? Math.hypot(pts[0][0] - pts[1][0], pts[0][1] - pts[1][1]) : 0;
+  const ang = pts.length > 1 ? Math.atan2(pts[1][1] - pts[0][1], pts[1][0] - pts[0][0]) : 0;
+  fitG = { c, d, ang, n: pts.length, fit: { ...fit } };
+}
+canvas.addEventListener("pointerdown", (e) => {
+  canvas.setPointerCapture(e.pointerId);
+  if (fitting) { fitPts.set(e.pointerId, [e.clientX, e.clientY]); fitGesture(); return; }
+  drag = { x: e.clientX, yaw: dragYaw };
+});
+canvas.addEventListener("pointermove", (e) => {
+  if (fitting) {
+    if (!fitPts.has(e.pointerId) || !fitG || !lastH) return;
+    fitPts.set(e.pointerId, [e.clientX, e.clientY]);
+    const pts = [...fitPts.values()], n = pts.length;
+    if (n !== fitG.n) { fitGesture(); return; }
+    const c = pts.reduce((a, q) => [a[0] + q[0] / n, a[1] + q[1] / n], [0, 0]);
+    // screen movement -> movement in the hand's own frame
+    const s = Math.hypot(lastH[0], lastH[3]), th = Math.atan2(lastH[3], lastH[0]), m = tplMirror ? -1 : 1;
+    const dx = c[0] - fitG.c[0], dy = c[1] - fitG.c[1];
+    const tx = (dx * Math.cos(-th) - dy * Math.sin(-th)) / s, ty = (dx * Math.sin(-th) + dy * Math.cos(-th)) / s;
+    fit.ox = fitG.fit.ox + tx * m; fit.oy = fitG.fit.oy + ty;
+    if (n > 1) {
+      const d = Math.hypot(pts[0][0] - pts[1][0], pts[0][1] - pts[1][1]), ang = Math.atan2(pts[1][1] - pts[0][1], pts[1][0] - pts[0][0]);
+      fit.sc = Math.max(0.5, Math.min(4, fitG.fit.sc * d / Math.max(1, fitG.d)));
+      fit.rot = fitG.fit.rot + (ang - fitG.ang) * m;
+    }
+    return;
+  }
+  if (drag) dragYaw = drag.yaw + (e.clientX - drag.x) * 0.012;
+});
+["pointerup", "pointercancel"].forEach((ev) => canvas.addEventListener(ev, (e) => { if (fitting) { fitPts.delete(e.pointerId); fitGesture(); } }));
+$("fitBtn").addEventListener("click", () => {
+  if (!lastH || performance.now() - handT.at > 400) { toast("Hold your hand up first, then tap Fit"); return; }
+  fitting = true; document.body.classList.add("fitting"); $("fitBar").hidden = false; video.pause();
+  flip = flipTarget = Math.round(flip / (2 * Math.PI)) * 2 * Math.PI; manual = 0; handBack = 0;   // show the front while fitting
+});
+$("fitReset").addEventListener("click", () => { fit = { ...FIT_DEFAULT }; });
+$("fitDone").addEventListener("click", () => {
+  fitting = false; fitPts.clear(); fitG = null; document.body.classList.remove("fitting"); $("fitBar").hidden = true;
+  try { localStorage.setItem("cvar.fit", JSON.stringify(fit)); } catch (e) {}
+  video.play().catch(() => {}); toast("Saved. It'll sit like this every time");
+});
 const endDrag = () => {
+  if (fitting) return;
   if (!drag) return; drag = null;
   const snapTo = Math.round((flipTarget + dragYaw) / Math.PI) * Math.PI; flip += dragYaw; dragYaw = 0; flipTarget = snapTo;
   shownSide = ((Math.round(snapTo / Math.PI) % 2) + 2) % 2; manual = shownSide ^ handBack;
@@ -632,7 +698,8 @@ let lastVT = -1, wasHand = false; const t0 = performance.now();
 function loop(now) {
   requestAnimationFrame(loop);
   const t = (now - t0) / 1000;
-  if (landmarker && video.readyState >= 2 && video.currentTime !== lastVT) {
+  if (fitting) handT.at = now;   // frozen on your hand while you fit it
+  else if (landmarker && video.readyState >= 2 && video.currentTime !== lastVT) {
     lastVT = video.currentTime;
     try {
       const r = landmarker.detectForVideo(video, now);
