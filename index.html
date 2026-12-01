@@ -256,6 +256,8 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .realbar[hidden] { display: none; }
 .realbar .dot { width: 9px; height: 9px; border-radius: 50%; background: #5ef2ff; flex: none; animation: blink 1.2s infinite; }
 .realbar.ok .dot { background: #63e29b; animation: none; }
+.realbar .torch { padding: 6px 8px; background: rgba(255,255,255,.14); color: #fff; } .realbar .torch svg { width: 16px; height: 16px; display: block; fill: currentColor; }
+.realbar .torch[aria-pressed="true"] { background: #ffd54a; color: #000; }
 .realbar #realText { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .realbar button { flex: none; border: 0; border-radius: 999px; padding: 8px 12px; background: var(--fg); color: #000; font: 800 12px Manrope, sans-serif; cursor: pointer; }
 .snapv { position: fixed; inset: 0; z-index: 6; background: #000; }
@@ -319,7 +321,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
   </div>
 </div>
 <div class="flash" id="flash"></div>
-<div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="realPick" type="button">Choose</button></div>
+<div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
   <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small><small class="srtip">Tip: on iPhone, tap a box and choose <b>Scan Text</b> to fill it with the camera.</small>
     <img class="srlabel" id="srLabel" alt="">
@@ -797,7 +799,8 @@ function setReal(on) {
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
-  if (stream && camHi !== on) startCamera().catch(() => {});
+  if (stream && camHi !== on) startCamera().then(torchUI).catch(() => {}); else torchUI();
+  unread = 0;
   if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Hold your slab in the frame · label at the top", false); autoTries = 0; loadScanner(); }
   else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
   try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {}
@@ -1220,7 +1223,9 @@ function sharpness(src, x, y, w, h) {   // how crisp the label area is (average 
   shCv.width = 220; shCv.height = Math.max(20, Math.round(220 * h / w)); shCtx.drawImage(src, x, y, w, h, 0, 0, shCv.width, shCv.height);
   const d = shCtx.getImageData(0, 0, shCv.width, shCv.height).data, W = shCv.width, H = shCv.height, g = new Float32Array(W * H);
   for (let i = 0; i < W * H; i++) g[i] = 0.3 * d[i * 4] + 0.59 * d[i * 4 + 1] + 0.11 * d[i * 4 + 2];
-  let s = 0; for (let y2 = 1; y2 < H - 1; y2++) for (let x2 = 1; x2 < W - 1; x2++) { const i = y2 * W + x2; s += Math.abs(4 * g[i] - g[i - 1] - g[i + 1] - g[i - W] - g[i + W]); }
+  let s = 0, sum = 0, hot = 0; for (let i = 0; i < W * H; i++) { sum += g[i]; if (g[i] > 248) hot++; }
+  for (let y2 = 1; y2 < H - 1; y2++) for (let x2 = 1; x2 < W - 1; x2++) { const i = y2 * W + x2; s += Math.abs(4 * g[i] - g[i - 1] - g[i + 1] - g[i - W] - g[i + W]); }
+  sharpness.mean = sum / (W * H); sharpness.glare = hot / (W * H);   // how bright the label is, and how much of it is blown out by reflections
   return s / ((W - 2) * (H - 2));
 }
 function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
@@ -1258,12 +1263,25 @@ async function readFrameLabel(full, status) {
   const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];   // the barcode is exact
   return { L, label, frame, box: b };
 }
+// the phone's light: on by itself when the label is too dark or can't be read, off again if it only causes glare
+let torchOn = false, torchAuto = false, unread = 0;
+function torchTrack() { const tr = stream && stream.getVideoTracks()[0]; try { const cp = tr && tr.getCapabilities ? tr.getCapabilities() : {}; return cp.torch ? tr : null; } catch (e) { return null; } }
+async function setTorch(on, auto) {
+  const tr = torchTrack(); if (!tr) return false;
+  try { await tr.applyConstraints({ advanced: [{ torch: !!on }] }); } catch (e) { return false; }
+  torchOn = !!on; torchAuto = !!(on && auto); $("torchBtn").setAttribute("aria-pressed", String(torchOn)); return true;
+}
+function torchUI() { $("torchBtn").hidden = !(realMode && torchTrack()); if (!realMode && torchOn) setTorch(false); }
+$("torchBtn").addEventListener("click", () => setTorch(!torchOn, false));
 async function autoScan(now) {
   if (!realMode || realId || snapping || autoBusy || now - autoT < 1200 || !video.videoWidth || video.readyState < 2) return;
   autoT = now; autoBusy = true;
   try {
     const b = videoBox(), lb = labelBox(b, video.videoWidth, video.videoHeight);
-    if (sharpness(video, lb.x, lb.y, lb.w, lb.h) < 5) { setRealText("Hold your slab in the frame · label at the top", false); return; }
+    const sh = sharpness(video, lb.x, lb.y, lb.w, lb.h), dark = sharpness.mean < 70;
+    if (dark && !torchOn) { if (await setTorch(true, true)) { setRealText("Too dark · light on", false); return; } }
+    if (torchOn && torchAuto && sharpness.glare > 0.12) { await setTorch(false); setRealText("Glare from the light · light off, tilt the slab a little", false); return; }
+    if (sh < 5) { setRealText(dark && !torchTrack() ? "Too dark to read · find more light" : "Hold your slab in the frame · label at the top", false); return; }
     setRealText("Reading the label…", false);
     const r = await readFrameLabel(false);
     if (!realMode || realId || snapping) return;
@@ -1271,7 +1289,10 @@ async function autoScan(now) {
     if (known || (L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 3 && (L.cert || L.vision))) {
       setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
       await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert } : { name: titleCase(L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : "")), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num }, { src: r.frame, box: r.box });
-    } else if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
+    } else {
+      if (++unread >= 2 && !torchOn && (await setTorch(true, true))) { unread = 0; setRealText("Couldn't read it · light on, trying again", false); return; }   // can't read the words: try with the light
+      if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
+    }
   } catch (e) {} finally { autoBusy = false; }
 }
 // tap ◯: read the label from this exact moment and let you confirm it
@@ -1281,6 +1302,7 @@ async function snapLive() {
   const sv = $("snapV"); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Reading the label…";
   try {
     while (autoBusy) await new Promise((r) => setTimeout(r, 60));
+    if (!torchOn) { const b = videoBox(); sharpness(video, b.x, b.y, b.w, b.h * 0.3); if (sharpness.mean < 80 && (await setTorch(true, true))) await new Promise((r) => setTimeout(r, 450)); }   // dark: light on before the photo
     const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; });
     if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
     if (!snapping) return; showReading(r.L, r.label);
@@ -1591,6 +1613,7 @@ async function startCamera() {
   const hi = realMode;   // Scan & Check needs a sharper picture to read the label
   stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: hi ? 1280 : 960 }, height: { ideal: hi ? 960 : 720 } }, audio: false });
   video.srcObject = stream; await video.play(); camHi = hi;
+  torchOn = torchAuto = false; $("torchBtn").setAttribute("aria-pressed", "false"); setTimeout(torchUI, 300);   // a new camera stream starts with the light off
   try { const tr = stream.getVideoTracks()[0], cp = tr.getCapabilities ? tr.getCapabilities() : {}; if (cp.focusMode && cp.focusMode.includes("continuous")) await tr.applyConstraints({ advanced: [{ focusMode: "continuous" }] }); } catch (e) {}
   video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
 }
