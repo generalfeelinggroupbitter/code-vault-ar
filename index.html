@@ -599,8 +599,8 @@ void main(){
       
     }
   }
-  if (pattern == 13 && holo > 0.0) {   // disco prints: the whole slab face gets contrast +100% and saturation +5% (the +50% dialled down by 30%)
-    float lu = dot(col, vec3(0.299, 0.587, 0.114)); vec3 c2 = mix(vec3(lu), col, 1.05); col = clamp((c2 - 0.5) * 2.0 + 0.5, 0.0, 1.0); }
+  if (pattern == 13 && holo > 0.0) {   // disco prints, whole slab face: contrast +50%, saturation x0.735 (30% under the last 1.05), brightness -12%
+    float lu = dot(col, vec3(0.299, 0.587, 0.114)); vec3 c2 = mix(vec3(lu), col, 0.735) * 0.88; col = clamp((c2 - 0.5) * 1.5 + 0.5, 0.0, 1.0); }
   float sp = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 40.0);
   col += vec3(1.0) * sp * 0.25;
   gl_FragColor = vec4(col, 1.0);
