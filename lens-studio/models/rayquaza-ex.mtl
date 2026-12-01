@@ -1,0 +1,9 @@
+newmtl front
+Kd 1 1 1
+map_Kd ../textures/rayquaza-ex-front.jpg
+newmtl back
+Kd 1 1 1
+map_Kd ../textures/rayquaza-ex-back.jpg
+newmtl edge
+Kd 0.92 0.95 1
+d 0.35
