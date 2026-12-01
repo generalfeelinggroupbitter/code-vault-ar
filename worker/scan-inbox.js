@@ -45,9 +45,14 @@ export default {
       if (saved && url.searchParams.get("fresh") !== "1") return new Response(saved, { headers: { ...cors, "content-type": "application/json" } });
       if (!env.ANTHROPIC_API_KEY) return json({ error: "no key" }, 500);
       if (await env.SCANS.get("lock:" + key)) return json({ pending: true });   // a check for this card is already running
-      { const cd = "checkn:" + new Date().toISOString().slice(0, 10), cn = parseInt((await env.SCANS.get(cd)) || "0"); if (cn >= 40) return json({ error: "daily limit" }, 429); await env.SCANS.put(cd, String(cn + 1), { expirationTtl: 172800 }); } await env.SCANS.put("lock:" + key, "1", { expirationTtl: 180 });
+      { const cd = "checkn:" + new Date().toISOString().slice(0, 10), cn = parseInt((await env.SCANS.get(cd)) || "0"); if (cn >= 40) return json({ error: "daily limit" }, 429); await env.SCANS.put(cd, String(cn + 1), { expirationTtl: 172800 }); } await env.SCANS.put("lock:" + key, "1", { expirationTtl: 300 });
       try {
-        const r = await research(env, p);
+        let r = await research(env, p, false);
+        const mine = (x) => String(x.g).toLowerCase().replace(/\s+/g, " ") === (p.grader + " " + p.grade).toLowerCase().trim();
+        if (!r.sales.some(mine)) {   // nothing in the scanned grade: one deeper look before giving up
+          const r2 = await research(env, p, true), seen = new Set(r.sales.map((x) => x.d + x.usd));
+          r = { ...r2, sales: [...r2.sales, ...r.sales.filter((x) => !seen.has(x.d + x.usd))].sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 20), story: r2.story.length ? r2.story : r.story, checked: [...new Set([...(r.checked || []), ...(r2.checked || [])])] };
+        }
         const body = JSON.stringify(r);
         await env.SCANS.put("res:" + key, body, { expirationTtl: r.sales && r.sales.length ? 604800 : 86400 });
         return new Response(body, { headers: { ...cors, "content-type": "application/json" } });
@@ -60,28 +65,34 @@ export default {
   },
 };
 
-async function research(env, p) {
+async function research(env, p, deep) {
   const grade = (p.grader + " " + p.grade).trim();
   const card = [p.year, p.name, p.num ? "#" + p.num : ""].filter(Boolean).join(" ");
+  const q = encodeURIComponent((card + " " + grade).replace(/#/g, "").trim());
   const prompt = `A collector just scanned a graded trading card slab (any game or sport). The card line below is copied from the slab label.
 Card: ${card}
 Grade: ${grade}${p.cert ? "\nCert: " + p.cert : ""}
 
-Find its recent SOLD prices. Search eBay sold listings (ebay.com, 130point.com), PSA auction prices realized, PriceCharting, Goldin, Heritage, Fanatics Collect and similar public sale records. Work out the exact card first (year, set, number, language, edition).
+Find its SOLD prices. Check every source below, and do not stop at the first one that comes up empty:
+1. eBay sold listings: web_fetch https://www.ebay.com/sch/i.html?_nkw=${q}&LH_Sold=1&LH_Complete=1&_sop=13 and also search eBay with other wordings.
+2. 130point (eBay sales including accepted best offers): web_fetch https://130point.com/sales/?search=${q}
+3. PSA auction prices realized on psacard.com/auctionprices (for PSA slabs), and the cert page if a cert is given.
+4. Alt, Goldin (sold), Heritage (auction archive), Fanatics Collect, PWCC, PriceCharting, Card Ladder, and collector forums or marketplaces that show completed sales.
+Search with several wordings: the set or promo name with the card number (for example "PR061"), the card name with the grade, the event or variant words, and the year. Work out the exact card first (year, set, number, language, edition) and ignore look-alike cards.
 Rules:
 - Only completed sales. No asking prices, no live bids, no "best offer accepted" sales unless the accepted price is shown.
 - Every sale must come from a page you actually saw, with that page's URL.
-- Focus on ${grade}; also include the nearest grades. Up to 12 sales, newest first, preferring the last 90 days; check eBay sold results and 130point first.
+- Focus on ${grade}; also include the nearest grades and, if graded sales are rare, ungraded ("Raw") sales. Up to 15 sales, newest first. Go back up to 3 years if recent sales are rare.
 - Never invent a sale. If you find none, return an empty list.
-Also give 2 to 4 short facts about the card's history (its background, not prices: when and how it was released or given out, the artist, what makes it special or rare), each from a page you saw.
+Also give 2 to 4 short facts about the card's history (its background, not prices), each from a page you saw, and list the sources you checked.
 Reply with ONLY a JSON object, no other text:
-{"card":"exact card name, set, number","sales":[{"d":"YYYY-MM-DD","g":"PSA 10","usd":1234.5,"v":"eBay","url":"https://..."}],"story":[["1999","one-sentence fact about the card"]],"note":"one short sentence on how sure you are"}`;
+{"card":"exact card name, set, number","sales":[{"d":"YYYY-MM-DD","g":"PSA 10","usd":1234.5,"v":"eBay","url":"https://..."}],"story":[["1999","one-sentence fact about the card"]],"checked":["eBay sold","130point"],"note":"one short sentence on how sure you are"}`;
   let messages = [{ role: "user", content: prompt }], msg = null;
-  for (let turn = 0; turn < 4; turn++) {
+  for (let turn = 0; turn < 6; turn++) {
     const res = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
       headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-      body: JSON.stringify({ model: MODEL, max_tokens: 12000, messages, tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 3 }, { type: "web_fetch_20250910", name: "web_fetch", max_uses: 2 }] }),
+      body: JSON.stringify({ model: MODEL, max_tokens: 12000, messages, tools: [{ type: "web_search_20250305", name: "web_search", max_uses: deep ? 8 : 5 }, { type: "web_fetch_20250910", name: "web_fetch", max_uses: deep ? 8 : 5 }] }),
     });
     msg = await res.json();
     if (!res.ok) throw new Error((msg.error && msg.error.message) || "API error " + res.status);
@@ -99,5 +110,5 @@ Reply with ONLY a JSON object, no other text:
     .filter((s) => s && /^\d{4}-\d{2}(-\d{2})?$/.test(String(s.d)) && +s.usd > 0 && /^https?:\/\//.test(String(s.url || "")))
     .slice(0, 20).map((s) => ({ d: String(s.d), g: String(s.g || grade).slice(0, 40), usd: Math.round(+s.usd * 100) / 100, v: String(s.v || "Sale").slice(0, 40), url: String(s.url).slice(0, 400) }));
   const dbg = sales.length ? undefined : { stop: msg.stop_reason, use: msg.usage && msg.usage.server_tool_use, tail: text.slice(-600) };
-  return { dbg, cert: p.cert, story: (Array.isArray(out.story) ? out.story : []).filter((x) => Array.isArray(x) && x.length >= 2).slice(0, 4).map((x) => [String(x[0]).slice(0, 20), String(x[1]).slice(0, 240)]), name: String(out.card || p.name).slice(0, 120), sales, note: String(out.note || "").slice(0, 300), source: "Claude web check · " + [...new Set(sales.map((s) => s.v))].join(" · "), asOf: new Date().toISOString().slice(0, 10) };
+  return { dbg, cert: p.cert, story: (Array.isArray(out.story) ? out.story : []).filter((x) => Array.isArray(x) && x.length >= 2).slice(0, 4).map((x) => [String(x[0]).slice(0, 20), String(x[1]).slice(0, 240)]), name: String(out.card || p.name).slice(0, 120), sales, checked: (Array.isArray(out.checked) ? out.checked : []).slice(0, 12).map((x) => String(x).slice(0, 40)), note: String(out.note || "").slice(0, 300), source: "Claude web check · " + [...new Set(sales.map((s) => s.v))].join(" · "), asOf: new Date().toISOString().slice(0, 10) };
 }
