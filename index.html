@@ -596,10 +596,11 @@ void main(){
       h3 = mix(h3, spectrum(phase) * 0.7, 0.25);
       float k = clamp(m * holo * (0.6 + 0.9 * light) * 0.8, 0.0, 1.5);
       col = 1.0 - (1.0 - col) * (1.0 - clamp(h3 * k * 0.75, 0.0, 1.0));   // screen: the foil glows over dark and light ink alike
-      if (pattern == 13) {   // disco prints: richer and punchier (saturation +50%, contrast +100%) where the foil is
-        float lu = dot(col, vec3(0.299, 0.587, 0.114)); vec3 c2 = mix(vec3(lu), col, 1.5); c2 = (c2 - 0.5) * 2.0 + 0.5; col = mix(col, clamp(c2, 0.0, 1.0), clamp(m, 0.0, 1.0)); }
+      
     }
   }
+  if (pattern == 13 && holo > 0.0) {   // disco prints: the whole slab face gets contrast +100% and saturation +5% (the +50% dialled down by 30%)
+    float lu = dot(col, vec3(0.299, 0.587, 0.114)); vec3 c2 = mix(vec3(lu), col, 1.05); col = clamp((c2 - 0.5) * 2.0 + 0.5, 0.0, 1.0); }
   float sp = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 40.0);
   col += vec3(1.0) * sp * 0.25;
   gl_FragColor = vec4(col, 1.0);
