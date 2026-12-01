@@ -1126,7 +1126,8 @@ $("srGo").addEventListener("click", async () => {
     const data = await marketFor(L);
     let s;
     if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
-    else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = true; renderInfo(s); watchScan(s, L); }
+    else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = true;
+      data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); }
     if (known && known.info) known.info.links = data.links;
     snapClose(); foundReal(s, "snap", null, null); if (!known) { infoTab = null; drawDetail(); }
     // follow the slab: after a moment, learn its look from the live camera inside the frame
@@ -1244,6 +1245,8 @@ function drawDetail() {
     if (data.note && !mk && !est) body.append(el("div", "note", data.note));
     if (data.links && data.links.length) body.append(el("div", "k", "Check the platforms · live"));
     (data.links || []).forEach(([t, u]) => { const a = el("a", "lk"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.append(el("span", "", t), el("span", "", "↗")); body.append(a); });
+    if (data.pending && data.ask) { const c = el("button", "lk", "COPY FOR CLAUDE"); c.type = "button";
+      c.addEventListener("click", async () => { try { await navigator.clipboard.writeText(data.ask); c.textContent = "COPIED · PASTE IT TO CLAUDE"; } catch (e) { prompt("Copy this and send it to Claude:", data.ask); } }); body.append(c); }
     if (data.addCert) { const b = el("button", "lk", "ADD TO MY VAULT"); b.type = "button"; b.addEventListener("click", () => openAdd(data.addCert === "-" ? "" : data.addCert, data.addName)); body.append(b); }
     const last = sales.filter((x) => !String(x.g).includes("·"))[0], lastMine = sales.find((x) => closeness(x.g, data) === 0);
     if (last) { const row = el("div", "row2");
