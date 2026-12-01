@@ -610,6 +610,16 @@ function spark(sales, me) {
 // the detail drawer, opened from a pointer
 const left = (iso) => { const ms = new Date(iso) - Date.now(); if (!(ms > 0)) return "ended"; const h = Math.floor(ms / 36e5), dd = Math.floor(h / 24); return dd ? dd + "d " + (h % 24) + "h" : h + "h " + Math.floor(ms % 36e5 / 6e4) + "m"; };
 const liveNow = (data) => (data.live || []).filter((x) => !x.ends || new Date(x.ends) > Date.now());
+// how close a sale/listing is to YOUR slab: same grader+grade = 0, then nearest grades, other graders, sister cards last
+const gkey = (g) => String(g).toLowerCase().replace(/\bau\b/, "authentic").trim();
+function closeness(g, data) {
+  const t = gkey(g), me = gkey(data.grader + " " + data.grade);
+  if (t === me) return 0;
+  if (t.includes("·")) return 99;
+  const a = gnum(t), b = gnum(data.grade), same = t.startsWith(String(data.grader).toLowerCase());
+  if (isNaN(a) || isNaN(b)) return same ? 5 : 6;
+  return Math.abs(a - b) + (same ? 0 : 0.5);
+}
 function drawDetail() {
   if (!infoTab || !infoData) { info.hidden = true; return; }
   const s = infoSlab, { data, live } = infoData, me = (data.grader + " " + data.grade).toLowerCase(), sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
@@ -630,7 +640,7 @@ function drawDetail() {
     else if (est) { body.append(el("div", "big", money(est.v))); const r = el("div", "rng", "Range " + money(est.lo) + " – " + money(est.hi)); const cf = el("span", "conf"); for (let i = 0; i < 3; i++) cf.append(el("b", i < est.conf ? "on" : "")); r.append(cf); body.append(r); }
     else body.append(el("div", "empty", sales.length ? "No sales in this grade yet, so no estimate." : "No public sales yet, so no estimate."));
     if (data.market && data.market.note) body.append(el("div", "note", data.market.note));
-    const last = sales.filter((x) => !String(x.g).includes("·"))[0], lastMine = sales.find((x) => x.g.toLowerCase() === me);
+    const last = sales.filter((x) => !String(x.g).includes("·"))[0], lastMine = sales.find((x) => closeness(x.g, data) === 0);
     if (last) { const row = el("div", "row2");
       const c1 = el("div", "cell"); c1.append(el("span", "k", "Last sale"), el("b", "", money(last.usd)), el("small", "", last.g + " · " + nice(last.d))); row.append(c1);
       const c2 = el("div", "cell"); c2.append(el("span", "k", "Last " + data.grader + " " + data.grade)); if (lastMine) c2.append(el("b", "", money(lastMine.usd)), el("small", "", nice(lastMine.d) + " · " + lastMine.v)); else c2.append(el("b", "", "—"), el("small", "", "none on record")); row.append(c2); body.append(row); }
@@ -643,7 +653,7 @@ function drawDetail() {
     else body.append(el("div", "empty", "No history on file for this slab yet."));
   } else if (infoTab === "live") {
     body.append(el("div", "k", "Live now · tap to open"));
-    lv.slice().sort((a, b) => (a.type === "Auction" ? -1 : 1) - (b.type === "Auction" ? -1 : 1)).forEach((x) => {
+    lv.slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.type === "Auction" ? -1 : 1) - (b.type === "Auction" ? -1 : 1)).forEach((x) => {
       const a = el("a", "lv" + (x.type === "Auction" ? " auc" : "")); a.href = x.url; a.target = "_blank"; a.rel = "noopener";
       const when = x.type === "Auction" ? "ends in " + left(x.ends) : x.type === "Upcoming auction" ? "starts in " + left(x.starts) : "buy now";
       const t = el("span"); t.append(el("em", "", x.type.toUpperCase()), document.createTextNode(" · " + x.g));
@@ -652,9 +662,12 @@ function drawDetail() {
     });
     body.append(el("div", "foot", "Listings checked " + nice(String(data.liveAsOf || "").slice(0, 10)) + ". Prices move; the listing page has the latest."));
   } else {
-    const top = sales.slice(0, 10); body.append(el("div", "k", top.length ? "Last " + top.length + " sales" : "Recent sales"));
-    if (top.length) { const ol = el("ol"); top.forEach((x) => { const li = el("li", x.g.toLowerCase() === me ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)), el("small", "", nice(x.d) + " · " + x.v)); ol.append(li); }); body.append(ol); }
-    else body.append(el("div", "empty", (data.market && data.market.note) || "No public sales on record yet."));
+    const row = (x) => { const li = el("li", closeness(x.g, data) === 0 ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)), el("small", "", nice(x.d) + " · " + x.v)); return li; };
+    const mineS = sales.filter((x) => closeness(x.g, data) === 0), near = sales.filter((x) => closeness(x.g, data) > 0).sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.d < b.d ? 1 : -1));
+    body.append(el("div", "k", "In your grade · " + (data.grader + " " + data.grade).trim()));
+    if (mineS.length) { const ol = el("ol"); mineS.slice(0, 10).forEach((x) => ol.append(row(x))); body.append(ol); }
+    else body.append(el("div", "empty", "No public sales in this exact grade yet." + (data.market && data.market.note ? " " + data.market.note : "")));
+    if (near.length) { body.append(el("div", "k", "Nearest grades")); const ol = el("ol"); near.slice(0, Math.max(3, 10 - mineS.length)).forEach((x) => ol.append(row(x))); body.append(ol); }
   }
   const f = el("div", "foot"); if (live) f.append(el("span", "live")); f.append(el("span", "", (live ? "LIVE · CardVolume" : "SRC · " + (data.source || "your vault")) + (data.asOf && !live ? " · " + nice(data.asOf) : ""))); info.append(f);
 }
@@ -669,16 +682,16 @@ function buildCallouts() {
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
   const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards
-  const mine = own.find((x) => x.g.toLowerCase() === me);
+  const mine = own.find((x) => closeness(x.g, data) === 0);
   if (mine) list.push({ side: 1, a: [0.46, 0.22], k: "Last " + data.grader + " " + data.grade, v: money(mine.usd), s: nice(mine.d) + " · " + mine.v, tab: "sales" });
-  else if (own[0]) list.push({ side: 1, a: [0.46, 0.22], k: "Last sale", v: money(own[0].usd), s: own[0].g + " · " + nice(own[0].d), tab: "sales" });
+  else if (own[0]) { const n = own.slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.d < b.d ? 1 : -1))[0]; list.push({ side: 1, a: [0.46, 0.22], k: "Nearest grade sold", v: money(n.usd), s: n.g + " · " + nice(n.d), tab: "sales" }); }
   const myPop = (data.pop || []).find(([g]) => g.toLowerCase() === me);
   if (myPop) { const higher = data.popHigher != null ? data.popHigher : data.pop.filter(([g]) => g.startsWith(data.grader) && gnum(g) > gnum(data.grade)).reduce((a, r) => a + r[1], 0); list.push({ side: -1, a: [-0.42, -0.4], k: "Pop " + data.grader + " " + data.grade, v: String(myPop[1]), s: higher ? higher + " graded higher" : "none graded higher", tab: "value" }); }
   else if (data.grader) list.push({ side: -1, a: [-0.42, -0.4], k: "Grade", v: (data.grader + " " + data.grade).trim(), s: data.cert ? "cert " + data.cert : "graded slab", tab: "value" });
   if (data.story && data.story.length) list.push({ side: -1, a: [-0.44, 0.12], k: "History", v: data.story[0][0], s: data.story[0][1], tab: "history", cls: "text" });
   const lv = liveNow(data), auc = lv.filter((x) => x.type === "Auction").sort((a, b) => new Date(a.ends) - new Date(b.ends))[0];
   if (auc) list.push({ side: -1, a: [-0.4, 0.38], k: /^Sister/.test(auc.g) ? "Sister auction" : "Live auction", v: money(auc.usd), s: auc.site + " · " + auc.g + " · " + left(auc.ends), tab: "live", cls: "live" });
-  else if (lv.length) { const forSale = lv.filter((x) => x.type === "Buy now"), cheap = (forSale.length ? forSale : lv).slice().sort((a, b) => a.usd - b.usd)[0]; list.push({ side: -1, a: [-0.4, 0.38], k: lv.some((x) => x.type === "Upcoming auction") ? "Auction soon" : "For sale now", v: lv.length + " listing" + (lv.length > 1 ? "s" : ""), s: "from " + money(cheap.usd) + " · " + cheap.site, tab: "live", cls: "shop" }); }
+  else if (lv.length) { const forSale = lv.filter((x) => x.type === "Buy now"), cheap = (forSale.length ? forSale : lv).slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || a.usd - b.usd)[0]; list.push({ side: -1, a: [-0.4, 0.38], k: lv.some((x) => x.type === "Upcoming auction") ? "Auction soon" : "For sale now", v: lv.length + " listing" + (lv.length > 1 ? "s" : ""), s: "from " + money(cheap.usd) + " · " + cheap.site, tab: "live", cls: "shop" }); }
   const ns = "http://www.w3.org/2000/svg";
   list.forEach((c, i) => {
     const n = el("button", "co" + (c.cls ? " " + c.cls : "")); n.type = "button"; n.append(el("i", "", c.k), el("b", "", c.v), el("small", "", c.s));
