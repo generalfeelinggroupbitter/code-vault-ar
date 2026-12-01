@@ -77,6 +77,12 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 .field input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: #000; color: var(--fg); font: 600 16px Manrope, sans-serif; }
 .row { display: flex; gap: 10px; }
 .row > * { flex: 1; }
+.choices { display: grid; gap: 10px; width: 100%; }
+.choices .btn { display: grid; gap: 3px; padding: 14px 20px; }
+.choices small { font: 600 12.5px Manrope, sans-serif; opacity: .65; }
+/* Tilt mode: no camera, the slab floats in a dark showcase under a soft spotlight */
+body.tilt { background: radial-gradient(ellipse 70% 45% at 50% 30%, #262a35 0%, #0d0e13 60%, #000 100%); }
+body.tilt #cam, body.tilt #dots { display: none; }
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .flash, .pill, .hint { transition: none; } .hint svg { animation: none; } }
 </style>
@@ -106,13 +112,11 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 <div class="start" id="start">
   <div class="box">
     <div class="pair"><img src="slabs/dark-charizard-back.jpg" alt=""><img src="slabs/dark-charizard-front.jpg" alt="Dark Charizard slab"></div>
-    <h1>Your slab, in your hand</h1>
-    <ol class="steps">
-      <li><b>1.</b> Tap <b>Start</b> and allow the camera.</li>
-      <li><b>2.</b> <b>Lift your open palm</b> to the camera. Your slab appears on it.</li>
-      <li><b>3.</b> Rotate your hand and the slab turns with it. <b>Flick your thumb</b> in toward your palm to flip it, like a real slab. Tap <b>Slabs</b> to pick any card from your vault.</li>
-    </ol>
-    <button class="btn" id="go" type="button">Start</button>
+    <h1>Show off your slabs</h1>
+    <div class="choices">
+      <button class="btn" id="goTilt" type="button">Tilt mode<small>Your phone is the slab. Tilt it to see the foil move</small></button>
+      <button class="btn ghost" id="go" type="button">In your hand<small>Camera AR: lift your palm and it appears on it</small></button>
+    </div>
     <p class="err" id="startErr" role="alert"></p>
   </div>
 </div>
@@ -406,6 +410,34 @@ $("go").addEventListener("click", async () => {
       : e.name === "NotFoundError" ? "No camera found on this device." : "Couldn't start the camera: " + (e.message || e.name);
   }
 });
+/* ---------- Tilt mode: your phone is the slab ---------- */
+let mode = "hand";
+const tiltS = { beta: null, gamma: null, b0: null, g0: null }, tE = new THREE.Euler();
+function onOrient(e) {
+  if (e.beta == null) return; tiltS.beta = e.beta; tiltS.gamma = e.gamma;
+  if (tiltS.b0 == null) { tiltS.b0 = e.beta; tiltS.g0 = e.gamma; }   // the way you first hold the phone is "straight"
+}
+// a quick sideways flick of the phone flips the slab
+function onMotion(e) {
+  const r = e.rotationRate; if (!r) return; const now = performance.now();
+  if (Math.abs(r.gamma || 0) > 320 && now - lastFlick > 800) { manual ^= 1; lastFlick = now; try { if (navigator.vibrate) navigator.vibrate(15); } catch (x) {} }
+}
+$("goTilt").addEventListener("click", () => {
+  mode = "tilt"; document.body.classList.add("tilt");
+  const asks = [];   // iPhone asks permission for motion; must be requested straight from the tap
+  try { if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission === "function") asks.push(DeviceOrientationEvent.requestPermission()); } catch (e) {}
+  try { if (window.DeviceMotionEvent && typeof DeviceMotionEvent.requestPermission === "function") asks.push(DeviceMotionEvent.requestPermission()); } catch (e) {}
+  Promise.allSettled(asks).then((rs) => {
+    if (rs.some((r) => r.status === "fulfilled" && r.value !== "granted")) toast("Motion is off. Drag the slab to turn it instead");
+  });
+  addEventListener("deviceorientation", onOrient); addEventListener("devicemotion", onMotion);
+  $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false;
+  setPill("Tilt your phone. Flick it sideways to flip", true);
+  setTimeout(() => { $("pill").style.opacity = "0"; }, 4500);
+  requestAnimationFrame(loop);
+});
+// double-tap the slab to make the current phone angle "straight" again
+canvas.addEventListener("dblclick", () => { if (mode === "tilt" && tiltS.beta != null) { tiltS.b0 = tiltS.beta; tiltS.g0 = tiltS.gamma; } });
 function setPill(text, ok) { $("pillText").textContent = text; $("pill").classList.toggle("ok", ok); }
 
 function toScreen(x, y) {
@@ -501,6 +533,16 @@ function loop(now) {
       else dctx.clearRect(0, 0, W, H);
     } catch (e) { /* skip this frame */ }
   }
+  if (mode === "tilt") {
+    // the slab counter-turns a little as you tilt, so the spotlight slides across the foil like on a real card
+    const k = Math.PI / 180, cl = (v, m) => Math.max(-m, Math.min(m, v));
+    const bx = tiltS.beta == null ? 0 : cl((tiltS.beta - tiltS.b0) * k * 0.7, 0.55);
+    const gy = tiltS.gamma == null ? 0 : cl((tiltS.gamma - tiltS.g0) * k * 0.7, 0.65);
+    const idle = tiltS.beta == null ? 1 : 0.35;   // a gentle sway, stronger when there's no motion sensor
+    tE.set(bx + 0.05 * idle * Math.sin(t * 0.8), gy + 0.12 * idle * Math.sin(t * 0.5), 0); handT.q.setFromEuler(tE);
+    const asp = mesh ? mesh.geometry.parameters.width : 0.6;
+    handT.size = Math.min(H * 0.6, (W * 0.78) / asp); handT.pos.set(W / 2, H * 0.53, 0); handT.at = now;
+  }
   const onHand = now - handT.at < 350;
   if (onHand !== wasHand && landmarker) {
     wasHand = onHand; $("hint").style.opacity = onHand ? "0" : "1";
@@ -541,8 +583,13 @@ $("snapBtn").addEventListener("click", async () => {
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
   const cw = canvas.width, ch = canvas.height, kk = cw / W, out = document.createElement("canvas"); out.width = cw; out.height = ch;
   const g = out.getContext("2d"), vw = video.videoWidth, vh = video.videoHeight, s = Math.max(W / vw, H / vh) * kk;
-  g.save(); if (facing === "user") { g.translate(cw, 0); g.scale(-1, 1); }
-  g.drawImage(video, (cw - vw * s) / 2, (ch - vh * s) / 2, vw * s, vh * s); g.restore();
+  if (mode === "tilt") {
+    const gr = g.createRadialGradient(cw / 2, ch * 0.3, 0, cw / 2, ch * 0.3, Math.max(cw, ch) * 0.75);
+    gr.addColorStop(0, "#262a35"); gr.addColorStop(0.6, "#0d0e13"); gr.addColorStop(1, "#000"); g.fillStyle = gr; g.fillRect(0, 0, cw, ch);
+  } else {
+    g.save(); if (facing === "user") { g.translate(cw, 0); g.scale(-1, 1); }
+    g.drawImage(video, (cw - vw * s) / 2, (ch - vh * s) / 2, vw * s, vh * s); g.restore();
+  }
   renderer.render(scene, cam3); g.drawImage(canvas, 0, 0);
   g.font = 14 * kk + "px Michroma, sans-serif"; g.fillStyle = "rgba(255,255,255,.85)"; g.textAlign = "right"; g.fillText("CODE VAULT", cw - 18 * kk, 30 * kk);
   const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.92)); if (!blob) return;
