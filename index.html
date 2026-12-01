@@ -1174,13 +1174,19 @@ function resumeCam() {   // coming back from the phone's camera: make sure the l
   setTimeout(() => { const tr = stream && stream.getVideoTracks()[0]; if (!tr || tr.readyState === "ended") startCamera().catch(() => {}); else if (video.paused) video.play().catch(() => {}); }, 300);
 }
 document.addEventListener("visibilitychange", () => { if (!document.hidden && stream) resumeCam(); });
-function vaultMatch(L) {   // a slab you already have: same cert (one misread digit allowed), or same grader, grade and card name
-  const c = String(L.cert || ""), g = String(L.grade || "").replace(/[^\d.]/g, "") || String(L.grade || "").toUpperCase(), words = String(L.name || "").toUpperCase().match(/[A-Z]{4,}/g) || [];
-  return slabs.find((x) => { const k = certOf(x); return c && k && k === c; })
-    || slabs.find((x) => { const k = certOf(x); if (!c || !k || k.length !== c.length) return false; let d = 0; for (let i = 0; i < k.length; i++) d += k[i] !== c[i]; return d <= 1; })
-    || slabs.find((x) => { const i = x.info || {}; if (!i.grader || String(i.grader).toUpperCase() !== String(L.grader || "").toUpperCase()) return false;
-      const gg = String(i.grade || "").replace(/[^\d.]/g, "") || String(i.grade || "").toUpperCase(); if (gg !== g) return false;
-      const nm = (x.name + " " + (x.sub || "")).toUpperCase(); return words.some((w) => !/POKEMON|PROMO|HOLO|JAPANESE|CARD/.test(w) && nm.includes(w)); }) || null;
+function vaultMatch(L) {   // a slab you already have. With a cert, only the cert decides (one misread digit allowed);
+  // without one, grader, grade and every distinctive word of the card name must agree, so "Rayquaza Selection" is never your "Rayquaza EX"
+  const c = String(L.cert || "").replace(/\D/g, "");
+  if (c.length >= 7) return slabs.find((x) => certOf(x) === c)
+    || slabs.find((x) => { const k = certOf(x); if (!k || k.length !== c.length) return false; let d = 0; for (let i = 0; i < k.length; i++) d += k[i] !== c[i]; return d <= 1; }) || null;
+  const gnorm = (g) => String(g || "").replace(/[^\d.]/g, "") || String(g || "").toUpperCase().trim();
+  const STOP = /^(POKEMON|PROMO|HOLO|JAPANESE|CARD|THE|AND|OF|PM|JPN|SET|GET|SUPER|RARE|NO|ED|EDITION|1ST)$/;
+  const words = (t) => new Set((String(t || "").toUpperCase().match(/[A-Z]{2,}/g) || []).filter((w) => !STOP.test(w)));
+  const mine = words(L.name); if (!mine.size) return null;
+  return slabs.find((x) => { const i = x.info || {};
+    if (String(i.grader || "").toUpperCase() !== String(L.grader || "").toUpperCase() || gnorm(i.grade) !== gnorm(L.grade)) return false;
+    const theirs = words(x.name + " " + (x.sub || "")), core = words(x.name);
+    return [...mine].every((w) => theirs.has(w)) && [...core].every((w) => mine.has(w)); }) || null;
 }
 async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {src, box} a camera frame showing the slab, to follow it at once
   const name = f.name.trim(), L = parseLabel(name + "\n" + f.grader + " " + f.grade);
@@ -1232,7 +1238,7 @@ async function visionRead(frame, b, vw, vh) {
 function visionL(o) {
   const L = parseLabel(""), g = String(o.grade || "").trim();
   Object.assign(L, { grader: String(o.grader || "").toUpperCase().trim(), grade: /auth|^au$/i.test(g) ? "AU" : g.replace(/^[A-Z\/\- ]*?(?=(pristine\s*)?\d)/i, "").trim(), cert: String(o.cert || "").replace(/\D/g, ""),
-    name: String(o.name || "").toUpperCase().trim(), year: String(o.year || "").replace(/\D/g, "").slice(0, 4), num: String(o.num || "").replace(/^#/, "").trim(),
+    name: String(o.name || "").toUpperCase().trim(), year: String(o.year || "").replace(/\D/g, "").slice(0, 4), num: String(o.num || "").replace(/^#/, "").trim(), set: String(o.set || "").trim(),
     text: [o.year, o.set, o.name, o.num].filter(Boolean).join(" ").toUpperCase(), vision: true });
   return L;
 }
@@ -1264,7 +1270,7 @@ async function autoScan(now) {
     const L = r.L, known = vaultMatch(L);
     if (known || (L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 3 && (L.cert || L.vision))) {
       setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
-      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert } : { name: titleCase(L.name), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num }, { src: r.frame, box: r.box });
+      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert } : { name: titleCase(L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : "")), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num }, { src: r.frame, box: r.box });
     } else if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
   } catch (e) {} finally { autoBusy = false; }
 }
