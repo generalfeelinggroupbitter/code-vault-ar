@@ -443,7 +443,7 @@ function track(lm, wl) {
   handT.q.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), keep - roll));
   const span = Math.hypot(S5[0] - S17[0], S5[1] - S17[1]);
   const slabH = Math.max(span, palmLen * 0.85) * 1.8;               // a real slab is about 1.8x your knuckle width tall
-  const ux = -Math.sin(-keep), uy = -Math.cos(keep);                 // the slab's up, on screen
+  const ux = -Math.sin(keep), uy = -Math.cos(keep);                 // the slab's up, on screen
   let rx = Math.cos(keep), ry = Math.sin(-keep);                     // the slab's across, on screen
   const T2 = toScreen(lm[2].x, lm[2].y), mx = (S5[0] + S17[0]) / 2, my = (S5[1] + S17[1]) / 2;
   if ((T2[0] - mx) * rx + (T2[1] - my) * ry < 0) { rx = -rx; ry = -ry; }   // its face spans from your fingers toward your thumb
