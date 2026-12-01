@@ -282,7 +282,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 </div>
 <div class="flash" id="flash"></div>
 <div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="realPick" type="button">Choose</button></div>
-<div class="rframe" id="rFrame" hidden><span id="rFrameText">Hold your slab here</span></div>
+<div class="rframe" id="rFrame" hidden><span id="rFrameText">Fill the frame with your slab</span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
@@ -581,8 +581,8 @@ function drawPinned(onHand) {
     const Hm = similarity(tp, palm); if (Hm) lastH = Hm;
   }
   const tracked = !!lastH && quadVis > 0.04 && (realMode || !!frontMat.uniforms.map.value);
-  quad.visible = tracked && !realMode; showFrame(realMode && !tracked);
-  if (!tracked) { glow.material.opacity = 0; if (realMode) placeFrame(); else placeInfo(null, null, 0); return; }
+  quad.visible = tracked && !realMode; showFrame(realMode && (!tracked || !realId));
+  if (!tracked || (realMode && !realId)) { glow.material.opacity = 0; if (realMode) placeFrame(); else placeInfo(null, null, 0); return; }
   const c = realMode ? 1 : Math.cos(flip + dragYaw), showBack = c < 0;   // only a pinch or the Flip button turns it over
   const mat = showBack ? backMat : frontMat; quad.material = mat; mat.uniforms.flipU.value = c < 0 ? 1 : 0;
   const img = !realMode && frontMat.uniforms.map.value ? frontMat.uniforms.map.value.image : null, asp = img ? img.width / img.height : 0.62;   // a real graded slab is about 0.62 wide to tall
@@ -723,18 +723,24 @@ $("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; 
 /* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
 let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
 const scanCv = document.createElement("canvas");
-function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Hold your slab here"; }
+function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Fill the frame with your slab"; }
 function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
-function placeFrame() {   // no hand in view: pointers anchor to a guide frame in the middle of the screen
-  const fw = Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * 0.44, f = $("rFrame");
-  f.style.cssText = `left:${cx - fw / 2}px;top:${cy - fh / 2}px;width:${fw}px;height:${fh}px`;
-  placeInfo((fx, fy) => [cx + fx * fw, cy + fy * fh], [cx - fw / 2, cx + fw / 2, cy - fh / 2, cy + fh / 2], realId ? 1 : 0);
+function frameBox() {   // the guide frame: bigger while scanning so the slab fills more of the camera picture
+  const big = !realId, fw = big ? Math.min(W * 0.64, H * 0.52 * 0.62) : Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * (big ? 0.46 : 0.44);
+  return { fw, fh, cx, cy, x: cx - fw / 2, y: cy - fh / 2 };
+}
+function placeFrame() {   // no hand in view (or still scanning): pointers anchor to the guide frame
+  const { fw, fh, cx, cy, x, y } = frameBox(), f = $("rFrame");
+  f.style.cssText = `left:${x}px;top:${y}px;width:${fw}px;height:${fh}px`;
+  placeInfo((fx, fy) => [cx + fx * fw, cy + fy * fh], [x, x + fw, y, y + fh], realId ? 1 : 0);
 }
 function setReal(on) {
   realMode = on; realId = null; document.body.classList.toggle("real", on);
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
-  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Scanning… show the label's barcode", false); loadScanner(); }
+  lookBest = null; lookRun = 0;
+  if (stream && camHi !== on) startCamera().catch(() => {});
+  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Fill the frame with your slab", false); loadScanner(); slabs.forEach(slabSig); }
   else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
   try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {}
 }
@@ -746,23 +752,59 @@ function loadScanner() {
   return (scanLoading = (async () => {
     if ("BarcodeDetector" in window) { try { const f = await BarcodeDetector.getSupportedFormats(); if (f.includes("code_128")) { bd = new BarcodeDetector({ formats: ["code_128", "code_39", "qr_code", "data_matrix"].filter((x) => f.includes(x)) }); return; } } catch (e) {} }
     await new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = "https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js"; sc.onload = res; sc.onerror = rej; document.head.append(sc); }).catch(() => {});
-    const Z = window.ZXing; if (!Z) { if (realMode) setRealText("Scanner offline · tap Choose", false); return; }
+    const Z = window.ZXing; if (!Z) return;   // the photo match still works without it
     const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.CODE_128, Z.BarcodeFormat.CODE_39, Z.BarcodeFormat.QR_CODE]); hints.set(Z.DecodeHintType.TRY_HARDER, true);
     const r = new Z.MultiFormatReader(); r.setHints(hints); zx = { Z, r };
   })());
 }
+// Two ways to recognise the slab you hold: read the barcode on its label, or match the picture against your vault's photos
+const SW = 12, SH = 20, sigs = new Map(), sigCv = document.createElement("canvas"); sigCv.width = SW; sigCv.height = SH;
+const sigCtx = sigCv.getContext("2d", { willReadFrequently: true });
+function sigOf(src, sx, sy, sw, sh, flip) {   // a small colour fingerprint of the slab, evened out for lighting
+  sigCtx.setTransform(flip ? -1 : 1, 0, 0, 1, flip ? SW : 0, 0); sigCtx.drawImage(src, sx, sy, sw, sh, 0, 0, SW, SH); sigCtx.setTransform(1, 0, 0, 1, 0, 0);
+  const d = sigCtx.getImageData(0, 0, SW, SH).data, n = SW * SH, out = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { const r = d[i * 4], g = d[i * 4 + 1], b = d[i * 4 + 2]; out[i] = 0.3 * r + 0.59 * g + 0.11 * b; out[n + i] = r - g; out[2 * n + i] = (r + g) / 2 - b; }
+  for (let c = 0; c < 3; c++) { let m = 0, v = 0; for (let i = 0; i < n; i++) m += out[c * n + i]; m /= n; for (let i = 0; i < n; i++) { const x = (out[c * n + i] -= m); v += x * x; } v = Math.sqrt(v) || 1; for (let i = 0; i < n; i++) out[c * n + i] /= v; }
+  return out;
+}
+const ncc = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return (s / 3); };
+function slabSig(s) {
+  if (sigs.has(s.id)) return sigs.get(s.id); sigs.set(s.id, null);
+  const im = new Image(); im.crossOrigin = "anonymous"; im.onload = () => { try { sigs.set(s.id, sigOf(im, 0, 0, im.naturalWidth, im.naturalHeight)); } catch (e) {} }; im.src = urlOf(s, "front");
+  return null;
+}
+let lookBest = null, lookRun = 0, scanFlip = 0;
+const regionCv = document.createElement("canvas");
+function videoBox() {   // the guide frame, in camera-picture pixels
+  const vw = video.videoWidth, vh = video.videoHeight, sc = Math.max(W / vw, H / vh), ox = (W - vw * sc) / 2, oy = (H - vh * sc) / 2, f = frameBox();
+  let x = (f.x - ox) / sc; const y = (f.y - oy) / sc, w = f.fw / sc, h = f.fh / sc; if (facing === "user") x = vw - x - w;
+  return { x, y, w, h };
+}
+function lookMatch() {
+  const b = videoBox(), cands = slabs.filter((s) => !String(s.id).startsWith("cert-")).map((s) => [s, slabSig(s)]).filter((x) => x[1]); if (!cands.length) return;
+  // try the frame a little bigger, smaller and shifted: people never line it up exactly
+  const tries = []; for (const k of [0.88, 1, 1.14]) for (const dx of [-0.07, 0, 0.07]) for (const dy of [-0.05, 0, 0.05]) { const w = b.w * k, h = b.h * k; tries.push(sigOf(video, b.x + b.w / 2 - w / 2 + dx * b.w, b.y + b.h / 2 - h / 2 + dy * b.h, w, h, facing === "user")); }
+  const scores = cands.map(([s, g]) => [s, Math.max(...tries.map((t) => ncc(t, g)))]).sort((p, q) => q[1] - p[1]);
+  const [top, sc] = scores[0], second = scores[1] ? scores[1][1] : 0;
+  if (sc > 0.58 && sc - second > 0.07) { lookRun = lookBest === top.id ? lookRun + 1 : 1; lookBest = top.id; } else { lookRun = 0; lookBest = null; }
+  if (lookRun >= 2) { selectSlab(top.id); foundReal(top, "look"); }
+  else if (lookRun === 1) setRealText("Looks like " + top.name + "… hold still", false);
+}
 async function scanTick(now) {
-  if (!realMode || realId || scanBusy || now - scanT < 600 || video.readyState < 2 || (!bd && !zx)) return;
+  if (!realMode || realId || scanBusy || now - scanT < 450 || video.readyState < 2 || !video.videoWidth) return;
   scanT = now; scanBusy = true;
   try {
-    const vw = video.videoWidth, vh = video.videoHeight; if (!vw) return;
-    // the middle of the frame at full resolution: the label's barcode is small, so don't shrink it
-    const cw = Math.min(vw, Math.max(640, vw * 0.8)), ch = Math.min(vh, Math.max(480, vh * 0.8)), k = Math.min(1, 1280 / cw);
-    scanCv.width = cw * k | 0; scanCv.height = ch * k | 0;
-    const g = scanCv.getContext("2d", { willReadFrequently: true }); g.drawImage(video, (vw - cw) / 2, (vh - ch) / 2, cw, ch, 0, 0, scanCv.width, scanCv.height);
+    try { lookMatch(); } catch (e) { /* camera frame not readable yet */ }
+    if (realId || (!bd && !zx)) return;
+    // the barcode is on the label at the top of the slab: crop there at full camera resolution and enlarge it, or try the whole slab
+    const b = videoBox(), label = (scanFlip ^= 1) === 1, rx = Math.max(0, b.x - b.w * 0.08), rw = Math.min(video.videoWidth - rx, b.w * 1.16);
+    const ry = Math.max(0, label ? b.y - b.h * 0.06 : b.y - b.h * 0.05), rh = Math.min(video.videoHeight - ry, label ? b.h * 0.36 : b.h * 1.1);
+    const k = label ? Math.min(3, 1400 / rw) : Math.min(1.5, 1100 / rw);
+    regionCv.width = Math.max(1, rw * k | 0); regionCv.height = Math.max(1, rh * k | 0);
+    const g = regionCv.getContext("2d", { willReadFrequently: true }); g.imageSmoothingQuality = "high"; g.drawImage(video, rx, ry, rw, rh, 0, 0, regionCv.width, regionCv.height);
     let txt = null;
-    if (bd) { const r = await bd.detect(scanCv); if (r.length) txt = r.map((x) => x.rawValue).join(" "); }
-    else { try { txt = zx.r.decode(new zx.Z.BinaryBitmap(new zx.Z.HybridBinarizer(new zx.Z.HTMLCanvasElementLuminanceSource(scanCv)))).getText(); } catch (e) { /* no code in this frame */ } }
+    if (bd) { const r = await bd.detect(regionCv); if (r.length) txt = r.map((x) => x.rawValue).join(" "); }
+    else { try { txt = zx.r.decode(new zx.Z.BinaryBitmap(new zx.Z.HybridBinarizer(new zx.Z.HTMLCanvasElementLuminanceSource(regionCv)))).getText(); } catch (e) { /* no code in this frame */ } }
     if (txt && realMode && !realId) onCode(txt);
   } catch (e) {} finally { scanBusy = false; }
 }
@@ -780,7 +822,7 @@ function onCode(txt) {
 if (location.hostname === "localhost") window.__cvScan = onCode;   // local testing only
 function foundReal(s, how) {
   realId = s.id; const d = s.info || {};
-  const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Matched " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
+  const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
   if (!coOn) setPointers(true, true);
   try { if (navigator.vibrate) navigator.vibrate(how === "scan" ? [25, 40, 25] : 12); } catch (e) {}
 }
@@ -1063,11 +1105,13 @@ $("addSave").addEventListener("click", async () => {
 });
 
 /* ---------- Camera + hand tracking ---------- */
-let landmarker = null, stream = null, facing = "environment";
+let landmarker = null, stream = null, facing = "environment", camHi = false;
 async function startCamera() {
   if (stream) stream.getTracks().forEach((t) => t.stop());
-  stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: 960 }, height: { ideal: 720 } }, audio: false });
-  video.srcObject = stream; await video.play();
+  const hi = realMode;   // Scan & Check needs a sharper picture to read the label
+  stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: hi ? 1920 : 960 }, height: { ideal: hi ? 1440 : 720 } }, audio: false });
+  video.srcObject = stream; await video.play(); camHi = hi;
+  try { const tr = stream.getVideoTracks()[0], cp = tr.getCapabilities ? tr.getCapabilities() : {}; if (cp.focusMode && cp.focusMode.includes("continuous")) await tr.applyConstraints({ advanced: [{ focusMode: "continuous" }] }); } catch (e) {}
   video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
 }
 async function loadModel() {
