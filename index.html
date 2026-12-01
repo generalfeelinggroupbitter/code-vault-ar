@@ -246,6 +246,24 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .realbar.ok .dot { background: #63e29b; animation: none; }
 .realbar #realText { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .realbar button { flex: none; border: 0; border-radius: 999px; padding: 8px 12px; background: var(--fg); color: #000; font: 800 12px Manrope, sans-serif; cursor: pointer; }
+.snapv { position: fixed; inset: 0; z-index: 6; background: #000; }
+.snapv[hidden] { display: none; }
+.snapv canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.snapv canvas.mirror { transform: scaleX(-1); }
+.snapv .scanline { position: absolute; left: 0; right: 0; top: 0; height: 3px; z-index: 1; background: #5ef2ff; box-shadow: 0 0 18px 4px rgba(94,242,255,.6); animation: snapsweep 1.4s ease-in-out infinite alternate; }
+.snapv.done .scanline { display: none; }
+@keyframes snapsweep { from { top: 8%; } to { top: 88%; } }
+.snapv .hit { position: absolute; z-index: 1; border: 2px solid #63e29b; border-radius: 10px; box-shadow: 0 0 0 9999px rgba(0,0,0,.45), 0 0 20px rgba(99,226,155,.6); }
+.snapstat { position: absolute; z-index: 2; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 64px); transform: translateX(-50%); padding: 10px 16px; border-radius: 999px; font: 700 13.5px Manrope, sans-serif; white-space: nowrap; }
+.snapres { position: absolute; z-index: 2; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); max-width: 520px; margin: 0 auto; padding: 16px; border-radius: 20px; display: grid; gap: 10px; }
+.snapres[hidden] { display: none; }
+.snapres b { font-size: 16px; } .snapres small { color: var(--muted); font-size: 12.5px; margin-top: -6px; }
+.srlist { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.srlist button { display: grid; gap: 3px; padding: 6px; border-radius: 12px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.05); color: var(--fg); font: 700 11px/1.25 Manrope, sans-serif; text-align: left; cursor: pointer; }
+.srlist button:first-child { border-color: #63e29b; }
+.srlist img { width: 100%; aspect-ratio: .62; object-fit: contain; border-radius: 6px; background: #0b0d12; }
+.srlist i { font: 600 10px "JetBrains Mono", monospace; font-style: normal; color: var(--muted); }
+.snapres .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .rframe { position: fixed; z-index: 2; pointer-events: none; border-radius: 12px; --c: rgba(94,242,255,.9);
   background: linear-gradient(var(--c),var(--c)) 0 0/22px 2px, linear-gradient(var(--c),var(--c)) 0 0/2px 22px, linear-gradient(var(--c),var(--c)) 100% 0/22px 2px, linear-gradient(var(--c),var(--c)) 100% 0/2px 22px,
   linear-gradient(var(--c),var(--c)) 0 100%/22px 2px, linear-gradient(var(--c),var(--c)) 0 100%/2px 22px, linear-gradient(var(--c),var(--c)) 100% 100%/22px 2px, linear-gradient(var(--c),var(--c)) 100% 100%/2px 22px; background-repeat: no-repeat; }
@@ -282,6 +300,10 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 </div>
 <div class="flash" id="flash"></div>
 <div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="realPick" type="button">Choose</button></div>
+<div class="snapv" id="snapV" hidden><div class="scanline"></div>
+  <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Is this your slab?</b><small id="srSub"></small><div class="srlist" id="srList"></div>
+    <div class="row"><button class="btn ghost" id="srRetake" type="button">Retake</button><button class="btn ghost" id="srChoose" type="button">Choose from vault</button></div></div>
+  <div class="snapstat glass" id="snapStat">Analysing your photo…</div></div>
 <div class="rframe" id="rFrame" hidden><span id="rFrameText">Fill the frame with your slab</span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
@@ -575,6 +597,11 @@ function trackPalm(lm, fresh) {
 }
 function drawPinned(onHand) {
   quadVis += ((onHand ? 1 : 0) - quadVis) * (onHand ? 0.25 : 0.15);
+  if (realMode) { quad.visible = false; glow.material.opacity = 0;
+    if (realId && follow && follow.ok) { const b = trackScreen(), f = $("rFrame"); showFrame(true); f.classList.add("ok"); f.style.cssText = `left:${b.cx - b.w / 2}px;top:${b.cy - b.h / 2}px;width:${b.w}px;height:${b.h}px`;
+      placeInfo((fx, fy) => [b.cx + fx * b.w, b.cy + fy * b.h], [b.cx - b.w / 2, b.cx + b.w / 2, b.cy - b.h / 2, b.cy + b.h / 2], 1); }
+    else { showFrame(true); placeFrame(); }
+    return; }
   if (onHand && palm) {
     emir = tplMirror !== palmRev;
     const tp = emir ? TPLN.map(([x, y]) => [-x, y]) : TPLN;
@@ -738,9 +765,9 @@ function setReal(on) {
   realMode = on; realId = null; document.body.classList.toggle("real", on);
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
-  lookBest = null; lookRun = 0;
+  lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
   if (stream && camHi !== on) startCamera().catch(() => {});
-  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Fill the frame with your slab", false); loadScanner(); slabs.forEach(slabSig); }
+  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Fill the frame, or tap ◯ to snap & check", false); loadScanner(); slabs.forEach(slabSig); slabs.forEach(tplFor); }
   else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
   try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {}
 }
@@ -787,7 +814,7 @@ function lookMatch() {
   const scores = cands.map(([s, g]) => [s, Math.max(...tries.map((t) => ncc(t, g)))]).sort((p, q) => q[1] - p[1]);
   const [top, sc] = scores[0], second = scores[1] ? scores[1][1] : 0;
   if (sc > 0.58 && sc - second > 0.07) { lookRun = lookBest === top.id ? lookRun + 1 : 1; lookBest = top.id; } else { lookRun = 0; lookBest = null; }
-  if (lookRun >= 2) { selectSlab(top.id); foundReal(top, "look"); }
+  if (lookRun >= 2) { selectSlab(top.id); const vb = videoBox(); foundReal(top, "look", { cx: vb.x + vb.w / 2, cy: vb.y + vb.h / 2, h: vb.h }); }
   else if (lookRun === 1) setRealText("Looks like " + top.name + "… hold still", false);
 }
 async function scanTick(now) {
@@ -819,10 +846,126 @@ function onCode(txt) {
   realId = tmp.id; renderInfo(tmp); infoTab = "value"; drawDetail(); setRealText("Cert " + n + " · not in your vault yet", true);
   try { if (navigator.vibrate) navigator.vibrate([20, 40, 20]); } catch (e) {}
 }
-if (location.hostname === "localhost") window.__cvScan = onCode;   // local testing only
-function foundReal(s, how) {
-  realId = s.id; const d = s.info || {};
-  const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
+// Picture matching: each vault slab becomes a small colour fingerprint; the camera picture is searched for it at many sizes
+const fCv = document.createElement("canvas"), fCtx = fCv.getContext("2d", { willReadFrequently: true });
+function feats(d, stride, x0, y0, tw, th, out) {   // brightness + two colour channels, each evened out for lighting
+  const n = tw * th; let i = 0;
+  for (let y = 0; y < th; y++) { let o = ((y0 + y) * stride + x0) * 4; for (let x = 0; x < tw; x++, i++, o += 4) { const r = d[o], g = d[o + 1], b = d[o + 2]; out[i] = 0.3 * r + 0.59 * g + 0.11 * b; out[n + i] = r - g; out[2 * n + i] = (r + g) * 0.5 - b; } }
+  let flat = 0;
+  for (let c = 0; c < 3; c++) { const a = c * n; let m = 0, v = 0; for (let j = 0; j < n; j++) m += out[a + j]; m /= n; for (let j = 0; j < n; j++) { const q = (out[a + j] -= m); v += q * q; } if (c === 0 && v < n * 25) flat = 1; v = 1 / (Math.sqrt(v) || 1); for (let j = 0; j < n; j++) out[a + j] *= v; }
+  return !flat;
+}
+const dot3 = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s / 3; };
+const tpls = new Map();
+function tplFor(s) {   // {a: 12x20 fingerprint for finding, b: 24x40 for following}
+  if (tpls.has(s.id)) return tpls.get(s.id); tpls.set(s.id, null);
+  const src = urlOf(s, "front"); if (!src) return null;
+  const im = new Image(); im.onload = () => { try { const mk = (tw, th) => { fCv.width = tw; fCv.height = th; fCtx.drawImage(im, 0, 0, tw, th); const o = new Float32Array(tw * th * 3); feats(fCtx.getImageData(0, 0, tw, th).data, tw, 0, 0, tw, th, o); return o; }; tpls.set(s.id, { a: mk(12, 20), b: mk(24, 40) }); } catch (e) {} }; im.src = src;
+  return null;
+}
+const pause = () => new Promise((r) => setTimeout(r, 0));
+// search a picture for any of the slabs; returns each slab's best score and where it was (in picture pixels)
+async function findSlabs(src, sw, sh, cands, fracs, angles) {
+  const TW = 12, TH = 20, v = new Float32Array(TW * TH * 3), best = cands.map((c) => ({ s: c.s, score: -1, cx: 0, cy: 0, h: 0 }));
+  for (const frac of fracs) {
+    const k = TH / (frac * sh), w = Math.max(TW, Math.round(sw * k)), h = Math.max(TH, Math.round(sh * k));
+    for (const ang of angles) {
+      fCv.width = w; fCv.height = h; fCtx.setTransform(1, 0, 0, 1, 0, 0); fCtx.fillStyle = "#777"; fCtx.fillRect(0, 0, w, h);
+      fCtx.translate(w / 2, h / 2); fCtx.rotate(ang); fCtx.drawImage(src, -w / 2, -h / 2, w, h); fCtx.setTransform(1, 0, 0, 1, 0, 0);
+      const d = fCtx.getImageData(0, 0, w, h).data, ca = Math.cos(-ang), sa = Math.sin(-ang);
+      for (let y = 0; y + TH <= h; y++) for (let x = 0; x + TW <= w; x++) {
+        if (!feats(d, w, x, y, TW, TH, v)) continue;
+        for (let c = 0; c < cands.length; c++) { const sc = dot3(v, cands[c].t); if (sc > best[c].score) {
+          const qx = x + TW / 2 - w / 2, qy = y + TH / 2 - h / 2; best[c].score = sc; best[c].cx = (ca * qx - sa * qy + w / 2) / k; best[c].cy = (sa * qx + ca * qy + h / 2) / k; best[c].h = TH / k; } }
+      }
+      await pause();
+    }
+  }
+  return best.sort((p, q) => q.score - p.score);
+}
+// follow the slab you're holding, live, so the pointers stay on it
+let follow = null;
+function startTrack(s, at) { follow = { s, cx: at ? at.cx : 0, cy: at ? at.cy : 0, h: at ? at.h : 0, ok: !!at, miss: 0, at: 0, reacq: 0, busy: false }; }
+async function trackTick(now) {
+  if (!follow || follow.busy || now - follow.at < 70 || video.readyState < 2 || !video.videoWidth) return;
+  const t = tplFor(follow.s); if (!t) return; follow.at = now;
+  const vw = video.videoWidth, vh = video.videoHeight;
+  if (!follow.ok) {   // lost it: look for it again across the picture now and then
+    if (now - follow.reacq < 600) return; follow.reacq = now; follow.busy = true;
+    try { const r = (await findSlabs(video, vw, vh, [{ s: follow.s, t: t.a }], [0.34, 0.46, 0.6, 0.78], [0]))[0];
+      if (follow && r.score > 0.55) Object.assign(follow, { cx: r.cx, cy: r.cy, h: r.h, ok: true, miss: 0 }); } finally { if (follow) follow.busy = false; }
+    return;
+  }
+  const TW = 24, TH = 40, v = new Float32Array(TW * TH * 3); let best = { sc: -1 };
+  for (const m of [0.93, 1, 1.07]) {
+    const k = TH / (follow.h * m), w = Math.round(vw * k), h = Math.round(vh * k); if (w < TW || h < TH) continue;
+    const x0 = Math.round(follow.cx * k - TW / 2), y0 = Math.round(follow.cy * k - TH / 2), R = 4;
+    const sx = Math.max(0, x0 - R), sy = Math.max(0, y0 - R), ex = Math.min(w - TW, x0 + R), ey = Math.min(h - TH, y0 + R); if (ex < sx || ey < sy) continue;
+    fCv.width = ex - sx + TW; fCv.height = ey - sy + TH; fCtx.drawImage(video, sx / k, sy / k, fCv.width / k, fCv.height / k, 0, 0, fCv.width, fCv.height);
+    const d = fCtx.getImageData(0, 0, fCv.width, fCv.height).data;
+    for (let y = sy; y <= ey; y++) for (let x = sx; x <= ex; x++) { if (!feats(d, fCv.width, x - sx, y - sy, TW, TH, v)) continue; const sc = dot3(v, t.b);
+      if (sc > best.sc) best = { sc, cx: (x + TW / 2) / k, cy: (y + TH / 2) / k, h: TH / k }; }
+  }
+  if (best.sc > 0.4) { follow.cx += (best.cx - follow.cx) * 0.6; follow.cy += (best.cy - follow.cy) * 0.6; follow.h += (best.h - follow.h) * 0.35; follow.miss = 0; }
+  else if (++follow.miss > 12) follow.ok = false;
+}
+function trackScreen() {   // the followed slab's box on screen
+  const vw = video.videoWidth, vh = video.videoHeight, sc = Math.max(W / vw, H / vh), ox = (W - vw * sc) / 2, oy = (H - vh * sc) / 2;
+  let cx = ox + follow.cx * sc; const cy = oy + follow.cy * sc, h = follow.h * sc, w = h * 0.6; if (facing === "user") cx = W - cx;
+  return { cx, cy, w, h };
+}
+// Snap & Check: freeze a sharp photo, search all of it for your slabs and the label barcode, then follow the slab live
+let snapping = false;
+async function readCode(cv) {
+  if (bd) { try { const r = await bd.detect(cv); return r.length ? r.map((x) => x.rawValue).join(" ") : null; } catch (e) { return null; } }
+  if (!zx) return null; try { return zx.r.decode(new zx.Z.BinaryBitmap(new zx.Z.HybridBinarizer(new zx.Z.HTMLCanvasElementLuminanceSource(cv)))).getText(); } catch (e) { return null; }
+}
+function snapClose() { snapping = false; $("snapV").hidden = true; $("snapV").classList.remove("done"); $("snapRes").hidden = true; $("snapV").querySelectorAll("canvas,.hit").forEach((e) => e.remove()); }
+async function snapCheck() {
+  if (snapping || !video.videoWidth) return; snapping = true;
+  const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
+  const vw = video.videoWidth, vh = video.videoHeight, shot = document.createElement("canvas"); shot.width = vw; shot.height = vh; shot.getContext("2d").drawImage(video, 0, 0);
+  if (facing === "user") shot.classList.add("mirror");
+  const sv = $("snapV"); sv.prepend(shot); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Reading the label…";
+  try {
+    loadScanner(); await pause();
+    // 1) the barcode on the label: the whole photo, then the top half and its corners zoomed in
+    const crops = [[0, 0, vw, vh, Math.min(1, 2000 / vw)], [0, 0, vw, vh * 0.55, Math.min(2, 2000 / vw)], [0, 0, vw * 0.6, vh * 0.5, 2], [vw * 0.4, 0, vw * 0.6, vh * 0.5, 2], [vw * 0.15, vh * 0.1, vw * 0.7, vh * 0.4, 2]];
+    let code = null; const cc = document.createElement("canvas"), cg = cc.getContext("2d", { willReadFrequently: true });
+    for (const [x, y, w, h, k] of crops) { cc.width = w * k | 0; cc.height = h * k | 0; cg.drawImage(shot, x, y, w, h, 0, 0, cc.width, cc.height); code = await readCode(cc); if (code) break; await pause(); }
+    const nums = code ? (String(code).match(/\d{6,}/g) || []) : [];
+    const byCert = nums.length ? slabs.find((s) => { const c = certOf(s); return c.length >= 6 && nums.some((n) => n.includes(c) || (n.length >= 7 && c.includes(n))); }) : null;
+    // 2) the picture, against every slab in your vault
+    $("snapStat").textContent = "Matching against your vault…";
+    const cands = slabs.filter((s) => !String(s.id).startsWith("cert-")).map((s) => ({ s, t: (tplFor(s) || {}).a })).filter((c) => c.t);
+    const res = cands.length ? await findSlabs(shot, vw, vh, cands, [0.3, 0.38, 0.47, 0.58, 0.7, 0.84, 0.97], [-0.14, 0, 0.14]) : [];
+    if (!snapping) return;
+    sv.classList.add("done"); $("snapStat").hidden = true;
+    const top = res[0], margin = top ? top.score - (res[1] ? res[1].score : 0) : 0;
+    const pick = (s, r) => { snapClose(); selectSlab(s.id); foundReal(s, "snap", r && r.score > 0.4 ? r : null); };
+    if (byCert) { const r = res.find((x) => x.s.id === byCert.id); showHit(shot, r); setTimeout(() => pick(byCert, r), 700); return; }
+    if (nums.length && !byCert) { snapClose(); onCode(nums.join(" ")); return; }
+    if (top && ((top.score > 0.6 && margin > 0.06) || (top.score > 0.47 && margin > 0.1))) { showHit(shot, top); setTimeout(() => pick(top.s, top), 700); return; }
+    // not sure: let you confirm from the closest matches
+    if (top) showHit(shot, top);
+    $("srTitle").textContent = top && top.score > 0.45 ? "Is this your slab?" : "Couldn't tell which slab this is";
+    $("srSub").textContent = top && top.score > 0.45 ? "Tap the right one. Next time, fill more of the photo with the slab." : "Hold it closer with the label and card in view, or pick it below.";
+    const list = $("srList"); list.textContent = "";
+    res.slice(0, 3).forEach((r) => { const b = el("button"); b.type = "button"; const im = el("img"); im.alt = ""; im.src = urlOf(r.s, "front"); b.append(im, document.createTextNode(r.s.name), el("i", "", Math.max(0, Math.round(r.score * 100)) + "% match")); b.addEventListener("click", () => pick(r.s, r)); list.append(b); });
+    $("snapRes").hidden = false;
+  } catch (e) { snapClose(); toast("Couldn't analyse that photo. Try again"); }
+}
+function showHit(shot, r) {   // outline where the slab was found in the photo
+  if (!r || r.score < 0.4) return; const vw = shot.width, vh = shot.height, sc = Math.max(W / vw, H / vh), ox = (W - vw * sc) / 2, oy = (H - vh * sc) / 2;
+  const h = r.h * sc, w = h * 0.6; let cx = ox + r.cx * sc; if (facing === "user") cx = W - cx; const cy = oy + r.cy * sc;
+  const d = el("div", "hit"); d.style.cssText = `left:${cx - w / 2}px;top:${cy - h / 2}px;width:${w}px;height:${h}px`; $("snapV").append(d);
+}
+$("srRetake").addEventListener("click", snapClose);
+$("srChoose").addEventListener("click", () => { snapClose(); openVault(true); });
+if (location.hostname === "localhost") { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+function foundReal(s, how, at) {
+  realId = s.id; const d = s.info || {}; startTrack(s, at && at.h ? at : null);
+  const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
   if (!coOn) setPointers(true, true);
   try { if (navigator.vibrate) navigator.vibrate(how === "scan" ? [25, 40, 25] : 12); } catch (e) {}
 }
@@ -1365,7 +1508,7 @@ function loop(now) {
   slab.scale.setScalar(Math.max(1, cur.size * (0.55 + 0.45 * cur.vis)));
   glow.position.set(cur.pos.x, cur.pos.y - cur.size * 0.05, -2500); glow.scale.setScalar(cur.size * 1.7);
   glow.material.opacity = 0.55 * cur.vis;
-  if (mode === "hand") { slab.visible = false; drawPinned(onHand); if (realMode) scanTick(now); } else quad.visible = false;
+  if (mode === "hand") { slab.visible = false; drawPinned(onHand); if (realMode) { scanTick(now); trackTick(now); } } else quad.visible = false;
   frontMat.uniforms.time.value = backMat.uniforms.time.value = t;
   renderer.render(scene, cam3);
 }
@@ -1376,6 +1519,7 @@ $("camBtn").addEventListener("click", async () => {
   try { await startCamera(); } catch (e) { facing = facing === "environment" ? "user" : "environment"; await startCamera().catch(() => {}); toast("Couldn't switch camera"); }
 });
 $("snapBtn").addEventListener("click", async () => {
+  if (realMode) { snapCheck(); return; }
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
   const cw = canvas.width, ch = canvas.height, kk = cw / W, out = document.createElement("canvas"); out.width = cw; out.height = ch;
   const g = out.getContext("2d"), vw = video.videoWidth, vh = video.videoHeight, s = Math.max(W / vw, H / vh) * kk;
