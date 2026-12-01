@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Code Vault · Display Case</title>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Code Vault">
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/code-apple-touch-icon.png"><link rel="icon" type="image/png" href="icons/code-icon-192.png">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/code2-apple-touch-icon.png"><link rel="icon" type="image/png" href="icons/code2-icon-192.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2032,7 +2032,8 @@ function cvBuild() {
   const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me);
   if (pop) list.push({ a: [-0.5, -0.38], k: "Pop " + d.grader + " " + d.grade, v: String(pop[1]), s: (d.popHigher != null ? d.popHigher : 0) ? d.popHigher + " graded higher" : "graded", tab: "value" });
   if (d.story && d.story.length) list.push({ a: [-0.5, 0.06], k: "History", v: d.story[0][0], s: d.story[0][1], tab: "history", cls: "text" });
-  const live = (d.live || []).filter((x) => !x.ends || new Date(x.ends) > Date.now());
+  const sameGrade = (g) => { const n = (t) => String(t || "").toUpperCase().replace(/GEM\s*M(IN)?T|MINT\+?|NM-MT|NM\/MINT|EX\/NM|EX\+?|NM\+?|VG[ -]?EX|EXCELLENT\+?|AUTHENTIC/g, (m) => (/AUTH/.test(m) ? "AU" : "")).replace(/\s+/g, " ").trim(); return !String(g).includes("·") && !/^sister/i.test(String(g)) && n(g) === n(d.grader + " " + d.grade); };
+  const live = (d.live || []).filter((x) => (!x.ends || new Date(x.ends) > Date.now()) && sameGrade(x.g));   // only the same card in your exact grade
   if (live.length) { const x = live[0]; list.push({ a: [-0.5, 0.36], k: x.type === "Auction" ? "Live auction" : "For sale now", v: cvMoney(x.usd), s: x.site + " · " + x.g, tab: "live", cls: x.type === "Auction" ? "live" : "shop" }); }
   const ns = "http://www.w3.org/2000/svg";
   list.forEach((c, i) => {
@@ -2052,7 +2053,8 @@ function cvDetail() {
   const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
   const hd = el("div", "hd"), x = el("button", "x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.onclick = () => { cvTab = null; cvDetail(); };
   hd.append(el("h3", "", d.name + " · " + d.grader + " " + d.grade), x); cvDrawer.append(hd);
-  const tabs = el("div", "tabs"), live = (d.live || []).filter((q) => !q.ends || new Date(q.ends) > Date.now());
+  const nG = (t) => String(t || "").toUpperCase().replace(/GEM\s*M(IN)?T|MINT\+?|NM-MT|NM\/MINT|EX\/NM|EX\+?|NM\+?|VG[ -]?EX|EXCELLENT\+?|AUTHENTIC/g, (m) => (/AUTH/.test(m) ? "AU" : "")).replace(/\s+/g, " ").trim();
+  const tabs = el("div", "tabs"), live = (d.live || []).filter((q) => (!q.ends || new Date(q.ends) > Date.now()) && !String(q.g).includes("·") && !/^sister/i.test(String(q.g)) && nG(q.g) === nG(d.grader + " " + d.grade));
   [["value", "Value"], ["sales", "Sales"], ["history", "History"]].concat(live.length ? [["live", "Live"]] : []).forEach(([id, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(cvTab === id)); b.onclick = () => { cvTab = id; cvDetail(); }; tabs.append(b); });
   cvDrawer.append(tabs); const bd = el("div", "bd"); cvDrawer.append(bd);
   const me = (d.grader + " " + d.grade).toLowerCase(), sales = (d.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
