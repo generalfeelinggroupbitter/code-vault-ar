@@ -10,80 +10,670 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 <style>
-/* Code Vault AR: your slab in a dark showcase. One big button puts it into your room through the phone's own
-   AR viewer (Quick Look on iPhone, Scene Viewer on Android): real size, standing on your table. */
-:root { --fg: #f1f4f9; --muted: #9aa4b6; --gold: #d9be86; --line: rgba(255,255,255,.14); }
+/* Code Vault AR
+   Lift your open palm: the slab appears on it, front first. Turn your hand over (or flick) to flip.
+   Three big controls (Slabs, Snap, Flip), a camera switch up top, nothing else on screen. */
+:root { --fg: #f1f4f9; --muted: #9aa4b6; --gold: #d9be86; --glass: rgba(12,12,16,.66); --line: rgba(255,255,255,.14); }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-html, body { margin: 0; height: 100%; color: var(--fg); font: 15px/1.45 Manrope, system-ui, sans-serif; overflow: hidden;
-  background: radial-gradient(ellipse 70% 45% at 50% 32%, #262a35 0%, #0d0e13 60%, #000 100%); }
-.top { position: fixed; z-index: 3; top: 0; left: 0; right: 0; padding: calc(env(safe-area-inset-top, 0px) + 14px) 18px 10px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 15px/1.45 Manrope, system-ui, sans-serif; overflow: hidden; overscroll-behavior: none; }
+#cam { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000; }
+#cam.mirror, #dots.mirror { transform: scaleX(-1); }
+#dots, #gl { position: fixed; inset: 0; width: 100%; height: 100%; }
+#dots { pointer-events: none; }
+#gl { touch-action: none; }
+.glass { background: var(--glass); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.top { position: fixed; z-index: 3; top: 0; left: 0; right: 0; padding: calc(env(safe-area-inset-top, 0px) + 10px) 14px 24px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(rgba(0,0,0,.6), transparent); }
 .brand { font: 400 12px/1 Michroma, sans-serif; letter-spacing: .24em; text-transform: uppercase; }
 .brand span { color: var(--gold); }
-.top a { color: var(--muted); font-size: 12.5px; font-weight: 700; text-decoration: none; }
-model-viewer { position: fixed; inset: 0; width: 100%; height: 100%; --poster-color: transparent; background: transparent; }
-.name { position: fixed; z-index: 3; left: 0; right: 0; top: calc(env(safe-area-inset-top, 0px) + 48px); text-align: center; padding: 0 18px; pointer-events: none; }
-.name b { display: block; font-size: 19px; font-weight: 800; }
-.name small { color: var(--muted); font-size: 13px; }
-.bottom { position: fixed; z-index: 3; left: 0; right: 0; bottom: 0; padding: 26px 0 calc(env(safe-area-inset-bottom, 0px) + 16px); display: grid; gap: 14px; justify-items: center; background: linear-gradient(transparent, rgba(0,0,0,.7)); }
-.tray { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding: 6px 18px; }
-.tray::-webkit-scrollbar { display: none; }
-.tile { flex: none; width: 54px; height: 88px; border: 0; padding: 0; border-radius: 8px; overflow: hidden; background: #15161b; cursor: pointer; box-shadow: 0 0 0 1px var(--line), 0 8px 18px rgba(0,0,0,.5); transition: transform .2s, box-shadow .2s; }
-.tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.tile[aria-pressed="true"] { transform: translateY(-4px); box-shadow: 0 0 0 2px var(--gold), 0 0 22px rgba(217,190,134,.45); }
-.ar { display: inline-flex; align-items: center; gap: 10px; border: 0; border-radius: 999px; padding: 15px 28px; min-height: 54px; background: var(--fg); color: #000; font: 800 16px Manrope, sans-serif; cursor: pointer; box-shadow: 0 10px 40px rgba(200,220,255,.18); }
-.ar svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.note { margin: 0; color: var(--muted); font-size: 12.5px; text-align: center; padding: 0 24px; max-width: 420px; }
-.tile:focus-visible, .ar:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.iconbtn { width: 44px; height: 44px; border-radius: 50%; border: 0; display: grid; place-items: center; color: var(--fg); cursor: pointer; }
+.iconbtn svg, .ctl svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.pill { position: fixed; z-index: 3; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 64px); display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; font-weight: 700; font-size: 14px; white-space: nowrap; max-width: calc(100% - 24px); overflow: hidden; text-overflow: ellipsis; pointer-events: none; transition: opacity .4s; }
+.pill .dot { width: 9px; height: 9px; border-radius: 50%; background: #ffb454; flex: none; }
+.pill.ok .dot { background: #63e29b; }
+.hint { position: fixed; z-index: 2; left: 50%; top: 50%; transform: translate(-50%, -50%); text-align: center; pointer-events: none; transition: opacity .4s; }
+.hint svg { width: 120px; height: 120px; fill: none; stroke: rgba(241,244,249,.55); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; animation: lift 2.4s ease-in-out infinite; }
+@keyframes lift { 50% { transform: translateY(-10px); } }
+.bottom { position: fixed; z-index: 3; left: 0; right: 0; bottom: 0; padding: 30px 0 calc(env(safe-area-inset-bottom, 0px) + 16px); display: flex; justify-content: center; background: linear-gradient(transparent, rgba(0,0,0,.6)); }
+.controls { display: flex; align-items: flex-end; gap: 30px; }
+.ctl { display: grid; justify-items: center; gap: 6px; border: 0; background: none; color: var(--fg); font: 700 12px Manrope, sans-serif; cursor: pointer; padding: 0; }
+.ctl .disc { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; }
+.ctl .disc img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.ctl.snap .disc { width: 72px; height: 72px; background: var(--fg); color: #000; box-shadow: 0 0 0 5px rgba(241,244,249,.25); }
+.ctl:active .disc, .iconbtn:active { transform: scale(.92); }
+.ctl:focus-visible .disc, .iconbtn:focus-visible, .btn:focus-visible, .item:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.flash { position: fixed; inset: 0; z-index: 4; background: #fff; opacity: 0; pointer-events: none; transition: opacity .35s; }
+.flash.on { opacity: .85; transition: none; }
+.toast { position: fixed; z-index: 8; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 112px); padding: 9px 16px; border-radius: 999px; background: var(--fg); color: #000; font-weight: 700; font-size: 13px; }
+.start { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: 24px; background: radial-gradient(ellipse at 50% 36%, #1a1d26, #000 70%); }
+.start .box { max-width: 360px; display: grid; gap: 18px; justify-items: center; text-align: center; }
+.start .pair { position: relative; width: 190px; height: 210px; }
+.start .pair img { position: absolute; width: 118px; border-radius: 9px; box-shadow: 0 24px 70px rgba(150,180,255,.22); }
+.start .pair img:first-child { left: 8px; top: 18px; transform: rotate(-9deg); }
+.start .pair img:last-child { right: 8px; top: 0; transform: rotate(7deg); }
+.start h1 { margin: 0; font: 400 19px/1.35 Michroma, sans-serif; letter-spacing: .08em; }
+.steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; text-align: left; color: var(--muted); }
+.steps b { color: var(--fg); }
+.btn { border: 0; border-radius: 999px; padding: 14px 28px; min-height: 50px; font: 800 16px Manrope, sans-serif; background: var(--fg); color: #000; cursor: pointer; }
+.btn:disabled { opacity: .45; }
+.btn.ghost { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1px rgba(255,255,255,.28); }
+.err { color: #ff9a9a; min-height: 1.4em; margin: 0; }
+.scrim { position: fixed; inset: 0; z-index: 5; background: rgba(0,0,0,.45); }
+.sheet { position: fixed; z-index: 6; left: 0; right: 0; bottom: 0; margin: 0 auto; max-width: 520px; max-height: 80svh; overflow-y: auto; display: grid; gap: 14px; padding: 20px 18px calc(env(safe-area-inset-bottom, 0px) + 18px); background: #0e0f13; border-radius: 20px 20px 0 0; box-shadow: 0 -20px 60px rgba(0,0,0,.7); }
+.sheet h2 { margin: 0; font-size: 17px; }
+.sheet p { margin: 0; color: var(--muted); font-size: 13.5px; }
+.list { display: grid; gap: 8px; }
+.item { display: grid; grid-template-columns: 44px minmax(0,1fr) auto; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 12px; border: 0; background: rgba(255,255,255,.05); color: var(--fg); text-align: left; cursor: pointer; font: inherit; }
+.item img { width: 44px; height: 72px; object-fit: cover; border-radius: 5px; }
+.item b { display: block; font-size: 15px; }
+.item small { color: var(--muted); }
+.item.active { box-shadow: inset 0 0 0 2px var(--gold); }
+.item .del { border: 0; background: none; color: var(--muted); font: 700 13px Manrope, sans-serif; padding: 10px; cursor: pointer; }
+.picks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pick { position: relative; aspect-ratio: 3 / 5; border-radius: 12px; display: grid; place-items: center; overflow: hidden; cursor: pointer; box-shadow: inset 0 0 0 1.5px rgba(217,190,134,.55); color: var(--gold); font-weight: 800; text-align: center; padding: 8px; }
+.pick img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pick small { display: block; color: var(--muted); font-weight: 600; }
+.field { display: grid; gap: 6px; font-size: 13px; color: var(--muted); font-weight: 700; }
+.field input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: #000; color: var(--fg); font: 600 16px Manrope, sans-serif; }
+.row { display: flex; gap: 10px; }
+.row > * { flex: 1; }
+.choices { display: grid; gap: 10px; width: 100%; }
+.choices .btn { display: grid; gap: 3px; padding: 14px 20px; }
+.choices small { font: 600 12.5px Manrope, sans-serif; opacity: .65; }
+/* Tilt mode: no camera, the slab floats in a dark showcase under a soft spotlight */
+body.tilt { background: radial-gradient(ellipse 70% 45% at 50% 30%, #262a35 0%, #0d0e13 60%, #000 100%); }
+body.tilt #cam, body.tilt #dots { display: none; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) { .flash, .pill, .hint { transition: none; } .hint svg { animation: none; } }
 </style>
 </head>
 <body>
-<header class="top"><div class="brand">Code <span>Vault</span> AR</div><a href="hand.html">Hand mode (beta)</a></header>
-<div class="name" aria-live="polite"><b id="nm">Dark Charizard</b><small id="sub"></small></div>
+<video id="cam" playsinline muted autoplay></video>
+<canvas id="dots"></canvas>
+<canvas id="gl" aria-label="Your slab. Drag to spin it."></canvas>
 
-<model-viewer id="mv" src="models/dark-charizard.glb" alt="Your slab in 3D"
-  ar ar-modes="quick-look scene-viewer webxr" ar-scale="fixed" ar-placement="floor"
-  camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
-  camera-orbit="0deg 82deg 0.42m" min-camera-orbit="auto auto 0.22m" max-camera-orbit="auto auto 0.8m"
-  field-of-view="30deg" shadow-intensity="1" shadow-softness="0.8" exposure="1.1" environment-image="neutral" interaction-prompt="none">
-  <button slot="ar-button" style="display:none"></button>
-</model-viewer>
+<header class="top">
+  <div class="brand">Code <span>Vault</span> AR</div>
+  <button class="iconbtn glass" id="camBtn" type="button" aria-label="Switch camera" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 1 5.2-2M15 13a3 3 0 0 1-5.2 2"/><path d="M14 9.5v1.7h-1.7M10 16.5v-1.7h1.7"/></svg></button>
+</header>
+<div class="pill glass" id="pill" hidden><span class="dot"></span><span id="pillText">Lift your open palm to the camera</span></div>
+<div class="hint" id="hint" hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.8-2.4 6.5-5.8 6.5-2.4 0-3.9-1.1-5-3L4.2 13.6a1.5 1.5 0 0 1 2.5-1.6L8 14"/></svg></div>
 
-<div class="bottom">
-  <div class="tray" id="tray" aria-label="Your slabs"></div>
-  <button class="ar" id="arBtn" type="button"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>View in your room</button>
-  <p class="note" id="note">Opens your camera. Point it at a table and your slab appears there at real size. Walk around it, or pinch to turn it.</p>
+<div class="bottom" id="bottom" hidden>
+  <div class="controls">
+    <button class="ctl" id="slabsBtn" type="button"><span class="disc glass"><img id="slabsThumb" alt=""></span>Slabs</button>
+    <button class="ctl snap" id="snapBtn" type="button" aria-label="Take a photo"><span class="disc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/></svg></span></button>
+    <button class="ctl" id="flipBtn" type="button"><span class="disc glass"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6"/><path d="M18.5 3v4h-4M5.5 21v-4h4"/></svg></span>Flip</button>
+  </div>
+</div>
+<div class="flash" id="flash"></div>
+<div class="toast" id="toast" hidden></div>
+
+<div class="start" id="start">
+  <div class="box">
+    <div class="pair"><img src="slabs/dark-charizard-back.jpg" alt=""><img src="slabs/dark-charizard-front.jpg" alt="Dark Charizard slab"></div>
+    <h1>Show off your slabs</h1>
+    <div class="choices">
+      <button class="btn" id="go" type="button">In your hand<small>Hold your hand up like you're holding a slab</small></button>
+      <a class="btn ghost" href="room.html" style="text-decoration:none;text-align:center">In your room<small>Stand it on a table, at real size</small></a>
+      <button id="goTilt" type="button" hidden></button>
+    </div>
+    <p class="err" id="startErr" role="alert"></p>
+  </div>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="slabSheet" hidden role="dialog" aria-label="Your slabs">
+  <h2>Your slabs</h2>
+  <div class="list" id="list"></div>
+  <button class="btn" id="addOpen" type="button">+ Add a slab</button>
+</div>
+<div class="sheet" id="addSheet" hidden role="dialog" aria-label="Add a slab">
+  <h2>Add a slab</h2>
+  <p>Take or choose straight-on photos of your slab. It's saved on this phone.</p>
+  <div class="picks">
+    <label class="pick" for="aFront"><img id="aFrontPrev" alt="" hidden><span>Front<small>tap to add</small></span></label>
+    <label class="pick" for="aBack"><img id="aBackPrev" alt="" hidden><span>Back<small>optional</small></span></label>
+  </div>
+  <input type="file" id="aFront" accept="image/*" hidden>
+  <input type="file" id="aBack" accept="image/*" hidden>
+  <label class="field">Name<input id="aName" type="text" placeholder="e.g. Shining Gyarados PSA 9" autocomplete="off" maxlength="60"></label>
+  <div class="row"><button class="btn ghost" id="addCancel" type="button">Cancel</button><button class="btn" id="addSave" type="button" disabled>Add slab</button></div>
 </div>
 
 <script type="module">
 {
-  const $ = (id) => document.getElementById(id);
-  const mv = $("mv");
-  let slabs = [];
-  try { slabs = await (await fetch("slabs.json", { cache: "no-cache" })).json(); } catch (e) { slabs = [{ id: "dark-charizard", name: "Dark Charizard", front: "slabs/dark-charizard-front.jpg" }]; }
-  let current = slabs[0].id;
-  try { const last = localStorage.getItem("cvar.room"); if (slabs.some((s) => s.id === last)) current = last; } catch (e) {}
-  function select(id) {
-    const s = slabs.find((x) => x.id === id) || slabs[0]; current = s.id;
-    mv.src = "models/" + s.id + ".glb";
-    $("nm").textContent = s.name; $("sub").textContent = s.sub || "";
-    document.querySelectorAll(".tile").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === s.id)));
-    try { localStorage.setItem("cvar.room", s.id); } catch (e) {}
+const $ = (id) => document.getElementById(id);
+const MP = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14";
+const MODEL = "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task";
+const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+// Your vault: slabs.json holds each slab's scans and its foil (type + where it sits), copied from Code Vault
+const PAT = { cosmos: 1, galaxy: 4, etched: 8, disco: 13, spectratech: 14, confetti: 15 };
+let BUILTIN = [];
+try { BUILTIN = (await (await fetch("slabs.json", { cache: "no-cache" })).json()).map((s) => ({ ...s, builtin: true })); }
+catch (e) { BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", front: "slabs/dark-charizard-front.jpg", back: "slabs/dark-charizard-back.jpg", builtin: true }]; }
+
+function toast(t) { const el = $("toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => (el.hidden = true), 2200); }
+
+let THREE;
+let flip = 0, flipTarget = 0, dragYaw = 0, drag = null;
+// which side shows = (back of hand toward camera) XOR (flips asked for with the button or a finger flick)
+let manual = 0, handBack = 0, shownSide = 0, lastFlick = -1e9, lastTurn = -1e9, thumbState = "none", thumbRef = 1, thumbClosedAt = 0, thumbSteady = false, turnSpeed = 0; const tipHist = [];
+try { THREE = await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"); }
+catch (e) { $("startErr").textContent = "Couldn't load. Check your connection and reload the page."; $("go").disabled = true; }
+
+/* ---------- 3D overlay, measured in screen pixels ---------- */
+const canvas = $("gl"), dots = $("dots"), dctx = dots.getContext("2d"), video = $("cam");
+let W = innerWidth, H = innerHeight;
+const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+const scene = new THREE.Scene();
+const cam3 = new THREE.OrthographicCamera(0, W, H, 0, -5000, 5000);
+function resize() {
+  W = innerWidth; H = innerHeight; renderer.setSize(W, H, false);
+  cam3.right = W; cam3.top = H; cam3.updateProjectionMatrix();
+  const r = Math.min(devicePixelRatio || 1, 2); dots.width = W * r; dots.height = H * r; dctx.setTransform(r, 0, 0, r, 0, 0);
+}
+addEventListener("resize", resize); resize();
+
+const VERT = `varying vec2 vUv; varying vec3 vN;
+void main(){ vUv = uv; vN = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`;
+// The vault's foils, ported from Code Vault: Spectratech, cosmos, galaxy, etched full art, disco, Neo confetti.
+// Each only where the foil map says (the background), so the Pokémon stays clean.
+const FRAG = `uniform sampler2D map; uniform sampler2D mask; uniform vec4 art; uniform float holo; uniform float useMask; uniform float time; uniform int pattern; uniform float flipU; uniform vec2 tiltOff;
+varying vec2 vUv; varying vec3 vN;
+float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float noise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
+  return mix(mix(hash(i), hash(i+vec2(1,0)), f.x), mix(hash(i+vec2(0,1)), hash(i+vec2(1,1)), f.x), f.y); }
+vec3 spectrum(float t){ return 0.5 + 0.5*cos(6.28318*(t + vec3(0.0, 0.33, 0.67))); }
+float sparkles(vec2 p, vec2 tv, vec2 dens, float thr){
+  vec2 g = p * dens; vec2 c = floor(g); float r = hash(c), r2 = hash(c + 7.31);
+  float s = step(thr, r) * smoothstep(0.45, 0.0, length(fract(g) - 0.5));
+  return s * pow(max(0.0, sin(r2*6.283 + tv.x*16.0 + tv.y*11.0)), 6.0);
+}
+void main(){
+  vec2 uvx = flipU > 0.5 ? vec2(1.0 - vUv.x, vUv.y) : vUv;
+  vec2 p = vec2(uvx.x, 1.0 - uvx.y);
+  vec3 base = texture2D(map, uvx).rgb;
+  vec3 N = normalize(vN); vec2 tv = N.xy * 1.6 + tiltOff + 0.2 * vec2(sin(time * 0.7), cos(time * 0.5));   // slow drift so the foil moves even when you hold still
+  vec3 L = normalize(vec3(0.35, 0.6, 1.0));
+  float light = max(dot(N, L), 0.0);
+  vec3 col = base * (0.72 + 0.36 * light);
+  float inA = step(art.x, p.x) * step(p.x, art.z) * step(art.y, p.y) * step(p.y, art.w);
+  if (holo > 0.0 && inA > 0.0) {
+    vec2 q = (p - art.xy) / (art.zw - art.xy);
+    float m = useMask > 0.5 ? texture2D(mask, q).r : 1.0;
+    float phase = p.x*1.1 + p.y*1.8 + tv.x*2.4 - tv.y*1.7;
+    if (pattern == 14) {          // UV Spectratech: hammered grain under one broad rainbow
+      float g = noise(p * vec2(150.0, 250.0)), g2 = noise(p * vec2(430.0, 700.0) + 3.1);
+      float grain = 0.55 + 0.5 * (1.0 - abs(g * 2.0 - 1.0)) + 0.3 * (g2 - 0.5);
+      vec3 rb = spectrum(0.12 + q.x * 0.7 + q.y * 0.45 + tv.x * 1.4 - tv.y * 0.8);
+      rb = mix(rb, vec3(0.22, 0.28, 0.95), smoothstep(0.4, 0.9, abs(tv.x)) * 0.6);
+      col = mix(col, rb * grain * (0.55 + 0.7 * light), clamp(m * holo * 0.62, 0.0, 0.9));
+      float h = hash(floor(p * vec2(90.0, 150.0)));
+      col += vec3(1.0) * m * holo * step(0.975, h) * pow(max(0.0, sin(time * 2.5 + h * 40.0 + tv.x * 9.0 + tv.y * 6.0)), 8.0);
+    } else {
+      vec3 h3;
+      if (pattern == 1) {           // cosmos: ringed planets, foil dots, fine stars
+        vec2 g1 = p * vec2(8.0, 13.0); vec2 c1 = floor(g1); float h1 = hash(c1);
+        vec2 off = (vec2(hash(c1 + 1.3), hash(c1 + 2.7)) - 0.5) * 0.36;
+        float r1 = length(fract(g1) - 0.5 - off), rad = 0.16 + 0.12 * hash(c1 + 5.1);
+        float planet = step(0.58, h1) * (smoothstep(rad, rad - 0.025, r1) * 0.75 + smoothstep(0.022, 0.0, abs(r1 - rad - 0.06)) * 0.9);
+        vec2 g2 = p * vec2(36.0, 58.0); vec2 c2 = floor(g2); float h2 = hash(c2);
+        vec2 o2 = (vec2(hash(c2 + 4.1), hash(c2 + 8.3)) - 0.5) * 0.4;
+        float dotm = step(0.62, h2) * smoothstep(0.24, 0.16, length(fract(g2) - 0.5 - o2));
+        float stars = sparkles(p, tv, vec2(130.0, 215.0), 0.82);
+        float pl = 0.55 + 0.45 * pow(max(0.0, sin(h1 * 6.283 + tv.x * 7.0 + tv.y * 5.0)), 2.0);
+        float dl = 0.35 + 0.9 * pow(max(0.0, sin(h2 * 6.283 + tv.x * 12.0 + tv.y * 8.0)), 2.0);
+        h3 = spectrum(phase + h1 * 0.7) * planet * 1.5 * pl + spectrum(phase * 1.3 + h2) * dotm * dl * 1.3 + vec3(1.0, 0.97, 0.92) * stars * 1.7 + spectrum(phase) * 0.07;
+      } else if (pattern == 4) {    // galaxy / starlight
+        float st = sparkles(p, tv, vec2(220.0, 370.0), 0.78) + 0.7*sparkles(p + 0.37, tv*1.3, vec2(90.0, 150.0), 0.9);
+        h3 = mix(spectrum(phase), vec3(0.45, 0.55, 1.0), 0.45) * 0.22 + spectrum(phase*2.0 + p.x*3.0) * st * 2.6;
+      } else if (pattern == 8) {    // etched full art
+        float f = sin(p.x*230.0 + p.y*120.0 + noise(p*28.0)*9.0);
+        h3 = spectrum(phase*1.3 + noise(p*6.0)*0.6) * (0.3 + 0.9*pow(0.5 + 0.5*f, 3.0));
+      } else if (pattern == 13) {   // disco: mirror-ball dots
+        vec2 g = p * vec2(70.0, 116.0); g.x += step(1.0, mod(floor(g.y), 2.0)) * 0.5;
+        vec2 c = floor(g); float h = hash(c), h2 = hash(c + 4.7);
+        float dotm = smoothstep(0.46, 0.36, length(fract(g) - 0.5));
+        float flash = pow(max(0.0, sin(h*6.283 + tv.x*14.0 + tv.y*10.0 + time * 0.8)), 5.0);
+        h3 = spectrum(h2 + phase*0.9 + tv.x*1.5) * dotm * (0.3 + 2.4*flash) + spectrum(phase)*0.08;
+      } else if (pattern == 15) {   // Neo confetti starlight
+        vec2 g1 = p * vec2(95.0, 158.0); vec2 c1 = floor(g1); vec2 f1 = fract(g1) - 0.5; float h1 = hash(c1), h1b = hash(c1 + 2.3);
+        float flower = step(0.74, h1) * (smoothstep(0.32, 0.1, length(f1)) + 0.6 * smoothstep(0.06, 0.0, min(abs(f1.x), abs(f1.y))) * smoothstep(0.45, 0.2, length(f1)));
+        float specks = sparkles(p, tv, vec2(260.0, 430.0), 0.8);
+        float tw = 0.35 + 0.95 * pow(max(0.0, sin(h1 * 6.283 + tv.x * 11.0 + tv.y * 8.0)), 2.0);
+        h3 = spectrum(h1b + phase * 0.6) * flower * tw * 1.6 + spectrum(phase * 1.4 + p.x * 4.0) * specks * 1.4 + spectrum(phase) * 0.06;
+      } else h3 = spectrum(phase);
+      h3 = mix(h3, spectrum(phase) * 0.7, 0.25);
+      float k = clamp(m * holo * (0.6 + 0.9 * light) * 0.8, 0.0, 1.5);
+      col = 1.0 - (1.0 - col) * (1.0 - clamp(h3 * k * 0.75, 0.0, 1.0));   // screen: the foil glows over dark and light ink alike
+    }
   }
-  const tray = $("tray");
-  for (const s of slabs) {
-    const b = document.createElement("button"); b.type = "button"; b.className = "tile"; b.dataset.id = s.id;
-    b.setAttribute("aria-label", s.name);
-    const im = document.createElement("img"); im.alt = ""; im.src = s.front; b.append(im);
-    b.addEventListener("click", () => select(s.id)); tray.append(b);
+  float sp = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 40.0);
+  col += vec3(1.0) * sp * 0.25;
+  gl_FragColor = vec4(col, 1.0);
+}`;
+const loader = new THREE.TextureLoader();
+const whiteTex = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); whiteTex.needsUpdate = true;
+const faceMat = () => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG,
+  uniforms: { map: { value: null }, mask: { value: whiteTex }, art: { value: new THREE.Vector4(0, 0, 0, 0) }, holo: { value: 0 }, useMask: { value: 0 }, time: { value: 0 }, pattern: { value: 0 }, flipU: { value: 0 }, tiltOff: { value: new THREE.Vector2() } } });
+const frontMat = faceMat(), backMat = faceMat();
+const edgeMat = new THREE.MeshBasicMaterial({ color: 0xdfe8ff, transparent: true, opacity: 0.45 });
+const slab = new THREE.Group(); slab.visible = false; scene.add(slab);
+let mesh = null;
+function build(aspect) {
+  if (mesh) { slab.remove(mesh); mesh.geometry.dispose(); }
+  mesh = new THREE.Mesh(new THREE.BoxGeometry(aspect, 1, 0.055), [edgeMat, edgeMat, edgeMat, edgeMat, frontMat, backMat]);
+  slab.add(mesh);
+}
+// decode the foil map and feather its edge so the foil fades in around the outline
+function maskTexture(me) {
+  const w = me.w, h = me.h, n = w * h, bin = new Float32Array(n); let i = 0, v = 0;
+  for (const r of me.rle.split(".")) { const k = parseInt(r, 36) || 0; if (v) bin.fill(1, i, Math.min(n, i + k)); i += k; v ^= 1; }
+  const tmp = new Float32Array(n), out = new Uint8Array(n * 4), R = 2;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, c = 0; for (let d = -R; d <= R; d++) { const xx = x + d; if (xx >= 0 && xx < w) { s += bin[y*w + xx]; c++; } } tmp[y*w + x] = s / c; }
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, c = 0; for (let d = -R; d <= R; d++) { const yy = y + d; if (yy >= 0 && yy < h) { s += tmp[yy*w + x]; c++; } } const o = (y*w + x) * 4; out[o] = out[o+1] = out[o+2] = Math.round(255 * s / c); out[o+3] = 255; }
+  const t = new THREE.DataTexture(out, w, h); t.magFilter = t.minFilter = THREE.LinearFilter; t.needsUpdate = true; return t;
+}
+const glowTex = (() => { const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d");
+  const gr = g.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, "rgba(200,220,255,0.9)"); gr.addColorStop(0.35, "rgba(150,180,255,0.3)"); gr.addColorStop(1, "rgba(0,0,0,0)");
+  g.fillStyle = gr; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
+const glow = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: glowTex, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0 }));
+glow.position.z = -2500; scene.add(glow);
+
+/* ---------- Pinned to your palm ----------
+   Four points on the palm (wrist, base of the thumb, index knuckle, pinky knuckle) lie on one flat surface.
+   Your photo holding the real slab says where the slab sits relative to those four points. Every frame we find
+   the perspective mapping from the photo's palm to your palm on screen and draw the slab through it, so it moves,
+   turns, tilts and keeps its true proportions exactly like a slab held in your hand. */
+const TPL_RAW = [[450, 2400], [330, 1800], [1300, 950], [1250, 1750]];   // wrist, thumb base, index knuckle, pinky knuckle (photo pixels)
+const TPL_C = [990, 1212], TPL_SLAB_H = 1.656;                           // slab centre and height in that photo (height in thousands of px)
+const TPLN = TPL_RAW.map(([x, y]) => [(x - TPL_C[0]) / 1000, (y - TPL_C[1]) / 1000]);
+const signedArea = (q) => (q[2][0] - q[0][0]) * (q[3][1] - q[0][1]) - (q[2][1] - q[0][1]) * (q[3][0] - q[0][0]);
+const TPL_SIGN = Math.sign(signedArea(TPLN));
+function homography(s, d) {
+  const A = [], b = [];
+  for (let i = 0; i < 4; i++) {
+    const [x, y] = s[i], [u, v] = d[i];
+    A.push([x, y, 1, 0, 0, 0, -u * x, -u * y]); b.push(u);
+    A.push([0, 0, 0, x, y, 1, -v * x, -v * y]); b.push(v);
   }
-  select(current);
-  $("arBtn").addEventListener("click", () => {
-    if (mv.canActivateAR) mv.activateAR();
-    else if (!mv.loaded) $("note").textContent = "Loading your slab. Tap again in a moment.";
-    else $("note").textContent = "AR isn't available in this browser. Open this page in Safari on iPhone or Chrome on Android.";
+  for (let c = 0; c < 8; c++) {
+    let piv = c; for (let r = c + 1; r < 8; r++) if (Math.abs(A[r][c]) > Math.abs(A[piv][c])) piv = r;
+    if (Math.abs(A[piv][c]) < 1e-9) return null;
+    [A[c], A[piv]] = [A[piv], A[c]]; [b[c], b[piv]] = [b[piv], b[c]];
+    for (let r = 0; r < 8; r++) if (r !== c) { const f = A[r][c] / A[c][c]; for (let k = c; k < 8; k++) A[r][k] -= f * A[c][k]; b[r] -= f * b[c]; }
+  }
+  const h = b.map((v, i) => v / A[i][i]); return [h[0], h[1], h[2], h[3], h[4], h[5], h[6], h[7], 1];
+}
+const hApply = (Hm, x, y) => { const w = Hm[6] * x + Hm[7] * y + 1; return [(Hm[0] * x + Hm[1] * y + Hm[2]) / w, (Hm[3] * x + Hm[4] * y + Hm[5]) / w, w]; };
+const QN = 16, quadGeo = new THREE.PlaneGeometry(1, 1, QN, QN), quadBase = quadGeo.attributes.position.array.slice();
+const quad = new THREE.Mesh(quadGeo, frontMat); quad.visible = false; quad.frustumCulled = false; scene.add(quad);
+let palm = null, palmRaw = null, tplMirror = false, palmSign = 1, lastH = null, quadVis = 0;
+function trackPalm(lm, fresh) {
+  const raw = [0, 1, 5, 17].map((i) => toScreen(lm[i].x, lm[i].y));
+  const scale = Math.max(40, Math.hypot(raw[2][0] - raw[3][0], raw[2][1] - raw[3][1]));
+  if (fresh || !palm) palm = raw.map((q) => q.slice());
+  else for (let i = 0; i < 4; i++) {      // stabiliser: still hands stay rock steady, real moves are followed at once
+    const dx = raw[i][0] - palm[i][0], dy = raw[i][1] - palm[i][1], sp = Math.hypot(dx, dy) / scale;
+    const k = Math.min(0.85, 0.16 + sp * 2.4); palm[i][0] += dx * k; palm[i][1] += dy * k;
+  }
+  // the side of the hand facing the camera when you lift it counts as the palm; turning your hand over shows the back
+  const sa = signedArea(palm) / (scale * scale);
+  if (fresh) { palmSign = Math.sign(sa) || 1; tplMirror = palmSign !== TPL_SIGN; handBack = 0; manual = 0; }
+  const z = sa * palmSign;
+  if (!handBack && z < -0.06) { handBack = 1; if (performance.now() - lastFlick < 450) manual ^= 1; lastTurn = performance.now(); }
+  else if (handBack && z > 0.06) { handBack = 0; if (performance.now() - lastFlick < 450) manual ^= 1; lastTurn = performance.now(); }
+}
+function drawPinned(onHand) {
+  quadVis += ((onHand ? 1 : 0) - quadVis) * (onHand ? 0.25 : 0.15);
+  if (onHand && palm) {
+    const tp = tplMirror ? TPLN.map(([x, y]) => [-x, y]) : TPLN;
+    const Hm = homography(tp, palm); if (Hm) lastH = Hm;
+  }
+  quad.visible = !!lastH && quadVis > 0.04 && !!frontMat.uniforms.map.value;
+  if (!quad.visible) { glow.material.opacity = 0; return; }
+  const c = Math.cos(flip + dragYaw), showBack = (c < 0) !== !!handBack;
+  const mat = showBack ? backMat : frontMat; quad.material = mat; mat.uniforms.flipU.value = showBack ? 1 : 0;
+  const img = frontMat.uniforms.map.value.image, asp = img ? img.width / img.height : 0.6;
+  const sh = TPL_SLAB_H * (0.7 + 0.3 * quadVis), sw = sh * asp, pos = quadGeo.attributes.position;
+  let ok = true; const out = new Float32Array(pos.array.length);
+  for (let i = 0; i < pos.count; i++) {
+    const bx = quadBase[i * 3], by = quadBase[i * 3 + 1];
+    const xt = bx * sw * c, yt = -by * sh;                 // slab space (flip squeezes it sideways as it spins)
+    const [sx, sy, w] = hApply(lastH, xt, yt); if (w <= 0.05) { ok = false; break; }
+    out[i * 3] = sx; out[i * 3 + 1] = H - sy; out[i * 3 + 2] = 0;
+  }
+  if (!ok) return;
+  pos.array.set(out); pos.needsUpdate = true;
+  // foil: the slab's on-screen perspective tells the foil which way it is tilted
+  const P = (x, y) => hApply(lastH, x, y), L = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  const tl = P(-sw / 2, -sh / 2), tr = P(sw / 2, -sh / 2), bl = P(-sw / 2, sh / 2), br = P(sw / 2, sh / 2);
+  const lft = L(tl, bl), rgt = L(tr, br), top = L(tl, tr), bot = L(bl, br);
+  mat.uniforms.tiltOff.value.set((rgt - lft) / (rgt + lft) * 4, (top - bot) / (top + bot) * 4);
+  const ctr = P(0, 0); glow.position.set(ctr[0], H - ctr[1], -2500); glow.scale.setScalar(Math.max(lft, rgt) * 1.7); glow.material.opacity = 0.5 * quadVis;
+}
+function plainBack() {
+  const c = document.createElement("canvas"); c.width = 600; c.height = 1000; const g = c.getContext("2d");
+  g.fillStyle = "#0c0e13"; g.fillRect(0, 0, 600, 1000);
+  g.strokeStyle = "rgba(230,240,252,.5)"; g.lineWidth = 8; g.strokeRect(14, 14, 572, 972);
+  g.fillStyle = "#e9e9e9"; g.fillRect(60, 56, 480, 170);
+  const gr = g.createLinearGradient(0, 290, 0, 940); gr.addColorStop(0, "#1b2a55"); gr.addColorStop(1, "#0d1630");
+  g.fillStyle = gr; g.fillRect(72, 290, 456, 650);
+  g.fillStyle = "rgba(233,238,246,.7)"; g.textAlign = "center"; g.font = "700 30px Manrope, sans-serif"; g.fillText("No back photo", 300, 615);
+  return c.toDataURL("image/png");
+}
+const PLAIN_BACK = plainBack();
+
+/* ---------- Slabs: Dark Charizard built in, your own saved on this phone ---------- */
+const store = (() => {
+  let p = null;
+  const open = () => p || (p = new Promise((res, rej) => { const r = indexedDB.open("codevault-ar", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" }); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }));
+  const run = async (mode, fn) => { const db = await open(); return new Promise((res, rej) => { const t = db.transaction("slabs", mode); const q = fn(t.objectStore("slabs")); t.oncomplete = () => res(q.result); t.onerror = () => rej(t.error); }); };
+  return { all: () => run("readonly", (s) => s.getAll()), put: (v) => run("readwrite", (s) => s.put(v)), del: (id) => run("readwrite", (s) => s.delete(id)) };
+})();
+let slabs = [...BUILTIN], currentId = null;
+const urls = new Map(), masks = new Map();
+const urlOf = (s, side) => {
+  if (s.builtin) return s[side];
+  const b = s[side]; if (!b) return null; const k = s.id + ":" + side;
+  if (!urls.has(k)) urls.set(k, URL.createObjectURL(b)); return urls.get(k);
+};
+function applyFoil(mat, f, key) {
+  const u = mat.uniforms;
+  if (!f) { u.holo.value = 0; u.useMask.value = 0; u.mask.value = whiteTex; return; }
+  u.holo.value = f.strength != null ? f.strength : 1; u.pattern.value = PAT[f.pattern] != null ? PAT[f.pattern] : 3;
+  const r = f.mask ? f.mask.rect : f.rect; u.art.value.set(r[0], r[1], r[2], r[3]);
+  if (f.mask) { if (!masks.has(key)) masks.set(key, maskTexture(f.mask)); u.mask.value = masks.get(key); u.useMask.value = 1; }
+  else { u.mask.value = whiteTex; u.useMask.value = 0; }
+}
+function selectSlab(id) {
+  const s = slabs.find((x) => x.id === id) || slabs[0]; currentId = s.id;
+  loader.load(urlOf(s, "front"), (t) => { frontMat.uniforms.map.value = t; build(t.image.width / t.image.height); });
+  loader.load(urlOf(s, "back") || PLAIN_BACK, (t) => { backMat.uniforms.map.value = t; });
+  applyFoil(frontMat, s.foil && s.foil.front, s.id + ":f"); applyFoil(backMat, s.foil && s.foil.back, s.id + ":b");
+  manual = handBack; shownSide = 0; flipTarget = Math.round(flip / (2 * Math.PI)) * 2 * Math.PI;
+  $("slabsThumb").src = urlOf(s, "front");
+  try { localStorage.setItem("cvar.current", s.id); } catch (e) {}
+  renderList();
+}
+function renderList() {
+  const list = $("list"); list.textContent = "";
+  slabs.forEach((s) => {
+    const b = document.createElement("div"); b.className = "item" + (s.id === currentId ? " active" : ""); b.tabIndex = 0; b.setAttribute("role", "button");
+    const im = document.createElement("img"); im.alt = ""; im.src = urlOf(s, "front");
+    const tx = document.createElement("div"); const nm = document.createElement("b"); nm.textContent = s.name; const sm = document.createElement("small"); sm.textContent = s.id === currentId ? "Showing now" : (s.sub || "Tap to show"); tx.append(nm, sm);
+    b.append(im, tx);
+    if (!s.builtin) {
+      const del = document.createElement("button"); del.type = "button"; del.className = "del"; del.textContent = "Remove";
+      del.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id) selectSlab(slabs[0].id); else renderList(); toast("Removed"); });
+      b.append(del);
+    } else b.append(document.createElement("span"));
+    const pick = () => { selectSlab(s.id); closeSheets(); toast(s.name); };
+    b.addEventListener("click", pick); b.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+    list.append(b);
   });
+}
+function closeSheets() { $("slabSheet").hidden = $("addSheet").hidden = $("scrim").hidden = true; }
+$("slabsBtn").addEventListener("click", () => { renderList(); $("slabSheet").hidden = false; $("scrim").hidden = false; });
+$("scrim").addEventListener("click", closeSheets);
+(async () => {
+  try { const mine = await store.all(); mine.sort((a, b) => a.created - b.created); slabs = [...BUILTIN, ...mine]; } catch (e) { /* private mode: built-in only */ }
+  let last = null; try { last = localStorage.getItem("cvar.current"); } catch (e) {}
+  selectSlab(slabs.some((s) => s.id === last) ? last : BUILTIN[0].id);
+})();
+
+// add a slab
+let addFront = null, addBack = null;
+function setPick(input, img, assign) {
+  $(input).addEventListener("change", () => { const f = $(input).files[0]; if (!f) return; assign(f); const im = $(img); im.src = URL.createObjectURL(f); im.hidden = false; $("addSave").disabled = !addFront; });
+}
+setPick("aFront", "aFrontPrev", (f) => (addFront = f)); setPick("aBack", "aBackPrev", (f) => (addBack = f));
+$("addOpen").addEventListener("click", () => {
+  addFront = addBack = null; ["aFrontPrev", "aBackPrev"].forEach((id) => { $(id).hidden = true; $(id).removeAttribute("src"); });
+  $("aFront").value = $("aBack").value = $("aName").value = ""; $("addSave").disabled = true;
+  $("slabSheet").hidden = true; $("addSheet").hidden = false; $("scrim").hidden = false;
+});
+$("addCancel").addEventListener("click", closeSheets);
+async function shrink(file, maxH) {
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
+  const s = Math.min(1, maxH / img.naturalHeight), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+  c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(img.src);
+  return new Promise((res) => c.toBlob(res, "image/jpeg", 0.88));
+}
+$("addSave").addEventListener("click", async () => {
+  if (!addFront) return; const btn = $("addSave"); btn.disabled = true; btn.textContent = "Saving…";
+  try {
+    const s = { id: "s" + Date.now(), name: $("aName").value.trim() || "My slab", front: await shrink(addFront, 1100), back: addBack ? await shrink(addBack, 1100) : null, created: Date.now() };
+    try { await store.put(s); } catch (e) { toast("Added for now (this browser can't save it)"); }
+    slabs.push(s); closeSheets(); selectSlab(s.id); toast("Added. Lift your palm to see it");
+  } finally { btn.disabled = false; btn.textContent = "Add slab"; }
+});
+
+/* ---------- Camera + hand tracking ---------- */
+let landmarker = null, stream = null, facing = "environment";
+async function startCamera() {
+  if (stream) stream.getTracks().forEach((t) => t.stop());
+  stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: 960 }, height: { ideal: 720 } }, audio: false });
+  video.srcObject = stream; await video.play();
+  video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
+}
+async function loadModel() {
+  const { FilesetResolver, HandLandmarker } = await import(MP + "/vision_bundle.mjs");
+  const files = await FilesetResolver.forVisionTasks(MP + "/wasm");
+  const opts = (delegate) => ({ baseOptions: { modelAssetPath: MODEL, delegate }, runningMode: "VIDEO", numHands: 1,
+    minHandDetectionConfidence: 0.5, minHandPresenceConfidence: 0.5, minTrackingConfidence: 0.5 });
+  if (IOS) landmarker = await HandLandmarker.createFromOptions(files, opts("CPU"));   // steadier on iPhone Safari
+  else { try { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } }
+}
+$("go").addEventListener("click", async () => {
+  const go = $("go"); go.disabled = true; $("startErr").textContent = "";
+  try {
+    if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw Object.assign(new Error(""), { name: "Insecure" });
+    go.textContent = "Opening camera…"; await startCamera();
+    $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("hint").hidden = false;
+    setPill("Loading hand tracking…", false);
+    requestAnimationFrame(loop);
+    loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
+  } catch (e) {
+    go.disabled = false; go.textContent = "Try again";
+    $("startErr").textContent = e.name === "NotAllowedError" ? "Camera access was blocked. In Settings, allow the camera for this site, then try again."
+      : e.name === "Insecure" ? "Open this page in Safari or Chrome (not inside another app) so the camera can work."
+      : e.name === "NotFoundError" ? "No camera found on this device." : "Couldn't start the camera: " + (e.message || e.name);
+  }
+});
+/* ---------- Tilt mode: your phone is the slab ---------- */
+let mode = "hand";
+const tiltS = { beta: null, gamma: null, b0: null, g0: null }, tE = new THREE.Euler();
+function onOrient(e) {
+  if (e.beta == null) return; tiltS.beta = e.beta; tiltS.gamma = e.gamma;
+  if (tiltS.b0 == null) { tiltS.b0 = e.beta; tiltS.g0 = e.gamma; }   // the way you first hold the phone is "straight"
+}
+// a quick sideways flick of the phone flips the slab
+function onMotion(e) {
+  const r = e.rotationRate; if (!r) return; const now = performance.now();
+  if (Math.abs(r.gamma || 0) > 320 && now - lastFlick > 800) { manual ^= 1; lastFlick = now; try { if (navigator.vibrate) navigator.vibrate(15); } catch (x) {} }
+}
+$("goTilt").addEventListener("click", () => {
+  mode = "tilt"; document.body.classList.add("tilt");
+  const asks = [];   // iPhone asks permission for motion; must be requested straight from the tap
+  try { if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission === "function") asks.push(DeviceOrientationEvent.requestPermission()); } catch (e) {}
+  try { if (window.DeviceMotionEvent && typeof DeviceMotionEvent.requestPermission === "function") asks.push(DeviceMotionEvent.requestPermission()); } catch (e) {}
+  Promise.allSettled(asks).then((rs) => {
+    if (rs.some((r) => r.status === "fulfilled" && r.value !== "granted")) toast("Motion is off. Drag the slab to turn it instead");
+  });
+  addEventListener("deviceorientation", onOrient); addEventListener("devicemotion", onMotion);
+  $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false;
+  setPill("Tilt your phone. Flick it sideways to flip", true);
+  setTimeout(() => { $("pill").style.opacity = "0"; }, 4500);
+  requestAnimationFrame(loop);
+});
+// double-tap the slab to make the current phone angle "straight" again
+canvas.addEventListener("dblclick", () => { if (mode === "tilt" && tiltS.beta != null) { tiltS.b0 = tiltS.beta; tiltS.g0 = tiltS.gamma; } });
+function setPill(text, ok) { $("pillText").textContent = text; $("pill").classList.toggle("ok", ok); }
+
+function toScreen(x, y) {
+  const vw = video.videoWidth || 960, vh = video.videoHeight || 720, s = Math.max(W / vw, H / vh);
+  let px = (W - vw * s) / 2 + x * vw * s; const py = (H - vh * s) / 2 + y * vh * s;
+  if (facing === "user") px = W - px;
+  return [px, py];
+}
+const IDENT = new THREE.Quaternion(), prevQ = new THREE.Quaternion(), rawQ = new THREE.Quaternion(), q0inv = new THREE.Quaternion();
+const handT = { at: -1e9, pos: new THREE.Vector3(), size: 0, q: new THREE.Quaternion() };
+const basis = new THREE.Matrix4();
+function track(lm, wl) {
+  const now = performance.now(), fresh = now - handT.at > 700;   // the hand has just come into view
+  trackPalm(lm, fresh);
+  let cx = 0, cy = 0; for (const i of [0, 5, 9, 13, 17]) { cx += lm[i].x / 5; cy += lm[i].y / 5; }
+  const [px, py] = toScreen(cx, cy), S0 = toScreen(lm[0].x, lm[0].y), S9 = toScreen(lm[9].x, lm[9].y);
+  const S5 = toScreen(lm[5].x, lm[5].y), S17 = toScreen(lm[17].x, lm[17].y);
+  const palmLen = Math.hypot(S9[0] - S0[0], S9[1] - S0[1]), palmW = Math.hypot(S17[0] - S5[0], S17[1] - S5[1]);
+  const size = Math.max(palmLen, palmW * 1.25) * 2.1;
+  // orientation from the 3D hand points (MediaPipe: y down, z away -> here: y up, z toward you)
+  const v = (i) => new THREE.Vector3(wl[i].x, -wl[i].y, -wl[i].z);
+  // The hand's own frame: its knuckle line (pinky -> index knuckle) and the palm's facing direction.
+  const yk = v(5).sub(v(17)).normalize();
+  const n = new THREE.Vector3().crossVectors(v(17).sub(v(5)), v(9).sub(v(0)));
+  n.addScaledVector(yk, -n.dot(yk)).normalize();
+  const x = new THREE.Vector3().crossVectors(yk, n).normalize();
+  basis.makeBasis(x, yk, n); rawQ.setFromRotationMatrix(basis);
+  if (facing === "user") rawQ.set(rawQ.x, -rawQ.y, -rawQ.z, rawQ.w);
+  // how fast the hand is turning: thumb flicks made mid-turn are ignored
+  const turn = prevQ.angleTo(rawQ); prevQ.copy(rawQ);
+  turnSpeed = turnSpeed * 0.7 + turn * 0.3; if (turnSpeed > 0.09) lastTurn = now;
+  // Like a real slab in your hand: when you lift your hand the slab starts upright and face-on, then it copies
+  // every turn of your hand from there (twist, tilt, roll), so rotating your hand all the way over shows the back.
+  if (fresh) q0inv.copy(rawQ).invert();
+  handT.q.copy(rawQ).multiply(q0inv);
+  // True size: the hand tracker measures your hand in real millimetres, and a graded slab is about 152 mm tall.
+  const d2 = (A, B) => Math.hypot(A[0] - B[0], A[1] - B[1]), d3 = (a, b) => Math.max(1e-4, v(a).distanceTo(v(b)));
+  const ppm = Math.max(d2(S0, S9) / d3(0, 9), d2(S5, S17) / d3(5, 17));   // screen pixels per metre at the hand
+  const slabH = 0.152 * ppm;
+  // Where it sits: across the palm, between the knuckles and the base of the thumb (from your photo).
+  const T2 = toScreen(lm[2].x, lm[2].y), mx = (S5[0] + S17[0]) / 2, my = (S5[1] + S17[1]) / 2;
+  handT.pos.set(mx + (T2[0] - mx) * 0.45, H - (my + (T2[1] - my) * 0.45 - slabH * 0.04), 0);
+  handT.size = slabH; handT.at = now;
+  // Thumb flick flips it, like flipping a real slab in your hand: the thumb folds in toward the palm
+  // (or pinches the fingertips) and opens again. Measured in 3D so it works at any angle, and compared with
+  // your own open-thumb position, so it adapts to how you hold your hand.
+  const c3 = v(0).add(v(5)).add(v(9)).add(v(13)).add(v(17)).multiplyScalar(0.2);
+  const pl = Math.max(1e-4, v(9).distanceTo(v(0)));
+  const rPalm = v(4).distanceTo(c3) / pl, rPinch = v(4).distanceTo(v(8)) / pl;
+  if (thumbState === "none") thumbRef = rPalm;
+  thumbRef = Math.max(thumbRef * 0.997, rPalm);
+  // A flick is quick: the thumb tucks in and springs back out within 0.7 s, while the hand itself holds steady.
+  // Slow curls, grips and turning your hand don't count.
+  const closed = rPalm < thumbRef * 0.62 || rPinch < 0.28, open = rPalm > thumbRef * 0.78 && rPinch > 0.36;
+  const steady = now - lastTurn > 250;
+  if (thumbState === "open" && closed) { thumbState = "closed"; thumbClosedAt = now; thumbSteady = steady; }
+  else if (thumbState === "closed" && open) {
+    if (thumbSteady && steady && now - thumbClosedAt < 900 && now - lastFlick > 700) {
+      manual ^= 1; lastFlick = now; try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
+    }
+    thumbState = "open";
+  }
+  else if (thumbState === "none") thumbState = open ? "open" : "wait";
+  else if (thumbState === "wait" && open) thumbState = "open";   // hand arrived with the thumb tucked: wait for it to open first
+  // faint gold dots on your hand, so you can see it's tracked
+  dctx.clearRect(0, 0, W, H); dctx.fillStyle = "rgba(217,190,134,.6)";
+  const vw = video.videoWidth || 960, vh = video.videoHeight || 720, s = Math.max(W / vw, H / vh);
+  for (const p of lm) { dctx.beginPath(); dctx.arc((W - vw * s) / 2 + p.x * vw * s, (H - vh * s) / 2 + p.y * vh * s, 2.5, 0, 6.283); dctx.fill(); }
+}
+
+/* ---------- Flip + drag to spin ---------- */
+$("flipBtn").addEventListener("click", () => { manual ^= 1; });
+canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, yaw: dragYaw }; canvas.setPointerCapture(e.pointerId); });
+canvas.addEventListener("pointermove", (e) => { if (drag) dragYaw = drag.yaw + (e.clientX - drag.x) * 0.012; });
+const endDrag = () => {
+  if (!drag) return; drag = null;
+  const snapTo = Math.round((flipTarget + dragYaw) / Math.PI) * Math.PI; flip += dragYaw; dragYaw = 0; flipTarget = snapTo;
+  shownSide = ((Math.round(snapTo / Math.PI) % 2) + 2) % 2; manual = shownSide ^ handBack;
+};
+canvas.addEventListener("pointerup", endDrag); canvas.addEventListener("pointercancel", endDrag);
+
+/* ---------- Frame loop, with the stabiliser ---------- */
+const cur = { pos: new THREE.Vector3(), size: 100, q: new THREE.Quaternion(), vis: 0 };
+const flipQ = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0);
+let lastVT = -1, wasHand = false; const t0 = performance.now();
+function loop(now) {
+  requestAnimationFrame(loop);
+  const t = (now - t0) / 1000;
+  if (landmarker && video.readyState >= 2 && video.currentTime !== lastVT) {
+    lastVT = video.currentTime;
+    try {
+      const r = landmarker.detectForVideo(video, now);
+      if (r.landmarks && r.landmarks.length && r.worldLandmarks && r.worldLandmarks.length) track(r.landmarks[0], r.worldLandmarks[0]);
+      else dctx.clearRect(0, 0, W, H);
+    } catch (e) { /* skip this frame */ }
+  }
+  if (mode === "tilt") {
+    // the slab counter-turns a little as you tilt, so the spotlight slides across the foil like on a real card
+    const k = Math.PI / 180, cl = (v, m) => Math.max(-m, Math.min(m, v));
+    const bx = tiltS.beta == null ? 0 : cl((tiltS.beta - tiltS.b0) * k * 0.7, 0.55);
+    const gy = tiltS.gamma == null ? 0 : cl((tiltS.gamma - tiltS.g0) * k * 0.7, 0.65);
+    const idle = tiltS.beta == null ? 1 : 0.35;   // a gentle sway, stronger when there's no motion sensor
+    tE.set(bx + 0.05 * idle * Math.sin(t * 0.8), gy + 0.12 * idle * Math.sin(t * 0.5), 0); handT.q.setFromEuler(tE);
+    const asp = mesh ? mesh.geometry.parameters.width : 0.6;
+    handT.size = Math.min(H * 0.6, (W * 0.78) / asp); handT.pos.set(W / 2, H * 0.53, 0); handT.at = now;
+  }
+  const onHand = now - handT.at < 350;
+  if (onHand !== wasHand && landmarker) {
+    wasHand = onHand; $("hint").style.opacity = onHand ? "0" : "1";
+    setPill(onHand ? "Turn your hand over to see the back" : "Hold your hand up like you're holding a slab", onHand);
+    if (!onHand) { dctx.clearRect(0, 0, W, H); handBack = 0; manual = 0; thumbState = "none"; }
+  }
+  const want = (mode === "hand" ? 0 : handBack) ^ manual; if (want !== shownSide) { shownSide = want; flipTarget += Math.PI; }
+  flip += (flipTarget - flip) * 0.14;
+  // appear only on your hand: grow in when it's seen, shrink away when it's gone
+  cur.vis += ((onHand ? 1 : 0) - cur.vis) * (onHand ? 0.18 : 0.12);
+  if (onHand && cur.vis < 0.08) { cur.pos.copy(handT.pos); cur.size = handT.size; cur.q.copy(handT.q); }
+  if (onHand) {
+    // stabiliser: barely moves for tiny shakes, catches up quickly when you really move
+    const speed = cur.pos.distanceTo(handT.pos) / Math.max(60, cur.size);
+    const k = Math.min(0.55, 0.05 + speed * speed * 2.5);
+    cur.pos.lerp(handT.pos, k);
+    cur.size += (handT.size - cur.size) * Math.min(0.4, 0.04 + Math.abs(handT.size - cur.size) / cur.size * 0.8);
+    cur.q.slerp(handT.q, 0.3);   // follows your hand's turns closely, smoothing only the jitter
+  }
+  flipQ.setFromAxisAngle(Y, flip + dragYaw);
+  slab.quaternion.copy(cur.q).multiply(flipQ);
+  slab.visible = cur.vis > 0.03 && !!mesh;
+  const bob = Math.sin(t * 2) * 0.012 * cur.size;
+  slab.position.set(cur.pos.x, cur.pos.y + bob, 0);
+  slab.scale.setScalar(Math.max(1, cur.size * (0.55 + 0.45 * cur.vis)));
+  glow.position.set(cur.pos.x, cur.pos.y - cur.size * 0.05, -2500); glow.scale.setScalar(cur.size * 1.7);
+  glow.material.opacity = 0.55 * cur.vis;
+  if (mode === "hand") { slab.visible = false; drawPinned(onHand); } else quad.visible = false;
+  frontMat.uniforms.time.value = backMat.uniforms.time.value = t;
+  renderer.render(scene, cam3);
+}
+
+/* ---------- Camera switch + snap ---------- */
+$("camBtn").addEventListener("click", async () => {
+  facing = facing === "environment" ? "user" : "environment"; handT.at = -1e9;
+  try { await startCamera(); } catch (e) { facing = facing === "environment" ? "user" : "environment"; await startCamera().catch(() => {}); toast("Couldn't switch camera"); }
+});
+$("snapBtn").addEventListener("click", async () => {
+  const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
+  const cw = canvas.width, ch = canvas.height, kk = cw / W, out = document.createElement("canvas"); out.width = cw; out.height = ch;
+  const g = out.getContext("2d"), vw = video.videoWidth, vh = video.videoHeight, s = Math.max(W / vw, H / vh) * kk;
+  if (mode === "tilt") {
+    const gr = g.createRadialGradient(cw / 2, ch * 0.3, 0, cw / 2, ch * 0.3, Math.max(cw, ch) * 0.75);
+    gr.addColorStop(0, "#262a35"); gr.addColorStop(0.6, "#0d0e13"); gr.addColorStop(1, "#000"); g.fillStyle = gr; g.fillRect(0, 0, cw, ch);
+  } else {
+    g.save(); if (facing === "user") { g.translate(cw, 0); g.scale(-1, 1); }
+    g.drawImage(video, (cw - vw * s) / 2, (ch - vh * s) / 2, vw * s, vh * s); g.restore();
+  }
+  renderer.render(scene, cam3); g.drawImage(canvas, 0, 0);
+  g.font = 14 * kk + "px Michroma, sans-serif"; g.fillStyle = "rgba(255,255,255,.85)"; g.textAlign = "right"; g.fillText("CODE VAULT", cw - 18 * kk, 30 * kk);
+  const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.92)); if (!blob) return;
+  const file = new File([blob], "code-vault-ar.jpg", { type: "image/jpeg" });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === "AbortError") return; } }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "code-vault-ar.jpg"; document.body.append(a); a.click(); a.remove(); toast("Photo saved");
+});
 }
 </script>
 </body>
