@@ -2007,6 +2007,9 @@ function cvData(s) {
   return d ? { ...d, name: (labelLines(s)[0] || s.name) } : null;
 }
 function cvEstimate(d) {   // sales in your grade (nearby grades a little), newer sales weigh more; curated value wins
+  { const me = (d.grader + " " + d.grade).toLowerCase(), my = cvNum(d.grade);   // the market: average of the last 5 sales in exactly this grade
+    const same = (d.sales || []).filter((x) => x.usd > 0 && !String(x.g).includes("·") && (String(x.g).toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader).toUpperCase()) && cvNum(x.g) === my && !/pristine|black/i.test(x.g) === !/pristine|black/i.test(me)))).sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 5);
+    if (same.length) { const v = same.reduce((a, x) => a + x.usd, 0) / same.length; return { t: cvMoney(v), sub: "avg of last " + same.length + (same.length > 1 ? " · " + cvMoney(Math.min(...same.map((x) => x.usd))) + " – " + cvMoney(Math.max(...same.map((x) => x.usd))) : ""), last5: true }; } }
   if (d.market && d.market.text) return { t: d.market.text, sub: d.market.sub || "" };
   const my = cvNum(d.grade), now = Date.now(), yrs = (x) => (now - new Date(String(x.d).length === 7 ? x.d + "-15" : x.d)) / 3.156e10;
   const own = (d.sales || []).filter((x) => !String(x.g).includes("·"));
@@ -2021,7 +2024,7 @@ function cvBuild() {
   const d = cvData(current); cvFor = current ? current.id : null; if (!d) return;
   const me = (d.grader + " " + d.grade).toLowerCase(), sales = (d.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1)), own = sales.filter((x) => !String(x.g).includes("·"));
   const mine = own.find((x) => String(x.g).toLowerCase() === me), est = cvEstimate(d), list = [];
-  list.push({ a: [0.5, -0.32], k: d.market && d.market.label ? d.market.label : "Est. value", v: est ? est.t : "No comps", s: est ? est.sub : "tap for notes", tab: "value", cls: "gold" + (est && est.t.length > 9 ? " text" : "") });
+  list.push({ a: [0.5, -0.32], k: est && est.last5 ? "Market · last 5" : d.market && d.market.label ? d.market.label : "Est. value", v: est ? est.t : "No comps", s: est ? est.sub : "tap for notes", tab: "value", cls: "gold" + (est && est.t.length > 9 ? " text" : "") });
   if (mine) list.push({ a: [0.5, 0.2], k: "Last " + d.grader + " " + d.grade, v: cvMoney(mine.usd), s: cvNice(mine.d) + " · " + mine.v, tab: "sales" });
   else if (own[0]) list.push({ a: [0.5, 0.2], k: "Nearest grade sold", v: cvMoney(own[0].usd), s: own[0].g + " · " + cvNice(own[0].d), tab: "sales" });
   const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me);
