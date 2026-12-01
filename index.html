@@ -1079,6 +1079,8 @@ $("camShot").addEventListener("change", async () => {
     const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];
     if (!snapping) return;
     showReading(L, tall ? top : photo);
+    // a clear reading goes straight to the market check: no extra tap
+    if ((L.cert && L.grade && L.name) || slabs.some((x) => L.cert && certOf(x) === L.cert)) { $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Checking the market…"; $("srGo").click(); }
   } catch (e) { snapClose(); toast("Couldn't open that photo. Try again"); }
 });
 function showReading(L, preview) {
