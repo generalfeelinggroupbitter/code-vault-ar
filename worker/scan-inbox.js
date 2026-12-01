@@ -31,6 +31,22 @@ export default {
       return Response.json(items, { headers: { ...cors, "Cache-Control": "no-store" } });
     }
 
+    // live prices for a scanned card from PokemonPriceTracker (the key stays here, as the secret PPT_KEY); cached for 12 hours
+    if (url.pathname === "/price" && req.method === "GET") {
+      if (!env.PPT_KEY) return Response.json({ error: "no key" }, { status: 500, headers: cors });
+      const q = (url.searchParams.get("q") || "").slice(0, 160).trim(), lang = url.searchParams.get("lang") === "japanese" ? "japanese" : "", via = url.searchParams.get("via") === "parse" ? "parse" : "search";
+      if (!q) return Response.json({ error: "no query" }, { status: 400, headers: cors });
+      const ck = "price:" + via + ":" + lang + ":" + (url.searchParams.get("set") || "") + ":" + (url.searchParams.get("limit") || "") + ":" + q.toLowerCase(), fresh = url.searchParams.get("fresh") === "1";
+      if (!fresh) { const c = await env.SCANS.get(ck); if (c) return new Response(c, { headers: { ...cors, "content-type": "application/json" } }); }
+      const H = { Authorization: "Bearer " + env.PPT_KEY, "content-type": "application/json" }, base = "https://www.pokemonpricetracker.com/api/v2/";
+      const r = via === "parse"
+        ? await fetch(base + "parse-title", { method: "POST", headers: H, body: JSON.stringify({ title: q, ...(lang ? { language: lang } : {}) }) })
+        : await fetch(base + "cards?" + new URLSearchParams({ search: q, includeEbay: "true", days: "90", limit: String(Math.min(20, +url.searchParams.get("limit") || 8)), ...(lang ? { language: lang } : {}), ...(url.searchParams.get("set") ? { set: url.searchParams.get("set").slice(0, 80) } : {}) }), { headers: H });
+      const data = await r.json().catch(() => null), body = JSON.stringify({ status: r.status, q, via, data });
+      if (r.ok) await env.SCANS.put(ck, body, { expirationTtl: 60 * 60 * 12 });
+      return new Response(body, { status: r.ok ? 200 : 502, headers: { ...cors, "content-type": "application/json" } });
+    }
+
     return new Response("Code Vault scan inbox", { headers: cors });
   },
 };
