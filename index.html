@@ -51,6 +51,12 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 .ctl:focus-visible .disc, .iconbtn:focus-visible, .btn:focus-visible, .item:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .flash { position: fixed; inset: 0; z-index: 4; background: #fff; opacity: 0; pointer-events: none; transition: opacity .35s; }
 .flash.on { opacity: .85; transition: none; }
+.chk { position: fixed; z-index: 7; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 118px); display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; font: 800 13px Manrope, sans-serif; white-space: nowrap; color: #1a1200; background: #ffcf4a; box-shadow: 0 6px 24px rgba(0,0,0,.4); transition: opacity .4s; }
+.chk .d { width: 8px; height: 8px; border-radius: 50%; background: currentColor; animation: blink .8s infinite; }
+.chk.run { animation: chkpulse 1.2s ease-in-out infinite; }
+@keyframes chkpulse { 50% { opacity: .55; } }
+.chk.ok { background: #3ddc84; color: #04210f; } .chk.ok .d, .chk.bad .d { animation: none; }
+.chk.bad { background: #ff6b6b; color: #2a0505; } .chk.out { opacity: 0; }
 .toast { position: fixed; z-index: 8; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 112px); padding: 9px 16px; border-radius: 999px; background: var(--fg); color: #000; font-weight: 700; font-size: 13px; }
 .start { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: calc(env(safe-area-inset-top, 0px) + 24px) 24px calc(env(safe-area-inset-bottom, 0px) + 24px); background: #000; overflow: hidden; }
 .start .grid { position: absolute; inset: -2px; pointer-events: none;
@@ -341,6 +347,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 <svg id="link" aria-hidden="true"><defs><filter id="lg"><feGaussianBlur stdDeviation="1.6"/></filter></defs></svg>
 <aside class="info" id="info" hidden aria-live="polite"></aside>
 <div class="toast" id="toast" hidden></div>
+<div class="chk" id="chk" hidden role="status" aria-live="polite"><span class="d"></span><span id="chkT"></span></div>
 
 <div class="start" id="start">
   <div class="grid" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
@@ -1214,16 +1221,27 @@ async function watchScan(s, L) {
   }
 }
 // The inbox asks Claude to find this card's recent sales on the web (each with a link); a card is checked once, then saved for everyone
+// the comps check, on screen: a flashing "Checking comps" while it runs, then a green "Checks done" for 5 seconds
+let chkT0 = 0, chkTimer = 0, chkHide = 0;
+function chkStart(what) {
+  clearInterval(chkTimer); clearTimeout(chkHide); chkT0 = Date.now(); const c = $("chk"); c.hidden = false; c.className = "chk run";
+  const tick = () => { $("chkT").textContent = "Checking comps · " + what + " · " + Math.round((Date.now() - chkT0) / 1000) + "s"; }; tick(); chkTimer = setInterval(tick, 1000);
+}
+function chkDone(text, ok) {
+  clearInterval(chkTimer); clearTimeout(chkHide); const c = $("chk"); c.hidden = false; c.className = "chk " + (ok === false ? "bad" : "ok");
+  $("chkT").textContent = (ok === false ? "✕ " : "✓ ") + text;
+  chkHide = setTimeout(() => { c.classList.add("out"); setTimeout(() => { c.hidden = true; c.className = "chk"; }, 450); }, 5000);
+}
 async function claudeCheck(s, L) {
   if (!SCAN_INBOX) return;
   const q = new URLSearchParams({ key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert || "", year: L.year || "", num: L.num || "" });
-  toast("New card · checking the web (a few cents of API credit)"); let fails = 0;
+  chkStart("searching the web"); let fails = 0;
   for (let i = 0; i < 12 && (realId === s.id || infoFor === s.id); i++) {
     let r = null; try { r = await (await fetch(SCAN_INBOX + "/check?" + q)).json(); } catch (e) {}
-    if (r && r.sales && r.sales.length) { applyResearch(s, { ...r, name: s.name }); s.info.title = r.name; if (r.note) s.info.note = r.note; return; }
+    if (r && r.sales && r.sales.length) { applyResearch(s, { ...r, name: s.name }); s.info.title = r.name; if (r.note) s.info.note = r.note; chkDone("Checks done · " + r.sales.length + " sales found"); return; }
     if (r && r.pending) { await new Promise((res) => setTimeout(res, 12000)); continue; }
-    if (r && !r.error) { s.info.pending = false; s.info.note = "No recent sales found online for this card. " + (r.note || ""); histSave(s); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
-    if (++fails >= 2) { s.info.pending = false; s.info.note = "The web check didn't work this time" + (r && r.error === "daily limit" ? " (today's limit of 40 checks is used up)" : "") + "."; if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }   // one retry at most, so a failing check never keeps spending
+    if (r && !r.error) { s.info.pending = false; s.info.note = "No recent sales found online for this card. " + (r.note || ""); histSave(s); chkDone("Checks done · no sales found online"); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
+    if (++fails >= 2) { chkDone("Check didn't work · try again later", false); s.info.pending = false; s.info.note = "The web check didn't work this time" + (r && r.error === "daily limit" ? " (today's limit of 40 checks is used up)" : "") + "."; if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }   // one retry at most, so a failing check never keeps spending
     await new Promise((res) => setTimeout(res, 20000));
   }
 }
@@ -1285,9 +1303,9 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
   const known = vaultMatch(L);
   const data = await marketFor(L);
   let s;
-  if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
+  if (known) { s = known; selectSlab(known.id); chkDone("Checks done · comps from your vault"); }   // the very same slab is already researched: keep that and add the live data's links
   else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = !(data.sales && data.sales.length);
-    data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); }); }   // comps already checked on Alt load at once; only new cards go to the web check
+    data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); else chkDone("Checks done · " + ((r.sales || []).length) + " sales on file"); }); }   // comps already checked on Alt load at once; only new cards go to the web check
   if (known && known.info) known.info.links = data.links;
   snapClose(); if (!known) { infoTab = null; drawDetail(); }
   if (f.read && (f.read.lines.length || f.read.barcode)) s.info.labelRead = f.read;
