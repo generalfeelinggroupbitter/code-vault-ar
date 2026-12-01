@@ -45,15 +45,30 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 .flash { position: fixed; inset: 0; z-index: 4; background: #fff; opacity: 0; pointer-events: none; transition: opacity .35s; }
 .flash.on { opacity: .85; transition: none; }
 .toast { position: fixed; z-index: 8; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 112px); padding: 9px 16px; border-radius: 999px; background: var(--fg); color: #000; font-weight: 700; font-size: 13px; }
-.start { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: 24px; background: radial-gradient(ellipse at 50% 36%, #1a1d26, #000 70%); }
-.start .box { max-width: 360px; display: grid; gap: 18px; justify-items: center; text-align: center; }
-.start .pair { position: relative; width: 190px; height: 210px; }
-.start .pair img { position: absolute; width: 118px; border-radius: 9px; box-shadow: 0 24px 70px rgba(150,180,255,.22); }
-.start .pair img:first-child { left: 8px; top: 18px; transform: rotate(-9deg); }
-.start .pair img:last-child { right: 8px; top: 0; transform: rotate(7deg); }
-.start h1 { margin: 0; font: 400 19px/1.35 Michroma, sans-serif; letter-spacing: .08em; }
-.steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; text-align: left; color: var(--muted); }
-.steps b { color: var(--fg); }
+.start { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: calc(env(safe-area-inset-top, 0px) + 24px) 24px calc(env(safe-area-inset-bottom, 0px) + 24px); background: #000; overflow: hidden; }
+.start .grid { position: absolute; inset: -2px; pointer-events: none;
+  background-image: linear-gradient(rgba(217,190,134,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(217,190,134,.07) 1px, transparent 1px);
+  background-size: 28px 28px; -webkit-mask: radial-gradient(ellipse 75% 55% at 50% 40%, #000 30%, transparent 75%); mask: radial-gradient(ellipse 75% 55% at 50% 40%, #000 30%, transparent 75%); }
+.start .glow { position: absolute; left: 50%; top: 36%; width: 520px; height: 520px; transform: translate(-50%, -50%); pointer-events: none; background: radial-gradient(circle, rgba(140,170,255,.16), rgba(217,190,134,.06) 40%, transparent 68%); }
+.start .box { position: relative; width: min(380px, 100%); display: grid; gap: 22px; justify-items: center; text-align: center; }
+.eyebrow { font: 400 10.5px/1 Michroma, sans-serif; letter-spacing: .34em; text-transform: uppercase; color: var(--gold); display: flex; align-items: center; gap: 10px; }
+.eyebrow::before, .eyebrow::after { content: ""; width: 26px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.eyebrow::after { transform: scaleX(-1); }
+.stage3d { perspective: 900px; width: 168px; height: 278px; margin: 4px 0 2px; }
+.card3d { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; animation: turn 9s ease-in-out infinite; }
+.card3d img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 10px; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  box-shadow: 0 30px 80px rgba(120,150,255,.22), 0 0 0 1px rgba(255,255,255,.12); }
+.card3d .b { transform: rotateY(180deg); }
+.card3d .sheen { position: absolute; inset: 0; border-radius: 10px; pointer-events: none; mix-blend-mode: screen; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.28) 46%, rgba(160,200,255,.18) 52%, transparent 66%); background-size: 260% 100%; animation: sweep 4.5s ease-in-out infinite; }
+@keyframes turn { 0%, 100% { transform: rotateY(-16deg) rotateX(4deg); } 38% { transform: rotateY(16deg) rotateX(-3deg); } 50%, 62% { transform: rotateY(180deg); } 80% { transform: rotateY(344deg); } }
+@keyframes sweep { 0% { background-position: 120% 0; } 60%, 100% { background-position: -40% 0; } }
+.start h1 { margin: 0; font: 400 22px/1.3 Michroma, sans-serif; letter-spacing: .06em; text-wrap: balance; }
+.start .lede { margin: -8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.5; max-width: 32ch; }
+.specs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.specs li { font: 600 12px Manrope, sans-serif; color: var(--fg); padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(217,190,134,.28); background: rgba(217,190,134,.05); }
+.startbtn { width: 100%; min-height: 54px; font-size: 16px; letter-spacing: .02em; background: linear-gradient(180deg, #fff, #dfe4ec); box-shadow: 0 10px 40px rgba(160,190,255,.18); }
+@media (prefers-reduced-motion: reduce) { .card3d, .card3d .sheen { animation: none; } }
 .btn { border: 0; border-radius: 999px; padding: 14px 28px; min-height: 50px; font: 800 16px Manrope, sans-serif; background: var(--fg); color: #000; cursor: pointer; }
 .btn:disabled { opacity: .45; }
 .btn.ghost { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1px rgba(255,255,255,.28); }
@@ -120,13 +135,15 @@ body.fitting .bottom, body.fitting #pill { display: none; }
 <div class="toast" id="toast" hidden></div>
 
 <div class="start" id="start">
+  <div class="grid" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
   <div class="box">
-    <div class="pair"><img src="slabs/dark-charizard-back.jpg" alt=""><img src="slabs/dark-charizard-front.jpg" alt="Dark Charizard slab"></div>
-    <h1>Show off your slabs</h1>
-    <div class="choices">
-      <button class="btn" id="go" type="button">In your hand<small>Hold your hand up like you're holding a slab</small></button>
-      <button id="goTilt" type="button" hidden></button>
-    </div>
+    <div class="eyebrow">Code Vault AR</div>
+    <div class="stage3d" aria-hidden="true"><div class="card3d"><img class="f" src="slabs/home-front.jpg" alt=""><img class="b" src="slabs/home-back.jpg" alt=""><span class="sheen"></span></div></div>
+    <h1>Your slab, in your hand</h1>
+    <p class="lede">Hold up your hand and your slab appears in it, at real size. Take it anywhere, snap it, share it.</p>
+    <ul class="specs"><li>Hand-tracked</li><li>Real size</li><li>Pinch to flip</li></ul>
+    <button class="btn startbtn" id="go" type="button">Start</button>
+    <button id="goTilt" type="button" hidden></button>
     <p class="err" id="startErr" role="alert"></p>
   </div>
 </div>
@@ -371,8 +388,12 @@ function trackPalm(lm, fresh) {
   const kx = palm[3][0] - palm[2][0], ky = palm[3][1] - palm[2][1], span = Math.max(1, Math.hypot(kx, ky));
   const perp = (q) => Math.abs(kx * (q[1] - palm[2][1]) - ky * (q[0] - palm[2][0])) / span;
   const az = (perp(palm[0]) + perp(palm[1])) / 2 / span;
-  zRef = fresh ? az : Math.max(zRef * 0.997, az);
-  squeeze = Math.max(0.12, Math.min(1, az / Math.max(1e-4, zRef)));
+  // Only trust the twist when the whole palm is in view. Up close the hand runs off the screen edges and the
+  // palm shape distorts, which used to squash the slab edge-on.
+  const inView = palm.every((q) => q[0] > W * 0.04 && q[0] < W * 0.96 && q[1] > H * 0.04 && q[1] < H * 0.96) && scale < Math.min(W, H) * 0.55;
+  zRef = fresh ? az : Math.max(zRef * 0.98, az);          // forgets old poses within about a second
+  const sq = inView ? Math.max(0.6, Math.min(1, az / Math.max(1e-4, zRef))) : 1;
+  squeeze += (sq - squeeze) * 0.25;
   if (twist === "flat" && az < zRef * 0.32) { twist = "edge"; twistAt = now; twistSign = Math.sign(sa); }
   else if (twist === "edge") {
     if (az > zRef * 0.55) {
