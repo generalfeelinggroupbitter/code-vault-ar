@@ -204,7 +204,7 @@ body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 .vstat i { grid-column: 1 / -1; font: 700 8.5px Michroma, sans-serif; font-style: normal; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
 .vstat b { font: 700 28px/1.1 "JetBrains Mono", ui-monospace, monospace; color: #fff; text-shadow: 0 0 16px rgba(217,190,134,.45); }
 .vstat small { color: var(--muted); font-size: 12px; text-align: right; }
-.vtabs { margin: 12px auto 12px; width: calc(100% - 36px); max-width: 724px; display: grid; grid-template-columns: 1fr 1fr; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.07); box-sizing: border-box; }
+.vtabs { margin: 12px auto 12px; width: calc(100% - 36px); max-width: 724px; display: grid; grid-template-columns: 1fr 1fr 1fr; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.07); box-sizing: border-box; }
 .vtabs button { border: 0; background: none; color: var(--muted); font: 800 13px Manrope, sans-serif; padding: 10px 0; border-radius: 999px; cursor: pointer; }
 .vtabs button[aria-selected="true"] { background: var(--fg); color: #000; }
 .vtabs button.g[aria-selected="true"] { background: linear-gradient(135deg, #f6e27a, #c9a227); }
@@ -363,7 +363,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 <section class="vault" id="vault" hidden role="dialog" aria-label="Vault">
   <div class="vhead"><span class="eb" id="vEyebrow">Code Vault</span><button class="vx" id="vClose" type="button" aria-label="Close">✕</button><h2 id="vTitle">Vault</h2>
     <div class="vstat" id="vStat"><i id="vStatK">Vault value</i><b id="vStatV">—</b><small id="vStatS"></small></div></div>
-  <div class="vtabs" role="tablist"><button id="vtMine" type="button" role="tab">My Vault</button><button class="g" id="vtGrail" type="button" role="tab">Grail Trials</button></div>
+  <div class="vtabs" role="tablist"><button id="vtMine" type="button" role="tab">My Vault</button><button class="g" id="vtGrail" type="button" role="tab">Grail Trials</button><button id="vtScans" type="button" role="tab">Scans</button></div>
   <div class="vgrid" id="vGrid"></div>
 </section>
 <section class="vshow" id="vShow" hidden role="dialog" aria-label="Slab">
@@ -713,7 +713,7 @@ function selectSlab(id) {
   renderList();
 }
 let vaultTab = "mine", vaultPick = false;
-try { vaultTab = localStorage.getItem("cvar.vtab") === "grail" ? "grail" : "mine"; } catch (e) {}
+try { const v = localStorage.getItem("cvar.vtab"); vaultTab = v === "grail" || v === "scans" ? v : "mine"; } catch (e) {}
 function valueOf(s) {   // what a tile shows: the researched value, else the estimate from sales in its grade
   const d = s.info; if (!d) return null;
   if (d.market && d.market.text) return { t: d.market.text, v: d.market.v || 0 };
@@ -726,8 +726,9 @@ function openVault(pick) {
 function renderList() {
   const grid = $("vGrid"); if (!grid) return; grid.textContent = "";
   const mine = slabs.filter((s) => !s.grail), grails = slabs.filter((s) => s.grail), g = vaultTab === "grail";
-  $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grail Trials · " + grails.length;
-  $("vtMine").setAttribute("aria-selected", String(!g)); $("vtGrail").setAttribute("aria-selected", String(g));
+  $("vtMine").setAttribute("aria-selected", String(vaultTab === "mine")); $("vtGrail").setAttribute("aria-selected", String(g)); $("vtScans").setAttribute("aria-selected", String(vaultTab === "scans"));
+  const hist = histAll(); $("vtScans").textContent = "Scans · " + hist.length; $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grails · " + grails.length;
+  if (vaultTab === "scans" && !vaultPick) { renderScans(grid, hist); return; }
   $("vEyebrow").textContent = vaultPick ? "Scan & Check" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
   const group = g ? grails : mine, vals = group.map(valueOf), tot = vals.reduce((a, v) => a + (v ? v.v : 0), 0), plus = vals.some((v) => v && /\+$/.test(v.t));
   $("vStatK").textContent = g ? "Grail trials · combined" : "Vault value"; $("vStatV").textContent = tot ? money(tot) + (plus ? "+" : "") : "—";
@@ -751,13 +752,33 @@ function renderList() {
   if (!g) { const ad = el("button", "vt add"); ad.type = "button"; ad.append(el("span", "", "+"), el("div", "", "Add a slab")); ad.addEventListener("click", () => openAdd()); grid.append(ad); }
 }
 $("vtMine").addEventListener("click", () => { vaultTab = "mine"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
+$("vtScans").addEventListener("click", () => { vaultTab = "scans"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
+function renderScans(grid, hist) {
+  $("vStatK").textContent = "Scan history"; $("vStatV").textContent = hist.length ? String(hist.length) : "—";
+  $("vStatS").textContent = hist.length ? "slabs scanned · newest first · saved on this phone" : "";
+  if (!hist.length) { grid.append(el("div", "vnote", "Nothing scanned yet. Open Scan & Check, hold up a slab, and it shows up here with its comps.")); return; }
+  hist.forEach((e) => {
+    const v = valueOf({ info: e.info }), t = el("div", "vt"); t.tabIndex = 0; t.setAttribute("role", "button");
+    const ph = el("div", "ph"); if (e.thumb) { const im = el("img"); im.alt = ""; im.loading = "lazy"; im.src = e.thumb; ph.append(im); }
+    const gr = ((e.grader || "") + " " + (e.grade || "")).trim(); if (gr) ph.append(el("span", "gr", gr));
+    const when = new Date(e.at).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+    const row = el("div", "vrow"); row.append(el("div", "val" + (v ? "" : " none"), v ? v.t : e.info.pending ? "Checking…" : "No comps"));
+    t.prepend(ph); t.append(el("b", "", e.name || "Scanned slab"), el("small", "", "Scanned " + when + (e.inVault ? " · in your vault" : "") + (e.cert ? " · cert " + e.cert : "")), row);
+    const rm = el("button", "rm", "Remove"); rm.type = "button";
+    rm.addEventListener("click", (x) => { x.stopPropagation(); try { localStorage.setItem(HIST, JSON.stringify(histAll().filter((y) => y.key !== e.key))); } catch (y) {} renderList(); });
+    t.append(rm);
+    const open = () => openShowcase({ id: "hist-" + e.key, name: e.name || "Scanned slab", builtin: true, hist: true, front: e.thumb, back: e.thumb, info: e.info });
+    t.addEventListener("click", open); t.addEventListener("keydown", (x) => { if (x.key === "Enter" || x.key === " ") { x.preventDefault(); open(); } });
+    grid.append(t);
+  });
+}
 $("vtGrail").addEventListener("click", () => { vaultTab = "grail"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
 $("vClose").addEventListener("click", () => closeSheets());
 
 let showcase = null;
 function openShowcase(s) {
   showcase = { s, prev: infoSlab, back: false }; document.body.classList.add("showcase");
-  $("vsName").textContent = s.name; $("vsEb").textContent = s.grail ? "Grail trial" : "My vault"; $("vsImg").src = urlOf(s, "front"); $("vsImg").style.transform = "";
+  $("vsName").textContent = s.name; $("vsEb").textContent = s.hist ? "Scan history" : s.grail ? "Grail trial" : "My vault"; $("vsHold").hidden = !!s.hist; $("vsImg").src = urlOf(s, "front"); $("vsImg").style.transform = "";
   $("vShow").hidden = false; infoTab = null; renderInfo(s); coShownAt = 0; chips.forEach((c) => (c.x = -1));
   vsTip(); requestAnimationFrame(showTick);
 }
@@ -921,7 +942,7 @@ async function findSlabs(src, sw, sh, cands, fracs, angles) {
 }
 // follow the slab you're holding, live, so the pointers stay on it
 let follow = null;
-function startTrack(s, at, tpl) { follow = { s, tpl, cx: at ? at.cx : 0, cy: at ? at.cy : 0, h: at ? at.h : 0, w: at ? at.h * 0.62 : 0, ang: 0, ok: !!at, miss: 0, at: 0, reacq: 0, busy: false, klt: null, vt: -1 }; }
+function startTrack(s, at, tpl) { follow = { s, tpl, cx: at ? at.cx : 0, cy: at ? at.cy : 0, h: at ? at.h : 0, w: at ? at.h * 0.62 : 0, ang: 0, ok: !!at, miss: 0, at: 0, reacq: 0, busy: false, klt: null, vt: -1, nChk: 0 }; }
 // following the slab: corner points tracked frame to frame (klt.js), so the pointers stay on it as it moves, turns and comes closer
 const kCv = document.createElement("canvas"), kCtx = kCv.getContext("2d", { willReadFrequently: true }); let kG = null;
 function kltTick() {
@@ -934,19 +955,36 @@ function kltTick() {
     if (!t.start(kG, w, h, { cx: follow.cx * k, cy: follow.cy * k, w: (follow.w || follow.h * 0.62) * k, h: follow.h * k, ang: follow.ang || 0 })) { follow.ok = false; return; }
     follow.klt = t; return;
   }
-  if (!follow.klt.update(kG)) { follow.klt = null; follow.ok = false; return; }   // lost it: the finder below looks for it again
+  if (!follow.klt.update(kG)) { follow.klt = null; follow.ok = false; follow.lostAt = performance.now(); return; }   // lost it: the finder below looks for it again
   const st = follow.klt.state();
   follow.cx = st.cx / k; follow.cy = st.cy / k; follow.h = st.h / k; follow.w = st.w / k; follow.ang = st.ang;
+  if (++follow.nChk % 12 === 0 && Math.abs(st.ang) < 0.35) {   // now and then: is it still the slab under the points (not the background)?
+    const t = follow.tpl || tplFor(follow.s), sc = t ? boxScore(t.b, { x: follow.cx - follow.w / 2, y: follow.cy - follow.h / 2, w: follow.w, h: follow.h }) : 1;
+    follow.bad = sc < 0.2 ? (follow.bad || 0) + 1 : 0; if (follow.bad >= 2) { follow.klt = null; follow.ok = false; follow.bad = 0; follow.lostAt = performance.now(); }
+  }
 }
 async function trackTick(now) {
   if (follow && follow.ok && !follow.busy && video.readyState >= 2 && video.videoWidth) { try { kltTick(); } catch (e) { follow.klt = null; } return; }
   if (!follow || follow.busy || now - follow.at < 70 || video.readyState < 2 || !video.videoWidth) return;
   const t = follow.tpl || tplFor(follow.s); if (!t) return; follow.at = now;
   const vw = video.videoWidth, vh = video.videoHeight;
-  if (!follow.ok) {   // lost it: look for it again across the picture now and then
-    if (now - follow.reacq < 400) return; follow.reacq = now; follow.busy = true;
-    try { const r = (await findSlabs(video, vw, vh, [{ s: follow.s, t: t.a }], [0.3, 0.4, 0.52, 0.66, 0.82], [-0.12, 0, 0.12]))[0];
-      if (follow && r.score > 0.55) Object.assign(follow, { cx: r.cx, cy: r.cy, h: r.h, w: r.h * 0.62, ang: 0, ok: true, miss: 0, klt: null }); } finally { if (follow) follow.busy = false; }
+  if (!follow.ok) {   // lost it: look for it again, in the guide frame first (where you'd hold it), then across the picture
+    if (now - follow.reacq < 300) return; follow.reacq = now; follow.busy = true; if (!follow.lostAt) follow.lostAt = now;
+    const relock = (cx, cy, h, w) => { Object.assign(follow, { cx, cy, h, w: w || h * 0.62, ang: 0, ok: true, miss: 0, klt: null, lostAt: 0 }); };
+    try {
+      const g = videoBox(); if (boxScore(t.b, g) > 0.45) { relock(g.x + g.w / 2, g.y + g.h / 2, g.h, g.w); return; }
+      const r = (await findSlabs(video, vw, vh, [{ s: follow.s, t: t.a }], [0.3, 0.4, 0.52, 0.66, 0.82], [-0.12, 0, 0.12]))[0];
+      if (follow && r.score > 0.5) {   // seen twice in the same place before locking on, so a blurry or passing frame can't fool it
+        const c = follow.cand; if (c && Math.hypot(c.cx - r.cx, c.cy - r.cy) < r.h * 0.12 && Math.abs(c.h - r.h) < r.h * 0.15) { follow.cand = null; relock(r.cx, r.cy, r.h); return; }
+        follow.cand = { cx: r.cx, cy: r.cy, h: r.h }; return; }
+      follow.cand = null;
+      // still not found after a few seconds: read the label again (Claude) and lock on if it's the same slab
+      if (follow && now - follow.lostAt > 2500 && now - (follow.visAt || 0) > 4000 && !autoBusy) {
+        const lb = labelBox(g, vw, vh); if (sharpness(video, lb.x, lb.y, lb.w, lb.h) < 5) return;
+        follow.visAt = now; const rd = await readFrameLabel(false), mineCert = certOf(follow.s) || String(follow.s.id).replace(/^scan-/, "");
+        if (follow && ((rd.L.cert && rd.L.cert === mineCert) || vaultMatch(rd.L) === follow.s)) relock(rd.box.x + rd.box.w / 2, rd.box.y + rd.box.h / 2, rd.box.h, rd.box.w);
+      }
+    } finally { if (follow) follow.busy = false; }
     return;
   }
   const TW = 24, TH = 40, v = new Float32Array(TW * TH * 3); let best = { sc: -1 };
@@ -961,6 +999,11 @@ async function trackTick(now) {
   }
   if (best.sc > 0.4) { follow.cx += (best.cx - follow.cx) * 0.6; follow.cy += (best.cy - follow.cy) * 0.6; follow.h += (best.h - follow.h) * 0.35; follow.miss = 0; }
   else if (++follow.miss > 12) follow.ok = false;
+}
+function boxScore(tb, b) {   // how much the picture inside box b looks like the slab's fingerprint (-1..1)
+  if (!tb || b.w < 8 || b.h < 8) return -1; const TW = 24, TH = 40, v = new Float32Array(TW * TH * 3);
+  fCv.width = TW; fCv.height = TH; fCtx.drawImage(video, b.x, b.y, b.w, b.h, 0, 0, TW, TH);
+  return feats(fCtx.getImageData(0, 0, TW, TH).data, TW, 0, 0, TW, TH, v) ? dot3(v, tb) : -1;
 }
 function trackScreen() {   // the followed slab's box on screen
   const vw = video.videoWidth, vh = video.videoHeight, sc = Math.max(W / vw, H / vh), ox = (W - vw * sc) / 2, oy = (H - vh * sc) / 2;
@@ -1136,7 +1179,22 @@ function applyResearch(s, r) {
   d.source = r.source || "Alt · eBay · Goldin · Fanatics · Heritage"; d.asOf = r.asOf || d.asOf;
   if (r.name) s.name = r.name;
   if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText("Comps in · " + s.name, true); }
+  if (String(s.id).startsWith("scan-")) histSave(s);
 }
+// Scan history: every slab you scan, with its comps, kept on this phone (newest first, up to 60)
+const HIST = "cvar.history";
+function histAll() { try { return JSON.parse(localStorage.getItem(HIST) || "[]"); } catch (e) { return []; } }
+function histSave(s, thumb) {
+  const d = s.info || {}, cert = certOf(s) || String(s.id || "").replace(/^scan-/, "").replace(/\D/g, ""), key = cert ? "c:" + cert : "n:" + String(s.name || "").toLowerCase();
+  let h = histAll(); const old = h.find((x) => x.key === key);
+  const pick = (k, dflt) => (d[k] == null ? dflt : d[k]);
+  const e = { key, at: Date.now(), name: s.name, grader: d.grader || "", grade: d.grade || "", cert, inVault: !String(s.id).startsWith("scan-"), thumb: thumb || (old && old.thumb) || "",
+    info: JSON.parse(JSON.stringify({ grader: d.grader || "", grade: d.grade || "", cert, sales: pick("sales", []), market: pick("market", null), story: pick("story", []), note: pick("note", ""), live: pick("live", []), liveAsOf: pick("liveAsOf", ""), pop: pick("pop", []), popHigher: pick("popHigher", null), source: pick("source", ""), asOf: pick("asOf", ""), links: pick("links", null), pending: !!d.pending })) };
+  h = [e, ...h.filter((x) => x.key !== key)].slice(0, 60);
+  for (let n = h.length; n > 0; n = Math.floor(n * 0.7)) { try { localStorage.setItem(HIST, JSON.stringify(h.slice(0, n))); break; } catch (x) {} }   // drop the oldest if the phone's storage is full
+  if (!$("vault").hidden && vaultTab === "scans") renderList();
+}
+function thumbOf(src, b) { try { const c = document.createElement("canvas"); c.width = 260; c.height = Math.round(260 * b.h / b.w); c.getContext("2d").drawImage(src, b.x, b.y, b.w, b.h, 0, 0, c.width, c.height); return c.toDataURL("image/jpeg", 0.72); } catch (e) { return ""; } }
 const SCAN_INBOX = "https://codevault-scans.generalfeelinggroup.workers.dev";   // the Cloudflare scan inbox (worker/scan-inbox.js)
 async function watchScan(s, L) {
   const note = { key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num };
@@ -1156,7 +1214,7 @@ async function claudeCheck(s, L) {
     let r = null; try { r = await (await fetch(SCAN_INBOX + "/check?" + q)).json(); } catch (e) {}
     if (r && r.sales && r.sales.length) { applyResearch(s, { ...r, name: s.name }); s.info.title = r.name; if (r.note) s.info.note = r.note; return; }
     if (r && r.pending) { await new Promise((res) => setTimeout(res, 12000)); continue; }
-    if (r && !r.error) { s.info.pending = false; s.info.note = "No recent sales found online for this card. " + (r.note || ""); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
+    if (r && !r.error) { s.info.pending = false; s.info.note = "No recent sales found online for this card. " + (r.note || ""); histSave(s); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
     if (++fails >= 2) { s.info.pending = false; s.info.note = "The web check didn't work this time" + (r && r.error === "daily limit" ? " (today's limit of 40 checks is used up)" : "") + "."; if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }   // one retry at most, so a failing check never keeps spending
     await new Promise((res) => setTimeout(res, 20000));
   }
@@ -1222,6 +1280,7 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
     data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); }); }   // comps already checked on Alt load at once; only new cards go to the web check
   if (known && known.info) known.info.links = data.links;
   snapClose(); if (!known) { infoTab = null; drawDetail(); }
+  histSave(s, look ? thumbOf(look.src, look.box) : (known && known.front) || "");
   if (look) {   // the frame we read the label from shows the slab: lock on to it straight away
     const b = look.box; let tpl = null; try { tpl = tplRect(look.src, b.x, b.y, b.w, b.h); } catch (e) {}
     foundReal(s, "snap", { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl); return;
