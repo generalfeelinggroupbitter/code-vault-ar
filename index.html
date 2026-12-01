@@ -611,7 +611,7 @@ function trackPalm(lm, fresh) {
 function drawPinned(onHand) {
   quadVis += ((onHand ? 1 : 0) - quadVis) * (onHand ? 0.25 : 0.15);
   if (realMode) { quad.visible = false; glow.material.opacity = 0;
-    if (realId && follow && follow.ok) { const b = trackScreen(), f = $("rFrame"); showFrame(true); f.classList.add("ok"); f.style.cssText = `left:${b.cx - b.w / 2}px;top:${b.cy - b.h / 2}px;width:${b.w}px;height:${b.h}px`;
+    if (realId && follow && follow.ok) { const b = trackScreen(), f = $("rFrame"); showFrame(true); f.classList.add("ok"); $("rFrameText").textContent = ""; f.style.cssText = `left:${b.cx - b.w / 2}px;top:${b.cy - b.h / 2}px;width:${b.w}px;height:${b.h}px`;
       placeInfo((fx, fy) => [b.cx + fx * b.w, b.cy + fy * b.h], [b.cx - b.w / 2, b.cx + b.w / 2, b.cy - b.h / 2, b.cy + b.h / 2], 1); }
     else { showFrame(true); placeFrame(); }
     return; }
@@ -772,7 +772,10 @@ function frameBox() {   // the guide frame: bigger while scanning so the slab fi
 function placeFrame() {   // no hand in view (or still scanning): pointers anchor to the guide frame
   const { fw, fh, cx, cy, x, y } = frameBox(), f = $("rFrame");
   f.style.cssText = `left:${x}px;top:${y}px;width:${fw}px;height:${fh}px`;
-  placeInfo((fx, fy) => [cx + fx * fw, cy + fy * fh], [x, x + fw, y, y + fh], realId ? 1 : 0);
+  // the slab is checked but out of view: keep its info off screen until it's back in front of the camera
+  const canFollow = realId && follow && (follow.tpl || tpls.get(follow.s.id));
+  if (canFollow) { $("rFrameText").textContent = "Bring your slab back to see its info"; f.classList.remove("ok"); }
+  placeInfo((fx, fy) => [cx + fx * fw, cy + fy * fh], [x, x + fw, y, y + fh], realId && !canFollow ? 1 : 0);
 }
 function setReal(on) {
   realMode = on; realId = null; document.body.classList.toggle("real", on);
