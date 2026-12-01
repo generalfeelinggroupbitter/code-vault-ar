@@ -1075,8 +1075,11 @@ function applyResearch(s, r) {
   if (r.name) s.name = r.name;
   if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText("Comps in · " + s.name, true); }
 }
+const SCAN_INBOX = "";   // your Cloudflare scan inbox (worker/scan-inbox.js), e.g. https://codevault-scans.<you>.workers.dev
 async function watchScan(s, L) {
-  try { localStorage.setItem("cvar.lastScan", JSON.stringify({ key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert, at: new Date().toISOString() })); } catch (e) {}
+  const note = { key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num };
+  try { localStorage.setItem("cvar.lastScan", JSON.stringify({ ...note, at: new Date().toISOString() })); } catch (e) {}
+  if (SCAN_INBOX && !(await scanResearch(L))) fetch(SCAN_INBOX + "/scan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(note) }).catch(() => {});
   for (let i = 0; i < 240; i++) {   // up to 2 hours
     const r = await scanResearch(L); if (r) { applyResearch(s, r); return; }
     if (realId !== s.id) return; await new Promise((res) => setTimeout(res, 30000));
