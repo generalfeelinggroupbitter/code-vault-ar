@@ -9,7 +9,7 @@
 <title>Code Vault AR</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Michroma&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* Code Vault AR
    Lift your open palm: the slab appears on it, front first. Turn your hand over (or flick) to flip.
@@ -105,27 +105,56 @@ body.tilt #cam, body.tilt #dots { display: none; }
 .fitbar { position: fixed; z-index: 6; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); max-width: 520px; margin: 0 auto; display: grid; gap: 8px; padding: 16px; border-radius: 18px; }
 .fitbar b { font-size: 16px; } .fitbar span { color: var(--muted); font-size: 13.5px; }
 body.fitting .bottom, body.fitting #pill { display: none; }
-/* Slab info panel: floats beside the slab in your hand */
-.info { position: fixed; z-index: 3; left: 0; top: 0; width: min(214px, 47vw); max-height: 60svh; overflow-y: auto; padding: 12px 12px 10px; border-radius: 16px; display: grid; gap: 9px; opacity: 0; pointer-events: none; transition: opacity .25s; will-change: transform; -webkit-overflow-scrolling: touch; }
-.info.on { opacity: 1; pointer-events: auto; }
-.info h3 { margin: 0; font: 700 13.5px/1.25 Manrope, sans-serif; }
-.info .gr { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 11.5px; color: var(--muted); }
-.info .badge { font: 700 10.5px Michroma, sans-serif; letter-spacing: .06em; color: #111; background: linear-gradient(135deg, #f6e27a, #c9a227); padding: 3px 7px; border-radius: 999px; }
-.info .sec { font: 700 9.5px Michroma, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-top: 2px; }
-.info .pop { display: grid; gap: 4px; }
-.info .bar { display: grid; grid-template-columns: 62px 1fr 30px; align-items: center; gap: 6px; font-size: 11px; }
-.info .bar i { display: block; height: 6px; border-radius: 3px; background: rgba(255,255,255,.18); }
-.info .bar i b { display: block; height: 100%; border-radius: 3px; background: rgba(255,255,255,.55); }
-.info .bar.me { color: var(--gold); font-weight: 800; } .info .bar.me i b { background: linear-gradient(90deg, #f6e27a, #c9a227); }
-.info .bar span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
-.info ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 5px; }
-.info li { display: grid; grid-template-columns: 1fr auto; gap: 0 6px; font-size: 11px; padding-bottom: 5px; border-bottom: 1px solid rgba(255,255,255,.07); }
-.info li b { font-size: 12px; font-variant-numeric: tabular-nums; } .info li small { grid-column: 1 / -1; color: var(--muted); font-size: 10px; }
-.info li.me b { color: var(--gold); }
-.info .empty { font-size: 11px; color: var(--muted); }
-.info .foot { font-size: 9.5px; color: var(--muted); display: flex; align-items: center; gap: 5px; }
-.info .live { width: 6px; height: 6px; border-radius: 50%; background: #5ad17a; box-shadow: 0 0 6px #5ad17a; }
-body.fitting .info { display: none; }
+/* Slab info HUD: a holographic readout linked to the slab in your hand */
+.info { --c: #5ef2ff; --g: #f3d46a; position: fixed; z-index: 3; left: 0; top: 0; width: min(224px, 50vw); max-height: 64svh; display: grid; grid-template-rows: auto auto 1fr; padding: 11px 11px 9px; border-radius: 4px; color: #dff9ff;
+  background: linear-gradient(160deg, rgba(8,22,30,.82), rgba(4,10,16,.86)); border: 1px solid rgba(94,242,255,.35); box-shadow: 0 0 0 1px rgba(94,242,255,.06) inset, 0 0 24px rgba(94,242,255,.18), 0 10px 40px rgba(0,0,0,.5);
+  -webkit-backdrop-filter: blur(10px) saturate(140%); backdrop-filter: blur(10px) saturate(140%); font: 500 11px/1.35 "JetBrains Mono", ui-monospace, Menlo, monospace; opacity: 0; pointer-events: none; transition: opacity .3s; will-change: transform; overflow: hidden; }
+.info.on { opacity: 1; pointer-events: auto; animation: hudIn .5s ease-out; }
+@keyframes hudIn { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+.info::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(94,242,255,.05) 0 1px, transparent 1px 3px); }
+.info::after { content: ""; position: absolute; inset: -1px; pointer-events: none; background:
+  linear-gradient(var(--c),var(--c)) 0 0/12px 2px, linear-gradient(var(--c),var(--c)) 0 0/2px 12px, linear-gradient(var(--c),var(--c)) 100% 0/12px 2px, linear-gradient(var(--c),var(--c)) 100% 0/2px 12px,
+  linear-gradient(var(--c),var(--c)) 0 100%/12px 2px, linear-gradient(var(--c),var(--c)) 0 100%/2px 12px, linear-gradient(var(--c),var(--c)) 100% 100%/12px 2px, linear-gradient(var(--c),var(--c)) 100% 100%/2px 12px; background-repeat: no-repeat; filter: drop-shadow(0 0 3px var(--c)); }
+.info .hd { display: grid; gap: 3px; padding-bottom: 7px; border-bottom: 1px dashed rgba(94,242,255,.25); }
+.info .scan { display: flex; align-items: center; gap: 6px; font-size: 9px; letter-spacing: .16em; color: var(--c); text-transform: uppercase; }
+.info .scan i { width: 6px; height: 6px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c); animation: blink 1.4s infinite; }
+@keyframes blink { 50% { opacity: .25; } }
+.info h3 { margin: 0; font: 700 13px/1.2 Manrope, sans-serif; color: #fff; letter-spacing: .01em; }
+.info .meta { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 9.5px; color: rgba(223,249,255,.6); }
+.info .badge { font: 700 9.5px Michroma, sans-serif; letter-spacing: .08em; color: #0a0a0a; background: linear-gradient(135deg, #fff1a8, var(--g)); padding: 2px 6px; border-radius: 2px; box-shadow: 0 0 10px rgba(243,212,106,.45); }
+.info .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; margin: 8px 0 6px; }
+.info .tabs button { all: unset; cursor: pointer; text-align: center; padding: 5px 0; font: 700 8.5px Michroma, sans-serif; letter-spacing: .12em; color: rgba(223,249,255,.55); border: 1px solid rgba(94,242,255,.2); border-radius: 2px; }
+.info .tabs button[aria-selected="true"] { color: #031015; background: var(--c); border-color: var(--c); box-shadow: 0 0 12px rgba(94,242,255,.55); }
+.info .tabs button:focus-visible { outline: 1px solid #fff; }
+.info .body { overflow-y: auto; -webkit-overflow-scrolling: touch; display: grid; gap: 8px; align-content: start; min-height: 0; }
+.info .k { font-size: 8.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(94,242,255,.75); }
+.info .big { font: 700 24px/1.05 "JetBrains Mono", ui-monospace, monospace; color: #fff; text-shadow: 0 0 14px rgba(94,242,255,.55); font-variant-numeric: tabular-nums; }
+.info .rng { font-size: 9.5px; color: rgba(223,249,255,.6); }
+.info .conf { display: inline-flex; gap: 2px; margin-left: 4px; vertical-align: middle; } .info .conf b { width: 10px; height: 4px; background: rgba(94,242,255,.2); } .info .conf b.on { background: var(--c); box-shadow: 0 0 5px var(--c); }
+.info .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.info .cell { padding: 6px 7px; border: 1px solid rgba(94,242,255,.18); background: rgba(94,242,255,.04); border-radius: 2px; display: grid; gap: 2px; }
+.info .cell b { font-size: 13px; color: #fff; font-variant-numeric: tabular-nums; } .info .cell small { font-size: 8.5px; color: rgba(223,249,255,.55); }
+.info svg.spark { width: 100%; height: 54px; display: block; overflow: visible; }
+.info .bar { display: grid; grid-template-columns: 56px 1fr 26px; align-items: center; gap: 6px; font-size: 10px; }
+.info .bar i { display: block; height: 5px; background: rgba(94,242,255,.12); } .info .bar i b { display: block; height: 100%; background: var(--c); box-shadow: 0 0 6px var(--c); }
+.info .bar.me { color: var(--g); } .info .bar.me i b { background: var(--g); box-shadow: 0 0 6px var(--g); }
+.info .bar span:last-child { text-align: right; }
+.info ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.info li { display: grid; grid-template-columns: 1fr auto; gap: 0 6px; padding: 4px 0 5px; border-bottom: 1px solid rgba(94,242,255,.1); font-size: 10px; }
+.info li b { font-size: 11.5px; color: #fff; font-variant-numeric: tabular-nums; } .info li small { grid-column: 1 / -1; font-size: 8.5px; color: rgba(223,249,255,.5); }
+.info li.me span, .info li.me b { color: var(--g); }
+.info .tl { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.info .tl li { grid-template-columns: 10px 1fr; gap: 0 8px; border: 0; padding: 0 0 8px; position: relative; }
+.info .tl li::before { content: ""; width: 7px; height: 7px; margin-top: 3px; border: 1px solid var(--c); transform: rotate(45deg); box-shadow: 0 0 6px var(--c); }
+.info .tl li::after { content: ""; position: absolute; left: 4px; top: 12px; bottom: 0; width: 1px; background: rgba(94,242,255,.3); }
+.info .tl li:last-child::after { display: none; }
+.info .tl b { font: 700 9px Michroma, sans-serif; letter-spacing: .08em; color: var(--c); } .info .tl p { margin: 2px 0 0; font: 500 10.5px/1.4 Manrope, sans-serif; color: rgba(223,249,255,.85); }
+.info .empty { font-size: 10px; color: rgba(223,249,255,.55); }
+.info .foot { font-size: 8px; letter-spacing: .06em; color: rgba(223,249,255,.45); display: flex; gap: 5px; align-items: center; padding-top: 2px; }
+.info .live { width: 5px; height: 5px; border-radius: 50%; background: #5af58a; box-shadow: 0 0 6px #5af58a; animation: blink 1.4s infinite; }
+#link { position: fixed; inset: 0; z-index: 2; pointer-events: none; width: 100%; height: 100%; opacity: 0; transition: opacity .3s; }
+#link.on { opacity: 1; }
+body.fitting .info, body.fitting #link { display: none; }
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .flash, .pill, .hint { transition: none; } .hint svg { animation: none; } }
 </style>
@@ -156,7 +185,8 @@ body.fitting .info { display: none; }
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
   <div class="row"><button class="btn ghost" id="fitReset" type="button">Reset</button><button class="btn" id="fitDone" type="button">Done</button></div>
 </div>
-<aside class="info glass" id="info" aria-live="polite"></aside>
+<svg id="link" aria-hidden="true"><defs><filter id="lg"><feGaussianBlur stdDeviation="1.6"/></filter></defs><polyline fill="none" stroke="#5ef2ff" stroke-width="2.4" opacity=".55" filter="url(#lg)"/><polyline fill="none" stroke="#5ef2ff" stroke-width="1"/><circle r="3.5" fill="#5ef2ff"/></svg>
+<aside class="info" id="info" aria-live="polite"></aside>
 <div class="toast" id="toast" hidden></div>
 
 <div class="start" id="start">
@@ -530,69 +560,110 @@ function renderList() {
   }); });
 }
 
-/* ---------- Slab info beside the slab: grade, population, last 10 sales ---------- */
-const info = $("info"); let infoOn = true, infoX = -1, infoY = -1, infoFor = null;
+/* ---------- Slab info HUD beside the slab: estimated value, recent sales, population, history ---------- */
+const info = $("info"), link = $("link"); let infoOn = true, infoX = -1, infoY = -1, infoFor = null, infoTab = "value", infoData = null, infoSlab = null;
 try { infoOn = localStorage.getItem("cvar.info") !== "0"; } catch (e) {}
 const money = (v) => v >= 1e6 ? "$" + (v / 1e6).toFixed(v >= 1e7 ? 1 : 2) + "M" : v >= 1e4 ? "$" + (v / 1e3).toFixed(v >= 1e5 ? 0 : 1) + "K" : "$" + Math.round(v).toLocaleString("en-US");
 const nice = (d) => { const t = new Date(d + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
 const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const gnum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; };
+// Estimate: comparable sales of the same grader within one grade of yours, newer and closer grades count more
+function estimate(sales, grader, grade) {
+  const my = gnum(grade); if (isNaN(my) || !sales.length) return null;
+  const now = Date.now(), comps = [];
+  sales.forEach((x) => { const gn = gnum(x.g), dg = Math.abs(gn - my), age = (now - new Date(x.d)) / 3.156e10;
+    if (!String(x.g).startsWith(grader) || isNaN(gn) || dg > 1 || age > 6) return; comps.push({ ...x, w: (dg === 0 ? 1 : 0.4) * Math.exp(-age / 3), same: dg === 0 }); });
+  if (!comps.length) return null;
+  const W_ = comps.reduce((a, c) => a + c.w, 0), v = Math.exp(comps.reduce((a, c) => a + c.w * Math.log(c.usd), 0) / W_);
+  let lo = Math.min(...comps.map((c) => c.usd)), hi = Math.max(...comps.map((c) => c.usd)); if (comps.length === 1) { lo = v * 0.85; hi = v * 1.15; }
+  const conf = Math.min(3, (comps.some((c) => c.same && (now - new Date(c.d)) / 3.156e10 < 3) ? 1 : 0) + (comps.length >= 2 ? 1 : 0) + (comps.some((c) => (now - new Date(c.d)) / 3.156e10 < 2) ? 1 : 0));
+  return { v, lo, hi, n: comps.length, conf: Math.max(1, conf) };
+}
+function spark(sales, me) {
+  const ns = "http://www.w3.org/2000/svg", s = sales.slice().sort((a, b) => (a.d > b.d ? 1 : -1)); if (s.length < 2) return null;
+  const svg = document.createElementNS(ns, "svg"); svg.setAttribute("class", "spark"); svg.setAttribute("viewBox", "0 0 200 54"); svg.setAttribute("preserveAspectRatio", "none");
+  const t0 = +new Date(s[0].d), t1 = +new Date(s[s.length - 1].d) || t0 + 1, lv = s.map((x) => Math.log(x.usd)), a = Math.min(...lv), b = Math.max(...lv);
+  const X = (x) => 4 + 192 * (+new Date(x.d) - t0) / Math.max(1, t1 - t0), Y = (x) => 48 - 40 * (Math.log(x.usd) - a) / Math.max(1e-6, b - a);
+  for (let i = 1; i < 4; i++) { const g = document.createElementNS(ns, "line"); g.setAttribute("x1", 0); g.setAttribute("x2", 200); g.setAttribute("y1", i * 13.5); g.setAttribute("y2", i * 13.5); g.setAttribute("stroke", "rgba(94,242,255,.12)"); g.setAttribute("stroke-dasharray", "2 3"); svg.append(g); }
+  const pts = s.map((x) => X(x).toFixed(1) + "," + Y(x).toFixed(1)).join(" ");
+  const area = document.createElementNS(ns, "polygon"); area.setAttribute("points", `4,52 ${pts} 196,52`); area.setAttribute("fill", "rgba(94,242,255,.08)"); svg.append(area);
+  const pl = document.createElementNS(ns, "polyline"); pl.setAttribute("points", pts); pl.setAttribute("fill", "none"); pl.setAttribute("stroke", "#5ef2ff"); pl.setAttribute("stroke-width", "1.2"); pl.setAttribute("vector-effect", "non-scaling-stroke");
+  pl.style.filter = "drop-shadow(0 0 3px #5ef2ff)"; pl.style.strokeDasharray = "600"; pl.style.strokeDashoffset = "600"; pl.style.transition = "stroke-dashoffset 1.1s ease-out"; svg.append(pl);
+  requestAnimationFrame(() => requestAnimationFrame(() => (pl.style.strokeDashoffset = "0")));
+  s.forEach((x) => { const c = document.createElementNS(ns, "circle"); const mine = x.g.toLowerCase() === me; c.setAttribute("cx", X(x)); c.setAttribute("cy", Y(x)); c.setAttribute("r", mine ? 2.6 : 1.8); c.setAttribute("fill", mine ? "#f3d46a" : "#5ef2ff"); c.setAttribute("vector-effect", "non-scaling-stroke"); svg.append(c); });
+  return svg;
+}
+function countUp(node, to) { const t0 = performance.now(), d = 900; const step = (t) => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); node.textContent = money(to * e); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
 function drawInfo(s, data, live) {
-  const me = (data.grader + " " + data.grade).toLowerCase();
+  infoSlab = s; infoData = { data, live };
+  const me = (data.grader + " " + data.grade).toLowerCase(), sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
   info.textContent = "";
-  info.append(el("h3", "", s.name));
-  const gr = el("div", "gr"); gr.append(el("span", "badge", data.grader + " " + data.grade)); if (data.cert) gr.append(el("span", "", "Cert " + data.cert)); info.append(gr);
-  // population
-  info.append(el("div", "sec", "Population"));
-  if (data.pop && data.pop.length) {
-    const box = el("div", "pop"), max = Math.max(...data.pop.map((r) => r[1]), 1);
-    let higher = 0, seen = false; const myNum = parseFloat(data.grade);
-    data.pop.forEach(([g, n]) => {
-      const row = el("div", "bar" + (g.toLowerCase() === me ? " me" : "")); if (g.toLowerCase() === me) seen = true;
-      const tr = el("i"), fill = el("b"); fill.style.width = Math.max(4, 100 * n / max) + "%"; tr.append(fill);
-      row.append(el("span", "", g), tr, el("span", "", String(n))); box.append(row);
-      const gn = parseFloat(g.replace(/[^0-9.]/g, "")); if (g.startsWith(data.grader) && !isNaN(myNum) && gn > myNum) higher += n;
-    });
-    info.append(box);
-    if (!seen && !isNaN(myNum)) info.append(el("div", "empty", (higher ? higher + " graded higher. " : "") + data.grader + " " + data.grade + " count not listed yet."));
-    if (data.popAsOf) info.append(el("div", "foot", "Pop as of " + nice(data.popAsOf)));
-  } else info.append(el("div", "empty", "Population not on record yet."));
-  // sales
-  const sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 10);
-  info.append(el("div", "sec", sales.length ? "Last " + sales.length + " sales" : "Recent sales"));
-  if (sales.length) {
-    const ol = el("ol");
-    sales.forEach((x) => { const li = el("li", x.g.toLowerCase() === me ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)), el("small", "", nice(x.d) + " · " + x.v)); ol.append(li); });
-    info.append(ol);
-  } else info.append(el("div", "empty", data.note || "No public sales on record yet."));
-  if (data.source || live) { const f = el("div", "foot"); if (live) f.append(el("span", "live")); f.append(el("span", "", (live ? "Live · " : "") + (data.source || "") + (data.asOf && !live ? " · " + nice(data.asOf) : ""))); info.append(f); }
+  const hd = el("div", "hd"), sc = el("div", "scan"); sc.append(el("i"), el("span", "", live ? "Live scan · market link" : "Scan complete")); hd.append(sc, el("h3", "", s.name));
+  const meta = el("div", "meta"); meta.append(el("span", "badge", (data.grader + " " + data.grade).trim() || "Slab")); if (data.cert) meta.append(el("span", "", "CERT " + data.cert)); hd.append(meta); info.append(hd);
+  const tabs = el("div", "tabs"); tabs.setAttribute("role", "tablist");
+  [["value", "Value"], ["history", "History"], ["sales", "Sales"]].forEach(([id, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", String(infoTab === id)); b.addEventListener("click", () => { infoTab = id; drawInfo(infoSlab, infoData.data, infoData.live); }); tabs.append(b); });
+  info.append(tabs);
+  const body = el("div", "body"); info.append(body);
+  if (infoTab === "value") {
+    const est = estimate(sales, data.grader, data.grade);
+    body.append(el("div", "k", "Estimated value"));
+    if (est) {
+      const big = el("div", "big", "$0"); body.append(big); countUp(big, est.v);
+      const r = el("div", "rng", "Range " + money(est.lo) + " – " + money(est.hi)); const cf = el("span", "conf"); for (let i = 0; i < 3; i++) cf.append(el("b", i < est.conf ? "on" : "")); r.append(cf); body.append(r);
+    } else body.append(el("div", "empty", sales.length ? "Not enough sales near this grade to estimate." : "No public sales yet, so no estimate."));
+    const last = sales[0], lastMine = sales.find((x) => x.g.toLowerCase() === me);
+    if (last) { const row = el("div", "row2");
+      const c1 = el("div", "cell"); c1.append(el("span", "k", "Last sale"), el("b", "", money(last.usd)), el("small", "", last.g + " · " + nice(last.d))); row.append(c1);
+      const c2 = el("div", "cell"); c2.append(el("span", "k", "Last " + data.grader + " " + data.grade)); if (lastMine) c2.append(el("b", "", money(lastMine.usd)), el("small", "", nice(lastMine.d) + " · " + lastMine.v)); else c2.append(el("b", "", "—"), el("small", "", "none on record")); row.append(c2); body.append(row); }
+    const sp = spark(sales, me); if (sp) { body.append(el("div", "k", "Sales over time")); body.append(sp); }
+    if (data.pop && data.pop.length) {
+      body.append(el("div", "k", "Population")); const max = Math.max(...data.pop.map((r) => r[1]), 1);
+      data.pop.forEach(([g, n]) => { const row = el("div", "bar" + (g.toLowerCase() === me ? " me" : "")), tr = el("i"), f = el("b"); f.style.width = Math.max(4, 100 * n / max) + "%"; tr.append(f); row.append(el("span", "", g), tr, el("span", "", String(n))); body.append(row); });
+      const my = gnum(data.grade), higher = data.pop.filter(([g]) => g.startsWith(data.grader) && gnum(g) > my).reduce((a, r) => a + r[1], 0);
+      if (!data.pop.some(([g]) => g.toLowerCase() === me) && higher) body.append(el("div", "empty", higher + " graded higher than yours."));
+    }
+    if (est) body.append(el("div", "foot", "Estimate from " + est.n + " comparable sale" + (est.n > 1 ? "s" : "") + " at or near this grade, newer sales weigh more. Not financial advice."));
+  } else if (infoTab === "history") {
+    if (data.story && data.story.length) { const tl = el("ol", "tl"); data.story.forEach(([y, t]) => { const li = el("li"), dv = el("div"); dv.append(el("b", "", y), el("p", "", t)); li.append(dv); tl.append(li); }); body.append(tl); }
+    else body.append(el("div", "empty", data.note || "No history on file for this slab yet."));
+  } else {
+    const top = sales.slice(0, 10);
+    body.append(el("div", "k", top.length ? "Last " + top.length + " sales" : "Recent sales"));
+    if (top.length) { const ol = el("ol"); top.forEach((x) => { const li = el("li", x.g.toLowerCase() === me ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)), el("small", "", nice(x.d) + " · " + x.v)); ol.append(li); }); body.append(ol); }
+    else body.append(el("div", "empty", data.note || "No public sales on record yet."));
+  }
+  const f = el("div", "foot"); if (live) f.append(el("span", "live")); f.append(el("span", "", live ? "LIVE · CardVolume" : (data.source ? "SRC · " + data.source + (data.asOf ? " · " + nice(data.asOf) : "") : "SRC · your vault"))); info.append(f);
 }
 function fromCV(j, base) {
-  const out = { ...base, live: true };
+  const out = { ...base };
   const vs = (j.verified_sales || []).filter((x) => x.price_usd && x.date && x.status !== "rejected");
-  if (vs.length) out.sales = vs.map((x) => ({ d: String(x.date).slice(0, 10), g: (x.grader || "") + " " + (x.grade || ""), usd: +x.price_usd, v: String(x.venue || "").split(/ via | Premier| Auctions?\b/)[0].trim() || "Sale" }));
-  const pops = (j.grades || []).map((g) => { const p = g.population; const n = p == null ? null : typeof p === "object" ? (p.count ?? p.n ?? p.value ?? p.total) : p; return n == null ? null : [(g.grader || "") + " " + (g.grade || ""), +n, typeof p === "object" ? (p.as_of || p.date) : null]; }).filter(Boolean);
+  if (vs.length) out.sales = vs.map((x) => ({ d: String(x.date).slice(0, 10), g: ((x.grader || "") + " " + (x.grade || "")).trim(), usd: +x.price_usd, v: String(x.venue || "").split(/ via | Premier| Auctions?\b/)[0].trim() || "Sale" }));
+  const pops = (j.grades || []).map((g) => { const p = g.population; const n = p == null ? null : typeof p === "object" ? (p.count ?? p.n ?? p.value ?? p.total) : p; return n == null ? null : [((g.grader || "") + " " + (g.grade || "")).trim(), +n, typeof p === "object" ? (p.as_of || p.date) : null]; }).filter(Boolean);
   if (pops.length) { out.pop = pops.map((r) => [r[0], r[1]]); out.popAsOf = pops[0][2] || base.popAsOf; }
-  out.source = "CardVolume"; return out;
+  return out;
 }
 function renderInfo(s) {
-  infoFor = s.id; const base = s.info || { grader: "", grade: "", pop: [], sales: [] };
-  if (!s.info) { info.textContent = ""; info.append(el("h3", "", s.name), el("div", "empty", "Add the grade and cert to see its population and sales.")); }
-  else drawInfo(s, base, false);
-  // refresh from the live sales database when the card is listed there
+  infoFor = s.id; infoTab = "value";
+  const base = s.info || { grader: "", grade: "", pop: [], sales: [], note: "Add its grade and cert to see value and history." };
+  drawInfo(s, base, false);
   if (s.info && s.info.cv) fetch("https://cardvolume.com/api/v1/cards/" + s.info.cv + ".json").then((r) => (r.ok ? r.json() : Promise.reject())).then((j) => { if (infoFor === s.id) drawInfo(s, fromCV(j, base), true); }).catch(() => {});
 }
 function placeInfo(c, vis) {
   const show = infoOn && c && vis > 0.5 && !document.body.classList.contains("fitting");
-  info.classList.toggle("on", !!show); if (!show) return;
+  info.classList.toggle("on", !!show); link.classList.toggle("on", !!show); if (!show) { infoX = -1; return; }
   const xs = c.map((p) => p[0]), ys = c.map((p) => p[1]);
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
-  const pw = info.offsetWidth, ph = info.offsetHeight, gap = 12, m = 10;
-  const right = W - x1, left = x0; let tx;
-  if (right >= pw + gap + m) tx = x1 + gap; else if (left >= pw + gap + m) tx = x0 - gap - pw;
-  else tx = right >= left ? W - pw - m : m;            // not enough room: dock on the roomier edge
-  let ty = (y0 + y1) / 2 - ph / 2; ty = Math.max(70, Math.min(H - ph - 120, ty));
+  const pw = info.offsetWidth, ph = info.offsetHeight, gap = 26, m = 8;
+  const right = W - x1, left = x0; let tx, side;
+  if (right >= pw + gap + m) { tx = x1 + gap; side = 1; } else if (left >= pw + gap + m) { tx = x0 - gap - pw; side = -1; }
+  else if (right >= left) { tx = W - pw - m; side = 1; } else { tx = m; side = -1; }
+  let ty = (y0 + y1) / 2 - ph / 2 - 30; ty = Math.max(64, Math.min(H - ph - 120, ty));
   if (infoX < 0) { infoX = tx; infoY = ty; } else { infoX += (tx - infoX) * 0.18; infoY += (ty - infoY) * 0.18; }
   info.style.transform = `translate(${Math.round(infoX)}px, ${Math.round(infoY)}px)`;
+  // the glowing link: from the slab's edge to the panel, with an elbow
+  const ax = side > 0 ? x1 - 4 : x0 + 4, ay = y0 + (y1 - y0) * 0.3, bx = side > 0 ? infoX : infoX + pw, by = infoY + 22, ex = ax + (bx - ax) * 0.55;
+  link.querySelectorAll("polyline").forEach((pl) => pl.setAttribute("points", `${ax},${ay} ${ex},${ay} ${ex},${by} ${bx},${by}`));
+  const dot = link.querySelector("circle"); dot.setAttribute("cx", ax); dot.setAttribute("cy", ay);
 }
 $("infoBtn").setAttribute("aria-pressed", String(infoOn)); $("infoBtn").style.opacity = infoOn ? 1 : 0.55;
 $("infoBtn").addEventListener("click", () => { infoOn = !infoOn; try { localStorage.setItem("cvar.info", infoOn ? "1" : "0"); } catch (e) {} $("infoBtn").setAttribute("aria-pressed", String(infoOn)); $("infoBtn").style.opacity = infoOn ? 1 : 0.55; toast(infoOn ? "Info on" : "Info off"); });
