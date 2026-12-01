@@ -395,6 +395,8 @@ html, body { font-family: Poppins, system-ui, sans-serif; }
 .info .tl b { font: 800 10px Poppins, sans-serif; letter-spacing: .02em; } .info .tl p { font: 500 12px/1.45 Poppins, sans-serif; color: #333; }
 .info .empty, .info .note { font: 500 11.5px/1.45 Poppins, sans-serif; color: #55595f; } .info .lbl .bc { color: #19a34a; } .info .live { background: #19a34a; box-shadow: none; }
 #link .ring { display: none; }
+#slabsBtn { width: 64px; height: 64px; border-radius: 50%; background: var(--red); color: #fff; place-content: center; font: 800 14px Poppins, sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,.35); align-self: center; } #slabsBtn .disc { display: none; }
+.controls { align-items: center; }
 </style>
 </head>
 <body>
@@ -594,6 +596,8 @@ void main(){
       h3 = mix(h3, spectrum(phase) * 0.7, 0.25);
       float k = clamp(m * holo * (0.6 + 0.9 * light) * 0.8, 0.0, 1.5);
       col = 1.0 - (1.0 - col) * (1.0 - clamp(h3 * k * 0.75, 0.0, 1.0));   // screen: the foil glows over dark and light ink alike
+      if (pattern == 13) {   // disco prints: richer and punchier (saturation +50%, contrast +100%) where the foil is
+        float lu = dot(col, vec3(0.299, 0.587, 0.114)); vec3 c2 = mix(vec3(lu), col, 1.5); c2 = (c2 - 0.5) * 2.0 + 0.5; col = mix(col, clamp(c2, 0.0, 1.0), clamp(m, 0.0, 1.0)); }
     }
   }
   float sp = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 40.0);
@@ -800,11 +804,96 @@ function applyFoil(mat, f, key) {
   if (f.mask) { if (!masks.has(key)) masks.set(key, maskTexture(f.mask)); u.mask.value = masks.get(key); u.useMask.value = 1; }
   else { u.mask.value = whiteTex; u.useMask.value = 0; }
 }
+// Foil never sits on the Pokémon: a slab without a hand-made foil map gets one traced from its picture (background only)
+function computeFigureBin(src, rect) {
+  const W = src.naturalWidth || src.width, H = src.naturalHeight || src.height;
+  const rx = rect[0]*W, ry = rect[1]*H, rw = (rect[2]-rect[0])*W, rh = (rect[3]-rect[1])*H;
+  if (rw < 20 || rh < 20) return null;
+  const mw = 240, mh = Math.max(16, Math.round(mw * rh / rw)), n = mw * mh;
+  const c = document.createElement("canvas"); c.width = mw; c.height = mh;
+  const g = c.getContext("2d", { willReadFrequently: true });
+  g.filter = "blur(1px)"; g.drawImage(src, rx, ry, rw, rh, 0, 0, mw, mh);
+  let px; try { px = g.getImageData(0, 0, mw, mh).data; } catch (e) { return null; }
+  // perceptual-ish space: luma + two chroma axes, chroma weighted up so hue separates Pokémon from sky
+  const F = new Float32Array(n * 3), Lm = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const r = px[i*4]/255, gg = px[i*4+1]/255, b = px[i*4+2]/255, y = 0.3*r + 0.59*gg + 0.11*b;
+    Lm[i] = y; F[i*3] = y; F[i*3+1] = (r - gg) * 1.4; F[i*3+2] = ((r + gg) / 2 - b) * 1.4;
+  }
+  const d2 = (i, cc) => { const a = F[i*3]-cc[0], b2 = F[i*3+1]-cc[1], e = F[i*3+2]-cc[2]; return a*a + b2*b2 + e*e; };
+  function kmeans(idx, K) {
+    if (idx.length < K) return [];
+    let cen = []; for (let k = 0; k < K; k++) { const i = idx[Math.floor((k + 0.5) * idx.length / K)]; cen.push([F[i*3], F[i*3+1], F[i*3+2]]); }
+    let counts = [];
+    for (let it = 0; it < 7; it++) {
+      const sum = cen.map(() => [0, 0, 0]); counts = new Array(K).fill(0);
+      for (const i of idx) { let bk = 0, bd = 1e9; for (let k = 0; k < K; k++) { const dd = d2(i, cen[k]); if (dd < bd) { bd = dd; bk = k; } }
+        sum[bk][0] += F[i*3]; sum[bk][1] += F[i*3+1]; sum[bk][2] += F[i*3+2]; counts[bk]++; }
+      cen = cen.map((cc, k) => counts[k] ? sum[k].map((v) => v / counts[k]) : cc);
+    }
+    return cen.filter((cc, k) => counts[k] >= idx.length * 0.04);
+  }
+  const nearest = (i, cs) => { let m = 1e9; for (const cc of cs) { const dd = d2(i, cc); if (dd < m) m = dd; } return m; };
+  const ins = Math.max(3, Math.round(mw * 0.045));
+  const ring = [], seedF = [];
+  for (let x = ins; x < mw-ins; x++) ring.push(ins*mw + x);
+  for (let y = ins; y < Math.round(mh*0.6); y++) ring.push(y*mw + ins, y*mw + mw-1-ins);
+  for (let y = Math.round(mh*0.6); y < mh-ins; y++) for (let x = Math.round(mw*0.32); x < Math.round(mw*0.68); x++) seedF.push(y*mw + x);
+  let bgC = kmeans(ring, 6), fgC = kmeans(seedF, 6);
+  if (!bgC.length || !fgC.length) return null;
+  // seed palettes overlap where the Pokémon touches the top edge, or sky shows at the bottom: drop shared colours from each side
+  const close = (a, b) => (a[0]-b[0])**2 + (a[1]-b[1])**2 + (a[2]-b[2])**2 < 0.004;
+  const bg0 = bgC.filter((a) => !fgC.some((b) => close(a, b)) || a[0] < 0.2);
+  const fg0 = fgC.filter((a) => !bgC.some((b) => close(a, b)) || a[0] < 0.2);
+  bgC = bg0.length ? bg0 : bgC; fgC = fg0.length ? fg0 : fgC;
+  let lab = new Uint8Array(n);
+  for (let it = 0; it < 3; it++) {
+    const bi = [], fi = [];
+    for (let i = 0; i < n; i++) { lab[i] = nearest(i, bgC) < nearest(i, fgC) ? 1 : 0; (lab[i] ? bi : fi).push(i); }
+    if (it < 2) { const sb = bi.filter((_, k) => k % 3 === 0), sf = fi.filter((_, k) => k % 3 === 0); const nb = kmeans(sb, 7), nf = kmeans(sf, 7); if (nb.length) bgC = nb; if (nf.length) fgC = nf; }
+  }
+  // smooth: two passes of a 5x5 majority vote
+  for (let pass = 0; pass < 2; pass++) {
+    const nx = new Uint8Array(n);
+    for (let y = 0; y < mh; y++) for (let x = 0; x < mw; x++) {
+      let s1 = 0, k = 0;
+      for (let dy = -2; dy <= 2; dy++) { const yy = y + dy; if (yy < 0 || yy >= mh) continue; for (let dx = -2; dx <= 2; dx++) { const xx = x + dx; if (xx < 0 || xx >= mw) continue; s1 += lab[yy*mw + xx]; k++; } }
+      nx[y*mw + x] = s1 * 2 > k ? 1 : 0;
+    }
+    lab = nx;
+  }
+  // keep background that connects to the seeded edges; specks of Pokémon colour inside the background become background
+  const q = new Int32Array(n), keep = new Uint8Array(n); let qh = 0, qt = 0;
+  for (const i of ring) if (lab[i] && !keep[i]) { keep[i] = 1; q[qt++] = i; }
+  const nb4 = (i, x, y) => [x > 0 ? i-1 : -1, x < mw-1 ? i+1 : -1, y > 0 ? i-mw : -1, y < mh-1 ? i+mw : -1];
+  while (qh < qt) { const i = q[qh++]; for (const j of nb4(i, i % mw, (i / mw) | 0)) if (j >= 0 && lab[j] && !keep[j]) { keep[j] = 1; q[qt++] = j; } }
+  const seen = new Uint8Array(n);
+  for (let st = 0; st < n; st++) {
+    if (keep[st] || seen[st]) continue;
+    let h = 0, t = 0; q[t++] = st; seen[st] = 1; let touchesBottom = false;
+    while (h < t) { const i = q[h++], x = i % mw, y = (i / mw) | 0; if (y >= mh - ins) touchesBottom = true;
+      for (const j of nb4(i, x, y)) if (j >= 0 && !keep[j] && !seen[j]) { seen[j] = 1; q[t++] = j; } }
+    if (t < n * 0.012 && !touchesBottom) for (let k = 0; k < t; k++) keep[q[k]] = 1;
+  }
+  let on = 0; for (let i = 0; i < n; i++) on += keep[i];
+  if (on < n * 0.1 || on > n * 0.95) return null;
+  return { bin: keep, w: mw, h: mh };
+}
+function rleOf(bin) { const runs = []; let v = 0, n = 0; for (let i = 0; i < bin.length; i++) { if (bin[i] === v) n++; else { runs.push(n); v = bin[i]; n = 1; } } runs.push(n); return runs.map((r) => r.toString(36)).join("."); }
+const autoMasks = new Map();
+function autoMask(s, side) {   // resolves to true when a new map was made
+  const f = s.foil && s.foil[side], k = s.id + ":" + side; if (!f || f.mask || (f.mode || 1) !== 1 || !f.rect || autoMasks.has(k)) return Promise.resolve(false);
+  const pr = new Promise((res) => { const im = new Image(); im.crossOrigin = "anonymous";
+    im.onload = () => { try { const r = computeFigureBin(im, f.rect); if (r) { f.mask = { w: r.w, h: r.h, rect: f.rect, rle: rleOf(r.bin) }; res(true); return; } } catch (e) {} res(false); };
+    im.onerror = () => res(false); im.src = urlOf(s, side); });
+  autoMasks.set(k, pr); return pr;
+}
 function selectSlab(id) {
   const s = slabs.find((x) => x.id === id) || slabs[0]; currentId = s.id;
   loader.load(urlOf(s, "front"), (t) => { frontMat.uniforms.map.value = t; build(t.image.width / t.image.height); });
   loader.load(urlOf(s, "back") || PLAIN_BACK, (t) => { backMat.uniforms.map.value = t; });
   applyFoil(frontMat, s.foil && s.foil.front, s.id + ":f"); applyFoil(backMat, s.foil && s.foil.back, s.id + ":b");
+  autoMask(s, "front").then((ok) => { if (ok && currentId === s.id) applyFoil(frontMat, s.foil.front, s.id + ":f"); }); autoMask(s, "back").then((ok) => { if (ok && currentId === s.id) applyFoil(backMat, s.foil.back, s.id + ":b"); });
   manual = handBack; shownSide = 0; flipTarget = Math.round(flip / (2 * Math.PI)) * 2 * Math.PI;
   $("slabsThumb").src = urlOf(s, "front");
   renderInfo(s);
@@ -1556,7 +1645,7 @@ async function snapLive() {
 }
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; $("realClear").hidden = false; $("realPick").hidden = true; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);

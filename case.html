@@ -925,6 +925,8 @@ void main(){
       col = 1.0 - (1.0 - col) * (1.0 - hl);                       // screen: the foil glows evenly over dark and light ink
       col = mix(col, col * (0.55 + 0.75 * holo), min(k, 1.0) * (0.2 + 0.55 * smoothstep(0.5, 0.95, lum)));
     }
+    if (pattern == 13) {   // disco prints: richer and punchier (saturation +50%, contrast +100%) where the foil is
+        float lu = dot(col, vec3(0.299, 0.587, 0.114)); vec3 c2 = mix(vec3(lu), col, 1.5); c2 = (c2 - 0.5) * 2.0 + 0.5; col = mix(col, clamp(c2, 0.0, 1.0), clamp(m, 0.0, 1.0)); }
   }
   col += vec3(1.0, 0.98, 0.95) * min(glare, 1.2) * 0.6 * glareMul + vec3(0.85, 0.9, 1.0) * sheen * 0.06;
   col += vec3(0.6, 0.7, 0.85) * pow(1.0 - max(dot(N, V), 0.0), 3.0) * 0.18;
