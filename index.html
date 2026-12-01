@@ -167,7 +167,7 @@ function toast(t) { const el = $("toast"); el.textContent = t; el.hidden = false
 let THREE;
 let flip = 0, flipTarget = 0, dragYaw = 0, drag = null;
 // which side shows = (back of hand toward camera) XOR (flips asked for with the button or a finger flick)
-let manual = 0, handBack = 0, shownSide = 0, lastFlick = -1e9, lastTurn = -1e9, thumbState = "none", thumbRef = 1, thumbClosedAt = 0, thumbSteady = false, turnSpeed = 0; const tipHist = [];
+let manual = 0, handBack = 0, shownSide = 0, lastFlick = -1e9, lastTurn = -1e9, thumbState = "none", thumbRef = 1, pinchFx = -1e9, pinchPt = null, pinchClosed = false, thumbClosedAt = 0, thumbSteady = false, turnSpeed = 0; const tipHist = [];
 try { THREE = await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"); }
 catch (e) { $("startErr").textContent = "Couldn't load. Check your connection and reload the page."; $("go").disabled = true; }
 
@@ -266,7 +266,7 @@ void main(){
 }`;
 const loader = new THREE.TextureLoader();
 const whiteTex = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); whiteTex.needsUpdate = true;
-const faceMat = () => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG,
+const faceMat = () => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, side: THREE.DoubleSide,
   uniforms: { map: { value: null }, mask: { value: whiteTex }, art: { value: new THREE.Vector4(0, 0, 0, 0) }, holo: { value: 0 }, useMask: { value: 0 }, time: { value: 0 }, pattern: { value: 0 }, flipU: { value: 0 }, tiltOff: { value: new THREE.Vector2() } } });
 const frontMat = faceMat(), backMat = faceMat();
 const edgeMat = new THREE.MeshBasicMaterial({ color: 0xdfe8ff, transparent: true, opacity: 0.45 });
@@ -371,7 +371,7 @@ function trackPalm(lm, fresh) {
   if (twist === "flat" && az < zRef * 0.32) { twist = "edge"; twistAt = now; twistSign = Math.sign(sa); }
   else if (twist === "edge") {
     if (az > zRef * 0.55) {
-      if (now - twistAt < 1300 && Math.sign(sa) === twistSign && now - lastFlick > 700) {
+      if (false && now - twistAt < 1300 && Math.sign(sa) === twistSign && now - lastFlick > 700) {   // twist-to-flip retired in favour of pinch
         manual ^= 1; instantFlip = true; lastFlick = now; try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
       }
       twist = "flat";
@@ -616,31 +616,31 @@ function track(lm, wl) {
   const T2 = toScreen(lm[2].x, lm[2].y), mx = (S5[0] + S17[0]) / 2, my = (S5[1] + S17[1]) / 2;
   handT.pos.set(mx + (T2[0] - mx) * 0.45, H - (my + (T2[1] - my) * 0.45 - slabH * 0.04), 0);
   handT.size = slabH; handT.at = now;
-  // Thumb flick flips it, like flipping a real slab in your hand: the thumb folds in toward the palm
-  // (or pinches the fingertips) and opens again. Measured in 3D so it works at any angle, and compared with
-  // your own open-thumb position, so it adapts to how you hold your hand.
-  const c3 = v(0).add(v(5)).add(v(9)).add(v(13)).add(v(17)).multiplyScalar(0.2);
+  // Pinch to flip: touch your thumb tip to your index fingertip and let go (within about a second).
+  // Measured in 3D against your palm's size, so it works at any angle and distance.
   const pl = Math.max(1e-4, v(9).distanceTo(v(0)));
-  const rPalm = v(4).distanceTo(c3) / pl, rPinch = v(4).distanceTo(v(8)) / pl;
-  if (thumbState === "none") thumbRef = rPalm;
-  thumbRef = Math.max(thumbRef * 0.997, rPalm);
-  // A flick is quick: the thumb tucks in and springs back out within 0.7 s, while the hand itself holds steady.
-  // Slow curls, grips and turning your hand don't count.
-  const closed = rPalm < thumbRef * 0.62 || rPinch < 0.28, open = rPalm > thumbRef * 0.78 && rPinch > 0.36;
-  const steady = now - lastTurn > 250;
-  if (thumbState === "open" && closed) { thumbState = "closed"; thumbClosedAt = now; thumbSteady = steady; }
+  const rPinch = v(4).distanceTo(v(8)) / pl;
+  const closed = rPinch < 0.3, open = rPinch > 0.5;
+  if (thumbState === "open" && closed) { thumbState = "closed"; thumbClosedAt = now; }
   else if (thumbState === "closed" && open) {
-    if (thumbSteady && steady && now - thumbClosedAt < 900 && now - lastFlick > 700) {
-      manual ^= 1; lastFlick = now; try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
+    if (now - thumbClosedAt < 1100 && now - lastFlick > 600) {
+      manual ^= 1; lastFlick = now; pinchFx = now; try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
     }
     thumbState = "open";
   }
   else if (thumbState === "none") thumbState = open ? "open" : "wait";
-  else if (thumbState === "wait" && open) thumbState = "open";   // hand arrived with the thumb tucked: wait for it to open first
+  else if (thumbState === "wait" && open) thumbState = "open";   // hand arrived mid-pinch: wait for it to open first
+  pinchPt = toScreen((lm[4].x + lm[8].x) / 2, (lm[4].y + lm[8].y) / 2); pinchClosed = closed;
   // faint gold dots on your hand, so you can see it's tracked
   dctx.clearRect(0, 0, W, H); dctx.fillStyle = "rgba(217,190,134,.6)";
   const vw = video.videoWidth || 960, vh = video.videoHeight || 720, s = Math.max(W / vw, H / vh);
   for (const p of lm) { dctx.beginPath(); dctx.arc((W - vw * s) / 2 + p.x * vw * s, (H - vh * s) / 2 + p.y * vh * s, 2.5, 0, 6.283); dctx.fill(); }
+  if (pinchPt) {
+    const age = (now - pinchFx) / 400, pr = facing === "user" ? [W - pinchPt[0], pinchPt[1]] : pinchPt;   // dots canvas is mirrored by CSS in selfie view
+    dctx.strokeStyle = "rgba(217,190,134,.9)"; dctx.lineWidth = 2;
+    if (pinchClosed) { dctx.beginPath(); dctx.arc(pr[0], pr[1], 10, 0, 6.283); dctx.stroke(); }
+    if (age < 1) { dctx.globalAlpha = 1 - age; dctx.beginPath(); dctx.arc(pr[0], pr[1], 10 + age * 40, 0, 6.283); dctx.stroke(); dctx.globalAlpha = 1; }
+  }
 }
 
 /* ---------- Flip + drag to spin ---------- */
@@ -729,7 +729,7 @@ function loop(now) {
   const onHand = now - handT.at < 350;
   if (onHand !== wasHand && landmarker) {
     wasHand = onHand; $("hint").style.opacity = onHand ? "0" : "1";
-    setPill(onHand ? "Twist your wrist to flip it" : "Hold your hand up like you're holding a slab", onHand);
+    setPill(onHand ? "Pinch thumb and finger to flip it" : "Hold your hand up like you're holding a slab", onHand);
     if (!onHand) { dctx.clearRect(0, 0, W, H); handBack = 0; manual = 0; thumbState = "none"; }
   }
   const want = (mode === "hand" ? 0 : handBack) ^ manual;
