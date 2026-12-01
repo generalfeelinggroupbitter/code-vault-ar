@@ -317,7 +317,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
     <div class="row"><button class="btn ghost" id="srRetake" type="button">Retake</button><button class="btn" id="srGo" type="button">Check market</button></div></div>
   <div class="snapstat glass" id="snapStat">Analysing your photo…</div></div>
 <input type="file" id="camShot" accept="image/*" capture="environment" hidden>
-<div class="rframe" id="rFrame" hidden><span id="rFrameText">Tap ◯ · photo of the whole slab</span></div>
+<div class="rframe" id="rFrame" hidden><i class="lz">LABEL</i><span id="rFrameText">Fill the frame · it reads by itself</span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
@@ -763,7 +763,7 @@ $("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; 
 /* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
 let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
 const scanCv = document.createElement("canvas");
-function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Tap ◯ · photo of the whole slab"; }
+function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Fill the frame · it reads by itself"; }
 function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
 function frameBox() {   // the guide frame: bigger while scanning so the slab fills more of the camera picture
   const big = !realId, fw = big ? Math.min(W * 0.64, H * 0.52 * 0.62) : Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * (big ? 0.46 : 0.44);
@@ -783,7 +783,7 @@ function setReal(on) {
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
   if (stream && camHi !== on) startCamera().catch(() => {});
-  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Tap ◯ and photograph the whole slab", false); loadScanner(); }
+  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Hold your slab in the frame · label at the top", false); autoTries = 0; loadScanner(); }
   else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
   try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {}
 }
@@ -1157,24 +1157,80 @@ function resumeCam() {   // coming back from the phone's camera: make sure the l
   setTimeout(() => { const tr = stream && stream.getVideoTracks()[0]; if (!tr || tr.readyState === "ended") startCamera().catch(() => {}); else if (video.paused) video.play().catch(() => {}); }, 300);
 }
 document.addEventListener("visibilitychange", () => { if (!document.hidden && stream) resumeCam(); });
+async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {src, box} a camera frame showing the slab, to follow it at once
+  const name = f.name.trim(), L = parseLabel(name + "\n" + f.grader + " " + f.grade);
+  Object.assign(L, { name: name.toUpperCase(), grader: (f.grader || "PSA").trim().toUpperCase(), grade: String(f.grade || "").trim(), cert: String(f.cert || "").replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
+  const known = L.cert && slabs.find((x) => certOf(x) === L.cert);
+  const data = await marketFor(L);
+  let s;
+  if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
+  else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = !(data.sales && data.sales.length);
+    data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); claudeCheck(s, L); }
+  if (known && known.info) known.info.links = data.links;
+  snapClose(); if (!known) { infoTab = null; drawDetail(); }
+  if (look) {   // the frame we read the label from shows the slab: lock on to it straight away
+    const b = look.box; let tpl = null; try { tpl = tplRect(look.src, b.x, b.y, b.w, b.h); } catch (e) {}
+    foundReal(s, "snap", { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl); return;
+  }
+  foundReal(s, "snap", null, null);
+  setRealText(lastPhoto ? "Point the camera at your slab…" : "Hold your slab in the frame…", false);
+  const ph = lastPhoto; lastPhoto = null; setTimeout(() => acquire(s, ph), ph ? 200 : 1300);
+}
 $("srGo").addEventListener("click", async () => {
   const btn = $("srGo"); btn.disabled = true; btn.textContent = "Checking…";
-  try {
-    const name = $("srName").value.trim(), L = parseLabel(name + "\n" + $("srGrader").value + " " + $("srGrade").value);
-    Object.assign(L, { name: name.toUpperCase(), grader: $("srGrader").value.trim().toUpperCase() || "PSA", grade: $("srGrade").value.trim(), cert: $("srCert").value.replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
-    const known = L.cert && slabs.find((x) => certOf(x) === L.cert);
-    const data = await marketFor(L);
-    let s;
-    if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
-    else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = !(data.sales && data.sales.length);
-      data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); claudeCheck(s, L); }
-    if (known && known.info) known.info.links = data.links;
-    snapClose(); foundReal(s, "snap", null, null); if (!known) { infoTab = null; drawDetail(); }
-    // follow the slab: find it in the live view from your photo (or, for a close-up of the label, inside the frame)
-    setRealText(lastPhoto ? "Point the camera at your slab…" : "Hold your slab in the frame…", false);
-    const ph = lastPhoto; lastPhoto = null; setTimeout(() => acquire(s, ph), ph ? 200 : 1300);
-  } finally { btn.disabled = false; btn.textContent = "Check market"; }
+  try { await goMarket({ name: $("srName").value, grader: $("srGrader").value, grade: $("srGrade").value, cert: $("srCert").value }, snapShot && snapBox ? { src: snapShot, box: snapBox } : null); }
+  finally { btn.disabled = false; btn.textContent = "Check market"; }
 });
+// Live label reading from the app's own camera: hold the slab in the frame and it reads itself, no second photo
+let autoT = 0, autoBusy = false, autoTries = 0;
+const shCv = document.createElement("canvas"), shCtx = shCv.getContext("2d", { willReadFrequently: true });
+function sharpness(src, x, y, w, h) {   // how crisp the label area is (average edge strength); blurry or empty frames aren't worth reading
+  shCv.width = 220; shCv.height = Math.max(20, Math.round(220 * h / w)); shCtx.drawImage(src, x, y, w, h, 0, 0, shCv.width, shCv.height);
+  const d = shCtx.getImageData(0, 0, shCv.width, shCv.height).data, W = shCv.width, H = shCv.height, g = new Float32Array(W * H);
+  for (let i = 0; i < W * H; i++) g[i] = 0.3 * d[i * 4] + 0.59 * d[i * 4 + 1] + 0.11 * d[i * 4 + 2];
+  let s = 0; for (let y2 = 1; y2 < H - 1; y2++) for (let x2 = 1; x2 < W - 1; x2++) { const i = y2 * W + x2; s += Math.abs(4 * g[i] - g[i - 1] - g[i + 1] - g[i - W] - g[i + W]); }
+  return s / ((W - 2) * (H - 2));
+}
+function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
+async function readFrameLabel(full, status) {
+  const vw = video.videoWidth, vh = video.videoHeight, frame = document.createElement("canvas"); frame.width = vw; frame.height = vh; frame.getContext("2d").drawImage(video, 0, 0);
+  const b = videoBox(), lb = labelBox(b, vw, vh);
+  const label = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1600, false), ink = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1800, true);
+  loadScanner(); await scanLoading;
+  let code = await readCode(label); if (!code && full) code = await readCode(cropOf(frame, 0, 0, vw, vh * 0.6, Math.min(2000, vw * 1.4), false));
+  const crops = [[ink, full ? [6, 3] : [6]]]; if (full) crops.push([cropOf(frame, b.x, b.y, b.w, b.h, 1800, true), [6]]);
+  const L = await bestReading(crops, status);
+  const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];
+  return { L, label, frame, box: b };
+}
+async function autoScan(now) {
+  if (!realMode || realId || snapping || autoBusy || now - autoT < 700 || !video.videoWidth || video.readyState < 2) return;
+  autoT = now; autoBusy = true;
+  try {
+    const b = videoBox(), lb = labelBox(b, video.videoWidth, video.videoHeight);
+    if (sharpness(video, lb.x, lb.y, lb.w, lb.h) < 5) { setRealText("Hold your slab in the frame · label at the top", false); return; }
+    setRealText(ocrW ? "Reading the label…" : "Getting the label reader ready…", false);
+    const r = await readFrameLabel(false);
+    if (!realMode || realId || snapping) return;
+    const L = r.L, known = L.cert && slabs.find((x) => certOf(x) === L.cert);
+    if (known || (L.cert && L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 4)) {
+      setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
+      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: L.cert } : { name: titleCase(L.name), grader: L.grader, grade: L.grade, cert: L.cert }, { src: r.frame, box: r.box });
+    } else if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
+  } catch (e) {} finally { autoBusy = false; }
+}
+// tap ◯: read the label from this exact moment and let you confirm it
+async function snapLive() {
+  if (snapping || !video.videoWidth) return; snapping = true; lastPhoto = null;
+  const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
+  const sv = $("snapV"); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Reading the label…";
+  try {
+    while (autoBusy) await new Promise((r) => setTimeout(r, 60));
+    const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = ocrW ? "Reading the label… " + i + "/3" : "Getting the label reader ready (first time only)…"; });
+    if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
+    if (!snapping) return; showReading(r.L, r.label);
+  } catch (e) { snapClose(); toast("Couldn't read that. Try again"); }
+}
 $("srRetake").addEventListener("click", snapClose);
 
 if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
@@ -1734,7 +1790,7 @@ function loop(now) {
   slab.scale.setScalar(Math.max(1, cur.size * (0.55 + 0.45 * cur.vis)));
   glow.position.set(cur.pos.x, cur.pos.y - cur.size * 0.05, -2500); glow.scale.setScalar(cur.size * 1.7);
   glow.material.opacity = 0.55 * cur.vis;
-  if (mode === "hand") { slab.visible = false; drawPinned(onHand); if (realMode) trackTick(now); } else quad.visible = false;
+  if (mode === "hand") { slab.visible = false; drawPinned(onHand); if (realMode) { trackTick(now); autoScan(now); } } else quad.visible = false;
   frontMat.uniforms.time.value = backMat.uniforms.time.value = t;
   renderer.render(scene, cam3);
 }
@@ -1745,7 +1801,7 @@ $("camBtn").addEventListener("click", async () => {
   try { await startCamera(); } catch (e) { facing = facing === "environment" ? "user" : "environment"; await startCamera().catch(() => {}); toast("Couldn't switch camera"); }
 });
 $("snapBtn").addEventListener("click", async () => {
-  if (realMode) { $("camShot").value = ""; $("camShot").click(); return; }
+  if (realMode) { snapLive(); return; }
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
   const cw = canvas.width, ch = canvas.height, kk = cw / W, out = document.createElement("canvas"); out.width = cw; out.height = ch;
   const g = out.getContext("2d"), vw = video.videoWidth, vh = video.videoHeight, s = Math.max(W / vw, H / vh) * kk;
