@@ -12,8 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* Code Vault AR
-   The slab is always on screen: it floats mid-air, and jumps onto your open hand when the camera sees it.
-   One tray of slabs along the bottom, three big controls, nothing hidden in menus. */
+   Lift your open palm: the slab appears on it, front first. Turn your hand over (or flick) to flip.
+   Three big controls (Slabs, Snap, Flip), a camera switch up top, nothing else on screen. */
 :root { --fg: #f1f4f9; --muted: #9aa4b6; --gold: #d9be86; --glass: rgba(12,12,16,.66); --line: rgba(255,255,255,.14); }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 15px/1.45 Manrope, system-ui, sans-serif; overflow: hidden; overscroll-behavior: none; }
@@ -23,30 +23,28 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 #dots { pointer-events: none; }
 #gl { touch-action: none; }
 .glass { background: var(--glass); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-.top { position: fixed; z-index: 3; top: 0; left: 0; right: 0; padding: calc(env(safe-area-inset-top, 0px) + 12px) 16px 24px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(rgba(0,0,0,.6), transparent); pointer-events: none; }
+.top { position: fixed; z-index: 3; top: 0; left: 0; right: 0; padding: calc(env(safe-area-inset-top, 0px) + 10px) 14px 24px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(rgba(0,0,0,.6), transparent); }
 .brand { font: 400 12px/1 Michroma, sans-serif; letter-spacing: .24em; text-transform: uppercase; }
 .brand span { color: var(--gold); }
-.pill { position: fixed; z-index: 3; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 46px); display: flex; align-items: center; gap: 8px; padding: 9px 15px; border-radius: 999px; font-weight: 700; font-size: 13.5px; white-space: nowrap; max-width: calc(100% - 24px); overflow: hidden; text-overflow: ellipsis; pointer-events: none; transition: background .3s; }
+.iconbtn { width: 44px; height: 44px; border-radius: 50%; border: 0; display: grid; place-items: center; color: var(--fg); cursor: pointer; }
+.iconbtn svg, .ctl svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.pill { position: fixed; z-index: 3; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 64px); display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; font-weight: 700; font-size: 14px; white-space: nowrap; max-width: calc(100% - 24px); overflow: hidden; text-overflow: ellipsis; pointer-events: none; transition: opacity .4s; }
 .pill .dot { width: 9px; height: 9px; border-radius: 50%; background: #ffb454; flex: none; }
 .pill.ok .dot { background: #63e29b; }
-.bottom { position: fixed; z-index: 3; left: 0; right: 0; bottom: 0; padding: 26px 0 calc(env(safe-area-inset-bottom, 0px) + 14px); display: grid; gap: 12px; justify-items: center; background: linear-gradient(transparent, rgba(0,0,0,.65)); }
-.tray { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding: 4px 16px; scroll-snap-type: x proximity; }
-.tray::-webkit-scrollbar { display: none; }
-.tile { position: relative; flex: none; width: 56px; height: 90px; border-radius: 8px; border: 0; padding: 0; overflow: hidden; background: #15161b; box-shadow: 0 0 0 1px var(--line), 0 8px 20px rgba(0,0,0,.5); cursor: pointer; scroll-snap-align: center; transition: transform .2s, box-shadow .2s; }
-.tile img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
-.tile.active { transform: translateY(-4px); box-shadow: 0 0 0 2px var(--gold), 0 0 22px rgba(217,190,134,.5); }
-.tile.add { display: grid; place-items: center; background: rgba(20,20,24,.85); color: var(--gold); font: 400 28px/1 Manrope, sans-serif; box-shadow: inset 0 0 0 1.5px rgba(217,190,134,.6); }
-.tile .x { position: absolute; top: 3px; right: 3px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: rgba(0,0,0,.75); color: #fff; font-size: 12px; font-weight: 800; }
-.controls { display: flex; align-items: center; gap: 22px; }
-.ctl { display: grid; justify-items: center; gap: 5px; border: 0; background: none; color: var(--fg); font: 700 11.5px Manrope, sans-serif; cursor: pointer; padding: 0; }
-.ctl .disc { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; }
-.ctl svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.ctl.snap .disc { width: 70px; height: 70px; background: var(--fg); color: #000; box-shadow: 0 0 0 5px rgba(241,244,249,.25); }
-.ctl:active .disc { transform: scale(.92); }
-.ctl:focus-visible .disc, .tile:focus-visible, .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.hint { position: fixed; z-index: 2; left: 50%; top: 50%; transform: translate(-50%, -50%); text-align: center; pointer-events: none; transition: opacity .4s; }
+.hint svg { width: 120px; height: 120px; fill: none; stroke: rgba(241,244,249,.55); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; animation: lift 2.4s ease-in-out infinite; }
+@keyframes lift { 50% { transform: translateY(-10px); } }
+.bottom { position: fixed; z-index: 3; left: 0; right: 0; bottom: 0; padding: 30px 0 calc(env(safe-area-inset-bottom, 0px) + 16px); display: flex; justify-content: center; background: linear-gradient(transparent, rgba(0,0,0,.6)); }
+.controls { display: flex; align-items: flex-end; gap: 30px; }
+.ctl { display: grid; justify-items: center; gap: 6px; border: 0; background: none; color: var(--fg); font: 700 12px Manrope, sans-serif; cursor: pointer; padding: 0; }
+.ctl .disc { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; }
+.ctl .disc img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.ctl.snap .disc { width: 72px; height: 72px; background: var(--fg); color: #000; box-shadow: 0 0 0 5px rgba(241,244,249,.25); }
+.ctl:active .disc, .iconbtn:active { transform: scale(.92); }
+.ctl:focus-visible .disc, .iconbtn:focus-visible, .btn:focus-visible, .item:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .flash { position: fixed; inset: 0; z-index: 4; background: #fff; opacity: 0; pointer-events: none; transition: opacity .35s; }
 .flash.on { opacity: .85; transition: none; }
-.toast { position: fixed; z-index: 7; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 92px); padding: 9px 16px; border-radius: 999px; background: var(--fg); color: #000; font-weight: 700; font-size: 13px; }
+.toast { position: fixed; z-index: 8; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 112px); padding: 9px 16px; border-radius: 999px; background: var(--fg); color: #000; font-weight: 700; font-size: 13px; }
 .start { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: 24px; background: radial-gradient(ellipse at 50% 36%, #1a1d26, #000 70%); }
 .start .box { max-width: 360px; display: grid; gap: 18px; justify-items: center; text-align: center; }
 .start .pair { position: relative; width: 190px; height: 210px; }
@@ -60,17 +58,27 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 .btn:disabled { opacity: .45; }
 .btn.ghost { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 1px rgba(255,255,255,.28); }
 .err { color: #ff9a9a; min-height: 1.4em; margin: 0; }
-.sheet { position: fixed; z-index: 6; left: 0; right: 0; bottom: 0; margin: 0 auto; max-width: 520px; display: grid; gap: 14px; padding: 20px 18px calc(env(safe-area-inset-bottom, 0px) + 18px); background: #0e0f13; border-radius: 20px 20px 0 0; box-shadow: 0 -20px 60px rgba(0,0,0,.7); }
+.scrim { position: fixed; inset: 0; z-index: 5; background: rgba(0,0,0,.45); }
+.sheet { position: fixed; z-index: 6; left: 0; right: 0; bottom: 0; margin: 0 auto; max-width: 520px; max-height: 80svh; overflow-y: auto; display: grid; gap: 14px; padding: 20px 18px calc(env(safe-area-inset-bottom, 0px) + 18px); background: #0e0f13; border-radius: 20px 20px 0 0; box-shadow: 0 -20px 60px rgba(0,0,0,.7); }
 .sheet h2 { margin: 0; font-size: 17px; }
 .sheet p { margin: 0; color: var(--muted); font-size: 13.5px; }
+.list { display: grid; gap: 8px; }
+.item { display: grid; grid-template-columns: 44px minmax(0,1fr) auto; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 12px; border: 0; background: rgba(255,255,255,.05); color: var(--fg); text-align: left; cursor: pointer; font: inherit; }
+.item img { width: 44px; height: 72px; object-fit: cover; border-radius: 5px; }
+.item b { display: block; font-size: 15px; }
+.item small { color: var(--muted); }
+.item.active { box-shadow: inset 0 0 0 2px var(--gold); }
+.item .del { border: 0; background: none; color: var(--muted); font: 700 13px Manrope, sans-serif; padding: 10px; cursor: pointer; }
 .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .pick { position: relative; aspect-ratio: 3 / 5; border-radius: 12px; display: grid; place-items: center; overflow: hidden; cursor: pointer; box-shadow: inset 0 0 0 1.5px rgba(217,190,134,.55); color: var(--gold); font-weight: 800; text-align: center; padding: 8px; }
 .pick img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .pick small { display: block; color: var(--muted); font-weight: 600; }
+.field { display: grid; gap: 6px; font-size: 13px; color: var(--muted); font-weight: 700; }
+.field input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: #000; color: var(--fg); font: 600 16px Manrope, sans-serif; }
 .row { display: flex; gap: 10px; }
 .row > * { flex: 1; }
 [hidden] { display: none !important; }
-@media (prefers-reduced-motion: reduce) { .tile, .flash { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .flash, .pill, .hint { transition: none; } .hint svg { animation: none; } }
 </style>
 </head>
 <body>
@@ -78,13 +86,16 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 <canvas id="dots"></canvas>
 <canvas id="gl" aria-label="Your slab. Drag to spin it."></canvas>
 
-<header class="top"><div class="brand">Code <span>Vault</span> AR</div></header>
-<div class="pill glass" id="pill" hidden><span class="dot"></span><span id="pillText">Hold up your open hand</span></div>
+<header class="top">
+  <div class="brand">Code <span>Vault</span> AR</div>
+  <button class="iconbtn glass" id="camBtn" type="button" aria-label="Switch camera" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 1 5.2-2M15 13a3 3 0 0 1-5.2 2"/><path d="M14 9.5v1.7h-1.7M10 16.5v-1.7h1.7"/></svg></button>
+</header>
+<div class="pill glass" id="pill" hidden><span class="dot"></span><span id="pillText">Lift your open palm to the camera</span></div>
+<div class="hint" id="hint" hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.8-2.4 6.5-5.8 6.5-2.4 0-3.9-1.1-5-3L4.2 13.6a1.5 1.5 0 0 1 2.5-1.6L8 14"/></svg></div>
 
 <div class="bottom" id="bottom" hidden>
-  <div class="tray" id="tray" aria-label="Your slabs"></div>
   <div class="controls">
-    <button class="ctl" id="camBtn" type="button"><span class="disc glass"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><path d="M9 13a3 3 0 0 1 5.2-2M15 13a3 3 0 0 1-5.2 2"/><path d="M14 9.5v1.7h-1.7M10 16.5v-1.7h1.7"/></svg></span>Camera</button>
+    <button class="ctl" id="slabsBtn" type="button"><span class="disc glass"><img id="slabsThumb" alt=""></span>Slabs</button>
     <button class="ctl snap" id="snapBtn" type="button" aria-label="Take a photo"><span class="disc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/></svg></span></button>
     <button class="ctl" id="flipBtn" type="button"><span class="disc glass"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6"/><path d="M18.5 3v4h-4M5.5 21v-4h4"/></svg></span>Flip</button>
   </div>
@@ -98,14 +109,20 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
     <h1>Your slab, in your hand</h1>
     <ol class="steps">
       <li><b>1.</b> Tap <b>Start</b> and allow the camera.</li>
-      <li><b>2.</b> Hold up your <b>open hand</b>, palm to the camera. The slab jumps onto it.</li>
-      <li><b>3.</b> <b>Turn your hand over</b> or flick your fingers sideways to see the back. Tap a slab at the bottom to switch, or <b>+</b> to add one.</li>
+      <li><b>2.</b> <b>Lift your open palm</b> to the camera. Your slab appears on it, front side up.</li>
+      <li><b>3.</b> <b>Turn your hand over</b> to see the back. Tap <b>Slabs</b> to pick another card.</li>
     </ol>
     <button class="btn" id="go" type="button">Start</button>
     <p class="err" id="startErr" role="alert"></p>
   </div>
 </div>
 
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="slabSheet" hidden role="dialog" aria-label="Your slabs">
+  <h2>Your slabs</h2>
+  <div class="list" id="list"></div>
+  <button class="btn" id="addOpen" type="button">+ Add a slab</button>
+</div>
 <div class="sheet" id="addSheet" hidden role="dialog" aria-label="Add a slab">
   <h2>Add a slab</h2>
   <p>Take or choose straight-on photos of your slab. It's saved on this phone.</p>
@@ -115,6 +132,7 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
   </div>
   <input type="file" id="aFront" accept="image/*" hidden>
   <input type="file" id="aBack" accept="image/*" hidden>
+  <label class="field">Name<input id="aName" type="text" placeholder="e.g. Shining Gyarados PSA 9" autocomplete="off" maxlength="60"></label>
   <div class="row"><button class="btn ghost" id="addCancel" type="button">Cancel</button><button class="btn" id="addSave" type="button" disabled>Add slab</button></div>
 </div>
 
@@ -124,14 +142,16 @@ const $ = (id) => document.getElementById(id);
 const MP = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14";
 const MODEL = "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task";
 const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-const BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", front: "slabs/dark-charizard-front.jpg", back: "slabs/dark-charizard-back.jpg", art: [0.2, 0.368, 0.812, 0.624], builtin: true }];
+// Foil map from Code Vault: where the UV Spectratech foil sits behind Dark Charizard (1 = foil, 0 = Charizard)
+const MASK = {"w": 240, "h": 168, "rect": "0.2,0.368,0.812,0.624", "rle": "0.1sw.1.6l.5.6i.7.6g.9.6e.a.6e.a.6d.b.6d.a.6c.b.5b.2.10.b.5a.2.9.2.p.c.57.4.7.7.n.b.f.4.4n.4.5.a.o.a.f.7.4j.5.3.c.p.a.d.9.4h.7.1.f.n.a.d.a.4g.p.m.a.c.c.4f.p.l.c.a.c.4d.t.k.d.7.e.49.z.h.e.7.d.47.12.g.g.4.e.44.1.1.15.f.h.1.f.45.17.e.x.45.18.d.w.43.1c.c.w.3u.2.1.1.4.1e.a.w.3t.1o.b.v.3q.1q.c.v.3a.1.d.1q.d.u.1.1.3a.4.8.1s.e.u.1.1.38.6.5.1t.f.u.39.8.1.1w.f.v.38.26.e.w.35.29.d.w.34.2a.d.x.32.2c.d.x.31.2d.c.y.30.2e.c.z.2y.2f.b.10.2y.2f.b.10.2v.2i.b.10.2u.2g.1.2.b.10.2u.2g.1.2.a.11.2t.2g.2.2.a.12.2s.2g.2.2.8.14.2s.2f.3.2.6.17.2s.2e.3.1.6.18.2s.2d.4.1.5.18.2t.2d.4.1.4.1a.2s.2.1.2a.4.1.3.1b.2v.2a.3.2.3.1a.2v.2a.4.2.2.1c.2u.2a.4.2.2.1d.2s.2b.4.3.1.1d.2u.28.5.1h.2u.28.5.1g.2v.28.5.3.1.1d.2v.27.5.2.2.1c.2v.27.5.3.2.u.4.f.2r.n.1.1m.5.3.3.s.6.d.2r.n.2.1m.5.3.4.m.1.2.8.e.2p.6.2.h.2.1k.6.3.8.e.5.1.a.d.2q.2.6.g.3.1j.6.3.a.7.l.d.2q.1.5.j.c.19.6.3.b.9.i.d.2u.k.g.16.6.2.f.7.h.e.2q.q.f.14.7.1.i.6.f.e.2o.m.4.1.i.12.7.1.13.e.2m.m.q.11.6.2.13.e.2l.m.t.z.6.2.13.f.2i.o.v.x.7.1.12.f.2h.o.y.w.7.1.12.f.2g.h.1.4.12.v.7.2.11.g.2f.f.1a.u.8.1.11.f.2e.g.1c.t.8.2.2.e.k.f.2e.g.1d.r.a.2.2.e.i.g.2c.f.1g.r.b.i.h.g.11.2.18.f.1i.2.1.n.c.i.f.i.10.2.17.f.1k.1.2.m.c.i.e.j.z.3.16.f.1l.2.2.l.d.g.d.l.z.3.15.f.1n.1.2.l.d.f.f.k.z.4.13.g.1n.2.2.l.d.e.g.j.u.8.13.g.1p.1.2.l.d.f.f.k.p.1.1.a.12.g.1q.1.3.l.c.g.f.i.l.h.11.g.1r.1.3.l.c.h.e.j.j.j.z.h.1r.2.3.k.d.g.e.i.j.l.x.h.1t.1.3.l.b.e.g.j.j.l.x.g.1z.k.b.g.e.k.i.m.v.g.20.k.b.g.1.1.b.k.j.m.u.h.21.k.7.o.2.1.3.1.1.l.j.l.u.g.23.k.7.1f.j.m.t.g.2b.8.1.1.7.1i.j.l.t.h.2c.6.9.1j.i.m.s.h.2g.3.a.1i.h.o.r.g.2h.2.8.1m.f.o.r.g.2i.1.8.1n.e.p.q.h.2q.1o.e.p.q.g.2q.1o.f.p.p.h.2q.1p.c.q.p.i.2p.1q.d.n.s.h.2n.1s.d.j.v.i.2m.1t.d.e.2.2.w.i.2m.1t.c.c.4.3.v.j.2m.1t.e.9.4.3.d.2.h.i.2n.1t.e.8.5.2.d.3.h.i.2n.1t.d.5.1.2.5.2.c.5.g.j.2n.1t.d.3.a.1.c.3.j.j.2o.1s.3.1.8.2.c.1.9.4.h.1.3.j.2o.1s.3.1.t.a.e.1.2.k.2p.1s.1.3.5.1.f.1.4.c.d.2.2.k.2p.1x.3.3.c.j.d.2.2.k.2o.2b.2.m.d.2.1.l.2o.2z.d.2.1.l.2n.30.c.3.1.k.2p.2z.c.o.2o.30.c.o.2o.30.c.o.2n.31.c.o.2n.31.c.o.2n.31.c.o.2m.32.c.o.2l.33.c.o.2m.1t.2.17.c.o.2l.1t.4.16.c.o.2k.1t.5.16.c.o.2k.1t.6.15.c.o.2j.1u.6.2.1.12.c.o.2j.1u.6.1.3.11.c.o.2j.1u.6.1.4.1.1.y.c.o.2i.1v.6.1.7.x.c.o.2f.1z.5.1.a.u.c.o.2e.20.5.1.d.r.c.o.2d.21.4.2.c.s.c.p.2b.23.4.1.d.q.d.p.28.26.i.r.c.p.27.27.i.r.c.p.27.28.i.p.d.p.26.3.1.25.j.o.d.p.26.2.2.25.j.n.e.p.25.2.2.26.k.l.f.p.24.3.2.27.k.k.f.p.23.3.2.28.k.j.g.p.22.3.3.28.l.i.6.1.9.p.22.3.2.29.l.h.6.2.9.p.22.2.3.29.l.g.6.3.9.p.21.3.3.29.m.f.5.3.b.o.21.2.3.2a.k.g.6.2.c.o.21.2.3.2b.l.e.5.2.d.o.21.1.4.2c.l.c.5.2.f.o.20.1.3.2d.n.9.5.3.f.o.1z.2.3.2d.p.7.5.2.g.o.1y.3.3.2e.p.4.1.2.3.2.h.o.1z.1.3.2f.q.2.3.2.1.2.i.o.1z.1.3.2f.w.4.i.o.1z.1.3.2g.1h.o.1y.2.2.2h.1h.o.1y.2.2.2j.1f.o.1y.2.1.2k.1f.o.1x.3.1.2k.1f.o.1w.3.2.2k.1e.p.20.2m.17"};
+const BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", sub: "CGC EX/NM 6 · Spectratech test print", front: "slabs/dark-charizard-front.jpg", back: "slabs/dark-charizard-back.jpg", art: MASK.rect.split(",").map(Number), mask: MASK, builtin: true }];
 
 function toast(t) { const el = $("toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => (el.hidden = true), 2200); }
 
 let THREE;
 let flip = 0, flipTarget = 0, dragYaw = 0, drag = null;
-// which side shows = (back of hand toward camera) XOR (flips you asked for with the button or a finger flick)
-let manual = 0, handBack = 0, shownSide = 0, lastFlick = -1e9, lastTurn = -1e9; const tipHist = [];
+// which side shows = (back of hand toward camera) XOR (flips asked for with the button or a finger flick)
+let manual = 0, handBack = 0, shownSide = 0, lastFlick = -1e9, lastTurn = -1e9, palmSign = 1; const tipHist = [];
 try { THREE = await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"); }
 catch (e) { $("startErr").textContent = "Couldn't load. Check your connection and reload the page."; $("go").disabled = true; }
 
@@ -152,8 +172,9 @@ addEventListener("resize", resize); resize();
 
 const VERT = `varying vec2 vUv; varying vec3 vN;
 void main(){ vUv = uv; vN = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`;
-// shading + a UV Spectratech-style foil in the art window: crinkled grain and one broad rainbow that slides as the slab turns
-const FRAG = `uniform sampler2D map; uniform vec4 art; uniform float holo; uniform float time;
+// UV Spectratech foil: crinkled, hammered grain under one broad rainbow that sweeps across the art box as the slab turns,
+// deep blue-violet at steep angles, with glints. Only on the foil map (the background), never on Charizard.
+const FRAG = `uniform sampler2D map; uniform sampler2D mask; uniform vec4 art; uniform float holo; uniform float useMask; uniform float time;
 varying vec2 vUv; varying vec3 vN;
 float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float noise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
@@ -162,27 +183,31 @@ vec3 spectrum(float t){ return 0.5 + 0.5*cos(6.28318*(t + vec3(0.0, 0.33, 0.67))
 void main(){
   vec2 p = vec2(vUv.x, 1.0 - vUv.y);
   vec3 base = texture2D(map, vUv).rgb;
-  vec3 N = normalize(vN); vec2 tv = N.xy;
+  vec3 N = normalize(vN); vec2 tv = N.xy + 0.18 * vec2(sin(time * 0.7), cos(time * 0.5));   // a slow drift so the foil moves even when you hold still
   vec3 L = normalize(vec3(0.35, 0.6, 1.0));
-  vec3 col = base * (0.7 + 0.38 * max(dot(N, L), 0.0));
+  float light = max(dot(N, L), 0.0);
+  vec3 col = base * (0.72 + 0.36 * light);
   float inA = step(art.x, p.x) * step(p.x, art.z) * step(art.y, p.y) * step(p.y, art.w);
   if (holo > 0.0 && inA > 0.0) {
+    vec2 q = (p - art.xy) / (art.zw - art.xy);
+    float m = useMask > 0.5 ? texture2D(mask, q).r : 1.0;
     float g = noise(p * vec2(150.0, 250.0)), g2 = noise(p * vec2(430.0, 700.0) + 3.1);
     float grain = 0.55 + 0.5 * (1.0 - abs(g * 2.0 - 1.0)) + 0.3 * (g2 - 0.5);
-    vec2 q = (p - art.xy) / (art.zw - art.xy);
-    vec3 rb = spectrum(0.12 + q.x * 0.7 + q.y * 0.45 + tv.x * 2.2 - tv.y * 1.3 + time * 0.03);
-    rb = mix(rb, vec3(0.22, 0.28, 0.95), smoothstep(0.3, 0.7, abs(tv.x)) * 0.6);
+    vec3 rb = spectrum(0.12 + q.x * 0.7 + q.y * 0.45 + tv.x * 2.2 - tv.y * 1.3);
+    rb = mix(rb, vec3(0.22, 0.28, 0.95), smoothstep(0.25, 0.6, abs(tv.x)) * 0.6);
+    vec3 foil = rb * grain * (0.55 + 0.7 * light);
+    col = mix(col, foil, clamp(m * holo * 0.62, 0.0, 0.9));
     vec2 cell = floor(p * vec2(90.0, 150.0)); float h = hash(cell);
-    float spark = step(0.982, h) * pow(max(0.0, sin(time * 2.5 + h * 40.0 + tv.x * 14.0 + tv.y * 9.0)), 8.0);
-    col = 1.0 - (1.0 - col) * (1.0 - clamp(rb * grain * 0.45 * holo, 0.0, 1.0)) + vec3(1.0) * spark * 0.9 * holo;
+    col += vec3(1.0) * m * holo * step(0.975, h) * pow(max(0.0, sin(time * 2.5 + h * 40.0 + tv.x * 14.0 + tv.y * 9.0)), 8.0);
   }
-  float sp = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 40.0);
-  col += vec3(1.0) * sp * 0.28;
+  float sp = pow(max(dot(reflect(-L, normalize(vN)), vec3(0.0, 0.0, 1.0)), 0.0), 40.0);
+  col += vec3(1.0) * sp * 0.25;
   gl_FragColor = vec4(col, 1.0);
 }`;
 const loader = new THREE.TextureLoader();
+const whiteTex = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); whiteTex.needsUpdate = true;
 const faceMat = () => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG,
-  uniforms: { map: { value: null }, art: { value: new THREE.Vector4(0, 0, 0, 0) }, holo: { value: 0 }, time: { value: 0 } } });
+  uniforms: { map: { value: null }, mask: { value: whiteTex }, art: { value: new THREE.Vector4(0, 0, 0, 0) }, holo: { value: 0 }, useMask: { value: 0 }, time: { value: 0 } } });
 const frontMat = faceMat(), backMat = faceMat();
 const edgeMat = new THREE.MeshBasicMaterial({ color: 0xdfe8ff, transparent: true, opacity: 0.45 });
 const slab = new THREE.Group(); slab.visible = false; scene.add(slab);
@@ -192,12 +217,20 @@ function build(aspect) {
   mesh = new THREE.Mesh(new THREE.BoxGeometry(aspect, 1, 0.055), [edgeMat, edgeMat, edgeMat, edgeMat, frontMat, backMat]);
   slab.add(mesh);
 }
+// decode the foil map and feather its edge so the foil fades in around the outline
+function maskTexture(me) {
+  const w = me.w, h = me.h, n = w * h, bin = new Float32Array(n); let i = 0, v = 0;
+  for (const r of me.rle.split(".")) { const k = parseInt(r, 36) || 0; if (v) bin.fill(1, i, Math.min(n, i + k)); i += k; v ^= 1; }
+  const tmp = new Float32Array(n), out = new Uint8Array(n * 4), R = 2;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, c = 0; for (let d = -R; d <= R; d++) { const xx = x + d; if (xx >= 0 && xx < w) { s += bin[y*w + xx]; c++; } } tmp[y*w + x] = s / c; }
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, c = 0; for (let d = -R; d <= R; d++) { const yy = y + d; if (yy >= 0 && yy < h) { s += tmp[yy*w + x]; c++; } } const o = (y*w + x) * 4; out[o] = out[o+1] = out[o+2] = Math.round(255 * s / c); out[o+3] = 255; }
+  const t = new THREE.DataTexture(out, w, h); t.magFilter = t.minFilter = THREE.LinearFilter; t.needsUpdate = true; return t;
+}
 const glowTex = (() => { const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d");
   const gr = g.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, "rgba(200,220,255,0.9)"); gr.addColorStop(0.35, "rgba(150,180,255,0.3)"); gr.addColorStop(1, "rgba(0,0,0,0)");
   g.fillStyle = gr; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
 const glow = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: glowTex, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0 }));
 glow.position.z = -2500; scene.add(glow);
-
 function plainBack() {
   const c = document.createElement("canvas"); c.width = 600; c.height = 1000; const g = c.getContext("2d");
   g.fillStyle = "#0c0e13"; g.fillRect(0, 0, 600, 1000);
@@ -210,7 +243,7 @@ function plainBack() {
 }
 const PLAIN_BACK = plainBack();
 
-/* ---------- Slab collection: Dark Charizard built in, your own slabs saved on this phone ---------- */
+/* ---------- Slabs: Dark Charizard built in, your own saved on this phone ---------- */
 const store = (() => {
   let p = null;
   const open = () => p || (p = new Promise((res, rej) => { const r = indexedDB.open("codevault-ar", 1);
@@ -219,7 +252,7 @@ const store = (() => {
   return { all: () => run("readonly", (s) => s.getAll()), put: (v) => run("readwrite", (s) => s.put(v)), del: (id) => run("readwrite", (s) => s.delete(id)) };
 })();
 let slabs = [...BUILTIN], currentId = null;
-const urls = new Map();
+const urls = new Map(), masks = new Map();
 const urlOf = (s, side) => {
   if (s.builtin) return s[side];
   const b = s[side]; if (!b) return null; const k = s.id + ":" + side;
@@ -227,31 +260,36 @@ const urlOf = (s, side) => {
 };
 function selectSlab(id) {
   const s = slabs.find((x) => x.id === id) || slabs[0]; currentId = s.id;
-  loader.load(urlOf(s, "front"), (t) => { frontMat.uniforms.map.value = t; build(t.image.width / t.image.height); slab.visible = true; });
+  loader.load(urlOf(s, "front"), (t) => { frontMat.uniforms.map.value = t; build(t.image.width / t.image.height); });
   loader.load(urlOf(s, "back") || PLAIN_BACK, (t) => { backMat.uniforms.map.value = t; });
-  frontMat.uniforms.art.value.set(...(s.art || [0, 0, 0, 0])); frontMat.uniforms.holo.value = s.art ? 1 : 0;
-  flipTarget = 0; flip = flip % (Math.PI * 2); manual = handBack; shownSide = 0;
+  const u = frontMat.uniforms;
+  if (s.art) { u.art.value.set(...s.art); u.holo.value = 1; } else { u.art.value.set(0, 0, 0, 0); u.holo.value = 0; }
+  if (s.mask) { if (!masks.has(s.id)) masks.set(s.id, maskTexture(s.mask)); u.mask.value = masks.get(s.id); u.useMask.value = 1; } else { u.mask.value = whiteTex; u.useMask.value = 0; }
+  manual = handBack; shownSide = 0; flipTarget = Math.round(flip / (2 * Math.PI)) * 2 * Math.PI;
+  $("slabsThumb").src = urlOf(s, "front");
   try { localStorage.setItem("cvar.current", s.id); } catch (e) {}
-  renderTray();
+  renderList();
 }
-function renderTray() {
-  const tray = $("tray"); tray.textContent = "";
+function renderList() {
+  const list = $("list"); list.textContent = "";
   slabs.forEach((s) => {
-    const b = document.createElement("button"); b.type = "button"; b.className = "tile" + (s.id === currentId ? " active" : "");
-    b.setAttribute("aria-label", s.name + (s.id === currentId ? ", showing" : ""));
-    const im = document.createElement("img"); im.alt = ""; im.src = urlOf(s, "front"); b.append(im);
-    if (!s.builtin && s.id === currentId) {
-      const x = document.createElement("span"); x.className = "x"; x.textContent = "✕"; x.setAttribute("role", "button"); x.setAttribute("aria-label", "Remove " + s.name);
-      x.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); selectSlab(slabs[0].id); toast("Removed"); });
-      b.append(x);
-    }
-    b.addEventListener("click", () => { if (s.id !== currentId) selectSlab(s.id); });
-    tray.append(b);
+    const b = document.createElement("div"); b.className = "item" + (s.id === currentId ? " active" : ""); b.tabIndex = 0; b.setAttribute("role", "button");
+    const im = document.createElement("img"); im.alt = ""; im.src = urlOf(s, "front");
+    const tx = document.createElement("div"); const nm = document.createElement("b"); nm.textContent = s.name; const sm = document.createElement("small"); sm.textContent = s.id === currentId ? "Showing now" : (s.sub || "Tap to show"); tx.append(nm, sm);
+    b.append(im, tx);
+    if (!s.builtin) {
+      const del = document.createElement("button"); del.type = "button"; del.className = "del"; del.textContent = "Remove";
+      del.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id) selectSlab(slabs[0].id); else renderList(); toast("Removed"); });
+      b.append(del);
+    } else b.append(document.createElement("span"));
+    const pick = () => { selectSlab(s.id); closeSheets(); toast(s.name); };
+    b.addEventListener("click", pick); b.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+    list.append(b);
   });
-  const add = document.createElement("button"); add.type = "button"; add.className = "tile add"; add.textContent = "+"; add.setAttribute("aria-label", "Add a slab");
-  add.addEventListener("click", openAdd); tray.append(add);
-  const act = tray.querySelector(".active"); if (act) act.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
 }
+function closeSheets() { $("slabSheet").hidden = $("addSheet").hidden = $("scrim").hidden = true; }
+$("slabsBtn").addEventListener("click", () => { renderList(); $("slabSheet").hidden = false; $("scrim").hidden = false; });
+$("scrim").addEventListener("click", closeSheets);
 (async () => {
   try { const mine = await store.all(); mine.sort((a, b) => a.created - b.created); slabs = [...BUILTIN, ...mine]; } catch (e) { /* private mode: built-in only */ }
   let last = null; try { last = localStorage.getItem("cvar.current"); } catch (e) {}
@@ -264,8 +302,12 @@ function setPick(input, img, assign) {
   $(input).addEventListener("change", () => { const f = $(input).files[0]; if (!f) return; assign(f); const im = $(img); im.src = URL.createObjectURL(f); im.hidden = false; $("addSave").disabled = !addFront; });
 }
 setPick("aFront", "aFrontPrev", (f) => (addFront = f)); setPick("aBack", "aBackPrev", (f) => (addBack = f));
-function openAdd() { addFront = addBack = null; ["aFrontPrev", "aBackPrev"].forEach((id) => { $(id).hidden = true; $(id).removeAttribute("src"); }); $("aFront").value = $("aBack").value = ""; $("addSave").disabled = true; $("addSheet").hidden = false; }
-$("addCancel").addEventListener("click", () => ($("addSheet").hidden = true));
+$("addOpen").addEventListener("click", () => {
+  addFront = addBack = null; ["aFrontPrev", "aBackPrev"].forEach((id) => { $(id).hidden = true; $(id).removeAttribute("src"); });
+  $("aFront").value = $("aBack").value = $("aName").value = ""; $("addSave").disabled = true;
+  $("slabSheet").hidden = true; $("addSheet").hidden = false; $("scrim").hidden = false;
+});
+$("addCancel").addEventListener("click", closeSheets);
 async function shrink(file, maxH) {
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
   const s = Math.min(1, maxH / img.naturalHeight), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
@@ -275,9 +317,9 @@ async function shrink(file, maxH) {
 $("addSave").addEventListener("click", async () => {
   if (!addFront) return; const btn = $("addSave"); btn.disabled = true; btn.textContent = "Saving…";
   try {
-    const s = { id: "s" + Date.now(), name: "My slab", front: await shrink(addFront, 1100), back: addBack ? await shrink(addBack, 1100) : null, created: Date.now() };
+    const s = { id: "s" + Date.now(), name: $("aName").value.trim() || "My slab", front: await shrink(addFront, 1100), back: addBack ? await shrink(addBack, 1100) : null, created: Date.now() };
     try { await store.put(s); } catch (e) { toast("Added for now (this browser can't save it)"); }
-    slabs.push(s); $("addSheet").hidden = true; selectSlab(s.id);
+    slabs.push(s); closeSheets(); selectSlab(s.id); toast("Added. Lift your palm to see it");
   } finally { btn.disabled = false; btn.textContent = "Add slab"; }
 });
 
@@ -293,9 +335,8 @@ async function loadModel() {
   const { FilesetResolver, HandLandmarker } = await import(MP + "/vision_bundle.mjs");
   const files = await FilesetResolver.forVisionTasks(MP + "/wasm");
   const opts = (delegate) => ({ baseOptions: { modelAssetPath: MODEL, delegate }, runningMode: "VIDEO", numHands: 1,
-    minHandDetectionConfidence: 0.4, minHandPresenceConfidence: 0.4, minTrackingConfidence: 0.4 });
-  // iPhone Safari is more reliable on the CPU path
-  if (IOS) landmarker = await HandLandmarker.createFromOptions(files, opts("CPU"));
+    minHandDetectionConfidence: 0.5, minHandPresenceConfidence: 0.5, minTrackingConfidence: 0.5 });
+  if (IOS) landmarker = await HandLandmarker.createFromOptions(files, opts("CPU"));   // steadier on iPhone Safari
   else { try { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } }
 }
 $("go").addEventListener("click", async () => {
@@ -303,10 +344,10 @@ $("go").addEventListener("click", async () => {
   try {
     if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw Object.assign(new Error(""), { name: "Insecure" });
     go.textContent = "Opening camera…"; await startCamera();
-    $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false;
+    $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("hint").hidden = false;
     setPill("Loading hand tracking…", false);
     requestAnimationFrame(loop);
-    loadModel().then(() => setPill("Hold up your open hand", false)).catch(() => setPill("Hand tracking unavailable. Drag the slab to spin it.", false));
+    loadModel().then(() => setPill("Lift your open palm to the camera", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
   } catch (e) {
     go.disabled = false; go.textContent = "Try again";
     $("startErr").textContent = e.name === "NotAllowedError" ? "Camera access was blocked. In Settings, allow the camera for this site, then try again."
@@ -316,16 +357,17 @@ $("go").addEventListener("click", async () => {
 });
 function setPill(text, ok) { $("pillText").textContent = text; $("pill").classList.toggle("ok", ok); }
 
-// a point in the camera frame -> where it shows on screen (video is scaled to cover the screen)
 function toScreen(x, y) {
   const vw = video.videoWidth || 960, vh = video.videoHeight || 720, s = Math.max(W / vw, H / vh);
   let px = (W - vw * s) / 2 + x * vw * s; const py = (H - vh * s) / 2 + y * vh * s;
   if (facing === "user") px = W - px;
   return [px, py];
 }
+const IDENT = new THREE.Quaternion();
 const handT = { at: -1e9, pos: new THREE.Vector3(), size: 0, q: new THREE.Quaternion() };
 const basis = new THREE.Matrix4();
-function track(lm, wl, label) {
+function track(lm, wl) {
+  const now = performance.now(), fresh = now - handT.at > 700;   // the hand has just come into view
   let cx = 0, cy = 0; for (const i of [0, 5, 9, 13, 17]) { cx += lm[i].x / 5; cy += lm[i].y / 5; }
   const [px, py] = toScreen(cx, cy), S0 = toScreen(lm[0].x, lm[0].y), S9 = toScreen(lm[9].x, lm[9].y);
   const S5 = toScreen(lm[5].x, lm[5].y), S17 = toScreen(lm[17].x, lm[17].y);
@@ -334,27 +376,29 @@ function track(lm, wl, label) {
   // orientation from the 3D hand points (MediaPipe: y down, z away -> here: y up, z toward you)
   const v = (i) => new THREE.Vector3(wl[i].x, -wl[i].y, -wl[i].z);
   const across = v(17).sub(v(5)), up = v(9).sub(v(0)).normalize();
-  const sign = label === "Left" ? -1 : 1;        // MediaPipe names hands as if mirrored, so "Left" is a right hand
-  const n = new THREE.Vector3().crossVectors(across, up).normalize().multiplyScalar(sign);
-  const now = performance.now();
-  // turning your hand over flips the slab (a dead zone stops it flickering mid-turn)
-  if (!handBack && n.z < -0.3) { handBack = 1; if (now - lastFlick < 450) manual ^= 1; lastTurn = now; }
-  else if (handBack && n.z > 0.3) { handBack = 0; if (now - lastFlick < 450) manual ^= 1; lastTurn = now; }
+  const n = new THREE.Vector3().crossVectors(across, up).normalize();
+  // Front first: when your hand comes into view, the side facing the camera counts as your palm,
+  // so lifting your palm always shows the front. After that, turning your hand over flips to the back.
+  if (fresh) { palmSign = n.z >= 0 ? 1 : -1; handBack = 0; manual = 0; }
+  const z = n.z * palmSign;
+  if (!handBack && z < -0.35) { handBack = 1; if (now - lastFlick < 450) manual ^= 1; lastTurn = now; }
+  else if (handBack && z > 0.35) { handBack = 0; if (now - lastFlick < 450) manual ^= 1; lastTurn = now; }
   if (n.z < 0) n.negate();   // keep the slab square to you; the flip animation shows the other side
   const x = new THREE.Vector3().crossVectors(up, n).normalize(), y = new THREE.Vector3().crossVectors(n, x);
   basis.makeBasis(x, y, n); handT.q.setFromRotationMatrix(basis);
   if (facing === "user") handT.q.set(handT.q.x, -handT.q.y, -handT.q.z, handT.q.w);
+  handT.q.slerp(IDENT, 0.4);   // stabiliser: follow 60% of the hand's tilt, which hides tracking jitter
   const dl = Math.max(1, palmLen), dx = (S9[0] - S0[0]) / dl, dy = (S9[1] - S0[1]) / dl;
   handT.pos.set(px + dx * size * 0.12, H - (py + dy * size * 0.12), 0);
   handT.size = size; handT.at = now;
   // a quick sideways flick of your fingers flips it too
   const tip = toScreen(lm[8].x, lm[8].y); tipHist.push([now, tip[0]]);
   while (tipHist.length && now - tipHist[0][0] > 260) tipHist.shift();
-  if (tipHist.length > 2 && Math.abs(tip[0] - tipHist[0][1]) > W * 0.22 && now - lastFlick > 900 && now - lastTurn > 500) { manual ^= 1; lastFlick = now; tipHist.length = 0; }
-  // feedback: faint gold dots on the hand, so you can see it's being tracked
-  dctx.clearRect(0, 0, W, H); dctx.fillStyle = "rgba(217,190,134,.75)";
-  for (const p of lm) { const vw = video.videoWidth || 960, vh = video.videoHeight || 720, s = Math.max(W / vw, H / vh);
-    dctx.beginPath(); dctx.arc((W - vw * s) / 2 + p.x * vw * s, (H - vh * s) / 2 + p.y * vh * s, 3, 0, 6.283); dctx.fill(); }
+  if (tipHist.length > 2 && Math.abs(tip[0] - tipHist[0][1]) > W * 0.24 && now - lastFlick > 900 && now - lastTurn > 500) { manual ^= 1; lastFlick = now; tipHist.length = 0; }
+  // faint gold dots on your hand, so you can see it's tracked
+  dctx.clearRect(0, 0, W, H); dctx.fillStyle = "rgba(217,190,134,.6)";
+  const vw = video.videoWidth || 960, vh = video.videoHeight || 720, s = Math.max(W / vw, H / vh);
+  for (const p of lm) { dctx.beginPath(); dctx.arc((W - vw * s) / 2 + p.x * vw * s, (H - vh * s) / 2 + p.y * vh * s, 2.5, 0, 6.283); dctx.fill(); }
 }
 
 /* ---------- Flip + drag to spin ---------- */
@@ -363,15 +407,14 @@ canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, yaw: drag
 canvas.addEventListener("pointermove", (e) => { if (drag) dragYaw = drag.yaw + (e.clientX - drag.x) * 0.012; });
 const endDrag = () => {
   if (!drag) return; drag = null;
-  // settle on whichever side is facing you
-  const total = flipTarget + dragYaw, snapTo = Math.round(total / Math.PI) * Math.PI; flipTarget = snapTo; flip += dragYaw; dragYaw = 0;
+  const snapTo = Math.round((flipTarget + dragYaw) / Math.PI) * Math.PI; flip += dragYaw; dragYaw = 0; flipTarget = snapTo;
   shownSide = ((Math.round(snapTo / Math.PI) % 2) + 2) % 2; manual = shownSide ^ handBack;
 };
 canvas.addEventListener("pointerup", endDrag); canvas.addEventListener("pointercancel", endDrag);
 
-/* ---------- Frame loop ---------- */
-const cur = { pos: new THREE.Vector3(innerWidth / 2, innerHeight * 0.5, 0), size: Math.min(innerWidth * 0.6, innerHeight * 0.45), q: new THREE.Quaternion() };
-const idleQ = new THREE.Quaternion(), flipQ = new THREE.Quaternion(), tq = new THREE.Quaternion(), e3 = new THREE.Euler(), Y = new THREE.Vector3(0, 1, 0);
+/* ---------- Frame loop, with the stabiliser ---------- */
+const cur = { pos: new THREE.Vector3(), size: 100, q: new THREE.Quaternion(), vis: 0 };
+const flipQ = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0);
 let lastVT = -1, wasHand = false; const t0 = performance.now();
 function loop(now) {
   requestAnimationFrame(loop);
@@ -379,34 +422,43 @@ function loop(now) {
   if (landmarker && video.readyState >= 2 && video.currentTime !== lastVT) {
     lastVT = video.currentTime;
     try {
-      const r = landmarker.detectForVideo(video, now), hand = r.handedness || r.handednesses;
-      if (r.landmarks && r.landmarks.length && r.worldLandmarks && r.worldLandmarks.length) track(r.landmarks[0], r.worldLandmarks[0], hand && hand[0] && hand[0][0] ? hand[0][0].categoryName : "Right");
+      const r = landmarker.detectForVideo(video, now);
+      if (r.landmarks && r.landmarks.length && r.worldLandmarks && r.worldLandmarks.length) track(r.landmarks[0], r.worldLandmarks[0]);
       else dctx.clearRect(0, 0, W, H);
     } catch (e) { /* skip this frame */ }
   }
-  const onHand = now - handT.at < 300;
-  if (onHand !== wasHand && landmarker) { wasHand = onHand; setPill(onHand ? "Got it. Turn your hand over to flip" : "Hold up your open hand", onHand); if (!onHand) dctx.clearRect(0, 0, W, H); }
-  if (!onHand) { handBack = 0; tipHist.length = 0; }
+  const onHand = now - handT.at < 350;
+  if (onHand !== wasHand && landmarker) {
+    wasHand = onHand; $("hint").style.opacity = onHand ? "0" : "1";
+    setPill(onHand ? "Turn your hand over to flip" : "Lift your open palm to the camera", onHand);
+    if (!onHand) { dctx.clearRect(0, 0, W, H); handBack = 0; manual = 0; tipHist.length = 0; }
+  }
   const want = handBack ^ manual; if (want !== shownSide) { shownSide = want; flipTarget += Math.PI; }
   flip += (flipTarget - flip) * 0.14;
-  flipQ.setFromAxisAngle(Y, flip + dragYaw);
-  let tPos, tSize, k;
-  if (onHand) { tPos = handT.pos; tSize = handT.size; tq.copy(handT.q); k = 0.4; }
-  else {
-    tPos = new THREE.Vector3(W / 2, H * 0.54, 0); tSize = Math.min(W * 0.62 / 0.6, H * 0.46);
-    e3.set(0.1 * Math.sin(t * 0.8), drag ? 0 : Math.sin(t * 0.5) * 0.35, 0.03 * Math.sin(t * 0.6)); tq.setFromEuler(e3); k = 0.1;
+  // appear only on your hand: grow in when it's seen, shrink away when it's gone
+  cur.vis += ((onHand ? 1 : 0) - cur.vis) * (onHand ? 0.18 : 0.12);
+  if (onHand && cur.vis < 0.08) { cur.pos.copy(handT.pos); cur.size = handT.size; cur.q.copy(handT.q); }
+  if (onHand) {
+    // stabiliser: barely moves for tiny shakes, catches up quickly when you really move
+    const speed = cur.pos.distanceTo(handT.pos) / Math.max(60, cur.size);
+    const k = Math.min(0.55, 0.05 + speed * speed * 2.5);
+    cur.pos.lerp(handT.pos, k);
+    cur.size += (handT.size - cur.size) * Math.min(0.4, 0.04 + Math.abs(handT.size - cur.size) / cur.size * 0.8);
+    cur.q.slerp(handT.q, 0.12);
   }
-  tq.multiply(flipQ);
-  cur.pos.lerp(tPos, k); cur.size += (tSize - cur.size) * k; cur.q.slerp(tq, onHand ? 0.4 : 0.15);
-  const bob = Math.sin(t * 2) * 0.015 * cur.size;
-  slab.position.set(cur.pos.x, cur.pos.y + bob, 0); slab.quaternion.copy(cur.q); slab.scale.setScalar(Math.max(1, cur.size));
+  flipQ.setFromAxisAngle(Y, flip + dragYaw);
+  slab.quaternion.copy(cur.q).multiply(flipQ);
+  slab.visible = cur.vis > 0.03 && !!mesh;
+  const bob = Math.sin(t * 2) * 0.012 * cur.size;
+  slab.position.set(cur.pos.x, cur.pos.y + bob, 0);
+  slab.scale.setScalar(Math.max(1, cur.size * (0.55 + 0.45 * cur.vis)));
   glow.position.set(cur.pos.x, cur.pos.y - cur.size * 0.05, -2500); glow.scale.setScalar(cur.size * 1.7);
-  glow.material.opacity += ((onHand ? 0.55 : 0.25) - glow.material.opacity) * 0.1;
+  glow.material.opacity = 0.55 * cur.vis;
   frontMat.uniforms.time.value = t;
   renderer.render(scene, cam3);
 }
 
-/* ---------- Other controls ---------- */
+/* ---------- Camera switch + snap ---------- */
 $("camBtn").addEventListener("click", async () => {
   facing = facing === "environment" ? "user" : "environment"; handT.at = -1e9;
   try { await startCamera(); } catch (e) { facing = facing === "environment" ? "user" : "environment"; await startCamera().catch(() => {}); toast("Couldn't switch camera"); }
