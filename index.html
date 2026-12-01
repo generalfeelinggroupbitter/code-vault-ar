@@ -400,6 +400,12 @@ html, body { font-family: Poppins, system-ui, sans-serif; }
 
 /* disco prints: the same colour lift as the 3D slab, for flat pictures (vault grid, showcase, thumbnails) */
 img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filter: saturate(1.35) brightness(0.92) contrast(0.975); }
+
+/* no alignment pop-up while scanning: the bar only shows real results (the light button stays) */
+.realbar.guide { background: none !important; box-shadow: none !important; border-color: transparent !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; pointer-events: none; }
+.realbar.guide .dot, .realbar.guide #realText { display: none; }
+.realbar.guide #torchBtn { pointer-events: auto; }
+.rframe .lz { display: none; }
 </style>
 </head>
 <body>
@@ -424,7 +430,7 @@ img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filt
   </div>
 </div>
 <div class="flash" id="flash"></div>
-<div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
+<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
   <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small><small class="srtip">Tip: on iPhone, tap a box and choose <b>Scan Text</b> to fill it with the camera.</small>
     <img class="srlabel" id="srLabel" alt="">
@@ -433,7 +439,7 @@ img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filt
     <div class="row"><button class="btn ghost" id="srRetake" type="button">Retake</button><button class="btn" id="srGo" type="button">Check market</button></div></div>
   <div class="snapstat glass" id="snapStat">Analysing your photo…</div></div>
 <input type="file" id="camShot" accept="image/*" capture="environment" hidden>
-<div class="rframe" id="rFrame" hidden><i class="lz">LABEL</i><span id="rFrameText">Fill the frame · it reads by itself</span></div>
+<div class="rframe" id="rFrame" hidden><i class="lz"></i><span id="rFrameText"></span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
@@ -1032,7 +1038,8 @@ $("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; 
 /* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
 let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
 const scanCv = document.createElement("canvas");
-function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Fill the frame · it reads by itself"; }
+const GUIDE = /hold your slab|point the camera|bring the label|fill the frame/i;   // alignment tips stay hidden
+function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("realBar").classList.toggle("guide", !ok && GUIDE.test(t)); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ""; }
 function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
 function frameBox() {   // the guide frame: bigger while scanning so the slab fills more of the camera picture
   const big = !realId, fw = big ? Math.min(W * 0.64, H * 0.52 * 0.62) : Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * (big ? 0.46 : 0.44);
@@ -1043,7 +1050,7 @@ function placeFrame() {   // no hand in view (or still scanning): pointers ancho
   f.style.cssText = `left:${x}px;top:${y}px;width:${fw}px;height:${fh}px`;
   // the slab is checked but out of view: keep its info off screen until it's back in front of the camera
   const canFollow = realId && follow && (follow.tpl || tpls.get(follow.s.id));
-  if (canFollow) { $("rFrameText").textContent = "Bring your slab back to see its info"; f.classList.remove("ok"); }
+  if (canFollow) { $("rFrameText").textContent = ""; f.classList.remove("ok"); }
   placeInfo((fx, fy) => [cx + fx * fw, cy + fy * fh], [x, x + fw, y, y + fh], realId && !canFollow ? 1 : 0);
 }
 function setReal(on) {
