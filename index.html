@@ -1075,7 +1075,7 @@ function applyResearch(s, r) {
   if (r.name) s.name = r.name;
   if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText("Comps in · " + s.name, true); }
 }
-const SCAN_INBOX = "";   // your Cloudflare scan inbox (worker/scan-inbox.js), e.g. https://codevault-scans.<you>.workers.dev
+const SCAN_INBOX = "https://codevault-scans.generalfeelinggroup.workers.dev";   // the Cloudflare scan inbox (worker/scan-inbox.js)
 async function watchScan(s, L) {
   const note = { key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num };
   try { localStorage.setItem("cvar.lastScan", JSON.stringify({ ...note, at: new Date().toISOString() })); } catch (e) {}
