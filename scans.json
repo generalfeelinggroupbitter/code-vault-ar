@@ -209,6 +209,12 @@
   "name": "2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive",
   "sales": [
    {
+    "d": "2026-06-22",
+    "g": "PSA 10",
+    "usd": 3000,
+    "v": "eBay (your purchase)"
+   },
+   {
     "d": "2026-10-25",
     "g": "Raw",
     "usd": 1525,
@@ -240,14 +246,10 @@
    }
   ],
   "market": {
-   "label": "Raw \u00b7 last 5",
-   "text": "$1,165",
-   "v": 1165,
-   "sub": "no PSA 10 sales in 90 days",
-   "basis": "Alt shows no PSA 10 (or any graded) sale of this card in the last 90 days. Ungraded copies sold for $675 to $1,525 between 11 Sep and 25 Oct 2026 (average of the last 5: $1,165). A PSA 10 should sell well above an ungraded copy, so treat $1,165 as a floor."
+   "basis": "The only PSA 10 sale found is your own eBay purchase on 22 Jun 2026 for $3,000. Alt and eBay show no other PSA 10 sale of this card since. Ungraded copies sold for $675 to $1,525 (Sep to Oct 2026)."
   },
-  "note": "Checked on Alt, 1 Dec 2026. Only ungraded sales in the last 90 days.",
-  "source": "Alt (sign-in checked)",
+  "note": "Checked Alt and eBay sold listings, 1 Dec 2026. The latest PSA 10 sale is your purchase.",
+  "source": "eBay \u00b7 Alt (sign-in checked)",
   "asOf": "2026-12-01"
  }
 }
