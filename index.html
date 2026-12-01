@@ -571,13 +571,13 @@ function renderList() {
 const info = $("info"), link = $("link"); let coOn = true, infoFor = null, infoTab = null, infoData = null, infoSlab = null, chips = [];
 try { coOn = localStorage.getItem("cvar.info") !== "0"; } catch (e) {}
 const money = (v) => v >= 1e6 ? "$" + (v / 1e6).toFixed(v >= 1e7 ? 1 : 2) + "M" : v >= 1e4 ? "$" + (v / 1e3).toFixed(v >= 1e5 ? 0 : 1) + "K" : "$" + Math.round(v).toLocaleString("en-US");
-const nice = (d) => { const t = new Date(d + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
+const nice = (d) => { d = String(d); if (/^\d{4}-\d{2}$/.test(d)) { const t = new Date(d + "-01T00:00:00"); return t.toLocaleDateString("en-GB", { month: "short", year: "numeric" }); } const t = new Date(d + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
 const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 const gnum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; };
 // Estimate: sales of the same grader in your grade (neighbouring grades count a little), newer sales weigh more
 function estimate(sales, grader, grade) {
   const my = gnum(grade); if (isNaN(my) || !sales.length) return null;
-  const now = Date.now(), yrs = (x) => (now - new Date(x.d)) / 3.156e10;
+  const now = Date.now(), yrs = (x) => (now - new Date(String(x.d).length === 7 ? x.d + "-15" : x.d)) / 3.156e10;
   const pool = sales.filter((x) => String(x.g).startsWith(grader) && !isNaN(gnum(x.g)) && Math.abs(gnum(x.g) - my) <= 1 && yrs(x) <= 6);
   if (!pool.length) return null;
   const hasSame = pool.some((x) => gnum(x.g) === my), comps = pool.map((x) => ({ ...x, w: (gnum(x.g) === my ? 1 : hasSame ? 0.15 : 0.4) * Math.exp(-yrs(x) / 3) }));
@@ -613,19 +613,20 @@ function drawDetail() {
   const body = el("div", "body"); info.append(body);
   if (infoTab === "value") {
     const est = estimate(sales, data.grader, data.grade);
-    body.append(el("div", "k", est ? "Estimated value" : data.market && data.market.v ? "Market value" : "Value"));
-    if (est) { body.append(el("div", "big", money(est.v))); const r = el("div", "rng", "Range " + money(est.lo) + " – " + money(est.hi)); const cf = el("span", "conf"); for (let i = 0; i < 3; i++) cf.append(el("b", i < est.conf ? "on" : "")); r.append(cf); body.append(r); }
-    else if (data.market && data.market.v) { body.append(el("div", "big", money(data.market.v))); body.append(el("div", "rng", data.market.basis || "")); }
+    const mk = data.market && data.market.text ? data.market : null;
+    body.append(el("div", "k", mk ? mk.label || "Estimated value" : est ? "Estimated value" : "Value"));
+    if (mk) { body.append(el("div", "big", mk.text)); if (mk.basis) body.append(el("div", "note", mk.basis)); }
+    else if (est) { body.append(el("div", "big", money(est.v))); const r = el("div", "rng", "Range " + money(est.lo) + " – " + money(est.hi)); const cf = el("span", "conf"); for (let i = 0; i < 3; i++) cf.append(el("b", i < est.conf ? "on" : "")); r.append(cf); body.append(r); }
     else body.append(el("div", "empty", sales.length ? "No sales in this grade yet, so no estimate." : "No public sales yet, so no estimate."));
     if (data.market && data.market.note) body.append(el("div", "note", data.market.note));
-    const last = sales[0], lastMine = sales.find((x) => x.g.toLowerCase() === me);
+    const last = sales.filter((x) => !String(x.g).includes("·"))[0], lastMine = sales.find((x) => x.g.toLowerCase() === me);
     if (last) { const row = el("div", "row2");
       const c1 = el("div", "cell"); c1.append(el("span", "k", "Last sale"), el("b", "", money(last.usd)), el("small", "", last.g + " · " + nice(last.d))); row.append(c1);
       const c2 = el("div", "cell"); c2.append(el("span", "k", "Last " + data.grader + " " + data.grade)); if (lastMine) c2.append(el("b", "", money(lastMine.usd)), el("small", "", nice(lastMine.d) + " · " + lastMine.v)); else c2.append(el("b", "", "—"), el("small", "", "none on record")); row.append(c2); body.append(row); }
     const sp = spark(sales, me); if (sp) { body.append(el("div", "k", "Sales over time")); body.append(sp); }
     if (data.pop && data.pop.length) { body.append(el("div", "k", "Population" + (data.popAsOf ? " · " + nice(data.popAsOf) : ""))); const max = Math.max(...data.pop.map((r) => r[1]), 1);
       data.pop.forEach(([g, n]) => { const row = el("div", "bar" + (g.toLowerCase() === me ? " me" : "")), tr = el("i"), f = el("b"); f.style.width = Math.max(4, 100 * n / max) + "%"; tr.append(f); row.append(el("span", "", g), tr, el("span", "", String(n))); body.append(row); }); }
-    if (est) body.append(el("div", "foot", "Estimate from " + est.n + " sale" + (est.n > 1 ? "s" : "") + (est.same ? " in this grade" : " at nearby grades") + ", newer sales weigh more. Not financial advice."));
+    if (est && !mk) body.append(el("div", "foot", "Estimate from " + est.n + " sale" + (est.n > 1 ? "s" : "") + (est.same ? " in this grade" : " at nearby grades") + ", newer sales weigh more. Not financial advice."));
   } else if (infoTab === "history") {
     if (data.story && data.story.length) { const tl = el("ol", "tl"); data.story.forEach(([y, t]) => { const li = el("li"), dv = el("div"); dv.append(el("b", "", y), el("p", "", t)); li.append(dv); tl.append(li); }); body.append(tl); }
     else body.append(el("div", "empty", "No history on file for this slab yet."));
@@ -642,12 +643,14 @@ function buildCallouts() {
   if (!infoData) return;
   const { data } = infoData, me = (data.grader + " " + data.grade).toLowerCase(), sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
   const est = estimate(sales, data.grader, data.grade), list = [];
-  if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
-  else if (data.market && data.market.v) list.push({ side: 1, a: [0.42, -0.3], k: "Market value", v: money(data.market.v), s: "last " + data.grader + " " + data.grade + " sale", tab: "value", cls: "gold" });
+  const mk = data.market && data.market.text ? data.market : null;
+  if (mk) list.push({ side: 1, a: [0.42, -0.3], k: mk.label || "Est. value", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
+  else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
-  if (sales[0]) list.push({ side: 1, a: [0.46, 0.22], k: "Last sale", v: money(sales[0].usd), s: sales[0].g + " · " + nice(sales[0].d), tab: "sales" });
+  const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards
+  if (own[0]) list.push({ side: 1, a: [0.46, 0.22], k: "Last sale", v: money(own[0].usd), s: own[0].g + " · " + nice(own[0].d), tab: "sales" });
   const myPop = (data.pop || []).find(([g]) => g.toLowerCase() === me);
-  if (myPop) { const higher = data.pop.filter(([g]) => g.startsWith(data.grader) && gnum(g) > gnum(data.grade)).reduce((a, r) => a + r[1], 0); list.push({ side: -1, a: [-0.42, -0.4], k: "Pop " + data.grader + " " + data.grade, v: String(myPop[1]), s: higher ? higher + " graded higher" : "none graded higher", tab: "value" }); }
+  if (myPop) { const higher = data.popHigher != null ? data.popHigher : data.pop.filter(([g]) => g.startsWith(data.grader) && gnum(g) > gnum(data.grade)).reduce((a, r) => a + r[1], 0); list.push({ side: -1, a: [-0.42, -0.4], k: "Pop " + data.grader + " " + data.grade, v: String(myPop[1]), s: higher ? higher + " graded higher" : "none graded higher", tab: "value" }); }
   else if (data.grader) list.push({ side: -1, a: [-0.42, -0.4], k: "Grade", v: (data.grader + " " + data.grade).trim(), s: data.cert ? "cert " + data.cert : "graded slab", tab: "value" });
   if (data.story && data.story.length) list.push({ side: -1, a: [-0.44, 0.12], k: "History", v: data.story[0][0], s: data.story[0][1], tab: "history", cls: "text" });
   const ns = "http://www.w3.org/2000/svg";
@@ -668,10 +671,15 @@ function renderInfo(s) {
   infoData = { data: base, live: false }; buildCallouts(); drawDetail();
   if (base.cv) fetch("https://cardvolume.com/api/v1/cards/" + base.cv + ".json").then((r) => (r.ok ? r.json() : Promise.reject())).then((j) => { if (infoFor !== s.id) return; infoData = { data: fromCV(j, base), live: true }; buildCallouts(); drawDetail(); }).catch(() => {});
 }
+function mergeSales(a, b) {   // add live sales that aren't already in the researched list
+  const out = a.slice();
+  b.forEach((x) => { if (!out.some((y) => String(y.d).slice(0, 7) === String(x.d).slice(0, 7) && y.g === x.g && Math.abs(y.usd - x.usd) / Math.max(y.usd, x.usd) < 0.12)) out.push(x); });
+  return out;
+}
 function fromCV(j, base) {
   const out = { ...base };
   const vs = (j.verified_sales || []).filter((x) => x.price_usd && x.date && x.status !== "rejected");
-  if (vs.length) out.sales = vs.map((x) => ({ d: String(x.date).slice(0, 10), g: ((x.grader || "") + " " + (x.grade || "")).trim(), usd: +x.price_usd, v: String(x.venue || "").split(/ via | Premier| Auctions?\b/)[0].trim() || "Sale" }));
+  if (vs.length) out.sales = mergeSales(base.sales || [], vs.map((x) => ({ d: String(x.date).slice(0, 10), g: ((x.grader || "") + " " + (x.grade || "")).trim(), usd: +x.price_usd, v: String(x.venue || "").split(/ via | Premier| Auctions?\b/)[0].trim() || "Sale" })));
   const pops = (j.grades || []).map((g) => { const p = g.population; const n = p == null ? null : typeof p === "object" ? (p.count ?? p.n ?? p.value ?? p.total) : p; return n == null ? null : [((g.grader || "") + " " + (g.grade || "")).trim(), +n, typeof p === "object" ? (p.as_of || p.date) : null]; }).filter(Boolean);
   if (pops.length && !(base.pop && base.pop.length > pops.length)) { out.pop = pops.map((r) => [r[0], r[1]]); out.popAsOf = pops[0][2] || base.popAsOf; }
   return out;
