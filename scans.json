@@ -503,5 +503,139 @@
   "note": "Holo version only. The non-holo Lugia #2 is a different, far cheaper card (about $425 to $484 in PSA 9) and is not counted. Prices rose fast in 2026, from $1,800 in March to five figures in October.",
   "source": "eBay (3-year sold history) · Alt",
   "asOf": "2026-12-02"
+ },
+ "cert:125578969": {
+  "cert": "125578969",
+  "name": "2007 Pokémon POP Series 5 Lugia #2 Holo",
+  "sales": [
+   {
+    "d": "2026-11-29",
+    "g": "PSA 7",
+    "usd": 710,
+    "v": "eBay (auction)"
+   },
+   {
+    "d": "2026-11-29",
+    "g": "PSA 7",
+    "usd": 492,
+    "v": "Fanatics (auction)"
+   },
+   {
+    "d": "2026-11-19",
+    "g": "PSA 7",
+    "usd": 760,
+    "v": "eBay (auction)"
+   },
+   {
+    "d": "2026-11-09",
+    "g": "PSA 7",
+    "usd": 1000,
+    "v": "Alt sold data (buy now)"
+   },
+   {
+    "d": "2026-11-09",
+    "g": "PSA 7",
+    "usd": 760,
+    "v": "Alt sold data (auction)"
+   },
+   {
+    "d": "2026-11-05",
+    "g": "PSA 7",
+    "usd": 1015,
+    "v": "Alt sold data (auction)"
+   },
+   {
+    "d": "2026-10-30",
+    "g": "PSA 7",
+    "usd": 1500,
+    "v": "Alt sold data (best offer)"
+   },
+   {
+    "d": "2026-10-28",
+    "g": "PSA 7",
+    "usd": 1989,
+    "v": "Alt sold data (buy now)"
+   },
+   {
+    "d": "2026-10-28",
+    "g": "PSA 7",
+    "usd": 1400,
+    "v": "Alt sold data (best offer)"
+   },
+   {
+    "d": "2026-10-26",
+    "g": "PSA 7",
+    "usd": 1500,
+    "v": "Alt sold data (best offer)"
+   },
+   {
+    "d": "2026-10-02",
+    "g": "PSA 7",
+    "usd": 699.99,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-09-19",
+    "g": "PSA 7",
+    "usd": 430,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-07-22",
+    "g": "PSA 7",
+    "usd": 313,
+    "v": "eBay (auction, 22 bids)"
+   },
+   {
+    "d": "2026-01-24",
+    "g": "PSA 7",
+    "usd": 144.5,
+    "v": "eBay (auction, 17 bids)"
+   },
+   {
+    "d": "2026-10-18",
+    "g": "PSA 9",
+    "usd": 17500,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-10-14",
+    "g": "PSA 9",
+    "usd": 13369.69,
+    "v": "eBay (auction)"
+   }
+  ],
+  "pop": [
+   [
+    "PSA 10",
+    3
+   ],
+   [
+    "PSA 9",
+    63
+   ],
+   [
+    "PSA 8.5",
+    2
+   ],
+   [
+    "PSA 8",
+    190
+   ],
+   [
+    "PSA 7",
+    313
+   ]
+  ],
+  "popAsOf": "2026-12",
+  "story": [
+   [
+    "2007",
+    "POP Series 5 promo, given out in Pokémon Organized Play packs."
+   ]
+  ],
+  "note": "Holo version. Prices jumped in October 2026 (up to $1,989) and have eased since; a year ago PSA 7 copies sold for about $75 to $150.",
+  "source": "Alt · eBay (3-year sold history) · Fanatics",
+  "asOf": "2026-12-02"
  }
 }

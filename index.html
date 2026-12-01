@@ -1466,8 +1466,10 @@ function chkDone(text, ok) {
   $("chkT").textContent = (ok === false ? "✕ " : "✓ ") + text;
   chkHide = setTimeout(() => { c.classList.add("out"); setTimeout(() => { c.hidden = true; c.className = "chk"; }, 450); }, 5000);
 }
+const PAID_WEB_CHECK = false;   // the paid web search guessed wrong (it mixed up versions of a card) and cost credits; comps now come only from the signed-in check
 async function claudeCheck(s, L) {
   if (!SCAN_INBOX) return;
+  if (!PAID_WEB_CHECK) { s.info.pending = true; s.info.note = "Queued. Your signed-in Alt, eBay, Goldin, Heritage and Fanatics are checked within the hour, and the comps then appear here."; histSave(s); chkDone("Queued · signed-in check within the hour"); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
   const q = new URLSearchParams({ key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert || "", year: L.year || "", num: L.num || "" });
   chkStart("searching the web"); let fails = 0;
   for (let i = 0; i < 12 && (realId === s.id || infoFor === s.id); i++) {
