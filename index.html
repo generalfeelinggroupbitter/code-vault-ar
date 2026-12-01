@@ -340,9 +340,9 @@ let zRef = 0, twist = "flat", twistAt = 0, twistSign = 1, instantFlip = false, s
 const FIT_DEFAULT = { ox: 0.14, oy: 0.1, sc: 1.55, rot: -0.15 };
 let fit = { ...FIT_DEFAULT };
 try { const f = JSON.parse(localStorage.getItem("cvar.fit") || "null"); if (f && isFinite(f.sc)) fit = f; } catch (e) {}
-let fitting = false;
+let fitting = false, emir = false, yawDir = 0;   // emir: fit mirrored (other hand, or hand turned over)
 function toTpl(x, y) {
-  const m = tplMirror ? -1 : 1, r = fit.rot * m, cr = Math.cos(r), sr = Math.sin(r), x0 = x * fit.sc, y0 = y * fit.sc;
+  const m = emir ? -1 : 1, r = fit.rot * m, cr = Math.cos(r), sr = Math.sin(r), x0 = x * fit.sc, y0 = y * fit.sc;
   return [x0 * cr - y0 * sr + fit.ox * m, x0 * sr + y0 * cr + fit.oy];
 }
 function trackPalm(lm, fresh) {
@@ -381,19 +381,22 @@ function trackPalm(lm, fresh) {
 function drawPinned(onHand) {
   quadVis += ((onHand ? 1 : 0) - quadVis) * (onHand ? 0.25 : 0.15);
   if (onHand && palm) {
-    const tp = tplMirror ? TPLN.map(([x, y]) => [-x, y]) : TPLN;
+    emir = tplMirror !== !!handBack;
+    const tp = emir ? TPLN.map(([x, y]) => [-x, y]) : TPLN;
     const Hm = similarity(tp, palm); if (Hm) lastH = Hm;
   }
   quad.visible = !!lastH && quadVis > 0.04 && !!frontMat.uniforms.map.value;
   if (!quad.visible) { glow.material.opacity = 0; return; }
   const c = Math.cos(flip + dragYaw), showBack = (c < 0) !== !!handBack;
-  const mat = showBack ? backMat : frontMat; quad.material = mat; mat.uniforms.flipU.value = showBack ? 1 : 0;
+  const mat = showBack ? backMat : frontMat; quad.material = mat; mat.uniforms.flipU.value = c < 0 ? 1 : 0;
   const img = frontMat.uniforms.map.value.image, asp = img ? img.width / img.height : 0.6;
   const sh = TPL_SLAB_H * (0.7 + 0.3 * quadVis), sw = sh * asp, pos = quadGeo.attributes.position;
+  const sinYaw = Math.sqrt(Math.max(0, 1 - squeeze * squeeze));
   let ok = true; const out = new Float32Array(pos.array.length);
   for (let i = 0; i < pos.count; i++) {
     const bx = quadBase[i * 3], by = quadBase[i * 3 + 1];
-    const xt = bx * sw * c * squeeze, yt = -by * sh;       // slab space: narrows as your wrist twists, and as it flips
+    const persp = 1 + 0.3 * sinYaw * (bx * 2) * yawDir;   // nearer edge taller, farther edge shorter
+    const xt = bx * sw * c * squeeze, yt = -by * sh * persp;  // slab space: narrows as your wrist twists, and as it flips
     const tq = toTpl(xt, yt), [sx, sy, w] = hApply(lastH, tq[0], tq[1]); if (w <= 0.05) { ok = false; break; }
     out[i * 3] = sx; out[i * 3 + 1] = H - sy; out[i * 3 + 2] = 0;
   }
@@ -578,6 +581,12 @@ const basis = new THREE.Matrix4();
 function track(lm, wl) {
   const now = performance.now(), fresh = now - handT.at > 700;   // the hand has just come into view
   trackPalm(lm, fresh);
+  {
+    const zT = (wl[1].z + wl[2].z) / 2, zK = (wl[5].z + wl[17].z) / 2;   // MediaPipe: smaller z = nearer the camera
+    const thumbSideX = emir ? 1 : -1;                                    // the thumb side of the slab, in slab space
+    const want = Math.abs(zT - zK) < 0.004 ? 0 : (zT < zK ? thumbSideX : -thumbSideX);
+    yawDir += (want - yawDir) * 0.2;
+  }
   let cx = 0, cy = 0; for (const i of [0, 5, 9, 13, 17]) { cx += lm[i].x / 5; cy += lm[i].y / 5; }
   const [px, py] = toScreen(cx, cy), S0 = toScreen(lm[0].x, lm[0].y), S9 = toScreen(lm[9].x, lm[9].y);
   const S5 = toScreen(lm[5].x, lm[5].y), S17 = toScreen(lm[17].x, lm[17].y);
@@ -658,7 +667,7 @@ canvas.addEventListener("pointermove", (e) => {
     if (n !== fitG.n) { fitGesture(); return; }
     const c = pts.reduce((a, q) => [a[0] + q[0] / n, a[1] + q[1] / n], [0, 0]);
     // screen movement -> movement in the hand's own frame
-    const s = Math.hypot(lastH[0], lastH[3]), th = Math.atan2(lastH[3], lastH[0]), m = tplMirror ? -1 : 1;
+    const s = Math.hypot(lastH[0], lastH[3]), th = Math.atan2(lastH[3], lastH[0]), m = emir ? -1 : 1;
     const dx = c[0] - fitG.c[0], dy = c[1] - fitG.c[1];
     const tx = (dx * Math.cos(-th) - dy * Math.sin(-th)) / s, ty = (dx * Math.sin(-th) + dy * Math.cos(-th)) / s;
     fit.ox = fitG.fit.ox + tx * m; fit.oy = fitG.fit.oy + ty;
