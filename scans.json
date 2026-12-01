@@ -339,11 +339,19 @@
  "cert:93692365": {
   "cert": "93692365",
   "name": "2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle",
-  "sales": [],
+  "sales": [
+   {
+    "d": "2026-07-28",
+    "g": "PSA 10",
+    "usd": 65,
+    "v": "eBay (your purchase)",
+    "url": "https://www.ebay.com/itm/188696318363"
+   }
+  ],
   "market": {
-   "basis": "No PSA 10 sale of this exact card on eBay (last 90 days) or Alt. Other PSA 10 White Sparkle cards from the same set sold for $50 (Ferran Torres, 25 Oct 2026), $95 (Savio rookie, 16 Oct 2026) and $100 (Assane Diao rookie, 28 Oct 2026). One ungraded copy of this card is listed on eBay at $29.29."
+   "basis": "The only PSA 10 sale found is your own eBay purchase on 28 Jul 2026 for $65 ($70.25 with shipping). eBay sold listings only go back 90 days and show no PSA 10 sale since; Alt has none. Other PSA 10 White Sparkle cards from the same set sold for $50 (Ferran Torres), $95 (Savio rookie) and $100 (Assane Diao rookie) in Oct 2026."
   },
-  "note": "Checked eBay sold listings and Alt through the signed-in browser, 2 Dec 2026. No same-grade sale exists yet, so there is no market price.",
+  "note": "Checked your eBay purchase history, eBay sold listings and Alt, 2 Dec 2026. The latest PSA 10 sale is your purchase.",
   "source": "eBay · Alt (sign-in checked)",
   "asOf": "2026-12-02"
  }
