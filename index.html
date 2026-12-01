@@ -65,8 +65,16 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 
 @keyframes sweep { 0% { background-position: 120% 0; } 60%, 100% { background-position: -40% 0; } }
 .start h1 { margin: 0; font: 400 22px/1.3 Michroma, sans-serif; letter-spacing: .06em; text-wrap: balance; }
 .start .lede { margin: -8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.5; max-width: 32ch; }
-.specs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
-.specs li { font: 600 12px Manrope, sans-serif; color: var(--fg); padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(217,190,134,.28); background: rgba(217,190,134,.05); }
+.fns { display: grid; gap: 10px; width: 100%; }
+.fn { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; border-radius: 18px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.05); color: var(--fg); text-align: left; cursor: pointer; font: inherit; }
+.fn.main { background: linear-gradient(180deg, #fff, #dfe4ec); color: #0a0b0e; border-color: transparent; box-shadow: 0 10px 40px rgba(160,190,255,.18); }
+.fn:active { transform: scale(.98); } .fn:disabled { opacity: .6; }
+.fn .ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(94,242,255,.1); color: #5ef2ff; }
+.fn.main .ic { background: #0a0b0e; color: var(--gold); }
+.fn .ic svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.fn b { display: block; font: 800 16px Manrope, sans-serif; }
+.fn small { display: block; margin-top: 2px; font: 500 12.5px/1.35 Manrope, sans-serif; opacity: .65; }
+.fn .ar { font-size: 24px; opacity: .45; }
 .startbtn { width: 100%; min-height: 54px; font-size: 16px; letter-spacing: .02em; background: linear-gradient(180deg, #fff, #dfe4ec); box-shadow: 0 10px 40px rgba(160,190,255,.18); }
 @media (prefers-reduced-motion: reduce) { .card3d, .card3d .sheen { animation: none; } }
 .btn { border: 0; border-radius: 999px; padding: 14px 28px; min-height: 50px; font: 800 16px Manrope, sans-serif; background: var(--fg); color: #000; cursor: pointer; }
@@ -208,6 +216,23 @@ body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 .vt.grail { border-color: rgba(217,190,134,.3); background: linear-gradient(170deg, rgba(217,190,134,.12), rgba(255,255,255,.015)); }
 .vt.add { place-content: center; justify-items: center; text-align: center; min-height: 240px; border: 1.5px dashed rgba(255,255,255,.22); background: none; color: var(--muted); font-weight: 700; }
 .vt.add span { font-size: 34px; line-height: 1; color: var(--fg); }
+.vshow { position: fixed; inset: 0; z-index: 8; display: flex; flex-direction: column; background: radial-gradient(ellipse 80% 55% at 50% 42%, #18232e 0%, #06080b 70%); color: var(--fg); animation: vIn .22s ease-out; }
+.vshow[hidden] { display: none; }
+.vsh { display: grid; grid-template-columns: 42px 1fr; gap: 12px; align-items: center; padding: calc(env(safe-area-inset-top, 0px) + 14px) 18px 0; }
+.vsh .vx { grid-row: auto; grid-column: auto; font-size: 24px; line-height: 1; }
+.vsh .eb { font: 700 9.5px Michroma, sans-serif; letter-spacing: .22em; color: #5ef2ff; text-transform: uppercase; }
+.vsh h2 { margin: 2px 0 0; font: 800 20px/1.2 Manrope, sans-serif; }
+.vsstage { flex: 1; display: grid; place-items: center; min-height: 0; padding: 10px 0; }
+.vsstage img { max-height: 100%; width: auto; max-width: 52vw; object-fit: contain; border-radius: 10px; filter: drop-shadow(0 20px 40px rgba(0,0,0,.6)); cursor: pointer; transition: transform .35s; }
+.vstip { margin: 0 0 6px; text-align: center; color: var(--muted); font-size: 12px; }
+.vsbar { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; padding: 0 18px calc(env(safe-area-inset-bottom, 0px) + 16px); max-width: 520px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+body.showcase .co, body.showcase #link { z-index: 9; } body.showcase .info { z-index: 10; bottom: calc(env(safe-area-inset-bottom, 0px) + 84px); }
+.co .tg { display: flex; gap: 2px; margin: 0 0 4px; }
+.co .tg span { flex: 1; text-align: center; padding: 2px 0; font: 700 6.5px Michroma, sans-serif; letter-spacing: .1em; color: rgba(230,251,255,.55); border: 1px solid rgba(94,242,255,.3); }
+.co .tg span.on { background: var(--c); color: #031015; border-color: var(--c); }
+.info .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
+.info .seg button { all: unset; cursor: pointer; text-align: center; padding: 5px 0; font: 700 8px Michroma, sans-serif; letter-spacing: .12em; color: rgba(223,249,255,.55); border: 1px solid rgba(94,242,255,.25); }
+.info .seg button[aria-pressed="true"] { color: #031015; background: var(--c); }
 /* AR slab / Real slab switch */
 .bottom { flex-direction: column; align-items: center; gap: 14px; }
 .modesw { display: grid; grid-template-columns: 1fr 1fr; padding: 3px; border-radius: 999px; }
@@ -248,7 +273,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 <div class="hint" id="hint" hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.8-2.4 6.5-5.8 6.5-2.4 0-3.9-1.1-5-3L4.2 13.6a1.5 1.5 0 0 1 2.5-1.6L8 14"/></svg></div>
 
 <div class="bottom" id="bottom" hidden>
-  <div class="modesw glass" id="modeSw" role="group" aria-label="What are you holding?"><button id="mAr" type="button" aria-pressed="true">AR slab</button><button id="mReal" type="button" aria-pressed="false">Real slab</button></div>
+  <div class="modesw glass" id="modeSw" role="group" aria-label="What are you holding?"><button id="mAr" type="button" aria-pressed="true">AR Slab</button><button id="mReal" type="button" aria-pressed="false">Scan &amp; Check</button></div>
   <div class="controls">
     <button class="ctl" id="slabsBtn" type="button"><span class="disc glass"><img id="slabsThumb" alt=""></span>Vault</button>
     <button class="ctl snap" id="snapBtn" type="button" aria-label="Take a photo"><span class="disc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/></svg></span></button>
@@ -273,9 +298,10 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
     <div class="eyebrow">Code Vault AR</div>
     <div class="stage3d" aria-hidden="true"><div class="card3d"><img class="f" src="slabs/home-front.jpg" alt=""><img class="b" src="slabs/home-back.jpg" alt=""><span class="sheen"></span></div></div>
     <h1>Your slab, in your hand</h1>
-    <p class="lede">Hold up your hand and your slab appears in it, at real size. Take it anywhere, snap it, share it.</p>
-    <ul class="specs"><li>Hand-tracked</li><li>Real size</li><li>Pinch to flip</li><li>3 grails to try</li></ul>
-    <button class="btn startbtn" id="go" type="button">Start</button>
+    <div class="fns">
+      <button class="fn main" id="go" type="button"><span class="ic"><svg viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.8-2.4 6.5-5.8 6.5-2.4 0-3.9-1.1-5-3L4.2 13.6a1.5 1.5 0 0 1 2.5-1.6L8 14"/></svg></span><span class="tx"><b>AR Slab</b><small>Hold any slab from your vault in your hand</small></span><span class="ar">›</span></button>
+      <button class="fn" id="goScan" type="button"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg></span><span class="tx"><b>Scan &amp; Check</b><small>Point at your real slab. Value, comps and pop appear around it</small></span><span class="ar">›</span></button>
+    </div>
     <button id="goTilt" type="button" hidden></button>
     <p class="err" id="startErr" role="alert"></p>
   </div>
@@ -288,6 +314,12 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
   <div class="vtabs" role="tablist"><button id="vtMine" type="button" role="tab">My Vault</button><button class="g" id="vtGrail" type="button" role="tab">Grail Trials</button></div>
   <div class="vgrid" id="vGrid"></div>
 </section>
+<section class="vshow" id="vShow" hidden role="dialog" aria-label="Slab">
+  <div class="vsh"><button class="vx" id="vsBack" type="button" aria-label="Back to vault">‹</button><div><span class="eb" id="vsEb">Vault</span><h2 id="vsName"></h2></div></div>
+  <div class="vsstage" id="vsStage"><img id="vsImg" alt=""></div>
+  <p class="vstip" id="vsTip">Tap the slab to hide the pointers · tap a pointer for details</p>
+  <div class="vsbar"><button class="btn ghost" id="vsFlip" type="button">Flip</button><button class="btn" id="vsHold" type="button">Hold it in AR</button></div>
+</section>
 <div class="sheet" id="addSheet" hidden role="dialog" aria-label="Add a slab">
   <h2>Add a slab</h2>
   <p>Take or choose straight-on photos of your slab. Pick front and back together to save a step. No back? We'll make one for you. It's saved on this phone.</p>
@@ -298,7 +330,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
   <input type="file" id="aFront" accept="image/*" multiple hidden>
   <input type="file" id="aBack" accept="image/*" hidden>
   <label class="field">Name<input id="aName" type="text" placeholder="e.g. Shining Gyarados PSA 9" autocomplete="off" maxlength="60"></label>
-  <label class="field">Cert number <small style="color:var(--muted);font-weight:500">optional, lets Real slab mode recognise it</small><input id="aCert" type="text" inputmode="numeric" placeholder="e.g. 123773306" autocomplete="off" maxlength="16"></label>
+  <label class="field">Cert number <small style="color:var(--muted);font-weight:500">optional, lets Scan &amp; Check recognise it</small><input id="aCert" type="text" inputmode="numeric" placeholder="e.g. 123773306" autocomplete="off" maxlength="16"></label>
   <div class="row"><button class="btn ghost" id="addCancel" type="button">Cancel</button><button class="btn" id="addSave" type="button" disabled>Add slab</button></div>
 </div>
 
@@ -637,7 +669,7 @@ function renderList() {
   const mine = slabs.filter((s) => !s.grail), grails = slabs.filter((s) => s.grail), g = vaultTab === "grail";
   $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grail Trials · " + grails.length;
   $("vtMine").setAttribute("aria-selected", String(!g)); $("vtGrail").setAttribute("aria-selected", String(g));
-  $("vEyebrow").textContent = vaultPick ? "Real slab mode" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
+  $("vEyebrow").textContent = vaultPick ? "Scan & Check" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
   const group = g ? grails : mine, vals = group.map(valueOf), tot = vals.reduce((a, v) => a + (v ? v.v : 0), 0), plus = vals.some((v) => v && /\+$/.test(v.t));
   $("vStatK").textContent = g ? "Grail trials · combined" : "Vault value"; $("vStatV").textContent = tot ? money(tot) + (plus ? "+" : "") : "—";
   $("vStatS").textContent = group.length + (g ? " grails" : " slab" + (group.length === 1 ? "" : "s")) + (tot ? " · latest comps" : "");
@@ -653,7 +685,7 @@ function renderList() {
     if (!s.builtin) { const rm = el("button", "rm", "Remove"); rm.type = "button";
       rm.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id) selectSlab(slabs[0].id); else renderList(); toast("Removed"); });
       t.append(rm); }
-    const pick = () => { const real = vaultPick; selectSlab(s.id); closeSheets(); if (real) foundReal(s, "picked"); else toast(s.name); };
+    const pick = () => { if (vaultPick) { selectSlab(s.id); closeSheets(); foundReal(s, "picked"); } else openShowcase(s); };
     t.addEventListener("click", pick); t.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
     grid.append(t);
   });
@@ -662,6 +694,31 @@ function renderList() {
 $("vtMine").addEventListener("click", () => { vaultTab = "mine"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
 $("vtGrail").addEventListener("click", () => { vaultTab = "grail"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
 $("vClose").addEventListener("click", () => closeSheets());
+
+let showcase = null;
+function openShowcase(s) {
+  showcase = { s, prev: infoSlab, back: false }; document.body.classList.add("showcase");
+  $("vsName").textContent = s.name; $("vsEb").textContent = s.grail ? "Grail trial" : "My vault"; $("vsImg").src = urlOf(s, "front"); $("vsImg").style.transform = "";
+  $("vShow").hidden = false; infoTab = null; renderInfo(s); coShownAt = 0; chips.forEach((c) => (c.x = -1));
+  vsTip(); requestAnimationFrame(showTick);
+}
+function showTick() {
+  if (!showcase) return; requestAnimationFrame(showTick);
+  const r = $("vsImg").getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+  if (r.width < 10) return;
+  placeInfo((fx, fy) => [cx + fx * r.width, cy + fy * r.height], [r.left, r.right, r.top, r.bottom], 1, true);
+}
+function closeShowcase(restore) {
+  if (!showcase) return; const prev = showcase.prev; showcase = null; document.body.classList.remove("showcase"); $("vShow").hidden = true;
+  placeInfo(null, null, 0); infoTab = null;
+  if (restore) { if (realMode && !realId) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); } else if (prev) renderInfo(prev); }
+}
+const vsTip = () => ($("vsTip").textContent = coOn ? "Tap the slab to hide the pointers · tap a pointer for details" : "Tap the slab to show the pointers");
+$("vsImg").addEventListener("click", () => { setPointers(!coOn, true); vsTip(); });
+$("vsBack").addEventListener("click", () => closeShowcase(true));
+$("vsFlip").addEventListener("click", () => { const sc = showcase; if (!sc) return; sc.back = !sc.back; const im = $("vsImg");
+  im.style.transform = "rotateY(90deg)"; setTimeout(() => { im.src = (sc.back ? urlOf(sc.s, "back") : null) || urlOf(sc.s, "front"); if (sc.back && !urlOf(sc.s, "back")) im.src = PLAIN_BACK; im.style.transform = ""; }, 180); });
+$("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; closeShowcase(false); if (realMode) setReal(false); selectSlab(s.id); closeSheets(); toast("Hold out your hand · " + s.name); });
 
 /* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
 let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
@@ -749,6 +806,8 @@ async function autoBack(file, name, cert) {
   return await new Promise((res) => c.toBlob(res, "image/jpeg", 0.86));
 }
 /* ---------- Callouts: pointers from the slab (value, last sale, population, history). Tap the screen to hide them ---------- */
+let compMode = "grade"; try { compMode = localStorage.getItem("cvar.comp") === "new" ? "new" : "grade"; } catch (e) {}
+function setComp(m) { compMode = m; try { localStorage.setItem("cvar.comp", m); } catch (e) {} buildCallouts(); drawDetail(); }
 const info = $("info"), link = $("link"); let coOn = true, infoFor = null, infoTab = null, infoData = null, infoSlab = null, chips = [];
 try { coOn = localStorage.getItem("cvar.info") !== "0"; } catch (e) {}
 const money = (v) => v >= 1e6 ? "$" + (v / 1e6).toFixed(v >= 1e7 ? 1 : 2) + "M" : v >= 1e4 ? "$" + (v / 1e3).toFixed(v >= 1e5 ? 0 : 1) + "K" : "$" + Math.round(v).toLocaleString("en-US");
@@ -847,11 +906,15 @@ function drawDetail() {
     body.append(el("div", "foot", "Listings checked " + nice(String(data.liveAsOf || "").slice(0, 10)) + ". Prices move; the listing page has the latest."));
   } else {
     const row = (x) => { const li = el("li", closeness(x.g, data) === 0 ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)), el("small", "", nice(x.d) + " · " + x.v)); return li; };
+    const seg = el("div", "seg"); [["grade", "Nearest grade"], ["new", "Newest"]].forEach(([m, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(compMode === m)); b.addEventListener("click", () => setComp(m)); seg.append(b); }); body.append(seg);
+    if (compMode === "new") { body.append(el("div", "k", "Newest sales · all grades")); const ol = el("ol"); sales.slice(0, 12).forEach((x) => ol.append(row(x))); body.append(ol); }
+    else {
     const mineS = sales.filter((x) => closeness(x.g, data) === 0), near = sales.filter((x) => closeness(x.g, data) > 0).sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.d < b.d ? 1 : -1));
     body.append(el("div", "k", "In your grade · " + (data.grader + " " + data.grade).trim()));
     if (mineS.length) { const ol = el("ol"); mineS.slice(0, 10).forEach((x) => ol.append(row(x))); body.append(ol); }
     else body.append(el("div", "empty", "No public sales in this exact grade yet." + (data.market && data.market.note ? " " + data.market.note : "")));
     if (near.length) { body.append(el("div", "k", "Nearest grades")); const ol = el("ol"); near.slice(0, Math.max(3, 10 - mineS.length)).forEach((x) => ol.append(row(x))); body.append(ol); }
+    }
   }
   const f = el("div", "foot"); if (live) f.append(el("span", "live")); f.append(el("span", "", (live ? "LIVE · CardVolume" : "SRC · " + (data.source || "your vault")) + (data.asOf && !live ? " · " + nice(data.asOf) : ""))); info.append(f);
 }
@@ -867,8 +930,9 @@ function buildCallouts() {
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
   const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards
   const mine = own.find((x) => closeness(x.g, data) === 0);
-  if (mine) list.push({ side: 1, a: [0.46, 0.22], k: "Last " + data.grader + " " + data.grade, v: money(mine.usd), s: nice(mine.d) + " · " + mine.v, tab: "sales" });
-  else if (own[0]) { const n = own.slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.d < b.d ? 1 : -1))[0]; list.push({ side: 1, a: [0.46, 0.22], k: "Nearest grade sold", v: money(n.usd), s: n.g + " · " + nice(n.d), tab: "sales" }); }
+  if (compMode === "new" && own[0]) list.push({ side: 1, a: [0.46, 0.22], k: "Newest sale", v: money(own[0].usd), s: own[0].g + " · " + nice(own[0].d), tab: "sales", tog: true });
+  else if (mine) list.push({ side: 1, a: [0.46, 0.22], k: "Last " + data.grader + " " + data.grade, v: money(mine.usd), s: nice(mine.d) + " · " + mine.v, tab: "sales", tog: true });
+  else if (own[0]) { const n = own.slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.d < b.d ? 1 : -1))[0]; list.push({ side: 1, a: [0.46, 0.22], k: "Nearest grade sold", v: money(n.usd), s: n.g + " · " + nice(n.d), tab: "sales", tog: true }); }
   const myPop = (data.pop || []).find(([g]) => g.toLowerCase() === me);
   if (myPop) { const higher = data.popHigher != null ? data.popHigher : data.pop.filter(([g]) => g.startsWith(data.grader) && gnum(g) > gnum(data.grade)).reduce((a, r) => a + r[1], 0); list.push({ side: -1, a: [-0.42, -0.4], k: "Pop " + data.grader + " " + data.grade, v: String(myPop[1]), s: higher ? higher + " graded higher" : "none graded higher", tab: "value" }); }
   else if (data.grader) list.push({ side: -1, a: [-0.42, -0.4], k: "Grade", v: (data.grader + " " + data.grade).trim(), s: data.cert ? "cert " + data.cert : "graded slab", tab: "value" });
@@ -878,7 +942,9 @@ function buildCallouts() {
   else if (lv.length) { const forSale = lv.filter((x) => x.type === "Buy now"), cheap = (forSale.length ? forSale : lv).slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || a.usd - b.usd)[0]; list.push({ side: -1, a: [-0.4, 0.38], k: lv.some((x) => x.type === "Upcoming auction") ? "Auction soon" : "For sale now", v: lv.length + " listing" + (lv.length > 1 ? "s" : ""), s: "from " + money(cheap.usd) + " · " + cheap.site, tab: "live", cls: "shop" }); }
   const ns = "http://www.w3.org/2000/svg";
   list.forEach((c, i) => {
-    const n = el("button", "co" + (c.cls ? " " + c.cls : "")); n.type = "button"; n.append(el("i", "", c.k), el("b", "", c.v), el("small", "", c.s));
+    const n = el("button", "co" + (c.cls ? " " + c.cls : "")); n.type = "button";
+    if (c.tog) { const tg = el("span", "tg"); [["grade", "GRADE"], ["new", "NEWEST"]].forEach(([m, t]) => { const b = el("span", compMode === m ? "on" : "", t); b.addEventListener("click", (e) => { e.stopPropagation(); if (compMode !== m) setComp(m); }); tg.append(b); }); n.append(tg); }
+    n.append(el("i", "", c.k), el("b", "", c.v), el("small", "", c.s));
     n.addEventListener("click", (e) => { e.stopPropagation(); infoTab = infoTab === c.tab ? null : c.tab; drawDetail(); });
     document.body.append(n);
     const g = document.createElementNS(ns, "g"), mk = (tag, at) => { const e = document.createElementNS(ns, tag); for (const k in at) e.setAttribute(k, at[k]); g.append(e); return e; };
@@ -908,7 +974,8 @@ function fromCV(j, base) {
   return out;
 }
 let coShownAt = 0;
-function placeInfo(proj, box, vis) {
+function placeInfo(proj, box, vis, fromShow) {
+  if (showcase && !fromShow) return;
   const show = coOn && proj && vis > 0.5 && !document.body.classList.contains("fitting");
   if (show && !coShownAt) coShownAt = performance.now(); if (!show) coShownAt = 0;
   chips.forEach((c) => { const on = show && performance.now() - coShownAt > c.delay; c.node.classList.toggle("on", on); c.g.classList.toggle("on", on); });
@@ -953,7 +1020,7 @@ async function autoResearch(s) {
   if (infoFor === s.id) renderInfo(s);
   return !!found.cv;
 }
-function closeSheets() { $("vault").hidden = $("addSheet").hidden = $("scrim").hidden = true; vaultPick = false; }
+function closeSheets() { closeShowcase(false); $("vault").hidden = $("addSheet").hidden = $("scrim").hidden = true; vaultPick = false; }
 $("slabsBtn").addEventListener("click", () => openVault(false));
 $("scrim").addEventListener("click", closeSheets);
 (async () => {
@@ -1011,17 +1078,20 @@ async function loadModel() {
   if (IOS) landmarker = await HandLandmarker.createFromOptions(files, opts("CPU"));   // steadier on iPhone Safari
   else { try { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } }
 }
-$("go").addEventListener("click", async () => {
-  const go = $("go"); go.disabled = true; $("startErr").textContent = "";
+let wantScan = false;
+$("goScan").addEventListener("click", () => { wantScan = true; $("go").click(); });
+$("go").addEventListener("click", async (ev) => {
+  if (ev.isTrusted) wantScan = false;
+  const go = $("go"), lab = (wantScan ? $("goScan") : go).querySelector("b"), was = lab.textContent; go.disabled = $("goScan").disabled = true; $("startErr").textContent = "";
   try {
     if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw Object.assign(new Error(""), { name: "Insecure" });
-    go.textContent = "Opening camera…"; await startCamera();
+    lab.textContent = "Opening camera…"; await startCamera();
     $("start").hidden = true; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("infoBtn").hidden = false; $("hint").hidden = false;
     setPill("Loading hand tracking…", false);
-    requestAnimationFrame(loop);
+    requestAnimationFrame(loop); if (wantScan) setReal(true);
     loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
   } catch (e) {
-    go.disabled = false; go.textContent = "Try again";
+    go.disabled = $("goScan").disabled = false; lab.textContent = was + " · try again";
     $("startErr").textContent = e.name === "NotAllowedError" ? "Camera access was blocked. In Settings, allow the camera for this site, then try again."
       : e.name === "Insecure" ? "Open this page in Safari or Chrome (not inside another app) so the camera can work."
       : e.name === "NotFoundError" ? "No camera found on this device." : "Couldn't start the camera: " + (e.message || e.name);
