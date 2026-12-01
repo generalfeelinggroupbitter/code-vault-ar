@@ -436,13 +436,18 @@ function track(lm, wl) {
   basis.makeBasis(x, yk, n); handT.q.setFromRotationMatrix(basis);
   if (facing === "user") handT.q.set(handT.q.x, -handT.q.y, -handT.q.z, handT.q.w);
   handT.q.slerp(IDENT, 0.08);  // stabiliser: trims the jittery extremes of the tilt
-  const span = Math.hypot(S5[0] - S17[0], S5[1] - S17[1]), sp1 = Math.max(1, span);
+  // Stay upright, the way you naturally show a slab (your photo): keep only a little of the hand's roll on screen,
+  // while the 3D tilt toward / away from you still follows your hand.
+  const upW = new THREE.Vector3(0, 1, 0).applyQuaternion(handT.q);
+  const roll = Math.atan2(-upW.x, upW.y), keep = Math.max(-0.26, Math.min(0.26, roll * 0.25));
+  handT.q.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), keep - roll));
+  const span = Math.hypot(S5[0] - S17[0], S5[1] - S17[1]);
   const slabH = Math.max(span, palmLen * 0.85) * 1.8;               // a real slab is about 1.8x your knuckle width tall
-  const ux = (S5[0] - S17[0]) / sp1, uy = (S5[1] - S17[1]) / sp1;   // up the knuckle line, on screen
-  let rx = -uy, ry = ux;
+  const ux = -Math.sin(-keep), uy = -Math.cos(keep);                 // the slab's up, on screen
+  let rx = Math.cos(keep), ry = Math.sin(-keep);                     // the slab's across, on screen
   const T2 = toScreen(lm[2].x, lm[2].y), mx = (S5[0] + S17[0]) / 2, my = (S5[1] + S17[1]) / 2;
-  if ((T2[0] - mx) * rx + (T2[1] - my) * ry < 0) { rx = -rx; ry = -ry; }   // across the palm, toward the thumb
-  const sx = mx + rx * slabH * 0.3 + ux * slabH * 0.08, sy = my + ry * slabH * 0.3 + uy * slabH * 0.08;
+  if ((T2[0] - mx) * rx + (T2[1] - my) * ry < 0) { rx = -rx; ry = -ry; }   // its face spans from your fingers toward your thumb
+  const sx = mx + rx * slabH * 0.3 + ux * slabH * 0.06, sy = my + ry * slabH * 0.3 + uy * slabH * 0.06;
   handT.pos.set(sx, H - sy, 0);
   handT.size = slabH; handT.at = now;
   // Thumb flick flips it, like flipping a real slab in your hand: the thumb folds in toward the palm
