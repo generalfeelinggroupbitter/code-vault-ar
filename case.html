@@ -2926,4 +2926,5 @@ connect();
 })();
 </script>
 
+<script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
 </body></html>
