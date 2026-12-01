@@ -1424,7 +1424,7 @@ async function scanResearch(L) {
 function applyResearch(s, r) {
   const d = s.info; d.pending = false;
   ["sales", "pop", "popHigher", "popAsOf", "market", "live", "liveAsOf", "story", "note"].forEach((k) => { if (r[k] != null && !(Array.isArray(r[k]) && !r[k].length && d[k] && d[k].length)) d[k] = r[k]; });
-  if (r.sales) d.sales = mergeSales(r.sales, (d.sales || []).filter((x) => !r.sales.some((y) => y.d === x.d && y.usd === x.usd)));
+  if (r.sales && r.sales.length) d.sales = r.sales.slice();   // comps checked by hand replace what the automatic search guessed; mixing the two let wrong sales through
   d.source = r.source || "Alt · eBay · Goldin · Fanatics · Heritage"; d.asOf = r.asOf || d.asOf;
   if (r.name) s.name = r.name;
   if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText("Comps in · " + s.name, true); }

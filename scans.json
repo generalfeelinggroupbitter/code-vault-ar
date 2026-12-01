@@ -393,5 +393,115 @@
   "note": "eBay three-year sold history (Seller Hub research), checked 2 Dec 2026. Alt had no sales of this card.",
   "source": "eBay (3-year sold history)",
   "asOf": "2026-12-02"
+ },
+ "card:lugia-pop5-holo:psa-9": {
+  "cert": "",
+  "match": [
+   "LUGIA",
+   "POP",
+   "HOLO"
+  ],
+  "grade": "PSA 9",
+  "name": "2007 Pokémon POP Series 5 Lugia #2 Holo",
+  "sales": [
+   {
+    "d": "2026-10-18",
+    "g": "PSA 9",
+    "usd": 17500,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-10-14",
+    "g": "PSA 9",
+    "usd": 13369.69,
+    "v": "eBay (auction, 35 bids)"
+   },
+   {
+    "d": "2026-10-08",
+    "g": "PSA 9",
+    "usd": 26326,
+    "v": "Alt sold data (auction)"
+   },
+   {
+    "d": "2026-09-30",
+    "g": "PSA 9",
+    "usd": 12000,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-09-22",
+    "g": "PSA 9",
+    "usd": 7800,
+    "v": "eBay (auction, 54 bids)"
+   },
+   {
+    "d": "2026-08-09",
+    "g": "PSA 9",
+    "usd": 4500,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-07-30",
+    "g": "PSA 9",
+    "usd": 3938,
+    "v": "eBay (auction, 26 bids)"
+   },
+   {
+    "d": "2026-05-30",
+    "g": "PSA 9",
+    "usd": 3500,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-03-23",
+    "g": "PSA 9",
+    "usd": 1800,
+    "v": "eBay"
+   },
+   {
+    "d": "2025-12-21",
+    "g": "PSA 9",
+    "usd": 970,
+    "v": "eBay (auction, 22 bids)"
+   },
+   {
+    "d": "2026-09-25",
+    "g": "Non-holo · PSA 9",
+    "usd": 484,
+    "v": "Alt sold data"
+   },
+   {
+    "d": "2026-09-21",
+    "g": "Non-holo · PSA 9",
+    "usd": 425,
+    "v": "eBay"
+   }
+  ],
+  "pop": [
+   [
+    "PSA 10",
+    3
+   ],
+   [
+    "PSA 9",
+    63
+   ],
+   [
+    "PSA 8.5",
+    2
+   ],
+   [
+    "PSA 8",
+    190
+   ],
+   [
+    "PSA 7",
+    313
+   ]
+  ],
+  "popAsOf": "2026-12",
+  "note": "Holo version only. The non-holo Lugia #2 is a different, far cheaper card (about $425 to $484 in PSA 9) and is not counted. Prices rose fast in 2026, from $1,800 in March to five figures in October.",
+  "source": "eBay (3-year sold history) · Alt",
+  "asOf": "2026-12-02"
  }
 }
