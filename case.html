@@ -677,7 +677,7 @@ const isLocal = (s) => String(s.id).startsWith("local-");
 /* ---------- Three.js scene ---------- */
 const canvas = $("gl"), stage = $("stage");
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+renderer.setPixelRatio(Math.min(devicePixelRatio || 1, matchMedia("(max-width: 860px)").matches ? 1.5 : 2));
 renderer.setClearColor(0x000000, 0);
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
@@ -2167,7 +2167,7 @@ function markTiles() { document.querySelectorAll(".tile[data-id]").forEach((t) =
 const gradeText = (s) => s.grader + " " + (s.grade || "") + (s.builtin ? " · sample" : "");
 /* ---------- The relic: a cast-bronze Poké Ball with verdigris patina and eroded crystal, rendered in 3D ---------- */
 const relicR = new THREE.WebGLRenderer({ canvas: $("relic"), antialias: true, alpha: true });
-relicR.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); relicR.setSize(80, 80, false); relicR.setClearColor(0x000000, 0);
+relicR.setPixelRatio(Math.min(devicePixelRatio || 1, 1.5)); relicR.setSize(80, 80, false); relicR.setClearColor(0x000000, 0);
 const relicScene = new THREE.Scene(), relicCam = new THREE.PerspectiveCamera(26, 1, 0.1, 20); relicCam.position.set(0, 0.35, 4.6); relicCam.lookAt(0, 0, 0);
 const relicMat = new THREE.ShaderMaterial({
   uniforms: { t: { value: 0 }, glow: { value: 0 }, rot: { value: new THREE.Matrix3() } },

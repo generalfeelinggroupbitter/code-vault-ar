@@ -351,6 +351,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
       <a class="fn" id="goCase" href="case.html"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 9l8-5 8 5v8l-8 4-8-4z"/><path d="M4 9l8 4 8-4M12 13v8"/></svg></span><span class="tx"><b>Display Case</b><small>The 3D case with the Poké Ball wheel</small></span><span class="ar">›</span></a>
     </div>
     <p class="inst" id="instHint" hidden>Get the app: tap <b>Share</b> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11v9h12v-9"/></svg> then <b>Add to Home Screen</b></p>
+    <p class="inst" id="useLine" hidden></p>
     <button id="goTilt" type="button" hidden></button>
     <p class="err" id="startErr" role="alert"></p>
   </div>
@@ -408,7 +409,7 @@ catch (e) { $("startErr").textContent = "Couldn't load. Check your connection an
 const canvas = $("gl"), dots = $("dots"), dctx = dots.getContext("2d"), video = $("cam");
 let W = innerWidth, H = innerHeight;
 const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.5));
 renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
 const scene = new THREE.Scene();
 const cam3 = new THREE.OrthographicCamera(0, W, H, 0, -5000, 5000);
@@ -1128,11 +1129,13 @@ async function watchScan(s, L) {
 async function claudeCheck(s, L) {
   if (!SCAN_INBOX) return;
   const q = new URLSearchParams({ key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert || "", year: L.year || "", num: L.num || "" });
+  toast("New card · checking the web (a few cents of API credit)"); let fails = 0;
   for (let i = 0; i < 12 && (realId === s.id || infoFor === s.id); i++) {
     let r = null; try { r = await (await fetch(SCAN_INBOX + "/check?" + q)).json(); } catch (e) {}
     if (r && r.sales && r.sales.length) { applyResearch(s, { ...r, name: s.name }); s.info.title = r.name; if (r.note) s.info.note = r.note; return; }
     if (r && r.pending) { await new Promise((res) => setTimeout(res, 12000)); continue; }
     if (r && !r.error) { s.info.pending = false; s.info.note = "No recent sales found online for this card. " + (r.note || ""); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
+    if (++fails >= 2) { s.info.pending = false; s.info.note = "The web check didn't work this time" + (r && r.error === "daily limit" ? " (today's limit of 40 checks is used up)" : "") + "."; if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }   // one retry at most, so a failing check never keeps spending
     await new Promise((res) => setTimeout(res, 20000));
   }
 }
@@ -1216,14 +1219,14 @@ function sharpness(src, x, y, w, h) {   // how crisp the label area is (average 
 }
 function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
 // Claude reads the label from the photo (via the scan service): far more reliable than on-phone text reading
-let visionN = 0;
+let visionN = 0, visionWait = 0;   // at most 30 label reads a session, and a pause after a photo with no label
 async function visionRead(frame, b, vw, vh) {
-  if (visionN >= 80) return null; visionN++;
+  if (visionN >= 30 || performance.now() < visionWait) return null; visionN++;
   const x = Math.max(0, b.x - b.w * 0.12), y = Math.max(0, b.y - b.h * 0.1), w = Math.min(vw - x, b.w * 1.24), h = Math.min(vh - y, b.h * 0.5);
   const c = cropOf(frame, x, y, w, h, Math.min(1400, w), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
   try {
     const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.85) }), signal: ctl.signal });
-    if (!r.ok) return null; const o = await r.json(); return o && !o.error ? o : null;
+    if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none) visionWait = performance.now() + 2500; return o && !o.error ? o : null;
   } catch (e) { return null; } finally { clearTimeout(t); }
 }
 function visionL(o) {
@@ -1250,7 +1253,7 @@ async function readFrameLabel(full, status) {
   return { L, label, frame, box: b };
 }
 async function autoScan(now) {
-  if (!realMode || realId || snapping || autoBusy || now - autoT < 700 || !video.videoWidth || video.readyState < 2) return;
+  if (!realMode || realId || snapping || autoBusy || now - autoT < 1200 || !video.videoWidth || video.readyState < 2) return;
   autoT = now; autoBusy = true;
   try {
     const b = videoBox(), lb = labelBox(b, video.videoWidth, video.videoHeight);
@@ -1580,7 +1583,7 @@ let landmarker = null, stream = null, facing = "environment", camHi = false;
 async function startCamera() {
   if (stream) stream.getTracks().forEach((t) => t.stop());
   const hi = realMode;   // Scan & Check needs a sharper picture to read the label
-  stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: hi ? 1920 : 960 }, height: { ideal: hi ? 1440 : 720 } }, audio: false });
+  stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: hi ? 1280 : 960 }, height: { ideal: hi ? 960 : 720 } }, audio: false });
   video.srcObject = stream; await video.play(); camHi = hi;
   try { const tr = stream.getVideoTracks()[0], cp = tr.getCapabilities ? tr.getCapabilities() : {}; if (cp.focusMode && cp.focusMode.includes("continuous")) await tr.applyConstraints({ advanced: [{ focusMode: "continuous" }] }); } catch (e) {}
   video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
@@ -1596,6 +1599,8 @@ async function loadModel() {
 let wantScan = false;
 $("goScan").addEventListener("click", () => { wantScan = true; $("go").click(); });
 $("goVault").addEventListener("click", () => openVault(false));
+// what Claude has done today with your API credits (the scan service counts every paid call)
+fetch(SCAN_INBOX + "/usage?t=" + Date.now(), { cache: "no-store" }).then((r) => r.json()).then((u) => { if (u && u.day) { $("useLine").textContent = "Claude today: " + u.reads + " label read" + (u.reads === 1 ? "" : "s") + " · " + u.checks + " web check" + (u.checks === 1 ? "" : "s") + " (daily caps 300 / 40)"; $("useLine").hidden = false; } }).catch(() => {});
 // the home-screen app: works offline for the vault, and shows how to install when opened in the browser
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 if (!standalone && /iPhone|iPad|iPod/.test(navigator.userAgent)) $("instHint").hidden = false;
@@ -1789,12 +1794,13 @@ canvas.addEventListener("pointercancel", endDrag);
 /* ---------- Frame loop, with the stabiliser ---------- */
 const cur = { pos: new THREE.Vector3(), size: 100, q: new THREE.Quaternion(), vis: 0 };
 const flipQ = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0);
-let lastVT = -1, wasHand = false; const t0 = performance.now();
+let lastVT = -1, wasHand = false, lastHandAt = 0; const t0 = performance.now();
 function loop(now) {
   requestAnimationFrame(loop);
   const t = (now - t0) / 1000;
   if (fitting) handT.at = now;   // frozen on your hand while you fit it
-  else if (landmarker && video.readyState >= 2 && video.currentTime !== lastVT) {
+  else if (!realMode && landmarker && video.readyState >= 2 && video.currentTime !== lastVT && now - lastHandAt > 30) {   // no hand finding while scanning a real slab; at most ~30 a second
+    lastHandAt = now;
     lastVT = video.currentTime;
     try {
       const r = landmarker.detectForVideo(video, now);
