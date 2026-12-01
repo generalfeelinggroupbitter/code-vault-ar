@@ -1,6 +1,7 @@
 // Code Vault scan inbox: a Cloudflare Worker (free plan).
 // /scan   the app records a scan (card, grade, cert)
 // /queue  the latest scans
+// /read   Claude reads a slab label from a photo (grader, grade, cert, name)
 // /check  finds a scanned card's recent sales with Claude (web search + fetch), each sale with a link; saved, so a card is paid for once
 // Needs: KV namespace bound as SCANS, secret ANTHROPIC_API_KEY.
 const ORIGIN = "https://generalfeelinggroupbitter.github.io";
@@ -32,6 +33,8 @@ export default {
       const items = (await Promise.all(keys.map((k) => env.SCANS.get(k.name)))).filter(Boolean).map((v) => JSON.parse(v));
       return json(items);
     }
+
+    if (url.pathname === "/read" && req.method === "POST") { const t = await req.text(); if (t.length > 1500000) return json({ error: "too big" }, 413); let b; try { b = JSON.parse(t); } catch (e) { return json({ error: "bad json" }, 400); } const img = String(b.img || "").replace(/^data:image\/\w+;base64,/, ""); if (!img || !env.ANTHROPIC_API_KEY) return json({ error: "no image" }, 400); const day = "readn:" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(day)) || "0"); if (n > 1500) return json({ error: "daily limit" }, 429); await env.SCANS.put(day, String(n + 1), { expirationTtl: 172800 }); const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" }, body: JSON.stringify({ model: MODEL, max_tokens: 300, messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: img } }, { type: "text", text: 'This photo should show the label of a graded trading card slab (PSA, CGC, BGS, SGC, TAG or similar). Read the label exactly. Reply with ONLY a JSON object: {"grader":"PSA","grade":"10","cert":"digits only","name":"card name as printed","year":"","set":"","num":"card number","lang":""}. For grade give the number only (for example 9.5 or Pristine 10); an Authentic grade is AU. Use "" for anything you cannot read clearly. If no slab label is visible, reply {"none":true}.' }] }] }) }); const j = await r.json(); if (!r.ok) return json({ error: (j.error && j.error.message) || "API error" }, 502); const out = ((j.content || []).find((c) => c.type === "text") || {}).text || ""; const m = out.match(/\{[\s\S]*\}/); let o = {}; try { o = m ? JSON.parse(m[0]) : {}; } catch (e) {} return json(o); }
 
     if (url.pathname === "/check" && req.method === "GET") {
       const p = {}; for (const k of FIELDS) p[k] = (url.searchParams.get(k) || "").slice(0, 120);

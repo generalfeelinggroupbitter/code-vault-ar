@@ -1174,6 +1174,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && st
 async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {src, box} a camera frame showing the slab, to follow it at once
   const name = f.name.trim(), L = parseLabel(name + "\n" + f.grader + " " + f.grade);
   Object.assign(L, { name: name.toUpperCase(), grader: (f.grader || "PSA").trim().toUpperCase(), grade: String(f.grade || "").trim(), cert: String(f.cert || "").replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
+  if (f.year) L.year = f.year; if (f.num) L.num = f.num;
   const known = L.cert && slabs.find((x) => certOf(x) === L.cert);
   const data = await marketFor(L);
   let s;
@@ -1206,15 +1207,38 @@ function sharpness(src, x, y, w, h) {   // how crisp the label area is (average 
   return s / ((W - 2) * (H - 2));
 }
 function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
+// Claude reads the label from the photo (via the scan service): far more reliable than on-phone text reading
+let visionN = 0;
+async function visionRead(frame, b, vw, vh) {
+  if (visionN >= 80) return null; visionN++;
+  const x = Math.max(0, b.x - b.w * 0.12), y = Math.max(0, b.y - b.h * 0.1), w = Math.min(vw - x, b.w * 1.24), h = Math.min(vh - y, b.h * 0.5);
+  const c = cropOf(frame, x, y, w, h, Math.min(1400, w), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
+  try {
+    const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.85) }), signal: ctl.signal });
+    if (!r.ok) return null; const o = await r.json(); return o && !o.error ? o : null;
+  } catch (e) { return null; } finally { clearTimeout(t); }
+}
+function visionL(o) {
+  const L = parseLabel(""), g = String(o.grade || "").trim();
+  Object.assign(L, { grader: String(o.grader || "").toUpperCase().trim(), grade: /auth|^au$/i.test(g) ? "AU" : g.replace(/^[A-Z\/\- ]*?(?=(pristine\s*)?\d)/i, "").trim(), cert: String(o.cert || "").replace(/\D/g, ""),
+    name: String(o.name || "").toUpperCase().trim(), year: String(o.year || "").replace(/\D/g, "").slice(0, 4), num: String(o.num || "").replace(/^#/, "").trim(),
+    text: [o.year, o.set, o.name, o.num].filter(Boolean).join(" ").toUpperCase(), vision: true });
+  return L;
+}
 async function readFrameLabel(full, status) {
   const vw = video.videoWidth, vh = video.videoHeight, frame = document.createElement("canvas"); frame.width = vw; frame.height = vh; frame.getContext("2d").drawImage(video, 0, 0);
   const b = videoBox(), lb = labelBox(b, vw, vh);
-  const label = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1600, false), ink = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1800, true);
-  loadScanner(); await scanLoading;
-  let code = await readCode(label); if (!code && full) code = await readCode(cropOf(frame, 0, 0, vw, vh * 0.6, Math.min(2000, vw * 1.4), false));
-  const crops = [[ink, full ? [6, 3] : [6]]]; if (full) crops.push([cropOf(frame, b.x, b.y, b.w, b.h, 1800, true), [6]]);
-  const L = await bestReading(crops, status);
-  const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];
+  const label = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1600, false);
+  const [code, v] = await Promise.all([(async () => { loadScanner(); try { await scanLoading; } catch (e) {} return readCode(label); })(), visionRead(frame, b, vw, vh)]);
+  let L;
+  if (v && !v.none && (v.name || v.cert)) L = visionL(v);
+  else if (v && v.none && !full) L = parseLabel("");   // Claude saw no label: no need to try again on the phone
+  else {   // the scan service can't be reached: read it on the phone instead
+    status && status(1);
+    const ink = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1800, true), crops = [[ink, full ? [6, 3] : [6]]]; if (full) crops.push([cropOf(frame, b.x, b.y, b.w, b.h, 1800, true), [6]]);
+    L = await bestReading(crops, status);
+  }
+  const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];   // the barcode is exact
   return { L, label, frame, box: b };
 }
 async function autoScan(now) {
@@ -1223,13 +1247,13 @@ async function autoScan(now) {
   try {
     const b = videoBox(), lb = labelBox(b, video.videoWidth, video.videoHeight);
     if (sharpness(video, lb.x, lb.y, lb.w, lb.h) < 5) { setRealText("Hold your slab in the frame · label at the top", false); return; }
-    setRealText(ocrW ? "Reading the label…" : "Getting the label reader ready…", false);
+    setRealText("Reading the label…", false);
     const r = await readFrameLabel(false);
     if (!realMode || realId || snapping) return;
     const L = r.L, known = L.cert && slabs.find((x) => certOf(x) === L.cert);
-    if (known || (L.cert && L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 4)) {
+    if (known || (L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 3 && (L.cert || L.vision))) {
       setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
-      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: L.cert } : { name: titleCase(L.name), grader: L.grader, grade: L.grade, cert: L.cert }, { src: r.frame, box: r.box });
+      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: L.cert } : { name: titleCase(L.name), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num }, { src: r.frame, box: r.box });
     } else if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
   } catch (e) {} finally { autoBusy = false; }
 }
@@ -1240,7 +1264,7 @@ async function snapLive() {
   const sv = $("snapV"); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Reading the label…";
   try {
     while (autoBusy) await new Promise((r) => setTimeout(r, 60));
-    const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = ocrW ? "Reading the label… " + i + "/3" : "Getting the label reader ready (first time only)…"; });
+    const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; });
     if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
     if (!snapping) return; showReading(r.L, r.label);
   } catch (e) { snapClose(); toast("Couldn't read that. Try again"); }
