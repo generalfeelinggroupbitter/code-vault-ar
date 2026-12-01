@@ -1185,7 +1185,9 @@ async function marketFor(L) {
 // while a scanned slab is on screen the app keeps looking, and fills the pointers the moment its research arrives
 const scanKey = (L) => L.cert ? "cert:" + L.cert : "card:" + toks(L.name).join("-") + ":" + (L.grader + "-" + L.grade).toLowerCase().replace(/\s+/g, "-");
 async function scanResearch(L) {
-  try { const j = await (await fetch("scans.json?t=" + Date.now(), { cache: "no-store" })).json(); return j[scanKey(L)] || (L.cert && Object.values(j).find((x) => x.cert === L.cert)) || null; } catch (e) { return null; }
+  try { const j = await (await fetch("scans.json?t=" + Date.now(), { cache: "no-store" })).json(); const g = (L.grader + " " + L.grade).toUpperCase().trim(), t = (L.text + " " + L.name + " " + (L.full || "")).toUpperCase();
+    return j[scanKey(L)] || (L.cert && Object.values(j).find((x) => x.cert === L.cert))
+      || Object.values(j).find((x) => x.match && x.grade && x.grade.toUpperCase() === g && x.match.every((w) => t.includes(w))) || null; } catch (e) { return null; }   // checked by hand: matched by card words + grade when the cert is misread
 }
 function applyResearch(s, r) {
   const d = s.info; d.pending = false;
