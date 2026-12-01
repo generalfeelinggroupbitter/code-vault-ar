@@ -170,6 +170,68 @@ body.fitting .bottom, body.fitting #pill { display: none; }
 body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .flash, .pill, .hint { transition: none; } .hint svg { animation: none; } }
+
+/* Vault: every slab in one place, yours and the grail trials */
+.vault { position: fixed; inset: 0; z-index: 7; display: flex; flex-direction: column; color: var(--fg); background: radial-gradient(ellipse 90% 45% at 50% 0%, #13212b 0%, #07090d 62%); animation: vIn .26s ease-out; }
+.vault[hidden] { display: none; }
+.vault::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(rgba(94,242,255,.05) 1px, transparent 1px) 0 0/100% 28px, linear-gradient(90deg, rgba(94,242,255,.04) 1px, transparent 1px) 0 0/28px 100%; mask-image: linear-gradient(#000, transparent 40%); -webkit-mask-image: linear-gradient(#000, transparent 40%); }
+@keyframes vIn { from { opacity: 0; transform: translateY(18px); } }
+.vhead { position: relative; padding: calc(env(safe-area-inset-top, 0px) + 16px) 18px 6px; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; max-width: 760px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+.vhead .eb { font: 700 9.5px Michroma, sans-serif; letter-spacing: .24em; color: #5ef2ff; text-transform: uppercase; }
+.vhead h2 { margin: 0; font: 800 28px/1.1 Manrope, sans-serif; letter-spacing: -.01em; }
+.vx { grid-row: 1 / span 2; grid-column: 2; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: rgba(255,255,255,.06); color: var(--fg); font: 700 16px Manrope, sans-serif; cursor: pointer; }
+.vstat { grid-column: 1 / -1; margin-top: 12px; padding: 13px 15px; border-radius: 16px; display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: end; border: 1px solid rgba(217,190,134,.35); background: linear-gradient(135deg, rgba(217,190,134,.14), rgba(217,190,134,.03)); }
+.vstat i { grid-column: 1 / -1; font: 700 8.5px Michroma, sans-serif; font-style: normal; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.vstat b { font: 700 28px/1.1 "JetBrains Mono", ui-monospace, monospace; color: #fff; text-shadow: 0 0 16px rgba(217,190,134,.45); }
+.vstat small { color: var(--muted); font-size: 12px; text-align: right; }
+.vtabs { margin: 12px auto 12px; width: calc(100% - 36px); max-width: 724px; display: grid; grid-template-columns: 1fr 1fr; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.07); box-sizing: border-box; }
+.vtabs button { border: 0; background: none; color: var(--muted); font: 800 13px Manrope, sans-serif; padding: 10px 0; border-radius: 999px; cursor: pointer; }
+.vtabs button[aria-selected="true"] { background: var(--fg); color: #000; }
+.vtabs button.g[aria-selected="true"] { background: linear-gradient(135deg, #f6e27a, #c9a227); }
+.vgrid { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 2px 18px calc(env(safe-area-inset-bottom, 0px) + 28px); display: grid; grid-template-columns: repeat(auto-fill, minmax(152px, 1fr)); gap: 12px; align-content: start; max-width: 760px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+.vnote { grid-column: 1 / -1; color: var(--muted); font-size: 13px; margin: -2px 2px 2px; }
+.vt { position: relative; display: grid; gap: 4px; align-content: start; padding: 9px 9px 11px; border-radius: 16px; border: 1px solid rgba(255,255,255,.08); background: linear-gradient(170deg, rgba(255,255,255,.07), rgba(255,255,255,.015)); color: var(--fg); text-align: left; cursor: pointer; font: inherit; }
+.vt:active { transform: scale(.98); }
+.vt .ph { position: relative; aspect-ratio: .62; border-radius: 10px; overflow: hidden; background: radial-gradient(ellipse at 50% 30%, #1a1f29, #0a0c10); margin-bottom: 4px; }
+.vt .ph img { width: 100%; height: 100%; object-fit: contain; }
+.vt .gr { position: absolute; left: 6px; bottom: 6px; font: 700 8.5px Michroma, sans-serif; letter-spacing: .06em; color: #0a0a0a; background: linear-gradient(135deg, #fff1a8, #c9a227); padding: 3px 6px; border-radius: 4px; }
+.vt .vrow { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 2px; }
+.vt .lvb { flex: none; font: 700 8px Michroma, sans-serif; letter-spacing: .08em; color: #fff; background: #ff4d6d; padding: 3px 6px; border-radius: 4px; box-shadow: 0 0 10px rgba(255,77,109,.6); }
+.vt .lvb.shop { background: #3c9a52; box-shadow: none; }
+.vt .now { font: 700 8px Michroma, sans-serif; letter-spacing: .12em; color: #5ef2ff; }
+.vt b { font-size: 14px; line-height: 1.2; }
+.vt small { color: var(--muted); font-size: 11.5px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.vt .val { font: 700 15px "JetBrains Mono", ui-monospace, monospace; color: var(--gold); }
+.vt .val.none { font: 600 12px Manrope, sans-serif; color: var(--muted); }
+.vt .rm { position: absolute; right: 8px; bottom: 9px; border: 0; background: none; color: var(--muted); font: 700 11.5px Manrope, sans-serif; padding: 4px; cursor: pointer; }
+.vt.active { border-color: rgba(94,242,255,.7); box-shadow: 0 0 22px rgba(94,242,255,.16); }
+.vt.grail { border-color: rgba(217,190,134,.3); background: linear-gradient(170deg, rgba(217,190,134,.12), rgba(255,255,255,.015)); }
+.vt.add { place-content: center; justify-items: center; text-align: center; min-height: 240px; border: 1.5px dashed rgba(255,255,255,.22); background: none; color: var(--muted); font-weight: 700; }
+.vt.add span { font-size: 34px; line-height: 1; color: var(--fg); }
+/* AR slab / Real slab switch */
+.bottom { flex-direction: column; align-items: center; gap: 14px; }
+.modesw { display: grid; grid-template-columns: 1fr 1fr; padding: 3px; border-radius: 999px; }
+.modesw button { border: 0; background: none; color: rgba(241,244,249,.7); font: 800 11.5px Manrope, sans-serif; letter-spacing: .04em; padding: 8px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.modesw button[aria-pressed="true"] { background: var(--fg); color: #000; }
+body.tilt .modesw, body.fitting .modesw { display: none; }
+body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; }
+.realbar { position: fixed; z-index: 4; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 64px); display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 14px; border-radius: 999px; font: 700 13px Manrope, sans-serif; max-width: calc(100% - 24px); box-sizing: border-box; }
+.realbar[hidden] { display: none; }
+.realbar .dot { width: 9px; height: 9px; border-radius: 50%; background: #5ef2ff; flex: none; animation: blink 1.2s infinite; }
+.realbar.ok .dot { background: #63e29b; animation: none; }
+.realbar #realText { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.realbar button { flex: none; border: 0; border-radius: 999px; padding: 8px 12px; background: var(--fg); color: #000; font: 800 12px Manrope, sans-serif; cursor: pointer; }
+.rframe { position: fixed; z-index: 2; pointer-events: none; border-radius: 12px; --c: rgba(94,242,255,.9);
+  background: linear-gradient(var(--c),var(--c)) 0 0/22px 2px, linear-gradient(var(--c),var(--c)) 0 0/2px 22px, linear-gradient(var(--c),var(--c)) 100% 0/22px 2px, linear-gradient(var(--c),var(--c)) 100% 0/2px 22px,
+  linear-gradient(var(--c),var(--c)) 0 100%/22px 2px, linear-gradient(var(--c),var(--c)) 0 100%/2px 22px, linear-gradient(var(--c),var(--c)) 100% 100%/22px 2px, linear-gradient(var(--c),var(--c)) 100% 100%/2px 22px; background-repeat: no-repeat; }
+.rframe[hidden] { display: none; }
+.rframe.ok { --c: rgba(99,226,155,.9); }
+.rframe::after { content: ""; position: absolute; left: 8%; right: 8%; top: 4%; height: 2px; background: #5ef2ff; box-shadow: 0 0 12px #5ef2ff; animation: sweep 2.2s ease-in-out infinite; }
+.rframe.ok::after { display: none; }
+@keyframes sweep { 50% { top: 20%; } }
+.rframe span { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center; font: 700 9px Michroma, sans-serif; letter-spacing: .16em; color: rgba(223,249,255,.8); text-transform: uppercase; }
+.info a.lk { display: flex; justify-content: space-between; padding: 8px 9px; border: 1px solid rgba(94,242,255,.3); border-radius: 3px; color: #e6fbff; text-decoration: none; background: rgba(94,242,255,.05); font-size: 11px; }
+.info button.lk { all: unset; cursor: pointer; text-align: center; padding: 9px; border-radius: 3px; background: var(--c); color: #031015; font: 700 9px Michroma, sans-serif; letter-spacing: .12em; }
 </style>
 </head>
 <body>
@@ -186,13 +248,16 @@ body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 <div class="hint" id="hint" hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.8-2.4 6.5-5.8 6.5-2.4 0-3.9-1.1-5-3L4.2 13.6a1.5 1.5 0 0 1 2.5-1.6L8 14"/></svg></div>
 
 <div class="bottom" id="bottom" hidden>
+  <div class="modesw glass" id="modeSw" role="group" aria-label="What are you holding?"><button id="mAr" type="button" aria-pressed="true">AR slab</button><button id="mReal" type="button" aria-pressed="false">Real slab</button></div>
   <div class="controls">
-    <button class="ctl" id="slabsBtn" type="button"><span class="disc glass"><img id="slabsThumb" alt=""></span>Slabs</button>
+    <button class="ctl" id="slabsBtn" type="button"><span class="disc glass"><img id="slabsThumb" alt=""></span>Vault</button>
     <button class="ctl snap" id="snapBtn" type="button" aria-label="Take a photo"><span class="disc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/></svg></span></button>
     <button class="ctl" id="flipBtn" type="button"><span class="disc glass"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6"/><path d="M18.5 3v4h-4M5.5 21v-4h4"/></svg></span>Flip</button>
   </div>
 </div>
 <div class="flash" id="flash"></div>
+<div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="realPick" type="button">Choose</button></div>
+<div class="rframe" id="rFrame" hidden><span id="rFrameText">Hold your slab here</span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
@@ -217,21 +282,23 @@ body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 </div>
 
 <div class="scrim" id="scrim" hidden></div>
-<div class="sheet" id="slabSheet" hidden role="dialog" aria-label="Your slabs">
-  <h2>Your slabs</h2>
-  <div class="list" id="list"></div>
-  <button class="btn" id="addOpen" type="button">+ Add a slab</button>
-</div>
+<section class="vault" id="vault" hidden role="dialog" aria-label="Vault">
+  <div class="vhead"><span class="eb" id="vEyebrow">Code Vault</span><button class="vx" id="vClose" type="button" aria-label="Close">✕</button><h2 id="vTitle">Vault</h2>
+    <div class="vstat" id="vStat"><i id="vStatK">Vault value</i><b id="vStatV">—</b><small id="vStatS"></small></div></div>
+  <div class="vtabs" role="tablist"><button id="vtMine" type="button" role="tab">My Vault</button><button class="g" id="vtGrail" type="button" role="tab">Grail Trials</button></div>
+  <div class="vgrid" id="vGrid"></div>
+</section>
 <div class="sheet" id="addSheet" hidden role="dialog" aria-label="Add a slab">
   <h2>Add a slab</h2>
-  <p>Take or choose straight-on photos of your slab. It's saved on this phone.</p>
+  <p>Take or choose straight-on photos of your slab. Pick front and back together to save a step. No back? We'll make one for you. It's saved on this phone.</p>
   <div class="picks">
     <label class="pick" for="aFront"><img id="aFrontPrev" alt="" hidden><span>Front<small>tap to add</small></span></label>
-    <label class="pick" for="aBack"><img id="aBackPrev" alt="" hidden><span>Back<small>optional</small></span></label>
+    <label class="pick" for="aBack"><img id="aBackPrev" alt="" hidden><span>Back<small id="aBackHint">auto if skipped</small></span></label>
   </div>
-  <input type="file" id="aFront" accept="image/*" hidden>
+  <input type="file" id="aFront" accept="image/*" multiple hidden>
   <input type="file" id="aBack" accept="image/*" hidden>
   <label class="field">Name<input id="aName" type="text" placeholder="e.g. Shining Gyarados PSA 9" autocomplete="off" maxlength="60"></label>
+  <label class="field">Cert number <small style="color:var(--muted);font-weight:500">optional, lets Real slab mode recognise it</small><input id="aCert" type="text" inputmode="numeric" placeholder="e.g. 123773306" autocomplete="off" maxlength="16"></label>
   <div class="row"><button class="btn ghost" id="addCancel" type="button">Cancel</button><button class="btn" id="addSave" type="button" disabled>Add slab</button></div>
 </div>
 
@@ -481,11 +548,12 @@ function drawPinned(onHand) {
     const tp = emir ? TPLN.map(([x, y]) => [-x, y]) : TPLN;
     const Hm = similarity(tp, palm); if (Hm) lastH = Hm;
   }
-  quad.visible = !!lastH && quadVis > 0.04 && !!frontMat.uniforms.map.value;
-  if (!quad.visible) { glow.material.opacity = 0; placeInfo(null, null, 0); return; }
-  const c = Math.cos(flip + dragYaw), showBack = c < 0;   // only a pinch or the Flip button turns it over
+  const tracked = !!lastH && quadVis > 0.04 && (realMode || !!frontMat.uniforms.map.value);
+  quad.visible = tracked && !realMode; showFrame(realMode && !tracked);
+  if (!tracked) { glow.material.opacity = 0; if (realMode) placeFrame(); else placeInfo(null, null, 0); return; }
+  const c = realMode ? 1 : Math.cos(flip + dragYaw), showBack = c < 0;   // only a pinch or the Flip button turns it over
   const mat = showBack ? backMat : frontMat; quad.material = mat; mat.uniforms.flipU.value = c < 0 ? 1 : 0;
-  const img = frontMat.uniforms.map.value.image, asp = img ? img.width / img.height : 0.6;
+  const img = !realMode && frontMat.uniforms.map.value ? frontMat.uniforms.map.value.image : null, asp = img ? img.width / img.height : 0.62;   // a real graded slab is about 0.62 wide to tall
   const sh = TPL_SLAB_H * (0.7 + 0.3 * quadVis), sw = sh * asp, pos = quadGeo.attributes.position;
   const sinYaw = Math.sqrt(Math.max(0, 1 - squeeze * squeeze));
   let ok = true; const out = new Float32Array(pos.array.length);
@@ -503,9 +571,9 @@ function drawPinned(onHand) {
   const tl = P(-sw / 2, -sh / 2), tr = P(sw / 2, -sh / 2), bl = P(-sw / 2, sh / 2), br = P(sw / 2, sh / 2);
   const lft = L(tl, bl), rgt = L(tr, br), top = L(tl, tr), bot = L(bl, br);
   mat.uniforms.tiltOff.value.set((1 - squeeze) * 3.2 * (handBack ? -1 : 1), 0);   // the foil shifts as the slab turns
-  const ctr = P(0, 0); glow.position.set(ctr[0], H - ctr[1], -2500); glow.scale.setScalar(Math.max(lft, rgt) * 1.7); glow.material.opacity = 0.5 * quadVis;
+  const ctr = P(0, 0); glow.position.set(ctr[0], H - ctr[1], -2500); glow.scale.setScalar(Math.max(lft, rgt) * 1.7); glow.material.opacity = realMode ? 0 : 0.5 * quadVis;
   const xs = [tl[0], tr[0], bl[0], br[0]], ys = [tl[1], tr[1], bl[1], br[1]];
-  placeInfo((fx, fy) => P(fx * sw * Math.max(0.25, Math.abs(c)) * squeeze, fy * sh), [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)], quadVis);
+  placeInfo((fx, fy) => P(fx * sw * Math.max(0.25, Math.abs(c)) * squeeze, fy * sh), [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)], realMode && !realId ? 0 : quadVis);
 }
 function plainBack() {
   const c = document.createElement("canvas"); c.width = 600; c.height = 1000; const g = c.getContext("2d");
@@ -553,27 +621,133 @@ function selectSlab(id) {
   try { localStorage.setItem("cvar.current", s.id); } catch (e) {}
   renderList();
 }
-function renderList() {
-  const list = $("list"); list.textContent = "";
-  const head = (t, sub) => { const h = document.createElement("div"); h.className = "listhead"; h.textContent = t; if (sub) { const sp = document.createElement("span"); sp.textContent = sub; h.append(sp); } list.append(h); };
-  const grails = slabs.filter((s) => s.grail), rest = slabs.filter((s) => !s.grail);
-  [[grails, "Grail trials", "Hold a grail. Some of the rarest slabs ever graded"], [rest, "Your vault", ""]].forEach(([group, t, sub]) => { if (!group.length) return; head(t, sub); group.forEach((s) => {
-    const b = document.createElement("div"); b.className = "item" + (s.id === currentId ? " active" : ""); b.tabIndex = 0; b.setAttribute("role", "button");
-    const im = document.createElement("img"); im.alt = ""; im.src = urlOf(s, "front");
-    const tx = document.createElement("div"); const nm = document.createElement("b"); nm.textContent = s.name; const sm = document.createElement("small"); sm.textContent = s.id === currentId ? "Showing now" : (s.sub || "Tap to show"); tx.append(nm, sm);
-    b.append(im, tx);
-    if (!s.builtin) {
-      const del = document.createElement("button"); del.type = "button"; del.className = "del"; del.textContent = "Remove";
-      del.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id) selectSlab(slabs[0].id); else renderList(); toast("Removed"); });
-      b.append(del);
-    } else if (s.grail) { const tg = document.createElement("span"); tg.className = "tag"; tg.textContent = "GRAIL"; b.append(tg); }
-    else b.append(document.createElement("span"));
-    const pick = () => { selectSlab(s.id); closeSheets(); toast(s.name); };
-    b.addEventListener("click", pick); b.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
-    list.append(b);
-  }); });
+let vaultTab = "mine", vaultPick = false;
+try { vaultTab = localStorage.getItem("cvar.vtab") === "grail" ? "grail" : "mine"; } catch (e) {}
+function valueOf(s) {   // what a tile shows: the researched value, else the estimate from sales in its grade
+  const d = s.info; if (!d) return null;
+  if (d.market && d.market.text) return { t: d.market.text, v: d.market.v || 0 };
+  const e = estimate((d.sales || []).slice(), d.grader, d.grade); return e ? { t: money(e.v), v: e.v } : null;
 }
+function openVault(pick) {
+  vaultPick = !!pick; if (pick) vaultTab = "mine";
+  renderList(); $("vault").hidden = false; $("vGrid").scrollTop = 0;
+}
+function renderList() {
+  const grid = $("vGrid"); if (!grid) return; grid.textContent = "";
+  const mine = slabs.filter((s) => !s.grail), grails = slabs.filter((s) => s.grail), g = vaultTab === "grail";
+  $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grail Trials · " + grails.length;
+  $("vtMine").setAttribute("aria-selected", String(!g)); $("vtGrail").setAttribute("aria-selected", String(g));
+  $("vEyebrow").textContent = vaultPick ? "Real slab mode" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
+  const group = g ? grails : mine, vals = group.map(valueOf), tot = vals.reduce((a, v) => a + (v ? v.v : 0), 0), plus = vals.some((v) => v && /\+$/.test(v.t));
+  $("vStatK").textContent = g ? "Grail trials · combined" : "Vault value"; $("vStatV").textContent = tot ? money(tot) + (plus ? "+" : "") : "—";
+  $("vStatS").textContent = group.length + (g ? " grails" : " slab" + (group.length === 1 ? "" : "s")) + (tot ? " · latest comps" : "");
+  if (g) grid.append(el("div", "vnote", "Hold some of the rarest slabs ever graded. Pick one, then hold out your hand."));
+  group.forEach((s, i) => {
+    const d = s.info || {}, v = vals[i], t = el("div", "vt" + (s.grail ? " grail" : "") + (s.id === currentId && !vaultPick ? " active" : "")); t.tabIndex = 0; t.setAttribute("role", "button");
+    const ph = el("div", "ph"), im = el("img"); im.alt = ""; im.loading = "lazy"; im.src = urlOf(s, "front"); ph.append(im);
+    const gr = ((d.grader || "") + " " + (d.grade || "")).trim(); if (gr) ph.append(el("span", "gr", gr));
+    const lv = d.live ? liveNow(d) : [], row = el("div", "vrow"); row.append(el("div", "val" + (v ? "" : " none"), v ? v.t : "Value pending"));
+    if (lv.some((x) => x.type === "Auction" && !/^Sister/.test(x.g))) row.append(el("span", "lvb", "● LIVE")); else if (lv.some((x) => x.type === "Buy now")) row.append(el("span", "lvb shop", "FOR SALE"));
+    if (s.id === currentId && !vaultPick) t.append(el("span", "now", "● SHOWING NOW"));
+    t.prepend(ph); t.append(el("b", "", s.name), el("small", "", s.sub || (s.autoBack ? "Your slab · back auto-made" : "Your slab")), row);
+    if (!s.builtin) { const rm = el("button", "rm", "Remove"); rm.type = "button";
+      rm.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id) selectSlab(slabs[0].id); else renderList(); toast("Removed"); });
+      t.append(rm); }
+    const pick = () => { const real = vaultPick; selectSlab(s.id); closeSheets(); if (real) foundReal(s, "picked"); else toast(s.name); };
+    t.addEventListener("click", pick); t.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+    grid.append(t);
+  });
+  if (!g) { const ad = el("button", "vt add"); ad.type = "button"; ad.append(el("span", "", "+"), el("div", "", "Add a slab")); ad.addEventListener("click", () => openAdd()); grid.append(ad); }
+}
+$("vtMine").addEventListener("click", () => { vaultTab = "mine"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
+$("vtGrail").addEventListener("click", () => { vaultTab = "grail"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
+$("vClose").addEventListener("click", () => closeSheets());
 
+/* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
+let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
+const scanCv = document.createElement("canvas");
+function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Hold your slab here"; }
+function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
+function placeFrame() {   // no hand in view: pointers anchor to a guide frame in the middle of the screen
+  const fw = Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * 0.44, f = $("rFrame");
+  f.style.cssText = `left:${cx - fw / 2}px;top:${cy - fh / 2}px;width:${fw}px;height:${fh}px`;
+  placeInfo((fx, fy) => [cx + fx * fw, cy + fy * fh], [cx - fw / 2, cx + fw / 2, cy - fh / 2, cy + fh / 2], realId ? 1 : 0);
+}
+function setReal(on) {
+  realMode = on; realId = null; document.body.classList.toggle("real", on);
+  $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
+  $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
+  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Scanning… show the label's barcode", false); loadScanner(); }
+  else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
+  try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {}
+}
+$("mAr").addEventListener("click", () => realMode && setReal(false));
+$("mReal").addEventListener("click", () => { if (!realMode) { setReal(true); toast("Hold your slab up with the label facing the camera"); } else if (realId) setReal(true); });
+$("realPick").addEventListener("click", () => openVault(true));
+function loadScanner() {
+  if (scanLoading) return scanLoading;
+  return (scanLoading = (async () => {
+    if ("BarcodeDetector" in window) { try { const f = await BarcodeDetector.getSupportedFormats(); if (f.includes("code_128")) { bd = new BarcodeDetector({ formats: ["code_128", "code_39", "qr_code", "data_matrix"].filter((x) => f.includes(x)) }); return; } } catch (e) {} }
+    await new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = "https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js"; sc.onload = res; sc.onerror = rej; document.head.append(sc); }).catch(() => {});
+    const Z = window.ZXing; if (!Z) { if (realMode) setRealText("Scanner offline · tap Choose", false); return; }
+    const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.CODE_128, Z.BarcodeFormat.CODE_39, Z.BarcodeFormat.QR_CODE]); hints.set(Z.DecodeHintType.TRY_HARDER, true);
+    const r = new Z.MultiFormatReader(); r.setHints(hints); zx = { Z, r };
+  })());
+}
+async function scanTick(now) {
+  if (!realMode || realId || scanBusy || now - scanT < 600 || video.readyState < 2 || (!bd && !zx)) return;
+  scanT = now; scanBusy = true;
+  try {
+    const vw = video.videoWidth, vh = video.videoHeight; if (!vw) return;
+    // the middle of the frame at full resolution: the label's barcode is small, so don't shrink it
+    const cw = Math.min(vw, Math.max(640, vw * 0.8)), ch = Math.min(vh, Math.max(480, vh * 0.8)), k = Math.min(1, 1280 / cw);
+    scanCv.width = cw * k | 0; scanCv.height = ch * k | 0;
+    const g = scanCv.getContext("2d", { willReadFrequently: true }); g.drawImage(video, (vw - cw) / 2, (vh - ch) / 2, cw, ch, 0, 0, scanCv.width, scanCv.height);
+    let txt = null;
+    if (bd) { const r = await bd.detect(scanCv); if (r.length) txt = r.map((x) => x.rawValue).join(" "); }
+    else { try { txt = zx.r.decode(new zx.Z.BinaryBitmap(new zx.Z.HybridBinarizer(new zx.Z.HTMLCanvasElementLuminanceSource(scanCv)))).getText(); } catch (e) { /* no code in this frame */ } }
+    if (txt && realMode && !realId) onCode(txt);
+  } catch (e) {} finally { scanBusy = false; }
+}
+const certOf = (s) => String((s.info && s.info.cert) || s.cert || "").replace(/\D/g, "");
+function onCode(txt) {
+  const nums = (String(txt).match(/\d{6,}/g) || []).sort((a, b) => b.length - a.length); if (!nums.length) return;
+  const hit = slabs.find((s) => { const c = certOf(s); return c.length >= 6 && nums.some((n) => n.includes(c) || (n.length >= 7 && c.includes(n))); });
+  if (hit) { selectSlab(hit.id); foundReal(hit, "scan"); return; }
+  const n = nums[0], tmp = { id: "cert-" + n, name: "Slab · cert " + n, builtin: true, info: { grader: "", grade: "", cert: n, pop: [], sales: [], source: "label scan",
+    note: "This slab isn't in your vault yet. Check the cert, then add it with photos to get its value, sales and history.",
+    links: [["Verify on PSA", "https://www.psacard.com/cert/" + n], ["Verify on CGC", "https://www.cgccards.com/certlookup/" + n + "/"]], addCert: n } };
+  realId = tmp.id; renderInfo(tmp); infoTab = "value"; drawDetail(); setRealText("Cert " + n + " · not in your vault yet", true);
+  try { if (navigator.vibrate) navigator.vibrate([20, 40, 20]); } catch (e) {}
+}
+if (location.hostname === "localhost") window.__cvScan = onCode;   // local testing only
+function foundReal(s, how) {
+  realId = s.id; const d = s.info || {};
+  const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Matched " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
+  if (!coOn) setPointers(true, true);
+  try { if (navigator.vibrate) navigator.vibrate(how === "scan" ? [25, 40, 25] : 12); } catch (e) {}
+}
+// No back photo? Make a back from the front: same case, a label panel with the grade and cert, a plain card back
+async function autoBack(file, name, cert) {
+  const bm = await createImageBitmap(file), k = Math.min(1, 1100 / bm.height), w = Math.round(bm.width * k), h = Math.round(bm.height * k);
+  const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d");
+  g.filter = "blur(18px) saturate(.6) brightness(.8)"; g.save(); g.translate(w, 0); g.scale(-1, 1); g.drawImage(bm, 0, 0, w, h); g.restore(); g.filter = "none";
+  g.fillStyle = "rgba(10,12,16,.35)"; g.fillRect(0, 0, w, h);
+  const rr = (x, y, ww, hh, r) => { g.beginPath(); g.roundRect ? g.roundRect(x, y, ww, hh, r) : g.rect(x, y, ww, hh); };
+  g.strokeStyle = "rgba(235,242,252,.55)"; g.lineWidth = Math.max(3, w * 0.012); rr(w * 0.03, h * 0.02, w * 0.94, h * 0.96, w * 0.04); g.stroke();
+  const lx = w * 0.08, ly = h * 0.045, lw = w * 0.84, lh = h * 0.15, lg = g.createLinearGradient(lx, ly, lx + lw, ly + lh);
+  ["#e9edf3", "#c7d3e3", "#f4f0e2", "#cfd9e6", "#eef1f5"].forEach((col, i) => lg.addColorStop(i / 4, col)); g.fillStyle = lg; rr(lx, ly, lw, lh, w * 0.015); g.fill();
+  g.fillStyle = "#1a1d24"; g.textAlign = "center"; const gm = String(name).match(/\b(PSA|CGC|BGS|SGC|TAG|ACE)\s*(pristine\s*)?(10|[1-9](\.5)?|authentic)?\b/i);
+  g.font = `800 ${Math.round(lh * 0.3)}px Manrope, sans-serif`; g.fillText(gm ? (gm[1].toUpperCase() + " " + (gm[2] ? "Pristine " : "") + (gm[3] || "")).trim() : "GRADED", w / 2, ly + lh * 0.45);
+  g.font = `600 ${Math.round(lh * 0.17)}px "JetBrains Mono", monospace`; g.fillText(cert ? "CERT " + cert : String(name).slice(0, 34), w / 2, ly + lh * 0.75);
+  const cx = w * 0.1, cy = h * 0.235, cw = w * 0.8, ch = h * 0.71, cg = g.createRadialGradient(w / 2, cy + ch / 2, 10, w / 2, cy + ch / 2, ch * 0.7);
+  cg.addColorStop(0, "#2e4fa8"); cg.addColorStop(0.55, "#1b2f6e"); cg.addColorStop(1, "#0d173a"); g.fillStyle = cg; rr(cx, cy, cw, ch, w * 0.03); g.fill();
+  g.save(); rr(cx, cy, cw, ch, w * 0.03); g.clip(); g.strokeStyle = "rgba(160,190,255,.12)"; g.lineWidth = 2;
+  for (let r = 20; r < ch; r += 26) { g.beginPath(); g.ellipse(w / 2, cy + ch / 2, r * 0.8, r, 0, 0, Math.PI * 2); g.stroke(); } g.restore();
+  g.strokeStyle = "#d9b44a"; g.lineWidth = Math.max(4, w * 0.016); rr(cx + w * 0.02, cy + w * 0.02, cw - w * 0.04, ch - w * 0.04, w * 0.02); g.stroke();
+  g.fillStyle = "rgba(233,238,246,.5)"; g.font = `700 ${Math.round(w * 0.03)}px Manrope, sans-serif`; g.fillText("AUTO BACK · add a photo to replace", w / 2, h * 0.975);
+  return await new Promise((res) => c.toBlob(res, "image/jpeg", 0.86));
+}
 /* ---------- Callouts: pointers from the slab (value, last sale, population, history). Tap the screen to hide them ---------- */
 const info = $("info"), link = $("link"); let coOn = true, infoFor = null, infoTab = null, infoData = null, infoSlab = null, chips = [];
 try { coOn = localStorage.getItem("cvar.info") !== "0"; } catch (e) {}
@@ -647,6 +821,9 @@ function drawDetail() {
     else if (est) { body.append(el("div", "big", money(est.v))); const r = el("div", "rng", "Range " + money(est.lo) + " – " + money(est.hi)); const cf = el("span", "conf"); for (let i = 0; i < 3; i++) cf.append(el("b", i < est.conf ? "on" : "")); r.append(cf); body.append(r); }
     else body.append(el("div", "empty", sales.length ? "No sales in this grade yet, so no estimate." : "No public sales yet, so no estimate."));
     if (data.market && data.market.note) body.append(el("div", "note", data.market.note));
+    if (data.note && !mk && !est) body.append(el("div", "note", data.note));
+    (data.links || []).forEach(([t, u]) => { const a = el("a", "lk"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.append(el("span", "", t), el("span", "", "↗")); body.append(a); });
+    if (data.addCert) { const b = el("button", "lk", "ADD TO MY VAULT"); b.type = "button"; b.addEventListener("click", () => openAdd(data.addCert)); body.append(b); }
     const last = sales.filter((x) => !String(x.g).includes("·"))[0], lastMine = sales.find((x) => closeness(x.g, data) === 0);
     if (last) { const row = el("div", "row2");
       const c1 = el("div", "cell"); c1.append(el("span", "k", "Last sale"), el("b", "", money(last.usd)), el("small", "", last.g + " · " + nice(last.d))); row.append(c1);
@@ -764,7 +941,7 @@ $("infoBtn").addEventListener("click", () => setPointers(!coOn));
 let cvIndex = null;
 async function autoResearch(s) {
   const gm = String(s.name).match(/\b(PSA|CGC|BGS|SGC|TAG|ACE)\s*(pristine\s*)?(10|[1-9](\.5)?|authentic)\b/i);
-  const found = { grader: gm ? gm[1].toUpperCase() : "", grade: gm ? (gm[2] ? "Pristine " : "") + gm[3].replace(/^a/, "A") : "", pop: [], sales: [] };
+  const found = { grader: gm ? gm[1].toUpperCase() : "", grade: gm ? (gm[2] ? "Pristine " : "") + gm[3].replace(/^a/, "A") : "", cert: s.cert || "", pop: [], sales: [] };
   try {
     if (!cvIndex) { const j = await (await fetch("https://cardvolume.com/api/v1/cards.json")).json(); cvIndex = Array.isArray(j) ? j : j.cards || j.items || j.data || []; }
     const words = (t) => String(t).toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !/^(psa|cgc|bgs|sgc|tag|ace|pristine|gem|mint|mt|nm|holo|pokemon|card|\d+)$/.test(w));
@@ -776,8 +953,8 @@ async function autoResearch(s) {
   if (infoFor === s.id) renderInfo(s);
   return !!found.cv;
 }
-function closeSheets() { $("slabSheet").hidden = $("addSheet").hidden = $("scrim").hidden = true; }
-$("slabsBtn").addEventListener("click", () => { renderList(); $("slabSheet").hidden = false; $("scrim").hidden = false; });
+function closeSheets() { $("vault").hidden = $("addSheet").hidden = $("scrim").hidden = true; vaultPick = false; }
+$("slabsBtn").addEventListener("click", () => openVault(false));
 $("scrim").addEventListener("click", closeSheets);
 (async () => {
   try { const mine = await store.all(); mine.sort((a, b) => a.created - b.created); slabs = [...BUILTIN, ...mine]; } catch (e) { /* private mode: built-in only */ }
@@ -791,11 +968,14 @@ function setPick(input, img, assign) {
   $(input).addEventListener("change", () => { const f = $(input).files[0]; if (!f) return; assign(f); const im = $(img); im.src = URL.createObjectURL(f); im.hidden = false; $("addSave").disabled = !addFront; });
 }
 setPick("aFront", "aFrontPrev", (f) => (addFront = f)); setPick("aBack", "aBackPrev", (f) => (addBack = f));
-$("addOpen").addEventListener("click", () => {
-  addFront = addBack = null; ["aFrontPrev", "aBackPrev"].forEach((id) => { $(id).hidden = true; $(id).removeAttribute("src"); });
-  $("aFront").value = $("aBack").value = $("aName").value = ""; $("addSave").disabled = true;
-  $("slabSheet").hidden = true; $("addSheet").hidden = false; $("scrim").hidden = false;
+$("aFront").addEventListener("change", () => {   // picked front and back together: the second photo is the back
+  const fs = $("aFront").files; if (fs.length < 2) return; addBack = fs[1]; const im = $("aBackPrev"); im.src = URL.createObjectURL(fs[1]); im.hidden = false;
 });
+function openAdd(cert) {
+  addFront = addBack = null; ["aFrontPrev", "aBackPrev"].forEach((id) => { $(id).hidden = true; $(id).removeAttribute("src"); });
+  $("aFront").value = $("aBack").value = $("aName").value = ""; $("aCert").value = cert || ""; $("addSave").disabled = true;
+  $("vault").hidden = true; info.hidden = true; $("addSheet").hidden = false; $("scrim").hidden = false;
+}
 $("addCancel").addEventListener("click", closeSheets);
 async function shrink(file, maxH) {
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
@@ -806,7 +986,10 @@ async function shrink(file, maxH) {
 $("addSave").addEventListener("click", async () => {
   if (!addFront) return; const btn = $("addSave"); btn.disabled = true; btn.textContent = "Saving…";
   try {
-    const s = { id: "s" + Date.now(), name: $("aName").value.trim() || "My slab", front: await shrink(addFront, 1100), back: addBack ? await shrink(addBack, 1100) : null, created: Date.now() };
+    const name = $("aName").value.trim() || "My slab", cert = $("aCert").value.replace(/\D/g, "");
+    let back = addBack ? await shrink(addBack, 1100) : null, auto = false;
+    if (!back) { try { back = await autoBack(addFront, name, cert); auto = !!back; } catch (e) { back = null; } }
+    const s = { id: "s" + Date.now(), name, cert, autoBack: auto, front: await shrink(addFront, 1100), back, created: Date.now() };
     try { await store.put(s); } catch (e) { toast("Added for now (this browser can't save it)"); }
     slabs.push(s); closeSheets(); selectSlab(s.id); toast("Added. Scanning for sales and history…"); autoResearch(s).then((ok) => toast(ok ? "Found it. Market data loaded" : "Added. No public sales found yet"));
   } finally { btn.disabled = false; btn.textContent = "Add slab"; }
@@ -1068,7 +1251,7 @@ function loop(now) {
   slab.scale.setScalar(Math.max(1, cur.size * (0.55 + 0.45 * cur.vis)));
   glow.position.set(cur.pos.x, cur.pos.y - cur.size * 0.05, -2500); glow.scale.setScalar(cur.size * 1.7);
   glow.material.opacity = 0.55 * cur.vis;
-  if (mode === "hand") { slab.visible = false; drawPinned(onHand); } else quad.visible = false;
+  if (mode === "hand") { slab.visible = false; drawPinned(onHand); if (realMode) scanTick(now); } else quad.visible = false;
   frontMat.uniforms.time.value = backMat.uniforms.time.value = t;
   renderer.render(scene, cam3);
 }
