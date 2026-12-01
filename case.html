@@ -396,6 +396,7 @@ details summary { cursor: pointer; color: var(--spot); font-weight: 600; font-si
 .wheel.open .w-item { opacity: 1; pointer-events: auto; transform: translate(var(--x), var(--y)) scale(1) rotate(var(--r)); }
 .w-item:hover, .w-item:focus-visible { box-shadow: 0 10px 26px rgba(0,0,0,.7), 0 0 0 2px #d9be86; }
 .wheel-items { touch-action: none; }
+.w-item, .w-item * { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
 .wheel-tip { z-index: 101; white-space: normal; text-align: center; width: max-content; max-width: min(340px, calc(100vw - 32px)); line-height: 1.35; }
 .wheel.stacked .w-item { transition-delay: calc(var(--k) * 12ms); }
 .wheel.stacked .w-item .w-g { display: none; }
@@ -2272,7 +2273,7 @@ function renderWheel() {
     if (wLift === g) return; if (wLift) wLift.b.classList.remove("lift"); wLift = g; if (!g) { t.hidden = true; return; }
     g.b.classList.add("lift");
     if (!g.s) { t.textContent = "Add a slab"; t.hidden = false; return; }
-    t.textContent = g.b._name + " · " + g.s.grader + " " + (g.s.grade || "") + " · tap again to show"; t.hidden = false;
+    t.textContent = g.b._name + " · " + g.s.grader + " " + (g.s.grade || "") + " · tap again to show · hold to move"; t.hidden = false;
   }
   // which card is under the finger: each card's visible strip in its row (the lifted one doesn't block the others)
   function at(x, y) {
@@ -2313,7 +2314,15 @@ function renderWheel() {
     }
     if (!d.moved && (d.was || !stacked)) { if (d.g.s) choose(d.g.s); else { setWheel(false); openAdd(); } }
   };
-  host.onpointercancel = () => { if (drag) clearTimeout(drag.hold); drag = null; renderWheel(); };
+  host.onpointercancel = () => { if (drag && drag.move) return; if (drag) clearTimeout(drag.hold); drag = null; };   // iPhone can cancel mid-hold: keep carrying the slab
+  // iPhone: no long-press menu, text selection or page scroll while you hold a slab; touches drive the move too
+  host.oncontextmenu = (e) => e.preventDefault();
+  host.querySelectorAll("img").forEach((im) => { im.draggable = false; });
+  if (!host._touch) { host._touch = true;
+    host.addEventListener("touchstart", (e) => { if (e.target.closest(".w-item")) e.preventDefault(); }, { passive: false });
+    host.addEventListener("touchmove", (e) => { e.preventDefault(); const t0 = e.touches[0]; if (t0 && host.onpointermove) host.onpointermove({ clientX: t0.clientX, clientY: t0.clientY, pointerType: "touch" }); }, { passive: false });
+    host.addEventListener("touchend", (e) => { const t0 = e.changedTouches[0]; if (t0 && host.onpointerup) host.onpointerup({ clientX: t0.clientX, clientY: t0.clientY, pointerType: "touch" }); }, { passive: false });
+  }
 }
 function renderWheelOld() {
   const host = $("wheelItems"); host.textContent = "";
