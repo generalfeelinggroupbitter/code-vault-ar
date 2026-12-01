@@ -1061,6 +1061,27 @@ async function marketFor(L) {
   } catch (e) { data.note = "Couldn't reach the sales data right now. Tap a platform below to see its latest sales."; }
   return data;
 }
+// Researched scans: checks on Alt, eBay, Goldin, Fanatics and Heritage land in scans.json (by cert, or card + grade);
+// while a scanned slab is on screen the app keeps looking, and fills the pointers the moment its research arrives
+const scanKey = (L) => L.cert ? "cert:" + L.cert : "card:" + toks(L.name).join("-") + ":" + (L.grader + "-" + L.grade).toLowerCase().replace(/\s+/g, "-");
+async function scanResearch(L) {
+  try { const j = await (await fetch("scans.json?t=" + Date.now(), { cache: "no-store" })).json(); return j[scanKey(L)] || (L.cert && Object.values(j).find((x) => x.cert === L.cert)) || null; } catch (e) { return null; }
+}
+function applyResearch(s, r) {
+  const d = s.info; d.pending = false;
+  ["sales", "pop", "popHigher", "popAsOf", "market", "live", "liveAsOf", "story", "note"].forEach((k) => { if (r[k] != null && !(Array.isArray(r[k]) && !r[k].length && d[k] && d[k].length)) d[k] = r[k]; });
+  if (r.sales) d.sales = mergeSales(r.sales, (d.sales || []).filter((x) => !r.sales.some((y) => y.d === x.d && y.usd === x.usd)));
+  d.source = r.source || "Alt · eBay · Goldin · Fanatics · Heritage"; d.asOf = r.asOf || d.asOf;
+  if (r.name) s.name = r.name;
+  if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText("Comps in · " + s.name, true); }
+}
+async function watchScan(s, L) {
+  try { localStorage.setItem("cvar.lastScan", JSON.stringify({ key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert, at: new Date().toISOString() })); } catch (e) {}
+  for (let i = 0; i < 240; i++) {   // up to 2 hours
+    const r = await scanResearch(L); if (r) { applyResearch(s, r); return; }
+    if (realId !== s.id) return; await new Promise((res) => setTimeout(res, 30000));
+  }
+}
 // a photo from the phone's camera: read the barcode and the label text
 $("camShot").addEventListener("change", async () => {
   const f = $("camShot").files[0]; resumeCam(); if (!f || snapping) return; snapping = true; snapShot = null; snapBox = null;
@@ -1105,7 +1126,7 @@ $("srGo").addEventListener("click", async () => {
     const data = await marketFor(L);
     let s;
     if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
-    else { s = { id: "scan-" + (L.cert || Date.now()), name: data.title ? titleCase(name) : titleCase(name) || "Scanned slab", builtin: true, info: data }; renderInfo(s); }
+    else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = true; renderInfo(s); watchScan(s, L); }
     if (known && known.info) known.info.links = data.links;
     snapClose(); foundReal(s, "snap", null, null); if (!known) { infoTab = null; drawDetail(); }
     // follow the slab: after a moment, learn its look from the live camera inside the frame
@@ -1268,6 +1289,7 @@ function buildCallouts() {
   const mk = data.market && data.market.text ? data.market : null;
   if (mk) list.push({ side: 1, a: [0.42, -0.3], k: mk.label || "Est. value", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
+  else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "Alt · eBay · Goldin · Fanatics · Heritage", tab: "value", cls: "gold text" });
   else if (data.links && data.links.length) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Check prices", s: "Alt · eBay · Goldin · Heritage", tab: "value", cls: "gold text" });
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
   const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards
