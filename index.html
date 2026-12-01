@@ -258,6 +258,8 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .snapres { position: absolute; z-index: 2; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); max-width: 520px; margin: 0 auto; padding: 16px; border-radius: 20px; display: grid; gap: 10px; }
 .snapres[hidden] { display: none; }
 .snapres b { font-size: 16px; } .snapres small { color: var(--muted); font-size: 12.5px; margin-top: -6px; }
+.snapres .srtip { margin-top: -4px; font-size: 11.5px; } .snapres .srtip b { font-size: 11.5px; }
+.snapv canvas.photo { object-fit: contain; }
 .srlabel { width: 100%; max-height: 90px; object-fit: contain; border-radius: 8px; background: #000; }
 .srf { display: grid; gap: 4px; font: 700 10px Michroma, sans-serif; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
 .srf input { font: 600 15px Manrope, sans-serif; color: var(--fg); background: rgba(0,0,0,.45); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; min-width: 0; }
@@ -307,13 +309,14 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 <div class="flash" id="flash"></div>
 <div class="realbar glass" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
-  <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small>
+  <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small><small class="srtip">Tip: on iPhone, tap a box and choose <b>Scan Text</b> to fill it with the camera.</small>
     <img class="srlabel" id="srLabel" alt="">
     <label class="srf">Card<input id="srName" type="text" autocomplete="off"></label>
     <div class="srrow"><label class="srf">Grader<input id="srGrader" type="text" autocomplete="off" maxlength="6"></label><label class="srf">Grade<input id="srGrade" type="text" autocomplete="off" maxlength="14"></label><label class="srf">Cert<input id="srCert" type="text" inputmode="numeric" autocomplete="off" maxlength="12"></label></div>
     <div class="row"><button class="btn ghost" id="srRetake" type="button">Retake</button><button class="btn" id="srGo" type="button">Check market</button></div></div>
   <div class="snapstat glass" id="snapStat">Analysing your photo…</div></div>
-<div class="rframe" id="rFrame" hidden><i class="lz">LABEL</i><span id="rFrameText">Fill the frame · label at the top</span></div>
+<input type="file" id="camShot" accept="image/*" capture="environment" hidden>
+<div class="rframe" id="rFrame" hidden><span id="rFrameText">Tap ◯ to photograph the label</span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
   <span>Drag the slab to where your real one sits. Pinch to resize, twist two fingers to turn it.</span>
@@ -759,7 +762,7 @@ $("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; 
 /* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
 let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
 const scanCv = document.createElement("canvas");
-function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Fill the frame · label at the top"; }
+function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ok ? "" : "Tap ◯ to photograph the label"; }
 function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
 function frameBox() {   // the guide frame: bigger while scanning so the slab fills more of the camera picture
   const big = !realId, fw = big ? Math.min(W * 0.64, H * 0.52 * 0.62) : Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * (big ? 0.46 : 0.44);
@@ -776,7 +779,7 @@ function setReal(on) {
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
   if (stream && camHi !== on) startCamera().catch(() => {});
-  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Label in the dashed box, then tap ◯", false); loadScanner(); }
+  if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Tap ◯ to photograph the label", false); loadScanner(); }
   else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
   try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {}
 }
@@ -928,27 +931,34 @@ const GW = { "GEM MT": "10", "GEM MINT": "10", "PRISTINE": "10", "PERFECT": "10"
 function parseLabel(raw) {
   const U = String(raw).toUpperCase().replace(/[|_~«»“”"‘’`]/g, " ").replace(/[ \t]+/g, " ");
   const flat = U.replace(/\s+/g, " ").trim();
-  const grader = /\bCGC\b|CERTIFIED GUARANTY/.test(flat) ? "CGC" : /BECKETT|\bBGS\b/.test(flat) ? "BGS" : /\bSGC\b/.test(flat) ? "SGC" : /\bTAG\b/.test(flat) ? "TAG" : /\bACE\b/.test(flat) ? "ACE" : "PSA";
-  const certs = (flat.match(/\b\d{7,10}\b/g) || []).sort((a, b) => b.length - a.length), cert = certs[0] || "";
+    const certs = (flat.match(/\b\d{7,10}\b/g) || []).sort((a, b) => b.length - a.length), cert = certs[0] || "";
+  const grader = /\bCGC\b|CERTIFIED GUARANTY/.test(flat) ? "CGC" : /BECKETT|\bBGS\b/.test(flat) ? "BGS" : /\bSGC\b/.test(flat) ? "SGC" : /\bTAG\b/.test(flat) ? "TAG" : /\bACE\b/.test(flat) ? "ACE"
+    : cert.length === 10 || /POK[EÉ]MON \(\d{4}\)/.test(flat) ? "CGC" : "PSA";   // CGC certs are 10 digits and its labels print "Pokémon (year)"
   const year = (flat.match(/\b(199\d|20[0-3]\d)\b/) || [])[1] || "";
   const num = (flat.match(/#\s?([A-Z]{0,4}\d{1,4}[A-Z]?)\b/) || flat.match(/\b(\d{1,3})\s?\/\s?\d{2,3}\b/) || flat.match(/\b(\d{3}\/[A-Z]{1,3}-P|SM\d+|SWSH\d+|XY\d+|BW\d+)\b/) || [])[1] || "";
-  let grade = "", m;
-  const gwRe = /(PRISTINE|PERFECT|GEM\s?-?\s?MI?N?T|MINT|NM\s?-?\s?MT\+?|NM\+?|EX\s?-?\s?MT|VG\s?-?\s?EX|EX|VG|GOOD|FAIR|POOR)\s?\+?\s?(10|[1-9](?:\.5)?)\b(?!\s?\/)/;
-  if ((m = flat.match(gwRe))) grade = (/PRISTINE/.test(m[1]) && grader !== "PSA" ? "Pristine " : "") + m[2];
-  else if (/\bAUTHENTIC\b|\bAUTH\b/.test(flat)) grade = "Authentic";
-  else {
-    const w = flat.match(/(GEM\s?MT|GEM\s?MINT|PRISTINE|NM-MT|NM|EX-MT|MINT|VG-EX|EX|VG)\b/);
-    // a lone grade on its own line, as PSA prints it under the grade word
-    const lone = U.split(/\n/).map((l) => l.trim()).filter((l) => /^(10|[1-9](\.5)?)$/.test(l));
-    grade = lone.length ? lone[lone.length - 1] : w ? GW[w[1].replace(/\s/g, " ").replace("GEM MINT", "GEM MT")] || "" : "";
-  }
-  if (/\bAUTHENTIC\b|\bAU\b/.test(flat) && !/\d/.test(grade)) grade = "Authentic";
-  const stop = new Set(["POKEMON", "POKÉMON", "P.M.", "PM", "CARD", "GAME", "THE", "AND", "OF", "PSA", "CGC", "BGS", "SGC", "TAG", "GEM", "MT", "MINT", "NM", "EX", "VG", "NM-MT", "EX-MT", "VG-EX", "PRISTINE", "AUTHENTIC", "CERTIFIED", "GUARANTY", "COMPANY", "BECKETT", "GRADING", "SERVICES", "SUBGRADES", "CENTERING", "CORNERS", "EDGES", "SURFACE", "AU", "AUTH", "HOLO", "REV.FOIL", "FA", "TCG"]);
-  const words = flat.replace(/[^A-Z0-9É\-\/ ]/g, " ").split(/\s+/).filter((x) => x.length > 1 && !stop.has(x) && !/^\d+$/.test(x) && x !== cert && !/^\d{1,3}\/\d{2,3}$/.test(x));
+  // the grade: the verbal grade sets the number (EX/NM is 6, NM-MT is 8 ...); a printed number is used when it agrees
+  const VG = [[/PRISTINE|PERFECT|GEM\s?-?\s?MI?N?T/, 10], [/NM\s?[-\/]\s?MI?N?T\s?\+/, 8.5], [/NM\s?[-\/]\s?MI?N?T/, 8], [/\bMINT\s?\+/, 9.5], [/\bMINT\b/, 9], [/EX\s?[-\/]\s?(MT|NM)\s?\+/, 6.5], [/EX\s?[-\/]\s?(MT|NM)/, 6],
+    [/\bNM\s?\+/, 7.5], [/\bNM\b/, 7], [/VG\s?[-\/]\s?EX\s?\+/, 4.5], [/VG\s?[-\/]\s?EX/, 4], [/\bEX\s?\+/, 5.5], [/\bEX\b(?!\s?-?HOLO)/, 5], [/\bVG\b/, 3], [/\bGOOD\b/, 2], [/\bFAIR\b/, 1.5], [/\bPOOR\b/, 1]];
+  let V = null; for (const [re, v] of VG) if (re.test(flat)) { V = v; break; }
+  const cands = []; let m; const after = /(PRISTINE|PERFECT|GEM\s?-?\s?MI?N?T|MINT|NM\s?[-\/]?\s?MI?N?T|NM|EX\s?[-\/]\s?(?:MT|NM)|VG\s?[-\/]\s?EX|EX|VG|GOOD|FAIR|POOR)\s?\+?\s?(10|[1-9](?:\.5)?)\b(?!\s?\/)/g;
+  while ((m = after.exec(flat))) cands.push(+m[2]);
+  U.split(/\n/).map((l) => l.replace(/[|\[\](){}]/g, " ").trim()).forEach((l) => { if (/^(10|[1-9](\.5)?)$/.test(l)) cands.push(+l); });
+  let g = cands.find((n) => V != null && Math.abs(n - V) <= 0.5);
+  if (g == null) g = V != null ? V : cands.length ? cands[0] : null;
+  let grade = g == null ? "" : String(g);
+  if (grade && /PRISTINE/.test(flat) && grader !== "PSA") grade = "Pristine " + grade;
+  if (/\bAUTHENTIC\b|\bAUTH\b|\bALTERED\b/.test(flat) && (V == null || !cands.length)) grade = /ALTERED/.test(flat) ? "Altered" : "Authentic";
+  const stop = new Set(["POKEMON", "POKÉMON", "P.M.", "PM", "CARD", "GAME", "THE", "AND", "OF", "PSA", "CGC", "BGS", "SGC", "TAG", "GEM", "MT", "MINT", "NM", "EX", "VG", "NM-MT", "EX-MT", "VG-EX", "EX/NM", "NM/MINT", "VG/EX", "PRISTINE", "AUTHENTIC", "CERTIFIED", "GUARANTY", "COMPANY", "BECKETT", "GRADING", "SERVICES", "SUBGRADES", "CENTERING", "CORNERS", "EDGES", "SURFACE", "AU", "AUTH", "HOLO", "REV.FOIL", "FA", "TCG"]);
+  // the card's name lines: stop at the cert line (below it is the card, not the label) and skip barcode noise
+  const lines = []; for (const ln of U.split(/\n/)) { if (cert && ln.includes(cert)) break; const tk = ln.replace(/[^A-Z0-9É\-\/ ]/g, " ").split(/\s+/).filter(Boolean); if (!tk.length) continue; if (tk.filter((x) => /[A-ZÉ]{3,}|\d|\./.test(x)).length * 2 < tk.length) continue; lines.push(tk.join(" ")); }
+  const words = lines.join(" ").split(/\s+/).filter((x) => (x.length > 2 || /^(EX|GX|NO|JR|ST)$/.test(x) || /\d/.test(x)) && !stop.has(x) && !/^\d+$/.test(x) && x !== cert && !/^\d{1,3}\/\d{2,3}$/.test(x));
   const name = words.join(" ").replace(/-HOLO\b/g, "").replace(/\s+/g, " ").trim();
   return { grader, grade, cert, year, num, name, words, text: flat };
 }
 
+
+// how complete a reading is, to pick the better of two passes
+const labelScore = (L) => (L.grade ? 3 : 0) + (L.cert ? 3 : 0) + (L.year ? 1 : 0) + (L.num ? 1 : 0) + Math.min(5, L.words.filter((w) => /^[A-ZÉ]{4,}$/.test(w)).length) - L.words.filter((w) => /^[A-Z]{3}$/.test(w) && !/[AEIOU]/.test(w)).length;
 // Snap & Check: freeze a sharp photo, read the label (barcode + text), look the card up in public sales data, then follow the slab live
 let snapping = false, snapShot = null, snapBox = null, ocrW = null;
 const loadJS = (src) => new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = src; sc.onload = res; sc.onerror = rej; document.head.append(sc); });
@@ -956,10 +966,20 @@ async function readCode(cv) {
   if (bd) { try { const r = await bd.detect(cv); return r.length ? r.map((x) => x.rawValue).join(" ") : null; } catch (e) { return null; } }
   if (!zx) return null; try { return zx.r.decode(new zx.Z.BinaryBitmap(new zx.Z.HybridBinarizer(new zx.Z.HTMLCanvasElementLuminanceSource(cv)))).getText(); } catch (e) { return null; }
 }
-async function readText(cv) {
+async function readText(cv, psm) {
   if (!window.Tesseract) await loadJS("https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js");
   if (!ocrW) ocrW = await window.Tesseract.createWorker("eng");
+  await ocrW.setParameters({ tessedit_pageseg_mode: String(psm || 6) });
   const r = await ocrW.recognize(cv); return (r && r.data && r.data.text) || "";
+}
+async function bestReading(cvs, status) {   // read each crop as one block and as a page; keep the most complete label
+  let best = null, bs = -99, i = 0;
+  for (const [cv, psms] of cvs) for (const psm of psms) {
+    status && status(++i); let t = ""; try { t = await readText(cv, psm); } catch (e) { continue; }
+    const L = parseLabel(t), sc = labelScore(L); if (sc > bs) { bs = sc; best = L; }
+    if (bs >= 12) return best;
+  }
+  return best || parseLabel("");
 }
 function cropOf(src, x, y, w, h, outW, ink) {   // a crop, enlarged; ink: greyscale with stretched contrast, which text reading likes
   const c = document.createElement("canvas"), k = outW / w; c.width = Math.max(1, outW | 0); c.height = Math.max(1, h * k | 0);
@@ -1041,26 +1061,61 @@ async function marketFor(L) {
   } catch (e) { data.note = "Couldn't reach the sales data right now. Tap a platform below to see its latest sales."; }
   return data;
 }
+// a photo from the phone's camera: read the barcode and the label text
+$("camShot").addEventListener("change", async () => {
+  const f = $("camShot").files[0]; resumeCam(); if (!f || snapping) return; snapping = true; snapShot = null; snapBox = null;
+  const sv = $("snapV"); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Opening your photo…";
+  try {
+    const url = URL.createObjectURL(f), im = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = url; });
+    const k = Math.min(1, 2600 / Math.max(im.naturalWidth, im.naturalHeight)), pw = Math.round(im.naturalWidth * k), ph = Math.round(im.naturalHeight * k);
+    const photo = document.createElement("canvas"); photo.width = pw; photo.height = ph; photo.className = "photo"; photo.getContext("2d").drawImage(im, 0, 0, pw, ph); URL.revokeObjectURL(url);
+    sv.prepend(photo);
+    $("snapStat").textContent = "Reading the barcode…"; loadScanner(); await scanLoading; await pause();
+    const top = cropOf(photo, 0, 0, pw, ph * 0.34, Math.min(2000, pw * 1.4), false);
+    let code = await readCode(photo); if (!code) code = await readCode(top);
+    const tall = ph > pw * 1.15;   // a whole slab in the photo: the label is its top part; a close-up of the label: use it all
+    const crops = tall ? [[cropOf(photo, 0, 0, pw, ph * 0.34, 1800, true), [6, 3]], [cropOf(photo, 0, 0, pw, ph, 1800, true), [6]]] : [[cropOf(photo, 0, 0, pw, ph, 2000, true), [6, 3]], [cropOf(photo, 0, 0, pw, ph * 0.5, 1800, true), [6]]];
+    const L = await bestReading(crops, (i) => { $("snapStat").textContent = ocrW ? "Reading the label… " + i + "/3" : "Loading the label reader (first time only)…"; });
+    const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];
+    if (!snapping) return;
+    showReading(L, tall ? top : photo);
+  } catch (e) { snapClose(); toast("Couldn't open that photo. Try again"); }
+});
+function showReading(L, preview) {
+  $("snapV").classList.add("done"); $("snapStat").hidden = true; $("srLabel").src = preview.toDataURL("image/jpeg", 0.8);
+  const known = slabs.find((x) => { const c = certOf(x); return L.cert && c && c === L.cert; });
+  $("srName").value = known ? known.name : titleCase(L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
+  $("srGrade").value = known && known.info ? known.info.grade : L.grade; $("srCert").value = L.cert || "";
+  const ok = L.name || L.cert; $("srTitle").textContent = ok ? "Read from the label" : "Couldn't read the label";
+  $("srSub").textContent = ok ? "Fix anything it misread, then check the market." : "Retake closer to the label, or type the card and grade below.";
+  $("snapRes").hidden = false; snapping = "ready";
+}
+function resumeCam() {   // coming back from the phone's camera: make sure the live view is running again
+  setTimeout(() => { const tr = stream && stream.getVideoTracks()[0]; if (!tr || tr.readyState === "ended") startCamera().catch(() => {}); else if (video.paused) video.play().catch(() => {}); }, 300);
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden && stream) resumeCam(); });
 $("srGo").addEventListener("click", async () => {
   const btn = $("srGo"); btn.disabled = true; btn.textContent = "Checking…";
   try {
     const name = $("srName").value.trim(), L = parseLabel(name + "\n" + $("srGrader").value + " " + $("srGrade").value);
     Object.assign(L, { name: name.toUpperCase(), grader: $("srGrader").value.trim().toUpperCase() || "PSA", grade: $("srGrade").value.trim(), cert: $("srCert").value.replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
     const known = L.cert && slabs.find((x) => certOf(x) === L.cert);
-    const data = await marketFor(L), shot = snapShot, b = snapBox;
+    const data = await marketFor(L);
     let s;
     if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
     else { s = { id: "scan-" + (L.cert || Date.now()), name: data.title ? titleCase(name) : titleCase(name) || "Scanned slab", builtin: true, info: data }; renderInfo(s); }
     if (known && known.info) known.info.links = data.links;
-    // follow the slab using the photo you just took as its look
-    let tpl = null; try { const mk = (tw, th) => { fCv.width = tw; fCv.height = th; fCtx.drawImage(shot, b.x, b.y, b.w, b.h, 0, 0, tw, th); const o = new Float32Array(tw * th * 3); feats(fCtx.getImageData(0, 0, tw, th).data, tw, 0, 0, tw, th, o); return o; }; tpl = { a: mk(12, 20), b: mk(24, 40) }; } catch (e) {}
-    snapClose(); foundReal(s, "snap", { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl);
-    if (!known) { infoTab = null; drawDetail(); }
+    snapClose(); foundReal(s, "snap", null, null); if (!known) { infoTab = null; drawDetail(); }
+    // follow the slab: after a moment, learn its look from the live camera inside the frame
+    setRealText("Hold your slab in the frame…", false);
+    setTimeout(() => { if (realId !== s.id || !video.videoWidth) return; const b = videoBox(); let tpl = null;
+      try { const mk = (tw, th) => { fCv.width = tw; fCv.height = th; fCtx.drawImage(video, b.x, b.y, b.w, b.h, 0, 0, tw, th); const o = new Float32Array(tw * th * 3); feats(fCtx.getImageData(0, 0, tw, th).data, tw, 0, 0, tw, th, o); return o; }; tpl = { a: mk(12, 20), b: mk(24, 40) }; } catch (e) {}
+      startTrack(s, { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl); foundReal(s, "snap", { cx: b.x + b.w / 2, cy: b.y + b.h / 2, h: b.h }, tpl); }, 1300);
   } finally { btn.disabled = false; btn.textContent = "Check market"; }
 });
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost") { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost") { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
@@ -1619,7 +1674,7 @@ $("camBtn").addEventListener("click", async () => {
   try { await startCamera(); } catch (e) { facing = facing === "environment" ? "user" : "environment"; await startCamera().catch(() => {}); toast("Couldn't switch camera"); }
 });
 $("snapBtn").addEventListener("click", async () => {
-  if (realMode) { snapCheck(); return; }
+  if (realMode) { $("camShot").value = ""; $("camShot").click(); return; }
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
   const cw = canvas.width, ch = canvas.height, kk = cw / W, out = document.createElement("canvas"); out.width = cw; out.height = ch;
   const g = out.getContext("2d"), vw = video.videoWidth, vh = video.videoHeight, s = Math.max(W / vw, H / vh) * kk;
