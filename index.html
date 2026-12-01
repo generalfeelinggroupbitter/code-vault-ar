@@ -168,6 +168,7 @@ body.fitting .bottom, body.fitting #pill { display: none; }
 .info li { display: grid; grid-template-columns: 1fr auto; gap: 0 6px; padding: 4px 0 5px; border-bottom: 1px solid rgba(94,242,255,.1); font-size: 10.5px; }
 .info li b { font-size: 12px; color: #fff; } .info li small { grid-column: 1 / -1; font-size: 9px; color: rgba(223,249,255,.5); }
 .info li.me span, .info li.me b { color: var(--g); }
+.info li a.src { color: rgba(94,242,255,.85); text-decoration: none; }
 .info .tl li { grid-template-columns: 10px 1fr; gap: 0 8px; border: 0; padding: 0 0 8px; position: relative; }
 .info .tl li::before { content: ""; width: 7px; height: 7px; margin-top: 3px; border: 1px solid var(--c); transform: rotate(45deg); box-shadow: 0 0 6px var(--c); }
 .info .tl li::after { content: ""; position: absolute; left: 4px; top: 12px; bottom: 0; width: 1px; background: rgba(94,242,255,.3); } .info .tl li:last-child::after { display: none; }
@@ -1056,32 +1057,6 @@ async function cvFind(L) {
   }
   return bs >= 2 ? best : null;
 }
-// Instant prices: PokemonPriceTracker through the scan inbox (graded eBay & Fanatics sales per grade, plus raw TCGplayer price)
-const gradeLabel = (k) => { const m = String(k).match(/^([a-z]+)(\d+)(?:_(\d))?$/i); return m ? m[1].toUpperCase() + " " + m[2] + (m[3] ? "." + m[3] : "") : k; };
-async function pptLookup(L) {
-  if (!SCAN_INBOX) return null;
-  const jp = /\bJAPANESE\b|\bJPN\b|\bJP\b/.test(L.text || ""), lang = jp ? "&lang=japanese" : "", lt = new Set(toks(L.name + " " + (L.text || "")));
-  const get = (qs) => fetch(SCAN_INBOX + "/price?" + qs + lang).then((r) => r.json()).catch(() => null);
-  // 1) work out which card the label is (the matcher is built for listing titles, which read like slab labels)
-  const title = [L.year, jp ? "Pokemon Japanese" : "Pokemon", L.name, L.num ? "#" + L.num : "", L.grader, L.grade].filter(Boolean).join(" ");
-  const p = await get("via=parse&q=" + encodeURIComponent(title)), parsed = p && p.data && p.data.data;
-  const num = String(L.num || "").replace(/^0+/, "").toLowerCase();
-  const score = (c) => { const nm = toks(c.name || ""), cn = String(c.cardNumber || "").toLowerCase().split("/")[0].replace(/^0+/, "");
-    let sc = 0; if (num && cn && cn === num) sc += 3; if (nm.length && nm.every((w) => lt.has(w))) sc += 2; sc += 0.5 * toks(c.setName || "").filter((w) => lt.has(w)).length; return sc; };
-  let cands = ((parsed && parsed.matches) || []).map((c) => [c, score(c)]).sort((a, b) => b[1] - a[1]);
-  const nameGuess = cands.length && cands[0][1] >= 2 ? cands[0][0].name : (parsed && parsed.parsed && parsed.parsed.cardName) || L.name.split(/\s+/).slice(0, 2).join(" ");
-  // 2) its graded sales, by searching that card
-  const r = await get("limit=4&q=" + encodeURIComponent(String(nameGuess).replace(/\s*-\s*\d+\/\d+$/, "").slice(0, 60)) + (cands.length && cands[0][1] >= 2 && cands[0][0].setName ? "&set=" + encodeURIComponent(cands[0][0].setName) : ""));
-  const list = ((r && r.data && r.data.data) || []).map((c) => [c, score(c)]).sort((a, b) => b[1] - a[1]);
-  const best = list[0]; if (!best || best[1] < 2.5) return null;   // not sure it's the same card: better no number than a wrong one
-  const c = best[0], g = (L.grader + " " + L.grade).trim().toLowerCase(), byG = (c.ebay && c.ebay.salesByGrade) || {};
-  const grades = Object.entries(byG).map(([k, v]) => ({ g: gradeLabel(k), median: v.medianPrice, avg: v.averagePrice, min: v.minPrice, max: v.maxPrice, n: v.count, last: v.lastSaleDate ? String(v.lastSaleDate).slice(0, 10) : null, trend: v.marketTrend })).filter((x) => x.n);
-  if (c.prices && c.prices.market) grades.push({ g: "Raw", median: c.prices.market, n: null, raw: true });
-  grades.sort((a, b) => (a.g.toLowerCase() === g ? -1 : b.g.toLowerCase() === g ? 1 : 0) || (b.n || 0) - (a.n || 0));
-  const mine = grades.find((x) => x.g.toLowerCase() === g);
-  return { card: c.name + " · " + (c.setName || "") + (c.cardNumber ? " · " + c.cardNumber : ""), gradePrices: grades,
-    market: mine ? { label: "Market " + mine.g, text: money(mine.median), v: mine.median, sub: mine.n + " sale" + (mine.n > 1 ? "s" : "") + " · " + (mine.min !== mine.max ? money(mine.min) + "–" + money(mine.max) : "eBay/Fanatics"), basis: "Median of " + mine.n + " recent " + mine.g + " sales on eBay and Fanatics Collect (PokemonPriceTracker), matched to " + c.name + " (" + (c.setName || "") + ")." } : null };
-}
 async function marketFor(L) {
   const g = (L.grader + " " + L.grade).trim(), short = L.name.split(/\s+/).slice(0, 7).join(" "), q = [L.year, short].filter(Boolean).join(" ");
   const data = { grader: L.grader, grade: L.grade, cert: L.cert, sales: [], pop: [], source: "label scan", asOf: new Date().toISOString().slice(0, 10),
@@ -1132,6 +1107,18 @@ async function watchScan(s, L) {
     if (realId !== s.id) return; await new Promise((res) => setTimeout(res, 30000));
   }
 }
+// The inbox asks Claude to find this card's recent sales on the web (each with a link); a card is checked once, then saved for everyone
+async function claudeCheck(s, L) {
+  if (!SCAN_INBOX) return;
+  const q = new URLSearchParams({ key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert || "", year: L.year || "", num: L.num || "" });
+  for (let i = 0; i < 12 && (realId === s.id || infoFor === s.id); i++) {
+    let r = null; try { r = await (await fetch(SCAN_INBOX + "/check?" + q)).json(); } catch (e) {}
+    if (r && r.sales && r.sales.length) { applyResearch(s, { ...r, name: s.name }); s.info.title = r.name; if (r.note) s.info.note = r.note; return; }
+    if (r && r.pending) { await new Promise((res) => setTimeout(res, 12000)); continue; }
+    if (r && !r.error) { s.info.pending = false; s.info.note = "No recent sales found online for this card. " + (r.note || ""); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
+    await new Promise((res) => setTimeout(res, 20000));
+  }
+}
 // a photo from the phone's camera: read the barcode and the label text
 $("camShot").addEventListener("change", async () => {
   const f = $("camShot").files[0]; resumeCam(); if (!f || snapping) return; snapping = true; snapShot = null; snapBox = null;
@@ -1173,12 +1160,11 @@ $("srGo").addEventListener("click", async () => {
     const name = $("srName").value.trim(), L = parseLabel(name + "\n" + $("srGrader").value + " " + $("srGrade").value);
     Object.assign(L, { name: name.toUpperCase(), grader: $("srGrader").value.trim().toUpperCase() || "PSA", grade: $("srGrade").value.trim(), cert: $("srCert").value.replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
     const known = L.cert && slabs.find((x) => certOf(x) === L.cert);
-    const [data, ppt] = await Promise.all([marketFor(L), pptLookup(L).catch(() => null)]);
-    if (ppt) { data.gradePrices = ppt.gradePrices; if (ppt.market && !data.market) data.market = ppt.market; data.matched = ppt.card; data.source = "PokemonPriceTracker · live"; data.instant = true; }
+    const data = await marketFor(L);
     let s;
     if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
-    else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = !data.instant;
-      data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); if (!data.instant) watchScan(s, L); }
+    else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = !(data.sales && data.sales.length);
+      data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); claudeCheck(s, L); }
     if (known && known.info) known.info.links = data.links;
     snapClose(); foundReal(s, "snap", null, null); if (!known) { infoTab = null; drawDetail(); }
     // follow the slab: find it in the live view from your photo (or, for a close-up of the label, inside the frame)
@@ -1188,7 +1174,7 @@ $("srGo").addEventListener("click", async () => {
 });
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvShow = showReading; window.__cvPpt = pptLookup; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
@@ -1322,7 +1308,8 @@ function drawDetail() {
     if (data.gradePrices && data.gradePrices.length) { body.append(el("div", "k", "Sold prices by grade · live")); const ol = el("ol");
       data.gradePrices.forEach((x) => { const li = el("li", x.g.toLowerCase() === me ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.median)), el("small", "", x.raw ? "TCGplayer market price" : "median of " + x.n + " sales" + (x.min !== x.max ? " · " + money(x.min) + "–" + money(x.max) : "") + (x.last ? " · last " + nice(x.last) : "") + (x.trend ? " · " + x.trend : ""))); ol.append(li); }); body.append(ol);
       if (data.matched) body.append(el("div", "foot", "Matched to " + data.matched + ". Wrong card? Tap Retake.")); }
-    const row = (x) => { const li = el("li", closeness(x.g, data) === 0 ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)), el("small", "", nice(x.d) + " · " + x.v)); return li; };
+    const row = (x) => { const li = el("li", closeness(x.g, data) === 0 ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)));
+      if (x.url) { const a = el("a", "src", nice(x.d) + " · " + x.v + " ↗"); a.href = x.url; a.target = "_blank"; a.rel = "noopener"; const sm = el("small"); sm.append(a); li.append(sm); } else li.append(el("small", "", nice(x.d) + " · " + x.v)); return li; };
     const seg = el("div", "seg"); [["grade", "Nearest grade"], ["new", "Newest"]].forEach(([m, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(compMode === m)); b.addEventListener("click", () => setComp(m)); seg.append(b); }); body.append(seg);
     if (compMode === "new") { body.append(el("div", "k", "Newest sales · all grades")); const ol = el("ol"); sales.slice(0, 12).forEach((x) => ol.append(row(x))); body.append(ol); }
     else {
@@ -1344,7 +1331,7 @@ function buildCallouts() {
   const mk = data.market && data.market.text ? data.market : null;
   if (mk) list.push({ side: 1, a: [0.42, -0.3], k: mk.label || "Est. value", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
-  else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "Alt · eBay · Goldin · Fanatics · Heritage", tab: "value", cls: "gold text" });
+  else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "finding recent sales online", tab: "value", cls: "gold text" });
   else if (data.links && data.links.length) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Check prices", s: "Alt · eBay · Goldin · Heritage", tab: "value", cls: "gold text" });
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
   const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards

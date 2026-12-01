@@ -1,52 +1,95 @@
 // Code Vault scan inbox: a Cloudflare Worker (free plan).
-// The app posts each new scan here; Claude reads the queue, checks the platforms, and publishes the comps to scans.json.
-// Needs one KV namespace bound as SCANS.
+// /scan   the app records a scan (card, grade, cert)
+// /queue  the latest scans
+// /check  finds a scanned card's recent sales with Claude (web search + fetch), each sale with a link; saved, so a card is paid for once
+// Needs: KV namespace bound as SCANS, secret ANTHROPIC_API_KEY.
 const ORIGIN = "https://generalfeelinggroupbitter.github.io";
 const FIELDS = ["key", "name", "grader", "grade", "cert", "year", "num"];
+const MODEL = "claude-haiku-5-5";
 
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     const cors = { "Access-Control-Allow-Origin": ORIGIN, "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "content-type" };
+    const json = (o, status) => new Response(JSON.stringify(o), { status: status || 200, headers: { ...cors, "content-type": "application/json", "Cache-Control": "no-store" } });
     if (req.method === "OPTIONS") return new Response(null, { headers: cors });
 
-    // the app sends a scan: card, grade and cert only
     if (url.pathname === "/scan" && req.method === "POST") {
       const text = await req.text();
-      if (text.length > 2000) return new Response("Too big", { status: 413, headers: cors });
-      let note; try { note = JSON.parse(text); } catch (e) { return new Response("Bad JSON", { status: 400, headers: cors }); }
+      if (text.length > 2000) return json({ error: "too big" }, 413);
+      let note; try { note = JSON.parse(text); } catch (e) { return json({ error: "bad json" }, 400); }
       const scan = {};
       for (const k of FIELDS) if (note[k] != null && note[k] !== "") scan[k] = String(note[k]).slice(0, 120);
-      if (!scan.name && !scan.cert) return new Response("Nothing to check", { status: 400, headers: cors });
+      if (!scan.name && !scan.cert) return json({ error: "nothing to check" }, 400);
       scan.at = new Date().toISOString();
       await env.SCANS.put("scan:" + scan.at + ":" + crypto.randomUUID().slice(0, 6), JSON.stringify(scan), { expirationTtl: 60 * 60 * 24 * 30 });
-      return Response.json({ ok: true }, { headers: cors });
+      return json({ ok: true });
     }
 
-    // the latest scans, newest first
     if (url.pathname === "/queue" && req.method === "GET") {
       const list = await env.SCANS.list({ prefix: "scan:" });
       const keys = list.keys.slice(-30).reverse();
       const items = (await Promise.all(keys.map((k) => env.SCANS.get(k.name)))).filter(Boolean).map((v) => JSON.parse(v));
-      return Response.json(items, { headers: { ...cors, "Cache-Control": "no-store" } });
+      return json(items);
     }
 
-    // live prices for a scanned card from PokemonPriceTracker (the key stays here, as the secret PPT_KEY); cached for 12 hours
-    if (url.pathname === "/price" && req.method === "GET") {
-      if (!env.PPT_KEY) return Response.json({ error: "no key" }, { status: 500, headers: cors });
-      const q = (url.searchParams.get("q") || "").slice(0, 160).trim(), lang = url.searchParams.get("lang") === "japanese" ? "japanese" : "", via = url.searchParams.get("via") === "parse" ? "parse" : "search";
-      if (!q) return Response.json({ error: "no query" }, { status: 400, headers: cors });
-      const ck = "price:" + via + ":" + lang + ":" + (url.searchParams.get("set") || "") + ":" + (url.searchParams.get("limit") || "") + ":" + q.toLowerCase(), fresh = url.searchParams.get("fresh") === "1";
-      if (!fresh) { const c = await env.SCANS.get(ck); if (c) return new Response(c, { headers: { ...cors, "content-type": "application/json" } }); }
-      const H = { Authorization: "Bearer " + env.PPT_KEY, "content-type": "application/json" }, base = "https://www.pokemonpricetracker.com/api/v2/";
-      const r = via === "parse"
-        ? await fetch(base + "parse-title", { method: "POST", headers: H, body: JSON.stringify({ title: q, ...(lang ? { language: lang } : {}) }) })
-        : await fetch(base + "cards?" + new URLSearchParams({ search: q, includeEbay: "true", days: "90", limit: String(Math.min(20, +url.searchParams.get("limit") || 8)), ...(lang ? { language: lang } : {}), ...(url.searchParams.get("set") ? { set: url.searchParams.get("set").slice(0, 80) } : {}) }), { headers: H });
-      const data = await r.json().catch(() => null), body = JSON.stringify({ status: r.status, q, via, data });
-      if (r.ok) await env.SCANS.put(ck, body, { expirationTtl: 60 * 60 * 12 });
-      return new Response(body, { status: r.ok ? 200 : 502, headers: { ...cors, "content-type": "application/json" } });
+    if (url.pathname === "/check" && req.method === "GET") {
+      const p = {}; for (const k of FIELDS) p[k] = (url.searchParams.get(k) || "").slice(0, 120);
+      const key = p.key || (p.cert ? "cert:" + p.cert : "");
+      if (!key || (!p.name && !p.cert)) return json({ error: "nothing to check" }, 400);
+      const saved = await env.SCANS.get("res:" + key);
+      if (saved && url.searchParams.get("fresh") !== "1") return new Response(saved, { headers: { ...cors, "content-type": "application/json" } });
+      if (!env.ANTHROPIC_API_KEY) return json({ error: "no key" }, 500);
+      if (await env.SCANS.get("lock:" + key)) return json({ pending: true });   // a check for this card is already running
+      await env.SCANS.put("lock:" + key, "1", { expirationTtl: 180 });
+      try {
+        const r = await research(env, p);
+        const body = JSON.stringify(r);
+        if (r.sales && r.sales.length) await env.SCANS.put("res:" + key, body, { expirationTtl: 60 * 60 * 24 * 7 });
+        return new Response(body, { headers: { ...cors, "content-type": "application/json" } });
+      } catch (e) {
+        return json({ error: String(e && e.message || e).slice(0, 200) }, 502);
+      } finally { await env.SCANS.delete("lock:" + key); }
     }
 
     return new Response("Code Vault scan inbox", { headers: cors });
   },
 };
+
+async function research(env, p) {
+  const grade = (p.grader + " " + p.grade).trim();
+  const card = [p.year, p.name, p.num ? "#" + p.num : ""].filter(Boolean).join(" ");
+  const prompt = `A collector just scanned a graded Pokémon card slab. The label was read by text recognition, so the name may contain stray words.
+Card: ${card}
+Grade: ${grade}${p.cert ? "\nCert: " + p.cert : ""}
+
+Find its recent SOLD prices. Search eBay sold listings (ebay.com, 130point.com), PSA auction prices realized, PriceCharting, Goldin, Heritage, Fanatics Collect and similar public sale records. Work out the exact card first (year, set, number, language, edition).
+Rules:
+- Only completed sales. No asking prices, no live bids, no "best offer accepted" sales unless the accepted price is shown.
+- Every sale must come from a page you actually saw, with that page's URL.
+- Focus on ${grade}; also include the nearest grades. Up to 15 sales, newest first.
+- Never invent a sale. If you find none, return an empty list.
+Reply with ONLY a JSON object, no other text:
+{"card":"exact card name, set, number","sales":[{"d":"YYYY-MM-DD","g":"PSA 10","usd":1234.5,"v":"eBay","url":"https://..."}],"note":"one short sentence on how sure you are"}`;
+  let messages = [{ role: "user", content: prompt }], msg = null;
+  for (let turn = 0; turn < 4; turn++) {
+    const res = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+      body: JSON.stringify({ model: MODEL, max_tokens: 3000, messages, tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 6 }, { type: "web_fetch_20250910", name: "web_fetch", max_uses: 6 }] }),
+    });
+    msg = await res.json();
+    if (!res.ok) throw new Error((msg.error && msg.error.message) || "API error " + res.status);
+    if (msg.stop_reason !== "pause_turn") break;
+    messages = [...messages, { role: "assistant", content: msg.content }];   // long searches pause; carry on where it stopped
+  }
+  const text = (msg.content || []).filter((b) => b.type === "text").map((b) => b.text).join("\n");
+  const m = text.match(/\{[\s\S]*\}/);
+  let out = { card: "", sales: [], note: "" };
+  try { if (m) out = JSON.parse(m[0]); } catch (e) {}
+  const sales = (Array.isArray(out.sales) ? out.sales : [])
+    .filter((s) => s && /^\d{4}-\d{2}(-\d{2})?$/.test(String(s.d)) && +s.usd > 0 && /^https?:\/\//.test(String(s.url || "")))
+    .slice(0, 20).map((s) => ({ d: String(s.d), g: String(s.g || grade).slice(0, 40), usd: Math.round(+s.usd * 100) / 100, v: String(s.v || "Sale").slice(0, 40), url: String(s.url).slice(0, 400) }));
+  const dbg = sales.length ? undefined : { stop: msg.stop_reason, use: msg.usage && msg.usage.server_tool_use, tail: text.slice(-600) };
+  return { dbg, cert: p.cert, name: String(out.card || p.name).slice(0, 120), sales, note: String(out.note || "").slice(0, 300), source: "Claude web check · " + [...new Set(sales.map((s) => s.v))].join(" · "), asOf: new Date().toISOString().slice(0, 10) };
+}
