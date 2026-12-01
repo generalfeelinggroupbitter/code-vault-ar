@@ -1581,9 +1581,9 @@ let visionN = 0, visionWait = 0;   // at most 30 label reads a session, and a pa
 async function visionRead(frame, b, vw, vh) {
   if (visionN >= 30 || performance.now() < visionWait) return null; visionN++;
   // the whole picture, so the label is read even when the slab isn't lined up with the frame
-  const c = cropOf(frame, 0, 0, vw, vh, Math.min(1024, vw), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
+  const k = Math.min(1, 1568 / Math.max(vw, vh)), c = cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
   try {
-    const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.7) }), signal: ctl.signal });
+    const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.86) }), signal: ctl.signal });
     if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none) visionWait = performance.now() + 2500; return o && !o.error ? o : null;
   } catch (e) { return null; } finally { clearTimeout(t); }
 }
@@ -1601,7 +1601,12 @@ function visionL(o) {
   return L;
 }
 async function readFrameLabel(full, status) {
-  const vw = video.videoWidth, vh = video.videoHeight, frame = document.createElement("canvas"); frame.width = vw; frame.height = vh; frame.getContext("2d").drawImage(video, 0, 0);
+  const vw = video.videoWidth, vh = video.videoHeight; let frame = null, best = -1;
+  for (let i = 0; i < 4; i++) {   // hands shake: take four looks 90 ms apart and keep the crispest
+    const c = document.createElement("canvas"); c.width = vw; c.height = vh; c.getContext("2d").drawImage(video, 0, 0);
+    const sc = sharpness(c, vw * 0.2, vh * 0.15, vw * 0.6, vh * 0.5); if (sc > best) { best = sc; frame = c; }
+    if (i < 3) await new Promise((r) => setTimeout(r, 90));
+  }
   const b = videoBox(), lb = labelBox(b, vw, vh);
   const label = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1600, false);
   const [code, v] = await Promise.all([(async () => { loadScanner(); try { await scanLoading; } catch (e) {} return (await readCode(label)) || (await readCode(cropOf(frame, b.x, b.y, b.w, b.h * 0.4, Math.min(1400, b.w * 1.5), false))); })(), visionRead(frame, b, vw, vh)]);
@@ -1629,6 +1634,12 @@ function torchUI() { $("torchBtn").hidden = !(realMode && torchTrack()); if (!re
 $("torchBtn").addEventListener("click", () => setTorch(!torchOn, false));
 // Clear: let go of this slab and start scanning again
 $("realClear").addEventListener("click", () => { visionWait = 0; setReal(true); autoT = performance.now() + 1500; setRealText("Cleared · hold up the next slab", false); });   // a moment to swap slabs before it reads again
+function voteCert(a) {   // the number most looks agree on; failing that, digit by digit among the same-length reads
+  const n = {}; a.forEach((c) => (n[c] = (n[c] || 0) + 1)); const top = Object.keys(n).sort((p, q) => n[q] - n[p])[0]; if (n[top] >= 2 || a.length < 3) return n[top] >= 2 ? top : a[0];
+  const len = {}; a.forEach((c) => (len[c.length] = (len[c.length] || 0) + 1)); const L = +Object.keys(len).sort((p, q) => len[q] - len[p])[0], same = a.filter((c) => c.length === L); if (same.length < 3) return a[0];
+  let out = ""; for (let i = 0; i < L; i++) { const d = {}; same.forEach((c) => (d[c[i]] = (d[c[i]] || 0) + 1)); out += Object.keys(d).sort((p, q) => d[q] - d[p])[0]; } return out;
+}
+function voteText(a) { const n = {}; a.forEach((t) => { const k = String(t).toUpperCase().replace(/\s+/g, " ").trim(); n[k] = (n[k] || 0) + 1; }); const top = Object.keys(n).sort((p, q) => n[q] - n[p] || q.length - p.length)[0]; return a.find((t) => String(t).toUpperCase().replace(/\s+/g, " ").trim() === top) || a[0]; }
 async function autoScan(now) {
   if (!realMode || realId || snapping || autoBusy || now - autoT < 1200 || !video.videoWidth || video.readyState < 2) return;
   autoT = now; autoBusy = true;
@@ -1641,7 +1652,19 @@ async function autoScan(now) {
     setRealText("Reading the label…", false);
     const r = await readFrameLabel(false);
     if (!realMode || realId || snapping) return;
-    const L = r.L, known = vaultMatch(L);
+    const L = r.L; let known = vaultMatch(L);
+    if (!known && L.vision && !L.barcodeRead && L.cert && L.grade && L.name) {
+      setRealText("Reading the label again to be sure…", false);
+      const seen = [L.cert], names = [L.full || L.name];
+      for (let i = 0; i < 2 && realMode && !realId && !snapping; i++) {
+        const x = (await readFrameLabel(false)).L; if (x.barcodeRead && x.cert) { L.cert = x.cert; L.barcodeRead = x.barcodeRead; seen.length = 0; break; }
+        if (x.cert) seen.push(x.cert); if (x.full || x.name) names.push(x.full || x.name);
+        if (seen.length >= 2 && seen.filter((c) => c === seen[seen.length - 1]).length >= 2) break;   // two looks agree
+      }
+      if (seen.length) L.cert = voteCert(seen);
+      const nm = voteText(names); if (nm && L.full) L.full = nm;
+      if (!realMode || realId || snapping) return; known = vaultMatch(L);
+    }
     if (known || (L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 3 && (L.cert || L.vision))) {
       setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
       await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert, read: readOf(L) } : { name: titleCase(L.full || (L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : ""))), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num, read: readOf(L) }, { src: r.frame, box: r.box });
@@ -1667,7 +1690,7 @@ async function snapLive() {
 }
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; $("realClear").hidden = false; $("realPick").hidden = true; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
@@ -1992,7 +2015,13 @@ let landmarker = null, stream = null, facing = "environment", camHi = false;
 async function startCamera() {
   if (stream) stream.getTracks().forEach((t) => t.stop());
   const hi = realMode;   // Scan & Check needs a sharper picture to read the label
-  stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: hi ? 1280 : 960 }, height: { ideal: hi ? 960 : 720 } }, audio: false });
+  const size = { width: { ideal: hi ? 1920 : 960 }, height: { ideal: hi ? 1080 : 720 } };
+  stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, ...size }, audio: false });
+  if (hi && facing === "environment") try {   // iPhone: the plain back camera can't focus close up; the combined one switches lens by itself for close-ups
+    const cams = (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === "videoinput"), now = stream.getVideoTracks()[0].getSettings().deviceId;
+    const near = cams.find((d) => /back/i.test(d.label) && /triple/i.test(d.label)) || cams.find((d) => /back/i.test(d.label) && /dual wide/i.test(d.label));
+    if (near && near.deviceId && near.deviceId !== now) { const s2 = await navigator.mediaDevices.getUserMedia({ video: { deviceId: { exact: near.deviceId }, ...size }, audio: false }); stream.getTracks().forEach((t) => t.stop()); stream = s2; }
+  } catch (e) {}
   video.srcObject = stream; await video.play(); camHi = hi;
   torchOn = torchAuto = false; $("torchBtn").setAttribute("aria-pressed", "false"); setTimeout(torchUI, 300);   // a new camera stream starts with the light off
   try { const tr = stream.getVideoTracks()[0], cp = tr.getCapabilities ? tr.getCapabilities() : {}; if (cp.focusMode && cp.focusMode.includes("continuous")) await tr.applyConstraints({ advanced: [{ focusMode: "continuous" }] }); } catch (e) {}
