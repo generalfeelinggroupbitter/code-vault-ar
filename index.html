@@ -1050,7 +1050,7 @@ async function snapCheck() {
     if (!snapping) return;
     sv.classList.add("done"); $("snapStat").hidden = true;
     $("srLabel").src = label.toDataURL("image/jpeg", 0.8);
-    const known = slabs.find((x) => { const c = certOf(x); return L.cert && c && c === L.cert; });
+    const known = vaultMatch(L);
     $("srName").value = known ? known.name : titleCase(L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
     $("srGrade").value = known && known.info ? known.info.grade : L.grade; $("srCert").value = L.cert;
     $("srTitle").textContent = L.name || L.cert ? "Read from the label" : "Couldn't read the label";
@@ -1155,14 +1155,14 @@ $("camShot").addEventListener("change", async () => {
     if (!snapping) return;
     lastPhoto = tall ? photo : null; showReading(L, tall ? top : photo);
     // a clear reading goes straight to the market check: no extra tap
-    if ((L.cert && L.grade && L.name) || slabs.some((x) => L.cert && certOf(x) === L.cert)) { $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Checking the market…"; $("srGo").click(); }
+    if ((L.cert && L.grade && L.name) || !!vaultMatch(L)) { $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Checking the market…"; $("srGo").click(); }
   } catch (e) { snapClose(); toast("Couldn't open that photo. Try again"); }
 });
 function showReading(L, preview) {
   $("snapV").classList.add("done"); $("snapStat").hidden = true; $("srLabel").src = preview.toDataURL("image/jpeg", 0.8);
-  const known = slabs.find((x) => { const c = certOf(x); return L.cert && c && c === L.cert; });
+  const known = vaultMatch(L);
   $("srName").value = known ? known.name : titleCase(L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
-  $("srGrade").value = known && known.info ? known.info.grade : L.grade; $("srCert").value = L.cert || "";
+  $("srGrade").value = known && known.info ? known.info.grade : L.grade; $("srCert").value = (known && certOf(known)) || L.cert || "";
   const ok = L.name || L.cert; $("srTitle").textContent = ok ? "Read from the label" : "Couldn't read the label";
   $("srSub").textContent = ok ? "Fix anything it misread, then check the market." : "Retake closer to the label, or type the card and grade below.";
   $("snapRes").hidden = false; snapping = "ready";
@@ -1171,11 +1171,19 @@ function resumeCam() {   // coming back from the phone's camera: make sure the l
   setTimeout(() => { const tr = stream && stream.getVideoTracks()[0]; if (!tr || tr.readyState === "ended") startCamera().catch(() => {}); else if (video.paused) video.play().catch(() => {}); }, 300);
 }
 document.addEventListener("visibilitychange", () => { if (!document.hidden && stream) resumeCam(); });
+function vaultMatch(L) {   // a slab you already have: same cert (one misread digit allowed), or same grader, grade and card name
+  const c = String(L.cert || ""), g = String(L.grade || "").replace(/[^\d.]/g, "") || String(L.grade || "").toUpperCase(), words = String(L.name || "").toUpperCase().match(/[A-Z]{4,}/g) || [];
+  return slabs.find((x) => { const k = certOf(x); return c && k && k === c; })
+    || slabs.find((x) => { const k = certOf(x); if (!c || !k || k.length !== c.length) return false; let d = 0; for (let i = 0; i < k.length; i++) d += k[i] !== c[i]; return d <= 1; })
+    || slabs.find((x) => { const i = x.info || {}; if (!i.grader || String(i.grader).toUpperCase() !== String(L.grader || "").toUpperCase()) return false;
+      const gg = String(i.grade || "").replace(/[^\d.]/g, "") || String(i.grade || "").toUpperCase(); if (gg !== g) return false;
+      const nm = (x.name + " " + (x.sub || "")).toUpperCase(); return words.some((w) => !/POKEMON|PROMO|HOLO|JAPANESE|CARD/.test(w) && nm.includes(w)); }) || null;
+}
 async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {src, box} a camera frame showing the slab, to follow it at once
   const name = f.name.trim(), L = parseLabel(name + "\n" + f.grader + " " + f.grade);
   Object.assign(L, { name: name.toUpperCase(), grader: (f.grader || "PSA").trim().toUpperCase(), grade: String(f.grade || "").trim(), cert: String(f.cert || "").replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
   if (f.year) L.year = f.year; if (f.num) L.num = f.num;
-  const known = L.cert && slabs.find((x) => certOf(x) === L.cert);
+  const known = vaultMatch(L);
   const data = await marketFor(L);
   let s;
   if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
@@ -1250,10 +1258,10 @@ async function autoScan(now) {
     setRealText("Reading the label…", false);
     const r = await readFrameLabel(false);
     if (!realMode || realId || snapping) return;
-    const L = r.L, known = L.cert && slabs.find((x) => certOf(x) === L.cert);
+    const L = r.L, known = vaultMatch(L);
     if (known || (L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 3 && (L.cert || L.vision))) {
       setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
-      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: L.cert } : { name: titleCase(L.name), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num }, { src: r.frame, box: r.box });
+      await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert } : { name: titleCase(L.name), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num }, { src: r.frame, box: r.box });
     } else if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
   } catch (e) {} finally { autoBusy = false; }
 }
