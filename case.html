@@ -401,6 +401,7 @@ details summary { cursor: pointer; color: var(--spot); font-weight: 600; font-si
 .wheel.stacked .w-item .w-g { display: none; }
 .wheel.open .w-item.lift { transform: translate(var(--x), calc(var(--y) - 26px)) scale(1.32); z-index: 100 !important; transition-delay: 0s; box-shadow: 0 14px 30px rgba(0,0,0,.75), 0 0 0 2px #d9be86, 0 0 26px rgba(217,190,134,.45); }
 .wheel.open .w-item.lift .w-g { display: block; }
+.wheel.open .w-item.moving { transform: translate(calc(var(--x) + var(--mx, 0px)), calc(var(--y) - 30px + var(--my, 0px))) scale(1.4) rotate(-4deg); z-index: 120 !important; transition: none; box-shadow: 0 20px 40px rgba(0,0,0,.8), 0 0 0 2px #f6e27a; }
 .w-item.active { box-shadow: 0 0 0 2px #d9be86, 0 0 22px rgba(217,190,134,.55); }
 .w-item.add { display: grid; place-items: center; background: rgba(20,20,24,.92); color: #d9be86; font: 400 22px/1 var(--f-body); border: 1px dashed rgba(217,190,134,.6); }
 .w-del { position: absolute; right: -7px; top: -7px; width: 20px; height: 20px; border-radius: 50%; border: 0; background: #000; color: #fff; font-size: 10px; line-height: 20px; box-shadow: 0 0 0 1px rgba(255,255,255,.3); cursor: pointer; }
@@ -2284,21 +2285,35 @@ function renderWheel() {
     return bd < 24 ? best : null;
   }
   let drag = null;
+  // press and hold a slab (half a second, without sliding) to pick it up, then drag it to a new place in the order
+  const saveOrder = (list) => { try { localStorage.setItem("cvar.order.mine", JSON.stringify(list.map((x) => String(x.id).replace(/^app-/, "")))); } catch (e) {} };
   host.onpointerdown = (e) => {
     const g = geo.find((q) => q.b === e.target.closest(".w-item")); if (!g) return;
-    e.preventDefault(); drag = { was: wLift === g, g, x: e.clientX, moved: false }; lift(g);
+    e.preventDefault(); drag = { was: wLift === g, g, x: e.clientX, y: e.clientY, moved: false, move: false }; lift(g);
     try { host.setPointerCapture(e.pointerId); } catch (x) {}
+    if (g.s) drag.hold = setTimeout(() => { if (!drag || drag.moved) return; drag.move = true; g.b.classList.add("moving"); t.textContent = "Move " + g.b._name + " · let go to drop it"; try { navigator.vibrate && navigator.vibrate(15); } catch (x) {} }, 450);
   };
   host.onpointermove = (e) => {
     if (!drag) { if (e.pointerType === "mouse") { const g = at(e.clientX, e.clientY); if (g) lift(g); } return; }
-    if (Math.abs(e.clientX - drag.x) > 6) drag.moved = true;
+    if (drag.move) {   // carrying a slab: it follows the finger
+      drag.g.b.style.setProperty("--mx", (e.clientX - drag.x) + "px"); drag.g.b.style.setProperty("--my", (e.clientY - drag.y) + "px"); return;
+    }
+    if (Math.abs(e.clientX - drag.x) > 6) { drag.moved = true; clearTimeout(drag.hold); }
     const g = at(e.clientX, e.clientY); if (g) lift(g);
   };
-  host.onpointerup = () => {
-    if (!drag) return; const d = drag; drag = null;
+  host.onpointerup = (e) => {
+    if (!drag) return; const d = drag; drag = null; clearTimeout(d.hold);
+    if (d.move) {   // drop it where the finger is: before the slab under it, or last
+      const o = geo.filter((q) => q.s && q !== d.g), r = $("wheelItems").getBoundingClientRect();
+      let best = null, bd = 1e9; for (const q of o) { const dd = Math.hypot(r.left + q.gx - e.clientX, (r.top + q.gy - e.clientY) * 0.5); if (dd < bd) { bd = dd; best = q; } }
+      const list = allSlabs().filter((x) => x !== d.g.s), i = best ? list.indexOf(best.s) : list.length;
+      const after = best && e.clientX > r.left + best.gx; list.splice(i < 0 ? list.length : i + (after ? 1 : 0), 0, d.g.s);
+      userSlabs = list.filter((x) => userSlabs.includes(x)).concat(userSlabs.filter((x) => !list.includes(x)));
+      saveOrder(userSlabs); renderWheel(); toast("Order saved"); return;
+    }
     if (!d.moved && (d.was || !stacked)) { if (d.g.s) choose(d.g.s); else { setWheel(false); openAdd(); } }
   };
-  host.onpointercancel = () => { drag = null; };
+  host.onpointercancel = () => { if (drag) clearTimeout(drag.hold); drag = null; renderWheel(); };
 }
 function renderWheelOld() {
   const host = $("wheelItems"); host.textContent = "";
@@ -2839,6 +2854,8 @@ const APP_LABELS = {   // what each slab's label says (front of the case info)
   "169963462": { grade: "NM-MT 8", set: "Japanese e-Card Promo 014/P", label: ["2002 Pokemon Japanese", "Charizard-Holo", "eCard Promo #014/P"], name: "Charizard-Holo" },
   "6174565005": { grade: "GEM MINT 10", set: "Neo Genesis 17/111", label: ["Typhlosion", "Pokémon (2000)", "Neo Genesis - 1st Ed. - 17/111", "Black Dot Error - Holo"], name: "Typhlosion" },
   "6168707007": { grade: "EX/NM 6", set: "Team Rocket Test Prints 4/16", label: ["Dark Charizard // Rocket's Sneak Attack", "Pokémon (2000)", "Team Rocket - Test Prints - 4 // 16", "UV Coated Spectratech Foil"], name: "Dark Charizard // Rocket's Sneak Attack" },
+  "6075819001": { grade: "EX+ 5.5", set: "Base Set 2/102 Shadowless", label: ["Blastoise", "Pokemon (1999)", "\"Disco\" Holo Test Print - 2/102", "Shadowless Base Set"], name: "Blastoise" },
+  "1833556": { grade: "VG EX 4", set: "Base Set 15/102 Test Print", label: ["VENUSAUR \"PROTOTYPE\"", "1999 WOTC POKÉMON #15/102", "BASE SET \"GHOST SHADOWLESS\"", "\"8-BIT\" HOLOGRAPHIC TEST PRINT"], name: "Venusaur" },
   "6089193004": { grade: "AU", set: "Base Set 4/102 (Shadowless)", label: ["Charizard", "Pokémon (1999)", "\"Disco\" Holo Test Print - 4/102", "Shadowless Base Set"], name: "Charizard" },
 };
 function appHolo(f, grader) {
