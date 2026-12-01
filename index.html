@@ -340,7 +340,7 @@ let zRef = 0, twist = "flat", twistAt = 0, twistSign = 1, instantFlip = false, s
 const FIT_DEFAULT = { ox: 0.14, oy: 0.1, sc: 1.55, rot: -0.15 };
 let fit = { ...FIT_DEFAULT };
 try { const f = JSON.parse(localStorage.getItem("cvar.fit") || "null"); if (f && isFinite(f.sc)) fit = f; } catch (e) {}
-let fitting = false, emir = false, yawDir = 0;   // emir: fit mirrored (other hand, or hand turned over)
+let fitting = false, emir = false, yawDir = 0, palmRev = false, revSince = 0;   // emir: fit mirrored (other hand, or hand turned over)
 function toTpl(x, y) {
   const m = emir ? -1 : 1, r = fit.rot * m, cr = Math.cos(r), sr = Math.sin(r), x0 = x * fit.sc, y0 = y * fit.sc;
   return [x0 * cr - y0 * sr + fit.ox * m, x0 * sr + y0 * cr + fit.oy];
@@ -357,8 +357,13 @@ function trackPalm(lm, fresh) {
   const sa = signedArea(palm) / (scale * scale);
   if (fresh) { palmSign = Math.sign(sa) || 1; tplMirror = palmSign !== TPL_SIGN; handBack = 0; manual = 0; }
   const z = sa * palmSign;
-  if (!handBack && z < -0.06) { handBack = 1; if (performance.now() - lastFlick < 450) manual ^= 1; lastTurn = performance.now(); }
-  else if (handBack && z > 0.06) { handBack = 0; if (performance.now() - lastFlick < 450) manual ^= 1; lastTurn = performance.now(); }
+  // Only the pinch (or the Flip button) changes sides. Turning or moving your hand never flips the slab.
+  // If your palm really turns away, the fit quietly mirrors so the slab stays solid in your hand.
+  handBack = 0;
+  if (fresh) { palmRev = false; revSince = 0; }
+  const wantRev = palmRev ? z < 0.12 : z < -0.15;
+  if (wantRev !== palmRev) { if (!revSince) revSince = performance.now(); else if (performance.now() - revSince > 350) { palmRev = wantRev; revSince = 0; } }
+  else revSince = 0;
   // Wrist twist flips it, like your video: the slab turns edge-on and comes back the same way within about a second,
   // and it has spun round to the other side. (Turning your hand right over shows the back too.)
   const now = performance.now();
@@ -381,13 +386,13 @@ function trackPalm(lm, fresh) {
 function drawPinned(onHand) {
   quadVis += ((onHand ? 1 : 0) - quadVis) * (onHand ? 0.25 : 0.15);
   if (onHand && palm) {
-    emir = tplMirror !== !!handBack;
+    emir = tplMirror !== palmRev;
     const tp = emir ? TPLN.map(([x, y]) => [-x, y]) : TPLN;
     const Hm = similarity(tp, palm); if (Hm) lastH = Hm;
   }
   quad.visible = !!lastH && quadVis > 0.04 && !!frontMat.uniforms.map.value;
   if (!quad.visible) { glow.material.opacity = 0; return; }
-  const c = Math.cos(flip + dragYaw), showBack = (c < 0) !== !!handBack;
+  const c = Math.cos(flip + dragYaw), showBack = c < 0;   // only a pinch or the Flip button turns it over
   const mat = showBack ? backMat : frontMat; quad.material = mat; mat.uniforms.flipU.value = c < 0 ? 1 : 0;
   const img = frontMat.uniforms.map.value.image, asp = img ? img.width / img.height : 0.6;
   const sh = TPL_SLAB_H * (0.7 + 0.3 * quadVis), sw = sh * asp, pos = quadGeo.attributes.position;
