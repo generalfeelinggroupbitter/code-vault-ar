@@ -1188,7 +1188,7 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
   let s;
   if (known) { s = known; selectSlab(known.id); }   // the very same slab is already researched: keep that and add the live data's links
   else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = !(data.sales && data.sales.length);
-    data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); claudeCheck(s, L); }
+    data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); }); }   // comps already checked on Alt load at once; only new cards go to the web check
   if (known && known.info) known.info.links = data.links;
   snapClose(); if (!known) { infoTab = null; drawDetail(); }
   if (look) {   // the frame we read the label from shows the slab: lock on to it straight away

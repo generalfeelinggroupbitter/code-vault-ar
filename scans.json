@@ -1,1 +1,207 @@
-{"cert:133426009":{"cert":"133426009","name":"Darkrai Fan Club Promo #007","sales":[{"d":"2026-11-27","g":"PSA 10","usd":1600,"v":"eBay / Alt"},{"d":"2026-11-12","g":"PSA 10","usd":1328,"v":"Alt"},{"d":"2026-11-10","g":"PSA 10","usd":1825,"v":"eBay / Alt"},{"d":"2026-11-10","g":"PSA 10","usd":1625,"v":"eBay / Alt"},{"d":"2026-11-05","g":"PSA 10","usd":1393,"v":"Alt"},{"d":"2026-10-25","g":"PSA 10","usd":1794,"v":"eBay"},{"d":"2026-10-13","g":"PSA 10","usd":2001.01,"v":"eBay"},{"d":"2026-10-10","g":"PSA 10","usd":1525,"v":"eBay"},{"d":"2026-10-07","g":"PSA 10","usd":1625,"v":"eBay"},{"d":"2026-10-06","g":"PSA 10","usd":1825,"v":"eBay"},{"d":"2026-10-04","g":"PSA 10","usd":2100,"v":"eBay"},{"d":"2026-09-26","g":"PSA 10","usd":2000,"v":"eBay"},{"d":"2026-09-23","g":"PSA 10","usd":1545.21,"v":"eBay"},{"d":"2026-09-20","g":"PSA 10","usd":1550,"v":"eBay"},{"d":"2026-09-16","g":"PSA 10","usd":1925,"v":"eBay"},{"d":"2026-09-13","g":"PSA 10","usd":2025,"v":"eBay"},{"d":"2026-08-04","g":"PSA 10","usd":1899.99,"v":"eBay"},{"d":"2026-06-27","g":"PSA 10","usd":2125,"v":"Heritage"},{"d":"2026-11-05","g":"CGC Pristine 10","usd":1300,"v":"Alt"},{"d":"2026-11-28","g":"PSA 9","usd":222.5,"v":"eBay / Alt"},{"d":"2026-10-25","g":"PSA 9","usd":510,"v":"eBay"},{"d":"2026-09-27","g":"PSA 9","usd":385,"v":"eBay"},{"d":"2026-10-04","g":"PSA 8","usd":242.5,"v":"eBay"}],"story":[["2007","Japanese Pokémon Fan Club promo (#007/PPP), redeemed with 10,000 Fan Club points."]],"note":"eBay 'best offer accepted' sales are left out: eBay shows the asking price, not the accepted offer.","source":"Alt · eBay · Heritage (Goldin: no sales found)","asOf":"2026-12-01"}}
+{
+ "cert:133426009": {
+  "cert": "133426009",
+  "name": "Darkrai Fan Club Promo #007",
+  "sales": [
+   {
+    "d": "2026-11-27",
+    "g": "PSA 10",
+    "usd": 1600,
+    "v": "eBay / Alt"
+   },
+   {
+    "d": "2026-11-12",
+    "g": "PSA 10",
+    "usd": 1328,
+    "v": "Alt"
+   },
+   {
+    "d": "2026-11-10",
+    "g": "PSA 10",
+    "usd": 1825,
+    "v": "eBay / Alt"
+   },
+   {
+    "d": "2026-11-10",
+    "g": "PSA 10",
+    "usd": 1625,
+    "v": "eBay / Alt"
+   },
+   {
+    "d": "2026-11-05",
+    "g": "PSA 10",
+    "usd": 1393,
+    "v": "Alt"
+   },
+   {
+    "d": "2026-10-25",
+    "g": "PSA 10",
+    "usd": 1794,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-10-13",
+    "g": "PSA 10",
+    "usd": 2001.01,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-10-10",
+    "g": "PSA 10",
+    "usd": 1525,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-10-07",
+    "g": "PSA 10",
+    "usd": 1625,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-10-06",
+    "g": "PSA 10",
+    "usd": 1825,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-10-04",
+    "g": "PSA 10",
+    "usd": 2100,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-09-26",
+    "g": "PSA 10",
+    "usd": 2000,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-09-23",
+    "g": "PSA 10",
+    "usd": 1545.21,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-09-20",
+    "g": "PSA 10",
+    "usd": 1550,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-09-16",
+    "g": "PSA 10",
+    "usd": 1925,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-09-13",
+    "g": "PSA 10",
+    "usd": 2025,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-08-04",
+    "g": "PSA 10",
+    "usd": 1899.99,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-06-27",
+    "g": "PSA 10",
+    "usd": 2125,
+    "v": "Heritage"
+   },
+   {
+    "d": "2026-11-05",
+    "g": "CGC Pristine 10",
+    "usd": 1300,
+    "v": "Alt"
+   },
+   {
+    "d": "2026-11-28",
+    "g": "PSA 9",
+    "usd": 222.5,
+    "v": "eBay / Alt"
+   },
+   {
+    "d": "2026-10-25",
+    "g": "PSA 9",
+    "usd": 510,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-09-27",
+    "g": "PSA 9",
+    "usd": 385,
+    "v": "eBay"
+   },
+   {
+    "d": "2026-10-04",
+    "g": "PSA 8",
+    "usd": 242.5,
+    "v": "eBay"
+   }
+  ],
+  "story": [
+   [
+    "2007",
+    "Japanese Pok\u00e9mon Fan Club promo (#007/PPP), redeemed with 10,000 Fan Club points."
+   ]
+  ],
+  "note": "eBay 'best offer accepted' sales are left out: eBay shows the asking price, not the accepted offer.",
+  "source": "Alt \u00b7 eBay \u00b7 Heritage (Goldin: no sales found)",
+  "asOf": "2026-12-01"
+ },
+ "cert:152879215": {
+  "cert": "152879215",
+  "name": "Kyogre ex Corocoro Comic Promo #001/ADV-P",
+  "sales": [
+   {
+    "d": "2026-11-02",
+    "g": "PSA 8",
+    "usd": 300,
+    "v": "eBay via Alt (best offer)"
+   },
+   {
+    "d": "2026-10-17",
+    "g": "PSA 8",
+    "usd": 223,
+    "v": "eBay via Alt (auction)"
+   },
+   {
+    "d": "2026-10-16",
+    "g": "PSA 8",
+    "usd": 295,
+    "v": "eBay via Alt (best offer)"
+   },
+   {
+    "d": "2026-09-23",
+    "g": "PSA 8",
+    "usd": 268,
+    "v": "eBay via Alt"
+   },
+   {
+    "d": "2026-11-29",
+    "g": "PSA 9",
+    "usd": 315,
+    "v": "eBay via Alt (auction)"
+   },
+   {
+    "d": "2026-11-26",
+    "g": "PSA 10",
+    "usd": 2160,
+    "v": "Alt (auction)"
+   }
+  ],
+  "market": {
+   "label": "Est. value",
+   "text": "$270",
+   "v": 270,
+   "sub": "4 PSA 8 sales $223 \u2013 $300",
+   "basis": "Four PSA 8 copies of the #001 card sold between 23 Sep and 2 Nov 2026 for $223 to $300 (Alt sold data, last 90 days). Two were best offers, where the shown price can be the asking price, so the $223 auction and $268 sale are the firmest."
+  },
+  "note": "Alt sold data checked 1 Dec 2026. If your card is the #011 version, tell me: it had no PSA 8 sales in the last 90 days.",
+  "source": "Alt (sign-in checked)",
+  "asOf": "2026-12-01"
+ }
+}
