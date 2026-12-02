@@ -4,13 +4,15 @@ Verified sales for graded cards, so the app can show comps the moment a slab is 
 
 - `index.json`: the small lookup table the app loads (one line per card: id, name, label words, certs, grades on file).
 - `cards/<id>.json`: every verified sale of one card, all grades together.
+- `CARDS.md`: the readable list of every card in the database and every grade: sales on file, or none found.
+- `sets.json`: the sets to sweep, oldest first, and which are done.
 - `watch.json`: the nightly builder's queue (cards to add next) and history (what was added, when and why).
 - `tools/dbtool.py`: add or update cards, rebuild the index, validate, manage the queue. Run it with no arguments for help.
 
 ## How cards get in
 
 1. **Your scans.** A slab that isn't in the database goes to the scan inbox; the hourly check verifies it through the signed-in sites and adds it.
-2. **The nightly builder** (02:41 Singapore time) adds up to 40 new cards and refreshes up to 20 of the oldest, from four sources:
+2. **The nightly builder** (02:41 Singapore time) checks scans first, then sweeps whole sets from the beginning (`sets.json`: Base Set, Jungle, Fossil and onward), about 40 page visits per site per night. With visits to spare it adds cards from these sources:
    - other grades and versions of cards already in the database (each card file holds every grade, so these come with the same check),
    - Pokémon slabs coming up at Goldin, Heritage and Fanatics auctions,
    - trending Pokémon slabs (big recent sales and price moves in public sales recaps and news),
