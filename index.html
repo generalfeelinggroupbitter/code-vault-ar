@@ -1013,7 +1013,6 @@ function renderList() {
     const ph = el("div", "ph"), im = el("img"); im.alt = ""; im.loading = "lazy"; im.src = urlOf(s, "front"); ph.append(im);
     const gr = ((d.grader || "") + " " + (d.grade || "")).trim(); if (gr) ph.append(el("span", "gr", gr));
     const lv = d.live ? liveNow(d) : [], row = el("div", "vrow"); row.append(el("div", "val" + (v ? "" : " none"), v ? v.t : "Value pending"));
-    if (lv.some((x) => x.type === "Auction" && !/^Sister/.test(x.g))) row.append(el("span", "lvb", "● LIVE")); else if (lv.some((x) => x.type === "Buy now")) row.append(el("span", "lvb shop", "FOR SALE"));
     if (s.id === currentId && !vaultPick) t.append(el("span", "now", "● SHOWING NOW"));
     t.prepend(ph); t.append(el("b", "", s.name), el("small", "", s.sub || (s.autoBack ? "Your slab · back auto-made" : "Your slab")), row);
     if (!s.grail && !VISITOR && !vaultPick) { const rm = el("button", "rm", "Remove"); rm.type = "button"; let armed = 0;
@@ -1064,6 +1063,7 @@ let showcase = null;
 function openShowcase(s) {
   showcase = { s, prev: infoSlab, back: false }; document.body.classList.add("showcase");
   $("vsName").textContent = s.name; $("vsEb").textContent = s.hist ? "Scan history" : s.grail ? "Grail trial" : VISITOR ? "@" + VISITOR.code : "My vault"; $("vsHold").hidden = !!s.hist; $("vsImg").src = urlOf(s, "front"); $("vsImg").style.transform = "";
+  if (!coOn) setPointers(true, true);   // a slab from the vault always opens with its info showing
   $("vShow").hidden = false; infoTab = null; renderInfo(s); coShownAt = 0; chips.forEach((c) => (c.x = -1));
   vsTip(); requestAnimationFrame(showTick);
 }

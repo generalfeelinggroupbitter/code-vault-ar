@@ -2234,7 +2234,7 @@ let CV_INFO = {};
 const cvMoney = (v) => v >= 1e6 ? "$" + (v / 1e6).toFixed(2) + "M" : v >= 1e4 ? "$" + (v / 1e3).toFixed(v >= 1e5 ? 0 : 1) + "K" : "$" + Math.round(v).toLocaleString("en-US");
 const cvNice = (d) => { d = String(d); const t = new Date((/^\d{4}-\d{2}$/.test(d) ? d + "-01" : d) + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", /^\d{4}-\d{2}$/.test(d) ? { month: "short", year: "numeric" } : { day: "numeric", month: "short", year: "numeric" }); };
 const cvNum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; };
-let cvOn = true; try { cvOn = localStorage.getItem("cv.pointers") !== "0"; } catch (e) {}
+let cvOn = true;   // the info tags always show when the case opens; tapping the slab hides them until you tap again
 let cvChips = [], cvFor = null, cvShownAt = 0, cvTab = null;
 const cvLayer = document.createElementNS("http://www.w3.org/2000/svg", "svg"); cvLayer.id = "cvLink"; stage.append(cvLayer);
 const cvDrawer = document.createElement("div"); cvDrawer.className = "cvd"; cvDrawer.hidden = true; stage.append(cvDrawer);
@@ -2312,7 +2312,8 @@ function cvPlace() {
     const gap = 5, maxW = viewW - 16, rows = [[]]; let w = 0;
     cvChips.forEach((c) => { const cw = c.node.offsetWidth; if (w && w + gap + cw > maxW) { rows.push([]); w = 0; } rows[rows.length - 1].push(c); w += (w ? gap : 0) + cw; });
     const dockTop = ($("dock").getBoundingClientRect().top - canvas.getBoundingClientRect().top) || (viewH - 72);
-    let y = dockTop - 8;
+    const tb = $("tabbar"), tabTop = tb ? tb.getBoundingClientRect().top - canvas.getBoundingClientRect().top : viewH;
+    let y = Math.min(dockTop, tabTop - 34, viewH) - 10;   // above the tab bar and the Poké Ball, inside the stage
     rows.slice().reverse().forEach((row) => { const h = Math.max(...row.map((c) => c.node.offsetHeight)); y -= h;
       let x = (viewW - row.reduce((a, c) => a + c.node.offsetWidth, 0) - gap * (row.length - 1)) / 2;
       row.forEach((c) => { c.x = x; c.y = y; c.node.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`; x += c.node.offsetWidth + gap; }); y -= gap; });
@@ -2337,7 +2338,7 @@ function cvPlace() {
 // tap the slab (not a drag) to show or hide the pointers
 { let t0 = null; canvas.addEventListener("pointerdown", (e) => { t0 = { x: e.clientX, y: e.clientY, t: performance.now() }; });
   canvas.addEventListener("pointerup", (e) => { if (!t0) return; const tap = performance.now() - t0.t < 320 && Math.hypot(e.clientX - t0.x, e.clientY - t0.y) < 8; t0 = null;
-    if (!tap || !cvChips.length) return; cvOn = !cvOn; if (!cvOn) { cvTab = null; cvDetail(); } try { localStorage.setItem("cv.pointers", cvOn ? "1" : "0"); } catch (x) {} }); }
+    if (!tap || !cvChips.length) return; cvOn = !cvOn; if (!cvOn) { cvTab = null; cvDetail(); } }); }
 
 const clock = new THREE.Clock(); let time = 0;
 const ease = (x) => 1 - Math.pow(1 - x, 3);
@@ -3402,7 +3403,7 @@ function onboard(step) {
 
 /* ---------- Tour: a click-through guide to the main screen (once, or again from Settings) ---------- */
 const TOUR = [
-  { sel: "#stage", title: "This is your vault", text: "Your slab on display. Drag to spin it, pinch to zoom, and tap to flip it over.", pad: -60 },
+  { sel: "#stage", title: "This is your vault", text: "Your slab on display, with its value, sales and pop around it. Drag to spin it, pinch to zoom, and tap it to hide or show the info.", pad: -60 },
   { sel: "#holdTop", title: "Hold your slab", text: "Opens the camera so you can hold your slab in your hand in AR." },
   { sel: "#addTop", title: "Add a slab", text: "Snap a photo of a slab and it goes straight into your vault." },
   { sel: "#ballBtn", title: "Switch slabs", text: "Tap the Poké Ball to pick which slab is on display." },
