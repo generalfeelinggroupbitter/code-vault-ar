@@ -1,0 +1,41 @@
+{
+ "id": "dark-porygon2-neo-destiny-unlimited-holo-8",
+ "name": "2002 Pokémon Neo Destiny Unlimited Dark Porygon2 #8/105 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK PORYGON2",
+  "HOLO",
+  "NEO DESTINY"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 2640,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

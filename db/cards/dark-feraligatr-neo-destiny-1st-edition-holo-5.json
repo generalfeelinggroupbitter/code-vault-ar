@@ -1,0 +1,53 @@
+{
+ "id": "dark-feraligatr-neo-destiny-1st-edition-holo-5",
+ "name": "2002 Pokémon Neo Destiny 1st Edition Dark Feraligatr #5/105 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK FERALIGATR",
+  "HOLO",
+  "NEO DESTINY",
+  "1ST EDITION"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 7200,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 540,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 1440,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

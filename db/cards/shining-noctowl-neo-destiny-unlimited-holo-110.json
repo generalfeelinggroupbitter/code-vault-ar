@@ -1,0 +1,52 @@
+{
+ "id": "shining-noctowl-neo-destiny-unlimited-holo-110",
+ "name": "2002 Pokémon Neo Destiny Unlimited Shining Noctowl #110/105 Holo",
+ "game": "pokemon",
+ "match": [
+  "SHINING NOCTOWL",
+  "NEO DESTINY"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 5",
+   "usd": 228,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 5.5",
+   "usd": 192,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 10",
+   "usd": 810,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

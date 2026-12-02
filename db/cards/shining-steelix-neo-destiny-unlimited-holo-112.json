@@ -1,0 +1,46 @@
+{
+ "id": "shining-steelix-neo-destiny-unlimited-holo-112",
+ "name": "2002 Pokémon Neo Destiny Unlimited Shining Steelix #112/105 Holo",
+ "game": "pokemon",
+ "match": [
+  "SHINING STEELIX",
+  "NEO DESTINY"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 900,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8.5",
+   "usd": 468,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

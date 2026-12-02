@@ -1,0 +1,47 @@
+{
+ "id": "dark-houndoom-neo-destiny-unlimited-holo-7",
+ "name": "2002 Pokémon Neo Destiny Unlimited Dark Houndoom #7/105 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK HOUNDOOM",
+  "HOLO",
+  "NEO DESTINY"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 5.5",
+   "usd": 100.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 3360,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

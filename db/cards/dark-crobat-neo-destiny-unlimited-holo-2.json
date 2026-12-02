@@ -1,0 +1,41 @@
+{
+ "id": "dark-crobat-neo-destiny-unlimited-holo-2",
+ "name": "2002 Pokémon Neo Destiny Unlimited Dark Crobat #2/105 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK CROBAT",
+  "HOLO",
+  "NEO DESTINY"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "CGC 6.5",
+   "usd": 85,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

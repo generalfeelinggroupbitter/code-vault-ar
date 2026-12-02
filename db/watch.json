@@ -7,12 +7,6 @@
    "added": "2026-12-03"
   },
   {
-   "name": "2002 Pokemon Neo Destiny 1st Edition Shining Charizard #107",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "2006 Pokemon EX Dragon Frontiers Charizard Gold Star #100",
    "cat": "grail",
    "why": "classic grail seed list",
@@ -178,6 +172,13 @@
   {
    "name": "2001 Pokemon Neo Revelation 1st Edition Shining Gyarados #65",
    "id": "shining-gyarados-neo-revelation-1st-edition-holo-65",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2002 Pokemon Neo Destiny 1st Edition Shining Charizard #107",
+   "id": "shining-charizard-neo-destiny-1st-edition-holo-107",
    "result": "added",
    "on": "2026-12-03",
    "cat": "grail"

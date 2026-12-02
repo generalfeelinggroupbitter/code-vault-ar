@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-300 cards, 2401 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+337 cards, 2548 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2302,6 +2302,259 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 1 sale, newest 2026-11-30 at $408
 - **CGC 7**: 1 sale, newest 2026-11-23 at $138
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Ampharos #1/105 Holo
+`dark-ampharos-neo-destiny-1st-edition-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $1,230
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Crobat #2/105 Holo
+`dark-crobat-neo-destiny-1st-edition-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $930
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Donphan #3/105 Holo
+`dark-donphan-neo-destiny-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-16 at $180
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Espeon #4/105 Holo
+`dark-espeon-neo-destiny-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $2,400
+- **PSA 8**: 2 sales, newest 2026-11-23 at $1,200
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Feraligatr #5/105 Holo
+`dark-feraligatr-neo-destiny-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $7,200
+- **PSA 9**: 1 sale, newest 2026-11-16 at $1,440
+- **PSA 8**: 1 sale, newest 2026-11-23 at $540
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Gengar #6/105 Holo
+`dark-gengar-neo-destiny-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $30,000
+- **PSA 9**: 1 sale, newest 2026-11-30 at $4,200
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Porygon2 #8/105 Holo
+`dark-porygon2-neo-destiny-1st-edition-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $5,160
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Scizor #9/105 Holo
+`dark-scizor-neo-destiny-1st-edition-holo-9` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-16 at $9,000
+- **PSA 8**: 1 sale, newest 2026-11-23 at $840
+
+## 2002 Pokémon Neo Destiny 1st Edition Dark Typhlosion #10/105 Holo
+`dark-typhlosion-neo-destiny-1st-edition-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $10,200
+- **PSA 8**: 1 sale, newest 2026-11-23 at $504
+
+## 2002 Pokémon Neo Destiny 1st Edition Light Arcanine #12/105 Holo
+`light-arcanine-neo-destiny-1st-edition-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-20 at $2,099
+- **PSA 5**: 1 sale, newest 2026-11-16 at $552
+
+## 2002 Pokémon Neo Destiny 1st Edition Light Azumarill #13/105 Holo
+`light-azumarill-neo-destiny-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $348
+
+## 2002 Pokémon Neo Destiny 1st Edition Light Dragonite #14/105 Holo
+`light-dragonite-neo-destiny-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $19,800
+
+## 2002 Pokémon Neo Destiny 1st Edition Light Togetic #15/105 Holo
+`light-togetic-neo-destiny-1st-edition-holo-15` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $19,800
+- **PSA 8**: 1 sale, newest 2026-11-30 at $432
+
+## 2002 Pokémon Neo Destiny 1st Edition Miracle Energy #16/105 Holo
+`miracle-energy-neo-destiny-1st-edition-holo-16` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $70
+- **CGC 9**: 1 sale, newest 2026-11-23 at $42
+
+## 2002 Pokémon Neo Destiny 1st Edition Shining Celebi #106/105 Holo
+`shining-celebi-neo-destiny-1st-edition-holo-106` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $1,740
+- **CGC 10**: 1 sale, newest 2026-11-23 at $11,700
+- **CGC 9**: 1 sale, newest 2026-11-16 at $1,410
+
+## 2002 Pokémon Neo Destiny 1st Edition Shining Charizard #107/105 Holo
+`shining-charizard-neo-destiny-1st-edition-holo-107` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 8 sales, newest 2026-11-23 at $60,000
+- **PSA 9**: 6 sales, newest 2026-11-30 at $11,400
+- **PSA 7**: 1 sale, newest 2026-06-19 at $7,250
+- **PSA 6**: 1 sale, newest 2026-10-07 at $6,500
+- **PSA 5**: 1 sale, newest 2026-06-24 at $4,900
+- **CGC 9**: 2 sales, newest 2026-11-16 at $9,300
+- **BGS 9.5**: 1 sale, newest 2026-09-28 at $23,400
+- **CGC Pristine 10**: 1 sale, newest 2026-10-12 at $84,000
+
+## 2002 Pokémon Neo Destiny 1st Edition Shining Noctowl #110/105 Holo
+`shining-noctowl-neo-destiny-1st-edition-holo-110` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $6,300
+- **BGS 9.5**: 1 sale, newest 2026-11-23 at $2,010
+
+## 2002 Pokémon Neo Destiny 1st Edition Shining Raichu #111/105 Holo
+`shining-raichu-neo-destiny-1st-edition-holo-111` · checked 2026-12-03 · Fanatics
+
+- **CGC 10**: 1 sale, newest 2026-11-23 at $19,200
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Crobat #2/105 Holo
+`dark-crobat-neo-destiny-unlimited-holo-2` · checked 2026-12-03 · Fanatics
+
+- **CGC 6.5**: 1 sale, newest 2026-11-25 at $85
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Espeon #4/105 Holo
+`dark-espeon-neo-destiny-unlimited-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $564
+- **PSA 5**: 1 sale, newest 2026-11-23 at $312
+- **CGC 2.5**: 2 sales, newest 2026-12-02 at $125
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Feraligatr #5/105 Holo
+`dark-feraligatr-neo-destiny-unlimited-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-18 at $372
+- **PSA 6**: 2 sales, newest 2026-12-03 at $70
+- **BGS 8.5**: 1 sale, newest 2026-11-16 at $192
+- **CGC 5**: 1 sale, newest 2026-11-30 at $31
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Gengar #6/105 Holo
+`dark-gengar-neo-destiny-unlimited-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $8,700
+- **PSA 9**: 1 sale, newest 2026-11-30 at $1,980
+- **PSA 8**: 1 sale, newest 2026-11-23 at $720
+- **PSA 4**: 1 sale, newest 2026-11-14 at $415
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Houndoom #7/105 Holo
+`dark-houndoom-neo-destiny-unlimited-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $3,360
+- **CGC 5.5**: 1 sale, newest 2026-11-23 at $101
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Porygon2 #8/105 Holo
+`dark-porygon2-neo-destiny-unlimited-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $2,640
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Scizor #9/105 Holo
+`dark-scizor-neo-destiny-unlimited-holo-9` · checked 2026-12-03 · Fanatics
+
+- **PSA 1**: 1 sale, newest 2026-11-20 at $50
+- **CGC 2.5**: 1 sale, newest 2026-11-23 at $23
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Typhlosion #10/105 Holo
+`dark-typhlosion-neo-destiny-unlimited-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $372
+- **PSA 5**: 1 sale, newest 2026-11-16 at $42
+- **PSA 1**: 2 sales, newest 2026-11-21 at $65
+- **CGC 4.5**: 1 sale, newest 2026-11-30 at $31
+- **CGC 5**: 1 sale, newest 2026-11-23 at $48
+- **CGC 6**: 1 sale, newest 2026-11-16 at $96
+
+## 2002 Pokémon Neo Destiny Unlimited Dark Tyranitar #11/105 Holo
+`dark-tyranitar-neo-destiny-unlimited-holo-11` · checked 2026-12-03 · Fanatics
+
+- **CGC 3**: 1 sale, newest 2026-11-30 at $58
+
+## 2002 Pokémon Neo Destiny Unlimited Light Arcanine #12/105 Holo
+`light-arcanine-neo-destiny-unlimited-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $16,800
+- **PSA 8**: 1 sale, newest 2026-11-23 at $540
+- **PSA 1**: 1 sale, newest 2026-11-19 at $149
+- **CGC 4**: 1 sale, newest 2026-11-30 at $101
+
+## 2002 Pokémon Neo Destiny Unlimited Light Dragonite #14/105 Holo
+`light-dragonite-neo-destiny-unlimited-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $690
+- **PSA 6**: 1 sale, newest 2026-11-30 at $264
+
+## 2002 Pokémon Neo Destiny Unlimited Shining Celebi #106/105 Holo
+`shining-celebi-neo-destiny-unlimited-holo-106` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $5,040
+- **PSA 9**: 1 sale, newest 2026-11-16 at $1,140
+- **BGS 8.5**: 1 sale, newest 2026-11-16 at $750
+
+## 2002 Pokémon Neo Destiny Unlimited Shining Charizard #107/105 Holo
+`shining-charizard-neo-destiny-unlimited-holo-107` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 4 sales, newest 2026-11-09 at $18,600
+- **PSA 9**: 11 sales, newest 2026-11-24 at $4,950
+- **PSA 8**: 2 sales, newest 2026-11-30 at $3,000
+- **PSA 7**: 3 sales, newest 2026-11-07 at $3,100
+- **PSA 3**: 1 sale, newest 2026-09-19 at $1,425
+- **PSA 2**: 1 sale, newest 2026-09-07 at $1,110
+- **PSA 1**: 2 sales, newest 2026-10-19 at $1,230
+- **CGC 10**: 2 sales, newest 2026-09-21 at $8,999
+- **CGC 7**: 2 sales, newest 2026-11-30 at $1,740
+- **BGS 9.5**: 1 sale, newest 2026-09-14 at $7,500
+- **BGS 9**: 1 sale, newest 2026-10-26 at $4,080
+- **BGS 8.5**: 1 sale, newest 2026-10-03 at $3,499
+- **BGS 8**: 1 sale, newest 2026-07-02 at $2,750
+- **BGS 6.5**: 2 sales, newest 2026-10-05 at $2,070
+- **CGC 2.5**: 1 sale, newest 2026-10-26 at $990
+- **CGC 3**: 1 sale, newest 2026-11-23 at $870
+- **CGC 3.5**: 1 sale, newest 2026-09-07 at $1,320
+- **CGC 4**: 1 sale, newest 2026-09-07 at $1,200
+- **PSA 8.5**: 1 sale, newest 2026-08-18 at $4,000
+
+## 2002 Pokémon Neo Destiny Unlimited Shining Kabutops #108/105 Holo
+`shining-kabutops-neo-destiny-unlimited-holo-108` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $492
+- **CGC 9**: 1 sale, newest 2026-11-30 at $720
+- **CGC 4**: 1 sale, newest 2026-11-30 at $264
+
+## 2002 Pokémon Neo Destiny Unlimited Shining Mewtwo #109/105 Holo
+`shining-mewtwo-neo-destiny-unlimited-holo-109` · checked 2026-12-03 · Fanatics
+
+- **CGC 8**: 1 sale, newest 2026-11-23 at $1,440
+- **CGC 7**: 1 sale, newest 2026-11-16 at $990
+- **CGC 1**: 1 sale, newest 2026-11-16 at $420
+- **CGC 5**: 1 sale, newest 2026-11-23 at $660
+
+## 2002 Pokémon Neo Destiny Unlimited Shining Noctowl #110/105 Holo
+`shining-noctowl-neo-destiny-unlimited-holo-110` · checked 2026-12-03 · Fanatics
+
+- **PSA 5**: 1 sale, newest 2026-11-23 at $228
+- **CGC 10**: 1 sale, newest 2026-11-16 at $810
+- **CGC 5.5**: 1 sale, newest 2026-11-23 at $192
+
+## 2002 Pokémon Neo Destiny Unlimited Shining Raichu #111/105 Holo
+`shining-raichu-neo-destiny-unlimited-holo-111` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $750
+- **CGC 4.5**: 1 sale, newest 2026-11-23 at $288
+
+## 2002 Pokémon Neo Destiny Unlimited Shining Steelix #112/105 Holo
+`shining-steelix-neo-destiny-unlimited-holo-112` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-18 at $900
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $468
+
+## 2002 Pokémon Neo Destiny Unlimited Shining Tyranitar #113/105 Holo
+`shining-tyranitar-neo-destiny-unlimited-holo-113` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $1,980
+- **BGS 9**: 1 sale, newest 2026-11-30 at $1,470
 
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics
