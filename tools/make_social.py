@@ -114,7 +114,7 @@ def main():
         index.append({"code": p["code"], "display": p["display"], "kind": p["kind"], "visibility": p["visibility"],
                       "color": p["color"], "bio": p["bio"], "followers": p.get("followers", 0), "sample": True,
                       "slabs": len(p["slabs"]), "value": sum(value_of(s) for s in p["slabs"]),
-                      "cover": p["slabs"][0]["front"] if p["slabs"] else ""})
+                      "cover": p["slabs"][0]["front"] if p["slabs"] else "", "thumbs": [x["front"] for x in p["slabs"][:3]]})
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as f:
         json.dump({"profiles": index}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, "me.json"), "w", encoding="utf-8") as f:

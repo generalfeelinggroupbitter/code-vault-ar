@@ -11,7 +11,12 @@
    "sample": true,
    "slabs": 3,
    "value": 779215,
-   "cover": "slabs/pikachu-illustrator-front.jpg"
+   "cover": "slabs/pikachu-illustrator-front.jpg",
+   "thumbs": [
+    "slabs/pikachu-illustrator-front.jpg",
+    "slabs/no3-trainer-front.jpg",
+    "slabs/kangaskhan-trophy-front.jpg"
+   ]
   },
   {
    "code": "holohunter",
@@ -24,7 +29,12 @@
    "sample": true,
    "slabs": 3,
    "value": 35932,
-   "cover": "slabs/disco-charizard-front.jpg"
+   "cover": "slabs/disco-charizard-front.jpg",
+   "thumbs": [
+    "slabs/disco-charizard-front.jpg",
+    "slabs/dark-charizard-front.jpg",
+    "slabs/typhlosion-front.jpg"
+   ]
   },
   {
    "code": "mintmaven",
@@ -37,7 +47,11 @@
    "sample": true,
    "slabs": 2,
    "value": 111083,
-   "cover": "slabs/rayquaza-ex-front.jpg"
+   "cover": "slabs/rayquaza-ex-front.jpg",
+   "thumbs": [
+    "slabs/rayquaza-ex-front.jpg",
+    "slabs/ecard-charizard-front.jpg"
+   ]
   },
   {
    "code": "rocketrae",
@@ -50,7 +64,11 @@
    "sample": true,
    "slabs": 2,
    "value": 12790,
-   "cover": "slabs/dark-charizard-front.jpg"
+   "cover": "slabs/dark-charizard-front.jpg",
+   "thumbs": [
+    "slabs/dark-charizard-front.jpg",
+    "slabs/disco-blastoise-front.jpg"
+   ]
   },
   {
    "code": "gymleaderkai",
@@ -63,7 +81,11 @@
    "sample": true,
    "slabs": 2,
    "value": 12517,
-   "cover": "slabs/venusaur-8bit2-front.jpg"
+   "cover": "slabs/venusaur-8bit2-front.jpg",
+   "thumbs": [
+    "slabs/venusaur-8bit2-front.jpg",
+    "slabs/typhlosion-front.jpg"
+   ]
   },
   {
    "code": "shinyjun",
@@ -76,7 +98,10 @@
    "sample": true,
    "slabs": 1,
    "value": 108850,
-   "cover": "slabs/rayquaza-ex-front.jpg"
+   "cover": "slabs/rayquaza-ex-front.jpg",
+   "thumbs": [
+    "slabs/rayquaza-ex-front.jpg"
+   ]
   }
  ]
 }

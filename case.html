@@ -1,5 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Code Vault · Display Case</title>
+<script>(function(){try{var q=/[?&]owner=1/.test(location.search),o=localStorage.getItem("cv.owner");if(q)o="1";if(o===null){o=["cvar.current","cvar.lastScan","cvar.order.mine","cvar.vtab","cvar.history","cvar.beta"].some(function(k){return localStorage.getItem(k)!==null})?"1":"0";}localStorage.setItem("cv.owner",o);}catch(e){}})();   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */</script>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Code Vault">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/code2-apple-touch-icon.png"><link rel="icon" type="image/png" href="icons/code2-icon-192.png">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -559,6 +560,22 @@ body.noinfo #info { display: none !important; }
 .gbtn.alt svg { stroke: none; }
 .gor { display: flex; align-items: center; gap: 10px; color: #9a9da3; font: 700 12px Poppins, sans-serif; margin: 14px 0 4px; }
 .gor::before, .gor::after { content: ""; flex: 1; height: 1px; background: #e3e3e5; }
+
+.ec-or { font: 600 13px Poppins, sans-serif !important; color: #8a8f96 !important; margin-top: 14px !important; }
+.empty-case a.btn { display: inline-block; text-decoration: none; }
+.apl { color: #6d7178; font: 500 14px/1.45 Poppins, sans-serif; margin: 0 0 16px; }
+#addPrompt .gbtn { text-decoration: none; }
+
+/* tab bar, tidy: one icon row, one label row, the Poké Ball sits in the icon row */
+.tabbar { padding: 7px 6px calc(6px + env(safe-area-inset-bottom, 0px)) !important; gap: 0 !important; background: #fff !important; box-shadow: 0 -1px 0 rgba(0,0,0,.08), 0 -6px 18px rgba(0,0,0,.12) !important; }
+.tb { gap: 4px !important; padding: 6px 0 4px !important; border-radius: 12px !important; font: 700 10.5px/1 Poppins, sans-serif !important; white-space: nowrap; color: #2a2a2e !important; background: none !important; }
+.tb svg { width: 24px !important; height: 24px !important; stroke-width: 1.9 !important; }
+.tb.scan { color: #e80012 !important; }
+.tb.scan svg { stroke-width: 2.2 !important; }
+.tbsp { display: block; width: 24px; height: 24px; }
+.ballslot { padding-top: 6px !important; align-content: start !important; }
+.dock { bottom: calc(24px + env(safe-area-inset-bottom, 0px)) !important; }
+#ballBtn { transform: scale(.92) !important; transform-origin: 50% 50% !important; }
 </style>
 
 <header class="top">
@@ -573,7 +590,7 @@ body.noinfo #info { display: none !important; }
 <div class="room">
 <section class="stage" id="stage" data-light="black" aria-label="Display case">
   <canvas id="gl"></canvas>
-  <div class="empty-case" id="emptyCase" hidden><div><p>Your case is empty.</p><button class="btn primary" type="button" onclick="document.getElementById('addBtn').click()">Add your first slab</button></div></div>
+  <div class="empty-case" id="emptyCase" hidden><div><p>Your case is empty.</p><a class="btn primary" href="index.html?go=add">Add your first slab</a><p class="ec-or">or tap <b>Hold your slab</b> to try the grail slabs</p></div></div>
   <div class="drop-ring" id="dropRing">Drop to put it in the case</div>
   <div class="info" id="info" aria-live="polite">
     <div class="eyebrow"><span id="iGrader"></span><span class="dot" aria-hidden="true"></span><span id="iGrade"></span></div>
@@ -689,9 +706,9 @@ body.noinfo #info { display: none !important; }
 <!-- the app's main screen: tab bar, vault settings, and the Face ID gate -->
 <nav class="tabbar" id="tabbar" aria-label="Code">
   <a class="tb" href="hub.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5"/><path d="M5.5 9v10.5h13V9"/><circle cx="12" cy="12.6" r="1.8"/><path d="M9 19.5c.4-2 1.5-3 3-3s2.6 1 3 3"/></svg><span>Code Base</span></a>
-  <button class="tb" id="tbSettings" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg><span>Vault settings</span></button>
-  <div class="tb ballslot" aria-hidden="true"><span>Slabs</span></div>
-  <a class="tb scan" href="index.html?go=scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg><span>Scan comps</span></a>
+  <button class="tb" id="tbSettings" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg><span>Settings</span></button>
+  <div class="tb ballslot" aria-hidden="true"><i class="tbsp"></i><span>Slabs</span></div>
+  <a class="tb scan" href="index.html?go=scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg><span>Scan</span></a>
   <a class="tb" id="tbVault" href="index.html?go=vault"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="11" height="16" rx="2"/><path d="M10 6.5h5"/><path d="M4.5 6.5v12.5A2 2 0 0 0 6.5 21H15"/></svg><span>Vault</span></a>
 </nav>
 <div class="setsheet" id="setSheet" hidden>
@@ -699,6 +716,15 @@ body.noinfo #info { display: none !important; }
     <div class="grab"></div>
     <h3>Vault settings</h3>
     <div class="sgrid" id="setGrid"></div>
+  </div>
+</div>
+<div class="setsheet" id="addPrompt" hidden>
+  <div class="ssin" role="dialog" aria-label="Add your slabs">
+    <div class="grab"></div>
+    <h3>Add your slabs now?</h3>
+    <p class="apl">Photograph a slab and it goes straight into your case, ready to hold in AR. You can always add more with the + at the top.</p>
+    <a class="gbtn" href="index.html?go=add">Add a slab</a>
+    <button class="gbtn alt" type="button" onclick="document.getElementById('addPrompt').hidden = true">Later</button>
   </div>
 </div>
 <div class="gate" id="gate" hidden>
@@ -1966,7 +1992,7 @@ function renderInfo() {
   $("iGrader").textContent = s.grader; $("iGrade").textContent = s.grade || "";
   $("iSet").textContent = lines.length > 1 ? "" : (s.set || "");
   const cert = cleanCert(s.cert);
-  $("iCert").textContent = cert || "not added";
+  $("iCert").textContent = cert || ""; $("iCert").hidden = !cert;   // no cert: nothing to show
   const v = $("iVerify");
   if (cert && GRADERS[s.grader]) { v.hidden = false; v.href = GRADERS[s.grader].verify(encodeURIComponent(cert)); v.textContent = "Verify"; }
   else v.hidden = true;
@@ -2810,7 +2836,7 @@ $("addForm").addEventListener("submit", async (e) => {
 function showFirst() {
   const list = allSlabs();
   if (list.length) { showSlab(list[0]); return; }
-  current = null; slabGroup.visible = false; $("info").hidden = true; $("emptyCase").hidden = false; markActive();
+  current = null; window.__cvCurrent = null; slabGroup.visible = false; $("info").hidden = true; $("emptyCase").hidden = false; markActive();
 }
 async function deleteSlab(s) {
   try {
@@ -3025,7 +3051,8 @@ async function connect() {
   try {
     const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");   // Codebase / Code Red: someone else's case
     const visitor = VISIT ? await (await fetch("social/" + VISIT + ".json", { cache: "no-cache" })).json() : null;
-    const list = visitor ? visitor.slabs.map((x) => ({ ...x, grail: false, info: { ...(x.info || {}), story: x.story ? [["“" + x.story.title + "”", x.story.text], ...((x.info || {}).story || [])] : (x.info || {}).story } })) : await (await fetch("slabs.json", { cache: "no-cache" })).json();
+    const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
+    const list = !visitor && !OWNER ? [] : visitor ? visitor.slabs.map((x) => ({ ...x, grail: false, info: { ...(x.info || {}), story: x.story ? [["“" + x.story.title + "”", x.story.text], ...((x.info || {}).story || [])] : (x.info || {}).story } })) : await (await fetch("slabs.json", { cache: "no-cache" })).json();
     window.__visitor = visitor;
     if (visitor) { const h = document.querySelector(".brand h1"); h.textContent = "@" + visitor.code; h.style.textTransform = "none"; const bk = document.querySelector(".brand .home-btn"); bk.href = "hub.html#@" + visitor.code; bk.setAttribute("aria-label", "Back to @" + visitor.code); }
     userSlabs = list.filter((x) => !x.grail).map((x) => {
@@ -3034,6 +3061,13 @@ async function connect() {
       return { id: "app-" + x.id, builtin: true, kind: "scan", name: L.name || x.name, grader: i.grader || "PSA", grade: L.grade || i.grade || "", cert, label: L.label || [x.name, x.sub || ""], set: L.set || x.sub || "",
         frontUrl: x.front, backUrl: x.back, holo: { front: appHolo((x.foil || {}).front, i.grader), back: appHolo((x.foil || {}).back, i.grader) }, pop: null };
     });
+    if (!visitor) try {   // slabs added on this phone (Add a slab), saved in the browser
+      const mine = await new Promise((res) => { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" });
+        r.onsuccess = () => { try { const q = r.result.transaction("slabs", "readonly").objectStore("slabs").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); } catch (e) { res([]); } }; r.onerror = () => res([]); });
+      mine.sort((a, b) => (a.created || 0) - (b.created || 0)).forEach((x) => { const i = x.info || {};
+        userSlabs.push({ id: "app-" + x.id, builtin: true, kind: "scan", name: x.name || "My slab", grader: i.grader || "", grade: i.grade || "", cert: x.cert || "", label: [x.name || "My slab"], set: "",
+          frontUrl: x.front ? URL.createObjectURL(x.front) : "", backUrl: x.back ? URL.createObjectURL(x.back) : "", holo: { front: appHolo(null), back: appHolo(null) }, pop: null }); });
+    } catch (e) {}
     if (!window.__visitor) try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}   // the order you set in the vault
     cvFor = null; setStatus(userSlabs.length + " slabs from " + (window.__visitor ? "@" + window.__visitor.code + "'s vault" : "your vault"));
   } catch (e) { setStatus("Couldn't load your vault. Check your connection."); }
@@ -3059,7 +3093,7 @@ $("holdTop").addEventListener("click", (e) => {
   const c = window.__cvCurrent, id = (c && c.id ? String(c.id) : "").replace(/^app-/, "");
   location.href = "index.html?go=hold" + (VISIT ? "&vault=" + VISIT : "") + (id ? "&slab=" + encodeURIComponent(id) : "");
 });
-$("addTop").addEventListener("click", () => $("addBtn").click());
+$("addTop").addEventListener("click", () => { location.href = "index.html?go=add"; });
 if (VISIT) $("tbVault").href = "index.html?go=vault&vault=" + VISIT;
 
 /* ---------- Vault settings: quick actions + appearance ---------- */
@@ -3092,7 +3126,7 @@ function renderSettings() {
     opt("Auto-spin", "spin", () => { $("spinBtn").click(); renderSettings(); }, pressed("spinBtn")),
     opt("Flip slab", "flip", () => { $("flipBtn").click(); closeSet(); }),
     opt(pressed("zoomBtn") ? "Wide view" : "Zoom in", "zoom", () => { $("zoomBtn").click(); closeSet(); }),
-    opt("Add a slab", "add", () => { closeSet(); $("addBtn").click(); }),
+    opt("Add a slab", "add", () => { location.href = "index.html?go=add"; }),
   );
   if (!$("swirlBtn").hidden) quick.append(opt("Holo swirl", "swirl", () => { closeSet(); $("swirlBtn").click(); }));
   const L = window.__cvLook ? window.__cvLook.get() : {}, set = (k, v) => { if (window.__cvLook) window.__cvLook.set({ ...window.__cvLook.get(), [k]: v }); };
@@ -3140,6 +3174,7 @@ async function signUp(code, display) {
   }
   const me = store.get(ME, {}); store.set(ME, { visibility: "crew", color: "#e80012", bio: "", ...me, code, display: display || me.display || "" });
   done();
+  if (!window.__cvCurrent) $("addPrompt").hidden = false;   // a new vault: add slabs now, or later from the + button
 }
 async function logIn() {
   if (!canFace) { if (store.get(ME, {}).code) { done(); return; } throw Object.assign(new Error("No account"), { name: "NotAllowedError" }); }

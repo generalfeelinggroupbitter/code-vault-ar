@@ -115,6 +115,32 @@ h2 { font: 900 30px/1.05 Poppins, sans-serif; letter-spacing: -.03em; margin: 6p
 .keyshow b { grid-column: 1; font: 900 20px Poppins, sans-serif; letter-spacing: .06em; }
 .keyshow .mini { grid-column: 2; grid-row: 1 / span 2; }
 .big.wide { width: 100%; display: block; margin-top: 16px; }
+
+/* Code Base rows: three slabs, no prices */
+.fan { display: flex; align-items: center; padding-right: 4px; }
+.fan img { width: 38px; height: 56px; object-fit: cover; object-position: 50% 30%; border-radius: 5px; background: #e9e9eb; box-shadow: 0 2px 8px rgba(0,0,0,.25); border: 1.5px solid #fff; margin-left: -12px; }
+.fan img:nth-child(1) { transform: rotate(-9deg) translateY(2px); margin-left: 0; }
+.fan img:nth-child(2) { transform: translateY(-3px); z-index: 1; position: relative; }
+.fan img:nth-child(3) { transform: rotate(9deg) translateY(2px); }
+/* the magazine feature */
+.sheet .in.feature { max-width: 640px; height: 100vh; max-height: 100vh; border-radius: 0; padding: 0 0 calc(env(safe-area-inset-bottom) + 96px); background: #fbfaf7; position: relative; }
+.fx { position: sticky; top: calc(env(safe-area-inset-top) + 10px); float: right; margin: 10px 12px 0 0; width: 38px; height: 38px; border-radius: 50%; border: 0; background: rgba(17,17,17,.85); color: #fff; font: 800 15px Poppins, sans-serif; z-index: 3; }
+.fhead { padding: calc(env(safe-area-inset-top) + 56px) 22px 6px; }
+.fkick { font: 800 11px/1 Poppins, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--red); padding-bottom: 12px; border-bottom: 3px solid var(--ink); display: inline-block; }
+.ftitle { font: 900 40px/1 Poppins, sans-serif; letter-spacing: -.035em; margin: 16px 0 10px; }
+.fdeck { font: italic 500 17px/1.4 Georgia, "Iowan Old Style", serif; color: #4a4a50; margin: 0 0 16px; }
+.fby { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.fby b { display: block; font: 800 13.5px Poppins, sans-serif; } .fby small { color: var(--muted); font: 600 12px Poppins, sans-serif; }
+.fby .av { width: 36px; height: 36px; font-size: 13px; }
+.fhero { margin: 18px 0 0; background: radial-gradient(120% 90% at 50% 0%, #2a2a30, #0b0b0d); padding: 26px 0 0; text-align: center; }
+.fhero img { max-height: 52vh; max-width: 78%; border-radius: 10px; box-shadow: 0 24px 50px rgba(0,0,0,.6); transform: rotate(-2deg); }
+.fhero figcaption { color: rgba(255,255,255,.6); font: 600 11.5px/1.4 Poppins, sans-serif; padding: 18px 22px 16px; text-align: left; }
+.fbody { padding: 22px 22px 0; font: 400 17.5px/1.65 Georgia, "Iowan Old Style", serif; color: #1d1d20; }
+.fbody p { margin: 0 0 18px; }
+.fbody .drop::first-letter { float: left; font: 900 62px/.82 Poppins, sans-serif; color: var(--red); padding: 6px 8px 0 0; }
+.fquote { margin: 8px 0 22px; padding: 14px 0 14px 16px; border-left: 4px solid var(--red); font: 800 22px/1.25 Poppins, sans-serif; letter-spacing: -.01em; color: var(--ink); }
+.fend { color: var(--red); font-size: 12px; text-align: right; }
+.fbar { position: fixed; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px 16px calc(env(safe-area-inset-bottom) + 12px); background: rgba(251,250,247,.96); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 -1px 0 rgba(0,0,0,.08); max-width: 640px; margin: 0 auto; }
 </style>
 </head>
 <body>
@@ -176,7 +202,8 @@ function rowFor(p, extra) {
   const tx = el("div", "tx"), b = el("b", "", p.display), sm = el("small", "", "@" + p.code + " · " + p.slabs + " slab" + (p.slabs === 1 ? "" : "s"));
   tx.append(b, sm);
   r.append(avatar(p), tx);
-  if (extra) r.append(extra); else if (canSee(p)) r.append(el("div", "val", money(p.value)));
+  if (extra) r.append(extra);
+  else if (canSee(p) && (p.thumbs || []).length) { const f = el("div", "fan"); (p.thumbs || []).slice(0, 3).forEach((u) => { const im = el("img"); im.src = u; im.alt = ""; im.loading = "lazy"; f.append(im); }); r.append(f); }
   else r.append(el("span", "tag", p.visibility === "private" ? "🔒 Private" : "Crew only"));
   r.addEventListener("click", () => go("@" + p.code));
   return r;
@@ -326,7 +353,7 @@ async function renderBase(main, id) {
   if (!n) main.append(el("div", "empty", "No slabs shown in this base yet."));
 }
 function createBase() {
-  const inn = $("sheetIn"); inn.textContent = ""; inn.append(el("div", "grab"), el("h3", "", "Create a base"));
+  const inn = $("sheetIn"); inn.textContent = ""; inn.className = "in"; inn.append(el("div", "grab"), el("h3", "", "Create a base"));
   const f1 = el("label", "field"), nm = el("input"); nm.placeholder = "e.g. Gold Star Gang"; nm.maxLength = 32; f1.append(el("span", "", "Name"), nm);
   const f2 = el("label", "field"), ab = el("textarea"); ab.placeholder = "What's this base about?"; ab.maxLength = 140; f2.append(el("span", "", "About"), ab);
   const f3 = el("div", "field"), sg = el("div", "seg"); sg.style.gridTemplateColumns = "1fr 1fr"; let vis = "public";
@@ -351,7 +378,7 @@ function renderRed(main) {
   if (cs[0]) {
     const p = cs[0], h = el("button", "hero"); h.type = "button";
     const im = el("img"); im.src = p.cover; im.alt = ""; const d = el("div");
-    d.append(el("span", "tag red", "🔥 Featured"), el("h3", "", p.display), el("p", "", "@" + p.code + " · " + p.slabs + " slabs · " + money(p.value)));
+    d.append(el("span", "tag red", "🔥 Featured"), el("h3", "", p.display), el("p", "", "@" + p.code + " · " + p.slabs + " slabs"));
     h.append(el("div", "glow"), im, d); h.addEventListener("click", () => go("@" + p.code)); main.append(h);
   }
   main.append(el("div", "sec", "Creators"));
@@ -370,7 +397,7 @@ async function renderProfile(main, code) {
   const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => history.length > 1 ? history.back() : go(p0.kind === "creator" ? "red" : "base/crew")); main.append(back);
   const top = el("div", "pf"); top.append(avatar(p0, 92), el("h2", "", p0.display), el("div", "cn", "@" + p0.code), el("p", "", p0.bio)); main.append(top);
   const st = el("div", "stats"); const add = (v, k) => { const d = el("div"); d.append(el("b", "", v), el("small", "", k)); st.append(d); };
-  add(String(p0.slabs), "Slabs"); add(canSee(p0) ? money(p0.value) : "—", "Value"); if (p0.kind === "creator") add((p0.followers / 1000).toFixed(1) + "K", "Following"); main.append(st);
+  add(String(p0.slabs), "Slabs"); if (p0.kind === "creator") add((p0.followers / 1000).toFixed(1) + "K", "Following"); main.append(st);   // values stay private to their owner
   const acts = el("div", "acts");
   if (p0.kind === "creator") {
     const f = myFollowing().includes(code), b = el("button", f ? "mini ghost" : "mini", f ? "Following" : "Follow"); b.type = "button";
@@ -391,37 +418,35 @@ async function renderProfile(main, code) {
   const p = await profile(code), g = el("div", "cgrid");
   p.slabs.forEach((s) => {
     const c = el("button", "ccard"); c.type = "button"; const ph = el("div", "ph"), im = el("img"); im.src = s.front; im.alt = ""; im.loading = "lazy"; ph.append(im);
-    const v = lastFive(s); c.append(ph, el("b", "", s.name), el("small", "", gradeOf(s) + (v ? " · " + money(v) : "") + (s.story ? " · 🎙 story" : "")));
+    c.append(ph, el("b", "", s.name), el("small", "", gradeOf(s) + (s.story ? " · Feature" : "")));
     c.addEventListener("click", () => openSlab(p, s)); g.append(c);
   });
   main.append(g);
 }
 
-/* ---------- a slab: the story, hold it in AR ---------- */
-let speaking = null;
+/* ---------- a slab as a magazine feature: the story behind it, then hold it in AR ---------- */
 function openSlab(p, s) {
-  const inn = $("sheetIn"); inn.textContent = ""; inn.append(el("div", "grab"));
-  const pic = el("div", "pic"), im = el("img"); im.src = s.front; im.alt = s.name; pic.append(im);
-  const v = lastFive(s); inn.append(pic, el("h3", "", s.name), el("div", "sub", gradeOf(s) + (v ? " · market " + money(v) : "") + " · @" + p.code));
-  if (s.story) {
-    const st = el("div", "story"); st.append(el("b", "", "“" + s.story.title + "”"), el("p", "", s.story.text));
-    const play = el("button", "mini ghost", "▶ Hear the story"); play.type = "button"; play.style.marginTop = "10px";
-    play.addEventListener("click", () => {
-      if (!("speechSynthesis" in window)) { toast("Your phone can't play this"); return; }
-      if (speaking) { speechSynthesis.cancel(); speaking = null; play.textContent = "▶ Hear the story"; return; }
-      speaking = new SpeechSynthesisUtterance(s.story.title + ". " + s.story.text); speaking.rate = 1.02;
-      speaking.onend = () => { speaking = null; play.textContent = "▶ Hear the story"; };
-      speechSynthesis.speak(speaking); play.textContent = "■ Stop";
-    });
-    st.append(play, el("div", "hint", "Beta: read aloud by your phone. In the live app, creators record it in their own voice."));
-    inn.append(st);
-  }
-  const bt = el("div", "sbtns"), hold = el("a", "big", "Hold it in AR"), cs = el("a", "big ghost", "Display case");
-  hold.href = "index.html?vault=" + p.code + "&slab=" + encodeURIComponent(s.id); cs.href = "case.html?vault=" + p.code;
-  bt.append(hold, cs); inn.append(bt);
-  $("sheet").hidden = false;
+  const inn = $("sheetIn"); inn.textContent = ""; inn.className = "in feature";
+  const x = el("button", "fx", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => ($("sheet").hidden = true));
+  const creator = p.kind === "creator", st = s.story || { title: s.name, text: "" };
+  const head = el("header", "fhead");
+  head.append(el("div", "fkick", creator ? "Code Red · Feature" : "From @" + p.code + "'s vault"), el("h1", "ftitle", st.title), el("p", "fdeck", s.name + " · " + gradeOf(s)));
+  const by = el("div", "fby"), who = el("div"); who.append(el("b", "", "By " + p.display), el("small", "", "@" + p.code)); by.append(avatar(p, 36), who); head.append(by);
+  const hero = el("figure", "fhero"), im = el("img"); im.src = s.front; im.alt = s.name; hero.append(im);
+  const cap = el("figcaption", "", s.name + ", " + gradeOf(s) + ". From the collection of @" + p.code + "."); hero.append(cap);
+  const body = el("article", "fbody");
+  const sents = (st.text.match(/[^.!?]+[.!?]+(\s|$)/g) || [st.text]).map((t) => t.trim()).filter(Boolean);
+  if (sents.length > 2) {
+    const quote = sents.slice(1).sort((a, b) => a.length - b.length)[0];
+    body.append(el("p", "drop", sents.slice(0, 2).join(" ")), el("blockquote", "fquote", quote), el("p", "", sents.slice(2).filter((t) => t !== quote).join(" ") || ""));
+  } else body.append(el("p", "drop", st.text || "No story yet."));
+  body.append(el("div", "fend", "■"));
+  const bt = el("div", "fbar"), hold = el("a", "big", "Hold it in AR"), cs = el("a", "big ghost", "Display case");
+  hold.href = "index.html?vault=" + p.code + "&slab=" + encodeURIComponent(s.id) + "&go=hold"; cs.href = "case.html?vault=" + p.code; bt.append(hold, cs);
+  inn.append(x, head, hero, body, bt);
+  $("sheet").hidden = false; inn.scrollTop = 0;
 }
-$("sheet").addEventListener("click", (e) => { if (e.target === $("sheet")) { $("sheet").hidden = true; if (speaking) { speechSynthesis.cancel(); speaking = null; } } });
+$("sheet").addEventListener("click", (e) => { if (e.target === $("sheet")) $("sheet").hidden = true; });
 
 /* ---------- Code Name: your profile ---------- */
 function renderMe(main) {
@@ -485,7 +510,7 @@ Promise.all([
   fetch("social/index.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (INDEX = j.profiles || [])),
   fetch("social/me.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (ME = j)).catch(() => {}),
   fetch("social/bases.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (BASES = j.bases || [])).catch(() => {}),
-  fetch("slabs.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (MINE = j.filter((s) => !s.grail))).catch(() => {}),
+  fetch("slabs.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => { let own = false; try { own = localStorage.getItem("cv.owner") === "1"; } catch (e) {} MINE = own ? j.filter((s) => !s.grail) : []; }).catch(() => {}),
 ]).then(render).catch(() => { $("main").append(el("div", "empty", "Couldn't load. Check your connection.")); });
 })();
 </script>

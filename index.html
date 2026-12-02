@@ -11,9 +11,10 @@
 <link rel="apple-touch-icon" href="icons/code2-apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icons/code2-icon-192.png">
 <meta name="theme-color" content="#ffffff">
-<script>/* the app opens on the display case; the case's home button comes back here with ?home */
+<script>(function(){try{var q=/[?&]owner=1/.test(location.search),o=localStorage.getItem("cv.owner");if(q)o="1";if(o===null){o=["cvar.current","cvar.lastScan","cvar.order.mine","cvar.vtab","cvar.history","cvar.beta"].some(function(k){return localStorage.getItem(k)!==null})?"1":"0";}localStorage.setItem("cv.owner",o);}catch(e){}})();   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */
+/* the app opens on the display case; the case's home button comes back here with ?home */
 if (!location.search) location.replace("case.html");   // the display case is the app's home screen
-if (/[?&]go=(hold|scan|vault)/.test(location.search)) document.documentElement.classList.add("direct");   // from the case's buttons: skip the old start page</script>
+if (/[?&]go=(hold|scan|vault|add)/.test(location.search)) document.documentElement.classList.add("direct");   // from the case's buttons: skip the old start page</script>
 <title>Code Vault</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -529,6 +530,8 @@ catch (e) { BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", front: "s
 // Codebase / Code Red: ?vault=<Code Name> shows someone else's slabs (their story becomes the first History pointer); your own vault and order are left alone
 const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
 const GO = new URLSearchParams(location.search).get("go") || "";   // the display case's tab bar: vault, scan, hold
+const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
+if (!VISIT && !OWNER) BUILTIN = BUILTIN.filter((x) => x.grail);   // a friend's phone: their own slabs plus the grail slabs everyone can hold
 let VISITOR = null;
 if (VISIT) try {
   VISITOR = await (await fetch("social/" + VISIT + ".json", { cache: "no-cache" })).json();
@@ -2031,7 +2034,8 @@ $("scrim").addEventListener("click", closeSheets);
     document.querySelector("#start .eyebrow").textContent = "@" + VISITOR.code; document.querySelector("#start h1").textContent = "Hold " + VISITOR.display + "'s slabs";
     const s = slabs.find((x) => x.id === last); if (s && !GO) { openVault(false); openShowcase(s); }
   }
-  if (GO === "vault") { openVault(false); if ($("directLoad")) $("directLoad").remove(); }   // from the tab bar on the display case
+  if (GO === "add") { openAdd(); if ($("directLoad")) $("directLoad").remove(); }
+  else if (GO === "vault") { openVault(false); if ($("directLoad")) $("directLoad").remove(); }   // from the tab bar on the display case
   else if (GO === "scan") $("goScan").click();
   else if (GO === "hold") $("go").click();
 })();
@@ -2050,11 +2054,31 @@ function openAdd(cert, name) {
   $("aFront").value = $("aBack").value = $("aName").value = ""; $("aCert").value = cert || ""; $("aName").value = name || ""; $("addSave").disabled = true;
   $("vault").hidden = true; info.hidden = true; $("addSheet").hidden = false; $("scrim").hidden = false;
 }
-$("addCancel").addEventListener("click", closeSheets);
+$("addCancel").addEventListener("click", () => { if (GO === "add") { location.replace("case.html"); return; } closeSheets(); });
+// Even out a slab scan (same as tools/even_scans.py): label whites made neutral, the same black and white points, colour strength nudged to one level
+function evenScan(c) {
+  const g = c.getContext("2d", { willReadFrequently: true }), im = g.getImageData(0, 0, c.width, c.height), d = im.data, W = c.width, H = c.height, n = W * H;
+  let sr = 0, sg = 0, sb = 0, cnt = 0; const topEnd = Math.floor(H * 0.2) * W, lums = new Float32Array(topEnd);
+  for (let i = 0; i < topEnd; i++) lums[i] = (d[i * 4] + d[i * 4 + 1] + d[i * 4 + 2]) / 3;
+  const sorted = Float32Array.from(lums).sort(), t70 = sorted[Math.floor(sorted.length * 0.7)] || 0;
+  for (let i = 0; i < topEnd; i++) { const r = d[i * 4], gg = d[i * 4 + 1], b = d[i * 4 + 2]; if (lums[i] > t70 && Math.max(r, gg, b) - Math.min(r, gg, b) < 31) { sr += r; sg += gg; sb += b; cnt++; } }
+  let kr = 1, kg = 1, kb = 1; if (cnt > 200) { const m = (sr + sg + sb) / 3 / cnt; kr = m / Math.max(sr / cnt, 1); kg = m / Math.max(sg / cnt, 1); kb = m / Math.max(sb / cnt, 1); }
+  const hist = new Uint32Array(256); for (let i = 0; i < n; i++) hist[Math.min(255, Math.round((d[i * 4] * kr + d[i * 4 + 1] * kg + d[i * 4 + 2] * kb) / 3))]++;
+  const pct = (p) => { let s = 0; for (let i = 0; i < 256; i++) { s += hist[i]; if (s >= n * p) return i; } return 255; };
+  const lo = pct(0.01), hi = Math.max(lo + 10, pct(0.993)), sc = (0.93 * 255) / (hi - lo), off = 0.035 * 255;
+  let satSum = 0; for (let i = 0; i < n; i += 7) { const r = d[i * 4], gg = d[i * 4 + 1], b = d[i * 4 + 2]; satSum += (Math.max(r, gg, b) - Math.min(r, gg, b)) / 255; }
+  const sat = satSum / Math.ceil(n / 7) * sc, k = Math.min(1.25, Math.max(0.8, Math.pow(0.3 / Math.max(sat, 1e-3), 0.6)));
+  for (let i = 0; i < n; i++) {
+    const r = (d[i * 4] * kr - lo) * sc + off, gg = (d[i * 4 + 1] * kg - lo) * sc + off, b = (d[i * 4 + 2] * kb - lo) * sc + off, l = (r + gg + b) / 3;
+    d[i * 4] = l + (r - l) * k; d[i * 4 + 1] = l + (gg - l) * k; d[i * 4 + 2] = l + (b - l) * k;
+  }
+  g.putImageData(im, 0, 0);
+}
 async function shrink(file, maxH) {
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
   const s = Math.min(1, maxH / img.naturalHeight), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
   c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(img.src);
+  try { evenScan(c); } catch (e) {}   // same colour and contrast as every other slab in the app
   return new Promise((res) => c.toBlob(res, "image/jpeg", 0.88));
 }
 $("addSave").addEventListener("click", async () => {
@@ -2065,6 +2089,7 @@ $("addSave").addEventListener("click", async () => {
     if (!back) { try { back = await autoBack(addFront, name, cert); auto = !!back; } catch (e) { back = null; } }
     const s = { id: "s" + Date.now(), name, cert, autoBack: auto, front: await shrink(addFront, 1100), back, created: Date.now() };
     try { await store.put(s); } catch (e) { toast("Added for now (this browser can't save it)"); }
+    if (GO === "add") { toast("Added to your vault"); const r = autoResearch(s).catch(() => {}); await Promise.race([r, new Promise((ok) => setTimeout(ok, 5000))]); location.replace("case.html"); return; }   // back to the case, where it now shows
     slabs.push(s); closeSheets(); selectSlab(s.id); toast("Added. Scanning for sales and history…"); autoResearch(s).then((ok) => toast(ok ? "Found it. Market data loaded" : "Added. No public sales found yet"));
   } finally { btn.disabled = false; btn.textContent = "Add slab"; }
 });
