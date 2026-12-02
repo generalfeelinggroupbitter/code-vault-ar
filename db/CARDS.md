@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-154 cards, 1933 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+155 cards, 1968 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1168,34 +1168,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-13 at $26
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Alakazam #1/82 Holo
-`dark-alakazam-team-rocket-1st-edition-holo-1` · checked 2026-12-03 · Fanatics
+`dark-alakazam-team-rocket-1st-edition-holo-1` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $3,240
 - **PSA 9**: 2 sales, newest 2026-11-23 at $420
-- **PSA 8**: 1 sale, newest 2026-11-30 at $180
+- **PSA 8**: 2 sales, newest 2026-12-01 at $255
 - **CGC 6**: 1 sale, newest 2026-11-19 at $99
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Arbok #2/82 Holo
-`dark-arbok-team-rocket-1st-edition-holo-2` · checked 2026-12-03 · Fanatics
+`dark-arbok-team-rocket-1st-edition-holo-2` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $1,530
 - **PSA 9**: 1 sale, newest 2026-11-23 at $210
-- **PSA 8**: 1 sale, newest 2026-11-30 at $101
+- **PSA 8**: 2 sales, newest 2026-12-01 at $115
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Blastoise #3/82 Holo
-`dark-blastoise-team-rocket-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
+`dark-blastoise-team-rocket-1st-edition-holo-3` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $13,800
 - **PSA 9**: 2 sales, newest 2026-11-23 at $1,170
 - **PSA 8**: 1 sale, newest 2026-11-17 at $600
+- **PSA 7**: 1 sale, newest 2026-12-01 at $430
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Charizard #4/82 Holo
-`dark-charizard-team-rocket-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+`dark-charizard-team-rocket-1st-edition-holo-4` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $20,400
 - **PSA 9**: 2 sales, newest 2026-11-23 at $1,710
-- **PSA 8**: 3 sales, newest 2026-12-01 at $1,200
-- **PSA 7**: 2 sales, newest 2026-12-01 at $750
+- **PSA 8**: 4 sales, newest 2026-12-01 at $1,200
+- **PSA 7**: 4 sales, newest 2026-12-01 at $750
 - **PSA 2**: 1 sale, newest 2026-11-23 at $312
 - **CGC 10**: 1 sale, newest 2026-11-23 at $3,000
 - **CGC 7**: 1 sale, newest 2026-11-25 at $625
@@ -1203,10 +1204,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-23 at $576
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Dragonite #5/82 Holo
-`dark-dragonite-team-rocket-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+`dark-dragonite-team-rocket-1st-edition-holo-5` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 9**: 3 sales, newest 2026-11-30 at $1,380
 - **PSA 8**: 3 sales, newest 2026-11-23 at $679
+- **PSA 7**: 1 sale, newest 2026-12-01 at $460
+- **PSA 6**: 1 sale, newest 2026-12-01 at $340
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Dugtrio #6/82 Holo
 `dark-dugtrio-team-rocket-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
@@ -1232,9 +1235,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-17 at $400
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Hypno #9/82 Holo
-`dark-hypno-team-rocket-1st-edition-holo-9` · checked 2026-12-03 · Fanatics
+`dark-hypno-team-rocket-1st-edition-holo-9` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 9**: 4 sales, newest 2026-11-30 at $216
+- **PSA 7**: 1 sale, newest 2026-12-01 at $112
 - **CGC 9.5**: 2 sales, newest 2026-11-24 at $200
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Machamp #10/82 Holo
@@ -1243,16 +1247,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-30 at $372
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Magneton #11/82 Holo
-`dark-magneton-team-rocket-1st-edition-holo-11` · checked 2026-12-03 · Fanatics
+`dark-magneton-team-rocket-1st-edition-holo-11` · checked 2026-12-03 · Alt, Fanatics
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $492
+- **PSA 9**: 3 sales, newest 2026-12-01 at $375
 - **CGC 9**: 1 sale, newest 2026-11-17 at $250
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Raichu #83/82 Holo
-`dark-raichu-team-rocket-1st-edition-holo-83` · checked 2026-12-03 · Fanatics
+`dark-raichu-team-rocket-1st-edition-holo-83` · checked 2026-12-03 · Alt, Fanatics
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $690
+- **PSA 9**: 3 sales, newest 2026-12-01 at $800
 - **PSA 8**: 1 sale, newest 2026-11-23 at $312
+- **PSA 7**: 1 sale, newest 2026-12-02 at $238
 - **PSA 6**: 1 sale, newest 2026-11-30 at $204
 - **CGC 4**: 1 sale, newest 2026-11-16 at $150
 
@@ -1264,29 +1269,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-17 at $285
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Vileplume #13/82 Holo
-`dark-vileplume-team-rocket-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+`dark-vileplume-team-rocket-1st-edition-holo-13` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 9**: 4 sales, newest 2026-11-30 at $192
 - **PSA 8**: 1 sale, newest 2026-11-30 at $110
+- **PSA 7**: 1 sale, newest 2026-12-01 at $70
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Weezing #14/82 Holo
-`dark-weezing-team-rocket-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+`dark-weezing-team-rocket-1st-edition-holo-14` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 9**: 3 sales, newest 2026-11-30 at $192
+- **PSA 8**: 1 sale, newest 2026-12-01 at $110
+- **PSA 7**: 1 sale, newest 2026-12-01 at $80
 
 ## 2000 Pokémon Team Rocket 1st Edition Here Comes Team Rocket #15/82 Holo
-`here-comes-team-rocket-team-rocket-1st-edition-holo-15` · checked 2026-12-03 · Fanatics
+`here-comes-team-rocket-team-rocket-1st-edition-holo-15` · checked 2026-12-03 · Alt, Fanatics
 
+- **PSA 10**: 1 sale, newest 2026-12-01 at $1,000
 - **PSA 9**: 2 sales, newest 2026-11-23 at $150
-- **PSA 8**: 2 sales, newest 2026-11-30 at $74
+- **PSA 8**: 3 sales, newest 2026-12-01 at $110
 
 ## 2000 Pokémon Team Rocket 1st Edition Rocket's Sneak Attack #16/82 Holo
-`rocket-s-sneak-attack-team-rocket-1st-edition-holo-16` · checked 2026-12-03 · Fanatics
+`rocket-s-sneak-attack-team-rocket-1st-edition-holo-16` · checked 2026-12-03 · Alt, Fanatics
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $528
-- **PSA 9**: 2 sales, newest 2026-11-23 at $138
+- **PSA 10**: 2 sales, newest 2026-12-01 at $1,000
+- **PSA 9**: 3 sales, newest 2026-12-01 at $130
 - **PSA 8**: 1 sale, newest 2026-11-30 at $54
-- **PSA 6**: 1 sale, newest 2026-11-23 at $31
+- **PSA 6**: 2 sales, newest 2026-12-01 at $49
 
 ## 2000 Pokémon Team Rocket Test Print Dark Charizard / Rocket's Sneak Attack #4/16, UV Coated Spectratech Foil
 `dark-charizard-team-rocket-test-print-4-16-spectratech` · checked 2026-12-03 · Goldin, Alt
@@ -1311,37 +1320,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-07-19 at $21,960
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Alakazam #1/82 Holo
-`dark-alakazam-team-rocket-unlimited-holo-1` · checked 2026-12-03 · Fanatics
+`dark-alakazam-team-rocket-unlimited-holo-1` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $2,370
+- **PSA 7**: 1 sale, newest 2026-12-01 at $70
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Arbok #2/82 Holo
-`dark-arbok-team-rocket-unlimited-holo-2` · checked 2026-12-03 · Fanatics
+`dark-arbok-team-rocket-unlimited-holo-2` · checked 2026-12-03 · Alt, Fanatics
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $91
+- **PSA 9**: 2 sales, newest 2026-12-01 at $125
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Blastoise #3/82 Holo
-`dark-blastoise-team-rocket-unlimited-holo-3` · checked 2026-12-03 · Fanatics
+`dark-blastoise-team-rocket-unlimited-holo-3` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $630
-- **PSA 7**: 1 sale, newest 2026-11-23 at $144
+- **PSA 8**: 1 sale, newest 2026-12-01 at $264
+- **PSA 7**: 2 sales, newest 2026-12-01 at $165
 - **PSA 6**: 1 sale, newest 2026-11-30 at $150
+- **PSA 5**: 1 sale, newest 2026-11-30 at $139
 - **PSA 2**: 1 sale, newest 2026-12-02 at $71
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Charizard #4/82 Holo
-`dark-charizard-team-rocket-unlimited-holo-4` · checked 2026-12-03 · Fanatics
+`dark-charizard-team-rocket-unlimited-holo-4` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 9**: 2 sales, newest 2026-11-27 at $945
-- **PSA 7**: 1 sale, newest 2026-11-30 at $252
+- **PSA 8**: 1 sale, newest 2026-12-01 at $700
+- **PSA 7**: 4 sales, newest 2026-12-01 at $295
 - **PSA 6**: 3 sales, newest 2026-11-30 at $216
 - **PSA 4**: 1 sale, newest 2026-11-30 at $138
 - **PSA 8.5**: 1 sale, newest 2026-11-30 at $516
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Dragonite #5/82 Holo
-`dark-dragonite-team-rocket-unlimited-holo-5` · checked 2026-12-03 · Fanatics
+`dark-dragonite-team-rocket-unlimited-holo-5` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $9,000
+- **PSA 8**: 2 sales, newest 2026-12-01 at $270
 - **PSA 7**: 1 sale, newest 2026-11-30 at $180
+- **PSA 6**: 1 sale, newest 2026-12-01 at $123
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Dugtrio #6/82 Holo
 `dark-dugtrio-team-rocket-unlimited-holo-6` · checked 2026-12-03 · Fanatics
@@ -1362,6 +1377,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `dark-raichu-team-rocket-unlimited-holo-83` · checked 2026-12-03 · Fanatics
 
 - **PSA 8**: 1 sale, newest 2026-11-30 at $132
+
+## 2000 Pokémon Team Rocket Unlimited Dark Weezing #14/82 Holo
+`dark-weezing-team-rocket-unlimited-holo-14` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-12-01 at $99
+- **PSA 7**: 2 sales, newest 2026-12-01 at $26
 
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics

@@ -26,6 +26,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-01",
+   "g": "PSA 7",
+   "usd": 112,
+   "v": "Alt (best offer)"
+  },
+  {
    "d": "2026-11-30",
    "g": "PSA 9",
    "usd": 216,
@@ -65,6 +71,7 @@
  "noSales": [],
  "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
  "sources": [
+  "Alt",
   "Fanatics"
  ],
  "asOf": "2026-12-03",

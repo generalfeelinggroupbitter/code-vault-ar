@@ -29,13 +29,17 @@
    "set": "Base Set 2",
    "year": 2000,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 15
   },
   {
    "set": "Team Rocket",
    "year": 2000,
    "note": "1st Edition and Unlimited; Dark Charizard, Here Comes Team Rocket",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 29
   },
   {
    "set": "Gym Heroes",
