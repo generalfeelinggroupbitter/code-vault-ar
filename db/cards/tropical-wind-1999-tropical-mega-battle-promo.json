@@ -1,0 +1,131 @@
+{
+ "id": "tropical-wind-1999-tropical-mega-battle-promo",
+ "name": "1999 Pokémon Japanese Tropical Mega Battle Promo Tropical Wind",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL WIND",
+  "1999"
+ ],
+ "not": [
+  "2004",
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "WORLD"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-05",
+   "g": "PSA 6",
+   "usd": 24999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "PSA Authentic",
+   "usd": 7999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-21",
+   "g": "PSA 8",
+   "usd": 19999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-09",
+   "g": "BGS 7.5",
+   "usd": 8000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "CGC 7.5",
+   "usd": 6437,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-24",
+   "g": "PSA 9",
+   "usd": 25000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-05",
+   "g": "PSA 7",
+   "usd": 10000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-05",
+   "g": "CGC 8.5",
+   "usd": 6544.44,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-10",
+   "g": "PSA Authentic",
+   "usd": 4000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-31",
+   "g": "PSA 6",
+   "usd": 7000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-04",
+   "g": "PSA 9",
+   "usd": 9900,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-12-21",
+   "g": "CGC 4",
+   "usd": 3000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-22",
+   "g": "PSA 8",
+   "usd": 7703.69,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-09-15",
+   "g": "CGC 10",
+   "usd": 14401,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-26",
+   "g": "PSA 4",
+   "usd": 4251,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-19",
+   "g": "CGC 8",
+   "usd": 6441.81,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-04-25",
+   "g": "PSA 1",
+   "usd": 4350,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "The 1999 Tropical Mega Battle participation prize. The later World Championships Tropical Wind promos (2004 onward) are different cards. Few copies trade, so sales are spread over 2024-2026.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "asOf": "2026-12-03",
+ "why": "grail",
+ "lang": "jp"
+}

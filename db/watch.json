@@ -1,18 +1,5 @@
 {
- "queue": [
-  {
-   "name": "1999 Pokemon Japanese Promo Tropical Mega Battle Tropical Wind",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "1998 Pokemon Japanese Promo Trophy Pikachu No.1 Trainer",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  }
- ],
+ "queue": [],
  "done": [
   {
    "name": "1999 Pokemon Base Set 1st Edition Charizard #4",
@@ -193,6 +180,20 @@
    "name": "1998 Pokemon Japanese CoroCoro Comics Illustrator Pikachu",
    "id": "pikachu-illustrator-1998-corocoro-promo",
    "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1999 Pokemon Japanese Promo Tropical Mega Battle Tropical Wind",
+   "id": "tropical-wind-1999-tropical-mega-battle-promo",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1998 Pokemon Japanese Promo Trophy Pikachu No.1 Trainer",
+   "id": "",
+   "result": "no-sales",
    "on": "2026-12-03",
    "cat": "grail"
   }
