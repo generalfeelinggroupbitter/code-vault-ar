@@ -12,7 +12,7 @@
 <link rel="icon" type="image/png" href="icons/code2-icon-192.png">
 <meta name="theme-color" content="#ffffff">
 <script>/* the app opens on the display case; the case's home button comes back here with ?home */
-if (!location.search && (matchMedia("(display-mode: standalone)").matches || navigator.standalone === true)) location.replace("case.html");</script>
+if (!location.search) location.replace("case.html");   // the display case is the app's home screen</script>
 <title>Code Vault</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -520,6 +520,7 @@ try { BUILTIN = (await (await fetch("slabs.json", { cache: "no-cache" })).json()
 catch (e) { BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", front: "slabs/dark-charizard-front.jpg", back: "slabs/dark-charizard-back.jpg", builtin: true }]; }
 // Codebase / Code Red: ?vault=<Code Name> shows someone else's slabs (their story becomes the first History pointer); your own vault and order are left alone
 const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
+const GO = new URLSearchParams(location.search).get("go") || "";   // the display case's tab bar: vault, scan, hold
 let VISITOR = null;
 if (VISIT) try {
   VISITOR = await (await fetch("social/" + VISIT + ".json", { cache: "no-cache" })).json();
@@ -1027,7 +1028,7 @@ function renderScans(grid, hist) {
   });
 }
 $("vtGrail").addEventListener("click", () => { vaultTab = "grail"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
-$("vClose").addEventListener("click", () => closeSheets());
+$("vClose").addEventListener("click", () => { if (GO === "vault") { location.replace(VISITOR ? "case.html?vault=" + VISITOR.code : "case.html"); return; } closeSheets(); });
 
 let showcase = null;
 function openShowcase(s) {
@@ -2016,12 +2017,15 @@ $("slabsBtn").addEventListener("click", () => openVault(false));
 $("scrim").addEventListener("click", closeSheets);
 (async () => {
   if (!VISITOR) try { const mine = await store.all(); mine.sort((a, b) => a.created - b.created); slabs = [...BUILTIN, ...mine]; } catch (e) { /* private mode: built-in only */ }
-  let last = null; try { last = VISITOR ? new URLSearchParams(location.search).get("slab") : localStorage.getItem("cvar.current"); } catch (e) {}
+  let last = null; try { last = new URLSearchParams(location.search).get("slab") || (VISITOR ? null : localStorage.getItem("cvar.current")); } catch (e) {}
   selectSlab(slabs.some((s) => s.id === last) ? last : BUILTIN[0].id);
   if (VISITOR) {   // someone's vault: say whose it is, and open the slab they picked
     document.querySelector("#start .eyebrow").textContent = "@" + VISITOR.code; document.querySelector("#start h1").textContent = "Hold " + VISITOR.display + "'s slabs";
-    const s = slabs.find((x) => x.id === last); if (s) { openVault(false); openShowcase(s); }
+    const s = slabs.find((x) => x.id === last); if (s && !GO) { openVault(false); openShowcase(s); }
   }
+  if (GO === "vault") openVault(false);   // from the tab bar on the display case
+  else if (GO === "scan") $("goScan").click();
+  else if (GO === "hold") $("go").click();
 })();
 
 // add a slab
@@ -2137,7 +2141,7 @@ $("goTilt").addEventListener("click", () => {
 canvas.addEventListener("dblclick", () => { if (mode === "tilt" && tiltS.beta != null) { tiltS.b0 = tiltS.beta; tiltS.g0 = tiltS.gamma; } });
 
 // home: switch the camera and torch off and go back to the start screen
-$("homeBtn").addEventListener("click", () => { try { if (stream) stream.getTracks().forEach((t) => t.stop()); } catch (e) {} if (VISITOR) { location.replace("hub.html#@" + VISITOR.code); return; } location.replace(location.pathname + "?home=1" + (/[?&]debug=1/.test(location.search) ? "&debug=1" : "")); });
+$("homeBtn").addEventListener("click", () => { try { if (stream) stream.getTracks().forEach((t) => t.stop()); } catch (e) {} if (VISITOR) { location.replace("case.html?vault=" + VISITOR.code); return; } if (GO) { location.replace("case.html"); return; } location.replace(location.pathname + "?home=1" + (/[?&]debug=1/.test(location.search) ? "&debug=1" : "")); });
 function setPill(text, ok) { $("pillText").textContent = text; $("pill").classList.toggle("ok", ok); }
 
 function toScreen(x, y) {

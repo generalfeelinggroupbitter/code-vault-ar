@@ -484,6 +484,53 @@ details summary { cursor: pointer; color: var(--spot); font-weight: 600; font-si
 
 /* disco prints: the same colour lift as the 3D slab, for flat pictures (vault grid, showcase, thumbnails) */
 img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filter: saturate(1.35) brightness(0.92) contrast(0.975); }
+
+/* ===== Main screen: only the Poké Ball on the case, a tab bar under it, everything else in Vault settings ===== */
+.dock { background: transparent !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; bottom: calc(92px + env(safe-area-inset-bottom, 0px)) !important; }
+.dock > .dk, .dock > .dk-sep, #showPanel, #addBtn { display: none !important; }
+body:not(.visiting) .home-btn { display: none; }
+.top { display: flex; align-items: center; justify-content: space-between; }
+.holdtop { display: inline-flex; align-items: center; gap: 7px; background: #e80012; color: #fff; text-decoration: none; font: 800 14px/1 Poppins, sans-serif; padding: 10px 14px 10px 11px; border-radius: 99px; box-shadow: 0 4px 16px rgba(232,0,18,.35); margin-right: 12px; }
+.holdtop svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.97); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 -4px 20px rgba(0,0,0,.18); }
+.tb { display: grid; justify-items: center; gap: 3px; border: 0; background: none; color: #111; text-decoration: none; font: 700 11px/1.1 Poppins, sans-serif; padding: 6px 2px; border-radius: 14px; cursor: pointer; }
+.tb svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.tb.scan { background: #e80012; color: #fff; }
+.tb:active { transform: scale(.95); }
+body.visiting #tbSettings { opacity: .35; pointer-events: none; }
+.setsheet { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; }
+.setsheet[hidden] { display: none; }
+.ssin { background: #fff; color: #111; width: 100%; max-width: 560px; margin: 0 auto; border-radius: 26px 26px 0 0; padding: 14px 18px calc(18px + env(safe-area-inset-bottom, 0px)); }
+.ssin .grab { width: 44px; height: 5px; border-radius: 9px; background: #ddd; margin: 0 auto 12px; }
+.ssin h3 { font: 900 22px/1 Poppins, sans-serif; margin: 2px 0 14px; letter-spacing: -.02em; }
+.sgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.sopt { display: grid; justify-items: center; gap: 7px; border: 0; background: #f3f3f4; color: #111; border-radius: 18px; padding: 14px 6px 12px; font: 700 12px/1.15 Poppins, sans-serif; text-align: center; cursor: pointer; }
+.sopt svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.sopt[aria-pressed="true"] { background: #111; color: #fff; }
+.sopt.red { background: #e80012; color: #fff; }
+.gate { position: fixed; inset: 0; z-index: 100; background: #fff; color: #111; display: grid; place-items: center; padding: 24px; }
+.gate[hidden] { display: none; }
+.gin { width: 100%; max-width: 380px; text-align: center; }
+.gword { font: 900 64px/1 Poppins, sans-serif; letter-spacing: -.05em; color: #e80012; margin-bottom: 18px; }
+.gin h2 { font: 900 26px/1.1 Poppins, sans-serif; margin: 0 0 6px; letter-spacing: -.02em; }
+.gin p { color: #6d7178; margin: 0 0 18px; font: 500 14px/1.45 Poppins, sans-serif; }
+.gin .gf { display: flex; align-items: center; background: #f3f3f4; border-radius: 14px; padding: 0 14px; margin-bottom: 10px; text-align: left; }
+.gin .gf i { font: 900 16px Poppins, sans-serif; color: #e80012; font-style: normal; }
+.gin .gf input { flex: 1; border: 0; background: none; font: 600 16px Poppins, sans-serif; padding: 14px 6px; outline: none; color: #111; }
+.gin .ghint { font: 700 12.5px Poppins, sans-serif; text-align: left; margin: -4px 0 10px 4px; min-height: 16px; }
+.gin .ghint.ok { color: #19a34a; } .gin .ghint.bad { color: #e80012; }
+.gbtn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; border: 0; border-radius: 99px; padding: 16px; background: #111; color: #fff; font: 800 16px Poppins, sans-serif; cursor: pointer; }
+.gbtn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.gbtn:disabled { opacity: .5; }
+.glink { border: 0; background: none; color: #6d7178; font: 700 13px Poppins, sans-serif; margin-top: 14px; cursor: pointer; text-decoration: underline; }
+.gerr { color: #e80012; font: 700 13px Poppins, sans-serif; min-height: 18px; margin-top: 12px; }
+.gnote { font: 600 11.5px/1.4 Poppins, sans-serif !important; color: #9a9da3 !important; margin-top: 16px !important; }
+
+.gate *, .setsheet * { box-sizing: border-box; }
+.gin .gf input { min-width: 0; width: 100%; }
+.holdtop { white-space: nowrap; flex: none; }
+body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#ballBtn { transform: scale(1.55); transform-origin: 50% 60%; }
 </style>
 
 <header class="top">
@@ -491,6 +538,7 @@ img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filt
     <h1>Code <span>Vault</span></h1>
   </div>
   <button class="btn primary" id="addBtn" type="button" hidden>+ Add slab</button>
+  <a class="holdtop" id="holdTop" href="index.html?go=hold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.6-2.6 6.5-6.2 6.5-2.4 0-3.9-1-5.2-2.7L4 15.2a1.5 1.5 0 0 1 2.3-1.9L8 15"/></svg>Hold your slab</a>
 </header>
 
 <div class="room">
@@ -608,6 +656,28 @@ img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filt
 
 <div class="toast" id="toast" hidden></div>
 
+
+<!-- the app's main screen: tab bar, vault settings, and the Face ID gate -->
+<nav class="tabbar" id="tabbar" aria-label="Code">
+  <a class="tb" href="hub.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><circle cx="17" cy="10" r="2.6"/><path d="M3 19.5c.6-3.3 2.9-5.2 6-5.2s5.4 1.9 6 5.2"/><path d="M15.2 14.8c.6-.3 1.2-.4 1.8-.4 2.2 0 3.8 1.5 4.3 4.6"/></svg><span>Codebase</span></a>
+  <button class="tb" id="tbSettings" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg><span>Vault settings</span></button>
+  <a class="tb scan" href="index.html?go=scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg><span>Scan comps</span></a>
+  <a class="tb" id="tbVault" href="index.html?go=vault"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="11" height="16" rx="2"/><path d="M10 6.5h5"/><path d="M4.5 6.5v12.5A2 2 0 0 0 6.5 21H15"/></svg><span>Vault</span></a>
+</nav>
+<div class="setsheet" id="setSheet" hidden>
+  <div class="ssin" role="dialog" aria-label="Vault settings">
+    <div class="grab"></div>
+    <h3>Vault settings</h3>
+    <div class="sgrid" id="setGrid"></div>
+  </div>
+</div>
+<div class="gate" id="gate" hidden>
+  <div class="gin">
+    <div class="gword">code</div>
+    <div id="gateBody"></div>
+    <p class="gerr" id="gateErr" role="alert"></p>
+  </div>
+</div>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>
 (() => {
@@ -1826,7 +1896,7 @@ let entryT = 1, loadToken = 0;
 async function showSlab(slab) {
   const token = ++loadToken;
   if (placing) setPlacing(false);
-  current = slab; slabGroup.visible = true; $("info").hidden = false; $("emptyCase").hidden = true; renderInfo(); markActive();
+  current = slab; window.__cvCurrent = slab; slabGroup.visible = true; $("info").hidden = false; $("emptyCase").hidden = true; renderInfo(); markActive();
   try {
     await document.fonts.ready;
     const [f, b] = await Promise.all([textureFor(slab, "front"), textureFor(slab, "back")]);
@@ -1875,7 +1945,7 @@ function syncBleed() {}
 let angle = -0.5, spinVel = 0, tilt = 0, autoSpin = !reduceMotion, flipTo = null;
 let dragging = false, lastX = 0, lastY = 0, lastT = 0, dragVel = 0;
 let pointerAim = null, pointerAimAt = 0;
-let zoom = 0.9, zoomNow = 0.9;
+let zoom = 0.04, zoomNow = 0.04;   // always opens on the wide view of the case
 const pointers = new Map();
 const SPIN_SPEED = 0.55;
 $("spinBtn").setAttribute("aria-pressed", String(autoSpin));
@@ -1888,7 +1958,7 @@ function setZoom(z, save = true) {
   if (save) try { localStorage.setItem("codevault.zoomv", String(zoom)); } catch (e) {}
 }
 $("zoomBtn").addEventListener("click", () => setZoom(zoom > (ZW + ZZ) / 2 ? ZW : ZZ));
-try { const v = parseFloat(localStorage.getItem("codevault.zoomv")); setZoom(isFinite(v) ? v : ZZ, false); } catch (e) { setZoom(ZZ, false); }
+setZoom(ZW, false);   // wide view every time the app opens
 canvas.addEventListener("wheel", (e) => { e.preventDefault(); setZoom(zoom - e.deltaY * 0.0015); }, { passive: false });
 let pinch = null;
 /* ---------- Place the swirl: tap or drag on the slab itself ---------- */
@@ -2934,5 +3004,119 @@ connect();
 })();
 </script>
 
+
+<script>
+/* ===== Main screen: Face ID gate, Hold your slab, tab bar and vault settings ===== */
+(() => {
+const $ = (id) => document.getElementById(id);
+const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
+if (VISIT) document.body.classList.add("visiting");
+// Hold your slab: the slab in front of you, on your hand
+$("holdTop").addEventListener("click", (e) => {
+  e.preventDefault();
+  const c = window.__cvCurrent, id = (c && c.id ? String(c.id) : "").replace(/^app-/, "");
+  location.href = "index.html?go=hold" + (VISIT ? "&vault=" + VISIT : "") + (id ? "&slab=" + encodeURIComponent(id) : "");
+});
+if (VISIT) $("tbVault").href = "index.html?go=vault&vault=" + VISIT;
+// Vault settings: everything that changes the case lives here, so the case itself only has the Poké Ball
+const IC = {
+  spin: '<path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/>',
+  flip: '<rect x="5" y="3" width="9" height="13" rx="1.5"/><path d="M17 8h1.5a1.5 1.5 0 0 1 1.5 1.5V19.5a1.5 1.5 0 0 1-1.5 1.5H10a1.5 1.5 0 0 1-1.5-1.5V19"/>',
+  zoom: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M8.5 11h5M11 8.5v5"/>',
+  scene: '<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>',
+  swirl: '<path d="M12 12a1.5 1.5 0 1 0 1.5-1.5 3.5 3.5 0 1 0 3.5 3.5 5.5 5.5 0 1 0-5.5 5.5"/>',
+  add: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 9v6M9 12h6"/>',
+  edit: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>',
+  lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+};
+function opt(label, icon, onClick, pressed) {
+  const b = document.createElement("button"); b.type = "button"; b.className = "sopt";
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + IC[icon] + "</svg><span>" + label + "</span>";
+  if (pressed != null) b.setAttribute("aria-pressed", String(pressed));
+  b.addEventListener("click", onClick); return b;
+}
+function renderSettings() {
+  const g = $("setGrid"); g.textContent = "";
+  const pressed = (id) => $(id).getAttribute("aria-pressed") === "true";
+  g.append(
+    opt("Auto-spin", "spin", () => { $("spinBtn").click(); renderSettings(); }, pressed("spinBtn")),
+    opt("Flip slab", "flip", () => { $("flipBtn").click(); closeSet(); }),
+    opt(pressed("zoomBtn") ? "Wide view" : "Zoom in", "zoom", () => { $("zoomBtn").click(); closeSet(); }),
+    opt("Black / white", "scene", () => { $("sceneBtn").click(); closeSet(); }),
+  );
+  if (!$("swirlBtn").hidden) g.append(opt("Place holo swirl", "swirl", () => { closeSet(); $("swirlBtn").click(); }));
+  g.append(
+    opt("Add a slab", "add", () => { closeSet(); $("addBtn").click(); }),
+    opt("Edit my slabs", "edit", () => { closeSet(); $("showPanel").click(); }),
+    opt("Lock app", "lock", () => { closeSet(); try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {} showGate(); }),
+  );
+}
+const closeSet = () => { $("setSheet").hidden = true; };
+$("tbSettings").addEventListener("click", () => { renderSettings(); $("setSheet").hidden = false; });
+$("setSheet").addEventListener("click", (e) => { if (e.target === $("setSheet")) closeSet(); });
+
+/* ---------- Face ID: sign up and unlock with a passkey (Face ID on iPhone) ----------
+   Beta: the passkey only unlocks the app on this phone. When accounts go live, the same passkey signs you in to your account on the server. */
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const ME = "cv.social.me", KEY = "cv.passkey";
+const canFace = !!(window.PublicKeyCredential && navigator.credentials && window.isSecureContext);
+const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const unb64 = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+const FACE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1M15 9.5v1M12 9.5v3.5h-1M9.5 15.5c1.4 1.2 3.6 1.2 5 0"/></svg>';
+let taken = [];
+fetch("social/index.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (taken = (j.profiles || []).map((p) => p.code))).catch(() => {});
+function done() { try { sessionStorage.setItem("cv.unlocked", "1"); } catch (e) {} $("gate").hidden = true; }
+const err = (t) => ($("gateErr").textContent = t || "");
+function faceError(e) {
+  return e && e.name === "NotAllowedError" ? "Face ID was cancelled. Try again." : e && e.name === "InvalidStateError" ? "This phone already has a Code passkey." : "Face ID isn't available here: " + ((e && e.message) || "unknown error");
+}
+async function signUp(code, display) {
+  if (canFace) {
+    const cred = await navigator.credentials.create({ publicKey: {
+      challenge: crypto.getRandomValues(new Uint8Array(32)), rp: { name: "Code" },
+      user: { id: crypto.getRandomValues(new Uint8Array(16)), name: "@" + code, displayName: display || "@" + code },
+      pubKeyCredParams: [{ type: "public-key", alg: -7 }, { type: "public-key", alg: -257 }],
+      authenticatorSelection: { authenticatorAttachment: "platform", userVerification: "required", residentKey: "preferred" }, timeout: 60000 } });
+    store.set(KEY, b64(cred.rawId));
+  }
+  const me = store.get(ME, {}); store.set(ME, { visibility: "crew", color: "#e80012", bio: "", ...me, code, display: display || me.display || "" });
+  done();
+}
+async function unlock() {
+  if (canFace && store.get(KEY, "")) {
+    await navigator.credentials.get({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), allowCredentials: [{ type: "public-key", id: unb64(store.get(KEY, "")) }], userVerification: "required", timeout: 60000 } });
+  }
+  done();
+}
+function showGate() {
+  const me = store.get(ME, {}), body = $("gateBody"); err(""); body.textContent = ""; $("gate").hidden = false;
+  if (me.code && (store.get(KEY, "") || !canFace)) {
+    body.innerHTML = '<h2>Welcome back</h2><p>@' + me.code + '</p><button class="gbtn" id="gUnlock" type="button">' + FACE + (canFace ? "Unlock with Face ID" : "Continue") + '</button><button class="glink" id="gSwitch" type="button">Not you? Start a new profile</button>';
+    $("gUnlock").addEventListener("click", async () => { err(""); try { await unlock(); } catch (e) { err(faceError(e)); } });
+    $("gSwitch").addEventListener("click", () => { store.set(KEY, ""); store.set(ME, { ...me, code: "" }); showGate(); });
+    return;
+  }
+  body.innerHTML = '<h2>Make your vault yours</h2><p>Pick a Code Name. Collectors use it to find you and add you to their Codebase.</p>' +
+    '<label class="gf"><i>@</i><input id="gCode" placeholder="codename" autocapitalize="off" autocomplete="username" spellcheck="false" maxlength="20"></label><div class="ghint" id="gHint"></div>' +
+    '<label class="gf"><input id="gName" placeholder="Your name (optional)" maxlength="30" autocomplete="name"></label>' +
+    '<button class="gbtn" id="gSign" type="button" disabled>' + FACE + (canFace ? "Sign up with Face ID" : "Continue") + '</button>' +
+    '<p class="gnote">Beta: your profile and Face ID key stay on this phone for now. Apple and Google sign-in come with accounts.</p>';
+  const code = $("gCode"), hint = $("gHint"), btn = $("gSign");
+  const check = () => {
+    const v = code.value.toLowerCase().replace(/[^a-z0-9_]/g, ""); if (v !== code.value) code.value = v;
+    let ok = false;
+    if (!v) hint.textContent = ""; else if (v.length < 3) { hint.className = "ghint bad"; hint.textContent = "At least 3 letters"; }
+    else if (taken.includes(v)) { hint.className = "ghint bad"; hint.textContent = "@" + v + " is taken"; }
+    else { hint.className = "ghint ok"; hint.textContent = "✓ @" + v + " is free"; ok = true; }
+    btn.disabled = !ok; return ok;
+  };
+  code.addEventListener("input", check);
+  btn.addEventListener("click", async () => { if (!check()) return; err(""); btn.disabled = true; try { await signUp(code.value, $("gName").value.trim()); } catch (e) { err(faceError(e)); btn.disabled = false; } });
+}
+let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") === "1"; } catch (e) {}
+if (!unlocked && !VISIT) showGate();
+window.__cvGate = { showGate, done };
+})();
+</script>
 <script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
 </body></html>
