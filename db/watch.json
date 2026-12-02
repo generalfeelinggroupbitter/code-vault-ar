@@ -7,31 +7,13 @@
    "added": "2026-12-03"
   },
   {
-   "name": "2006 Pokemon EX Dragon Frontiers Charizard Gold Star #100",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "2005 Pokemon EX Deoxys Rayquaza Gold Star #107",
    "cat": "grail",
    "why": "classic grail seed list",
    "added": "2026-12-03"
   },
   {
-   "name": "2007 Pokemon POP Series 5 Umbreon Gold Star #17",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "2007 Pokemon POP Series 5 Espeon Gold Star #16",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "2003 Pokemon Skyridge Crystal Charizard #146",
    "cat": "grail",
    "why": "classic grail seed list",
    "added": "2026-12-03"
@@ -179,6 +161,27 @@
   {
    "name": "2002 Pokemon Neo Destiny 1st Edition Shining Charizard #107",
    "id": "shining-charizard-neo-destiny-1st-edition-holo-107",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2003 Pokemon Skyridge Crystal Charizard #146",
+   "id": "charizard-skyridge-crystal-holo-146",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2006 Pokemon EX Dragon Frontiers Charizard Gold Star #100",
+   "id": "charizard-dragon-frontiers-gold-star-100",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2007 Pokemon POP Series 5 Umbreon Gold Star #17",
+   "id": "umbreon-pop-series-5-gold-star-17",
    "result": "added",
    "on": "2026-12-03",
    "cat": "grail"

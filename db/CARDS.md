@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-337 cards, 2548 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+341 cards, 2638 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2556,11 +2556,64 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-23 at $1,980
 - **BGS 9**: 1 sale, newest 2026-11-30 at $1,470
 
+## 2003 Pokémon Skyridge Crystal Charizard #146/144 Holo
+`charizard-skyridge-crystal-holo-146` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-07-29 at $48,811
+- **PSA 9**: 8 sales, newest 2026-11-22 at $28,100
+- **PSA 8**: 2 sales, newest 2026-08-18 at $21,000
+- **PSA 6**: 1 sale, newest 2026-10-16 at $16,500
+- **PSA 5**: 1 sale, newest 2026-11-15 at $7,200
+- **PSA 4**: 3 sales, newest 2026-11-29 at $7,952
+- **PSA 3**: 3 sales, newest 2026-10-10 at $8,999
+- **PSA 2**: 3 sales, newest 2026-09-10 at $6,300
+- **PSA 1**: 9 sales, newest 2026-11-26 at $4,200
+
+## 2003 Pokémon Skyridge Crystal Charizard #146/144 Reverse Holo
+`charizard-skyridge-crystal-reverse-holo-146` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-09-20 at $30,000
+- **PSA 9**: 2 sales, newest 2026-10-25 at $10,769
+- **PSA 8**: 3 sales, newest 2026-07-27 at $4,500
+- **PSA 7**: 1 sale, newest 2026-11-21 at $3,750
+- **PSA 6**: 3 sales, newest 2026-10-05 at $3,600
+- **PSA 3**: 1 sale, newest 2026-08-04 at $1,950
+- **PSA 1**: 1 sale, newest 2026-11-01 at $1,776
+- **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
+
+## 2006 Pokémon EX Dragon Frontiers Charizard Gold Star #100/101
+`charizard-dragon-frontiers-gold-star-100` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 9**: 2 sales, newest 2026-11-15 at $33,099
+- **PSA 8**: 5 sales, newest 2026-11-23 at $16,500
+- **PSA 7**: 2 sales, newest 2026-11-20 at $12,800
+- **PSA 6**: 3 sales, newest 2026-11-24 at $9,000
+- **PSA 5**: 5 sales, newest 2026-11-29 at $6,000
+- **PSA 4**: 3 sales, newest 2026-11-10 at $5,700
+- **PSA 3**: 3 sales, newest 2026-11-30 at $5,500
+- **PSA 2**: 2 sales, newest 2026-11-08 at $5,000
+- **PSA 1**: 8 sales, newest 2026-11-22 at $3,850
+- **CGC 4.5**: 1 sale, newest 2026-10-24 at $6,600
+- **PSA 1.5**: 1 sale, newest 2026-10-20 at $6,000
+- **PSA 6.5**: 1 sale, newest 2026-11-21 at $9,900
+- **PSA 8.5**: 1 sale, newest 2026-11-01 at $25,659
+
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics
 
 - **PSA 9**: 12 sales, newest 2026-10-18 at $17,500
 - **PSA 7**: 14 sales, newest 2026-11-29 at $710
+
+## 2007 Pokémon POP Series 5 Umbreon Gold Star #17
+`umbreon-pop-series-5-gold-star-17` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $76,100
+- **PSA 8**: 1 sale, newest 2026-11-26 at $22,700
+- **PSA 7**: 1 sale, newest 2026-10-30 at $30,000
+- **PSA 4**: 1 sale, newest 2026-10-20 at $15,999
+- **PSA 2**: 1 sale, newest 2026-10-13 at $14,000
+- **PSA 1**: 2 sales, newest 2026-11-03 at $11,211
+- **PSA 2.5**: 1 sale, newest 2026-11-20 at $14,100
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
 `naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-01 · eBay, Alt
