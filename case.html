@@ -544,6 +544,37 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
 .addtop svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
 html[data-scene="black"] .addtop { background: #fff; color: #111; }
 body.visiting .addtop { display: none; }
+/* sign up welcome + tour */
+.gbtn.apple { background: #000; color: #fff; margin-bottom: 10px; }
+.gbtn.apple svg, .gbtn.alt svg { stroke: none; }
+.gate.ob { place-items: start center; overflow-y: auto; padding-top: calc(28px + env(safe-area-inset-top, 0px)); }
+.gate.ob .gword { font-size: 40px; margin-bottom: 10px; }
+.gin .obback { display: block; border: 0; background: none; color: #6d7178; font: 700 14px Poppins, sans-serif; padding: 4px 0; margin: 0 0 6px; cursor: pointer; }
+.obdots { display: flex; gap: 6px; justify-content: center; margin: 0 0 16px; }
+.obdots i { width: 22px; height: 4px; border-radius: 4px; background: #e4e4e6; } .obdots i.on { background: #e80012; }
+.obchips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 0 0 16px; }
+.obchips button { border: 1.5px solid #e1e1e4; background: #fff; color: #111; border-radius: 99px; padding: 9px 14px; font: 700 13.5px Poppins, sans-serif; cursor: pointer; }
+.obchips button[aria-pressed="true"] { background: #e80012; border-color: #e80012; color: #fff; }
+.oblab { font: 800 12px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin: 4px 0 10px; }
+.obface { display: grid; place-items: center; margin: 4px 0 22px; } .obface svg { width: 84px; height: 84px; fill: none; stroke: #e80012; stroke-width: 1.4; stroke-linecap: round; }
+.gin .gbtn + .gbtn.alt { margin-top: 10px; }
+.oblist { display: grid; gap: 10px; margin: 0 0 18px; text-align: left; }
+.obbase { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 16px; background: #f5f5f6; }
+.obtile { flex: none; width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; color: #fff; font: 900 15px Poppins, sans-serif; }
+.obtxt { flex: 1; min-width: 0; display: grid; gap: 2px; } .obtxt b { font: 800 15px Poppins, sans-serif; } .obtxt small { font: 500 12px/1.35 Poppins, sans-serif; color: #6d7178; }
+.objoin { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 0; background: #e80012; color: #fff; font: 800 20px/1 Poppins, sans-serif; cursor: pointer; }
+.objoin.in { background: #111; font-size: 16px; }
+.tshade { position: fixed; inset: 0; z-index: 120; background: rgba(0,0,0,.6); }
+.tring { position: fixed; z-index: 120; box-shadow: 0 0 0 9999px rgba(0,0,0,.6), 0 0 0 3px #e80012; pointer-events: none; transition: all .3s ease; }
+.tcard { position: fixed; z-index: 121; left: 16px; right: 16px; max-width: 380px; margin: 0 auto; background: #fff; color: #111; border-radius: 20px; padding: 18px 18px 14px; box-shadow: 0 12px 40px rgba(0,0,0,.35); font-family: Poppins, sans-serif; }
+.tcard .tnum { font: 800 11px Poppins, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #e80012; }
+.tcard h3 { font: 900 20px/1.15 Poppins, sans-serif; margin: 4px 0 6px; letter-spacing: -.01em; }
+.tcard p { font: 500 14px/1.45 Poppins, sans-serif; color: #55595f; margin: 0 0 14px; }
+.tbtns { display: flex; gap: 8px; align-items: center; }
+.tbtns button { border: 0; border-radius: 99px; padding: 10px 16px; font: 800 14px Poppins, sans-serif; cursor: pointer; }
+.tbtns .tskip { background: none; color: #9a9da3; padding-left: 0; margin-right: auto; }
+.tbtns .tback { background: #f1f1f2; color: #111; } .tbtns .tnext { background: #e80012; color: #fff; }
+
 body.noinfo #info { display: none !important; }
 .sgrid.quick { grid-template-columns: repeat(4, 1fr); }
 .sgrid.quick .sopt { font-size: 11px; padding: 12px 4px 10px; }
@@ -3106,7 +3137,7 @@ if (VISIT) $("tbVault").href = "index.html?go=vault&vault=" + VISIT;
 // a red dot on Code Base when a base you're in has new messages (beta: sample chats; live: real ones, plus a phone notification)
 fetch("social/bases.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {
   const get = (k, d) => { try { const v = localStorage.getItem("cv.social." + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
-  const me = (get("me", {}) || {}).code || "", joined = get("bases", ["test-print-society"]);
+  const me = (get("me", {}) || {}).code || "", joined = get("bases", localStorage.getItem("cv.owner") === "1" ? ["test-print-society"] : []);
   const n = (j.bases || []).filter((b) => joined.includes(b.id) && get("notify." + b.id, true) !== null).reduce((t, b) => t + (b.chat || []).filter((m) => m.from !== me && m.at > get("read." + b.id, "")).length, 0);
   const t = document.querySelector('.tabbar a[href="hub.html"]'); if (n && t) { t.classList.add("has"); t.setAttribute("aria-label", "Code Base, " + n + " new messages"); }
 }).catch(() => {});
@@ -3118,6 +3149,7 @@ const IC = {
   zoom: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M8.5 11h5M11 8.5v5"/>',
   swirl: '<path d="M12 12a1.5 1.5 0 1 0 1.5-1.5 3.5 3.5 0 1 0 3.5 3.5 5.5 5.5 0 1 0-5.5 5.5"/>',
   add: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 9v6M9 12h6"/>',
+  tour: '<circle cx="12" cy="12" r="8.5"/><path d="M9.8 9.6a2.3 2.3 0 1 1 3.2 2.1c-.6.3-1 .8-1 1.5v.5M12 16.6v.2"/>',
 };
 function opt(label, icon, onClick, pressed) {
   const b = document.createElement("button"); b.type = "button"; b.className = "sopt";
@@ -3142,6 +3174,7 @@ function renderSettings() {
     opt("Flip slab", "flip", () => { $("flipBtn").click(); closeSet(); }),
     opt(pressed("zoomBtn") ? "Wide view" : "Zoom in", "zoom", () => { $("zoomBtn").click(); closeSet(); }),
   );
+  if (!VISIT) quick.append(opt("Show me around", "tour", () => { closeSet(); window.__cvGate && window.__cvGate.startTour(); }));
   if (!$("swirlBtn").hidden) quick.append(opt("Holo swirl", "swirl", () => { closeSet(); $("swirlBtn").click(); }));
   const L = window.__cvLook ? window.__cvLook.get() : {}, set = (k, v) => { if (window.__cvLook) window.__cvLook.set({ ...window.__cvLook.get(), [k]: v }); };
   const title = (t) => { const d = document.createElement("div"); d.className = "slabel"; d.textContent = t; return d; };
@@ -3159,80 +3192,208 @@ $("tbSettings").addEventListener("click", () => { renderSettings(); $("setSheet"
 $("setSheet").addEventListener("click", (e) => { if (e.target === $("setSheet")) closeSet(); });
 
 /* ---------- Log in / Sign up ----------
-   Face ID works now: a passkey on this phone (Face ID on iPhone). Apple and Google switch on with accounts (Supabase);
-   until then their buttons say so. Beta: the profile and passkey stay on this phone. */
+   Sign up: Apple or Google only. Then a short welcome (Code Name, what you collect, Face ID for quick log-in, bases for you)
+   and a click-through tour of the main screen. Log in: Apple, Google, or Face ID if you turned it on.
+   Beta: Apple and Google connect for real when Code accounts go live (Supabase); until then the account stays on this phone. */
 const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 const ME = "cv.social.me", KEY = "cv.passkey";
 const canFace = !!(window.PublicKeyCredential && navigator.credentials && window.isSecureContext);
 const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const unb64 = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
 const FACE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1M15 9.5v1M12 9.5v3.5h-1M9.5 15.5c1.4 1.2 3.6 1.2 5 0"/></svg>';
-const APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.9-4.2zM13.9 5.1c.7-.9 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>';
-const GOOGLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z"/><path fill="#FBBC05" d="M6.4 14a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9.1z"/><path fill="#EA4335" d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6z"/></svg>';
-let taken = [];
+const APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.9-4.2zM13.9 5.1c.7-.9 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>';
+const GOOGLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" stroke="none" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z"/><path fill="#34A853" stroke="none" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z"/><path fill="#FBBC05" stroke="none" d="M6.4 14a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9.1z"/><path fill="#EA4335" stroke="none" d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6z"/></svg>';
+let taken = [], bases = [];
 fetch("social/index.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (taken = (j.profiles || []).map((p) => p.code))).catch(() => {});
-function done() { try { sessionStorage.setItem("cv.unlocked", "1"); } catch (e) {} $("gate").hidden = true; }
+fetch("social/bases.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (bases = j.bases || [])).catch(() => {});
 const err = (t) => ($("gateErr").textContent = t || "");
-function faceError(e) {
-  return e && e.name === "NotAllowedError" ? "Face ID was cancelled or no Code account was found on this phone." : e && e.name === "InvalidStateError" ? "This phone already has a Code passkey. Log in instead." : "Face ID isn't available here: " + ((e && e.message) || "unknown error");
-}
-const soon = (who) => err(who + " sign-in switches on when Code accounts go live. Use Face ID for now.");
-async function signUp(code, display) {
-  if (canFace) {
-    const cred = await navigator.credentials.create({ publicKey: {
-      challenge: crypto.getRandomValues(new Uint8Array(32)), rp: { name: "Code" },
-      user: { id: crypto.getRandomValues(new Uint8Array(16)), name: "@" + code, displayName: display || "@" + code },
-      pubKeyCredParams: [{ type: "public-key", alg: -7 }, { type: "public-key", alg: -257 }],
-      authenticatorSelection: { authenticatorAttachment: "platform", userVerification: "required", residentKey: "required" }, timeout: 60000 } });
-    store.set(KEY, b64(cred.rawId));
-  }
-  const me = store.get(ME, {}); store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...me, code, display: display || me.display || "" });
-  done();
-  if (!window.__cvCurrent) $("addPrompt").hidden = false;   // a new vault: add slabs now, or later from the + button
-}
-async function logIn() {
-  if (!canFace) { if (store.get(ME, {}).code) { done(); return; } throw Object.assign(new Error("No account"), { name: "NotAllowedError" }); }
-  const id = store.get(KEY, "");
-  const cred = await navigator.credentials.get({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), allowCredentials: id ? [{ type: "public-key", id: unb64(id) }] : [], userVerification: "required", timeout: 60000 } });
-  if (!id) store.set(KEY, b64(cred.rawId));
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function unlock() { try { sessionStorage.setItem("cv.unlocked", "1"); } catch (e) {} $("gate").hidden = true; }
+function done() {   // into the vault: finish the welcome first if it was left half-way
   const me = store.get(ME, {});
-  if (!me.code && cred.response && cred.response.userHandle) store.set(ME, { visibility: "crew", color: "#e80012", ...me });
+  if (!me.code || !me.onboarded) { onboard(); return; }
+  unlock(); startTour();
+}
+function faceError(e) {
+  return e && e.name === "NotAllowedError" ? "Face ID was cancelled, or Face ID isn't turned on for Code on this phone. Log in with Apple or Google." : "Face ID isn't available here: " + ((e && e.message) || "unknown error");
+}
+function viaProvider(who) {   // beta: no real Apple/Google round trip yet
+  const me = store.get(ME, {});
+  store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...me, provider: who });
   done();
+}
+async function faceLogIn() {
+  const id = store.get(KEY, "");
+  if (!canFace || !id) throw Object.assign(new Error(""), { name: "NotAllowedError" });
+  await navigator.credentials.get({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), allowCredentials: [{ type: "public-key", id: unb64(id) }], userVerification: "required", timeout: 60000 } });
+  done();
+}
+async function turnOnFace(code) {
+  const cred = await navigator.credentials.create({ publicKey: {
+    challenge: crypto.getRandomValues(new Uint8Array(32)), rp: { name: "Code" },
+    user: { id: crypto.getRandomValues(new Uint8Array(16)), name: "@" + code, displayName: "@" + code },
+    pubKeyCredParams: [{ type: "public-key", alg: -7 }, { type: "public-key", alg: -257 }],
+    authenticatorSelection: { authenticatorAttachment: "platform", userVerification: "required", residentKey: "preferred" }, timeout: 60000 } });
+  store.set(KEY, b64(cred.rawId));
 }
 let gateMode = null;
 function showGate(mode) {
-  const me = store.get(ME, {}), body = $("gateBody"); err(""); body.textContent = ""; $("gate").hidden = false;
-  gateMode = mode || (me.code && store.get(KEY, "") ? "login" : me.code ? "login" : "signup");
+  const me = store.get(ME, {}), body = $("gateBody"); err(""); body.textContent = ""; $("gate").hidden = false; $("gate").classList.remove("ob");
+  gateMode = mode || (me.code ? "login" : "signup");
   const tabs = '<div class="gtabs"><button type="button" id="gtLogin" aria-pressed="' + (gateMode === "login") + '">Log in</button><button type="button" id="gtSign" aria-pressed="' + (gateMode === "signup") + '">Sign up</button></div>';
-  const others = '<div class="gor">or</div><button class="gbtn alt" id="gApple" type="button">' + APPLE + "Continue with Apple</button>" + '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + "Continue with Google</button>";
+  const verb = gateMode === "login" ? "Log in" : "Sign up";
+  const providers = '<button class="gbtn apple" id="gApple" type="button">' + APPLE + verb + " with Apple</button>" + '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + verb + " with Google</button>";
   if (gateMode === "login") {
-    body.innerHTML = tabs + "<h2>" + (me.code ? "Welcome back" : "Log in") + "</h2><p>" + (me.code ? "@" + me.code : "Use the Face ID you signed up with on this phone.") + "</p>" +
-      '<button class="gbtn" id="gFace" type="button">' + FACE + (canFace ? "Log in with Face ID" : "Continue") + "</button>" + others;
-    $("gFace").addEventListener("click", async () => { err(""); try { await logIn(); } catch (e) { err(faceError(e)); } });
+    const face = canFace && store.get(KEY, "");
+    body.innerHTML = tabs + "<h2>" + (me.code ? "Welcome back" : "Log in") + "</h2><p>" + (me.code ? "@" + esc(me.code) : "Log in with the account you signed up with.") + "</p>" + providers +
+      (face ? '<div class="gor">or</div><button class="gbtn" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" : "");
+    if (face) $("gFace").addEventListener("click", async () => { err(""); try { await faceLogIn(); } catch (e) { err(faceError(e)); } });
   } else {
-    body.innerHTML = tabs + "<h2>Make your vault yours</h2><p>Pick your Code Name. It\'s your name on Code: what everyone sees, and how friends find you.</p>" +
-      '<label class="gf"><i>@</i><input id="gCode" placeholder="codename" autocapitalize="off" autocomplete="username" spellcheck="false" maxlength="20"></label><div class="ghint" id="gHint"></div>' +
-      
-      '<button class="gbtn" id="gSign" type="button" disabled>' + FACE + (canFace ? "Sign up with Face ID" : "Continue") + "</button>" + others +
-      '<p class="gnote">Beta: your profile and Face ID key stay on this phone for now.</p>';
-    const code = $("gCode"), hint = $("gHint"), btn = $("gSign");
+    body.innerHTML = tabs + "<h2>Join Code</h2><p>Sign up with Apple or Google. Next you'll pick your Code Name.</p>" + providers +
+      '<p class="gnote">Beta: your account stays on this phone until Code accounts go live.</p>';
+  }
+  $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
+  $("gApple").addEventListener("click", () => viaProvider("apple")); $("gGoogle").addEventListener("click", () => viaProvider("google"));
+}
+
+/* ---------- Welcome: Code Name, what you collect, Face ID, bases for you ---------- */
+const LIKES = [["vintage", "Vintage WOTC"], ["japanese", "Japanese"], ["modern", "Modern alt arts"], ["testprints", "Test prints & errors"],
+  ["goldstar", "Gold Stars & Shinings"], ["promos", "Promos & trophies"], ["sealed", "Sealed"], ["raw", "Raw cards"]];
+const FAVS = ["Charizard", "Pikachu", "Umbreon", "Lugia", "Mewtwo", "Rayquaza", "Gengar", "Blastoise", "Eevee", "Mew"];
+const GRADERS_PICK = ["PSA", "CGC", "BGS", "TAG"];
+function chips(list, picked, multi = true) {
+  const box = document.createElement("div"); box.className = "obchips";
+  list.forEach(([v, t]) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t; b.setAttribute("aria-pressed", String(picked.includes(v)));
+    b.addEventListener("click", () => { const on = b.getAttribute("aria-pressed") !== "true"; if (!multi) [...box.children].forEach((x) => x.setAttribute("aria-pressed", "false"));
+      b.setAttribute("aria-pressed", String(on)); const i = picked.indexOf(v); if (on && i < 0) picked.push(v); if (!on && i >= 0) picked.splice(i, 1); box.dispatchEvent(new Event("pick")); });
+    box.append(b); });
+  return box;
+}
+function basesFor(me) {
+  const want = new Set([...(me.likes || []), ...(me.favs || []).map((f) => f.toLowerCase())]);
+  const pub = bases.filter((b) => b.visibility === "public");
+  const score = (b) => (b.tags || []).filter((t) => want.has(t)).length;
+  return pub.map((b) => [score(b), b]).sort((a, b) => b[0] - a[0] || b[1].members.length - a[1].members.length).map((x) => x[1]);
+}
+function onboard(step) {
+  const me = store.get(ME, {}), body = $("gateBody"); err(""); $("gate").hidden = false; $("gate").classList.add("ob");
+  const save = (o) => store.set(ME, { ...store.get(ME, {}), ...o });
+  step = step || (me.code ? (me.likes ? (me.faceAsked || !canFace ? "bases" : "face") : "likes") : "name");
+  const ORDER = ["name", "likes", "face", "bases"].filter((s) => s !== "face" || canFace), at = ORDER.indexOf(step);
+  body.textContent = "";
+  const dots = document.createElement("div"); dots.className = "obdots"; ORDER.forEach((_, i) => { const d = document.createElement("i"); if (i <= at) d.className = "on"; dots.append(d); });
+  const h = document.createElement("h2"), p = document.createElement("p"), next = document.createElement("button");
+  next.type = "button"; next.className = "gbtn"; body.append(dots, h, p);
+  const go = (s) => onboard(s), nextOf = () => ORDER[at + 1];
+  if (step === "name") {
+    h.textContent = "Pick your Code Name"; p.textContent = "It's your name on Code: what everyone sees, and how friends find you. You can't change it later, so make it yours.";
+    const wrap = document.createElement("div"); wrap.innerHTML = '<label class="gf"><i>@</i><input id="gCode" placeholder="codename" autocapitalize="off" autocomplete="username" spellcheck="false" maxlength="20"></label><div class="ghint" id="gHint"></div>';
+    body.append(wrap); next.textContent = "Next"; next.disabled = true; body.append(next);
+    const code = $("gCode"), hint = $("gHint");
     const check = () => {
       const v = code.value.toLowerCase().replace(/[^a-z0-9_]/g, ""); if (v !== code.value) code.value = v;
       let ok = false;
-      if (!v) hint.textContent = ""; else if (v.length < 3) { hint.className = "ghint bad"; hint.textContent = "At least 3 letters"; }
+      if (!v) { hint.className = "ghint"; hint.textContent = "Letters, numbers and _"; } else if (v.length < 3) { hint.className = "ghint bad"; hint.textContent = "At least 3 characters"; }
       else if (taken.includes(v)) { hint.className = "ghint bad"; hint.textContent = "@" + v + " is taken"; }
       else { hint.className = "ghint ok"; hint.textContent = "✓ @" + v + " is free"; ok = true; }
-      btn.disabled = !ok; return ok;
+      next.disabled = !ok; return ok;
     };
-    code.addEventListener("input", check);
-    btn.addEventListener("click", async () => { if (!check()) return; err(""); btn.disabled = true; try { await signUp(code.value, ""); } catch (e) { err(faceError(e)); btn.disabled = false; } });
+    code.addEventListener("input", check); check();
+    code.addEventListener("keydown", (e) => { if (e.key === "Enter" && check()) next.click(); });
+    next.addEventListener("click", () => { if (!check()) return; save({ code: code.value }); go(nextOf()); });
+  } else if (step === "likes") {
+    h.textContent = "What do you collect?"; p.textContent = "Pick as many as you like. We'll use it to find your people.";
+    const likes = [...(me.likes || [])], favs = [...(me.favs || [])], gr = [...(me.graders || [])];
+    const lab = (t) => { const d = document.createElement("div"); d.className = "oblab"; d.textContent = t; return d; };
+    const c1 = chips(LIKES, likes), c2 = chips(FAVS.map((f) => [f, f]), favs), c3 = chips(GRADERS_PICK.map((g) => [g, g]), gr);
+    body.append(c1, lab("Favourite Pokémon"), c2, lab("Who grades your slabs?"), c3);
+    next.textContent = "Next"; body.append(next);
+    const sync = () => { next.disabled = !likes.length; next.textContent = likes.length ? "Next" : "Pick at least one"; }; c1.addEventListener("pick", sync); sync();
+    next.addEventListener("click", () => { save({ likes, favs, graders: gr }); go(nextOf()); });
+  } else if (step === "face") {
+    h.textContent = "Quick log in with Face ID?"; p.textContent = "Next time, just look at your phone to open your vault. You can still log in with Apple or Google.";
+    const ic = document.createElement("div"); ic.className = "obface"; ic.innerHTML = FACE; body.append(ic);
+    next.innerHTML = FACE + "Turn on Face ID"; body.append(next);
+    const skip = document.createElement("button"); skip.type = "button"; skip.className = "gbtn alt"; skip.textContent = "Not now"; body.append(skip);
+    next.addEventListener("click", async () => { err(""); next.disabled = true; try { await turnOnFace(store.get(ME, {}).code); save({ faceAsked: true }); go(nextOf()); } catch (e) { next.disabled = false; err(e && e.name === "NotAllowedError" ? "Face ID was cancelled. Try again, or tap Not now." : "Face ID isn't available here."); } });
+    skip.addEventListener("click", () => { save({ faceAsked: true }); go(nextOf()); });
+  } else {
+    h.textContent = "Bases for you"; p.textContent = "Bases are groups of collectors who love the same cards. Public ones are open to everyone: tap + to join. Find more in Code Base.";
+    const list = document.createElement("div"); list.className = "oblist"; body.append(list);
+    const joined = new Set(JSON.parse(localStorage.getItem("cv.social.bases") || "[]"));
+    const draw = () => {
+      list.textContent = ""; const pick = basesFor(store.get(ME, {})).slice(0, 4);
+      if (!pick.length) { const e = document.createElement("p"); e.textContent = "Public bases will show up here."; list.append(e); }
+      pick.forEach((b) => {
+        const row = document.createElement("div"); row.className = "obbase";
+        row.innerHTML = '<span class="obtile" style="background:' + esc(b.color || "#e80012") + '">' + esc(b.icon || b.name[0]) + '</span><span class="obtxt"><b>' + esc(b.name) + "</b><small>" + esc(b.about || "") + " · " + b.members.length + " members</small></span>";
+        const j = document.createElement("button"); j.type = "button"; j.className = joined.has(b.id) ? "objoin in" : "objoin"; j.textContent = joined.has(b.id) ? "✓" : "+";
+        j.setAttribute("aria-label", (joined.has(b.id) ? "Leave " : "Join ") + b.name);
+        j.addEventListener("click", () => { joined.has(b.id) ? joined.delete(b.id) : joined.add(b.id); try { localStorage.setItem("cv.social.bases", JSON.stringify([...joined])); } catch (e) {} draw(); });
+        row.append(j); list.append(row);
+      });
+    };
+    if (bases.length) draw(); else fetch("social/bases.json").then((r) => r.json()).then((j) => { bases = j.bases || []; draw(); }).catch(draw);
+    next.textContent = "Enter my vault"; body.append(next);
+    next.addEventListener("click", () => { save({ onboarded: true }); try { localStorage.removeItem("cv.tour.done"); } catch (e) {} unlock(); startTour(); });
   }
-  $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
-  $("gApple").addEventListener("click", () => soon("Apple")); $("gGoogle").addEventListener("click", () => soon("Google"));
+  if (at > 0) { const back = document.createElement("button"); back.type = "button"; back.className = "obback"; back.textContent = "← Back"; back.addEventListener("click", () => go(ORDER[at - 1])); body.prepend(back); }
 }
+
+/* ---------- Tour: a click-through guide to the main screen (once, or again from Settings) ---------- */
+const TOUR = [
+  { sel: "#stage", title: "This is your vault", text: "Your slab on display. Drag to spin it, pinch to zoom, and tap to flip it over.", pad: -60 },
+  { sel: "#holdTop", title: "Hold your slab", text: "Opens the camera so you can hold your slab in your hand in AR." },
+  { sel: "#addTop", title: "Add a slab", text: "Snap a photo of a slab and it goes straight into your vault." },
+  { sel: "#ballBtn", title: "Switch slabs", text: "Tap the Poké Ball to pick which slab is on display." },
+  { sel: '.tabbar a[href="hub.html"]', title: "Code Base", text: "Your bases, your crew, Code Red features and your Code Name profile." },
+  { sel: "#tbSettings", title: "Settings", text: "Backdrop, holo shine, glare, spin speed and more." },
+  { sel: ".tabbar .scan", title: "Scan for comps", text: "Point at any slab to see what it last sold for, same card, same grade." },
+  { sel: "#tbVault", title: "Your Vault", text: "Every slab you own in one list." },
+];
+let tourAt = -1, tourEls = null;
+function startTour(force) {
+  if (VISIT) return;
+  if (!force && localStorage.getItem("cv.tour.done") === "1") { afterTour(); return; }
+  if (!tourEls) {
+    const ring = document.createElement("div"); ring.className = "tring";
+    const card = document.createElement("div"); card.className = "tcard"; card.setAttribute("role", "dialog");
+    const shade = document.createElement("div"); shade.className = "tshade";
+    document.body.append(shade, ring, card); tourEls = { ring, card, shade };
+    addEventListener("resize", () => tourAt >= 0 && tourStep(tourAt));
+  }
+  tourStep(0);
+}
+function endTour() {
+  tourAt = -1; if (tourEls) { Object.values(tourEls).forEach((e) => e.remove()); tourEls = null; }
+  try { localStorage.setItem("cv.tour.done", "1"); } catch (e) {}
+  afterTour();
+}
+function afterTour() { if (!window.__cvCurrent && !VISIT) $("addPrompt").hidden = false; }   // a new vault: add slabs now, or later from the + button
+function tourStep(i) {
+  tourAt = i; const s = TOUR[i], t = document.querySelector(s.sel), { ring, card, shade } = tourEls;
+  let r = t ? t.getBoundingClientRect() : null;
+  if (r && (r.width === 0 || r.height === 0)) r = null;
+  const pad = s.pad != null ? s.pad : 6;
+  if (r) {
+    const x = Math.max(4, r.left - Math.max(pad, -r.width / 3)), y = Math.max(4, r.top - Math.max(pad, -r.height / 3));
+    const w = Math.min(innerWidth - 8, r.width + 2 * Math.max(pad, -r.width / 3)), hh = Math.min(innerHeight - 8, r.height + 2 * Math.max(pad, -r.height / 3));
+    Object.assign(ring.style, { display: "block", left: x + "px", top: y + "px", width: w + "px", height: hh + "px", borderRadius: Math.min(w, hh) < 90 ? "999px" : "22px" });
+    shade.style.display = "none";
+    card.style.top = card.style.bottom = "";
+    if (y + hh / 2 > innerHeight / 2) card.style.bottom = (innerHeight - y + 14) + "px"; else card.style.top = (y + hh + 14) + "px";
+  } else { ring.style.display = "none"; shade.style.display = "block"; card.style.top = "38%"; card.style.bottom = ""; }
+  card.innerHTML = '<div class="tnum">' + (i + 1) + " of " + TOUR.length + "</div><h3>" + s.title + "</h3><p>" + s.text + '</p><div class="tbtns"><button type="button" class="tskip">Skip</button>' +
+    (i ? '<button type="button" class="tback">Back</button>' : "") + '<button type="button" class="tnext">' + (i === TOUR.length - 1 ? "Done" : "Next") + "</button></div>";
+  card.querySelector(".tskip").onclick = endTour;
+  card.querySelector(".tnext").onclick = () => (i === TOUR.length - 1 ? endTour() : tourStep(i + 1));
+  if (i) card.querySelector(".tback").onclick = () => tourStep(i - 1);
+  card.querySelector(".tnext").focus({ preventScroll: true });
+}
+
 let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") === "1"; } catch (e) {}
-if (!unlocked && !VISIT) showGate();
-window.__cvGate = { showGate, done };
+if (!VISIT) { if (!unlocked) showGate(); else if (!store.get(ME, {}).onboarded && store.get(ME, {}).provider) onboard(); }
+window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true) };
 })();
 </script>
 <script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>

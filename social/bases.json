@@ -7,6 +7,10 @@
    "visibility": "public",
    "color": "#e80012",
    "icon": "TP",
+   "tags": [
+    "testprints",
+    "vintage"
+   ],
    "members": [
     "holohunter",
     "rocketrae",
@@ -43,6 +47,10 @@
    "visibility": "public",
    "color": "#111111",
    "icon": "JP",
+   "tags": [
+    "japanese",
+    "promos"
+   ],
    "members": [
     "mintmaven",
     "vintagevault"
@@ -67,6 +75,11 @@
    "visibility": "public",
    "color": "#e80012",
    "icon": "W",
+   "tags": [
+    "vintage",
+    "charizard",
+    "blastoise"
+   ],
    "members": [
     "vintagevault",
     "rocketrae"
@@ -78,6 +91,88 @@
      "at": "2026-11-30T08:00:00Z"
     }
    ]
+  },
+  {
+   "id": "alt-art-club",
+   "name": "Alt Art Club",
+   "about": "Modern alt arts and illustration rares, Sword & Shield to today.",
+   "visibility": "public",
+   "color": "#111111",
+   "icon": "AA",
+   "tags": [
+    "modern",
+    "umbreon",
+    "gengar",
+    "rayquaza",
+    "eevee"
+   ],
+   "members": [
+    "mintmaven",
+    "holohunter",
+    "gymleaderkai"
+   ],
+   "chat": []
+  },
+  {
+   "id": "gold-star-grails",
+   "name": "Gold Star Grails",
+   "about": "Gold Stars, Shinings and Crystals. The rarest shinies of the EX era.",
+   "visibility": "public",
+   "color": "#e80012",
+   "icon": "★",
+   "tags": [
+    "goldstar",
+    "rayquaza",
+    "umbreon",
+    "vintage"
+   ],
+   "members": [
+    "vintagevault",
+    "holohunter"
+   ],
+   "chat": []
+  },
+  {
+   "id": "char-chamber",
+   "name": "Char Chamber",
+   "about": "Every Charizard, every era, every grade. Raw cards welcome.",
+   "visibility": "public",
+   "color": "#111111",
+   "icon": "CZ",
+   "tags": [
+    "charizard",
+    "raw",
+    "vintage",
+    "modern"
+   ],
+   "members": [
+    "rocketrae",
+    "mintmaven",
+    "gymleaderkai",
+    "vintagevault"
+   ],
+   "chat": []
+  },
+  {
+   "id": "sealed-and-slabs",
+   "name": "Sealed & Slabs",
+   "about": "Booster boxes, ETBs and the slabs that came out of them.",
+   "visibility": "public",
+   "color": "#e80012",
+   "icon": "SS",
+   "tags": [
+    "sealed",
+    "promos",
+    "pikachu",
+    "mew",
+    "mewtwo",
+    "lugia"
+   ],
+   "members": [
+    "holohunter",
+    "rocketrae"
+   ],
+   "chat": []
   },
   {
    "id": "disco-club",

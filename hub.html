@@ -182,6 +182,7 @@ body.chatting main { padding-bottom: calc(env(safe-area-inset-bottom) + 90px); }
 .chbar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 8px; padding: 10px 14px calc(env(safe-area-inset-bottom) + 10px); background: rgba(255,255,255,.97); box-shadow: 0 -1px 0 var(--line); max-width: 640px; margin: 0 auto; }
 .chbar input { flex: 1; min-width: 0; border: 0; background: var(--soft); border-radius: 99px; padding: 12px 16px; font: 600 15px Poppins, sans-serif; outline: none; }
 .chbar button { border: 0; background: var(--red); color: #fff; border-radius: 99px; padding: 0 18px; font: 800 14px Poppins, sans-serif; }
+.welcome { background: #fff3f3; border-radius: 18px; padding: 16px; margin: 4px 0 14px; } .welcome b { font: 900 17px Poppins, sans-serif; } .welcome p { margin: 6px 0 0; font: 500 13.5px/1.45 Poppins, sans-serif; color: #55595f; }
 </style>
 </head>
 <body>
@@ -294,7 +295,7 @@ function friendButtons(code) {
 
 /* ---------- Code Base: Bases (themed clubs, public or private with a key) and your Crew ---------- */
 let BASES = [];
-const myBaseIds = () => store.get("bases", ME.bases || []);
+const myBaseIds = () => store.get("bases", localStorage.getItem("cv.owner") === "1" ? ME.bases || [] : []);   // new members start in no base
 const madeBases = () => store.get("made", []);
 const allBases = () => [...BASES, ...madeBases()];
 const baseOf = (id) => allBases().find((b) => b.id === id);
@@ -340,13 +341,30 @@ function svgIcon(k) {
   const P = { key: '<circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l2 2M14 9l2 2"/>', search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>' };
   const s = el("span", "kic"); s.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + P[k] + "</svg>"; return s;
 }
+function pickedBases() {   // public bases that match what you said you collect at sign up
+  const me = myProfile(), want = new Set([...(me.likes || []), ...(me.favs || []).map((f) => f.toLowerCase())]);
+  if (!want.size) return [];
+  return allBases().filter((b) => b.visibility === "public" && !isMember(b)).map((b) => [(b.tags || []).filter((t) => want.has(t)).length, b])
+    .filter((x) => x[0] > 0).sort((a, b) => b[0] - a[0] || b[1].members.length - a[1].members.length).map((x) => x[1]);
+}
+function joinRow(b, after) {
+  const extra = el("button", "plus", "+"); extra.type = "button"; extra.setAttribute("aria-label", "Join " + b.name);
+  extra.addEventListener("click", (e) => { e.stopPropagation(); joinBase(b); after(); }); return baseRow(b, extra);
+}
 function renderMyBases(main) {
   main.append(el("div", "eb", "Code Base"), el("h2", "", "Your Bases"), el("p", "lead", "Bases are clubs around what you collect. Join public ones, or get the key to a private one."));
   subTabs(main, "base");
   keyBox(main);
   const mine = allBases().filter(isMember);
   main.append(el("div", "sec", "Bases you're in · " + mine.length));
-  if (!mine.length) main.append(el("div", "empty", "You're not in a base yet. Find one in Discover or enter a key."));
+  if (!mine.length) {
+    const pk = pickedBases().slice(0, 3);
+    if (pk.length) {   // first visit: introduce public bases that fit what you collect
+      const w = el("div", "welcome"); w.append(el("b", "", "Welcome to Code Base 👋"), el("p", "", "Public bases are open clubs anyone can join. These match what you collect: tap + to join, or browse them all in Discover."));
+      main.append(w, el("div", "sec", "Picked for you"));
+      pk.forEach((b) => main.append(joinRow(b, render)));
+    } else main.append(el("div", "empty", "You're not in a base yet. Find one in Discover or enter a key."));
+  }
   mine.forEach((b) => main.append(baseRow(b)));
   const mk = el("button", "big ghost wide", "+ Create a base"); mk.type = "button"; mk.addEventListener("click", createBase); main.append(mk);
 }
@@ -358,6 +376,8 @@ function renderDiscover(main) {
   const draw = () => {
     list.textContent = ""; const t = q.value.trim().toLowerCase(), hit = keyMatch(q.value);
     if (hit) { list.append(el("div", "sec", "Private base found")); const j = el("button", "mini", isMember(hit) ? "Open" : "Join with key"); j.type = "button"; j.addEventListener("click", (e) => { e.stopPropagation(); if (!isMember(hit)) joinBase(hit); go("b/" + hit.id); }); list.append(baseRow(hit, j)); }
+    const pk = t ? [] : pickedBases().slice(0, 3);
+    if (pk.length) { list.append(el("div", "sec", "Picked for you")); pk.forEach((b) => list.append(joinRow(b, draw))); }
     const pub = allBases().filter((b) => b.visibility === "public" && (!t || b.name.toLowerCase().includes(t) || (b.about || "").toLowerCase().includes(t)));
     list.append(el("div", "sec", "Public bases"));
     if (!pub.length) list.append(el("div", "empty", "No public base like that yet. Create one!"));
