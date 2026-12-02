@@ -1,0 +1,40 @@
+{
+ "id": "omastar-skyridge-reverse-holo-23",
+ "name": "2002 Pokémon Skyridge Reverse Holo Omastar #23/165",
+ "game": "pokemon",
+ "match": [
+  "OMASTAR",
+  "SKYRIDGE",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC Authentic",
+   "usd": 79.2,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Reverse holo . The regular card is a different, cheaper card.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

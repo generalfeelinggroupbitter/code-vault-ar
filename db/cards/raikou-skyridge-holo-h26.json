@@ -1,0 +1,43 @@
+{
+ "id": "raikou-skyridge-holo-h26",
+ "name": "2002 Pokémon Skyridge Holo Raikou #H26/165",
+ "game": "pokemon",
+ "match": [
+  "RAIKOU",
+  "SKYRIDGE",
+  "HOLO"
+ ],
+ "not": [
+  "#28",
+  "28/165",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 8.5",
+   "usd": 990,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Regular holo. The reverse-holo version is a different card.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

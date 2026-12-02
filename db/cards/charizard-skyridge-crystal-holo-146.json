@@ -37,6 +37,18 @@
   },
   {
    "d": "2026-11-23",
+   "g": "BGS 8.5",
+   "usd": 13200,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 1",
+   "usd": 4320,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
    "g": "PSA 1",
    "usd": 5500,
    "v": "eBay (fixed price)"
@@ -213,7 +225,8 @@
  "noSales": [],
  "note": "Holo version. The reverse-holo Crystal Charizard is a different card with lower prices.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Fanatics"
  ],
  "asOf": "2026-12-03",
  "why": "grail",

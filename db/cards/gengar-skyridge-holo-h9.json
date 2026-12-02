@@ -1,0 +1,62 @@
+{
+ "id": "gengar-skyridge-holo-h9",
+ "name": "2002 Pokémon Skyridge Holo Gengar #H9/165",
+ "game": "pokemon",
+ "match": [
+  "GENGAR",
+  "SKYRIDGE",
+  "HOLO"
+ ],
+ "not": [
+  "#10",
+  "10/165",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER",
+  "REVERSE",
+  "CRYSTAL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 3.5",
+   "usd": 1830,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 5640,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "BGS 9",
+   "usd": 8100,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 10",
+   "usd": 10200,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Regular holo. The reverse-holo version is a different card.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}
