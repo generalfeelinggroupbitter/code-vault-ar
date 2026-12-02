@@ -565,7 +565,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-12-01 at $156
 - **CGC 6.5**: 1 sale, newest 2026-11-24 at $47
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $60
-- **CGC Authenticentic**: 1 sale, newest 2026-11-09 at $16
+- **CGC Authentic**: 1 sale, newest 2026-11-09 at $16
 
 ## 1999 Pokémon Fossil 1st Edition Articuno #2/62 Holo
 `articuno-fossil-1st-edition-holo-2` · checked 2026-12-03 · Alt, Fanatics
