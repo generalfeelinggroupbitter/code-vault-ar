@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-672 cards, 4336 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+672 cards, 4385 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -253,24 +253,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `alakazam-japanese-base-set-no-rarity-65-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
-- PSA 9: *none found*
+- **PSA 9**: 1 sale, newest 2026-08-26 at $6,999
 - **PSA 8**: 1 sale, newest 2026-11-30 at $3,840
 - **PSA 7**: 2 sales, newest 2026-09-27 at $1,494
 - **PSA 6**: 1 sale, newest 2026-12-01 at $725
 - PSA 5: *none found*
-- PSA 4: *none found*
+- **PSA 4**: 1 sale, newest 2025-12-20 at $158
 - PSA 3: *none found*
-- PSA 2: *none found*
+- **PSA 2**: 1 sale, newest 2026-05-12 at $330
 - **PSA 1**: 1 sale, newest 2025-06-24 at $150
 - **Raw**: 1 sale, newest 2025-08-16 at $295
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Beedrill #015
-`beedrill-japanese-base-set-no-rarity-15` · checked 2026-12-03 · Fanatics Collect
+`beedrill-japanese-base-set-no-rarity-15` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
 - **PSA 9**: 1 sale, newest 2026-11-02 at $2,280
 - PSA 8: *none found*
-- PSA 7: *none found*
+- **PSA 7**: 1 sale, newest 2026-09-29 at $345
 - PSA 6: *none found*
 - PSA 5: *none found*
 - PSA 4: *none found*
@@ -284,14 +284,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - PSA 10: *none found*
 - PSA 9: *none found*
-- **PSA 8**: 1 sale, newest 2026-11-09 at $9,300
-- PSA 7: *none found*
-- **PSA 6**: 1 sale, newest 2026-09-26 at $1,717
+- **PSA 8**: 2 sales, newest 2026-11-09 at $9,300
+- **PSA 7**: 1 sale, newest 2026-06-11 at $3,500
+- **PSA 6**: 2 sales, newest 2026-09-26 at $1,717
 - **PSA 5**: 2 sales, newest 2026-11-02 at $2,880
-- **PSA 4**: 1 sale, newest 2025-06-28 at $300
-- PSA 3: *none found*
+- **PSA 4**: 2 sales, newest 2026-03-28 at $999
+- **PSA 3**: 2 sales, newest 2026-01-24 at $462
 - PSA 2: *none found*
-- **PSA 1**: 1 sale, newest 2025-09-07 at $400
+- **PSA 1**: 2 sales, newest 2026-01-24 at $280
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Caterpie #010
@@ -314,10 +314,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - PSA 10: *none found*
 - **PSA 9**: 1 sale, newest 2025-11-12 at $2,500
-- **PSA 8**: 2 sales, newest 2026-10-12 at $4,400
+- **PSA 8**: 3 sales, newest 2026-10-12 at $4,400
 - PSA 7: *none found*
 - PSA 6: *none found*
-- PSA 5: *none found*
+- **PSA 5**: 2 sales, newest 2026-03-22 at $425
 - **PSA 4**: 2 sales, newest 2026-11-23 at $600
 - PSA 3: *none found*
 - PSA 2: *none found*
@@ -336,7 +336,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - **PSA 2**: 1 sale, newest 2026-11-16 at $9,900
-- **PSA 1**: 2 sales, newest 2026-12-02 at $6,000
+- **PSA 1**: 6 sales, newest 2026-12-02 at $6,000
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charizard #6 Holo
@@ -367,7 +367,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Clefairy #035 Holo
 `clefairy-japanese-base-set-no-rarity-35-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
-- PSA 10: *none found*
+- **PSA 10**: 1 sale, newest 2026-02-22 at $55,000
 - **PSA 9**: 2 sales, newest 2026-11-02 at $13,200
 - **PSA 8**: 2 sales, newest 2026-11-23 at $3,000
 - **PSA 7**: 1 sale, newest 2026-08-20 at $600
@@ -375,7 +375,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
-- PSA 2: *none found*
+- **PSA 2**: 1 sale, newest 2026-05-16 at $212
 - PSA 1: *none found*
 - Raw: *none found*
 
@@ -493,13 +493,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 10: *none found*
 - PSA 9: *none found*
 - **PSA 8**: 1 sale, newest 2025-09-07 at $900
-- **PSA 7**: 1 sale, newest 2026-02-01 at $575
+- **PSA 7**: 2 sales, newest 2026-02-24 at $1,511
 - PSA 6: *none found*
-- PSA 5: *none found*
-- **PSA 4**: 1 sale, newest 2026-11-30 at $504
+- **PSA 5**: 1 sale, newest 2025-10-03 at $260
+- **PSA 4**: 2 sales, newest 2026-11-30 at $504
 - PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
+- **PSA 2**: 1 sale, newest 2026-05-16 at $300
+- **PSA 1**: 1 sale, newest 2025-12-15 at $250
 - Raw: *none found*
 - **BGS 7.5**: 1 sale, newest 2026-11-16 at $2,250
 
@@ -507,7 +507,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `hitmonchan-japanese-base-set-no-rarity-107-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
-- **PSA 9**: 1 sale, newest 2026-03-03 at $2,750
+- **PSA 9**: 3 sales, newest 2026-03-03 at $2,750
 - **PSA 8**: 2 sales, newest 2026-11-02 at $4,200
 - PSA 7: *none found*
 - PSA 6: *none found*
@@ -570,15 +570,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `machamp-japanese-base-set-no-rarity-68-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
-- **PSA 9**: 2 sales, newest 2026-11-23 at $7,500
-- **PSA 8**: 3 sales, newest 2026-11-30 at $1,680
+- **PSA 9**: 4 sales, newest 2026-11-23 at $7,500
+- **PSA 8**: 4 sales, newest 2026-11-30 at $1,680
 - PSA 7: *none found*
 - PSA 6: *none found*
 - PSA 5: *none found*
 - PSA 4: *none found*
 - **PSA 3**: 1 sale, newest 2026-11-30 at $276
 - PSA 2: *none found*
-- PSA 1: *none found*
+- **PSA 1**: 1 sale, newest 2025-11-22 at $100
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magikarp #129
@@ -615,43 +615,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `magneton-japanese-base-set-no-rarity-82-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
-- **PSA 9**: 1 sale, newest 2026-11-30 at $4,920
+- **PSA 9**: 2 sales, newest 2026-11-30 at $4,920
 - PSA 8: *none found*
 - PSA 7: *none found*
-- PSA 6: *none found*
+- **PSA 6**: 1 sale, newest 2026-05-16 at $204
 - **PSA 5**: 1 sale, newest 2025-09-03 at $150
-- **PSA 4**: 1 sale, newest 2025-09-07 at $100
+- **PSA 4**: 2 sales, newest 2026-10-27 at $370
 - **PSA 3**: 1 sale, newest 2025-12-19 at $118
-- PSA 2: *none found*
+- **PSA 2**: 1 sale, newest 2026-05-16 at $184
 - **PSA 1**: 1 sale, newest 2026-11-26 at $450
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Mewtwo #150 Holo
-`mewtwo-japanese-base-set-no-rarity-150-holo` · checked 2026-12-03 · Fanatics Collect
+`mewtwo-japanese-base-set-no-rarity-150-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
 - PSA 9: *none found*
-- **PSA 8**: 1 sale, newest 2026-11-16 at $8,400
+- **PSA 8**: 2 sales, newest 2026-11-16 at $8,400
 - **PSA 7**: 1 sale, newest 2026-11-23 at $3,480
 - PSA 6: *none found*
 - PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
-- PSA 1: *none found*
+- **PSA 1**: 1 sale, newest 2026-01-17 at $405
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Nidoking #034 Holo
 `nidoking-japanese-base-set-no-rarity-34-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
-- PSA 9: *none found*
+- **PSA 9**: 2 sales, newest 2026-06-14 at $4,800
 - **PSA 8**: 2 sales, newest 2026-11-23 at $2,520
 - PSA 7: *none found*
 - PSA 6: *none found*
-- **PSA 5**: 1 sale, newest 2026-05-24 at $350
+- **PSA 5**: 2 sales, newest 2026-05-24 at $350
 - PSA 4: *none found*
-- **PSA 3**: 1 sale, newest 2026-11-23 at $372
+- **PSA 3**: 2 sales, newest 2026-11-23 at $372
 - PSA 2: *none found*
 - PSA 1: *none found*
 - Raw: *none found*
@@ -676,13 +676,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `ninetales-japanese-base-set-no-rarity-38-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
-- PSA 9: *none found*
+- **PSA 9**: 1 sale, newest 2026-04-12 at $3,550
 - **PSA 8**: 4 sales, newest 2026-11-16 at $6,000
 - PSA 7: *none found*
 - PSA 6: *none found*
 - PSA 5: *none found*
 - PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 3**: 1 sale, newest 2026-04-09 at $216
 - PSA 2: *none found*
 - PSA 1: *none found*
 - Raw: *none found*
@@ -774,7 +774,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 5: *none found*
 - **PSA 4**: 1 sale, newest 2026-11-23 at $456
 - PSA 3: *none found*
-- **PSA 2**: 1 sale, newest 2026-11-30 at $288
+- **PSA 2**: 2 sales, newest 2026-11-30 at $288
 - PSA 1: *none found*
 - Raw: *none found*
 
@@ -797,7 +797,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raichu-japanese-base-set-no-rarity-26-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
 
 - PSA 10: *none found*
-- **PSA 9**: 2 sales, newest 2026-04-27 at $4,500
+- **PSA 9**: 3 sales, newest 2026-05-13 at $7,688
 - **PSA 8**: 1 sale, newest 2025-09-14 at $665
 - **PSA 7**: 1 sale, newest 2026-01-06 at $435
 - PSA 6: *none found*
@@ -805,7 +805,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
-- PSA 1: *none found*
+- **PSA 1**: 1 sale, newest 2025-12-20 at $155
 - **CGC 8**: 1 sale, newest 2026-11-02 at $2,010
 - Raw: *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-09 at $492
@@ -898,8 +898,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2025-02-09 at $200
 - **PSA 4**: 1 sale, newest 2026-11-02 at $1,140
 - **PSA 3**: 1 sale, newest 2025-08-07 at $250
-- PSA 2: *none found*
-- PSA 1: *none found*
+- **PSA 2**: 1 sale, newest 2025-12-20 at $242
+- **PSA 1**: 1 sale, newest 2025-12-20 at $220
 - **BGS 8**: 1 sale, newest 2026-11-16 at $5,760
 - Raw: *none found*
 
@@ -957,7 +957,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-02 at $4,680
 - PSA 7: *none found*
 - PSA 6: *none found*
-- **PSA 5**: 1 sale, newest 2025-09-13 at $325
+- **PSA 5**: 2 sales, newest 2026-05-08 at $355
 - PSA 4: *none found*
 - **PSA 3**: 1 sale, newest 2026-11-30 at $288
 - PSA 2: *none found*

@@ -37,10 +37,21 @@
    "g": "PSA 8",
    "usd": 8400,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-13",
+   "g": "PSA 8",
+   "usd": 3500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-17",
+   "g": "PSA 1",
+   "usd": 405,
+   "v": "eBay (auction, 2 bids)"
   }
  ],
  "noSales": [
-  "PSA 1",
   "PSA 2",
   "PSA 3",
   "PSA 4",
@@ -52,7 +63,8 @@
  ],
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "eBay (3-year)"
  ],
  "searched": [
   "Alt",

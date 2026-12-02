@@ -45,6 +45,24 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-03-22",
+   "g": "PSA 5",
+   "usd": 425,
+   "v": "eBay (auction, 20 bids)"
+  },
+  {
+   "d": "2026-03-14",
+   "g": "PSA 5",
+   "usd": 489,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-19",
+   "g": "PSA 8",
+   "usd": 2000,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-01-21",
    "g": "PSA 8",
    "usd": 764.99,
@@ -61,7 +79,6 @@
   "PSA 1",
   "PSA 2",
   "PSA 3",
-  "PSA 5",
   "PSA 6",
   "PSA 7",
   "PSA 10",

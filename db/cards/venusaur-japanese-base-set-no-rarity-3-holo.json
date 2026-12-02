@@ -51,6 +51,18 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-12-20",
+   "g": "PSA 1",
+   "usd": 219.5,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2025-12-20",
+   "g": "PSA 2",
+   "usd": 242.5,
+   "v": "eBay (auction, 33 bids)"
+  },
+  {
    "d": "2025-08-07",
    "g": "PSA 3",
    "usd": 249.81,
@@ -64,8 +76,6 @@
   }
  ],
  "noSales": [
-  "PSA 1",
-  "PSA 2",
   "PSA 6",
   "PSA 8",
   "PSA 10",

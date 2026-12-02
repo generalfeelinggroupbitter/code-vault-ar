@@ -39,6 +39,30 @@
    "v": "Fanatics Collect (buy now)"
   },
   {
+   "d": "2026-10-27",
+   "g": "PSA 4",
+   "usd": 369.69,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-16",
+   "g": "PSA 2",
+   "usd": 183.5,
+   "v": "eBay (auction, 10 bids)"
+  },
+  {
+   "d": "2026-05-16",
+   "g": "PSA 6",
+   "usd": 203.72,
+   "v": "eBay (auction, 11 bids)"
+  },
+  {
+   "d": "2026-02-14",
+   "g": "PSA 9",
+   "usd": 2500,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-12-19",
    "g": "PSA 3",
    "usd": 118,
@@ -58,8 +82,6 @@
   }
  ],
  "noSales": [
-  "PSA 2",
-  "PSA 6",
   "PSA 7",
   "PSA 8",
   "PSA 10",

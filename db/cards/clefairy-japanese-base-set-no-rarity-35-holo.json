@@ -51,6 +51,18 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-05-16",
+   "g": "PSA 2",
+   "usd": 212.5,
+   "v": "eBay (auction, 12 bids)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 10",
+   "usd": 55000,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-08-29",
    "g": "PSA 9",
    "usd": 1725,
@@ -59,12 +71,10 @@
  ],
  "noSales": [
   "PSA 1",
-  "PSA 2",
   "PSA 3",
   "PSA 4",
   "PSA 5",
   "PSA 6",
-  "PSA 10",
   "Raw"
  ],
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",

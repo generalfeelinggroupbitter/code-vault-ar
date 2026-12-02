@@ -49,6 +49,18 @@
    "g": "PSA 9",
    "usd": 2749.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 9",
+   "usd": 2999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-12",
+   "g": "PSA 9",
+   "usd": 2306,
+   "v": "eBay (auction, 58 bids)"
   }
  ],
  "noSales": [
