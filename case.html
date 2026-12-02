@@ -2395,7 +2395,7 @@ function cvBuild() {
     const n = document.createElement("button"); n.type = "button"; n.className = "cvp" + (c.cls ? " " + c.cls : "");
     const short = /^market/i.test(c.k) ? "Market" : /^est/i.test(c.k) ? "Estimate" : /^last/i.test(c.k) ? "Last sale" : /^nearest/i.test(c.k) ? "Nearest sale" : /^pop/i.test(c.k) ? "Pop" : /^history/i.test(c.k) ? "History" : c.k;
     for (const [t, txt] of [["i", c.k], ["b", c.v], ["small", c.s], ["em", short]]) { const e = document.createElement(t); e.textContent = txt; n.append(e); }
-    n.dataset.tab = c.tab; n.dataset.kind = /^Market|^Estimate/.test(short) ? "main" : /^Last|^Nearest/.test(short) ? (est && String(c.v).replace(/[~+]/g, "") === String(est.t).replace(/[~+]/g, "") ? "off" : "main") : short === "History" ? "more" : "off";
+    n.dataset.tab = c.tab; n.dataset.kind = /^Market|^Estimate/.test(short) ? "main" : /^Last|^Nearest/.test(short) ? "main" : short === "History" ? "more" : "off";
     n.addEventListener("click", (e) => { e.stopPropagation(); cvTab = cvTab === c.tab ? null : c.tab; cvDetail(); });
     stage.append(n);
     const col = (c.cls || "").includes("gold") ? "#e80012" : c.cls === "live" ? "#e80012" : c.cls === "shop" ? "#111111" : "#e80012";
