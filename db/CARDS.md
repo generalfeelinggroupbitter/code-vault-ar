@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-275 cards, 2326 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+300 cards, 2401 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2135,6 +2135,173 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $118
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $46
+
+## 2001 Pokémon Neo Revelation 1st Edition Ampharos #1/64 Holo
+`ampharos-neo-revelation-1st-edition-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $1,560
+- **PSA 8**: 1 sale, newest 2026-11-16 at $630
+- **CGC 9**: 1 sale, newest 2026-11-23 at $492
+
+## 2001 Pokémon Neo Revelation 1st Edition Blissey #2/64 Holo
+`blissey-neo-revelation-1st-edition-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $750
+- **CGC 10**: 1 sale, newest 2026-11-23 at $1,950
+
+## 2001 Pokémon Neo Revelation 1st Edition Celebi #3/64 Holo
+`celebi-neo-revelation-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $12,600
+- **PSA 8**: 1 sale, newest 2026-11-30 at $564
+- **BGS 9**: 1 sale, newest 2026-11-30 at $468
+- **PSA 8.5**: 1 sale, newest 2026-11-30 at $456
+
+## 2001 Pokémon Neo Revelation 1st Edition Crobat #4/64 Holo
+`crobat-neo-revelation-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $1,950
+- **PSA 8**: 1 sale, newest 2026-11-30 at $162
+
+## 2001 Pokémon Neo Revelation 1st Edition Delibird #5/64 Holo
+`delibird-neo-revelation-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $3,960
+
+## 2001 Pokémon Neo Revelation 1st Edition Entei #6/64 Holo
+`entei-neo-revelation-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $2,130
+- **PSA 7**: 1 sale, newest 2026-11-23 at $432
+- **BGS 9.5**: 1 sale, newest 2026-11-23 at $5,640
+- **BGS 8**: 1 sale, newest 2026-11-23 at $504
+
+## 2001 Pokémon Neo Revelation 1st Edition Ho-Oh #7/64 Holo
+`ho-oh-neo-revelation-1st-edition-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $30,600
+- **PSA 9**: 1 sale, newest 2026-11-30 at $2,010
+
+## 2001 Pokémon Neo Revelation 1st Edition Houndoom #8/64 Holo
+`houndoom-neo-revelation-1st-edition-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $2,520
+- **PSA 8**: 3 sales, newest 2026-12-02 at $1,899
+- **PSA 7**: 1 sale, newest 2026-11-30 at $840
+- **PSA 6**: 1 sale, newest 2026-11-30 at $516
+
+## 2001 Pokémon Neo Revelation 1st Edition Jumpluff #9/64 Holo
+`jumpluff-neo-revelation-1st-edition-holo-9` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $115
+
+## 2001 Pokémon Neo Revelation 1st Edition Misdreavus #11/64 Holo
+`misdreavus-neo-revelation-1st-edition-holo-11` · checked 2026-12-03 · Fanatics
+
+- **BGS 9.5**: 1 sale, newest 2026-11-23 at $2,190
+
+## 2001 Pokémon Neo Revelation 1st Edition Porygon2 #12/64 Holo
+`porygon2-neo-revelation-1st-edition-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $216
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $162
+
+## 2001 Pokémon Neo Revelation 1st Edition Raikou #13/64 Holo
+`raikou-neo-revelation-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $2,100
+- **PSA 8**: 1 sale, newest 2026-11-16 at $690
+- **CGC 7**: 1 sale, newest 2026-11-30 at $396
+- **BGS 8**: 1 sale, newest 2026-11-23 at $468
+
+## 2001 Pokémon Neo Revelation 1st Edition Shining Gyarados #65/64 Holo
+`shining-gyarados-neo-revelation-1st-edition-holo-65` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-12-01 at $9,200
+- **BGS 8**: 1 sale, newest 2026-11-25 at $2,500
+
+## 2001 Pokémon Neo Revelation 1st Edition Shining Magikarp #66/64 Holo
+`shining-magikarp-neo-revelation-1st-edition-holo-66` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $4,560
+- **PSA 8.5**: 1 sale, newest 2026-11-23 at $2,190
+
+## 2001 Pokémon Neo Revelation 1st Edition Suicune #14/64 Holo
+`suicune-neo-revelation-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $96,000
+- **PSA 9**: 2 sales, newest 2026-11-30 at $2,160
+
+## 2001 Pokémon Neo Revelation Unlimited Blissey #2/64 Holo
+`blissey-neo-revelation-unlimited-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-11-24 at $185
+
+## 2001 Pokémon Neo Revelation Unlimited Celebi #3/64 Holo
+`celebi-neo-revelation-unlimited-holo-3` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $384
+- **PSA 7**: 1 sale, newest 2026-11-30 at $110
+
+## 2001 Pokémon Neo Revelation Unlimited Entei #6/64 Holo
+`entei-neo-revelation-unlimited-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $264
+- **PSA 7**: 1 sale, newest 2026-11-30 at $156
+- **PSA 2**: 1 sale, newest 2026-11-30 at $65
+
+## 2001 Pokémon Neo Revelation Unlimited Ho-Oh #7/64 Holo
+`ho-oh-neo-revelation-unlimited-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $576
+- **PSA 8**: 1 sale, newest 2026-11-30 at $324
+- **PSA 5**: 1 sale, newest 2026-12-01 at $350
+- **CGC 3**: 1 sale, newest 2026-11-23 at $37
+
+## 2001 Pokémon Neo Revelation Unlimited Houndoom #8/64 Holo
+`houndoom-neo-revelation-unlimited-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $468
+- **PSA 6**: 1 sale, newest 2026-11-30 at $240
+- **CGC 3.5**: 1 sale, newest 2026-11-25 at $199
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $300
+
+## 2001 Pokémon Neo Revelation Unlimited Misdreavus #11/64 Holo
+`misdreavus-neo-revelation-unlimited-holo-11` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-11-30 at $82
+- **CGC 6**: 1 sale, newest 2026-11-30 at $23
+
+## 2001 Pokémon Neo Revelation Unlimited Raikou #13/64 Holo
+`raikou-neo-revelation-unlimited-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-11-30 at $192
+- **PSA 4**: 1 sale, newest 2026-11-23 at $55
+- **CGC 6**: 1 sale, newest 2026-11-30 at $113
+
+## 2001 Pokémon Neo Revelation Unlimited Shining Gyarados #65/64 Holo
+`shining-gyarados-neo-revelation-unlimited-holo-65` · checked 2026-12-03 · Fanatics
+
+- **PSA 5**: 2 sales, newest 2026-11-30 at $750
+- **CGC 9**: 1 sale, newest 2026-11-30 at $1,830
+- **BGS 8.5**: 1 sale, newest 2026-11-23 at $1,080
+- **CGC 1**: 1 sale, newest 2026-11-23 at $372
+
+## 2001 Pokémon Neo Revelation Unlimited Shining Magikarp #66/64 Holo
+`shining-magikarp-neo-revelation-unlimited-holo-66` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 2 sales, newest 2026-11-30 at $660
+- **PSA 6**: 1 sale, newest 2026-11-23 at $432
+- **PSA 5**: 1 sale, newest 2026-11-30 at $396
+- **CGC 9**: 2 sales, newest 2026-11-30 at $750
+- **BGS 7**: 1 sale, newest 2026-11-23 at $480
+- **CGC 4.5**: 1 sale, newest 2026-11-16 at $348
+
+## 2001 Pokémon Neo Revelation Unlimited Suicune #14/64 Holo
+`suicune-neo-revelation-unlimited-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $408
+- **CGC 7**: 1 sale, newest 2026-11-23 at $138
 
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics

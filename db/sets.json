@@ -77,7 +77,9 @@
    "set": "Neo Revelation",
    "year": 2001,
    "note": "1st Edition and Unlimited; Shining Gyarados, Shining Magikarp",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 25
   },
   {
    "set": "Neo Destiny",

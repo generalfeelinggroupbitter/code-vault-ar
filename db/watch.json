@@ -73,12 +73,6 @@
    "added": "2026-12-03"
   },
   {
-   "name": "2001 Pokemon Neo Revelation 1st Edition Shining Gyarados #65",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "1998 Pokemon Japanese Promo Trophy Pikachu No.1 Trainer",
    "cat": "grail",
    "why": "classic grail seed list",
@@ -177,6 +171,13 @@
   {
    "name": "2000 Pokemon Gym Challenge 1st Edition Blaine's Charizard #2",
    "id": "blaine-s-charizard-gym-challenge-1st-edition-holo-2",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2001 Pokemon Neo Revelation 1st Edition Shining Gyarados #65",
+   "id": "shining-gyarados-neo-revelation-1st-edition-holo-65",
    "result": "added",
    "on": "2026-12-03",
    "cat": "grail"
