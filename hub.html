@@ -150,6 +150,38 @@ h2 { font: 900 30px/1.05 Poppins, sans-serif; letter-spacing: -.03em; margin: 6p
 .ms img { width: 78px; height: 112px; object-fit: contain; background: #e6e6e8; border-radius: 9px; display: block; }
 .ms small { display: block; font: 700 10.5px/1.2 Poppins, sans-serif; color: var(--ink); margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .addmine { display: inline-block; background: #fff; border-radius: 99px; padding: 9px 14px; font: 800 13px Poppins, sans-serif; text-decoration: none; color: var(--red); }
+
+/* base chat */
+.chatcard { display: block; width: 100%; text-align: left; border: 0; background: var(--ink); color: #fff; border-radius: 18px; padding: 14px 16px; margin-top: 14px; }
+.cct { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.cct b { font: 800 15px Poppins, sans-serif; } .ccn { color: rgba(255,255,255,.55); font: 700 12px Poppins, sans-serif; }
+.ccl { color: rgba(255,255,255,.8); font: 500 13.5px/1.4 Poppins, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ccl b { color: #fff; }
+.badge { background: var(--red); color: #fff; font: 800 11.5px/1 Poppins, sans-serif; padding: 5px 9px; border-radius: 99px; flex: none; }
+.subtabs button { position: relative; }
+.dot { position: absolute; top: 4px; right: 6px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+.tabs button { position: relative; }
+#tCodebase.has::after { content: ""; position: absolute; top: 7px; right: 14px; width: 8px; height: 8px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px var(--red); }
+body.chatting .top .tabs, body.chatting .about { display: none; }
+body.chatting main { padding-bottom: calc(env(safe-area-inset-bottom) + 90px); }
+.chhead { display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.chhead .back { margin: 0; padding: 9px 13px; }
+.chhead .btile { margin: 0; }
+.chhead .tx { flex: 1; } .chhead b { display: block; font: 800 16px Poppins, sans-serif; } .chhead small { color: var(--muted); font: 600 12px Poppins, sans-serif; }
+.bell { border: 0; background: var(--soft); width: 40px; height: 40px; border-radius: 50%; font-size: 17px; }
+.chlist { display: flex; flex-direction: column; gap: 8px; padding: 12px 0; }
+.chday { align-self: center; color: var(--muted); font: 700 11px Poppins, sans-serif; letter-spacing: .06em; text-transform: uppercase; margin: 8px 0 2px; }
+.msg { display: flex; align-items: flex-end; gap: 8px; max-width: 84%; }
+.msg .av { width: 30px; height: 30px; font-size: 11px; cursor: pointer; }
+.bub { background: var(--soft); border-radius: 18px 18px 18px 6px; padding: 9px 12px 7px; font: 500 14.5px/1.4 Poppins, sans-serif; }
+.bub b { display: block; font: 800 12px Poppins, sans-serif; color: var(--red); margin-bottom: 2px; }
+.bub small { display: block; text-align: right; color: var(--muted); font: 600 10.5px Poppins, sans-serif; margin-top: 2px; }
+.msg.mine { align-self: flex-end; }
+.msg.mine .bub { background: var(--red); color: #fff; border-radius: 18px 18px 6px 18px; }
+.msg.mine .bub small { color: rgba(255,255,255,.75); }
+.chbar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 8px; padding: 10px 14px calc(env(safe-area-inset-bottom) + 10px); background: rgba(255,255,255,.97); box-shadow: 0 -1px 0 var(--line); max-width: 640px; margin: 0 auto; }
+.chbar input { flex: 1; min-width: 0; border: 0; background: var(--soft); border-radius: 99px; padding: 12px 16px; font: 600 15px Poppins, sans-serif; outline: none; }
+.chbar button { border: 0; background: var(--red); color: #fff; border-radius: 99px; padding: 0 18px; font: 800 14px Poppins, sans-serif; }
 </style>
 </head>
 <body>
@@ -280,13 +312,14 @@ function baseRow(b, extra) {
   const r = el("button", "row"); r.type = "button";
   const tx = el("div", "tx"); tx.append(el("b", "", b.name), el("small", "", (b.visibility === "private" ? "🔒 Private" : "Public") + " · " + ((b.members || []).length + (isMember(b) && !(b.members || []).includes(myProfile().code) ? 1 : 0)) + " members"));
   r.append(tile(b), tx);
-  if (extra) r.append(extra);
+  if (extra) r.append(extra); else if (unread(b)) r.append(el("span", "badge", String(unread(b))));
   r.addEventListener("click", () => go("b/" + b.id)); return r;
 }
 function subTabs(main, cur) {
   const t = el("div", "subtabs");
   [["base", "My Bases"], ["base/discover", "Discover"], ["base/crew", "Crew"]].forEach(([r, label]) => {
-    const b = el("button", "", label); b.type = "button"; b.setAttribute("aria-pressed", String(r === cur)); b.addEventListener("click", () => go(r)); t.append(b);
+    const b = el("button", "", label); b.type = "button"; b.setAttribute("aria-pressed", String(r === cur)); b.addEventListener("click", () => go(r));
+    if (r === "base" && totalUnread()) b.append(el("i", "dot")); t.append(b);
   });
   main.append(t);
 }
@@ -356,6 +389,7 @@ async function renderBase(main, id) {
     const c = el("button", "mini", "Copy key"); c.type = "button"; c.addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(b.key).then(() => toast("Key copied"), () => toast(b.key)); });
     k.append(c); main.append(k);
   }
+  if (member) chatCard(main, b);
   const ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
   if (member && myProfile().code) {   // you, with your own slabs under your name
@@ -379,6 +413,61 @@ async function renderBase(main, id) {
   }
   if (!n) main.append(el("div", "empty", "No slabs shown in this base yet."));
 }
+
+/* ---------- base chat ----------
+   Beta: the sample messages come with the base and yours are saved on this phone; unread badges show what's new.
+   With accounts (Supabase) the chat is real-time and members get a phone notification for each new message. */
+const myMsgs = (id) => store.get("chat." + id, []);
+const lastRead = (id) => store.get("read." + id, "");
+const chatOf = (b) => [...(b.chat || []), ...myMsgs(b.id)].sort((x, y) => (x.at < y.at ? -1 : 1));
+const unread = (b) => isMember(b) && store.get("notify." + b.id, true) !== null ? (b.chat || []).filter((m) => m.from !== myProfile().code && m.at > lastRead(b.id)).length : 0;
+const totalUnread = () => allBases().filter(isMember).reduce((n, b) => n + unread(b), 0);
+function when(at) {
+  const d = new Date(at), now = new Date(), mins = Math.round((now - d) / 60000);
+  if (mins < 1) return "now"; if (mins < 60) return mins + "m"; if (mins < 1440) return Math.round(mins / 60) + "h";
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+}
+function chatCard(main, b) {
+  const msgs = chatOf(b), last = msgs[msgs.length - 1], n = unread(b);
+  const c = el("button", "chatcard"); c.type = "button";
+  const top = el("div", "cct"); top.append(el("b", "", "Base chat"), n ? el("span", "badge", n + " new") : el("span", "ccn", msgs.length + " messages"));
+  c.append(top);
+  if (last) { const l = el("div", "ccl"); l.append(el("b", "", "@" + last.from + ": "), document.createTextNode(last.text)); c.append(l); }
+  else c.append(el("div", "ccl", "No messages yet. Say hi!"));
+  c.addEventListener("click", () => go("b/" + b.id + "/chat")); main.append(c);
+}
+function renderChat(main, id) {
+  const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
+  if (!isMember(b)) { go("b/" + id); return; }
+  document.body.classList.add("chatting");
+  const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => go("b/" + id));
+  const t = el("div", "tx"); t.append(el("b", "", b.name), el("small", "", ((b.members || []).length + 1) + " members"));
+  const notify = store.get("notify." + id, true) !== null, bell = el("button", "bell" + (notify ? " on" : ""), notify ? "🔔" : "🔕"); bell.type = "button";
+  bell.setAttribute("aria-label", notify ? "Notifications on" : "Notifications off");
+  bell.addEventListener("click", () => { store.set("notify." + id, notify ? null : true); toast(notify ? "Notifications off for " + b.name : "You'll be notified of new messages in " + b.name); render(); });
+  head.append(back, tile(b, 40), t, bell); main.append(head);
+  const list = el("div", "chlist"); main.append(list);
+  let day = "";
+  chatOf(b).forEach((m) => {
+    const d = new Date(m.at).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+    if (d !== day) { day = d; list.append(el("div", "chday", d)); }
+    const mine = m.from === myProfile().code, row = el("div", "msg" + (mine ? " mine" : ""));
+    if (!mine) { const p = INDEX.find((x) => x.code === m.from) || { code: m.from, color: "#111" }; const a = avatar(p, 30); a.addEventListener("click", () => go("@" + m.from)); row.append(a); }
+    const bub = el("div", "bub"); if (!mine) bub.append(el("b", "", "@" + m.from)); bub.append(el("span", "", m.text), el("small", "", new Date(m.at).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })));
+    row.append(bub); list.append(row);
+  });
+  const bar = el("form", "chbar"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit";
+  inp.placeholder = "Message " + b.name; inp.maxLength = 500; inp.autocomplete = "off";
+  bar.append(inp, send); main.append(bar);
+  bar.addEventListener("submit", (e) => {
+    e.preventDefault(); const text = inp.value.trim(); if (!text) return;
+    if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; }
+    store.set("chat." + id, [...myMsgs(id), { from: myProfile().code, text, at: new Date().toISOString() }]); render();
+  });
+  store.set("read." + id, new Date().toISOString());
+  requestAnimationFrame(() => window.scrollTo(0, document.body.scrollHeight));
+}
+
 function createBase() {
   const inn = $("sheetIn"); inn.textContent = ""; inn.className = "in"; inn.append(el("div", "grab"), el("h3", "", "Create a base"));
   const f1 = el("label", "field"), nm = el("input"); nm.placeholder = "e.g. Gold Star Gang"; nm.maxLength = 32; f1.append(el("span", "", "Name"), nm);
@@ -525,7 +614,9 @@ function render() {
   const tab = h.startsWith("@") ? (INDEX.find((p) => p.code === h.slice(1)) || {}).kind === "creator" ? "red" : "base" : h === "red" || h === "me" ? h : "base";
   $("tCodebase").setAttribute("aria-selected", String(tab === "base")); $("tRed").setAttribute("aria-selected", String(tab === "red")); $("tMe").setAttribute("aria-selected", String(tab === "me"));
   $("about").textContent = ABOUT[tab];
-  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
+  document.body.classList.remove("chatting");
+  $("tCodebase").classList.toggle("has", totalUnread() > 0);
+  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
   else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else renderMyBases(main);
 }
 $("tCodebase").addEventListener("click", () => go("base")); $("tRed").addEventListener("click", () => go("red")); $("tMe").addEventListener("click", () => go("me"));

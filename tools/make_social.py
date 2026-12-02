@@ -96,6 +96,33 @@ BASES = [
 ]
 
 
+
+# sample chat in each base (beta: the live version is real-time, with notifications to members)
+CHATS = {
+    "test-print-society": [
+        {"from": "holohunter", "text": "Anyone see the Disco Blastoise that sold at Heritage last week?", "at": "2026-12-02T09:12:00Z"},
+        {"from": "rocketrae", "text": "Yes! $4,250. Wild for a 5.5", "at": "2026-12-02T09:20:00Z"},
+        {"from": "vintagevault", "text": "The Spectratech ones are moving too. Pop is tiny.", "at": "2026-12-02T14:03:00Z"},
+        {"from": "gymleaderkai", "text": "Bringing my 8-bit Venusaur to the meet on Saturday if anyone wants to see it in hand", "at": "2026-12-02T18:40:00Z"},
+    ],
+    "jp-promo-hunters": [
+        {"from": "mintmaven", "text": "CoroCoro promos are heating up again", "at": "2026-12-01T11:00:00Z"},
+        {"from": "vintagevault", "text": "Trophy cards first, then promos. Always.", "at": "2026-12-01T12:30:00Z"},
+    ],
+    "wotc-vault": [{"from": "rocketrae", "text": "Base Set shadowless holos are the play right now", "at": "2026-11-30T08:00:00Z"}],
+    "disco-club": [
+        {"from": "holohunter", "text": "Welcome to Disco Club. Keep the key between us", "at": "2026-12-01T20:00:00Z"},
+        {"from": "gymleaderkai", "text": "Photos of the 8-bit under a lamp coming tonight", "at": "2026-12-02T21:15:00Z"},
+    ],
+    "sg-slab-night": [
+        {"from": "rocketrae", "text": "Next slab night: Saturday 7pm, usual spot", "at": "2026-12-02T10:00:00Z"},
+        {"from": "mintmaven", "text": "I'm in. Bringing trade bait", "at": "2026-12-02T10:15:00Z"},
+    ],
+}
+for b in BASES:
+    b["chat"] = CHATS.get(b["id"], [])
+
+
 def value_of(s):
     i = s.get("info") or {}
     me = f"{i.get('grader', '')} {i.get('grade', '')}".strip().lower()
