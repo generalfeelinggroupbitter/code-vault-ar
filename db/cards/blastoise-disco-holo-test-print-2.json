@@ -6,7 +6,9 @@
   "BLASTOISE",
   "DISCO"
  ],
- "certs": {},
+ "certs": {
+  "6075819001": "CGC 5.5"
+ },
  "sales": [
   {
    "d": "2026-06-27",
@@ -104,9 +106,10 @@
   ]
  ],
  "sources": [
-  "Heritage",
+  "Fanatics",
+  "Fanatics Collect",
   "Goldin",
-  "Fanatics Collect"
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "vault",
@@ -115,5 +118,7 @@
   "Heritage",
   "Goldin",
   "Fanatics"
- ]
+ ],
+ "popHigher": 11,
+ "lang": "en"
 }

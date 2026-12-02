@@ -9,13 +9,69 @@
  "not": [
   "SWAROVSKI"
  ],
- "certs": {},
+ "certs": {
+  "123773306": "PSA 7"
+ },
  "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "TAG 8",
+   "usd": 1830012,
+   "v": "Goldin"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 3237954,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 9",
+   "usd": 5000000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "CGC 9",
+   "usd": 2806271,
+   "v": "Goldin"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "BGS 8.5",
+   "usd": 1006500,
+   "v": "Goldin"
+  },
   {
    "d": "2026-08-10",
    "g": "PSA Authentic",
    "usd": 585600,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "PSA 8.5",
+   "usd": 843750,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 9",
+   "usd": 1406250,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-03",
+   "g": "PSA 8.5",
+   "usd": 727120,
+   "v": "Goldin"
+  },
+  {
+   "d": "2026-03",
+   "g": "TAG 8",
+   "usd": 488000,
+   "v": "Goldin"
   },
   {
    "d": "2026-02-16",
@@ -24,24 +80,139 @@
    "v": "Goldin (auction; Logan Paul's copy, world record)"
   },
   {
+   "d": "2025-12-13",
+   "g": "CGC 9",
+   "usd": 325000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-08-08",
+   "g": "PSA 9",
+   "usd": 625000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-06-27",
+   "g": "PSA 8",
+   "usd": 360000,
+   "v": "Fanatics Collect"
+  },
+  {
    "d": "2024-06-02",
    "g": "PSA 8",
    "usd": 305000,
    "v": "Goldin (auction)"
   },
   {
+   "d": "2024-05-29",
+   "g": "CGC 8.5",
+   "usd": 201067,
+   "v": "Online auction"
+  },
+  {
+   "d": "2024-05-16",
+   "g": "CGC 8",
+   "usd": 204000,
+   "v": "PWCC"
+  },
+  {
    "d": "2023-12-21",
    "g": "PSA 9",
    "usd": 579500,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-19",
+   "g": "BGS 9",
+   "usd": 274500,
+   "v": "Goldin"
+  },
+  {
+   "d": "2023-09-14",
+   "g": "PSA 7.5",
+   "usd": 289200,
+   "v": "Goldin"
+  },
+  {
+   "d": "2023-09",
+   "g": "CGC 10",
+   "usd": 495000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2023-06-15",
+   "g": "PSA 8.5",
+   "usd": 570000,
+   "v": "Goldin"
+  },
+  {
+   "d": "2022-10-06",
+   "g": "PSA 8",
+   "usd": 480000,
+   "v": "Goldin"
+  },
+  {
+   "d": "2022-10",
+   "g": "CGC 9.5",
+   "usd": 672000,
+   "v": "Goldin"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 9",
+   "usd": 840000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2022-02-24",
+   "g": "PSA 7",
+   "usd": 720000,
+   "v": "Goldin"
   }
  ],
  "noSales": [],
  "note": "Fewer than 40 graded copies exist, so sales are rare and each slab is close to unique. The PSA 10 is Logan Paul's world-record copy.",
  "sources": [
-  "Goldin"
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "Online auction",
+  "PWCC"
  ],
  "asOf": "2026-12-03",
- "why": "grail",
- "lang": "jp"
+ "why": "vault",
+ "lang": "jp",
+ "pop": [
+  [
+   "PSA 10",
+   1
+  ],
+  [
+   "PSA 9",
+   15
+  ]
+ ],
+ "story": [
+  [
+   "1997–98",
+   "Prize for the CoroCoro Comic illustration contests in Japan. Winners got this card instead of a trophy."
+  ],
+  [
+   "Rarity",
+   "Only around 39 are thought to have been awarded. It is the only card that says \"Illustrator\" instead of \"Trainer\"."
+  ],
+  [
+   "Artist",
+   "Drawn by Atsuko Nishida, who designed Pikachu."
+  ],
+  [
+   "2021",
+   "Logan Paul acquires a PSA 10 for a reported $5.275M."
+  ],
+  [
+   "Feb 2026",
+   "That PSA 10 sells at Goldin for $16.49M, the most ever paid for a trading card."
+  ]
+ ]
 }

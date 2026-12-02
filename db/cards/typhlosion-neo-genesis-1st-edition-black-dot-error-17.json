@@ -1,0 +1,124 @@
+{
+ "id": "typhlosion-neo-genesis-1st-edition-black-dot-error-17",
+ "name": "2000 Pokémon Neo Genesis 1st Edition Typhlosion #17/111 Holo, Black Dot Error",
+ "game": "pokemon",
+ "lang": "en",
+ "match": [
+  "TYPHLOSION",
+  "BLACK DOT"
+ ],
+ "not": [],
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "CGC 10",
+   "usd": 8201,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 9.5",
+   "usd": 4588,
+   "v": "Goldin"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "Std · CGC 10",
+   "usd": 10100,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 9",
+   "usd": 3720,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "Std · CGC 10",
+   "usd": 15900,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "Std · CGC 10",
+   "usd": 18988,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC 10",
+   "usd": 21600,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 9",
+   "usd": 5300,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 8.5",
+   "usd": 5100,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "Std · CGC 10",
+   "usd": 33500,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "Std · CGC Pristine 10",
+   "usd": 336000,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-03-04",
+   "g": "CGC 10",
+   "usd": 7750,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-11",
+   "g": "BGS 9.5",
+   "usd": 3600,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-24",
+   "g": "BGS 9.5",
+   "usd": 2900,
+   "v": "eBay"
+  }
+ ],
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "eBay"
+ ],
+ "asOf": "2026-12-03",
+ "why": "vault",
+ "certs": {
+  "6174565005": "CGC 10"
+ },
+ "story": [
+  [
+   "2000",
+   "Neo Genesis 1st Edition holo #17/111, illustrated by Shin-ichi Yoshida."
+  ],
+  [
+   "The error",
+   "The \"Black Dot\" variant has a printing dot that collectors track as its own version."
+  ],
+  [
+   "2026",
+   "Typhlosion became a breakout vintage card: a regular CGC Pristine 10 sold for $336,000 on Fanatics Weekly, quadrupling the April benchmark of $81,250."
+  ]
+ ],
+ "searched": [],
+ "note": "Black Dot Error version. Sales of the standard 1st Edition card are kept as \"Std ·\" and never count."
+}

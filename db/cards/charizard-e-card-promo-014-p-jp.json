@@ -1,0 +1,165 @@
+{
+ "id": "charizard-e-card-promo-014-p-jp",
+ "name": "2002 Pokémon Japanese e-Card Promo Charizard #014/P Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "match": [
+  "CHARIZARD",
+  "ECARD PROMO"
+ ],
+ "not": [],
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 17400,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "BGS 9.5",
+   "usd": 8700,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 10350,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 18000,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 17802,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 9",
+   "usd": 9550,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 10",
+   "usd": 17400,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "CGC 10",
+   "usd": 10200,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 10",
+   "usd": 17400,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-07-14",
+   "g": "PSA 10",
+   "usd": 22500,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "PSA 9",
+   "usd": 8000,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 10",
+   "usd": 22200,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 10",
+   "usd": 14375,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-05-13",
+   "g": "PSA 10",
+   "usd": 13750,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 8",
+   "usd": 3758.84,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-11-26",
+   "g": "PSA 8",
+   "usd": 2300,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-16",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-09-22",
+   "g": "PSA 7",
+   "usd": 1691.66,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-30",
+   "g": "PSA 8",
+   "usd": 1125,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-17",
+   "g": "PSA 8",
+   "usd": 1749.99,
+   "v": "eBay"
+  }
+ ],
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-03",
+ "why": "vault",
+ "certs": {
+  "169963462": "PSA 8"
+ },
+ "pop": [
+  [
+   "PSA 10",
+   358
+  ]
+ ],
+ "story": [
+  [
+   "2002",
+   "Japanese e-Card era promo from the \"Triple Get\" lottery campaign, which gave it a low print run."
+  ],
+  [
+   "Artist",
+   "Drawn by Atsuko Nishida, the designer of Pikachu."
+  ],
+  [
+   "2026",
+   "Prices jumped in 2026: PSA 10 copies sold around $20K in September and October, and a PSA 9 hit $17,500."
+  ]
+ ],
+ "searched": []
+}

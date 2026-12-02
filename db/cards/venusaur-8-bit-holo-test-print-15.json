@@ -1,0 +1,64 @@
+{
+ "id": "venusaur-8-bit-holo-test-print-15",
+ "name": "Venusaur 15/102 \"8-Bit\" Holo Test Print, Base Set \"Ghost Shadowless\" (1999)",
+ "game": "pokemon",
+ "lang": "en",
+ "match": [
+  "VENUSAUR",
+  "8-BIT"
+ ],
+ "not": [],
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "CGC 7.5",
+   "usd": 3650,
+   "v": "eBay (auction, 41 bids)",
+   "url": "https://www.ebay.com/itm/137934678298"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "Signed · CGC 9",
+   "usd": 23912,
+   "v": "Goldin (via Alt)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "CGC AU",
+   "usd": 3500,
+   "v": "Heritage",
+   "url": "https://comics.ha.com/c/search/results.zx?term=venusaur%20test%20print&mode=archive"
+  },
+  {
+   "d": "2023-04-21",
+   "g": "CGC 5.5",
+   "usd": 6562.5,
+   "v": "Heritage"
+  }
+ ],
+ "sources": [
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-03",
+ "why": "vault",
+ "certs": {
+  "1833556": "TAG 4"
+ },
+ "story": [
+  [
+   "1999",
+   "Printed on Base Set test sheets with the experimental \"Disco\" holofoil, which TAG labels \"8-bit\"; the pattern never reached a released set."
+  ],
+  [
+   "Ghost shadowless",
+   "Test prints like this one lack the drop shadow of the final shadowless print, hence \"ghost shadowless\"."
+  ],
+  [
+   "Artist",
+   "Illustrated by Mitsuhiro Arita."
+  ]
+ ],
+ "searched": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": "charizard-disco-holo-test-print-4",
+ "name": "Charizard 4/102 \"Disco\" Holo Test Print, Shadowless Base Set (1999)",
+ "game": "pokemon",
+ "lang": "en",
+ "match": [
+  "CHARIZARD",
+  "DISCO"
+ ],
+ "not": [],
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "CGC Pristine 10",
+   "usd": 300000,
+   "v": "Fanatics Collect"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "CGC AU",
+   "usd": 18500,
+   "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "CGC AU",
+   "usd": 11250,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "CGC 8",
+   "usd": 38440,
+   "v": "Goldin"
+  },
+  {
+   "d": "2025-05-22",
+   "g": "CGC 10",
+   "usd": 90000,
+   "v": "Fanatics Collect"
+  },
+  {
+   "d": "2024-08-18",
+   "g": "Signed · CGC 10",
+   "usd": 87975,
+   "v": "Goldin"
+  },
+  {
+   "d": "2023-09-07",
+   "g": "CGC 8",
+   "usd": 113880,
+   "v": "Goldin"
+  }
+ ],
+ "sources": [
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-03",
+ "why": "vault",
+ "certs": {
+  "6089193004": "CGC AU"
+ },
+ "pop": [
+  [
+   "CGC Pristine 10",
+   1
+  ],
+  [
+   "CGC 10",
+   4
+  ],
+  [
+   "CGC 8",
+   5
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC AU",
+   1
+  ]
+ ],
+ "story": [
+  [
+   "Jan 1999",
+   "Printed on a test sheet with the experimental \"Disco\" holofoil, about two weeks after Base Set launched."
+  ],
+  [
+   "Rarity",
+   "Only two or three Disco uncut sheets are known. The foil was never used in a released set."
+  ],
+  [
+   "2022",
+   "CGC authenticates Disco holo sheets and cards for the first time. The first graded Charizard sells for $15,600."
+  ],
+  [
+   "2023",
+   "A CGC 8 sells at Goldin for $113,880."
+  ],
+  [
+   "2025",
+   "The only CGC Pristine 10 sells for $90,000 at Fanatics Collect."
+  ]
+ ],
+ "searched": []
+}

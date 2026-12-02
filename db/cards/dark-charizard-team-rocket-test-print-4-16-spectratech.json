@@ -10,8 +10,28 @@
  "not": [
   "GYARADOS"
  ],
- "certs": {},
+ "certs": {
+  "6168707007": "CGC 6"
+ },
  "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "Dark Alakazam · CGC 6",
+   "usd": 5192,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "Dark Blastoise · CGC 7",
+   "usd": 10615,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "Dark Raichu/Dragonite · CGC 8.5",
+   "usd": 7387,
+   "v": "Alt sold data"
+  },
   {
    "d": "2026-11-08",
    "g": "CGC 6",
@@ -23,6 +43,12 @@
    "g": "CGC 9",
    "usd": 17080,
    "v": "Goldin (auction, 34 bids; pop 1)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "Dark Charizard/Dark Gyarados · CGC 8.5",
+   "usd": 21960,
+   "v": "Goldin"
   }
  ],
  "noSales": [
@@ -40,9 +66,24 @@
  ],
  "note": "Double-sided test print: Dark Charizard on one side, Rocket's Sneak Attack (#16) on the other. The Dark Charizard / Dark Gyarados holo test print is a different card. Graded almost only by CGC. Heritage not checked (sign-in wall).",
  "sources": [
-  "Goldin",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "asOf": "2026-12-03",
- "why": "scan"
+ "why": "vault",
+ "story": [
+  [
+   "Mar 2000",
+   "Printed on a Team Rocket test sheet dated March 2000, a month before the set released."
+  ],
+  [
+   "The test",
+   "A handwritten note on the sheet says it was UV-coated with Spectratech holofoil, a finish that never reached the public release."
+  ],
+  [
+   "Rarity",
+   "Labelled 4 of 16 by CGC. The test cards have holo fronts on both sides."
+  ]
+ ],
+ "lang": "en"
 }

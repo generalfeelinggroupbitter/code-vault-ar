@@ -3288,6 +3288,19 @@ function appHolo(f, grader) {
   if (m.rle) h.maskEdit = { w: m.w, h: m.h, rect: rect.join(","), rle: m.rle, by: "app" };
   return h;
 }
+
+/* the comps database is the source of truth: every slab with a cert picks up the newest verified sales the Miner has added */
+async function dbSync() {
+  try {
+    const idx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(), by = {};
+    (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
+    await Promise.all(Object.keys(CV_INFO).map(async (cert) => { const c = by[cert]; if (!c) return;
+      try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json(), d = CV_INFO[cert];
+        if (j.sales && j.sales.length) d.sales = j.sales; if (j.pop && j.pop.length) d.pop = j.pop; if (j.story && j.story.length && !(d.story && d.story.length)) d.story = j.story;
+        d.source = (j.sources || []).join(" · ") || d.source; d.asOf = j.asOf; delete d.market; } catch (e) {} }));
+    cvFor = null;   // rebuild the info for the slab on display
+  } catch (e) {}
+}
 async function connect() {
   SAMPLE.hidden = true;   // the app's own copy of the Dark Charizard is used instead
   try {
@@ -3309,13 +3322,14 @@ async function connect() {
       const mine = await new Promise((res) => { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" });
         r.onsuccess = () => { try { const q = r.result.transaction("slabs", "readonly").objectStore("slabs").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); } catch (e) { res([]); } }; r.onerror = () => res([]); });
       mine.sort((a, b) => (a.created || 0) - (b.created || 0)).forEach((x) => { const i = x.info || {};
+        if (x.cert) CV_INFO[String(x.cert).replace(/\D/g, "")] = { ...i, grader: i.grader || "", grade: i.grade || "" };
         userSlabs.push({ id: "app-" + x.id, builtin: true, kind: "scan", name: x.name || "My slab", grader: i.grader || "", grade: i.grade || "", cert: x.cert || "", label: [x.name || "My slab"], set: "",
           frontUrl: x.front ? URL.createObjectURL(x.front) : "", backUrl: x.back ? URL.createObjectURL(x.back) : "", holo: { front: appHolo(null), back: appHolo(null) }, pop: null }); });
     } catch (e) {}
     if (!window.__visitor) try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}   // the order you set in the vault
     cvFor = null; setStatus(userSlabs.length + " slabs from " + (window.__visitor ? "@" + window.__visitor.code + "'s vault" : "your vault"));
   } catch (e) { setStatus("Couldn't load your vault. Check your connection."); }
-  renderShelf(); showFirst();
+  renderShelf(); showFirst(); dbSync();
 }
 
 SAMPLE.hidden = true;   // the example slab never shows: a new vault is empty until you add one

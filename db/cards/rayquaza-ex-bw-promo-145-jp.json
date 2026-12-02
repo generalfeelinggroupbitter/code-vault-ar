@@ -1,0 +1,178 @@
+{
+ "id": "rayquaza-ex-bw-promo-145-jp",
+ "name": "2012 Pokémon Japanese Black & White Promo Rayquaza EX #145 Holo (Super Rare Card Set Get!)",
+ "game": "pokemon",
+ "lang": "jp",
+ "match": [
+  "RAYQUAZA EX",
+  "B & W PROMO"
+ ],
+ "not": [],
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "BGS 5",
+   "usd": 6300,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 4",
+   "usd": 12250,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 4",
+   "usd": 6900,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 159049,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 180000,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 192000,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 4",
+   "usd": 13200,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 39999,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 7",
+   "usd": 11400,
+   "v": "Card Ladder"
+  },
+  {
+   "d": "2026-07",
+   "g": "PSA 7",
+   "usd": 10700,
+   "v": "Card Ladder"
+  },
+  {
+   "d": "2026-06",
+   "g": "PSA 4",
+   "usd": 6200,
+   "v": "PokeInvest"
+  },
+  {
+   "d": "2026-02-12",
+   "g": "PSA 9",
+   "usd": 7101,
+   "v": "Card Ladder"
+  },
+  {
+   "d": "2024-07",
+   "g": "CGC 9",
+   "usd": 2650,
+   "v": "PokeInvest"
+  },
+  {
+   "d": "2024-07",
+   "g": "PSA 6",
+   "usd": 900,
+   "v": "PokeInvest"
+  },
+  {
+   "d": "2022-09-23",
+   "g": "PSA 10",
+   "usd": 5400,
+   "v": "Heritage"
+  },
+  {
+   "d": "2022-09-05",
+   "g": "PSA 10",
+   "usd": 7800,
+   "v": "Fanatics Collect"
+  }
+ ],
+ "sources": [
+  "Alt",
+  "Card Ladder",
+  "Fanatics",
+  "Heritage",
+  "PokeInvest"
+ ],
+ "asOf": "2026-12-03",
+ "why": "vault",
+ "certs": {
+  "48546317": "PSA 10"
+ },
+ "pop": [
+  [
+   "PSA 10",
+   77
+  ],
+  [
+   "PSA 9",
+   29
+  ],
+  [
+   "PSA 8",
+   24
+  ],
+  [
+   "PSA 7",
+   13
+  ],
+  [
+   "PSA 6",
+   8
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   12
+  ],
+  [
+   "PSA 3",
+   6
+  ],
+  [
+   "PSA 2",
+   7
+  ],
+  [
+   "PSA 1",
+   2
+  ]
+ ],
+ "story": [
+  [
+   "2012",
+   "Prize from the Japanese \"Super Rare Card Set Get!\" lottery: 1,000 winners who bought four Dragon Blade products received a Rayquaza EX and Giratina EX set."
+  ],
+  [
+   "Art",
+   "Full art by 5ban Graphics."
+  ],
+  [
+   "Rarity",
+   "About 190 graded by PSA, with roughly 77 at Gem Mint 10 and none higher."
+  ]
+ ],
+ "searched": []
+}

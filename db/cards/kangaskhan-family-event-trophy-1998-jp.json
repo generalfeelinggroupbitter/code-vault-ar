@@ -1,0 +1,205 @@
+{
+ "id": "kangaskhan-family-event-trophy-1998-jp",
+ "name": "1998 Pokémon Japanese Family Event Trophy Kangaskhan #115 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "match": [
+  "KANGASKHAN",
+  "FAMILY EVENT TROPHY"
+ ],
+ "not": [],
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 288872,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 166928,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 9",
+   "usd": 264000,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-05-27",
+   "g": "PSA 7",
+   "usd": 58500,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "BGS 7",
+   "usd": 50000,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-04-28",
+   "g": "PSA 9",
+   "usd": 95000,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "CGC Pristine 10",
+   "usd": 640507,
+   "v": "Goldin"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 8",
+   "usd": 64480,
+   "v": "Goldin"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 7",
+   "usd": 57660,
+   "v": "Goldin"
+  },
+  {
+   "d": "2025-10-24",
+   "g": "PSA 8.5",
+   "usd": 60000,
+   "v": "Fanatics Collect"
+  },
+  {
+   "d": "2025-08-08",
+   "g": "PSA 9",
+   "usd": 61250,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-07-06",
+   "g": "CGC 10",
+   "usd": 66500,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-06",
+   "g": "PSA 10",
+   "usd": 465360,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-04",
+   "g": "PSA 9",
+   "usd": 68321,
+   "v": "Goldin"
+  },
+  {
+   "d": "2025-03-25",
+   "g": "PSA 8",
+   "usd": 54000,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-17",
+   "g": "PSA 5",
+   "usd": 35000,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-01",
+   "g": "PSA 9",
+   "usd": 250000,
+   "v": "Fanatics Collect"
+  },
+  {
+   "d": "2024-06-21",
+   "g": "PSA 8.5",
+   "usd": 38400,
+   "v": "Fanatics Collect"
+  },
+  {
+   "d": "2024-04-14",
+   "g": "PSA 7",
+   "usd": 43513,
+   "v": "Goldin"
+  },
+  {
+   "d": "2024-03-22",
+   "g": "PSA 10",
+   "usd": 216000,
+   "v": "Fanatics Collect"
+  },
+  {
+   "d": "2024-02-18",
+   "g": "PSA 8",
+   "usd": 47580,
+   "v": "Goldin"
+  },
+  {
+   "d": "2023-07-07",
+   "g": "PSA 10",
+   "usd": 175000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2023-03-08",
+   "g": "PSA 8",
+   "usd": 70801,
+   "v": "Goldin"
+  },
+  {
+   "d": "2022-12-02",
+   "g": "PSA 9",
+   "usd": 66000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2021-02-15",
+   "g": "PSA 9",
+   "usd": 100100,
+   "v": "eBay"
+  }
+ ],
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-03",
+ "why": "vault",
+ "certs": {
+  "139429210": "PSA 8"
+ },
+ "pop": [
+  [
+   "PSA 10",
+   11
+  ],
+  [
+   "PSA 8",
+   20
+  ]
+ ],
+ "story": [
+  [
+   "1998",
+   "Prize for the Parent/Child Mega Battle, a 2-vs-2 tournament where an adult and a child played as one team."
+  ],
+  [
+   "Award",
+   "The top eight teams received one. The winning team got two copies: one for the parent, one for the child."
+  ],
+  [
+   "Artist",
+   "Watercolour art by Ken Sugimori, the artist behind most original Pokémon designs."
+  ],
+  [
+   "Mar 2026",
+   "The only CGC Pristine 10 sells at Goldin for $640,507, a record for the card."
+  ]
+ ],
+ "popHigher": 43,
+ "searched": []
+}
