@@ -101,7 +101,9 @@
    "set": "Expedition",
    "year": 2002,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 66
   },
   {
    "set": "Aquapolis",
