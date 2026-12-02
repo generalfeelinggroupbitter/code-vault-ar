@@ -1,0 +1,54 @@
+{
+ "id": "houndoom-neo-discovery-unlimited-holo-4",
+ "name": "2001 Pokémon Neo Discovery Unlimited Houndoom #4/75 Holo",
+ "game": "pokemon",
+ "match": [
+  "HOUNDOOM",
+  "HOLO",
+  "NEO DISCOVERY"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "INSUFFICIENT INK",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 5",
+   "usd": 60,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 5",
+   "usd": 37.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 9600,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

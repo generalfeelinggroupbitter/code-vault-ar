@@ -1,0 +1,78 @@
+{
+ "id": "umbreon-neo-discovery-1st-edition-holo-13",
+ "name": "2001 Pokémon Neo Discovery 1st Edition Umbreon #13/75 Holo",
+ "game": "pokemon",
+ "match": [
+  "UMBREON",
+  "HOLO",
+  "NEO DISCOVERY",
+  "1ST EDITION"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "INSUFFICIENT INK",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 6000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 3600,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 7",
+   "usd": 1860,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 87000,
+   "v": "Fanatics (premier auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 7500,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 7500,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 4920,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

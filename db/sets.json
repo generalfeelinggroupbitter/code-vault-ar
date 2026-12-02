@@ -69,7 +69,9 @@
    "set": "Neo Discovery",
    "year": 2001,
    "note": "1st Edition and Unlimited",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 27
   },
   {
    "set": "Neo Revelation",

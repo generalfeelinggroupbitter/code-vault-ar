@@ -1,0 +1,42 @@
+{
+ "id": "wobbuffet-neo-discovery-unlimited-holo-16",
+ "name": "2001 Pokémon Neo Discovery Unlimited Wobbuffet #16/75 Holo",
+ "game": "pokemon",
+ "match": [
+  "WOBBUFFET",
+  "HOLO",
+  "NEO DISCOVERY"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "INSUFFICIENT INK",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "CGC 7.5",
+   "usd": 51.6,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

@@ -61,18 +61,6 @@
    "added": "2026-12-03"
   },
   {
-   "name": "1999 Pokemon Base Set 1st Edition Chansey #3",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "2000 Pokemon Gym Challenge 1st Edition Blaine's Charizard #2",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "2004 Pokemon EX Team Rocket Returns Torchic Gold Star #108",
    "cat": "grail",
    "why": "classic grail seed list",
@@ -175,6 +163,20 @@
   {
    "name": "2000 Pokemon Neo Genesis 1st Edition Typhlosion #17",
    "id": "typhlosion-neo-genesis-1st-edition-holo-17",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1999 Pokemon Base Set 1st Edition Chansey #3",
+   "id": "chansey-base-set-1st-edition-holo-3",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2000 Pokemon Gym Challenge 1st Edition Blaine's Charizard #2",
+   "id": "blaine-s-charizard-gym-challenge-1st-edition-holo-2",
    "result": "added",
    "on": "2026-12-03",
    "cat": "grail"

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-248 cards, 2235 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+275 cards, 2326 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1962,6 +1962,179 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-12-01 at $99
 - **PSA 7**: 2 sales, newest 2026-12-01 at $26
+
+## 2001 Pokémon Neo Discovery 1st Edition Espeon #1/75 Holo
+`espeon-neo-discovery-1st-edition-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $48,000
+- **PSA 9**: 2 sales, newest 2026-11-23 at $3,240
+- **PSA 8**: 1 sale, newest 2026-11-23 at $1,560
+
+## 2001 Pokémon Neo Discovery 1st Edition Forretress #2/75 Holo
+`forretress-neo-discovery-1st-edition-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $1,710
+
+## 2001 Pokémon Neo Discovery 1st Edition Hitmontop #3/75 Holo
+`hitmontop-neo-discovery-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $7,200
+- **PSA 9**: 1 sale, newest 2026-11-30 at $384
+- **CGC 2**: 1 sale, newest 2026-11-23 at $25
+
+## 2001 Pokémon Neo Discovery 1st Edition Houndour #5/75 Holo
+`houndour-neo-discovery-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 6**: 2 sales, newest 2026-11-23 at $216
+- **CGC 7.5**: 2 sales, newest 2026-11-23 at $168
+
+## 2001 Pokémon Neo Discovery 1st Edition Kabutops #6/75 Holo
+`kabutops-neo-discovery-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $8,700
+- **CGC 7.5**: 1 sale, newest 2026-11-09 at $156
+
+## 2001 Pokémon Neo Discovery 1st Edition Magnemite #7/75 Holo
+`magnemite-neo-discovery-1st-edition-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $1,290
+
+## 2001 Pokémon Neo Discovery 1st Edition Poliwrath #9/75 Holo
+`poliwrath-neo-discovery-1st-edition-holo-9` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $3,840
+
+## 2001 Pokémon Neo Discovery 1st Edition Scizor #10/75 Holo
+`scizor-neo-discovery-1st-edition-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-28 at $588
+- **CGC 9**: 1 sale, newest 2026-11-23 at $408
+
+## 2001 Pokémon Neo Discovery 1st Edition Smeargle #11/75 Holo
+`smeargle-neo-discovery-1st-edition-holo-11` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 2 sales, newest 2026-11-30 at $252
+
+## 2001 Pokémon Neo Discovery 1st Edition Tyranitar #12/75 Holo
+`tyranitar-neo-discovery-1st-edition-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-20 at $20,100
+- **PSA 9**: 2 sales, newest 2026-11-23 at $1,560
+- **CGC 10**: 1 sale, newest 2026-11-30 at $3,720
+
+## 2001 Pokémon Neo Discovery 1st Edition Umbreon #13/75 Holo
+`umbreon-neo-discovery-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $87,000
+- **PSA 9**: 3 sales, newest 2026-11-23 at $6,000
+- **PSA 8**: 2 sales, newest 2026-11-23 at $3,600
+- **PSA 7**: 1 sale, newest 2026-11-23 at $1,860
+
+## 2001 Pokémon Neo Discovery 1st Edition Unown A #14/75 Holo
+`unown-a-neo-discovery-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $1,830
+- **CGC 9.5**: 1 sale, newest 2026-11-09 at $504
+
+## 2001 Pokémon Neo Discovery 1st Edition Ursaring #15/75 Holo
+`ursaring-neo-discovery-1st-edition-holo-15` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $3,720
+- **PSA 9**: 2 sales, newest 2026-11-30 at $348
+- **CGC 6**: 1 sale, newest 2026-11-30 at $82
+
+## 2001 Pokémon Neo Discovery 1st Edition Wobbuffet #16/75 Holo
+`wobbuffet-neo-discovery-1st-edition-holo-16` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $252
+- **CGC 10**: 1 sale, newest 2026-11-23 at $660
+
+## 2001 Pokémon Neo Discovery 1st Edition Yanma #17/75 Holo
+`yanma-neo-discovery-1st-edition-holo-17` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $456
+- **PSA 8**: 1 sale, newest 2026-11-09 at $198
+
+## 2001 Pokémon Neo Discovery Unlimited Espeon #1/75 Holo
+`espeon-neo-discovery-unlimited-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $8,700
+- **PSA 9**: 1 sale, newest 2026-11-23 at $630
+- **PSA 8**: 1 sale, newest 2026-11-09 at $370
+- **PSA 6**: 1 sale, newest 2026-11-24 at $178
+- **PSA 3**: 1 sale, newest 2026-11-09 at $103
+- **CGC 2.5**: 1 sale, newest 2026-11-30 at $84
+
+## 2001 Pokémon Neo Discovery Unlimited Forretress #2/75 Holo
+`forretress-neo-discovery-unlimited-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $630
+
+## 2001 Pokémon Neo Discovery Unlimited Houndoom #4/75 Holo
+`houndoom-neo-discovery-unlimited-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $9,600
+- **PSA 5**: 2 sales, newest 2026-11-16 at $60
+
+## 2001 Pokémon Neo Discovery Unlimited Kabutops #6/75 Holo
+`kabutops-neo-discovery-unlimited-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-21 at $395
+- **CGC 5**: 1 sale, newest 2026-11-30 at $48
+
+## 2001 Pokémon Neo Discovery Unlimited Magnemite #7/75 Holo
+`magnemite-neo-discovery-unlimited-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $82
+
+## 2001 Pokémon Neo Discovery Unlimited Politoed #8/75 Holo
+`politoed-neo-discovery-unlimited-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-11-30 at $79
+- **CGC 9**: 1 sale, newest 2026-11-30 at $103
+
+## 2001 Pokémon Neo Discovery Unlimited Scizor #10/75 Holo
+`scizor-neo-discovery-unlimited-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $138
+- **PSA 7**: 1 sale, newest 2026-11-16 at $89
+
+## 2001 Pokémon Neo Discovery Unlimited Tyranitar #12/75 Holo
+`tyranitar-neo-discovery-unlimited-holo-12` · checked 2026-12-03 · Fanatics
+
+- **CGC 10**: 2 sales, newest 2026-11-16 at $840
+- **CGC 9**: 1 sale, newest 2026-11-30 at $276
+- **CGC 7.5**: 1 sale, newest 2026-11-09 at $84
+
+## 2001 Pokémon Neo Discovery Unlimited Umbreon #13/75 Holo
+`umbreon-neo-discovery-unlimited-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $1,590
+- **PSA 8**: 5 sales, newest 2026-12-01 at $880
+- **PSA 7**: 4 sales, newest 2026-11-30 at $528
+- **CGC 9**: 1 sale, newest 2026-11-30 at $840
+- **CGC 8**: 1 sale, newest 2026-11-30 at $564
+- **CGC 4**: 1 sale, newest 2026-11-23 at $264
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $504
+
+## 2001 Pokémon Neo Discovery Unlimited Unown A #14/75 Holo
+`unown-a-neo-discovery-unlimited-holo-14` · checked 2026-12-03 · Fanatics
+
+- **BGS 7.5**: 1 sale, newest 2026-11-16 at $23
+- **CGC 6**: 2 sales, newest 2026-11-30 at $22
+- **CGC 6.5**: 1 sale, newest 2026-11-09 at $20
+- **PSA 8.5**: 1 sale, newest 2026-11-30 at $74
+
+## 2001 Pokémon Neo Discovery Unlimited Wobbuffet #16/75 Holo
+`wobbuffet-neo-discovery-unlimited-holo-16` · checked 2026-12-03 · Fanatics
+
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $52
+
+## 2001 Pokémon Neo Discovery Unlimited Yanma #17/75 Holo
+`yanma-neo-discovery-unlimited-holo-17` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $118
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $46
 
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics
