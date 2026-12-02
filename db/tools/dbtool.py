@@ -21,6 +21,7 @@ Commands (run from the repo root):
   python3 db/tools/dbtool.py sets-done "Set Name" [--cards N]   mark a set swept
   python3 db/tools/dbtool.py grades "card-id"                   every grade of a card: sales on file, or searched with none found
   python3 db/tools/dbtool.py list                               rebuild db/CARDS.md, the readable list of every card and grade
+  python3 db/tools/dbtool.py check [--save]                     sanity checks on every card: outlier sales and grades selling above higher grades
   python3 db/tools/dbtool.py refresh-plan                       tonight's freshness work: hot cards to re-check and swept sets due for a newest-sales pass
   python3 db/tools/dbtool.py sets-refreshed "Set Name"          mark a swept set's newest-sales pass done today
 
@@ -44,6 +45,8 @@ Card file schema (db/cards/<id>.json):
   lang      "en" | "jp" | ... card language (default "en")
   nonHolo   true for a non-holo card (commons, uncommons, non-holo rares, 1st Edition included). English non-holo cards
             are left out for now, like cards with no sale of $50 or more, unless the owner scanned one.
+  flags     set by the sanity checks: problems for the Miner to review (e.g. "PSA 1 sells above PSA 5")
+            a sale marked x:"outlier" (4x above or below its grade's usual price) is kept on file but never counts in the app
   why       why it was added: "scan" | "vault" | "other-grades" | "trending" | "grail" | "auction"
 """
 import json, os, re, sys, datetime, glob
@@ -144,6 +147,75 @@ def merge(old, new):
     return out
 
 
+def gnum(g):
+    m = re.search(r"(PSA|CGC|BGS|SGC|TAG)\s+(\d+(?:\.5)?)$", str(g).strip(), re.I)
+    return (m.group(1).upper(), float(m.group(2))) if m else None
+
+
+def median(v):
+    v = sorted(v)
+    n = len(v)
+    return (v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2) if n else 0
+
+
+def sanity(c):
+    """Mark outlier sales and list problems. Changes c in place; returns the list of flags."""
+    flags = []
+    by = {}
+    for s_ in c.get("sales", []):
+        g = str(s_.get("g", ""))
+        if "·" in g:
+            continue
+        by.setdefault(g, []).append(s_)
+    # 1. outliers: a sale 4x above or below the median of the same grade's sales within 120 days of it (4+ such sales).
+    #    Prices move over time, so only nearby sales are compared. If a quarter or more of a grade's sales look like
+    #    outliers, the grade has two price groups: usually two different cards mixed together, so nothing is hidden and
+    #    the whole grade is flagged for review instead.
+    def days(d):
+        try:
+            return datetime.date.fromisoformat(str(d)[:10] if len(str(d)) >= 10 else str(d)[:7] + "-15").toordinal()
+        except ValueError:
+            return None
+    for g, ss in by.items():
+        for s_ in ss:
+            s_.pop("x", None)
+        odd = []
+        for s_ in ss:
+            t = days(s_.get("d"))
+            near = [float(o["usd"]) for o in ss if o is not s_ and t is not None and days(o.get("d")) is not None and abs(days(o.get("d")) - t) <= 120]
+            if len(near) < 4:
+                continue
+            m = median(near)
+            u = float(s_["usd"])
+            if m > 0 and (u > 4 * m or u < m / 4):
+                odd.append((s_, m))
+        if odd and len(odd) >= max(2, len(ss) / 4):
+            lo, hi = min(float(s_["usd"]) for s_ in ss), max(float(s_["usd"]) for s_ in ss)
+            flags.append(f"{g} has two price groups (${lo:,.0f} to ${hi:,.0f}): probably two different cards or versions mixed; check and split")
+        else:
+            for s_, m in odd:
+                s_["x"] = "outlier"
+                flags.append(f"{g} sale of ${float(s_['usd']):,.0f} on {s_.get('d')} is far from the usual ${m:,.0f} (left out of the price)")
+    # 2. grade inversions: a lower grade's typical price well above a higher grade's (same grader, 2+ sales each in
+    #    the last 180 days, so a price boom doesn't make an old cheap sale look wrong)
+    typ = {}
+    cut = (datetime.date.today() - datetime.timedelta(days=180)).isoformat()
+    for g, ss in by.items():
+        k = gnum(g)
+        ok = [float(s_["usd"]) for s_ in sorted(ss, key=lambda s_: str(s_.get("d")), reverse=True) if not s_.get("x") and str(s_.get("d")) >= cut]
+        if k and len(ok) >= 2 and not re.search(r"pristine|black label", g, re.I):
+            typ[k] = (g, median(ok[:5]))
+    for (gr, n1), (g1, p1) in typ.items():
+        for (gr2, n2), (g2, p2) in typ.items():
+            if gr == gr2 and n1 < n2 and p1 > 1.5 * p2:
+                flags.append(f"{g1} sells above {g2} (${p1:,.0f} vs ${p2:,.0f}): check those sales are this card and grade")
+    if flags:
+        c["flags"] = flags
+    else:
+        c.pop("flags", None)
+    return flags
+
+
 def grades_of(c):
     gs = []
     for s in c.get("sales", []):
@@ -164,7 +236,7 @@ def grade_table(c):
     t = {}
     for s in sorted(c.get("sales", []), key=lambda s: str(s.get("d")), reverse=True):
         g = str(s.get("g", ""))
-        if "·" in g:
+        if "·" in g or s.get("x"):
             continue
         if g not in t:
             t[g] = [0, str(s.get("d")), s.get("usd")]
@@ -187,6 +259,8 @@ def write_list():
     for c, t in rows:
         out.append(f"## {c['name']}")
         out.append(f"`{c['id']}` · checked {c.get('asOf', '?')} · {', '.join(c.get('sources', [])) or '-'}")
+        for f_ in c.get("flags") or []:
+            out.append(f"> ⚠️ {f_}")
         out.append("")
         order = [g for g in LADDER if g in t or g in (c.get("noSales") or [])] + sorted(g for g in t if g not in LADDER)
         for g in order:
@@ -266,6 +340,8 @@ def main(a):
                 if out.get("nonHolo") and out.get("lang", "en") == "en" and out.get("why") not in ("scan", "vault") and not os.path.exists(path):
                     print(f"SKIPPED {n['id']}: English non-holo cards are left out for now")
                     continue
+                for f_ in sanity(out):
+                    print(f"  CHECK {n['id']}: {f_}")
                 errs = check_card(out)
                 if errs:
                     bad += 1
@@ -373,6 +449,21 @@ def main(a):
         return 0
     if cmd == "list":
         print(f"db/CARDS.md: {write_list()} cards")
+        return 0
+    if cmd == "check":
+        save_it = "--save" in a
+        total = 0
+        for p in sorted(glob.glob(os.path.join(CARDS, "*.json"))):
+            c = load(p)
+            fl = sanity(c)
+            total += len(fl)
+            for f_ in fl:
+                print(f"{c['id']}: {f_}")
+            if save_it:
+                save(p, c)
+        if save_it:
+            build_index()
+        print(f"{total} thing(s) to check" if total else "all cards look consistent")
         return 0
     if cmd == "refresh-plan":
         today = datetime.date.today()
