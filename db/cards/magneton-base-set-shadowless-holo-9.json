@@ -1,0 +1,53 @@
+{
+ "id": "magneton-base-set-shadowless-holo-9",
+ "name": "1999 Pokémon Base Set Shadowless Magneton #9/102 Holo",
+ "game": "pokemon",
+ "match": [
+  "MAGNETON",
+  "HOLO",
+  "1999",
+  "SHADOWLESS"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "DUTCH",
+  "PORTUGUESE",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "FOSSIL",
+  "JUNGLE",
+  "BASE SET 2",
+  "PROMO",
+  "CELEBRATIONS",
+  "LEGENDARY",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 7",
+   "usd": 144,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 7",
+   "usd": 140,
+   "v": "Alt (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices.",
+ "sources": [
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

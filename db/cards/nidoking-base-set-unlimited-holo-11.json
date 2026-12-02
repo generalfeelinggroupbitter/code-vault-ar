@@ -1,0 +1,161 @@
+{
+ "id": "nidoking-base-set-unlimited-holo-11",
+ "name": "1999 Pokémon Base Set Unlimited Nidoking #11/102 Holo",
+ "game": "pokemon",
+ "match": [
+  "NIDOKING",
+  "HOLO",
+  "1999"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "DUTCH",
+  "PORTUGUESE",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "FOSSIL",
+  "JUNGLE",
+  "BASE SET 2",
+  "PROMO",
+  "CELEBRATIONS",
+  "LEGENDARY",
+  "1ST EDITION",
+  "SHADOWLESS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 76,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 81,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 6",
+   "usd": 45,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 223,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 8",
+   "usd": 88,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 8",
+   "usd": 164,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 2100,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 6",
+   "usd": 45,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 2",
+   "usd": 65,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 6",
+   "usd": 45,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 7",
+   "usd": 42,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 8",
+   "usd": 95,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 5",
+   "usd": 30,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 6",
+   "usd": 36,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 6",
+   "usd": 45,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 6",
+   "usd": 41,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 8",
+   "usd": 89,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 8",
+   "usd": 110,
+   "v": "Alt (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices.",
+ "sources": [
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

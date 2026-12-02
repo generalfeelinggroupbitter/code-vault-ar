@@ -1,0 +1,120 @@
+{
+ "id": "poliwrath-base-set-shadowless-holo-13",
+ "name": "1999 Pokémon Base Set Shadowless Poliwrath #13/102 Holo",
+ "game": "pokemon",
+ "match": [
+  "POLIWRATH",
+  "HOLO",
+  "1999",
+  "SHADOWLESS"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "DUTCH",
+  "PORTUGUESE",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "FOSSIL",
+  "JUNGLE",
+  "BASE SET 2",
+  "PROMO",
+  "CELEBRATIONS",
+  "LEGENDARY",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 6",
+   "usd": 136,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 5",
+   "usd": 50,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8",
+   "usd": 174,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8.5",
+   "usd": 174,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 7",
+   "usd": 97,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 8",
+   "usd": 244,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 312,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 7",
+   "usd": 143,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 7800,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 7",
+   "usd": 150,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 168,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 7500,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 250,
+   "v": "Alt (best offer)"
+  }
+ ],
+ "noSales": [],
+ "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices.",
+ "sources": [
+  "Alt",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

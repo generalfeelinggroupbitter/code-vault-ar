@@ -1,0 +1,52 @@
+{
+ "id": "clefairy-base-set-1st-edition-holo-5",
+ "name": "1999 Pokémon Base Set 1st Edition Clefairy #5/102 Holo",
+ "game": "pokemon",
+ "match": [
+  "CLEFAIRY",
+  "HOLO",
+  "1999",
+  "1ST EDITION"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "DUTCH",
+  "PORTUGUESE",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "FOSSIL",
+  "JUNGLE",
+  "BASE SET 2",
+  "PROMO",
+  "CELEBRATIONS",
+  "LEGENDARY"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 6.5",
+   "usd": 300,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 72000,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

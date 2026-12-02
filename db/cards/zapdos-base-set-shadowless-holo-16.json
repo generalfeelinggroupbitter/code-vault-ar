@@ -1,0 +1,85 @@
+{
+ "id": "zapdos-base-set-shadowless-holo-16",
+ "name": "1999 Pokémon Base Set Shadowless Zapdos #16/102 Holo",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "HOLO",
+  "1999",
+  "SHADOWLESS"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "DUTCH",
+  "PORTUGUESE",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "FOSSIL",
+  "JUNGLE",
+  "BASE SET 2",
+  "PROMO",
+  "CELEBRATIONS",
+  "LEGENDARY",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 552,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 277,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 8",
+   "usd": 290,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 6",
+   "usd": 140,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 6",
+   "usd": 105,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 3",
+   "usd": 50,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 7760,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices.",
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "eBay (3-year)"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

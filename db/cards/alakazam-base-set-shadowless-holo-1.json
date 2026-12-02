@@ -1,0 +1,47 @@
+{
+ "id": "alakazam-base-set-shadowless-holo-1",
+ "name": "1999 Pokémon Base Set Shadowless Alakazam #1/102 Holo",
+ "game": "pokemon",
+ "match": [
+  "ALAKAZAM",
+  "HOLO",
+  "1999",
+  "SHADOWLESS"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "DUTCH",
+  "PORTUGUESE",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "FOSSIL",
+  "JUNGLE",
+  "BASE SET 2",
+  "PROMO",
+  "CELEBRATIONS",
+  "LEGENDARY",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 7",
+   "usd": 174,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}
