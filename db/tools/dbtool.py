@@ -39,6 +39,9 @@ Card file schema (db/cards/<id>.json):
             so every grade is accounted for: either it has sales or it is listed here
   sources   ["Alt", "eBay (3-year)", "Goldin", ...]  where sales were found
   asOf      "YYYY-MM-DD" date of the last full check
+  lang      "en" | "jp" | ... card language (default "en")
+  nonHolo   true for a non-holo card (commons, uncommons, non-holo rares, 1st Edition included). English non-holo cards
+            are left out for now, like cards with no sale of $50 or more, unless the owner scanned one.
   why       why it was added: "scan" | "vault" | "other-grades" | "trending" | "grail" | "auction"
 """
 import json, os, re, sys, datetime, glob
@@ -257,6 +260,9 @@ def main(a):
                 top = max([float(x.get("usd", 0)) for x in out.get("sales", []) if "·" not in str(x.get("g", ""))] or [0])
                 if top < MIN_USD and out.get("why") not in ("scan", "vault") and not os.path.exists(path):
                     print(f"SKIPPED {n['id']}: common card, no sale of ${MIN_USD} or more (top ${top:,.0f})")
+                    continue
+                if out.get("nonHolo") and out.get("lang", "en") == "en" and out.get("why") not in ("scan", "vault") and not os.path.exists(path):
+                    print(f"SKIPPED {n['id']}: English non-holo cards are left out for now")
                     continue
                 errs = check_card(out)
                 if errs:
