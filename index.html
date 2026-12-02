@@ -1812,8 +1812,33 @@ function lastFive(d) {
   return { v, n: same.length, lo: Math.min(...same.map((x) => x.usd)), hi: Math.max(...same.map((x) => x.usd)), newest: same[0].d, sales: same };
 }
 const niceDate = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? String(x || "") : t.toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
+/* When your grade hasn't sold lately but the grades just below and above have, today's price sits between them.
+   Returns null when your grade's own sales are still in line; otherwise { v, lo, hi, own, kind }.
+   e.g. PSA 7 $5,000 (recent) · PSA 8 $1,500 (6 months ago) · PSA 9 $20,000 (recent) → PSA 8 ≈ $10,000 */
+function gradeBracket(d, num) {
+  const my = num(d.grade), G = String(d.grader || "").toUpperCase(); if (isNaN(my) || !G || /pristine|black/i.test(d.grade)) return null;
+  const t = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(), DAY = 864e5, by = {};
+  (d.sales || []).forEach((x) => { const g = String(x.g || ""); if (!(x.usd > 0) || x.x || g.includes("·") || !g.toUpperCase().startsWith(G) || /pristine|black/i.test(g)) return; const n = num(g); if (isNaN(n)) return; (by[n] = by[n] || []).push(x); });
+  const val = (n, days) => { const a = (by[n] || []).slice().sort((p, q) => t(q.d) - t(p.d)); if (!a.length) return null; const u = a.filter((x) => t(a[0].d) - t(x.d) <= days * DAY).slice(0, 5); return { g: n, v: u.reduce((s, x) => s + x.usd, 0) / u.length, d: a[0].d, t: t(a[0].d), n: u.length }; };
+  const own = val(my, 365), all = Object.keys(by).map(Number), newest = Math.max(...Object.values(by).flat().map((x) => t(x.d)));
+  if (!isFinite(newest)) return null;
+  const fresh = (n) => { const r = val(n, 90); return r && newest - r.t <= 365 * DAY && (!own || r.t - own.t >= 60 * DAY) ? r : null; };   // sold clearly more recently than your grade
+  const lo = all.filter((n) => n < my).sort((a, b) => b - a).map(fresh).find(Boolean) || null, hi = all.filter((n) => n > my).sort((a, b) => a - b).map(fresh).find(Boolean) || null;
+  if (lo && hi && hi.v > lo.v) {
+    if (own && own.v >= lo.v && own.v <= hi.v) return null;
+    const f = (my - lo.g) / (hi.g - lo.g); return { v: Math.exp(Math.log(lo.v) + (Math.log(hi.v) - Math.log(lo.v)) * f), lo, hi, own, kind: "between" };
+  }
+  if (own && lo && !hi && own.v < lo.v) return { v: lo.v, lo, hi: null, own, kind: "floor" };
+  if (own && hi && !lo && own.v > hi.v) return { v: hi.v, lo: null, hi, own, kind: "cap" };
+  return null;
+}
 function marketOf(d) {   // what the gold pointer and the tiles show
   const l5 = lastFive(d), nice = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? x : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
+  const br = gradeBracket(d, gnum);
+  if (br) { const gl = (r) => (d.grader || "") + " " + r.g, own = br.own ? " " + gl(br.own) + " last sold for " + money(br.own.v) + " on " + nice(br.own.d) + "." : "";
+    return { label: "Estimate · nearby grades", text: (br.kind === "floor" ? "" : "~") + money(br.v) + (br.kind === "floor" ? "+" : ""), v: br.v,
+      sub: br.kind === "between" ? "between " + gl(br.lo) + " and " + gl(br.hi) : br.kind === "floor" ? gl(br.lo) + " sold higher since" : gl(br.hi) + " sold lower since",
+      basis: (br.kind === "between" ? "Priced between " + gl(br.lo) + " (" + money(br.lo.v) + ", " + nice(br.lo.d) + ") and " + gl(br.hi) + " (" + money(br.hi.v) + ", " + nice(br.hi.d) + "), which have both sold more recently than this grade." : br.kind === "floor" ? gl(br.lo) + " sold for " + money(br.lo.v) + " on " + nice(br.lo.d) + ", more recently and for more than this grade." : gl(br.hi) + " sold for " + money(br.hi.v) + " on " + nice(br.hi.d) + ", more recently and for less than this grade.") + own + " An estimate, not a sale." }; }
   if (l5) return { label: (d.verified ? "✓ " : "") + "Market · last " + l5.n, text: money(l5.v), v: l5.v, sub: (l5.n > 1 ? money(l5.lo) + " – " + money(l5.hi) + " · " : "") + "newest " + nice(l5.newest),
     basis: "Average of the last " + (l5.n === 1 ? "sale" : l5.n + " sales") + " in " + ((d.grader || "") + " " + (d.grade || "")).trim() + ": " + l5.sales.map((x) => money(x.usd) + " (" + nice(x.d) + ")").join(", ") + "." + (d.market && d.market.basis ? " " + d.market.basis : "") };
   return d.market && d.market.text ? d.market : null;
