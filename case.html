@@ -544,21 +544,21 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
 .addtop svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
 html[data-scene="black"] .addtop { background: #fff; color: #111; }
 body.visiting .addtop { display: none; }
-/* phone: the info tags as one stat bar */
-.cvbar { position: absolute; left: 0; top: 0; z-index: 3; border-radius: 18px; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 10px 30px rgba(0,0,0,.14); pointer-events: none; }
-:root[data-scene="black"] .cvbar { background: rgba(28,29,32,.92); box-shadow: 0 10px 30px rgba(0,0,0,.5); }
+/* phone: the info tags as one small dark pill above the tab bar */
+.cvbar { position: fixed; left: 50%; transform: translateX(-50%); z-index: 39; display: flex; align-items: center; max-width: calc(100vw - 28px); padding: 3px; border-radius: 99px; background: #111; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+:root[data-scene="black"] .cvbar { background: #fff; }
 .cvp em { display: none; }
-.stage.cvstrip .cvp { min-width: 0; max-width: none; background: none; box-shadow: none; border-radius: 0; padding: 11px 6px 10px; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 3px; transition: opacity .35s; }
-.stage.cvstrip .cvp + .cvp::before { content: ""; position: absolute; left: 0; top: 22%; bottom: 22%; width: 1px; background: rgba(0,0,0,.09); }
-:root[data-scene="black"] .stage.cvstrip .cvp + .cvp::before { background: rgba(255,255,255,.12); }
-.stage.cvstrip .cvp i, .stage.cvstrip .cvp small { display: none; }
-.stage.cvstrip .cvp em { display: block; font: 700 9.5px/1 "Poppins", sans-serif; font-style: normal; letter-spacing: .09em; text-transform: uppercase; color: #9a9da3; white-space: nowrap; }
-.stage.cvstrip .cvp b, .stage.cvstrip .cvp.text b { font: 800 15px/1.1 "Poppins", sans-serif; letter-spacing: -.01em; color: #111; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
-:root[data-scene="black"] .stage.cvstrip .cvp b { color: #fff; }
-.stage.cvstrip .cvp.gold b { color: #e80012; }
-.stage.cvstrip .cvp.sel em { color: #e80012; }
-.stage.cvstrip .cvp.sel::after { content: ""; position: absolute; left: 34%; right: 34%; bottom: 3px; height: 2.5px; border-radius: 2px; background: #e80012; }
-.stage.wheel-open .cvbar { display: none !important; }
+.cvbar .cvp { position: relative; transform: none !important; min-width: 0; max-width: none; background: none; box-shadow: none; border-radius: 99px; padding: 5px 10px; display: flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+.cvbar .cvp + .cvp::before { content: ""; position: absolute; left: 0; top: 30%; bottom: 30%; width: 1px; background: rgba(255,255,255,.18); }
+:root[data-scene="black"] .cvbar .cvp + .cvp::before { background: rgba(0,0,0,.12); }
+.cvbar .cvp i, .cvbar .cvp small { display: none; }
+.cvbar .cvp em { display: block; order: 0; font: 700 8px/1 "Poppins", sans-serif; font-style: normal; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.55); }
+.cvbar .cvp b, .cvbar .cvp.text b { order: 1; font: 800 11.5px/1 "Poppins", sans-serif; letter-spacing: 0; color: #fff; margin: 0; white-space: nowrap; }
+:root[data-scene="black"] .cvbar .cvp em { color: #8a8d93; } :root[data-scene="black"] .cvbar .cvp b { color: #111; }
+.cvbar .cvp.gold b { color: #ff4d5a; } :root[data-scene="black"] .cvbar .cvp.gold b { color: #e80012; }
+.cvbar .cvp.sel { background: #e80012; } .cvbar .cvp.sel em { color: rgba(255,255,255,.8); } .cvbar .cvp.sel b { color: #fff !important; }
+.cvbar .cvp.sel::before, .cvbar .cvp.sel + .cvp::before { display: none; }
+body:has(.stage.wheel-open) .cvbar, body:has(.setsheet:not([hidden])) .cvbar, body:has(.gate:not([hidden])) .cvbar { display: none !important; }
 
 .acct { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 14px; background: rgba(127,127,127,.1); font: 500 14px Poppins, sans-serif; }
 .acctdel { display: block; margin: 12px auto 4px; border: 0; background: none; color: #9a9da3; font: 700 13px Poppins, sans-serif; text-decoration: underline; cursor: pointer; }
@@ -2233,7 +2233,7 @@ function placeCamera() {
   const sideEl = narrow() ? null : !panel.hidden ? panel : null, panelOpen = !!sideEl;
   const usableW = sideEl ? Math.max(200, viewW - sideEl.offsetWidth - 24) : viewW;
   const info = $("info"), topIn = !info.hidden ? info.offsetHeight + (narrow() ? 22 : 30) : 0, botIn = $("dock") ? 0 : 0;
-  const dockH = Math.max(78, window.__cvStripH || 0), usableH = Math.max(120, viewH - topIn - dockH), a = usableW / usableH, hs = viewH / usableH;
+  const dockH = 78, usableH = Math.max(120, viewH - topIn - dockH), a = usableW / usableH, hs = viewH / usableH;
   const fit = (hh, ww) => Math.max(hh * hs / (2 * t), ww * hs / (2 * t * a) / hs * hs);
   const dCase = fit(5.9, 5.6), dClose = fit(SLAB_H * 1.08, SLAB_H * 0.62);
   const D = dCase + (dClose - dCase) * zoomNow;
@@ -2254,7 +2254,7 @@ let cvOn = true;   // the info tags always show when the case opens; tapping the
 let cvChips = [], cvFor = null, cvShownAt = 0, cvTab = null;
 const cvLayer = document.createElementNS("http://www.w3.org/2000/svg", "svg"); cvLayer.id = "cvLink"; stage.append(cvLayer);
 const cvDrawer = document.createElement("div"); cvDrawer.className = "cvd"; cvDrawer.hidden = true; stage.append(cvDrawer);
-const cvBar = document.createElement("div"); cvBar.className = "cvbar"; cvBar.style.display = "none"; stage.append(cvBar);
+const cvBar = document.createElement("div"); cvBar.className = "cvbar"; cvBar.style.display = "none"; document.body.append(cvBar);
 function cvData(s) {
   if (!s) return null; const d = CV_INFO[cleanCert(s.cert)] || CV_INFO[String(s.cert || "").replace(/\D/g, "")];
   return d ? { ...d, name: (labelLines(s)[0] || s.name) } : null;
@@ -2326,30 +2326,16 @@ function cvPlace() {
   const show = cvOn && current && slabGroup.visible && entryT > 0.9 && !stage.classList.contains("wheel-open") && cvChips.length;
   if (show && !cvShownAt) cvShownAt = performance.now(); if (!show) cvShownAt = 0;
   cvChips.forEach((c) => { const on = !!show && performance.now() - cvShownAt > c.delay; c.node.classList.toggle("on", on); c.g.classList.toggle("on", on); });
-  if (!show) { cvBar.style.display = "none"; if (!cvOn || !cvChips.length) window.__cvStripH = 0; return; }
-  if (viewW <= 600) {   // phone: one clean stat bar above the tab bar (Market · Last sale · Pop · History), tap a stat for details
-    stage.classList.add("cvstrip");
-    const dockTop = ($("dock").getBoundingClientRect().top - canvas.getBoundingClientRect().top) || (viewH - 72);
-    const tb0 = $("tabbar"), tabTop0 = tb0 ? tb0.getBoundingClientRect().top - canvas.getBoundingClientRect().top : viewH;
-    const W = Math.min(viewW - 28, 400), n = cvChips.length, cw = W / n, x0 = (viewW - W) / 2;
-    cvChips.forEach((c) => { c.node.style.width = cw + "px"; c.node.classList.toggle("sel", cvTab === c.tab); });
-    const h = Math.max(...cvChips.map((c) => c.node.offsetHeight)), y0 = Math.min(dockTop, tabTop0 - 34, viewH) - 14 - h;
-    cvChips.forEach((c, i) => { c.node.style.height = h + "px"; c.node.style.transform = `translate(${Math.round(x0 + i * cw)}px, ${Math.round(y0)}px)`; });
-    window.__cvStripH = viewH - y0 + 28;   // the slab sits above the stat bar, never under it
-    Object.assign(cvBar.style, { display: "block", width: W + "px", height: h + "px", transform: `translate(${Math.round(x0)}px, ${Math.round(y0)}px)` });
+  if (!show) { cvBar.style.display = "none"; return; }
+  if (viewW <= 600) {   // phone: a small stat pill just above the tab bar, below the slab (the slab never moves or resizes for it)
+    stage.classList.add("cvstrip"); cvBar.style.display = "flex";
+    cvChips.forEach((c) => { if (c.node.parentNode !== cvBar) cvBar.append(c.node); c.node.style.transform = ""; c.node.style.width = ""; c.node.style.height = ""; c.node.classList.toggle("sel", cvTab === c.tab); });
+    const tb0 = $("tabbar"), tabTop0 = tb0 ? tb0.getBoundingClientRect().top : innerHeight;
+    cvBar.style.top = Math.round(tabTop0 - 16 - cvBar.offsetHeight) + "px";
     return;
   }
+  cvChips.forEach((c) => { if (c.node.parentNode !== stage) stage.append(c.node); });
   stage.classList.remove("cvstrip"); cvBar.style.display = "none";
-  if (false) {
-    const gap = 5, maxW = viewW - 16, rows = [[]]; let w = 0;
-    const dockTop = 0;
-    const tb = $("tabbar"), tabTop = tb ? tb.getBoundingClientRect().top - canvas.getBoundingClientRect().top : viewH;
-    let y = Math.min(dockTop, tabTop - 34, viewH) - 10;   // above the tab bar and the Poké Ball, inside the stage
-    rows.slice().reverse().forEach((row) => { const h = Math.max(...row.map((c) => c.node.offsetHeight)); y -= h;
-      let x = (viewW - row.reduce((a, c) => a + c.node.offsetWidth, 0) - gap * (row.length - 1)) / 2;
-      row.forEach((c) => { c.x = x; c.y = y; c.node.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`; x += c.node.offsetWidth + gap; }); y -= gap; });
-    return;
-  }
   // the slab's face rectangle on screen, ignoring its spin, so the tags sit still around it
   const s = slabGroup.scale.x, wd = SLAB_H * (slabAspect || 0.6) * s, ht = SLAB_H * s, p = slabGroup.position, v = new THREE.Vector3();
   const proj = (fx, fy) => { v.set(p.x + fx * wd, p.y - fy * ht, p.z).project(camera); return [(v.x + 1) / 2 * viewW, (1 - v.y) / 2 * viewH]; };
