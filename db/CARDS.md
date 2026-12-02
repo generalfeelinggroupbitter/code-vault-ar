@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-341 cards, 2638 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+343 cards, 2728 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2581,6 +2581,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-01 at $1,776
 - **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
 
+## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
+`rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 8**: 5 sales, newest 2026-11-11 at $49,200
+- **PSA 7**: 4 sales, newest 2026-10-30 at $45,750
+- **PSA 6**: 4 sales, newest 2026-11-25 at $11,000
+- **PSA 5**: 7 sales, newest 2026-11-22 at $24,000
+- **PSA 4**: 2 sales, newest 2026-10-10 at $22,000
+- **PSA 3**: 5 sales, newest 2026-12-02 at $13,465
+- **PSA 2**: 4 sales, newest 2026-11-22 at $10,100
+- **PSA 1**: 14 sales, newest 2026-11-29 at $8,475
+- **PSA 1.5**: 2 sales, newest 2026-11-29 at $12,000
+
 ## 2006 Pokémon EX Dragon Frontiers Charizard Gold Star #100/101
 `charizard-dragon-frontiers-gold-star-100` · checked 2026-12-03 · eBay (3-year)
 
@@ -2597,6 +2610,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-10-20 at $6,000
 - **PSA 6.5**: 1 sale, newest 2026-11-21 at $9,900
 - **PSA 8.5**: 1 sale, newest 2026-11-01 at $25,659
+
+## 2007 Pokémon POP Series 5 Espeon Gold Star #16
+`espeon-pop-series-5-gold-star-16` · checked 2026-12-03 · eBay (3-year)
+> ⚠️ PSA 1 sells above PSA 2 ($9,000 vs $5,500): check those sales are this card and grade
+
+- **PSA 9**: 3 sales, newest 2026-11-29 at $28,750
+- **PSA 8**: 4 sales, newest 2026-09-01 at $18,000
+- **PSA 7**: 1 sale, newest 2026-11-22 at $14,600
+- **PSA 6**: 5 sales, newest 2026-08-22 at $11,750
+- **PSA 5**: 3 sales, newest 2026-07-04 at $8,250
+- **PSA 4**: 7 sales, newest 2026-10-03 at $13,500
+- **PSA 3**: 5 sales, newest 2026-10-14 at $9,100
+- **PSA 2**: 7 sales, newest 2026-10-25 at $10,500
+- **PSA 1**: 7 sales, newest 2026-10-18 at $9,000
+- **PSA 3.5**: 1 sale, newest 2026-02-23 at $4,000
 
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics

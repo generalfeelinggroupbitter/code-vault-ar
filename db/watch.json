@@ -7,18 +7,6 @@
    "added": "2026-12-03"
   },
   {
-   "name": "2005 Pokemon EX Deoxys Rayquaza Gold Star #107",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "2007 Pokemon POP Series 5 Espeon Gold Star #16",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "2021 Pokemon Evolving Skies Umbreon VMAX Alternate Art #215",
    "cat": "grail",
    "why": "classic grail seed list",
@@ -182,6 +170,20 @@
   {
    "name": "2007 Pokemon POP Series 5 Umbreon Gold Star #17",
    "id": "umbreon-pop-series-5-gold-star-17",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2007 Pokemon POP Series 5 Espeon Gold Star #16",
+   "id": "espeon-pop-series-5-gold-star-16",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2005 Pokemon EX Deoxys Rayquaza Gold Star #107",
+   "id": "rayquaza-ex-deoxys-gold-star-107",
    "result": "added",
    "on": "2026-12-03",
    "cat": "grail"

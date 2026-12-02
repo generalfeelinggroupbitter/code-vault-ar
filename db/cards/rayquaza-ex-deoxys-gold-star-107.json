@@ -1,0 +1,308 @@
+{
+ "id": "rayquaza-ex-deoxys-gold-star-107",
+ "name": "2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA",
+  "DEOXYS",
+  "GOLD STAR"
+ ],
+ "not": [
+  "JAPANESE",
+  "CELEBRATIONS",
+  "CLASSIC COLLECTION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 3",
+   "usd": 13465,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 1",
+   "usd": 8475,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 1.5",
+   "usd": 12000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 6",
+   "usd": 11000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 5",
+   "usd": 24000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 2",
+   "usd": 10100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 5",
+   "usd": 27000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 5",
+   "usd": 17000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 5",
+   "usd": 17655,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 1",
+   "usd": 11000,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 6",
+   "usd": 25104,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 1",
+   "usd": 14000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 8",
+   "usd": 49200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 3",
+   "usd": 15400,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 2",
+   "usd": 14400,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 2",
+   "usd": 14399,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 7",
+   "usd": 45750,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 1",
+   "usd": 14200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 3",
+   "usd": 22000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 6",
+   "usd": 38950,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 1",
+   "usd": 14499.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 7",
+   "usd": 45150,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 5",
+   "usd": 28600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 4",
+   "usd": 22000,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 6",
+   "usd": 38100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 5",
+   "usd": 29900,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 4",
+   "usd": 22000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 1",
+   "usd": 14000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 1",
+   "usd": 13800,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 3",
+   "usd": 18200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 1",
+   "usd": 12000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "PSA 8",
+   "usd": 53000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 1",
+   "usd": 13000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 1",
+   "usd": 10500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 7",
+   "usd": 45200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 1",
+   "usd": 12100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 8",
+   "usd": 67725,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 5",
+   "usd": 13600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "PSA 8",
+   "usd": 60100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 2",
+   "usd": 16000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-25",
+   "g": "PSA 1",
+   "usd": 10600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 3",
+   "usd": 11500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 1",
+   "usd": 10300,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 7",
+   "usd": 39800,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-13",
+   "g": "PSA 8",
+   "usd": 63000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 1.5",
+   "usd": 12966.7,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 1",
+   "usd": 12350,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "English Gold Star. A $0.99 PSA 1 listing was left out.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "asOf": "2026-12-03",
+ "why": "grail",
+ "lang": "en"
+}

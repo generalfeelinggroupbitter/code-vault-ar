@@ -1,0 +1,287 @@
+{
+ "id": "espeon-pop-series-5-gold-star-16",
+ "name": "2007 Pokémon POP Series 5 Espeon Gold Star #16",
+ "game": "pokemon",
+ "match": [
+  "ESPEON",
+  "POP SERIES 5",
+  "2007"
+ ],
+ "not": [
+  "CELEBRATIONS",
+  "CLASSIC COLLECTION",
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 28750,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 7",
+   "usd": 14600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 2",
+   "usd": 10500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 1",
+   "usd": 9000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 3",
+   "usd": 9100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 3",
+   "usd": 9700,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 4",
+   "usd": 13500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 1",
+   "usd": 8999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 1",
+   "usd": 9000,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 4",
+   "usd": 8750.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "PSA 8",
+   "usd": 18000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "PSA 1",
+   "usd": 5700,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "PSA 4",
+   "usd": 8100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 6",
+   "usd": 11750,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 8",
+   "usd": 15100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-14",
+   "g": "PSA 3",
+   "usd": 7000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 2",
+   "usd": 5500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-04",
+   "g": "PSA 5",
+   "usd": 8250,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-03",
+   "g": "PSA 3",
+   "usd": 6400,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-24",
+   "g": "PSA 4",
+   "usd": 12500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 1",
+   "usd": 5200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 9",
+   "usd": 15351,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "PSA 6",
+   "usd": 8600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 8",
+   "usd": 14500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 2",
+   "usd": 4953,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 3",
+   "usd": 6500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 4",
+   "usd": 6411,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 5",
+   "usd": 8000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 8",
+   "usd": 10500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-26",
+   "g": "PSA 6",
+   "usd": 9800,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 1",
+   "usd": 5600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-21",
+   "g": "PSA 2",
+   "usd": 4999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 9",
+   "usd": 13900,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-16",
+   "g": "PSA 4",
+   "usd": 6000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 2",
+   "usd": 4074,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-05",
+   "g": "PSA 2",
+   "usd": 4375,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 5",
+   "usd": 6800,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-16",
+   "g": "PSA 1",
+   "usd": 5000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 6",
+   "usd": 7851.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "PSA 2",
+   "usd": 4999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 6",
+   "usd": 7999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 4",
+   "usd": 4550,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "PSA 3.5",
+   "usd": 4000,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "Original 2007 Gold Star; the 2021 Celebrations reprint is a different card.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "asOf": "2026-12-03",
+ "why": "grail",
+ "lang": "en",
+ "flags": [
+  "PSA 1 sells above PSA 2 ($9,000 vs $5,500): check those sales are this card and grade"
+ ]
+}
