@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+"""Code Vault comps database tool.
+
+The database is plain JSON in this repo, served by GitHub Pages, so the app can look a card up in well under a second.
+
+  db/cards/<id>.json   one file per card (every grade's sales together)
+  db/index.json        small lookup table the app loads once: id, name, match words, certs, grades on file
+  db/watch.json        the builder's to-do list (queue) plus the history of what was added and why
+
+Commands (run from the repo root):
+  python3 db/tools/dbtool.py upsert card.json [more.json ...]   merge card files into the database, then rebuild the index
+  python3 db/tools/dbtool.py index                              rebuild db/index.json from db/cards
+  python3 db/tools/dbtool.py validate                           check every card file; exits 1 on errors
+  python3 db/tools/dbtool.py find "label text" [--cert N]       show which card the app would match (for testing)
+  python3 db/tools/dbtool.py stale [N] [--days D]               list the N cards checked longest ago (default 20, older than 14 days)
+  python3 db/tools/dbtool.py queue-add "card name" --why WHY [--cat CATEGORY]
+  python3 db/tools/dbtool.py queue-next [N]                     show the next N queued cards (default 40)
+  python3 db/tools/dbtool.py queue-done "card name" [--id CARD_ID] [--result added|no-sales|skipped]
+  python3 db/tools/dbtool.py has "card name"                    is a card with this name already in the database or queue?
+
+Card file schema (db/cards/<id>.json):
+  id        lowercase-hyphen id, e.g. "lugia-pop-series-5-holo-2"
+  name      clean card name, e.g. "2007 Pokémon POP Series 5 Lugia #2 Holo"
+  game      "pokemon" | "one-piece" | "sports" | ...
+  match     words/phrases that must ALL appear on the grading label, e.g. ["LUGIA", "HOLO", "POP SERIES 5"]
+  not       words/phrases that must NOT appear (to keep versions apart), e.g. ["1ST EDITION"]
+  certs     {"125578969": "PSA 7"}  known cert numbers of this card
+  sales     [{d: "YYYY-MM-DD", g: "PSA 7", usd: 710, v: "eBay (auction)", url?: "..."}]   real completed sales only
+            a sale of a different version or sister card gets a "<Version> · " prefix on g, so it never counts as this card
+  pop       [["PSA 10", 3], ...]   optional population
+  live      [{type, g, usd, bids?, ends?, site, url}]   optional, same card only; liveAsOf with it
+  story     [["2007", "text"]]   optional
+  note      optional short note shown in the app
+  sources   ["Alt", "eBay (3-year)", "Goldin", ...]  where sales were found
+  asOf      "YYYY-MM-DD" date of the last full check
+  why       why it was added: "scan" | "vault" | "other-grades" | "trending" | "grail" | "auction"
+"""
+import json, os, re, sys, datetime, glob
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+DB = os.path.join(ROOT, "db")
+CARDS = os.path.join(DB, "cards")
+INDEX = os.path.join(DB, "index.json")
+WATCH = os.path.join(DB, "watch.json")
+TODAY = datetime.date.today().isoformat()
+
+
+def load(p, default=None):
+    try:
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def save(p, obj, compact=False):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        if compact:
+            json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
+        else:
+            json.dump(obj, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
+def slug(s):
+    s = s.lower().replace("é", "e")
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s[:80]
+
+
+def norm(t):
+    """Label text as the app sees it: upper case, punctuation to spaces, single spaces."""
+    return " " + re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9#/.]+", " ", str(t).upper())).strip() + " "
+
+
+def has_phrase(text, phrase):
+    return norm(phrase).strip() and (" " + norm(phrase).strip() + " ") in text
+
+
+GRADE_RE = re.compile(r"^(?:.+ · )?(PSA|CGC|BGS|SGC|TAG|ACE|BECKETT|RAW|UNGRADED)\b", re.I)
+
+
+def check_card(c):
+    errs = []
+    for k in ("id", "name", "match", "sales", "asOf"):
+        if k not in c:
+            errs.append(f"missing {k}")
+    if c.get("id") and c["id"] != slug(c["id"]):
+        errs.append("id must be lowercase-hyphen")
+    if not isinstance(c.get("match", []), list) or not c.get("match"):
+        errs.append("match must be a non-empty list")
+    for s in c.get("sales", []):
+        if not re.match(r"^\d{4}-\d{2}(-\d{2})?$", str(s.get("d", ""))):
+            errs.append(f"bad sale date {s.get('d')}")
+        if not isinstance(s.get("usd"), (int, float)) or s["usd"] <= 0:
+            errs.append(f"bad sale price {s.get('usd')}")
+        if not s.get("g"):
+            errs.append("sale without grade")
+    for cert in (c.get("certs") or {}):
+        if not re.match(r"^[A-Z0-9]{5,12}$", str(cert)):
+            errs.append(f"bad cert {cert}")
+    return errs
+
+
+def merge(old, new):
+    """New check wins for everything it states; sales are unioned and de-duplicated (same date, grade and price)."""
+    if not old:
+        out = dict(new)
+    else:
+        out = dict(old)
+        for k, v in new.items():
+            if k in ("sales", "certs"):
+                continue
+            if v not in (None, "", [], {}):
+                out[k] = v
+        certs = dict(old.get("certs") or {})
+        certs.update(new.get("certs") or {})
+        out["certs"] = certs
+        seen, sales = set(), []
+        for s in (new.get("sales") or []) + (old.get("sales") or []):
+            key = (str(s.get("d"))[:10], str(s.get("g")).upper(), round(float(s.get("usd", 0)), 2))
+            if key in seen:
+                continue
+            seen.add(key)
+            sales.append(s)
+        out["sales"] = sales
+    out["sales"] = sorted(out.get("sales") or [], key=lambda s: str(s.get("d")), reverse=True)[:120]
+    out.setdefault("certs", {})
+    out.setdefault("not", [])
+    out.setdefault("asOf", TODAY)
+    return out
+
+
+def grades_of(c):
+    gs = []
+    for s in c.get("sales", []):
+        g = str(s.get("g", ""))
+        if "·" in g:
+            continue
+        if g not in gs:
+            gs.append(g)
+    return gs
+
+
+def build_index():
+    cards = []
+    for p in sorted(glob.glob(os.path.join(CARDS, "*.json"))):
+        c = load(p)
+        cards.append({"id": c["id"], "name": c["name"], "m": c.get("match", []), "x": c.get("not", []),
+                      "c": c.get("certs", {}), "g": grades_of(c), "a": c.get("asOf", ""), "n": len(c.get("sales", []))})
+    idx = {"v": 1, "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(cards), "cards": cards}
+    save(INDEX, idx, compact=True)
+    return idx
+
+
+def find(text, cert=""):
+    """Same rules as the app: a known cert wins; otherwise every match word on the label, no 'not' word, most specific first."""
+    idx = load(INDEX, {"cards": []})
+    cert = re.sub(r"\D", "", cert or "")
+    if cert:
+        for c in idx["cards"]:
+            if cert in c["c"]:
+                return c, "cert"
+    t = norm(text)
+    best, score = None, -1
+    for c in idx["cards"]:
+        if all(has_phrase(t, w) for w in c["m"]) and not any(has_phrase(t, w) for w in c["x"]):
+            sc = sum(len(norm(w).strip()) for w in c["m"])
+            if sc > score:
+                best, score = c, sc
+    return best, "words" if best else None
+
+
+def watch():
+    w = load(WATCH, None) or {"queue": [], "done": []}
+    w.setdefault("queue", [])
+    w.setdefault("done", [])
+    return w
+
+
+def main(a):
+    if not a:
+        print(__doc__)
+        return 0
+    cmd = a[0]
+    if cmd == "upsert":
+        bad = 0
+        for p in a[1:]:
+            new = load(p)
+            if isinstance(new, dict) and "cards" in new:
+                items = new["cards"]
+            elif isinstance(new, list):
+                items = new
+            else:
+                items = [new]
+            for n in items:
+                n["id"] = slug(n.get("id") or n.get("name", ""))
+                n.setdefault("asOf", TODAY)
+                path = os.path.join(CARDS, n["id"] + ".json")
+                out = merge(load(path), n)
+                errs = check_card(out)
+                if errs:
+                    bad += 1
+                    print(f"NOT SAVED {n['id']}: " + "; ".join(errs))
+                    continue
+                save(path, out)
+                print(f"saved {n['id']}: {len(out['sales'])} sales, grades {', '.join(grades_of(out)) or '-'}")
+        idx = build_index()
+        print(f"index: {idx['count']} cards")
+        return 1 if bad else 0
+    if cmd == "index":
+        print(f"index: {build_index()['count']} cards")
+        return 0
+    if cmd == "validate":
+        bad = 0
+        for p in sorted(glob.glob(os.path.join(CARDS, "*.json"))):
+            c = load(p)
+            errs = check_card(c)
+            if os.path.basename(p) != c.get("id", "") + ".json":
+                errs.append("file name must be <id>.json")
+            if errs:
+                bad += 1
+                print(os.path.basename(p) + ": " + "; ".join(errs))
+        idx = load(INDEX, {"cards": []})
+        if len(idx["cards"]) != len(glob.glob(os.path.join(CARDS, "*.json"))):
+            print("index out of date: run index")
+            bad += 1
+        print("ok" if not bad else f"{bad} problem(s)")
+        return 1 if bad else 0
+    if cmd == "find":
+        cert = a[a.index("--cert") + 1] if "--cert" in a else ""
+        c, how = find(a[1], cert)
+        print(f"{c['id']} ({how})" if c else "no match")
+        return 0
+    if cmd == "stale":
+        n = int(a[1]) if len(a) > 1 and a[1].isdigit() else 20
+        days = int(a[a.index("--days") + 1]) if "--days" in a else 14
+        cut = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+        cs = sorted((c for c in load(INDEX, {"cards": []})["cards"] if c["a"] < cut), key=lambda c: c["a"])
+        for c in cs[:n]:
+            print(f"{c['id']}\t{c['a']}\t{c['name']}")
+        return 0
+    if cmd == "queue-add":
+        name = a[1]
+        why = a[a.index("--why") + 1] if "--why" in a else ""
+        cat = a[a.index("--cat") + 1] if "--cat" in a else "trending"
+        w = watch()
+        key = slug(name)
+        if any(slug(q["name"]) == key for q in w["queue"]) or any(slug(d["name"]) == key for d in w["done"][-2000:]):
+            print("already queued or done")
+            return 0
+        w["queue"].append({"name": name, "cat": cat, "why": why, "added": TODAY})
+        save(WATCH, w)
+        print(f"queued ({len(w['queue'])} waiting)")
+        return 0
+    if cmd == "queue-next":
+        n = int(a[1]) if len(a) > 1 else 40
+        order = {"scan": 0, "auction": 1, "trending": 2, "grail": 3}
+        q = sorted(watch()["queue"], key=lambda x: (order.get(x.get("cat"), 9), x.get("added", "")))
+        for x in q[:n]:
+            print(f"[{x.get('cat')}] {x['name']}  ({x.get('why', '')})")
+        return 0
+    if cmd == "queue-done":
+        name = a[1]
+        cid = a[a.index("--id") + 1] if "--id" in a else ""
+        res = a[a.index("--result") + 1] if "--result" in a else "added"
+        w = watch()
+        key = slug(name)
+        hit = [q for q in w["queue"] if slug(q["name"]) == key]
+        w["queue"] = [q for q in w["queue"] if slug(q["name"]) != key]
+        w["done"].append({"name": name, "id": cid, "result": res, "on": TODAY, "cat": hit[0].get("cat") if hit else ""})
+        w["done"] = w["done"][-3000:]
+        save(WATCH, w)
+        print(f"done ({len(w['queue'])} waiting)")
+        return 0
+    if cmd == "has":
+        key = slug(a[1])
+        idx = load(INDEX, {"cards": []})
+        w = watch()
+        hits = [c["id"] for c in idx["cards"] if key in c["id"] or c["id"] in key]
+        q = [x["name"] for x in w["queue"] if slug(x["name"]) == key]
+        print("in database: " + (", ".join(hits) or "no") + " | queued: " + ("yes" if q else "no"))
+        return 0
+    print(__doc__)
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

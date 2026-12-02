@@ -1,0 +1,57 @@
+{
+ "id": "kyogre-ex-corocoro-promo-001-adv-p",
+ "name": "Kyogre ex Corocoro Comic Promo #001/ADV-P",
+ "game": "pokemon",
+ "match": [
+  "KYOGRE",
+  "COROCORO"
+ ],
+ "certs": {
+  "152879215": "PSA 8"
+ },
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 315,
+   "v": "eBay via Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 2160,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 300,
+   "v": "eBay via Alt (best offer)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 8",
+   "usd": 223,
+   "v": "eBay via Alt (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 295,
+   "v": "eBay via Alt (best offer)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 8",
+   "usd": 268,
+   "v": "eBay via Alt"
+  }
+ ],
+ "note": "Alt sold data checked 1 Dec 2026. If your card is the #011 version, tell me: it had no PSA 8 sales in the last 90 days.",
+ "sources": [
+  "Alt"
+ ],
+ "asOf": "2026-12-01",
+ "why": "scan",
+ "not": []
+}

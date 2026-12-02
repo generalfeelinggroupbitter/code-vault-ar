@@ -1392,8 +1392,9 @@ async function marketFor(L) {
       ["Goldin · sold", "https://goldin.co/buy/?search=" + encodeURIComponent(short) + "&show_only=Sold+Items"], ["Heritage · archive", "https://comics.ha.com/c/search/results.zx?term=" + encodeURIComponent(q) + "&mode=archive"]] };
   if (L.cert) data.links.push(L.grader === "CGC" ? ["CGC cert " + L.cert, "https://www.cgccards.com/certlookup/" + L.cert + "/"] : L.grader === "BGS" ? ["Beckett cert lookup", "https://www.beckett.com/grading/card-lookup"] : ["PSA cert " + L.cert, "https://www.psacard.com/cert/" + L.cert]);
   data.addCert = L.cert || "-"; data.addName = (titleCase(L.name) + " " + g).trim();
+  const USE_CARDVOLUME = false;   // its prices mixed up card versions; comps come only from the verified database and the signed-in check
   try {
-    const c = await cvFind(L);
+    const c = USE_CARDVOLUME ? await cvFind(L) : null;
     if (c) {
       const j = await (await fetch(c.json_url || "https://cardvolume.com/api/v1/cards/" + String(c.id).replace(/\//g, "--") + ".json")).json(), lt = new Set(toks(L.text + " " + L.name));
       const jt = String((j.title || "") + " " + (j.number || "") + " " + (c.id || "")), num = String(L.num || "").split("/")[0].replace(/^0+/, "");
@@ -1409,14 +1410,39 @@ async function marketFor(L) {
       if (mine && mine.market_price_usd) data.market = { label: "Market", text: money(mine.market_price_usd), v: mine.market_price_usd, sub: (mine.market_sales_n || "") + " recent sales" + (mine.market_window ? " · " + mine.market_window : ""), basis: "Market price for " + g + " from verified recent sales (CardVolume)." };
       data.story = (j.key_facts || []).slice(0, 3).map((t, i) => [i ? "Fact" : (j.year || "About"), t]); if (j.summary) data.story.unshift([String(j.year || "About"), j.summary]);
       data.source = "CardVolume · live"; data.asOf = j.as_of || data.asOf; data.title = j.title; data.links.push(["CardVolume page", j.url]);
-    } else data.note = "No public sales record for this card yet. Tap a platform below to see its latest sales.";
+    } else data.note = USE_CARDVOLUME ? "No public sales record for this card yet. Tap a platform below to see its latest sales." : "";
   } catch (e) { if (e && e.message === "other card") { data.sales = []; data.pop = []; delete data.market; } else data.note = "Couldn't reach the sales data right now. Tap a platform below to see its latest sales."; }
   return data;
 }
 // Researched scans: checks on Alt, eBay, Goldin, Fanatics and Heritage land in scans.json (by cert, or card + grade);
 // while a scanned slab is on screen the app keeps looking, and fills the pointers the moment its research arrives
 const scanKey = (L) => L.cert ? "cert:" + L.cert : "card:" + toks(L.name).join("-") + ":" + (L.grader + "-" + L.grade).toLowerCase().replace(/\s+/g, "-");
+// The comps database (db/index.json + db/cards/<id>.json, filled by the hourly and nightly checks on the signed-in sites):
+// the app keeps the small index in memory and fetches only the card being held up, so verified comps show at once
+let dbIdx = null, dbAt = 0;
+async function dbIndex() {
+  if (dbIdx && Date.now() - dbAt < 300000) return dbIdx;
+  try { const j = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(); if (j && j.cards) { dbIdx = j; dbAt = Date.now(); } } catch (e) {}
+  return dbIdx;
+}
+const dbNorm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
+const dbHas = (t, w) => { const p = dbNorm(w).trim(); return !!p && t.includes(" " + p + " "); };
+async function dbFind(L) {
+  const idx = await dbIndex(); if (!idx) return null;
+  const cert = String(L.cert || "").replace(/\D/g, ""); let hit = cert ? idx.cards.find((c) => c.c && c.c[cert]) : null;
+  if (!hit) {   // every match word on the label and no "not" word (that's what keeps holo and non-holo apart); the most specific card wins
+    const t = dbNorm([L.text, L.name, L.full].filter(Boolean).join(" ")); let sc = -1;
+    for (const c of idx.cards) if (c.m.length && c.m.every((w) => dbHas(t, w)) && !(c.x || []).some((w) => dbHas(t, w))) { const v = c.m.reduce((a, w) => a + dbNorm(w).trim().length, 0); if (v > sc) { sc = v; hit = c; } }
+  }
+  if (!hit) return null;
+  try { const c = await (await fetch("db/cards/" + hit.id + ".json?a=" + encodeURIComponent(hit.a || ""))).json();
+    return { name: c.name, sales: c.sales || [], pop: c.pop, story: c.story, note: c.note, live: c.live, liveAsOf: c.liveAsOf, source: (c.sources || []).join(" · "), asOf: c.asOf, verified: c.asOf, dbId: c.id };
+  } catch (e) { return null; }
+}
+dbIndex();   // load the index as the app opens, so the first scan is instant
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) window.__cvDb = (L) => dbFind(L);
 async function scanResearch(L) {
+  const fromDb = await dbFind(L); if (fromDb) return fromDb;
   try { const j = await (await fetch("scans.json?t=" + Date.now(), { cache: "no-store" })).json(); const g = (L.grader + " " + L.grade).toUpperCase().trim(), t = (L.text + " " + L.name + " " + (L.full || "")).toUpperCase();
     return j[scanKey(L)] || (L.cert && Object.values(j).find((x) => x.cert === L.cert))
       || Object.values(j).find((x) => x.match && x.grade && x.grade.toUpperCase() === g && x.match.every((w) => t.includes(w))) || null; } catch (e) { return null; }   // checked by hand: matched by card words + grade when the cert is misread
@@ -1425,7 +1451,7 @@ function applyResearch(s, r) {
   const d = s.info; d.pending = false;
   ["sales", "pop", "popHigher", "popAsOf", "market", "live", "liveAsOf", "story", "note"].forEach((k) => { if (r[k] != null && !(Array.isArray(r[k]) && !r[k].length && d[k] && d[k].length)) d[k] = r[k]; });
   if (r.sales && r.sales.length) d.sales = r.sales.slice();   // comps checked by hand replace what the automatic search guessed; mixing the two let wrong sales through
-  d.source = r.source || "Alt · eBay · Goldin · Fanatics · Heritage"; d.asOf = r.asOf || d.asOf;
+  d.source = r.source || "Alt · eBay · Goldin · Fanatics · Heritage"; d.asOf = r.asOf || d.asOf; d.verified = r.verified || d.verified || "";
   if (r.name) s.name = r.name;
   if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText("Comps in · " + s.name, true); }
   if (String(s.id).startsWith("scan-")) histSave(s);
@@ -1469,7 +1495,7 @@ function chkDone(text, ok) {
 const PAID_WEB_CHECK = false;   // the paid web search guessed wrong (it mixed up versions of a card) and cost credits; comps now come only from the signed-in check
 async function claudeCheck(s, L) {
   if (!SCAN_INBOX) return;
-  if (!PAID_WEB_CHECK) { s.info.pending = true; s.info.note = "Queued. Your signed-in Alt, eBay, Goldin, Heritage and Fanatics are checked within the hour, and the comps then appear here."; histSave(s); chkDone("Queued · signed-in check within the hour"); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
+  if (!PAID_WEB_CHECK) { s.info.pending = true; s.info.note = "New card. Your signed-in Alt, eBay (3 years), Goldin, Heritage and Fanatics are being checked; the comps appear here within the hour and are saved to your database, so next time they show at once."; histSave(s); chkDone("New card · checking your signed-in sites"); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
   const q = new URLSearchParams({ key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert || "", year: L.year || "", num: L.num || "" });
   chkStart("searching the web"); let fails = 0;
   for (let i = 0; i < 12 && (realId === s.id || infoFor === s.id); i++) {
@@ -1547,7 +1573,7 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
   let s;
   if (known) { s = known; selectSlab(known.id); chkDone("Checks done · comps from your vault"); }   // the very same slab is already researched: keep that and add the live data's links
   else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = !(data.sales && data.sales.length);
-    data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); else chkDone("Checks done · " + ((r.sales || []).length) + " sales on file"); }); }   // comps already checked on Alt load at once; only new cards go to the web check
+    data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); else { applyResearch(s, r); chkDone(r.verified ? "Verified comps · checked " + niceDate(r.verified) : "Checks done · " + ((r.sales || []).length) + " sales on file"); } }); }   // comps already checked on Alt load at once; only new cards go to the web check
   if (known && known.info) known.info.links = data.links;
   snapClose(); if (!known) { infoTab = null; drawDetail(); }
   if (f.read && (f.read.lines.length || f.read.barcode)) s.info.labelRead = f.read;
@@ -1692,7 +1718,7 @@ async function snapLive() {
 }
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvGo = (f) => goMarket(f, null); window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; $("realClear").hidden = false; $("realPick").hidden = true; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
@@ -1739,9 +1765,10 @@ function lastFive(d) {
   const v = same.reduce((a, x) => a + x.usd, 0) / same.length;
   return { v, n: same.length, lo: Math.min(...same.map((x) => x.usd)), hi: Math.max(...same.map((x) => x.usd)), newest: same[0].d, sales: same };
 }
+const niceDate = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? String(x || "") : t.toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
 function marketOf(d) {   // what the gold pointer and the tiles show
   const l5 = lastFive(d), nice = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? x : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
-  if (l5) return { label: "Market · last " + l5.n, text: money(l5.v), v: l5.v, sub: (l5.n > 1 ? money(l5.lo) + " – " + money(l5.hi) + " · " : "") + "newest " + nice(l5.newest),
+  if (l5) return { label: (d.verified ? "✓ " : "") + "Market · last " + l5.n, text: money(l5.v), v: l5.v, sub: (l5.n > 1 ? money(l5.lo) + " – " + money(l5.hi) + " · " : "") + "newest " + nice(l5.newest),
     basis: "Average of the last " + (l5.n === 1 ? "sale" : l5.n + " sales") + " in " + ((d.grader || "") + " " + (d.grade || "")).trim() + ": " + l5.sales.map((x) => money(x.usd) + " (" + nice(x.d) + ")").join(", ") + "." + (d.market && d.market.basis ? " " + d.market.basis : "") };
   return d.market && d.market.text ? d.market : null;
 }
@@ -1873,7 +1900,7 @@ function buildCallouts() {
   const mk = marketOf(data);
   if (mk) list.push({ side: 1, a: [0.42, -0.3], k: mk.label || "Est. value", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
-  else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "finding recent sales online", tab: "value", cls: "gold text" });
+  else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "checking your signed-in sites", tab: "value", cls: "gold text" });
   else if (data.links && data.links.length) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Check prices", s: "Alt · eBay · Goldin · Heritage", tab: "value", cls: "gold text" });
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
   const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards

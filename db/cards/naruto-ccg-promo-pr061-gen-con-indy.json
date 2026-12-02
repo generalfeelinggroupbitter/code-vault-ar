@@ -1,0 +1,58 @@
+{
+ "id": "naruto-ccg-promo-pr061-gen-con-indy",
+ "name": "2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive",
+ "game": "naruto",
+ "match": [
+  "NARUTO",
+  "GEN CON"
+ ],
+ "certs": {
+  "142002349": "PSA 10"
+ },
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "Raw",
+   "usd": 1525,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "Raw",
+   "usd": 840,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "Raw",
+   "usd": 1500,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "Raw",
+   "usd": 1286,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "Raw",
+   "usd": 675,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "eBay (your purchase)"
+  }
+ ],
+ "note": "Checked Alt and eBay sold listings, 1 Dec 2026. The latest PSA 10 sale is your purchase.",
+ "sources": [
+  "eBay",
+  "Alt"
+ ],
+ "asOf": "2026-12-01",
+ "why": "scan",
+ "not": []
+}

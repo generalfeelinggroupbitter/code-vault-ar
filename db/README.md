@@ -1,0 +1,26 @@
+# Code Vault comps database
+
+Verified sales for graded cards, so the app can show comps the moment a slab is held up to the camera.
+
+- `index.json`: the small lookup table the app loads (one line per card: id, name, label words, certs, grades on file).
+- `cards/<id>.json`: every verified sale of one card, all grades together.
+- `watch.json`: the nightly builder's queue (cards to add next) and history (what was added, when and why).
+- `tools/dbtool.py`: add or update cards, rebuild the index, validate, manage the queue. Run it with no arguments for help.
+
+## How cards get in
+
+1. **Your scans.** A slab that isn't in the database goes to the scan inbox; the hourly check verifies it through the signed-in sites and adds it.
+2. **The nightly builder** (02:41 Singapore time) adds up to 40 new cards and refreshes up to 20 of the oldest, from four sources:
+   - other grades and versions of cards already in the database (each card file holds every grade, so these come with the same check),
+   - Pokémon slabs coming up at Goldin, Heritage and Fanatics auctions,
+   - trending Pokémon slabs (big recent sales and price moves in public sales recaps and news),
+   - the classic grails list in `watch.json`.
+
+Every sale is read from a page the owner's signed-in browser can see: Alt sold (last 90 days), eBay Seller Hub research (3 years), the owner's own eBay purchases, Goldin and Heritage archives, Fanatics Collect. Pages are read only, at a human pace; nothing is bought, bid on or changed, and bot checks are never bypassed.
+
+## How the app matches a slab
+
+1. A known cert number in `certs` wins.
+2. Otherwise every word or phrase in `match` must be on the label, and none in `not`; the most specific card wins.
+   Keep versions apart with these: the holo Lugia has `match: ["LUGIA", "HOLO", "POP SERIES 5"]`; a non-holo card would have `not: ["HOLO"]`.
+3. Sales of a different version are stored with a `"<Version> · "` prefix on the grade, so they never count toward the price.

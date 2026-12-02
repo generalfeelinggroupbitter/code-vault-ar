@@ -1,0 +1,220 @@
+{
+ "id": "lugia-pop-series-5-holo-2",
+ "name": "2007 Pokémon POP Series 5 Lugia #2 Holo",
+ "game": "pokemon",
+ "match": [
+  "LUGIA",
+  "HOLO",
+  "POP SERIES 5"
+ ],
+ "not": [],
+ "certs": {
+  "125578969": "PSA 7"
+ },
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 7",
+   "usd": 710,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 7",
+   "usd": 492,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 7",
+   "usd": 760,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 7",
+   "usd": 1000,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 7",
+   "usd": 760,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 7",
+   "usd": 1015,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 7",
+   "usd": 1500,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 7",
+   "usd": 1989,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 7",
+   "usd": 1400,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 7",
+   "usd": 1500,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 17500,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 17500,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 13369.69,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 13369.69,
+   "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 26326,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 7",
+   "usd": 699.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 12000,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "Non-holo · PSA 9",
+   "usd": 484,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 7800,
+   "v": "eBay (auction, 54 bids)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "Non-holo · PSA 9",
+   "usd": 425,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 7",
+   "usd": 430,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 9",
+   "usd": 4500,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 9",
+   "usd": 3938,
+   "v": "eBay (auction, 26 bids)"
+  },
+  {
+   "d": "2026-07-22",
+   "g": "PSA 7",
+   "usd": 313,
+   "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2026-05-30",
+   "g": "PSA 9",
+   "usd": 3500,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 9",
+   "usd": 1800,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-24",
+   "g": "PSA 7",
+   "usd": 144.5,
+   "v": "eBay (auction, 17 bids)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "PSA 9",
+   "usd": 970,
+   "v": "eBay (auction, 22 bids)"
+  }
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   3
+  ],
+  [
+   "PSA 9",
+   63
+  ],
+  [
+   "PSA 8.5",
+   2
+  ],
+  [
+   "PSA 8",
+   190
+  ],
+  [
+   "PSA 7",
+   313
+  ]
+ ],
+ "story": [
+  [
+   "2007",
+   "POP Series 5 promo, given out in Pokémon Organized Play packs."
+  ]
+ ],
+ "note": "Holo version. The non-holo Lugia #2 is a different, far cheaper card; its sales carry a 'Non-holo ·' label and never count.",
+ "sources": [
+  "Alt",
+  "eBay (3-year)",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-02",
+ "why": "scan"
+}
