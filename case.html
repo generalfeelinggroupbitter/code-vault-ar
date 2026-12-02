@@ -2020,16 +2020,16 @@ function syncBleed() {}
 let angle = -0.5, spinVel = 0, tilt = 0, autoSpin = !reduceMotion, flipTo = null;
 let dragging = false, lastX = 0, lastY = 0, lastT = 0, dragVel = 0;
 let pointerAim = null, pointerAimAt = 0;
-let zoom = 0.04, zoomNow = 0.04;   // always opens on the wide view of the case
+let zoom = 0.85, zoomNow = 0.85;   // opens with the slab filling the view (no case to show any more)
 const pointers = new Map();
 let SPIN_SPEED = 0.55;   // Vault settings › Spin speed scales it
 applyLook(window.__cvLook.get());   // after SPIN_SPEED exists
 $("spinBtn").setAttribute("aria-pressed", String(autoSpin));
 $("spinBtn").addEventListener("click", () => { autoSpin = !autoSpin; $("spinBtn").setAttribute("aria-pressed", String(autoSpin)); });
 $("flipBtn").addEventListener("click", () => { flipTo = (Math.round(angle / Math.PI) + 1) * Math.PI; spinVel = 0; });
-const ZW = 0.04, ZZ = 0.9;
+const ZW = 0.85, ZZ = 1.2;   // ZW = opening view, ZZ = close-up
 function setZoom(z, save = true) {
-  zoom = Math.max(-0.15, Math.min(1.35, z));
+  zoom = Math.max(0.35, Math.min(1.4, z));   // pinch out to 0.35, in to 1.4
   $("zoomBtn").setAttribute("aria-pressed", String(zoom > (ZW + ZZ) / 2));
   if (save) try { localStorage.setItem("codevault.zoomv", String(zoom)); } catch (e) {}
 }
