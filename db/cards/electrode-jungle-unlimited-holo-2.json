@@ -1,0 +1,55 @@
+{
+ "id": "electrode-jungle-unlimited-holo-2",
+ "name": "1999 Pokémon Jungle Unlimited Electrode #2/64 Holo",
+ "game": "pokemon",
+ "match": [
+  "ELECTRODE",
+  "HOLO",
+  "JUNGLE"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "DUTCH",
+  "PORTUGUESE",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "FOSSIL",
+  "BASE SET 2",
+  "PROMO",
+  "CELEBRATIONS",
+  "LEGENDARY",
+  "NO SYMBOL",
+  "NO SET SYMBOL",
+  "ERROR",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 54,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 2520,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. 1st Edition and No Symbol error are different cards with their own prices.",
+ "sources": [
+  "Alt",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

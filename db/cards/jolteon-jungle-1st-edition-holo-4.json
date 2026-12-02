@@ -1,0 +1,90 @@
+{
+ "id": "jolteon-jungle-1st-edition-holo-4",
+ "name": "1999 Pokémon Jungle 1st Edition Jolteon #4/64 Holo",
+ "game": "pokemon",
+ "match": [
+  "JOLTEON",
+  "HOLO",
+  "JUNGLE",
+  "1ST EDITION"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "DUTCH",
+  "PORTUGUESE",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "FOSSIL",
+  "BASE SET 2",
+  "PROMO",
+  "CELEBRATIONS",
+  "LEGENDARY",
+  "NO SYMBOL",
+  "NO SET SYMBOL",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 25800,
+   "v": "Fanatics (premier auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 6",
+   "usd": 200,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 6",
+   "usd": 117.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 7",
+   "usd": 240,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 8",
+   "usd": 649,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 31200,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 1800,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 2500,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. Unlimited and No Symbol error are different cards with their own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

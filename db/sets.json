@@ -13,7 +13,9 @@
    "set": "Jungle",
    "year": 1999,
    "note": "1st Edition and Unlimited",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 31
   },
   {
    "set": "Fossil",

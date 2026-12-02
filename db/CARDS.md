@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-55 cards, 1272 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+85 cards, 1529 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -536,6 +536,276 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-26 at $35
 - **PSA 2**: 2 sales, newest 2026-11-25 at $40
 - **PSA 1**: 2 sales, newest 2026-12-01 at $90
+
+## 1999 Pokémon Jungle 1st Edition Clefable #1/64 Holo
+`clefable-jungle-1st-edition-holo-1` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $456
+- **PSA 8**: 1 sale, newest 2026-11-30 at $222
+- **PSA 7**: 1 sale, newest 2026-12-01 at $175
+- **PSA 3**: 1 sale, newest 2026-11-16 at $26
+- **CGC 7.5**: 1 sale, newest 2026-11-09 at $74
+
+## 1999 Pokémon Jungle 1st Edition Electrode #2/64 Holo
+`electrode-jungle-1st-edition-holo-2` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-02 at $5,520
+- **PSA 9**: 1 sale, newest 2026-11-16 at $324
+- **PSA 8**: 2 sales, newest 2026-12-01 at $130
+- **PSA 5**: 1 sale, newest 2026-11-30 at $46
+- **CGC 8**: 1 sale, newest 2026-11-02 at $98
+- **BGS 7.5**: 1 sale, newest 2026-11-09 at $74
+- **CGC 5**: 1 sale, newest 2026-11-02 at $31
+
+## 1999 Pokémon Jungle 1st Edition Flareon #3/64 Holo
+`flareon-jungle-1st-edition-holo-3` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 8 sales, newest 2026-11-30 at $8,700
+- **PSA 9**: 2 sales, newest 2026-11-30 at $690
+- **PSA 8**: 1 sale, newest 2026-11-23 at $630
+- **PSA 7**: 3 sales, newest 2026-12-01 at $225
+- **PSA 5**: 1 sale, newest 2026-10-26 at $113
+- **PSA 3**: 1 sale, newest 2026-11-29 at $105
+- **CGC 9**: 1 sale, newest 2026-10-26 at $600
+
+## 1999 Pokémon Jungle 1st Edition Jolteon #4/64 Holo
+`jolteon-jungle-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-20 at $25,800
+- **PSA 9**: 2 sales, newest 2026-10-26 at $1,800
+- **PSA 8**: 1 sale, newest 2026-11-04 at $649
+- **PSA 7**: 1 sale, newest 2026-11-09 at $240
+- **PSA 6**: 2 sales, newest 2026-11-16 at $200
+
+## 1999 Pokémon Jungle 1st Edition Kangaskhan #5/64 Holo
+`kangaskhan-jungle-1st-edition-holo-5` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $21,600
+- **PSA 9**: 2 sales, newest 2026-11-16 at $552
+- **PSA 8**: 2 sales, newest 2026-12-01 at $219
+- **PSA 7**: 2 sales, newest 2026-12-02 at $180
+- **CGC 10**: 1 sale, newest 2026-11-16 at $9,900
+- **CGC 9.5**: 1 sale, newest 2026-11-23 at $252
+
+## 1999 Pokémon Jungle 1st Edition Mr. Mime #6/64 Holo
+`mr-mime-jungle-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $384
+- **PSA 4**: 1 sale, newest 2026-11-23 at $43
+- **BGS 7**: 1 sale, newest 2026-11-02 at $74
+- **PSA 8.5**: 1 sale, newest 2026-11-16 at $198
+
+## 1999 Pokémon Jungle 1st Edition Nidoqueen #7/64 Holo
+`nidoqueen-jungle-1st-edition-holo-7` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $7,250
+- **PSA 9**: 3 sales, newest 2026-11-16 at $408
+
+## 1999 Pokémon Jungle 1st Edition Pidgeot #8/64 Holo
+`pidgeot-jungle-1st-edition-holo-8` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-10-26 at $9,000
+- **PSA 9**: 2 sales, newest 2026-11-30 at $764
+- **PSA 8**: 3 sales, newest 2026-11-02 at $240
+- **PSA 7**: 1 sale, newest 2026-12-01 at $125
+- **PSA 6**: 1 sale, newest 2026-10-25 at $125
+- **PSA 5**: 1 sale, newest 2026-12-01 at $49
+- **CGC 8.5**: 2 sales, newest 2026-11-09 at $204
+- **BGS 8.5**: 1 sale, newest 2026-11-16 at $156
+
+## 1999 Pokémon Jungle 1st Edition Pinsir #9/64 Holo
+`pinsir-jungle-1st-edition-holo-9` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $4,680
+- **PSA 9**: 3 sales, newest 2026-11-30 at $395
+- **PSA 8**: 5 sales, newest 2026-12-01 at $170
+- **PSA 7**: 3 sales, newest 2026-11-23 at $103
+- **CGC 8**: 1 sale, newest 2026-10-28 at $145
+- **CGC 6.5**: 1 sale, newest 2026-11-02 at $34
+
+## 1999 Pokémon Jungle 1st Edition Scyther #10/64 Holo
+`scyther-jungle-1st-edition-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $6,300
+- **PSA 9**: 3 sales, newest 2026-11-16 at $630
+- **PSA 7**: 1 sale, newest 2026-11-17 at $229
+- **PSA 6**: 1 sale, newest 2026-11-09 at $101
+- **CGC 8.5**: 1 sale, newest 2026-10-26 at $210
+- **CGC 8**: 1 sale, newest 2026-10-26 at $180
+- **CGC 7.5**: 1 sale, newest 2026-11-02 at $110
+
+## 1999 Pokémon Jungle 1st Edition Snorlax #11/64 Holo
+`snorlax-jungle-1st-edition-holo-11` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-20 at $87,000
+- **PSA 9**: 3 sales, newest 2026-11-16 at $4,440
+- **PSA 8**: 3 sales, newest 2026-12-01 at $2,037
+- **PSA 6**: 2 sales, newest 2026-12-01 at $405
+- **PSA 5**: 3 sales, newest 2026-12-01 at $310
+- **CGC 8**: 1 sale, newest 2026-11-13 at $700
+- **CGC 7**: 1 sale, newest 2026-10-26 at $384
+- **CGC 5.5**: 1 sale, newest 2026-10-26 at $168
+- **CGC 7.5**: 1 sale, newest 2026-11-02 at $324
+
+## 1999 Pokémon Jungle 1st Edition Vaporeon #12/64 Holo
+`vaporeon-jungle-1st-edition-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $96,000
+- **PSA 9**: 2 sales, newest 2026-11-16 at $1,170
+- **PSA 8**: 5 sales, newest 2026-11-23 at $500
+- **PSA 7**: 1 sale, newest 2026-10-23 at $260
+- **PSA 6**: 1 sale, newest 2026-10-26 at $200
+- **PSA 5**: 1 sale, newest 2026-11-16 at $103
+- **CGC 6**: 1 sale, newest 2026-11-16 at $70
+
+## 1999 Pokémon Jungle 1st Edition Venomoth #13/64 Holo
+`venomoth-jungle-1st-edition-holo-13` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 4 sales, newest 2026-11-09 at $5,160
+- **PSA 9**: 2 sales, newest 2026-11-30 at $350
+- **PSA 8**: 4 sales, newest 2026-12-01 at $110
+- **PSA 7**: 1 sale, newest 2026-11-30 at $100
+- **CGC 8.5**: 1 sale, newest 2026-10-30 at $127
+- **CGC 6**: 1 sale, newest 2026-11-16 at $35
+
+## 1999 Pokémon Jungle 1st Edition Victreebel #14/64 Holo
+`victreebel-jungle-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-02 at $4,920
+- **PSA 9**: 2 sales, newest 2026-11-16 at $348
+- **PSA 8**: 3 sales, newest 2026-11-16 at $138
+- **PSA 7**: 1 sale, newest 2026-11-03 at $100
+- **CGC 5**: 1 sale, newest 2026-10-26 at $34
+
+## 1999 Pokémon Jungle 1st Edition Vileplume #15/64 Holo
+`vileplume-jungle-1st-edition-holo-15` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $276
+- **PSA 8**: 3 sales, newest 2026-11-18 at $169
+- **PSA 7**: 1 sale, newest 2026-11-29 at $100
+
+## 1999 Pokémon Jungle 1st Edition Wigglytuff #16/64 Holo
+`wigglytuff-jungle-1st-edition-holo-16` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $8,400
+- **PSA 9**: 1 sale, newest 2026-11-16 at $348
+- **PSA 8**: 1 sale, newest 2026-10-26 at $180
+- **PSA 7**: 2 sales, newest 2026-12-01 at $112
+- **CGC 6**: 1 sale, newest 2026-11-05 at $35
+
+## 1999 Pokémon Jungle Unlimited Clefable #1/64 Holo
+`clefable-jungle-unlimited-holo-1` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 8**: 2 sales, newest 2026-12-01 at $81
+- **PSA 6**: 2 sales, newest 2026-11-29 at $29
+- **PSA 1**: 1 sale, newest 2026-11-29 at $40
+
+## 1999 Pokémon Jungle Unlimited Electrode #2/64 Holo
+`electrode-jungle-unlimited-holo-2` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-02 at $2,520
+- **PSA 8**: 1 sale, newest 2026-12-01 at $54
+
+## 1999 Pokémon Jungle Unlimited Flareon #3/64 Holo
+`flareon-jungle-unlimited-holo-3` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $2,760
+- **PSA 9**: 2 sales, newest 2026-11-23 at $234
+- **PSA 8**: 4 sales, newest 2026-11-30 at $75
+- **PSA 5**: 1 sale, newest 2026-11-16 at $62
+- **PSA 1**: 1 sale, newest 2026-11-29 at $58
+
+## 1999 Pokémon Jungle Unlimited Jolteon #4/64 Holo
+`jolteon-jungle-unlimited-holo-4` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 4 sales, newest 2026-11-29 at $380
+- **PSA 8**: 2 sales, newest 2026-12-01 at $199
+- **PSA 7**: 3 sales, newest 2026-12-01 at $87
+- **PSA 5**: 1 sale, newest 2026-11-16 at $47
+- **PSA 4**: 1 sale, newest 2026-12-01 at $37
+- **PSA 1**: 3 sales, newest 2026-11-29 at $51
+
+## 1999 Pokémon Jungle Unlimited Kangaskhan #5/64 Holo
+`kangaskhan-jungle-unlimited-holo-5` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 8**: 4 sales, newest 2026-12-01 at $80
+- **PSA 6**: 2 sales, newest 2026-11-30 at $25
+- **PSA 5**: 1 sale, newest 2026-11-30 at $22
+- **PSA 1**: 1 sale, newest 2026-11-30 at $39
+
+## 1999 Pokémon Jungle Unlimited Mr. Mime #6/64 Holo
+`mr-mime-jungle-unlimited-holo-6` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $126
+- **PSA 8**: 3 sales, newest 2026-11-30 at $90
+
+## 1999 Pokémon Jungle Unlimited Nidoqueen #7/64 Holo
+`nidoqueen-jungle-unlimited-holo-7` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-17 at $154
+- **PSA 8**: 1 sale, newest 2026-11-09 at $79
+- **PSA 7**: 2 sales, newest 2026-12-02 at $39
+
+## 1999 Pokémon Jungle Unlimited Pinsir #9/64 Holo
+`pinsir-jungle-unlimited-holo-9` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $1,230
+- **PSA 8**: 1 sale, newest 2026-12-01 at $78
+- **PSA 7**: 3 sales, newest 2026-11-30 at $50
+- **PSA 6**: 2 sales, newest 2026-11-14 at $39
+- **PSA 4**: 1 sale, newest 2026-11-11 at $26
+
+## 1999 Pokémon Jungle Unlimited Scyther #10/64 Holo
+`scyther-jungle-unlimited-holo-10` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $203
+- **PSA 8**: 1 sale, newest 2026-11-16 at $100
+- **PSA 4**: 1 sale, newest 2026-11-30 at $27
+
+## 1999 Pokémon Jungle Unlimited Snorlax #11/64 Holo
+`snorlax-jungle-unlimited-holo-11` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $427
+- **PSA 8**: 1 sale, newest 2026-11-29 at $294
+- **PSA 7**: 1 sale, newest 2026-12-01 at $163
+- **PSA 6**: 3 sales, newest 2026-11-30 at $86
+- **PSA 5**: 1 sale, newest 2026-11-30 at $82
+- **PSA 4**: 1 sale, newest 2026-12-01 at $59
+- **PSA 2**: 1 sale, newest 2026-11-29 at $50
+
+## 1999 Pokémon Jungle Unlimited Vaporeon #12/64 Holo
+`vaporeon-jungle-unlimited-holo-12` · checked 2026-12-03 · Alt, Fanatics
+> ⚠️ PSA 1 sells above PSA 4 ($59 vs $29): check those sales are this card and grade
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $11,100
+- **PSA 9**: 1 sale, newest 2026-11-30 at $348
+- **PSA 8**: 1 sale, newest 2026-12-01 at $105
+- **PSA 7**: 1 sale, newest 2026-11-16 at $77
+- **PSA 5**: 1 sale, newest 2026-11-29 at $42
+- **PSA 4**: 5 sales, newest 2026-12-01 at $22
+- **PSA 1**: 3 sales, newest 2026-11-29 at $61
+
+## 1999 Pokémon Jungle Unlimited Victreebel #14/64 Holo
+`victreebel-jungle-unlimited-holo-14` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-09 at $101
+- **PSA 8**: 3 sales, newest 2026-11-30 at $59
+- **PSA 7**: 2 sales, newest 2026-12-01 at $45
+- **PSA 5**: 1 sale, newest 2026-12-01 at $22
+
+## 1999 Pokémon Jungle Unlimited Vileplume #15/64 Holo
+`vileplume-jungle-unlimited-holo-15` · checked 2026-12-03 · Alt
+
+- **PSA 9**: 1 sale, newest 2026-11-29 at $108
+- **PSA 5**: 2 sales, newest 2026-12-01 at $20
+
+## 1999 Pokémon Jungle Unlimited Wigglytuff #16/64 Holo
+`wigglytuff-jungle-unlimited-holo-16` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $126
+- **PSA 8**: 2 sales, newest 2026-11-30 at $65
+- **PSA 7**: 1 sale, newest 2026-12-01 at $46
+- **PSA 5**: 1 sale, newest 2026-11-18 at $43
 
 ## 2000 Pokémon Team Rocket Test Print Dark Charizard / Rocket's Sneak Attack #4/16, UV Coated Spectratech Foil
 `dark-charizard-team-rocket-test-print-4-16-spectratech` · checked 2026-12-03 · Goldin, Alt
