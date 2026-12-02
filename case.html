@@ -545,6 +545,9 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
 html[data-scene="black"] .addtop { background: #fff; color: #111; }
 body.visiting .addtop { display: none; }
 .acct { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 14px; background: rgba(127,127,127,.1); font: 500 14px Poppins, sans-serif; }
+.acctdel { display: block; margin: 12px auto 4px; border: 0; background: none; color: #9a9da3; font: 700 13px Poppins, sans-serif; text-decoration: underline; cursor: pointer; }
+.gbtn.red { background: #e80012; margin-bottom: 10px; }
+.gin .gwarn { color: #b4000e; background: #fff1f1; border-radius: 12px; padding: 10px 12px; font: 600 13px/1.4 Poppins, sans-serif; }
 .acct .logout { border: 0; border-radius: 99px; padding: 9px 16px; background: #e80012; color: #fff; font: 800 14px Poppins, sans-serif; cursor: pointer; }
 .empty-case { display: flex !important; flex-direction: column; align-items: stretch; place-items: initial; text-align: left; padding: 18px 22px 110px; gap: 18px; }
 .empty-case[hidden] { display: none !important; }
@@ -3214,7 +3217,9 @@ function renderSettings() {
       try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {}
       closeSet(); if (window.__cvGate) window.__cvGate.showGate("login");
     });
-    box.append(title("Account"), acct);
+    const del = document.createElement("button"); del.type = "button"; del.className = "acctdel"; del.textContent = "Delete account on this phone";
+    del.addEventListener("click", () => { closeSet(); if (window.__cvGate) window.__cvGate.confirmFresh(() => { $("gate").hidden = true; }); });
+    box.append(title("Account"), acct, del);
   }
 }
 const closeSet = () => { $("setSheet").hidden = true; };
@@ -3266,6 +3271,23 @@ async function turnOnFace(code) {
     authenticatorSelection: { authenticatorAttachment: "platform", userVerification: "required", residentKey: "preferred" }, timeout: 60000 } });
   store.set(KEY, b64(cred.rawId));
 }
+/* Start fresh: clears this phone's account, vault, scans and settings (beta accounts live on the phone) */
+async function wipePhone() {
+  try { localStorage.clear(); sessionStorage.clear(); } catch (e) {}
+  await new Promise((res) => { try { const r = indexedDB.deleteDatabase("codevault-ar"); r.onsuccess = r.onerror = r.onblocked = () => res(); setTimeout(res, 1500); } catch (e) { res(); } });
+  try { localStorage.setItem("cv.owner", "0"); } catch (e) {}
+  location.replace("case.html");
+}
+function confirmFresh(back) {
+  const me = store.get(ME, {}), owner = localStorage.getItem("cv.owner") === "1", body = $("gateBody");
+  err(""); $("gate").hidden = false; $("gate").classList.remove("ob");
+  body.innerHTML = "<h2>Start a new account?</h2><p>This phone has <b></b>. Starting fresh deletes that account's vault, scans, bases and settings from this phone. It can't be undone.</p>" +
+    (owner ? '<p class="gwarn">This is your owner phone. Your app\'s slabs come back any time by opening the link with ?owner=1 on the end.</p>' : "") +
+    '<button class="gbtn red" id="gFresh" type="button">Delete and start fresh</button><button class="gbtn alt" id="gKeep" type="button">Keep it</button>';
+  body.querySelector("b").textContent = me.code ? "@" + me.code : "an account";
+  $("gFresh").addEventListener("click", () => { $("gFresh").disabled = true; $("gFresh").textContent = "Clearing…"; wipePhone(); });
+  $("gKeep").addEventListener("click", back);
+}
 let gateMode = null;
 function showGate(mode) {
   const me = store.get(ME, {}), body = $("gateBody"); err(""); body.textContent = ""; $("gate").hidden = false; $("gate").classList.remove("ob");
@@ -3283,7 +3305,8 @@ function showGate(mode) {
       '<p class="gnote">Beta: your account stays on this phone until Code accounts go live.</p>';
   }
   $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
-  $("gApple").addEventListener("click", () => viaProvider("apple")); $("gGoogle").addEventListener("click", () => viaProvider("google"));
+  const pick = (who) => (gateMode === "signup" && me.code && me.onboarded ? confirmFresh(() => showGate("signup")) : viaProvider(who));
+  $("gApple").addEventListener("click", () => pick("apple")); $("gGoogle").addEventListener("click", () => pick("google"));
 }
 
 /* ---------- Welcome: Code Name, what you collect, Face ID, bases for you ---------- */
@@ -3423,7 +3446,7 @@ function tourStep(i) {
 
 let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") === "1"; } catch (e) {}
 if (!VISIT) { if (!unlocked) showGate(); else if (!store.get(ME, {}).onboarded && store.get(ME, {}).provider) onboard(); }
-window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true) };
+window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true), confirmFresh };
 })();
 </script>
 <script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
