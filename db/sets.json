@@ -1,5 +1,5 @@
 {
- "order": "Oldest first, English WOTC then POP Series and EX. A sweep reads each site's sold results for the whole set and saves every card found, all grades.",
+ "order": "English WOTC, then POP Series and EX, then the modern sets people scan most (Sword & Shield, Scarlet & Violet), then DP to Sun & Moon, then Japanese. A sweep reads each site's sold results for the whole set and saves every card found, all grades (cards under $50 and English non-holos left out).",
  "sets": [
   {
    "set": "Base Set",
@@ -209,6 +209,276 @@
    "set": "EX Dragon Frontiers",
    "year": 2006,
    "note": "Gold Star Charizard",
+   "status": "todo"
+  },
+  {
+   "set": "EX Hidden Legends",
+   "year": 2004,
+   "note": "Gold Stars",
+   "status": "todo"
+  },
+  {
+   "set": "EX FireRed & LeafGreen",
+   "year": 2004,
+   "note": "Gold Stars incl. Charizard",
+   "status": "todo"
+  },
+  {
+   "set": "EX Team Magma vs Team Aqua",
+   "year": 2004,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "EX Emerald",
+   "year": 2005,
+   "note": "Gold Stars",
+   "status": "todo"
+  },
+  {
+   "set": "EX Unseen Forces",
+   "year": 2005,
+   "note": "Gold Stars incl. Lugia",
+   "status": "todo"
+  },
+  {
+   "set": "EX Delta Species",
+   "year": 2005,
+   "note": "Gold Stars",
+   "status": "todo"
+  },
+  {
+   "set": "EX Legend Maker",
+   "year": 2006,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "EX Holon Phantoms",
+   "year": 2006,
+   "note": "Gold Star Mew",
+   "status": "todo"
+  },
+  {
+   "set": "EX Crystal Guardians",
+   "year": 2006,
+   "note": "Gold Stars",
+   "status": "todo"
+  },
+  {
+   "set": "EX Power Keepers",
+   "year": 2007,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Crown Zenith",
+   "year": 2023,
+   "note": "Galarian Gallery",
+   "status": "todo"
+  },
+  {
+   "set": "Brilliant Stars",
+   "year": 2022,
+   "note": "Trainer Gallery, Charizard V alt",
+   "status": "todo"
+  },
+  {
+   "set": "Evolving Skies",
+   "year": 2021,
+   "note": "Moonbreon and the other alt arts",
+   "status": "todo"
+  },
+  {
+   "set": "Fusion Strike",
+   "year": 2021,
+   "note": "Gengar VMAX, Espeon VMAX alts",
+   "status": "todo"
+  },
+  {
+   "set": "Lost Origin",
+   "year": 2022,
+   "note": "Giratina V alt",
+   "status": "todo"
+  },
+  {
+   "set": "Silver Tempest",
+   "year": 2022,
+   "note": "Lugia V alt",
+   "status": "todo"
+  },
+  {
+   "set": "Astral Radiance",
+   "year": 2022,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Chilling Reign",
+   "year": 2021,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Celebrations",
+   "year": 2021,
+   "note": "Classic Collection",
+   "status": "todo"
+  },
+  {
+   "set": "Shining Fates",
+   "year": 2021,
+   "note": "Shiny Vault",
+   "status": "todo"
+  },
+  {
+   "set": "Hidden Fates",
+   "year": 2019,
+   "note": "Shiny Vault",
+   "status": "todo"
+  },
+  {
+   "set": "Scarlet & Violet 151",
+   "year": 2023,
+   "note": "illustration rares",
+   "status": "todo"
+  },
+  {
+   "set": "Paldean Fates",
+   "year": 2024,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Obsidian Flames",
+   "year": 2023,
+   "note": "Charizard ex",
+   "status": "todo"
+  },
+  {
+   "set": "Paldea Evolved",
+   "year": 2023,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Paradox Rift",
+   "year": 2023,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Temporal Forces",
+   "year": 2024,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Twilight Masquerade",
+   "year": 2024,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Shrouded Fable",
+   "year": 2024,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Stellar Crown",
+   "year": 2024,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Surging Sparks",
+   "year": 2024,
+   "note": "Pikachu ex",
+   "status": "todo"
+  },
+  {
+   "set": "Prismatic Evolutions",
+   "year": 2025,
+   "note": "Eeveelutions",
+   "status": "todo"
+  },
+  {
+   "set": "Journey Together",
+   "year": 2025,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Destined Rivals",
+   "year": 2025,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "SV Black Star Promos",
+   "year": 2023,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Diamond & Pearl era (all sets)",
+   "year": 2007,
+   "note": "Lv.X cards",
+   "status": "todo"
+  },
+  {
+   "set": "HeartGold SoulSilver era (all sets)",
+   "year": 2010,
+   "note": "Legends, Prime",
+   "status": "todo"
+  },
+  {
+   "set": "Black & White era (all sets)",
+   "year": 2011,
+   "note": "full arts, secret rares",
+   "status": "todo"
+  },
+  {
+   "set": "XY era (all sets)",
+   "year": 2014,
+   "note": "Evolutions, Primal Clash",
+   "status": "todo"
+  },
+  {
+   "set": "Sun & Moon era (all sets)",
+   "year": 2017,
+   "note": "tag teams, alt arts",
+   "status": "todo"
+  },
+  {
+   "set": "Japanese Base Set / Jungle / Fossil / Rocket",
+   "year": 1996,
+   "note": "No Rarity, holos",
+   "status": "todo"
+  },
+  {
+   "set": "Japanese Gym and Neo",
+   "year": 1998,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Japanese Vending and promos",
+   "year": 1998,
+   "note": "CoroCoro, trophy cards",
+   "status": "todo"
+  },
+  {
+   "set": "Japanese e-Card / VS / Web",
+   "year": 2001,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Japanese modern (SAR/AR)",
+   "year": 2021,
+   "note": "special art rares",
    "status": "todo"
   }
  ]
