@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-592 cards, 3308 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+592 cards, 3306 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3959,7 +3959,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics
 
-- **PSA 9**: 12 sales, newest 2026-10-18 at $17,500
+- **PSA 9**: 10 sales, newest 2026-10-18 at $17,500
 - **PSA 7**: 14 sales, newest 2026-11-29 at $710
 
 ## 2007 Pokémon POP Series 5 Umbreon Gold Star #17
