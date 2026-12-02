@@ -1,0 +1,59 @@
+{
+ "id": "rocket-s-moltres-gym-heroes-1st-edition-holo-12",
+ "name": "2000 Pokémon Gym Heroes 1st Edition Rocket's Moltres #12/132 Holo",
+ "game": "pokemon",
+ "match": [
+  "ROCKET S MOLTRES",
+  "HOLO",
+  "GYM HEROES",
+  "1ST EDITION"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 700,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 9",
+   "usd": 675,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 600,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 4200,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

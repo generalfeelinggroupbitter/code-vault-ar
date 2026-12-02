@@ -1,0 +1,59 @@
+{
+ "id": "blaine-s-moltres-gym-heroes-unlimited-holo-1",
+ "name": "2000 Pokémon Gym Heroes Unlimited Blaine's Moltres #1/132 Holo",
+ "game": "pokemon",
+ "match": [
+  "BLAINE S MOLTRES",
+  "HOLO",
+  "GYM HEROES"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 7.5",
+   "usd": 74,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 6",
+   "usd": 67,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 6",
+   "usd": 67.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 5",
+   "usd": 69.6,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

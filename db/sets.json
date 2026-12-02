@@ -45,13 +45,17 @@
    "set": "Gym Heroes",
    "year": 2000,
    "note": "1st Edition and Unlimited",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 32
   },
   {
    "set": "Gym Challenge",
    "year": 2000,
    "note": "1st Edition and Unlimited; Blaine's Charizard",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 33
   },
   {
    "set": "Neo Genesis",

@@ -1,0 +1,41 @@
+{
+ "id": "misty-s-seadra-gym-heroes-1st-edition-holo-9",
+ "name": "2000 Pokémon Gym Heroes 1st Edition Misty's Seadra #9/132 Holo",
+ "game": "pokemon",
+ "match": [
+  "MISTY S SEADRA",
+  "HOLO",
+  "GYM HEROES",
+  "1ST EDITION"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 276,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

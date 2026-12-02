@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-155 cards, 1968 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+220 cards, 2148 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1166,6 +1166,403 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-16 at $156
 - **CGC 8.5**: 1 sale, newest 2026-11-17 at $63
 - **CGC 6.5**: 1 sale, newest 2026-11-13 at $26
+
+## 2000 Pokémon Gym Challenge 1st Edition Blaine #17/132 Holo
+`blaine-gym-challenge-1st-edition-holo-17` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $180
+
+## 2000 Pokémon Gym Challenge 1st Edition Blaine's Arcanine #1/132 Holo
+`blaine-s-arcanine-gym-challenge-1st-edition-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $6,900
+- **CGC 8**: 1 sale, newest 2026-11-30 at $555
+
+## 2000 Pokémon Gym Challenge 1st Edition Blaine's Charizard #2/132 Holo
+`blaine-s-charizard-gym-challenge-1st-edition-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $2,130
+- **PSA 8**: 1 sale, newest 2026-11-23 at $1,650
+- **PSA 7**: 1 sale, newest 2026-11-23 at $930
+- **CGC 10**: 1 sale, newest 2026-11-23 at $3,840
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $1,380
+- **BGS 9.5**: 1 sale, newest 2026-11-30 at $3,240
+
+## 2000 Pokémon Gym Challenge 1st Edition Brock's Ninetales #3/132 Holo
+`brock-s-ninetales-gym-challenge-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $1,900
+- **PSA 9**: 2 sales, newest 2026-11-30 at $384
+
+## 2000 Pokémon Gym Challenge 1st Edition Erika's Venusaur #4/132 Holo
+`erika-s-venusaur-gym-challenge-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $384
+- **CGC 10**: 1 sale, newest 2026-11-23 at $7,800
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $300
+- **BGS 9**: 1 sale, newest 2026-11-23 at $564
+
+## 2000 Pokémon Gym Challenge 1st Edition Giovanni #18/132 Holo
+`giovanni-gym-challenge-1st-edition-holo-18` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $210
+
+## 2000 Pokémon Gym Challenge 1st Edition Giovanni's Gyarados #5/132 Holo
+`giovanni-s-gyarados-gym-challenge-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $6,000
+- **PSA 9**: 2 sales, newest 2026-11-23 at $690
+- **PSA 8**: 1 sale, newest 2026-11-23 at $384
+
+## 2000 Pokémon Gym Challenge 1st Edition Giovanni's Machamp #6/132 Holo
+`giovanni-s-machamp-gym-challenge-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $300
+
+## 2000 Pokémon Gym Challenge 1st Edition Giovanni's Nidoking #7/132 Holo
+`giovanni-s-nidoking-gym-challenge-1st-edition-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $2,400
+- **PSA 9**: 2 sales, newest 2026-11-23 at $336
+
+## 2000 Pokémon Gym Challenge 1st Edition Giovanni's Persian #8/132 Holo
+`giovanni-s-persian-gym-challenge-1st-edition-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $516
+
+## 2000 Pokémon Gym Challenge 1st Edition Koga #19/132 Holo
+`koga-gym-challenge-1st-edition-holo-19` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $156
+
+## 2000 Pokémon Gym Challenge 1st Edition Koga's Beedrill #9/132 Holo
+`koga-s-beedrill-gym-challenge-1st-edition-holo-9` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-26 at $249
+
+## 2000 Pokémon Gym Challenge 1st Edition Koga's Ditto #10/132 Holo
+`koga-s-ditto-gym-challenge-1st-edition-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $348
+
+## 2000 Pokémon Gym Challenge 1st Edition Lt. Surge's Raichu #11/132 Holo
+`lt-surge-s-raichu-gym-challenge-1st-edition-holo-11` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $348
+
+## 2000 Pokémon Gym Challenge 1st Edition Misty's Golduck #12/132 Holo
+`misty-s-golduck-gym-challenge-1st-edition-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $444
+- **CGC 8**: 1 sale, newest 2026-11-23 at $150
+
+## 2000 Pokémon Gym Challenge 1st Edition Misty's Gyarados #13/132 Holo
+`misty-s-gyarados-gym-challenge-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $4,150
+- **PSA 9**: 4 sales, newest 2026-11-30 at $660
+
+## 2000 Pokémon Gym Challenge 1st Edition Rocket's Mewtwo #14/132 Holo
+`rocket-s-mewtwo-gym-challenge-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $9,000
+- **PSA 9**: 1 sale, newest 2026-11-23 at $1,320
+- **CGC 10**: 1 sale, newest 2026-11-23 at $7,200
+
+## 2000 Pokémon Gym Challenge 1st Edition Rocket's Zapdos #15/132 Holo
+`rocket-s-zapdos-gym-challenge-1st-edition-holo-15` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $5,760
+- **PSA 9**: 3 sales, newest 2026-11-24 at $535
+
+## 2000 Pokémon Gym Challenge 1st Edition Sabrina #20/132 Holo
+`sabrina-gym-challenge-1st-edition-holo-20` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $234
+
+## 2000 Pokémon Gym Challenge 1st Edition Sabrina's Alakazam #16/132 Holo
+`sabrina-s-alakazam-gym-challenge-1st-edition-holo-16` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 3 sales, newest 2026-11-30 at $600
+
+## 2000 Pokémon Gym Challenge Unlimited Blaine #17/132 Holo
+`blaine-gym-challenge-unlimited-holo-17` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $58
+
+## 2000 Pokémon Gym Challenge Unlimited Blaine's Arcanine #1/132 Holo
+`blaine-s-arcanine-gym-challenge-unlimited-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $192
+- **PSA 7**: 1 sale, newest 2026-12-02 at $150
+- **PSA 6**: 1 sale, newest 2026-11-28 at $93
+- **CGC 7.5**: 1 sale, newest 2026-11-26 at $84
+
+## 2000 Pokémon Gym Challenge Unlimited Blaine's Charizard #2/132 Holo
+`blaine-s-charizard-gym-challenge-unlimited-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $564
+
+## 2000 Pokémon Gym Challenge Unlimited Erika's Venusaur #4/132 Holo
+`erika-s-venusaur-gym-challenge-unlimited-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-11-30 at $156
+- **PSA 6**: 1 sale, newest 2026-11-28 at $99
+- **CGC 5.5**: 1 sale, newest 2026-11-30 at $69
+
+## 2000 Pokémon Gym Challenge Unlimited Giovanni's Gyarados #5/132 Holo
+`giovanni-s-gyarados-gym-challenge-unlimited-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 5**: 1 sale, newest 2026-11-23 at $84
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $150
+
+## 2000 Pokémon Gym Challenge Unlimited Giovanni's Persian #8/132 Holo
+`giovanni-s-persian-gym-challenge-unlimited-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $101
+- **PSA 4**: 1 sale, newest 2026-12-02 at $49
+
+## 2000 Pokémon Gym Challenge Unlimited Koga #19/132 Holo
+`koga-gym-challenge-unlimited-holo-19` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-11-23 at $29
+- **CGC 9.5**: 1 sale, newest 2026-11-30 at $53
+- **CGC 6.5**: 1 sale, newest 2026-11-30 at $55
+
+## 2000 Pokémon Gym Challenge Unlimited Koga's Beedrill #9/132 Holo
+`koga-s-beedrill-gym-challenge-unlimited-holo-9` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $4,500
+- **PSA 9**: 1 sale, newest 2026-11-30 at $120
+- **PSA 8**: 1 sale, newest 2026-11-23 at $86
+- **CGC 3**: 1 sale, newest 2026-11-23 at $17
+- **CGC Authentic**: 1 sale, newest 2026-11-30 at $10
+
+## 2000 Pokémon Gym Challenge Unlimited Koga's Ditto #10/132 Holo
+`koga-s-ditto-gym-challenge-unlimited-holo-10` · checked 2026-12-03 · Fanatics
+
+- **CGC 9**: 1 sale, newest 2026-11-30 at $126
+- **CGC 2**: 1 sale, newest 2026-11-23 at $14
+
+## 2000 Pokémon Gym Challenge Unlimited Lt. Surge's Raichu #11/132 Holo
+`lt-surge-s-raichu-gym-challenge-unlimited-holo-11` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $1,020
+
+## 2000 Pokémon Gym Challenge Unlimited Misty's Golduck #12/132 Holo
+`misty-s-golduck-gym-challenge-unlimited-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 2 sales, newest 2026-11-30 at $110
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $89
+
+## 2000 Pokémon Gym Challenge Unlimited Misty's Gyarados #13/132 Holo
+`misty-s-gyarados-gym-challenge-unlimited-holo-13` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $144
+- **CGC 2.5**: 1 sale, newest 2026-11-23 at $30
+
+## 2000 Pokémon Gym Challenge Unlimited Rocket's Mewtwo #14/132 Holo
+`rocket-s-mewtwo-gym-challenge-unlimited-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 2 sales, newest 2026-11-30 at $324
+- **CGC 3**: 2 sales, newest 2026-11-23 at $58
+- **CGC 5**: 2 sales, newest 2026-11-27 at $49
+
+## 2000 Pokémon Gym Heroes 1st Edition Blaine's Moltres #1/132 Holo
+`blaine-s-moltres-gym-heroes-1st-edition-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $750
+- **PSA 7**: 2 sales, newest 2026-11-23 at $300
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $300
+
+## 2000 Pokémon Gym Heroes 1st Edition Brock #15/132 Holo
+`brock-gym-heroes-1st-edition-holo-15` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $234
+
+## 2000 Pokémon Gym Heroes 1st Edition Brock's Rhydon #2/132 Holo
+`brock-s-rhydon-gym-heroes-1st-edition-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $2,640
+- **PSA 9**: 1 sale, newest 2026-11-23 at $312
+- **PSA 6**: 1 sale, newest 2026-11-26 at $75
+
+## 2000 Pokémon Gym Heroes 1st Edition Erika #16/132 Holo
+`erika-gym-heroes-1st-edition-holo-16` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $1,700
+- **PSA 9**: 1 sale, newest 2026-11-23 at $222
+
+## 2000 Pokémon Gym Heroes 1st Edition Erika's Clefable #3/132 Holo
+`erika-s-clefable-gym-heroes-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $4,320
+- **PSA 9**: 1 sale, newest 2026-11-23 at $336
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $192
+
+## 2000 Pokémon Gym Heroes 1st Edition Erika's Dragonair #4/132 Holo
+`erika-s-dragonair-gym-heroes-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $4,800
+- **PSA 8**: 1 sale, newest 2026-11-30 at $360
+- **CGC 9**: 1 sale, newest 2026-11-23 at $360
+
+## 2000 Pokémon Gym Heroes 1st Edition Erika's Vileplume #5/132 Holo
+`erika-s-vileplume-gym-heroes-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $1,980
+- **PSA 9**: 1 sale, newest 2026-11-23 at $264
+
+## 2000 Pokémon Gym Heroes 1st Edition Lt. Surge #17/132 Holo
+`lt-surge-gym-heroes-1st-edition-holo-17` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $180
+
+## 2000 Pokémon Gym Heroes 1st Edition Lt. Surge's Electabuzz #6/132 Holo
+`lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $1,980
+- **PSA 6**: 1 sale, newest 2026-11-23 at $67
+
+## 2000 Pokémon Gym Heroes 1st Edition Lt. Surge's Fearow #7/132 Holo
+`lt-surge-s-fearow-gym-heroes-1st-edition-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $372
+- **PSA 6**: 1 sale, newest 2026-11-23 at $70
+
+## 2000 Pokémon Gym Heroes 1st Edition Lt. Surge's Magneton #8/132 Holo
+`lt-surge-s-magneton-gym-heroes-1st-edition-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $210
+
+## 2000 Pokémon Gym Heroes 1st Edition Misty #18/132 Holo
+`misty-gym-heroes-1st-edition-holo-18` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 4 sales, newest 2026-11-28 at $380
+
+## 2000 Pokémon Gym Heroes 1st Edition Misty's Seadra #9/132 Holo
+`misty-s-seadra-gym-heroes-1st-edition-holo-9` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $276
+
+## 2000 Pokémon Gym Heroes 1st Edition Misty's Tentacruel #10/132 Holo
+`misty-s-tentacruel-gym-heroes-1st-edition-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $1,920
+- **PSA 9**: 1 sale, newest 2026-11-23 at $252
+
+## 2000 Pokémon Gym Heroes 1st Edition Rocket's Hitmonchan #11/132 Holo
+`rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $2,640
+- **PSA 9**: 1 sale, newest 2026-11-23 at $312
+- **CGC 9**: 1 sale, newest 2026-11-23 at $276
+
+## 2000 Pokémon Gym Heroes 1st Edition Rocket's Moltres #12/132 Holo
+`rocket-s-moltres-gym-heroes-1st-edition-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $4,200
+- **PSA 9**: 3 sales, newest 2026-11-29 at $700
+
+## 2000 Pokémon Gym Heroes 1st Edition Rocket's Scyther #13/132 Holo
+`rocket-s-scyther-gym-heroes-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 3 sales, newest 2026-11-30 at $504
+
+## 2000 Pokémon Gym Heroes 1st Edition Sabrina's Gengar #14/132 Holo
+`sabrina-s-gengar-gym-heroes-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $72,000
+- **PSA 9**: 5 sales, newest 2026-11-23 at $6,500
+- **PSA 8**: 3 sales, newest 2026-11-23 at $2,100
+- **CGC 8**: 1 sale, newest 2026-11-23 at $1,230
+
+## 2000 Pokémon Gym Heroes 1st Edition The Rocket's Trap #19/132 Holo
+`the-rocket-s-trap-gym-heroes-1st-edition-holo-19` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $156
+
+## 2000 Pokémon Gym Heroes Unlimited Blaine's Moltres #1/132 Holo
+`blaine-s-moltres-gym-heroes-unlimited-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 5**: 1 sale, newest 2026-11-16 at $70
+- **CGC 6**: 2 sales, newest 2026-11-22 at $67
+- **CGC 7.5**: 1 sale, newest 2026-11-23 at $74
+
+## 2000 Pokémon Gym Heroes Unlimited Brock #15/132 Holo
+`brock-gym-heroes-unlimited-holo-15` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $65
+
+## 2000 Pokémon Gym Heroes Unlimited Brock's Rhydon #2/132 Holo
+`brock-s-rhydon-gym-heroes-unlimited-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $180
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $79
+
+## 2000 Pokémon Gym Heroes Unlimited Erika's Dragonair #4/132 Holo
+`erika-s-dragonair-gym-heroes-unlimited-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $252
+- **PSA 5**: 1 sale, newest 2026-11-23 at $43
+- **CGC 10**: 1 sale, newest 2026-11-30 at $408
+
+## 2000 Pokémon Gym Heroes Unlimited Erika's Vileplume #5/132 Holo
+`erika-s-vileplume-gym-heroes-unlimited-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $50
+
+## 2000 Pokémon Gym Heroes Unlimited Lt. Surge's Electabuzz #6/132 Holo
+`lt-surge-s-electabuzz-gym-heroes-unlimited-holo-6` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $67
+- **CGC 7**: 1 sale, newest 2026-11-16 at $40
+
+## 2000 Pokémon Gym Heroes Unlimited Lt. Surge's Magneton #8/132 Holo
+`lt-surge-s-magneton-gym-heroes-unlimited-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 4 sales, newest 2026-11-30 at $59
+- **CGC 10**: 1 sale, newest 2026-11-20 at $248
+- **CGC 8**: 1 sale, newest 2026-11-19 at $79
+
+## 2000 Pokémon Gym Heroes Unlimited Misty #18/132 Holo
+`misty-gym-heroes-unlimited-holo-18` · checked 2026-12-03 · Fanatics
+
+- **CGC 9**: 1 sale, newest 2026-11-30 at $60
+
+## 2000 Pokémon Gym Heroes Unlimited Misty's Seadra #9/132 Holo
+`misty-s-seadra-gym-heroes-unlimited-holo-9` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $82
+
+## 2000 Pokémon Gym Heroes Unlimited Rocket's Hitmonchan #11/132 Holo
+`rocket-s-hitmonchan-gym-heroes-unlimited-holo-11` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $144
+- **CGC 9.5**: 1 sale, newest 2026-11-30 at $150
+- **CGC 5.5**: 1 sale, newest 2026-11-17 at $59
+
+## 2000 Pokémon Gym Heroes Unlimited Rocket's Scyther #13/132 Holo
+`rocket-s-scyther-gym-heroes-unlimited-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $186
+- **PSA 6**: 1 sale, newest 2026-11-19 at $68
+- **PSA 3**: 1 sale, newest 2026-11-16 at $50
+
+## 2000 Pokémon Gym Heroes Unlimited Sabrina's Gengar #14/132 Holo
+`sabrina-s-gengar-gym-heroes-unlimited-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $630
+- **PSA 7**: 1 sale, newest 2026-11-30 at $420
+- **PSA 1**: 1 sale, newest 2026-11-30 at $264
+- **CGC 9**: 1 sale, newest 2026-11-30 at $720
+- **CGC 2**: 1 sale, newest 2026-11-23 at $96
+- **CGC 5.5**: 1 sale, newest 2026-11-30 at $240
+
+## 2000 Pokémon Gym Heroes Unlimited The Rocket's Trap #19/132 Holo
+`the-rocket-s-trap-gym-heroes-unlimited-holo-19` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $56
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Alakazam #1/82 Holo
 `dark-alakazam-team-rocket-1st-edition-holo-1` · checked 2026-12-03 · Alt, Fanatics

@@ -1,0 +1,41 @@
+{
+ "id": "lt-surge-s-raichu-gym-challenge-unlimited-holo-11",
+ "name": "2000 Pokémon Gym Challenge Unlimited Lt. Surge's Raichu #11/132 Holo",
+ "game": "pokemon",
+ "match": [
+  "LT. SURGE S RAICHU",
+  "HOLO",
+  "GYM CHALLENGE"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 1020,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

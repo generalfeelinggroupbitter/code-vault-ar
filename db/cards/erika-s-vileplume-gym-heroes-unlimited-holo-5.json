@@ -1,0 +1,41 @@
+{
+ "id": "erika-s-vileplume-gym-heroes-unlimited-holo-5",
+ "name": "2000 Pokémon Gym Heroes Unlimited Erika's Vileplume #5/132 Holo",
+ "game": "pokemon",
+ "match": [
+  "ERIKA S VILEPLUME",
+  "HOLO",
+  "GYM HEROES"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 50.4,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

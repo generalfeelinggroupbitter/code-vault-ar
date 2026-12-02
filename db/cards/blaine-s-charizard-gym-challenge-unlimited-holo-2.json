@@ -1,0 +1,41 @@
+{
+ "id": "blaine-s-charizard-gym-challenge-unlimited-holo-2",
+ "name": "2000 Pokémon Gym Challenge Unlimited Blaine's Charizard #2/132 Holo",
+ "game": "pokemon",
+ "match": [
+  "BLAINE S CHARIZARD",
+  "HOLO",
+  "GYM CHALLENGE"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 564,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}
