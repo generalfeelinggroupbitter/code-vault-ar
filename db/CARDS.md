@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-85 cards, 1529 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+113 cards, 1736 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -536,6 +536,240 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-26 at $35
 - **PSA 2**: 2 sales, newest 2026-11-25 at $40
 - **PSA 1**: 2 sales, newest 2026-12-01 at $90
+
+## 1999 Pokémon Fossil 1st Edition Aerodactyl #1/62 Holo
+`aerodactyl-fossil-1st-edition-holo-1` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $4,440
+- **PSA 9**: 4 sales, newest 2026-11-30 at $348
+- **PSA 8**: 5 sales, newest 2026-12-01 at $180
+- **PSA 7**: 1 sale, newest 2026-12-01 at $125
+- **PSA 1**: 1 sale, newest 2026-12-01 at $156
+- **CGC 6.5**: 1 sale, newest 2026-11-24 at $47
+- **CGC 7.5**: 1 sale, newest 2026-11-23 at $60
+- **CGC Authenticentic**: 1 sale, newest 2026-11-09 at $16
+
+## 1999 Pokémon Fossil 1st Edition Articuno #2/62 Holo
+`articuno-fossil-1st-edition-holo-2` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $780
+- **PSA 8**: 3 sales, newest 2026-11-23 at $300
+- **PSA 7**: 2 sales, newest 2026-12-01 at $165
+- **PSA 6**: 1 sale, newest 2026-11-23 at $180
+- **CGC 9**: 2 sales, newest 2026-11-18 at $325
+
+## 1999 Pokémon Fossil 1st Edition Ditto #3/62 Holo
+`ditto-fossil-1st-edition-holo-3` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $3,360
+- **PSA 9**: 4 sales, newest 2026-11-30 at $384
+- **PSA 8**: 1 sale, newest 2026-11-26 at $188
+- **PSA 7**: 3 sales, newest 2026-11-29 at $108
+- **PSA 6**: 1 sale, newest 2026-12-01 at $85
+
+## 1999 Pokémon Fossil 1st Edition Dragonite #4/62 Holo
+`dragonite-fossil-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-23 at $27,000
+- **PSA 9**: 3 sales, newest 2026-11-30 at $2,220
+- **PSA 8**: 3 sales, newest 2026-12-02 at $899
+- **CGC 10**: 1 sale, newest 2026-11-23 at $2,760
+- **CGC 9**: 1 sale, newest 2026-11-30 at $840
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $564
+- **BGS 9**: 1 sale, newest 2026-11-16 at $1,020
+- **CGC 4**: 1 sale, newest 2026-11-30 at $180
+- **CGC 5.5**: 2 sales, newest 2026-11-23 at $312
+
+## 1999 Pokémon Fossil 1st Edition Gengar #5/62 Holo
+`gengar-fossil-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-20 at $55,200
+- **PSA 9**: 2 sales, newest 2026-11-16 at $2,520
+- **PSA 8**: 3 sales, newest 2026-11-23 at $1,050
+
+## 1999 Pokémon Fossil 1st Edition Haunter #6/62 Holo
+`haunter-fossil-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $2,760
+- **PSA 9**: 5 sales, newest 2026-11-30 at $396
+- **PSA 8**: 1 sale, newest 2026-11-16 at $276
+- **CGC 9**: 1 sale, newest 2026-11-26 at $250
+
+## 1999 Pokémon Fossil 1st Edition Hitmonlee #7/62 Holo
+`hitmonlee-fossil-1st-edition-holo-7` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-23 at $3,120
+- **PSA 9**: 2 sales, newest 2026-11-16 at $372
+- **PSA 8**: 1 sale, newest 2026-12-01 at $180
+- **PSA 7**: 1 sale, newest 2026-11-16 at $98
+- **PSA 5**: 1 sale, newest 2026-12-01 at $65
+- **PSA 1**: 3 sales, newest 2026-11-09 at $150
+- **CGC 10**: 1 sale, newest 2026-11-16 at $576
+
+## 1999 Pokémon Fossil 1st Edition Hypno #8/62 Holo
+`hypno-fossil-1st-edition-holo-8` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $2,100
+- **PSA 9**: 1 sale, newest 2026-11-16 at $324
+- **PSA 8**: 1 sale, newest 2026-12-01 at $126
+- **PSA 5**: 1 sale, newest 2026-11-23 at $35
+- **CGC 10**: 1 sale, newest 2026-11-16 at $564
+- **CGC 7**: 1 sale, newest 2026-11-27 at $45
+
+## 1999 Pokémon Fossil 1st Edition Kabutops #9/62 Holo
+`kabutops-fossil-1st-edition-holo-9` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $3,720
+- **PSA 9**: 4 sales, newest 2026-12-01 at $500
+- **PSA 6**: 1 sale, newest 2026-12-01 at $105
+- **PSA 3.5**: 1 sale, newest 2026-12-01 at $75
+
+## 1999 Pokémon Fossil 1st Edition Lapras #10/62 Holo
+`lapras-fossil-1st-edition-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $630
+- **PSA 7**: 2 sales, newest 2026-11-22 at $185
+- **CGC 9**: 1 sale, newest 2026-11-26 at $399
+- **CGC 7**: 1 sale, newest 2026-11-26 at $60
+
+## 1999 Pokémon Fossil 1st Edition Magneton #11/62 Holo
+`magneton-fossil-1st-edition-holo-11` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $1,770
+- **PSA 9**: 2 sales, newest 2026-11-16 at $228
+- **PSA 8**: 2 sales, newest 2026-12-01 at $100
+- **PSA 5**: 1 sale, newest 2026-12-02 at $26
+- **CGC 10**: 1 sale, newest 2026-11-09 at $468
+
+## 1999 Pokémon Fossil 1st Edition Moltres #12/62 Holo
+`moltres-fossil-1st-edition-holo-12` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 4 sales, newest 2026-11-30 at $4,680
+- **PSA 9**: 2 sales, newest 2026-11-30 at $432
+- **PSA 8**: 2 sales, newest 2026-11-24 at $240
+- **PSA 7**: 1 sale, newest 2026-11-23 at $144
+- **PSA 6**: 3 sales, newest 2026-11-30 at $60
+- **CGC 7**: 2 sales, newest 2026-11-16 at $149
+- **BGS 9**: 1 sale, newest 2026-11-09 at $324
+
+## 1999 Pokémon Fossil 1st Edition Muk #13/62 Holo
+`muk-fossil-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $1,999
+- **PSA 9**: 3 sales, newest 2026-11-30 at $228
+
+## 1999 Pokémon Fossil 1st Edition Raichu #14/62 Holo
+`raichu-fossil-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 3 sales, newest 2026-11-30 at $408
+- **CGC 7**: 1 sale, newest 2026-11-16 at $110
+- **CGC 7.5**: 1 sale, newest 2026-11-26 at $105
+
+## 1999 Pokémon Fossil 1st Edition Zapdos #15/62 Holo
+`zapdos-fossil-1st-edition-holo-15` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $4,320
+- **PSA 9**: 1 sale, newest 2026-11-30 at $600
+- **PSA 8**: 3 sales, newest 2026-11-30 at $234
+- **PSA 4**: 2 sales, newest 2026-11-10 at $65
+- **CGC 5.5**: 1 sale, newest 2026-11-16 at $46
+- **CGC 6**: 1 sale, newest 2026-11-21 at $85
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $106
+
+## 1999 Pokémon Fossil Unlimited Aerodactyl #1/62 Holo
+`aerodactyl-fossil-unlimited-holo-1` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $1,260
+- **PSA 9**: 1 sale, newest 2026-11-30 at $115
+- **PSA 8**: 3 sales, newest 2026-12-01 at $92
+- **PSA 7**: 2 sales, newest 2026-12-02 at $50
+- **PSA 5**: 1 sale, newest 2026-11-19 at $35
+
+## 1999 Pokémon Fossil Unlimited Articuno #2/62 Holo
+`articuno-fossil-unlimited-holo-2` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-21 at $315
+- **PSA 8**: 1 sale, newest 2026-11-30 at $106
+- **PSA 7**: 1 sale, newest 2026-12-01 at $75
+- **PSA 5**: 1 sale, newest 2026-11-16 at $59
+- **PSA 4**: 2 sales, newest 2026-11-11 at $28
+
+## 1999 Pokémon Fossil Unlimited Dragonite #4/62 Holo
+`dragonite-fossil-unlimited-holo-4` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $432
+- **PSA 8**: 1 sale, newest 2026-11-19 at $350
+- **PSA 7**: 2 sales, newest 2026-11-16 at $156
+- **PSA 6**: 1 sale, newest 2026-12-01 at $150
+- **PSA 4**: 1 sale, newest 2026-11-10 at $150
+
+## 1999 Pokémon Fossil Unlimited Gengar #5/62 Holo
+`gengar-fossil-unlimited-holo-5` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $12,000
+- **PSA 8**: 4 sales, newest 2026-11-30 at $288
+- **PSA 7**: 4 sales, newest 2026-11-24 at $195
+- **PSA 4**: 1 sale, newest 2026-12-02 at $100
+
+## 1999 Pokémon Fossil Unlimited Haunter #6/62 Holo
+`haunter-fossil-unlimited-holo-6` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-12-01 at $90
+- **PSA 6**: 2 sales, newest 2026-12-01 at $54
+- **PSA 4**: 1 sale, newest 2026-12-01 at $30
+
+## 1999 Pokémon Fossil Unlimited Hitmonlee #7/62 Holo
+`hitmonlee-fossil-unlimited-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-12-02 at $52
+
+## 1999 Pokémon Fossil Unlimited Hypno #8/62 Holo
+`hypno-fossil-unlimited-holo-8` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-12-02 at $123
+- **PSA 7**: 1 sale, newest 2026-11-10 at $32
+
+## 1999 Pokémon Fossil Unlimited Kabutops #9/62 Holo
+`kabutops-fossil-unlimited-holo-9` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 8**: 2 sales, newest 2026-11-30 at $79
+- **PSA 7**: 1 sale, newest 2026-11-13 at $60
+- **PSA 6**: 1 sale, newest 2026-12-01 at $42
+- **PSA 5**: 1 sale, newest 2026-12-01 at $40
+
+## 1999 Pokémon Fossil Unlimited Lapras #10/62 Holo
+`lapras-fossil-unlimited-holo-10` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $210
+- **PSA 7**: 3 sales, newest 2026-12-02 at $48
+- **PSA 6**: 3 sales, newest 2026-11-30 at $35
+- **PSA 6.5**: 1 sale, newest 2026-12-01 at $50
+
+## 1999 Pokémon Fossil Unlimited Magneton #11/62 Holo
+`magneton-fossil-unlimited-holo-11` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $91
+- **PSA 8**: 1 sale, newest 2026-12-01 at $70
+- **PSA 7**: 1 sale, newest 2026-11-30 at $35
+
+## 1999 Pokémon Fossil Unlimited Moltres #12/62 Holo
+`moltres-fossil-unlimited-holo-12` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $222
+- **PSA 7**: 1 sale, newest 2026-12-01 at $66
+- **PSA 6**: 1 sale, newest 2026-11-23 at $30
+
+## 1999 Pokémon Fossil Unlimited Muk #13/62 Holo
+`muk-fossil-unlimited-holo-13` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-12-01 at $68
+- **PSA 7**: 1 sale, newest 2026-11-30 at $25
+
+## 1999 Pokémon Fossil Unlimited Raichu #14/62 Holo
+`raichu-fossil-unlimited-holo-14` · checked 2026-12-03 · Alt, Fanatics
+
+- **PSA 8**: 2 sales, newest 2026-12-01 at $100
+- **PSA 7**: 1 sale, newest 2026-11-23 at $42
 
 ## 1999 Pokémon Jungle 1st Edition Clefable #1/64 Holo
 `clefable-jungle-1st-edition-holo-1` · checked 2026-12-03 · Alt, Fanatics
