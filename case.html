@@ -3296,7 +3296,7 @@ async function dbSync() {
     (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
     await Promise.all(Object.keys(CV_INFO).map(async (cert) => { const c = by[cert]; if (!c) return;
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json(), d = CV_INFO[cert];
-        if (j.sales && j.sales.length) d.sales = j.sales; if (j.pop && j.pop.length) d.pop = j.pop; if (j.story && j.story.length && !(d.story && d.story.length)) d.story = j.story;
+        if (j.sales && j.sales.length) d.sales = j.sales; if (j.pop && j.pop.length) d.pop = j.pop; if (j.story && j.story.length) d.story = j.story;
         d.source = (j.sources || []).join(" · ") || d.source; d.asOf = j.asOf; delete d.market; } catch (e) {} }));
     cvFor = null;   // rebuild the info for the slab on display
   } catch (e) {}

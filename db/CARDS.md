@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-600 cards, 3429 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+600 cards, 3428 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4138,10 +4138,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Charizard 4/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `charizard-disco-holo-test-print-4` · checked 2026-12-03 · Fanatics, Goldin, Heritage, eBay
 
-- **CGC 10**: 1 sale, newest 2025-05-22 at $90,000
 - **CGC 8**: 2 sales, newest 2026-02-16 at $38,440
-- **CGC AU**: 2 sales, newest 2026-04-21 at $18,500
-- **CGC Pristine 10**: 1 sale, newest 2026-10-22 at $300,000
+- **CGC AU**: 1 sale, newest 2026-03-28 at $11,250
+- **CGC Pristine 10**: 2 sales, newest 2026-10-23 at $300,000
 
 ## Darkrai Fan Club Promo #007
 `darkrai-fan-club-promo-007` · checked 2026-12-01 · Alt, eBay, Heritage

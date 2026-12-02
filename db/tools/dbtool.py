@@ -8,6 +8,7 @@ The database is plain JSON in this repo, served by GitHub Pages, so the app can 
   db/watch.json        the builder's to-do list (queue) plus the history of what was added and why
 
 Commands (run from the repo root):
+  python3 db/tools/dbtool.py upsert [--replace] card.json [...]   (--replace: the file's sales are the whole list; use it to remove or correct a sale)
   python3 db/tools/dbtool.py upsert card.json [more.json ...]   merge card files into the database, then rebuild the index
   python3 db/tools/dbtool.py index                              rebuild db/index.json from db/cards
   python3 db/tools/dbtool.py validate                           check every card file; exits 1 on errors
@@ -121,8 +122,11 @@ def check_card(c):
     return errs
 
 
-def merge(old, new):
-    """New check wins for everything it states; sales are unioned and de-duplicated (same date, grade and price)."""
+def merge(old, new, replace=False):
+    """New check wins for everything it states; sales are unioned and de-duplicated (same date, grade and price).
+    replace=True: the new file's sales list is the whole list (how a wrong sale is removed or corrected)."""
+    if replace and old:
+        old = dict(old); old["sales"] = []
     if not old:
         out = dict(new)
     else:
@@ -323,7 +327,8 @@ def main(a):
     cmd = a[0]
     if cmd == "upsert":
         bad = 0
-        for p in a[1:]:
+        replace = "--replace" in a
+        for p in [x for x in a[1:] if x != "--replace"]:
             new = load(p)
             if isinstance(new, dict) and "cards" in new:
                 items = new["cards"]
@@ -335,7 +340,7 @@ def main(a):
                 n["id"] = slug(n.get("id") or n.get("name", ""))
                 n.setdefault("asOf", TODAY)
                 path = os.path.join(CARDS, n["id"] + ".json")
-                out = merge(load(path), n)
+                out = merge(load(path), n, replace)
                 top = max([float(x.get("usd", 0)) for x in out.get("sales", []) if "·" not in str(x.get("g", ""))] or [0])
                 if top < MIN_USD and out.get("why") not in ("scan", "vault") and not os.path.exists(path):
                     print(f"SKIPPED {n['id']}: common card, no sale of ${MIN_USD} or more (top ${top:,.0f})")

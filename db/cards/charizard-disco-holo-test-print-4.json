@@ -10,16 +10,18 @@
  "not": [],
  "sales": [
   {
-   "d": "2026-10-22",
+   "d": "2026-10-23",
    "g": "CGC Pristine 10",
    "usd": 300000,
-   "v": "Fanatics Collect"
+   "v": "Fanatics Collect (Premier)",
+   "url": "https://sales-history.fanaticscollect.com/?q=disco%20charizard"
   },
   {
    "d": "2026-04-21",
    "g": "CGC AU",
    "usd": 18500,
-   "v": "eBay (best offer)"
+   "v": "eBay (best offer)",
+   "x": "listprice"
   },
   {
    "d": "2026-03-28",
@@ -34,10 +36,11 @@
    "v": "Goldin"
   },
   {
-   "d": "2025-05-22",
-   "g": "CGC 10",
+   "d": "2025-05-23",
+   "g": "CGC Pristine 10",
    "usd": 90000,
-   "v": "Fanatics Collect"
+   "v": "Fanatics Collect (Premier)",
+   "url": "https://sales-history.fanaticscollect.com/?q=disco%20charizard"
   },
   {
    "d": "2024-08-18",
@@ -99,17 +102,19 @@
    "Only two or three Disco uncut sheets are known. The foil was never used in a released set."
   ],
   [
-   "2022",
-   "CGC authenticates Disco holo sheets and cards for the first time. The first graded Charizard sells for $15,600."
-  ],
-  [
    "2023",
    "A CGC 8 sells at Goldin for $113,880."
   ],
   [
    "2025",
    "The only CGC Pristine 10 sells for $90,000 at Fanatics Collect."
+  ],
+  [
+   "2026",
+   "The same Pristine 10 resells at Fanatics Collect for $300,000."
   ]
  ],
- "searched": []
+ "searched": [
+  "Fanatics"
+ ]
 }
