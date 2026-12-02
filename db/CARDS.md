@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-477 cards, 3134 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+534 cards, 3212 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2320,6 +2320,306 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 1 sale, newest 2026-11-30 at $408
 - **CGC 7**: 1 sale, newest 2026-11-23 at $138
+
+## 2002 Pokémon Aquapolis Holo Ampharos #H1/165
+`ampharos-aquapolis-holo-h1` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $1,380
+
+## 2002 Pokémon Aquapolis Holo Arcanine #H2/165
+`arcanine-aquapolis-holo-h2` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $2,340
+
+## 2002 Pokémon Aquapolis Holo Ariados #H3/165
+`ariados-aquapolis-holo-h3` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $276
+
+## 2002 Pokémon Aquapolis Holo Azumarill #H4/165
+`azumarill-aquapolis-holo-h4` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $900
+
+## 2002 Pokémon Aquapolis Holo Bellossom #H5/165
+`bellossom-aquapolis-holo-h5` · checked 2026-12-03 · Fanatics
+
+- **PSA 6**: 1 sale, newest 2026-11-30 at $156
+- **CGC Authentic**: 1 sale, newest 2026-11-23 at $79
+
+## 2002 Pokémon Aquapolis Holo Blissey #H6/165
+`blissey-aquapolis-holo-h6` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $5,400
+
+## 2002 Pokémon Aquapolis Holo Crystal Kingdra #148/165
+`crystal-kingdra-aquapolis-holo-148` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $12,600
+
+## 2002 Pokémon Aquapolis Holo Crystal Lugia #149/165
+`crystal-lugia-aquapolis-holo-149` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $9,600
+- **PSA 6**: 1 sale, newest 2026-11-30 at $5,760
+
+## 2002 Pokémon Aquapolis Holo Crystal Nidoking #150/165
+`crystal-nidoking-aquapolis-holo-150` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $3,480
+- **PSA 8**: 1 sale, newest 2026-11-30 at $2,370
+- **PSA 2**: 1 sale, newest 2026-11-23 at $520
+
+## 2002 Pokémon Aquapolis Holo Electrode #H7/165
+`electrode-aquapolis-holo-h7` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $3,600
+- **PSA 6**: 1 sale, newest 2026-11-23 at $150
+
+## 2002 Pokémon Aquapolis Holo Espeon #H9/165
+`espeon-aquapolis-holo-h9` · checked 2026-12-03 · Fanatics
+
+- **PSA 4**: 1 sale, newest 2026-11-30 at $360
+
+## 2002 Pokémon Aquapolis Holo Exeggutor #H10/165
+`exeggutor-aquapolis-holo-h10` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-11-30 at $252
+
+## 2002 Pokémon Aquapolis Holo Houndoom #H11/165
+`houndoom-aquapolis-holo-h11` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $4,800
+- **PSA 8**: 1 sale, newest 2026-11-30 at $2,760
+- **PSA 7**: 1 sale, newest 2026-11-30 at $1,680
+
+## 2002 Pokémon Aquapolis Holo Lanturn #H15/165
+`lanturn-aquapolis-holo-h15` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $5,640
+
+## 2002 Pokémon Aquapolis Holo Magneton #H16/165
+`magneton-aquapolis-holo-h16` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $2,370
+
+## 2002 Pokémon Aquapolis Holo Muk #H17/165
+`muk-aquapolis-holo-h17` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $5,400
+
+## 2002 Pokémon Aquapolis Holo Nidoking #H18/165
+`nidoking-aquapolis-holo-h18` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 4 sales, newest 2026-11-30 at $3,600
+
+## 2002 Pokémon Aquapolis Holo Octillery #H20/165
+`octillery-aquapolis-holo-h20` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $432
+- **CGC 7**: 1 sale, newest 2026-11-23 at $110
+
+## 2002 Pokémon Aquapolis Holo Scizor #H21/165
+`scizor-aquapolis-holo-h21` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $990
+
+## 2002 Pokémon Aquapolis Holo Slowking #H22/165
+`slowking-aquapolis-holo-h22` · checked 2026-12-03 · Fanatics
+
+- **PSA 7**: 1 sale, newest 2026-11-30 at $780
+- **PSA 6**: 1 sale, newest 2026-11-30 at $396
+
+## 2002 Pokémon Aquapolis Holo Steelix #H23/165
+`steelix-aquapolis-holo-h23` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $960
+- **PSA 8**: 1 sale, newest 2026-11-23 at $750
+
+## 2002 Pokémon Aquapolis Holo Sudowoodo #H24/165
+`sudowoodo-aquapolis-holo-h24` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $1,080
+- **CGC Authentic**: 1 sale, newest 2026-11-23 at $108
+
+## 2002 Pokémon Aquapolis Holo Suicune #H25/165
+`suicune-aquapolis-holo-h25` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $13,800
+
+## 2002 Pokémon Aquapolis Holo Tentacruel #H26/165
+`tentacruel-aquapolis-holo-h26` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $516
+- **CGC 4.5**: 1 sale, newest 2026-11-23 at $91
+
+## 2002 Pokémon Aquapolis Holo Tyranitar #H28/165
+`tyranitar-aquapolis-holo-h28` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $3,960
+
+## 2002 Pokémon Aquapolis Holo Umbreon #H29/165
+`umbreon-aquapolis-holo-h29` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $96,000
+- **PSA 9**: 1 sale, newest 2026-11-23 at $6,000
+- **PSA 8**: 1 sale, newest 2026-11-30 at $3,000
+- **BGS 7.5**: 1 sale, newest 2026-11-23 at $1,650
+
+## 2002 Pokémon Aquapolis Holo Vileplume #H31/165
+`vileplume-aquapolis-holo-h31` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $8,100
+
+## 2002 Pokémon Aquapolis Holo Zapdos #H32/165
+`zapdos-aquapolis-holo-h32` · checked 2026-12-03 · Fanatics
+
+- **CGC 5**: 1 sale, newest 2026-11-23 at $174
+
+## 2002 Pokémon Aquapolis Reverse Holo Aipom #67/165
+`aipom-aquapolis-reverse-holo-67` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $82
+
+## 2002 Pokémon Aquapolis Reverse Holo Arcanine #2/165
+`arcanine-aquapolis-reverse-holo-2` · checked 2026-12-03 · Fanatics
+
+- **CGC 6.5**: 1 sale, newest 2026-11-23 at $150
+
+## 2002 Pokémon Aquapolis Reverse Holo Bellossom #5/165
+`bellossom-aquapolis-reverse-holo-5` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $70
+
+## 2002 Pokémon Aquapolis Reverse Holo Electrode #8/165
+`electrode-aquapolis-reverse-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $2,640
+
+## 2002 Pokémon Aquapolis Reverse Holo Elekid #9/165
+`elekid-aquapolis-reverse-holo-9` · checked 2026-12-03 · Fanatics
+
+- **CGC 7**: 1 sale, newest 2026-11-23 at $53
+
+## 2002 Pokémon Aquapolis Reverse Holo Exeggcute #77/165
+`exeggcute-aquapolis-reverse-holo-77` · checked 2026-12-03 · Fanatics
+
+- **CGC 9**: 1 sale, newest 2026-12-02 at $140
+
+## 2002 Pokémon Aquapolis Reverse Holo Exeggutor #12/165
+`exeggutor-aquapolis-reverse-holo-12` · checked 2026-12-03 · Fanatics
+
+- **CGC 7**: 1 sale, newest 2026-11-23 at $54
+
+## 2002 Pokémon Aquapolis Reverse Holo Gloom #49/165
+`gloom-aquapolis-reverse-holo-49` · checked 2026-12-03 · Fanatics
+
+- **CGC 8**: 1 sale, newest 2026-11-23 at $74
+
+## 2002 Pokémon Aquapolis Reverse Holo Grimer #79/165
+`grimer-aquapolis-reverse-holo-79` · checked 2026-12-03 · Fanatics
+
+- **CGC 4**: 1 sale, newest 2026-11-26 at $55
+
+## 2002 Pokémon Aquapolis Reverse Holo Growlithe #80/165
+`growlithe-aquapolis-reverse-holo-80` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $168
+
+## 2002 Pokémon Aquapolis Reverse Holo Hitmonchan #81/165
+`hitmonchan-aquapolis-reverse-holo-81` · checked 2026-12-03 · Fanatics
+
+- **CGC 8**: 1 sale, newest 2026-11-23 at $110
+
+## 2002 Pokémon Aquapolis Reverse Holo Mankey #92/165
+`mankey-aquapolis-reverse-holo-92` · checked 2026-12-03 · Fanatics
+
+- **CGC 6.5**: 1 sale, newest 2026-11-23 at $82
+
+## 2002 Pokémon Aquapolis Reverse Holo Ninetales #25/165
+`ninetales-aquapolis-reverse-holo-25` · checked 2026-12-03 · Fanatics
+
+- **CGC 7**: 1 sale, newest 2026-11-23 at $126
+
+## 2002 Pokémon Aquapolis Reverse Holo Oddish #97/165
+`oddish-aquapolis-reverse-holo-97` · checked 2026-12-03 · Fanatics
+
+- **CGC 7**: 1 sale, newest 2026-11-28 at $60
+
+## 2002 Pokémon Aquapolis Reverse Holo Onix #98/165
+`onix-aquapolis-reverse-holo-98` · checked 2026-12-03 · Fanatics
+
+- **CGC 7**: 1 sale, newest 2026-11-23 at $98
+
+## 2002 Pokémon Aquapolis Reverse Holo Parasect #27/165
+`parasect-aquapolis-reverse-holo-27` · checked 2026-12-03 · Fanatics
+
+- **CGC 8**: 1 sale, newest 2026-11-23 at $52
+
+## 2002 Pokémon Aquapolis Reverse Holo Pokemon Park #131/165
+`pokemon-park-aquapolis-reverse-holo-131` · checked 2026-12-03 · Fanatics
+
+- **CGC 8**: 1 sale, newest 2026-11-23 at $86
+
+## 2002 Pokémon Aquapolis Reverse Holo Psyduck #104/165
+`psyduck-aquapolis-reverse-holo-104` · checked 2026-12-03 · Fanatics
+
+- **PSA 5**: 1 sale, newest 2026-11-30 at $1,380
+
+## 2002 Pokémon Aquapolis Reverse Holo Pupitar #56/165
+`pupitar-aquapolis-reverse-holo-56` · checked 2026-12-03 · Fanatics
+
+- **CGC 8**: 1 sale, newest 2026-11-23 at $53
+
+## 2002 Pokémon Aquapolis Reverse Holo Scyther #57/165
+`scyther-aquapolis-reverse-holo-57` · checked 2026-12-03 · Fanatics
+
+- **CGC 10**: 1 sale, newest 2026-11-23 at $690
+
+## 2002 Pokémon Aquapolis Reverse Holo Sentret #107/165
+`sentret-aquapolis-reverse-holo-107` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $62
+
+## 2002 Pokémon Aquapolis Reverse Holo Slowking #34/165
+`slowking-aquapolis-reverse-holo-34` · checked 2026-12-03 · Fanatics
+
+- **CGC 6**: 1 sale, newest 2026-11-23 at $110
+
+## 2002 Pokémon Aquapolis Reverse Holo Smeargle #109/165
+`smeargle-aquapolis-reverse-holo-109` · checked 2026-12-03 · Fanatics
+
+- **CGC 8**: 1 sale, newest 2026-11-23 at $70
+
+## 2002 Pokémon Aquapolis Reverse Holo Smoochum #61/165
+`smoochum-aquapolis-reverse-holo-61` · checked 2026-12-03 · Fanatics
+
+- **CGC 7.5**: 1 sale, newest 2026-11-23 at $50
+
+## 2002 Pokémon Aquapolis Reverse Holo Sudowoodo #36/165
+`sudowoodo-aquapolis-reverse-holo-36` · checked 2026-12-03 · Fanatics
+
+- **CGC 6**: 1 sale, newest 2026-11-23 at $53
+
+## 2002 Pokémon Aquapolis Reverse Holo Tangela #112/165
+`tangela-aquapolis-reverse-holo-112` · checked 2026-12-03 · Fanatics
+
+- **CGC 8**: 1 sale, newest 2026-11-26 at $100
+
+## 2002 Pokémon Aquapolis Reverse Holo Togetic #39/165
+`togetic-aquapolis-reverse-holo-39` · checked 2026-12-03 · Fanatics
+
+- **CGC 10**: 1 sale, newest 2026-11-23 at $630
+
+## 2002 Pokémon Aquapolis Reverse Holo Victreebel #42/165
+`victreebel-aquapolis-reverse-holo-42` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $84
+
+## 2002 Pokémon Aquapolis Reverse Holo Vulpix #116/165
+`vulpix-aquapolis-reverse-holo-116` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $118
 
 ## 2002 Pokémon Expedition Holo Alakazam #1/165
 `alakazam-expedition-holo-1` · checked 2026-12-03 · Fanatics

@@ -109,7 +109,9 @@
    "set": "Aquapolis",
    "year": 2003,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 57
   },
   {
    "set": "Skyridge",

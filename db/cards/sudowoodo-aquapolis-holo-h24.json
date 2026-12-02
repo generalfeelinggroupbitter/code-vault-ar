@@ -1,0 +1,49 @@
+{
+ "id": "sudowoodo-aquapolis-holo-h24",
+ "name": "2002 Pokémon Aquapolis Holo Sudowoodo #H24/165",
+ "game": "pokemon",
+ "match": [
+  "SUDOWOODO",
+  "AQUAPOLIS",
+  "HOLO"
+ ],
+ "not": [
+  "#36",
+  "36/165",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 1080,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC Authentic",
+   "usd": 108,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Regular holo. The reverse-holo version is a different card.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

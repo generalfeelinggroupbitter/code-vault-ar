@@ -1,0 +1,40 @@
+{
+ "id": "victreebel-aquapolis-reverse-holo-42",
+ "name": "2002 Pokémon Aquapolis Reverse Holo Victreebel #42/165",
+ "game": "pokemon",
+ "match": [
+  "VICTREEBEL",
+  "AQUAPOLIS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8.5",
+   "usd": 84,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Reverse holo . The regular card is a different, cheaper card.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}
