@@ -21,6 +21,8 @@ Commands (run from the repo root):
   python3 db/tools/dbtool.py sets-done "Set Name" [--cards N]   mark a set swept
   python3 db/tools/dbtool.py grades "card-id"                   every grade of a card: sales on file, or searched with none found
   python3 db/tools/dbtool.py list                               rebuild db/CARDS.md, the readable list of every card and grade
+  python3 db/tools/dbtool.py refresh-plan                       tonight's freshness work: hot cards to re-check and swept sets due for a newest-sales pass
+  python3 db/tools/dbtool.py sets-refreshed "Set Name"          mark a swept set's newest-sales pass done today
 
 Card file schema (db/cards/<id>.json):
   id        lowercase-hyphen id, e.g. "lugia-pop-series-5-holo-2"
@@ -371,6 +373,46 @@ def main(a):
         return 0
     if cmd == "list":
         print(f"db/CARDS.md: {write_list()} cards")
+        return 0
+    if cmd == "refresh-plan":
+        today = datetime.date.today()
+        ago = lambda n: (today - datetime.timedelta(days=n)).isoformat()
+        hot, other = [], []
+        for p in glob.glob(os.path.join(CARDS, "*.json")):
+            c = load(p)
+            own = [x for x in c.get("sales", []) if "·" not in str(x.get("g", ""))]
+            recent = [x for x in own if str(x.get("d")) >= ago(30)]
+            # hot: sells often (3+ sales in 30 days), or its newest sale moved 25%+ from the one before in the same grade
+            moved = False
+            by = {}
+            for x in sorted(own, key=lambda x: str(x.get("d")), reverse=True):
+                by.setdefault(x["g"], []).append(float(x["usd"]))
+            for g, v in by.items():
+                if len(v) >= 2 and v[1] > 0 and abs(v[0] - v[1]) / v[1] >= 0.25:
+                    moved = True
+            if (len(recent) >= 3 or moved) and c.get("asOf", "") < ago(2):
+                hot.append((c.get("asOf", ""), c["id"], len(recent)))
+        print("HOT CARDS (re-check every 2 days, newest sales only):")
+        for a_, cid, n in sorted(hot):
+            print(f"  {cid}\tchecked {a_}\t{n} sales in 30 days")
+        sets = load(os.path.join(DB, "sets.json"))["sets"]
+        due = [x for x in sets if x["status"] == "done" and x.get("refreshed", x.get("on", "")) < ago(7)]
+        print("SWEPT SETS DUE A NEWEST-SALES PASS (every 7 days):")
+        for x in sorted(due, key=lambda x: x.get("refreshed", x.get("on", ""))):
+            print(f"  {x['set']}\tlast {x.get('refreshed', x.get('on'))}")
+        if not hot and not due:
+            print("  nothing due")
+        return 0
+    if cmd == "sets-refreshed":
+        sp = os.path.join(DB, "sets.json")
+        d = load(sp)
+        hit = [x for x in d["sets"] if x["set"].lower() == a[1].lower()]
+        if not hit:
+            print("no such set")
+            return 1
+        hit[0]["refreshed"] = TODAY
+        save(sp, d)
+        print(f"{hit[0]['set']} refreshed")
         return 0
     if cmd == "has":
         key = slug(a[1])
