@@ -424,6 +424,10 @@ html.direct .start { visibility: hidden; }
 html.direct body { background: #000; }
 html.direct .directload { display: grid; }
 .directload { display: none; position: fixed; inset: 0; place-items: center; color: rgba(255,255,255,.7); font: 700 14px Poppins, sans-serif; z-index: 1; pointer-events: none; }
+
+/* the vault: My Vault and Scans only (the grail slabs are still there to hold when your vault is empty) */
+#vtGrail { display: none !important; }
+.vtabs { grid-template-columns: 1fr 1fr !important; }
 </style>
 </head>
 <body>
@@ -940,7 +944,7 @@ function selectSlab(id) {
   renderList();
 }
 let vaultTab = "mine", vaultPick = false;
-try { const v = localStorage.getItem("cvar.vtab"); vaultTab = v === "grail" || v === "scans" ? v : "mine"; } catch (e) {}
+try { const v = localStorage.getItem("cvar.vtab"); vaultTab = v === "scans" ? v : "mine"; } catch (e) {}
 function valueOf(s) {   // what a tile shows: the researched value, else the estimate from sales in its grade
   const d = s.info; if (!d) return null;
   const mk = marketOf(d); if (mk) return { t: mk.text, v: mk.v || 0 };

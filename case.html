@@ -1824,11 +1824,11 @@ function setMood(name) {
   mood = MOODS[name]; stage.dataset.light = name; document.documentElement.dataset.scene = name === "white" ? "white" : "black";
   bgMat.uniforms.kind.value = mood.bg || 0;
   document.querySelectorAll("[data-light]").forEach((b) => b.tagName === "BUTTON" && b.setAttribute("aria-pressed", String(b.dataset.light === name)));
-  try { localStorage.setItem("codevault.light", name); } catch (e) {}
+  try { localStorage.setItem("codevault.backdrop", name); } catch (e) {}
 }
 function syncScenePop() { document.querySelectorAll("[data-bg]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.bg === stage.dataset.light))); }
 $("sceneBtn").addEventListener("click", (e) => { e.stopPropagation(); setMood(stage.dataset.light === "white" ? "black" : "white"); });
-try { setMood(localStorage.getItem("codevault.light") || "black"); } catch (e) { setMood("black"); }
+try { setMood(localStorage.getItem("codevault.backdrop") || "white"); } catch (e) { setMood("white"); }   // the case opens on white unless you picked black in Vault settings
 // Vault settings › Appearance: holo shine, glare, light sweep, spin speed, slab details (saved on this phone)
 const LOOK_DEF = { holo: 1, shine: 1, light: 1, spin: 1, info: true };
 function applyLook(l) {
