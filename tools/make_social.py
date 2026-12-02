@@ -23,7 +23,7 @@ def slab(sid, story_title, story):
 
 
 PROFILES = [
-    {"code": "vintagevault", "display": "The Vintage Vault", "kind": "creator", "visibility": "public", "color": "#e80012",
+    {"code": "vintagevault", "dm": "everyone", "display": "The Vintage Vault", "kind": "creator", "visibility": "public", "color": "#e80012",
      "bio": "Wizards-era grails and the stories behind them. Sample creator for the Code Red beta.",
      "followers": 18400,
      "slabs": [
@@ -38,7 +38,7 @@ PROFILES = [
               "This one was handed out at a family tournament where a parent and a child played as a team. "
               "I bought it from a collector who had kept it since the event. Every time I hold it I think about that pairing."),
      ]},
-    {"code": "holohunter", "display": "Holo Hunter", "kind": "creator", "visibility": "public", "color": "#111111",
+    {"code": "holohunter", "dm": "crew", "display": "Holo Hunter", "kind": "creator", "visibility": "public", "color": "#111111",
      "bio": "Test prints, errors and weird foils. If it shouldn't exist, I want it. Sample creator for the Code Red beta.",
      "followers": 9200,
      "slabs": [
@@ -51,7 +51,7 @@ PROFILES = [
               "A 1st Edition Typhlosion with the famous black dot print error. Tiny flaw, huge story: "
               "the dot was fixed early in the print run, so only a small number escaped."),
      ]},
-    {"code": "mintmaven", "display": "Mint Maven", "kind": "creator", "visibility": "public", "color": "#e80012",
+    {"code": "mintmaven", "dm": "allow", "display": "Mint Maven", "kind": "creator", "visibility": "public", "color": "#e80012",
      "bio": "Japanese promos and gem mint modern. Sample creator for the Code Red beta.",
      "followers": 6100,
      "slabs": [
@@ -61,19 +61,19 @@ PROFILES = [
          slab("ecard-charizard", "e-Card era",
               "The e-Card era is underrated and this Charizard promo is why. The texture on the card surface is something photos never show."),
      ]},
-    {"code": "rocketrae", "display": "Rae", "kind": "collector", "visibility": "public", "color": "#e80012",
+    {"code": "rocketrae", "dm": "crew", "display": "Rae", "kind": "collector", "visibility": "public", "color": "#e80012",
      "bio": "Team Rocket everything. Sample collector for the Codebase beta.",
      "slabs": [
          slab("dark-charizard", "My Rocket grail", "Pulled together over two years of trades. My favourite slab to show friends."),
          slab("disco-blastoise", "Shell shock", "The Disco Blastoise was a lucky auction win at 3 a.m."),
      ]},
-    {"code": "gymleaderkai", "display": "Kai", "kind": "collector", "visibility": "private", "color": "#111111",
+    {"code": "gymleaderkai", "dm": "crew", "display": "Kai", "kind": "collector", "visibility": "private", "color": "#111111",
      "bio": "Vintage holos, slowly. Sample collector, private vault.",
      "slabs": [
          slab("venusaur-8bit", "Pixel perfect", "The 8-bit test print. Everyone asks what it is, which is the best part."),
          slab("typhlosion", "Neo forever", "Neo Genesis was my first booster box as a kid."),
      ]},
-    {"code": "shinyjun", "display": "Jun", "kind": "collector", "visibility": "private", "color": "#111111",
+    {"code": "shinyjun", "dm": "nobody", "display": "Jun", "kind": "collector", "visibility": "private", "color": "#111111",
      "bio": "Private vault. Sample collector.",
      "slabs": [slab("rayquaza-ex", "Quiet grail", "Not for showing off, just for me.")]},
 ]
@@ -147,7 +147,7 @@ def main():
         with open(os.path.join(OUT, p["code"] + ".json"), "w", encoding="utf-8") as f:
             json.dump(p, f, ensure_ascii=False, separators=(",", ":"))
         index.append({"code": p["code"], "display": p["display"], "kind": p["kind"], "visibility": p["visibility"],
-                      "color": p["color"], "bio": p["bio"], "followers": p.get("followers", 0), "sample": True,
+                      "color": p["color"], "bio": p["bio"], "dm": p.get("dm", "allow"), "followers": p.get("followers", 0), "sample": True,
                       "slabs": len(p["slabs"]), "value": sum(value_of(s) for s in p["slabs"]),
                       "cover": p["slabs"][0]["front"] if p["slabs"] else "", "thumbs": [x["front"] for x in p["slabs"][:3]]})
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as f:

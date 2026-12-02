@@ -183,6 +183,9 @@ body.chatting main { padding-bottom: calc(env(safe-area-inset-bottom) + 90px); }
 .chbar input { flex: 1; min-width: 0; border: 0; background: var(--soft); border-radius: 99px; padding: 12px 16px; font: 600 15px Poppins, sans-serif; outline: none; }
 .chbar button { border: 0; background: var(--red); color: #fff; border-radius: 99px; padding: 0 18px; font: 800 14px Poppins, sans-serif; }
 .welcome { background: #fff3f3; border-radius: 18px; padding: 16px; margin: 4px 0 14px; } .welcome b { font: 900 17px Poppins, sans-serif; } .welcome p { margin: 6px 0 0; font: 500 13.5px/1.45 Poppins, sans-serif; color: #55595f; }
+.dmnote { font: 600 12.5px Poppins, sans-serif; color: var(--muted); text-align: center; margin: -4px 0 12px; }
+.dmpicks { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.dmpicks .pick { border: 1.5px solid #e1e1e4; background: #fff; border-radius: 99px; padding: 8px 13px; font: 700 13px Poppins, sans-serif; cursor: pointer; } .dmpicks .pick.on { background: #111; border-color: #111; color: #fff; }
 </style>
 </head>
 <body>
@@ -228,10 +231,17 @@ const gradeOf = (s) => { const i = s.info || {}; return ((i.grader || "") + " " 
 
 // my side, saved on this phone for the beta (the live version keeps it in your account)
 const myProfile = () => store.get("me", { code: "", display: "", bio: "", visibility: "crew", color: "#e80012" });
-const myCrew = () => store.get("crew", ME.crew);
-const myRequests = () => store.get("requests", ME.requests);
+const OWN = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();   // the owner's phone keeps the sample crew; everyone else starts empty
+const myCrew = () => store.get("crew", OWN ? ME.crew : []);
+const myRequests = () => store.get("requests", OWN ? ME.requests : []);
 const mySent = () => store.get("sent", []);
-const myFollowing = () => store.get("following", ME.following);
+const myFollowing = () => store.get("following", OWN ? ME.following : []);
+/* messages: being in someone's crew doesn't let you message them. Each person picks who can:
+   everyone · crew (all friends) · allow (only friends they pick) · nobody */
+const DM_OPTS = [["everyone", "Everyone"], ["crew", "My crew"], ["allow", "Only people I pick"], ["nobody", "No one"]];
+const myDmAllow = () => store.get("dmallow", []);
+const canMessage = (p) => { const r = p.dm || "allow"; return r === "everyone" || (r === "crew" && inCrew(p.code)) || (r === "allow" && (p.allows || []).includes(myProfile().code)); };
+const dmWhy = (p) => ({ crew: "Only @" + p.code + "'s crew can message them.", allow: "@" + p.code + " only takes messages from people they pick.", nobody: "@" + p.code + " isn't taking messages." })[p.dm || "allow"] || "";
 const inCrew = (code) => myCrew().includes(code);
 const canSee = (p) => p.visibility === "public" || inCrew(p.code);   // friends (your Crew) can always see each other, private or not
 
@@ -253,7 +263,7 @@ function rowFor(p, extra) {
   return r;
 }
 function renderCodebase(main) {
-  main.append(el("div", "eb", "Code Base"), el("h2", "", "Your Crew"), el("p", "lead", "Your Crew is your friends. Send a friend request, and they can accept or deny it. Friends can see each other's private vaults."));
+  main.append(el("div", "eb", "Code Base"), el("h2", "", "Your Crew"), el("p", "lead", "Your Crew is your friends. Follow a public vault and they join your crew straight away. Private vaults need a friend request they accept. Being in someone's crew doesn't mean you can message them: everyone picks who can."));
   subTabs(main, "base/crew");
   const s = el("label", "search"); s.innerHTML = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
   const q = el("input"); q.placeholder = "Find a Code Name"; q.autocapitalize = "off"; q.spellcheck = false; s.append(q); main.append(s);
@@ -274,23 +284,28 @@ function renderCodebase(main) {
   }
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   const h = el("div", "sec"); h.append(el("span", "", "Your crew · " + crew.length)); main.append(h);
-  if (!crew.length) main.append(el("div", "empty", "No friends yet. Search a Code Name and tap + Add friend."));
+  if (!crew.length) main.append(el("div", "empty", "Your crew is empty. Follow a public vault below, or search a Code Name."));
   crew.forEach((p) => main.append(rowFor(p)));
+  const sent = mySent().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
+  if (sent.length) { main.append(el("div", "sec", "Requests you sent")); sent.forEach((p) => main.append(rowFor(p, btn("mini ghost", "Cancel", () => { store.set("sent", mySent().filter((c) => c !== p.code)); toast("Request cancelled"); })))); }
   main.append(el("div", "sec", "Public vaults"));
   const pub = INDEX.filter((p) => p.kind === "collector" && p.visibility === "public" && !inCrew(p.code));
-  if (!pub.length) main.append(el("div", "empty", "Every public vault is already in your crew. Check Code Red for creators."));
-  pub.forEach((p) => main.append(rowFor(p)));
+  if (!pub.length) main.append(el("div", "empty", "You follow every public vault. Check Code Red for creators."));
+  pub.forEach((p) => main.append(rowFor(p, btn("mini", "+ Follow", () => follow(p.code)))));
 }
 
 /* ---------- friends (your Crew): add, accept or deny, cancel, remove ---------- */
 function btn(cls, text, fn) { const b = el("button", cls, text); b.type = "button"; b.addEventListener("click", (e) => { e.stopPropagation(); fn(); render(); }); return b; }
 const acceptFriend = (code) => { store.set("crew", [...new Set([...myCrew(), code])]); store.set("requests", myRequests().filter((c) => c !== code)); toast("You and @" + code + " are now friends"); };
 const denyFriend = (code) => { store.set("requests", myRequests().filter((c) => c !== code)); toast("Request from @" + code + " denied"); };
+const follow = (code) => { store.set("crew", [...new Set([...myCrew(), code])]); store.set("following", [...new Set([...myFollowing(), code])]); toast("Following @" + code + ". They're in your crew"); };
 function friendButtons(code) {
-  if (inCrew(code)) return [el("span", "tag ink", "✓ Friends"), btn("mini ghost", "Remove", () => { store.set("crew", myCrew().filter((c) => c !== code)); toast("@" + code + " removed from your Crew"); })];
+  const p = INDEX.find((x) => x.code === code) || {}, pub = p.visibility === "public";
+  if (inCrew(code)) return [el("span", "tag ink", pub ? "✓ Following" : "✓ Crew"), btn("mini ghost", pub ? "Unfollow" : "Remove", () => { store.set("crew", myCrew().filter((c) => c !== code)); store.set("following", myFollowing().filter((c) => c !== code)); store.set("dmallow", myDmAllow().filter((c) => c !== code)); toast("@" + code + " removed from your crew"); })];
   if (myRequests().includes(code)) return [btn("mini", "Accept", () => acceptFriend(code)), btn("mini ghost", "Deny", () => denyFriend(code))];
-  if (mySent().includes(code)) return [el("span", "tag", "Friend request sent"), btn("mini ghost", "Cancel", () => { store.set("sent", mySent().filter((c) => c !== code)); toast("Request cancelled"); })];
-  return [btn("mini", "+ Add friend", () => { store.set("sent", [...mySent(), code]); toast("Friend request sent to @" + code); })];
+  if (pub) return [btn("mini", "+ Follow", () => follow(code))];   // public: follow and they're in your crew
+  if (mySent().includes(code)) return [el("span", "tag", "Request sent"), btn("mini ghost", "Cancel", () => { store.set("sent", mySent().filter((c) => c !== code)); toast("Request cancelled"); })];
+  return [btn("mini", "+ Request", () => { store.set("sent", [...mySent(), code]); toast("Friend request sent to @" + code); })];   // private: they accept or deny
 }
 
 /* ---------- Code Base: Bases (themed clubs, public or private with a key) and your Crew ---------- */
@@ -456,6 +471,21 @@ function chatCard(main, b) {
   else c.append(el("div", "ccl", "No messages yet. Say hi!"));
   c.addEventListener("click", () => go("b/" + b.id + "/chat")); main.append(c);
 }
+function renderDM(main, code) {
+  const p = INDEX.find((x) => x.code === code); if (!p) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
+  if (!canMessage(p)) { go("@" + code); return; }
+  document.body.classList.add("chatting");
+  const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => go("@" + code));
+  const t = el("div", "tx"); t.append(el("b", "", "@" + code), el("small", "", inCrew(code) ? "In your crew" : "Not in your crew")); head.append(back, avatar(p, 40), t); main.append(head);
+  const list = el("div", "chlist"); main.append(list);
+  const msgs = store.get("dm." + code, []);
+  if (!msgs.length) list.append(el("div", "empty", "Say hi to @" + code + "."));
+  msgs.forEach((m) => { const row = el("div", "msg mine"), bub = el("div", "bub"); bub.append(el("span", "", m.text), el("small", "", new Date(m.at).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))); row.append(bub); list.append(row); });
+  const bar = el("form", "chbar"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit"; inp.placeholder = "Message @" + code; inp.maxLength = 500; inp.autocomplete = "off";
+  bar.append(inp, send); main.append(bar);
+  bar.addEventListener("submit", (e) => { e.preventDefault(); const text = inp.value.trim(); if (!text) return; if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; } store.set("dm." + code, [...store.get("dm." + code, []), { text, at: new Date().toISOString() }]); render(); });
+  requestAnimationFrame(() => window.scrollTo(0, document.body.scrollHeight));
+}
 function renderChat(main, id) {
   const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
   if (!isMember(b)) { go("b/" + id); return; }
@@ -535,16 +565,14 @@ async function renderProfile(main, code) {
   const st = el("div", "stats"); const add = (v, k) => { const d = el("div"); d.append(el("b", "", v), el("small", "", k)); st.append(d); };
   add(String(p0.slabs), "Slabs"); if (p0.kind === "creator") add((p0.followers / 1000).toFixed(1) + "K", "Following"); main.append(st);   // values stay private to their owner
   const acts = el("div", "acts");
-  if (p0.kind === "creator") {
-    const f = myFollowing().includes(code), b = el("button", f ? "mini ghost" : "mini", f ? "Following" : "Follow"); b.type = "button";
-    b.addEventListener("click", () => { const l = myFollowing(); store.set("following", f ? l.filter((c) => c !== code) : [...l, code]); render(); });
-    acts.append(b);
-  } else friendButtons(code).forEach((b) => acts.append(b));
+  friendButtons(code).forEach((b) => acts.append(b));
+  if (canMessage(p0)) { const m = el("a", "mini ghost", "Message"); m.href = "#dm/" + code; acts.append(m); }
   if (canSee(p0)) { const c = el("a", "mini ghost", "Display case"); c.href = "case.html?vault=" + code; acts.append(c); }
   main.append(acts);
+  if (!canMessage(p0)) main.append(el("div", "dmnote", "✉︎ " + dmWhy(p0)));
   if (!canSee(p0)) {
     const l = el("div", "locked"); l.innerHTML = '<svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
-    l.append(el("h3", "", "This vault is private"), el("p", "", "Only @" + code + "'s Crew can see it. Add them as a friend, and once they accept, it opens up."));
+    l.append(el("h3", "", "This vault is private"), el("p", "", "Only @" + code + "'s crew can see it. Send a request, and once they accept, it opens up."));
     main.append(l); return;
   }
   main.append(el("div", "sec", "Collection"));
@@ -596,9 +624,10 @@ function renderMe(main) {
     if (INDEX.some((p) => p.code === v)) { hint.className = "hint bad"; hint.textContent = "@" + v + " is taken"; return false; }
     hint.className = "hint ok"; hint.textContent = "✓ @" + v + " is free"; return true;
   };
-  cn.addEventListener("input", check); check();
+  if (me.code) { cn.readOnly = true; hint.className = "hint"; hint.textContent = "Your Code Name is set for good."; }
+  else { cn.addEventListener("input", check); check(); }
 
-  const f3 = el("label", "field"), bio = el("textarea"); bio.value = me.bio; bio.placeholder = "What do you collect?"; bio.maxLength = 160; f3.append(el("span", "", "Bio"), bio);
+  const f3 = el("label", "field"), bio = el("textarea"); bio.value = me.bio || ""; bio.placeholder = "What do you collect?"; bio.maxLength = 160; f3.append(el("span", "", "Bio"), bio);
   main.append(f1, f3);
   const f4 = el("div", "field"); f4.append(el("span", "", "Who can see your vault"));
   const seg = el("div", "seg"); seg.style.gridTemplateColumns = "1fr 1fr"; let vis = me.visibility === "public" ? "public" : "private";
@@ -606,13 +635,26 @@ function renderMe(main) {
     const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(vis === k));
     b.addEventListener("click", () => { vis = k; [...seg.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b))); expl.textContent = EXPL[k]; }); seg.append(b);
   });
-  const EXPL = { public: "Anyone can see your slabs and hold them in AR.", private: "Hidden from everyone except your Crew. Once you're friends, they can see it." };
+  const EXPL = { public: "Anyone can see your slabs and hold them in AR. Anyone who follows you joins your crew.", private: "Only your crew can see it. People send you a friend request, and you accept or deny." };
   const expl = el("div", "hint"); expl.style.color = "var(--muted)"; expl.textContent = EXPL[vis];
   f4.append(seg, expl); main.append(f4);
+  const f5 = el("div", "field"); f5.append(el("span", "", "Who can message you"));
+  let dm = me.dm || "allow"; const seg2 = el("div", "seg"); seg2.style.gridTemplateColumns = "1fr 1fr";
+  const picks = el("div", "dmpicks");
+  const drawPicks = () => {
+    picks.textContent = ""; if (dm !== "allow") return;
+    const crew = myCrew().map((c) => INDEX.find((x) => x.code === c)).filter(Boolean);
+    if (!crew.length) { picks.append(el("div", "hint", "Your crew is empty. Once you have friends, pick who can message you here.")); return; }
+    crew.forEach((p) => { const on = myDmAllow().includes(p.code), b = el("button", on ? "pick on" : "pick", (on ? "✓ @" : "@") + p.code); b.type = "button";
+      b.addEventListener("click", () => { store.set("dmallow", on ? myDmAllow().filter((c) => c !== p.code) : [...myDmAllow(), p.code]); drawPicks(); }); picks.append(b); });
+  };
+  DM_OPTS.forEach(([k, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(dm === k));
+    b.addEventListener("click", () => { dm = k; [...seg2.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b))); drawPicks(); }); seg2.append(b); });
+  f5.append(seg2, picks); main.append(f5); drawPicks();
   const save = el("button", "big", "Save"); save.type = "button"; save.style.width = "100%";
   save.addEventListener("click", () => {
-    if (cn.value && !check()) { toast("Pick another Code Name"); return; }
-    store.set("me", { ...me, code: cn.value, display: cn.value, bio: bio.value.trim(), visibility: vis }); toast("Saved"); render();
+    if (!me.code && cn.value && !check()) { toast("Pick another Code Name"); return; }
+    store.set("me", { ...me, code: cn.value, display: cn.value, bio: bio.value.trim(), visibility: vis, dm }); toast("Saved"); render();
   });
   main.append(save);
   main.append(el("div", "sec", "Your vault · " + MINE.length));
@@ -638,7 +680,7 @@ function render() {
   $("about").textContent = ABOUT[tab];
   document.body.classList.remove("chatting");
   $("tCodebase").classList.toggle("has", totalUnread() > 0);
-  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
+  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
   else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else renderMyBases(main);
 }
 $("tCodebase").addEventListener("click", () => go("base")); $("tRed").addEventListener("click", () => go("red")); $("tMe").addEventListener("click", () => go("me"));
