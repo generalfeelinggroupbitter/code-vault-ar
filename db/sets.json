@@ -1,0 +1,185 @@
+{
+ "order": "Oldest first, English WOTC then POP Series and EX. A sweep reads each site's sold results for the whole set and saves every card found, all grades.",
+ "sets": [
+  {
+   "set": "Base Set",
+   "year": 1999,
+   "note": "1st Edition, Shadowless and Unlimited are different versions",
+   "status": "todo"
+  },
+  {
+   "set": "Jungle",
+   "year": 1999,
+   "note": "1st Edition and Unlimited",
+   "status": "todo"
+  },
+  {
+   "set": "Fossil",
+   "year": 1999,
+   "note": "1st Edition and Unlimited",
+   "status": "todo"
+  },
+  {
+   "set": "Base Set 2",
+   "year": 2000,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Team Rocket",
+   "year": 2000,
+   "note": "1st Edition and Unlimited; Dark Charizard, Here Comes Team Rocket",
+   "status": "todo"
+  },
+  {
+   "set": "Gym Heroes",
+   "year": 2000,
+   "note": "1st Edition and Unlimited",
+   "status": "todo"
+  },
+  {
+   "set": "Gym Challenge",
+   "year": 2000,
+   "note": "1st Edition and Unlimited; Blaine's Charizard",
+   "status": "todo"
+  },
+  {
+   "set": "Neo Genesis",
+   "year": 2000,
+   "note": "1st Edition and Unlimited; Lugia, Typhlosion",
+   "status": "todo"
+  },
+  {
+   "set": "Neo Discovery",
+   "year": 2001,
+   "note": "1st Edition and Unlimited",
+   "status": "todo"
+  },
+  {
+   "set": "Neo Revelation",
+   "year": 2001,
+   "note": "1st Edition and Unlimited; Shining Gyarados, Shining Magikarp",
+   "status": "todo"
+  },
+  {
+   "set": "Neo Destiny",
+   "year": 2002,
+   "note": "1st Edition and Unlimited; Shining Charizard",
+   "status": "todo"
+  },
+  {
+   "set": "Legendary Collection",
+   "year": 2002,
+   "note": "regular and reverse holo",
+   "status": "todo"
+  },
+  {
+   "set": "Expedition",
+   "year": 2002,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Aquapolis",
+   "year": 2003,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "Skyridge",
+   "year": 2003,
+   "note": "Crystal cards",
+   "status": "todo"
+  },
+  {
+   "set": "Wizards Black Star Promos",
+   "year": 1999,
+   "note": "numbered promos",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 1",
+   "year": 2004,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 2",
+   "year": 2005,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 3",
+   "year": 2006,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 4",
+   "year": 2006,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 5",
+   "year": 2007,
+   "note": "Gold Star Umbreon and Espeon; Lugia and Ho-Oh holo vs non-holo",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 6",
+   "year": 2007,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 7",
+   "year": 2008,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 8",
+   "year": 2008,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "POP Series 9",
+   "year": 2009,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "EX Ruby & Sapphire",
+   "year": 2003,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "EX Dragon",
+   "year": 2003,
+   "note": "",
+   "status": "todo"
+  },
+  {
+   "set": "EX Team Rocket Returns",
+   "year": 2004,
+   "note": "Gold Stars",
+   "status": "todo"
+  },
+  {
+   "set": "EX Deoxys",
+   "year": 2005,
+   "note": "Gold Star Rayquaza",
+   "status": "todo"
+  },
+  {
+   "set": "EX Dragon Frontiers",
+   "year": 2006,
+   "note": "Gold Star Charizard",
+   "status": "todo"
+  }
+ ]
+}

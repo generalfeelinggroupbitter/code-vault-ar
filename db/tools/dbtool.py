@@ -17,6 +17,10 @@ Commands (run from the repo root):
   python3 db/tools/dbtool.py queue-next [N]                     show the next N queued cards (default 40)
   python3 db/tools/dbtool.py queue-done "card name" [--id CARD_ID] [--result added|no-sales|skipped]
   python3 db/tools/dbtool.py has "card name"                    is a card with this name already in the database or queue?
+  python3 db/tools/dbtool.py sets-next [N]                      the next N sets to sweep (default 1), oldest first
+  python3 db/tools/dbtool.py sets-done "Set Name" [--cards N]   mark a set swept
+  python3 db/tools/dbtool.py grades "card-id"                   every grade of a card: sales on file, or searched with none found
+  python3 db/tools/dbtool.py list                               rebuild db/CARDS.md, the readable list of every card and grade
 
 Card file schema (db/cards/<id>.json):
   id        lowercase-hyphen id, e.g. "lugia-pop-series-5-holo-2"
@@ -31,6 +35,8 @@ Card file schema (db/cards/<id>.json):
   live      [{type, g, usd, bids?, ends?, site, url}]   optional, same card only; liveAsOf with it
   story     [["2007", "text"]]   optional
   note      optional short note shown in the app
+  noSales   ["PSA 2", "CGC 6", ...]  grades that were searched (3-year eBay, Alt, Goldin, Heritage) with no sale found,
+            so every grade is accounted for: either it has sales or it is listed here
   sources   ["Alt", "eBay (3-year)", "Goldin", ...]  where sales were found
   asOf      "YYYY-MM-DD" date of the last full check
   why       why it was added: "scan" | "vault" | "other-grades" | "trending" | "grail" | "auction"
@@ -143,14 +149,62 @@ def grades_of(c):
     return gs
 
 
+LADDER = ["PSA 10", "PSA 9", "PSA 8", "PSA 7", "PSA 6", "PSA 5", "PSA 4", "PSA 3", "PSA 2", "PSA 1",
+          "CGC 10", "CGC 9.5", "CGC 9", "CGC 8.5", "CGC 8", "CGC 7", "BGS 10", "BGS 9.5", "BGS 9", "BGS 8.5", "BGS 8", "Raw"]
+
+
+def grade_table(c):
+    """{grade: [number of sales, newest date, newest price]} for this exact card (sister versions left out)."""
+    t = {}
+    for s in sorted(c.get("sales", []), key=lambda s: str(s.get("d")), reverse=True):
+        g = str(s.get("g", ""))
+        if "·" in g:
+            continue
+        if g not in t:
+            t[g] = [0, str(s.get("d")), s.get("usd")]
+        t[g][0] += 1
+    return t
+
+
+def write_list():
+    rows, total_sales = [], 0
+    for p in sorted(glob.glob(os.path.join(CARDS, "*.json"))):
+        c = load(p)
+        t = grade_table(c)
+        total_sales += sum(v[0] for v in t.values())
+        rows.append((c, t))
+    rows.sort(key=lambda r: r[0]["name"].lower())
+    out = ["# Code Vault comps database", "",
+           f"{len(rows)} cards, {total_sales} verified sales. Updated {TODAY}. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.", "",
+           "Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. "
+           "Grades not listed have not been searched yet.", ""]
+    for c, t in rows:
+        out.append(f"## {c['name']}")
+        out.append(f"`{c['id']}` · checked {c.get('asOf', '?')} · {', '.join(c.get('sources', [])) or '-'}")
+        out.append("")
+        order = [g for g in LADDER if g in t or g in (c.get("noSales") or [])] + sorted(g for g in t if g not in LADDER)
+        for g in order:
+            if g in t:
+                n, d, usd = t[g]
+                out.append(f"- **{g}**: {n} sale{'s' if n != 1 else ''}, newest {d} at ${usd:,.0f}")
+            else:
+                out.append(f"- {g}: *none found*")
+        out.append("")
+    with open(os.path.join(DB, "CARDS.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(out))
+    return len(rows)
+
+
 def build_index():
     cards = []
     for p in sorted(glob.glob(os.path.join(CARDS, "*.json"))):
         c = load(p)
         cards.append({"id": c["id"], "name": c["name"], "m": c.get("match", []), "x": c.get("not", []),
-                      "c": c.get("certs", {}), "g": grades_of(c), "a": c.get("asOf", ""), "n": len(c.get("sales", []))})
+                      "c": c.get("certs", {}), "g": grades_of(c), "a": c.get("asOf", ""), "n": len(c.get("sales", [])),
+                      "ns": c.get("noSales", [])})
     idx = {"v": 1, "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(cards), "cards": cards}
     save(INDEX, idx, compact=True)
+    write_list()
     return idx
 
 
@@ -273,6 +327,39 @@ def main(a):
         w["done"] = w["done"][-3000:]
         save(WATCH, w)
         print(f"done ({len(w['queue'])} waiting)")
+        return 0
+    if cmd == "sets-next":
+        n = int(a[1]) if len(a) > 1 else 1
+        for x in [x for x in load(os.path.join(DB, "sets.json"))["sets"] if x["status"] != "done"][:n]:
+            print(f"{x['set']} ({x['year']})" + (f"  · {x['note']}" if x.get("note") else ""))
+        return 0
+    if cmd == "sets-done":
+        sp = os.path.join(DB, "sets.json")
+        d = load(sp)
+        hit = [x for x in d["sets"] if x["set"].lower() == a[1].lower()]
+        if not hit:
+            print("no such set")
+            return 1
+        hit[0].update({"status": "done", "on": TODAY, "cards": int(a[a.index("--cards") + 1]) if "--cards" in a else None})
+        save(sp, d)
+        print(f"{hit[0]['set']} swept; {sum(1 for x in d['sets'] if x['status'] != 'done')} sets to go")
+        return 0
+    if cmd == "grades":
+        c = load(os.path.join(CARDS, a[1] + ".json"))
+        if not c:
+            print("no such card")
+            return 1
+        t = grade_table(c)
+        for g in LADDER + sorted(x for x in t if x not in LADDER):
+            if g in t:
+                print(f"{g}\t{t[g][0]} sales, newest {t[g][1]} ${t[g][2]}")
+            elif g in (c.get("noSales") or []):
+                print(f"{g}\tnone found")
+            elif g.startswith(("PSA", "Raw")):
+                print(f"{g}\tnot searched yet")
+        return 0
+    if cmd == "list":
+        print(f"db/CARDS.md: {write_list()} cards")
         return 0
     if cmd == "has":
         key = slug(a[1])
