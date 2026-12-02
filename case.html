@@ -545,8 +545,8 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
 html[data-scene="black"] .addtop { background: #fff; color: #111; }
 body.visiting .addtop { display: none; }
 /* details card v2: dark, price bars by grade */
-.cvd.v2 { background: #111; color: #fff; border-radius: 22px; padding: 16px 16px 12px; box-shadow: 0 16px 44px rgba(0,0,0,.35); max-height: 56%; }
-:root[data-scene="black"] .cvd.v2 { background: #1b1c1f; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 16px 44px rgba(0,0,0,.6); }
+.cvd.v2 { background: rgba(17,17,17,.8); -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); color: #fff; border-radius: 22px; padding: 16px 16px 12px; box-shadow: 0 16px 44px rgba(0,0,0,.35); max-height: 56%; }
+:root[data-scene="black"] .cvd.v2 { background: rgba(40,41,45,.72); box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 16px 44px rgba(0,0,0,.6); }
 .v2hd { display: flex; justify-content: space-between; align-items: flex-start; }
 .v2top { display: flex; align-items: center; gap: 8px; }
 .v2chip { background: #e80012; color: #fff; border-radius: 7px; padding: 4px 8px; font: 800 11px/1 "Poppins", sans-serif; }
@@ -562,12 +562,17 @@ body.visiting .addtop { display: none; }
 .v2row.wide { grid-template-columns: 108px 1fr auto; }
 .v2g { font: 800 12px "Poppins", sans-serif; color: #c9cbd0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .v2mid { display: grid; gap: 4px; min-width: 0; }
-.v2track { height: 6px; border-radius: 6px; background: #26272b; overflow: hidden; } .v2track i { display: block; height: 100%; border-radius: 6px; background: #5d6067; }
+.v2track { height: 6px; border-radius: 6px; background: #26272b; overflow: hidden; } .v2track i { display: block; height: 100%; border-radius: 6px; background: #9a9da3; min-width: 8px; }
 .v2mid small { font: 500 10px "Poppins", sans-serif; color: #6f7278; white-space: nowrap; }
 .cvd.v2 .v2row b { font: 800 14px "Poppins", sans-serif; color: #fff; min-width: 54px; text-align: right; }
 .v2row.me .v2g, .cvd.v2 .v2row.me b { color: #ff4d5a; } .v2row.me .v2track i { background: #e80012; }
 .v2row.stale { opacity: .55; }
 .v2why { font: 600 11.5px/1.4 "Poppins", sans-serif; color: #c9cbd0; background: #1f2023; border-radius: 10px; padding: 8px 10px; margin: 2px 0 6px; }
+.v2tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 8px; margin: 4px 0 10px; }
+.v2tile { background: rgba(255,255,255,.08); border-radius: 12px; padding: 9px 11px; display: grid; gap: 2px; } .v2tile b { font: 800 15px/1.1 "Poppins", sans-serif; color: #fff; } .v2tile small { font: 600 10px "Poppins", sans-serif; color: #9a9da3; text-transform: uppercase; letter-spacing: .06em; }
+.v2sh { font: 700 10px "Poppins", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #8a8d93; margin: 4px 0 2px; }
+.v2row.slim { padding: 6px 0; } .v2row.slim .v2track { height: 8px; }
+.v2track { background: rgba(255,255,255,.1) !important; } .cvd.v2 .v2tabs { border-bottom-color: rgba(255,255,255,.12); } .v2x { background: rgba(255,255,255,.12) !important; }
 .v2none { font: 600 12px "Poppins", sans-serif; color: #8a8d93; padding: 6px 0 2px; }
 .v2story { padding: 9px 0; border-bottom: 1px solid #26272b; } .v2story:last-child { border-bottom: 0; }
 .v2story span { font: 800 10px "Poppins", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #ff4d5a; }
@@ -2411,16 +2416,22 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
   const isMe = (x) => String(x.g).toLowerCase() === me, isSis = (x) => String(x.g).includes("·");
   const mineS = sales.filter(isMe), sis = sales.filter(isSis);
   const others = sales.filter((x) => !isMe(x) && !isSis(x)).sort((p, q) => (cvNum(q.g) || 0) - (cvNum(p.g) || 0) || (p.d < q.d ? 1 : -1));
-  const view = cvTab === "history" ? "story" : cvTab === "related" ? "related" : "comps";
+  const view = cvTab === "history" ? "story" : cvTab === "related" ? "related" : cvTab === "sales" ? "sales" : "market";
   // header: the number
   const est = cvEstimate(d), hd = el("div", "v2hd"), L = el("div"), x = el("button", "v2x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.onclick = () => { cvTab = null; cvDetail(); };
-  const top = el("div", "v2top"); top.append(el("span", "v2chip", myG), el("span", "v2cap", est && est.last5 ? "Market" : "Estimate"));
-  const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me);
-  const nUsed = est && est.n ? est.n : mineS.length; const meta = est && est.br ? [est.sub] : [est && est.last5 && nUsed > 1 ? "avg of last " + nUsed : nUsed + (nUsed === 1 ? " sale" : " sales")]; if (mineS.length && !(est && est.br)) meta.push("last " + sd(mineS[0].d)); if (pop && !(est && est.br)) meta.push("pop " + pop[1]);
-  L.append(top, el("div", "v2big", est ? est.t : "—"), el("div", "v2meta", meta.join("  ·  "))); hd.append(L, x); cvDrawer.append(hd);
+  const top = el("div", "v2top"), pop = (d.pop || []).find(([g]) => g.toLowerCase() === me);
+  const nUsed = est && est.n ? est.n : mineS.length, last = mineS[0] || others.slice().sort((p, q) => (p.d < q.d ? 1 : -1))[0];
+  if (view === "sales" && last) {   // Last sale: the newest sale itself
+    top.append(el("span", "v2chip", shortG(last.g)), el("span", "v2cap", "Last sale"));
+    L.append(top, el("div", "v2big", cvMoney(last.usd)), el("div", "v2meta", sd(last.d) + "  ·  " + site(last.v)));
+  } else {                          // Market: the worked-out value
+    top.append(el("span", "v2chip", myG), el("span", "v2cap", est && est.last5 ? "Market" : "Estimate"));
+    L.append(top, el("div", "v2big", est ? est.t : "—"), el("div", "v2meta", est && est.br ? est.sub : est && est.last5 ? (nUsed > 1 ? "average of the last " + nUsed + " sales" : "from the only sale") : ""));
+  }
+  hd.append(L, x); cvDrawer.append(hd);
   // tabs
   const tabs = el("div", "seg2 v2tabs");
-  [["comps", "Comps", "value"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
+  [["market", "Market", "value"], ["sales", "Sales", "sales"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
     if (id === "related" && !sis.length) return; if (id === "story" && !(d.story || []).length) return;
     const bt = el("button", "", t); bt.type = "button"; bt.setAttribute("aria-pressed", String(view === id)); bt.onclick = () => { cvTab = tab; cvDetail(); }; tabs.append(bt); });
   cvDrawer.append(tabs);
@@ -2435,9 +2446,26 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
       r.append(el("span", "v2g", lab ? lab(q) : shortG(q.g)), mid, el("b", "", cvMoney(q.usd))); bd.append(r);
     });
   };
-  if (view === "comps") {
-    if (est && est.br) { const b = est.br, note = el("div", "v2why"); note.textContent = b.kind === "between" ? "Your grade hasn't sold lately. Priced between the grades below and above, which have." : b.kind === "floor" ? "A lower grade has sold for more since your grade last sold." : "A higher grade has sold for less since your grade last sold."; bd.append(note); }
-    const list = [...mineS, ...others].slice(0, 14);
+  const tms0 = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime();
+  if (view === "market") {          // how the value is made, then what every grade is worth
+    const tiles = el("div", "v2tiles"), tile = (k, v) => { const t = el("div", "v2tile"); t.append(el("b", "", v), el("small", "", k)); tiles.append(t); };
+    const used = mineS.filter((q) => !(tms0(mineS[0].d) - tms0(q.d) > 365 * 864e5)).slice(0, 5);
+    if (est && est.br) { if (est.br.lo) tile(d.grader + " " + est.br.lo.g, cvMoney(est.br.lo.v)); if (est.br.hi) tile(d.grader + " " + est.br.hi.g, cvMoney(est.br.hi.v)); }
+    else if (used.length > 1) { tile("low", cvMoney(Math.min(...used.map((q) => q.usd)))); tile("high", cvMoney(Math.max(...used.map((q) => q.usd)))); }
+    if (pop) tile("pop", String(pop[1]));
+    if (tiles.children.length) bd.append(tiles);
+    // grade ladder: each grade's own market (last 5 within 12 months of its newest), highest first
+    const by = {}; [...mineS, ...others].forEach((q) => { const k = shortG(q.g); (by[k] = by[k] || []).push(q); });
+    const ladder = Object.entries(by).map(([g, a]) => { a.sort((p, q) => (p.d < q.d ? 1 : -1)); const u = a.filter((q) => !(tms0(a[0].d) - tms0(q.d) > 365 * 864e5)).slice(0, 5); return { g, usd: u.reduce((t, q) => t + q.usd, 0) / u.length, n: u.length, me: g === myG }; });
+    if (est && est.br) { const m = ladder.find((r) => r.me); if (m) m.usd = est.br.v; else ladder.push({ g: myG, usd: est.br.v, n: 0, me: true }); }
+    ladder.sort((p, q) => (cvNum(q.g) || 0) - (cvNum(p.g) || 0) || q.usd - p.usd);
+    if (ladder.length > 1) {
+      bd.append(el("div", "v2sh", "By grade")); const max = Math.max(...ladder.map((r) => r.usd), 1);
+      ladder.forEach((r) => { const row = el("div", "v2row slim" + (r.me ? " me" : "")), mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(4, Math.round(r.usd / max * 100)) + "%"; tr.append(fill); mid.append(tr);
+        row.append(el("span", "v2g", r.g), mid, el("b", "", cvMoney(r.usd))); bd.append(row); });
+    }
+  } else if (view === "sales") {    // every sale: your grade first, newest first
+    const list = [...mineS, ...others.slice().sort((p, q) => (p.d < q.d ? 1 : -1))].slice(0, 16);
     if (!mineS.length) bd.append(el("div", "v2none", "No " + myG + " sale yet"));
     if (list.length) bars(list);
   } else if (view === "related") {
