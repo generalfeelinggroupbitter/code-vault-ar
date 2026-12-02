@@ -78,7 +78,22 @@ PROFILES = [
      "slabs": [slab("rayquaza-ex", "Quiet grail", "Not for showing off, just for me.")]},
 ]
 
-ME = {"crew": ["rocketrae", "gymleaderkai"], "requests": ["shinyjun"], "following": ["vintagevault"]}
+ME = {"crew": ["rocketrae", "gymleaderkai"], "requests": ["shinyjun"], "following": ["vintagevault"], "bases": ["test-print-society"]}
+
+# Bases: clubs around a theme. Public bases anyone can join with +; private bases need their key.
+# Beta: sample keys are in this file; the live version checks keys on the server so they stay secret.
+BASES = [
+    {"id": "test-print-society", "name": "Test Print Society", "about": "Disco, Spectratech, 8-bit and every print that was never meant to leave the factory.",
+     "visibility": "public", "color": "#e80012", "icon": "TP", "members": ["holohunter", "rocketrae", "gymleaderkai", "vintagevault"]},
+    {"id": "jp-promo-hunters", "name": "JP Promo Hunters", "about": "Japanese promos, trophy cards and CoroCoro exclusives.",
+     "visibility": "public", "color": "#111111", "icon": "JP", "members": ["mintmaven", "vintagevault"]},
+    {"id": "wotc-vault", "name": "WOTC Vault", "about": "1999 to 2003. Base Set to Skyridge, holos only.",
+     "visibility": "public", "color": "#e80012", "icon": "W", "members": ["vintagevault", "rocketrae"]},
+    {"id": "disco-club", "name": "Disco Club", "about": "Invite only. Disco holo test print owners.", "visibility": "private",
+     "key": "DISCO-7Q2X", "color": "#111111", "icon": "DC", "members": ["holohunter", "gymleaderkai"]},
+    {"id": "sg-slab-night", "name": "SG Slab Night", "about": "Singapore collectors who meet up to trade and show slabs.", "visibility": "private",
+     "key": "SGSLAB-2026", "color": "#e80012", "icon": "SG", "members": ["rocketrae", "gymleaderkai", "mintmaven"]},
+]
 
 
 def value_of(s):
@@ -104,7 +119,9 @@ def main():
         json.dump({"profiles": index}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, "me.json"), "w", encoding="utf-8") as f:
         json.dump(ME, f, ensure_ascii=False, indent=1)
-    print(f"{len(index)} sample profiles written to social/")
+    with open(os.path.join(OUT, "bases.json"), "w", encoding="utf-8") as f:
+        json.dump({"bases": BASES}, f, ensure_ascii=False, indent=1)
+    print(f"{len(index)} sample profiles and {len(BASES)} bases written to social/")
 
 
 if __name__ == "__main__":

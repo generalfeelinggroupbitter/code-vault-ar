@@ -8,5 +8,8 @@
  ],
  "following": [
   "vintagevault"
+ ],
+ "bases": [
+  "test-print-society"
  ]
 }

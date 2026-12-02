@@ -531,6 +531,34 @@ body.visiting #tbSettings { opacity: .35; pointer-events: none; }
 .holdtop { white-space: nowrap; flex: none; }
 body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #ballBtn { transform: scale(1.55); transform-origin: 50% 60%; }
+
+/* round 2: Poké Ball in the tab row, Add up top, appearance */
+.tabbar { grid-template-columns: repeat(5, 1fr) !important; }
+.ballslot { justify-items: center; align-content: end; padding-top: 32px; cursor: default; }
+.dock { position: fixed !important; left: 50% !important; transform: translateX(-50%) !important; bottom: calc(26px + env(safe-area-inset-bottom, 0px)) !important; z-index: 45 !important; padding: 0 !important; }
+#ballBtn { transform: scale(1.25) !important; }
+.topacts { display: flex; align-items: center; gap: 8px; margin-right: 12px; }
+.topacts .holdtop { margin-right: 0; }
+.addtop { width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; color: #111; display: grid; place-items: center; box-shadow: 0 3px 12px rgba(0,0,0,.3); cursor: pointer; }
+.addtop svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; }
+body.visiting .addtop { display: none; }
+body.noinfo #info { display: none !important; }
+.sgrid.quick { grid-template-columns: repeat(4, 1fr); }
+.sgrid.quick .sopt { font-size: 11px; padding: 12px 4px 10px; }
+.slabel { font: 800 12px Poppins, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #6d7178; margin: 18px 0 8px; }
+.lrow { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.lrow b { font: 700 14px Poppins, sans-serif; }
+.lseg { display: flex; background: #f3f3f4; border-radius: 12px; padding: 4px; gap: 3px; }
+.lseg button { border: 0; background: none; border-radius: 9px; padding: 7px 10px; font: 700 12.5px Poppins, sans-serif; color: #6d7178; cursor: pointer; }
+.lseg button[aria-pressed="true"] { background: #fff; color: #111; box-shadow: 0 1px 5px rgba(0,0,0,.12); }
+.ssin { max-height: 88vh; overflow: auto; }
+.gtabs { display: flex; background: #f3f3f4; border-radius: 99px; padding: 5px; margin: 0 0 18px; }
+.gtabs button { flex: 1; border: 0; background: none; border-radius: 99px; padding: 11px; font: 800 15px Poppins, sans-serif; color: #6d7178; cursor: pointer; }
+.gtabs button[aria-pressed="true"] { background: #e80012; color: #fff; }
+.gbtn.alt { background: #fff; color: #111; box-shadow: inset 0 0 0 2px #111; margin-top: 10px; }
+.gbtn.alt svg { stroke: none; }
+.gor { display: flex; align-items: center; gap: 10px; color: #9a9da3; font: 700 12px Poppins, sans-serif; margin: 14px 0 4px; }
+.gor::before, .gor::after { content: ""; flex: 1; height: 1px; background: #e3e3e5; }
 </style>
 
 <header class="top">
@@ -538,7 +566,8 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
     <h1>Code <span>Vault</span></h1>
   </div>
   <button class="btn primary" id="addBtn" type="button" hidden>+ Add slab</button>
-  <a class="holdtop" id="holdTop" href="index.html?go=hold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.6-2.6 6.5-6.2 6.5-2.4 0-3.9-1-5.2-2.7L4 15.2a1.5 1.5 0 0 1 2.3-1.9L8 15"/></svg>Hold your slab</a>
+  <div class="topacts"><button class="addtop" id="addTop" type="button" aria-label="Add a slab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+  <a class="holdtop" id="holdTop" href="index.html?go=hold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.6-2.6 6.5-6.2 6.5-2.4 0-3.9-1-5.2-2.7L4 15.2a1.5 1.5 0 0 1 2.3-1.9L8 15"/></svg>Hold your slab</a></div>
 </header>
 
 <div class="room">
@@ -659,8 +688,9 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
 
 <!-- the app's main screen: tab bar, vault settings, and the Face ID gate -->
 <nav class="tabbar" id="tabbar" aria-label="Code">
-  <a class="tb" href="hub.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><circle cx="17" cy="10" r="2.6"/><path d="M3 19.5c.6-3.3 2.9-5.2 6-5.2s5.4 1.9 6 5.2"/><path d="M15.2 14.8c.6-.3 1.2-.4 1.8-.4 2.2 0 3.8 1.5 4.3 4.6"/></svg><span>Codebase</span></a>
+  <a class="tb" href="hub.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5"/><path d="M5.5 9v10.5h13V9"/><circle cx="12" cy="12.6" r="1.8"/><path d="M9 19.5c.4-2 1.5-3 3-3s2.6 1 3 3"/></svg><span>Code Base</span></a>
   <button class="tb" id="tbSettings" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg><span>Vault settings</span></button>
+  <div class="tb ballslot" aria-hidden="true"><span>Slabs</span></div>
   <a class="tb scan" href="index.html?go=scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg><span>Scan comps</span></a>
   <a class="tb" id="tbVault" href="index.html?go=vault"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="11" height="16" rx="2"/><path d="M10 6.5h5"/><path d="M4.5 6.5v12.5A2 2 0 0 0 6.5 21H15"/></svg><span>Vault</span></a>
 </nav>
@@ -1746,7 +1776,8 @@ const bgMat = new THREE.ShaderMaterial({
 bgScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), bgMat));
 
 /* ---------- Lighting moods ---------- */
-const FOIL_LEVEL = 0.35;  // overall foil intensity: 35%
+let FOIL_LEVEL = 0.35;  // overall foil intensity: 35% (Vault settings › Holo shine scales it)
+let LOOK_SHINE = 1, LOOK_SWEEP = 1;   // Vault settings › Glare and Light sweep
 const MOODS = {
   // Black: pitch-black room, no lit base, a moving key light rakes across the foil
   black: { ambient: 0.3,  diff: 0.75, spots: 0.12, roam: 1.4, cones: 0, glow: 0,   floor: 0, edges: 0.28, glare: 0.45, holo: 1.45, amb3: 0.08, sweepW: 4.6, sweepS: 0.5, white: 0 },
@@ -1769,6 +1800,16 @@ function setMood(name) {
 function syncScenePop() { document.querySelectorAll("[data-bg]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.bg === stage.dataset.light))); }
 $("sceneBtn").addEventListener("click", (e) => { e.stopPropagation(); setMood(stage.dataset.light === "white" ? "black" : "white"); });
 try { setMood(localStorage.getItem("codevault.light") || "black"); } catch (e) { setMood("black"); }
+// Vault settings › Appearance: holo shine, glare, light sweep, spin speed, slab details (saved on this phone)
+const LOOK_DEF = { holo: 1, shine: 1, light: 1, spin: 1, info: true };
+function applyLook(l) {
+  l = { ...LOOK_DEF, ...(l || {}) };
+  FOIL_LEVEL = 0.35 * l.holo; LOOK_SHINE = l.shine; LOOK_SWEEP = l.light; SPIN_SPEED = 0.55 * l.spin;
+  document.body.classList.toggle("noinfo", !l.info);
+  try { localStorage.setItem("codevault.look", JSON.stringify(l)); } catch (e) {}
+  return l;
+}
+window.__cvLook = { get() { try { return { ...LOOK_DEF, ...JSON.parse(localStorage.getItem("codevault.look") || "{}") }; } catch (e) { return { ...LOOK_DEF }; } }, set: applyLook };
 
 /* ---------- Textures ---------- */
 const maxAniso = renderer.capabilities.getMaxAnisotropy();
@@ -1947,7 +1988,8 @@ let dragging = false, lastX = 0, lastY = 0, lastT = 0, dragVel = 0;
 let pointerAim = null, pointerAimAt = 0;
 let zoom = 0.04, zoomNow = 0.04;   // always opens on the wide view of the case
 const pointers = new Map();
-const SPIN_SPEED = 0.55;
+let SPIN_SPEED = 0.55;   // Vault settings › Spin speed scales it
+applyLook(window.__cvLook.get());   // after SPIN_SPEED exists
 $("spinBtn").setAttribute("aria-pressed", String(autoSpin));
 $("spinBtn").addEventListener("click", () => { autoSpin = !autoSpin; $("spinBtn").setAttribute("aria-pressed", String(autoSpin)); });
 $("flipBtn").addEventListener("click", () => { flipTo = (Math.round(angle / Math.PI) + 1) * Math.PI; spinVel = 0; });
@@ -2240,7 +2282,7 @@ function frame() {
   // ease every lighting value toward the chosen mood
   const k = Math.min(1, dt * 3);
   for (const key in mood) moodNow[key] += (mood[key] - moodNow[key]) * k;
-  shared.ambient.value = moodNow.ambient; shared.diffMul.value = moodNow.diff; shared.glareMul.value = moodNow.glare; shared.holoBoost.value = moodNow.holo * FOIL_LEVEL;
+  shared.ambient.value = moodNow.ambient; shared.diffMul.value = moodNow.diff; shared.glareMul.value = moodNow.glare * LOOK_SHINE; shared.holoBoost.value = moodNow.holo * FOIL_LEVEL;
   for (let i = 0; i < 4; i++) lightPower[i] = moodNow.spots;
   ambient.intensity = moodNow.amb3; fill.intensity = moodNow.amb3 * 2.4;
   const wt = moodNow.white;
@@ -2254,7 +2296,7 @@ function frame() {
   const aiming = pointerAim && !dragging && performance.now() - pointerAimAt < 2500;
   let tx, ty, tz;
   if (aiming) { tx = pointerAim[0] * 4.2; ty = 2.4 + pointerAim[1] * 2.6; tz = 3.6; }
-  else { tx = Math.sin(time * moodNow.sweepS) * moodNow.sweepW; ty = 2.6 + Math.sin(time * 0.45) * 1.1; tz = 3.4; }
+  else { tx = Math.sin(time * moodNow.sweepS * LOOK_SWEEP) * moodNow.sweepW; ty = 2.6 + Math.sin(time * 0.45) * 1.1; tz = 3.4; }
   L.x += (tx - L.x) * Math.min(1, dt * 5); L.y += (ty - L.y) * Math.min(1, dt * 5); L.z += (tz - L.z) * Math.min(1, dt * 5);
   lightPower[4] = moodNow.roam;
 
@@ -3006,7 +3048,7 @@ connect();
 
 
 <script>
-/* ===== Main screen: Face ID gate, Hold your slab, tab bar and vault settings ===== */
+/* ===== Main screen: Log in / Sign up, Hold your slab, Add, tab bar and Vault settings ===== */
 (() => {
 const $ = (id) => document.getElementById(id);
 const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
@@ -3017,17 +3059,16 @@ $("holdTop").addEventListener("click", (e) => {
   const c = window.__cvCurrent, id = (c && c.id ? String(c.id) : "").replace(/^app-/, "");
   location.href = "index.html?go=hold" + (VISIT ? "&vault=" + VISIT : "") + (id ? "&slab=" + encodeURIComponent(id) : "");
 });
+$("addTop").addEventListener("click", () => $("addBtn").click());
 if (VISIT) $("tbVault").href = "index.html?go=vault&vault=" + VISIT;
-// Vault settings: everything that changes the case lives here, so the case itself only has the Poké Ball
+
+/* ---------- Vault settings: quick actions + appearance ---------- */
 const IC = {
   spin: '<path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/>',
   flip: '<rect x="5" y="3" width="9" height="13" rx="1.5"/><path d="M17 8h1.5a1.5 1.5 0 0 1 1.5 1.5V19.5a1.5 1.5 0 0 1-1.5 1.5H10a1.5 1.5 0 0 1-1.5-1.5V19"/>',
   zoom: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M8.5 11h5M11 8.5v5"/>',
-  scene: '<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>',
   swirl: '<path d="M12 12a1.5 1.5 0 1 0 1.5-1.5 3.5 3.5 0 1 0 3.5 3.5 5.5 5.5 0 1 0-5.5 5.5"/>',
   add: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 9v6M9 12h6"/>',
-  edit: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>',
-  lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
 };
 function opt(label, icon, onClick, pressed) {
   const b = document.createElement("button"); b.type = "button"; b.className = "sopt";
@@ -3035,83 +3076,110 @@ function opt(label, icon, onClick, pressed) {
   if (pressed != null) b.setAttribute("aria-pressed", String(pressed));
   b.addEventListener("click", onClick); return b;
 }
+function seg(label, choices, value, onPick) {
+  const row = document.createElement("div"); row.className = "lrow";
+  const b = document.createElement("b"); b.textContent = label;
+  const g = document.createElement("div"); g.className = "lseg";
+  choices.forEach(([v, t]) => { const x = document.createElement("button"); x.type = "button"; x.textContent = t; x.setAttribute("aria-pressed", String(v === value));
+    x.addEventListener("click", () => { [...g.children].forEach((y) => y.setAttribute("aria-pressed", String(y === x))); onPick(v); }); g.append(x); });
+  row.append(b, g); return row;
+}
 function renderSettings() {
-  const g = $("setGrid"); g.textContent = "";
+  const box = $("setGrid"); box.textContent = ""; box.className = "";
   const pressed = (id) => $(id).getAttribute("aria-pressed") === "true";
-  g.append(
+  const quick = document.createElement("div"); quick.className = "sgrid quick";
+  quick.append(
     opt("Auto-spin", "spin", () => { $("spinBtn").click(); renderSettings(); }, pressed("spinBtn")),
     opt("Flip slab", "flip", () => { $("flipBtn").click(); closeSet(); }),
     opt(pressed("zoomBtn") ? "Wide view" : "Zoom in", "zoom", () => { $("zoomBtn").click(); closeSet(); }),
-    opt("Black / white", "scene", () => { $("sceneBtn").click(); closeSet(); }),
-  );
-  if (!$("swirlBtn").hidden) g.append(opt("Place holo swirl", "swirl", () => { closeSet(); $("swirlBtn").click(); }));
-  g.append(
     opt("Add a slab", "add", () => { closeSet(); $("addBtn").click(); }),
-    opt("Edit my slabs", "edit", () => { closeSet(); $("showPanel").click(); }),
-    opt("Lock app", "lock", () => { closeSet(); try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {} showGate(); }),
+  );
+  if (!$("swirlBtn").hidden) quick.append(opt("Holo swirl", "swirl", () => { closeSet(); $("swirlBtn").click(); }));
+  const L = window.__cvLook ? window.__cvLook.get() : {}, set = (k, v) => { if (window.__cvLook) window.__cvLook.set({ ...window.__cvLook.get(), [k]: v }); };
+  const title = (t) => { const d = document.createElement("div"); d.className = "slabel"; d.textContent = t; return d; };
+  box.append(quick, title("Appearance"),
+    seg("Backdrop", [["black", "Black"], ["white", "White"]], document.getElementById("stage").dataset.light === "white" ? "white" : "black", (v) => { if ((document.getElementById("stage").dataset.light === "white") !== (v === "white")) $("sceneBtn").click(); }),
+    seg("Holo shine", [[0.6, "Soft"], [1, "Normal"], [1.5, "Bold"]], L.holo, (v) => set("holo", v)),
+    seg("Glare", [[0.5, "Soft"], [1, "Normal"], [1.5, "Strong"]], L.shine, (v) => set("shine", v)),
+    seg("Light sweep", [[0.5, "Slow"], [1, "Normal"], [1.8, "Fast"]], L.light, (v) => set("light", v)),
+    seg("Spin speed", [[0.5, "Slow"], [1, "Normal"], [1.8, "Fast"]], L.spin, (v) => set("spin", v)),
+    seg("Slab details", [[true, "Show"], [false, "Hide"]], L.info !== false, (v) => set("info", v)),
   );
 }
 const closeSet = () => { $("setSheet").hidden = true; };
 $("tbSettings").addEventListener("click", () => { renderSettings(); $("setSheet").hidden = false; });
 $("setSheet").addEventListener("click", (e) => { if (e.target === $("setSheet")) closeSet(); });
 
-/* ---------- Face ID: sign up and unlock with a passkey (Face ID on iPhone) ----------
-   Beta: the passkey only unlocks the app on this phone. When accounts go live, the same passkey signs you in to your account on the server. */
+/* ---------- Log in / Sign up ----------
+   Face ID works now: a passkey on this phone (Face ID on iPhone). Apple and Google switch on with accounts (Supabase);
+   until then their buttons say so. Beta: the profile and passkey stay on this phone. */
 const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 const ME = "cv.social.me", KEY = "cv.passkey";
 const canFace = !!(window.PublicKeyCredential && navigator.credentials && window.isSecureContext);
 const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const unb64 = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
 const FACE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1M15 9.5v1M12 9.5v3.5h-1M9.5 15.5c1.4 1.2 3.6 1.2 5 0"/></svg>';
+const APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.9-4.2zM13.9 5.1c.7-.9 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>';
+const GOOGLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z"/><path fill="#FBBC05" d="M6.4 14a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9.1z"/><path fill="#EA4335" d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6z"/></svg>';
 let taken = [];
 fetch("social/index.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (taken = (j.profiles || []).map((p) => p.code))).catch(() => {});
 function done() { try { sessionStorage.setItem("cv.unlocked", "1"); } catch (e) {} $("gate").hidden = true; }
 const err = (t) => ($("gateErr").textContent = t || "");
 function faceError(e) {
-  return e && e.name === "NotAllowedError" ? "Face ID was cancelled. Try again." : e && e.name === "InvalidStateError" ? "This phone already has a Code passkey." : "Face ID isn't available here: " + ((e && e.message) || "unknown error");
+  return e && e.name === "NotAllowedError" ? "Face ID was cancelled or no Code account was found on this phone." : e && e.name === "InvalidStateError" ? "This phone already has a Code passkey. Log in instead." : "Face ID isn't available here: " + ((e && e.message) || "unknown error");
 }
+const soon = (who) => err(who + " sign-in switches on when Code accounts go live. Use Face ID for now.");
 async function signUp(code, display) {
   if (canFace) {
     const cred = await navigator.credentials.create({ publicKey: {
       challenge: crypto.getRandomValues(new Uint8Array(32)), rp: { name: "Code" },
       user: { id: crypto.getRandomValues(new Uint8Array(16)), name: "@" + code, displayName: display || "@" + code },
       pubKeyCredParams: [{ type: "public-key", alg: -7 }, { type: "public-key", alg: -257 }],
-      authenticatorSelection: { authenticatorAttachment: "platform", userVerification: "required", residentKey: "preferred" }, timeout: 60000 } });
+      authenticatorSelection: { authenticatorAttachment: "platform", userVerification: "required", residentKey: "required" }, timeout: 60000 } });
     store.set(KEY, b64(cred.rawId));
   }
   const me = store.get(ME, {}); store.set(ME, { visibility: "crew", color: "#e80012", bio: "", ...me, code, display: display || me.display || "" });
   done();
 }
-async function unlock() {
-  if (canFace && store.get(KEY, "")) {
-    await navigator.credentials.get({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), allowCredentials: [{ type: "public-key", id: unb64(store.get(KEY, "")) }], userVerification: "required", timeout: 60000 } });
-  }
+async function logIn() {
+  if (!canFace) { if (store.get(ME, {}).code) { done(); return; } throw Object.assign(new Error("No account"), { name: "NotAllowedError" }); }
+  const id = store.get(KEY, "");
+  const cred = await navigator.credentials.get({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), allowCredentials: id ? [{ type: "public-key", id: unb64(id) }] : [], userVerification: "required", timeout: 60000 } });
+  if (!id) store.set(KEY, b64(cred.rawId));
+  const me = store.get(ME, {});
+  if (!me.code && cred.response && cred.response.userHandle) store.set(ME, { visibility: "crew", color: "#e80012", ...me });
   done();
 }
-function showGate() {
+let gateMode = null;
+function showGate(mode) {
   const me = store.get(ME, {}), body = $("gateBody"); err(""); body.textContent = ""; $("gate").hidden = false;
-  if (me.code && (store.get(KEY, "") || !canFace)) {
-    body.innerHTML = '<h2>Welcome back</h2><p>@' + me.code + '</p><button class="gbtn" id="gUnlock" type="button">' + FACE + (canFace ? "Unlock with Face ID" : "Continue") + '</button><button class="glink" id="gSwitch" type="button">Not you? Start a new profile</button>';
-    $("gUnlock").addEventListener("click", async () => { err(""); try { await unlock(); } catch (e) { err(faceError(e)); } });
-    $("gSwitch").addEventListener("click", () => { store.set(KEY, ""); store.set(ME, { ...me, code: "" }); showGate(); });
-    return;
+  gateMode = mode || (me.code && store.get(KEY, "") ? "login" : me.code ? "login" : "signup");
+  const tabs = '<div class="gtabs"><button type="button" id="gtLogin" aria-pressed="' + (gateMode === "login") + '">Log in</button><button type="button" id="gtSign" aria-pressed="' + (gateMode === "signup") + '">Sign up</button></div>';
+  const others = '<div class="gor">or</div><button class="gbtn alt" id="gApple" type="button">' + APPLE + "Continue with Apple</button>" + '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + "Continue with Google</button>";
+  if (gateMode === "login") {
+    body.innerHTML = tabs + "<h2>" + (me.code ? "Welcome back" : "Log in") + "</h2><p>" + (me.code ? "@" + me.code : "Use the Face ID you signed up with on this phone.") + "</p>" +
+      '<button class="gbtn" id="gFace" type="button">' + FACE + (canFace ? "Log in with Face ID" : "Continue") + "</button>" + others;
+    $("gFace").addEventListener("click", async () => { err(""); try { await logIn(); } catch (e) { err(faceError(e)); } });
+  } else {
+    body.innerHTML = tabs + "<h2>Make your vault yours</h2><p>Pick a Code Name. Collectors use it to find you and add you to their Bases.</p>" +
+      '<label class="gf"><i>@</i><input id="gCode" placeholder="codename" autocapitalize="off" autocomplete="username" spellcheck="false" maxlength="20"></label><div class="ghint" id="gHint"></div>' +
+      '<label class="gf"><input id="gName" placeholder="Your name (optional)" maxlength="30" autocomplete="name"></label>' +
+      '<button class="gbtn" id="gSign" type="button" disabled>' + FACE + (canFace ? "Sign up with Face ID" : "Continue") + "</button>" + others +
+      '<p class="gnote">Beta: your profile and Face ID key stay on this phone for now.</p>';
+    const code = $("gCode"), hint = $("gHint"), btn = $("gSign");
+    const check = () => {
+      const v = code.value.toLowerCase().replace(/[^a-z0-9_]/g, ""); if (v !== code.value) code.value = v;
+      let ok = false;
+      if (!v) hint.textContent = ""; else if (v.length < 3) { hint.className = "ghint bad"; hint.textContent = "At least 3 letters"; }
+      else if (taken.includes(v)) { hint.className = "ghint bad"; hint.textContent = "@" + v + " is taken"; }
+      else { hint.className = "ghint ok"; hint.textContent = "✓ @" + v + " is free"; ok = true; }
+      btn.disabled = !ok; return ok;
+    };
+    code.addEventListener("input", check);
+    btn.addEventListener("click", async () => { if (!check()) return; err(""); btn.disabled = true; try { await signUp(code.value, $("gName").value.trim()); } catch (e) { err(faceError(e)); btn.disabled = false; } });
   }
-  body.innerHTML = '<h2>Make your vault yours</h2><p>Pick a Code Name. Collectors use it to find you and add you to their Codebase.</p>' +
-    '<label class="gf"><i>@</i><input id="gCode" placeholder="codename" autocapitalize="off" autocomplete="username" spellcheck="false" maxlength="20"></label><div class="ghint" id="gHint"></div>' +
-    '<label class="gf"><input id="gName" placeholder="Your name (optional)" maxlength="30" autocomplete="name"></label>' +
-    '<button class="gbtn" id="gSign" type="button" disabled>' + FACE + (canFace ? "Sign up with Face ID" : "Continue") + '</button>' +
-    '<p class="gnote">Beta: your profile and Face ID key stay on this phone for now. Apple and Google sign-in come with accounts.</p>';
-  const code = $("gCode"), hint = $("gHint"), btn = $("gSign");
-  const check = () => {
-    const v = code.value.toLowerCase().replace(/[^a-z0-9_]/g, ""); if (v !== code.value) code.value = v;
-    let ok = false;
-    if (!v) hint.textContent = ""; else if (v.length < 3) { hint.className = "ghint bad"; hint.textContent = "At least 3 letters"; }
-    else if (taken.includes(v)) { hint.className = "ghint bad"; hint.textContent = "@" + v + " is taken"; }
-    else { hint.className = "ghint ok"; hint.textContent = "✓ @" + v + " is free"; ok = true; }
-    btn.disabled = !ok; return ok;
-  };
-  code.addEventListener("input", check);
-  btn.addEventListener("click", async () => { if (!check()) return; err(""); btn.disabled = true; try { await signUp(code.value, $("gName").value.trim()); } catch (e) { err(faceError(e)); btn.disabled = false; } });
+  $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
+  $("gApple").addEventListener("click", () => soon("Apple")); $("gGoogle").addEventListener("click", () => soon("Google"));
 }
 let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") === "1"; } catch (e) {}
 if (!unlocked && !VISIT) showGate();

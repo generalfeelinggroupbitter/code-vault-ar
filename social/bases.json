@@ -1,0 +1,69 @@
+{
+ "bases": [
+  {
+   "id": "test-print-society",
+   "name": "Test Print Society",
+   "about": "Disco, Spectratech, 8-bit and every print that was never meant to leave the factory.",
+   "visibility": "public",
+   "color": "#e80012",
+   "icon": "TP",
+   "members": [
+    "holohunter",
+    "rocketrae",
+    "gymleaderkai",
+    "vintagevault"
+   ]
+  },
+  {
+   "id": "jp-promo-hunters",
+   "name": "JP Promo Hunters",
+   "about": "Japanese promos, trophy cards and CoroCoro exclusives.",
+   "visibility": "public",
+   "color": "#111111",
+   "icon": "JP",
+   "members": [
+    "mintmaven",
+    "vintagevault"
+   ]
+  },
+  {
+   "id": "wotc-vault",
+   "name": "WOTC Vault",
+   "about": "1999 to 2003. Base Set to Skyridge, holos only.",
+   "visibility": "public",
+   "color": "#e80012",
+   "icon": "W",
+   "members": [
+    "vintagevault",
+    "rocketrae"
+   ]
+  },
+  {
+   "id": "disco-club",
+   "name": "Disco Club",
+   "about": "Invite only. Disco holo test print owners.",
+   "visibility": "private",
+   "key": "DISCO-7Q2X",
+   "color": "#111111",
+   "icon": "DC",
+   "members": [
+    "holohunter",
+    "gymleaderkai"
+   ]
+  },
+  {
+   "id": "sg-slab-night",
+   "name": "SG Slab Night",
+   "about": "Singapore collectors who meet up to trade and show slabs.",
+   "visibility": "private",
+   "key": "SGSLAB-2026",
+   "color": "#e80012",
+   "icon": "SG",
+   "members": [
+    "rocketrae",
+    "gymleaderkai",
+    "mintmaven"
+   ]
+  }
+ ]
+}
