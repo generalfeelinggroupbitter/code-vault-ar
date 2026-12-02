@@ -16,16 +16,31 @@
    "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-blastoise-2-shadowless-base-set-test-print-cgc-authentic-wizards-of-the-coast-1999-disco-holo/a/7458-37036.s"
   },
   {
+   "d": "2026-05-25",
+   "g": "CGC 5.5",
+   "usd": 5880,
+   "v": "Fanatics Collect (pop 1: your purchase)",
+   "url": "https://sales-history.fanaticscollect.com/?q=disco%20blastoise"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "CGC 9.5",
+   "usd": 11400,
+   "v": "Fanatics Collect",
+   "url": "https://sales-history.fanaticscollect.com/?q=disco%20blastoise"
+  },
+  {
    "d": "2026-03-30",
    "g": "CGC 10",
    "usd": 27500,
-   "v": "Fanatics Collect"
+   "v": "Fanatics Collect",
+   "url": "https://sales-history.fanaticscollect.com/?q=disco%20blastoise"
   },
   {
    "d": "2026-03-27",
    "g": "CGC 5.5",
    "usd": 4250,
-   "v": "Heritage (pop 1, likely this slab)",
+   "v": "Heritage (pop 1: the same slab, before you bought it)",
    "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-blastoise-2-shadowless-base-set-test-print-cgc-trading-card-game-excellent-55-wizards-of-the-coast-1999-disco-holo/a/7457-36072.s"
   },
   {
@@ -39,6 +54,20 @@
    "g": "CGC 10",
    "usd": 19840,
    "v": "Goldin"
+  },
+  {
+   "d": "2025-12-29",
+   "g": "CGC 7.5",
+   "usd": 5400,
+   "v": "Fanatics Collect",
+   "url": "https://sales-history.fanaticscollect.com/?q=disco%20blastoise"
+  },
+  {
+   "d": "2025-04-11",
+   "g": "CGC 10",
+   "usd": 11950,
+   "v": "Fanatics Collect",
+   "url": "https://sales-history.fanaticscollect.com/?q=disco%20blastoise"
   },
   {
    "d": "2023-11",
@@ -76,9 +105,15 @@
  ],
  "sources": [
   "Heritage",
-  "Goldin"
+  "Goldin",
+  "Fanatics Collect"
  ],
- "asOf": "2026-12-01",
+ "asOf": "2026-12-03",
  "why": "vault",
- "not": []
+ "not": [],
+ "searched": [
+  "Heritage",
+  "Goldin",
+  "Fanatics"
+ ]
 }

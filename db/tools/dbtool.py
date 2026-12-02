@@ -19,6 +19,7 @@ Commands (run from the repo root):
   python3 db/tools/dbtool.py has "card name"                    is a card with this name already in the database or queue?
   python3 db/tools/dbtool.py sets-next [N]                      the next N sets to sweep (default 1), oldest first
   python3 db/tools/dbtool.py sets-done "Set Name" [--cards N]   mark a set swept
+  python3 db/tools/dbtool.py gaps [N]                           cards not yet searched on all five sites (own scans and vault first)
   python3 db/tools/dbtool.py grades "card-id"                   every grade of a card: sales on file, or searched with none found
   python3 db/tools/dbtool.py list                               rebuild db/CARDS.md, the readable list of every card and grade
   python3 db/tools/dbtool.py check [--save]                     sanity checks on every card: outlier sales and grades selling above higher grades
@@ -41,6 +42,8 @@ Card file schema (db/cards/<id>.json):
   noSales   ["PSA 2", "CGC 6", ...]  grades that were searched (3-year eBay, Alt, Goldin, Heritage) with no sale found,
             so every grade is accounted for: either it has sales or it is listed here
   sources   ["Alt", "eBay (3-year)", "Goldin", ...]  where sales were found
+  searched  ["Alt", "eBay", "Goldin", "Heritage", "Fanatics"]  every site this card was searched on (found a sale or not).
+            A card is only complete when all five are here; `gaps` lists the ones that aren't.
   asOf      "YYYY-MM-DD" date of the last full check
   lang      "en" | "jp" | ... card language (default "en")
   nonHolo   true for a non-holo card (commons, uncommons, non-holo rares, 1st Edition included). English non-holo cards
@@ -375,6 +378,18 @@ def main(a):
         cert = a[a.index("--cert") + 1] if "--cert" in a else ""
         c, how = find(a[1], cert)
         print(f"{c['id']} ({how})" if c else "no match")
+        return 0
+    if cmd == "gaps":
+        SITES = ["Alt", "eBay", "Goldin", "Heritage", "Fanatics"]
+        n = int(a[1]) if len(a) > 1 and a[1].isdigit() else 40
+        rows = []
+        for f in sorted(glob.glob(os.path.join(CARDS, "*.json"))):
+            c = json.load(open(f, encoding="utf-8")); have = " ".join(c.get("searched", []))
+            miss = [x for x in SITES if x not in have]
+            if miss: rows.append((0 if c.get("why") in ("scan", "vault") else 1, c["id"], miss))
+        rows.sort()
+        print(f"{len(rows)} cards not yet searched on every site")
+        for _, cid, miss in rows[:n]: print(f"{cid}\tmissing: {', '.join(miss)}")
         return 0
     if cmd == "stale":
         n = int(a[1]) if len(a) > 1 and a[1].isdigit() else 20

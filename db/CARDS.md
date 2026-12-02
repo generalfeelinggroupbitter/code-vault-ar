@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-593 cards, 3323 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+593 cards, 3327 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4066,13 +4066,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 3 sales, newest 2026-04-26 at $22
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
-`blastoise-disco-holo-test-print-2` · checked 2026-12-01 · Heritage, Goldin
+`blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Heritage, Goldin, Fanatics Collect
 
-- **CGC 10**: 2 sales, newest 2026-03-30 at $27,500
-- **CGC 9.5**: 1 sale, newest 2026-03-09 at $12,810
+- **CGC 10**: 3 sales, newest 2026-03-30 at $27,500
+- **CGC 9.5**: 2 sales, newest 2026-04-13 at $11,400
 - **CGC 8**: 1 sale, newest 2023-11 at $10,675
 - **CGC 4.5**: 1 sale, newest 2023-04-21 at $15,625
-- **CGC 5.5**: 1 sale, newest 2026-03-27 at $4,250
+- **CGC 5.5**: 2 sales, newest 2026-05-25 at $5,880
+- **CGC 7.5**: 1 sale, newest 2025-12-29 at $5,400
 - **CGC AU**: 1 sale, newest 2026-06-27 at $4,000
 
 ## Darkrai Fan Club Promo #007

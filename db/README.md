@@ -20,6 +20,8 @@ Verified sales for graded cards, so the app can show comps the moment a slab is 
 
 Every sale is read from a page the owner's signed-in browser can see: Alt sold (last 90 days), eBay Seller Hub research (3 years), the owner's own eBay purchases, Goldin and Heritage archives, Fanatics Collect. Pages are read only, at a human pace; nothing is bought, bid on or changed, and bot checks are never bypassed.
 
+**Every card is checked on all five sites, every time.** A card isn't finished until Alt, eBay, Goldin, Heritage and Fanatics Collect have each been searched for it, and `sources` lists only the sites that were searched. Fanatics sold prices are on its Sold Items page, `https://sales-history.fanaticscollect.com/` (type the card in the "Search Sold Items" box); the marketplace pages only show live listings. Lesson from 3 Dec 2026: the Disco Blastoise was built from Heritage and Goldin only and missed four Fanatics sales, including the owner's own CGC 5.5 purchase ($5,880, 25 May 2026). Each card now records `searched` (every site it was searched on, sale found or not). `python3 db/tools/dbtool.py gaps` lists cards not yet searched on all five; the Miner works through that list right after the owner's scans each night, the owner's own vault first.
+
 ## How the app matches a slab
 
 1. A known cert number in `certs` wins.
