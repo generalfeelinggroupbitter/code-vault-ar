@@ -368,7 +368,7 @@ const basePic = (id) => store.get("bpic." + id, "");
 const canEditBase = (b) => madeBases().some((m) => m.id === b.id) || (OWN && BASES.some((x) => x.id === b.id));   // whoever made the base (the app's sample bases: the owner)
 function tile(b, size) {
   const pic = basePic(b.id), t = el("div", "btile", pic ? "" : b.icon || (b.name || "?").slice(0, 2).toUpperCase()); t.style.background = b.color || "#111";
-  if (pic) { t.style.backgroundImage = "url(" + pic + ")"; t.classList.add("pic"); }
+  if (pic) { t.style.background = "center / cover no-repeat url(" + pic + ")"; t.classList.add("pic"); }   // the shorthand alone: setting it after a size would reset the size
   if (size) { t.style.width = t.style.height = size + "px"; t.style.fontSize = Math.round(size / 2.6) + "px"; t.style.borderRadius = Math.round(size / 3.6) + "px"; }
   return t;
 }
