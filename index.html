@@ -1802,10 +1802,11 @@ const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) 
 const gnum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; };
 // Estimate: sales of the same grader in your grade (neighbouring grades count a little), newer sales weigh more
 // The market value: the average of the last 5 sales in exactly your grade (same card, no sister cards)
+const recentTo = (d, newest) => { const t = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(); return !(t(newest) - t(d) > 365 * 864e5); };
 function lastFive(d) {
   const me = ((d.grader || "") + " " + (d.grade || "")).trim().toLowerCase(), my = gnum(d.grade);
   const same = (d.sales || []).filter((x) => x && x.usd > 0 && !x.x && !String(x.g).includes("·") && (String(x.g).trim().toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader || "").toUpperCase()) && gnum(x.g) === my && !/pristine|black label/i.test(String(x.g)) === !/pristine|black label/i.test(me))))
-    .sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 5);
+    .sort((a, b) => (a.d < b.d ? 1 : -1)).filter((x, i, arr) => recentTo(x.d, arr[0].d)).slice(0, 5);   // the last 5, within 12 months of the newest (old sales don't drag today's price)
   if (!same.length) return null;
   const v = same.reduce((a, x) => a + x.usd, 0) / same.length;
   return { v, n: same.length, lo: Math.min(...same.map((x) => x.usd)), hi: Math.max(...same.map((x) => x.usd)), newest: same[0].d, sales: same };

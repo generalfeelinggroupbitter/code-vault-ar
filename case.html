@@ -566,6 +566,7 @@ body.visiting .addtop { display: none; }
 .v2mid small { font: 500 10px "Poppins", sans-serif; color: #6f7278; white-space: nowrap; }
 .cvd.v2 .v2row b { font: 800 14px "Poppins", sans-serif; color: #fff; min-width: 54px; text-align: right; }
 .v2row.me .v2g, .cvd.v2 .v2row.me b { color: #ff4d5a; } .v2row.me .v2track i { background: #e80012; }
+.v2row.stale { opacity: .55; }
 .v2none { font: 600 12px "Poppins", sans-serif; color: #8a8d93; padding: 6px 0 2px; }
 .v2story { padding: 9px 0; border-bottom: 1px solid #26272b; } .v2story:last-child { border-bottom: 0; }
 .v2story span { font: 800 10px "Poppins", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #ff4d5a; }
@@ -624,7 +625,8 @@ body.visiting .addtop { display: none; }
 .cvbar .cvp.gold b { color: #ff4d5a; } :root[data-scene="black"] .cvbar .cvp.gold b { color: #e80012; }
 .cvbar .cvp.sel { background: #e80012; } .cvbar .cvp.sel em { color: rgba(255,255,255,.8); } .cvbar .cvp.sel b { color: #fff !important; }
 .cvbar .cvp.sel::before, .cvbar .cvp.sel + .cvp::before { display: none; }
-.cvbar:not(.open) .cvp[data-kind="more"] { display: none; }
+.cvbar:not(.open) .cvp[data-kind="more"], .cvbar .cvp[data-kind="off"] { display: none !important; }
+.cvbar .cvp b { overflow: visible !important; text-overflow: clip !important; max-width: none !important; flex: none; }
 .cvmore { flex: none; width: 20px; height: 20px; margin-left: 2px; border: 0; border-radius: 50%; background: #e80012; color: #fff; display: grid; place-items: center; font: 700 14px/1 "Poppins", sans-serif; padding: 0 0 2px; cursor: pointer; animation: cvnudge 2.4s ease-in-out 1.2s 3; }
 .cvbar.open .cvmore { animation: none; font-size: 13px; padding: 0 0 1px; }
 @keyframes cvnudge { 0%, 70%, 100% { transform: translateX(0); box-shadow: 0 0 0 0 rgba(232,0,18,.5); } 80% { transform: translateX(2px); box-shadow: 0 0 0 5px rgba(232,0,18,0); } 90% { transform: translateX(0); } }
@@ -2333,7 +2335,7 @@ function cvData(s) {
 }
 function cvEstimate(d) {   // sales in your grade (nearby grades a little), newer sales weigh more; curated value wins
   { const me = (d.grader + " " + d.grade).toLowerCase(), my = cvNum(d.grade);   // the market: average of the last 5 sales in exactly this grade
-    const same = (d.sales || []).filter((x) => x.usd > 0 && x.x !== "outlier" && !String(x.g).includes("·") && (String(x.g).toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader).toUpperCase()) && cvNum(x.g) === my && !/pristine|black/i.test(x.g) === !/pristine|black/i.test(me)))).sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 5);
+    const same = (d.sales || []).filter((x) => x.usd > 0 && x.x !== "outlier" && !String(x.g).includes("·") && (String(x.g).toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader).toUpperCase()) && cvNum(x.g) === my && !/pristine|black/i.test(x.g) === !/pristine|black/i.test(me)))).sort((a, b) => (a.d < b.d ? 1 : -1)).filter((x, i, arr) => { const t = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(); return !(t(arr[0].d) - t(x.d) > 365 * 864e5); }).slice(0, 5);   // last 5 within 12 months of the newest
     if (same.length) { const v = same.reduce((a, x) => a + x.usd, 0) / same.length; return { t: cvMoney(v), sub: "avg of last " + same.length + (same.length > 1 ? " · " + cvMoney(Math.min(...same.map((x) => x.usd))) + " – " + cvMoney(Math.max(...same.map((x) => x.usd))) : ""), last5: true, n: same.length }; } }
   if (d.market && d.market.text) return { t: d.market.text, sub: d.market.sub || "" };
   const my = cvNum(d.grade), now = Date.now(), yrs = (x) => (now - new Date(String(x.d).length === 7 ? x.d + "-15" : x.d)) / 3.156e10;
@@ -2365,7 +2367,7 @@ function cvBuild() {
     const n = document.createElement("button"); n.type = "button"; n.className = "cvp" + (c.cls ? " " + c.cls : "");
     const short = /^market|^est/i.test(c.k) ? "Market" : /^last/i.test(c.k) ? "Last sale" : /^nearest/i.test(c.k) ? "Nearest sale" : /^pop/i.test(c.k) ? "Pop" : /^history/i.test(c.k) ? "History" : c.k;
     for (const [t, txt] of [["i", c.k], ["b", c.v], ["small", c.s], ["em", short]]) { const e = document.createElement(t); e.textContent = txt; n.append(e); }
-    n.dataset.tab = c.tab; n.dataset.kind = /^Market|^Last|^Nearest/.test(short) ? "main" : "more";
+    n.dataset.tab = c.tab; n.dataset.kind = /^Market/.test(short) ? "main" : /^Last|^Nearest/.test(short) ? (est && c.v === est.t ? "off" : "main") : short === "History" ? "more" : "off";
     n.addEventListener("click", (e) => { e.stopPropagation(); cvTab = cvTab === c.tab ? null : c.tab; cvDetail(); });
     stage.append(n);
     const col = (c.cls || "").includes("gold") ? "#e80012" : c.cls === "live" ? "#e80012" : c.cls === "shop" ? "#111111" : "#e80012";
@@ -2391,7 +2393,7 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
   const est = cvEstimate(d), hd = el("div", "v2hd"), L = el("div"), x = el("button", "v2x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.onclick = () => { cvTab = null; cvDetail(); };
   const top = el("div", "v2top"); top.append(el("span", "v2chip", myG), el("span", "v2cap", est && est.last5 ? "Market" : "Estimate"));
   const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me);
-  const meta = [mineS.length + (mineS.length === 1 ? " sale" : " sales")]; if (mineS.length) meta.push("last " + sd(mineS[0].d)); if (pop) meta.push("pop " + pop[1]);
+  const nUsed = est && est.n ? est.n : mineS.length; const meta = [est && est.last5 && nUsed > 1 ? "avg of last " + nUsed : nUsed + (nUsed === 1 ? " sale" : " sales")]; if (mineS.length) meta.push("last " + sd(mineS[0].d)); if (pop) meta.push("pop " + pop[1]);
   L.append(top, el("div", "v2big", est ? est.t : "—"), el("div", "v2meta", meta.join("  ·  "))); hd.append(L, x); cvDrawer.append(hd);
   // tabs
   const tabs = el("div", "seg2 v2tabs");
@@ -2403,7 +2405,8 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
   const bars = (list, lab) => {
     const max = Math.max(...list.map((q) => q.usd), 1);
     list.forEach((q) => {
-      const r = el(q.url ? "a" : "div", "v2row" + (isMe(q) ? " me" : "") + (lab ? " wide" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
+      const tms = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(), stale = isMe(q) && mineS.length && (tms(mineS[0].d) - tms(q.d) > 365 * 864e5 || mineS.filter((z) => !(tms(mineS[0].d) - tms(z.d) > 365 * 864e5)).indexOf(q) >= 5);
+      const r = el(q.url ? "a" : "div", "v2row" + (isMe(q) && !stale ? " me" : "") + (stale ? " stale" : "") + (lab ? " wide" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
       const mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(6, Math.round(q.usd / max * 100)) + "%"; tr.append(fill);
       mid.append(tr, el("small", "", sd(q.d) + " · " + site(q.v)));
       r.append(el("span", "v2g", lab ? lab(q) : shortG(q.g)), mid, el("b", "", cvMoney(q.usd))); bd.append(r);
@@ -2457,6 +2460,7 @@ function cvPlace() {
   canvas.addEventListener("pointerup", (e) => { if (!t0) return; const tap = performance.now() - t0.t < 320 && Math.hypot(e.clientX - t0.x, e.clientY - t0.y) < 8; t0 = null;
     if (!tap || !cvChips.length) return; cvOn = !cvOn; if (!cvOn) { cvTab = null; cvDetail(); } }); }
 
+document.addEventListener("pointerdown", (e) => { if (cvTab && !cvDrawer.contains(e.target) && !cvBar.contains(e.target)) { cvTab = null; cvDetail(); } }, true);   // tap anywhere outside the details card to close it
 const clock = new THREE.Clock(); let time = 0;
 const ease = (x) => 1 - Math.pow(1 - x, 3);
 function frame() {
