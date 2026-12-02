@@ -236,6 +236,8 @@ body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 .vt small { color: var(--muted); font-size: 11.5px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .vt .val { font: 700 15px Poppins, ui-monospace, monospace; color: var(--gold); }
 .vt .val.none { font: 600 12px Poppins, sans-serif; color: var(--muted); }
+.vt .rm.arm { color: #fff; background: #e80012; border-radius: 99px; padding: 5px 10px; }
+.restore { grid-column: 1 / -1; border: 0; background: none; color: var(--muted); font: 700 13px Poppins, sans-serif; text-decoration: underline; padding: 14px; cursor: pointer; }
 .vt .rm { position: absolute; right: 8px; bottom: 9px; border: 0; background: none; color: var(--muted); font: 700 11.5px Poppins, sans-serif; padding: 4px; cursor: pointer; }
 .vt.active { border-color: rgba(232,0,18,.7); box-shadow: 0 0 22px rgba(232,0,18,.16); }
 .vt.grail { border-color: rgba(232,0,18,.3); background: linear-gradient(170deg, rgba(232,0,18,.12), rgba(255,255,255,.015)); }
@@ -536,7 +538,9 @@ catch (e) { BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", front: "s
 const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
 const GO = new URLSearchParams(location.search).get("go") || "";   // the display case's tab bar: vault, scan, hold
 const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
-if (!VISIT && !OWNER) BUILTIN = BUILTIN.filter((x) => x.grail);   // a friend's phone: their own slabs plus the grail slabs everyone can hold
+if (!VISIT && !OWNER) BUILTIN = BUILTIN.filter((x) => x.grail);
+const HIDDEN_KEY = "cvar.hidden", hiddenIds = () => { try { return JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"); } catch (e) { return []; } };
+if (!VISIT) { const h = hiddenIds(); BUILTIN = BUILTIN.filter((x) => x.grail || !h.includes(x.id)); }   // slabs you removed from your vault on this phone   // a friend's phone: their own slabs plus the grail slabs everyone can hold
 let VISITOR = null;
 if (VISIT) try {
   VISITOR = await (await fetch("social/" + VISIT + ".json", { cache: "no-cache" })).json();
@@ -1012,14 +1016,24 @@ function renderList() {
     if (lv.some((x) => x.type === "Auction" && !/^Sister/.test(x.g))) row.append(el("span", "lvb", "● LIVE")); else if (lv.some((x) => x.type === "Buy now")) row.append(el("span", "lvb shop", "FOR SALE"));
     if (s.id === currentId && !vaultPick) t.append(el("span", "now", "● SHOWING NOW"));
     t.prepend(ph); t.append(el("b", "", s.name), el("small", "", s.sub || (s.autoBack ? "Your slab · back auto-made" : "Your slab")), row);
-    if (!s.builtin) { const rm = el("button", "rm", "Remove"); rm.type = "button";
-      rm.addEventListener("click", async (e) => { e.stopPropagation(); await store.del(s.id).catch(() => {}); slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id) selectSlab(slabs[0].id); else renderList(); toast("Removed"); });
+    if (!s.grail && !VISITOR && !vaultPick) { const rm = el("button", "rm", "Remove"); rm.type = "button"; let armed = 0;
+      rm.addEventListener("click", async (e) => {
+        e.stopPropagation();
+        if (Date.now() - armed > 3000) { armed = Date.now(); rm.textContent = "Tap again to remove"; rm.classList.add("arm"); setTimeout(() => { if (rm.isConnected && Date.now() - armed >= 3000) { rm.textContent = "Remove"; rm.classList.remove("arm"); } }, 3100); return; }
+        if (s.builtin) { try { localStorage.setItem(HIDDEN_KEY, JSON.stringify([...new Set([...hiddenIds(), s.id])])); } catch (x) {} }
+        else await store.del(s.id).catch(() => {});
+        slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id && slabs[0]) selectSlab(slabs[0].id); else renderList(); toast("Removed from your vault");
+      });
       t.append(rm); }
     const pick = () => { if (t._dragged) { t._dragged = false; return; } if (vaultPick) { selectSlab(s.id); closeSheets(); foundReal(s, "picked"); } else openShowcase(s); };
     t.dataset.id = s.id; if (!vaultPick && !VISITOR) holdToMove(t, grid, g ? "grail" : "mine");
     t.addEventListener("click", pick); t.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
     grid.append(t);
   });
+  if (!g && !VISITOR && !vaultPick && hiddenIds().length) {
+    const r = el("button", "restore", "Restore " + hiddenIds().length + " removed slab" + (hiddenIds().length === 1 ? "" : "s")); r.type = "button";
+    r.addEventListener("click", () => { try { localStorage.removeItem(HIDDEN_KEY); } catch (e) {} location.reload(); }); grid.append(r);
+  }
   if (!g) { const ad = el("button", "vt add"); ad.type = "button"; ad.append(el("span", "", "+"), el("div", "", "Add a slab")); ad.addEventListener("click", () => openAdd()); grid.append(ad); }
 }
 $("vtMine").addEventListener("click", () => { vaultTab = "mine"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });

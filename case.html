@@ -3117,7 +3117,9 @@ async function connect() {
     const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");   // Codebase / Code Red: someone else's case
     const visitor = VISIT ? await (await fetch("social/" + VISIT + ".json", { cache: "no-cache" })).json() : null;
     const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
-    const list = !visitor && !OWNER ? [] : visitor ? visitor.slabs.map((x) => ({ ...x, grail: false, info: { ...(x.info || {}), story: x.story ? [["“" + x.story.title + "”", x.story.text], ...((x.info || {}).story || [])] : (x.info || {}).story } })) : await (await fetch("slabs.json", { cache: "no-cache" })).json();
+    const HID = (() => { try { return JSON.parse(localStorage.getItem("cvar.hidden") || "[]"); } catch (e) { return []; } })();
+    const list0 = !visitor && !OWNER ? [] : visitor ? visitor.slabs.map((x) => ({ ...x, grail: false, info: { ...(x.info || {}), story: x.story ? [["“" + x.story.title + "”", x.story.text], ...((x.info || {}).story || [])] : (x.info || {}).story } })) : await (await fetch("slabs.json", { cache: "no-cache" })).json();
+    const list = visitor ? list0 : list0.filter((x) => !HID.includes(x.id));   // slabs removed from the vault on this phone
     window.__visitor = visitor;
     if (visitor) { const h = document.querySelector(".brand h1"); h.textContent = "@" + visitor.code; h.style.textTransform = "none"; const bk = document.querySelector(".brand .home-btn"); bk.href = "hub.html#@" + visitor.code; bk.setAttribute("aria-label", "Back to @" + visitor.code); }
     userSlabs = list.filter((x) => !x.grail).map((x) => {

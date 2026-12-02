@@ -719,7 +719,7 @@ Promise.all([
     let own = false; try { own = localStorage.getItem("cv.owner") === "1"; } catch (e) {}
     const added = await new Promise((res) => { try { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" });
       r.onsuccess = () => { try { const q = r.result.transaction("slabs", "readonly").objectStore("slabs").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); } catch (e) { res([]); } }; r.onerror = () => res([]); } catch (e) { res([]); } });
-    MINE = [...(own ? j.filter((s) => !s.grail) : []), ...added.map((x) => ({ id: x.id, name: x.name || "My slab", front: x.front ? URL.createObjectURL(x.front) : "", info: x.info || {} }))];
+    MINE = [...(own ? j.filter((s) => !s.grail && !JSON.parse(localStorage.getItem("cvar.hidden") || "[]").includes(s.id)) : []), ...added.map((x) => ({ id: x.id, name: x.name || "My slab", front: x.front ? URL.createObjectURL(x.front) : "", info: x.info || {} }))];
   }).catch(() => {}),
 ]).then(render).catch(() => { $("main").append(el("div", "empty", "Couldn't load. Check your connection.")); });
 })();
