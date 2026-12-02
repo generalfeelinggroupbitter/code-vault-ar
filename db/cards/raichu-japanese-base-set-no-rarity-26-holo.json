@@ -1,0 +1,94 @@
+{
+ "id": "raichu-japanese-base-set-no-rarity-26-holo",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Raichu #026 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "RAICHU",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 5",
+   "usd": 1380,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 4.5",
+   "usd": 492,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 8",
+   "usd": 2010,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 9",
+   "usd": 4499.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-06",
+   "g": "PSA 7",
+   "usd": 434.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-19",
+   "g": "PSA 9",
+   "usd": 2800,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-14",
+   "g": "PSA 8",
+   "usd": 665,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 6",
+  "PSA 10",
+  "Raw"
+ ],
+ "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
+ "sources": [
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

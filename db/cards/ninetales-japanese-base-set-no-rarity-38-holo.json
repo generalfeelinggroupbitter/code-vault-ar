@@ -1,0 +1,79 @@
+{
+ "id": "ninetales-japanese-base-set-no-rarity-38-holo",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Ninetales #038 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "NINETALES",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 8",
+   "usd": 6000,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 5160,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 4800,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 8",
+   "usd": 508.33,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 5",
+  "PSA 6",
+  "PSA 7",
+  "PSA 9",
+  "PSA 10",
+  "Raw"
+ ],
+ "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
+ "sources": [
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

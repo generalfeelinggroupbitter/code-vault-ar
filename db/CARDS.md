@@ -1,8 +1,343 @@
 # Code Vault comps database
 
-610 cards, 3980 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+672 cards, 4336 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
+
+## 1996 Pokémon Japanese Base Set Alakazam #065 Holo
+`alakazam-japanese-base-set-65-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 2 sales, newest 2026-11-16 at $210
+- **PSA 8**: 1 sale, newest 2026-11-30 at $94
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $74
+- **CGC 7**: 1 sale, newest 2026-11-09 at $26
+- Raw: *none found*
+- **CGC 4**: 1 sale, newest 2026-11-30 at $20
+- **CGC 6.5**: 2 sales, newest 2026-11-30 at $30
+- **CGC 7.5**: 1 sale, newest 2026-11-23 at $46
+- **CGC Authentic**: 1 sale, newest 2026-11-28 at $108
+
+## 1996 Pokémon Japanese Base Set Blastoise #009 Holo
+`blastoise-japanese-base-set-9-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 6 sales, newest 2026-11-30 at $3,840
+- **PSA 9**: 5 sales, newest 2026-11-23 at $360
+- **PSA 8**: 3 sales, newest 2026-11-16 at $228
+- **PSA 7**: 1 sale, newest 2026-11-16 at $180
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- **PSA 3**: 2 sales, newest 2026-11-13 at $99
+- **PSA 2**: 1 sale, newest 2026-11-26 at $99
+- PSA 1: *none found*
+- **CGC 10**: 1 sale, newest 2026-11-09 at $1,200
+- **CGC 7**: 1 sale, newest 2026-11-30 at $120
+- **BGS 8.5**: 1 sale, newest 2026-04-10 at $262
+- **Raw**: 2 sales, newest 2026-11-30 at $108
+- **CGC 2.5**: 1 sale, newest 2026-11-05 at $48
+- **CGC 5.5**: 2 sales, newest 2026-11-16 at $74
+- **CGC 6**: 1 sale, newest 2026-11-20 at $80
+- **CGC 7.5**: 1 sale, newest 2026-12-03 at $194
+- **CGC Authentic**: 1 sale, newest 2026-11-16 at $55
+- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $5,760
+
+## 1996 Pokémon Japanese Base Set Chansey #113 Holo
+`chansey-japanese-base-set-113-holo` · checked 2026-12-03 · Alt, Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-16 at $240
+- **PSA 8**: 1 sale, newest 2026-11-08 at $150
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2026-12-02 at $72
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $91
+- Raw: *none found*
+- **CGC 5.5**: 1 sale, newest 2026-11-30 at $20
+
+## 1996 Pokémon Japanese Base Set Charizard #006 Holo
+`charizard-japanese-base-set-6-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+
+- **PSA 10**: 8 sales, newest 2026-11-30 at $30,600
+- **PSA 9**: 8 sales, newest 2026-11-29 at $1,750
+- **PSA 8**: 6 sales, newest 2026-11-16 at $1,140
+- **PSA 7**: 8 sales, newest 2026-11-10 at $690
+- **PSA 6**: 4 sales, newest 2026-11-30 at $450
+- **PSA 5**: 3 sales, newest 2026-11-29 at $420
+- **PSA 4**: 1 sale, newest 2025-05-04 at $148
+- **PSA 3**: 2 sales, newest 2026-11-23 at $312
+- **PSA 2**: 1 sale, newest 2026-11-29 at $212
+- **PSA 1**: 2 sales, newest 2025-10-13 at $189
+- **CGC 10**: 1 sale, newest 2026-11-02 at $5,400
+- **CGC 9**: 2 sales, newest 2026-12-02 at $1,450
+- **CGC 7**: 1 sale, newest 2026-12-02 at $560
+- **BGS 9.5**: 2 sales, newest 2026-11-29 at $9,760
+- **Raw**: 4 sales, newest 2026-12-02 at $756
+- **CGC 4.5**: 1 sale, newest 2026-11-23 at $276
+- **CGC 6**: 1 sale, newest 2026-11-23 at $312
+
+## 1996 Pokémon Japanese Base Set Clefairy #035 Holo
+`clefairy-japanese-base-set-35-holo` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-16 at $180
+- **PSA 8**: 1 sale, newest 2026-11-08 at $188
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8.5**: 2 sales, newest 2026-11-23 at $49
+- **CGC 7**: 2 sales, newest 2026-11-30 at $23
+- Raw: *none found*
+- **CGC 5.5**: 1 sale, newest 2026-11-16 at $23
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $50
+
+## 1996 Pokémon Japanese Base Set Gyarados #130 Holo
+`gyarados-japanese-base-set-130-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $2,070
+- PSA 9: *none found*
+- **PSA 8**: 2 sales, newest 2026-11-09 at $126
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2026-11-23 at $72
+- **CGC 9.5**: 1 sale, newest 2026-11-30 at $186
+- **CGC 7**: 2 sales, newest 2026-11-09 at $35
+- Raw: *none found*
+- **CGC 2**: 1 sale, newest 2026-11-07 at $24
+- **CGC 5**: 1 sale, newest 2026-11-09 at $20
+- **CGC 6.5**: 1 sale, newest 2026-11-09 at $25
+- **CGC 7.5**: 2 sales, newest 2026-11-23 at $49
+
+## 1996 Pokémon Japanese Base Set Hitmonchan #107 Holo
+`hitmonchan-japanese-base-set-107-holo` · checked 2026-12-03 · Alt, Fanatics Collect
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $1,920
+- **PSA 9**: 2 sales, newest 2026-11-29 at $91
+- PSA 8: *none found*
+- **PSA 7**: 1 sale, newest 2026-11-23 at $41
+- **PSA 6**: 1 sale, newest 2026-11-30 at $31
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8**: 1 sale, newest 2026-11-23 at $49
+- Raw: *none found*
+- **CGC 5.5**: 1 sale, newest 2026-11-30 at $20
+- **CGC 6**: 1 sale, newest 2026-11-09 at $40
+
+## 1996 Pokémon Japanese Base Set Machamp #068 Holo
+`machamp-japanese-base-set-68-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2025-10-02 at $475
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-30 at $74
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 10**: 1 sale, newest 2026-11-16 at $300
+- **CGC 9**: 2 sales, newest 2026-11-30 at $65
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $58
+- **CGC 7**: 1 sale, newest 2026-12-01 at $24
+- Raw: *none found*
+- **CGC 4.5**: 1 sale, newest 2026-11-16 at $20
+- **CGC 5.5**: 1 sale, newest 2026-11-09 at $24
+- **CGC 6.5**: 2 sales, newest 2026-11-30 at $12
+
+## 1996 Pokémon Japanese Base Set Magneton #082 Holo
+`magneton-japanese-base-set-82-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $1,050
+- **PSA 9**: 1 sale, newest 2026-11-16 at $110
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 10**: 1 sale, newest 2026-11-11 at $325
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $46
+- **CGC 7**: 1 sale, newest 2026-11-30 at $24
+- Raw: *none found*
+- **CGC 5**: 1 sale, newest 2026-11-09 at $13
+- **CGC 5.5**: 1 sale, newest 2026-11-30 at $12
+- **CGC 6**: 1 sale, newest 2026-11-23 at $23
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $14
+- **CGC 7.5**: 2 sales, newest 2026-11-09 at $20
+
+## 1996 Pokémon Japanese Base Set Mewtwo #150 Holo
+`mewtwo-japanese-base-set-150-holo` · checked 2026-12-03 · Alt, Fanatics Collect
+
+- **PSA 10**: 2 sales, newest 2026-11-16 at $3,720
+- **PSA 9**: 2 sales, newest 2026-11-30 at $470
+- **PSA 8**: 1 sale, newest 2026-11-30 at $180
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2026-11-28 at $70
+- **PSA 5**: 1 sale, newest 2026-11-16 at $91
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8**: 1 sale, newest 2026-11-30 at $152
+- **BGS 8.5**: 1 sale, newest 2026-11-23 at $126
+- Raw: *none found*
+- **CGC 3.5**: 1 sale, newest 2026-11-09 at $47
+- **CGC 6**: 1 sale, newest 2026-11-09 at $53
+
+## 1996 Pokémon Japanese Base Set Nidoking #034 Holo
+`nidoking-japanese-base-set-34-holo` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- **PSA 7**: 2 sales, newest 2026-11-15 at $75
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 9**: 1 sale, newest 2026-11-23 at $86
+- **CGC 8**: 1 sale, newest 2026-11-30 at $32
+- Raw: *none found*
+- **CGC 5.5**: 1 sale, newest 2026-11-30 at $17
+- **CGC 6**: 1 sale, newest 2026-11-09 at $25
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $24
+
+## 1996 Pokémon Japanese Base Set Ninetales #038 Holo
+`ninetales-japanese-base-set-38-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-11-09 at $1,320
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-30 at $77
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2026-12-02 at $40
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8**: 1 sale, newest 2026-11-23 at $79
+- Raw: *none found*
+- **CGC 2.5**: 1 sale, newest 2026-11-09 at $19
+- **CGC 3.5**: 1 sale, newest 2026-11-16 at $32
+- **CGC 5.5**: 1 sale, newest 2026-11-09 at $40
+- **CGC Authentic**: 1 sale, newest 2026-11-04 at $78
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Alakazam #065 Holo
+`alakazam-japanese-base-set-no-rarity-65-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-30 at $3,840
+- **PSA 7**: 2 sales, newest 2026-09-27 at $1,494
+- **PSA 6**: 1 sale, newest 2026-12-01 at $725
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2025-06-24 at $150
+- **Raw**: 1 sale, newest 2025-08-16 at $295
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Beedrill #015
+`beedrill-japanese-base-set-no-rarity-15` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-02 at $2,280
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Blastoise #009 Holo
+`blastoise-japanese-base-set-no-rarity-9-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-09 at $9,300
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2026-09-26 at $1,717
+- **PSA 5**: 2 sales, newest 2026-11-02 at $2,880
+- **PSA 4**: 1 sale, newest 2025-06-28 at $300
+- PSA 3: *none found*
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2025-09-07 at $400
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Caterpie #010
+`caterpie-japanese-base-set-no-rarity-10` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-23 at $504
+- **PSA 8**: 1 sale, newest 2026-11-12 at $248
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Chansey #113 Holo
+`chansey-japanese-base-set-no-rarity-113-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2025-11-12 at $2,500
+- **PSA 8**: 2 sales, newest 2026-10-12 at $4,400
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- **PSA 4**: 2 sales, newest 2026-11-23 at $600
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Charizard #006 Holo
+`charizard-japanese-base-set-no-rarity-6-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-23 at $156,000
+- PSA 8: *none found*
+- **PSA 7**: 2 sales, newest 2026-11-23 at $36,000
+- PSA 6: *none found*
+- **PSA 5**: 2 sales, newest 2026-11-16 at $17,400
+- PSA 4: *none found*
+- PSA 3: *none found*
+- **PSA 2**: 1 sale, newest 2026-11-16 at $9,900
+- **PSA 1**: 2 sales, newest 2026-12-02 at $6,000
+- Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charizard #6 Holo
 `charizard-japanese-base-set-no-rarity-6` · checked 2026-12-03 · eBay (3-year)
@@ -13,6 +348,693 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 3 sales, newest 2026-10-28 at $10,500
 - **PSA 2**: 4 sales, newest 2026-11-29 at $5,850
 - **PSA 1**: 8 sales, newest 2026-08-12 at $3,400
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Charmander #004
+`charmander-japanese-base-set-no-rarity-4` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2026-11-02 at $216
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Clefairy #035 Holo
+`clefairy-japanese-base-set-no-rarity-35-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 2 sales, newest 2026-11-02 at $13,200
+- **PSA 8**: 2 sales, newest 2026-11-23 at $3,000
+- **PSA 7**: 1 sale, newest 2026-08-20 at $600
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Double Colorless Energy
+`doublecolorlessenergy-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-02 at $930
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Dragonair #148
+`dragonair-japanese-base-set-no-rarity-148` · checked 2026-12-03 · eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-03-01 at $1,037
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Drowzee #096
+`drowzee-japanese-base-set-no-rarity-96` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2025-11-21 at $829
+- **PSA 9**: 1 sale, newest 2026-11-23 at $930
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 9**: 1 sale, newest 2026-11-12 at $279
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Electabuzz #125
+`electabuzz-japanese-base-set-no-rarity-125` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8**: 1 sale, newest 2026-11-23 at $162
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Electrode #101
+`electrode-japanese-base-set-no-rarity-101` · checked 2026-12-03 · eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2026-09-27 at $250
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Fire Energy
+`fireenergy-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 10**: 1 sale, newest 2026-11-11 at $69
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Gust of Wind
+`gustofwind-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-02 at $2,760
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Gyarados #130 Holo
+`gyarados-japanese-base-set-no-rarity-130-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2025-09-07 at $900
+- **PSA 7**: 1 sale, newest 2026-02-01 at $575
+- PSA 6: *none found*
+- PSA 5: *none found*
+- **PSA 4**: 1 sale, newest 2026-11-30 at $504
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+- **BGS 7.5**: 1 sale, newest 2026-11-16 at $2,250
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Hitmonchan #107 Holo
+`hitmonchan-japanese-base-set-no-rarity-107-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-03-03 at $2,750
+- **PSA 8**: 2 sales, newest 2026-11-02 at $4,200
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+- **CGC 3.5**: 1 sale, newest 2026-11-09 at $480
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Ivysaur #002
+`ivysaur-japanese-base-set-no-rarity-2` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-02 at $420
+- **PSA 7**: 1 sale, newest 2026-11-12 at $402
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 9**: 1 sale, newest 2026-11-28 at $250
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Kadabra #064
+`kadabra-japanese-base-set-no-rarity-64` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- **PSA 5**: 1 sale, newest 2026-11-18 at $175
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Lightning Energy
+`lightningenergy-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+- **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $260
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Machamp #068 Holo
+`machamp-japanese-base-set-no-rarity-68-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 2 sales, newest 2026-11-23 at $7,500
+- **PSA 8**: 3 sales, newest 2026-11-30 at $1,680
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- **PSA 3**: 1 sale, newest 2026-11-30 at $276
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Magikarp #129
+`magikarp-japanese-base-set-no-rarity-129` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-09 at $720
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Magnemite #081
+`magnemite-japanese-base-set-no-rarity-81` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-12 at $218
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Magneton #082 Holo
+`magneton-japanese-base-set-no-rarity-82-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-30 at $4,920
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- **PSA 5**: 1 sale, newest 2025-09-03 at $150
+- **PSA 4**: 1 sale, newest 2025-09-07 at $100
+- **PSA 3**: 1 sale, newest 2025-12-19 at $118
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2026-11-26 at $450
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Mewtwo #150 Holo
+`mewtwo-japanese-base-set-no-rarity-150-holo` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-16 at $8,400
+- **PSA 7**: 1 sale, newest 2026-11-23 at $3,480
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Nidoking #034 Holo
+`nidoking-japanese-base-set-no-rarity-34-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 2 sales, newest 2026-11-23 at $2,520
+- PSA 7: *none found*
+- PSA 6: *none found*
+- **PSA 5**: 1 sale, newest 2026-05-24 at $350
+- PSA 4: *none found*
+- **PSA 3**: 1 sale, newest 2026-11-23 at $372
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Nidoran ♂ #032
+`nidoran-japanese-base-set-no-rarity-32` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2025-10-03 at $525
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8**: 1 sale, newest 2026-11-16 at $156
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Ninetales #038 Holo
+`ninetales-japanese-base-set-no-rarity-38-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 4 sales, newest 2026-11-16 at $6,000
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Onix #095
+`onix-japanese-base-set-no-rarity-95` · checked 2026-12-03 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $3,960
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Pidgey #016
+`pidgey-japanese-base-set-no-rarity-16` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-12 at $285
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Pikachu #025
+`pikachu-japanese-base-set-no-rarity-25` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-11-02 at $132,000
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2024-10-24 at $128
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol PlusPower
+`pluspower-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-12 at $399
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Pokémon Trader
+`pokemontrader-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-09 at $2,040
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 9**: 1 sale, newest 2026-11-13 at $1,000
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwrath #062 Holo
+`poliwrath-japanese-base-set-no-rarity-62-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 2 sales, newest 2026-11-09 at $3,000
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- **PSA 4**: 1 sale, newest 2026-11-23 at $456
+- PSA 3: *none found*
+- **PSA 2**: 1 sale, newest 2026-11-30 at $288
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Ponyta #077
+`ponyta-japanese-base-set-no-rarity-77` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- **PSA 7**: 1 sale, newest 2026-11-02 at $86
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Raichu #026 Holo
+`raichu-japanese-base-set-no-rarity-26-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 2 sales, newest 2026-04-27 at $4,500
+- **PSA 8**: 1 sale, newest 2025-09-14 at $665
+- **PSA 7**: 1 sale, newest 2026-01-06 at $435
+- PSA 6: *none found*
+- **PSA 5**: 1 sale, newest 2026-11-16 at $1,380
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8**: 1 sale, newest 2026-11-02 at $2,010
+- Raw: *none found*
+- **CGC 4.5**: 1 sale, newest 2026-11-09 at $492
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Rattata #019
+`rattata-japanese-base-set-no-rarity-19` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 9**: 1 sale, newest 2026-11-02 at $222
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Revive
+`revive-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-02 at $5,160
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Squirtle #007
+`squirtle-japanese-base-set-no-rarity-7` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $27,600
+- **PSA 9**: 2 sales, newest 2026-11-09 at $1,770
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+- **CGC 7.5**: 1 sale, newest 2026-11-03 at $395
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Switch
+`switch-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-09 at $1,980
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Tangela #114
+`tangela-japanese-base-set-no-rarity-114` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-02 at $360
+- **PSA 8**: 1 sale, newest 2026-11-12 at $199
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Venusaur #003 Holo
+`venusaur-japanese-base-set-no-rarity-3-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- **PSA 9**: 1 sale, newest 2026-11-02 at $21,000
+- PSA 8: *none found*
+- **PSA 7**: 1 sale, newest 2026-07-05 at $1,617
+- PSA 6: *none found*
+- **PSA 5**: 1 sale, newest 2025-02-09 at $200
+- **PSA 4**: 1 sale, newest 2026-11-02 at $1,140
+- **PSA 3**: 1 sale, newest 2025-08-07 at $250
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **BGS 8**: 1 sale, newest 2026-11-16 at $5,760
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Voltorb #100
+`voltorb-japanese-base-set-no-rarity-100` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2026-11-02 at $50
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Wartortle #008
+`wartortle-japanese-base-set-no-rarity-8` · checked 2026-12-03 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $18,600
+- **PSA 9**: 1 sale, newest 2026-11-02 at $900
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+- **CGC 6.5**: 1 sale, newest 2026-11-09 at $108
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Weedle #013
+`weedle-japanese-base-set-no-rarity-13` · checked 2026-12-03 · Fanatics Collect
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-03 at $133
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Zapdos #145 Holo
+`zapdos-japanese-base-set-no-rarity-145-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year)
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- **PSA 8**: 2 sales, newest 2026-11-02 at $4,680
+- PSA 7: *none found*
+- PSA 6: *none found*
+- **PSA 5**: 1 sale, newest 2025-09-13 at $325
+- PSA 4: *none found*
+- **PSA 3**: 1 sale, newest 2026-11-30 at $288
+- PSA 2: *none found*
+- PSA 1: *none found*
+- Raw: *none found*
+
+## 1996 Pokémon Japanese Base Set Poliwrath #062 Holo
+`poliwrath-japanese-base-set-62-holo` · checked 2026-12-03 · Alt, Fanatics Collect
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $800
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-30 at $65
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2026-11-13 at $100
+- Raw: *none found*
+- **CGC 6.5**: 4 sales, newest 2026-11-23 at $25
+
+## 1996 Pokémon Japanese Base Set Raichu #026 Holo
+`raichu-japanese-base-set-26-holo` · checked 2026-12-03 · Alt, Fanatics Collect
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $1,710
+- **PSA 9**: 1 sale, newest 2026-11-16 at $264
+- PSA 8: *none found*
+- **PSA 7**: 1 sale, newest 2026-11-30 at $62
+- PSA 6: *none found*
+- PSA 5: *none found*
+- **PSA 4**: 1 sale, newest 2026-11-30 at $39
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8**: 1 sale, newest 2026-11-30 at $65
+- Raw: *none found*
+- **BGS 7**: 1 sale, newest 2026-11-30 at $35
+
+## 1996 Pokémon Japanese Base Set Venusaur #003 Holo
+`venusaur-japanese-base-set-3-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 8 sales, newest 2026-11-30 at $3,120
+- **PSA 9**: 5 sales, newest 2026-11-25 at $549
+- **PSA 8**: 2 sales, newest 2026-11-23 at $190
+- **PSA 7**: 1 sale, newest 2026-11-12 at $182
+- PSA 6: *none found*
+- PSA 5: *none found*
+- **PSA 4**: 2 sales, newest 2026-11-19 at $85
+- PSA 3: *none found*
+- **PSA 2**: 2 sales, newest 2026-11-29 at $50
+- **PSA 1**: 1 sale, newest 2026-11-30 at $77
+- **CGC 10**: 1 sale, newest 2026-11-11 at $900
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $132
+- **CGC 7**: 1 sale, newest 2026-11-16 at $106
+- **Raw**: 1 sale, newest 2026-11-29 at $80
+- **CGC 3.5**: 1 sale, newest 2026-11-05 at $44
+- **CGC 5**: 1 sale, newest 2026-11-09 at $46
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $134
+- **CGC Authentic**: 1 sale, newest 2026-11-16 at $55
+
+## 1996 Pokémon Japanese Base Set Zapdos #145 Holo
+`zapdos-japanese-base-set-145-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2025-02-19 at $275
+- PSA 9: *none found*
+- **PSA 8**: 1 sale, newest 2026-11-09 at $145
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **Raw**: 1 sale, newest 2026-11-29 at $51
+- **CGC 3**: 1 sale, newest 2026-11-30 at $26
+- **CGC 4**: 1 sale, newest 2026-11-19 at $56
 
 ## 1998 Pokémon Japanese CoroCoro Comics Illustrator Pikachu Promo
 `pikachu-illustrator-1998-corocoro-promo` · checked 2026-12-03 · Alt, Fanatics, Goldin, Heritage, Online auction, PWCC

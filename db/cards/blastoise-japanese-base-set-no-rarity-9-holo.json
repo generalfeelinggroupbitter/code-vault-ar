@@ -1,0 +1,87 @@
+{
+ "id": "blastoise-japanese-base-set-no-rarity-9-holo",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Blastoise #009 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "BLASTOISE",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 9300,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 5",
+   "usd": 2880,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 6",
+   "usd": 1716.66,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-07",
+   "g": "PSA 1",
+   "usd": 399.81,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-28",
+   "g": "PSA 4",
+   "usd": 300,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-01",
+   "g": "PSA 5",
+   "usd": 270,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [
+  "PSA 2",
+  "PSA 3",
+  "PSA 7",
+  "PSA 9",
+  "PSA 10",
+  "Raw"
+ ],
+ "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
+ "sources": [
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "caterpie-japanese-base-set-no-rarity-10",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Caterpie #010",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "CATERPIE",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 504,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 8",
+   "usd": 248,
+   "v": "Fanatics Collect (buy now)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 5",
+  "PSA 6",
+  "PSA 7",
+  "PSA 10",
+  "Raw"
+ ],
+ "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

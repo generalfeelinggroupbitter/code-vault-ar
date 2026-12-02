@@ -1,0 +1,87 @@
+{
+ "id": "venusaur-japanese-base-set-no-rarity-3-holo",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Venusaur #003 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "VENUSAUR",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "BGS 8",
+   "usd": 5760,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 21000,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 4",
+   "usd": 1140,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "PSA 7",
+   "usd": 1616.66,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-07",
+   "g": "PSA 3",
+   "usd": 249.81,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-09",
+   "g": "PSA 5",
+   "usd": 199.95,
+   "v": "eBay (auction, 1 bid)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 6",
+  "PSA 8",
+  "PSA 10",
+  "Raw"
+ ],
+ "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
+ "sources": [
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

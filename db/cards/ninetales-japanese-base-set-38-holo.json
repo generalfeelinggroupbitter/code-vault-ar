@@ -1,0 +1,110 @@
+{
+ "id": "ninetales-japanese-base-set-38-holo",
+ "name": "1996 Pokémon Japanese Base Set Ninetales #038 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "NINETALES",
+  "JAPANESE",
+  "HOLO",
+  "1996"
+ ],
+ "not": [
+  "NO RARITY",
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 6",
+   "usd": 40,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 76.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8",
+   "usd": 79.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 3.5",
+   "usd": 32.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 2.5",
+   "usd": 19,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 5.5",
+   "usd": 40,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 1320,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "CGC Authentic",
+   "usd": 78,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2025-07-05",
+   "g": "PSA 10",
+   "usd": 299.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 5",
+  "PSA 7",
+  "PSA 9",
+  "Raw"
+ ],
+ "note": "Rarity Symbol version. The No Rarity Symbol first print is a different card that sells for many times more.",
+ "sources": [
+  "Alt",
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}
