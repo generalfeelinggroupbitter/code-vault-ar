@@ -443,6 +443,40 @@ html.direct .directload { display: grid; }
 /* the vault: My Vault and Scans only (the grail slabs are still there to hold when your vault is empty) */
 #vtGrail { display: none !important; }
 .vtabs { grid-template-columns: 1fr 1fr !important; }
+
+/* details card v2 (matches the display case) */
+.info.v2 { --c: #e80012; display: flex; flex-direction: column; background: rgba(17,17,17,.8) !important; -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); color: #fff; border: 0 !important; border-radius: 22px !important; padding: 16px 16px 12px !important; box-shadow: 0 16px 44px rgba(0,0,0,.35) !important; font-family: Poppins, sans-serif; max-height: 56svh; }
+.info.v2::before { display: none; }
+.info.v2 .v2hd { display: flex; justify-content: space-between; align-items: flex-start; border: 0; padding: 0; }
+.info.v2 .v2top { display: flex; align-items: center; gap: 8px; }
+.info.v2 .v2chip { background: #e80012; color: #fff; border-radius: 7px; padding: 4px 8px; font: 800 11px/1 Poppins, sans-serif; }
+.info.v2 .v2cap { font: 700 10px Poppins, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #8a8d93; }
+.info.v2 .v2big { font: 900 36px/1 Poppins, sans-serif; letter-spacing: -.03em; color: #fff; margin: 8px 0 4px; }
+.info.v2 .v2meta { font: 600 11px Poppins, sans-serif; color: #8a8d93; }
+.info.v2 .v2name { font: 600 11.5px/1.35 Poppins, sans-serif; color: #c9cbd0; margin-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.info.v2 .v2x { all: unset; flex: none; cursor: pointer; width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.12); color: #fff; display: grid; place-items: center; font: 700 12px Poppins, sans-serif; }
+.info.v2 .v2tabs { display: flex; gap: 18px; margin: 12px 0 8px; border-bottom: 1px solid rgba(255,255,255,.12); }
+.info.v2 .v2tabs button { all: unset; cursor: pointer; padding: 0 0 8px; margin-bottom: -1px; font: 700 12.5px Poppins, sans-serif; color: #6f7278; border-bottom: 2px solid transparent; }
+.info.v2 .v2tabs button[aria-pressed="true"] { color: #fff; border-bottom-color: #e80012; }
+.info.v2 .bd { overflow-y: auto; min-height: 0; flex: 1; } .info.v2 > * { flex-shrink: 0; } .info.v2 > .bd { flex-shrink: 1; }
+.info.v2 .v2row.stale { opacity: .5; } .info.v2 .v2row.stale .v2g, .info.v2 .v2row.stale b { color: #c9cbd0; }
+.info.v2 .v2row { display: grid; grid-template-columns: 62px 1fr auto; align-items: center; gap: 10px; padding: 8px 0; text-decoration: none; color: inherit; }
+.info.v2 .v2row.wide { grid-template-columns: 108px 1fr auto; } .info.v2 .v2row.slim { padding: 6px 0; }
+.info.v2 .v2g { font: 800 12px Poppins, sans-serif; color: #c9cbd0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.info.v2 .v2mid { display: grid; gap: 4px; min-width: 0; }
+.info.v2 .v2track { height: 6px; border-radius: 6px; background: rgba(255,255,255,.1); overflow: hidden; } .info.v2 .v2row.slim .v2track { height: 8px; }
+.info.v2 .v2track i { display: block; height: 100%; border-radius: 6px; background: #9a9da3; min-width: 8px; }
+.info.v2 .v2mid small { font: 500 10px Poppins, sans-serif; color: #6f7278; white-space: nowrap; }
+.info.v2 .v2row b { font: 800 14px Poppins, sans-serif; color: #fff; min-width: 54px; text-align: right; }
+.info.v2 .v2row.me .v2g, .info.v2 .v2row.me b { color: #ff4d5a; } .info.v2 .v2row.me .v2track i { background: #e80012; }
+.info.v2 .v2tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 8px; margin: 4px 0 10px; }
+.info.v2 .v2tile { background: rgba(255,255,255,.08); border-radius: 12px; padding: 9px 11px; display: grid; gap: 2px; min-width: 0; } .info.v2 .v2tile b { font: 800 14px/1.1 Poppins, sans-serif; color: #fff; overflow: hidden; text-overflow: ellipsis; } .info.v2 .v2tile small { font: 600 10px Poppins, sans-serif; color: #9a9da3; text-transform: uppercase; letter-spacing: .06em; }
+.info.v2 .v2sh { font: 700 10px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #8a8d93; margin: 4px 0 2px; }
+.info.v2 .v2none { font: 600 12px Poppins, sans-serif; color: #8a8d93; padding: 6px 0 2px; }
+.info.v2 .v2story { padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.1); } .info.v2 .v2story:last-child { border-bottom: 0; }
+.info.v2 .v2story span { font: 800 10px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #ff4d5a; } .info.v2 .v2story p { margin: 3px 0 0; font: 500 12.5px/1.45 Poppins, sans-serif; color: #d6d8dc; }
+.info.v2 .v2btn { display: block; width: 100%; box-sizing: border-box; margin-top: 8px; border: 0; border-radius: 99px; padding: 11px; background: #e80012; color: #fff; text-align: center; text-decoration: none; font: 800 13px Poppins, sans-serif; cursor: pointer; }
+.info.v2 .v2btn.ghost { background: rgba(255,255,255,.1); }
 </style>
 </head>
 <body>
@@ -1909,77 +1943,59 @@ function closeness(g, data) {
   if (isNaN(a) || isNaN(b)) return same ? 5 : 6;
   return Math.abs(a - b) + (same ? 0 : 0.5);
 }
-function drawDetail() {
+function drawDetail() {   // the details card: dark glass, the number first, price bars by grade, few words (same design as the display case)
   if (!infoTab || !infoData) { info.hidden = true; return; }
-  const s = infoSlab, { data, live } = infoData, me = (data.grader + " " + data.grade).toLowerCase(), sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
-  info.hidden = false; info.textContent = "";
-  const hd = el("div", "hd"), sc = el("div", "scan"); sc.append(el("i"), el("span", "", live ? "Live market link" : "Slab scan"));
-  const x = el("button", "x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => { infoTab = null; drawDetail(); });
-  const meta = el("div", "meta"); meta.append(el("span", "badge", (data.grader + " " + data.grade).trim() || "Slab")); if (data.cert) meta.append(el("span", "", "CERT " + data.cert));
-  hd.append(sc, x, el("h3", "", s.name), meta); info.append(hd);
-  const lv = liveNow(data), tabs = el("div", "tabs" + (lv.length ? " four" : ""));
-  [["value", "Value"], ["history", "History"], ["sales", "Sales"]].concat(lv.length ? [["live", "Live"]] : []).forEach(([id, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-selected", String(infoTab === id)); b.addEventListener("click", () => { infoTab = id; drawDetail(); }); tabs.append(b); });
+  const s = infoSlab, { data } = infoData, me = (data.grader + " " + data.grade).toLowerCase();
+  info.hidden = false; info.textContent = ""; info.className = "info v2";
+  const shortG = (g) => String(g || "").replace(/GEM\s*M(IN)?T|MINT\+?|NM-MT|NM\/MINT|EX\/NM|EX\+?|NM\+?|VG[ -]?EX|EXCELLENT\+?/gi, "").replace(/AUTHENTIC/i, "AU").replace(/\s+/g, " ").trim();
+  const sd = (t) => { t = String(t); const m = /^\d{4}-\d{2}$/.test(t), x = new Date((m ? t + "-01" : t) + "T00:00:00"); return isNaN(x) ? t : x.toLocaleDateString("en-GB", m ? { month: "short", year: "2-digit" } : { day: "numeric", month: "short", year: "2-digit" }); };
+  const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect/g, "").trim();
+  const myG = shortG(data.grader + " " + data.grade) || "Slab";
+  const sales = (data.sales || []).filter((x) => x.usd > 0 && !x.x).sort((p, q) => (p.d < q.d ? 1 : -1));
+  const isMe = (x) => closeness(x.g, data) === 0 && !String(x.g).includes("·"), isSis = (x) => String(x.g).includes("·");
+  const mineS = sales.filter(isMe), sis = sales.filter(isSis), others = sales.filter((x) => !isMe(x) && !isSis(x));
+  const view = infoTab === "history" ? "story" : infoTab === "related" ? "related" : infoTab === "sales" ? "sales" : "market";
+  const mk = marketOf(data), est = mk ? null : estimate(sales, data.grader, data.grade);
+  const last = mineS[0] || others[0];
+  // header
+  const hd = el("div", "v2hd"), L = el("div"), x = el("button", "v2x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => { infoTab = null; drawDetail(); });
+  const top = el("div", "v2top");
+  if (view === "sales" && last) { top.append(el("span", "v2chip", shortG(last.g)), el("span", "v2cap", "Last sale")); L.append(top, el("div", "v2big", money(last.usd)), el("div", "v2meta", sd(last.d) + "  ·  " + site(last.v))); }
+  else { const est5 = typeof lastFive === "function" ? lastFive(data) : null;
+    top.append(el("span", "v2chip", myG), el("span", "v2cap", mk && /^✓? ?Market/.test(mk.label || "") ? "Market" : "Estimate"));
+    L.append(top, el("div", "v2big", mk ? mk.text : est ? money(est.v) : data.pending ? "Checking…" : "—"),
+      el("div", "v2meta", mk && /between|since/.test(mk.sub || "") ? mk.sub : est5 ? (est5.n > 1 ? "average of the last " + est5.n + " sales" : "from the only sale") : est ? "from nearby grades" : data.pending ? "new card · checked tonight" : "no sales yet")); }
+  hd.append(L, x); info.append(hd, el("div", "v2name", s.name || ""));
+  const tabs = el("div", "v2tabs");
+  [["market", "Market", "value"], ["sales", "Sales", "sales"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
+    if (id === "related" && !sis.length) return; if (id === "story" && !(data.story || []).length) return;
+    const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(view === id)); b.addEventListener("click", () => { infoTab = tab; drawDetail(); }); tabs.append(b); });
   info.append(tabs);
-  const body = el("div", "body"); info.append(body);
-  if (infoTab === "value") {
-    const est = estimate(sales, data.grader, data.grade);
-    const mk = marketOf(data);
-    body.append(el("div", "k", mk ? mk.label || "Estimated value" : est ? "Estimated value" : "Value"));
-    if (mk) { body.append(el("div", "big", mk.text)); if (mk.basis) body.append(el("div", "note", mk.basis)); }
-    else if (est) { body.append(el("div", "big", money(est.v))); const r = el("div", "rng", "Range " + money(est.lo) + " – " + money(est.hi)); const cf = el("span", "conf"); for (let i = 0; i < 3; i++) cf.append(el("b", i < est.conf ? "on" : "")); r.append(cf); body.append(r); }
-    else body.append(el("div", "empty", sales.length ? "No sales in this grade yet, so no estimate." : "No public sales yet, so no estimate."));
-    if (data.market && data.market.note) body.append(el("div", "note", data.market.note));
-    if (data.note && !mk && !est) body.append(el("div", "note", data.note));
-    if (data.labelRead && (data.labelRead.lines.length || data.labelRead.barcode)) {   // every word and the barcode, as read off this slab
-      body.append(el("div", "k", "Read from the label"));
-      const box = el("div", "lbl"); data.labelRead.lines.forEach((t) => box.append(el("div", "", t)));
-      const bc = data.labelRead.barcode, cert = String(data.cert || data.labelRead.cert || "");
-      if (bc) box.append(el("div", "bc", "Barcode · " + bc + (cert ? (bc.includes(cert) || cert.includes(bc) ? " · matches the cert ✓" : " · cert " + cert + " (check)") : "")));
-      body.append(box);
-    }
-    if (data.links && data.links.length) body.append(el("div", "k", "Check the platforms · live"));
-    (data.links || []).forEach(([t, u]) => { const a = el("a", "lk"); a.href = u; a.target = "_blank"; a.rel = "noopener"; a.append(el("span", "", t), el("span", "", "↗")); body.append(a); });
-    if (data.pending && data.ask) { const c = el("button", "lk", "COPY FOR CLAUDE"); c.type = "button";
-      c.addEventListener("click", async () => { try { await navigator.clipboard.writeText(data.ask); c.textContent = "COPIED · PASTE IT TO CLAUDE"; } catch (e) { prompt("Copy this and send it to Claude:", data.ask); } }); body.append(c); }
-    if (data.addCert) { const b = el("button", "lk", "ADD TO MY VAULT"); b.type = "button"; b.addEventListener("click", () => openAdd(data.addCert === "-" ? "" : data.addCert, data.addName)); body.append(b); }
-    const last = sales.filter((x) => !String(x.g).includes("·"))[0], lastMine = sales.find((x) => closeness(x.g, data) === 0);
-    if (last) { const row = el("div", "row2");
-      const c1 = el("div", "cell"); c1.append(el("span", "k", "Last sale"), el("b", "", money(last.usd)), el("small", "", last.g + " · " + nice(last.d))); row.append(c1);
-      const c2 = el("div", "cell"); c2.append(el("span", "k", "Last " + data.grader + " " + data.grade)); if (lastMine) c2.append(el("b", "", money(lastMine.usd)), el("small", "", nice(lastMine.d) + " · " + lastMine.v)); else c2.append(el("b", "", "—"), el("small", "", "none on record")); row.append(c2); body.append(row); }
-    const sp = spark(sales, me); if (sp) { body.append(el("div", "k", "Sales over time")); body.append(sp); }
-    if (data.pop && data.pop.length) { body.append(el("div", "k", "Population" + (data.popAsOf ? " · " + nice(data.popAsOf) : ""))); const max = Math.max(...data.pop.map((r) => r[1]), 1);
-      data.pop.forEach(([g, n]) => { const row = el("div", "bar" + (g.toLowerCase() === me ? " me" : "")), tr = el("i"), f = el("b"); f.style.width = Math.max(4, 100 * n / max) + "%"; tr.append(f); row.append(el("span", "", g), tr, el("span", "", String(n))); body.append(row); }); }
-    if (est && !mk) body.append(el("div", "foot", "Estimate from " + est.n + " sale" + (est.n > 1 ? "s" : "") + (est.same ? " in this grade" : " at nearby grades") + ", newer sales weigh more. Not financial advice."));
-  } else if (infoTab === "history") {
-    if (data.story && data.story.length) { const tl = el("ol", "tl"); data.story.forEach(([y, t]) => { const li = el("li"), dv = el("div"); dv.append(el("b", "", y), el("p", "", t)); li.append(dv); tl.append(li); }); body.append(tl); }
-    else body.append(el("div", "empty", "No history on file for this slab yet."));
-  } else if (infoTab === "live") {
-    body.append(el("div", "k", "Live now · tap to open"));
-    lv.slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.type === "Auction" ? -1 : 1) - (b.type === "Auction" ? -1 : 1)).forEach((x) => {
-      const a = el("a", "lv" + (x.type === "Auction" ? " auc" : "")); a.href = x.url; a.target = "_blank"; a.rel = "noopener";
-      const when = x.type === "Auction" ? "ends in " + left(x.ends) : x.type === "Upcoming auction" ? "starts in " + left(x.starts) : "buy now";
-      const t = el("span"); t.append(el("em", "", x.type.toUpperCase()), document.createTextNode(" · " + x.g));
-      a.append(t, el("b", "", x.type === "Upcoming auction" ? "opens " + money(x.usd) : money(x.usd)), el("small", "", x.site + " · " + (x.bids != null ? x.bids + " bids · " : "") + when + " ↗"));
-      body.append(a);
-    });
-    body.append(el("div", "foot", "Listings checked " + nice(String(data.liveAsOf || "").slice(0, 10)) + ". Prices move; the listing page has the latest."));
+  const body = el("div", "bd"); info.append(body);
+  const bars = (list, lab) => { const max = Math.max(...list.map((q) => q.usd), 1);
+    list.forEach((q) => { const l5b = lastFive(data), counts = !l5b || l5b.sales.includes(q), r = el(q.url ? "a" : "div", "v2row" + (isMe(q) && counts && !(mk && /between|since/.test(mk.sub || "")) ? " me" : isMe(q) ? " stale" : "") + (lab ? " wide" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
+      const mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(6, Math.round(q.usd / max * 100)) + "%"; tr.append(fill); mid.append(tr, el("small", "", sd(q.d) + " · " + site(q.v)));
+      r.append(el("span", "v2g", lab ? lab(q) : shortG(q.g)), mid, el("b", "", money(q.usd))); body.append(r); }); };
+  if (view === "market") {
+    const tiles = el("div", "v2tiles"), tile = (k, v) => { const t = el("div", "v2tile"); t.append(el("b", "", v), el("small", "", k)); tiles.append(t); };
+    const l5 = lastFive(data), used = l5 ? l5.sales : []; if (used.length > 1) { tile("low", money(Math.min(...used.map((q) => q.usd)))); tile("high", money(Math.max(...used.map((q) => q.usd)))); }
+    const pop = (data.pop || []).find(([g]) => g.toLowerCase() === me); if (pop) tile("pop", String(pop[1]));
+    if (tiles.children.length) body.append(tiles);
+    const by = {}; [...mineS, ...others].forEach((q) => { const k = shortG(q.g); (by[k] = by[k] || []).push(q); });
+    const tms = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(), ladder = Object.entries(by).map(([g, arr]) => { const u = arr.filter((q) => !(tms(arr[0].d) - tms(q.d) > 365 * 864e5)).slice(0, 5); return { g, usd: u.reduce((t, q) => t + q.usd, 0) / u.length, me: g === myG }; }).sort((p, q) => (gnum(q.g) || 0) - (gnum(p.g) || 0) || q.usd - p.usd);
+    if (ladder.length > 1) { body.append(el("div", "v2sh", "By grade")); const max = Math.max(...ladder.map((r) => r.usd), 1);
+      if (mk && mk.v) { const m = ladder.find((r) => r.me); if (m) m.usd = mk.v; }
+      ladder.forEach((r) => { const row = el("div", "v2row slim" + (r.me ? " me" : "")), mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(4, Math.round(r.usd / max * 100)) + "%"; tr.append(fill); mid.append(tr); row.append(el("span", "v2g", r.g), mid, el("b", "", money(r.usd))); body.append(row); }); }
+    if (!sales.length && (data.links || []).length) { body.append(el("div", "v2sh", "Check the platforms")); (data.links || []).forEach(([t, u]) => { const a2 = el("a", "v2btn ghost"); a2.href = u; a2.target = "_blank"; a2.rel = "noopener"; a2.textContent = t + " ↗"; body.append(a2); }); }
+    if (data.addCert) { const b2 = el("button", "v2btn", "＋ Add to my vault"); b2.type = "button"; b2.addEventListener("click", () => openAdd(data.addCert === "-" ? "" : data.addCert, data.addName)); body.append(b2); }
+  } else if (view === "sales") {
+    if (!mineS.length) body.append(el("div", "v2none", "No " + myG + " sale yet"));
+    const list = [...mineS, ...others].slice(0, 16); if (list.length) bars(list);
+  } else if (view === "related") {
+    bars(sis.slice(0, 10), (q) => { const [nm, g] = String(q.g).split("·").map((t) => t.trim()); return nm.replace(/^(Dark |Sister )/i, "").split("/")[0] + " " + shortG(g).replace(/^[A-Z]+ /, ""); });
   } else {
-    if (data.gradePrices && data.gradePrices.length) { body.append(el("div", "k", "Sold prices by grade · live")); const ol = el("ol");
-      data.gradePrices.forEach((x) => { const li = el("li", x.g.toLowerCase() === me ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.median)), el("small", "", x.raw ? "TCGplayer market price" : "median of " + x.n + " sales" + (x.min !== x.max ? " · " + money(x.min) + "–" + money(x.max) : "") + (x.last ? " · last " + nice(x.last) : "") + (x.trend ? " · " + x.trend : ""))); ol.append(li); }); body.append(ol);
-      if (data.matched) body.append(el("div", "foot", "Matched to " + data.matched + ". Wrong card? Tap Retake.")); }
-    const row = (x) => { const li = el("li", closeness(x.g, data) === 0 ? "me" : ""); li.append(el("span", "", x.g), el("b", "", money(x.usd)));
-      if (x.url) { const a = el("a", "src", nice(x.d) + " · " + x.v + " ↗"); a.href = x.url; a.target = "_blank"; a.rel = "noopener"; const sm = el("small"); sm.append(a); li.append(sm); } else li.append(el("small", "", nice(x.d) + " · " + x.v)); return li; };
-    const seg = el("div", "seg"); [["grade", "Nearest grade"], ["new", "Newest"]].forEach(([m, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(compMode === m)); b.addEventListener("click", () => setComp(m)); seg.append(b); }); body.append(seg);
-    if (compMode === "new") { body.append(el("div", "k", "Newest sales · all grades")); const ol = el("ol"); sales.slice(0, 12).forEach((x) => ol.append(row(x))); body.append(ol); }
-    else {
-    const mineS = sales.filter((x) => closeness(x.g, data) === 0), near = sales.filter((x) => closeness(x.g, data) > 0).sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.d < b.d ? 1 : -1));
-    body.append(el("div", "k", "In your grade · " + (data.grader + " " + data.grade).trim()));
-    if (mineS.length) { const ol = el("ol"); mineS.slice(0, 10).forEach((x) => ol.append(row(x))); body.append(ol); }
-    else body.append(el("div", "empty", "No public sales in this exact grade yet." + (data.market && data.market.note ? " " + data.market.note : "")));
-    if (near.length) { body.append(el("div", "k", "Nearest grades")); const ol = el("ol"); near.slice(0, Math.max(3, 10 - mineS.length)).forEach((x) => ol.append(row(x))); body.append(ol); }
-    }
+    (data.story || []).forEach(([y, t]) => { const r = el("div", "v2story"); r.append(el("span", "", y), el("p", "", t)); body.append(r); });
   }
-  const f = el("div", "foot"); if (live) f.append(el("span", "live")); f.append(el("span", "", (live ? "LIVE · CardVolume" : "SRC · " + (data.source || "your vault")) + (data.asOf && !live ? " · " + nice(data.asOf) : ""))); info.append(f);
 }
 // build the pointers for this slab
 function buildCallouts() {
@@ -1988,7 +2004,7 @@ function buildCallouts() {
   const { data } = infoData, me = (data.grader + " " + data.grade).toLowerCase(), sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
   const est = estimate(sales, data.grader, data.grade), list = [];
   const mk = marketOf(data);
-  if (mk) list.push({ side: 1, a: [0.42, -0.3], k: mk.label || "Est. value", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
+  if (mk) list.push({ side: 1, a: [0.42, -0.3], k: /nearby/.test(mk.label || "") ? "Estimate" : "Market", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
   else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "new card · checked tonight", tab: "value", cls: "gold text" });
   else if (data.links && data.links.length) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Check prices", s: "Alt · eBay · Goldin · Heritage", tab: "value", cls: "gold text" });
@@ -2000,13 +2016,7 @@ function buildCallouts() {
   else if (!own.length && data.gradePrices && data.gradePrices.length) { const gp = data.gradePrices.find((x) => x.g.toLowerCase() === me) || data.gradePrices.find((x) => !x.raw);
     if (gp) list.push({ side: 1, a: [0.46, 0.22], k: (gp.g.toLowerCase() === me ? "Sold " : "Nearest · ") + gp.g, v: gp.min != null && gp.min !== gp.max ? money(gp.min) + "–" + money(gp.max) : money(gp.median), s: gp.n + " sales" + (gp.last ? " · last " + nice(gp.last) : ""), tab: "sales" }); }
   else if (own[0]) { const n = own.slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || (a.d < b.d ? 1 : -1))[0]; list.push({ side: 1, a: [0.46, 0.22], k: "Nearest grade sold", v: money(n.usd), s: n.g + " · " + nice(n.d), tab: "sales", tog: true }); }
-  const myPop = (data.pop || []).find(([g]) => g.toLowerCase() === me);
-  if (myPop) { const higher = data.popHigher != null ? data.popHigher : data.pop.filter(([g]) => g.startsWith(data.grader) && gnum(g) > gnum(data.grade)).reduce((a, r) => a + r[1], 0); list.push({ side: -1, a: [-0.42, -0.4], k: "Pop " + data.grader + " " + data.grade, v: String(myPop[1]), s: higher ? higher + " graded higher" : "none graded higher", tab: "value" }); }
-  else if (data.grader) list.push({ side: -1, a: [-0.42, -0.4], k: "Grade", v: (data.grader + " " + data.grade).trim(), s: data.cert ? "cert " + data.cert : "graded slab", tab: "value" });
   if (data.story && data.story.length) list.push({ side: -1, a: [-0.44, 0.12], k: "History", v: data.story[0][0], s: data.story[0][1], tab: "history", cls: "text" });
-  const lv = liveNow(data), auc = lv.filter((x) => x.type === "Auction").sort((a, b) => new Date(a.ends) - new Date(b.ends))[0];
-  if (auc) list.push({ side: -1, a: [-0.4, 0.38], k: /^Sister/.test(auc.g) ? "Sister auction" : "Live auction", v: money(auc.usd), s: auc.site + " · " + auc.g + " · " + left(auc.ends), tab: "live", cls: "live" });
-  else if (lv.length) { const forSale = lv.filter((x) => x.type === "Buy now"), cheap = (forSale.length ? forSale : lv).slice().sort((a, b) => closeness(a.g, data) - closeness(b.g, data) || a.usd - b.usd)[0]; list.push({ side: -1, a: [-0.4, 0.38], k: lv.some((x) => x.type === "Upcoming auction") ? "Auction soon" : "For sale now", v: lv.length + " listing" + (lv.length > 1 ? "s" : ""), s: "from " + money(cheap.usd) + " · " + cheap.site, tab: "live", cls: "shop" }); }
   const ns = "http://www.w3.org/2000/svg";
   list.forEach((c, i) => {
     const n = el("button", "co" + (c.cls ? " " + c.cls : "")); n.type = "button";
