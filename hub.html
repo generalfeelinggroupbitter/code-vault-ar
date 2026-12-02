@@ -209,13 +209,35 @@ h2 { font-size: 24px; margin: 10px 0 12px; }
 .picbtn .cam { position: absolute; right: -6px; bottom: -6px; width: 30px; height: 30px; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.25); display: grid; place-items: center; font-size: 14px; }
 .picedit { display: block; margin: 10px auto 0; border: 0; border-radius: 99px; padding: 8px 14px; background: var(--soft); color: var(--ink); font: 800 13px Poppins, sans-serif; }
 .piclink { display: block; margin: 8px auto 0; border: 0; background: none; color: var(--muted); font: 700 12px Poppins, sans-serif; text-decoration: underline; }
+
+/* photo positioner */
+.crop { position: fixed; inset: 0; z-index: 40; background: rgba(10,10,12,.92); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 20px; }
+.ctitle { color: #fff; font: 800 16px Poppins, sans-serif; }
+.cbox { border-radius: 28%; overflow: hidden; box-shadow: 0 0 0 3px #fff, 0 10px 40px rgba(0,0,0,.6); touch-action: none; background: #222; }
+.cbox canvas { display: block; touch-action: none; cursor: grab; }
+.crop input[type=range] { width: min(300px, 80vw); accent-color: #e80012; }
+.cbar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: min(300px, 80vw); } .cbar .big.ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px #fff; }
+/* less clutter */
+.top .bar { justify-content: flex-start; }
+.chips.center { justify-content: center; margin: 6px 0 0; }
+.pf h2 { font-size: 26px; margin-top: 8px; } .pf p { font-size: 14px; }
+.pf .cn { font: 700 12px Poppins, sans-serif; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-top: 4px; }
+.piclink { display: inline-block; margin: 6px 4px 0; }
+.acts { margin: 14px 0 4px; gap: 6px; } .acts .mini { padding: 8px 14px; font-size: 12.5px; }
+.mini.dark { background: var(--ink); color: #fff; }
+a.mini { text-decoration: none; display: inline-flex; align-items: center; }
+.stats { margin: 12px 0 4px; gap: 30px; } .stats b { font-size: 18px; } .stats small { font-size: 10px; }
+.field { margin-bottom: 18px; } .field span { font-size: 10.5px; color: #9a9da3; }
+.seg { gap: 4px; } .seg button { font-size: 13px; padding: 10px 6px; }
+.sec { margin-top: 22px; }
+.ccard b { font-size: 13px; } .ccard small { font-size: 11px; }
 </style>
 </head>
 <body>
 <header class="top">
   <div class="bar">
     <a class="home" href="case.html" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10v9h11v-9"/><path d="M10 19v-5h4v5"/></svg></a>
-    <span class="word">code</span><span class="beta">Beta · samples</span>
+    <span class="word">code</span>
   </div>
   <nav class="tabs" role="tablist">
     <button id="tCodebase" role="tab" type="button">Code Base</button>
@@ -324,7 +346,7 @@ const denyFriend = (code) => { store.set("requests", myRequests().filter((c) => 
 const follow = (code) => { store.set("crew", [...new Set([...myCrew(), code])]); store.set("following", [...new Set([...myFollowing(), code])]); toast("Following @" + code + ". They're in your crew"); };
 function friendButtons(code) {
   const p = INDEX.find((x) => x.code === code) || {}, pub = p.visibility === "public";
-  if (inCrew(code)) return [el("span", "tag ink", pub ? "✓ Following" : "✓ Crew"), btn("mini ghost", pub ? "Unfollow" : "Remove", () => { store.set("crew", myCrew().filter((c) => c !== code)); store.set("following", myFollowing().filter((c) => c !== code)); store.set("dmallow", myDmAllow().filter((c) => c !== code)); toast("@" + code + " removed from your crew"); })];
+  if (inCrew(code)) return [btn("mini dark", pub ? "Following ✓" : "Crew ✓", () => { store.set("crew", myCrew().filter((c) => c !== code)); store.set("following", myFollowing().filter((c) => c !== code)); store.set("dmallow", myDmAllow().filter((c) => c !== code)); toast("@" + code + " removed from your crew"); })];
   if (myRequests().includes(code)) return [btn("mini", "Accept", () => acceptFriend(code)), btn("mini ghost", "Deny", () => denyFriend(code))];
   if (pub) return [btn("mini", "+ Follow", () => follow(code))];   // public: follow and they're in your crew
   if (mySent().includes(code)) return [el("span", "tag", "Request sent"), btn("mini ghost", "Cancel", () => { store.set("sent", mySent().filter((c) => c !== code)); toast("Request cancelled"); })];
@@ -350,11 +372,33 @@ function tile(b, size) {
   if (size) { t.style.width = t.style.height = size + "px"; t.style.fontSize = Math.round(size / 2.6) + "px"; t.style.borderRadius = Math.round(size / 3.6) + "px"; }
   return t;
 }
-function squarePic(f, done) {   // crop a photo to a square and keep a small copy
+function squarePic(f, done) {   // position the photo: drag to move, pinch or slide to zoom, then save a square
   const img = new Image();
-  img.onload = () => { const S = 256, c = document.createElement("canvas"); c.width = c.height = S; const m = Math.min(img.naturalWidth, img.naturalHeight);
-    c.getContext("2d").drawImage(img, (img.naturalWidth - m) / 2, (img.naturalHeight - m) / 2, m, m, 0, 0, S, S); URL.revokeObjectURL(img.src); done(c.toDataURL("image/jpeg", 0.82)); };
-  img.onerror = () => toast("Couldn't read that photo"); img.src = URL.createObjectURL(f);
+  img.onerror = () => toast("Couldn't read that photo");
+  img.onload = () => {
+    const ov = el("div", "crop"), box = el("div", "cbox"), cv = document.createElement("canvas"), F = Math.min(300, innerWidth - 60);
+    cv.width = cv.height = F * 2; cv.style.width = cv.style.height = F + "px"; box.append(cv);
+    const zoom = el("input"); zoom.type = "range"; zoom.min = "1"; zoom.max = "4"; zoom.step = "0.01"; zoom.value = "1";
+    const bar = el("div", "cbar"), no = el("button", "big ghost", "Cancel"), ok = el("button", "big", "Save"); no.type = ok.type = "button"; bar.append(no, ok);
+    ov.append(el("div", "ctitle", "Move and zoom"), box, zoom, bar); document.body.append(ov);
+    const base = Math.max(F / img.naturalWidth, F / img.naturalHeight); let z = 1, x = 0, y = 0;   // x, y: offset of the photo's centre from the frame's centre
+    const clamp = () => { const w = img.naturalWidth * base * z, h = img.naturalHeight * base * z; x = Math.max(-(w - F) / 2, Math.min((w - F) / 2, x)); y = Math.max(-(h - F) / 2, Math.min((h - F) / 2, y)); };
+    const draw = () => { clamp(); const c = cv.getContext("2d"), k = 2, w = img.naturalWidth * base * z, h = img.naturalHeight * base * z; c.clearRect(0, 0, cv.width, cv.height); c.drawImage(img, (F / 2 + x - w / 2) * k, (F / 2 + y - h / 2) * k, w * k, h * k); };
+    const pts = new Map(); let start = null;
+    cv.addEventListener("pointerdown", (e) => { cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); start = { x, y, z, p: [...pts.values()].map((q) => q.slice()) }; });
+    cv.addEventListener("pointermove", (e) => { if (!pts.has(e.pointerId) || !start) return; pts.set(e.pointerId, [e.clientX, e.clientY]); const P = [...pts.values()];
+      if (P.length === 1 && start.p.length === 1) { x = start.x + P[0][0] - start.p[0][0]; y = start.y + P[0][1] - start.p[0][1]; }
+      else if (P.length >= 2 && start.p.length >= 2) { const d = (A) => Math.hypot(A[0][0] - A[1][0], A[0][1] - A[1][1]); z = Math.max(1, Math.min(4, start.z * d(P) / d(start.p))); zoom.value = String(z); }
+      draw(); });
+    const up = (e) => { pts.delete(e.pointerId); start = pts.size ? { x, y, z, p: [...pts.values()].map((q) => q.slice()) } : null; };
+    cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
+    zoom.addEventListener("input", () => { z = +zoom.value; draw(); });
+    no.addEventListener("click", () => { ov.remove(); URL.revokeObjectURL(img.src); });
+    ok.addEventListener("click", () => { const S = 320, o = document.createElement("canvas"); o.width = o.height = S; const k = S / F, w = img.naturalWidth * base * z, h = img.naturalHeight * base * z;
+      o.getContext("2d").drawImage(img, (F / 2 + x - w / 2) * k, (F / 2 + y - h / 2) * k, w * k, h * k); ov.remove(); URL.revokeObjectURL(img.src); done(o.toDataURL("image/jpeg", 0.85)); });
+    draw();
+  };
+  img.src = URL.createObjectURL(f);
 }
 function choosePic(done) { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) squarePic(f, done); }); inp.click(); }
 function pickBasePic(b) { choosePic((url) => { store.set("bpic." + b.id, url); toast("Base picture updated"); render(); }); }
@@ -447,10 +491,11 @@ async function renderBase(main, id) {
   const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base"))); main.append(back);
   const top = el("div", "pf"), big = tile(b, 92);
   if (canEditBase(b)) { const w = el("button", "picbtn"); w.type = "button"; w.setAttribute("aria-label", "Change base picture"); w.append(big, el("span", "cam", "📷")); w.addEventListener("click", () => pickBasePic(b)); top.append(w);
-    const ch = el("button", "picedit", basePic(b.id) ? "📷 Change picture" : "📷 Add a picture"); ch.type = "button"; ch.addEventListener("click", () => pickBasePic(b)); top.append(ch);
-    if (basePic(b.id)) { const rm = el("button", "piclink", "Remove"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); render(); }); top.append(rm); } }
+    const ch = el("button", "piclink", basePic(b.id) ? "Change picture" : "Add a picture"); ch.type = "button"; ch.addEventListener("click", () => pickBasePic(b)); top.append(ch);
+    if (basePic(b.id)) { const rm = el("button", "piclink", "· Remove"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); render(); }); top.append(rm); } }
   else top.append(big);
-  top.append(el("h2", "", b.name), el("div", "cn", b.visibility === "private" ? "🔒 Private base" : "Public base"), el("p", "", b.about || "")); main.append(top);
+  const cl = el("div", "chips center"); cl.append(el("span", b.visibility === "private" ? "chip dark" : "chip", b.visibility === "private" ? "Private" : "Public"));
+  top.append(el("h2", "", b.name), cl, el("p", "", b.about || "")); main.append(top);
   const member = isMember(b), acts = el("div", "acts");
   if (member) {
     acts.append(el("span", "tag ink", "✓ You're in"));
@@ -602,7 +647,7 @@ function createBase() {
     const b = { id, name, about: ab.value.trim(), visibility: vis, key, color: Math.random() < 0.5 ? "#e80012" : "#111111", icon: name.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase(), members: [], mine: true };
     store.set("made", [...madeBases(), b]); store.set("bases", [...myBaseIds(), id]); if (pic) store.set("bpic." + id, pic); $("sheet").hidden = true; go("b/" + id);
   });
-  inn.append(f1, f2, f0, f3, go2, el("div", "hint", "Beta: bases you create are saved on this phone. With accounts, members and keys are shared for real."));
+  inn.append(f1, f2, f0, f3, go2);
   $("sheet").hidden = false;
 }
 
@@ -631,7 +676,7 @@ async function renderProfile(main, code) {
   if (code && code === myProfile().code) { go("me"); return; }   // your own profile: no follow or message buttons, just your page
   const p0 = INDEX.find((p) => p.code === code); if (!p0) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
   const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => history.length > 1 ? history.back() : go(p0.kind === "creator" ? "red" : "base/crew")); main.append(back);
-  const top = el("div", "pf"); top.append(avatar(p0, 92), el("h2", "", nameOf(p0)), el("div", "cn", p0.kind === "creator" ? "Code Red creator" : "Collector"), el("p", "", p0.bio)); main.append(top);
+  const top = el("div", "pf"), kc = el("div", "chips center"); kc.append(el("span", p0.kind === "creator" ? "chip" : "chip plain", p0.kind === "creator" ? "Creator" : "Collector")); top.append(avatar(p0, 92), el("h2", "", nameOf(p0)), kc, el("p", "", p0.bio)); main.append(top);
   const st = el("div", "stats"); const add = (v, k) => { const d = el("div"); d.append(el("b", "", v), el("small", "", k)); st.append(d); };
   add(String(p0.slabs), "Slabs"); if (p0.kind === "creator") add((p0.followers / 1000).toFixed(1) + "K", "Following"); main.append(st);   // values stay private to their owner
   const acts = el("div", "acts");
@@ -693,7 +738,7 @@ function renderMe(main) {
     if (INDEX.some((p) => p.code === v)) { hint.className = "hint bad"; hint.textContent = "@" + v + " is taken"; return false; }
     hint.className = "hint ok"; hint.textContent = "✓ @" + v + " is free"; return true;
   };
-  if (me.code) { cn.readOnly = true; hint.className = "hint"; hint.textContent = "Your Code Name is set for good."; }
+  if (me.code) { cn.readOnly = true; f1.hidden = true; }
   else { cn.addEventListener("input", check); check(); }
 
   const f3 = el("label", "field"), bio = el("textarea"); bio.value = me.bio || ""; bio.placeholder = "What do you collect?"; bio.maxLength = 160; f3.append(el("span", "", "Bio"), bio);
@@ -731,7 +776,6 @@ function renderMe(main) {
   const g = el("div", "mygrid"); MINE.forEach((s) => { const im = el("img"); im.src = s.front; im.alt = s.name; im.loading = "lazy"; g.append(im); }); main.append(g);
   const out = el("button", "big ghost wide", "Log out"); out.type = "button"; out.style.marginTop = "18px";
   out.addEventListener("click", () => { try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {} location.href = "case.html"; }); main.append(out);
-  main.append(el("div", "note", "Beta: your Code Name and settings are saved on this phone only, and the other profiles and bases are samples. When accounts go live, your vault, Crew, Bases and stories will be saved to your account."));
 }
 
 /* ---------- routing ---------- */
