@@ -544,6 +544,33 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
 .addtop svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
 html[data-scene="black"] .addtop { background: #fff; color: #111; }
 body.visiting .addtop { display: none; }
+/* details card v2: dark, price bars by grade */
+.cvd.v2 { background: #111; color: #fff; border-radius: 22px; padding: 16px 16px 12px; box-shadow: 0 16px 44px rgba(0,0,0,.35); max-height: 56%; }
+:root[data-scene="black"] .cvd.v2 { background: #1b1c1f; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 16px 44px rgba(0,0,0,.6); }
+.v2hd { display: flex; justify-content: space-between; align-items: flex-start; }
+.v2top { display: flex; align-items: center; gap: 8px; }
+.v2chip { background: #e80012; color: #fff; border-radius: 7px; padding: 4px 8px; font: 800 11px/1 "Poppins", sans-serif; }
+.v2cap { font: 700 10px "Poppins", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #8a8d93; }
+.v2big { font: 900 36px/1 "Poppins", sans-serif; letter-spacing: -.03em; color: #fff; margin: 8px 0 4px; }
+.v2meta { font: 600 11px "Poppins", sans-serif; color: #8a8d93; white-space: pre; }
+.v2x { width: 30px; height: 30px; border: 0; border-radius: 50%; background: #26272b; color: #fff; font-size: 12px; cursor: pointer; }
+.cvd.v2 .v2tabs { display: flex; gap: 18px; background: none; padding: 0; border-radius: 0; margin: 14px 0 8px; border-bottom: 1px solid #26272b; }
+.cvd.v2 .v2tabs button { flex: none; border: 0; background: none; box-shadow: none; border-radius: 0; padding: 0 0 8px; margin-bottom: -1px; font: 700 12.5px "Poppins", sans-serif; color: #6f7278; border-bottom: 2px solid transparent; cursor: pointer; }
+.cvd.v2 .v2tabs button[aria-pressed="true"] { background: none; color: #fff; border-bottom-color: #e80012; box-shadow: none; }
+.cvd.v2 .bd { display: block; overflow-y: auto; }
+.v2row { display: grid; grid-template-columns: 62px 1fr auto; align-items: center; gap: 10px; padding: 8px 0; text-decoration: none; color: inherit; }
+.v2row.wide { grid-template-columns: 108px 1fr auto; }
+.v2g { font: 800 12px "Poppins", sans-serif; color: #c9cbd0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.v2mid { display: grid; gap: 4px; min-width: 0; }
+.v2track { height: 6px; border-radius: 6px; background: #26272b; overflow: hidden; } .v2track i { display: block; height: 100%; border-radius: 6px; background: #5d6067; }
+.v2mid small { font: 500 10px "Poppins", sans-serif; color: #6f7278; white-space: nowrap; }
+.cvd.v2 .v2row b { font: 800 14px "Poppins", sans-serif; color: #fff; min-width: 54px; text-align: right; }
+.v2row.me .v2g, .cvd.v2 .v2row.me b { color: #ff4d5a; } .v2row.me .v2track i { background: #e80012; }
+.v2none { font: 600 12px "Poppins", sans-serif; color: #8a8d93; padding: 6px 0 2px; }
+.v2story { padding: 9px 0; border-bottom: 1px solid #26272b; } .v2story:last-child { border-bottom: 0; }
+.v2story span { font: 800 10px "Poppins", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #ff4d5a; }
+.v2story p { margin: 3px 0 0; font: 500 12.5px/1.45 "Poppins", sans-serif; color: #d6d8dc; }
+
 /* details card (redesigned): grade chips, clear prices, grey meta */
 .cvd .hd2 { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
 .cvd .seg2 { flex: 1; display: flex; background: #f1f1f3; border-radius: 99px; padding: 3px; }
@@ -2347,46 +2374,49 @@ function cvBuild() {
     cvLayer.append(g); cvChips.push({ ...c, node: n, g, line, dot, x: -1, y: -1, delay: i * 110 });
   });
 }
-function cvDetail() {   // the details card: short, scannable, colour carries the meaning (red = your grade / your value)
+function cvDetail() {   // the details card: dark, visual. Price bars by grade (yours in red), almost no words
   const d = cvData(current); if (!cvTab || !d) { cvDrawer.hidden = true; return; }
-  cvDrawer.hidden = false; cvDrawer.textContent = "";
+  cvDrawer.hidden = false; cvDrawer.textContent = ""; cvDrawer.className = "cvd v2";
   const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
   const shortG = (g) => String(g || "").replace(/GEM\s*M(IN)?T|MINT\+?|NM-MT|NM\/MINT|EX\/NM|EX\+?|NM\+?|VG[ -]?EX|EXCELLENT\+?/gi, "").replace(/AUTHENTIC/i, "AU").replace(/\s+/g, " ").trim();
-  const myG = shortG(d.grader + " " + d.grade);
-  const hd = el("div", "hd2"), x = el("button", "x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.onclick = () => { cvTab = null; cvDetail(); };
-  const tabs = el("div", "seg2");
-  [["value", "Value"], ["sales", "Sales"], ["history", "History"]].forEach(([id, t]) => { if (id === "history" && !(d.story || []).length) return; const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(cvTab === id)); b.onclick = () => { cvTab = id; cvDetail(); }; tabs.append(b); });
-  hd.append(el("span", "gchip me", myG), tabs, x); cvDrawer.append(hd);
-  const bd = el("div", "bd"); cvDrawer.append(bd);
-  const me = (d.grader + " " + d.grade).toLowerCase(), sales = (d.sales || []).filter((x) => x.x !== "outlier").sort((a, b) => (a.d < b.d ? 1 : -1));
-  const isMe = (x) => String(x.g).toLowerCase() === me, mineS = sales.filter(isMe);
-  const sd = (d) => { d = String(d); const t = new Date((/^\d{4}-\d{2}$/.test(d) ? d + "-01" : d) + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", /^\d{4}-\d{2}$/.test(d) ? { month: "short", year: "2-digit" } : { day: "numeric", month: "short", year: "2-digit" }); };
+  const sd = (t) => { t = String(t); const m = /^\d{4}-\d{2}$/.test(t), x = new Date((m ? t + "-01" : t) + "T00:00:00"); return isNaN(x) ? t : x.toLocaleDateString("en-GB", m ? { month: "short", year: "2-digit" } : { day: "numeric", month: "short", year: "2-digit" }); };
   const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect/g, "").trim();
-  const row = (x, label) => {
-    const r = el(x.url ? "a" : "div", "srow" + (isMe(x) ? " me" : "")); if (x.url) { r.href = x.url; r.target = "_blank"; r.rel = "noopener"; }
-    const R = el("div", "sr"); R.append(el("b", "", cvMoney(x.usd)), el("small", "", sd(x.d) + " · " + site(x.v)));
-    r.append(el("span", "gchip" + (isMe(x) ? " me" : ""), label || shortG(x.g)), R); return r;
+  const myG = shortG(d.grader + " " + d.grade), me = (d.grader + " " + d.grade).toLowerCase(), my = cvNum(d.grade);
+  const sales = (d.sales || []).filter((x) => x.usd > 0 && x.x !== "outlier").sort((p, q) => (p.d < q.d ? 1 : -1));
+  const isMe = (x) => String(x.g).toLowerCase() === me, isSis = (x) => String(x.g).includes("·");
+  const mineS = sales.filter(isMe), sis = sales.filter(isSis);
+  const others = sales.filter((x) => !isMe(x) && !isSis(x)).sort((p, q) => (cvNum(q.g) || 0) - (cvNum(p.g) || 0) || (p.d < q.d ? 1 : -1));
+  const view = cvTab === "history" ? "story" : cvTab === "related" ? "related" : "comps";
+  // header: the number
+  const est = cvEstimate(d), hd = el("div", "v2hd"), L = el("div"), x = el("button", "v2x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.onclick = () => { cvTab = null; cvDetail(); };
+  const top = el("div", "v2top"); top.append(el("span", "v2chip", myG), el("span", "v2cap", est && est.last5 ? "Market" : "Estimate"));
+  const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me);
+  const meta = [mineS.length + (mineS.length === 1 ? " sale" : " sales")]; if (mineS.length) meta.push("last " + sd(mineS[0].d)); if (pop) meta.push("pop " + pop[1]);
+  L.append(top, el("div", "v2big", est ? est.t : "—"), el("div", "v2meta", meta.join("  ·  "))); hd.append(L, x); cvDrawer.append(hd);
+  // tabs
+  const tabs = el("div", "seg2 v2tabs");
+  [["comps", "Comps", "value"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
+    if (id === "related" && !sis.length) return; if (id === "story" && !(d.story || []).length) return;
+    const bt = el("button", "", t); bt.type = "button"; bt.setAttribute("aria-pressed", String(view === id)); bt.onclick = () => { cvTab = tab; cvDetail(); }; tabs.append(bt); });
+  cvDrawer.append(tabs);
+  const bd = el("div", "bd"); cvDrawer.append(bd);
+  const bars = (list, lab) => {
+    const max = Math.max(...list.map((q) => q.usd), 1);
+    list.forEach((q) => {
+      const r = el(q.url ? "a" : "div", "v2row" + (isMe(q) ? " me" : "") + (lab ? " wide" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
+      const mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(6, Math.round(q.usd / max * 100)) + "%"; tr.append(fill);
+      mid.append(tr, el("small", "", sd(q.d) + " · " + site(q.v)));
+      r.append(el("span", "v2g", lab ? lab(q) : shortG(q.g)), mid, el("b", "", cvMoney(q.usd))); bd.append(r);
+    });
   };
-  if (cvTab === "value") {
-    const est = cvEstimate(d), blk = el("div", "blk vblk");
-    blk.append(el("small", "", est && est.last5 ? "Market value" : "Estimate"), el("div", "big", est ? est.t : "—"));
-    bd.append(blk);
-    const facts = el("div", "facts");
-    const fact = (k, v) => { const f2 = el("div", "blk fact"); f2.append(el("b", "", v), el("small", "", k)); facts.append(f2); };
-    fact(mineS.length === 1 ? "sale" : "sales", String(mineS.length));
-    if (mineS.length) fact("last sold", sd(mineS[0].d));
-    if (mineS.length > 1) { const v = mineS.slice(0, 5).map((x) => x.usd); fact("low – high", cvMoney(Math.min(...v)) + "–" + cvMoney(Math.max(...v))); }
-    const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me); if (pop) fact("pop", String(pop[1]));
-    bd.append(facts);
-  } else if (cvTab === "sales") {
-    const my = cvNum(d.grade), sis = sales.filter((x) => String(x.g).includes("·"));
-    const others = sales.filter((x) => !isMe(x) && !String(x.g).includes("·")).sort((a, b) => { const da = Math.abs(cvNum(a.g) - my), db = Math.abs(cvNum(b.g) - my); return (isNaN(da) ? 99 : da) - (isNaN(db) ? 99 : db) || (a.d < b.d ? 1 : -1); });
-    const sect = (title, list, lab) => { if (!list.length) return; bd.append(el("div", "sh", title)); const k = el("div", "blk"); list.forEach((x) => k.append(row(x, lab && lab(x)))); bd.append(k); };
-    if (mineS.length) sect("Your grade", mineS); else { bd.append(el("div", "sh", "Your grade")); const k = el("div", "blk empty", "No sales yet"); bd.append(k); }
-    sect("Other grades", others.slice(0, 12));
-    sect("Related cards", sis.slice(0, 6), (x) => { const [nm, g] = String(x.g).split("·").map((t) => t.trim()); return nm.replace(/^Dark /, "D. ") + " " + shortG(g); });
-  } else if (cvTab === "history") {
-    (d.story || []).forEach(([y, t]) => { const r = el("div", "blk hblk"); r.append(el("span", "hy", y), el("p", "", t)); bd.append(r); });
+  if (view === "comps") {
+    const list = [...mineS, ...others].slice(0, 14);
+    if (!mineS.length) bd.append(el("div", "v2none", "No " + myG + " sale yet"));
+    if (list.length) bars(list);
+  } else if (view === "related") {
+    bars(sis.slice(0, 10), (q) => { const [nm, g] = String(q.g).split("·").map((t) => t.trim()); return nm.replace(/^Dark /, "") .split("/")[0] + " " + shortG(g).replace(/^[A-Z]+ /, ""); });
+  } else {
+    (d.story || []).forEach(([y, t]) => { const r = el("div", "v2story"); r.append(el("span", "", y), el("p", "", t)); bd.append(r); });
   }
 }
 function cvPlace() {
