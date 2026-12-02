@@ -875,6 +875,7 @@ edges2.position.copy(acrylic.position); edges2.scale.setScalar(0.985); scene.add
 const metal = new THREE.MeshStandardMaterial({ color: 0xc8ccd4, metalness: 0.9, roughness: 0.25 });
 const POST_IN = CUBE / 2 - 0.16, HEAD_Y = BASE_H + CUBE - 0.75;
 const spotHeads = [];
+const caseParts = [];
 const coneMat = new THREE.ShaderMaterial({
   transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
   uniforms: { len: { value: 3.0 }, power: { value: 1.0 } },
@@ -893,7 +894,10 @@ const lensMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
   const coneGeo = new THREE.ConeGeometry(0.85, 3.0, 32, 1, true); coneGeo.translate(0, -1.5, 0); coneGeo.rotateX(-Math.PI / 2);
   const cone = new THREE.Mesh(coneGeo, coneMat); cone.position.z = 0.12; cone.renderOrder = 7; head.add(cone);
   spotHeads.push(new THREE.Vector3(x, HEAD_Y + 0.06, z));
+  caseParts.push(post, foot, head);
 });
+/* Clean look: no display case, posts or visible light beams — just the slab on the backdrop. The lamp positions still light the holo foil. */
+[plinth, glowTop, floorGlow, acrylic, edges, edges2, ...caseParts].forEach((o) => { o.visible = false; });
 
 /* ---------- Slab + foil shader ---------- */
 const VERT = `
