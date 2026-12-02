@@ -114,6 +114,19 @@ a.fn { text-decoration: none; }
 .listhead span { display: block; margin-top: 3px; font: 500 12px Poppins, sans-serif; letter-spacing: 0; text-transform: none; color: var(--muted); }
 .item .tag { font: 700 10px Poppins, sans-serif; letter-spacing: .1em; color: #111; background: linear-gradient(135deg, #e80012, #e80012); padding: 4px 7px; border-radius: 999px; }
 .item .del { border: 0; background: none; color: var(--muted); font: 700 13px Poppins, sans-serif; padding: 10px; cursor: pointer; }
+.addpick { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 26px 16px; border-radius: 18px; background: #fff1f2; box-shadow: inset 0 0 0 2px #e80012; color: #111; cursor: pointer; margin: 6px 0 12px; }
+.addpick b { font: 800 16px Poppins, sans-serif; color: #e80012; } .addpick small { font: 500 12.5px/1.4 Poppins, sans-serif; color: #6d7178; }
+.addpick.small { padding: 10px 14px; grid-auto-flow: column; justify-content: center; } .addpick.small small { display: none; } .addpick.small b { font-size: 13.5px; }
+.addpick.small b::after { content: " again"; }
+.swap { display: block; margin: 8px auto 0; border: 0; background: none; color: #6d7178; font: 700 12.5px Poppins, sans-serif; cursor: pointer; }
+.detect2 { display: flex; gap: 12px; align-items: center; margin: 12px 0 4px; padding: 12px 14px; border-radius: 16px; background: #f5f5f7; font: 600 13px Poppins, sans-serif; color: #55595f; }
+.detect2 .dg { flex: none; background: #e80012; color: #fff; border-radius: 9px; padding: 7px 10px; font: 800 14px/1 Poppins, sans-serif; }
+.detect2 .dn { font: 700 14px/1.3 Poppins, sans-serif; color: #111; } .detect2 small { font: 500 11.5px Poppins, sans-serif; color: #8a8d93; }
+.detect2.none { background: #fff4e5; color: #8a5300; }
+.detect2 .spin { width: 16px; height: 16px; border-radius: 50%; border: 2.5px solid #e2e2e5; border-top-color: #e80012; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.adetails { margin-top: 10px; } .adetails summary { cursor: pointer; font: 700 13px Poppins, sans-serif; color: #6d7178; padding: 6px 0; }
+.two2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .pick { position: relative; aspect-ratio: 3 / 5; border-radius: 12px; display: grid; place-items: center; overflow: hidden; cursor: pointer; box-shadow: inset 0 0 0 1.5px rgba(232,0,18,.55); color: var(--gold); font-weight: 800; text-align: center; padding: 8px; }
 .pick img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -510,15 +523,21 @@ html.direct .directload { display: grid; }
 </section>
 <div class="sheet" id="addSheet" hidden role="dialog" aria-label="Add a slab">
   <h2>Add a slab</h2>
-  <p>Take or choose straight-on photos of your slab. Pick front and back together to save a step. No back? We'll make one for you. It's saved on this phone.</p>
-  <div class="picks">
-    <label class="pick" for="aFront"><img id="aFrontPrev" alt="" hidden><span>Front<small>tap to add</small></span></label>
+  <label class="addpick" for="aBoth" id="aBothBtn"><b>＋ Choose your scans</b><small>Front and back together. We'll read the label for you.</small></label>
+  <input type="file" id="aBoth" accept="image/*" multiple hidden>
+  <div class="picks" id="aPicks" hidden>
+    <label class="pick" for="aFront"><img id="aFrontPrev" alt="" hidden><span>Front<small>tap to change</small></span></label>
     <label class="pick" for="aBack"><img id="aBackPrev" alt="" hidden><span>Back<small id="aBackHint">auto if skipped</small></span></label>
   </div>
-  <input type="file" id="aFront" accept="image/*" multiple hidden>
+  <button class="swap" id="aSwap" type="button" hidden>⇄ Swap front and back</button>
+  <input type="file" id="aFront" accept="image/*" hidden>
   <input type="file" id="aBack" accept="image/*" hidden>
-  <label class="field">Name<input id="aName" type="text" placeholder="e.g. Shining Gyarados PSA 9" autocomplete="off" maxlength="60"></label>
-  <label class="field">Cert number <small style="color:var(--muted);font-weight:500">optional, lets Scan &amp; Check recognise it</small><input id="aCert" type="text" inputmode="numeric" placeholder="e.g. 123773306" autocomplete="off" maxlength="16"></label>
+  <div class="detect2" id="aDetect" hidden></div>
+  <details class="adetails" id="aMore"><summary>Edit details</summary>
+  <label class="field">Name<input id="aName" type="text" placeholder="e.g. Shining Gyarados" autocomplete="off" maxlength="120"></label>
+  <div class="two2"><label class="field">Grader<input id="aGrader" type="text" placeholder="PSA" autocomplete="off" maxlength="8"></label><label class="field">Grade<input id="aGrade" type="text" placeholder="10" autocomplete="off" maxlength="16"></label></div>
+  <label class="field">Cert number<input id="aCert" type="text" inputmode="numeric" placeholder="e.g. 123773306" autocomplete="off" maxlength="16"></label>
+  </details>
   <div class="row"><button class="btn ghost" id="addCancel" type="button">Cancel</button><button class="btn" id="addSave" type="button" disabled>Add slab</button></div>
 </div>
 
@@ -2055,8 +2074,12 @@ $("infoBtn").addEventListener("click", () => setPointers(!coOn));
 // Find a newly added slab in the public sales database by its name, so its value and sales fill in automatically
 let cvIndex = null;
 async function autoResearch(s) {
-  const gm = String(s.name).match(/\b(PSA|CGC|BGS|SGC|TAG|ACE)\s*(pristine\s*)?(10|[1-9](\.5)?|authentic)\b/i);
-  const found = { grader: gm ? gm[1].toUpperCase() : "", grade: gm ? (gm[2] ? "Pristine " : "") + gm[3].replace(/^a/, "A") : "", cert: s.cert || "", pop: [], sales: [] };
+  const gm = String(s.name).match(/\b(PSA|CGC|BGS|SGC|TAG|ACE)\s*(pristine\s*)?(10|[1-9](\.5)?|authentic)\b/i), had = s.info || {};
+  const found = { ...had, grader: had.grader || (gm ? gm[1].toUpperCase() : ""), grade: had.grade || (gm ? (gm[2] ? "Pristine " : "") + gm[3].replace(/^a/, "A") : ""), cert: s.cert || had.cert || "", pop: had.pop || [], sales: had.sales || [] };
+  try {   // the verified comps database first: instant, and checked
+    const L = { ...parseLabel(""), grader: found.grader, grade: found.grade, cert: found.cert, name: String(s.name).toUpperCase(), text: String(s.name).toUpperCase(), full: s.name };
+    const r = await dbFind(L); if (r) { s.info = found; applyResearch(s, r); try { await store.put(s); } catch (e) {} return true; }
+  } catch (e) {}
   try {
     if (!cvIndex) { const j = await (await fetch("https://cardvolume.com/api/v1/cards.json")).json(); cvIndex = Array.isArray(j) ? j : j.cards || j.items || j.data || []; }
     const words = (t) => String(t).toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !/^(psa|cgc|bgs|sgc|tag|ace|pristine|gem|mint|mt|nm|holo|pokemon|card|\d+)$/.test(w));
@@ -2085,18 +2108,48 @@ $("scrim").addEventListener("click", closeSheets);
   else if (GO === "hold") $("go").click();
 })();
 
-// add a slab
-let addFront = null, addBack = null;
-function setPick(input, img, assign) {
-  $(input).addEventListener("change", () => { const f = $(input).files[0]; if (!f) return; assign(f); const im = $(img); im.src = URL.createObjectURL(f); im.hidden = false; $("addSave").disabled = !addFront; });
+// add a slab: pick both scans at once; the label is read for you (grader, grade, cert, card) and front/back are sorted
+let addFront = null, addBack = null, addRead = null, addTok = 0;
+const showPrev = (img, f) => { const im = $(img); if (f) { im.src = URL.createObjectURL(f); im.hidden = false; } else { im.hidden = true; im.removeAttribute("src"); } };
+function addSync() { showPrev("aFrontPrev", addFront); showPrev("aBackPrev", addBack); $("aPicks").hidden = !addFront; $("aSwap").hidden = !(addFront && addBack); $("aBothBtn").classList.toggle("small", !!addFront); $("addSave").disabled = !addFront; }
+async function readScan(file) {   // Claude reads one photo's label through the scan service
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
+  const k = Math.min(1, 1568 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+  c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(img.src);
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 20000);
+  try { const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.86) }), signal: ctl.signal });
+    if (!r.ok) return null; const o = await r.json(); return o && !o.error ? o : null; } catch (e) { return null; } finally { clearTimeout(t); }
 }
-setPick("aFront", "aFrontPrev", (f) => (addFront = f)); setPick("aBack", "aBackPrev", (f) => (addBack = f));
-$("aFront").addEventListener("change", () => {   // picked front and back together: the second photo is the back
-  const fs = $("aFront").files; if (fs.length < 2) return; addBack = fs[1]; const im = $("aBackPrev"); im.src = URL.createObjectURL(fs[1]); im.hidden = false;
-});
+function detectShow(state, L) {
+  const d = $("aDetect"); d.hidden = false; d.textContent = "";
+  if (state === "busy") { d.className = "detect2 busy"; d.append(Object.assign(document.createElement("span"), { className: "spin" }), document.createTextNode(" Reading the label…")); return; }
+  if (!L) { d.className = "detect2 none"; d.textContent = "Couldn't read the label. Add the details below."; $("aMore").open = true; return; }
+  d.className = "detect2 ok"; const g = document.createElement("b"); g.className = "dg"; g.textContent = ((L.grader || "") + " " + (L.grade || "")).trim() || "Graded";
+  const n = document.createElement("div"); n.className = "dn"; n.textContent = L.full || L.name || "Slab";
+  const c = document.createElement("small"); c.textContent = L.cert ? "Cert " + L.cert : "No cert found";
+  const tx = document.createElement("div"); tx.append(n, c); d.append(g, tx);
+}
+async function addDetect() {
+  const tok = ++addTok; addRead = null; detectShow("busy");
+  const files = [addFront, addBack].filter(Boolean), reads = await Promise.all(files.map(readScan)); if (tok !== addTok) return;
+  // the side with a readable label (name or grade) is the front; graders print the label on the front
+  const score = (o) => (o && !o.none ? (o.name ? 2 : 0) + (o.grade ? 2 : 0) + (o.cert ? 1 : 0) : 0);
+  if (files.length === 2 && score(reads[1]) > score(reads[0])) { [addFront, addBack] = [addBack, addFront]; reads.reverse(); addSync(); }
+  const o = reads.find((x) => score(x) > 0);
+  if (!o) { detectShow("none"); return; }
+  const L = visionL(o); if (!L.cert) { const other = reads.find((x) => x && x !== o && x.cert); if (other) L.cert = String(other.cert).replace(/\D/g, ""); }   // some slabs print the cert on the back
+  addRead = L; const nm = (L.full || L.name || "").replace(/\s+/g, " ").trim();
+  $("aName").value = nm ? nm.replace(/\b([A-Z])([A-Z']+)\b/g, (m, a2, b2) => a2 + b2.toLowerCase()) : $("aName").value;
+  $("aGrader").value = L.grader || ""; $("aGrade").value = L.grade || ""; $("aCert").value = L.cert || "";
+  detectShow("ok", L);
+}
+$("aBoth").addEventListener("change", () => { const fs = [...$("aBoth").files]; if (!fs.length) return; addFront = fs[0]; addBack = fs[1] || null; addSync(); addDetect(); $("aBoth").value = ""; });
+$("aFront").addEventListener("change", () => { const f = $("aFront").files[0]; if (!f) return; addFront = f; addSync(); addDetect(); });
+$("aBack").addEventListener("change", () => { const f = $("aBack").files[0]; if (!f) return; addBack = f; addSync(); if (!addRead) addDetect(); });
+$("aSwap").addEventListener("click", () => { [addFront, addBack] = [addBack, addFront]; addSync(); });
 function openAdd(cert, name) {
-  addFront = addBack = null; ["aFrontPrev", "aBackPrev"].forEach((id) => { $(id).hidden = true; $(id).removeAttribute("src"); });
-  $("aFront").value = $("aBack").value = $("aName").value = ""; $("aCert").value = cert || ""; $("aName").value = name || ""; $("addSave").disabled = true;
+  addFront = addBack = null; addRead = null; addTok++; addSync(); $("aDetect").hidden = true; $("aMore").open = false;
+  $("aFront").value = $("aBack").value = $("aBoth").value = ""; $("aName").value = name || ""; $("aCert").value = cert || ""; $("aGrader").value = $("aGrade").value = "";
   $("vault").hidden = true; info.hidden = true; $("addSheet").hidden = false; $("scrim").hidden = false;
 }
 $("addCancel").addEventListener("click", () => { if (GO === "add") { location.replace("case.html"); return; } closeSheets(); });
@@ -2129,10 +2182,11 @@ async function shrink(file, maxH) {
 $("addSave").addEventListener("click", async () => {
   if (!addFront) return; const btn = $("addSave"); btn.disabled = true; btn.textContent = "Saving…";
   try {
-    const name = $("aName").value.trim() || "My slab", cert = $("aCert").value.replace(/\D/g, "");
+    const name = $("aName").value.trim() || "My slab", cert = $("aCert").value.replace(/\D/g, ""), grader = $("aGrader").value.trim().toUpperCase(), grade = $("aGrade").value.trim();
     let back = addBack ? await shrink(addBack, 1100) : null, auto = false;
     if (!back) { try { back = await autoBack(addFront, name, cert); auto = !!back; } catch (e) { back = null; } }
-    const s = { id: "s" + Date.now(), name, cert, autoBack: auto, front: await shrink(addFront, 1100), back, created: Date.now() };
+    const s = { id: "s" + Date.now(), name, cert, autoBack: auto, front: await shrink(addFront, 1100), back, created: Date.now(),
+      info: { grader, grade, cert, lines: addRead ? addRead.lines : [], pending: true } };
     try { await store.put(s); } catch (e) { toast("Added for now (this browser can't save it)"); }
     if (GO === "add") { toast("Added to your vault"); const r = autoResearch(s).catch(() => {}); await Promise.race([r, new Promise((ok) => setTimeout(ok, 5000))]); location.replace("case.html"); return; }   // back to the case, where it now shows
     slabs.push(s); closeSheets(); selectSlab(s.id); toast("Added. Scanning for sales and history…"); autoResearch(s).then((ok) => toast(ok ? "Found it. Market data loaded" : "Added. No public sales found yet"));
