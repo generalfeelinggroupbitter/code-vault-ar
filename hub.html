@@ -100,7 +100,7 @@ h2 { font: 900 30px/1.05 Poppins, sans-serif; letter-spacing: -.03em; margin: 6p
 .empty { color: var(--muted); text-align: center; padding: 18px; }
 
 .about { margin: -2px 2px 12px; color: var(--muted); font: 600 12.5px/1.4 Poppins, sans-serif; }
-.subtabs { display: flex; gap: 6px; margin: 4px 0 16px; }
+.subtabs { display: flex; gap: 6px; margin: 4px 0 16px; overflow-x: auto; scrollbar-width: none; } .subtabs::-webkit-scrollbar { display: none; } .subtabs button { flex: none; }
 .subtabs button { border: 0; background: var(--soft); border-radius: 99px; padding: 9px 14px; font: 800 13px Poppins, sans-serif; color: var(--muted); }
 .subtabs button[aria-pressed="true"] { background: var(--ink); color: #fff; }
 .btile { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; color: #fff; font: 900 17px Poppins, sans-serif; flex: none; margin: 0 auto; }
@@ -333,7 +333,7 @@ function baseRow(b, extra) {
 }
 function subTabs(main, cur) {
   const t = el("div", "subtabs");
-  [["base", "My Bases"], ["base/discover", "Discover"], ["base/crew", "Crew"]].forEach(([r, label]) => {
+  [["base", "Bases"], ["base/discover", "Discover"], ["base/crew", "Crew"], ["base/messages", "Messages"]].forEach(([r, label]) => {
     const b = el("button", "", label); b.type = "button"; b.setAttribute("aria-pressed", String(r === cur)); b.addEventListener("click", () => go(r));
     if (r === "base" && totalUnread()) b.append(el("i", "dot")); t.append(b);
   });
@@ -471,11 +471,35 @@ function chatCard(main, b) {
   else c.append(el("div", "ccl", "No messages yet. Say hi!"));
   c.addEventListener("click", () => go("b/" + b.id + "/chat")); main.append(c);
 }
+/* ---------- Messages: your one-to-one chats ---------- */
+function dmThreads() {
+  const out = [];
+  for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("cv.social.dm.")) { const code = k.slice(13), m = store.get("dm." + code, []); if (m.length) out.push({ code, last: m[m.length - 1] }); } }
+  return out.sort((a, b) => (a.last.at < b.last.at ? 1 : -1));
+}
+function renderMessages(main) {
+  main.append(el("div", "eb", "Code Base"), el("h2", "", "Messages"), el("p", "lead", "Your one-to-one chats. You can message anyone whose settings let you."));
+  subTabs(main, "base/messages");
+  const th = dmThreads();
+  if (!th.length) main.append(el("div", "empty", "No messages yet."));
+  th.forEach(({ code, last }) => {
+    const p = INDEX.find((x) => x.code === code) || { code, color: "#111" };
+    const r = el("button", "row"); r.type = "button"; const tx = el("div", "tx");
+    tx.append(el("b", "", "@" + code), el("small", "", "You: " + last.text));
+    r.append(avatar(p), tx, el("span", "tag", new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })));
+    r.addEventListener("click", () => go("dm/" + code)); main.append(r);
+  });
+  const can = INDEX.filter((p) => canMessage(p) && !th.some((t) => t.code === p.code));
+  if (can.length) {
+    main.append(el("div", "sec", "Start a chat"));
+    can.forEach((p) => { const r = rowFor(p, el("span", "plus", "✉︎")); r.addEventListener("click", (e) => { e.stopImmediatePropagation(); go("dm/" + p.code); }, true); main.append(r); });
+  }
+}
 function renderDM(main, code) {
   const p = INDEX.find((x) => x.code === code); if (!p) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
   if (!canMessage(p)) { go("@" + code); return; }
   document.body.classList.add("chatting");
-  const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => go("@" + code));
+  const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base/messages")));
   const t = el("div", "tx"); t.append(el("b", "", "@" + code), el("small", "", inCrew(code) ? "In your crew" : "Not in your crew")); head.append(back, avatar(p, 40), t); main.append(head);
   const list = el("div", "chlist"); main.append(list);
   const msgs = store.get("dm." + code, []);
@@ -559,6 +583,7 @@ function renderRed(main) {
 
 /* ---------- a profile ---------- */
 async function renderProfile(main, code) {
+  if (code && code === myProfile().code) { go("me"); return; }   // your own profile: no follow or message buttons, just your page
   const p0 = INDEX.find((p) => p.code === code); if (!p0) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
   const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => history.length > 1 ? history.back() : go(p0.kind === "creator" ? "red" : "base/crew")); main.append(back);
   const top = el("div", "pf"); top.append(avatar(p0, 92), el("h2", "", nameOf(p0)), el("div", "cn", p0.kind === "creator" ? "Code Red creator" : "Collector"), el("p", "", p0.bio)); main.append(top);
@@ -569,7 +594,6 @@ async function renderProfile(main, code) {
   if (canMessage(p0)) { const m = el("a", "mini ghost", "Message"); m.href = "#dm/" + code; acts.append(m); }
   if (canSee(p0)) { const c = el("a", "mini ghost", "Display case"); c.href = "case.html?vault=" + code; acts.append(c); }
   main.append(acts);
-  if (!canMessage(p0)) main.append(el("div", "dmnote", "✉︎ " + dmWhy(p0)));
   if (!canSee(p0)) {
     const l = el("div", "locked"); l.innerHTML = '<svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
     l.append(el("h3", "", "This vault is private"), el("p", "", "Only @" + code + "'s crew can see it. Send a request, and once they accept, it opens up."));
@@ -628,6 +652,7 @@ function renderMe(main) {
   else { cn.addEventListener("input", check); check(); }
 
   const f3 = el("label", "field"), bio = el("textarea"); bio.value = me.bio || ""; bio.placeholder = "What do you collect?"; bio.maxLength = 160; f3.append(el("span", "", "Bio"), bio);
+  { const n = dmThreads().length, m = el("a", "big ghost wide", "✉︎ Messages" + (n ? " · " + n : "")); m.href = "#base/messages"; m.style.margin = "0 0 16px"; main.append(m); }
   main.append(f1, f3);
   const f4 = el("div", "field"); f4.append(el("span", "", "Who can see your vault"));
   const seg = el("div", "seg"); seg.style.gridTemplateColumns = "1fr 1fr"; let vis = me.visibility === "public" ? "public" : "private";
@@ -681,7 +706,7 @@ function render() {
   document.body.classList.remove("chatting");
   $("tCodebase").classList.toggle("has", totalUnread() > 0);
   if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
-  else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else renderMyBases(main);
+  else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else if (h === "base/messages") renderMessages(main); else renderMyBases(main);
 }
 $("tCodebase").addEventListener("click", () => go("base")); $("tRed").addEventListener("click", () => go("red")); $("tMe").addEventListener("click", () => go("me"));
 addEventListener("hashchange", () => { $("sheet").hidden = true; render(); });
