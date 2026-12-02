@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-343 cards, 2728 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+346 cards, 2822 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2669,6 +2669,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-21 at $25
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $525
 
+## 2021 Pokémon Evolving Skies Umbreon VMAX #215/203 Alternate Art
+`umbreon-vmax-evolving-skies-alt-art-215` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 10**: 26 sales, newest 2026-12-02 at $3,200
+- **PSA 9**: 3 sales, newest 2026-11-26 at $1,776
+- **PSA 8**: 4 sales, newest 2026-11-28 at $1,825
+- **PSA 1.5**: 1 sale, newest 2026-11-24 at $710
+
+## 2021 Pokémon Fusion Strike Gengar VMAX #271/264 Alternate Art
+`gengar-vmax-fusion-strike-alt-art-271` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 10**: 20 sales, newest 2026-12-01 at $1,925
+- **PSA 9**: 9 sales, newest 2026-12-02 at $825
+- **PSA 8**: 1 sale, newest 2026-11-29 at $800
+- **PSA 7**: 1 sale, newest 2026-11-24 at $600
+
 ## 2022 Pokémon Japanese S-P Promo Lugia V #324 (Lugia Get Challenge)
 `lugia-v-sp-324-get-challenge-jp` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics
 
@@ -2680,6 +2696,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-30 at $30
 - **Raw**: 1 sale, newest 2025-12-08 at $12
 - **CGC Pristine 10**: 1 sale, newest 2026-09-21 at $110
+
+## 2023 Pokémon Crown Zenith Giratina VSTAR #GG69 Galarian Gallery
+`giratina-vstar-crown-zenith-gg69` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 10**: 16 sales, newest 2026-12-02 at $400
+- **PSA 9**: 11 sales, newest 2026-12-02 at $240
+- **PSA 6**: 1 sale, newest 2026-11-24 at $210
+- **CGC 10**: 1 sale, newest 2026-11-20 at $285
 
 ## 2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle
 `ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-02 · eBay (3-year)

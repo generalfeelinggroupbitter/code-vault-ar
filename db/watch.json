@@ -7,12 +7,6 @@
    "added": "2026-12-03"
   },
   {
-   "name": "2021 Pokemon Evolving Skies Umbreon VMAX Alternate Art #215",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "1999 Pokemon Japanese Promo Tropical Mega Battle Tropical Wind",
    "cat": "grail",
    "why": "classic grail seed list",
@@ -31,31 +25,13 @@
    "added": "2026-12-03"
   },
   {
-   "name": "1999 Pokemon Jungle 1st Edition Pikachu #60",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "1998 Pokemon Japanese Promo Trophy Pikachu No.1 Trainer",
    "cat": "grail",
    "why": "classic grail seed list",
    "added": "2026-12-03"
   },
   {
-   "name": "2022 Pokemon Crown Zenith Giratina VSTAR Gold #GG69",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "2019 Pokemon Japanese Tag All Stars Mewtwo & Mew GX Special Art",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "2021 Pokemon Fusion Strike Gengar VMAX Alternate Art #271",
    "cat": "grail",
    "why": "classic grail seed list",
    "added": "2026-12-03"
@@ -184,6 +160,34 @@
   {
    "name": "2005 Pokemon EX Deoxys Rayquaza Gold Star #107",
    "id": "rayquaza-ex-deoxys-gold-star-107",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1999 Pokemon Jungle 1st Edition Pikachu #60",
+   "id": "",
+   "result": "skipped",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2021 Pokemon Evolving Skies Umbreon VMAX Alternate Art #215",
+   "id": "umbreon-vmax-evolving-skies-alt-art-215",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2021 Pokemon Fusion Strike Gengar VMAX Alternate Art #271",
+   "id": "gengar-vmax-fusion-strike-alt-art-271",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2022 Pokemon Crown Zenith Giratina VSTAR Gold #GG69",
+   "id": "giratina-vstar-crown-zenith-gg69",
    "result": "added",
    "on": "2026-12-03",
    "cat": "grail"
