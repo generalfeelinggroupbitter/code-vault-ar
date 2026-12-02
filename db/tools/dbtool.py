@@ -49,6 +49,7 @@ CARDS = os.path.join(DB, "cards")
 INDEX = os.path.join(DB, "index.json")
 WATCH = os.path.join(DB, "watch.json")
 TODAY = datetime.date.today().isoformat()
+MIN_USD = 50   # common cards are left out for now: a card is only kept if at least one of its sales (any grade) is $50 or more; the owner's own scans are always kept
 
 
 def load(p, default=None):
@@ -253,6 +254,10 @@ def main(a):
                 n.setdefault("asOf", TODAY)
                 path = os.path.join(CARDS, n["id"] + ".json")
                 out = merge(load(path), n)
+                top = max([float(x.get("usd", 0)) for x in out.get("sales", []) if "·" not in str(x.get("g", ""))] or [0])
+                if top < MIN_USD and out.get("why") not in ("scan", "vault") and not os.path.exists(path):
+                    print(f"SKIPPED {n['id']}: common card, no sale of ${MIN_USD} or more (top ${top:,.0f})")
+                    continue
                 errs = check_card(out)
                 if errs:
                     bad += 1
