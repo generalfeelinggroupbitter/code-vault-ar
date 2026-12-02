@@ -141,6 +141,15 @@ h2 { font: 900 30px/1.05 Poppins, sans-serif; letter-spacing: -.03em; margin: 6p
 .fquote { margin: 8px 0 22px; padding: 14px 0 14px 16px; border-left: 4px solid var(--red); font: 800 22px/1.25 Poppins, sans-serif; letter-spacing: -.01em; color: var(--ink); }
 .fend { color: var(--red); font-size: 12px; text-align: right; }
 .fbar { position: fixed; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px 16px calc(env(safe-area-inset-bottom) + 12px); background: rgba(251,250,247,.96); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 -1px 0 rgba(0,0,0,.08); max-width: 640px; margin: 0 auto; }
+
+.merow { background: var(--soft); border-radius: 18px; margin-bottom: 8px; padding-bottom: 12px; }
+.merow .row { margin: 0; background: none; }
+.mystrip { display: flex; gap: 10px; overflow-x: auto; padding: 2px 12px 2px; scrollbar-width: none; }
+.mystrip::-webkit-scrollbar { display: none; }
+.ms { flex: none; width: 78px; border: 0; background: none; padding: 0; text-align: left; }
+.ms img { width: 78px; height: 112px; object-fit: contain; background: #e6e6e8; border-radius: 9px; display: block; }
+.ms small { display: block; font: 700 10.5px/1.2 Poppins, sans-serif; color: var(--ink); margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.addmine { display: inline-block; background: #fff; border-radius: 99px; padding: 9px 14px; font: 800 13px Poppins, sans-serif; text-decoration: none; color: var(--red); }
 </style>
 </head>
 <body>
@@ -189,7 +198,7 @@ const myRequests = () => store.get("requests", ME.requests);
 const mySent = () => store.get("sent", []);
 const myFollowing = () => store.get("following", ME.following);
 const inCrew = (code) => myCrew().includes(code);
-const canSee = (p) => p.visibility === "public" || (p.visibility === "crew" && inCrew(p.code));
+const canSee = (p) => p.visibility === "public" || inCrew(p.code);   // friends (your Crew) can always see each other, private or not
 
 async function profile(code) {
   if (!cache[code]) cache[code] = fetch("social/" + code + ".json", { cache: "no-cache" }).then((r) => r.json());
@@ -204,12 +213,12 @@ function rowFor(p, extra) {
   r.append(avatar(p), tx);
   if (extra) r.append(extra);
   else if (canSee(p) && (p.thumbs || []).length) { const f = el("div", "fan"); (p.thumbs || []).slice(0, 3).forEach((u) => { const im = el("img"); im.src = u; im.alt = ""; im.loading = "lazy"; f.append(im); }); r.append(f); }
-  else r.append(el("span", "tag", p.visibility === "private" ? "🔒 Private" : "Crew only"));
+  else r.append(el("span", "tag", "🔒 Private"));
   r.addEventListener("click", () => go("@" + p.code));
   return r;
 }
 function renderCodebase(main) {
-  main.append(el("div", "eb", "Code Base"), el("h2", "", "Your Crew"), el("p", "lead", "Friends you've added. See their collections and hold their slabs in AR."));
+  main.append(el("div", "eb", "Code Base"), el("h2", "", "Your Crew"), el("p", "lead", "Your Crew is your friends. Send a friend request, and they can accept or deny it. Friends can see each other's Crew-only vaults."));
   subTabs(main, "base/crew");
   const s = el("label", "search"); s.innerHTML = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
   const q = el("input"); q.placeholder = "Find a Code Name"; q.autocapitalize = "off"; q.spellcheck = false; s.append(q); main.append(s);
@@ -222,23 +231,31 @@ function renderCodebase(main) {
   });
   const req = myRequests().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   if (req.length) {
-    main.append(el("div", "sec", "Requests"));
+    main.append(el("div", "sec", "Friend requests"));
     req.forEach((p) => {
       const box = el("div"); box.style.display = "flex"; box.style.gap = "6px";
-      const ok = el("button", "mini", "Accept"), no = el("button", "mini ghost", "Decline"); ok.type = no.type = "button";
-      ok.addEventListener("click", (e) => { e.stopPropagation(); store.set("crew", [...new Set([...myCrew(), p.code])]); store.set("requests", myRequests().filter((c) => c !== p.code)); toast("@" + p.code + " is in your Crew"); render(); });
-      no.addEventListener("click", (e) => { e.stopPropagation(); store.set("requests", myRequests().filter((c) => c !== p.code)); render(); });
-      box.append(ok, no); main.append(rowFor(p, box));
+      box.append(btn("mini", "Accept", () => acceptFriend(p.code)), btn("mini ghost", "Deny", () => denyFriend(p.code))); main.append(rowFor(p, box));
     });
   }
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   const h = el("div", "sec"); h.append(el("span", "", "Your crew · " + crew.length)); main.append(h);
-  if (!crew.length) main.append(el("div", "empty", "No one yet. Search a Code Name to add a friend."));
+  if (!crew.length) main.append(el("div", "empty", "No friends yet. Search a Code Name and tap + Add friend."));
   crew.forEach((p) => main.append(rowFor(p)));
   main.append(el("div", "sec", "Public vaults"));
   const pub = INDEX.filter((p) => p.kind === "collector" && p.visibility === "public" && !inCrew(p.code));
   if (!pub.length) main.append(el("div", "empty", "Every public vault is already in your crew. Check Code Red for creators."));
   pub.forEach((p) => main.append(rowFor(p)));
+}
+
+/* ---------- friends (your Crew): add, accept or deny, cancel, remove ---------- */
+function btn(cls, text, fn) { const b = el("button", cls, text); b.type = "button"; b.addEventListener("click", (e) => { e.stopPropagation(); fn(); render(); }); return b; }
+const acceptFriend = (code) => { store.set("crew", [...new Set([...myCrew(), code])]); store.set("requests", myRequests().filter((c) => c !== code)); toast("You and @" + code + " are now friends"); };
+const denyFriend = (code) => { store.set("requests", myRequests().filter((c) => c !== code)); toast("Request from @" + code + " denied"); };
+function friendButtons(code) {
+  if (inCrew(code)) return [el("span", "tag ink", "✓ Friends"), btn("mini ghost", "Remove", () => { store.set("crew", myCrew().filter((c) => c !== code)); toast("@" + code + " removed from your Crew"); })];
+  if (myRequests().includes(code)) return [btn("mini", "Accept", () => acceptFriend(code)), btn("mini ghost", "Deny", () => denyFriend(code))];
+  if (mySent().includes(code)) return [el("span", "tag", "Friend request sent"), btn("mini ghost", "Cancel", () => { store.set("sent", mySent().filter((c) => c !== code)); toast("Request cancelled"); })];
+  return [btn("mini", "+ Add friend", () => { store.set("sent", [...mySent(), code]); toast("Friend request sent to @" + code); })];
 }
 
 /* ---------- Code Base: Bases (themed clubs, public or private with a key) and your Crew ---------- */
@@ -339,7 +356,15 @@ async function renderBase(main, id) {
   }
   const ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
-  if (member && myProfile().code) { const me = myProfile(); const r = el("div", "row"); const tx = el("div", "tx"); tx.append(el("b", "", me.display || "@" + me.code), el("small", "", "@" + me.code + " · you")); r.append(avatar({ display: me.display || me.code, color: me.color }), tx); main.append(r); }
+  if (member && myProfile().code) {   // you, with your own slabs under your name
+    const me = myProfile(), meP = { code: me.code, display: me.display || "@" + me.code, color: me.color, kind: "collector", self: true };
+    const box = el("div", "merow"), r = el("div", "row me"), tx = el("div", "tx");
+    tx.append(el("b", "", me.display || "@" + me.code), el("small", "", "@" + me.code + " · you · " + MINE.length + " slab" + (MINE.length === 1 ? "" : "s"))); r.append(avatar({ display: me.display || me.code, color: me.color }), tx);
+    const strip = el("div", "mystrip");
+    if (!MINE.length) { const a = el("a", "addmine", "+ Add your slabs"); a.href = "index.html?go=add"; strip.append(a); }
+    MINE.forEach((x) => { const b = el("button", "ms"); b.type = "button"; const im = el("img"); im.src = x.front; im.alt = x.name; im.loading = "lazy"; b.append(im, el("small", "", x.name)); b.addEventListener("click", () => openSlab(meP, x)); strip.append(b); });
+    box.append(r, strip); main.append(box);
+  }
   ppl.forEach((p) => main.append(rowFor(p)));
   main.append(el("div", "sec", "Showcase"));
   const g = el("div", "cgrid"); main.append(g); let n = 0;
@@ -403,15 +428,12 @@ async function renderProfile(main, code) {
     const f = myFollowing().includes(code), b = el("button", f ? "mini ghost" : "mini", f ? "Following" : "Follow"); b.type = "button";
     b.addEventListener("click", () => { const l = myFollowing(); store.set("following", f ? l.filter((c) => c !== code) : [...l, code]); render(); });
     acts.append(b);
-  } else if (inCrew(code)) acts.append(el("span", "tag ink", "✓ In your Crew"));
-  else if (myRequests().includes(code)) { const b = el("button", "mini", "Accept request"); b.type = "button"; b.addEventListener("click", () => { store.set("crew", [...new Set([...myCrew(), code])]); store.set("requests", myRequests().filter((c) => c !== code)); toast("@" + code + " is in your Crew"); render(); }); acts.append(b); }
-  else if (mySent().includes(code)) acts.append(el("span", "tag", "Request sent"));
-  else { const b = el("button", "mini", "Add to Crew"); b.type = "button"; b.addEventListener("click", () => { store.set("sent", [...mySent(), code]); toast("Request sent to @" + code); render(); }); acts.append(b); }
+  } else friendButtons(code).forEach((b) => acts.append(b));
   if (canSee(p0)) { const c = el("a", "mini ghost", "Display case"); c.href = "case.html?vault=" + code; acts.append(c); }
   main.append(acts);
   if (!canSee(p0)) {
     const l = el("div", "locked"); l.innerHTML = '<svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
-    l.append(el("h3", "", p0.visibility === "private" ? "This vault is private" : "Crew only"), el("p", "", p0.visibility === "private" ? "Only @" + code + " can see it." : "Add @" + code + " to your Crew to see their slabs."));
+    l.append(el("h3", "", "This vault is private"), el("p", "", "Only @" + code + "'s Crew can see it. Add them as a friend, and once they accept, it opens up."));
     main.append(l); return;
   }
   main.append(el("div", "sec", "Collection"));
@@ -430,7 +452,7 @@ function openSlab(p, s) {
   const x = el("button", "fx", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => ($("sheet").hidden = true));
   const creator = p.kind === "creator", st = s.story || { title: s.name, text: "" };
   const head = el("header", "fhead");
-  head.append(el("div", "fkick", creator ? "Code Red · Feature" : "From @" + p.code + "'s vault"), el("h1", "ftitle", st.title), el("p", "fdeck", s.name + " · " + gradeOf(s)));
+  head.append(el("div", "fkick", creator ? "Code Red · Feature" : p.self ? "From your vault" : "From @" + p.code + "'s vault"), el("h1", "ftitle", st.title), el("p", "fdeck", s.name + (gradeOf(s) ? " · " + gradeOf(s) : "")));
   const by = el("div", "fby"), who = el("div"); who.append(el("b", "", "By " + p.display), el("small", "", "@" + p.code)); by.append(avatar(p, 36), who); head.append(by);
   const hero = el("figure", "fhero"), im = el("img"); im.src = s.front; im.alt = s.name; hero.append(im);
   const cap = el("figcaption", "", s.name + ", " + gradeOf(s) + ". From the collection of @" + p.code + "."); hero.append(cap);
@@ -442,7 +464,8 @@ function openSlab(p, s) {
   } else body.append(el("p", "drop", st.text || "No story yet."));
   body.append(el("div", "fend", "■"));
   const bt = el("div", "fbar"), hold = el("a", "big", "Hold it in AR"), cs = el("a", "big ghost", "Display case");
-  hold.href = "index.html?vault=" + p.code + "&slab=" + encodeURIComponent(s.id) + "&go=hold"; cs.href = "case.html?vault=" + p.code; bt.append(hold, cs);
+  hold.href = p.self ? "index.html?go=hold&slab=" + encodeURIComponent(s.id) : "index.html?vault=" + p.code + "&slab=" + encodeURIComponent(s.id) + "&go=hold";
+  cs.href = p.self ? "case.html" : "case.html?vault=" + p.code; bt.append(hold, cs);
   inn.append(x, head, hero, body, bt);
   $("sheet").hidden = false; inn.scrollTop = 0;
 }
@@ -467,12 +490,12 @@ function renderMe(main) {
   const f3 = el("label", "field"), bio = el("textarea"); bio.value = me.bio; bio.placeholder = "What do you collect?"; bio.maxLength = 160; f3.append(el("span", "", "Bio"), bio);
   main.append(f1, f2, f3);
   const f4 = el("div", "field"); f4.append(el("span", "", "Who can see your vault"));
-  const seg = el("div", "seg"); let vis = me.visibility;
-  [["public", "Public"], ["crew", "Crew only"], ["private", "Private"]].forEach(([k, t]) => {
+  const seg = el("div", "seg"); seg.style.gridTemplateColumns = "1fr 1fr"; let vis = me.visibility === "public" ? "public" : "private";
+  [["public", "Public"], ["private", "Private"]].forEach(([k, t]) => {
     const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(vis === k));
     b.addEventListener("click", () => { vis = k; [...seg.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b))); expl.textContent = EXPL[k]; }); seg.append(b);
   });
-  const EXPL = { public: "Anyone can see your slabs and hold them in AR.", crew: "Only your Crew can see and hold your slabs.", private: "Only you can see your vault." };
+  const EXPL = { public: "Anyone can see your slabs and hold them in AR.", private: "Hidden from everyone except your Crew. Once you're friends, they can see it." };
   const expl = el("div", "hint"); expl.style.color = "var(--muted)"; expl.textContent = EXPL[vis];
   f4.append(seg, expl); main.append(f4);
   const save = el("button", "big", "Save"); save.type = "button"; save.style.width = "100%";
@@ -510,7 +533,12 @@ Promise.all([
   fetch("social/index.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (INDEX = j.profiles || [])),
   fetch("social/me.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (ME = j)).catch(() => {}),
   fetch("social/bases.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (BASES = j.bases || [])).catch(() => {}),
-  fetch("slabs.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => { let own = false; try { own = localStorage.getItem("cv.owner") === "1"; } catch (e) {} MINE = own ? j.filter((s) => !s.grail) : []; }).catch(() => {}),
+  fetch("slabs.json", { cache: "no-cache" }).then((r) => r.json()).then(async (j) => {
+    let own = false; try { own = localStorage.getItem("cv.owner") === "1"; } catch (e) {}
+    const added = await new Promise((res) => { try { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" });
+      r.onsuccess = () => { try { const q = r.result.transaction("slabs", "readonly").objectStore("slabs").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); } catch (e) { res([]); } }; r.onerror = () => res([]); } catch (e) { res([]); } });
+    MINE = [...(own ? j.filter((s) => !s.grail) : []), ...added.map((x) => ({ id: x.id, name: x.name || "My slab", front: x.front ? URL.createObjectURL(x.front) : "", info: x.info || {} }))];
+  }).catch(() => {}),
 ]).then(render).catch(() => { $("main").append(el("div", "empty", "Couldn't load. Check your connection.")); });
 })();
 </script>

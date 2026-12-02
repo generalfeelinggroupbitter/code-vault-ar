@@ -67,8 +67,8 @@ PROFILES = [
          slab("dark-charizard", "My Rocket grail", "Pulled together over two years of trades. My favourite slab to show friends."),
          slab("disco-blastoise", "Shell shock", "The Disco Blastoise was a lucky auction win at 3 a.m."),
      ]},
-    {"code": "gymleaderkai", "display": "Kai", "kind": "collector", "visibility": "crew", "color": "#111111",
-     "bio": "Vintage holos, slowly. Sample collector, crew-only vault.",
+    {"code": "gymleaderkai", "display": "Kai", "kind": "collector", "visibility": "private", "color": "#111111",
+     "bio": "Vintage holos, slowly. Sample collector, private vault.",
      "slabs": [
          slab("venusaur-8bit", "Pixel perfect", "The 8-bit test print. Everyone asks what it is, which is the best part."),
          slab("typhlosion", "Neo forever", "Neo Genesis was my first booster box as a kid."),
