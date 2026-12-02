@@ -2267,7 +2267,7 @@ function cvData(s) {
 }
 function cvEstimate(d) {   // sales in your grade (nearby grades a little), newer sales weigh more; curated value wins
   { const me = (d.grader + " " + d.grade).toLowerCase(), my = cvNum(d.grade);   // the market: average of the last 5 sales in exactly this grade
-    const same = (d.sales || []).filter((x) => x.usd > 0 && !String(x.g).includes("·") && (String(x.g).toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader).toUpperCase()) && cvNum(x.g) === my && !/pristine|black/i.test(x.g) === !/pristine|black/i.test(me)))).sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 5);
+    const same = (d.sales || []).filter((x) => x.usd > 0 && x.x !== "outlier" && !String(x.g).includes("·") && (String(x.g).toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader).toUpperCase()) && cvNum(x.g) === my && !/pristine|black/i.test(x.g) === !/pristine|black/i.test(me)))).sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 5);
     if (same.length) { const v = same.reduce((a, x) => a + x.usd, 0) / same.length; return { t: cvMoney(v), sub: "avg of last " + same.length + (same.length > 1 ? " · " + cvMoney(Math.min(...same.map((x) => x.usd))) + " – " + cvMoney(Math.max(...same.map((x) => x.usd))) : ""), last5: true, n: same.length }; } }
   if (d.market && d.market.text) return { t: d.market.text, sub: d.market.sub || "" };
   const my = cvNum(d.grade), now = Date.now(), yrs = (x) => (now - new Date(String(x.d).length === 7 ? x.d + "-15" : x.d)) / 3.156e10;
@@ -2320,12 +2320,19 @@ function cvDetail() {
   cvDrawer.append(tabs); const bd = el("div", "bd"); cvDrawer.append(bd);
   const me = (d.grader + " " + d.grade).toLowerCase(), sales = (d.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
   if (cvTab === "value") { const est = cvEstimate(d); bd.append(el("div", "k", est && est.last5 ? "Market value" : "Estimated value"), el("div", "big", est ? est.t : "—"));
-    if (d.market && d.market.basis) bd.append(el("div", "note", d.market.basis)); else if (est) bd.append(el("div", "note", est.last5 ? (est.n === 1 ? "The only verified sale in exactly this grade so far." : "The average of the last " + est.n + " verified sales in exactly this grade.") : "From recent sales in this grade. Newer sales count more."));
+    if (d.market && d.market.basis) bd.append(el("div", "note", d.market.basis)); else if (est) bd.append(el("div", "note", est.last5 ? (est.n === 1 ? "The only verified sale in exactly this grade so far." : est.n < 5 ? "The average of all " + est.n + " verified sales in exactly this grade (we use the last 5 once there are more)." : "The average of the last 5 verified sales in exactly this grade.") : "From recent sales in this grade. Newer sales count more."));
     if (d.pop && d.pop.length) { bd.append(el("div", "k", "Population")); const ol = el("ol"); d.pop.forEach(([g, n]) => { const li = el("li", g.toLowerCase() === me ? "me" : ""); li.append(el("span", "", g), el("b", "", String(n))); ol.append(li); }); bd.append(ol); } }
-  else if (cvTab === "sales") { bd.append(el("div", "k", "Recent sales · your grade highlighted")); const ol = el("ol");
-    sales.slice(0, 20).forEach((s) => { const li = el("li", String(s.g).toLowerCase() === me ? "me" : ""); li.append(el("span", "", s.g), el("b", "", cvMoney(s.usd)));
-      const sm = el("small"); if (s.url) { const a = el("a", "", cvNice(s.d) + " · " + s.v + " ↗"); a.href = s.url; a.target = "_blank"; a.rel = "noopener"; sm.append(a); } else sm.textContent = cvNice(s.d) + " · " + s.v; li.append(sm); ol.append(li); });
-    bd.append(ol); if (d.source) bd.append(el("div", "k", "Sources · " + d.source)); }
+  else if (cvTab === "sales") {   // your grade first (newest first), then the nearest grades
+    const my = cvNum(d.grade), isMe = (s) => String(s.g).toLowerCase() === me;
+    const mineS = sales.filter(isMe), sis = sales.filter((s) => String(s.g).includes("·")), others = sales.filter((s) => !isMe(s) && !String(s.g).includes("·")).sort((a, b) => { const da = Math.abs(cvNum(a.g) - my), db = Math.abs(cvNum(b.g) - my); return (isNaN(da) ? 99 : da) - (isNaN(db) ? 99 : db) || (a.d < b.d ? 1 : -1); });
+    let ol = el("ol"); bd.append(el("div", "k", "Your grade · " + d.grader + " " + d.grade + " · " + mineS.length + (mineS.length === 1 ? " sale" : " sales")));
+    if (!mineS.length) bd.append(el("div", "note", "No sale in exactly this grade yet."));
+    const row = (s) => { const li = el("li", isMe(s) ? "me" : ""); li.append(el("span", "", s.g), el("b", "", cvMoney(s.usd)));
+      const sm = el("small"); if (s.url) { const a = el("a", "", cvNice(s.d) + " · " + s.v + " ↗"); a.href = s.url; a.target = "_blank"; a.rel = "noopener"; sm.append(a); } else sm.textContent = cvNice(s.d) + " · " + s.v; li.append(sm); ol.append(li); };
+    mineS.forEach(row); if (mineS.length) bd.append(ol);
+    if (others.length) { bd.append(el("div", "k", "Other grades")); ol = el("ol"); others.slice(0, 15).forEach(row); bd.append(ol); }
+    if (sis.length) { bd.append(el("div", "k", "Related cards (not this card)")); ol = el("ol"); sis.slice(0, 8).forEach(row); bd.append(ol); }
+    if (d.source) bd.append(el("div", "k", "Sources · " + d.source)); }
   else if (cvTab === "history") { const tl = el("div", "tl"); (d.story || []).forEach(([y, t]) => { const p = el("p"); p.append(el("b", "", y + "  "), document.createTextNode(t)); tl.append(p); }); bd.append(tl); }
   else { live.forEach((q) => { const a = el("a", "", q.type + " · " + q.g + " · " + cvMoney(q.usd) + " · " + q.site + " ↗"); a.href = q.url; a.target = "_blank"; a.rel = "noopener"; bd.append(a); }); }
 }
