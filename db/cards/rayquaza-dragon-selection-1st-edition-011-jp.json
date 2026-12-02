@@ -1,0 +1,748 @@
+{
+ "id": "rayquaza-dragon-selection-1st-edition-011-jp",
+ "name": "2012 Pokémon Japanese Black & White Dragon Selection 1st Edition Rayquaza #011 Holo",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA",
+  "DRAGON SELECTION"
+ ],
+ "not": [
+  "KOREAN"
+ ],
+ "certs": {
+  "69019774": "PSA 10",
+  "69019734": "PSA 10"
+ },
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 810,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 961,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC 8",
+   "usd": 31,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 4",
+   "usd": 15,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "CGC Pristine 10",
+   "usd": 525,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "Raw",
+   "usd": 57,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 960,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 7",
+   "usd": 45.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "CGC 5",
+   "usd": 10,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 1225,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 249.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "Raw",
+   "usd": 104,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 1",
+   "usd": 54,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 8",
+   "usd": 179.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 1",
+   "usd": 102.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 223.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 1314,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 1300,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 1302,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 1350,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 1318,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 1303,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 86,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 222,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 220,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "CGC 7",
+   "usd": 67.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 269.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 8",
+   "usd": 133.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 1550,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 1536,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 8",
+   "usd": 109.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 275,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "CGC 9",
+   "usd": 73,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "CGC Authentic",
+   "usd": 25.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 1700,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 10",
+   "usd": 1699.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 1",
+   "usd": 90.89,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "Raw",
+   "usd": 44,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "PSA 1",
+   "usd": 78,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 9",
+   "usd": 198,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 9",
+   "usd": 246.88,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 1",
+   "usd": 90,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 9",
+   "usd": 343.75,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 9",
+   "usd": 199,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-27",
+   "g": "PSA 10",
+   "usd": 1592,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-24",
+   "g": "PSA 1",
+   "usd": 100,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 1",
+   "usd": 65,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "Raw",
+   "usd": 39.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-04",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 10",
+   "usd": 1675,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-10",
+   "g": "PSA 1",
+   "usd": 100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-03",
+   "g": "PSA 9",
+   "usd": 205,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "Raw",
+   "usd": 76.02,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-20",
+   "g": "PSA 10",
+   "usd": 1750,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "PSA 9",
+   "usd": 460,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 10",
+   "usd": 1259,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-01",
+   "g": "PSA 5",
+   "usd": 14,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "CGC 9",
+   "usd": 49.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-23",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-20",
+   "g": "PSA 10",
+   "usd": 1525,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 10",
+   "usd": 797,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-08",
+   "g": "PSA 9",
+   "usd": 89.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-03",
+   "g": "PSA 10",
+   "usd": 799.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-21",
+   "g": "PSA 10",
+   "usd": 270,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-02-03",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-30",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-22",
+   "g": "PSA 10",
+   "usd": 246.3,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-03",
+   "g": "PSA 9",
+   "usd": 52,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-08",
+   "g": "PSA 10",
+   "usd": 201.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-03",
+   "g": "PSA 8",
+   "usd": 27.88,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-02",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-25",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-19",
+   "g": "PSA 9",
+   "usd": 56.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-11",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-02",
+   "g": "PSA 10",
+   "usd": 349,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-20",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-28",
+   "g": "PSA 10",
+   "usd": 205,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-23",
+   "g": "PSA 10",
+   "usd": 190,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-07",
+   "g": "PSA 9",
+   "usd": 15.56,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-23",
+   "g": "PSA 9",
+   "usd": 34.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-23",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-06-21",
+   "g": "PSA 10",
+   "usd": 170,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-05",
+   "g": "PSA 9",
+   "usd": 44.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-02",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-05-31",
+   "g": "PSA 10",
+   "usd": 142.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-19",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-13",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-01",
+   "g": "PSA 10",
+   "usd": 88,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-15",
+   "g": "PSA 9",
+   "usd": 64.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-09",
+   "g": "PSA 9",
+   "usd": 23.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-29",
+   "g": "PSA 9",
+   "usd": 25,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-18",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-28",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-11-18",
+   "g": "PSA 10",
+   "usd": 88.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-11-06",
+   "g": "CGC 10",
+   "usd": 130,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-03",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-02",
+   "g": "PSA 10",
+   "usd": 118,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-06",
+   "g": "PSA 10",
+   "usd": 57,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-23",
+   "g": "PSA 6",
+   "usd": 13.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-24",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-23",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-06",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-10",
+   "g": "BGS 9",
+   "usd": 12,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-06-04",
+   "g": "PSA 9",
+   "usd": 36,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-30",
+   "g": "PSA 10",
+   "usd": 80.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-22",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-19",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-01",
+   "g": "PSA 10",
+   "usd": 62.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-03-26",
+   "g": "PSA 9",
+   "usd": 44.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-04",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-02-21",
+   "g": "PSA 10",
+   "usd": 87.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-18",
+   "g": "PSA 10",
+   "usd": 89.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-12",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-02-11",
+   "g": "PSA 10",
+   "usd": 152.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-01-16",
+   "g": "PSA 5",
+   "usd": 6.25,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-01-02",
+   "g": "PSA 10",
+   "usd": 99.9,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-21",
+   "g": "PSA 9",
+   "usd": 31,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-12-11",
+   "g": "PSA 10",
+   "usd": 81.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-11-13",
+   "g": "PSA 9",
+   "usd": 37.2,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "PSA 10 went from about $60-200 (2024-25) to $1,300-2,000 in mid-2026 and has eased to $800-1,000 in late November 2026. The Korean Dragon Selection (Cosmos) Rayquaza is a different card.",
+ "sources": [
+  "Alt",
+  "eBay (3-year)",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "scan",
+ "lang": "jp"
+}
