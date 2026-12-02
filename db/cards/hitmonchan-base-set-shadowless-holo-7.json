@@ -130,15 +130,40 @@
    "g": "PSA 5",
    "usd": 45,
    "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 6",
+   "usd": 69.6,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 6",
+   "usd": 51.6,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "PSA 6",
+   "usd": 43.2,
+   "v": "Fanatics Collect (auction)"
   }
  ],
  "noSales": [],
- "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices.",
+ "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices. Three PSA 6 copies sold cheaply ($15 to $50) on Fanatics on 29 Nov 2026; Fanatics lists them as Shadowless, so they stay (checked 3 Dec 2026).",
  "sources": [
   "Alt",
   "Fanatics"
  ],
  "asOf": "2026-12-03",
  "why": "set",
- "lang": "en"
+ "lang": "en",
+ "searched": [
+  "Alt",
+  "Fanatics"
+ ],
+ "flags": [
+  "PSA 4 sells above PSA 6 ($52 vs $29): check those sales are this card and grade"
+ ]
 }

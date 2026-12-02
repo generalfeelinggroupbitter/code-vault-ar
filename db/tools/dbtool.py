@@ -171,8 +171,8 @@ def sanity(c):
     by = {}
     for s_ in c.get("sales", []):
         g = str(s_.get("g", ""))
-        if "·" in g:
-            continue
+        if "·" in g or (s_.get("x") and s_.get("x") != "outlier"):
+            continue  # sister versions, and sales marked by hand (e.g. x:"listprice"), keep their mark and are not checked
         by.setdefault(g, []).append(s_)
     # 1. outliers: a sale 4x above or below the median of the same grade's sales within 120 days of it (4+ such sales).
     #    Prices move over time, so only nearby sales are compared. If a quarter or more of a grade's sales look like

@@ -41,6 +41,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-29",
+   "g": "PSA 1",
+   "usd": 585,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-11-23",
    "g": "PSA 6",
    "usd": 384,
@@ -63,15 +69,27 @@
    "g": "PSA 4",
    "usd": 252,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 1",
+   "usd": 475,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
  "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices.",
  "sources": [
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-03",
  "why": "set",
- "lang": "en"
+ "lang": "en",
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "eBay"
+ ]
 }

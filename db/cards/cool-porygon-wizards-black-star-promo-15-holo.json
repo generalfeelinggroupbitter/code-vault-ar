@@ -1,0 +1,358 @@
+{
+ "id": "cool-porygon-wizards-black-star-promo-15-holo",
+ "name": "2000 Pokémon Wizards Black Star Promo #15 Cool Porygon Holo (Stadium N64)",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "COOL PORYGON"
+ ],
+ "not": [
+  "JAPANESE",
+  "SM",
+  "XY",
+  "SWSH",
+  "SVP",
+  "CELEBRATIONS",
+  "KOREAN",
+  "CHINESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "Sealed · Raw",
+   "usd": 130,
+   "v": "Alt sold data (best offer, factory sealed)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 52,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 62,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "CGC 8.5",
+   "usd": 85,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 10",
+   "usd": 383.29,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 61,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 80,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "CGC 8.5",
+   "usd": 90,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "Raw",
+   "usd": 91.67,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "Raw",
+   "usd": 81,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 9",
+   "usd": 110.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 9.5",
+   "usd": 144,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 8",
+   "usd": 64.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 312,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 9",
+   "usd": 115.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 120,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "Raw",
+   "usd": 80.85,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 4440,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 6300,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 8",
+   "usd": 72,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 290,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "Sealed · Raw",
+   "usd": 91.88,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "Sealed · Raw",
+   "usd": 114.95,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "CGC 9.5",
+   "usd": 180,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 6175,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "CGC 9.5",
+   "usd": 149,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "CGC 10",
+   "usd": 384,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "CGC 7.5",
+   "usd": 99,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "Sealed · Raw",
+   "usd": 89.99,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "CGC Pristine 10",
+   "usd": 3240,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 10",
+   "usd": 3057,
+   "v": "Goldin (auction, 30 bids)"
+  },
+  {
+   "d": "2026-08-14",
+   "g": "Sealed · Raw",
+   "usd": 146.24,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2026-04-29",
+   "g": "Sealed · Raw",
+   "usd": 175,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2026-04-25",
+   "g": "Sealed · Raw",
+   "usd": 120,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2026-01-14",
+   "g": "PSA 9",
+   "usd": 106.98,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-27",
+   "g": "Sealed · Raw",
+   "usd": 101.99,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "Raw",
+   "usd": 58.79,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-04",
+   "g": "Raw",
+   "usd": 40,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 9",
+   "usd": 88.33,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-17",
+   "g": "PSA 8",
+   "usd": 59.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-09",
+   "g": "CGC 10",
+   "usd": 147.85,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-16",
+   "g": "PSA 9",
+   "usd": 61.1,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-04",
+   "g": "PSA 9",
+   "usd": 48.83,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-11-23",
+   "g": "CGC 8.5",
+   "usd": 34.12,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-31",
+   "g": "CGC 9.5",
+   "usd": 85.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-26",
+   "g": "CGC 9",
+   "usd": 42.7,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-12",
+   "g": "Raw",
+   "usd": 92.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 8",
+   "usd": 21,
+   "v": "Goldin (auction, 3 bids)"
+  },
+  {
+   "d": "2023-12-19",
+   "g": "Raw",
+   "usd": 16.16,
+   "v": "eBay (fixed price, MP)"
+  },
+  {
+   "d": "2023-12-15",
+   "g": "PSA 6",
+   "usd": 17,
+   "v": "Goldin (auction, 3 bids)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 5",
+  "PSA 7"
+ ],
+ "note": "Holo #15 from the Pokémon Stadium N64 bundle. Copies still sealed are kept apart as 'Sealed'.",
+ "sources": [
+  "Alt",
+  "Fanatics Collect",
+  "Goldin",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

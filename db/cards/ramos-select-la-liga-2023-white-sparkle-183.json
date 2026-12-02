@@ -18,6 +18,12 @@
    "url": "https://www.ebay.com/itm/188696318363"
   },
   {
+   "d": "2026-06-22",
+   "g": "PSA 10",
+   "usd": 46.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-04-26",
    "g": "Raw",
    "usd": 22.5,
@@ -62,9 +68,16 @@
  ],
  "note": "eBay three-year sold history (Seller Hub research), checked 2 Dec 2026. Alt had no sales of this card.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Fanatics"
  ],
  "asOf": "2026-12-02",
  "why": "scan",
- "not": []
+ "not": [],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics",
+  "Alt"
+ ]
 }

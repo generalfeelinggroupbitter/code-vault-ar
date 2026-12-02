@@ -253,7 +253,7 @@
   }
  ],
  "noSales": [],
- "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices.",
+ "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices. PSA 1 copies selling above PSA 4 match a real low-grade premium for Base Set PSA 1s (confirmed on Chansey and Zapdos, 3 Dec 2026).",
  "sources": [
   "Alt",
   "Fanatics",
@@ -261,5 +261,13 @@
  ],
  "asOf": "2026-12-03",
  "why": "set",
- "lang": "en"
+ "lang": "en",
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics"
+ ],
+ "flags": [
+  "PSA 1 sells above PSA 4 ($162 vs $105): check those sales are this card and grade"
+ ]
 }

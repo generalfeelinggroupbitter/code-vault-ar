@@ -125,7 +125,9 @@
    "set": "Wizards Black Star Promos",
    "year": 1999,
    "note": "numbered promos",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 10
   },
   {
    "set": "Japanese Base Set (Expansion Pack)",

@@ -1,0 +1,326 @@
+{
+ "id": "birthday-pikachu-wizards-black-star-promo-24-holo",
+ "name": "2000 Pokémon Wizards Black Star Promo #24 _____'s Birthday Pikachu Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BIRTHDAY PIKACHU",
+  "BLACK STAR"
+ ],
+ "not": [
+  "CLASSIC",
+  "WORLD COLLECTION",
+  "CREATE",
+  "25TH",
+  "JAPANESE",
+  "SM",
+  "XY",
+  "SWSH",
+  "SVP",
+  "CELEBRATIONS",
+  "KOREAN",
+  "CHINESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "CGC 8.5",
+   "usd": 275,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "CGC 8.5",
+   "usd": 350,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 248,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "CGC 7.5",
+   "usd": 300,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Signed · PSA 7",
+   "usd": 990,
+   "v": "Fanatics Collect (auction, Mitsuhiro Arita autograph)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8.5",
+   "usd": 295,
+   "v": "Goldin (auction, 15 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 7",
+   "usd": 276,
+   "v": "Goldin (auction, 4 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 7",
+   "usd": 240,
+   "v": "Goldin (auction, 3 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 7",
+   "usd": 233,
+   "v": "Goldin (auction, 4 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 8",
+   "usd": 354,
+   "v": "Goldin (auction, 21 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 8",
+   "usd": 336,
+   "v": "Goldin (auction, 24 bids)"
+  },
+  {
+   "d": "2026-07-02",
+   "g": "PSA 7",
+   "usd": 346.93,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-26",
+   "g": "PSA 6",
+   "usd": 290,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-01",
+   "g": "Raw",
+   "usd": 73.36,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-22",
+   "g": "Raw",
+   "usd": 76.24,
+   "v": "eBay (fixed price, MP)"
+  },
+  {
+   "d": "2026-04-18",
+   "g": "Raw",
+   "usd": 70.85,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 7",
+   "usd": 185,
+   "v": "Goldin (auction, 19 bids)"
+  },
+  {
+   "d": "2026-01-19",
+   "g": "PSA 6",
+   "usd": 336,
+   "v": "Goldin (auction, 33 bids)"
+  },
+  {
+   "d": "2026-01-12",
+   "g": "PSA 9",
+   "usd": 598,
+   "v": "Goldin (auction, 38 bids)"
+  },
+  {
+   "d": "2025-10-17",
+   "g": "PSA 8",
+   "usd": 182.85,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-03",
+   "g": "PSA 6",
+   "usd": 124,
+   "v": "Goldin (auction, 12 bids)"
+  },
+  {
+   "d": "2025-09-08",
+   "g": "Raw",
+   "usd": 174.98,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2025-05-02",
+   "g": "Raw",
+   "usd": 143.33,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-06",
+   "g": "PSA 7",
+   "usd": 119.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-09",
+   "g": "PSA 9",
+   "usd": 240,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-11",
+   "g": "PSA 7",
+   "usd": 100,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-08",
+   "g": "PSA 7",
+   "usd": 119.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-26",
+   "g": "PSA 8",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-21",
+   "g": "PSA 6",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-20",
+   "g": "PSA 7",
+   "usd": 76,
+   "v": "eBay (auction, 13 bids)"
+  },
+  {
+   "d": "2025-01-20",
+   "g": "CGC 9",
+   "usd": 55,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-10",
+   "g": "PSA 7",
+   "usd": 90.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-13",
+   "g": "Raw",
+   "usd": 80,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2024-10-11",
+   "g": "Raw",
+   "usd": 94.99,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2024-09-03",
+   "g": "Signed · PSA 9",
+   "usd": 430,
+   "v": "eBay (fixed price, Veronica Taylor autograph)"
+  },
+  {
+   "d": "2024-07-01",
+   "g": "PSA 8",
+   "usd": 83.1,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-01",
+   "g": "PSA 9",
+   "usd": 178.33,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-03",
+   "g": "PSA 7",
+   "usd": 62,
+   "v": "eBay (auction, 8 bids)"
+  },
+  {
+   "d": "2024-05-16",
+   "g": "PSA 8",
+   "usd": 99.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-05",
+   "g": "Raw",
+   "usd": 72,
+   "v": "eBay (auction, 22 bids, LP)"
+  },
+  {
+   "d": "2024-04-14",
+   "g": "PSA 10",
+   "usd": 1814,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-28",
+   "g": "PSA 8",
+   "usd": 97.48,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-03",
+   "g": "PSA 8",
+   "usd": 95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-01",
+   "g": "Raw",
+   "usd": 52,
+   "v": "eBay (auction, 6 bids)"
+  },
+  {
+   "d": "2023-12-06",
+   "g": "PSA 7",
+   "usd": 74,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-10-06",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Goldin (auction, 19 bids)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 5"
+ ],
+ "note": "Original 2000 card. The 2021 Celebrations reprint is a different card. Slabs labelled 'World Collection' or 'Create-A-Card' were left out until it is clear how they relate.",
+ "sources": [
+  "Alt",
+  "Fanatics Collect",
+  "Goldin",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

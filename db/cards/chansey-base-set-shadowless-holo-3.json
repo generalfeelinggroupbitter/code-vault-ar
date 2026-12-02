@@ -34,14 +34,55 @@
    "g": "PSA 6",
    "usd": 83,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 1",
+   "usd": 111,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 1",
+   "usd": 111,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 1",
+   "usd": 110,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 1",
+   "usd": 110,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 1",
+   "usd": 118,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 1",
+   "usd": 100,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
  "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices.",
  "sources": [
-  "Alt"
+  "Alt",
+  "eBay"
  ],
  "asOf": "2026-12-03",
  "why": "set",
- "lang": "en"
+ "lang": "en",
+ "searched": [
+  "Alt",
+  "eBay"
+ ]
 }

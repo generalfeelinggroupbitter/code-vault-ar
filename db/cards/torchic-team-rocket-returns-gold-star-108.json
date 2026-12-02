@@ -309,7 +309,7 @@
   }
  ],
  "noSales": [],
- "note": "Prices fell sharply from October to late November 2026 (PSA 6: about $24,000 in mid-October, $10,600 on 2 November); use the newest sales.",
+ "note": "Prices fell sharply from October to late November 2026 (PSA 6: about $24,000 in mid-October, $10,600 on 2 November); use the newest sales. Prices swung hard in autumn 2026 (PSA 6 and 7 fell by about half from October to November), so older higher-priced sales make low grades look out of order; the newest sales are the best guide.",
  "sources": [
   "eBay (3-year)"
  ],
@@ -320,5 +320,8 @@
   "PSA 2 sells above PSA 3 ($12,500 vs $8,000): check those sales are this card and grade",
   "PSA 1 sells above PSA 3 ($12,300 vs $8,000): check those sales are this card and grade",
   "PSA 6 sells above PSA 7 ($23,600 vs $14,000): check those sales are this card and grade"
+ ],
+ "searched": [
+  "eBay"
  ]
 }

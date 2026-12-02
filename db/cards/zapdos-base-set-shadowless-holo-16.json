@@ -70,6 +70,24 @@
    "g": "PSA 10",
    "usd": 7760,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 1",
+   "usd": 140,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 1",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 1",
+   "usd": 110,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
@@ -77,9 +95,15 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "eBay"
  ],
  "asOf": "2026-12-03",
  "why": "set",
- "lang": "en"
+ "lang": "en",
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics"
+ ]
 }

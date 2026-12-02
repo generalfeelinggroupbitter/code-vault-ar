@@ -268,14 +268,76 @@
    "g": "PSA 7",
    "usd": 66,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 1",
+   "usd": 85,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 1",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 1",
+   "usd": 83.74,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 1",
+   "usd": 66,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 1",
+   "usd": 56,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 220,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 245.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 1",
+   "usd": 43,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 1",
+   "usd": 100,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
- "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices.",
+ "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. PSA 1 copies really do sell above PSA 2 to 6 here (checked 3 Dec 2026 on eBay: $43 to $66 at auction, $80 to $100 fixed price), a low-grade premium, not a mix-up.",
  "sources": [
   "Alt"
  ],
  "asOf": "2026-12-03",
  "why": "set",
- "lang": "en"
+ "lang": "en",
+ "searched": [
+  "Alt",
+  "eBay"
+ ],
+ "flags": [
+  "PSA 1 sells above PSA 6 ($84 vs $36): check those sales are this card and grade",
+  "PSA 1 sells above PSA 2 ($84 vs $45): check those sales are this card and grade"
+ ]
 }

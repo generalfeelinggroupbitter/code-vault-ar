@@ -65,6 +65,18 @@
    "url": "https://sales-history.fanaticscollect.com/?q=disco%20blastoise"
   },
   {
+   "d": "2025-12-08",
+   "g": "CGC 7.5",
+   "usd": 5411.99,
+   "v": "eBay (auction, 25 bids)"
+  },
+  {
+   "d": "2025-10-29",
+   "g": "CGC 9.5",
+   "usd": 9999,
+   "v": "eBay (fixed price, Seller Hub)"
+  },
+  {
    "d": "2025-04-11",
    "g": "CGC 10",
    "usd": 11950,
@@ -109,7 +121,8 @@
   "Fanatics",
   "Fanatics Collect",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay (3-year)"
  ],
  "asOf": "2026-12-03",
  "why": "vault",
@@ -117,8 +130,23 @@
  "searched": [
   "Heritage",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Alt",
+  "eBay"
  ],
  "popHigher": 11,
- "lang": "en"
+ "lang": "en",
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 5",
+  "PSA 6",
+  "PSA 7",
+  "PSA 8",
+  "PSA 9",
+  "PSA 10",
+  "Raw"
+ ]
 }

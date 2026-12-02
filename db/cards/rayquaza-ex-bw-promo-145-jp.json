@@ -76,10 +76,40 @@
    "v": "PokeInvest"
   },
   {
+   "d": "2026-02-28",
+   "g": "PSA 2",
+   "usd": 3000,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-02-12",
    "g": "PSA 9",
    "usd": 7101,
    "v": "Card Ladder"
+  },
+  {
+   "d": "2025-05-11",
+   "g": "PSA 9",
+   "usd": 3261,
+   "v": "eBay (auction, 24 bids)"
+  },
+  {
+   "d": "2025-04-18",
+   "g": "PSA 9",
+   "usd": 4638,
+   "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2024-11-29",
+   "g": "PSA 10",
+   "usd": 9311,
+   "v": "eBay (auction, 25 bids)"
+  },
+  {
+   "d": "2024-10-25",
+   "g": "PSA 10",
+   "usd": 11100,
+   "v": "eBay (auction, 36 bids)"
   },
   {
    "d": "2024-07",
@@ -92,6 +122,24 @@
    "g": "PSA 6",
    "usd": 900,
    "v": "PokeInvest"
+  },
+  {
+   "d": "2024-06-24",
+   "g": "PSA 10",
+   "usd": 11700,
+   "v": "eBay (auction, 42 bids)"
+  },
+  {
+   "d": "2024-03-03",
+   "g": "PSA 9",
+   "usd": 3225,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2024-02-02",
+   "g": "PSA 7",
+   "usd": 1799,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2022-09-23",
@@ -111,7 +159,8 @@
   "Card Ladder",
   "Fanatics",
   "Heritage",
-  "PokeInvest"
+  "PokeInvest",
+  "eBay (3-year)"
  ],
  "asOf": "2026-12-03",
  "why": "vault",
@@ -174,5 +223,11 @@
    "About 190 graded by PSA, with roughly 77 at Gem Mint 10 and none higher."
   ]
  ],
- "searched": []
+ "searched": [
+  "Alt",
+  "Heritage",
+  "Fanatics",
+  "Goldin",
+  "eBay"
+ ]
 }

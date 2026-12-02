@@ -1,0 +1,350 @@
+{
+ "id": "eevee-wizards-black-star-promo-11-holo",
+ "name": "2000 Pokémon Wizards Black Star Promo #11 Eevee Holo (Pokémon League)",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "EEVEE",
+  "HOLO",
+  "BLACK STAR"
+ ],
+ "not": [
+  "GX",
+  "VMAX",
+  "JAPANESE",
+  "SM",
+  "XY",
+  "SWSH",
+  "SVP",
+  "CELEBRATIONS",
+  "KOREAN",
+  "CHINESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 53,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 60,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "CGC 7",
+   "usd": 46,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 64,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7",
+   "usd": 40.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 9",
+   "usd": 144,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 4",
+   "usd": 20.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 8",
+   "usd": 70,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 600,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 52,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "Raw",
+   "usd": 34,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "Raw",
+   "usd": 115.2,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8",
+   "usd": 86,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7.5",
+   "usd": 44.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "CGC 8.5",
+   "usd": 125,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 7",
+   "usd": 126,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 9.5",
+   "usd": 1050,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 8",
+   "usd": 86.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 8.5",
+   "usd": 110.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 7.5",
+   "usd": 49.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 146400,
+   "v": "Goldin (auction, 4 bids)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 260,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 93000,
+   "v": "Fanatics Collect (Premier auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 87000,
+   "v": "Fanatics Collect (Premier auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 96000,
+   "v": "Fanatics Collect (Premier auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 264,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 252,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 9",
+   "usd": 444,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 9",
+   "usd": 1470,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 8.5",
+   "usd": 109,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "Raw",
+   "usd": 47.33,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 442,
+   "v": "Goldin (auction, 19 bids)"
+  },
+  {
+   "d": "2026-07-08",
+   "g": "Raw",
+   "usd": 62.73,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2026-06-24",
+   "g": "Raw",
+   "usd": 46.1,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "PSA 8",
+   "usd": 192,
+   "v": "Goldin (auction, 29 bids)"
+  },
+  {
+   "d": "2026-04-08",
+   "g": "Raw",
+   "usd": 33.38,
+   "v": "eBay (fixed price, LP)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "Raw",
+   "usd": 33.33,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "Raw",
+   "usd": 28.53,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2026-01-26",
+   "g": "PSA 8",
+   "usd": 222,
+   "v": "Goldin (auction, 23 bids)"
+  },
+  {
+   "d": "2026-01-26",
+   "g": "Raw",
+   "usd": 32.92,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-09",
+   "g": "PSA 9",
+   "usd": 127.38,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-01",
+   "g": "Raw",
+   "usd": 23.19,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-12",
+   "g": "PSA 8",
+   "usd": 51.41,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-13",
+   "g": "PSA 8",
+   "usd": 45.91,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-17",
+   "g": "PSA 7",
+   "usd": 34.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-05",
+   "g": "PSA 8",
+   "usd": 29.83,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-01",
+   "g": "Raw",
+   "usd": 38.24,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-08",
+   "g": "PSA 7",
+   "usd": 23.33,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-05",
+   "g": "PSA 9",
+   "usd": 53.3,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-08-18",
+   "g": "PSA 7",
+   "usd": 28,
+   "v": "Goldin (auction, 8 bids)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 5",
+  "PSA 6"
+ ],
+ "note": "PSA 10s are extremely scarce: three sold for $87,000 to $96,000 at Fanatics and one for $146,400 at Goldin in Oct 2026, while PSA 9s sell for about $450 to $1,500.",
+ "sources": [
+  "Alt",
+  "Fanatics Collect",
+  "Goldin",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

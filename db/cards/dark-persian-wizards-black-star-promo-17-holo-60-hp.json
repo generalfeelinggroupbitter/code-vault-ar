@@ -1,0 +1,165 @@
+{
+ "id": "dark-persian-wizards-black-star-promo-17-holo-60-hp",
+ "name": "2000 Pokémon Wizards Black Star Promo #17 Dark Persian Holo (Nintendo Power, 60 HP)",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DARK PERSIAN",
+  "60 HP"
+ ],
+ "not": [
+  "NO 60 HP",
+  "NO HP",
+  "JAPANESE",
+  "SM",
+  "XY",
+  "SWSH",
+  "SVP",
+  "CELEBRATIONS",
+  "KOREAN",
+  "CHINESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 6",
+   "usd": 103.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 55,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 120,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "Raw",
+   "usd": 99,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 72,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 480,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 24600,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 265,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 9",
+   "usd": 1080,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 660,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 10",
+   "usd": 13800,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-24",
+   "g": "PSA 10",
+   "usd": 13200,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-05",
+   "g": "PSA 9",
+   "usd": 375,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 8",
+   "usd": 150,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 8",
+   "usd": 134.99,
+   "v": "eBay (auction, 1 bid)"
+  },
+  {
+   "d": "2025-11-12",
+   "g": "PSA 9",
+   "usd": 240.09,
+   "v": "eBay (auction, 24 bids)"
+  },
+  {
+   "d": "2025-11-02",
+   "g": "PSA 8",
+   "usd": 96,
+   "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2025-08-11",
+   "g": "PSA 4",
+   "usd": 35,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-02",
+   "g": "PSA 7",
+   "usd": 45.01,
+   "v": "eBay (auction, 10 bids)"
+  },
+  {
+   "d": "2025-07-06",
+   "g": "PSA 5",
+   "usd": 42,
+   "v": "eBay (auction, 19 bids)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3"
+ ],
+ "note": "Regular version, PSA label reads '60 HP'. The 'No 60 HP' error is a different card. Slabs that don't say which version were left out.",
+ "sources": [
+  "Alt",
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

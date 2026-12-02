@@ -54,5 +54,11 @@
  ],
  "asOf": "2026-12-01",
  "why": "scan",
- "not": []
+ "not": [],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ]
 }

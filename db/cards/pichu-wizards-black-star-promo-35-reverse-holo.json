@@ -1,0 +1,347 @@
+{
+ "id": "pichu-wizards-black-star-promo-35-reverse-holo",
+ "name": "2001 Pokémon Wizards Black Star Promo #35 Pichu Reverse Holo (Pokémon League)",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PICHU",
+  "REVERSE",
+  "BLACK STAR"
+ ],
+ "not": [
+  "NEO",
+  "JAPANESE",
+  "SM",
+  "XY",
+  "SWSH",
+  "SVP",
+  "CELEBRATIONS",
+  "KOREAN",
+  "CHINESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 85,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 4",
+   "usd": 61,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 8.5",
+   "usd": 126,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 77,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 90,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 80,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 65,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8",
+   "usd": 150,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC 8.5",
+   "usd": 120,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 162,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 9",
+   "usd": 312,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 24000,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 8",
+   "usd": 150,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 8.5",
+   "usd": 140,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 7",
+   "usd": 110,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 45000,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 8",
+   "usd": 275,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 1500,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 630,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 750,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "CGC Authentic",
+   "usd": 42,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 8",
+   "usd": 250,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "CGC 6.5",
+   "usd": 96,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "CGC 8",
+   "usd": 135,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "CGC 10",
+   "usd": 770,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "Raw",
+   "usd": 79.89,
+   "v": "eBay (fixed price, LP)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 7",
+   "usd": 63,
+   "v": "Goldin (auction, 18 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 8",
+   "usd": 134,
+   "v": "Goldin (auction, 27 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "Raw",
+   "usd": 57.4,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-30",
+   "g": "Raw",
+   "usd": 66.99,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 8",
+   "usd": 99,
+   "v": "Goldin (auction, 19 bids)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "Raw",
+   "usd": 51.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-27",
+   "g": "Raw",
+   "usd": 30.49,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-25",
+   "g": "Raw",
+   "usd": 39.95,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "Raw",
+   "usd": 39.95,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "Raw",
+   "usd": 28.45,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2025-11-05",
+   "g": "Raw",
+   "usd": 29.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-23",
+   "g": "Raw",
+   "usd": 25.45,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2025-05-19",
+   "g": "PSA 9",
+   "usd": 57.2,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-24",
+   "g": "PSA 8",
+   "usd": 33.33,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-06",
+   "g": "PSA 8",
+   "usd": 39.66,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-05",
+   "g": "PSA 8",
+   "usd": 37.04,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-11-12",
+   "g": "Raw",
+   "usd": 28.6,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-27",
+   "g": "CGC 9",
+   "usd": 39.98,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-09",
+   "g": "Raw",
+   "usd": 20,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2024-05-01",
+   "g": "PSA 9",
+   "usd": 45,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-17",
+   "g": "CGC 7.5",
+   "usd": 17,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-04",
+   "g": "PSA 7",
+   "usd": 15.5,
+   "v": "eBay (auction, 12 bids)"
+  },
+  {
+   "d": "2023-05-05",
+   "g": "PSA 6",
+   "usd": 17,
+   "v": "Goldin (auction, 4 bids)"
+  },
+  {
+   "d": "2023-04-21",
+   "g": "PSA 7",
+   "usd": 18,
+   "v": "Goldin (auction, 3 bids)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 5"
+ ],
+ "note": "Reverse holo #35 Pokémon League Pichu.",
+ "sources": [
+  "Alt",
+  "Fanatics Collect",
+  "Goldin",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

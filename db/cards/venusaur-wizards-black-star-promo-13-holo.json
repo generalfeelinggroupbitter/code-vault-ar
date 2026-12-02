@@ -1,0 +1,310 @@
+{
+ "id": "venusaur-wizards-black-star-promo-13-holo",
+ "name": "2000 Pokémon Wizards Black Star Promo #13 Venusaur Holo (TCG Strategy Guide)",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "VENUSAUR",
+  "HOLO",
+  "BLACK STAR"
+ ],
+ "not": [
+  "GX",
+  "MEGA",
+  "#013",
+  "JAPANESE",
+  "SM",
+  "XY",
+  "SWSH",
+  "SVP",
+  "CELEBRATIONS",
+  "KOREAN",
+  "CHINESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 7",
+   "usd": 290,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 246440,
+   "v": "Goldin (auction, 41 bids; pop 9)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 6",
+   "usd": 200,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 600,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 7.5",
+   "usd": 228,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 1",
+   "usd": 155,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 7.5",
+   "usd": 198,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC Authentic",
+   "usd": 150,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 6",
+   "usd": 162,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 5",
+   "usd": 174,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 516,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 427000,
+   "v": "Goldin (auction, 33 bids; pop 9)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 8",
+   "usd": 324,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 3",
+   "usd": 110.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "BGS 9",
+   "usd": 1620,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 7",
+   "usd": 222,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 275000,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "CGC 7.5",
+   "usd": 222,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 9",
+   "usd": 4500,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "CGC 4",
+   "usd": 189,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 9",
+   "usd": 1402,
+   "v": "Goldin (auction, 38 bids)"
+  },
+  {
+   "d": "2026-08-24",
+   "g": "CGC 7.5",
+   "usd": 186,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 7",
+   "usd": 177,
+   "v": "Goldin (auction, 12 bids)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "CGC 8",
+   "usd": 216,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 4",
+   "usd": 88.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 8",
+   "usd": 312,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "CGC 9",
+   "usd": 444,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "Raw",
+   "usd": 140,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-19",
+   "g": "PSA 8",
+   "usd": 173,
+   "v": "Goldin (auction, 14 bids)"
+  },
+  {
+   "d": "2025-06-24",
+   "g": "Sealed · Raw",
+   "usd": 397.97,
+   "v": "eBay (fixed price, still sealed in Nintendo Power wrapper)"
+  },
+  {
+   "d": "2025-02-10",
+   "g": "Raw",
+   "usd": 121.66,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2025-02-08",
+   "g": "Sealed · Raw",
+   "usd": 292.69,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2025-02-08",
+   "g": "Sealed · Raw",
+   "usd": 249.99,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2025-01-14",
+   "g": "Raw",
+   "usd": 86.63,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2024-12-25",
+   "g": "Sealed · Raw",
+   "usd": 245.29,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2024-11-25",
+   "g": "Sealed · Raw",
+   "usd": 204.17,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2024-11-04",
+   "g": "Sealed · Raw",
+   "usd": 176,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2024-10-09",
+   "g": "PSA 7",
+   "usd": 88.68,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-08",
+   "g": "Raw",
+   "usd": 76.06,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2024-09-05",
+   "g": "PSA 7",
+   "usd": 97.45,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-28",
+   "g": "Raw",
+   "usd": 79.49,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2024-06-12",
+   "g": "Raw",
+   "usd": 76.49,
+   "v": "eBay (fixed price, NM)"
+  },
+  {
+   "d": "2024-04-26",
+   "g": "Sealed · Raw",
+   "usd": 264.08,
+   "v": "eBay (fixed price, still sealed)"
+  },
+  {
+   "d": "2024-03-09",
+   "g": "PSA 7",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [
+  "PSA 2"
+ ],
+ "note": "PSA 10 (pop about 9) sold for $275,000 to $427,000 in Oct and Nov 2026. Copies still sealed in the guide wrapper are kept apart as 'Sealed'.",
+ "sources": [
+  "Alt",
+  "Fanatics Collect",
+  "Goldin",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

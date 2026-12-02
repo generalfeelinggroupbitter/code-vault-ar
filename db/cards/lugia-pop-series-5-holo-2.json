@@ -167,6 +167,30 @@
    "g": "PSA 9",
    "usd": 970,
    "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2024-04-05",
+   "g": "PSA 6",
+   "usd": 32,
+   "v": "Goldin (auction, 7 bids)"
+  },
+  {
+   "d": "2023-12-29",
+   "g": "PSA 6",
+   "usd": 39,
+   "v": "Goldin (auction, 12 bids)"
+  },
+  {
+   "d": "2022-12-29",
+   "g": "PSA 7",
+   "usd": 77,
+   "v": "Goldin (auction, 13 bids)"
+  },
+  {
+   "d": "2022-12-29",
+   "g": "PSA 6",
+   "usd": 14,
+   "v": "Goldin (auction, 2 bids)"
   }
  ],
  "pop": [
@@ -201,8 +225,15 @@
  "sources": [
   "Alt",
   "eBay (3-year)",
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "asOf": "2026-12-02",
- "why": "scan"
+ "why": "scan",
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin"
+ ]
 }

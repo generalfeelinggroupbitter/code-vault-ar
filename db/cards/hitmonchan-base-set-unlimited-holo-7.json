@@ -30,6 +30,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-30",
+   "g": "PSA 6",
+   "usd": 32.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-27",
    "g": "PSA 1",
    "usd": 75,
@@ -222,6 +228,54 @@
    "v": "Alt (best offer)"
   },
   {
+   "d": "2026-11-10",
+   "g": "PSA 6",
+   "usd": 23,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 6",
+   "usd": 20,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 6",
+   "usd": 16.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 6",
+   "usd": 25.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 6",
+   "usd": 50,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 6",
+   "usd": 26.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 6",
+   "usd": 31,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 6",
+   "usd": 20.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2024-04-02",
    "g": "PSA 5",
    "usd": 19.95,
@@ -232,9 +286,15 @@
  "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices.",
  "sources": [
   "Alt",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Fanatics"
  ],
  "asOf": "2026-12-03",
  "why": "set",
- "lang": "en"
+ "lang": "en",
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics"
+ ]
 }
