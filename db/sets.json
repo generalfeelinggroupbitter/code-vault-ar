@@ -5,7 +5,9 @@
    "set": "Base Set",
    "year": 1999,
    "note": "1st Edition, Shadowless and Unlimited are different versions",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 45
   },
   {
    "set": "Jungle",

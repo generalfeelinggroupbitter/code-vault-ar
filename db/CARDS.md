@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-56 cards, 1340 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+55 cards, 1272 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91,26 +91,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-18 at $430
 - **CGC 7**: 1 sale, newest 2026-11-23 at $300
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $372
-
-## 1999 Pokémon Base Set 1st Edition Machamp #8/102 Holo
-`machamp-base-set-1st-edition-holo-8` · checked 2026-12-03 · Alt, Fanatics, Goldin
-
-- **PSA 10**: 3 sales, newest 2026-11-29 at $3,650
-- **PSA 9**: 8 sales, newest 2026-11-28 at $265
-- **PSA 8**: 11 sales, newest 2026-11-29 at $90
-- **PSA 7**: 5 sales, newest 2026-12-01 at $50
-- **PSA 6**: 6 sales, newest 2026-11-29 at $229
-- **PSA 5**: 12 sales, newest 2026-11-30 at $45
-- **PSA 4**: 11 sales, newest 2026-11-30 at $30
-- **PSA 3**: 2 sales, newest 2026-11-30 at $33
-- **PSA 2**: 2 sales, newest 2026-11-28 at $39
-- **PSA 1**: 1 sale, newest 2026-11-29 at $38
-- **CGC 9**: 2 sales, newest 2026-12-02 at $111
-- **CGC 8**: 1 sale, newest 2026-11-23 at $44
-- **CGC 5**: 1 sale, newest 2026-11-30 at $26
-- **CGC 6**: 1 sale, newest 2026-11-30 at $50
-- **CGC 6.5**: 1 sale, newest 2026-11-30 at $26
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $67
 
 ## 1999 Pokémon Base Set 1st Edition Magneton #9/102 Holo
 `magneton-base-set-1st-edition-holo-9` · checked 2026-12-03 · Alt, Fanatics
