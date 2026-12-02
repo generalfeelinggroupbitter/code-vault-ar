@@ -207,6 +207,7 @@ h2 { font-size: 24px; margin: 10px 0 12px; }
 .btile.pic { background-size: cover; background-position: center; }
 .picbtn { position: relative; border: 0; background: none; padding: 0; display: block; margin: 0 auto; }
 .picbtn .cam { position: absolute; right: -6px; bottom: -6px; width: 30px; height: 30px; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.25); display: grid; place-items: center; font-size: 14px; }
+.picedit { display: block; margin: 10px auto 0; border: 0; border-radius: 99px; padding: 8px 14px; background: var(--soft); color: var(--ink); font: 800 13px Poppins, sans-serif; }
 .piclink { display: block; margin: 8px auto 0; border: 0; background: none; color: var(--muted); font: 700 12px Poppins, sans-serif; text-decoration: underline; }
 </style>
 </head>
@@ -446,7 +447,8 @@ async function renderBase(main, id) {
   const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base"))); main.append(back);
   const top = el("div", "pf"), big = tile(b, 92);
   if (canEditBase(b)) { const w = el("button", "picbtn"); w.type = "button"; w.setAttribute("aria-label", "Change base picture"); w.append(big, el("span", "cam", "📷")); w.addEventListener("click", () => pickBasePic(b)); top.append(w);
-    if (basePic(b.id)) { const rm = el("button", "piclink", "Remove picture"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); render(); }); top.append(rm); } }
+    const ch = el("button", "picedit", basePic(b.id) ? "📷 Change picture" : "📷 Add a picture"); ch.type = "button"; ch.addEventListener("click", () => pickBasePic(b)); top.append(ch);
+    if (basePic(b.id)) { const rm = el("button", "piclink", "Remove"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); render(); }); top.append(rm); } }
   else top.append(big);
   top.append(el("h2", "", b.name), el("div", "cn", b.visibility === "private" ? "🔒 Private base" : "Public base"), el("p", "", b.about || "")); main.append(top);
   const member = isMember(b), acts = el("div", "acts");
