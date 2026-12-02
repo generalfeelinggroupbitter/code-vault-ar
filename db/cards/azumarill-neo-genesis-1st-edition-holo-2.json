@@ -1,0 +1,48 @@
+{
+ "id": "azumarill-neo-genesis-1st-edition-holo-2",
+ "name": "2000 Pokémon Neo Genesis 1st Edition Azumarill #2/111 Holo",
+ "game": "pokemon",
+ "match": [
+  "AZUMARILL",
+  "HOLO",
+  "NEO GENESIS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "PRINTER",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7",
+   "usd": 44.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 10",
+   "usd": 5520,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

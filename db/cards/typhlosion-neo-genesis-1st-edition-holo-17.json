@@ -1,0 +1,62 @@
+{
+ "id": "typhlosion-neo-genesis-1st-edition-holo-17",
+ "name": "2000 Pokémon Neo Genesis 1st Edition Typhlosion #17/111 Holo",
+ "game": "pokemon",
+ "match": [
+  "TYPHLOSION",
+  "HOLO",
+  "NEO GENESIS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "#18",
+  "18/111",
+  "PRERELEASE",
+  "ERROR",
+  "PRINTER",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7",
+   "usd": 690,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 9",
+   "usd": 3480,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 1950,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "BGS 9.5",
+   "usd": 14400,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

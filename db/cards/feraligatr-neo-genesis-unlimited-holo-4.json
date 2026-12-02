@@ -1,0 +1,44 @@
+{
+ "id": "feraligatr-neo-genesis-unlimited-holo-4",
+ "name": "2000 Pokémon Neo Genesis Unlimited Feraligatr #4/111 Holo",
+ "game": "pokemon",
+ "match": [
+  "FERALIGATR",
+  "HOLO",
+  "NEO GENESIS"
+ ],
+ "not": [
+  "#5",
+  "5/111",
+  "PRERELEASE",
+  "ERROR",
+  "PRINTER",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 9",
+   "usd": 243,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

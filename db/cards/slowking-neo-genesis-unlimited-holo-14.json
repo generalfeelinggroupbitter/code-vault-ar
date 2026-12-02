@@ -1,0 +1,42 @@
+{
+ "id": "slowking-neo-genesis-unlimited-holo-14",
+ "name": "2000 Pokémon Neo Genesis Unlimited Slowking #14/111 Holo",
+ "game": "pokemon",
+ "match": [
+  "SLOWKING",
+  "HOLO",
+  "NEO GENESIS"
+ ],
+ "not": [
+  "PRERELEASE",
+  "ERROR",
+  "PRINTER",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 105.6,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

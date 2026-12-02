@@ -1,43 +1,7 @@
 {
  "queue": [
   {
-   "name": "1999 Pokemon Base Set 1st Edition Charizard #4",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "1999 Pokemon Base Set Shadowless Charizard #4",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "1999 Pokemon Base Set 1st Edition Blastoise #2",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "1999 Pokemon Base Set 1st Edition Venusaur #15",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "1999 Pokemon Base Set 1st Edition Mewtwo #10",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "1998 Pokemon Japanese CoroCoro Comics Illustrator Pikachu",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "2000 Pokemon Neo Genesis 1st Edition Lugia #9",
    "cat": "grail",
    "why": "classic grail seed list",
    "added": "2026-12-03"
@@ -74,24 +38,6 @@
   },
   {
    "name": "2003 Pokemon Skyridge Crystal Charizard #146",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "2000 Pokemon Team Rocket 1st Edition Dark Charizard #4",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "1999 Pokemon Fossil 1st Edition Gengar #5",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "2000 Pokemon Neo Genesis 1st Edition Typhlosion #17",
    "cat": "grail",
    "why": "classic grail seed list",
    "added": "2026-12-03"
@@ -169,5 +115,69 @@
    "added": "2026-12-03"
   }
  ],
- "done": []
+ "done": [
+  {
+   "name": "1999 Pokemon Base Set 1st Edition Charizard #4",
+   "id": "charizard-base-set-1st-edition-holo-4",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1999 Pokemon Base Set Shadowless Charizard #4",
+   "id": "charizard-base-set-shadowless-holo-4",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1999 Pokemon Base Set 1st Edition Blastoise #2",
+   "id": "blastoise-base-set-1st-edition-holo-2",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1999 Pokemon Base Set 1st Edition Venusaur #15",
+   "id": "venusaur-base-set-1st-edition-holo-15",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1999 Pokemon Base Set 1st Edition Mewtwo #10",
+   "id": "mewtwo-base-set-1st-edition-holo-10",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2000 Pokemon Neo Genesis 1st Edition Lugia #9",
+   "id": "lugia-neo-genesis-1st-edition-holo-9",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2000 Pokemon Team Rocket 1st Edition Dark Charizard #4",
+   "id": "dark-charizard-team-rocket-1st-edition-holo-4",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1999 Pokemon Fossil 1st Edition Gengar #5",
+   "id": "gengar-fossil-1st-edition-holo-5",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2000 Pokemon Neo Genesis 1st Edition Typhlosion #17",
+   "id": "typhlosion-neo-genesis-1st-edition-holo-17",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  }
+ ]
 }

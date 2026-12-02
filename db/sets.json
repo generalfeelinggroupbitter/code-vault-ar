@@ -61,7 +61,9 @@
    "set": "Neo Genesis",
    "year": 2000,
    "note": "1st Edition and Unlimited; Lugia, Typhlosion",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 28
   },
   {
    "set": "Neo Discovery",
