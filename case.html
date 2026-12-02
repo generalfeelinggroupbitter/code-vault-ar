@@ -2233,7 +2233,7 @@ function placeCamera() {
   const sideEl = narrow() ? null : !panel.hidden ? panel : null, panelOpen = !!sideEl;
   const usableW = sideEl ? Math.max(200, viewW - sideEl.offsetWidth - 24) : viewW;
   const info = $("info"), topIn = !info.hidden ? info.offsetHeight + (narrow() ? 22 : 30) : 0, botIn = $("dock") ? 0 : 0;
-  const dockH = 78, usableH = Math.max(120, viewH - topIn - dockH), a = usableW / usableH, hs = viewH / usableH;
+  const dockH = Math.max(78, window.__cvStripH || 0), usableH = Math.max(120, viewH - topIn - dockH), a = usableW / usableH, hs = viewH / usableH;
   const fit = (hh, ww) => Math.max(hh * hs / (2 * t), ww * hs / (2 * t * a) / hs * hs);
   const dCase = fit(5.9, 5.6), dClose = fit(SLAB_H * 1.08, SLAB_H * 0.62);
   const D = dCase + (dClose - dCase) * zoomNow;
@@ -2326,7 +2326,7 @@ function cvPlace() {
   const show = cvOn && current && slabGroup.visible && entryT > 0.9 && !stage.classList.contains("wheel-open") && cvChips.length;
   if (show && !cvShownAt) cvShownAt = performance.now(); if (!show) cvShownAt = 0;
   cvChips.forEach((c) => { const on = !!show && performance.now() - cvShownAt > c.delay; c.node.classList.toggle("on", on); c.g.classList.toggle("on", on); });
-  if (!show) { cvBar.style.display = "none"; return; }
+  if (!show) { cvBar.style.display = "none"; if (!cvOn || !cvChips.length) window.__cvStripH = 0; return; }
   if (viewW <= 600) {   // phone: one clean stat bar above the tab bar (Market · Last sale · Pop · History), tap a stat for details
     stage.classList.add("cvstrip");
     const dockTop = ($("dock").getBoundingClientRect().top - canvas.getBoundingClientRect().top) || (viewH - 72);
@@ -2335,6 +2335,7 @@ function cvPlace() {
     cvChips.forEach((c) => { c.node.style.width = cw + "px"; c.node.classList.toggle("sel", cvTab === c.tab); });
     const h = Math.max(...cvChips.map((c) => c.node.offsetHeight)), y0 = Math.min(dockTop, tabTop0 - 34, viewH) - 14 - h;
     cvChips.forEach((c, i) => { c.node.style.height = h + "px"; c.node.style.transform = `translate(${Math.round(x0 + i * cw)}px, ${Math.round(y0)}px)`; });
+    window.__cvStripH = viewH - y0 + 28;   // the slab sits above the stat bar, never under it
     Object.assign(cvBar.style, { display: "block", width: W + "px", height: h + "px", transform: `translate(${Math.round(x0)}px, ${Math.round(y0)}px)` });
     return;
   }
