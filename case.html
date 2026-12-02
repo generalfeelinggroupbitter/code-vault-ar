@@ -2911,15 +2911,19 @@ function appHolo(f, grader) {
 async function connect() {
   SAMPLE.hidden = true;   // the app's own copy of the Dark Charizard is used instead
   try {
-    const list = await (await fetch("slabs.json", { cache: "no-cache" })).json();
+    const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");   // Codebase / Code Red: someone else's case
+    const visitor = VISIT ? await (await fetch("social/" + VISIT + ".json", { cache: "no-cache" })).json() : null;
+    const list = visitor ? visitor.slabs.map((x) => ({ ...x, grail: false, info: { ...(x.info || {}), story: x.story ? [["“" + x.story.title + "”", x.story.text], ...((x.info || {}).story || [])] : (x.info || {}).story } })) : await (await fetch("slabs.json", { cache: "no-cache" })).json();
+    window.__visitor = visitor;
+    if (visitor) { const h = document.querySelector(".brand h1"); h.textContent = "@" + visitor.code; h.style.textTransform = "none"; const bk = document.querySelector(".brand .home-btn"); bk.href = "hub.html#@" + visitor.code; bk.setAttribute("aria-label", "Back to @" + visitor.code); }
     userSlabs = list.filter((x) => !x.grail).map((x) => {
       const i = x.info || {}, cert = String(i.cert || "").replace(/\D/g, "") || ({ "dark-charizard": "6168707007", "typhlosion": "6174565005" })[x.id] || "", L = APP_LABELS[cert] || {};
       CV_INFO[cert] = { ...i, grader: i.grader, grade: i.grade };
       return { id: "app-" + x.id, builtin: true, kind: "scan", name: L.name || x.name, grader: i.grader || "PSA", grade: L.grade || i.grade || "", cert, label: L.label || [x.name, x.sub || ""], set: L.set || x.sub || "",
         frontUrl: x.front, backUrl: x.back, holo: { front: appHolo((x.foil || {}).front, i.grader), back: appHolo((x.foil || {}).back, i.grader) }, pop: null };
     });
-    try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}   // the order you set in the vault
-    cvFor = null; setStatus(userSlabs.length + " slabs from your vault");
+    if (!window.__visitor) try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}   // the order you set in the vault
+    cvFor = null; setStatus(userSlabs.length + " slabs from " + (window.__visitor ? "@" + window.__visitor.code + "'s vault" : "your vault"));
   } catch (e) { setStatus("Couldn't load your vault. Check your connection."); }
   renderShelf(); showFirst();
 }

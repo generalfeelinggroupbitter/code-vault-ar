@@ -1,0 +1,82 @@
+{
+ "profiles": [
+  {
+   "code": "vintagevault",
+   "display": "The Vintage Vault",
+   "kind": "creator",
+   "visibility": "public",
+   "color": "#e80012",
+   "bio": "Wizards-era grails and the stories behind them. Sample creator for the Code Red beta.",
+   "followers": 18400,
+   "sample": true,
+   "slabs": 3,
+   "value": 779215,
+   "cover": "slabs/pikachu-illustrator-front.jpg"
+  },
+  {
+   "code": "holohunter",
+   "display": "Holo Hunter",
+   "kind": "creator",
+   "visibility": "public",
+   "color": "#111111",
+   "bio": "Test prints, errors and weird foils. If it shouldn't exist, I want it. Sample creator for the Code Red beta.",
+   "followers": 9200,
+   "sample": true,
+   "slabs": 3,
+   "value": 35932,
+   "cover": "slabs/disco-charizard-front.jpg"
+  },
+  {
+   "code": "mintmaven",
+   "display": "Mint Maven",
+   "kind": "creator",
+   "visibility": "public",
+   "color": "#e80012",
+   "bio": "Japanese promos and gem mint modern. Sample creator for the Code Red beta.",
+   "followers": 6100,
+   "sample": true,
+   "slabs": 2,
+   "value": 111083,
+   "cover": "slabs/rayquaza-ex-front.jpg"
+  },
+  {
+   "code": "rocketrae",
+   "display": "Rae",
+   "kind": "collector",
+   "visibility": "public",
+   "color": "#e80012",
+   "bio": "Team Rocket everything. Sample collector for the Codebase beta.",
+   "followers": 0,
+   "sample": true,
+   "slabs": 2,
+   "value": 12790,
+   "cover": "slabs/dark-charizard-front.jpg"
+  },
+  {
+   "code": "gymleaderkai",
+   "display": "Kai",
+   "kind": "collector",
+   "visibility": "crew",
+   "color": "#111111",
+   "bio": "Vintage holos, slowly. Sample collector, crew-only vault.",
+   "followers": 0,
+   "sample": true,
+   "slabs": 2,
+   "value": 12517,
+   "cover": "slabs/venusaur-8bit2-front.jpg"
+  },
+  {
+   "code": "shinyjun",
+   "display": "Jun",
+   "kind": "collector",
+   "visibility": "private",
+   "color": "#111111",
+   "bio": "Private vault. Sample collector.",
+   "followers": 0,
+   "sample": true,
+   "slabs": 1,
+   "value": 108850,
+   "cover": "slabs/rayquaza-ex-front.jpg"
+  }
+ ]
+}
