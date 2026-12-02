@@ -546,6 +546,10 @@ html[data-scene="black"] .addtop { background: #fff; color: #111; }
 body.visiting .addtop { display: none; }
 .acct { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 14px; background: rgba(127,127,127,.1); font: 500 14px Poppins, sans-serif; }
 .acctdel { display: block; margin: 12px auto 4px; border: 0; background: none; color: #9a9da3; font: 700 13px Poppins, sans-serif; text-decoration: underline; cursor: pointer; }
+.gin h2 { text-wrap: balance; }
+.gperks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0 22px; }
+.gperks span { display: grid; gap: 4px; justify-items: center; padding: 12px 4px; border-radius: 16px; background: #f5f5f6; font: 700 12.5px Poppins, sans-serif; color: #55595f; }
+.gperks b { font: 900 20px/1 Poppins, sans-serif; color: #e80012; letter-spacing: -.02em; }
 .gbtn.red { background: #e80012; margin-bottom: 10px; }
 .gin .gwarn { color: #b4000e; background: #fff1f1; border-radius: 12px; padding: 10px 12px; font: 600 13px/1.4 Poppins, sans-serif; }
 .acct .logout { border: 0; border-radius: 99px; padding: 9px 16px; background: #e80012; color: #fff; font: 800 14px Poppins, sans-serif; cursor: pointer; }
@@ -3301,8 +3305,9 @@ function showGate(mode) {
       (face ? '<div class="gor">or</div><button class="gbtn" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" : "");
     if (face) $("gFace").addEventListener("click", async () => { err(""); try { await faceLogIn(); } catch (e) { err(faceError(e)); } });
   } else {
-    body.innerHTML = tabs + "<h2>Join Code</h2><p>Sign up with Apple or Google. Next you'll pick your Code Name.</p>" + providers +
-      '<p class="gnote">Beta: your account stays on this phone until Code accounts go live.</p>';
+    body.innerHTML = tabs + "<h2>Your grails<br>deserve a vault.</h2>" +
+      '<div class="gperks"><span><b>3D</b>Display</span><span><b>AR</b>Hold</span><span><b>$</b>Real comps</span></div>' + providers +
+      '<p class="gnote">Next, pick your Code Name.<br>Beta: your account stays on this phone for now.</p>';
   }
   $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
   const pick = (who) => (gateMode === "signup" && me.code && me.onboarded ? confirmFresh(() => showGate("signup")) : viaProvider(who));
