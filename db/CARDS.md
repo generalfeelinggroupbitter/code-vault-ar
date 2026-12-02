@@ -1,8 +1,18 @@
 # Code Vault comps database
 
-346 cards, 2822 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+348 cards, 2897 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
+
+## 1996 Pokémon Japanese Base Set No Rarity Symbol Charizard #6 Holo
+`charizard-japanese-base-set-no-rarity-6` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 6**: 2 sales, newest 2026-04-28 at $10,500
+- **PSA 5**: 5 sales, newest 2026-08-17 at $9,861
+- **PSA 4**: 4 sales, newest 2026-11-06 at $8,506
+- **PSA 3**: 3 sales, newest 2026-10-28 at $10,500
+- **PSA 2**: 4 sales, newest 2026-11-29 at $5,850
+- **PSA 1**: 8 sales, newest 2026-08-12 at $3,400
 
 ## 1999 Pokémon Base Set 1st Edition Alakazam #1/102 Holo
 `alakazam-base-set-1st-edition-holo-1` · checked 2026-12-03 · Alt, Fanatics
@@ -2580,6 +2590,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-08-04 at $1,950
 - **PSA 1**: 1 sale, newest 2026-11-01 at $1,776
 - **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
+
+## 2004 Pokémon EX Team Rocket Returns Torchic Gold Star #108
+`torchic-team-rocket-returns-gold-star-108` · checked 2026-12-03 · eBay (3-year)
+> ⚠️ PSA 2 sells above PSA 3 ($12,500 vs $8,000): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 3 ($12,300 vs $8,000): check those sales are this card and grade
+> ⚠️ PSA 6 sells above PSA 7 ($23,600 vs $14,000): check those sales are this card and grade
+
+- **PSA 9**: 1 sale, newest 2026-09-23 at $123,200
+- **PSA 8**: 3 sales, newest 2026-11-21 at $22,700
+- **PSA 7**: 9 sales, newest 2026-11-25 at $13,999
+- **PSA 6**: 8 sales, newest 2026-11-02 at $10,600
+- **PSA 5**: 8 sales, newest 2026-11-29 at $8,100
+- **PSA 4**: 5 sales, newest 2026-10-24 at $15,539
+- **PSA 3**: 3 sales, newest 2026-11-05 at $7,501
+- **PSA 2**: 5 sales, newest 2026-11-28 at $3,200
+- **PSA 1**: 6 sales, newest 2026-11-22 at $4,150
+- **PSA 8.5**: 1 sale, newest 2026-11-23 at $23,322
 
 ## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
 `rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-03 · eBay (3-year)

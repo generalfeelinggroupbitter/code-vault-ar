@@ -13,18 +13,6 @@
    "added": "2026-12-03"
   },
   {
-   "name": "1997 Pokemon Japanese Base Set No Rarity Charizard",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "2004 Pokemon EX Team Rocket Returns Torchic Gold Star #108",
-   "cat": "grail",
-   "why": "classic grail seed list",
-   "added": "2026-12-03"
-  },
-  {
    "name": "1998 Pokemon Japanese Promo Trophy Pikachu No.1 Trainer",
    "cat": "grail",
    "why": "classic grail seed list",
@@ -188,6 +176,20 @@
   {
    "name": "2022 Pokemon Crown Zenith Giratina VSTAR Gold #GG69",
    "id": "giratina-vstar-crown-zenith-gg69",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "2004 Pokemon EX Team Rocket Returns Torchic Gold Star #108",
+   "id": "torchic-team-rocket-returns-gold-star-108",
+   "result": "added",
+   "on": "2026-12-03",
+   "cat": "grail"
+  },
+  {
+   "name": "1997 Pokemon Japanese Base Set No Rarity Charizard",
+   "id": "charizard-japanese-base-set-no-rarity-6",
    "result": "added",
    "on": "2026-12-03",
    "cat": "grail"
