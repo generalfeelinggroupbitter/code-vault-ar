@@ -1495,7 +1495,7 @@ function chkDone(text, ok) {
 const PAID_WEB_CHECK = false;   // the paid web search guessed wrong (it mixed up versions of a card) and cost credits; comps now come only from the signed-in check
 async function claudeCheck(s, L) {
   if (!SCAN_INBOX) return;
-  if (!PAID_WEB_CHECK) { s.info.pending = true; s.info.note = "New card. Your signed-in Alt, eBay (3 years), Goldin, Heritage and Fanatics are being checked; the comps appear here within the hour and are saved to your database, so next time they show at once."; histSave(s); chkDone("New card · checking your signed-in sites"); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
+  if (!PAID_WEB_CHECK) { s.info.pending = true; s.info.note = "New card. Your signed-in Alt, eBay (3 years), Goldin, Heritage and Fanatics are checked at the next comps run (tonight at 2:41 am, or ask Claude to check it now) and saved to your database; from then on its comps show at once."; histSave(s); chkDone("New card · added to tonight's check"); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
   const q = new URLSearchParams({ key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert || "", year: L.year || "", num: L.num || "" });
   chkStart("searching the web"); let fails = 0;
   for (let i = 0; i < 12 && (realId === s.id || infoFor === s.id); i++) {
@@ -1900,7 +1900,7 @@ function buildCallouts() {
   const mk = marketOf(data);
   if (mk) list.push({ side: 1, a: [0.42, -0.3], k: mk.label || "Est. value", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
-  else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "checking your signed-in sites", tab: "value", cls: "gold text" });
+  else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "new card · checked tonight", tab: "value", cls: "gold text" });
   else if (data.links && data.links.length) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Check prices", s: "Alt · eBay · Goldin · Heritage", tab: "value", cls: "gold text" });
   else list.push({ side: 1, a: [0.42, -0.3], k: "Value", v: "No comps", s: "tap for market notes", tab: "value", cls: "gold text" });
   const own = sales.filter((x) => !String(x.g).includes("·"));   // "·" marks other versions or sister cards
