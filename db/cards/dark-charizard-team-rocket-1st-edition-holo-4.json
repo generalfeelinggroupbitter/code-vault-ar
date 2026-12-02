@@ -1,0 +1,121 @@
+{
+ "id": "dark-charizard-team-rocket-1st-edition-holo-4",
+ "name": "2000 Pokémon Team Rocket 1st Edition Dark Charizard #4/82 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK CHARIZARD",
+  "HOLO",
+  "ROCKET",
+  "1ST EDITION"
+ ],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS",
+  "PRERELEASE",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "TOPPS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 1200,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 7",
+   "usd": 750,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "BGS 9.5",
+   "usd": 3000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "BGS 9.5",
+   "usd": 3840,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC 7",
+   "usd": 625,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 8",
+   "usd": 1050,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 810,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 7",
+   "usd": 588,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "BGS 8",
+   "usd": 576,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 2",
+   "usd": 312,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 1710,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 1950,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 10",
+   "usd": 3000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 20400,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "dark-golbat-team-rocket-1st-edition-holo-7",
+ "name": "2000 Pokémon Team Rocket 1st Edition Dark Golbat #7/82 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK GOLBAT",
+  "HOLO",
+  "ROCKET",
+  "1ST EDITION"
+ ],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS",
+  "PRERELEASE",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "TOPPS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 2240,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 276,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 9",
+   "usd": 165,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

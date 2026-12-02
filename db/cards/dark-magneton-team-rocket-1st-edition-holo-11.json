@@ -1,0 +1,55 @@
+{
+ "id": "dark-magneton-team-rocket-1st-edition-holo-11",
+ "name": "2000 Pokémon Team Rocket 1st Edition Dark Magneton #11/82 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK MAGNETON",
+  "HOLO",
+  "ROCKET",
+  "1ST EDITION"
+ ],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS",
+  "PRERELEASE",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "TOPPS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 492,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 324,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "CGC 9",
+   "usd": 250,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

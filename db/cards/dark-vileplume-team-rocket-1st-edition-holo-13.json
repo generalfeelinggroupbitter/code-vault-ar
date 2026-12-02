@@ -1,0 +1,67 @@
+{
+ "id": "dark-vileplume-team-rocket-1st-edition-holo-13",
+ "name": "2000 Pokémon Team Rocket 1st Edition Dark Vileplume #13/82 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK VILEPLUME",
+  "HOLO",
+  "ROCKET",
+  "1ST EDITION"
+ ],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS",
+  "PRERELEASE",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "TOPPS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 192,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 110.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 216,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-113 cards, 1736 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+154 cards, 1933 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1041,6 +1041,253 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-01 at $46
 - **PSA 5**: 1 sale, newest 2026-11-18 at $43
 
+## 2000 Pokémon Base Set 2 Alakazam #1/130 Holo
+`alakazam-base-set-2-holo-1` · checked 2026-12-03 · Fanatics
+
+- **CGC 8.5**: 1 sale, newest 2026-11-20 at $75
+
+## 2000 Pokémon Base Set 2 Blastoise #2/130 Holo
+`blastoise-base-set-2-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-19 at $700
+- **PSA 8**: 4 sales, newest 2026-11-30 at $174
+- **PSA 7**: 1 sale, newest 2026-11-30 at $150
+- **PSA 6**: 1 sale, newest 2026-11-30 at $86
+- **PSA 5**: 2 sales, newest 2026-11-30 at $67
+- **CGC 9**: 1 sale, newest 2026-11-16 at $210
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $198
+- **CGC 4.5**: 1 sale, newest 2026-11-26 at $61
+- **CGC 7.5**: 3 sales, newest 2026-12-01 at $115
+- **CGC Authentic**: 1 sale, newest 2026-11-16 at $77
+
+## 2000 Pokémon Base Set 2 Charizard #4/130 Holo
+`charizard-base-set-2-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-10 at $1,725
+- **PSA 8**: 1 sale, newest 2026-11-19 at $821
+- **PSA 7**: 1 sale, newest 2026-11-23 at $384
+- **PSA 6**: 4 sales, newest 2026-11-30 at $264
+- **PSA 5**: 3 sales, newest 2026-11-26 at $305
+- **PSA 4**: 1 sale, newest 2026-11-16 at $288
+- **PSA 3**: 1 sale, newest 2026-11-10 at $210
+- **PSA 1**: 1 sale, newest 2026-11-16 at $216
+- **CGC 9.5**: 1 sale, newest 2026-11-30 at $1,050
+- **CGC 8**: 1 sale, newest 2026-11-16 at $408
+- **CGC 2**: 1 sale, newest 2026-11-16 at $175
+- **CGC 5.5**: 1 sale, newest 2026-11-16 at $228
+
+## 2000 Pokémon Base Set 2 Clefairy #6/130 Holo
+`clefairy-base-set-2-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $156
+- **PSA 7**: 1 sale, newest 2026-11-16 at $31
+- **CGC 6.5**: 2 sales, newest 2026-11-16 at $16
+
+## 2000 Pokémon Base Set 2 Gyarados #7/130 Holo
+`gyarados-base-set-2-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-16 at $192
+
+## 2000 Pokémon Base Set 2 Mewtwo #10/130 Holo
+`mewtwo-base-set-2-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 6**: 1 sale, newest 2026-11-30 at $58
+- **PSA 5**: 1 sale, newest 2026-11-17 at $50
+- **PSA 1**: 2 sales, newest 2026-11-27 at $126
+- **CGC 8**: 1 sale, newest 2026-11-21 at $70
+- **CGC 4**: 1 sale, newest 2026-11-23 at $25
+
+## 2000 Pokémon Base Set 2 Nidoking #11/130 Holo
+`nidoking-base-set-2-holo-11` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $74
+- **CGC 8**: 1 sale, newest 2026-11-16 at $56
+- **CGC 7**: 1 sale, newest 2026-11-16 at $29
+- **CGC 6**: 1 sale, newest 2026-11-16 at $18
+
+## 2000 Pokémon Base Set 2 Nidoqueen #12/130 Holo
+`nidoqueen-base-set-2-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $156
+- **PSA 8**: 1 sale, newest 2026-11-23 at $50
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $22
+
+## 2000 Pokémon Base Set 2 Ninetales #13/130 Holo
+`ninetales-base-set-2-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-16 at $2,310
+- **PSA 8**: 1 sale, newest 2026-11-30 at $74
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $26
+
+## 2000 Pokémon Base Set 2 Pidgeot #14/130 Holo
+`pidgeot-base-set-2-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-28 at $235
+- **PSA 8**: 1 sale, newest 2026-11-30 at $74
+- **CGC 9**: 1 sale, newest 2026-11-24 at $74
+- **CGC 7**: 1 sale, newest 2026-11-16 at $37
+
+## 2000 Pokémon Base Set 2 Poliwrath #15/130 Holo
+`poliwrath-base-set-2-holo-15` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $2,640
+- **PSA 8**: 1 sale, newest 2026-11-26 at $50
+- **CGC 2**: 1 sale, newest 2026-11-30 at $11
+- **CGC 5.5**: 1 sale, newest 2026-11-23 at $19
+
+## 2000 Pokémon Base Set 2 Raichu #16/130 Holo
+`raichu-base-set-2-holo-16` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $8,400
+- **CGC 8.5**: 2 sales, newest 2026-11-23 at $42
+- **CGC 7**: 1 sale, newest 2026-11-16 at $28
+
+## 2000 Pokémon Base Set 2 Scyther #17/130 Holo
+`scyther-base-set-2-holo-17` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $55
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $38
+- **CGC 7**: 1 sale, newest 2026-11-11 at $26
+
+## 2000 Pokémon Base Set 2 Venusaur #18/130 Holo
+`venusaur-base-set-2-holo-18` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $252
+- **PSA 8**: 1 sale, newest 2026-11-16 at $168
+- **PSA 7**: 2 sales, newest 2026-11-30 at $91
+- **PSA 6**: 1 sale, newest 2026-11-30 at $62
+- **PSA 4**: 3 sales, newest 2026-11-18 at $36
+- **PSA 3**: 1 sale, newest 2026-11-13 at $66
+- **CGC 8**: 1 sale, newest 2026-11-16 at $150
+
+## 2000 Pokémon Base Set 2 Zapdos #20/130 Holo
+`zapdos-base-set-2-holo-20` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $156
+- **CGC 8.5**: 1 sale, newest 2026-11-17 at $63
+- **CGC 6.5**: 1 sale, newest 2026-11-13 at $26
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Alakazam #1/82 Holo
+`dark-alakazam-team-rocket-1st-edition-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $3,240
+- **PSA 9**: 2 sales, newest 2026-11-23 at $420
+- **PSA 8**: 1 sale, newest 2026-11-30 at $180
+- **CGC 6**: 1 sale, newest 2026-11-19 at $99
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Arbok #2/82 Holo
+`dark-arbok-team-rocket-1st-edition-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $1,530
+- **PSA 9**: 1 sale, newest 2026-11-23 at $210
+- **PSA 8**: 1 sale, newest 2026-11-30 at $101
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Blastoise #3/82 Holo
+`dark-blastoise-team-rocket-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $13,800
+- **PSA 9**: 2 sales, newest 2026-11-23 at $1,170
+- **PSA 8**: 1 sale, newest 2026-11-17 at $600
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Charizard #4/82 Holo
+`dark-charizard-team-rocket-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $20,400
+- **PSA 9**: 2 sales, newest 2026-11-23 at $1,710
+- **PSA 8**: 3 sales, newest 2026-12-01 at $1,200
+- **PSA 7**: 2 sales, newest 2026-12-01 at $750
+- **PSA 2**: 1 sale, newest 2026-11-23 at $312
+- **CGC 10**: 1 sale, newest 2026-11-23 at $3,000
+- **CGC 7**: 1 sale, newest 2026-11-25 at $625
+- **BGS 9.5**: 2 sales, newest 2026-11-30 at $3,000
+- **BGS 8**: 1 sale, newest 2026-11-23 at $576
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Dragonite #5/82 Holo
+`dark-dragonite-team-rocket-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 3 sales, newest 2026-11-30 at $1,380
+- **PSA 8**: 3 sales, newest 2026-11-23 at $679
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Dugtrio #6/82 Holo
+`dark-dugtrio-team-rocket-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $4,080
+- **PSA 9**: 2 sales, newest 2026-11-30 at $276
+- **PSA 8**: 2 sales, newest 2026-12-03 at $120
+- **CGC 9**: 1 sale, newest 2026-11-17 at $249
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Golbat #7/82 Holo
+`dark-golbat-team-rocket-1st-edition-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $2,240
+- **PSA 9**: 1 sale, newest 2026-11-23 at $276
+- **CGC 9**: 1 sale, newest 2026-11-16 at $165
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Gyarados #8/82 Holo
+`dark-gyarados-team-rocket-1st-edition-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $3,720
+- **PSA 9**: 6 sales, newest 2026-11-28 at $597
+- **PSA 8**: 1 sale, newest 2026-11-24 at $267
+- **CGC 9**: 1 sale, newest 2026-11-17 at $400
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Hypno #9/82 Holo
+`dark-hypno-team-rocket-1st-edition-holo-9` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 4 sales, newest 2026-11-30 at $216
+- **CGC 9.5**: 2 sales, newest 2026-11-24 at $200
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Machamp #10/82 Holo
+`dark-machamp-team-rocket-1st-edition-holo-10` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $372
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Magneton #11/82 Holo
+`dark-magneton-team-rocket-1st-edition-holo-11` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $492
+- **CGC 9**: 1 sale, newest 2026-11-17 at $250
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Raichu #83/82 Holo
+`dark-raichu-team-rocket-1st-edition-holo-83` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $690
+- **PSA 8**: 1 sale, newest 2026-11-23 at $312
+- **PSA 6**: 1 sale, newest 2026-11-30 at $204
+- **CGC 4**: 1 sale, newest 2026-11-16 at $150
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Slowbro #12/82 Holo
+`dark-slowbro-team-rocket-1st-edition-holo-12` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 4 sales, newest 2026-11-30 at $360
+- **PSA 8**: 1 sale, newest 2026-11-30 at $222
+- **CGC 9**: 1 sale, newest 2026-11-17 at $285
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Vileplume #13/82 Holo
+`dark-vileplume-team-rocket-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 4 sales, newest 2026-11-30 at $192
+- **PSA 8**: 1 sale, newest 2026-11-30 at $110
+
+## 2000 Pokémon Team Rocket 1st Edition Dark Weezing #14/82 Holo
+`dark-weezing-team-rocket-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 3 sales, newest 2026-11-30 at $192
+
+## 2000 Pokémon Team Rocket 1st Edition Here Comes Team Rocket #15/82 Holo
+`here-comes-team-rocket-team-rocket-1st-edition-holo-15` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $150
+- **PSA 8**: 2 sales, newest 2026-11-30 at $74
+
+## 2000 Pokémon Team Rocket 1st Edition Rocket's Sneak Attack #16/82 Holo
+`rocket-s-sneak-attack-team-rocket-1st-edition-holo-16` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $528
+- **PSA 9**: 2 sales, newest 2026-11-23 at $138
+- **PSA 8**: 1 sale, newest 2026-11-30 at $54
+- **PSA 6**: 1 sale, newest 2026-11-23 at $31
+
 ## 2000 Pokémon Team Rocket Test Print Dark Charizard / Rocket's Sneak Attack #4/16, UV Coated Spectratech Foil
 `dark-charizard-team-rocket-test-print-4-16-spectratech` · checked 2026-12-03 · Goldin, Alt
 
@@ -1062,6 +1309,59 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `dark-charizard-dark-gyarados-team-rocket-test-print-holo` · checked 2026-12-03 · Goldin
 
 - **CGC 8.5**: 1 sale, newest 2026-07-19 at $21,960
+
+## 2000 Pokémon Team Rocket Unlimited Dark Alakazam #1/82 Holo
+`dark-alakazam-team-rocket-unlimited-holo-1` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $2,370
+
+## 2000 Pokémon Team Rocket Unlimited Dark Arbok #2/82 Holo
+`dark-arbok-team-rocket-unlimited-holo-2` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $91
+
+## 2000 Pokémon Team Rocket Unlimited Dark Blastoise #3/82 Holo
+`dark-blastoise-team-rocket-unlimited-holo-3` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $630
+- **PSA 7**: 1 sale, newest 2026-11-23 at $144
+- **PSA 6**: 1 sale, newest 2026-11-30 at $150
+- **PSA 2**: 1 sale, newest 2026-12-02 at $71
+
+## 2000 Pokémon Team Rocket Unlimited Dark Charizard #4/82 Holo
+`dark-charizard-team-rocket-unlimited-holo-4` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-27 at $945
+- **PSA 7**: 1 sale, newest 2026-11-30 at $252
+- **PSA 6**: 3 sales, newest 2026-11-30 at $216
+- **PSA 4**: 1 sale, newest 2026-11-30 at $138
+- **PSA 8.5**: 1 sale, newest 2026-11-30 at $516
+
+## 2000 Pokémon Team Rocket Unlimited Dark Dragonite #5/82 Holo
+`dark-dragonite-team-rocket-unlimited-holo-5` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $9,000
+- **PSA 7**: 1 sale, newest 2026-11-30 at $180
+
+## 2000 Pokémon Team Rocket Unlimited Dark Dugtrio #6/82 Holo
+`dark-dugtrio-team-rocket-unlimited-holo-6` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $113
+
+## 2000 Pokémon Team Rocket Unlimited Dark Golbat #7/82 Holo
+`dark-golbat-team-rocket-unlimited-holo-7` · checked 2026-12-03 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $82
+
+## 2000 Pokémon Team Rocket Unlimited Dark Gyarados #8/82 Holo
+`dark-gyarados-team-rocket-unlimited-holo-8` · checked 2026-12-03 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $1,650
+
+## 2000 Pokémon Team Rocket Unlimited Dark Raichu #83/82 Holo
+`dark-raichu-team-rocket-unlimited-holo-83` · checked 2026-12-03 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $132
 
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics

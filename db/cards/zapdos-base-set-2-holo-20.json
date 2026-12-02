@@ -1,0 +1,64 @@
+{
+ "id": "zapdos-base-set-2-holo-20",
+ "name": "2000 Pokémon Base Set 2 Zapdos #20/130 Holo",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "HOLO",
+  "2000"
+ ],
+ "not": [
+  "DARK",
+  "ROCKET",
+  "GYM",
+  "BLAINE",
+  "BROCK",
+  "MISTY",
+  "ERIKA",
+  "SABRINA",
+  "KOGA",
+  "GIOVANNI",
+  "LT. SURGE",
+  "NEO",
+  "PROMO",
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "TOPPS",
+  "LEGENDARY",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "CGC 8.5",
+   "usd": 63,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 156,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "CGC 6.5",
+   "usd": 26,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Base Set 2 (2000) reprint; the 1999 Base Set holos are different cards.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}
