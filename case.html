@@ -3297,7 +3297,7 @@ function showGate(mode) {
   const providers = '<button class="gbtn apple" id="gApple" type="button">' + APPLE + verb + " with Apple</button>" + '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + verb + " with Google</button>";
   if (gateMode === "login") {
     const face = canFace && store.get(KEY, "");
-    body.innerHTML = tabs + "<h2>" + (me.code ? "Welcome back" : "Log in") + "</h2><p>" + (me.code ? "@" + esc(me.code) : "Log in with the account you signed up with.") + "</p>" + providers +
+    body.innerHTML = tabs + "<h2>The vault's locked.</h2><p>You're the code.</p>" + providers +
       (face ? '<div class="gor">or</div><button class="gbtn" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" : "");
     if (face) $("gFace").addEventListener("click", async () => { err(""); try { await faceLogIn(); } catch (e) { err(faceError(e)); } });
   } else {
