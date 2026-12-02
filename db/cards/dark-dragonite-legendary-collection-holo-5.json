@@ -1,0 +1,40 @@
+{
+ "id": "dark-dragonite-legendary-collection-holo-5",
+ "name": "2002 Pokémon Legendary Collection Holo Dark Dragonite #5/110",
+ "game": "pokemon",
+ "match": [
+  "DARK DRAGONITE",
+  "LEGENDARY COLLECTION"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 500,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Regular holo. The reverse-holo (fireworks) version is a different card, usually worth far more.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

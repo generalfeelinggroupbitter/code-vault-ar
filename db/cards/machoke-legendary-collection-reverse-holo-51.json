@@ -1,0 +1,40 @@
+{
+ "id": "machoke-legendary-collection-reverse-holo-51",
+ "name": "2002 Pokémon Legendary Collection Reverse Holo Machoke #51/110",
+ "game": "pokemon",
+ "match": [
+  "MACHOKE",
+  "LEGENDARY COLLECTION",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 425,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "dark-persian-legendary-collection-holo-6",
+ "name": "2002 Pokémon Legendary Collection Holo Dark Persian #6/110",
+ "game": "pokemon",
+ "match": [
+  "DARK PERSIAN",
+  "LEGENDARY COLLECTION"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 5.5",
+   "usd": 100,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Regular holo. The reverse-holo (fireworks) version is a different card, usually worth far more.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

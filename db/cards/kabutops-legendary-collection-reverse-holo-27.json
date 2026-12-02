@@ -1,0 +1,40 @@
+{
+ "id": "kabutops-legendary-collection-reverse-holo-27",
+ "name": "2002 Pokémon Legendary Collection Reverse Holo Kabutops #27/110",
+ "game": "pokemon",
+ "match": [
+  "KABUTOPS",
+  "LEGENDARY COLLECTION",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 11000,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

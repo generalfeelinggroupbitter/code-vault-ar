@@ -1,0 +1,40 @@
+{
+ "id": "haunter-legendary-collection-reverse-holo-46",
+ "name": "2002 Pokémon Legendary Collection Reverse Holo Haunter #46/110",
+ "game": "pokemon",
+ "match": [
+  "HAUNTER",
+  "LEGENDARY COLLECTION",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "GERMAN",
+  "FRENCH",
+  "ITALIAN",
+  "SPANISH",
+  "KOREAN",
+  "CHINESE",
+  "DUTCH",
+  "PORTUGUESE",
+  "ERROR",
+  "BOX TOPPER"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 1400,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set",
+ "lang": "en"
+}

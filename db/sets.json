@@ -93,7 +93,9 @@
    "set": "Legendary Collection",
    "year": 2002,
    "note": "regular and reverse holo",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-03",
+   "cards": 61
   },
   {
    "set": "Expedition",

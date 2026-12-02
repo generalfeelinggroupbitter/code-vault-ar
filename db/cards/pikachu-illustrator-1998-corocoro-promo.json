@@ -1,0 +1,47 @@
+{
+ "id": "pikachu-illustrator-1998-corocoro-promo",
+ "name": "1998 Pokémon Japanese CoroCoro Comics Illustrator Pikachu Promo",
+ "game": "pokemon",
+ "match": [
+  "ILLUSTRATOR",
+  "1998"
+ ],
+ "not": [
+  "SWAROVSKI"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-10",
+   "g": "PSA Authentic",
+   "usd": 585600,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 16492000,
+   "v": "Goldin (auction; Logan Paul's copy, world record)"
+  },
+  {
+   "d": "2024-06-02",
+   "g": "PSA 8",
+   "usd": 305000,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-12-21",
+   "g": "PSA 9",
+   "usd": 579500,
+   "v": "Goldin (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Fewer than 40 graded copies exist, so sales are rare and each slab is close to unique. The PSA 10 is Logan Paul's world-record copy.",
+ "sources": [
+  "Goldin"
+ ],
+ "asOf": "2026-12-03",
+ "why": "grail",
+ "lang": "jp"
+}
