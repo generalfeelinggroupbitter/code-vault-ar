@@ -993,7 +993,7 @@ function renderList() {
   const hist = histAll(); $("vtScans").textContent = "Scans · " + hist.length; $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grails · " + grails.length;
   if (vaultTab === "scans" && !vaultPick) { renderScans(grid, hist); return; }
   $("vEyebrow").textContent = vaultPick ? "Scan & Check" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
-  if (VISITOR && !vaultPick) { $("vEyebrow").textContent = VISITOR.display; $("vTitle").textContent = "@" + VISITOR.code; }
+  if (VISITOR && !vaultPick) { $("vEyebrow").textContent = VISITOR.kind === "creator" ? "Code Red" : "Vault"; $("vTitle").textContent = "@" + VISITOR.code; }
   document.querySelector(".vtabs").hidden = !!VISITOR;
   const group = byOrder(g ? grails : mine, g ? "grail" : "mine"), vals = group.map(valueOf), tot = vals.reduce((a, v) => a + (v ? v.v : 0), 0), plus = vals.some((v) => v && /\+$/.test(v.t));
   $("vStatK").textContent = g ? "Grail trials · combined" : "Vault value"; $("vStatV").textContent = tot ? money(tot) + (plus ? "+" : "") : "—";
@@ -2031,7 +2031,7 @@ $("scrim").addEventListener("click", closeSheets);
   let last = null; try { last = new URLSearchParams(location.search).get("slab") || (VISITOR ? null : localStorage.getItem("cvar.current")); } catch (e) {}
   selectSlab(slabs.some((s) => s.id === last) ? last : BUILTIN[0].id);
   if (VISITOR) {   // someone's vault: say whose it is, and open the slab they picked
-    document.querySelector("#start .eyebrow").textContent = "@" + VISITOR.code; document.querySelector("#start h1").textContent = "Hold " + VISITOR.display + "'s slabs";
+    document.querySelector("#start .eyebrow").textContent = "@" + VISITOR.code; document.querySelector("#start h1").textContent = "Hold @" + VISITOR.code + "'s slabs";
     const s = slabs.find((x) => x.id === last); if (s && !GO) { openVault(false); openShowcase(s); }
   }
   if (GO === "add") { openAdd(); if ($("directLoad")) $("directLoad").remove(); }

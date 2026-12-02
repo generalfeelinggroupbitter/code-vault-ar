@@ -2,7 +2,7 @@
  "profiles": [
   {
    "code": "vintagevault",
-   "display": "The Vintage Vault",
+   "display": "vintagevault",
    "kind": "creator",
    "visibility": "public",
    "color": "#e80012",
@@ -20,7 +20,7 @@
   },
   {
    "code": "holohunter",
-   "display": "Holo Hunter",
+   "display": "holohunter",
    "kind": "creator",
    "visibility": "public",
    "color": "#111111",
@@ -38,7 +38,7 @@
   },
   {
    "code": "mintmaven",
-   "display": "Mint Maven",
+   "display": "mintmaven",
    "kind": "creator",
    "visibility": "public",
    "color": "#e80012",
@@ -55,7 +55,7 @@
   },
   {
    "code": "rocketrae",
-   "display": "Rae",
+   "display": "rocketrae",
    "kind": "collector",
    "visibility": "public",
    "color": "#e80012",
@@ -72,7 +72,7 @@
   },
   {
    "code": "gymleaderkai",
-   "display": "Kai",
+   "display": "gymleaderkai",
    "kind": "collector",
    "visibility": "private",
    "color": "#111111",
@@ -89,7 +89,7 @@
   },
   {
    "code": "shinyjun",
-   "display": "Jun",
+   "display": "shinyjun",
    "kind": "collector",
    "visibility": "private",
    "color": "#111111",

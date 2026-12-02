@@ -108,7 +108,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     index = []
     for p in PROFILES:
-        p = dict(p, sample=True)
+        p = dict(p, sample=True, display=p["code"])   # the Code Name is the name everywhere
         with open(os.path.join(OUT, p["code"] + ".json"), "w", encoding="utf-8") as f:
             json.dump(p, f, ensure_ascii=False, separators=(",", ":"))
         index.append({"code": p["code"], "display": p["display"], "kind": p["kind"], "visibility": p["visibility"],

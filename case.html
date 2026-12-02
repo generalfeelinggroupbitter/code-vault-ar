@@ -3196,9 +3196,9 @@ function showGate(mode) {
       '<button class="gbtn" id="gFace" type="button">' + FACE + (canFace ? "Log in with Face ID" : "Continue") + "</button>" + others;
     $("gFace").addEventListener("click", async () => { err(""); try { await logIn(); } catch (e) { err(faceError(e)); } });
   } else {
-    body.innerHTML = tabs + "<h2>Make your vault yours</h2><p>Pick a Code Name. Collectors use it to find you and add you to their Bases.</p>" +
+    body.innerHTML = tabs + "<h2>Make your vault yours</h2><p>Pick your Code Name. It\'s your name on Code: what everyone sees, and how friends find you.</p>" +
       '<label class="gf"><i>@</i><input id="gCode" placeholder="codename" autocapitalize="off" autocomplete="username" spellcheck="false" maxlength="20"></label><div class="ghint" id="gHint"></div>' +
-      '<label class="gf"><input id="gName" placeholder="Your name (optional)" maxlength="30" autocomplete="name"></label>' +
+      
       '<button class="gbtn" id="gSign" type="button" disabled>' + FACE + (canFace ? "Sign up with Face ID" : "Continue") + "</button>" + others +
       '<p class="gnote">Beta: your profile and Face ID key stay on this phone for now.</p>';
     const code = $("gCode"), hint = $("gHint"), btn = $("gSign");
@@ -3211,7 +3211,7 @@ function showGate(mode) {
       btn.disabled = !ok; return ok;
     };
     code.addEventListener("input", check);
-    btn.addEventListener("click", async () => { if (!check()) return; err(""); btn.disabled = true; try { await signUp(code.value, $("gName").value.trim()); } catch (e) { err(faceError(e)); btn.disabled = false; } });
+    btn.addEventListener("click", async () => { if (!check()) return; err(""); btn.disabled = true; try { await signUp(code.value, ""); } catch (e) { err(faceError(e)); btn.disabled = false; } });
   }
   $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
   $("gApple").addEventListener("click", () => soon("Apple")); $("gGoogle").addEventListener("click", () => soon("Google"));

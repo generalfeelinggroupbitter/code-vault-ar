@@ -183,7 +183,9 @@ try { localStorage.setItem("cvar.beta", "1"); } catch (e) {}   // opening the hu
 let INDEX = [], ME = { crew: [], requests: [], following: [] }, MINE = [];
 const cache = {};
 const initials = (s) => String(s || "?").replace(/^The\s+/i, "").split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
-function avatar(p, size) { const a = el("div", "av", initials(p.display)); a.style.background = p.color || "#111"; if (size) { a.style.width = a.style.height = size + "px"; } return a; }
+// your Code Name is your name everywhere
+const nameOf = (p) => "@" + (p.code || "");
+function avatar(p, size) { const a = el("div", "av", String(p.code || "?").slice(0, 2).toUpperCase()); a.style.background = p.color || "#111"; if (size) { a.style.width = a.style.height = size + "px"; } return a; }
 function lastFive(s) {
   const i = s.info || {}, me = ((i.grader || "") + " " + (i.grade || "")).trim().toLowerCase();
   const same = (i.sales || []).filter((x) => x && x.usd > 0 && !x.x && !String(x.g).includes("·") && String(x.g).trim().toLowerCase() === me).sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 5);
@@ -208,7 +210,7 @@ async function profile(code) {
 /* ---------- Codebase: your crew, requests, public vaults ---------- */
 function rowFor(p, extra) {
   const r = el("button", "row"); r.type = "button";
-  const tx = el("div", "tx"), b = el("b", "", p.display), sm = el("small", "", "@" + p.code + " · " + p.slabs + " slab" + (p.slabs === 1 ? "" : "s"));
+  const tx = el("div", "tx"), b = el("b", "", nameOf(p)), sm = el("small", "", p.slabs + " slab" + (p.slabs === 1 ? "" : "s") + (p.kind === "creator" ? " · creator" : ""));
   tx.append(b, sm);
   r.append(avatar(p), tx);
   if (extra) r.append(extra);
@@ -218,14 +220,14 @@ function rowFor(p, extra) {
   return r;
 }
 function renderCodebase(main) {
-  main.append(el("div", "eb", "Code Base"), el("h2", "", "Your Crew"), el("p", "lead", "Your Crew is your friends. Send a friend request, and they can accept or deny it. Friends can see each other's Crew-only vaults."));
+  main.append(el("div", "eb", "Code Base"), el("h2", "", "Your Crew"), el("p", "lead", "Your Crew is your friends. Send a friend request, and they can accept or deny it. Friends can see each other's private vaults."));
   subTabs(main, "base/crew");
   const s = el("label", "search"); s.innerHTML = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
   const q = el("input"); q.placeholder = "Find a Code Name"; q.autocapitalize = "off"; q.spellcheck = false; s.append(q); main.append(s);
   const found = el("div"); main.append(found);
   q.addEventListener("input", () => {
     found.textContent = ""; const t = q.value.trim().toLowerCase().replace(/^@/, ""); if (!t) return;
-    const hits = INDEX.filter((p) => p.code.includes(t) || p.display.toLowerCase().includes(t));
+    const hits = INDEX.filter((p) => p.code.includes(t));
     found.append(el("div", "sec", "Results")); if (!hits.length) found.append(el("div", "empty", "No Code Name like that yet"));
     hits.forEach((p) => found.append(rowFor(p)));
   });
@@ -357,9 +359,9 @@ async function renderBase(main, id) {
   const ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
   if (member && myProfile().code) {   // you, with your own slabs under your name
-    const me = myProfile(), meP = { code: me.code, display: me.display || "@" + me.code, color: me.color, kind: "collector", self: true };
+    const me = myProfile(), meP = { code: me.code, color: me.color, kind: "collector", self: true };
     const box = el("div", "merow"), r = el("div", "row me"), tx = el("div", "tx");
-    tx.append(el("b", "", me.display || "@" + me.code), el("small", "", "@" + me.code + " · you · " + MINE.length + " slab" + (MINE.length === 1 ? "" : "s"))); r.append(avatar({ display: me.display || me.code, color: me.color }), tx);
+    tx.append(el("b", "", "@" + me.code), el("small", "", "you · " + MINE.length + " slab" + (MINE.length === 1 ? "" : "s"))); r.append(avatar(meP), tx);
     const strip = el("div", "mystrip");
     if (!MINE.length) { const a = el("a", "addmine", "+ Add your slabs"); a.href = "index.html?go=add"; strip.append(a); }
     MINE.forEach((x) => { const b = el("button", "ms"); b.type = "button"; const im = el("img"); im.src = x.front; im.alt = x.name; im.loading = "lazy"; b.append(im, el("small", "", x.name)); b.addEventListener("click", () => openSlab(meP, x)); strip.append(b); });
@@ -403,14 +405,14 @@ function renderRed(main) {
   if (cs[0]) {
     const p = cs[0], h = el("button", "hero"); h.type = "button";
     const im = el("img"); im.src = p.cover; im.alt = ""; const d = el("div");
-    d.append(el("span", "tag red", "🔥 Featured"), el("h3", "", p.display), el("p", "", "@" + p.code + " · " + p.slabs + " slabs"));
+    d.append(el("span", "tag red", "🔥 Featured"), el("h3", "", nameOf(p)), el("p", "", p.slabs + " slabs"));
     h.append(el("div", "glow"), im, d); h.addEventListener("click", () => go("@" + p.code)); main.append(h);
   }
   main.append(el("div", "sec", "Creators"));
   const g = el("div", "cgrid");
   cs.forEach((p) => {
     const c = el("button", "ccard"); c.type = "button"; const ph = el("div", "ph"), im = el("img"); im.src = p.cover; im.alt = ""; im.loading = "lazy"; ph.append(im);
-    c.append(ph, el("b", "", p.display), el("small", "", (p.followers / 1000).toFixed(1) + "K following · " + p.slabs + " slabs"));
+    c.append(ph, el("b", "", nameOf(p)), el("small", "", (p.followers / 1000).toFixed(1) + "K following · " + p.slabs + " slabs"));
     c.addEventListener("click", () => go("@" + p.code)); g.append(c);
   });
   main.append(g);
@@ -420,7 +422,7 @@ function renderRed(main) {
 async function renderProfile(main, code) {
   const p0 = INDEX.find((p) => p.code === code); if (!p0) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
   const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => history.length > 1 ? history.back() : go(p0.kind === "creator" ? "red" : "base/crew")); main.append(back);
-  const top = el("div", "pf"); top.append(avatar(p0, 92), el("h2", "", p0.display), el("div", "cn", "@" + p0.code), el("p", "", p0.bio)); main.append(top);
+  const top = el("div", "pf"); top.append(avatar(p0, 92), el("h2", "", nameOf(p0)), el("div", "cn", p0.kind === "creator" ? "Code Red creator" : "Collector"), el("p", "", p0.bio)); main.append(top);
   const st = el("div", "stats"); const add = (v, k) => { const d = el("div"); d.append(el("b", "", v), el("small", "", k)); st.append(d); };
   add(String(p0.slabs), "Slabs"); if (p0.kind === "creator") add((p0.followers / 1000).toFixed(1) + "K", "Following"); main.append(st);   // values stay private to their owner
   const acts = el("div", "acts");
@@ -453,7 +455,7 @@ function openSlab(p, s) {
   const creator = p.kind === "creator", st = s.story || { title: s.name, text: "" };
   const head = el("header", "fhead");
   head.append(el("div", "fkick", creator ? "Code Red · Feature" : p.self ? "From your vault" : "From @" + p.code + "'s vault"), el("h1", "ftitle", st.title), el("p", "fdeck", s.name + (gradeOf(s) ? " · " + gradeOf(s) : "")));
-  const by = el("div", "fby"), who = el("div"); who.append(el("b", "", "By " + p.display), el("small", "", "@" + p.code)); by.append(avatar(p, 36), who); head.append(by);
+  const by = el("div", "fby"), who = el("div"); who.append(el("b", "", "By " + nameOf(p)), el("small", "", p.kind === "creator" ? "Code Red creator" : p.self ? "Your vault" : "Collector")); by.append(avatar(p, 36), who); head.append(by);
   const hero = el("figure", "fhero"), im = el("img"); im.src = s.front; im.alt = s.name; hero.append(im);
   const cap = el("figcaption", "", s.name + ", " + gradeOf(s) + ". From the collection of @" + p.code + "."); hero.append(cap);
   const body = el("article", "fbody");
@@ -474,7 +476,7 @@ $("sheet").addEventListener("click", (e) => { if (e.target === $("sheet")) $("sh
 /* ---------- Code Name: your profile ---------- */
 function renderMe(main) {
   const me = myProfile();
-  main.append(el("div", "eb", "Code Name"), el("h2", "", me.code ? "@" + me.code : "Pick your Code Name"), el("p", "lead", "Your Code Name is how collectors find you, add you to their Crew and invite you to Bases."));
+  main.append(el("div", "eb", "Code Name"), el("h2", "", me.code ? "@" + me.code : "Pick your Code Name"), el("p", "lead", "Your Code Name is your name on Code: it's what everyone sees, how they find you and how they add you as a friend."));
   const f1 = el("label", "field"), w = el("div", "cnwrap"), cn = el("input"), hint = el("div", "hint");
   cn.value = me.code; cn.placeholder = "yourname"; cn.autocapitalize = "off"; cn.spellcheck = false; cn.maxLength = 20;
   w.append(el("i", "", "@"), cn); f1.append(el("span", "", "Code Name"), w, hint);
@@ -486,9 +488,9 @@ function renderMe(main) {
     hint.className = "hint ok"; hint.textContent = "✓ @" + v + " is free"; return true;
   };
   cn.addEventListener("input", check); check();
-  const f2 = el("label", "field"), dn = el("input"); dn.value = me.display; dn.placeholder = "Your name"; dn.maxLength = 30; f2.append(el("span", "", "Display name"), dn);
+
   const f3 = el("label", "field"), bio = el("textarea"); bio.value = me.bio; bio.placeholder = "What do you collect?"; bio.maxLength = 160; f3.append(el("span", "", "Bio"), bio);
-  main.append(f1, f2, f3);
+  main.append(f1, f3);
   const f4 = el("div", "field"); f4.append(el("span", "", "Who can see your vault"));
   const seg = el("div", "seg"); seg.style.gridTemplateColumns = "1fr 1fr"; let vis = me.visibility === "public" ? "public" : "private";
   [["public", "Public"], ["private", "Private"]].forEach(([k, t]) => {
@@ -501,7 +503,7 @@ function renderMe(main) {
   const save = el("button", "big", "Save"); save.type = "button"; save.style.width = "100%";
   save.addEventListener("click", () => {
     if (cn.value && !check()) { toast("Pick another Code Name"); return; }
-    store.set("me", { ...me, code: cn.value, display: dn.value.trim(), bio: bio.value.trim(), visibility: vis }); toast("Saved"); render();
+    store.set("me", { ...me, code: cn.value, display: cn.value, bio: bio.value.trim(), visibility: vis }); toast("Saved"); render();
   });
   main.append(save);
   main.append(el("div", "sec", "Your vault · " + MINE.length));
