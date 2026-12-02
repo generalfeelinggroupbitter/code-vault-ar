@@ -544,6 +544,8 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
 .addtop svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
 html[data-scene="black"] .addtop { background: #fff; color: #111; }
 body.visiting .addtop { display: none; }
+.acct { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 14px; background: rgba(127,127,127,.1); font: 500 14px Poppins, sans-serif; }
+.acct .logout { border: 0; border-radius: 99px; padding: 9px 16px; background: #e80012; color: #fff; font: 800 14px Poppins, sans-serif; cursor: pointer; }
 .empty-case { display: flex !important; flex-direction: column; align-items: stretch; place-items: initial; text-align: left; padding: 18px 22px 110px; gap: 18px; }
 .empty-case[hidden] { display: none !important; }
 .ec-top .ec-h { font: 900 26px/1.1 Poppins, sans-serif; letter-spacing: -.02em; color: #111; margin: 8px 0 8px; }
@@ -3203,6 +3205,17 @@ function renderSettings() {
     seg("Spin speed", [[0.5, "Slow"], [1, "Normal"], [1.8, "Fast"]], L.spin, (v) => set("spin", v)),
     seg("Slab details", [[true, "Show"], [false, "Hide"]], L.info !== false, (v) => set("info", v)),
   );
+  if (!VISIT) {   // account: who's signed in, and log out
+    let me = {}; try { me = JSON.parse(localStorage.getItem("cv.social.me") || "{}"); } catch (e) {}
+    const acct = document.createElement("div"); acct.className = "acct";
+    acct.innerHTML = '<span>Signed in as <b></b></span><button type="button" class="logout">Log out</button>';
+    acct.querySelector("b").textContent = me.code ? "@" + me.code : "you";
+    acct.querySelector(".logout").addEventListener("click", () => {
+      try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {}
+      closeSet(); if (window.__cvGate) window.__cvGate.showGate("login");
+    });
+    box.append(title("Account"), acct);
+  }
 }
 const closeSet = () => { $("setSheet").hidden = true; };
 $("tbSettings").addEventListener("click", () => { renderSettings(); $("setSheet").hidden = false; });

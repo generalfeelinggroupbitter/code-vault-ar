@@ -617,6 +617,8 @@ function renderMe(main) {
   main.append(save);
   main.append(el("div", "sec", "Your vault · " + MINE.length));
   const g = el("div", "mygrid"); MINE.forEach((s) => { const im = el("img"); im.src = s.front; im.alt = s.name; im.loading = "lazy"; g.append(im); }); main.append(g);
+  const out = el("button", "big ghost wide", "Log out"); out.type = "button"; out.style.marginTop = "18px";
+  out.addEventListener("click", () => { try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {} location.href = "case.html"; }); main.append(out);
   main.append(el("div", "note", "Beta: your Code Name and settings are saved on this phone only, and the other profiles and bases are samples. When accounts go live, your vault, Crew, Bases and stories will be saved to your account."));
 }
 
