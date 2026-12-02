@@ -473,6 +473,7 @@ html.direct .directload { display: grid; }
 <div class="chk" id="chk" hidden role="status" aria-live="polite"><span class="d"></span><span id="chkT"></span></div>
 
 <div class="directload" id="directLoad">Opening camera…</div>
+<script>(function(){var m=/[?&]go=(\w+)/.exec(location.search),g=m&&m[1];if(g==="vault"||g==="add")document.getElementById("directLoad").textContent=g==="vault"?"Opening your vault…":"Opening…";})();</script>
 <div class="start" id="start">
   <div class="grid" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
   <div class="box">
