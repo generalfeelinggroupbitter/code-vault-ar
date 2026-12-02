@@ -12,7 +12,8 @@
 <link rel="icon" type="image/png" href="icons/code2-icon-192.png">
 <meta name="theme-color" content="#ffffff">
 <script>/* the app opens on the display case; the case's home button comes back here with ?home */
-if (!location.search) location.replace("case.html");   // the display case is the app's home screen</script>
+if (!location.search) location.replace("case.html");   // the display case is the app's home screen
+if (/[?&]go=(hold|scan|vault)/.test(location.search)) document.documentElement.classList.add("direct");   // from the case's buttons: skip the old start page</script>
 <title>Code Vault</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -416,6 +417,12 @@ body.showcase #homeBtn { display: none; }
 /* Codebase beta button */
 .fn[hidden] { display: none !important; }
 .betatag { font: 800 9.5px/1 Poppins, sans-serif; letter-spacing: .1em; text-transform: uppercase; background: var(--red); color: #fff; padding: 3px 6px; border-radius: 99px; vertical-align: 2px; margin-left: 4px; font-style: normal; }
+
+/* opened from the display case: no start page, just black until the camera (or the vault) is up */
+html.direct .start { visibility: hidden; }
+html.direct body { background: #000; }
+html.direct .directload { display: grid; }
+.directload { display: none; position: fixed; inset: 0; place-items: center; color: rgba(255,255,255,.7); font: 700 14px Poppins, sans-serif; z-index: 1; pointer-events: none; }
 </style>
 </head>
 <body>
@@ -460,6 +467,7 @@ body.showcase #homeBtn { display: none; }
 <div class="toast" id="toast" hidden></div>
 <div class="chk" id="chk" hidden role="status" aria-live="polite"><span class="d"></span><span id="chkT"></span></div>
 
+<div class="directload" id="directLoad">Opening camera…</div>
 <div class="start" id="start">
   <div class="grid" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
   <div class="box">
@@ -2023,7 +2031,7 @@ $("scrim").addEventListener("click", closeSheets);
     document.querySelector("#start .eyebrow").textContent = "@" + VISITOR.code; document.querySelector("#start h1").textContent = "Hold " + VISITOR.display + "'s slabs";
     const s = slabs.find((x) => x.id === last); if (s && !GO) { openVault(false); openShowcase(s); }
   }
-  if (GO === "vault") openVault(false);   // from the tab bar on the display case
+  if (GO === "vault") { openVault(false); if ($("directLoad")) $("directLoad").remove(); }   // from the tab bar on the display case
   else if (GO === "scan") $("goScan").click();
   else if (GO === "hold") $("go").click();
 })();
@@ -2100,11 +2108,13 @@ $("go").addEventListener("click", async (ev) => {
   try {
     if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw Object.assign(new Error(""), { name: "Insecure" });
     lab.textContent = "Opening camera…"; await startCamera();
+    if ($("directLoad")) $("directLoad").remove();
     $("start").hidden = true; $("homeBtn").hidden = false; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("infoBtn").hidden = false; $("hint").hidden = false;
     setPill("Loading hand tracking…", false);
     requestAnimationFrame(loop); if (wantScan) setReal(true);
     loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
   } catch (e) {
+    document.documentElement.classList.remove("direct"); if ($("directLoad")) $("directLoad").remove();   // the camera didn't open: show the page with the reason
     go.disabled = $("goScan").disabled = false; lab.textContent = was + " · try again";
     $("startErr").textContent = e.name === "NotAllowedError" ? "Camera access was blocked. In Settings, allow the camera for this site, then try again."
       : e.name === "Insecure" ? "Open this page in Safari or Chrome (not inside another app) so the camera can work."
