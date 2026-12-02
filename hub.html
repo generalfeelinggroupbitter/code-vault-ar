@@ -204,6 +204,10 @@ main { padding-top: 6px; }
 .welcome p { margin-top: 4px; }
 h2 { font-size: 24px; margin: 10px 0 12px; }
 .row .tag:not(.ink):not(.red) { background: var(--soft); }
+.btile.pic { background-size: cover; background-position: center; }
+.picbtn { position: relative; border: 0; background: none; padding: 0; display: block; margin: 0 auto; }
+.picbtn .cam { position: absolute; right: -6px; bottom: -6px; width: 30px; height: 30px; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.25); display: grid; place-items: center; font-size: 14px; }
+.piclink { display: block; margin: 8px auto 0; border: 0; background: none; color: var(--muted); font: 700 12px Poppins, sans-serif; text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -337,11 +341,22 @@ const keyMatch = (k) => allBases().find((b) => b.visibility === "private" && b.k
 const isMember = (b) => myBaseIds().includes(b.id) || (madeBases().some((m) => m.id === b.id));
 function joinBase(b) { store.set("bases", [...new Set([...myBaseIds(), b.id])]); toast("You're in " + b.name); }
 function leaveBase(b) { store.set("bases", myBaseIds().filter((x) => x !== b.id)); toast("You left " + b.name); }
+const basePic = (id) => store.get("bpic." + id, "");
+const canEditBase = (b) => madeBases().some((m) => m.id === b.id) || (OWN && BASES.some((x) => x.id === b.id));   // whoever made the base (the app's sample bases: the owner)
 function tile(b, size) {
-  const t = el("div", "btile", b.icon || (b.name || "?").slice(0, 2).toUpperCase()); t.style.background = b.color || "#111";
+  const pic = basePic(b.id), t = el("div", "btile", pic ? "" : b.icon || (b.name || "?").slice(0, 2).toUpperCase()); t.style.background = b.color || "#111";
+  if (pic) { t.style.backgroundImage = "url(" + pic + ")"; t.classList.add("pic"); }
   if (size) { t.style.width = t.style.height = size + "px"; t.style.fontSize = Math.round(size / 2.6) + "px"; t.style.borderRadius = Math.round(size / 3.6) + "px"; }
   return t;
 }
+function squarePic(f, done) {   // crop a photo to a square and keep a small copy
+  const img = new Image();
+  img.onload = () => { const S = 256, c = document.createElement("canvas"); c.width = c.height = S; const m = Math.min(img.naturalWidth, img.naturalHeight);
+    c.getContext("2d").drawImage(img, (img.naturalWidth - m) / 2, (img.naturalHeight - m) / 2, m, m, 0, 0, S, S); URL.revokeObjectURL(img.src); done(c.toDataURL("image/jpeg", 0.82)); };
+  img.onerror = () => toast("Couldn't read that photo"); img.src = URL.createObjectURL(f);
+}
+function choosePic(done) { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) squarePic(f, done); }); inp.click(); }
+function pickBasePic(b) { choosePic((url) => { store.set("bpic." + b.id, url); toast("Base picture updated"); render(); }); }
 function baseRow(b, extra) {
   const r = el("button", "row"); r.type = "button";
   const tx = el("div", "tx"); const n = (b.members || []).length + (isMember(b) && !(b.members || []).includes(myProfile().code) ? 1 : 0), meta = el("div", "chips");
@@ -429,7 +444,11 @@ function renderDiscover(main) {
 async function renderBase(main, id) {
   const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
   const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base"))); main.append(back);
-  const top = el("div", "pf"); top.append(tile(b, 92), el("h2", "", b.name), el("div", "cn", b.visibility === "private" ? "🔒 Private base" : "Public base"), el("p", "", b.about || "")); main.append(top);
+  const top = el("div", "pf"), big = tile(b, 92);
+  if (canEditBase(b)) { const w = el("button", "picbtn"); w.type = "button"; w.setAttribute("aria-label", "Change base picture"); w.append(big, el("span", "cam", "📷")); w.addEventListener("click", () => pickBasePic(b)); top.append(w);
+    if (basePic(b.id)) { const rm = el("button", "piclink", "Remove picture"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); render(); }); top.append(rm); } }
+  else top.append(big);
+  top.append(el("h2", "", b.name), el("div", "cn", b.visibility === "private" ? "🔒 Private base" : "Public base"), el("p", "", b.about || "")); main.append(top);
   const member = isMember(b), acts = el("div", "acts");
   if (member) {
     acts.append(el("span", "tag ink", "✓ You're in"));
@@ -570,15 +589,18 @@ function createBase() {
   const f3 = el("div", "field"), sg = el("div", "seg"); sg.style.gridTemplateColumns = "1fr 1fr"; let vis = "public";
   [["public", "Public"], ["private", "Private · key"]].forEach(([k, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(k === vis)); b.addEventListener("click", () => { vis = k; [...sg.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b))); }); sg.append(b); });
   f3.append(el("span", "", "Who can join"), sg);
+  let pic = ""; const f0 = el("div", "field"), pb = el("button", "mini ghost", "📷 Add a picture"); pb.type = "button";
+  pb.addEventListener("click", () => choosePic((url) => { pic = url; pb.textContent = "✓ Picture added"; }));
+  f0.append(el("span", "", "Picture (optional)"), pb);
   const go2 = el("button", "big wide", "Create base"); go2.type = "button";
   go2.addEventListener("click", () => {
     const name = nm.value.trim(); if (name.length < 3) { toast("Give it a name"); return; }
     const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + Math.random().toString(36).slice(2, 6);
     const key = vis === "private" ? name.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6) + "-" + Array.from(crypto.getRandomValues(new Uint8Array(4)), (x) => "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[x % 32]).join("") : "";
     const b = { id, name, about: ab.value.trim(), visibility: vis, key, color: Math.random() < 0.5 ? "#e80012" : "#111111", icon: name.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase(), members: [], mine: true };
-    store.set("made", [...madeBases(), b]); store.set("bases", [...myBaseIds(), id]); $("sheet").hidden = true; go("b/" + id);
+    store.set("made", [...madeBases(), b]); store.set("bases", [...myBaseIds(), id]); if (pic) store.set("bpic." + id, pic); $("sheet").hidden = true; go("b/" + id);
   });
-  inn.append(f1, f2, f3, go2, el("div", "hint", "Beta: bases you create are saved on this phone. With accounts, members and keys are shared for real."));
+  inn.append(f1, f2, f0, f3, go2, el("div", "hint", "Beta: bases you create are saved on this phone. With accounts, members and keys are shared for real."));
   $("sheet").hidden = false;
 }
 
