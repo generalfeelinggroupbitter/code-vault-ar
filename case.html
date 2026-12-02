@@ -567,6 +567,18 @@ body.visiting .addtop { display: none; }
 .cvd .srow .sl { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; overflow: hidden; }
 .cvd .srow small { font: 500 11px "Poppins", sans-serif; color: #8a8d93; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cvd .srow b { font: 800 14px "Poppins", sans-serif; color: #111; } .cvd .srow.me b { color: #e80012; }
+
+.cvd .blk { background: #f5f5f7; border-radius: 14px; padding: 2px 12px; margin-bottom: 8px; }
+.cvd .blk.empty { padding: 12px; font: 600 12px "Poppins", sans-serif; color: #9a9da3; }
+.cvd .vblk { padding: 12px 14px; display: grid; gap: 2px; } .cvd .vblk small { font: 700 10px "Poppins", sans-serif; letter-spacing: .07em; text-transform: uppercase; color: #9a9da3; }
+.cvd .vblk .big { font: 900 30px/1 "Poppins", sans-serif; letter-spacing: -.02em; color: #e80012; }
+.cvd .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(64px, 1fr)); gap: 8px; margin: 0; }
+.cvd .fact { padding: 9px 10px; margin: 0; display: grid; gap: 2px; background: #f5f5f7; } .cvd .fact b { font: 800 14px/1.1 "Poppins", sans-serif; color: #111; } .cvd .fact small { font: 600 10px "Poppins", sans-serif; color: #9a9da3; }
+.cvd .blk .srow { padding: 9px 0; border-bottom: 1px solid #fff; } .cvd .blk .srow:last-child { border-bottom: 0; }
+.cvd .blk .gchip:not(.me) { background: #fff; }
+.cvd .srow .sr { display: grid; justify-items: end; gap: 1px; } .cvd .srow .sr small { font: 500 10px "Poppins", sans-serif; color: #9a9da3; }
+.cvd .sh { margin: 2px 0 6px; }
+.cvd .hblk { padding: 10px 12px; display: grid; gap: 3px; } .cvd .hblk .hy { font: 800 10.5px "Poppins", sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #e80012; } .cvd .hblk p { margin: 0; font: 500 12.5px/1.45 "Poppins", sans-serif; color: #333; }
 .cvd .hrow { display: grid; grid-template-columns: 74px 1fr; gap: 10px; align-items: start; padding: 7px 0; border-bottom: 1px solid #f0f0f2; }
 .cvd .hrow .hy { font: 800 11px/1.2 "Poppins", sans-serif; color: #e80012; padding-top: 2px; white-space: nowrap; }
 .cvd .hrow p { margin: 0; font: 500 12.5px/1.45 "Poppins", sans-serif; color: #333; }
@@ -2348,32 +2360,33 @@ function cvDetail() {   // the details card: short, scannable, colour carries th
   const bd = el("div", "bd"); cvDrawer.append(bd);
   const me = (d.grader + " " + d.grade).toLowerCase(), sales = (d.sales || []).filter((x) => x.x !== "outlier").sort((a, b) => (a.d < b.d ? 1 : -1));
   const isMe = (x) => String(x.g).toLowerCase() === me, mineS = sales.filter(isMe);
+  const sd = (d) => { d = String(d); const t = new Date((/^\d{4}-\d{2}$/.test(d) ? d + "-01" : d) + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", /^\d{4}-\d{2}$/.test(d) ? { month: "short", year: "2-digit" } : { day: "numeric", month: "short", year: "2-digit" }); };
   const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect/g, "").trim();
   const row = (x, label) => {
     const r = el(x.url ? "a" : "div", "srow" + (isMe(x) ? " me" : "")); if (x.url) { r.href = x.url; r.target = "_blank"; r.rel = "noopener"; }
-    const L = el("div", "sl"); L.append(el("span", "gchip" + (isMe(x) ? " me" : ""), label || shortG(x.g)), el("small", "", cvNice(x.d) + " · " + site(x.v)));
-    r.append(L, el("b", "", cvMoney(x.usd))); return r;
+    const R = el("div", "sr"); R.append(el("b", "", cvMoney(x.usd)), el("small", "", sd(x.d) + " · " + site(x.v)));
+    r.append(el("span", "gchip" + (isMe(x) ? " me" : ""), label || shortG(x.g)), R); return r;
   };
   if (cvTab === "value") {
-    const est = cvEstimate(d);
-    const top = el("div", "vtop"); top.append(el("div", "big", est ? est.t : "—"), el("div", "cap", est && est.last5 ? "Market value" : "Estimate"));
-    bd.append(top);
+    const est = cvEstimate(d), blk = el("div", "blk vblk");
+    blk.append(el("small", "", est && est.last5 ? "Market value" : "Estimate"), el("div", "big", est ? est.t : "—"));
+    bd.append(blk);
     const facts = el("div", "facts");
-    const fact = (k, v) => { const f = el("div", "fact"); f.append(el("b", "", v), el("small", "", k)); facts.append(f); };
-    if (mineS.length) { fact("sales in " + myG, String(mineS.length)); fact("last sold", cvNice(mineS[0].d)); }
-    if (mineS.length > 1) { const v = mineS.slice(0, 5).map((x) => x.usd); fact("range", cvMoney(Math.min(...v)) + "–" + cvMoney(Math.max(...v))); }
-    const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me); if (pop) fact("pop " + myG, String(pop[1]));
-    if (facts.children.length) bd.append(facts);
-    bd.append(el("p", "how", est && est.last5 ? (est.n >= 5 ? "Average of the last 5 sales in " + myG + "." : est.n === 1 ? "Based on the only sale in " + myG + " so far." : "Average of all " + est.n + " sales in " + myG + " so far.") : mineS.length ? "" : "No sale in " + myG + " yet. Estimated from nearby grades."));
+    const fact = (k, v) => { const f2 = el("div", "blk fact"); f2.append(el("b", "", v), el("small", "", k)); facts.append(f2); };
+    fact(mineS.length === 1 ? "sale" : "sales", String(mineS.length));
+    if (mineS.length) fact("last sold", sd(mineS[0].d));
+    if (mineS.length > 1) { const v = mineS.slice(0, 5).map((x) => x.usd); fact("low – high", cvMoney(Math.min(...v)) + "–" + cvMoney(Math.max(...v))); }
+    const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me); if (pop) fact("pop", String(pop[1]));
+    bd.append(facts);
   } else if (cvTab === "sales") {
     const my = cvNum(d.grade), sis = sales.filter((x) => String(x.g).includes("·"));
     const others = sales.filter((x) => !isMe(x) && !String(x.g).includes("·")).sort((a, b) => { const da = Math.abs(cvNum(a.g) - my), db = Math.abs(cvNum(b.g) - my); return (isNaN(da) ? 99 : da) - (isNaN(db) ? 99 : db) || (a.d < b.d ? 1 : -1); });
-    bd.append(el("div", "sh", "Your grade"));
-    if (mineS.length) mineS.forEach((x) => bd.append(row(x))); else bd.append(el("p", "how", "No sales in " + myG + " yet."));
-    if (others.length) { bd.append(el("div", "sh", "Other grades")); others.slice(0, 12).forEach((x) => bd.append(row(x))); }
-    if (sis.length) { bd.append(el("div", "sh", "Related cards")); sis.slice(0, 6).forEach((x) => { const [nm, g] = String(x.g).split("·").map((t) => t.trim()); bd.append(row({ ...x, g: x.g }, nm.replace(/^Dark /, "D. ") + " " + shortG(g))); }); }
+    const sect = (title, list, lab) => { if (!list.length) return; bd.append(el("div", "sh", title)); const k = el("div", "blk"); list.forEach((x) => k.append(row(x, lab && lab(x)))); bd.append(k); };
+    if (mineS.length) sect("Your grade", mineS); else { bd.append(el("div", "sh", "Your grade")); const k = el("div", "blk empty", "No sales yet"); bd.append(k); }
+    sect("Other grades", others.slice(0, 12));
+    sect("Related cards", sis.slice(0, 6), (x) => { const [nm, g] = String(x.g).split("·").map((t) => t.trim()); return nm.replace(/^Dark /, "D. ") + " " + shortG(g); });
   } else if (cvTab === "history") {
-    (d.story || []).forEach(([y, t]) => { const r = el("div", "hrow"); r.append(el("span", "hy", y), el("p", "", t)); bd.append(r); });
+    (d.story || []).forEach(([y, t]) => { const r = el("div", "blk hblk"); r.append(el("span", "hy", y), el("p", "", t)); bd.append(r); });
   }
 }
 function cvPlace() {
