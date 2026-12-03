@@ -318,6 +318,13 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .gym { flex: none; display: flex; align-items: center; gap: 5px; border: 0; background: #fff; padding: 6px 10px; cursor: pointer; box-shadow: 0 0 0 2px #111; font: 700 11.5px Poppins, sans-serif; }
 .gym span { font-size: 15px; line-height: 1; } .gym small { font: inherit; }
 .gym.on { background: #111; color: #fff; box-shadow: 0 0 0 2px #111, 3px 3px 0 2px #e80012; }
+.rpeek.px .rmenu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.rpeek.px .rbtn { display: grid; justify-items: center; gap: 4px; padding: 12px 4px; border: 0; background: #1d1d48; color: #fff; cursor: pointer; box-shadow: 0 0 0 2px #e9e9ff; }
+.rpeek.px .rbtn span { font-size: 22px; line-height: 1; } .rpeek.px .rbtn b { font: 400 7.5px/1.5 "Press Start 2P", monospace; text-align: center; }
+.rpeek.px .rbtn:disabled { opacity: .45; } .rpeek.px .rnote { color: #a9addb; font: 500 11px Poppins, sans-serif; }
+.room .ravatar.dance .char { animation: boogie .3s steps(2) infinite alternate; } @keyframes boogie { from { transform: translateY(0) rotate(-8deg); } to { transform: translateY(-6px) rotate(8deg); } }
+.room .note { position: absolute; z-index: 3; color: #fff; font: 400 12px "Press Start 2P", monospace; text-shadow: 2px 2px 0 #000; pointer-events: none; opacity: 0; animation: floatup 1.4s steps(7) forwards; }
+@keyframes floatup { 0% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-40px); } }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -787,7 +794,7 @@ function renderRoom(main, id) {   // a base's own room
 function renderHomeRoom(main, host) {   // Code Base: your bases and clubs, with a gym room to walk around in
   const me = myProfile(), visiting = host && host !== me.code ? INDEX.find((p) => p.code === host) : null;
   const hud = el("div", "hud"), title = el("div", "htitle");
-  title.append(el("b", "", visiting ? "@" + visiting.code + "'s gym" : "Code Base"), el("small", "", visiting ? "Visiting · tap someone for their profile" : "Walk around · tap someone for their profile"));
+  title.append(el("b", "", visiting ? "@" + visiting.code + "'s gym" : "Code Base"), el("small", "", visiting ? "Visiting · tap someone" : "Tap a friend to view, message or dance"));
   const btns = el("div", "hbtns"), hb = (ic, label, fn, dot) => { const b = el("button", "hbtn"); b.type = "button"; b.setAttribute("aria-label", label); b.append(el("span", "", ic), el("small", "", label)); if (dot) b.append(el("i", "dot")); b.addEventListener("click", fn); btns.append(b); };
   if (visiting) hb("🏠", "Home", () => go("base"));
   hb("👕", "Style", () => dressUp());
@@ -807,28 +814,32 @@ function roomView(main, people, canWalk, wallSlabs, gym) {
   const spots = new Map(), place = (a, x, y) => { a.style.left = x + "%"; a.style.top = y + "%"; spots.set(a, [x, y]); };
   const avs = people.map((p, i) => {
     const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = pixChar(lookFor(p), 66); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
-    a.addEventListener("click", (e) => { e.stopPropagation(); if (p.self) { dressUp(); return; } walkTo(meAv, ...nearby(a)); setTimeout(() => go("@" + p.code), 700); });
+    a.addEventListener("click", (e) => { e.stopPropagation(); if (p.self) { dressUp(); return; } peek(p, a); });
     const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, 18 + col * 32 + (rowN % 2) * 14, 28 + rowN * 26 + (col % 2) * 8); floor.append(a); return { a, p };
   });
   const meAv = (avs.find((x) => x.p.self) || {}).a;
   const nearby = (a) => { const [x, y] = spots.get(a); return [Math.max(6, Math.min(94, x + (x > 50 ? -12 : 12))), y]; };
   function walkTo(a, x, y) { if (!a) return; const [x0] = spots.get(a); a.classList.toggle("left", x < x0); a.classList.add("walk"); place(a, x, y); clearTimeout(a._w); a._w = setTimeout(() => a.classList.remove("walk"), 650); }
-  floor.addEventListener("click", (e) => { if (!meAv || !canWalk) { toast("Join this base to walk around"); return; } const r = floor.getBoundingClientRect(); walkTo(meAv, Math.max(6, Math.min(94, ((e.clientX - r.left) / r.width) * 100)), Math.max(8, Math.min(92, ((e.clientY - r.top) / r.height) * 100))); });
+  floor.addEventListener("click", () => (card.hidden = true));
   // other members wander now and then
   clearInterval(roomTimer);
   roomTimer = setInterval(() => { if (!room.isConnected) { clearInterval(roomTimer); return; } const o = avs.filter((x) => !x.p.self); if (!o.length) return; const w = o[Math.floor(Math.random() * o.length)];
     const [x, y] = spots.get(w.a); walkTo(w.a, Math.max(6, Math.min(94, x + (Math.random() - 0.5) * 30)), Math.max(8, Math.min(92, y + (Math.random() - 0.5) * 24))); }, 2600);
-  // tap someone: a quick look at their collection
+  // tap someone: view their vault, message them, or dance together
   const card = el("div", "rpeek px"); card.hidden = true; main.append(card);
-  function peek(p) {
+  function dance(a) {
+    if (!meAv) return; const [x, y] = spots.get(a), mx = Math.max(6, Math.min(94, x + (x > 50 ? -14 : 14)));
+    walkTo(meAv, mx, y); meAv.classList.toggle("left", mx > x); a.classList.toggle("left", x > mx);
+    setTimeout(() => { [meAv, a].forEach((v) => v.classList.add("dance")); for (let i = 0; i < 6; i++) { const n = el("span", "note", ["♪", "♫", "★"][i % 3]); n.style.left = (Math.min(mx, x) + Math.abs(mx - x) / 2 + (Math.random() - 0.5) * 20) + "%"; n.style.top = (y - 14) + "%"; n.style.animationDelay = i * 0.25 + "s"; floor.append(n); setTimeout(() => n.remove(), 2600); }
+      setTimeout(() => [meAv, a].forEach((v) => v.classList.remove("dance")), 3000); }, 650);
+  }
+  function peek(p, a) {
     card.hidden = false; card.textContent = ""; const x = el("button", "rx", "✕"); x.type = "button"; x.addEventListener("click", () => (card.hidden = true));
-    const top = el("div", "rpt"), tx = el("div"); tx.append(el("b", "", p.self ? "Your collection" : "@" + p.code), el("small", "", (p.slabs || (p.thumbs || []).length || 0) + " slabs")); top.append(pixChar(lookFor(p), 40), tx, x); card.append(top);
-    if (p.self || canSee(p)) { const f = el("div", "rfan"); (p.thumbs || []).slice(0, 3).forEach((u) => { const im = el("img"); im.src = u; im.alt = ""; f.append(im); }); if (!f.children.length) f.append(el("small", "", "No slabs yet")); card.append(f); }
-    else card.append(el("div", "rlock", "🔒 Private vault. Send a friend request to see it."));
-    const acts = el("div", "racts");
-    if (p.self) { const a1 = el("a", "big", "Open my display case"); a1.href = "case.html"; const a2 = el("button", "big ghost", "👕 Change my look"); a2.type = "button"; a2.addEventListener("click", () => dressUp()); acts.append(a1, a2); }
-    else if (canSee(p)) { const a1 = el("a", "big", p.host ? "See collection" : "🚪 Visit their room"); a1.href = p.host ? "#@" + p.code : "#room/" + p.code; const a2 = el("a", "big ghost", "Display case"); a2.href = "case.html?vault=" + encodeURIComponent(p.code); acts.append(a1, a2); }
-    else friendButtons(p.code).forEach((x2) => acts.append(x2));
+    const top = el("div", "rpt"), tx = el("div"); tx.append(el("b", "", "@" + p.code), el("small", "", (p.slabs || (p.thumbs || []).length || 0) + " slabs")); top.append(pixChar(lookFor(p), 40), tx, x); card.append(top);
+    const acts = el("div", "rmenu"), btn = (ic, label, fn, off) => { const b = el("button", "rbtn"); b.type = "button"; b.append(el("span", "", ic), el("b", "", label)); if (off) { b.disabled = true; b.title = off; } b.addEventListener("click", fn); acts.append(b); };
+    btn("🗂", "View vault", () => go("@" + p.code));
+    btn("✉️", "Message", () => (canMessage(p) ? go("dm/" + p.code) : go("@" + p.code)));
+    btn("🕺", "Dance together", () => { card.hidden = true; dance(a); });
     card.append(acts);
   }
   if (!people.length) floor.append(el("div", "empty", "No one here yet."));
