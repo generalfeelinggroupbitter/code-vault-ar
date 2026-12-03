@@ -1,0 +1,146 @@
+{
+ "id": "koga-s-ditto-japanese-challenge-from-the-darkness-132-holo",
+ "name": "1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Ditto #132 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "KOGA'S DITTO",
+  "GYM",
+  "HOLO",
+  "1999"
+ ],
+ "not": [
+  "DECK",
+  "CITY",
+  "1ST EDITION",
+  "UNLIMITED",
+  "2000",
+  "VENDING",
+  "SIGNED",
+  "AUTO",
+  "NO RARITY",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "CGC 9.5",
+   "usd": 250,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 7",
+   "usd": 37.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 5.5",
+   "usd": 29.99,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 8.5",
+   "usd": 36,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7",
+   "usd": 21.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 5.5",
+   "usd": 12,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-18",
+   "g": "PSA 8",
+   "usd": 39.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 5",
+   "usd": 34.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-08",
+   "g": "PSA 6",
+   "usd": 31,
+   "v": "eBay (auction, 14 bids)"
+  },
+  {
+   "d": "2025-11-07",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-15",
+   "g": "PSA 10",
+   "usd": 129,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-09-24",
+   "g": "PSA 10",
+   "usd": 210,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-02",
+   "g": "PSA 7",
+   "usd": 26,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2025-06-29",
+   "g": "PSA 4",
+   "usd": 23,
+   "v": "eBay (auction, 1 bid)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 2, Challenge from the Darkness (1999 on the labels). PSA labels read '1999 POKEMON JPN GYM 2 #132 KOGA'S DITTO-HOLO'. The English Gym Challenge card (2000, 1st Edition and Unlimited) and the City Gym Deck printings are different cards.",
+ "sources": [
+  "Fanatics",
+  "Heritage",
+  "eBay"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

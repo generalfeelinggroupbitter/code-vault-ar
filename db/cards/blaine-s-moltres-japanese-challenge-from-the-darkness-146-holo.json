@@ -1,0 +1,418 @@
+{
+ "id": "blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo",
+ "name": "1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Moltres #146 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "BLAINE'S MOLTRES",
+  "GYM",
+  "HOLO",
+  "1999"
+ ],
+ "not": [
+  "DECK",
+  "CITY",
+  "1ST EDITION",
+  "UNLIMITED",
+  "2000",
+  "VENDING",
+  "SIGNED",
+  "AUTO",
+  "NO RARITY",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 79,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 6",
+   "usd": 61,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 127,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 170,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 48,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 6",
+   "usd": 50,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "BGS 9.5",
+   "usd": 347,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8.5",
+   "usd": 87,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 132,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 311,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 884,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "CGC 10",
+   "usd": 410,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 175,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 55,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "CGC 8",
+   "usd": 65,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "Raw",
+   "usd": 51,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "Raw",
+   "usd": 43,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 4",
+   "usd": 41,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "Raw",
+   "usd": 100,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 175,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "Raw",
+   "usd": 65,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "Raw",
+   "usd": 70,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 168,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 7",
+   "usd": 45,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 148,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "Raw",
+   "usd": 98,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "CGC Pristine 10",
+   "usd": 1000,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 5",
+   "usd": 46,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "Raw",
+   "usd": 76,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 156,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 8",
+   "usd": 55,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 8",
+   "usd": 114,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 9",
+   "usd": 170,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 10",
+   "usd": 350,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "Raw",
+   "usd": 66,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 992,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 7.5",
+   "usd": 35,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "CGC 3",
+   "usd": 22,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7.5",
+   "usd": 42,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "CGC 7",
+   "usd": 69,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 4.5",
+   "usd": 24,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 10",
+   "usd": 937.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-07-22",
+   "g": "PSA 10",
+   "usd": 1450,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 10",
+   "usd": 1750,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "PSA 9",
+   "usd": 215,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-04",
+   "g": "PSA 9",
+   "usd": 175,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-04",
+   "g": "PSA 9",
+   "usd": 159.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 9",
+   "usd": 168.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 10",
+   "usd": 1100,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-20",
+   "g": "PSA 5",
+   "usd": 30,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 700,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-06",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-04",
+   "g": "PSA 8",
+   "usd": 65,
+   "v": "eBay (auction, 13 bids)"
+  },
+  {
+   "d": "2025-11-23",
+   "g": "PSA 9",
+   "usd": 90,
+   "v": "eBay (auction, 1 bid)"
+  },
+  {
+   "d": "2025-11-11",
+   "g": "PSA 10",
+   "usd": 414.45,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-22",
+   "g": "PSA 8",
+   "usd": 40,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-16",
+   "g": "PSA 9",
+   "usd": 71,
+   "v": "eBay (auction, 25 bids)"
+  },
+  {
+   "d": "2025-07-20",
+   "g": "PSA 10",
+   "usd": 345.67,
+   "v": "eBay (auction, 40 bids)"
+  },
+  {
+   "d": "2025-06-12",
+   "g": "PSA 7",
+   "usd": 23.51,
+   "v": "eBay (auction, 6 bids)"
+  },
+  {
+   "d": "2025-06-08",
+   "g": "PSA 9",
+   "usd": 69,
+   "v": "eBay (auction, 12 bids)"
+  },
+  {
+   "d": "2024-07-03",
+   "g": "PSA 10",
+   "usd": 134,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 2, Challenge from the Darkness (1999 on the labels). PSA labels read '1999 POKEMON JPN GYM 2 #146 BLAINE'S MOLTRES-HOLO'. The English Gym Challenge card (2000, 1st Edition and Unlimited) and the City Gym Deck printings are different cards.",
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "Heritage",
+  "eBay"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

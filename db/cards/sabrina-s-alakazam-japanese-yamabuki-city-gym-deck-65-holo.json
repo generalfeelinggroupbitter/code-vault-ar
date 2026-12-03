@@ -1,0 +1,70 @@
+{
+ "id": "sabrina-s-alakazam-japanese-yamabuki-city-gym-deck-65-holo",
+ "name": "1999 Pokémon Japanese Yamabuki City Gym Deck Sabrina's Alakazam #65 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SABRINA'S ALAKAZAM",
+  "YAMABUKI",
+  "DECK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "1ST EDITION",
+  "UNLIMITED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-04-14",
+   "g": "PSA 9",
+   "usd": 160,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "PSA 7",
+   "usd": 41,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2026-01-21",
+   "g": "PSA 9",
+   "usd": 61.6,
+   "v": "eBay (auction, 6 bids)"
+  },
+  {
+   "d": "2026-01-02",
+   "g": "PSA 8",
+   "usd": 49.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-12",
+   "g": "PSA 10",
+   "usd": 319,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-27",
+   "g": "PSA 9",
+   "usd": 53,
+   "v": "eBay (auction, 17 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Yamabuki City Gym Deck version (no rarity symbol; label reads 'YAMABUKI CITY GYM DECK'). The Challenge from the Darkness booster holo #65 is a different card. Checked 2026-12-04.",
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo",
+ "name": "1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Arcanine #59 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "BLAINE'S ARCANINE",
+  "GYM",
+  "HOLO",
+  "1999"
+ ],
+ "not": [
+  "DECK",
+  "CITY",
+  "1ST EDITION",
+  "UNLIMITED",
+  "2000",
+  "VENDING",
+  "SIGNED",
+  "AUTO",
+  "NO RARITY",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "CGC 6.5",
+   "usd": 30,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 8.5",
+   "usd": 49.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7",
+   "usd": 33.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 10",
+   "usd": 264,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 9",
+   "usd": 110,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 9",
+   "usd": 107.5,
+   "v": "eBay (auction, 47 bids)"
+  },
+  {
+   "d": "2026-02-05",
+   "g": "PSA 9",
+   "usd": 105,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 9",
+   "usd": 130,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-18",
+   "g": "PSA 10",
+   "usd": 399.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-23",
+   "g": "PSA 9",
+   "usd": 86.01,
+   "v": "eBay (auction, 25 bids)"
+  },
+  {
+   "d": "2025-10-12",
+   "g": "PSA 10",
+   "usd": 218,
+   "v": "eBay (auction, 30 bids)"
+  },
+  {
+   "d": "2025-09-23",
+   "g": "PSA 7",
+   "usd": 35,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-14",
+   "g": "PSA 8",
+   "usd": 42.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-07",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-06",
+   "g": "PSA 8",
+   "usd": 52,
+   "v": "eBay (auction, 23 bids)"
+  },
+  {
+   "d": "2025-06-08",
+   "g": "PSA 8",
+   "usd": 69.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-16",
+   "g": "PSA 9",
+   "usd": 69.99,
+   "v": "eBay (fixed price, 2 sold avg)"
+  },
+  {
+   "d": "2025-04-09",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-07-26",
+   "g": "PSA 9",
+   "usd": 58.15,
+   "v": "eBay (fixed price, 2 sold avg)"
+  },
+  {
+   "d": "2024-01-13",
+   "g": "CGC 7",
+   "usd": 24.5,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2024-01-05",
+   "g": "CGC 7",
+   "usd": 22.5,
+   "v": "eBay (auction, 18 bids)"
+  },
+  {
+   "d": "2023-12-11",
+   "g": "PSA 9",
+   "usd": 47.1,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-08",
+   "g": "CGC 9",
+   "usd": 45,
+   "v": "eBay (auction, 11 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 2, Challenge from the Darkness (1999 on the labels). PSA labels read '1999 POKEMON JPN GYM 2 #59 BLAINE'S ARCANINE-HOLO'. The English Gym Challenge card (2000, 1st Edition and Unlimited) and the City Gym Deck printings are different cards.",
+ "sources": [
+  "Fanatics",
+  "Heritage",
+  "eBay"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

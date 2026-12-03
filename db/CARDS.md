@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-840 cards, 10825 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+856 cards, 11430 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4291,6 +4291,246 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-01 at $100
 - **PSA 7**: 1 sale, newest 2026-11-23 at $42
 
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Arcanine #59 Holo
+`blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
+
+- **PSA 10**: 4 sales, newest 2025-12-18 at $400
+- **PSA 9**: 8 sales, newest 2026-03-10 at $110
+- **PSA 8**: 3 sales, newest 2025-09-14 at $43
+- **PSA 7**: 1 sale, newest 2025-09-23 at $35
+- **CGC 10**: 1 sale, newest 2026-11-09 at $264
+- **CGC 9**: 1 sale, newest 2023-12-08 at $45
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $49
+- **CGC 7**: 3 sales, newest 2026-11-09 at $34
+- **CGC 6.5**: 1 sale, newest 2026-11-09 at $30
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Charizard #6 Holo
+`blaine-s-charizard-japanese-challenge-from-the-darkness-6-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+
+- **PSA 10**: 8 sales, newest 2026-11-30 at $2,500
+- **PSA 9**: 21 sales, newest 2026-12-02 at $422
+- **PSA 8**: 10 sales, newest 2026-11-30 at $265
+- **PSA 7**: 8 sales, newest 2026-12-02 at $155
+- **PSA 6**: 2 sales, newest 2026-11-29 at $196
+- **PSA 5**: 3 sales, newest 2026-11-26 at $143
+- **PSA 4**: 2 sales, newest 2026-11-30 at $173
+- **PSA 2**: 1 sale, newest 2026-11-29 at $91
+- **PSA 1**: 2 sales, newest 2026-12-01 at $175
+- **CGC 9**: 1 sale, newest 2026-11-29 at $430
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $261
+- **CGC 8**: 1 sale, newest 2026-11-27 at $240
+- **CGC 7**: 2 sales, newest 2026-11-30 at $150
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $554
+- **Raw**: 10 sales, newest 2026-11-29 at $161
+- **CGC 4**: 1 sale, newest 2026-11-09 at $138
+- **CGC 4.5**: 1 sale, newest 2026-11-30 at $91
+- **CGC 6.5**: 1 sale, newest 2026-11-12 at $155
+- **CGC 7.5**: 2 sales, newest 2026-11-26 at $234
+- **CGC Authentic**: 1 sale, newest 2026-11-16 at $156
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Moltres #146 Holo
+`blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+
+- **PSA 10**: 12 sales, newest 2026-11-29 at $884
+- **PSA 9**: 15 sales, newest 2026-11-29 at $132
+- **PSA 8**: 6 sales, newest 2026-12-02 at $79
+- **PSA 7**: 2 sales, newest 2026-11-30 at $48
+- **PSA 6**: 1 sale, newest 2026-12-02 at $61
+- **PSA 5**: 2 sales, newest 2026-11-19 at $46
+- **PSA 4**: 1 sale, newest 2026-11-23 at $41
+- **CGC 10**: 2 sales, newest 2026-11-28 at $410
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $87
+- **CGC 8**: 2 sales, newest 2026-11-26 at $65
+- **CGC 7**: 2 sales, newest 2026-11-22 at $45
+- **BGS 9.5**: 1 sale, newest 2026-11-29 at $347
+- **Raw**: 9 sales, newest 2026-11-28 at $55
+- **CGC 3**: 1 sale, newest 2026-11-12 at $22
+- **CGC 4.5**: 1 sale, newest 2026-11-02 at $24
+- **CGC 6**: 1 sale, newest 2026-11-29 at $50
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $35
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $1,000
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Erika's Venusaur #3 Holo
+`erika-s-venusaur-japanese-challenge-from-the-darkness-3-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+
+- **PSA 10**: 5 sales, newest 2026-11-22 at $696
+- **PSA 9**: 8 sales, newest 2026-11-30 at $188
+- **PSA 8**: 9 sales, newest 2026-12-02 at $143
+- **PSA 7**: 1 sale, newest 2026-11-27 at $74
+- **PSA 6**: 3 sales, newest 2026-11-30 at $53
+- **PSA 5**: 1 sale, newest 2026-11-23 at $60
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $123
+- **CGC 8.5**: 4 sales, newest 2026-11-30 at $92
+- **CGC 8**: 1 sale, newest 2026-12-01 at $90
+- **BGS 8.5**: 1 sale, newest 2026-11-26 at $115
+- **Raw**: 8 sales, newest 2026-12-01 at $61
+- **CGC 2**: 1 sale, newest 2026-11-16 at $29
+- **CGC 5.5**: 1 sale, newest 2026-11-30 at $49
+- **CGC 6**: 1 sale, newest 2026-11-30 at $46
+- **CGC 7.5**: 3 sales, newest 2026-12-01 at $71
+- **PSA 8.5**: 1 sale, newest 2026-11-20 at $199
+- **SGC 8**: 1 sale, newest 2026-11-22 at $84
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Giovanni's Gyarados #130 Holo
+`giovanni-s-gyarados-japanese-challenge-from-the-darkness-130-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+
+- **PSA 10**: 7 sales, newest 2026-11-29 at $910
+- **PSA 9**: 13 sales, newest 2026-11-29 at $149
+- **PSA 8**: 10 sales, newest 2026-12-02 at $87
+- **PSA 7**: 5 sales, newest 2026-12-02 at $78
+- **PSA 6**: 1 sale, newest 2026-11-28 at $51
+- **PSA 1**: 1 sale, newest 2025-12-31 at $53
+- **CGC 9**: 2 sales, newest 2026-11-23 at $96
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $80
+- **CGC 8**: 2 sales, newest 2026-12-01 at $125
+- **Raw**: 10 sales, newest 2026-12-02 at $75
+- **CGC 5**: 1 sale, newest 2026-11-09 at $34
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $40
+- **CGC 7.5**: 1 sale, newest 2026-11-26 at $68
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Giovanni's Machamp #68 Holo
+`giovanni-s-machamp-japanese-challenge-from-the-darkness-68-holo` · checked 2026-12-04 · Fanatics, eBay
+
+- **PSA 10**: 8 sales, newest 2026-04-06 at $676
+- **PSA 9**: 6 sales, newest 2026-04-05 at $64
+- **PSA 7**: 1 sale, newest 2025-08-09 at $21
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $35
+- **CGC 8**: 1 sale, newest 2026-11-09 at $127
+- **CGC 7**: 1 sale, newest 2026-11-09 at $23
+- **CGC 5.5**: 1 sale, newest 2026-11-09 at $18
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $19
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Giovanni's Nidoking #34 Holo
+`giovanni-s-nidoking-japanese-challenge-from-the-darkness-34-holo` · checked 2026-12-04 · Fanatics, eBay
+
+- **PSA 10**: 2 sales, newest 2026-03-16 at $750
+- **PSA 9**: 3 sales, newest 2026-01-22 at $55
+- **CGC 9**: 1 sale, newest 2026-11-09 at $82
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $50
+- **CGC 8**: 2 sales, newest 2026-11-30 at $54
+- **CGC 7.5**: 1 sale, newest 2026-11-10 at $44
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Giovanni's Persian #53 Holo
+`giovanni-s-persian-japanese-challenge-from-the-darkness-53-holo` · checked 2026-12-04 · Fanatics, eBay
+
+- **PSA 10**: 7 sales, newest 2026-04-19 at $1,025
+- **PSA 9**: 2 sales, newest 2026-04-19 at $96
+- **PSA 7**: 1 sale, newest 2025-10-04 at $35
+- **PSA 6**: 1 sale, newest 2026-01-31 at $35
+- **CGC 9**: 1 sale, newest 2026-11-30 at $49
+- **CGC 8.5**: 4 sales, newest 2026-11-19 at $40
+- **CGC 6**: 1 sale, newest 2026-11-30 at $26
+- **CGC 6.5**: 1 sale, newest 2026-12-01 at $32
+- **CGC 7.5**: 3 sales, newest 2026-11-30 at $22
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Beedrill #15 Holo
+`koga-s-beedrill-japanese-challenge-from-the-darkness-15-holo` · checked 2026-12-04 · Fanatics, eBay
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $325
+- **PSA 9**: 1 sale, newest 2025-06-15 at $35
+- **PSA 8**: 1 sale, newest 2026-07-10 at $35
+- **CGC 8.5**: 1 sale, newest 2026-11-04 at $35
+- **CGC 8**: 1 sale, newest 2026-11-09 at $31
+- **CGC 7.5**: 2 sales, newest 2026-11-16 at $20
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Ditto #132 Holo
+`koga-s-ditto-japanese-challenge-from-the-darkness-132-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
+
+- **PSA 10**: 4 sales, newest 2026-02-15 at $350
+- **PSA 9**: 2 sales, newest 2026-03-02 at $75
+- **PSA 8**: 1 sale, newest 2026-03-18 at $40
+- **PSA 7**: 1 sale, newest 2025-07-02 at $26
+- **PSA 6**: 1 sale, newest 2026-01-08 at $31
+- **PSA 5**: 1 sale, newest 2026-03-17 at $35
+- **PSA 4**: 1 sale, newest 2025-06-29 at $23
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $250
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $36
+- **CGC 7**: 2 sales, newest 2026-11-16 at $37
+- **CGC 5.5**: 2 sales, newest 2026-11-09 at $30
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Lt. Surge's Raichu #26 Holo
+`lt-surge-s-raichu-japanese-challenge-from-the-darkness-26-holo` · checked 2026-12-04 · Fanatics, eBay
+
+- **PSA 10**: 2 sales, newest 2025-12-10 at $175
+- **PSA 9**: 1 sale, newest 2026-01-30 at $80
+- **CGC 8.5**: 1 sale, newest 2026-12-02 at $38
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Rocket's Mewtwo #150 Holo
+`rocket-s-mewtwo-japanese-challenge-from-the-darkness-150-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+
+- **PSA 10**: 8 sales, newest 2026-11-29 at $2,070
+- **PSA 9**: 11 sales, newest 2026-12-01 at $380
+- **PSA 8**: 7 sales, newest 2026-11-30 at $171
+- **PSA 6**: 4 sales, newest 2026-12-02 at $147
+- **PSA 5**: 3 sales, newest 2026-11-27 at $68
+- **PSA 4**: 2 sales, newest 2025-08-15 at $35
+- **PSA 3**: 1 sale, newest 2026-11-27 at $53
+- **PSA 2**: 2 sales, newest 2026-11-28 at $66
+- **PSA 1**: 1 sale, newest 2026-01-14 at $80
+- **CGC 9**: 3 sales, newest 2026-11-30 at $235
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $123
+- **CGC 8**: 1 sale, newest 2026-11-22 at $171
+- **CGC 7**: 1 sale, newest 2026-11-18 at $100
+- **BGS 10**: 1 sale, newest 2026-12-02 at $4,900
+- **Raw**: 17 sales, newest 2026-12-01 at $60
+- **CGC 5.5**: 1 sale, newest 2026-11-23 at $36
+- **CGC 6**: 1 sale, newest 2026-11-02 at $65
+- **CGC 7.5**: 2 sales, newest 2026-11-30 at $109
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Rocket's Zapdos #145 Holo
+`rocket-s-zapdos-japanese-challenge-from-the-darkness-145-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+
+- **PSA 10**: 10 sales, newest 2026-11-29 at $630
+- **PSA 9**: 8 sales, newest 2026-11-30 at $152
+- **PSA 8**: 8 sales, newest 2026-12-02 at $74
+- **PSA 7**: 5 sales, newest 2026-11-22 at $50
+- **PSA 6**: 5 sales, newest 2026-12-02 at $45
+- **PSA 5**: 2 sales, newest 2026-11-18 at $32
+- **CGC 10**: 2 sales, newest 2026-11-22 at $200
+- **CGC 9**: 2 sales, newest 2026-12-03 at $74
+- **CGC 8.5**: 2 sales, newest 2026-12-01 at $70
+- **CGC 8**: 5 sales, newest 2026-12-01 at $55
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $35
+- **Raw**: 5 sales, newest 2026-12-01 at $51
+- **CGC 6**: 1 sale, newest 2026-11-15 at $20
+- **CGC 6.5**: 1 sale, newest 2026-11-09 at $16
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $31
+- **CGC Authentic**: 1 sale, newest 2026-11-25 at $10
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Sabrina's Alakazam #65 Holo
+`sabrina-s-alakazam-japanese-challenge-from-the-darkness-65-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
+
+- **PSA 10**: 2 sales, newest 2025-11-05 at $289
+- **PSA 9**: 3 sales, newest 2025-12-08 at $65
+- **PSA 8**: 2 sales, newest 2026-04-04 at $51
+- **PSA 7**: 1 sale, newest 2025-07-20 at $20
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $50
+- **CGC 7.5**: 2 sales, newest 2026-11-16 at $25
+
+## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Sabrina's Gengar #94 Holo
+`sabrina-s-gengar-japanese-challenge-from-the-darkness-94-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+
+- **PSA 10**: 13 sales, newest 2026-11-29 at $5,206
+- **PSA 9**: 28 sales, newest 2026-12-02 at $1,625
+- **PSA 8**: 23 sales, newest 2026-12-02 at $900
+- **PSA 7**: 7 sales, newest 2026-12-01 at $600
+- **PSA 6**: 5 sales, newest 2026-12-02 at $513
+- **PSA 5**: 5 sales, newest 2026-11-30 at $435
+- **PSA 3**: 1 sale, newest 2025-10-21 at $198
+- **PSA 2**: 1 sale, newest 2026-02-20 at $400
+- **PSA 1**: 4 sales, newest 2026-11-29 at $499
+- **CGC 10**: 2 sales, newest 2026-11-29 at $2,300
+- **CGC 9**: 1 sale, newest 2026-11-11 at $1,399
+- **CGC 7**: 2 sales, newest 2026-11-29 at $405
+- **BGS 9.5**: 3 sales, newest 2026-12-01 at $3,400
+- **BGS 8**: 2 sales, newest 2026-12-02 at $571
+- **Raw**: 5 sales, newest 2026-12-01 at $345
+- **CGC 3.5**: 1 sale, newest 2026-12-02 at $300
+- **CGC 4**: 1 sale, newest 2026-12-01 at $380
+- **CGC 6.5**: 1 sale, newest 2026-12-02 at $400
+- **CGC 7.5**: 1 sale, newest 2026-12-02 at $550
+- **PSA 3.5**: 1 sale, newest 2025-11-24 at $233
+
 ## 1999 Pokémon Japanese Secret Super Battle Promo No. 3 Trainer
 `no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-03 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics
 
@@ -4314,6 +4554,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2024-12-21 at $3,000
 - **CGC 7.5**: 1 sale, newest 2025-12-21 at $6,437
 - **PSA Authentic**: 2 sales, newest 2026-05-19 at $8,000
+
+## 1999 Pokémon Japanese Yamabuki City Gym Deck Sabrina's Alakazam #65 Holo
+`sabrina-s-alakazam-japanese-yamabuki-city-gym-deck-65-holo` · checked 2026-12-04 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-11-12 at $319
+- **PSA 9**: 3 sales, newest 2026-04-14 at $160
+- **PSA 8**: 1 sale, newest 2026-01-02 at $50
+- **PSA 7**: 1 sale, newest 2026-02-23 at $41
 
 ## 1999 Pokémon Jungle 1st Edition Clefable #1/64 Holo
 `clefable-jungle-1st-edition-holo-1` · checked 2026-12-03 · Alt, Fanatics

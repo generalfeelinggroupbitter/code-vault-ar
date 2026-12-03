@@ -178,8 +178,10 @@
    "set": "Japanese Challenge from the Darkness (Gym 2)",
    "year": 1998,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 16
   },
   {
    "set": "Japanese Vending Series 1-3",

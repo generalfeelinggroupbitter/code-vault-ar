@@ -1,0 +1,453 @@
+{
+ "id": "rocket-s-mewtwo-japanese-challenge-from-the-darkness-150-holo",
+ "name": "1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Rocket's Mewtwo #150 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S MEWTWO",
+  "GYM",
+  "HOLO",
+  "1999"
+ ],
+ "not": [
+  "DECK",
+  "CITY",
+  "1ST EDITION",
+  "UNLIMITED",
+  "2000",
+  "VENDING",
+  "SIGNED",
+  "AUTO",
+  "NO RARITY",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 6",
+   "usd": 147,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "BGS 10",
+   "usd": 4900,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 60,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 9",
+   "usd": 380,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 6",
+   "usd": 135,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 65,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 6",
+   "usd": 190,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 80,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 82,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 73,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7.5",
+   "usd": 109,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 171,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 9",
+   "usd": 235,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8.5",
+   "usd": 123,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 150,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 2070,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 276,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1526,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "Raw",
+   "usd": 45,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 2",
+   "usd": 66,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 3",
+   "usd": 53,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 5",
+   "usd": 68,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "Raw",
+   "usd": 65,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 1855,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 293,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "Raw",
+   "usd": 59,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "Raw",
+   "usd": 53,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 5",
+   "usd": 76,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "Raw",
+   "usd": 90,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 5.5",
+   "usd": 36,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "Raw",
+   "usd": 64,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "Raw",
+   "usd": 98,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "Raw",
+   "usd": 76,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 159,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 8",
+   "usd": 171,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "Raw",
+   "usd": 55,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "Raw",
+   "usd": 81,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 1575,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "Raw",
+   "usd": 35,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "Raw",
+   "usd": 85,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 7",
+   "usd": 100,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7.5",
+   "usd": 79.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 8.5",
+   "usd": 115.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 9",
+   "usd": 252,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 9",
+   "usd": 240,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 6",
+   "usd": 64.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 8",
+   "usd": 129.5,
+   "v": "eBay (auction, 7 bids)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 9",
+   "usd": 750,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 6",
+   "usd": 64.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "PSA 9",
+   "usd": 220,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "PSA 9",
+   "usd": 180,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-13",
+   "g": "PSA 10",
+   "usd": 1777.77,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-21",
+   "g": "PSA 10",
+   "usd": 750,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-16",
+   "g": "PSA 9",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-14",
+   "g": "PSA 1",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-27",
+   "g": "PSA 10",
+   "usd": 580,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-16",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-29",
+   "g": "PSA 10",
+   "usd": 599.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-18",
+   "g": "PSA 9",
+   "usd": 97,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2025-11-17",
+   "g": "PSA 9",
+   "usd": 91.21,
+   "v": "eBay (auction, 17 bids)"
+  },
+  {
+   "d": "2025-11-17",
+   "g": "PSA 9",
+   "usd": 149.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-15",
+   "g": "PSA 5",
+   "usd": 60,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-28",
+   "g": "PSA 8",
+   "usd": 67,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-15",
+   "g": "PSA 4",
+   "usd": 35,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-17",
+   "g": "PSA 4",
+   "usd": 36.21,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2024-01-28",
+   "g": "PSA 2",
+   "usd": 22,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 2, Challenge from the Darkness (1999 on the labels). PSA labels read '1999 POKEMON JPN GYM 2 #150 ROCKET'S MEWTWO-HOLO'. The English Gym Challenge card (2000, 1st Edition and Unlimited) and the City Gym Deck printings are different cards.",
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "eBay"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

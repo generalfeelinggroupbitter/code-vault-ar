@@ -1,0 +1,538 @@
+{
+ "id": "blaine-s-charizard-japanese-challenge-from-the-darkness-6-holo",
+ "name": "1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Charizard #6 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "BLAINE'S CHARIZARD",
+  "GYM",
+  "HOLO",
+  "1999"
+ ],
+ "not": [
+  "DECK",
+  "CITY",
+  "1ST EDITION",
+  "UNLIMITED",
+  "2000",
+  "VENDING",
+  "SIGNED",
+  "AUTO",
+  "NO RARITY",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 422,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 7",
+   "usd": 155,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 490,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 503,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 1",
+   "usd": 175,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 4.5",
+   "usd": 91.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7",
+   "usd": 150,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 170,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 375,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 265,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 163,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 4",
+   "usd": 173,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "Raw",
+   "usd": 161,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 600,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 6",
+   "usd": 196,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 366,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 252,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 2",
+   "usd": 91,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "BGS 8.5",
+   "usd": 554,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "BGS 8.5",
+   "usd": 536,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 9",
+   "usd": 430,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8.5",
+   "usd": 261,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 143,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 150,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 250,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 185,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 197,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 103,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 7",
+   "usd": 260,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "CGC 8.5",
+   "usd": 312,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "CGC 8",
+   "usd": 240,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "Raw",
+   "usd": 305,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 5",
+   "usd": 143,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "CGC 7.5",
+   "usd": 234,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 2737,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "Raw",
+   "usd": 178,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 8",
+   "usd": 255,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "Raw",
+   "usd": 114,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC Authentic",
+   "usd": 156,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 7.5",
+   "usd": 192,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "CGC 7",
+   "usd": 200,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "CGC 6.5",
+   "usd": 155,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 4",
+   "usd": 138,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 8.5",
+   "usd": 222,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 8",
+   "usd": 282.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-04-11",
+   "g": "PSA 1",
+   "usd": 205.57,
+   "v": "eBay (auction, 37 bids)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 7",
+   "usd": 200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 9",
+   "usd": 699,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 8",
+   "usd": 261,
+   "v": "eBay (auction, 50 bids)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 9",
+   "usd": 740,
+   "v": "eBay (auction, 44 bids)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 10",
+   "usd": 3550,
+   "v": "eBay (auction, 18 bids)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 8",
+   "usd": 249,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 9",
+   "usd": 450,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "PSA 8",
+   "usd": 199.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 5",
+   "usd": 112.5,
+   "v": "eBay (auction, 3 bids)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "PSA 9",
+   "usd": 369,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-19",
+   "g": "PSA 9",
+   "usd": 336.69,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "PSA 8",
+   "usd": 188,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-07",
+   "g": "PSA 9",
+   "usd": 325,
+   "v": "eBay (auction, 36 bids)"
+  },
+  {
+   "d": "2025-12-30",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 10",
+   "usd": 1200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-08",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-30",
+   "g": "PSA 8",
+   "usd": 152.5,
+   "v": "eBay (auction, 18 bids)"
+  },
+  {
+   "d": "2025-11-21",
+   "g": "PSA 4",
+   "usd": 99.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-13",
+   "g": "PSA 8",
+   "usd": 177.5,
+   "v": "eBay (auction, 45 bids)"
+  },
+  {
+   "d": "2025-10-05",
+   "g": "PSA 7",
+   "usd": 135.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-05",
+   "g": "PSA 9",
+   "usd": 280,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-24",
+   "g": "PSA 7",
+   "usd": 102.5,
+   "v": "eBay (auction, 5 bids)"
+  },
+  {
+   "d": "2025-08-08",
+   "g": "PSA 10",
+   "usd": 1145,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-29",
+   "g": "PSA 7",
+   "usd": 135,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-26",
+   "g": "PSA 9",
+   "usd": 220,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-12",
+   "g": "PSA 9",
+   "usd": 225,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-04",
+   "g": "PSA 6",
+   "usd": 95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-11",
+   "g": "PSA 5",
+   "usd": 88,
+   "v": "eBay (auction, 25 bids)"
+  },
+  {
+   "d": "2025-06-10",
+   "g": "PSA 9",
+   "usd": 276,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2025-04-09",
+   "g": "PSA 10",
+   "usd": 525,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-03-20",
+   "g": "PSA 9",
+   "usd": 119,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-02-14",
+   "g": "PSA 9",
+   "usd": 149,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-01-31",
+   "g": "PSA 9",
+   "usd": 109,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-01-10",
+   "g": "PSA 10",
+   "usd": 656.25,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 2, Challenge from the Darkness (1999 on the labels). PSA labels read '1999 POKEMON JPN GYM 2 #6 BLAINE'S CHARIZARD-HOLO'. The English Gym Challenge card (2000, 1st Edition and Unlimited) and the City Gym Deck printings are different cards.",
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "Heritage",
+  "eBay"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

@@ -1,0 +1,110 @@
+{
+ "id": "sabrina-s-alakazam-japanese-challenge-from-the-darkness-65-holo",
+ "name": "1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Sabrina's Alakazam #65 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SABRINA'S ALAKAZAM",
+  "GYM",
+  "HOLO",
+  "1999"
+ ],
+ "not": [
+  "DECK",
+  "CITY",
+  "1ST EDITION",
+  "UNLIMITED",
+  "2000",
+  "VENDING",
+  "SIGNED",
+  "AUTO",
+  "NO RARITY",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "CGC 7.5",
+   "usd": 25.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 8.5",
+   "usd": 50.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7.5",
+   "usd": 24,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-04",
+   "g": "PSA 8",
+   "usd": 51,
+   "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2025-12-25",
+   "g": "PSA 8",
+   "usd": 43.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-08",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-05",
+   "g": "PSA 10",
+   "usd": 289,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-30",
+   "g": "PSA 9",
+   "usd": 67.17,
+   "v": "eBay (auction, 14 bids)"
+  },
+  {
+   "d": "2025-09-05",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
+   "d": "2025-07-20",
+   "g": "PSA 7",
+   "usd": 20.5,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2025-02-05",
+   "g": "PSA 10",
+   "usd": 114,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 2, Challenge from the Darkness (1999 on the labels). PSA labels read '1999 POKEMON JPN GYM 2 #65 SABRINA'S ALAKAZAM-HOLO'. The English Gym Challenge card (2000, 1st Edition and Unlimited) and the City Gym Deck printings are different cards.",
+ "sources": [
+  "Fanatics",
+  "Heritage",
+  "eBay"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
