@@ -294,6 +294,12 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .rbtn span { font-size: 20px; line-height: 1; } .rbtn b { font: 700 13px Poppins, sans-serif; }
 .rbtn:first-child { background: #111; color: #fff; }
 .hud { flex-wrap: wrap; } .hud .htitle { flex: 1 1 100%; } .hud .hbtns { flex: 1 1 100%; } .hud .hbtn { flex: 1; min-width: 0; }
+.ravatar .av { box-shadow: 0 0 0 3px #fff, 0 6px 14px rgba(0,0,0,.2); font: 800 18px Poppins, sans-serif; color: #fff; display: grid; place-items: center; border-radius: 50%; }
+.av.photo { background-size: cover !important; background-position: center !important; color: transparent; }
+.ravatar.me .av { box-shadow: 0 0 0 3px #e80012, 0 6px 14px rgba(0,0,0,.2); }
+.ravatar.dance .av { animation: boogie .32s ease-in-out infinite alternate; }
+.ravatar.walk .av { animation: hop .28s ease-in-out infinite alternate; }
+.ravatar { transform: translate(-50%, -50%); }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -335,7 +341,20 @@ const cache = {};
 const initials = (s) => String(s || "?").replace(/^The\s+/i, "").split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
 // your Code Name is your name everywhere
 const nameOf = (p) => "@" + (p.code || "");
-function avatar(p, size) { const a = el("div", "av", String(p.code || "?").slice(0, 2).toUpperCase()); a.style.background = p.color || "#111"; if (size) { a.style.width = a.style.height = size + "px"; } return a; }
+function avatar(p, size) {
+  const pic = p.pic || p.gpic, a = el("div", "av" + (pic ? " photo" : ""), pic ? "" : String(p.code || "?").slice(0, 2).toUpperCase()); a.style.background = p.color || "#111";
+  if (pic) a.style.backgroundImage = `url("${pic}")`; if (size) { a.style.width = a.style.height = size + "px"; a.style.fontSize = Math.round(size * .36) + "px"; } return a;
+}
+function setMyPhoto() {   // your profile picture: pick a photo and frame it, use your Google photo, or go back to your initials
+  const me = myProfile(), inn = $("sheetIn"); inn.textContent = "";
+  const prev = el("div", "dprev"); prev.append(avatar({ ...me, code: me.code || "you" }, 120)); inn.append(el("h3", "", "Profile picture"), prev);
+  const pick = el("button", "big wide", "📷 Choose a photo"); pick.type = "button";
+  pick.addEventListener("click", () => choosePic((url) => { store.set("me", { ...myProfile(), pic: url }); $("sheet").hidden = true; toast("Looking good!"); render(); }));
+  inn.append(pick);
+  if (me.gpic && me.pic !== me.gpic) { const g = el("button", "big ghost wide", "Use my Google photo"); g.type = "button"; g.style.marginTop = "8px"; g.addEventListener("click", () => { store.set("me", { ...myProfile(), pic: me.gpic }); $("sheet").hidden = true; render(); }); inn.append(g); }
+  if (me.pic || me.gpic) { const r = el("button", "big ghost wide", "Use my initials"); r.type = "button"; r.style.marginTop = "8px"; r.addEventListener("click", () => { store.set("me", { ...myProfile(), pic: "", gpic: "" }); $("sheet").hidden = true; render(); }); inn.append(r); }
+  $("sheet").hidden = false; inn.scrollTop = 0;
+}
 function lastFive(s) {
   const i = s.info || {}, me = ((i.grader || "") + " " + (i.grade || "")).trim().toLowerCase();
   const same = (i.sales || []).filter((x) => x && x.usd > 0 && !x.x && !String(x.g).includes("·") && String(x.g).trim().toLowerCase() === me).sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 5);
@@ -717,18 +736,31 @@ function gymTex(id) {
     <circle cx="180" cy="210" r="28" fill="#fff"/><circle cx="180" cy="210" r="28" fill="none" stroke="${T.line}" stroke-width="2" opacity=".5"/>`;
   const out = { url: svgURL(body), c1: T.line }; SCENE.set(id, out); return out;
 }
-function houseTex() {
+function houseTex() {   // a cosy top-down bedroom: bed, desk, TV, shelf of slabs, rug, plants, stairs down
   if (SCENE.has("house")) return SCENE.get("house");
-  const body = `<rect width="360" height="420" fill="#f7f1ea"/>
-    <rect y="0" width="360" height="132" fill="#f3ebe1"/><rect y="128" width="360" height="6" fill="#e6d9c8"/>
-    <rect y="134" width="360" height="286" fill="#efe4d6"/>${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path d="M0 ${170 + i * 40}H360" stroke="#e7d9c6" stroke-width="2"/>`).join("")}
-    <rect x="136" y="22" width="88" height="76" rx="14" fill="#fff"/><rect x="143" y="29" width="74" height="62" rx="9" fill="#d6efff"/><ellipse cx="168" cy="68" rx="18" ry="7" fill="#fff"/><ellipse cx="190" cy="64" rx="12" ry="6" fill="#fff"/>
-    <rect x="22" y="30" width="64" height="70" rx="12" fill="#111"/><circle cx="54" cy="65" r="18" fill="#e80012"/><path d="M54 53l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#fff"/>
-    <rect x="252" y="92" width="92" height="6" rx="3" fill="#d7c4ab"/>${[262, 290, 318].map((x, i) => `<rect x="${x}" y="48" width="20" height="44" rx="4" fill="#fff" stroke="#e4e4e7"/><rect x="${x + 3}" y="51" width="14" height="5" rx="1.5" fill="#e80012"/><rect x="${x + 3}" y="59" width="14" height="29" rx="2" fill="${["#ffd23f", "#5ec8ff", "#ff8fb1"][i]}"/>`).join("")}
-    <ellipse cx="180" cy="300" rx="138" ry="76" fill="#ffe7e9"/><ellipse cx="180" cy="300" rx="122" ry="64" fill="none" stroke="#e80012" stroke-width="2" opacity=".35" stroke-dasharray="6 8"/>
-    <rect x="16" y="140" width="96" height="44" rx="16" fill="#111"/><rect x="24" y="132" width="80" height="22" rx="10" fill="#2a2a30"/><rect x="30" y="146" width="30" height="16" rx="7" fill="#e80012"/>
-    <path d="M330 404c-18 0-22-12-22-12h44s-4 12-22 12z" fill="#d7c4ab"/><ellipse cx="322" cy="372" rx="12" ry="22" fill="#45b562"/><ellipse cx="340" cy="376" rx="10" ry="18" fill="#6fd08a"/>
-    <circle cx="300" cy="150" r="5" fill="#ffd23f"/><rect x="298" y="150" width="4" height="34" fill="#cfcfd4"/><ellipse cx="300" cy="186" rx="12" ry="4" fill="#cfcfd4"/>`;
+  const sh = (x, y, w, h, r) => `<rect x="${x + 3}" y="${y + 5}" width="${w}" height="${h}" rx="${r}" fill="#000" opacity=".07"/>`;
+  const planks = [...Array(13)].map((_, i) => `<path d="M${i * 30} 78V420" stroke="#e5d3ba" stroke-width="2"/>` + [...Array(6)].map((_, j) => `<path d="M${i * 30} ${100 + j * 64 + (i % 2) * 32}h30" stroke="#e5d3ba" stroke-width="2"/>`).join("")).join("");
+  const body = `<rect width="360" height="420" fill="#f1e4d1"/>${planks}
+    <rect width="360" height="78" fill="#f7efe4"/><rect y="0" width="360" height="10" fill="#e6d8c4"/><rect y="74" width="360" height="6" fill="#dccab1"/>
+    <rect x="0" y="0" width="10" height="420" fill="#e6d8c4"/><rect x="350" y="0" width="10" height="420" fill="#e6d8c4"/>
+    <rect x="146" y="16" width="68" height="46" rx="8" fill="#fff"/><rect x="151" y="21" width="58" height="36" rx="5" fill="#cdeaff"/><path d="M180 21v36M151 39h58" stroke="#fff" stroke-width="3"/><rect x="138" y="14" width="12" height="52" rx="5" fill="#ffd5da"/><rect x="210" y="14" width="12" height="52" rx="5" fill="#ffd5da"/>
+    <rect x="62" y="18" width="40" height="46" rx="8" fill="#111"/><circle cx="82" cy="41" r="12" fill="#e80012"/><path d="M82 33l2.6 5.4 6 .8-4.4 4.2 1 6-5.2-2.8-5.2 2.8 1-6-4.4-4.2 6-.8z" fill="#fff"/>
+    ${sh(250, 22, 90, 52, 8)}<rect x="250" y="22" width="90" height="52" rx="8" fill="#c9a77f"/><rect x="255" y="27" width="80" height="19" rx="4" fill="#b08d65"/><rect x="255" y="50" width="80" height="19" rx="4" fill="#b08d65"/>
+    ${[0, 1, 2, 3, 4].map((i) => `<rect x="${259 + i * 15}" y="29" width="11" height="15" rx="2" fill="#fff"/><rect x="${260 + i * 15}" y="33" width="9" height="10" rx="1.5" fill="${["#ffd23f", "#5ec8ff", "#ff8fb1", "#7bd88f", "#9b8cff"][i]}"/>`).join("")}
+    ${[0, 1, 2, 3].map((i) => `<rect x="${262 + i * 18}" y="52" width="13" height="15" rx="2" fill="#fff"/><rect x="${263 + i * 18}" y="56" width="11" height="10" rx="1.5" fill="${["#ff9f43", "#e80012", "#3fa9f5", "#45b562"][i]}"/>`).join("")}
+    ${sh(20, 86, 78, 120, 14)}<rect x="20" y="86" width="78" height="120" rx="14" fill="#fff" stroke="#e7e2da" stroke-width="2"/><rect x="30" y="94" width="58" height="26" rx="10" fill="#f4f4f5"/>
+    <path d="M20 132h78v60a14 14 0 0 1-14 14H34a14 14 0 0 1-14-14z" fill="#e80012"/><path d="M20 132h78v10H20z" fill="#ff4d5a"/>
+    ${sh(104, 92, 26, 26, 13)}<circle cx="117" cy="105" r="13" fill="#c9a77f"/><circle cx="117" cy="105" r="6" fill="#ffd23f"/>
+    ${sh(246, 96, 96, 46, 10)}<rect x="246" y="96" width="96" height="46" rx="10" fill="#d9bf98"/><rect x="262" y="102" width="40" height="28" rx="4" fill="#2a2a30"/><rect x="265" y="105" width="34" height="20" rx="2" fill="#5ec8ff"/><rect x="310" y="112" width="22" height="14" rx="3" fill="#fff"/>
+    <circle cx="282" cy="162" r="15" fill="#111"/><circle cx="282" cy="162" r="9" fill="#2a2a30"/>
+    ${sh(18, 262, 34, 86, 8)}<rect x="18" y="262" width="34" height="86" rx="8" fill="#c9a77f"/><rect x="24" y="270" width="22" height="70" rx="4" fill="#1c1c1e"/><rect x="27" y="274" width="16" height="62" rx="2" fill="#2f6bff" opacity=".5"/>
+    <rect x="62" y="292" width="16" height="10" rx="5" fill="#e80012"/><rect x="62" y="310" width="16" height="10" rx="5" fill="#2f6bff"/>
+    ${sh(110, 220, 150, 112, 40)}<rect x="110" y="220" width="150" height="112" rx="40" fill="#ffe3e6"/><rect x="122" y="232" width="126" height="88" rx="30" fill="none" stroke="#e80012" stroke-width="2" stroke-dasharray="5 7" opacity=".5"/>
+    <circle cx="185" cy="276" r="16" fill="#fff"/><path d="M185 266l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#e80012"/>
+    <circle cx="326" cy="236" r="18" fill="#c9a77f"/><circle cx="320" cy="230" r="11" fill="#45b562"/><circle cx="332" cy="238" r="10" fill="#6fd08a"/><circle cx="322" cy="243" r="8" fill="#3c9e55"/>
+    <circle cx="34" cy="392" r="14" fill="#c9a77f"/><circle cx="30" cy="388" r="9" fill="#6fd08a"/><circle cx="39" cy="395" r="8" fill="#45b562"/>
+    <rect x="150" y="384" width="60" height="36" rx="6" fill="#d8cbb8"/><path d="M150 396h60M150 408h60" stroke="#c4b59f" stroke-width="3"/>
+    <rect x="292" y="360" width="50" height="40" rx="10" fill="#ff8fb1" opacity=".25"/><circle cx="317" cy="380" r="10" fill="#fff"/>`;
   const out = { url: svgURL(body), c1: "#e80012" }; SCENE.set("house", out); return out;
 }
 const gymFor = (key) => { let h = 0; for (const ch of String(key || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return GYMS[h % GYMS.length][0]; };
@@ -775,7 +807,7 @@ function renderHomeRoom(main, host) {   // Code Base: your bases and clubs, with
   title.append(el("b", "", visiting ? "@" + visiting.code + "'s room" : "Your room"), el("small", "", visiting ? "Visiting their room · tap them" : "Friends come over here · bases have the gyms"));
   const btns = el("div", "hbtns"), hb = (ic, label, fn, dot) => { const b = el("button", "hbtn"); b.type = "button"; b.setAttribute("aria-label", label); b.append(el("span", "", ic), el("small", "", label)); if (dot) b.append(el("i", "dot")); b.addEventListener("click", fn); btns.append(b); };
   if (visiting) hb("🏠", "Home", () => go("base"));
-  hb("👕", "Style", () => dressUp());
+  hb("🙂", "Photo", () => setMyPhoto());
   if (!visiting) { hb("🏛", "Bases", () => go("base/bases"), totalUnread() > 0); hb("🔭", "Discover", () => go("base/discover")); hb("👥", "Crew", () => go("base/crew"), myRequests().length > 0); hb("✉️", "Chats", () => go("base/messages")); }
   hud.append(title, btns); main.append(hud);
   if (visiting) { roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house"); return; }
@@ -795,9 +827,9 @@ function roomView(main, people, canWalk, wallSlabs, gym) {
   // avatars
   const spots = new Map(), place = (a, x, y) => { a.style.left = x + "%"; a.style.top = y + "%"; spots.set(a, [x, y]); };
   const avs = people.map((p, i) => {
-    const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = pixChar(lookFor(p), 62); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
-    a.addEventListener("click", (e) => { e.stopPropagation(); if (p.self) { dressUp(); return; } peek(p, a); });
-    const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, isHouse ? 24 + col * 26 + (rowN % 2) * 12 : 33 + col * 17 + (rowN % 2) * 8, isHouse ? 58 + rowN * 24 + (col % 2) * 12 : 24 + rowN * 30 + (col % 2) * 12); floor.append(a); return { a, p };
+    const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = avatar(p.self ? { ...myProfile(), code: myProfile().code || "you" } : p, 44); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
+    a.addEventListener("click", (e) => { e.stopPropagation(); if (p.self) { setMyPhoto(); return; } peek(p, a); });
+    const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, isHouse ? [52, 30, 72, 44, 64][i % 5] : 33 + col * 17 + (rowN % 2) * 8, isHouse ? [47, 56, 58, 86, 84][i % 5] + Math.floor(i / 5) * 6 : 24 + rowN * 30 + (col % 2) * 12); floor.append(a); return { a, p };
   });
   const meAv = (avs.find((x) => x.p.self) || {}).a;
   const nearby = (a) => { const [x, y] = spots.get(a); return [Math.max(30, Math.min(70, x + (x > 50 ? -12 : 12))), y]; };
@@ -817,7 +849,7 @@ function roomView(main, people, canWalk, wallSlabs, gym) {
   }
   function peek(p, a) {
     card.hidden = false; card.textContent = ""; const x = el("button", "rx", "✕"); x.type = "button"; x.addEventListener("click", () => (card.hidden = true));
-    const top = el("div", "rpt"), tx = el("div"); tx.append(el("b", "", "@" + p.code), el("small", "", (p.slabs || (p.thumbs || []).length || 0) + " slabs")); top.append(pixChar(lookFor(p), 40), tx, x); card.append(top);
+    const top = el("div", "rpt"), tx = el("div"); tx.append(el("b", "", "@" + p.code), el("small", "", (p.slabs || (p.thumbs || []).length || 0) + " slabs")); top.append(avatar(p, 40), tx, x); card.append(top);
     const acts = el("div", "rmenu"), btn = (ic, label, fn, off) => { const b = el("button", "rbtn"); b.type = "button"; b.append(el("span", "", ic), el("b", "", label)); if (off) { b.disabled = true; b.title = off; } b.addEventListener("click", fn); acts.append(b); };
     btn("🗂", "View vault", () => go("@" + p.code));
     btn("✉️", "Message", () => (canMessage(p) ? go("dm/" + p.code) : go("@" + p.code)));
