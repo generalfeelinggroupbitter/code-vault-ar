@@ -486,6 +486,12 @@
    "g": "PSA 9",
    "usd": 32,
    "v": "Goldin (auction, 7 bids)"
+  },
+  {
+   "d": "2021-08-31",
+   "g": "PSA 9",
+   "usd": 71.0,
+   "v": "Heritage (auction 312135, lot 70160)"
   }
  ],
  "noSales": [
@@ -498,13 +504,15 @@
   "Alt",
   "Fanatics Collect",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

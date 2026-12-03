@@ -320,10 +320,22 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-05-23",
+   "g": "Signed · BGS 8",
+   "usd": 1125.0,
+   "v": "Heritage (auction 43193, lot 78108)"
+  },
+  {
    "d": "2023-08-18",
    "g": "PSA 7",
    "usd": 28,
    "v": "Goldin (auction, 8 bids)"
+  },
+  {
+   "d": "2021-03-25",
+   "g": "Signed · PSA 8",
+   "usd": 2220.0,
+   "v": "Heritage (auction 40166, lot 81083)"
   }
  ],
  "noSales": [
@@ -339,13 +351,15 @@
   "Alt",
   "Fanatics Collect",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

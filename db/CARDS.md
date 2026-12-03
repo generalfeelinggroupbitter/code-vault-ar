@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-675 cards, 4598 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+675 cards, 4665 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1202,16 +1202,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-24 at $163
 
 ## 1999 Pokémon Base Set 1st Edition Mewtwo #10/102 Holo
-`mewtwo-base-set-1st-edition-holo-10` · checked 2026-12-03 · Alt, Fanatics, Goldin, eBay (3-year)
+`mewtwo-base-set-1st-edition-holo-10` · checked 2026-12-03 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $102,000
-- **PSA 9**: 3 sales, newest 2026-12-01 at $7,188
+- **PSA 10**: 2 sales, newest 2026-11-23 at $102,000
+- **PSA 9**: 10 sales, newest 2026-12-01 at $7,188
 - **PSA 8**: 1 sale, newest 2026-10-30 at $4,050
-- **PSA 7**: 3 sales, newest 2026-11-09 at $3,550
-- **PSA 5**: 1 sale, newest 2026-10-30 at $1,675
-- **PSA 4**: 1 sale, newest 2026-11-06 at $1,000
+- **PSA 7**: 7 sales, newest 2026-11-09 at $3,550
+- **PSA 6**: 3 sales, newest 2026-11-18 at $1,438
+- **PSA 5**: 2 sales, newest 2026-10-30 at $1,675
+- **PSA 4**: 2 sales, newest 2026-11-06 at $1,000
 - **PSA 1**: 2 sales, newest 2026-11-30 at $480
-- **CGC 10**: 1 sale, newest 2026-11-23 at $7,200
+- **CGC 10**: 3 sales, newest 2026-11-23 at $7,200
+- **CGC 9**: 3 sales, newest 2023-02-15 at $1,320
+- **CGC 8.5**: 2 sales, newest 2023-05-10 at $875
+- **CGC 8**: 6 sales, newest 2026-02-25 at $1,812
+- **CGC 7**: 1 sale, newest 2023-08-30 at $388
+- **BGS 9**: 2 sales, newest 2023-07-08 at $1,500
+- **BGS 8.5**: 1 sale, newest 2026-01-14 at $1,562
+- **BGS 3**: 1 sale, newest 2024-07-10 at $219
+- **CGC 6**: 4 sales, newest 2025-06-25 at $438
+- **CGC 6.5**: 1 sale, newest 2025-04-02 at $538
+- **CGC 7.5**: 2 sales, newest 2026-02-04 at $1,062
 
 ## 1999 Pokémon Base Set 1st Edition Nidoking #11/102 Holo
 `nidoking-base-set-1st-edition-holo-11` · checked 2026-12-03 · Alt, Fanatics
@@ -3121,11 +3132,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-12-01 at $26
 
 ## 2000 Pokémon Wizards Black Star Promo #10 Meowth Holo (Game Boy)
-`meowth-wizards-black-star-promo-10-game-boy-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+`meowth-wizards-black-star-promo-10-game-boy-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
 > ⚠️ PSA 1 sells above PSA 5 ($125 vs $58): check those sales are this card and grade
 
 - PSA 10: *none found*
-- **PSA 9**: 9 sales, newest 2026-11-30 at $750
+- **PSA 9**: 12 sales, newest 2026-11-30 at $750
 - **PSA 8**: 14 sales, newest 2026-11-19 at $180
 - **PSA 7**: 8 sales, newest 2025-11-17 at $48
 - **PSA 6**: 5 sales, newest 2026-10-26 at $67
@@ -3134,6 +3145,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 2 sales, newest 2026-11-30 at $43
 - **PSA 2**: 1 sale, newest 2026-11-30 at $56
 - **PSA 1**: 2 sales, newest 2026-12-01 at $120
+- **CGC 10**: 1 sale, newest 2023-09-24 at $325
 - **CGC 9**: 2 sales, newest 2026-11-04 at $325
 - **CGC 8.5**: 4 sales, newest 2026-12-01 at $155
 - **CGC 8**: 1 sale, newest 2026-11-30 at $103
@@ -3145,7 +3157,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-09 at $20
 
 ## 2000 Pokémon Wizards Black Star Promo #11 Eevee Holo (Pokémon League)
-`eevee-wizards-black-star-promo-11-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+`eevee-wizards-black-star-promo-11-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
 
 - **PSA 10**: 4 sales, newest 2026-10-26 at $146,400
 - **PSA 9**: 5 sales, newest 2026-11-30 at $600
@@ -3167,7 +3179,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-09 at $44
 
 ## 2000 Pokémon Wizards Black Star Promo #13 Venusaur Holo (TCG Strategy Guide)
-`venusaur-wizards-black-star-promo-13-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+`venusaur-wizards-black-star-promo-13-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
 
 - **PSA 10**: 3 sales, newest 2026-11-30 at $246,440
 - **PSA 9**: 2 sales, newest 2026-10-01 at $4,500
@@ -3179,8 +3191,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-10-19 at $110
 - PSA 2: *none found*
 - **PSA 1**: 1 sale, newest 2026-11-19 at $155
-- **CGC 9**: 1 sale, newest 2026-06-07 at $444
-- **CGC 8**: 2 sales, newest 2026-10-26 at $324
+- **CGC 9.5**: 1 sale, newest 2025-04-09 at $1,000
+- **CGC 9**: 8 sales, newest 2026-06-07 at $444
+- **CGC 8.5**: 5 sales, newest 2025-05-21 at $209
+- **CGC 8**: 4 sales, newest 2026-10-26 at $324
 - **CGC 7**: 1 sale, newest 2026-10-19 at $222
 - **BGS 9**: 1 sale, newest 2026-10-19 at $1,620
 - **Raw**: 6 sales, newest 2026-03-02 at $140
@@ -3227,12 +3241,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 4 sales, newest 2026-11-30 at $55
 
 ## 2000 Pokémon Wizards Black Star Promo #17 Dark Persian Holo, No 60 HP Error
-`dark-persian-wizards-black-star-promo-17-holo-no-hp-error` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
+`dark-persian-wizards-black-star-promo-17-holo-no-hp-error` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Heritage
 
 - PSA 10: *none found*
 - PSA 9: *none found*
 - PSA 8: *none found*
-- **PSA 7**: 2 sales, newest 2026-08-17 at $573
+- **PSA 7**: 3 sales, newest 2026-09-02 at $388
 - **PSA 6**: 2 sales, newest 2026-08-17 at $403
 - PSA 5: *none found*
 - PSA 4: *none found*
@@ -3243,10 +3257,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-04-09 at $210
 
 ## 2000 Pokémon Wizards Black Star Promo #24 _____'s Birthday Pikachu Holo
-`birthday-pikachu-wizards-black-star-promo-24-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+`birthday-pikachu-wizards-black-star-promo-24-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
 
 - **PSA 10**: 1 sale, newest 2024-04-14 at $1,814
-- **PSA 9**: 3 sales, newest 2026-01-12 at $598
+- **PSA 9**: 4 sales, newest 2026-01-12 at $598
 - **PSA 8**: 9 sales, newest 2026-08-17 at $354
 - **PSA 7**: 12 sales, newest 2026-08-17 at $276
 - **PSA 6**: 4 sales, newest 2026-06-26 at $290
@@ -3261,9 +3275,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-01 at $300
 
 ## 2000 Pokémon Wizards Black Star Promo #9 Mew Holo (Pokémon League)
-`mew-wizards-black-star-promo-9-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+`mew-wizards-black-star-promo-9-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
 
-- **PSA 10**: 5 sales, newest 2026-11-16 at $6,900
+- **PSA 10**: 6 sales, newest 2026-11-16 at $6,900
 - **PSA 9**: 11 sales, newest 2026-11-30 at $432
 - **PSA 8**: 12 sales, newest 2026-12-02 at $249
 - **PSA 7**: 10 sales, newest 2026-12-01 at $120
@@ -3278,6 +3292,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-30 at $115
 - **CGC 8**: 1 sale, newest 2026-11-23 at $110
 - **BGS 9**: 1 sale, newest 2026-11-23 at $408
+- **BGS 8.5**: 1 sale, newest 2021-02-01 at $228
 - **Raw**: 16 sales, newest 2026-12-02 at $102
 - **CGC 1.5**: 1 sale, newest 2026-11-16 at $40
 - **CGC 2.5**: 1 sale, newest 2026-11-23 at $36
@@ -3626,10 +3641,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-23 at $138
 
 ## 2001 Pokémon Wizards Black Star Promo #34 Entei Reverse Holo (Pokémon 3 Movie)
-`entei-wizards-black-star-promo-34-reverse-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+`entei-wizards-black-star-promo-34-reverse-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
 
 - **PSA 10**: 6 sales, newest 2026-11-23 at $900
-- **PSA 9**: 30 sales, newest 2026-12-02 at $112
+- **PSA 9**: 31 sales, newest 2026-12-02 at $112
 - **PSA 8**: 14 sales, newest 2026-12-01 at $40
 - **PSA 7**: 3 sales, newest 2026-07-28 at $40
 - **PSA 6**: 4 sales, newest 2026-06-13 at $20
@@ -3648,11 +3663,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-30 at $19
 
 ## 2001 Pokémon Wizards Black Star Promo #35 Pichu Reverse Holo (Pokémon League)
-`pichu-wizards-black-star-promo-35-reverse-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+`pichu-wizards-black-star-promo-35-reverse-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
 
 - **PSA 10**: 2 sales, newest 2026-11-02 at $24,000
 - **PSA 9**: 5 sales, newest 2026-10-05 at $1,500
-- **PSA 8**: 8 sales, newest 2026-11-23 at $162
+- **PSA 8**: 9 sales, newest 2026-11-23 at $162
 - **PSA 7**: 4 sales, newest 2026-10-09 at $110
 - **PSA 6**: 1 sale, newest 2023-05-05 at $17
 - PSA 5: *none found*

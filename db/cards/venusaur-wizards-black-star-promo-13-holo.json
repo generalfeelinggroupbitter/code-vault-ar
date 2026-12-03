@@ -207,6 +207,90 @@
    "v": "eBay (fixed price, still sealed in Nintendo Power wrapper)"
   },
   {
+   "d": "2025-05-28",
+   "g": "CGC 9",
+   "usd": 239.0,
+   "v": "Heritage (auction 332522, lot 59059)"
+  },
+  {
+   "d": "2025-05-21",
+   "g": "CGC 8.5",
+   "usd": 209.0,
+   "v": "Heritage (auction 332521, lot 58076)"
+  },
+  {
+   "d": "2025-05-21",
+   "g": "CGC 8",
+   "usd": 179.0,
+   "v": "Heritage (auction 332521, lot 58075)"
+  },
+  {
+   "d": "2025-05-14",
+   "g": "CGC 9",
+   "usd": 250.0,
+   "v": "Heritage (auction 332520, lot 57079)"
+  },
+  {
+   "d": "2025-05-07",
+   "g": "CGC 8.5",
+   "usd": 159.0,
+   "v": "Heritage (auction 332519, lot 56073)"
+  },
+  {
+   "d": "2025-04-30",
+   "g": "CGC 9",
+   "usd": 224.0,
+   "v": "Heritage (auction 332518, lot 60076)"
+  },
+  {
+   "d": "2025-04-30",
+   "g": "CGC 8.5",
+   "usd": 159.0,
+   "v": "Heritage (auction 332518, lot 60077)"
+  },
+  {
+   "d": "2025-04-23",
+   "g": "CGC 9",
+   "usd": 300.0,
+   "v": "Heritage (auction 332517, lot 59088)"
+  },
+  {
+   "d": "2025-04-23",
+   "g": "CGC 8.5",
+   "usd": 287.5,
+   "v": "Heritage (auction 332517, lot 59089)"
+  },
+  {
+   "d": "2025-04-16",
+   "g": "CGC 9",
+   "usd": 325.0,
+   "v": "Heritage (auction 332516, lot 58088)"
+  },
+  {
+   "d": "2025-04-16",
+   "g": "CGC 9",
+   "usd": 312.5,
+   "v": "Heritage (auction 332516, lot 58089)"
+  },
+  {
+   "d": "2025-04-09",
+   "g": "CGC 9.5",
+   "usd": 1000.0,
+   "v": "Heritage (auction 332515, lot 57086)"
+  },
+  {
+   "d": "2025-04-02",
+   "g": "CGC 8",
+   "usd": 159.0,
+   "v": "Heritage (auction 332514, lot 56090)"
+  },
+  {
+   "d": "2025-04-02",
+   "g": "CGC 8.5",
+   "usd": 159.0,
+   "v": "Heritage (auction 332514, lot 56089)"
+  },
+  {
    "d": "2025-02-10",
    "g": "Raw",
    "usd": 121.66,
@@ -289,6 +373,12 @@
    "g": "PSA 7",
    "usd": 80,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2021-08-03",
+   "g": "CGC 9",
+   "usd": 192.0,
+   "v": "Heritage (auction 312131, lot 66150)"
   }
  ],
  "noSales": [
@@ -299,13 +389,15 @@
   "Alt",
   "Fanatics Collect",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

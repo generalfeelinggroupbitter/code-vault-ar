@@ -460,6 +460,18 @@
    "g": "PSA 10",
    "usd": 604,
    "v": "Goldin (auction, 30 bids)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "PSA 10",
+   "usd": 960.0,
+   "v": "Heritage (auction 43165, lot 77220)"
+  },
+  {
+   "d": "2021-02-01",
+   "g": "BGS 8.5",
+   "usd": 228.0,
+   "v": "Heritage (auction 122105, lot 12160)"
   }
  ],
  "noSales": [
@@ -473,13 +485,15 @@
   "Alt",
   "Fanatics Collect",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"
