@@ -11,10 +11,28 @@
  },
  "sales": [
   {
+   "d": "2026-12-02",
+   "g": "Sealed · Raw",
+   "usd": 815,
+   "v": "eBay (fixed price, sealed in original pack)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "Raw",
+   "usd": 280.49,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-11-28",
    "g": "PSA 9",
    "usd": 222.5,
    "v": "eBay / Alt"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "Raw",
+   "usd": 330,
+   "v": "eBay (buy now, via Alt)"
   },
   {
    "d": "2026-11-27",
@@ -282,7 +300,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-01",
+ "asOf": "2026-12-04",
  "why": "scan",
  "not": [
   "TEST PRINT",

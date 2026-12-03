@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-819 cards, 9808 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+819 cards, 9816 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7388,9 +7388,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2.5**: 1 sale, newest 2026-11-20 at $14,100
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
-`naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-01 · eBay, Alt
+`naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-04 · eBay, Alt
 
 - **PSA 10**: 1 sale, newest 2026-06-22 at $3,000
+- **PSA 6**: 1 sale, newest 2026-12-02 at $1,510
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
 
 ## 2012 Pokémon Japanese Black & White Dragon Selection 1st Edition Rayquaza #011 Holo
@@ -7547,7 +7548,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-23 at $300,000
 
 ## Darkrai Fan Club Promo #007
-`darkrai-fan-club-promo-007` · checked 2026-12-01 · Alt, eBay, Heritage, Fanatics
+`darkrai-fan-club-promo-007` · checked 2026-12-04 · Alt, eBay, Heritage, Fanatics
 
 - **PSA 10**: 30 sales, newest 2026-11-27 at $1,600
 - **PSA 9**: 5 sales, newest 2026-11-28 at $222
@@ -7556,17 +7557,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-01-01 at $259
 - **CGC 8.5**: 1 sale, newest 2025-11-24 at $82
 - **CGC 8**: 1 sale, newest 2025-07-21 at $86
+- **Raw**: 2 sales, newest 2026-11-29 at $280
 - **BGS Pristine 10**: 1 sale, newest 2025-10-27 at $372
 - **CGC Authentic**: 1 sale, newest 2026-01-10 at $129
 - **CGC Pristine 10**: 1 sale, newest 2026-11-05 at $1,300
 
 ## Kyogre ex Corocoro Comic Promo #001/ADV-P
-`kyogre-ex-corocoro-promo-001-adv-p` · checked 2026-12-01 · Alt, Fanatics
+`kyogre-ex-corocoro-promo-001-adv-p` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 10**: 7 sales, newest 2026-11-26 at $2,160
 - **PSA 9**: 1 sale, newest 2026-11-29 at $315
 - **PSA 8**: 4 sales, newest 2026-11-02 at $300
 - **CGC 9**: 1 sale, newest 2025-09-15 at $38
+- **Raw**: 5 sales, newest 2026-11-26 at $14
 - **CGC Authentic**: 1 sale, newest 2025-03-17 at $14
 
 ## Venusaur 15/102 "8-Bit" Holo Test Print, Base Set "Ghost Shadowless" (1999)
