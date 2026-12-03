@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/code2-apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
 <style>
 :root { --red: #e80012; --ink: #111; --muted: #6d7178; --line: rgba(0,0,0,.1); --soft: #f3f3f4; }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -274,6 +274,43 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .room { height: min(72svh, 620px); }
 .wlock { color: rgba(255,255,255,.7); font: 700 13px Poppins, sans-serif; }
 .rpt .char { flex: none; }
+/* 8-bit space room */
+.room { background: #07071a; border-radius: 6px; box-shadow: 0 0 0 3px #000, 0 0 0 6px #5b5bff, 0 0 0 9px #000; image-rendering: pixelated; margin: 16px 9px 0; }
+.room .sky, .room .tw { position: absolute; inset: 0; background-repeat: repeat; background-size: 360px 240px; image-rendering: pixelated; pointer-events: none; }
+.room .tw { animation: twinkle 1.6s steps(2) infinite; }
+@keyframes twinkle { 50% { opacity: .15; } }
+.room .planet { position: absolute; right: 6%; top: 6%; width: 66px; height: 66px; image-rendering: pixelated; pointer-events: none; }
+.room .comet { position: absolute; top: 8%; left: -20%; width: 18px; height: 3px; background: linear-gradient(90deg, transparent, #fff 70%, #fff); pointer-events: none; animation: comet 9s steps(40) infinite; }
+@keyframes comet { 0%, 70% { transform: translate(0, 0); opacity: 0; } 71% { opacity: 1; } 100% { transform: translate(140vw, 60px); opacity: 1; } }
+.room .rwall { background: transparent; border-bottom: 0; z-index: 1; }
+.room .rwall::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 6px; background: repeating-linear-gradient(90deg, #5b5bff 0 12px, #000 12px 15px, #19d3ff 15px 27px, #000 27px 30px); }
+.room .rcase { border-radius: 0; background: #14143a; box-shadow: 0 0 0 3px #e9e9ff, 0 0 0 6px #000, 6px 6px 0 6px rgba(0,0,0,.6); }
+.room .rcase img { border-radius: 0; image-rendering: auto; }
+.room .rcase small, .room .wlock, .room .rname { font-family: "Press Start 2P", ui-monospace, monospace; font-weight: 400; }
+.room .rcase small { font-size: 6px; bottom: -20px; color: #cfd3ff; }
+.room .wlock { font-size: 8px; line-height: 1.8; color: #cfd3ff; text-align: center; padding: 0 18px; text-shadow: 2px 2px 0 #000; }
+.room .rfloor { background-color: #2a2c45; background-size: 48px 48px; background-position: 0 0; image-rendering: pixelated; }
+.room .ravatar { transition: left .6s steps(6), top .6s steps(6); }
+.room .ravatar .char { filter: none; }
+.room .ravatar .char canvas { display: block; image-rendering: pixelated; }
+.room .ravatar::after { width: 30px; height: 6px; border-radius: 0; background: rgba(0,0,0,.45); }
+.room .ravatar .rname { font-size: 7px; color: #fff; background: #000; border-radius: 0; padding: 4px 5px 3px; box-shadow: 0 0 0 2px #fff; }
+.room .ravatar.me .rname { background: #e80012; box-shadow: 0 0 0 2px #fff; }
+.room .ravatar.visitor .rname { background: #000; color: #9da3d6; box-shadow: 0 0 0 2px #5b5bff; }
+.room .ravatar.walk .char { animation: hop .3s steps(2) infinite alternate; }
+.room .empty { color: #cfd3ff; font: 400 9px "Press Start 2P", monospace; }
+.rpeek.px { background: #11112e; color: #fff; border-radius: 0; box-shadow: 0 0 0 3px #e9e9ff, 0 0 0 6px #000, 8px 8px 0 6px rgba(0,0,0,.5); }
+.rpeek.px .rpt b { font: 400 11px/1.4 "Press Start 2P", monospace; } .rpeek.px .rpt small { color: #a9addb; }
+.rpeek.px .rfan img, .rpeek.px .rlock, .rpeek.px .big, .rpeek.px .rx { border-radius: 0; }
+.rpeek.px .rlock { background: #1d1d48; color: #cfd3ff; }
+.rpeek.px .big.ghost { background: #1d1d48; color: #fff; }
+.rpeek.px .rpt canvas { image-rendering: pixelated; }
+.hud .htitle b { font: 400 14px/1.5 "Press Start 2P", monospace; letter-spacing: 0; }
+.hud .hbtn { border-radius: 0; background: #fff; box-shadow: 0 0 0 2px #111, 3px 3px 0 2px #111; }
+.hud { flex-wrap: wrap; } .hud .htitle { flex: 1 1 100%; } .hud .htitle small { margin-top: 2px; }
+.hud .hbtns { flex: 1 1 100%; gap: 9px; padding: 0 4px 4px 2px; } .hud .hbtn { flex: 1; min-width: 0; }
+.rpeek.px .rx { background: #1d1d48; color: #fff; }
+.dprev canvas { image-rendering: pixelated; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -646,9 +683,39 @@ function charSVG(look, size) {
     ${hair.replace(/HC/g, L.hairColor)}${eyes}<circle cx="34" cy="45" r="3.4" fill="#ff8a9a" opacity=".55"/><circle cx="62" cy="45" r="3.4" fill="#ff8a9a" opacity=".55"/>${face}${extra}</svg>`;
   const w = el("span", "char"); w.innerHTML = svg; return w;
 }
+/* 8-bit look: the same character, drawn small then blown up with chunky pixels */
+const PXC = new Map();
+function pixChar(look, size) {
+  const w = el("span", "char"), L = { ...lookFor({ code: "x" }), ...look }, key = JSON.stringify(L);
+  const cv = document.createElement("canvas"); cv.style.width = size + "px"; cv.style.height = Math.round(size * 104 / 96) + "px"; w.append(cv);
+  const paint = (src) => { cv.width = src.width; cv.height = src.height; cv.getContext("2d").drawImage(src, 0, 0); };
+  if (PXC.has(key)) { paint(PXC.get(key)); return w; }
+  const img = new Image(), GW = 30, GH = 33;
+  img.onload = () => {
+    const c = document.createElement("canvas"); c.width = GW; c.height = GH; const x = c.getContext("2d"); x.imageSmoothingEnabled = true; x.drawImage(img, 0, 0, GW, GH);
+    const d = x.getImageData(0, 0, GW, GH), p = d.data, solid = (i, j) => i >= 0 && j >= 0 && i < GW && j < GH && p[(j * GW + i) * 4 + 3] === 255;
+    for (let k = 3; k < p.length; k += 4) p[k] = p[k] > 110 ? 255 : 0;
+    const edge = [];
+    for (let j = 0; j < GH; j++) for (let i = 0; i < GW; i++) if (!solid(i, j) && (solid(i - 1, j) || solid(i + 1, j) || solid(i, j - 1) || solid(i, j + 1))) edge.push((j * GW + i) * 4);
+    edge.forEach((o) => { p[o] = 17; p[o + 1] = 17; p[o + 2] = 28; p[o + 3] = 255; });
+    x.putImageData(d, 0, 0); PXC.set(key, c); paint(c);
+  };
+  img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(charSVG(L, 96).innerHTML);
+  return w;
+}
+function pxTex(w, h, draw) { const c = document.createElement("canvas"); c.width = w; c.height = h; const x = c.getContext("2d"); draw(x); return c.toDataURL(); }
+let PXBG = null;
+function spaceTextures() {
+  if (PXBG) return PXBG; let seed = 7; const r = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const stars = (n, cols) => pxTex(120, 80, (x) => { for (let i = 0; i < n; i++) { x.fillStyle = cols[Math.floor(r() * cols.length)]; const s = r() > .9 ? 2 : 1; x.fillRect(Math.floor(r() * 120), Math.floor(r() * 80), s, s); } });
+  const sky = stars(70, ["#ffffff", "#9fb4ff", "#ffe79a", "#6d6dbf", "#6d6dbf"]), tw = stars(14, ["#ffffff", "#19d3ff", "#ff8ad8"]);
+  const floor = pxTex(16, 16, (x) => { x.fillStyle = "#34365a"; x.fillRect(0, 0, 16, 16); x.fillStyle = "#3d4068"; x.fillRect(1, 1, 14, 14); x.fillStyle = "#23243d"; x.fillRect(0, 15, 16, 1); x.fillRect(15, 0, 1, 16); x.fillStyle = "#4a4e80"; x.fillRect(1, 1, 14, 1); x.fillRect(1, 1, 1, 14); x.fillStyle = "#23243d"; [[3, 3], [12, 3], [3, 12], [12, 12]].forEach(([a, b]) => x.fillRect(a, b, 1, 1)); });
+  const planet = pxTex(22, 22, (x) => { for (let j = 0; j < 22; j++) for (let i = 0; i < 22; i++) { const dx = i - 10.5, dy = j - 10.5, dd = dx * dx + dy * dy; if (dd > 81) continue; const l = (dx + dy) / 13; x.fillStyle = l < -.35 ? "#ff8ad8" : l < .25 ? (((j + (i >> 2)) % 6) < 2 ? "#b84dd6" : "#d16ae8") : "#6b2a9e"; x.fillRect(i, j, 1, 1); } x.fillStyle = "#ffd36b"; for (let i = 0; i < 22; i++) { const y = Math.round(11 + (i - 11) * .35); if ((i < 3 || i > 18)) x.fillRect(i, y, 1, 1); } });
+  return (PXBG = { sky, tw, floor, planet });
+}
 function dressUp(after) {   // pick your look: hair, colours, face and a little extra
   const me = myProfile(), look = { ...lookFor({ ...me, code: me.code || "you" }) }, inn = $("sheetIn"); inn.textContent = "";
-  const prev = el("div", "dprev"), draw = () => { prev.textContent = ""; prev.append(charSVG(look, 120)); }; draw();
+  const prev = el("div", "dprev"), draw = () => { prev.textContent = ""; prev.append(pixChar(look, 120)); }; draw();
   inn.append(el("h3", "", "Your look"), prev);
   const row = (k, label, swatch) => { const f = el("div", "drow"); f.append(el("span", "", label)); const opts = el("div", "dopts");
     LOOKS[k].forEach((v) => { const b = el("button", "dopt" + (look[k] === v ? " on" : "")); b.type = "button";
@@ -694,7 +761,9 @@ function renderHomeRoom(main, host) {   // Code Base is the room: walk around, d
   if (!crew.length) main.append(el("div", "rhint", "Your crew hangs out here. Until you add friends, a few public collectors are dropping by."));
 }
 function roomView(main, people, canWalk, wallSlabs) {
-  const room = el("div", "room"), wall = el("div", "rwall"), floor = el("div", "rfloor"); room.append(wall, floor); main.append(room);
+  const room = el("div", "room"), wall = el("div", "rwall"), floor = el("div", "rfloor"), T = spaceTextures();
+  const sky = el("div", "sky"), tw = el("div", "tw"), planet = el("img", "planet"), comet = el("div", "comet"); sky.style.backgroundImage = `url(${T.sky})`; tw.style.backgroundImage = `url(${T.tw})`; planet.src = T.planet; planet.alt = "";
+  floor.style.backgroundImage = `url(${T.floor})`; room.append(sky, tw, planet, comet, wall, floor); main.append(room);
   const owner = people[0];
   if (wallSlabs !== undefined) {   // someone's own room: their slabs on the wall
     if (wallSlabs === null) wall.append(el("div", "wlock", "🔒 Private vault"));
@@ -708,7 +777,7 @@ function roomView(main, people, canWalk, wallSlabs) {
   // avatars
   const spots = new Map(), place = (a, x, y) => { a.style.left = x + "%"; a.style.top = y + "%"; spots.set(a, [x, y]); };
   const avs = people.map((p, i) => {
-    const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = charSVG(lookFor(p), 66); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
+    const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = pixChar(lookFor(p), 66); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
     a.addEventListener("click", (e) => { e.stopPropagation(); if (!p.self) { walkTo(meAv, ...nearby(a)); setTimeout(() => peek(p), 650); } });
     const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, 18 + col * 32 + (rowN % 2) * 14, 28 + rowN * 26 + (col % 2) * 8); floor.append(a); return { a, p };
   });
@@ -721,10 +790,10 @@ function roomView(main, people, canWalk, wallSlabs) {
   roomTimer = setInterval(() => { if (!room.isConnected) { clearInterval(roomTimer); return; } const o = avs.filter((x) => !x.p.self); if (!o.length) return; const w = o[Math.floor(Math.random() * o.length)];
     const [x, y] = spots.get(w.a); walkTo(w.a, Math.max(6, Math.min(94, x + (Math.random() - 0.5) * 30)), Math.max(8, Math.min(92, y + (Math.random() - 0.5) * 24))); }, 2600);
   // tap someone: a quick look at their collection
-  const card = el("div", "rpeek"); card.hidden = true; main.append(card);
+  const card = el("div", "rpeek px"); card.hidden = true; main.append(card);
   function peek(p) {
     card.hidden = false; card.textContent = ""; const x = el("button", "rx", "✕"); x.type = "button"; x.addEventListener("click", () => (card.hidden = true));
-    const top = el("div", "rpt"), tx = el("div"); tx.append(el("b", "", p.self ? "Your collection" : "@" + p.code), el("small", "", (p.slabs || (p.thumbs || []).length || 0) + " slabs")); top.append(charSVG(lookFor(p), 40), tx, x); card.append(top);
+    const top = el("div", "rpt"), tx = el("div"); tx.append(el("b", "", p.self ? "Your collection" : "@" + p.code), el("small", "", (p.slabs || (p.thumbs || []).length || 0) + " slabs")); top.append(pixChar(lookFor(p), 40), tx, x); card.append(top);
     if (p.self || canSee(p)) { const f = el("div", "rfan"); (p.thumbs || []).slice(0, 3).forEach((u) => { const im = el("img"); im.src = u; im.alt = ""; f.append(im); }); if (!f.children.length) f.append(el("small", "", "No slabs yet")); card.append(f); }
     else card.append(el("div", "rlock", "🔒 Private vault. Send a friend request to see it."));
     const acts = el("div", "racts");
