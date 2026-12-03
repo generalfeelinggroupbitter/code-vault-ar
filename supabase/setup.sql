@@ -70,3 +70,9 @@ drop policy if exists "own gallery add" on storage.objects;
 drop policy if exists "own gallery remove" on storage.objects;
 create policy "own gallery add"    on storage.objects for insert with check (bucket_id = 'gallery' and (storage.foldername(name))[1] = auth.uid()::text);
 create policy "own gallery remove" on storage.objects for delete using (bucket_id = 'gallery' and (storage.foldername(name))[1] = auth.uid()::text);
+
+-- 6. Photo descriptions you can add or change later
+alter table public.posts add column if not exists caption text not null default '';
+drop policy if exists "own posts change" on public.posts;
+create policy "own posts change" on public.posts for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
+grant update on public.posts to authenticated;
