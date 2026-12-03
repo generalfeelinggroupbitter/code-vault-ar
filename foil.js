@@ -100,26 +100,51 @@ window.CVFitFoil = function (foil, img) {
   f.card = c; f.rect = artWindow(c, f.layout); return true;
 };
 window.CVPatternKeys = PATTERN_KEYS;
-/* Look at the photo, like the app's own slabs were checked: the art window is sent to Claude, which names the foil from its texture
-   (the set's era is the tie-breaker). The answer is saved per slab, so it's asked once. Resolves true when the foil changed. */
-const FOIL_HINTS = { classic: "WotC holo rare foil from Base Set, Jungle, Fossil, Base Set 2, Team Rocket and Gym (1999-2000): fine vertical streaks / starlight grain, soft rainbow that slides as the card tilts. NOT Neo.", cosmos: "circles and dots of many sizes like planets and bubbles scattered over the background", cracked_ice: "angular shard-like facets, like shattered ice or broken glass", rainbow_sheen: "smooth rainbow wash with no visible texture at all", galaxy: "a dense field of tiny pin-prick stars on a deep foil", reverse_sheen: "foil on the card body and border (not the art): a reverse holo", fireworks: "starbursts radiating from points, like fireworks", crosshatch: "fine grid of diagonal lines crossing each other", etched: "fingerprint-like etched ridges over the whole card (modern ultra rares, full arts)", rainbow_rare: "pastel rainbow colouring the whole card, with etched texture", gold: "gold metallic card with etched texture", swirl: "rings or arcs swirling out from one point in the art (1st edition Base Set swirl)", sparkle: "sheen with bright twinkling star sparkles (shiny cards)", disco: "a mosaic of small round dots in a grid, like sequins or a disco ball (Disco holo test prints)", spectratech: "crinkled, hammered-metal micro texture with ONE broad, vivid rainbow sweeping across the whole art box (UV Coated Spectratech test prints)", confetti: "Neo Genesis to Neo Destiny holo rares (2000-2002): scattered multicoloured specks and small flower/plus-shaped sparkles like confetti over a dark foil", tinsel: "fine horizontal stripes across the art (Black & White to Legendary Treasures holo rares)", sheen: "smooth diagonal bands of light, no texture (XY era holo rares)", water_web: "wavy rippling lines like light through water (Sun & Moon to Cosmic Eclipse holo rares)", line: "dense straight vertical lines with a rainbow sweep (Sword & Shield to Crown Zenith holo rares)", mirage: "smooth horizontal sweep with a soft shimmer (Scarlet & Violet and later holo rares)" };
-window.CVIdentifyFoil = async function (foil, img, label, key) {
-  const f = foil && foil.front; if (!f || !f.auto || f.aiChecked || !img) return false;
-  const once = (window.__cvFoilAsked = window.__cvFoilAsked || new Set()); if (once.has(key || f)) return false; once.add(key || f);   // once per visit; saved only when answered
-  try {
-    const W = img.naturalWidth || img.width, H = img.naturalHeight || img.height, r = f.rect, rw = (r[2] - r[0]) * W, rh = (r[3] - r[1]) * H; if (rw < 30 || rh < 30) return false;
-    const cw = Math.min(1000, Math.round(rw)), ch = Math.round(cw * rh / rw), c = document.createElement("canvas"); c.width = cw; c.height = ch;
-    c.getContext("2d").drawImage(img, r[0] * W, r[1] * H, rw, rh, 0, 0, cw, ch);
-    const data = c.toDataURL("image/jpeg", 0.9);
-    const res = await (await fetch("https://codevault-scans.generalfeelinggroup.workers.dev/foil", { method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ img: data, label: String(label || "").slice(0, 200), key: key || "", keys: PATTERN_KEYS.map((k) => k + ": " + (FOIL_HINTS[k] || "")) }) })).json();
-    const k = res && String(res.foil || "").split(":")[0].trim();
-    if (!k || PATTERN_KEYS.indexOf(k) < 0) return false;
-    f.aiChecked = true; if (res.confidence === "low") return false;
-    const area = { art: 1, reverse: 2, whole: 3 }[res.area];
-    const changed = k !== f.pattern || (area && area !== f.mode);
-    f.pattern = k; f.patternIndex = PATTERN_KEYS.indexOf(k); if (area) f.mode = area; f.texture = res.texture || ""; f.byPhoto = true;
-    return changed;
-  } catch (e) { return false; }
+/* The order for every slab (owner's rule, 3 Dec 2026):
+   1. identify the exact card (its cert, else the words on its label, matched against the comps database);
+   2. use the holo foil recorded for that exact card in the database (looked up on the internet by the Holo finder);
+   3. if the card isn't in the database yet, look its holo up on the internet now (scan service /foil);
+   4. only then fall back to the set's era. The card is then found in the photo and the foil placed on it. */
+const FOIL_HINTS = { classic: "WotC holo rare foil from Base Set, Jungle, Fossil, Base Set 2, Team Rocket and Gym (1999-2000): fine vertical streaks / starlight grain", cosmos: "circles and dots of many sizes like planets and bubbles", cracked_ice: "angular shard-like facets, like shattered ice", rainbow_sheen: "smooth rainbow wash with no texture", galaxy: "a dense field of tiny pin-prick stars", reverse_sheen: "reverse holo: foil on the card body, not the art", fireworks: "starbursts radiating from points", crosshatch: "fine grid of crossing diagonal lines", etched: "fingerprint-like etched ridges over the whole card (modern ultra rares, full arts)", rainbow_rare: "pastel rainbow over the whole card with etched texture", gold: "gold metallic card with etched texture", swirl: "rings or arcs swirling out from one point (1st edition Base Set swirl)", sparkle: "sheen with bright star sparkles (shiny cards)", disco: "mosaic of small round dots (Disco holo test prints)", spectratech: "hammered-metal texture with one broad rainbow (UV Coated Spectratech test prints)", confetti: "Neo era holo rares: confetti specks and small flower sparkles", tinsel: "fine horizontal stripes (Black & White era)", sheen: "smooth diagonal bands (XY era)", water_web: "wavy rippling lines (Sun & Moon era)", line: "dense vertical lines (Sword & Shield era)", mirage: "smooth horizontal shimmer (Scarlet & Violet era)" };
+const AREA = { art: 1, reverse: 2, whole: 3 };
+let dbIdx = null;
+const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
+const hasW = (t, w) => { const q = norm(w).trim(); return !!q && t.includes(" " + q + " "); };
+async function dbCard(label, cert) {
+  if (!dbIdx) dbIdx = fetch("db/index.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json()).catch(() => ({ cards: [] }));
+  const idx = await dbIdx, c0 = String(cert || "").replace(/\D/g, "");
+  if (c0) { const byCert = (idx.cards || []).find((c) => Object.keys(c.c || {}).some((k) => String(k).replace(/\D/g, "") === c0)); if (byCert) return byCert; }
+  const t = norm(label); let hit = null, sc = -1;
+  for (const c of idx.cards || []) if (c.m && c.m.length && c.m.every((w) => hasW(t, w)) && !(c.x || []).some((w) => hasW(t, w))) { const v = c.m.join("").length; if (v > sc) { sc = v; hit = c; } }
+  return hit;
+}
+function setFoil(f, key, area, how) {
+  if (PATTERN_KEYS.indexOf(key) < 0) return false;
+  const mode = AREA[area] || f.mode || 1, changed = key !== f.pattern || mode !== f.mode;
+  f.pattern = key; f.patternIndex = PATTERN_KEYS.indexOf(key); f.mode = mode; f.resolved = how;
+  if (f.card) f.rect = artWindow(f.card, f.layout);
+  return changed;
+}
+window.CVResolveFoil = async function (foil, opts) {
+  const f = foil && foil.front; if (!f || !f.auto || f.resolved) return false;
+  const o = opts || {}, once = (window.__cvFoilAsked = window.__cvFoilAsked || new Set()), k = o.key || o.label;
+  if (once.has(k)) return false; once.add(k);
+  try {   // 1 + 2: the exact card's foil from the database
+    const c = await dbCard(o.label, o.cert);
+    if (c && c.f && c.f.p) { if (c.f.a === "none") { f.mode = 0; f.resolved = "db"; return true; } return setFoil(f, c.f.p, c.f.a, "db") || true; }
+  } catch (e) {}
+  try {   // 3: not in the database yet: look this card's holo up on the internet now
+    const body = { label: String(o.label || "").slice(0, 300), key: o.key || "", keys: PATTERN_KEYS.map((x) => x + ": " + (FOIL_HINTS[x] || "")) };
+    const img = o.img, r = f.rect;
+    if (img && r) { try { const W = img.naturalWidth || img.width, H = img.naturalHeight || img.height, rw = (r[2] - r[0]) * W, rh = (r[3] - r[1]) * H;
+      if (rw > 30 && rh > 30) { const cw = Math.min(700, Math.round(rw)), ch = Math.round(cw * rh / rw), cv = document.createElement("canvas"); cv.width = cw; cv.height = ch; cv.getContext("2d").drawImage(img, r[0] * W, r[1] * H, rw, rh, 0, 0, cw, ch); body.img = cv.toDataURL("image/jpeg", 0.85); } } catch (e) {} }
+    const res = await (await fetch("https://codevault-scans.generalfeelinggroup.workers.dev/foil", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })).json();
+    const key = res && String(res.foil || "").split(":")[0].trim();
+    if (res && res.confidence !== "low") {
+      if (res.area === "none") { f.mode = 0; f.resolved = "web"; f.source = res.source || ""; return true; }
+      if (key) { const ch = setFoil(f, key, res.area, "web"); f.source = res.source || ""; return ch || true; }
+    }
+  } catch (e) {}
+  return false;   // 4: keep the era rule
 };
 })();

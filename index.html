@@ -1097,13 +1097,14 @@ function rleOf(bin) { const runs = []; let v = 0, n = 0; for (let i = 0; i < bin
 const autoMasks = new Map();
 function autoMask(s, side) {   // resolves to true when a new map was made
   const f = s.foil && s.foil[side], k = s.id + ":" + side; if (!f || f.mask || !f.rect || autoMasks.has(k)) return Promise.resolve(false);
-  const fit = f.auto && side === "front" && (!f.fitted || !f.aiChecked); if ((f.mode || 1) !== 1 && !fit) return Promise.resolve(false);
+  const fit = f.auto && side === "front" && (!f.fitted || !f.resolved); if ((f.mode || 1) !== 1 && !fit) return Promise.resolve(false);
   const pr = new Promise((res) => { const im = new Image(); im.crossOrigin = "anonymous";
     im.onload = async () => { try {
       // holo from the label first; then find the card in this photo and let Claude name the foil from the photo itself (same check as the app's own slabs)
       let moved = fit && window.CVFitFoil && window.CVFitFoil(s.foil, im);
-      if (fit && window.CVIdentifyFoil) { const i = s.info || {}, cert = String(i.cert || s.cert || "").replace(/\D/g, "");
-        if (await window.CVIdentifyFoil(s.foil, im, [s.name, i.set].filter(Boolean).join(" · "), cert ? "cert:" + cert : "slab:" + s.id)) moved = true;
+      if (fit && window.CVResolveFoil) { const i = s.info || {}, cert = String(i.cert || s.cert || "").replace(/\D/g, "");   // identify the card, then its holo (database, else the internet)
+        if (await window.CVResolveFoil(s.foil, { label: [s.name, i.set, i.title].filter(Boolean).join(" "), cert, key: cert ? "cert:" + cert : "slab:" + s.id, img: im })) moved = true;
+        if (!f.mode) { res(true); return; }
         if (!VISIT && !s.builtin) { try { await store.put(s); } catch (e) {} } }   // saved with the slab, so it's asked once
       if ((f.mode || 1) !== 1) { res(!!moved); return; }
       const r = computeFigureBin(im, f.rect); if (r) { f.mask = { w: r.w, h: r.h, rect: f.rect, rle: rleOf(r.bin) }; res(true); return; } } catch (e) {} res(false); };

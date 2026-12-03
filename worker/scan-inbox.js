@@ -2,7 +2,7 @@
 // /scan   the app records a scan (card, grade, cert)
 // /queue  the latest scans
 // /read   Claude reads a slab label from a photo (grader, grade, cert, name)
-// /foil   Claude names the holo foil from the art window of a slab photo (cached per slab)
+// /foil   works out the exact card, then looks up that card's holo foil on the internet (cached per card)
 // /usage  how many paid calls today (label reads, web checks); daily caps 300 / 40, and only the app can call them
 // /check  finds a scanned card's recent sales with Claude (web search + fetch), each sale with a link; saved, so a card is paid for once
 // Needs: KV namespace bound as SCANS, secret ANTHROPIC_API_KEY.
@@ -63,26 +63,39 @@ export default {
       } finally { await env.SCANS.delete("lock:" + key); }
     }
 
-    // /foil  Claude looks at the art window of a slab photo and names its holo foil (the same check the app's own slabs went through)
+    // /foil  1) work out the exact card from its label, 2) look up that card's holo foil on the internet, 3) return it (cached per card)
     if (url.pathname === "/foil" && req.method === "POST") {
       const t = await req.text(); if (t.length > 1500000) return json({ error: "too big" }, 413);
       let b; try { b = JSON.parse(t); } catch (e) { return json({ error: "bad json" }, 400); }
-      const img = String(b.img || "").replace(/^data:image\/\w+;base64,/, ""), key = String(b.key || "").slice(0, 120), keys = Array.isArray(b.keys) ? b.keys.slice(0, 30).map((k) => String(k).slice(0, 300)) : [];
-      if (key) { const hit = await env.SCANS.get("foil:" + key); if (hit) return new Response(hit, { headers: { ...cors, "content-type": "application/json" } }); }
-      if (!img || !env.ANTHROPIC_API_KEY || !keys.length) return json({ error: "no image" }, 400);
-      const day = "foiln:" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(day)) || "0"); if (n >= 150) return json({ error: "daily limit" }, 429);
+      const label = String(b.label || "").slice(0, 300), key = String(b.key || "").slice(0, 120), keys = Array.isArray(b.keys) ? b.keys.slice(0, 30).map((k) => String(k).slice(0, 300)) : [];
+      const img = String(b.img || "").replace(/^data:image\/\w+;base64,/, "");
+      if (!label || !keys.length || !env.ANTHROPIC_API_KEY) return json({ error: "nothing to look up" }, 400);
+      const ck = "foil2:" + (key || label.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 100));
+      const hit = await env.SCANS.get(ck); if (hit) return new Response(hit, { headers: { ...cors, "content-type": "application/json" } });
+      const day = "foiln:" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(day)) || "0"); if (n >= 120) return json({ error: "daily limit" }, 429);
       await env.SCANS.put(day, String(n + 1), { expirationTtl: 172800 });
-      const prompt = `You are a Pokémon TCG foil expert. This is a close-up of the art window of a holo card${b.label ? " (grading label: " + String(b.label).slice(0, 200) + ")" : ""}.
-Look ONLY at the foil texture in the background behind the Pokémon. First describe it in one sentence (shapes, size, how dense, colours). Then pick the one foil key that matches:
+      const prompt = `A collector added a graded trading card slab to his app. Its label reads: "${label}".
+Step 1. Work out exactly which card this is: game, set, year, card number, language, and version (1st Edition, Shadowless, Unlimited, reverse holo, promo, test print...). Search the web if the label is unclear.
+Step 2. Look up on the internet what holofoil THIS exact card has (for example Bulbapedia's set and card pages, PSA's card facts, PriceCharting, TCGplayer, collector guides). Different versions of the same card can differ, so match the version.
+Step 3. Pick the one foil key below that matches what the sources describe for this card:
 ${keys.map((k) => "- " + k).join("\n")}
-Use the set/era as strong evidence: Base/Jungle/Fossil "classic" (starlight); Base Set 2 through Call of Legends "cosmos" (Neo sets "confetti"); Black & White "tinsel"; XY "sheen"; Sun & Moon "water_web"; Sword & Shield "line"; Scarlet & Violet "mirage". Test prints and promos are often special, so trust the texture.
-Also say where the foil is on the card from what you can see: "art" (only the art box), "reverse" (the card body, not the art), "whole" (full art, edge to edge).
-Reply with JSON only: {"texture":"one sentence","foil":"key","area":"art|reverse|whole","confidence":"high|medium|low"}`;
-      const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-        body: JSON.stringify({ model: FOIL_MODEL, max_tokens: 300, messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: img } }, { type: "text", text: prompt }] }] }) });
-      const j = await r.json(); if (!r.ok) return json({ error: (j.error && j.error.message) || "API error" }, 502);
-      const out = ((j.content || []).find((c) => c.type === "text") || {}).text || ""; const m = out.match(/\{[\s\S]*\}/); let o = {}; try { o = m ? JSON.parse(m[0]) : {}; } catch (e) {}
-      const body = JSON.stringify(o); if (key && o.foil) await env.SCANS.put("foil:" + key, body, { expirationTtl: 31536000 });
+and where the foil is on the card: "art" (only the art box: a normal holo), "reverse" (the card body but not the art), "whole" (edge to edge: full art, etched, rainbow, gold), or "none" if this card has no foil at all.
+${img ? "A photo of the card's art window is attached; use it only to confirm what the sources say.\n" : ""}Never guess: if you can't find what foil this exact card has, say so with confidence "low".
+Reply with ONLY a JSON object: {"card":"exact card, set, number, version","foil":"key","area":"art|reverse|whole|none","source":"URL of the page that told you","why":"one short sentence","confidence":"high|medium|low"}`;
+      const content = img ? [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: img } }, { type: "text", text: prompt }] : prompt;
+      let messages = [{ role: "user", content }], msg = null;
+      try {
+        for (let turn = 0; turn < 5; turn++) {
+          const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+            body: JSON.stringify({ model: FOIL_MODEL, max_tokens: 4000, messages, tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 4 }, { type: "web_fetch_20250910", name: "web_fetch", max_uses: 3 }] }) });
+          msg = await r.json(); if (!r.ok) return json({ error: (msg.error && msg.error.message) || "API error" }, 502);
+          if (msg.stop_reason !== "pause_turn") break;
+          messages = [...messages, { role: "assistant", content: msg.content }];
+        }
+      } catch (e) { return json({ error: String(e && e.message || e).slice(0, 200) }, 502); }
+      const out = (msg.content || []).filter((c) => c.type === "text").map((c) => c.text).join("\n"), m = out.match(/\{[\s\S]*\}/); let o = {}; try { o = m ? JSON.parse(m[0]) : {}; } catch (e) {}
+      const body = JSON.stringify({ card: String(o.card || "").slice(0, 160), foil: String(o.foil || "").slice(0, 30), area: String(o.area || "").slice(0, 10), source: String(o.source || "").slice(0, 300), why: String(o.why || "").slice(0, 240), confidence: String(o.confidence || "low").slice(0, 8) });
+      if (o.foil && o.confidence !== "low") await env.SCANS.put(ck, body, { expirationTtl: 31536000 });
       return new Response(body, { headers: { ...cors, "content-type": "application/json" } });
     }
 

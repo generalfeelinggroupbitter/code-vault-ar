@@ -1885,10 +1885,10 @@ async function ensureFoilMaps(slab) {
     ah.fitted = true;
     try { const src = await getSide(slab, "front"), im = src.raw || src.img, c = detectCard(im); if (c) { ah.card = c; ah.rect = artWindow(c, ah.layout); if (current === slab) applyHolo(frontMat, ah); }
       // then Claude names the foil from this photo (same check as the app's own slabs); saved per slab so it's asked once
-      const tmp = { front: { auto: true, pattern: PATTERNS[ah.pattern] && PATTERNS[ah.pattern].key, mode: ah.mode, rect: ah.rect } }, cert = String(slab.cert || "").replace(/\D/g, "");
-      if (window.CVIdentifyFoil && await window.CVIdentifyFoil(tmp, im, labelLines(slab).join(" · "), cert ? "cert:" + cert : "slab:" + slab.id)) {
-        ah.pattern = Math.max(0, PATTERNS.findIndex((p) => p.key === tmp.front.pattern)); ah.mode = tmp.front.mode;
-        if (ah.mode !== 1) ah.rect = artWindow(ah.card, ah.layout);
+      // identify the card, then its holo: the database's record for this exact card, else looked up on the internet now
+      const tmp = { front: { auto: true, pattern: PATTERNS[ah.pattern] && PATTERNS[ah.pattern].key, mode: ah.mode, rect: ah.rect, card: ah.card, layout: ah.layout } }, cert = String(slab.cert || "").replace(/\D/g, "");
+      if (window.CVResolveFoil && await window.CVResolveFoil(tmp, { label: [slab.name, ...labelLines(slab), slab.set || ""].join(" "), cert, key: cert ? "cert:" + cert : "slab:" + slab.id, img: im })) {
+        ah.pattern = Math.max(0, PATTERNS.findIndex((p) => p.key === tmp.front.pattern)); ah.mode = tmp.front.mode; ah.rect = tmp.front.rect;
         if (current === slab) applyHolo(frontMat, ah);
       }
     } catch (e) {}

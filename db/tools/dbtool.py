@@ -100,6 +100,9 @@ def has_phrase(text, phrase):
 GRADE_RE = re.compile(r"^(?:.+ · )?(PSA|CGC|BGS|SGC|TAG|ACE|BECKETT|RAW|UNGRADED)\b", re.I)
 
 
+FOIL_KEYS = ["classic", "cosmos", "cracked_ice", "rainbow_sheen", "galaxy", "reverse_sheen", "fireworks", "crosshatch", "etched", "rainbow_rare", "gold", "swirl", "sparkle", "disco", "spectratech", "confetti", "tinsel", "sheen", "water_web", "line", "mirage"]
+
+
 def check_card(c):
     errs = []
     for k in ("id", "name", "match", "sales", "asOf"):
@@ -116,6 +119,10 @@ def check_card(c):
             errs.append(f"bad sale price {s.get('usd')}")
         if not s.get("g"):
             errs.append("sale without grade")
+    fo = c.get("foil")
+    if fo is not None:   # the exact card's holo, from the internet: {"pattern": key, "area": "art|reverse|whole|none", "source": url, "why": "..."}
+        if not isinstance(fo, dict) or fo.get("pattern") not in FOIL_KEYS + [""] or fo.get("area", "art") not in ("art", "reverse", "whole", "none"):
+            errs.append("foil must be {pattern: one of " + ", ".join(FOIL_KEYS) + ", area: art|reverse|whole|none, source, why}")
     for cert in (c.get("certs") or {}):
         if not re.match(r"^[A-Z0-9]{5,12}$", str(cert)):
             errs.append(f"bad cert {cert}")
@@ -288,7 +295,8 @@ def build_index():
         c = load(p)
         cards.append({"id": c["id"], "name": c["name"], "m": c.get("match", []), "x": c.get("not", []),
                       "c": c.get("certs", {}), "g": grades_of(c), "a": c.get("asOf", ""), "n": len(c.get("sales", [])),
-                      "ns": c.get("noSales", [])})
+                      "ns": c.get("noSales", []),
+                      **({"f": {"p": c["foil"].get("pattern", ""), "a": c["foil"].get("area", "art")}} if isinstance(c.get("foil"), dict) and c["foil"].get("pattern") else {})})
     idx = {"v": 1, "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(cards), "cards": cards}
     save(INDEX, idx, compact=True)
     write_list()

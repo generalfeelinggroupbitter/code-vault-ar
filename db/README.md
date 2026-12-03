@@ -70,3 +70,13 @@ Every slab that is scanned (the owner's, or a friend's) gets the same full check
    - `pop`: from the Alt item page or the grader's report, with the date.
 9. **The slab's cert goes in `certs`** (`"98869850": "PSA 10"`). Test with `dbtool.py find` three ways: the label text, the cert, and the sister version's label, which must NOT match.
 10. **Live auctions** as above. Then `validate`, commit and push. The vault picks it up within 5 minutes.
+
+## Holo foil for every card (owner's rule, 3 Dec 2026)
+Every slab's holo is settled in this order, before it is shown:
+1. **Identify the exact card** (cert, else the label's words matched to a card here; version matters: 1st Edition, Shadowless, Unlimited, reverse, promo, test print).
+2. **Use the foil recorded for that exact card** in its card file, `foil`, which was looked up on the internet.
+3. If the card isn't here yet, the app looks its foil up on the internet right away (scan service `/foil`).
+4. Only then does the set's era decide.
+
+`foil` = `{"pattern": key, "area": "art|reverse|whole|none", "source": "URL", "why": "one sentence"}`. Keys: classic, cosmos, cracked_ice, rainbow_sheen, galaxy, reverse_sheen, fireworks, crosshatch, etched, rainbow_rare, gold, swirl, sparkle, disco, spectratech, confetti, tinsel, sheen, water_web, line, mirage. `area` is where the foil sits: the art box (a normal holo), the body but not the art (reverse), edge to edge (full art, etched, rainbow, gold), or none.
+The **Holo finder** fills `foil` for every card from the internet (Bulbapedia set and card pages, PSA card facts, PriceCharting, TCGplayer, collector guides), never by guessing. The Miner and Scan checker leave `foil` as it is.
