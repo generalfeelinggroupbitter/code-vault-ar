@@ -1,0 +1,312 @@
+{
+ "id": "misty-s-golduck-japanese-leaders-stadium-55-holo",
+ "name": "1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Golduck #55 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MISTY'S GOLDUCK",
+  "GYM",
+  "1998",
+  "HOLO"
+ ],
+ "not": [
+  "HEROES",
+  "CHALLENGE",
+  "DARKNESS",
+  "DECK",
+  "1ST EDITION",
+  "UNLIMITED",
+  "VENDING",
+  "NO RARITY",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "GYM 2",
+  "GYM2"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 55,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "BGS 9",
+   "usd": 81,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 9",
+   "usd": 111,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 6.5",
+   "usd": 25.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 9",
+   "usd": 78,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "Raw",
+   "usd": 60,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 899,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "CGC 10",
+   "usd": 194,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "BGS 9",
+   "usd": 36,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 8",
+   "usd": 50,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8.5",
+   "usd": 49.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8",
+   "usd": 31.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 10",
+   "usd": 113,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 5",
+   "usd": 61,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 69,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 8",
+   "usd": 68,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 8",
+   "usd": 65,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 104,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 114,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 6",
+   "usd": 36,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 7.5",
+   "usd": 28,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "BGS 8",
+   "usd": 95,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 6",
+   "usd": 23,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 3",
+   "usd": 14,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 8",
+   "usd": 55,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "CGC 8",
+   "usd": 57,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "Raw",
+   "usd": 69,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 8",
+   "usd": 50,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "CGC 8.5",
+   "usd": 70,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "CGC 9",
+   "usd": 100,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 8",
+   "usd": 55,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 4",
+   "usd": 18,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "Raw",
+   "usd": 58,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 109,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "CGC 9",
+   "usd": 90,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC 8",
+   "usd": 55,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "CGC 8",
+   "usd": 53,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "CGC 9",
+   "usd": 75,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 9",
+   "usd": 113,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 9",
+   "usd": 58,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "CGC 10",
+   "usd": 200,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2025-09-02",
+   "g": "PSA 6",
+   "usd": 20.5,
+   "v": "eBay (auction, 8 bids)"
+  },
+  {
+   "d": "2025-07-27",
+   "g": "PSA 9",
+   "usd": 41,
+   "v": "eBay (auction, 7 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 1, Leaders' Stadium (1998). PSA labels read '1998 POKEMON JPN GYM' (Gym 2, Challenge from the Darkness, reads '1999 ... JPN GYM 2'). The English Gym Heroes card and the Japanese City Gym Deck (no rarity symbol) printing are different cards.",
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "eBay"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

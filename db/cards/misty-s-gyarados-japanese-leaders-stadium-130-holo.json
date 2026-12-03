@@ -1,0 +1,601 @@
+{
+ "id": "misty-s-gyarados-japanese-leaders-stadium-130-holo",
+ "name": "1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Gyarados #130 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MISTY'S GYARADOS",
+  "GYM",
+  "1998",
+  "HOLO"
+ ],
+ "not": [
+  "HEROES",
+  "CHALLENGE",
+  "DARKNESS",
+  "DECK",
+  "1ST EDITION",
+  "UNLIMITED",
+  "VENDING",
+  "NO RARITY",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "GYM 2",
+  "GYM2"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "CGC 7",
+   "usd": 47,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 92,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "BGS 9",
+   "usd": 200,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 77,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 50,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 1158,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 940,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 98,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 110,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1320,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 169,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 215,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 4",
+   "usd": 50,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "Raw",
+   "usd": 65,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 8",
+   "usd": 130,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "Raw",
+   "usd": 26,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 5",
+   "usd": 41,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "Raw",
+   "usd": 50,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "BGS 9",
+   "usd": 144,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 195,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 236,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "CGC 8",
+   "usd": 45,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "Raw",
+   "usd": 54,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 133,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "BGS 8.5",
+   "usd": 94,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "Raw",
+   "usd": 60,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 1300,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 3",
+   "usd": 51,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "Raw",
+   "usd": 63,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "Raw",
+   "usd": 88,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "Raw",
+   "usd": 55,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 1",
+   "usd": 49,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "CGC 2",
+   "usd": 23,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 9",
+   "usd": 208,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 240,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 222,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "BGS 8",
+   "usd": 61,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "CGC 8.5",
+   "usd": 70,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 9",
+   "usd": 150,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "Raw",
+   "usd": 50,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 4",
+   "usd": 52,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 1336,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 3.5",
+   "usd": 30,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 8",
+   "usd": 72,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 1.5",
+   "usd": 24,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 8.5",
+   "usd": 144,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "Raw",
+   "usd": 76,
+   "v": "Alt (auction) (raw)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 7",
+   "usd": 37,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "CGC 8.5",
+   "usd": 109,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "CGC 8",
+   "usd": 100,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 8",
+   "usd": 118,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 9",
+   "usd": 295,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 1260,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 9",
+   "usd": 150,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 8",
+   "usd": 130,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 9",
+   "usd": 173,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 8.5",
+   "usd": 109,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 10",
+   "usd": 648,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 5.5",
+   "usd": 42,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "SGC 8",
+   "usd": 80,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "Raw",
+   "usd": 35,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 5",
+   "usd": 55,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 258,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 8",
+   "usd": 121,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "Raw",
+   "usd": 58,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "CGC 8.5",
+   "usd": 125,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 9",
+   "usd": 229,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 6",
+   "usd": 50,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 10",
+   "usd": 216,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8",
+   "usd": 103,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8",
+   "usd": 58,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 158,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 140,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "Raw",
+   "usd": 110,
+   "v": "Alt (buy now) (raw)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 176,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "CGC 10",
+   "usd": 700,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 8",
+   "usd": 111,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "Raw",
+   "usd": 86,
+   "v": "Alt (best offer) (raw)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 9",
+   "usd": 310,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 6",
+   "usd": 49.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "PSA 8",
+   "usd": 83,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-09",
+   "g": "PSA 6",
+   "usd": 58,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-23",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-30",
+   "g": "PSA 7",
+   "usd": 29,
+   "v": "eBay (auction, 9 bids)"
+  },
+  {
+   "d": "2025-07-22",
+   "g": "PSA 10",
+   "usd": 426,
+   "v": "eBay (auction, 9 bids)"
+  },
+  {
+   "d": "2025-06-26",
+   "g": "PSA 7",
+   "usd": 36,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-23",
+   "g": "PSA 6",
+   "usd": 37.63,
+   "v": "eBay (auction, 21 bids)"
+  },
+  {
+   "d": "2025-06-16",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (auction, 7 bids)"
+  },
+  {
+   "d": "2024-03-20",
+   "g": "PSA 10",
+   "usd": 149,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 1, Leaders' Stadium (1998). PSA labels read '1998 POKEMON JPN GYM' (Gym 2, Challenge from the Darkness, reads '1999 ... JPN GYM 2'). The English Gym Heroes card and the Japanese City Gym Deck (no rarity symbol) printing are different cards.",
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "Heritage",
+  "eBay"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

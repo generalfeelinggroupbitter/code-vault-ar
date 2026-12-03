@@ -1,0 +1,102 @@
+{
+ "id": "misty-s-tentacruel-japanese-hanada-city-gym-deck-73-holo",
+ "name": "1998 Pokémon Japanese Hanada City Gym Deck Misty's Tentacruel #73 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MISTY'S TENTACRUEL",
+  "HANADA CITY",
+  "DECK",
+  "1998",
+  "HOLO"
+ ],
+ "not": [
+  "HEROES",
+  "CHALLENGE",
+  "DARKNESS",
+  "1ST EDITION",
+  "UNLIMITED",
+  "VENDING",
+  "SIGNED",
+  "AUTO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 8.5",
+   "usd": 60,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 7",
+   "usd": 20,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 8",
+   "usd": 35,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "CGC 8.5",
+   "usd": 51,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "CGC Authentic",
+   "usd": 14,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 5.5",
+   "usd": 12,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 8.5",
+   "usd": 31,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 7.5",
+   "usd": 14,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "CGC 6.5",
+   "usd": 14,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2025-05-17",
+   "g": "PSA 9",
+   "usd": 47,
+   "v": "eBay (fixed price, 2 sold, avg)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Hanada City Gym Deck (1998) version: no rarity symbol, label reads 'HANADA CITY GYM DECK'. The Leaders' Stadium booster printing is a different card. Sales from Alt's deck listing, eBay and Fanatics; checked 2026-12-04.",
+ "sources": [
+  "Alt",
+  "eBay"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

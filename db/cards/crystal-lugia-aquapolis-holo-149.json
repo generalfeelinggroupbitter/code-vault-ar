@@ -4,8 +4,7 @@
  "game": "pokemon",
  "match": [
   "LUGIA",
-  "AQUAPOLIS",
-  "CRYSTAL"
+  "AQUAPOLIS"
  ],
  "not": [
   "JAPANESE",
@@ -21,10 +20,60 @@
   "BOX TOPPER",
   "REVERSE",
   "TEST PRINT",
-  "TEST PRINTS"
+  "TEST PRINTS",
+  "CELEBRATION",
+  "CLASSIC COLLECTION",
+  "30TH",
+  "CELEBRATION",
+  "CLASSIC COLLECTION",
+  "30TH"
  ],
- "certs": {},
+ "certs": {
+  "107740462": "PSA 1"
+ },
  "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 11500,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 1.5",
+   "usd": 3600,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 5",
+   "usd": 4650,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 1",
+   "usd": 2426,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 7",
+   "usd": 7200,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 12000,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 2.5",
+   "usd": 1999,
+   "v": "Fanatics (buy now)"
+  },
   {
    "d": "2026-11-30",
    "g": "PSA 6",
@@ -33,20 +82,694 @@
   },
   {
    "d": "2026-11-30",
+   "g": "CGC 1.5",
+   "usd": 1740,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
    "g": "PSA 8",
    "usd": 9600,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 16322,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 4",
+   "usd": 4250,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 22570,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 19900,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 10000,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 2",
+   "usd": 2095,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 25200,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 3",
+   "usd": 3350,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 7",
+   "usd": 12500,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 1",
+   "usd": 2100,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 2.5",
+   "usd": 1680,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 1",
+   "usd": 2181,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 7",
+   "usd": 8400,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 1",
+   "usd": 3200,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 5",
+   "usd": 5250,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 2",
+   "usd": 2650,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 7",
+   "usd": 8900,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 10500,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 15100,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 6",
+   "usd": 7600,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 8",
+   "usd": 13800,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 9",
+   "usd": 24263,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 7",
+   "usd": 9600,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 32600,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 3",
+   "usd": 3574,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 240000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 4",
+   "usd": 2220,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 8.5",
+   "usd": 13800,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "BGS 9",
+   "usd": 12600,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "BGS 8",
+   "usd": 8100,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "BGS 8.5",
+   "usd": 13499,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 1.5",
+   "usd": 1830,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 5",
+   "usd": 5250,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 6",
+   "usd": 7800,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 32000,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 3",
+   "usd": 2800,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 1",
+   "usd": 2608,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 7",
+   "usd": 9200,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 6",
+   "usd": 9000,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 7",
+   "usd": 12600,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 5",
+   "usd": 6100,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 9",
+   "usd": 10800,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 5",
+   "usd": 4450,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 2",
+   "usd": 3500,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 3",
+   "usd": 4551,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 6",
+   "usd": 7500,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 8.5",
+   "usd": 37500,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 240000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 4",
+   "usd": 4650,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 6",
+   "usd": 7800,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 6",
+   "usd": 7500,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 228124,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 8.5",
+   "usd": 20400,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 3",
+   "usd": 4000,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "BGS 9.5",
+   "usd": 32400,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 3",
+   "usd": 3480,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 317200,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 2",
+   "usd": 3750,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8.5",
+   "usd": 20000,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 421589,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 4",
+   "usd": 5600,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 2",
+   "usd": 2700,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 1",
+   "usd": 2750,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 3",
+   "usd": 3480,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 360000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "BGS 9.5",
+   "usd": 43200,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 4",
+   "usd": 4800,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 2",
+   "usd": 3120,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 1",
+   "usd": 2849,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 336000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8.5",
+   "usd": 33600,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8.5",
+   "usd": 29354,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 4",
+   "usd": 5999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 360000,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 4",
+   "usd": 4250,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 4",
+   "usd": 5500,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "CGC 8",
+   "usd": 9900,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "BGS 6.5",
+   "usd": 4800,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "PSA 1.5",
+   "usd": 3429,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-08-25",
+   "g": "PSA 10",
+   "usd": 148511,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-08-24",
+   "g": "PSA 10",
+   "usd": 132000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 5",
+   "usd": 5349,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 10",
+   "usd": 120000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-04",
+   "g": "PSA 5",
+   "usd": 5300,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-08",
+   "g": "CGC 10",
+   "usd": 27000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 2",
+   "usd": 2010,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-22",
+   "g": "CGC 5",
+   "usd": 3700,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-05-22",
+   "g": "BGS 9.5",
+   "usd": 19800,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "Raw",
+   "usd": 2999.99,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 10",
+   "usd": 72000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-20",
+   "g": "PSA 10",
+   "usd": 78000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-20",
+   "g": "CGC Authentic",
+   "usd": 3000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "BGS 9.5",
+   "usd": 18000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "CGC 10",
+   "usd": 27000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "BGS 8",
+   "usd": 3480,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-01-19",
+   "g": "BGS 8.5",
+   "usd": 4920,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-11-17",
+   "g": "CGC 6",
+   "usd": 2520,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-11-10",
+   "g": "BGS 9.5",
+   "usd": 11100,
+   "v": "Fanatics (auction) MBA slab"
+  },
+  {
+   "d": "2025-11-07",
+   "g": "CGC 9",
+   "usd": 5000,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2025-11-03",
+   "g": "BGS 8.5",
+   "usd": 4920,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-10-13",
+   "g": "PSA 10",
+   "usd": 36000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-09-20",
+   "g": "PSA 7.5",
+   "usd": 4050,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-06",
+   "g": "CGC 9",
+   "usd": 5700,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2025-08-18",
+   "g": "BGS 8",
+   "usd": 3240,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-08-11",
+   "g": "BGS 9",
+   "usd": 6300,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 10",
+   "usd": 21960,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-07-14",
+   "g": "PSA 10",
+   "usd": 24600,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-06-22",
+   "g": "PSA 8.5",
+   "usd": 5000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-02",
+   "g": "CGC 9.5",
+   "usd": 4680,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 8125,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
- "note": "Crystal card. Regular holo. The reverse-holo version is a different card.",
+ "note": "Crystal Lugia, the Aquapolis secret rare (149/147). PSA labels it '2003 POKEMON AQUAPOLIS #149 LUGIA-HOLO' (no 'Crystal'). Not the 2026 30th Celebration Classic Collection reprint (also #149, sells for a few hundred dollars) or the Italian/Japanese prints. Prices rose steeply through 2026 (PSA 10 $24.6k Jul 2025 to $240-360k Oct-Nov 2026; PSA 9 ~$7k to $20-34k). A $148 'raw' row on Alt was left out as a likely reprint mislabel. Pop from the Alt item page, 4 Dec 2026. Alt copies of Fanatics sales (dated a day earlier) were merged into the Fanatics row; the 120-sale cap kept every PSA 10 and the newest of each grade.",
  "sources": [
+  "Alt",
+  "eBay (3-year)",
+  "Goldin",
+  "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
- "why": "set",
+ "asOf": "2026-12-04",
+ "why": "scan",
  "lang": "en",
  "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
   "Fanatics"
  ],
  "story": [
@@ -68,5 +791,36 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
   "why": "Cosmos was the default holo pattern from Base Set 2 until Black & White, covering the e-Card and Legendary Collection holo rares."
- }
+ },
+ "nonHolo": false,
+ "pop": [
+  [
+   "PSA 10",
+   137
+  ],
+  [
+   "PSA 9",
+   536
+  ],
+  [
+   "PSA 8.5",
+   35
+  ],
+  [
+   "PSA 8",
+   476
+  ],
+  [
+   "BGS 9.5",
+   49
+  ],
+  [
+   "BGS 9",
+   147
+  ],
+  [
+   "CGC 10",
+   27
+  ]
+ ]
 }

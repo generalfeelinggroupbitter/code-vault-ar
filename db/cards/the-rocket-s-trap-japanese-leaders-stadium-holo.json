@@ -1,0 +1,330 @@
+{
+ "id": "the-rocket-s-trap-japanese-leaders-stadium-holo",
+ "name": "1998 Pokémon Japanese Leaders' Stadium (Gym 1) The Rocket's Trap Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "THE ROCKET'S TRAP",
+  "GYM",
+  "1998",
+  "HOLO"
+ ],
+ "not": [
+  "HEROES",
+  "CHALLENGE",
+  "DARKNESS",
+  "DECK",
+  "1ST EDITION",
+  "UNLIMITED",
+  "VENDING",
+  "NO RARITY",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "GYM 2",
+  "GYM2"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 33,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7.5",
+   "usd": 21,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7",
+   "usd": 13,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 7",
+   "usd": 14,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 9",
+   "usd": 63,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 9",
+   "usd": 31,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 7.5",
+   "usd": 12,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "CGC 10",
+   "usd": 109,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "CGC 7.5",
+   "usd": 19,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 719,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7.5",
+   "usd": 11,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 7.5",
+   "usd": 20,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 54,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 9",
+   "usd": 120,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 372,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 7",
+   "usd": 19,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "BGS 9",
+   "usd": 50,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8.5",
+   "usd": 30,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 7",
+   "usd": 17,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 6",
+   "usd": 35,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "CGC 4",
+   "usd": 20,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 5",
+   "usd": 14,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 7",
+   "usd": 35,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC Pristine 10",
+   "usd": 630,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 22,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 7",
+   "usd": 30,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "CGC 10",
+   "usd": 115,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "BGS 8",
+   "usd": 60,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 6",
+   "usd": 30,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "PSA 9",
+   "usd": 45,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 7",
+   "usd": 12,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "CGC 9",
+   "usd": 47,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "PSA 9",
+   "usd": 37,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 9",
+   "usd": 44,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2025-11-23",
+   "g": "PSA 9",
+   "usd": 70.21,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-31",
+   "g": "PSA 6",
+   "usd": 12.5,
+   "v": "eBay (auction, 11 bids)"
+  },
+  {
+   "d": "2025-07-30",
+   "g": "PSA 10",
+   "usd": 138.29,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2025-07-04",
+   "g": "PSA 9",
+   "usd": 28,
+   "v": "eBay (auction, 17 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Gym booster 1, Leaders' Stadium (1998). PSA labels read '1998 POKEMON JPN GYM' (Gym 2, Challenge from the Darkness, reads '1999 ... JPN GYM 2'). The English Gym Heroes card and the Japanese City Gym Deck (no rarity symbol) printing are different cards.",
+ "sources": [
+  "Alt",
+  "Fanatics",
+  "eBay"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

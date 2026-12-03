@@ -169,8 +169,10 @@
    "set": "Japanese Leaders' Stadium (Gym 1)",
    "year": 1998,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 20
   },
   {
    "set": "Japanese Challenge from the Darkness (Gym 2)",
