@@ -325,6 +325,14 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .room .ravatar.dance .char { animation: boogie .3s steps(2) infinite alternate; } @keyframes boogie { from { transform: translateY(0) rotate(-8deg); } to { transform: translateY(-6px) rotate(8deg); } }
 .room .note { position: absolute; z-index: 3; color: #fff; font: 400 12px "Press Start 2P", monospace; text-shadow: 2px 2px 0 #000; pointer-events: none; opacity: 0; animation: floatup 1.4s steps(7) forwards; }
 @keyframes floatup { 0% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-40px); } }
+.room .deco { position: absolute; width: 30px; height: 30px; transform: translate(-50%, -50%); image-rendering: pixelated; pointer-events: none; z-index: 0; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
+.deco.flick { animation: flick .45s steps(2) infinite; } @keyframes flick { 50% { transform: translate(-50%, -58%) scale(1.08, 1.22); opacity: .85; } }
+.deco.bob { animation: bob 1.4s steps(4) infinite; } @keyframes bob { 50% { transform: translate(-50%, -80%); opacity: .6; } }
+.deco.sway { animation: sway 1.6s steps(3) infinite alternate; } @keyframes sway { from { transform: translate(-50%, -50%) rotate(-7deg); } to { transform: translate(-50%, -50%) rotate(7deg); } }
+.deco.zap { animation: zap 1.2s steps(1) infinite; } @keyframes zap { 0%, 60% { opacity: 1; } 61%, 70% { opacity: 0; } 71%, 80% { opacity: 1; } 81%, 100% { opacity: .2; } }
+.deco.float { animation: floaty 2s steps(5) infinite alternate; } @keyframes floaty { to { transform: translate(-50%, -75%); } }
+.deco.twinkle { animation: twinkle2 1.3s steps(3) infinite; } @keyframes twinkle2 { 50% { opacity: .35; transform: translate(-50%, -50%) scale(.8); } }
+.deco.wobble { animation: wobble 2.2s steps(2) infinite; } @keyframes wobble { 50% { transform: translate(-50%, -54%); } }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -747,13 +755,50 @@ function gymTex(id) {
   const url = pxTex(W, H, (x) => {
     for (let j = 0; j < H; j += 8) for (let i = 0; i < W; i += 8) { x.fillStyle = ((i + j) / 8) % 2 ? a : b; x.fillRect(i, j, 8, 8); x.fillStyle = "rgba(0,0,0,.18)"; x.fillRect(i, j + 7, 8, 1); }
     x.fillStyle = edge; x.fillRect(0, 0, W, 4); x.fillRect(0, H - 4, W, 4); x.fillRect(0, 0, 4, H); x.fillRect(W - 4, 0, 4, H);
-    x.fillStyle = line; x.fillRect(10, 10, W - 20, 1); x.fillRect(10, H - 11, W - 20, 1); x.fillRect(10, 10, 1, H - 20); x.fillRect(W - 11, 10, 1, H - 20); x.fillRect(10, H / 2, W - 20, 1);
+    terrain(x, id, 4, 4, 17, H - 8); terrain(x, id, W - 21, 4, 17, H - 8);   // the gym's element along both sides
+    x.fillStyle = edge; x.fillRect(21, 4, 1, H - 8); x.fillRect(W - 22, 4, 1, H - 8);
+    x.fillStyle = line; x.fillRect(26, 10, W - 52, 1); x.fillRect(26, H - 11, W - 52, 1); x.fillRect(26, 10, 1, H - 20); x.fillRect(W - 27, 10, 1, H - 20); x.fillRect(26, H / 2, W - 52, 1);
     for (let t = 0; t < 360; t += 4) { const r = t * Math.PI / 180; x.fillRect(Math.round(W / 2 + Math.cos(r) * 16), Math.round(H / 2 + Math.sin(r) * 16), 1, 1); }
     const em = g[4], s = 2, ox = W / 2 - 7, oy = H / 2 - 7;
     em.forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = ch === "#" ? c1 : c2; x.fillRect(ox + i * s, oy + j * s, s, s); }));
-    [[14, 14], [W - 21, 14], [14, H - 21], [W - 21, H - 21]].forEach(([px, py]) => em.forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = ch === "#" ? c1 : c2; x.globalAlpha = .55; x.fillRect(px + i, py + j, 1, 1); x.globalAlpha = 1; })));
+    [[30, 14], [W - 37, 14], [30, H - 21], [W - 37, H - 21]].forEach(([px, py]) => em.forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = ch === "#" ? c1 : c2; x.globalAlpha = .55; x.fillRect(px + i, py + j, 1, 1); x.globalAlpha = 1; })));
   });
   const out = { url, edge, line, c1 }; GYMTEX.set(id, out); return out;
+}
+function terrain(x, id, X, Y, w, h) {   // pixel scenery for the sides of each gym
+  let seed = id.length * 977 + X; const r = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const P = { fire: ["#c2260b", "#ff5a1f", "#ff8a1f", "#ffd23f", "#3a0e06"], water: ["#1660b0", "#1f7fd1", "#3fb6ff", "#9fe3ff", "#0b2347"],
+    grass: ["#1f5a1c", "#2f7a2a", "#4fae3a", "#ff6fae", "#ffd23f"], electric: ["#2b2d33", "#3a3d45", "#ffd23f", "#111111", "#fff6a0"],
+    psychic: ["#3d1856", "#52206f", "#ff6fd8", "#c792ff", "#ffffff"], ice: ["#cfe9f7", "#e6f6ff", "#ffffff", "#9fd3ee", "#7fb7d8"],
+    rock: ["#5a4a33", "#6b5a3e", "#8a7553", "#a8936b", "#2e2618"], dark: ["#15111f", "#1e1830", "#2a2142", "#7b5cff", "#a99cd6"] }[id] || [];
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    const px = X + i, py = Y + j, n = r(); let c;
+    if (id === "fire") c = (j + Math.round(Math.sin((i + j) / 3) * 2)) % 6 < 2 ? P[2] : n < .12 ? P[3] : n < .55 ? P[1] : P[0];
+    else if (id === "water") c = (j + Math.round(Math.sin(i / 2) * 1.5)) % 5 === 0 ? P[3] : n < .1 ? P[2] : (j % 10 < 5 ? P[1] : P[0]);
+    else if (id === "grass") c = n < .03 ? P[3] : n < .05 ? P[4] : n < .45 ? P[2] : n < .8 ? P[1] : P[0];
+    else if (id === "electric") c = (i + j) % 8 < 2 && (i === 0 || i === w - 1 || j % 24 < 3) ? P[2] : n < .04 ? P[4] : (i % 6 === 0 || j % 12 === 0 ? P[3] : n < .5 ? P[1] : P[0]);
+    else if (id === "psychic") c = n < .05 ? P[2] : n < .08 ? P[3] : n < .09 ? P[4] : (((i >> 2) + (j >> 2)) % 2 ? P[1] : P[0]);
+    else if (id === "ice") c = n < .06 ? P[3] : n < .1 ? P[4] : n < .5 ? P[1] : n < .62 ? P[2] : P[0];
+    else if (id === "rock") { const bx = (i + (j >> 3) * 3) % 8, by = j % 8; c = bx === 0 || by === 0 ? P[4] : n < .2 ? P[3] : n < .6 ? P[2] : P[1]; }
+    else c = n < .02 ? P[3] : n < .05 ? P[4] : n < .5 ? P[1] : n < .8 ? P[0] : P[2];
+    x.fillStyle = c; x.fillRect(px, py, 1, 1);
+  }
+}
+const SPR = {   // little animated things on the sides of each gym (8x8 pixel sprites)
+  fire: [["...a....", "...aa...", "..aba...", "..abba..", ".abccba.", ".abccba.", "..bccb..", "...bb..."], ["#ff5a1f", "#ffb347", "#fff2a0"], "flick"],
+  water: [["........", "..aaa...", ".abbba..", ".abcba..", ".abbba..", "..aaa...", "........", "........"], ["#9fe3ff", "#3fb6ff", "#ffffff"], "bob"],
+  grass: [["..a..a..", ".aba.ba.", ".abbaba.", "aabbbbaa", ".abbbba.", "..abba..", "...cc...", "...cc..."], ["#1f5a1c", "#5fcf3f", "#6b4423"], "sway"],
+  electric: [["....aa..", "...aa...", "..aa....", ".aaaaa..", "...aa...", "..aa....", ".aa.....", "........"], ["#ffd23f", "#fff", "#fff"], "zap"],
+  psychic: [["..aaaa..", ".abbbba.", "abbccbba", "abccccba", "abbccbba", ".abbbba.", "..aaaa..", "........"], ["#7b2fa0", "#ff6fd8", "#ffffff"], "float"],
+  ice: [["...a....", ".a.a.a..", "..aba...", "aabcbaa.", "..aba...", ".a.a.a..", "...a....", "........"], ["#9fe3ff", "#e6fbff", "#ffffff"], "twinkle"],
+  rock: [["........", "..aaa...", ".abbba..", "abbcbbaa", "abbbbcba", ".abbbba.", "........", "........"], ["#2e2618", "#8a7553", "#c9b48a"], "wobble"],
+  dark: [["..aaa...", ".abbba..", ".acbcb..", ".abbba..", ".abbba..", ".a.a.a..", "........", "........"], ["#7b5cff", "#d9cfff", "#15111f"], "float"],
+};
+const SPRURL = new Map();
+function sprite(id) {
+  if (SPRURL.has(id)) return SPRURL.get(id); const d = SPR[id] || SPR.fire;
+  const u = pxTex(8, 8, (x) => d[0].forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = d[1]["abc".indexOf(ch)]; x.fillRect(i, j, 1, 1); })));
+  SPRURL.set(id, u); return u;
 }
 const gymFor = (key) => { let h = 0; for (const ch of String(key || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return GYMS[h % GYMS.length][0]; };
 const myGym = () => store.get("gym", "fire");
@@ -810,25 +855,29 @@ function renderHomeRoom(main, host) {   // Code Base: your bases and clubs, with
 function roomView(main, people, canWalk, wallSlabs, gym) {
   const G = gymTex(gym || myGym()), room = el("div", "room gymroom"), floor = el("div", "rfloor");
   room.style.setProperty("--edge", G.c1); floor.style.backgroundImage = `url(${G.url})`; room.append(floor); main.append(room);
+  const gid = gym || myGym(), anim = (SPR[gid] || SPR.fire)[2];
+  [[12, 14], [11, 38], [13, 62], [11, 86], [88, 14], [89, 38], [87, 62], [89, 86]].forEach(([dx, dy], k) => {
+    const d = el("img", "deco " + anim); d.src = sprite(gid); d.alt = ""; d.style.left = dx + "%"; d.style.top = dy + "%"; d.style.animationDelay = (k * 0.37 % 1.6) + "s"; floor.append(d);
+  });
   // avatars
   const spots = new Map(), place = (a, x, y) => { a.style.left = x + "%"; a.style.top = y + "%"; spots.set(a, [x, y]); };
   const avs = people.map((p, i) => {
-    const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = pixChar(lookFor(p), 66); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
+    const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = pixChar(lookFor(p), 56); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
     a.addEventListener("click", (e) => { e.stopPropagation(); if (p.self) { dressUp(); return; } peek(p, a); });
-    const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, 18 + col * 32 + (rowN % 2) * 14, 28 + rowN * 26 + (col % 2) * 8); floor.append(a); return { a, p };
+    const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, 33 + col * 17 + (rowN % 2) * 8, 24 + rowN * 30 + (col % 2) * 12); floor.append(a); return { a, p };
   });
   const meAv = (avs.find((x) => x.p.self) || {}).a;
-  const nearby = (a) => { const [x, y] = spots.get(a); return [Math.max(6, Math.min(94, x + (x > 50 ? -12 : 12))), y]; };
+  const nearby = (a) => { const [x, y] = spots.get(a); return [Math.max(30, Math.min(70, x + (x > 50 ? -12 : 12))), y]; };
   function walkTo(a, x, y) { if (!a) return; const [x0] = spots.get(a); a.classList.toggle("left", x < x0); a.classList.add("walk"); place(a, x, y); clearTimeout(a._w); a._w = setTimeout(() => a.classList.remove("walk"), 650); }
   floor.addEventListener("click", () => (card.hidden = true));
   // other members wander now and then
   clearInterval(roomTimer);
   roomTimer = setInterval(() => { if (!room.isConnected) { clearInterval(roomTimer); return; } const o = avs.filter((x) => !x.p.self); if (!o.length) return; const w = o[Math.floor(Math.random() * o.length)];
-    const [x, y] = spots.get(w.a); walkTo(w.a, Math.max(6, Math.min(94, x + (Math.random() - 0.5) * 30)), Math.max(8, Math.min(92, y + (Math.random() - 0.5) * 24))); }, 2600);
+    const [x, y] = spots.get(w.a); walkTo(w.a, Math.max(30, Math.min(70, x + (Math.random() - 0.5) * 24)), Math.max(8, Math.min(92, y + (Math.random() - 0.5) * 24))); }, 2600);
   // tap someone: view their vault, message them, or dance together
   const card = el("div", "rpeek px"); card.hidden = true; main.append(card);
   function dance(a) {
-    if (!meAv) return; const [x, y] = spots.get(a), mx = Math.max(6, Math.min(94, x + (x > 50 ? -14 : 14)));
+    if (!meAv) return; const [x, y] = spots.get(a), mx = Math.max(30, Math.min(70, x + (x > 50 ? -14 : 14)));
     walkTo(meAv, mx, y); meAv.classList.toggle("left", mx > x); a.classList.toggle("left", x > mx);
     setTimeout(() => { [meAv, a].forEach((v) => v.classList.add("dance")); for (let i = 0; i < 6; i++) { const n = el("span", "note", ["♪", "♫", "★"][i % 3]); n.style.left = (Math.min(mx, x) + Math.abs(mx - x) / 2 + (Math.random() - 0.5) * 20) + "%"; n.style.top = (y - 14) + "%"; n.style.animationDelay = i * 0.25 + "s"; floor.append(n); setTimeout(() => n.remove(), 2600); }
       setTimeout(() => [meAv, a].forEach((v) => v.classList.remove("dance")), 3000); }, 650);
