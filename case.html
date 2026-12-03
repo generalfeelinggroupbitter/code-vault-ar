@@ -763,7 +763,10 @@ body.noinfo #info { display: none !important; }
 
 .brand h1, :root[data-scene="white"] .brand h1, :root[data-scene="black"] .brand h1 { font: 900 46px/1 "Poppins", sans-serif !important; letter-spacing: -.045em !important; color: #e80012 !important; -webkit-text-fill-color: #e80012 !important; background: none !important; filter: none !important; text-shadow: none !important; }
 .holdtop { box-shadow: 0 2px 6px rgba(232,0,18,.25) !important; }
-html, body { height: 100% !important; } html { overflow: hidden; }   /* the page never scrolls: on iPhone a scrolled page gets the system blur along the top */
+html, body { height: 100% !important; } html { overflow: hidden; }
+:root { --topdrop: 26px; }   /* owner's pick: the whole top sits a little lower, clear of the hazy strip under the island */
+.top { padding-top: calc(env(safe-area-inset-top, 0px) + var(--topdrop)) !important; height: calc(56px + env(safe-area-inset-top, 0px) + var(--topdrop)) !important; }
+.room { height: calc(100% - 56px - env(safe-area-inset-top, 0px) - var(--topdrop)); }   /* the page never scrolls: on iPhone a scrolled page gets the system blur along the top */
 
 body { height: 100svh; height: 100dvh; overflow: hidden; }
 .tabbar { bottom: 0 !important; }
@@ -3791,7 +3794,7 @@ if (!VISIT) (async () => {
   var b = (new URLSearchParams(location.search).get("back") || "").replace(/[^a-z0-9_\/#-]/gi, ""); if (!b) return;
   var x = document.createElement("button"); x.type = "button"; x.className = "backroom"; x.setAttribute("aria-label", "Back to the room"); x.textContent = "✕";
   x.onclick = function () { location.replace("hub.html#" + b); };
-  var st = document.createElement("style"); st.textContent = ".backroom{position:fixed;z-index:60;top:calc(env(safe-area-inset-top) + 64px);left:14px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(17,17,17,.82);color:#fff;font:800 15px Poppins,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}";
+  var st = document.createElement("style"); st.textContent = ".backroom{position:fixed;z-index:60;top:calc(env(safe-area-inset-top) + 90px);left:14px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(17,17,17,.82);color:#fff;font:800 15px Poppins,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}";
   document.head.append(st); document.addEventListener("DOMContentLoaded", function () { document.body.append(x); }); if (document.body) document.body.append(x);
 })();</script>
 <script>(function () { var m; try { m = sessionStorage.getItem("cv.camMsg"); sessionStorage.removeItem("cv.camMsg"); } catch (e) {} if (!m) return;   /* back from a camera that didn't open: say why, briefly */
