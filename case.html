@@ -3383,6 +3383,11 @@ async function dbSync() {
       if (!c) {   // a friend's slab we haven't researched yet: send it to the Miner's queue so its comps arrive after the next run
         if (window.__visitor && nameOf[cert] && !(CV_INFO[cert] || {}).queued) { CV_INFO[cert].queued = 1; const d = CV_INFO[cert];
           fetch("https://codevault-scans.generalfeelinggroup.workers.dev/scan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key: "cert:" + cert, name: nameOf[cert].slice(0, 160), grader: d.grader, grade: d.grade, cert, from: "friend" }) }).catch(() => {}); }
+        const d0 = CV_INFO[cert]; if (nameOf[cert] && !(d0.sales && d0.sales.length) && !d0.webTried) {   // and a quick web estimate right now (verified comps replace it after the Miner's run)
+          d0.webTried = 1; const q = new URLSearchParams({ key: "cert:" + cert, name: nameOf[cert].slice(0, 160), grader: d0.grader || "", grade: d0.grade || "", cert, year: "", num: "" });
+          (async () => { for (let i = 0; i < 10; i++) { let r = null; try { r = await (await fetch("https://codevault-scans.generalfeelinggroup.workers.dev/check?" + q)).json(); } catch (e) {}
+            if (r && r.sales && r.sales.length) { d0.sales = r.sales; d0.source = "Quick web check (estimate)"; d0.estimate = true; d0.note = "Estimate from a quick web search. The Miner verifies this card at its next run."; cvFor = null; return; }
+            if (r && r.pending) { await new Promise((ok) => setTimeout(ok, 12000)); continue; } return; } })(); }
         return; }
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json(), d = CV_INFO[cert];
         if (j.sales && j.sales.length) d.sales = j.sales.filter((x) => !/listing|asking/i.test(x.v || ""));   // sold prices only, never listings if (j.pop && j.pop.length) d.pop = j.pop; if (j.story && j.story.length) d.story = j.story; if (j.live) { d.live = j.live; d.liveAsOf = j.liveAsOf; }

@@ -1663,7 +1663,7 @@ async function scanResearch(L) {
       || Object.values(j).find((x) => x.match && x.grade && x.grade.toUpperCase() === g && x.match.every((w) => t.includes(w))) || null; } catch (e) { return null; }   // checked by hand: matched by card words + grade when the cert is misread
 }
 function applyResearch(s, r) {
-  const d = s.info; d.pending = false;
+  const d = s.info; d.pending = false; d.estimate = false;
   ["sales", "pop", "popHigher", "popAsOf", "market", "live", "liveAsOf", "story", "note"].forEach((k) => { if (r[k] != null && !(Array.isArray(r[k]) && !r[k].length && d[k] && d[k].length)) d[k] = r[k]; });
   if (r.sales && r.sales.length) d.sales = r.sales.slice();   // comps checked by hand replace what the automatic search guessed; mixing the two let wrong sales through
   d.source = r.source || "Alt · eBay · Goldin · Fanatics · Heritage"; d.asOf = r.asOf || d.asOf; d.verified = r.verified || d.verified || "";
@@ -1708,7 +1708,7 @@ function chkDone(text, ok) {
   $("chkT").textContent = (ok === false ? "✕ " : "✓ ") + text;
   chkHide = setTimeout(() => { c.classList.add("out"); setTimeout(() => { c.hidden = true; c.className = "chk"; }, 450); }, 5000);
 }
-const PAID_WEB_CHECK = false;   // the paid web search guessed wrong (it mixed up versions of a card) and cost credits; comps now come only from the signed-in check
+const PAID_WEB_CHECK = true;   // owner's pick (3 Dec): comps straight away from a quick web check, shown as an estimate until the Miner verifies them   // the paid web search guessed wrong (it mixed up versions of a card) and cost credits; comps now come only from the signed-in check
 async function claudeCheck(s, L) {
   if (!SCAN_INBOX) return;
   if (!PAID_WEB_CHECK) { s.info.pending = true; s.info.note = "New card. Your signed-in Alt, eBay (3 years), Goldin, Heritage and Fanatics are checked at the next comps run (tonight at 2:41 am, or ask Claude to check it now) and saved to your database; from then on its comps show at once."; histSave(s); chkDone("New card · added to tonight's check"); if (infoFor === s.id) { buildCallouts(); drawDetail(); } return; }
@@ -2236,6 +2236,22 @@ setPointers(coOn, true);
 $("infoBtn").addEventListener("click", () => setPointers(!coOn));
 // Find a newly added slab in the public sales database by its name, so its value and sales fill in automatically
 let cvIndex = null;
+async function webEstimate(s, found) {   // comps in seconds from a quick web search, marked as an estimate until the Miner's verified ones replace them
+  if (!SCAN_INBOX || !PAID_WEB_CHECK || !s.name) return false;
+  const key = found.cert ? "cert:" + found.cert : "card:" + String(s.name).toLowerCase().replace(/[^a-z0-9]+/g, "-") + ":" + ((found.grader || "") + "-" + (found.grade || "")).toLowerCase();
+  const q = new URLSearchParams({ key, name: s.name, grader: found.grader || "", grade: found.grade || "", cert: found.cert || "", year: "", num: "" });
+  for (let i = 0; i < 10; i++) {
+    let r = null; try { r = await (await fetch(SCAN_INBOX + "/check?" + q)).json(); } catch (e) {}
+    if (r && r.sales && r.sales.length) {
+      applyResearch(s, { ...r, name: s.name, source: "Quick web check (estimate)", verified: "" });
+      s.info.estimate = true; s.info.pending = true; s.info.note = "Estimate from a quick web search (each sale links to its listing). The Miner checks this card on every site at its next run, and its verified comps replace these.";
+      try { await store.put(s); } catch (e) {} if (infoFor === s.id) renderInfo(s); return true;
+    }
+    if (r && r.pending) { await new Promise((res) => setTimeout(res, 12000)); continue; }
+    return false;
+  }
+  return false;
+}
 async function autoResearch(s) {
   const gm = String(s.name).match(/\b(PSA|CGC|BGS|SGC|TAG|ACE)\s*(pristine\s*)?(10|[1-9](\.5)?|authentic)\b/i), had = s.info || {};
   const found = { ...had, grader: had.grader || (gm ? gm[1].toUpperCase() : ""), grade: had.grade || (gm ? (gm[2] ? "Pristine " : "") + gm[3].replace(/^a/, "A") : ""), cert: s.cert || had.cert || "", pop: had.pop || [], sales: had.sales || [] };
@@ -2245,6 +2261,7 @@ async function autoResearch(s) {
     // not in the database yet: tell the Miner, so its next run checks this card on every site
     if (!s.sentToMiner) { const note = { key: found.cert ? "cert:" + found.cert : "card:" + String(s.name).toLowerCase().replace(/[^a-z0-9]+/g, "-") + ":" + (found.grader + "-" + found.grade).toLowerCase(), name: s.name, grader: found.grader, grade: found.grade, cert: found.cert, from: "vault" };
       try { await fetch(SCAN_INBOX + "/scan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(note) }); s.sentToMiner = Date.now(); s.info = { ...found, pending: true }; await store.put(s); } catch (e) {} }
+    if (!(s.info && s.info.estimate) && !s.webChecked) { s.webChecked = Date.now(); webEstimate(s, found).catch(() => {}); }   // and an estimate right now
   } catch (e) {}
   try {
     if (!cvIndex) { const j = await (await fetch("https://cardvolume.com/api/v1/cards.json")).json(); cvIndex = Array.isArray(j) ? j : j.cards || j.items || j.data || []; }
@@ -2253,7 +2270,7 @@ async function autoResearch(s) {
     for (const c of cvIndex) { const t = words((c.title || "") + " " + (c.name || "") + " " + (c.set || "")); const hit = q.filter((w) => t.includes(w)).length / Math.max(1, q.length); if (hit > score) { score = hit; best = c; } }
     if (best && score >= 0.6) { found.cv = String(best.id).replace(/\//g, "--"); found.source = "CardVolume"; }
   } catch (e) { /* offline or blocked: keep what the name tells us */ }
-  s.info = found; try { await store.put(s); } catch (e) {}
+  s.info = s.info && s.info.estimate ? { ...found, ...s.info } : found; try { await store.put(s); } catch (e) {}   // keep an estimate that already came in
   if (infoFor === s.id) renderInfo(s);
   return !!found.cv;
 }
