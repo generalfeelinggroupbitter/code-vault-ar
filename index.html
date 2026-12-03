@@ -2099,6 +2099,9 @@ async function autoResearch(s) {
   try {   // the verified comps database first: instant, and checked
     const L = { ...parseLabel(""), grader: found.grader, grade: found.grade, cert: found.cert, name: String(s.name).toUpperCase(), text: String(s.name).toUpperCase(), full: s.name };
     const r = await dbFind(L); if (r) { s.info = found; applyResearch(s, r); try { await store.put(s); } catch (e) {} return true; }
+    // not in the database yet: tell the Miner, so its next run checks this card on every site
+    if (!s.sentToMiner) { const note = { key: found.cert ? "cert:" + found.cert : "card:" + String(s.name).toLowerCase().replace(/[^a-z0-9]+/g, "-") + ":" + (found.grader + "-" + found.grade).toLowerCase(), name: s.name, grader: found.grader, grade: found.grade, cert: found.cert, from: "vault" };
+      try { await fetch(SCAN_INBOX + "/scan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(note) }); s.sentToMiner = Date.now(); s.info = { ...found, pending: true }; await store.put(s); } catch (e) {} }
   } catch (e) {}
   try {
     if (!cvIndex) { const j = await (await fetch("https://cardvolume.com/api/v1/cards.json")).json(); cvIndex = Array.isArray(j) ? j : j.cards || j.items || j.data || []; }
@@ -2116,6 +2119,7 @@ $("slabsBtn").addEventListener("click", () => openVault(false));
 $("scrim").addEventListener("click", closeSheets);
 (async () => {
   if (!VISITOR) try { const mine = await store.all(); mine.sort((a, b) => a.created - b.created); slabs = [...BUILTIN, ...mine]; } catch (e) { /* private mode: built-in only */ }
+  if (!VISITOR) slabs.filter((x) => !x.builtin && !x.sentToMiner && !(x.info && x.info.verified)).forEach((x) => autoResearch(x).catch(() => {}));   // slabs added before this: look them up, or send them to the Miner
   let last = null; try { last = new URLSearchParams(location.search).get("slab") || (VISITOR ? null : localStorage.getItem("cvar.current")); } catch (e) {}
   selectSlab(slabs.some((s) => s.id === last) ? last : BUILTIN[0].id);
   if (VISITOR) {   // someone's vault: say whose it is, and open the slab they picked
