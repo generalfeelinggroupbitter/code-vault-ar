@@ -511,7 +511,7 @@ function setMyPhoto() {   // Feature a slab: one slab from your vault hangs in t
   const me = myProfile(), inn = $("sheetIn"); inn.textContent = "";
   inn.append(el("h3", "", "Feature a slab"), el("p", "rhint", "It hangs in the frame on your room's wall."));
   const grid = el("div", "fgrid");
-  if (!MINE.length) grid.append(el("div", "empty", "Add slabs to your vault first."));
+  if (!MINE.length) { const e2 = el("div", "empty", "Your vault is empty. Add a slab first, then hang it here."), a = el("a", "big wide", "＋ Add a slab"); a.href = "index.html?go=add&back=base"; a.style.marginTop = "10px"; grid.append(e2, a); }
   MINE.forEach((x) => { if (!x.front) return; const b = el("button", "fpick" + (me.featureId === x.id ? " on" : "")); b.type = "button"; const im = el("img"); im.src = x.front; im.alt = ""; b.append(im);
     b.addEventListener("click", async () => {
       let img = "";   // a small copy of the whole slab, so the frame still shows it on other phones
@@ -958,7 +958,7 @@ function houseTex() {   // a cosy top-down bedroom: bed, desk, TV, shelf of slab
     <circle cx="34" cy="392" r="14" fill="#c9a77f"/><circle cx="30" cy="388" r="9" fill="#6fd08a"/><circle cx="39" cy="395" r="8" fill="#45b562"/>
     <rect x="150" y="384" width="60" height="36" rx="6" fill="#d8cbb8"/><path d="M150 396h60M150 408h60" stroke="#c4b59f" stroke-width="3"/>
     <g class="wg" style="animation-delay:3.7s"><rect x="290" y="356" width="54" height="46" rx="12" fill="#ff8fb1" opacity=".22"/><rect x="305" y="360" width="24" height="40" rx="5" fill="#1c1c1e"/><rect x="307.5" y="364" width="19" height="31" rx="3" fill="url(#ph)"/><defs><linearGradient id="ph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#feda75"/><stop offset=".5" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="312" y="374" width="10" height="10" rx="3" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="317" cy="379" r="2.2" fill="none" stroke="#fff" stroke-width="1.2"/></g>`;
-  const star = `<rect x="58" y="10" width="48" height="62" rx="8" fill="none" stroke="#c9b9a3" stroke-width="2" stroke-dasharray="5 5"/><circle cx="82" cy="41" r="13" fill="#e80012"/><path d="M82 32l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4-5.7-3-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z" fill="#fff"/>`;
+  const star = `<rect x="58" y="10" width="48" height="62" rx="8" fill="none" stroke="#c9b9a3" stroke-width="2" stroke-dasharray="5 5"/><circle cx="82" cy="41" r="13" fill="#e80012"/><path d="M82 34v14M75 41h14" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><text x="82" y="66" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="7.5" fill="#a8977f">Add a slab</text>`;   // the empty frame: a + to hang your first slab
   const out = { url: svgURL(body.replace("__POSTER__", star)), body, star, c1: "#e80012" }; SCENE.set("house", out); return out;
 }
 const gymFor = (key) => { let h = 0; for (const ch of String(key || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return GYMS[h % GYMS.length][0]; };
@@ -1119,6 +1119,7 @@ function fitRoom(main) {   // your room fills what's left of the screen, so the 
   requestAnimationFrame(size); setTimeout(size, 250); addEventListener("resize", size);
 }
 function renderHomeRoom(main, host) {   // Code Base home: your room (friends come over), then your bases
+  if (!store.get("featReset1", false)) { store.set("featReset1", true); const m0 = myProfile(); if (m0.featureId || m0.featureImg) store.set("me", { ...m0, featureId: "", featureImg: "" }); }   // launch: every frame starts empty
   const me = myProfile(); if (host && host !== me.code) { go("@" + host); return; }   // rooms are private: other people see your vault, never your room
   const visiting = null;
   if (visiting) {
@@ -1128,9 +1129,10 @@ function renderHomeRoom(main, host) {   // Code Base home: your room (friends co
   }
   subTabs(main, "base");
   const fb = el("button", "featbtn", me.featureId ? "⭐ Change featured slab" : "⭐ Feature a slab"); fb.type = "button"; fb.addEventListener("click", () => setMyPhoto());
-  const head = el("div", "rhead"); head.append(el("div", "rtitle", "Your room"), fb); main.append(head);
+  const head = el("div", "rhead"); head.append(el("div", "rtitle", "Your room"), fb);
+  const dsc = main.querySelector(".roomdesc"); if (dsc) main.insertBefore(head, dsc); else main.append(head);   // title and feature button first, then the description
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), on = crew.filter((p) => isOnline(p.code));
-  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.featureImg || "", { own: true, frame: (me.featureId ? "case.html?show=" + encodeURIComponent(me.featureId) + "&" : "case.html?") + "back=base", shelf: "index.html?go=vault&back=base", pc: "gallery:" + (me.code || ""), ig: me.ig ? "https://instagram.com/" + encodeURIComponent(igHandle(me.ig)) : "" });
+  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.featureImg || "", { own: true, frame: me.featureId || me.featureImg ? (me.featureId ? "case.html?show=" + encodeURIComponent(me.featureId) + "&" : "case.html?") + "back=base" : "act:feature", shelf: "index.html?go=vault&back=base", pc: "gallery:" + (me.code || ""), ig: me.ig ? "https://instagram.com/" + encodeURIComponent(igHandle(me.ig)) : "" });
   { const cap = main.querySelector(".rstyle"); if (cap) cap.append(el("small", "ronline", on.length ? "· " + on.length + " online" : "")); }
   const key = myCrew().filter(isOnline).join(","); onlineSub = [() => { if (route === "base" && myCrew().filter(isOnline).join(",") !== key) render(); }]; goOnline();
 }
@@ -1181,6 +1183,7 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
     const [sx, sy] = spots2[Math.floor(Math.random() * spots2.length)]; walkTo(meAv, ...svgPct(sx, sy + (isHouse ? 40 : 0)));
   }, 8000);
   floor.addEventListener("roomact", (e) => {
+    if (e.detail === "feature") { setMyPhoto(); return; }   // the empty frame: tap to hang a slab
     if (!meAv || busyMe) return; busyMe = true; const home = spots.get(meAv).slice();
     if (e.detail === "bed") {
       walkTo(meAv, ...svgPct(59, 128));
