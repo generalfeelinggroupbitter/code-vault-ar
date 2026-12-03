@@ -3549,7 +3549,7 @@ function faceError(e) {
 /* Real Google sign-in through Supabase: off to Google, back here with a session, then your Code Name (first time) or straight in */
 const SB = window.CV_SUPABASE || null, AUTH = "cv.auth";
 function viaProvider(who) {
-  if (!SB) { const me = store.get(ME, {}); store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...me, provider: who }); done(); return; }
+  if (!SB) { const me = store.get(ME, {}); store.set(ME, { visibility: "public", color: "#e80012", bio: "", ...me, provider: who }); done(); return; }
   try { sessionStorage.setItem("cv.authMode", gateMode || "login"); } catch (e) {}
   const back = location.origin + location.pathname;
   location.href = SB.url + "/auth/v1/authorize?provider=" + who + "&redirect_to=" + encodeURIComponent(back);
@@ -3582,7 +3582,7 @@ async function finishOAuth() {   // back from Google: the session arrives in the
   const base = same ? prev : {};   // a different Google account on this phone starts its own Code Name
   const ident = { provider: "google", uid: u ? u.id : base.uid, email: u ? u.email : base.email, gname: md.full_name || md.name || base.gname || "", gpic: md.avatar_url || md.picture || base.gpic || "" };
   if (u) sess.uid = u.id, store.set(AUTH, sess);
-  store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...base, ...ident });
+  store.set(ME, { visibility: "public", color: "#e80012", bio: "", ...base, ...ident });
   if (window.CVSync) {   // your account's Code Name, settings and vault come down to this phone
     if (!same) window.CVSync.reset();
     $("gate").hidden = false; $("gateBody").innerHTML = "<h2>Opening your vault…</h2><p>Bringing your account to this phone.</p>";

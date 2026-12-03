@@ -25,6 +25,7 @@
   }
   const q = encodeURIComponent;
 
+  try { if (!jget("cv.social.pubDefault1", false)) { jset("cv.social.pubDefault1", true); const m0 = jget("cv.social.me", null); if (m0 && !m0.visChosen && m0.visibility !== "public") jset("cv.social.me", { ...m0, visibility: "public" }); } } catch (e) {}   // vaults are public unless you choose Private
   const S = { on: false, uid: null, people: [], byUid: {}, byCode: {}, follows: [], bases: [], members: [], keys: {}, msgs: {}, dms: [] };
 
   async function load() {
@@ -82,7 +83,7 @@
   async function publishMe(me, extra) {   // your public card: Code Name, picture, bio, Instagram, who can message you
     if (!S.on || !me || !me.code) return;
     const row = { user_id: S.uid, code: me.code, pic: me.pic || me.gpic || "", bio: (me.bio || "").slice(0, 300), ig: (me.ig || "").slice(0, 60), dm: ["everyone", "crew", "allow", "nobody"].includes(me.dm) ? me.dm : "crew",
-      allows: extra.allows || [], visibility: me.visibility || "crew", updated_at: new Date().toISOString() };
+      allows: extra.allows || [], visibility: me.visibility || "public", updated_at: new Date().toISOString() };
     const h = JSON.stringify(row).length + ":" + JSON.stringify({ ...row, updated_at: 0 }).split("").reduce((x, c) => (x * 31 + c.charCodeAt(0)) | 0, 0);
     if (jget("cv.soc.pub", "") === h) return;
     await rest("people?on_conflict=user_id", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify(row) });

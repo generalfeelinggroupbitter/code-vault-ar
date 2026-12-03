@@ -547,7 +547,8 @@ function lastFive(s) {
 const gradeOf = (s) => { const i = s.info || {}; return ((i.grader || "") + " " + (i.grade || "")).trim(); };
 
 // my side, saved on this phone for the beta (the live version keeps it in your account)
-const myProfile = () => store.get("me", { code: "", display: "", bio: "", visibility: "crew", color: "#e80012" });
+const myProfile = () => store.get("me", { code: "", display: "", bio: "", visibility: "public", color: "#e80012" });
+try { if (!store.get("pubDefault1", false)) { store.set("pubDefault1", true); const m0 = store.get("me", null); if (m0 && !m0.visChosen && m0.visibility !== "public") store.set("me", { ...m0, visibility: "public" }); } } catch (e) {}   // vaults are public unless you choose Private
 const OWN = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();   // the owner's phone keeps the sample crew; everyone else starts empty
 const myCrew = () => store.get("crew", OWN ? ME.crew : []);
 const myRequests = () => store.get("requests", OWN ? ME.requests : []);
@@ -1596,7 +1597,7 @@ function renderMe(main) {
   save.addEventListener("click", () => {
     if (cn.value && !check()) { toast("Pick another Code Name"); return; }
     if (!cn.value || cn.value.length < 3) { toast("Your Code Name needs at least 3 letters"); return; }
-    store.set("me", { ...myProfile(), code: cn.value, display: cn.value, bio: bio.value.trim(), ig: igHandle(ig.value), visibility: vis, dm }); toast("Saved"); render();
+    store.set("me", { ...myProfile(), code: cn.value, display: cn.value, bio: bio.value.trim(), ig: igHandle(ig.value), visibility: vis, visChosen: vis !== "public" || !!myProfile().visChosen, dm }); toast("Saved"); render();
   });
   main.append(save);
   const out = el("button", "big ghost wide", "Log out"); out.type = "button"; out.style.marginTop = "18px";
