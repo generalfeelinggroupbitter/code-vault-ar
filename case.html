@@ -891,7 +891,7 @@ body.noinfo #info { display: none !important; }
     <p class="gerr" id="gateErr" role="alert"></p>
   </div>
 </div>
-<script src="config.js"></script>
+<script src="config.js"></script><script src="sync.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>
 (() => {
@@ -3450,7 +3450,7 @@ const err = (t) => ($("gateErr").textContent = t || "");
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 function unlock() { try { sessionStorage.setItem("cv.unlocked", "1"); } catch (e) {} $("gate").hidden = true; }
 function done() {   // into the vault: finish the welcome first if it was left half-way
-  const me = store.get(ME, {});
+  const me = store.get(ME, {}); if (window.CVSync) setTimeout(() => window.CVSync.push(), 800);
   if (!me.code || !me.onboarded) { onboard(); return; }
   unlock(); startTour();
 }
@@ -3491,10 +3491,20 @@ async function finishOAuth() {   // back from Google: the session arrives in the
   const md = (u && u.user_metadata) || {}, prev = store.get(ME, {});
   const same = !prev.uid || (u && prev.uid === u.id);
   const base = same ? prev : {};   // a different Google account on this phone starts its own Code Name
-  store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...base, provider: "google", uid: u ? u.id : base.uid, email: u ? u.email : base.email, gname: md.full_name || md.name || base.gname || "", gpic: md.avatar_url || md.picture || base.gpic || "" });
+  const ident = { provider: "google", uid: u ? u.id : base.uid, email: u ? u.email : base.email, gname: md.full_name || md.name || base.gname || "", gpic: md.avatar_url || md.picture || base.gpic || "" };
+  if (u) sess.uid = u.id, store.set(AUTH, sess);
+  store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...base, ...ident });
+  if (window.CVSync) {   // your account's Code Name, settings and vault come down to this phone
+    if (!same) window.CVSync.reset();
+    $("gate").hidden = false; $("gateBody").innerHTML = "<h2>Opening your vault…</h2><p>Bringing your account to this phone.</p>";
+    let got = { profile: null, added: 0 }; try { got = await window.CVSync.pullAll(); } catch (e) {}
+    if (got.profile) store.set(ME, { ...store.get(ME, {}), ...ident });
+    if (got.added) { const me = store.get(ME, {}); if (me.code && me.onboarded) { unlock(); location.reload(); return true; } }
+  }
   done(); return true;
 }
 async function sbLogOut() {
+  if (window.CVSync) { try { await window.CVSync.push(); } catch (e) {} }
   const a = store.get(AUTH, null); try { localStorage.removeItem(AUTH); } catch (e) {}
   if (SB && a) try { await fetch(SB.url + "/auth/v1/logout", { method: "POST", headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token } }); } catch (e) {}
 }

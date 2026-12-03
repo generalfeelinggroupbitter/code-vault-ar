@@ -496,6 +496,7 @@ html.direct .directload { display: grid; }
 .valert .va { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; } .valert .va span { font: 700 13px Poppins, sans-serif; } .valert .va small { grid-column: 1 / -1; font: 500 11px Poppins, sans-serif; color: #8a8d93; }
 .vrow .chg { margin-left: 6px; }
 </style>
+<script src="config.js"></script><script src="sync.js"></script>
 </head>
 <body>
 <video id="cam" playsinline muted autoplay></video>
@@ -1140,7 +1141,7 @@ function renderList() {
         e.stopPropagation();
         if (Date.now() - armed > 3000) { armed = Date.now(); rm.textContent = "Tap again to remove"; rm.classList.add("arm"); setTimeout(() => { if (rm.isConnected && Date.now() - armed >= 3000) { rm.textContent = "Remove"; rm.classList.remove("arm"); } }, 3100); return; }
         if (s.builtin) { try { localStorage.setItem(HIDDEN_KEY, JSON.stringify([...new Set([...hiddenIds(), s.id])])); } catch (x) {} }
-        else await store.del(s.id).catch(() => {});
+        else { await store.del(s.id).catch(() => {}); if (window.CVSync) window.CVSync.forget(s.id); }
         slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id && slabs[0]) selectSlab(slabs[0].id); else renderList(); toast("Removed from your vault");
       });
       t.append(rm); }

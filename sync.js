@@ -1,0 +1,121 @@
+/* Code Vault sync: your Code Name, settings and vault follow your Google account to any device.
+   Profile + settings → profiles table. Slabs → slabs table, photos → private "slabs" storage folder.
+   Uses only the public Supabase URL + publishable key from config.js; the database's own rules keep each account private. */
+(function () {
+  const SB = window.CV_SUPABASE; if (!SB) return;
+  const AUTH = "cv.auth", GONE = "cv.sync.gone", SENT = "cv.sync.sent";
+  const SYNC_KEYS = (k) => (k.startsWith("cv.social.") || k === "cv.tour.done" || k === "cvar.hidden" || k.startsWith("cvar.order.") ||
+    k === "cvar.info" || k === "cvar.comp" || k === "cvar.seenVals" || k.startsWith("codevault."));
+  const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+  const jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  async function session() {
+    const a = jget(AUTH, null); if (!a || !a.refresh_token) return null;
+    if (a.expires_at && a.expires_at * 1000 > Date.now() + 60000) return a;
+    try {
+      const r = await fetch(SB.url + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: SB.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: a.refresh_token }) });
+      if (!r.ok) { if (r.status === 400 || r.status === 401) localStorage.removeItem(AUTH); return null; }
+      const j = await r.json(); const n = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || Math.floor(Date.now() / 1000) + (j.expires_in || 3600), uid: (j.user && j.user.id) || a.uid };
+      jset(AUTH, n); return n;
+    } catch (e) { return null; }
+  }
+  const uidOf = (a) => a.uid || (() => { try { return JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return null; } })();
+  const H = (a, extra) => ({ apikey: SB.key, Authorization: "Bearer " + a.access_token, ...(extra || {}) });
+  const rest = (a, path, opt) => fetch(SB.url + "/rest/v1/" + path, { ...(opt || {}), headers: H(a, (opt || {}).headers) });
+
+  // ---- vault on this phone (same IndexedDB the app uses)
+  const idb = () => new Promise((res, rej) => { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" }); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+  const idbAll = async () => { const db = await idb(); return new Promise((res) => { const q = db.transaction("slabs", "readonly").objectStore("slabs").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); }); };
+  const idbPut = async (v) => { const db = await idb(); return new Promise((res, rej) => { const t = db.transaction("slabs", "readwrite"); t.objectStore("slabs").put(v); t.oncomplete = res; t.onerror = () => rej(t.error); }); };
+
+  // slab → plain JSON (photos travel separately; typed arrays become base64)
+  const enc = (v) => JSON.parse(JSON.stringify(v, (k, x) => {
+    if (x instanceof Blob) return undefined;
+    if (ArrayBuffer.isView(x)) { let s = ""; const u = new Uint8Array(x.buffer, x.byteOffset, x.byteLength); for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode.apply(null, u.subarray(i, i + 8192)); return { __ta: x.constructor.name, b: btoa(s) }; }
+    return x;
+  }));
+  const dec = (v) => JSON.parse(JSON.stringify(v), (k, x) => {
+    if (x && x.__ta && typeof x.b === "string") { const u = Uint8Array.from(atob(x.b), (c) => c.charCodeAt(0)); const T = self[x.__ta] || Uint8Array; return T === Uint8Array ? u : new T(u.buffer); }
+    return x;
+  });
+  const hash = (s) => { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return String(h); };
+
+  // ---- profile + settings
+  function profilePayload() {
+    const data = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && SYNC_KEYS(k)) data[k] = localStorage.getItem(k); }
+    const me = jget("cv.social.me", {}); return { code: me.code || null, data };
+  }
+  async function pushProfile(a) {
+    const uid = uidOf(a), p = profilePayload(); if (!p.code) return;   // nothing to save until you've picked a Code Name
+    const h = hash(JSON.stringify(p)), sent = jget(SENT, {}); if (sent.profile === h) return;
+    const r = await rest(a, "profiles?on_conflict=id", { method: "POST", headers: { "Content-Type": "application/json", Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify({ id: uid, code: p.code, data: p.data, updated_at: new Date().toISOString() }) });
+    if (r.ok) { sent.profile = h; jset(SENT, sent); } else if (r.status === 409) window.dispatchEvent(new CustomEvent("cv-sync", { detail: { taken: p.code } }));
+  }
+  async function pullProfile(a) {
+    const r = await rest(a, "profiles?select=code,data&id=eq." + uidOf(a)); if (!r.ok) return null;
+    const rows = await r.json(); const row = rows[0]; if (!row) return null;
+    Object.entries(row.data || {}).forEach(([k, v]) => { if (SYNC_KEYS(k) && typeof v === "string") try { localStorage.setItem(k, v); } catch (e) {} });
+    const sent = jget(SENT, {}); sent.profile = hash(JSON.stringify(profilePayload())); jset(SENT, sent);
+    return row;
+  }
+
+  // ---- slabs + photos
+  const photoPath = (uid, id, side) => uid + "/" + id + "-" + side + ".jpg";
+  async function upPhoto(a, path, blob) {
+    const r = await fetch(SB.url + "/storage/v1/object/slabs/" + path, { method: "POST", headers: H(a, { "Content-Type": blob.type || "image/jpeg", "x-upsert": "true" }), body: blob });
+    return r.ok;
+  }
+  async function downPhoto(a, path) {
+    const r = await fetch(SB.url + "/storage/v1/object/authenticated/slabs/" + path, { headers: H(a) }); return r.ok ? r.blob() : null;
+  }
+  async function pushSlabs(a) {
+    const uid = uidOf(a), owner = jget("cv.sync.owner", null); if (!owner) jset("cv.sync.owner", uid); else if (owner !== uid) return;   // this phone's vault belongs to the account that first synced it
+    const sent = jget(SENT, {}), ss = sent.slabs || (sent.slabs = {}), mine = await idbAll();
+    for (const s of mine) {
+      if (!s || !s.id || s.builtin) continue;
+      const rec = ss[s.id] || (ss[s.id] = {});
+      for (const side of ["front", "back"]) if (s[side] instanceof Blob && !rec[side]) { if (await upPhoto(a, photoPath(uid, s.id, side), s[side])) rec[side] = 1; }
+      const data = enc(s); data.photos = { front: !!rec.front, back: !!rec.back };
+      const h = hash(JSON.stringify(data)); if (rec.h === h) continue;
+      const r = await rest(a, "slabs?on_conflict=user_id,id", { method: "POST", headers: { "Content-Type": "application/json", Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify({ user_id: uid, id: s.id, data, deleted: false, updated_at: new Date().toISOString() }) });
+      if (r.ok) rec.h = h; jset(SENT, sent);
+    }
+    const gone = jget(GONE, []);
+    if (gone.length) {
+      const left = [];
+      for (const id of gone) { const r = await rest(a, "slabs?on_conflict=user_id,id", { method: "POST", headers: { "Content-Type": "application/json", Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify({ user_id: uid, id, data: {}, deleted: true, updated_at: new Date().toISOString() }) }); if (!r.ok) left.push(id); else delete ss[id]; }
+      jset(GONE, left); jset(SENT, sent);
+    }
+  }
+  async function pullSlabs(a) {   // bring down anything this phone doesn't have yet
+    const uid = uidOf(a), owner = jget("cv.sync.owner", null); if (owner && owner !== uid) return 0; if (!owner) jset("cv.sync.owner", uid);
+    const r = await rest(a, "slabs?select=id,data,deleted&order=updated_at.asc"); if (!r.ok) return 0;
+    const rows = await r.json(), have = new Set((await idbAll()).map((s) => s.id)), gone = new Set(jget(GONE, [])), sent = jget(SENT, {}), ss = sent.slabs || (sent.slabs = {});
+    let added = 0;
+    for (const row of rows) {
+      if (row.deleted || have.has(row.id) || gone.has(row.id)) continue;
+      const s = dec(row.data || {}); const ph = s.photos || {}; delete s.photos; s.id = row.id;
+      for (const side of ["front", "back"]) if (ph[side]) { const b = await downPhoto(a, photoPath(uid, row.id, side)); if (b) s[side] = b; }
+      if (!s.front) continue;
+      try { await idbPut(s); added++; ss[row.id] = { front: ph.front ? 1 : 0, back: ph.back ? 1 : 0, h: hash(JSON.stringify(row.data)) }; } catch (e) {}
+    }
+    jset(SENT, sent); return added;
+  }
+
+  let busy = null;
+  async function push() { if (busy) return busy; busy = (async () => { const a = await session(); if (!a) return; try { await pushProfile(a); await pushSlabs(a); } catch (e) {} })().finally(() => (busy = null)); return busy; }
+  async function pullAll() {   // right after signing in: your account's profile and vault come to this phone
+    const a = await session(); if (!a) return { profile: null, added: 0 };
+    let profile = null, added = 0; try { profile = await pullProfile(a); } catch (e) {} try { added = await pullSlabs(a); } catch (e) {}
+    return { profile, added };
+  }
+  function forget(id) { const g = jget(GONE, []); if (!g.includes(id)) { g.push(id); jset(GONE, g); } setTimeout(push, 500); }
+  function reset() { try { localStorage.removeItem(SENT); localStorage.removeItem(GONE); } catch (e) {} }
+
+  window.CVSync = { push, pullAll, forget, reset, signedIn: () => !!jget(AUTH, null) };
+  // keep the account up to date: shortly after opening, every minute while open, and when you leave the app
+  if (jget(AUTH, null)) {
+    setTimeout(push, 4000); setInterval(() => { if (document.visibilityState === "visible") push(); }, 60000);
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") push(); });
+  }
+})();
