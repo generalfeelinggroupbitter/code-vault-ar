@@ -340,13 +340,24 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .chbox { background: #fff; border-radius: 22px; box-shadow: inset 0 0 0 1px #ececee; overflow: hidden; }
 .chbox .chlist { max-height: 46svh; overflow-y: auto; padding: 10px 12px 6px; }
 .chbar.inline { position: static !important; margin: 0 !important; border-top: 1px solid #ececee; border-radius: 0 !important; box-shadow: none !important; }
+.room .scene .tag { pointer-events: none; } .room .scene .pulse { animation: blink 1.4s infinite; } @keyframes blink { 50% { opacity: .2; } }
+.gstrip { overflow: hidden; border-radius: 20px; margin: 0 -2px 6px; -webkit-mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.gstrip.none { -webkit-mask: none; mask: none; background: var(--soft); }
+.gtrack { display: flex; gap: 10px; width: max-content; padding: 4px 0; animation: gslide 30s linear infinite; } .gstrip:hover .gtrack, .gstrip:active .gtrack { animation-play-state: paused; }
+@keyframes gslide { to { transform: translateX(-50%); } }
+.gcard { position: relative; flex: none; width: 150px; height: 190px; border: 0; padding: 0; border-radius: 16px; overflow: hidden; background: #111; cursor: pointer; }
+.gcard img, .gcell img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gplace { position: absolute; left: 6px; right: 6px; bottom: 6px; padding: 4px 8px; border-radius: 99px; background: rgba(0,0,0,.55); color: #fff; font: 700 11px Poppins, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
+.gnone { padding: 18px 16px; font: 600 13px/1.45 Poppins, sans-serif; color: var(--muted); text-align: center; }
+.ggrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .gcell { position: relative; border: 0; padding: 0; border-radius: 14px; overflow: hidden; aspect-ratio: .8; background: #111; }
+.gbig { width: 100%; max-height: 60svh; object-fit: contain; border-radius: 16px; background: #111; } .gcap { margin-top: 8px; font: 700 13px Poppins, sans-serif; color: var(--ink); text-align: center; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
 .dopt { flex: none; border: 1.5px solid #e1e1e4; background: #fff; border-radius: 99px; padding: 7px 12px; font: 700 12.5px Poppins, sans-serif; cursor: pointer; }
 .dopt.sw { width: 32px; height: 32px; padding: 0; border-radius: 50%; } .dopt.on { box-shadow: 0 0 0 2.5px #e80012; border-color: #fff; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script>
 </head>
 <body>
 <header class="top">
@@ -805,7 +816,7 @@ function houseTex() {   // a cosy top-down bedroom: bed, desk, TV, shelf of slab
     <rect width="360" height="78" fill="#f7efe4"/><rect y="0" width="360" height="10" fill="#e6d8c4"/><rect y="74" width="360" height="6" fill="#dccab1"/>
     <rect x="0" y="0" width="10" height="420" fill="#e6d8c4"/><rect x="350" y="0" width="10" height="420" fill="#e6d8c4"/>
     <rect x="146" y="16" width="68" height="46" rx="8" fill="#fff"/><rect x="151" y="21" width="58" height="36" rx="5" fill="#cdeaff"/><path d="M180 21v36M151 39h58" stroke="#fff" stroke-width="3"/><rect x="138" y="14" width="12" height="52" rx="5" fill="#ffd5da"/><rect x="210" y="14" width="12" height="52" rx="5" fill="#ffd5da"/>
-    <rect x="58" y="10" width="48" height="62" rx="8" fill="#111"/>__POSTER__
+    __POSTER__
     ${sh(250, 22, 90, 52, 8)}<rect x="250" y="22" width="90" height="52" rx="8" fill="#c9a77f"/><rect x="255" y="27" width="80" height="19" rx="4" fill="#b08d65"/><rect x="255" y="50" width="80" height="19" rx="4" fill="#b08d65"/>
     ${[0, 1, 2, 3, 4].map((i) => `<rect x="${259 + i * 15}" y="29" width="11" height="15" rx="2" fill="#fff"/><rect x="${260 + i * 15}" y="33" width="9" height="10" rx="1.5" fill="${["#ffd23f", "#5ec8ff", "#ff8fb1", "#7bd88f", "#9b8cff"][i]}"/>`).join("")}
     ${[0, 1, 2, 3].map((i) => `<rect x="${262 + i * 18}" y="52" width="13" height="15" rx="2" fill="#fff"/><rect x="${263 + i * 18}" y="56" width="11" height="10" rx="1.5" fill="${["#ff9f43", "#e80012", "#3fa9f5", "#45b562"][i]}"/>`).join("")}
@@ -822,7 +833,7 @@ function houseTex() {   // a cosy top-down bedroom: bed, desk, TV, shelf of slab
     <circle cx="34" cy="392" r="14" fill="#c9a77f"/><circle cx="30" cy="388" r="9" fill="#6fd08a"/><circle cx="39" cy="395" r="8" fill="#45b562"/>
     <rect x="150" y="384" width="60" height="36" rx="6" fill="#d8cbb8"/><path d="M150 396h60M150 408h60" stroke="#c4b59f" stroke-width="3"/>
     <rect x="292" y="360" width="50" height="40" rx="10" fill="#ff8fb1" opacity=".25"/><circle cx="317" cy="380" r="10" fill="#fff"/>`;
-  const star = `<circle cx="82" cy="41" r="13" fill="#e80012"/><path d="M82 32l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4-5.7-3-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z" fill="#fff"/>`;
+  const star = `<rect x="58" y="10" width="48" height="62" rx="8" fill="none" stroke="#c9b9a3" stroke-width="2" stroke-dasharray="5 5"/><circle cx="82" cy="41" r="13" fill="#e80012"/><path d="M82 32l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4-5.7-3-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z" fill="#fff"/>`;
   const out = { url: svgURL(body.replace("__POSTER__", star)), body, star, c1: "#e80012" }; SCENE.set("house", out); return out;
 }
 const gymFor = (key) => { let h = 0; for (const ch of String(key || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return GYMS[h % GYMS.length][0]; };
@@ -919,13 +930,13 @@ function renderHomeRoom(main, host) {   // Code Base home: your room (friends co
   if (visiting) {
     const back = el("button", "back", "← Your room"); back.type = "button"; back.addEventListener("click", () => go("base")); main.append(back);
     main.append(el("div", "rtitle", "@" + visiting.code + "'s room"));
-    roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house", canSee(visiting) ? (visiting.thumbs || [])[0] : "", { frame: canSee(visiting) ? "case.html?vault=" + encodeURIComponent(visiting.code) : "#@" + visiting.code, shelf: "#@" + visiting.code }); return;
+    roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house", canSee(visiting) ? (visiting.thumbs || [])[0] : "", { frame: canSee(visiting) ? "case.html?vault=" + encodeURIComponent(visiting.code) : "#@" + visiting.code, shelf: "#@" + visiting.code, pc: "gallery:" + visiting.code }); return;
   }
   subTabs(main, "base");
   const fb = el("button", "featbtn", me.featureId ? "⭐ Change featured slab" : "⭐ Feature a slab"); fb.type = "button"; fb.addEventListener("click", () => setMyPhoto());
   const head = el("div", "rhead"); head.append(el("div", "rtitle", "Your room"), fb); main.append(head);
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), on = crew.filter((p) => isOnline(p.code));
-  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.featureImg || "", { frame: "case.html" + (me.featureId ? "?show=" + encodeURIComponent(me.featureId) : ""), shelf: "index.html?go=vault" });
+  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.featureImg || "", { frame: me.featureId ? "case.html?show=" + encodeURIComponent(me.featureId) : "case.html", frameLabel: me.featureId ? "Display" : "Feature", shelf: "index.html?go=vault", pc: "gallery:" + (me.code || "") });
   main.append(el("div", "rhint", on.length ? on.length + (on.length === 1 ? " friend" : " friends") + " online now" : crew.length ? "None of your crew are online right now. They'll pop in here when they open Code." : "Add friends in Crew. When they're online, they'll hang out here."));
   const key = myCrew().filter(isOnline).join(","); onlineSub = [() => { if (route === "base" && myCrew().filter(isOnline).join(",") !== key) render(); }]; goOnline();
 }
@@ -934,10 +945,12 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
   floor.style.backgroundImage = `url("${G.url}")`; room.append(floor); main.append(room);
   if (isHouse) {
     const esc2 = (u) => String(u).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
-    const pic = featured ? `<clipPath id="pf"><rect x="62" y="14" width="40" height="54" rx="4"/></clipPath><image href="${esc2(featured)}" x="62" y="14" width="40" height="54" preserveAspectRatio="xMidYMid meet"/>` : G.star;
-    const hot = links ? `<rect class="hot" data-to="${esc2(links.frame)}" x="54" y="6" width="56" height="70" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.shelf)}" x="246" y="18" width="98" height="60" rx="10" fill="transparent"/>` : "";
+    const pic = featured ? `<rect x="64" y="10" width="38" height="64" rx="5" fill="#000" opacity=".12" transform="translate(2 4)"/><image href="${esc2(featured)}" x="60" y="6" width="44" height="68" preserveAspectRatio="xMidYMid meet"/>` : G.star;
+    const tag = (x, y, t) => `<g class="tag"><rect x="${x - t.length * 3.1 - 9}" y="${y - 9}" width="${t.length * 6.2 + 18}" height="18" rx="9" fill="#fff" stroke="#e80012" stroke-width="1.2"/><circle cx="${x - t.length * 3.1 - 2}" cy="${y}" r="2.4" fill="#e80012" class="pulse"/><text x="${x + 3}" y="${y + 3.6}" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" font-weight="800" fill="#e80012">${t}</text></g>`;
+    const hot = links ? `<rect class="hot" data-to="${esc2(links.frame)}" x="52" y="2" width="60" height="80" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.shelf)}" x="246" y="18" width="98" height="60" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.pc || "")}" x="244" y="94" width="100" height="50" rx="10" fill="transparent"/>
+      ${tag(82, 90, links.frameLabel || "Display")}${tag(295, 90, "Vault")}${tag(312, 154, "Gallery")}` : "";
     floor.style.backgroundImage = "none"; floor.insertAdjacentHTML("afterbegin", `<svg class="scene" viewBox="0 0 360 420" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${G.body.replace("__POSTER__", pic)}${hot}</svg>`);
-    floor.querySelectorAll(".hot").forEach((h) => h.addEventListener("click", (e) => { e.stopPropagation(); const to = h.getAttribute("data-to"); if (to.startsWith("#")) go(to.slice(1)); else location.href = to; }));
+    floor.querySelectorAll(".hot").forEach((h) => h.addEventListener("click", (e) => { e.stopPropagation(); const to = h.getAttribute("data-to"); if (to.startsWith("gallery:")) { const c = to.slice(8); openGallery(c, c === myProfile().code); } else if (to.startsWith("#")) go(to.slice(1)); else location.href = to; }));
   }
   const gid = gym || myGym(), gm = GYMS.find((g) => g[0] === gid);
   if (!isHouse && gm) {
@@ -975,6 +988,7 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
     btn("✉️", "Message", () => (canMessage(p) ? go("dm/" + p.code) : go("@" + p.code)));
     btn("🕺", "Dance together", () => { card.hidden = true; dance(a); });
     if (!p.host) btn("🏠", "Visit their room", () => go("room/" + p.code));
+    if (p.ig) btn("📷", "Instagram", () => window.open("https://instagram.com/" + encodeURIComponent(igHandle(p.ig)), "_blank", "noopener"));
     card.append(acts);
   }
   if (!people.length) floor.append(el("div", "empty", "No one here yet."));
@@ -1103,6 +1117,35 @@ function renderRed(main) {
 }
 
 /* ---------- a profile ---------- */
+/* Travel gallery: AR photos people post, drifting past in a strip. Tap one to see it big */
+function galleryStrip(main, items, own) {
+  const wrap = el("div", "gstrip");
+  if (!items.length) { wrap.classList.add("none"); wrap.append(el("div", "gnone", own ? "📸 Snap a photo in AR and post it. Your travels with your slabs show here." : "No photos posted yet.")); main.append(wrap); return; }
+  const track = el("div", "gtrack"), card = (p) => { const b = el("button", "gcard"); b.type = "button"; const im = el("img"); im.src = p.url; im.alt = p.place || ""; im.loading = "lazy"; b.append(im);
+    if (p.place) b.append(el("span", "gplace", "📍 " + p.place)); b.addEventListener("click", () => galleryView(p, own)); return b; };
+  const list = items.length < 4 ? [...items, ...items, ...items].slice(0, Math.max(4, items.length)) : items;
+  [...list, ...list].forEach((p) => track.append(card(p)));   // twice, so the strip loops without a jump
+  track.style.animationDuration = Math.max(18, list.length * 6) + "s";
+  wrap.append(track); main.append(wrap);
+}
+function galleryView(p, own) {
+  const inn = $("sheetIn"); inn.textContent = ""; const im = el("img", "gbig"); im.src = p.url; im.alt = "";
+  inn.append(im, el("div", "gcap", [p.place ? "📍 " + p.place : "", p.slab || "", p.at ? new Date(p.at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : ""].filter(Boolean).join("  ·  ")));
+  if (own && p.mine) { const d = el("button", "big ghost wide", "Delete photo"); d.type = "button"; d.style.marginTop = "10px"; d.addEventListener("click", async () => { await window.CVGallery.remove(p.id); $("sheet").hidden = true; toast("Photo deleted"); render(); }); inn.append(d); }
+  $("sheet").hidden = false; inn.scrollTop = 0;
+}
+async function galleryFor(code, own) { if (!window.CVGallery) return []; if (own) { const a = await window.CVGallery.mine(); return a.length ? a : await window.CVGallery.of(code); } return window.CVGallery.of(code); }
+async function openGallery(code, own) {
+  const inn = $("sheetIn"); inn.textContent = ""; inn.append(el("h3", "", own ? "📸 Your travel gallery" : "📸 @" + code + "'s travels"));
+  const items = await galleryFor(code, own), g = el("div", "ggrid");
+  if (!items.length) inn.append(el("div", "gnone", own ? "Snap a photo in AR, add where you are, and post it. It shows up here and on your profile." : "No photos posted yet."));
+  items.forEach((p) => { const b = el("button", "gcell"); b.type = "button"; const im = el("img"); im.src = p.url; im.alt = ""; b.append(im); if (p.place) b.append(el("span", "gplace", "📍 " + p.place)); b.addEventListener("click", () => galleryView(p, own)); g.append(b); });
+  inn.append(g);
+  if (own) { const a = el("a", "big wide", "📷 Take a photo in AR"); a.href = "index.html?go=hold"; a.style.marginTop = "10px"; inn.append(a); }
+  $("sheet").hidden = false; inn.scrollTop = 0;
+}
+const igHandle = (v) => String(v || "").trim().replace(/^https?:\/\/(www\.)?instagram\.com\//i, "").replace(/^@/, "").replace(/[/?#].*$/, "").replace(/[^A-Za-z0-9._]/g, "").slice(0, 30);
+function igLink(h, cls) { const a = el("a", cls || "mini ghost", "📷 @" + h); a.href = "https://instagram.com/" + encodeURIComponent(h); a.target = "_blank"; a.rel = "noopener"; return a; }
 async function renderProfile(main, code) {
   if (code && code === myProfile().code) { go("me"); return; }   // your own profile: no follow or message buttons, just your page
   const p0 = INDEX.find((p) => p.code === code); if (!p0) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
@@ -1114,12 +1157,15 @@ async function renderProfile(main, code) {
   friendButtons(code).forEach((b) => acts.append(b));
   if (canMessage(p0)) { const m = el("a", "mini ghost", "Message"); m.href = "#dm/" + code; acts.append(m); }
   if (canSee(p0)) { const c = el("a", "mini ghost", "Display case"); c.href = "case.html?vault=" + code; acts.append(c); }
+  if (p0.ig) acts.append(igLink(igHandle(p0.ig)));
   main.append(acts);
   if (!canSee(p0)) {
     const l = el("div", "locked"); l.innerHTML = '<svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
     l.append(el("h3", "", "This vault is private"), el("p", "", "Only @" + code + "'s crew can see it. Send a request, and once they accept, it opens up."));
     main.append(l); return;
   }
+  main.append(el("div", "sec", "📸 Travels"));
+  { const holder = el("div"); main.append(holder); galleryFor(code, false).then((items) => galleryStrip(holder, items, false)); }
   main.append(el("div", "sec", "Collection"));
   const p = await profile(code), g = el("div", "cgrid");
   p.slabs.forEach((s) => {
@@ -1175,8 +1221,11 @@ function renderMe(main) {
   else { cn.addEventListener("input", check); check(); }
 
   const f3 = el("label", "field"), bio = el("textarea"); bio.value = me.bio || ""; bio.placeholder = "What do you collect?"; bio.maxLength = 160; f3.append(el("span", "", "Bio"), bio);
+  const fIg = el("label", "field"), igw = el("div", "cnwrap"), ig = el("input"); ig.value = me.ig || ""; ig.placeholder = "yourhandle"; ig.autocapitalize = "off"; ig.spellcheck = false; ig.maxLength = 40;
+  igw.append(el("i", "", "📷"), ig); fIg.append(el("span", "", "Instagram (optional)"), igw);
   { const n = dmThreads().length, m = el("a", "big ghost wide", "✉︎ Messages" + (n ? " · " + n : "")); m.href = "#base/messages"; m.style.margin = "0 0 16px"; main.append(m); }
-  main.append(f1, f3);
+  { main.append(el("div", "sec", "📸 Your travels")); const holder = el("div"); main.append(holder); galleryFor(me.code, true).then((items) => galleryStrip(holder, items, true)); }
+  main.append(f1, f3, fIg);
   const f4 = el("div", "field"); f4.append(el("span", "", "Who can see your vault"));
   const seg = el("div", "seg"); seg.style.gridTemplateColumns = "1fr 1fr"; let vis = me.visibility === "public" ? "public" : "private";
   [["public", "Public"], ["private", "Private"]].forEach(([k, t]) => {
@@ -1202,7 +1251,7 @@ function renderMe(main) {
   const save = el("button", "big", "Save"); save.type = "button"; save.style.width = "100%";
   save.addEventListener("click", () => {
     if (!me.code && cn.value && !check()) { toast("Pick another Code Name"); return; }
-    store.set("me", { ...me, code: cn.value, display: cn.value, bio: bio.value.trim(), visibility: vis, dm }); toast("Saved"); render();
+    store.set("me", { ...myProfile(), code: cn.value, display: cn.value, bio: bio.value.trim(), ig: igHandle(ig.value), visibility: vis, dm }); toast("Saved"); render();
   });
   main.append(save);
   main.append(el("div", "sec", "Your vault · " + MINE.length));

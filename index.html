@@ -517,8 +517,15 @@ html.direct .directload { display: grid; }
 .info.v2 .v2meta, .cvd.v2 .v2meta { white-space: normal !important; }
 .info.v2 .bd > .v2meta, .cvd.v2 .bd > .v2meta { text-align: center; font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap !important; }
 .info.v2 .v2none, .cvd.v2 .v2none { text-align: center; padding: 10px 0 4px; }
+
+.snapsheet { position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,.55); display: flex; align-items: flex-end; justify-content: center; }
+.snapsheet .ssin { width: 100%; max-width: 480px; background: #fff; border-radius: 24px 24px 0 0; padding: 16px 16px calc(env(safe-area-inset-bottom) + 16px); display: grid; gap: 10px; }
+.snapsheet img { width: 100%; max-height: 42svh; object-fit: contain; border-radius: 16px; background: #111; }
+.snapsheet .ssplace { display: flex; align-items: center; gap: 8px; background: #f4f4f5; border-radius: 14px; padding: 0 12px; } .snapsheet .ssplace input { flex: 1; border: 0; background: none; padding: 13px 0; font: 600 15px Poppins, sans-serif; outline: none; }
+.snapsheet .ssgo { border: 0; border-radius: 14px; padding: 14px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
+.snapsheet .ssrow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; } .snapsheet .ssrow button { border: 0; border-radius: 14px; padding: 12px; background: #f4f4f5; color: #111; font: 700 13.5px Poppins, sans-serif; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script>
 </head>
 <body>
 <video id="cam" playsinline muted autoplay></video>
@@ -2634,10 +2641,26 @@ $("snapBtn").addEventListener("click", async () => {
   renderer.render(scene, cam3); g.drawImage(canvas, 0, 0);
   g.font = 14 * kk + "px Poppins, sans-serif"; g.fillStyle = "rgba(255,255,255,.85)"; g.textAlign = "right"; g.fillText("CODE VAULT", cw - 18 * kk, 30 * kk);
   const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.92)); if (!blob) return;
-  const file = new File([blob], "code-vault-ar.jpg", { type: "image/jpeg" });
-  if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === "AbortError") return; } }
-  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "code-vault-ar.jpg"; document.body.append(a); a.click(); a.remove(); toast("Photo saved");
+  snapSheet(blob);
 });
+function snapSheet(blob) {   // after a snap: post it to your gallery (with where you are), share it, or save it
+  const old = document.getElementById("snapSheet"); if (old) old.remove();
+  const box = document.createElement("div"); box.id = "snapSheet"; box.className = "snapsheet";
+  const url = URL.createObjectURL(blob), cur = (typeof slabs !== "undefined" && slabs.find && slabs.find((x) => x.id === currentId)) || null;
+  box.innerHTML = '<div class="ssin"><img alt=""><label class="ssplace"><span>📍</span><input maxlength="60" placeholder="Where are you? e.g. Tokyo 🇯🇵"></label><button class="ssgo" type="button">Post to my gallery</button><div class="ssrow"><button class="ssshare" type="button">Share</button><button class="sssave" type="button">Save</button><button class="ssx" type="button">Close</button></div></div>';
+  box.querySelector("img").src = url; document.body.append(box);
+  const close = () => { box.remove(); URL.revokeObjectURL(url); };
+  box.querySelector(".ssx").onclick = close; box.addEventListener("click", (e) => { if (e.target === box) close(); });
+  box.querySelector(".ssgo").onclick = async (e) => {
+    const b = e.currentTarget; b.disabled = true; b.textContent = "Posting…";
+    try { if (!window.CVGallery) throw 0; const p = await window.CVGallery.add(blob, box.querySelector("input").value, cur ? cur.name : ""); toast(p.up ? "Posted to your gallery" : "Saved to your gallery"); close(); }
+    catch (x) { b.disabled = false; b.textContent = "Post to my gallery"; toast("Couldn't post that photo"); }
+  };
+  const file = new File([blob], "code-vault-ar.jpg", { type: "image/jpeg" });
+  box.querySelector(".ssshare").onclick = async () => { if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file] }); } catch (e) {} } else toast("Sharing isn't available here"); };
+  box.querySelector(".sssave").onclick = () => { const a = document.createElement("a"); a.href = url; a.download = "code-vault-ar.jpg"; document.body.append(a); a.click(); a.remove(); toast("Photo saved"); };
+  setTimeout(() => box.querySelector("input").focus({ preventScroll: true }), 300);
+}
 }
 </script>
 </body>

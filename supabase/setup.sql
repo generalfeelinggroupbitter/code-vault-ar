@@ -45,3 +45,28 @@ create policy "own slab photos change" on storage.objects for update using (buck
 -- 4. Let signed-in people use the tables (the rules above still limit each person to their own rows)
 grant select, insert, update on public.profiles to authenticated;
 grant select, insert, update on public.slabs to authenticated;
+
+-- 5. Gallery: AR photos people post (public, so friends see them on your profile)
+create table if not exists public.posts (
+  id uuid primary key,
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  code text not null,
+  place text not null default '',
+  path text not null,
+  slab text not null default '',
+  created_at timestamptz not null default now()
+);
+alter table public.posts enable row level security;
+drop policy if exists "posts are public" on public.posts;
+drop policy if exists "own posts add" on public.posts;
+drop policy if exists "own posts remove" on public.posts;
+create policy "posts are public" on public.posts for select using (true);
+create policy "own posts add"    on public.posts for insert with check (auth.uid() = user_id);
+create policy "own posts remove" on public.posts for delete using (auth.uid() = user_id);
+grant select on public.posts to anon, authenticated;
+grant insert, delete on public.posts to authenticated;
+insert into storage.buckets (id, name, public) values ('gallery', 'gallery', true) on conflict (id) do nothing;
+drop policy if exists "own gallery add" on storage.objects;
+drop policy if exists "own gallery remove" on storage.objects;
+create policy "own gallery add"    on storage.objects for insert with check (bucket_id = 'gallery' and (storage.foldername(name))[1] = auth.uid()::text);
+create policy "own gallery remove" on storage.objects for delete using (bucket_id = 'gallery' and (storage.foldername(name))[1] = auth.uid()::text);
