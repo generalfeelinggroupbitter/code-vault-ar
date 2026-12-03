@@ -378,7 +378,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .wmole.up { bottom: 16%; } .wmole.bad { background: #111; } .wmole.bad::after { content: "✕"; color: #fff; font: 900 20px Poppins, sans-serif; position: absolute; inset: 0; display: grid; place-items: center; }
 .wmole.hit { transform: translateX(-50%) scale(.8) rotate(-8deg); filter: brightness(1.3); } .wmole.miss { background: #e80012; }
 .mgbox .big { margin-top: 10px; }
-.roomdesc { margin: -6px 2px 12px; } .roomdesc .tabdesc { margin: 0 0 8px; }
+.roomdesc { margin: -6px 2px 12px; } .roomdesc .tabdesc { margin: 0 0 6px; } .roomdesc .tabdesc b { font-weight: 700; color: #111; }
 .rtap { display: block; font: 800 11px Poppins, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .rchips { display: flex; flex-wrap: wrap; gap: 6px; } .rchips span { background: var(--soft); border-radius: 99px; padding: 5px 10px; font: 600 12px Poppins, sans-serif; color: #3d4046; }
 #sheetIn { position: relative; } .shx { position: absolute; top: 12px; right: 12px; z-index: 3; width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--soft); color: var(--ink); font: 800 14px Poppins, sans-serif; cursor: pointer; }
@@ -633,9 +633,10 @@ function subTabs(main, cur) {
     "base/crew": "The collectors you follow and the friends you've added. Search a Code Name to add someone.",
     "base/messages": "Your one-to-one chats with other collectors." };
   if (cur === "base") {   // the room: one short line, then what you can tap
-    const d = el("div", "roomdesc"); d.append(el("p", "tabdesc", "Your own space. Only you see it, others see your vault."));
-    const chips = el("div", "rchips"); [["🖼️", "Display"], ["🗂️", "Vault"], ["📸", "Gallery"], ["📱", "Instagram"], ["💤", "Nap"], ["🎮", "Game"]].forEach(([i, t]) => chips.append(el("span", "", i + " " + t)));
-    d.append(el("small", "rtap", "Tap anything that wiggles"), chips); main.append(d);
+    const d = el("div", "roomdesc");
+    const p1 = el("p", "tabdesc"); p1.innerHTML = "Your own space: <b>only you</b> can see it. Friends see your vault.";
+    const p2 = el("p", "tabdesc"); p2.innerHTML = "Things that wiggle open something. The <b>frame</b> shows your display, the <b>shelf</b> your vault, the <b>computer</b> your gallery and the <b>phone</b> your Instagram. Take a nap on the <b>bed</b> or play on the <b>console</b>. Swipe the room to change its style.";
+    d.append(p1, p2); main.append(d);
   } else if (DESC[cur]) main.append(el("p", "tabdesc", DESC[cur]));
 }
 function keyBox(main, label) {
