@@ -1,0 +1,62 @@
+{
+ "id": "milotic-dragon-frontiers-reverse-foil-5",
+ "name": "2006 Pokémon EX Dragon Frontiers Milotic δ #5 Reverse Foil",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MILOTIC",
+  "REV.FOIL",
+  "DRAGON FRONTIERS"
+ ],
+ "not": [
+  "HOLO"
+ ],
+ "certs": {
+  "98869850": "PSA 10"
+ },
+ "sales": [
+  {
+   "d": "2023-06-15",
+   "g": "PSA 10",
+   "usd": 375,
+   "v": "eBay (via PriceCharting)",
+   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+  },
+  {
+   "d": "2023-03-13",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "eBay (via PriceCharting)",
+   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+  },
+  {
+   "d": "2023-01-31",
+   "g": "PSA 10",
+   "usd": 700,
+   "v": "eBay (via PriceCharting)",
+   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+  },
+  {
+   "d": "2023-01-30",
+   "g": "PSA 10",
+   "usd": 760,
+   "v": "eBay (via PriceCharting)",
+   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+  },
+  {
+   "d": "2022-06-30",
+   "g": "PSA 10",
+   "usd": 1200,
+   "v": "eBay (via PriceCharting)",
+   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+  }
+ ],
+ "note": "Sales on file are from 2022 to mid-2023 (eBay sold, as listed on PriceCharting). Newer sales exist but aren't checked yet; today's price may be well above these. Full five-site check still to do.",
+ "sources": [
+  "PriceCharting (eBay sold)"
+ ],
+ "searched": [],
+ "asOf": "2026-12-03",
+ "why": "scan"
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-721 cards, 6080 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+722 cards, 6085 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5868,6 +5868,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-10-20 at $6,000
 - **PSA 6.5**: 1 sale, newest 2026-11-21 at $9,900
 - **PSA 8.5**: 1 sale, newest 2026-11-01 at $25,659
+
+## 2006 Pokémon EX Dragon Frontiers Milotic δ #5 Reverse Foil
+`milotic-dragon-frontiers-reverse-foil-5` · checked 2026-12-03 · PriceCharting (eBay sold)
+
+- **PSA 10**: 5 sales, newest 2023-06-15 at $375
 
 ## 2007 Pokémon POP Series 5 Espeon Gold Star #16
 `espeon-pop-series-5-gold-star-16` · checked 2026-12-03 · eBay (3-year)
