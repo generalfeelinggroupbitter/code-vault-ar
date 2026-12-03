@@ -1,0 +1,185 @@
+-- Code: run this whole file once in Supabase (SQL Editor → New query → paste → Run). Safe to run again.
+-- 5. Gallery: AR photos people post (public, so friends see them on your profile)
+create table if not exists public.posts (
+  id uuid primary key,
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  code text not null,
+  place text not null default '',
+  path text not null,
+  slab text not null default '',
+  created_at timestamptz not null default now()
+);
+alter table public.posts enable row level security;
+drop policy if exists "posts are public" on public.posts;
+drop policy if exists "own posts add" on public.posts;
+drop policy if exists "own posts remove" on public.posts;
+create policy "posts are public" on public.posts for select using (true);
+create policy "own posts add"    on public.posts for insert with check (auth.uid() = user_id);
+create policy "own posts remove" on public.posts for delete using (auth.uid() = user_id);
+grant select on public.posts to anon, authenticated;
+grant insert, delete on public.posts to authenticated;
+insert into storage.buckets (id, name, public) values ('gallery', 'gallery', true) on conflict (id) do nothing;
+drop policy if exists "own gallery add" on storage.objects;
+drop policy if exists "own gallery remove" on storage.objects;
+create policy "own gallery add"    on storage.objects for insert with check (bucket_id = 'gallery' and (storage.foldername(name))[1] = auth.uid()::text);
+create policy "own gallery remove" on storage.objects for delete using (bucket_id = 'gallery' and (storage.foldername(name))[1] = auth.uid()::text);
+
+-- 6. Photo descriptions you can add or change later
+alter table public.posts add column if not exists caption text not null default '';
+drop policy if exists "own posts change" on public.posts;
+create policy "own posts change" on public.posts for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
+grant update on public.posts to authenticated;
+
+-- 7. Safety limits: photos only, 15 MB max each, and short text on gallery posts
+update storage.buckets set file_size_limit = 15728640, allowed_mime_types = array['image/jpeg','image/png','image/webp','image/heic'] where id in ('gallery', 'slabs');
+alter table public.posts drop constraint if exists posts_text_short;
+alter table public.posts add constraint posts_text_short check (char_length(caption) <= 500 and char_length(place) <= 80) not valid;
+
+-- 8. Shared social: people you can find, follows (crew), bases with live chat, and direct messages
+--    Everyone signed in can see the people list and public bases. Chats are readable only by their members.
+
+-- people: the public card for each Code Name (picture, bio, Instagram, who can message you)
+create table if not exists public.people (
+  user_id uuid primary key default auth.uid() references auth.users on delete cascade,
+  code text unique not null check (char_length(code) between 2 and 24),
+  pic text not null default '' check (char_length(pic) < 120000),
+  bio text not null default '' check (char_length(bio) <= 300),
+  ig text not null default '' check (char_length(ig) <= 60),
+  dm text not null default 'crew' check (dm in ('everyone','crew','allow','nobody')),
+  allows text[] not null default '{}',
+  visibility text not null default 'crew' check (char_length(visibility) <= 12),
+  slabs int not null default 0,
+  thumbs text[] not null default '{}',
+  showcase jsonb not null default '[]' check (octet_length(showcase::text) < 60000),
+  updated_at timestamptz not null default now()
+);
+alter table public.people enable row level security;
+drop policy if exists "people are listed" on public.people;
+drop policy if exists "own person add" on public.people;
+drop policy if exists "own person change" on public.people;
+create policy "people are listed" on public.people for select to authenticated using (true);
+create policy "own person add"    on public.people for insert to authenticated with check (user_id = auth.uid());
+create policy "own person change" on public.people for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+-- follows: you follow someone; two-way follows (or following a public vault) make them your crew
+create table if not exists public.follows (
+  follower uuid not null default auth.uid() references auth.users on delete cascade,
+  followee uuid not null references auth.users on delete cascade,
+  created_at timestamptz not null default now(),
+  primary key (follower, followee),
+  check (follower <> followee)
+);
+alter table public.follows enable row level security;
+drop policy if exists "see your follows" on public.follows;
+drop policy if exists "follow someone" on public.follows;
+drop policy if exists "unfollow or deny" on public.follows;
+create policy "see your follows" on public.follows for select to authenticated using (follower = auth.uid() or followee = auth.uid());
+create policy "follow someone"   on public.follows for insert to authenticated with check (follower = auth.uid());
+create policy "unfollow or deny" on public.follows for delete to authenticated using (follower = auth.uid() or followee = auth.uid());
+
+-- bases
+create table if not exists public.bases (
+  id text primary key check (char_length(id) between 3 and 60),
+  name text not null check (char_length(name) between 3 and 32),
+  about text not null default '' check (char_length(about) <= 140),
+  visibility text not null default 'public' check (visibility in ('public','private')),
+  color text not null default '#111111' check (color ~ '^#[0-9a-fA-F]{6}$'),
+  icon text not null default '' check (char_length(icon) <= 4),
+  pic text not null default '' check (char_length(pic) < 120000),
+  theme text not null default '' check (char_length(theme) <= 20),
+  created_by uuid not null default auth.uid() references auth.users on delete cascade,
+  created_at timestamptz not null default now()
+);
+create table if not exists public.base_members (
+  base_id text not null references public.bases on delete cascade,
+  user_id uuid not null default auth.uid() references auth.users on delete cascade,
+  code text not null default '',
+  joined_at timestamptz not null default now(),
+  primary key (base_id, user_id)
+);
+create table if not exists public.base_keys (
+  base_id text primary key references public.bases on delete cascade,
+  key text unique not null check (char_length(key) between 6 and 40)
+);
+create table if not exists public.base_messages (
+  id bigint generated always as identity primary key,
+  base_id text not null references public.bases on delete cascade,
+  user_id uuid not null default auth.uid() references auth.users on delete cascade,
+  code text not null default '',
+  text text not null check (char_length(text) between 1 and 500),
+  at timestamptz not null default now()
+);
+create index if not exists base_messages_by_base on public.base_messages (base_id, at desc);
+
+create or replace function public.is_member(b text) returns boolean language sql stable security definer set search_path = public as
+$$ select exists (select 1 from base_members where base_id = b and user_id = auth.uid()) $$;
+
+alter table public.bases enable row level security;
+alter table public.base_members enable row level security;
+alter table public.base_keys enable row level security;
+alter table public.base_messages enable row level security;
+drop policy if exists "see bases" on public.bases;
+drop policy if exists "make a base" on public.bases;
+drop policy if exists "change your base" on public.bases;
+drop policy if exists "delete your base" on public.bases;
+create policy "see bases"        on public.bases for select to authenticated using (visibility = 'public' or created_by = auth.uid() or public.is_member(id));
+create policy "make a base"      on public.bases for insert to authenticated with check (created_by = auth.uid());
+create policy "change your base" on public.bases for update to authenticated using (created_by = auth.uid()) with check (created_by = auth.uid());
+create policy "delete your base" on public.bases for delete to authenticated using (created_by = auth.uid());
+drop policy if exists "see members" on public.base_members;
+drop policy if exists "join public" on public.base_members;
+drop policy if exists "leave" on public.base_members;
+create policy "see members" on public.base_members for select to authenticated using (public.is_member(base_id) or exists (select 1 from public.bases b where b.id = base_id and b.visibility = 'public'));
+create policy "join public" on public.base_members for insert to authenticated with check (user_id = auth.uid() and exists (select 1 from public.bases b where b.id = base_id and (b.visibility = 'public' or b.created_by = auth.uid())));
+create policy "leave"       on public.base_members for delete to authenticated using (user_id = auth.uid());
+drop policy if exists "creator sees key" on public.base_keys;
+drop policy if exists "creator sets key" on public.base_keys;
+create policy "creator sees key" on public.base_keys for select to authenticated using (exists (select 1 from public.bases b where b.id = base_id and b.created_by = auth.uid()));
+create policy "creator sets key" on public.base_keys for insert to authenticated with check (exists (select 1 from public.bases b where b.id = base_id and b.created_by = auth.uid()));
+drop policy if exists "members read chat" on public.base_messages;
+drop policy if exists "members write chat" on public.base_messages;
+create policy "members read chat"  on public.base_messages for select to authenticated using (public.is_member(base_id));
+create policy "members write chat" on public.base_messages for insert to authenticated with check (user_id = auth.uid() and public.is_member(base_id));
+
+-- joining a private base: only with its key (the key itself is never shown to non-members)
+create or replace function public.join_with_key(k text) returns text language plpgsql security definer set search_path = public as $$
+declare b text; c text;
+begin
+  if auth.uid() is null then return null; end if;
+  select base_id into b from base_keys where upper(regexp_replace(key, '[^A-Za-z0-9]', '', 'g')) = upper(regexp_replace(k, '[^A-Za-z0-9]', '', 'g'));
+  if b is null then return null; end if;
+  select code into c from people where user_id = auth.uid();
+  insert into base_members (base_id, user_id, code) values (b, auth.uid(), coalesce(c, '')) on conflict do nothing;
+  return b;
+end $$;
+
+-- direct messages: only the two people in a chat can read it; sending respects the other person's message setting
+create table if not exists public.dms (
+  id bigint generated always as identity primary key,
+  from_id uuid not null default auth.uid() references auth.users on delete cascade,
+  to_id uuid not null references auth.users on delete cascade,
+  text text not null check (char_length(text) between 1 and 500),
+  at timestamptz not null default now()
+);
+create index if not exists dms_by_pair on public.dms (from_id, to_id, at desc);
+create or replace function public.can_dm(t uuid) returns boolean language sql stable security definer set search_path = public as $$
+  select coalesce((select case p.dm
+    when 'everyone' then true
+    when 'crew' then exists (select 1 from follows where follower = t and followee = auth.uid())
+    when 'allow' then (select code from people where user_id = auth.uid()) = any (p.allows)
+    else false end from people p where p.user_id = t), false)
+$$;
+alter table public.dms enable row level security;
+drop policy if exists "read your messages" on public.dms;
+drop policy if exists "send a message" on public.dms;
+create policy "read your messages" on public.dms for select to authenticated using (from_id = auth.uid() or to_id = auth.uid());
+create policy "send a message"     on public.dms for insert to authenticated with check (from_id = auth.uid() and public.can_dm(to_id));
+
+grant select, insert, update on public.people to authenticated;
+grant select, insert, delete on public.follows to authenticated;
+grant select, insert, update, delete on public.bases to authenticated;
+grant select, insert, delete on public.base_members to authenticated;
+grant select, insert on public.base_keys to authenticated;
+grant select, insert on public.base_messages to authenticated;
+grant select, insert on public.dms to authenticated;
+grant execute on function public.is_member(text), public.join_with_key(text), public.can_dm(uuid) to authenticated;
