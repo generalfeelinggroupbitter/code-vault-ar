@@ -3434,7 +3434,7 @@ $("holdTop").addEventListener("click", (e) => {
 $("addTop").addEventListener("click", () => { location.href = "index.html?go=add"; });
 if (VISIT) $("tbVault").href = "index.html?go=vault&vault=" + VISIT;
 // a red dot on Code Base when a base you're in has new messages (beta: sample chats; live: real ones, plus a phone notification)
-fetch("social/bases.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {
+if (false) fetch("social/bases.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {   // replaced by the live message dot in social.js
   const get = (k, d) => { try { const v = localStorage.getItem("cv.social." + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
   const me = (get("me", {}) || {}).code || "", joined = get("bases", localStorage.getItem("cv.owner") === "1" ? ["test-print-society"] : []);
   const n = (j.bases || []).filter((b) => joined.includes(b.id) && get("notify." + b.id, true) !== null).reduce((t, b) => t + (b.chat || []).filter((m) => m.from !== me && m.at > get("read." + b.id, "")).length, 0);

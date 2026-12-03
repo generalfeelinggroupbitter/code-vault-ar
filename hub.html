@@ -459,7 +459,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 
 input, textarea, select { font-size: 16px !important; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="social.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
 <body>
 <header class="top">
@@ -500,8 +500,8 @@ async function applySocial(publish) {   // pull the shared side from Supabase in
   INDEX = CVSocial.index(); BASES = CVSocial.bases();
   store.set("crew", CVSocial.crew()); store.set("requests", CVSocial.requests()); store.set("sent", CVSocial.sent()); store.set("following", CVSocial.crew()); store.set("bases", CVSocial.myBaseIds());
   BASES.forEach((b) => { store.set("bpic." + b.id, b.pic || ""); if (b.theme) store.set("bgym." + b.id, b.theme); });
-  if (publish) { const me = myProfile();
-    CVSocial.publishMe(me, { allows: myDmAllow() }).then(() => me.code && me.visibility !== "private" && CVSocial.publishShowcase(MINE.map((x) => ({ id: x.id, name: x.name, sub: x.sub || "", grader: (x.info || {}).grader, grade: (x.info || {}).grade, cert: (x.info || {}).cert, front: x.frontBlob || x.front, back: x.backBlob || x.back, sig: x.sig || "" })))).catch(() => {}); }
+  if (publish) CVSocial.autoPublish();   // your card and shared vault (private vaults are still shared with your crew; the page decides who sees them)
+  CVSocial.notifyCheck();
   return true;
 }
 const socSig = () => JSON.stringify([INDEX.map((p) => p.code + p.updated), BASES.map((b) => b.id + (b.members || []).length + (b.chat || []).length), store.get("crew", []), store.get("requests", [])]);
@@ -698,7 +698,8 @@ function subTabs(main, cur) {
   const t = el("div", "subtabs");
   [["base", "Room"], ["base/bases", "Bases"], ["base/discover", "Discover"], ["base/crew", "Crew"], ["base/messages", "Messages"]].forEach(([r, label]) => {
     const b = el("button", "", label); b.type = "button"; b.setAttribute("aria-pressed", String(r === cur)); b.addEventListener("click", () => go(r));
-    if (r === "base/bases" && totalUnread()) b.append(el("i", "dot")); t.append(b);
+    if (r === "base/bases" && totalUnread()) b.append(el("i", "dot"));
+    if (r === "base/messages" && live() && CVSocial.unreadDms().length) b.append(el("i", "dot")); t.append(b);
   });
   main.append(t);
   const DESC = { base: "Your own room, just for you: others can see your vault, never your room. Anything that wiggles opens something: your display, vault, gallery or Instagram. Tap the bed for a nap or the console for a quick game.",
@@ -1282,7 +1283,8 @@ function renderMessages(main) {
     const p = INDEX.find((x) => x.code === code) || { code, color: "#111" };
     const r = el("button", "row"); r.type = "button"; const tx = el("div", "tx");
     tx.append(el("b", "", "@" + code), el("small", "", (last.mine === false ? "" : "You: ") + last.text));
-    r.append(avatar(p), tx, el("span", "tag", new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })));
+    const nu = live() ? CVSocial.unreadDmFrom(code) : 0;
+    r.append(avatar(p), tx, nu ? el("span", "badge", String(nu)) : el("span", "tag", new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })));
     r.addEventListener("click", () => go("dm/" + code)); main.append(r);
   });
   const can = INDEX.filter((p) => canMessage(p) && !th.some((t) => t.code === p.code));
@@ -1294,7 +1296,7 @@ function renderMessages(main) {
 function renderDM(main, code) {
   const p = INDEX.find((x) => x.code === code); if (!p) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
   if (!canMessage(p)) { go("@" + code); return; }
-  document.body.classList.add("chatting");
+  document.body.classList.add("chatting"); if (live()) { CVSocial.markDmRead(code); CVSocial.notifyCheck(); }
   const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base/messages")));
   const t = el("div", "tx"); t.append(el("b", "", "@" + code), el("small", "", inCrew(code) ? "In your crew" : "Not in your crew")); head.append(back, avatar(p, 40), t); main.append(head);
   const list = el("div", "chlist"); main.append(list);
@@ -1617,7 +1619,7 @@ function render() {
   $("about").textContent = "";
   document.body.classList.remove("chatting");
   document.body.classList.toggle("softpg", /^base\/(bases|discover|crew|messages)$/.test(h));
-  $("tCodebase").classList.toggle("has", totalUnread() > 0);
+  $("tCodebase").classList.toggle("has", totalUnread() > 0 || !!(live() && CVSocial.unreadDms().length));
   if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
   else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else if (h === "base/messages") renderMessages(main); else if (h === "base/bases") renderMyBases(main); else if (h.startsWith("room/")) renderHomeRoom(main, h.slice(5)); else renderHomeRoom(main);
 }

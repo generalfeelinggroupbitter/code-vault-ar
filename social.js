@@ -141,6 +141,60 @@
     jset("cv.soc.showsig", sh);
   }
 
+  // ---- your shared vault and card go up from whichever page you open (not just Code Base)
+  const idbAll = () => new Promise((res) => { try { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" });
+    r.onsuccess = () => { try { const q2 = r.result.transaction("slabs", "readonly").objectStore("slabs").getAll(); q2.onsuccess = () => res(q2.result || []); q2.onerror = () => res([]); } catch (e) { res([]); } }; r.onerror = () => res([]); } catch (e) { res([]); } });
+  let pubRun = null;
+  function autoPublish() {
+    if (pubRun) return pubRun;
+    pubRun = (async () => {
+      const me = jget("cv.social.me", {}); if (!S.on || !me.code) return;
+      await publishMe(me, { allows: jget("cv.social.dmallow", []) });
+      const list = [];
+      if (localStorage.getItem("cv.owner") === "1") try {   // the owner's built-in slabs
+        const hid = jget("cvar.hidden", []), j = await (await fetch("slabs.json", { cache: "no-cache" })).json();
+        j.filter((x) => !x.grail && !hid.includes(x.id)).forEach((x) => { const i = x.info || {}; list.push({ id: x.id, name: x.name, sub: x.sub || "", grader: i.grader, grade: i.grade, cert: i.cert, front: x.front, back: x.back, sig: "app" }); });
+      } catch (e) {}
+      (await idbAll()).forEach((x) => { const i = x.info || {}; list.push({ id: x.id, name: x.name || "My slab", sub: x.set || "", grader: i.grader || x.grader, grade: i.grade || x.grade, cert: i.cert || x.cert, front: x.front, back: x.back, sig: String((x.front && x.front.size) || "") + "-" + String((x.back && x.back.size) || "") }); });
+      await publishShowcase(list);
+    })().catch(() => {}).finally(() => setTimeout(() => (pubRun = null), 30000));
+    return pubRun;
+  }
+
+  // ---- new messages: a dot on Code Base, a little banner, and the app badge
+  const dmRead = () => jget("cv.soc.dmread", {});
+  const markDmRead = (code) => { const r = dmRead(); r[code] = new Date().toISOString(); jset("cv.soc.dmread", r); };
+  const unreadDms = () => { const r = dmRead(); return S.dms.filter((m) => m.to_id === S.uid && m.at > (r[codeOf(m.from_id)] || "")); };
+  const unreadDmFrom = (code) => unreadDms().filter((m) => codeOf(m.from_id) === code).length;
+  function unreadBase() {
+    const me = jget("cv.social.me", {}).code || ""; let n = 0, last = null;
+    Object.entries(S.msgs).forEach(([id, L]) => { if (jget("cv.social.notify." + id, true) === null) return; const rd = jget("cv.social.read." + id, ""); L.forEach((m) => { if (m.code !== me && m.at > rd) { n++; if (!last || m.at > last.at) last = { ...m, base: id }; } }); });
+    return { n, last };
+  }
+  function banner(text, href) {
+    if (!document.body) return; let b = document.getElementById("cvBanner");
+    if (!b) { b = document.createElement("a"); b.id = "cvBanner"; b.style.cssText = "position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:9999;display:block;padding:12px 16px;border-radius:16px;background:#111;color:#fff;font:600 14px/1.35 Poppins,sans-serif;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3);transform:translateY(-140%);transition:transform .3s"; document.body.append(b); }
+    b.textContent = text; b.href = href; requestAnimationFrame(() => (b.style.transform = "none"));
+    clearTimeout(banner.t); banner.t = setTimeout(() => (b.style.transform = "translateY(-140%)"), 4500);
+  }
+  function notifyCheck() {
+    if (!S.on) return 0;
+    const dms = unreadDms(), bs = unreadBase(), n = dms.length + bs.n;
+    document.querySelectorAll('a[href="hub.html"], #tCodebase').forEach((t) => t.classList.toggle("has", n > 0));
+    try { if (navigator.setAppBadge) n ? navigator.setAppBadge(n) : navigator.clearAppBadge(); } catch (e) {}
+    const seen = jget("cv.soc.seen", { dm: 0, base: "" }), h = location.hash;
+    const newDm = dms.filter((m) => m.id > seen.dm).pop();
+    if (newDm && h !== "#dm/" + codeOf(newDm.from_id)) banner("💬 @" + codeOf(newDm.from_id) + ": " + newDm.text.slice(0, 80), "hub.html#dm/" + codeOf(newDm.from_id));
+    else if (bs.last && bs.last.at > seen.base && h !== "#b/" + bs.last.base) { const b = S.bases.find((x) => x.id === bs.last.base); banner("💬 " + (b ? b.name : "Your base") + " · @" + bs.last.code + ": " + bs.last.text.slice(0, 70), "hub.html#b/" + bs.last.base); }
+    jset("cv.soc.seen", { dm: Math.max(seen.dm, ...dms.map((m) => m.id), 0), base: bs.last && bs.last.at > seen.base ? bs.last.at : seen.base });
+    return n;
+  }
+  if (!window.CV_SOCIAL_MANUAL) {   // display case and AR pages: catch up quietly, publish your vault, and keep an eye out for messages
+    const tick = async () => { if (document.hidden) return; await load(); notifyCheck(); };
+    setTimeout(async () => { await load(); autoPublish(); notifyCheck(); }, 1500);
+    setInterval(tick, 20000);
+  }
+
   window.CVSocial = { S, load, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
-    publishMe, publishShowcase, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf };
+    publishMe, publishShowcase, autoPublish, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf };
 })();
