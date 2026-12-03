@@ -371,6 +371,16 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .room .scene .wg { transform-box: fill-box; transform-origin: center; animation: wig 4.5s ease-in-out infinite; }
 @keyframes wig { 0%, 80%, 100% { transform: rotate(0) scale(1); } 84% { transform: rotate(-2.5deg) scale(1.03); } 88% { transform: rotate(2.5deg) scale(1.03); } 92% { transform: rotate(-1.2deg) scale(1.01); } 96% { transform: rotate(0) scale(1); } }
 @media (prefers-reduced-motion: reduce) { .room .scene .wg { animation: none; } }
+.wgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 12px; background: #7bc96f; border-radius: 18px; }
+.whole { position: relative; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(ellipse at 50% 62%, #3b2a1e 0 46%, #5a3f2b 47% 58%, transparent 59%); overflow: hidden; }
+.wmole { position: absolute; left: 50%; bottom: -70%; width: 46%; height: 70%; transform: translateX(-50%); border: 0; padding: 0; border-radius: 6px; cursor: pointer; transition: bottom .14s ease-out;
+  background: linear-gradient(#e80012 0 14%, #fff 14% 18%, var(--c, #ffd23f) 18% 92%, #fff 92%); box-shadow: 0 0 0 3px #fff, 0 4px 8px rgba(0,0,0,.3); }
+.wmole.up { bottom: 16%; } .wmole.bad { background: #111; } .wmole.bad::after { content: "✕"; color: #fff; font: 900 20px Poppins, sans-serif; position: absolute; inset: 0; display: grid; place-items: center; }
+.wmole.hit { transform: translateX(-50%) scale(.8) rotate(-8deg); filter: brightness(1.3); } .wmole.miss { background: #e80012; }
+.mgbox .big { margin-top: 10px; }
+.roomdesc { margin: -6px 2px 12px; } .roomdesc .tabdesc { margin: 0 0 8px; }
+.rtap { display: block; font: 800 11px Poppins, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
+.rchips { display: flex; flex-wrap: wrap; gap: 6px; } .rchips span { background: var(--soft); border-radius: 99px; padding: 5px 10px; font: 600 12px Poppins, sans-serif; color: #3d4046; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -601,12 +611,16 @@ function subTabs(main, cur) {
     if (r === "base/bases" && totalUnread()) b.append(el("i", "dot")); t.append(b);
   });
   main.append(t);
-  const DESC = { base: "Your own room, just for you: others can see your vault, never your room. Anything that wiggles opens something: your display, vault, gallery or Instagram. Tap the bed for a nap or the console for a game.",
+  const DESC = { base: "Your own room, just for you: others can see your vault, never your room. Anything that wiggles opens something: your display, vault, gallery or Instagram. Tap the bed for a nap or the console for a quick game.",
     "base/bases": "The clubs you've joined. Tap a base to chat and hang out with its members.",
     "base/discover": "Find public bases for what you collect, or enter a key to join a private one.",
     "base/crew": "The collectors you follow and the friends you've added. Search a Code Name to add someone.",
     "base/messages": "Your one-to-one chats with other collectors." };
-  if (DESC[cur]) main.append(el("p", "tabdesc", DESC[cur]));
+  if (cur === "base") {   // the room: one short line, then what you can tap
+    const d = el("div", "roomdesc"); d.append(el("p", "tabdesc", "Your own space. Only you see it, others see your vault."));
+    const chips = el("div", "rchips"); [["🖼️", "Display"], ["🗂️", "Vault"], ["📸", "Gallery"], ["📱", "Instagram"], ["💤", "Nap"], ["🎮", "Game"]].forEach(([i, t]) => chips.append(el("span", "", i + " " + t)));
+    d.append(el("small", "rtap", "Tap anything that wiggles"), chips); main.append(d);
+  } else if (DESC[cur]) main.append(el("p", "tabdesc", DESC[cur]));
 }
 function keyBox(main, label) {
   const f = el("div", "keybox"), i = el("input"), b = el("button", "mini", "Join"); b.type = "button";
@@ -1197,34 +1211,37 @@ async function openGallery(code, own) {
 }
 const igHandle = (v) => String(v || "").trim().replace(/^https?:\/\/(www\.)?instagram\.com\//i, "").replace(/^@/, "").replace(/[/?#].*$/, "").replace(/[^A-Za-z0-9._]/g, "").slice(0, 30);
 function igLink(h, cls) { const a = el("a", cls || "mini ghost", "📷 @" + h); a.href = "https://instagram.com/" + encodeURIComponent(h); a.target = "_blank"; a.rel = "noopener"; return a; }
-/* Slab Catch: a quick game on the room's console. Catch the slabs, dodge the fakes, 30 seconds */
+/* Whack-a-Slab: slabs pop out of the holes. Tap the real ones fast, leave the fakes alone. 30 seconds */
 function miniGame(done) {
   const ov = el("div", "mg"), box = el("div", "mgbox"), hd = el("div", "mghd"), sc = el("b", "", "0"), tm = el("span", "", "30s"), x = el("button", "mgx", "✕"); x.type = "button";
-  hd.append(el("span", "mgt", "🎮 Slab Catch"), sc, tm, x); const cv = document.createElement("canvas"); cv.className = "mgc"; const hint = el("div", "mghint", "Drag to catch the slabs. Dodge the fakes ❌");
-  box.append(hd, cv, hint); ov.append(box); document.body.append(ov);
-  const W = cv.width = 320, H = cv.height = 420, g = cv.getContext("2d"); let px = W / 2, score = 0, left = 30, items = [], t0 = performance.now(), last = t0, spawn = 0, over = false, raf = 0;
-  const best = store.get("game.best", 0);
-  const move = (e) => { const r = cv.getBoundingClientRect(), cx = (e.touches ? e.touches[0].clientX : e.clientX) - r.left; px = Math.max(30, Math.min(W - 30, cx / r.width * W)); };
-  cv.addEventListener("pointermove", move); cv.addEventListener("pointerdown", move); cv.addEventListener("touchmove", (e) => { e.preventDefault(); move(e); }, { passive: false });
-  const end = () => { if (over) return; over = true; cancelAnimationFrame(raf); if (score > best) store.set("game.best", score);
-    g.fillStyle = "rgba(255,255,255,.92)"; g.fillRect(0, 0, W, H); g.fillStyle = "#111"; g.textAlign = "center"; g.font = "900 34px Poppins, sans-serif"; g.fillText(score + " slabs", W / 2, H / 2 - 10);
-    g.font = "700 15px Poppins, sans-serif"; g.fillStyle = "#6d7178"; g.fillText(score > best ? "New best!" : "Best: " + best, W / 2, H / 2 + 22); hint.textContent = "Tap ✕ to head back to your room"; };
-  const close = () => { over = true; cancelAnimationFrame(raf); ov.remove(); done && done(); };
-  x.addEventListener("click", close);
-  const frame = (now) => {
-    if (over) return; const dt = Math.min(.05, (now - last) / 1000); last = now; left = Math.max(0, 30 - (now - t0) / 1000); tm.textContent = Math.ceil(left) + "s"; if (!left) { end(); return; }
-    spawn -= dt; if (spawn <= 0) { spawn = .55 - Math.min(.3, (30 - left) / 100); items.push({ x: 20 + Math.random() * (W - 40), y: -40, v: 140 + Math.random() * 90 + (30 - left) * 5, bad: Math.random() < .22, c: ["#ffd23f", "#5ec8ff", "#ff8fb1", "#7bd88f", "#ff9f43"][Math.floor(Math.random() * 5)] }); }
-    g.fillStyle = "#f7f1ea"; g.fillRect(0, 0, W, H);
-    items.forEach((it) => { it.y += it.v * dt;
-      if (it.bad) { g.fillStyle = "#111"; g.beginPath(); g.roundRect(it.x - 15, it.y - 22, 30, 44, 5); g.fill(); g.fillStyle = "#fff"; g.font = "800 18px Poppins"; g.textAlign = "center"; g.fillText("✕", it.x, it.y + 6); }
-      else { g.fillStyle = "#fff"; g.beginPath(); g.roundRect(it.x - 15, it.y - 22, 30, 44, 5); g.fill(); g.strokeStyle = "#e4e4e7"; g.stroke(); g.fillStyle = "#e80012"; g.fillRect(it.x - 11, it.y - 18, 22, 6); g.fillStyle = it.c; g.fillRect(it.x - 11, it.y - 9, 22, 27); }
-      if (it.y > H - 62 && it.y < H - 30 && Math.abs(it.x - px) < 40) { it.hit = true; score = Math.max(0, score + (it.bad ? -2 : 1)); sc.textContent = String(score); if (it.bad) { box.classList.add("shake"); setTimeout(() => box.classList.remove("shake"), 300); } } });
-    items = items.filter((it) => !it.hit && it.y < H + 50);
-    g.fillStyle = "#e80012"; g.beginPath(); g.roundRect(px - 40, H - 44, 80, 22, 11); g.fill(); g.fillStyle = "#fff"; g.font = "800 11px Poppins"; g.textAlign = "center"; g.fillText("VAULT", px, H - 29);
-    raf = requestAnimationFrame(frame);
+  hd.append(el("span", "mgt", "🔨 Whack-a-Slab"), sc, tm, x);
+  const grid = el("div", "wgrid"), hint = el("div", "mghint", "Tap the slabs as they pop up. Leave the ✕ fakes alone!"), go2 = el("button", "big wide", "Start"); go2.type = "button";
+  const holes = [...Array(9)].map(() => { const h = el("div", "whole"), m = el("button", "wmole"); m.type = "button"; h.append(m); grid.append(h); return { h, m, up: false, bad: false, t: 0 }; });
+  box.append(hd, grid, hint, go2); ov.append(box); document.body.append(ov);
+  const COL = ["#ffd23f", "#5ec8ff", "#ff8fb1", "#7bd88f", "#ff9f43", "#9b8cff"], best = store.get("game.best2", 0);
+  let score = 0, t0 = 0, timer = 0, pop = 0, over = false, running = false;
+  const down = (o) => { o.up = false; o.m.classList.remove("up", "bad", "hit", "miss"); };
+  holes.forEach((o) => o.m.addEventListener("click", () => {
+    if (!running || !o.up) return;
+    if (o.bad) { score = Math.max(0, score - 2); o.m.classList.add("miss"); box.classList.add("shake"); setTimeout(() => box.classList.remove("shake"), 300); try { navigator.vibrate && navigator.vibrate(60); } catch (e) {} }
+    else { score++; o.m.classList.add("hit"); try { navigator.vibrate && navigator.vibrate(12); } catch (e) {} }
+    sc.textContent = String(score); o.up = false; setTimeout(() => down(o), 220);
+  }));
+  const popOne = () => {
+    if (!running) return; const free = holes.filter((o) => !o.up); if (free.length) {
+      const o = free[Math.floor(Math.random() * free.length)], left = 30 - (Date.now() - t0) / 1000, stay = Math.max(520, 1100 - (30 - left) * 20);
+      o.up = true; o.bad = Math.random() < .22; o.m.style.setProperty("--c", COL[Math.floor(Math.random() * COL.length)]); o.m.classList.toggle("bad", o.bad); o.m.classList.add("up");
+      clearTimeout(o.t); o.t = setTimeout(() => { if (o.up) down(o); }, stay); }
+    pop = setTimeout(popOne, Math.max(330, 700 - (Date.now() - t0) / 60));
   };
-  raf = requestAnimationFrame(frame);
+  const finish = () => { running = false; over = true; clearInterval(timer); clearTimeout(pop); holes.forEach(down); if (score > best) store.set("game.best2", score);
+    hint.textContent = score > best ? "New best! " + score + " slabs" : score + " slabs · best " + Math.max(best, score); go2.style.display = ""; go2.textContent = "Play again"; };
+  const start = () => { score = 0; sc.textContent = "0"; t0 = Date.now(); running = true; over = false; go2.style.display = "none"; hint.textContent = "Tap the slabs as they pop up. Leave the ✕ fakes alone!";
+    timer = setInterval(() => { const l = Math.max(0, 30 - (Date.now() - t0) / 1000); tm.textContent = Math.ceil(l) + "s"; if (!l) finish(); }, 200); popOne(); };
+  go2.addEventListener("click", start);
+  x.addEventListener("click", () => { running = false; clearInterval(timer); clearTimeout(pop); ov.remove(); done && done(); });
 }
+
 async function renderProfile(main, code) {
   if (code && code === myProfile().code) { go("me"); return; }   // your own profile: no follow or message buttons, just your page
   const p0 = INDEX.find((p) => p.code === code); if (!p0) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
