@@ -601,7 +601,7 @@ function subTabs(main, cur) {
     if (r === "base/bases" && totalUnread()) b.append(el("i", "dot")); t.append(b);
   });
   main.append(t);
-  const DESC = { base: "Your own room. Anything that wiggles opens something: your display, vault, gallery or Instagram. Tap the bed for a nap or the console for a game. Crew friends who are online drop by here too.",
+  const DESC = { base: "Your own room, just for you: others can see your vault, never your room. Anything that wiggles opens something: your display, vault, gallery or Instagram. Tap the bed for a nap or the console for a game.",
     "base/bases": "The clubs you've joined. Tap a base to chat and hang out with its members.",
     "base/discover": "Find public bases for what you collect, or enter a key to join a private one.",
     "base/crew": "The collectors you follow and the friends you've added. Search a Code Name to add someone.",
@@ -946,7 +946,8 @@ function goOnline() {
 }
 const isOnline = (code) => ONLINE.has(code);
 function renderHomeRoom(main, host) {   // Code Base home: your room (friends come over), then your bases
-  const me = myProfile(), visiting = host && host !== me.code ? INDEX.find((p) => p.code === host) : null;
+  const me = myProfile(); if (host && host !== me.code) { go("@" + host); return; }   // rooms are private: other people see your vault, never your room
+  const visiting = null;
   if (visiting) {
     const back = el("button", "back", "← Your room"); back.type = "button"; back.addEventListener("click", () => go("base")); main.append(back);
     main.append(el("div", "rtitle", "@" + visiting.code + "'s room"));
@@ -1028,7 +1029,6 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
     btn("🗂", "View vault", () => go("@" + p.code));
     btn("✉️", "Message", () => (canMessage(p) ? go("dm/" + p.code) : go("@" + p.code)));
     btn("🕺", "Dance together", () => { card.hidden = true; dance(a); });
-    if (!p.host) btn("🏠", "Visit their room", () => go("room/" + p.code));
     if (p.ig) btn("📷", "Instagram", () => window.open("https://instagram.com/" + encodeURIComponent(igHandle(p.ig)), "_blank", "noopener"));
     card.append(acts);
   }
