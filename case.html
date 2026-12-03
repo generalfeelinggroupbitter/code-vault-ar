@@ -3,7 +3,7 @@
 </style><script>(function () { if (!navigator.standalone) return; var f = function () { var h = Math.max(screen.height, screen.width) , w = Math.min(screen.height, screen.width), tall = innerHeight > innerWidth ? h : w, gap = Math.max(0, Math.min(140, tall - innerHeight)); document.documentElement.style.setProperty("--iosgap", gap + "px"); }; f(); addEventListener("resize", f); addEventListener("orientationchange", function () { setTimeout(f, 300); }); })();</script>
 </head><body>
 <title>code</title>
-<script>(function(){try{var q=/[?&]owner=1/.test(location.search),o=localStorage.getItem("cv.owner");if(q)o="1";if(o===null){o=["cvar.current","cvar.lastScan","cvar.order.mine","cvar.vtab","cvar.history","cvar.beta"].some(function(k){return localStorage.getItem(k)!==null})?"1":"0";}localStorage.setItem("cv.owner",o);}catch(e){}})();   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */</script>
+<script>(function(){try{if(localStorage.getItem("cv.owner")===null)localStorage.setItem("cv.owner","0");var m=location.search.match(/[?&]owner=([A-Za-z0-9_-]{8,})/);if(m&&window.crypto&&crypto.subtle){crypto.subtle.digest("SHA-256",new TextEncoder().encode(m[1])).then(function(b){var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");var u=location.pathname+location.search.replace(/[?&]owner=[^&]*/,"").replace(/^&/,"?");if(h==="c1b9e342b26c01c4e3fd10faf4c5f0f83558d2de5572a9458f17cce9647317e5"){localStorage.setItem("cv.owner","1");location.replace(u);}});}}catch(e){}})();   /* the owner's phone is unlocked only with the owner's private link; everyone else is a normal member */   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */</script>
 <meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="code">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="icons/code3-apple-touch-icon.png"><link rel="icon" type="image/png" href="icons/code3-icon-192.png">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -3598,7 +3598,7 @@ function confirmFresh(back) {
   const me = store.get(ME, {}), owner = localStorage.getItem("cv.owner") === "1", body = $("gateBody");
   err(""); $("gate").hidden = false; $("gate").classList.remove("ob");
   body.innerHTML = "<h2>Start a new account?</h2><p>This phone has <b></b>. Starting fresh deletes that account's vault, scans, bases and settings from this phone. It can't be undone.</p>" +
-    (owner ? '<p class="gwarn">This is your owner phone. Your app\'s slabs come back any time by opening the link with ?owner=1 on the end.</p>' : "") +
+    (owner ? '<p class="gwarn">This is your owner phone. Your app\'s slabs come back any time by opening your private owner link.</p>' : "") +
     '<button class="gbtn red" id="gFresh" type="button">Delete and start fresh</button><button class="gbtn alt" id="gKeep" type="button">Keep it</button>';
   body.querySelector("b").textContent = me.code ? "@" + me.code : "an account";
   $("gFresh").addEventListener("click", () => { $("gFresh").disabled = true; $("gFresh").textContent = "Clearing…"; wipePhone(); });

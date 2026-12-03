@@ -76,3 +76,8 @@ alter table public.posts add column if not exists caption text not null default 
 drop policy if exists "own posts change" on public.posts;
 create policy "own posts change" on public.posts for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
 grant update on public.posts to authenticated;
+
+-- 7. Safety limits: photos only, 15 MB max each, and short text on gallery posts
+update storage.buckets set file_size_limit = 15728640, allowed_mime_types = array['image/jpeg','image/png','image/webp','image/heic'] where id in ('gallery', 'slabs');
+alter table public.posts drop constraint if exists posts_text_short;
+alter table public.posts add constraint posts_text_short check (char_length(caption) <= 500 and char_length(place) <= 80) not valid;

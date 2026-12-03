@@ -5,7 +5,7 @@
   const SB = window.CV_SUPABASE; if (!SB) return;
   const AUTH = "cv.auth", GONE = "cv.sync.gone", SENT = "cv.sync.sent";
   const SYNC_KEYS = (k) => (k.startsWith("cv.social.") || k === "cv.tour.done" || k === "cvar.hidden" || k.startsWith("cvar.order.") ||
-    k === "cvar.info" || k === "cvar.comp" || k === "cvar.seenVals" || k.startsWith("codevault."));
+    k === "cv.scansUsed" || k === "cvar.info" || k === "cvar.comp" || k === "cvar.seenVals" || k.startsWith("codevault."));
   const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
   const jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
@@ -54,7 +54,7 @@
   async function pullProfile(a) {
     const r = await rest(a, "profiles?select=code,data&id=eq." + uidOf(a)); if (!r.ok) return null;
     const rows = await r.json(); const row = rows[0]; if (!row) return null;
-    Object.entries(row.data || {}).forEach(([k, v]) => { if (SYNC_KEYS(k) && typeof v === "string") try { localStorage.setItem(k, v); } catch (e) {} });
+    Object.entries(row.data || {}).forEach(([k, v]) => { if (SYNC_KEYS(k) && typeof v === "string") try { if (k === "cv.scansUsed") v = String(Math.max(parseInt(v) || 0, parseInt(localStorage.getItem(k)) || 0)); localStorage.setItem(k, v); } catch (e) {} });   // free scans used: the higher count wins, so reinstalling doesn't reset it
     const sent = jget(SENT, {}); sent.profile = hash(JSON.stringify(profilePayload())); jset(SENT, sent);
     return row;
   }

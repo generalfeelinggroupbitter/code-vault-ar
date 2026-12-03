@@ -845,7 +845,8 @@ function lookFor(p) {
 }
 function shade(hex, f) { const n = parseInt(hex.slice(1), 16), c = (v) => Math.max(0, Math.min(255, Math.round(v * f))); return "#" + [n >> 16, (n >> 8) & 255, n & 255].map((v) => c(v).toString(16).padStart(2, "0")).join(""); }
 function charSVG(look, size) {
-  const L = { ...lookFor({ code: "x" }), ...look }, C = L.color, D = shade(C, .82), ink = "#2a2230", light = C === "#f4f4f5" || C === "#f6c28b" || C === "#c7ccd6";
+  const L = { ...lookFor({ code: "x" }), ...look }; ["color", "outfit"].forEach((k) => { if (L[k] && L[k] !== "none" && !/^#[0-9a-f]{3,8}$/i.test(L[k])) L[k] = k === "color" ? "#9aa3ad" : "none"; });   // only plain colours reach the drawing
+  const C = L.color, D = shade(C, .82), ink = "#2a2230", light = C === "#f4f4f5" || C === "#f6c28b" || C === "#c7ccd6";
   const sp = L.species, robot = sp === "robot";
   const ears = { cat: `<path d="M27 26 L31 6 L45 20 Z" fill="${C}"/><path d="M69 26 L65 6 L51 20 Z" fill="${C}"/><path d="M31 21 L33 11 L40 19Z" fill="#ffb3c1"/><path d="M65 21 L63 11 L56 19Z" fill="#ffb3c1"/>`,
     fox: `<path d="M25 28 L27 2 L46 20 Z" fill="${C}"/><path d="M71 28 L69 2 L50 20 Z" fill="${C}"/><path d="M27 10 L27 3 L33 9Z" fill="${ink}"/><path d="M69 10 L69 3 L63 9Z" fill="${ink}"/>`,
