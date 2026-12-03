@@ -12,7 +12,7 @@
     "TEST PRINTS"
   ],
   "certs": {
-    "137638168": "PSA 9"
+    "137638168": "PSA 10"
   },
   "sales": [
     {
@@ -734,10 +734,16 @@
       "g": "PSA 10",
       "usd": 48,
       "v": "eBay (fixed price)"
+    },
+    {
+      "d": "2026-11-26",
+      "g": "PSA 10",
+      "usd": 100,
+      "v": "eBay (best offer)"
     }
   ],
   "noSales": [],
-  "note": "Japanese 324/S-P promo, given as a bonus pack with 2022 Sword & Shield booster boxes (the Lugia Get Challenge promotion). The Korean Get Challenge Lugia V (#187) is a different card. PSA 10 rose from about $50 (2025) to $100-170 in late 2026; PSA 9 sells around $45.",
+  "note": "Japanese 324/S-P promo, given as a bonus pack with 2022 Sword & Shield booster boxes (the Lugia Get Challenge promotion). The Korean Get Challenge Lugia V (#187) is a different card. PSA 10 rose from about $50 (2025) to $100-170 in late 2026. Re-check queued 2026-12-03: confirm Alt/eBay best-offer rows are accepted prices, not listing prices (e.g. 2026-10-07 $190, 2026-10-23 $168).",
   "sources": [
     "Alt",
     "eBay (3-year)",
@@ -748,8 +754,6 @@
   "why": "scan",
   "lang": "jp",
   "searched": [
-    "Alt",
-    "eBay",
     "Goldin",
     "Fanatics",
     "Heritage"

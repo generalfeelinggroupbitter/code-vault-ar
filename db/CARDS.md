@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-721 cards, 6079 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+721 cards, 6080 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5968,7 +5968,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2022 Pokémon Japanese Sword & Shield S-P Promo Lugia V #324 (Booster Box Bonus Pack)
 `lugia-v-sp-324-get-challenge-jp` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics
 
-- **PSA 10**: 76 sales, newest 2026-11-19 at $109
+- **PSA 10**: 77 sales, newest 2026-11-26 at $100
 - **PSA 9**: 36 sales, newest 2026-12-01 at $45
 - **PSA 8**: 2 sales, newest 2026-11-15 at $20
 - **PSA 6**: 1 sale, newest 2025-09-07 at $20
