@@ -1830,14 +1830,21 @@ function scanLimitSheet() {
   w = document.createElement("div"); w.id = "scanLimit"; w.innerHTML = '<div class="slbox"><div class="slic">📷</div><h3>You\'ve used your 3 free scans</h3><p>Scanning is limited while Code is in beta. AR is unlimited, so add your own slabs and keep playing with them.</p><button type="button" class="slok">Got it</button></div>';
   w.addEventListener("click", (e) => { if (e.target === w || e.target.closest(".slok")) w.hidden = true; }); document.body.append(w);
 }
+function countScan() {
+  if (OWNER || scanCounted) return; scanCounted = true;
+  try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {}
+  showFreeLeft(); const n = FREE_SCANS - scansUsed(); toast(n > 0 ? n + " free scan" + (n === 1 ? "" : "s") + " left" : "That was your last free scan");
+}
 async function visionRead(frame, b, vw, vh) {
-  if (!OWNER && !scanCounted) { if (scansUsed() >= FREE_SCANS) { scanLimitSheet(); return null; } scanCounted = true; try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {} showFreeLeft(); const n = FREE_SCANS - scansUsed(); toast(n > 0 ? n + " free scan" + (n === 1 ? "" : "s") + " left" : "That was your last free scan"); }
+  if (!OWNER && !scanCounted && scansUsed() >= FREE_SCANS) { scanLimitSheet(); return null; }
   if (visionN >= (OWNER ? 30 : 12) || performance.now() < visionWait) return null; visionN++;
   // the whole picture, so the label is read even when the slab isn't lined up with the frame
   const k = Math.min(1, 1568 / Math.max(vw, vh)), c = cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
   try {
     const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.86) }), signal: ctl.signal });
-    if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none) visionWait = performance.now() + 2500; return o && !o.error ? o : null;
+    if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none) visionWait = performance.now() + 2500;
+    if (o && !o.error && !o.none && (o.name || o.cert)) countScan();   // a free scan is used only when a slab is actually read, not when the camera opens
+    return o && !o.error ? o : null;
   } catch (e) { return null; } finally { clearTimeout(t); }
 }
 function visionL(o) {
