@@ -5965,7 +5965,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-29 at $800
 - **PSA 7**: 1 sale, newest 2026-11-24 at $600
 
-## 2022 Pokémon Japanese S-P Promo Lugia V #324 (Lugia Get Challenge)
+## 2022 Pokémon Japanese Sword & Shield S-P Promo Lugia V #324 (Booster Box Bonus Pack)
 `lugia-v-sp-324-get-challenge-jp` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics
 
 - **PSA 10**: 76 sales, newest 2026-11-19 at $109

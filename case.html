@@ -3303,7 +3303,8 @@ async function dbSync() {
     await Promise.all(Object.keys(CV_INFO).map(async (cert) => { const c = by[cert]; if (!c) return;
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json(), d = CV_INFO[cert];
         if (j.sales && j.sales.length) d.sales = j.sales; if (j.pop && j.pop.length) d.pop = j.pop; if (j.story && j.story.length) d.story = j.story;
-        d.source = (j.sources || []).join(" · ") || d.source; d.asOf = j.asOf; delete d.market; } catch (e) {} }));
+        d.source = (j.sources || []).join(" · ") || d.source; d.asOf = j.asOf; delete d.market;
+        const cg = (j.certs || {})[cert]; if (cg) { const m = String(cg).match(/^(\S+)\s+(.+)$/); if (m) { d.grader = m[1]; d.grade = m[2]; } } } catch (e) {} }));   // the grade on file for this cert wins
     cvFor = null;   // rebuild the info for the slab on display
   } catch (e) {}
 }

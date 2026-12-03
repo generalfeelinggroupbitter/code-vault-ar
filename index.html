@@ -1610,7 +1610,8 @@ async function dbFind(L) {
   }
   if (!hit) return null;
   try { const c = await (await fetch("db/cards/" + hit.id + ".json?a=" + encodeURIComponent(hit.a || ""))).json();
-    return { name: c.name, sales: c.sales || [], pop: c.pop, story: c.story, note: c.note, live: c.live, liveAsOf: c.liveAsOf, source: (c.sources || []).join(" · "), asOf: c.asOf, verified: c.asOf, dbId: c.id, fuzzy: !!hit.fuzzy };
+    const certGrade = cert && c.certs && c.certs[cert] ? c.certs[cert] : "";   // a cert we've checked: its grade on file beats what the camera read
+    return { name: c.name, sales: c.sales || [], pop: c.pop, story: c.story, note: c.note, live: c.live, liveAsOf: c.liveAsOf, source: (c.sources || []).join(" · "), asOf: c.asOf, verified: c.asOf, dbId: c.id, fuzzy: !!hit.fuzzy, certGrade };
   } catch (e) { return null; }
 }
 dbIndex();   // load the index as the app opens, so the first scan is instant
@@ -1627,6 +1628,7 @@ function applyResearch(s, r) {
   if (r.sales && r.sales.length) d.sales = r.sales.slice();   // comps checked by hand replace what the automatic search guessed; mixing the two let wrong sales through
   d.source = r.source || "Alt · eBay · Goldin · Fanatics · Heritage"; d.asOf = r.asOf || d.asOf; d.verified = r.verified || d.verified || "";
   if (r.name) s.name = r.name;
+  if (r.certGrade) { const m = String(r.certGrade).match(/^(\S+)\s+(.+)$/); if (m) { d.grader = m[1]; d.grade = m[2]; } }
   if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText((r.fuzzy ? "Best match (label partly misread) · " : "Comps in · ") + s.name, true); }
   if (String(s.id).startsWith("scan-")) histSave(s);
 }
@@ -2185,7 +2187,10 @@ $("slabsBtn").addEventListener("click", () => openVault(false));
 $("scrim").addEventListener("click", closeSheets);
 (async () => {
   if (!VISITOR) try { const mine = await store.all(); mine.sort((a, b) => a.created - b.created); slabs = [...BUILTIN, ...mine]; } catch (e) { /* private mode: built-in only */ }
-  if (!VISITOR) slabs.filter((x) => !x.builtin && !x.sentToMiner && !(x.info && x.info.verified)).forEach((x) => autoResearch(x).catch(() => {}));   // slabs added before this: look them up, or send them to the Miner
+  if (!VISITOR) slabs.filter((x) => !x.builtin && !x.sentToMiner && !(x.info && x.info.verified)).forEach((x) => autoResearch(x).catch(() => {}));
+  if (!VISITOR) slabs.filter((x) => !x.builtin && x.info && x.info.verified).forEach(async (x) => {   // already looked up: pick up fixes and new sales from the database
+    try { const i = x.info, r = await dbFind({ ...parseLabel(""), grader: i.grader, grade: i.grade, cert: x.cert || i.cert || "", name: String(x.name).toUpperCase(), text: String(x.name).toUpperCase(), full: x.name });
+      if (r && (r.asOf !== i.asOf || (r.certGrade && r.certGrade !== (i.grader + " " + i.grade)) || r.name !== x.name)) { applyResearch(x, r); await store.put(x); } } catch (e) {} });   // slabs added before this: look them up, or send them to the Miner
   let last = null; try { last = new URLSearchParams(location.search).get("slab") || (VISITOR ? null : localStorage.getItem("cvar.current")); } catch (e) {}
   selectSlab(slabs.some((s) => s.id === last) ? last : BUILTIN[0].id);
   if (VISITOR) {   // someone's vault: say whose it is, and open the slab they picked
