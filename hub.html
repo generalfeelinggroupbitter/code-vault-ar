@@ -414,6 +414,8 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .ck { flex: 1; max-width: 38px; height: 42px; border: 0; border-radius: 6px; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.3); font: 500 19px Poppins, sans-serif; color: #111; padding: 0; }
 .ck.dn { background: #b8bbc2; } .ck.wide { max-width: 50px; flex: 1.4; background: #aeb2ba; font-size: 15px; } .ck.wide.on { background: #fff; }
 .ck.space { max-width: none; flex: 5; font-size: 14px; color: #555; } .ck.send { max-width: none; flex: 1.8; background: #e80012; color: #fff; font: 800 14px Poppins, sans-serif; }
+#tRed { position: relative; white-space: nowrap; } .beta { position: absolute; top: -5px; right: 4px; padding: 3px 6px; border-radius: 99px; background: #111; color: #fff; font: 800 8px/1 Poppins, sans-serif; letter-spacing: .04em; text-transform: uppercase; box-shadow: 0 0 0 2px #fff; }
+.soon { text-align: center; padding: 64px 22px; } .soonic { font-size: 44px; } .soon h2 { margin: 10px 0 8px; font: 800 24px Poppins, sans-serif; } .soon p { margin: 0 auto; max-width: 300px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
 .rbell { position: absolute; top: 10px; right: 10px; z-index: 5; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-size: 15px; cursor: pointer; }
 .row.meRow { background: #fff1f2 !important; }
 .acts.basefoot { justify-content: center; margin: 22px 0 8px; padding-top: 16px; border-top: 1px solid #ececee; }
@@ -465,7 +467,7 @@ input, textarea, select { font-size: 16px !important; }
   </div>
   <nav class="tabs" role="tablist">
     <button id="tCodebase" role="tab" type="button">Code Base</button>
-    <button id="tRed" role="tab" type="button">Code Red</button>
+    <button id="tRed" role="tab" type="button">Code Red<sup class="beta">Beta</sup></button>
     <button id="tMe" role="tab" type="button">Code Name</button>
   </nav>
   <p class="about" id="about"></p>
@@ -1326,7 +1328,10 @@ function createBase() {
 }
 
 /* ---------- Code Red: creators' collections and the stories behind them ---------- */
-function renderRed(main) {
+function renderRed(main) {   // in beta: the featured collectors are being lined up, so the page just says it's coming
+  const w = el("div", "soon"); w.append(el("div", "soonic", "🔥"), el("h2", "", "Coming soon"),
+    el("p", "", "Code Red will feature the hottest collections and the stories behind them. The first featured collectors are being picked now."));
+  main.append(w); return;
   main.append(el("h2", "", "Hold the hottest collections"));
   const cs = INDEX.filter((p) => p.kind === "creator").sort((a, b) => b.followers - a.followers);
   if (cs[0]) {
