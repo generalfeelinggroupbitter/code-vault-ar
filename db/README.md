@@ -44,3 +44,27 @@ A sale marked `x: "listprice"` is an eBay "Best offer accepted" sale, where eBay
 - `pop`: the grader's population for each grade, with the PSA 10 (or top grade) count, when a pop report is available.
 - `sales` for every grade, as above.
 If a card was saved without story or pop (a quick add, or a scan), add them on the next run before moving on. This applies to scans and friends' slabs too: they show in the display case, AR and Scan & Check, so all three need the full picture.
+
+## Every scanned slab: the full standard (owner's rule, 3 Dec 2026)
+
+Every slab that is scanned (the owner's, or a friend's) gets the same full check the Milotic δ #5 Reverse Foil got on 3 Dec 2026 (`db/cards/milotic-dragon-frontiers-reverse-foil-5.json` is the model). Everything below ends up in the card file, and the vault, display case, AR and Scan & Check all read it from there.
+
+1. **Start from what is already there.** Run `dbtool.py find "<label>" --cert <cert>` and `ls db/cards | grep <name>`. A quick add or placeholder may already exist (an estimate, PriceCharting sales, a story). Build on it: keep its story, merge its pop, and replace sales that weren't seen on the five sites with the verified ones (`upsert --replace`).
+2. **Exact card and version first.** The PSA label wording is the key (e.g. `MILOTIC-REV.FOIL` vs `MILOTIC-HOLO`). Sister versions (regular holo vs reverse foil, 1st Edition, Shadowless, Japanese, Italian, signed, miscut or error) are different cards: their sales never go on this card.
+3. **All five sites, every grade.**
+   - Alt sold: `<card> <version>` sorted newest. The list is virtual, so scroll through it and read page 2.
+   - eBay Seller Hub research, 3 years: `<card> <version> psa`, paging with `offset=50, 100, …` until the rows run out, then `<card> cgc`. Alt only covers 90 days, so eBay gives the 3-year history.
+   - Goldin sold, Heritage archive (it only counts when prices are visible), and Fanatics Collect Sold Items (press "See more" until the dates go back 3 years).
+4. **Confirm the top sale.** Open the Alt item page of the highest sale. It shows the title, bids, the PSA/BGS/CGC population and recent transactions. Use it to confirm the version and to fill `pop`.
+5. **Clean rows only.**
+   - Leave out: "Listing Price" best offers, titles where the grader or version is unclear (e.g. "PSA / CGC 9.5", "Holo" on a reverse-holo search), glitch prices (e.g. a $3.25 raw), miscuts and errors, and group lots.
+   - Mark a damaged slab in `v`, and prefix signed copies with `Signed · `.
+   - Grades are written like this: `CGC Pristine 10`, `CGC Authentic`, and `Raw` with the condition (LP, MP, NM…) in `v`.
+6. **No double counting.** The same grade, within 2 days and within 2% of the price, is one sale. Keep the original site's row (Goldin, Fanatics, eBay) over Alt's copy of it.
+7. **120-sale cap.** The tool keeps the newest 120 sales. When there are more, keep every top-grade sale, then the newest sales of each grade evenly, so no grade drops out. Trim Raw first. Save with `upsert --replace`.
+8. **Story, note, pop on every card.**
+   - `story`: keep or write the set, card and artist entries, and add a `"<year>"` entry on its market. It covers how the top grade's price moved (with dates and sites), the record sale, scarcity (pop of the top grade against the next grade), and what the sister version sells for.
+   - `note`: how to tell it from its sister version, older label wordings, anything odd (a damaged slab sale, an outlier kept but left out of the price), and where the pop came from.
+   - `pop`: from the Alt item page or the grader's report, with the date.
+9. **The slab's cert goes in `certs`** (`"98869850": "PSA 10"`). Test with `dbtool.py find` three ways: the label text, the cert, and the sister version's label, which must NOT match.
+10. **Live auctions** as above. Then `validate`, commit and push. The vault picks it up within 5 minutes.
