@@ -1,0 +1,48 @@
+{
+ "id": "tentacool-japanese-fossil-72",
+ "name": "1997 Pokémon Japanese Fossil Tentacool #72",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "TENTACOOL",
+  "JAPANESE",
+  "FOSSIL"
+ ],
+ "not": [
+  "HOLO",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-31",
+   "g": "PSA 10",
+   "usd": 96.0,
+   "v": "Goldin (auction, 8 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Fossil (Mystery of the Fossils, 1997), non-holo. The English Fossil card is a different card.",
+ "sources": [
+  "Goldin"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

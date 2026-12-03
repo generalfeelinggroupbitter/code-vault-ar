@@ -1,0 +1,298 @@
+{
+ "id": "articuno-japanese-fossil-144-holo",
+ "name": "1997 Pokémon Japanese Fossil Articuno #144 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ARTICUNO",
+  "JAPANESE",
+  "FOSSIL",
+  "HOLO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 9",
+   "usd": 160.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 1350.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 7",
+   "usd": 48.0,
+   "v": "Fanatics Collect (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 7",
+   "usd": 36.0,
+   "v": "Fanatics Collect (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 95.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 5",
+   "usd": 34.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 9",
+   "usd": 162.5,
+   "v": "eBay (auction, 21 bids)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 162.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 9",
+   "usd": 213.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 1583.0,
+   "v": "eBay (auction, 13 bids)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 200.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 8",
+   "usd": 84.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 1",
+   "usd": 33.6,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 1980.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 91.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 7",
+   "usd": 75.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 1899.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 10",
+   "usd": 1451.0,
+   "v": "eBay (auction, 24 bids)"
+  },
+  {
+   "d": "2026-08-24",
+   "g": "PSA 10",
+   "usd": 1500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-21",
+   "g": "PSA 10",
+   "usd": 1610.0,
+   "v": "eBay (auction, 24 bids)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "PSA 10",
+   "usd": 1930.0,
+   "v": "eBay (auction, 26 bids)"
+  },
+  {
+   "d": "2026-06-24",
+   "g": "PSA 10",
+   "usd": 2450.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 10",
+   "usd": 2440.0,
+   "v": "Goldin (auction, 27 bids)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 10",
+   "usd": 1913.0,
+   "v": "eBay (auction, 29 bids)"
+  },
+  {
+   "d": "2026-05-16",
+   "g": "PSA 10",
+   "usd": 2025.0,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2026-04-28",
+   "g": "PSA 10",
+   "usd": 1950.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 10",
+   "usd": 1986.0,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2026-04-16",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-07",
+   "g": "PSA 10",
+   "usd": 1975.0,
+   "v": "eBay (auction, 14 bids)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "PSA 10",
+   "usd": 2050.0,
+   "v": "eBay (auction, 43 bids)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 10",
+   "usd": 2025.0,
+   "v": "eBay (auction, 10 bids)"
+  },
+  {
+   "d": "2025-12-18",
+   "g": "PSA 10",
+   "usd": 512.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-03-29",
+   "g": "PSA 8",
+   "usd": 33.0,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2024-02-16",
+   "g": "PSA 9",
+   "usd": 73.0,
+   "v": "Goldin (auction, 20 bids)"
+  },
+  {
+   "d": "2023-11-17",
+   "g": "CGC 9.5",
+   "usd": 56.0,
+   "v": "Goldin (auction, 19 bids)"
+  },
+  {
+   "d": "2023-09-22",
+   "g": "PSA 9",
+   "usd": 55.0,
+   "v": "Goldin (auction, 14 bids)"
+  },
+  {
+   "d": "2023-09-15",
+   "g": "PSA 9",
+   "usd": 33.0,
+   "v": "Goldin (auction, 11 bids)"
+  },
+  {
+   "d": "2023-06-23",
+   "g": "PSA 9",
+   "usd": 32.0,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2023-05-26",
+   "g": "CGC Pristine 10",
+   "usd": 128.0,
+   "v": "Goldin (auction, 27 bids)"
+  },
+  {
+   "d": "2021-03-16",
+   "g": "PSA 8",
+   "usd": 168.0,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 6",
+  "Raw"
+ ],
+ "note": "Japanese Fossil (Mystery of the Fossils, 1997) holo. No 1st Edition exists for this set; the English Fossil cards are different cards. CGC labels say Mystery of the Fossils. Swirl copies are the same card and sell for more.",
+ "sources": [
+  "eBay (3-year)",
+  "Goldin",
+  "Heritage",
+  "Fanatics Collect",
+  "Alt"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

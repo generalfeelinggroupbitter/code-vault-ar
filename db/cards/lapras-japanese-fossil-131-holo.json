@@ -1,0 +1,243 @@
+{
+ "id": "lapras-japanese-fossil-131-holo",
+ "name": "1997 Pokémon Japanese Fossil Lapras #131 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LAPRAS",
+  "JAPANESE",
+  "FOSSIL",
+  "HOLO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "CGC 7.5",
+   "usd": 21.0,
+   "v": "Fanatics Collect (best offer, via Alt)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 1440.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 1110.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 81.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 136.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 8",
+   "usd": 79.0,
+   "v": "eBay (best offer, via Alt)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 4",
+   "usd": 32.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 1425.0,
+   "v": "eBay (auction, 39 bids)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 7",
+   "usd": 42.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "Raw",
+   "usd": 94.0,
+   "v": "eBay (buy now, via Alt)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 8",
+   "usd": 89.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 118.5,
+   "v": "eBay (auction, 6 bids)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 1599.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 1699.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 1599.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 60.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 54.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 10",
+   "usd": 1512.49,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 10",
+   "usd": 1600.0,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 10",
+   "usd": 1475.69,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
+   "d": "2026-06-09",
+   "g": "PSA 10",
+   "usd": 1500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-04",
+   "g": "PSA 10",
+   "usd": 1600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 10",
+   "usd": 1700.0,
+   "v": "eBay (auction, 18 bids)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 10",
+   "usd": 1575.0,
+   "v": "eBay (auction, 9 bids)"
+  },
+  {
+   "d": "2026-04-15",
+   "g": "PSA 10",
+   "usd": 1725.0,
+   "v": "eBay (auction, 33 bids)"
+  },
+  {
+   "d": "2026-04-08",
+   "g": "PSA 10",
+   "usd": 2600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-22",
+   "g": "PSA 8",
+   "usd": 54.0,
+   "v": "Goldin (auction, 11 bids)"
+  },
+  {
+   "d": "2024-02-02",
+   "g": "PSA 7",
+   "usd": 34.0,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 10",
+   "usd": 226.0,
+   "v": "Goldin (auction, 21 bids)"
+  },
+  {
+   "d": "2023-09-22",
+   "g": "PSA 9",
+   "usd": 39.0,
+   "v": "Goldin (auction, 11 bids)"
+  },
+  {
+   "d": "2023-05-12",
+   "g": "PSA 10",
+   "usd": 311.0,
+   "v": "Goldin (auction, 36 bids)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 5",
+  "PSA 6"
+ ],
+ "note": "Japanese Fossil (Mystery of the Fossils, 1997) holo. No 1st Edition exists for this set; the English Fossil cards are different cards. CGC labels say Mystery of the Fossils. Swirl copies are the same card and sell for more.",
+ "sources": [
+  "eBay (3-year)",
+  "Goldin",
+  "Fanatics Collect",
+  "Alt"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}
