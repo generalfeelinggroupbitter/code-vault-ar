@@ -1,6 +1,7 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;background:var(--stage,#fff)}html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%;overflow:hidden}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.info.v2 .v2tabs button.haslive::after, .cvd.v2 .v2tabs button.haslive::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 5px; border-radius: 50%; background: #e80012; vertical-align: middle; animation: blink 1.4s infinite; }
+<!doctype html><html><head><meta charset=utf8><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover, maximum-scale=1"><style>:root{color-scheme:light;box-sizing:border-box;background:var(--stage,#fff)}html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%;overflow:hidden}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.info.v2 .v2tabs button.haslive::after, .cvd.v2 .v2tabs button.haslive::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 5px; border-radius: 50%; background: #e80012; vertical-align: middle; animation: blink 1.4s infinite; }
 @keyframes blink { 50% { opacity: .25; } }
-</style></head><body>
+</style><script>(function () { if (!navigator.standalone) return; var f = function () { var h = Math.max(screen.height, screen.width) , w = Math.min(screen.height, screen.width), tall = innerHeight > innerWidth ? h : w, gap = Math.max(0, Math.min(140, tall - innerHeight)); document.documentElement.style.setProperty("--iosgap", gap + "px"); }; f(); addEventListener("resize", f); addEventListener("orientationchange", function () { setTimeout(f, 300); }); })();</script>
+</head><body>
 <title>Code Vault · Display Case</title>
 <script>(function(){try{var q=/[?&]owner=1/.test(location.search),o=localStorage.getItem("cv.owner");if(q)o="1";if(o===null){o=["cvar.current","cvar.lastScan","cvar.order.mine","cvar.vtab","cvar.history","cvar.beta"].some(function(k){return localStorage.getItem(k)!==null})?"1":"0";}localStorage.setItem("cv.owner",o);}catch(e){}})();   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */</script>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Code Vault">
@@ -752,10 +753,14 @@ body.noinfo #info { display: none !important; }
 .info.v2 .bd > .v2meta, .cvd.v2 .bd > .v2meta { text-align: center; font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap !important; }
 .info.v2 .v2none, .cvd.v2 .v2none { text-align: center; padding: 10px 0 4px; }
 
-.brand h1, :root[data-scene="white"] .brand h1, :root[data-scene="black"] .brand h1 { font: 900 36px/1 "Poppins", sans-serif !important; letter-spacing: -.04em !important; color: #e80012 !important; -webkit-text-fill-color: #e80012 !important; background: none !important; }
+.brand h1, :root[data-scene="white"] .brand h1, :root[data-scene="black"] .brand h1 { font: 900 46px/1 "Poppins", sans-serif !important; letter-spacing: -.045em !important; color: #e80012 !important; -webkit-text-fill-color: #e80012 !important; background: none !important; filter: none !important; text-shadow: none !important; }
+.holdtop { box-shadow: 0 2px 6px rgba(232,0,18,.25) !important; }
+html { --iosgap: 0px; } body { height: calc(100dvh + var(--iosgap)) !important; } .tabbar { bottom: calc(-1 * var(--iosgap)) !important; }
 
 body { height: 100svh; height: 100dvh; overflow: hidden; }
 .tabbar { bottom: 0 !important; }
+
+input, textarea, select { font-size: 16px !important; }
 </style>
 
 <header class="top">
