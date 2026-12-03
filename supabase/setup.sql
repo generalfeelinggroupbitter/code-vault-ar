@@ -41,3 +41,7 @@ drop policy if exists "own slab photos change" on storage.objects;
 create policy "own slab photos read"   on storage.objects for select using (bucket_id = 'slabs' and (storage.foldername(name))[1] = auth.uid()::text);
 create policy "own slab photos add"    on storage.objects for insert with check (bucket_id = 'slabs' and (storage.foldername(name))[1] = auth.uid()::text);
 create policy "own slab photos change" on storage.objects for update using (bucket_id = 'slabs' and (storage.foldername(name))[1] = auth.uid()::text);
+
+-- 4. Let signed-in people use the tables (the rules above still limit each person to their own rows)
+grant select, insert, update on public.profiles to authenticated;
+grant select, insert, update on public.slabs to authenticated;
