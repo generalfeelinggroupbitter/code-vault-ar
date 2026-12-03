@@ -414,5 +414,11 @@
    "Market",
    "Top sale on file: PSA 10 for $427,000 at Goldin on 26 Oct 2026. Newest: PSA 7 for $290 on 1 Dec 2026. Only about 9 PSA 10s exist."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://insights.collexy.com/database-insight-holofoil-overview-wotc-era/",
+  "why": "Collexy lists Venusaur Black Star #13 among the WotC promos with Cosmos Holofoil (also sold as 'Venusaur #13 Cosmos Holo')."
+ }
 }

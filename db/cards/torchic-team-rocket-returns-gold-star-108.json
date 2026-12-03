@@ -339,5 +339,11 @@
    "Market",
    "Top sale on file: PSA 9 for $123,200 on eBay on 23 Sep 2026. Newest: PSA 5 for $8,100 on 29 Nov 2026. Prices swung hard in autumn 2026, so the newest sales are the best guide."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://insights.collexy.com/database-insight-holofoil-overview-ex-series-era/",
+  "why": "EX Team Rocket Returns gold stars are Ultra Rare and so got the Cosmos Holofoil pattern."
+ }
 }

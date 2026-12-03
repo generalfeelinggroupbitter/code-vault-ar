@@ -596,5 +596,11 @@
    "Market",
    "Top sale on file: PSA 9 for $1,800 at Fanatics on 21 Oct 2026. Newest: CGC 8.5 for $155 on 1 Dec 2026. PSA 9 went from $94 in Mar 2021 to $750 in Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://www.cardtrader.com/en/cards/131729-meowth-cosmos-holo-10-wizards-black-star-promos",
+  "why": "Meowth Black Star Promo #10 (Game Boy) is catalogued as Cosmos Holo in the art box."
+ }
 }

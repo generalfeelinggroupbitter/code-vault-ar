@@ -323,5 +323,11 @@
    "Market",
    "Top sale on file: PSA 8 for $67,725 on eBay on 6 Sep 2026. Newest: PSA 3 for $13,465 on 2 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://insights.collexy.com/database-insight-holofoil-overview-ex-series-era/",
+  "why": "EX Deoxys gold stars are Ultra Rare and so got the Cosmos Holofoil pattern."
+ }
 }

@@ -371,5 +371,11 @@
    "Market",
    "Top sale on file: PSA 10 for $6,300 at Fanatics on 26 Oct 2026. Newest: CGC 8.5 for $85 on 1 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://www.collectorscache.com/buylist/pokemon_singles-pokemon_english_promos/sealed_cool_porygon_15_cosmos_holo_promo__nintendo_64_bundle/644348",
+  "why": "Cool Porygon #15 (Nintendo 64 bundle) is the Cosmos Holo promo."
+ }
 }

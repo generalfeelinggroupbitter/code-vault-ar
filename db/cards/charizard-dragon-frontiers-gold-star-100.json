@@ -266,5 +266,11 @@
    "Market",
    "Top sale on file: PSA 9 for $33,099 on eBay on 15 Nov 2026. Newest: PSA 3 for $5,500 on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "rainbow_sheen",
+  "area": "art",
+  "source": "https://insights.collexy.com/database-insight-holofoil-overview-ex-series-era/",
+  "why": "In EX Dragon Frontiers the gold stars got the plain Refractor Holofoil (no texture) instead of Cosmos."
+ }
 }

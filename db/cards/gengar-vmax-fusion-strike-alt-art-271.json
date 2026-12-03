@@ -226,5 +226,11 @@
    "Market",
    "Top sale on file: PSA 10 for $2,026 on eBay on 29 Nov 2026. Newest: PSA 9 for $825 on 2 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "etched",
+  "area": "whole",
+  "source": "https://turnzerohq.com/pokemon/full-art-pokemon-cards",
+  "why": "Alternate art V/VMAX cards are full arts, which are foil and textured across the whole card."
+ }
 }

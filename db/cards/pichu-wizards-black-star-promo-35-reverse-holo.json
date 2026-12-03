@@ -367,5 +367,11 @@
    "Market",
    "Top sale on file: PSA 10 for $45,000 at Fanatics on 8 Oct 2026. Newest: a raw copy for $85 on 1 Dec 2026. PSA 9 went from $45 in May 2024 to $1,500 in Oct 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "reverse",
+  "source": "https://insights.collexy.com/database-insight-holofoil-overview-wotc-era/",
+  "why": "Pichu #35 has the reverse holofoil with the Cosmos pattern over the card body, not the art."
+ }
 }

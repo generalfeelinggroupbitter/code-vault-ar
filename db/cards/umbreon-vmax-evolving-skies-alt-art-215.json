@@ -246,5 +246,11 @@
    "Market",
    "Top sale on file: PSA 10 for $3,750 on eBay on 23 Nov 2026. Newest: PSA 10 for $3,200 on 2 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "etched",
+  "area": "whole",
+  "source": "https://pregradecards.com/blog/evolving-skies-grading-guide-2026",
+  "why": "Evolving Skies VMAX alternate arts are heavily textured full arts, foil edge to edge."
+ }
 }

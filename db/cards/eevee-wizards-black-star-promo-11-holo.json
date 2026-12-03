@@ -376,5 +376,11 @@
    "Market",
    "Top sale on file: PSA 10 for $146,400 at Goldin on 26 Oct 2026. Newest: a raw copy for $64 on 1 Dec 2026. PSA 10s are very scarce; PSA 9s usually sell for $450 to $1,500."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://cardtrader.com/en/cards/eevee-cosmos-holo-11-wizards-black-star-promos",
+  "why": "Eevee Black Star Promo #11 is catalogued as Cosmos Holo in the art box."
+ }
 }

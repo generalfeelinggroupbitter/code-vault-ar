@@ -104,5 +104,11 @@
    "Market",
    "Top sale on file: PSA 7 for $573 at Goldin on 17 Aug 2026. Newest: a raw copy for $66 on 29 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://www.collectorscache.com/buylist/pokemon_singles-pokemon_english_promos/dark_persian_17_cosmos_holo_black_star_promo__2000_nintendo_power_magazine/65825",
+  "why": "Same Cosmos Holo Dark Persian #17 print; the error only drops the HP text."
+ }
 }

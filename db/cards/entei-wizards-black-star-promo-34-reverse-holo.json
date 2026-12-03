@@ -529,5 +529,11 @@
    "Market",
    "Top sale on file: PSA 10 for $1,140 at Fanatics on 16 Nov 2026. Newest: BGS 8 for $45 on 3 Dec 2026. PSA 10 went from $160 in Jun 2024 to $900 in Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "reverse",
+  "source": "https://insights.collexy.com/database-insight-holofoil-overview-wotc-era/",
+  "why": "Entei #34, the first reverse holo, has a Cosmos-pattern reverse holofoil over the card body, not the art."
+ }
 }
