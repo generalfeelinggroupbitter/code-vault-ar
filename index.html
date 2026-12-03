@@ -1364,7 +1364,7 @@ const tpls = new Map();
 function tplFor(s) {   // {a: 12x20 fingerprint for finding, b: 24x40 for following}
   if (tpls.has(s.id)) return tpls.get(s.id); tpls.set(s.id, null);
   const src = urlOf(s, "front"); if (!src) return null;
-  const im = new Image(); im.onload = () => { try { const mk = (tw, th) => { fCv.width = tw; fCv.height = th; fCtx.drawImage(im, 0, 0, tw, th); const o = new Float32Array(tw * th * 3); feats(fCtx.getImageData(0, 0, tw, th).data, tw, 0, 0, tw, th, o); return o; }; tpls.set(s.id, { a: mk(12, 20), b: mk(24, 40) }); } catch (e) {} }; im.src = src;
+  const im = new Image(); if (/^https?:/.test(src) && !src.startsWith(location.origin)) im.crossOrigin = "anonymous"; im.onload = () => { try { const mk = (tw, th) => { fCv.width = tw; fCv.height = th; fCtx.drawImage(im, 0, 0, tw, th); const o = new Float32Array(tw * th * 3); feats(fCtx.getImageData(0, 0, tw, th).data, tw, 0, 0, tw, th, o); return o; }; tpls.set(s.id, { a: mk(12, 20), b: mk(24, 40) }); } catch (e) {} }; im.src = src;
   return null;
 }
 const pause = () => new Promise((r) => setTimeout(r, 0));
