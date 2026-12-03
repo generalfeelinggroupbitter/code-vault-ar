@@ -304,6 +304,10 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .fpick { border: 0; padding: 0; border-radius: 12px; overflow: hidden; background: var(--soft); aspect-ratio: .62; cursor: pointer; box-shadow: 0 0 0 2px transparent; }
 .fpick img { width: 100%; height: 100%; object-fit: cover; display: block; } .fpick.on { box-shadow: 0 0 0 3px #e80012; }
 .av.photo { background-position: center 40% !important; }
+.rhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 4px 0 8px; }
+.rtitle { font: 900 20px/1.2 Poppins, sans-serif; letter-spacing: -.01em; margin: 2px 0 8px; } .rhead .rtitle { margin: 0; }
+.featbtn { border: 0; border-radius: 99px; background: var(--soft); padding: 8px 12px; font: 700 12.5px Poppins, sans-serif; color: var(--ink); cursor: pointer; white-space: nowrap; }
+.room .rfeat { position: absolute; left: 51.4%; top: 65.7%; width: 13%; aspect-ratio: .62; transform: translate(-50%, -50%); border-radius: 8px; background: #fff center / cover no-repeat; box-shadow: 0 0 0 3px #fff, 0 8px 18px rgba(0,0,0,.25); z-index: 0; pointer-events: none; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -519,7 +523,7 @@ function baseRow(b, extra) {
 }
 function subTabs(main, cur) {
   const t = el("div", "subtabs");
-  [["base", "← Code Base"], ["base/bases", "Bases"], ["base/discover", "Discover"], ["base/crew", "Crew"], ["base/messages", "Messages"]].forEach(([r, label]) => {
+  [["base", "Room"], ["base/bases", "Bases"], ["base/discover", "Discover"], ["base/crew", "Crew"], ["base/messages", "Messages"]].forEach(([r, label]) => {
     const b = el("button", "", label); b.type = "button"; b.setAttribute("aria-pressed", String(r === cur)); b.addEventListener("click", () => go(r));
     if (r === "base/bases" && totalUnread()) b.append(el("i", "dot")); t.append(b);
   });
@@ -618,7 +622,7 @@ async function renderBase(main, id) {
     const c = el("button", "mini", "Copy key"); c.type = "button"; c.addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(b.key).then(() => toast("Key copied"), () => toast(b.key)); });
     k.append(c); main.append(k);
   }
-  { const rc = el("button", "roomcard"); rc.type = "button"; const n = (b.members || []).length; rc.append(el("span", "rico", "🚪"), el("span", "rtx")); rc.lastChild.append(el("b", "", "Enter the room"), el("small", "", n + (n === 1 ? " collector" : " collectors") + " hanging out")); rc.addEventListener("click", () => go("b/" + b.id + "/room")); main.append(rc); }
+  { const rc = el("button", "roomcard"); rc.type = "button"; const n = (b.members || []).length; rc.append(el("span", "rico", "🚪"), el("span", "rtx")); rc.lastChild.append(el("b", "", "Hang out in the base"), el("small", "", n + (n === 1 ? " collector" : " collectors") + " here")); rc.addEventListener("click", () => go("b/" + b.id + "/room")); main.append(rc); }
   if (member) chatCard(main, b);
   const ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
@@ -711,7 +715,7 @@ function charSVG(look, size) {
   const w = el("span", "char"); w.innerHTML = svg; return w;
 }
 const pixChar = charSVG;
-/* Scenes: your home, and a gym for every base */
+/* Scenes: your room, and a themed floor for every base */
 const GYMS = [
   ["fire", "🔥", "Fire", { arena: "#fff4ee", side: ["#ff6a3d", "#ffb36b"], line: "#ff6a3d" }],
   ["water", "💧", "Water", { arena: "#eef8ff", side: ["#3fa9f5", "#9fdcff"], line: "#3fa9f5" }],
@@ -806,30 +810,31 @@ function renderRoom(main, id) {   // a base's own room
   const b = allBases().find((x) => x.id === id); if (!b) { main.append(el("div", "empty", "No such base.")); return; }
   document.body.classList.add("chatting");
   const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => go("b/" + id));
-  const t = el("div", "tx"); t.append(el("b", "", b.name), el("small", "", "The " + (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[2] + " gym · tap someone")); head.append(back, tile(b, 40), t); main.append(head);
+  const t = el("div", "tx"); t.append(el("b", "", b.name), el("small", "", (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[1] + " " + (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[2] + " base · tap someone")); head.append(back, tile(b, 40), t); main.append(head);
   const me = myProfile(), inBase = isMember(b);
   const people = [...new Set([...(b.members || []), ...(inBase && me.code ? [me.code] : [])])].map((c) => (c === me.code ? meInRoom() : INDEX.find((p) => p.code === c))).filter(Boolean);
   if (canEditBase(b)) gymPicker(main, baseGym(b), render, (v) => store.set("bgym." + b.id, v));
   roomView(main, people, !!inBase, undefined, baseGym(b));
 }
-function renderHomeRoom(main, host) {   // Code Base: your bases and clubs, with a gym room to walk around in
+function renderHomeRoom(main, host) {   // Code Base home: your room (friends come over), then your bases
   const me = myProfile(), visiting = host && host !== me.code ? INDEX.find((p) => p.code === host) : null;
-  const hud = el("div", "hud"), title = el("div", "htitle");
-  title.append(el("b", "", visiting ? "@" + visiting.code + "'s room" : "Your room"), el("small", "", visiting ? "Visiting their room · tap them" : "Friends come over here · bases have the gyms"));
-  const btns = el("div", "hbtns"), hb = (ic, label, fn, dot) => { const b = el("button", "hbtn"); b.type = "button"; b.setAttribute("aria-label", label); b.append(el("span", "", ic), el("small", "", label)); if (dot) b.append(el("i", "dot")); b.addEventListener("click", fn); btns.append(b); };
-  if (visiting) hb("🏠", "Home", () => go("base"));
-  hb("⭐", "Feature", () => setMyPhoto());
-  if (!visiting) { hb("🏛", "Bases", () => go("base/bases"), totalUnread() > 0); hb("🔭", "Discover", () => go("base/discover")); hb("👥", "Crew", () => go("base/crew"), myRequests().length > 0); hb("✉️", "Chats", () => go("base/messages")); }
-  hud.append(title, btns); main.append(hud);
-  if (visiting) { roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house"); return; }
+  if (visiting) {
+    const back = el("button", "back", "← Your room"); back.type = "button"; back.addEventListener("click", () => go("base")); main.append(back);
+    main.append(el("div", "rtitle", "@" + visiting.code + "'s room"));
+    roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house", canSee(visiting) ? (visiting.thumbs || [])[0] : ""); return;
+  }
+  subTabs(main, "base");
+  const fb = el("button", "featbtn", me.pic ? "⭐ Change featured slab" : "⭐ Feature a slab"); fb.type = "button"; fb.addEventListener("click", () => setMyPhoto());
+  const head = el("div", "rhead"); head.append(el("div", "rtitle", "Your room"), fb); main.append(head);
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   const visitors = crew.length ? [] : INDEX.filter((p) => p.visibility === "public").slice(0, 3).map((p) => ({ ...p, visitor: true }));
-  roomView(main, [meInRoom(), ...crew, ...visitors], true, undefined, "house");
-  main.append(el("div", "sec", "Your bases · tap one to hang out at its gym")); basesBody(main);
+  roomView(main, [meInRoom(), ...crew, ...visitors], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.pic || "");
+  main.append(el("div", "sec", "Your bases")); basesBody(main);
 }
-function roomView(main, people, canWalk, wallSlabs, gym) {
+function roomView(main, people, canWalk, wallSlabs, gym, featured) {
   const isHouse = gym === "house", G = isHouse ? houseTex() : gymTex(gym || myGym()), room = el("div", "room gymroom" + (isHouse ? " house" : "")), floor = el("div", "rfloor");
   floor.style.backgroundImage = `url("${G.url}")`; room.append(floor); main.append(room);
+  if (isHouse && featured) { const f = el("div", "rfeat"); f.style.backgroundImage = `url("${featured}")`; floor.append(f); }
   const gid = gym || myGym(), gm = GYMS.find((g) => g[0] === gid);
   if (!isHouse && gm) {
     const badge = el("div", "rbadge", gm[1]); floor.append(badge);
