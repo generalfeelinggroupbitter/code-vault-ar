@@ -384,7 +384,7 @@ function setProfilePic() {   // your profile picture: a photo you frame, your Go
   const me = myProfile(), inn = $("sheetIn"); inn.textContent = "";
   const prev = el("div", "dprev"); prev.append(avatar({ ...me, code: me.code || "you" }, 110)); inn.append(el("h3", "", "Profile picture"), prev);
   const pick = el("button", "big wide", "📷 Choose a photo"); pick.type = "button";
-  pick.addEventListener("click", () => choosePic((url) => { store.set("me", { ...myProfile(), pic: url }); $("sheet").hidden = true; toast("Profile picture updated"); render(); }));
+  pick.addEventListener("click", () => { $("sheet").hidden = true; choosePic((url) => { store.set("me", { ...myProfile(), pic: url }); toast("Profile picture updated"); render(); }); });
   inn.append(pick);
   if (me.gpic && me.pic !== me.gpic) { const g = el("button", "big ghost wide", "Use my Google photo"); g.type = "button"; g.style.marginTop = "8px"; g.addEventListener("click", () => { store.set("me", { ...myProfile(), pic: me.gpic }); $("sheet").hidden = true; render(); }); inn.append(g); }
   if (me.pic || me.gpic) { const r = el("button", "big ghost wide", "Use my initials"); r.type = "button"; r.style.marginTop = "8px"; r.addEventListener("click", () => { store.set("me", { ...myProfile(), pic: "", gpic: "" }); $("sheet").hidden = true; render(); }); inn.append(r); }
