@@ -883,5 +883,11 @@
  ],
  "flags": [
   "CGC 9 sale of $687 on 2026-10-15 is far from the usual $140 (left out of the price)"
- ]
+ ],
+ "foil": {
+  "pattern": "rainbow_sheen",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "EX Dragon Frontiers reverse holos put a plain holographic finish on the Pokémon itself, like Shining cards, not on the card body."
+ }
 }

@@ -820,5 +820,11 @@
    "Market",
    "Top sale on file: PSA 10 for $2,500 on eBay on 15 Oct 2026. Newest: PSA 10 for $800 on 3 Dec 2026. PSA 10 went from $84 in Aug 2023 to $800 in Dec 2026. The October 2026 spike has since cooled."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "sheen",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Regular-print XY Pokémon-EX (#34, not the #114 full art) use the XY Sheen holofoil, which on English cards covers only the image."
+ }
 }

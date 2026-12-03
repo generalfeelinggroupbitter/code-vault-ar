@@ -782,5 +782,11 @@
    "Market",
    "Top sale on file: PSA 10 for $2,000 on eBay on 4 Aug 2026. Newest: PSA 10 for $961 on 25 Nov 2026. PSA 10 went from $81.60 in Dec 2023 to $961 in Nov 2026. Prices peaked in mid-2026 and have eased since."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "tinsel",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Black & White era holos use the Tinsel holofoil (horizontal stripes); Japanese cards from these sets also carry tinsel on the border."
+ }
 }

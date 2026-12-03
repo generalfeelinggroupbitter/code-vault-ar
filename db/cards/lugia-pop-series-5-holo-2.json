@@ -252,5 +252,11 @@
   "Fanatics",
   "Goldin",
   "Heritage"
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Lugia_(POP_Series_5_2)",
+  "why": "The holo version of POP 5 Lugia is the Cosmos holofoil print from the DP Gift Blisters."
+ }
 }
