@@ -449,6 +449,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .gadd { background: var(--soft) !important; border: 2px dashed #d4d4d8 !important; display: grid; place-items: center; align-content: center; gap: 4px; color: #6d7178; } .gadd b { font: 400 34px/1 Poppins, sans-serif; color: #e80012; } .gadd small { font: 700 12px Poppins, sans-serif; text-align: center; padding: 0 10px; }
 :root { --sab: env(safe-area-inset-bottom, 0px); }
 .rstyle .ronline { font: 700 12px Poppins, sans-serif; color: #18a659; }
+.featbtn { padding: 5px 10px !important; font: 700 11px/1.2 Poppins, sans-serif !important; }   /* a small pill beside "Your room" */
 .roomdesc { margin-bottom: 8px !important; } .rhead { margin: 2px 0 6px !important; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
@@ -1155,7 +1156,7 @@ function renderHomeRoom(main, host) {   // Code Base home: your room (friends co
     roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house", canSee(visiting) ? (visiting.thumbs || [])[0] : "", { frame: canSee(visiting) ? "case.html?vault=" + encodeURIComponent(visiting.code) + "&back=room/" + encodeURIComponent(visiting.code) : "#@" + visiting.code, shelf: "#@" + visiting.code, pc: "gallery:" + visiting.code, ig: visiting.ig ? "https://instagram.com/" + encodeURIComponent(igHandle(visiting.ig)) : "act:noig" }); return;
   }
   subTabs(main, "base");
-  const fb = el("button", "featbtn", me.featureId ? "⭐ Change featured slab" : "⭐ Feature a slab"); fb.type = "button"; fb.addEventListener("click", () => setMyPhoto());
+  const fb = el("button", "featbtn", me.featureId ? "⭐ Change slab" : "⭐ Feature a slab"); fb.type = "button"; fb.addEventListener("click", () => setMyPhoto());
   const head = el("div", "rhead"); head.append(el("div", "rtitle", "Your room"), fb);
   const dsc = main.querySelector(".roomdesc"); if (dsc) main.insertBefore(head, dsc); else main.append(head);   // title and feature button first, then the description
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), on = crew.filter((p) => isOnline(p.code));
