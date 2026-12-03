@@ -125,6 +125,204 @@
    "g": "PSA 1",
    "usd": 270,
    "v": "eBay (auction, 48 bids)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 6",
+   "usd": 488,
+   "v": "Goldin (auction, 17 bids)"
+  },
+  {
+   "d": "2026-05-18",
+   "g": "PSA 8",
+   "usd": 1014,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "BGS 7.5",
+   "usd": 617,
+   "v": "Goldin (auction, 31 bids)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 8",
+   "usd": 1281,
+   "v": "Goldin (auction, 25 bids)"
+  },
+  {
+   "d": "2026-04-06",
+   "g": "PSA 5",
+   "usd": 403,
+   "v": "Goldin (auction, 23 bids)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "CGC 8",
+   "usd": 812.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "CGC 6.5",
+   "usd": 287,
+   "v": "Goldin (auction, 18 bids)"
+  },
+  {
+   "d": "2026-03-04",
+   "g": "CGC 6.5",
+   "usd": 325,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 9",
+   "usd": 2759,
+   "v": "Goldin (auction, 21 bids)"
+  },
+  {
+   "d": "2026-02-04",
+   "g": "CGC 7.5",
+   "usd": 656.25,
+   "v": "Heritage (auction; gray stamp)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "CGC 8",
+   "usd": 1156.25,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-01-14",
+   "g": "CGC 8.5",
+   "usd": 600,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-11-05",
+   "g": "CGC 9",
+   "usd": 1500,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-10-19",
+   "g": "PSA 9",
+   "usd": 2318,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2025-07-11",
+   "g": "PSA 7",
+   "usd": 366,
+   "v": "Goldin (auction, 8 bids)"
+  },
+  {
+   "d": "2025-06-28",
+   "g": "PSA 9",
+   "usd": 2312.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-06-25",
+   "g": "CGC 6",
+   "usd": 169,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-06-18",
+   "g": "CGC 8",
+   "usd": 462.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-06-11",
+   "g": "CGC 5.5",
+   "usd": 154,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-04-23",
+   "g": "CGC 7.5",
+   "usd": 450,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-03-22",
+   "g": "PSA 10",
+   "usd": 40000,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-12-11",
+   "g": "CGC 8.5",
+   "usd": 450,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-10-02",
+   "g": "PSA 3",
+   "usd": 139,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-09-04",
+   "g": "PSA 7",
+   "usd": 500,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-08-17",
+   "g": "PSA 9",
+   "usd": 2375,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-07-31",
+   "g": "PSA 7",
+   "usd": 312.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-07-12",
+   "g": "BGS 8.5",
+   "usd": 543,
+   "v": "Goldin (auction, 38 bids)"
+  },
+  {
+   "d": "2024-06-19",
+   "g": "PSA 7",
+   "usd": 262.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-06-16",
+   "g": "PSA 7",
+   "usd": 293,
+   "v": "Goldin (auction, 7 bids)"
+  },
+  {
+   "d": "2024-05-24",
+   "g": "PSA 9",
+   "usd": 1387,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2024-05-15",
+   "g": "PSA 8",
+   "usd": 656.25,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-02-14",
+   "g": "CGC 6.5",
+   "usd": 239,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-12-08",
+   "g": "PSA 7",
+   "usd": 410,
+   "v": "Goldin (auction, 16 bids)"
   }
  ],
  "noSales": [],
@@ -132,7 +330,9 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set",
@@ -140,7 +340,9 @@
  "searched": [
   "Alt",
   "Fanatics",
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage"
  ],
  "pop": [
   [
