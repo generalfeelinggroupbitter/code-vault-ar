@@ -734,6 +734,9 @@ body.noinfo #info { display: none !important; }
 #ballBtn { transform: scale(.92) !important; transform-origin: 50% 50% !important; }
 
 .tb { position: relative; }
+.ownbox { display: flex; gap: 8px; margin-top: 14px; } .ownbox span { font: 600 12px Poppins, sans-serif; color: #8a8f96; }
+.ownbox input { flex: 1; min-width: 0; border: 1px solid #e3e4e8; border-radius: 99px; padding: 9px 14px; font: 600 16px Poppins, sans-serif; background: #fff; color: #111; }
+.ownbox button { flex: none; border: 0; border-radius: 99px; padding: 0 16px; background: #111; color: #fff; font: 800 13px Poppins, sans-serif; }
 .scanleft { position: absolute; top: -6px; right: 50%; transform: translateX(150%); min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px; background: #e80012; color: #fff; font: 800 10px/16px Poppins, sans-serif; font-style: normal; text-align: center; box-shadow: 0 0 0 2px #fff; }
 .scanleft.out { background: #9aa0a6; }
 .tb.has::after { content: ""; position: absolute; top: 4px; left: calc(50% + 8px); width: 9px; height: 9px; border-radius: 50%; background: #e80012; box-shadow: 0 0 0 2px #fff; }
@@ -3450,6 +3453,7 @@ function opt(label, icon, onClick, pressed) {
   if (pressed != null) b.setAttribute("aria-pressed", String(pressed));
   b.addEventListener("click", onClick); return b;
 }
+const OWNER_HASH = "c1b9e342b26c01c4e3fd10faf4c5f0f83558d2de5572a9458f17cce9647317e5";
 function seg(label, choices, value, onPick) {
   const row = document.createElement("div"); row.className = "lrow";
   const b = document.createElement("b"); b.textContent = label;
@@ -3492,6 +3496,15 @@ function renderSettings() {
     const del = document.createElement("button"); del.type = "button"; del.className = "acctdel"; del.textContent = "Delete account on this phone";
     del.addEventListener("click", () => { closeSet(); if (window.__cvGate) window.__cvGate.confirmFresh(() => { $("gate").hidden = true; }); });
     box.append(title("Account"), acct, del);
+    const own = localStorage.getItem("cv.owner") === "1", oc = document.createElement("div"); oc.className = "ownbox";   // the owner's private code: unlocks the app's slabs and unlimited scans on this phone
+    if (own) oc.innerHTML = '<span>✓ Owner phone · unlimited scans</span>';
+    else { oc.innerHTML = '<input type="text" placeholder="Owner code" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button">Unlock</button>';
+      oc.querySelector("button").addEventListener("click", async () => {
+        const v = oc.querySelector("input").value.trim(); if (!v) return;
+        const h = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(v)))).map((x) => x.toString(16).padStart(2, "0")).join("");
+        if (h === OWNER_HASH) { localStorage.setItem("cv.owner", "1"); location.reload(); } else { oc.querySelector("input").value = ""; oc.querySelector("input").placeholder = "That code isn't right"; }
+      }); }
+    box.append(oc);
   }
 }
 const closeSet = () => { $("setSheet").hidden = true; };
