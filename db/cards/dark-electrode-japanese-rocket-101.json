@@ -1,0 +1,55 @@
+{
+ "id": "dark-electrode-japanese-rocket-101",
+ "name": "1997 Pokémon Japanese Rocket Gang Dark Electrode #101",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "DARK ELECTRODE",
+  "JAPANESE",
+  "ROCKET"
+ ],
+ "not": [
+  "HOLO",
+  "STRIKES BACK",
+  "GLORY",
+  "NEO",
+  "GYM",
+  "DARKNESS",
+  "VENDING",
+  "2004",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 144.0,
+   "v": "Fanatics Collect (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Rocket Gang (1997), non-holo. The English Team Rocket card (2000) is a different card.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "dark-golduck-japanese-rocket-55",
+ "name": "1997 Pokémon Japanese Rocket Gang Dark Golduck #55",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "DARK GOLDUCK",
+  "JAPANESE",
+  "ROCKET"
+ ],
+ "not": [
+  "HOLO",
+  "STRIKES BACK",
+  "GLORY",
+  "NEO",
+  "GYM",
+  "DARKNESS",
+  "VENDING",
+  "2004",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 312.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 10",
+   "usd": 275.0,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Rocket Gang (1997), non-holo. The English Team Rocket card (2000) is a different card.",
+ "sources": [
+  "Heritage",
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

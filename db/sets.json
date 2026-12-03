@@ -160,8 +160,10 @@
    "set": "Japanese Rocket Gang",
    "year": 1997,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 31
   },
   {
    "set": "Japanese Leaders' Stadium (Gym 1)",

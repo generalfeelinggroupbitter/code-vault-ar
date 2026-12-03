@@ -1,0 +1,115 @@
+{
+ "id": "dark-vileplume-japanese-rocket-45-holo",
+ "name": "1997 Pokémon Japanese Rocket Gang Dark Vileplume #45 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK VILEPLUME",
+  "JAPANESE",
+  "ROCKET",
+  "HOLO"
+ ],
+ "not": [
+  "STRIKES BACK",
+  "GLORY",
+  "NEO",
+  "GYM",
+  "DARKNESS",
+  "VENDING",
+  "2004",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7.5",
+   "usd": 21.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8",
+   "usd": 22.0,
+   "v": "Fanatics Collect (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 6.5",
+   "usd": 16.0,
+   "v": "Fanatics Collect (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 98.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 103.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 504.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-04-04",
+   "g": "BGS 9.5",
+   "usd": 59.0,
+   "v": "Goldin (auction, 12 bids)"
+  },
+  {
+   "d": "2023-10-06",
+   "g": "PSA 10",
+   "usd": 40.0,
+   "v": "Goldin (auction, 15 bids)"
+  },
+  {
+   "d": "2023-03-17",
+   "g": "PSA 9",
+   "usd": 35.0,
+   "v": "Goldin (auction, 9 bids)"
+  }
+ ],
+ "noSales": [
+  "PSA 1",
+  "PSA 2",
+  "PSA 3",
+  "PSA 4",
+  "PSA 5",
+  "PSA 6",
+  "PSA 7",
+  "PSA 8",
+  "Raw"
+ ],
+ "note": "Japanese Rocket Gang (1997) holo. No 1st Edition exists for this set; the English Team Rocket cards (2000) and the later Rocket Gang Strikes Back set are different cards. Swirl copies are the same card and sell for more.",
+ "sources": [
+  "Goldin",
+  "Fanatics Collect",
+  "Alt"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

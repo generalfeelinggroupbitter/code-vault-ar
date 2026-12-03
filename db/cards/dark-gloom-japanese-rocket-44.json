@@ -1,0 +1,67 @@
+{
+ "id": "dark-gloom-japanese-rocket-44",
+ "name": "1997 Pokémon Japanese Rocket Gang Dark Gloom #44",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "DARK GLOOM",
+  "JAPANESE",
+  "ROCKET"
+ ],
+ "not": [
+  "HOLO",
+  "STRIKES BACK",
+  "GLORY",
+  "NEO",
+  "GYM",
+  "DARKNESS",
+  "VENDING",
+  "2004",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 20.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 144.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 15.6,
+   "v": "Fanatics Collect (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Rocket Gang (1997), non-holo. The English Team Rocket card (2000) is a different card.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
