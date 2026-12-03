@@ -1,32 +1,103 @@
-/* Holo for every slab: a slab added in the app (or shared by a friend) gets its foil pattern from the words on its label,
-   the same patterns the app's own slabs use. Hand-set foil always wins; this only fills in what's missing.
-   CVAutoFoil(labelText, grader) → { front: { mode, pattern, strength, rect, noTrace? } } or null for a non-holo card. */
+/* Holo for every slab, the same way the app identifies it for its own slabs (shared with case.html's rules):
+   1. the label names the foil (Spectratech, Disco, Cosmos, Reverse...), else
+   2. the set's era tells the holo-rare foil (Base/Jungle/Fossil classic, Neo confetti, EX-era cosmos, ...), and
+   3. full art cards are foil all over; then the card is found in the photo and the art window placed by its layout.
+   Hand-set foil always wins; this only fills in what's missing.
+   CVAutoFoil(labelText, grader) -> { front: { mode (1 art, 2 reverse, 3 whole), pattern (key), patternIndex, strength, card, rect, layout, auto } } | null
+   CVFitFoil(foil, img)          -> finds the card's border in the photo and re-places card + art window (true if it moved) */
 (function () {
-  const CARD = { PSA: [0.10, 0.245, 0.90, 0.95], CGC: [0.121, 0.292, 0.895, 0.937], BGS: [0.10, 0.27, 0.90, 0.94], TAG: [0.10, 0.25, 0.90, 0.95] };
-  const box = (g) => CARD[String(g || "").toUpperCase()] || CARD.PSA;
-  // where the artwork sits on a standard card, and the whole card face
-  const art = (g) => { const [x0, y0, x1, y1] = box(g), w = x1 - x0, h = y1 - y0; return [+(x0 + w * 0.085).toFixed(3), +(y0 + h * 0.1).toFixed(3), +(x1 - w * 0.085).toFixed(3), +(y0 + h * 0.53).toFixed(3)]; };
-  const face = (g) => { const [x0, y0, x1, y1] = box(g), w = x1 - x0, h = y1 - y0; return [+(x0 + w * 0.03).toFixed(3), +(y0 + h * 0.03).toFixed(3), +(x1 - w * 0.03).toFixed(3), +(y1 - h * 0.03).toFixed(3)]; };
-  const has = (t, re) => re.test(t);
-  window.CVAutoFoil = function (label, grader) {
-    const t = " " + String(label || "").toUpperCase().replace(/[^A-Z0-9.]+/g, " ") + " ";
-    if (has(t, / NON HOLO | NON-HOLO /)) return null;
-    const f = (pattern, where, strength, noTrace) => ({ front: { mode: 1, pattern, strength, rect: where === "face" ? face(grader) : art(grader), auto: true, ...(noTrace ? { noTrace: true } : {}) } });
-    if (has(t, / SPECTRATECH | UV COATED /)) return f("spectratech", "art", 0.85);
-    if (has(t, / DISCO /)) return f("disco", "face", 0.9, true);
-    if (has(t, / COSMOS /)) return f("cosmos", "art", 0.95);
-    if (has(t, / REV\.? ?FOIL | REVERSE | REV\.? ?HOLO /)) return f("reverse_sheen", "face", 0.7, true);
-    if (has(t, / RAINBOW /)) return f("rainbow_rare", "face", 0.9, true);
-    if (has(t, / GOLD STAR /)) return f("galaxy", "art", 1);
-    if (has(t, / GOLD | SECRET /) && has(t, / FULL ART | SECRET | HYPER /)) return f("gold", "face", 0.9, true);
-    if (has(t, / FULL ART | ALT ART | ALTERNATE ART | ILLUSTRATION RARE | SPECIAL ART | SIR | SAR | AR | CHR | CSR | TRAINER GALLERY | ETCHED | VMAX | VSTAR | V MAX | V STAR | GX | TAG TEAM | EX FULL /)) return f("etched", "face", 0.9, true);
-    if (has(t, / SHINING | CRYSTAL | STAR HOLO | PRISM /)) return f("galaxy", "art", 1);
-    if (has(t, / HOLO | FOIL | HOLOFOIL | HOLOGRAPHIC /)) {
-      if (has(t, / NEO | GENESIS | DISCOVERY | REVELATION | DESTINY /)) return f("confetti", "art", 0.95);
-      if (has(t, / BASE | JUNGLE | FOSSIL | ROCKET | GYM | 1999 | 2000 /)) return f("classic", "art", 1);
-      return f("classic", "art", 0.95);
-    }
-    if (has(t, / V /) || (has(t, / EX /) && has(t, / 20(1|2)\d /))) return f("etched", "face", 0.8, true);   // modern V and ex cards are foil all over (the 2003-07 "EX" sets are not)   // modern ultra rares are foil all over
-    return null;
+const PATTERN_KEYS = ["classic", "cosmos", "cracked_ice", "rainbow_sheen", "galaxy", "reverse_sheen", "fireworks", "crosshatch", "etched", "rainbow_rare", "gold", "swirl", "sparkle", "disco", "spectratech", "confetti", "tinsel", "sheen", "water_web", "line", "mirage"];
+const PATTERNS = PATTERN_KEYS.map((key) => ({ key }));
+const CARD = { PSA: [0.10, 0.245, 0.90, 0.95], CGC: [0.121, 0.292, 0.895, 0.937], BGS: [0.10, 0.27, 0.90, 0.94], TAG: [0.10, 0.25, 0.90, 0.95] };
+const LAYOUTS = {
+  wotc:           [0.10, 0.12, 0.89, 0.515],
+  wotc_trainer:   [0.08, 0.235, 0.92, 0.55],
+  modern:         [0.075, 0.105, 0.925, 0.50],
+  modern_trainer: [0.075, 0.16, 0.925, 0.47],
+};
+function artWindow(c, layout) {
+  const L = LAYOUTS[layout] || LAYOUTS.wotc, w = c[2]-c[0], h = c[3]-c[1];
+  return [c[0]+w*L[0], c[1]+h*L[1], c[0]+w*L[2], c[1]+h*L[3]].map((v) => +v.toFixed(4));
+}
+function detectCard(img) {
+  const W = 180, H = Math.round(180 * img.height / img.width), c = document.createElement("canvas"); c.width = W; c.height = H;
+  const g = c.getContext("2d", { willReadFrequently: true }); g.drawImage(img, 0, 0, W, H);
+  const d = g.getImageData(0, 0, W, H).data;
+  const tryMask = (test) => {
+    const rows = new Array(H).fill(0), cols = new Array(W).fill(0);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = (y * W + x) * 4; if (test(d[i], d[i+1], d[i+2])) { rows[y]++; cols[x]++; } }
+    const ys = rows.map((v, i) => v > W * 0.35 ? i : -1).filter((i) => i >= 0), xs = cols.map((v, i) => v > H * 0.25 ? i : -1).filter((i) => i >= 0);
+    if (ys.length < 3 || xs.length < 3) return null;
+    const box = [xs[0] / W, ys[0] / H, (xs[xs.length-1] + 1) / W, (ys[ys.length-1] + 1) / H];
+    const aspect = ((box[2]-box[0]) * img.width) / ((box[3]-box[1]) * img.height);
+    return aspect > 0.62 && aspect < 0.82 && (box[3]-box[1]) > 0.45 ? box.map((v) => +v.toFixed(4)) : null;
   };
+  return tryMask((r, g2, b) => r > 170 && g2 > 135 && b < 130 && r - b > 70)
+      || tryMask((r, g2, b) => Math.abs(r - g2) < 14 && Math.abs(g2 - b) < 18 && r > 150 && r < 225);
+}
+function fullArtFromLabel(lines) {
+  const t = (Array.isArray(lines) ? lines.join(" ") : String(lines || "")).toLowerCase();
+  return /full\s*art|\bfa\b|special illustration|illustration rare|\bsir\b|alt(ernate)?\s*art|secret|rainbow|gold|hyper rare|ultra rare|super rare|\bsr\b|\bur\b/.test(t);
+}
+function foilFromLabel(lines) {
+  const t = (Array.isArray(lines) ? lines.join(" ") : String(lines || "")).toLowerCase();
+  const key = (k) => PATTERNS.findIndex((p) => p.key === k);
+  if (/spectra\s*tech/.test(t)) return { pattern: key("spectratech"), mode: 1 };
+  if (/disco/.test(t)) return { pattern: key("disco"), mode: 1 };
+  if (/cosmos/.test(t)) return { pattern: key("cosmos"), mode: 1 };
+  if (/cracked\s*ice/.test(t)) return { pattern: key("cracked_ice"), mode: 1 };
+  if (/galaxy|starlight/.test(t)) return { pattern: key("galaxy"), mode: 1 };
+  if (/fireworks/.test(t)) return { pattern: key("fireworks"), mode: 1 };
+  if (/swirl/.test(t)) return { pattern: key("swirl"), mode: 1 };
+  if (/rainbow\s*rare|rainbow/.test(t)) return { pattern: key("rainbow_rare"), mode: 3 };
+  if (/reverse\s*(holo|foil)/.test(t)) return { pattern: key("reverse_sheen"), mode: 2 };
+  return null;
+}
+function foilFromSet(lines) {
+  const t = (Array.isArray(lines) ? lines.join(" ") : String(lines || "")).toLowerCase();
+  const key = (k) => PATTERNS.findIndex((p) => p.key === k);
+  if (!/holo|foil/.test(t) && !/\b(star|rare)\b/.test(t)) { /* label may omit "holo" on holo rares */ }
+  // one standard holo-rare foil per era (Bulbapedia "Holofoil", collector guides)
+  const ERA = [
+    [/\bneo\b/, "confetti"],
+    [/base set 2|base 2|team rocket|gym heroes|gym challenge|legendary collection|expedition|aquapolis|skyridge|southern islands|\bex\b|ruby|sapphire|firered|leafgreen|deoxys|emerald|unseen forces|delta species|legend maker|holon phantoms|crystal guardians|dragon frontiers|power keepers|diamond|pearl|mysterious treasures|secret wonders|great encounters|majestic dawn|legends awakened|stormfront|platinum|rising rivals|supreme victors|arceus|heartgold|soulsilver|unleashed|undaunted|triumphant|call of legends/, "cosmos"],
+    [/base set|jungle|fossil/, "classic"],
+    [/black (&|and) white|emerging powers|noble victories|next destinies|dark explorers|dragons exalted|boundaries crossed|plasma storm|plasma freeze|plasma blast|legendary treasures/, "tinsel"],
+    [/\bxy\b|flashfire|furious fists|phantom forces|primal clash|roaring skies|ancient origins|breakthrough|breakpoint|fates collide|steam siege|evolutions|generations/, "sheen"],
+    [/sun (&|and) moon|guardians rising|burning shadows|shining legends|crimson invasion|ultra prism|forbidden light|celestial storm|dragon majesty|lost thunder|team up|unbroken bonds|unified minds|hidden fates|cosmic eclipse/, "water_web"],
+    [/sword (&|and) shield|rebel clash|darkness ablaze|champion.s path|vivid voltage|shining fates|battle styles|chilling reign|evolving skies|celebrations|fusion strike|brilliant stars|astral radiance|pok.mon go|lost origin|silver tempest|crown zenith/, "line"],
+    [/scarlet (&|and) violet|paldea|obsidian flames|\b151\b|paradox rift|paldean fates|temporal forces|twilight masquerade|shrouded fable|stellar crown|surging sparks|prismatic evolutions|journey together|destined rivals|black bolt|white flare|mega evolution/, "mirage"],
+  ];
+  for (const [re, k] of ERA) if (re.test(t)) return { pattern: key(k), mode: 1 };
+  if (/legendary collection/.test(t) && /reverse/.test(t)) return { pattern: key("fireworks"), mode: 2 };
+  return null;
+}
+
+const isHolo = (t) => /holo|foil|spectra\s*tech|disco|cosmos|cracked\s*ice|galaxy|starlight|shining|crystal|gold star|\bstar\b|prism|full\s*art|illustration rare|\bsir\b|alt(ernate)?\s*art|secret|rainbow|hyper rare|\b(v|vmax|vstar|gx)\b|\bex\b.*\b20(1|2)\d\b|\b20(1|2)\d\b.*\bex\b/.test(t);
+function layoutOf(t) {
+  const y = +((t.match(/\b(19|20)\d\d\b/) || [])[0] || 0), trainer = /trainer|supporter|stadium|\bitem\b|energy/.test(t) && !/holo.*(trainer)/.test("");
+  const wotc = (y && y <= 2003) || /pokemon game|base set|jungle|fossil|rocket|gym (heroes|challenge)|\bneo\b|legendary collection|expedition|aquapolis|skyridge/.test(t);
+  return (wotc ? "wotc" : "modern") + (trainer ? "_trainer" : "");
+}
+window.CVAutoFoil = function (label, grader) {
+  const raw = String(label || ""), t = raw.toLowerCase().replace(/pok[eé]mon/g, "pokemon");
+  if (/non[\s-]?holo/.test(t) || !isHolo(t)) return null;
+  // PSA prints Base Set as "POKEMON GAME" and Team Rocket as "POKEMON ROCKET"
+  const yr = +((t.match(/\b(19|20)\d\d\b/) || [])[0] || 0);
+  let t2 = t.replace(/\bpokemon game\b/, "pokemon base set").replace(/\bpokemon rocket\b/, "team rocket").replace(/\brev\.?\s*(foil|holo)\b/g, "reverse $1");
+  if (yr >= 2010) t2 = t2.replace(/\bex\b/g, "ex-card");   // modern "ex" cards aren't the 2003-07 EX-era sets
+  const named = foilFromLabel(t2), rule = named || foilFromSet(t2);
+  let mode = rule ? rule.mode : 1;
+  if (mode !== 2 && (fullArtFromLabel(t2) || /\b(v|vmax|vstar|gx)\b/.test(t2))) mode = 3;
+  const key = named ? PATTERN_KEYS[named.pattern] : mode === 3 ? "etched" : rule ? PATTERN_KEYS[rule.pattern] : "rainbow_sheen";
+  const card = (CARD[String(grader || "").toUpperCase()] || CARD.PSA).slice(), layout = layoutOf(t2);
+  return { front: { mode, pattern: key, patternIndex: PATTERN_KEYS.indexOf(key), strength: 1, card, rect: artWindow(card, layout), layout, auto: true } };
+};
+window.CVFitFoil = function (foil, img) {
+  const f = foil && foil.front; if (!f || !f.auto || f.fitted || !img) return false;
+  f.fitted = true; let c = null; try { c = detectCard(img); } catch (e) {}
+  if (!c) return false;
+  f.card = c; f.rect = artWindow(c, f.layout); return true;
+};
+window.CVPatternKeys = PATTERN_KEYS;
 })();

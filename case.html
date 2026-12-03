@@ -1880,6 +1880,11 @@ async function healUnread(slab) {
   if (current === slab) $("iFoil").textContent = "";
 }
 async function ensureFoilMaps(slab) {
+  const ah = slab.holo && slab.holo.front;
+  if (ah && ah.auto && !ah.fitted) {   // holo picked from the label: find the card in this photo, then place the art window by the card's layout
+    ah.fitted = true;
+    try { const src = await getSide(slab, "front"), c = detectCard(src.raw || src.img); if (c) { ah.card = c; ah.rect = artWindow(c, ah.layout); if (current === slab) applyHolo(frontMat, ah); } } catch (e) {}
+  }
   await healUnread(slab);
   const fh = slab.holo && slab.holo.front;
   if (fh && (fh.mode | 0) !== 0 && !fh.foilChecked && !slab.builtin) {
@@ -3364,7 +3369,7 @@ const APP_LABELS = {   // what each slab's label says (front of the case info)
 function appHolo(f, grader) {
   if (!f) return { mode: 0 };
   const pat = Math.max(0, PATTERNS.findIndex((p) => p.key === f.pattern)), m = f.mask || {}, rect = m.rect || f.rect || [0, 0, 0, 0];
-  const h = { mode: f.mode || 1, pattern: pat, strength: f.strength == null ? 1 : f.strength, rect, card: (GRADERS[grader] || {}).card || GEN_CARD, foilChecked: true };
+  const h = { mode: f.mode || 1, pattern: pat, strength: f.strength == null ? 1 : f.strength, rect, card: f.card || (GRADERS[grader] || {}).card || GEN_CARD, foilChecked: true, ...(f.auto ? { auto: true, layout: f.layout } : {}) };
   if (m.rle) h.maskEdit = { w: m.w, h: m.h, rect: rect.join(","), rle: m.rle, by: "app" };
   return h;
 }

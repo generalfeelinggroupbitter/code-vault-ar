@@ -716,7 +716,7 @@ const VERT = `varying vec2 vUv; varying vec3 vN;
 void main(){ vUv = uv; vN = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`;
 // The vault's foils, ported from Code Vault: Spectratech, cosmos, galaxy, etched full art, disco, Neo confetti.
 // Each only where the foil map says (the background), so the Pokémon stays clean.
-const FRAG = `uniform sampler2D map; uniform sampler2D mask; uniform vec4 art; uniform float holo; uniform float useMask; uniform float time; uniform int pattern; uniform float flipU; uniform vec2 tiltOff;
+const FRAG = `uniform sampler2D map; uniform sampler2D mask; uniform vec4 art; uniform float holo; uniform float useMask; uniform float time; uniform int pattern; uniform float flipU; uniform vec2 tiltOff; uniform int hmode; uniform vec4 cardR;
 varying vec2 vUv; varying vec3 vN;
 float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float noise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
@@ -736,9 +736,11 @@ void main(){
   float light = max(dot(N, L), 0.0);
   vec3 col = base * (0.72 + 0.36 * light);
   float inA = step(art.x, p.x) * step(p.x, art.z) * step(art.y, p.y) * step(p.y, art.w);
+  float inC = step(cardR.x, p.x) * step(p.x, cardR.z) * step(cardR.y, p.y) * step(p.y, cardR.w);
+  if (hmode == 2) inA = inC * (1.0 - inA); else if (hmode == 3) inA = inC;   // reverse holo: the card but not the art; full art: the whole card
   if (holo > 0.0 && inA > 0.0) {
     vec2 q = (p - art.xy) / (art.zw - art.xy);
-    float m = useMask > 0.5 ? texture2D(mask, q).r : 1.0;
+    float m = (useMask > 0.5 && hmode < 2) ? texture2D(mask, q).r : 1.0;
     float phase = p.x*1.1 + p.y*1.8 + tv.x*2.4 - tv.y*1.7;
     if (pattern == 14) {          // UV Spectratech: hammered grain under one broad rainbow
       float g = noise(p * vec2(150.0, 250.0)), g2 = noise(p * vec2(430.0, 700.0) + 3.1);
@@ -780,6 +782,28 @@ void main(){
         float specks = sparkles(p, tv, vec2(260.0, 430.0), 0.8);
         float tw = 0.35 + 0.95 * pow(max(0.0, sin(h1 * 6.283 + tv.x * 11.0 + tv.y * 8.0)), 2.0);
         h3 = spectrum(h1b + phase * 0.6) * flower * tw * 1.6 + spectrum(phase * 1.4 + p.x * 4.0) * specks * 1.4 + spectrum(phase) * 0.06;
+      } else if (pattern == 0) {    // classic WotC holo
+        float swirl = noise(p * vec2(9.0, 14.0)) * 1.4;
+        float lines = 0.5 + 0.5 * sin(p.x*80.0 + p.y*34.0 + swirl*6.0 + tv.x*20.0);
+        h3 = spectrum(phase + swirl*0.35) * (0.5 + 0.7*lines);
+      } else if (pattern == 2) {    // cracked ice
+        vec2 g = p * vec2(13.0, 21.0); float shard = hash(floor(g + noise(g*0.8)*0.9));
+        h3 = spectrum(phase + shard*0.9 + (tv.x + tv.y)*shard*2.2) * (0.4 + 1.0*shard*shard);
+      } else if (pattern == 5) {    // reverse holo sheen bands
+        float band = pow(0.5 + 0.5*sin((p.y*2.6 + p.x*0.6 + tv.y*2.8 + tv.x*1.6) * 6.283), 3.0);
+        h3 = spectrum(phase*0.6) * (0.25 + 1.0*band);
+      } else if (pattern == 9) {    // rainbow rare
+        float f = sin(p.x*230.0 + p.y*120.0 + noise(p*28.0)*9.0);
+        h3 = mix(spectrum(phase*0.7 + p.y*0.8), vec3(1.0), 0.3) * (0.75 + 0.35*f);
+      } else if (pattern == 10) {   // gold
+        float f = pow(0.5 + 0.5*sin(p.x*210.0 + p.y*95.0 + noise(p*25.0)*6.0), 2.0);
+        h3 = vec3(1.0, 0.78, 0.36) * (0.45 + 0.9*f) + spectrum(phase)*0.08;
+      } else if (pattern == 16) {   // tinsel: fine horizontal stripes
+        h3 = spectrum(phase) * (0.35 + 0.9*pow(0.5 + 0.5*sin(p.y*420.0 + tv.y*8.0), 4.0));
+      } else if (pattern == 17) {   // sheen: broad diagonal bands
+        h3 = spectrum(phase*0.5) * (0.3 + 0.9*pow(0.5 + 0.5*sin((p.x + p.y)*9.0 + tv.x*5.0), 3.0));
+      } else if (pattern == 19) {   // line: dense vertical lines
+        h3 = spectrum(phase) * (0.35 + 0.9*pow(0.5 + 0.5*sin(p.x*380.0 + tv.x*8.0), 4.0));
       } else h3 = spectrum(phase);
       h3 = mix(h3, spectrum(phase) * 0.7, 0.25);
       float k = clamp(m * holo * (0.6 + 0.9 * light) * 0.8, 0.0, 1.5);
@@ -796,7 +820,7 @@ void main(){
 const loader = new THREE.TextureLoader();
 const whiteTex = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); whiteTex.needsUpdate = true;
 const faceMat = () => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, side: THREE.DoubleSide,
-  uniforms: { map: { value: null }, mask: { value: whiteTex }, art: { value: new THREE.Vector4(0, 0, 0, 0) }, holo: { value: 0 }, useMask: { value: 0 }, time: { value: 0 }, pattern: { value: 0 }, flipU: { value: 0 }, tiltOff: { value: new THREE.Vector2() } } });
+  uniforms: { hmode: { value: 1 }, cardR: { value: new THREE.Vector4(0, 0, 1, 1) }, map: { value: null }, mask: { value: whiteTex }, art: { value: new THREE.Vector4(0, 0, 0, 0) }, holo: { value: 0 }, useMask: { value: 0 }, time: { value: 0 }, pattern: { value: 0 }, flipU: { value: 0 }, tiltOff: { value: new THREE.Vector2() } } });
 const frontMat = faceMat(), backMat = faceMat();
 const edgeMat = new THREE.MeshBasicMaterial({ color: 0xdfe8ff, transparent: true, opacity: 0.45 });
 const slab = new THREE.Group(); slab.visible = false; scene.add(slab);
@@ -987,8 +1011,9 @@ const urlOf = (s, side) => {
 };
 function applyFoil(mat, f, key) {
   const u = mat.uniforms;
-  if (!f) { u.holo.value = 0; u.useMask.value = 0; u.mask.value = whiteTex; return; }
-  u.holo.value = f.strength != null ? f.strength : 1; u.pattern.value = PAT[f.pattern] != null ? PAT[f.pattern] : 3;
+  if (!f) { u.holo.value = 0; u.useMask.value = 0; u.mask.value = whiteTex; u.hmode.value = 1; return; }
+  u.holo.value = f.strength != null ? f.strength : 1; u.pattern.value = f.patternIndex != null ? f.patternIndex : PAT[f.pattern] != null ? PAT[f.pattern] : 3;
+  u.hmode.value = f.mode === 2 || f.mode === 3 ? f.mode : 1; const cr = f.card || [0, 0, 1, 1]; u.cardR.value.set(cr[0], cr[1], cr[2], cr[3]);
   const r = f.mask ? f.mask.rect : f.rect; u.art.value.set(r[0], r[1], r[2], r[3]);
   if (f.mask) { if (!masks.has(key)) masks.set(key, maskTexture(f.mask)); u.mask.value = masks.get(key); u.useMask.value = 1; }
   else { u.mask.value = whiteTex; u.useMask.value = 0; }
@@ -1071,9 +1096,11 @@ function computeFigureBin(src, rect) {
 function rleOf(bin) { const runs = []; let v = 0, n = 0; for (let i = 0; i < bin.length; i++) { if (bin[i] === v) n++; else { runs.push(n); v = bin[i]; n = 1; } } runs.push(n); return runs.map((r) => r.toString(36)).join("."); }
 const autoMasks = new Map();
 function autoMask(s, side) {   // resolves to true when a new map was made
-  const f = s.foil && s.foil[side], k = s.id + ":" + side; if (!f || f.mask || f.noTrace || (f.mode || 1) !== 1 || !f.rect || autoMasks.has(k)) return Promise.resolve(false);
+  const f = s.foil && s.foil[side], k = s.id + ":" + side; if (!f || f.mask || !f.rect || autoMasks.has(k)) return Promise.resolve(false);
+  const fit = f.auto && !f.fitted && side === "front"; if ((f.mode || 1) !== 1 && !fit) return Promise.resolve(false);
   const pr = new Promise((res) => { const im = new Image(); im.crossOrigin = "anonymous";
-    im.onload = () => { try { const r = computeFigureBin(im, f.rect); if (r) { f.mask = { w: r.w, h: r.h, rect: f.rect, rle: rleOf(r.bin) }; res(true); return; } } catch (e) {} res(false); };
+    im.onload = () => { try { const moved = fit && window.CVFitFoil && window.CVFitFoil(s.foil, im); if ((f.mode || 1) !== 1) { res(!!moved); return; }
+      const r = computeFigureBin(im, f.rect); if (r) { f.mask = { w: r.w, h: r.h, rect: f.rect, rle: rleOf(r.bin) }; res(true); return; } } catch (e) {} res(false); };
     im.onerror = () => res(false); im.src = urlOf(s, side); });
   autoMasks.set(k, pr); return pr;
 }
