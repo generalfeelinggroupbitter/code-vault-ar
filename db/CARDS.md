@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-722 cards, 6085 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+722 cards, 6198 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5870,9 +5870,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-01 at $25,659
 
 ## 2006 Pokémon EX Dragon Frontiers Milotic δ #5 Reverse Foil
-`milotic-dragon-frontiers-reverse-foil-5` · checked 2026-12-03 · PriceCharting (eBay sold, PSA pop)
+`milotic-dragon-frontiers-reverse-foil-5` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics Collect
+> ⚠️ CGC 9 sale of $687 on 2026-10-15 is far from the usual $140 (left out of the price)
 
-- **PSA 10**: 5 sales, newest 2023-06-15 at $375
+- **PSA 10**: 8 sales, newest 2026-11-29 at $16,470
+- **PSA 9**: 12 sales, newest 2026-11-30 at $1,625
+- **PSA 8**: 12 sales, newest 2026-11-29 at $375
+- **PSA 7**: 12 sales, newest 2026-10-21 at $325
+- **PSA 6**: 8 sales, newest 2026-12-02 at $110
+- **PSA 5**: 3 sales, newest 2026-09-11 at $60
+- **PSA 4**: 3 sales, newest 2026-10-02 at $75
+- **PSA 3**: 1 sale, newest 2026-08-23 at $32
+- PSA 2: *none found*
+- **PSA 1**: 3 sales, newest 2026-10-26 at $101
+- **CGC 10**: 6 sales, newest 2026-10-07 at $1,877
+- **CGC 9.5**: 1 sale, newest 2024-08-20 at $110
+- **CGC 9**: 11 sales, newest 2026-09-30 at $499
+- **CGC 8.5**: 7 sales, newest 2026-10-11 at $250
+- **CGC 8**: 2 sales, newest 2026-10-05 at $285
+- **CGC 7**: 1 sale, newest 2026-07-01 at $133
+- **BGS 9**: 1 sale, newest 2026-09-23 at $400
+- **BGS 8.5**: 2 sales, newest 2024-11-25 at $37
+- **Raw**: 15 sales, newest 2026-11-30 at $63
+- **BGS 4**: 1 sale, newest 2025-01-30 at $33
+- **CGC 5.5**: 1 sale, newest 2026-05-12 at $51
+- **CGC 7.5**: 2 sales, newest 2026-11-14 at $152
+- **CGC Authentic**: 2 sales, newest 2026-09-28 at $115
+- **CGC Pristine 10**: 2 sales, newest 2026-09-02 at $3,900
+- **PSA 8.5**: 1 sale, newest 2026-12-01 at $500
+- **TAG 10**: 1 sale, newest 2026-11-19 at $4,920
 
 ## 2007 Pokémon POP Series 5 Espeon Gold Star #16
 `espeon-pop-series-5-gold-star-16` · checked 2026-12-03 · eBay (3-year)

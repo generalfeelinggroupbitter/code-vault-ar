@@ -6,71 +6,842 @@
  "nonHolo": false,
  "match": [
   "MILOTIC",
-  "REV.FOIL",
-  "DRAGON FRONTIERS"
+  "DRAGON FRONTIERS",
+  "REV.FOIL"
  ],
  "not": [
-  "HOLO"
+  "AUTO",
+  "AUTOGRAPH",
+  "CHINESE",
+  "ERROR",
+  "FRENCH",
+  "GERMAN",
+  "HOLO",
+  "ITALIAN",
+  "JAPANESE",
+  "KOREAN",
+  "MISCUT",
+  "SIGNED",
+  "SPANISH"
  ],
  "certs": {
   "98869850": "PSA 10"
  },
  "sales": [
   {
-   "d": "2023-06-15",
-   "g": "PSA 10",
-   "usd": 375,
-   "v": "eBay (via PriceCharting)",
-   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+   "d": "2026-12-02",
+   "g": "PSA 6",
+   "usd": 110.0,
+   "v": "Alt (best offer)",
+   "url": "https://alt.xyz/itm/897f99b4-52f5-43af-8a4a-37c0f6c9c7f9/sold"
   },
   {
-   "d": "2023-03-13",
-   "g": "PSA 10",
-   "usd": 450,
-   "v": "eBay (via PriceCharting)",
-   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+   "d": "2026-12-01",
+   "g": "PSA 8.5",
+   "usd": 500.0,
+   "v": "eBay (auction)"
   },
   {
-   "d": "2023-01-31",
-   "g": "PSA 10",
-   "usd": 700,
-   "v": "eBay (via PriceCharting)",
-   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 1625.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/410051c1-ecd8-4a0c-9164-7a6c301636eb/sold"
   },
   {
-   "d": "2023-01-30",
-   "g": "PSA 10",
-   "usd": 760,
-   "v": "eBay (via PriceCharting)",
-   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+   "d": "2026-11-30",
+   "g": "Raw",
+   "usd": 63.0,
+   "v": "Alt (best offer)",
+   "url": "https://alt.xyz/itm/c17fffe2-88e3-48e9-8430-5c7e7544ad22/sold"
   },
   {
-   "d": "2022-06-30",
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 1137.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/f7d43f7a-45e7-45dd-b280-a8645ee5d655/sold"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 1400.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/1ae94f7b-061d-4734-a3ec-d853ef4d95d6/sold"
+  },
+  {
+   "d": "2026-11-29",
    "g": "PSA 10",
-   "usd": 1200,
-   "v": "eBay (via PriceCharting)",
-   "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/milotic-reverse-holo-5"
+   "usd": 16470.0,
+   "v": "Goldin (auction, 38 bids)",
+   "url": "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-reverse-holo-5-milotic-delta-speciesx5pab"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 375.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "Raw",
+   "usd": 66.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/40e5cd47-a7ae-43e9-b950-87b5ec7ae349/sold"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "Raw",
+   "usd": 53.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/3cf2d39c-2d0b-4553-9652-6ddba994724b/sold"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "Raw",
+   "usd": 54.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/d7170f25-2026-4920-9621-543bb3b381ee/sold"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "TAG 10",
+   "usd": 4920.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/29595201-f6bb-477a-8743-3a6d45f8e039/sold"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 8",
+   "usd": 508.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "Raw",
+   "usd": 60.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/fc102d33-6c6d-4f81-b9b5-f5f5aa5945bb/sold"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 810.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/a7e4aa94-0318-4187-94d9-a1374c18c378/sold"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "Raw",
+   "usd": 86.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/c06e2c11-d2e9-4d00-b50b-596bb3389842/sold"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "CGC 7.5",
+   "usd": 152.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "Raw",
+   "usd": 127.0,
+   "v": "Alt (buy now)",
+   "url": "https://alt.xyz/itm/4ae20cd8-78ae-47cc-8937-1232c4d7b4d0/sold"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "Raw",
+   "usd": 100.0,
+   "v": "Alt (buy now)",
+   "url": "https://alt.xyz/itm/3e6932f4-e04a-4fa9-a461-d1602eac9c68/sold"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 900.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "Raw",
+   "usd": 100.0,
+   "v": "eBay (fixed price, LP)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 8",
+   "usd": 600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "Raw",
+   "usd": 25.0,
+   "v": "Alt (best offer)",
+   "url": "https://alt.xyz/itm/016ecb03-64d0-48f7-b528-8413bab6ce84/sold"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "Raw",
+   "usd": 85.0,
+   "v": "Alt (best offer)",
+   "url": "https://alt.xyz/itm/63e902d0-9990-42af-a776-837e79b1da34/sold"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 537.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/52fa7d26-6671-4015-bd25-7db47fb440d3/sold"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "Raw",
+   "usd": 40.0,
+   "v": "eBay (fixed price, LP)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "Raw",
+   "usd": 110.0,
+   "v": "Alt (best offer)",
+   "url": "https://alt.xyz/itm/7f94895b-d9fd-4c02-8fbd-296e6a5c9ab2/sold"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "Raw",
+   "usd": 45.0,
+   "v": "Alt (best offer)",
+   "url": "https://alt.xyz/itm/e9752f45-0368-4248-bddc-1d034d15c06d/sold"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 8",
+   "usd": 560.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 1",
+   "usd": 100.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "Raw",
+   "usd": 51.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/92123c60-07e3-4e50-bcdf-129faecc0d3c/sold"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 9",
+   "usd": 1150.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 27600.0,
+   "v": "Alt (auction)",
+   "url": "https://alt.xyz/itm/a6b9b09c-fd41-4d6c-8a6c-85db0c9cacd3/sold"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 7",
+   "usd": 325.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 7",
+   "usd": 332.49,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 7",
+   "usd": 360.0,
+   "v": "Alt (buy now)",
+   "url": "https://alt.xyz/itm/85899068-ec2e-4aa9-86cc-2ff3ae9f31e2/sold"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 7",
+   "usd": 350.0,
+   "v": "Alt (buy now)",
+   "url": "https://alt.xyz/itm/e080d72f-e357-4c10-8387-a55e5cceef23/sold"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 7.5",
+   "usd": 153.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 7",
+   "usd": 285.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 750.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 700.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "CGC 9",
+   "usd": 687.0,
+   "v": "Alt (auction)",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 8",
+   "usd": 725.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 8",
+   "usd": 856.8,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 8.5",
+   "usd": 249.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 9",
+   "usd": 1100.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 8",
+   "usd": 630.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 6",
+   "usd": 200.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "CGC 10",
+   "usd": 1877.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 8",
+   "usd": 550.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 6",
+   "usd": 100.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 1450.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "CGC 8",
+   "usd": 285.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 4",
+   "usd": 75.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "CGC 9",
+   "usd": 499.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "CGC Authentic",
+   "usd": 115.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 8",
+   "usd": 298.76,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 7",
+   "usd": 150.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "CGC 9",
+   "usd": 158.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "BGS 9",
+   "usd": 400.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 740.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 6",
+   "usd": 71.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 9",
+   "usd": 700.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "PSA 5",
+   "usd": 59.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "CGC 9",
+   "usd": 140.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "CGC Pristine 10",
+   "usd": 3900.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-08-25",
+   "g": "CGC 8.5",
+   "usd": 125.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-24",
+   "g": "CGC 9",
+   "usd": 138.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 3",
+   "usd": 32.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-18",
+   "g": "PSA 7",
+   "usd": 165.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-14",
+   "g": "PSA 1",
+   "usd": 110.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 9",
+   "usd": 432.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "PSA 9",
+   "usd": 612.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "CGC 9",
+   "usd": 127.51,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "CGC Pristine 10",
+   "usd": 2880.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 10",
+   "usd": 6900.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "CGC Authentic",
+   "usd": 22.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-08",
+   "g": "CGC 8.5",
+   "usd": 68.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-02",
+   "g": "PSA 7",
+   "usd": 120.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-01",
+   "g": "CGC 7",
+   "usd": 132.53,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 10",
+   "usd": 3372.0,
+   "v": "eBay (auction, damaged slab)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 4",
+   "usd": 65.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-12",
+   "g": "CGC 5.5",
+   "usd": 51.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-08",
+   "g": "PSA 7",
+   "usd": 132.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 7",
+   "usd": 159.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "CGC 8.5",
+   "usd": 168.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-15",
+   "g": "CGC 9",
+   "usd": 285.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 4",
+   "usd": 37.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-10",
+   "g": "PSA 7",
+   "usd": 145.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 10",
+   "usd": 6680.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-25",
+   "g": "CGC 8.5",
+   "usd": 20.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "CGC 9",
+   "usd": 137.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-27",
+   "g": "PSA 7",
+   "usd": 80.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-21",
+   "g": "PSA 5",
+   "usd": 55.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-16",
+   "g": "CGC 9",
+   "usd": 220.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-28",
+   "g": "CGC 10",
+   "usd": 300.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "CGC 9",
+   "usd": 96.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "CGC 8.5",
+   "usd": 75.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2025-11-22",
+   "g": "PSA 6",
+   "usd": 44.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-18",
+   "g": "CGC 10",
+   "usd": 600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-16",
+   "g": "PSA 10",
+   "usd": 4215.43,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-15",
+   "g": "CGC 10",
+   "usd": 380.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-24",
+   "g": "PSA 6",
+   "usd": 72.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-20",
+   "g": "CGC 8.5",
+   "usd": 100.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "CGC 9",
+   "usd": 66.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-11",
+   "g": "Signed · PSA 8",
+   "usd": 252.0,
+   "v": "Fanatics Collect (auction, Harada autograph PSA/DNA 10)"
+  },
+  {
+   "d": "2025-08-09",
+   "g": "CGC 8",
+   "usd": 65.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "CGC 10",
+   "usd": 255.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-15",
+   "g": "CGC 9",
+   "usd": 89.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-14",
+   "g": "CGC 10",
+   "usd": 250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-02",
+   "g": "PSA 6",
+   "usd": 35.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-02",
+   "g": "PSA 1",
+   "usd": 54.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-01",
+   "g": "PSA 6",
+   "usd": 15.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-30",
+   "g": "BGS 4",
+   "usd": 33.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-11-25",
+   "g": "BGS 8.5",
+   "usd": 37.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-08-20",
+   "g": "CGC 9.5",
+   "usd": 109.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-07",
+   "g": "PSA 10",
+   "usd": 390.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-24",
+   "g": "PSA 10",
+   "usd": 514.8,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-26",
+   "g": "PSA 5",
+   "usd": 16.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-08",
+   "g": "BGS 8.5",
+   "usd": 38.4,
+   "v": "Fanatics Collect (auction)"
   }
  ],
- "note": "Sales on file are from 2022 to mid-2023 (eBay sold, as listed on PriceCharting). Newer sales exist but aren't checked yet; today's price may be well above these. Full five-site check still to do.",
+ "note": "Reverse foil #5 (set logo stamped into the art), not the regular holo #5 Milotic (label MILOTIC-HOLO). PSA 10 has climbed fast: about $400-500 in 2024, $4.2k in Nov 2025, $6.7k in Mar 2026, $27.6k in Oct 2026 and $16.5k in Nov 2026 (Goldin). The Jun 2026 $3,372 PSA 10 was in a damaged slab. Older labels read MILOTIC-REVERSE FOIL. Population from Alt (Dec 2026); PSA 7 and lower from an earlier count.",
  "sources": [
-  "PriceCharting (eBay sold, PSA pop)"
+  "Alt",
+  "eBay (3-year)",
+  "Goldin",
+  "Fanatics Collect"
  ],
- "searched": [],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
  "asOf": "2026-12-03",
  "why": "scan",
  "pop": [
   [
-   "PSA 10",
+   "BGS 9.5",
+   1
+  ],
+  [
+   "BGS 9",
+   11
+  ],
+  [
+   "BGS 8.5",
+   6
+  ],
+  [
+   "BGS 8",
+   5
+  ],
+  [
+   "CGC 10",
    15
   ],
   [
+   "CGC 9.5",
+   6
+  ],
+  [
+   "CGC 9",
+   28
+  ],
+  [
+   "CGC 8.5",
+   33
+  ],
+  [
+   "CGC 8",
+   14
+  ],
+  [
+   "PSA 10",
+   19
+  ],
+  [
    "PSA 9",
-   88
+   134
+  ],
+  [
+   "PSA 8.5",
+   3
   ],
   [
    "PSA 8",
-   63
+   148
   ],
   [
    "PSA 7",
@@ -102,5 +873,11 @@
    "Foil",
    "The reverse foil has the Dragon Frontiers set logo stamped into the artwork, so it's a different card from the regular holo and is graded far less often. PSA has graded only 15 as a 10."
   ]
+ ],
+ "noSales": [
+  "PSA 2"
+ ],
+ "flags": [
+  "CGC 9 sale of $687 on 2026-10-15 is far from the usual $140 (left out of the price)"
  ]
 }
