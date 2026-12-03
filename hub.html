@@ -394,6 +394,23 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .rcmsg { align-self: flex-start; max-width: 82%; background: rgba(255,255,255,.95); border-radius: 14px 14px 14px 4px; padding: 6px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); font: 500 13px/1.35 Poppins, sans-serif; color: #111; }
 .rcmsg b { display: block; font: 800 11px Poppins, sans-serif; color: #e80012; cursor: pointer; } .rcmsg.mine { align-self: flex-end; background: #e80012; color: #fff; border-radius: 14px 14px 4px 14px; } .rcmsg.sys { align-self: center; background: rgba(255,255,255,.8); color: #6d7178; }
 .rcbar { display: flex; gap: 6px; pointer-events: auto; } .rcbar input { flex: 1; min-width: 0; border: 0; border-radius: 99px; padding: 11px 14px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.12); font: 600 14px Poppins, sans-serif; outline: none; } .rcbar button { flex: none; border: 0; border-radius: 99px; padding: 0 16px; background: #e80012; color: #fff; font: 800 13px Poppins, sans-serif; }
+.rname { position: absolute; top: 10px; left: 10px; z-index: 5; display: flex; align-items: center; gap: 6px; max-width: calc(100% - 70px); pointer-events: auto; }
+.rname b { background: rgba(255,255,255,.92); border-radius: 99px; padding: 7px 13px; font: 800 13px Poppins, sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,.12); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rback { flex: none; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.12); font: 800 20px/1 Poppins, sans-serif; padding-bottom: 3px; cursor: pointer; }
+.ckin { caret-color: transparent; } .rcbar input.ckin.on { box-shadow: 0 0 0 2px #e80012, 0 2px 10px rgba(0,0,0,.12); }
+.ckb { position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; background: #d4d6dc; padding: 6px 4px calc(8px + env(safe-area-inset-bottom, 0px)); transform: translateY(105%); transition: transform .22s ease; box-shadow: 0 -4px 18px rgba(0,0,0,.18); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.ckb.up { transform: none; }
+.ckprev { display: flex; align-items: center; gap: 8px; background: #fff; border-radius: 12px; padding: 8px 8px 8px 12px; margin: 0 2px 6px; }
+.ckprev span { flex: 1; min-width: 0; font: 600 16px Poppins, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; direction: rtl; text-align: left; }
+.ckprev span::after { content: ""; display: inline-block; width: 2px; height: 1.1em; background: #e80012; vertical-align: -3px; margin-left: 1px; animation: ckblink 1s steps(1) infinite; }
+.ckprev span.ph { color: #999; direction: ltr; } .ckprev span.ph::after { display: none; }
+@keyframes ckblink { 50% { opacity: 0; } }
+.ckdone { flex: none; border: 0; background: none; color: #e80012; font: 800 14px Poppins, sans-serif; padding: 4px 6px; }
+.ckemo { display: flex; justify-content: space-around; margin-bottom: 4px; } .ck.emo { background: none; box-shadow: none; font-size: 22px; flex: none; width: 40px; }
+.ckrow { display: flex; gap: 5px; justify-content: center; margin: 0 0 9px; } .ckrow:last-child { margin-bottom: 0; }
+.ck { flex: 1; max-width: 38px; height: 42px; border: 0; border-radius: 6px; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.3); font: 500 19px Poppins, sans-serif; color: #111; padding: 0; }
+.ck.dn { background: #b8bbc2; } .ck.wide { max-width: 50px; flex: 1.4; background: #aeb2ba; font-size: 15px; } .ck.wide.on { background: #fff; }
+.ck.space { max-width: none; flex: 5; font-size: 14px; color: #555; } .ck.send { max-width: none; flex: 1.8; background: #e80012; color: #fff; font: 800 14px Poppins, sans-serif; }
 .rbell { position: absolute; top: 10px; right: 10px; z-index: 5; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-size: 15px; cursor: pointer; }
 .row.meRow { background: #fff1f2 !important; }
 .acts.basefoot { justify-content: center; margin: 22px 0 8px; padding-top: 16px; border-top: 1px solid #ececee; }
@@ -738,30 +755,38 @@ function renderDiscover(main) {
 }
 async function renderBase(main, id) {
   const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
-  const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base"))); main.append(back);
+  const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base"))); const later = [back];
   const top = el("div", "pf"), big = tile(b, 92);
   if (canEditBase(b)) { const w = el("button", "picbtn"); w.type = "button"; w.setAttribute("aria-label", "Change base picture"); w.append(big, el("span", "cam", "📷")); w.addEventListener("click", () => pickBasePic(b)); top.append(w);
     const ch = el("button", "piclink", basePic(b.id) ? "Change picture" : "Add a picture"); ch.type = "button"; ch.addEventListener("click", () => pickBasePic(b)); top.append(ch);
     if (basePic(b.id)) { const rm = el("button", "piclink", "· Remove"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); render(); }); top.append(rm); } }
   else top.append(big);
   const cl = el("div", "chips center"); cl.append(el("span", b.visibility === "private" ? "chip dark" : "chip", b.visibility === "private" ? "Private" : "Public"));
-  top.append(el("h2", "", b.name), cl, el("p", "", b.about || "")); main.append(top);
+  top.append(el("h2", "", b.name), cl, el("p", "", b.about || "")); later.push(top);
   const member = isMember(b), acts = el("div", "acts");
   if (member) {
     acts.append(el("span", "tag ink", "✓ You're in"));
     if (!madeBases().some((m) => m.id === b.id)) { const l = el("button", "mini ghost", "Leave"); l.type = "button"; l.addEventListener("click", () => { leaveBase(b); render(); }); acts.append(l); }
   } else if (b.visibility === "public") { const j = el("button", "mini", "+ Join base"); j.type = "button"; j.addEventListener("click", () => { joinBase(b); render(); }); acts.append(j); }
-  if (!member) main.append(acts);   // not in yet: Join sits up top. Once you're in, "You're in / Leave" moves to the bottom
+  if (!member) later.push(acts);   // not in yet: Join sits up top. Once you're in, "You're in / Leave" moves to the bottom
   if (b.visibility === "private" && !member) {
     const l = el("div", "locked"); l.innerHTML = '<svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
-    l.append(el("h3", "", "Members only"), el("p", "", "Ask a member for the key, then enter it below.")); main.append(l); keyBox(main, "Enter the key for " + b.name); return;
+    main.append(...later); l.append(el("h3", "", "Members only"), el("p", "", "Ask a member for the key, then enter it below.")); main.append(l); keyBox(main, "Enter the key for " + b.name); return;
   }
   if (b.visibility === "private" && b.key) {
     const k = el("div", "keyshow"); k.append(el("small", "", "Base key · share it to invite"), el("b", "", b.key));
     const c = el("button", "mini", "Copy key"); c.type = "button"; c.addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(b.key).then(() => toast("Key copied"), () => toast(b.key)); });
-    k.append(c); main.append(k);
+    k.append(c); later.push(k);
   }
-  const roomEl = baseRoomInline(main, b); if (member) baseChatInline(roomEl, b, id); else main.append(el("div", "rhint", "Join this base to chat with its members."));
+  const mark = main.childElementCount, roomEl = baseRoomInline(main, b);
+  if (roomEl) {   // the room and its chat come first; the base's name rides on the room, everything else sits below
+    main.insertBefore(roomEl, main.children[mark] || null);
+    const nb = el("div", "rname"), bk = el("button", "rback", "‹"); bk.type = "button"; bk.setAttribute("aria-label", "Back");
+    bk.addEventListener("click", (e) => { e.stopPropagation(); history.length > 1 ? history.back() : go("base"); });
+    nb.append(bk, el("b", "", b.name)); roomEl.append(nb);
+    later.shift(); const sec = el("div", "sec", "About this base"); main.append(sec, ...later);
+  } else main.append(...later);
+  if (member) baseChatInline(roomEl, b, id); else main.append(el("div", "rhint", "Join this base to chat with its members."));
   const ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
   if (member && myProfile().code) {   // you, listed like everyone else, in light pink
@@ -989,17 +1014,58 @@ function baseChatInline(roomEl, b, id) {   // the chat sits on the room: newest 
     r.append(el("span", "", m.text)); list.append(r); });
   const bar = el("form", "rcbar"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit";
   inp.placeholder = "Message " + b.name; inp.maxLength = 500; inp.autocomplete = "off"; bar.append(inp, send);
+  if (matchMedia("(pointer: coarse)").matches) codeKeys(inp, () => bar.requestSubmit());
   ["click", "pointerdown", "touchstart"].forEach((t) => bar.addEventListener(t, (e) => e.stopPropagation(), { passive: true }));
   bar.addEventListener("submit", (e) => {
     e.preventDefault(); const text = inp.value.trim(); if (!text) return;
     if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; }
     store.set("chat." + id, [...myMsgs(id), { from: myProfile().code, text, at: new Date().toISOString() }]);
     const sys = list.querySelector(".rcmsg.sys"); if (sys) sys.remove();
-    const r = el("div", "rcmsg mine"); r.append(el("span", "", text)); list.append(r); list.scrollTop = list.scrollHeight; inp.value = ""; inp.focus({ preventScroll: true });   // no page reload, no jump
+    const r = el("div", "rcmsg mine"); r.append(el("span", "", text)); list.append(r); list.scrollTop = list.scrollHeight; inp.value = ""; inp.dispatchEvent(new Event("input")); if (!inp.readOnly) inp.focus({ preventScroll: true });   // no page reload, no jump
   });
   box.append(list, bar); roomEl.append(box, bell);
   store.set("read." + id, new Date().toISOString());
   requestAnimationFrame(() => { list.scrollTop = list.scrollHeight; });
+}
+/* Code's own keyboard: it slides up over the bottom of the screen and nothing on the page moves */
+function codeKeys(inp, submit) {
+  inp.readOnly = true; inp.setAttribute("inputmode", "none"); inp.classList.add("ckin");
+  let kb = null, layer = 0, shift = true, held = null;
+  const L = [["qwertyuiop", "asdfghjkl", "⇧zxcvbnm⌫", "123 ␣ Send"], ["1234567890", "-/:;()$&@\"", ".,?!'#%+⌫", "ABC ␣ Send"]];
+  const EMO = ["🔥", "💯", "😂", "👀", "🙌", "❤️", "😮", "🤝"];
+  const prev = () => { if (!kb) return; const t = kb.querySelector(".ckprev span"); t.textContent = inp.value; t.classList.toggle("ph", !inp.value); if (!inp.value) t.textContent = inp.placeholder; };
+  const put = (ch) => { if (inp.value.length >= 500) return; inp.value += ch; if (shift && layer === 0 && /[a-z]/i.test(ch)) { shift = false; draw(); } prev(); };
+  const back = () => { inp.value = [...inp.value].slice(0, -1).join(""); if (!inp.value && layer === 0 && !shift) { shift = true; draw(); } prev(); };
+  const key = (label, cls, fn) => { const k = el("button", "ck" + (cls ? " " + cls : ""), label); k.type = "button";
+    k.addEventListener("pointerdown", (e) => { e.preventDefault(); e.stopPropagation(); k.classList.add("dn"); fn();
+      if (label === "⌫") { clearInterval(held); const t0 = Date.now(); held = setInterval(() => { if (Date.now() - t0 > 380) back(); }, 70); } });
+    ["pointerup", "pointerleave", "pointercancel"].forEach((t) => k.addEventListener(t, () => { k.classList.remove("dn"); clearInterval(held); }));
+    k.addEventListener("click", (e) => e.stopPropagation()); return k; };
+  const draw = () => {
+    const rows = kb.querySelector(".ckrows"); rows.innerHTML = "";
+    L[layer].forEach((r) => { const row = el("div", "ckrow");
+      if (r.includes("␣")) { const [a] = r.split(" ");
+        row.append(key(a, "wide", () => { layer = layer ? 0 : 1; draw(); }), key("space", "space", () => put(" ")), key("Send", "send", () => { if (inp.value.trim()) submit(); prev(); }));
+      } else [...r].forEach((c) => {
+        if (c === "⇧") row.append(key("⇧", "wide" + (shift ? " on" : ""), () => { shift = !shift; draw(); }));
+        else if (c === "⌫") row.append(key("⌫", "wide", back));
+        else { const ch = layer === 0 && shift ? c.toUpperCase() : c; row.append(key(ch, "", () => put(ch))); }
+      });
+      rows.append(row); });
+  };
+  const close = () => { if (!kb) return; kb.classList.remove("up"); const k = kb; kb = null; inp.classList.remove("on"); setTimeout(() => k.remove(), 220); document.removeEventListener("pointerdown", away, true); };
+  const away = (e) => { if (kb && !kb.contains(e.target) && e.target !== inp) close(); };
+  const open = () => {
+    if (kb || !inp.isConnected) return; kb = el("div", "ckb"); inp.classList.add("on"); shift = !inp.value; layer = 0;
+    const pv = el("div", "ckprev"), done = el("button", "ckdone", "Done"); done.type = "button"; done.addEventListener("click", (e) => { e.stopPropagation(); close(); });
+    pv.append(el("span"), done); const em = el("div", "ckemo"); EMO.forEach((x) => em.append(key(x, "emo", () => put(x))));
+    kb.append(pv, em, el("div", "ckrows")); ["click", "touchstart"].forEach((t) => kb.addEventListener(t, (e) => e.stopPropagation(), { passive: true }));
+    document.body.append(kb); draw(); prev(); requestAnimationFrame(() => kb && kb.classList.add("up"));
+    setTimeout(() => document.addEventListener("pointerdown", away, true), 0);
+  };
+  inp.addEventListener("click", (e) => { e.preventDefault(); open(); }); inp.addEventListener("focus", () => inp.blur());
+  inp.addEventListener("input", prev);
+  window.addEventListener("hashchange", close, { once: true });
 }
 function renderRoom(main, id) { go("b/" + id); }
 /* Who's online: a live Supabase presence channel. Signed-in people join it while Code is open */
@@ -1049,7 +1115,6 @@ function renderHomeRoom(main, host) {   // Code Base home: your room (friends co
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), on = crew.filter((p) => isOnline(p.code));
   roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.featureImg || "", { own: true, frame: (me.featureId ? "case.html?show=" + encodeURIComponent(me.featureId) + "&" : "case.html?") + "back=base", shelf: "index.html?go=vault&back=base", pc: "gallery:" + (me.code || ""), ig: me.ig ? "https://instagram.com/" + encodeURIComponent(igHandle(me.ig)) : "" });
   { const cap = main.querySelector(".rstyle"); if (cap) cap.append(el("small", "ronline", on.length ? "· " + on.length + " online" : "")); }
-  fitRoom(main);
   const key = myCrew().filter(isOnline).join(","); onlineSub = [() => { if (route === "base" && myCrew().filter(isOnline).join(",") !== key) render(); }]; goOnline();
 }
 function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
