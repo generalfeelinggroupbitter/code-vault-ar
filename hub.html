@@ -606,29 +606,29 @@ function renderCodebase(main) {
   }
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   const h = el("div", "sec"); h.append(el("span", "", "Your crew · " + crew.length)); main.append(h);
-  if (!crew.length) main.append(el("div", "empty", "Your crew is empty. Follow a public vault below, or search a Code Name."));
+  if (!crew.length) main.append(el("div", "empty", "Your crew is empty. Add someone below, or search a Code Name."));
   crew.forEach((p) => main.append(rowFor(p)));
   const sent = mySent().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   if (sent.length) { main.append(el("div", "sec", "Requests you sent")); sent.forEach((p) => main.append(rowFor(p, btn("mini ghost", "Cancel", () => { unfollowLive(p.code); store.set("sent", mySent().filter((c) => c !== p.code)); toast("Request cancelled"); })))); }
   main.append(el("div", "sec", "Public vaults"));
   const pub = INDEX.filter((p) => p.kind === "collector" && p.visibility === "public" && !inCrew(p.code));
   if (!pub.length) main.append(el("div", "empty", "You follow every public vault. Check Code Red for creators."));
-  pub.forEach((p) => main.append(rowFor(p, btn("mini", "+ Follow", () => follow(p.code)))));
+  pub.forEach((p) => main.append(rowFor(p, btn("mini", "+ Add to crew", () => follow(p.code)))));
 }
 
 /* ---------- friends (your Crew): add, accept or deny, cancel, remove ---------- */
 function btn(cls, text, fn) { const b = el("button", cls, text); b.type = "button"; b.addEventListener("click", (e) => { e.stopPropagation(); fn(); render(); }); return b; }
 const acceptFriend = (code) => { if (live()) CVSocial.follow(code).catch(liveErr); store.set("crew", [...new Set([...myCrew(), code])]); store.set("requests", myRequests().filter((c) => c !== code)); toast("You and @" + code + " are now friends"); };
 const denyFriend = (code) => { if (live()) CVSocial.deny(code).catch(liveErr); store.set("requests", myRequests().filter((c) => c !== code)); toast("Request from @" + code + " denied"); };
-const follow = (code) => { if (live()) CVSocial.follow(code).catch(liveErr); store.set("crew", [...new Set([...myCrew(), code])]); store.set("following", [...new Set([...myFollowing(), code])]); toast("Following @" + code + ". They're in your crew"); };
+const follow = (code) => { if (live()) CVSocial.follow(code).catch(liveErr); store.set("crew", [...new Set([...myCrew(), code])]); store.set("following", [...new Set([...myFollowing(), code])]); toast("@" + code + " is in your crew"); };
 const unfollowLive = (code) => { if (live()) CVSocial.unfollow(code).catch(liveErr); };
 function friendButtons(code) {
   const p = INDEX.find((x) => x.code === code) || {}, pub = p.visibility === "public";
-  if (inCrew(code)) return [btn("mini dark", pub ? "Following ✓" : "Crew ✓", () => { unfollowLive(code); store.set("crew", myCrew().filter((c) => c !== code)); store.set("following", myFollowing().filter((c) => c !== code)); store.set("dmallow", myDmAllow().filter((c) => c !== code)); toast("@" + code + " removed from your crew"); })];
+  if (inCrew(code)) return [btn("mini dark", "Crew ✓", () => { unfollowLive(code); store.set("crew", myCrew().filter((c) => c !== code)); store.set("following", myFollowing().filter((c) => c !== code)); store.set("dmallow", myDmAllow().filter((c) => c !== code)); toast("@" + code + " removed from your crew"); })];
   if (myRequests().includes(code)) return [btn("mini", "Accept", () => acceptFriend(code)), btn("mini ghost", "Deny", () => denyFriend(code))];
-  if (pub) return [btn("mini", "+ Follow", () => follow(code))];   // public: follow and they're in your crew
+  if (pub) return [btn("mini", "+ Add to crew", () => follow(code))];   // public: follow and they're in your crew
   if (mySent().includes(code)) return [el("span", "tag", "Request sent"), btn("mini ghost", "Cancel", () => { unfollowLive(code); store.set("sent", mySent().filter((c) => c !== code)); toast("Request cancelled"); })];
-  return [btn("mini", "+ Request", () => { if (live()) CVSocial.follow(code).catch(liveErr); store.set("sent", [...mySent(), code]); toast("Friend request sent to @" + code); })];   // private: they accept or deny
+  return [btn("mini", "+ Add to crew", () => { if (live()) CVSocial.follow(code).catch(liveErr); store.set("sent", [...mySent(), code]); toast("Request sent. @" + code + " joins your crew when they accept"); })];   // private: they accept or deny
 }
 
 /* ---------- Code Base: Bases (themed clubs, public or private with a key) and your Crew ---------- */
