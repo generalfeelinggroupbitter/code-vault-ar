@@ -475,8 +475,8 @@ def main(a):
             elif g.startswith(("PSA", "Raw")):
                 print(f"{g}\tnot searched yet")
         return 0
-    if cmd == "list":
-        print(f"db/CARDS.md: {write_list()} cards")
+    if cmd == "list":   # rebuilds db/index.json (what the app reads) and db/CARDS.md
+        print(f"db/index.json + db/CARDS.md: {build_index()['count']} cards")
         return 0
     if cmd == "check":
         save_it = "--save" in a
