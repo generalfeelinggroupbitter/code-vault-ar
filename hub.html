@@ -334,13 +334,13 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .ppic { display: grid; justify-items: center; gap: 6px; margin: 4px 0 10px; } .ppbtn { position: relative; border: 0; background: none; padding: 0; cursor: pointer; } .ppbtn .av { border-radius: 50%; display: grid; place-items: center; font: 900 28px Poppins, sans-serif; color: #fff; }
 .ppcam { position: absolute; right: -2px; bottom: -2px; width: 30px; height: 30px; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.2); display: grid; place-items: center; font-size: 14px; }
 .dprev .av { border-radius: 50%; display: grid; place-items: center; font: 900 36px Poppins, sans-serif; color: #fff; }
-.tabdesc { margin: -6px 2px 14px; font: 500 13px/1.45 Poppins, sans-serif; color: #6d7178; }
+.tabdesc { margin: -6px 2px 14px; font: 600 13.5px/1.45 Poppins, sans-serif; color: #2f3237; }
 .chsec { display: flex; align-items: center; justify-content: space-between; }
 .chsec .bell { border: 0; background: var(--soft); border-radius: 99px; width: 34px; height: 30px; cursor: pointer; font-size: 14px; }
 .chbox { background: #fff; border-radius: 22px; box-shadow: inset 0 0 0 1px #ececee; overflow: hidden; }
 .chbox .chlist { max-height: 46svh; overflow-y: auto; padding: 10px 12px 6px; }
 .chbar.inline { position: static !important; margin: 0 !important; border-top: 1px solid #ececee; border-radius: 0 !important; box-shadow: none !important; }
-.room .scene .tag { pointer-events: none; } .room .scene .pulse { animation: blink 1.4s infinite; } @keyframes blink { 50% { opacity: .2; } }
+.room .scene .holo { pointer-events: none; opacity: .95; filter: drop-shadow(0 0 3px rgba(180,150,255,.55)); animation: hologlow 2.4s ease-in-out infinite; } @keyframes hologlow { 50% { opacity: .55; } } @keyframes blink { 50% { opacity: .2; } }
 .gstrip { overflow: hidden; border-radius: 20px; margin: 0 -2px 6px; -webkit-mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
 .gstrip.none { -webkit-mask: none; mask: none; background: var(--soft); }
 .gtrack { display: flex; gap: 10px; width: max-content; padding: 4px 0; animation: gslide 30s linear infinite; } .gstrip:hover .gtrack, .gstrip:active .gtrack { animation-play-state: paused; }
@@ -581,7 +581,7 @@ function subTabs(main, cur) {
     if (r === "base/bases" && totalUnread()) b.append(el("i", "dot")); t.append(b);
   });
   main.append(t);
-  const DESC = { base: "Your own room. Crew friends who are online hang out here: tap one to view their vault, message them or dance.",
+  const DESC = { base: "Your own room. Tap anything with a holo shine to open it: your display, your vault or your gallery. Crew friends who are online hang out here too.",
     "base/bases": "The clubs you've joined. Tap a base to chat and hang out with its members.",
     "base/discover": "Find public bases for what you collect, or enter a key to join a private one.",
     "base/crew": "The collectors you follow and the friends you've added. Search a Code Name to add someone.",
@@ -946,9 +946,10 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
   if (isHouse) {
     const esc2 = (u) => String(u).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
     const pic = featured ? `<rect x="64" y="10" width="38" height="64" rx="5" fill="#000" opacity=".12" transform="translate(2 4)"/><image href="${esc2(featured)}" x="60" y="6" width="44" height="68" preserveAspectRatio="xMidYMid meet"/>` : G.star;
-    const tag = (x, y, t) => `<g class="tag"><rect x="${x - t.length * 3.1 - 9}" y="${y - 9}" width="${t.length * 6.2 + 18}" height="18" rx="9" fill="#fff" stroke="#e80012" stroke-width="1.2"/><circle cx="${x - t.length * 3.1 - 2}" cy="${y}" r="2.4" fill="#e80012" class="pulse"/><text x="${x + 3}" y="${y + 3.6}" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" font-weight="800" fill="#e80012">${t}</text></g>`;
-    const hot = links ? `<rect class="hot" data-to="${esc2(links.frame)}" x="52" y="2" width="60" height="80" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.shelf)}" x="246" y="18" width="98" height="60" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.pc || "")}" x="244" y="94" width="100" height="50" rx="10" fill="transparent"/>
-      ${tag(82, 90, links.frameLabel || "Display")}${tag(295, 90, "Vault")}${tag(312, 154, "Gallery")}` : "";
+    const holo = (x, y, w, h) => `<rect class="holo" x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="none" stroke="url(#holoG)" stroke-width="3.2"/>`;
+    const hot = links ? `<defs><linearGradient id="holoG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ad5"/><stop offset=".33" stop-color="#9ad8ff"/><stop offset=".66" stop-color="#b8ffcf"/><stop offset="1" stop-color="#fff07a"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
+      ${holo(54, 3, 56, 76)}${holo(247, 19, 96, 58)}${holo(245, 94, 99, 50)}
+      <rect class="hot" data-to="${esc2(links.frame)}" x="52" y="2" width="60" height="80" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.shelf)}" x="246" y="18" width="98" height="60" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.pc || "")}" x="244" y="94" width="100" height="50" rx="10" fill="transparent"/>` : "";
     floor.style.backgroundImage = "none"; floor.insertAdjacentHTML("afterbegin", `<svg class="scene" viewBox="0 0 360 420" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${G.body.replace("__POSTER__", pic)}${hot}</svg>`);
     floor.querySelectorAll(".hot").forEach((h) => h.addEventListener("click", (e) => { e.stopPropagation(); const to = h.getAttribute("data-to"); if (to.startsWith("gallery:")) { const c = to.slice(8); openGallery(c, c === myProfile().code); } else if (to.startsWith("#")) go(to.slice(1)); else location.href = to; }));
   }
@@ -1120,7 +1121,7 @@ function renderRed(main) {
 /* Travel gallery: AR photos people post, drifting past in a strip. Tap one to see it big */
 function galleryStrip(main, items, own) {
   const wrap = el("div", "gstrip");
-  if (!items.length) { wrap.classList.add("none"); wrap.append(el("div", "gnone", own ? "📸 Snap a photo in AR and post it. Your travels with your slabs show here." : "No photos posted yet.")); main.append(wrap); return; }
+  if (!items.length) { wrap.classList.add("none"); wrap.append(el("div", "gnone", own ? "📸 Snap a photo in AR wherever you are and post it. It shows up here and on your profile." : "No photos posted yet.")); main.append(wrap); return; }
   const track = el("div", "gtrack"), card = (p) => { const b = el("button", "gcard"); b.type = "button"; const im = el("img"); im.src = p.url; im.alt = p.place || ""; im.loading = "lazy"; b.append(im);
     if (p.place) b.append(el("span", "gplace", "📍 " + p.place)); b.addEventListener("click", () => galleryView(p, own)); return b; };
   const list = items.length < 4 ? [...items, ...items, ...items].slice(0, Math.max(4, items.length)) : items;
@@ -1136,9 +1137,9 @@ function galleryView(p, own) {
 }
 async function galleryFor(code, own) { if (!window.CVGallery) return []; if (own) { const a = await window.CVGallery.mine(); return a.length ? a : await window.CVGallery.of(code); } return window.CVGallery.of(code); }
 async function openGallery(code, own) {
-  const inn = $("sheetIn"); inn.textContent = ""; inn.append(el("h3", "", own ? "📸 Your travel gallery" : "📸 @" + code + "'s travels"));
+  const inn = $("sheetIn"); inn.textContent = ""; inn.append(el("h3", "", own ? "📸 Your gallery" : "📸 @" + code + "'s gallery"));
   const items = await galleryFor(code, own), g = el("div", "ggrid");
-  if (!items.length) inn.append(el("div", "gnone", own ? "Snap a photo in AR, add where you are, and post it. It shows up here and on your profile." : "No photos posted yet."));
+  if (!items.length) inn.append(el("div", "gnone", own ? "Snap a photo in AR wherever you are and post it. It shows up here and on your profile." : "No photos posted yet."));
   items.forEach((p) => { const b = el("button", "gcell"); b.type = "button"; const im = el("img"); im.src = p.url; im.alt = ""; b.append(im); if (p.place) b.append(el("span", "gplace", "📍 " + p.place)); b.addEventListener("click", () => galleryView(p, own)); g.append(b); });
   inn.append(g);
   if (own) { const a = el("a", "big wide", "📷 Take a photo in AR"); a.href = "index.html?go=hold"; a.style.marginTop = "10px"; inn.append(a); }
@@ -1164,7 +1165,7 @@ async function renderProfile(main, code) {
     l.append(el("h3", "", "This vault is private"), el("p", "", "Only @" + code + "'s crew can see it. Send a request, and once they accept, it opens up."));
     main.append(l); return;
   }
-  main.append(el("div", "sec", "📸 Travels"));
+  main.append(el("div", "sec", "📸 Gallery"));
   { const holder = el("div"); main.append(holder); galleryFor(code, false).then((items) => galleryStrip(holder, items, false)); }
   main.append(el("div", "sec", "Collection"));
   const p = await profile(code), g = el("div", "cgrid");
@@ -1224,7 +1225,7 @@ function renderMe(main) {
   const fIg = el("label", "field"), igw = el("div", "cnwrap"), ig = el("input"); ig.value = me.ig || ""; ig.placeholder = "yourhandle"; ig.autocapitalize = "off"; ig.spellcheck = false; ig.maxLength = 40;
   igw.append(el("i", "", "📷"), ig); fIg.append(el("span", "", "Instagram (optional)"), igw);
   { const n = dmThreads().length, m = el("a", "big ghost wide", "✉︎ Messages" + (n ? " · " + n : "")); m.href = "#base/messages"; m.style.margin = "0 0 16px"; main.append(m); }
-  { main.append(el("div", "sec", "📸 Your travels")); const holder = el("div"); main.append(holder); galleryFor(me.code, true).then((items) => galleryStrip(holder, items, true)); }
+  { main.append(el("div", "sec", "📸 Your gallery")); const holder = el("div"); main.append(holder); galleryFor(me.code, true).then((items) => galleryStrip(holder, items, true)); }
   main.append(f1, f3, fIg);
   const f4 = el("div", "field"); f4.append(el("span", "", "Who can see your vault"));
   const seg = el("div", "seg"); seg.style.gridTemplateColumns = "1fr 1fr"; let vis = me.visibility === "public" ? "public" : "private";
