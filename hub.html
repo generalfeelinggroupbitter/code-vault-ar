@@ -1028,8 +1028,11 @@ const isOnline = (code) => ONLINE.has(code);
 function fitRoom(main) {   // your room fills what's left of the screen, so the page never needs scrolling
   const room = main.querySelector(".room.house"); if (!room) return;
   const size = () => { if (!room.isConnected) { removeEventListener("resize", size); return; } room.style.height = "";
-    const top = room.getBoundingClientRect().top + window.scrollY, below = 62, safe = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--sab")) || 0;
-    room.style.height = Math.max(300, Math.min(Math.round(room.clientWidth * 420 / 360), Math.round(window.innerHeight - top - below - safe - 10))) + "px"; };   // never taller than the room drawing, so nothing gets cut off
+    room.style.width = ""; const top = room.getBoundingClientRect().top + window.scrollY, below = 62, safe = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--sab")) || 0;
+    room.style.width = ""; const full = room.clientWidth, natural = Math.round(full * 420 / 360), avail = Math.round(window.innerHeight - top - below - safe - 10);
+    const h = Math.max(260, Math.min(natural, avail)); room.style.height = h + "px";
+    if (h < natural) room.style.width = Math.round(h * 360 / 420) + "px";   // short screen: shrink the whole room evenly, never crop it
+    room.style.marginLeft = room.style.marginRight = "auto"; };   // never taller than the room drawing, so nothing gets cut off
   requestAnimationFrame(size); setTimeout(size, 250); addEventListener("resize", size);
 }
 function renderHomeRoom(main, host) {   // Code Base home: your room (friends come over), then your bases
