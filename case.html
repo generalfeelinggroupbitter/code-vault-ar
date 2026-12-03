@@ -3392,7 +3392,7 @@ async function dbSync() {
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json(), d = CV_INFO[cert];
         if (j.sales && j.sales.length) d.sales = j.sales.filter((x) => !/listing|asking/i.test(x.v || ""));   // sold prices only, never listings
         if (j.pop && j.pop.length) d.pop = j.pop; if (j.note) d.note = j.note; if (j.story && j.story.length) d.story = j.story; if (j.live) { d.live = j.live; d.liveAsOf = j.liveAsOf; }
-        d.source = (j.sources || []).join(" · ") || d.source; d.asOf = j.asOf; delete d.market;
+        d.source = (j.sources || []).join(" · ") || d.source; d.asOf = j.asOf; delete d.market; delete d.estimate;
         const cg = (j.certs || {})[cert]; if (cg) { const m = String(cg).match(/^(\S+)\s+(.+)$/); if (m) { d.grader = m[1]; d.grade = m[2]; } } } catch (e) {} }));   // the grade on file for this cert wins
     cvFor = null;   // rebuild the info for the slab on display
   } catch (e) {}
