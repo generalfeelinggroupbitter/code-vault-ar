@@ -528,6 +528,7 @@ html.direct .directload { display: grid; }
 input, textarea, select { font-size: 16px !important; }
 #scanLimit { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: rgba(0,0,0,.45); padding: 24px; }
 #scanLimit[hidden] { display: none; }
+.freeleft { display: block; margin-top: 3px; color: #e80012 !important; font-weight: 700 !important; }
 #scanLimit .slbox { background: #fff; border-radius: 22px; padding: 24px 22px 18px; max-width: 320px; text-align: center; font-family: Poppins, sans-serif; color: #111; box-shadow: 0 16px 40px rgba(0,0,0,.3); }
 #scanLimit .slic { font-size: 36px; } #scanLimit h3 { margin: 8px 0 6px; font: 800 18px Poppins, sans-serif; } #scanLimit p { margin: 0 0 16px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
 #scanLimit .slok { width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
@@ -586,7 +587,7 @@ input, textarea, select { font-size: 16px !important; }
     <h1>Your slab, in your hand</h1>
     <div class="fns">
       <button class="fn main" id="go" type="button"><span class="ic"><svg viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.8-2.4 6.5-5.8 6.5-2.4 0-3.9-1.1-5-3L4.2 13.6a1.5 1.5 0 0 1 2.5-1.6L8 14"/></svg></span><span class="tx"><b>AR Slab</b><small>Hold any slab from your vault in your hand</small></span><span class="ar">›</span></button>
-      <button class="fn" id="goScan" type="button"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg></span><span class="tx"><b>Scan &amp; Check</b><small>Point at your real slab. Value, comps and pop appear around it</small></span><span class="ar">›</span></button>
+      <button class="fn" id="goScan" type="button"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg></span><span class="tx"><b>Scan &amp; Check</b><small>Point at your real slab. Value, comps and pop appear around it</small><small class="freeleft" id="freeLeft" hidden></small></span><span class="ar">›</span></button>
       <button class="fn" id="goVault" type="button"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="11" height="16" rx="2"/><path d="M7 6h5"/><path d="M18 6.5v13a1.5 1.5 0 0 1-1.5 1.5H8"/></svg></span><span class="tx"><b>My Vault</b><small>Your slabs, values and grail trials</small></span><span class="ar">›</span></button>
       <a class="fn" id="goCase" href="case.html"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 9l8-5 8 5v8l-8 4-8-4z"/><path d="M4 9l8 4 8-4M12 13v8"/></svg></span><span class="tx"><b>Display Case</b><small>The 3D case with the Poké Ball wheel</small></span><span class="ar">›</span></a>
       <a class="fn" id="goHub" href="hub.html" hidden><span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><circle cx="16.5" cy="10.5" r="2.6"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M14 15.2c.8-.5 1.6-.7 2.5-.7 2.2 0 3.8 1.5 4.3 4.5"/></svg></span><span class="tx"><b>Code Base <i class="betatag">Beta</i></b><small>Friends' vaults and Code Red creators</small></span><span class="ar">›</span></a>
@@ -1830,7 +1831,7 @@ function scanLimitSheet() {
   w.addEventListener("click", (e) => { if (e.target === w || e.target.closest(".slok")) w.hidden = true; }); document.body.append(w);
 }
 async function visionRead(frame, b, vw, vh) {
-  if (!OWNER && !scanCounted) { if (scansUsed() >= FREE_SCANS) { scanLimitSheet(); return null; } scanCounted = true; try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {} }
+  if (!OWNER && !scanCounted) { if (scansUsed() >= FREE_SCANS) { scanLimitSheet(); return null; } scanCounted = true; try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {} showFreeLeft(); const n = FREE_SCANS - scansUsed(); toast(n > 0 ? n + " free scan" + (n === 1 ? "" : "s") + " left" : "That was your last free scan"); }
   if (visionN >= (OWNER ? 30 : 12) || performance.now() < visionWait) return null; visionN++;
   // the whole picture, so the label is read even when the slab isn't lined up with the frame
   const k = Math.min(1, 1568 / Math.max(vw, vh)), c = cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
@@ -2381,6 +2382,8 @@ async function loadModel() {
   else { try { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } }
 }
 let wantScan = false;
+function showFreeLeft() { if (OWNER) return; const n = Math.max(0, FREE_SCANS - scansUsed()), f = $("freeLeft"); if (!f) return; f.hidden = false; f.textContent = n ? n + " free scan" + (n === 1 ? "" : "s") + " left in beta" : "No free scans left in beta · AR is unlimited"; }
+showFreeLeft();
 $("goScan").addEventListener("click", (e) => { if (!OWNER && scansUsed() >= FREE_SCANS) { e.stopImmediatePropagation(); scanLimitSheet(); return; } scanCounted = false; visionN = 0; wantScan = true; $("go").click(); });
 $("goVault").addEventListener("click", () => openVault(false));
 try { if (/[?&]beta=1/.test(location.search)) localStorage.setItem("cvar.beta", "1"); if (localStorage.getItem("cvar.beta") === "1") $("goHub").hidden = false; } catch (e) {}   // Codebase / Code Red beta: hidden until turned on

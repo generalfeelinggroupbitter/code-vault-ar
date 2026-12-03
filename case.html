@@ -734,6 +734,8 @@ body.noinfo #info { display: none !important; }
 #ballBtn { transform: scale(.92) !important; transform-origin: 50% 50% !important; }
 
 .tb { position: relative; }
+.scanleft { position: absolute; top: -6px; right: 50%; transform: translateX(150%); min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px; background: #e80012; color: #fff; font: 800 10px/16px Poppins, sans-serif; font-style: normal; text-align: center; box-shadow: 0 0 0 2px #fff; }
+.scanleft.out { background: #9aa0a6; }
 .tb.has::after { content: ""; position: absolute; top: 4px; left: calc(50% + 8px); width: 9px; height: 9px; border-radius: 50%; background: #e80012; box-shadow: 0 0 0 2px #fff; }
 
 /* comps card v3: calmer. Pill tabs, one clean row per sale (no bars), roomy spacing */
@@ -901,7 +903,7 @@ input, textarea, select { font-size: 16px !important; }
   <a class="tb" href="hub.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5"/><path d="M5.5 9v10.5h13V9"/><circle cx="12" cy="12.6" r="1.8"/><path d="M9 19.5c.4-2 1.5-3 3-3s2.6 1 3 3"/></svg><span>Code Base</span></a>
   <button class="tb" id="tbSettings" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg><span>Settings</span></button>
   <div class="tb ballslot" aria-hidden="true"></div>
-  <a class="tb scan" href="index.html?go=scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg><span>Scan</span></a>
+  <a class="tb scan" href="index.html?go=scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 9v6M11 9v6M13.5 9v6M16 9v6"/></svg><span>Scan</span><i class="scanleft" id="scanLeft" hidden></i></a>
   <a class="tb" id="tbVault" href="index.html?go=vault"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="11" height="16" rx="2"/><path d="M10 6.5h5"/><path d="M4.5 6.5v12.5A2 2 0 0 0 6.5 21H15"/></svg><span>Vault</span></a>
 </nav>
 <div class="setsheet" id="setSheet" hidden>
@@ -3782,4 +3784,9 @@ if (!VISIT) (async () => {
 <script>(function () { var m; try { m = sessionStorage.getItem("cv.camMsg"); sessionStorage.removeItem("cv.camMsg"); } catch (e) {} if (!m) return;   /* back from a camera that didn't open: say why, briefly */
   var d = document.createElement("div"); d.textContent = m; d.style.cssText = "position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 96px);z-index:99;background:rgba(17,17,17,.9);color:#fff;font:600 13.5px/1.4 Poppins,sans-serif;padding:12px 14px;border-radius:14px;text-align:center";
   var show = function () { document.body.append(d); setTimeout(function () { d.remove(); }, 4200); }; if (document.body) show(); else document.addEventListener("DOMContentLoaded", show); })();</script>
+<script>(function () {   // beta: free scans left, as a little badge on the Scan tab (the owner's phone has no limit)
+  try { if (localStorage.getItem("cv.owner") === "1") return; var b = document.getElementById("scanLeft"); if (!b) return;
+    var left = Math.max(0, 3 - (parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0)); b.textContent = left; b.hidden = false; b.classList.toggle("out", !left);
+    b.parentNode.setAttribute("aria-label", "Scan, " + left + " free scan" + (left === 1 ? "" : "s") + " left"); } catch (e) {}
+})();</script>
 </body></html>
