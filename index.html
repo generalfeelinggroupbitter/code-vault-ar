@@ -1599,9 +1599,17 @@ async function dbFind(L) {
     const t = dbNorm([L.text, L.name, L.full].filter(Boolean).join(" ")); let sc = -1;
     for (const c of idx.cards) if (c.m.length && c.m.every((w) => dbHas(t, w)) && !(c.x || []).some((w) => dbHas(t, w))) { const v = c.m.reduce((a, w) => a + dbNorm(w).trim().length, 0); if (v > sc) { sc = v; hit = c; } }
   }
+  if (!hit) {   // the label was misread a little ("CHARNZARD"): allow one wrong letter in longer words, never in a "not" word or a number
+    const t = dbNorm([L.text, L.name, L.full].filter(Boolean).join(" ")), words = t.trim().split(" ");
+    const near = (a, b) => { if (a === b) return true; if (!a || Math.abs(a.length - b.length) > 1 || b.length < 5 || /\d/.test(b)) return false; let i = 0, j = 0, e = 0; while (i < a.length && j < b.length) { if (a[i] === b[j]) { i++; j++; continue; } if (++e > 1) return false; if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; } } return e + (a.length - i) + (b.length - j) <= 1; };
+    const fuzzyHas = (w) => { const p = dbNorm(w).trim().split(" "); if (!p[0]) return false; for (let k = 0; k + p.length <= words.length; k++) if (p.every((x, n) => near(words[k + n], x))) return true; return false; };
+    let sc = -1;
+    for (const c of idx.cards) if (c.m.length && c.m.every((w) => dbHas(t, w) || fuzzyHas(w)) && !(c.x || []).some((w) => dbHas(t, w))) { const v = c.m.reduce((a, w) => a + dbNorm(w).trim().length, 0) - c.m.filter((w) => !dbHas(t, w)).length * 3; if (v > sc) { sc = v; hit = c; } }
+    if (hit) hit = { ...hit, fuzzy: true };
+  }
   if (!hit) return null;
   try { const c = await (await fetch("db/cards/" + hit.id + ".json?a=" + encodeURIComponent(hit.a || ""))).json();
-    return { name: c.name, sales: c.sales || [], pop: c.pop, story: c.story, note: c.note, live: c.live, liveAsOf: c.liveAsOf, source: (c.sources || []).join(" · "), asOf: c.asOf, verified: c.asOf, dbId: c.id };
+    return { name: c.name, sales: c.sales || [], pop: c.pop, story: c.story, note: c.note, live: c.live, liveAsOf: c.liveAsOf, source: (c.sources || []).join(" · "), asOf: c.asOf, verified: c.asOf, dbId: c.id, fuzzy: !!hit.fuzzy };
   } catch (e) { return null; }
 }
 dbIndex();   // load the index as the app opens, so the first scan is instant
@@ -1618,7 +1626,7 @@ function applyResearch(s, r) {
   if (r.sales && r.sales.length) d.sales = r.sales.slice();   // comps checked by hand replace what the automatic search guessed; mixing the two let wrong sales through
   d.source = r.source || "Alt · eBay · Goldin · Fanatics · Heritage"; d.asOf = r.asOf || d.asOf; d.verified = r.verified || d.verified || "";
   if (r.name) s.name = r.name;
-  if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText("Comps in · " + s.name, true); }
+  if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText((r.fuzzy ? "Best match (label partly misread) · " : "Comps in · ") + s.name, true); }
   if (String(s.id).startsWith("scan-")) histSave(s);
 }
 // Scan history: every slab you scan, with its comps, kept on this phone (newest first, up to 60)
