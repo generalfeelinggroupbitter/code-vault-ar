@@ -416,6 +416,10 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .tvbtn { justify-self: center; border: 0; border-radius: 10px; padding: 10px 22px; background: #fff36b; color: #1a2a1a; font: 900 14px "Courier New", monospace; letter-spacing: .08em; cursor: pointer; box-shadow: 0 0 14px rgba(255,243,107,.6); }
 .wmole { background: none !important; box-shadow: none !important; width: 66% !important; height: 72% !important; border-radius: 0 !important; } .wmole svg { width: 100%; height: 100%; display: block; }
 .wmole::after { display: none !important; } .wmole.hit { transform: translateX(-50%) scale(.85, .7) !important; } .wmole.boom { filter: brightness(2) saturate(0); }
+.ppgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 6px 0 12px; } .ppgrid:has(.ppcell:only-child) { grid-template-columns: 1fr; }
+.ppcell { position: relative; aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: #111; } .ppgrid:has(.ppcell:only-child) .ppcell { aspect-ratio: 4 / 3; }
+.ppcell img { width: 100%; height: 100%; object-fit: cover; display: block; } .ppgrid:has(.ppcell:only-child) .ppcell img { object-fit: contain; }
+.pprm { position: absolute; top: 6px; right: 6px; width: 26px; height: 26px; border: 0; border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; font: 800 12px Poppins, sans-serif; cursor: pointer; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -1254,13 +1258,18 @@ function galleryView(p, own) {
   if (own && p.mine) { const d = el("button", "big ghost wide", "Delete photo"); d.type = "button"; d.style.marginTop = "10px"; d.addEventListener("click", async () => { await window.CVGallery.remove(p.id); $("sheet").hidden = true; toast("Photo deleted"); render(); }); inn.append(d); }
   $("sheet").hidden = false; inn.scrollTop = 0;
 }
-function postPhoto(file) {   // a photo you already have: add where it was taken, then post it to your gallery
-  const inn = $("sheetIn"); inn.textContent = ""; const url = URL.createObjectURL(file), im = el("img", "gbig"); im.src = url; im.alt = "";
-  const lab = el("label", "field"), w = el("div", "cnwrap"), place = el("input"); place.placeholder = "Where was this? e.g. Tokyo 🇯🇵"; place.maxLength = 60; w.append(el("i", "", "📍"), place); lab.append(el("span", "", "Place"), w);
-  const go2 = el("button", "big wide", "Post to my gallery"); go2.type = "button";
-  go2.addEventListener("click", async () => { go2.disabled = true; go2.textContent = "Posting…"; try { const p = await window.CVGallery.add(file, place.value, ""); toast(p.up ? "Posted to your gallery" : "Saved to your gallery"); $("sheet").hidden = true; render(); } catch (e) { go2.disabled = false; go2.textContent = "Post to my gallery"; toast("Couldn't post that photo"); } });
-  const cancel = el("button", "big ghost wide", "Cancel"); cancel.type = "button"; cancel.style.marginTop = "8px"; cancel.addEventListener("click", () => { $("sheet").hidden = true; URL.revokeObjectURL(url); });
-  inn.append(el("h3", "", "Post a photo"), im, lab, go2, cancel); $("sheet").hidden = false; inn.scrollTop = 0;
+function postPhoto(files) {   // photos you already have (one or many): add where they were taken, then post them all
+  files = (Array.isArray(files) ? files : [files]).slice(0, 20);
+  const inn = $("sheetIn"); inn.textContent = ""; const urls = new Map(), grid = el("div", "ppgrid");
+  const draw = () => { grid.textContent = ""; files.forEach((f, i) => { if (!urls.has(f)) urls.set(f, URL.createObjectURL(f)); const c = el("div", "ppcell"), im = el("img"); im.src = urls.get(f); im.alt = "";
+    const rm = el("button", "pprm", "✕"); rm.type = "button"; rm.setAttribute("aria-label", "Remove this photo"); rm.addEventListener("click", () => { files.splice(i, 1); if (!files.length) { $("sheet").hidden = true; return; } draw(); count(); }); c.append(im, rm); grid.append(c); }); };
+  const lab = el("label", "field"), w = el("div", "cnwrap"), place = el("input"); place.placeholder = "Where were these? e.g. Tokyo 🇯🇵"; place.maxLength = 60; w.append(el("i", "", "📍"), place); lab.append(el("span", "", "Place"), w);
+  const go2 = el("button", "big wide", ""); go2.type = "button"; const count = () => (go2.textContent = files.length > 1 ? "Post " + files.length + " photos" : "Post to my gallery");
+  go2.addEventListener("click", async () => { go2.disabled = true; let up = 0, n = 0;
+    for (const f of files) { n++; go2.textContent = "Posting " + n + " of " + files.length + "…"; try { const p = await window.CVGallery.add(f, place.value, ""); if (p.up) up++; } catch (e) {} }
+    toast(files.length + (files.length > 1 ? " photos " : " photo ") + (up ? "posted" : "saved") + " to your gallery"); urls.forEach((u) => URL.revokeObjectURL(u)); $("sheet").hidden = true; render(); });
+  const cancel = el("button", "big ghost wide", "Cancel"); cancel.type = "button"; cancel.style.marginTop = "8px"; cancel.addEventListener("click", () => { $("sheet").hidden = true; urls.forEach((u) => URL.revokeObjectURL(u)); });
+  draw(); count(); inn.append(el("h3", "", files.length > 1 ? "Post photos" : "Post a photo"), grid, lab, go2, cancel); $("sheet").hidden = false; inn.scrollTop = 0;
 }
 async function galleryFor(code, own) { if (!window.CVGallery) return []; if (own) { const a = await window.CVGallery.mine(); return a.length ? a : await window.CVGallery.of(code); } return window.CVGallery.of(code); }
 async function openGallery(code, own) {
@@ -1269,8 +1278,8 @@ async function openGallery(code, own) {
   if (!items.length) inn.append(el("div", "gnone", own ? "Snap a photo in AR wherever you are, or add one from your photos. It shows up here and on your profile." : "No photos posted yet."));
   items.forEach((p) => { const b = el("button", "gcell"); b.type = "button"; const im = el("img"); im.src = p.url; im.alt = ""; b.append(im); if (p.place) b.append(el("span", "gplace", "📍 " + p.place)); b.addEventListener("click", () => galleryView(p, own)); g.append(b); });
   inn.append(g);
-  if (own) { const two = el("div", "two"), a = el("a", "big", "📷 Take in AR"), up = el("button", "big ghost", "🖼️ Add from photos"); a.href = "index.html?go=hold&back=base"; up.type = "button"; two.style.marginTop = "10px";
-    up.addEventListener("click", () => { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) postPhoto(f); }); inp.click(); });
+  if (own) { const two = el("div", "two"), a = el("a", "big", "📷 Take in AR"), up = el("button", "big ghost", "🖼️ Add photos"); a.href = "index.html?go=hold&back=base"; up.type = "button"; two.style.marginTop = "10px";
+    up.addEventListener("click", () => { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.multiple = true; inp.addEventListener("change", () => { const fs = [...(inp.files || [])]; if (fs.length) postPhoto(fs); }); inp.click(); });
     two.append(a, up); inn.append(two); }
   $("sheet").hidden = false; inn.scrollTop = 0;
 }
@@ -1368,6 +1377,12 @@ new MutationObserver(() => { const sh = $("sheet"), inn = $("sheetIn"); if (sh.h
   .observe($("sheet"), { attributes: true, attributeFilter: ["hidden"], childList: true, subtree: true });
 
 /* ---------- Code Name: your profile ---------- */
+function foldSetting(field, label, value, fold) {   // a saved setting shows as one row ("Who can message you · My crew ›"); tap it to change
+  if (!fold) return; const row = el("button", "setrow"); row.type = "button"; const v = el("b", "", value()); row.append(el("span", "", label), v, el("i", "", "›"));
+  field.before(row); field.style.display = "none"; field.classList.add("folded"); const lab = field.querySelector(":scope > span"); if (lab) lab.style.display = "none";
+  row.addEventListener("click", () => { const open = field.style.display === "none"; field.style.display = open ? "" : "none"; row.classList.toggle("open", open); });
+  field.addEventListener("click", () => setTimeout(() => (v.textContent = value()), 0));
+}
 function renderMe(main) {
   const me = myProfile();
   { const pp = el("div", "ppic"), b = el("button", "ppbtn"); b.type = "button"; b.setAttribute("aria-label", "Change profile picture"); b.append(avatar({ ...me, code: me.code || "you" }, 84), el("span", "ppcam", "📷"));
