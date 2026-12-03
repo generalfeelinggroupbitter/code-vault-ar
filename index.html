@@ -497,6 +497,26 @@ html.direct .directload { display: grid; }
 .vrow .chg { margin-left: 6px; }
 .info.v2 .v2tabs button.haslive::after, .cvd.v2 .v2tabs button.haslive::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 5px; border-radius: 50%; background: #e80012; vertical-align: middle; animation: blink 1.4s infinite; }
 @keyframes blink { 50% { opacity: .25; } }
+
+/* comps card v3: calmer. Pill tabs, one clean row per sale (no bars), roomy spacing */
+.info.v2 .v2tabs, .cvd.v2 .v2tabs { display: flex !important; gap: 4px !important; margin: 14px 0 10px !important; padding: 3px !important; border: 0 !important; border-radius: 99px !important; background: rgba(255,255,255,.08) !important; }
+.info.v2 .v2tabs button, .cvd.v2 .v2tabs button { flex: 1 !important; text-align: center !important; padding: 7px 0 !important; margin: 0 !important; border: 0 !important; border-radius: 99px !important; font: 700 12px Poppins, sans-serif !important; color: #9a9da3 !important; background: none !important; }
+.info.v2 .v2tabs button[aria-pressed="true"], .cvd.v2 .v2tabs button[aria-pressed="true"] { background: #fff !important; color: #111 !important; }
+.info.v2 .v2track, .cvd.v2 .v2track { display: none !important; }
+.info.v2 .v2row, .cvd.v2 .v2row { grid-template-columns: auto 1fr auto !important; gap: 10px !important; padding: 10px 12px !important; margin: 0 0 6px !important; border-radius: 14px; background: rgba(255,255,255,.06); }
+.info.v2 .v2row.slim, .cvd.v2 .v2row.slim { padding: 9px 12px !important; }
+.info.v2 .v2g, .cvd.v2 .v2g { font: 800 11px/1 Poppins, sans-serif !important; color: #fff !important; background: rgba(255,255,255,.12); border-radius: 7px; padding: 5px 7px; max-width: 120px; }
+.info.v2 .v2row.me, .cvd.v2 .v2row.me { background: rgba(232,0,18,.16); }
+.info.v2 .v2row.me .v2g, .cvd.v2 .v2row.me .v2g { background: #e80012; color: #fff !important; }
+.info.v2 .v2row.me b, .cvd.v2 .v2row.me b { color: #fff !important; }
+.info.v2 .v2mid small, .cvd.v2 .v2mid small { font: 600 11.5px Poppins, sans-serif !important; color: #b4b7bd !important; overflow: hidden; text-overflow: ellipsis; }
+.info.v2 .v2row b, .cvd.v2 .v2row b { font: 800 15px Poppins, sans-serif !important; }
+.info.v2 .v2sh, .cvd.v2 .v2sh { margin: 10px 2px 8px !important; }
+.info.v2 .v2tiles, .cvd.v2 .v2tiles { margin: 2px 0 6px !important; }
+.info.v2 .v2btn, .cvd.v2 .v2btn { display: block; text-align: center; text-decoration: none; margin: 8px 0 4px; padding: 12px; border-radius: 14px; background: #e80012; color: #fff; font: 800 13.5px Poppins, sans-serif; }
+.info.v2 .v2meta, .cvd.v2 .v2meta { white-space: normal !important; }
+.info.v2 .bd > .v2meta, .cvd.v2 .bd > .v2meta { text-align: center; font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap !important; }
+.info.v2 .v2none, .cvd.v2 .v2none { text-align: center; padding: 10px 0 4px; }
 </style>
 <script src="config.js"></script><script src="sync.js"></script>
 </head>
