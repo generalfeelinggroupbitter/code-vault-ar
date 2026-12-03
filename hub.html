@@ -1342,7 +1342,7 @@ function renderRed(main) {
     c.append(ph, el("b", "", nameOf(p)), el("small", "", (p.followers / 1000).toFixed(1) + "K following · " + p.slabs + " slabs"));
     c.addEventListener("click", () => go("@" + p.code)); g.append(c);
   });
-  main.append(g);
+  main.append(g); if (!cs.length) main.append(el("div", "empty", "Creators will show up here soon."));
 }
 
 /* ---------- a profile ---------- */
