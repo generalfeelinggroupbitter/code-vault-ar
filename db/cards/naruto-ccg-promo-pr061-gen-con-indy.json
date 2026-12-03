@@ -47,7 +47,7 @@
    "v": "eBay (your purchase)"
   }
  ],
- "note": "Checked Alt and eBay sold listings, 1 Dec 2026. The latest PSA 10 sale is your purchase.",
+ "note": "Checked Alt and eBay sold listings, 1 Dec 2026. The latest PSA 10 sale is your purchase. Pop: PSA counts as shown on the Alt item page, 3 Dec 2026 (grades 8 and up).",
  "sources": [
   "eBay",
   "Alt"
@@ -64,5 +64,23 @@
   "Goldin",
   "Fanatics",
   "Heritage"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   3
+  ],
+  [
+   "PSA 9",
+   3
+  ],
+  [
+   "PSA 8",
+   10
+  ],
+  [
+   "PSA 6",
+   5
+  ]
  ]
 }

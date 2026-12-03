@@ -95,7 +95,7 @@
    "v": "Fanatics Collect (auction)"
   }
  ],
- "note": "#001/ADV-P version. The holo #011/ADV-P Kyogre ex is a different card that sells for several times more (PSA 10 $4,560 to $9,300 in 2026 on Fanatics); its sales are not counted here.",
+ "note": "#001/ADV-P version. The holo #011/ADV-P Kyogre ex is a different card that sells for several times more (PSA 10 $4,560 to $9,300 in 2026 on Fanatics); its sales are not counted here. Pop: PSA counts as shown on the Alt item page, 3 Dec 2026 (grades 8 and up).",
  "sources": [
   "Alt",
   "Fanatics"
@@ -112,5 +112,19 @@
   "Goldin",
   "Fanatics",
   "Heritage"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   68
+  ],
+  [
+   "PSA 9",
+   92
+  ],
+  [
+   "PSA 8",
+   42
+  ]
  ]
 }

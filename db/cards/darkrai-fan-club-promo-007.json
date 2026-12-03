@@ -275,7 +275,7 @@
    "Japanese Pokémon Fan Club promo (#007/PPP), redeemed with 10,000 Fan Club points."
   ]
  ],
- "note": "eBay 'best offer accepted' sales are left out: eBay shows the asking price, not the accepted offer.",
+ "note": "eBay 'best offer accepted' sales are left out: eBay shows the asking price, not the accepted offer. Pop: PSA counts as shown on the Alt item page, 3 Dec 2026 (grades 8 and up).",
  "sources": [
   "Alt",
   "eBay",
@@ -294,5 +294,19 @@
   "Heritage",
   "Goldin",
   "Fanatics"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   500
+  ],
+  [
+   "PSA 9",
+   185
+  ],
+  [
+   "PSA 8",
+   70
+  ]
  ]
 }

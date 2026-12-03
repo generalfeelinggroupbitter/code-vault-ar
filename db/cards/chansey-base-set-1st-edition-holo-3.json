@@ -128,7 +128,7 @@
   }
  ],
  "noSales": [],
- "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices.",
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts as shown on the Alt item page, 3 Dec 2026 (grades 8 and up).",
  "sources": [
   "Alt",
   "Fanatics",
@@ -141,5 +141,27 @@
   "Alt",
   "Fanatics",
   "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   48
+  ],
+  [
+   "PSA 9",
+   465
+  ],
+  [
+   "PSA 8.5",
+   15
+  ],
+  [
+   "PSA 8",
+   568
+  ],
+  [
+   "PSA 7",
+   435
+  ]
  ]
 }

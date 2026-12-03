@@ -738,7 +738,7 @@
   }
  ],
  "noSales": [],
- "note": "PSA 10 went from about $60-200 (2024-25) to $1,300-2,000 in mid-2026 and has eased to $800-1,000 in late November 2026. The Korean Dragon Selection (Cosmos) Rayquaza is a different card.",
+ "note": "PSA 10 went from about $60-200 (2024-25) to $1,300-2,000 in mid-2026 and has eased to $800-1,000 in late November 2026. The Korean Dragon Selection (Cosmos) Rayquaza is a different card. Pop: PSA counts as shown on the Alt item page, 3 Dec 2026 (grades 8 and up).",
  "sources": [
   "Alt",
   "eBay (3-year)",
@@ -754,5 +754,19 @@
   "Fanatics",
   "Goldin",
   "Heritage"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   241
+  ],
+  [
+   "PSA 9",
+   195
+  ],
+  [
+   "PSA 8",
+   76
+  ]
  ]
 }
