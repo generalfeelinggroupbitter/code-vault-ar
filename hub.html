@@ -400,7 +400,10 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .ckin { caret-color: transparent; } .rcbar input.ckin.on { box-shadow: 0 0 0 2px #e80012, 0 2px 10px rgba(0,0,0,.12); }
 .ckb { position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; background: #d4d6dc; padding: 6px 4px calc(8px + env(safe-area-inset-bottom, 0px)); transform: translateY(105%); transition: transform .22s ease; box-shadow: 0 -4px 18px rgba(0,0,0,.18); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
 .ckb.up { transform: none; }
-.ckprev { display: flex; align-items: center; gap: 8px; background: #fff; border-radius: 12px; padding: 8px 8px 8px 12px; margin: 0 2px 6px; }
+.ckprev { display: flex; align-items: stretch; gap: 6px; margin: 2px 4px 8px; }
+.ckprev .cktext { background: #fff; border-radius: 99px; padding: 11px 14px; box-shadow: 0 2px 10px rgba(0,0,0,.12); font-size: 16px; }
+.cksend { flex: none; border: 0; border-radius: 99px; padding: 0 18px; background: #e80012; color: #fff; font: 800 14px Poppins, sans-serif; }
+.ck.hide { font-size: 22px; }
 .cktext { position: relative; flex: 1; min-width: 0; font: 600 16px Poppins, sans-serif; white-space: nowrap; overflow-x: auto; scrollbar-width: none; padding: 4px 0; cursor: text; }
 .cktext::-webkit-scrollbar { display: none; } .cktext .ph { color: #999; }
 .ckcar { display: inline-block; width: 2px; height: 1.15em; background: #e80012; vertical-align: -3px; margin: 0 -1px; animation: ckblink 1s steps(1) infinite; }
@@ -1031,7 +1034,7 @@ function baseChatInline(roomEl, b, id) {   // the chat sits on the room: newest 
 function codeKeys(inp, submit) {
   inp.readOnly = true; inp.setAttribute("inputmode", "none"); inp.classList.add("ckin");
   let kb = null, layer = 0, shift = true, held = null, pos = 0;   // pos: where the cursor is, in characters
-  const L = [["qwertyuiop", "asdfghjkl", "⇧zxcvbnm⌫", "123 ␣ Send"], ["1234567890", "-/:;()$&@\"", ".,?!'#%+⌫", "ABC ␣ Send"]];
+  const L = [["qwertyuiop", "asdfghjkl", "⇧zxcvbnm⌫", "123 ␣"], ["1234567890", "-/:;()$&@\"", ".,?!'#%+⌫", "ABC ␣"]];
   const EMO = ["🔥", "💯", "😂", "👀", "🙌", "❤️", "😮", "🤝"];
   const chars = () => [...inp.value];
   const prev = () => {   // the text with a cursor you can move: tap any letter to put the cursor there
@@ -1052,7 +1055,7 @@ function codeKeys(inp, submit) {
     const rows = kb.querySelector(".ckrows"); rows.innerHTML = "";
     L[layer].forEach((r) => { const row = el("div", "ckrow");
       if (r.includes("␣")) { const [a] = r.split(" ");
-        row.append(key(a, "wide", () => { layer = layer ? 0 : 1; draw(); }), key("space", "space", () => put(" ")), key("Send", "send", () => { if (inp.value.trim()) submit(); prev(); }));
+        row.append(key(a, "wide", () => { layer = layer ? 0 : 1; draw(); }), key("space", "space", () => put(" ")), key("⌄", "wide hide", close));
       } else [...r].forEach((c) => {
         if (c === "⇧") row.append(key("⇧", "wide" + (shift ? " on" : ""), () => { shift = !shift; draw(); }));
         else if (c === "⌫") row.append(key("⌫", "wide", back));
@@ -1064,7 +1067,8 @@ function codeKeys(inp, submit) {
   const away = (e) => { if (kb && !kb.contains(e.target) && e.target !== inp) close(); };
   const open = () => {
     if (kb || !inp.isConnected) return; kb = el("div", "ckb"); inp.classList.add("on"); shift = !inp.value; layer = 0;
-    pos = chars().length; const pv = el("div", "ckprev"), txt = el("div", "cktext"), done = el("button", "ckdone", "Done"); done.type = "button"; done.addEventListener("click", (e) => { e.stopPropagation(); close(); });
+    pos = chars().length; const pv = el("div", "ckprev"), txt = el("div", "cktext"), done = el("button", "cksend", "Send"); done.type = "button";
+    done.addEventListener("pointerdown", (e) => { e.preventDefault(); e.stopPropagation(); if (inp.value.trim()) { submit(); pos = 0; } prev(); });
     txt.addEventListener("pointerdown", (e) => { e.preventDefault(); e.stopPropagation(); const sp = e.target.closest("span[data-i]");
       if (sp) { const r = sp.getBoundingClientRect(); pos = +sp.dataset.i + (e.clientX > r.left + r.width / 2 ? 1 : 0); } else pos = chars().length; prev(); });
     pv.append(txt, done); const em = el("div", "ckemo"); EMO.forEach((x) => em.append(key(x, "emo", () => put(x))));
