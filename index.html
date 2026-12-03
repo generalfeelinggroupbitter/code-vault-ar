@@ -2382,6 +2382,12 @@ $("go").addEventListener("click", async (ev) => {
     requestAnimationFrame(loop); if (wantScan) setReal(true);
     loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
   } catch (e) {
+    if (document.documentElement.classList.contains("direct")) {   // opened from a button in the app: go back there instead of showing the start page
+      try { sessionStorage.setItem("cv.camMsg", e.name === "NotAllowedError" ? "Camera access is off. Allow the camera for this site in Settings to use it." : "The camera couldn't start."); } catch (x) {}
+      if (typeof BACK !== "undefined" && BACK) { location.replace("hub.html#" + BACK); return; }
+      if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { history.back(); return; }
+      location.replace(VISITOR ? "case.html?vault=" + VISITOR.code : "case.html"); return;
+    }
     document.documentElement.classList.remove("direct"); if ($("directLoad")) $("directLoad").remove();   // the camera didn't open: show the page with the reason
     go.disabled = $("goScan").disabled = false; lab.textContent = was + " · try again";
     $("startErr").textContent = e.name === "NotAllowedError" ? "Camera access was blocked. In Settings, allow the camera for this site, then try again."

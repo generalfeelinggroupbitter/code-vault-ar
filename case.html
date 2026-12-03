@@ -3756,4 +3756,7 @@ if (!VISIT) (async () => {
   var st = document.createElement("style"); st.textContent = ".backroom{position:fixed;z-index:60;top:calc(env(safe-area-inset-top) + 64px);left:14px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(17,17,17,.82);color:#fff;font:800 15px Poppins,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}";
   document.head.append(st); document.addEventListener("DOMContentLoaded", function () { document.body.append(x); }); if (document.body) document.body.append(x);
 })();</script>
+<script>(function () { var m; try { m = sessionStorage.getItem("cv.camMsg"); sessionStorage.removeItem("cv.camMsg"); } catch (e) {} if (!m) return;   /* back from a camera that didn't open: say why, briefly */
+  var d = document.createElement("div"); d.textContent = m; d.style.cssText = "position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 96px);z-index:99;background:rgba(17,17,17,.9);color:#fff;font:600 13.5px/1.4 Poppins,sans-serif;padding:12px 14px;border-radius:14px;text-align:center";
+  var show = function () { document.body.append(d); setTimeout(function () { d.remove(); }, 4200); }; if (document.body) show(); else document.addEventListener("DOMContentLoaded", show); })();</script>
 </body></html>

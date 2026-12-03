@@ -1161,7 +1161,8 @@ function renderRed(main) {
 /* Travel gallery: AR photos people post, drifting past in a strip. Tap one to see it big */
 function galleryStrip(main, items, own) {
   const wrap = el("div", "gstrip");
-  if (!items.length) { wrap.classList.add("none"); wrap.append(el("div", "gnone", own ? "📸 Snap a photo in AR wherever you are and post it. It shows up here and on your profile." : "No photos posted yet.")); main.append(wrap); return; }
+  if (!items.length) { wrap.classList.add("none"); wrap.append(el("div", "gnone", own ? "📸 Snap a photo in AR wherever you are, or add one from your photos. It shows up here and on your profile." : "No photos posted yet.")); main.append(wrap);
+    if (own) { const b = el("button", "featbtn", "＋ Add a photo"); b.type = "button"; b.style.marginTop = "8px"; b.addEventListener("click", () => openGallery(myProfile().code, true)); main.append(b); } return; }
   const track = el("div", "gtrack"), card = (p) => { const b = el("button", "gcard"); b.type = "button"; const im = el("img"); im.src = p.url; im.alt = p.place || ""; im.loading = "lazy"; b.append(im);
     if (p.place) b.append(el("span", "gplace", "📍 " + p.place)); b.addEventListener("click", () => galleryView(p, own)); return b; };
   const list = items.length < 4 ? [...items, ...items, ...items].slice(0, Math.max(4, items.length)) : items;
@@ -1175,14 +1176,23 @@ function galleryView(p, own) {
   if (own && p.mine) { const d = el("button", "big ghost wide", "Delete photo"); d.type = "button"; d.style.marginTop = "10px"; d.addEventListener("click", async () => { await window.CVGallery.remove(p.id); $("sheet").hidden = true; toast("Photo deleted"); render(); }); inn.append(d); }
   $("sheet").hidden = false; inn.scrollTop = 0;
 }
+function postPhoto(file) {   // a photo you already have: add where it was taken, then post it to your gallery
+  const inn = $("sheetIn"); inn.textContent = ""; const url = URL.createObjectURL(file), im = el("img", "gbig"); im.src = url; im.alt = "";
+  const lab = el("label", "field"), w = el("div", "cnwrap"), place = el("input"); place.placeholder = "Where was this? e.g. Tokyo 🇯🇵"; place.maxLength = 60; w.append(el("i", "", "📍"), place); lab.append(el("span", "", "Place"), w);
+  const go2 = el("button", "big wide", "Post to my gallery"); go2.type = "button";
+  go2.addEventListener("click", async () => { go2.disabled = true; go2.textContent = "Posting…"; try { const p = await window.CVGallery.add(file, place.value, ""); toast(p.up ? "Posted to your gallery" : "Saved to your gallery"); $("sheet").hidden = true; render(); } catch (e) { go2.disabled = false; go2.textContent = "Post to my gallery"; toast("Couldn't post that photo"); } });
+  inn.append(el("h3", "", "Post a photo"), im, lab, go2); $("sheet").hidden = false; inn.scrollTop = 0;
+}
 async function galleryFor(code, own) { if (!window.CVGallery) return []; if (own) { const a = await window.CVGallery.mine(); return a.length ? a : await window.CVGallery.of(code); } return window.CVGallery.of(code); }
 async function openGallery(code, own) {
   const inn = $("sheetIn"); inn.textContent = ""; inn.append(el("h3", "", own ? "📸 Your gallery" : "📸 @" + code + "'s gallery"));
   const items = await galleryFor(code, own), g = el("div", "ggrid");
-  if (!items.length) inn.append(el("div", "gnone", own ? "Snap a photo in AR wherever you are and post it. It shows up here and on your profile." : "No photos posted yet."));
+  if (!items.length) inn.append(el("div", "gnone", own ? "Snap a photo in AR wherever you are, or add one from your photos. It shows up here and on your profile." : "No photos posted yet."));
   items.forEach((p) => { const b = el("button", "gcell"); b.type = "button"; const im = el("img"); im.src = p.url; im.alt = ""; b.append(im); if (p.place) b.append(el("span", "gplace", "📍 " + p.place)); b.addEventListener("click", () => galleryView(p, own)); g.append(b); });
   inn.append(g);
-  if (own) { const a = el("a", "big wide", "📷 Take a photo in AR"); a.href = "index.html?go=hold"; a.style.marginTop = "10px"; inn.append(a); }
+  if (own) { const two = el("div", "two"), a = el("a", "big", "📷 Take in AR"), up = el("button", "big ghost", "🖼️ Add from photos"); a.href = "index.html?go=hold&back=base"; up.type = "button"; two.style.marginTop = "10px";
+    up.addEventListener("click", () => { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) postPhoto(f); }); inp.click(); });
+    two.append(a, up); inn.append(two); }
   $("sheet").hidden = false; inn.scrollTop = 0;
 }
 const igHandle = (v) => String(v || "").trim().replace(/^https?:\/\/(www\.)?instagram\.com\//i, "").replace(/^@/, "").replace(/[/?#].*$/, "").replace(/[^A-Za-z0-9._]/g, "").slice(0, 30);
@@ -1365,5 +1375,8 @@ Promise.all([
 ]).then(render).catch(() => { $("main").append(el("div", "empty", "Couldn't load. Check your connection.")); });
 })();
 </script>
+<script>(function () { var m; try { m = sessionStorage.getItem("cv.camMsg"); sessionStorage.removeItem("cv.camMsg"); } catch (e) {} if (!m) return;   /* back from a camera that didn't open: say why, briefly */
+  var d = document.createElement("div"); d.textContent = m; d.style.cssText = "position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 96px);z-index:99;background:rgba(17,17,17,.9);color:#fff;font:600 13.5px/1.4 Poppins,sans-serif;padding:12px 14px;border-radius:14px;text-align:center";
+  var show = function () { document.body.append(d); setTimeout(function () { d.remove(); }, 4200); }; if (document.body) show(); else document.addEventListener("DOMContentLoaded", show); })();</script>
 </body>
 </html>
