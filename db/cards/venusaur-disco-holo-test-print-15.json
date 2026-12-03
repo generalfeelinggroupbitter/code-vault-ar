@@ -99,5 +99,11 @@
    "Market",
    "Top sale on file: CGC 8 for $13,499 at Goldin on 7 Sep 2023. Newest: CGC 7.5 for $3,650 on 22 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "disco",
+  "area": "art",
+  "source": "https://www.cgccards.com/news/article/14311/",
+  "why": "Genuine Base Set \"Disco\" holo test prints carry the Disco holo pattern in the art box; CGC has graded Disco examples of the Base Set holos."
+ }
 }

@@ -133,5 +133,11 @@
   "PSA 9",
   "PSA 10",
   "Raw"
- ]
+ ],
+ "foil": {
+  "pattern": "disco",
+  "area": "art",
+  "source": "https://www.cgccards.com/news/article/14311/",
+  "why": "Genuine Base Set \"Disco\" holo test prints carry the Disco holo pattern in the art box; CGC has graded Disco examples of the Base Set holos."
+ }
 }

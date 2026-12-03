@@ -92,5 +92,11 @@
   "Fanatics",
   "eBay",
   "Heritage"
- ]
+ ],
+ "foil": {
+  "pattern": "spectratech",
+  "area": "art",
+  "source": "https://www.cgccards.com/news/article/9517/cgc-trading-cards-authenticate-team-rocket-test-prints/",
+  "why": "Team Rocket test sheet dated March 2000, noted as UV-coated with Spectratech holofoil; holo card fronts on both sides."
+ }
 }
