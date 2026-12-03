@@ -2355,11 +2355,20 @@ function placeCamera() {
   const dockH = 132, usableH = Math.max(120, viewH - topIn - dockH), a = usableW / usableH, hs = viewH / usableH;
   const fit = (hh, ww) => Math.max(hh * hs / (2 * t), ww * hs / (2 * t * a) / hs * hs);
   const dCase = fit(5.9, 5.6), dClose = fit(SLAB_H * 1.08, SLAB_H * 0.62);
-  const D = (dCase + (dClose - dCase) * zoomNow) / 1.4;   // owner's pick: the slab 40% bigger
-  const ty = 2.3 + (SLAB_Y - 2.3) * Math.max(0, Math.min(1, zoomNow));
-  const dir = new THREE.Vector3(0, 0.3 * (1 - Math.max(0, Math.min(1, zoomNow))) + 0.06, 1).normalize();
-  camera.position.set(0, ty, 0).addScaledVector(dir, D); camera.lookAt(0, ty, 0);
-  void botIn; camera.setViewOffset(viewW, viewH, panelOpen ? (viewW - usableW) / 2 : 0, -(topIn - dockH) / 2 - viewH * 0.2, viewW, viewH);   // and sitting 20% lower
+  const Dz = (z) => dCase + (dClose - dCase) * z, tyz = (z) => 2.3 + (SLAB_Y - 2.3) * Math.max(0, Math.min(1, z));
+  const dirz = (z) => new THREE.Vector3(0, 0.3 * (1 - Math.max(0, Math.min(1, z))) + 0.06, 1).normalize();
+  const put = (z, d) => { camera.position.set(0, tyz(z), 0).addScaledVector(dirz(z), d); camera.lookAt(0, tyz(z), 0); camera.clearViewOffset(); camera.updateProjectionMatrix(); camera.updateMatrixWorld(); };
+  const ys = () => [SLAB_Y + SLAB_H / 2, SLAB_Y - SLAB_H / 2].map((y) => (1 - new THREE.Vector3(0, y, 0).project(camera).y) / 2 * viewH);
+  /* owner's pick: the slab fills the space between the card details and the tab bar, with about 1 cm to spare */
+  const tb = document.querySelector(".tabbar"), stTop = stage.getBoundingClientRect().top;
+  const tabTop = narrow() && tb ? tb.getBoundingClientRect().top - stTop : viewH - 24;
+  const infoBot = !info.hidden ? info.getBoundingClientRect().bottom - stTop : topIn;
+  const want0 = infoBot + 34, want1 = tabTop - 38 - 14;   // 14px: the price pill hangs just below the slab
+  put(0.85, Dz(0.85)); let [a0, a1] = ys(); const wx = new THREE.Vector3(SLAB_H * 0.34, SLAB_Y, 0).project(camera).x * viewW;
+  const k = Math.max(0.3, (a1 - a0) / Math.max(120, want1 - want0), wx / Math.max(160, usableW - 40));
+  const D = Dz(zoomNow) * k; put(zoomNow, D); [a0, a1] = ys();
+  const shift = (want0 + want1) / 2 - (a0 + a1) / 2;
+  void botIn; void dockH; void hs; camera.setViewOffset(viewW, viewH, panelOpen ? (viewW - usableW) / 2 : 0, -shift, viewW, viewH);
   camera.updateProjectionMatrix();
 }
 
