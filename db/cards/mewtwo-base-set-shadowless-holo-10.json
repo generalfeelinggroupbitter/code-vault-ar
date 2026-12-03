@@ -248,10 +248,130 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-05-18",
+   "g": "PSA 10",
+   "usd": 10675,
+   "v": "Goldin (auction, 27 bids)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 6",
+   "usd": 124,
+   "v": "Goldin (auction, 18 bids)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "BGS 8.5",
+   "usd": 354,
+   "v": "Goldin (auction, 32 bids)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "CGC 5",
+   "usd": 84,
+   "v": "Goldin (auction, 19 bids)"
+  },
+  {
+   "d": "2025-12-05",
+   "g": "PSA 4",
+   "usd": 91,
+   "v": "Goldin (auction, 23 bids)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 10",
+   "usd": 4026,
+   "v": "Goldin (auction, 23 bids)"
+  },
+  {
+   "d": "2025-07-02",
+   "g": "CGC 8",
+   "usd": 159,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-04-16",
+   "g": "PSA 7.5",
+   "usd": 119,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2025-02-14",
    "g": "PSA 7",
    "usd": 120,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-07",
+   "g": "PSA 5",
+   "usd": 56,
+   "v": "Goldin (auction, 12 bids)"
+  },
+  {
+   "d": "2024-10-04",
+   "g": "CGC 8",
+   "usd": 110,
+   "v": "Goldin (auction, 29 bids)"
+  },
+  {
+   "d": "2024-10-04",
+   "g": "PSA 6",
+   "usd": 63,
+   "v": "Goldin (auction, 18 bids)"
+  },
+  {
+   "d": "2024-09-27",
+   "g": "PSA 2",
+   "usd": 61,
+   "v": "Goldin (auction, 5 bids)"
+  },
+  {
+   "d": "2024-08-30",
+   "g": "CGC 4.5",
+   "usd": 84,
+   "v": "Goldin (auction, 22 bids)"
+  },
+  {
+   "d": "2024-06-21",
+   "g": "PSA 5",
+   "usd": 94,
+   "v": "Goldin (auction, 24 bids)"
+  },
+  {
+   "d": "2024-05-17",
+   "g": "PSA 3",
+   "usd": 41,
+   "v": "Goldin (auction, 13 bids)"
+  },
+  {
+   "d": "2024-04-12",
+   "g": "PSA 4",
+   "usd": 22,
+   "v": "Goldin (auction, 5 bids)"
+  },
+  {
+   "d": "2024-03-29",
+   "g": "PSA 6",
+   "usd": 51,
+   "v": "Goldin (auction, 13 bids)"
+  },
+  {
+   "d": "2024-03-22",
+   "g": "PSA 5",
+   "usd": 45,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2024-03-08",
+   "g": "PSA 5",
+   "usd": 60,
+   "v": "Goldin (auction, 15 bids)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 8",
+   "usd": 138,
+   "v": "Goldin (auction, 14 bids)"
   }
  ],
  "noSales": [],
@@ -259,7 +379,9 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set",
@@ -267,7 +389,9 @@
  "searched": [
   "Alt",
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "flags": [
   "PSA 1 sells above PSA 4 ($162 vs $105): check those sales are this card and grade"

@@ -150,6 +150,72 @@
    "g": "PSA 7",
    "usd": 180,
    "v": "Alt (best offer)"
+  },
+  {
+   "d": "2025-12-05",
+   "g": "PSA 6",
+   "usd": 59,
+   "v": "Goldin (auction, 15 bids)"
+  },
+  {
+   "d": "2025-09-19",
+   "g": "PSA 6",
+   "usd": 55,
+   "v": "Goldin (auction, 12 bids)"
+  },
+  {
+   "d": "2025-02-26",
+   "g": "CGC 8.5",
+   "usd": 109,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-11-22",
+   "g": "PSA 7",
+   "usd": 55,
+   "v": "Goldin (auction, 11 bids)"
+  },
+  {
+   "d": "2024-08-30",
+   "g": "CGC 2.5",
+   "usd": 37,
+   "v": "Goldin (auction, 5 bids)"
+  },
+  {
+   "d": "2024-06-21",
+   "g": "PSA 8",
+   "usd": 120,
+   "v": "Goldin (auction, 26 bids)"
+  },
+  {
+   "d": "2024-03-29",
+   "g": "PSA 4",
+   "usd": 22,
+   "v": "Goldin (auction, 5 bids)"
+  },
+  {
+   "d": "2024-03-22",
+   "g": "PSA 8",
+   "usd": 109,
+   "v": "Goldin (auction, 14 bids)"
+  },
+  {
+   "d": "2024-03-08",
+   "g": "PSA 5",
+   "usd": 20,
+   "v": "Goldin (auction, 2 bids)"
+  },
+  {
+   "d": "2024-03-08",
+   "g": "PSA 6",
+   "usd": 40,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 7",
+   "usd": 57,
+   "v": "Goldin (auction, 12 bids)"
   }
  ],
  "noSales": [],
@@ -157,7 +223,9 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set",
@@ -165,7 +233,9 @@
  "searched": [
   "Alt",
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "story": [
   [

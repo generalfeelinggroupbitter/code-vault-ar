@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-723 cards, 6817 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+723 cards, 6920 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1838,7 +1838,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `poliwrath-base-set-1st-edition-holo-13` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
 
 - **PSA 10**: 5 sales, newest 2026-11-08 at $22,468
-- **PSA 9**: 6 sales, newest 2026-11-22 at $2,980
+- **PSA 9**: 7 sales, newest 2026-11-22 at $2,980
 - **PSA 8**: 6 sales, newest 2026-11-15 at $1,250
 - **PSA 7**: 6 sales, newest 2026-11-21 at $620
 - **PSA 6**: 4 sales, newest 2026-11-13 at $500
@@ -1936,26 +1936,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 6 sales, newest 2026-10-27 at $111
 
 ## 1999 Pokémon Base Set Shadowless Charizard #4/102 Holo
-`charizard-base-set-shadowless-holo-4` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year)
+`charizard-base-set-shadowless-holo-4` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
 
-- **PSA 9**: 3 sales, newest 2026-11-29 at $10,500
-- **PSA 8**: 3 sales, newest 2026-11-26 at $4,800
-- **PSA 7**: 9 sales, newest 2026-12-01 at $3,600
-- **PSA 6**: 7 sales, newest 2026-12-01 at $2,225
-- **PSA 5**: 6 sales, newest 2026-11-30 at $1,330
-- **PSA 4**: 8 sales, newest 2026-12-01 at $1,179
-- **PSA 3**: 2 sales, newest 2026-12-02 at $1,100
+- **PSA 10**: 1 sale, newest 2025-02-23 at $55,293
+- **PSA 9**: 6 sales, newest 2026-11-30 at $11,101
+- **PSA 8**: 9 sales, newest 2026-11-26 at $4,800
+- **PSA 7**: 15 sales, newest 2026-12-01 at $3,600
+- **PSA 6**: 15 sales, newest 2026-12-01 at $2,225
+- **PSA 5**: 10 sales, newest 2026-11-30 at $1,330
+- **PSA 4**: 13 sales, newest 2026-12-01 at $1,179
+- **PSA 3**: 3 sales, newest 2026-12-02 at $1,100
 - **PSA 2**: 3 sales, newest 2026-11-24 at $815
-- **PSA 1**: 3 sales, newest 2026-12-02 at $800
-- **BGS 9.5**: 2 sales, newest 2026-11-29 at $26,840
+- **PSA 1**: 7 sales, newest 2026-12-02 at $800
+- **CGC 10**: 4 sales, newest 2025-03-02 at $9,157
+- **CGC 9**: 3 sales, newest 2026-09-28 at $8,845
+- **CGC 8**: 1 sale, newest 2026-11-11 at $3,250
+- **CGC 7**: 2 sales, newest 2024-10-18 at $793
+- **BGS 9.5**: 3 sales, newest 2026-11-30 at $26,840
+- **BGS 9**: 3 sales, newest 2026-06-18 at $6,316
+- **BGS 8**: 2 sales, newest 2026-05-25 at $3,111
 - **BGS 4.5**: 1 sale, newest 2026-11-30 at $1,091
 - **BGS 5**: 1 sale, newest 2026-11-22 at $1,150
 - **BGS 5.5**: 1 sale, newest 2026-11-26 at $960
+- **BGS 7**: 1 sale, newest 2025-03-02 at $1,049
 - **BGS 7.5**: 2 sales, newest 2026-11-30 at $1,650
-- **CGC 5**: 2 sales, newest 2026-11-30 at $1,020
+- **CGC 4.5**: 1 sale, newest 2024-07-03 at $375
+- **CGC 5**: 3 sales, newest 2026-11-30 at $1,020
 - **CGC 6**: 1 sale, newest 2026-11-22 at $1,125
-- **CGC 7.5**: 2 sales, newest 2026-11-23 at $1,410
-- **PSA 1.5**: 1 sale, newest 2026-11-26 at $849
+- **CGC 6.5**: 2 sales, newest 2026-09-28 at $2,046
+- **CGC 7.5**: 3 sales, newest 2026-11-23 at $1,410
+- **PSA 1.5**: 2 sales, newest 2026-11-26 at $849
+- **PSA 3.5**: 1 sale, newest 2024-02-18 at $366
 - **TAG 3**: 1 sale, newest 2026-11-26 at $726
 
 ## 1999 Pokémon Base Set Shadowless Clefairy #5/102 Holo
@@ -1992,30 +2003,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-27 at $144
 
 ## 1999 Pokémon Base Set Shadowless Mewtwo #10/102 Holo
-`mewtwo-base-set-shadowless-holo-10` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year)
+`mewtwo-base-set-shadowless-holo-10` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
 > ⚠️ PSA 1 sells above PSA 4 ($162 vs $105): check those sales are this card and grade
 
+- **PSA 10**: 2 sales, newest 2026-05-18 at $10,675
 - **PSA 9**: 2 sales, newest 2026-12-01 at $1,200
-- **PSA 8**: 7 sales, newest 2026-12-01 at $539
+- **PSA 8**: 8 sales, newest 2026-12-01 at $539
 - **PSA 7**: 7 sales, newest 2026-11-26 at $299
-- **PSA 6**: 6 sales, newest 2026-12-01 at $224
-- **PSA 5**: 4 sales, newest 2026-11-25 at $105
-- **PSA 4**: 3 sales, newest 2026-11-30 at $99
-- **PSA 3**: 1 sale, newest 2026-11-24 at $156
+- **PSA 6**: 9 sales, newest 2026-12-01 at $224
+- **PSA 5**: 8 sales, newest 2026-11-25 at $105
+- **PSA 4**: 5 sales, newest 2026-11-30 at $99
+- **PSA 3**: 2 sales, newest 2026-11-24 at $156
+- **PSA 2**: 1 sale, newest 2024-09-27 at $61
 - **PSA 1**: 4 sales, newest 2026-11-19 at $170
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $365
-- **CGC 8**: 1 sale, newest 2026-11-23 at $222
+- **CGC 8**: 3 sales, newest 2026-11-23 at $222
+- **BGS 8.5**: 1 sale, newest 2026-04-13 at $354
+- **CGC 4.5**: 1 sale, newest 2024-08-30 at $84
+- **CGC 5**: 1 sale, newest 2026-04-13 at $84
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $186
+- **PSA 7.5**: 1 sale, newest 2025-04-16 at $119
 
 ## 1999 Pokémon Base Set Shadowless Nidoking #11/102 Holo
-`nidoking-base-set-shadowless-holo-11` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year)
+`nidoking-base-set-shadowless-holo-11` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
 
 - **PSA 10**: 3 sales, newest 2026-11-15 at $5,160
 - **PSA 9**: 6 sales, newest 2026-11-30 at $468
-- **PSA 8**: 3 sales, newest 2026-11-29 at $176
-- **PSA 7**: 5 sales, newest 2026-11-29 at $120
-- **PSA 6**: 2 sales, newest 2026-11-21 at $132
+- **PSA 8**: 5 sales, newest 2026-11-29 at $176
+- **PSA 7**: 7 sales, newest 2026-11-29 at $120
+- **PSA 6**: 5 sales, newest 2026-11-21 at $132
+- **PSA 5**: 1 sale, newest 2024-03-08 at $20
+- **PSA 4**: 1 sale, newest 2024-03-29 at $22
 - **PSA 2**: 1 sale, newest 2026-11-28 at $46
+- **CGC 8.5**: 1 sale, newest 2025-02-26 at $109
+- **CGC 2.5**: 1 sale, newest 2024-08-30 at $37
 
 ## 1999 Pokémon Base Set Shadowless Ninetales #12/102 Holo
 `ninetales-base-set-shadowless-holo-12` · checked 2026-12-03 · Alt
@@ -2066,14 +2087,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-22 at $200
 
 ## 1999 Pokémon Base Set Shadowless Zapdos #16/102 Holo
-`zapdos-base-set-shadowless-holo-16` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), eBay
+`zapdos-base-set-shadowless-holo-16` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), eBay, Goldin, Heritage
 
 - **PSA 10**: 1 sale, newest 2026-11-07 at $7,760
-- **PSA 9**: 1 sale, newest 2026-11-30 at $552
+- **PSA 9**: 5 sales, newest 2026-11-30 at $552
 - **PSA 8**: 2 sales, newest 2026-11-29 at $277
+- **PSA 7**: 1 sale, newest 2024-11-22 at $94
 - **PSA 6**: 2 sales, newest 2026-11-25 at $140
-- **PSA 3**: 1 sale, newest 2026-11-21 at $50
+- **PSA 5**: 1 sale, newest 2025-09-19 at $67
+- **PSA 3**: 2 sales, newest 2026-11-21 at $50
 - **PSA 1**: 3 sales, newest 2026-10-05 at $140
+- **CGC 9**: 1 sale, newest 2025-07-02 at $144
+- **CGC 7**: 1 sale, newest 2024-10-11 at $45
 
 ## 1999 Pokémon Base Set Unlimited Alakazam #1/102 Holo
 `alakazam-base-set-unlimited-holo-1` · checked 2026-12-03 · Alt
