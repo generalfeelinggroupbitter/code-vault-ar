@@ -57,15 +57,23 @@
    "g": "PSA 7",
    "usd": 89.0,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2025-05-02",
+   "g": "Signed · PSA 9",
+   "usd": 190.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "sources": [
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "Heritage",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "asOf": "2026-12-03",
  "why": "set"

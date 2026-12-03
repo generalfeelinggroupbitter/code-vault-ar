@@ -75,6 +75,18 @@
    "g": "PSA 5",
    "usd": 199.95,
    "v": "eBay (auction, 1 bid)"
+  },
+  {
+   "d": "2022-02-24",
+   "g": "BGS 9.5",
+   "usd": 21000.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2021-09-19",
+   "g": "BGS 9",
+   "usd": 3300.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -86,7 +98,8 @@
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Goldin"
  ],
  "searched": [
   "Alt",

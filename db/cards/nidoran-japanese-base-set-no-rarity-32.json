@@ -47,6 +47,12 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-10-04",
+   "g": "CGC 8.5",
+   "usd": 115.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-10-01",
    "g": "PSA 10",
    "usd": 3300.0,
@@ -69,6 +75,12 @@
    "g": "PSA 10",
    "usd": 524.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-25",
+   "g": "Signed · PSA 8",
+   "usd": 177.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -87,7 +99,8 @@
  "sources": [
   "Fanatics Collect",
   "eBay (3-year)",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "eBay",

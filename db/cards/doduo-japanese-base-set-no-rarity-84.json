@@ -63,15 +63,36 @@
    "g": "CGC 7",
    "usd": 64.0,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 110.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-04-11",
+   "g": "Signed · PSA 7",
+   "usd": 166.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-27",
+   "g": "PSA 9",
+   "usd": 12.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "sources": [
-  "Alt"
+  "Alt",
+  "Goldin",
+  "Fanatics"
  ],
  "searched": [
   "Heritage",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "asOf": "2026-12-03",
  "why": "set"

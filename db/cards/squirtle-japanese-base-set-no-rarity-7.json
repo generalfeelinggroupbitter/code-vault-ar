@@ -375,6 +375,24 @@
    "g": "PSA 9",
    "usd": 226.27,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-28",
+   "g": "Signed · PSA 9",
+   "usd": 738.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-10",
+   "g": "PSA 8",
+   "usd": 82.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-27",
+   "g": "PSA 9",
+   "usd": 276.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -392,7 +410,8 @@
  "sources": [
   "Fanatics Collect",
   "eBay (3-year)",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "eBay",

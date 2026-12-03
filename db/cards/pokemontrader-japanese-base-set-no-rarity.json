@@ -69,6 +69,18 @@
    "g": "PSA 7",
    "usd": 650.0,
    "v": "Alt (best offer)"
+  },
+  {
+   "d": "2025-04-11",
+   "g": "Signed · PSA 6",
+   "usd": 134.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-01-03",
+   "g": "PSA 9",
+   "usd": 128.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -86,7 +98,8 @@
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
   "Fanatics Collect",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "eBay",

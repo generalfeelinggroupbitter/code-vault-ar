@@ -177,6 +177,12 @@
    "g": "PSA 9",
    "usd": 2306,
    "v": "eBay (auction, 58 bids)"
+  },
+  {
+   "d": "2025-02-28",
+   "g": "Signed · PSA 8",
+   "usd": 372.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -194,7 +200,8 @@
  "sources": [
   "Fanatics Collect",
   "eBay (3-year)",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "Alt",

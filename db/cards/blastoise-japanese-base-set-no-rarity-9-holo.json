@@ -101,10 +101,28 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-10-13",
+   "g": "CGC 4.5",
+   "usd": 1845.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-10-11",
    "g": "PSA 6",
    "usd": 3600.0,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 3",
+   "usd": 1475.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "CGC Authentic",
+   "usd": 1890.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-04",
@@ -185,6 +203,12 @@
    "v": "eBay (auction, 41 bids)"
   },
   {
+   "d": "2025-12-07",
+   "g": "PSA 10",
+   "usd": 231800.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2025-10-05",
    "g": "PSA 3",
    "usd": 312,
@@ -203,6 +227,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-05-04",
+   "g": "Signed · PSA 7",
+   "usd": 2446.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2025-04-17",
    "g": "PSA 8",
    "usd": 2250,
@@ -213,6 +243,12 @@
    "g": "PSA 5",
    "usd": 270,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2022-02-24",
+   "g": "BGS 9",
+   "usd": 3900.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -226,7 +262,8 @@
   "Fanatics Collect",
   "eBay (3-year)",
   "Heritage",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "Alt",

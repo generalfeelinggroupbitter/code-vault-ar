@@ -249,15 +249,41 @@
    "g": "PSA 8",
    "usd": 380.0,
    "v": "Alt (best offer)"
+  },
+  {
+   "d": "2025-05-30",
+   "g": "CGC 7",
+   "usd": 41.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-03-21",
+   "g": "Signed · PSA 7",
+   "usd": 699.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-09-22",
+   "g": "PSA 5",
+   "usd": 15.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-03-10",
+   "g": "PSA 7",
+   "usd": 109.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "sources": [
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "Heritage",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "asOf": "2026-12-03",
  "why": "set"

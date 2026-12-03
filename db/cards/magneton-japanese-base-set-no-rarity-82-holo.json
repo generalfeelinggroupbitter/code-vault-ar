@@ -261,6 +261,12 @@
    "g": "PSA 9",
    "usd": 412.5,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-02-28",
+   "g": "Signed · PSA 7",
+   "usd": 372.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -274,7 +280,8 @@
   "Fanatics Collect",
   "eBay (3-year)",
   "Heritage",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "Alt",

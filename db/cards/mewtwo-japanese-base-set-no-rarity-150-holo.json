@@ -65,6 +65,12 @@
    "v": "Alt (buy now)"
   },
   {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 603900.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-10-18",
    "g": "PSA 1",
    "usd": 462.0,
@@ -99,6 +105,12 @@
    "g": "PSA 8",
    "usd": 5485.0,
    "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 26847.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-10-03",
@@ -141,6 +153,12 @@
    "g": "PSA 1",
    "usd": 405,
    "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2025-03-21",
+   "g": "Signed · PSA 7",
+   "usd": 2898.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -157,7 +175,8 @@
  "sources": [
   "Fanatics Collect",
   "eBay (3-year)",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "Alt",

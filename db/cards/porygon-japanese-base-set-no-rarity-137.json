@@ -105,15 +105,23 @@
    "g": "CGC 6",
    "usd": 40.0,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2025-04-25",
+   "g": "Signed · PSA 8",
+   "usd": 177.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "sources": [
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "Heritage",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "asOf": "2026-12-03",
  "why": "set"

@@ -51,6 +51,18 @@
    "g": "CGC 8",
    "usd": 90.0,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 8",
+   "usd": 208.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2025-05-02",
+   "g": "Signed · PSA 8",
+   "usd": 172.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -67,7 +79,8 @@
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
   "Fanatics Collect",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "eBay",

@@ -125,6 +125,12 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-09",
+   "g": "PSA 6",
+   "usd": 14945.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-11-08",
    "g": "Signed · PSA Authentic",
    "usd": 19520.0,
@@ -165,6 +171,12 @@
    "g": "PSA 3",
    "usd": 10500,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 3",
+   "usd": 9600.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-25",
@@ -227,6 +239,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-10-13",
+   "g": "PSA 7",
+   "usd": 46000.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-10-12",
    "g": "Signed · PSA Authentic",
    "usd": 21201.0,
@@ -249,6 +267,12 @@
    "g": "PSA 2",
    "usd": 9500.0,
    "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 108000.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-06",
@@ -293,6 +317,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-08-10",
+   "g": "PSA 9",
+   "usd": 103700.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-07-29",
    "g": "PSA 3",
    "usd": 7199,
@@ -333,6 +363,18 @@
    "g": "PSA 1",
    "usd": 3899,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-18",
+   "g": "PSA 9",
+   "usd": 97600.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-05-18",
+   "g": "PSA 8.5",
+   "usd": 43926.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-05-17",
@@ -401,6 +443,12 @@
    "v": "Heritage (auction, signed and sketched by Mitsuhiro Arita, auto 10)"
   },
   {
+   "d": "2026-03-08",
+   "g": "Signed · PSA 10",
+   "usd": 1232200.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-01-23",
    "g": "PSA 1",
    "usd": 1500,
@@ -425,6 +473,18 @@
    "v": "Heritage (auction)"
   },
   {
+   "d": "2025-09-14",
+   "g": "PSA 10",
+   "usd": 641721.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 7",
+   "usd": 5185.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2025-08-02",
    "g": "PSA 7",
    "usd": 6100,
@@ -437,10 +497,28 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-05-04",
+   "g": "Signed · PSA 6",
+   "usd": 6133.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2025-03-22",
    "g": "PSA 9",
    "usd": 33750,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-04-14",
+   "g": "Signed · PSA Authentic",
+   "usd": 2990.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-02-18",
+   "g": "Signed · PSA 9",
+   "usd": 25214.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2023-12-17",
@@ -489,6 +567,18 @@
    "g": "CGC 6.5",
    "usd": 3720,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2021-11-14",
+   "g": "PSA 7",
+   "usd": 8406.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2021-10-04",
+   "g": "PSA 8",
+   "usd": 9000.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -504,7 +594,8 @@
   "Alt",
   "Fanatics Collect",
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "Goldin"
  ],
  "searched": [
   "Alt",

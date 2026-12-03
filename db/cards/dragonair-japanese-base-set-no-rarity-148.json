@@ -63,6 +63,12 @@
    "g": "PSA 8",
    "usd": 1037.29,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-04",
+   "g": "Signed · PSA 6",
+   "usd": 184.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -80,7 +86,8 @@
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
   "eBay (3-year)",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "eBay",

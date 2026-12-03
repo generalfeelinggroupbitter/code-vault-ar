@@ -47,6 +47,12 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-02",
+   "g": "BGS 9",
+   "usd": 122.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-10-30",
    "g": "PSA 8",
    "usd": 185.0,
@@ -111,6 +117,12 @@
    "g": "CGC 5.5",
    "usd": 56.0,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2025-05-16",
+   "g": "Signed · PSA 5",
+   "usd": 150.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [
@@ -128,7 +140,8 @@
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
   "Fanatics Collect",
-  "Alt"
+  "Alt",
+  "Goldin"
  ],
  "searched": [
   "eBay",
