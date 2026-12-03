@@ -936,7 +936,7 @@ input, textarea, select { font-size: 16px !important; }
     <p class="gerr" id="gateErr" role="alert"></p>
   </div>
 </div>
-<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>
 (() => {
@@ -3414,7 +3414,7 @@ async function connect() {
       const i = x.info || {}, cert = String(i.cert || "").replace(/\D/g, "") || ({ "dark-charizard": "6168707007", "typhlosion": "6174565005" })[x.id] || "", L = APP_LABELS[cert] || {};
       CV_INFO[cert] = { ...i, grader: i.grader, grade: i.grade };
       return { id: "app-" + x.id, builtin: true, kind: "scan", name: L.name || x.name, grader: i.grader || "PSA", grade: L.grade || i.grade || "", cert, label: L.label || [x.name, x.sub || ""], set: L.set || x.sub || "",
-        frontUrl: x.front, backUrl: x.back, holo: { front: appHolo((x.foil || {}).front, i.grader), back: appHolo((x.foil || {}).back, i.grader) }, pop: null };
+        frontUrl: x.front, backUrl: x.back, holo: (() => { const af = x.foil || (window.CVAutoFoil && window.CVAutoFoil([L.name || x.name, x.sub, i.set].filter(Boolean).join(" "), i.grader)) || {}; return { front: appHolo(af.front, i.grader), back: appHolo(af.back, i.grader) }; })(), pop: null };   // a friend's or added slab without hand-set foil: holo from its label
     });
     if (!visitor) try {   // slabs added on this phone (Add a slab), saved in the browser
       const mine = await new Promise((res) => { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" });
@@ -3422,7 +3422,7 @@ async function connect() {
       mine.sort((a, b) => (a.created || 0) - (b.created || 0)).forEach((x) => { const i = x.info || {};
         if (x.cert) CV_INFO[String(x.cert).replace(/\D/g, "")] = { ...i, grader: i.grader || "", grade: i.grade || "" };
         userSlabs.push({ id: "app-" + x.id, builtin: true, kind: "scan", name: x.name || "My slab", grader: i.grader || "", grade: i.grade || "", cert: x.cert || "", label: [x.name || "My slab"], set: "",
-          frontUrl: x.front ? URL.createObjectURL(x.front) : "", backUrl: x.back ? URL.createObjectURL(x.back) : "", holo: { front: appHolo(null), back: appHolo(null) }, pop: null }); });
+          frontUrl: x.front ? URL.createObjectURL(x.front) : "", backUrl: x.back ? URL.createObjectURL(x.back) : "", holo: (() => { const af = x.foil || (window.CVAutoFoil && window.CVAutoFoil([x.name, x.set, i.set, i.title].filter(Boolean).join(" "), i.grader)) || {}; return { front: appHolo(af.front, i.grader), back: appHolo(af.back, i.grader) }; })(), pop: null }); });
     } catch (e) {}
     if (!window.__visitor) try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}
     try { const sh = new URLSearchParams(location.search).get("show"); if (sh) { const k = userSlabs.findIndex((x) => String(x.id).replace(/^app-/, "") === sh); if (k > 0) userSlabs.unshift(userSlabs.splice(k, 1)[0]); } } catch (e) {}   // from your room: open on your featured slab   // the order you set in the vault

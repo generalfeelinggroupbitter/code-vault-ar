@@ -533,7 +533,7 @@ input, textarea, select { font-size: 16px !important; }
 #scanLimit .slic { font-size: 36px; } #scanLimit h3 { margin: 8px 0 6px; font: 800 18px Poppins, sans-serif; } #scanLimit p { margin: 0 0 16px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
 #scanLimit .slok { width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="gallery.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="gallery.js"></script>
 </head>
 <body>
 <video id="cam" playsinline muted autoplay></video>
@@ -1071,14 +1071,18 @@ function computeFigureBin(src, rect) {
 function rleOf(bin) { const runs = []; let v = 0, n = 0; for (let i = 0; i < bin.length; i++) { if (bin[i] === v) n++; else { runs.push(n); v = bin[i]; n = 1; } } runs.push(n); return runs.map((r) => r.toString(36)).join("."); }
 const autoMasks = new Map();
 function autoMask(s, side) {   // resolves to true when a new map was made
-  const f = s.foil && s.foil[side], k = s.id + ":" + side; if (!f || f.mask || (f.mode || 1) !== 1 || !f.rect || autoMasks.has(k)) return Promise.resolve(false);
+  const f = s.foil && s.foil[side], k = s.id + ":" + side; if (!f || f.mask || f.noTrace || (f.mode || 1) !== 1 || !f.rect || autoMasks.has(k)) return Promise.resolve(false);
   const pr = new Promise((res) => { const im = new Image(); im.crossOrigin = "anonymous";
     im.onload = () => { try { const r = computeFigureBin(im, f.rect); if (r) { f.mask = { w: r.w, h: r.h, rect: f.rect, rle: rleOf(r.bin) }; res(true); return; } } catch (e) {} res(false); };
     im.onerror = () => res(false); im.src = urlOf(s, side); });
   autoMasks.set(k, pr); return pr;
 }
+function withFoil(s) {   // a slab without hand-set foil gets its holo from its label (added slabs, friends' slabs)
+  if (s && !s.foil && !s.grail && window.CVAutoFoil) { const i = s.info || {}; const f = window.CVAutoFoil([s.name, s.sub, i.set, i.title].filter(Boolean).join(" "), i.grader); if (f) s.foil = f; }
+  return s;
+}
 function selectSlab(id) {
-  const s = slabs.find((x) => x.id === id) || slabs[0]; currentId = s.id;
+  const s = withFoil(slabs.find((x) => x.id === id) || slabs[0]); currentId = s.id;
   loader.load(urlOf(s, "front"), (t) => { frontMat.uniforms.map.value = t; build(t.image.width / t.image.height); });
   loader.load(urlOf(s, "back") || PLAIN_BACK, (t) => { backMat.uniforms.map.value = t; });
   applyFoil(frontMat, s.foil && s.foil.front, s.id + ":f"); applyFoil(backMat, s.foil && s.foil.back, s.id + ":b");
