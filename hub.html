@@ -417,6 +417,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .ck.space { max-width: none; flex: 5; font-size: 14px; color: #555; } .ck.send { max-width: none; flex: 1.8; background: #e80012; color: #fff; font: 800 14px Poppins, sans-serif; }
 #tRed { position: relative; white-space: nowrap; } .beta { position: absolute; top: -5px; right: 4px; padding: 3px 6px; border-radius: 99px; background: #111; color: #fff; font: 800 8px/1 Poppins, sans-serif; letter-spacing: .04em; text-transform: uppercase; box-shadow: 0 0 0 2px #fff; }
 .soon { text-align: center; padding: 64px 22px; } .soonic { font-size: 44px; } .soon h2 { margin: 10px 0 8px; font: 800 24px Poppins, sans-serif; } .soon p { margin: 0 auto; max-width: 300px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
+.rcbar.docked { position: fixed; left: 10px; right: 10px; z-index: 95; padding: 6px; border-radius: 99px; background: rgba(255,255,255,.96); box-shadow: 0 6px 24px rgba(0,0,0,.18); }
 .rbell { position: absolute; top: 10px; right: 10px; z-index: 5; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-size: 15px; cursor: pointer; }
 .row.meRow { background: #fff1f2 !important; }
 .acts.basefoot { justify-content: center; margin: 22px 0 8px; padding-top: 16px; border-top: 1px solid #ececee; }
@@ -1043,7 +1044,7 @@ function baseChatInline(roomEl, b, id) {   // the chat sits on the room: newest 
     r.append(el("span", "", m.text)); list.append(r); });
   const bar = el("form", "rcbar"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit";
   inp.placeholder = "Message " + b.name; inp.maxLength = 500; inp.autocomplete = "off"; bar.append(inp, send);
-  if (matchMedia("(pointer: coarse)").matches) codeKeys(inp, () => bar.requestSubmit());
+  if (matchMedia("(pointer: coarse)").matches) dockOnKeyboard(bar, inp);   // the iPhone keyboard (paste, autocorrect, every emoji), with the bar riding just above it
   ["click", "pointerdown", "touchstart"].forEach((t) => bar.addEventListener(t, (e) => e.stopPropagation(), { passive: true }));
   bar.addEventListener("submit", (e) => {
     e.preventDefault(); const text = inp.value.trim(); if (!text) return;
@@ -1051,7 +1052,7 @@ function baseChatInline(roomEl, b, id) {   // the chat sits on the room: newest 
     if (live()) CVSocial.say(id, text, myProfile().code).then((m) => { if (m) { b.chat = [...(b.chat || []), { id: m.id, from: m.code, text: m.text, at: m.at }]; lastId = Math.max(lastId, m.id); } }).catch(liveErr);
     else store.set("chat." + id, [...myMsgs(id), { from: myProfile().code, text, at: new Date().toISOString() }]);
     const sys = list.querySelector(".rcmsg.sys"); if (sys) sys.remove();
-    const r = el("div", "rcmsg mine"); r.append(el("span", "", text)); list.append(r); list.scrollTop = list.scrollHeight; inp.value = ""; inp.dispatchEvent(new Event("input")); if (!inp.readOnly) inp.focus({ preventScroll: true });   // no page reload, no jump
+    const r = el("div", "rcmsg mine"); r.append(el("span", "", text)); list.append(r); list.scrollTop = list.scrollHeight; inp.value = ""; if (matchMedia("(pointer: coarse)").matches) inp.blur(); else inp.focus({ preventScroll: true });   // sent: on a phone the keyboard drops   // no page reload, no jump
   });
   box.append(list, bar); roomEl.append(box, bell);
   store.set("read." + id, new Date().toISOString());
@@ -1064,7 +1065,16 @@ function baseChatInline(roomEl, b, id) {   // the chat sits on the room: newest 
       if (fresh.length) { list.scrollTop = list.scrollHeight; store.set("read." + id, new Date().toISOString()); } } catch (e) {} }, 4000); }
   requestAnimationFrame(() => { list.scrollTop = list.scrollHeight; });
 }
-/* Code's own keyboard: it slides up over the bottom of the screen and nothing on the page moves */
+/* While typing on a phone, the message bar sits right above the keyboard (wherever iPhone puts it), and goes back when you're done */
+function dockOnKeyboard(bar, inp) {
+  const vv = window.visualViewport, ph = el("div", "rcph"); let on = false, y0 = 0;
+  const place = () => { if (!on) return; const top = (vv ? vv.offsetTop + vv.height : innerHeight) - bar.offsetHeight - 8; bar.style.top = Math.max(8, top) + "px"; };
+  inp.addEventListener("focus", () => { if (on) return; on = true; y0 = scrollY; ph.style.height = bar.offsetHeight + "px"; bar.after(ph); bar.classList.add("docked"); place(); setTimeout(place, 120); setTimeout(place, 400); });   // stays where it is in the page (moving it would close the keyboard), just pinned
+  inp.addEventListener("blur", () => { if (!on) return; on = false; bar.classList.remove("docked"); bar.style.top = ""; ph.remove(); setTimeout(() => window.scrollTo(0, y0), 60); });
+  if (vv) { vv.addEventListener("resize", place); vv.addEventListener("scroll", place); }
+  const sb = bar.querySelector("button"); ["pointerdown", "mousedown"].forEach((t) => sb.addEventListener(t, (e) => e.preventDefault()));   // tapping Send keeps the bar in place until the message is sent
+}
+/* Code's own keyboard (no longer used for the base chat; kept for reference) */
 function codeKeys(inp, submit) {
   inp.readOnly = true; inp.setAttribute("inputmode", "none"); inp.classList.add("ckin");
   let kb = null, layer = 0, shift = true, held = null, pos = 0;   // pos: where the cursor is, in characters
