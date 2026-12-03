@@ -1135,6 +1135,23 @@ float starburst(vec2 p, vec2 tv, vec2 dens, float thr){
   float tw = 0.25 + 0.75 * pow(max(0.0, sin(h * 6.283 + tv.x * 12.0 + tv.y * 9.0)), 2.0);
   return step(thr, h) * (core + rays * 0.8) * tw;
 }
+float shard(vec2 p){   // cracked ice: straight-edged shards (nearest of scattered points), one flat value per shard
+  vec2 g = vec2(p.x * 8.0 + p.y * 3.5, p.y * 9.0 - p.x * 2.5); vec2 c = floor(g), f = fract(g); float md = 9.0, id = 0.0;
+  for (int j = -1; j <= 1; j++) for (int i = -1; i <= 1; i++) {
+    vec2 o = vec2(float(i), float(j)); vec2 cc = c + o; vec2 d = o + vec2(hash(cc + 1.3), hash(cc + 2.7)) - f;
+    float dd = abs(d.x) * 0.7 + abs(d.y) + abs(d.x + d.y) * 0.5;
+    if (dd < md) { md = dd; id = hash(cc + 5.9); }
+  }
+  return id;
+}
+float burst(vec2 p, vec2 tv, vec2 dens, float thr){   // fireworks: thin rays radiating from scattered points, different sizes
+  vec2 g = p * dens; vec2 c = floor(g); float h = hash(c), h2 = hash(c + 3.7);
+  vec2 d = fract(g) - 0.5 - (vec2(hash(c + 1.3), hash(c + 2.7)) - 0.5) * 0.3;
+  float r = length(d), R = 0.2 + 0.14 * h2;
+  float rays = pow(abs(sin(atan(d.y, d.x) * (7.0 + floor(h2 * 5.0)) + h * 6.0)), 9.0);
+  float tw = 0.4 + 0.6 * pow(max(0.0, sin(h * 6.283 + tv.x * 9.0 + tv.y * 7.0)), 2.0);
+  return step(thr, h) * rays * smoothstep(R, R * 0.2, r) * tw;
+}
 void main(){
   vec2 p = vec2(vUv.x, 1.0 - vUv.y);
   vec3 base = texture2D(map, vUv).rgb;
@@ -1177,23 +1194,21 @@ void main(){
       float pl = 0.55 + 0.45 * pow(max(0.0, sin(h1 * 6.283 + tv.x * 7.0 + tv.y * 5.0)), 2.0);
       float dl = 0.35 + 0.9 * pow(max(0.0, sin(h2 * 6.283 + tv.x * 12.0 + tv.y * 8.0)), 2.0);
       holo = spectrum(phase + h1 * 0.7) * planet * 1.5 * pl + spectrum(phase * 1.3 + h2) * dotm * dl * 1.3 + vec3(1.0, 0.97, 0.92) * stars * 1.7 + spectrum(phase) * 0.07;
-    } else if (pattern == 2) {     // cracked ice
-      vec2 g = p * vec2(13.0, 21.0); float shard = hash(floor(g + noise(g*0.8)*0.9));
-      holo = spectrum(phase + shard*0.9 + (tv.x + tv.y)*shard*2.2) * (0.4 + 1.0*shard*shard);
-    } else if (pattern == 3) {     // rainbow sheen
+    } else if (pattern == 2) {     // cracked ice: angular straight-edged shards, each catching the light on its own
+        float sh = shard(p);
+        holo = spectrum(phase * 0.4 + sh * 0.9 + (tv.x + tv.y) * sh * 2.2) * (0.3 + 1.1 * sh * sh);
+      } else if (pattern == 3) {     // rainbow sheen
       holo = spectrum(phase * 0.8);
     } else if (pattern == 4) {     // galaxy / starlight
       float st = sparkles(p, tv, vec2(220.0, 370.0), 0.78) + 0.7*sparkles(p + 0.37, tv*1.3, vec2(90.0, 150.0), 0.9);
       holo = mix(spectrum(phase), vec3(0.45, 0.55, 1.0), 0.45) * 0.22 + spectrum(phase*2.0 + p.x*3.0) * st * 2.6;
-    } else if (pattern == 5) {     // reverse holo sheen bands
-      float band = pow(0.5 + 0.5*sin((p.y*2.6 + p.x*0.6 + tv.y*2.8 + tv.x*1.6) * 6.283), 3.0);
-      holo = spectrum(phase*0.6) * (0.25 + 1.0*band);
-    } else if (pattern == 6) {     // fireworks
-      vec2 g = p * vec2(9.0, 14.0); vec2 c = floor(g); vec2 d = fract(g) - 0.5; float h = hash(c);
-      float rays = pow(abs(sin(atan(d.y, d.x)*7.0 + h*6.0)), 14.0) * smoothstep(0.5, 0.05, length(d));
-      float tw = 0.4 + 0.6*pow(max(0.0, sin(h*6.283 + tv.x*9.0 + tv.y*7.0)), 2.0);
-      holo = spectrum(phase + h) * (0.22 + 1.8*rays*tw);
-    } else if (pattern == 7) {     // crosshatch
+    } else if (pattern == 5) {     // reverse holo: plain flat foil over the card body, one soft band of light
+        float band = 0.5 + 0.5 * sin((p.y * 0.9 + p.x * 0.5 + tv.y * 2.8 + tv.x * 1.6) * 6.283);
+        holo = spectrum(phase * 0.6) * (0.55 + 0.4 * band);
+      } else if (pattern == 6) {     // fireworks (Legendary Collection reverse): bursts of thin rays of different sizes
+        float fw = burst(p, tv, vec2(3.4, 5.5), 0.2) + 0.8 * burst(p + 0.43, tv * 1.3, vec2(9.0, 14.6), 0.4) + 0.6 * burst(p + 0.71, tv * 1.6, vec2(16.0, 26.0), 0.5);
+        holo = spectrum(phase) * 0.2 + spectrum(phase * 1.3 + p.x * 2.0) * fw * 1.9;
+      } else if (pattern == 7) {     // crosshatch
       float a1 = pow(abs(sin((p.x + p.y)*140.0)), 18.0), a2 = pow(abs(sin((p.x - p.y)*140.0)), 18.0);
       holo = spectrum(phase) * (0.3 + 1.1*max(a1, a2)*(0.55 + 0.45*sin(tv.x*12.0 + tv.y*8.0)));
     } else if (pattern == 8) {     // etched
@@ -1238,9 +1253,9 @@ void main(){
       holo = spectrum(phase + p.x) * (0.35 + 0.9 * pow(1.0 - min(c1, c2), 6.0));
     } else if (pattern == 19) {      // line: dense vertical lines
       holo = spectrum(phase * 1.2 + p.x * 2.0) * (0.35 + 0.75 * pow(0.5 + 0.5 * sin(p.x * 640.0), 3.0));
-    } else if (pattern == 20) {    // mirage: smooth horizontal sweep
-      holo = spectrum(phase * 0.7 + p.y * 1.5 + noise(p * 6.0) * 0.3) * 0.9;
-    } else {                       // shiny sparkle
+    } else if (pattern == 20) {     // mirage: smooth horizontal refraction, no texture
+        holo = spectrum(p.y * 1.8 - tv.y * 2.5 + tv.x * 0.6) * (0.6 + 0.35 * sin(p.y * 7.0 + tv.y * 6.0));
+      } else {                       // shiny sparkle
       float st = sparkles(p, tv, vec2(40.0, 66.0), 0.86) + 0.6*sparkles(p, tv*1.4, vec2(150.0, 250.0), 0.9);
       holo = spectrum(phase*0.7) * 0.3 + vec3(1.0) * st * 2.2;
     }

@@ -736,6 +736,23 @@ float starburst(vec2 p, vec2 tv, vec2 dens, float thr){
   float tw = 0.25 + 0.75 * pow(max(0.0, sin(h * 6.283 + tv.x * 12.0 + tv.y * 9.0)), 2.0);
   return step(thr, h) * (core + rays * 0.8) * tw;
 }
+float shard(vec2 p){   // cracked ice: straight-edged shards (nearest of scattered points), one flat value per shard
+  vec2 g = vec2(p.x * 8.0 + p.y * 3.5, p.y * 9.0 - p.x * 2.5); vec2 c = floor(g), f = fract(g); float md = 9.0, id = 0.0;
+  for (int j = -1; j <= 1; j++) for (int i = -1; i <= 1; i++) {
+    vec2 o = vec2(float(i), float(j)); vec2 cc = c + o; vec2 d = o + vec2(hash(cc + 1.3), hash(cc + 2.7)) - f;
+    float dd = abs(d.x) * 0.7 + abs(d.y) + abs(d.x + d.y) * 0.5;
+    if (dd < md) { md = dd; id = hash(cc + 5.9); }
+  }
+  return id;
+}
+float burst(vec2 p, vec2 tv, vec2 dens, float thr){   // fireworks: thin rays radiating from scattered points, different sizes
+  vec2 g = p * dens; vec2 c = floor(g); float h = hash(c), h2 = hash(c + 3.7);
+  vec2 d = fract(g) - 0.5 - (vec2(hash(c + 1.3), hash(c + 2.7)) - 0.5) * 0.3;
+  float r = length(d), R = 0.2 + 0.14 * h2;
+  float rays = pow(abs(sin(atan(d.y, d.x) * (7.0 + floor(h2 * 5.0)) + h * 6.0)), 9.0);
+  float tw = 0.4 + 0.6 * pow(max(0.0, sin(h * 6.283 + tv.x * 9.0 + tv.y * 7.0)), 2.0);
+  return step(thr, h) * rays * smoothstep(R, R * 0.2, r) * tw;
+}
 void main(){
   vec2 uvx = flipU > 0.5 ? vec2(1.0 - vUv.x, vUv.y) : vUv;
   vec2 p = vec2(uvx.x, 1.0 - uvx.y);
@@ -794,12 +811,12 @@ void main(){
       } else if (pattern == 0) {            // classic WotC Starlight (Base Set, Jungle, Fossil): soft starbursts of different sizes that twinkle as it tilts
         float sb = starburst(p, tv, vec2(11.0, 17.8), 0.45) + 0.8 * starburst(p + 0.31, tv * 1.2, vec2(21.0, 34.0), 0.5) + 0.6 * starburst(p + 0.67, tv * 1.4, vec2(40.0, 65.0), 0.55);
         h3 = spectrum(phase * 0.8 + p.y * 0.6) * (0.14 + 1.5 * sb) + vec3(1.0, 0.96, 0.88) * sb * 0.5;
-      } else if (pattern == 2) {    // cracked ice
-        vec2 g = p * vec2(13.0, 21.0); float shard = hash(floor(g + noise(g*0.8)*0.9));
-        h3 = spectrum(phase + shard*0.9 + (tv.x + tv.y)*shard*2.2) * (0.4 + 1.0*shard*shard);
-      } else if (pattern == 5) {    // reverse holo sheen bands
-        float band = pow(0.5 + 0.5*sin((p.y*2.6 + p.x*0.6 + tv.y*2.8 + tv.x*1.6) * 6.283), 3.0);
-        h3 = spectrum(phase*0.6) * (0.25 + 1.0*band);
+      } else if (pattern == 2) {     // cracked ice: angular straight-edged shards, each catching the light on its own
+        float sh = shard(p);
+        h3 = spectrum(phase * 0.4 + sh * 0.9 + (tv.x + tv.y) * sh * 2.2) * (0.3 + 1.1 * sh * sh);
+      } else if (pattern == 5) {     // reverse holo: plain flat foil over the card body, one soft band of light
+        float band = 0.5 + 0.5 * sin((p.y * 0.9 + p.x * 0.5 + tv.y * 2.8 + tv.x * 1.6) * 6.283);
+        h3 = spectrum(phase * 0.6) * (0.55 + 0.4 * band);
       } else if (pattern == 9) {    // rainbow rare
         float f = sin(p.x*230.0 + p.y*120.0 + noise(p*28.0)*9.0);
         h3 = mix(spectrum(phase*0.7 + p.y*0.8), vec3(1.0), 0.3) * (0.75 + 0.35*f);
@@ -812,6 +829,20 @@ void main(){
         h3 = spectrum(phase*0.5) * (0.3 + 0.9*pow(0.5 + 0.5*sin((p.x + p.y)*9.0 + tv.x*5.0), 3.0));
       } else if (pattern == 19) {   // line: dense vertical lines
         h3 = spectrum(phase) * (0.35 + 0.9*pow(0.5 + 0.5*sin(p.x*380.0 + tv.x*8.0), 4.0));
+      } else if (pattern == 6) {     // fireworks (Legendary Collection reverse): bursts of thin rays of different sizes
+        float fw = burst(p, tv, vec2(3.4, 5.5), 0.2) + 0.8 * burst(p + 0.43, tv * 1.3, vec2(9.0, 14.6), 0.4) + 0.6 * burst(p + 0.71, tv * 1.6, vec2(16.0, 26.0), 0.5);
+        h3 = spectrum(phase) * 0.2 + spectrum(phase * 1.3 + p.x * 2.0) * fw * 1.9;
+            } else if (pattern == 7) {     // crosshatch
+        float a1 = pow(abs(sin((p.x + p.y)*140.0)), 18.0), a2 = pow(abs(sin((p.x - p.y)*140.0)), 18.0);
+        h3 = spectrum(phase) * (0.3 + 1.1*max(a1, a2)*(0.55 + 0.45*sin(tv.x*12.0 + tv.y*8.0)));
+            } else if (pattern == 12) {     // shiny sparkle
+        float sp = sparkles(p, tv, vec2(40.0, 66.0), 0.86) + 0.6*sparkles(p, tv*1.4, vec2(150.0, 250.0), 0.9);
+        h3 = spectrum(phase*0.7) * 0.3 + vec3(1.0) * sp * 2.2;
+            } else if (pattern == 18) {     // water web: wavy caustic lines
+        float w1 = abs(sin(p.x * 60.0 + sin(p.y * 40.0 + tv.x * 3.0) * 2.0)), w2 = abs(sin(p.y * 70.0 + sin(p.x * 45.0) * 2.0));
+        h3 = spectrum(phase + p.x) * (0.35 + 0.9 * pow(1.0 - min(w1, w2), 6.0));
+            } else if (pattern == 20) {     // mirage: smooth horizontal refraction, no texture
+        h3 = spectrum(p.y * 1.8 - tv.y * 2.5 + tv.x * 0.6) * (0.6 + 0.35 * sin(p.y * 7.0 + tv.y * 6.0));
       } else h3 = spectrum(phase);
       h3 = mix(h3, spectrum(phase) * 0.7, 0.25);
       float k = clamp(m * holo * (0.6 + 0.9 * light) * 0.8, 0.0, 1.5);
