@@ -891,6 +891,7 @@ body.noinfo #info { display: none !important; }
     <p class="gerr" id="gateErr" role="alert"></p>
   </div>
 </div>
+<script src="config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>
 (() => {
@@ -3414,9 +3415,10 @@ function renderSettings() {
     let me = {}; try { me = JSON.parse(localStorage.getItem("cv.social.me") || "{}"); } catch (e) {}
     const acct = document.createElement("div"); acct.className = "acct";
     acct.innerHTML = '<span>Signed in as <b></b></span><button type="button" class="logout">Log out</button>';
-    acct.querySelector("b").textContent = me.code ? "@" + me.code : "you";
+    acct.querySelector("b").textContent = (me.code ? "@" + me.code : "you") + (me.email ? " · " + me.email : "");
     acct.querySelector(".logout").addEventListener("click", () => {
       try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {}
+      if (window.__cvGate && window.__cvGate.logOut) window.__cvGate.logOut();
       closeSet(); if (window.__cvGate) window.__cvGate.showGate("login");
     });
     const del = document.createElement("button"); del.type = "button"; del.className = "acctdel"; del.textContent = "Delete account on this phone";
@@ -3455,10 +3457,46 @@ function done() {   // into the vault: finish the welcome first if it was left h
 function faceError(e) {
   return e && e.name === "NotAllowedError" ? "Face ID was cancelled, or Face ID isn't turned on for Code on this phone. Log in with Google." : "Face ID isn't available here: " + ((e && e.message) || "unknown error");
 }
-function viaProvider(who) {   // beta: no real Apple/Google round trip yet
-  const me = store.get(ME, {});
-  store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...me, provider: who });
-  done();
+/* Real Google sign-in through Supabase: off to Google, back here with a session, then your Code Name (first time) or straight in */
+const SB = window.CV_SUPABASE || null, AUTH = "cv.auth";
+function viaProvider(who) {
+  if (!SB) { const me = store.get(ME, {}); store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...me, provider: who }); done(); return; }
+  try { sessionStorage.setItem("cv.authMode", gateMode || "login"); } catch (e) {}
+  const back = location.origin + location.pathname;
+  location.href = SB.url + "/auth/v1/authorize?provider=" + who + "&redirect_to=" + encodeURIComponent(back);
+}
+async function sbUser(token) {
+  const r = await fetch(SB.url + "/auth/v1/user", { headers: { apikey: SB.key, Authorization: "Bearer " + token } });
+  if (!r.ok) throw new Error("user " + r.status); return r.json();
+}
+async function sbRefresh() {   // keep you signed in: swap the refresh token for a fresh session
+  const a = store.get(AUTH, null); if (!SB || !a || !a.refresh_token) return null;
+  if (a.expires_at && a.expires_at * 1000 > Date.now() + 60000) return a;
+  try {
+    const r = await fetch(SB.url + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: SB.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: a.refresh_token }) });
+    if (!r.ok) { localStorage.removeItem(AUTH); return null; }
+    const j = await r.json(); const n = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || Math.floor(Date.now() / 1000) + (j.expires_in || 3600) }; store.set(AUTH, n); return n;
+  } catch (e) { return a; }   // offline: keep what we have
+}
+async function finishOAuth() {   // back from Google: the session arrives in the address after #
+  const h = new URLSearchParams(location.hash.slice(1)), q = new URLSearchParams(location.search);
+  const bad = h.get("error_description") || q.get("error_description");
+  if (!h.get("access_token") && !bad) return false;
+  history.replaceState(null, "", location.pathname + location.search.replace(/([?&])(error|error_code|error_description)=[^&]*/g, "$1").replace(/[?&]+$/, ""));
+  let mode = "login"; try { mode = sessionStorage.getItem("cv.authMode") || "login"; sessionStorage.removeItem("cv.authMode"); } catch (e) {}
+  if (bad) { showGate(mode); err("Google sign-in didn't finish: " + bad.replace(/\+/g, " ")); return true; }
+  const sess = { access_token: h.get("access_token"), refresh_token: h.get("refresh_token"), expires_at: +h.get("expires_at") || Math.floor(Date.now() / 1000) + (+h.get("expires_in") || 3600) };
+  store.set(AUTH, sess);
+  let u = null; try { u = await sbUser(sess.access_token); } catch (e) {}
+  const md = (u && u.user_metadata) || {}, prev = store.get(ME, {});
+  const same = !prev.uid || (u && prev.uid === u.id);
+  const base = same ? prev : {};   // a different Google account on this phone starts its own Code Name
+  store.set(ME, { visibility: "private", color: "#e80012", bio: "", ...base, provider: "google", uid: u ? u.id : base.uid, email: u ? u.email : base.email, gname: md.full_name || md.name || base.gname || "", gpic: md.avatar_url || md.picture || base.gpic || "" });
+  done(); return true;
+}
+async function sbLogOut() {
+  const a = store.get(AUTH, null); try { localStorage.removeItem(AUTH); } catch (e) {}
+  if (SB && a) try { await fetch(SB.url + "/auth/v1/logout", { method: "POST", headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token } }); } catch (e) {}
 }
 async function faceLogIn() {
   const id = store.get(KEY, "");
@@ -3506,7 +3544,7 @@ function showGate(mode) {
   } else {
     body.innerHTML = tabs + "<h2>Your grails<br>deserve a vault.</h2>" +
       '<div class="gperks"><span><b>3D</b>Display</span><span><b>AR</b>Hold</span><span><b>$</b>Real comps</span></div>' + providers +
-      '<p class="gnote">Next, pick your Code Name.<br>Beta: your account stays on this phone for now.</p>';
+      '<p class="gnote">Next, pick your Code Name.<br>Your vault stays on this phone for now.</p>';
   }
   $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
   const pick = (who) => (gateMode === "signup" && me.code && me.onboarded ? confirmFresh(() => showGate("signup")) : viaProvider(who));
@@ -3649,8 +3687,12 @@ function tourStep(i) {
 }
 
 let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") === "1"; } catch (e) {}
-if (!VISIT) { if (!unlocked) showGate(); else if (!store.get(ME, {}).onboarded && store.get(ME, {}).provider) onboard(); }
-window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true), confirmFresh };
+window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true), confirmFresh, logOut: sbLogOut };
+if (!VISIT) (async () => {
+  if (await finishOAuth()) return;
+  if (!unlocked && store.get(AUTH, null)) { const a = await sbRefresh(); const me = store.get(ME, {}); if (a && me.code && me.onboarded) { unlock(); return; } }   // still signed in with Google: straight into your vault
+  if (!unlocked) showGate(); else if (!store.get(ME, {}).onboarded && store.get(ME, {}).provider) onboard();
+})();
 })();
 </script>
 <script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
