@@ -2392,6 +2392,7 @@ const cvMoney = (v) => v >= 1e6 ? "$" + (v / 1e6).toFixed(2) + "M" : v >= 1e4 ? 
 const cvNice = (d) => { d = String(d); const t = new Date((/^\d{4}-\d{2}$/.test(d) ? d + "-01" : d) + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", /^\d{4}-\d{2}$/.test(d) ? { month: "short", year: "numeric" } : { day: "numeric", month: "short", year: "numeric" }); };
 const cvNum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; };
 let cvOn = true;   // the info tags always show when the case opens; tapping the slab hides them until you tap again
+let cvDbDone = false;   // until the comps database has been checked, a slab without comps says "Checking…", not "No comps"
 let cvChips = [], cvFor = null, cvShownAt = 0, cvTab = null, cvSum = null;
 const cvLayer = document.createElementNS("http://www.w3.org/2000/svg", "svg"); cvLayer.id = "cvLink"; stage.append(cvLayer);
 const cvDrawer = document.createElement("div"); cvDrawer.className = "cvd"; cvDrawer.hidden = true; stage.append(cvDrawer);
@@ -2444,7 +2445,7 @@ function cvBuild() {
   const mine = own.find((x) => String(x.g).toLowerCase() === me), est = cvEstimate(d), list = [];
   const nSame = own.filter((x) => String(x.g).toLowerCase() === me).length;
   cvSum = { v: est ? est.t : "", g: d.grader + " " + d.grade, n: est && est.n ? est.n : nSame };
-  list.push({ a: [0.5, -0.32], k: est && est.br ? "Estimate" : est && est.last5 ? "Market · last 5" : d.market && d.market.label ? d.market.label : "Est. value", v: est ? est.t : "No comps", s: est ? est.sub : "tap for notes", tab: "value", cls: "gold" + (est && est.t.length > 9 ? " text" : "") });
+  list.push({ a: [0.5, -0.32], k: est && est.br ? "Estimate" : est && est.last5 ? "Market · last 5" : d.market && d.market.label ? d.market.label : "Est. value", v: est ? est.t : (!cvDbDone || d.pending || d.queued || d.webBusy) ? "Checking…" : "No comps", s: est ? est.sub : (!cvDbDone || d.webBusy) ? "looking up comps" : (d.pending || d.queued) ? "new card · comps on the way" : "tap for notes", tab: "value", cls: "gold" + (est && est.t.length > 9 ? " text" : "") });
   if (mine) list.push({ a: [0.5, 0.2], k: "Last " + d.grader + " " + d.grade, v: cvMoney(mine.usd), s: cvNice(mine.d) + " · " + mine.v, tab: "sales" });
   else if (own[0]) list.push({ a: [0.5, 0.2], k: "Nearest grade sold", v: cvMoney(own[0].usd), s: own[0].g + " · " + cvNice(own[0].d), tab: "sales" });
   const pop = (d.pop || []).find(([g]) => g.toLowerCase() === me);
@@ -3384,10 +3385,10 @@ async function dbSync() {
         if (window.__visitor && nameOf[cert] && !(CV_INFO[cert] || {}).queued) { CV_INFO[cert].queued = 1; const d = CV_INFO[cert];
           fetch("https://codevault-scans.generalfeelinggroup.workers.dev/scan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key: "cert:" + cert, name: nameOf[cert].slice(0, 160), grader: d.grader, grade: d.grade, cert, from: "friend" }) }).catch(() => {}); }
         const d0 = CV_INFO[cert]; if (nameOf[cert] && !(d0.sales && d0.sales.length) && !d0.webTried) {   // and a quick web estimate right now (verified comps replace it after the Miner's run)
-          d0.webTried = 1; const q = new URLSearchParams({ key: "cert:" + cert, name: nameOf[cert].slice(0, 160), grader: d0.grader || "", grade: d0.grade || "", cert, year: "", num: "" });
+          d0.webTried = 1; d0.webBusy = true; const q = new URLSearchParams({ key: "cert:" + cert, name: nameOf[cert].slice(0, 160), grader: d0.grader || "", grade: d0.grade || "", cert, year: "", num: "" });
           (async () => { for (let i = 0; i < 10; i++) { let r = null; try { r = await (await fetch("https://codevault-scans.generalfeelinggroup.workers.dev/check?" + q)).json(); } catch (e) {}
-            if (r && r.sales && r.sales.length) { d0.sales = r.sales; d0.source = "Quick web check (estimate)"; d0.estimate = true; d0.note = "Estimate from a quick web search. The Miner verifies this card at its next run."; cvFor = null; return; }
-            if (r && r.pending) { await new Promise((ok) => setTimeout(ok, 12000)); continue; } return; } })(); }
+            if (r && r.sales && r.sales.length) { d0.sales = r.sales; d0.source = "Quick web check (estimate)"; d0.estimate = true; d0.note = "Estimate from a quick web search. The Miner verifies this card at its next run."; d0.webBusy = false; cvFor = null; return; }
+            if (r && r.pending) { await new Promise((ok) => setTimeout(ok, 12000)); continue; } break; } d0.webBusy = false; cvFor = null; })(); }
         return; }
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json(), d = CV_INFO[cert];
         if (j.sales && j.sales.length) d.sales = j.sales.filter((x) => !/listing|asking/i.test(x.v || ""));   // sold prices only, never listings
@@ -3396,6 +3397,7 @@ async function dbSync() {
         const cg = (j.certs || {})[cert]; if (cg) { const m = String(cg).match(/^(\S+)\s+(.+)$/); if (m) { d.grader = m[1]; d.grade = m[2]; } } } catch (e) {} }));   // the grade on file for this cert wins
     cvFor = null;   // rebuild the info for the slab on display
   } catch (e) {}
+  cvDbDone = true; cvFor = null;
 }
 async function connect() {
   SAMPLE.hidden = true;   // the app's own copy of the Dark Charizard is used instead
