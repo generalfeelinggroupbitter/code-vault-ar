@@ -662,16 +662,19 @@ const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerC
 const GO = new URLSearchParams(location.search).get("go") || "";   // the display case's tab bar: vault, scan, hold
 const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
 if (!VISIT && !OWNER) BUILTIN = BUILTIN.filter((x) => x.grail);
-(async () => {   // the comps database is the source of truth: built-in slabs pick up the newest verified sales the Miner has added
+const syncBuiltin = (async () => {   // the comps database is the source of truth: built-in slabs pick up the newest verified sales the Miner has added
   try { const idx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(), by = {};
     (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
-    await Promise.all(BUILTIN.map(async (s) => { const i = s.info || {}, c = by[String(i.cert || "").replace(/\D/g, "")]; if (!c) return;
+    const nrm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ", hasW = (t, w) => { const q = nrm(w).trim(); return !!q && t.includes(" " + q + " "); };
+    const byName = (name) => { const t = nrm(name); let hit = null, sc = -1; for (const c of idx.cards || []) if (c.m && c.m.length && c.m.every((w) => hasW(t, w)) && !(c.x || []).some((w) => hasW(t, w))) { const v = c.m.join("").length; if (v > sc) { sc = v; hit = c; } } return hit; };
+    await Promise.all(BUILTIN.map(async (s) => { const i = s.info || {}, c = by[String(i.cert || "").replace(/\D/g, "")] || (s.grail ? null : byName(s.name)); if (!c) return;   // by cert, or by the label's words (a friend's slab)
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json();
         if (j.sales && j.sales.length) i.sales = j.sales.filter((x) => !/listing|asking/i.test(x.v || "")); if (j.pop && j.pop.length) i.pop = j.pop; if (j.story && j.story.length) i.story = j.story; if (j.live) { i.live = j.live; i.liveAsOf = j.liveAsOf; }
         i.source = (j.sources || []).join(" · ") || i.source; i.asOf = j.asOf; i.verified = j.asOf; delete i.market; s.info = i; } catch (e) {} }));
     if (typeof infoSlab !== "undefined" && infoSlab && infoSlab.info) renderInfo(infoSlab);
   } catch (e) {}
-})();
+});
+syncBuiltin();
 const HIDDEN_KEY = "cvar.hidden", hiddenIds = () => { try { return JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"); } catch (e) { return []; } };
 if (!VISIT) { const h = hiddenIds(); BUILTIN = BUILTIN.filter((x) => x.grail || !h.includes(x.id)); }   // slabs you removed from your vault on this phone   // a friend's phone: their own slabs plus the grail slabs everyone can hold
 let VISITOR = null;
@@ -679,6 +682,7 @@ if (VISIT) try {
   VISITOR = await (async () => { try { const r = await fetch("social/" + VISIT + ".json", { cache: "no-cache" }); if (r.ok) return await r.json(); } catch (e) {} try { if (window.CVSocial) { await CVSocial.load(); const sc = await CVSocial.showcaseOf(VISIT); if (sc) return { code: VISIT, slabs: sc }; } } catch (e) {} return null; })(); if (!VISITOR) throw new Error("no vault");
   BUILTIN = VISITOR.slabs.map((x) => { const info = { ...(x.info || {}) }; if (x.story) info.story = [["“" + x.story.title + "”", x.story.text], ...(info.story || [])]; return { ...x, info, grail: false, builtin: true }; });
 } catch (e) { VISITOR = null; }
+if (VISITOR) syncBuiltin();   // a friend's slabs: pick up their comps too (the first pass ran before their vault had loaded)
 
 function toast(t) { const el = $("toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => (el.hidden = true), 2200); }
 
