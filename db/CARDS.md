@@ -6026,14 +6026,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2022 Pokémon Japanese Sword & Shield S-P Promo Lugia V #324 (Booster Box Bonus Pack)
 `lugia-v-sp-324-get-challenge-jp` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics
 
-- **PSA 10**: 76 sales, newest 2026-11-26 at $100
-- **PSA 9**: 36 sales, newest 2026-12-01 at $45
-- **PSA 8**: 2 sales, newest 2026-11-15 at $20
-- **PSA 6**: 1 sale, newest 2025-09-07 at $20
-- **CGC 10**: 1 sale, newest 2026-10-06 at $84
-- **CGC 9**: 2 sales, newest 2026-11-30 at $30
-- **Raw**: 1 sale, newest 2025-12-08 at $12
-- **CGC Pristine 10**: 1 sale, newest 2026-09-21 at $110
+- **PSA 10**: 64 sales, newest 2026-12-02 at $129
+- **PSA 9**: 22 sales, newest 2026-12-01 at $45
+- **PSA 8**: 6 sales, newest 2026-11-15 at $20
+- **PSA 7**: 2 sales, newest 2026-08-01 at $38
+- **PSA 6**: 2 sales, newest 2025-09-07 at $20
+- **PSA 5**: 1 sale, newest 2026-02-20 at $10
+- **CGC 10**: 8 sales, newest 2026-11-07 at $75
+- **CGC 9.5**: 1 sale, newest 2025-12-15 at $20
+- **CGC 9**: 4 sales, newest 2026-12-02 at $24
+- **CGC 8**: 2 sales, newest 2026-10-12 at $20
+- **CGC Pristine 10**: 8 sales, newest 2026-11-10 at $61
 
 ## 2023 Pokémon Crown Zenith Giratina VSTAR #GG69 Galarian Gallery
 `giratina-vstar-crown-zenith-gg69` · checked 2026-12-03 · eBay (3-year)
