@@ -397,6 +397,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .rbell { position: absolute; top: 10px; right: 10px; z-index: 5; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-size: 15px; cursor: pointer; }
 .row.meRow { background: #fff1f2 !important; }
 .acts.basefoot { justify-content: center; margin: 22px 0 8px; padding-top: 16px; border-top: 1px solid #ececee; }
+.rpeek .rnote { display: block; margin: -4px 0 2px; font: 600 12px Poppins, sans-serif; color: #9a9da3; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -1031,7 +1032,7 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
   const spots = new Map(), place = (a, x, y) => { a.style.left = x + "%"; a.style.top = y + "%"; spots.set(a, [x, y]); };
   const avs = people.map((p, i) => {
     const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = avatar(p.self ? { ...myProfile(), code: myProfile().code || "you" } : p, 44); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
-    a.addEventListener("click", (e) => { e.stopPropagation(); if (p.self) { setProfilePic(); return; } peek(p, a); });
+    a.addEventListener("click", (e) => { e.stopPropagation(); peek(p.self ? { ...myProfile(), ...p, code: myProfile().code || p.code, self: true } : p, a); });
     const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, isHouse ? [52, 30, 72, 44, 64][i % 5] : 33 + col * 17 + (rowN % 2) * 8, isHouse ? [47, 56, 58, 86, 84][i % 5] + Math.floor(i / 5) * 6 : 24 + rowN * 30 + (col % 2) * 12); floor.append(a); return { a, p };
   });
   const meAv = (avs.find((x) => x.p.self) || {}).a;
@@ -1075,8 +1076,18 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
     card.hidden = false; card.textContent = ""; const x = el("button", "rx", "✕"); x.type = "button"; x.addEventListener("click", () => (card.hidden = true));
     const top = el("div", "rpt"), tx = el("div"); tx.append(el("b", "", "@" + p.code), el("small", "", p.bio ? p.bio : (p.slabs || (p.thumbs || []).length || 0) + " slabs")); top.append(avatar(p, 40), tx, x); card.append(top);
     const acts = el("div", "rmenu"), btn = (ic, label, fn, off) => { const b = el("button", "rbtn"); b.type = "button"; b.append(el("span", "", ic), el("b", "", label)); if (off) { b.disabled = true; b.title = off; } b.addEventListener("click", fn); acts.append(b); };
+    if (p.self) {   // you: the same card everyone else sees when they tap you
+      card.insertBefore(el("small", "rnote", "This is what others see when they tap you"), card.children[1] || null);
+      btn("🗂", "My vault", () => (location.href = "index.html?go=vault&back=base"));
+      btn("📸", "My gallery", () => { card.hidden = true; openGallery(myProfile().code, true); });
+      if (p.ig) btn("📷", "@" + igHandle(p.ig), () => window.open("https://instagram.com/" + encodeURIComponent(igHandle(p.ig)), "_blank", "noopener"));
+      btn("✉️", "Message me", () => go("base/messages"));
+      btn("✏️", "Edit profile", () => go("me"));
+      card.append(acts); return;
+    }
     btn("🗂", "View vault", () => go("@" + p.code));
     btn("✉️", "Message", () => (canMessage(p) ? go("dm/" + p.code) : go("@" + p.code)));
+    btn("📸", "Gallery", () => { card.hidden = true; openGallery(p.code, false); });
     btn("🕺", "Dance together", () => { card.hidden = true; dance(a); });
     if (p.ig) btn("📷", "Instagram", () => window.open("https://instagram.com/" + encodeURIComponent(igHandle(p.ig)), "_blank", "noopener"));
     card.append(acts);
