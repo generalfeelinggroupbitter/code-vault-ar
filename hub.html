@@ -1266,6 +1266,7 @@ function renderMe(main) {
   { const pp = el("div", "ppic"), b = el("button", "ppbtn"); b.type = "button"; b.setAttribute("aria-label", "Change profile picture"); b.append(avatar({ ...me, code: me.code || "you" }, 84), el("span", "ppcam", "📷"));
     b.addEventListener("click", setProfilePic); pp.append(b, el("button", "piclink", me.pic || me.gpic ? "Change profile picture" : "Add a profile picture")); pp.lastChild.type = "button"; pp.lastChild.addEventListener("click", setProfilePic); main.append(pp); }
   main.append(el("h2", "", me.code ? "@" + me.code : "Pick your Code Name"));
+  if (me.ig) { const r = el("div", "acts"); r.style.justifyContent = "center"; r.append(igLink(me.ig)); main.append(r); }
   const f1 = el("label", "field"), w = el("div", "cnwrap"), cn = el("input"), hint = el("div", "hint");
   cn.value = me.code; cn.placeholder = "yourname"; cn.autocapitalize = "off"; cn.spellcheck = false; cn.maxLength = 20;
   w.append(el("i", "", "@"), cn); f1.append(el("span", "", "Code Name"), w, hint);
@@ -1273,15 +1274,15 @@ function renderMe(main) {
     const v = cn.value.toLowerCase().replace(/[^a-z0-9_]/g, ""); if (v !== cn.value) cn.value = v;
     if (!v) { hint.textContent = ""; return false; }
     if (v.length < 3) { hint.className = "hint bad"; hint.textContent = "At least 3 letters"; return false; }
+    if (v === me.code) { hint.className = "hint"; hint.textContent = ""; return true; }
     if (INDEX.some((p) => p.code === v)) { hint.className = "hint bad"; hint.textContent = "@" + v + " is taken"; return false; }
     hint.className = "hint ok"; hint.textContent = "✓ @" + v + " is free"; return true;
   };
-  if (me.code) { cn.readOnly = true; f1.hidden = true; }
-  else { cn.addEventListener("input", check); check(); }
+  cn.addEventListener("input", check); if (!me.code) check();   // you can change your Code Name any time, as long as it's free
 
   const f3 = el("label", "field"), bio = el("textarea"); bio.value = me.bio || ""; bio.placeholder = "What do you collect?"; bio.maxLength = 160; f3.append(el("span", "", "Bio"), bio);
   const fIg = el("label", "field"), igw = el("div", "cnwrap"), ig = el("input"); ig.value = me.ig || ""; ig.placeholder = "yourhandle"; ig.autocapitalize = "off"; ig.spellcheck = false; ig.maxLength = 40;
-  igw.append(el("i", "", "📷"), ig); fIg.append(el("span", "", "Instagram (optional)"), igw);
+  igw.append(el("i", "", "📷"), ig); fIg.append(el("span", "", "Instagram (optional)"), igw, el("div", "hint", "Shows as a button on your profile and when friends tap you in a room."));
   { const n = dmThreads().length, m = el("a", "big ghost wide", "✉︎ Messages" + (n ? " · " + n : "")); m.href = "#base/messages"; m.style.margin = "0 0 16px"; main.append(m); }
   { main.append(el("div", "sec", "📸 Your gallery")); const holder = el("div"); main.append(holder); galleryFor(me.code, true).then((items) => galleryStrip(holder, items, true)); }
   main.append(f1, f3, fIg);
@@ -1309,7 +1310,8 @@ function renderMe(main) {
   f5.append(seg2, picks); main.append(f5); drawPicks();
   const save = el("button", "big", "Save"); save.type = "button"; save.style.width = "100%";
   save.addEventListener("click", () => {
-    if (!me.code && cn.value && !check()) { toast("Pick another Code Name"); return; }
+    if (cn.value && !check()) { toast("Pick another Code Name"); return; }
+    if (!cn.value || cn.value.length < 3) { toast("Your Code Name needs at least 3 letters"); return; }
     store.set("me", { ...myProfile(), code: cn.value, display: cn.value, bio: bio.value.trim(), ig: igHandle(ig.value), visibility: vis, dm }); toast("Saved"); render();
   });
   main.append(save);
