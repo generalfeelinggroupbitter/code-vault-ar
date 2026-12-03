@@ -1068,7 +1068,7 @@ function codeKeys(inp, submit) {
   const open = () => {
     if (kb || !inp.isConnected) return; kb = el("div", "ckb"); inp.classList.add("on"); shift = !inp.value; layer = 0;
     pos = chars().length; const pv = el("div", "ckprev"), txt = el("div", "cktext"), done = el("button", "cksend", "Send"); done.type = "button";
-    done.addEventListener("pointerdown", (e) => { e.preventDefault(); e.stopPropagation(); if (inp.value.trim()) { submit(); pos = 0; } prev(); });
+    done.addEventListener("pointerdown", (e) => { e.preventDefault(); e.stopPropagation(); if (inp.value.trim()) { submit(); pos = 0; close(); } else prev(); });   // sent: the bar and keyboard drop away
     txt.addEventListener("pointerdown", (e) => { e.preventDefault(); e.stopPropagation(); const sp = e.target.closest("span[data-i]");
       if (sp) { const r = sp.getBoundingClientRect(); pos = +sp.dataset.i + (e.clientX > r.left + r.width / 2 ? 1 : 0); } else pos = chars().length; prev(); });
     pv.append(txt, done); const em = el("div", "ckemo"); EMO.forEach((x) => em.append(key(x, "emo", () => put(x))));
