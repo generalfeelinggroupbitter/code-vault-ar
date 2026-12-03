@@ -12,5 +12,6 @@
  "011_checking_not_no_comps.py": "ab6517f0d5b6e81a1a18a78fe1d253802126c3b3ad2ebb42adada867bfbc4076",
  "012_delete_slab.py": "73ed2608e5181565b7526f8b1906b793e9eddd6f0d88188d13eadfbb93a3b89d",
  "013_market_rule.py": "aac9defc58410a63ba83c8a2ed83cedfcce9328257eb747eeb278ee23c825515",
- "014_pokeball_wheel.py": "ee00c39fd384e858981d22dbdefd42d7dbc08708752bf7e1482adb7bbf4b1f9e"
+ "014_pokeball_wheel.py": "ee00c39fd384e858981d22dbdefd42d7dbc08708752bf7e1482adb7bbf4b1f9e",
+ "015_market_top_only_and_newest_first.py": "65dfbae3ac040e6fb2bb91a6e0d8554c81b9f5ad87524f45efeae2c07f312042"
 }

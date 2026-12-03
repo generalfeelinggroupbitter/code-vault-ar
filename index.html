@@ -2215,11 +2215,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
     else if (used.length > 1) { tile("low", money(Math.min(...used.map((q) => q.usd)))); tile("high", money(Math.max(...used.map((q) => q.usd)))); }
     const pop = (data.pop || []).find(([g]) => g.toLowerCase() === me); if (pop) tile("pop", String(pop[1]));
     if (tiles.children.length) body.append(tiles);
-    const by = {}; [...mineS, ...others].forEach((q) => { const k = shortG(q.g); (by[k] = by[k] || []).push(q); });
-    const tms = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(), ladder = Object.entries(by).map(([g, arr]) => { const u = arr.filter((q) => !(tms(arr[0].d) - tms(q.d) > 365 * 864e5)).slice(0, 5), full = String(arr[0].g), gm = window.CVMarket && window.CVMarket.of({ grader: full.split(" ")[0], grade: full.split(" ").slice(1).join(" "), sales: data.sales }); return { g, usd: gm && gm.v ? gm.v : u.reduce((t, q) => t + q.usd, 0) / u.length, me: g === myG }; }).sort((p, q) => (gnum(q.g) || 0) - (gnum(p.g) || 0) || q.usd - p.usd);
-    if (ladder.length > 1) { body.append(el("div", "v2sh", "By grade")); const max = Math.max(...ladder.map((r) => r.usd), 1);
-      if (mk && mk.v) { const m = ladder.find((r) => r.me); if (m) m.usd = mk.v; else { ladder.push({ g: myG, usd: mk.v, me: true }); ladder.sort((p, q) => (gnum(q.g) || 0) - (gnum(p.g) || 0) || q.usd - p.usd); } }
-      ladder.forEach((r) => { const row = el("div", "v2row slim" + (r.me ? " me" : "")), mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(4, Math.round(r.usd / max * 100)) + "%"; tr.append(fill); mid.append(tr); row.append(el("span", "v2g", r.g), mid, el("b", "", money(r.usd))); body.append(row); }); }
+    // no "By grade" list: the Market tab is just the price, the vendor price and its tiles (owner, 4 Dec 2026)
     if (!sales.length && (data.links || []).length) { body.append(el("div", "v2sh", "Check the platforms")); (data.links || []).forEach(([t, u]) => { const a2 = el("a", "v2btn ghost"); a2.href = u; a2.target = "_blank"; a2.rel = "noopener"; a2.textContent = t + " ↗"; body.append(a2); }); }
     if (data.addCert) { const b2 = el("button", "v2btn", "＋ Add to my vault"); b2.type = "button"; b2.addEventListener("click", () => openAdd(data.addCert === "-" ? "" : data.addCert, data.addName)); body.append(b2); }
   } else if (view === "sales") {

@@ -26,6 +26,8 @@ If any check fails, nothing is released.
   3. nothing nearby either: the grade's older sales, shown as an estimate.
   Sold prices only. No page may work out its own market price.
 - **Vendor price.** The Market tab has a vendor switch that shows a client 70, 75, 80, 85, 90 or 95% of the market.
+- **Market tab, top only (4 Dec 2026, check 015).** The price, the vendor price and the tiles; no "By grade" list. Same in display, AR, vault and Scan & Check.
+- **Newest first (4 Dec 2026, check 015).** After a slab is added, the display opens on it.
 - **Sales tab.** A pop report by grader and grade, then recent transactions; tapping a grade lists that grade's sales.
 
 ## The world every check runs in
