@@ -734,7 +734,7 @@ body.noinfo #info { display: none !important; }
 #ballBtn { transform: scale(.92) !important; transform-origin: 50% 50% !important; }
 
 .tb { position: relative; }
-.ownbox { display: flex; gap: 8px; margin-top: 14px; } .ownbox span { font: 600 12px Poppins, sans-serif; color: #8a8f96; }
+.ownbox { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; } .ownbox .ownpaste { flex-basis: 100%; padding: 12px 16px !important; background: #e80012 !important; } .ownbox span { font: 600 12px Poppins, sans-serif; color: #8a8f96; }
 .ownbox input { flex: 1; min-width: 0; border: 1px solid #e3e4e8; border-radius: 99px; padding: 9px 14px; font: 600 16px Poppins, sans-serif; background: #fff; color: #111; }
 .ownbox button { flex: none; border: 0; border-radius: 99px; padding: 0 16px; background: #111; color: #fff; font: 800 13px Poppins, sans-serif; }
 .scanleft { position: absolute; top: -6px; right: 50%; transform: translateX(150%); min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px; background: #e80012; color: #fff; font: 800 10px/16px Poppins, sans-serif; font-style: normal; text-align: center; box-shadow: 0 0 0 2px #fff; }
@@ -3501,12 +3501,17 @@ function renderSettings() {
     box.append(title("Account"), acct, del);
     const own = localStorage.getItem("cv.owner") === "1", oc = document.createElement("div"); oc.className = "ownbox";   // the owner's private code: unlocks the app's slabs and unlimited scans on this phone
     if (own) oc.innerHTML = '<span>✓ Owner phone · unlimited scans</span>';
-    else { oc.innerHTML = '<input type="text" placeholder="Owner code" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button">Unlock</button>';
-      oc.querySelector("button").addEventListener("click", async () => {
-        const v = oc.querySelector("input").value.trim(); if (!v) return;
+    else { oc.innerHTML = '<button type="button" class="ownpaste">📋 Paste owner code</button><input type="text" placeholder="or type it" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" class="owngo">Unlock</button>';
+      const tryCode = async (v) => {
+        v = String(v || "").trim(); if (!v) return;
         const h = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(v)))).map((x) => x.toString(16).padStart(2, "0")).join("");
         if (h === OWNER_HASH) { localStorage.setItem("cv.owner", "1"); location.reload(); } else { oc.querySelector("input").value = ""; oc.querySelector("input").placeholder = "That code isn't right"; }
-      }); }
+      };
+      oc.querySelector(".ownpaste").addEventListener("click", async () => {   // copy the code anywhere, then one tap here: no typing
+        try { await tryCode(await navigator.clipboard.readText()); } catch (e) { oc.querySelector("input").placeholder = "Couldn't paste. Type it instead"; }
+      });
+      oc.querySelector(".owngo").addEventListener("click", () => tryCode(oc.querySelector("input").value));
+      oc.querySelector("input").addEventListener("keydown", (e) => { if (e.key === "Enter") tryCode(oc.querySelector("input").value); }); }
     box.append(oc);
   }
 }
