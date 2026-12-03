@@ -751,11 +751,13 @@ body.noinfo #info { display: none !important; }
 .info.v2 .v2meta, .cvd.v2 .v2meta { white-space: normal !important; }
 .info.v2 .bd > .v2meta, .cvd.v2 .bd > .v2meta { text-align: center; font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap !important; }
 .info.v2 .v2none, .cvd.v2 .v2none { text-align: center; padding: 10px 0 4px; }
+
+.brand h1, :root[data-scene="white"] .brand h1, :root[data-scene="black"] .brand h1 { font: 900 36px/1 "Poppins", sans-serif !important; letter-spacing: -.04em !important; color: #e80012 !important; -webkit-text-fill-color: #e80012 !important; background: none !important; }
 </style>
 
 <header class="top">
   <div class="brand"><a class="home-btn" href="./?home=1" aria-label="AR and Scan &amp; Check">←</a>
-    <h1>Code <span>Vault</span></h1>
+    <h1>code</h1>
   </div>
   <button class="btn primary" id="addBtn" type="button" hidden>+ Add slab</button>
   <div class="topacts"><button class="addtop" id="addTop" type="button" aria-label="Add a slab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -2208,7 +2210,7 @@ applyLook({ ...window.__cvLook.get(), spin: 0.5 });   // after SPIN_SPEED exists
 $("spinBtn").setAttribute("aria-pressed", String(autoSpin));
 $("spinBtn").addEventListener("click", () => { autoSpin = !autoSpin; $("spinBtn").setAttribute("aria-pressed", String(autoSpin)); });
 $("flipBtn").addEventListener("click", () => { flipTo = (Math.round(angle / Math.PI) + 1) * Math.PI; spinVel = 0; });
-const ZW = 0.8, ZZ = 1.2;   // ZW = opening view, ZZ = close-up
+const ZW = 0.9, ZZ = 1.25;   // ZW = opening view, ZZ = close-up
 function setZoom(z, save = true) {
   zoom = Math.max(0.35, Math.min(1.4, z));   // pinch out to 0.35, in to 1.4
   $("zoomBtn").setAttribute("aria-pressed", String(zoom > (ZW + ZZ) / 2));
@@ -2342,7 +2344,7 @@ function placeCamera() {
   const sideEl = narrow() ? null : !panel.hidden ? panel : null, panelOpen = !!sideEl;
   const usableW = sideEl ? Math.max(200, viewW - sideEl.offsetWidth - 24) : viewW;
   const info = $("info"), topIn = !info.hidden ? info.offsetHeight + (narrow() ? 22 : 30) : 0, botIn = $("dock") ? 0 : 0;
-  const dockH = 150, usableH = Math.max(120, viewH - topIn - dockH), a = usableW / usableH, hs = viewH / usableH;
+  const dockH = 132, usableH = Math.max(120, viewH - topIn - dockH), a = usableW / usableH, hs = viewH / usableH;
   const fit = (hh, ww) => Math.max(hh * hs / (2 * t), ww * hs / (2 * t * a) / hs * hs);
   const dCase = fit(5.9, 5.6), dClose = fit(SLAB_H * 1.08, SLAB_H * 0.62);
   const D = dCase + (dClose - dCase) * zoomNow;
