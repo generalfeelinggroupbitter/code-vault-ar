@@ -53,10 +53,10 @@
    "v": "Alt (buy now)"
   },
   {
-   "d": "2026-10-04",
+   "d": "2026-10-05",
    "g": "PSA 5",
-   "usd": 62.0,
-   "v": "Alt (auction)"
+   "usd": 62.4,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-09-29",
@@ -101,6 +101,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-03-03",
+   "g": "PSA 8",
+   "usd": 175,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-03-02",
    "g": "CGC 8.5",
    "usd": 66.0,
@@ -119,10 +125,28 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-07-07",
+   "g": "PSA 9",
+   "usd": 74.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-07-07",
+   "g": "PSA 9",
+   "usd": 88.8,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2025-07-04",
    "g": "PSA 9",
    "usd": 149.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-19",
+   "g": "PSA 9",
+   "usd": 55.2,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2025-04-04",
@@ -131,23 +155,73 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2025-02-10",
+   "g": "PSA 8",
+   "usd": 50.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-02-10",
+   "g": "PSA 9",
+   "usd": 74.4,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2024-11-27",
    "g": "PSA 9",
    "usd": 150.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-07",
+   "g": "PSA 8",
+   "usd": 51.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-09-30",
+   "g": "PSA 10",
+   "usd": 720,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-07-23",
+   "g": "PSA 10",
+   "usd": 1470,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-06-17",
+   "g": "PSA 8",
+   "usd": 64.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-06-03",
+   "g": "PSA 8",
+   "usd": 40.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-01-08",
+   "g": "PSA 8",
+   "usd": 96,
+   "v": "Fanatics (auction)"
   }
  ],
  "noSales": [],
  "sources": [
   "Alt",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Fanatics"
  ],
  "searched": [
   "Heritage",
   "Alt",
   "Goldin",
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "asOf": "2026-12-03",
  "why": "set"

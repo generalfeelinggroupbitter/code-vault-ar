@@ -71,10 +71,10 @@
    "v": "Alt (auction)"
   },
   {
-   "d": "2026-10-04",
+   "d": "2026-10-05",
    "g": "PSA 5",
-   "usd": 84.0,
-   "v": "Alt (auction)"
+   "usd": 84,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-10-01",
@@ -89,6 +89,12 @@
    "v": "Alt (buy now)"
   },
   {
+   "d": "2026-08-20",
+   "g": "PSA 5",
+   "usd": 105,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-07-13",
    "g": "PSA 10",
    "usd": 2999.99,
@@ -101,10 +107,22 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-04-06",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-03-29",
    "g": "PSA 9",
    "usd": 300.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "PSA 9",
+   "usd": 160,
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2025-11-25",
@@ -119,6 +137,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-08-18",
+   "g": "PSA 9",
+   "usd": 96,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2025-04-18",
    "g": "Signed · PSA 9",
    "usd": 122.0,
@@ -129,19 +153,63 @@
    "g": "PSA 8",
    "usd": 35.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-13",
+   "g": "PSA 8",
+   "usd": 58.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-12-09",
+   "g": "PSA 10",
+   "usd": 552,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-06-17",
+   "g": "PSA 9",
+   "usd": 110.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-05-06",
+   "g": "PSA 7",
+   "usd": 19.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-03-04",
+   "g": "PSA 9",
+   "usd": 234,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-01-08",
+   "g": "PSA 8",
+   "usd": 33.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-12-11",
+   "g": "CGC 7.5",
+   "usd": 14.4,
+   "v": "Fanatics (auction)"
   }
  ],
  "noSales": [],
  "sources": [
   "Alt",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Fanatics"
  ],
  "searched": [
   "Heritage",
   "Alt",
   "Goldin",
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "asOf": "2026-12-03",
  "why": "set"
