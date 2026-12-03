@@ -308,6 +308,9 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .rtitle { font: 900 20px/1.2 Poppins, sans-serif; letter-spacing: -.01em; margin: 2px 0 8px; } .rhead .rtitle { margin: 0; }
 .featbtn { border: 0; border-radius: 99px; background: var(--soft); padding: 8px 12px; font: 700 12.5px Poppins, sans-serif; color: var(--ink); cursor: pointer; white-space: nowrap; }
 .room .rfeat { position: absolute; left: 51.4%; top: 65.7%; width: 13%; aspect-ratio: .62; transform: translate(-50%, -50%); border-radius: 8px; background: #fff center / cover no-repeat; box-shadow: 0 0 0 3px #fff, 0 8px 18px rgba(0,0,0,.25); z-index: 0; pointer-events: none; }
+.shead { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; margin: 26px 0 12px; padding-top: 18px; border-top: 1px solid #ececee; }
+.shead h2 { font: 900 20px/1.2 Poppins, sans-serif; letter-spacing: -.01em; margin: 0; } .shead small { font: 600 12.5px Poppins, sans-serif; color: var(--muted); }
+.room + .rhint, .room ~ .rhint { margin: 10px 2px 0; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -812,10 +815,35 @@ function renderRoom(main, id) {   // a base's own room
   const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => go("b/" + id));
   const t = el("div", "tx"); t.append(el("b", "", b.name), el("small", "", (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[1] + " " + (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[2] + " base · tap someone")); head.append(back, tile(b, 40), t); main.append(head);
   const me = myProfile(), inBase = isMember(b);
-  const people = [...new Set([...(b.members || []), ...(inBase && me.code ? [me.code] : [])])].map((c) => (c === me.code ? meInRoom() : INDEX.find((p) => p.code === c))).filter(Boolean);
+  const people = [...new Set([...(inBase && me.code ? [me.code] : []), ...(b.members || []).filter(isOnline)])].map((c) => (c === me.code ? meInRoom() : INDEX.find((p) => p.code === c))).filter(Boolean);
+  const nOn = people.filter((p) => !p.self).length; const key = (b.members || []).filter(isOnline).join(","); onlineSub = [() => { if (route === "b/" + id + "/room" && (b.members || []).filter(isOnline).join(",") !== key) render(); }]; goOnline();
   if (canEditBase(b)) gymPicker(main, baseGym(b), render, (v) => store.set("bgym." + b.id, v));
   roomView(main, people, !!inBase, undefined, baseGym(b));
+  main.append(el("div", "rhint", nOn ? nOn + " online now" : "No one else from this base is online right now."));
 }
+/* Who's online: a live Supabase presence channel. Signed-in people join it while Code is open */
+const ONLINE = new Set(); let onlineWS = null, onlineSub = [];
+function onOnline(fn) { onlineSub.push(fn); }
+function goOnline() {
+  const SB = window.CV_SUPABASE, me = myProfile(); let a = null; try { a = JSON.parse(localStorage.getItem("cv.auth") || "null"); } catch (e) {}
+  if (!SB || !a || !me.code || onlineWS) return;
+  let ref = 0; const topic = "realtime:code-online", send = (m) => { try { onlineWS.send(JSON.stringify({ ...m, ref: String(++ref) })); } catch (e) {} };
+  const ws = onlineWS = new WebSocket(SB.url.replace(/^http/, "ws") + "/realtime/v1/websocket?apikey=" + encodeURIComponent(SB.key) + "&vsn=1.0.0");
+  const tell = () => onlineSub.forEach((f) => { try { f(); } catch (e) {} });
+  let beat = null;
+  ws.onopen = () => {
+    send({ topic, event: "phx_join", join_ref: "1", payload: { config: { presence: { key: me.code }, broadcast: { self: false } }, access_token: a.access_token } });
+    beat = setInterval(() => send({ topic: "phoenix", event: "heartbeat", payload: {} }), 25000);
+  };
+  ws.onmessage = (e) => {
+    let m; try { m = JSON.parse(e.data); } catch (x) { return; }
+    if (m.event === "phx_reply" && m.payload && m.payload.status === "ok" && m.ref === "1") send({ topic, event: "presence", join_ref: "1", payload: { type: "presence", event: "track", payload: { code: me.code, at: Date.now() } } });
+    if (m.event === "presence_state") { ONLINE.clear(); Object.keys(m.payload || {}).forEach((k) => ONLINE.add(k)); tell(); }
+    if (m.event === "presence_diff") { Object.keys((m.payload || {}).joins || {}).forEach((k) => ONLINE.add(k)); Object.keys((m.payload || {}).leaves || {}).forEach((k) => ONLINE.delete(k)); tell(); }
+  };
+  ws.onclose = () => { clearInterval(beat); onlineWS = null; setTimeout(goOnline, 5000); };
+}
+const isOnline = (code) => ONLINE.has(code);
 function renderHomeRoom(main, host) {   // Code Base home: your room (friends come over), then your bases
   const me = myProfile(), visiting = host && host !== me.code ? INDEX.find((p) => p.code === host) : null;
   if (visiting) {
@@ -826,10 +854,12 @@ function renderHomeRoom(main, host) {   // Code Base home: your room (friends co
   subTabs(main, "base");
   const fb = el("button", "featbtn", me.pic ? "⭐ Change featured slab" : "⭐ Feature a slab"); fb.type = "button"; fb.addEventListener("click", () => setMyPhoto());
   const head = el("div", "rhead"); head.append(el("div", "rtitle", "Your room"), fb); main.append(head);
-  const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
-  const visitors = crew.length ? [] : INDEX.filter((p) => p.visibility === "public").slice(0, 3).map((p) => ({ ...p, visitor: true }));
-  roomView(main, [meInRoom(), ...crew, ...visitors], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.pic || "");
-  main.append(el("div", "sec", "Your bases")); basesBody(main);
+  const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), on = crew.filter((p) => isOnline(p.code));
+  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.pic || "");
+  main.append(el("div", "rhint", on.length ? on.length + (on.length === 1 ? " friend" : " friends") + " online now" : crew.length ? "None of your crew are online right now. They'll pop in here when they open Code." : "Add friends in Crew. When they're online, they'll hang out here."));
+  const sh = el("div", "shead"), st = el("div"); st.append(el("h2", "", "Your bases"), el("small", "", "The clubs you're in. Tap one to hang out."));
+  const dv = el("button", "featbtn", "Discover"); dv.type = "button"; dv.addEventListener("click", () => go("base/discover")); sh.append(st, dv); main.append(sh); basesBody(main);
+  const key = myCrew().filter(isOnline).join(","); onlineSub = [() => { if (route === "base" && myCrew().filter(isOnline).join(",") !== key) render(); }]; goOnline();
 }
 function roomView(main, people, canWalk, wallSlabs, gym, featured) {
   const isHouse = gym === "house", G = isHouse ? houseTex() : gymTex(gym || myGym()), room = el("div", "room gymroom" + (isHouse ? " house" : "")), floor = el("div", "rfloor");
