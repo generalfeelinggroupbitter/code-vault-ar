@@ -307,7 +307,7 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .rhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 4px 0 8px; }
 .rtitle { font: 900 20px/1.2 Poppins, sans-serif; letter-spacing: -.01em; margin: 2px 0 8px; } .rhead .rtitle { margin: 0; }
 .featbtn { border: 0; border-radius: 99px; background: var(--soft); padding: 8px 12px; font: 700 12.5px Poppins, sans-serif; color: var(--ink); cursor: pointer; white-space: nowrap; }
-.room .scene { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.room .scene { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; } .room .scene .hot { pointer-events: all; cursor: pointer; }
 .room .rfeat { position: absolute; left: 51.4%; top: 65.7%; width: 13%; aspect-ratio: .62; transform: translate(-50%, -50%); border-radius: 8px; background: #fff center / cover no-repeat; box-shadow: 0 0 0 3px #fff, 0 8px 18px rgba(0,0,0,.25); z-index: 0; pointer-events: none; }
 .shead { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; margin: 26px 0 12px; padding-top: 18px; border-top: 1px solid #ececee; }
 .shead h2 { font: 900 20px/1.2 Poppins, sans-serif; letter-spacing: -.01em; margin: 0; } .shead small { font: 600 12.5px Poppins, sans-serif; color: var(--muted); }
@@ -851,23 +851,25 @@ function renderHomeRoom(main, host) {   // Code Base home: your room (friends co
   if (visiting) {
     const back = el("button", "back", "← Your room"); back.type = "button"; back.addEventListener("click", () => go("base")); main.append(back);
     main.append(el("div", "rtitle", "@" + visiting.code + "'s room"));
-    roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house", canSee(visiting) ? (visiting.thumbs || [])[0] : ""); return;
+    roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house", canSee(visiting) ? (visiting.thumbs || [])[0] : "", { frame: canSee(visiting) ? "case.html?vault=" + encodeURIComponent(visiting.code) : "#@" + visiting.code, shelf: "#@" + visiting.code }); return;
   }
   subTabs(main, "base");
   const fb = el("button", "featbtn", me.pic ? "⭐ Change featured slab" : "⭐ Feature a slab"); fb.type = "button"; fb.addEventListener("click", () => setMyPhoto());
   const head = el("div", "rhead"); head.append(el("div", "rtitle", "Your room"), fb); main.append(head);
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), on = crew.filter((p) => isOnline(p.code));
-  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.pic || "");
+  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.pic || "", { frame: "case.html" + (me.featureId ? "?show=" + encodeURIComponent(me.featureId) : ""), shelf: "index.html?go=vault" });
   main.append(el("div", "rhint", on.length ? on.length + (on.length === 1 ? " friend" : " friends") + " online now" : crew.length ? "None of your crew are online right now. They'll pop in here when they open Code." : "Add friends in Crew. When they're online, they'll hang out here."));
   const key = myCrew().filter(isOnline).join(","); onlineSub = [() => { if (route === "base" && myCrew().filter(isOnline).join(",") !== key) render(); }]; goOnline();
 }
-function roomView(main, people, canWalk, wallSlabs, gym, featured) {
+function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
   const isHouse = gym === "house", G = isHouse ? houseTex() : gymTex(gym || myGym()), room = el("div", "room gymroom" + (isHouse ? " house" : "")), floor = el("div", "rfloor");
   floor.style.backgroundImage = `url("${G.url}")`; room.append(floor); main.append(room);
   if (isHouse) {
     const esc2 = (u) => String(u).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
     const pic = featured ? `<clipPath id="pf"><rect x="62" y="14" width="40" height="54" rx="4"/></clipPath><image href="${esc2(featured)}" x="62" y="14" width="40" height="54" preserveAspectRatio="xMidYMid slice" clip-path="url(#pf)"/>` : G.star;
-    floor.style.backgroundImage = "none"; floor.insertAdjacentHTML("afterbegin", `<svg class="scene" viewBox="0 0 360 420" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${G.body.replace("__POSTER__", pic)}</svg>`);
+    const hot = links ? `<rect class="hot" data-to="${esc2(links.frame)}" x="54" y="6" width="56" height="70" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.shelf)}" x="246" y="18" width="98" height="60" rx="10" fill="transparent"/>` : "";
+    floor.style.backgroundImage = "none"; floor.insertAdjacentHTML("afterbegin", `<svg class="scene" viewBox="0 0 360 420" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${G.body.replace("__POSTER__", pic)}${hot}</svg>`);
+    floor.querySelectorAll(".hot").forEach((h) => h.addEventListener("click", (e) => { e.stopPropagation(); const to = h.getAttribute("data-to"); if (to.startsWith("#")) go(to.slice(1)); else location.href = to; }));
   }
   const gid = gym || myGym(), gm = GYMS.find((g) => g[0] === gid);
   if (!isHouse && gm) {

@@ -3332,7 +3332,8 @@ async function connect() {
         userSlabs.push({ id: "app-" + x.id, builtin: true, kind: "scan", name: x.name || "My slab", grader: i.grader || "", grade: i.grade || "", cert: x.cert || "", label: [x.name || "My slab"], set: "",
           frontUrl: x.front ? URL.createObjectURL(x.front) : "", backUrl: x.back ? URL.createObjectURL(x.back) : "", holo: { front: appHolo(null), back: appHolo(null) }, pop: null }); });
     } catch (e) {}
-    if (!window.__visitor) try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}   // the order you set in the vault
+    if (!window.__visitor) try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}
+    try { const sh = new URLSearchParams(location.search).get("show"); if (sh && !window.__visitor) { const k = userSlabs.findIndex((x) => String(x.id).replace(/^app-/, "") === sh); if (k > 0) userSlabs.unshift(userSlabs.splice(k, 1)[0]); } } catch (e) {}   // from your room: open on your featured slab   // the order you set in the vault
     cvFor = null; setStatus(userSlabs.length + " slabs from " + (window.__visitor ? "@" + window.__visitor.code + "'s vault" : "your vault"));
   } catch (e) { setStatus("Couldn't load your vault. Check your connection."); }
   renderShelf(); showFirst(); dbSync();
