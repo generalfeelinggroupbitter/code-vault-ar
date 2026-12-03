@@ -440,5 +440,11 @@
   "Fanatics",
   "Goldin",
   "Heritage"
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(P_Promo_14)",
+  "why": "Japanese 014/P promo (Starter Triple Get Campaign) is a Cosmos holofoil P promo card."
+ }
 }
