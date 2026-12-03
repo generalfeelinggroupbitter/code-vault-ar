@@ -1,0 +1,344 @@
+{
+ "id": "scyther-japanese-jungle-123-holo",
+ "name": "1997 Pokémon Japanese Jungle Scyther #123 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SCYTHER",
+  "JAPANESE",
+  "JUNGLE",
+  "HOLO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 54.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 588.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 6.5",
+   "usd": 18.0,
+   "v": "Fanatics Collect (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 6",
+   "usd": 16.0,
+   "v": "Fanatics Collect (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 2.5",
+   "usd": 16.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 7",
+   "usd": 33.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 644.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 501.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 8",
+   "usd": 62.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "CGC 7",
+   "usd": 34.0,
+   "v": "eBay (best offer, via Alt)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC 5.5",
+   "usd": 20.0,
+   "v": "Fanatics Collect (best offer, via Alt)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 6.5",
+   "usd": 18.0,
+   "v": "Fanatics Collect (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 10",
+   "usd": 186.0,
+   "v": "Fanatics Collect (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 8",
+   "usd": 52.0,
+   "v": "eBay (auction, 9 bids)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "CGC 8.5",
+   "usd": 40.0,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 8",
+   "usd": 60.0,
+   "v": "eBay (best offer, via Alt)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 120.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 1",
+   "usd": 100.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 708.0,
+   "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 650.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 119.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 119.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 6",
+   "usd": 26.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 840.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 8",
+   "usd": 80.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 820.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 800.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 779.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-04",
+   "g": "PSA 9",
+   "usd": 89.0,
+   "v": "Goldin (auction, 6 bids)"
+  },
+  {
+   "d": "2026-06-25",
+   "g": "PSA 10",
+   "usd": 738.1,
+   "v": "eBay (auction, 55 bids)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 10",
+   "usd": 800.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-07",
+   "g": "PSA 10",
+   "usd": 149.0,
+   "v": "Goldin (auction, 12 bids)"
+  },
+  {
+   "d": "2025-01-03",
+   "g": "PSA 10",
+   "usd": 146.0,
+   "v": "Goldin (auction, 14 bids)"
+  },
+  {
+   "d": "2024-05-17",
+   "g": "PSA 8",
+   "usd": 22.0,
+   "v": "Goldin (auction, 5 bids)"
+  },
+  {
+   "d": "2024-03-20",
+   "g": "PSA 10",
+   "usd": 129.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-02-23",
+   "g": "PSA 9",
+   "usd": 29.0,
+   "v": "Goldin (auction, 7 bids)"
+  },
+  {
+   "d": "2023-12-29",
+   "g": "PSA 9",
+   "usd": 33.0,
+   "v": "Goldin (auction, 7 bids)"
+  },
+  {
+   "d": "2023-07-28",
+   "g": "PSA 1",
+   "usd": 13.0,
+   "v": "Goldin (auction, 4 bids)"
+  },
+  {
+   "d": "2023-07-28",
+   "g": "PSA 6",
+   "usd": 6.0,
+   "v": "Goldin (auction, 1 bid)"
+  },
+  {
+   "d": "2023-06-30",
+   "g": "PSA 8",
+   "usd": 16.0,
+   "v": "Goldin (auction, 4 bids)"
+  },
+  {
+   "d": "2023-06-16",
+   "g": "PSA 2",
+   "usd": 8.0,
+   "v": "Goldin (auction, 2 bids)"
+  },
+  {
+   "d": "2023-06-09",
+   "g": "PSA 5",
+   "usd": 16.0,
+   "v": "Goldin (auction, 5 bids)"
+  },
+  {
+   "d": "2023-05-05",
+   "g": "PSA 7",
+   "usd": 23.0,
+   "v": "Goldin (auction, 8 bids)"
+  },
+  {
+   "d": "2023-04-28",
+   "g": "PSA 5",
+   "usd": 18.0,
+   "v": "Goldin (auction, 6 bids)"
+  },
+  {
+   "d": "2023-04-14",
+   "g": "PSA 8",
+   "usd": 18.0,
+   "v": "Goldin (auction, 5 bids)"
+  },
+  {
+   "d": "2023-02-17",
+   "g": "PSA 8",
+   "usd": 32.0,
+   "v": "Goldin (auction, 11 bids)"
+  },
+  {
+   "d": "2023-02-10",
+   "g": "PSA 5",
+   "usd": 8.0,
+   "v": "Goldin (auction, 2 bids)"
+  }
+ ],
+ "noSales": [
+  "PSA 3",
+  "PSA 4",
+  "Raw"
+ ],
+ "note": "Japanese Jungle (1997) holo. No 1st Edition exists for this set; the English Jungle cards are different cards. Swirl copies are the same card and sell for more.",
+ "sources": [
+  "eBay (3-year)",
+  "Goldin",
+  "Heritage",
+  "Fanatics Collect",
+  "Alt"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

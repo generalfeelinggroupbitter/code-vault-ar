@@ -1,0 +1,68 @@
+{
+ "id": "seaking-japanese-jungle-119",
+ "name": "1997 Pokémon Japanese Jungle Seaking #119",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "SEAKING",
+  "JAPANESE",
+  "JUNGLE"
+ ],
+ "not": [
+  "HOLO",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "TEST PRINTS",
+  "NO SYMBOL",
+  "PROMO",
+  "CD PROMO",
+  "SHEET",
+  "ERROR"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 200.0,
+   "v": "eBay (best offer, via Alt)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 96.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 7",
+   "usd": 27.6,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-09-29",
+   "g": "PSA 7",
+   "usd": 6.0,
+   "v": "Goldin (auction, 1 bid)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Jungle (1997), non-holo. The English Jungle card is a different card.",
+ "sources": [
+  "Goldin",
+  "Fanatics Collect",
+  "Alt"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

@@ -142,8 +142,10 @@
    "set": "Japanese Jungle",
    "year": 1997,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-03",
+   "cards": 40
   },
   {
    "set": "Japanese Mystery of the Fossils",
