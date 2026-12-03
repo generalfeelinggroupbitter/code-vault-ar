@@ -3383,7 +3383,7 @@ async function dbSync() {
 async function connect() {
   SAMPLE.hidden = true;   // the app's own copy of the Dark Charizard is used instead
   try {
-    const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");   // Codebase / Code Red: someone else's case
+    const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_.]/g, "");   // Codebase / Code Red: someone else's case
     const visitor = VISIT ? await (async () => { try { const r = await fetch("social/" + VISIT + ".json", { cache: "no-cache" }); if (r.ok) return await r.json(); } catch (e) {} try { if (window.CVSocial) { await CVSocial.load(); const sc = await CVSocial.showcaseOf(VISIT); if (sc) return { code: VISIT, slabs: sc }; } } catch (e) {} return null; })() : null;   // a friend's shared vault
     const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
     const HID = (() => { try { return JSON.parse(localStorage.getItem("cvar.hidden") || "[]"); } catch (e) { return []; } })();
@@ -3406,7 +3406,7 @@ async function connect() {
           frontUrl: x.front ? URL.createObjectURL(x.front) : "", backUrl: x.back ? URL.createObjectURL(x.back) : "", holo: { front: appHolo(null), back: appHolo(null) }, pop: null }); });
     } catch (e) {}
     if (!window.__visitor) try { const o = JSON.parse(localStorage.getItem("cvar.order.mine") || "[]"), at = (s) => { const i = o.indexOf(s.id.replace(/^app-/, "")); return i < 0 ? 1e6 : i; }; userSlabs.sort((a, b) => at(a) - at(b)); } catch (e) {}
-    try { const sh = new URLSearchParams(location.search).get("show"); if (sh && !window.__visitor) { const k = userSlabs.findIndex((x) => String(x.id).replace(/^app-/, "") === sh); if (k > 0) userSlabs.unshift(userSlabs.splice(k, 1)[0]); } } catch (e) {}   // from your room: open on your featured slab   // the order you set in the vault
+    try { const sh = new URLSearchParams(location.search).get("show"); if (sh) { const k = userSlabs.findIndex((x) => String(x.id).replace(/^app-/, "") === sh); if (k > 0) userSlabs.unshift(userSlabs.splice(k, 1)[0]); } } catch (e) {}   // from your room: open on your featured slab   // the order you set in the vault
     cvFor = null; setStatus(userSlabs.length + " slabs from " + (window.__visitor ? "@" + window.__visitor.code + "'s vault" : "your vault"));
   } catch (e) { setStatus("Couldn't load your vault. Check your connection."); }
   renderShelf(); showFirst(); dbSync();
@@ -3423,7 +3423,7 @@ connect();
 /* ===== Main screen: Log in / Sign up, Hold your slab, Add, tab bar and Vault settings ===== */
 (() => {
 const $ = (id) => document.getElementById(id);
-const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
+const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_.]/g, "");
 if (VISIT) document.body.classList.add("visiting");
 // Hold your slab: the slab in front of you, on your hand
 $("holdTop").addEventListener("click", (e) => {
@@ -3685,7 +3685,7 @@ function onboard(step) {
     body.append(wrap); next.textContent = "Next"; next.disabled = true; body.append(next);
     const code = $("gCode"), hint = $("gHint");
     const check = () => {
-      const v = code.value.toLowerCase().replace(/[^a-z0-9_]/g, ""); if (v !== code.value) code.value = v;
+      const v = code.value.toLowerCase().replace(/[^a-z0-9_.]/g, ""); if (v !== code.value) code.value = v;
       let ok = false;
       if (!v) { hint.className = "ghint"; hint.textContent = "Letters, numbers and _"; } else if (v.length < 3) { hint.className = "ghint bad"; hint.textContent = "At least 3 characters"; }
       else if (taken.includes(v)) { hint.className = "ghint bad"; hint.textContent = "@" + v + " is taken"; }
@@ -3796,7 +3796,7 @@ if (!VISIT) (async () => {
 </script>
 <script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
 <script>(function () {   /* opened from your Code Base room: a ✕ takes you straight back there */
-  var b = (new URLSearchParams(location.search).get("back") || "").replace(/[^a-z0-9_\/#-]/gi, ""); if (!b) return;
+  var b = (new URLSearchParams(location.search).get("back") || "").replace(/[^a-z0-9_.@\/#-]/gi, ""); if (!b) return;
   var x = document.createElement("button"); x.type = "button"; x.className = "backroom"; x.setAttribute("aria-label", "Back to the room"); x.textContent = "✕";
   x.onclick = function () { location.replace("hub.html#" + b); };
   var st = document.createElement("style"); st.textContent = ".backroom{position:fixed;z-index:60;top:calc(env(safe-area-inset-top) + 90px);left:14px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(17,17,17,.82);color:#fff;font:800 15px Poppins,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}";

@@ -1539,6 +1539,10 @@ async function renderProfile(main, code) {
 
 /* ---------- a slab as a magazine feature: the story behind it, then hold it in AR ---------- */
 function openSlab(p, s) {
+  if (p.kind !== "creator") {   // a collector's slab opens in their vault (display case), on that slab. Features come later
+    const back = "&back=" + encodeURIComponent(route || "base");
+    location.href = p.self ? "case.html?show=" + encodeURIComponent(s.id) + back : "case.html?vault=" + encodeURIComponent(p.code) + "&show=" + encodeURIComponent(s.id) + back; return;
+  }
   const inn = $("sheetIn"); inn.textContent = ""; inn.className = "in feature";
   const x = el("button", "fx", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => ($("sheet").hidden = true));
   const creator = p.kind === "creator", st = s.story || { title: s.name, text: "" };

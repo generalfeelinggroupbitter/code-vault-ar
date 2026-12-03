@@ -114,7 +114,7 @@
   }
   async function showcaseOf(code) {   // someone's shared slabs (front and back pictures live in the public gallery folder)
     const p = S.byCode[code]; if (!p) return null;
-    const rows = await rest("people?select=showcase&user_id=eq." + p.user_id); return (rows && rows[0] && rows[0].showcase) || [];
+    const rows = await rest("people?select=showcase&user_id=eq." + p.user_id); return ((rows && rows[0] && rows[0].showcase) || []).map((x) => ({ ...x, back: x.back || x.front }));   // a slab shared without a back photo shows its front on both sides
   }
   async function publishShowcase(list) {   // [{id, name, sub, grader, grade, cert, front: Blob|url, back: Blob|url}]
     if (!S.on || !list) return;

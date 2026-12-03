@@ -644,7 +644,7 @@ let BUILTIN = [];
 try { BUILTIN = (await (await fetch("slabs.json", { cache: "no-cache" })).json()).map((s) => ({ ...s, builtin: true })); }
 catch (e) { BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", front: "slabs/dark-charizard-front.jpg", back: "slabs/dark-charizard-back.jpg", builtin: true }]; }
 // Codebase / Code Red: ?vault=<Code Name> shows someone else's slabs (their story becomes the first History pointer); your own vault and order are left alone
-const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");
+const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_.]/g, "");
 const GO = new URLSearchParams(location.search).get("go") || "";   // the display case's tab bar: vault, scan, hold
 const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
 if (!VISIT && !OWNER) BUILTIN = BUILTIN.filter((x) => x.grail);
@@ -2365,6 +2365,15 @@ $("addSave").addEventListener("click", async () => {
 
 /* ---------- Camera + hand tracking ---------- */
 let landmarker = null, stream = null, facing = "environment", camHi = false;
+async function playOrTap() {   // iPhone in Low Power Mode won't start the camera picture by itself (it shows a play button and waits): one tap starts it
+  const ok = await Promise.race([video.play().then(() => true, () => false), new Promise((r) => setTimeout(() => r(false), 1500))]);
+  if (ok && !video.paused) return;
+  await new Promise((res) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = "Tap to start the camera";
+    b.style.cssText = "position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9999;border:0;border-radius:99px;padding:16px 26px;background:#e80012;color:#fff;font:800 16px Poppins,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.4)";
+    b.addEventListener("click", async () => { try { await video.play(); } catch (e) {} b.remove(); res(); }); document.body.append(b);
+  });
+}
 async function startCamera() {
   if (stream) stream.getTracks().forEach((t) => t.stop());
   const hi = realMode;   // Scan & Check needs a sharper picture to read the label
@@ -2375,7 +2384,7 @@ async function startCamera() {
     const near = cams.find((d) => /back/i.test(d.label) && /triple/i.test(d.label)) || cams.find((d) => /back/i.test(d.label) && /dual wide/i.test(d.label));
     if (near && near.deviceId && near.deviceId !== now) { const s2 = await navigator.mediaDevices.getUserMedia({ video: { deviceId: { exact: near.deviceId }, ...size }, audio: false }); stream.getTracks().forEach((t) => t.stop()); stream = s2; }
   } catch (e) {}
-  video.srcObject = stream; await video.play(); camHi = hi;
+  video.srcObject = stream; await playOrTap(); camHi = hi;
   torchOn = torchAuto = false; $("torchBtn").setAttribute("aria-pressed", "false"); setTimeout(torchUI, 300);   // a new camera stream starts with the light off
   try { const tr = stream.getVideoTracks()[0], cp = tr.getCapabilities ? tr.getCapabilities() : {}; if (cp.focusMode && cp.focusMode.includes("continuous")) await tr.applyConstraints({ advanced: [{ focusMode: "continuous" }] }); } catch (e) {}
   video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
