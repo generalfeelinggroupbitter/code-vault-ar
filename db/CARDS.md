@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-721 cards, 5804 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+721 cards, 6079 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -264,12 +264,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-04 at $78
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Abra #063
-`abra-japanese-base-set-no-rarity-63` · checked 2026-12-03 · Alt, Goldin
+`abra-japanese-base-set-no-rarity-63` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-10-13 at $4,177
-- **PSA 9**: 3 sales, newest 2026-10-03 at $340
-- **PSA 8**: 2 sales, newest 2026-10-28 at $300
-- **PSA 6**: 3 sales, newest 2026-10-04 at $120
+- **PSA 9**: 4 sales, newest 2026-10-03 at $340
+- **PSA 8**: 4 sales, newest 2026-10-28 at $300
+- **PSA 7**: 1 sale, newest 2025-12-04 at $59
+- **PSA 6**: 5 sales, newest 2026-10-04 at $120
+- **CGC 9**: 1 sale, newest 2026-01-01 at $91
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Alakazam #065 Holo
 `alakazam-japanese-base-set-no-rarity-65-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
@@ -292,11 +294,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-10-25 at $1,140
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Arcanine #059
-`arcanine-japanese-base-set-no-rarity-59` · checked 2026-12-03 · Alt
+`arcanine-japanese-base-set-no-rarity-59` · checked 2026-12-03 · Alt, eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $985
-- **PSA 8**: 3 sales, newest 2026-10-13 at $360
+- **PSA 9**: 5 sales, newest 2026-09-27 at $985
+- **PSA 8**: 6 sales, newest 2026-10-13 at $360
+- **PSA 7**: 3 sales, newest 2026-11-14 at $200
 - **PSA 6**: 3 sales, newest 2026-10-11 at $124
+- **PSA 5**: 2 sales, newest 2026-10-13 at $131
+- **CGC 7**: 1 sale, newest 2026-07-19 at $88
+- **CGC 7.5**: 1 sale, newest 2026-01-01 at $56
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Beedrill #015
 `beedrill-japanese-base-set-no-rarity-15` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
@@ -345,15 +351,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-05 at $1,890
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Bulbasaur #001
-`bulbasaur-japanese-base-set-no-rarity-1` · checked 2026-12-03 · Alt, Goldin
+`bulbasaur-japanese-base-set-no-rarity-1` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $13,000
-- **PSA 9**: 4 sales, newest 2026-10-18 at $845
-- **PSA 8**: 8 sales, newest 2026-11-15 at $490
-- **PSA 7**: 4 sales, newest 2026-11-15 at $370
-- **PSA 6**: 6 sales, newest 2026-11-23 at $125
-- **PSA 5**: 1 sale, newest 2023-09-22 at $15
-- **PSA 3**: 2 sales, newest 2026-11-04 at $220
+- **PSA 10**: 3 sales, newest 2026-11-11 at $13,000
+- **PSA 9**: 10 sales, newest 2026-10-18 at $845
+- **PSA 8**: 9 sales, newest 2026-11-15 at $490
+- **PSA 7**: 8 sales, newest 2026-11-15 at $370
+- **PSA 6**: 8 sales, newest 2026-11-23 at $125
+- **PSA 5**: 3 sales, newest 2026-07-28 at $208
+- **PSA 3**: 3 sales, newest 2026-11-04 at $220
+- **PSA 2**: 1 sale, newest 2026-08-27 at $113
 - **PSA 1**: 2 sales, newest 2026-09-23 at $200
 - **CGC 9**: 2 sales, newest 2026-11-13 at $495
 - **CGC 8.5**: 1 sale, newest 2026-10-14 at $375
@@ -436,15 +443,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-09-22 at $1,098
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charmeleon #005
-`charmeleon-japanese-base-set-no-rarity-5` · checked 2026-12-03 · Alt, Goldin
+`charmeleon-japanese-base-set-no-rarity-5` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $14,250
-- **PSA 9**: 4 sales, newest 2026-11-21 at $518
-- **PSA 8**: 2 sales, newest 2026-10-26 at $750
-- **PSA 5**: 1 sale, newest 2026-09-10 at $275
+- **PSA 10**: 2 sales, newest 2026-10-18 at $14,250
+- **PSA 9**: 8 sales, newest 2026-11-21 at $518
+- **PSA 8**: 6 sales, newest 2026-10-26 at $750
+- **PSA 5**: 4 sales, newest 2026-09-10 at $275
 - **PSA 2**: 1 sale, newest 2026-09-19 at $66
 - **Raw**: 2 sales, newest 2026-11-01 at $35
-- **CGC 4.5**: 1 sale, newest 2026-09-05 at $63
+- **CGC 4.5**: 2 sales, newest 2026-09-05 at $63
 - **CGC 6**: 1 sale, newest 2026-10-25 at $77
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Clefairy #035 Holo
@@ -492,31 +499,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-10-14 at $190
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Dewgong #087
-`dewgong-japanese-base-set-no-rarity-87` · checked 2026-12-03 · Alt, Goldin
+`dewgong-japanese-base-set-no-rarity-87` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 2 sales, newest 2026-11-02 at $670
-- **PSA 8**: 4 sales, newest 2026-11-27 at $300
+- **PSA 10**: 2 sales, newest 2026-07-13 at $3,000
+- **PSA 9**: 4 sales, newest 2026-11-02 at $670
+- **PSA 8**: 5 sales, newest 2026-11-27 at $300
 - **PSA 6**: 1 sale, newest 2026-10-05 at $125
 - **PSA 5**: 1 sale, newest 2026-10-04 at $84
+- **PSA 2**: 1 sale, newest 2025-11-14 at $25
 - **CGC 6.5**: 1 sale, newest 2026-11-18 at $81
 - **CGC 7.5**: 1 sale, newest 2026-10-07 at $88
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Diglett #050
-`diglett-japanese-base-set-no-rarity-50` · checked 2026-12-03 · Alt, Goldin
+`diglett-japanese-base-set-no-rarity-50` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-09-05 at $2,385
-- **PSA 9**: 2 sales, newest 2026-11-21 at $345
-- **PSA 8**: 2 sales, newest 2026-11-27 at $300
+- **PSA 10**: 3 sales, newest 2026-09-05 at $2,385
+- **PSA 9**: 6 sales, newest 2026-11-21 at $345
+- **PSA 8**: 6 sales, newest 2026-11-27 at $300
 - **PSA 6**: 3 sales, newest 2026-11-13 at $100
 - **PSA 1**: 1 sale, newest 2026-11-08 at $78
 - **CGC 9**: 1 sale, newest 2026-09-13 at $160
 - **CGC 8.5**: 4 sales, newest 2026-11-06 at $90
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Doduo #084
-`doduo-japanese-base-set-no-rarity-84` · checked 2026-12-03 · Alt, Goldin, Fanatics
+`doduo-japanese-base-set-no-rarity-84` · checked 2026-12-03 · Alt, Goldin, Fanatics, eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2023-10-27 at $12
-- **PSA 8**: 1 sale, newest 2026-10-05 at $110
+- **PSA 10**: 1 sale, newest 2025-08-08 at $250
+- **PSA 9**: 5 sales, newest 2026-02-16 at $70
+- **PSA 8**: 6 sales, newest 2026-10-05 at $110
+- **PSA 7**: 1 sale, newest 2026-01-17 at $20
+- **CGC 9**: 1 sale, newest 2026-01-10 at $43
 - **CGC 7**: 1 sale, newest 2026-10-11 at $64
 - **CGC 6**: 1 sale, newest 2026-11-08 at $67
 - **CGC 6.5**: 3 sales, newest 2026-11-18 at $63
@@ -555,14 +567,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-18 at $325
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Dratini #147
-`dratini-japanese-base-set-no-rarity-147` · checked 2026-12-03 · Alt, Goldin
+`dratini-japanese-base-set-no-rarity-147` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 3 sales, newest 2026-10-30 at $1,500
+- **PSA 10**: 2 sales, newest 2026-09-08 at $12,000
+- **PSA 9**: 5 sales, newest 2026-10-30 at $1,500
 - **PSA 8**: 1 sale, newest 2026-11-21 at $350
-- **PSA 7**: 1 sale, newest 2026-10-02 at $150
-- **PSA 5**: 1 sale, newest 2026-09-06 at $53
+- **PSA 7**: 2 sales, newest 2026-10-02 at $150
+- **PSA 5**: 2 sales, newest 2026-09-06 at $53
 - **PSA 4**: 1 sale, newest 2026-10-04 at $40
+- **CGC 8**: 1 sale, newest 2025-04-11 at $30
 - **CGC 6**: 1 sale, newest 2026-10-04 at $97
+- **CGC 7.5**: 1 sale, newest 2026-01-01 at $36
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Drowzee #096
 `drowzee-japanese-base-set-no-rarity-96` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
@@ -582,10 +597,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Dugtrio #051
-`dugtrio-japanese-base-set-no-rarity-51` · checked 2026-12-03 · Alt, Goldin
+`dugtrio-japanese-base-set-no-rarity-51` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2026-09-08 at $3,000
-- **PSA 7**: 1 sale, newest 2026-11-03 at $257
+- **PSA 10**: 1 sale, newest 2024-08-12 at $6,900
+- **PSA 9**: 2 sales, newest 2026-09-08 at $3,000
+- **PSA 8**: 4 sales, newest 2026-02-28 at $600
+- **PSA 7**: 3 sales, newest 2026-11-03 at $257
 - **PSA 6**: 1 sale, newest 2026-10-03 at $125
 - **PSA 3**: 1 sale, newest 2026-10-02 at $73
 - **CGC 6**: 1 sale, newest 2026-09-19 at $263
@@ -654,20 +671,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-10-03 at $325
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Gastly #092
-`gastly-japanese-base-set-no-rarity-92` · checked 2026-12-03 · Alt, Goldin
+`gastly-japanese-base-set-no-rarity-92` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 2 sales, newest 2026-10-14 at $500
-- **PSA 7**: 1 sale, newest 2026-09-05 at $89
-- **PSA 6**: 1 sale, newest 2026-10-09 at $100
+- **PSA 10**: 2 sales, newest 2026-08-31 at $4,999
+- **PSA 9**: 3 sales, newest 2026-10-14 at $500
+- **PSA 8**: 1 sale, newest 2026-03-24 at $180
+- **PSA 7**: 2 sales, newest 2026-09-05 at $89
+- **PSA 6**: 2 sales, newest 2026-10-09 at $100
 - **Raw**: 1 sale, newest 2026-10-26 at $90
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Growlithe #058
-`growlithe-japanese-base-set-no-rarity-58` · checked 2026-12-03 · Alt, Goldin
+`growlithe-japanese-base-set-no-rarity-58` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-09-27 at $9,900
-- **PSA 9**: 3 sales, newest 2026-10-18 at $449
-- **PSA 8**: 2 sales, newest 2026-10-13 at $299
-- **PSA 6**: 2 sales, newest 2026-11-25 at $190
+- **PSA 9**: 4 sales, newest 2026-10-18 at $449
+- **PSA 8**: 4 sales, newest 2026-10-13 at $299
+- **PSA 6**: 3 sales, newest 2026-11-25 at $190
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Gust of Wind
 `gustofwind-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
@@ -704,14 +723,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-04 at $8,500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Haunter #093
-`haunter-japanese-base-set-no-rarity-93` · checked 2026-12-03 · Alt
+`haunter-japanese-base-set-no-rarity-93` · checked 2026-12-03 · Alt, eBay (3-year)
 
-- **PSA 9**: 2 sales, newest 2026-11-03 at $1,190
-- **PSA 8**: 2 sales, newest 2026-10-25 at $720
-- **PSA 7**: 1 sale, newest 2026-10-20 at $550
+- **PSA 10**: 1 sale, newest 2025-02-26 at $120
+- **PSA 9**: 4 sales, newest 2026-11-03 at $1,190
+- **PSA 8**: 7 sales, newest 2026-10-25 at $720
+- **PSA 7**: 2 sales, newest 2026-10-20 at $550
 - **PSA 6**: 1 sale, newest 2026-11-20 at $153
+- **CGC 8.5**: 1 sale, newest 2025-01-24 at $41
 - **CGC 8**: 1 sale, newest 2026-11-06 at $305
 - **CGC 6**: 1 sale, newest 2026-10-14 at $280
+- **CGC 6.5**: 1 sale, newest 2026-07-19 at $106
 - **CGC 7.5**: 1 sale, newest 2026-10-14 at $500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Hitmonchan #107 Holo
@@ -764,13 +786,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-10 at $170
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Jynx #124
-`jynx-japanese-base-set-no-rarity-124` · checked 2026-12-03 · Alt, Goldin
+`jynx-japanese-base-set-no-rarity-124` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2026-09-29 at $1,000
+- **PSA 10**: 2 sales, newest 2026-08-29 at $4,500
+- **PSA 9**: 3 sales, newest 2026-09-29 at $1,000
+- **PSA 8**: 1 sale, newest 2026-07-11 at $315
+- **PSA 7**: 2 sales, newest 2026-06-28 at $73
 - **PSA 6**: 1 sale, newest 2026-09-26 at $153
 - **PSA 5**: 2 sales, newest 2026-10-04 at $62
 - **PSA 4**: 1 sale, newest 2026-09-26 at $90
-- **CGC 8.5**: 1 sale, newest 2026-10-14 at $350
+- **CGC 8.5**: 2 sales, newest 2026-10-14 at $350
 - **CGC 8**: 1 sale, newest 2026-11-04 at $320
 - **CGC 6**: 2 sales, newest 2026-11-08 at $97
 
@@ -795,23 +820,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $18
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Kakuna #014
-`kakuna-japanese-base-set-no-rarity-14` · checked 2026-12-03 · Alt, Goldin
+`kakuna-japanese-base-set-no-rarity-14` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $1,000
+- **PSA 10**: 3 sales, newest 2025-02-08 at $450
+- **PSA 9**: 3 sales, newest 2026-09-27 at $1,000
 - **PSA 8**: 1 sale, newest 2026-10-20 at $146
-- **PSA 7**: 3 sales, newest 2026-10-09 at $100
-- **PSA 6**: 1 sale, newest 2026-10-04 at $79
-- **PSA 4**: 1 sale, newest 2026-10-18 at $38
+- **PSA 7**: 5 sales, newest 2026-10-09 at $100
+- **PSA 6**: 2 sales, newest 2026-10-04 at $79
+- **PSA 4**: 3 sales, newest 2026-10-18 at $38
+- **CGC 8**: 1 sale, newest 2026-03-23 at $58
 - **CGC 7**: 1 sale, newest 2026-10-11 at $81
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Koffing #109
-`koffing-japanese-base-set-no-rarity-109` · checked 2026-12-03 · Alt, Goldin
+`koffing-japanese-base-set-no-rarity-109` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-09-27 at $3,050
-- **PSA 9**: 1 sale, newest 2026-11-06 at $280
+- **PSA 9**: 4 sales, newest 2026-11-06 at $280
 - **PSA 8**: 2 sales, newest 2026-11-13 at $130
 - **PSA 7**: 1 sale, newest 2026-10-04 at $62
-- **PSA 5**: 1 sale, newest 2026-09-06 at $25
+- **PSA 5**: 2 sales, newest 2026-09-06 at $25
+- **CGC 9**: 1 sale, newest 2026-01-20 at $41
 - **CGC 7.5**: 1 sale, newest 2026-11-24 at $61
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Lass
@@ -856,19 +884,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-12 at $616
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Machoke #067
-`machoke-japanese-base-set-no-rarity-67` · checked 2026-12-03 · Alt, Goldin
+`machoke-japanese-base-set-no-rarity-67` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 7**: 1 sale, newest 2026-10-04 at $174
+- **PSA 9**: 3 sales, newest 2026-08-14 at $370
+- **PSA 8**: 3 sales, newest 2026-08-23 at $122
+- **PSA 7**: 3 sales, newest 2026-10-04 at $174
 - **CGC 9**: 1 sale, newest 2026-10-06 at $320
+- **CGC 8.5**: 1 sale, newest 2026-07-30 at $84
+- **CGC 7**: 1 sale, newest 2026-03-10 at $35
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Machop #066
-`machop-japanese-base-set-no-rarity-66` · checked 2026-12-03 · Alt, Goldin
+`machop-japanese-base-set-no-rarity-66` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-09-12 at $2,600
-- **PSA 9**: 2 sales, newest 2026-10-07 at $315
-- **PSA 8**: 3 sales, newest 2026-11-27 at $300
+- **PSA 9**: 9 sales, newest 2026-10-20 at $300
+- **PSA 8**: 4 sales, newest 2026-11-27 at $300
 - **PSA 7**: 1 sale, newest 2026-10-02 at $175
 - **PSA 6**: 1 sale, newest 2026-09-28 at $83
+- **PSA 5**: 2 sales, newest 2024-09-26 at $18
+- **CGC 9**: 1 sale, newest 2026-01-30 at $50
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magikarp #129
 `magikarp-japanese-base-set-no-rarity-129` · checked 2026-12-03 · Fanatics Collect, Alt
@@ -887,11 +921,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-04 at $223
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magmar #126
-`magmar-japanese-base-set-no-rarity-126` · checked 2026-12-03 · Alt, Goldin
+`magmar-japanese-base-set-no-rarity-126` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2026-10-03 at $620
-- **PSA 8**: 3 sales, newest 2026-10-24 at $260
+- **PSA 10**: 1 sale, newest 2026-09-08 at $14,500
+- **PSA 9**: 5 sales, newest 2026-10-03 at $620
+- **PSA 8**: 4 sales, newest 2026-10-24 at $260
 - **PSA 7**: 1 sale, newest 2026-09-13 at $123
+- **PSA 4**: 1 sale, newest 2026-06-28 at $32
 - **PSA 1**: 1 sale, newest 2026-11-14 at $159
 - **CGC 8.5**: 1 sale, newest 2026-09-29 at $185
 
@@ -937,9 +973,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-04 at $32
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Metapod #011
-`metapod-japanese-base-set-no-rarity-11` · checked 2026-12-03 · Alt, Goldin, Fanatics
+`metapod-japanese-base-set-no-rarity-11` · checked 2026-12-03 · Alt, Goldin, Fanatics, eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2026-10-17 at $294
+- **PSA 10**: 2 sales, newest 2026-02-06 at $921
+- **PSA 9**: 7 sales, newest 2026-10-17 at $294
+- **PSA 8**: 2 sales, newest 2026-05-07 at $122
+- **PSA 7**: 1 sale, newest 2025-11-30 at $45
+- **PSA 6**: 1 sale, newest 2026-07-18 at $29
 - **CGC 8.5**: 2 sales, newest 2026-10-11 at $125
 - **CGC 8**: 1 sale, newest 2026-11-08 at $91
 - **CGC 5.5**: 1 sale, newest 2026-10-31 at $50
@@ -995,10 +1035,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Nidorino #033
-`nidorino-japanese-base-set-no-rarity-33` · checked 2026-12-03 · Alt, Goldin
+`nidorino-japanese-base-set-no-rarity-33` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 2 sales, newest 2026-11-27 at $324
-- **PSA 8**: 1 sale, newest 2026-10-24 at $190
+- **PSA 10**: 3 sales, newest 2026-08-29 at $5,555
+- **PSA 9**: 8 sales, newest 2026-11-27 at $324
+- **PSA 8**: 5 sales, newest 2026-10-24 at $190
+- **PSA 7**: 1 sale, newest 2026-04-01 at $65
+- **PSA 6**: 1 sale, newest 2026-05-30 at $61
+- **PSA 5**: 1 sale, newest 2026-06-28 at $33
+- **PSA 2**: 1 sale, newest 2025-08-30 at $19
+- **CGC 9.5**: 1 sale, newest 2025-04-11 at $100
 - **CGC 9**: 1 sale, newest 2026-11-25 at $106
 - **CGC 6**: 1 sale, newest 2026-11-30 at $29
 
@@ -1041,10 +1087,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-24 at $76
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pidgeotto #017
-`pidgeotto-japanese-base-set-no-rarity-17` · checked 2026-12-03 · Alt, Goldin, Fanatics
+`pidgeotto-japanese-base-set-no-rarity-17` · checked 2026-12-03 · Alt, Goldin, Fanatics, eBay (3-year)
 
-- **PSA 8**: 1 sale, newest 2026-10-08 at $1,000
-- **PSA 7**: 1 sale, newest 2026-09-06 at $191
+- **PSA 9**: 1 sale, newest 2025-05-06 at $152
+- **PSA 8**: 7 sales, newest 2026-10-08 at $1,000
+- **PSA 7**: 2 sales, newest 2026-09-06 at $191
+- **PSA 5**: 1 sale, newest 2025-09-28 at $60
+- **PSA 3**: 1 sale, newest 2026-06-21 at $44
+- **PSA 2**: 1 sale, newest 2025-10-26 at $40
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pidgey #016
 `pidgey-japanese-base-set-no-rarity-16` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
@@ -1143,12 +1193,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwag #060
-`poliwag-japanese-base-set-no-rarity-60` · checked 2026-12-03 · Alt, Goldin
+`poliwag-japanese-base-set-no-rarity-60` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $3,840
-- **PSA 8**: 3 sales, newest 2026-10-24 at $172
+- **PSA 10**: 3 sales, newest 2026-10-18 at $3,840
+- **PSA 9**: 4 sales, newest 2026-08-27 at $260
+- **PSA 8**: 4 sales, newest 2026-10-24 at $172
 - **PSA 7**: 2 sales, newest 2026-10-11 at $128
-- **PSA 6**: 1 sale, newest 2026-09-08 at $88
+- **PSA 6**: 2 sales, newest 2026-09-08 at $88
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwhirl #061
 `poliwhirl-japanese-base-set-no-rarity-61` · checked 2026-12-03 · Heritage, Alt
@@ -1197,15 +1248,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-12 at $75
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Porygon #137
-`porygon-japanese-base-set-no-rarity-137` · checked 2026-12-03 · Alt, Goldin
+`porygon-japanese-base-set-no-rarity-137` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 8**: 2 sales, newest 2026-10-03 at $300
-- **PSA 6**: 1 sale, newest 2026-10-09 at $100
+- **PSA 9**: 3 sales, newest 2026-05-16 at $325
+- **PSA 8**: 6 sales, newest 2026-10-03 at $300
+- **PSA 7**: 1 sale, newest 2026-04-23 at $80
+- **PSA 6**: 2 sales, newest 2026-10-09 at $100
+- **PSA 4**: 1 sale, newest 2026-08-14 at $43
 - **CGC 10**: 2 sales, newest 2026-10-18 at $1,250
 - **CGC 9.5**: 1 sale, newest 2026-10-13 at $135
 - **CGC 8**: 1 sale, newest 2026-11-29 at $48
 - **CGC 7**: 4 sales, newest 2026-11-12 at $175
 - **CGC 6**: 1 sale, newest 2026-09-13 at $40
+- **CGC 6.5**: 1 sale, newest 2026-01-01 at $16
 - **CGC 7.5**: 1 sale, newest 2026-10-25 at $37
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Potion
@@ -1241,11 +1296,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-10-19 at $840
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Raticate #020
-`raticate-japanese-base-set-no-rarity-20` · checked 2026-12-03 · Alt, Goldin
+`raticate-japanese-base-set-no-rarity-20` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 4 sales, newest 2026-10-10 at $402
-- **PSA 8**: 1 sale, newest 2026-10-24 at $191
-- **PSA 7**: 1 sale, newest 2026-10-04 at $186
+- **PSA 10**: 1 sale, newest 2025-09-23 at $500
+- **PSA 9**: 5 sales, newest 2026-10-10 at $402
+- **PSA 8**: 2 sales, newest 2026-10-24 at $191
+- **PSA 7**: 3 sales, newest 2026-10-04 at $186
 - **PSA 5**: 1 sale, newest 2026-10-04 at $66
 - **CGC 5**: 1 sale, newest 2026-10-10 at $86
 
@@ -1283,12 +1339,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Sandshrew #027
-`sandshrew-japanese-base-set-no-rarity-27` · checked 2026-12-03 · Alt, Goldin
+`sandshrew-japanese-base-set-no-rarity-27` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
 - **PSA 10**: 3 sales, newest 2026-10-04 at $3,240
-- **PSA 8**: 1 sale, newest 2026-11-04 at $255
-- **PSA 7**: 1 sale, newest 2026-10-04 at $71
-- **PSA 6**: 2 sales, newest 2026-10-04 at $82
+- **PSA 9**: 3 sales, newest 2026-03-03 at $150
+- **PSA 8**: 7 sales, newest 2026-11-04 at $255
+- **PSA 7**: 2 sales, newest 2026-10-04 at $71
+- **PSA 6**: 3 sales, newest 2026-10-04 at $82
 - **PSA 3**: 1 sale, newest 2026-10-07 at $55
 - **CGC 9**: 3 sales, newest 2026-11-25 at $100
 
@@ -1299,13 +1356,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 1 sale, newest 2026-10-20 at $399
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Seel #086
-`seel-japanese-base-set-no-rarity-86` · checked 2026-12-03 · Alt, Goldin
+`seel-japanese-base-set-no-rarity-86` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2026-09-05 at $300
-- **PSA 8**: 1 sale, newest 2026-09-27 at $350
+- **PSA 9**: 3 sales, newest 2026-09-05 at $300
+- **PSA 8**: 3 sales, newest 2026-09-27 at $350
 - **PSA 7**: 1 sale, newest 2026-10-09 at $100
-- **PSA 6**: 1 sale, newest 2026-10-04 at $66
-- **CGC 9**: 2 sales, newest 2026-10-10 at $154
+- **PSA 6**: 2 sales, newest 2026-10-04 at $66
+- **CGC 9**: 3 sales, newest 2026-10-10 at $154
 - **CGC 8.5**: 1 sale, newest 2026-11-18 at $180
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Squirtle #007
@@ -1327,11 +1384,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-18 at $218
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Starmie #121
-`starmie-japanese-base-set-no-rarity-121` · checked 2026-12-03 · Alt, Goldin
+`starmie-japanese-base-set-no-rarity-121` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 9**: 4 sales, newest 2026-09-26 at $400
-- **PSA 8**: 6 sales, newest 2026-11-11 at $134
-- **PSA 5**: 2 sales, newest 2026-10-11 at $44
+- **PSA 10**: 3 sales, newest 2026-06-06 at $1,151
+- **PSA 9**: 6 sales, newest 2026-09-26 at $400
+- **PSA 8**: 9 sales, newest 2026-11-11 at $134
+- **PSA 7**: 1 sale, newest 2026-10-03 at $101
+- **PSA 5**: 3 sales, newest 2026-10-11 at $44
+- **PSA 3**: 1 sale, newest 2025-11-30 at $18
 - **CGC 8.5**: 1 sale, newest 2026-10-26 at $125
 - **CGC 5.5**: 1 sale, newest 2026-10-10 at $69
 
@@ -1422,15 +1482,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Vulpix #037
-`vulpix-japanese-base-set-no-rarity-37` · checked 2026-12-03 · Alt, Goldin
+`vulpix-japanese-base-set-no-rarity-37` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-11-13 at $4,000
-- **PSA 9**: 3 sales, newest 2026-09-29 at $360
-- **PSA 8**: 1 sale, newest 2026-10-03 at $175
+- **PSA 10**: 4 sales, newest 2026-11-13 at $4,000
+- **PSA 9**: 8 sales, newest 2026-09-29 at $360
+- **PSA 8**: 5 sales, newest 2026-10-03 at $175
 - **PSA 7**: 1 sale, newest 2026-10-02 at $145
 - **PSA 6**: 1 sale, newest 2026-10-04 at $91
 - **PSA 5**: 1 sale, newest 2026-09-09 at $80
-- **CGC 9**: 1 sale, newest 2026-11-20 at $260
+- **CGC 10**: 1 sale, newest 2026-08-08 at $355
+- **CGC 9**: 2 sales, newest 2026-11-20 at $260
 - **CGC 8**: 1 sale, newest 2026-09-08 at $63
 - **CGC 7.5**: 1 sale, newest 2026-09-05 at $46
 

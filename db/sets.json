@@ -133,8 +133,10 @@
    "set": "Japanese Base Set (Expansion Pack)",
    "year": 1996,
    "note": "No Rarity Symbol and Rarity Symbol are different versions",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-03",
+   "cards": 111
   },
   {
    "set": "Japanese Jungle",

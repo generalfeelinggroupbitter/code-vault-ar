@@ -41,21 +41,83 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-08-23",
+   "g": "PSA 8",
+   "usd": 122.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-14",
+   "g": "PSA 9",
+   "usd": 369.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "CGC 8.5",
+   "usd": 84.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-09",
+   "g": "PSA 8",
+   "usd": 298.89,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "PSA 7",
+   "usd": 80.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "CGC 7",
+   "usd": 35.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 7",
+   "usd": 61.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-05-16",
    "g": "Signed · PSA 8",
    "usd": 204.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-10-18",
+   "g": "PSA 9",
+   "usd": 71.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-06-20",
+   "g": "PSA 8",
+   "usd": 17.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-01-06",
+   "g": "PSA 9",
+   "usd": 90.0,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
  "sources": [
   "Alt",
-  "Goldin"
+  "Goldin",
+  "eBay (3-year)"
  ],
  "searched": [
   "Heritage",
   "Alt",
-  "Goldin"
+  "Goldin",
+  "eBay"
  ],
  "asOf": "2026-12-03",
  "why": "set"
