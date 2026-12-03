@@ -33,6 +33,48 @@
    "g": "PSA 8",
    "usd": 133,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 133.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 8",
+   "usd": 150.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 3120.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 300.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 1830.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 9",
+   "usd": 270.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 8",
+   "usd": 177.0,
+   "v": "Alt (best offer)"
   }
  ],
  "noSales": [
@@ -49,13 +91,15 @@
  ],
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Alt"
  ],
  "searched": [
   "eBay",
   "Goldin",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-03",
  "why": "set"

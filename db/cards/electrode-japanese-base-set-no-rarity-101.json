@@ -29,10 +29,22 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-10",
+   "g": "CGC 5.5",
+   "usd": 214.0,
+   "v": "Alt (buy now)"
+  },
+  {
    "d": "2026-09-27",
    "g": "PSA 6",
    "usd": 249.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 6",
+   "usd": 300.0,
+   "v": "Alt (buy now)"
   }
  ],
  "noSales": [
@@ -49,13 +61,15 @@
  ],
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Alt"
  ],
  "searched": [
   "eBay",
   "Goldin",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-03",
  "why": "set"

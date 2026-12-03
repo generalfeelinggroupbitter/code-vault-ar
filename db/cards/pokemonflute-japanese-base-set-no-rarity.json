@@ -1,0 +1,96 @@
+{
+ "id": "pokemonflute-japanese-base-set-no-rarity",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Pokémon Flute",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "POKEMON FLUTE",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 121.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 699.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "CGC 7",
+   "usd": 90.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 398.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 271.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 7",
+   "usd": 104.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 8",
+   "usd": 130.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 8",
+   "usd": 125.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "PSA 9",
+   "usd": 200.0,
+   "v": "Alt (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

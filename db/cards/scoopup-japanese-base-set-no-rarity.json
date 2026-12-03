@@ -1,0 +1,60 @@
+{
+ "id": "scoopup-japanese-base-set-no-rarity",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Scoop Up",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "SCOOP UP",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 5",
+   "usd": 130.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "Raw",
+   "usd": 399.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "Signed · PSA 7",
+   "usd": 382.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

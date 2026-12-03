@@ -1,0 +1,54 @@
+{
+ "id": "devolutionspray-japanese-base-set-no-rarity",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Devolution Spray",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "DEVOLUTION SPRAY",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "CGC 6",
+   "usd": 190.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 7",
+   "usd": 250.0,
+   "v": "Alt (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

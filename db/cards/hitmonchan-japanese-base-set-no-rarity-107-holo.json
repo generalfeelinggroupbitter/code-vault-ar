@@ -35,16 +35,130 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-08",
+   "g": "CGC 3.5",
+   "usd": 480.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 8400.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-02",
    "g": "PSA 8",
    "usd": 4200,
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 4200.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 4",
+   "usd": 725.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 2",
+   "usd": 500.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 7",
+   "usd": 1605.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 1925.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 4",
+   "usd": 585.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 6",
+   "usd": 800.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "BGS 8",
+   "usd": 990.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 5",
+   "usd": 604.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 8",
+   "usd": 4045.0,
+   "v": "Alt (best offer)"
+  },
+  {
    "d": "2026-10-04",
    "g": "PSA 8",
    "usd": 2049.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 8",
+   "usd": 2400.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 4",
+   "usd": 480.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 4",
+   "usd": 355.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "CGC 4",
+   "usd": 281.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 4",
+   "usd": 332.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 1",
+   "usd": 300.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 3",
+   "usd": 398.0,
+   "v": "Alt (best offer)"
   },
   {
    "d": "2026-03-03",
@@ -79,7 +193,8 @@
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Alt"
  ],
  "searched": [
   "Alt",

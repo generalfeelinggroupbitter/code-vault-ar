@@ -1,0 +1,120 @@
+{
+ "id": "diglett-japanese-base-set-no-rarity-50",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Diglett #050",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "DIGLETT",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 8",
+   "usd": 300.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 9",
+   "usd": 345.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 6",
+   "usd": 100.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 1",
+   "usd": 78.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "CGC 8.5",
+   "usd": 90.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 6",
+   "usd": 90.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 6",
+   "usd": 61.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "CGC 8.5",
+   "usd": 67.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 138.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "CGC 8.5",
+   "usd": 99.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 8.5",
+   "usd": 67.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC 9",
+   "usd": 160.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "PSA 10",
+   "usd": 2385.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

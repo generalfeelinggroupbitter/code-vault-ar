@@ -1,0 +1,84 @@
+{
+ "id": "magmar-japanese-base-set-no-rarity-126",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Magmar #126",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "MAGMAR",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "PSA 1",
+   "usd": 159.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 260.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 217.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 250.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 620.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "CGC 8.5",
+   "usd": 185.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 7",
+   "usd": 123.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

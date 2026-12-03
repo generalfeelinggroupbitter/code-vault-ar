@@ -1,0 +1,72 @@
+{
+ "id": "dugtrio-japanese-base-set-no-rarity-51",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Dugtrio #051",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "DUGTRIO",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-03",
+   "g": "PSA 7",
+   "usd": 257.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 6",
+   "usd": 125.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 3",
+   "usd": 73.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "CGC 6",
+   "usd": 263.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "PSA 9",
+   "usd": 3000.0,
+   "v": "Alt (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

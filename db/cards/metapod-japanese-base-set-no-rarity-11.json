@@ -1,0 +1,66 @@
+{
+ "id": "metapod-japanese-base-set-no-rarity-11",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Metapod #011",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "METAPOD",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "CGC 8",
+   "usd": 91.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "CGC 5.5",
+   "usd": 50.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 8.5",
+   "usd": 125.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 8.5",
+   "usd": 117.0,
+   "v": "Alt (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

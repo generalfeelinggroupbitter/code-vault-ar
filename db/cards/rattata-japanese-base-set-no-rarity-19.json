@@ -29,10 +29,88 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-27",
+   "g": "PSA 8",
+   "usd": 305.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "CGC 8",
+   "usd": 128.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "CGC 6.5",
+   "usd": 56.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-02",
    "g": "CGC 9",
    "usd": 222,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 9",
+   "usd": 222.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 4",
+   "usd": 64.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 161.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 7",
+   "usd": 110.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 300.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 9",
+   "usd": 135.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 8",
+   "usd": 101.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 228.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 6",
+   "usd": 72.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 10",
+   "usd": 3000.0,
+   "v": "Alt (best offer)"
   }
  ],
  "noSales": [
@@ -50,13 +128,15 @@
  ],
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Alt"
  ],
  "searched": [
   "eBay",
   "Goldin",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-03",
  "why": "set"

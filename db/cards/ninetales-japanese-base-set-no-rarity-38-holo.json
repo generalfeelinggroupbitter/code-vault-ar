@@ -35,6 +35,24 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 6000.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 2",
+   "usd": 225.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 8600.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-02",
    "g": "PSA 8",
    "usd": 5160,
@@ -45,6 +63,90 @@
    "g": "PSA 8",
    "usd": 4800,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 5160.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 4800.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 4",
+   "usd": 450.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 5355.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 7",
+   "usd": 1370.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 3999.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 8",
+   "usd": 2800.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 7",
+   "usd": 1500.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 8",
+   "usd": 2500.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "CGC 4.5",
+   "usd": 351.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 6",
+   "usd": 600.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "CGC 6",
+   "usd": 639.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 3",
+   "usd": 395.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "CGC 10",
+   "usd": 14191.0,
+   "v": "Alt (best offer)"
   },
   {
    "d": "2026-04-30",
@@ -97,7 +199,8 @@
  "sources": [
   "Fanatics Collect",
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "searched": [
   "Alt",

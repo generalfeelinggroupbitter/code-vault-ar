@@ -35,16 +35,112 @@
    "v": "Fanatics Collect (buy now)"
   },
   {
+   "d": "2026-11-27",
+   "g": "CGC 9",
+   "usd": 250.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 8",
+   "usd": 360.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-12",
    "g": "PSA 7",
    "usd": 402,
    "v": "Fanatics Collect (buy now)"
   },
   {
+   "d": "2026-11-03",
+   "g": "PSA 8",
+   "usd": 470.0,
+   "v": "Alt (buy now)"
+  },
+  {
    "d": "2026-11-02",
    "g": "PSA 8",
    "usd": 420,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 420.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 490.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 9",
+   "usd": 1000.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 10",
+   "usd": 1000.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 9",
+   "usd": 270.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 4",
+   "usd": 166.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "CGC 9",
+   "usd": 270.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 9",
+   "usd": 492.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "CGC 6.5",
+   "usd": 170.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 1039.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 1000.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 9",
+   "usd": 264.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 4",
+   "usd": 184.0,
+   "v": "Alt (best offer)"
   }
  ],
  "noSales": [
@@ -60,13 +156,15 @@
  ],
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Alt"
  ],
  "searched": [
   "eBay",
   "Goldin",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-03",
  "why": "set"

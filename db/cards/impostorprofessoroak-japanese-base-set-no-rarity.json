@@ -1,0 +1,60 @@
+{
+ "id": "impostorprofessoroak-japanese-base-set-no-rarity",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Impostor Professor Oak",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "IMPOSTOR PROFESSOR OAK",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "CGC 6",
+   "usd": 72.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "CGC 6.5",
+   "usd": 250.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 4",
+   "usd": 16.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

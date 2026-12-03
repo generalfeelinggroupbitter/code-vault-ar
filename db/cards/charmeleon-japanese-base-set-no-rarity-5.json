@@ -1,0 +1,120 @@
+{
+ "id": "charmeleon-japanese-base-set-no-rarity-5",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Charmeleon #005",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "CHARMELEON",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 9",
+   "usd": 518.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "Raw",
+   "usd": 35.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 8",
+   "usd": 750.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 6",
+   "usd": 77.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 1130.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 14250.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 761.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 8",
+   "usd": 386.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 9",
+   "usd": 950.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 2",
+   "usd": 66.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 5",
+   "usd": 275.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "Raw",
+   "usd": 65.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "CGC 4.5",
+   "usd": 63.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Heritage",
+  "Alt"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

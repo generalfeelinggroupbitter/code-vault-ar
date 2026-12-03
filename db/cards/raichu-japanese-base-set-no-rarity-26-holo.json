@@ -35,16 +35,58 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-15",
+   "g": "PSA 5",
+   "usd": 1380.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "Raw",
+   "usd": 1498.0,
+   "v": "Alt (buy now)"
+  },
+  {
    "d": "2026-11-09",
    "g": "CGC 4.5",
    "usd": 492,
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-09",
+   "g": "PSA 1",
+   "usd": 356.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 7",
+   "usd": 3000.0,
+   "v": "Alt (buy now)"
+  },
+  {
    "d": "2026-11-02",
    "g": "CGC 8",
    "usd": 2010,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "Raw",
+   "usd": 557.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 7",
+   "usd": 1999.0,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 8",
+   "usd": 5250.0,
+   "v": "Alt (best offer)"
   },
   {
    "d": "2026-05-13",
@@ -101,7 +143,8 @@
  "sources": [
   "Fanatics Collect",
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "searched": [
   "Alt",
