@@ -274,65 +274,26 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .room { height: min(72svh, 620px); }
 .wlock { color: rgba(255,255,255,.7); font: 700 13px Poppins, sans-serif; }
 .rpt .char { flex: none; }
-/* 8-bit space room */
-.room { background: #07071a; border-radius: 6px; box-shadow: 0 0 0 3px #000, 0 0 0 6px #5b5bff, 0 0 0 9px #000; image-rendering: pixelated; margin: 16px 9px 0; }
-.room .sky, .room .tw { position: absolute; inset: 0; background-repeat: repeat; background-size: 360px 240px; image-rendering: pixelated; pointer-events: none; }
-.room .tw { animation: twinkle 1.6s steps(2) infinite; }
-@keyframes twinkle { 50% { opacity: .15; } }
-.room .planet { position: absolute; right: 6%; top: 6%; width: 66px; height: 66px; image-rendering: pixelated; pointer-events: none; }
-.room .comet { position: absolute; top: 8%; left: -20%; width: 18px; height: 3px; background: linear-gradient(90deg, transparent, #fff 70%, #fff); pointer-events: none; animation: comet 9s steps(40) infinite; }
-@keyframes comet { 0%, 70% { transform: translate(0, 0); opacity: 0; } 71% { opacity: 1; } 100% { transform: translate(140vw, 60px); opacity: 1; } }
-.room .rwall { background: transparent; border-bottom: 0; z-index: 1; }
-.room .rwall::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 6px; background: repeating-linear-gradient(90deg, #5b5bff 0 12px, #000 12px 15px, #19d3ff 15px 27px, #000 27px 30px); }
-.room .rcase { border-radius: 0; background: #14143a; box-shadow: 0 0 0 3px #e9e9ff, 0 0 0 6px #000, 6px 6px 0 6px rgba(0,0,0,.6); }
-.room .rcase img { border-radius: 0; image-rendering: auto; }
-.room .rcase small, .room .wlock, .room .rname { font-family: "Press Start 2P", ui-monospace, monospace; font-weight: 400; }
-.room .rcase small { font-size: 6px; bottom: -20px; color: #cfd3ff; }
-.room .wlock { font-size: 8px; line-height: 1.8; color: #cfd3ff; text-align: center; padding: 0 18px; text-shadow: 2px 2px 0 #000; }
-.room .rfloor { background-color: #2a2c45; background-size: 48px 48px; background-position: 0 0; image-rendering: pixelated; }
-.room .ravatar { transition: left .6s steps(6), top .6s steps(6); }
-.room .ravatar .char { filter: none; }
-.room .ravatar .char canvas { display: block; image-rendering: pixelated; }
-.room .ravatar::after { width: 30px; height: 6px; border-radius: 0; background: rgba(0,0,0,.45); }
-.room .ravatar .rname { font-size: 7px; color: #fff; background: #000; border-radius: 0; padding: 4px 5px 3px; box-shadow: 0 0 0 2px #fff; }
-.room .ravatar.me .rname { background: #e80012; box-shadow: 0 0 0 2px #fff; }
-.room .ravatar.visitor .rname { background: #000; color: #9da3d6; box-shadow: 0 0 0 2px #5b5bff; }
-.room .ravatar.walk .char { animation: hop .3s steps(2) infinite alternate; }
-.room .empty { color: #cfd3ff; font: 400 9px "Press Start 2P", monospace; }
-.rpeek.px { background: #11112e; color: #fff; border-radius: 0; box-shadow: 0 0 0 3px #e9e9ff, 0 0 0 6px #000, 8px 8px 0 6px rgba(0,0,0,.5); }
-.rpeek.px .rpt b { font: 400 11px/1.4 "Press Start 2P", monospace; } .rpeek.px .rpt small { color: #a9addb; }
-.rpeek.px .rfan img, .rpeek.px .rlock, .rpeek.px .big, .rpeek.px .rx { border-radius: 0; }
-.rpeek.px .rlock { background: #1d1d48; color: #cfd3ff; }
-.rpeek.px .big.ghost { background: #1d1d48; color: #fff; }
-.rpeek.px .rpt canvas { image-rendering: pixelated; }
-.hud .htitle b { font: 400 14px/1.5 "Press Start 2P", monospace; letter-spacing: 0; }
-.hud .hbtn { border-radius: 0; background: #fff; box-shadow: 0 0 0 2px #111, 3px 3px 0 2px #111; }
-.hud { flex-wrap: wrap; } .hud .htitle { flex: 1 1 100%; } .hud .htitle small { margin-top: 2px; }
-.hud .hbtns { flex: 1 1 100%; gap: 9px; padding: 0 4px 4px 2px; } .hud .hbtn { flex: 1; min-width: 0; }
-.rpeek.px .rx { background: #1d1d48; color: #fff; }
-.dprev canvas { image-rendering: pixelated; }
-/* gym rooms */
-.room.gymroom { height: min(48svh, 400px); background: #111; box-shadow: 0 0 0 3px #000, 0 0 0 6px var(--edge, #5b5bff), 0 0 0 9px #000; }
-.room.gymroom .rfloor { top: 0; background-size: 100% 100%; background-repeat: no-repeat; }
-.gyms { display: flex; gap: 8px; overflow-x: auto; padding: 4px 4px 10px; margin: 0 -2px; scrollbar-width: none; } .gyms::-webkit-scrollbar { display: none; }
-.gym { flex: none; display: flex; align-items: center; gap: 5px; border: 0; background: #fff; padding: 6px 10px; cursor: pointer; box-shadow: 0 0 0 2px #111; font: 700 11.5px Poppins, sans-serif; }
-.gym span { font-size: 15px; line-height: 1; } .gym small { font: inherit; }
-.gym.on { background: #111; color: #fff; box-shadow: 0 0 0 2px #111, 3px 3px 0 2px #e80012; }
-.rpeek.px .rmenu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.rpeek.px .rbtn { display: grid; justify-items: center; gap: 4px; padding: 12px 4px; border: 0; background: #1d1d48; color: #fff; cursor: pointer; box-shadow: 0 0 0 2px #e9e9ff; }
-.rpeek.px .rbtn span { font-size: 22px; line-height: 1; } .rpeek.px .rbtn b { font: 400 7.5px/1.5 "Press Start 2P", monospace; text-align: center; }
-.rpeek.px .rbtn:disabled { opacity: .45; } .rpeek.px .rnote { color: #a9addb; font: 500 11px Poppins, sans-serif; }
-.room .ravatar.dance .char { animation: boogie .3s steps(2) infinite alternate; } @keyframes boogie { from { transform: translateY(0) rotate(-8deg); } to { transform: translateY(-6px) rotate(8deg); } }
-.room .note { position: absolute; z-index: 3; color: #fff; font: 400 12px "Press Start 2P", monospace; text-shadow: 2px 2px 0 #000; pointer-events: none; opacity: 0; animation: floatup 1.4s steps(7) forwards; }
-@keyframes floatup { 0% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-40px); } }
-.room .deco { position: absolute; width: 30px; height: 30px; transform: translate(-50%, -50%); image-rendering: pixelated; pointer-events: none; z-index: 0; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
-.deco.flick { animation: flick .45s steps(2) infinite; } @keyframes flick { 50% { transform: translate(-50%, -58%) scale(1.08, 1.22); opacity: .85; } }
-.deco.bob { animation: bob 1.4s steps(4) infinite; } @keyframes bob { 50% { transform: translate(-50%, -80%); opacity: .6; } }
-.deco.sway { animation: sway 1.6s steps(3) infinite alternate; } @keyframes sway { from { transform: translate(-50%, -50%) rotate(-7deg); } to { transform: translate(-50%, -50%) rotate(7deg); } }
-.deco.zap { animation: zap 1.2s steps(1) infinite; } @keyframes zap { 0%, 60% { opacity: 1; } 61%, 70% { opacity: 0; } 71%, 80% { opacity: 1; } 81%, 100% { opacity: .2; } }
-.deco.float { animation: floaty 2s steps(5) infinite alternate; } @keyframes floaty { to { transform: translate(-50%, -75%); } }
-.deco.twinkle { animation: twinkle2 1.3s steps(3) infinite; } @keyframes twinkle2 { 50% { opacity: .35; transform: translate(-50%, -50%) scale(.8); } }
-.deco.wobble { animation: wobble 2.2s steps(2) infinite; } @keyframes wobble { 50% { transform: translate(-50%, -54%); } }
+/* rooms, in Code's own style */
+.room.gymroom { height: min(54svh, 440px); margin: 4px 0 0; border-radius: 24px; background: #f7f1ea; box-shadow: inset 0 0 0 1px rgba(0,0,0,.06), 0 10px 28px rgba(0,0,0,.08); }
+.room.gymroom .rfloor { top: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.ravatar .char { filter: drop-shadow(0 4px 6px rgba(0,0,0,.14)); }
+.ravatar::after { display: none; }
+.ravatar .rname { box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+.ravatar.dance .char { animation: boogie .32s ease-in-out infinite alternate; } @keyframes boogie { from { transform: translateY(0) rotate(-8deg); } to { transform: translateY(-8px) rotate(8deg); } }
+.room .note { position: absolute; z-index: 3; font-size: 18px; pointer-events: none; opacity: 0; animation: floatup 1.4s ease-out forwards; }
+@keyframes floatup { 0% { opacity: 1; transform: translateY(0) scale(.8); } 100% { opacity: 0; transform: translateY(-48px) scale(1.1); } }
+.room .deco { position: absolute; transform: translate(-50%, -50%); font-size: 22px; pointer-events: none; animation: drift 3s ease-in-out infinite alternate; filter: drop-shadow(0 2px 4px rgba(0,0,0,.15)); }
+@keyframes drift { from { transform: translate(-50%, -50%) rotate(-6deg); } to { transform: translate(-50%, -62%) rotate(6deg); } }
+.room .rbadge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 28px; pointer-events: none; }
+.gyms { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 10px; scrollbar-width: none; } .gyms::-webkit-scrollbar { display: none; }
+.gym { flex: none; display: flex; align-items: center; gap: 5px; border: 0; border-radius: 99px; background: var(--soft); padding: 8px 12px; cursor: pointer; font: 700 12.5px Poppins, sans-serif; color: var(--ink); }
+.gym span { font-size: 14px; line-height: 1; } .gym small { font: inherit; } .gym.on { background: #111; color: #fff; }
+.rmenu { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.rbtn { display: flex; align-items: center; gap: 10px; padding: 14px; border: 0; border-radius: 16px; background: var(--soft); color: var(--ink); cursor: pointer; text-align: left; }
+.rbtn span { font-size: 20px; line-height: 1; } .rbtn b { font: 700 13px Poppins, sans-serif; }
+.rbtn:first-child { background: #111; color: #fff; }
+.hud { flex-wrap: wrap; } .hud .htitle { flex: 1 1 100%; } .hud .hbtns { flex: 1 1 100%; } .hud .hbtn { flex: 1; min-width: 0; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -667,157 +628,128 @@ function when(at) {
   return d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
 }
 /* ---------- Cute avatars: a little character everyone can dress up ---------- */
-const LOOKS = {
-  skin: ["#ffe0c7", "#f5c9a0", "#e0a878", "#b97a4c", "#8a5534", "#5e3a22"],
-  hair: ["none", "short", "spiky", "bob", "long", "bun", "cap", "beanie"],
-  hairColor: ["#1c1c1e", "#5a3a22", "#c98a3a", "#f2d16b", "#e80012", "#7b5cff", "#2fa8ff", "#f4f4f5"],
-  outfit: ["#e80012", "#111111", "#2f6bff", "#18a659", "#ffb020", "#ff6fae", "#7b5cff", "#f4f4f5"],
-  extra: ["none", "glasses", "shades", "crown", "ball", "star", "headset"],
+const LOOKS = {   // creatures, not people: pick one, colour it, dress it up
+  species: ["cat", "fox", "bear", "bunny", "frog", "panda", "alien", "robot"],
+  color: ["#ff9f43", "#f6c28b", "#a47551", "#f4f4f5", "#7bd88f", "#9b8cff", "#ff8fb1", "#5ec8ff", "#c7ccd6", "#3a3a40"],
+  outfit: ["none", "#e80012", "#111111", "#2f6bff", "#18a659", "#ffb020", "#ff6fae", "#7b5cff"],
+  extra: ["none", "glasses", "shades", "crown", "cap", "headset", "flower", "star"],
   face: ["smile", "grin", "wink", "cool", "surprised"],
 };
+const SPECIES_COLOR = { cat: "#ff9f43", fox: "#ff7a3d", bear: "#a47551", bunny: "#f4f4f5", frog: "#7bd88f", panda: "#f4f4f5", alien: "#9b8cff", robot: "#c7ccd6" };
 function lookFor(p) {
-  if (p.look) return p.look;
-  let h = 0; for (const ch of String(p.code || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const pick = (k, n) => LOOKS[k][(h >>> n) % LOOKS[k].length];
-  return { skin: pick("skin", 1), hair: pick("hair", 3), hairColor: pick("hairColor", 6), outfit: p.color && p.color !== "#111111" ? p.color : pick("outfit", 9), extra: pick("extra", 12), face: pick("face", 15) };
+  let h = 0; for (const ch of String((p && p.code) || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const pick = (k, n) => LOOKS[k][(h >>> n) % LOOKS[k].length], sp = pick("species", 1);
+  const base = { species: sp, color: SPECIES_COLOR[sp], outfit: pick("outfit", 7), extra: pick("extra", 11), face: pick("face", 15) };
+  const L = (p && p.look) || {}; const out = { ...base };
+  Object.keys(LOOKS).forEach((k) => { if (LOOKS[k].includes(L[k])) out[k] = L[k]; });
+  if (!LOOKS.species.includes(L.species)) out.color = SPECIES_COLOR[out.species];
+  return out;
 }
+function shade(hex, f) { const n = parseInt(hex.slice(1), 16), c = (v) => Math.max(0, Math.min(255, Math.round(v * f))); return "#" + [n >> 16, (n >> 8) & 255, n & 255].map((v) => c(v).toString(16).padStart(2, "0")).join(""); }
 function charSVG(look, size) {
-  const L = { ...lookFor({ code: "x" }), ...look }, ns = "http://www.w3.org/2000/svg";
-  const hair = { none: "", short: '<path d="M27 30c0-13 9-20 21-20s21 7 21 20c-5-6-12-8-21-8s-16 2-21 8z" fill="HC"/>',
-    spiky: '<path d="M26 31l3-14 6 6 4-12 6 9 5-11 5 11 6-9 4 12 6-6 3 14c-6-5-13-7-22-7s-16 2-26 7z" fill="HC"/>',
-    bob: '<path d="M24 44c-2-22 9-34 24-34s26 12 24 34c-3 0-5-3-6-8-1-9-8-13-18-13s-17 4-18 13c-1 5-3 8-6 8z" fill="HC"/>',
-    long: '<path d="M22 64c-4-30 6-54 26-54s30 24 26 54h-8c0-12-1-22-2-30-3-8-9-11-16-11s-13 3-16 11c-1 8-2 18-2 30z" fill="HC"/>',
-    bun: '<circle cx="48" cy="9" r="8" fill="HC"/><path d="M27 31c0-13 9-20 21-20s21 7 21 20c-5-6-12-8-21-8s-16 2-21 8z" fill="HC"/>',
-    cap: '<path d="M25 30c0-12 10-20 23-20s23 8 23 20z" fill="HC"/><path d="M48 28h30c2 0 2 4 0 4H48z" fill="HC"/><circle cx="48" cy="11" r="2.5" fill="#fff"/>',
-    beanie: '<path d="M25 31c0-14 10-22 23-22s23 8 23 22z" fill="HC"/><rect x="24" y="27" width="48" height="7" rx="3.5" fill="HC" opacity=".8"/><circle cx="48" cy="8" r="4.5" fill="HC"/>' }[L.hair] || "";
-  const face = { smile: '<path d="M42 46c3 3 9 3 12 0" stroke="#3a2a22" stroke-width="2.4" fill="none" stroke-linecap="round"/>',
-    grin: '<path d="M41 45h14c0 6-14 6-14 0z" fill="#3a2a22"/>', wink: '<path d="M42 46c3 3 9 3 12 0" stroke="#3a2a22" stroke-width="2.4" fill="none" stroke-linecap="round"/>',
-    cool: '<path d="M43 47h10" stroke="#3a2a22" stroke-width="2.4" stroke-linecap="round"/>', surprised: '<circle cx="48" cy="47" r="3" fill="#3a2a22"/>' }[L.face] || "";
-  const eyes = L.face === "wink" ? '<circle cx="40" cy="37" r="3" fill="#2a1f1a"/><path d="M53 37h6" stroke="#2a1f1a" stroke-width="2.6" stroke-linecap="round"/>' : '<circle cx="40" cy="37" r="3.2" fill="#2a1f1a"/><circle cx="56" cy="37" r="3.2" fill="#2a1f1a"/><circle cx="41" cy="36" r="1" fill="#fff"/><circle cx="57" cy="36" r="1" fill="#fff"/>';
-  const extra = { none: "", glasses: '<g fill="none" stroke="#1c1c1e" stroke-width="2"><circle cx="40" cy="37" r="6"/><circle cx="56" cy="37" r="6"/><path d="M46 37h4"/></g>',
-    shades: '<path d="M32 33h14l-1 7c-1 3-10 3-12 0zM50 33h14l-1 7c-1 3-10 3-12 0zM46 34h4" fill="#111" stroke="#111" stroke-width="1.5"/>',
-    crown: '<path d="M34 14l4-10 5 7 5-9 5 9 5-7 4 10z" fill="#ffc83d" stroke="#e0a400" stroke-width="1.2"/>',
-    ball: '<g transform="translate(70 70)"><circle r="8" fill="#fff" stroke="#111" stroke-width="1.6"/><path d="M-8 0a8 8 0 0 1 16 0z" fill="#e80012" stroke="#111" stroke-width="1.6"/><circle r="2.6" fill="#fff" stroke="#111" stroke-width="1.6"/></g>',
-    star: '<path d="M70 8l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#ffc83d"/>',
-    headset: '<path d="M27 38c0-15 9-24 21-24s21 9 21 24" stroke="#1c1c1e" stroke-width="3" fill="none"/><rect x="22" y="34" width="8" height="12" rx="3" fill="#1c1c1e"/><rect x="66" y="34" width="8" height="12" rx="3" fill="#1c1c1e"/>' }[L.extra] || "";
-  const svg = `<svg xmlns="${ns}" viewBox="0 0 96 104" width="${size}" height="${Math.round(size * 104 / 96)}">
-    <ellipse cx="48" cy="100" rx="24" ry="4" fill="rgba(0,0,0,.12)"/>
-    <path d="M24 98c0-18 10-30 24-30s24 12 24 30z" fill="${L.outfit}"/><path d="M40 70l8 9 8-9" fill="#fff" opacity=".9"/>
-    <circle cx="48" cy="38" r="22" fill="${L.skin}"/>
-    ${hair.replace(/HC/g, L.hairColor)}${eyes}<circle cx="34" cy="45" r="3.4" fill="#ff8a9a" opacity=".55"/><circle cx="62" cy="45" r="3.4" fill="#ff8a9a" opacity=".55"/>${face}${extra}</svg>`;
+  const L = { ...lookFor({ code: "x" }), ...look }, C = L.color, D = shade(C, .82), ink = "#2a2230", light = C === "#f4f4f5" || C === "#f6c28b" || C === "#c7ccd6";
+  const sp = L.species, robot = sp === "robot";
+  const ears = { cat: `<path d="M27 26 L31 6 L45 20 Z" fill="${C}"/><path d="M69 26 L65 6 L51 20 Z" fill="${C}"/><path d="M31 21 L33 11 L40 19Z" fill="#ffb3c1"/><path d="M65 21 L63 11 L56 19Z" fill="#ffb3c1"/>`,
+    fox: `<path d="M25 28 L27 2 L46 20 Z" fill="${C}"/><path d="M71 28 L69 2 L50 20 Z" fill="${C}"/><path d="M27 10 L27 3 L33 9Z" fill="${ink}"/><path d="M69 10 L69 3 L63 9Z" fill="${ink}"/>`,
+    bear: `<circle cx="28" cy="18" r="10" fill="${C}"/><circle cx="68" cy="18" r="10" fill="${C}"/><circle cx="28" cy="18" r="5" fill="${D}"/><circle cx="68" cy="18" r="5" fill="${D}"/>`,
+    bunny: `<rect x="29" y="-6" width="12" height="34" rx="6" fill="${C}"/><rect x="55" y="-6" width="12" height="34" rx="6" fill="${C}"/><rect x="32" y="-2" width="6" height="24" rx="3" fill="#ffb3c1"/><rect x="58" y="-2" width="6" height="24" rx="3" fill="#ffb3c1"/>`,
+    frog: `<circle cx="34" cy="20" r="11" fill="${C}"/><circle cx="62" cy="20" r="11" fill="${C}"/>`,
+    panda: `<circle cx="28" cy="18" r="10" fill="${ink}"/><circle cx="68" cy="18" r="10" fill="${ink}"/>`,
+    alien: `<path d="M38 18 L32 4" stroke="${D}" stroke-width="3" stroke-linecap="round"/><path d="M58 18 L64 4" stroke="${D}" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="4" r="4" fill="#ffd23f"/><circle cx="64" cy="4" r="4" fill="#ffd23f"/>`,
+    robot: `<path d="M48 16 V5" stroke="${D}" stroke-width="3"/><circle cx="48" cy="4" r="4" fill="#e80012"/><rect x="20" y="32" width="6" height="14" rx="3" fill="${D}"/><rect x="70" y="32" width="6" height="14" rx="3" fill="${D}"/>` }[sp] || "";
+  const head = robot ? `<rect x="24" y="15" width="48" height="44" rx="14" fill="${C}"/><rect x="31" y="24" width="34" height="26" rx="9" fill="#2a2a33"/>`
+    : sp === "alien" ? `<ellipse cx="48" cy="38" rx="27" ry="24" fill="${C}"/>` : `<circle cx="48" cy="38" r="24" fill="${C}"/>`;
+  const muzzle = { fox: `<path d="M34 44 Q48 62 62 44 Q55 40 48 41 Q41 40 34 44Z" fill="#fff"/>`, bear: `<ellipse cx="48" cy="47" rx="10" ry="7" fill="${shade(C, 1.25)}"/>`, panda: `<ellipse cx="38" cy="38" rx="7" ry="8" fill="${ink}" transform="rotate(-20 38 38)"/><ellipse cx="58" cy="38" rx="7" ry="8" fill="${ink}" transform="rotate(20 58 38)"/>` }[sp] || "";
+  const ec = robot ? "#7df9ff" : sp === "panda" ? "#fff" : ink;
+  const eyes = sp === "frog" ? `<circle cx="34" cy="20" r="6" fill="#fff"/><circle cx="62" cy="20" r="6" fill="#fff"/><circle cx="35" cy="21" r="3.4" fill="${ink}"/>${L.face === "wink" ? `<path d="M58 21h8" stroke="${ink}" stroke-width="2.6" stroke-linecap="round"/>` : `<circle cx="61" cy="21" r="3.4" fill="${ink}"/>`}`
+    : sp === "alien" ? `<ellipse cx="38" cy="36" rx="7" ry="9" fill="${ink}"/>${L.face === "wink" ? `<path d="M53 37h10" stroke="${ink}" stroke-width="3" stroke-linecap="round"/>` : `<ellipse cx="58" cy="36" rx="7" ry="9" fill="${ink}"/><circle cx="60" cy="33" r="2" fill="#fff"/>`}<circle cx="40" cy="33" r="2" fill="#fff"/>`
+    : `<circle cx="39" cy="37" r="3.3" fill="${ec}"/>${L.face === "wink" ? `<path d="M54 37h7" stroke="${ec}" stroke-width="2.6" stroke-linecap="round"/>` : `<circle cx="57" cy="37" r="3.3" fill="${ec}"/>`}${robot ? "" : `<circle cx="40" cy="36" r="1" fill="#fff"/><circle cx="58" cy="36" r="1" fill="#fff"/>`}`;
+  const mc = robot ? "#7df9ff" : ink, my = sp === "frog" ? 47 : 47;
+  const mouth = { smile: `<path d="M43 ${my}c2.5 3 7.5 3 10 0" stroke="${mc}" stroke-width="2.3" fill="none" stroke-linecap="round"/>`, grin: `<path d="M42 ${my - 1}h12c0 6-12 6-12 0z" fill="${mc}"/>`, wink: `<path d="M43 ${my}c2.5 3 7.5 3 10 0" stroke="${mc}" stroke-width="2.3" fill="none" stroke-linecap="round"/>`, cool: `<path d="M44 ${my + 1}h8" stroke="${mc}" stroke-width="2.3" stroke-linecap="round"/>`, surprised: `<circle cx="48" cy="${my + 1}" r="2.6" fill="${mc}"/>` }[L.face] || "";
+  const nose = sp === "cat" || sp === "bunny" || sp === "fox" || sp === "bear" || sp === "panda" ? `<path d="M46 42.5h4l-2 2.2z" fill="${ink}"/>` : "";
+  const cheeks = robot ? "" : `<circle cx="32" cy="45" r="3.6" fill="#ff8a9a" opacity=".45"/><circle cx="64" cy="45" r="3.6" fill="#ff8a9a" opacity=".45"/>`;
+  const extra = { glasses: `<g fill="none" stroke="${ink}" stroke-width="2"><circle cx="39" cy="37" r="6.5"/><circle cx="57" cy="37" r="6.5"/><path d="M45.5 37h5"/></g>`,
+    shades: `<path d="M30 32h15l-1 7c-1 3-11 3-13 0zM51 32h15l-1 7c-1 3-11 3-13 0zM45 33h6" fill="#111" stroke="#111" stroke-width="1.5"/>`,
+    crown: `<path d="M35 15l4-11 5 7 4-9 4 9 5-7 4 11z" fill="#ffc83d" stroke="#e0a400" stroke-width="1.2"/>`,
+    cap: `<path d="M26 26c0-12 10-18 22-18s22 6 22 18z" fill="#e80012"/><path d="M48 24h28c2 0 2 4 0 4H48z" fill="#b8000e"/>`,
+    headset: `<path d="M24 38c0-16 10-25 24-25s24 9 24 25" stroke="#1c1c1e" stroke-width="3" fill="none"/><rect x="19" y="33" width="8" height="13" rx="3" fill="#1c1c1e"/><rect x="69" y="33" width="8" height="13" rx="3" fill="#1c1c1e"/>`,
+    flower: `<g transform="translate(66 18)"><circle r="4" cx="0" cy="-5" fill="#ff8fb1"/><circle r="4" cx="5" cy="0" fill="#ff8fb1"/><circle r="4" cx="0" cy="5" fill="#ff8fb1"/><circle r="4" cx="-5" cy="0" fill="#ff8fb1"/><circle r="3" fill="#ffd23f"/></g>`,
+    star: `<path d="M72 6l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#ffc83d"/>` }[L.extra] || "";
+  const scarf = L.outfit && L.outfit !== "none" ? `<path d="M30 66c10 6 26 6 36 0v6c-10 6-26 6-36 0z" fill="${L.outfit}"/><path d="M58 70l6 12-7 1-3-11z" fill="${L.outfit}"/>` : "";
+  const body = robot ? `<rect x="28" y="60" width="40" height="34" rx="12" fill="${C}"/><circle cx="48" cy="76" r="5" fill="#e80012"/>` : `<path d="M26 96c0-20 9-34 22-34s22 14 22 34z" fill="${C}"/><ellipse cx="48" cy="84" rx="12" ry="11" fill="#fff" opacity="${light ? ".6" : ".35"}"/>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 96 112" width="${size}" height="${Math.round(size * 112 / 96)}"><ellipse cx="48" cy="100" rx="22" ry="4" fill="rgba(0,0,0,.12)"/>${body}${scarf}${ears}${head}${muzzle}${eyes}${nose}${cheeks}${mouth}${extra}</svg>`;
   const w = el("span", "char"); w.innerHTML = svg; return w;
 }
-/* 8-bit look: the same character, drawn small then blown up with chunky pixels */
-const PXC = new Map();
-function pixChar(look, size) {
-  const w = el("span", "char"), L = { ...lookFor({ code: "x" }), ...look }, key = JSON.stringify(L);
-  const cv = document.createElement("canvas"); cv.style.width = size + "px"; cv.style.height = Math.round(size * 104 / 96) + "px"; w.append(cv);
-  const paint = (src) => { cv.width = src.width; cv.height = src.height; cv.getContext("2d").drawImage(src, 0, 0); };
-  if (PXC.has(key)) { paint(PXC.get(key)); return w; }
-  const img = new Image(), GW = 30, GH = 33;
-  img.onload = () => {
-    const c = document.createElement("canvas"); c.width = GW; c.height = GH; const x = c.getContext("2d"); x.imageSmoothingEnabled = true; x.drawImage(img, 0, 0, GW, GH);
-    const d = x.getImageData(0, 0, GW, GH), p = d.data, solid = (i, j) => i >= 0 && j >= 0 && i < GW && j < GH && p[(j * GW + i) * 4 + 3] === 255;
-    for (let k = 3; k < p.length; k += 4) p[k] = p[k] > 110 ? 255 : 0;
-    const edge = [];
-    for (let j = 0; j < GH; j++) for (let i = 0; i < GW; i++) if (!solid(i, j) && (solid(i - 1, j) || solid(i + 1, j) || solid(i, j - 1) || solid(i, j + 1))) edge.push((j * GW + i) * 4);
-    edge.forEach((o) => { p[o] = 17; p[o + 1] = 17; p[o + 2] = 28; p[o + 3] = 255; });
-    x.putImageData(d, 0, 0); PXC.set(key, c); paint(c);
-  };
-  img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(charSVG(L, 96).innerHTML);
-  return w;
-}
-function pxTex(w, h, draw) { const c = document.createElement("canvas"); c.width = w; c.height = h; const x = c.getContext("2d"); draw(x); return c.toDataURL(); }
-let PXBG = null;
-function spaceTextures() {
-  if (PXBG) return PXBG; let seed = 7; const r = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-  const stars = (n, cols) => pxTex(120, 80, (x) => { for (let i = 0; i < n; i++) { x.fillStyle = cols[Math.floor(r() * cols.length)]; const s = r() > .9 ? 2 : 1; x.fillRect(Math.floor(r() * 120), Math.floor(r() * 80), s, s); } });
-  const sky = stars(70, ["#ffffff", "#9fb4ff", "#ffe79a", "#6d6dbf", "#6d6dbf"]), tw = stars(14, ["#ffffff", "#19d3ff", "#ff8ad8"]);
-  const floor = pxTex(16, 16, (x) => { x.fillStyle = "#34365a"; x.fillRect(0, 0, 16, 16); x.fillStyle = "#3d4068"; x.fillRect(1, 1, 14, 14); x.fillStyle = "#23243d"; x.fillRect(0, 15, 16, 1); x.fillRect(15, 0, 1, 16); x.fillStyle = "#4a4e80"; x.fillRect(1, 1, 14, 1); x.fillRect(1, 1, 1, 14); x.fillStyle = "#23243d"; [[3, 3], [12, 3], [3, 12], [12, 12]].forEach(([a, b]) => x.fillRect(a, b, 1, 1)); });
-  const planet = pxTex(22, 22, (x) => { for (let j = 0; j < 22; j++) for (let i = 0; i < 22; i++) { const dx = i - 10.5, dy = j - 10.5, dd = dx * dx + dy * dy; if (dd > 81) continue; const l = (dx + dy) / 13; x.fillStyle = l < -.35 ? "#ff8ad8" : l < .25 ? (((j + (i >> 2)) % 6) < 2 ? "#b84dd6" : "#d16ae8") : "#6b2a9e"; x.fillRect(i, j, 1, 1); } x.fillStyle = "#ffd36b"; for (let i = 0; i < 22; i++) { const y = Math.round(11 + (i - 11) * .35); if ((i < 3 || i > 18)) x.fillRect(i, y, 1, 1); } });
-  return (PXBG = { sky, tw, floor, planet });
-}
-/* Gym floors: pick an element for your room, drawn as an 8-bit battle arena */
+const pixChar = charSVG;
+/* Scenes: your home, and a gym for every base */
 const GYMS = [
-  ["fire", "🔥", "Fire", ["#8a2a12", "#a3361a", "#3a0e06", "#ffb347", "#ff5a1f", "#ffd23f"], ["...#...", "..##...", "..###..", ".##+##.", ".#+++#.", ".#+++#.", "..###.."]],
-  ["water", "💧", "Water", ["#1b4f8f", "#1f5ea8", "#0b2347", "#9fe3ff", "#3fb6ff", "#e6f8ff"], ["...#...", "..###..", ".#####.", "##+####", "#+#####", ".#####.", "..###.."]],
-  ["grass", "🌿", "Grass", ["#2f6b2a", "#387d31", "#133011", "#c8f59a", "#5fcf3f", "#e9ffd0"], ["....###", "..####+", ".###+##", ".##+###", ".#+###.", "+####..", "+......"]],
-  ["electric", "⚡", "Electric", ["#7d6d10", "#948214", "#332b05", "#fff6a0", "#ffd23f", "#ffffff"], ["...###.", "..###..", ".###...", ".#####.", "...###.", "..###..", ".##...."]],
-  ["psychic", "🔮", "Psychic", ["#5a2a7a", "#6a3290", "#24103a", "#ffc2f2", "#ff6fd8", "#ffffff"], ["..###..", ".#+++#.", "#++#++#", "#+###+#", "#++#++#", ".#+++#.", "..###.."]],
-  ["ice", "❄️", "Ice", ["#5f97ba", "#6fa8cb", "#24435a", "#ffffff", "#e6fbff", "#9fe3ff"], ["#..#..#", ".#.#.#.", "..###..", "#######", "..###..", ".#.#.#.", "#..#..#"]],
-  ["rock", "🪨", "Rock", ["#6b5a3e", "#7a6848", "#2e2618", "#e8d7a8", "#b89a5e", "#e8d7a8"], ["..###..", ".##+##.", "##+####", "#####+#", "#+#####", ".#####.", "......."]],
-  ["dark", "🌙", "Dark", ["#2a2438", "#332c44", "#0e0b16", "#a99cd6", "#7b5cff", "#d9cfff"], ["..####.", ".###...", "###....", "###....", "###....", ".###...", "..####."]],
+  ["fire", "🔥", "Fire", { arena: "#fff4ee", side: ["#ff6a3d", "#ffb36b"], line: "#ff6a3d" }],
+  ["water", "💧", "Water", { arena: "#eef8ff", side: ["#3fa9f5", "#9fdcff"], line: "#3fa9f5" }],
+  ["grass", "🌿", "Grass", { arena: "#effaee", side: ["#45b562", "#9ee39a"], line: "#45b562" }],
+  ["electric", "⚡", "Electric", { arena: "#fffbea", side: ["#ffc21a", "#ffe57a"], line: "#e0a400" }],
+  ["psychic", "🔮", "Psychic", { arena: "#f8f1ff", side: ["#a97bff", "#ff9fd8"], line: "#a97bff" }],
+  ["ice", "❄️", "Ice", { arena: "#f3fbff", side: ["#9fdcff", "#e8f7ff"], line: "#5ec8ff" }],
+  ["rock", "🪨", "Rock", { arena: "#f8f3ea", side: ["#a88d68", "#d8c3a0"], line: "#a88d68" }],
+  ["dark", "🌙", "Dark", { arena: "#eeedf4", side: ["#2f2a45", "#5a4f86"], line: "#5a4f86" }],
 ];
-const GYMTEX = new Map();
+const svgURL = (body) => "data:image/svg+xml;charset=utf-8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" preserveAspectRatio="xMidYMid slice">${body}</svg>`);
+const SCENE = new Map();
 function gymTex(id) {
-  if (GYMTEX.has(id)) return GYMTEX.get(id);
-  const g = GYMS.find((x) => x[0] === id) || GYMS[0], [a, b, edge, line, c1, c2] = g[3], W = 96, H = 96;
-  const url = pxTex(W, H, (x) => {
-    for (let j = 0; j < H; j += 8) for (let i = 0; i < W; i += 8) { x.fillStyle = ((i + j) / 8) % 2 ? a : b; x.fillRect(i, j, 8, 8); x.fillStyle = "rgba(0,0,0,.18)"; x.fillRect(i, j + 7, 8, 1); }
-    x.fillStyle = edge; x.fillRect(0, 0, W, 4); x.fillRect(0, H - 4, W, 4); x.fillRect(0, 0, 4, H); x.fillRect(W - 4, 0, 4, H);
-    terrain(x, id, 4, 4, 17, H - 8); terrain(x, id, W - 21, 4, 17, H - 8);   // the gym's element along both sides
-    x.fillStyle = edge; x.fillRect(21, 4, 1, H - 8); x.fillRect(W - 22, 4, 1, H - 8);
-    x.fillStyle = line; x.fillRect(26, 10, W - 52, 1); x.fillRect(26, H - 11, W - 52, 1); x.fillRect(26, 10, 1, H - 20); x.fillRect(W - 27, 10, 1, H - 20); x.fillRect(26, H / 2, W - 52, 1);
-    for (let t = 0; t < 360; t += 4) { const r = t * Math.PI / 180; x.fillRect(Math.round(W / 2 + Math.cos(r) * 16), Math.round(H / 2 + Math.sin(r) * 16), 1, 1); }
-    const em = g[4], s = 2, ox = W / 2 - 7, oy = H / 2 - 7;
-    em.forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = ch === "#" ? c1 : c2; x.fillRect(ox + i * s, oy + j * s, s, s); }));
-    [[30, 14], [W - 37, 14], [30, H - 21], [W - 37, H - 21]].forEach(([px, py]) => em.forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = ch === "#" ? c1 : c2; x.globalAlpha = .55; x.fillRect(px + i, py + j, 1, 1); x.globalAlpha = 1; })));
-  });
-  const out = { url, edge, line, c1 }; GYMTEX.set(id, out); return out;
+  if (SCENE.has(id)) return SCENE.get(id);
+  const g = GYMS.find((x) => x[0] === id) || GYMS[0], T = g[3], [s1, s2] = T.side;
+  const side = (x0, flip) => {
+    let o = `<rect x="${x0}" y="0" width="74" height="420" fill="url(#sg)"/>`;
+    for (let i = 0; i < 7; i++) { const cy = 30 + i * 60, cx = x0 + (flip ? 30 : 44) + (i % 2 ? 10 : -6);
+      o += { fire: `<path d="M${cx} ${cy + 22}c-14 0-20-10-14-22 3 6 7 7 8 2 1-8 6-14 6-22 10 8 16 20 14 30-2 8-7 12-14 12z" fill="#fff" opacity=".35"/>`,
+        water: `<path d="M${x0} ${cy}q18-10 37 0t37 0" stroke="#fff" stroke-width="4" fill="none" opacity=".55" stroke-linecap="round"/>`,
+        grass: `<circle cx="${cx}" cy="${cy}" r="20" fill="#fff" opacity=".18"/><circle cx="${cx - 8}" cy="${cy + 6}" r="4" fill="#ff8fb1"/><circle cx="${cx + 9}" cy="${cy - 4}" r="3.5" fill="#fff"/>`,
+        electric: `<path d="M${cx + 6} ${cy - 18}l-14 20h10l-6 18 16-24h-10z" fill="#fff" opacity=".6"/>`,
+        psychic: `<circle cx="${cx}" cy="${cy}" r="${8 + (i % 3) * 4}" fill="#fff" opacity=".3"/>`,
+        ice: `<path d="M${cx} ${cy - 16}l12 16-12 16-12-16z" fill="#fff" opacity=".7"/>`,
+        rock: `<ellipse cx="${cx}" cy="${cy}" rx="22" ry="15" fill="#fff" opacity=".2"/>`,
+        dark: `<circle cx="${cx}" cy="${cy}" r="1.8" fill="#fff" opacity=".7"/><circle cx="${cx + 14}" cy="${cy + 18}" r="1.2" fill="#fff" opacity=".5"/>` }[id] || ""; }
+    return o;
+  };
+  const body = `<defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${s1}"/><stop offset="1" stop-color="${s2}"/></linearGradient></defs>
+    <rect width="360" height="420" fill="${T.arena}"/>${side(0)}${side(286, 1)}
+    <rect x="86" y="20" width="188" height="380" rx="26" fill="none" stroke="${T.line}" stroke-width="3" opacity=".35"/>
+    <path d="M86 210h188" stroke="${T.line}" stroke-width="3" opacity=".35"/><circle cx="180" cy="210" r="46" fill="none" stroke="${T.line}" stroke-width="3" opacity=".35"/>
+    <circle cx="180" cy="210" r="28" fill="#fff"/><circle cx="180" cy="210" r="28" fill="none" stroke="${T.line}" stroke-width="2" opacity=".5"/>`;
+  const out = { url: svgURL(body), c1: T.line }; SCENE.set(id, out); return out;
 }
-function terrain(x, id, X, Y, w, h) {   // pixel scenery for the sides of each gym
-  let seed = id.length * 977 + X; const r = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-  const P = { fire: ["#c2260b", "#ff5a1f", "#ff8a1f", "#ffd23f", "#3a0e06"], water: ["#1660b0", "#1f7fd1", "#3fb6ff", "#9fe3ff", "#0b2347"],
-    grass: ["#1f5a1c", "#2f7a2a", "#4fae3a", "#ff6fae", "#ffd23f"], electric: ["#2b2d33", "#3a3d45", "#ffd23f", "#111111", "#fff6a0"],
-    psychic: ["#3d1856", "#52206f", "#ff6fd8", "#c792ff", "#ffffff"], ice: ["#cfe9f7", "#e6f6ff", "#ffffff", "#9fd3ee", "#7fb7d8"],
-    rock: ["#5a4a33", "#6b5a3e", "#8a7553", "#a8936b", "#2e2618"], dark: ["#15111f", "#1e1830", "#2a2142", "#7b5cff", "#a99cd6"] }[id] || [];
-  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
-    const px = X + i, py = Y + j, n = r(); let c;
-    if (id === "fire") c = (j + Math.round(Math.sin((i + j) / 3) * 2)) % 6 < 2 ? P[2] : n < .12 ? P[3] : n < .55 ? P[1] : P[0];
-    else if (id === "water") c = (j + Math.round(Math.sin(i / 2) * 1.5)) % 5 === 0 ? P[3] : n < .1 ? P[2] : (j % 10 < 5 ? P[1] : P[0]);
-    else if (id === "grass") c = n < .03 ? P[3] : n < .05 ? P[4] : n < .45 ? P[2] : n < .8 ? P[1] : P[0];
-    else if (id === "electric") c = (i + j) % 8 < 2 && (i === 0 || i === w - 1 || j % 24 < 3) ? P[2] : n < .04 ? P[4] : (i % 6 === 0 || j % 12 === 0 ? P[3] : n < .5 ? P[1] : P[0]);
-    else if (id === "psychic") c = n < .05 ? P[2] : n < .08 ? P[3] : n < .09 ? P[4] : (((i >> 2) + (j >> 2)) % 2 ? P[1] : P[0]);
-    else if (id === "ice") c = n < .06 ? P[3] : n < .1 ? P[4] : n < .5 ? P[1] : n < .62 ? P[2] : P[0];
-    else if (id === "rock") { const bx = (i + (j >> 3) * 3) % 8, by = j % 8; c = bx === 0 || by === 0 ? P[4] : n < .2 ? P[3] : n < .6 ? P[2] : P[1]; }
-    else c = n < .02 ? P[3] : n < .05 ? P[4] : n < .5 ? P[1] : n < .8 ? P[0] : P[2];
-    x.fillStyle = c; x.fillRect(px, py, 1, 1);
-  }
-}
-const SPR = {   // little animated things on the sides of each gym (8x8 pixel sprites)
-  fire: [["...a....", "...aa...", "..aba...", "..abba..", ".abccba.", ".abccba.", "..bccb..", "...bb..."], ["#ff5a1f", "#ffb347", "#fff2a0"], "flick"],
-  water: [["........", "..aaa...", ".abbba..", ".abcba..", ".abbba..", "..aaa...", "........", "........"], ["#9fe3ff", "#3fb6ff", "#ffffff"], "bob"],
-  grass: [["..a..a..", ".aba.ba.", ".abbaba.", "aabbbbaa", ".abbbba.", "..abba..", "...cc...", "...cc..."], ["#1f5a1c", "#5fcf3f", "#6b4423"], "sway"],
-  electric: [["....aa..", "...aa...", "..aa....", ".aaaaa..", "...aa...", "..aa....", ".aa.....", "........"], ["#ffd23f", "#fff", "#fff"], "zap"],
-  psychic: [["..aaaa..", ".abbbba.", "abbccbba", "abccccba", "abbccbba", ".abbbba.", "..aaaa..", "........"], ["#7b2fa0", "#ff6fd8", "#ffffff"], "float"],
-  ice: [["...a....", ".a.a.a..", "..aba...", "aabcbaa.", "..aba...", ".a.a.a..", "...a....", "........"], ["#9fe3ff", "#e6fbff", "#ffffff"], "twinkle"],
-  rock: [["........", "..aaa...", ".abbba..", "abbcbbaa", "abbbbcba", ".abbbba.", "........", "........"], ["#2e2618", "#8a7553", "#c9b48a"], "wobble"],
-  dark: [["..aaa...", ".abbba..", ".acbcb..", ".abbba..", ".abbba..", ".a.a.a..", "........", "........"], ["#7b5cff", "#d9cfff", "#15111f"], "float"],
-};
-const SPRURL = new Map();
-function sprite(id) {
-  if (SPRURL.has(id)) return SPRURL.get(id); const d = SPR[id] || SPR.fire;
-  const u = pxTex(8, 8, (x) => d[0].forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = d[1]["abc".indexOf(ch)]; x.fillRect(i, j, 1, 1); })));
-  SPRURL.set(id, u); return u;
+function houseTex() {
+  if (SCENE.has("house")) return SCENE.get("house");
+  const body = `<rect width="360" height="420" fill="#f7f1ea"/>
+    <rect y="0" width="360" height="132" fill="#f3ebe1"/><rect y="128" width="360" height="6" fill="#e6d9c8"/>
+    <rect y="134" width="360" height="286" fill="#efe4d6"/>${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path d="M0 ${170 + i * 40}H360" stroke="#e7d9c6" stroke-width="2"/>`).join("")}
+    <rect x="136" y="22" width="88" height="76" rx="14" fill="#fff"/><rect x="143" y="29" width="74" height="62" rx="9" fill="#d6efff"/><ellipse cx="168" cy="68" rx="18" ry="7" fill="#fff"/><ellipse cx="190" cy="64" rx="12" ry="6" fill="#fff"/>
+    <rect x="22" y="30" width="64" height="70" rx="12" fill="#111"/><circle cx="54" cy="65" r="18" fill="#e80012"/><path d="M54 53l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#fff"/>
+    <rect x="252" y="92" width="92" height="6" rx="3" fill="#d7c4ab"/>${[262, 290, 318].map((x, i) => `<rect x="${x}" y="48" width="20" height="44" rx="4" fill="#fff" stroke="#e4e4e7"/><rect x="${x + 3}" y="51" width="14" height="5" rx="1.5" fill="#e80012"/><rect x="${x + 3}" y="59" width="14" height="29" rx="2" fill="${["#ffd23f", "#5ec8ff", "#ff8fb1"][i]}"/>`).join("")}
+    <ellipse cx="180" cy="300" rx="138" ry="76" fill="#ffe7e9"/><ellipse cx="180" cy="300" rx="122" ry="64" fill="none" stroke="#e80012" stroke-width="2" opacity=".35" stroke-dasharray="6 8"/>
+    <rect x="16" y="140" width="96" height="44" rx="16" fill="#111"/><rect x="24" y="132" width="80" height="22" rx="10" fill="#2a2a30"/><rect x="30" y="146" width="30" height="16" rx="7" fill="#e80012"/>
+    <path d="M330 404c-18 0-22-12-22-12h44s-4 12-22 12z" fill="#d7c4ab"/><ellipse cx="322" cy="372" rx="12" ry="22" fill="#45b562"/><ellipse cx="340" cy="376" rx="10" ry="18" fill="#6fd08a"/>
+    <circle cx="300" cy="150" r="5" fill="#ffd23f"/><rect x="298" y="150" width="4" height="34" fill="#cfcfd4"/><ellipse cx="300" cy="186" rx="12" ry="4" fill="#cfcfd4"/>`;
+  const out = { url: svgURL(body), c1: "#e80012" }; SCENE.set("house", out); return out;
 }
 const gymFor = (key) => { let h = 0; for (const ch of String(key || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return GYMS[h % GYMS.length][0]; };
 const myGym = () => store.get("gym", "fire");
-function gymPicker(main, cur, after) {
+function gymPicker(main, cur, after, set) {
   const row = el("div", "gyms");
   GYMS.forEach(([id, ic, label]) => { const b = el("button", "gym" + (id === cur ? " on" : "")); b.type = "button"; b.append(el("span", "", ic), el("small", "", label));
-    b.addEventListener("click", () => { store.set("gym", id); after(); }); row.append(b); });
+    b.addEventListener("click", () => { (set || ((v) => store.set("gym", v)))(id); after(); }); row.append(b); });
   main.append(row); const on = row.querySelector(".on"); if (on) setTimeout(() => on.scrollIntoView({ block: "nearest", inline: "center" }), 0);
 }
+const baseGym = (b) => store.get("bgym." + b.id, null) || b.gym || gymFor(b.id);
 function dressUp(after) {   // pick your look: hair, colours, face and a little extra
   const me = myProfile(), look = { ...lookFor({ ...me, code: me.code || "you" }) }, inn = $("sheetIn"); inn.textContent = "";
   const prev = el("div", "dprev"), draw = () => { prev.textContent = ""; prev.append(pixChar(look, 120)); }; draw();
   inn.append(el("h3", "", "Your look"), prev);
   const row = (k, label, swatch) => { const f = el("div", "drow"); f.append(el("span", "", label)); const opts = el("div", "dopts");
     LOOKS[k].forEach((v) => { const b = el("button", "dopt" + (look[k] === v ? " on" : "")); b.type = "button";
-      if (swatch) { b.style.background = v; b.classList.add("sw"); } else b.textContent = { none: "None", short: "Short", spiky: "Spiky", bob: "Bob", long: "Long", bun: "Bun", cap: "Cap", beanie: "Beanie", glasses: "Glasses", shades: "Shades", crown: "Crown", ball: "Poké Ball", star: "Star", headset: "Headset", smile: "🙂", grin: "😁", wink: "😉", cool: "😎", surprised: "😮" }[v] || v;
-      b.addEventListener("click", () => { look[k] = v; opts.querySelectorAll(".dopt").forEach((x) => x.classList.remove("on")); b.classList.add("on"); draw(); }); opts.append(b); });
+      if (swatch && v === "none") { b.textContent = "None"; } else if (swatch) { b.style.background = v; b.classList.add("sw"); } else b.textContent = { cat: "🐱 Cat", fox: "🦊 Fox", bear: "🐻 Bear", bunny: "🐰 Bunny", frog: "🐸 Frog", panda: "🐼 Panda", alien: "👽 Alien", robot: "🤖 Robot", cap: "Cap", flower: "Flower", none: "None", short: "Short", spiky: "Spiky", bob: "Bob", long: "Long", bun: "Bun", cap: "Cap", beanie: "Beanie", glasses: "Glasses", shades: "Shades", crown: "Crown", ball: "Poké Ball", star: "Star", headset: "Headset", smile: "🙂", grin: "😁", wink: "😉", cool: "😎", surprised: "😮" }[v] || v;
+      b.addEventListener("click", () => { look[k] = v; if (k === "species") look.color = SPECIES_COLOR[v]; opts.querySelectorAll(".dopt").forEach((x) => x.classList.remove("on")); b.classList.add("on"); draw(); }); opts.append(b); });
     f.append(opts); inn.append(f); };
-  row("hair", "Hair"); row("hairColor", "Hair colour", true); row("skin", "Skin", true); row("outfit", "Outfit", true); row("face", "Face"); row("extra", "Extra");
+  row("species", "Creature"); row("color", "Colour", true); row("face", "Face"); row("extra", "Extra"); row("outfit", "Scarf", true);
   const save = el("button", "big wide", "Save my look"); save.type = "button";
   save.addEventListener("click", () => { store.set("me", { ...myProfile(), look }); $("sheet").hidden = true; toast("Looking good!"); (after || render)(); });
   const shuf = el("button", "big ghost wide", "🎲 Surprise me"); shuf.type = "button"; shuf.style.marginTop = "8px";
@@ -831,40 +763,41 @@ function renderRoom(main, id) {   // a base's own room
   const b = allBases().find((x) => x.id === id); if (!b) { main.append(el("div", "empty", "No such base.")); return; }
   document.body.classList.add("chatting");
   const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => go("b/" + id));
-  const t = el("div", "tx"); t.append(el("b", "", b.name), el("small", "", "Tap the floor to walk · tap someone to see their slabs")); head.append(back, tile(b, 40), t); main.append(head);
+  const t = el("div", "tx"); t.append(el("b", "", b.name), el("small", "", "The " + (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[2] + " gym · tap someone")); head.append(back, tile(b, 40), t); main.append(head);
   const me = myProfile(), inBase = isMember(b);
   const people = [...new Set([...(b.members || []), ...(inBase && me.code ? [me.code] : [])])].map((c) => (c === me.code ? meInRoom() : INDEX.find((p) => p.code === c))).filter(Boolean);
-  roomView(main, people, !!inBase, undefined, gymFor(b.id));
+  if (canEditBase(b)) gymPicker(main, baseGym(b), render, (v) => store.set("bgym." + b.id, v));
+  roomView(main, people, !!inBase, undefined, baseGym(b));
 }
 function renderHomeRoom(main, host) {   // Code Base: your bases and clubs, with a gym room to walk around in
   const me = myProfile(), visiting = host && host !== me.code ? INDEX.find((p) => p.code === host) : null;
   const hud = el("div", "hud"), title = el("div", "htitle");
-  title.append(el("b", "", visiting ? "@" + visiting.code + "'s gym" : "Code Base"), el("small", "", visiting ? "Visiting · tap someone" : "Tap a friend to view, message or dance"));
+  title.append(el("b", "", visiting ? "@" + visiting.code + "'s room" : "Your room"), el("small", "", visiting ? "Visiting their room · tap them" : "Friends come over here · bases have the gyms"));
   const btns = el("div", "hbtns"), hb = (ic, label, fn, dot) => { const b = el("button", "hbtn"); b.type = "button"; b.setAttribute("aria-label", label); b.append(el("span", "", ic), el("small", "", label)); if (dot) b.append(el("i", "dot")); b.addEventListener("click", fn); btns.append(b); };
   if (visiting) hb("🏠", "Home", () => go("base"));
   hb("👕", "Style", () => dressUp());
   if (!visiting) { hb("🏛", "Bases", () => go("base/bases"), totalUnread() > 0); hb("🔭", "Discover", () => go("base/discover")); hb("👥", "Crew", () => go("base/crew"), myRequests().length > 0); hb("✉️", "Chats", () => go("base/messages")); }
   hud.append(title, btns); main.append(hud);
-  if (visiting) { roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, gymFor(visiting.code)); return; }
-  gymPicker(main, myGym(), render);
+  if (visiting) { roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house"); return; }
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   const visitors = crew.length ? [] : INDEX.filter((p) => p.visibility === "public").slice(0, 3).map((p) => ({ ...p, visitor: true }));
-  roomView(main, [meInRoom(), ...crew, ...visitors], true, undefined, myGym());
-  main.append(el("div", "sec", "Your bases")); basesBody(main);
+  roomView(main, [meInRoom(), ...crew, ...visitors], true, undefined, "house");
+  main.append(el("div", "sec", "Your bases · tap one to hang out at its gym")); basesBody(main);
 }
 function roomView(main, people, canWalk, wallSlabs, gym) {
-  const G = gymTex(gym || myGym()), room = el("div", "room gymroom"), floor = el("div", "rfloor");
-  room.style.setProperty("--edge", G.c1); floor.style.backgroundImage = `url(${G.url})`; room.append(floor); main.append(room);
-  const gid = gym || myGym(), anim = (SPR[gid] || SPR.fire)[2];
-  [[12, 14], [11, 38], [13, 62], [11, 86], [88, 14], [89, 38], [87, 62], [89, 86]].forEach(([dx, dy], k) => {
-    const d = el("img", "deco " + anim); d.src = sprite(gid); d.alt = ""; d.style.left = dx + "%"; d.style.top = dy + "%"; d.style.animationDelay = (k * 0.37 % 1.6) + "s"; floor.append(d);
-  });
+  const isHouse = gym === "house", G = isHouse ? houseTex() : gymTex(gym || myGym()), room = el("div", "room gymroom" + (isHouse ? " house" : "")), floor = el("div", "rfloor");
+  floor.style.backgroundImage = `url("${G.url}")`; room.append(floor); main.append(room);
+  const gid = gym || myGym(), gm = GYMS.find((g) => g[0] === gid);
+  if (!isHouse && gm) {
+    const badge = el("div", "rbadge", gm[1]); floor.append(badge);
+    [[10, 12], [9, 36], [11, 60], [9, 84], [90, 12], [91, 36], [89, 60], [91, 84]].forEach(([dx, dy], k) => { const d = el("span", "deco", gm[1]); d.style.left = dx + "%"; d.style.top = dy + "%"; d.style.animationDelay = (k * 0.41 % 2) + "s"; floor.append(d); });
+  }
   // avatars
   const spots = new Map(), place = (a, x, y) => { a.style.left = x + "%"; a.style.top = y + "%"; spots.set(a, [x, y]); };
   const avs = people.map((p, i) => {
-    const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = pixChar(lookFor(p), 56); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
+    const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = pixChar(lookFor(p), 62); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
     a.addEventListener("click", (e) => { e.stopPropagation(); if (p.self) { dressUp(); return; } peek(p, a); });
-    const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, 33 + col * 17 + (rowN % 2) * 8, 24 + rowN * 30 + (col % 2) * 12); floor.append(a); return { a, p };
+    const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, isHouse ? 24 + col * 26 + (rowN % 2) * 12 : 33 + col * 17 + (rowN % 2) * 8, isHouse ? 58 + rowN * 24 + (col % 2) * 12 : 24 + rowN * 30 + (col % 2) * 12); floor.append(a); return { a, p };
   });
   const meAv = (avs.find((x) => x.p.self) || {}).a;
   const nearby = (a) => { const [x, y] = spots.get(a); return [Math.max(30, Math.min(70, x + (x > 50 ? -12 : 12))), y]; };
@@ -873,13 +806,13 @@ function roomView(main, people, canWalk, wallSlabs, gym) {
   // other members wander now and then
   clearInterval(roomTimer);
   roomTimer = setInterval(() => { if (!room.isConnected) { clearInterval(roomTimer); return; } const o = avs.filter((x) => !x.p.self); if (!o.length) return; const w = o[Math.floor(Math.random() * o.length)];
-    const [x, y] = spots.get(w.a); walkTo(w.a, Math.max(30, Math.min(70, x + (Math.random() - 0.5) * 24)), Math.max(8, Math.min(92, y + (Math.random() - 0.5) * 24))); }, 2600);
+    const [x, y] = spots.get(w.a); walkTo(w.a, Math.max(isHouse ? 16 : 30, Math.min(isHouse ? 84 : 70, x + (Math.random() - 0.5) * 24)), Math.max(isHouse ? 58 : 14, Math.min(92, y + (Math.random() - 0.5) * 24))); }, 2600);
   // tap someone: view their vault, message them, or dance together
-  const card = el("div", "rpeek px"); card.hidden = true; main.append(card);
+  const card = el("div", "rpeek"); card.hidden = true; main.append(card);
   function dance(a) {
     if (!meAv) return; const [x, y] = spots.get(a), mx = Math.max(30, Math.min(70, x + (x > 50 ? -14 : 14)));
     walkTo(meAv, mx, y); meAv.classList.toggle("left", mx > x); a.classList.toggle("left", x > mx);
-    setTimeout(() => { [meAv, a].forEach((v) => v.classList.add("dance")); for (let i = 0; i < 6; i++) { const n = el("span", "note", ["♪", "♫", "★"][i % 3]); n.style.left = (Math.min(mx, x) + Math.abs(mx - x) / 2 + (Math.random() - 0.5) * 20) + "%"; n.style.top = (y - 14) + "%"; n.style.animationDelay = i * 0.25 + "s"; floor.append(n); setTimeout(() => n.remove(), 2600); }
+    setTimeout(() => { [meAv, a].forEach((v) => v.classList.add("dance")); for (let i = 0; i < 6; i++) { const n = el("span", "note", ["🎵", "✨", "🎶"][i % 3]); n.style.left = (Math.min(mx, x) + Math.abs(mx - x) / 2 + (Math.random() - 0.5) * 20) + "%"; n.style.top = (y - 14) + "%"; n.style.animationDelay = i * 0.25 + "s"; floor.append(n); setTimeout(() => n.remove(), 2600); }
       setTimeout(() => [meAv, a].forEach((v) => v.classList.remove("dance")), 3000); }, 650);
   }
   function peek(p, a) {
@@ -889,6 +822,7 @@ function roomView(main, people, canWalk, wallSlabs, gym) {
     btn("🗂", "View vault", () => go("@" + p.code));
     btn("✉️", "Message", () => (canMessage(p) ? go("dm/" + p.code) : go("@" + p.code)));
     btn("🕺", "Dance together", () => { card.hidden = true; dance(a); });
+    if (!p.host) btn("🏠", "Visit their room", () => go("room/" + p.code));
     card.append(acts);
   }
   if (!people.length) floor.append(el("div", "empty", "No one here yet."));
