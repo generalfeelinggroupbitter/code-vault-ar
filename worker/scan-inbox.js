@@ -2,12 +2,14 @@
 // /scan   the app records a scan (card, grade, cert)
 // /queue  the latest scans
 // /read   Claude reads a slab label from a photo (grader, grade, cert, name)
+// /foil   Claude names the holo foil from the art window of a slab photo (cached per slab)
 // /usage  how many paid calls today (label reads, web checks); daily caps 300 / 40, and only the app can call them
 // /check  finds a scanned card's recent sales with Claude (web search + fetch), each sale with a link; saved, so a card is paid for once
 // Needs: KV namespace bound as SCANS, secret ANTHROPIC_API_KEY.
 const ORIGIN = "https://generalfeelinggroupbitter.github.io";
 const FIELDS = ["key", "name", "grader", "grade", "cert", "year", "num"];
 const MODEL = "claude-haiku-5-5";
+const FOIL_MODEL = "claude-sonnet-5-5";   // naming a foil from its texture needs a sharper eye than reading a label
 
 export default {
   async fetch(req, env) {
@@ -35,7 +37,7 @@ export default {
       return json(items);
     }
 
-    if ((url.pathname === "/read" || url.pathname === "/check") && req.headers.get("Origin") !== ORIGIN) return json({ error: "not allowed" }, 403); if (url.pathname === "/usage") { const d = new Date().toISOString().slice(0, 10); return json({ day: d, reads: parseInt((await env.SCANS.get("readn:" + d)) || "0"), checks: parseInt((await env.SCANS.get("checkn:" + d)) || "0") }); } if (url.pathname === "/read" && req.method === "POST") { const t = await req.text(); if (t.length > 1500000) return json({ error: "too big" }, 413); let b; try { b = JSON.parse(t); } catch (e) { return json({ error: "bad json" }, 400); } const img = String(b.img || "").replace(/^data:image\/\w+;base64,/, ""); if (!img || !env.ANTHROPIC_API_KEY) return json({ error: "no image" }, 400); const day = "readn:" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(day)) || "0"); if (n >= 300) return json({ error: "daily limit" }, 429); await env.SCANS.put(day, String(n + 1), { expirationTtl: 172800 }); const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" }, body: JSON.stringify({ model: MODEL, max_tokens: 700, messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: img } }, { type: "text", text: 'This photo should show the label of a graded trading card slab (PSA, CGC, BGS, SGC, TAG or similar). Read the label exactly. Reply with ONLY a JSON object: {"grader":"PSA","grade":"10","cert":"digits only","name":"card name as printed","year":"","set":"","num":"card number","lang":"","lines":["every line of text on the label, exactly as printed, top to bottom"],"barcode":"the number printed with the barcode, if any"}. For grade give the number only (for example 9.5 or Pristine 10); an Authentic grade is AU. Use "" for anything you cannot read clearly. If no slab label is visible, reply {"none":true}.' }] }] }) }); const j = await r.json(); if (!r.ok) return json({ error: (j.error && j.error.message) || "API error" }, 502); const out = ((j.content || []).find((c) => c.type === "text") || {}).text || ""; const m = out.match(/\{[\s\S]*\}/); let o = {}; try { o = m ? JSON.parse(m[0]) : {}; } catch (e) {} return json(o); }
+    if ((url.pathname === "/read" || url.pathname === "/check" || url.pathname === "/foil") && req.headers.get("Origin") !== ORIGIN) return json({ error: "not allowed" }, 403); if (url.pathname === "/usage") { const d = new Date().toISOString().slice(0, 10); return json({ day: d, reads: parseInt((await env.SCANS.get("readn:" + d)) || "0"), checks: parseInt((await env.SCANS.get("checkn:" + d)) || "0") }); } if (url.pathname === "/read" && req.method === "POST") { const t = await req.text(); if (t.length > 1500000) return json({ error: "too big" }, 413); let b; try { b = JSON.parse(t); } catch (e) { return json({ error: "bad json" }, 400); } const img = String(b.img || "").replace(/^data:image\/\w+;base64,/, ""); if (!img || !env.ANTHROPIC_API_KEY) return json({ error: "no image" }, 400); const day = "readn:" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(day)) || "0"); if (n >= 300) return json({ error: "daily limit" }, 429); await env.SCANS.put(day, String(n + 1), { expirationTtl: 172800 }); const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" }, body: JSON.stringify({ model: MODEL, max_tokens: 700, messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: img } }, { type: "text", text: 'This photo should show the label of a graded trading card slab (PSA, CGC, BGS, SGC, TAG or similar). Read the label exactly. Reply with ONLY a JSON object: {"grader":"PSA","grade":"10","cert":"digits only","name":"card name as printed","year":"","set":"","num":"card number","lang":"","lines":["every line of text on the label, exactly as printed, top to bottom"],"barcode":"the number printed with the barcode, if any"}. For grade give the number only (for example 9.5 or Pristine 10); an Authentic grade is AU. Use "" for anything you cannot read clearly. If no slab label is visible, reply {"none":true}.' }] }] }) }); const j = await r.json(); if (!r.ok) return json({ error: (j.error && j.error.message) || "API error" }, 502); const out = ((j.content || []).find((c) => c.type === "text") || {}).text || ""; const m = out.match(/\{[\s\S]*\}/); let o = {}; try { o = m ? JSON.parse(m[0]) : {}; } catch (e) {} return json(o); }
 
     if (url.pathname === "/check" && req.method === "GET") {
       const p = {}; for (const k of FIELDS) p[k] = (url.searchParams.get(k) || "").slice(0, 120);
@@ -59,6 +61,29 @@ export default {
       } catch (e) {
         return json({ error: String(e && e.message || e).slice(0, 200) }, 502);
       } finally { await env.SCANS.delete("lock:" + key); }
+    }
+
+    // /foil  Claude looks at the art window of a slab photo and names its holo foil (the same check the app's own slabs went through)
+    if (url.pathname === "/foil" && req.method === "POST") {
+      const t = await req.text(); if (t.length > 1500000) return json({ error: "too big" }, 413);
+      let b; try { b = JSON.parse(t); } catch (e) { return json({ error: "bad json" }, 400); }
+      const img = String(b.img || "").replace(/^data:image\/\w+;base64,/, ""), key = String(b.key || "").slice(0, 120), keys = Array.isArray(b.keys) ? b.keys.slice(0, 30).map((k) => String(k).slice(0, 300)) : [];
+      if (key) { const hit = await env.SCANS.get("foil:" + key); if (hit) return new Response(hit, { headers: { ...cors, "content-type": "application/json" } }); }
+      if (!img || !env.ANTHROPIC_API_KEY || !keys.length) return json({ error: "no image" }, 400);
+      const day = "foiln:" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(day)) || "0"); if (n >= 150) return json({ error: "daily limit" }, 429);
+      await env.SCANS.put(day, String(n + 1), { expirationTtl: 172800 });
+      const prompt = `You are a Pokémon TCG foil expert. This is a close-up of the art window of a holo card${b.label ? " (grading label: " + String(b.label).slice(0, 200) + ")" : ""}.
+Look ONLY at the foil texture in the background behind the Pokémon. First describe it in one sentence (shapes, size, how dense, colours). Then pick the one foil key that matches:
+${keys.map((k) => "- " + k).join("\n")}
+Use the set/era as strong evidence: Base/Jungle/Fossil "classic" (starlight); Base Set 2 through Call of Legends "cosmos" (Neo sets "confetti"); Black & White "tinsel"; XY "sheen"; Sun & Moon "water_web"; Sword & Shield "line"; Scarlet & Violet "mirage". Test prints and promos are often special, so trust the texture.
+Also say where the foil is on the card from what you can see: "art" (only the art box), "reverse" (the card body, not the art), "whole" (full art, edge to edge).
+Reply with JSON only: {"texture":"one sentence","foil":"key","area":"art|reverse|whole","confidence":"high|medium|low"}`;
+      const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+        body: JSON.stringify({ model: FOIL_MODEL, max_tokens: 300, messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: img } }, { type: "text", text: prompt }] }] }) });
+      const j = await r.json(); if (!r.ok) return json({ error: (j.error && j.error.message) || "API error" }, 502);
+      const out = ((j.content || []).find((c) => c.type === "text") || {}).text || ""; const m = out.match(/\{[\s\S]*\}/); let o = {}; try { o = m ? JSON.parse(m[0]) : {}; } catch (e) {}
+      const body = JSON.stringify(o); if (key && o.foil) await env.SCANS.put("foil:" + key, body, { expirationTtl: 31536000 });
+      return new Response(body, { headers: { ...cors, "content-type": "application/json" } });
     }
 
     return new Response("Code Vault scan inbox", { headers: cors });

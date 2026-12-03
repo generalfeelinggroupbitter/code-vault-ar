@@ -134,7 +134,7 @@
     for (const s of list.slice(0, 24)) {
       const sig = s.id + ":" + (s.sig || "");
       if (!done[sig]) { const f = await up(await shrink(s.front, 900), s.id.replace(/[^a-z0-9_-]/gi, "") + "-" + Date.now().toString(36) + "-f"); const b = await up(await shrink(s.back, 700), s.id.replace(/[^a-z0-9_-]/gi, "") + "-" + Date.now().toString(36) + "-b"); if (!f) continue; done[sig] = { f, b }; }
-      const lite = (f) => f ? { mode: f.mode || 1, pattern: f.pattern, strength: f.strength, rect: (f.mask && f.mask.rect) || f.rect } : undefined;   // pattern and place only: friends' phones trace the map themselves
+      const lite = (f) => f ? { mode: f.mode || 1, pattern: f.pattern, ...(f.patternIndex != null ? { patternIndex: f.patternIndex } : {}), strength: f.strength, rect: (f.mask && f.mask.rect) || f.rect, ...(f.card ? { card: f.card } : {}) } : undefined;   // pattern and place only: friends' phones trace the map themselves
       out.push({ id: s.id, name: s.name || "Slab", sub: s.sub || "", front: done[sig].f, back: done[sig].b || "", info: { grader: s.grader || "", grade: s.grade || "", cert: s.cert || "" }, ...(s.foil && (s.foil.front || s.foil.back) ? { foil: { front: lite(s.foil.front), back: lite(s.foil.back) } } : {}) });
     }
     jset("cv.soc.show", done);
@@ -157,7 +157,7 @@
         const hid = jget("cvar.hidden", []), j = await (await fetch("slabs.json", { cache: "no-cache" })).json();
         j.filter((x) => !x.grail && !hid.includes(x.id)).forEach((x) => { const i = x.info || {}; list.push({ id: x.id, name: x.name, sub: x.sub || "", grader: i.grader, grade: i.grade, cert: i.cert, front: x.front, back: x.back, sig: "app", foil: x.foil }); });
       } catch (e) {}
-      (await idbAll()).forEach((x) => { const i = x.info || {}; list.push({ id: x.id, name: x.name || "My slab", sub: x.set || "", grader: i.grader || x.grader, grade: i.grade || x.grade, cert: i.cert || x.cert, front: x.front, back: x.back, sig: String((x.front && x.front.size) || "") + "-" + String((x.back && x.back.size) || "") }); });
+      (await idbAll()).forEach((x) => { const i = x.info || {}; list.push({ id: x.id, name: x.name || "My slab", sub: x.set || "", grader: i.grader || x.grader, grade: i.grade || x.grade, cert: i.cert || x.cert, front: x.front, back: x.back, sig: String((x.front && x.front.size) || "") + "-" + String((x.back && x.back.size) || ""), foil: x.foil }); });   // with its checked holo, so friends see the same foil
       await publishShowcase(list);
     })().catch(() => {}).finally(() => setTimeout(() => (pubRun = null), 30000));
     return pubRun;

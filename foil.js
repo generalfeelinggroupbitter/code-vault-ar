@@ -100,4 +100,26 @@ window.CVFitFoil = function (foil, img) {
   f.card = c; f.rect = artWindow(c, f.layout); return true;
 };
 window.CVPatternKeys = PATTERN_KEYS;
+/* Look at the photo, like the app's own slabs were checked: the art window is sent to Claude, which names the foil from its texture
+   (the set's era is the tie-breaker). The answer is saved per slab, so it's asked once. Resolves true when the foil changed. */
+const FOIL_HINTS = { classic: "WotC holo rare foil from Base Set, Jungle, Fossil, Base Set 2, Team Rocket and Gym (1999-2000): fine vertical streaks / starlight grain, soft rainbow that slides as the card tilts. NOT Neo.", cosmos: "circles and dots of many sizes like planets and bubbles scattered over the background", cracked_ice: "angular shard-like facets, like shattered ice or broken glass", rainbow_sheen: "smooth rainbow wash with no visible texture at all", galaxy: "a dense field of tiny pin-prick stars on a deep foil", reverse_sheen: "foil on the card body and border (not the art): a reverse holo", fireworks: "starbursts radiating from points, like fireworks", crosshatch: "fine grid of diagonal lines crossing each other", etched: "fingerprint-like etched ridges over the whole card (modern ultra rares, full arts)", rainbow_rare: "pastel rainbow colouring the whole card, with etched texture", gold: "gold metallic card with etched texture", swirl: "rings or arcs swirling out from one point in the art (1st edition Base Set swirl)", sparkle: "sheen with bright twinkling star sparkles (shiny cards)", disco: "a mosaic of small round dots in a grid, like sequins or a disco ball (Disco holo test prints)", spectratech: "crinkled, hammered-metal micro texture with ONE broad, vivid rainbow sweeping across the whole art box (UV Coated Spectratech test prints)", confetti: "Neo Genesis to Neo Destiny holo rares (2000-2002): scattered multicoloured specks and small flower/plus-shaped sparkles like confetti over a dark foil", tinsel: "fine horizontal stripes across the art (Black & White to Legendary Treasures holo rares)", sheen: "smooth diagonal bands of light, no texture (XY era holo rares)", water_web: "wavy rippling lines like light through water (Sun & Moon to Cosmic Eclipse holo rares)", line: "dense straight vertical lines with a rainbow sweep (Sword & Shield to Crown Zenith holo rares)", mirage: "smooth horizontal sweep with a soft shimmer (Scarlet & Violet and later holo rares)" };
+window.CVIdentifyFoil = async function (foil, img, label, key) {
+  const f = foil && foil.front; if (!f || !f.auto || f.aiChecked || !img) return false;
+  const once = (window.__cvFoilAsked = window.__cvFoilAsked || new Set()); if (once.has(key || f)) return false; once.add(key || f);   // once per visit; saved only when answered
+  try {
+    const W = img.naturalWidth || img.width, H = img.naturalHeight || img.height, r = f.rect, rw = (r[2] - r[0]) * W, rh = (r[3] - r[1]) * H; if (rw < 30 || rh < 30) return false;
+    const cw = Math.min(1000, Math.round(rw)), ch = Math.round(cw * rh / rw), c = document.createElement("canvas"); c.width = cw; c.height = ch;
+    c.getContext("2d").drawImage(img, r[0] * W, r[1] * H, rw, rh, 0, 0, cw, ch);
+    const data = c.toDataURL("image/jpeg", 0.9);
+    const res = await (await fetch("https://codevault-scans.generalfeelinggroup.workers.dev/foil", { method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ img: data, label: String(label || "").slice(0, 200), key: key || "", keys: PATTERN_KEYS.map((k) => k + ": " + (FOIL_HINTS[k] || "")) }) })).json();
+    const k = res && String(res.foil || "").split(":")[0].trim();
+    if (!k || PATTERN_KEYS.indexOf(k) < 0) return false;
+    f.aiChecked = true; if (res.confidence === "low") return false;
+    const area = { art: 1, reverse: 2, whole: 3 }[res.area];
+    const changed = k !== f.pattern || (area && area !== f.mode);
+    f.pattern = k; f.patternIndex = PATTERN_KEYS.indexOf(k); if (area) f.mode = area; f.texture = res.texture || ""; f.byPhoto = true;
+    return changed;
+  } catch (e) { return false; }
+};
 })();
