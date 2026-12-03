@@ -335,6 +335,11 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .ppcam { position: absolute; right: -2px; bottom: -2px; width: 30px; height: 30px; border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.2); display: grid; place-items: center; font-size: 14px; }
 .dprev .av { border-radius: 50%; display: grid; place-items: center; font: 900 36px Poppins, sans-serif; color: #fff; }
 .tabdesc { margin: -6px 2px 14px; font: 500 13px/1.45 Poppins, sans-serif; color: #6d7178; }
+.chsec { display: flex; align-items: center; justify-content: space-between; }
+.chsec .bell { border: 0; background: var(--soft); border-radius: 99px; width: 34px; height: 30px; cursor: pointer; font-size: 14px; }
+.chbox { background: #fff; border-radius: 22px; box-shadow: inset 0 0 0 1px #ececee; overflow: hidden; }
+.chbox .chlist { max-height: 46svh; overflow-y: auto; padding: 10px 12px 6px; }
+.chbar.inline { position: static !important; margin: 0 !important; border-top: 1px solid #ececee; border-radius: 0 !important; box-shadow: none !important; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -664,8 +669,7 @@ async function renderBase(main, id) {
     const c = el("button", "mini", "Copy key"); c.type = "button"; c.addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(b.key).then(() => toast("Key copied"), () => toast(b.key)); });
     k.append(c); main.append(k);
   }
-  { const rc = el("button", "roomcard"); rc.type = "button"; const n = (b.members || []).length; rc.append(el("span", "rico", "🚪"), el("span", "rtx")); rc.lastChild.append(el("b", "", "Hang out in the base"), el("small", "", n + (n === 1 ? " collector" : " collectors") + " here")); rc.addEventListener("click", () => go("b/" + b.id + "/room")); main.append(rc); }
-  if (member) chatCard(main, b);
+  baseRoomInline(main, b); if (member) baseChatInline(main, b, id); else main.append(el("div", "rhint", "Join this base to chat with its members."));
   const ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
   if (member && myProfile().code) {   // you, with your own slabs under your name
@@ -849,18 +853,44 @@ function dressUp(after) {   // pick your look: hair, colours, face and a little 
 /* ---------- The room: every base has one. Walk your avatar around, tap a friend to see their collection, tap a display case on the wall ---------- */
 let roomTimer = null;
 const meInRoom = () => { const me = myProfile(); return { ...me, look: lookFor({ ...me, code: me.code || "you" }), code: me.code || "you", self: true, slabs: MINE.length, thumbs: MINE.slice(0, 3).map((x) => x.front).filter(Boolean) }; };
-function renderRoom(main, id) {   // a base's own room
-  const b = allBases().find((x) => x.id === id); if (!b) { main.append(el("div", "empty", "No such base.")); return; }
-  document.body.classList.add("chatting");
-  const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => go("b/" + id));
-  const t = el("div", "tx"); t.append(el("b", "", b.name), el("small", "", (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[1] + " " + (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[2] + " base · tap someone")); head.append(back, tile(b, 40), t); main.append(head);
-  const me = myProfile(), inBase = isMember(b);
+function baseRoomInline(main, b) {   // the base's room, right on the base page: you plus members who are online now
+  const id = b.id, me = myProfile(), inBase = isMember(b);
+  main.append(el("div", "sec", (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[1] + " The room"));
   const people = [...new Set([...(inBase && me.code ? [me.code] : []), ...(b.members || []).filter(isOnline)])].map((c) => (c === me.code ? meInRoom() : INDEX.find((p) => p.code === c))).filter(Boolean);
-  const nOn = people.filter((p) => !p.self).length; const key = (b.members || []).filter(isOnline).join(","); onlineSub = [() => { if (route === "b/" + id + "/room" && (b.members || []).filter(isOnline).join(",") !== key) render(); }]; goOnline();
+  const nOn = people.filter((p) => !p.self).length, key = (b.members || []).filter(isOnline).join(",");
+  onlineSub = [() => { if (route === "b/" + id && (b.members || []).filter(isOnline).join(",") !== key) render(); }]; goOnline();
   if (canEditBase(b)) gymPicker(main, baseGym(b), render, (v) => store.set("bgym." + b.id, v));
   roomView(main, people, !!inBase, undefined, baseGym(b));
-  main.append(el("div", "rhint", nOn ? nOn + " online now" : "No one else from this base is online right now."));
+  main.append(el("div", "rhint", nOn ? nOn + " online now · tap someone" : "No one else from this base is online right now."));
 }
+function baseChatInline(main, b, id) {   // the base chat, right on the base page
+  const notify = store.get("notify." + id, true) !== null, hd = el("div", "sec chsec"), bell = el("button", "bell" + (notify ? " on" : ""), notify ? "🔔" : "🔕"); bell.type = "button";
+  bell.setAttribute("aria-label", notify ? "Notifications on" : "Notifications off");
+  bell.addEventListener("click", () => { store.set("notify." + id, notify ? null : true); toast(notify ? "Notifications off for " + b.name : "You'll be notified of new messages in " + b.name); render(); });
+  hd.append(el("span", "", "💬 Chat"), bell); main.append(hd);
+  const box = el("div", "chbox"), list = el("div", "chlist"); box.append(list); main.append(box);
+  let day = ""; const msgs = chatOf(b);
+  if (!msgs.length) list.append(el("div", "chday", "No messages yet. Say hi!"));
+  msgs.forEach((m) => {
+    const d = new Date(m.at).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+    if (d !== day) { day = d; list.append(el("div", "chday", d)); }
+    const mine = m.from === myProfile().code, row = el("div", "msg" + (mine ? " mine" : ""));
+    if (!mine) { const p = INDEX.find((x) => x.code === m.from) || { code: m.from, color: "#111" }; const a = avatar(p, 30); a.addEventListener("click", () => go("@" + m.from)); row.append(a); }
+    const bub = el("div", "bub"); if (!mine) bub.append(el("b", "", "@" + m.from)); bub.append(el("span", "", m.text), el("small", "", new Date(m.at).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })));
+    row.append(bub); list.append(row);
+  });
+  const bar = el("form", "chbar inline"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit";
+  inp.placeholder = "Message " + b.name; inp.maxLength = 500; inp.autocomplete = "off"; bar.append(inp, send); box.append(bar);
+  bar.addEventListener("submit", (e) => {
+    e.preventDefault(); const text = inp.value.trim(); if (!text) return;
+    if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; }
+    store.set("chat." + id, [...myMsgs(id), { from: myProfile().code, text, at: new Date().toISOString() }]); render();
+    requestAnimationFrame(() => { const l = document.querySelector(".chbox .chlist"); if (l) l.scrollTop = l.scrollHeight; const i2 = document.querySelector(".chbar.inline input"); if (i2) i2.focus({ preventScroll: true }); });
+  });
+  store.set("read." + id, new Date().toISOString());
+  requestAnimationFrame(() => { list.scrollTop = list.scrollHeight; });
+}
+function renderRoom(main, id) { go("b/" + id); }
 /* Who's online: a live Supabase presence channel. Signed-in people join it while Code is open */
 const ONLINE = new Set(); let onlineWS = null, onlineSub = [];
 function onOnline(fn) { onlineSub.push(fn); }
@@ -998,6 +1028,7 @@ function renderDM(main, code) {
   requestAnimationFrame(() => window.scrollTo(0, document.body.scrollHeight));
 }
 function renderChat(main, id) {
+  go("b/" + id); return;
   const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
   if (!isMember(b)) { go("b/" + id); return; }
   document.body.classList.add("chatting");
