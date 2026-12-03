@@ -477,6 +477,24 @@ html.direct .directload { display: grid; }
 .info.v2 .v2story span { font: 800 10px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #ff4d5a; } .info.v2 .v2story p { margin: 3px 0 0; font: 500 12.5px/1.45 Poppins, sans-serif; color: #d6d8dc; }
 .info.v2 .v2btn { display: block; width: 100%; box-sizing: border-box; margin-top: 8px; border: 0; border-radius: 99px; padding: 11px; background: #e80012; color: #fff; text-align: center; text-decoration: none; font: 800 13px Poppins, sans-serif; cursor: pointer; }
 .info.v2 .v2btn.ghost { background: rgba(255,255,255,.1); }
+
+/* value tracker */
+.vstat .chg.big { grid-column: 2; grid-row: 2; justify-self: end; align-self: center; font-size: 13px; padding: 5px 9px; }
+.vstat .cap { grid-column: 2; grid-row: 3; text-align: right; font-size: 10.5px; }
+.vstat small#vStatS { grid-column: 1; }
+.chg { display: inline-flex; align-items: center; border-radius: 99px; padding: 3px 7px; font: 800 10.5px/1 Poppins, sans-serif; white-space: nowrap; }
+.chg.up { background: rgba(26,177,96,.16); color: #18a659; } .chg.down { background: rgba(232,0,18,.14); color: #e80012; } .chg.flat { background: rgba(127,127,127,.15); color: #8a8d93; }
+.vstat .chg.up { background: rgba(46,204,113,.18); color: #4be08a; } .vstat .chg.down { background: rgba(255,77,90,.18); color: #ff6b76; }
+.spark { grid-column: 1 / -1; width: 100%; height: 46px; margin-top: 10px; overflow: visible; }
+.spark .sa { fill: rgba(232,0,18,.18); } .spark .sl { fill: none; stroke: #ff4d5a; stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; } .spark .sd { fill: #fff; }
+.srng { grid-column: 1 / -1; display: flex; justify-content: space-between; font: 600 9.5px Poppins, sans-serif; color: rgba(255,255,255,.45); margin-top: 2px; }
+.movers { grid-column: 1 / -1; display: flex; gap: 6px; margin-top: 10px; overflow-x: auto; scrollbar-width: none; } .movers::-webkit-scrollbar { display: none; }
+.mover { flex: none; display: flex; align-items: center; gap: 6px; border: 0; border-radius: 99px; background: rgba(255,255,255,.08); color: #fff; padding: 5px 6px 5px 10px; cursor: pointer; }
+.mover b { font: 700 11px Poppins, sans-serif; color: #fff; }
+.valert { grid-column: 1 / -1; margin: 10px 0 0; padding: 12px 14px; border-radius: 16px; background: #fff7e6; color: #111; display: grid; gap: 6px; }
+.valert > b { font: 800 11px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #8a5300; }
+.valert .va { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; } .valert .va span { font: 700 13px Poppins, sans-serif; } .valert .va small { grid-column: 1 / -1; font: 500 11px Poppins, sans-serif; color: #8a8d93; }
+.vrow .chg { margin-left: 6px; }
 </style>
 </head>
 <body>
@@ -1013,6 +1031,43 @@ function selectSlab(id) {
 }
 let vaultTab = "mine", vaultPick = false;
 try { const v = localStorage.getItem("cvar.vtab"); vaultTab = v === "scans" ? v : "mine"; } catch (e) {}
+
+/* ---------- Value tracker: what your vault was worth over the last year, and what moved ---------- */
+const VDAY = 864e5, isoDay = (t) => new Date(t).toISOString().slice(0, 10);
+function valueAt(s, day) { const l = s.info ? lastFive(s.info, day) : null; return l ? l.v : 0; }
+function vaultHistory(group) {   // 13 monthly points, ending today
+  const now = Date.now(), pts = [];
+  for (let i = 12; i >= 0; i--) { const day = isoDay(now - i * 30.4 * VDAY); pts.push({ day, v: group.reduce((a, s) => a + valueAt(s, day), 0) }); }
+  return pts;
+}
+function sparkline(pts, w, h) {
+  const vs = pts.map((p) => p.v), lo = Math.min(...vs), hi = Math.max(...vs), r = hi - lo || 1, ns = "http://www.w3.org/2000/svg";
+  const xy = pts.map((p, i) => [(i / (pts.length - 1)) * w, h - 3 - ((p.v - lo) / r) * (h - 6)]);
+  const svg = document.createElementNS(ns, "svg"); svg.setAttribute("viewBox", `0 0 ${w} ${h}`); svg.setAttribute("class", "spark"); svg.setAttribute("preserveAspectRatio", "none");
+  const area = document.createElementNS(ns, "path"); area.setAttribute("d", "M0," + h + " L" + xy.map((p) => p.join(",")).join(" L") + " L" + w + "," + h + " Z"); area.setAttribute("class", "sa");
+  const line = document.createElementNS(ns, "polyline"); line.setAttribute("points", xy.map((p) => p.join(",")).join(" ")); line.setAttribute("class", "sl");
+  const dot = document.createElementNS(ns, "circle"); dot.setAttribute("cx", xy[xy.length - 1][0]); dot.setAttribute("cy", xy[xy.length - 1][1]); dot.setAttribute("r", "3.2"); dot.setAttribute("class", "sd");
+  svg.append(area, line, dot); return svg;
+}
+const pct = (now, then) => (then > 0 ? (now - then) / then : null);
+const chg = (p) => { const e = el("span", "chg " + (p > 0.004 ? "up" : p < -0.004 ? "down" : "flat")); e.textContent = (p > 0.004 ? "▲ " : p < -0.004 ? "▼ " : "") + Math.abs(Math.round(p * 100)) + "%"; return e; };
+function valueTracker(group, vals) {   // the black value card: total, 30-day change, a year of history, biggest movers, and moves since you last looked
+  const box = $("vStat"), now = vals.reduce((a, v) => a + (v ? v.v : 0), 0); box.querySelectorAll(".vt2").forEach((n) => n.remove());
+  if (!now) return;
+  const hist = vaultHistory(group), d30 = isoDay(Date.now() - 30 * VDAY), then = group.reduce((a, s) => a + valueAt(s, d30), 0), p30 = pct(now, then);
+  if (p30 != null) { const c = chg(p30); c.classList.add("vt2", "big"); const sm = el("small", "vt2 cap", "30 days"); box.append(c, sm); }
+  hist[hist.length - 1].v = now; const sp = sparkline(hist, 300, 46); sp.classList.add("vt2"); box.append(sp);
+  const rng = el("div", "vt2 srng"); rng.append(el("span", "", new Date(hist[0].day).toLocaleDateString("en-GB", { month: "short", year: "numeric" })), el("span", "", "Today")); box.append(rng);
+  // movers: each slab's change over 30 days
+  const mv = group.map((s, i) => ({ s, now: vals[i] ? vals[i].v : 0, p: pct(vals[i] ? vals[i].v : 0, valueAt(s, d30)) })).filter((m) => m.p != null && Math.abs(m.p) >= 0.01).sort((a, b) => Math.abs(b.p) - Math.abs(a.p)).slice(0, 3);
+  if (mv.length) { const row = el("div", "vt2 movers"); mv.forEach((m) => { const c = el("button", "mover"); c.type = "button"; c.append(el("b", "", m.s.name.split(/[·(]/)[0].trim().slice(0, 18)), chg(m.p)); c.addEventListener("click", () => openShowcase(m.s)); row.append(c); }); box.append(row); }
+  // alerts: what moved 10% or more since you last opened the vault
+  if (!window.__seenAtOpen) { try { window.__seenAtOpen = JSON.parse(localStorage.getItem("cvar.seenVals") || "{}"); } catch (e) { window.__seenAtOpen = {}; } }   // what you saw last time you opened the vault
+  const seen = window.__seenAtOpen;
+  const moved = group.map((s, i) => ({ s, now: vals[i] ? vals[i].v : 0, was: seen[s.id] })).filter((m) => m.was && m.now && Math.abs(m.now - m.was) / m.was >= 0.1);
+  if (moved.length) { const a = el("div", "vt2 valert"); a.append(el("b", "", "Since you last looked")); moved.slice(0, 3).forEach((m) => { const r = el("div", "va"); r.append(el("span", "", m.s.name.split(/[·(]/)[0].trim().slice(0, 22)), chg((m.now - m.was) / m.was), el("small", "", money(m.was) + " → " + money(m.now))); a.append(r); }); box.after(a); }
+  const next = {}; group.forEach((s, i) => { if (vals[i] && vals[i].v) next[s.id] = vals[i].v; }); try { localStorage.setItem("cvar.seenVals", JSON.stringify(next)); } catch (e) {}
+}
 function valueOf(s) {   // what a tile shows: the researched value, else the estimate from sales in its grade
   const d = s.info; if (!d) return null;
   const mk = marketOf(d); if (mk) return { t: mk.text, v: mk.v || 0 };
@@ -1071,11 +1126,13 @@ function renderList() {
   $("vStatK").textContent = g ? "Grail trials · combined" : "Vault value"; $("vStatV").textContent = tot ? money(tot) + (plus ? "+" : "") : "—";
   $("vStatS").textContent = group.length + (g ? " grails" : " slab" + (group.length === 1 ? "" : "s")) + (tot ? " · latest comps" : "");
   if (g) grid.append(el("div", "vnote", "Hold some of the rarest slabs ever graded. Pick one, then hold out your hand."));
+  document.querySelectorAll(".valert").forEach((n) => n.remove());
+  if (!g && !vaultPick && !VISITOR) valueTracker(group, vals); else $("vStat").querySelectorAll(".vt2").forEach((n) => n.remove());
   group.forEach((s, i) => {
     const d = s.info || {}, v = vals[i], t = el("div", "vt" + (s.grail ? " grail" : "") + (s.id === currentId && !vaultPick ? " active" : "")); t.tabIndex = 0; t.setAttribute("role", "button");
     const ph = el("div", "ph"), im = el("img"); im.alt = ""; im.loading = "lazy"; im.src = urlOf(s, "front"); ph.append(im);
     const gr = ((d.grader || "") + " " + (d.grade || "")).trim(); if (gr) ph.append(el("span", "gr", gr));
-    const lv = d.live ? liveNow(d) : [], row = el("div", "vrow"); row.append(el("div", "val" + (v ? "" : " none"), v ? v.t : "Value pending"));
+    const lv = d.live ? liveNow(d) : [], row = el("div", "vrow"); row.append(el("div", "val" + (v ? "" : " none"), v ? v.t : "Value pending")); if (v && v.v && !s.grail && !VISITOR) { const p = pct(v.v, valueAt(s, isoDay(Date.now() - 30 * VDAY))); if (p != null && Math.abs(p) >= 0.01) row.append(chg(p)); }
     if (s.id === currentId && !vaultPick) t.append(el("span", "now", "● SHOWING NOW"));
     t.prepend(ph); t.append(el("b", "", s.name), el("small", "", s.sub || (s.autoBack ? "Your slab · back auto-made" : "Your slab")), row);
     if (!s.grail && !VISITOR && !vaultPick) { const rm = el("button", "rm", "Remove"); rm.type = "button"; let armed = 0;
@@ -1866,9 +1923,9 @@ const gnum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? par
 // Estimate: sales of the same grader in your grade (neighbouring grades count a little), newer sales weigh more
 // The market value: the average of the last 5 sales in exactly your grade (same card, no sister cards)
 const recentTo = (d, newest) => { const t = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(); return !(t(newest) - t(d) > 365 * 864e5); };
-function lastFive(d) {
+function lastFive(d, upTo) {   // upTo (YYYY-MM-DD): the market as it stood on that day
   const me = ((d.grader || "") + " " + (d.grade || "")).trim().toLowerCase(), my = gnum(d.grade);
-  const same = (d.sales || []).filter((x) => x && x.usd > 0 && !x.x && !String(x.g).includes("·") && (String(x.g).trim().toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader || "").toUpperCase()) && gnum(x.g) === my && !/pristine|black label/i.test(String(x.g)) === !/pristine|black label/i.test(me))))
+  const same = (d.sales || []).filter((x) => x && x.usd > 0 && !x.x && !String(x.g).includes("·") && (!upTo || String(x.d) <= upTo) && (String(x.g).trim().toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader || "").toUpperCase()) && gnum(x.g) === my && !/pristine|black label/i.test(String(x.g)) === !/pristine|black label/i.test(me))))
     .sort((a, b) => (a.d < b.d ? 1 : -1)).filter((x, i, arr) => recentTo(x.d, arr[0].d)).slice(0, 5);   // the last 5, within 12 months of the newest (old sales don't drag today's price)
   if (!same.length) return null;
   const v = same.reduce((a, x) => a + x.usd, 0) / same.length;
@@ -2134,7 +2191,7 @@ $("scrim").addEventListener("click", closeSheets);
 
 // add a slab: pick both scans at once; the label is read for you (grader, grade, cert, card) and front/back are sorted
 let addFront = null, addBack = null, addRead = null, addTok = 0;
-const showPrev = (img, f) => { const im = $(img); if (f) { im.src = URL.createObjectURL(f); im.hidden = false; } else { im.hidden = true; im.removeAttribute("src"); } };
+const showPrev = (img, f) => { const im = $(img); if (im.src && im.src.startsWith("blob:")) URL.revokeObjectURL(im.src); if (f) { im.src = URL.createObjectURL(f); im.hidden = false; } else { im.hidden = true; im.removeAttribute("src"); } };
 function addSync() { showPrev("aFrontPrev", addFront); showPrev("aBackPrev", addBack); $("aPicks").hidden = !addFront; $("aSwap").hidden = !(addFront && addBack); $("aBothBtn").classList.toggle("small", !!addFront); $("addSave").disabled = !addFront; }
 async function readScan(file) {   // Claude reads one photo's label through the scan service
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });

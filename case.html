@@ -2111,12 +2111,17 @@ async function sideSource(slab, side) {
 }
 const srcCache = new Map(), texCache = new Map();
 const keyOf = (slab, side) => slab.id + ":" + side + ":" + (slab.kind === "cert" ? [slab.name, slab.grade, slab.cert, slab.set].join("|") : "");
-function getSide(slab, side) { const k = keyOf(slab, side); if (!srcCache.has(k)) srcCache.set(k, sideSource(slab, side)); return srcCache.get(k); }
+function getSide(slab, side) { const k = keyOf(slab, side); if (!srcCache.has(k)) srcCache.set(k, sideSource(slab, side)); else { const v = srcCache.get(k); srcCache.delete(k); srcCache.set(k, v); } return srcCache.get(k); }
 async function textureFor(slab, side) {
-  const k = keyOf(slab, side); if (texCache.has(k)) return texCache.get(k);
+  const k = keyOf(slab, side); if (texCache.has(k)) { const v = texCache.get(k); texCache.delete(k); texCache.set(k, v); return v; }
   const src = await getSide(slab, side);
   const v = { tex: prepTex(new THREE.Texture(src.img)), aspect: src.img.width / src.img.height };
-  texCache.set(k, v); return v;
+  texCache.set(k, v); trimCaches(); return v;
+}
+function trimCaches() {   // keep the slabs you've just looked at; free older ones so the app stays quick
+  const keep = new Set([current, ...[...texCache.keys()].slice(-6)].filter(Boolean).flatMap((x) => typeof x === "string" ? [x] : [keyOf(x, "front"), keyOf(x, "back")]));
+  for (const [k, v] of texCache) if (texCache.size > 8 && !keep.has(k)) { try { v.tex.dispose(); } catch (e) {} texCache.delete(k); srcCache.delete(k); }
+  while (srcCache.size > 12) srcCache.delete(srcCache.keys().next().value);
 }
 
 /* ---------- Showing a slab ---------- */
