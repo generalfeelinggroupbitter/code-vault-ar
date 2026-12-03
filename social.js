@@ -69,7 +69,7 @@
   }
   function bases() {
     return S.bases.map((b) => ({ id: b.id, name: b.name, about: b.about, visibility: b.visibility, color: b.color, icon: b.icon, pic: b.pic, theme: b.theme, key: S.keys[b.id] || "",
-      mine: b.created_by === S.uid, members: S.members.filter((m) => m.base_id === b.id && m.user_id !== S.uid).map((m) => m.code || codeOf(m.user_id)).filter(Boolean),
+      mine: b.created_by === S.uid, owner: codeOf(b.created_by), members: S.members.filter((m) => m.base_id === b.id && m.user_id !== S.uid).map((m) => m.code || codeOf(m.user_id)).filter(Boolean),
       chat: (S.msgs[b.id] || []).map((m) => ({ id: m.id, from: m.code, text: m.text, at: m.at })), live: true }));
   }
   const myBaseIds = () => S.members.filter((m) => m.user_id === S.uid).map((m) => m.base_id);

@@ -419,6 +419,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 #tRed { position: relative; white-space: nowrap; } .beta { position: absolute; top: -5px; right: 4px; padding: 3px 6px; border-radius: 99px; background: #111; color: #fff; font: 800 8px/1 Poppins, sans-serif; letter-spacing: .04em; text-transform: uppercase; box-shadow: 0 0 0 2px #fff; }
 .soon { text-align: center; padding: 64px 22px; } .soonic { font-size: 44px; } .soon h2 { margin: 10px 0 8px; font: 800 24px Poppins, sans-serif; } .soon p { margin: 0 auto; max-width: 300px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
 .rcbar.docked { position: fixed; left: 10px; right: 10px; z-index: 95; padding: 6px; border-radius: 99px; background: rgba(255,255,255,.96); box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+.ownertag, .tx b .ownertag { display: inline-block !important; width: auto !important; margin: 0 0 0 6px !important; color: #fff !important; margin-left: 6px; padding: 2px 7px; border-radius: 99px; background: #111; color: #fff; font: 800 9.5px/1.4 Poppins, sans-serif; letter-spacing: .03em; vertical-align: 2px; }
 .rbell { position: absolute; top: 10px; right: 10px; z-index: 5; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-size: 15px; cursor: pointer; }
 .row.meRow { background: #fff1f2 !important; }
 .acts.basefoot { justify-content: center; margin: 22px 0 8px; padding-top: 16px; border-top: 1px solid #ececee; }
@@ -821,9 +822,10 @@ async function renderBase(main, id) {
   main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
   if (member && myProfile().code) {   // you, listed like everyone else, in light pink
     const me = myProfile(), meP = { ...me, code: me.code, kind: "collector", slabs: MINE.length, thumbs: MINE.slice(0, 3).map((x) => x.front).filter(Boolean), visibility: "public", self: true };
-    const r = rowFor(meP); r.classList.add("meRow"); const nm = r.querySelector(".tx b"); if (nm) nm.textContent = "@" + me.code + " · you"; main.append(r);
+    const r = rowFor(meP); r.classList.add("meRow"); const nm = r.querySelector(".tx b"); if (nm) { nm.textContent = "@" + me.code + " · you"; if (canEditBase(b)) nm.append(el("small", "ownertag", "owner")); } main.append(r);
   }
-  ppl.forEach((p) => main.append(rowFor(p)));
+  const ownerCode = b.owner || "";   // whoever made the base gets a small "owner" beside their name
+  [...ppl].sort((x, y) => (y.code === ownerCode) - (x.code === ownerCode)).forEach((p) => { const r = rowFor(p); if (p.code === ownerCode) { const nm = r.querySelector(".tx b"); if (nm) nm.append(el("small", "ownertag", "owner")); } main.append(r); });
   main.append(el("div", "sec", "Showcase"));
   const g = el("div", "cgrid"); main.append(g); let n = 0;
   for (const p0 of ppl.filter((p) => canSee(p) || member)) {
