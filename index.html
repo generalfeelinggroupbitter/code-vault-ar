@@ -2305,8 +2305,8 @@ $("scrim").addEventListener("click", closeSheets);
   }
   if (GO === "add") { openAdd(); if ($("directLoad")) $("directLoad").remove(); }
   else if (GO === "vault") { openVault(false); if ($("directLoad")) $("directLoad").remove(); }   // from the tab bar on the display case
-  else if (GO === "scan") $("goScan").click();
-  else if (GO === "hold") $("go").click();
+  else if (GO === "scan") setTimeout(() => $("goScan").click(), 0);   // after the rest of the page has hooked up its buttons (on a friend's vault this ran too early, and the camera never started)
+  else if (GO === "hold") setTimeout(() => $("go").click(), 0);
 })();
 
 // add a slab: pick both scans at once; the label is read for you (grader, grade, cert, card) and front/back are sorted
