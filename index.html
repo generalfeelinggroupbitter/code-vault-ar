@@ -526,6 +526,11 @@ html.direct .directload { display: grid; }
 .snapsheet .ssrow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; } .snapsheet .ssrow button { border: 0; border-radius: 14px; padding: 12px; background: #f4f4f5; color: #111; font: 700 13.5px Poppins, sans-serif; }
 
 input, textarea, select { font-size: 16px !important; }
+#scanLimit { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: rgba(0,0,0,.45); padding: 24px; }
+#scanLimit[hidden] { display: none; }
+#scanLimit .slbox { background: #fff; border-radius: 22px; padding: 24px 22px 18px; max-width: 320px; text-align: center; font-family: Poppins, sans-serif; color: #111; box-shadow: 0 16px 40px rgba(0,0,0,.3); }
+#scanLimit .slic { font-size: 36px; } #scanLimit h3 { margin: 8px 0 6px; font: 800 18px Poppins, sans-serif; } #scanLimit p { margin: 0 0 16px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
+#scanLimit .slok { width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
 </style>
 <script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script>
 </head>
@@ -1257,6 +1262,8 @@ function placeFrame() {   // no hand in view (or still scanning): pointers ancho
   placeInfo((fx, fy) => [cx + fx * fw, cy + fy * fh], [x, x + fw, y, y + fh], realId && !canFollow ? 1 : 0);
 }
 function setReal(on) {
+  if (on && !OWNER && scansUsed() >= FREE_SCANS) { scanLimitSheet(); if (realMode) on = false; else return; }   // out of free scans: stay in AR
+  if (on) { scanCounted = false; visionN = 0; }   // each new scan counts once, on its first label read
   realMode = on; realId = null; document.body.classList.toggle("real", on); $("realClear").hidden = true; $("realPick").hidden = false;
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
@@ -1814,8 +1821,17 @@ function sharpness(src, x, y, w, h) {   // how crisp the label area is (average 
 function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
 // Claude reads the label from the photo (via the scan service): far more reliable than on-phone text reading
 let visionN = 0, visionWait = 0;   // at most 30 label reads a session, and a pause after a photo with no label
+/* Beta: each person gets 3 free scans (a scan reads labels with the owner's API). AR is unlimited. The owner's phone has no limit */
+const FREE_SCANS = 3, scansUsed = () => { try { return parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0; } catch (e) { return 0; } };
+let scanCounted = false;
+function scanLimitSheet() {
+  let w = document.getElementById("scanLimit"); if (w) { w.hidden = false; return; }
+  w = document.createElement("div"); w.id = "scanLimit"; w.innerHTML = '<div class="slbox"><div class="slic">📷</div><h3>You\'ve used your 3 free scans</h3><p>Scanning is limited while Code is in beta. AR is unlimited, so add your own slabs and keep playing with them.</p><button type="button" class="slok">Got it</button></div>';
+  w.addEventListener("click", (e) => { if (e.target === w || e.target.closest(".slok")) w.hidden = true; }); document.body.append(w);
+}
 async function visionRead(frame, b, vw, vh) {
-  if (visionN >= 30 || performance.now() < visionWait) return null; visionN++;
+  if (!OWNER && !scanCounted) { if (scansUsed() >= FREE_SCANS) { scanLimitSheet(); return null; } scanCounted = true; try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {} }
+  if (visionN >= (OWNER ? 30 : 12) || performance.now() < visionWait) return null; visionN++;
   // the whole picture, so the label is read even when the slab isn't lined up with the frame
   const k = Math.min(1, 1568 / Math.max(vw, vh)), c = cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
   try {
@@ -2365,7 +2381,7 @@ async function loadModel() {
   else { try { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } }
 }
 let wantScan = false;
-$("goScan").addEventListener("click", () => { wantScan = true; $("go").click(); });
+$("goScan").addEventListener("click", (e) => { if (!OWNER && scansUsed() >= FREE_SCANS) { e.stopImmediatePropagation(); scanLimitSheet(); return; } scanCounted = false; visionN = 0; wantScan = true; $("go").click(); });
 $("goVault").addEventListener("click", () => openVault(false));
 try { if (/[?&]beta=1/.test(location.search)) localStorage.setItem("cvar.beta", "1"); if (localStorage.getItem("cvar.beta") === "1") $("goHub").hidden = false; } catch (e) {}   // Codebase / Code Red beta: hidden until turned on
 // the home-screen app: works offline for the vault, and shows how to install when opened in the browser
