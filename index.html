@@ -616,7 +616,7 @@ if (!VISIT && !OWNER) BUILTIN = BUILTIN.filter((x) => x.grail);
     (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
     await Promise.all(BUILTIN.map(async (s) => { const i = s.info || {}, c = by[String(i.cert || "").replace(/\D/g, "")]; if (!c) return;
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json();
-        if (j.sales && j.sales.length) i.sales = j.sales; if (j.pop && j.pop.length) i.pop = j.pop; if (j.story && j.story.length) i.story = j.story;
+        if (j.sales && j.sales.length) i.sales = j.sales.filter((x) => !/listing|asking/i.test(x.v || "")); if (j.pop && j.pop.length) i.pop = j.pop; if (j.story && j.story.length) i.story = j.story;
         i.source = (j.sources || []).join(" · ") || i.source; i.asOf = j.asOf; i.verified = j.asOf; delete i.market; s.info = i; } catch (e) {} }));
     if (typeof infoSlab !== "undefined" && infoSlab && infoSlab.info) renderInfo(infoSlab);
   } catch (e) {}
@@ -1611,7 +1611,7 @@ async function dbFind(L) {
   if (!hit) return null;
   try { const c = await (await fetch("db/cards/" + hit.id + ".json?a=" + encodeURIComponent(hit.a || ""))).json();
     const certGrade = cert && c.certs && c.certs[cert] ? c.certs[cert] : "";   // a cert we've checked: its grade on file beats what the camera read
-    return { name: c.name, sales: c.sales || [], pop: c.pop, story: c.story, note: c.note, live: c.live, liveAsOf: c.liveAsOf, source: (c.sources || []).join(" · "), asOf: c.asOf, verified: c.asOf, dbId: c.id, fuzzy: !!hit.fuzzy, certGrade };
+    return { name: c.name, sales: (c.sales || []).filter((x) => !/listing|asking/i.test(x.v || "")), pop: c.pop, story: c.story, note: c.note, live: c.live, liveAsOf: c.liveAsOf, source: (c.sources || []).join(" · "), asOf: c.asOf, verified: c.asOf, dbId: c.id, fuzzy: !!hit.fuzzy, certGrade };
   } catch (e) { return null; }
 }
 dbIndex();   // load the index as the app opens, so the first scan is instant

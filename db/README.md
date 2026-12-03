@@ -22,6 +22,8 @@ Every sale is read from a page the owner's signed-in browser can see: Alt sold (
 
 **Correcting or removing a sale:** a normal `upsert` only adds sales (it merges with what is on file), so a wrong sale stays. To fix one, write the card with the corrected full sales list and run `python3 db/tools/dbtool.py upsert --replace /tmp/<id>.json`.
 
+**Sold prices only, never listings (owner's rule, 3 Dec 2026).** A comp is what a card actually sold for. Never record an asking price, a live listing, a "Buy it now" that hasn't sold, or a best offer where the page only shows the listing price. On Alt, an eBay "Best offer" row with the shield icon and "Listing Price" under the amount is the asking price, not the sale: skip it unless the accepted price can be confirmed (eBay Seller Hub research). When unsure whether a price was paid, leave it out.
+
 A sale marked `x: "listprice"` is an eBay "Best offer accepted" sale, where eBay shows the asking price, not what was paid. It never counts in the app. The Miner looks it up in eBay Seller Hub research (which shows the real price), replaces the price and removes the mark, or deletes the sale if it can't be confirmed.
 
 **Heritage only counts as searched when its prices are visible.** If the archive shows "Sign in to view price" or "$XXX.XX", don't add Heritage to `searched`; note it in the summary so the owner can sign in again.
