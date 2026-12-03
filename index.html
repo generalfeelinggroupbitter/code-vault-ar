@@ -2389,7 +2389,8 @@ $("scrim").addEventListener("click", closeSheets);
   if (!VISITOR) slabs.filter((x) => !x.builtin && !x.sentToMiner && !(x.info && x.info.verified)).forEach((x) => autoResearch(x).catch(() => {}));
   if (!VISITOR) slabs.filter((x) => !x.builtin && x.info && x.info.verified).forEach(async (x) => {   // already looked up: pick up fixes and new sales from the database
     try { const i = x.info, r = await dbFind({ ...parseLabel(""), grader: i.grader, grade: i.grade, cert: x.cert || i.cert || "", name: String(x.name).toUpperCase(), text: String(x.name).toUpperCase(), full: x.name });
-      if (r && (r.asOf !== i.asOf || (r.certGrade && r.certGrade !== (i.grader + " " + i.grade)) || r.name !== x.name)) { applyResearch(x, r); await store.put(x); } } catch (e) {} });   // slabs added before this: look them up, or send them to the Miner
+      const same = (k) => JSON.stringify(r[k] || null) === JSON.stringify(i[k] || null) || !(r[k] && r[k].length);   // story, pop and notes the Historian/Miner add later must reach slabs saved before
+      if (r && (r.asOf !== i.asOf || !same("story") || !same("pop") || !same("note") || (r.certGrade && r.certGrade !== (i.grader + " " + i.grade)) || r.name !== x.name)) { applyResearch(x, r); await store.put(x); } } catch (e) {} });   // slabs added before this: look them up, or send them to the Miner
   let last = null; try { last = new URLSearchParams(location.search).get("slab") || (VISITOR ? null : localStorage.getItem("cvar.current")); } catch (e) {}
   selectSlab(slabs.some((s) => s.id === last) ? last : BUILTIN[0].id);
   if (VISITOR) {   // someone's vault: say whose it is, and open the slab they picked
