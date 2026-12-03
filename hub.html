@@ -387,6 +387,15 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .field.folded { margin-top: -4px; }
 .rstyle { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 10px 0 2px; font: 600 12px Poppins, sans-serif; color: #9a9da3; } .rstyle b { font: 800 12.5px Poppins, sans-serif; color: var(--ink); }
 .rdots { display: flex; gap: 5px; } .rdots button { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 50%; background: #d4d4d8; cursor: pointer; } .rdots button.on { background: #e80012; width: 16px; border-radius: 99px; }
+.room.gymroom.withchat { height: min(66svh, 560px); }
+.rchat { position: absolute; left: 0; right: 0; bottom: 0; height: 56%; z-index: 4; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 10px 10px; pointer-events: none;
+  background: linear-gradient(transparent, rgba(255,255,255,.55) 40%, rgba(255,255,255,.85)); }
+.rclist { overflow-y: auto; display: flex; flex-direction: column; gap: 5px; padding: 8px 2px 8px; -webkit-mask: linear-gradient(transparent, #000 45%); mask: linear-gradient(transparent, #000 45%); scrollbar-width: none; pointer-events: auto; } .rclist::-webkit-scrollbar { display: none; }
+.rcmsg { align-self: flex-start; max-width: 82%; background: rgba(255,255,255,.95); border-radius: 14px 14px 14px 4px; padding: 6px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); font: 500 13px/1.35 Poppins, sans-serif; color: #111; }
+.rcmsg b { display: block; font: 800 11px Poppins, sans-serif; color: #e80012; cursor: pointer; } .rcmsg.mine { align-self: flex-end; background: #e80012; color: #fff; border-radius: 14px 14px 4px 14px; } .rcmsg.sys { align-self: center; background: rgba(255,255,255,.8); color: #6d7178; }
+.rcbar { display: flex; gap: 6px; pointer-events: auto; } .rcbar input { flex: 1; min-width: 0; border: 0; border-radius: 99px; padding: 11px 14px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.12); font: 600 14px Poppins, sans-serif; outline: none; } .rcbar button { flex: none; border: 0; border-radius: 99px; padding: 0 16px; background: #e80012; color: #fff; font: 800 13px Poppins, sans-serif; }
+.rbell { position: absolute; top: 10px; right: 10px; z-index: 5; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 2px 8px rgba(0,0,0,.12); font-size: 15px; cursor: pointer; }
+.row.meRow { background: #fff1f2 !important; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -720,17 +729,12 @@ async function renderBase(main, id) {
     const c = el("button", "mini", "Copy key"); c.type = "button"; c.addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(b.key).then(() => toast("Key copied"), () => toast(b.key)); });
     k.append(c); main.append(k);
   }
-  baseRoomInline(main, b); if (member) baseChatInline(main, b, id); else main.append(el("div", "rhint", "Join this base to chat with its members."));
+  const roomEl = baseRoomInline(main, b); if (member) baseChatInline(roomEl, b, id); else main.append(el("div", "rhint", "Join this base to chat with its members."));
   const ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
-  if (member && myProfile().code) {   // you, with your own slabs under your name
-    const me = myProfile(), meP = { code: me.code, color: me.color, kind: "collector", self: true };
-    const box = el("div", "merow"), r = el("div", "row me"), tx = el("div", "tx");
-    tx.append(el("b", "", "@" + me.code), el("small", "", "you · " + MINE.length + " slab" + (MINE.length === 1 ? "" : "s"))); r.append(avatar(meP), tx);
-    const strip = el("div", "mystrip");
-    if (!MINE.length) { const a = el("a", "addmine", "+ Add your slabs"); a.href = "index.html?go=add"; strip.append(a); }
-    MINE.forEach((x) => { const b = el("button", "ms"); b.type = "button"; const im = el("img"); im.src = x.front; im.alt = x.name; im.loading = "lazy"; b.append(im, el("small", "", x.name)); b.addEventListener("click", () => openSlab(meP, x)); strip.append(b); });
-    box.append(r, strip); main.append(box);
+  if (member && myProfile().code) {   // you, listed like everyone else, in light pink
+    const me = myProfile(), meP = { ...me, code: me.code, kind: "collector", slabs: MINE.length, thumbs: MINE.slice(0, 3).map((x) => x.front).filter(Boolean), visibility: "public", self: true };
+    const r = rowFor(meP); r.classList.add("meRow"); const nm = r.querySelector(".tx b"); if (nm) nm.textContent = "@" + me.code + " · you"; main.append(r);
   }
   ppl.forEach((p) => main.append(rowFor(p)));
   main.append(el("div", "sec", "Showcase"));
@@ -925,32 +929,31 @@ function baseRoomInline(main, b) {   // the base's room, right on the base page:
   onlineSub = [() => { if (route === "b/" + id && (b.members || []).filter(isOnline).join(",") !== key) render(); }]; goOnline();
   if (canEditBase(b)) gymPicker(main, baseGym(b), render, (v) => store.set("bgym." + b.id, v));
   roomView(main, people, !!inBase, undefined, baseGym(b));
+  const roomEl = [...main.querySelectorAll(".room")].pop(); if (roomEl) roomEl.classList.add("withchat");
   main.append(el("div", "rhint", nOn ? nOn + " online now · tap someone" : "No one else from this base is online right now."));
+  return roomEl;
 }
-function baseChatInline(main, b, id) {   // the base chat, right on the base page
-  const notify = store.get("notify." + id, true) !== null, hd = el("div", "sec chsec"), bell = el("button", "bell" + (notify ? " on" : ""), notify ? "🔔" : "🔕"); bell.type = "button";
+function baseChatInline(roomEl, b, id) {   // the chat sits on the room: newest messages at the bottom, older ones fade out as they rise
+  if (!roomEl) return;
+  const notify = store.get("notify." + id, true) !== null, bell = el("button", "rbell", notify ? "🔔" : "🔕"); bell.type = "button";
   bell.setAttribute("aria-label", notify ? "Notifications on" : "Notifications off");
-  bell.addEventListener("click", () => { store.set("notify." + id, notify ? null : true); toast(notify ? "Notifications off for " + b.name : "You'll be notified of new messages in " + b.name); render(); });
-  hd.append(el("span", "", "💬 Chat"), bell); main.append(hd);
-  const box = el("div", "chbox"), list = el("div", "chlist"); box.append(list); main.append(box);
-  let day = ""; const msgs = chatOf(b);
-  if (!msgs.length) list.append(el("div", "chday", "No messages yet. Say hi!"));
-  msgs.forEach((m) => {
-    const d = new Date(m.at).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
-    if (d !== day) { day = d; list.append(el("div", "chday", d)); }
-    const mine = m.from === myProfile().code, row = el("div", "msg" + (mine ? " mine" : ""));
-    if (!mine) { const p = INDEX.find((x) => x.code === m.from) || { code: m.from, color: "#111" }; const a = avatar(p, 30); a.addEventListener("click", () => go("@" + m.from)); row.append(a); }
-    const bub = el("div", "bub"); if (!mine) bub.append(el("b", "", "@" + m.from)); bub.append(el("span", "", m.text), el("small", "", new Date(m.at).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })));
-    row.append(bub); list.append(row);
-  });
-  const bar = el("form", "chbar inline"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit";
-  inp.placeholder = "Message " + b.name; inp.maxLength = 500; inp.autocomplete = "off"; bar.append(inp, send); box.append(bar);
+  bell.addEventListener("click", (e) => { e.stopPropagation(); store.set("notify." + id, notify ? null : true); toast(notify ? "Notifications off for " + b.name : "You'll be notified of new messages in " + b.name); render(); });
+  const box = el("div", "rchat"), list = el("div", "rclist");
+  const msgs = chatOf(b).slice(-40);
+  if (!msgs.length) list.append(el("div", "rcmsg sys", "No messages yet. Say hi!"));
+  msgs.forEach((m) => { const mine = m.from === myProfile().code, r = el("div", "rcmsg" + (mine ? " mine" : ""));
+    if (!mine) { const n = el("b", "", "@" + m.from); n.addEventListener("click", (ev) => { ev.stopPropagation(); go("@" + m.from); }); r.append(n); }
+    r.append(el("span", "", m.text)); list.append(r); });
+  const bar = el("form", "rcbar"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit";
+  inp.placeholder = "Message " + b.name; inp.maxLength = 500; inp.autocomplete = "off"; bar.append(inp, send);
+  ["click", "pointerdown", "touchstart"].forEach((t) => bar.addEventListener(t, (e) => e.stopPropagation(), { passive: true }));
   bar.addEventListener("submit", (e) => {
     e.preventDefault(); const text = inp.value.trim(); if (!text) return;
     if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; }
     store.set("chat." + id, [...myMsgs(id), { from: myProfile().code, text, at: new Date().toISOString() }]); render();
-    requestAnimationFrame(() => { const l = document.querySelector(".chbox .chlist"); if (l) l.scrollTop = l.scrollHeight; const i2 = document.querySelector(".chbar.inline input"); if (i2) i2.focus({ preventScroll: true }); });
+    requestAnimationFrame(() => { const i2 = document.querySelector(".rcbar input"); if (i2) i2.focus({ preventScroll: true }); });
   });
+  box.append(list, bar); roomEl.append(box, bell);
   store.set("read." + id, new Date().toISOString());
   requestAnimationFrame(() => { list.scrollTop = list.scrollHeight; });
 }
