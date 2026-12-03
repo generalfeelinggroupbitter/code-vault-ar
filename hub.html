@@ -681,7 +681,7 @@ function renderHomeRoom(main, host) {   // Code Base is the room: walk around, d
   const btns = el("div", "hbtns"), hb = (ic, label, fn, dot) => { const b = el("button", "hbtn"); b.type = "button"; b.setAttribute("aria-label", label); b.append(el("span", "", ic), el("small", "", label)); if (dot) b.append(el("i", "dot")); b.addEventListener("click", fn); btns.append(b); };
   if (visiting) hb("🏠", "Home", () => go("base"));
   hb("👕", "Style", () => dressUp());
-  if (!visiting) { hb("🏛", "Bases", () => go("base/bases"), totalUnread() > 0); hb("👥", "Crew", () => go("base/crew"), myRequests().length > 0); hb("✉️", "Chats", () => go("base/messages")); }
+  if (!visiting) { hb("🏛", "Bases", () => go("base/bases"), totalUnread() > 0); hb("🔭", "Discover", () => go("base/discover")); hb("👥", "Crew", () => go("base/crew"), myRequests().length > 0); hb("✉️", "Chats", () => go("base/messages")); }
   hud.append(title, btns); main.append(hud);
   if (visiting) {
     const host2 = { ...visiting, host: true };
