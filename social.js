@@ -197,5 +197,5 @@
   }
 
   window.CVSocial = { S, load, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
-    publishMe, publishShowcase, autoPublish, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf };
+    publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf };
 })();

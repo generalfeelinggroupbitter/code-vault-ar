@@ -54,9 +54,53 @@
  ],
  "note": "Sales on file are from 2022 to mid-2023 (eBay sold, as listed on PriceCharting). Newer sales exist but aren't checked yet; today's price may be well above these. Full five-site check still to do.",
  "sources": [
-  "PriceCharting (eBay sold)"
+  "PriceCharting (eBay sold, PSA pop)"
  ],
  "searched": [],
  "asOf": "2026-12-03",
- "why": "scan"
+ "why": "scan",
+ "pop": [
+  [
+   "PSA 10",
+   15
+  ],
+  [
+   "PSA 9",
+   88
+  ],
+  [
+   "PSA 8",
+   63
+  ],
+  [
+   "PSA 7",
+   24
+  ],
+  [
+   "PSA 6",
+   13
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 4",
+   1
+  ]
+ ],
+ "story": [
+  [
+   "2006",
+   "EX Dragon Frontiers came out in November 2006, one of the last sets of the EX era. Its theme was Delta Species: Pokémon printed with types they don't normally have."
+  ],
+  [
+   "δ",
+   "This Milotic is a Delta Species card: normally a Water type, here it is a Fire type, which is why the card is red. The art is by Midori Harada."
+  ],
+  [
+   "Foil",
+   "The reverse foil has the Dragon Frontiers set logo stamped into the artwork, so it's a different card from the regular holo and is graded far less often. PSA has graded only 15 as a 10."
+  ]
+ ]
 }

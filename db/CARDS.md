@@ -5870,7 +5870,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-01 at $25,659
 
 ## 2006 Pokémon EX Dragon Frontiers Milotic δ #5 Reverse Foil
-`milotic-dragon-frontiers-reverse-foil-5` · checked 2026-12-03 · PriceCharting (eBay sold)
+`milotic-dragon-frontiers-reverse-foil-5` · checked 2026-12-03 · PriceCharting (eBay sold, PSA pop)
 
 - **PSA 10**: 5 sales, newest 2023-06-15 at $375
 

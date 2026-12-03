@@ -38,3 +38,9 @@ A sale marked `x: "listprice"` is an eBay "Best offer accepted" sale, where eBay
 3. Sales of a different version are stored with a `"<Version> · "` prefix on the grade, so they never count toward the price.
 
 **Live auctions (3 Dec 2026).** For every card in the owner's vault and every scanned card, each run also records auctions running right now (read the pages only, never bid): `live: [{"site": "eBay", "g": "PSA 10", "bid": 85, "bids": 6, "ends": "2026-12-04T13:20:00Z", "url": "https://..."}]` and `liveAsOf` (when checked, ISO time). Only real auctions with a current bid and an end time: no fixed-price listings, no "best offer" listings. Ended auctions are dropped next run; a live bid is never a comp and never goes in `sales`.
+
+**Every card gets its history and population, not just prices** (owner's rule, 3 Dec 2026). A card isn't finished until it has:
+- `story`: 2 to 4 short entries (the set and year, what makes this card or version special, artist or print details, anything notable about its market). Facts only, from pages you saw; no guesses.
+- `pop`: the grader's population for each grade, with the PSA 10 (or top grade) count, when a pop report is available.
+- `sales` for every grade, as above.
+If a card was saved without story or pop (a quick add, or a scan), add them on the next run before moving on. This applies to scans and friends' slabs too: they show in the display case, AR and Scan & Check, so all three need the full picture.

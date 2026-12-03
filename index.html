@@ -1198,6 +1198,8 @@ function renderList() {
         if (s.builtin) { try { localStorage.setItem(HIDDEN_KEY, JSON.stringify([...new Set([...hiddenIds(), s.id])])); } catch (x) {} }
         else { await store.del(s.id).catch(() => {}); if (window.CVSync) window.CVSync.forget(s.id); }
         slabs = slabs.filter((y) => y.id !== s.id); if (currentId === s.id && slabs[0]) selectSlab(slabs[0].id); else renderList(); toast("Removed from your vault");
+        try { const me = JSON.parse(localStorage.getItem("cv.social.me") || "{}"); if (me.featureId === s.id) localStorage.setItem("cv.social.me", JSON.stringify({ ...me, featureId: "", featureImg: "" })); } catch (x) {}   // it also comes off your room's wall
+        if (window.CVSocial) setTimeout(() => window.CVSocial.load().then(() => window.CVSocial.republish()).catch(() => {}), 600);   // and out of the vault your friends see
       });
       t.append(rm); }
     const pick = () => { if (t._dragged) { t._dragged = false; return; } if (vaultPick) { selectSlab(s.id); closeSheets(); foundReal(s, "picked"); } else openShowcase(s); };
