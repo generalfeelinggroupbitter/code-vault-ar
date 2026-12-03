@@ -462,7 +462,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 
 input, textarea, select { font-size: 16px !important; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
 <body>
 <header class="top">
@@ -543,6 +543,7 @@ function setMyPhoto() {   // Feature a slab: one slab from your vault hangs in t
   $("sheet").hidden = false; inn.scrollTop = 0;
 }
 function lastFive(s) {
+  if (window.CVMarket) { const m = window.CVMarket.of(s.info || {}); return m ? m.v : 0; }   // one market rule everywhere (market.js)
   const i = s.info || {}, me = ((i.grader || "") + " " + (i.grade || "")).trim().toLowerCase();
   const same = (i.sales || []).filter((x) => x && x.usd > 0 && !x.x && !String(x.g).includes("·") && String(x.g).trim().toLowerCase() === me).sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 5);
   return same.length ? same.reduce((a, x) => a + x.usd, 0) / same.length : 0;

@@ -1,0 +1,173 @@
+/* The one market rule, shared by every page (display case, AR pointers, vault, Code Base).
+   Owner's rule, 4 Dec 2026:
+   1. Market = the average of the last 5 sales in this exact grade from the last 6 months
+      (fewer than 5 in those 6 months: the average of the ones there are).
+   2. No sale in this grade in 6 months: use the grades around it (their own 6-month averages).
+   3. Nothing nearby either: this grade's older sales, shown as an estimate.
+   Sold prices only. Also draws the Sales tab (pop report + recent transactions) and the vendor price box. */
+(function () {
+  const DAY = 864e5, SIX = 183 * DAY;
+  const num = (g) => { const m = String(g || "").match(/(\d+(?:\.\d+)?)\s*$/); return m ? parseFloat(m[1]) : NaN; };
+  const time = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime();
+  const special = (g) => /pristine|black/i.test(String(g || ""));
+  const money = (n) => { n = Math.round(n); return n >= 1e6 ? "$" + (n / 1e6).toFixed(n >= 1e7 ? 1 : 2).replace(/\.?0+$/, "") + "M" : n >= 1e4 ? "$" + (n / 1e3).toFixed(1).replace(/\.0$/, "") + "K" : "$" + n.toLocaleString("en-US"); };
+  const nice = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? String(x || "") : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
+  const avg = (a) => a.reduce((s, x) => s + x.usd, 0) / a.length;
+
+  function of(d, upTo) {   // upTo (YYYY-MM-DD): the market as it stood on that day
+    if (!d) return null;
+    const G = String(d.grader || "").trim(), me = (G + " " + (d.grade || "")).trim().toLowerCase(), my = num(d.grade), ref = upTo ? time(upTo) + DAY : Date.now();
+    const ok = (d.sales || []).filter((x) => x && x.usd > 0 && !x.x && !String(x.g).includes("·") && (!upTo || String(x.d) <= upTo)).sort((a, b) => time(b.d) - time(a.d));
+    const isMine = (x) => { const g = String(x.g).trim(); return g.toLowerCase() === me || (!isNaN(my) && !!G && g.toUpperCase().startsWith(G.toUpperCase()) && num(g) === my && special(g) === special(me)); };
+    const recent = (x) => ref - time(x.d) <= SIX;
+    const mine = ok.filter(isMine), gl = (n) => (G + " " + n).trim();
+    const pack = (kind, v, used, extra) => ({ kind, v, n: used.length, sales: used, lo: used.length ? Math.min(...used.map((x) => x.usd)) : v, hi: used.length ? Math.max(...used.map((x) => x.usd)) : v, newest: used[0] ? used[0].d : "", ...extra });
+    // 1. this grade, last 6 months, last 5
+    const six = mine.filter(recent).slice(0, 5);
+    if (six.length) { const v = avg(six);
+      return pack("last5", v, six, { text: money(v), label: (d.verified ? "✓ " : "") + "Market · last " + six.length, cap: "Market",
+        sub: (six.length > 1 ? money(Math.min(...six.map((x) => x.usd))) + " – " + money(Math.max(...six.map((x) => x.usd))) + " · " : "") + "newest " + nice(six[0].d),
+        meta: six.length > 1 ? "average of the last " + six.length + " sales · 6 months" : "from the only sale in 6 months",
+        basis: "Average of the last " + (six.length === 1 ? "sale" : six.length + " sales") + " in " + (G + " " + (d.grade || "")).trim() + " from the last 6 months: " + six.map((x) => money(x.usd) + " (" + nice(x.d) + ")").join(", ") + "." }); }
+    // this grade's older sales (last 5 within 12 months of its newest)
+    const old = mine.length ? mine.filter((x) => time(mine[0].d) - time(x.d) <= 365 * DAY).slice(0, 5) : [];
+    // 2. the grades around it, each from its own last 6 months
+    if (!isNaN(my) && G && !special(d.grade)) {
+      const by = {}; ok.filter(recent).forEach((x) => { const g = String(x.g); if (!g.toUpperCase().startsWith(G.toUpperCase()) || special(g)) return; const n = num(g); if (isNaN(n) || n === my) return; (by[n] = by[n] || []).push(x); });
+      const side = (n) => { const u = by[n].slice(0, 5); return { g: n, v: avg(u), d: u[0].d, n: u.length, sales: u }; };
+      const ns = Object.keys(by).map(Number), loN = ns.filter((n) => n < my).sort((a, b) => b - a)[0], hiN = ns.filter((n) => n > my).sort((a, b) => a - b)[0];
+      const lo = loN != null ? side(loN) : null, hi = hiN != null ? side(hiN) : null;
+      if (lo && hi && hi.v > lo.v) { const f = (my - lo.g) / (hi.g - lo.g), v = Math.exp(Math.log(lo.v) + (Math.log(hi.v) - Math.log(lo.v)) * f);
+        return pack("nearby", v, [], { br: { lo, hi, kind: "between", v }, text: "~" + money(v), label: "Estimate · nearby grades", cap: "Estimate", sub: "between " + gl(lo.g) + " and " + gl(hi.g), meta: "between " + gl(lo.g) + " and " + gl(hi.g) + " · 6 months",
+          basis: "No " + gl(my) + " sale in the last 6 months, so it is priced between " + gl(lo.g) + " (" + money(lo.v) + ") and " + gl(hi.g) + " (" + money(hi.v) + "), from their sales in the last 6 months." + (old.length ? " " + gl(my) + " last sold for " + money(old[0].usd) + " on " + nice(old[0].d) + "." : "") + " An estimate, not a sale." }); }
+      if (!old.length && (lo || hi)) { const s = lo || hi, floor = !!lo;   // only one side sold: a floor or a ceiling
+        return pack("nearby", s.v, [], { br: { lo, hi, kind: floor ? "floor" : "cap", v: s.v }, text: floor ? money(s.v) + "+" : "under " + money(s.v), label: "Estimate · nearby grades", cap: "Estimate", sub: gl(s.g) + (floor ? " sells for this" : " sells for this, a higher grade"), meta: "from " + gl(s.g) + " · 6 months",
+          basis: "No " + gl(my) + " sale on file. " + gl(s.g) + " averaged " + money(s.v) + " over the last 6 months, so this grade should be " + (floor ? "at least that." : "below that.") + " An estimate, not a sale." }); }
+      if (old.length && (lo || hi)) { let v = avg(old); if (lo && v < lo.v) v = lo.v; if (hi && v > hi.v) v = hi.v;   // older sales, kept in line with what neighbours sell for now
+        return pack("older", v, old, { br: null, text: "~" + money(v), label: "Estimate · older sales", cap: "Estimate", sub: "last sold " + nice(old[0].d), meta: "no sale in 6 months · last sold " + nice(old[0].d),
+          basis: "No " + gl(my) + " sale in the last 6 months. Based on its last " + (old.length === 1 ? "sale" : old.length + " sales") + " (newest " + nice(old[0].d) + ")" + (v !== avg(old) ? ", adjusted to stay in line with " + gl((lo && v === lo.v ? lo : hi).g) + " sales from the last 6 months" : "") + ". An estimate, not a sale." }); }
+    }
+    // 3. only older sales in this grade
+    if (old.length) { const v = avg(old);
+      return pack("older", v, old, { text: "~" + money(v), label: "Estimate · older sales", cap: "Estimate", sub: "last sold " + nice(old[0].d), meta: "no sale in 6 months · last sold " + nice(old[0].d),
+        basis: "No sale in this grade in the last 6 months. Based on its last " + (old.length === 1 ? "sale" : old.length + " sales") + " (newest " + nice(old[0].d) + "). An estimate, not a sale." }); }
+    return null;
+  }
+
+  // ---------- vendor price: 70 to 95 percent of the market, to show a client ----------
+  const VKEY = "cv.vendor", PCTS = [70, 75, 80, 85, 90, 95];
+  const vendor = () => { try { const v = JSON.parse(localStorage.getItem(VKEY) || "{}"); return { on: !!v.on, pct: PCTS.includes(v.pct) ? v.pct : 80 }; } catch (e) { return { on: false, pct: 80 }; } };
+  const setVendor = (v) => { try { localStorage.setItem(VKEY, JSON.stringify(v)); } catch (e) {} };
+
+  const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  function css() {
+    if (document.getElementById("cvMarketCss")) return; const s = el("style"); s.id = "cvMarketCss";
+    s.textContent = `
+.mkvend{margin:2px 0 12px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.07)}
+.mkvend .mkrow{display:flex;align-items:center;justify-content:space-between;gap:10px;font:700 12.5px Poppins,sans-serif;color:#fff}
+.mkvend .mkrow small{display:block;font:500 10.5px Poppins,sans-serif;color:#9a9da3;margin-top:1px}
+.mksw{all:unset;cursor:pointer;flex:none;width:42px;height:24px;border-radius:99px;background:rgba(255,255,255,.2);position:relative;transition:background .15s}
+.mksw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .15s}
+.mksw[aria-checked="true"]{background:#e80012}.mksw[aria-checked="true"]::after{transform:translateX(18px)}
+.mkpcts{display:flex;gap:5px;margin-top:10px}
+.mkpcts button{all:unset;cursor:pointer;flex:1;text-align:center;padding:7px 0;border-radius:9px;background:rgba(255,255,255,.09);font:700 11.5px Poppins,sans-serif;color:#c9cbd0}
+.mkpcts button[aria-pressed="true"]{background:#fff;color:#111}
+.mkoffer{display:flex;align-items:baseline;justify-content:space-between;margin-top:10px;font:500 11px Poppins,sans-serif;color:#9a9da3}
+.mkoffer b{font:800 22px Poppins,sans-serif;color:#fff}
+.mkpoph{display:flex;align-items:center;gap:8px;margin:2px 0 8px}
+.mkpoph span{font:700 10px Poppins,sans-serif;letter-spacing:.08em;color:#9a9da3;text-transform:uppercase;margin-right:auto}
+.mkpoph button{all:unset;cursor:pointer;padding:5px 11px;border-radius:8px;background:rgba(255,255,255,.09);font:700 11px Poppins,sans-serif;color:#c9cbd0}
+.mkpoph button[aria-pressed="true"]{background:#e80012;color:#fff}
+.mkpop{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.mkpop::-webkit-scrollbar{display:none}
+.mkpop button{all:unset;cursor:pointer;flex:none;min-width:54px;box-sizing:border-box;padding:8px 10px;border-radius:11px;background:rgba(255,255,255,.07);text-align:center;border-bottom:2px solid transparent}
+.mkpop button i{display:block;font:600 10px Poppins,sans-serif;font-style:normal;color:#9a9da3}
+.mkpop button b{display:block;font:700 15px Poppins,sans-serif;color:#fff;margin-top:1px}
+.mkpop button.mine i{color:#ff8a93}
+.mkpop button[aria-pressed="true"]{background:rgba(232,0,18,.16);border-bottom-color:#e80012}
+.mkpop button[aria-pressed="true"] b{color:#ff6b76}
+.mktxh{font:700 13px Poppins,sans-serif;color:#fff;margin:4px 0 6px}
+.mktx{display:flex;align-items:center;gap:11px;padding:10px 0;border-top:1px solid rgba(255,255,255,.09);text-decoration:none;color:inherit}
+.mktx .mkv{flex:none;width:58px;font:800 11px Poppins,sans-serif;color:#fff;text-align:center;padding:6px 0;border-radius:8px;background:rgba(255,255,255,.09);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mktx .mkm{flex:1;min-width:0}
+.mktx .mkm b{display:block;font:700 13px Poppins,sans-serif;color:#ff6b76}
+.mktx .mkm small{display:block;font:500 11px Poppins,sans-serif;color:#9a9da3;margin-top:1px}
+.mktx .mkp{text-align:right;flex:none}
+.mktx .mkp b{display:block;font:800 14px Poppins,sans-serif;color:#fff}
+.mktx .mkp small{display:block;font:500 10.5px Poppins,sans-serif;color:#9a9da3;margin-top:1px}
+.mktx.used .mkp b::after{content:" ●";color:#e80012;font-size:8px;vertical-align:middle}
+.mknone{font:500 12px Poppins,sans-serif;color:#9a9da3;padding:12px 0}
+.mkmore{all:unset;cursor:pointer;display:block;width:100%;text-align:center;padding:10px 0;font:700 12px Poppins,sans-serif;color:#c9cbd0;border-top:1px solid rgba(255,255,255,.09)}`;
+    document.head.append(s);
+  }
+
+  /* The vendor box in the Market tab. redraw() is called after a change so the page can refresh its header. */
+  function vendorBox(box, m, redraw) {
+    css(); const v = vendor(), w = el("div", "mkvend"), row = el("div", "mkrow"), lab = el("div"), sw = el("button", "mksw");
+    lab.append(document.createTextNode("Vendor price")); lab.append(el("small", "", "Show a client 70–95% of the market"));
+    sw.type = "button"; sw.setAttribute("role", "switch"); sw.setAttribute("aria-checked", String(v.on)); sw.setAttribute("aria-label", "Vendor price");
+    sw.addEventListener("click", (e) => { e.stopPropagation(); setVendor({ ...v, on: !v.on }); redraw(); });
+    row.append(lab, sw); w.append(row);
+    if (v.on) {
+      const ps = el("div", "mkpcts");
+      PCTS.forEach((p) => { const b = el("button", "", p + "%"); b.type = "button"; b.setAttribute("aria-pressed", String(p === v.pct)); b.addEventListener("click", (e) => { e.stopPropagation(); setVendor({ on: true, pct: p }); redraw(); }); ps.append(b); });
+      w.append(ps);
+      if (m && m.v) { const o = el("div", "mkoffer"); o.append(el("span", "", v.pct + "% of " + m.text.replace(/^~/, "")), el("b", "", money(m.v * v.pct / 100))); w.append(o); }
+      else w.append(el("div", "mknone", "No market price yet for this grade"));
+    }
+    box.append(w); return w;
+  }
+  /* What the header should show: the vendor's price when the vendor switch is on, else null. */
+  function vendorHead(m) { const v = vendor(); return v.on && m && m.v ? { big: money(m.v * v.pct / 100), cap: "Vendor price · " + v.pct + "%", meta: v.pct + "% of market " + m.text.replace(/^~/, "") } : null; }
+
+  /* The Sales tab: a pop report you can tap by grade, then the recent transactions for that grade. */
+  const pick = {};   // per card: which grader and grade the Sales tab is showing
+  function salesView(box, d, key) {
+    css(); box.textContent = "";
+    const G0 = String(d.grader || "").toUpperCase(), myN = num(d.grade), me = (d.grader + " " + d.grade).trim().toLowerCase();
+    const sales = (d.sales || []).filter((x) => x && x.usd > 0 && x.x !== "outlier" && !String(x.g).includes("·")).sort((a, b) => time(b.d) - time(a.d));
+    const graderOf = (g) => /^raw/i.test(g) ? "RAW" : (String(g).match(/^[A-Za-z]+/) || [""])[0].toUpperCase();
+    const tail = (g) => { const s = String(g).replace(/^[A-Za-z]+\s*/, ""); const n = num(s); return special(s) ? (/black/i.test(s) ? "BL " : "P ") + (isNaN(n) ? "" : n) : !isNaN(n) ? String(n) : s.replace(/AUTHENTIC/i, "AU") || "—"; };
+    const pops = {}; (d.pop || []).forEach(([g, n]) => { const k = graderOf(g); (pops[k] = pops[k] || []).push([g, n]); });
+    const cnt = {}; sales.forEach((x) => { const k = graderOf(x.g); (cnt[k] = cnt[k] || {})[String(x.g).toLowerCase()] = 1; });
+    const graders = [...new Set([G0, ...["PSA", "BGS", "CGC", "TAG", "SGC", "ACE", "RAW"].filter((g) => pops[g] || cnt[g]), ...Object.keys(pops), ...Object.keys(cnt)])].filter(Boolean);
+    const st = pick[key] = pick[key] || { grader: G0 || graders[0], grade: sales.some((x) => String(x.g).toLowerCase() === me) ? me : "all" };
+    if (!graders.includes(st.grader)) st.grader = graders[0];
+    const draw = () => salesView(box, d, key);
+    // pop report
+    const hasPop = (d.pop || []).length > 0, h = el("div", "mkpoph"); h.append(el("span", "", hasPop ? "Pop report" : "Grades sold"));
+    graders.forEach((g) => { const b = el("button", "", g); b.type = "button"; b.setAttribute("aria-pressed", String(g === st.grader)); b.addEventListener("click", (e) => { e.stopPropagation(); st.grader = g; st.grade = "all"; draw(); }); h.append(b); });
+    box.append(h);
+    const inG = sales.filter((x) => graderOf(x.g) === st.grader), strip = el("div", "mkpop");
+    const cell = (lab, val, id, mine) => { const b = el("button", mine ? "mine" : ""); b.type = "button"; b.dataset.g = id; b.setAttribute("aria-pressed", String(st.grade === id)); b.append(el("i", "", lab), el("b", "", val)); b.addEventListener("click", (e) => { e.stopPropagation(); st.grade = id; draw(); }); strip.append(b); return b; };
+    const plist = (pops[st.grader] || []).slice().sort((a, b) => (num(b[0]) || 0) - (num(a[0]) || 0));
+    if (plist.length) {
+      cell("All", plist.reduce((s, [, n]) => s + (n || 0), 0).toLocaleString("en-US"), "all");
+      plist.forEach(([g, n]) => cell(tail(g), Number(n || 0).toLocaleString("en-US"), String(g).toLowerCase(), String(g).toLowerCase() === me));
+    } else {   // no population on file for this grader: show how many sales each grade has instead
+      const by = {}; inG.forEach((x) => { const k = String(x.g).toLowerCase(); (by[k] = by[k] || { g: x.g, n: 0 }).n++; });
+      cell("All", inG.length + " sold", "all");
+      Object.values(by).sort((a, b) => (num(b.g) || 0) - (num(a.g) || 0)).forEach((r) => cell(tail(r.g), r.n + " sold", String(r.g).toLowerCase(), String(r.g).toLowerCase() === me));
+    }
+    box.append(strip);
+    const sel = strip.querySelector('[aria-pressed="true"]'); if (sel) try { if (sel.offsetLeft + sel.offsetWidth > strip.clientWidth) strip.scrollLeft = sel.offsetLeft - 64; } catch (e) {}   // bring the chosen grade into view
+    // recent transactions
+    const m = of(d), used = m && m.kind === "last5" ? m.sales : [];
+    const list = st.grade === "all" ? inG : inG.filter((x) => String(x.g).toLowerCase() === st.grade || (num(x.g) === num(st.grade) && special(x.g) === special(st.grade) && !isNaN(num(st.grade))));
+    box.append(el("div", "mktxh", "Recent transactions"));
+    if (!list.length) { box.append(el("div", "mknone", st.grade === "all" ? "No " + st.grader + " sales on file yet" : "No sale on file in this grade yet")); return; }
+    const long = (t) => { t = String(t); const mo = /^\d{4}-\d{2}$/.test(t), x = new Date((mo ? t + "-01" : t) + "T00:00:00"); return isNaN(x) ? t : x.toLocaleDateString("en-US", mo ? { month: "long", year: "numeric" } : { month: "long", day: "numeric", year: "numeric" }); };
+    const kind = (v) => { const p = (String(v || "").match(/\(([^)]*)\)/) || ["", ""])[1].toLowerCase(); return /best offer/.test(p) ? "Best offer" : /auction/.test(p) ? "Auction" : /buy now|fixed/.test(p) ? "Buy now" : /your purchase/.test(p) ? "Your purchase" : "Sold"; };
+    const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect| via Alt| \/ Alt/g, "").trim() || "Sale";
+    let shown = 0; const more = () => {
+      list.slice(shown, shown + 12).forEach((q) => { const r = el(q.url ? "a" : "div", "mktx" + (used.includes(q) ? " used" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
+        const mid = el("div", "mkm"), pr = el("div", "mkp"); mid.append(el("b", "", kind(q.v)), el("small", "", long(q.d))); pr.append(el("b", "", "$" + Math.round(q.usd).toLocaleString("en-US")), el("small", "", String(q.g)));
+        r.append(el("span", "mkv", site(q.v)), mid, pr); box.insertBefore(r, btn.parentNode ? btn : null); });
+      shown += 12; if (shown >= list.length) btn.remove(); };
+    const btn = el("button", "mkmore", "Show more"); btn.type = "button"; btn.addEventListener("click", (e) => { e.stopPropagation(); more(); });
+    if (list.length > 12) box.append(btn); more();
+    if (used.length && (st.grade === me || st.grade === "all")) box.append(el("div", "mknone", "● counted in the market price"));
+  }
+
+  window.CVMarket = { of, money, vendor, setVendor, vendorBox, vendorHead, salesView, SIX_MONTHS_DAYS: 183 };
+})();

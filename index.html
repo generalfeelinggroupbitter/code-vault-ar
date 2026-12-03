@@ -533,7 +533,7 @@ input, textarea, select { font-size: 16px !important; }
 #scanLimit .slic { font-size: 36px; } #scanLimit h3 { margin: 8px 0 6px; font: 800 18px Poppins, sans-serif; } #scanLimit p { margin: 0 0 16px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
 #scanLimit .slok { width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="gallery.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="gallery.js"></script>
 </head>
 <body>
 <video id="cam" playsinline muted autoplay></video>
@@ -2057,7 +2057,7 @@ async function snapLive() {
 }
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSlab = (id) => { const x = slabs.find((q) => q.id === (id || currentId)); return x ? JSON.parse(JSON.stringify({ id: x.id, name: x.name, builtin: !!x.builtin, info: x.info || null, foil: x.foil || null })) : null; }; window.__cvIds = () => slabs.map((q) => q.id); window.__cvGo = (f) => goMarket(f, null); window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvOpen = (tab) => { infoTab = tab; drawDetail(); return info.innerText; }; window.__cvSlab = (id) => { const x = slabs.find((q) => q.id === (id || currentId)); return x ? JSON.parse(JSON.stringify({ id: x.id, name: x.name, builtin: !!x.builtin, info: x.info || null, foil: x.foil || null })) : null; }; window.__cvIds = () => slabs.map((q) => q.id); window.__cvGo = (f) => goMarket(f, null); window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; $("realClear").hidden = false; $("realPick").hidden = true; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
@@ -2097,13 +2097,9 @@ const gnum = (g) => { const m = String(g).match(/(\d+(\.\d+)?)/); return m ? par
 // Estimate: sales of the same grader in your grade (neighbouring grades count a little), newer sales weigh more
 // The market value: the average of the last 5 sales in exactly your grade (same card, no sister cards)
 const recentTo = (d, newest) => { const t = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(); return !(t(newest) - t(d) > 365 * 864e5); };
-function lastFive(d, upTo) {   // upTo (YYYY-MM-DD): the market as it stood on that day
-  const me = ((d.grader || "") + " " + (d.grade || "")).trim().toLowerCase(), my = gnum(d.grade);
-  const same = (d.sales || []).filter((x) => x && x.usd > 0 && !x.x && !String(x.g).includes("·") && (!upTo || String(x.d) <= upTo) && (String(x.g).trim().toLowerCase() === me || (!isNaN(my) && String(x.g).toUpperCase().startsWith(String(d.grader || "").toUpperCase()) && gnum(x.g) === my && !/pristine|black label/i.test(String(x.g)) === !/pristine|black label/i.test(me))))
-    .sort((a, b) => (a.d < b.d ? 1 : -1)).filter((x, i, arr) => recentTo(x.d, arr[0].d)).slice(0, 5);   // the last 5, within 12 months of the newest (old sales don't drag today's price)
-  if (!same.length) return null;
-  const v = same.reduce((a, x) => a + x.usd, 0) / same.length;
-  return { v, n: same.length, lo: Math.min(...same.map((x) => x.usd)), hi: Math.max(...same.map((x) => x.usd)), newest: same[0].d, sales: same };
+function lastFive(d, upTo) {   // the market by the shared rule (market.js): last 5 sales of this grade in 6 months, else nearby grades, else older sales. upTo (YYYY-MM-DD): as it stood on that day
+  const m = window.CVMarket ? window.CVMarket.of(d, upTo) : null;
+  return m ? { v: m.v, n: m.n, lo: m.lo, hi: m.hi, newest: m.newest, sales: m.sales, kind: m.kind } : null;
 }
 const niceDate = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? String(x || "") : t.toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
 /* When your grade hasn't sold lately but the grades just below and above have, today's price sits between them.
@@ -2126,15 +2122,9 @@ function gradeBracket(d, num) {
   if (own && hi && !lo && own.v > hi.v) return { v: hi.v, lo: null, hi, own, kind: "cap" };
   return null;
 }
-function marketOf(d) {   // what the gold pointer and the tiles show
-  const l5 = lastFive(d), nice = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? x : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
-  const br = gradeBracket(d, gnum);
-  if (br) { const gl = (r) => (d.grader || "") + " " + r.g, own = br.own ? " " + gl(br.own) + " last sold for " + money(br.own.v) + " on " + nice(br.own.d) + "." : "";
-    return { label: "Estimate · nearby grades", text: (br.kind === "floor" ? "" : "~") + money(br.v) + (br.kind === "floor" ? "+" : ""), v: br.v,
-      sub: br.kind === "between" ? "between " + gl(br.lo) + " and " + gl(br.hi) : br.kind === "floor" ? gl(br.lo) + " sold higher since" : gl(br.hi) + " sold lower since",
-      basis: (br.kind === "between" ? "Priced between " + gl(br.lo) + " (" + money(br.lo.v) + ", " + nice(br.lo.d) + ") and " + gl(br.hi) + " (" + money(br.hi.v) + ", " + nice(br.hi.d) + "), which have both sold more recently than this grade." : br.kind === "floor" ? gl(br.lo) + " sold for " + money(br.lo.v) + " on " + nice(br.lo.d) + ", more recently and for more than this grade." : gl(br.hi) + " sold for " + money(br.hi.v) + " on " + nice(br.hi.d) + ", more recently and for less than this grade.") + own + " An estimate, not a sale." }; }
-  if (l5) return { label: (d.verified ? "✓ " : "") + "Market · last " + l5.n, text: money(l5.v), v: l5.v, sub: (l5.n > 1 ? money(l5.lo) + " – " + money(l5.hi) + " · " : "") + "newest " + nice(l5.newest),
-    basis: "Average of the last " + (l5.n === 1 ? "sale" : l5.n + " sales") + " in " + ((d.grader || "") + " " + (d.grade || "")).trim() + ": " + l5.sales.map((x) => money(x.usd) + " (" + nice(x.d) + ")").join(", ") + "." + (d.market && d.market.basis ? " " + d.market.basis : "") };
+function marketOf(d) {   // what the gold pointer, the vault and the tiles show: one rule everywhere (market.js)
+  const m = window.CVMarket ? window.CVMarket.of(d) : null;
+  if (m) return { label: m.label, text: m.text, v: m.v, sub: m.sub, cap: m.cap, meta: m.meta, kind: m.kind, br: m.br || null, m, basis: m.basis + (m.kind === "last5" && d.market && d.market.basis ? " " + d.market.basis : "") };
   return d.market && d.market.text ? d.market : null;
 }
 function estimate(sales, grader, grade) {
@@ -2202,10 +2192,10 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   const hd = el("div", "v2hd"), L = el("div"), x = el("button", "v2x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => { infoTab = null; drawDetail(); });
   const top = el("div", "v2top");
   if (view === "sales" && last) { top.append(el("span", "v2chip", shortG(last.g)), el("span", "v2cap", "Last sale")); L.append(top, el("div", "v2big", money(last.usd)), el("div", "v2meta", sd(last.d) + "  ·  " + site(last.v))); }
-  else { const est5 = typeof lastFive === "function" ? lastFive(data) : null;
-    top.append(el("span", "v2chip", myG), el("span", "v2cap", mk && /^✓? ?Market/.test(mk.label || "") ? "Market" : "Estimate"));
-    L.append(top, el("div", "v2big", mk ? mk.text : est ? money(est.v) : data.pending ? "Checking…" : "—"),
-      el("div", "v2meta", mk && /between|since/.test(mk.sub || "") ? mk.sub : est5 ? (est5.n > 1 ? "average of the last " + est5.n + " sales" : "from the only sale") : est ? "from nearby grades" : data.pending ? "new card · checked tonight" : "no sales yet")); }
+  else { const vh = view === "market" && mk && mk.m && window.CVMarket ? window.CVMarket.vendorHead(mk.m) : null;   // vendor switch on: the price to show a client
+    top.append(el("span", "v2chip", myG), el("span", "v2cap", vh ? vh.cap : mk && (mk.cap || (/^✓? ?Market/.test(mk.label || "") ? "Market" : "")) || "Estimate"));
+    L.append(top, el("div", "v2big", vh ? vh.big : mk ? mk.text : est ? money(est.v) : data.pending ? "Checking…" : "—"),
+      el("div", "v2meta", vh ? vh.meta : mk ? (mk.meta || mk.sub || "") : est ? "from nearby grades" : data.pending ? "new card · checked tonight" : "no sales yet")); }
   hd.append(L, x); info.append(hd, el("div", "v2name", s.name || ""));
   const tabs = el("div", "v2tabs");
   [["market", "Market", "value"], ["sales", "Sales", "sales"], ["live", "Live", "live"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
@@ -2219,19 +2209,22 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
       r.append(el("span", "v2g", lab ? lab(q) : shortG(q.g)), mid, el("b", "", money(q.usd))); body.append(r); }); };
   if (view === "market") {
     const tiles = el("div", "v2tiles"), tile = (k, v) => { const t = el("div", "v2tile"); t.append(el("b", "", v), el("small", "", k)); tiles.append(t); };
-    const l5 = lastFive(data), used = l5 ? l5.sales : []; if (used.length > 1) { tile("low", money(Math.min(...used.map((q) => q.usd)))); tile("high", money(Math.max(...used.map((q) => q.usd)))); }
+    if (window.CVMarket) window.CVMarket.vendorBox(body, mk && mk.m, drawDetail);
+    const l5 = lastFive(data), used = l5 ? l5.sales : [];
+    if (mk && mk.br) { if (mk.br.lo) tile(data.grader + " " + mk.br.lo.g, money(mk.br.lo.v)); if (mk.br.hi) tile(data.grader + " " + mk.br.hi.g, money(mk.br.hi.v)); }
+    else if (used.length > 1) { tile("low", money(Math.min(...used.map((q) => q.usd)))); tile("high", money(Math.max(...used.map((q) => q.usd)))); }
     const pop = (data.pop || []).find(([g]) => g.toLowerCase() === me); if (pop) tile("pop", String(pop[1]));
     if (tiles.children.length) body.append(tiles);
     const by = {}; [...mineS, ...others].forEach((q) => { const k = shortG(q.g); (by[k] = by[k] || []).push(q); });
-    const tms = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(), ladder = Object.entries(by).map(([g, arr]) => { const u = arr.filter((q) => !(tms(arr[0].d) - tms(q.d) > 365 * 864e5)).slice(0, 5); return { g, usd: u.reduce((t, q) => t + q.usd, 0) / u.length, me: g === myG }; }).sort((p, q) => (gnum(q.g) || 0) - (gnum(p.g) || 0) || q.usd - p.usd);
+    const tms = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(), ladder = Object.entries(by).map(([g, arr]) => { const u = arr.filter((q) => !(tms(arr[0].d) - tms(q.d) > 365 * 864e5)).slice(0, 5), full = String(arr[0].g), gm = window.CVMarket && window.CVMarket.of({ grader: full.split(" ")[0], grade: full.split(" ").slice(1).join(" "), sales: data.sales }); return { g, usd: gm && gm.v ? gm.v : u.reduce((t, q) => t + q.usd, 0) / u.length, me: g === myG }; }).sort((p, q) => (gnum(q.g) || 0) - (gnum(p.g) || 0) || q.usd - p.usd);
     if (ladder.length > 1) { body.append(el("div", "v2sh", "By grade")); const max = Math.max(...ladder.map((r) => r.usd), 1);
-      if (mk && mk.v) { const m = ladder.find((r) => r.me); if (m) m.usd = mk.v; }
+      if (mk && mk.v) { const m = ladder.find((r) => r.me); if (m) m.usd = mk.v; else { ladder.push({ g: myG, usd: mk.v, me: true }); ladder.sort((p, q) => (gnum(q.g) || 0) - (gnum(p.g) || 0) || q.usd - p.usd); } }
       ladder.forEach((r) => { const row = el("div", "v2row slim" + (r.me ? " me" : "")), mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(4, Math.round(r.usd / max * 100)) + "%"; tr.append(fill); mid.append(tr); row.append(el("span", "v2g", r.g), mid, el("b", "", money(r.usd))); body.append(row); }); }
     if (!sales.length && (data.links || []).length) { body.append(el("div", "v2sh", "Check the platforms")); (data.links || []).forEach(([t, u]) => { const a2 = el("a", "v2btn ghost"); a2.href = u; a2.target = "_blank"; a2.rel = "noopener"; a2.textContent = t + " ↗"; body.append(a2); }); }
     if (data.addCert) { const b2 = el("button", "v2btn", "＋ Add to my vault"); b2.type = "button"; b2.addEventListener("click", () => openAdd(data.addCert === "-" ? "" : data.addCert, data.addName)); body.append(b2); }
   } else if (view === "sales") {
-    if (!mineS.length) body.append(el("div", "v2none", "No " + myG + " sale yet"));
-    const list = [...mineS, ...others].slice(0, 16); if (list.length) bars(list);
+    if (window.CVMarket) window.CVMarket.salesView(body, data, s.id);   // pop report by grade, then recent transactions (market.js)
+    else { const list = [...mineS, ...others].slice(0, 16); if (list.length) bars(list); }
   } else if (view === "live") {
     cvLiveView(body, data, s.name, el, money, myG);
   } else if (view === "related") {
@@ -2264,7 +2257,7 @@ function buildCallouts() {
   const { data } = infoData, me = (data.grader + " " + data.grade).toLowerCase(), sales = (data.sales || []).slice().sort((a, b) => (a.d < b.d ? 1 : -1));
   const est = estimate(sales, data.grader, data.grade), list = [];
   const mk = marketOf(data);
-  if (mk) list.push({ side: 1, a: [0.42, -0.3], k: /nearby/.test(mk.label || "") ? "Estimate" : "Market", v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
+  if (mk) list.push({ side: 1, a: [0.42, -0.3], k: mk.cap || (/nearby|older/.test(mk.label || "") ? "Estimate" : "Market"), v: mk.text, s: mk.sub || "", tab: "value", cls: "gold" + (mk.text.length > 9 ? " text" : "") });
   else if (est) list.push({ side: 1, a: [0.42, -0.3], k: "Est. value", v: money(est.v), s: money(est.lo) + " – " + money(est.hi), tab: "value", cls: "gold" });
   else if (data.pending) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Checking…", s: "new card · checked tonight", tab: "value", cls: "gold text" });
   else if (data.links && data.links.length) list.push({ side: 1, a: [0.42, -0.3], k: "Market", v: "Check prices", s: "Alt · eBay · Goldin · Heritage", tab: "value", cls: "gold text" });

@@ -18,6 +18,16 @@ If any check fails, nothing is released.
 - **A check must fail on the bug before it counts.** Put the bug back, see the check fail, then fix it and see it pass.
 - If the app changes on purpose so an old check no longer applies (for example, a feature is removed), the owner decides. The old check is never edited; it is retired only with the owner's OK, recorded below.
 
+## App rules the checklist protects
+
+- **Market price (owner's rule, 4 Dec 2026, check 013).** One rule, in `market.js`, used by every pointer, the display case, the vault list and Code Base:
+  1. the average of the last 5 sales in the slab's exact grade from the last 6 months (fewer than 5: the ones there are);
+  2. no sale in that grade in 6 months: priced from the grades around it, using their own 6-month sales;
+  3. nothing nearby either: the grade's older sales, shown as an estimate.
+  Sold prices only. No page may work out its own market price.
+- **Vendor price.** The Market tab has a vendor switch that shows a client 70, 75, 80, 85, 90 or 95% of the market.
+- **Sales tab.** A pop report by grader and grade, then recent transactions; tapping a grade lists that grade's sales.
+
 ## The world every check runs in
 
 - **alice**, the owner, has:

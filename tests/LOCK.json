@@ -10,5 +10,6 @@
  "009_delete_slab.py": "ddac90a6c7dc611c73a15120bf128a72643ca05ef1252b78a17b69c791d5afea",
  "010_pages_load_clean.py": "d3ff2278fd63e04282d92e425ec7f73f10b5922eeee42b74abe4a883e0b48b21",
  "011_checking_not_no_comps.py": "ab6517f0d5b6e81a1a18a78fe1d253802126c3b3ad2ebb42adada867bfbc4076",
- "012_delete_slab.py": "73ed2608e5181565b7526f8b1906b793e9eddd6f0d88188d13eadfbb93a3b89d"
+ "012_delete_slab.py": "73ed2608e5181565b7526f8b1906b793e9eddd6f0d88188d13eadfbb93a3b89d",
+ "013_market_rule.py": "aac9defc58410a63ba83c8a2ed83cedfcce9328257eb747eeb278ee23c825515"
 }
