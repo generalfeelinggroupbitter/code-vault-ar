@@ -36,3 +36,5 @@ A sale marked `x: "listprice"` is an eBay "Best offer accepted" sale, where eBay
 2. Otherwise every word or phrase in `match` must be on the label, and none in `not`; the most specific card wins.
    Keep versions apart with these: the holo Lugia has `match: ["LUGIA", "HOLO", "POP SERIES 5"]`; a non-holo card would have `not: ["HOLO"]`.
 3. Sales of a different version are stored with a `"<Version> · "` prefix on the grade, so they never count toward the price.
+
+**Live auctions (3 Dec 2026).** For every card in the owner's vault and every scanned card, each run also records auctions running right now (read the pages only, never bid): `live: [{"site": "eBay", "g": "PSA 10", "bid": 85, "bids": 6, "ends": "2026-12-04T13:20:00Z", "url": "https://..."}]` and `liveAsOf` (when checked, ISO time). Only real auctions with a current bid and an end time: no fixed-price listings, no "best offer" listings. Ended auctions are dropped next run; a live bid is never a comp and never goes in `sales`.

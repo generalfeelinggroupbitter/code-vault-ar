@@ -495,6 +495,8 @@ html.direct .directload { display: grid; }
 .valert > b { font: 800 11px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #8a5300; }
 .valert .va { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; } .valert .va span { font: 700 13px Poppins, sans-serif; } .valert .va small { grid-column: 1 / -1; font: 500 11px Poppins, sans-serif; color: #8a8d93; }
 .vrow .chg { margin-left: 6px; }
+.info.v2 .v2tabs button.haslive::after, .cvd.v2 .v2tabs button.haslive::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 5px; border-radius: 50%; background: #e80012; vertical-align: middle; animation: blink 1.4s infinite; }
+@keyframes blink { 50% { opacity: .25; } }
 </style>
 <script src="config.js"></script><script src="sync.js"></script>
 </head>
@@ -616,7 +618,7 @@ if (!VISIT && !OWNER) BUILTIN = BUILTIN.filter((x) => x.grail);
     (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
     await Promise.all(BUILTIN.map(async (s) => { const i = s.info || {}, c = by[String(i.cert || "").replace(/\D/g, "")]; if (!c) return;
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json();
-        if (j.sales && j.sales.length) i.sales = j.sales.filter((x) => !/listing|asking/i.test(x.v || "")); if (j.pop && j.pop.length) i.pop = j.pop; if (j.story && j.story.length) i.story = j.story;
+        if (j.sales && j.sales.length) i.sales = j.sales.filter((x) => !/listing|asking/i.test(x.v || "")); if (j.pop && j.pop.length) i.pop = j.pop; if (j.story && j.story.length) i.story = j.story; if (j.live) { i.live = j.live; i.liveAsOf = j.liveAsOf; }
         i.source = (j.sources || []).join(" · ") || i.source; i.asOf = j.asOf; i.verified = j.asOf; delete i.market; s.info = i; } catch (e) {} }));
     if (typeof infoSlab !== "undefined" && infoSlab && infoSlab.info) renderInfo(infoSlab);
   } catch (e) {}
@@ -2032,7 +2034,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   const sales = (data.sales || []).filter((x) => x.usd > 0 && !x.x).sort((p, q) => (p.d < q.d ? 1 : -1));
   const isMe = (x) => closeness(x.g, data) === 0 && !String(x.g).includes("·"), isSis = (x) => String(x.g).includes("·");
   const mineS = sales.filter(isMe), sis = sales.filter(isSis), others = sales.filter((x) => !isMe(x) && !isSis(x));
-  const view = infoTab === "history" ? "story" : infoTab === "related" ? "related" : infoTab === "sales" ? "sales" : "market";
+  const view = infoTab === "history" ? "story" : infoTab === "related" ? "related" : infoTab === "sales" ? "sales" : infoTab === "live" ? "live" : "market";
   const mk = marketOf(data), est = mk ? null : estimate(sales, data.grader, data.grade);
   const last = mineS[0] || others[0];
   // header
@@ -2045,9 +2047,9 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
       el("div", "v2meta", mk && /between|since/.test(mk.sub || "") ? mk.sub : est5 ? (est5.n > 1 ? "average of the last " + est5.n + " sales" : "from the only sale") : est ? "from nearby grades" : data.pending ? "new card · checked tonight" : "no sales yet")); }
   hd.append(L, x); info.append(hd, el("div", "v2name", s.name || ""));
   const tabs = el("div", "v2tabs");
-  [["market", "Market", "value"], ["sales", "Sales", "sales"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
+  [["market", "Market", "value"], ["sales", "Sales", "sales"], ["live", "Live", "live"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
     if (id === "related" && !sis.length) return; if (id === "story" && !(data.story || []).length) return;
-    const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(view === id)); b.addEventListener("click", () => { infoTab = tab; drawDetail(); }); tabs.append(b); });
+    const b = el("button", id === "live" && (data.live || []).some((q) => !q.ends || new Date(q.ends) > Date.now()) ? "haslive" : "", t); b.type = "button"; b.setAttribute("aria-pressed", String(view === id)); b.addEventListener("click", () => { infoTab = tab; drawDetail(); }); tabs.append(b); });
   info.append(tabs);
   const body = el("div", "bd"); info.append(body);
   const bars = (list, lab) => { const max = Math.max(...list.map((q) => q.usd), 1);
@@ -2069,6 +2071,8 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   } else if (view === "sales") {
     if (!mineS.length) body.append(el("div", "v2none", "No " + myG + " sale yet"));
     const list = [...mineS, ...others].slice(0, 16); if (list.length) bars(list);
+  } else if (view === "live") {
+    cvLiveView(body, data, s.name, el, money, myG);
   } else if (view === "related") {
     bars(sis.slice(0, 10), (q) => { const [nm, g] = String(q.g).split("·").map((t) => t.trim()); return nm.replace(/^(Dark |Sister )/i, "").split("/")[0] + " " + shortG(g).replace(/^[A-Z]+ /, ""); });
   } else {
@@ -2076,6 +2080,23 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   }
 }
 // build the pointers for this slab
+/* Live: auctions running now for this card. What the Miner saw on its last run, plus one tap to eBay's live auctions for this exact card and grade */
+function cvLiveQuery(name, grader, grade) {
+  const n = String(name || "").replace(/\([^)]*\)/g, " ").replace(/\b(19|20)\d{2}\b|Pok[eé]mon|Sword & Shield|Scarlet & Violet|#/gi, " ").replace(/\s+/g, " ").trim();
+  return (n + " " + (grader || "") + " " + String(grade || "").replace(/^Pristine\s+/i, "")).replace(/\s+/g, " ").trim();
+}
+function cvLiveView(box, d, name, el, money, myG) {
+  const now = Date.now(), list = (d.live || []).filter((x) => !x.ends || new Date(x.ends).getTime() > now).sort((p, q) => String(p.ends || "").localeCompare(String(q.ends || "")));
+  const left = (t) => { const ms = new Date(t).getTime() - now; if (!(ms > 0)) return ""; const h = Math.floor(ms / 36e5), m = Math.floor(ms % 36e5 / 6e4); return h >= 48 ? Math.floor(h / 24) + "d left" : h ? h + "h " + m + "m left" : m + "m left"; };
+  if (list.length) {
+    box.append(el("div", "v2sh", "Live now" + (d.liveAsOf ? " · seen " + new Date(d.liveAsOf).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "")));
+    list.slice(0, 8).forEach((q) => { const r = el(q.url ? "a" : "div", "v2row live" + (String(q.g || "").toLowerCase() === String(myG || "").toLowerCase() ? " me" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
+      const mid = el("div", "v2mid"); mid.append(el("small", "", [q.site || q.v || "", q.bids != null ? q.bids + " bids" : "", q.ends ? left(q.ends) : ""].filter(Boolean).join(" · ")));
+      r.append(el("span", "v2g", q.g || ""), mid, el("b", "", q.bid ? money(q.bid) : q.usd ? money(q.usd) : "Bid")); box.append(r); });
+  } else box.append(el("div", "v2none", "No live auctions seen on the last check"));
+  const qy = cvLiveQuery(name, d.grader, d.grade), a = el("a", "v2btn"); a.href = "https://www.ebay.com/sch/i.html?_nkw=" + encodeURIComponent(qy) + "&LH_Auction=1&_sop=1"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "🔴 Live auctions on eBay ↗"; box.append(a);
+  box.append(el("div", "v2meta", "Ending soonest first · " + qy));
+}
 function buildCallouts() {
   chips.forEach((c) => c.node.remove()); link.querySelectorAll("g").forEach((g) => g.remove()); chips = [];
   if (!infoData) return;
