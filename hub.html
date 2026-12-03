@@ -562,7 +562,7 @@ const myDmAllow = () => store.get("dmallow", []);
 const canMessage = (p) => { const r = p.dm || "allow"; return r === "everyone" || (r === "crew" && (p.live && window.CVSocial ? CVSocial.followsMe(p.code) : inCrew(p.code))) || (r === "allow" && (p.allows || []).includes(myProfile().code)); };
 const dmWhy = (p) => ({ crew: "Only @" + p.code + "'s crew can message them.", allow: "@" + p.code + " only takes messages from people they pick.", nobody: "@" + p.code + " isn't taking messages." })[p.dm || "allow"] || "";
 const inCrew = (code) => myCrew().includes(code);
-const canSee = (p) => p.visibility === "public" || inCrew(p.code);   // friends (your Crew) can always see each other, private or not
+const canSee = (p) => p.visibility !== "private" || inCrew(p.code) || (window.CVSocial && CVSocial.on() && CVSocial.followsMe(p.code) && CVSocial.iFollow(p.code));   // only a vault set to Private is hidden, and never from friends   // friends (your Crew) can always see each other, private or not
 
 async function profile(code) {
   const lp = live() && INDEX.find((p) => p.code === code && p.live);
@@ -579,7 +579,7 @@ function rowFor(p, extra) {
   r.append(avatar(p), tx);
   if (extra) r.append(extra);
   else if (canSee(p) && (p.thumbs || []).length) { const f = el("div", "fan"); (p.thumbs || []).slice(0, 3).forEach((u) => { const im = el("img"); im.src = u; im.alt = ""; im.loading = "lazy"; f.append(im); }); r.append(f); }
-  else r.append(el("span", "tag", "🔒 Private"));
+  else if (!canSee(p)) r.append(el("span", "tag", "🔒 Private"));   // a friend with no slabs yet isn't "private", just empty
   r.addEventListener("click", () => go("@" + p.code));
   return r;
 }
