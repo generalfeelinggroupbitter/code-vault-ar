@@ -57,5 +57,11 @@
    "Market",
    "The only sale on file: CGC 8.5 for $69.60 at Fanatics on 23 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "reverse_sheen",
+  "area": "reverse",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Expedition-era reverse holos have a plain refractor holofoil over everything except the art."
+ }
 }

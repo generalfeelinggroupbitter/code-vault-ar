@@ -261,5 +261,11 @@
    "Market",
    "Top sale on file: PSA 9 for $1,500 at Fanatics on 15 Sep 2026. Newest: PSA 6 for $153 on 20 Nov 2026. PSA 9 went from $162 in Jan 2025 to $1,190 in Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "none",
+  "area": "none",
+  "source": "https://billsarchive.com/expansion-pack-jp.html",
+  "why": "Japanese Expansion Pack (1996): only the 16 holo rares are holo; this card is a non-holo print."
+ }
 }

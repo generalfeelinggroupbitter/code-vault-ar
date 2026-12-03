@@ -122,5 +122,11 @@
    "Market",
    "Top sale on file: PSA 10 for $1,950 at Fanatics on 16 Nov 2026. Newest: CGC 8 for $64.80 on 30 Nov 2026. PSA 10 went from $252 in Nov 2022 to $1,710 in Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
+  "why": "Japanese cards used the galaxy/cosmos foil from the first set; the English starlight pattern was not used in Japan."
+ }
 }

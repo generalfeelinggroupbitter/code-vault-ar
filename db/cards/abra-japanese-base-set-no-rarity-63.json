@@ -298,5 +298,11 @@
    "Market",
    "Top sale on file: PSA 10 for $4,177 on Alt on 13 Oct 2026. Newest: PSA 8 for $300 on 28 Oct 2026. PSA 10 went from $1,560 in Mar 2024 to $4,177 in Oct 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "none",
+  "area": "none",
+  "source": "https://billsarchive.com/expansion-pack-jp.html",
+  "why": "Japanese Expansion Pack (1996): only the 16 holo rares are holo; this card is a non-holo print."
+ }
 }

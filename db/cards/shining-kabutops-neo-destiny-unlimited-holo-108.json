@@ -67,5 +67,11 @@
    "Market",
    "Top sale on file: CGC 9 for $720 at Fanatics on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "sparkle",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Shining_Pokémon_(TCG)",
+  "why": "Shining Pokémon have a reflective foil treatment on the Pokémon itself."
+ }
 }

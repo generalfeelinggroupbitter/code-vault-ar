@@ -62,5 +62,11 @@
    "Market",
    "Top sale on file: PSA 8 for $619 at Fanatics on 1 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "reverse_sheen",
+  "area": "reverse",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Expedition-era reverse holos have a plain refractor holofoil over everything except the art."
+ }
 }

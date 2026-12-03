@@ -250,5 +250,11 @@
    "Market",
    "Top sale on file: PSA 10 for $48,811 on eBay on 29 Jul 2026. Newest: PSA 4 for $7,952 on 29 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
+  "why": "Cosmos was the default holo pattern from Base Set 2 until Black & White; Skyridge Charizard is listed as a Cosmos card."
+ }
 }

@@ -64,5 +64,11 @@
    "Market",
    "Top sale on file: PSA 10 for $2,370 at Fanatics on 30 Nov 2026. Newest: PSA 7 for $70 on 1 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
+  "why": "The galaxy (cosmos) foil entered the English TCG with the Team Rocket set."
+ }
 }

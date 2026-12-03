@@ -165,5 +165,11 @@
    "Market",
    "Top sale on file: PSA 10 for $921 on eBay on 6 Feb 2026. Newest: CGC 8 for $91 on 8 Nov 2026. PSA 9 went from $100 in Jan 2024 to $294 in Oct 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "none",
+  "area": "none",
+  "source": "https://billsarchive.com/expansion-pack-jp.html",
+  "why": "Japanese Expansion Pack (1996): only the 16 holo rares are holo; this card is a non-holo print."
+ }
 }

@@ -61,5 +61,11 @@
    "Market",
    "Top sale on file: BGS 8.5 for $5,160 at Fanatics on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "fireworks",
+  "area": "reverse",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Collection_(TCG)",
+  "why": "Legendary Collection reverse holos have a fireworks pattern over the card body, not the art."
+ }
 }

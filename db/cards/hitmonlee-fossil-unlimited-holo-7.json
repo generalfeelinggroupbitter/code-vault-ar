@@ -62,5 +62,11 @@
    "Market",
    "The only sale on file: PSA 7 for $52 at Fanatics on 2 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "classic",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
+ }
 }

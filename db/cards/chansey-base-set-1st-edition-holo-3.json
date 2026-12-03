@@ -379,5 +379,11 @@
    "Market",
    "Top sale on file: PSA 10 for $40,000 at Heritage on 22 Mar 2025. Newest: PSA 7 for $960 on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "classic",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
+ }
 }

@@ -224,5 +224,11 @@
    "Market",
    "Top sale on file: PSA 8 for $8,100 on Alt on 25 Oct 2026. Newest: PSA 4 for $600 on 23 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
+  "why": "Japanese cards used the galaxy/cosmos foil from the first set; the English starlight pattern was not used in Japan."
+ }
 }

@@ -67,5 +67,11 @@
    "Market",
    "The only sale on file: CGC 8.5 for $75 at Fanatics on 20 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
+  "why": "Cosmos holofoil was introduced as the default holo pattern with Base Set 2."
+ }
 }

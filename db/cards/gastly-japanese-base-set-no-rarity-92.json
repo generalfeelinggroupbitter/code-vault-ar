@@ -226,5 +226,11 @@
    "Market",
    "Top sale on file: PSA 10 for $4,999 on eBay on 31 Aug 2026. Newest: a raw copy for $90 on 26 Oct 2026. PSA 10 went from $1,110 in Jul 2024 to $4,999 in Aug 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "none",
+  "area": "none",
+  "source": "https://billsarchive.com/expansion-pack-jp.html",
+  "why": "Japanese Expansion Pack (1996): only the 16 holo rares are holo; this card is a non-holo print."
+ }
 }

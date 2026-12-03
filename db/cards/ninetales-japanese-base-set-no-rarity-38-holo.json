@@ -237,5 +237,11 @@
    "Market",
    "Top sale on file: CGC 10 for $14,191 on Alt on 6 Sep 2026. Newest: PSA 8 for $6,000 on 16 Nov 2026. PSA 8 went from $508 in Aug 2025 to $6,000 in Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
+  "why": "Japanese cards used the galaxy/cosmos foil from the first set; the English starlight pattern was not used in Japan."
+ }
 }

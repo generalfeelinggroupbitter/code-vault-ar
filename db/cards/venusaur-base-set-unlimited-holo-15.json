@@ -280,5 +280,11 @@
    "Market",
    "Top sale on file: PSA 9 for $633 on Alt on 26 Nov 2026. Newest: PSA 8 for $320 on 2 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "classic",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
+ }
 }

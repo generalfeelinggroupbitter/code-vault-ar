@@ -155,5 +155,11 @@
    "Market",
    "Top sale on file: PSA 10 for $30,000 on eBay on 20 Sep 2026. Newest: CGC 2.5 for $840 on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "reverse_sheen",
+  "area": "reverse",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Expedition-era reverse holos have a plain refractor holofoil over everything except the art."
+ }
 }

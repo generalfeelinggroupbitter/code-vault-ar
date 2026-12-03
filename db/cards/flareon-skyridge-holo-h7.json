@@ -62,5 +62,11 @@
    "Market",
    "Top sale on file: BGS 9.5 for $1,890 at Fanatics on 23 Nov 2026. Newest: PSA 7 for $1,110 on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
+  "why": "Cosmos was the default holo pattern from Base Set 2 until Black & White, covering the e-Card and Legendary Collection holo rares."
+ }
 }

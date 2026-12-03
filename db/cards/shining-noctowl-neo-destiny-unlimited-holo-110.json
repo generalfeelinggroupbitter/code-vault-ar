@@ -67,5 +67,11 @@
    "Market",
    "Top sale on file: CGC 10 for $810 at Fanatics on 16 Nov 2026. Newest: PSA 5 for $228 on 23 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "sparkle",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Shining_Pokémon_(TCG)",
+  "why": "Shining Pokémon have a reflective foil treatment on the Pokémon itself."
+ }
 }

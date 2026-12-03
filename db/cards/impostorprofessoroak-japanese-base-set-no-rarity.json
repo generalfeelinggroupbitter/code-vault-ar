@@ -78,5 +78,11 @@
    "Market",
    "Top sale on file: CGC 6.5 for $250 on Alt on 14 Oct 2026. Newest: CGC 6 for $72 on 8 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "none",
+  "area": "none",
+  "source": "https://billsarchive.com/expansion-pack-jp.html",
+  "why": "Japanese Expansion Pack (1996): only the 16 holo rares are holo; this card is a non-holo print."
+ }
 }

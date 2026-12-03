@@ -415,5 +415,11 @@
    "Market",
    "Top sale on file: PSA 10 for $102,000 at Fanatics on 23 Nov 2026. Newest: PSA 9 for $7,188 on 1 Dec 2026. PSA 9 went from $1,440 in Oct 2022 to $7,188 in Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "classic",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
+ }
 }

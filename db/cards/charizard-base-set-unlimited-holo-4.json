@@ -298,5 +298,11 @@
    "Market",
    "Top sale on file: PSA 10 for $18,000 at Fanatics on 17 Oct 2025. Newest: PSA 8 for $1,370 on 2 Dec 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "classic",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
+  "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
+ }
 }

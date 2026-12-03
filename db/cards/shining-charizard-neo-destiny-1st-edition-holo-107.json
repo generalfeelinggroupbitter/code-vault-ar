@@ -175,5 +175,11 @@
    "Market",
    "Top sale on file: PSA 10 for $96,000 at Fanatics on 19 Oct 2026. Newest: PSA 9 for $11,400 on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "sparkle",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Shining_Pokémon_(TCG)",
+  "why": "Shining Pokémon have a reflective foil treatment on the Pokémon itself."
+ }
 }

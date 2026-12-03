@@ -62,5 +62,11 @@
    "Market",
    "Top sale on file: PSA 10 for $19,800 at Fanatics on 23 Nov 2026. Newest: PSA 8 for $432 on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
+  "why": "Cosmos was the default holo pattern from Base Set 2 until Black & White, covering the Gym and Neo holo rares."
+ }
 }

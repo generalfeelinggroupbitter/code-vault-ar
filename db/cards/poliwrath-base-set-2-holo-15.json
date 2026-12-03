@@ -85,5 +85,11 @@
    "Market",
    "Top sale on file: PSA 10 for $2,640 at Fanatics on 23 Nov 2026. Newest: CGC 2 for $10.80 on 30 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
+  "why": "Cosmos holofoil was introduced as the default holo pattern with Base Set 2."
+ }
 }

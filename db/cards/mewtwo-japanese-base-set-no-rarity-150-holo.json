@@ -200,5 +200,11 @@
    "Market",
    "Top sale on file: PSA 10 for $603,900 at Goldin on 26 Oct 2026. Newest: PSA 7 for $3,480 on 23 Nov 2026."
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "cosmos",
+  "area": "art",
+  "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
+  "why": "Japanese cards used the galaxy/cosmos foil from the first set; the English starlight pattern was not used in Japan."
+ }
 }
