@@ -275,7 +275,7 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .wlock { color: rgba(255,255,255,.7); font: 700 13px Poppins, sans-serif; }
 .rpt .char { flex: none; }
 /* rooms, in Code's own style */
-.room.gymroom { height: min(54svh, 440px); margin: 4px 0 0; border-radius: 24px; background: #f7f1ea; box-shadow: inset 0 0 0 1px rgba(0,0,0,.06), 0 10px 28px rgba(0,0,0,.08); }
+.room.gymroom { touch-action: pan-y pinch-zoom; height: min(54svh, 440px); margin: 4px 0 0; border-radius: 24px; background: #f7f1ea; box-shadow: inset 0 0 0 1px rgba(0,0,0,.06), 0 10px 28px rgba(0,0,0,.08); }
 .room.gymroom .rfloor { top: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
 .ravatar .char { filter: drop-shadow(0 4px 6px rgba(0,0,0,.14)); }
 .ravatar::after { display: none; }
@@ -398,6 +398,24 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .row.meRow { background: #fff1f2 !important; }
 .acts.basefoot { justify-content: center; margin: 22px 0 8px; padding-top: 16px; border-top: 1px solid #ececee; }
 .rpeek .rnote { display: block; margin: -4px 0 2px; font: 600 12px Poppins, sans-serif; color: #9a9da3; }
+.tv { position: relative; width: min(370px, 100%); }
+.tvant { position: absolute; left: 50%; top: -46px; width: 120px; height: 50px; transform: translateX(-50%); } .tvant::before, .tvant::after { content: ""; position: absolute; bottom: 0; width: 3px; height: 56px; background: #2a2a2a; border-radius: 3px; transform-origin: bottom; } .tvant::before { left: 50%; transform: rotate(-32deg); } .tvant::after { left: 50%; transform: rotate(32deg); }
+.tvbody { display: flex; gap: 10px; padding: 16px; border-radius: 26px; background: linear-gradient(160deg, #a0673f, #7a4a2a); box-shadow: inset 0 0 0 3px #5c361d, 0 24px 60px rgba(0,0,0,.5); }
+.tvscreen { position: relative; flex: 1; border-radius: 22px / 26px; background: #1a2a1a; padding: 10px; overflow: hidden; box-shadow: inset 0 0 0 6px #2b2b2b, inset 0 0 30px rgba(0,0,0,.8); display: grid; gap: 8px; }
+.tvscreen .scan { position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 2px, transparent 2px 4px); mix-blend-mode: multiply; border-radius: inherit; box-shadow: inset 0 0 40px rgba(0,0,0,.55); }
+.tvside { width: 46px; display: grid; align-content: start; justify-items: center; gap: 12px; padding-top: 6px; }
+.tvknob { display: block; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #e6e6e6, #8d8d8d); box-shadow: 0 2px 4px rgba(0,0,0,.4); border: 0; }
+.tvknob.x { margin-top: 10px; font: 900 14px Poppins, sans-serif; color: #333; cursor: pointer; }
+.tvgrill { display: block; width: 32px; height: 60px; border-radius: 6px; background: repeating-linear-gradient(0deg, #5c361d 0 3px, #8a5634 3px 6px); }
+.tvlegs { display: flex; justify-content: space-between; padding: 0 40px; } .tvlegs::before, .tvlegs::after { content: ""; width: 10px; height: 18px; background: #3a2414; border-radius: 0 0 4px 4px; }
+.tv.shake { animation: shk .3s; }
+.tvscreen .mghd { display: flex; align-items: center; gap: 10px; color: #b6ffb0; font: 800 13px "Courier New", ui-monospace, monospace; letter-spacing: .08em; text-shadow: 0 0 6px rgba(120,255,120,.6); margin: 0; }
+.tvscreen .mghd .mgt { flex: 1; } .tvscreen .mghd b { font: 900 18px "Courier New", monospace; color: #fff36b; } .tvscreen .mghd span:not(.mgt) { color: #b6ffb0; }
+.tvscreen .wgrid { background: #5fb85a; padding: 10px; border-radius: 14px; gap: 8px; }
+.tvscreen .mghint { color: #b6ffb0; font: 700 11.5px/1.4 "Courier New", monospace; text-align: center; text-shadow: 0 0 6px rgba(120,255,120,.5); margin: 0; }
+.tvbtn { justify-self: center; border: 0; border-radius: 10px; padding: 10px 22px; background: #fff36b; color: #1a2a1a; font: 900 14px "Courier New", monospace; letter-spacing: .08em; cursor: pointer; box-shadow: 0 0 14px rgba(255,243,107,.6); }
+.wmole { background: none !important; box-shadow: none !important; width: 66% !important; height: 72% !important; border-radius: 0 !important; } .wmole svg { width: 100%; height: 100%; display: block; }
+.wmole::after { display: none !important; } .wmole.hit { transform: translateX(-50%) scale(.85, .7) !important; } .wmole.boom { filter: brightness(2) saturate(0); }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -1013,10 +1031,12 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
       <rect class="hot" data-to="${esc2(links.frame)}" x="52" y="2" width="60" height="80" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.shelf)}" x="246" y="18" width="98" height="60" rx="10" fill="transparent"/><rect class="hot" data-to="${esc2(links.pc || "")}" x="244" y="94" width="100" height="50" rx="10" fill="transparent"/><rect class="hot" data-to="act:bed" x="17" y="84" width="84" height="126" rx="12" fill="transparent"/><rect class="hot" data-to="act:game" x="14" y="258" width="70" height="94" rx="12" fill="transparent"/><rect class="hot" data-to="${esc2(links.ig || "act:ig")}" x="290" y="352" width="56" height="52" rx="12" fill="transparent"/>` : "";
     floor.style.backgroundImage = "none"; floor.insertAdjacentHTML("afterbegin", `<svg class="scene" viewBox="0 0 360 420" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${restyle(G.body, myRoomStyle()).replace("__POSTER__", pic)}${hot}</svg>`);
     if (links && links.own) {   // swipe to change your room's style, dots underneath
-      let sx = null, sy = 0; room.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+      let sx = null, sy = 0, lock = null; room.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; lock = null; }, { passive: true });
+      room.addEventListener("touchmove", (e) => { if (sx == null) return; const dx = e.touches[0].clientX - sx, dy = e.touches[0].clientY - sy;   // a sideways swipe holds the page still
+        if (lock == null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) lock = Math.abs(dx) > Math.abs(dy) ? "x" : "y"; if (lock === "x") e.preventDefault(); }, { passive: false });
       room.addEventListener("touchend", (e) => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
-        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) { const i = ROOM_STYLES.findIndex((r) => r[0] === myRoomStyle()), n = (i + (dx < 0 ? 1 : -1) + ROOM_STYLES.length) % ROOM_STYLES.length; store.set("roomStyle", ROOM_STYLES[n][0]); toast(ROOM_STYLES[n][1] + " room"); render(); } });
-      const dots = el("div", "rdots"); ROOM_STYLES.forEach(([id, name]) => { const d = el("button", id === myRoomStyle() ? "on" : ""); d.type = "button"; d.setAttribute("aria-label", name + " room"); d.addEventListener("click", () => { store.set("roomStyle", id); render(); }); dots.append(d); });
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) { const i = ROOM_STYLES.findIndex((r) => r[0] === myRoomStyle()), n = (i + (dx < 0 ? 1 : -1) + ROOM_STYLES.length) % ROOM_STYLES.length; store.set("roomStyle", ROOM_STYLES[n][0]); toast(ROOM_STYLES[n][1] + " room"); const y = window.scrollY; render(); window.scrollTo(0, y); } });
+      const dots = el("div", "rdots"); ROOM_STYLES.forEach(([id, name]) => { const d = el("button", id === myRoomStyle() ? "on" : ""); d.type = "button"; d.setAttribute("aria-label", name + " room"); d.addEventListener("click", () => { store.set("roomStyle", id); const y = window.scrollY; render(); window.scrollTo(0, y); }); dots.append(d); });
       const cap = el("div", "rstyle"); cap.append(el("span", "", "‹ swipe ›"), el("b", "", (ROOM_STYLES.find((r) => r[0] === myRoomStyle()) || ROOM_STYLES[0])[1] + " room"), dots); room.after(cap);
     }
     floor.querySelectorAll(".hot").forEach((h) => h.addEventListener("click", (e) => { e.stopPropagation(); const to = h.getAttribute("data-to"); if (to === "act:noig") { toast("They haven't linked an Instagram"); } else if (to === "act:ig") { toast("Add your Instagram on your Code Name page"); go("me"); } else if (to.startsWith("act:")) { floor.dispatchEvent(new CustomEvent("roomact", { detail: to.slice(4) })); } else if (/^https:\/\/instagram\.com\//.test(to)) { window.open(to, "_blank", "noopener"); } else if (to.startsWith("gallery:")) { const c = to.slice(8); openGallery(c, c === myProfile().code); } else if (to.startsWith("#")) go(to.slice(1)); else location.href = to; }));
@@ -1256,43 +1276,39 @@ async function openGallery(code, own) {
 }
 const igHandle = (v) => String(v || "").trim().replace(/^https?:\/\/(www\.)?instagram\.com\//i, "").replace(/^@/, "").replace(/[/?#].*$/, "").replace(/[^A-Za-z0-9._]/g, "").slice(0, 30);
 function igLink(h, cls) { const a = el("a", cls || "mini ghost", "📷 @" + h); a.href = "https://instagram.com/" + encodeURIComponent(h); a.target = "_blank"; a.rel = "noopener"; return a; }
-/* Whack-a-Slab: slabs pop out of the holes. Tap the real ones fast, leave the fakes alone. 30 seconds */
+/* Whack-a-Mole on a retro TV: moles pop out of the holes, bop them. Gold moles are worth 3, don't hit the bombs. 30 seconds */
+const MOLE = (gold) => `<svg viewBox="0 0 60 64" aria-hidden="true"><ellipse cx="30" cy="40" rx="24" ry="24" fill="${gold ? "#f2c230" : "#8b5a3c"}"/><ellipse cx="30" cy="46" rx="14" ry="12" fill="${gold ? "#ffe48a" : "#c99272"}"/><circle cx="21" cy="32" r="3.4" fill="#1c1c1e"/><circle cx="39" cy="32" r="3.4" fill="#1c1c1e"/><circle cx="22" cy="31" r="1.1" fill="#fff"/><circle cx="40" cy="31" r="1.1" fill="#fff"/><ellipse cx="30" cy="40" rx="6" ry="4.5" fill="#ff8fa3"/><path d="M26 47h8" stroke="#1c1c1e" stroke-width="2" stroke-linecap="round"/><rect x="27" y="47" width="6" height="5" rx="1" fill="#fff"/><circle cx="14" cy="42" r="3" fill="#ff8fa3" opacity=".5"/><circle cx="46" cy="42" r="3" fill="#ff8fa3" opacity=".5"/></svg>`;
+const BOMB = `<svg viewBox="0 0 60 64" aria-hidden="true"><circle cx="30" cy="40" r="20" fill="#1c1c1e"/><circle cx="23" cy="33" r="5" fill="#fff" opacity=".25"/><rect x="26" y="14" width="8" height="8" rx="2" fill="#555"/><path d="M30 14c2-6 8-6 10-10" stroke="#a87b4f" stroke-width="2.4" fill="none"/><circle cx="41" cy="4" r="3.4" fill="#ffb020"/></svg>`;
 function miniGame(done) {
-  const ov = el("div", "mg"), box = el("div", "mgbox"), hd = el("div", "mghd"), sc = el("b", "", "0"), tm = el("span", "", "30s"), x = el("button", "mgx", "✕"); x.type = "button";
-  hd.append(el("span", "mgt", "🔨 Whack-a-Slab"), sc, tm, x);
-  const grid = el("div", "wgrid"), hint = el("div", "mghint", "Tap the slabs as they pop up. Leave the ✕ fakes alone!"), go2 = el("button", "big wide", "Start"); go2.type = "button";
-  const holes = [...Array(9)].map(() => { const h = el("div", "whole"), m = el("button", "wmole"); m.type = "button"; h.append(m); grid.append(h); return { h, m, up: false, bad: false, t: 0 }; });
-  box.append(hd, grid, hint, go2); ov.append(box); document.body.append(ov);
-  const COL = ["#ffd23f", "#5ec8ff", "#ff8fb1", "#7bd88f", "#ff9f43", "#9b8cff"], best = store.get("game.best2", 0);
-  let score = 0, t0 = 0, timer = 0, pop = 0, over = false, running = false;
-  const down = (o) => { o.up = false; o.m.classList.remove("up", "bad", "hit", "miss"); };
+  const ov = el("div", "mg"), tv = el("div", "tv"), ant = el("div", "tvant"), body = el("div", "tvbody"), screen = el("div", "tvscreen"), side = el("div", "tvside");
+  const hd = el("div", "mghd"), sc = el("b", "", "0"), tm = el("span", "", "30s"); hd.append(el("span", "mgt", "WHACK-A-MOLE"), sc, tm);
+  const grid = el("div", "wgrid"), hint = el("div", "mghint", "Bop the moles! Gold = 3 points. Don't hit the bombs."), go2 = el("button", "tvbtn", "▶ START"); go2.type = "button";
+  const holes = [...Array(9)].map(() => { const h = el("div", "whole"), m = el("button", "wmole"); m.type = "button"; h.append(m); grid.append(h); return { h, m, up: false, kind: "", t: 0 }; });
+  screen.append(hd, grid, hint, go2, el("i", "scan"));
+  const x = el("button", "tvknob x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); side.append(el("i", "tvknob"), el("i", "tvknob"), el("i", "tvgrill"), x);
+  body.append(screen, side); tv.append(ant, body, el("div", "tvlegs")); ov.append(tv); document.body.append(ov);
+  const best = store.get("game.best3", 0); let score = 0, t0 = 0, timer = 0, pop = 0, running = false;
+  const down = (o) => { o.up = false; o.m.classList.remove("up", "hit", "boom"); };
   holes.forEach((o) => o.m.addEventListener("click", () => {
     if (!running || !o.up) return;
-    if (o.bad) { score = Math.max(0, score - 2); o.m.classList.add("miss"); box.classList.add("shake"); setTimeout(() => box.classList.remove("shake"), 300); try { navigator.vibrate && navigator.vibrate(60); } catch (e) {} }
-    else { score++; o.m.classList.add("hit"); try { navigator.vibrate && navigator.vibrate(12); } catch (e) {} }
-    sc.textContent = String(score); o.up = false; setTimeout(() => down(o), 220);
+    if (o.kind === "bomb") { score = Math.max(0, score - 2); o.m.classList.add("boom"); tv.classList.add("shake"); setTimeout(() => tv.classList.remove("shake"), 300); try { navigator.vibrate && navigator.vibrate(80); } catch (e) {} }
+    else { score += o.kind === "gold" ? 3 : 1; o.m.classList.add("hit"); try { navigator.vibrate && navigator.vibrate(12); } catch (e) {} }
+    sc.textContent = String(score); o.up = false; setTimeout(() => down(o), 240);
   }));
   const popOne = () => {
-    if (!running) return; const free = holes.filter((o) => !o.up); if (free.length) {
-      const o = free[Math.floor(Math.random() * free.length)], left = 30 - (Date.now() - t0) / 1000, stay = Math.max(520, 1100 - (30 - left) * 20);
-      o.up = true; o.bad = Math.random() < .22; o.m.style.setProperty("--c", COL[Math.floor(Math.random() * COL.length)]); o.m.classList.toggle("bad", o.bad); o.m.classList.add("up");
+    if (!running) return; const free = holes.filter((o) => !o.up);
+    if (free.length) { const o = free[Math.floor(Math.random() * free.length)], el2 = (Date.now() - t0) / 1000, stay = Math.max(520, 1150 - el2 * 20), r = Math.random();
+      o.kind = r < .15 ? "bomb" : r < .25 ? "gold" : "mole"; o.m.innerHTML = o.kind === "bomb" ? BOMB : MOLE(o.kind === "gold"); o.up = true; o.m.classList.add("up");
       clearTimeout(o.t); o.t = setTimeout(() => { if (o.up) down(o); }, stay); }
-    pop = setTimeout(popOne, Math.max(330, 700 - (Date.now() - t0) / 60));
+    pop = setTimeout(popOne, Math.max(320, 720 - (Date.now() - t0) / 60));
   };
-  const finish = () => { running = false; over = true; clearInterval(timer); clearTimeout(pop); holes.forEach(down); if (score > best) store.set("game.best2", score);
-    hint.textContent = score > best ? "New best! " + score + " slabs" : score + " slabs · best " + Math.max(best, score); go2.style.display = ""; go2.textContent = "Play again"; };
-  const start = () => { score = 0; sc.textContent = "0"; t0 = Date.now(); running = true; over = false; go2.style.display = "none"; hint.textContent = "Tap the slabs as they pop up. Leave the ✕ fakes alone!";
-    timer = setInterval(() => { const l = Math.max(0, 30 - (Date.now() - t0) / 1000); tm.textContent = Math.ceil(l) + "s"; if (!l) finish(); }, 200); popOne(); };
-  go2.addEventListener("click", start);
+  const finish = () => { running = false; clearInterval(timer); clearTimeout(pop); holes.forEach(down); if (score > best) store.set("game.best3", score);
+    hint.textContent = (score > best ? "NEW BEST! " : "") + score + " points · best " + Math.max(best, score); go2.style.display = ""; go2.textContent = "▶ PLAY AGAIN"; };
+  go2.addEventListener("click", () => { score = 0; sc.textContent = "0"; t0 = Date.now(); running = true; go2.style.display = "none"; hint.textContent = "Bop the moles! Gold = 3 points. Don't hit the bombs.";
+    timer = setInterval(() => { const l = Math.max(0, 30 - (Date.now() - t0) / 1000); tm.textContent = Math.ceil(l) + "s"; if (!l) finish(); }, 200); popOne(); });
   x.addEventListener("click", () => { running = false; clearInterval(timer); clearTimeout(pop); ov.remove(); done && done(); });
 }
 
-function foldSetting(field, label, value, fold) {   // a saved setting shows as one row ("Who can message you · My crew ›"); tap it to change
-  if (!fold) return; const row = el("button", "setrow"); row.type = "button"; const v = el("b", "", value()); row.append(el("span", "", label), v, el("i", "", "›"));
-  field.before(row); field.style.display = "none"; field.classList.add("folded"); const lab = field.querySelector(":scope > span"); if (lab) lab.style.display = "none";
-  row.addEventListener("click", () => { const open = field.style.display === "none"; field.style.display = open ? "" : "none"; row.classList.toggle("open", open); });
-  field.addEventListener("click", () => setTimeout(() => (v.textContent = value()), 0));
-}
 async function renderProfile(main, code) {
   if (code && code === myProfile().code) { go("me"); return; }   // your own profile: no follow or message buttons, just your page
   const p0 = INDEX.find((p) => p.code === code); if (!p0) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
