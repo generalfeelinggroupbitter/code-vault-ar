@@ -1270,7 +1270,9 @@ function renderList() {
   if (!g && !vaultPick && !VISITOR) valueTracker(group, vals); else $("vStat").querySelectorAll(".vt2").forEach((n) => n.remove());
   group.forEach((s, i) => {
     const d = s.info || {}, v = vals[i], t = el("div", "vt" + (s.grail ? " grail" : "") + (s.id === currentId && !vaultPick ? " active" : "")); t.tabIndex = 0; t.setAttribute("role", "button");
-    const ph = el("div", "ph"), im = el("img"); im.alt = ""; im.loading = "lazy"; im.src = urlOf(s, "front"); ph.append(im);
+    const ph = el("div", "ph"), im = el("img"); im.alt = ""; if (s.builtin) im.loading = "lazy"; im.decoding = "async"; im.src = urlOf(s, "front"); ph.append(im);
+    im.onerror = () => {   // a photo that didn't load (iPhone can drop a large photo's link): make a fresh link from the saved photo, else show the back
+      if (im.dataset.retry) return; im.dataset.retry = 1; const k = s.id + ":front"; if (!s.builtin && s.front instanceof Blob) { try { URL.revokeObjectURL(urls.get(k)); } catch (e) {} urls.delete(k); im.src = urlOf(s, "front"); } else if (s.back) im.src = urlOf(s, "back"); };
     const gr = ((d.grader || "") + " " + (d.grade || "")).trim(); if (gr) ph.append(el("span", "gr", gr));
     const lv = d.live ? liveNow(d) : [], row = el("div", "vrow"); row.append(el("div", "val" + (v ? "" : " none"), v ? v.t : "Value pending")); if (v && v.v && !s.grail && !VISITOR) { const p = pct(v.v, valueAt(s, isoDay(Date.now() - 30 * VDAY))); if (p != null && Math.abs(p) >= 0.01) row.append(chg(p)); }
     if (s.id === currentId && !vaultPick) t.append(el("span", "now", "● SHOWING NOW"));

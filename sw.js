@@ -1,5 +1,5 @@
 // Code Vault app: keeps the app working on a weak connection. Pages and data come fresh when online; slab photos are kept.
-const V = "cv-app-199", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./config.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
+const V = "cv-app-197", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./config.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 let trimming = false;
