@@ -394,16 +394,16 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .rcmsg { align-self: flex-start; max-width: 82%; background: rgba(255,255,255,.95); border-radius: 14px 14px 14px 4px; padding: 6px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); font: 500 13px/1.35 Poppins, sans-serif; color: #111; }
 .rcmsg b { display: block; font: 800 11px Poppins, sans-serif; color: #e80012; cursor: pointer; } .rcmsg.mine { align-self: flex-end; background: #e80012; color: #fff; border-radius: 14px 14px 4px 14px; } .rcmsg.sys { align-self: center; background: rgba(255,255,255,.8); color: #6d7178; }
 .rcbar { display: flex; gap: 6px; pointer-events: auto; } .rcbar input { flex: 1; min-width: 0; border: 0; border-radius: 99px; padding: 11px 14px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.12); font: 600 14px Poppins, sans-serif; outline: none; } .rcbar button { flex: none; border: 0; border-radius: 99px; padding: 0 16px; background: #e80012; color: #fff; font: 800 13px Poppins, sans-serif; }
-.rname { position: absolute; top: 10px; left: 10px; z-index: 5; display: flex; align-items: center; gap: 6px; max-width: calc(100% - 70px); pointer-events: auto; }
-.rname b { background: rgba(255,255,255,.92); border-radius: 99px; padding: 7px 13px; font: 800 13px Poppins, sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,.12); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rtitle { position: absolute; top: 10px; left: 10px; z-index: 5; display: flex; align-items: center; gap: 6px; max-width: calc(100% - 70px); pointer-events: auto; }
+.rtitle b { background: rgba(255,255,255,.92); border-radius: 99px; padding: 7px 13px; font: 800 13px Poppins, sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,.12); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rback { flex: none; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.12); font: 800 20px/1 Poppins, sans-serif; padding-bottom: 3px; cursor: pointer; }
 .ckin { caret-color: transparent; } .rcbar input.ckin.on { box-shadow: 0 0 0 2px #e80012, 0 2px 10px rgba(0,0,0,.12); }
 .ckb { position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; background: #d4d6dc; padding: 6px 4px calc(8px + env(safe-area-inset-bottom, 0px)); transform: translateY(105%); transition: transform .22s ease; box-shadow: 0 -4px 18px rgba(0,0,0,.18); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
 .ckb.up { transform: none; }
 .ckprev { display: flex; align-items: center; gap: 8px; background: #fff; border-radius: 12px; padding: 8px 8px 8px 12px; margin: 0 2px 6px; }
-.ckprev span { flex: 1; min-width: 0; font: 600 16px Poppins, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; direction: rtl; text-align: left; }
-.ckprev span::after { content: ""; display: inline-block; width: 2px; height: 1.1em; background: #e80012; vertical-align: -3px; margin-left: 1px; animation: ckblink 1s steps(1) infinite; }
-.ckprev span.ph { color: #999; direction: ltr; } .ckprev span.ph::after { display: none; }
+.cktext { position: relative; flex: 1; min-width: 0; font: 600 16px Poppins, sans-serif; white-space: nowrap; overflow-x: auto; scrollbar-width: none; padding: 4px 0; cursor: text; }
+.cktext::-webkit-scrollbar { display: none; } .cktext .ph { color: #999; }
+.ckcar { display: inline-block; width: 2px; height: 1.15em; background: #e80012; vertical-align: -3px; margin: 0 -1px; animation: ckblink 1s steps(1) infinite; }
 @keyframes ckblink { 50% { opacity: 0; } }
 .ckdone { flex: none; border: 0; background: none; color: #e80012; font: 800 14px Poppins, sans-serif; padding: 4px 6px; }
 .ckemo { display: flex; justify-content: space-around; margin-bottom: 4px; } .ck.emo { background: none; box-shadow: none; font-size: 22px; flex: none; width: 40px; }
@@ -781,7 +781,7 @@ async function renderBase(main, id) {
   const mark = main.childElementCount, roomEl = baseRoomInline(main, b);
   if (roomEl) {   // the room and its chat come first; the base's name rides on the room, everything else sits below
     main.insertBefore(roomEl, main.children[mark] || null);
-    const nb = el("div", "rname"), bk = el("button", "rback", "‹"); bk.type = "button"; bk.setAttribute("aria-label", "Back");
+    const nb = el("div", "rtitle"), bk = el("button", "rback", "‹"); bk.type = "button"; bk.setAttribute("aria-label", "Back");
     bk.addEventListener("click", (e) => { e.stopPropagation(); history.length > 1 ? history.back() : go("base"); });
     nb.append(bk, el("b", "", b.name)); roomEl.append(nb);
     later.shift(); const sec = el("div", "sec", "About this base"); main.append(sec, ...later);
@@ -1030,12 +1030,19 @@ function baseChatInline(roomEl, b, id) {   // the chat sits on the room: newest 
 /* Code's own keyboard: it slides up over the bottom of the screen and nothing on the page moves */
 function codeKeys(inp, submit) {
   inp.readOnly = true; inp.setAttribute("inputmode", "none"); inp.classList.add("ckin");
-  let kb = null, layer = 0, shift = true, held = null;
+  let kb = null, layer = 0, shift = true, held = null, pos = 0;   // pos: where the cursor is, in characters
   const L = [["qwertyuiop", "asdfghjkl", "⇧zxcvbnm⌫", "123 ␣ Send"], ["1234567890", "-/:;()$&@\"", ".,?!'#%+⌫", "ABC ␣ Send"]];
   const EMO = ["🔥", "💯", "😂", "👀", "🙌", "❤️", "😮", "🤝"];
-  const prev = () => { if (!kb) return; const t = kb.querySelector(".ckprev span"); t.textContent = inp.value; t.classList.toggle("ph", !inp.value); if (!inp.value) t.textContent = inp.placeholder; };
-  const put = (ch) => { if (inp.value.length >= 500) return; inp.value += ch; if (shift && layer === 0 && /[a-z]/i.test(ch)) { shift = false; draw(); } prev(); };
-  const back = () => { inp.value = [...inp.value].slice(0, -1).join(""); if (!inp.value && layer === 0 && !shift) { shift = true; draw(); } prev(); };
+  const chars = () => [...inp.value];
+  const prev = () => {   // the text with a cursor you can move: tap any letter to put the cursor there
+    if (!kb) return; const t = kb.querySelector(".cktext"); t.innerHTML = ""; const a = chars(); pos = Math.max(0, Math.min(pos, a.length));
+    if (!a.length) { t.append(el("i", "ckcar"), el("span", "ph", inp.placeholder)); return; }
+    a.forEach((c, i) => { if (i === pos) t.append(el("i", "ckcar")); const sp = el("span", "", c === " " ? "\u00a0" : c); sp.dataset.i = i; t.append(sp); });
+    if (pos === a.length) t.append(el("i", "ckcar"));
+    const car = t.querySelector(".ckcar"); if (car) { const l = car.offsetLeft; if (l < t.scrollLeft + 10 || l > t.scrollLeft + t.clientWidth - 10) t.scrollLeft = l - t.clientWidth / 2; }
+  };
+  const put = (ch) => { const a = chars(); if (a.length >= 500) return; a.splice(pos, 0, ch); inp.value = a.join(""); pos++; if (shift && layer === 0 && /[a-z]/i.test(ch)) { shift = false; draw(); } prev(); };
+  const back = () => { const a = chars(); if (!pos) return; a.splice(pos - 1, 1); inp.value = a.join(""); pos--; if (!inp.value && layer === 0 && !shift) { shift = true; draw(); } prev(); };
   const key = (label, cls, fn) => { const k = el("button", "ck" + (cls ? " " + cls : ""), label); k.type = "button";
     k.addEventListener("pointerdown", (e) => { e.preventDefault(); e.stopPropagation(); k.classList.add("dn"); fn();
       if (label === "⌫") { clearInterval(held); const t0 = Date.now(); held = setInterval(() => { if (Date.now() - t0 > 380) back(); }, 70); } });
@@ -1057,14 +1064,16 @@ function codeKeys(inp, submit) {
   const away = (e) => { if (kb && !kb.contains(e.target) && e.target !== inp) close(); };
   const open = () => {
     if (kb || !inp.isConnected) return; kb = el("div", "ckb"); inp.classList.add("on"); shift = !inp.value; layer = 0;
-    const pv = el("div", "ckprev"), done = el("button", "ckdone", "Done"); done.type = "button"; done.addEventListener("click", (e) => { e.stopPropagation(); close(); });
-    pv.append(el("span"), done); const em = el("div", "ckemo"); EMO.forEach((x) => em.append(key(x, "emo", () => put(x))));
+    pos = chars().length; const pv = el("div", "ckprev"), txt = el("div", "cktext"), done = el("button", "ckdone", "Done"); done.type = "button"; done.addEventListener("click", (e) => { e.stopPropagation(); close(); });
+    txt.addEventListener("pointerdown", (e) => { e.preventDefault(); e.stopPropagation(); const sp = e.target.closest("span[data-i]");
+      if (sp) { const r = sp.getBoundingClientRect(); pos = +sp.dataset.i + (e.clientX > r.left + r.width / 2 ? 1 : 0); } else pos = chars().length; prev(); });
+    pv.append(txt, done); const em = el("div", "ckemo"); EMO.forEach((x) => em.append(key(x, "emo", () => put(x))));
     kb.append(pv, em, el("div", "ckrows")); ["click", "touchstart"].forEach((t) => kb.addEventListener(t, (e) => e.stopPropagation(), { passive: true }));
     document.body.append(kb); draw(); prev(); requestAnimationFrame(() => kb && kb.classList.add("up"));
     setTimeout(() => document.addEventListener("pointerdown", away, true), 0);
   };
-  inp.addEventListener("click", (e) => { e.preventDefault(); open(); }); inp.addEventListener("focus", () => inp.blur());
-  inp.addEventListener("input", prev);
+  ["click", "touchend"].forEach((t) => inp.addEventListener(t, (e) => { e.preventDefault(); open(); })); inp.addEventListener("focus", () => inp.blur());
+  inp.addEventListener("input", () => { pos = chars().length; prev(); });
   window.addEventListener("hashchange", close, { once: true });
 }
 function renderRoom(main, id) { go("b/" + id); }
