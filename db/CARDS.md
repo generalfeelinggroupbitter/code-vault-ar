@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-722 cards, 6198 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+723 cards, 6308 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5972,6 +5972,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 5**: 1 sale, newest 2026-11-22 at $6,300
 - **CGC 2.5**: 2 sales, newest 2025-02-03 at $720
 - **PSA 8.5**: 1 sale, newest 2026-06-17 at $15,010
+
+## 2014 Pokémon XY Phantom Forces Gengar EX #34/119
+`gengar-ex-phantom-forces-34` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Heritage, Fanatics
+
+- **PSA 10**: 52 sales, newest 2026-12-03 at $800
+- **PSA 9**: 14 sales, newest 2026-12-02 at $205
+- **PSA 8**: 6 sales, newest 2026-11-29 at $105
+- **PSA 7**: 4 sales, newest 2026-11-29 at $86
+- **PSA 6**: 1 sale, newest 2026-11-18 at $100
+- **PSA 5**: 3 sales, newest 2026-12-02 at $50
+- **PSA 1**: 1 sale, newest 2026-12-01 at $110
+- **CGC 10**: 6 sales, newest 2026-12-01 at $400
+- **CGC 9.5**: 2 sales, newest 2026-10-21 at $437
+- **CGC 9**: 3 sales, newest 2026-12-02 at $105
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $91
+- **CGC 8**: 2 sales, newest 2026-11-21 at $91
+- **CGC 7**: 1 sale, newest 2026-10-16 at $101
+- **BGS 8**: 1 sale, newest 2025-09-05 at $50
+- **Raw**: 2 sales, newest 2026-11-29 at $62
+- **CGC 5**: 1 sale, newest 2026-10-24 at $48
+- **CGC 5.5**: 1 sale, newest 2026-11-23 at $47
+- **CGC 6**: 1 sale, newest 2026-11-20 at $61
+- **CGC 6.5**: 1 sale, newest 2026-09-25 at $55
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $54
+- **CGC Authentic**: 1 sale, newest 2026-10-09 at $82
+- **CGC Pristine 10**: 3 sales, newest 2026-11-09 at $830
+- **TAG 10**: 1 sale, newest 2026-11-06 at $1,035
 
 ## 2019 Pokémon Japanese Tag All Stars Mewtwo & Mew GX #222/173 Special Art
 `mewtwo-mew-gx-tag-all-stars-222-jp` · checked 2026-12-03 · eBay (3-year)
