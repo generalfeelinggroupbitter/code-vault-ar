@@ -1207,7 +1207,8 @@ function renderScans(grid, hist) {
   });
 }
 $("vtGrail").addEventListener("click", () => { vaultTab = "grail"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
-$("vClose").addEventListener("click", () => { if (GO === "vault") { location.replace(VISITOR ? "case.html?vault=" + VISITOR.code : "case.html"); return; } closeSheets(); });
+const BACK = (new URLSearchParams(location.search).get("back") || "").replace(/[^a-z0-9_\/#-]/gi, "");   // opened from your Code Base room: ✕ goes back there
+$("vClose").addEventListener("click", () => { if (BACK) { location.replace("hub.html#" + BACK); return; } if (GO === "vault") { location.replace(VISITOR ? "case.html?vault=" + VISITOR.code : "case.html"); return; } closeSheets(); });
 
 let showcase = null;
 function openShowcase(s) {

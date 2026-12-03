@@ -930,13 +930,13 @@ function renderHomeRoom(main, host) {   // Code Base home: your room (friends co
   if (visiting) {
     const back = el("button", "back", "← Your room"); back.type = "button"; back.addEventListener("click", () => go("base")); main.append(back);
     main.append(el("div", "rtitle", "@" + visiting.code + "'s room"));
-    roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house", canSee(visiting) ? (visiting.thumbs || [])[0] : "", { frame: canSee(visiting) ? "case.html?vault=" + encodeURIComponent(visiting.code) : "#@" + visiting.code, shelf: "#@" + visiting.code, pc: "gallery:" + visiting.code }); return;
+    roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, "house", canSee(visiting) ? (visiting.thumbs || [])[0] : "", { frame: canSee(visiting) ? "case.html?vault=" + encodeURIComponent(visiting.code) + "&back=room/" + encodeURIComponent(visiting.code) : "#@" + visiting.code, shelf: "#@" + visiting.code, pc: "gallery:" + visiting.code }); return;
   }
   subTabs(main, "base");
   const fb = el("button", "featbtn", me.featureId ? "⭐ Change featured slab" : "⭐ Feature a slab"); fb.type = "button"; fb.addEventListener("click", () => setMyPhoto());
   const head = el("div", "rhead"); head.append(el("div", "rtitle", "Your room"), fb); main.append(head);
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), on = crew.filter((p) => isOnline(p.code));
-  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.featureImg || "", { frame: me.featureId ? "case.html?show=" + encodeURIComponent(me.featureId) : "case.html", frameLabel: me.featureId ? "Display" : "Feature", shelf: "index.html?go=vault", pc: "gallery:" + (me.code || "") });
+  roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.featureImg || "", { frame: (me.featureId ? "case.html?show=" + encodeURIComponent(me.featureId) + "&" : "case.html?") + "back=base", shelf: "index.html?go=vault&back=base", pc: "gallery:" + (me.code || "") });
   main.append(el("div", "rhint", on.length ? on.length + (on.length === 1 ? " friend" : " friends") + " online now" : crew.length ? "None of your crew are online right now. They'll pop in here when they open Code." : "Add friends in Crew. When they're online, they'll hang out here."));
   const key = myCrew().filter(isOnline).join(","); onlineSub = [() => { if (route === "base" && myCrew().filter(isOnline).join(",") !== key) render(); }]; goOnline();
 }
