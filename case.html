@@ -3430,7 +3430,7 @@ $("setSheet").addEventListener("click", (e) => { if (e.target === $("setSheet"))
 $("setClose").addEventListener("click", closeSet);
 
 /* ---------- Log in / Sign up ----------
-   Sign up: Apple or Google only. Then a short welcome (Code Name, what you collect, Face ID for quick log-in, bases for you)
+   Sign up: Google only (Apple removed for now). Then a short welcome (Code Name, what you collect, Face ID for quick log-in, bases for you)
    and a click-through tour of the main screen. Log in: Apple, Google, or Face ID if you turned it on.
    Beta: Apple and Google connect for real when Code accounts go live (Supabase); until then the account stays on this phone. */
 const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
@@ -3453,7 +3453,7 @@ function done() {   // into the vault: finish the welcome first if it was left h
   unlock(); startTour();
 }
 function faceError(e) {
-  return e && e.name === "NotAllowedError" ? "Face ID was cancelled, or Face ID isn't turned on for Code on this phone. Log in with Apple or Google." : "Face ID isn't available here: " + ((e && e.message) || "unknown error");
+  return e && e.name === "NotAllowedError" ? "Face ID was cancelled, or Face ID isn't turned on for Code on this phone. Log in with Google." : "Face ID isn't available here: " + ((e && e.message) || "unknown error");
 }
 function viaProvider(who) {   // beta: no real Apple/Google round trip yet
   const me = store.get(ME, {});
@@ -3497,7 +3497,7 @@ function showGate(mode) {
   gateMode = mode || (me.code ? "login" : "signup");
   const tabs = '<div class="gtabs"><button type="button" id="gtLogin" aria-pressed="' + (gateMode === "login") + '">Log in</button><button type="button" id="gtSign" aria-pressed="' + (gateMode === "signup") + '">Sign up</button></div>';
   const verb = gateMode === "login" ? "Log in" : "Sign up";
-  const providers = '<button class="gbtn apple" id="gApple" type="button">' + APPLE + verb + " with Apple</button>" + '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + verb + " with Google</button>";
+  const providers = '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + verb + " with Google</button>";
   if (gateMode === "login") {
     const face = canFace && store.get(KEY, "");
     body.innerHTML = tabs + "<h2>The vault's locked.</h2><p>You're the code.</p>" + providers +
@@ -3510,7 +3510,7 @@ function showGate(mode) {
   }
   $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
   const pick = (who) => (gateMode === "signup" && me.code && me.onboarded ? confirmFresh(() => showGate("signup")) : viaProvider(who));
-  $("gApple").addEventListener("click", () => pick("apple")); $("gGoogle").addEventListener("click", () => pick("google"));
+  $("gGoogle").addEventListener("click", () => pick("google"));
 }
 
 /* ---------- Welcome: Code Name, what you collect, Face ID, bases for you ---------- */
@@ -3568,7 +3568,7 @@ function onboard(step) {
     const sync = () => { next.disabled = !likes.length; next.textContent = likes.length ? "Next" : "Pick at least one"; }; c1.addEventListener("pick", sync); sync();
     next.addEventListener("click", () => { save({ likes, favs, graders: gr }); go(nextOf()); });
   } else if (step === "face") {
-    h.textContent = "Quick log in with Face ID?"; p.textContent = "Next time, just look at your phone to open your vault. You can still log in with Apple or Google.";
+    h.textContent = "Quick log in with Face ID?"; p.textContent = "Next time, just look at your phone to open your vault. You can still log in with Google.";
     const ic = document.createElement("div"); ic.className = "obface"; ic.innerHTML = FACE; body.append(ic);
     next.innerHTML = FACE + "Turn on Face ID"; body.append(next);
     const skip = document.createElement("button"); skip.type = "button"; skip.className = "gbtn alt"; skip.textContent = "Not now"; body.append(skip);
