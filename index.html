@@ -1777,6 +1777,7 @@ function applyResearch(s, r) {
   if (r.certGrade) { const m = String(r.certGrade).match(/^(\S+)\s+(.+)$/); if (m) { d.grader = m[1]; d.grade = m[2]; } }
   if (infoFor === s.id || realId === s.id) { renderInfo(s); if (realId === s.id) setRealText((r.fuzzy ? "Best match (label partly misread) · " : "Comps in · ") + s.name, true); }
   if (String(s.id).startsWith("scan-")) histSave(s);
+  if (!$("vault").hidden) { clearTimeout(applyResearch.t); applyResearch.t = setTimeout(renderList, 150); }   // the vault list shows the value as soon as it arrives, not "Value pending" until reopened
 }
 // Scan history: every slab you scan, with its comps, kept on this phone (newest first, up to 60)
 const HIST = "cvar.history";
@@ -2056,7 +2057,7 @@ async function snapLive() {
 }
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvGo = (f) => goMarket(f, null); window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvSlab = (id) => { const x = slabs.find((q) => q.id === (id || currentId)); return x ? JSON.parse(JSON.stringify({ id: x.id, name: x.name, builtin: !!x.builtin, info: x.info || null, foil: x.foil || null })) : null; }; window.__cvIds = () => slabs.map((q) => q.id); window.__cvGo = (f) => goMarket(f, null); window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; $("realClear").hidden = false; $("realPick").hidden = true; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);

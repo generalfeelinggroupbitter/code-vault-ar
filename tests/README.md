@@ -1,0 +1,46 @@
+# The Final Checklist
+
+The owner named this the Final Checklist (3 Dec 2026). It is the permanent set of checks every update must pass.
+
+Every update to the app goes out through `tools/release.sh "what changed"`. It runs:
+
+1. syntax checks on every page and script
+2. a check that the cache name in sw.js was bumped, so phones get the new files
+3. **every permanent check in `tests/checks/`**
+4. only then the commit and push
+
+If any check fails, nothing is released.
+
+## Rules (owner's rule, 3 Dec 2026)
+
+- **Checks are never rewritten.** Each check file is locked in `LOCK.json` by its fingerprint. Editing or deleting a locked check stops the run before anything is tested. Lock entries can only be added, and the lock is compared with the published copy on GitHub, so the lock file can't be quietly edited either.
+- **Every bug the owner finds becomes a new check**, numbered after the last one (012, 013 …), and it is locked on the next release.
+- **A check must fail on the bug before it counts.** Put the bug back, see the check fail, then fix it and see it pass.
+- If the app changes on purpose so an old check no longer applies (for example, a feature is removed), the owner decides. The old check is never edited; it is retired only with the owner's OK, recorded below.
+
+## The world every check runs in
+
+- **alice**, the owner, has:
+  - an OLD saved slab (`old1`, Charizard), looked up before the database had its story and population
+  - a NEW slab just added (`new1`, Milotic), not looked up yet
+- **bob** is alice's friend (they're in each other's crew) and opens her vault from his own phone.
+- **newbie** is a brand-new user who isn't signed in.
+- Supabase and the scan service are stand-ins (`harness.py`) that keep the real sharing rules. 3D uses a stand-in for three.js, so shaders aren't drawn; what the checks test is which holo each slab gets.
+
+## What the checks can't see (check on the phone after each update)
+
+- haze at the top near the island bar
+- the home-screen icon and app name
+- how the real camera and AR feel
+- what the holo actually looks like
+
+## Running by hand
+
+    python3 tests/run.py            # all checks
+    python3 tests/run.py 004 005    # just some
+
+## Retired checks
+
+Listed in `RETIRED.json`. A retired check stays in place, unchanged and locked, but isn't run.
+
+- 009 (deleting a slab): the check itself had a mistake; replaced by 012. Owner's OK, 3 Dec 2026.
