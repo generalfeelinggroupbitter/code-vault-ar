@@ -39,8 +39,10 @@ A sale marked `x: "listprice"` is an eBay "Best offer accepted" sale, where eBay
 
 **Live auctions (3 Dec 2026).** For every card in the owner's vault and every scanned card, each run also records auctions running right now (read the pages only, never bid): `live: [{"site": "eBay", "g": "PSA 10", "bid": 85, "bids": 6, "ends": "2026-12-04T13:20:00Z", "url": "https://..."}]` and `liveAsOf` (when checked, ISO time). Only real auctions with a current bid and an end time: no fixed-price listings, no "best offer" listings. Ended auctions are dropped next run; a live bid is never a comp and never goes in `sales`.
 
+**Who does what** (owner's decision, 3 Dec 2026, 17:10): the **Miner** (night, morning and evening runs) and the **Scan checker** gather PRICES and POPULATION only, and never write or change `story`. Card history (`story`) is written by the **Historian**, a separate task that runs every hour until every card has one and then picks up each new card within the hour. So when you save a card, leave `story` as it is (empty for a new card).
+
 **Every card gets its history and population, not just prices** (owner's rule, 3 Dec 2026). A card isn't finished until it has:
-- `story`: 2 to 4 short entries (the set and year, what makes this card or version special, artist or print details, anything notable about its market). Facts only, from pages you saw; no guesses.
+- `story` (written by the Historian, not the Miner): 2 to 4 short entries (the set and year, what makes this card or version special, artist or print details, anything notable about its market). Facts only; no guesses.
 - `pop`: the grader's population for each grade, with the PSA 10 (or top grade) count, when a pop report is available.
 - `sales` for every grade, as above.
 If a card was saved without story or pop (a quick add, or a scan), add them on the next run before moving on. This applies to scans and friends' slabs too: they show in the display case, AR and Scan & Check, so all three need the full picture.
