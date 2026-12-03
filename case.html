@@ -2355,11 +2355,11 @@ function placeCamera() {
   const dockH = 132, usableH = Math.max(120, viewH - topIn - dockH), a = usableW / usableH, hs = viewH / usableH;
   const fit = (hh, ww) => Math.max(hh * hs / (2 * t), ww * hs / (2 * t * a) / hs * hs);
   const dCase = fit(5.9, 5.6), dClose = fit(SLAB_H * 1.08, SLAB_H * 0.62);
-  const D = dCase + (dClose - dCase) * zoomNow;
+  const D = (dCase + (dClose - dCase) * zoomNow) / 1.4;   // owner's pick: the slab 40% bigger
   const ty = 2.3 + (SLAB_Y - 2.3) * Math.max(0, Math.min(1, zoomNow));
   const dir = new THREE.Vector3(0, 0.3 * (1 - Math.max(0, Math.min(1, zoomNow))) + 0.06, 1).normalize();
   camera.position.set(0, ty, 0).addScaledVector(dir, D); camera.lookAt(0, ty, 0);
-  void botIn; camera.setViewOffset(viewW, viewH, panelOpen ? (viewW - usableW) / 2 : 0, -(topIn - dockH) / 2, viewW, viewH);
+  void botIn; camera.setViewOffset(viewW, viewH, panelOpen ? (viewW - usableW) / 2 : 0, -(topIn - dockH) / 2 - viewH * 0.2, viewW, viewH);   // and sitting 20% lower
   camera.updateProjectionMatrix();
 }
 
