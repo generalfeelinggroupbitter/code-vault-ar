@@ -272,6 +272,7 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .hbtn { position: relative; display: grid; justify-items: center; gap: 1px; border: 0; background: var(--soft); border-radius: 14px; padding: 7px 7px 5px; min-width: 46px; cursor: pointer; }
 .hbtn span { font-size: 18px; line-height: 1; } .hbtn small { font: 700 9.5px Poppins, sans-serif; color: var(--ink); } .hbtn .dot { position: absolute; top: 4px; right: 6px; width: 8px; height: 8px; border-radius: 50%; background: #e80012; }
 .room { height: min(72svh, 620px); }
+.room.house { height: auto !important; aspect-ratio: 360 / 420; }   /* your room is always shown whole, at its own shape */
 .wlock { color: rgba(255,255,255,.7); font: 700 13px Poppins, sans-serif; }
 .rpt .char { flex: none; }
 /* rooms, in Code's own style */
@@ -394,8 +395,8 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .rcmsg { align-self: flex-start; max-width: 82%; background: rgba(255,255,255,.95); border-radius: 14px 14px 14px 4px; padding: 6px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); font: 500 13px/1.35 Poppins, sans-serif; color: #111; }
 .rcmsg b { display: block; font: 800 11px Poppins, sans-serif; color: #e80012; cursor: pointer; } .rcmsg.mine { align-self: flex-end; background: #e80012; color: #fff; border-radius: 14px 14px 4px 14px; } .rcmsg.sys { align-self: center; background: rgba(255,255,255,.8); color: #6d7178; }
 .rcbar { display: flex; gap: 6px; pointer-events: auto; } .rcbar input { flex: 1; min-width: 0; border: 0; border-radius: 99px; padding: 11px 14px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.12); font: 600 14px Poppins, sans-serif; outline: none; } .rcbar button { flex: none; border: 0; border-radius: 99px; padding: 0 16px; background: #e80012; color: #fff; font: 800 13px Poppins, sans-serif; }
-.rtitle { position: absolute; top: 10px; left: 10px; z-index: 5; display: flex; align-items: center; gap: 6px; max-width: calc(100% - 70px); pointer-events: auto; }
-.rtitle b { background: rgba(255,255,255,.92); border-radius: 99px; padding: 7px 13px; font: 800 13px Poppins, sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,.12); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bpill { position: absolute; top: 10px; left: 10px; z-index: 5; display: flex; align-items: center; gap: 6px; max-width: calc(100% - 70px); pointer-events: auto; }
+.bpill b { background: rgba(255,255,255,.92); border-radius: 99px; padding: 7px 13px; font: 800 13px Poppins, sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,.12); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rback { flex: none; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.12); font: 800 20px/1 Poppins, sans-serif; padding-bottom: 3px; cursor: pointer; }
 .ckin { caret-color: transparent; } .rcbar input.ckin.on { box-shadow: 0 0 0 2px #e80012, 0 2px 10px rgba(0,0,0,.12); }
 .ckb { position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; background: #d4d6dc; padding: 6px 4px calc(8px + env(safe-area-inset-bottom, 0px)); transform: translateY(105%); transition: transform .22s ease; box-shadow: 0 -4px 18px rgba(0,0,0,.18); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
@@ -786,7 +787,7 @@ async function renderBase(main, id) {
   const mark = main.childElementCount, roomEl = baseRoomInline(main, b);
   if (roomEl) {   // the room and its chat come first; the base's name rides on the room, everything else sits below
     main.insertBefore(roomEl, main.children[mark] || null);
-    const nb = el("div", "rtitle"), bk = el("button", "rback", "‹"); bk.type = "button"; bk.setAttribute("aria-label", "Back");
+    const nb = el("div", "bpill"), bk = el("button", "rback", "‹"); bk.type = "button"; bk.setAttribute("aria-label", "Back");
     bk.addEventListener("click", (e) => { e.stopPropagation(); history.length > 1 ? history.back() : go("base"); });
     nb.append(bk, el("b", "", b.name)); roomEl.append(nb);
     later.shift(); const sec = el("div", "sec", "About this base"); main.append(sec, ...later);
