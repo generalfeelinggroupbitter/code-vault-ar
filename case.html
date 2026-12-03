@@ -935,7 +935,7 @@ input, textarea, select { font-size: 16px !important; }
     <p class="gerr" id="gateErr" role="alert"></p>
   </div>
 </div>
-<script src="config.js"></script><script src="sync.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>
 (() => {
@@ -3384,7 +3384,7 @@ async function connect() {
   SAMPLE.hidden = true;   // the app's own copy of the Dark Charizard is used instead
   try {
     const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_]/g, "");   // Codebase / Code Red: someone else's case
-    const visitor = VISIT ? await (await fetch("social/" + VISIT + ".json", { cache: "no-cache" })).json() : null;
+    const visitor = VISIT ? await (async () => { try { const r = await fetch("social/" + VISIT + ".json", { cache: "no-cache" }); if (r.ok) return await r.json(); } catch (e) {} try { if (window.CVSocial) { await CVSocial.load(); const sc = await CVSocial.showcaseOf(VISIT); if (sc) return { code: VISIT, slabs: sc }; } } catch (e) {} return null; })() : null;   // a friend's shared vault
     const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
     const HID = (() => { try { return JSON.parse(localStorage.getItem("cvar.hidden") || "[]"); } catch (e) { return []; } })();
     const list0 = !visitor && !OWNER ? [] : visitor ? visitor.slabs.map((x) => ({ ...x, grail: false, info: { ...(x.info || {}), story: x.story ? [["“" + x.story.title + "”", x.story.text], ...((x.info || {}).story || [])] : (x.info || {}).story } })) : await (await fetch("slabs.json", { cache: "no-cache" })).json();

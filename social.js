@@ -1,0 +1,146 @@
+/* Code social, shared between accounts (Supabase): people, crew (follows), bases with chat, direct messages.
+   Only the public URL + publishable key from config.js; the database's own rules decide who can read what.
+   Works only when you're signed in with Google; signed out, the app falls back to this phone only. */
+(function () {
+  const SB = window.CV_SUPABASE; if (!SB) return;
+  const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+  const jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  async function session() {   // same sign-in the rest of the app uses, refreshed when it's about to expire
+    const a = jget("cv.auth", null); if (!a || !a.refresh_token) return null;
+    if (a.expires_at && a.expires_at * 1000 > Date.now() + 60000) return a;
+    try {
+      const r = await fetch(SB.url + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: SB.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: a.refresh_token }) });
+      if (!r.ok) return null; const j = await r.json();
+      const n = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || Math.floor(Date.now() / 1000) + (j.expires_in || 3600), uid: (j.user && j.user.id) || a.uid };
+      jset("cv.auth", n); return n;
+    } catch (e) { return null; }
+  }
+  const uidOf = (a) => a.uid || (() => { try { return JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return null; } })();
+  async function rest(path, opt) {
+    const a = await session(); if (!a) throw new Error("signed out");
+    const o = opt || {}, r = await fetch(SB.url + "/rest/v1/" + path, { ...o, headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token, "Content-Type": "application/json", ...(o.headers || {}) } });
+    if (!r.ok) { const t = await r.text().catch(() => ""); const e = new Error(t || ("HTTP " + r.status)); e.status = r.status; throw e; }
+    const t = await r.text(); return t ? JSON.parse(t) : null;
+  }
+  const q = encodeURIComponent;
+
+  const S = { on: false, uid: null, people: [], byUid: {}, byCode: {}, follows: [], bases: [], members: [], keys: {}, msgs: {}, dms: [] };
+
+  async function load() {
+    const a = await session(); if (!a) { S.on = false; return S; }
+    S.uid = uidOf(a);
+    try {
+      const [people, follows, bases, members, keys, dms] = await Promise.all([
+        rest("people?select=user_id,code,pic,bio,ig,dm,allows,visibility,slabs,thumbs,updated_at&limit=2000"),
+        rest("follows?select=follower,followee"),
+        rest("bases?select=*&order=created_at.desc&limit=500"),
+        rest("base_members?select=base_id,user_id,code&limit=5000"),
+        rest("base_keys?select=base_id,key"),
+        rest("dms?select=id,from_id,to_id,text,at&order=at.desc&limit=500"),
+      ]);
+      S.people = people || []; S.byUid = {}; S.byCode = {}; S.people.forEach((p) => { S.byUid[p.user_id] = p; S.byCode[p.code] = p; });
+      S.follows = follows || []; S.bases = bases || []; S.members = members || []; S.dms = (dms || []).reverse();
+      S.keys = {}; (keys || []).forEach((k) => (S.keys[k.base_id] = k.key));
+      const mine = S.members.filter((m) => m.user_id === S.uid).map((m) => m.base_id);
+      if (mine.length) {   // recent chat for the bases you're in
+        const rows = await rest("base_messages?select=id,base_id,code,text,at&base_id=in.(" + mine.map((x) => '"' + x.replace(/"/g, "") + '"').join(",") + ")&order=at.desc&limit=600");
+        S.msgs = {}; (rows || []).reverse().forEach((m) => (S.msgs[m.base_id] = S.msgs[m.base_id] || []).push(m));
+      } else S.msgs = {};
+      S.on = true;
+    } catch (e) { S.on = S.on && e.status !== 404; S.err = e; }   // tables not set up yet (404): stay on this phone only
+    return S;
+  }
+
+  const codeOf = (uid) => (S.byUid[uid] || {}).code || "";
+  const iFollow = (uid) => S.follows.some((f) => f.follower === S.uid && f.followee === uid);
+  const followsMe = (uid) => S.follows.some((f) => f.followee === S.uid && f.follower === uid);
+  const uidFor = (code) => (S.byCode[code] || {}).user_id;
+
+  // the shapes the app already uses
+  function crew() {   // two-way follows, plus public vaults you follow
+    return S.people.filter((p) => p.user_id !== S.uid && iFollow(p.user_id) && (followsMe(p.user_id) || p.visibility === "public")).map((p) => p.code);
+  }
+  const requests = () => S.people.filter((p) => p.user_id !== S.uid && followsMe(p.user_id) && !iFollow(p.user_id)).map((p) => p.code);
+  const sent = () => S.people.filter((p) => p.user_id !== S.uid && iFollow(p.user_id) && !followsMe(p.user_id) && p.visibility !== "public").map((p) => p.code);
+  function index() {   // everyone but you, as the app's profile cards
+    return S.people.filter((p) => p.user_id !== S.uid).map((p) => ({ code: p.code, uid: p.user_id, pic: p.pic, bio: p.bio, ig: p.ig, dm: p.dm, allows: p.allows || [], visibility: p.visibility, slabs: p.slabs, thumbs: p.thumbs || [], kind: "collector", color: "#111", live: true }));
+  }
+  function bases() {
+    return S.bases.map((b) => ({ id: b.id, name: b.name, about: b.about, visibility: b.visibility, color: b.color, icon: b.icon, pic: b.pic, theme: b.theme, key: S.keys[b.id] || "",
+      mine: b.created_by === S.uid, members: S.members.filter((m) => m.base_id === b.id && m.user_id !== S.uid).map((m) => m.code || codeOf(m.user_id)).filter(Boolean),
+      chat: (S.msgs[b.id] || []).map((m) => ({ id: m.id, from: m.code, text: m.text, at: m.at })), live: true }));
+  }
+  const myBaseIds = () => S.members.filter((m) => m.user_id === S.uid).map((m) => m.base_id);
+  function dmWith(code) { const u = uidFor(code); return S.dms.filter((m) => (m.from_id === S.uid && m.to_id === u) || (m.from_id === u && m.to_id === S.uid)).map((m) => ({ id: m.id, text: m.text, at: m.at, mine: m.from_id === S.uid })); }
+  function dmThreads() {
+    const last = {}; S.dms.forEach((m) => { const other = m.from_id === S.uid ? m.to_id : m.from_id; last[other] = m; });
+    return Object.entries(last).map(([u, m]) => ({ code: codeOf(u), last: { text: m.text, at: m.at, mine: m.from_id === S.uid } })).filter((t) => t.code).sort((a, b) => (a.last.at < b.last.at ? 1 : -1));
+  }
+
+  // ---- writes (each one reloads the bit it changed)
+  async function publishMe(me, extra) {   // your public card: Code Name, picture, bio, Instagram, who can message you
+    if (!S.on || !me || !me.code) return;
+    const row = { user_id: S.uid, code: me.code, pic: me.pic || me.gpic || "", bio: (me.bio || "").slice(0, 300), ig: (me.ig || "").slice(0, 60), dm: ["everyone", "crew", "allow", "nobody"].includes(me.dm) ? me.dm : "crew",
+      allows: extra.allows || [], visibility: me.visibility || "crew", updated_at: new Date().toISOString() };
+    const h = JSON.stringify(row).length + ":" + JSON.stringify({ ...row, updated_at: 0 }).split("").reduce((x, c) => (x * 31 + c.charCodeAt(0)) | 0, 0);
+    if (jget("cv.soc.pub", "") === h) return;
+    await rest("people?on_conflict=user_id", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify(row) });
+    jset("cv.soc.pub", h);
+  }
+  async function follow(code) { const u = uidFor(code); if (!u) return; await rest("follows", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ follower: S.uid, followee: u }) }); S.follows.push({ follower: S.uid, followee: u }); }
+  async function unfollow(code) { const u = uidFor(code); if (!u) return; await rest("follows?follower=eq." + S.uid + "&followee=eq." + u, { method: "DELETE" }); S.follows = S.follows.filter((f) => !(f.follower === S.uid && f.followee === u)); }
+  async function deny(code) { const u = uidFor(code); if (!u) return; await rest("follows?follower=eq." + u + "&followee=eq." + S.uid, { method: "DELETE" }); S.follows = S.follows.filter((f) => !(f.follower === u && f.followee === S.uid)); }
+  async function createBase(b, myCode) {
+    await rest("bases", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ id: b.id, name: b.name, about: b.about || "", visibility: b.visibility, color: b.color, icon: b.icon || "", pic: b.pic || "", created_by: S.uid }) });
+    if (b.visibility === "private" && b.key) await rest("base_keys", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ base_id: b.id, key: b.key }) });
+    await join(b.id, myCode);
+  }
+  async function updateBase(id, patch) { await rest("bases?id=eq." + q(id), { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify(patch) }); }
+  async function join(id, myCode) { await rest("base_members", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ base_id: id, user_id: S.uid, code: myCode || "" }) }); if (!S.members.some((m) => m.base_id === id && m.user_id === S.uid)) S.members.push({ base_id: id, user_id: S.uid, code: myCode }); }
+  async function leave(id) { await rest("base_members?base_id=eq." + q(id) + "&user_id=eq." + S.uid, { method: "DELETE" }); S.members = S.members.filter((m) => !(m.base_id === id && m.user_id === S.uid)); }
+  async function joinKey(k) { const id = await rest("rpc/join_with_key", { method: "POST", body: JSON.stringify({ k }) }); return id || null; }
+  async function say(id, text, myCode) { const r = await rest("base_messages", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ base_id: id, user_id: S.uid, code: myCode, text }) }); const m = r && r[0]; if (m) (S.msgs[id] = S.msgs[id] || []).push(m); return m; }
+  async function newMessages(id, afterId) {
+    const rows = await rest("base_messages?select=id,base_id,code,text,at&base_id=eq." + q(id) + "&id=gt." + (afterId || 0) + "&order=id.asc&limit=100");
+    (rows || []).forEach((m) => { const L = (S.msgs[id] = S.msgs[id] || []); if (!L.some((x) => x.id === m.id)) L.push(m); });
+    return (rows || []).map((m) => ({ id: m.id, from: m.code, text: m.text, at: m.at }));
+  }
+  async function dm(code, text) { const u = uidFor(code); if (!u) throw new Error("no such person"); const r = await rest("dms", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ from_id: S.uid, to_id: u, text }) }); if (r && r[0]) S.dms.push(r[0]); }
+  async function newDms() {
+    const last = S.dms.reduce((n, m) => Math.max(n, m.id), 0);
+    const rows = await rest("dms?select=id,from_id,to_id,text,at&id=gt." + last + "&order=id.asc&limit=100"); (rows || []).forEach((m) => S.dms.push(m)); return (rows || []).length;
+  }
+  async function showcaseOf(code) {   // someone's shared slabs (front and back pictures live in the public gallery folder)
+    const p = S.byCode[code]; if (!p) return null;
+    const rows = await rest("people?select=showcase&user_id=eq." + p.user_id); return (rows && rows[0] && rows[0].showcase) || [];
+  }
+  async function publishShowcase(list) {   // [{id, name, sub, grader, grade, cert, front: Blob|url, back: Blob|url}]
+    if (!S.on || !list) return;
+    const a = await session(); if (!a) return;
+    const shrink = async (src, h) => {   // a smaller JPEG copy, so the shared vault stays light
+      if (!src) return null; const url = src instanceof Blob ? URL.createObjectURL(src) : src;
+      try { const i = await new Promise((ok, no) => { const im = new Image(); im.crossOrigin = "anonymous"; im.onload = () => ok(im); im.onerror = no; im.src = url; });
+        const k = Math.min(1, h / i.naturalHeight), c = document.createElement("canvas"); c.width = Math.round(i.naturalWidth * k); c.height = Math.round(i.naturalHeight * k); c.getContext("2d").drawImage(i, 0, 0, c.width, c.height);
+        return await new Promise((ok) => c.toBlob(ok, "image/jpeg", 0.84)); } catch (e) { return null; } finally { if (src instanceof Blob) URL.revokeObjectURL(url); }
+    };
+    const up = async (blob, name) => {
+      if (!blob) return ""; const path = S.uid + "/show/" + name + ".jpg";
+      const r = await fetch(SB.url + "/storage/v1/object/gallery/" + path, { method: "POST", headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token, "Content-Type": "image/jpeg" }, body: blob });
+      return r.ok || r.status === 409 || r.status === 400 ? SB.url + "/storage/v1/object/public/gallery/" + path : "";
+    };
+    const done = jget("cv.soc.show", {}), out = [];
+    for (const s of list.slice(0, 24)) {
+      const sig = s.id + ":" + (s.sig || "");
+      if (!done[sig]) { const f = await up(await shrink(s.front, 900), s.id.replace(/[^a-z0-9_-]/gi, "") + "-" + Date.now().toString(36) + "-f"); const b = await up(await shrink(s.back, 700), s.id.replace(/[^a-z0-9_-]/gi, "") + "-" + Date.now().toString(36) + "-b"); if (!f) continue; done[sig] = { f, b }; }
+      out.push({ id: s.id, name: s.name || "Slab", sub: s.sub || "", front: done[sig].f, back: done[sig].b || "", info: { grader: s.grader || "", grade: s.grade || "", cert: s.cert || "" } });
+    }
+    jset("cv.soc.show", done);
+    const sh = JSON.stringify(out).length + ":" + out.map((x) => x.id).join(","); if (jget("cv.soc.showsig", "") === sh) return;
+    await rest("people?user_id=eq." + S.uid, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ showcase: out, slabs: out.length, thumbs: out.slice(0, 3).map((x) => x.front) }) });
+    jset("cv.soc.showsig", sh);
+  }
+
+  window.CVSocial = { S, load, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
+    publishMe, publishShowcase, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf };
+})();

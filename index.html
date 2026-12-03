@@ -533,7 +533,7 @@ input, textarea, select { font-size: 16px !important; }
 #scanLimit .slic { font-size: 36px; } #scanLimit h3 { margin: 8px 0 6px; font: 800 18px Poppins, sans-serif; } #scanLimit p { margin: 0 0 16px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
 #scanLimit .slok { width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="gallery.js"></script>
 </head>
 <body>
 <video id="cam" playsinline muted autoplay></video>
@@ -662,7 +662,7 @@ const HIDDEN_KEY = "cvar.hidden", hiddenIds = () => { try { return JSON.parse(lo
 if (!VISIT) { const h = hiddenIds(); BUILTIN = BUILTIN.filter((x) => x.grail || !h.includes(x.id)); }   // slabs you removed from your vault on this phone   // a friend's phone: their own slabs plus the grail slabs everyone can hold
 let VISITOR = null;
 if (VISIT) try {
-  VISITOR = await (await fetch("social/" + VISIT + ".json", { cache: "no-cache" })).json();
+  VISITOR = await (async () => { try { const r = await fetch("social/" + VISIT + ".json", { cache: "no-cache" }); if (r.ok) return await r.json(); } catch (e) {} try { if (window.CVSocial) { await CVSocial.load(); const sc = await CVSocial.showcaseOf(VISIT); if (sc) return { code: VISIT, slabs: sc }; } } catch (e) {} return null; })(); if (!VISITOR) throw new Error("no vault");
   BUILTIN = VISITOR.slabs.map((x) => { const info = { ...(x.info || {}) }; if (x.story) info.story = [["“" + x.story.title + "”", x.story.text], ...(info.story || [])]; return { ...x, info, grail: false, builtin: true }; });
 } catch (e) { VISITOR = null; }
 

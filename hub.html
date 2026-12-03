@@ -458,7 +458,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 
 input, textarea, select { font-size: 16px !important; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="social.js"></script>
 </head>
 <body>
 <header class="top">
@@ -485,10 +485,25 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const money = (v) => v >= 1e6 ? "$" + (v / 1e6).toFixed(v >= 1e7 ? 0 : 1) + "M" : v >= 1e4 ? "$" + Math.round(v / 1e3) + "K" : "$" + Math.round(v).toLocaleString("en-US");
 const toast = (t) => { const e = $("toast"); e.textContent = t; e.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => (e.hidden = true), 2200); };
 const store = { get(k, d) { try { const v = localStorage.getItem("cv.social." + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem("cv.social." + k, JSON.stringify(v)); } catch (e) {} } };
+  set(k, v) { try { localStorage.setItem("cv.social." + k, JSON.stringify(v)); } catch (e) {}
+    if ((k === "me" || k === "dmallow") && window.CVSocial && CVSocial.on()) { clearTimeout(store.pt); store.pt = setTimeout(() => CVSocial.publishMe(store.get("me", {}), { allows: store.get("dmallow", []) }).catch(() => {}), 800); } } };   // your public card updates when you change it
 try { localStorage.setItem("cvar.beta", "1"); } catch (e) {}   // opening the hub once turns the beta button on in the app
 
 let INDEX = [], ME = { crew: [], requests: [], following: [] }, MINE = [];
+let SOC = false;   // signed in and the shared tables are set up: bases, crew, chats and messages are shared between accounts
+const live = () => SOC && window.CVSocial;
+const liveErr = (e) => { console.warn(e); toast("Couldn't save that. Check your connection"); };
+async function applySocial(publish) {   // pull the shared side from Supabase into the shapes the page already uses
+  if (!window.CVSocial) return false;
+  const S = await CVSocial.load(); SOC = CVSocial.on(); if (!SOC) return false;
+  INDEX = CVSocial.index(); BASES = CVSocial.bases();
+  store.set("crew", CVSocial.crew()); store.set("requests", CVSocial.requests()); store.set("sent", CVSocial.sent()); store.set("following", CVSocial.crew()); store.set("bases", CVSocial.myBaseIds());
+  BASES.forEach((b) => { store.set("bpic." + b.id, b.pic || ""); if (b.theme) store.set("bgym." + b.id, b.theme); });
+  if (publish) { const me = myProfile();
+    CVSocial.publishMe(me, { allows: myDmAllow() }).then(() => me.code && me.visibility !== "private" && CVSocial.publishShowcase(MINE.map((x) => ({ id: x.id, name: x.name, sub: x.sub || "", grader: (x.info || {}).grader, grade: (x.info || {}).grade, cert: (x.info || {}).cert, front: x.frontBlob || x.front, back: x.backBlob || x.back, sig: x.sig || "" })))).catch(() => {}); }
+  return true;
+}
+const socSig = () => JSON.stringify([INDEX.map((p) => p.code + p.updated), BASES.map((b) => b.id + (b.members || []).length + (b.chat || []).length), store.get("crew", []), store.get("requests", [])]);
 const cache = {};
 const initials = (s) => String(s || "?").replace(/^The\s+/i, "").split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
 // your Code Name is your name everywhere
@@ -541,12 +556,14 @@ const myFollowing = () => store.get("following", OWN ? ME.following : []);
    everyone · crew (all friends) · allow (only friends they pick) · nobody */
 const DM_OPTS = [["everyone", "Everyone"], ["crew", "My crew"], ["allow", "Only people I pick"], ["nobody", "No one"]];
 const myDmAllow = () => store.get("dmallow", []);
-const canMessage = (p) => { const r = p.dm || "allow"; return r === "everyone" || (r === "crew" && inCrew(p.code)) || (r === "allow" && (p.allows || []).includes(myProfile().code)); };
+const canMessage = (p) => { const r = p.dm || "allow"; return r === "everyone" || (r === "crew" && (p.live && window.CVSocial ? CVSocial.followsMe(p.code) : inCrew(p.code))) || (r === "allow" && (p.allows || []).includes(myProfile().code)); };
 const dmWhy = (p) => ({ crew: "Only @" + p.code + "'s crew can message them.", allow: "@" + p.code + " only takes messages from people they pick.", nobody: "@" + p.code + " isn't taking messages." })[p.dm || "allow"] || "";
 const inCrew = (code) => myCrew().includes(code);
 const canSee = (p) => p.visibility === "public" || inCrew(p.code);   // friends (your Crew) can always see each other, private or not
 
 async function profile(code) {
+  const lp = live() && INDEX.find((p) => p.code === code && p.live);
+  if (lp) { if (!cache[code]) cache[code] = CVSocial.showcaseOf(code).then((sc) => ({ ...lp, slabs: (sc || []).map((x) => ({ ...x })) })).catch(() => ({ ...lp, slabs: [] })); return cache[code]; }
   if (!cache[code]) cache[code] = fetch("social/" + code + ".json", { cache: "no-cache" }).then((r) => r.json());
   return cache[code];
 }
@@ -588,7 +605,7 @@ function renderCodebase(main) {
   if (!crew.length) main.append(el("div", "empty", "Your crew is empty. Follow a public vault below, or search a Code Name."));
   crew.forEach((p) => main.append(rowFor(p)));
   const sent = mySent().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
-  if (sent.length) { main.append(el("div", "sec", "Requests you sent")); sent.forEach((p) => main.append(rowFor(p, btn("mini ghost", "Cancel", () => { store.set("sent", mySent().filter((c) => c !== p.code)); toast("Request cancelled"); })))); }
+  if (sent.length) { main.append(el("div", "sec", "Requests you sent")); sent.forEach((p) => main.append(rowFor(p, btn("mini ghost", "Cancel", () => { unfollowLive(p.code); store.set("sent", mySent().filter((c) => c !== p.code)); toast("Request cancelled"); })))); }
   main.append(el("div", "sec", "Public vaults"));
   const pub = INDEX.filter((p) => p.kind === "collector" && p.visibility === "public" && !inCrew(p.code));
   if (!pub.length) main.append(el("div", "empty", "You follow every public vault. Check Code Red for creators."));
@@ -597,31 +614,32 @@ function renderCodebase(main) {
 
 /* ---------- friends (your Crew): add, accept or deny, cancel, remove ---------- */
 function btn(cls, text, fn) { const b = el("button", cls, text); b.type = "button"; b.addEventListener("click", (e) => { e.stopPropagation(); fn(); render(); }); return b; }
-const acceptFriend = (code) => { store.set("crew", [...new Set([...myCrew(), code])]); store.set("requests", myRequests().filter((c) => c !== code)); toast("You and @" + code + " are now friends"); };
-const denyFriend = (code) => { store.set("requests", myRequests().filter((c) => c !== code)); toast("Request from @" + code + " denied"); };
-const follow = (code) => { store.set("crew", [...new Set([...myCrew(), code])]); store.set("following", [...new Set([...myFollowing(), code])]); toast("Following @" + code + ". They're in your crew"); };
+const acceptFriend = (code) => { if (live()) CVSocial.follow(code).catch(liveErr); store.set("crew", [...new Set([...myCrew(), code])]); store.set("requests", myRequests().filter((c) => c !== code)); toast("You and @" + code + " are now friends"); };
+const denyFriend = (code) => { if (live()) CVSocial.deny(code).catch(liveErr); store.set("requests", myRequests().filter((c) => c !== code)); toast("Request from @" + code + " denied"); };
+const follow = (code) => { if (live()) CVSocial.follow(code).catch(liveErr); store.set("crew", [...new Set([...myCrew(), code])]); store.set("following", [...new Set([...myFollowing(), code])]); toast("Following @" + code + ". They're in your crew"); };
+const unfollowLive = (code) => { if (live()) CVSocial.unfollow(code).catch(liveErr); };
 function friendButtons(code) {
   const p = INDEX.find((x) => x.code === code) || {}, pub = p.visibility === "public";
-  if (inCrew(code)) return [btn("mini dark", pub ? "Following ✓" : "Crew ✓", () => { store.set("crew", myCrew().filter((c) => c !== code)); store.set("following", myFollowing().filter((c) => c !== code)); store.set("dmallow", myDmAllow().filter((c) => c !== code)); toast("@" + code + " removed from your crew"); })];
+  if (inCrew(code)) return [btn("mini dark", pub ? "Following ✓" : "Crew ✓", () => { unfollowLive(code); store.set("crew", myCrew().filter((c) => c !== code)); store.set("following", myFollowing().filter((c) => c !== code)); store.set("dmallow", myDmAllow().filter((c) => c !== code)); toast("@" + code + " removed from your crew"); })];
   if (myRequests().includes(code)) return [btn("mini", "Accept", () => acceptFriend(code)), btn("mini ghost", "Deny", () => denyFriend(code))];
   if (pub) return [btn("mini", "+ Follow", () => follow(code))];   // public: follow and they're in your crew
-  if (mySent().includes(code)) return [el("span", "tag", "Request sent"), btn("mini ghost", "Cancel", () => { store.set("sent", mySent().filter((c) => c !== code)); toast("Request cancelled"); })];
-  return [btn("mini", "+ Request", () => { store.set("sent", [...mySent(), code]); toast("Friend request sent to @" + code); })];   // private: they accept or deny
+  if (mySent().includes(code)) return [el("span", "tag", "Request sent"), btn("mini ghost", "Cancel", () => { unfollowLive(code); store.set("sent", mySent().filter((c) => c !== code)); toast("Request cancelled"); })];
+  return [btn("mini", "+ Request", () => { if (live()) CVSocial.follow(code).catch(liveErr); store.set("sent", [...mySent(), code]); toast("Friend request sent to @" + code); })];   // private: they accept or deny
 }
 
 /* ---------- Code Base: Bases (themed clubs, public or private with a key) and your Crew ---------- */
 let BASES = [];
 const myBaseIds = () => store.get("bases", localStorage.getItem("cv.owner") === "1" ? ME.bases || [] : []);   // new members start in no base
-const madeBases = () => store.get("made", []);
-const allBases = () => [...BASES, ...madeBases()];
+const madeBases = () => (SOC ? BASES.filter((b) => b.mine) : store.get("made", []));
+const allBases = () => (SOC ? BASES : [...BASES, ...madeBases()]);
 const baseOf = (id) => allBases().find((b) => b.id === id);
 const normKey = (k) => String(k || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
 const keyMatch = (k) => allBases().find((b) => b.visibility === "private" && b.key && normKey(b.key) === normKey(k));
 const isMember = (b) => myBaseIds().includes(b.id) || (madeBases().some((m) => m.id === b.id));
-function joinBase(b) { store.set("bases", [...new Set([...myBaseIds(), b.id])]); toast("You're in " + b.name); }
-function leaveBase(b) { store.set("bases", myBaseIds().filter((x) => x !== b.id)); toast("You left " + b.name); }
+function joinBase(b) { if (live()) CVSocial.join(b.id, myProfile().code).then(() => applySocial()).then(render).catch(liveErr); store.set("bases", [...new Set([...myBaseIds(), b.id])]); toast("You're in " + b.name); }
+function leaveBase(b) { if (live()) CVSocial.leave(b.id).catch(liveErr); store.set("bases", myBaseIds().filter((x) => x !== b.id)); toast("You left " + b.name); }
 const basePic = (id) => store.get("bpic." + id, "");
-const canEditBase = (b) => madeBases().some((m) => m.id === b.id) || (OWN && BASES.some((x) => x.id === b.id));   // whoever made the base (the app's sample bases: the owner)
+const canEditBase = (b) => (SOC ? !!b.mine : madeBases().some((m) => m.id === b.id) || (OWN && BASES.some((x) => x.id === b.id)));   // whoever made the base (the app's sample bases: the owner)
 function tile(b, size) {
   const pic = basePic(b.id), t = el("div", "btile", pic ? "" : b.icon || (b.name || "?").slice(0, 2).toUpperCase()); t.style.background = b.color || "#111";
   if (pic) { t.style.background = "center / cover no-repeat url(" + pic + ")"; t.classList.add("pic"); }   // the shorthand alone: setting it after a size would reset the size
@@ -664,7 +682,7 @@ function squarePic(f, done) {   // position the photo: drag to move, pinch or sl
   img.src = URL.createObjectURL(f);
 }
 function choosePic(done) { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) squarePic(f, done); }); inp.click(); }
-function pickBasePic(b) { choosePic((url) => { store.set("bpic." + b.id, url); toast("Base picture updated"); render(); }); }
+function pickBasePic(b) { choosePic((url) => { store.set("bpic." + b.id, url); if (live()) CVSocial.updateBase(b.id, { pic: url }).catch(liveErr); toast("Base picture updated"); render(); }); }
 function baseRow(b, extra) {
   const r = el("button", "row"); r.type = "button";
   const tx = el("div", "tx"); const n = (b.members || []).length + (isMember(b) && !(b.members || []).includes(myProfile().code) ? 1 : 0);
@@ -695,9 +713,10 @@ function subTabs(main, cur) {
 function keyBox(main, label) {
   const f = el("div", "keybox"), i = el("input"), b = el("button", "mini", "Join"); b.type = "button";
   i.placeholder = label || "Have a key? Enter it here"; i.autocapitalize = "characters"; i.spellcheck = false;
-  const tryKey = () => {
+  const tryKey = async () => {
     const hit = keyMatch(i.value);
     if (!i.value.trim()) return;
+    if (!hit && live()) { try { const id = await CVSocial.joinKey(i.value.trim()); if (!id) { toast("No base with that key"); return; } await applySocial(); toast("You're in"); go("b/" + id); render(); } catch (e) { liveErr(e); } return; }
     if (!hit) { toast("No base with that key"); return; }
     if (isMember(hit)) { go("b/" + hit.id); return; }
     joinBase(hit); go("b/" + hit.id);
@@ -765,7 +784,7 @@ async function renderBase(main, id) {
   const top = el("div", "pf"), big = tile(b, 92);
   if (canEditBase(b)) { const w = el("button", "picbtn"); w.type = "button"; w.setAttribute("aria-label", "Change base picture"); w.append(big, el("span", "cam", "📷")); w.addEventListener("click", () => pickBasePic(b)); top.append(w);
     const ch = el("button", "piclink", basePic(b.id) ? "Change picture" : "Add a picture"); ch.type = "button"; ch.addEventListener("click", () => pickBasePic(b)); top.append(ch);
-    if (basePic(b.id)) { const rm = el("button", "piclink", "· Remove"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); render(); }); top.append(rm); } }
+    if (basePic(b.id)) { const rm = el("button", "piclink", "· Remove"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); if (live()) CVSocial.updateBase(b.id, { pic: "" }).catch(liveErr); render(); }); top.append(rm); } }
   else top.append(big);
   const cl = el("div", "chips center"); cl.append(el("span", b.visibility === "private" ? "chip dark" : "chip", b.visibility === "private" ? "Private" : "Public"));
   top.append(el("h2", "", b.name), cl, el("p", "", b.about || "")); later.push(top);
@@ -1002,7 +1021,7 @@ function baseRoomInline(main, b) {   // the base's room, right on the base page:
     tmp.querySelectorAll(".rpeek").forEach((x) => x.remove()); if (isMember(b)) baseChatInline(nr, b, b.id);
     const lab = main.querySelector(".sec.roomsec"); if (lab) lab.textContent = (GYMS.find((g) => g[0] === baseGym(b)) || GYMS[0])[1] + " The room";
   };
-  if (canEditBase(b)) gymPicker(main, baseGym(b), swap, (v) => store.set("bgym." + b.id, v));
+  if (canEditBase(b)) gymPicker(main, baseGym(b), swap, (v) => { store.set("bgym." + b.id, v); if (live()) CVSocial.updateBase(b.id, { theme: v }).catch(liveErr); });
   roomView(main, people, !!inBase, undefined, baseGym(b));
   const roomEl = [...main.querySelectorAll(".room")].pop(); if (roomEl) roomEl.classList.add("withchat");
   main.append(el("div", "rhint", nOn ? nOn + " online now · tap someone" : "No one else from this base is online right now."));
@@ -1026,12 +1045,20 @@ function baseChatInline(roomEl, b, id) {   // the chat sits on the room: newest 
   bar.addEventListener("submit", (e) => {
     e.preventDefault(); const text = inp.value.trim(); if (!text) return;
     if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; }
-    store.set("chat." + id, [...myMsgs(id), { from: myProfile().code, text, at: new Date().toISOString() }]);
+    if (live()) CVSocial.say(id, text, myProfile().code).then((m) => { if (m) { b.chat = [...(b.chat || []), { id: m.id, from: m.code, text: m.text, at: m.at }]; lastId = Math.max(lastId, m.id); } }).catch(liveErr);
+    else store.set("chat." + id, [...myMsgs(id), { from: myProfile().code, text, at: new Date().toISOString() }]);
     const sys = list.querySelector(".rcmsg.sys"); if (sys) sys.remove();
     const r = el("div", "rcmsg mine"); r.append(el("span", "", text)); list.append(r); list.scrollTop = list.scrollHeight; inp.value = ""; inp.dispatchEvent(new Event("input")); if (!inp.readOnly) inp.focus({ preventScroll: true });   // no page reload, no jump
   });
   box.append(list, bar); roomEl.append(box, bell);
   store.set("read." + id, new Date().toISOString());
+  let lastId = (b.chat || []).reduce((n, m) => Math.max(n, m.id || 0), 0);
+  if (live()) { const tick = setInterval(async () => {   // live chat: new messages from the others appear as they come in
+    if (!list.isConnected) { clearInterval(tick); return; } if (document.hidden) return;
+    try { const fresh = (await CVSocial.newMessages(id, lastId)).filter((m) => m.id > lastId); fresh.forEach((m) => { lastId = Math.max(lastId, m.id); if (m.from === myProfile().code) return;
+      const sys = list.querySelector(".rcmsg.sys"); if (sys) sys.remove(); const r = el("div", "rcmsg"), n = el("b", "", "@" + m.from); n.addEventListener("click", (ev) => { ev.stopPropagation(); go("@" + m.from); }); r.append(n, el("span", "", m.text)); list.append(r);
+      b.chat = [...(b.chat || []), m]; });
+      if (fresh.length) { list.scrollTop = list.scrollHeight; store.set("read." + id, new Date().toISOString()); } } catch (e) {} }, 4000); }
   requestAnimationFrame(() => { list.scrollTop = list.scrollHeight; });
 }
 /* Code's own keyboard: it slides up over the bottom of the screen and nothing on the page moves */
@@ -1240,6 +1267,7 @@ function chatCard(main, b) {
 }
 /* ---------- Messages: your one-to-one chats ---------- */
 function dmThreads() {
+  if (live()) return CVSocial.dmThreads();
   const out = [];
   for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("cv.social.dm.")) { const code = k.slice(13), m = store.get("dm." + code, []); if (m.length) out.push({ code, last: m[m.length - 1] }); } }
   return out.sort((a, b) => (a.last.at < b.last.at ? 1 : -1));
@@ -1252,7 +1280,7 @@ function renderMessages(main) {
   th.forEach(({ code, last }) => {
     const p = INDEX.find((x) => x.code === code) || { code, color: "#111" };
     const r = el("button", "row"); r.type = "button"; const tx = el("div", "tx");
-    tx.append(el("b", "", "@" + code), el("small", "", "You: " + last.text));
+    tx.append(el("b", "", "@" + code), el("small", "", (last.mine === false ? "" : "You: ") + last.text));
     r.append(avatar(p), tx, el("span", "tag", new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })));
     r.addEventListener("click", () => go("dm/" + code)); main.append(r);
   });
@@ -1269,12 +1297,15 @@ function renderDM(main, code) {
   const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base/messages")));
   const t = el("div", "tx"); t.append(el("b", "", "@" + code), el("small", "", inCrew(code) ? "In your crew" : "Not in your crew")); head.append(back, avatar(p, 40), t); main.append(head);
   const list = el("div", "chlist"); main.append(list);
-  const msgs = store.get("dm." + code, []);
+  const msgs = live() ? CVSocial.dmWith(code) : store.get("dm." + code, []);
   if (!msgs.length) list.append(el("div", "empty", "Say hi to @" + code + "."));
-  msgs.forEach((m) => { const row = el("div", "msg mine"), bub = el("div", "bub"); bub.append(el("span", "", m.text), el("small", "", new Date(m.at).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))); row.append(bub); list.append(row); });
+  msgs.forEach((m) => { const row = el("div", "msg" + (m.mine === false ? "" : " mine")), bub = el("div", "bub"); bub.append(el("span", "", m.text), el("small", "", new Date(m.at).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))); row.append(bub); list.append(row); });
   const bar = el("form", "chbar"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit"; inp.placeholder = "Message @" + code; inp.maxLength = 500; inp.autocomplete = "off";
   bar.append(inp, send); main.append(bar);
-  bar.addEventListener("submit", (e) => { e.preventDefault(); const text = inp.value.trim(); if (!text) return; if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; } store.set("dm." + code, [...store.get("dm." + code, []), { text, at: new Date().toISOString() }]); render(); });
+  bar.addEventListener("submit", (e) => { e.preventDefault(); const text = inp.value.trim(); if (!text) return; if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; }
+    if (live()) { send.disabled = true; CVSocial.dm(code, text).then(render).catch((e2) => { send.disabled = false; if (/row-level|policy|42501/i.test(String(e2.message))) toast("@" + code + " isn't taking messages from you"); else liveErr(e2); }); return; }
+    store.set("dm." + code, [...store.get("dm." + code, []), { text, at: new Date().toISOString() }]); render(); });
+  if (live()) { const tick = setInterval(async () => { if (!list.isConnected) { clearInterval(tick); return; } if (document.hidden) return; try { if (await CVSocial.newDms()) render(); } catch (e) {} }, 5000); }
   requestAnimationFrame(() => window.scrollTo(0, document.body.scrollHeight));
 }
 function renderChat(main, id) {
@@ -1326,6 +1357,8 @@ function createBase() {
     const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + Math.random().toString(36).slice(2, 6);
     const key = vis === "private" ? name.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6) + "-" + Array.from(crypto.getRandomValues(new Uint8Array(4)), (x) => "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[x % 32]).join("") : "";
     const b = { id, name, about: ab.value.trim(), visibility: vis, key, color: Math.random() < 0.5 ? "#e80012" : "#111111", icon: name.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase(), members: [], mine: true };
+    if (live()) { go2.disabled = true; go2.textContent = "Creating…";
+      CVSocial.createBase({ ...b, pic }, myProfile().code).then(() => applySocial()).then(() => { $("sheet").hidden = true; go("b/" + id); render(); }).catch((e) => { go2.disabled = false; go2.textContent = "Create base"; liveErr(e); }); return; }
     store.set("made", [...madeBases(), b]); store.set("bases", [...myBaseIds(), id]); if (pic) store.set("bpic." + id, pic); $("sheet").hidden = true; go("b/" + id);
   });
   inn.append(f1, f2, f0, f3, go2);
@@ -1598,9 +1631,15 @@ Promise.all([
     let own = false; try { own = localStorage.getItem("cv.owner") === "1"; } catch (e) {}
     const added = await new Promise((res) => { try { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" });
       r.onsuccess = () => { try { const q = r.result.transaction("slabs", "readonly").objectStore("slabs").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); } catch (e) { res([]); } }; r.onerror = () => res([]); } catch (e) { res([]); } });
-    MINE = [...(own ? j.filter((s) => !s.grail && !JSON.parse(localStorage.getItem("cvar.hidden") || "[]").includes(s.id)) : []), ...added.map((x) => ({ id: x.id, name: x.name || "My slab", front: x.front ? URL.createObjectURL(x.front) : "", info: x.info || {} }))];
+    MINE = [...(own ? j.filter((s) => !s.grail && !JSON.parse(localStorage.getItem("cvar.hidden") || "[]").includes(s.id)) : []), ...added.map((x) => ({ id: x.id, name: x.name || "My slab", front: x.front ? URL.createObjectURL(x.front) : "", frontBlob: x.front instanceof Blob ? x.front : null, backBlob: x.back instanceof Blob ? x.back : null, sig: String((x.front && x.front.size) || "") + "-" + String((x.back && x.back.size) || ""), info: x.info || {} }))];
   }).catch(() => {}),
-]).then(render).catch(() => { $("main").append(el("div", "empty", "Couldn't load. Check your connection.")); });
+]).then(() => applySocial(true).catch(() => false)).then(render).catch(() => { $("main").append(el("div", "empty", "Couldn't load. Check your connection.")); });
+setInterval(async () => {   // shared side: pick up new bases, members, friends and messages every so often
+  if (!SOC || document.hidden) return; const before = socSig();
+  try { await applySocial(); } catch (e) { return; }
+  if (socSig() !== before && /^base(\/(bases|discover|crew|messages))?$/.test(route) && !document.querySelector(".ckb, #sheet:not([hidden])") && !(document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName))) render();
+}, 15000);
+addEventListener("visibilitychange", () => { if (!document.hidden && SOC) applySocial().then(() => { if (/^base\/(bases|discover|crew|messages)$/.test(route)) render(); }).catch(() => {}); });
 })();
 </script>
 <script>(function () { var m; try { m = sessionStorage.getItem("cv.camMsg"); sessionStorage.removeItem("cv.camMsg"); } catch (e) {} if (!m) return;   /* back from a camera that didn't open: say why, briefly */
