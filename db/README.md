@@ -24,6 +24,8 @@ Every sale is read from a page the owner's signed-in browser can see: Alt sold (
 
 A sale marked `x: "listprice"` is an eBay "Best offer accepted" sale, where eBay shows the asking price, not what was paid. It never counts in the app. The Miner looks it up in eBay Seller Hub research (which shows the real price), replaces the price and removes the mark, or deletes the sale if it can't be confirmed.
 
+**Heritage only counts as searched when its prices are visible.** If the archive shows "Sign in to view price" or "$XXX.XX", don't add Heritage to `searched`; note it in the summary so the owner can sign in again.
+
 **Every card is checked on all five sites, every time.** A card isn't finished until Alt, eBay, Goldin, Heritage and Fanatics Collect have each been searched for it, and `sources` lists only the sites that were searched. Fanatics sold prices are on its Sold Items page, `https://sales-history.fanaticscollect.com/` (type the card in the "Search Sold Items" box); the marketplace pages only show live listings. Lesson from 3 Dec 2026: the Disco Blastoise was built from Heritage and Goldin only and missed four Fanatics sales, including the owner's own CGC 5.5 purchase ($5,880, 25 May 2026). Each card now records `searched` (every site it was searched on, sale found or not). `python3 db/tools/dbtool.py gaps` lists cards not yet searched on all five; the Miner works through that list right after the owner's scans each night, the owner's own vault first.
 
 ## How the app matches a slab
