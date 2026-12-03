@@ -578,6 +578,20 @@ input, textarea, select { font-size: 16px !important; }
 <div class="chk" id="chk" hidden role="status" aria-live="polite"><span class="d"></span><span id="chkT"></span></div>
 
 <div class="directload" id="directLoad">Opening camera…</div>
+<script>(function () {   /* if the camera page hasn't started after a few seconds (iPhone Low Power Mode, a slow connection, a hiccup), show a big button: one tap starts it */
+  var errs = []; addEventListener("error", function (e) { errs.push(String(e.message || "")); }); addEventListener("unhandledrejection", function (e) { errs.push(String(e.reason && (e.reason.message || e.reason))); });
+  setTimeout(function () {
+    var d = document.getElementById("directLoad"); if (!d || !d.isConnected || !document.documentElement.classList.contains("direct")) return;
+    d.textContent = ""; d.style.pointerEvents = "auto"; d.style.zIndex = "60";
+    var b = document.createElement("button"); b.type = "button"; b.textContent = "Tap to start the camera";
+    b.style.cssText = "border:0;border-radius:99px;padding:16px 26px;background:#e80012;color:#fff;font:800 16px Poppins,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.4)";
+    b.onclick = function () { var t = document.getElementById("tapCam"); if (t) { t.click(); return; } var v = document.querySelector("video"); try { if (v && v.srcObject) v.play(); } catch (e) {}
+      var g = document.getElementById("go"); if (g && !g.disabled) g.click(); b.textContent = "Starting…"; };
+    var w = document.createElement("div"); w.style.cssText = "display:grid;justify-items:center;gap:12px"; w.append(b);
+    if (errs.length) { var m = document.createElement("small"); m.textContent = errs.slice(-2).join(" · ").slice(0, 160); m.style.cssText = "max-width:80vw;color:#888;font:500 11px/1.4 monospace;text-align:center"; w.append(m); }
+    d.append(w);
+  }, 5000);
+})();</script>
 <script>(function(){var m=/[?&]go=(\w+)/.exec(location.search),g=m&&m[1];if(g==="vault"||g==="add")document.getElementById("directLoad").textContent=g==="vault"?"Opening your vault…":"Opening…";})();</script>
 <div class="start" id="start">
   <div class="grid" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
@@ -2386,7 +2400,8 @@ async function playOrTap() {   // iPhone in Low Power Mode won't start the camer
   const ok = await Promise.race([video.play().then(() => true, () => false), new Promise((r) => setTimeout(() => r(false), 1500))]);
   if (ok && !video.paused) return;
   await new Promise((res) => {
-    const b = document.createElement("button"); b.type = "button"; b.textContent = "Tap to start the camera";
+    const old = document.getElementById("directLoad"); if (old) old.remove();
+    const b = document.createElement("button"); b.type = "button"; b.id = "tapCam"; b.textContent = "Tap to start the camera";
     b.style.cssText = "position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9999;border:0;border-radius:99px;padding:16px 26px;background:#e80012;color:#fff;font:800 16px Poppins,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.4)";
     b.addEventListener("click", async () => { try { await video.play(); } catch (e) {} b.remove(); res(); }); document.body.append(b);
   });
