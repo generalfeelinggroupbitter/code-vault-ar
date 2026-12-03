@@ -307,6 +307,7 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .rhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 4px 0 8px; }
 .rtitle { font: 900 20px/1.2 Poppins, sans-serif; letter-spacing: -.01em; margin: 2px 0 8px; } .rhead .rtitle { margin: 0; }
 .featbtn { border: 0; border-radius: 99px; background: var(--soft); padding: 8px 12px; font: 700 12.5px Poppins, sans-serif; color: var(--ink); cursor: pointer; white-space: nowrap; }
+.room .scene { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .room .rfeat { position: absolute; left: 51.4%; top: 65.7%; width: 13%; aspect-ratio: .62; transform: translate(-50%, -50%); border-radius: 8px; background: #fff center / cover no-repeat; box-shadow: 0 0 0 3px #fff, 0 8px 18px rgba(0,0,0,.25); z-index: 0; pointer-events: none; }
 .shead { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; margin: 26px 0 12px; padding-top: 18px; border-top: 1px solid #ececee; }
 .shead h2 { font: 900 20px/1.2 Poppins, sans-serif; letter-spacing: -.01em; margin: 0; } .shead small { font: 600 12.5px Poppins, sans-serif; color: var(--muted); }
@@ -762,7 +763,7 @@ function houseTex() {   // a cosy top-down bedroom: bed, desk, TV, shelf of slab
     <rect width="360" height="78" fill="#f7efe4"/><rect y="0" width="360" height="10" fill="#e6d8c4"/><rect y="74" width="360" height="6" fill="#dccab1"/>
     <rect x="0" y="0" width="10" height="420" fill="#e6d8c4"/><rect x="350" y="0" width="10" height="420" fill="#e6d8c4"/>
     <rect x="146" y="16" width="68" height="46" rx="8" fill="#fff"/><rect x="151" y="21" width="58" height="36" rx="5" fill="#cdeaff"/><path d="M180 21v36M151 39h58" stroke="#fff" stroke-width="3"/><rect x="138" y="14" width="12" height="52" rx="5" fill="#ffd5da"/><rect x="210" y="14" width="12" height="52" rx="5" fill="#ffd5da"/>
-    <rect x="62" y="18" width="40" height="46" rx="8" fill="#111"/><circle cx="82" cy="41" r="12" fill="#e80012"/><path d="M82 33l2.6 5.4 6 .8-4.4 4.2 1 6-5.2-2.8-5.2 2.8 1-6-4.4-4.2 6-.8z" fill="#fff"/>
+    <rect x="58" y="10" width="48" height="62" rx="8" fill="#111"/>__POSTER__
     ${sh(250, 22, 90, 52, 8)}<rect x="250" y="22" width="90" height="52" rx="8" fill="#c9a77f"/><rect x="255" y="27" width="80" height="19" rx="4" fill="#b08d65"/><rect x="255" y="50" width="80" height="19" rx="4" fill="#b08d65"/>
     ${[0, 1, 2, 3, 4].map((i) => `<rect x="${259 + i * 15}" y="29" width="11" height="15" rx="2" fill="#fff"/><rect x="${260 + i * 15}" y="33" width="9" height="10" rx="1.5" fill="${["#ffd23f", "#5ec8ff", "#ff8fb1", "#7bd88f", "#9b8cff"][i]}"/>`).join("")}
     ${[0, 1, 2, 3].map((i) => `<rect x="${262 + i * 18}" y="52" width="13" height="15" rx="2" fill="#fff"/><rect x="${263 + i * 18}" y="56" width="11" height="10" rx="1.5" fill="${["#ff9f43", "#e80012", "#3fa9f5", "#45b562"][i]}"/>`).join("")}
@@ -774,12 +775,13 @@ function houseTex() {   // a cosy top-down bedroom: bed, desk, TV, shelf of slab
     ${sh(18, 262, 34, 86, 8)}<rect x="18" y="262" width="34" height="86" rx="8" fill="#c9a77f"/><rect x="24" y="270" width="22" height="70" rx="4" fill="#1c1c1e"/><rect x="27" y="274" width="16" height="62" rx="2" fill="#2f6bff" opacity=".5"/>
     <rect x="62" y="292" width="16" height="10" rx="5" fill="#e80012"/><rect x="62" y="310" width="16" height="10" rx="5" fill="#2f6bff"/>
     ${sh(110, 220, 150, 112, 40)}<rect x="110" y="220" width="150" height="112" rx="40" fill="#ffe3e6"/><rect x="122" y="232" width="126" height="88" rx="30" fill="none" stroke="#e80012" stroke-width="2" stroke-dasharray="5 7" opacity=".5"/>
-    <circle cx="185" cy="276" r="16" fill="#fff"/><path d="M185 266l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#e80012"/>
+    
     <circle cx="326" cy="236" r="18" fill="#c9a77f"/><circle cx="320" cy="230" r="11" fill="#45b562"/><circle cx="332" cy="238" r="10" fill="#6fd08a"/><circle cx="322" cy="243" r="8" fill="#3c9e55"/>
     <circle cx="34" cy="392" r="14" fill="#c9a77f"/><circle cx="30" cy="388" r="9" fill="#6fd08a"/><circle cx="39" cy="395" r="8" fill="#45b562"/>
     <rect x="150" y="384" width="60" height="36" rx="6" fill="#d8cbb8"/><path d="M150 396h60M150 408h60" stroke="#c4b59f" stroke-width="3"/>
     <rect x="292" y="360" width="50" height="40" rx="10" fill="#ff8fb1" opacity=".25"/><circle cx="317" cy="380" r="10" fill="#fff"/>`;
-  const out = { url: svgURL(body), c1: "#e80012" }; SCENE.set("house", out); return out;
+  const star = `<circle cx="82" cy="41" r="13" fill="#e80012"/><path d="M82 32l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4-5.7-3-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z" fill="#fff"/>`;
+  const out = { url: svgURL(body.replace("__POSTER__", star)), body, star, c1: "#e80012" }; SCENE.set("house", out); return out;
 }
 const gymFor = (key) => { let h = 0; for (const ch of String(key || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return GYMS[h % GYMS.length][0]; };
 const myGym = () => store.get("gym", "fire");
@@ -857,14 +859,16 @@ function renderHomeRoom(main, host) {   // Code Base home: your room (friends co
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), on = crew.filter((p) => isOnline(p.code));
   roomView(main, [meInRoom(), ...on], true, undefined, "house", ((MINE.find((x) => x.id === me.featureId) || {}).front) || me.pic || "");
   main.append(el("div", "rhint", on.length ? on.length + (on.length === 1 ? " friend" : " friends") + " online now" : crew.length ? "None of your crew are online right now. They'll pop in here when they open Code." : "Add friends in Crew. When they're online, they'll hang out here."));
-  const sh = el("div", "shead"), st = el("div"); st.append(el("h2", "", "Your bases"), el("small", "", "The clubs you're in. Tap one to hang out."));
-  const dv = el("button", "featbtn", "Discover"); dv.type = "button"; dv.addEventListener("click", () => go("base/discover")); sh.append(st, dv); main.append(sh); basesBody(main);
   const key = myCrew().filter(isOnline).join(","); onlineSub = [() => { if (route === "base" && myCrew().filter(isOnline).join(",") !== key) render(); }]; goOnline();
 }
 function roomView(main, people, canWalk, wallSlabs, gym, featured) {
   const isHouse = gym === "house", G = isHouse ? houseTex() : gymTex(gym || myGym()), room = el("div", "room gymroom" + (isHouse ? " house" : "")), floor = el("div", "rfloor");
   floor.style.backgroundImage = `url("${G.url}")`; room.append(floor); main.append(room);
-  if (isHouse && featured) { const f = el("div", "rfeat"); f.style.backgroundImage = `url("${featured}")`; floor.append(f); }
+  if (isHouse) {
+    const esc2 = (u) => String(u).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+    const pic = featured ? `<clipPath id="pf"><rect x="62" y="14" width="40" height="54" rx="4"/></clipPath><image href="${esc2(featured)}" x="62" y="14" width="40" height="54" preserveAspectRatio="xMidYMid slice" clip-path="url(#pf)"/>` : G.star;
+    floor.style.backgroundImage = "none"; floor.insertAdjacentHTML("afterbegin", `<svg class="scene" viewBox="0 0 360 420" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${G.body.replace("__POSTER__", pic)}</svg>`);
+  }
   const gid = gym || myGym(), gm = GYMS.find((g) => g[0] === gid);
   if (!isHouse && gm) {
     const badge = el("div", "rbadge", gm[1]); floor.append(badge);
