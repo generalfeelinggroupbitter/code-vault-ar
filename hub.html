@@ -635,9 +635,7 @@ function subTabs(main, cur) {
     "base/messages": "Your one-to-one chats with other collectors." };
   if (cur === "base") {   // the room: one short line, then what you can tap
     const d = el("div", "roomdesc");
-    const p1 = el("p", "tabdesc"); p1.innerHTML = "Your own space: <b>only you</b> can see it. Friends see your vault.";
-    const p2 = el("p", "tabdesc"); p2.innerHTML = "Things that wiggle open something. The <b>frame</b> shows your display, the <b>shelf</b> your vault, the <b>computer</b> your gallery and the <b>phone</b> your Instagram. Take a nap on the <b>bed</b> or play on the <b>console</b>. Swipe the room to change its style.";
-    d.append(p1, p2); main.append(d);
+    const p1 = el("p", "tabdesc"); p1.innerHTML = "This is your room. Things that <b>wiggle</b> open something."; d.append(p1); main.append(d);
   } else if (DESC[cur]) main.append(el("p", "tabdesc", DESC[cur]));
 }
 function keyBox(main, label) {
@@ -1081,7 +1079,7 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
       btn("🗂", "My vault", () => (location.href = "index.html?go=vault&back=base"));
       btn("📸", "My gallery", () => { card.hidden = true; openGallery(myProfile().code, true); });
       if (p.ig) btn("📷", "@" + igHandle(p.ig), () => window.open("https://instagram.com/" + encodeURIComponent(igHandle(p.ig)), "_blank", "noopener"));
-      btn("✉️", "Message me", () => go("base/messages"));
+      if ((p.dm || "allow") === "everyone") btn("✉️", "Message me", () => go("base/messages"));   // only when anyone can message you
       btn("✏️", "Edit profile", () => go("me"));
       card.append(acts); return;
     }
