@@ -7,7 +7,9 @@
   "DRAGON SELECTION"
  ],
  "not": [
-  "KOREAN"
+  "KOREAN",
+  "TEST PRINT",
+  "TEST PRINTS"
  ],
  "certs": {
   "69019774": "PSA 10",

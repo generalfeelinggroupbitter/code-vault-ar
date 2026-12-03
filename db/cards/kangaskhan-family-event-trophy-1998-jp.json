@@ -7,7 +7,10 @@
   "KANGASKHAN",
   "FAMILY EVENT TROPHY"
  ],
- "not": [],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
  "sales": [
   {
    "d": "2026-10-22",
@@ -76,6 +79,12 @@
    "v": "Heritage"
   },
   {
+   "d": "2025-07-25",
+   "g": "BGS 9",
+   "usd": 57600.0,
+   "v": "Fanatics Collect (Premier auction)"
+  },
+  {
    "d": "2025-07-06",
    "g": "CGC 10",
    "usd": 66500,
@@ -92,6 +101,18 @@
    "g": "PSA 9",
    "usd": 68321,
    "v": "Goldin"
+  },
+  {
+   "d": "2025-04-28",
+   "g": "PSA 6.5",
+   "usd": 38400.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-04-25",
+   "g": "CGC 10",
+   "usd": 84000.0,
+   "v": "Fanatics Collect (Premier auction)"
   },
   {
    "d": "2025-03-25",
@@ -112,10 +133,28 @@
    "v": "Fanatics Collect"
   },
   {
+   "d": "2024-09-20",
+   "g": "PSA 9",
+   "usd": 66000.0,
+   "v": "Fanatics Collect (Premier auction)"
+  },
+  {
    "d": "2024-06-21",
    "g": "PSA 8.5",
    "usd": 38400,
    "v": "Fanatics Collect"
+  },
+  {
+   "d": "2024-05-17",
+   "g": "CGC 8",
+   "usd": 38400.0,
+   "v": "Fanatics Collect (Premier auction)"
+  },
+  {
+   "d": "2024-04-19",
+   "g": "BGS 9",
+   "usd": 66000.0,
+   "v": "Fanatics Collect (Premier auction)"
   },
   {
    "d": "2024-04-14",
@@ -136,6 +175,12 @@
    "v": "Goldin"
   },
   {
+   "d": "2023-09-15",
+   "g": "PSA 10",
+   "usd": 144000.0,
+   "v": "Fanatics Collect (Premier auction)"
+  },
+  {
    "d": "2023-07-07",
    "g": "PSA 10",
    "usd": 175000,
@@ -152,6 +197,12 @@
    "g": "PSA 9",
    "usd": 66000,
    "v": "Heritage"
+  },
+  {
+   "d": "2021-08-09",
+   "g": "PSA 9",
+   "usd": 84782.61,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2021-02-15",

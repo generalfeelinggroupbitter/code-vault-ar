@@ -284,7 +284,10 @@
  ],
  "asOf": "2026-12-01",
  "why": "scan",
- "not": [],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
  "searched": [
   "Alt",
   "eBay",

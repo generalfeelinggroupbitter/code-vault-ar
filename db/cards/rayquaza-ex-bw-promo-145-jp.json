@@ -7,7 +7,10 @@
   "RAYQUAZA EX",
   "B & W PROMO"
  ],
- "not": [],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
  "sales": [
   {
    "d": "2026-11-22",
@@ -20,6 +23,12 @@
    "g": "PSA 4",
    "usd": 12250,
    "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 4",
+   "usd": 6900,
+   "v": "Fanatics Collect (auction; the second of two PSA 4 copies that sold for $6,900 that day)"
   },
   {
    "d": "2026-11-01",
@@ -70,6 +79,12 @@
    "v": "Card Ladder"
   },
   {
+   "d": "2026-06-17",
+   "g": "PSA 8.5",
+   "usd": 15010.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-06",
    "g": "PSA 4",
    "usd": 6200,
@@ -100,6 +115,12 @@
    "v": "eBay (auction, 28 bids)"
   },
   {
+   "d": "2025-02-03",
+   "g": "CGC 2.5",
+   "usd": 720.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2024-11-29",
    "g": "PSA 10",
    "usd": 9311,
@@ -110,6 +131,12 @@
    "g": "PSA 10",
    "usd": 11100,
    "v": "eBay (auction, 36 bids)"
+  },
+  {
+   "d": "2024-08-19",
+   "g": "PSA 9",
+   "usd": 3120.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2024-07",
@@ -130,16 +157,46 @@
    "v": "eBay (auction, 42 bids)"
   },
   {
+   "d": "2024-06-24",
+   "g": "PSA 9",
+   "usd": 4080.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-05-20",
+   "g": "PSA 10",
+   "usd": 12600.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-05-13",
+   "g": "PSA 10",
+   "usd": 11700.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2024-03-03",
    "g": "PSA 9",
    "usd": 3225,
    "v": "eBay (auction, 15 bids)"
   },
   {
+   "d": "2024-02-12",
+   "g": "CGC 2.5",
+   "usd": 576.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2024-02-02",
    "g": "PSA 7",
    "usd": 1799,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-04-10",
+   "g": "PSA 7",
+   "usd": 1950.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2022-09-23",

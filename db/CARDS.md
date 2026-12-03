@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-672 cards, 4385 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+673 cards, 4488 verified sales. Updated 2026-12-03. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1058,14 +1058,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Family Event Trophy Kangaskhan #115 Holo
 `kangaskhan-family-event-trophy-1998-jp` · checked 2026-12-03 · Alt, Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 3 sales, newest 2025-05-06 at $465,360
-- **PSA 9**: 8 sales, newest 2026-10-22 at $288,872
+- **PSA 10**: 4 sales, newest 2025-05-06 at $465,360
+- **PSA 9**: 10 sales, newest 2026-10-22 at $288,872
 - **PSA 8**: 4 sales, newest 2026-02-16 at $64,480
 - **PSA 7**: 4 sales, newest 2026-10-08 at $166,928
 - **PSA 5**: 1 sale, newest 2025-03-17 at $35,000
-- **CGC 10**: 1 sale, newest 2025-07-06 at $66,500
+- **CGC 10**: 2 sales, newest 2025-07-06 at $66,500
+- **CGC 8**: 1 sale, newest 2024-05-17 at $38,400
+- **BGS 9**: 2 sales, newest 2025-07-25 at $57,600
 - **BGS 7**: 1 sale, newest 2026-05-06 at $50,000
 - **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $640,507
+- **PSA 6.5**: 1 sale, newest 2025-04-28 at $38,400
 - **PSA 8.5**: 2 sales, newest 2025-10-24 at $60,000
 
 ## 1999 Pokémon Base Set 1st Edition Alakazam #1/102 Holo
@@ -1851,9 +1854,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-23 at $42
 
 ## 1999 Pokémon Japanese Secret Super Battle Promo No. 3 Trainer
-`no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-03 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay
+`no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-03 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics
 
-- **PSA 9**: 1 sale, newest 2026-03-09 at $201,300
+- **PSA 9**: 2 sales, newest 2026-03-09 at $201,300
+- **CGC 8**: 1 sale, newest 2025-12-19 at $23,400
+- **BGS 9**: 1 sale, newest 2025-02-21 at $45,600
 
 ## 1999 Pokémon Japanese Tropical Mega Battle Promo Tropical Wind
 `tropical-wind-1999-tropical-mega-battle-promo` · checked 2026-12-03 · eBay (3-year)
@@ -2788,11 +2793,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Neo Genesis 1st Edition Typhlosion #17/111 Holo, Black Dot Error
 `typhlosion-neo-genesis-1st-edition-black-dot-error-17` · checked 2026-12-03 · Alt, Fanatics, Goldin, eBay
 
-- **CGC 10**: 3 sales, newest 2026-11-22 at $8,201
+- **PSA 9**: 1 sale, newest 2026-06-18 at $7,500
+- **PSA 8**: 4 sales, newest 2026-05-26 at $1,900
+- **PSA 7**: 2 sales, newest 2026-07-03 at $1,000
+- **PSA 6**: 1 sale, newest 2026-07-27 at $1,000
+- **CGC 10**: 5 sales, newest 2026-11-22 at $8,201
 - **CGC 9.5**: 1 sale, newest 2026-11-22 at $4,588
-- **CGC 9**: 2 sales, newest 2026-11-08 at $3,720
-- **CGC 8.5**: 1 sale, newest 2026-10-16 at $5,100
-- **BGS 9.5**: 2 sales, newest 2025-08-11 at $3,600
+- **CGC 9**: 5 sales, newest 2026-11-08 at $3,720
+- **CGC 8.5**: 5 sales, newest 2026-10-16 at $5,100
+- **BGS 9.5**: 7 sales, newest 2026-08-28 at $54,000
+- **BGS 9**: 1 sale, newest 2026-03-04 at $1,600
+- **Raw**: 9 sales, newest 2026-06-27 at $285
+- **CGC 6**: 2 sales, newest 2026-10-01 at $1,050
+- **CGC 6.5**: 1 sale, newest 2026-02-14 at $455
 
 ## 2000 Pokémon Neo Genesis 1st Edition Typhlosion #18/111 Holo
 `typhlosion-neo-genesis-1st-edition-holo-18` · checked 2026-12-03 · Fanatics
@@ -4272,12 +4285,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese e-Card Promo Charizard #014/P Holo
 `charizard-e-card-promo-014-p-jp` · checked 2026-12-03 · Alt, Fanatics, Heritage, eBay
 
-- **PSA 10**: 10 sales, newest 2026-10-29 at $17,400
-- **PSA 9**: 3 sales, newest 2026-10-17 at $10,350
+- **PSA 10**: 31 sales, newest 2026-10-29 at $17,400
+- **PSA 9**: 15 sales, newest 2026-10-17 at $10,350
 - **PSA 8**: 4 sales, newest 2026-03-08 at $3,759
-- **PSA 7**: 1 sale, newest 2025-09-22 at $1,692
+- **PSA 7**: 2 sales, newest 2025-11-10 at $1,770
+- **PSA 5**: 1 sale, newest 2025-08-07 at $1,300
+- **PSA 3**: 1 sale, newest 2024-12-09 at $694
+- **PSA 2**: 1 sale, newest 2024-11-21 at $1,000
 - **CGC 10**: 1 sale, newest 2026-08-16 at $10,200
-- **BGS 9.5**: 1 sale, newest 2026-10-25 at $8,700
+- **CGC 8.5**: 1 sale, newest 2024-02-14 at $2,600
+- **BGS 9.5**: 3 sales, newest 2026-10-25 at $8,700
+- **Raw**: 5 sales, newest 2026-11-17 at $1,500
 
 ## 2002 Pokémon Legendary Collection Holo Dark Blastoise #4/110
 `dark-blastoise-legendary-collection-holo-4` · checked 2026-12-03 · Fanatics
@@ -5314,14 +5332,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2012 Pokémon Japanese Black & White Promo Rayquaza EX #145 Holo (Super Rare Card Set Get!)
 `rayquaza-ex-bw-promo-145-jp` · checked 2026-12-03 · Alt, Card Ladder, Fanatics, Heritage, PokeInvest, eBay (3-year)
 
-- **PSA 10**: 8 sales, newest 2026-10-29 at $159,049
-- **PSA 9**: 5 sales, newest 2026-09-26 at $39,999
-- **PSA 7**: 3 sales, newest 2026-08-30 at $11,400
+- **PSA 10**: 10 sales, newest 2026-10-29 at $159,049
+- **PSA 9**: 7 sales, newest 2026-09-26 at $39,999
+- **PSA 7**: 4 sales, newest 2026-08-30 at $11,400
 - **PSA 6**: 1 sale, newest 2024-07 at $900
-- **PSA 4**: 4 sales, newest 2026-11-06 at $12,250
+- **PSA 4**: 5 sales, newest 2026-11-06 at $12,250
 - **PSA 2**: 1 sale, newest 2026-02-28 at $3,000
 - **CGC 9**: 1 sale, newest 2024-07 at $2,650
 - **BGS 5**: 1 sale, newest 2026-11-22 at $6,300
+- **CGC 2.5**: 2 sales, newest 2025-02-03 at $720
+- **PSA 8.5**: 1 sale, newest 2026-06-17 at $15,010
 
 ## 2019 Pokémon Japanese Tag All Stars Mewtwo & Mew GX #222/173 Special Art
 `mewtwo-mew-gx-tag-all-stars-222-jp` · checked 2026-12-03 · eBay (3-year)
@@ -5439,5 +5459,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `venusaur-8-bit-holo-test-print-15` · checked 2026-12-03 · Goldin, Heritage, eBay
 
 - **CGC 5.5**: 1 sale, newest 2023-04-21 at $6,562
-- **CGC 7.5**: 1 sale, newest 2026-11-22 at $3,650
 - **CGC AU**: 1 sale, newest 2026-03-28 at $3,500
+
+## Venusaur 15/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
+`venusaur-disco-holo-test-print-15` · checked 2026-12-03 · Alt, eBay (3-year), Goldin
+
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 8**: 3 sales, newest 2026-04-28 at $8,999
+- Raw: *none found*
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $3,650

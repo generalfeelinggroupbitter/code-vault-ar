@@ -10,19 +10,6 @@
  "not": [],
  "sales": [
   {
-   "d": "2026-11-22",
-   "g": "CGC 7.5",
-   "usd": 3650,
-   "v": "eBay (auction, 41 bids)",
-   "url": "https://www.ebay.com/itm/137934678298"
-  },
-  {
-   "d": "2026-11-08",
-   "g": "Signed · CGC 9",
-   "usd": 23912,
-   "v": "Goldin (via Alt)"
-  },
-  {
    "d": "2026-03-28",
    "g": "CGC AU",
    "usd": 3500,
@@ -66,5 +53,6 @@
   "Goldin",
   "Heritage",
   "Fanatics"
- ]
+ ],
+ "note": "8-Bit holo test print. Two sales once filed here (CGC 7.5 $3,650 on 22 Nov 2026 and a signed CGC 9) were the Disco test print according to Alt's catalog and were moved to that card on 3 Dec 2026. The two Heritage sales could not be re-checked (Heritage hides prices without sign-in)."
 }

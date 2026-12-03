@@ -7,7 +7,9 @@
   "1998"
  ],
  "not": [
-  "SWAROVSKI"
+  "SWAROVSKI",
+  "TEST PRINT",
+  "TEST PRINTS"
  ],
  "certs": {
   "123773306": "PSA 7"

@@ -73,7 +73,10 @@
  ],
  "asOf": "2026-12-02",
  "why": "scan",
- "not": [],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
  "searched": [
   "eBay",
   "Goldin",

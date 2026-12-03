@@ -7,7 +7,10 @@
   "HOLO",
   "POP SERIES 5"
  ],
- "not": [],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
  "certs": {
   "125578969": "PSA 7"
  },

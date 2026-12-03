@@ -7,7 +7,10 @@
   "TYPHLOSION",
   "BLACK DOT"
  ],
- "not": [],
+ "not": [
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
  "sales": [
   {
    "d": "2026-11-22",
@@ -31,6 +34,12 @@
    "d": "2026-11-08",
    "g": "CGC 9",
    "usd": 3720,
+   "v": "Alt sold data"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "CGC 9",
+   "usd": 3701,
    "v": "Alt sold data"
   },
   {
@@ -64,10 +73,28 @@
    "v": "Alt sold data"
   },
   {
+   "d": "2026-10-04",
+   "g": "CGC 8.5",
+   "usd": 1392,
+   "v": "Alt sold data"
+  },
+  {
    "d": "2026-10-03",
    "g": "Std · CGC 10",
    "usd": 33500,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "CGC 6",
+   "usd": 1050,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "CGC 8.5",
+   "usd": 1750.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-08-31",
@@ -76,10 +103,148 @@
    "v": "Fanatics"
   },
   {
+   "d": "2026-08-28",
+   "g": "BGS 9.5",
+   "usd": 54000,
+   "v": "Fanatics Collect (Premier auction)"
+  },
+  {
+   "d": "2026-08-27",
+   "g": "CGC 10",
+   "usd": 20000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 6",
+   "usd": 999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-03",
+   "g": "PSA 7",
+   "usd": 999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "Raw",
+   "usd": 285.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 9",
+   "usd": 7500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-06",
+   "g": "Raw",
+   "usd": 495.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-26",
+   "g": "PSA 8",
+   "usd": 1900.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-26",
+   "g": "BGS 9.5",
+   "usd": 7250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 8",
+   "usd": 1247.0,
+   "v": "eBay (auction, 39 bids)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "BGS 9.5",
+   "usd": 4561.0,
+   "v": "eBay (auction, 38 bids)"
+  },
+  {
+   "d": "2026-03-11",
+   "g": "Raw",
+   "usd": 609.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-03-04",
    "g": "CGC 10",
    "usd": 7750,
    "v": "eBay"
+  },
+  {
+   "d": "2026-03-04",
+   "g": "BGS 9",
+   "usd": 1600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "Raw",
+   "usd": 650.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "CGC 9",
+   "usd": 1999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-14",
+   "g": "CGC 6.5",
+   "usd": 455.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "CGC 6",
+   "usd": 480,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 8",
+   "usd": 1200.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-12",
+   "g": "CGC 9",
+   "usd": 870,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-01-02",
+   "g": "PSA 7",
+   "usd": 625.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-17",
+   "g": "Raw",
+   "usd": 495.0,
+   "v": "eBay (auction, 40 bids)"
+  },
+  {
+   "d": "2025-11-23",
+   "g": "BGS 9.5",
+   "usd": 8051.0,
+   "v": "eBay (auction, 33 bids)"
+  },
+  {
+   "d": "2025-09-08",
+   "g": "CGC 10",
+   "usd": 2710.0,
+   "v": "eBay (auction, 39 bids)"
   },
   {
    "d": "2025-08-11",
@@ -92,6 +257,54 @@
    "g": "BGS 9.5",
    "usd": 2900,
    "v": "eBay"
+  },
+  {
+   "d": "2025-06-10",
+   "g": "CGC 8.5",
+   "usd": 615.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-01",
+   "g": "Raw",
+   "usd": 234.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-15",
+   "g": "Raw",
+   "usd": 365.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-16",
+   "g": "BGS 9.5",
+   "usd": 2250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-26",
+   "g": "Raw",
+   "usd": 360.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-13",
+   "g": "Raw",
+   "usd": 220.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-18",
+   "g": "CGC 8.5",
+   "usd": 310.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-24",
+   "g": "PSA 8",
+   "usd": 325.0,
+   "v": "eBay (auction, 32 bids)"
   }
  ],
  "sources": [
@@ -123,7 +336,8 @@
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "note": "Black Dot Error version. Sales of the standard 1st Edition card are kept as \"Std ·\" and never count."
 }

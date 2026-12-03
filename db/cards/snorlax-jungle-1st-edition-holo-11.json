@@ -26,7 +26,9 @@
   "LEGENDARY",
   "NO SYMBOL",
   "NO SET SYMBOL",
-  "ERROR"
+  "ERROR",
+  "TEST PRINT",
+  "TEST PRINTS"
  ],
  "certs": {},
  "sales": [
