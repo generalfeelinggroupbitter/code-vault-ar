@@ -635,7 +635,7 @@ function subTabs(main, cur) {
     "base/messages": "Your one-to-one chats with other collectors." };
   if (cur === "base") {   // the room: one short line, then what you can tap
     const d = el("div", "roomdesc");
-    const p1 = el("p", "tabdesc"); p1.innerHTML = "This is your room. Things that <b>wiggle</b> open something."; d.append(p1); main.append(d);
+    const p1 = el("p", "tabdesc"); p1.innerHTML = "This is your room. Things that <b>wiggle</b> open something, so click and explore."; d.append(p1); main.append(d);
   } else if (DESC[cur]) main.append(el("p", "tabdesc", DESC[cur]));
 }
 function keyBox(main, label) {
