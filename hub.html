@@ -311,6 +311,13 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .hud .hbtns { flex: 1 1 100%; gap: 9px; padding: 0 4px 4px 2px; } .hud .hbtn { flex: 1; min-width: 0; }
 .rpeek.px .rx { background: #1d1d48; color: #fff; }
 .dprev canvas { image-rendering: pixelated; }
+/* gym rooms */
+.room.gymroom { height: min(48svh, 400px); background: #111; box-shadow: 0 0 0 3px #000, 0 0 0 6px var(--edge, #5b5bff), 0 0 0 9px #000; }
+.room.gymroom .rfloor { top: 0; background-size: 100% 100%; background-repeat: no-repeat; }
+.gyms { display: flex; gap: 8px; overflow-x: auto; padding: 4px 4px 10px; margin: 0 -2px; scrollbar-width: none; } .gyms::-webkit-scrollbar { display: none; }
+.gym { flex: none; display: flex; align-items: center; gap: 5px; border: 0; background: #fff; padding: 6px 10px; cursor: pointer; box-shadow: 0 0 0 2px #111; font: 700 11.5px Poppins, sans-serif; }
+.gym span { font-size: 15px; line-height: 1; } .gym small { font: inherit; }
+.gym.on { background: #111; color: #fff; box-shadow: 0 0 0 2px #111, 3px 3px 0 2px #e80012; }
 .dprev { display: grid; place-items: center; padding: 10px 0 14px; background: radial-gradient(circle, #fff3f3, transparent 70%); }
 .drow { margin: 0 0 12px; } .drow > span { display: block; font: 700 10.5px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #9a9da3; margin-bottom: 6px; }
 .dopts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .dopts::-webkit-scrollbar { display: none; }
@@ -506,7 +513,7 @@ function baseRow(b, extra) {
 }
 function subTabs(main, cur) {
   const t = el("div", "subtabs");
-  [["base", "← Room"], ["base/bases", "Bases"], ["base/discover", "Discover"], ["base/crew", "Crew"], ["base/messages", "Messages"]].forEach(([r, label]) => {
+  [["base", "← Code Base"], ["base/bases", "Bases"], ["base/discover", "Discover"], ["base/crew", "Crew"], ["base/messages", "Messages"]].forEach(([r, label]) => {
     const b = el("button", "", label); b.type = "button"; b.setAttribute("aria-pressed", String(r === cur)); b.addEventListener("click", () => go(r));
     if (r === "base/bases" && totalUnread()) b.append(el("i", "dot")); t.append(b);
   });
@@ -540,8 +547,9 @@ function joinRow(b, after) {
   extra.addEventListener("click", (e) => { e.stopPropagation(); joinBase(b); after(); }); return baseRow(b, extra);
 }
 function renderMyBases(main) {
-  
-  subTabs(main, "base/bases");
+  subTabs(main, "base/bases"); basesBody(main);
+}
+function basesBody(main) {   // your bases (or picks for you), then Create / Enter a key
   const mine = allBases().filter(isMember);
   if (!mine.length) {
     const pk = pickedBases().slice(0, 3);
@@ -714,6 +722,40 @@ function spaceTextures() {
   const planet = pxTex(22, 22, (x) => { for (let j = 0; j < 22; j++) for (let i = 0; i < 22; i++) { const dx = i - 10.5, dy = j - 10.5, dd = dx * dx + dy * dy; if (dd > 81) continue; const l = (dx + dy) / 13; x.fillStyle = l < -.35 ? "#ff8ad8" : l < .25 ? (((j + (i >> 2)) % 6) < 2 ? "#b84dd6" : "#d16ae8") : "#6b2a9e"; x.fillRect(i, j, 1, 1); } x.fillStyle = "#ffd36b"; for (let i = 0; i < 22; i++) { const y = Math.round(11 + (i - 11) * .35); if ((i < 3 || i > 18)) x.fillRect(i, y, 1, 1); } });
   return (PXBG = { sky, tw, floor, planet });
 }
+/* Gym floors: pick an element for your room, drawn as an 8-bit battle arena */
+const GYMS = [
+  ["fire", "🔥", "Fire", ["#8a2a12", "#a3361a", "#3a0e06", "#ffb347", "#ff5a1f", "#ffd23f"], ["...#...", "..##...", "..###..", ".##+##.", ".#+++#.", ".#+++#.", "..###.."]],
+  ["water", "💧", "Water", ["#1b4f8f", "#1f5ea8", "#0b2347", "#9fe3ff", "#3fb6ff", "#e6f8ff"], ["...#...", "..###..", ".#####.", "##+####", "#+#####", ".#####.", "..###.."]],
+  ["grass", "🌿", "Grass", ["#2f6b2a", "#387d31", "#133011", "#c8f59a", "#5fcf3f", "#e9ffd0"], ["....###", "..####+", ".###+##", ".##+###", ".#+###.", "+####..", "+......"]],
+  ["electric", "⚡", "Electric", ["#7d6d10", "#948214", "#332b05", "#fff6a0", "#ffd23f", "#ffffff"], ["...###.", "..###..", ".###...", ".#####.", "...###.", "..###..", ".##...."]],
+  ["psychic", "🔮", "Psychic", ["#5a2a7a", "#6a3290", "#24103a", "#ffc2f2", "#ff6fd8", "#ffffff"], ["..###..", ".#+++#.", "#++#++#", "#+###+#", "#++#++#", ".#+++#.", "..###.."]],
+  ["ice", "❄️", "Ice", ["#5f97ba", "#6fa8cb", "#24435a", "#ffffff", "#e6fbff", "#9fe3ff"], ["#..#..#", ".#.#.#.", "..###..", "#######", "..###..", ".#.#.#.", "#..#..#"]],
+  ["rock", "🪨", "Rock", ["#6b5a3e", "#7a6848", "#2e2618", "#e8d7a8", "#b89a5e", "#e8d7a8"], ["..###..", ".##+##.", "##+####", "#####+#", "#+#####", ".#####.", "......."]],
+  ["dark", "🌙", "Dark", ["#2a2438", "#332c44", "#0e0b16", "#a99cd6", "#7b5cff", "#d9cfff"], ["..####.", ".###...", "###....", "###....", "###....", ".###...", "..####."]],
+];
+const GYMTEX = new Map();
+function gymTex(id) {
+  if (GYMTEX.has(id)) return GYMTEX.get(id);
+  const g = GYMS.find((x) => x[0] === id) || GYMS[0], [a, b, edge, line, c1, c2] = g[3], W = 96, H = 96;
+  const url = pxTex(W, H, (x) => {
+    for (let j = 0; j < H; j += 8) for (let i = 0; i < W; i += 8) { x.fillStyle = ((i + j) / 8) % 2 ? a : b; x.fillRect(i, j, 8, 8); x.fillStyle = "rgba(0,0,0,.18)"; x.fillRect(i, j + 7, 8, 1); }
+    x.fillStyle = edge; x.fillRect(0, 0, W, 4); x.fillRect(0, H - 4, W, 4); x.fillRect(0, 0, 4, H); x.fillRect(W - 4, 0, 4, H);
+    x.fillStyle = line; x.fillRect(10, 10, W - 20, 1); x.fillRect(10, H - 11, W - 20, 1); x.fillRect(10, 10, 1, H - 20); x.fillRect(W - 11, 10, 1, H - 20); x.fillRect(10, H / 2, W - 20, 1);
+    for (let t = 0; t < 360; t += 4) { const r = t * Math.PI / 180; x.fillRect(Math.round(W / 2 + Math.cos(r) * 16), Math.round(H / 2 + Math.sin(r) * 16), 1, 1); }
+    const em = g[4], s = 2, ox = W / 2 - 7, oy = H / 2 - 7;
+    em.forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = ch === "#" ? c1 : c2; x.fillRect(ox + i * s, oy + j * s, s, s); }));
+    [[14, 14], [W - 21, 14], [14, H - 21], [W - 21, H - 21]].forEach(([px, py]) => em.forEach((row, j) => [...row].forEach((ch, i) => { if (ch === ".") return; x.fillStyle = ch === "#" ? c1 : c2; x.globalAlpha = .55; x.fillRect(px + i, py + j, 1, 1); x.globalAlpha = 1; })));
+  });
+  const out = { url, edge, line, c1 }; GYMTEX.set(id, out); return out;
+}
+const gymFor = (key) => { let h = 0; for (const ch of String(key || "x")) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return GYMS[h % GYMS.length][0]; };
+const myGym = () => store.get("gym", "fire");
+function gymPicker(main, cur, after) {
+  const row = el("div", "gyms");
+  GYMS.forEach(([id, ic, label]) => { const b = el("button", "gym" + (id === cur ? " on" : "")); b.type = "button"; b.append(el("span", "", ic), el("small", "", label));
+    b.addEventListener("click", () => { store.set("gym", id); after(); }); row.append(b); });
+  main.append(row); const on = row.querySelector(".on"); if (on) setTimeout(() => on.scrollIntoView({ block: "nearest", inline: "center" }), 0);
+}
 function dressUp(after) {   // pick your look: hair, colours, face and a little extra
   const me = myProfile(), look = { ...lookFor({ ...me, code: me.code || "you" }) }, inn = $("sheetIn"); inn.textContent = "";
   const prev = el("div", "dprev"), draw = () => { prev.textContent = ""; prev.append(pixChar(look, 120)); }; draw();
@@ -740,46 +782,32 @@ function renderRoom(main, id) {   // a base's own room
   const t = el("div", "tx"); t.append(el("b", "", b.name), el("small", "", "Tap the floor to walk · tap someone to see their slabs")); head.append(back, tile(b, 40), t); main.append(head);
   const me = myProfile(), inBase = isMember(b);
   const people = [...new Set([...(b.members || []), ...(inBase && me.code ? [me.code] : [])])].map((c) => (c === me.code ? meInRoom() : INDEX.find((p) => p.code === c))).filter(Boolean);
-  roomView(main, people, !!inBase);
+  roomView(main, people, !!inBase, undefined, gymFor(b.id));
 }
-function renderHomeRoom(main, host) {   // Code Base is the room: walk around, dress up, visit friends
+function renderHomeRoom(main, host) {   // Code Base: your bases and clubs, with a gym room to walk around in
   const me = myProfile(), visiting = host && host !== me.code ? INDEX.find((p) => p.code === host) : null;
   const hud = el("div", "hud"), title = el("div", "htitle");
-  title.append(el("b", "", visiting ? "@" + visiting.code + "'s room" : "Your room"), el("small", "", visiting ? "Visiting" : "Tap the floor to walk · tap a friend"));
+  title.append(el("b", "", visiting ? "@" + visiting.code + "'s gym" : "Code Base"), el("small", "", visiting ? "Visiting · tap someone for their profile" : "Walk around · tap someone for their profile"));
   const btns = el("div", "hbtns"), hb = (ic, label, fn, dot) => { const b = el("button", "hbtn"); b.type = "button"; b.setAttribute("aria-label", label); b.append(el("span", "", ic), el("small", "", label)); if (dot) b.append(el("i", "dot")); b.addEventListener("click", fn); btns.append(b); };
   if (visiting) hb("🏠", "Home", () => go("base"));
   hb("👕", "Style", () => dressUp());
   if (!visiting) { hb("🏛", "Bases", () => go("base/bases"), totalUnread() > 0); hb("🔭", "Discover", () => go("base/discover")); hb("👥", "Crew", () => go("base/crew"), myRequests().length > 0); hb("✉️", "Chats", () => go("base/messages")); }
   hud.append(title, btns); main.append(hud);
-  if (visiting) {
-    const host2 = { ...visiting, host: true };
-    roomView(main, [host2, meInRoom()], true, canSee(visiting) ? visiting.thumbs || [] : null);
-    return;
-  }
+  if (visiting) { roomView(main, [{ ...visiting, host: true }, meInRoom()], true, undefined, gymFor(visiting.code)); return; }
+  gymPicker(main, myGym(), render);
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   const visitors = crew.length ? [] : INDEX.filter((p) => p.visibility === "public").slice(0, 3).map((p) => ({ ...p, visitor: true }));
-  roomView(main, [meInRoom(), ...crew, ...visitors], true, MINE.map((x) => x.front).filter(Boolean));
-  if (!crew.length) main.append(el("div", "rhint", "Your crew hangs out here. Until you add friends, a few public collectors are dropping by."));
+  roomView(main, [meInRoom(), ...crew, ...visitors], true, undefined, myGym());
+  main.append(el("div", "sec", "Your bases")); basesBody(main);
 }
-function roomView(main, people, canWalk, wallSlabs) {
-  const room = el("div", "room"), wall = el("div", "rwall"), floor = el("div", "rfloor"), T = spaceTextures();
-  const sky = el("div", "sky"), tw = el("div", "tw"), planet = el("img", "planet"), comet = el("div", "comet"); sky.style.backgroundImage = `url(${T.sky})`; tw.style.backgroundImage = `url(${T.tw})`; planet.src = T.planet; planet.alt = "";
-  floor.style.backgroundImage = `url(${T.floor})`; room.append(sky, tw, planet, comet, wall, floor); main.append(room);
-  const owner = people[0];
-  if (wallSlabs !== undefined) {   // someone's own room: their slabs on the wall
-    if (wallSlabs === null) wall.append(el("div", "wlock", "🔒 Private vault"));
-    else if (!wallSlabs.length) wall.append(el("div", "wlock", owner.self ? "Add slabs and they'll show up here" : "No slabs on display yet"));
-    wallSlabs.slice(0, 4).forEach((u) => { const c = el("button", "rcase"); c.type = "button"; const im = el("img"); im.src = u; im.alt = ""; c.append(im); c.addEventListener("click", (e) => { e.stopPropagation(); peek(owner); }); wall.append(c); });
-  } else people.slice(0, 4).forEach((p) => {
-    const c = el("button", "rcase"); c.type = "button"; const th = (p.thumbs || [])[0];
-    if (th && (p.self || canSee(p))) { const im = el("img"); im.src = th; im.alt = ""; c.append(im); } else c.append(el("span", "lock", "🔒"));
-    c.append(el("small", "", "@" + p.code)); c.addEventListener("click", (e) => { e.stopPropagation(); peek(p); }); wall.append(c);
-  });
+function roomView(main, people, canWalk, wallSlabs, gym) {
+  const G = gymTex(gym || myGym()), room = el("div", "room gymroom"), floor = el("div", "rfloor");
+  room.style.setProperty("--edge", G.c1); floor.style.backgroundImage = `url(${G.url})`; room.append(floor); main.append(room);
   // avatars
   const spots = new Map(), place = (a, x, y) => { a.style.left = x + "%"; a.style.top = y + "%"; spots.set(a, [x, y]); };
   const avs = people.map((p, i) => {
     const a = el("button", "ravatar" + (p.self ? " me" : "")); a.type = "button"; const face = pixChar(lookFor(p), 66); a.append(face, el("span", "rname", p.self ? "You" : "@" + p.code)); if (p.visitor) a.classList.add("visitor");
-    a.addEventListener("click", (e) => { e.stopPropagation(); if (!p.self) { walkTo(meAv, ...nearby(a)); setTimeout(() => peek(p), 650); } });
+    a.addEventListener("click", (e) => { e.stopPropagation(); if (p.self) { dressUp(); return; } walkTo(meAv, ...nearby(a)); setTimeout(() => go("@" + p.code), 700); });
     const n = people.length, col = i % 3, rowN = Math.floor(i / 3); place(a, 18 + col * 32 + (rowN % 2) * 14, 28 + rowN * 26 + (col % 2) * 8); floor.append(a); return { a, p };
   });
   const meAv = (avs.find((x) => x.p.self) || {}).a;
