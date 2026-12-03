@@ -47,6 +47,12 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-04-30",
+   "g": "PSA 8",
+   "usd": 1250,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-04-12",
    "g": "PSA 9",
    "usd": 3550,
@@ -63,6 +69,18 @@
    "g": "PSA 8",
    "usd": 508.33,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-27",
+   "g": "CGC 10",
+   "usd": 2625,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-09-23",
+   "g": "BGS 9.5",
+   "usd": 4320,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [
@@ -78,13 +96,15 @@
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

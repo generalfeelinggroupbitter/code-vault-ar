@@ -83,6 +83,18 @@
    "g": "CGC 6",
    "usd": 40,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "CGC Pristine 10",
+   "usd": 192,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2021-11-23",
+   "g": "PSA 10",
+   "usd": 192,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [
@@ -97,13 +109,15 @@
  "note": "Rarity Symbol version. The No Rarity Symbol first print is a different card that sells for many times more.",
  "sources": [
   "Alt",
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

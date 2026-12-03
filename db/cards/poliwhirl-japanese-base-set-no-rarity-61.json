@@ -1,0 +1,47 @@
+{
+ "id": "poliwhirl-japanese-base-set-no-rarity-61",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Poliwhirl #061",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "POLIWHIRL",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-28",
+   "g": "PSA 10",
+   "usd": 1375,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Heritage"
+ ],
+ "searched": [
+  "Heritage"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}

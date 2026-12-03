@@ -71,6 +71,18 @@
    "g": "PSA 10",
    "usd": 1950,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-08-14",
+   "g": "PSA 10",
+   "usd": 219,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "PSA 10",
+   "usd": 252,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [
@@ -85,13 +97,15 @@
  "note": "Rarity Symbol version. The No Rarity Symbol first print is a different card that sells for many times more.",
  "sources": [
   "Alt",
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

@@ -151,6 +151,24 @@
    "v": "Fanatics Collect (buy now)"
   },
   {
+   "d": "2026-09-03",
+   "g": "CGC 10",
+   "usd": 906.25,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 9",
+   "usd": 437.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "CGC 9",
+   "usd": 312.5,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-08-07",
    "g": "PSA 10",
    "usd": 3849.99,
@@ -163,6 +181,18 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-05-14",
+   "g": "CGC 10",
+   "usd": 875,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "Signed · PSA 8",
+   "usd": 6000,
+   "v": "Heritage (auction, signed by Mitsuhiro Arita, auto 10)"
+  },
+  {
    "d": "2025-10-22",
    "g": "PSA 10",
    "usd": 1612,
@@ -173,6 +203,12 @@
    "g": "PSA 9",
    "usd": 262.49,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-30",
+   "g": "CGC 9",
+   "usd": 109,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2025-01-20",
@@ -203,6 +239,30 @@
    "g": "PSA 9",
    "usd": 295.25,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-24",
+   "g": "PSA 10",
+   "usd": 632.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-01-24",
+   "g": "PSA 7",
+   "usd": 58,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-10-11",
+   "g": "CGC 9",
+   "usd": 199,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-10-11",
+   "g": "CGC 8.5",
+   "usd": 73,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [
@@ -214,13 +274,15 @@
  "sources": [
   "Alt",
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

@@ -71,6 +71,18 @@
    "v": "eBay (auction, 21 bids)"
   },
   {
+   "d": "2026-04-30",
+   "g": "Signed · PSA 6",
+   "usd": 10000,
+   "v": "Heritage (auction, signed and sketched by Mitsuhiro Arita, auto 10)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "Signed · PSA Authentic",
+   "usd": 32500,
+   "v": "Heritage (auction, signed and sketched by Mitsuhiro Arita, auto 10)"
+  },
+  {
    "d": "2026-01-23",
    "g": "PSA 1",
    "usd": 1500,
@@ -89,6 +101,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-09-20",
+   "g": "BGS 8",
+   "usd": 6000,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2025-08-02",
    "g": "PSA 7",
    "usd": 6100,
@@ -99,6 +117,60 @@
    "g": "PSA 1",
    "usd": 1300,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-22",
+   "g": "PSA 9",
+   "usd": 33750,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-12-17",
+   "g": "PSA 10",
+   "usd": 300000,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-09-23",
+   "g": "CGC 10",
+   "usd": 57500,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-07-07",
+   "g": "CGC 9.5",
+   "usd": 93750,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-07-07",
+   "g": "Signed · PSA 9",
+   "usd": 22500,
+   "v": "Heritage (auction, Arita autograph on slab)"
+  },
+  {
+   "d": "2022-09-23",
+   "g": "PSA 10",
+   "usd": 264000,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-09-23",
+   "g": "BGS 8.5",
+   "usd": 10200,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-09-23",
+   "g": "PSA 7",
+   "usd": 4200,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-03-04",
+   "g": "CGC 6.5",
+   "usd": 3720,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [
@@ -113,13 +185,15 @@
  "sources": [
   "Alt",
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

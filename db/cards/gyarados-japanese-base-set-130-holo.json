@@ -107,6 +107,12 @@
    "g": "PSA 10",
    "usd": 2649.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-08",
+   "g": "Signed · PSA Authentic",
+   "usd": 1437.5,
+   "v": "Heritage (auction, signed and sketched by Mitsuhiro Arita, auto 9)"
   }
  ],
  "noSales": [
@@ -122,13 +128,15 @@
  "note": "Rarity Symbol version. The No Rarity Symbol first print is a different card that sells for many times more.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

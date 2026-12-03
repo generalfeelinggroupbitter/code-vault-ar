@@ -341,6 +341,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-06-24",
+   "g": "CGC 10",
+   "usd": 400,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-06-20",
    "g": "PSA 10",
    "usd": 1750,
@@ -729,12 +735,6 @@
    "g": "PSA 10",
    "usd": 81.6,
    "v": "Fanatics (auction)"
-  },
-  {
-   "d": "2023-11-13",
-   "g": "PSA 9",
-   "usd": 37.2,
-   "v": "Fanatics (auction)"
   }
  ],
  "noSales": [],
@@ -742,7 +742,8 @@
  "sources": [
   "Alt",
   "eBay (3-year)",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "scan",
@@ -751,6 +752,7 @@
   "Alt",
   "eBay",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "Heritage"
  ]
 }

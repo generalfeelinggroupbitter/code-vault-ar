@@ -83,6 +83,30 @@
    "g": "PSA 10",
    "usd": 299.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-14",
+   "g": "PSA 10",
+   "usd": 154,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-02-28",
+   "g": "PSA 10",
+   "usd": 194,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-10-18",
+   "g": "CGC 10",
+   "usd": 189,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [
@@ -99,13 +123,15 @@
  "sources": [
   "Alt",
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

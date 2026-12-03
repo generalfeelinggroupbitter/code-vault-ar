@@ -124,6 +124,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2023-12-17",
+   "g": "PSA Authentic Altered",
+   "usd": 137500,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2023-11-19",
    "g": "BGS 9",
    "usd": 274500,
@@ -170,6 +176,12 @@
    "g": "PSA 7",
    "usd": 720000,
    "v": "Goldin"
+  },
+  {
+   "d": "2016-11-19",
+   "g": "PSA 9",
+   "usd": 54970,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -221,6 +233,7 @@
   "Alt",
   "Goldin",
   "Fanatics",
-  "eBay"
+  "eBay",
+  "Heritage"
  ]
 }

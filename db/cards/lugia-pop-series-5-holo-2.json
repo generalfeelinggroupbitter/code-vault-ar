@@ -112,6 +112,12 @@
    "v": "Alt sold data"
   },
   {
+   "d": "2026-09-24",
+   "g": "Signed · PSA Authentic",
+   "usd": 812.5,
+   "v": "Heritage (auction, signed by Mitsuhiro Arita)"
+  },
+  {
    "d": "2026-09-22",
    "g": "PSA 9",
    "usd": 7800,
@@ -152,6 +158,12 @@
    "g": "PSA 9",
    "usd": 3500,
    "v": "eBay"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "Signed · PSA Authentic",
+   "usd": 875,
+   "v": "Heritage (auction, signed by Mitsuhiro Arita)"
   },
   {
    "d": "2026-03-23",
@@ -229,7 +241,8 @@
   "Alt",
   "eBay (3-year)",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-02",
  "why": "scan",
@@ -237,6 +250,7 @@
   "Alt",
   "eBay",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "Heritage"
  ]
 }

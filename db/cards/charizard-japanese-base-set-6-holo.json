@@ -193,6 +193,12 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-04",
+   "g": "PSA 4",
+   "usd": 312.5,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-11-02",
    "g": "CGC 10",
    "usd": 5400,
@@ -217,10 +223,52 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-10-21",
+   "g": "PSA 1",
+   "usd": 362.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 5",
+   "usd": 400,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 2",
+   "usd": 750,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "Signed · PSA Authentic",
+   "usd": 4000,
+   "v": "Heritage (auction, signed and sketched by Mitsuhiro Arita, auto 10)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 3",
+   "usd": 325,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 9",
+   "usd": 3000,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-07-26",
    "g": "PSA 8",
    "usd": 1549.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "PSA 9",
+   "usd": 3250,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2026-06-13",
@@ -233,6 +281,24 @@
    "g": "PSA 10",
    "usd": 25376,
    "v": "Goldin (auction, 64 bids)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "CGC 10",
+   "usd": 5000,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "CGC 8.5",
+   "usd": 1031.25,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "CGC 6.5",
+   "usd": 512.5,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2026-04-13",
@@ -253,10 +319,28 @@
    "v": "Goldin (auction, 39 bids)"
   },
   {
+   "d": "2026-03-04",
+   "g": "CGC 8.5",
+   "usd": 525,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-02-18",
+   "g": "CGC 5",
+   "usd": 687.5,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-02-16",
    "g": "PSA 9",
    "usd": 5270,
    "v": "Goldin (auction, 46 bids)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 10",
+   "usd": 8125,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2025-10-13",
@@ -271,10 +355,22 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-08-08",
+   "g": "Signed · PSA Authentic",
+   "usd": 1250,
+   "v": "Heritage (auction, signed by Mitsuhiro Arita, auto 9)"
+  },
+  {
    "d": "2025-08-01",
    "g": "PSA 5",
    "usd": 214.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-25",
+   "g": "CGC 5.5",
+   "usd": 124,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2025-05-15",
@@ -319,10 +415,22 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-09-25",
+   "g": "CGC 8.5",
+   "usd": 400,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2024-07-24",
    "g": "PSA 7",
    "usd": 239,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-26",
+   "g": "CGC 8.5",
+   "usd": 450,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2024-06-01",
@@ -337,10 +445,22 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-05-18",
+   "g": "PSA 10",
+   "usd": 3625,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2024-05-10",
    "g": "PSA 6",
    "usd": 237.49,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-01",
+   "g": "PSA 8",
+   "usd": 312.5,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2024-04-20",
@@ -349,16 +469,148 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-03-13",
+   "g": "PSA 6",
+   "usd": 189,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-02-17",
+   "g": "CGC Perfect 10",
+   "usd": 8125,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2023-12-23",
    "g": "PSA 10",
    "usd": 3599,
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2023-12-17",
+   "g": "Signed · CGC Pristine 10",
+   "usd": 5500,
+   "v": "Heritage (auction, signed and sketched by Mitsuhiro Arita)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "CGC 10",
+   "usd": 2520,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-11-29",
+   "g": "CGC 9",
+   "usd": 750,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-11-08",
+   "g": "PSA 7",
+   "usd": 199,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-10-25",
+   "g": "CGC 9",
+   "usd": 512.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-10-11",
+   "g": "PSA 9",
+   "usd": 781.25,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-09-27",
+   "g": "CGC 8",
+   "usd": 375,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-07-12",
+   "g": "CGC 8.5",
+   "usd": 300,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-05-17",
+   "g": "PSA 7",
+   "usd": 378.75,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-04-21",
+   "g": "Signed · PSA 7",
+   "usd": 1375,
+   "v": "Heritage (auction, signed by Mitsuhiro Arita, auto 10)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "PSA 10",
+   "usd": 3480,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-10-26",
+   "g": "PSA 9",
+   "usd": 600,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-09-23",
+   "g": "PSA 10",
+   "usd": 5400,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-15",
+   "g": "CGC 8.5",
+   "usd": 276,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2022-03-16",
    "g": "PSA 8",
    "usd": 342,
    "v": "Goldin (auction, 7 bids)"
+  },
+  {
+   "d": "2021-11-23",
+   "g": "PSA 6",
+   "usd": 109,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2021-09-21",
+   "g": "CGC 6",
+   "usd": 109,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2021-09-07",
+   "g": "CGC 9",
+   "usd": 780,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2021-08-17",
+   "g": "PSA 9",
+   "usd": 870,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2021-07-24",
+   "g": "PSA 10",
+   "usd": 2520,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2021-07-24",
+   "g": "PSA 9",
+   "usd": 660,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -367,14 +619,19 @@
   "Alt",
   "Fanatics Collect",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
- "why": "set"
+ "why": "set",
+ "flags": [
+  "PSA 2 sells above PSA 3 ($481 vs $318): check those sales are this card and grade"
+ ]
 }

@@ -71,6 +71,12 @@
    "v": "eBay (auction, 19 bids)"
   },
   {
+   "d": "2026-04-30",
+   "g": "PSA 8",
+   "usd": 656.25,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-03-02",
    "g": "PSA 9",
    "usd": 4200,
@@ -89,13 +95,15 @@
  "note": "No Rarity Symbol version (the first print). The later print with the rarity symbol is a different, cheaper card.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-03",
  "why": "set"

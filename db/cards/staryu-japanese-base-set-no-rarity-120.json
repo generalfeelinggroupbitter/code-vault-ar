@@ -1,0 +1,47 @@
+{
+ "id": "staryu-japanese-base-set-no-rarity-120",
+ "name": "1996 Pokémon Japanese Base Set No Rarity Symbol Staryu #120",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "STARYU",
+  "JAPANESE",
+  "NO RARITY"
+ ],
+ "not": [
+  "CARDDASS",
+  "TOPSUN",
+  "VENDING",
+  "BANDAI",
+  "BETA",
+  "PLAYTEST",
+  "TEST",
+  "SIGNED",
+  "AUTO",
+  "QUICK",
+  "STARTER",
+  "CD PROMO",
+  "EXPANSION SHEET",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2023-08-09",
+   "g": "PSA 9",
+   "usd": 115,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Heritage"
+ ],
+ "searched": [
+  "Heritage"
+ ],
+ "asOf": "2026-12-03",
+ "why": "set"
+}
