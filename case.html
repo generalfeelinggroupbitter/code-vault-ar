@@ -763,7 +763,7 @@ body.noinfo #info { display: none !important; }
 
 .brand h1, :root[data-scene="white"] .brand h1, :root[data-scene="black"] .brand h1 { font: 900 46px/1 "Poppins", sans-serif !important; letter-spacing: -.045em !important; color: #e80012 !important; -webkit-text-fill-color: #e80012 !important; background: none !important; filter: none !important; text-shadow: none !important; }
 .holdtop { box-shadow: 0 2px 6px rgba(232,0,18,.25) !important; }
-body.visiting .brand h1 { font-size: 24px !important; letter-spacing: -.02em !important; max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.3 !important; }   /* a friend's vault: their @name fits beside the back arrow */
+:root[data-scene] body.visiting .brand h1, :root body.visiting .brand h1 { font-size: 24px !important; letter-spacing: -.02em !important; max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.3 !important; }   /* a friend's vault: their @name fits beside the back arrow */
 html, body { height: 100% !important; } html { overflow: hidden; }
 :root { --topdrop: 26px; }   /* owner's pick: the whole top sits a little lower, clear of the hazy strip under the island */
 .top { padding-top: calc(env(safe-area-inset-top, 0px) + var(--topdrop)) !important; height: calc(56px + env(safe-area-inset-top, 0px) + var(--topdrop)) !important; }
@@ -3373,7 +3373,17 @@ async function dbSync() {
   try {
     const idx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(), by = {};
     (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
-    await Promise.all(Object.keys(CV_INFO).map(async (cert) => { const c = by[cert]; if (!c) return;
+    const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
+    const has = (t, w) => { const q = norm(w).trim(); return !!q && t.includes(" " + q + " "); };
+    const byName = (name) => { const t = norm(name); let hit = null, sc = -1;   // no cert on file: match the card by the words on its label, like a scan does
+      for (const c of idx.cards || []) if (c.m && c.m.length && c.m.every((w) => has(t, w)) && !(c.x || []).some((w) => has(t, w))) { const v = c.m.reduce((a, w) => a + norm(w).trim().length, 0); if (v > sc) { sc = v; hit = c; } }
+      return hit; };
+    const nameOf = {}; (typeof userSlabs !== "undefined" ? userSlabs : []).forEach((x) => { if (x.cert) nameOf[x.cert] = [x.name, ...(x.label || [])].join(" "); });
+    await Promise.all(Object.keys(CV_INFO).map(async (cert) => { const c = by[cert] || byName(nameOf[cert]);
+      if (!c) {   // a friend's slab we haven't researched yet: send it to the Miner's queue so its comps arrive after the next run
+        if (window.__visitor && nameOf[cert] && !(CV_INFO[cert] || {}).queued) { CV_INFO[cert].queued = 1; const d = CV_INFO[cert];
+          fetch("https://codevault-scans.generalfeelinggroup.workers.dev/scan", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key: "cert:" + cert, name: nameOf[cert].slice(0, 160), grader: d.grader, grade: d.grade, cert, from: "friend" }) }).catch(() => {}); }
+        return; }
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json(), d = CV_INFO[cert];
         if (j.sales && j.sales.length) d.sales = j.sales.filter((x) => !/listing|asking/i.test(x.v || ""));   // sold prices only, never listings if (j.pop && j.pop.length) d.pop = j.pop; if (j.story && j.story.length) d.story = j.story; if (j.live) { d.live = j.live; d.liveAsOf = j.liveAsOf; }
         d.source = (j.sources || []).join(" · ") || d.source; d.asOf = j.asOf; delete d.market;
