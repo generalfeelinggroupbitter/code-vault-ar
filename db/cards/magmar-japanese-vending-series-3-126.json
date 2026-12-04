@@ -1,11 +1,11 @@
 {
- "id": "moltres-japanese-vending-146",
- "name": "1998 Pokémon Japanese Vending Moltres #146",
+ "id": "magmar-japanese-vending-series-3-126",
+ "name": "1998 Pokémon Japanese Vending Series 3 Magmar #126",
  "game": "pokemon",
  "lang": "jp",
  "nonHolo": true,
  "match": [
-  "MOLTRES",
+  "MAGMAR",
   "VENDING"
  ],
  "not": [
@@ -24,16 +24,16 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-09-27",
+   "d": "2026-11-16",
    "g": "PSA 10",
-   "usd": 6585.26,
-   "v": "eBay (auction)"
+   "usd": 600,
+   "v": "Fanatics (auction)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here.",
  "sources": [
-  "eBay (3-year)"
+  "Fanatics"
  ],
  "searched": [
   "Alt",

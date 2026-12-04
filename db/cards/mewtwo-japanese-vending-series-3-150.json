@@ -25,6 +25,30 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-23",
+   "g": "CGC 6.5",
+   "usd": 110,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 2760,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 9",
+   "usd": 499,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 552,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-10-06",
    "g": "PSA 10",
    "usd": 4750,
@@ -64,6 +88,7 @@
  "noSales": [],
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Mewtwo also appears in Vending Series 1 (Nishida art); that card is kept separately.",
  "sources": [
+  "Fanatics",
   "eBay (3-year)"
  ],
  "searched": [

@@ -39,9 +39,81 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-14",
+   "g": "PSA 9",
+   "usd": 1200,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 1019,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 1075,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 1046,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 1200,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 1227,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 1125,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-10-12",
    "g": "PSA 10",
    "usd": 10000,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 9",
+   "usd": 1180,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 1225,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 1350,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 1215,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 9",
+   "usd": 1060,
    "v": "eBay (buy now)"
   },
   {
@@ -57,9 +129,21 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-09-13",
+   "g": "PSA 9",
+   "usd": 1050,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-09-05",
    "g": "PSA 10",
    "usd": 7500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "PSA 9",
+   "usd": 1000,
    "v": "eBay (buy now)"
   },
   {
@@ -118,7 +202,7 @@
   }
  ],
  "noSales": [],
- "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Mewtwo also appears in Vending Series 3 with different art; that card is kept separately.",
+ "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Mewtwo also appears in Vending Series 3 (Nishihara art); that card is kept separately.",
  "sources": [
   "Fanatics",
   "eBay (3-year)"

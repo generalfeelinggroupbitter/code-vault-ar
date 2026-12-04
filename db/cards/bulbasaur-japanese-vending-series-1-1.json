@@ -46,6 +46,30 @@
    "g": "PSA 10",
    "usd": 5500,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 9",
+   "usd": 1100,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 3400,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 3600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 3300,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
