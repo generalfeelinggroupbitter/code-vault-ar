@@ -1,0 +1,33 @@
+{
+ "id": "hitmonchan-japanese-topsun-green-back-107",
+ "name": "1995 Pokémon Japanese Topsun Green Back Hitmonchan #107",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "HITMONCHAN",
+  "TOPSUN",
+  "GREEN BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "BLUE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2024-02-26",
+   "g": "PSA 10",
+   "usd": 199.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

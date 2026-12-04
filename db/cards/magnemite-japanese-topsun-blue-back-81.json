@@ -1,0 +1,33 @@
+{
+ "id": "magnemite-japanese-topsun-blue-back-81",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Magnemite #81",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MAGNEMITE",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2024-02-26",
+   "g": "PSA 10",
+   "usd": 239.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

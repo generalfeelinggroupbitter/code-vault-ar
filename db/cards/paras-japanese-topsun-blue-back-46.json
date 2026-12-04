@@ -1,0 +1,33 @@
+{
+ "id": "paras-japanese-topsun-blue-back-46",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Paras #46",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PARAS",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2024-05-30",
+   "g": "PSA 10",
+   "usd": 331.38,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

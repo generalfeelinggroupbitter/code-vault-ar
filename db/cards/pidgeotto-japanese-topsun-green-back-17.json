@@ -1,0 +1,33 @@
+{
+ "id": "pidgeotto-japanese-topsun-green-back-17",
+ "name": "1995 Pokémon Japanese Topsun Green Back Pidgeotto #17",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PIDGEOTTO",
+  "TOPSUN",
+  "GREEN BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "BLUE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2026-05-12",
+   "g": "PSA 10",
+   "usd": 307.94,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

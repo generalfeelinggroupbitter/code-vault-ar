@@ -1,0 +1,33 @@
+{
+ "id": "kangaskhan-japanese-topsun-green-back-115",
+ "name": "1995 Pokémon Japanese Topsun Green Back Kangaskhan #115",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "KANGASKHAN",
+  "TOPSUN",
+  "GREEN BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "BLUE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2024-01-21",
+   "g": "PSA 10",
+   "usd": 115.5,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

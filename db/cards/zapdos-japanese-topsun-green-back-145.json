@@ -1,0 +1,33 @@
+{
+ "id": "zapdos-japanese-topsun-green-back-145",
+ "name": "1995 Pokémon Japanese Topsun Green Back Zapdos #145",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ZAPDOS",
+  "TOPSUN",
+  "GREEN BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "BLUE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2026-03-01",
+   "g": "PSA 10",
+   "usd": 430.33,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

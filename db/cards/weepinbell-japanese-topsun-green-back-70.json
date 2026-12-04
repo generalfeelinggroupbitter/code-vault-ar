@@ -1,0 +1,33 @@
+{
+ "id": "weepinbell-japanese-topsun-green-back-70",
+ "name": "1995 Pokémon Japanese Topsun Green Back Weepinbell #70",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "WEEPINBELL",
+  "TOPSUN",
+  "GREEN BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "BLUE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2024-05-29",
+   "g": "PSA 10",
+   "usd": 249.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

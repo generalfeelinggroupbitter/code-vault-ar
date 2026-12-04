@@ -1,0 +1,33 @@
+{
+ "id": "poliwrath-japanese-topsun-blue-back-62",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Poliwrath #62",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "POLIWRATH",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2025-10-13",
+   "g": "PSA 10",
+   "usd": 425.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "kabuto-japanese-topsun-blue-back-140",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Kabuto #140",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "KABUTO",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2025-10-01",
+   "g": "PSA 10",
+   "usd": 3000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-02-11",
+   "g": "PSA 10",
+   "usd": 127.5,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

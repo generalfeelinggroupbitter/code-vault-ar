@@ -1,0 +1,33 @@
+{
+ "id": "exeggcute-japanese-topsun-blue-back-102",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Exeggcute #102",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "EXEGGCUTE",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2025-09-07",
+   "g": "PSA 10",
+   "usd": 379.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}
