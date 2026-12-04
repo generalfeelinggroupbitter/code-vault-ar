@@ -74,7 +74,7 @@
   }
  ],
  "noSales": [],
- "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices.",
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
  "sources": [
   "Alt",
   "Fanatics"
@@ -101,5 +101,51 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   63
+  ],
+  [
+   "PSA 9",
+   510
+  ],
+  [
+   "PSA 8",
+   523
+  ],
+  [
+   "PSA 7",
+   377
+  ],
+  [
+   "PSA 6",
+   344
+  ],
+  [
+   "PSA 5",
+   280
+  ],
+  [
+   "PSA 4",
+   144
+  ],
+  [
+   "PSA 3",
+   52
+  ],
+  [
+   "PSA 2",
+   14
+  ],
+  [
+   "PSA 1",
+   37
+  ],
+  [
+   "PSA Authentic",
+   6
+  ]
+ ]
 }

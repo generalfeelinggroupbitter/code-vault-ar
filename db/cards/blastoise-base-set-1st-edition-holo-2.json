@@ -152,7 +152,7 @@
   }
  ],
  "noSales": [],
- "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts as shown on the Alt item page, 3 Dec 2026 (grades 8 and up).",
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
  "sources": [
   "Alt",
   "Fanatics"
@@ -174,12 +174,40 @@
    719
   ],
   [
-   "PSA 8.5",
-   44
+   "PSA 8",
+   660
   ],
   [
-   "PSA 8",
-   659
+   "PSA 7",
+   547
+  ],
+  [
+   "PSA 6",
+   617
+  ],
+  [
+   "PSA 5",
+   633
+  ],
+  [
+   "PSA 4",
+   421
+  ],
+  [
+   "PSA 3",
+   241
+  ],
+  [
+   "PSA 2",
+   133
+  ],
+  [
+   "PSA 1",
+   113
+  ],
+  [
+   "PSA Authentic",
+   14
   ]
  ],
  "story": [
