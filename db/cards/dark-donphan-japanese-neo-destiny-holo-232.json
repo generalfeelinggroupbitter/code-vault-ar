@@ -27,6 +27,12 @@
    "g": "PSA 10",
    "usd": 142.5,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-04",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (fixed price)"
   }
  ]
 }

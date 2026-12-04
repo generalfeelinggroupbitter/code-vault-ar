@@ -35,9 +35,27 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-12-11",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-30",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-09-01",
    "g": "PSA 10",
    "usd": 383.32,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-11",
+   "g": "PSA 9",
+   "usd": 134.99,
    "v": "eBay (fixed price)"
   }
  ]
