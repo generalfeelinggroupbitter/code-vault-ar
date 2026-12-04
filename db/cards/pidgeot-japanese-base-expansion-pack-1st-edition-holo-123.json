@@ -59,5 +59,47 @@
    "Set",
    "Japanese Base Expansion Pack, counterpart to Expedition."
   ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 5",
+   9
+  ],
+  [
+   "PSA 6",
+   19
+  ],
+  [
+   "PSA 7",
+   28
+  ],
+  [
+   "PSA 8",
+   87
+  ],
+  [
+   "PSA 9",
+   297
+  ],
+  [
+   "PSA 10",
+   407
+  ]
  ]
 }
