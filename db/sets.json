@@ -205,8 +205,10 @@
    "set": "Japanese Gold, Silver, to a New World (Neo 1)",
    "year": 1999,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 17
   },
   {
    "set": "Japanese Crossing the Ruins (Neo 2)",
