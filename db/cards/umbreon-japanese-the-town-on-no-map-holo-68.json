@@ -1,0 +1,100 @@
+{
+ "id": "umbreon-japanese-the-town-on-no-map-holo-68",
+ "name": "2001 Pokémon Japanese The Town on No Map Umbreon #068 Holo (Unlimited)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "UMBREON",
+  "TOWN ON NO MAP",
+  "#068"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "EXPEDITION",
+  "1ST EDITION",
+  "1ST ED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 8700.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 8400.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 8100.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 9",
+   "usd": 3250.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "PSA 8",
+   "usd": 1800.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-25",
+   "g": "PSA 10",
+   "usd": 9500.0,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "BGS 9",
+   "usd": 1525.88,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 4000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-11-02",
+   "g": "PSA 10",
+   "usd": 2375.0,
+   "v": "eBay (auction, 38 bids)"
+  },
+  {
+   "d": "2025-06-26",
+   "g": "PSA 10",
+   "usd": 1800.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese The Town on No Map (e-Card), card 068/092. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

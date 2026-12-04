@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1085 cards, 14625 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1127 cards, 14980 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6834,6 +6834,246 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-16 at $552
 - **PSA 8**: 1 sale, newest 2026-11-30 at $72
 
+## 2001 Pokémon Japanese The Town on No Map Arcanine #017 Holo (Unlimited)
+`arcanine-japanese-the-town-on-no-map-holo-17` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-07-20 at $3,252
+- **PSA 9**: 1 sale, newest 2026-10-12 at $1,699
+
+## 2001 Pokémon Japanese The Town on No Map Arcanine #017 Holo 1st Edition
+`arcanine-japanese-the-town-on-no-map-1st-edition-holo-17` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 22 sales, newest 2026-12-02 at $3,000
+- **CGC 10**: 1 sale, newest 2026-07-07 at $2,250
+
+## 2001 Pokémon Japanese The Town on No Map Ariados #009 Holo (Unlimited)
+`ariados-japanese-the-town-on-no-map-holo-9` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 9**: 1 sale, newest 2026-11-09 at $60
+
+## 2001 Pokémon Japanese The Town on No Map Ariados #009 Holo 1st Edition
+`ariados-japanese-the-town-on-no-map-1st-edition-holo-9` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-27 at $200
+
+## 2001 Pokémon Japanese The Town on No Map Azumarill #026 Holo (Unlimited)
+`azumarill-japanese-the-town-on-no-map-holo-26` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 6**: 1 sale, newest 2026-11-09 at $62
+- **CGC 5.5**: 1 sale, newest 2026-11-09 at $44
+
+## 2001 Pokémon Japanese The Town on No Map Azumarill #026 Holo 1st Edition
+`azumarill-japanese-the-town-on-no-map-1st-edition-holo-26` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $780
+- **CGC 7**: 1 sale, newest 2026-11-09 at $106
+
+## 2001 Pokémon Japanese The Town on No Map Blissey #065 1st Edition
+`blissey-japanese-the-town-on-no-map-1st-edition-65` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-11 at $450
+
+## 2001 Pokémon Japanese The Town on No Map Cubone #050 (Unlimited)
+`cubone-japanese-the-town-on-no-map-50` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $1,500
+
+## 2001 Pokémon Japanese The Town on No Map Drowzee #040 1st Edition
+`drowzee-japanese-the-town-on-no-map-1st-edition-40` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-27 at $295
+
+## 2001 Pokémon Japanese The Town on No Map Eevee #058 1st Edition
+`eevee-japanese-the-town-on-no-map-1st-edition-58` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 2 sales, newest 2026-11-17 at $400
+
+## 2001 Pokémon Japanese The Town on No Map Electrode #036 Holo (Unlimited)
+`electrode-japanese-the-town-on-no-map-holo-36` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-05-15 at $1,500
+- **CGC 8**: 1 sale, newest 2026-11-02 at $72
+
+## 2001 Pokémon Japanese The Town on No Map Espeon #046 Holo (Unlimited)
+`espeon-japanese-the-town-on-no-map-holo-46` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-11-09 at $3,720
+
+## 2001 Pokémon Japanese The Town on No Map Espeon #046 Holo 1st Edition
+`espeon-japanese-the-town-on-no-map-1st-edition-holo-46` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 30 sales, newest 2026-11-20 at $3,661
+- **PSA 9**: 2 sales, newest 2026-11-16 at $1,080
+- **CGC 10**: 1 sale, newest 2026-11-23 at $1,890
+
+## 2001 Pokémon Japanese The Town on No Map Goldeen #022 1st Edition
+`goldeen-japanese-the-town-on-no-map-1st-edition-22` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-05 at $120
+
+## 2001 Pokémon Japanese The Town on No Map Golduck #021 Holo (Unlimited)
+`golduck-japanese-the-town-on-no-map-holo-21` · checked 2026-12-04 · eBay (3-year)
+
+- **CGC 10**: 1 sale, newest 2026-10-11 at $1,799
+
+## 2001 Pokémon Japanese The Town on No Map Growlithe #014 1st Edition
+`growlithe-japanese-the-town-on-no-map-1st-edition-14` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-02 at $299
+
+## 2001 Pokémon Japanese The Town on No Map Houndoom #019 1st Edition
+`houndoom-japanese-the-town-on-no-map-1st-edition-19` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 9**: 1 sale, newest 2026-11-09 at $91
+
+## 2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo (Unlimited)
+`houndoom-japanese-the-town-on-no-map-holo-71` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 5 sales, newest 2026-07-30 at $5,600
+- **PSA 9**: 2 sales, newest 2026-05-24 at $1,800
+
+## 2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo 1st Edition
+`houndoom-japanese-the-town-on-no-map-1st-edition-holo-71` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 34 sales, newest 2026-11-23 at $3,960
+- **PSA 9**: 5 sales, newest 2026-10-18 at $1,659
+- **PSA 8**: 1 sale, newest 2026-11-21 at $1,050
+- **BGS 9.5**: 1 sale, newest 2026-03-30 at $1,600
+
+## 2001 Pokémon Japanese The Town on No Map Hypno #042 Holo (Unlimited)
+`hypno-japanese-the-town-on-no-map-holo-42` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $1,775
+
+## 2001 Pokémon Japanese The Town on No Map Hypno #042 Holo 1st Edition
+`hypno-japanese-the-town-on-no-map-1st-edition-holo-42` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-11-09 at $900
+- **CGC 8.5**: 1 sale, newest 2026-11-02 at $186
+- **CGC 6.5**: 2 sales, newest 2026-11-09 at $82
+- **CGC 7.5**: 1 sale, newest 2026-11-02 at $89
+
+## 2001 Pokémon Japanese The Town on No Map Jumpluff #013 Holo (Unlimited)
+`jumpluff-japanese-the-town-on-no-map-holo-13` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-16 at $89
+- **CGC 7.5**: 1 sale, newest 2026-11-09 at $46
+
+## 2001 Pokémon Japanese The Town on No Map Jumpluff #013 Holo 1st Edition
+`jumpluff-japanese-the-town-on-no-map-1st-edition-holo-13` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $89
+
+## 2001 Pokémon Japanese The Town on No Map Magneton #074 Holo 1st Edition
+`magneton-japanese-the-town-on-no-map-1st-edition-holo-74` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 8.5**: 1 sale, newest 2026-11-02 at $74
+- **CGC 8**: 2 sales, newest 2026-11-09 at $49
+- **CGC 7.5**: 1 sale, newest 2026-11-02 at $48
+
+## 2001 Pokémon Japanese The Town on No Map Mr. Mime #043 1st Edition
+`mr-mime-japanese-the-town-on-no-map-1st-edition-43` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-30 at $120
+
+## 2001 Pokémon Japanese The Town on No Map Muk #005 Holo (Unlimited)
+`muk-japanese-the-town-on-no-map-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $900
+
+## 2001 Pokémon Japanese The Town on No Map Muk #005 Holo 1st Edition
+`muk-japanese-the-town-on-no-map-1st-edition-holo-5` · checked 2026-12-04 · eBay (3-year)
+
+- **CGC 10**: 1 sale, newest 2026-10-29 at $2,000
+
+## 2001 Pokémon Japanese The Town on No Map Nidoking #049 Holo 1st Edition
+`nidoking-japanese-the-town-on-no-map-1st-edition-holo-49` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-11-16 at $1,140
+- **CGC 10**: 1 sale, newest 2026-10-29 at $2,000
+- **CGC 6.5**: 2 sales, newest 2026-11-09 at $49
+
+## 2001 Pokémon Japanese The Town on No Map Psyduck #020 (Unlimited)
+`psyduck-japanese-the-town-on-no-map-20` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 6 sales, newest 2026-11-04 at $2,426
+
+## 2001 Pokémon Japanese The Town on No Map Psyduck #020 1st Edition
+`psyduck-japanese-the-town-on-no-map-1st-edition-20` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 31 sales, newest 2026-11-27 at $2,000
+- **CGC 10**: 2 sales, newest 2026-09-04 at $1,525
+
+## 2001 Pokémon Japanese The Town on No Map Suicune #030 1st Edition
+`suicune-japanese-the-town-on-no-map-1st-edition-30` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 7**: 1 sale, newest 2026-11-02 at $50
+
+## 2001 Pokémon Japanese The Town on No Map Suicune #031 Holo (Unlimited)
+`suicune-japanese-the-town-on-no-map-holo-31` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 7 sales, newest 2026-11-09 at $3,840
+
+## 2001 Pokémon Japanese The Town on No Map Suicune #031 Holo 1st Edition
+`suicune-japanese-the-town-on-no-map-1st-edition-holo-31` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 15 sales, newest 2026-11-24 at $2,500
+
+## 2001 Pokémon Japanese The Town on No Map Togetic #062 Holo (Unlimited)
+`togetic-japanese-the-town-on-no-map-holo-62` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 5 sales, newest 2026-11-16 at $2,070
+
+## 2001 Pokémon Japanese The Town on No Map Togetic #062 Holo 1st Edition
+`togetic-japanese-the-town-on-no-map-1st-edition-holo-62` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 16 sales, newest 2026-12-01 at $1,850
+- **PSA 6**: 1 sale, newest 2026-11-16 at $110
+
+## 2001 Pokémon Japanese The Town on No Map Umbreon #067 (Unlimited)
+`umbreon-japanese-the-town-on-no-map-67` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-09-23 at $1,825
+
+## 2001 Pokémon Japanese The Town on No Map Umbreon #067 1st Edition
+`umbreon-japanese-the-town-on-no-map-1st-edition-67` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 13 sales, newest 2026-11-28 at $1,625
+
+## 2001 Pokémon Japanese The Town on No Map Umbreon #068 Holo (Unlimited)
+`umbreon-japanese-the-town-on-no-map-holo-68` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 7 sales, newest 2026-11-23 at $8,700
+- **PSA 9**: 1 sale, newest 2026-09-03 at $3,250
+- **PSA 8**: 1 sale, newest 2026-08-08 at $1,800
+- **BGS 9**: 1 sale, newest 2026-03-08 at $1,526
+
+## 2001 Pokémon Japanese The Town on No Map Umbreon #068 Holo 1st Edition
+`umbreon-japanese-the-town-on-no-map-1st-edition-holo-68` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 52 sales, newest 2026-11-28 at $7,999
+- **PSA 9**: 16 sales, newest 2026-11-27 at $3,500
+- **PSA 8**: 5 sales, newest 2026-10-17 at $1,736
+- **PSA 7**: 2 sales, newest 2026-11-04 at $1,525
+- **CGC 10**: 1 sale, newest 2025-07-05 at $2,750
+- **CGC 7**: 1 sale, newest 2026-11-16 at $690
+
+## 2001 Pokémon Japanese The Town on No Map Wooper #027 1st Edition
+`wooper-japanese-the-town-on-no-map-1st-edition-27` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $750
+
+## 2001 Pokémon Japanese The Town on No Map Zapdos #038 Holo (Unlimited)
+`zapdos-japanese-the-town-on-no-map-holo-38` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 6 sales, newest 2026-09-28 at $2,300
+- **PSA 8**: 1 sale, newest 2026-11-30 at $276
+
+## 2001 Pokémon Japanese The Town on No Map Zapdos #038 Holo 1st Edition
+`zapdos-japanese-the-town-on-no-map-1st-edition-holo-38` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 9 sales, newest 2026-12-01 at $2,205
+
 ## 2001 Pokémon Neo Discovery 1st Edition Espeon #1/75 Holo
 `espeon-neo-discovery-1st-edition-holo-1` · checked 2026-12-03 · Fanatics
 
@@ -8257,7 +8497,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-22 at $2,000
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #058 Holo 1st Edition
-`kabutops-japanese-split-earth-1st-edition-holo-58` · checked 2026-12-04 · Fanatics Collect, Goldin
+`kabutops-japanese-split-earth-1st-edition-holo-58` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-08-10 at $409
 - **PSA 9**: 1 sale, newest 2026-11-30 at $210

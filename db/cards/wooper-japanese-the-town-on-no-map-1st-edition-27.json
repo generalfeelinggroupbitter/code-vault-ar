@@ -1,0 +1,44 @@
+{
+ "id": "wooper-japanese-the-town-on-no-map-1st-edition-27",
+ "name": "2001 Pokémon Japanese The Town on No Map Wooper #027 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "WOOPER",
+  "TOWN ON NO MAP",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "EXPEDITION",
+  "HOLO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "Fanatics Collect (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese The Town on No Map (e-Card), card 027/092. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

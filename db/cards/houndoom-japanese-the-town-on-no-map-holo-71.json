@@ -1,0 +1,81 @@
+{
+ "id": "houndoom-japanese-the-town-on-no-map-holo-71",
+ "name": "2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo (Unlimited)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "HOUNDOOM",
+  "TOWN ON NO MAP",
+  "#071"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "EXPEDITION",
+  "1ST EDITION",
+  "1ST ED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-07-30",
+   "g": "PSA 10",
+   "usd": 5600.0,
+   "v": "eBay (auction, 46 bids)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "PSA 10",
+   "usd": 7000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 10",
+   "usd": 3650.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "PSA 9",
+   "usd": 1800.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 9",
+   "usd": 1500.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "PSA 10",
+   "usd": 3000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-11-29",
+   "g": "PSA 10",
+   "usd": 1524.0,
+   "v": "eBay (auction, 26 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese The Town on No Map (e-Card), card 071/092. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
