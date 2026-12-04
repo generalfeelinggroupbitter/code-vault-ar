@@ -329,16 +329,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, Team Rocket's hideout hides under the Celadon Game Corner, behind a poster."
-  ],
-  [
-   "Japan",
-   "Giovanni is Sakaki, boss of Team Rocket and final gym leader of Kanto."
-  ],
-  [
    "Set",
-   "Japanese Leaders' Stadium (Gym 1) Trainer holo, 1998, with no card number."
+   "Leaders' Stadium came out on 24 October 1998 from Media Factory with 96 cards, built around Kanto Gym Leaders. It was the first Japanese expansion with pre-built theme decks. English Gym Heroes followed on 14 August 2000."
+  ],
+  [
+   "Card",
+   "A holo Trainer: flip a coin and on heads shuffle up to 3 random cards from the opponent's hand into their deck. The art is a female Team Rocket grunt who resembles Cassidy but has different hair."
+  ],
+  [
+   "Collector quirk",
+   "In Japan, every print later got errata to be played as a Supporter once that card type existed."
   ]
  ]
 }
