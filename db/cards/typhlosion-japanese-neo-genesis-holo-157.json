@@ -95,10 +95,17 @@
    "g": "PSA 10",
    "usd": 247.5,
    "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2024-02-02",
+   "g": "PSA 9",
+   "usd": 59,
+   "v": "Goldin (auction, 18 bids, incl. premium)"
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Goldin"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"

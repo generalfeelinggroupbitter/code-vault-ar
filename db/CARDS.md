@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1208 cards, 19121 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1208 cards, 19125 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5614,7 +5614,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 27 sales, newest 2026-11-01 at $6,422
 - **PSA 9**: 7 sales, newest 2025-07-23 at $300
-- **PSA 8**: 2 sales, newest 2024-02-26 at $90
+- **PSA 8**: 4 sales, newest 2024-02-26 at $90
 - **PSA 7**: 1 sale, newest 2025-01-11 at $89
 
 ## 1999 Pokémon Japanese Neo Genesis Meganium #154 Holo
@@ -5636,6 +5636,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `slowking-japanese-neo-genesis-holo-199` · checked 2026-12-04 · -
 
 - **PSA 10**: 3 sales, newest 2025-12-02 at $400
+- **PSA 9**: 1 sale, newest 2026-12-03 at $148
 
 ## 1999 Pokémon Japanese Neo Genesis Steelix #208 Holo
 `steelix-japanese-neo-genesis-holo-208` · checked 2026-12-04 · -
@@ -5652,7 +5653,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `typhlosion-japanese-neo-genesis-holo-157` · checked 2026-12-04 · -
 
 - **PSA 10**: 9 sales, newest 2026-10-04 at $370
-- **PSA 9**: 2 sales, newest 2024-09-25 at $55
+- **PSA 9**: 3 sales, newest 2024-09-25 at $55
 
 ## 1999 Pokémon Japanese Secret Super Battle Promo No. 3 Trainer
 `no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-03 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics
