@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18256 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18264 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -9289,17 +9289,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Alakazam #042 1st Edition
 `alakazam-japanese-split-earth-1st-edition-42` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 3 sales, newest 2026-09-19 at $2,400
+- **PSA 10**: 4 sales, newest 2026-09-19 at $2,000
+- **PSA 9**: 1 sale, newest 2026-09-25 at $150
 
 ## 2002 Pokémon Japanese Split Earth Alakazam #043 Holo (Unlimited)
 `alakazam-japanese-split-earth-holo-43` · checked 2026-12-04 · eBay (3-year)
 
 - **PSA 10**: 2 sales, newest 2026-11-06 at $5,600
+- **PSA 8**: 1 sale, newest 2026-11-28 at $650
+- **CGC 7.5**: 1 sale, newest 2026-09-22 at $327
 
 ## 2002 Pokémon Japanese Split Earth Alakazam #043 Holo 1st Edition
 `alakazam-japanese-split-earth-1st-edition-holo-43` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 15 sales, newest 2026-11-26 at $2,125
+- **PSA 10**: 16 sales, newest 2026-11-26 at $2,125
+- **PSA 9**: 1 sale, newest 2026-09-18 at $1,000
+- **PSA 7**: 1 sale, newest 2026-09-10 at $450
+- **BGS 7.5**: 1 sale, newest 2026-11-17 at $261
 
 ## 2002 Pokémon Japanese Split Earth Crobat #009 Holo 1st Edition
 `crobat-japanese-split-earth-1st-edition-holo-9` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
