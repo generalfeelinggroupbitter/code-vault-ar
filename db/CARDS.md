@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1190 cards, 18924 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1191 cards, 18943 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3479,7 +3479,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Parasect #47
 `parasect-japanese-vending-series-1-47` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-10-26 at $750
+- **PSA 10**: 5 sales, newest 2026-10-26 at $750
 - **CGC 10**: 1 sale, newest 2026-10-08 at $88
 - **CGC 9**: 3 sales, newest 2026-11-16 at $34
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $24
@@ -3578,7 +3578,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charmander-japanese-vending-series-1-4` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
 
 - **PSA 10**: 12 sales, newest 2026-11-30 at $2,160
-- **PSA 9**: 5 sales, newest 2026-10-30 at $1,209
+- **PSA 9**: 6 sales, newest 2026-10-30 at $1,209
 
 ## 1998 Pokémon Japanese Vending Series 1 Clefairy #035
 `clefairy-japanese-vending-series-1-35` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
@@ -3621,7 +3621,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 13 sales, newest 2026-12-02 at $1,500
 - **PSA 9**: 8 sales, newest 2026-09-28 at $325
-- **PSA 8**: 1 sale, newest 2026-07-14 at $130
+- **PSA 8**: 2 sales, newest 2026-07-14 at $130
 
 ## 1998 Pokémon Japanese Vending Series 1 Pikachu #025
 `pikachu-japanese-vending-series-1-25` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay, eBay (3-year)
@@ -3757,7 +3757,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Seel #86
 `seel-japanese-vending-series-2-86` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-12-01 at $751
+- **PSA 10**: 5 sales, newest 2026-12-01 at $751
 - **PSA 9**: 1 sale, newest 2026-12-03 at $91
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Shellder #90
@@ -3861,7 +3861,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `moltres-japanese-vending-series-2-146` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
 
 - **PSA 10**: 7 sales, newest 2026-10-25 at $2,900
-- **PSA 9**: 4 sales, newest 2026-04-21 at $116
+- **PSA 9**: 5 sales, newest 2026-05-10 at $214
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $80
 
 ## 1998 Pokémon Japanese Vending Series 2 Omanyte #138
@@ -3874,7 +3874,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `onix-japanese-vending-series-2-95` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
 
 - **PSA 10**: 6 sales, newest 2026-11-16 at $6,300
-- **PSA 9**: 4 sales, newest 2026-10-17 at $1,200
+- **PSA 9**: 5 sales, newest 2026-10-17 at $1,200
 - **PSA 8**: 1 sale, newest 2026-02-24 at $90
 - **PSA 5**: 1 sale, newest 2024-03-29 at $12
 - **CGC 5.5**: 1 sale, newest 2026-10-19 at $44
@@ -3901,7 +3901,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `voltorb-japanese-vending-series-2-100` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
 
 - **PSA 10**: 18 sales, newest 2026-11-23 at $750
-- **PSA 9**: 5 sales, newest 2026-11-10 at $235
+- **PSA 9**: 6 sales, newest 2026-11-10 at $235
 - **PSA 8**: 7 sales, newest 2026-11-01 at $122
 - **CGC 10**: 1 sale, newest 2026-10-22 at $1,000
 - **CGC 9.5**: 1 sale, newest 2026-10-06 at $129
@@ -3919,6 +3919,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `arbok-japanese-vending-series-3-24` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
 
 - **PSA 10**: 3 sales, newest 2026-11-02 at $480
+- **PSA 9**: 1 sale, newest 2026-04-19 at $50
 - **PSA 8**: 2 sales, newest 2026-10-19 at $95
 - **CGC 5**: 1 sale, newest 2026-11-28 at $18
 
@@ -3943,7 +3944,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Kangaskhan #115
 `kangaskhan-japanese-vending-series-3-115` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
 
-- **PSA 10**: 12 sales, newest 2026-12-02 at $710
+- **PSA 10**: 13 sales, newest 2026-12-02 at $710
 - **PSA 9**: 2 sales, newest 2026-11-02 at $234
 - **PSA 8**: 1 sale, newest 2026-11-22 at $90
 - **CGC 9**: 1 sale, newest 2026-10-26 at $49
@@ -4041,7 +4042,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `haunter-japanese-vending-series-3-93` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
 
 - **PSA 10**: 21 sales, newest 2026-11-15 at $4,600
-- **PSA 9**: 13 sales, newest 2026-12-03 at $653
+- **PSA 9**: 15 sales, newest 2026-12-03 at $653
 - **PSA 8**: 1 sale, newest 2026-05-04 at $146
 - **CGC 8.5**: 1 sale, newest 2026-10-13 at $420
 - **CGC Pristine 10**: 1 sale, newest 2025-07-21 at $165
@@ -4057,7 +4058,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Horsea of the Seafoam Islands #4
 `horsea-of-the-seafoam-islands-japanese-vending-series-3-4` · checked 2026-12-04 · eBay
 
-- **PSA 10**: 2 sales, newest 2026-03-22 at $110
+- **PSA 10**: 3 sales, newest 2026-05-06 at $140
 
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s Corner
 `imakunis-corner-japanese-vending-series-3` · checked 2026-12-04 · Alt, eBay
@@ -4067,7 +4068,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s Nasty Plot
 `imakunis-nasty-plot-japanese-vending-series-3` · checked 2026-12-04 · eBay
 
-- **PSA 10**: 5 sales, newest 2026-03-05 at $375
+- **PSA 10**: 6 sales, newest 2026-04-26 at $550
 
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s PC
 `imakunis-pc-japanese-vending-series-3` · checked 2026-12-04 · Alt, eBay
@@ -4093,13 +4094,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Lose?
 `lose-japanese-vending-series-3` · checked 2026-12-04 · eBay
 
-- **PSA 10**: 4 sales, newest 2026-04-14 at $525
+- **PSA 10**: 5 sales, newest 2026-04-28 at $800
 
 ## 1998 Pokémon Japanese Vending Series 3 Machoke #067
 `machoke-japanese-vending-series-3-67` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
 
 - **PSA 10**: 8 sales, newest 2026-10-26 at $1,710
 - **PSA 9**: 8 sales, newest 2026-03-03 at $125
+- **PSA 6**: 1 sale, newest 2026-05-10 at $69
 
 ## 1998 Pokémon Japanese Vending Series 3 Magmar #126
 `magmar-japanese-vending-series-3-126` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
@@ -4115,7 +4117,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mewtwo-japanese-vending-series-3-150` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
 
 - **PSA 10**: 16 sales, newest 2026-12-02 at $2,800
-- **PSA 9**: 12 sales, newest 2026-11-16 at $552
+- **PSA 9**: 13 sales, newest 2026-11-16 at $552
 - **PSA 8**: 5 sales, newest 2026-04-19 at $174
 - **CGC 9**: 1 sale, newest 2026-11-16 at $499
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $110
@@ -4124,7 +4126,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Nidorina #030
 `nidorina-japanese-vending-series-3-30` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
 
-- **PSA 10**: 9 sales, newest 2026-11-16 at $348
+- **PSA 10**: 10 sales, newest 2026-11-16 at $348
 - **PSA 8**: 1 sale, newest 2026-10-13 at $275
 
 ## 1998 Pokémon Japanese Vending Series 3 Nidorino #33
@@ -4182,10 +4184,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-09 at $94
 - **CGC 9**: 1 sale, newest 2026-10-21 at $49
 
+## 1998 Pokémon Japanese Vending Series 3 Prize Battle (Extra Rule)
+`prize-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-04 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-04-23 at $51
+
 ## 1998 Pokémon Japanese Vending Series 3 Rhydon #112
 `rhydon-japanese-vending-series-3-112` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
 
-- **PSA 10**: 17 sales, newest 2026-11-23 at $990
+- **PSA 10**: 18 sales, newest 2026-11-23 at $990
 - **PSA 9**: 3 sales, newest 2026-11-14 at $232
 - **PSA 8**: 4 sales, newest 2026-09-22 at $87
 - **PSA 7**: 1 sale, newest 2023-12-29 at $12
