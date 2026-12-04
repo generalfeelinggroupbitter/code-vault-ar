@@ -1,0 +1,33 @@
+{
+ "id": "skarmory-japanese-neo-genesis-holo-227",
+ "name": "1999 Pokémon Japanese Neo Genesis Skarmory #227 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SKARMORY",
+  "JAPANESE",
+  "NEO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-01-09",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
+ "asOf": "2026-12-04"
+}

@@ -1,0 +1,255 @@
+{
+ "id": "lugia-japanese-neo-genesis-holo-249",
+ "name": "1999 Pokémon Japanese Neo Genesis Lugia #249 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LUGIA",
+  "JAPANESE",
+  "NEO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 6422,
+   "v": "eBay (auction, 34 bids)"
+  },
+  {
+   "d": "2025-11-05",
+   "g": "PSA 10",
+   "usd": 1800,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-17",
+   "g": "PSA 10",
+   "usd": 2325,
+   "v": "eBay (auction, 4 bids)"
+  },
+  {
+   "d": "2025-10-06",
+   "g": "PSA 10",
+   "usd": 2024.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-25",
+   "g": "PSA 10",
+   "usd": 2200,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-23",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-16",
+   "g": "PSA 10",
+   "usd": 1650,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-11",
+   "g": "PSA 10",
+   "usd": 1600,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-26",
+   "g": "PSA 10",
+   "usd": 1025,
+   "v": "eBay (auction, 7 bids)"
+  },
+  {
+   "d": "2025-05-20",
+   "g": "PSA 10",
+   "usd": 1025,
+   "v": "eBay (auction, 5 bids)"
+  },
+  {
+   "d": "2025-04-06",
+   "g": "PSA 10",
+   "usd": 1099.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-03-28",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-02-01",
+   "g": "PSA 10",
+   "usd": 911.89,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-24",
+   "g": "PSA 10",
+   "usd": 801,
+   "v": "eBay (auction, 32 bids)"
+  },
+  {
+   "d": "2025-01-14",
+   "g": "PSA 10",
+   "usd": 825,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-11",
+   "g": "PSA 7",
+   "usd": 89,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-11-06",
+   "g": "PSA 10",
+   "usd": 750,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-10-29",
+   "g": "PSA 10",
+   "usd": 789,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-10-04",
+   "g": "PSA 10",
+   "usd": 850,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-29",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-29",
+   "g": "PSA 10",
+   "usd": 725,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-25",
+   "g": "PSA 10",
+   "usd": 697,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-04",
+   "g": "PSA 10",
+   "usd": 899.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-07-31",
+   "g": "PSA 10",
+   "usd": 699.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-07-18",
+   "g": "PSA 10",
+   "usd": 739,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-07-03",
+   "g": "PSA 10",
+   "usd": 760,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-07-02",
+   "g": "PSA 10",
+   "usd": 665,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-06-03",
+   "g": "PSA 10",
+   "usd": 675,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-04-06",
+   "g": "PSA 9",
+   "usd": 187.5,
+   "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2024-03-19",
+   "g": "PSA 10",
+   "usd": 480,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-02-26",
+   "g": "PSA 8",
+   "usd": 90,
+   "v": "eBay (auction, 20 bids)"
+  },
+  {
+   "d": "2024-02-06",
+   "g": "PSA 10",
+   "usd": 726,
+   "v": "eBay (auction, 8 bids)"
+  },
+  {
+   "d": "2024-01-28",
+   "g": "PSA 10",
+   "usd": 861,
+   "v": "eBay (auction, 56 bids)"
+  },
+  {
+   "d": "2024-01-28",
+   "g": "PSA 8",
+   "usd": 70,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2024-01-16",
+   "g": "PSA 9",
+   "usd": 135,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-01-13",
+   "g": "PSA 10",
+   "usd": 780,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-01-11",
+   "g": "PSA 10",
+   "usd": 925,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-01-11",
+   "g": "PSA 10",
+   "usd": 700,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "note": "eBay Seller Hub 3-yr research, single-sale rows only. Left out: signed (Dr Sameji) copy, a $45 PSA 10 row (glitch price), rows with unclear grader/version. The 1 Nov 2026 $6,422 PSA 10 (34-bid auction) is a big jump over the $2,325 of Oct 2025; kept as sold, verify on Alt/Goldin.",
+ "asOf": "2026-12-04"
+}

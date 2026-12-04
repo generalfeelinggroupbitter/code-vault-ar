@@ -1,0 +1,33 @@
+{
+ "id": "typhlosion-japanese-neo-genesis-holo-157",
+ "name": "1999 Pokémon Japanese Neo Genesis Typhlosion #157 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "TYPHLOSION",
+  "JAPANESE",
+  "NEO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-03-27",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
+ "asOf": "2026-12-04"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "togetic-japanese-neo-genesis-holo-176",
+ "name": "1999 Pokémon Japanese Neo Genesis Togetic #176 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "TOGETIC",
+  "JAPANESE",
+  "NEO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-01",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-20",
+   "g": "PSA 10",
+   "usd": 210,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-02",
+   "g": "PSA 10",
+   "usd": 89,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
+ "asOf": "2026-12-04"
+}

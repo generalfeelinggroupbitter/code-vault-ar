@@ -1,0 +1,45 @@
+{
+ "id": "feraligatr-japanese-neo-genesis-holo-160",
+ "name": "1999 Pokémon Japanese Neo Genesis Feraligatr #160 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "FERALIGATR",
+  "JAPANESE",
+  "NEO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-10-05",
+   "g": "PSA 10",
+   "usd": 129.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-09-05",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-12-31",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
+ "asOf": "2026-12-04"
+}
