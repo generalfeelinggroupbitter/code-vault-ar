@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1223 cards, 19720 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1223 cards, 19733 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6905,7 +6905,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Smeargle #235 Holo
 `smeargle-japanese-neo-discovery-holo-235` · checked 2026-12-04 · -
 
-- **PSA 10**: 1 sale, newest 2026-01-12 at $145
+- **PSA 10**: 8 sales, newest 2026-12-03 at $537
+- **PSA 9**: 2 sales, newest 2026-12-03 at $200
+- **CGC 10**: 2 sales, newest 2026-05-04 at $108
+- **CGC 9**: 1 sale, newest 2026-09-07 at $53
+- **CGC Pristine 10**: 1 sale, newest 2026-04-27 at $360
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Tyranitar #248 Holo
 `tyranitar-japanese-neo-discovery-holo-248` · checked 2026-12-04 · -
