@@ -61,6 +61,18 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-09-11",
+   "g": "CGC 10",
+   "usd": 1320,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-27",
+   "g": "CGC 7.5",
+   "usd": 105,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-07-25",
    "g": "Swirl · PSA 10",
    "usd": 2200,
@@ -145,6 +157,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-01-02",
+   "g": "CGC 8",
+   "usd": 120,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2024-11-13",
    "g": "PSA 9",
    "usd": 299,
@@ -197,6 +215,12 @@
    "g": "Swirl · PSA 10",
    "usd": 899.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-04",
+   "g": "CGC 9",
+   "usd": 100,
+   "v": "eBay (auction)"
   },
   {
    "d": "2024-07-31",
@@ -295,6 +319,18 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2023-12-23",
+   "g": "CGC 8.5",
+   "usd": 137.75,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-12-07",
+   "g": "CGC 10",
+   "usd": 610,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2023-04-21",
    "g": "PSA 8",
    "usd": 85,
@@ -308,11 +344,11 @@
   }
  ],
  "searched": [
-  "eBay",
+  "Alt",
+  "Fanatics",
   "Goldin",
   "Heritage",
-  "Fanatics",
-  "Alt"
+  "eBay"
  ],
  "note": "eBay Seller Hub 3-yr research, single-sale rows only. Left out: signed (Dr Sameji) copy, a $45 PSA 10 row (glitch price), rows with unclear grader/version. The 1 Nov 2026 $6,422 PSA 10 (34-bid auction) is a big jump over the $2,325 of Oct 2025; kept as sold, verify on Alt/Goldin.",
  "asOf": "2026-12-04"

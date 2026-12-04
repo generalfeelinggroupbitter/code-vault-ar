@@ -61,6 +61,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-10-13",
+   "g": "CGC 10",
+   "usd": 71,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-10-05",
    "g": "PSA 10",
    "usd": 129.99,
@@ -103,6 +109,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2024-10-09",
+   "g": "CGC 5",
+   "usd": 40,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2024-09-14",
    "g": "PSA 10",
    "usd": 59,
@@ -128,10 +140,10 @@
   }
  ],
  "searched": [
-  "eBay",
-  "Heritage",
+  "Alt",
   "Goldin",
-  "Alt"
+  "Heritage",
+  "eBay"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"

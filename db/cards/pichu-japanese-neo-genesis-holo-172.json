@@ -43,6 +43,12 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-03-10",
+   "g": "CGC 6.5",
+   "usd": 40,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-03-16",
    "g": "PSA 10",
    "usd": 160,
@@ -86,10 +92,10 @@
   }
  ],
  "searched": [
-  "eBay",
-  "Heritage",
+  "Alt",
   "Goldin",
-  "Alt"
+  "Heritage",
+  "eBay"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"
