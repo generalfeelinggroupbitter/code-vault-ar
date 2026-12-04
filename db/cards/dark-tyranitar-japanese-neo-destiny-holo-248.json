@@ -18,6 +18,8 @@
  ],
  "certs": {},
  "searched": [
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "asOf": "2026-12-05",
@@ -69,6 +71,18 @@
    "g": "PSA 9",
    "usd": 180,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "PSA 9",
+   "usd": 314,
+   "v": "Goldin (auction, incl. premium)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 10",
+   "usd": 1220,
+   "v": "Goldin (auction, incl. premium)"
   },
   {
    "d": "2026-06-11",

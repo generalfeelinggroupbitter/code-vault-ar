@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1266 cards, 21100 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1267 cards, 21176 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8180,6 +8180,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-11-02 at $52
 - **CGC 8.5**: 1 sale, newest 2026-10-26 at $70
 
+## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Crobat #169 Holo
+`dark-crobat-japanese-neo-destiny-holo-169` · checked 2026-12-05 · -
+
+- **PSA 10**: 18 sales, newest 2026-09-23 at $525
+- **PSA 9**: 11 sales, newest 2026-11-02 at $104
+
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Donphan #232 Holo
 `dark-donphan-japanese-neo-destiny-holo-232` · checked 2026-12-05 · -
 
@@ -8218,10 +8224,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Gengar #94 Holo
 `dark-gengar-japanese-neo-destiny-holo-94` · checked 2026-12-05 · -
 
-- **PSA 10**: 17 sales, newest 2026-11-14 at $5,000
-- **PSA 9**: 20 sales, newest 2026-12-03 at $680
-- **PSA 8**: 9 sales, newest 2026-09-02 at $450
+- **PSA 10**: 20 sales, newest 2026-11-22 at $3,800
+- **PSA 9**: 22 sales, newest 2026-12-03 at $680
+- **PSA 8**: 13 sales, newest 2026-11-20 at $382
 - **PSA 7**: 9 sales, newest 2026-10-26 at $288
+- **PSA 5**: 1 sale, newest 2026-11-22 at $203
+- **PSA 4**: 1 sale, newest 2026-11-05 at $220
+- **PSA 1**: 1 sale, newest 2026-11-11 at $305
 - **CGC 9**: 6 sales, newest 2026-11-30 at $408
 - **CGC 8.5**: 4 sales, newest 2026-11-23 at $312
 - **CGC 8**: 1 sale, newest 2026-07-31 at $420
@@ -8277,8 +8286,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Tyranitar #248 Holo
 `dark-tyranitar-japanese-neo-destiny-holo-248` · checked 2026-12-05 · -
 
-- **PSA 10**: 7 sales, newest 2026-11-11 at $1,099
-- **PSA 9**: 6 sales, newest 2026-09-04 at $192
+- **PSA 10**: 8 sales, newest 2026-11-11 at $1,099
+- **PSA 9**: 7 sales, newest 2026-09-04 at $192
 - **PSA 8**: 2 sales, newest 2026-08-16 at $106
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Arcanine #59 Holo
@@ -8334,7 +8343,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2025-10-31 at $5,244
 - **PSA 9**: 6 sales, newest 2026-02-16 at $1,581
-- **PSA 8**: 4 sales, newest 2025-04-07 at $444
+- **PSA 8**: 5 sales, newest 2026-09-10 at $1,400
 - **PSA 7**: 2 sales, newest 2025-07-14 at $475
 - **PSA 6**: 2 sales, newest 2026-03-02 at $658
 - **CGC 9.5**: 1 sale, newest 2022-12-26 at $1,530
@@ -8345,15 +8354,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `shining-charizard-japanese-neo-destiny-holo-6` · checked 2026-12-05 · -
 
 - **PSA 10**: 3 sales, newest 2026-06-15 at $132,000
-- **PSA 9**: 7 sales, newest 2026-10-26 at $15,000
-- **PSA 8**: 2 sales, newest 2026-06-22 at $11,400
-- **PSA 7**: 4 sales, newest 2026-05-28 at $4,250
-- **PSA 5**: 1 sale, newest 2026-08-31 at $3,360
+- **PSA 9**: 10 sales, newest 2026-11-11 at $15,000
+- **PSA 8**: 4 sales, newest 2026-11-22 at $4,800
+- **PSA 7**: 5 sales, newest 2026-10-19 at $5,600
+- **PSA 6**: 1 sale, newest 2026-10-14 at $4,250
+- **PSA 5**: 2 sales, newest 2026-10-14 at $3,899
+- **PSA 4**: 1 sale, newest 2026-11-03 at $4,050
 - **PSA 3**: 1 sale, newest 2026-06-29 at $1,920
 - **PSA 1**: 1 sale, newest 2026-03-04 at $1,481
 - **CGC 9**: 2 sales, newest 2025-06-28 at $2,125
 - **CGC 8.5**: 1 sale, newest 2026-03-16 at $4,680
 - **CGC 7**: 1 sale, newest 2025-12-09 at $1,700
+- **BGS 8.5**: 2 sales, newest 2026-11-15 at $4,550
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Kabutops #141 Holo
 `shining-kabutops-japanese-neo-destiny-holo-141` · checked 2026-12-05 · -
@@ -8362,7 +8374,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2025-09-01 at $1,200
 - **PSA 8**: 1 sale, newest 2023-07-28 at $374
 - **PSA 7**: 1 sale, newest 2025-05-11 at $360
-- **PSA 3**: 1 sale, newest 2026-04-29 at $545
+- **PSA 3**: 2 sales, newest 2026-09-06 at $333
 - **PSA 2**: 1 sale, newest 2026-06-08 at $384
 - **CGC 10**: 1 sale, newest 2023-10-09 at $1,290
 - **CGC 9**: 2 sales, newest 2026-03-21 at $1,200
@@ -8376,8 +8388,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `shining-mewtwo-japanese-neo-destiny-holo-150` · checked 2026-12-05 · -
 
 - **PSA 10**: 6 sales, newest 2026-06-18 at $62,220
-- **PSA 9**: 23 sales, newest 2026-11-15 at $8,600
-- **PSA 8**: 8 sales, newest 2026-10-19 at $4,000
+- **PSA 9**: 25 sales, newest 2026-11-15 at $8,600
+- **PSA 8**: 10 sales, newest 2026-10-19 at $4,000
 - **PSA 7**: 5 sales, newest 2026-09-16 at $3,250
 - **PSA 6**: 3 sales, newest 2026-08-06 at $2,250
 - **PSA 5**: 3 sales, newest 2026-06-04 at $1,625
@@ -8389,7 +8401,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2025-12-29 at $1,800
 - **CGC 7**: 1 sale, newest 2024-06-10 at $396
 - **BGS 9.5**: 3 sales, newest 2026-10-05 at $35,400
+- **BGS 9**: 2 sales, newest 2026-09-13 at $5,700
 - **BGS 8.5**: 1 sale, newest 2026-10-05 at $4,320
+- **BGS 8**: 2 sales, newest 2026-10-01 at $2,348
 - **CGC 4.5**: 1 sale, newest 2024-04-08 at $216
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Noctowl #164 Holo
@@ -8404,16 +8418,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2025-03-05 at $512
 - **CGC 8.5**: 1 sale, newest 2024-04-08 at $324
 - **CGC 7**: 1 sale, newest 2026-11-23 at $516
+- **BGS 8.5**: 1 sale, newest 2026-09-20 at $960
 - **CGC 4.5**: 1 sale, newest 2024-10-14 at $198
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Raichu #26 Holo
 `shining-raichu-japanese-neo-destiny-holo-26` · checked 2026-12-05 · -
 
 - **PSA 10**: 3 sales, newest 2026-01-08 at $13,999
-- **PSA 9**: 6 sales, newest 2026-10-05 at $4,880
+- **PSA 9**: 8 sales, newest 2026-10-05 at $4,880
 - **PSA 8**: 4 sales, newest 2026-09-28 at $1,830
 - **PSA 7**: 2 sales, newest 2026-05-04 at $1,320
 - **PSA 5**: 1 sale, newest 2023-11-13 at $210
+- **PSA 4**: 1 sale, newest 2026-09-13 at $815
 - **PSA 3**: 1 sale, newest 2026-04-01 at $491
 - **CGC 10**: 3 sales, newest 2026-10-05 at $9,900
 - **CGC 9**: 3 sales, newest 2025-04-30 at $781
@@ -8430,6 +8446,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-09-28 at $1,740
 - **PSA 8**: 5 sales, newest 2026-09-28 at $1,260
 - **PSA 7**: 2 sales, newest 2025-07-23 at $390
+- **PSA 5**: 1 sale, newest 2026-09-09 at $466
 - **PSA 4**: 1 sale, newest 2026-04-30 at $433
 - **PSA 2**: 1 sale, newest 2024-04-08 at $186
 - **CGC 8**: 2 sales, newest 2025-10-13 at $660
@@ -8440,14 +8457,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Tyranitar #248 Holo
 `shining-tyranitar-japanese-neo-destiny-holo-248` · checked 2026-12-05 · -
 
-- **PSA 10**: 8 sales, newest 2026-06-29 at $43,200
-- **PSA 9**: 21 sales, newest 2026-11-15 at $7,212
-- **PSA 8**: 8 sales, newest 2025-09-14 at $1,275
+- **PSA 10**: 9 sales, newest 2026-10-01 at $100,500
+- **PSA 9**: 22 sales, newest 2026-11-15 at $7,212
+- **PSA 8**: 9 sales, newest 2026-10-17 at $4,500
 - **PSA 7**: 2 sales, newest 2025-10-19 at $1,213
-- **PSA 6**: 2 sales, newest 2026-08-04 at $1,675
-- **PSA 5**: 2 sales, newest 2026-08-17 at $1,740
+- **PSA 6**: 4 sales, newest 2026-10-11 at $2,175
+- **PSA 5**: 3 sales, newest 2026-11-08 at $1,890
 - **PSA 4**: 2 sales, newest 2026-11-28 at $1,475
-- **PSA 3**: 2 sales, newest 2025-04-14 at $432
+- **PSA 3**: 3 sales, newest 2026-10-11 at $1,361
 - **PSA 2**: 1 sale, newest 2025-09-03 at $475
 - **PSA 1**: 1 sale, newest 2025-02-06 at $390
 - **CGC 9**: 3 sales, newest 2025-11-03 at $1,560
