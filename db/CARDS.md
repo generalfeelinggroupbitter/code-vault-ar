@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18532 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18549 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4652,17 +4652,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2021-10-05 at $74
 
 ## 1999 Pokémon Base Set Unlimited Blastoise #2/102 Holo
-`blastoise-base-set-unlimited-holo-2` · checked 2026-12-03 · Alt
+`blastoise-base-set-unlimited-holo-2` · checked 2026-12-04 · Alt, Fanatics Collect
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $7,900
-- **PSA 9**: 2 sales, newest 2026-11-30 at $786
-- **PSA 8**: 8 sales, newest 2026-11-29 at $320
+- **PSA 9**: 3 sales, newest 2026-11-30 at $786
+- **PSA 8**: 9 sales, newest 2026-11-29 at $320
 - **PSA 7**: 9 sales, newest 2026-12-01 at $215
 - **PSA 6**: 8 sales, newest 2026-11-30 at $200
 - **PSA 5**: 7 sales, newest 2026-11-30 at $123
 - **PSA 4**: 5 sales, newest 2026-12-01 at $77
 - **PSA 3**: 1 sale, newest 2026-11-29 at $74
 - **PSA 2**: 1 sale, newest 2026-12-01 at $92
+- **CGC 9**: 2 sales, newest 2026-02-18 at $555
+- **CGC 8.5**: 4 sales, newest 2026-02-09 at $250
+- **CGC 8**: 1 sale, newest 2025-12-01 at $144
+- **BGS 8.5**: 1 sale, newest 2026-07-25 at $310
+- **BGS 8**: 5 sales, newest 2026-10-23 at $300
+- **CGC 5**: 1 sale, newest 2021-05-24 at $90
+- **CGC 6**: 1 sale, newest 2025-12-01 at $70
 - **PSA 8.5**: 1 sale, newest 2026-11-28 at $400
 
 ## 1999 Pokémon Base Set Unlimited Chansey #3/102 Holo
