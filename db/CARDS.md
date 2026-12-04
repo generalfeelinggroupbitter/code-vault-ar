@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1218 cards, 19558 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1218 cards, 19561 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6876,12 +6876,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-11-26 at $4,455
 - **PSA 9**: 5 sales, newest 2026-12-03 at $900
 - **PSA 8**: 3 sales, newest 2026-11-26 at $435
-- **PSA 7**: 9 sales, newest 2026-09-09 at $425
+- **PSA 7**: 11 sales, newest 2026-09-09 at $425
 - **PSA 6**: 1 sale, newest 2026-05-11 at $200
 - **CGC 10**: 3 sales, newest 2026-11-23 at $1,260
 - **CGC 9**: 1 sale, newest 2026-06-07 at $800
 - **CGC 8**: 2 sales, newest 2024-12-12 at $110
-- **CGC 7**: 1 sale, newest 2026-11-02 at $348
+- **CGC 7**: 2 sales, newest 2026-11-02 at $348
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Yanma #193 Holo
 `yanma-japanese-neo-discovery-holo-193` · checked 2026-12-04 · -
