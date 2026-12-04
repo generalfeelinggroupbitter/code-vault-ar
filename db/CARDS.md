@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1208 cards, 19236 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1208 cards, 19267 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5567,6 +5567,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-29 at $323
 - **PSA 9**: 1 sale, newest 2026-10-18 at $100
 - **PSA 8**: 1 sale, newest 2026-10-09 at $35
+- **PSA 7**: 3 sales, newest 2026-10-23 at $25
 - **PSA 4**: 1 sale, newest 2024-06-28 at $31
 - **CGC 9**: 1 sale, newest 2026-03-27 at $27
 - **CGC 8**: 1 sale, newest 2026-11-10 at $35
@@ -5602,6 +5603,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 15 sales, newest 2026-10-04 at $354
 - **PSA 9**: 3 sales, newest 2026-11-23 at $131
+- **PSA 7**: 1 sale, newest 2024-06-10 at $22
 - **CGC 10**: 1 sale, newest 2025-10-13 at $71
 - **CGC 5**: 1 sale, newest 2024-10-09 at $40
 
@@ -5642,6 +5644,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 8 sales, newest 2026-12-03 at $900
 - **PSA 8**: 4 sales, newest 2024-02-26 at $90
 - **PSA 7**: 9 sales, newest 2026-04-15 at $238
+- **PSA 6**: 19 sales, newest 2026-03-21 at $175
+- **PSA 5**: 2 sales, newest 2026-08-26 at $200
+- **PSA 4**: 1 sale, newest 2025-02-28 at $105
 - **CGC 10**: 2 sales, newest 2025-09-11 at $1,320
 - **CGC 9**: 1 sale, newest 2024-08-04 at $100
 - **CGC 8.5**: 2 sales, newest 2026-12-03 at $228
@@ -5662,7 +5667,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-11-22 at $1,300
 - **PSA 9**: 1 sale, newest 2024-06-28 at $134
-- **PSA 7**: 1 sale, newest 2026-10-07 at $103
+- **PSA 7**: 2 sales, newest 2026-10-07 at $103
 - **PSA 5**: 1 sale, newest 2024-06-28 at $51
 - **CGC 6.5**: 1 sale, newest 2026-03-10 at $40
 
@@ -5671,6 +5676,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-11-12 at $294
 - **PSA 8**: 1 sale, newest 2021-07-06 at $53
+- **PSA 7**: 1 sale, newest 2024-11-03 at $12
 - **CGC 9**: 3 sales, newest 2026-12-01 at $66
 - **CGC 7**: 1 sale, newest 2026-11-06 at $20
 - **CGC 5**: 1 sale, newest 2024-03-26 at $20
@@ -5680,12 +5686,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2025-12-02 at $400
 - **PSA 9**: 1 sale, newest 2026-12-03 at $148
-- **PSA 7**: 1 sale, newest 2026-10-23 at $80
+- **PSA 7**: 2 sales, newest 2026-10-23 at $80
 
 ## 1999 Pokémon Japanese Neo Genesis Steelix #208 Holo
 `steelix-japanese-neo-genesis-holo-208` · checked 2026-12-04 · -
 
 - **PSA 9**: 6 sales, newest 2026-11-26 at $103
+- **PSA 7**: 1 sale, newest 2024-05-21 at $25
 - **CGC 10**: 2 sales, newest 2026-02-23 at $95
 - **CGC 8**: 2 sales, newest 2026-12-01 at $38
 
@@ -5695,7 +5702,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-29 at $435
 - **PSA 9**: 2 sales, newest 2026-11-09 at $105
 - **PSA 8**: 1 sale, newest 2026-12-02 at $38
-- **PSA 7**: 1 sale, newest 2026-11-19 at $25
+- **PSA 7**: 2 sales, newest 2026-11-19 at $25
 - **PSA 6**: 2 sales, newest 2026-11-15 at $39
 - **CGC 10**: 1 sale, newest 2025-02-03 at $75
 - **CGC 8.5**: 1 sale, newest 2026-04-02 at $25
