@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1311 cards, 21659 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1311 cards, 21721 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8848,16 +8848,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Entei #95 Holo
 `rocket-s-entei-japanese-vs-series-1st-edition-holo-95` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $1,900
+- **PSA 10**: 16 sales, newest 2026-12-03 at $1,900
+- **PSA 9**: 9 sales, newest 2026-11-03 at $650
+- **PSA 8**: 3 sales, newest 2026-10-30 at $672
 - **PSA 7**: 1 sale, newest 2026-11-30 at $336
+- **PSA 6**: 1 sale, newest 2025-11-30 at $100
+- **PSA 5**: 2 sales, newest 2026-08-16 at $275
 - **CGC 7**: 1 sale, newest 2026-11-16 at $288
 - **CGC Pristine 10**: 1 sale, newest 2026-04-27 at $1,466
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Raikou #94 Holo
 `rocket-s-raikou-japanese-vs-series-1st-edition-holo-94` · checked 2026-12-05 · -
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $1,376
-- **PSA 9**: 2 sales, newest 2026-11-30 at $408
+- **PSA 10**: 12 sales, newest 2026-12-03 at $1,376
+- **PSA 9**: 14 sales, newest 2026-11-30 at $408
+- **PSA 8**: 3 sales, newest 2026-11-02 at $425
+- **PSA 7**: 4 sales, newest 2026-10-13 at $345
+- **PSA 6**: 2 sales, newest 2026-09-24 at $248
+- **PSA 5**: 3 sales, newest 2026-08-12 at $152
+- **PSA 2**: 1 sale, newest 2026-08-15 at $95
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Suicune #96 Holo
 `rocket-s-suicune-japanese-vs-series-1st-edition-holo-96` · checked 2026-12-05 · -
