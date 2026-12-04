@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1264 cards, 20718 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1264 cards, 20746 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8296,17 +8296,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Celebi #251 Holo
 `shining-celebi-japanese-neo-destiny-holo-251` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2025-10-31 at $5,244
-- **PSA 9**: 3 sales, newest 2026-02-16 at $1,581
+- **PSA 10**: 3 sales, newest 2025-10-31 at $5,244
+- **PSA 9**: 6 sales, newest 2026-02-16 at $1,581
+- **PSA 8**: 4 sales, newest 2025-04-07 at $444
 - **PSA 7**: 2 sales, newest 2025-07-14 at $475
+- **PSA 6**: 2 sales, newest 2026-03-02 at $658
+- **CGC 9.5**: 1 sale, newest 2022-12-26 at $1,530
+- **CGC 8.5**: 2 sales, newest 2026-06-01 at $1,290
+- **CGC 7.5**: 1 sale, newest 2026-11-23 at $960
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Charizard #6 Holo
 `shining-charizard-japanese-neo-destiny-holo-6` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2026-05-23 at $101,600
-- **PSA 9**: 1 sale, newest 2025-06-15 at $3,825
-- **PSA 8**: 1 sale, newest 2025-09-06 at $2,561
+- **PSA 10**: 3 sales, newest 2026-06-15 at $132,000
+- **PSA 9**: 6 sales, newest 2026-10-26 at $15,000
+- **PSA 8**: 2 sales, newest 2026-06-22 at $11,400
 - **PSA 7**: 4 sales, newest 2026-05-28 at $4,250
+- **PSA 5**: 1 sale, newest 2026-08-31 at $3,360
+- **PSA 3**: 1 sale, newest 2026-06-29 at $1,920
+- **PSA 1**: 1 sale, newest 2026-03-04 at $1,481
+- **CGC 8.5**: 1 sale, newest 2026-03-16 at $4,680
+- **CGC 7**: 1 sale, newest 2025-12-09 at $1,700
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Kabutops #141 Holo
 `shining-kabutops-japanese-neo-destiny-holo-141` · checked 2026-12-05 · -

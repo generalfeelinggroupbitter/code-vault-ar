@@ -18,11 +18,30 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "Goldin",
   "eBay"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 7.5",
+   "usd": 960,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "CGC 8.5",
+   "usd": 1290,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 6",
+   "usd": 658,
+   "v": "Fanatics (buy now)"
+  },
   {
    "d": "2026-02-16",
    "g": "PSA 9",
@@ -34,6 +53,18 @@
    "g": "PSA 10",
    "usd": 5244,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-23",
+   "g": "PSA 9",
+   "usd": 1550,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "CGC 8.5",
+   "usd": 580,
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2025-08-10",
@@ -54,10 +85,70 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-04-07",
+   "g": "PSA 8",
+   "usd": 444,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-03-10",
+   "g": "PSA 9",
+   "usd": 960,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2024-12-12",
    "g": "PSA 7",
    "usd": 390.4,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-27",
+   "g": "PSA 10",
+   "usd": 4080,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-01-22",
+   "g": "PSA 10",
+   "usd": 4920,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-07-03",
+   "g": "PSA 8",
+   "usd": 420,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-01-23",
+   "g": "PSA 6",
+   "usd": 222,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-01-16",
+   "g": "PSA 8",
+   "usd": 420,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2022-12-26",
+   "g": "CGC 9.5",
+   "usd": 1530,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2022-12-05",
+   "g": "PSA 9",
+   "usd": 960,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2022-09-19",
+   "g": "PSA 8",
+   "usd": 408,
+   "v": "Fanatics (auction)"
   }
  ]
 }
