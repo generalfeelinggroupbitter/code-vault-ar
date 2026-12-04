@@ -39,5 +39,19 @@
   "eBay"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Origin",
+   "Omanyte came from Japanese Vending Series 3 (green), sold as peel-off sheets from vending machines from 24 November 1998. \"Vending\" is a fan nickname; the official name is Expansion Sheet. Cards were glossy, not matte."
+  ],
+  [
+   "Set",
+   "An Uncommon Stage 1 with 50 HP, drawn by Aya Kusube, that evolves from Mysterious Fossil. Its Pokémon Power Fossil Guidance flips a coin to fetch a Mysterious Fossil from the discard pile."
+  ],
+  [
+   "Collector note",
+   "The Series 3 sheets promoted the Evolution by Mail Campaign: send in Omanyte (or Kadabra, Machoke, Graveler or Haunter) with Bill's PC to MediaFactory before April 1999 and get the evolved holo promo back."
+  ]
+ ]
 }
