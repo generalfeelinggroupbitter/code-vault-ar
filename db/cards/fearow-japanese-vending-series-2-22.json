@@ -30,6 +30,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-06-02",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2023-06-23",
    "g": "PSA 7",
    "usd": 11.0,
@@ -38,13 +44,14 @@
  ],
  "note": "Japanese Vending Series 2 (Red) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
  "sources": [
-  "eBay (3-year)",
-  "Goldin"
+  "Goldin",
+  "eBay",
+  "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
+  "Goldin",
   "Heritage",
-  "Goldin"
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
