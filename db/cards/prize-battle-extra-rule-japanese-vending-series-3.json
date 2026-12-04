@@ -39,5 +39,19 @@
   "eBay"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Origin",
+   "Part of the third Japanese Vending Series, released 24 November 1998: 53 cards peeled off randomized sheets from a vending machine, never in booster packs."
+  ],
+  [
+   "Card",
+   "4 Prize Battle: each player sets out four Prize cards instead of six, and the first to take all four wins. Its rules are recommended for short play, like school break time."
+  ],
+  [
+   "Collector note",
+   "Extra Rule cards (Japanese: Osusume Rule, or Suggested Rule) were a Series 3 vending-sheet oddity, illustrated by Nobuyuki Habu and styled like Trainers with EXTRA RULE in the header. Extra Rule cards were released only in Japan."
+  ]
+ ]
 }

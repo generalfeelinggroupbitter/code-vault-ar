@@ -278,5 +278,19 @@
    "usd": 139,
    "v": "eBay (fixed price)"
   }
+ ],
+ "story": [
+  [
+   "Set",
+   "Awakening Legends launched in Japan on 23 November 2000, featuring 57 cards, 17 holo rares and no theme decks. Its English twin, Neo Revelation, came in September 2001."
+  ],
+  [
+   "Artist",
+   "Serebii credits Mitsuhiro Arita with this Kingdra, numbered 19/64 in English. Its Genetic Memory power lets it use any attack from its Basic or Evolution card without paying Energy."
+  ],
+  [
+   "Attack",
+   "Twister costs four Energy, deals 50 damage and flips two coins, discarding Energy for each heads. Two tails means it does nothing, not even damage."
+  ]
  ]
 }

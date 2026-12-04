@@ -260,5 +260,19 @@
    "usd": 73,
    "v": "Goldin (auction)"
   }
+ ],
+ "story": [
+  [
+   "Set",
+   "Awakening Legends launched in Japan on 23 November 2000, with 57 cards, 17 holos and no preconstructed theme decks. English Neo Revelation followed in September 2001."
+  ],
+  [
+   "Holo",
+   "Bulbapedia lists Starmie as Rare Holo in Japan but plain Rare in English, where it is 25/64. The credit reads Keita Komatsuya and CR CG gangs."
+  ],
+  [
+   "Card quirk",
+   "Core Stream lets you pick an Energy type and hit each opposing Pokémon carrying it for 20 damage, ignoring Weakness and Resistance. Spread damage was a neat trick in 2001."
+  ]
  ]
 }

@@ -254,5 +254,19 @@
    "usd": 150,
    "v": "Goldin (auction)"
   }
+ ],
+ "story": [
+  [
+   "Set",
+   "Awakening Legends arrived in Japan on 23 November 2000: 57 cards, 17 holo rares, and the first Pokémon set with no preconstructed theme decks. English fans got Neo Revelation in September 2001."
+  ],
+  [
+   "Artist",
+   "Shin-ichi Yoshida illustrated Aerodactyl, whose Japanese name is Ptera. Japan printed it as a Rare Holo; the English Neo Revelation version is numbered 15/64."
+  ],
+  [
+   "Card quirk",
+   "Its Pokémon Power, Prehistoric Memory, stops working while Aerodactyl is Asleep, Confused or Paralyzed. Even a borrowed attack still has to pay its own Energy cost."
+  ]
  ]
 }

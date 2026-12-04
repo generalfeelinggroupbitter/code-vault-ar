@@ -45,5 +45,19 @@
   "eBay"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Origin",
+   "Part of the third Japanese Vending Series, released 24 November 1998: 53 cards peeled off randomized sheets from a vending machine, never in booster packs."
+  ],
+  [
+   "Card",
+   "Players battle three times: own deck, swapped decks, own deck again. A win with your own deck scores 1 point, a win with your opponent's scores 2."
+  ],
+  [
+   "Collector note",
+   "Extra Rule cards (Japanese: Osusume Rule, or Suggested Rule) were a Series 3 vending-sheet oddity, illustrated by Nobuyuki Habu and styled like Trainers with EXTRA RULE in the header. Its warning: a deck that is too strong may lose after the exchange."
+  ]
+ ]
 }

@@ -343,5 +343,19 @@
  "asOf": "2026-12-04",
  "flags": [
   "PSA 9 sale of $519 on 2026-02-09 is far from the usual $84 (left out of the price)"
+ ],
+ "story": [
+  [
+   "Origin",
+   "Tyranitar (バンギラス, Bangiras) stomps through Crossing the Ruins..., the Japanese Neo 2 set released 7 July 2000. Neo Discovery is its English counterpart."
+  ],
+  [
+   "Quirk",
+   "Bulbapedia points out the card is level 54, though Pupitar does not evolve into Tyranitar until level 55 in the games."
+  ],
+  [
+   "Artist",
+   "Illustrated by Hironobu Yoshida. Trample flips a coin for each Benched Pokémon, which makes it a lively attack."
+  ]
  ]
 }
