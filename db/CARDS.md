@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1220 cards, 19578 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1221 cards, 19600 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6786,6 +6786,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `the-rocket-s-trap-gym-heroes-unlimited-holo-19` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $56
+
+## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Butterfree #12 Holo
+`butterfree-japanese-neo-discovery-holo-12` · checked 2026-12-04 · -
+
+- **PSA 10**: 5 sales, newest 2026-09-19 at $750
+- **PSA 9**: 11 sales, newest 2026-11-29 at $170
+- **PSA 8**: 1 sale, newest 2026-02-23 at $57
+- **PSA 7**: 1 sale, newest 2026-12-03 at $95
+- **Raw**: 4 sales, newest 2026-11-29 at $75
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Espeon #196 Holo
 `espeon-japanese-neo-discovery-holo-196` · checked 2026-12-04 · -
