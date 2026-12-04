@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1431 cards, 22476 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1432 cards, 22479 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68,6 +68,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `fearow-japanese-topsun-blue-back-22` · checked 2026-12-05 · -
 
 - **PSA 9**: 2 sales, newest 2026-12-03 at $64
+
+## 1995 Pokémon Japanese Topsun Blue Back Flareon #136
+`flareon-japanese-topsun-blue-back-136` · checked 2026-12-05 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-01-26 at $1,110
 
 ## 1995 Pokémon Japanese Topsun Blue Back Gengar #94
 `gengar-japanese-topsun-blue-back-94` · checked 2026-12-05 · -
@@ -326,6 +331,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `flareon-japanese-topsun-green-back-136` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-04-28 at $1,375
+- **PSA 9**: 2 sales, newest 2026-03-23 at $70
 
 ## 1995 Pokémon Japanese Topsun Green Back Golduck #55
 `golduck-japanese-topsun-green-back-55` · checked 2026-12-05 · -
