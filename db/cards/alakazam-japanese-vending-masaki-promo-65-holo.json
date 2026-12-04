@@ -1,0 +1,84 @@
+{
+ "id": "alakazam-japanese-vending-masaki-promo-65-holo",
+ "name": "1999 Pokémon Japanese Vending Masaki Promo Alakazam #65 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ALAKAZAM",
+  "VENDING",
+  "65"
+ ],
+ "not": [
+  "SIGNED",
+  "ERROR",
+  "MAIL-IN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 8",
+   "usd": 2492,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 7890,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 6900,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 2280,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 6",
+   "usd": 1525,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 7",
+   "usd": 1892,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 2313,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 6",
+   "usd": 1225,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 9",
+   "usd": 7516,
+   "v": "Alt (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set",
+ "note": "Alt sold only (90 days, auctions only; best offers and pending skipped). eBay, Goldin, Heritage, Fanatics not yet searched; version vs the 'Vending Series' Masaki sheet to be confirmed."
+}

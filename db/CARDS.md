@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1161 cards, 17946 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 17981 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3378,6 +3378,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-10-25 at $13
 - **CGC 5.5**: 1 sale, newest 2026-11-06 at $13
 
+## 1998 Pokémon Japanese Vending Mail-In Masaki Promo Machamp #68 Holo
+`machamp-japanese-vending-masaki-mail-in-promo-68-holo` · checked 2026-12-04 · Alt
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $51,300
+- **PSA 9**: 2 sales, newest 2026-11-29 at $2,308
+- **PSA 6**: 1 sale, newest 2026-12-02 at $700
+- **PSA 5**: 1 sale, newest 2026-11-22 at $560
+- **PSA 4**: 1 sale, newest 2026-11-22 at $360
+- **PSA 3**: 1 sale, newest 2026-11-29 at $355
+- **PSA 1**: 1 sale, newest 2026-11-22 at $173
+
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Caterpie #10
 `caterpie-japanese-vending-series-1-10` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
 
@@ -5536,6 +5547,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2024-12-21 at $3,000
 - **CGC 7.5**: 1 sale, newest 2025-12-21 at $6,437
 - **PSA Authentic**: 2 sales, newest 2026-05-19 at $8,000
+
+## 1999 Pokémon Japanese Vending Masaki Promo Alakazam #65 Holo
+`alakazam-japanese-vending-masaki-promo-65-holo` · checked 2026-12-04 · Alt
+
+- **PSA 9**: 3 sales, newest 2026-11-26 at $7,890
+- **PSA 8**: 3 sales, newest 2026-11-28 at $2,492
+- **PSA 7**: 1 sale, newest 2026-11-22 at $1,892
+- **PSA 6**: 2 sales, newest 2026-11-22 at $1,525
+
+## 1999 Pokémon Japanese Vending Masaki Promo Gengar #94 Holo
+`gengar-japanese-vending-masaki-promo-94-holo` · checked 2026-12-04 · Alt
+
+- **PSA 9**: 1 sale, newest 2026-11-26 at $23,926
+- **PSA 8**: 2 sales, newest 2026-11-29 at $12,600
+- **PSA 7**: 1 sale, newest 2026-11-29 at $7,442
+- **PSA 5**: 2 sales, newest 2026-11-29 at $4,800
+- **PSA 4**: 1 sale, newest 2026-11-29 at $4,680
+- **PSA 1**: 1 sale, newest 2026-11-28 at $3,851
+
+## 1999 Pokémon Japanese Vending Masaki Promo Golem #76 Holo
+`golem-japanese-vending-masaki-promo-76-holo` · checked 2026-12-04 · Alt
+
+- **PSA 7**: 1 sale, newest 2026-12-02 at $872
+- **PSA 6**: 3 sales, newest 2026-11-22 at $720
+- **PSA 4**: 1 sale, newest 2026-11-28 at $585
+
+## 1999 Pokémon Japanese Vending Masaki Promo Omastar #139 Holo
+`omastar-japanese-vending-masaki-promo-139-holo` · checked 2026-12-04 · Alt
+
+- **PSA 9**: 1 sale, newest 2026-11-22 at $3,840
+- **PSA 5**: 3 sales, newest 2026-11-28 at $710
+- **PSA 1**: 1 sale, newest 2026-11-29 at $480
 
 ## 1999 Pokémon Japanese Yamabuki City Gym Deck Sabrina's Alakazam #65 Holo
 `sabrina-s-alakazam-japanese-yamabuki-city-gym-deck-65-holo` · checked 2026-12-04 · eBay
