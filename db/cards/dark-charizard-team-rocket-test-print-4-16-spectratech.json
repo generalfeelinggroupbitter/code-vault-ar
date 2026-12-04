@@ -64,7 +64,7 @@
   "PSA 10",
   "Raw"
  ],
- "note": "Double-sided test print: Dark Charizard on one side, Rocket's Sneak Attack (#16) on the other. The Dark Charizard / Dark Gyarados holo test print is a different card. Graded almost only by CGC. Heritage not checked (sign-in wall).",
+ "note": "Double-sided test print: Dark Charizard on one side, Rocket's Sneak Attack (#16) on the other. The Dark Charizard / Dark Gyarados holo test print is a different card. Graded almost only by CGC. Heritage not checked (sign-in wall). Pop: CGC population report (Team Rocket - Unlimited - Test Prints, card 4 // 16), read 4 Dec 2026: two graded in all.",
  "sources": [
   "Alt",
   "Goldin"
@@ -94,5 +94,15 @@
   "area": "art",
   "source": "https://www.cgccards.com/news/article/9517/cgc-trading-cards-authenticate-team-rocket-test-prints/",
   "why": "Team Rocket test sheet dated March 2000, noted as UV-coated with Spectratech holofoil; holo card fronts on both sides."
- }
+ },
+ "pop": [
+  [
+   "CGC 9",
+   1
+  ],
+  [
+   "CGC 6",
+   1
+  ]
+ ]
 }

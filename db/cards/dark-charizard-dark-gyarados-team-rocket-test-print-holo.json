@@ -20,7 +20,7 @@
   }
  ],
  "noSales": [],
- "note": "Sister of the Dark Charizard / Rocket's Sneak Attack test print; a different card.",
+ "note": "Sister of the Dark Charizard / Rocket's Sneak Attack test print; a different card. Pop: CGC population report (Team Rocket - Unlimited - Test Prints, card 4 // 8), read 4 Dec 2026: two graded. CGC lists the reverse pairing (8 // 4, Dark Gyarados first) separately with a CGC 8.5 and a CGC 4.5.",
  "sources": [
   "Goldin"
  ],
@@ -48,5 +48,15 @@
   "area": "art",
   "source": "https://www.cgccards.com/news/article/9517/cgc-trading-cards-authenticate-team-rocket-test-prints/",
   "why": "Team Rocket test sheet dated March 2000, noted as UV-coated with Spectratech holofoil; holo card fronts on both sides."
- }
+ },
+ "pop": [
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC 8",
+   1
+  ]
+ ]
 }

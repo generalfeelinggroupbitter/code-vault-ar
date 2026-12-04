@@ -614,7 +614,7 @@
   }
  ],
  "noSales": [],
- "note": "Rarity Symbol version. The No Rarity Symbol first print is a different card that sells for many times more. The $750 PSA 2 (Heritage, 30 Sep 2026) is the Rarity Symbol holo per its lot title, so it stays; low-grade auction prices swing widely (checked 3 Dec 2026).",
+ "note": "Rarity Symbol version. The No Rarity Symbol first print is a different card that sells for many times more. The $750 PSA 2 (Heritage, 30 Sep 2026) is the Rarity Symbol holo per its lot title, so it stays; low-grade auction prices swing widely (checked 3 Dec 2026). Pop: CGC population report (Base Set - Japanese), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Alt",
   "Fanatics Collect",
@@ -649,5 +649,99 @@
   "area": "art",
   "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
   "why": "Japanese cards used the galaxy/cosmos foil from the first set; the English starlight pattern was not used in Japan."
- }
+ },
+ "pop": [
+  [
+   "CGC Perfect 10",
+   3
+  ],
+  [
+   "CGC Pristine 10",
+   17
+  ],
+  [
+   "CGC 10",
+   120
+  ],
+  [
+   "CGC 9.5",
+   34
+  ],
+  [
+   "CGC 9",
+   201
+  ],
+  [
+   "CGC 8.5",
+   246
+  ],
+  [
+   "CGC 8",
+   281
+  ],
+  [
+   "CGC 7.5",
+   229
+  ],
+  [
+   "CGC 7",
+   167
+  ],
+  [
+   "CGC 6.5",
+   231
+  ],
+  [
+   "CGC 6",
+   261
+  ],
+  [
+   "CGC 5.5",
+   295
+  ],
+  [
+   "CGC 5",
+   275
+  ],
+  [
+   "CGC 4.5",
+   248
+  ],
+  [
+   "CGC 4",
+   189
+  ],
+  [
+   "CGC 3.5",
+   152
+  ],
+  [
+   "CGC 3",
+   132
+  ],
+  [
+   "CGC 2.5",
+   84
+  ],
+  [
+   "CGC 2",
+   51
+  ],
+  [
+   "CGC 1.5",
+   42
+  ],
+  [
+   "CGC 1",
+   38
+  ],
+  [
+   "CGC Authentic",
+   146
+  ],
+  [
+   "CGC Authentic Altered",
+   92
+  ]
+ ]
 }

@@ -270,7 +270,7 @@
   "PSA 5",
   "PSA 6"
  ],
- "note": "Rarity Symbol version. The No Rarity Symbol first print is a different card that sells for many times more.",
+ "note": "Rarity Symbol version. The No Rarity Symbol first print is a different card that sells for many times more. Pop: CGC population report (Base Set - Japanese), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Alt",
   "Fanatics Collect",
@@ -301,5 +301,99 @@
   "area": "art",
   "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
   "why": "Japanese cards used the galaxy/cosmos foil from the first set; the English starlight pattern was not used in Japan."
- }
+ },
+ "pop": [
+  [
+   "CGC Perfect 10",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   17
+  ],
+  [
+   "CGC 10",
+   87
+  ],
+  [
+   "CGC 9.5",
+   13
+  ],
+  [
+   "CGC 9",
+   183
+  ],
+  [
+   "CGC 8.5",
+   229
+  ],
+  [
+   "CGC 8",
+   167
+  ],
+  [
+   "CGC 7.5",
+   170
+  ],
+  [
+   "CGC 7",
+   130
+  ],
+  [
+   "CGC 6.5",
+   141
+  ],
+  [
+   "CGC 6",
+   121
+  ],
+  [
+   "CGC 5.5",
+   127
+  ],
+  [
+   "CGC 5",
+   107
+  ],
+  [
+   "CGC 4.5",
+   92
+  ],
+  [
+   "CGC 4",
+   70
+  ],
+  [
+   "CGC 3.5",
+   49
+  ],
+  [
+   "CGC 3",
+   37
+  ],
+  [
+   "CGC 2.5",
+   22
+  ],
+  [
+   "CGC 2",
+   17
+  ],
+  [
+   "CGC 1.5",
+   5
+  ],
+  [
+   "CGC 1",
+   9
+  ],
+  [
+   "CGC Authentic",
+   14
+  ],
+  [
+   "CGC Authentic Altered",
+   14
+  ]
+ ]
 }
