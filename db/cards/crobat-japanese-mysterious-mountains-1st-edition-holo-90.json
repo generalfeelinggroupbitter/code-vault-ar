@@ -16,8 +16,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
-  "CARDDASS"
+  "CARDDASS",
+  "EXPEDITION"
  ],
  "certs": {},
  "sales": [
@@ -26,6 +26,12 @@
    "g": "CGC 5",
    "usd": 600.0,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 2500.0,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2026-10-06",
@@ -70,6 +76,12 @@
    "v": "eBay (auction, 13 bids)"
   },
   {
+   "d": "2026-06-07",
+   "g": "BGS 9.5",
+   "usd": 2325.0,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
    "d": "2026-05-18",
    "g": "PSA 10",
    "usd": 5490.0,
@@ -79,6 +91,18 @@
    "d": "2026-05-06",
    "g": "PSA 10",
    "usd": 7400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-12-26",
+   "g": "PSA 10",
+   "usd": 2433.32,
+   "v": "eBay (buy now, 3 sold)"
+  },
+  {
+   "d": "2025-06-19",
+   "g": "PSA 10",
+   "usd": 2000.0,
    "v": "eBay (buy now)"
   }
  ],

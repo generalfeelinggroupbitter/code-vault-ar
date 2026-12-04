@@ -6,7 +6,8 @@
  "nonHolo": false,
  "match": [
   "GENGAR",
-  "MYSTERIOUS MOUNTAINS"
+  "MYSTERIOUS MOUNTAINS",
+  "#044"
  ],
  "not": [
   "SIGNED",
@@ -15,8 +16,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED"
  ],
@@ -27,6 +28,12 @@
    "g": "PSA 10",
    "usd": 19999.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 6",
+   "usd": 2375.0,
+   "v": "eBay (auction, 20 bids)"
   },
   {
    "d": "2026-11-15",
@@ -59,9 +66,27 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-07-18",
+   "g": "PSA 7",
+   "usd": 2225.0,
+   "v": "eBay (auction, 12 bids)"
+  },
+  {
+   "d": "2026-07-07",
+   "g": "PSA 7",
+   "usd": 2555.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
    "d": "2026-04-29",
    "g": "TAG 9",
    "usd": 4000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-14",
+   "g": "PSA 7",
+   "usd": 2150.0,
    "v": "eBay (buy now)"
   },
   {
@@ -77,10 +102,22 @@
    "v": "eBay (auction, 38 bids)"
   },
   {
+   "d": "2026-01-15",
+   "g": "PSA 8",
+   "usd": 2200.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-11-09",
    "g": "PSA 10",
    "usd": 6300.0,
    "v": "eBay (auction, 40 bids)"
+  },
+  {
+   "d": "2025-10-27",
+   "g": "PSA 8",
+   "usd": 2000.0,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2025-10-19",

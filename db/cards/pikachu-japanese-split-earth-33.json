@@ -15,8 +15,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED",
   "HOLO"
@@ -24,16 +24,40 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 2151.0,
+   "v": "eBay (auction, 29 bids)"
+  },
+  {
    "d": "2026-10-19",
    "g": "PSA 8",
    "usd": 162.0,
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 2175.0,
+   "v": "eBay (auction, 91 bids)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 2281.66,
+   "v": "eBay (auction, 42 bids)"
+  },
+  {
    "d": "2026-08-28",
    "g": "PSA 10",
    "usd": 2709.0,
    "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 10",
+   "usd": 2458.0,
+   "v": "eBay (auction, 25 bids)"
   },
   {
    "d": "2026-07-21",

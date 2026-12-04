@@ -1,0 +1,57 @@
+{
+ "id": "tyranitar-japanese-wind-from-the-sea-1st-edition-70",
+ "name": "2002 Pokémon Japanese Wind from the Sea Tyranitar #070 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "TYRANITAR",
+  "WIND FROM THE SEA",
+  "1ST EDITION",
+  "#070"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "EXPEDITION",
+  "HOLO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 1220.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 10",
+   "usd": 921.0,
+   "v": "eBay (auction, 142 bids)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "PSA 10",
+   "usd": 1100.0,
+   "v": "eBay (auction, 3 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Wind from the Sea (e-Card), card 070/087. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

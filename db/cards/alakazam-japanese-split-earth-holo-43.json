@@ -6,7 +6,8 @@
  "nonHolo": false,
  "match": [
   "ALAKAZAM",
-  "SPLIT EARTH"
+  "SPLIT EARTH",
+  "#043"
  ],
  "not": [
   "SIGNED",
@@ -15,8 +16,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED"
  ],

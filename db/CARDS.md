@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1143 cards, 15271 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1161 cards, 15691 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8356,23 +8356,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Arcanine #017 Holo (Unlimited)
 `arcanine-japanese-mysterious-mountains-holo-17` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $4,500
+- **PSA 10**: 2 sales, newest 2026-10-05 at $4,500
+
+## 2002 Pokémon Japanese Mysterious Mountains Arcanine #017 Holo 1st Edition
+`arcanine-japanese-mysterious-mountains-1st-edition-holo-17` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 8 sales, newest 2026-11-25 at $2,025
+- **CGC 10**: 1 sale, newest 2026-05-07 at $2,350
+
+## 2002 Pokémon Japanese Mysterious Mountains Articuno #031 Holo (Unlimited)
+`articuno-japanese-mysterious-mountains-holo-31` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 4 sales, newest 2026-11-21 at $2,950
 
 ## 2002 Pokémon Japanese Mysterious Mountains Articuno #031 Holo 1st Edition
-`articuno-japanese-mysterious-mountains-1st-edition-holo-31` · checked 2026-12-04 · Fanatics Collect
+`articuno-japanese-mysterious-mountains-1st-edition-holo-31` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 2 sales, newest 2026-11-02 at $1,860
 - **PSA 8**: 1 sale, newest 2026-11-30 at $432
 
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo (Unlimited)
-`beedrill-japanese-mysterious-mountains-holo-5` · checked 2026-12-04 · Fanatics Collect
+`beedrill-japanese-mysterious-mountains-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 9**: 1 sale, newest 2026-10-26 at $228
 - **CGC 7**: 1 sale, newest 2026-11-02 at $60
 - **CGC 5.5**: 1 sale, newest 2026-11-02 at $47
 
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo 1st Edition
-`beedrill-japanese-mysterious-mountains-1st-edition-holo-5` · checked 2026-12-04 · Fanatics Collect
+`beedrill-japanese-mysterious-mountains-1st-edition-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 7**: 1 sale, newest 2026-11-02 at $82
 - **CGC 6.5**: 1 sale, newest 2026-11-02 at $43
@@ -8380,18 +8391,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Celebi #091 Holo (Crystal type) (Unlimited)
 `celebi-japanese-mysterious-mountains-holo-91` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2026-01-21 at $11,000
+- **PSA 10**: 4 sales, newest 2026-01-21 at $11,000
 - **PSA 9**: 1 sale, newest 2026-11-30 at $3,720
 - **CGC 4**: 1 sale, newest 2026-11-16 at $1,230
 
 ## 2002 Pokémon Japanese Mysterious Mountains Celebi #091 Holo (Crystal type) 1st Edition
 `celebi-japanese-mysterious-mountains-1st-edition-holo-91` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 8 sales, newest 2026-09-08 at $10,020
-- **PSA 9**: 6 sales, newest 2026-09-13 at $4,650
+- **PSA 10**: 18 sales, newest 2026-09-08 at $10,020
+- **PSA 9**: 7 sales, newest 2026-09-13 at $4,650
 - **PSA 8**: 2 sales, newest 2026-12-02 at $6,850
 - **PSA 7**: 1 sale, newest 2026-09-22 at $4,100
 - **BGS 9.5**: 1 sale, newest 2026-03-01 at $6,788
+- **CGC 7.5**: 1 sale, newest 2026-08-21 at $2,331
+- **PSA 1.5**: 1 sale, newest 2026-09-13 at $2,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) (Unlimited)
 `charizard-japanese-mysterious-mountains-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
@@ -8399,8 +8412,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-30 at $52,107
 - **PSA 9**: 5 sales, newest 2026-11-09 at $14,719
 - **PSA 8**: 1 sale, newest 2026-03-17 at $10,500
-- **PSA 5**: 1 sale, newest 2026-04-10 at $6,450
+- **PSA 5**: 2 sales, newest 2026-04-10 at $6,450
 - **PSA 4**: 1 sale, newest 2026-10-26 at $5,520
+- **PSA 3**: 1 sale, newest 2026-02-26 at $2,910
 - **PSA 1**: 1 sale, newest 2026-07-05 at $5,400
 - **BGS 9.5**: 1 sale, newest 2023-12-16 at $4,250
 - **BGS 9**: 1 sale, newest 2026-06-25 at $10,607
@@ -8411,149 +8425,184 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 18 sales, newest 2026-11-09 at $66,000
 - **PSA 9**: 9 sales, newest 2026-11-29 at $9,350
-- **PSA 8**: 1 sale, newest 2026-05-20 at $10,700
-- **PSA 7**: 4 sales, newest 2026-08-21 at $8,500
+- **PSA 8**: 2 sales, newest 2026-05-20 at $10,700
+- **PSA 7**: 5 sales, newest 2026-08-21 at $8,500
 - **PSA 6**: 1 sale, newest 2026-11-15 at $7,300
-- **PSA 5**: 1 sale, newest 2026-04-12 at $6,600
-- **PSA 4**: 1 sale, newest 2026-05-30 at $5,400
-- **PSA 2**: 1 sale, newest 2026-11-09 at $5,000
+- **PSA 5**: 2 sales, newest 2026-04-12 at $6,600
+- **PSA 4**: 2 sales, newest 2026-05-30 at $5,400
+- **PSA 2**: 3 sales, newest 2026-11-09 at $5,000
 - **PSA 1**: 1 sale, newest 2026-05-10 at $4,000
 - **CGC 10**: 1 sale, newest 2025-08-12 at $11,000
-- **CGC 8.5**: 1 sale, newest 2025-08-08 at $4,400
+- **CGC 8.5**: 2 sales, newest 2025-08-08 at $4,400
 - **BGS 10**: 1 sale, newest 2024-08-14 at $33,433
 - **BGS 9.5**: 3 sales, newest 2026-04-23 at $16,100
 - **BGS 9**: 1 sale, newest 2024-02-13 at $5,000
+- **BGS 4.5**: 1 sale, newest 2026-05-11 at $3,000
 - **CGC 3.5**: 1 sale, newest 2026-05-17 at $4,000
+- **CGC 4**: 2 sales, newest 2026-06-22 at $3,995
 
 ## 2002 Pokémon Japanese Mysterious Mountains Crobat #090 Holo (Crystal type) (Unlimited)
 `crobat-japanese-mysterious-mountains-holo-90` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-09-06 at $6,500
+- **PSA 10**: 4 sales, newest 2026-09-06 at $6,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Crobat #090 Holo (Crystal type) 1st Edition
 `crobat-japanese-mysterious-mountains-1st-edition-holo-90` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 9 sales, newest 2026-10-06 at $12,000
+- **PSA 10**: 11 sales, newest 2026-10-06 at $12,000
+- **PSA 8**: 1 sale, newest 2026-10-08 at $2,500
+- **BGS 9.5**: 1 sale, newest 2026-06-07 at $2,325
 - **CGC 5**: 1 sale, newest 2026-11-23 at $600
 
 ## 2002 Pokémon Japanese Mysterious Mountains Dewgong #025 Holo (Unlimited)
-`dewgong-japanese-mysterious-mountains-holo-25` · checked 2026-12-04 · Fanatics Collect
+`dewgong-japanese-mysterious-mountains-holo-25` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 7**: 1 sale, newest 2026-11-02 at $62
 - **CGC 6.5**: 1 sale, newest 2026-11-02 at $44
 
 ## 2002 Pokémon Japanese Mysterious Mountains Dewgong #025 Holo 1st Edition
-`dewgong-japanese-mysterious-mountains-1st-edition-holo-25` · checked 2026-12-04 · Fanatics Collect
+`dewgong-japanese-mysterious-mountains-1st-edition-holo-25` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-11-09 at $630
 - **CGC 5.5**: 1 sale, newest 2026-11-02 at $54
+
+## 2002 Pokémon Japanese Mysterious Mountains Gengar #043 (Unlimited)
+`gengar-japanese-mysterious-mountains-43` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-10-12 at $3,800
+
+## 2002 Pokémon Japanese Mysterious Mountains Gengar #043 1st Edition
+`gengar-japanese-mysterious-mountains-1st-edition-43` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 5 sales, newest 2026-08-15 at $3,400
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo (Unlimited)
 `gengar-japanese-mysterious-mountains-holo-44` · checked 2026-12-04 · eBay (3-year)
 
 - **PSA 10**: 7 sales, newest 2026-11-27 at $20,000
 - **PSA 9**: 2 sales, newest 2026-10-07 at $7,200
-- **PSA 8**: 1 sale, newest 2026-09-14 at $4,500
+- **PSA 8**: 3 sales, newest 2026-09-14 at $4,500
+- **PSA 7**: 3 sales, newest 2026-07-18 at $2,225
+- **PSA 6**: 1 sale, newest 2026-11-18 at $2,375
 - **CGC 10**: 1 sale, newest 2026-11-15 at $8,250
 - **TAG 9**: 1 sale, newest 2026-04-29 at $4,000
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo 1st Edition
 `gengar-japanese-mysterious-mountains-1st-edition-holo-44` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 37 sales, newest 2026-11-30 at $12,810
-- **PSA 9**: 16 sales, newest 2026-11-25 at $4,650
-- **PSA 7**: 2 sales, newest 2026-11-23 at $3,240
+- **PSA 10**: 48 sales, newest 2026-11-30 at $12,810
+- **PSA 9**: 25 sales, newest 2026-11-25 at $4,650
+- **PSA 8**: 14 sales, newest 2026-09-13 at $3,600
+- **PSA 7**: 5 sales, newest 2026-11-23 at $3,240
+- **PSA 6**: 1 sale, newest 2026-10-31 at $2,850
+- **PSA 5**: 2 sales, newest 2026-08-29 at $2,250
 - **CGC 10**: 2 sales, newest 2026-10-22 at $11,750
-- **CGC 9**: 1 sale, newest 2026-08-24 at $4,544
-- **BGS 8**: 1 sale, newest 2026-12-02 at $3,500
+- **CGC 9**: 2 sales, newest 2026-08-24 at $4,544
+- **CGC 8**: 1 sale, newest 2026-06-21 at $2,650
+- **BGS 8**: 2 sales, newest 2026-12-02 at $3,500
 - **TAG 9**: 1 sale, newest 2026-11-22 at $4,051
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gyarados #028 Holo (Unlimited)
 `gyarados-japanese-mysterious-mountains-holo-28` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-11-04 at $10,000
+- **PSA 10**: 5 sales, newest 2026-11-04 at $10,000
 - **PSA 8**: 1 sale, newest 2026-11-30 at $1,140
+- **BGS 10**: 1 sale, newest 2025-08-31 at $2,750
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gyarados #028 Holo 1st Edition
 `gyarados-japanese-mysterious-mountains-1st-edition-holo-28` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 17 sales, newest 2026-11-16 at $5,280
+- **PSA 10**: 18 sales, newest 2026-11-16 at $5,280
+- **PSA 9**: 4 sales, newest 2026-11-24 at $2,176
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $870
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo (Unlimited)
 `houndoom-japanese-mysterious-mountains-holo-70` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2026-10-05 at $6,000
+- **PSA 10**: 5 sales, newest 2026-10-05 at $6,000
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo 1st Edition
-`houndoom-japanese-mysterious-mountains-1st-edition-holo-70` · checked 2026-12-04 · Fanatics Collect
+`houndoom-japanese-mysterious-mountains-1st-edition-holo-70` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
+- **PSA 10**: 12 sales, newest 2026-11-06 at $3,875
 - **PSA 9**: 1 sale, newest 2026-11-30 at $870
 
 ## 2002 Pokémon Japanese Mysterious Mountains Machamp #053 Holo (Unlimited)
-`machamp-japanese-mysterious-mountains-holo-53` · checked 2026-12-04 · Fanatics Collect
+`machamp-japanese-mysterious-mountains-holo-53` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
+- **PSA 10**: 1 sale, newest 2026-05-19 at $2,158
 - **CGC 6**: 1 sale, newest 2026-11-09 at $72
 
 ## 2002 Pokémon Japanese Mysterious Mountains Machamp #053 Holo 1st Edition
-`machamp-japanese-mysterious-mountains-1st-edition-holo-53` · checked 2026-12-04 · Fanatics Collect
+`machamp-japanese-mysterious-mountains-1st-edition-holo-53` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 8**: 2 sales, newest 2026-11-05 at $192
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $98
 
 ## 2002 Pokémon Japanese Mysterious Mountains Magcargo #056 Holo (Unlimited)
-`magcargo-japanese-mysterious-mountains-holo-56` · checked 2026-12-04 · Fanatics Collect
+`magcargo-japanese-mysterious-mountains-holo-56` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 8**: 1 sale, newest 2026-11-09 at $89
 
 ## 2002 Pokémon Japanese Mysterious Mountains Magcargo #056 Holo 1st Edition
-`magcargo-japanese-mysterious-mountains-1st-edition-holo-56` · checked 2026-12-04 · Fanatics Collect
+`magcargo-japanese-mysterious-mountains-1st-edition-holo-56` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 6**: 1 sale, newest 2026-11-06 at $100
 
 ## 2002 Pokémon Japanese Mysterious Mountains Moltres #019 Holo (Unlimited)
-`moltres-japanese-mysterious-mountains-holo-19` · checked 2026-12-04 · Fanatics Collect
+`moltres-japanese-mysterious-mountains-holo-19` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 8**: 1 sale, newest 2026-11-30 at $312
 
 ## 2002 Pokémon Japanese Mysterious Mountains Moltres #019 Holo 1st Edition
-`moltres-japanese-mysterious-mountains-1st-edition-holo-19` · checked 2026-12-04 · Fanatics Collect
+`moltres-japanese-mysterious-mountains-1st-edition-holo-19` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-11-09 at $1,350
 
 ## 2002 Pokémon Japanese Mysterious Mountains Nidoqueen #010 Holo (Unlimited)
-`nidoqueen-japanese-mysterious-mountains-holo-10` · checked 2026-12-04 · Fanatics Collect
+`nidoqueen-japanese-mysterious-mountains-holo-10` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 8**: 1 sale, newest 2026-11-02 at $89
 - **CGC 5.5**: 1 sale, newest 2026-11-02 at $43
 - **CGC 6**: 1 sale, newest 2026-11-02 at $52
 
 ## 2002 Pokémon Japanese Mysterious Mountains Nidoqueen #010 Holo 1st Edition
-`nidoqueen-japanese-mysterious-mountains-1st-edition-holo-10` · checked 2026-12-04 · Fanatics Collect
+`nidoqueen-japanese-mysterious-mountains-1st-edition-holo-10` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-11-11 at $975
 
 ## 2002 Pokémon Japanese Mysterious Mountains Piloswine #034 Holo 1st Edition
-`piloswine-japanese-mysterious-mountains-1st-edition-holo-34` · checked 2026-12-04 · Fanatics Collect
+`piloswine-japanese-mysterious-mountains-1st-edition-holo-34` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 6**: 1 sale, newest 2026-11-09 at $59
 - **CGC 6.5**: 1 sale, newest 2026-11-09 at $52
 
-## 2002 Pokémon Japanese Mysterious Mountains Steelix #074 Holo (Unlimited)
-`steelix-japanese-mysterious-mountains-holo-74` · checked 2026-12-04 · Fanatics Collect
+## 2002 Pokémon Japanese Mysterious Mountains Snorlax #062 1st Edition
+`snorlax-japanese-mysterious-mountains-1st-edition-62` · checked 2026-12-04 · eBay (3-year)
 
+- **PSA 10**: 11 sales, newest 2026-11-14 at $2,075
+
+## 2002 Pokémon Japanese Mysterious Mountains Steelix #074 Holo (Unlimited)
+`steelix-japanese-mysterious-mountains-holo-74` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-10-09 at $2,000
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $174
 
 ## 2002 Pokémon Japanese Mysterious Mountains Xatu #047 Holo (Unlimited)
-`xatu-japanese-mysterious-mountains-holo-47` · checked 2026-12-04 · Fanatics Collect
+`xatu-japanese-mysterious-mountains-holo-47` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 7**: 1 sale, newest 2026-11-02 at $50
 
 ## 2002 Pokémon Japanese Mysterious Mountains Xatu #047 Holo 1st Edition
-`xatu-japanese-mysterious-mountains-1st-edition-holo-47` · checked 2026-12-04 · Fanatics Collect
+`xatu-japanese-mysterious-mountains-1st-edition-holo-47` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 9**: 1 sale, newest 2026-11-16 at $174
 - **CGC 8**: 1 sale, newest 2026-11-09 at $50
+
+## 2002 Pokémon Japanese Split Earth Alakazam #042 1st Edition
+`alakazam-japanese-split-earth-1st-edition-42` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-09-19 at $2,400
 
 ## 2002 Pokémon Japanese Split Earth Alakazam #043 Holo (Unlimited)
 `alakazam-japanese-split-earth-holo-43` · checked 2026-12-04 · eBay (3-year)
@@ -8563,10 +8612,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Alakazam #043 Holo 1st Edition
 `alakazam-japanese-split-earth-1st-edition-holo-43` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-10-31 at $2,800
+- **PSA 10**: 15 sales, newest 2026-11-26 at $2,125
 
 ## 2002 Pokémon Japanese Split Earth Crobat #009 Holo 1st Edition
-`crobat-japanese-split-earth-1st-edition-holo-9` · checked 2026-12-04 · Fanatics Collect
+`crobat-japanese-split-earth-1st-edition-holo-9` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 2 sales, newest 2026-10-26 at $810
 - **CGC 7**: 1 sale, newest 2026-11-09 at $86
@@ -8580,11 +8629,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Flareon #017 Holo 1st Edition
 `flareon-japanese-split-earth-1st-edition-holo-17` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-14 at $3,000
+- **PSA 10**: 13 sales, newest 2026-10-14 at $3,000
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $252
 
 ## 2002 Pokémon Japanese Split Earth Forretress #075 Holo 1st Edition
-`forretress-japanese-split-earth-1st-edition-holo-75` · checked 2026-12-04 · Fanatics Collect
+`forretress-japanese-split-earth-1st-edition-holo-75` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 8.5**: 1 sale, newest 2026-11-09 at $62
 - **CGC 6**: 1 sale, newest 2026-11-02 at $42
@@ -8593,15 +8642,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `golem-japanese-split-earth-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
 - **PSA 10**: 4 sales, newest 2026-11-30 at $4,575
+- **PSA 8**: 1 sale, newest 2026-11-14 at $2,600
 - **CGC 10**: 1 sale, newest 2026-02-16 at $1,643
 - **CGC 7**: 1 sale, newest 2026-11-16 at $960
+- **BGS 8.5**: 1 sale, newest 2026-05-27 at $1,815
 
 ## 2002 Pokémon Japanese Split Earth Golem #089 Holo (Crystal type) 1st Edition
 `golem-japanese-split-earth-1st-edition-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 16 sales, newest 2026-10-08 at $10,000
-- **PSA 9**: 4 sales, newest 2026-10-26 at $2,760
+- **PSA 10**: 21 sales, newest 2026-10-08 at $10,000
+- **PSA 9**: 7 sales, newest 2026-10-26 at $2,760
+- **PSA 8**: 2 sales, newest 2026-11-20 at $2,150
 - **CGC 9.5**: 1 sale, newest 2026-10-07 at $5,200
+- **BGS 9**: 1 sale, newest 2026-08-30 at $1,692
 
 ## 2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo (Crystal type, Unlimited)
 `ho-oh-japanese-split-earth-holo-91` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Fanatics Collect
@@ -8653,9 +8706,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-04-09 at $1,250
 
 ## 2002 Pokémon Japanese Split Earth Jolteon #037 Holo 1st Edition
-`jolteon-japanese-split-earth-1st-edition-holo-37` · checked 2026-12-04 · Fanatics Collect
+`jolteon-japanese-split-earth-1st-edition-holo-37` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $2,000
+- **PSA 10**: 3 sales, newest 2026-10-22 at $2,000
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #058 Holo 1st Edition
 `kabutops-japanese-split-earth-1st-edition-holo-58` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
@@ -8667,83 +8720,94 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Kabutops #090 Holo (Crystal type) (Unlimited)
 `kabutops-japanese-split-earth-holo-90` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 3 sales, newest 2026-08-20 at $6,300
+- **PSA 10**: 4 sales, newest 2026-08-20 at $6,300
+- **PSA 8**: 1 sale, newest 2026-04-09 at $1,900
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #090 Holo (Crystal type) 1st Edition
 `kabutops-japanese-split-earth-1st-edition-holo-90` · checked 2026-12-04 · Goldin, eBay (3-year)
 
-- **PSA 10**: 11 sales, newest 2026-10-02 at $9,000
-- **PSA 9**: 1 sale, newest 2026-10-24 at $3,500
+- **PSA 10**: 13 sales, newest 2026-10-02 at $9,000
+- **PSA 9**: 2 sales, newest 2026-10-24 at $3,500
 
 ## 2002 Pokémon Japanese Split Earth Ledian #007 Holo (Unlimited)
-`ledian-japanese-split-earth-holo-7` · checked 2026-12-04 · Fanatics Collect
+`ledian-japanese-split-earth-holo-7` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 7**: 1 sale, newest 2026-11-16 at $74
 - **CGC 8.5**: 1 sale, newest 2026-11-02 at $86
 - **CGC 6.5**: 1 sale, newest 2026-11-09 at $58
 
 ## 2002 Pokémon Japanese Split Earth Ledian #007 Holo 1st Edition
-`ledian-japanese-split-earth-1st-edition-holo-7` · checked 2026-12-04 · Fanatics Collect
+`ledian-japanese-split-earth-1st-edition-holo-7` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 8**: 1 sale, newest 2026-11-02 at $84
 - **CGC 6.5**: 1 sale, newest 2026-11-09 at $58
 
 ## 2002 Pokémon Japanese Split Earth Magcargo #020 Holo 1st Edition
-`magcargo-japanese-split-earth-1st-edition-holo-20` · checked 2026-12-04 · Fanatics Collect
+`magcargo-japanese-split-earth-1st-edition-holo-20` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 2 sales, newest 2026-11-09 at $528
 
 ## 2002 Pokémon Japanese Split Earth Pikachu #033 (Unlimited)
 `pikachu-japanese-split-earth-33` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2026-08-28 at $2,709
+- **PSA 10**: 6 sales, newest 2026-11-14 at $2,151
 - **PSA 8**: 1 sale, newest 2026-10-19 at $162
 
 ## 2002 Pokémon Japanese Split Earth Pikachu #033 1st Edition
 `pikachu-japanese-split-earth-1st-edition-33` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 6 sales, newest 2026-10-30 at $2,949
+- **PSA 10**: 18 sales, newest 2026-11-14 at $2,247
 - **CGC 9**: 1 sale, newest 2026-10-26 at $113
 
 ## 2002 Pokémon Japanese Split Earth Poliwrath #052 Holo (Unlimited)
 `poliwrath-japanese-split-earth-holo-52` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2026-10-04 at $3,000
+- **PSA 10**: 8 sales, newest 2026-10-04 at $3,000
 - **PSA 9**: 1 sale, newest 2026-10-30 at $1,050
+
+## 2002 Pokémon Japanese Split Earth Poliwrath #052 Holo 1st Edition
+`poliwrath-japanese-split-earth-1st-edition-holo-52` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 5 sales, newest 2026-10-13 at $1,700
 
 ## 2002 Pokémon Japanese Split Earth Raichu #035 Holo (Unlimited)
 `raichu-japanese-split-earth-holo-35` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $4,500
+- **PSA 10**: 2 sales, newest 2026-10-18 at $4,500
 
 ## 2002 Pokémon Japanese Split Earth Raichu #035 Holo 1st Edition
-`raichu-japanese-split-earth-1st-edition-holo-35` · checked 2026-12-04 · Fanatics Collect
+`raichu-japanese-split-earth-1st-edition-holo-35` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $1,980
+- **PSA 10**: 2 sales, newest 2026-10-26 at $1,980
 
 ## 2002 Pokémon Japanese Split Earth Raikou #039 Holo (Unlimited)
 `raikou-japanese-split-earth-holo-39` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $3,000
+- **PSA 10**: 2 sales, newest 2026-10-04 at $3,000
 
 ## 2002 Pokémon Japanese Split Earth Raikou #039 Holo 1st Edition
-`raikou-japanese-split-earth-1st-edition-holo-39` · checked 2026-12-04 · Fanatics Collect
+`raikou-japanese-split-earth-1st-edition-holo-39` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $1,770
+- **PSA 10**: 8 sales, newest 2026-11-02 at $1,770
 
 ## 2002 Pokémon Japanese Split Earth Rhydon #055 Holo (Unlimited)
-`rhydon-japanese-split-earth-holo-55` · checked 2026-12-04 · Fanatics Collect
+`rhydon-japanese-split-earth-holo-55` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $101
 
 ## 2002 Pokémon Japanese Split Earth Rhydon #055 Holo 1st Edition
-`rhydon-japanese-split-earth-1st-edition-holo-55` · checked 2026-12-04 · Fanatics Collect
+`rhydon-japanese-split-earth-1st-edition-holo-55` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-11-16 at $540
 - **PSA 8**: 1 sale, newest 2026-11-30 at $132
 
+## 2002 Pokémon Japanese Split Earth Starmie #045 Holo (Unlimited)
+`starmie-japanese-split-earth-holo-45` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-10-20 at $2,500
+
 ## 2002 Pokémon Japanese Split Earth Umbreon #071 (Unlimited)
-`umbreon-japanese-split-earth-71` · checked 2026-12-04 · Fanatics Collect
+`umbreon-japanese-split-earth-71` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $1,560
 - **PSA 9**: 1 sale, newest 2026-11-23 at $468
@@ -8751,13 +8815,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Umbreon #071 1st Edition
 `umbreon-japanese-split-earth-1st-edition-71` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $2,650
+- **PSA 10**: 9 sales, newest 2026-11-01 at $2,650
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #072 Holo (Unlimited)
 `umbreon-japanese-split-earth-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 9 sales, newest 2026-10-26 at $17,400
-- **PSA 9**: 5 sales, newest 2026-11-30 at $3,600
+- **PSA 10**: 13 sales, newest 2026-10-26 at $17,400
+- **PSA 9**: 9 sales, newest 2026-11-30 at $3,600
+- **PSA 8**: 1 sale, newest 2026-09-16 at $2,400
+- **PSA 7**: 3 sales, newest 2026-11-23 at $2,000
 - **CGC 9.5**: 1 sale, newest 2026-01-15 at $2,900
 - **CGC 5.5**: 1 sale, newest 2026-11-16 at $930
 - **TAG 10**: 1 sale, newest 2026-10-26 at $19,764
@@ -8765,40 +8831,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Umbreon #072 Holo 1st Edition
 `umbreon-japanese-split-earth-1st-edition-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 21 sales, newest 2026-11-29 at $14,100
-- **PSA 9**: 25 sales, newest 2026-11-17 at $5,249
-- **PSA 8**: 1 sale, newest 2026-10-05 at $3,499
-- **PSA 7**: 1 sale, newest 2026-10-19 at $1,890
-- **PSA 6**: 1 sale, newest 2026-10-26 at $1,260
+- **PSA 10**: 33 sales, newest 2026-11-29 at $14,100
+- **PSA 9**: 30 sales, newest 2026-11-17 at $5,249
+- **PSA 8**: 6 sales, newest 2026-11-08 at $2,201
+- **PSA 7**: 2 sales, newest 2026-10-19 at $1,890
+- **PSA 6**: 3 sales, newest 2026-10-26 at $1,260
 - **PSA 5**: 1 sale, newest 2026-10-26 at $930
+- **PSA 4**: 1 sale, newest 2026-10-28 at $1,900
 - **CGC 9.5**: 1 sale, newest 2026-10-20 at $8,000
 - **CGC 9**: 1 sale, newest 2026-11-15 at $3,100
 - **BGS 9**: 1 sale, newest 2026-10-05 at $3,900
-- **BGS 8.5**: 1 sale, newest 2026-07-27 at $1,708
+- **BGS 8.5**: 2 sales, newest 2026-07-27 at $1,708
+- **CGC 6.5**: 1 sale, newest 2026-08-31 at $1,709
 - **TAG 10**: 1 sale, newest 2026-02-16 at $6,262
 
 ## 2002 Pokémon Japanese Split Earth Vaporeon #027 Holo (Unlimited)
 `vaporeon-japanese-split-earth-holo-27` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 3 sales, newest 2026-10-22 at $5,650
+- **PSA 10**: 4 sales, newest 2026-10-22 at $5,650
+- **BGS 9.5**: 1 sale, newest 2026-10-04 at $2,500
 
 ## 2002 Pokémon Japanese Split Earth Vaporeon #027 Holo 1st Edition
 `vaporeon-japanese-split-earth-1st-edition-holo-27` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 8 sales, newest 2026-11-09 at $3,499
+- **PSA 10**: 18 sales, newest 2026-11-27 at $2,600
 
 ## 2002 Pokémon Japanese Wind from the Sea Ampharos #049 Holo (Unlimited)
 `ampharos-japanese-wind-from-the-sea-holo-49` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-11-09 at $2,060
+- **PSA 10**: 6 sales, newest 2026-11-09 at $2,060
 
 ## 2002 Pokémon Japanese Wind from the Sea Ampharos #049 Holo 1st Edition
 `ampharos-japanese-wind-from-the-sea-1st-edition-holo-49` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 17 sales, newest 2026-11-22 at $2,025
+- **PSA 10**: 23 sales, newest 2026-11-22 at $2,025
+
+## 2002 Pokémon Japanese Wind from the Sea Bellossom #020 Holo (Unlimited)
+`bellossom-japanese-wind-from-the-sea-holo-20` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-09-29 at $915
 
 ## 2002 Pokémon Japanese Wind from the Sea Bellossom #020 Holo 1st Edition
-`bellossom-japanese-wind-from-the-sea-1st-edition-holo-20` · checked 2026-12-04 · Fanatics Collect
+`bellossom-japanese-wind-from-the-sea-1st-edition-holo-20` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-12-02 at $1,049
 - **CGC 8.5**: 1 sale, newest 2026-11-02 at $86
@@ -8812,30 +8886,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Wind from the Sea Entei #027 Holo 1st Edition
 `entei-japanese-wind-from-the-sea-1st-edition-holo-27` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 16 sales, newest 2026-11-16 at $1,200
+- **PSA 10**: 17 sales, newest 2026-11-16 at $1,200
 - **PSA 6**: 1 sale, newest 2026-11-30 at $126
+- **CGC 10**: 1 sale, newest 2026-10-28 at $935
 
 ## 2002 Pokémon Japanese Wind from the Sea Exeggutor #014 Holo (Unlimited)
-`exeggutor-japanese-wind-from-the-sea-holo-14` · checked 2026-12-04 · Fanatics Collect
+`exeggutor-japanese-wind-from-the-sea-holo-14` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $1,110
+- **PSA 10**: 2 sales, newest 2026-11-09 at $1,110
 - **CGC 7**: 1 sale, newest 2026-11-09 at $53
 
 ## 2002 Pokémon Japanese Wind from the Sea Exeggutor #014 Holo 1st Edition
-`exeggutor-japanese-wind-from-the-sea-1st-edition-holo-14` · checked 2026-12-04 · Fanatics Collect
+`exeggutor-japanese-wind-from-the-sea-1st-edition-holo-14` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $930
+- **PSA 10**: 5 sales, newest 2026-11-29 at $910
 - **CGC 8**: 1 sale, newest 2026-11-09 at $86
 
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #042 Holo (Unlimited)
 `kingdra-japanese-wind-from-the-sea-holo-42` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-09-26 at $1,335
+- **PSA 10**: 2 sales, newest 2026-11-15 at $961
 
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #042 Holo 1st Edition
 `kingdra-japanese-wind-from-the-sea-1st-edition-holo-42` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-10-18 at $1,700
+- **PSA 10**: 13 sales, newest 2026-10-18 at $1,700
 - **PSA 9**: 1 sale, newest 2026-11-30 at $264
 
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #089 Holo (Crystal type) (Unlimited)
@@ -8843,20 +8918,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-11-14 at $9,900
 - **PSA 9**: 2 sales, newest 2026-08-06 at $1,900
+- **PSA 7**: 1 sale, newest 2026-08-12 at $900
 - **CGC 10**: 1 sale, newest 2026-11-30 at $6,900
 
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #089 Holo (Crystal type) 1st Edition
 `kingdra-japanese-wind-from-the-sea-1st-edition-holo-89` · checked 2026-12-04 · Goldin, eBay (3-year)
 
-- **PSA 10**: 10 sales, newest 2026-10-12 at $7,808
-- **PSA 9**: 2 sales, newest 2026-11-04 at $2,550
+- **PSA 10**: 19 sales, newest 2026-10-12 at $7,808
+- **PSA 9**: 3 sales, newest 2026-11-04 at $2,550
+
+## 2002 Pokémon Japanese Wind from the Sea Lanturn #045 Holo (Unlimited)
+`lanturn-japanese-wind-from-the-sea-holo-45` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 4 sales, newest 2026-10-08 at $1,200
 
 ## 2002 Pokémon Japanese Wind from the Sea Lanturn #045 Holo 1st Edition
-`lanturn-japanese-wind-from-the-sea-1st-edition-holo-45` · checked 2026-12-04 · Fanatics Collect
+`lanturn-japanese-wind-from-the-sea-1st-edition-holo-45` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 2 sales, newest 2026-11-16 at $750
 - **PSA 8**: 1 sale, newest 2026-11-28 at $121
 - **PSA 5**: 1 sale, newest 2026-11-16 at $49
+- **CGC 10**: 1 sale, newest 2026-10-13 at $925
 - **CGC 7**: 1 sale, newest 2026-11-02 at $56
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $54
 
@@ -8870,7 +8952,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-15 at $5,800
 - **PSA 4**: 1 sale, newest 2026-01-23 at $2,499
 - **PSA 3**: 1 sale, newest 2026-09-01 at $3,000
-- **PSA 2**: 1 sale, newest 2026-01-14 at $1,700
+- **PSA 2**: 2 sales, newest 2026-01-14 at $1,700
 - **BGS 9.5**: 3 sales, newest 2026-11-08 at $20,400
 - **BGS 5**: 1 sale, newest 2026-05-17 at $4,750
 
@@ -8888,6 +8970,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-12 at $14,100
 - **BGS 8.5**: 1 sale, newest 2025-11-30 at $4,050
 - **BGS 8**: 1 sale, newest 2024-07-01 at $1,375
+- **BGS 6.5**: 1 sale, newest 2024-04-16 at $975
 
 ## 2002 Pokémon Japanese Wind from the Sea Nidoking #088 Holo (Crystal type) (Unlimited)
 `nidoking-japanese-wind-from-the-sea-holo-88` · checked 2026-12-04 · Goldin, eBay (3-year)
@@ -8895,20 +8978,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-02-22 at $5,000
 - **PSA 9**: 2 sales, newest 2026-08-28 at $3,100
 - **PSA 8**: 2 sales, newest 2026-12-02 at $2,600
+- **PSA 5**: 1 sale, newest 2026-03-17 at $900
+- **PSA 1**: 1 sale, newest 2026-09-30 at $1,090
 
 ## 2002 Pokémon Japanese Wind from the Sea Nidoking #088 Holo (Crystal type) 1st Edition
 `nidoking-japanese-wind-from-the-sea-1st-edition-holo-88` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 22 sales, newest 2026-10-12 at $8,601
-- **PSA 9**: 7 sales, newest 2026-10-16 at $4,000
+- **PSA 10**: 26 sales, newest 2026-10-12 at $8,601
+- **PSA 9**: 10 sales, newest 2026-10-16 at $4,000
 - **PSA 8**: 4 sales, newest 2026-09-07 at $2,500
 - **PSA 7**: 1 sale, newest 2026-08-02 at $1,500
+- **PSA 6**: 1 sale, newest 2026-09-03 at $1,275
+- **PSA 1**: 1 sale, newest 2026-09-14 at $1,000
 - **CGC 10**: 1 sale, newest 2025-07-16 at $1,600
 - **CGC 9.5**: 1 sale, newest 2025-08-03 at $1,330
 - **CGC 8**: 1 sale, newest 2026-11-16 at $1,230
 - **BGS 10**: 1 sale, newest 2025-09-12 at $3,200
 - **BGS 9.5**: 2 sales, newest 2026-02-16 at $2,300
-- **BGS 9**: 1 sale, newest 2026-10-07 at $2,400
+- **BGS 9**: 3 sales, newest 2026-10-07 at $2,400
 - **BGS 8**: 2 sales, newest 2026-10-20 at $1,925
 
 ## 2002 Pokémon Japanese Wind from the Sea Ninetales #023 Holo (Unlimited)
@@ -8921,18 +9008,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Wind from the Sea Ninetales #023 Holo 1st Edition
 `ninetales-japanese-wind-from-the-sea-1st-edition-holo-23` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-10-15 at $2,000
+- **PSA 10**: 18 sales, newest 2026-11-26 at $1,026
 - **CGC 6**: 1 sale, newest 2026-11-09 at $98
 
 ## 2002 Pokémon Japanese Wind from the Sea Scizor #075 Holo (Unlimited)
 `scizor-japanese-wind-from-the-sea-holo-75` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $1,800
+- **PSA 10**: 2 sales, newest 2026-11-22 at $1,095
 
 ## 2002 Pokémon Japanese Wind from the Sea Scizor #075 Holo 1st Edition
 `scizor-japanese-wind-from-the-sea-1st-edition-holo-75` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-10-26 at $1,900
+- **PSA 10**: 12 sales, newest 2026-11-21 at $1,125
+- **CGC 10**: 1 sale, newest 2026-09-25 at $1,029
+
+## 2002 Pokémon Japanese Wind from the Sea Slowbro #032 (Unlimited)
+`slowbro-japanese-wind-from-the-sea-32` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-10-08 at $1,200
+
+## 2002 Pokémon Japanese Wind from the Sea Slowbro #032 1st Edition
+`slowbro-japanese-wind-from-the-sea-1st-edition-32` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-07-06 at $980
+
+## 2002 Pokémon Japanese Wind from the Sea Slowking #052 (Unlimited)
+`slowking-japanese-wind-from-the-sea-52` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-04-26 at $970
+
+## 2002 Pokémon Japanese Wind from the Sea Slowking #052 1st Edition
+`slowking-japanese-wind-from-the-sea-1st-edition-52` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-07-08 at $911
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowking #053 Holo (Unlimited)
 `slowking-japanese-wind-from-the-sea-holo-53` · checked 2026-12-04 · eBay (3-year)
@@ -8943,76 +9051,101 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `slowking-japanese-wind-from-the-sea-1st-edition-holo-53` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 27 sales, newest 2026-11-30 at $2,760
+- **PSA 9**: 2 sales, newest 2026-10-29 at $1,225
 - **BGS 8.5**: 1 sale, newest 2026-11-30 at $276
+
+## 2002 Pokémon Japanese Wind from the Sea Slowpoke #031 1st Edition
+`slowpoke-japanese-wind-from-the-sea-1st-edition-31` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-05-16 at $910
 
 ## 2002 Pokémon Japanese Wind from the Sea Steelix #073 Holo (Unlimited)
 `steelix-japanese-wind-from-the-sea-holo-73` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 10 sales, newest 2026-11-17 at $1,500
+- **PSA 10**: 11 sales, newest 2026-11-17 at $1,500
 
 ## 2002 Pokémon Japanese Wind from the Sea Steelix #073 Holo 1st Edition
 `steelix-japanese-wind-from-the-sea-1st-edition-holo-73` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 11 sales, newest 2026-11-02 at $1,525
+- **PSA 10**: 19 sales, newest 2026-11-14 at $1,176
 - **CGC 10**: 1 sale, newest 2026-09-21 at $1,500
 
 ## 2002 Pokémon Japanese Wind from the Sea Sudowoodo #058 Holo (Unlimited)
-`sudowoodo-japanese-wind-from-the-sea-holo-58` · checked 2026-12-04 · Fanatics Collect
+`sudowoodo-japanese-wind-from-the-sea-holo-58` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 7.5**: 1 sale, newest 2026-11-02 at $55
 
 ## 2002 Pokémon Japanese Wind from the Sea Sudowoodo #058 Holo 1st Edition
 `sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-20 at $1,640
+- **PSA 10**: 4 sales, newest 2026-11-05 at $1,125
 - **CGC 7.5**: 1 sale, newest 2026-11-02 at $72
 
-## 2002 Pokémon Japanese Wind from the Sea Tentacruel #030 Holo 1st Edition
-`tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30` · checked 2026-12-04 · Fanatics Collect
+## 2002 Pokémon Japanese Wind from the Sea Tentacruel #030 Holo (Unlimited)
+`tentacruel-japanese-wind-from-the-sea-holo-30` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-11-18 at $906
+- **PSA 10**: 7 sales, newest 2026-09-26 at $1,075
+- **CGC 6**: 1 sale, newest 2026-11-09 at $30
+
+## 2002 Pokémon Japanese Wind from the Sea Tentacruel #030 Holo 1st Edition
+`tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 6 sales, newest 2026-11-18 at $906
 - **PSA 7**: 1 sale, newest 2026-11-26 at $105
 - **BGS 9.5**: 1 sale, newest 2026-11-23 at $240
 - **CGC 6**: 1 sale, newest 2026-11-09 at $29
 
+## 2002 Pokémon Japanese Wind from the Sea Tyranitar #070 (Unlimited)
+`tyranitar-japanese-wind-from-the-sea-70` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-10-02 at $1,000
+
+## 2002 Pokémon Japanese Wind from the Sea Tyranitar #070 1st Edition
+`tyranitar-japanese-wind-from-the-sea-1st-edition-70` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-09-27 at $1,220
+
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #071 Holo (Unlimited)
 `tyranitar-japanese-wind-from-the-sea-holo-71` · checked 2026-12-04 · Goldin, eBay (3-year)
 
-- **PSA 10**: 9 sales, newest 2026-09-29 at $5,500
+- **PSA 10**: 11 sales, newest 2026-09-29 at $5,500
 - **PSA 9**: 3 sales, newest 2026-08-25 at $1,710
+- **BGS 10**: 1 sale, newest 2025-04-27 at $1,079
 
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #071 Holo 1st Edition
 `tyranitar-japanese-wind-from-the-sea-1st-edition-holo-71` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 30 sales, newest 2026-11-30 at $3,325
-- **PSA 9**: 11 sales, newest 2026-11-27 at $1,325
-- **PSA 8**: 2 sales, newest 2026-12-03 at $675
+- **PSA 10**: 44 sales, newest 2026-11-30 at $3,325
+- **PSA 9**: 12 sales, newest 2026-11-27 at $1,325
+- **PSA 8**: 3 sales, newest 2026-12-03 at $675
 - **PSA 7**: 1 sale, newest 2023-12-08 at $57
 - **BGS 10**: 1 sale, newest 2025-06-19 at $1,413
+- **BGS 9.5**: 1 sale, newest 2026-04-12 at $1,114
+- **BGS 8.5**: 1 sale, newest 2026-06-21 at $930
 - **CGC 5.5**: 1 sale, newest 2026-11-23 at $348
 
 ## 2002 Pokémon Japanese Wind from the Sea Victreebel #011 Holo (Unlimited)
-`victreebel-japanese-wind-from-the-sea-holo-11` · checked 2026-12-04 · Fanatics Collect
+`victreebel-japanese-wind-from-the-sea-holo-11` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **CGC 8**: 1 sale, newest 2026-11-02 at $53
 - **CGC 7**: 1 sale, newest 2026-11-02 at $52
 
 ## 2002 Pokémon Japanese Wind from the Sea Victreebel #011 Holo 1st Edition
-`victreebel-japanese-wind-from-the-sea-1st-edition-holo-11` · checked 2026-12-04 · Fanatics Collect
+`victreebel-japanese-wind-from-the-sea-1st-edition-holo-11` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-11-06 at $799
 - **PSA 8**: 1 sale, newest 2026-11-30 at $70
 
 ## 2002 Pokémon Japanese Wind from the Sea Vileplume #004 Holo (Unlimited)
-`vileplume-japanese-wind-from-the-sea-holo-4` · checked 2026-12-04 · Fanatics Collect
+`vileplume-japanese-wind-from-the-sea-holo-4` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 8**: 1 sale, newest 2026-11-30 at $101
 - **CGC 6**: 1 sale, newest 2026-11-09 at $44
 
 ## 2002 Pokémon Japanese Wind from the Sea Vileplume #004 Holo 1st Edition
-`vileplume-japanese-wind-from-the-sea-1st-edition-holo-4` · checked 2026-12-04 · Fanatics Collect
+`vileplume-japanese-wind-from-the-sea-1st-edition-holo-4` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $528
+- **PSA 10**: 2 sales, newest 2026-11-16 at $528
 - **CGC 10**: 2 sales, newest 2026-12-03 at $235
 - **CGC 7**: 1 sale, newest 2026-11-09 at $44
 - **CGC 5**: 1 sale, newest 2026-11-09 at $25

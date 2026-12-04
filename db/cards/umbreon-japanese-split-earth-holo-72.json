@@ -16,8 +16,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED"
  ],
@@ -28,6 +28,12 @@
    "g": "PSA 9",
    "usd": 3600.0,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 7",
+   "usd": 2000.0,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2026-11-22",
@@ -60,6 +66,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-10-11",
+   "g": "PSA 7",
+   "usd": 2600.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2026-10-04",
    "g": "PSA 10",
    "usd": 20000.0,
@@ -78,9 +90,21 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-09-16",
+   "g": "PSA 8",
+   "usd": 2400.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2026-08-05",
    "g": "PSA 9",
    "usd": 3999.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-04",
+   "g": "PSA 7",
+   "usd": 2000.0,
    "v": "eBay (buy now)"
   },
   {
@@ -88,6 +112,12 @@
    "g": "PSA 10",
    "usd": 14100.0,
    "v": "eBay (auction, 69 bids)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 9",
+   "usd": 2600.0,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2026-03-20",
@@ -99,6 +129,12 @@
    "d": "2026-02-21",
    "g": "PSA 10",
    "usd": 8300.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-04",
+   "g": "PSA 9",
+   "usd": 2089.99,
    "v": "eBay (buy now)"
   },
   {
@@ -124,6 +160,42 @@
    "g": "PSA 10",
    "usd": 5019.0,
    "v": "eBay (auction, 66 bids)"
+  },
+  {
+   "d": "2025-12-03",
+   "g": "PSA 9",
+   "usd": 1650.0,
+   "v": "eBay (auction, 41 bids)"
+  },
+  {
+   "d": "2025-09-08",
+   "g": "PSA 9",
+   "usd": 1750.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-10-06",
+   "g": "PSA 10",
+   "usd": 2150.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-18",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-06-05",
+   "g": "PSA 10",
+   "usd": 1700.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-05-05",
+   "g": "PSA 10",
+   "usd": 1746.0,
+   "v": "eBay (auction, 27 bids)"
   }
  ],
  "noSales": [],

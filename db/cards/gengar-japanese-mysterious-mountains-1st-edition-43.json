@@ -1,0 +1,69 @@
+{
+ "id": "gengar-japanese-mysterious-mountains-1st-edition-43",
+ "name": "2002 Pokémon Japanese Mysterious Mountains Gengar #043 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "GENGAR",
+  "MYSTERIOUS MOUNTAINS",
+  "1ST EDITION",
+  "#043"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "EXPEDITION",
+  "HOLO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-15",
+   "g": "PSA 10",
+   "usd": 3400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "PSA 10",
+   "usd": 3349.0,
+   "v": "eBay (auction, 63 bids)"
+  },
+  {
+   "d": "2026-06-26",
+   "g": "PSA 10",
+   "usd": 2952.0,
+   "v": "eBay (auction, 42 bids)"
+  },
+  {
+   "d": "2026-05-20",
+   "g": "PSA 10",
+   "usd": 3350.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 10",
+   "usd": 3350.0,
+   "v": "eBay (auction, 56 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Mysterious Mountains (e-Card), card 043/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

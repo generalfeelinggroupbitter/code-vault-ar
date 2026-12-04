@@ -1,0 +1,67 @@
+{
+ "id": "poliwrath-japanese-split-earth-1st-edition-holo-52",
+ "name": "2002 Pokémon Japanese Split Earth Poliwrath #052 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "POLIWRATH",
+  "SPLIT EARTH",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "EXPEDITION"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 1700.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 1650.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 10",
+   "usd": 2075.0,
+   "v": "eBay (auction, 50 bids)"
+  },
+  {
+   "d": "2026-05-13",
+   "g": "PSA 10",
+   "usd": 1900.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-18",
+   "g": "PSA 10",
+   "usd": 2050.0,
+   "v": "eBay (auction, 25 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Split Earth (e-Card), card 052/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

@@ -16,8 +16,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
-  "CARDDASS"
+  "CARDDASS",
+  "EXPEDITION"
  ],
  "certs": {},
  "sales": [
@@ -26,12 +26,85 @@
    "g": "PSA 9",
    "usd": 870.0,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 3875.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 2950.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 2899.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 2799.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 2150.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 2550.0,
+   "v": "eBay (auction, 21 bids)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 10",
+   "usd": 2492.0,
+   "v": "eBay (auction, 7 bids)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 10",
+   "usd": 2274.0,
+   "v": "eBay (auction, 23 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 10",
+   "usd": 2906.25,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 10",
+   "usd": 2350.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 10",
+   "usd": 2001.0,
+   "v": "eBay (auction, 33 bids)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 10",
+   "usd": 2425.0,
+   "v": "eBay (auction, 36 bids)"
   }
  ],
  "noSales": [],
  "note": "Japanese Mysterious Mountains (e-Card), card 070/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "eBay (3-year)"
  ],
  "searched": [
   "eBay",

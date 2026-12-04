@@ -6,7 +6,8 @@
  "nonHolo": false,
  "match": [
   "SLOWKING",
-  "WIND FROM THE SEA"
+  "WIND FROM THE SEA",
+  "#053"
  ],
  "not": [
   "SIGNED",
@@ -15,8 +16,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED"
  ],

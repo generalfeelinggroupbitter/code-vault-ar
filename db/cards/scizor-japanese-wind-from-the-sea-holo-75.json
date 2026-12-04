@@ -15,13 +15,19 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED"
  ],
  "certs": {},
  "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 1095.0,
+   "v": "eBay (auction, 46 bids)"
+  },
   {
    "d": "2026-09-28",
    "g": "PSA 10",

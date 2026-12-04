@@ -16,8 +16,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
-  "CARDDASS"
+  "CARDDASS",
+  "EXPEDITION"
  ],
  "certs": {},
  "sales": [
@@ -26,12 +26,25 @@
    "g": "PSA 10",
    "usd": 2000.0,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 1850.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 1648.99,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
  "note": "Japanese Split Earth (e-Card), card 037/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "eBay (3-year)"
  ],
  "searched": [
   "eBay",

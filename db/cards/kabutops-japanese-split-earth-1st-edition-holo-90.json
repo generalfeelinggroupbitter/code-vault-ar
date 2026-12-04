@@ -7,7 +7,8 @@
  "match": [
   "KABUTOPS",
   "SPLIT EARTH",
-  "1ST EDITION"
+  "1ST EDITION",
+  "#090"
  ],
  "not": [
   "SIGNED",
@@ -16,8 +17,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
-  "CARDDASS"
+  "CARDDASS",
+  "EXPEDITION"
  ],
  "certs": {},
  "sales": [
@@ -44,6 +45,12 @@
    "g": "PSA 10",
    "usd": 6000.0,
    "v": "eBay (buy now, 2 sold)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 9",
+   "usd": 2026.0,
+   "v": "eBay (auction, 34 bids)"
   },
   {
    "d": "2026-09-07",
@@ -88,10 +95,22 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2025-09-07",
+   "g": "PSA 10",
+   "usd": 2225.0,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
    "d": "2025-09-04",
    "g": "PSA 10",
    "usd": 2899.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-30",
+   "g": "PSA 10",
+   "usd": 1976.99,
+   "v": "eBay (buy now, 5 sold)"
   }
  ],
  "noSales": [],

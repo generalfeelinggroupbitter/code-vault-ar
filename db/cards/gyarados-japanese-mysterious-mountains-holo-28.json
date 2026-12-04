@@ -15,8 +15,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED"
  ],
@@ -51,6 +51,18 @@
    "g": "PSA 10",
    "usd": 6000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 10",
+   "usd": 3350.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "BGS 10",
+   "usd": 2750.0,
+   "v": "eBay (auction, 36 bids)"
   }
  ],
  "noSales": [],

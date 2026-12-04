@@ -15,8 +15,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED"
  ],
@@ -35,10 +35,22 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-14",
+   "g": "PSA 8",
+   "usd": 2600.0,
+   "v": "eBay (auction, 9 bids)"
+  },
+  {
    "d": "2026-10-26",
    "g": "PSA 10",
    "usd": 9000.0,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-27",
+   "g": "BGS 8.5",
+   "usd": 1815.0,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2026-02-16",

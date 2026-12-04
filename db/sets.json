@@ -256,22 +256,28 @@
    "set": "Japanese e-Card: Wind from the Sea",
    "year": 2002,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 43
   },
   {
    "set": "Japanese e-Card: Split Earth",
    "year": 2002,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 35
   },
   {
    "set": "Japanese e-Card: Mysterious Mountains",
    "year": 2002,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 35
   },
   {
    "set": "Japanese promos: CoroCoro, Vending, Masaki, Topsun",

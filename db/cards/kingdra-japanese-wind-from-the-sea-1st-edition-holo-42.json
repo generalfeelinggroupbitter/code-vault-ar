@@ -17,8 +17,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
-  "CARDDASS"
+  "CARDDASS",
+  "EXPEDITION"
  ],
  "certs": {},
  "sales": [
@@ -41,10 +41,34 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 1440.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 1200.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2026-09-25",
    "g": "PSA 10",
    "usd": 1300.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 1049.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 931.0,
+   "v": "eBay (auction, 40 bids)"
   },
   {
    "d": "2026-08-10",
@@ -57,6 +81,30 @@
    "g": "PSA 10",
    "usd": 1324.0,
    "v": "eBay (auction, 108 bids)"
+  },
+  {
+   "d": "2026-06-05",
+   "g": "PSA 10",
+   "usd": 1000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-02",
+   "g": "PSA 10",
+   "usd": 1050.0,
+   "v": "eBay (auction, 45 bids)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "PSA 10",
+   "usd": 1000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "PSA 10",
+   "usd": 999.99,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],

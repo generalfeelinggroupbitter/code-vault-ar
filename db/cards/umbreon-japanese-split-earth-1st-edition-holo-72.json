@@ -17,8 +17,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
-  "CARDDASS"
+  "CARDDASS",
+  "EXPEDITION"
  ],
  "certs": {},
  "sales": [
@@ -47,6 +47,12 @@
    "v": "eBay (auction, 22 bids)"
   },
   {
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 2201.0,
+   "v": "eBay (auction, 30 bids)"
+  },
+  {
    "d": "2026-11-05",
    "g": "PSA 9",
    "usd": 3751.0,
@@ -57,6 +63,12 @@
    "g": "PSA 9",
    "usd": 4050.0,
    "v": "eBay (auction, 10 bids)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 4",
+   "usd": 1899.99,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2026-10-26",
@@ -95,9 +107,27 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-10-10",
+   "g": "PSA 7",
+   "usd": 1737.25,
+   "v": "eBay (buy now, 4 sold)"
+  },
+  {
    "d": "2026-10-09",
    "g": "PSA 9",
    "usd": 5200.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 6",
+   "usd": 2025.0,
+   "v": "eBay (auction, 30 bids)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 6",
+   "usd": 1800.0,
    "v": "eBay (buy now)"
   },
   {
@@ -161,6 +191,12 @@
    "v": "eBay (auction, 31 bids)"
   },
   {
+   "d": "2026-08-31",
+   "g": "CGC 6.5",
+   "usd": 1709.05,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2026-08-24",
    "g": "PSA 10",
    "usd": 10901.0,
@@ -221,6 +257,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-06-14",
+   "g": "BGS 8.5",
+   "usd": 1900.0,
+   "v": "eBay (auction, 30 bids)"
+  },
+  {
    "d": "2026-05-24",
    "g": "PSA 9",
    "usd": 4000.0,
@@ -231,6 +273,12 @@
    "g": "PSA 9",
    "usd": 4250.0,
    "v": "eBay (auction, 59 bids)"
+  },
+  {
+   "d": "2026-05-08",
+   "g": "PSA 8",
+   "usd": 2550.0,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2026-05-03",
@@ -257,6 +305,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-03-25",
+   "g": "PSA 8",
+   "usd": 1639.0,
+   "v": "eBay (auction, 53 bids)"
+  },
+  {
    "d": "2026-03-23",
    "g": "PSA 9",
    "usd": 3000.0,
@@ -269,6 +323,24 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-03-22",
+   "g": "PSA 8",
+   "usd": 1750.0,
+   "v": "eBay (auction, 40 bids)"
+  },
+  {
+   "d": "2026-03-21",
+   "g": "PSA 8",
+   "usd": 1694.0,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2026-03-18",
+   "g": "PSA 9",
+   "usd": 2325.0,
+   "v": "eBay (auction, 41 bids)"
+  },
+  {
    "d": "2026-03-12",
    "g": "PSA 9",
    "usd": 2750.0,
@@ -279,6 +351,12 @@
    "g": "TAG 10",
    "usd": 6262.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 9",
+   "usd": 1875.0,
+   "v": "eBay (auction, 19 bids)"
   },
   {
    "d": "2026-02-09",
@@ -299,10 +377,28 @@
    "v": "eBay (auction, 17 bids)"
   },
   {
+   "d": "2026-01-12",
+   "g": "PSA 9",
+   "usd": 2050.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-11-25",
+   "g": "PSA 9",
+   "usd": 2100.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-10-05",
    "g": "PSA 10",
    "usd": 5400.0,
    "v": "eBay (auction, 5 bids)"
+  },
+  {
+   "d": "2025-09-21",
+   "g": "PSA 9",
+   "usd": 2099.0,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2025-09-20",
@@ -347,10 +443,82 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-05-11",
+   "g": "PSA 10",
+   "usd": 2425.0,
+   "v": "eBay (auction, 42 bids)"
+  },
+  {
+   "d": "2025-04-30",
+   "g": "PSA 10",
+   "usd": 2250.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-13",
+   "g": "PSA 10",
+   "usd": 2425.0,
+   "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2025-03-18",
+   "g": "PSA 10",
+   "usd": 2500.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-25",
+   "g": "PSA 10",
+   "usd": 2400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-12-12",
+   "g": "PSA 10",
+   "usd": 1778.01,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-16",
+   "g": "PSA 10",
+   "usd": 1750.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-07-14",
+   "g": "PSA 10",
+   "usd": 1758.69,
+   "v": "eBay (auction, 29 bids)"
+  },
+  {
+   "d": "2024-07-03",
+   "g": "PSA 10",
+   "usd": 1855.75,
+   "v": "eBay (auction, 38 bids)"
+  },
+  {
+   "d": "2024-04-23",
+   "g": "PSA 10",
+   "usd": 1850.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-03-01",
+   "g": "PSA 10",
+   "usd": 1800.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2024-02-18",
    "g": "PSA 9",
    "usd": 562.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-12-28",
+   "g": "PSA 10",
+   "usd": 1750.0,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],

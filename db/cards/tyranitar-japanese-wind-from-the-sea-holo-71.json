@@ -6,7 +6,8 @@
  "nonHolo": false,
  "match": [
   "TYRANITAR",
-  "WIND FROM THE SEA"
+  "WIND FROM THE SEA",
+  "#071"
  ],
  "not": [
   "SIGNED",
@@ -15,8 +16,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
   "CARDDASS",
+  "EXPEDITION",
   "1ST EDITION",
   "1ST ED"
  ],
@@ -93,6 +94,24 @@
    "g": "PSA 10",
    "usd": 3000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-12-17",
+   "g": "PSA 10",
+   "usd": 1150.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-12-07",
+   "g": "PSA 10",
+   "usd": 1194.0,
+   "v": "eBay (auction, 23 bids)"
+  },
+  {
+   "d": "2025-04-27",
+   "g": "BGS 10",
+   "usd": 1079.0,
+   "v": "eBay (auction, 36 bids)"
   }
  ],
  "noSales": [],

@@ -7,7 +7,8 @@
  "match": [
   "TYRANITAR",
   "WIND FROM THE SEA",
-  "1ST EDITION"
+  "1ST EDITION",
+  "#071"
  ],
  "not": [
   "SIGNED",
@@ -16,8 +17,8 @@
   "ERROR",
   "AQUAPOLIS",
   "SKYRIDGE",
-  "EXPEDITION",
-  "CARDDASS"
+  "CARDDASS",
+  "EXPEDITION"
  ],
  "certs": {},
  "sales": [
@@ -178,6 +179,12 @@
    "v": "eBay (auction, 38 bids)"
   },
   {
+   "d": "2026-07-01",
+   "g": "PSA 8",
+   "usd": 1207.8,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
    "d": "2026-06-29",
    "g": "PSA 10",
    "usd": 3999.99,
@@ -188,6 +195,12 @@
    "g": "PSA 10",
    "usd": 3800.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "BGS 8.5",
+   "usd": 930.0,
+   "v": "eBay (auction, 28 bids)"
   },
   {
    "d": "2026-06-19",
@@ -206,6 +219,12 @@
    "g": "PSA 10",
    "usd": 3900.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 9",
+   "usd": 1275.0,
+   "v": "eBay (auction, 31 bids)"
   },
   {
    "d": "2026-05-09",
@@ -232,6 +251,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-04-12",
+   "g": "BGS 9.5",
+   "usd": 1113.88,
+   "v": "eBay (auction, 43 bids)"
+  },
+  {
    "d": "2026-04-09",
    "g": "PSA 10",
    "usd": 3900.0,
@@ -256,6 +281,24 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-12-27",
+   "g": "PSA 10",
+   "usd": 1251.0,
+   "v": "eBay (auction, 30 bids)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 10",
+   "usd": 1275.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-11-30",
+   "g": "PSA 10",
+   "usd": 1176.0,
+   "v": "eBay (auction, 24 bids)"
+  },
+  {
    "d": "2025-11-27",
    "g": "PSA 10",
    "usd": 1499.98,
@@ -268,16 +311,82 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-11-09",
+   "g": "PSA 10",
+   "usd": 1290.0,
+   "v": "eBay (auction, 9 bids)"
+  },
+  {
+   "d": "2025-11-02",
+   "g": "PSA 10",
+   "usd": 1175.0,
+   "v": "eBay (auction, 38 bids)"
+  },
+  {
    "d": "2025-10-31",
    "g": "PSA 10",
    "usd": 1500.0,
    "v": "eBay (auction, 1 bids)"
   },
   {
+   "d": "2025-10-31",
+   "g": "PSA 10",
+   "usd": 1299.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-29",
+   "g": "PSA 10",
+   "usd": 1090.8,
+   "v": "eBay (auction, 26 bids)"
+  },
+  {
+   "d": "2025-10-12",
+   "g": "PSA 10",
+   "usd": 1090.0,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2025-10-08",
+   "g": "PSA 10",
+   "usd": 1200.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-10-07",
    "g": "PSA 10",
    "usd": 1400.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-07",
+   "g": "PSA 10",
+   "usd": 1225.0,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
+   "d": "2025-09-25",
+   "g": "PSA 10",
+   "usd": 1300.0,
+   "v": "eBay (auction, 48 bids)"
+  },
+  {
+   "d": "2025-09-09",
+   "g": "PSA 10",
+   "usd": 1125.0,
+   "v": "eBay (auction, 20 bids)"
+  },
+  {
+   "d": "2025-08-11",
+   "g": "PSA 10",
+   "usd": 1000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-06",
+   "g": "PSA 10",
+   "usd": 957.5,
+   "v": "eBay (buy now, 2 sold)"
   },
   {
    "d": "2025-06-19",
