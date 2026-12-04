@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1264 cards, 20852 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1265 cards, 20911 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8342,6 +8342,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-05-05 at $1,470
 - **BGS 8.5**: 2 sales, newest 2023-11-27 at $444
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $528
+
+## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Mewtwo #150 Holo
+`shining-mewtwo-japanese-neo-destiny-holo-150` · checked 2026-12-05 · -
+
+- **PSA 10**: 4 sales, newest 2025-08-19 at $19,000
+- **PSA 9**: 20 sales, newest 2026-11-15 at $8,600
+- **PSA 8**: 8 sales, newest 2026-10-19 at $4,000
+- **PSA 7**: 5 sales, newest 2026-09-16 at $3,250
+- **PSA 6**: 3 sales, newest 2026-08-06 at $2,250
+- **PSA 5**: 3 sales, newest 2026-06-04 at $1,625
+- **PSA 4**: 3 sales, newest 2025-05-04 at $456
+- **PSA 3**: 1 sale, newest 2025-06-09 at $375
+- **PSA 1**: 2 sales, newest 2026-05-08 at $1,500
+- **CGC 10**: 1 sale, newest 2025-04-14 at $3,240
+- **CGC 9.5**: 1 sale, newest 2024-07-01 at $1,440
+- **CGC 8.5**: 2 sales, newest 2025-12-29 at $1,800
+- **CGC 7**: 1 sale, newest 2024-06-10 at $396
+- **BGS 9.5**: 3 sales, newest 2026-10-05 at $35,400
+- **BGS 8.5**: 1 sale, newest 2026-10-05 at $4,320
+- **CGC 4.5**: 1 sale, newest 2024-04-08 at $216
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Noctowl #164 Holo
 `shining-noctowl-japanese-neo-destiny-holo-164` · checked 2026-12-05 · -
