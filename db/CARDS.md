@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-907 cards, 12325 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+909 cards, 12415 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7373,6 +7373,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2024-02-14 at $2,600
 - **BGS 9.5**: 3 sales, newest 2026-10-25 at $8,700
 - **Raw**: 5 sales, newest 2026-11-17 at $1,500
+
+## 2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo (Crystal type, Unlimited)
+`ho-oh-japanese-split-earth-holo-91` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Fanatics Collect
+
+- **PSA 10**: 10 sales, newest 2026-11-26 at $19,800
+- **PSA 9**: 5 sales, newest 2026-12-02 at $12,000
+- **PSA 8**: 1 sale, newest 2025-12-06 at $2,050
+- PSA 7: *none found*
+- PSA 6: *none found*
+- **PSA 5**: 1 sale, newest 2026-11-02 at $2,225
+- PSA 4: *none found*
+- **PSA 3**: 1 sale, newest 2026-03-17 at $786
+- PSA 2: *none found*
+- PSA 1: *none found*
+- **CGC 9**: 1 sale, newest 2025-09-22 at $1,860
+- **Raw**: 3 sales, newest 2025-10-20 at $472
+- **BGS 3.5**: 1 sale, newest 2024-01-10 at $250
+- **BGS 5.5**: 1 sale, newest 2025-05-28 at $550
+- **CGC 5**: 1 sale, newest 2025-06-02 at $516
+
+## 2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo 1st Edition (Crystal type)
+`ho-oh-japanese-split-earth-1st-edition-holo-91` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Fanatics Collect
+
+- **PSA 10**: 25 sales, newest 2026-11-26 at $17,434
+- **PSA 9**: 5 sales, newest 2026-10-17 at $5,750
+- **PSA 8**: 7 sales, newest 2026-08-15 at $3,300
+- **PSA 7**: 1 sale, newest 2024-08-05 at $960
+- **PSA 6**: 4 sales, newest 2026-11-07 at $2,650
+- **PSA 5**: 1 sale, newest 2025-01-25 at $400
+- **PSA 4**: 1 sale, newest 2026-03-03 at $786
+- **PSA 3**: 1 sale, newest 2026-07-28 at $1,700
+- **PSA 2**: 1 sale, newest 2025-05-24 at $500
+- **PSA 1**: 2 sales, newest 2026-04-15 at $2,500
+- **CGC 10**: 2 sales, newest 2025-05-05 at $1,740
+- **CGC 9**: 1 sale, newest 2024-06-10 at $810
+- **CGC 7**: 1 sale, newest 2025-08-03 at $519
+- **BGS 9.5**: 2 sales, newest 2026-12-03 at $7,000
+- **BGS 9**: 1 sale, newest 2024-11-04 at $1,080
+- **BGS 8.5**: 1 sale, newest 2024-01-07 at $756
+- **BGS 8**: 1 sale, newest 2024-11-18 at $750
+- **Raw**: 3 sales, newest 2025-10-22 at $1,550
+- **BGS 6**: 1 sale, newest 2024-09-25 at $450
+- **CGC 6**: 1 sale, newest 2025-05-26 at $630
+- **CGC 6.5**: 2 sales, newest 2025-06-26 at $700
+- **SGC 6**: 1 sale, newest 2026-04-09 at $1,250
 
 ## 2002 Pokémon Legendary Collection Holo Dark Blastoise #4/110
 `dark-blastoise-legendary-collection-holo-4` · checked 2026-12-03 · Fanatics

@@ -1,0 +1,429 @@
+{
+ "id": "ho-oh-japanese-split-earth-1st-edition-holo-91",
+ "name": "2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo 1st Edition (Crystal type)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "HO-OH",
+  "SPLIT EARTH",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "SKYRIDGE",
+  "AQUAPOLIS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "BGS 9.5",
+   "usd": 7000,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 17434,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 20000,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 16276,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 6",
+   "usd": 2650,
+   "v": "eBay (auction, via Alt)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 18000,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "BGS 9.5",
+   "usd": 7200,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 5750,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 18300,
+   "v": "Goldin (auction, 40 bids)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 17850,
+   "v": "eBay (auction, 49 bids)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 16999.99,
+   "v": "eBay (buy now, 2 sold)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 8",
+   "usd": 3300,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 13664,
+   "v": "Goldin (auction, 16 bids)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "PSA 3",
+   "usd": 1700,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-18",
+   "g": "PSA 9",
+   "usd": 3661,
+   "v": "Goldin (auction, 9 bids)"
+  },
+  {
+   "d": "2026-05-18",
+   "g": "PSA 10",
+   "usd": 14945,
+   "v": "Goldin (auction, 8 bids)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "PSA 10",
+   "usd": 17500,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-04-15",
+   "g": "PSA 1",
+   "usd": 2500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-09",
+   "g": "SGC 6",
+   "usd": 1250,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "PSA 6",
+   "usd": 1299,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 9300,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 4",
+   "usd": 786,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-02-09",
+   "g": "PSA 10",
+   "usd": 7200,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 10",
+   "usd": 7800,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 1",
+   "usd": 800,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "PSA 10",
+   "usd": 6500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-11-26",
+   "g": "PSA 8",
+   "usd": 1250,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "PSA 10",
+   "usd": 5280,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-11-23",
+   "g": "PSA 8",
+   "usd": 1639.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-27",
+   "g": "PSA 10",
+   "usd": 5280,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-10-22",
+   "g": "Raw",
+   "usd": 1550,
+   "v": "eBay (buy now), EX+"
+  },
+  {
+   "d": "2025-09-20",
+   "g": "PSA 10",
+   "usd": 4600,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "CGC 7",
+   "usd": 519,
+   "v": "Goldin (auction, 6 bids)"
+  },
+  {
+   "d": "2025-07-15",
+   "g": "PSA 8",
+   "usd": 1180,
+   "v": "eBay (auction, 38 bids)"
+  },
+  {
+   "d": "2025-07-14",
+   "g": "PSA 9",
+   "usd": 2100,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-07-10",
+   "g": "PSA 8",
+   "usd": 1779.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-29",
+   "g": "PSA 10",
+   "usd": 4058.02,
+   "v": "eBay (auction, 77 bids)"
+  },
+  {
+   "d": "2025-06-26",
+   "g": "CGC 6.5",
+   "usd": 700,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2025-06-23",
+   "g": "PSA 10",
+   "usd": 4440,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-05-26",
+   "g": "CGC 6",
+   "usd": 630,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-05-26",
+   "g": "CGC 6.5",
+   "usd": 600,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-05-24",
+   "g": "PSA 2",
+   "usd": 500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-05-05",
+   "g": "CGC 10",
+   "usd": 1740,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-02-19",
+   "g": "PSA 8",
+   "usd": 1098,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-25",
+   "g": "PSA 5",
+   "usd": 400,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-11-25",
+   "g": "PSA 10",
+   "usd": 2640,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-11-18",
+   "g": "BGS 8",
+   "usd": 750,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-11-12",
+   "g": "Raw",
+   "usd": 643.05,
+   "v": "eBay (buy now), EX-"
+  },
+  {
+   "d": "2024-11-11",
+   "g": "PSA 9",
+   "usd": 930,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-11-04",
+   "g": "BGS 9",
+   "usd": 1080,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-10-30",
+   "g": "Raw",
+   "usd": 720,
+   "v": "eBay (buy now), MP"
+  },
+  {
+   "d": "2024-10-28",
+   "g": "PSA 9",
+   "usd": 870,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-10-27",
+   "g": "PSA 10",
+   "usd": 2900,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-25",
+   "g": "BGS 6",
+   "usd": 450,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-05",
+   "g": "PSA 7",
+   "usd": 960,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-06-24",
+   "g": "PSA 10",
+   "usd": 2760,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-06-17",
+   "g": "CGC 10",
+   "usd": 1500,
+   "v": "eBay (auction, 1 bid)"
+  },
+  {
+   "d": "2024-06-10",
+   "g": "CGC 9",
+   "usd": 810,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-04-12",
+   "g": "PSA 6",
+   "usd": 655,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-04-08",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-02-29",
+   "g": "PSA 6",
+   "usd": 799.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-01-15",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-01-08",
+   "g": "PSA 10",
+   "usd": 2760,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-01-07",
+   "g": "BGS 8.5",
+   "usd": 755.65,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2023-12-05",
+   "g": "PSA 8",
+   "usd": 500,
+   "v": "eBay (buy now, reserved listing)"
+  }
+ ],
+ "note": "1st Edition Crystal-type Ho-Oh, secret rare 091/088 from Japanese Split Earth. The Unlimited copy is a different card. Rows whose title did not state the edition were left out, as were best offers without a confirmed price. A PSA 1 at $2,500 (eBay buy now, Apr 2026) is far above other low grades. Heritage archive prices were hidden behind sign-in.",
+ "sources": [
+  "Alt",
+  "eBay (3-year)",
+  "Goldin",
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "other-grades",
+ "noSales": []
+}
