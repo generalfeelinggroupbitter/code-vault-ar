@@ -1,0 +1,64 @@
+{
+ "id": "poliwhirl-japanese-vending-series-1-61",
+ "name": "1998 Pokémon Japanese Vending Series 1 Poliwhirl #061",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "POLIWHIRL",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 5450,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 6105,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 5750,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 10",
+   "usd": 4200,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

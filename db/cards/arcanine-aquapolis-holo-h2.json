@@ -1,6 +1,6 @@
 {
  "id": "arcanine-aquapolis-holo-h2",
- "name": "2002 Pokémon Aquapolis Holo Arcanine #H2/165",
+ "name": "2002 Pokémon Aquapolis Holo Arcanine #H2/H32",
  "game": "pokemon",
  "match": [
   "ARCANINE",
@@ -28,27 +28,213 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "Raw",
+   "usd": 350,
+   "v": "Alt (best offer)"
+  },
+  {
    "d": "2026-11-30",
    "g": "PSA 9",
    "usd": 2340,
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 1325,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 30500,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "Raw",
+   "usd": 275,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "CGC 8",
+   "usd": 910,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-23",
    "g": "PSA 9",
    "usd": 2520,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 2404.1,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 2501.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 2380,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 8",
+   "usd": 2400,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 3305.55,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 8",
+   "usd": 2650,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 9",
+   "usd": 7400,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 10000,
+   "v": "eBay (buy now)",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 3999,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 9",
+   "usd": 3361.99,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 9",
+   "usd": 2250,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 10",
+   "usd": 12688,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 9",
+   "usd": 2250,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 9",
+   "usd": 2020,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 10",
+   "usd": 11111,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 10",
+   "usd": 13500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 10",
+   "usd": 13201,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-13",
+   "g": "PSA 9",
+   "usd": 2199,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "CGC 10",
+   "usd": 4847.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "PSA 10",
+   "usd": 5750,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-06",
+   "g": "PSA 10",
+   "usd": 5700,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-09",
+   "g": "PSA 10",
+   "usd": 4998,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-04",
+   "g": "PSA 10",
+   "usd": 3800,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-09",
+   "g": "PSA 10",
+   "usd": 3650,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-30",
+   "g": "CGC Pristine 10",
+   "usd": 2025,
+   "v": "eBay (auction)"
   }
  ],
  "noSales": [],
- "note": "Regular holo. The reverse-holo version is a different card.",
+ "note": "Regular holo. The reverse-holo version is a different card. A $59,990 eBay fixed-price PSA 10 \"sale\" (27 Sep 2026) was left out: about twice the highest auction ($30,500 on 29 Nov 2026).",
  "sources": [
-  "Fanatics"
+  "Alt",
+  "Fanatics",
+  "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
   "Fanatics"
  ],
  "story": [
@@ -70,5 +256,8 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
   "why": "Cosmos was the default holo pattern from Base Set 2 until Black & White, covering the e-Card and Legendary Collection holo rares."
- }
+ },
+ "flags": [
+  "PSA 9 sale of $10,000 on 2026-10-02 is far from the usual $2,453 (left out of the price)"
+ ]
 }

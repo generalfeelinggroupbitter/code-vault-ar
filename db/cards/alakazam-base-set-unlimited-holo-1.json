@@ -264,18 +264,113 @@
    "g": "PSA 4",
    "usd": 31,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 3365,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 4750,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 4500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 3500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 10",
+   "usd": 2650,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 10",
+   "usd": 2850,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-18",
+   "g": "PSA 10",
+   "usd": 2850,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 10",
+   "usd": 2400,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-12",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-30",
+   "g": "PSA 10",
+   "usd": 2475,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-04",
+   "g": "PSA 10",
+   "usd": 3105,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "PSA 10",
+   "usd": 4999.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "PSA 10",
+   "usd": 2661,
+   "v": "eBay (auction)"
   }
  ],
  "noSales": [],
  "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices.",
  "sources": [
-  "Alt"
+  "Alt",
+  "Fanatics",
+  "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Alt"
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics"
  ],
  "story": [
   [

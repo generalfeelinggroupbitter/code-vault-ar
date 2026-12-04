@@ -31,6 +31,30 @@
    "v": "Fanatics (buy now)"
   },
   {
+   "d": "2026-12-02",
+   "g": "PSA 1",
+   "usd": 450,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "CGC 9.5",
+   "usd": 1475,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 9",
+   "usd": 2785,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "Raw",
+   "usd": 256,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-30",
    "g": "CGC 9",
    "usd": 1110,
@@ -47,17 +71,172 @@
    "g": "PSA 5",
    "usd": 540,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 731,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 4100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 1",
+   "usd": 550,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 3.5",
+   "usd": 350,
+   "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "BGS 9",
+   "usd": 2676.05,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 6200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 8",
+   "usd": 3399,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 8",
+   "usd": 2900,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 3000,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 8",
+   "usd": 3001,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "CGC 9",
+   "usd": 2999,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 8",
+   "usd": 2749.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 9",
+   "usd": 3000,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-12",
+   "g": "PSA 9",
+   "usd": 3500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 9",
+   "usd": 2552.02,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "CGC 10",
+   "usd": 2900,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-06",
+   "g": "PSA 9",
+   "usd": 3300,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-04",
+   "g": "PSA 9",
+   "usd": 2551.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 9",
+   "usd": 2600,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "CGC 10",
+   "usd": 3000,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-13",
+   "g": "PSA 10",
+   "usd": 17500,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "PSA 10",
+   "usd": 14800,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "CGC 10",
+   "usd": 3350,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-15",
+   "g": "CGC 10",
+   "usd": 3999.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "CGC 10",
+   "usd": 2650,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
- "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
+ "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card. Sep–Nov 2026 eBay fixed-price PSA 9 sales at $8,500–$11,200 and a CGC 9.5 at $6,800 were left out: 3–4x the auctions of the same weeks (PSA 9 $2,785, CGC 9.5 $1,475), so not trusted as comps.",
  "sources": [
-  "Fanatics"
+  "Alt",
+  "Fanatics",
+  "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
   "Fanatics"
  ],
  "story": [

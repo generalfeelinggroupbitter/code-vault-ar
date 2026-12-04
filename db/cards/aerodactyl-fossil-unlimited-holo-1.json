@@ -78,19 +78,58 @@
    "g": "PSA 8",
    "usd": 73,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-08-19",
+   "g": "BGS 8.5",
+   "usd": 42,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-19",
+   "g": "BGS 8.5",
+   "usd": 44,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-03",
+   "g": "PSA 8",
+   "usd": 82,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 6",
+   "usd": 30,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-18",
+   "g": "PSA 6",
+   "usd": 25,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-04-11",
+   "g": "BGS 7.5",
+   "usd": 160,
+   "v": "eBay (auction)"
   }
  ],
  "noSales": [],
  "note": "Unlimited version. 1st Edition are different cards with their own prices.",
  "sources": [
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
+  "eBay",
+  "Goldin",
   "Fanatics"
  ],
  "story": [
