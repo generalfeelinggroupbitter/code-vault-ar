@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1043 cards, 14201 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1044 cards, 14272 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5158,6 +5158,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 2 sales, newest 2026-12-02 at $226
 - **CGC 6.5**: 1 sale, newest 2026-11-22 at $156
 - **PSA 6.5**: 1 sale, newest 2026-09-23 at $256
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Slowking #199 Holo
+`slowking-japanese-southern-islands-tropical-island-holo` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics, Goldin
+
+- **PSA 10**: 12 sales, newest 2026-11-29 at $4,000
+- **PSA 9**: 11 sales, newest 2026-11-30 at $470
+- **PSA 8**: 13 sales, newest 2026-11-27 at $192
+- **PSA 7**: 11 sales, newest 2026-12-02 at $151
+- **PSA 6**: 6 sales, newest 2026-11-29 at $103
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- **PSA 1**: 3 sales, newest 2026-11-07 at $213
+- **CGC 10**: 1 sale, newest 2026-12-01 at $1,250
+- **CGC 8.5**: 3 sales, newest 2026-11-15 at $200
+- **CGC 8**: 4 sales, newest 2026-11-23 at $126
+- **Raw**: 3 sales, newest 2026-12-02 at $121
+- **CGC 5**: 1 sale, newest 2026-11-09 at $62
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $74
+- **CGC Authentic**: 2 sales, newest 2026-09-28 at $46
 
 ## 1999 Pokémon Japanese Tropical Mega Battle Promo Tropical Wind
 `tropical-wind-1999-tropical-mega-battle-promo` · checked 2026-12-03 · eBay (3-year)
