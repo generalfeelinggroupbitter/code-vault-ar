@@ -19,15 +19,33 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 2977,
+   "v": "eBay (auction, 26 bids)"
+  },
+  {
    "d": "2025-03-16",
    "g": "PSA 10",
    "usd": 160,
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-01-09",
+   "g": "PSA 10",
+   "usd": 125.5,
+   "v": "eBay (auction, 25 bids)"
+  },
+  {
    "d": "2024-07-22",
    "g": "Swirl · PSA 10",
    "usd": 87,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-04-17",
+   "g": "Swirl · PSA 10",
+   "usd": 185,
    "v": "eBay (buy now)"
   }
  ],
