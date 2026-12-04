@@ -47,12 +47,6 @@
    "g": "PSA 8",
    "usd": 22.8,
    "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-10-05",
-   "g": "PSA 8",
-   "usd": 22.8,
-   "v": "Fanatics Collect (auction)"
   }
  ],
  "noSales": [],
@@ -69,20 +63,16 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
-   "1997",
-   "Pokémon Jungle, the second Japanese expansion, came out on 5 March 1997 with 48 cards. The English Jungle set followed in June 1999."
-  ],
-  [
    "Japan",
-   "Japanese cards from this era carry no set number, so the #44 on the label is the Pokédex number. There is no 1st Edition of this set."
+   "Gloom is Kusaihana in Japan, which more or less means 'smelly flower'. The Japanese were not being subtle."
   ],
   [
-   "Market",
-   "Top sale on file: PSA 10 for $899 (eBay, 22 Oct 2026). Newest: CGC 7.5 for $9 (Fanatics, 23 Nov 2026)."
+   "Set",
+   "Japanese Jungle came out in 1997, so Japanese collectors had this Gloom two years before the English Jungle set in 1999."
   ]
  ]
 }

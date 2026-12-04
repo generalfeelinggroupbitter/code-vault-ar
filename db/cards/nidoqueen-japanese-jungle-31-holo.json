@@ -175,12 +175,6 @@
    "v": "Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 98.4,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
    "d": "2026-10-22",
    "g": "PSA 10",
    "usd": 720.0,
@@ -407,20 +401,16 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
-   "1997",
-   "Pokémon Jungle, the second Japanese expansion, came out on 5 March 1997 with 48 cards. The English Jungle set followed in June 1999."
+   "Game Boy",
+   "In Red and Blue, Giovanni's Viridian Gym team has a Nidoqueen alongside his Nidoking, plus the Rhydon ace. The family reunion is his strategy."
   ],
   [
-   "Japan",
-   "Japanese cards from this era carry no set number, so the #31 on the label is the Pokédex number. There is no 1st Edition of this set."
-  ],
-  [
-   "Market",
-   "Top sale on file: PSA 10 for $930 (Fanatics, 7 Sep 2026). Newest: PSA 7 for $40 (eBay, 1 Dec 2026). PSA 10 went from $88 in Mar 2023 to $715 in Nov 2026."
+   "Set",
+   "Japanese Jungle (1997). Japanese Jungle cards are numbered by Pokédex order, so Nidoqueen is #31."
   ]
  ]
 }

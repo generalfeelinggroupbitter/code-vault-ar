@@ -403,12 +403,6 @@
    "v": "eBay (fixed price)"
   },
   {
-   "d": "2026-06-03",
-   "g": "PSA 10",
-   "usd": 3400.0,
-   "v": "eBay (auction, 25 bids)"
-  },
-  {
    "d": "2026-05-25",
    "g": "PSA 10",
    "usd": 2562.0,
@@ -620,23 +614,19 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "flags": [
   "PSA 1 sells above PSA 6 ($70 vs $44): check those sales are this card and grade"
  ],
  "story": [
   [
-   "1997",
-   "Pokémon Jungle, the second Japanese expansion, came out on 5 March 1997 with 48 cards. The English Jungle set followed in June 1999."
-  ],
-  [
    "Japan",
-   "Japanese cards from this era carry no set number, so the #135 on the label is the Pokédex number. There is no 1st Edition of this set."
+   "In Japan, Jolteon is called Thunders."
   ],
   [
-   "Market",
-   "Top sale on file: PSA 10 for $3,400 (eBay, 3 Jun 2026). Newest: BGS 9.5 for $375 (eBay, 2 Dec 2026). PSA 10 went from $207 in Oct 2023 to $1,380 in Nov 2026."
+   "Set",
+   "From the 1997 Japanese Jungle set. Japanese cards of the time carry the Pokédex number, so Jolteon is #135."
   ]
  ]
 }

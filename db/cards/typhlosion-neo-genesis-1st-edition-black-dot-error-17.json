@@ -313,23 +313,19 @@
   "Goldin",
   "eBay"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "vault",
  "certs": {
   "6174565005": "CGC 10"
  },
  "story": [
   [
-   "2000",
-   "Neo Genesis 1st Edition holo #17/111, illustrated by Shin-ichi Yoshida."
+   "Card",
+   "The 'Black Dot Error' is a collectors' name for a misprint on the 1st Edition Neo Genesis holo Typhlosion, a stray dot that wasn't meant to be there."
   ],
   [
-   "The error",
-   "The \"Black Dot\" variant has a printing dot that collectors track as its own version."
-  ],
-  [
-   "2026",
-   "Typhlosion became a breakout vintage card: a standard 1st Edition CGC Pristine 10 sold for $336,000 at Fanatics Collect in August."
+   "Set",
+   "Neo Genesis (2000) opened the Neo era with Johto Pokémon. This is the 1st Edition holo with the stamp."
   ]
  ],
  "searched": [

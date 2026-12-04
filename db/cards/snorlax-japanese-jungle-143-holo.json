@@ -206,12 +206,6 @@
   },
   {
    "d": "2026-11-23",
-   "g": "PSA 1",
-   "usd": 138.0,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-11-23",
    "g": "Raw",
    "usd": 100.0,
    "v": "eBay (buy now, via Alt)"
@@ -305,12 +299,6 @@
    "g": "Raw",
    "usd": 100.0,
    "v": "eBay (buy now, via Alt)"
-  },
-  {
-   "d": "2026-11-19",
-   "g": "Raw",
-   "usd": 100.0,
-   "v": "eBay (best offer, via Alt)"
   },
   {
    "d": "2026-11-19",
@@ -763,20 +751,16 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
-   "1997",
-   "Pokémon Jungle, the second Japanese expansion, came out on 5 March 1997 with 48 cards. The English Jungle set followed in June 1999."
-  ],
-  [
    "Japan",
-   "Japanese cards from this era carry no set number, so the #143 on the label is the Pokédex number. There is no 1st Edition of this set."
+   "Snorlax is Kabigon (カビゴン) in Japan. The Japanese Jungle holo is #143, matching its Pokédex number."
   ],
   [
-   "Market",
-   "Top sale on file: PSA 10 for $6,000 (eBay, 1 Oct 2026). Newest: PSA 8 for $245 (eBay, 2 Dec 2026)."
+   "Set",
+   "The Japanese Jungle set arrived in 1997. This card has the same art as the English version, but with Japanese text."
   ]
  ]
 }

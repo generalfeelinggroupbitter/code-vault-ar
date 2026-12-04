@@ -217,12 +217,6 @@
    "v": "Goldin (auction, 3 bids)"
   },
   {
-   "d": "2023-10-20",
-   "g": "PSA 8",
-   "usd": 17.0,
-   "v": "Goldin (auction, 3 bids)"
-  },
-  {
    "d": "2023-08-11",
    "g": "PSA 8",
    "usd": 13.0,
@@ -304,20 +298,16 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
-   "1997",
-   "Pokémon Jungle, the second Japanese expansion, came out on 5 March 1997 with 48 cards. The English Jungle set followed in June 1999."
-  ],
-  [
    "Japan",
-   "Japanese cards from this era carry no set number, so the #49 on the label is the Pokédex number. There is no 1st Edition of this set."
+   "Venomoth is Morphon in Japan, named after the morpho butterfly."
   ],
   [
-   "Market",
-   "Top sale on file: CGC Pristine 10 for $850 (eBay, 18 Nov 2026). Newest: PSA 9 for $79 (Fanatics, 1 Dec 2026)."
+   "Set",
+   "Japanese Jungle holo Venomoth shares its set with Pidgeot, Persian, Gloom and Lickitung."
   ]
  ]
 }

@@ -151,12 +151,6 @@
    "v": "Fanatics Collect (buy now)"
   },
   {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 119.0,
-   "v": "Fanatics Collect (buy now)"
-  },
-  {
    "d": "2026-10-21",
    "g": "PSA 6",
    "usd": 26.0,
@@ -339,20 +333,16 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
-   "1997",
-   "Pokémon Jungle, the second Japanese expansion, came out on 5 March 1997 with 48 cards. The English Jungle set followed in June 1999."
-  ],
-  [
    "Japan",
-   "Japanese cards from this era carry no set number, so the #123 on the label is the Pokédex number. There is no 1st Edition of this set."
+   "Scyther is Strike in Japan, a name that sounds like a baseball call, and it fits a Pokémon whose blades are about as fast as a swing."
   ],
   [
-   "Market",
-   "Top sale on file: PSA 10 for $840 (eBay, 17 Oct 2026). Newest: PSA 10 for $588 (Fanatics, 30 Nov 2026). PSA 10 went from $129 in Mar 2024 to $588 in Nov 2026."
+   "Set",
+   "The Japanese Jungle holo Scyther, from 1997. Its English counterpart is the Jungle holo that arrived in 1999."
   ]
  ]
 }

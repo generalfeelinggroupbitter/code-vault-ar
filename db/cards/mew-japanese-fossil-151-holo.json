@@ -79,12 +79,6 @@
    "v": "eBay (auction, via Alt)"
   },
   {
-   "d": "2026-12-02",
-   "g": "Raw",
-   "usd": 60.0,
-   "v": "eBay (auction, via Alt)"
-  },
-  {
    "d": "2026-12-01",
    "g": "PSA 8",
    "usd": 315.0,
@@ -746,23 +740,19 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "flags": [
   "PSA 1 sells above PSA 4 ($106 vs $58): check those sales are this card and grade"
  ],
  "story": [
   [
-   "1997",
-   "Mystery of the Fossils, the third Japanese expansion, came out on 21 June 1997 with 48 cards. The English version, Fossil, followed in October 1999."
+   "Fun fact",
+   "Mew's truck under Vermilion City docks became a famous rumour, but the truck can't be moved in the regular game."
   ],
   [
-   "Mew",
-   "Mew is a holo in the Japanese Mystery of the Fossils set but was left out of the English Fossil set, so this card has no English Fossil twin. The #151 on the label is its Pokédex number."
-  ],
-  [
-   "Market",
-   "Top sale on file: PSA 10 for $7,600 (eBay, 3 Jul 2026). Newest: PSA 9 for $570 (eBay, 2 Dec 2026). PSA 10 went from $846 in Jun 2023 to $4,900 in Nov 2026."
+   "Set",
+   "Japanese Fossil (1997) holo Mew with the Pokédex number 151 on it, the number of the 151st Pokémon."
   ]
  ]
 }

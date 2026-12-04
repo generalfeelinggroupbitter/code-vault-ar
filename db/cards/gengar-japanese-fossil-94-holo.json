@@ -458,12 +458,6 @@
   },
   {
    "d": "2026-11-02",
-   "g": "PSA 6",
-   "usd": 174.0,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-11-02",
    "g": "PSA 7",
    "usd": 216.0,
    "v": "Fanatics Collect (auction)"
@@ -514,12 +508,6 @@
    "d": "2026-10-12",
    "g": "PSA 4",
    "usd": 96.0,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-10-12",
-   "g": "PSA 10",
-   "usd": 9900.0,
    "v": "Fanatics Collect (auction)"
   },
   {
@@ -763,20 +751,16 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
-   "1997",
-   "Mystery of the Fossils, the third Japanese expansion, came out on 21 June 1997 with 48 cards. The English version, Fossil, followed in October 1999."
+   "Game Boy",
+   "In Gen I Gengar learned Hypnosis and Dream Eater, which put its prey to sleep and then eat its dreams. A cheerful pairing for a Pokémon named after a ghost double."
   ],
   [
-   "Japan",
-   "Japanese cards from this era carry no set number, so the #94 on the label is the Pokédex number. There is no 1st Edition of this set."
-  ],
-  [
-   "Market",
-   "Top sale on file: PSA 10 for $11,000 (eBay, 11 Oct 2026). Newest: PSA 1 for $136 (Fanatics, 3 Dec 2026)."
+   "Set",
+   "Japan got Fossil first, in 1997, a couple of years before English-speaking collectors. This is the Japanese holo Gengar, with Japanese text and no 1st Edition stamp."
   ]
  ]
 }

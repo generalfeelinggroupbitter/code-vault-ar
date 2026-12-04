@@ -475,12 +475,6 @@
    "v": "eBay (fixed price)"
   },
   {
-   "d": "2026-08-02",
-   "g": "PSA 10",
-   "usd": 5300.0,
-   "v": "eBay (auction, 18 bids)"
-  },
-  {
    "d": "2026-07-29",
    "g": "PSA 10",
    "usd": 5800.0,
@@ -763,20 +757,16 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
-   "1997",
-   "Mystery of the Fossils, the third Japanese expansion, came out on 21 June 1997 with 48 cards. The English version, Fossil, followed in October 1999."
-  ],
-  [
    "Japan",
-   "Japanese cards from this era carry no set number, so the #149 on the label is the Pokédex number. There is no 1st Edition of this set."
+   "Japanese cards of 1997 were numbered by Pokédex order, so Dragonite sits at #149 here, near the end of the original 151. Fossil is called Mystery of the Fossils in Japan."
   ],
   [
-   "Market",
-   "Top sale on file: PSA 10 for $7,000 (eBay, 12 Apr 2026). Newest: PSA 9 for $380 (eBay, 2 Dec 2026)."
+   "Set",
+   "One of the earliest Dragonite cards ever printed, from the 1997 Japanese Fossil set. No English-style stamps here, just a big orange dragon in holo."
   ]
  ]
 }
