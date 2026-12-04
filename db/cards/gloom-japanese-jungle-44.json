@@ -47,12 +47,6 @@
    "g": "PSA 8",
    "usd": 22.8,
    "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-10-05",
-   "g": "PSA 8",
-   "usd": 22.8,
-   "v": "Fanatics Collect (auction)"
   }
  ],
  "noSales": [],
@@ -69,7 +63,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -83,6 +77,44 @@
   [
    "Set",
    "Japanese Jungle came out in 1997, two years before English Jungle."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   33
+  ],
+  [
+   "PSA 9",
+   78
+  ],
+  [
+   "PSA 8",
+   40
+  ],
+  [
+   "PSA 7",
+   12
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 1",
+   2
   ]
  ]
 }

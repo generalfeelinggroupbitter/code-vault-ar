@@ -127,12 +127,6 @@
    "v": "Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-05",
-   "g": "PSA 8",
-   "usd": 37.2,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
    "d": "2026-09-25",
    "g": "PSA 10",
    "usd": 599.0,
@@ -208,7 +202,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -218,6 +212,48 @@
   [
    "Set",
    "Eevee is #133 in Japan's Jungle set, the same number as its Pokédex entry. Jungle was the second Japanese expansion."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   382
+  ],
+  [
+   "PSA 9",
+   827
+  ],
+  [
+   "PSA 8",
+   340
+  ],
+  [
+   "PSA 7",
+   121
+  ],
+  [
+   "PSA 6",
+   80
+  ],
+  [
+   "PSA 5",
+   48
+  ],
+  [
+   "PSA 4",
+   24
+  ],
+  [
+   "PSA 3",
+   11
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   15
   ]
  ]
 }

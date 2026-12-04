@@ -303,7 +303,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -317,6 +317,48 @@
   [
    "Set",
    "Japan's 1997 Jungle, two years before English. #122 is its Pokédex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   430
+  ],
+  [
+   "PSA 9",
+   1017
+  ],
+  [
+   "PSA 8",
+   501
+  ],
+  [
+   "PSA 7",
+   213
+  ],
+  [
+   "PSA 6",
+   134
+  ],
+  [
+   "PSA 5",
+   92
+  ],
+  [
+   "PSA 4",
+   56
+  ],
+  [
+   "PSA 3",
+   29
+  ],
+  [
+   "PSA 2",
+   17
+  ],
+  [
+   "PSA 1",
+   17
   ]
  ]
 }

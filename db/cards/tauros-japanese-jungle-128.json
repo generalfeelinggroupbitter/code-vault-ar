@@ -75,7 +75,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -85,6 +85,44 @@
   [
    "Japan",
    "Tauros is Kentauros in Japan, a name that sounds like centaur. This is from the Japanese Jungle set of 1997, and the 128 is its Pokedex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   51
+  ],
+  [
+   "PSA 9",
+   77
+  ],
+  [
+   "PSA 8",
+   42
+  ],
+  [
+   "PSA 7",
+   12
+  ],
+  [
+   "PSA 6",
+   6
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   3
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   1
   ]
  ]
 }

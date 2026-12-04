@@ -368,7 +368,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -378,6 +378,48 @@
   [
    "Japan",
    "Pokémon Jungle came out in Japan in 1997, about two years before it reached English-speaking players. The number 036 is Clefable's Pokédex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   335
+  ],
+  [
+   "PSA 9",
+   1099
+  ],
+  [
+   "PSA 8",
+   573
+  ],
+  [
+   "PSA 7",
+   234
+  ],
+  [
+   "PSA 6",
+   173
+  ],
+  [
+   "PSA 5",
+   92
+  ],
+  [
+   "PSA 4",
+   44
+  ],
+  [
+   "PSA 3",
+   26
+  ],
+  [
+   "PSA 2",
+   13
+  ],
+  [
+   "PSA 1",
+   23
   ]
  ]
 }

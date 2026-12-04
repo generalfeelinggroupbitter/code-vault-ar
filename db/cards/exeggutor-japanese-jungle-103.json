@@ -68,7 +68,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -82,6 +82,44 @@
   [
    "Set",
    "Japanese Jungle 1997; English players waited until 1999."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   51
+  ],
+  [
+   "PSA 9",
+   105
+  ],
+  [
+   "PSA 8",
+   56
+  ],
+  [
+   "PSA 7",
+   21
+  ],
+  [
+   "PSA 6",
+   6
+  ],
+  [
+   "PSA 5",
+   9
+  ],
+  [
+   "PSA 4",
+   5
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 1",
+   3
   ]
  ]
 }

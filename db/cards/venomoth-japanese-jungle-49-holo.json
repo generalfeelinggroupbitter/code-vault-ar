@@ -217,12 +217,6 @@
    "v": "Goldin (auction, 3 bids)"
   },
   {
-   "d": "2023-10-20",
-   "g": "PSA 8",
-   "usd": 17.0,
-   "v": "Goldin (auction, 3 bids)"
-  },
-  {
    "d": "2023-08-11",
    "g": "PSA 8",
    "usd": 13.0,
@@ -304,7 +298,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -318,6 +312,48 @@
   [
    "Set",
    "Japanese Jungle holo, alongside Pidgeot, Persian, Gloom and Lickitung."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   297
+  ],
+  [
+   "PSA 9",
+   903
+  ],
+  [
+   "PSA 8",
+   510
+  ],
+  [
+   "PSA 7",
+   165
+  ],
+  [
+   "PSA 6",
+   129
+  ],
+  [
+   "PSA 5",
+   93
+  ],
+  [
+   "PSA 4",
+   44
+  ],
+  [
+   "PSA 3",
+   18
+  ],
+  [
+   "PSA 2",
+   7
+  ],
+  [
+   "PSA 1",
+   11
   ]
  ]
 }

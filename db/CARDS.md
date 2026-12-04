@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18091 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18085 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2006,14 +2006,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2023-05-26 at $148
 
 ## 1997 Pokémon Japanese Jungle Butterfree #12
-`butterfree-japanese-jungle-12` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect
+`butterfree-japanese-jungle-12` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect
 
 - **PSA 10**: 2 sales, newest 2026-05-12 at $835
 - **PSA 9**: 1 sale, newest 2026-11-30 at $42
 - **PSA 8**: 5 sales, newest 2026-11-30 at $16
 
 ## 1997 Pokémon Japanese Jungle Clefable #36 Holo
-`clefable-japanese-jungle-36-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect, Alt
+`clefable-japanese-jungle-36-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
 
 - **PSA 10**: 23 sales, newest 2026-11-29 at $699
 - **PSA 9**: 12 sales, newest 2026-12-01 at $82
@@ -2035,31 +2035,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-10-10 at $29
 
 ## 1997 Pokémon Japanese Jungle Cubone #104
-`cubone-japanese-jungle-104` · checked 2026-12-03 · eBay (3-year), Fanatics Collect
+`cubone-japanese-jungle-104` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
 
 - **PSA 10**: 1 sale, newest 2026-11-20 at $1,000
 - **PSA 9**: 1 sale, newest 2026-10-12 at $65
 
 ## 1997 Pokémon Japanese Jungle Dodrio #85
-`dodrio-japanese-jungle-85` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect, Alt
+`dodrio-japanese-jungle-85` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
 
 - **PSA 10**: 5 sales, newest 2026-11-30 at $330
 - **PSA 8**: 1 sale, newest 2026-10-05 at $24
 - **PSA 6**: 1 sale, newest 2023-07-28 at $6
 
 ## 1997 Pokémon Japanese Jungle Eevee #133
-`eevee-japanese-jungle-133` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect, Alt
+`eevee-japanese-jungle-133` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
 
 - **PSA 10**: 9 sales, newest 2026-11-29 at $525
 - **PSA 9**: 7 sales, newest 2026-12-02 at $100
-- **PSA 8**: 6 sales, newest 2026-12-01 at $31
+- **PSA 8**: 5 sales, newest 2026-12-01 at $31
 - **PSA 5**: 1 sale, newest 2026-11-19 at $3
 - **PSA 3**: 1 sale, newest 2026-09-09 at $25
 - **CGC 10**: 2 sales, newest 2026-11-29 at $74
 - **CGC 9.5**: 2 sales, newest 2026-11-29 at $23
 
 ## 1997 Pokémon Japanese Jungle Electrode #101 Holo
-`electrode-japanese-jungle-101-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`electrode-japanese-jungle-101-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 10 sales, newest 2026-11-29 at $361
 - **PSA 9**: 11 sales, newest 2026-12-02 at $56
@@ -2079,13 +2079,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $300
 
 ## 1997 Pokémon Japanese Jungle Exeggutor #103
-`exeggutor-japanese-jungle-103` · checked 2026-12-03 · eBay (3-year), Fanatics Collect
+`exeggutor-japanese-jungle-103` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
 
 - **PSA 10**: 3 sales, newest 2026-11-07 at $810
 - **PSA 8**: 2 sales, newest 2026-10-12 at $18
 
 ## 1997 Pokémon Japanese Jungle Fearow #22
-`fearow-japanese-jungle-22` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect
+`fearow-japanese-jungle-22` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect
 
 - **PSA 10**: 2 sales, newest 2026-11-04 at $600
 - **PSA 8**: 3 sales, newest 2026-10-12 at $14
@@ -2114,21 +2114,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-11 at $2,100
 
 ## 1997 Pokémon Japanese Jungle Gloom #44
-`gloom-japanese-jungle-44` · checked 2026-12-03 · eBay (3-year), Fanatics Collect, Alt
+`gloom-japanese-jungle-44` · checked 2026-12-04 · eBay (3-year), Fanatics Collect, Alt
 
 - **PSA 10**: 1 sale, newest 2026-10-22 at $899
-- **PSA 8**: 3 sales, newest 2026-10-12 at $14
+- **PSA 8**: 2 sales, newest 2026-10-12 at $14
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $9
 
 ## 1997 Pokémon Japanese Jungle Goldeen #118
-`goldeen-japanese-jungle-118` · checked 2026-12-03 · Fanatics Collect, Alt
+`goldeen-japanese-jungle-118` · checked 2026-12-04 · Fanatics Collect, Alt
 
 - **PSA 10**: 2 sales, newest 2026-11-25 at $157
 - **PSA 9**: 1 sale, newest 2026-11-24 at $50
 - **CGC 9**: 1 sale, newest 2026-11-19 at $19
 
 ## 1997 Pokémon Japanese Jungle Jigglypuff #39
-`jigglypuff-japanese-jungle-39` · checked 2026-12-03 · Fanatics Collect, Alt
+`jigglypuff-japanese-jungle-39` · checked 2026-12-04 · Fanatics Collect, Alt
 
 - **PSA 10**: 1 sale, newest 2026-11-22 at $203
 - **PSA 9**: 3 sales, newest 2026-11-30 at $35
@@ -2182,7 +2182,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $844
 
 ## 1997 Pokémon Japanese Jungle Lickitung #108
-`lickitung-japanese-jungle-108` · checked 2026-12-03 · eBay (3-year), Fanatics Collect, Alt
+`lickitung-japanese-jungle-108` · checked 2026-12-04 · eBay (3-year), Fanatics Collect, Alt
 
 - **PSA 10**: 1 sale, newest 2026-10-23 at $1,023
 - **PSA 9**: 1 sale, newest 2026-11-15 at $38
@@ -2190,25 +2190,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-27 at $7
 
 ## 1997 Pokémon Japanese Jungle Mankey #56
-`mankey-japanese-jungle-56` · checked 2026-12-03 · Fanatics Collect
+`mankey-japanese-jungle-56` · checked 2026-12-04 · Fanatics Collect
 
 - **PSA 9**: 1 sale, newest 2026-09-01 at $99
 
 ## 1997 Pokémon Japanese Jungle Marowak #105
-`marowak-japanese-jungle-105` · checked 2026-12-03 · eBay (3-year), Fanatics Collect
+`marowak-japanese-jungle-105` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
 
 - **PSA 10**: 1 sale, newest 2026-11-04 at $999
 - **PSA 8**: 1 sale, newest 2026-10-05 at $29
 
 ## 1997 Pokémon Japanese Jungle Meowth #52
-`meowth-japanese-jungle-52` · checked 2026-12-03 · eBay (3-year), Fanatics Collect
+`meowth-japanese-jungle-52` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
 
 - **PSA 10**: 7 sales, newest 2026-11-23 at $348
 - **PSA 9**: 1 sale, newest 2026-11-09 at $43
 - **PSA 8**: 3 sales, newest 2026-10-12 at $20
 
 ## 1997 Pokémon Japanese Jungle Mr. Mime #122 Holo
-`mr-mime-japanese-jungle-122-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`mr-mime-japanese-jungle-122-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 8 sales, newest 2026-12-02 at $700
 - **PSA 9**: 9 sales, newest 2026-11-17 at $120
@@ -2227,10 +2227,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-14 at $719
 
 ## 1997 Pokémon Japanese Jungle Nidoqueen #31 Holo
-`nidoqueen-japanese-jungle-31-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`nidoqueen-japanese-jungle-31-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 13 sales, newest 2026-11-29 at $715
-- **PSA 9**: 16 sales, newest 2026-11-30 at $80
+- **PSA 9**: 15 sales, newest 2026-11-30 at $80
 - **PSA 8**: 7 sales, newest 2026-11-17 at $109
 - **PSA 7**: 8 sales, newest 2026-12-01 at $40
 - **PSA 6**: 3 sales, newest 2026-11-03 at $40
@@ -2249,7 +2249,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-18 at $28
 
 ## 1997 Pokémon Japanese Jungle Nidorina #30
-`nidorina-japanese-jungle-30` · checked 2026-12-03 · eBay (3-year), Fanatics Collect, Alt
+`nidorina-japanese-jungle-30` · checked 2026-12-04 · eBay (3-year), Fanatics Collect, Alt
 
 - **PSA 10**: 3 sales, newest 2026-10-29 at $1,200
 - **PSA 9**: 1 sale, newest 2026-10-05 at $26
@@ -2257,13 +2257,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-22 at $12
 
 ## 1997 Pokémon Japanese Jungle Parasect #47
-`parasect-japanese-jungle-47` · checked 2026-12-03 · eBay (3-year), Fanatics Collect
+`parasect-japanese-jungle-47` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
 
 - **PSA 10**: 3 sales, newest 2026-11-21 at $1,000
 - **PSA 9**: 1 sale, newest 2026-10-05 at $49
 
 ## 1997 Pokémon Japanese Jungle Persian #53
-`persian-japanese-jungle-53` · checked 2026-12-03 · eBay (3-year), Fanatics Collect
+`persian-japanese-jungle-53` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
 
 - **PSA 10**: 1 sale, newest 2026-11-04 at $1,000
 - **PSA 9**: 1 sale, newest 2026-10-05 at $34
@@ -2303,7 +2303,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2023-06-30 at $11
 
 ## 1997 Pokémon Japanese Jungle Pinsir #127 Holo
-`pinsir-japanese-jungle-127-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`pinsir-japanese-jungle-127-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 8 sales, newest 2026-11-29 at $552
 - **PSA 9**: 16 sales, newest 2026-12-02 at $74
@@ -2326,25 +2326,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $350
 
 ## 1997 Pokémon Japanese Jungle Poke Ball
-`poke-ball-japanese-jungle` · checked 2026-12-03 · eBay (3-year), Goldin
+`poke-ball-japanese-jungle` · checked 2026-12-04 · eBay (3-year), Goldin
 
 - **PSA 10**: 1 sale, newest 2026-08-16 at $1,185
 - **PSA 9**: 2 sales, newest 2023-11-25 at $12
 
 ## 1997 Pokémon Japanese Jungle Primeape #57
-`primeape-japanese-jungle-57` · checked 2026-12-03 · Fanatics Collect
+`primeape-japanese-jungle-57` · checked 2026-12-04 · Fanatics Collect
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $288
 - **PSA 9**: 1 sale, newest 2026-10-05 at $37
 - **PSA 8**: 2 sales, newest 2026-10-12 at $18
 
 ## 1997 Pokémon Japanese Jungle Rapidash #78
-`rapidash-japanese-jungle-78` · checked 2026-12-03 · eBay (3-year)
+`rapidash-japanese-jungle-78` · checked 2026-12-04 · eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-11-01 at $850
 
 ## 1997 Pokémon Japanese Jungle Rhydon #112
-`rhydon-japanese-jungle-112` · checked 2026-12-03 · eBay (3-year), Fanatics Collect, Alt
+`rhydon-japanese-jungle-112` · checked 2026-12-04 · eBay (3-year), Fanatics Collect, Alt
 
 - **PSA 10**: 2 sales, newest 2026-11-10 at $1,170
 - **PSA 8**: 1 sale, newest 2026-10-05 at $30
@@ -2352,10 +2352,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-21 at $200
 
 ## 1997 Pokémon Japanese Jungle Scyther #123 Holo
-`scyther-japanese-jungle-123-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`scyther-japanese-jungle-123-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 16 sales, newest 2026-11-30 at $588
-- **PSA 9**: 6 sales, newest 2026-11-16 at $120
+- **PSA 9**: 5 sales, newest 2026-11-16 at $120
 - **PSA 8**: 8 sales, newest 2026-11-30 at $54
 - **PSA 7**: 1 sale, newest 2023-05-05 at $23
 - **PSA 6**: 2 sales, newest 2026-10-21 at $26
@@ -2375,7 +2375,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-11-29 at $18
 
 ## 1997 Pokémon Japanese Jungle Seaking #119
-`seaking-japanese-jungle-119` · checked 2026-12-03 · Goldin, Fanatics Collect, Alt
+`seaking-japanese-jungle-119` · checked 2026-12-04 · Goldin, Fanatics Collect, Alt
 
 - **PSA 10**: 2 sales, newest 2026-11-25 at $200
 - **PSA 7**: 2 sales, newest 2026-10-05 at $28
@@ -2404,7 +2404,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-30 at $1,904
 
 ## 1997 Pokémon Japanese Jungle Tauros #128
-`tauros-japanese-jungle-128` · checked 2026-12-03 · eBay (3-year), Fanatics Collect, Alt
+`tauros-japanese-jungle-128` · checked 2026-12-04 · eBay (3-year), Fanatics Collect, Alt
 
 - **PSA 10**: 1 sale, newest 2026-11-04 at $899
 - **PSA 8**: 2 sales, newest 2026-10-12 at $18
@@ -2437,11 +2437,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-13 at $2,440
 
 ## 1997 Pokémon Japanese Jungle Venomoth #49 Holo
-`venomoth-japanese-jungle-49-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`venomoth-japanese-jungle-49-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $504
 - **PSA 9**: 9 sales, newest 2026-12-01 at $79
-- **PSA 8**: 11 sales, newest 2026-11-21 at $34
+- **PSA 8**: 10 sales, newest 2026-11-21 at $34
 - **PSA 7**: 1 sale, newest 2026-09-09 at $35
 - **PSA 6**: 2 sales, newest 2024-05-17 at $12
 - **PSA 5**: 3 sales, newest 2024-01-19 at $12
@@ -2462,7 +2462,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-18 at $850
 
 ## 1997 Pokémon Japanese Jungle Victreebel #71 Holo
-`victreebel-japanese-jungle-71-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect, Alt
+`victreebel-japanese-jungle-71-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
 
 - **PSA 10**: 4 sales, newest 2026-11-30 at $261
 - **PSA 9**: 8 sales, newest 2026-11-26 at $150
@@ -2486,11 +2486,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-26 at $751
 
 ## 1997 Pokémon Japanese Jungle Vileplume #45 Holo
-`vileplume-japanese-jungle-45-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`vileplume-japanese-jungle-45-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 5 sales, newest 2026-11-30 at $516
 - **PSA 9**: 9 sales, newest 2026-11-20 at $90
-- **PSA 8**: 12 sales, newest 2026-11-15 at $41
+- **PSA 8**: 11 sales, newest 2026-11-15 at $41
 - **PSA 7**: 4 sales, newest 2026-11-16 at $40
 - PSA 6: *none found*
 - **PSA 5**: 3 sales, newest 2026-09-09 at $27
@@ -2509,14 +2509,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-14 at $688
 
 ## 1997 Pokémon Japanese Jungle Weepinbell #70
-`weepinbell-japanese-jungle-70` · checked 2026-12-03 · eBay (3-year), Goldin
+`weepinbell-japanese-jungle-70` · checked 2026-12-04 · eBay (3-year), Goldin
 
 - **PSA 10**: 1 sale, newest 2026-08-19 at $1,069
 - **PSA 9**: 1 sale, newest 2023-12-22 at $12
 - **PSA 6**: 1 sale, newest 2023-07-28 at $6
 
 ## 1997 Pokémon Japanese Jungle Wigglytuff #40 Holo
-`wigglytuff-japanese-jungle-40-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect, Alt
+`wigglytuff-japanese-jungle-40-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
 
 - **PSA 10**: 14 sales, newest 2026-12-02 at $720
 - **PSA 9**: 13 sales, newest 2026-11-10 at $125

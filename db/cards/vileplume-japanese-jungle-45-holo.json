@@ -265,12 +265,6 @@
    "v": "Goldin (auction, 3 bids)"
   },
   {
-   "d": "2023-07-28",
-   "g": "PSA 8",
-   "usd": 11.0,
-   "v": "Goldin (auction, 3 bids)"
-  },
-  {
    "d": "2023-06-30",
    "g": "PSA 9",
    "usd": 16.0,
@@ -333,7 +327,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -343,6 +337,48 @@
   [
    "Set",
    "From the Japanese Jungle set of 1997, the second Japanese set. The 45 is Vileplume's Pokedex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   323
+  ],
+  [
+   "PSA 9",
+   958
+  ],
+  [
+   "PSA 8",
+   513
+  ],
+  [
+   "PSA 7",
+   203
+  ],
+  [
+   "PSA 6",
+   112
+  ],
+  [
+   "PSA 5",
+   82
+  ],
+  [
+   "PSA 4",
+   47
+  ],
+  [
+   "PSA 3",
+   24
+  ],
+  [
+   "PSA 2",
+   14
+  ],
+  [
+   "PSA 1",
+   17
   ]
  ]
 }

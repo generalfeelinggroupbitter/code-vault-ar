@@ -63,7 +63,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -73,6 +73,44 @@
   [
    "Set",
    "From the 1997 Japanese Jungle expansion, the second Japanese set after the original Base Set. Seaking is numbered 119 in Pokédex order."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   38
+  ],
+  [
+   "PSA 9",
+   94
+  ],
+  [
+   "PSA 8",
+   34
+  ],
+  [
+   "PSA 7",
+   16
+  ],
+  [
+   "PSA 6",
+   12
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 2",
+   1
   ]
  ]
 }

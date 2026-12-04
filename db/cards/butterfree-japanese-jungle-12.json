@@ -87,7 +87,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -97,6 +97,48 @@
   [
    "Set",
    "From the Japanese Jungle set of 1997, which came after the first Japanese set and arrived in English in 1999."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   66
+  ],
+  [
+   "PSA 9",
+   190
+  ],
+  [
+   "PSA 8",
+   61
+  ],
+  [
+   "PSA 7",
+   18
+  ],
+  [
+   "PSA 6",
+   15
+  ],
+  [
+   "PSA 5",
+   7
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   5
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   1
   ]
  ]
 }

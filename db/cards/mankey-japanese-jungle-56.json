@@ -43,7 +43,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -53,6 +53,44 @@
   [
    "Set",
    "From the 1997 Japanese Jungle set, numbered #56, the same as its Pokédex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   118
+  ],
+  [
+   "PSA 9",
+   165
+  ],
+  [
+   "PSA 8",
+   51
+  ],
+  [
+   "PSA 7",
+   8
+  ],
+  [
+   "PSA 6",
+   10
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 2",
+   2
   ]
  ]
 }

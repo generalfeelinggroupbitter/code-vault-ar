@@ -82,7 +82,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -92,6 +92,44 @@
   [
    "Japan",
    "Dodrio is called Dodorio (ドードリオ) in Japan. This non-holo comes from the 1997 Japanese Pokémon Jungle set, with #85 matching its Pokédex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   54
+  ],
+  [
+   "PSA 9",
+   69
+  ],
+  [
+   "PSA 8",
+   43
+  ],
+  [
+   "PSA 7",
+   17
+  ],
+  [
+   "PSA 6",
+   8
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   3
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   1
   ]
  ]
 }

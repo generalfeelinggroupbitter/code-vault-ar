@@ -104,7 +104,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -114,6 +114,48 @@
   [
    "Set",
    "A common Pokémon from the Japanese Jungle set, 1997. The English version of this Meowth turned up in 1999."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   195
+  ],
+  [
+   "PSA 9",
+   449
+  ],
+  [
+   "PSA 8",
+   164
+  ],
+  [
+   "PSA 7",
+   43
+  ],
+  [
+   "PSA 6",
+   20
+  ],
+  [
+   "PSA 5",
+   19
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   4
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   2
   ]
  ]
 }

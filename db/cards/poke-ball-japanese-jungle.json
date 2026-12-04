@@ -56,7 +56,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -66,6 +66,36 @@
   [
    "Card",
    "The Poké Ball Trainer card asks for a coin flip. Heads, and you can search your deck for a Basic Pokémon or an Evolution card."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   67
+  ],
+  [
+   "PSA 9",
+   115
+  ],
+  [
+   "PSA 8",
+   37
+  ],
+  [
+   "PSA 7",
+   9
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   2
   ]
  ]
 }

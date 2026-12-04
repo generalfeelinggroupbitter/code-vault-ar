@@ -50,7 +50,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -64,6 +64,48 @@
   [
    "Set",
    "Early Japanese cards use the Pokédex number, so Cubone's #104 is its Pokédex slot, in the Jungle expansion."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   180
+  ],
+  [
+   "PSA 9",
+   386
+  ],
+  [
+   "PSA 8",
+   109
+  ],
+  [
+   "PSA 7",
+   29
+  ],
+  [
+   "PSA 6",
+   23
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   8
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   3
+  ],
+  [
+   "PSA 1",
+   2
   ]
  ]
 }

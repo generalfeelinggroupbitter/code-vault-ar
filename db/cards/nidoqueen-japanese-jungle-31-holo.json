@@ -175,12 +175,6 @@
    "v": "Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 98.4,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
    "d": "2026-10-22",
    "g": "PSA 10",
    "usd": 720.0,
@@ -407,7 +401,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -417,6 +411,52 @@
   [
    "Set",
    "Japanese Jungle (1997). Japanese Jungle cards are numbered by Pokédex order, so Nidoqueen is #31."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   454
+  ],
+  [
+   "PSA 9",
+   1098
+  ],
+  [
+   "PSA 8",
+   568
+  ],
+  [
+   "PSA 7",
+   263
+  ],
+  [
+   "PSA 6",
+   170
+  ],
+  [
+   "PSA 5",
+   116
+  ],
+  [
+   "PSA 4",
+   44
+  ],
+  [
+   "PSA 3",
+   25
+  ],
+  [
+   "PSA 2",
+   12
+  ],
+  [
+   "PSA 1",
+   18
+  ],
+  [
+   "PSA Authentic",
+   1
   ]
  ]
 }

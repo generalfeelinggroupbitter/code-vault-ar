@@ -300,7 +300,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -310,6 +310,48 @@
   [
    "Set",
    "This is the Japanese Jungle holo, printed in 1997, two years before the English Jungle set. It is the same Electrode that later became the English Jungle holo #2."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   481
+  ],
+  [
+   "PSA 9",
+   921
+  ],
+  [
+   "PSA 8",
+   424
+  ],
+  [
+   "PSA 7",
+   189
+  ],
+  [
+   "PSA 6",
+   141
+  ],
+  [
+   "PSA 5",
+   98
+  ],
+  [
+   "PSA 4",
+   35
+  ],
+  [
+   "PSA 3",
+   15
+  ],
+  [
+   "PSA 2",
+   14
+  ],
+  [
+   "PSA 1",
+   10
   ]
  ]
 }

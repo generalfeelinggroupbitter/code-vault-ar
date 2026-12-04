@@ -329,7 +329,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -339,6 +339,48 @@
   [
    "Game Boy",
    "In Blue, Pinsir hides in the Safari Zone. Red players got Scyther instead."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   340
+  ],
+  [
+   "PSA 9",
+   943
+  ],
+  [
+   "PSA 8",
+   479
+  ],
+  [
+   "PSA 7",
+   192
+  ],
+  [
+   "PSA 6",
+   161
+  ],
+  [
+   "PSA 5",
+   105
+  ],
+  [
+   "PSA 4",
+   37
+  ],
+  [
+   "PSA 3",
+   25
+  ],
+  [
+   "PSA 2",
+   17
+  ],
+  [
+   "PSA 1",
+   20
   ]
  ]
 }
