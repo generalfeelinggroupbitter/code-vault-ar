@@ -44,6 +44,12 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-17",
+   "g": "Raw",
+   "usd": 1300,
+   "v": "Alt sold data (best offer, sold) · ungraded, condition not stated"
+  },
+  {
    "d": "2026-11-07",
    "g": "PSA 6",
    "usd": 2650,
@@ -62,10 +68,34 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-10-24",
+   "g": "PSA 4",
+   "usd": 2019,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 16867,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "Raw",
+   "usd": 1225,
+   "v": "Alt sold data (auction) · ungraded, condition not stated"
+  },
+  {
    "d": "2026-10-17",
    "g": "PSA 9",
    "usd": 5750,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 16650,
+   "v": "Alt sold data (auction)"
   },
   {
    "d": "2026-10-12",
@@ -74,16 +104,46 @@
    "v": "Goldin (auction, 40 bids)"
   },
   {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 5237,
+   "v": "Alt sold data (buy now)"
+  },
+  {
    "d": "2026-10-02",
    "g": "PSA 10",
    "usd": 17850,
    "v": "eBay (auction, 49 bids)"
   },
   {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 18600,
+   "v": "Alt sold data (auction)"
+  },
+  {
    "d": "2026-09-20",
    "g": "PSA 10",
    "usd": 16999.99,
    "v": "eBay (buy now, 2 sold)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 16500,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 10",
+   "usd": 17466,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 9",
+   "usd": 4060,
+   "v": "Alt sold data (auction)"
   },
   {
    "d": "2026-08-15",
@@ -254,6 +314,12 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2025-06-13",
+   "g": "PSA 6",
+   "usd": 800,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-05-26",
    "g": "CGC 6",
    "usd": 630,
@@ -273,9 +339,15 @@
   },
   {
    "d": "2025-05-05",
-   "g": "CGC 10",
+   "g": "CGC Gem Mint 10",
    "usd": 1740,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-04-18",
+   "g": "PSA 8",
+   "usd": 1200,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-02-19",

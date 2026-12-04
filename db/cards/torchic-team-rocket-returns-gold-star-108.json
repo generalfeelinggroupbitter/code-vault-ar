@@ -17,6 +17,12 @@
  "sales": [
   {
    "d": "2026-11-29",
+   "g": "PSA 4",
+   "usd": 6855,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
    "g": "PSA 5",
    "usd": 8100,
    "v": "eBay (auction)"
@@ -115,7 +121,7 @@
    "d": "2026-10-25",
    "g": "PSA 5",
    "usd": 20000,
-   "v": "eBay (auction)"
+   "v": "eBay (auction) · damaged slab"
   },
   {
    "d": "2026-10-24",
@@ -220,12 +226,6 @@
    "v": "eBay (fixed price)"
   },
   {
-   "d": "2026-09-27",
-   "g": "PSA 1",
-   "usd": 14000,
-   "v": "eBay (fixed price)"
-  },
-  {
    "d": "2026-09-25",
    "g": "PSA 1",
    "usd": 12000,
@@ -241,12 +241,6 @@
    "d": "2026-09-23",
    "g": "PSA 8",
    "usd": 45100,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-09-23",
-   "g": "PSA 9",
-   "usd": 123200,
    "v": "eBay (auction)"
   },
   {
@@ -311,7 +305,7 @@
   }
  ],
  "noSales": [],
- "note": "Prices fell sharply from October to late November 2026 (PSA 6: about $24,000 in mid-October, $10,600 on 2 November); use the newest sales. Prices swung hard in autumn 2026 (PSA 6 and 7 fell by about half from October to November), so older higher-priced sales make low grades look out of order; the newest sales are the best guide.",
+ "note": "Prices fell sharply from October to late November 2026 (PSA 6: about $24,000 in mid-October, $10,600 on 2 November); use the newest sales. Prices swung hard in autumn 2026 (PSA 6 and 7 fell by about half from October to November), so older higher-priced sales make low grades look out of order; the newest sales are the best guide. Removed 4 Dec 2026: a 'Torchic Action Figure PSA 1' $14,000 row and an 'MBA Silver DMD/PSA 9' $123,200 row (item unclear). Prices spiked in Oct 2026 and fell back in Nov, so low grades from October sit above higher grades from November.",
  "sources": [
   "eBay (3-year)"
  ],
@@ -320,7 +314,6 @@
  "lang": "en",
  "flags": [
   "PSA 2 sells above PSA 3 ($12,500 vs $8,000): check those sales are this card and grade",
-  "PSA 1 sells above PSA 3 ($12,300 vs $8,000): check those sales are this card and grade",
   "PSA 6 sells above PSA 7 ($23,600 vs $14,000): check those sales are this card and grade"
  ],
  "searched": [

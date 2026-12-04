@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1042 cards, 14062 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1043 cards, 14201 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5137,6 +5137,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-12-19 at $23,400
 - **BGS 9**: 1 sale, newest 2025-02-21 at $45,600
 
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Mew #151 Holo
+`mew-japanese-southern-islands-151-holo` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics, Goldin
+
+- **PSA 10**: 21 sales, newest 2026-11-26 at $13,988
+- **PSA 9**: 17 sales, newest 2026-11-30 at $1,290
+- **PSA 8**: 16 sales, newest 2026-12-02 at $385
+- **PSA 7**: 17 sales, newest 2026-11-26 at $305
+- **PSA 6**: 12 sales, newest 2026-11-19 at $345
+- **PSA 5**: 6 sales, newest 2026-10-16 at $240
+- **PSA 4**: 4 sales, newest 2026-11-19 at $171
+- PSA 3: *none found*
+- PSA 2: *none found*
+- **PSA 1**: 14 sales, newest 2026-10-16 at $330
+- **CGC 8.5**: 3 sales, newest 2026-11-30 at $240
+- **BGS 8**: 1 sale, newest 2026-11-22 at $608
+- **Raw**: 3 sales, newest 2026-12-01 at $55
+- **BGS 7.5**: 1 sale, newest 2026-11-02 at $234
+- **CGC 5**: 1 sale, newest 2026-11-23 at $106
+- **CGC 6**: 2 sales, newest 2026-12-02 at $226
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $156
+- **PSA 6.5**: 1 sale, newest 2026-09-23 at $256
+
 ## 1999 Pokémon Japanese Tropical Mega Battle Promo Tropical Wind
 `tropical-wind-1999-tropical-mega-battle-promo` · checked 2026-12-03 · eBay (3-year)
 
@@ -7918,46 +7940,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo (Crystal type, Unlimited)
 `ho-oh-japanese-split-earth-holo-91` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Fanatics Collect
 
-- **PSA 10**: 10 sales, newest 2026-11-26 at $19,800
+- **PSA 10**: 11 sales, newest 2026-11-26 at $19,800
 - **PSA 9**: 5 sales, newest 2026-12-02 at $12,000
-- **PSA 8**: 1 sale, newest 2025-12-06 at $2,050
+- **PSA 8**: 2 sales, newest 2026-09-10 at $8,200
 - PSA 7: *none found*
-- PSA 6: *none found*
+- **PSA 6**: 1 sale, newest 2024-03-31 at $514
 - **PSA 5**: 1 sale, newest 2026-11-02 at $2,225
-- PSA 4: *none found*
+- **PSA 4**: 1 sale, newest 2025-11-10 at $650
 - **PSA 3**: 1 sale, newest 2026-03-17 at $786
 - PSA 2: *none found*
-- PSA 1: *none found*
+- **PSA 1**: 1 sale, newest 2026-10-22 at $1,675
 - **CGC 9**: 1 sale, newest 2025-09-22 at $1,860
+- **BGS 8.5**: 1 sale, newest 2026-04-05 at $2,600
 - **Raw**: 3 sales, newest 2025-10-20 at $472
 - **BGS 3.5**: 1 sale, newest 2024-01-10 at $250
 - **BGS 5.5**: 1 sale, newest 2025-05-28 at $550
+- **CCIC 10**: 1 sale, newest 2025-09-10 at $2,175
 - **CGC 5**: 1 sale, newest 2025-06-02 at $516
+- **PSA Authentic**: 1 sale, newest 2024-09-15 at $597
 
 ## 2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo 1st Edition (Crystal type)
 `ho-oh-japanese-split-earth-1st-edition-holo-91` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Fanatics Collect
 
-- **PSA 10**: 25 sales, newest 2026-11-26 at $17,434
-- **PSA 9**: 5 sales, newest 2026-10-17 at $5,750
-- **PSA 8**: 7 sales, newest 2026-08-15 at $3,300
+- **PSA 10**: 30 sales, newest 2026-11-26 at $17,434
+- **PSA 9**: 7 sales, newest 2026-10-17 at $5,750
+- **PSA 8**: 8 sales, newest 2026-08-15 at $3,300
 - **PSA 7**: 1 sale, newest 2024-08-05 at $960
-- **PSA 6**: 4 sales, newest 2026-11-07 at $2,650
+- **PSA 6**: 5 sales, newest 2026-11-07 at $2,650
 - **PSA 5**: 1 sale, newest 2025-01-25 at $400
-- **PSA 4**: 1 sale, newest 2026-03-03 at $786
+- **PSA 4**: 2 sales, newest 2026-10-24 at $2,019
 - **PSA 3**: 1 sale, newest 2026-07-28 at $1,700
 - **PSA 2**: 1 sale, newest 2025-05-24 at $500
 - **PSA 1**: 2 sales, newest 2026-04-15 at $2,500
-- **CGC 10**: 2 sales, newest 2025-05-05 at $1,740
+- **CGC 10**: 1 sale, newest 2024-06-17 at $1,500
 - **CGC 9**: 1 sale, newest 2024-06-10 at $810
 - **CGC 7**: 1 sale, newest 2025-08-03 at $519
 - **BGS 9.5**: 2 sales, newest 2026-12-03 at $7,000
 - **BGS 9**: 1 sale, newest 2024-11-04 at $1,080
 - **BGS 8.5**: 1 sale, newest 2024-01-07 at $756
 - **BGS 8**: 1 sale, newest 2024-11-18 at $750
-- **Raw**: 3 sales, newest 2025-10-22 at $1,550
+- **Raw**: 5 sales, newest 2026-11-17 at $1,300
 - **BGS 6**: 1 sale, newest 2024-09-25 at $450
 - **CGC 6**: 1 sale, newest 2025-05-26 at $630
 - **CGC 6.5**: 2 sales, newest 2025-06-26 at $700
+- **CGC Gem Mint 10**: 1 sale, newest 2025-05-05 at $1,740
 - **SGC 6**: 1 sale, newest 2026-04-09 at $1,250
 
 ## 2002 Pokémon Japanese Split Earth Jolteon #037 Holo 1st Edition
@@ -9284,18 +9310,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon EX Team Rocket Returns Torchic Gold Star #108
 `torchic-team-rocket-returns-gold-star-108` · checked 2026-12-03 · eBay (3-year)
 > ⚠️ PSA 2 sells above PSA 3 ($12,500 vs $8,000): check those sales are this card and grade
-> ⚠️ PSA 1 sells above PSA 3 ($12,300 vs $8,000): check those sales are this card and grade
 > ⚠️ PSA 6 sells above PSA 7 ($23,600 vs $14,000): check those sales are this card and grade
 
-- **PSA 9**: 1 sale, newest 2026-09-23 at $123,200
 - **PSA 8**: 3 sales, newest 2026-11-21 at $22,700
 - **PSA 7**: 9 sales, newest 2026-11-25 at $13,999
 - **PSA 6**: 8 sales, newest 2026-11-02 at $10,600
 - **PSA 5**: 8 sales, newest 2026-11-29 at $8,100
-- **PSA 4**: 5 sales, newest 2026-10-24 at $15,539
+- **PSA 4**: 6 sales, newest 2026-11-29 at $6,855
 - **PSA 3**: 3 sales, newest 2026-11-05 at $7,501
 - **PSA 2**: 5 sales, newest 2026-11-28 at $3,200
-- **PSA 1**: 6 sales, newest 2026-11-22 at $4,150
+- **PSA 1**: 5 sales, newest 2026-11-22 at $4,150
 - **PSA 8.5**: 1 sale, newest 2026-11-23 at $23,322
 
 ## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
