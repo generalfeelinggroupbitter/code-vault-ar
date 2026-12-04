@@ -32,6 +32,18 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-08-17",
+   "g": "PSA 9",
+   "usd": 581.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-07-06",
+   "g": "PSA 9",
+   "usd": 580.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-03-11",
    "g": "CGC 9",
    "usd": 325.0,
@@ -42,13 +54,15 @@
  "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
  "sources": [
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Goldin"
  ],
  "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

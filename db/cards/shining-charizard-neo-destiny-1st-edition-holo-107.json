@@ -26,6 +26,42 @@
  "sales": [
   {
    "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 5747.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8.5",
+   "usd": 6100.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 5185.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 11115.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 13420.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 5",
+   "usd": 2440.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
    "g": "PSA 9",
    "usd": 11400,
    "v": "Fanatics (sale)"
@@ -85,6 +121,12 @@
    "v": "Fanatics (sale)"
   },
   {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 19520.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-09-28",
    "g": "BGS 9.5",
    "usd": 23400,
@@ -121,6 +163,24 @@
    "v": "Fanatics (sale)"
   },
   {
+   "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 48676.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-08-04",
+   "g": "PSA 8.5",
+   "usd": 7808.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 10",
+   "usd": 51240.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-07-24",
    "g": "PSA 10",
    "usd": 51600,
@@ -133,10 +193,22 @@
    "v": "Fanatics (sale)"
   },
   {
+   "d": "2026-07-13",
+   "g": "PSA 10",
+   "usd": 56120.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-06-24",
    "g": "PSA 5",
    "usd": 4900,
    "v": "Fanatics (sale)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 8",
+   "usd": 8268.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-06-19",
@@ -149,18 +221,74 @@
    "g": "PSA 7",
    "usd": 7250,
    "v": "Fanatics (sale)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 10",
+   "usd": 69541.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-05-18",
+   "g": "PSA 10",
+   "usd": 51850.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "PSA 10",
+   "usd": 55971.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-09-22",
+   "g": "PSA 10",
+   "usd": 9150.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-06-08",
+   "g": "PSA 10",
+   "usd": 10800.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-06-02",
+   "g": "PSA 10",
+   "usd": 9067.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2022-10-30",
+   "g": "PSA 10",
+   "usd": 11040.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2022-05-22",
+   "g": "PSA 10",
+   "usd": 9600.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2021-04-07",
+   "g": "BGS 9.5",
+   "usd": 6600.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [
