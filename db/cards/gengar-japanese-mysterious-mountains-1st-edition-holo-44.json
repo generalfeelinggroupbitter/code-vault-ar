@@ -35,6 +35,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 17400.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-25",
    "g": "PSA 9",
    "usd": 4650.0,
@@ -51,6 +57,12 @@
    "g": "TAG 9",
    "usd": 4051.0,
    "v": "eBay (auction, 61 bids)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 22200.0,
+   "v": "Alt (auction)"
   },
   {
    "d": "2026-11-17",
@@ -89,6 +101,12 @@
    "v": "eBay (auction, 4 bids)"
   },
   {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 4620.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-10-26",
    "g": "PSA 9",
    "usd": 4920.0,
@@ -99,6 +117,12 @@
    "g": "CGC 10",
    "usd": 11750.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 23400.0,
+   "v": "Alt (auction)"
   },
   {
    "d": "2026-10-15",
@@ -117,6 +141,12 @@
    "g": "PSA 10",
    "usd": 22100.0,
    "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 23038.0,
+   "v": "Alt (auction)"
   },
   {
    "d": "2026-09-19",
@@ -648,18 +678,20 @@
   }
  ],
  "noSales": [],
- "note": "Japanese Mysterious Mountains (e-Card), card 044/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "note": "Japanese Mysterious Mountains (e-Card), card 044/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 8 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
  "sources": [
   "Fanatics Collect",
   "Goldin",
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "searched": [
   "eBay",
   "Goldin",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-04",
  "why": "set",

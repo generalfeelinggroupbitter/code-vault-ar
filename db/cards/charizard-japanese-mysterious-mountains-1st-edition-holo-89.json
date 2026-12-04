@@ -34,6 +34,12 @@
    "v": "eBay (auction, 33 bids)"
   },
   {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 11800.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-09",
    "g": "PSA 10",
    "usd": 66000.0,
@@ -46,16 +52,40 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 57900.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-10-26",
    "g": "PSA 10",
    "usd": 93208.0,
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 81660.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 78000.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-10-04",
    "g": "PSA 9",
    "usd": 15300.0,
    "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 84142.0,
+   "v": "Alt (auction)"
   },
   {
    "d": "2026-08-21",
@@ -377,18 +407,20 @@
   }
  ],
  "noSales": [],
- "note": "Japanese Mysterious Mountains (e-Card), card 089/088, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "note": "Japanese Mysterious Mountains (e-Card), card 089/088, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 7 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
  "sources": [
   "Fanatics Collect",
   "Goldin",
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "searched": [
   "eBay",
   "Goldin",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-04",
  "why": "set",

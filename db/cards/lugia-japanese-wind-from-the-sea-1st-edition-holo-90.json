@@ -28,10 +28,28 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 48461.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-15",
    "g": "PSA 4",
    "usd": 3550.0,
    "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 72000.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 53888.0,
+   "v": "Alt (auction)"
   },
   {
    "d": "2026-11-08",
@@ -40,16 +58,40 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 51540.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-10-27",
    "g": "PSA 4",
    "usd": 4650.0,
    "v": "eBay (auction, 42 bids)"
   },
   {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 63376.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-10-19",
    "g": "PSA 8",
    "usd": 15000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 66343.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 72000.0,
+   "v": "Alt (auction)"
   },
   {
    "d": "2026-10-14",
@@ -371,18 +413,20 @@
   }
  ],
  "noSales": [],
- "note": "Japanese Wind from the Sea (e-Card), card 090/087, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "note": "Japanese Wind from the Sea (e-Card), card 090/087, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 8 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
  "sources": [
   "Fanatics Collect",
   "Goldin",
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "searched": [
   "eBay",
   "Goldin",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-04",
  "why": "set",

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1161 cards, 17923 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1161 cards, 17947 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -9028,7 +9028,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-09-13 at $2,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) (Unlimited)
-`charizard-japanese-mysterious-mountains-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage
+`charizard-japanese-mysterious-mountains-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $52,107
 - **PSA 9**: 5 sales, newest 2026-11-09 at $14,719
@@ -9037,15 +9037,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-10-26 at $5,520
 - **PSA 3**: 1 sale, newest 2026-02-26 at $2,910
 - **PSA 1**: 1 sale, newest 2026-07-05 at $5,400
+- **BGS 10**: 1 sale, newest 2026-10-22 at $222,000
 - **BGS 9.5**: 1 sale, newest 2023-12-16 at $4,250
 - **BGS 9**: 1 sale, newest 2026-06-25 at $10,607
 - **TAG 5**: 1 sale, newest 2026-09-26 at $6,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) 1st Edition
-`charizard-japanese-mysterious-mountains-1st-edition-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage
+`charizard-japanese-mysterious-mountains-1st-edition-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
-- **PSA 10**: 21 sales, newest 2026-11-09 at $66,000
-- **PSA 9**: 10 sales, newest 2026-11-29 at $9,350
+- **PSA 10**: 25 sales, newest 2026-11-09 at $66,000
+- **PSA 9**: 11 sales, newest 2026-11-29 at $9,350
 - **PSA 8**: 2 sales, newest 2026-05-20 at $10,700
 - **PSA 7**: 5 sales, newest 2026-08-21 at $8,500
 - **PSA 6**: 1 sale, newest 2026-11-15 at $7,300
@@ -9099,21 +9100,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-08-15 at $3,400
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo (Unlimited)
-`gengar-japanese-mysterious-mountains-holo-44` · checked 2026-12-04 · eBay (3-year)
+`gengar-japanese-mysterious-mountains-holo-44` · checked 2026-12-04 · eBay (3-year), Alt
 
-- **PSA 10**: 7 sales, newest 2026-11-27 at $20,000
+- **PSA 10**: 8 sales, newest 2026-11-27 at $20,000
 - **PSA 9**: 2 sales, newest 2026-10-07 at $7,200
 - **PSA 8**: 3 sales, newest 2026-09-14 at $4,500
 - **PSA 7**: 3 sales, newest 2026-07-18 at $2,225
 - **PSA 6**: 1 sale, newest 2026-11-18 at $2,375
+- **PSA 1**: 1 sale, newest 2026-10-15 at $1,680
 - **CGC 10**: 1 sale, newest 2026-11-15 at $8,250
 - **TAG 9**: 1 sale, newest 2026-04-29 at $4,000
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo 1st Edition
-`gengar-japanese-mysterious-mountains-1st-edition-holo-44` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage
+`gengar-japanese-mysterious-mountains-1st-edition-holo-44` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
-- **PSA 10**: 48 sales, newest 2026-11-30 at $12,810
-- **PSA 9**: 26 sales, newest 2026-11-25 at $4,650
+- **PSA 10**: 52 sales, newest 2026-11-30 at $12,810
+- **PSA 9**: 27 sales, newest 2026-11-25 at $4,650
 - **PSA 8**: 14 sales, newest 2026-09-13 at $3,600
 - **PSA 7**: 5 sales, newest 2026-11-23 at $3,240
 - **PSA 6**: 1 sale, newest 2026-10-31 at $2,850
@@ -9570,9 +9572,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $54
 
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) (Unlimited)
-`lugia-japanese-wind-from-the-sea-holo-90` · checked 2026-12-04 · eBay (3-year)
+`lugia-japanese-wind-from-the-sea-holo-90` · checked 2026-12-04 · eBay (3-year), Alt
 
-- **PSA 10**: 6 sales, newest 2025-08-20 at $16,000
+- **PSA 10**: 10 sales, newest 2026-10-29 at $69,000
 - **PSA 9**: 3 sales, newest 2026-11-10 at $13,100
 - **PSA 8**: 2 sales, newest 2026-08-21 at $10,500
 - **PSA 6**: 1 sale, newest 2026-07-22 at $6,800
@@ -9584,9 +9586,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 5**: 1 sale, newest 2026-05-17 at $4,750
 
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) 1st Edition
-`lugia-japanese-wind-from-the-sea-1st-edition-holo-90` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage
+`lugia-japanese-wind-from-the-sea-1st-edition-holo-90` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
-- **PSA 10**: 21 sales, newest 2026-11-23 at $48,000
+- **PSA 10**: 28 sales, newest 2026-11-23 at $48,000
 - **PSA 9**: 16 sales, newest 2026-10-14 at $19,800
 - **PSA 8**: 7 sales, newest 2026-10-19 at $15,000
 - **PSA 4**: 4 sales, newest 2026-11-15 at $3,550
