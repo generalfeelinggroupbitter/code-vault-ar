@@ -68,7 +68,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -82,6 +82,48 @@
   [
    "Desirability",
    "Illustrated by Tomoaki Imakuni, the singer in Pokémon TCG TV commercials, and hand-drawn. Gag card, cult favourite."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   411
+  ],
+  [
+   "PSA 9",
+   539
+  ],
+  [
+   "PSA 8",
+   175
+  ],
+  [
+   "PSA 7",
+   67
+  ],
+  [
+   "PSA 6",
+   58
+  ],
+  [
+   "PSA 5",
+   26
+  ],
+  [
+   "PSA 4",
+   15
+  ],
+  [
+   "PSA 3",
+   6
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   5
   ]
  ]
 }

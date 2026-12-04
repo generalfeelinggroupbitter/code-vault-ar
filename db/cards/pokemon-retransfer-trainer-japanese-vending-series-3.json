@@ -62,7 +62,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -76,6 +76,36 @@
   [
    "Desirability",
    "Glossy peel-off stock makes top-grade copies scarce."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   185
+  ],
+  [
+   "PSA 9",
+   221
+  ],
+  [
+   "PSA 8",
+   54
+  ],
+  [
+   "PSA 7",
+   8
+  ],
+  [
+   "PSA 6",
+   4
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   1
   ]
  ]
 }

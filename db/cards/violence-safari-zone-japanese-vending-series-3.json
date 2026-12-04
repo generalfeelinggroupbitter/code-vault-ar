@@ -44,7 +44,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -54,6 +54,44 @@
   [
    "Collector note",
    "Vending cards were printed on sheets, so cutting and centering vary from card to card."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   294
+  ],
+  [
+   "PSA 9",
+   100
+  ],
+  [
+   "PSA 8",
+   32
+  ],
+  [
+   "PSA 7",
+   8
+  ],
+  [
+   "PSA 6",
+   3
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
   ]
  ]
 }

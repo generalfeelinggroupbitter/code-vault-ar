@@ -38,7 +38,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -56,6 +56,40 @@
   [
    "Desirability",
    "The sheets used glossy stock and had to be peeled off by hand, so spotless corners and edges are hard to come by. That makes high PSA grades the chase for a quirky, non-Pokémon card."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   228
+  ],
+  [
+   "PSA 9",
+   155
+  ],
+  [
+   "PSA 8",
+   39
+  ],
+  [
+   "PSA 7",
+   13
+  ],
+  [
+   "PSA 6",
+   6
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 2",
+   1
   ]
  ]
 }

@@ -56,7 +56,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -70,6 +70,36 @@
   [
    "Collector note",
    "The Series 3 sheets promoted the Evolution by Mail Campaign: send in Omanyte (or Kadabra, Machoke, Graveler or Haunter) with Bill's PC to MediaFactory before April 1999 and get the evolved holo promo back."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   99
+  ],
+  [
+   "PSA 9",
+   204
+  ],
+  [
+   "PSA 8",
+   42
+  ],
+  [
+   "PSA 7",
+   13
+  ],
+  [
+   "PSA 6",
+   6
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   2
   ]
  ]
 }

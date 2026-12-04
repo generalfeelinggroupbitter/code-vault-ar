@@ -51,7 +51,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -65,6 +65,36 @@
   [
    "Desirability",
    "Series 3 special cards often had gag text or extra rules, so these odd cards draw collectors who like the unusual parts of the set."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   221
+  ],
+  [
+   "PSA 9",
+   121
+  ],
+  [
+   "PSA 8",
+   47
+  ],
+  [
+   "PSA 7",
+   10
+  ],
+  [
+   "PSA 6",
+   4
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 3",
+   2
   ]
  ]
 }

@@ -119,7 +119,7 @@
   "Alt",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -129,6 +129,52 @@
   [
    "Collector note",
    "It is one of several Imakuni? cards. Imakuni? is a musician-turned-trainer character, and the question mark is part of his name."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   792
+  ],
+  [
+   "PSA 9",
+   728
+  ],
+  [
+   "PSA 8",
+   273
+  ],
+  [
+   "PSA 7",
+   84
+  ],
+  [
+   "PSA 6",
+   53
+  ],
+  [
+   "PSA 5",
+   24
+  ],
+  [
+   "PSA 4",
+   11
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   2
+  ],
+  [
+   "PSA Authentic",
+   1
   ]
  ]
 }

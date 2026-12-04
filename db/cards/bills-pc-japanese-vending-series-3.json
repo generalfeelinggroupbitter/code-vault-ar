@@ -60,7 +60,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -70,6 +70,48 @@
   [
    "Collector note",
    "Vending cards came on large sheets and had a glossy or regular finish, so two copies can look different. It is a Trainer card, not a Pokémon."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   163
+  ],
+  [
+   "PSA 9",
+   191
+  ],
+  [
+   "PSA 8",
+   130
+  ],
+  [
+   "PSA 7",
+   72
+  ],
+  [
+   "PSA 6",
+   50
+  ],
+  [
+   "PSA 5",
+   34
+  ],
+  [
+   "PSA 4",
+   16
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   1
   ]
  ]
 }

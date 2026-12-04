@@ -56,7 +56,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -70,6 +70,40 @@
   [
    "Desirability",
    "Vulpix is a Basic Fire with 50 HP. Its attack Kitsunebi (10 damage) lets you swap the defender with one of the opponent's Benched Pokémon. Peeled glossy cards rarely stay flawless."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   417
+  ],
+  [
+   "PSA 9",
+   345
+  ],
+  [
+   "PSA 8",
+   73
+  ],
+  [
+   "PSA 7",
+   18
+  ],
+  [
+   "PSA 6",
+   12
+  ],
+  [
+   "PSA 5",
+   6
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
   ]
  ]
 }

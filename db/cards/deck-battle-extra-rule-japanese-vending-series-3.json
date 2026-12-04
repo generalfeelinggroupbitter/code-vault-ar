@@ -50,7 +50,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -64,6 +64,36 @@
   [
    "Collector note",
    "Extra Rule cards (Japanese: Osusume Rule, or Suggested Rule) were a Series 3 vending-sheet oddity, illustrated by Nobuyuki Habu and styled like Trainers with EXTRA RULE in the header. It has no rarity and was never released in English."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   257
+  ],
+  [
+   "PSA 9",
+   275
+  ],
+  [
+   "PSA 8",
+   56
+  ],
+  [
+   "PSA 7",
+   24
+  ],
+  [
+   "PSA 6",
+   22
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   5
   ]
  ]
 }

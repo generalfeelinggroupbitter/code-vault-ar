@@ -68,7 +68,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -78,6 +78,40 @@
   [
    "Collector note",
    "Vending sets are a niche corner of the early Japanese card world, and graded copies are scarce."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   253
+  ],
+  [
+   "PSA 9",
+   134
+  ],
+  [
+   "PSA 8",
+   24
+  ],
+  [
+   "PSA 7",
+   8
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
   ]
  ]
 }

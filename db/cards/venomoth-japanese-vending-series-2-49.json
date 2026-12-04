@@ -68,7 +68,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -78,6 +78,44 @@
   [
    "Collector note",
    "Series 2 came before Series 3, and the vending sets are a niche corner of the early Japanese card world."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   144
+  ],
+  [
+   "PSA 9",
+   203
+  ],
+  [
+   "PSA 8",
+   29
+  ],
+  [
+   "PSA 7",
+   4
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   1
   ]
  ]
 }

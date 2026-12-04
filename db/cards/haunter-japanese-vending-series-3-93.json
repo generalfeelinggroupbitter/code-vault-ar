@@ -291,7 +291,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -301,6 +301,44 @@
   [
    "Set",
    "Vending Series 3 (1998) was a Japanese vending machine reprint. This is its Haunter, number 093."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   225
+  ],
+  [
+   "PSA 9",
+   398
+  ],
+  [
+   "PSA 8",
+   129
+  ],
+  [
+   "PSA 7",
+   15
+  ],
+  [
+   "PSA 6",
+   9
+  ],
+  [
+   "PSA 5",
+   12
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 1",
+   5
   ]
  ]
 }

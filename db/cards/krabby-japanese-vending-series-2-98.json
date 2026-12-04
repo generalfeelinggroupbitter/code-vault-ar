@@ -50,7 +50,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -64,6 +64,40 @@
   [
    "Desirability",
    "Peel-off glossy sheets make flawless copies rare, so a clean Krabby stands out from its Common rarity."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   153
+  ],
+  [
+   "PSA 9",
+   140
+  ],
+  [
+   "PSA 8",
+   54
+  ],
+  [
+   "PSA 7",
+   10
+  ],
+  [
+   "PSA 6",
+   3
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 1",
+   1
   ]
  ]
 }

@@ -56,7 +56,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -66,6 +66,36 @@
   [
    "Collector note",
    "Do not confuse it with the Base Set Staryu. This one is a vending-machine card with its own sheet and set."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   299
+  ],
+  [
+   "PSA 9",
+   351
+  ],
+  [
+   "PSA 8",
+   39
+  ],
+  [
+   "PSA 7",
+   16
+  ],
+  [
+   "PSA 6",
+   11
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 4",
+   2
   ]
  ]
 }

@@ -68,7 +68,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "set",
  "story": [
   [
@@ -82,6 +82,40 @@
   [
    "Desirability",
    "These recommended-deck cards are a quirk of the vending sheets, and clean peeled copies are tough."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   270
+  ],
+  [
+   "PSA 9",
+   122
+  ],
+  [
+   "PSA 8",
+   36
+  ],
+  [
+   "PSA 7",
+   11
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   3
+  ],
+  [
+   "PSA 3",
+   1
   ]
  ]
 }
