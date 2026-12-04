@@ -117,7 +117,7 @@
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "flags": [
@@ -142,5 +142,47 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
- }
+ },
+ "pop": [
+  [
+   "PSA 1",
+   285
+  ],
+  [
+   "PSA 2",
+   198
+  ],
+  [
+   "PSA 3",
+   408
+  ],
+  [
+   "PSA 4",
+   1184
+  ],
+  [
+   "PSA 5",
+   3144
+  ],
+  [
+   "PSA 6",
+   3747
+  ],
+  [
+   "PSA 7",
+   3818
+  ],
+  [
+   "PSA 8",
+   3378
+  ],
+  [
+   "PSA 9",
+   963
+  ],
+  [
+   "PSA 10",
+   35
+  ]
+ ]
 }

@@ -161,5 +161,47 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
- }
+ },
+ "pop": [
+  [
+   "PSA 1",
+   58
+  ],
+  [
+   "PSA 2",
+   49
+  ],
+  [
+   "PSA 3",
+   120
+  ],
+  [
+   "PSA 4",
+   266
+  ],
+  [
+   "PSA 5",
+   764
+  ],
+  [
+   "PSA 6",
+   1295
+  ],
+  [
+   "PSA 7",
+   1819
+  ],
+  [
+   "PSA 8",
+   2183
+  ],
+  [
+   "PSA 9",
+   1042
+  ],
+  [
+   "PSA 10",
+   71
+  ]
+ ]
 }

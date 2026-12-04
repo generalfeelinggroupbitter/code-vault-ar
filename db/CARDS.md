@@ -5015,7 +5015,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-06-04 at $70
 
 ## 1999 Pokémon Fossil Unlimited Dragonite #4/62 Holo
-`dragonite-fossil-unlimited-holo-4` · checked 2026-12-03 · Alt, Fanatics
+`dragonite-fossil-unlimited-holo-4` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 2 sales, newest 2026-11-23 at $432
 - **PSA 8**: 1 sale, newest 2026-11-19 at $350
@@ -5024,7 +5024,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-11-10 at $150
 
 ## 1999 Pokémon Fossil Unlimited Gengar #5/62 Holo
-`gengar-fossil-unlimited-holo-5` · checked 2026-12-03 · Alt, Fanatics
+`gengar-fossil-unlimited-holo-5` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-09 at $12,000
 - **PSA 8**: 4 sales, newest 2026-11-30 at $288
@@ -5032,25 +5032,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-12-02 at $100
 
 ## 1999 Pokémon Fossil Unlimited Haunter #6/62 Holo
-`haunter-fossil-unlimited-holo-6` · checked 2026-12-03 · Alt, Fanatics
+`haunter-fossil-unlimited-holo-6` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 8**: 1 sale, newest 2026-12-01 at $90
 - **PSA 6**: 2 sales, newest 2026-12-01 at $54
 - **PSA 4**: 1 sale, newest 2026-12-01 at $30
 
 ## 1999 Pokémon Fossil Unlimited Hitmonlee #7/62 Holo
-`hitmonlee-fossil-unlimited-holo-7` · checked 2026-12-03 · Fanatics
+`hitmonlee-fossil-unlimited-holo-7` · checked 2026-12-04 · Fanatics
 
 - **PSA 7**: 1 sale, newest 2026-12-02 at $52
 
 ## 1999 Pokémon Fossil Unlimited Hypno #8/62 Holo
-`hypno-fossil-unlimited-holo-8` · checked 2026-12-03 · Alt, Fanatics
+`hypno-fossil-unlimited-holo-8` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 8**: 1 sale, newest 2026-12-02 at $123
 - **PSA 7**: 1 sale, newest 2026-11-10 at $32
 
 ## 1999 Pokémon Fossil Unlimited Kabutops #9/62 Holo
-`kabutops-fossil-unlimited-holo-9` · checked 2026-12-03 · Alt, Fanatics
+`kabutops-fossil-unlimited-holo-9` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 8**: 2 sales, newest 2026-11-30 at $79
 - **PSA 7**: 1 sale, newest 2026-11-13 at $60
@@ -5058,7 +5058,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-12-01 at $40
 
 ## 1999 Pokémon Fossil Unlimited Lapras #10/62 Holo
-`lapras-fossil-unlimited-holo-10` · checked 2026-12-03 · Alt, Fanatics
+`lapras-fossil-unlimited-holo-10` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 2 sales, newest 2026-11-23 at $210
 - **PSA 7**: 3 sales, newest 2026-12-02 at $48
@@ -5066,27 +5066,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6.5**: 1 sale, newest 2026-12-01 at $50
 
 ## 1999 Pokémon Fossil Unlimited Magneton #11/62 Holo
-`magneton-fossil-unlimited-holo-11` · checked 2026-12-03 · Alt, Fanatics
+`magneton-fossil-unlimited-holo-11` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $91
 - **PSA 8**: 1 sale, newest 2026-12-01 at $70
 - **PSA 7**: 1 sale, newest 2026-11-30 at $35
 
 ## 1999 Pokémon Fossil Unlimited Moltres #12/62 Holo
-`moltres-fossil-unlimited-holo-12` · checked 2026-12-03 · Alt, Fanatics
+`moltres-fossil-unlimited-holo-12` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $222
 - **PSA 7**: 1 sale, newest 2026-12-01 at $66
 - **PSA 6**: 1 sale, newest 2026-11-23 at $30
 
 ## 1999 Pokémon Fossil Unlimited Muk #13/62 Holo
-`muk-fossil-unlimited-holo-13` · checked 2026-12-03 · Alt, Fanatics
+`muk-fossil-unlimited-holo-13` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-12-01 at $68
 - **PSA 7**: 1 sale, newest 2026-11-30 at $25
 
 ## 1999 Pokémon Fossil Unlimited Raichu #14/62 Holo
-`raichu-fossil-unlimited-holo-14` · checked 2026-12-03 · Alt, Fanatics
+`raichu-fossil-unlimited-holo-14` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 8**: 2 sales, newest 2026-12-01 at $100
 - **PSA 7**: 1 sale, newest 2026-11-23 at $42
@@ -5760,20 +5760,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-05 at $35
 
 ## 1999 Pokémon Jungle Unlimited Clefable #1/64 Holo
-`clefable-jungle-unlimited-holo-1` · checked 2026-12-03 · Alt, Fanatics
+`clefable-jungle-unlimited-holo-1` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 8**: 2 sales, newest 2026-12-01 at $81
 - **PSA 6**: 2 sales, newest 2026-11-29 at $29
 - **PSA 1**: 1 sale, newest 2026-11-29 at $40
 
 ## 1999 Pokémon Jungle Unlimited Electrode #2/64 Holo
-`electrode-jungle-unlimited-holo-2` · checked 2026-12-03 · Alt, Fanatics
+`electrode-jungle-unlimited-holo-2` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-02 at $2,520
 - **PSA 8**: 1 sale, newest 2026-12-01 at $54
 
 ## 1999 Pokémon Jungle Unlimited Flareon #3/64 Holo
-`flareon-jungle-unlimited-holo-3` · checked 2026-12-03 · Alt, Fanatics
+`flareon-jungle-unlimited-holo-3` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $2,760
 - **PSA 9**: 2 sales, newest 2026-11-23 at $234
@@ -5782,7 +5782,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-29 at $58
 
 ## 1999 Pokémon Jungle Unlimited Jolteon #4/64 Holo
-`jolteon-jungle-unlimited-holo-4` · checked 2026-12-03 · Alt, Fanatics
+`jolteon-jungle-unlimited-holo-4` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 4 sales, newest 2026-11-29 at $380
 - **PSA 8**: 2 sales, newest 2026-12-01 at $199
@@ -5792,7 +5792,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 3 sales, newest 2026-11-29 at $51
 
 ## 1999 Pokémon Jungle Unlimited Kangaskhan #5/64 Holo
-`kangaskhan-jungle-unlimited-holo-5` · checked 2026-12-03 · Alt, Fanatics
+`kangaskhan-jungle-unlimited-holo-5` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 8**: 4 sales, newest 2026-12-01 at $80
 - **PSA 6**: 2 sales, newest 2026-11-30 at $25
@@ -5800,20 +5800,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-30 at $39
 
 ## 1999 Pokémon Jungle Unlimited Mr. Mime #6/64 Holo
-`mr-mime-jungle-unlimited-holo-6` · checked 2026-12-03 · Alt, Fanatics
+`mr-mime-jungle-unlimited-holo-6` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $126
 - **PSA 8**: 3 sales, newest 2026-11-30 at $90
 
 ## 1999 Pokémon Jungle Unlimited Nidoqueen #7/64 Holo
-`nidoqueen-jungle-unlimited-holo-7` · checked 2026-12-03 · Alt, Fanatics
+`nidoqueen-jungle-unlimited-holo-7` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 2 sales, newest 2026-11-17 at $154
 - **PSA 8**: 1 sale, newest 2026-11-09 at $79
 - **PSA 7**: 2 sales, newest 2026-12-02 at $39
 
 ## 1999 Pokémon Jungle Unlimited Pinsir #9/64 Holo
-`pinsir-jungle-unlimited-holo-9` · checked 2026-12-03 · Alt, Fanatics
+`pinsir-jungle-unlimited-holo-9` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-09 at $1,230
 - **PSA 8**: 1 sale, newest 2026-12-01 at $78
@@ -5822,14 +5822,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-11-11 at $26
 
 ## 1999 Pokémon Jungle Unlimited Scyther #10/64 Holo
-`scyther-jungle-unlimited-holo-10` · checked 2026-12-03 · Alt, Fanatics
+`scyther-jungle-unlimited-holo-10` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 2 sales, newest 2026-11-29 at $203
 - **PSA 8**: 1 sale, newest 2026-11-16 at $100
 - **PSA 4**: 1 sale, newest 2026-11-30 at $27
 
 ## 1999 Pokémon Jungle Unlimited Snorlax #11/64 Holo
-`snorlax-jungle-unlimited-holo-11` · checked 2026-12-03 · Alt, Fanatics
+`snorlax-jungle-unlimited-holo-11` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 2 sales, newest 2026-11-29 at $427
 - **PSA 8**: 1 sale, newest 2026-11-29 at $294
@@ -5840,7 +5840,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2026-11-29 at $50
 
 ## 1999 Pokémon Jungle Unlimited Vaporeon #12/64 Holo
-`vaporeon-jungle-unlimited-holo-12` · checked 2026-12-03 · Alt, Fanatics
+`vaporeon-jungle-unlimited-holo-12` · checked 2026-12-04 · Alt, Fanatics
 > ⚠️ PSA 1 sells above PSA 4 ($59 vs $29): check those sales are this card and grade
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $11,100
@@ -5852,7 +5852,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 3 sales, newest 2026-11-29 at $61
 
 ## 1999 Pokémon Jungle Unlimited Victreebel #14/64 Holo
-`victreebel-jungle-unlimited-holo-14` · checked 2026-12-03 · Alt, Fanatics
+`victreebel-jungle-unlimited-holo-14` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 2 sales, newest 2026-11-09 at $101
 - **PSA 8**: 3 sales, newest 2026-11-30 at $59
@@ -5860,13 +5860,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-12-01 at $22
 
 ## 1999 Pokémon Jungle Unlimited Vileplume #15/64 Holo
-`vileplume-jungle-unlimited-holo-15` · checked 2026-12-03 · Alt
+`vileplume-jungle-unlimited-holo-15` · checked 2026-12-04 · Alt
 
 - **PSA 9**: 1 sale, newest 2026-11-29 at $108
 - **PSA 5**: 2 sales, newest 2026-12-01 at $20
 
 ## 1999 Pokémon Jungle Unlimited Wigglytuff #16/64 Holo
-`wigglytuff-jungle-unlimited-holo-16` · checked 2026-12-03 · Alt, Fanatics
+`wigglytuff-jungle-unlimited-holo-16` · checked 2026-12-04 · Alt, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $126
 - **PSA 8**: 2 sales, newest 2026-11-30 at $65
@@ -5884,7 +5884,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 4 sales, newest 2026-12-01 at $81
 
 ## 2000 Pokémon Base Set 2 Blastoise #2/130 Holo
-`blastoise-base-set-2-holo-2` · checked 2026-12-03 · Fanatics
+`blastoise-base-set-2-holo-2` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-19 at $700
 - **PSA 8**: 4 sales, newest 2026-11-30 at $174
@@ -5898,7 +5898,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-16 at $77
 
 ## 2000 Pokémon Base Set 2 Charizard #4/130 Holo
-`charizard-base-set-2-holo-4` · checked 2026-12-03 · Fanatics
+`charizard-base-set-2-holo-4` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-10 at $1,725
 - **PSA 8**: 1 sale, newest 2026-11-19 at $821
@@ -5914,19 +5914,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-16 at $228
 
 ## 2000 Pokémon Base Set 2 Clefairy #6/130 Holo
-`clefairy-base-set-2-holo-6` · checked 2026-12-03 · Fanatics
+`clefairy-base-set-2-holo-6` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $156
 - **PSA 7**: 1 sale, newest 2026-11-16 at $31
 - **CGC 6.5**: 2 sales, newest 2026-11-16 at $16
 
 ## 2000 Pokémon Base Set 2 Gyarados #7/130 Holo
-`gyarados-base-set-2-holo-7` · checked 2026-12-03 · Fanatics
+`gyarados-base-set-2-holo-7` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 2 sales, newest 2026-11-16 at $192
 
 ## 2000 Pokémon Base Set 2 Mewtwo #10/130 Holo
-`mewtwo-base-set-2-holo-10` · checked 2026-12-03 · Fanatics
+`mewtwo-base-set-2-holo-10` · checked 2026-12-04 · Fanatics
 
 - **PSA 6**: 1 sale, newest 2026-11-30 at $58
 - **PSA 5**: 1 sale, newest 2026-11-17 at $50
@@ -5935,7 +5935,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-23 at $25
 
 ## 2000 Pokémon Base Set 2 Nidoking #11/130 Holo
-`nidoking-base-set-2-holo-11` · checked 2026-12-03 · Fanatics
+`nidoking-base-set-2-holo-11` · checked 2026-12-04 · Fanatics
 
 - **PSA 8**: 1 sale, newest 2026-11-30 at $74
 - **CGC 8**: 1 sale, newest 2026-11-16 at $56
@@ -5943,21 +5943,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-16 at $18
 
 ## 2000 Pokémon Base Set 2 Nidoqueen #12/130 Holo
-`nidoqueen-base-set-2-holo-12` · checked 2026-12-03 · Fanatics
+`nidoqueen-base-set-2-holo-12` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $156
 - **PSA 8**: 1 sale, newest 2026-11-23 at $50
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $22
 
 ## 2000 Pokémon Base Set 2 Ninetales #13/130 Holo
-`ninetales-base-set-2-holo-13` · checked 2026-12-03 · Fanatics
+`ninetales-base-set-2-holo-13` · checked 2026-12-04 · Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-11-16 at $2,310
 - **PSA 8**: 1 sale, newest 2026-11-30 at $74
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $26
 
 ## 2000 Pokémon Base Set 2 Pidgeot #14/130 Holo
-`pidgeot-base-set-2-holo-14` · checked 2026-12-03 · Fanatics
+`pidgeot-base-set-2-holo-14` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-28 at $235
 - **PSA 8**: 1 sale, newest 2026-11-30 at $74
@@ -5965,7 +5965,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-16 at $37
 
 ## 2000 Pokémon Base Set 2 Poliwrath #15/130 Holo
-`poliwrath-base-set-2-holo-15` · checked 2026-12-03 · Fanatics
+`poliwrath-base-set-2-holo-15` · checked 2026-12-04 · Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $2,640
 - **PSA 8**: 1 sale, newest 2026-11-26 at $50
@@ -5973,21 +5973,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-23 at $19
 
 ## 2000 Pokémon Base Set 2 Raichu #16/130 Holo
-`raichu-base-set-2-holo-16` · checked 2026-12-03 · Fanatics
+`raichu-base-set-2-holo-16` · checked 2026-12-04 · Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $8,400
 - **CGC 8.5**: 2 sales, newest 2026-11-23 at $42
 - **CGC 7**: 1 sale, newest 2026-11-16 at $28
 
 ## 2000 Pokémon Base Set 2 Scyther #17/130 Holo
-`scyther-base-set-2-holo-17` · checked 2026-12-03 · Fanatics
+`scyther-base-set-2-holo-17` · checked 2026-12-04 · Fanatics
 
 - **PSA 8**: 1 sale, newest 2026-11-23 at $55
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $38
 - **CGC 7**: 1 sale, newest 2026-11-11 at $26
 
 ## 2000 Pokémon Base Set 2 Venusaur #18/130 Holo
-`venusaur-base-set-2-holo-18` · checked 2026-12-03 · Fanatics
+`venusaur-base-set-2-holo-18` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-16 at $252
 - **PSA 8**: 1 sale, newest 2026-11-16 at $168
@@ -5998,7 +5998,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-16 at $150
 
 ## 2000 Pokémon Base Set 2 Zapdos #20/130 Holo
-`zapdos-base-set-2-holo-20` · checked 2026-12-03 · Fanatics
+`zapdos-base-set-2-holo-20` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-16 at $156
 - **CGC 8.5**: 1 sale, newest 2026-11-17 at $63

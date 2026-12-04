@@ -66,7 +66,7 @@
  "sources": [
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
@@ -87,5 +87,47 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
   "why": "Cosmos holofoil was introduced as the default holo pattern with Base Set 2."
- }
+ },
+ "pop": [
+  [
+   "PSA 1",
+   40
+  ],
+  [
+   "PSA 2",
+   21
+  ],
+  [
+   "PSA 3",
+   43
+  ],
+  [
+   "PSA 4",
+   107
+  ],
+  [
+   "PSA 5",
+   397
+  ],
+  [
+   "PSA 6",
+   675
+  ],
+  [
+   "PSA 7",
+   888
+  ],
+  [
+   "PSA 8",
+   1011
+  ],
+  [
+   "PSA 9",
+   416
+  ],
+  [
+   "PSA 10",
+   32
+  ]
+ ]
 }
