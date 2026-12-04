@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1424 cards, 22248 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1425 cards, 22296 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2203,6 +2203,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 1 sale, newest 2026-11-30 at $26
 - **CGC 4**: 1 sale, newest 2026-11-19 at $56
 - **CGC Pristine 10**: 1 sale, newest 2026-09-03 at $1,938
+
+## 1996 Pokémon Japanese CoroCoro Comics Promo Ivy Pikachu #025 Glossy
+`ivy-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-01-31 at $22,750
+- **PSA 8**: 3 sales, newest 2026-11-02 at $40,800
+- **PSA 7**: 6 sales, newest 2026-09-14 at $10,500
+- **PSA 6**: 5 sales, newest 2026-09-28 at $3,120
+- **PSA 5**: 6 sales, newest 2026-08-05 at $5,000
+- **PSA 4**: 7 sales, newest 2026-10-22 at $1,175
+- **PSA 3**: 5 sales, newest 2026-11-09 at $1,300
+- **PSA 2**: 3 sales, newest 2026-08-31 at $1,200
+- **PSA 1**: 7 sales, newest 2026-11-29 at $355
+- **CGC 7**: 1 sale, newest 2025-04-28 at $204
+- **CGC 7.5**: 1 sale, newest 2026-04-20 at $4,560
+- **PSA 9 (OC)**: 3 sales, newest 2026-11-09 at $78,000
 
 ## 1997 Pokémon Japanese Bandai Carddass Vending Prism Articuno #144
 `articuno-bandai-carddass-vending-1997-prism-144` · checked 2026-12-05 · -
