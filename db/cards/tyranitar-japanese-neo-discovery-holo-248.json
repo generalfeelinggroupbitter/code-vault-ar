@@ -20,6 +20,8 @@
  "searched": [
   "Alt",
   "Fanatics",
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "sales": [
@@ -240,10 +242,23 @@
    "v": "Fanatics (auction, incl. premium)"
   },
   {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 1122,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-03-02",
    "g": "CGC 9",
    "usd": 62.4,
    "v": "Fanatics (auction, incl. premium)"
+  },
+  {
+   "d": "2026-02-09",
+   "g": "PSA 9",
+   "usd": 519,
+   "v": "Goldin (auction)",
+   "x": "outlier"
   },
   {
    "d": "2026-01-18",
@@ -310,8 +325,23 @@
    "g": "PSA 8",
    "usd": 61.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-10-04",
+   "g": "PSA 10",
+   "usd": 397,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-17",
+   "g": "PSA 10",
+   "usd": 172,
+   "v": "Goldin (auction)"
   }
  ],
  "note": "Japanese Neo 2 (Crossing the Ruins / Neo Discovery JP). eBay Seller Hub 3-yr, single-sale rows; swirl, signed and unclear-title rows left out.",
- "asOf": "2026-12-04"
+ "asOf": "2026-12-04",
+ "flags": [
+  "PSA 9 sale of $519 on 2026-02-09 is far from the usual $84 (left out of the price)"
+ ]
 }

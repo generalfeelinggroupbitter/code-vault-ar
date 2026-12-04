@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1227 cards, 19880 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1227 cards, 19890 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6827,7 +6827,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Forretress #205 Holo
 `forretress-japanese-neo-discovery-holo-205` · checked 2026-12-04 · -
 
-- **PSA 10**: 16 sales, newest 2026-11-24 at $204
+- **PSA 10**: 17 sales, newest 2026-11-24 at $204
 - **PSA 9**: 3 sales, newest 2026-09-30 at $59
 - **CGC 10**: 2 sales, newest 2026-08-04 at $194
 - **CGC 9.5**: 1 sale, newest 2025-12-08 at $55
@@ -6932,8 +6932,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Tyranitar #248 Holo
 `tyranitar-japanese-neo-discovery-holo-248` · checked 2026-12-04 · -
+> ⚠️ PSA 9 sale of $519 on 2026-02-09 is far from the usual $84 (left out of the price)
 
-- **PSA 10**: 8 sales, newest 2026-11-30 at $1,320
+- **PSA 10**: 11 sales, newest 2026-11-30 at $1,320
 - **PSA 9**: 17 sales, newest 2026-11-19 at $199
 - **PSA 8**: 8 sales, newest 2026-11-15 at $112
 - **PSA 7**: 1 sale, newest 2026-08-22 at $57
@@ -6945,9 +6946,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Umbreon #197 Holo
 `umbreon-japanese-neo-discovery-holo-197` · checked 2026-12-04 · -
 
-- **PSA 10**: 12 sales, newest 2026-11-26 at $4,455
-- **PSA 9**: 5 sales, newest 2026-12-03 at $900
-- **PSA 8**: 3 sales, newest 2026-11-26 at $435
+- **PSA 10**: 13 sales, newest 2026-11-30 at $3,172
+- **PSA 9**: 7 sales, newest 2026-12-03 at $900
+- **PSA 8**: 5 sales, newest 2026-11-26 at $435
 - **PSA 7**: 11 sales, newest 2026-09-09 at $425
 - **PSA 6**: 1 sale, newest 2026-05-11 at $200
 - **CGC 10**: 3 sales, newest 2026-11-23 at $1,260
@@ -6981,7 +6982,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Wobbuffet #202 Holo
 `wobbuffet-japanese-neo-discovery-holo-202` · checked 2026-12-04 · -
 
-- **PSA 10**: 18 sales, newest 2026-10-25 at $584
+- **PSA 10**: 19 sales, newest 2026-10-25 at $584
 - **PSA 9**: 10 sales, newest 2026-11-15 at $132
 - **PSA 8**: 3 sales, newest 2026-11-28 at $55
 - **CGC 10**: 5 sales, newest 2026-10-29 at $139
