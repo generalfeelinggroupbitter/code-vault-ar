@@ -1,0 +1,81 @@
+{
+ "id": "umbreon-japanese-neo-discovery-holo-197",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Umbreon #197 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "UMBREON",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 5500.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 9",
+   "usd": 1099.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-31",
+   "g": "PSA 10",
+   "usd": 5900.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 10",
+   "usd": 6500.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-12",
+   "g": "PSA 10",
+   "usd": 7100.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-12",
+   "g": "PSA 10",
+   "usd": 6500.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-28",
+   "g": "PSA 10",
+   "usd": 6500.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-20",
+   "g": "PSA 10",
+   "usd": 5700.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-10",
+   "g": "PSA 9",
+   "usd": 500.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "note": "Japanese Neo 2 (Crossing the Ruins / Neo Discovery JP). eBay Seller Hub 3-yr, single-sale rows; swirl, signed and unclear-title rows left out.",
+ "asOf": "2026-12-04"
+}

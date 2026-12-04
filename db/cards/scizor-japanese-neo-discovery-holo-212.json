@@ -1,0 +1,51 @@
+{
+ "id": "scizor-japanese-neo-discovery-holo-212",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Scizor #212 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SCIZOR",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-06-21",
+   "g": "PSA 10",
+   "usd": 650.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 10",
+   "usd": 635.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-05",
+   "g": "PSA 10",
+   "usd": 575.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-20",
+   "g": "PSA 10",
+   "usd": 300.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "note": "Japanese Neo 2 (Crossing the Ruins / Neo Discovery JP). eBay Seller Hub 3-yr, single-sale rows; swirl, signed and unclear-title rows left out.",
+ "asOf": "2026-12-04"
+}

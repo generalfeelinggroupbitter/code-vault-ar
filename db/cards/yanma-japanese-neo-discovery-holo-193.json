@@ -1,0 +1,39 @@
+{
+ "id": "yanma-japanese-neo-discovery-holo-193",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Yanma #193 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "YANMA",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 201.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 10",
+   "usd": 200.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "note": "Japanese Neo 2 (Crossing the Ruins / Neo Discovery JP). eBay Seller Hub 3-yr, single-sale rows; swirl, signed and unclear-title rows left out.",
+ "asOf": "2026-12-04"
+}

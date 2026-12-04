@@ -1,0 +1,39 @@
+{
+ "id": "magnemite-japanese-neo-discovery-holo-81",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Magnemite #81 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MAGNEMITE",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 70.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "PSA 10",
+   "usd": 300.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "note": "Japanese Neo 2 (Crossing the Ruins / Neo Discovery JP). eBay Seller Hub 3-yr, single-sale rows; swirl, signed and unclear-title rows left out.",
+ "asOf": "2026-12-04"
+}
