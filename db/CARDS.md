@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 17980 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 17981 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -118,7 +118,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $50
 
 ## 1996 Pokémon Japanese Base Set Gyarados #130 Holo
-`gyarados-japanese-base-set-130-holo` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`gyarados-japanese-base-set-130-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $2,070
 - PSA 9: *none found*
@@ -312,7 +312,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-01-01 at $56
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Beedrill #015
-`beedrill-japanese-base-set-no-rarity-15` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`beedrill-japanese-base-set-no-rarity-15` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
 
 - PSA 10: *none found*
 - **PSA 9**: 3 sales, newest 2026-11-02 at $2,280
@@ -740,7 +740,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-04 at $8,500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Haunter #093
-`haunter-japanese-base-set-no-rarity-93` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`haunter-japanese-base-set-no-rarity-93` · checked 2026-12-03 · Alt, eBay (3-year), Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-02-26 at $120
 - **PSA 9**: 8 sales, newest 2026-11-03 at $1,190
@@ -1663,7 +1663,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-22 at $16
 
 ## 1997 Pokémon Japanese Fossil Articuno #144 Holo
-`articuno-japanese-fossil-144-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`articuno-japanese-fossil-144-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 20 sales, newest 2026-11-23 at $1,350
 - **PSA 9**: 9 sales, newest 2026-11-24 at $160
@@ -1796,10 +1796,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-22 at $16
 
 ## 1997 Pokémon Japanese Fossil Hypno #97 Holo
-`hypno-japanese-fossil-97-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`hypno-japanese-fossil-97-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 4 sales, newest 2026-11-30 at $444
-- **PSA 9**: 6 sales, newest 2026-12-02 at $83
+- **PSA 9**: 7 sales, newest 2026-12-02 at $83
 - **PSA 8**: 3 sales, newest 2026-12-01 at $67
 - PSA 7: *none found*
 - **PSA 6**: 1 sale, newest 2026-11-23 at $11
@@ -1839,7 +1839,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2023-05-26 at $30
 
 ## 1997 Pokémon Japanese Fossil Lapras #131 Holo
-`lapras-japanese-fossil-131-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
+`lapras-japanese-fossil-131-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect, Alt
 
 - **PSA 10**: 18 sales, newest 2026-11-30 at $1,440
 - **PSA 9**: 3 sales, newest 2026-11-28 at $136
@@ -2079,7 +2079,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $300
 
 ## 1997 Pokémon Japanese Jungle Exeggutor #103
-`exeggutor-japanese-jungle-103` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`exeggutor-japanese-jungle-103` · checked 2026-12-03 · eBay (3-year), Fanatics Collect
 
 - **PSA 10**: 3 sales, newest 2026-11-07 at $810
 - **PSA 8**: 2 sales, newest 2026-10-12 at $18
@@ -4911,7 +4911,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-16 at $576
 
 ## 1999 Pokémon Fossil 1st Edition Hypno #8/62 Holo
-`hypno-fossil-1st-edition-holo-8` · checked 2026-12-04 · Alt, Fanatics
+`hypno-fossil-1st-edition-holo-8` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-11-23 at $2,100
 - **PSA 9**: 1 sale, newest 2026-11-16 at $324
@@ -4937,7 +4937,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-26 at $60
 
 ## 1999 Pokémon Fossil 1st Edition Magneton #11/62 Holo
-`magneton-fossil-1st-edition-holo-11` · checked 2026-12-04 · Alt, Fanatics
+`magneton-fossil-1st-edition-holo-11` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $1,770
 - **PSA 9**: 2 sales, newest 2026-11-16 at $228
@@ -4957,7 +4957,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-09 at $324
 
 ## 1999 Pokémon Fossil 1st Edition Muk #13/62 Holo
-`muk-fossil-1st-edition-holo-13` · checked 2026-12-04 · Fanatics
+`muk-fossil-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-19 at $1,999
 - **PSA 9**: 3 sales, newest 2026-11-30 at $228
@@ -5883,7 +5883,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-16 at $77
 
 ## 2000 Pokémon Base Set 2 Charizard #4/130 Holo
-`charizard-base-set-2-holo-4` · checked 2026-12-04 · Fanatics
+`charizard-base-set-2-holo-4` · checked 2026-12-03 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-10 at $1,725
 - **PSA 8**: 1 sale, newest 2026-11-19 at $821
@@ -5935,7 +5935,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $22
 
 ## 2000 Pokémon Base Set 2 Ninetales #13/130 Holo
-`ninetales-base-set-2-holo-13` · checked 2026-12-04 · Fanatics
+`ninetales-base-set-2-holo-13` · checked 2026-12-03 · Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-11-16 at $2,310
 - **PSA 8**: 1 sale, newest 2026-11-30 at $74
@@ -6231,7 +6231,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-23 at $360
 
 ## 2000 Pokémon Gym Heroes 1st Edition Erika's Vileplume #5/132 Holo
-`erika-s-vileplume-gym-heroes-1st-edition-holo-5` · checked 2026-12-04 · Fanatics
+`erika-s-vileplume-gym-heroes-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $1,980
 - **PSA 9**: 1 sale, newest 2026-11-23 at $264
@@ -6744,7 +6744,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-23 at $576
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Dragonite #5/82 Holo
-`dark-dragonite-team-rocket-1st-edition-holo-5` · checked 2026-12-04 · Alt, Fanatics
+`dark-dragonite-team-rocket-1st-edition-holo-5` · checked 2026-12-03 · Alt, Fanatics
 
 - **PSA 9**: 3 sales, newest 2026-11-30 at $1,380
 - **PSA 8**: 3 sales, newest 2026-11-23 at $679
