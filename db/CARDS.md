@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18264 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18299 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7364,13 +7364,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese The Town on No Map Arcanine #017 Holo (Unlimited)
 `arcanine-japanese-the-town-on-no-map-holo-17` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-07-20 at $3,252
-- **PSA 9**: 1 sale, newest 2026-10-12 at $1,699
+- **PSA 10**: 2 sales, newest 2026-11-30 at $4,050
+- **PSA 9**: 2 sales, newest 2026-10-12 at $1,699
 
 ## 2001 Pokémon Japanese The Town on No Map Arcanine #017 Holo 1st Edition
 `arcanine-japanese-the-town-on-no-map-1st-edition-holo-17` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 22 sales, newest 2026-12-02 at $3,000
+- **PSA 10**: 27 sales, newest 2026-12-02 at $3,000
+- **PSA 9**: 2 sales, newest 2026-11-28 at $797
+- **PSA 8**: 1 sale, newest 2026-10-10 at $729
 - **CGC 10**: 1 sale, newest 2026-07-07 at $2,250
 - **CGC 9**: 1 sale, newest 2022-06-22 at $119
 - **BGS 9.5**: 1 sale, newest 2023-10-04 at $325
@@ -7378,12 +7380,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese The Town on No Map Ariados #009 Holo (Unlimited)
 `ariados-japanese-the-town-on-no-map-holo-9` · checked 2026-12-04 · Fanatics Collect
 
+- **PSA 10**: 2 sales, newest 2026-09-12 at $396
 - **CGC 9**: 1 sale, newest 2026-11-09 at $60
+- **CGC 8**: 1 sale, newest 2026-11-08 at $35
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $25
 
 ## 2001 Pokémon Japanese The Town on No Map Ariados #009 Holo 1st Edition
 `ariados-japanese-the-town-on-no-map-1st-edition-holo-9` · checked 2026-12-04 · Fanatics Collect
 
-- **PSA 10**: 1 sale, newest 2026-11-27 at $200
+- **PSA 10**: 5 sales, newest 2026-11-27 at $200
+- **PSA 8**: 1 sale, newest 2026-09-16 at $80
+- **PSA 6**: 1 sale, newest 2026-11-15 at $26
+- **CGC 8**: 1 sale, newest 2026-09-06 at $72
 
 ## 2001 Pokémon Japanese The Town on No Map Azumarill #026 Holo (Unlimited)
 `azumarill-japanese-the-town-on-no-map-holo-26` · checked 2026-12-04 · Fanatics Collect
@@ -9044,8 +9052,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Arcanine #017 Holo 1st Edition
 `arcanine-japanese-mysterious-mountains-1st-edition-holo-17` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 8 sales, newest 2026-11-25 at $2,025
+- **PSA 10**: 11 sales, newest 2026-12-03 at $2,000
 - **CGC 10**: 1 sale, newest 2026-05-07 at $2,350
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $311
 
 ## 2002 Pokémon Japanese Mysterious Mountains Articuno #031 Holo (Unlimited)
 `articuno-japanese-mysterious-mountains-holo-31` · checked 2026-12-04 · eBay (3-year), Heritage
@@ -9056,8 +9065,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Articuno #031 Holo 1st Edition
 `articuno-japanese-mysterious-mountains-1st-edition-holo-31` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $1,860
-- **PSA 8**: 1 sale, newest 2026-11-30 at $432
+- **PSA 10**: 3 sales, newest 2026-11-21 at $2,950
+- **PSA 9**: 2 sales, newest 2026-11-05 at $849
+- **PSA 8**: 2 sales, newest 2026-11-30 at $432
 
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo (Unlimited)
 `beedrill-japanese-mysterious-mountains-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -9561,7 +9571,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Wind from the Sea Ampharos #049 Holo 1st Edition
 `ampharos-japanese-wind-from-the-sea-1st-edition-holo-49` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 23 sales, newest 2026-11-22 at $2,025
+- **PSA 10**: 24 sales, newest 2026-11-22 at $2,025
+- **PSA 9**: 4 sales, newest 2026-11-25 at $262
+- **PSA 7**: 1 sale, newest 2026-11-19 at $200
 
 ## 2002 Pokémon Japanese Wind from the Sea Bellossom #020 Holo (Unlimited)
 `bellossom-japanese-wind-from-the-sea-holo-20` · checked 2026-12-04 · eBay (3-year)

@@ -22,10 +22,34 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1875,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-11-25",
    "g": "PSA 10",
    "usd": 2025.0,
    "v": "eBay (auction, 17 bids)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 2300,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "BGS 8.5",
+   "usd": 311,
+   "v": "Alt sold feed (auction)"
   },
   {
    "d": "2026-11-09",
@@ -82,10 +106,11 @@
   "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
