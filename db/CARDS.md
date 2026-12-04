@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18168 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18239 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6414,11 +6414,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2023-02-22 at $59
 
 ## 2000 Pokémon Neo Genesis 1st Edition Azumarill #2/111 Holo
-`azumarill-neo-genesis-1st-edition-holo-2` · checked 2026-12-04 · Fanatics, Goldin
+`azumarill-neo-genesis-1st-edition-holo-2` · checked 2026-12-04 · Fanatics, Goldin, eBay (3-year)
+> ⚠️ PSA 9 sale of $20 on 2024-05-26 is far from the usual $106 (left out of the price)
 
-- **PSA 8**: 3 sales, newest 2026-06-29 at $123
-- **PSA 7**: 1 sale, newest 2023-09-29 at $23
-- **PSA 5**: 1 sale, newest 2023-08-11 at $16
+- **PSA 10**: 3 sales, newest 2026-03-06 at $20,000
+- **PSA 9**: 28 sales, newest 2026-11-29 at $700
+- **PSA 8**: 25 sales, newest 2026-12-03 at $285
+- **PSA 7**: 14 sales, newest 2026-12-03 at $139
+- **PSA 6**: 4 sales, newest 2026-11-15 at $106
+- **PSA 5**: 2 sales, newest 2025-03-07 at $25
 - **CGC 10**: 1 sale, newest 2026-11-23 at $5,520
 - **CGC 7**: 1 sale, newest 2026-11-30 at $44
 
