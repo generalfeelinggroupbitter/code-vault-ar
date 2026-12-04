@@ -1,0 +1,44 @@
+{
+ "id": "ampharos-japanese-neo-genesis-holo-181",
+ "name": "1999 Pokémon Japanese Neo Genesis Ampharos #181 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "AMPHAROS",
+  "JAPANESE",
+  "NEO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-01-27",
+   "g": "PSA 10",
+   "usd": 149.95,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 79.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-19",
+   "g": "PSA 10",
+   "usd": 59.79,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "asOf": "2026-12-04"
+}

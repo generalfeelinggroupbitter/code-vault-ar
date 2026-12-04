@@ -1,0 +1,32 @@
+{
+ "id": "celebi-japanese-neo-genesis-holo-251",
+ "name": "1999 Pokémon Japanese Neo Genesis Celebi #251 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CELEBI",
+  "JAPANESE",
+  "NEO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-05-13",
+   "g": "PSA 10",
+   "usd": 219.95,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "asOf": "2026-12-04"
+}

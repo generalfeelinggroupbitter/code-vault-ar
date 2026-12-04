@@ -1,0 +1,32 @@
+{
+ "id": "raichu-japanese-neo-genesis-holo-26",
+ "name": "1999 Pokémon Japanese Neo Genesis Lt. Surge's Raichu #26 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "RAICHU",
+  "JAPANESE",
+  "NEO"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-07-27",
+   "g": "PSA 10",
+   "usd": 149.95,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "asOf": "2026-12-04"
+}
