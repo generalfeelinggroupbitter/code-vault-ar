@@ -25,6 +25,12 @@
  "sales": [
   {
    "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 660,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-03",
    "g": "PSA 9",
    "usd": 180,
    "v": "Alt (auction)"
@@ -80,11 +86,11 @@
   "Goldin"
  ],
  "searched": [
-  "Alt",
-  "Fanatics",
-  "Goldin",
+  "eBay",
   "Heritage",
-  "eBay"
+  "Goldin",
+  "Fanatics",
+  "Alt"
  ],
  "asOf": "2026-12-04",
  "why": "set",

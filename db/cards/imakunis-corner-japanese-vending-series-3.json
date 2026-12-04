@@ -1,0 +1,44 @@
+{
+ "id": "imakunis-corner-japanese-vending-series-3",
+ "name": "1998 Pokémon Japanese Vending Series 3 Imakuni?'s Corner",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "IMAKUNI",
+  "CORNER",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 640,
+   "v": "Alt (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Vending Series 3 (1998) promo-style card; regular (non-glossy) finish assumed from the Alt title. Searched on Alt sold only so far.",
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

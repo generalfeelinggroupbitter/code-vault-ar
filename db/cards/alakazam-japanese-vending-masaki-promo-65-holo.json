@@ -55,8 +55,8 @@
   {
    "d": "2026-11-19",
    "g": "PSA 8",
-   "usd": 2313,
-   "v": "Alt (auction)"
+   "usd": 2312.5,
+   "v": "Heritage (auction, lot 77063)"
   },
   {
    "d": "2026-11-19",
@@ -69,6 +69,18 @@
    "g": "PSA 9",
    "usd": 7516,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 7",
+   "usd": 1375,
+   "v": "Heritage (auction, lot 56038)"
+  },
+  {
+   "d": "2025-10-16",
+   "g": "PSA 9",
+   "usd": 1250,
+   "v": "Heritage (auction, lot 79019)"
   }
  ],
  "noSales": [],
@@ -76,6 +88,7 @@
   "Alt"
  ],
  "searched": [
+  "Heritage",
   "Alt"
  ],
  "asOf": "2026-12-04",
