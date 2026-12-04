@@ -70,17 +70,24 @@
    "g": "CGC 10",
    "usd": 150.0,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-04-09",
+   "g": "PSA 9",
+   "usd": 59.99,
+   "v": "eBay (buy now)"
   }
  ],
  "note": "Japanese Vending Series 1 (Blue) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
  "sources": [
-  "eBay (3-year)",
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "eBay",
+  "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
+  "Goldin",
   "Heritage",
-  "Goldin"
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
