@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1244 cards, 20327 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1244 cards, 20329 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7105,7 +7105,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Misdreavus #200 Holo
 `misdreavus-japanese-neo-revelation-holo-200` · checked 2026-12-05 · -
 
-- **PSA 10**: 4 sales, newest 2025-12-12 at $100
+- **PSA 10**: 5 sales, newest 2025-12-12 at $100
 - **PSA 9**: 2 sales, newest 2026-10-04 at $120
 - **CGC 10**: 3 sales, newest 2026-05-04 at $108
 - **CGC 9**: 2 sales, newest 2026-07-06 at $54
@@ -7113,7 +7113,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Porygon2 #233 Holo
 `porygon2-japanese-neo-revelation-holo-233` · checked 2026-12-04 · -
 
-- **PSA 10**: 1 sale, newest 2026-02-05 at $250
+- **PSA 10**: 2 sales, newest 2026-02-05 at $250
 - **CGC 10**: 1 sale, newest 2026-05-04 at $126
 - **CGC 9**: 1 sale, newest 2026-07-06 at $59
 - **CGC 8**: 2 sales, newest 2026-06-29 at $50
