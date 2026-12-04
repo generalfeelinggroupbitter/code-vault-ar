@@ -37,18 +37,26 @@
    "g": "CGC 9.5",
    "usd": 504,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-04-05",
+   "g": "PSA 9",
+   "usd": 49.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [
