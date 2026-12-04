@@ -229,7 +229,7 @@
       GR.forEach((k) => { if (tot(k)) seg(tot(k), COL[k], k, k === myG); }); w.append(bar, leg);
     } else {
       const list = by[st.v].slice().sort((a, b) => rank(b[0]) - rank(a[0])), base = COL[st.v];
-      list.forEach(([g, n], i) => seg(n, "color-mix(in srgb, " + base + " " + Math.max(25, 100 - i * 22) + "%, #222)", short(g), String(g).toLowerCase() === me));
+      list.forEach(([g, n], i) => seg(n, "color-mix(in srgb, " + base + " " + Math.max(25, 100 - i * 22) + "%, #222)", st.v + " " + short(g), String(g).toLowerCase() === me));
       w.append(bar, leg);
       const mine = list.find(([g]) => String(g).toLowerCase() === me);
       if (mine) { const higher = list.filter(([g]) => rank(g) > rank(mine[0])).reduce((a, [, n]) => a + n, 0); const tcur = list.reduce((a, [, n]) => a + n, 0); w.append(el("div", "mkpbn", "Your slab is a " + mine[0] + ". " + mine[1].toLocaleString("en-US") + (mine[1] === 1 ? " card has" : " cards have") + " this grade, and " + higher.toLocaleString("en-US") + (higher === 1 ? " card is" : " cards are") + " graded higher (" + Math.round(higher / Math.max(1, tcur) * 100) + "% of " + st.v + " cards beat yours)."));}
