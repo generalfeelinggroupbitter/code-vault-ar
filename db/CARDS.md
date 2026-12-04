@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1204 cards, 19069 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1205 cards, 19081 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5575,6 +5575,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `feraligatr-japanese-neo-genesis-holo-160` · checked 2026-12-04 · -
 
 - **PSA 10**: 3 sales, newest 2025-10-05 at $130
+- **PSA 9**: 1 sale, newest 2024-08-28 at $50
 
 ## 1999 Pokémon Japanese Neo Genesis Forretress #205 Holo
 `forretress-japanese-neo-genesis-holo-205` · checked 2026-12-04 · -
@@ -5585,6 +5586,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `heracross-japanese-neo-genesis-holo-214` · checked 2026-12-04 · -
 
 - **PSA 10**: 4 sales, newest 2026-04-04 at $625
+- **PSA 9**: 2 sales, newest 2024-09-13 at $35
 
 ## 1999 Pokémon Japanese Neo Genesis Kingdra #230 Holo
 `kingdra-japanese-neo-genesis-holo-230` · checked 2026-12-04 · -
@@ -5595,7 +5597,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `lugia-japanese-neo-genesis-holo-249` · checked 2026-12-04 · -
 
 - **PSA 10**: 32 sales, newest 2026-11-01 at $6,422
-- **PSA 9**: 3 sales, newest 2025-07-23 at $300
+- **PSA 9**: 7 sales, newest 2025-07-23 at $300
 - **PSA 8**: 2 sales, newest 2024-02-26 at $90
 - **PSA 7**: 1 sale, newest 2025-01-11 at $89
 
@@ -5619,15 +5621,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2025-12-02 at $400
 
+## 1999 Pokémon Japanese Neo Genesis Steelix #208 Holo
+`steelix-japanese-neo-genesis-holo-208` · checked 2026-12-04 · -
+
+- **PSA 9**: 2 sales, newest 2026-04-15 at $57
+
 ## 1999 Pokémon Japanese Neo Genesis Togetic #176 Holo
 `togetic-japanese-neo-genesis-holo-176` · checked 2026-12-04 · -
 
 - **PSA 10**: 3 sales, newest 2026-02-01 at $250
+- **PSA 9**: 1 sale, newest 2026-05-29 at $140
 
 ## 1999 Pokémon Japanese Neo Genesis Typhlosion #157 Holo
 `typhlosion-japanese-neo-genesis-holo-157` · checked 2026-12-04 · -
 
 - **PSA 10**: 1 sale, newest 2024-03-27 at $180
+- **PSA 9**: 2 sales, newest 2024-09-25 at $55
 
 ## 1999 Pokémon Japanese Secret Super Battle Promo No. 3 Trainer
 `no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-03 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics
