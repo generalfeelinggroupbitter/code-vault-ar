@@ -1,0 +1,45 @@
+{
+ "id": "shining-noctowl-japanese-neo-destiny-holo-164",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Noctowl #164 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SHINING NOCTOWL",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics",
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 7",
+   "usd": 516,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 7",
+   "usd": 700,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-04",
+   "g": "PSA 7",
+   "usd": 489.95,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "shining-kabutops-japanese-neo-destiny-holo-141",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Kabutops #141 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SHINING KABUTOPS",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics",
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 6.5",
+   "usd": 528,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-05-11",
+   "g": "PSA 7",
+   "usd": 360,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -30,9 +30,21 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2025-07-23",
+   "g": "PSA 7",
+   "usd": 390,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-05-26",
    "g": "PSA 10",
    "usd": 3000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-11",
+   "g": "PSA 7",
+   "usd": 330,
    "v": "eBay (fixed price)"
   }
  ]
