@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1221 cards, 19600 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1222 cards, 19630 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6819,6 +6819,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-07 at $127
 - **CGC 9**: 2 sales, newest 2026-11-30 at $43
 - **CGC 8.5**: 2 sales, newest 2026-11-29 at $38
+
+## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndoom #229 Holo
+`houndoom-japanese-neo-discovery-holo-229` · checked 2026-12-04 · -
+
+- **PSA 10**: 13 sales, newest 2026-12-03 at $623
+- **PSA 9**: 11 sales, newest 2026-11-22 at $140
+- **PSA 8**: 2 sales, newest 2026-11-15 at $134
+- **CGC 10**: 1 sale, newest 2026-11-18 at $189
+- **CGC 8.5**: 1 sale, newest 2026-12-03 at $69
+- **CGC 8**: 1 sale, newest 2026-11-23 at $75
+- **Raw**: 1 sale, newest 2026-11-22 at $57
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndour #228 Holo
 `houndour-japanese-neo-discovery-holo-228` · checked 2026-12-04 · -
