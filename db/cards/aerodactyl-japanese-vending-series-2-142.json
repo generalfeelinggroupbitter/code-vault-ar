@@ -24,6 +24,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-02",
+   "g": "PSA 5",
+   "usd": 51,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 165,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-11-29",
    "g": "PSA 10",
    "usd": 760.0,
@@ -288,6 +300,7 @@
   "Goldin"
  ],
  "searched": [
+  "Alt",
   "Fanatics",
   "Goldin",
   "Heritage",

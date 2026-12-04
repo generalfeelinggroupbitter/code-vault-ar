@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18239 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18256 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3669,9 +3669,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 28 sales, newest 2026-11-29 at $760
 - **PSA 9**: 10 sales, newest 2026-11-01 at $325
-- **PSA 8**: 1 sale, newest 2026-09-19 at $160
+- **PSA 8**: 2 sales, newest 2026-11-29 at $165
 - **PSA 7**: 1 sale, newest 2023-06-23 at $44
 - **PSA 6**: 2 sales, newest 2026-11-13 at $105
+- **PSA 5**: 1 sale, newest 2026-12-02 at $51
 - **PSA 2**: 1 sale, newest 2025-04-29 at $75
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Dewgong #87
@@ -7111,7 +7112,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Alakazam #116 Holo 1st Edition
 `alakazam-japanese-base-expansion-pack-1st-edition-holo-116` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $1,938
+- **PSA 10**: 15 sales, newest 2026-11-30 at $1,600
+- **PSA 9**: 1 sale, newest 2026-09-25 at $600
+- **PSA 8**: 3 sales, newest 2026-09-24 at $500
+- **PSA 7**: 2 sales, newest 2026-09-26 at $219
+- **CGC 10**: 1 sale, newest 2026-11-26 at $900
 - **CGC 7.5**: 1 sale, newest 2026-11-19 at $180
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Ampharos #115 Holo 1st Edition
