@@ -28,6 +28,24 @@
    "v": "Fanatics Collect (buy now)"
   },
   {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 3720,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 19300,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 15769,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-09-22",
    "g": "PSA 7",
    "usd": 4100.0,
@@ -216,10 +234,11 @@
   "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

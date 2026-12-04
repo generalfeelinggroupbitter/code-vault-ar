@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18299 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18330 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5094,14 +5094,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Arcanine #59 Holo
 `blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
 
-- **PSA 10**: 4 sales, newest 2025-12-18 at $400
-- **PSA 9**: 8 sales, newest 2026-03-10 at $110
+- **PSA 10**: 6 sales, newest 2026-11-12 at $1,325
+- **PSA 9**: 11 sales, newest 2026-12-02 at $168
 - **PSA 8**: 3 sales, newest 2025-09-14 at $43
 - **PSA 7**: 1 sale, newest 2025-09-23 at $35
-- **CGC 10**: 1 sale, newest 2026-11-09 at $264
-- **CGC 9**: 1 sale, newest 2023-12-08 at $45
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $49
-- **CGC 7**: 3 sales, newest 2026-11-09 at $34
+- **PSA 6**: 1 sale, newest 2026-12-01 at $50
+- **CGC 10**: 2 sales, newest 2026-11-11 at $189
+- **CGC 9**: 2 sales, newest 2026-11-30 at $91
+- **CGC 8.5**: 2 sales, newest 2026-12-01 at $135
+- **CGC 8**: 1 sale, newest 2026-12-02 at $66
+- **CGC 7**: 5 sales, newest 2026-12-02 at $70
+- **BGS 7.5**: 1 sale, newest 2026-11-11 at $44
 - **CGC 6.5**: 1 sale, newest 2026-11-09 at $30
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Charizard #6 Holo
@@ -7402,13 +7405,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese The Town on No Map Azumarill #026 Holo 1st Edition
 `azumarill-japanese-the-town-on-no-map-1st-edition-holo-26` · checked 2026-12-04 · Fanatics Collect
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $780
+- **PSA 10**: 4 sales, newest 2026-11-23 at $780
+- **PSA 9**: 2 sales, newest 2026-11-29 at $200
 - **CGC 7**: 1 sale, newest 2026-11-09 at $106
 
 ## 2001 Pokémon Japanese The Town on No Map Blissey #065 1st Edition
 `blissey-japanese-the-town-on-no-map-1st-edition-65` · checked 2026-12-04 · Fanatics Collect
 
-- **PSA 10**: 1 sale, newest 2026-11-11 at $450
+- **PSA 10**: 2 sales, newest 2026-11-20 at $335
+- **PSA 9**: 1 sale, newest 2026-11-20 at $59
 
 ## 2001 Pokémon Japanese The Town on No Map Cubone #050 (Unlimited)
 `cubone-japanese-the-town-on-no-map-50` · checked 2026-12-04 · eBay (3-year)
@@ -9072,28 +9077,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo (Unlimited)
 `beedrill-japanese-mysterious-mountains-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
+- **PSA 10**: 1 sale, newest 2026-11-04 at $710
 - **PSA 9**: 1 sale, newest 2026-10-26 at $228
+- **PSA 8**: 1 sale, newest 2026-11-17 at $153
 - **CGC 7**: 1 sale, newest 2026-11-02 at $60
 - **CGC 5.5**: 1 sale, newest 2026-11-02 at $47
 
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo 1st Edition
 `beedrill-japanese-mysterious-mountains-1st-edition-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
+- **PSA 8**: 1 sale, newest 2026-11-01 at $123
 - **CGC 7**: 1 sale, newest 2026-11-02 at $82
+- **CGC 6**: 1 sale, newest 2026-11-25 at $64
 - **CGC 6.5**: 1 sale, newest 2026-11-02 at $43
+- **CGC Pristine 10**: 1 sale, newest 2026-11-03 at $645
 
 ## 2002 Pokémon Japanese Mysterious Mountains Celebi #091 Holo (Crystal type) (Unlimited)
 `celebi-japanese-mysterious-mountains-holo-91` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 4 sales, newest 2026-01-21 at $11,000
 - **PSA 9**: 1 sale, newest 2026-11-30 at $3,720
+- **PSA 5**: 1 sale, newest 2026-11-26 at $2,280
 - **CGC 4**: 1 sale, newest 2026-11-16 at $1,230
 
 ## 2002 Pokémon Japanese Mysterious Mountains Celebi #091 Holo (Crystal type) 1st Edition
 `celebi-japanese-mysterious-mountains-1st-edition-holo-91` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 18 sales, newest 2026-09-08 at $10,020
-- **PSA 9**: 7 sales, newest 2026-09-13 at $4,650
+- **PSA 10**: 20 sales, newest 2026-11-02 at $19,300
+- **PSA 9**: 8 sales, newest 2026-11-29 at $3,720
 - **PSA 8**: 2 sales, newest 2026-12-02 at $6,850
 - **PSA 7**: 1 sale, newest 2026-09-22 at $4,100
 - **BGS 9.5**: 1 sale, newest 2026-03-01 at $6,788
@@ -9584,6 +9595,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `bellossom-japanese-wind-from-the-sea-1st-edition-holo-20` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-12-02 at $1,049
+- **PSA 8**: 1 sale, newest 2026-12-02 at $98
+- **PSA 6**: 1 sale, newest 2026-12-02 at $85
 - **CGC 8.5**: 1 sale, newest 2026-11-02 at $86
 - **CGC 6.5**: 1 sale, newest 2026-11-02 at $53
 
