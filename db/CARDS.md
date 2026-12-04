@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1425 cards, 22301 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1426 cards, 22348 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6158,6 +6158,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-12-02 at $400
 - **CGC 7.5**: 1 sale, newest 2026-12-02 at $550
 - **PSA 3.5**: 1 sale, newest 2025-11-24 at $233
+
+## 1999 Pokémon Japanese CoroCoro Comics Promo Grey Star Glossy Ivy Pikachu #025
+`grey-star-ivy-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-05 · -
+
+- **PSA 10**: 4 sales, newest 2026-10-19 at $108,000
+- **PSA 9**: 15 sales, newest 2026-11-05 at $14,750
+- **PSA 8**: 13 sales, newest 2026-11-29 at $1,025
+- **PSA 7**: 2 sales, newest 2026-11-24 at $2,000
+- **PSA 6**: 2 sales, newest 2026-09-07 at $1,600
+- **PSA 5**: 2 sales, newest 2026-07-24 at $1,000
+- **PSA 4**: 2 sales, newest 2026-10-28 at $558
+- **PSA 3**: 1 sale, newest 2026-07-23 at $500
+- **PSA 2**: 3 sales, newest 2026-10-03 at $500
+- **PSA 1**: 1 sale, newest 2026-07-21 at $275
+- **CGC 9**: 1 sale, newest 2026-07-25 at $3,650
+- **CGC 6.5**: 1 sale, newest 2023-03-13 at $55
 
 ## 1999 Pokémon Japanese Neo Genesis Ampharos #181 Holo
 `ampharos-japanese-neo-genesis-holo-181` · checked 2026-12-04 · -
