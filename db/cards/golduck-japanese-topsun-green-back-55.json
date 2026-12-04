@@ -1,0 +1,33 @@
+{
+ "id": "golduck-japanese-topsun-green-back-55",
+ "name": "1995 Pokémon Japanese Topsun Green Back Golduck #55",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GOLDUCK",
+  "TOPSUN",
+  "GREEN BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "BLUE"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 66.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

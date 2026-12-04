@@ -1,0 +1,33 @@
+{
+ "id": "meowth-japanese-topsun-blue-back-52",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Meowth #52",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MEOWTH",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2025-08-10",
+   "g": "PSA 9",
+   "usd": 91.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

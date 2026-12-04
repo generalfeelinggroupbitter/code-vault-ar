@@ -1,0 +1,33 @@
+{
+ "id": "ninetales-japanese-topsun-blue-back-38",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Ninetales #38",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "NINETALES",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 7",
+   "usd": 57.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

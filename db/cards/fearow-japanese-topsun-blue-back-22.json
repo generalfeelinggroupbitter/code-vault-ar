@@ -17,12 +17,19 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt"
  ],
  "asOf": "2026-12-05",
  "why": "set",
  "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
  "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 64.0,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2025-07-09",
    "g": "PSA 9",
