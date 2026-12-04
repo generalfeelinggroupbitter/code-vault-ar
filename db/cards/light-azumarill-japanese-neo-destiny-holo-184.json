@@ -29,10 +29,28 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-08-07",
+   "g": "PSA 10",
+   "usd": 375,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-05-06",
    "g": "PSA 10",
    "usd": 368,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-28",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "eBay (fixed price)"
   }
  ]
 }
