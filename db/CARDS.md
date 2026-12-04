@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18471 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18526 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5242,27 +5242,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Beedrill #15 Holo
 `koga-s-beedrill-japanese-challenge-from-the-darkness-15-holo` · checked 2026-12-04 · Fanatics, eBay
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $325
-- **PSA 9**: 1 sale, newest 2025-06-15 at $35
-- **PSA 8**: 1 sale, newest 2026-07-10 at $35
-- **CGC 8.5**: 1 sale, newest 2026-11-04 at $35
+- **PSA 10**: 4 sales, newest 2026-11-29 at $468
+- **PSA 9**: 5 sales, newest 2026-11-29 at $67
+- **PSA 8**: 2 sales, newest 2026-10-17 at $50
+- **PSA 6**: 1 sale, newest 2026-11-29 at $30
+- **CGC 10**: 1 sale, newest 2026-10-18 at $140
+- **CGC 9**: 1 sale, newest 2026-10-23 at $83
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $41
 - **CGC 8**: 1 sale, newest 2026-11-09 at $31
+- **CGC 6**: 1 sale, newest 2026-10-17 at $17
 - **CGC 7.5**: 2 sales, newest 2026-11-16 at $20
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Ditto #132 Holo
 `koga-s-ditto-japanese-challenge-from-the-darkness-132-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
 
-- **PSA 10**: 4 sales, newest 2026-02-15 at $350
-- **PSA 9**: 2 sales, newest 2026-03-02 at $75
-- **PSA 8**: 1 sale, newest 2026-03-18 at $40
-- **PSA 7**: 1 sale, newest 2025-07-02 at $26
-- **PSA 6**: 1 sale, newest 2026-01-08 at $31
+- **PSA 10**: 7 sales, newest 2026-12-01 at $800
+- **PSA 9**: 6 sales, newest 2026-12-02 at $117
+- **PSA 8**: 2 sales, newest 2026-11-28 at $65
+- **PSA 7**: 3 sales, newest 2026-11-25 at $20
+- **PSA 6**: 2 sales, newest 2026-12-02 at $56
 - **PSA 5**: 1 sale, newest 2026-03-17 at $35
 - **PSA 4**: 1 sale, newest 2025-06-29 at $23
 - **CGC 9.5**: 1 sale, newest 2026-11-16 at $250
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $36
+- **CGC 8.5**: 2 sales, newest 2026-11-09 at $36
+- **CGC 8**: 2 sales, newest 2026-10-25 at $35
 - **CGC 7**: 2 sales, newest 2026-11-16 at $37
 - **CGC 5.5**: 2 sales, newest 2026-11-09 at $30
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $16
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Lt. Surge's Raichu #26 Holo
 `lt-surge-s-raichu-japanese-challenge-from-the-darkness-26-holo` · checked 2026-12-04 · Fanatics, eBay
@@ -7441,13 +7447,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese The Town on No Map Eevee #058 1st Edition
 `eevee-japanese-the-town-on-no-map-1st-edition-58` · checked 2026-12-04 · Fanatics Collect
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $400
+- **PSA 10**: 4 sales, newest 2026-11-20 at $570
+- **PSA 9**: 2 sales, newest 2026-11-20 at $99
+- **CGC Pristine 10**: 1 sale, newest 2026-11-14 at $350
 
 ## 2001 Pokémon Japanese The Town on No Map Electrode #036 Holo (Unlimited)
 `electrode-japanese-the-town-on-no-map-holo-36` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-05-15 at $1,500
+- **PSA 9**: 1 sale, newest 2026-11-10 at $221
 - **CGC 8**: 1 sale, newest 2026-11-02 at $72
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $80
 
 ## 2001 Pokémon Japanese The Town on No Map Espeon #046 Holo (Unlimited)
 `espeon-japanese-the-town-on-no-map-holo-46` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -7466,7 +7476,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese The Town on No Map Goldeen #022 1st Edition
 `goldeen-japanese-the-town-on-no-map-1st-edition-22` · checked 2026-12-04 · Fanatics Collect
 
+- **PSA 10**: 6 sales, newest 2026-11-20 at $199
+- **PSA 9**: 2 sales, newest 2026-11-20 at $42
 - **CGC 10**: 1 sale, newest 2026-11-05 at $120
+- **CGC Pristine 10**: 2 sales, newest 2026-11-05 at $120
 
 ## 2001 Pokémon Japanese The Town on No Map Golduck #021 Holo (Unlimited)
 `golduck-japanese-the-town-on-no-map-holo-21` · checked 2026-12-04 · eBay (3-year)
@@ -9706,13 +9719,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Wind from the Sea Lanturn #045 Holo (Unlimited)
 `lanturn-japanese-wind-from-the-sea-holo-45` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-10-08 at $1,200
+- **PSA 10**: 7 sales, newest 2026-11-25 at $700
+- **PSA 9**: 2 sales, newest 2026-09-14 at $200
 
 ## 2002 Pokémon Japanese Wind from the Sea Lanturn #045 Holo 1st Edition
 `lanturn-japanese-wind-from-the-sea-1st-edition-holo-45` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $750
-- **PSA 8**: 1 sale, newest 2026-11-28 at $121
+- **PSA 10**: 5 sales, newest 2026-11-16 at $750
+- **PSA 9**: 2 sales, newest 2026-12-03 at $275
+- **PSA 8**: 2 sales, newest 2026-12-02 at $137
 - **PSA 5**: 1 sale, newest 2026-11-16 at $49
 - **CGC 10**: 1 sale, newest 2026-10-13 at $925
 - **CGC 9.5**: 1 sale, newest 2022-07-13 at $124

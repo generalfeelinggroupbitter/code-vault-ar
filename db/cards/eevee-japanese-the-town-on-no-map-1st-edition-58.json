@@ -23,16 +23,46 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 570,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 9",
+   "usd": 99,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 510,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-11-17",
    "g": "PSA 10",
    "usd": 400.0,
    "v": "Fanatics Collect (buy now)"
   },
   {
+   "d": "2026-11-14",
+   "g": "CGC Pristine 10",
+   "usd": 350,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
    "d": "2026-11-08",
    "g": "PSA 10",
    "usd": 420.0,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 81,
+   "v": "Alt sold feed (auction)"
   }
  ],
  "noSales": [],
@@ -41,10 +71,11 @@
   "Fanatics Collect"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

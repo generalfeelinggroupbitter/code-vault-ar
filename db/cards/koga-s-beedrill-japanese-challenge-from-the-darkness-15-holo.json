@@ -27,6 +27,36 @@
  "sales": [
   {
    "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 67,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8.5",
+   "usd": 41,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 53,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 6",
+   "usd": 30,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 468,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-29",
    "g": "PSA 10",
    "usd": 325,
    "v": "Fanatics (buy now)"
@@ -56,6 +86,48 @@
    "v": "Fanatics (buy now)"
   },
   {
+   "d": "2026-10-23",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "CGC 9",
+   "usd": 83,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC 10",
+   "usd": 140,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 118,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "CGC 6",
+   "usd": 17,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 380,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
    "d": "2026-07-10",
    "g": "PSA 8",
    "usd": 35,
@@ -81,10 +153,11 @@
   "eBay"
  ],
  "searched": [
-  "eBay",
+  "Alt",
+  "Fanatics",
   "Goldin",
   "Heritage",
-  "Fanatics"
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
