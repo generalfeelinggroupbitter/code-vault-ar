@@ -1,0 +1,55 @@
+{
+ "id": "dark-blastoise-japanese-web-1st-edition-holo-44",
+ "name": "2001 Pokémon Japanese Web Series 1st Edition Dark Blastoise #44 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK BLASTOISE",
+  "JAPANESE",
+  "WEB",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-08-30",
+   "g": "PSA 9",
+   "usd": 1600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-23",
+   "g": "PSA 10",
+   "usd": 1475.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-21",
+   "g": "PSA 10",
+   "usd": 1045.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-02",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-02",
+   "g": "PSA 10",
+   "usd": 385.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1267 cards, 21188 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1283 cards, 21277 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8749,6 +8749,102 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `zapdos-japanese-the-town-on-no-map-1st-edition-holo-38` · checked 2026-12-04 · eBay (3-year), Heritage
 
 - **PSA 10**: 10 sales, newest 2026-12-01 at $2,205
+
+## 2001 Pokémon Japanese Web Series 1st Edition Articuno #45 Holo
+`articuno-japanese-web-1st-edition-holo-45` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-07-17 at $1,867
+
+## 2001 Pokémon Japanese Web Series 1st Edition Dark Blastoise #44 Holo
+`dark-blastoise-japanese-web-1st-edition-holo-44` · checked 2026-12-05 · -
+
+- **PSA 10**: 4 sales, newest 2026-01-23 at $1,476
+- **PSA 9**: 1 sale, newest 2026-08-30 at $1,600
+
+## 2001 Pokémon Japanese Web Series 1st Edition Dark Charizard #42 Holo
+`dark-charizard-japanese-web-1st-edition-holo-42` · checked 2026-12-05 · -
+
+- **PSA 10**: 5 sales, newest 2026-03-28 at $9,750
+- **PSA 9**: 2 sales, newest 2025-11-12 at $1,281
+
+## 2001 Pokémon Japanese Web Series 1st Edition Dark Venusaur #41 Holo
+`dark-venusaur-japanese-web-1st-edition-holo-41` · checked 2026-12-05 · -
+
+- **PSA 10**: 4 sales, newest 2026-08-04 at $1,700
+- **PSA 9**: 3 sales, newest 2026-08-05 at $1,126
+
+## 2001 Pokémon Japanese Web Series 1st Edition Gengar #47 Holo
+`gengar-japanese-web-1st-edition-holo-47` · checked 2026-12-05 · -
+
+- **PSA 10**: 5 sales, newest 2026-03-13 at $15,500
+- **PSA 9**: 6 sales, newest 2026-06-06 at $7,299
+
+## 2001 Pokémon Japanese Web Series 1st Edition Machamp #48 Holo
+`machamp-japanese-web-1st-edition-holo-48` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-12-23 at $340
+- **PSA 9**: 2 sales, newest 2025-11-01 at $200
+
+## 2001 Pokémon Japanese Web Series 1st Edition Moltres #43 Holo
+`moltres-japanese-web-1st-edition-holo-43` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-09-21 at $943
+- **PSA 9**: 1 sale, newest 2025-09-21 at $188
+
+## 2001 Pokémon Japanese Web Series 1st Edition Zapdos #46 Holo
+`zapdos-japanese-web-1st-edition-holo-46` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-08-04 at $1,500
+
+## 2001 Pokémon Japanese Web Series Articuno #45 Holo
+`articuno-japanese-web-holo-45` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-03-02 at $198
+- **PSA 9**: 1 sale, newest 2024-03-16 at $85
+
+## 2001 Pokémon Japanese Web Series Dark Blastoise #44 Holo
+`dark-blastoise-japanese-web-holo-44` · checked 2026-12-05 · -
+
+- **PSA 10**: 8 sales, newest 2026-08-08 at $3,018
+- **PSA 9**: 2 sales, newest 2024-04-14 at $210
+- **PSA 8**: 1 sale, newest 2025-03-17 at $165
+
+## 2001 Pokémon Japanese Web Series Dark Charizard #42 Holo
+`dark-charizard-japanese-web-holo-42` · checked 2026-12-05 · -
+
+- **PSA 10**: 4 sales, newest 2026-08-09 at $9,601
+- **PSA 9**: 3 sales, newest 2025-12-30 at $910
+
+## 2001 Pokémon Japanese Web Series Dark Venusaur #41 Holo
+`dark-venusaur-japanese-web-holo-41` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-12 at $2,033
+- **PSA 9**: 7 sales, newest 2026-10-21 at $750
+- **BGS 9**: 1 sale, newest 2026-09-02 at $525
+
+## 2001 Pokémon Japanese Web Series Gengar #47 Holo
+`gengar-japanese-web-holo-47` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-03-02 at $1,990
+- **PSA 9**: 1 sale, newest 2023-12-10 at $700
+
+## 2001 Pokémon Japanese Web Series Machamp #48 Holo
+`machamp-japanese-web-holo-48` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-09-01 at $1,764
+- **PSA 9**: 2 sales, newest 2026-08-07 at $846
+
+## 2001 Pokémon Japanese Web Series Moltres #43 Holo
+`moltres-japanese-web-holo-43` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2025-06-24 at $305
+- **PSA 9**: 2 sales, newest 2026-10-22 at $698
+
+## 2001 Pokémon Japanese Web Series Zapdos #46 Holo
+`zapdos-japanese-web-holo-46` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-06-01 at $2,500
+- **PSA 9**: 2 sales, newest 2026-10-14 at $900
 
 ## 2001 Pokémon Neo Discovery 1st Edition Espeon #1/75 Holo
 `espeon-neo-discovery-1st-edition-holo-1` · checked 2026-12-04 · Fanatics, Goldin

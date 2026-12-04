@@ -1,0 +1,91 @@
+{
+ "id": "gengar-japanese-web-1st-edition-holo-47",
+ "name": "2001 Pokémon Japanese Web Series 1st Edition Gengar #47 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GENGAR",
+  "JAPANESE",
+  "WEB",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-06-06",
+   "g": "PSA 9",
+   "usd": 7299.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-31",
+   "g": "PSA 9",
+   "usd": 6500.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-21",
+   "g": "PSA 9",
+   "usd": 5000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-13",
+   "g": "PSA 10",
+   "usd": 15500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 10",
+   "usd": 11999.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-28",
+   "g": "PSA 10",
+   "usd": 6600.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-31",
+   "g": "PSA 10",
+   "usd": 7300.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-25",
+   "g": "PSA 10",
+   "usd": 1687.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-14",
+   "g": "PSA 9",
+   "usd": 949.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-24",
+   "g": "PSA 9",
+   "usd": 800.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-22",
+   "g": "PSA 9",
+   "usd": 799.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

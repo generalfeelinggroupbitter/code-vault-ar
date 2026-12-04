@@ -1,0 +1,67 @@
+{
+ "id": "dark-charizard-japanese-web-1st-edition-holo-42",
+ "name": "2001 Pokémon Japanese Web Series 1st Edition Dark Charizard #42 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK CHARIZARD",
+  "JAPANESE",
+  "WEB",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-03-28",
+   "g": "PSA 10",
+   "usd": 9750.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 10",
+   "usd": 4649.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 10",
+   "usd": 3600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-12",
+   "g": "PSA 9",
+   "usd": 1281.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-13",
+   "g": "PSA 10",
+   "usd": 1799.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-22",
+   "g": "PSA 10",
+   "usd": 1316.66,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-04",
+   "g": "PSA 9",
+   "usd": 700.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

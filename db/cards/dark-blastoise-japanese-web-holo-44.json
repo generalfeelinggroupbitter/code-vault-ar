@@ -1,0 +1,91 @@
+{
+ "id": "dark-blastoise-japanese-web-holo-44",
+ "name": "2001 Pokémon Japanese Web Series Dark Blastoise #44 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK BLASTOISE",
+  "JAPANESE",
+  "WEB"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-08-08",
+   "g": "PSA 10",
+   "usd": 3018.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-20",
+   "g": "PSA 10",
+   "usd": 3950.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 10",
+   "usd": 2999.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 10",
+   "usd": 2500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-17",
+   "g": "PSA 8",
+   "usd": 165.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-22",
+   "g": "PSA 10",
+   "usd": 350.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-14",
+   "g": "PSA 9",
+   "usd": 210.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-08",
+   "g": "PSA 10",
+   "usd": 330.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-06",
+   "g": "PSA 9",
+   "usd": 79.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-02-29",
+   "g": "PSA 10",
+   "usd": 353.2,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-26",
+   "g": "PSA 10",
+   "usd": 340.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

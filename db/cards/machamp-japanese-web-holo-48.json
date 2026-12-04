@@ -1,0 +1,49 @@
+{
+ "id": "machamp-japanese-web-holo-48",
+ "name": "2001 Pokémon Japanese Web Series Machamp #48 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MACHAMP",
+  "JAPANESE",
+  "WEB"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-09-01",
+   "g": "PSA 10",
+   "usd": 1764.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-07",
+   "g": "PSA 9",
+   "usd": 845.68,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-15",
+   "g": "PSA 9",
+   "usd": 200.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-27",
+   "g": "PSA 10",
+   "usd": 140.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

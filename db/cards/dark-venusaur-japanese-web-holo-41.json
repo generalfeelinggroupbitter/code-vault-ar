@@ -1,0 +1,91 @@
+{
+ "id": "dark-venusaur-japanese-web-holo-41",
+ "name": "2001 Pokémon Japanese Web Series Dark Venusaur #41 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK VENUSAUR",
+  "JAPANESE",
+  "WEB"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 9",
+   "usd": 750.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 2033.32,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 649.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "BGS 9",
+   "usd": 525.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-31",
+   "g": "PSA 9",
+   "usd": 460.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-18",
+   "g": "PSA 10",
+   "usd": 1999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-26",
+   "g": "PSA 9",
+   "usd": 210.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-15",
+   "g": "PSA 9",
+   "usd": 142.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-01",
+   "g": "PSA 9",
+   "usd": 132.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-28",
+   "g": "PSA 10",
+   "usd": 279.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-12",
+   "g": "PSA 9",
+   "usd": 129.8,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

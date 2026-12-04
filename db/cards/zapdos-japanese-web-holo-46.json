@@ -1,0 +1,55 @@
+{
+ "id": "zapdos-japanese-web-holo-46",
+ "name": "2001 Pokémon Japanese Web Series Zapdos #46 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ZAPDOS",
+  "JAPANESE",
+  "WEB"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 900.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 9",
+   "usd": 900.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "PSA 10",
+   "usd": 2500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-19",
+   "g": "PSA 10",
+   "usd": 219.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-14",
+   "g": "PSA 10",
+   "usd": 200.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

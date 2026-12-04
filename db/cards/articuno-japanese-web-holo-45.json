@@ -1,0 +1,37 @@
+{
+ "id": "articuno-japanese-web-holo-45",
+ "name": "2001 Pokémon Japanese Web Series Articuno #45 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ARTICUNO",
+  "JAPANESE",
+  "WEB"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-03-02",
+   "g": "PSA 10",
+   "usd": 197.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-16",
+   "g": "PSA 9",
+   "usd": 85.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

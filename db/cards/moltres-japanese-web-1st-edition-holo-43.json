@@ -1,0 +1,49 @@
+{
+ "id": "moltres-japanese-web-1st-edition-holo-43",
+ "name": "2001 Pokémon Japanese Web Series 1st Edition Moltres #43 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MOLTRES",
+  "JAPANESE",
+  "WEB",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 942.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-07",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-24",
+   "g": "PSA 10",
+   "usd": 499.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-21",
+   "g": "PSA 9",
+   "usd": 188.09,
+   "v": "eBay (auction)"
+  }
+ ]
+}
