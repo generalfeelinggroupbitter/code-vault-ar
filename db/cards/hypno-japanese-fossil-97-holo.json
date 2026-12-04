@@ -109,12 +109,6 @@
    "v": "Fanatics Collect (buy now)"
   },
   {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 98.0,
-   "v": "Fanatics Collect (buy now)"
-  },
-  {
    "d": "2026-10-05",
    "g": "BGS Pristine 10",
    "usd": 1836.0,
@@ -187,7 +181,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -201,6 +195,48 @@
   [
    "Set",
    "1997 Mystery of the Fossils. The English version arrived two years later."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   15
+  ],
+  [
+   "PSA 2",
+   9
+  ],
+  [
+   "PSA 3",
+   23
+  ],
+  [
+   "PSA 4",
+   47
+  ],
+  [
+   "PSA 5",
+   108
+  ],
+  [
+   "PSA 6",
+   144
+  ],
+  [
+   "PSA 7",
+   217
+  ],
+  [
+   "PSA 8",
+   593
+  ],
+  [
+   "PSA 9",
+   1096
+  ],
+  [
+   "PSA 10",
+   468
   ]
  ]
 }

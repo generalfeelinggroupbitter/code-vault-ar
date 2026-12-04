@@ -228,7 +228,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -238,6 +238,48 @@
   [
    "Set",
    "Japanese Fossil (1997) holo Zapdos, same number 145 as in the Base Set."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   63
+  ],
+  [
+   "PSA 2",
+   21
+  ],
+  [
+   "PSA 3",
+   49
+  ],
+  [
+   "PSA 4",
+   104
+  ],
+  [
+   "PSA 5",
+   176
+  ],
+  [
+   "PSA 6",
+   275
+  ],
+  [
+   "PSA 7",
+   381
+  ],
+  [
+   "PSA 8",
+   864
+  ],
+  [
+   "PSA 9",
+   1698
+  ],
+  [
+   "PSA 10",
+   704
   ]
  ]
 }

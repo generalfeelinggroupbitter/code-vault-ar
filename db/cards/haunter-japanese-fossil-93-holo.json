@@ -233,7 +233,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -243,6 +243,48 @@
   [
    "Set",
    "A holo from the 1997 Japanese Fossil set, many months before the English Fossil release. Haunter keeps its Pokédex number, 93."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   61
+  ],
+  [
+   "PSA 2",
+   15
+  ],
+  [
+   "PSA 3",
+   46
+  ],
+  [
+   "PSA 4",
+   84
+  ],
+  [
+   "PSA 5",
+   149
+  ],
+  [
+   "PSA 6",
+   245
+  ],
+  [
+   "PSA 7",
+   362
+  ],
+  [
+   "PSA 8",
+   945
+  ],
+  [
+   "PSA 9",
+   1478
+  ],
+  [
+   "PSA 10",
+   429
   ]
  ]
 }

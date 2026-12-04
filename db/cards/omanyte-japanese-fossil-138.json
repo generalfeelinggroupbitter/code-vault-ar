@@ -43,7 +43,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -53,6 +53,44 @@
   [
    "Set",
    "From the Japanese Fossil set of 1997, whose Japanese title means Mystery of the Fossils. The 138 is Omanyte's Pokedex number, used instead of a set number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 5",
+   8
+  ],
+  [
+   "PSA 6",
+   23
+  ],
+  [
+   "PSA 7",
+   24
+  ],
+  [
+   "PSA 8",
+   71
+  ],
+  [
+   "PSA 9",
+   214
+  ],
+  [
+   "PSA 10",
+   126
   ]
  ]
 }

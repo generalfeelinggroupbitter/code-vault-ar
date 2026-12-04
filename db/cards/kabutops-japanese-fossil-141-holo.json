@@ -179,7 +179,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -189,6 +189,48 @@
   [
    "Japan",
    "The Japanese Fossil set came out in 1997. Its card number #141 follows the Pokédex, rather than the English set's own order."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   16
+  ],
+  [
+   "PSA 2",
+   13
+  ],
+  [
+   "PSA 3",
+   27
+  ],
+  [
+   "PSA 4",
+   71
+  ],
+  [
+   "PSA 5",
+   104
+  ],
+  [
+   "PSA 6",
+   211
+  ],
+  [
+   "PSA 7",
+   293
+  ],
+  [
+   "PSA 8",
+   789
+  ],
+  [
+   "PSA 9",
+   1342
+  ],
+  [
+   "PSA 10",
+   456
   ]
  ]
 }

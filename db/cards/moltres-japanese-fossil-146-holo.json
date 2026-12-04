@@ -328,7 +328,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -338,6 +338,48 @@
   [
    "Set",
    "From Japanese Fossil, where holo cards use the Pokédex number as the card number. Moltres is #146."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   66
+  ],
+  [
+   "PSA 2",
+   37
+  ],
+  [
+   "PSA 3",
+   43
+  ],
+  [
+   "PSA 4",
+   109
+  ],
+  [
+   "PSA 5",
+   209
+  ],
+  [
+   "PSA 6",
+   327
+  ],
+  [
+   "PSA 7",
+   425
+  ],
+  [
+   "PSA 8",
+   1080
+  ],
+  [
+   "PSA 9",
+   1681
+  ],
+  [
+   "PSA 10",
+   606
   ]
  ]
 }

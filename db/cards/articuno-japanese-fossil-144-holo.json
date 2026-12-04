@@ -293,7 +293,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -307,6 +307,48 @@
   [
    "Set",
    "Japanese Fossil cards use Pokédex order, which is why Articuno shows as #144."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   70
+  ],
+  [
+   "PSA 2",
+   26
+  ],
+  [
+   "PSA 3",
+   37
+  ],
+  [
+   "PSA 4",
+   101
+  ],
+  [
+   "PSA 5",
+   245
+  ],
+  [
+   "PSA 6",
+   315
+  ],
+  [
+   "PSA 7",
+   450
+  ],
+  [
+   "PSA 8",
+   1095
+  ],
+  [
+   "PSA 9",
+   1717
+  ],
+  [
+   "PSA 10",
+   414
   ]
  ]
 }

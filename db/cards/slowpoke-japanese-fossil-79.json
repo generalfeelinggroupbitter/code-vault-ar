@@ -68,7 +68,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -78,6 +78,48 @@
   [
    "Set",
    "From the Japanese Fossil set, where the card number #79 is Slowpoke's Pokédex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   2
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 3",
+   12
+  ],
+  [
+   "PSA 4",
+   8
+  ],
+  [
+   "PSA 5",
+   13
+  ],
+  [
+   "PSA 6",
+   43
+  ],
+  [
+   "PSA 7",
+   61
+  ],
+  [
+   "PSA 8",
+   185
+  ],
+  [
+   "PSA 9",
+   552
+  ],
+  [
+   "PSA 10",
+   271
   ]
  ]
 }

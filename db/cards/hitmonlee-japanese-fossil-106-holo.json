@@ -164,7 +164,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -174,6 +174,48 @@
   [
    "Set",
    "The Japanese Fossil set arrived in 1997. #106 is Hitmonlee's Pokédex number, and the Japanese holo has a different foil look from the English one."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   26
+  ],
+  [
+   "PSA 2",
+   13
+  ],
+  [
+   "PSA 3",
+   28
+  ],
+  [
+   "PSA 4",
+   59
+  ],
+  [
+   "PSA 5",
+   98
+  ],
+  [
+   "PSA 6",
+   185
+  ],
+  [
+   "PSA 7",
+   250
+  ],
+  [
+   "PSA 8",
+   669
+  ],
+  [
+   "PSA 9",
+   1256
+  ],
+  [
+   "PSA 10",
+   334
   ]
  ]
 }

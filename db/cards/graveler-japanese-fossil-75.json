@@ -56,7 +56,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -70,6 +70,48 @@
   [
    "Set",
    "1997 Mystery of the Fossils. 075 is its Pokédex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 5",
+   6
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 7",
+   18
+  ],
+  [
+   "PSA 8",
+   34
+  ],
+  [
+   "PSA 9",
+   102
+  ],
+  [
+   "PSA 10",
+   79
   ]
  ]
 }

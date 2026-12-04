@@ -167,7 +167,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -177,6 +177,48 @@
   [
    "Set",
    "Japanese Fossil holo from 1997. Its card number, #89, is Muk's Pokédex number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   12
+  ],
+  [
+   "PSA 2",
+   6
+  ],
+  [
+   "PSA 3",
+   22
+  ],
+  [
+   "PSA 4",
+   38
+  ],
+  [
+   "PSA 5",
+   93
+  ],
+  [
+   "PSA 6",
+   132
+  ],
+  [
+   "PSA 7",
+   214
+  ],
+  [
+   "PSA 8",
+   487
+  ],
+  [
+   "PSA 9",
+   884
+  ],
+  [
+   "PSA 10",
+   307
   ]
  ]
 }

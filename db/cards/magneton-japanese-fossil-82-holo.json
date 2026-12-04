@@ -43,12 +43,6 @@
    "v": "Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-30",
-   "g": "PSA 10",
-   "usd": 408.0,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
    "d": "2026-11-25",
    "g": "PSA 1",
    "usd": 55.0,
@@ -168,7 +162,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "flags": [
   "PSA 1 sells above PSA 8 ($64 vs $31): check those sales are this card and grade"
@@ -181,6 +175,48 @@
   [
    "Set",
    "From the Japanese Fossil set of 1997, which reached English players two years later."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   21
+  ],
+  [
+   "PSA 2",
+   12
+  ],
+  [
+   "PSA 3",
+   19
+  ],
+  [
+   "PSA 4",
+   49
+  ],
+  [
+   "PSA 5",
+   90
+  ],
+  [
+   "PSA 6",
+   133
+  ],
+  [
+   "PSA 7",
+   195
+  ],
+  [
+   "PSA 8",
+   534
+  ],
+  [
+   "PSA 9",
+   1040
+  ],
+  [
+   "PSA 10",
+   492
   ]
  ]
 }

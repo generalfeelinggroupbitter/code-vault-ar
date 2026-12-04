@@ -319,7 +319,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -333,6 +333,48 @@
   [
    "Set",
    "1997 Japanese Fossil holo, before the English Fossil in 1999."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   37
+  ],
+  [
+   "PSA 2",
+   13
+  ],
+  [
+   "PSA 3",
+   22
+  ],
+  [
+   "PSA 4",
+   54
+  ],
+  [
+   "PSA 5",
+   130
+  ],
+  [
+   "PSA 6",
+   158
+  ],
+  [
+   "PSA 7",
+   233
+  ],
+  [
+   "PSA 8",
+   704
+  ],
+  [
+   "PSA 9",
+   1255
+  ],
+  [
+   "PSA 10",
+   342
   ]
  ]
 }

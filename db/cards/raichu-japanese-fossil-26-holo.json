@@ -344,7 +344,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -354,6 +354,48 @@
   [
    "Japan",
    "Japanese Fossil is called 'Mystery of the Fossils', and its cards follow Pokédex order, so Raichu is #26."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 1",
+   46
+  ],
+  [
+   "PSA 2",
+   29
+  ],
+  [
+   "PSA 3",
+   50
+  ],
+  [
+   "PSA 4",
+   84
+  ],
+  [
+   "PSA 5",
+   176
+  ],
+  [
+   "PSA 6",
+   289
+  ],
+  [
+   "PSA 7",
+   390
+  ],
+  [
+   "PSA 8",
+   975
+  ],
+  [
+   "PSA 9",
+   1754
+  ],
+  [
+   "PSA 10",
+   423
   ]
  ]
 }
