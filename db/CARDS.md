@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1262 cards, 20550 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1262 cards, 20594 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8175,65 +8175,67 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `dark-ampharos-japanese-neo-destiny-holo-181` · checked 2026-12-05 · -
 
 - **PSA 10**: 7 sales, newest 2026-09-13 at $750
-- **PSA 9**: 1 sale, newest 2026-01-20 at $70
+- **PSA 9**: 3 sales, newest 2026-08-16 at $91
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Donphan #232 Holo
 `dark-donphan-japanese-neo-destiny-holo-232` · checked 2026-12-05 · -
 
 - **PSA 10**: 2 sales, newest 2026-11-11 at $415
-- **PSA 9**: 1 sale, newest 2025-12-04 at $60
+- **PSA 9**: 4 sales, newest 2026-08-30 at $66
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Espeon #196 Holo
 `dark-espeon-japanese-neo-destiny-holo-196` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2026-09-01 at $2,200
-- **PSA 9**: 6 sales, newest 2026-02-16 at $214
+- **PSA 9**: 10 sales, newest 2026-08-28 at $450
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Feraligatr #160 Holo
 `dark-feraligatr-japanese-neo-destiny-holo-160` · checked 2026-12-05 · -
 
 - **PSA 10**: 9 sales, newest 2026-10-20 at $850
-- **PSA 9**: 2 sales, newest 2026-02-11 at $70
+- **PSA 9**: 4 sales, newest 2026-06-30 at $200
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Gengar #94 Holo
 `dark-gengar-japanese-neo-destiny-holo-94` · checked 2026-12-05 · -
 
 - **PSA 10**: 11 sales, newest 2026-11-14 at $5,000
-- **PSA 9**: 4 sales, newest 2026-02-14 at $426
+- **PSA 9**: 12 sales, newest 2026-09-19 at $899
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Houndoom #229 Holo
 `dark-houndoom-japanese-neo-destiny-holo-229` · checked 2026-12-05 · -
 
 - **PSA 10**: 7 sales, newest 2026-11-10 at $814
-- **PSA 9**: 4 sales, newest 2026-04-14 at $80
+- **PSA 9**: 6 sales, newest 2026-08-16 at $136
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Porygon2 #233 Holo
 `dark-porygon2-japanese-neo-destiny-holo-233` · checked 2026-12-05 · -
 
 - **PSA 10**: 2 sales, newest 2026-01-09 at $114
+- **PSA 9**: 1 sale, newest 2026-05-07 at $103
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Scizor #212 Holo
 `dark-scizor-japanese-neo-destiny-holo-212` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2026-05-06 at $1,000
-- **PSA 9**: 1 sale, newest 2025-01-15 at $56
+- **PSA 9**: 3 sales, newest 2026-05-07 at $115
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Typhlosion #157 Holo
 `dark-typhlosion-japanese-neo-destiny-holo-157` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2026-10-16 at $690
+- **PSA 9**: 1 sale, newest 2026-07-12 at $139
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Tyranitar #248 Holo
 `dark-tyranitar-japanese-neo-destiny-holo-248` · checked 2026-12-05 · -
 
 - **PSA 10**: 7 sales, newest 2026-11-11 at $1,099
-- **PSA 9**: 2 sales, newest 2026-02-17 at $110
+- **PSA 9**: 6 sales, newest 2026-09-04 at $192
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Arcanine #59 Holo
 `light-arcanine-japanese-neo-destiny-holo-59` · checked 2026-12-05 · -
 
 - **PSA 10**: 7 sales, newest 2026-10-30 at $1,850
-- **PSA 9**: 3 sales, newest 2025-12-11 at $150
+- **PSA 9**: 10 sales, newest 2026-09-30 at $440
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Azumarill #184 Holo
 `light-azumarill-japanese-neo-destiny-holo-184` · checked 2026-12-05 · -
@@ -8245,13 +8247,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `light-dragonite-japanese-neo-destiny-holo-149` · checked 2026-12-05 · -
 
 - **PSA 10**: 7 sales, newest 2026-10-19 at $1,850
-- **PSA 9**: 5 sales, newest 2026-03-17 at $250
+- **PSA 9**: 11 sales, newest 2026-10-05 at $340
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Togetic #176 Holo
 `light-togetic-japanese-neo-destiny-holo-176` · checked 2026-12-05 · -
 
 - **PSA 10**: 3 sales, newest 2026-02-06 at $245
-- **PSA 9**: 1 sale, newest 2025-06-30 at $55
+- **PSA 9**: 3 sales, newest 2026-08-31 at $150
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Celebi #251 Holo
 `shining-celebi-japanese-neo-destiny-holo-251` · checked 2026-12-05 · -

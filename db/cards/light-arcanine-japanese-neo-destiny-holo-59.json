@@ -29,9 +29,51 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 439.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 9",
+   "usd": 355,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-01",
+   "g": "PSA 9",
+   "usd": 340,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-07-09",
    "g": "PSA 10",
    "usd": 1650,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-05",
+   "g": "PSA 9",
+   "usd": 355.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-07",
+   "g": "PSA 9",
+   "usd": 449,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-14",
+   "g": "PSA 9",
+   "usd": 349.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-10",
+   "g": "PSA 9",
+   "usd": 350,
    "v": "eBay (fixed price)"
   },
   {
