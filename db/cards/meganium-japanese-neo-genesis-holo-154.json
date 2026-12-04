@@ -19,6 +19,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "PSA 8",
+   "usd": 43,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 5",
+   "usd": 16,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-09-28",
    "g": "PSA 10",
    "usd": 275,
@@ -74,9 +86,10 @@
   }
  ],
  "searched": [
-  "eBay",
+  "Alt",
+  "Goldin",
   "Heritage",
-  "Goldin"
+  "eBay"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"

@@ -19,6 +19,54 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 61,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 294,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 53,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 8.5",
+   "usd": 50,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "CGC 8",
+   "usd": 31,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-03-18",
    "g": "PSA 10",
    "usd": 799,
@@ -68,9 +116,10 @@
   }
  ],
  "searched": [
-  "eBay",
+  "Alt",
+  "Goldin",
   "Heritage",
-  "Goldin"
+  "eBay"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"
