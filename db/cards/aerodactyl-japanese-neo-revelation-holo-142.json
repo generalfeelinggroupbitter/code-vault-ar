@@ -1,0 +1,56 @@
+{
+ "id": "aerodactyl-japanese-neo-revelation-holo-142",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Aerodactyl #142 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "AERODACTYL",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-03-29",
+   "g": "PSA 9",
+   "usd": 114.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-20",
+   "g": "PSA 9",
+   "usd": 109.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 9",
+   "usd": 110,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-14",
+   "g": "PSA 9",
+   "usd": 81,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-28",
+   "g": "PSA 9",
+   "usd": 62,
+   "v": "eBay (auction)"
+  }
+ ]
+}

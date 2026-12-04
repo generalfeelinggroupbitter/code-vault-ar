@@ -1,0 +1,38 @@
+{
+ "id": "shining-magikarp-japanese-neo-revelation-holo-129",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Magikarp #129 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SHINING MAGIKARP",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-05-22",
+   "g": "PSA 9",
+   "usd": 4000,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-16",
+   "g": "PSA 9",
+   "usd": 4260,
+   "v": "eBay (auction)"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1239 cards, 19932 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1243 cards, 19963 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7001,10 +7001,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-29 at $60
 - **CGC 8.5**: 1 sale, newest 2026-11-29 at $40
 
+## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Aerodactyl #142 Holo
+`aerodactyl-japanese-neo-revelation-holo-142` · checked 2026-12-04 · -
+
+- **PSA 9**: 5 sales, newest 2026-03-29 at $115
+
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Blissey #242 Holo
 `blissey-japanese-neo-revelation-holo-242` · checked 2026-12-04 · -
 
 - **PSA 10**: 4 sales, newest 2026-11-15 at $579
+- **PSA 9**: 1 sale, newest 2026-01-16 at $69
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Crobat #169 Holo
 `crobat-japanese-neo-revelation-holo-169` · checked 2026-12-04 · -
@@ -7020,21 +7026,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `entei-japanese-neo-revelation-holo-244` · checked 2026-12-04 · -
 
 - **PSA 10**: 6 sales, newest 2026-09-27 at $800
+- **PSA 9**: 4 sales, newest 2026-04-26 at $208
+
+## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Ho-Oh #250 Holo
+`ho-oh-japanese-neo-revelation-holo-250` · checked 2026-12-04 · -
+
+- **PSA 9**: 1 sale, newest 2026-02-12 at $260
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Houndoom #229 Holo
 `houndoom-japanese-neo-revelation-holo-229` · checked 2026-12-04 · -
 
 - **PSA 10**: 5 sales, newest 2026-09-24 at $1,600
+- **PSA 9**: 4 sales, newest 2026-03-15 at $295
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Jumpluff #189 Holo
 `jumpluff-japanese-neo-revelation-holo-189` · checked 2026-12-04 · -
 
 - **PSA 10**: 3 sales, newest 2026-10-13 at $366
 
+## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Magneton #82 Holo
+`magneton-japanese-neo-revelation-holo-82` · checked 2026-12-04 · -
+
+- **PSA 9**: 4 sales, newest 2026-02-28 at $60
+
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Misdreavus #200 Holo
 `misdreavus-japanese-neo-revelation-holo-200` · checked 2026-12-04 · -
 
 - **PSA 10**: 1 sale, newest 2025-11-07 at $111
+- **PSA 9**: 1 sale, newest 2026-04-26 at $71
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Porygon2 #233 Holo
 `porygon2-japanese-neo-revelation-holo-233` · checked 2026-12-04 · -
@@ -7045,21 +7064,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raikou-japanese-neo-revelation-holo-243` · checked 2026-12-04 · -
 
 - **PSA 10**: 5 sales, newest 2026-08-08 at $840
+- **PSA 9**: 3 sales, newest 2026-02-23 at $150
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Gyarados #130 Holo
 `shining-gyarados-japanese-neo-revelation-holo-130` · checked 2026-12-04 · -
 
 - **PSA 10**: 2 sales, newest 2025-08-24 at $9,999
+- **PSA 9**: 1 sale, newest 2025-09-06 at $3,072
+
+## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Magikarp #129 Holo
+`shining-magikarp-japanese-neo-revelation-holo-129` · checked 2026-12-04 · -
+
+- **PSA 9**: 2 sales, newest 2026-05-22 at $4,000
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Starmie #121 Holo
 `starmie-japanese-neo-revelation-holo-121` · checked 2026-12-04 · -
 
 - **PSA 10**: 3 sales, newest 2026-10-26 at $490
+- **PSA 9**: 1 sale, newest 2026-02-11 at $58
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Suicune #245 Holo
 `suicune-japanese-neo-revelation-holo-245` · checked 2026-12-04 · -
 
 - **PSA 10**: 9 sales, newest 2026-08-16 at $1,450
+- **PSA 9**: 4 sales, newest 2026-05-28 at $196
 
 ## 2000 Pokémon Neo Genesis 1st Edition Ampharos #1/111 Holo
 `ampharos-neo-genesis-1st-edition-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin

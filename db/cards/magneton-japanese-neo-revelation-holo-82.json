@@ -1,0 +1,50 @@
+{
+ "id": "magneton-japanese-neo-revelation-holo-82",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Magneton #82 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MAGNETON",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-02-28",
+   "g": "PSA 9",
+   "usd": 59.76,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-03",
+   "g": "PSA 9",
+   "usd": 59.99,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-06",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "eBay (auction)"
+  }
+ ]
+}
