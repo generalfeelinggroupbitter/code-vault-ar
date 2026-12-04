@@ -604,7 +604,7 @@ input, textarea, select { font-size: 16px !important; }
     var w = document.createElement("div"); w.style.cssText = "display:grid;justify-items:center;gap:12px"; w.append(b);
     if (errs.length) { var m = document.createElement("small"); m.textContent = errs.slice(-2).join(" · ").slice(0, 160); m.style.cssText = "max-width:80vw;color:#888;font:500 11px/1.4 monospace;text-align:center"; w.append(m); }
     d.append(w);
-  }, 5000);
+  }, 12000);
 })();</script>
 <script>(function(){var m=/[?&]go=(\w+)/.exec(location.search),g=m&&m[1];if(g==="vault"||g==="add")document.getElementById("dlTxt").textContent=g==="vault"?"Opening your vault…":"Opening…";document.documentElement.classList.add("dlight");})();</script>
 <div class="start" id="start">
@@ -2505,8 +2505,12 @@ $("addSave").addEventListener("click", async () => {
 /* ---------- Camera + hand tracking ---------- */
 let landmarker = null, stream = null, facing = "environment", camHi = false;
 async function playOrTap() {   // iPhone in Low Power Mode won't start the camera picture by itself (it shows a play button and waits): one tap starts it
-  const ok = await Promise.race([video.play().then(() => true, () => false), new Promise((r) => setTimeout(() => r(false), 1500))]);
-  if (ok && !video.paused) return;
+  video.muted = true; video.setAttribute("playsinline", "");
+  for (let i = 0; i < 40; i++) {   // start it ourselves, quietly, for up to ~10 s: no button unless the phone really refuses
+    try { await Promise.race([video.play(), new Promise((r) => setTimeout(r, 250))]); } catch (e) {}
+    if (!video.paused && video.readyState >= 2) return;
+    await new Promise((r) => setTimeout(r, 250));
+  }
   await new Promise((res) => {
     const old = document.getElementById("directLoad"); if (old) old.remove();
     const b = document.createElement("button"); b.type = "button"; b.id = "tapCam"; b.textContent = "Tap to start the camera";
