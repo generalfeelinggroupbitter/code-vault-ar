@@ -1,0 +1,81 @@
+{
+ "id": "surfing-pikachu-mt-fuji-stamp-rally-promo-025",
+ "name": "1997 Pokémon Japanese Promo Mt. Fuji Stamp Rally Surfing Pikachu #025",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SURFING",
+  "STAMP RALLY"
+ ],
+ "not": [],
+ "certs": {},
+ "searched": [
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 60000.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-07",
+   "g": "PSA 8",
+   "usd": 766.66,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 9",
+   "usd": 3000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 9",
+   "usd": 1490.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 7",
+   "usd": 335.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-24",
+   "g": "PSA 8",
+   "usd": 511.12,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-13",
+   "g": "PSA 8",
+   "usd": 570.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-28",
+   "g": "PSA 9",
+   "usd": 817.49,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-12",
+   "g": "PSA 9",
+   "usd": 387.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-03-15",
+   "g": "PSA 9",
+   "usd": 362.5,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

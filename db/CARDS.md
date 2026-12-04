@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1428 cards, 22409 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1430 cards, 22443 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2263,6 +2263,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-03 at $4,720
 - **PSA 9**: 1 sale, newest 2026-12-01 at $290
 
+## 1997 Pokémon Japanese CoroCoro Comics Promo Surfing Pikachu #025 Glossy
+`surfing-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-05 · -
+> ⚠️ PSA 1 sells above PSA 2 ($108 vs $67): check those sales are this card and grade
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $144,000
+- **PSA 9**: 1 sale, newest 2025-12-13 at $562
+- **PSA 8**: 2 sales, newest 2026-11-02 at $1,050
+- **PSA 7**: 3 sales, newest 2026-09-08 at $1,150
+- **PSA 6**: 2 sales, newest 2026-04-29 at $500
+- **PSA 3**: 1 sale, newest 2023-07-07 at $50
+- **PSA 2**: 3 sales, newest 2026-10-26 at $67
+- **PSA 1**: 7 sales, newest 2026-10-26 at $74
+- **CGC 8**: 1 sale, newest 2026-07-22 at $875
+- **CGC 6**: 1 sale, newest 2026-10-29 at $605
+- **CGC 7.5**: 2 sales, newest 2026-11-27 at $240
+
 ## 1997 Pokémon Japanese Fossil Aerodactyl #142 Holo
 `aerodactyl-japanese-fossil-142-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
 
@@ -3151,6 +3167,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-18 at $55
 - Raw: *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-29 at $22
+
+## 1997 Pokémon Japanese Promo Mt. Fuji Stamp Rally Surfing Pikachu #025
+`surfing-pikachu-mt-fuji-stamp-rally-promo-025` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-26 at $60,000
+- **PSA 9**: 5 sales, newest 2026-03-09 at $3,000
+- **PSA 8**: 3 sales, newest 2026-04-07 at $767
+- **PSA 7**: 1 sale, newest 2026-01-18 at $335
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Alakazam #65 Holo
 `dark-alakazam-japanese-rocket-65-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt

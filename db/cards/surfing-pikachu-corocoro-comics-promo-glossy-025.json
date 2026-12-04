@@ -1,0 +1,171 @@
+{
+ "id": "surfing-pikachu-corocoro-comics-promo-glossy-025",
+ "name": "1997 Pokémon Japanese CoroCoro Comics Promo Surfing Pikachu #025 Glossy",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "SURFING",
+  "COROCORO"
+ ],
+ "not": [
+  "MT. FUJI",
+  "STAMP RALLY"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "CGC 7.5",
+   "usd": 240.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 144000.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 1050.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "CGC 6",
+   "usd": 605.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 2",
+   "usd": 67.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 2",
+   "usd": 57.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 1",
+   "usd": 74.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 2",
+   "usd": 79.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 7.5",
+   "usd": 240.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 1",
+   "usd": 110.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 1",
+   "usd": 108.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "PSA 7",
+   "usd": 1150.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-07-22",
+   "g": "CGC 8",
+   "usd": 875.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-05-09",
+   "g": "PSA 1",
+   "usd": 135.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-01",
+   "g": "PSA 1",
+   "usd": 158.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-29",
+   "g": "PSA 6",
+   "usd": 500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 9",
+   "usd": 562.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "PSA 1",
+   "usd": 75.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-19",
+   "g": "PSA 6",
+   "usd": 58.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-02",
+   "g": "PSA 1",
+   "usd": 77.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-28",
+   "g": "PSA 7",
+   "usd": 94.75,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-17",
+   "g": "PSA 8",
+   "usd": 225.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-22",
+   "g": "PSA 7",
+   "usd": 146.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-07-07",
+   "g": "PSA 3",
+   "usd": 50.0,
+   "v": "Goldin (auction)"
+  }
+ ],
+ "asOf": "2026-12-05",
+ "flags": [
+  "PSA 1 sells above PSA 2 ($108 vs $67): check those sales are this card and grade"
+ ]
+}
