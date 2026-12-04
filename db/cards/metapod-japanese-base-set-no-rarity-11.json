@@ -154,12 +154,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it waits for the moment to evolve and can only harden, so it stays motionless to avoid attack."
+  ],
+  [
    "Japan",
-   "Metapod is Transel (トランセル) in Japan."
+   "Transel."
   ],
   [
    "Set",
-   "From the 1996 Japanese Base Set with no rarity symbol."
+   "1996 Japanese Base Set, no rarity symbol."
   ]
  ],
  "foil": {

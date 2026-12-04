@@ -288,12 +288,16 @@
  "why": "set",
  "story": [
   [
-   "Japan",
-   "In Japan Gastly is Ghos (ゴース), which is how the Japanese pronunciation of \"ghost\" sounds."
+   "Pokedex",
+   "Red and Blue's Pokédex calls it almost invisible, a gas that cloaks its target and puts it to sleep without notice."
   ],
   [
-   "Card",
-   "Vending Series 3 (1998) is the third Japanese vending machine card series."
+   "Japan",
+   "Ghos sounds like 'ghost'."
+  ],
+  [
+   "Set",
+   "Vending Series 3 (1998), third Japanese vending machine series."
   ]
  ]
 }

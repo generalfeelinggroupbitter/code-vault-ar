@@ -308,12 +308,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says the dust-like scales on its wings are colour coded to show which kinds of poison it has."
+  ],
+  [
    "Japan",
-   "Venomoth is Morphon in Japan, named after the morpho butterfly."
+   "Morphon is named after the morpho butterfly."
   ],
   [
    "Set",
-   "Japanese Jungle holo Venomoth shares its set with Pidgeot, Persian, Gloom and Lickitung."
+   "Japanese Jungle holo, alongside Pidgeot, Persian, Gloom and Lickitung."
   ]
  ]
 }

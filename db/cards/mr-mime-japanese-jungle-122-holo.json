@@ -307,12 +307,16 @@
  "why": "set",
  "story": [
   [
+   "Game Boy",
+   "In Red and Blue, a man on Route 2 trades you a Mr. Mime for an Abra, the only way to get one."
+  ],
+  [
    "Japan",
-   "Mr. Mime is called Barrierd (バリヤード) in Japan, a nod to the invisible barriers it creates."
+   "Barrierd nods to its invisible barriers."
   ],
   [
    "Set",
-   "From Japan's 1997 Pokémon Jungle, two years before the English set. The number 122 matches Mr. Mime's Pokédex number."
+   "Japan's 1997 Jungle, two years before English. #122 is its Pokédex number."
   ]
  ]
 }

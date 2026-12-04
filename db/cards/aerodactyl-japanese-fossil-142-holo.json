@@ -141,12 +141,16 @@
  "why": "set",
  "story": [
   [
-   "Japan",
-   "In Japan this Pokémon is Putera, a name that nods to pterosaurs. The Red and Blue Pokédex describes its teeth as saw blades, which is fair warning if you plan to revive one."
+   "Pokedex",
+   "Red and Blue's Pokédex describes its teeth as saw blades, fair warning if you plan to revive one."
   ],
   [
-   "Set",
-   "The Japanese Fossil set goes by Mystery of the Fossils there. Japanese cards of this era use the Pokédex number as the card number, so Aerodactyl is simply #142."
+   "Fun fact",
+   "Aerodactyl got a Mega Evolution in X and Y (2013)."
+  ],
+  [
+   "Japan",
+   "Putera nods to pterosaurs; the set is called Mystery of the Fossils."
   ]
  ]
 }

@@ -83,12 +83,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it spits PoisonPowder to immobilize the enemy and finishes with a spray of Acid."
+  ],
+  [
    "Japan",
-   "Weepinbell is Utsudon in Japan, while Bellsprout is Madatsubomi, meaning 'not yet a bud', and Victreebel is Utsubot."
+   "Weepinbell is Utsudon; Bellsprout is Madatsubomi, 'not yet a bud'."
   ],
   [
    "Set",
-   "Vending Series 3 from 1998, sold from vending machines in Japan with a glossy surface."
+   "Vending Series 3 (1998)."
   ]
  ]
 }

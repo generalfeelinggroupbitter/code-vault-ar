@@ -359,12 +359,16 @@
  "why": "set",
  "story": [
   [
+   "Game Boy",
+   "After beating the Fighting Dojo in Saffron City in Red and Blue, you choose either Hitmonlee or Hitmonchan as a prize. You can't have both."
+  ],
+  [
    "Japan",
-   "Hitmonchan is Ebiwalar in Japan, and Hitmonlee is Sawamular. Sawamular is said to nod to the real kickboxer Tadashi Sawamura."
+   "Hitmonchan is Ebiwalar and Hitmonlee is Sawamular, a nod to the real kickboxer Tadashi Sawamura."
   ],
   [
    "Set",
-   "Leaders' Stadium was the first Japanese Gym set, released in 1998. This is the Japanese original of Rocket's Hitmonchan, two years before the English Gym Heroes."
+   "Leaders' Stadium, 1998."
   ]
  ]
 }

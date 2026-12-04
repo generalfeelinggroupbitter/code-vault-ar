@@ -177,12 +177,16 @@
  "why": "set",
  "story": [
   [
-   "Japan",
-   "Ivysaur is Fushigisou in Japan, where fushigi means mysterious and sou means plant. The Red and Blue Pokédex adds that once the bulb gets big enough, it can no longer stand on its hind legs."
+   "Pokedex",
+   "Red and Blue's Pokédex says once the bulb gets big enough, Ivysaur can no longer stand on its hind legs."
   ],
   [
-   "Set",
-   "Part of the very first Japanese print run of the Base Set, in 1996, with no rarity symbol. English collectors waited until 1999 to see the same Ivysaur."
+   "Japan",
+   "Fushigisou: fushigi is mysterious, sou is plant."
+  ],
+  [
+   "Game Boy",
+   "Bulbasaur becomes Ivysaur at level 16 and Ivysaur becomes Venusaur at 32."
   ]
  ],
  "foil": {

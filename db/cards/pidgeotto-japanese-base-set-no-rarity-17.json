@@ -130,12 +130,16 @@
  "why": "set",
  "story": [
   [
-   "Japan",
-   "Pidgeotto's Japanese name is simply Pigeon (ピジョン). Its pre-evolution is Poppo, and Pidgeot is Pigeot."
+   "Game Boy",
+   "In Red and Blue a girl in a house on Route 16 hands you HM02 Fly, so a Pidgeotto is the classic first taxi."
   ],
   [
    "Card",
-   "Pidgeotto's card has Whirlwind, which forces a swap of the Defending Pokémon, and Mirror Move, which copies your opponent's last attack."
+   "Whirlwind forces a swap of the Defending Pokémon, and Mirror Move copies your opponent's last attack."
+  ],
+  [
+   "Japan",
+   "Pigeon."
   ]
  ],
  "foil": {

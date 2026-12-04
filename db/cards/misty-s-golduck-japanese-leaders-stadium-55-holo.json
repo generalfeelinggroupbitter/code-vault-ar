@@ -311,12 +311,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it is often mistaken for Kappa, the Japanese river monster."
+  ],
+  [
    "Japan",
-   "Psyduck is Koduck (コダック); it evolves into Golduck."
+   "Psyduck is Koduck and evolves into Golduck."
   ],
   [
    "Set",
-   "From Leaders' Stadium, the first Japanese Gym set."
+   "Leaders' Stadium, the first Japanese Gym set."
   ]
  ]
 }

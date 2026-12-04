@@ -341,12 +341,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it has ninja-like agility and speed, creating the illusion there is more than one."
+  ],
+  [
    "Japan",
-   "Scyther is Strike in Japan, a name that suits those blade arms. The number 123 is its Pokedex number."
+   "Strike."
   ],
   [
    "Set",
-   "From Leaders' Stadium of 1998, the first Japanese Gym set. This is Rocket's Scyther before it was ever printed in English."
+   "Leaders' Stadium (1998), the Japanese original of Rocket's Scyther."
   ]
  ]
 }

@@ -173,12 +173,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says the larger its petals, the more toxic pollen it carries, and its big head is heavy to hold up."
+  ],
+  [
    "Japan",
-   "Celadon City is Tamamushi City in Japan. 'Tamamushi' is the jewel beetle, so the Gym Deck is named after Erika's hometown."
+   "Celadon City is Tamamushi City, named after the jewel beetle."
   ],
   [
    "Set",
-   "This Vileplume is from the Tamamushi City Gym Deck, a themed starter deck built around Erika. Gym Decks bundled ready-to-play cards for a trainer's theme."
+   "Tamamushi City Gym Deck, a themed starter deck for Erika."
   ]
  ]
 }
