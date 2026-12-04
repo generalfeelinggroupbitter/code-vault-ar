@@ -83,15 +83,33 @@
   },
   {
    "d": "2026-09-27",
+   "g": "PSA 9",
+   "usd": 500,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-09-27",
    "g": "PSA 10",
    "usd": 1626.81,
    "v": "eBay (auction, 15 bids)"
   },
   {
    "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 450,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-09-26",
    "g": "PSA 10",
    "usd": 1701.0,
    "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 9",
+   "usd": 371,
+   "v": "Alt sold feed (auction)"
   },
   {
    "d": "2026-09-14",
@@ -150,10 +168,11 @@
   "Heritage"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

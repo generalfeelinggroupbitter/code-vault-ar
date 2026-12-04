@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18328 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18347 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7444,10 +7444,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese The Town on No Map Espeon #046 Holo 1st Edition
 `espeon-japanese-the-town-on-no-map-1st-edition-holo-46` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 30 sales, newest 2026-11-20 at $3,661
-- **PSA 9**: 2 sales, newest 2026-11-16 at $1,080
+- **PSA 10**: 34 sales, newest 2026-11-26 at $3,000
+- **PSA 9**: 3 sales, newest 2026-11-16 at $1,080
 - **CGC 10**: 1 sale, newest 2026-11-23 at $1,890
 - **CGC 9**: 2 sales, newest 2022-06-22 at $159
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $408
 
 ## 2001 Pokémon Japanese The Town on No Map Goldeen #022 1st Edition
 `goldeen-japanese-the-town-on-no-map-1st-edition-22` · checked 2026-12-04 · Fanatics Collect
@@ -9150,7 +9151,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Crobat #090 Holo (Crystal type) (Unlimited)
 `crobat-japanese-mysterious-mountains-holo-90` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-09-06 at $6,500
+- **PSA 10**: 5 sales, newest 2026-11-26 at $16,838
 
 ## 2002 Pokémon Japanese Mysterious Mountains Crobat #090 Holo (Crystal type) 1st Edition
 `crobat-japanese-mysterious-mountains-1st-edition-holo-90` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage
@@ -9158,6 +9159,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-10-06 at $12,000
 - **PSA 9**: 1 sale, newest 2023-10-21 at $550
 - **PSA 8**: 1 sale, newest 2026-10-08 at $2,500
+- **CGC 9**: 1 sale, newest 2026-10-23 at $1,932
 - **BGS 9.5**: 1 sale, newest 2026-06-07 at $2,325
 - **CGC 5**: 1 sale, newest 2026-11-23 at $600
 
@@ -9171,6 +9173,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `dewgong-japanese-mysterious-mountains-1st-edition-holo-25` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 1 sale, newest 2026-11-09 at $630
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $105
 - **CGC 5.5**: 1 sale, newest 2026-11-02 at $54
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #043 (Unlimited)
@@ -9331,7 +9334,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Crobat #009 Holo 1st Edition
 `crobat-japanese-split-earth-1st-edition-holo-9` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $810
+- **PSA 10**: 5 sales, newest 2026-11-18 at $770
+- **PSA 9**: 1 sale, newest 2026-11-12 at $463
 - **CGC 7**: 1 sale, newest 2026-11-09 at $86
 - **CGC 7.5**: 1 sale, newest 2026-11-10 at $75
 - **CGC Pristine 10**: 1 sale, newest 2026-04-30 at $475
@@ -9603,12 +9607,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Wind from the Sea Entei #027 Holo (Unlimited)
 `entei-japanese-wind-from-the-sea-holo-27` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 6 sales, newest 2026-10-05 at $2,200
+- **PSA 10**: 8 sales, newest 2026-11-26 at $1,620
+- **PSA 6**: 1 sale, newest 2026-11-29 at $126
 
 ## 2002 Pokémon Japanese Wind from the Sea Entei #027 Holo 1st Edition
 `entei-japanese-wind-from-the-sea-1st-edition-holo-27` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
 - **PSA 10**: 18 sales, newest 2026-11-16 at $1,200
+- **PSA 9**: 3 sales, newest 2026-09-27 at $500
 - **PSA 6**: 1 sale, newest 2026-11-30 at $126
 - **CGC 10**: 1 sale, newest 2026-10-28 at $935
 
