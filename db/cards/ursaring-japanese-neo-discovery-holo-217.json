@@ -1,0 +1,110 @@
+{
+ "id": "ursaring-japanese-neo-discovery-holo-217",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Ursaring #217 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "URSARING",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 9",
+   "usd": 77.55,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 6",
+   "usd": 63.37,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 10",
+   "usd": 216.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-08",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "PSA 10",
+   "usd": 429.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-24",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 9",
+   "usd": 56,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 10",
+   "usd": 149.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 10",
+   "usd": 138.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-24",
+   "g": "PSA 10",
+   "usd": 54.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-21",
+   "g": "PSA 10",
+   "usd": 63.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-14",
+   "g": "PSA 10",
+   "usd": 67.49,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

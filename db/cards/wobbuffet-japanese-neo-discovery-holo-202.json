@@ -1,0 +1,128 @@
+{
+ "id": "wobbuffet-japanese-neo-discovery-holo-202",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Wobbuffet #202 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "WOBBUFFET",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-09-11",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-27",
+   "g": "PSA 10",
+   "usd": 889,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "PSA 9",
+   "usd": 72.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-12",
+   "g": "PSA 9",
+   "usd": 92,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "PSA 10",
+   "usd": 610,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-04",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-04",
+   "g": "PSA 10",
+   "usd": 455,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-08",
+   "g": "PSA 10",
+   "usd": 560,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-14",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-13",
+   "g": "PSA 10",
+   "usd": 210,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-24",
+   "g": "PSA 10",
+   "usd": 94,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-15",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-26",
+   "g": "PSA 10",
+   "usd": 74.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-25",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-18",
+   "g": "PSA 10",
+   "usd": 99.8,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-28",
+   "g": "PSA 10",
+   "usd": 69.8,
+   "v": "eBay (auction)"
+  }
+ ]
+}

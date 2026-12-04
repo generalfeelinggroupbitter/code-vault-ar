@@ -1,0 +1,140 @@
+{
+ "id": "poliwrath-japanese-neo-discovery-holo-62",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Poliwrath #062 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "POLIWRATH",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 9",
+   "usd": 99.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 480,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 9",
+   "usd": 99.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-23",
+   "g": "PSA 10",
+   "usd": 405,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-21",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-13",
+   "g": "PSA 9",
+   "usd": 69.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-22",
+   "g": "PSA 10",
+   "usd": 136.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-03",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 9",
+   "usd": 70.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-11",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-20",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-08",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-28",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-07",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-05",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-04-26",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}
