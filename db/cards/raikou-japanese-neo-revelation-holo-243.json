@@ -55,10 +55,22 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-06",
+   "g": "PSA 8",
+   "usd": 112,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-10-30",
    "g": "PSA 9",
    "usd": 299,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 214,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-10-05",
@@ -103,9 +115,33 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-06-20",
+   "g": "PSA 8",
+   "usd": 91,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-05-05",
    "g": "PSA 10",
    "usd": 950,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-24",
+   "g": "PSA 8",
+   "usd": 70.8,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-21",
+   "g": "PSA 8",
+   "usd": 86,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-14",
+   "g": "PSA 8",
+   "usd": 100,
    "v": "eBay (fixed price)"
   },
   {
@@ -131,6 +167,12 @@
    "g": "PSA 9",
    "usd": 123,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-02",
+   "g": "PSA 8",
+   "usd": 80,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-10-30",

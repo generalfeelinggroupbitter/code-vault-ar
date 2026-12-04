@@ -67,10 +67,22 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-10-09",
+   "g": "PSA 8",
+   "usd": 280,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-04",
    "g": "PSA 9",
    "usd": 390,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 8",
+   "usd": 290,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-09-26",
@@ -83,6 +95,12 @@
    "g": "PSA 10",
    "usd": 1600,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 8",
+   "usd": 275,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-09-21",
@@ -106,6 +124,12 @@
    "d": "2026-08-23",
    "g": "PSA 9",
    "usd": 375,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 8",
+   "usd": 230.27,
    "v": "eBay (auction)"
   },
   {
@@ -157,10 +181,34 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-11-25",
+   "g": "PSA 8",
+   "usd": 82.47,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-08",
+   "g": "PSA 8",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-24",
+   "g": "PSA 8",
+   "usd": 90,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-07-19",
    "g": "PSA 10",
    "usd": 450,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-15",
+   "g": "PSA 8",
+   "usd": 57,
+   "v": "eBay (auction)"
   }
  ]
 }
