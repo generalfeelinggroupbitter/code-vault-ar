@@ -565,5 +565,19 @@
  "why": "set",
  "flags": [
   "PSA 10 sale of $2,555 on 2026-09-27 is far from the usual $475 (left out of the price)"
+ ],
+ "story": [
+  [
+   "Game Boy",
+   "In Red and Blue, Scyther is a Safari Zone catch."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 3 (Green), released November 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ],
+  [
+   "Fun fact",
+   "In Gold and Silver, Scyther can become Scizor by trading with a Metal Coat."
+  ]
  ]
 }

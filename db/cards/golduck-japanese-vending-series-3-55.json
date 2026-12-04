@@ -125,5 +125,15 @@
   "Goldin"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Fun fact",
+   "Evolution note for Golduck: Psyduck evolves into Golduck at level 33."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 3 (Green), released November 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ]
+ ]
 }

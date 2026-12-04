@@ -166,5 +166,19 @@
   "Heritage"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Game Boy",
+   "In Red and Blue, Chansey can turn up in the Safari Zone."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 1 (Blue), released March 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ],
+  [
+   "Fun fact",
+   "Chansey becomes Blissey with high friendship in Gold, Silver and Crystal."
+  ]
+ ]
 }

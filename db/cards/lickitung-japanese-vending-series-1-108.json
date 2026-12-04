@@ -74,5 +74,15 @@
   "Heritage"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Fun fact",
+   "Lickitung is #108 in the Pokédex and a Normal-type Pokémon."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 1 (Blue), released March 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ]
+ ]
 }

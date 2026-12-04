@@ -101,5 +101,19 @@
   "Goldin"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Fun fact",
+   "Kakuna evolves from Weedle at level 7 and into Beedrill at level 10."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 1 (Blue), released March 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ],
+  [
+   "Fun fact",
+   "In Japan, Kakuna is called Cocoon."
+  ]
+ ]
 }

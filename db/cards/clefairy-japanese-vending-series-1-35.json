@@ -147,5 +147,19 @@
   "Heritage"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Game Boy",
+   "Clefairy is found in Mt. Moon in Red and Blue, the same cave where the Moon Stone is found."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 1 (Blue), released March 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ],
+  [
+   "Fun fact",
+   "In Red and Blue, Clefairy evolves into Clefable with a Moon Stone."
+  ]
+ ]
 }

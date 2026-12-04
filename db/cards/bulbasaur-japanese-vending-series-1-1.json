@@ -111,5 +111,19 @@
   "Heritage"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Game Boy",
+   "Bulbasaur is Pokédex #001 and one of the three Red and Blue starters from Professor Oak."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 1 (Blue), released March 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ],
+  [
+   "Fun fact",
+   "Bulbasaur evolves into Ivysaur at level 16."
+  ]
+ ]
 }

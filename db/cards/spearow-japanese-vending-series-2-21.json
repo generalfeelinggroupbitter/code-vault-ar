@@ -105,5 +105,19 @@
   "Heritage"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Fun fact",
+   "Spearow evolves into Fearow at level 20."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 2 (Red), released June 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ],
+  [
+   "Fun fact",
+   "In Japan, Spearow is called Onisuzume."
+  ]
+ ]
 }

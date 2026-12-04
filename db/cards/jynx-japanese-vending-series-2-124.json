@@ -113,5 +113,19 @@
   "Goldin"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Game Boy",
+   "In Red and Blue you can get Jynx by trading a Poliwhirl in Cerulean City."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 2 (Red), released June 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ],
+  [
+   "Fun fact",
+   "In Japan, Jynx is called Rougela."
+  ]
+ ]
 }

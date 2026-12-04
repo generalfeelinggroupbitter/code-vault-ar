@@ -293,5 +293,19 @@
   "Goldin"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "story": [
+  [
+   "Game Boy",
+   "In Red and Blue the only Aerodactyl you can get comes from Old Amber, found in the Pewter museum and revived in the Cinnabar Island lab."
+  ],
+  [
+   "Set",
+   "1998 Japanese Vending Series 2 (Red), released June 1998. These glossy cards came on sheets from vending machines in Japan, and the number on each is its Pokédex number."
+  ],
+  [
+   "Fun fact",
+   "Aerodactyl sits at #142 in the Pokédex, one place before Snorlax."
+  ]
+ ]
 }
