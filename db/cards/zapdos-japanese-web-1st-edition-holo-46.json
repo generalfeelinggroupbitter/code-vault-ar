@@ -19,7 +19,9 @@
  "searched": [
   "eBay",
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -58,6 +60,12 @@
    "g": "PSA 10",
    "usd": 1500.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-18",
+   "g": "PSA 10",
+   "usd": 325.0,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2025-08-21",

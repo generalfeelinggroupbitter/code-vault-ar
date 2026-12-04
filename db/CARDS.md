@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1305 cards, 21428 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1305 cards, 21442 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8875,54 +8875,58 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `articuno-japanese-web-1st-edition-holo-45` · checked 2026-12-05 · -
 
 - **PSA 10**: 3 sales, newest 2026-07-17 at $1,867
+- **PSA 9**: 2 sales, newest 2026-11-11 at $1,688
 - **CGC 6.5**: 1 sale, newest 2026-11-16 at $312
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Dark Blastoise #44 Holo
 `dark-blastoise-japanese-web-1st-edition-holo-44` · checked 2026-12-05 · -
 
 - **PSA 10**: 7 sales, newest 2026-12-03 at $3,400
-- **PSA 9**: 2 sales, newest 2026-11-23 at $1,020
+- **PSA 9**: 3 sales, newest 2026-11-23 at $1,020
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $810
 - **CGC Pristine 10**: 1 sale, newest 2026-11-02 at $3,240
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Dark Charizard #42 Holo
 `dark-charizard-japanese-web-1st-edition-holo-42` · checked 2026-12-05 · -
 
-- **PSA 10**: 8 sales, newest 2026-11-26 at $6,610
+- **PSA 10**: 9 sales, newest 2026-11-26 at $6,610
 - **PSA 9**: 3 sales, newest 2026-10-26 at $2,760
 - **PSA 8**: 2 sales, newest 2026-11-28 at $1,725
+- **PSA 7**: 1 sale, newest 2025-12-19 at $590
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Dark Venusaur #41 Holo
 `dark-venusaur-japanese-web-1st-edition-holo-41` · checked 2026-12-05 · -
 
-- **PSA 10**: 9 sales, newest 2026-12-03 at $1,899
+- **PSA 10**: 10 sales, newest 2026-12-03 at $1,899
 - **PSA 9**: 3 sales, newest 2026-08-05 at $1,126
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $348
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Gengar #47 Holo
 `gengar-japanese-web-1st-edition-holo-47` · checked 2026-12-05 · -
 
-- **PSA 10**: 14 sales, newest 2026-12-02 at $27,100
+- **PSA 10**: 15 sales, newest 2026-12-02 at $27,100
 - **PSA 9**: 7 sales, newest 2026-12-01 at $9,101
+- **BGS Pristine 10**: 1 sale, newest 2025-04-17 at $6,562
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Machamp #48 Holo
 `machamp-japanese-web-1st-edition-holo-48` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2026-10-26 at $1,980
 - **PSA 9**: 2 sales, newest 2025-11-01 at $200
+- **PSA 8**: 1 sale, newest 2025-12-18 at $262
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $252
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Moltres #43 Holo
 `moltres-japanese-web-1st-edition-holo-43` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-10-24 at $2,027
+- **PSA 10**: 7 sales, newest 2026-10-24 at $2,027
 - **PSA 9**: 1 sale, newest 2025-09-21 at $188
 - **PSA 8**: 1 sale, newest 2026-11-30 at $372
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Zapdos #46 Holo
 `zapdos-japanese-web-1st-edition-holo-46` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-11-28 at $1,800
+- **PSA 10**: 7 sales, newest 2026-11-28 at $1,800
 - **PSA 7**: 1 sale, newest 2026-11-23 at $264
 
 ## 2001 Pokémon Japanese Web Series Articuno #45 Holo
@@ -8960,19 +8964,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese Web Series Machamp #48 Holo
 `machamp-japanese-web-holo-48` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $2,085
+- **PSA 10**: 7 sales, newest 2026-12-03 at $2,085
 - **PSA 9**: 2 sales, newest 2026-08-07 at $846
 
 ## 2001 Pokémon Japanese Web Series Moltres #43 Holo
 `moltres-japanese-web-holo-43` · checked 2026-12-05 · -
 
-- **PSA 10**: 5 sales, newest 2026-09-09 at $1,359
+- **PSA 10**: 6 sales, newest 2026-09-09 at $1,359
 - **PSA 9**: 2 sales, newest 2026-10-22 at $698
 
 ## 2001 Pokémon Japanese Web Series Zapdos #46 Holo
 `zapdos-japanese-web-holo-46` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-11-24 at $1,609
+- **PSA 10**: 7 sales, newest 2026-11-24 at $1,609
 - **PSA 9**: 2 sales, newest 2026-10-14 at $900
 - **PSA 8**: 1 sale, newest 2026-11-27 at $405
 

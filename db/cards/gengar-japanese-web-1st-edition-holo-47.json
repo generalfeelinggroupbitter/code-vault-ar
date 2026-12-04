@@ -19,7 +19,9 @@
  "searched": [
   "eBay",
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -72,6 +74,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-05-18",
+   "g": "PSA 10",
+   "usd": 16165.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-03-31",
    "g": "PSA 9",
    "usd": 6500.0,
@@ -112,6 +120,12 @@
    "g": "PSA 10",
    "usd": 7500.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-17",
+   "g": "BGS Pristine 10",
+   "usd": 6562.5,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2025-03-10",
