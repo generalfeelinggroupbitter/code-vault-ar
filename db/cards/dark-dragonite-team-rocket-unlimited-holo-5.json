@@ -62,7 +62,7 @@
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
@@ -84,5 +84,47 @@
   "area": "art",
   "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
   "why": "The galaxy (cosmos) foil entered the English TCG with the Team Rocket set."
- }
+ },
+ "pop": [
+  [
+   "PSA 1",
+   216
+  ],
+  [
+   "PSA 2",
+   115
+  ],
+  [
+   "PSA 3",
+   199
+  ],
+  [
+   "PSA 4",
+   486
+  ],
+  [
+   "PSA 5",
+   1279
+  ],
+  [
+   "PSA 6",
+   1989
+  ],
+  [
+   "PSA 7",
+   2369
+  ],
+  [
+   "PSA 8",
+   2627
+  ],
+  [
+   "PSA 9",
+   989
+  ],
+  [
+   "PSA 10",
+   54
+  ]
+ ]
 }
