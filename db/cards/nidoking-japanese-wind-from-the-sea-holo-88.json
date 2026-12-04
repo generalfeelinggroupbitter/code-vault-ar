@@ -111,12 +111,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says Nidoking uses its tail to smash, constrict and then break the prey's bones."
+  ],
+  [
    "Card",
-   "A Crystal type Pokémon is a special type from Japan's e-Card era, so this holo looks like a regular Nidoking but plays by different rules."
+   "A 'Crystal type' card from Japan's e-Card era."
   ],
   [
    "Set",
-   "This is the Unlimited run of Wind from the Sea Nidoking, with no 1st Edition mark but the same special crystal design."
+   "Unlimited Wind from the Sea, no 1st Edition mark."
   ]
  ]
 }

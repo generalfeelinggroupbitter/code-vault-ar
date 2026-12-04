@@ -91,12 +91,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Its Pokédex entry says it runs agilely as if on wings, a Pokémon admired since the past for its beauty."
+  ],
+  [
    "Japan",
-   "In Japan Arcanine is called Windie, a name that sounds like 'wind', which suits a dog that runs like a gust."
+   "Windie sounds like 'wind'."
   ],
   [
    "Set",
-   "Mysterious Mountains is the fifth set in Japan's e-series. This holo has the 1st Edition stamp and the dot-code strip that an e-Reader could scan."
+   "Mysterious Mountains is the fifth set in Japan's e-series. This holo has the 1st Edition stamp and the dot-code strip."
   ]
  ]
 }

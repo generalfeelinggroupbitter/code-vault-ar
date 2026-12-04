@@ -93,12 +93,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says its brain can outperform a supercomputer and its IQ is about 5000."
+  ],
+  [
    "Japan",
-   "Alakazam is called Foodin in Japan (フーディン). Pokédex wording says it remembers everything that has ever happened to it, which sounds exhausting."
+   "Foodin is Alakazam in Japan."
   ],
   [
    "Set",
-   "Japan's Base Expansion Pack kicked off the e-Card era, and PSA files it under Expedition. This 1st Edition print has the dot-code strip for the e-Reader."
+   "Japan's Base Expansion Pack began the e-Card era, and PSA files it under Expedition. The dot-code strip is for an e-Reader."
   ]
  ]
 }
