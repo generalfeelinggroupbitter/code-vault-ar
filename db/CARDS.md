@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1227 cards, 19844 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1227 cards, 19880 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6902,10 +6902,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Poliwrath #062 Holo
 `poliwrath-japanese-neo-discovery-holo-62` · checked 2026-12-04 · -
 
-- **PSA 10**: 18 sales, newest 2026-10-03 at $480
-- **PSA 9**: 7 sales, newest 2026-12-01 at $100
+- **PSA 10**: 22 sales, newest 2026-11-05 at $600
+- **PSA 9**: 14 sales, newest 2026-12-01 at $100
 - **CGC 10**: 1 sale, newest 2026-04-27 at $126
 - **CGC 9.5**: 1 sale, newest 2026-06-24 at $69
+- **CGC 9**: 2 sales, newest 2026-11-22 at $89
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $475
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Scizor #212 Holo
 `scizor-japanese-neo-discovery-holo-212` · checked 2026-12-04 · -
@@ -6966,11 +6968,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Ursaring #217 Holo
 `ursaring-japanese-neo-discovery-holo-217` · checked 2026-12-04 · -
 
-- **PSA 10**: 12 sales, newest 2026-10-06 at $350
-- **PSA 9**: 4 sales, newest 2026-11-24 at $78
+- **PSA 10**: 14 sales, newest 2026-11-29 at $337
+- **PSA 9**: 16 sales, newest 2026-12-01 at $82
+- **PSA 8**: 1 sale, newest 2026-10-29 at $52
 - **PSA 6**: 1 sale, newest 2026-10-18 at $63
-- **CGC 10**: 1 sale, newest 2026-03-02 at $56
-- **CGC 8.5**: 2 sales, newest 2026-09-30 at $52
+- **PSA 1**: 1 sale, newest 2026-11-11 at $55
+- **CGC 10**: 2 sales, newest 2026-11-28 at $200
+- **CGC 9**: 3 sales, newest 2026-11-29 at $77
+- **CGC 8.5**: 3 sales, newest 2026-10-21 at $50
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $720
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Wobbuffet #202 Holo
 `wobbuffet-japanese-neo-discovery-holo-202` · checked 2026-12-04 · -
