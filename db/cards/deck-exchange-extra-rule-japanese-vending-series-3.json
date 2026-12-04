@@ -1,0 +1,49 @@
+{
+ "id": "deck-exchange-extra-rule-japanese-vending-series-3",
+ "name": "1998 Pokémon Japanese Vending Series 3 Deck Exchange (Extra Rule)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "DECK EXCHANGE",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-05-24",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 10",
+   "usd": 203.5,
+   "v": "eBay (auction, 24 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Vending Series 3 (1998), regular finish.",
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
