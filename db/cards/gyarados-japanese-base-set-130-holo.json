@@ -142,12 +142,16 @@
  "why": "set",
  "story": [
   [
+   "Game Boy",
+   "In Red and Blue a salesman on Route 4 sells you a Magikarp, the weakest Pokémon around, which turns into mighty Gyarados at level 20."
+  ],
+  [
    "Japan",
-   "Gyarados is still Gyarados in Japan, but its pre-evolution Magikarp is Koiking, from koi the carp and king. It makes sense for the clumsiest Pokemon to be a king of carp."
+   "Magikarp is Koiking: 'koi' for carp plus 'king'."
   ],
   [
    "Set",
-   "This is from the first Japanese Pokemon set, released in October 1996. The number 130 on the card is the Pokedex number, as early Japanese cards use the Pokedex number rather than a set number."
+   "First Japanese set, October 1996. The 130 is its Pokédex number, as early Japanese cards used."
   ]
  ],
  "foil": {

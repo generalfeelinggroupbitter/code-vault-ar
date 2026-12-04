@@ -67,12 +67,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "The Pokédex calls it the Lighthouse Pokémon, and its tail glows as a beacon for lost travellers."
+  ],
+  [
    "Japan",
-   "In Japan Ampharos is called Denryu (デンリュウ). Mega Ampharos arrived years later in Omega Ruby and Alpha Sapphire, adding the Dragon type to its Electric typing."
+   "Denryu. Mega Ampharos added the Dragon type in Omega Ruby and Alpha Sapphire."
   ],
   [
    "Set",
-   "Base Expansion Pack opened Japan's e-Card series in 2001, introducing the new card layout and the e-Reader dot strip. This is the 1st Edition print, with the Japanese 1st Edition mark."
+   "Base Expansion Pack opened Japan's e-Card series in 2001, with the e-Reader dot strip. This is the 1st Edition print."
   ]
  ]
 }

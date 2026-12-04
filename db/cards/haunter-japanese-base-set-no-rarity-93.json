@@ -250,12 +250,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it can slip through block walls, so it must be from another dimension."
+  ],
+  [
    "Japan",
-   "In Japan Haunter is called Ghost, with Gastly as Ghos and Gengar as Gengar. Ghost: a Ghost-type named Ghost."
+   "Haunter is Ghost; Gastly is Ghos."
   ],
   [
    "Set",
-   "From the first Japanese Base Set print run (October 1996), before rarity symbols were added. Its number, 093, follows the Pokédex order."
+   "First Japanese print run, October 1996, no rarity symbol. 093 follows Pokédex order."
   ]
  ],
  "foil": {

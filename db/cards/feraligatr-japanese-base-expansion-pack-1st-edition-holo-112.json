@@ -79,12 +79,16 @@
  "why": "set",
  "story": [
   [
-   "Japan",
-   "Feraligatr's Japanese name is Ordile. Its line is Waninoko, Alligates, then Ordile, all built around 'wani', the Japanese word for crocodile."
+   "Pokedex",
+   "Gold's Pokédex says Feraligatr opens its huge mouth to intimidate foes, then charges with its thick hind legs."
   ],
   [
-   "Card",
-   "Cards in Japan's Pokémon Card e series carry a dot-code strip that the Game Boy Advance e-Reader could scan. This holo also bears the 1st Edition mark."
+   "Japan",
+   "Waninoko, Alligates, Ordile: all built on 'wani', crocodile."
+  ],
+  [
+   "Set",
+   "Japan's Pokémon Card e dot-code strip. This holo has the 1st Edition mark."
   ]
  ]
 }

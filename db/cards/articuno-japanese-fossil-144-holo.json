@@ -297,12 +297,16 @@
  "why": "set",
  "story": [
   [
+   "Game Boy",
+   "In Red and Blue, Articuno waits at the bottom of the Seafoam Islands, one of the three legendary birds."
+  ],
+  [
    "Japan",
-   "In Japan, Articuno is called Freezer. Yes, the same name as a famous Dragon Ball villain."
+   "Freezer, the same name as a famous Dragon Ball villain."
   ],
   [
    "Set",
-   "Japanese Fossil cards are numbered by Pokédex order rather than set order, which is why Articuno shows as #144 here."
+   "Japanese Fossil cards use Pokédex order, which is why Articuno shows as #144."
   ]
  ]
 }

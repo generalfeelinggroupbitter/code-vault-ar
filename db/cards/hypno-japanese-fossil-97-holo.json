@@ -109,12 +109,6 @@
    "v": "Fanatics Collect (buy now)"
   },
   {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 98.0,
-   "v": "Fanatics Collect (buy now)"
-  },
-  {
    "d": "2026-10-05",
    "g": "BGS Pristine 10",
    "usd": 1836.0,
@@ -191,12 +185,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it uses a mix of PSI moves, like Hypnosis and Confusion, when it locks eyes with an enemy."
+  ],
+  [
    "Japan",
-   "In Japan, Hypno is called Sleeper."
+   "Sleeper is Hypno's Japanese name."
   ],
   [
    "Set",
-   "From the Japanese Fossil set of 1997, titled Mystery of the Fossils. The English version only arrived two years later."
+   "1997 Mystery of the Fossils. The English version arrived two years later."
   ]
  ]
 }

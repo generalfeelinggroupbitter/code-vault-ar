@@ -242,12 +242,16 @@
  "why": "set",
  "story": [
   [
+   "Game Boy",
+   "In Red and Blue, an employee at Silph Co. in Saffron City thanks you for beating Team Rocket by handing you a Lapras."
+  ],
+  [
    "Japan",
-   "In Japan Lapras is Laplace, a name that sounds more like a mathematician than a sea ferry."
+   "In Japan Lapras is Laplace, more mathematician than sea ferry."
   ],
   [
    "Set",
-   "A holo from the 1997 Japanese Fossil set, years before the English version. Lapras keeps its Pokédex number, 131."
+   "1997 Japanese Fossil holo. Its Pokédex number is 131."
   ]
  ]
 }

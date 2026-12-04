@@ -104,12 +104,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it can hardly move and only hardens its shell to protect itself."
+  ],
+  [
    "Japan",
-   "Kakuna's Japanese name is Kokoon, which is simply 'cocoon'. It evolves from Beedle (Weedle) into Spear (Beedrill)."
+   "Kokoon is simply 'cocoon'."
   ],
   [
    "Set",
-   "Vending Series 1 is the Blue set and the first in the line, released in March 1998."
+   "Vending Series 1 (Blue), March 1998."
   ]
  ]
 }
