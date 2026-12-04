@@ -68,7 +68,7 @@
   }
  ],
  "noSales": [],
- "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
+ "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card. Pop: CGC population report (Legendary Collection - English), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Fanatics",
   "Heritage",
@@ -96,5 +96,75 @@
   "area": "reverse",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Legendary_Collection_(TCG)",
   "why": "Legendary Collection reverse holos have a fireworks pattern over the card body, not the art."
- }
+ },
+ "pop": [
+  [
+   "CGC 10",
+   19
+  ],
+  [
+   "CGC 9.5",
+   5
+  ],
+  [
+   "CGC 9",
+   42
+  ],
+  [
+   "CGC 8.5",
+   42
+  ],
+  [
+   "CGC 8",
+   24
+  ],
+  [
+   "CGC 7.5",
+   16
+  ],
+  [
+   "CGC 7",
+   8
+  ],
+  [
+   "CGC 6.5",
+   10
+  ],
+  [
+   "CGC 6",
+   5
+  ],
+  [
+   "CGC 5.5",
+   6
+  ],
+  [
+   "CGC 5",
+   3
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC 4",
+   1
+  ],
+  [
+   "CGC 2.5",
+   1
+  ],
+  [
+   "CGC 1",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Authentic Altered",
+   1
+  ]
+ ]
 }

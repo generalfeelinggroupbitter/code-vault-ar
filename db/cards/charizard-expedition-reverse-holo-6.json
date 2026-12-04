@@ -64,7 +64,7 @@
   }
  ],
  "noSales": [],
- "note": "Reverse holo . The regular card is a different, cheaper card.",
+ "note": "Reverse holo . The regular card is a different, cheaper card. Pop: CGC population report (Expedition - English), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Fanatics",
   "Goldin"
@@ -91,5 +91,87 @@
   "area": "reverse",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Expedition-era reverse holos have a plain refractor holofoil over everything except the art."
- }
+ },
+ "pop": [
+  [
+   "CGC 10",
+   26
+  ],
+  [
+   "CGC 9.5",
+   7
+  ],
+  [
+   "CGC 9",
+   35
+  ],
+  [
+   "CGC 8.5",
+   35
+  ],
+  [
+   "CGC 8",
+   27
+  ],
+  [
+   "CGC 7.5",
+   19
+  ],
+  [
+   "CGC 7",
+   8
+  ],
+  [
+   "CGC 6.5",
+   16
+  ],
+  [
+   "CGC 6",
+   13
+  ],
+  [
+   "CGC 5.5",
+   13
+  ],
+  [
+   "CGC 5",
+   16
+  ],
+  [
+   "CGC 4.5",
+   11
+  ],
+  [
+   "CGC 4",
+   7
+  ],
+  [
+   "CGC 3.5",
+   3
+  ],
+  [
+   "CGC 3",
+   4
+  ],
+  [
+   "CGC 2.5",
+   5
+  ],
+  [
+   "CGC 2",
+   1
+  ],
+  [
+   "CGC 1",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Authentic Altered",
+   1
+  ]
+ ]
 }

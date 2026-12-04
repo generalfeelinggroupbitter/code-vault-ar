@@ -190,7 +190,7 @@
   }
  ],
  "noSales": [],
- "note": "Reverse-holo version; the holo Crystal Charizard is a different, pricier card.",
+ "note": "Reverse-holo version; the holo Crystal Charizard is a different, pricier card. Pop: CGC population report (Skyridge - English), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "eBay (3-year)",
   "Fanatics",
@@ -219,5 +219,87 @@
   "area": "reverse",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Expedition-era reverse holos have a plain refractor holofoil over everything except the art."
- }
+ },
+ "pop": [
+  [
+   "CGC Pristine 10",
+   6
+  ],
+  [
+   "CGC 10",
+   30
+  ],
+  [
+   "CGC 9.5",
+   5
+  ],
+  [
+   "CGC 9",
+   30
+  ],
+  [
+   "CGC 8.5",
+   14
+  ],
+  [
+   "CGC 8",
+   14
+  ],
+  [
+   "CGC 7.5",
+   10
+  ],
+  [
+   "CGC 7",
+   11
+  ],
+  [
+   "CGC 6.5",
+   8
+  ],
+  [
+   "CGC 6",
+   16
+  ],
+  [
+   "CGC 5.5",
+   9
+  ],
+  [
+   "CGC 5",
+   12
+  ],
+  [
+   "CGC 4.5",
+   9
+  ],
+  [
+   "CGC 4",
+   10
+  ],
+  [
+   "CGC 3.5",
+   6
+  ],
+  [
+   "CGC 3",
+   8
+  ],
+  [
+   "CGC 2.5",
+   2
+  ],
+  [
+   "CGC 1",
+   3
+  ],
+  [
+   "CGC Authentic",
+   2
+  ],
+  [
+   "CGC Authentic Altered",
+   10
+  ]
+ ]
 }
