@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1311 cards, 21495 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1311 cards, 21521 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8809,8 +8809,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Lance's Charizard #97 Holo
 `lance-s-charizard-japanese-vs-series-1st-edition-holo-97` · checked 2026-12-05 · -
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $5,000
-- **PSA 9**: 1 sale, newest 2023-10-04 at $781
+- **PSA 10**: 4 sales, newest 2026-11-19 at $5,000
+- **PSA 9**: 6 sales, newest 2025-08-29 at $400
+- **PSA 8**: 2 sales, newest 2024-09-19 at $120
+- **PSA 7**: 3 sales, newest 2026-08-25 at $700
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Gengar #21 Holo
 `morty-s-gengar-japanese-vs-series-1st-edition-holo-21` · checked 2026-12-05 · -
@@ -8820,7 +8822,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Murkrow #25 Holo
 `morty-s-murkrow-japanese-vs-series-1st-edition-holo-25` · checked 2026-12-05 · -
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $960
+- **PSA 10**: 4 sales, newest 2026-11-30 at $960
 - **CGC 10**: 1 sale, newest 2026-11-24 at $450
 - **CGC 9**: 1 sale, newest 2026-11-23 at $216
 
@@ -8875,7 +8877,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Sabrina's Espeon #56 Holo
 `sabrina-s-espeon-japanese-vs-series-1st-edition-holo-56` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2026-09-03 at $1,500
+- **PSA 10**: 14 sales, newest 2026-09-03 at $1,500
+- **PSA 9**: 1 sale, newest 2024-06-18 at $51
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Will's Espeon #76 Holo
 `will-s-espeon-japanese-vs-series-1st-edition-holo-76` · checked 2026-12-05 · -
@@ -8896,6 +8899,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `morty-s-murkrow-japanese-vs-series-holo-25` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2026-07-09 at $900
+- **PSA 6**: 1 sale, newest 2025-10-14 at $50
 
 ## 2001 Pokémon Japanese VS Series Rocket's Entei #95 Holo
 `rocket-s-entei-japanese-vs-series-holo-95` · checked 2026-12-05 · -
