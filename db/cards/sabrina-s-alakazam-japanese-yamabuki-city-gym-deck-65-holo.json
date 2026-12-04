@@ -69,12 +69,16 @@
  "why": "set",
  "story": [
   [
+   "Game Boy",
+   "Sabrina's Saffron Gym in Red and Blue is a maze of warp tiles."
+  ],
+  [
    "Japan",
-   "Saffron City is called Yamabuki City in Japan, so this deck takes its name from Sabrina's hometown."
+   "Saffron City is Yamabuki City."
   ],
   [
    "Set",
-   "From the Yamabuki City Gym Deck, a pre-built deck from 1999 that stars Sabrina's team."
+   "Yamabuki City Gym Deck, a pre-built Sabrina deck from 1999."
   ]
  ]
 }

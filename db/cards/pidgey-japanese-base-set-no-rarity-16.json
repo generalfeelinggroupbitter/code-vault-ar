@@ -100,12 +100,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it flaps in the dirt to stir up sand and scare enemies."
+  ],
+  [
    "Japan",
-   "Pidgey is Poppo in Japan, a name that echoes the cooing of a pigeon. The Pokédex says it flaps in the dirt to stir up sand and scare off enemies."
+   "Poppo echoes the cooing of a pigeon."
   ],
   [
    "Set",
-   "From the first Japanese Base Set print, with no rarity symbol. It is a common Pokémon, so it sits among the less shiny cards in a shiny set."
+   "First Japanese Base Set print, no rarity symbol."
   ]
  ],
  "foil": {

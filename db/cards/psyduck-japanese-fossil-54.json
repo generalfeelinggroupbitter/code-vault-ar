@@ -66,12 +66,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it lulls enemies with a vacant look, then uses psychokinetic powers."
+  ],
+  [
    "Card",
-   "Psyduck's Fossil card has Headache, an attack that stops the opponent from playing Trainer cards. A fitting move for a Pokémon that always has a headache."
+   "Headache stops the opponent from playing Trainer cards."
   ],
   [
    "Set",
-   "Japan's Fossil set arrived long before the English release, so this Psyduck is a very early print."
+   "Japan's Fossil set came before the English release."
   ]
  ]
 }

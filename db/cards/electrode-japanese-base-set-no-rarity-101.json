@@ -82,12 +82,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it stores electric energy under high pressure and often explodes with little provocation."
+  ],
+  [
    "Japan",
-   "Electrode is Marumain in Japan, a name that blends the word for round with mine, as in the explosive kind. Fitting for a ball that blows up."
+   "Marumain: 'round' and 'mine'."
   ],
   [
    "Set",
-   "Japanese cards show height and weight in metres and kilograms instead of feet and pounds. This one is from the very first Japanese Base Set print, with no rarity symbol."
+   "Japanese cards show height and weight in metres and kilograms."
   ]
  ],
  "foil": {

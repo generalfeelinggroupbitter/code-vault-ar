@@ -168,12 +168,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says Magnemite link together and show up when sunspots flare up."
+  ],
+  [
    "Japan",
-   "Magneton is called Rare Coil (レアコイル) in Japan. Magnemite is just Coil, so the trio gets the more exclusive title."
+   "Rare Coil. Magnemite is just Coil."
   ],
   [
    "Set",
-   "Printed in the 1997 Japanese Rocket Gang expansion, where Team Rocket's versions of Pokémon first showed up on cards."
+   "1997 Rocket Gang, where Team Rocket's versions first appeared."
   ]
  ]
 }

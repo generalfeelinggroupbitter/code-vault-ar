@@ -233,12 +233,16 @@
  "why": "set",
  "story": [
   [
-   "Japan",
-   "Clefable is Pixy in Japan. It evolves from Clefairy using a Moon Stone, found in Mt. Moon in Red and Blue."
+   "Pokedex",
+   "Red and Blue's Pokédex says it is a timid fairy that runs and hides the moment it senses people."
+  ],
+  [
+   "Game Boy",
+   "Clefairy evolves with a Moon Stone found in Mt. Moon."
   ],
   [
    "Set",
-   "Leaders' Stadium was the first Japanese Gym set in 1998. Its card number, #36, matches Clefable's Pokédex number."
+   "Leaders' Stadium (1998). #36 is its Pokédex number."
   ]
  ]
 }

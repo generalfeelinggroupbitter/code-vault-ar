@@ -147,12 +147,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says its body is swathed in vines like seaweed, which shake as it walks."
+  ],
+  [
    "Japan",
-   "Tangela is Monjara in Japan, a name that sounds like a tangle of vines."
+   "Monjara."
   ],
   [
    "Set",
-   "From the 1996 first print of the Japanese Base Set, with no rarity symbol. #114 is Tangela's Pokédex number."
+   "1996 Japanese Base Set, no rarity symbol. #114 is its Pokédex number."
   ]
  ],
  "foil": {

@@ -323,16 +323,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says its armor-like hide lets it live in molten lava of 3,600 degrees."
+  ],
+  [
    "Japan",
-   "Rhydon is called Sidon (サイドン) in Japan, a name that sounds suitably like a rhino charging in."
+   "Sidon."
   ],
   [
    "Set",
-   "From Leaders' Stadium (Gym 1), 1998. Japan had Gym Leader Pokémon cards long before the English Gym Heroes set made it overseas, so this is the original idea in its home language."
-  ],
-  [
-   "Evolution",
-   "Years later, Gen 4 added Rhyperior, which Rhydon reaches by trading while holding the Protector item."
+   "Leaders' Stadium (Gym 1), 1998, long before English Gym Heroes."
   ]
  ]
 }
