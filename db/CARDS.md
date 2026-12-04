@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1311 cards, 22044 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1311 cards, 22077 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8900,13 +8900,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Raikou #94 Holo
 `rocket-s-raikou-japanese-vs-series-1st-edition-holo-94` · checked 2026-12-05 · -
 
-- **PSA 10**: 12 sales, newest 2026-12-03 at $1,376
-- **PSA 9**: 14 sales, newest 2026-11-30 at $408
+- **PSA 10**: 21 sales, newest 2026-12-03 at $1,376
+- **PSA 9**: 19 sales, newest 2026-11-30 at $408
 - **PSA 8**: 3 sales, newest 2026-11-02 at $425
 - **PSA 7**: 4 sales, newest 2026-10-13 at $345
 - **PSA 6**: 2 sales, newest 2026-09-24 at $248
 - **PSA 5**: 3 sales, newest 2026-08-12 at $152
 - **PSA 2**: 1 sale, newest 2026-08-15 at $95
+- **CGC 8**: 1 sale, newest 2025-06-09 at $72
+- **CGC 5.5**: 1 sale, newest 2026-10-05 at $156
+- **CGC 7.5**: 1 sale, newest 2026-01-12 at $98
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Suicune #96 Holo
 `rocket-s-suicune-japanese-vs-series-1st-edition-holo-96` · checked 2026-12-05 · -
@@ -8940,12 +8943,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Wobbuffet #93 Holo
 `rocket-s-wobbuffet-japanese-vs-series-1st-edition-holo-93` · checked 2026-12-05 · -
 
-- **PSA 10**: 15 sales, newest 2026-11-16 at $1,590
-- **PSA 9**: 14 sales, newest 2026-10-05 at $600
+- **PSA 10**: 19 sales, newest 2026-11-16 at $1,590
+- **PSA 9**: 19 sales, newest 2026-10-05 at $600
 - **PSA 8**: 2 sales, newest 2026-10-16 at $336
 - **PSA 7**: 3 sales, newest 2026-10-01 at $240
 - **PSA 6**: 1 sale, newest 2026-11-09 at $172
-- **CGC 10**: 1 sale, newest 2025-02-10 at $130
+- **CGC 10**: 5 sales, newest 2026-10-19 at $552
+- **CGC 9**: 2 sales, newest 2025-10-20 at $65
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $240
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Sabrina's Espeon #56 Holo
 `sabrina-s-espeon-japanese-vs-series-1st-edition-holo-56` · checked 2026-12-05 · -
