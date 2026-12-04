@@ -1,0 +1,33 @@
+{
+ "id": "mewtwo-japanese-topsun-blue-back-150",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Mewtwo #150",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MEWTWO",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "Heritage"
+ ],
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2021-07-24",
+   "g": "PSA 10",
+   "usd": 2280.0,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}
