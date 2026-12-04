@@ -31,6 +31,60 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 45600,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 1740,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 8",
+   "usd": 1260,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 9",
+   "usd": 1740,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "CGC 5.5",
+   "usd": 432,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 8",
+   "usd": 720,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "PSA 4",
+   "usd": 433,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "PSA 9",
+   "usd": 1290,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-10-13",
+   "g": "CGC 8",
+   "usd": 660,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2025-07-23",
    "g": "PSA 7",
    "usd": 390,
@@ -49,10 +103,70 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-03-10",
+   "g": "PSA 9",
+   "usd": 1020,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-08-30",
+   "g": "PSA 8",
+   "usd": 360,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2024-07-23",
+   "g": "BGS Pristine 10",
+   "usd": 5880,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-07-01",
+   "g": "PSA 8",
+   "usd": 360,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2024-06-16",
    "g": "PSA 10",
    "usd": 4507,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-04-29",
+   "g": "PSA 9",
+   "usd": 588,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-04-08",
+   "g": "PSA 2",
+   "usd": 186,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-04-08",
+   "g": "CGC 8",
+   "usd": 324,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-12-25",
+   "g": "BGS Pristine 10",
+   "usd": 8700,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-12-18",
+   "g": "PSA 8",
+   "usd": 372,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-12-11",
+   "g": "CGC 7.5",
+   "usd": 204,
+   "v": "Fanatics (auction)"
   }
  ]
 }
