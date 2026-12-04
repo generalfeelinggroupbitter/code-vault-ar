@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1244 cards, 20387 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1244 cards, 20412 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7094,8 +7094,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Kingdra #230 Holo
 `kingdra-japanese-neo-revelation-holo-230` · checked 2026-12-05 · -
 
-- **PSA 10**: 4 sales, newest 2026-07-27 at $480
-- **PSA 9**: 5 sales, newest 2026-10-31 at $130
+- **PSA 10**: 16 sales, newest 2026-09-08 at $520
+- **PSA 9**: 18 sales, newest 2026-11-22 at $150
 - **CGC 10**: 4 sales, newest 2026-12-02 at $153
 - **CGC 9.5**: 1 sale, newest 2025-06-09 at $59
 - **CGC 9**: 1 sale, newest 2026-07-06 at $70
