@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-906 cards, 12249 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+907 cards, 12325 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6652,7 +6652,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2002 Pokémon Aquapolis Holo Arcanine #H2/H32
 `arcanine-aquapolis-holo-h2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)
-> ⚠️ PSA 9 sale of $10,000 on 2026-10-02 is far from the usual $2,453 (left out of the price)
 
 - **PSA 10**: 10 sales, newest 2026-11-29 at $30,500
 - **PSA 9**: 13 sales, newest 2026-11-30 at $2,340
@@ -8360,6 +8359,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 4 sales, newest 2026-11-22 at $10,100
 - **PSA 1**: 14 sales, newest 2026-11-29 at $8,475
 - **PSA 1.5**: 2 sales, newest 2026-11-29 at $12,000
+
+## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
+`alakazam-crystal-guardians-gold-star-99` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year)
+
+- **PSA 10**: 10 sales, newest 2026-11-30 at $106,003
+- **PSA 9**: 24 sales, newest 2026-11-23 at $8,400
+- **PSA 8**: 11 sales, newest 2026-12-01 at $4,700
+- **PSA 7**: 4 sales, newest 2026-11-16 at $4,440
+- **PSA 6**: 5 sales, newest 2026-12-02 at $2,480
+- **PSA 5**: 4 sales, newest 2026-12-01 at $3,125
+- **CGC 10**: 2 sales, newest 2026-11-30 at $8,540
+- **CGC 9**: 1 sale, newest 2026-11-11 at $5,600
+- **BGS 9.5**: 4 sales, newest 2026-11-09 at $10,800
+- **BGS 9**: 3 sales, newest 2026-11-19 at $5,600
+- **BGS 8.5**: 2 sales, newest 2026-10-26 at $4,320
+- **Raw**: 1 sale, newest 2026-12-01 at $1,019
+- **CGC 3**: 1 sale, newest 2026-11-02 at $1,770
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $4,801
+- **PSA 1.5**: 1 sale, newest 2026-11-30 at $920
+- **PSA 8.5**: 2 sales, newest 2026-11-08 at $7,901
 
 ## 2006 Pokémon EX Dragon Frontiers Charizard Gold Star #100/101
 `charizard-dragon-frontiers-gold-star-100` · checked 2026-12-03 · eBay (3-year)
