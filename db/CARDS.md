@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1244 cards, 20412 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1244 cards, 20435 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7021,7 +7021,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-15 at $579
 - **PSA 9**: 5 sales, newest 2026-11-17 at $113
 - **PSA 8**: 1 sale, newest 2026-10-03 at $58
-- **CGC 10**: 3 sales, newest 2026-05-04 at $162
+- **CGC 10**: 4 sales, newest 2026-05-17 at $250
 - **CGC 9.5**: 1 sale, newest 2026-11-04 at $115
 - **CGC 9**: 4 sales, newest 2026-11-30 at $51
 - **CGC 8.5**: 1 sale, newest 2026-10-26 at $65
@@ -7034,7 +7034,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-02 at $99
 - **PSA 8**: 2 sales, newest 2026-10-21 at $51
 - **CGC 10**: 3 sales, newest 2026-05-04 at $110
-- **CGC 9**: 3 sales, newest 2026-11-29 at $73
+- **CGC 9**: 4 sales, newest 2026-11-29 at $73
 - **CGC 8.5**: 1 sale, newest 2026-11-18 at $54
 - **CGC Pristine 10**: 1 sale, newest 2026-03-18 at $160
 
@@ -7054,11 +7054,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-09-27 at $800
 - **PSA 9**: 9 sales, newest 2026-11-01 at $233
 - **PSA 8**: 8 sales, newest 2026-12-03 at $140
-- **CGC 10**: 1 sale, newest 2026-05-04 at $360
+- **CGC 10**: 2 sales, newest 2026-07-25 at $500
 - **CGC 9.5**: 1 sale, newest 2026-05-04 at $138
-- **CGC 9**: 3 sales, newest 2026-07-27 at $108
+- **CGC 9**: 4 sales, newest 2026-07-27 at $108
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $67
 - **CGC 8**: 1 sale, newest 2026-12-02 at $70
+- **CGC 5**: 1 sale, newest 2026-09-21 at $76
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Ho-Oh #250 Holo
 `ho-oh-japanese-neo-revelation-holo-250` · checked 2026-12-05 · -
@@ -7076,8 +7077,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `houndoom-japanese-neo-revelation-holo-229` · checked 2026-12-05 · -
 
 - **PSA 10**: 7 sales, newest 2026-11-09 at $1,500
-- **PSA 9**: 16 sales, newest 2026-12-03 at $340
+- **PSA 9**: 17 sales, newest 2026-12-03 at $340
 - **PSA 8**: 8 sales, newest 2026-10-09 at $280
+- **CGC 9**: 1 sale, newest 2026-04-22 at $126
 - **CGC 8**: 1 sale, newest 2021-03-25 at $65
 - **BGS 9**: 1 sale, newest 2026-12-02 at $189
 
@@ -7098,7 +7100,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 18 sales, newest 2026-11-22 at $150
 - **CGC 10**: 4 sales, newest 2026-12-02 at $153
 - **CGC 9.5**: 1 sale, newest 2025-06-09 at $59
-- **CGC 9**: 1 sale, newest 2026-07-06 at $70
+- **CGC 9**: 2 sales, newest 2026-08-31 at $75
 - **CGC 8.5**: 1 sale, newest 2026-06-29 at $54
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Magneton #82 Holo
@@ -7107,7 +7109,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-02 at $290
 - **PSA 9**: 7 sales, newest 2026-10-13 at $90
 - **CGC 10**: 1 sale, newest 2026-06-01 at $106
-- **CGC Pristine 10**: 1 sale, newest 2026-10-26 at $228
+- **CGC 9**: 1 sale, newest 2025-05-11 at $60
+- **CGC Pristine 10**: 2 sales, newest 2026-10-26 at $228
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Misdreavus #200 Holo
 `misdreavus-japanese-neo-revelation-holo-200` · checked 2026-12-05 · -
@@ -7125,7 +7128,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-29 at $355
 - **PSA 9**: 4 sales, newest 2026-11-15 at $54
 - **PSA 8**: 2 sales, newest 2026-11-24 at $75
-- **CGC 10**: 2 sales, newest 2026-10-11 at $120
+- **CGC 10**: 3 sales, newest 2026-10-11 at $120
+- **CGC 9.5**: 2 sales, newest 2026-06-18 at $85
 - **CGC 9**: 1 sale, newest 2026-07-06 at $59
 - **CGC 8.5**: 1 sale, newest 2026-10-14 at $55
 - **CGC 8**: 2 sales, newest 2026-06-29 at $50
@@ -7138,7 +7142,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 9 sales, newest 2026-12-02 at $86
 - **CGC 10**: 1 sale, newest 2026-06-01 at $210
 - **CGC 9.5**: 1 sale, newest 2026-07-06 at $138
-- **CGC 8.5**: 1 sale, newest 2026-09-24 at $100
+- **CGC 8.5**: 3 sales, newest 2026-09-24 at $100
 - **CGC 8**: 1 sale, newest 2026-11-09 at $74
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Gyarados #130 Holo
@@ -7153,13 +7157,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-07-27 at $1,590
 - **PSA 3**: 3 sales, newest 2026-11-17 at $1,125
 - **PSA 1**: 1 sale, newest 2026-11-01 at $2,025
-- **CGC 10**: 1 sale, newest 2025-10-20 at $3,480
+- **CGC 10**: 2 sales, newest 2025-10-20 at $3,480
 - **CGC 8.5**: 2 sales, newest 2026-01-05 at $1,700
-- **CGC 8**: 1 sale, newest 2026-11-08 at $4,100
+- **CGC 8**: 2 sales, newest 2026-11-08 at $4,100
 - **BGS 9.5**: 3 sales, newest 2026-10-26 at $17,400
 - **BGS 9**: 1 sale, newest 2026-11-06 at $10,136
 - **BGS 8.5**: 1 sale, newest 2026-03-05 at $2,700
 - **BGS 8**: 1 sale, newest 2026-11-11 at $3,500
+- **CGC 6**: 1 sale, newest 2025-01-06 at $600
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Magikarp #129 Holo
 `shining-magikarp-japanese-neo-revelation-holo-129` · checked 2026-12-05 · -
@@ -7187,7 +7192,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-11-23 at $357
 - **PSA 9**: 4 sales, newest 2026-11-15 at $122
 - **PSA 8**: 1 sale, newest 2026-08-23 at $60
-- **CGC 10**: 6 sales, newest 2026-07-06 at $174
+- **CGC 10**: 8 sales, newest 2026-07-06 at $174
+- **CGC 9.5**: 1 sale, newest 2026-05-07 at $95
 - **CGC 9**: 4 sales, newest 2026-11-29 at $73
 - **CGC 8.5**: 3 sales, newest 2026-11-29 at $50
 - **CGC 8**: 2 sales, newest 2026-11-29 at $52
@@ -7200,6 +7206,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-08-16 at $1,450
 - **PSA 9**: 24 sales, newest 2026-12-02 at $223
 - **PSA 8**: 5 sales, newest 2026-09-06 at $135
+- **CGC 9**: 2 sales, newest 2024-10-01 at $65
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $200
 
 ## 2000 Pokémon Neo Genesis 1st Edition Ampharos #1/111 Holo

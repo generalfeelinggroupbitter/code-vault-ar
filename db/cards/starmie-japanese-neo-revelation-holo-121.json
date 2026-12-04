@@ -183,6 +183,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-05-07",
+   "g": "CGC 9.5",
+   "usd": 95,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-05-04",
    "g": "CGC 10",
    "usd": 112.8,
@@ -211,6 +217,18 @@
    "g": "CGC 10",
    "usd": 186,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-08",
+   "g": "CGC 10",
+   "usd": 320,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "CGC 10",
+   "usd": 114.5,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-02-28",
