@@ -965,7 +965,7 @@ const PATTERNS = [
   { key: "sparkle",       name: "Shiny sparkle",             group: 2, hint: "sheen with bright twinkling star sparkles (shiny cards)" },
   { key: "disco",         name: "Disco holo (test print)",   group: 3, hint: "a mosaic of small round dots in a grid, like sequins or a disco ball (Disco holo test prints)" },
   { key: "spectratech",   name: "UV Spectratech (test print)", group: 3, hint: "crinkled, hammered-metal micro texture with ONE broad, vivid rainbow sweeping across the whole art box (green-yellow-orange-red), deep blue/violet at steep angles; very glossy (UV Coated Spectratech test prints)" },
-  { key: "confetti",      name: "Neo confetti starlight",    group: 0, hint: "Neo Genesis, Neo Discovery, Neo Revelation, Neo Destiny holo rares (2000-2002): scattered multicoloured specks and small flower/plus-shaped sparkles like confetti over a dark foil" },
+  { key: "confetti",      name: "Neo confetti starlight",    group: 0, hint: "Rare variant, not the Neo default (Neo Genesis to Neo Destiny holo rares use cosmos): scattered multicoloured specks and small flower/plus-shaped sparkles like confetti over a dark foil" },
   { key: "tinsel",        name: "Tinsel",                    group: 1, hint: "fine horizontal stripes across the art (Black & White to Legendary Treasures holo rares)" },
   { key: "sheen",         name: "Sheen",                     group: 1, hint: "smooth diagonal bands of light, no texture (XY era holo rares)" },
   { key: "water_web",     name: "Water web",                 group: 1, hint: "wavy rippling lines like light through water (Sun & Moon to Cosmic Eclipse holo rares)" },
@@ -1875,7 +1875,7 @@ async function claudeFoilMap(slab, side) {
 const VERIFY_PROMPT = (labelText) => `You are a Pokémon TCG foil expert. This is a sharp close-up of the art window of a holo card${labelText ? " (grading label: " + labelText + ")" : ""}.
 Look ONLY at the foil texture in the background behind the Pokémon. First describe it in one sentence (shapes, size, how dense, colours). Then pick the one foil key that matches:
 ${PATTERNS.map((p) => "- " + p.key + ": " + p.hint).join("\n")}
-Use the set/era as strong evidence: Base/Jungle/Fossil "classic" (starlight); Base Set 2 through Call of Legends "cosmos" (Neo sets "confetti"); Black & White "tinsel"; XY "sheen"; Sun & Moon "water_web"; Sword & Shield "line"; Scarlet & Violet "mirage". Test prints and promos are often special, so trust the texture.
+Use the set/era as strong evidence: Base/Jungle/Fossil "classic" (starlight); Base Set 2 through Call of Legends "cosmos" (Neo sets too; Japanese Base/Jungle/Fossil also "cosmos"); Black & White "tinsel"; XY "sheen"; Sun & Moon "water_web"; Sword & Shield "line"; Scarlet & Violet "mirage". Test prints and promos are often special, so trust the texture.
 Reply with JSON only: {"texture":"one sentence","foil":"key","confidence":"high|medium|low"}`;
 async function verifyFoil(img, rect, labelText) {
   if (!ai || !aiImages) return -1;
@@ -3046,8 +3046,9 @@ function foilFromSet(lines) {
   if (!/holo|foil/.test(t) && !/\b(star|rare)\b/.test(t)) { /* label may omit "holo" on holo rares */ }
   // one standard holo-rare foil per era (Bulbapedia "Holofoil", collector guides)
   const ERA = [
-    [/\bneo\b/, "confetti"],
-    [/base set 2|base 2|team rocket|gym heroes|gym challenge|legendary collection|expedition|aquapolis|skyridge|southern islands|\bex\b|ruby|sapphire|firered|leafgreen|deoxys|emerald|unseen forces|delta species|legend maker|holon phantoms|crystal guardians|dragon frontiers|power keepers|diamond|pearl|mysterious treasures|secret wonders|great encounters|majestic dawn|legends awakened|stormfront|platinum|rising rivals|supreme victors|arceus|heartgold|soulsilver|unleashed|undaunted|triumphant|call of legends/, "cosmos"],
+    [/(?=.*\bshining\b)(?=.*\bneo\b)/, "sparkle"],   // Neo Shining Pokemon: reflective foil on the Pokemon itself (database rule)
+    [/(?=.*(japanese|\bjp\b|\bjpn\b|pocket monsters|no rarity|vending|rocket gang|expansion pack))(?=.*(base set|jungle|fossil|vending|rocket gang|expansion pack|pocket monsters))/, "cosmos"],   // Japanese cards used the cosmos foil from their first set (database rule)
+    [/base set 2|base 2|\bneo\b|team rocket|gym heroes|gym challenge|legendary collection|expedition|aquapolis|skyridge|southern islands|\bex\b|ruby|sapphire|firered|leafgreen|deoxys|emerald|unseen forces|delta species|legend maker|holon phantoms|crystal guardians|dragon frontiers|power keepers|diamond|pearl|mysterious treasures|secret wonders|great encounters|majestic dawn|legends awakened|stormfront|platinum|rising rivals|supreme victors|arceus|heartgold|soulsilver|unleashed|undaunted|triumphant|call of legends/, "cosmos"],
     [/base set|jungle|fossil/, "classic"],
     [/black (&|and) white|emerging powers|noble victories|next destinies|dark explorers|dragons exalted|boundaries crossed|plasma storm|plasma freeze|plasma blast|legendary treasures/, "tinsel"],
     [/\bxy\b|flashfire|furious fists|phantom forces|primal clash|roaring skies|ancient origins|breakthrough|breakpoint|fates collide|steam siege|evolutions|generations/, "sheen"],
