@@ -18,10 +18,35 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "asOf": "2026-12-04",
  "sales": [
+  {
+   "d": "2026-07-06",
+   "g": "CGC 9",
+   "usd": 58.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "CGC 8",
+   "usd": 50.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "CGC 8",
+   "usd": 51.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "CGC 10",
+   "usd": 126,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2026-02-05",
    "g": "PSA 10",
