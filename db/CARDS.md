@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 17981 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18091 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4854,13 +4854,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-09 at $16
 
 ## 1999 Pokémon Fossil 1st Edition Articuno #2/62 Holo
-`articuno-fossil-1st-edition-holo-2` · checked 2026-12-03 · Alt, Fanatics
+`articuno-fossil-1st-edition-holo-2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $780
-- **PSA 8**: 3 sales, newest 2026-11-23 at $300
-- **PSA 7**: 2 sales, newest 2026-12-01 at $165
-- **PSA 6**: 1 sale, newest 2026-11-23 at $180
+- **PSA 10**: 3 sales, newest 2026-08-18 at $11,500
+- **PSA 9**: 28 sales, newest 2026-11-30 at $780
+- **PSA 8**: 36 sales, newest 2026-11-23 at $300
+- **PSA 7**: 25 sales, newest 2026-12-01 at $165
+- **PSA 6**: 11 sales, newest 2026-11-26 at $250
+- **PSA 5**: 7 sales, newest 2026-11-16 at $140
+- **PSA 4**: 5 sales, newest 2026-06-16 at $93
+- **PSA 2**: 1 sale, newest 2024-12-17 at $40
 - **CGC 9**: 2 sales, newest 2026-11-18 at $325
+- **PSA 8.5**: 2 sales, newest 2026-09-06 at $420
 
 ## 1999 Pokémon Fossil 1st Edition Ditto #3/62 Holo
 `ditto-fossil-1st-edition-holo-3` · checked 2026-12-03 · Alt, Fanatics
