@@ -439,6 +439,14 @@ html.direct .start { visibility: hidden; }
 html.direct body { background: #000; }
 html.direct .directload { display: grid; }
 .directload { display: none; position: fixed; inset: 0; place-items: center; color: rgba(255,255,255,.7); font: 700 14px Poppins, sans-serif; z-index: 1; pointer-events: none; }
+.directload .dl { display: grid; justify-items: center; gap: 18px; }
+.directload .dl b { font: 900 56px/1 Poppins, sans-serif; letter-spacing: -.05em; color: #e80012; }
+.directload .dlspin { width: 26px; height: 26px; border-radius: 50%; border: 3px solid rgba(128,128,128,.3); border-top-color: #e80012; animation: dlspin .8s linear infinite; }
+@keyframes dlspin { to { transform: rotate(360deg); } }
+html.direct.dlight, html.direct.dlight body { background: #fff; }
+html.direct.dlight .top .brand { visibility: hidden; }
+html.direct.dlight:has(#directLoad) #cam, html.direct.dlight:has(#directLoad) #dots, html.direct.dlight:has(#directLoad) #gl, html.direct.dlight:has(#directLoad) .top { visibility: hidden; }   /* vault and add open on a white page, like the case: no black flash */
+html.direct.dlight .directload { color: #6d7178; }
 
 /* the vault: My Vault and Scans only (the grail slabs are still there to hold when your vault is empty) */
 #vtGrail { display: none !important; }
@@ -583,7 +591,7 @@ input, textarea, select { font-size: 16px !important; }
 <div class="toast" id="toast" hidden></div>
 <div class="chk" id="chk" hidden role="status" aria-live="polite"><span class="d"></span><span id="chkT"></span></div>
 
-<div class="directload" id="directLoad">Opening camera…</div>
+<div class="directload" id="directLoad"><div class="dl"><b>code</b><i class="dlspin"></i><span id="dlTxt">Opening camera…</span></div></div>
 <script>(function () {   /* if the camera page hasn't started after a few seconds (iPhone Low Power Mode, a slow connection, a hiccup), show a big button: one tap starts it */
   var errs = []; addEventListener("error", function (e) { errs.push(String(e.message || "")); }); addEventListener("unhandledrejection", function (e) { errs.push(String(e.reason && (e.reason.message || e.reason))); });
   setTimeout(function () {
@@ -598,7 +606,7 @@ input, textarea, select { font-size: 16px !important; }
     d.append(w);
   }, 5000);
 })();</script>
-<script>(function(){var m=/[?&]go=(\w+)/.exec(location.search),g=m&&m[1];if(g==="vault"||g==="add")document.getElementById("directLoad").textContent=g==="vault"?"Opening your vault…":"Opening…";})();</script>
+<script>(function(){var m=/[?&]go=(\w+)/.exec(location.search),g=m&&m[1];if(g==="vault"||g==="add")document.getElementById("dlTxt").textContent=g==="vault"?"Opening your vault…":"Opening…";document.documentElement.classList.add("dlight");})();</script>
 <div class="start" id="start">
   <div class="grid" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
   <div class="box">
