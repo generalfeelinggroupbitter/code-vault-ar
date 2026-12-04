@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18553 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1169 cards, 18569 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3923,7 +3923,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Sandslash #28
 `sandslash-japanese-vending-series-3-28` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
 
-- **PSA 10**: 1 sale, newest 2026-10-19 at $492
+- **PSA 10**: 2 sales, newest 2026-12-03 at $575
 - **PSA 8**: 1 sale, newest 2026-10-30 at $80
 - **CGC 10**: 1 sale, newest 2026-10-19 at $108
 - **CGC 9**: 2 sales, newest 2026-10-26 at $31
@@ -3944,6 +3944,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-19 at $100
 - **CGC 9**: 2 sales, newest 2026-11-05 at $55
 - **CGC 4**: 1 sale, newest 2026-10-22 at $13
+
+## 1998 Pokémon Japanese Vending Series 3 Bill's PC
+`bills-pc-japanese-vending-series-3` · checked 2026-12-04 · Heritage
+
+- **PSA 10**: 1 sale, newest 2026-09-03 at $1,500
 
 ## 1998 Pokémon Japanese Vending Series 3 Cubone #104
 `cubone-japanese-vending-series-3-104` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Goldin
@@ -4001,10 +4006,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-09 at $22
 - **CGC 7.5**: 2 sales, newest 2026-11-09 at $19
 
+## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s Corner
+`imakunis-corner-japanese-vending-series-3` · checked 2026-12-04 · Alt
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $640
+
+## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s PC
+`imakunis-pc-japanese-vending-series-3` · checked 2026-12-04 · Alt
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $481
+
 ## 1998 Pokémon Japanese Vending Series 3 Kadabra #064
 `kadabra-japanese-vending-series-3-64` · checked 2026-12-04 · Alt, Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $830
+- **PSA 10**: 3 sales, newest 2026-12-03 at $660
 - **PSA 9**: 4 sales, newest 2026-12-03 at $180
 - **CGC 9**: 2 sales, newest 2026-11-20 at $80
 
@@ -5591,20 +5606,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Vending Masaki Promo Alakazam #65 Holo
 `alakazam-japanese-vending-masaki-promo-65-holo` · checked 2026-12-04 · Alt
 
-- **PSA 9**: 3 sales, newest 2026-11-26 at $7,890
+- **PSA 9**: 4 sales, newest 2026-11-26 at $7,890
 - **PSA 8**: 3 sales, newest 2026-11-28 at $2,492
-- **PSA 7**: 1 sale, newest 2026-11-22 at $1,892
+- **PSA 7**: 2 sales, newest 2026-11-22 at $1,892
 - **PSA 6**: 2 sales, newest 2026-11-22 at $1,525
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Gengar #94 Holo
 `gengar-japanese-vending-masaki-promo-94-holo` · checked 2026-12-04 · Alt
 
-- **PSA 9**: 1 sale, newest 2026-11-26 at $23,926
-- **PSA 8**: 2 sales, newest 2026-11-29 at $12,600
-- **PSA 7**: 1 sale, newest 2026-11-29 at $7,442
-- **PSA 5**: 2 sales, newest 2026-11-29 at $4,800
+- **PSA 10**: 1 sale, newest 2026-06-27 at $168,750
+- **PSA 9**: 3 sales, newest 2026-11-26 at $23,926
+- **PSA 8**: 2 sales, newest 2026-11-30 at $12,600
+- **PSA 7**: 4 sales, newest 2026-11-29 at $7,442
+- **PSA 5**: 3 sales, newest 2026-11-29 at $4,800
 - **PSA 4**: 1 sale, newest 2026-11-29 at $4,680
 - **PSA 1**: 1 sale, newest 2026-11-28 at $3,851
+- **CGC 8.5**: 1 sale, newest 2026-09-03 at $7,812
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Golem #76 Holo
 `golem-japanese-vending-masaki-promo-76-holo` · checked 2026-12-04 · Alt
@@ -5616,6 +5633,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Vending Masaki Promo Omastar #139 Holo
 `omastar-japanese-vending-masaki-promo-139-holo` · checked 2026-12-04 · Alt
 
+- **PSA 10**: 1 sale, newest 2021-07-25 at $1,320
 - **PSA 9**: 1 sale, newest 2026-11-22 at $3,840
 - **PSA 5**: 3 sales, newest 2026-11-28 at $710
 - **PSA 1**: 1 sale, newest 2026-11-29 at $480
