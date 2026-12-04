@@ -85,5 +85,23 @@
    "usd": 200.0,
    "v": "eBay (fixed price)"
   }
+ ],
+ "story": [
+  [
+   "Origin",
+   "This Zapdos comes from an ANA airline promo. In 1999 ANA passengers could swap two domestic boarding pass stubs for a two-card set with Zapdos and Moltres, art by Toshinao Aoki."
+  ],
+  [
+   "Event",
+   "Bulbapedia says the Web version uses the same artwork as the English Wizards promo, given out early in the run of Pokémon: The Power of One in cinemas. Early prints wrongly credited Aoki; later ones credit Naoyo Kimura."
+  ],
+  [
+   "Edition",
+   "This is the Unlimited print. Web came in both 1st Edition and Unlimited, in Japanese only."
+  ],
+  [
+   "Set",
+   "Pokémon Web came out in Japan on 20 October 2001: 48 cards, the only main expansion of its era, mostly reprints of Expansion Pack, Jungle, Fossil and Rocket Gang cards updated for new rules. It was also the first set with Supporter cards."
+  ]
  ]
 }
