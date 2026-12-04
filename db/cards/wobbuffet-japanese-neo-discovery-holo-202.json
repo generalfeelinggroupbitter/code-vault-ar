@@ -24,7 +24,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "sales": [
   {
    "d": "2026-11-29",
@@ -291,6 +291,52 @@
   [
    "Pokemon",
    "Illustrated by Hironobu Yoshida. The card's Pokédex text says Wobbuffet is never first to attack, and its Counter works even if it is Knocked Out."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   381
+  ],
+  [
+   "PSA 9",
+   893
+  ],
+  [
+   "PSA 8",
+   324
+  ],
+  [
+   "PSA 7",
+   111
+  ],
+  [
+   "PSA 6",
+   67
+  ],
+  [
+   "PSA 5",
+   35
+  ],
+  [
+   "PSA 4",
+   17
+  ],
+  [
+   "PSA 3",
+   7
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   9
+  ],
+  [
+   "PSA Authentic",
+   1
   ]
  ]
 }

@@ -24,7 +24,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "sales": [
   {
    "d": "2026-12-01",
@@ -285,6 +285,40 @@
   [
    "Artist",
    "Illustrated by Shin-ichi Yoshida. Its Submission attack is the Japanese じごくぐるま and does 20 damage back to Poliwrath itself."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   243
+  ],
+  [
+   "PSA 9",
+   463
+  ],
+  [
+   "PSA 8",
+   155
+  ],
+  [
+   "PSA 7",
+   59
+  ],
+  [
+   "PSA 6",
+   30
+  ],
+  [
+   "PSA 5",
+   18
+  ],
+  [
+   "PSA 4",
+   11
+  ],
+  [
+   "PSA 3",
+   4
   ]
  ]
 }

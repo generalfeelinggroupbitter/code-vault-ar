@@ -16,7 +16,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "id": "politoed-japanese-neo-discovery-holo-186",
  "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Politoed #186 Holo",
  "match": [
@@ -165,6 +165,44 @@
   [
    "Artist",
    "Illustrated by Tomokazu Komiya. Frog Song also stops working while Politoed is Asleep, Confused, or Paralyzed."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   257
+  ],
+  [
+   "PSA 9",
+   547
+  ],
+  [
+   "PSA 8",
+   212
+  ],
+  [
+   "PSA 7",
+   70
+  ],
+  [
+   "PSA 6",
+   58
+  ],
+  [
+   "PSA 5",
+   25
+  ],
+  [
+   "PSA 4",
+   9
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 1",
+   2
   ]
  ]
 }

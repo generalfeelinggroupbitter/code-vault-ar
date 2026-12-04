@@ -128,7 +128,7 @@
    "v": "Goldin (auction, with premium)"
   }
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "story": [
   [
    "Origin",
@@ -141,6 +141,44 @@
   [
    "Artist",
    "Credited to CR CG gangs. Its Pokémon Power is called アンガー (Anger), and only one [Anger] counts per attack if you have several Unown [A]."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   216
+  ],
+  [
+   "PSA 9",
+   367
+  ],
+  [
+   "PSA 8",
+   121
+  ],
+  [
+   "PSA 7",
+   48
+  ],
+  [
+   "PSA 6",
+   34
+  ],
+  [
+   "PSA 5",
+   21
+  ],
+  [
+   "PSA 4",
+   8
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   2
   ]
  ]
 }

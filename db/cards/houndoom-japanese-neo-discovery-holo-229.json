@@ -16,7 +16,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "id": "houndoom-japanese-neo-discovery-holo-229",
  "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndoom #229 Holo",
  "match": [
@@ -363,6 +363,48 @@
   [
    "Artist",
    "Illustrated by Shin-ichi Yoshida. Flamethrower does nothing unless you discard a Fire Energy, so it rewards bold players."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   518
+  ],
+  [
+   "PSA 9",
+   1288
+  ],
+  [
+   "PSA 8",
+   603
+  ],
+  [
+   "PSA 7",
+   214
+  ],
+  [
+   "PSA 6",
+   159
+  ],
+  [
+   "PSA 5",
+   81
+  ],
+  [
+   "PSA 4",
+   19
+  ],
+  [
+   "PSA 3",
+   14
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   11
   ]
  ]
 }

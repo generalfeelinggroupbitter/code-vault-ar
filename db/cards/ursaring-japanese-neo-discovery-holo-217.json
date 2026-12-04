@@ -24,7 +24,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "sales": [
   {
    "d": "2026-12-01",
@@ -291,6 +291,48 @@
   [
    "Artist",
    "Illustrated by Naoyo Kimura. Double Lariat costs four Colorless Energy and does 40 damage per heads on two coins."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   391
+  ],
+  [
+   "PSA 9",
+   715
+  ],
+  [
+   "PSA 8",
+   300
+  ],
+  [
+   "PSA 7",
+   88
+  ],
+  [
+   "PSA 6",
+   57
+  ],
+  [
+   "PSA 5",
+   35
+  ],
+  [
+   "PSA 4",
+   11
+  ],
+  [
+   "PSA 3",
+   6
+  ],
+  [
+   "PSA 2",
+   5
+  ],
+  [
+   "PSA 1",
+   5
   ]
  ]
 }
