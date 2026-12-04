@@ -71,12 +71,16 @@
  ],
  "story": [
   [
+   "Pokedex",
+   "Pokédex entries claim it can run over 6,000 miles in a single day and night."
+  ],
+  [
    "Card",
-   "In the original Base Set, Arcanine's Take Down hits for 80 but costs it 30 damage in recoil. Heroic, but hard on the fur."
+   "In Base Set, Take Down hits for 80 but costs it 30 damage in recoil."
   ],
   [
    "Set",
-   "Legendary Collection (2002) was the first English set to print reverse holos, and it gathered cards from Base, Jungle, Fossil and Team Rocket."
+   "Legendary Collection (2002) gathered cards from Base, Jungle, Fossil and Team Rocket in reverse holo."
   ]
  ],
  "foil": {

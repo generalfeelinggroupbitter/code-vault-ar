@@ -227,12 +227,16 @@
  "why": "set",
  "story": [
   [
+   "Game Boy",
+   "Growlithe only evolves with a Fire Stone, so it never learns another level-up move on the way to Arcanine."
+  ],
+  [
    "Japan",
-   "Growlithe is Gardie in Japan, and Arcanine is Windie. Both names sound like they come from the word guard, fitting for such a loyal Fire-type watchdog."
+   "Gardie sounds like 'guard', fitting for a loyal watchdog."
   ],
   [
    "Set",
-   "Japanese Base Set arrived in October 1996 as the very first Pokemon cards. This is from the earliest run, which has no rarity symbol next to the card number. Early Japanese cards use the Pokedex number, here 058."
+   "October 1996 Japanese Base Set, earliest run with no rarity symbol. Number 058 is its Pokédex number."
   ]
  ],
  "foil": {

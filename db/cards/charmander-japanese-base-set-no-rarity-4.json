@@ -400,12 +400,16 @@
  "why": "set",
  "story": [
   [
+   "Anime",
+   "In the anime, Ash finds an abandoned Charmander on a rock in the rain. It later becomes his Charizard."
+  ],
+  [
    "Japan",
-   "In Japan Charmander is Hitokage, from 'hi' (fire) and 'tokage' (lizard). Its evolutions are Lizardo and Lizardon."
+   "Hitokage means 'fire lizard'."
   ],
   [
    "Set",
-   "From the October 1996 Japanese Base Set, in the first print run with no rarity symbol. Japanese cards are numbered by Pokédex order, so Charmander is 004."
+   "October 1996 Japanese Base Set, first print run with no rarity symbol. Japanese cards use Pokédex order, so Charmander is 004."
   ]
  ],
  "foil": {

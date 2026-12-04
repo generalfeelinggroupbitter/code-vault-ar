@@ -812,12 +812,16 @@
  ],
  "story": [
   [
+   "Game Boy",
+   "In Pokémon Yellow, your Pikachu follows you around and refuses to evolve. In Red and Blue you can do it with a Thunder Stone."
+  ],
+  [
    "Card",
-   "Base Set Raichu has Agility and Thunder. Thunder hits for 60, but a tails flip hurts Raichu itself for 30."
+   "Base Set Raichu has Agility and Thunder. Thunder hits for 60, but tails hurts Raichu for 30."
   ],
   [
    "Set",
-   "The 1st Edition stamp marks the first English print run of Base Set in 1999, with the stamp on the left of the art."
+   "1st Edition stamp: first English print run, 1999, left of the art."
   ]
  ],
  "foil": {
