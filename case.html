@@ -2565,7 +2565,7 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
   hd.append(L, x); cvDrawer.append(hd);
   // tabs
   const tabs = el("div", "seg2 v2tabs");
-  [["market", "Market", "value"], ["sales", "Sales", "sales"], ["live", "Live", "live"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
+  [["market", "Market", "value"], ["sales", "Sales", "sales"], ["live", "Live", "live"], ["related", "Related", "related"], ["story", "History", "history"]].forEach(([id, t, tab]) => {
     if (id === "related" && !sis.length) return; if (id === "story" && !(d.story || []).length) return;
     const bt = el("button", id === "live" && (d.live || []).some((q) => !q.ends || new Date(q.ends) > Date.now()) ? "haslive" : "", t); bt.type = "button"; bt.setAttribute("aria-pressed", String(view === id)); bt.onclick = () => { cvTab = tab; cvDetail(); }; tabs.append(bt); });
   cvDrawer.append(tabs);

@@ -2203,7 +2203,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
       el("div", "v2meta", vh ? vh.meta : mk ? (mk.meta || mk.sub || "") : est ? "from nearby grades" : data.pending ? "new card · checked tonight" : "no sales yet")); }
   hd.append(L, x); info.append(hd, el("div", "v2name", s.name || ""));
   const tabs = el("div", "v2tabs");
-  [["market", "Market", "value"], ["sales", "Sales", "sales"], ["live", "Live", "live"], ["related", "Related", "related"], ["story", "Story", "history"]].forEach(([id, t, tab]) => {
+  [["market", "Market", "value"], ["sales", "Sales", "sales"], ["live", "Live", "live"], ["related", "Related", "related"], ["story", "History", "history"]].forEach(([id, t, tab]) => {
     if (id === "related" && !sis.length) return; if (id === "story" && !(data.story || []).length) return;
     const b = el("button", id === "live" && (data.live || []).some((q) => !q.ends || new Date(q.ends) > Date.now()) ? "haslive" : "", t); b.type = "button"; b.setAttribute("aria-pressed", String(view === id)); b.addEventListener("click", () => { infoTab = tab; drawDetail(); }); tabs.append(b); });
   info.append(tabs);
