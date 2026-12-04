@@ -1,11 +1,12 @@
-Sweep notes (updated 2026-12-04 ~21:35 SGT) - Japanese Neo 1 (Gold, Silver, to a New World) NOT yet marked done.
+Sweep notes (updated 2026-12-04 ~21:49 SGT) - Japanese Neo 1 (Gold, Silver, to a New World) NOT yet marked done.
 - eBay: PSA 10 / PSA 9 / PSA 8 pages done by earlier shifts. Still to do: eBay PSA 7 and lower, CGC, BGS.
 - Heritage: done (set-level search "japanese neo genesis", prices visible); 12 sales saved.
 - Fanatics: set-level searches done (title=japanese neo genesis, ...psa): only sub-$50 or Premium File rows, nothing saved.
 - Goldin: the BROAD search misses lots; search per card ("japanese neo genesis <name>"). The Goldin list price already includes the buyer's premium (lot page shows $85 total with $71 winning bid), so save it as shown.
   Goldin per-card done: lugia, pichu, typhlosion, feraligatr, meganium, kingdra, slowking, heracross, togetic, skarmory.
   Goldin per-card also done (second shift): steelix, azumarill, ampharos, bellossom, celebi, forretress, raichu. Goldin is COMPLETE for the existing Neo 1 cards.
-- Alt per card done: lugia (2 sales added), typhlosion (nothing usable: Premium File, best-offer and raw rows only), slowking. Use rows marked Auction or Buy now only. Remaining Alt per card: pichu, feraligatr, meganium, kingdra, heracross, togetic, skarmory, steelix, azumarill, ampharos, bellossom, celebi, forretress, raichu.
-- (older note) Alt: only page 1 of the broad search was read (Auction rows only; best-offer rows left out). Alt per-card searches are still to do; Alt is NOT in searched except on slowking.
+- Alt per card is COMPLETE for all Neo 1 cards (done by a parallel shift ~21:47; my shift 21:43-21:48 found the same rows). Only Auction/Buy now rows saved. Alt tip: the query is sometimes dropped on first load (page shows unrelated sports cards): navigate again, wait 7-8 s. Alt shows no sold rows for celebi or raichu in 90 days. Forretress Alt rows (PSA 10 $265, $255) are labelled Neo 2 Crossing the Ruins: version unclear, left out.
+- NOTE: two shifts overlapped at 21:43 and both did Alt; the notes were not updated in between. Check git log before starting a site.
+- Still to do for Neo 1: eBay PSA 7 and lower, CGC, BGS. Then sets-done "<set>" --cards 17 and start Japanese Neo 2.
 - Left out on purpose: Goldin Slowking JP #199 PSA 10 $1,464 (2026-08-10). The title does not say swirl, but the price is far above a normal PSA 10; it is likely a swirl copy, unconfirmed.
 - Sets after this: Japanese Neo 2 (Crossing the Ruins), Neo 3 (Awakening Legends).
