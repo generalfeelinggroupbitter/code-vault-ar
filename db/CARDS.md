@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1426 cards, 22348 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1428 cards, 22409 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2220,6 +2220,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-10-12 at $2,452
 - **CGC 7.5**: 1 sale, newest 2026-04-20 at $4,560
 - **PSA 9 (OC)**: 3 sales, newest 2026-11-09 at $78,000
+
+## 1996 Pokémon Japanese CoroCoro Comics Promo Jigglypuff #039 Glossy
+`jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-05 · -
+> ⚠️ CGC 5 sells above CGC 6.5 ($539 vs $255): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 2 ($344 vs $210): check those sales are this card and grade
+
+- **PSA 9**: 1 sale, newest 2026-10-05 at $134,200
+- **PSA 8**: 4 sales, newest 2026-11-02 at $7,800
+- **PSA 7**: 9 sales, newest 2026-11-23 at $2,400
+- **PSA 6**: 8 sales, newest 2026-07-27 at $3,900
+- **PSA 5**: 3 sales, newest 2026-10-19 at $540
+- **PSA 4**: 7 sales, newest 2026-09-18 at $500
+- **PSA 3**: 2 sales, newest 2026-12-01 at $144
+- **PSA 2**: 2 sales, newest 2026-11-02 at $186
+- **PSA 1**: 2 sales, newest 2026-10-10 at $263
+- **CGC 8**: 1 sale, newest 2026-10-12 at $2,640
+- **CGC 7**: 1 sale, newest 2026-11-30 at $516
+- **BGS 5**: 1 sale, newest 2026-10-19 at $372
+- **CGC 2.5**: 2 sales, newest 2026-11-03 at $130
+- **CGC 3**: 2 sales, newest 2026-11-03 at $176
+- **CGC 4**: 2 sales, newest 2026-11-16 at $126
+- **CGC 4.5**: 1 sale, newest 2026-10-23 at $300
+- **CGC 5**: 2 sales, newest 2026-10-12 at $610
+- **CGC 5.5**: 1 sale, newest 2026-10-05 at $348
+- **CGC 6.5**: 2 sales, newest 2026-11-30 at $300
 
 ## 1997 Pokémon Japanese Bandai Carddass Vending Prism Articuno #144
 `articuno-bandai-carddass-vending-1997-prism-144` · checked 2026-12-05 · -
@@ -6174,6 +6199,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-07-21 at $275
 - **CGC 9**: 1 sale, newest 2026-07-25 at $3,650
 - **CGC 6.5**: 1 sale, newest 2023-03-13 at $55
+
+## 1999 Pokémon Japanese CoroCoro Comics Promo Grey Star Jigglypuff #039 Glossy
+`grey-star-jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-19 at $228,000
+- **PSA 8**: 4 sales, newest 2026-11-01 at $1,325
+- **PSA 6**: 2 sales, newest 2026-09-07 at $1,500
+- **PSA 1**: 1 sale, newest 2026-11-16 at $108
 
 ## 1999 Pokémon Japanese Neo Genesis Ampharos #181 Holo
 `ampharos-japanese-neo-genesis-holo-181` · checked 2026-12-04 · -

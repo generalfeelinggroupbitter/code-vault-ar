@@ -1,0 +1,69 @@
+{
+ "id": "grey-star-jigglypuff-corocoro-comics-promo-glossy-039",
+ "name": "1999 Pokémon Japanese CoroCoro Comics Promo Grey Star Jigglypuff #039 Glossy",
+ "game": "pokemon",
+ "match": [
+  "JIGGLYPUFF",
+  "COROCORO",
+  "GREY STAR"
+ ],
+ "not": [],
+ "certs": {},
+ "searched": [
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 1",
+   "usd": 108.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 1325.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 228000.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 6",
+   "usd": 1499.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 6",
+   "usd": 330.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-13",
+   "g": "PSA 8",
+   "usd": 140.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-08",
+   "g": "PSA 8",
+   "usd": 245.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-17",
+   "g": "PSA 8",
+   "usd": 199.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}
