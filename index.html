@@ -682,6 +682,7 @@ const syncBuiltin = (async () => {   // the comps database is the source of trut
         i.source = (j.sources || []).join(" · ") || i.source; i.asOf = j.asOf; i.verified = j.asOf; delete i.market; s.info = i; } catch (e) {} }));
   } catch (e) {}
   dbBusy--; try { if (infoSlab && infoSlab.info) renderInfo(infoSlab); } catch (e) {}
+  try { if (!$("vault").hidden) renderList(); } catch (e) {}   // a vault list that is open (a friend's vault too) shows the prices as soon as they arrive, not "Value pending" until reopened
 });
 syncBuiltin();
 const HIDDEN_KEY = "cvar.hidden", hiddenIds = () => { try { return JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"); } catch (e) { return []; } };
