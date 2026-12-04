@@ -18,7 +18,8 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "sales": [
   {
@@ -32,6 +33,12 @@
    "g": "PSA 9",
    "usd": 55,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2021-07-20",
+   "g": "PSA 9",
+   "usd": 89,
+   "v": "Heritage (auction, incl. premium)"
   }
  ],
  "asOf": "2026-12-04"

@@ -47,10 +47,17 @@
    "g": "Swirl · PSA 10",
    "usd": 185,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2021-08-17",
+   "g": "PSA 10",
+   "usd": 552,
+   "v": "Heritage (auction, incl. premium)"
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"

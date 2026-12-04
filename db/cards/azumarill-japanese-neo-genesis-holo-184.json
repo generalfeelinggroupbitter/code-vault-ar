@@ -59,10 +59,17 @@
    "g": "PSA 10",
    "usd": 59.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2021-07-20",
+   "g": "BGS 9.5",
+   "usd": 94,
+   "v": "Heritage (auction, incl. premium)"
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"
