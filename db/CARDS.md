@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1223 cards, 19663 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1223 cards, 19694 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6800,11 +6800,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Butterfree #12 Holo
 `butterfree-japanese-neo-discovery-holo-12` · checked 2026-12-04 · -
 
-- **PSA 10**: 5 sales, newest 2026-09-19 at $750
-- **PSA 9**: 11 sales, newest 2026-11-29 at $170
-- **PSA 8**: 1 sale, newest 2026-02-23 at $57
+- **PSA 10**: 8 sales, newest 2026-09-19 at $750
+- **PSA 9**: 12 sales, newest 2026-11-29 at $170
+- **PSA 8**: 2 sales, newest 2026-11-26 at $130
 - **PSA 7**: 1 sale, newest 2026-12-03 at $95
+- **CGC 10**: 1 sale, newest 2025-01-20 at $79
 - **Raw**: 4 sales, newest 2026-11-29 at $75
+- **CGC Pristine 10**: 1 sale, newest 2025-03-24 at $210
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Espeon #196 Holo
 `espeon-japanese-neo-discovery-holo-196` · checked 2026-12-04 · -
@@ -6833,12 +6835,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndoom #229 Holo
 `houndoom-japanese-neo-discovery-holo-229` · checked 2026-12-04 · -
 
-- **PSA 10**: 13 sales, newest 2026-12-03 at $623
-- **PSA 9**: 11 sales, newest 2026-11-22 at $140
-- **PSA 8**: 2 sales, newest 2026-11-15 at $134
+- **PSA 10**: 23 sales, newest 2026-12-03 at $623
+- **PSA 9**: 16 sales, newest 2026-11-22 at $140
+- **PSA 8**: 3 sales, newest 2026-11-15 at $134
 - **CGC 10**: 1 sale, newest 2026-11-18 at $189
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $69
-- **CGC 8**: 1 sale, newest 2026-11-23 at $75
+- **CGC 9.5**: 1 sale, newest 2026-06-01 at $91
+- **CGC 9**: 4 sales, newest 2026-11-03 at $115
+- **CGC 8.5**: 2 sales, newest 2026-12-03 at $69
+- **CGC 8**: 2 sales, newest 2026-11-23 at $75
+- **CGC 7**: 1 sale, newest 2026-11-16 at $50
 - **Raw**: 1 sale, newest 2026-11-22 at $57
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndour #228 Holo
