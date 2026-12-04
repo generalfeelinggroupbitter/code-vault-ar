@@ -10,8 +10,9 @@
   "1ST EDITION"
  ],
  "searched": [
-  "eBay",
-  "Alt"
+  "Alt",
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "id": "politoed-japanese-neo-discovery-holo-186",
@@ -54,6 +55,24 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-10-26",
+   "g": "PSA 8",
+   "usd": 76.8,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 8.5",
+   "usd": 64.8,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 699,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-10-18",
    "g": "PSA 10",
    "usd": 930,
@@ -78,10 +97,22 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-08-10",
+   "g": "PSA 9",
+   "usd": 144,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
    "d": "2026-08-08",
    "g": "PSA 9",
    "usd": 168.5,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-04",
+   "g": "PSA 9",
+   "usd": 160,
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2026-07-24",
@@ -90,10 +121,28 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-11-06",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2025-10-24",
    "g": "CGC 9.5",
    "usd": 84.5,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-21",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
+   "d": "2024-07-31",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "Fanatics (buy now)"
   }
  ]
 }

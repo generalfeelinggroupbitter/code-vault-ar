@@ -10,8 +10,9 @@
   "1ST EDITION"
  ],
  "searched": [
-  "eBay",
-  "Alt"
+  "Alt",
+  "Fanatics",
+  "eBay"
  ],
  "id": "unown-a-japanese-neo-discovery-holo-201",
  "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Unown A #201 Holo",
@@ -77,10 +78,28 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-06-02",
+   "g": "CGC 10",
+   "usd": 51.6,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
+   "d": "2025-04-21",
+   "g": "PSA 10",
+   "usd": 67.2,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
    "d": "2025-04-19",
    "g": "PSA 10",
    "usd": 77,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-24",
+   "g": "PSA 10",
+   "usd": 74.4,
+   "v": "Fanatics (auction, w/ premium)"
   },
   {
    "d": "2024-07-02",
@@ -93,6 +112,12 @@
    "g": "PSA 10",
    "usd": 85.68,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-11-06",
+   "g": "PSA 10",
+   "usd": 86.4,
+   "v": "Fanatics (auction, w/ premium)"
   }
  ],
  "asOf": "2026-12-04"

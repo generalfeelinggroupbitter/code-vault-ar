@@ -10,8 +10,9 @@
   "1ST EDITION"
  ],
  "searched": [
-  "eBay",
-  "Alt"
+  "Alt",
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "id": "beedrill-japanese-neo-discovery-holo-15",
@@ -48,6 +49,18 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-16",
+   "g": "CGC 9",
+   "usd": 91.2,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 8.5",
+   "usd": 54,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
    "d": "2026-10-21",
    "g": "PSA 10",
    "usd": 1061,
@@ -64,6 +77,12 @@
    "g": "PSA 9",
    "usd": 115.5,
    "v": "eBay"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 9",
+   "usd": 162,
+   "v": "Fanatics (auction, w/ premium)"
   },
   {
    "d": "2026-08-02",
@@ -84,6 +103,12 @@
    "v": "eBay"
   },
   {
+   "d": "2026-06-16",
+   "g": "PSA 9",
+   "usd": 229,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-06-15",
    "g": "PSA 8",
    "usd": 172.16,
@@ -94,6 +119,24 @@
    "g": "PSA 9",
    "usd": 250,
    "v": "eBay"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 9",
+   "usd": 115.2,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "CGC 8",
+   "usd": 50.4,
+   "v": "Fanatics (auction, w/ premium)"
   },
   {
    "d": "2026-04-21",
@@ -118,6 +161,12 @@
    "g": "PSA 9",
    "usd": 70,
    "v": "eBay"
+  },
+  {
+   "d": "2025-12-10",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2025-11-05",
@@ -150,10 +199,22 @@
    "v": "eBay"
   },
   {
+   "d": "2025-04-21",
+   "g": "PSA 10",
+   "usd": 126,
+   "v": "Fanatics (auction, w/ premium)"
+  },
+  {
    "d": "2025-04-06",
    "g": "PSA 10",
    "usd": 85,
    "v": "eBay"
+  },
+  {
+   "d": "2025-03-24",
+   "g": "CGC Pristine 10",
+   "usd": 162,
+   "v": "Fanatics (auction, w/ premium)"
   },
   {
    "d": "2024-10-16",
