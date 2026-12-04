@@ -90,7 +90,8 @@
 .mkpb .mkpbl span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .mkpb .mkpbl span.me{color:#fff;font-weight:800}
 .mkpb .mkpbl i{width:9px;height:9px;border-radius:3px;display:inline-block}
-.mkpb .mkpbn{margin-top:8px;font:500 11px Poppins,sans-serif;color:#9a9da3}
+.mkpb{padding-bottom:14px}
+.mkpb .mkpbn{margin-top:8px;line-height:1.45;font:500 11px Poppins,sans-serif;color:#9a9da3}
 
 .mkvend{margin:2px 0 12px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.07)}
 .mkvend .mkrow{display:flex;align-items:center;justify-content:space-between;gap:10px;font:700 12.5px Poppins,sans-serif;color:#fff}
@@ -221,7 +222,7 @@
       b.addEventListener("click", (e) => { e.stopPropagation(); st.v = k; draw(); }); tg.append(b); });
     w.append(tg);
     const bar = el("div", "mkpbbar"), leg = el("div", "mkpbl"), seg = (n, col, lab, mine) => { const i = el("i", mine ? "me" : ""); i.style.width = (n / cur * 100) + "%"; i.style.background = col; i.title = lab + ": " + n.toLocaleString("en-US"); bar.append(i);
-      const sp = el("span", mine ? "me" : ""), dot = el("i"); dot.style.background = col; sp.append(dot, document.createTextNode(lab + " " + n.toLocaleString("en-US") + (cur ? " · " + Math.round(n / cur * 100) + "%" : ""))); leg.append(sp); };
+      const sp = el("span", mine ? "me" : ""), dot = el("i"); dot.style.background = col; sp.append(dot, document.createTextNode(lab + ": " + n.toLocaleString("en-US") + (n === 1 ? " card" : " cards") + (cur ? " (" + Math.round(n / cur * 100) + "%)" : ""))); leg.append(sp); };
     if (!cur) {
       w.append(bar, el("div", "mkpbn", st.v === "TOTAL" ? "No population on file for this card yet. The Miners are adding it." : "No " + st.v + " population on file for this card yet."));
     } else if (st.v === "TOTAL") {
@@ -231,7 +232,7 @@
       list.forEach(([g, n], i) => seg(n, "color-mix(in srgb, " + base + " " + Math.max(25, 100 - i * 22) + "%, #222)", short(g), String(g).toLowerCase() === me));
       w.append(bar, leg);
       const mine = list.find(([g]) => String(g).toLowerCase() === me);
-      if (mine) { const higher = list.filter(([g]) => rank(g) > rank(mine[0])).reduce((a, [, n]) => a + n, 0); w.append(el("div", "mkpbn", "Your " + mine[0] + ": " + mine[1].toLocaleString("en-US") + " graded, " + higher.toLocaleString("en-US") + " higher")); }
+      if (mine) { const higher = list.filter(([g]) => rank(g) > rank(mine[0])).reduce((a, [, n]) => a + n, 0); const tcur = list.reduce((a, [, n]) => a + n, 0); w.append(el("div", "mkpbn", "Your slab is a " + mine[0] + ". " + mine[1].toLocaleString("en-US") + (mine[1] === 1 ? " card has" : " cards have") + " this grade, and " + higher.toLocaleString("en-US") + (higher === 1 ? " card is" : " cards are") + " graded higher (" + Math.round(higher / Math.max(1, tcur) * 100) + "% of " + st.v + " cards beat yours)."));}
     }
     if (d.popAsOf) w.append(el("div", "mkpbn", "Population as of " + d.popAsOf));
     };

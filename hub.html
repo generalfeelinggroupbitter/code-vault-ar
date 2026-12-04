@@ -313,6 +313,7 @@ a.mini { text-decoration: none; display: inline-flex; align-items: center; }
 .shead { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; margin: 26px 0 12px; padding-top: 18px; border-top: 1px solid #ececee; }
 .shead h2 { font: 900 20px/1.2 Poppins, sans-serif; letter-spacing: -.01em; margin: 0; } .shead small { font: 600 12.5px Poppins, sans-serif; color: var(--muted); }
 .room + .rhint, .room ~ .rhint { margin: 10px 2px 0; }
+.rownm{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.rowmsg{font:700 11px Poppins,sans-serif;color:#e80012;background:rgba(232,0,18,.09);border-radius:99px;padding:3px 9px;cursor:pointer}
 /* Bases / Discover / Crew / Messages: soft grey page, grouped white sections */
 body.softpg { background: #f3f3f5; min-height: 100vh; } html:has(body.softpg) { background: #f3f3f5; } body.softpg .top { background: rgba(243,243,245,.96); }
 body.softpg .subtabs { border-bottom-color: #e4e4e8; }
@@ -578,7 +579,9 @@ async function profile(code) {
 function rowFor(p, extra) {
   const r = el("button", "row"); r.type = "button";
   const tx = el("div", "tx"), b = el("b", "", nameOf(p)), sm = el("div", "chips"); if (p.kind === "creator") sm.append(el("span", "chip", "Creator")); sm.append(el("span", "chip plain", p.slabs + " slab" + (p.slabs === 1 ? "" : "s")));
-  tx.append(b, sm);
+  const nm = el("div", "rownm"); nm.append(b);
+  if (!p.self && p.code !== myProfile().code) { const mb = el("span", "rowmsg", "✉ Message"); mb.setAttribute("role", "button"); mb.addEventListener("click", (e) => { e.stopPropagation(); go("dm/" + p.code); }); nm.append(mb); }
+  tx.append(nm, sm);
   r.append(avatar(p), tx);
   if (extra) r.append(extra);
   else if (canSee(p) && (p.thumbs || []).length) { const f = el("div", "fan"); (p.thumbs || []).slice(0, 3).forEach((u) => { const im = el("img"); im.src = u; im.alt = ""; im.loading = "lazy"; f.append(im); }); r.append(f); }
@@ -1276,7 +1279,7 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
       card.append(acts); return;
     }
     btn("🗂", "View vault", () => go("@" + p.code));
-    btn("✉️", "Message", () => (canMessage(p) ? go("dm/" + p.code) : go("@" + p.code)));
+    btn("✉️", "Message", () => go("dm/" + p.code));
     btn("📸", "Gallery", () => { card.hidden = true; openGallery(p.code, false); });
     btn("🕺", "Dance together", () => { card.hidden = true; dance(a); });
     if (p.ig) btn("📷", "Instagram", () => window.open("https://instagram.com/" + encodeURIComponent(igHandle(p.ig)), "_blank", "noopener"));
@@ -1321,7 +1324,7 @@ function renderMessages(main) {
 }
 function renderDM(main, code) {
   const p = INDEX.find((x) => x.code === code); if (!p) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
-  if (!canMessage(p)) { go("@" + code); return; }
+  if (!canMessage(p)) { const r = p.dm || "allow"; toast("@" + code + (r === "crew" ? " only takes messages from people in their crew. Add them to your crew first." : " isn't taking messages from you yet. They choose who can message them.")); go("@" + code); return; }
   document.body.classList.add("chatting"); if (live()) { CVSocial.markDmRead(code); CVSocial.notifyCheck(); }
   const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base/messages")));
   const t = el("div", "tx"); t.append(el("b", "", "@" + code), el("small", "", inCrew(code) ? "In your crew" : "Not in your crew")); head.append(back, avatar(p, 40), t); main.append(head);
@@ -1517,7 +1520,7 @@ async function renderProfile(main, code) {
   add(String(p0.slabs), "Slabs"); if (p0.kind === "creator") add((p0.followers / 1000).toFixed(1) + "K", "Following"); main.append(st);   // values stay private to their owner
   const acts = el("div", "acts");
   friendButtons(code).forEach((b) => acts.append(b));
-  if (canMessage(p0)) { const m = el("a", "mini ghost", "Message"); m.href = "#dm/" + code; acts.append(m); }
+  { const m = el("a", "mini", "✉ Message"); m.href = "#dm/" + code; acts.insertBefore(m, acts.firstChild); }   // always shown; if they limit who can message them, the chat page says so
   if (canSee(p0)) { const c = el("a", "mini ghost", "Display case"); c.href = "case.html?vault=" + code; acts.append(c); }
   if (p0.ig) acts.append(igLink(igHandle(p0.ig)));
   main.append(acts);
