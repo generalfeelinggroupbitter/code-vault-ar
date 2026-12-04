@@ -263,5 +263,47 @@
   "area": "reverse",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Expedition-era reverse holos have a plain refractor holofoil over everything except the art."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   12
+  ],
+  [
+   "PSA 9",
+   64
+  ],
+  [
+   "PSA 8",
+   92
+  ],
+  [
+   "PSA 7",
+   42
+  ],
+  [
+   "PSA 6",
+   26
+  ],
+  [
+   "PSA 5",
+   15
+  ],
+  [
+   "PSA 4",
+   9
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   2
+  ]
+ ]
 }
