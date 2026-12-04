@@ -12,6 +12,8 @@
  "searched": [
   "Alt",
   "Fanatics",
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "id": "unown-a-japanese-neo-discovery-holo-201",
@@ -118,6 +120,12 @@
    "g": "PSA 10",
    "usd": 86.4,
    "v": "Fanatics (auction, w/ premium)"
+  },
+  {
+   "d": "2023-07-28",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Goldin (auction, with premium)"
   }
  ],
  "asOf": "2026-12-04"
