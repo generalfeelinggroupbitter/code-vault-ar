@@ -46,10 +46,28 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-16",
+   "g": "PSA 7",
+   "usd": 480.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-01",
    "g": "PSA 9",
    "usd": 1134.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "BGS 9.5",
+   "usd": 1250.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "BGS 9.5",
+   "usd": 1050.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-11",
@@ -68,6 +86,12 @@
    "g": "PSA 7",
    "usd": 749.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 750.0,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-09-10",
@@ -94,16 +118,52 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 3000.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 9",
+   "usd": 900.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-08-01",
    "g": "PSA 10",
    "usd": 3826.0,
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-07-27",
+   "g": "PSA 9",
+   "usd": 780.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 10",
+   "usd": 3600.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-07-21",
    "g": "PSA 9",
    "usd": 1199.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 9",
+   "usd": 900.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 8",
+   "usd": 565.0,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-05-29",
@@ -118,10 +178,28 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-05-18",
+   "g": "PSA 8",
+   "usd": 300.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-05-14",
    "g": "PSA 6",
    "usd": 300.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "CGC 8",
+   "usd": 630.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "PSA 9",
+   "usd": 1080.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-05-05",
@@ -154,10 +232,28 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-03-21",
+   "g": "PSA 9",
+   "usd": 400.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-02-10",
    "g": "PSA 10",
    "usd": 1525.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 10",
+   "usd": 1110.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "CGC 8.5",
+   "usd": 180.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-01-10",
