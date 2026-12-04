@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1265 cards, 20917 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1265 cards, 20948 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8188,20 +8188,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Espeon #196 Holo
 `dark-espeon-japanese-neo-destiny-holo-196` · checked 2026-12-05 · -
 
-- **PSA 10**: 4 sales, newest 2026-09-01 at $2,200
-- **PSA 9**: 11 sales, newest 2026-08-28 at $450
+- **PSA 10**: 10 sales, newest 2026-10-27 at $2,600
+- **PSA 9**: 14 sales, newest 2026-09-19 at $490
 - **PSA 8**: 5 sales, newest 2026-08-30 at $255
 - **PSA 7**: 3 sales, newest 2026-01-24 at $139
-- **CGC 9.5**: 1 sale, newest 2026-12-03 at $335
+- **PSA 6**: 1 sale, newest 2026-08-31 at $216
+- **PSA 5**: 1 sale, newest 2026-06-26 at $169
+- **PSA 1**: 2 sales, newest 2026-11-08 at $125
+- **CGC 9.5**: 2 sales, newest 2026-12-03 at $335
+- **CGC 9**: 3 sales, newest 2026-10-12 at $336
+- **BGS 8**: 1 sale, newest 2026-03-30 at $162
 - **CGC 5.5**: 1 sale, newest 2026-11-23 at $103
+- **CGC Authentic**: 1 sale, newest 2026-06-15 at $162
 - **CGC Pristine 10**: 1 sale, newest 2025-06-15 at $450
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Feraligatr #160 Holo
 `dark-feraligatr-japanese-neo-destiny-holo-160` · checked 2026-12-05 · -
 
-- **PSA 10**: 9 sales, newest 2026-10-20 at $850
-- **PSA 9**: 4 sales, newest 2026-06-30 at $200
+- **PSA 10**: 13 sales, newest 2026-10-20 at $850
+- **PSA 9**: 8 sales, newest 2026-10-26 at $138
 - **CGC 10**: 1 sale, newest 2026-04-30 at $150
+- **CGC 9**: 2 sales, newest 2026-06-01 at $67
+- **CGC 8.5**: 1 sale, newest 2026-09-14 at $54
+- **CGC 8**: 1 sale, newest 2026-10-26 at $56
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Gengar #94 Holo
 `dark-gengar-japanese-neo-destiny-holo-94` · checked 2026-12-05 · -
