@@ -10,6 +10,7 @@
  "not": [],
  "certs": {},
  "searched": [
+  "Goldin",
   "eBay"
  ],
  "sales": [
@@ -86,6 +87,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-09-22",
+   "g": "PSA 7",
+   "usd": 344,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2024-09-21",
    "g": "PSA 8",
    "usd": 289.0,
@@ -96,6 +103,12 @@
    "g": "PSA 7",
    "usd": 198.67,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-06",
+   "g": "PSA 4",
+   "usd": 137,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2024-08-21",
@@ -126,6 +139,12 @@
    "g": "PSA 7",
    "usd": 180.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-03-31",
+   "g": "PSA 10",
+   "usd": 3060,
+   "v": "Goldin (auction)"
   }
  ],
  "asOf": "2026-12-05"

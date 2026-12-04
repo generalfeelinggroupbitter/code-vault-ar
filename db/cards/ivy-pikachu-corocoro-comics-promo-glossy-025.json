@@ -13,7 +13,9 @@
  "certs": {},
  "searched": [
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "sales": [
   {
@@ -53,6 +55,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-10-26",
+   "g": "PSA 7",
+   "usd": 7930,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-10-22",
    "g": "PSA 4",
    "usd": 1174.99,
@@ -69,6 +77,12 @@
    "g": "PSA 9 (OC)",
    "usd": 90000.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "CGC 5",
+   "usd": 2452,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-09-28",

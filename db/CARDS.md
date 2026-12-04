@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1425 cards, 22296 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1425 cards, 22301 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2209,7 +2209,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-01-31 at $22,750
 - **PSA 8**: 3 sales, newest 2026-11-02 at $40,800
-- **PSA 7**: 6 sales, newest 2026-09-14 at $10,500
+- **PSA 7**: 7 sales, newest 2026-10-26 at $7,930
 - **PSA 6**: 5 sales, newest 2026-09-28 at $3,120
 - **PSA 5**: 6 sales, newest 2026-08-05 at $5,000
 - **PSA 4**: 7 sales, newest 2026-10-22 at $1,175
@@ -2217,6 +2217,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 3 sales, newest 2026-08-31 at $1,200
 - **PSA 1**: 7 sales, newest 2026-11-29 at $355
 - **CGC 7**: 1 sale, newest 2025-04-28 at $204
+- **CGC 5**: 1 sale, newest 2026-10-12 at $2,452
 - **CGC 7.5**: 1 sale, newest 2026-04-20 at $4,560
 - **PSA 9 (OC)**: 3 sales, newest 2026-11-09 at $78,000
 
@@ -8771,11 +8772,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese CoroCoro Comics Promo Shining Mew #151 Holo
 `shining-mew-corocoro-comics-promo-151` · checked 2026-12-05 · -
 
+- **PSA 10**: 1 sale, newest 2023-03-31 at $3,060
 - **PSA 9**: 6 sales, newest 2025-03-09 at $775
 - **PSA 8**: 7 sales, newest 2025-02-12 at $326
-- **PSA 7**: 3 sales, newest 2025-06-24 at $365
+- **PSA 7**: 4 sales, newest 2025-06-24 at $365
 - **PSA 6**: 2 sales, newest 2025-05-11 at $191
 - **PSA 5**: 1 sale, newest 2025-01-07 at $143
+- **PSA 4**: 1 sale, newest 2024-09-06 at $137
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Ampharos #181 Holo
 `dark-ampharos-japanese-neo-destiny-holo-181` · checked 2026-12-05 · -
