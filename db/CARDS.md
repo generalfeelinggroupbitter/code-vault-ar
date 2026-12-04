@@ -4193,30 +4193,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-23 at $492
 
 ## 1999 Pokémon Base Set 1st Edition Charizard #4/102 Holo
-`charizard-base-set-1st-edition-holo-4` · checked 2026-12-03 · Alt, Fanatics, Goldin, eBay (3-year)
+`charizard-base-set-1st-edition-holo-4` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year)
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $990,000
+- **PSA 10**: 5 sales, newest 2026-11-20 at $990,000
 - **PSA 9**: 7 sales, newest 2026-11-29 at $55,085
-- **PSA 8**: 7 sales, newest 2026-11-29 at $29,280
-- **PSA 7**: 12 sales, newest 2026-12-01 at $10,000
+- **PSA 8**: 9 sales, newest 2026-11-29 at $29,280
+- **PSA 7**: 13 sales, newest 2026-12-01 at $10,000
 - **PSA 6**: 8 sales, newest 2026-11-30 at $15,000
-- **PSA 5**: 7 sales, newest 2026-12-02 at $11,500
-- **PSA 4**: 5 sales, newest 2026-11-23 at $10,800
-- **PSA 3**: 5 sales, newest 2026-11-29 at $10,098
+- **PSA 5**: 8 sales, newest 2026-12-02 at $11,500
+- **PSA 4**: 8 sales, newest 2026-11-23 at $10,800
+- **PSA 3**: 4 sales, newest 2026-11-29 at $10,098
 - **PSA 2**: 5 sales, newest 2026-11-30 at $9,500
-- **PSA 1**: 5 sales, newest 2026-11-23 at $6,900
+- **PSA 1**: 5 sales, newest 2026-12-02 at $6,562
 - **CGC 9**: 1 sale, newest 2026-05-17 at $27,700
 - **CGC 8.5**: 3 sales, newest 2026-11-09 at $30,000
 - **CGC 8**: 5 sales, newest 2026-11-19 at $16,738
-- **BGS 9.5**: 2 sales, newest 2026-02-02 at $86,077
-- **BGS 9**: 5 sales, newest 2026-11-29 at $51,240
+- **BGS 9.5**: 1 sale, newest 2026-02-02 at $86,077
+- **BGS 9**: 3 sales, newest 2026-11-29 at $51,240
 - **BGS 8.5**: 5 sales, newest 2026-11-23 at $31,100
-- **BGS 8**: 4 sales, newest 2026-11-23 at $26,000
+- **BGS 8**: 3 sales, newest 2026-11-23 at $26,000
 - **BGS 3**: 2 sales, newest 2026-09-01 at $8,800
 - **BGS 3.5**: 2 sales, newest 2026-09-13 at $7,800
 - **BGS 4**: 1 sale, newest 2026-06-10 at $10,500
 - **BGS 5**: 1 sale, newest 2026-11-23 at $6,900
-- **BGS 6**: 1 sale, newest 2025-11-03 at $8,500
 - **BGS 6.5**: 2 sales, newest 2026-06-22 at $16,000
 - **BGS 7**: 2 sales, newest 2026-08-24 at $14,250
 - **BGS 7.5**: 1 sale, newest 2026-03-29 at $14,301
@@ -4226,12 +4225,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-08-26 at $11,800
 - **CGC 6**: 2 sales, newest 2026-10-17 at $15,700
 - **CGC 6.5**: 1 sale, newest 2026-02-24 at $14,500
-- **PSA 1.5**: 3 sales, newest 2026-09-29 at $12,500
-- **PSA 3.5**: 2 sales, newest 2026-02-09 at $8,600
+- **PSA 1.5**: 1 sale, newest 2026-09-29 at $12,500
+- **PSA 3.5**: 1 sale, newest 2026-02-09 at $8,600
 - **PSA 4.5**: 1 sale, newest 2026-06-26 at $11,000
 - **PSA 6.5**: 2 sales, newest 2026-11-22 at $15,665
 - **PSA 7.5**: 1 sale, newest 2026-09-26 at $25,000
-- **PSA 8.5**: 2 sales, newest 2026-01-25 at $45,000
+- **PSA 8.5**: 2 sales, newest 2026-06-27 at $35,000
 
 ## 1999 Pokémon Base Set 1st Edition Clefairy #5/102 Holo
 `clefairy-base-set-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
@@ -4865,9 +4864,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `articuno-fossil-1st-edition-holo-2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)
 
 - **PSA 10**: 3 sales, newest 2026-08-18 at $11,500
-- **PSA 9**: 28 sales, newest 2026-11-30 at $780
+- **PSA 9**: 29 sales, newest 2026-11-30 at $780
 - **PSA 8**: 36 sales, newest 2026-11-23 at $300
-- **PSA 7**: 25 sales, newest 2026-12-01 at $165
+- **PSA 7**: 24 sales, newest 2026-12-01 at $165
 - **PSA 6**: 11 sales, newest 2026-11-26 at $250
 - **PSA 5**: 7 sales, newest 2026-11-16 at $140
 - **PSA 4**: 5 sales, newest 2026-06-16 at $93

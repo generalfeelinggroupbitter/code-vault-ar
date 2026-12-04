@@ -712,6 +712,12 @@
   {
    "d": "2024-11-27",
    "g": "PSA 9",
+   "usd": 239,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-11-27",
+   "g": "PSA 9",
    "usd": 280.0,
    "v": "eBay (auction, 24 bids)"
   },
@@ -734,22 +740,16 @@
    "v": "eBay (buy now)"
   },
   {
-   "d": "2024-06-29",
-   "g": "PSA 9",
-   "usd": 345.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2024-06-22",
-   "g": "PSA 7",
-   "usd": 60.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2024-06-20",
+   "d": "2024-07-17",
    "g": "PSA 8",
-   "usd": 125.0,
-   "v": "eBay (buy now)"
+   "usd": 99,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-07-10",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -766,7 +766,8 @@
   "Alt",
   "Fanatics",
   "Goldin",
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "story": [
   [
