@@ -1,0 +1,159 @@
+{
+ "id": "forretress-japanese-neo-discovery-holo-205",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Forretress #205 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "FORRETRESS",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics",
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 59,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 10",
+   "usd": 175.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-04",
+   "g": "CGC 10",
+   "usd": 194,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-06-20",
+   "g": "PSA 10",
+   "usd": 265,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 10",
+   "usd": 208.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-08",
+   "g": "PSA 10",
+   "usd": 228.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 10",
+   "usd": 324.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "CGC 10",
+   "usd": 115.2,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 10",
+   "usd": 255,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "PSA 9",
+   "usd": 55.2,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "PSA 10",
+   "usd": 115,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-08",
+   "g": "CGC 9.5",
+   "usd": 55.2,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "PSA 10",
+   "usd": 234,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2025-11-06",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-21",
+   "g": "PSA 10",
+   "usd": 64.8,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2025-03-10",
+   "g": "CGC Pristine 10",
+   "usd": 84,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2025-02-17",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-05",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-29",
+   "g": "PSA 10",
+   "usd": 69.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-11",
+   "g": "PSA 10",
+   "usd": 54.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}
