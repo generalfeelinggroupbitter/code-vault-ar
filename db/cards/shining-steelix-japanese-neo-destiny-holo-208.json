@@ -19,6 +19,7 @@
  "certs": {},
  "searched": [
   "Fanatics",
+  "Goldin",
   "eBay"
  ],
  "asOf": "2026-12-05",
@@ -46,6 +47,12 @@
    "g": "PSA 7",
    "usd": 330,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-16",
+   "g": "PSA 10",
+   "usd": 4507,
+   "v": "Goldin (auction)"
   }
  ]
 }

@@ -20,6 +20,7 @@
  "searched": [
   "Alt",
   "Fanatics",
+  "Goldin",
   "eBay"
  ],
  "asOf": "2026-12-05",
@@ -73,6 +74,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-10-26",
+   "g": "BGS 9.5",
+   "usd": 1586,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-10-18",
    "g": "PSA 7",
    "usd": 400,
@@ -101,6 +108,12 @@
    "g": "PSA 9",
    "usd": 797,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 9",
+   "usd": 915,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-07-11",
@@ -311,6 +324,24 @@
    "g": "PSA 10",
    "usd": 1325,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-24",
+   "g": "PSA 10",
+   "usd": 293,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 8",
+   "usd": 87,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-27",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "Goldin (auction)"
   }
  ]
 }
