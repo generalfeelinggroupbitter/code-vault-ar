@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1311 cards, 21521 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1311 cards, 21659 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8764,9 +8764,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Bugsy's Scizor #13 Holo
 `bugsy-s-scizor-japanese-vs-series-1st-edition-holo-13` · checked 2026-12-05 · -
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $4,920
-- **PSA 9**: 4 sales, newest 2026-12-01 at $1,100
-- **PSA 8**: 2 sales, newest 2026-11-23 at $492
+- **PSA 10**: 8 sales, newest 2026-11-30 at $4,920
+- **PSA 9**: 19 sales, newest 2026-12-01 at $1,100
+- **PSA 8**: 10 sales, newest 2026-11-23 at $492
+- **PSA 7**: 1 sale, newest 2026-09-30 at $750
+- **PSA 6**: 4 sales, newest 2026-05-14 at $300
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Clair's Blastoise #46 Holo
 `clair-s-blastoise-japanese-vs-series-1st-edition-holo-46` · checked 2026-12-05 · -
@@ -8792,19 +8794,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Tyranitar #90 Holo
 `karen-s-tyranitar-japanese-vs-series-1st-edition-holo-90` · checked 2026-12-05 · -
 
-- **PSA 10**: 10 sales, newest 2026-12-03 at $2,340
-- **PSA 9**: 5 sales, newest 2026-12-02 at $650
-- **PSA 8**: 1 sale, newest 2025-03-19 at $64
+- **PSA 10**: 20 sales, newest 2026-12-03 at $2,340
+- **PSA 9**: 8 sales, newest 2026-12-02 at $650
+- **PSA 8**: 3 sales, newest 2025-11-28 at $165
+- **PSA 7**: 2 sales, newest 2026-11-01 at $326
+- **PSA 6**: 1 sale, newest 2026-07-18 at $166
+- **PSA 2**: 1 sale, newest 2026-04-29 at $300
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Umbreon #91 Holo
 `karen-s-umbreon-japanese-vs-series-1st-edition-holo-91` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2026-09-10 at $13,420
-- **PSA 9**: 7 sales, newest 2026-12-03 at $5,200
-- **PSA 8**: 1 sale, newest 2026-12-02 at $3,000
-- **PSA 7**: 2 sales, newest 2026-11-29 at $2,127
-- **PSA 6**: 1 sale, newest 2026-11-29 at $1,676
+- **PSA 10**: 9 sales, newest 2026-09-20 at $14,000
+- **PSA 9**: 13 sales, newest 2026-12-03 at $5,200
+- **PSA 8**: 6 sales, newest 2026-12-02 at $3,000
+- **PSA 7**: 7 sales, newest 2026-11-29 at $2,127
+- **PSA 6**: 5 sales, newest 2026-11-29 at $1,676
+- **PSA 5**: 1 sale, newest 2025-12-30 at $960
 - **PSA 4**: 2 sales, newest 2026-11-29 at $1,500
+- **PSA 3**: 1 sale, newest 2025-09-03 at $550
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Lance's Charizard #97 Holo
 `lance-s-charizard-japanese-vs-series-1st-edition-holo-97` · checked 2026-12-05 · -
@@ -8855,16 +8862,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Suicune #96 Holo
 `rocket-s-suicune-japanese-vs-series-1st-edition-holo-96` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $1,715
-- **PSA 9**: 3 sales, newest 2026-11-29 at $620
-- **PSA 8**: 1 sale, newest 2026-11-30 at $312
+- **PSA 10**: 16 sales, newest 2026-12-03 at $1,715
+- **PSA 9**: 14 sales, newest 2026-11-29 at $620
+- **PSA 8**: 7 sales, newest 2026-11-30 at $312
+- **PSA 7**: 1 sale, newest 2026-05-29 at $192
+- **PSA 5**: 1 sale, newest 2026-10-25 at $206
+- **CGC 8**: 1 sale, newest 2026-05-09 at $300
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Tyranitar #142 Holo
 `rocket-s-tyranitar-japanese-vs-series-1st-edition-holo-142` · checked 2026-12-05 · -
 
-- **PSA 10**: 12 sales, newest 2026-08-31 at $2,135
-- **PSA 9**: 1 sale, newest 2024-06-27 at $85
-- **PSA 8**: 1 sale, newest 2026-11-30 at $420
+- **PSA 10**: 22 sales, newest 2026-10-27 at $3,090
+- **PSA 9**: 9 sales, newest 2026-11-27 at $777
+- **PSA 8**: 5 sales, newest 2026-11-30 at $420
+- **PSA 7**: 3 sales, newest 2026-11-20 at $379
+- **PSA 6**: 2 sales, newest 2026-07-20 at $250
 - **CGC 10**: 1 sale, newest 2026-04-30 at $1,000
 - **CGC 9**: 1 sale, newest 2026-09-28 at $531
 
