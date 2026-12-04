@@ -67,14 +67,57 @@
    "g": "PSA 8",
    "usd": 4920,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-15",
+   "g": "PSA 8",
+   "usd": 3500.0,
+   "v": "Heritage (auction, lot 58114)"
+  },
+  {
+   "d": "2025-06-28",
+   "g": "CGC 8.5",
+   "usd": 1375.0,
+   "v": "Heritage (auction, lot 37121)"
+  },
+  {
+   "d": "2024-05-18",
+   "g": "CGC Pristine 10",
+   "usd": 7500.0,
+   "v": "Heritage (auction, lot 36041)"
+  },
+  {
+   "d": "2023-03-01",
+   "g": "PSA 9",
+   "usd": 1020.0,
+   "v": "Heritage (auction, lot 56096)"
+  },
+  {
+   "d": "2022-03-05",
+   "g": "PSA 9",
+   "usd": 960.0,
+   "v": "Heritage (auction, lot 37127)"
+  },
+  {
+   "d": "2022-03-05",
+   "g": "CGC 9",
+   "usd": 900.0,
+   "v": "Heritage (auction, lot 37128)"
+  },
+  {
+   "d": "2022-02-15",
+   "g": "CGC 9",
+   "usd": 1050.0,
+   "v": "Heritage (auction, lot 68158)"
   }
  ],
  "noSales": [],
  "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [

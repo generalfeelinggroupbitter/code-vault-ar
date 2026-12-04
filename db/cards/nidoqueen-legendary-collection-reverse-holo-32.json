@@ -29,18 +29,81 @@
    "g": "CGC 8",
    "usd": 264,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "BGS 8",
+   "usd": 257.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 814.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "CGC 9",
+   "usd": 488.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "CGC Pristine 10",
+   "usd": 4942.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 10",
+   "usd": 3250.0,
+   "v": "Heritage (auction, lot 78129)"
+  },
+  {
+   "d": "2024-12-27",
+   "g": "PSA 7",
+   "usd": 89.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-09-15",
+   "g": "PSA 9",
+   "usd": 111.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2022-11-30",
+   "g": "CGC 9.5",
+   "usd": 240.0,
+   "v": "Heritage (auction, lot 60050)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "PSA 10",
+   "usd": 420.0,
+   "v": "Heritage (auction, lot 77074)"
+  },
+  {
+   "d": "2022-05-31",
+   "g": "CGC 8.5",
+   "usd": 75.0,
+   "v": "Heritage (auction, lot 70208)"
   }
  ],
  "noSales": [],
  "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Heritage",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

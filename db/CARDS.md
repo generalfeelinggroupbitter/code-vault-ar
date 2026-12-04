@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1161 cards, 16298 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1161 cards, 16593 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7493,12 +7493,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-30 at $3,720
 
 ## 2001 Pokémon Neo Discovery 1st Edition Umbreon #13/75 Holo
-`umbreon-neo-discovery-1st-edition-holo-13` · checked 2026-12-03 · Fanatics
+`umbreon-neo-discovery-1st-edition-holo-13` · checked 2026-12-04 · Fanatics, Heritage
 
 - **PSA 10**: 1 sale, newest 2026-11-20 at $87,000
-- **PSA 9**: 3 sales, newest 2026-11-23 at $6,000
-- **PSA 8**: 2 sales, newest 2026-11-23 at $3,600
+- **PSA 9**: 5 sales, newest 2026-11-23 at $6,000
+- **PSA 8**: 3 sales, newest 2026-11-23 at $3,600
 - **PSA 7**: 1 sale, newest 2026-11-23 at $1,860
+- **CGC 9**: 2 sales, newest 2022-03-05 at $900
+- **CGC 8.5**: 1 sale, newest 2025-06-28 at $1,375
+- **CGC Pristine 10**: 1 sale, newest 2024-05-18 at $7,500
 
 ## 2001 Pokémon Neo Discovery 1st Edition Unown A #14/75 Holo
 `unown-a-neo-discovery-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
@@ -7577,11 +7580,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $84
 
 ## 2001 Pokémon Neo Discovery Unlimited Umbreon #13/75 Holo
-`umbreon-neo-discovery-unlimited-holo-13` · checked 2026-12-03 · Fanatics
+`umbreon-neo-discovery-unlimited-holo-13` · checked 2026-12-04 · Fanatics, Heritage
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $1,590
+- **PSA 9**: 2 sales, newest 2026-11-16 at $1,590
 - **PSA 8**: 5 sales, newest 2026-12-01 at $880
 - **PSA 7**: 4 sales, newest 2026-11-30 at $528
+- **CGC 10**: 2 sales, newest 2026-05-14 at $2,750
 - **CGC 9**: 1 sale, newest 2026-11-30 at $840
 - **CGC 8**: 1 sale, newest 2026-11-30 at $564
 - **CGC 4**: 1 sale, newest 2026-11-23 at $264
@@ -7998,11 +8002,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-30 at $3,960
 
 ## 2002 Pokémon Aquapolis Holo Umbreon #H29/165
-`umbreon-aquapolis-holo-h29` · checked 2026-12-03 · Fanatics
+`umbreon-aquapolis-holo-h29` · checked 2026-12-04 · Fanatics, Heritage
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $96,000
+- **PSA 10**: 2 sales, newest 2026-11-30 at $96,000
 - **PSA 9**: 1 sale, newest 2026-11-23 at $6,000
 - **PSA 8**: 1 sale, newest 2026-11-30 at $3,000
+- **CGC 9**: 1 sale, newest 2022-07-21 at $720
 - **BGS 7.5**: 1 sale, newest 2026-11-23 at $1,650
 
 ## 2002 Pokémon Aquapolis Holo Vileplume #H31/165
@@ -9393,324 +9398,509 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-01 at $129
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Alakazam #1/110
-`alakazam-legendary-collection-reverse-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`alakazam-legendary-collection-reverse-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-05-13 at $17,500
-- **PSA 9**: 9 sales, newest 2026-12-01 at $2,785
+- **PSA 9**: 10 sales, newest 2026-12-01 at $2,785
 - **PSA 8**: 5 sales, newest 2026-10-29 at $3,399
 - **PSA 7**: 1 sale, newest 2026-11-30 at $731
 - **PSA 6**: 1 sale, newest 2026-12-02 at $785
 - **PSA 5**: 2 sales, newest 2026-11-30 at $384
+- **PSA 2**: 1 sale, newest 2026-06-22 at $226
 - **PSA 1**: 2 sales, newest 2026-12-02 at $450
 - **CGC 10**: 5 sales, newest 2026-07-29 at $2,900
 - **CGC 9.5**: 2 sales, newest 2026-12-02 at $1,475
 - **CGC 9**: 5 sales, newest 2026-11-30 at $1,110
-- **CGC 8.5**: 1 sale, newest 2025-04-16 at $325
+- **CGC 8.5**: 2 sales, newest 2026-05-25 at $758
+- **CGC 8**: 1 sale, newest 2026-10-05 at $1,502
 - **BGS 9**: 2 sales, newest 2026-11-07 at $2,676
 - **Raw**: 1 sale, newest 2026-12-01 at $256
 - **CGC 3.5**: 1 sale, newest 2026-11-29 at $350
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $11,041
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Arcanine #36/110
-`arcanine-legendary-collection-reverse-holo-36` · checked 2026-12-03 · Fanatics
+`arcanine-legendary-collection-reverse-holo-36` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-05-14 at $8,750
+- **PSA 9**: 1 sale, newest 2026-10-19 at $5,185
+- **PSA 8**: 1 sale, newest 2026-05-25 at $781
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $600
 - **PSA 8.5**: 1 sale, newest 2026-11-30 at $900
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Articuno #2/110
-`articuno-legendary-collection-reverse-holo-2` · checked 2026-12-03 · Fanatics
+`articuno-legendary-collection-reverse-holo-2` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $2,520
+- **PSA 9**: 2 sales, newest 2026-11-30 at $2,520
+- **CGC 8.5**: 1 sale, newest 2026-10-05 at $1,830
+- **BGS 9.5**: 1 sale, newest 2026-05-25 at $4,335
 - **CGC 4**: 1 sale, newest 2026-11-30 at $252
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $9,217
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Beedrill #20/110
-`beedrill-legendary-collection-reverse-holo-20` · checked 2026-12-03 · Fanatics
+`beedrill-legendary-collection-reverse-holo-20` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-05-14 at $2,500
+- **PSA 8**: 1 sale, newest 2026-06-08 at $287
 - **CGC 9**: 1 sale, newest 2026-11-30 at $276
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $4,271
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Bill #108/110
-`bill-legendary-collection-reverse-holo-108` · checked 2026-12-03 · Fanatics
+`bill-legendary-collection-reverse-holo-108` · checked 2026-12-04 · Fanatics, Goldin
 
+- **CGC 8.5**: 1 sale, newest 2026-10-05 at $238
 - **CGC 5.5**: 1 sale, newest 2026-11-30 at $65
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Bulbasaur #68/110
-`bulbasaur-legendary-collection-reverse-holo-68` · checked 2026-12-03 · Fanatics
+`bulbasaur-legendary-collection-reverse-holo-68` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 2 sales, newest 2026-06-08 at $1,556
+- **CGC 9**: 1 sale, newest 2026-09-28 at $2,087
 - **CGC 5**: 1 sale, newest 2026-11-30 at $372
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Butterfree #21/110
-`butterfree-legendary-collection-reverse-holo-21` · checked 2026-12-03 · Fanatics
+`butterfree-legendary-collection-reverse-holo-21` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 5**: 1 sale, newest 2023-12-22 at $33
 - **CGC 9**: 1 sale, newest 2026-11-30 at $384
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Charizard #3/110
-`charizard-legendary-collection-reverse-holo-3` · checked 2026-12-03 · Fanatics
+`charizard-legendary-collection-reverse-holo-3` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 3**: 1 sale, newest 2026-11-30 at $1,530
+- **PSA 10**: 8 sales, newest 2026-10-26 at $463,600
+- **PSA 9**: 5 sales, newest 2026-11-30 at $21,350
+- **PSA 8**: 4 sales, newest 2025-08-22 at $4,880
+- **PSA 7**: 2 sales, newest 2026-11-09 at $8,540
+- **PSA 5**: 1 sale, newest 2026-02-23 at $2,100
+- **PSA 3**: 2 sales, newest 2026-11-30 at $1,530
+- **CGC 10**: 3 sales, newest 2026-08-10 at $27,451
 - **CGC 9**: 1 sale, newest 2026-11-30 at $7,200
+- **CGC 8**: 1 sale, newest 2022-03-05 at $1,200
+- **BGS 9.5**: 1 sale, newest 2026-10-26 at $45,140
+- **BGS 9**: 2 sales, newest 2026-02-16 at $6,201
+- **BGS 8.5**: 1 sale, newest 2026-01-26 at $2,928
+- **PSA 1.5**: 1 sale, newest 2026-11-16 at $1,830
+- **PSA 8.5**: 1 sale, newest 2026-06-01 at $9,773
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Charmander #70/110
-`charmander-legendary-collection-reverse-holo-70` · checked 2026-12-03 · Fanatics
+`charmander-legendary-collection-reverse-holo-70` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2026-06-15 at $1,049
+- **CGC 9.5**: 1 sale, newest 2026-11-23 at $1,464
 - **CGC 9**: 1 sale, newest 2026-11-30 at $1,050
+- **BGS 8**: 1 sale, newest 2026-11-09 at $1,830
+- **CGC 7.5**: 1 sale, newest 2026-09-28 at $610
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Blastoise #4/110
-`dark-blastoise-legendary-collection-reverse-holo-4` · checked 2026-12-03 · Fanatics
+`dark-blastoise-legendary-collection-reverse-holo-4` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-11-30 at $43,920
 - **PSA 9**: 1 sale, newest 2026-11-30 at $3,480
+- **PSA 8**: 4 sales, newest 2026-11-30 at $2,080
 - **PSA 7**: 1 sale, newest 2026-11-30 at $1,380
 - **PSA 1**: 1 sale, newest 2026-12-01 at $899
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Dragonair #38/110
-`dark-dragonair-legendary-collection-reverse-holo-38` · checked 2026-12-03 · Fanatics
+`dark-dragonair-legendary-collection-reverse-holo-38` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-06-18 at $1,342
+- **PSA 8**: 1 sale, newest 2026-10-19 at $4,371
+- **PSA 6**: 1 sale, newest 2024-02-18 at $73
 - **BGS 9**: 1 sale, newest 2026-12-01 at $1,177
 - **CGC Authentic**: 1 sale, newest 2026-12-01 at $300
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $8,037
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Dragonite #5/110
-`dark-dragonite-legendary-collection-reverse-holo-5` · checked 2026-12-03 · Fanatics
+`dark-dragonite-legendary-collection-reverse-holo-5` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $5,640
+- **PSA 9**: 2 sales, newest 2026-11-30 at $5,640
+- **PSA 1**: 1 sale, newest 2026-03-23 at $459
+- **CGC 10**: 1 sale, newest 2026-10-26 at $12,200
+- **CGC 9.5**: 1 sale, newest 2026-09-28 at $10,370
+- **CGC 9**: 1 sale, newest 2026-06-08 at $2,563
 - **CGC 8**: 1 sale, newest 2026-11-30 at $1,350
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Persian #6/110
-`dark-persian-legendary-collection-reverse-holo-6` · checked 2026-12-03 · Fanatics
+`dark-persian-legendary-collection-reverse-holo-6` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $396
+- **PSA 10**: 1 sale, newest 2026-09-19 at $38,750
+- **PSA 9**: 1 sale, newest 2024-06-16 at $148
+- **PSA 8**: 3 sales, newest 2026-11-30 at $396
 - **PSA 7**: 1 sale, newest 2026-11-30 at $300
 - **PSA 1**: 1 sale, newest 2026-11-30 at $192
+- **CGC 8**: 1 sale, newest 2026-07-22 at $209
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $6,817
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Raichu #7/110
-`dark-raichu-legendary-collection-reverse-holo-7` · checked 2026-12-03 · Fanatics
+`dark-raichu-legendary-collection-reverse-holo-7` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-11-30 at $54,900
+- **PSA 9**: 1 sale, newest 2026-05-25 at $1,973
+- **PSA 8**: 1 sale, newest 2026-10-26 at $2,532
 - **PSA 3**: 1 sale, newest 2026-11-30 at $234
 - **PSA 7.5**: 1 sale, newest 2026-11-30 at $600
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Slowbro #8/110
-`dark-slowbro-legendary-collection-reverse-holo-8` · checked 2026-12-03 · Fanatics
+`dark-slowbro-legendary-collection-reverse-holo-8` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-06-18 at $878
+- **PSA 8**: 1 sale, newest 2026-05-25 at $397
 - **CGC 9**: 1 sale, newest 2026-11-30 at $432
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Vaporeon #9/110
-`dark-vaporeon-legendary-collection-reverse-holo-9` · checked 2026-12-03 · Fanatics
+`dark-vaporeon-legendary-collection-reverse-holo-9` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $1,440
+- **PSA 10**: 2 sales, newest 2026-09-19 at $137,500
+- **PSA 9**: 2 sales, newest 2026-10-26 at $4,271
+- **PSA 8**: 3 sales, newest 2026-11-30 at $1,440
+- **PSA 6**: 1 sale, newest 2024-02-18 at $93
 - **CGC 9**: 1 sale, newest 2026-11-30 at $1,320
+- **CGC 8.5**: 1 sale, newest 2026-10-05 at $1,680
 - **CGC 5.5**: 1 sale, newest 2026-12-01 at $912
+- **CGC 6.5**: 1 sale, newest 2025-03-26 at $179
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dewgong #40/110
-`dewgong-legendary-collection-reverse-holo-40` · checked 2026-12-03 · Fanatics
+`dewgong-legendary-collection-reverse-holo-40` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-05-14 at $5,000
+- **PSA 8**: 1 sale, newest 2026-05-25 at $214
+- **PSA 7**: 1 sale, newest 2026-10-19 at $445
 - **PSA 1**: 1 sale, newest 2026-11-30 at $180
+- **CGC 9.5**: 1 sale, newest 2026-09-28 at $611
 - **CGC 7.5**: 1 sale, newest 2026-11-30 at $199
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Drowzee #73/110
-`drowzee-legendary-collection-reverse-holo-73` · checked 2026-12-03 · Fanatics
+`drowzee-legendary-collection-reverse-holo-73` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-09-19 at $50,000
+- **PSA 8**: 1 sale, newest 2026-10-19 at $510
 - **CGC 9**: 1 sale, newest 2026-11-30 at $348
+- **CGC 8**: 1 sale, newest 2026-06-08 at $244
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Eevee #74/110
-`eevee-legendary-collection-reverse-holo-74` · checked 2026-12-03 · Fanatics
+`eevee-legendary-collection-reverse-holo-74` · checked 2026-12-04 · Fanatics, Goldin
 
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $1,200
+- **PSA 9**: 2 sales, newest 2026-11-23 at $6,710
+- **PSA 6**: 1 sale, newest 2023-08-04 at $89
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $1,200
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $22,116
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Electrode #22/110
-`electrode-legendary-collection-reverse-holo-22` · checked 2026-12-03 · Fanatics
+`electrode-legendary-collection-reverse-holo-22` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-10-26 at $9,455
+- **PSA 9**: 2 sales, newest 2026-06-18 at $573
 - **PSA 5**: 1 sale, newest 2026-11-30 at $156
+- **PSA 3**: 1 sale, newest 2026-02-23 at $43
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $3,417
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Energy Retrieval #107/110
-`energy-retrieval-legendary-collection-reverse-holo-107` · checked 2026-12-03 · Fanatics
+`energy-retrieval-legendary-collection-reverse-holo-107` · checked 2026-12-04 · Fanatics, Goldin
 
-- **CGC 8**: 1 sale, newest 2026-11-30 at $89
+- **PSA 7**: 1 sale, newest 2023-12-22 at $22
+- **CGC 8**: 2 sales, newest 2026-11-30 at $89
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $7,930
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Flareon #10/110
-`flareon-legendary-collection-reverse-holo-10` · checked 2026-12-03 · Fanatics
+`flareon-legendary-collection-reverse-holo-10` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-10-26 at $5,490
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $564
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Gengar #11/110
-`gengar-legendary-collection-reverse-holo-11` · checked 2026-12-03 · Fanatics
+`gengar-legendary-collection-reverse-holo-11` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 6**: 1 sale, newest 2026-11-30 at $3,240
+- **PSA 8**: 1 sale, newest 2026-06-08 at $5,185
+- **PSA 7**: 4 sales, newest 2026-11-30 at $3,965
+- **PSA 6**: 3 sales, newest 2026-11-30 at $3,240
+- **PSA 5**: 1 sale, newest 2025-06-06 at $336
+- **PSA 1**: 1 sale, newest 2026-11-30 at $946
 - **BGS 8.5**: 1 sale, newest 2026-11-30 at $5,160
+- **BGS 4.5**: 1 sale, newest 2026-11-30 at $1,468
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Golduck #43/110
-`golduck-legendary-collection-reverse-holo-43` · checked 2026-12-03 · Fanatics
+`golduck-legendary-collection-reverse-holo-43` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 8**: 2 sales, newest 2026-05-25 at $281
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $516
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Growlithe #45/110
-`growlithe-legendary-collection-reverse-holo-45` · checked 2026-12-03 · Fanatics
+`growlithe-legendary-collection-reverse-holo-45` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $1,020
-- **PSA 7**: 1 sale, newest 2026-11-30 at $324
+- **PSA 8**: 2 sales, newest 2026-10-19 at $1,037
+- **PSA 7**: 2 sales, newest 2026-11-30 at $324
 - **BGS 8.5**: 1 sale, newest 2026-11-30 at $444
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Gyarados #12/110
-`gyarados-legendary-collection-reverse-holo-12` · checked 2026-12-03 · Fanatics
+`gyarados-legendary-collection-reverse-holo-12` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2026-05-25 at $1,098
 - **PSA 7**: 1 sale, newest 2026-11-30 at $1,470
+- **PSA 4**: 1 sale, newest 2023-09-08 at $73
+- **CGC 10**: 1 sale, newest 2025-10-19 at $2,562
+- **CGC 9.5**: 1 sale, newest 2026-09-28 at $13,752
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Haunter #46/110
-`haunter-legendary-collection-reverse-holo-46` · checked 2026-12-03 · Fanatics
+`haunter-legendary-collection-reverse-holo-46` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-12-02 at $1,400
+- **PSA 8**: 4 sales, newest 2026-12-02 at $1,400
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $11,941
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Ivysaur #47/110
-`ivysaur-legendary-collection-reverse-holo-47` · checked 2026-12-03 · Fanatics
+`ivysaur-legendary-collection-reverse-holo-47` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-05-14 at $8,125
+- **PSA 9**: 1 sale, newest 2026-06-18 at $947
+- **PSA 8**: 1 sale, newest 2026-10-19 at $2,074
 - **PSA 6**: 1 sale, newest 2026-11-30 at $408
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Kabuto #48/110
-`kabuto-legendary-collection-reverse-holo-48` · checked 2026-12-03 · Fanatics
+`kabuto-legendary-collection-reverse-holo-48` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2022-11-10 at $396
+- **PSA 9**: 1 sale, newest 2026-01-12 at $305
+- **PSA 8**: 3 sales, newest 2026-10-19 at $702
 - **PSA 5**: 1 sale, newest 2026-11-30 at $186
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $276
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $276
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Kabutops #27/110
-`kabutops-legendary-collection-reverse-holo-27` · checked 2026-12-03 · Fanatics
+`kabutops-legendary-collection-reverse-holo-27` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-12-02 at $11,000
+- **PSA 9**: 1 sale, newest 2026-06-08 at $555
+- **CGC 9**: 1 sale, newest 2026-09-28 at $580
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $8,037
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Machoke #51/110
-`machoke-legendary-collection-reverse-holo-51` · checked 2026-12-03 · Fanatics
+`machoke-legendary-collection-reverse-holo-51` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-12-01 at $425
+- **PSA 10**: 1 sale, newest 2026-05-14 at $3,750
+- **PSA 8**: 2 sales, newest 2026-12-01 at $425
+- **CGC 9**: 1 sale, newest 2026-09-28 at $398
+- **BGS 7.5**: 1 sale, newest 2026-11-09 at $221
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $5,795
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Machop #79/110
-`machop-legendary-collection-reverse-holo-79` · checked 2026-12-03 · Fanatics
+`machop-legendary-collection-reverse-holo-79` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-05-14 at $2,625
+- **PSA 9**: 2 sales, newest 2026-10-19 at $1,952
+- **PSA 8**: 1 sale, newest 2026-06-08 at $336
+- **CGC 9**: 1 sale, newest 2026-09-28 at $576
 - **CGC 5.5**: 1 sale, newest 2026-11-30 at $138
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Magikarp #52/110
-`magikarp-legendary-collection-reverse-holo-52` · checked 2026-12-03 · Fanatics
+`magikarp-legendary-collection-reverse-holo-52` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 8**: 2 sales, newest 2026-11-30 at $1,470
-- **PSA 7**: 1 sale, newest 2026-11-30 at $660
+- **PSA 8**: 3 sales, newest 2026-11-30 at $1,470
+- **PSA 7**: 2 sales, newest 2026-11-30 at $660
 - **PSA 5**: 1 sale, newest 2026-11-30 at $528
+- **CGC 10**: 1 sale, newest 2026-10-26 at $19,886
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Meowth #53/110
-`meowth-legendary-collection-reverse-holo-53` · checked 2026-12-03 · Fanatics
+`meowth-legendary-collection-reverse-holo-53` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,830
+- **PSA 9**: 2 sales, newest 2026-11-30 at $1,830
 - **PSA 8**: 2 sales, newest 2026-11-30 at $1,110
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $576
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $576
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Metapod #54/110
-`metapod-legendary-collection-reverse-holo-54` · checked 2026-12-03 · Fanatics
+`metapod-legendary-collection-reverse-holo-54` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2022-11-10 at $408
+- **PSA 8**: 2 sales, newest 2026-10-19 at $477
 - **PSA 7**: 1 sale, newest 2026-11-30 at $192
+- **CGC 9**: 1 sale, newest 2026-09-28 at $287
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Mewtwo #29/110
-`mewtwo-legendary-collection-reverse-holo-29` · checked 2026-12-03 · Fanatics
+`mewtwo-legendary-collection-reverse-holo-29` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-10-26 at $200,080
+- **PSA 9**: 1 sale, newest 2026-11-30 at $11,895
+- **PSA 8**: 1 sale, newest 2023-10-27 at $307
+- **PSA 7**: 1 sale, newest 2026-07-06 at $1,403
+- **BGS 8.5**: 1 sale, newest 2026-06-15 at $1,842
 - **CGC 2**: 1 sale, newest 2026-11-30 at $576
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Moltres #30/110
-`moltres-legendary-collection-reverse-holo-30` · checked 2026-12-03 · Fanatics
+`moltres-legendary-collection-reverse-holo-30` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $2,100
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $456
+- **BGS 9**: 1 sale, newest 2026-05-25 at $763
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Muk #16/110
-`muk-legendary-collection-reverse-holo-16` · checked 2026-12-03 · Fanatics
+`muk-legendary-collection-reverse-holo-16` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-05-14 at $2,500
+- **PSA 9**: 1 sale, newest 2026-06-18 at $805
+- **PSA 8**: 1 sale, newest 2026-10-19 at $671
 - **CGC 3**: 1 sale, newest 2026-11-30 at $132
+- **PSA 1.5**: 1 sale, newest 2026-11-16 at $201
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Mysterious Fossil #109/110
-`mysterious-fossil-legendary-collection-reverse-holo-109` · checked 2026-12-03 · Fanatics
+`mysterious-fossil-legendary-collection-reverse-holo-109` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $372
+- **PSA 8**: 2 sales, newest 2026-10-19 at $207
 - **PSA 7**: 1 sale, newest 2026-11-30 at $126
+- **CGC 8.5**: 1 sale, newest 2026-10-05 at $506
+- **PSA 1.5**: 1 sale, newest 2026-11-16 at $397
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Nidoqueen #32/110
-`nidoqueen-legendary-collection-reverse-holo-32` · checked 2026-12-03 · Fanatics
+`nidoqueen-legendary-collection-reverse-holo-32` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-05-14 at $3,250
+- **PSA 9**: 1 sale, newest 2023-09-15 at $111
+- **PSA 8**: 1 sale, newest 2026-10-19 at $814
+- **PSA 7**: 1 sale, newest 2024-12-27 at $89
+- **CGC 9.5**: 1 sale, newest 2022-11-30 at $240
+- **CGC 9**: 1 sale, newest 2026-09-28 at $488
+- **CGC 8.5**: 1 sale, newest 2022-05-31 at $75
 - **CGC 8**: 1 sale, newest 2026-11-30 at $264
+- **BGS 8**: 1 sale, newest 2026-11-09 at $257
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $4,942
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Nidoran #83/110
-`nidoran-legendary-collection-reverse-holo-83` · checked 2026-12-03 · Fanatics
+`nidoran-legendary-collection-reverse-holo-83` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-06-18 at $592
+- **PSA 8**: 2 sales, newest 2026-10-19 at $336
 - **PSA 7**: 1 sale, newest 2026-11-30 at $252
+- **PSA 4**: 1 sale, newest 2026-10-26 at $109
+- **CGC 8**: 1 sale, newest 2026-10-05 at $339
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Nidorino #56/110
-`nidorino-legendary-collection-reverse-holo-56` · checked 2026-12-03 · Fanatics
+`nidorino-legendary-collection-reverse-holo-56` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-05-14 at $2,500
+- **PSA 9**: 1 sale, newest 2026-06-18 at $549
+- **PSA 8**: 1 sale, newest 2023-12-22 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $2,868
 - **PSA 8.5**: 1 sale, newest 2026-11-30 at $276
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Onix #84/110
-`onix-legendary-collection-reverse-holo-84` · checked 2026-12-03 · Fanatics
+`onix-legendary-collection-reverse-holo-84` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2022-11-10 at $384
+- **PSA 9**: 1 sale, newest 2026-10-19 at $1,713
+- **PSA 8**: 2 sales, newest 2026-01-12 at $220
+- **CGC 10**: 1 sale, newest 2026-09-28 at $3,081
 - **CGC 9**: 2 sales, newest 2026-11-30 at $403
+- **BGS 9.5**: 1 sale, newest 2026-11-30 at $1,342
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $5,186
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Pidgeot #33/110
-`pidgeot-legendary-collection-reverse-holo-33` · checked 2026-12-03 · Fanatics
+`pidgeot-legendary-collection-reverse-holo-33` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-01-12 at $189
+- **PSA 8**: 3 sales, newest 2026-10-26 at $831
+- **CGC 8**: 1 sale, newest 2026-09-28 at $227
 - **BGS 9.5**: 1 sale, newest 2026-11-30 at $1,050
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Pikachu #86/110
-`pikachu-legendary-collection-reverse-holo-86` · checked 2026-12-03 · Fanatics
+`pikachu-legendary-collection-reverse-holo-86` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 8**: 2 sales, newest 2026-12-02 at $6,400
+- **PSA 10**: 2 sales, newest 2026-11-30 at $199,808
+- **PSA 8**: 4 sales, newest 2026-12-02 at $6,400
 - **PSA 7**: 1 sale, newest 2026-11-30 at $3,600
 - **PSA 5**: 1 sale, newest 2026-11-30 at $1,410
+- **CGC 10**: 1 sale, newest 2026-09-28 at $78,080
+- **CGC 9**: 1 sale, newest 2026-11-23 at $6,714
+- **CGC 8**: 2 sales, newest 2026-12-02 at $3,250
+- **BGS 9.5**: 1 sale, newest 2026-08-16 at $32,940
+- **BGS 8.5**: 1 sale, newest 2026-10-26 at $12,444
+- **BGS 7.5**: 1 sale, newest 2026-11-16 at $2,929
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Pokemon Breeder #102/110
-`pokemon-breeder-legendary-collection-reverse-holo-102` · checked 2026-12-03 · Fanatics
+`pokemon-breeder-legendary-collection-reverse-holo-102` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-06-08 at $458
 - **PSA 6**: 1 sale, newest 2026-11-30 at $113
+- **CGC 9.5**: 1 sale, newest 2026-09-28 at $495
 - **CGC 5.5**: 1 sale, newest 2026-11-30 at $72
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Psyduck #88/110
-`psyduck-legendary-collection-reverse-holo-88` · checked 2026-12-03 · Fanatics
+`psyduck-legendary-collection-reverse-holo-88` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-09-19 at $200,000
 - **PSA 9**: 1 sale, newest 2026-11-30 at $4,560
+- **PSA 8**: 2 sales, newest 2026-10-19 at $5,286
 - **PSA 7**: 1 sale, newest 2026-11-30 at $1,950
+- **CGC 9.5**: 1 sale, newest 2026-10-05 at $10,980
+- **CGC 7**: 1 sale, newest 2023-08-18 at $97
+- **CGC Pristine 10**: 2 sales, newest 2026-10-12 at $86,620
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Rapidash #60/110
-`rapidash-legendary-collection-reverse-holo-60` · checked 2026-12-03 · Fanatics
+`rapidash-legendary-collection-reverse-holo-60` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-05-14 at $3,000
+- **PSA 8**: 1 sale, newest 2026-10-19 at $680
 - **CGC 10**: 1 sale, newest 2026-11-30 at $2,190
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $5,186
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Sandshrew #91/110
-`sandshrew-legendary-collection-reverse-holo-91` · checked 2026-12-03 · Fanatics
+`sandshrew-legendary-collection-reverse-holo-91` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $372
+- **PSA 9**: 2 sales, newest 2026-06-18 at $367
+- **PSA 8**: 3 sales, newest 2026-11-30 at $372
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Seel #92/110
-`seel-legendary-collection-reverse-holo-92` · checked 2026-12-03 · Fanatics
+`seel-legendary-collection-reverse-holo-92` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 2 sales, newest 2026-11-30 at $634
 - **PSA 8**: 1 sale, newest 2026-11-30 at $312
+- **CGC 9**: 1 sale, newest 2026-09-28 at $337
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Slowpoke #93/110
-`slowpoke-legendary-collection-reverse-holo-93` · checked 2026-12-03 · Fanatics
+`slowpoke-legendary-collection-reverse-holo-93` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-10-19 at $5,917
+- **PSA 8**: 2 sales, newest 2026-06-08 at $489
+- **CGC 10**: 1 sale, newest 2023-09-24 at $575
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $4,200
+- **CGC 8.5**: 1 sale, newest 2026-10-05 at $2,707
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Snorlax #64/110
-`snorlax-legendary-collection-reverse-holo-64` · checked 2026-12-03 · Fanatics
+`snorlax-legendary-collection-reverse-holo-64` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 8**: 1 sale, newest 2026-11-02 at $4,575
 - **PSA 6**: 1 sale, newest 2026-11-30 at $1,440
+- **PSA 4**: 1 sale, newest 2023-12-22 at $99
+- **CGC 10**: 1 sale, newest 2026-10-26 at $13,420
+- **CGC 9**: 1 sale, newest 2026-09-28 at $10,501
+- **CGC 8.5**: 1 sale, newest 2026-12-02 at $2,688
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Squirtle #95/110
-`squirtle-legendary-collection-reverse-holo-95` · checked 2026-12-03 · Fanatics
+`squirtle-legendary-collection-reverse-holo-95` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-11-30 at $49,410
+- **PSA 8**: 1 sale, newest 2026-06-08 at $976
 - **PSA 5**: 2 sales, newest 2026-11-30 at $504
+- **CGC 10**: 1 sale, newest 2026-09-28 at $24,592
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Tauros #65/110
-`tauros-legendary-collection-reverse-holo-65` · checked 2026-12-03 · Fanatics
+`tauros-legendary-collection-reverse-holo-65` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-01-12 at $293
+- **PSA 8**: 1 sale, newest 2026-10-19 at $494
 - **PSA 3**: 1 sale, newest 2026-11-30 at $249
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Tentacool #96/110
-`tentacool-legendary-collection-reverse-holo-96` · checked 2026-12-03 · Fanatics
+`tentacool-legendary-collection-reverse-holo-96` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
+- **PSA 10**: 1 sale, newest 2022-11-10 at $492
+- **PSA 8**: 2 sales, newest 2026-10-19 at $549
 - **PSA 6**: 1 sale, newest 2026-11-30 at $108
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Venusaur #18/110
-`venusaur-legendary-collection-reverse-holo-18` · checked 2026-12-03 · Fanatics
+`venusaur-legendary-collection-reverse-holo-18` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $2,640
+- **PSA 10**: 1 sale, newest 2026-05-14 at $16,875
+- **PSA 9**: 2 sales, newest 2026-11-30 at $2,640
+- **PSA 8**: 3 sales, newest 2026-03-23 at $999
+- **CGC 10**: 1 sale, newest 2026-09-28 at $13,420
+- **BGS 9**: 1 sale, newest 2022-11-30 at $408
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Ampharos #1/105 Holo
 `dark-ampharos-neo-destiny-1st-edition-holo-1` · checked 2026-12-04 · Fanatics, Heritage
@@ -10131,11 +10321,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-23 at $4,200
 
 ## 2002 Pokémon Skyridge Holo Umbreon #H30/165
-`umbreon-skyridge-holo-h30` · checked 2026-12-03 · Fanatics
+`umbreon-skyridge-holo-h30` · checked 2026-12-04 · Fanatics, Heritage
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $9,300
+- **PSA 10**: 1 sale, newest 2022-06-11 at $3,240
+- **PSA 9**: 2 sales, newest 2026-11-30 at $9,300
 - **PSA 5**: 1 sale, newest 2026-11-30 at $2,250
-- **BGS 9.5**: 1 sale, newest 2026-11-23 at $8,400
+- **BGS 9.5**: 2 sales, newest 2026-11-23 at $8,400
 
 ## 2002 Pokémon Skyridge Holo Vaporeon #H31/165
 `vaporeon-skyridge-holo-h31` · checked 2026-12-03 · Fanatics
@@ -10449,7 +10640,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 3 sales, newest 2024-04-05 at $32
 
 ## 2007 Pokémon POP Series 5 Umbreon Gold Star #17
-`umbreon-pop-series-5-gold-star-17` · checked 2026-12-03 · eBay (3-year)
+`umbreon-pop-series-5-gold-star-17` · checked 2026-12-04 · eBay (3-year), Heritage
 
 - **PSA 9**: 1 sale, newest 2026-10-04 at $76,100
 - **PSA 8**: 1 sale, newest 2026-11-26 at $22,700
@@ -10457,6 +10648,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-10-20 at $15,999
 - **PSA 2**: 1 sale, newest 2026-10-13 at $14,000
 - **PSA 1**: 2 sales, newest 2026-11-03 at $11,211
+- **BGS 8.5**: 1 sale, newest 2022-03-04 at $2,640
+- **CGC 6**: 1 sale, newest 2022-03-05 at $1,320
 - **PSA 2.5**: 1 sale, newest 2026-11-20 at $14,100
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
@@ -10535,11 +10728,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-03 at $240
 
 ## 2021 Pokémon Evolving Skies Umbreon VMAX #215/203 Alternate Art
-`umbreon-vmax-evolving-skies-alt-art-215` · checked 2026-12-03 · eBay (3-year)
+`umbreon-vmax-evolving-skies-alt-art-215` · checked 2026-12-04 · eBay (3-year), Heritage
 
-- **PSA 10**: 26 sales, newest 2026-12-02 at $3,200
-- **PSA 9**: 3 sales, newest 2026-11-26 at $1,776
+- **PSA 10**: 29 sales, newest 2026-12-02 at $3,200
+- **PSA 9**: 4 sales, newest 2026-11-26 at $1,776
 - **PSA 8**: 4 sales, newest 2026-11-28 at $1,825
+- **BGS 9.5**: 1 sale, newest 2025-12-13 at $2,375
+- **BGS 10 Black Label**: 1 sale, newest 2026-06-27 at $32,500
+- **CGC Pristine 10**: 2 sales, newest 2023-12-20 at $1,125
 - **PSA 1.5**: 1 sale, newest 2026-11-24 at $710
 
 ## 2021 Pokémon Fusion Strike Gengar VMAX #271/264 Alternate Art

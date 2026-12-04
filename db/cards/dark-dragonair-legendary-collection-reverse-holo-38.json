@@ -35,18 +35,44 @@
    "g": "CGC Authentic",
    "usd": 300,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 4371.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "CGC Pristine 10",
+   "usd": 8037.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 9",
+   "usd": 1342.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-02-18",
+   "g": "PSA 6",
+   "usd": 73.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

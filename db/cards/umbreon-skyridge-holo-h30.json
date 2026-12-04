@@ -45,14 +45,33 @@
    "g": "BGS 9.5",
    "usd": 8400,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-10-04",
+   "g": "BGS 9.5",
+   "usd": 2500.0,
+   "v": "Heritage (auction, lot 56168)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 10",
+   "usd": 3240.0,
+   "v": "Heritage (auction, lot 36226)"
+  },
+  {
+   "d": "2021-07-24",
+   "g": "PSA 9",
+   "usd": 1200.0,
+   "v": "Heritage (auction, lot 36150)"
   }
  ],
  "noSales": [],
  "note": "Regular holo. The reverse-holo version is a different card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [

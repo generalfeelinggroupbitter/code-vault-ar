@@ -109,14 +109,33 @@
    "g": "PSA 7",
    "usd": 576,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "CGC 10",
+   "usd": 2750.0,
+   "v": "Heritage (auction, lot 78107)"
+  },
+  {
+   "d": "2025-08-08",
+   "g": "PSA 9",
+   "usd": 875.0,
+   "v": "Heritage (auction, lot 36131)"
+  },
+  {
+   "d": "2023-09-24",
+   "g": "CGC 10",
+   "usd": 718.75,
+   "v": "Heritage (auction, lot 37052)"
   }
  ],
  "noSales": [],
  "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [

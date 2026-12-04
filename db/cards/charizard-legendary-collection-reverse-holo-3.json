@@ -26,6 +26,12 @@
  "sales": [
   {
    "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 21350.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
    "g": "PSA 3",
    "usd": 1530,
    "v": "Fanatics (auction)"
@@ -35,18 +41,201 @@
    "g": "CGC 9",
    "usd": 7200,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 1.5",
+   "usd": 1830.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 7",
+   "usd": 8540.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 463600.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "BGS 9.5",
+   "usd": 45140.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 7",
+   "usd": 10370.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 575000.0,
+   "v": "Heritage (auction, lot 36048)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "CGC 10",
+   "usd": 27451.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 9",
+   "usd": 15860.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 10",
+   "usd": 122000.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "PSA 8.5",
+   "usd": 9773.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 10",
+   "usd": 81250.0,
+   "v": "Heritage (auction, lot 36089)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "PSA 5",
+   "usd": 2100.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "BGS 9",
+   "usd": 6201.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-09",
+   "g": "BGS 9",
+   "usd": 6161.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-01-26",
+   "g": "BGS 8.5",
+   "usd": 2928.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 10",
+   "usd": 56250.0,
+   "v": "Heritage (auction, lot 36084)"
+  },
+  {
+   "d": "2025-08-22",
+   "g": "PSA 8",
+   "usd": 4880.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "CGC 10",
+   "usd": 10492.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 9",
+   "usd": 6405.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 8",
+   "usd": 3843.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-11-08",
+   "g": "PSA 3",
+   "usd": 683.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-07-21",
+   "g": "PSA 8",
+   "usd": 1648.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-05-18",
+   "g": "PSA 10",
+   "usd": 15000.0,
+   "v": "Heritage (auction, lot 36044)"
+  },
+  {
+   "d": "2024-03-06",
+   "g": "PSA 9",
+   "usd": 2875.0,
+   "v": "Heritage (auction, lot 56067)"
+  },
+  {
+   "d": "2023-12-21",
+   "g": "PSA 8",
+   "usd": 1861.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-21",
+   "g": "PSA 10",
+   "usd": 11875.0,
+   "v": "Heritage (auction, lot 36076)"
+  },
+  {
+   "d": "2023-09-23",
+   "g": "CGC 10",
+   "usd": 11250.0,
+   "v": "Heritage (auction, lot 36038)"
+  },
+  {
+   "d": "2023-04-22",
+   "g": "PSA 9",
+   "usd": 3250.0,
+   "v": "Heritage (auction, lot 37109)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 10",
+   "usd": 10800.0,
+   "v": "Heritage (auction, lot 36210)"
+  },
+  {
+   "d": "2022-03-05",
+   "g": "CGC 8",
+   "usd": 1200.0,
+   "v": "Heritage (auction, lot 37115)"
   }
  ],
  "noSales": [],
  "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Heritage",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

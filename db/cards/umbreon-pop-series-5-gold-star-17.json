@@ -63,14 +63,27 @@
    "g": "PSA 1",
    "usd": 12999,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2022-03-05",
+   "g": "CGC 6",
+   "usd": 1320.0,
+   "v": "Heritage (auction, lot 37156)"
+  },
+  {
+   "d": "2022-03-04",
+   "g": "BGS 8.5",
+   "usd": 2640.0,
+   "v": "Heritage (auction, lot 36176)"
   }
  ],
  "noSales": [],
  "note": "Original 2007 Gold Star. The 2021 Celebrations Classic Collection reprint is a different, far cheaper card; two listings that were really the reprint were left out.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "grail",
  "lang": "en",
  "searched": [

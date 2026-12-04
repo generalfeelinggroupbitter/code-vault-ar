@@ -29,18 +29,63 @@
    "g": "PSA 9",
    "usd": 2640,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "CGC 10",
+   "usd": 13420.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-08",
+   "g": "PSA 9",
+   "usd": 2013.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 10",
+   "usd": 16875.0,
+   "v": "Heritage (auction, lot 78123)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 8",
+   "usd": 999.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-11-08",
+   "g": "PSA 8",
+   "usd": 399.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-07-21",
+   "g": "PSA 8",
+   "usd": 366.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2022-11-30",
+   "g": "BGS 9",
+   "usd": 408.0,
+   "v": "Heritage (auction, lot 60045)"
   }
  ],
  "noSales": [],
  "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Heritage",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

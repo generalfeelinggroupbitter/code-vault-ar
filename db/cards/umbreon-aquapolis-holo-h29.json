@@ -48,14 +48,27 @@
    "g": "PSA 9",
    "usd": 6000,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 100000.0,
+   "v": "Heritage (auction, lot 36059)"
+  },
+  {
+   "d": "2022-07-21",
+   "g": "CGC 9",
+   "usd": 720.0,
+   "v": "Heritage (auction, lot 77091)"
   }
  ],
  "noSales": [],
  "note": "Regular holo. The reverse-holo version is a different card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
