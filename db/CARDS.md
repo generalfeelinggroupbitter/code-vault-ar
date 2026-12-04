@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1311 cards, 21943 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1311 cards, 21975 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8820,14 +8820,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Umbreon #91 Holo
 `karen-s-umbreon-japanese-vs-series-1st-edition-holo-91` · checked 2026-12-05 · -
 
-- **PSA 10**: 9 sales, newest 2026-09-20 at $14,000
-- **PSA 9**: 13 sales, newest 2026-12-03 at $5,200
-- **PSA 8**: 6 sales, newest 2026-12-02 at $3,000
+- **PSA 10**: 13 sales, newest 2026-11-09 at $13,200
+- **PSA 9**: 15 sales, newest 2026-12-03 at $5,200
+- **PSA 8**: 7 sales, newest 2026-12-02 at $3,000
 - **PSA 7**: 7 sales, newest 2026-11-29 at $2,127
-- **PSA 6**: 5 sales, newest 2026-11-29 at $1,676
+- **PSA 6**: 6 sales, newest 2026-11-29 at $1,676
 - **PSA 5**: 1 sale, newest 2025-12-30 at $960
-- **PSA 4**: 2 sales, newest 2026-11-29 at $1,500
+- **PSA 4**: 5 sales, newest 2026-11-29 at $1,500
 - **PSA 3**: 1 sale, newest 2025-09-03 at $550
+- **CGC 8**: 1 sale, newest 2026-11-09 at $2,640
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Lance's Charizard #97 Holo
 `lance-s-charizard-japanese-vs-series-1st-edition-holo-97` · checked 2026-12-05 · -
@@ -8840,13 +8841,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Gengar #21 Holo
 `morty-s-gengar-japanese-vs-series-1st-edition-holo-21` · checked 2026-12-05 · -
 
-- **PSA 10**: 14 sales, newest 2026-10-13 at $6,000
-- **PSA 9**: 13 sales, newest 2026-09-26 at $1,275
-- **PSA 8**: 8 sales, newest 2026-10-25 at $936
+- **PSA 10**: 20 sales, newest 2026-10-13 at $6,000
+- **PSA 9**: 21 sales, newest 2026-10-13 at $1,425
+- **PSA 8**: 9 sales, newest 2026-10-25 at $936
 - **PSA 7**: 2 sales, newest 2026-10-19 at $745
 - **PSA 6**: 1 sale, newest 2026-10-27 at $650
 - **PSA 5**: 2 sales, newest 2026-11-16 at $455
 - **CGC 10**: 1 sale, newest 2024-11-09 at $172
+- **CGC 9.5**: 1 sale, newest 2026-08-30 at $1,199
+- **CGC 9**: 1 sale, newest 2025-09-01 at $192
+- **CGC 8**: 2 sales, newest 2026-08-31 at $348
+- **CGC 7**: 1 sale, newest 2026-03-23 at $222
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Murkrow #25 Holo
 `morty-s-murkrow-japanese-vs-series-1st-edition-holo-25` · checked 2026-12-05 · -
