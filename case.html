@@ -695,7 +695,7 @@ body.visiting .ec-slab { display: none; }
 .objoin.in { background: #111; font-size: 16px; }
 .tshade { position: fixed; inset: 0; z-index: 120; background: rgba(0,0,0,.6); }
 .tring { position: fixed; z-index: 120; box-shadow: 0 0 0 9999px rgba(0,0,0,.6), 0 0 0 3px #e80012; pointer-events: none; transition: all .3s ease; }
-.tcard { position: fixed; z-index: 121; left: 16px; right: 16px; max-width: 380px; margin: 0 auto; background: #fff; color: #111; border-radius: 20px; padding: 18px 18px 14px; box-shadow: 0 12px 40px rgba(0,0,0,.35); font-family: Poppins, sans-serif; }
+.tcard { position: fixed; z-index: 121; max-height: calc(100vh - 40px); overflow: auto; left: 16px; right: 16px; max-width: 380px; margin: 0 auto; background: #fff; color: #111; border-radius: 20px; padding: 18px 18px 14px; box-shadow: 0 12px 40px rgba(0,0,0,.35); font-family: Poppins, sans-serif; }
 .tcard .tnum { font: 800 11px Poppins, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #e80012; }
 .tcard h3 { font: 900 20px/1.15 Poppins, sans-serif; margin: 4px 0 6px; letter-spacing: -.01em; }
 .tcard p { font: 500 14px/1.45 Poppins, sans-serif; color: #55595f; margin: 0 0 14px; }
@@ -3853,13 +3853,20 @@ function tourStep(i) {
     Object.assign(ring.style, { display: "block", left: x + "px", top: y + "px", width: w + "px", height: hh + "px", borderRadius: Math.min(w, hh) < 90 ? "999px" : "22px" });
     shade.style.display = "none";
     card.style.top = card.style.bottom = "";
-    if (y + hh / 2 > innerHeight / 2) card.style.bottom = (innerHeight - y + 14) + "px"; else card.style.top = (y + hh + 14) + "px";
-  } else { ring.style.display = "none"; shade.style.display = "block"; card.style.top = "38%"; card.style.bottom = ""; }
+    card.dataset.pos = y + hh / 2 > innerHeight / 2 ? "above" : "below"; card.dataset.y = y; card.dataset.h = hh;
+  } else { ring.style.display = "none"; shade.style.display = "block"; delete card.dataset.pos; card.style.top = "38%"; card.style.bottom = ""; }
   card.innerHTML = '<div class="tnum">' + (i + 1) + " of " + TOUR.length + "</div><h3>" + s.title + "</h3><p>" + s.text + '</p><div class="tbtns"><button type="button" class="tskip">Skip</button>' +
     (i ? '<button type="button" class="tback">Back</button>' : "") + '<button type="button" class="tnext">' + (i === TOUR.length - 1 ? "Done" : "Next") + "</button></div>";
   card.querySelector(".tskip").onclick = endTour;
   card.querySelector(".tnext").onclick = () => (i === TOUR.length - 1 ? endTour() : tourStep(i + 1));
   if (i) card.querySelector(".tback").onclick = () => tourStep(i - 1);
+  // place the card next to the target, but always fully on screen so Next/Back/Skip can be tapped (tall targets like the vault stage push it off)
+  if (card.dataset.pos) {
+    const ch = card.offsetHeight, y = +card.dataset.y, hh = +card.dataset.h;
+    let top = card.dataset.pos === "above" ? y - 14 - ch : y + hh + 14;
+    top = Math.max(12, Math.min(top, innerHeight - ch - 30));   // 30: room for the iPhone home bar
+    card.style.bottom = ""; card.style.top = top + "px";
+  }
   card.querySelector(".tnext").focus({ preventScroll: true });
 }
 
