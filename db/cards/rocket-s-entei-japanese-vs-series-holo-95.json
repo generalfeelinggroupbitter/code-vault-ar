@@ -1,0 +1,33 @@
+{
+ "id": "rocket-s-entei-japanese-vs-series-holo-95",
+ "name": "2001 Pokémon Japanese VS Series Rocket's Entei #95 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S ENTEI",
+  "JAPANESE",
+  "VS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-07-24",
+   "g": "PSA 10",
+   "usd": 224.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

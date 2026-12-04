@@ -1,0 +1,33 @@
+{
+ "id": "pryce-s-sneasel-japanese-vs-series-1st-edition-holo-43",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Pryce's Sneasel #43 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PRYCE'S SNEASEL",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-03-21",
+   "g": "PSA 10",
+   "usd": 589.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "rocket-s-tyranitar-japanese-vs-series-1st-edition-holo-142",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Rocket's Tyranitar #142 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S TYRANITAR",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-12-11",
+   "g": "PSA 10",
+   "usd": 790.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-24",
+   "g": "PSA 10",
+   "usd": 325.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-15",
+   "g": "PSA 10",
+   "usd": 319.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-23",
+   "g": "PSA 10",
+   "usd": 198.5,
+   "v": "eBay (auction)"
+  }
+ ]
+}

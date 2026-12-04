@@ -1,0 +1,33 @@
+{
+ "id": "falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Falkner's Skarmory #7 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "FALKNER'S SKARMORY",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-08-23",
+   "g": "PSA 10",
+   "usd": 279.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

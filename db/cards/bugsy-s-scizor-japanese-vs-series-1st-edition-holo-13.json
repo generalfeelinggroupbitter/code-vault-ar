@@ -1,0 +1,39 @@
+{
+ "id": "bugsy-s-scizor-japanese-vs-series-1st-edition-holo-13",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Bugsy's Scizor #13 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "BUGSY'S SCIZOR",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-11-15",
+   "g": "PSA 10",
+   "usd": 341.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-21",
+   "g": "PSA 10",
+   "usd": 310.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

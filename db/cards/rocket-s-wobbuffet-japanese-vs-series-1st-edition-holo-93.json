@@ -1,0 +1,33 @@
+{
+ "id": "rocket-s-wobbuffet-japanese-vs-series-1st-edition-holo-93",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Rocket's Wobbuffet #93 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S WOBBUFFET",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-02-24",
+   "g": "PSA 10",
+   "usd": 200.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "morty-s-murkrow-japanese-vs-series-holo-25",
+ "name": "2001 Pokémon Japanese VS Series Morty's Murkrow #25 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MORTY'S MURKROW",
+  "JAPANESE",
+  "VS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-02-11",
+   "g": "PSA 10",
+   "usd": 110.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}
