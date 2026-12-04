@@ -352,7 +352,7 @@
   }
  ],
  "noSales": [],
- "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices. Pop: CGC population report (Neo Genesis - 1st Edition - English), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Fanatics",
   "Goldin"
@@ -379,5 +379,95 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
   "why": "Cosmos was the default holo pattern from Base Set 2 until Black & White, covering the Gym and Neo holo rares."
- }
+ },
+ "pop": [
+  [
+   "CGC Pristine 10",
+   7
+  ],
+  [
+   "CGC 10",
+   95
+  ],
+  [
+   "CGC 9.5",
+   39
+  ],
+  [
+   "CGC 9",
+   268
+  ],
+  [
+   "CGC 8.5",
+   239
+  ],
+  [
+   "CGC 8",
+   193
+  ],
+  [
+   "CGC 7.5",
+   112
+  ],
+  [
+   "CGC 7",
+   83
+  ],
+  [
+   "CGC 6.5",
+   56
+  ],
+  [
+   "CGC 6",
+   78
+  ],
+  [
+   "CGC 5.5",
+   47
+  ],
+  [
+   "CGC 5",
+   47
+  ],
+  [
+   "CGC 4.5",
+   40
+  ],
+  [
+   "CGC 4",
+   31
+  ],
+  [
+   "CGC 3.5",
+   20
+  ],
+  [
+   "CGC 3",
+   2
+  ],
+  [
+   "CGC 2.5",
+   4
+  ],
+  [
+   "CGC 2",
+   2
+  ],
+  [
+   "CGC 1.5",
+   3
+  ],
+  [
+   "CGC 1",
+   5
+  ],
+  [
+   "CGC Authentic",
+   3
+  ],
+  [
+   "CGC Authentic Altered",
+   160
+  ]
+ ]
 }

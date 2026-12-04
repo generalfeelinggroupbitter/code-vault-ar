@@ -63,7 +63,7 @@
   }
  ],
  "noSales": [],
- "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices.",
+ "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices. Pop: CGC population report (Base Set (Shadowless) - English, plain Shadowless Holo row), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Alt"
  ],
@@ -88,5 +88,87 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
- }
+ },
+ "pop": [
+  [
+   "CGC 10",
+   8
+  ],
+  [
+   "CGC 9.5",
+   14
+  ],
+  [
+   "CGC 9",
+   52
+  ],
+  [
+   "CGC 8.5",
+   72
+  ],
+  [
+   "CGC 8",
+   79
+  ],
+  [
+   "CGC 7.5",
+   86
+  ],
+  [
+   "CGC 7",
+   54
+  ],
+  [
+   "CGC 6.5",
+   67
+  ],
+  [
+   "CGC 6",
+   73
+  ],
+  [
+   "CGC 5.5",
+   75
+  ],
+  [
+   "CGC 5",
+   65
+  ],
+  [
+   "CGC 4.5",
+   49
+  ],
+  [
+   "CGC 4",
+   29
+  ],
+  [
+   "CGC 3.5",
+   18
+  ],
+  [
+   "CGC 3",
+   4
+  ],
+  [
+   "CGC 2.5",
+   3
+  ],
+  [
+   "CGC 1.5",
+   1
+  ],
+  [
+   "CGC 1",
+   1
+  ],
+  [
+   "CGC Authentic",
+   3
+  ],
+  [
+   "CGC Authentic Altered",
+   10
+  ]
+ ]
 }

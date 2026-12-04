@@ -327,7 +327,7 @@
   }
  ],
  "noSales": [],
- "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. PSA 1 copies really do sell above PSA 2 to 6 here (checked 3 Dec 2026 on eBay: $43 to $66 at auction, $80 to $100 fixed price), a low-grade premium, not a mix-up.",
+ "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. PSA 1 copies really do sell above PSA 2 to 6 here (checked 3 Dec 2026 on eBay: $43 to $66 at auction, $80 to $100 fixed price), a low-grade premium, not a mix-up. Pop: CGC population report (Base Set - Unlimited - English, standard Holo row; 1999-2000 print and error variants are counted separately by CGC), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Alt"
  ],
@@ -357,5 +357,95 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
- }
+ },
+ "pop": [
+  [
+   "CGC Pristine 10",
+   12
+  ],
+  [
+   "CGC 10",
+   148
+  ],
+  [
+   "CGC 9.5",
+   73
+  ],
+  [
+   "CGC 9",
+   669
+  ],
+  [
+   "CGC 8.5",
+   897
+  ],
+  [
+   "CGC 8",
+   700
+  ],
+  [
+   "CGC 7.5",
+   557
+  ],
+  [
+   "CGC 7",
+   380
+  ],
+  [
+   "CGC 6.5",
+   366
+  ],
+  [
+   "CGC 6",
+   282
+  ],
+  [
+   "CGC 5.5",
+   251
+  ],
+  [
+   "CGC 5",
+   157
+  ],
+  [
+   "CGC 4.5",
+   137
+  ],
+  [
+   "CGC 4",
+   87
+  ],
+  [
+   "CGC 3.5",
+   43
+  ],
+  [
+   "CGC 3",
+   35
+  ],
+  [
+   "CGC 2.5",
+   11
+  ],
+  [
+   "CGC 2",
+   11
+  ],
+  [
+   "CGC 1.5",
+   4
+  ],
+  [
+   "CGC 1",
+   2
+  ],
+  [
+   "CGC Authentic",
+   30
+  ],
+  [
+   "CGC Authentic Altered",
+   15
+  ]
+ ]
 }

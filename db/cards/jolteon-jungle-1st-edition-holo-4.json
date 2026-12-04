@@ -82,7 +82,7 @@
   }
  ],
  "noSales": [],
- "note": "1st Edition version. Unlimited and No Symbol error are different cards with their own prices.",
+ "note": "1st Edition version. Unlimited and No Symbol error are different cards with their own prices. Pop: CGC population report (Jungle - 1st Edition - English), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Fanatics"
  ],
@@ -107,5 +107,83 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
- }
+ },
+ "pop": [
+  [
+   "CGC Pristine 10",
+   5
+  ],
+  [
+   "CGC 10",
+   49
+  ],
+  [
+   "CGC 9.5",
+   25
+  ],
+  [
+   "CGC 9",
+   145
+  ],
+  [
+   "CGC 8.5",
+   173
+  ],
+  [
+   "CGC 8",
+   146
+  ],
+  [
+   "CGC 7.5",
+   119
+  ],
+  [
+   "CGC 7",
+   83
+  ],
+  [
+   "CGC 6.5",
+   79
+  ],
+  [
+   "CGC 6",
+   77
+  ],
+  [
+   "CGC 5.5",
+   37
+  ],
+  [
+   "CGC 5",
+   33
+  ],
+  [
+   "CGC 4.5",
+   23
+  ],
+  [
+   "CGC 4",
+   8
+  ],
+  [
+   "CGC 3.5",
+   8
+  ],
+  [
+   "CGC 3",
+   3
+  ],
+  [
+   "CGC 2.5",
+   3
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Authentic Altered",
+   5
+  ]
+ ]
 }

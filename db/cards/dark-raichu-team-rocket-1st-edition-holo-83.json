@@ -69,7 +69,7 @@
   }
  ],
  "noSales": [],
- "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
+ "note": "1st Edition version. The Unlimited print is a different card with its own prices. Pop: CGC population report (Team Rocket - 1st Edition - English), read 4 Dec 2026; PSA counts not on file yet (PSA's pop report asked for a sign-in).",
  "sources": [
   "Alt",
   "Fanatics"
@@ -96,5 +96,91 @@
   "area": "art",
   "source": "https://bleedingcool.com/games/a-holographic-history-of-the-pokemon-tcg-galaxy-foil",
   "why": "The galaxy (cosmos) foil entered the English TCG with the Team Rocket set."
- }
+ },
+ "pop": [
+  [
+   "CGC Pristine 10",
+   6
+  ],
+  [
+   "CGC 10",
+   110
+  ],
+  [
+   "CGC 9.5",
+   56
+  ],
+  [
+   "CGC 9",
+   375
+  ],
+  [
+   "CGC 8.5",
+   331
+  ],
+  [
+   "CGC 8",
+   211
+  ],
+  [
+   "CGC 7.5",
+   127
+  ],
+  [
+   "CGC 7",
+   63
+  ],
+  [
+   "CGC 6.5",
+   54
+  ],
+  [
+   "CGC 6",
+   38
+  ],
+  [
+   "CGC 5.5",
+   29
+  ],
+  [
+   "CGC 5",
+   20
+  ],
+  [
+   "CGC 4.5",
+   12
+  ],
+  [
+   "CGC 4",
+   8
+  ],
+  [
+   "CGC 3.5",
+   2
+  ],
+  [
+   "CGC 3",
+   2
+  ],
+  [
+   "CGC 2.5",
+   1
+  ],
+  [
+   "CGC 1.5",
+   1
+  ],
+  [
+   "CGC 1",
+   3
+  ],
+  [
+   "CGC Authentic",
+   5
+  ],
+  [
+   "CGC Authentic Altered",
+   16
+  ]
+ ]
 }
