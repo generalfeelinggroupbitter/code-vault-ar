@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1127 cards, 14980 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1143 cards, 15271 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5137,6 +5137,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-12-19 at $23,400
 - **BGS 9**: 1 sale, newest 2025-02-21 at $45,600
 
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Butterfree #12
+`butterfree-japanese-southern-islands-12` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 11 sales, newest 2026-11-26 at $234
+- **PSA 9**: 3 sales, newest 2026-11-17 at $90
+- **PSA 8**: 1 sale, newest 2025-10-31 at $18
+- **PSA 7**: 1 sale, newest 2026-01-12 at $16
+- **PSA 5**: 1 sale, newest 2025-11-29 at $21
+- **CGC 9**: 1 sale, newest 2026-11-02 at $38
+- **CGC Gem Mint 10**: 1 sale, newest 2026-11-30 at $85
+
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Ivysaur #2
+`ivysaur-japanese-southern-islands-2` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 10 sales, newest 2026-11-21 at $432
+- **PSA 9**: 3 sales, newest 2026-11-13 at $115
+- **CGC 8**: 1 sale, newest 2026-11-15 at $40
+- **CGC 6.5**: 1 sale, newest 2026-11-19 at $30
+
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Jigglypuff #39
+`jigglypuff-japanese-southern-islands-39` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 15 sales, newest 2026-11-29 at $577
+- **PSA 9**: 2 sales, newest 2026-11-24 at $125
+- **PSA 8**: 2 sales, newest 2025-03-21 at $26
+- **PSA 5**: 1 sale, newest 2025-08-29 at $18
+- **CGC 9**: 1 sale, newest 2026-10-28 at $55
+- **CGC 5**: 1 sale, newest 2026-11-25 at $14
+
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Ledyba #165 Holo
+`ledyba-japanese-southern-islands-165` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- PSA 10: *none found*
+- **PSA 9**: 6 sales, newest 2026-11-24 at $149
+- **PSA 8**: 2 sales, newest 2025-11-03 at $22
+- **PSA 7**: 1 sale, newest 2026-10-25 at $50
+- **CGC 9**: 1 sale, newest 2026-11-02 at $85
+- **CGC 8.5**: 2 sales, newest 2026-11-09 at $62
+- **CGC 8**: 1 sale, newest 2026-11-30 at $46
+- **CGC 7.5**: 2 sales, newest 2026-12-03 at $18
+
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Mew #151 Holo
 `mew-japanese-southern-islands-151-holo` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics, Goldin
 
@@ -5159,6 +5200,101 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-22 at $156
 - **PSA 6.5**: 1 sale, newest 2026-09-23 at $256
 
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Onix #95
+`onix-japanese-southern-islands-95` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 12 sales, newest 2026-12-01 at $282
+- **PSA 9**: 5 sales, newest 2026-03-20 at $75
+- **PSA 8**: 1 sale, newest 2026-05-09 at $140
+- **PSA 7**: 1 sale, newest 2026-12-03 at $68
+- **CGC 9**: 1 sale, newest 2026-11-09 at $35
+- **CGC 7**: 1 sale, newest 2026-11-23 at $20
+
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Pidgeot #18
+`pidgeot-japanese-southern-islands-18` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 17 sales, newest 2026-12-03 at $273
+- **PSA 9**: 2 sales, newest 2026-11-10 at $90
+- **PSA 8**: 1 sale, newest 2025-11-25 at $30
+- **PSA 5**: 1 sale, newest 2025-06-19 at $14
+- **CGC 9**: 3 sales, newest 2026-11-09 at $25
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $14
+- **CGC 7**: 1 sale, newest 2026-10-25 at $15
+- **CGC 5.5**: 2 sales, newest 2026-11-19 at $19
+
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Raticate #20
+`raticate-japanese-southern-islands-20` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 9 sales, newest 2026-11-30 at $265
+- **PSA 9**: 5 sales, newest 2026-11-28 at $138
+- **PSA 6**: 1 sale, newest 2025-08-29 at $11
+- **PSA 4**: 1 sale, newest 2025-08-10 at $14
+- **CGC 9**: 1 sale, newest 2026-11-02 at $35
+- **CGC 8.5**: 1 sale, newest 2026-11-02 at $25
+- **CGC 8**: 2 sales, newest 2026-11-23 at $17
+- **CGC 7**: 3 sales, newest 2026-11-19 at $20
+- **CGC 6.5**: 1 sale, newest 2026-11-30 at $22
+
+## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Togepi #175 Holo
+`togepi-japanese-southern-islands-175` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $9,354
+- **PSA 9**: 8 sales, newest 2026-11-22 at $343
+- **PSA 8**: 1 sale, newest 2026-11-12 at $390
+- **PSA 6**: 1 sale, newest 2024-12-12 at $8
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $86
+- **CGC 8**: 1 sale, newest 2026-11-09 at $94
+- **CGC 7**: 2 sales, newest 2026-11-15 at $35
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Exeggutor #103
+`exeggutor-japanese-southern-islands-103` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 9 sales, newest 2026-11-28 at $354
+- **PSA 9**: 6 sales, newest 2026-11-30 at $86
+- **PSA 8**: 2 sales, newest 2026-11-28 at $34
+- **PSA 5**: 1 sale, newest 2026-10-12 at $30
+- **CGC 9**: 1 sale, newest 2026-11-15 at $43
+- **CGC 6.5**: 1 sale, newest 2026-11-23 at $19
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Lapras #131
+`lapras-japanese-southern-islands-131` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 9 sales, newest 2026-11-22 at $787
+- **PSA 9**: 4 sales, newest 2026-11-28 at $120
+- **PSA 8**: 1 sale, newest 2026-11-09 at $56
+- **CGC 3.5**: 1 sale, newest 2026-11-30 at $14
+- **CGC 5**: 1 sale, newest 2026-10-25 at $17
+- **CGC Gem Mint 10**: 1 sale, newest 2026-11-02 at $89
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Lickitung #108
+`lickitung-japanese-southern-islands-108` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 11 sales, newest 2026-11-22 at $554
+- **PSA 9**: 1 sale, newest 2026-11-28 at $80
+- **PSA 8**: 1 sale, newest 2024-03-30 at $15
+- **CGC 9**: 1 sale, newest 2026-11-23 at $22
+- **CGC Gem Mint 10**: 1 sale, newest 2026-11-02 at $58
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Marill #183 Holo
+`marill-japanese-southern-islands-183` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-02 at $15,600
+- **PSA 9**: 7 sales, newest 2026-11-29 at $230
+- **PSA 8**: 1 sale, newest 2025-02-24 at $30
+- **CGC 9**: 2 sales, newest 2026-11-09 at $67
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $79
+- **CGC 6.5**: 1 sale, newest 2026-11-24 at $27
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Primeape #57
+`primeape-japanese-southern-islands-57` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 7 sales, newest 2026-11-22 at $395
+- **PSA 9**: 5 sales, newest 2026-11-19 at $41
+- **PSA 5**: 1 sale, newest 2026-11-09 at $22
+- **CGC 7**: 1 sale, newest 2026-11-23 at $14
+- **CGC 5**: 1 sale, newest 2026-11-30 at $13
+- **CGC Gem Mint 10**: 1 sale, newest 2026-11-15 at $50
+
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Slowking #199 Holo
 `slowking-japanese-southern-islands-tropical-island-holo` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics, Goldin
 
@@ -5179,6 +5315,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-09 at $62
 - **CGC 7.5**: 1 sale, newest 2026-11-30 at $74
 - **CGC Authentic**: 2 sales, newest 2026-09-28 at $46
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Tentacruel #73
+`tentacruel-japanese-southern-islands-73` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 14 sales, newest 2026-12-01 at $401
+- PSA 9: *none found*
+- **CGC 7**: 1 sale, newest 2026-11-15 at $25
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Vileplume #45 Holo
+`vileplume-japanese-southern-islands-45` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 3 sales, newest 2026-11-16 at $1,440
+- **PSA 9**: 4 sales, newest 2026-12-02 at $100
+- **CGC 9**: 1 sale, newest 2026-11-02 at $70
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $58
+- **CGC 7.5**: 2 sales, newest 2026-11-23 at $46
+
+## 1999 Pokémon Japanese Southern Islands (Tropical Island) Wartortle #8
+`wartortle-japanese-southern-islands-8` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+
+- **PSA 10**: 11 sales, newest 2026-11-21 at $660
+- **PSA 9**: 7 sales, newest 2026-11-29 at $103
+- **PSA 4**: 1 sale, newest 2025-12-24 at $24
+- **CGC 9**: 2 sales, newest 2026-11-23 at $56
+- **CGC 5**: 1 sale, newest 2026-11-15 at $55
 
 ## 1999 Pokémon Japanese Tropical Mega Battle Promo Tropical Wind
 `tropical-wind-1999-tropical-mega-battle-promo` · checked 2026-12-03 · eBay (3-year)

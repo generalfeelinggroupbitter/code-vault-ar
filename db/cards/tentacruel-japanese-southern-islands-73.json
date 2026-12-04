@@ -1,0 +1,125 @@
+{
+ "id": "tentacruel-japanese-southern-islands-73",
+ "name": "1999 Pokémon Japanese Southern Islands (Tropical Island) Tentacruel #73",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "TENTACRUEL",
+  "SOUTHERN ISLAND",
+  "1999"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 401,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 595,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 7",
+   "usd": 25,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 430,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 403,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 425,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 446,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 343,
+   "v": "Alt sold data (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt sold data (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 663,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt sold data (buy now)"
+  },
+  {
+   "d": "2025-08-27",
+   "g": "PSA 10",
+   "usd": 86.13,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-10",
+   "g": "PSA 10",
+   "usd": 93.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-15",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [
+  "PSA 9"
+ ],
+ "sources": [
+  "Alt",
+  "eBay (3-year)",
+  "Fanatics"
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set",
+ "note": "Japanese Southern Islands promo, Tropical Island collection (1999). The English Southern Islands set (2001) is a different card. Swept set-wide on 4 Dec 2026 (Alt PSA 10 and PSA 9 for 90 days, eBay 3-year PSA, Fanatics sold); grades PSA 1-8 still need a card-specific search. Heritage not searched (prices hidden)."
+}
