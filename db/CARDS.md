@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1208 cards, 19146 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1208 cards, 19149 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5564,7 +5564,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Neo Genesis Ampharos #181 Holo
 `ampharos-japanese-neo-genesis-holo-181` · checked 2026-12-04 · -
 
-- **PSA 10**: 5 sales, newest 2026-10-10 at $434
+- **PSA 10**: 6 sales, newest 2026-10-10 at $434
+- **PSA 4**: 1 sale, newest 2024-06-28 at $31
 
 ## 1999 Pokémon Japanese Neo Genesis Azumarill #184 Holo
 `azumarill-japanese-neo-genesis-holo-184` · checked 2026-12-04 · -
@@ -5648,7 +5649,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Neo Genesis Steelix #208 Holo
 `steelix-japanese-neo-genesis-holo-208` · checked 2026-12-04 · -
 
-- **PSA 9**: 3 sales, newest 2026-04-15 at $57
+- **PSA 9**: 4 sales, newest 2026-04-15 at $57
 
 ## 1999 Pokémon Japanese Neo Genesis Togetic #176 Holo
 `togetic-japanese-neo-genesis-holo-176` · checked 2026-12-04 · -
