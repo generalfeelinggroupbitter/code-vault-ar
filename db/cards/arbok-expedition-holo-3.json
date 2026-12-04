@@ -116,6 +116,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-04-27",
+   "g": "PSA 9",
+   "usd": 233.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-02-15",
    "g": "CGC Pristine 10",
    "usd": 716,
@@ -126,6 +132,18 @@
    "g": "PSA 10",
    "usd": 650,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-02-02",
+   "g": "PSA 5",
+   "usd": 15.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-06-16",
+   "g": "PSA 4",
+   "usd": 8.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2022-08-31",

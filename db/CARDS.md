@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1161 cards, 17040 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1161 cards, 17260 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8267,11 +8267,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $118
 
 ## 2002 Pokémon Expedition Holo Alakazam #1/165
-`alakazam-expedition-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`alakazam-expedition-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $11,847
-- **PSA 9**: 3 sales, newest 2026-11-03 at $2,069
+- **PSA 10**: 9 sales, newest 2026-11-29 at $11,847
+- **PSA 9**: 5 sales, newest 2026-11-03 at $2,069
 - **PSA 8**: 1 sale, newest 2024-06-19 at $134
+- **PSA 6**: 1 sale, newest 2023-12-22 at $46
 - **CGC 10**: 1 sale, newest 2026-09-23 at $2,700
 - **CGC 9.5**: 2 sales, newest 2026-11-30 at $1,080
 - **CGC 9**: 2 sales, newest 2023-06-21 at $179
@@ -8285,6 +8286,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-30 at $33,550
 - **PSA 9**: 2 sales, newest 2026-11-30 at $1,958
 - **PSA 8**: 2 sales, newest 2026-11-30 at $516
+- **PSA 7**: 1 sale, newest 2026-04-27 at $155
+- **PSA 5**: 1 sale, newest 2023-12-22 at $17
 - **CGC 10**: 1 sale, newest 2023-09-23 at $400
 - **CGC 9.5**: 1 sale, newest 2022-10-05 at $312
 - **CGC 9**: 1 sale, newest 2022-08-31 at $159
@@ -8296,341 +8299,477 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `arbok-expedition-holo-3` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
 
 - **PSA 10**: 5 sales, newest 2026-11-30 at $9,600
-- **PSA 9**: 5 sales, newest 2026-10-25 at $610
+- **PSA 9**: 6 sales, newest 2026-10-25 at $610
+- **PSA 5**: 1 sale, newest 2024-02-02 at $15
+- **PSA 4**: 1 sale, newest 2023-06-16 at $8
 - **CGC 10**: 3 sales, newest 2026-11-22 at $725
 - **CGC 9**: 2 sales, newest 2022-08-31 at $104
 - **Raw**: 3 sales, newest 2026-12-02 at $140
 - **CGC Pristine 10**: 1 sale, newest 2026-02-15 at $716
 
 ## 2002 Pokémon Expedition Holo Blastoise #4/165
-`blastoise-expedition-holo-4` · checked 2026-12-03 · Fanatics
+`blastoise-expedition-holo-4` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 4 sales, newest 2026-05-18 at $14,762
+- **PSA 9**: 2 sales, newest 2026-11-30 at $1,830
+- **PSA 8**: 1 sale, newest 2026-11-23 at $854
 - **CGC 8**: 1 sale, newest 2026-11-30 at $840
 
 ## 2002 Pokémon Expedition Holo Butterfree #5/165
-`butterfree-expedition-holo-5` · checked 2026-12-03 · Fanatics
+`butterfree-expedition-holo-5` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,200
+- **PSA 9**: 3 sales, newest 2026-11-30 at $1,200
+- **PSA 8**: 1 sale, newest 2026-06-29 at $398
+- **PSA 7**: 1 sale, newest 2024-02-02 at $34
 - **CGC 9**: 1 sale, newest 2026-11-30 at $336
 
 ## 2002 Pokémon Expedition Holo Charizard #6/165
-`charizard-expedition-holo-6` · checked 2026-12-03 · Fanatics
+`charizard-expedition-holo-6` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $1,950
+- **PSA 10**: 2 sales, newest 2024-09-22 at $7,333
+- **PSA 9**: 1 sale, newest 2026-04-27 at $2,745
+- **PSA 8**: 6 sales, newest 2026-11-30 at $1,950
 - **PSA 7**: 1 sale, newest 2026-11-30 at $1,230
+- **PSA 6**: 2 sales, newest 2026-02-02 at $580
+- **PSA 5**: 1 sale, newest 2024-02-18 at $183
+- **PSA 1**: 1 sale, newest 2024-04-12 at $85
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $1,260
+- **BGS 9.5**: 1 sale, newest 2026-08-04 at $9,760
+- **BGS 9**: 2 sales, newest 2026-06-18 at $2,460
+- **CGC 7.5**: 1 sale, newest 2025-05-23 at $375
 
 ## 2002 Pokémon Expedition Holo Clefable #7/165
-`clefable-expedition-holo-7` · checked 2026-12-03 · Fanatics
+`clefable-expedition-holo-7` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $480
+- **PSA 10**: 1 sale, newest 2026-05-11 at $8,540
+- **PSA 9**: 3 sales, newest 2026-11-30 at $480
+- **PSA 8**: 1 sale, newest 2026-04-27 at $207
+- **PSA 6**: 1 sale, newest 2023-12-15 at $23
+- **PSA 5**: 2 sales, newest 2024-05-24 at $29
 
 ## 2002 Pokémon Expedition Holo Cloyster #8/165
-`cloyster-expedition-holo-8` · checked 2026-12-03 · Fanatics
+`cloyster-expedition-holo-8` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $15,000
-- **PSA 9**: 1 sale, newest 2026-11-30 at $600
+- **PSA 10**: 2 sales, newest 2026-11-30 at $8,540
+- **PSA 9**: 2 sales, newest 2026-11-30 at $600
+- **PSA 8**: 1 sale, newest 2025-10-10 at $51
+- **PSA 3**: 1 sale, newest 2023-12-22 at $12
 
 ## 2002 Pokémon Expedition Holo Dragonite #9/165
-`dragonite-expedition-holo-9` · checked 2026-12-03 · Fanatics
+`dragonite-expedition-holo-9` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-06-18 at $55,244
+- **PSA 9**: 1 sale, newest 2026-06-18 at $2,684
+- **PSA 8**: 2 sales, newest 2026-11-30 at $2,644
+- **PSA 5**: 2 sales, newest 2023-12-22 at $57
+- **PSA 4**: 1 sale, newest 2023-05-05 at $47
+- **BGS 9.5**: 1 sale, newest 2026-05-25 at $8,540
 - **BGS 8.5**: 1 sale, newest 2026-11-30 at $1,470
 
 ## 2002 Pokémon Expedition Holo Dugtrio #10/165
-`dugtrio-expedition-holo-10` · checked 2026-12-03 · Fanatics
+`dugtrio-expedition-holo-10` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $420
+- **PSA 10**: 1 sale, newest 2026-11-30 at $25,620
+- **PSA 9**: 2 sales, newest 2026-11-30 at $420
+- **PSA 8**: 2 sales, newest 2026-06-29 at $307
+- **PSA 6**: 1 sale, newest 2024-01-26 at $20
+- **PSA 5**: 1 sale, newest 2023-05-05 at $25
+- **PSA 4**: 1 sale, newest 2023-10-06 at $11
+- **PSA 1**: 1 sale, newest 2023-12-15 at $20
 
 ## 2002 Pokémon Expedition Holo Fearow #11/165
-`fearow-expedition-holo-11` · checked 2026-12-03 · Fanatics
+`fearow-expedition-holo-11` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $192
+- **PSA 10**: 2 sales, newest 2026-11-30 at $6,100
+- **PSA 9**: 1 sale, newest 2026-04-27 at $226
+- **PSA 8**: 2 sales, newest 2026-11-30 at $192
+- **PSA 4**: 1 sale, newest 2023-12-22 at $15
+- **PSA 1**: 1 sale, newest 2023-06-09 at $16
 
 ## 2002 Pokémon Expedition Holo Feraligatr #12/165
-`feraligatr-expedition-holo-12` · checked 2026-12-03 · Fanatics
+`feraligatr-expedition-holo-12` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-10-26 at $46,970
+- **PSA 9**: 1 sale, newest 2023-09-01 at $187
+- **PSA 8**: 2 sales, newest 2026-06-29 at $628
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $420
 
 ## 2002 Pokémon Expedition Holo Gengar #13/165
-`gengar-expedition-holo-13` · checked 2026-12-03 · Fanatics
+`gengar-expedition-holo-13` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $3,840
-- **PSA 8**: 3 sales, newest 2026-11-30 at $1,950
+- **PSA 10**: 2 sales, newest 2026-11-30 at $97,600
+- **PSA 9**: 8 sales, newest 2026-11-30 at $3,660
+- **PSA 8**: 5 sales, newest 2026-11-30 at $1,950
+- **BGS 9.5**: 1 sale, newest 2026-08-10 at $7,442
 
 ## 2002 Pokémon Expedition Holo Golem #14/165
-`golem-expedition-holo-14` · checked 2026-12-03 · Fanatics
+`golem-expedition-holo-14` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $288
+- **PSA 10**: 2 sales, newest 2026-11-30 at $1,342
+- **PSA 9**: 5 sales, newest 2026-11-30 at $288
+- **PSA 7**: 1 sale, newest 2023-06-23 at $20
+- **PSA 1**: 1 sale, newest 2023-12-22 at $17
+- **CGC 10**: 1 sale, newest 2023-08-25 at $127
+- **CGC 8.5**: 1 sale, newest 2025-10-10 at $37
 
 ## 2002 Pokémon Expedition Holo Kingler #15/165
-`kingler-expedition-holo-15` · checked 2026-12-03 · Fanatics
+`kingler-expedition-holo-15` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $324
+- **PSA 9**: 3 sales, newest 2026-11-30 at $324
+- **PSA 6**: 1 sale, newest 2023-09-29 at $11
+- **CGC 10**: 2 sales, newest 2023-08-25 at $174
 
 ## 2002 Pokémon Expedition Holo Magby #17/165
-`magby-expedition-holo-17` · checked 2026-12-03 · Fanatics
+`magby-expedition-holo-17` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 8**: 2 sales, newest 2026-11-30 at $264
+- **PSA 9**: 2 sales, newest 2026-04-27 at $281
+- **PSA 8**: 3 sales, newest 2026-11-30 at $264
+- **PSA 6**: 1 sale, newest 2023-12-22 at $20
+- **CGC 10**: 1 sale, newest 2023-08-25 at $242
 
 ## 2002 Pokémon Expedition Holo Meganium #18/165
-`meganium-expedition-holo-18` · checked 2026-12-03 · Fanatics
+`meganium-expedition-holo-18` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2023-07-21 at $604
+- **PSA 9**: 1 sale, newest 2026-04-27 at $287
+- **PSA 8**: 1 sale, newest 2023-07-28 at $46
+- **PSA 7**: 1 sale, newest 2023-12-22 at $37
 - **CGC 9**: 1 sale, newest 2026-11-30 at $288
 
 ## 2002 Pokémon Expedition Holo Mew #19/165
-`mew-expedition-holo-19` · checked 2026-12-03 · Fanatics
+`mew-expedition-holo-19` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-08-10 at $175,297
 - **PSA 9**: 1 sale, newest 2026-11-30 at $9,300
-- **PSA 6**: 1 sale, newest 2026-11-30 at $1,320
+- **PSA 8**: 5 sales, newest 2026-09-21 at $3,579
+- **PSA 7**: 1 sale, newest 2026-04-27 at $830
+- **PSA 6**: 2 sales, newest 2026-11-30 at $1,320
 - **BGS 9**: 1 sale, newest 2026-11-30 at $4,680
 
 ## 2002 Pokémon Expedition Holo Mewtwo #20/165
-`mewtwo-expedition-holo-20` · checked 2026-12-03 · Fanatics
+`mewtwo-expedition-holo-20` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 3 sales, newest 2026-06-01 at $37,820
+- **PSA 9**: 1 sale, newest 2026-04-27 at $3,050
+- **PSA 8**: 1 sale, newest 2026-03-23 at $2,580
 - **PSA 5**: 1 sale, newest 2026-11-30 at $456
-- **PSA 3**: 1 sale, newest 2026-11-23 at $228
+- **PSA 3**: 2 sales, newest 2026-11-23 at $228
 
 ## 2002 Pokémon Expedition Holo Ninetales #21/165
-`ninetales-expedition-holo-21` · checked 2026-12-03 · Fanatics
+`ninetales-expedition-holo-21` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-04-27 at $5,734
+- **PSA 8**: 2 sales, newest 2023-06-16 at $37
+- **PSA 7**: 1 sale, newest 2023-12-22 at $37
+- **PSA 5**: 1 sale, newest 2022-12-29 at $17
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $360
 
 ## 2002 Pokémon Expedition Holo Pidgeot #23/165
-`pidgeot-expedition-holo-23` · checked 2026-12-03 · Fanatics
+`pidgeot-expedition-holo-23` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $13,800
+- **PSA 10**: 2 sales, newest 2026-11-30 at $8,235
+- **PSA 9**: 2 sales, newest 2026-04-27 at $397
 - **PSA 8**: 2 sales, newest 2026-11-30 at $300
+- **PSA 6**: 1 sale, newest 2023-06-16 at $8
 
 ## 2002 Pokémon Expedition Holo Raichu #25/165
-`raichu-expedition-holo-25` · checked 2026-12-03 · Fanatics
+`raichu-expedition-holo-25` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $600
+- **PSA 10**: 1 sale, newest 2026-11-30 at $14,030
+- **PSA 9**: 2 sales, newest 2026-09-10 at $1,069
+- **PSA 8**: 2 sales, newest 2026-11-30 at $600
+- **PSA 7**: 1 sale, newest 2023-12-22 at $45
+- **PSA 5**: 2 sales, newest 2023-05-05 at $37
+- **CGC 7.5**: 1 sale, newest 2024-10-11 at $94
 
 ## 2002 Pokémon Expedition Holo Rapidash #26/165
-`rapidash-expedition-holo-26` · checked 2026-12-03 · Fanatics
+`rapidash-expedition-holo-26` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $384
+- **PSA 10**: 1 sale, newest 2026-11-30 at $3,967
+- **PSA 9**: 2 sales, newest 2026-11-30 at $384
+- **PSA 8**: 1 sale, newest 2023-10-13 at $39
+- **PSA 6**: 1 sale, newest 2024-01-19 at $17
+- **PSA 5**: 1 sale, newest 2023-12-22 at $17
+- **CGC 10**: 1 sale, newest 2023-08-25 at $216
 
 ## 2002 Pokémon Expedition Holo Skarmory #27/165
-`skarmory-expedition-holo-27` · checked 2026-12-03 · Fanatics
+`skarmory-expedition-holo-27` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $750
+- **PSA 9**: 3 sales, newest 2026-11-30 at $750
+- **PSA 8**: 1 sale, newest 2026-06-29 at $245
+- **PSA 6**: 1 sale, newest 2023-06-16 at $8
+- **PSA 5**: 2 sales, newest 2023-12-15 at $20
+- **CGC 10**: 2 sales, newest 2023-11-19 at $373
 
 ## 2002 Pokémon Expedition Holo Typhlosion #28/165
-`typhlosion-expedition-holo-28` · checked 2026-12-03 · Fanatics
+`typhlosion-expedition-holo-28` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2026-04-27 at $275
+- **PSA 5**: 1 sale, newest 2023-12-22 at $24
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $300
 
 ## 2002 Pokémon Expedition Holo Tyranitar #29/165
-`tyranitar-expedition-holo-29` · checked 2026-12-03 · Fanatics
+`tyranitar-expedition-holo-29` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $17,400
-- **PSA 9**: 1 sale, newest 2026-11-23 at $2,520
+- **PSA 9**: 4 sales, newest 2026-11-23 at $2,520
+- **PSA 8**: 3 sales, newest 2026-03-16 at $866
+- **PSA 6**: 2 sales, newest 2023-12-01 at $60
+- **PSA 4**: 1 sale, newest 2023-12-22 at $32
+- **PSA 3**: 1 sale, newest 2023-06-16 at $25
+- **CGC 9.5**: 1 sale, newest 2024-02-18 at $305
 - **CGC 9**: 1 sale, newest 2026-11-30 at $1,470
+- **BGS 9**: 1 sale, newest 2025-08-22 at $580
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $384
 
 ## 2002 Pokémon Expedition Holo Weezing #32/165
-`weezing-expedition-holo-32` · checked 2026-12-03 · Fanatics
+`weezing-expedition-holo-32` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $21,600
+- **PSA 8**: 2 sales, newest 2026-06-29 at $287
+- **PSA 7**: 1 sale, newest 2023-12-15 at $28
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $288
 
 ## 2002 Pokémon Expedition Reverse Holo Blastoise #37/165
-`blastoise-expedition-reverse-holo-37` · checked 2026-12-03 · Fanatics
+`blastoise-expedition-reverse-holo-37` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $7,500
+- **PSA 10**: 2 sales, newest 2026-11-30 at $7,320
+- **PSA 8**: 1 sale, newest 2026-04-27 at $427
 
 ## 2002 Pokémon Expedition Reverse Holo Blastoise #4/165
-`blastoise-expedition-reverse-holo-4` · checked 2026-12-03 · Fanatics
+`blastoise-expedition-reverse-holo-4` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-04-27 at $561
+- **PSA 8**: 1 sale, newest 2023-07-28 at $204
+- **PSA 4**: 1 sale, newest 2023-07-21 at $40
 - **CGC 6.5**: 1 sale, newest 2026-11-28 at $350
 
 ## 2002 Pokémon Expedition Reverse Holo Butterfree #5/165
-`butterfree-expedition-reverse-holo-5` · checked 2026-12-03 · Fanatics
+`butterfree-expedition-reverse-holo-5` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2023-02-17 at $23
+- **PSA 6**: 1 sale, newest 2023-12-29 at $15
 - **CGC 10**: 1 sale, newest 2026-11-30 at $4,800
 - **CGC 9**: 1 sale, newest 2026-11-30 at $174
 
 ## 2002 Pokémon Expedition Reverse Holo Charizard #40/165
-`charizard-expedition-reverse-holo-40` · checked 2026-12-03 · Fanatics
+`charizard-expedition-reverse-holo-40` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2024-03-22 at $875
+- **PSA 9**: 2 sales, newest 2026-04-27 at $805
+- **PSA 3**: 1 sale, newest 2023-11-25 at $29
 - **CGC 9**: 1 sale, newest 2026-11-30 at $690
 
 ## 2002 Pokémon Expedition Reverse Holo Charizard #6/165
-`charizard-expedition-reverse-holo-6` · checked 2026-12-03 · Fanatics
+`charizard-expedition-reverse-holo-6` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-06-18 at $10,370
+- **PSA 9**: 2 sales, newest 2026-04-27 at $806
+- **PSA 7**: 1 sale, newest 2026-11-16 at $195
+- **PSA 6**: 1 sale, newest 2024-02-23 at $93
 - **CGC 9**: 1 sale, newest 2026-11-30 at $720
 
 ## 2002 Pokémon Expedition Reverse Holo Charmander #97/165
-`charmander-expedition-reverse-holo-97` · checked 2026-12-03 · Fanatics
+`charmander-expedition-reverse-holo-97` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2023-07-28 at $41
 - **CGC 9**: 1 sale, newest 2026-11-30 at $288
 
 ## 2002 Pokémon Expedition Reverse Holo Clefable #41/165
-`clefable-expedition-reverse-holo-41` · checked 2026-12-03 · Fanatics
+`clefable-expedition-reverse-holo-41` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 4**: 1 sale, newest 2023-04-21 at $8
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $156
 
 ## 2002 Pokémon Expedition Reverse Holo Clefairy #101/165
-`clefairy-expedition-reverse-holo-101` · checked 2026-12-03 · Fanatics
+`clefairy-expedition-reverse-holo-101` · checked 2026-12-04 · Fanatics
 
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $264
 
 ## 2002 Pokémon Expedition Reverse Holo Cyndaquil #105/165
-`cyndaquil-expedition-reverse-holo-105` · checked 2026-12-03 · Fanatics
+`cyndaquil-expedition-reverse-holo-105` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 7**: 1 sale, newest 2023-10-13 at $15
+- **PSA 5**: 1 sale, newest 2023-06-16 at $8
 - **CGC 9**: 1 sale, newest 2026-11-30 at $198
 
 ## 2002 Pokémon Expedition Reverse Holo Dragonite #43/165
-`dragonite-expedition-reverse-holo-43` · checked 2026-12-03 · Fanatics
+`dragonite-expedition-reverse-holo-43` · checked 2026-12-04 · Fanatics
 
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $1,020
 
 ## 2002 Pokémon Expedition Reverse Holo Dragonite #9/165
-`dragonite-expedition-reverse-holo-9` · checked 2026-12-03 · Fanatics
+`dragonite-expedition-reverse-holo-9` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $12,600
 - **PSA 8**: 1 sale, newest 2026-11-30 at $588
+- **PSA 5**: 1 sale, newest 2023-04-07 at $61
 
 ## 2002 Pokémon Expedition Reverse Holo Dugtrio #10/165
-`dugtrio-expedition-reverse-holo-10` · checked 2026-12-03 · Fanatics
+`dugtrio-expedition-reverse-holo-10` · checked 2026-12-04 · Fanatics
 
 - **CGC 9**: 1 sale, newest 2026-11-30 at $103
 
 ## 2002 Pokémon Expedition Reverse Holo Energy Removal 2 #140/165
-`energy-removal-2-expedition-reverse-holo-140` · checked 2026-12-03 · Fanatics
+`energy-removal-2-expedition-reverse-holo-140` · checked 2026-12-04 · Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-11-27 at $125
 
 ## 2002 Pokémon Expedition Reverse Holo Feraligatr #46/165
-`feraligatr-expedition-reverse-holo-46` · checked 2026-12-03 · Fanatics
+`feraligatr-expedition-reverse-holo-46` · checked 2026-12-04 · Fanatics
 
 - **BGS 8.5**: 1 sale, newest 2026-11-30 at $108
 
 ## 2002 Pokémon Expedition Reverse Holo Feraligatr #47/165
-`feraligatr-expedition-reverse-holo-47` · checked 2026-12-03 · Fanatics
+`feraligatr-expedition-reverse-holo-47` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $408
+- **PSA 9**: 2 sales, newest 2026-11-30 at $408
 
 ## 2002 Pokémon Expedition Reverse Holo Flaaffy #77/165
-`flaaffy-expedition-reverse-holo-77` · checked 2026-12-03 · Fanatics
+`flaaffy-expedition-reverse-holo-77` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2024-01-19 at $34
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $324
 
 ## 2002 Pokémon Expedition Reverse Holo Gengar #13/165
-`gengar-expedition-reverse-holo-13` · checked 2026-12-03 · Fanatics
+`gengar-expedition-reverse-holo-13` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 2 sales, newest 2026-06-08 at $921
+- **PSA 5**: 1 sale, newest 2023-02-03 at $32
 - **CGC 9**: 1 sale, newest 2026-11-30 at $1,230
 
 ## 2002 Pokémon Expedition Reverse Holo Gengar #48/165
-`gengar-expedition-reverse-holo-48` · checked 2026-12-03 · Fanatics
+`gengar-expedition-reverse-holo-48` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 9**: 1 sale, newest 2026-11-23 at $1,590
+- **CGC 9**: 1 sale, newest 2023-12-01 at $98
 
 ## 2002 Pokémon Expedition Reverse Holo Goldeen #111/165
-`goldeen-expedition-reverse-holo-111` · checked 2026-12-03 · Fanatics
+`goldeen-expedition-reverse-holo-111` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 4**: 1 sale, newest 2023-10-06 at $6
 - **CGC 9**: 1 sale, newest 2026-11-30 at $106
 
 ## 2002 Pokémon Expedition Reverse Holo Haunter #80/165
-`haunter-expedition-reverse-holo-80` · checked 2026-12-03 · Fanatics
+`haunter-expedition-reverse-holo-80` · checked 2026-12-04 · Fanatics
 
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $372
 
 ## 2002 Pokémon Expedition Reverse Holo Hitmonlee #81/165
-`hitmonlee-expedition-reverse-holo-81` · checked 2026-12-03 · Fanatics
+`hitmonlee-expedition-reverse-holo-81` · checked 2026-12-04 · Fanatics
 
 - **CGC 10**: 1 sale, newest 2026-11-30 at $432
 
 ## 2002 Pokémon Expedition Reverse Holo Houndour #113/165
-`houndour-expedition-reverse-holo-113` · checked 2026-12-03 · Fanatics
+`houndour-expedition-reverse-holo-113` · checked 2026-12-04 · Fanatics
 
 - **CGC 10**: 1 sale, newest 2026-11-30 at $1,110
 
 ## 2002 Pokémon Expedition Reverse Holo Kingler #50/165
-`kingler-expedition-reverse-holo-50` · checked 2026-12-03 · Fanatics
+`kingler-expedition-reverse-holo-50` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-07-06 at $77
+- **PSA 8**: 1 sale, newest 2023-12-29 at $20
+- **PSA 6**: 1 sale, newest 2024-01-19 at $12
+- **PSA 5**: 2 sales, newest 2023-06-23 at $6
 - **CGC 10**: 1 sale, newest 2026-11-30 at $348
 
 ## 2002 Pokémon Expedition Reverse Holo Magby #52/165
-`magby-expedition-reverse-holo-52` · checked 2026-12-03 · Fanatics
+`magby-expedition-reverse-holo-52` · checked 2026-12-04 · Fanatics
 
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $144
 
 ## 2002 Pokémon Expedition Reverse Holo Meganium #53/165
-`meganium-expedition-reverse-holo-53` · checked 2026-12-03 · Fanatics
+`meganium-expedition-reverse-holo-53` · checked 2026-12-04 · Fanatics
 
 - **CGC 9**: 1 sale, newest 2026-11-30 at $126
 
 ## 2002 Pokémon Expedition Reverse Holo Metapod #87/165
-`metapod-expedition-reverse-holo-87` · checked 2026-12-03 · Fanatics
+`metapod-expedition-reverse-holo-87` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 7**: 1 sale, newest 2023-05-19 at $16
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $115
 
 ## 2002 Pokémon Expedition Reverse Holo Mew #19/165
-`mew-expedition-reverse-holo-19` · checked 2026-12-03 · Fanatics
+`mew-expedition-reverse-holo-19` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-08-10 at $10,370
 - **PSA 9**: 1 sale, newest 2026-11-30 at $1,470
+- **PSA 8**: 1 sale, newest 2026-04-27 at $287
+- **PSA 4**: 1 sale, newest 2023-12-29 at $17
 
 ## 2002 Pokémon Expedition Reverse Holo Mew #55/165
-`mew-expedition-reverse-holo-55` · checked 2026-12-03 · Fanatics
+`mew-expedition-reverse-holo-55` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2026-04-27 at $325
+- **PSA 7**: 1 sale, newest 2024-08-30 at $59
 - **CGC 9**: 1 sale, newest 2026-11-30 at $810
 
 ## 2002 Pokémon Expedition Reverse Holo Mewtwo #56/165
-`mewtwo-expedition-reverse-holo-56` · checked 2026-12-03 · Fanatics
+`mewtwo-expedition-reverse-holo-56` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 7**: 1 sale, newest 2024-08-30 at $53
+- **PSA 3**: 1 sale, newest 2024-05-17 at $20
 - **CGC 9**: 1 sale, newest 2026-11-30 at $660
 
 ## 2002 Pokémon Expedition Reverse Holo Ninetales #21/165
-`ninetales-expedition-reverse-holo-21` · checked 2026-12-03 · Fanatics
+`ninetales-expedition-reverse-holo-21` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $4,920
+- **PSA 10**: 2 sales, newest 2026-11-30 at $4,920
 
 ## 2002 Pokémon Expedition Reverse Holo Pichu #22/165
-`pichu-expedition-reverse-holo-22` · checked 2026-12-03 · Fanatics
+`pichu-expedition-reverse-holo-22` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-11-30 at $10,370
+- **PSA 6**: 1 sale, newest 2023-09-08 at $16
 - **CGC 9**: 1 sale, newest 2026-11-30 at $540
 
 ## 2002 Pokémon Expedition Reverse Holo Poliwag #125/165
-`poliwag-expedition-reverse-holo-125` · checked 2026-12-03 · Fanatics
+`poliwag-expedition-reverse-holo-125` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 7**: 1 sale, newest 2023-06-23 at $13
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $120
 
 ## 2002 Pokémon Expedition Reverse Holo Pupitar #90/165
-`pupitar-expedition-reverse-holo-90` · checked 2026-12-03 · Fanatics
+`pupitar-expedition-reverse-holo-90` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-12-01 at $1,700
+- **PSA 6**: 1 sale, newest 2023-06-23 at $6
 
 ## 2002 Pokémon Expedition Reverse Holo Rapidash #62/165
-`rapidash-expedition-reverse-holo-62` · checked 2026-12-03 · Fanatics
+`rapidash-expedition-reverse-holo-62` · checked 2026-12-04 · Fanatics
 
 - **CGC 9**: 1 sale, newest 2026-11-30 at $108
 
 ## 2002 Pokémon Expedition Reverse Holo Shellder #129/165
-`shellder-expedition-reverse-holo-129` · checked 2026-12-03 · Fanatics
+`shellder-expedition-reverse-holo-129` · checked 2026-12-04 · Fanatics
 
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $118
 
 ## 2002 Pokémon Expedition Reverse Holo Squirtle #131/165
-`squirtle-expedition-reverse-holo-131` · checked 2026-12-03 · Fanatics
+`squirtle-expedition-reverse-holo-131` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 9**: 1 sale, newest 2026-11-30 at $1,020
+- **PSA 8**: 1 sale, newest 2024-01-12 at $40
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $1,110
 
 ## 2002 Pokémon Expedition Reverse Holo Tauros #133/165
-`tauros-expedition-reverse-holo-133` · checked 2026-12-03 · Fanatics
+`tauros-expedition-reverse-holo-133` · checked 2026-12-04 · Fanatics
 
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $60
 
 ## 2002 Pokémon Expedition Reverse Holo Venusaur #67/165
-`venusaur-expedition-reverse-holo-67` · checked 2026-12-03 · Fanatics
+`venusaur-expedition-reverse-holo-67` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2023-05-19 at $23
+- **PSA 5**: 1 sale, newest 2023-09-15 at $27
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $288
 
 ## 2002 Pokémon Expedition Reverse Holo Weezing #32/165
-`weezing-expedition-reverse-holo-32` · checked 2026-12-03 · Fanatics
+`weezing-expedition-reverse-holo-32` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2023-02-03 at $11
+- **PSA 6**: 1 sale, newest 2023-05-19 at $11
 - **CGC 10**: 1 sale, newest 2026-11-30 at $456
 
 ## 2002 Pokémon Japanese e-Card Promo Charizard #014/P Holo

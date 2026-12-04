@@ -29,6 +29,18 @@
  "sales": [
   {
    "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 97600.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 3660.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-30",
    "g": "PSA 9",
    "usd": 3840,
    "v": "Fanatics (auction)"
@@ -62,18 +74,68 @@
    "g": "PSA 8",
    "usd": 2250,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 7320.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "BGS 9.5",
+   "usd": 7442.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 8",
+   "usd": 1477.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "PSA 10",
+   "usd": 47580.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 9",
+   "usd": 1798.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-02-02",
+   "g": "PSA 9",
+   "usd": 337.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-08-11",
+   "g": "PSA 8",
+   "usd": 168.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-08-04",
+   "g": "PSA 9",
+   "usd": 277.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Regular holo. The reverse-holo version is a different card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

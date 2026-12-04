@@ -31,18 +31,50 @@
    "g": "CGC 10",
    "usd": 348,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-06",
+   "g": "PSA 9",
+   "usd": 77.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 6",
+   "usd": 12.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-12-29",
+   "g": "PSA 8",
+   "usd": 20.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-06-23",
+   "g": "PSA 5",
+   "usd": 6.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-06-09",
+   "g": "PSA 5",
+   "usd": 11.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Reverse holo . The regular card is a different, cheaper card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

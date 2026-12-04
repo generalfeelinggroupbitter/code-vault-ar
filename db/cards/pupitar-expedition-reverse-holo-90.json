@@ -29,18 +29,26 @@
    "g": "PSA 10",
    "usd": 1700,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2023-06-23",
+   "g": "PSA 6",
+   "usd": 6.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Reverse holo . The regular card is a different, cheaper card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

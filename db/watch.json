@@ -527,6 +527,54 @@
    "cat": "skyridge",
    "why": "set",
    "added": "2026-12-04"
+  },
+  {
+   "name": "Expedition Holo #16",
+   "cat": "expedition",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Expedition Holo #24",
+   "cat": "expedition",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Expedition Holo #30",
+   "cat": "expedition",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Expedition Holo #31",
+   "cat": "expedition",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Expedition Reverse Holo #20",
+   "cat": "expedition",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Expedition Reverse Holo #39 Charizard",
+   "cat": "expedition",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Expedition Reverse Holo #44",
+   "cat": "expedition",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Expedition Reverse Holo #98",
+   "cat": "expedition",
+   "why": "set",
+   "added": "2026-12-04"
   }
  ],
  "done": [
