@@ -29,15 +29,23 @@
    "g": "PSA 10",
    "usd": 481,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2024-05-16",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending Series 3 (1998) promo-style card; regular (non-glossy) finish assumed from the Alt title. Searched on Alt sold only so far.",
  "sources": [
-  "Alt"
+  "Alt",
+  "eBay"
  ],
  "searched": [
-  "Alt"
+  "Alt",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set"

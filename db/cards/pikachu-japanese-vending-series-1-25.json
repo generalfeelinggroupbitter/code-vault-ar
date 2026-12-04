@@ -169,6 +169,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-05-04",
+   "g": "PSA 10",
+   "usd": 269,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-01-03",
    "g": "PSA 10",
    "usd": 159.0,
@@ -192,15 +198,16 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)",
-  "Goldin"
+  "Goldin",
+  "eBay",
+  "eBay (3-year)"
  ],
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

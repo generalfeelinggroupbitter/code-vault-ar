@@ -219,6 +219,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2025-05-05",
+   "g": "PSA 10",
+   "usd": 480,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2023-10-20",
    "g": "PSA 9",
    "usd": 57.0,
@@ -241,15 +247,16 @@
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Mewtwo also appears in Vending Series 3 (Nishihara art); that card is kept separately.",
  "sources": [
   "Fanatics",
-  "eBay (3-year)",
-  "Goldin"
+  "Goldin",
+  "eBay",
+  "eBay (3-year)"
  ],
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

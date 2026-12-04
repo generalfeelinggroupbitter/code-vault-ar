@@ -550,22 +550,35 @@
    "g": "PSA 9",
    "usd": 177.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-01-25",
+   "g": "BGS 10 Pristine",
+   "usd": 355,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-06-27",
+   "g": "PSA 9",
+   "usd": 99,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here.",
  "sources": [
   "Fanatics",
-  "eBay (3-year)",
+  "Goldin",
   "Heritage",
-  "Goldin"
+  "eBay",
+  "eBay (3-year)"
  ],
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

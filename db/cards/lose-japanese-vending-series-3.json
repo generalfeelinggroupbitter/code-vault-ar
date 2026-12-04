@@ -1,0 +1,49 @@
+{
+ "id": "lose-japanese-vending-series-3",
+ "name": "1998 Pokémon Japanese Vending Series 3 Lose?",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "LOSE",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-10-24",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
+   "d": "2024-09-18",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Vending Series 3 (1998), regular finish.",
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
