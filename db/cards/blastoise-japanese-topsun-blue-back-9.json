@@ -17,13 +17,44 @@
  ],
  "certs": {},
  "searched": [
-  "eBay",
-  "Goldin"
+  "Fanatics",
+  "Goldin",
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "why": "set",
  "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
  "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 7200.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 5",
+   "usd": 300.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 6",
+   "usd": 204.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 9",
+   "usd": 1000.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 6",
+   "usd": 150.0,
+   "v": "Fanatics (buy now)"
+  },
   {
    "d": "2026-01-02",
    "g": "PSA 8",

@@ -1,0 +1,36 @@
+{
+ "id": "kabuto-japanese-topsun-green-back-140",
+ "name": "1995 Pokémon Japanese Topsun Green Back Kabuto #140",
+ "game": "pokemon",
+ "match": [
+  "KABUTO",
+  "TOPSUN",
+  "GREEN BACK"
+ ],
+ "not": [],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2026-03-23",
+   "g": "PSA 9",
+   "usd": 103.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 8",
+   "usd": 201.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2025-06-23",
+   "g": "CGC 10",
+   "usd": 51.6,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

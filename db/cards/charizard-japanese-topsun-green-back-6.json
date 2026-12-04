@@ -17,13 +17,26 @@
  ],
  "certs": {},
  "searched": [
-  "eBay",
-  "Heritage"
+  "Fanatics",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "why": "set",
  "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
  "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 1470.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 13800.0,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2026-04-30",
    "g": "PSA 9",

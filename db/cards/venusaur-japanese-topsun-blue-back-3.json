@@ -17,11 +17,23 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "Fanatics"
  ],
  "why": "set",
  "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
  "sales": [
+  {
+   "d": "2026-09-14",
+   "g": "PSA 5",
+   "usd": 76.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "PSA 8",
+   "usd": 110.4,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2025-08-16",
    "g": "PSA 9",
