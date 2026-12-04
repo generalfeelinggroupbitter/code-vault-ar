@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1208 cards, 19227 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1208 cards, 19236 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5641,7 +5641,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 29 sales, newest 2026-11-01 at $6,422
 - **PSA 9**: 8 sales, newest 2026-12-03 at $900
 - **PSA 8**: 4 sales, newest 2024-02-26 at $90
-- **PSA 7**: 1 sale, newest 2025-01-11 at $89
+- **PSA 7**: 9 sales, newest 2026-04-15 at $238
 - **CGC 10**: 2 sales, newest 2025-09-11 at $1,320
 - **CGC 9**: 1 sale, newest 2024-08-04 at $100
 - **CGC 8.5**: 2 sales, newest 2026-12-03 at $228
@@ -5680,6 +5680,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2025-12-02 at $400
 - **PSA 9**: 1 sale, newest 2026-12-03 at $148
+- **PSA 7**: 1 sale, newest 2026-10-23 at $80
 
 ## 1999 Pokémon Japanese Neo Genesis Steelix #208 Holo
 `steelix-japanese-neo-genesis-holo-208` · checked 2026-12-04 · -
