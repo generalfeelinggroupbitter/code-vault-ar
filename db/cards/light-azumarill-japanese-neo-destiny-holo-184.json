@@ -51,6 +51,12 @@
    "g": "PSA 10",
    "usd": 350,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-01",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "eBay (fixed price)"
   }
  ]
 }

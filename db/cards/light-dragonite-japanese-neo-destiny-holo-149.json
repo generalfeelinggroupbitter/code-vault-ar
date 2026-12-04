@@ -42,6 +42,12 @@
    "v": "Fanatics (buy now)"
   },
   {
+   "d": "2026-11-01",
+   "g": "CGC 9",
+   "usd": 260,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-19",
    "g": "PSA 10",
    "usd": 1849.99,
@@ -210,6 +216,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-10-09",
+   "g": "CGC Pristine 10",
+   "usd": 515,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-08-15",
    "g": "PSA 9",
    "usd": 122.5,
@@ -220,6 +232,12 @@
    "g": "PSA 10",
    "usd": 309.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-22",
+   "g": "CGC 10",
+   "usd": 144,
+   "v": "eBay (auction)"
   }
  ]
 }
