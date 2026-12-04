@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1161 cards, 17905 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1161 cards, 17923 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1701,7 +1701,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1997 Pokémon Japanese Fossil Dragonite #149 Holo
 `dragonite-japanese-fossil-149-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
-- **PSA 10**: 36 sales, newest 2026-11-30 at $3,661
+- **PSA 10**: 37 sales, newest 2026-11-30 at $3,661
 - **PSA 9**: 29 sales, newest 2026-12-02 at $380
 - **PSA 8**: 19 sales, newest 2026-12-02 at $176
 - **PSA 7**: 7 sales, newest 2026-11-30 at $115
@@ -1730,11 +1730,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1997 Pokémon Japanese Fossil Gengar #94 Holo
 `gengar-japanese-fossil-94-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
-- **PSA 10**: 18 sales, newest 2026-11-30 at $7,808
+- **PSA 10**: 19 sales, newest 2026-11-30 at $7,808
 - **PSA 9**: 19 sales, newest 2026-11-30 at $735
 - **PSA 8**: 19 sales, newest 2026-12-01 at $325
 - **PSA 7**: 8 sales, newest 2026-11-27 at $270
-- **PSA 6**: 6 sales, newest 2026-11-30 at $162
+- **PSA 6**: 7 sales, newest 2026-11-30 at $162
 - **PSA 5**: 4 sales, newest 2026-11-26 at $155
 - **PSA 4**: 2 sales, newest 2026-11-24 at $140
 - **PSA 3**: 1 sale, newest 2026-03-02 at $84
@@ -1799,7 +1799,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `hypno-japanese-fossil-97-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 4 sales, newest 2026-11-30 at $444
-- **PSA 9**: 6 sales, newest 2026-12-02 at $83
+- **PSA 9**: 7 sales, newest 2026-12-02 at $83
 - **PSA 8**: 3 sales, newest 2026-12-01 at $67
 - PSA 7: *none found*
 - **PSA 6**: 1 sale, newest 2026-11-23 at $11
@@ -1865,7 +1865,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `magneton-japanese-fossil-82-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 > ⚠️ PSA 1 sells above PSA 8 ($64 vs $31): check those sales are this card and grade
 
-- **PSA 10**: 8 sales, newest 2026-11-30 at $408
+- **PSA 10**: 9 sales, newest 2026-11-30 at $408
 - **PSA 9**: 3 sales, newest 2026-12-01 at $75
 - **PSA 8**: 2 sales, newest 2026-11-24 at $30
 - PSA 7: *none found*
@@ -1897,7 +1897,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-25 at $539
 - **CGC 9**: 3 sales, newest 2026-12-02 at $239
 - **CGC 8**: 2 sales, newest 2026-11-26 at $108
-- **Raw**: 7 sales, newest 2026-12-02 at $60
+- **Raw**: 8 sales, newest 2026-12-02 at $60
 - **CGC 7.5**: 2 sales, newest 2026-11-30 at $108
 - **CGC Pristine 10**: 1 sale, newest 2023-05-26 at $546
 
@@ -2052,7 +2052,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 9 sales, newest 2026-11-29 at $525
 - **PSA 9**: 7 sales, newest 2026-12-02 at $100
-- **PSA 8**: 5 sales, newest 2026-12-01 at $31
+- **PSA 8**: 6 sales, newest 2026-12-01 at $31
 - **PSA 5**: 1 sale, newest 2026-11-19 at $3
 - **PSA 3**: 1 sale, newest 2026-09-09 at $25
 - **CGC 10**: 2 sales, newest 2026-11-29 at $74
@@ -2117,7 +2117,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gloom-japanese-jungle-44` · checked 2026-12-03 · eBay (3-year), Fanatics Collect, Alt
 
 - **PSA 10**: 1 sale, newest 2026-10-22 at $899
-- **PSA 8**: 2 sales, newest 2026-10-12 at $14
+- **PSA 8**: 3 sales, newest 2026-10-12 at $14
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $9
 
 ## 1997 Pokémon Japanese Jungle Goldeen #118
@@ -2139,7 +2139,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `jolteon-japanese-jungle-135-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 > ⚠️ PSA 1 sells above PSA 6 ($70 vs $44): check those sales are this card and grade
 
-- **PSA 10**: 49 sales, newest 2026-11-30 at $1,380
+- **PSA 10**: 50 sales, newest 2026-11-30 at $1,380
 - **PSA 9**: 13 sales, newest 2026-11-30 at $234
 - **PSA 8**: 7 sales, newest 2026-12-02 at $90
 - **PSA 7**: 5 sales, newest 2026-10-12 at $47
@@ -2230,7 +2230,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `nidoqueen-japanese-jungle-31-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 13 sales, newest 2026-11-29 at $715
-- **PSA 9**: 15 sales, newest 2026-11-30 at $80
+- **PSA 9**: 16 sales, newest 2026-11-30 at $80
 - **PSA 8**: 7 sales, newest 2026-11-17 at $109
 - **PSA 7**: 8 sales, newest 2026-12-01 at $40
 - **PSA 6**: 3 sales, newest 2026-11-03 at $40
@@ -2287,16 +2287,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-26 at $140
 - **BGS 8.5**: 1 sale, newest 2026-11-29 at $40
 - Raw: *none found*
-- **CGC 7.5**: 3 sales, newest 2026-11-29 at $25
+- **CGC 7.5**: 4 sales, newest 2026-11-29 at $25
 - **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $550
 - **SGC 9**: 1 sale, newest 2026-11-30 at $105
 
 ## 1997 Pokémon Japanese Jungle Pikachu #25
 `pikachu-japanese-jungle-25` · checked 2026-12-03 · eBay (3-year), Goldin, Fanatics Collect
 
-- **PSA 10**: 53 sales, newest 2026-11-06 at $1,900
+- **PSA 10**: 54 sales, newest 2026-11-06 at $1,900
 - **PSA 9**: 9 sales, newest 2026-11-23 at $118
-- **PSA 8**: 5 sales, newest 2026-11-13 at $99
+- **PSA 8**: 6 sales, newest 2026-11-13 at $99
 - **PSA 7**: 4 sales, newest 2026-11-16 at $25
 - **PSA 5**: 1 sale, newest 2024-05-17 at $15
 - **PSA 4**: 2 sales, newest 2023-06-23 at $11
@@ -2355,7 +2355,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `scyther-japanese-jungle-123-holo` · checked 2026-12-03 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 16 sales, newest 2026-11-30 at $588
-- **PSA 9**: 5 sales, newest 2026-11-16 at $120
+- **PSA 9**: 6 sales, newest 2026-11-16 at $120
 - **PSA 8**: 8 sales, newest 2026-11-30 at $54
 - **PSA 7**: 1 sale, newest 2023-05-05 at $23
 - **PSA 6**: 2 sales, newest 2026-10-21 at $26
@@ -2392,12 +2392,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 3 sales, newest 2026-11-27 at $53
 - **PSA 3**: 2 sales, newest 2026-11-29 at $91
 - **PSA 2**: 1 sale, newest 2026-11-09 at $44
-- **PSA 1**: 7 sales, newest 2026-11-30 at $72
+- **PSA 1**: 8 sales, newest 2026-11-30 at $72
 - **CGC 10**: 3 sales, newest 2026-11-22 at $550
 - **CGC 9**: 3 sales, newest 2026-11-29 at $181
 - **CGC 8.5**: 2 sales, newest 2026-11-25 at $106
 - **CGC 7**: 1 sale, newest 2026-12-02 at $61
-- **Raw**: 14 sales, newest 2026-12-01 at $113
+- **Raw**: 15 sales, newest 2026-12-01 at $113
 - **CGC 5**: 1 sale, newest 2026-11-29 at $24
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $86
 - **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $4,080
@@ -2441,7 +2441,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $504
 - **PSA 9**: 9 sales, newest 2026-12-01 at $79
-- **PSA 8**: 10 sales, newest 2026-11-21 at $34
+- **PSA 8**: 11 sales, newest 2026-11-21 at $34
 - **PSA 7**: 1 sale, newest 2026-09-09 at $35
 - **PSA 6**: 2 sales, newest 2024-05-17 at $12
 - **PSA 5**: 3 sales, newest 2024-01-19 at $12
@@ -2490,7 +2490,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-11-30 at $516
 - **PSA 9**: 9 sales, newest 2026-11-20 at $90
-- **PSA 8**: 11 sales, newest 2026-11-15 at $41
+- **PSA 8**: 12 sales, newest 2026-11-15 at $41
 - **PSA 7**: 4 sales, newest 2026-11-16 at $40
 - PSA 6: *none found*
 - **PSA 5**: 3 sales, newest 2026-09-09 at $27
