@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1265 cards, 21044 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1266 cards, 21100 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8436,6 +8436,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Pristine 10**: 2 sales, newest 2024-07-23 at $5,880
 - **CGC 5.5**: 1 sale, newest 2026-08-17 at $432
 - **CGC 7.5**: 2 sales, newest 2026-11-23 at $528
+
+## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Tyranitar #248 Holo
+`shining-tyranitar-japanese-neo-destiny-holo-248` · checked 2026-12-05 · -
+
+- **PSA 10**: 8 sales, newest 2026-06-29 at $43,200
+- **PSA 9**: 21 sales, newest 2026-11-15 at $7,212
+- **PSA 8**: 8 sales, newest 2025-09-14 at $1,275
+- **PSA 7**: 2 sales, newest 2025-10-19 at $1,213
+- **PSA 6**: 2 sales, newest 2026-08-04 at $1,675
+- **PSA 5**: 2 sales, newest 2026-08-17 at $1,740
+- **PSA 4**: 2 sales, newest 2026-11-28 at $1,475
+- **PSA 3**: 2 sales, newest 2025-04-14 at $432
+- **PSA 2**: 1 sale, newest 2025-09-03 at $475
+- **PSA 1**: 1 sale, newest 2025-02-06 at $390
+- **CGC 9**: 3 sales, newest 2025-11-03 at $1,560
+- **CGC 8**: 1 sale, newest 2026-07-22 at $1,875
+- **CGC 7**: 1 sale, newest 2024-06-03 at $552
+- **BGS 8.5**: 1 sale, newest 2023-11-27 at $564
+- **PSA 8.5**: 1 sale, newest 2025-04-07 at $960
 
 ## 2001 Pokémon Japanese The Town on No Map Arcanine #017 Holo (Unlimited)
 `arcanine-japanese-the-town-on-no-map-holo-17` · checked 2026-12-04 · eBay (3-year)
