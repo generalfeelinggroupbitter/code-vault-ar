@@ -39,18 +39,44 @@
    "g": "PSA 9",
    "usd": 1020,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "PSA 8",
+   "usd": 214.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-04-20",
+   "g": "PSA 6",
+   "usd": 115.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-07-21",
+   "g": "PSA 8",
+   "usd": 104.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2022-03-16",
+   "g": "BGS 9",
+   "usd": 150.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

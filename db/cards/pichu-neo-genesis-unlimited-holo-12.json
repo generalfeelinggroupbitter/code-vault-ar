@@ -28,21 +28,71 @@
  "sales": [
   {
    "d": "2026-11-23",
+   "g": "CGC 10",
+   "usd": 780.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-11-23",
    "g": "PSA 9",
    "usd": 540,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-03-01",
+   "g": "PSA 5",
+   "usd": 26.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-03",
+   "g": "BGS 8.5",
+   "usd": 23.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-03",
+   "g": "PSA 7",
+   "usd": 18.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-20",
+   "g": "PSA 6",
+   "usd": 20.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-20",
+   "g": "PSA 5",
+   "usd": 15.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-06-16",
+   "g": "PSA 4",
+   "usd": 16.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-05-05",
+   "g": "PSA 6",
+   "usd": 23.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Unlimited version. The 1st Edition print is a different card with its own prices.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [
