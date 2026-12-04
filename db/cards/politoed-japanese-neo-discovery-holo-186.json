@@ -10,7 +10,8 @@
   "1ST EDITION"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt"
  ],
  "asOf": "2026-12-04",
  "id": "politoed-japanese-neo-discovery-holo-186",
@@ -22,6 +23,36 @@
  ],
  "certs": {},
  "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "Raw",
+   "usd": 60,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "CGC 8",
+   "usd": 66,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 103,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "Raw",
+   "usd": 58,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2026-10-18",
    "g": "PSA 10",
