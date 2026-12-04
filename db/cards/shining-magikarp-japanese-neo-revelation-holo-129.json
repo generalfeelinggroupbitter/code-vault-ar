@@ -18,10 +18,29 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "asOf": "2026-12-04",
  "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 5",
+   "usd": 840,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 72000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC Authentic",
+   "usd": 1230,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2026-05-22",
    "g": "PSA 9",

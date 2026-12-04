@@ -19,6 +19,7 @@
  "certs": {},
  "searched": [
   "Alt",
+  "Fanatics",
   "eBay"
  ],
  "asOf": "2026-12-04",
@@ -34,6 +35,12 @@
    "g": "PSA 9",
    "usd": 230,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 8",
+   "usd": 74.4,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-08-08",
