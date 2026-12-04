@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1244 cards, 20234 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1244 cards, 20271 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7004,9 +7004,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Aerodactyl #142 Holo
 `aerodactyl-japanese-neo-revelation-holo-142` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2026-09-02 at $1,300
-- **PSA 9**: 10 sales, newest 2026-10-22 at $225
-- **PSA 8**: 1 sale, newest 2026-09-04 at $132
+- **PSA 10**: 3 sales, newest 2026-11-20 at $982
+- **PSA 9**: 13 sales, newest 2026-11-14 at $228
+- **PSA 8**: 5 sales, newest 2026-11-18 at $116
+- **CGC 10**: 3 sales, newest 2026-11-12 at $315
+- **CGC 9**: 6 sales, newest 2026-11-21 at $131
+- **CGC 8.5**: 2 sales, newest 2026-08-24 at $86
+- **CGC 8**: 3 sales, newest 2026-11-11 at $68
+- **CGC 7**: 1 sale, newest 2026-09-14 at $56
+- **BGS 9**: 1 sale, newest 2026-11-11 at $127
+- **CGC 6.5**: 1 sale, newest 2026-11-13 at $75
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Blissey #242 Holo
 `blissey-japanese-neo-revelation-holo-242` · checked 2026-12-05 · -
@@ -7095,9 +7102,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Raikou #243 Holo
 `raikou-japanese-neo-revelation-holo-243` · checked 2026-12-05 · -
 
-- **PSA 10**: 8 sales, newest 2026-11-23 at $644
-- **PSA 9**: 11 sales, newest 2026-12-01 at $230
-- **PSA 8**: 8 sales, newest 2026-12-02 at $86
+- **PSA 10**: 14 sales, newest 2026-11-23 at $644
+- **PSA 9**: 12 sales, newest 2026-12-01 at $230
+- **PSA 8**: 9 sales, newest 2026-12-02 at $86
+- **CGC 10**: 1 sale, newest 2026-06-01 at $210
+- **CGC 9.5**: 1 sale, newest 2026-07-06 at $138
+- **CGC 8.5**: 1 sale, newest 2026-09-24 at $100
 - **CGC 8**: 1 sale, newest 2026-11-09 at $74
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Gyarados #130 Holo
