@@ -30,6 +30,12 @@
    "v": "Fanatics (buy now)"
   },
   {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 650,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-11-23",
    "g": "PSA 10",
    "usd": 396,
@@ -556,15 +562,15 @@
  ],
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
  "flags": [
-  "PSA 10 sale of $2,555 on 2026-09-27 is far from the usual $475 (left out of the price)"
+  "PSA 10 sale of $2,555 on 2026-09-27 is far from the usual $482 (left out of the price)"
  ],
  "story": [
   [

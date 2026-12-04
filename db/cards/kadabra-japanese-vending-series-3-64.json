@@ -30,6 +30,12 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 830,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-11-20",
    "g": "CGC 9",
    "usd": 80,
@@ -75,10 +81,10 @@
  ],
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

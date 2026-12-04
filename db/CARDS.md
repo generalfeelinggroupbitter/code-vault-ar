@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18526 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18532 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3913,7 +3913,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Kangaskhan #115
 `kangaskhan-japanese-vending-series-3-115` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $760
+- **PSA 10**: 8 sales, newest 2026-12-02 at $710
 - **PSA 9**: 2 sales, newest 2026-11-02 at $234
 - **PSA 8**: 1 sale, newest 2026-11-22 at $90
 - **CGC 9**: 1 sale, newest 2026-10-26 at $49
@@ -3940,7 +3940,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Bellsprout #069
 `bellsprout-japanese-vending-series-3-69` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $372
+- **PSA 10**: 4 sales, newest 2026-12-02 at $325
 - **CGC 10**: 1 sale, newest 2026-11-19 at $100
 - **CGC 9**: 2 sales, newest 2026-11-05 at $55
 - **CGC 4**: 1 sale, newest 2026-10-22 at $13
@@ -4004,7 +4004,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Kadabra #064
 `kadabra-japanese-vending-series-3-64` · checked 2026-12-04 · Alt, Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-10-19 at $1,025
+- **PSA 10**: 2 sales, newest 2026-12-02 at $830
 - **PSA 9**: 4 sales, newest 2026-12-03 at $180
 - **CGC 9**: 2 sales, newest 2026-11-20 at $80
 
@@ -4026,7 +4026,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Mewtwo #150
 `mewtwo-japanese-vending-series-3-150` · checked 2026-12-04 · Fanatics, eBay (3-year), Goldin
 
-- **PSA 10**: 8 sales, newest 2026-11-23 at $2,760
+- **PSA 10**: 9 sales, newest 2026-12-02 at $2,800
 - **PSA 9**: 5 sales, newest 2026-11-16 at $552
 - **PSA 8**: 2 sales, newest 2025-01-03 at $95
 - **CGC 9**: 1 sale, newest 2026-11-16 at $499
@@ -4042,9 +4042,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Ooyama's Pikachu #025
 `ooyamas-pikachu-japanese-vending-series-3-25` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
 
-- **PSA 10**: 33 sales, newest 2026-11-30 at $6,878
+- **PSA 10**: 34 sales, newest 2026-12-02 at $5,500
 - **PSA 9**: 44 sales, newest 2026-11-02 at $2,425
-- **PSA 8**: 37 sales, newest 2026-12-03 at $1,488
+- **PSA 8**: 36 sales, newest 2026-12-03 at $1,488
 - **CGC 10**: 1 sale, newest 2026-08-10 at $3,965
 - **BGS 9.5**: 1 sale, newest 2026-09-19 at $6,875
 - **BGS 9**: 1 sale, newest 2026-11-02 at $1,740
@@ -4071,9 +4071,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 1998 Pokémon Japanese Vending Series 3 Scyther #123
 `scyther-japanese-vending-series-3-123` · checked 2026-12-04 · Fanatics, eBay (3-year), Goldin
-> ⚠️ PSA 10 sale of $2,555 on 2026-09-27 is far from the usual $475 (left out of the price)
+> ⚠️ PSA 10 sale of $2,555 on 2026-09-27 is far from the usual $482 (left out of the price)
 
-- **PSA 10**: 74 sales, newest 2026-12-03 at $600
+- **PSA 10**: 75 sales, newest 2026-12-03 at $600
 - **PSA 9**: 6 sales, newest 2025-05-17 at $21
 - **PSA 8**: 1 sale, newest 2026-04-06 at $80
 - **CGC 10**: 1 sale, newest 2026-10-08 at $161
@@ -4085,7 +4085,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1998 Pokémon Japanese Vending Series 3 Seadra #117
 `seadra-japanese-vending-series-3-117` · checked 2026-12-04 · Fanatics, eBay (3-year)
 
-- **PSA 10**: 7 sales, newest 2026-12-01 at $800
+- **PSA 10**: 8 sales, newest 2026-12-02 at $710
 - **PSA 9**: 1 sale, newest 2026-11-01 at $310
 - **PSA 8**: 2 sales, newest 2026-10-13 at $88
 - **CGC 9.5**: 1 sale, newest 2026-07-02 at $98
