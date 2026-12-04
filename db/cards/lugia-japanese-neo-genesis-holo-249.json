@@ -25,6 +25,12 @@
    "v": "eBay (auction, 34 bids)"
   },
   {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 3410,
+   "v": "Goldin (auction, 18 bids, incl. premium)"
+  },
+  {
    "d": "2025-11-05",
    "g": "PSA 10",
    "usd": 1800,
@@ -292,7 +298,8 @@
  "searched": [
   "eBay",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "Fanatics"
  ],
  "note": "eBay Seller Hub 3-yr research, single-sale rows only. Left out: signed (Dr Sameji) copy, a $45 PSA 10 row (glitch price), rows with unclear grader/version. The 1 Nov 2026 $6,422 PSA 10 (34-bid auction) is a big jump over the $2,325 of Oct 2025; kept as sold, verify on Alt/Goldin.",
  "asOf": "2026-12-04"

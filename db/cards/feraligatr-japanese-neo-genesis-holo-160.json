@@ -61,6 +61,24 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-05-23",
+   "g": "PSA 10",
+   "usd": 68.0,
+   "v": "Goldin (auction, 16 bids, incl. premium)"
+  },
+  {
+   "d": "2025-02-14",
+   "g": "PSA 10",
+   "usd": 75.0,
+   "v": "Goldin (auction, 21 bids, incl. premium)"
+  },
+  {
+   "d": "2025-02-07",
+   "g": "PSA 10",
+   "usd": 112.0,
+   "v": "Goldin (auction, 28 bids, incl. premium)"
+  },
+  {
    "d": "2024-12-24",
    "g": "PSA 10",
    "usd": 79.99,
@@ -99,7 +117,8 @@
  ],
  "searched": [
   "eBay",
-  "Heritage"
+  "Heritage",
+  "Goldin"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"

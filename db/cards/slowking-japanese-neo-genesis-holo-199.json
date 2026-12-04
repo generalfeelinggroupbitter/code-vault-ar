@@ -37,6 +37,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-02-07",
+   "g": "PSA 10",
+   "usd": 143.0,
+   "v": "Goldin (auction, 21 bids, incl. premium)"
+  },
+  {
    "d": "2024-11-07",
    "g": "PSA 10",
    "usd": 130,
@@ -58,7 +64,8 @@
  "searched": [
   "eBay",
   "Alt",
-  "Heritage"
+  "Heritage",
+  "Goldin"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
  "asOf": "2026-12-04"
