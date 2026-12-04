@@ -67,7 +67,7 @@
  "sources": [
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
@@ -88,5 +88,47 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Cosmos_Holofoil_(TCG)",
   "why": "Cosmos was the default holo pattern from Base Set 2 until Black & White, covering the Gym and Neo holo rares."
- }
+ },
+ "pop": [
+  [
+   "PSA 1",
+   119
+  ],
+  [
+   "PSA 2",
+   61
+  ],
+  [
+   "PSA 3",
+   99
+  ],
+  [
+   "PSA 4",
+   243
+  ],
+  [
+   "PSA 5",
+   415
+  ],
+  [
+   "PSA 6",
+   661
+  ],
+  [
+   "PSA 7",
+   892
+  ],
+  [
+   "PSA 8",
+   1325
+  ],
+  [
+   "PSA 9",
+   868
+  ],
+  [
+   "PSA 10",
+   73
+  ]
+ ]
 }
