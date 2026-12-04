@@ -18,15 +18,58 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "asOf": "2026-12-05",
  "sales": [
   {
+   "d": "2026-10-05",
+   "g": "CGC 10",
+   "usd": 9900,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 3480,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 8",
+   "usd": 1830,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "CGC 8.5",
+   "usd": 1830,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 8",
+   "usd": 2280,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "PSA 7",
+   "usd": 1320,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-04-05",
    "g": "PSA 8",
    "usd": 1700,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 3",
+   "usd": 491,
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2026-01-08",
@@ -35,10 +78,88 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-10-13",
+   "g": "CGC 10",
+   "usd": 2400,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2025-08-05",
    "g": "PSA 9",
    "usd": 1700,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-20",
+   "g": "CGC 9",
+   "usd": 990,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-07-08",
+   "g": "PSA 7",
+   "usd": 420,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-05-27",
+   "g": "PSA 8.5",
+   "usd": 432,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-05-06",
+   "g": "CGC 10",
+   "usd": 1920,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-04-15",
+   "g": "PSA 10",
+   "usd": 5160,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-03-11",
+   "g": "BGS 4",
+   "usd": 252,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-01-15",
+   "g": "PSA 9",
+   "usd": 1290,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-12-11",
+   "g": "CGC 7",
+   "usd": 240,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-11-13",
+   "g": "BGS 8",
+   "usd": 384,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-11-13",
+   "g": "PSA 5",
+   "usd": 210,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-08-07",
+   "g": "CGC 7",
+   "usd": 528,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-01-23",
+   "g": "PSA 8",
+   "usd": 468,
+   "v": "Fanatics (auction)"
   }
  ]
 }
