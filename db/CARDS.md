@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1307 cards, 21462 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1311 cards, 21495 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8754,7 +8754,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `bruno-s-steelix-japanese-vs-series-1st-edition-holo-84` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2025-10-29 at $402
-- **PSA 9**: 1 sale, newest 2025-05-02 at $86
+- **PSA 9**: 2 sales, newest 2026-12-03 at $550
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Bugsy's Beedrill #9 Holo
 `bugsy-s-beedrill-japanese-vs-series-1st-edition-holo-9` · checked 2026-12-05 · -
@@ -8765,8 +8765,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `bugsy-s-scizor-japanese-vs-series-1st-edition-holo-13` · checked 2026-12-05 · -
 
 - **PSA 10**: 3 sales, newest 2026-11-30 at $4,920
-- **PSA 9**: 3 sales, newest 2025-12-23 at $285
+- **PSA 9**: 4 sales, newest 2026-12-01 at $1,100
 - **PSA 8**: 2 sales, newest 2026-11-23 at $492
+
+## 2001 Pokémon Japanese VS Series 1st Edition Clair's Blastoise #46 Holo
+`clair-s-blastoise-japanese-vs-series-1st-edition-holo-46` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-11 at $1,281
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Falkner's Skarmory #7 Holo
 `falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7` · checked 2026-12-05 · -
@@ -8776,7 +8781,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Jasmine's Steelix #32 Holo
 `jasmine-s-steelix-japanese-vs-series-1st-edition-holo-32` · checked 2026-12-05 · -
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $432
+- **PSA 9**: 2 sales, newest 2026-12-03 at $459
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $276
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Rapidash #87 Holo
@@ -8787,22 +8792,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Tyranitar #90 Holo
 `karen-s-tyranitar-japanese-vs-series-1st-edition-holo-90` · checked 2026-12-05 · -
 
-- **PSA 10**: 9 sales, newest 2026-11-30 at $2,130
-- **PSA 9**: 4 sales, newest 2026-12-02 at $650
+- **PSA 10**: 10 sales, newest 2026-12-03 at $2,340
+- **PSA 9**: 5 sales, newest 2026-12-02 at $650
 - **PSA 8**: 1 sale, newest 2025-03-19 at $64
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Umbreon #91 Holo
 `karen-s-umbreon-japanese-vs-series-1st-edition-holo-91` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2025-04-16 at $3,167
-- **PSA 9**: 5 sales, newest 2026-11-30 at $4,800
-- **PSA 7**: 1 sale, newest 2026-11-16 at $2,220
-- **PSA 4**: 1 sale, newest 2026-11-17 at $1,930
+- **PSA 10**: 2 sales, newest 2026-09-10 at $13,420
+- **PSA 9**: 7 sales, newest 2026-12-03 at $5,200
+- **PSA 8**: 1 sale, newest 2026-12-02 at $3,000
+- **PSA 7**: 2 sales, newest 2026-11-29 at $2,127
+- **PSA 6**: 1 sale, newest 2026-11-29 at $1,676
+- **PSA 4**: 2 sales, newest 2026-11-29 at $1,500
+
+## 2001 Pokémon Japanese VS Series 1st Edition Lance's Charizard #97 Holo
+`lance-s-charizard-japanese-vs-series-1st-edition-holo-97` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $5,000
+- **PSA 9**: 1 sale, newest 2023-10-04 at $781
+
+## 2001 Pokémon Japanese VS Series 1st Edition Morty's Gengar #21 Holo
+`morty-s-gengar-japanese-vs-series-1st-edition-holo-21` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2023-11-30 at $425
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Murkrow #25 Holo
 `morty-s-murkrow-japanese-vs-series-1st-edition-holo-25` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $960
+- **PSA 10**: 3 sales, newest 2026-11-30 at $960
 - **CGC 10**: 1 sale, newest 2026-11-24 at $450
 - **CGC 9**: 1 sale, newest 2026-11-23 at $216
 
@@ -8821,33 +8839,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Entei #95 Holo
 `rocket-s-entei-japanese-vs-series-1st-edition-holo-95` · checked 2026-12-05 · -
 
+- **PSA 10**: 1 sale, newest 2026-12-03 at $1,900
 - **PSA 7**: 1 sale, newest 2026-11-30 at $336
 - **CGC 7**: 1 sale, newest 2026-11-16 at $288
+- **CGC Pristine 10**: 1 sale, newest 2026-04-27 at $1,466
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Raikou #94 Holo
 `rocket-s-raikou-japanese-vs-series-1st-edition-holo-94` · checked 2026-12-05 · -
 
-- **PSA 10**: 4 sales, newest 2026-01-19 at $650
+- **PSA 10**: 5 sales, newest 2026-12-03 at $1,376
 - **PSA 9**: 2 sales, newest 2026-11-30 at $408
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Suicune #96 Holo
 `rocket-s-suicune-japanese-vs-series-1st-edition-holo-96` · checked 2026-12-05 · -
 
-- **PSA 10**: 3 sales, newest 2026-02-11 at $675
-- **PSA 9**: 2 sales, newest 2026-01-09 at $190
+- **PSA 10**: 6 sales, newest 2026-12-03 at $1,715
+- **PSA 9**: 3 sales, newest 2026-11-29 at $620
 - **PSA 8**: 1 sale, newest 2026-11-30 at $312
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Tyranitar #142 Holo
 `rocket-s-tyranitar-japanese-vs-series-1st-edition-holo-142` · checked 2026-12-05 · -
 
-- **PSA 10**: 11 sales, newest 2026-02-22 at $800
+- **PSA 10**: 12 sales, newest 2026-08-31 at $2,135
 - **PSA 9**: 1 sale, newest 2024-06-27 at $85
+- **PSA 8**: 1 sale, newest 2026-11-30 at $420
+- **CGC 10**: 1 sale, newest 2026-04-30 at $1,000
+- **CGC 9**: 1 sale, newest 2026-09-28 at $531
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Wobbuffet #93 Holo
 `rocket-s-wobbuffet-japanese-vs-series-1st-edition-holo-93` · checked 2026-12-05 · -
 
 - **PSA 10**: 3 sales, newest 2026-11-16 at $1,590
 - **PSA 9**: 1 sale, newest 2024-10-16 at $50
+
+## 2001 Pokémon Japanese VS Series 1st Edition Sabrina's Espeon #56 Holo
+`sabrina-s-espeon-japanese-vs-series-1st-edition-holo-56` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-09-03 at $1,500
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Will's Espeon #76 Holo
 `will-s-espeon-japanese-vs-series-1st-edition-holo-76` · checked 2026-12-05 · -

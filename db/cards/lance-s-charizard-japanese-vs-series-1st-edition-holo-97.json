@@ -1,0 +1,55 @@
+{
+ "id": "lance-s-charizard-japanese-vs-series-1st-edition-holo-97",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Lance's Charizard #97 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LANCE'S CHARIZARD",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 5000.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-03-06",
+   "g": "PSA 10",
+   "usd": 450.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 575.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-10-04",
+   "g": "PSA 9",
+   "usd": 781.25,
+   "v": "Heritage (auction)"
+  }
+ ]
+}

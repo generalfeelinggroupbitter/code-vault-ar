@@ -20,7 +20,10 @@
  "certs": {},
  "searched": [
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -41,6 +44,12 @@
    "g": "CGC 9",
    "usd": 216.0,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 10",
+   "usd": 812.5,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2026-05-10",

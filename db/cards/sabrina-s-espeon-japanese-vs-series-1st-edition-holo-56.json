@@ -1,0 +1,43 @@
+{
+ "id": "sabrina-s-espeon-japanese-vs-series-1st-edition-holo-56",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Sabrina's Espeon #56 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SABRINA'S ESPEON",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-09-03",
+   "g": "PSA 10",
+   "usd": 1500.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 134.0,
+   "v": "Heritage (auction)"
+  }
+ ]
+}

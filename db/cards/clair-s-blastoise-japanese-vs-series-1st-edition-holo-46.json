@@ -1,0 +1,43 @@
+{
+ "id": "clair-s-blastoise-japanese-vs-series-1st-edition-holo-46",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Clair's Blastoise #46 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CLAIR'S BLASTOISE",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 1281.25,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 114.0,
+   "v": "Heritage (auction)"
+  }
+ ]
+}
