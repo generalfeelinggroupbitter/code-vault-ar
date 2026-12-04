@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1244 cards, 20329 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1244 cards, 20382 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7030,20 +7030,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Crobat #169 Holo
 `crobat-japanese-neo-revelation-holo-169` · checked 2026-12-05 · -
 
-- **PSA 10**: 4 sales, newest 2026-10-24 at $350
-- **PSA 9**: 1 sale, newest 2026-10-01 at $69
-- **PSA 8**: 1 sale, newest 2026-08-03 at $62
+- **PSA 10**: 6 sales, newest 2026-12-01 at $255
+- **PSA 9**: 3 sales, newest 2026-11-02 at $99
+- **PSA 8**: 2 sales, newest 2026-10-21 at $51
 - **CGC 10**: 3 sales, newest 2026-05-04 at $110
-- **CGC 9**: 1 sale, newest 2026-07-06 at $52
+- **CGC 9**: 3 sales, newest 2026-11-29 at $73
+- **CGC 8.5**: 1 sale, newest 2026-11-18 at $54
 - **CGC Pristine 10**: 1 sale, newest 2026-03-18 at $160
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Delibird #225 Holo
 `delibird-japanese-neo-revelation-holo-225` · checked 2026-12-05 · -
 
-- **PSA 10**: 7 sales, newest 2026-10-11 at $420
-- **PSA 9**: 1 sale, newest 2025-11-06 at $60
-- **CGC 10**: 2 sales, newest 2026-10-26 at $94
+- **PSA 10**: 10 sales, newest 2026-11-13 at $500
+- **PSA 9**: 5 sales, newest 2026-11-23 at $65
+- **CGC 10**: 3 sales, newest 2026-10-26 at $94
 - **CGC 9.5**: 2 sales, newest 2026-07-06 at $59
+- **CGC 9**: 1 sale, newest 2026-11-29 at $56
+- **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $550
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Entei #244 Holo
 `entei-japanese-neo-revelation-holo-244` · checked 2026-12-05 · -
@@ -7080,9 +7083,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Jumpluff #189 Holo
 `jumpluff-japanese-neo-revelation-holo-189` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-10-13 at $366
-- **PSA 9**: 1 sale, newest 2026-07-14 at $50
-- **CGC 10**: 2 sales, newest 2026-05-04 at $108
+- **PSA 10**: 8 sales, newest 2026-11-02 at $275
+- **PSA 9**: 2 sales, newest 2026-10-12 at $62
+- **PSA 8**: 1 sale, newest 2026-10-25 at $80
+- **CGC 10**: 6 sales, newest 2026-10-20 at $150
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $71
+- **CGC 9**: 1 sale, newest 2026-11-01 at $103
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Kingdra #230 Holo
 `kingdra-japanese-neo-revelation-holo-230` · checked 2026-12-05 · -
@@ -7105,17 +7111,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Misdreavus #200 Holo
 `misdreavus-japanese-neo-revelation-holo-200` · checked 2026-12-05 · -
 
-- **PSA 10**: 5 sales, newest 2025-12-12 at $100
-- **PSA 9**: 2 sales, newest 2026-10-04 at $120
+- **PSA 10**: 7 sales, newest 2026-11-22 at $376
+- **PSA 9**: 7 sales, newest 2026-11-24 at $105
+- **PSA 8**: 3 sales, newest 2026-11-23 at $70
 - **CGC 10**: 3 sales, newest 2026-05-04 at $108
-- **CGC 9**: 2 sales, newest 2026-07-06 at $54
+- **CGC 9**: 3 sales, newest 2026-10-31 at $81
+- **CGC 8**: 1 sale, newest 2026-11-11 at $61
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Porygon2 #233 Holo
 `porygon2-japanese-neo-revelation-holo-233` · checked 2026-12-04 · -
 
-- **PSA 10**: 2 sales, newest 2026-02-05 at $250
-- **CGC 10**: 1 sale, newest 2026-05-04 at $126
+- **PSA 10**: 7 sales, newest 2026-11-29 at $355
+- **PSA 9**: 4 sales, newest 2026-11-15 at $54
+- **PSA 8**: 2 sales, newest 2026-11-24 at $75
+- **CGC 10**: 2 sales, newest 2026-10-11 at $120
 - **CGC 9**: 1 sale, newest 2026-07-06 at $59
+- **CGC 8.5**: 1 sale, newest 2026-10-14 at $55
 - **CGC 8**: 2 sales, newest 2026-06-29 at $50
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Raikou #243 Holo
