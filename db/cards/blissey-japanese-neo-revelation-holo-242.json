@@ -19,15 +19,58 @@
  "certs": {},
  "searched": [
   "eBay",
-  "Goldin"
+  "Goldin",
+  "Alt"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 9",
+   "usd": 51,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 9",
+   "usd": 58,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 9",
+   "usd": 69,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 9",
+   "usd": 113,
+   "v": "Alt (buy now)"
+  },
   {
    "d": "2026-11-15",
    "g": "PSA 10",
    "usd": 579,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 91,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "BGS 9.5",
+   "usd": 169,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "CGC 9.5",
+   "usd": 115,
+   "v": "Alt (buy now)"
   },
   {
    "d": "2026-10-03",

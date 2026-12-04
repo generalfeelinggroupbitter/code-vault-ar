@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1244 cards, 20145 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1244 cards, 20163 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7012,8 +7012,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `blissey-japanese-neo-revelation-holo-242` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2026-11-15 at $579
-- **PSA 9**: 2 sales, newest 2026-04-24 at $75
+- **PSA 9**: 4 sales, newest 2026-11-17 at $113
 - **PSA 8**: 1 sale, newest 2026-10-03 at $58
+- **CGC 9.5**: 1 sale, newest 2026-11-04 at $115
+- **CGC 9**: 3 sales, newest 2026-11-30 at $51
+- **BGS 9.5**: 1 sale, newest 2026-11-15 at $169
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Crobat #169 Holo
 `crobat-japanese-neo-revelation-holo-169` · checked 2026-12-05 · -
@@ -7126,8 +7129,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Starmie #121 Holo
 `starmie-japanese-neo-revelation-holo-121` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-11-23 at $357
-- **PSA 9**: 3 sales, newest 2026-06-29 at $99
+- **PSA 10**: 9 sales, newest 2026-11-23 at $357
+- **PSA 9**: 4 sales, newest 2026-11-15 at $122
+- **CGC 9**: 3 sales, newest 2026-11-29 at $73
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $50
+- **CGC 8**: 1 sale, newest 2026-11-29 at $52
+- **BGS 9**: 2 sales, newest 2026-11-11 at $51
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Suicune #245 Holo
 `suicune-japanese-neo-revelation-holo-245` · checked 2026-12-05 · -
