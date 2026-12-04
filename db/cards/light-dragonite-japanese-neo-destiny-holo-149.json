@@ -18,10 +18,29 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 1590,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 1800,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 7",
+   "usd": 150,
+   "v": "Fanatics (buy now)"
+  },
   {
    "d": "2026-10-19",
    "g": "PSA 10",

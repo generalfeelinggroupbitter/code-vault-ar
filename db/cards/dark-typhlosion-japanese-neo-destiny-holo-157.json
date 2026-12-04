@@ -18,6 +18,7 @@
  ],
  "certs": {},
  "searched": [
+  "Goldin",
   "eBay"
  ],
  "asOf": "2026-12-05",
@@ -33,6 +34,12 @@
    "g": "PSA 9",
    "usd": 139,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 10",
+   "usd": 763,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-04-09",

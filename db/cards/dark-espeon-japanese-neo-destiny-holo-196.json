@@ -18,10 +18,25 @@
  ],
  "certs": {},
  "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
   "eBay"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "CGC 9.5",
+   "usd": 335,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 5.5",
+   "usd": 103.2,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2026-09-01",
    "g": "PSA 10",
@@ -135,6 +150,12 @@
    "g": "PSA 9",
    "usd": 146.5,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-10",
+   "g": "PSA 9",
+   "usd": 79,
+   "v": "Goldin (auction)"
   }
  ]
 }
