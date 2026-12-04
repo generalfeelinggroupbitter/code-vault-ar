@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1208 cards, 19183 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1208 cards, 19202 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5564,20 +5564,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Neo Genesis Ampharos #181 Holo
 `ampharos-japanese-neo-genesis-holo-181` · checked 2026-12-04 · -
 
-- **PSA 10**: 6 sales, newest 2026-10-10 at $434
+- **PSA 10**: 7 sales, newest 2026-11-29 at $323
+- **PSA 9**: 1 sale, newest 2026-10-18 at $100
+- **PSA 8**: 1 sale, newest 2026-10-09 at $35
 - **PSA 4**: 1 sale, newest 2024-06-28 at $31
+- **CGC 8**: 1 sale, newest 2026-11-10 at $35
+- **CGC 7**: 1 sale, newest 2026-11-05 at $30
 
 ## 1999 Pokémon Japanese Neo Genesis Azumarill #184 Holo
 `azumarill-japanese-neo-genesis-holo-184` · checked 2026-12-04 · -
 
-- **PSA 10**: 5 sales, newest 2026-07-07 at $500
+- **PSA 10**: 6 sales, newest 2026-11-29 at $456
+- **PSA 9**: 3 sales, newest 2026-12-02 at $91
+- **PSA 7**: 1 sale, newest 2026-11-08 at $22
+- **CGC 8**: 1 sale, newest 2026-11-10 at $45
 - **BGS 9.5**: 1 sale, newest 2021-07-20 at $94
+- **CGC 6.5**: 1 sale, newest 2026-11-18 at $21
 
 ## 1999 Pokémon Japanese Neo Genesis Bellossom #182 Holo
 `bellossom-japanese-neo-genesis-holo-182` · checked 2026-12-04 · -
 
 - **PSA 10**: 5 sales, newest 2026-01-26 at $150
-- **PSA 8**: 1 sale, newest 2026-11-10 at $73
+- **PSA 9**: 1 sale, newest 2026-10-21 at $65
+- **PSA 8**: 2 sales, newest 2026-11-10 at $73
+- **CGC 9**: 1 sale, newest 2026-11-11 at $26
+- **CGC 8.5**: 1 sale, newest 2026-11-10 at $18
 
 ## 1999 Pokémon Japanese Neo Genesis Celebi #251 Holo
 `celebi-japanese-neo-genesis-holo-251` · checked 2026-12-04 · -
@@ -5660,7 +5671,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Neo Genesis Steelix #208 Holo
 `steelix-japanese-neo-genesis-holo-208` · checked 2026-12-04 · -
 
-- **PSA 9**: 4 sales, newest 2026-04-15 at $57
+- **PSA 9**: 6 sales, newest 2026-11-26 at $103
+- **CGC 8**: 1 sale, newest 2026-12-01 at $38
 
 ## 1999 Pokémon Japanese Neo Genesis Togetic #176 Holo
 `togetic-japanese-neo-genesis-holo-176` · checked 2026-12-04 · -

@@ -18,11 +18,30 @@
  ],
  "certs": {},
  "searched": [
-  "eBay",
+  "Alt",
+  "Goldin",
   "Heritage",
-  "Goldin"
+  "eBay"
  ],
  "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 8",
+   "usd": 38,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 103,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 102,
+   "v": "Alt (buy now)"
+  },
   {
    "d": "2026-04-15",
    "g": "PSA 9",
