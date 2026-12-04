@@ -1,0 +1,38 @@
+{
+ "id": "dark-espeon-japanese-neo-destiny-holo-196",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Espeon #196 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK ESPEON",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-02-20",
+   "g": "PSA 10",
+   "usd": 1450,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-20",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

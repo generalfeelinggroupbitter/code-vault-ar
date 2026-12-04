@@ -1,0 +1,38 @@
+{
+ "id": "light-togetic-japanese-neo-destiny-holo-176",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Togetic #176 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LIGHT TOGETIC",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-02-06",
+   "g": "PSA 10",
+   "usd": 245,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-20",
+   "g": "PSA 10",
+   "usd": 189.5,
+   "v": "eBay (auction)"
+  }
+ ]
+}

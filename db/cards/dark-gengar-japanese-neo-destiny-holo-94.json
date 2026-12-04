@@ -1,0 +1,50 @@
+{
+ "id": "dark-gengar-japanese-neo-destiny-holo-94",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Gengar #94 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK GENGAR",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-12-20",
+   "g": "PSA 10",
+   "usd": 1525,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-16",
+   "g": "PSA 10",
+   "usd": 1100,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-03",
+   "g": "PSA 10",
+   "usd": 1375,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-24",
+   "g": "PSA 10",
+   "usd": 1400,
+   "v": "eBay (auction)"
+  }
+ ]
+}

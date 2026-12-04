@@ -1,0 +1,32 @@
+{
+ "id": "shining-raichu-japanese-neo-destiny-holo-26",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Raichu #26 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SHINING RAICHU",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-01-08",
+   "g": "PSA 10",
+   "usd": 13999,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

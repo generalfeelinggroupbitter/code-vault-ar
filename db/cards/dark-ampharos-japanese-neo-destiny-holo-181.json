@@ -1,0 +1,50 @@
+{
+ "id": "dark-ampharos-japanese-neo-destiny-holo-181",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Ampharos #181 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK AMPHAROS",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-09-13",
+   "g": "PSA 10",
+   "usd": 749.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-07",
+   "g": "PSA 10",
+   "usd": 159.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-15",
+   "g": "PSA 10",
+   "usd": 202.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-09",
+   "g": "PSA 10",
+   "usd": 168,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

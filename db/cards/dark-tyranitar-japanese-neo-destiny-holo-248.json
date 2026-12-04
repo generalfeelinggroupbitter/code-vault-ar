@@ -1,0 +1,50 @@
+{
+ "id": "dark-tyranitar-japanese-neo-destiny-holo-248",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Tyranitar #248 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK TYRANITAR",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-09-01",
+   "g": "PSA 10",
+   "usd": 1174.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-03",
+   "g": "PSA 10",
+   "usd": 395,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-06",
+   "g": "PSA 10",
+   "usd": 330,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

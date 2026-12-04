@@ -1,0 +1,32 @@
+{
+ "id": "shining-charizard-japanese-neo-destiny-holo-6",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Charizard #6 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SHINING CHARIZARD",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-05-23",
+   "g": "PSA 10",
+   "usd": 101600,
+   "v": "eBay (auction)"
+  }
+ ]
+}

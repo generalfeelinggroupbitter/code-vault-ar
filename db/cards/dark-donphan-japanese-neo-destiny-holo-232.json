@@ -1,0 +1,32 @@
+{
+ "id": "dark-donphan-japanese-neo-destiny-holo-232",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Donphan #232 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK DONPHAN",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-12-07",
+   "g": "PSA 10",
+   "usd": 142.5,
+   "v": "eBay (auction)"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "light-azumarill-japanese-neo-destiny-holo-184",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Azumarill #184 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LIGHT AZUMARILL",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-05-06",
+   "g": "PSA 10",
+   "usd": 368,
+   "v": "eBay (auction)"
+  }
+ ]
+}

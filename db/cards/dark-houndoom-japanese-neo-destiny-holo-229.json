@@ -1,0 +1,38 @@
+{
+ "id": "dark-houndoom-japanese-neo-destiny-holo-229",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Houndoom #229 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DARK HOUNDOOM",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-02-14",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-15",
+   "g": "PSA 10",
+   "usd": 202.5,
+   "v": "eBay (auction)"
+  }
+ ]
+}

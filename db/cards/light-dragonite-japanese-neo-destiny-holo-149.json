@@ -1,0 +1,56 @@
+{
+ "id": "light-dragonite-japanese-neo-destiny-holo-149",
+ "name": "2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Dragonite #149 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LIGHT DRAGONITE",
+  "JAPANESE",
+  "NEO 4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 1849.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 1899.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 10",
+   "usd": 702,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-12",
+   "g": "PSA 10",
+   "usd": 578.88,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-26",
+   "g": "PSA 10",
+   "usd": 309.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}
