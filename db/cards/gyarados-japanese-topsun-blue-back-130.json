@@ -1,0 +1,40 @@
+{
+ "id": "gyarados-japanese-topsun-blue-back-130",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Gyarados #130",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GYARADOS",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 91.2,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2023-12-30",
+   "g": "PSA 10",
+   "usd": 900.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "charizard-japanese-topsun-green-back-6",
+ "name": "1995 Pokémon Japanese Topsun Green Back Charizard #6",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CHARIZARD",
+  "TOPSUN",
+  "GREEN BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "BLUE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
+ "sales": [
+  {
+   "d": "2026-02-22",
+   "g": "PSA 9",
+   "usd": 1349.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-24",
+   "g": "PSA 8",
+   "usd": 545.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-05-22",
+   "g": "PSA 6",
+   "usd": 473.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-05-05",
+   "g": "PSA 8",
+   "usd": 475.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

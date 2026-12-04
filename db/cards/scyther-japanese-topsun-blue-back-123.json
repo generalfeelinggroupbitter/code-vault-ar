@@ -1,0 +1,33 @@
+{
+ "id": "scyther-japanese-topsun-blue-back-123",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Scyther #123",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SCYTHER",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
+ "sales": [
+  {
+   "d": "2024-11-28",
+   "g": "PSA 8",
+   "usd": 71.99,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "psyduck-japanese-topsun-blue-back-54",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Psyduck #54",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PSYDUCK",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
+ "sales": [
+  {
+   "d": "2025-12-18",
+   "g": "PSA 9",
+   "usd": 134.15,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

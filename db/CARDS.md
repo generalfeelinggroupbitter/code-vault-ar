@@ -1,8 +1,132 @@
 # Code Vault comps database
 
-1330 cards, 22106 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1354 cards, 22136 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
+
+## 1995 Pokémon Japanese Topsun Blue Back Abra (no number)
+`abra-japanese-topsun-blue-back` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-04-21 at $700
+
+## 1995 Pokémon Japanese Topsun Blue Back Alakazam #65
+`alakazam-japanese-topsun-blue-back-65` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $210
+
+## 1995 Pokémon Japanese Topsun Blue Back Blastoise #9
+`blastoise-japanese-topsun-blue-back-9` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-08-16 at $230
+- **PSA 8**: 1 sale, newest 2026-01-02 at $162
+
+## 1995 Pokémon Japanese Topsun Blue Back Chansey #113
+`chansey-japanese-topsun-blue-back-113` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $5,109
+
+## 1995 Pokémon Japanese Topsun Blue Back Charizard #6
+`charizard-japanese-topsun-blue-back-6` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-05-25 at $1,750
+
+## 1995 Pokémon Japanese Topsun Blue Back Electabuzz (no number)
+`electabuzz-japanese-topsun-blue-back` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-03-12 at $2,000
+
+## 1995 Pokémon Japanese Topsun Blue Back Fearow #22
+`fearow-japanese-topsun-blue-back-22` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-07-09 at $100
+
+## 1995 Pokémon Japanese Topsun Blue Back Gengar #94
+`gengar-japanese-topsun-blue-back-94` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2026-04-15 at $510
+
+## 1995 Pokémon Japanese Topsun Blue Back Gyarados #130
+`gyarados-japanese-topsun-blue-back-130` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2023-12-30 at $900
+- **PSA 8**: 1 sale, newest 2026-11-23 at $91
+
+## 1995 Pokémon Japanese Topsun Blue Back Pikachu #25
+`pikachu-japanese-topsun-blue-back-25` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-08-27 at $497
+
+## 1995 Pokémon Japanese Topsun Blue Back Psyduck #54
+`psyduck-japanese-topsun-blue-back-54` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-12-18 at $134
+
+## 1995 Pokémon Japanese Topsun Blue Back Scyther #123
+`scyther-japanese-topsun-blue-back-123` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2024-11-28 at $72
+
+## 1995 Pokémon Japanese Topsun Blue Back Shellder #90
+`shellder-japanese-topsun-blue-back-90` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-04 at $92
+
+## 1995 Pokémon Japanese Topsun Blue Back Slowbro #80
+`slowbro-japanese-topsun-blue-back-80` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2024-04-12 at $115
+
+## 1995 Pokémon Japanese Topsun Blue Back Squirtle (no number)
+`squirtle-japanese-topsun-blue-back` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2025-07-24 at $155
+
+## 1995 Pokémon Japanese Topsun Blue Back Tangela #114
+`tangela-japanese-topsun-blue-back-114` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2024-03-07 at $60
+
+## 1995 Pokémon Japanese Topsun Green Back Abra #63
+`abra-japanese-topsun-green-back-63` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $58
+
+## 1995 Pokémon Japanese Topsun Green Back Charizard #6
+`charizard-japanese-topsun-green-back-6` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-02-22 at $1,350
+- **PSA 8**: 2 sales, newest 2026-01-24 at $545
+- **PSA 6**: 1 sale, newest 2025-05-22 at $474
+
+## 1995 Pokémon Japanese Topsun Green Back Electrode #101
+`electrode-japanese-topsun-green-back-101` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $312
+
+## 1995 Pokémon Japanese Topsun Green Back Haunter #93
+`haunter-japanese-topsun-green-back-93` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-04-27 at $219
+
+## 1995 Pokémon Japanese Topsun Green Back Meowth #52
+`meowth-japanese-topsun-green-back-52` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $138
+
+## 1995 Pokémon Japanese Topsun Green Back Snorlax #143
+`snorlax-japanese-topsun-green-back-143` · checked 2026-12-05 · -
+
+- **PSA 6**: 1 sale, newest 2026-11-30 at $79
+
+## 1995 Pokémon Japanese Topsun Green Back Squirtle #7
+`squirtle-japanese-topsun-green-back-7` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-23 at $110
+
+## 1995 Pokémon Japanese Topsun Green Back Vaporeon #134
+`vaporeon-japanese-topsun-green-back-134` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2026-07-02 at $150
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Alakazam #065
 `alakazam-bandai-carddass-vending-1996-green-prism-65` · checked 2026-12-05 · -

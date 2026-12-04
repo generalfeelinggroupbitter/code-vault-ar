@@ -1,0 +1,33 @@
+{
+ "id": "squirtle-japanese-topsun-blue-back",
+ "name": "1995 Pokémon Japanese Topsun Blue Back Squirtle (no number)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SQUIRTLE",
+  "TOPSUN",
+  "BLUE BACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TOP ERROR",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
+ "sales": [
+  {
+   "d": "2025-07-24",
+   "g": "PSA 8",
+   "usd": 155.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}
