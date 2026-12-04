@@ -1,0 +1,36 @@
+{
+ "id": "golem-bandai-carddass-vending-1996-green-prism-76",
+ "name": "1996 Pokémon Japanese Bandai Carddass Vending Green Prism Golem #76",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GOLEM",
+  "CARDDASS",
+  "GREEN PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER",
+  "RED",
+  "MASAKI"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1996 Bandai Carddass Green Prism. Masaki promo Golem is a different card.",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 650,
+   "v": "Fanatics (buy now)"
+  }
+ ]
+}

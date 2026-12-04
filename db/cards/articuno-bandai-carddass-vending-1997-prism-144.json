@@ -1,0 +1,35 @@
+{
+ "id": "articuno-bandai-carddass-vending-1997-prism-144",
+ "name": "1997 Pokémon Japanese Bandai Carddass Vending Prism Articuno #144",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ARTICUNO",
+  "CARDDASS",
+  "PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Alt"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1997 Bandai Carddass prism printing; the 1996 Green Prism Articuno is a separate card.",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 4691,
+   "v": "Alt (auction)"
+  }
+ ]
+}

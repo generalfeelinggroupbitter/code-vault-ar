@@ -1,0 +1,35 @@
+{
+ "id": "charizard-bandai-carddass-vending-1996-green-prism-6",
+ "name": "1996 Pokémon Japanese Bandai Carddass Vending Green Prism Charizard #006",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CHARIZARD",
+  "CARDDASS",
+  "GREEN PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER",
+  "RED"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1996 Bandai Carddass prism card (Green Prism variant); Red Prism is a separate card.",
+ "sales": [
+  {
+   "d": "2026-01-11",
+   "g": "PSA 10",
+   "usd": 9500,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

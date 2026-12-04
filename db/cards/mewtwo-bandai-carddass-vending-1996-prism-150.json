@@ -1,0 +1,48 @@
+{
+ "id": "mewtwo-bandai-carddass-vending-1996-prism-150",
+ "name": "1996 Pokémon Japanese Bandai Carddass Vending Prism Mewtwo #150",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MEWTWO",
+  "CARDDASS",
+  "PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1996 Bandai Carddass prism Mewtwo #150. 1997 printings are separate.",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 2076,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "BGS 9",
+   "usd": 1075,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 800,
+   "v": "Fanatics (buy now)"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "charizard-bandai-carddass-vending-1996-red-prism-6",
+ "name": "1996 Pokémon Japanese Bandai Carddass Vending Red Prism Charizard #6",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CHARIZARD",
+  "CARDDASS",
+  "RED PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1996 Bandai Carddass prism card, Red Prism variant; the other colour and later-year prism printings are separate cards.",
+ "sales": [
+  {
+   "d": "2025-07-23",
+   "g": "PSA 10",
+   "usd": 8999,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-10-10",
+   "g": "PSA 8",
+   "usd": 419.99,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

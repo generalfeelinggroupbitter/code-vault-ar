@@ -1,0 +1,35 @@
+{
+ "id": "blastoise-bandai-carddass-vending-1996-green-prism-9",
+ "name": "1996 Pokémon Japanese Bandai Carddass Vending Green Prism Blastoise #9",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "BLASTOISE",
+  "CARDDASS",
+  "GREEN PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER",
+  "RED"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1996 Bandai Carddass Green Prism (Red Prism Blastoise is separate).",
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 1200,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  }
+ ]
+}

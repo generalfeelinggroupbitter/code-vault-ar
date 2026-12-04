@@ -1,0 +1,42 @@
+{
+ "id": "gengar-bandai-carddass-vending-1996-green-prism",
+ "name": "1996 Pokémon Japanese Bandai Carddass Vending Green Prism Gengar",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GENGAR",
+  "CARDDASS",
+  "GREEN PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER",
+  "RED"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Alt"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1996 Green Prism.",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "BGS 9",
+   "usd": 1266,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2025-08-07",
+   "g": "PSA 10",
+   "usd": 3200,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

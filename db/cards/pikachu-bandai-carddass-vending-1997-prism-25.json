@@ -1,0 +1,48 @@
+{
+ "id": "pikachu-bandai-carddass-vending-1997-prism-25",
+ "name": "1997 Pokémon Japanese Bandai Carddass Vending Prism Pikachu #025",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PIKACHU",
+  "CARDDASS",
+  "PRISM",
+  "025"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER",
+  "MOVIE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1997 Bandai Carddass prism Pikachu #025.",
+ "sales": [
+  {
+   "d": "2025-05-14",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-03-03",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-29",
+   "g": "PSA 9",
+   "usd": 259.77,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

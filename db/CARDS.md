@@ -1,8 +1,89 @@
 # Code Vault comps database
 
-1311 cards, 22077 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1330 cards, 22106 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Alakazam #065
+`alakazam-bandai-carddass-vending-1996-green-prism-65` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-08-28 at $550
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Articuno #144
+`articuno-bandai-carddass-vending-1996-green-prism-144` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-08-07 at $105
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Blastoise #9
+`blastoise-bandai-carddass-vending-1996-green-prism-9` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $1,200
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Charizard #006
+`charizard-bandai-carddass-vending-1996-green-prism-6` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-01-11 at $9,500
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Gengar
+`gengar-bandai-carddass-vending-1996-green-prism` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-08-07 at $3,200
+- **BGS 9**: 1 sale, newest 2026-12-03 at $1,266
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Golem #76
+`golem-bandai-carddass-vending-1996-green-prism-76` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-03 at $650
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Machamp
+`machamp-bandai-carddass-vending-1996-green-prism` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-09-16 at $100
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Venusaur #3
+`venusaur-bandai-carddass-vending-1996-green-prism-3` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-08-07 at $155
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Zapdos #145
+`zapdos-bandai-carddass-vending-1996-green-prism-145` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-04-21 at $126
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Prism Mewtwo #150
+`mewtwo-bandai-carddass-vending-1996-prism-150` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-03 at $2,076
+- **PSA 8**: 1 sale, newest 2026-12-02 at $800
+- **BGS 9**: 1 sale, newest 2026-12-03 at $1,075
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Blastoise #9
+`blastoise-bandai-carddass-vending-1996-red-prism-9` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-10-08 at $200
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Charizard #6
+`charizard-bandai-carddass-vending-1996-red-prism-6` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-07-23 at $8,999
+- **PSA 8**: 1 sale, newest 2024-10-10 at $420
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Gengar
+`gengar-bandai-carddass-vending-1996-red-prism` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-05-18 at $310
+- **BGS 9**: 1 sale, newest 2026-12-03 at $1,275
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Mew #151
+`mew-bandai-carddass-vending-1996-red-prism-151` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-03-31 at $3,500
+- **PSA 9**: 1 sale, newest 2024-08-07 at $125
+
+## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Moltres
+`moltres-bandai-carddass-vending-1996-red-prism` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-05-16 at $170
 
 ## 1996 Pokémon Japanese Base Set Alakazam #065 Holo
 `alakazam-japanese-base-set-65-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage
@@ -1645,6 +1726,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-19 at $56
 - **CGC Pristine 10**: 1 sale, newest 2026-09-03 at $1,938
 
+## 1997 Pokémon Japanese Bandai Carddass Vending Prism Articuno #144
+`articuno-bandai-carddass-vending-1997-prism-144` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $4,691
+
+## 1997 Pokémon Japanese Bandai Carddass Vending Prism Pikachu #025
+`pikachu-bandai-carddass-vending-1997-prism-25` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-05-14 at $1,000
+- **PSA 9**: 1 sale, newest 2025-08-29 at $260
+
+## 1997 Pokémon Japanese Bandai Carddass Vending Prism Zapdos #145
+`zapdos-bandai-carddass-vending-1997-prism-145` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $4,720
+- **PSA 9**: 1 sale, newest 2026-12-01 at $290
+
 ## 1997 Pokémon Japanese Fossil Aerodactyl #142 Holo
 `aerodactyl-japanese-fossil-142-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
 
@@ -2952,6 +3050,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 1: *none found*
 - **CGC 7**: 1 sale, newest 2026-11-29 at $23
 - Raw: *none found*
+
+## 1998 Pokémon Japanese Bandai Carddass Vending Prism Double Pikachu #3
+`double-pikachu-bandai-carddass-vending-1998-prism-3` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $4,320
 
 ## 1998 Pokémon Japanese CoroCoro Comics Illustrator Pikachu Promo
 `pikachu-illustrator-1998-corocoro-promo` · checked 2026-12-03 · Alt, Fanatics, Goldin, Heritage, Online auction, PWCC

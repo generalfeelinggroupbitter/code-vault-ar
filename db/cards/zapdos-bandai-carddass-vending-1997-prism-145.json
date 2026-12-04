@@ -1,0 +1,43 @@
+{
+ "id": "zapdos-bandai-carddass-vending-1997-prism-145",
+ "name": "1997 Pokémon Japanese Bandai Carddass Vending Prism Zapdos #145",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ZAPDOS",
+  "CARDDASS",
+  "PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER",
+  "GREEN"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1997 Bandai Carddass prism printing; the 1996 Green Prism Zapdos is a separate card.",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 4720,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 9",
+   "usd": 290,
+   "v": "Fanatics (buy now)"
+  }
+ ]
+}

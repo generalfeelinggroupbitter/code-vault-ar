@@ -1,0 +1,41 @@
+{
+ "id": "alakazam-bandai-carddass-vending-1996-green-prism-65",
+ "name": "1996 Pokémon Japanese Bandai Carddass Vending Green Prism Alakazam #065",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ALAKAZAM",
+  "CARDDASS",
+  "GREEN PRISM"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "GLOSSY",
+  "STICKER",
+  "MASAKI"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "set",
+ "note": "1996 Bandai Carddass green prism. Masaki promo Alakazam is a different card.",
+ "sales": [
+  {
+   "d": "2025-08-28",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-07",
+   "g": "PSA 10",
+   "usd": 724.8,
+   "v": "eBay (buy now)"
+  }
+ ]
+}
