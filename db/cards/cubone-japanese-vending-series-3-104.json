@@ -534,6 +534,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-08-16",
+   "g": "CGC 9",
+   "usd": 102.5,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
    "d": "2026-08-15",
    "g": "PSA 10",
    "usd": 1226.0,
@@ -736,12 +742,6 @@
    "g": "PSA 10",
    "usd": 910.0,
    "v": "eBay (auction, 38 bids)"
-  },
-  {
-   "d": "2026-03-17",
-   "g": "PSA 10",
-   "usd": 935.0,
-   "v": "eBay (auction, 52 bids)"
   }
  ],
  "noSales": [],
