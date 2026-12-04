@@ -20,13 +20,19 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "sales": [
   {
    "d": "2026-10-11",
    "g": "PSA 10",
    "usd": 420,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-01",
+   "g": "PSA 10",
+   "usd": 79.99,
+   "v": "eBay (fixed price)"
   }
  ]
 }

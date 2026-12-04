@@ -20,13 +20,19 @@
  "searched": [
   "Alt"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "sales": [
   {
    "d": "2026-12-02",
    "g": "CGC 10",
    "usd": 153,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-02-18",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "eBay (fixed price)"
   }
  ]
 }
