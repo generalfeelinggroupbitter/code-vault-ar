@@ -60,12 +60,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says it rolls down slopes to move, and rolls over any obstacle without slowing."
+  ],
+  [
    "Japan",
-   "Graveler is Goron (ゴローン) in Japan, which sounds like something heavy rolling downhill."
+   "Goron sounds like something heavy rolling downhill."
   ],
   [
    "Set",
-   "From the 1997 Japanese Fossil set (Mystery of the Fossils). The 075 is its Pokédex number, as Japanese sets of that era were numbered."
+   "1997 Mystery of the Fossils. 075 is its Pokédex number."
   ]
  ]
 }

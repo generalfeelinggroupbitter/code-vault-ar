@@ -66,12 +66,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says its tail fin billows like a ballroom dress, earning it the nickname Water Queen."
+  ],
+  [
    "Japan",
-   "Goldeen is Tosakinto (トサキント) in Japan, named after a Japanese goldfish."
+   "Tosakinto is named for a Japanese goldfish."
   ],
   [
    "Set",
-   "From the Japanese Jungle set of 1997."
+   "Japanese Jungle, 1997."
   ]
  ]
 }

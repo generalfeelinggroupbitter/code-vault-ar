@@ -172,12 +172,16 @@
  "why": "set",
  "story": [
   [
-   "Japan",
-   "In Japan Doduo is Dodo (ドードー), named for the extinct bird."
+   "Pokedex",
+   "Red and Blue's Pokédex says Doduo makes up for poor flying with fast foot speed and leaves giant footprints."
   ],
   [
-   "Card",
-   "From the first 1996 Japanese Base Set print, with no rarity symbol."
+   "Japan",
+   "Dodo, named for the extinct bird."
+  ],
+  [
+   "Set",
+   "First 1996 Japanese Base Set print, no rarity symbol."
   ]
  ],
  "foil": {

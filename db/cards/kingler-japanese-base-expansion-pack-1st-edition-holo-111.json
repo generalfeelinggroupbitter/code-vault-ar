@@ -48,12 +48,16 @@
  "why": "set",
  "story": [
   [
+   "Pokedex",
+   "Red and Blue's Pokédex says its large pincer has 10,000 horsepower of crushing power, but it is unwieldy."
+  ],
+  [
    "Japan",
-   "Krabby is Kurabu (クラブ) in Japan."
+   "Krabby is Kurabu."
   ],
   [
    "Set",
-   "The Japanese Base Expansion Pack was the e-series opener, with its English counterpart being Expedition."
+   "Base Expansion Pack, e-series opener."
   ]
  ]
 }

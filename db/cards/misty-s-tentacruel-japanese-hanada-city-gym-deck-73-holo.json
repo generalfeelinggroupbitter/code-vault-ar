@@ -101,12 +101,16 @@
  "why": "set",
  "story": [
   [
+   "Game Boy",
+   "North of Cerulean City in Red and Blue is Nugget Bridge, a row of five trainers with a Nugget as the prize."
+  ],
+  [
    "Japan",
-   "Tentacruel is Dokukurage (ドククラゲ)."
+   "Hanada City is Cerulean City."
   ],
   [
    "Set",
-   "Hanada City Gym Deck, #73, same as the Leaders' Stadium number."
+   "Hanada City Gym Deck, #73."
   ]
  ]
 }
