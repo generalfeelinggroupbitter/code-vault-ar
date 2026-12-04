@@ -28,12 +28,175 @@
    "g": "PSA 10",
    "usd": 750,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 1026.0,
+   "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 9",
+   "usd": 235.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 122.5,
+   "v": "eBay (auction, 13 bids)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "CGC 10",
+   "usd": 999.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 289.0,
+   "v": "eBay (auction, 14 bids)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 420.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 9",
+   "usd": 268.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 1270.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 76.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 1130.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 1000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 1011.0,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 8",
+   "usd": 129.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 851.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 8",
+   "usd": 90.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 8",
+   "usd": 79.04,
+   "v": "eBay (auction, 17 bids)"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "PSA 10",
+   "usd": 760.0,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 849.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 8",
+   "usd": 122.5,
+   "v": "eBay (auction, 12 bids)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "PSA 10",
+   "usd": 875.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-25",
+   "g": "PSA 8",
+   "usd": 76.0,
+   "v": "eBay (auction, 8 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 10",
+   "usd": 875.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 10",
+   "usd": 880.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "eBay (3-year)"
  ],
  "searched": [
   "Alt",

@@ -1,0 +1,90 @@
+{
+ "id": "jynx-japanese-vending-series-2-124",
+ "name": "1998 Pokémon Japanese Vending Series 2 (Red) Jynx #124",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "JYNX",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 250.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 249.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 280.0,
+   "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 270.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 1475.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 8",
+   "usd": 107.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "PSA 10",
+   "usd": 1350.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-23",
+   "g": "PSA 10",
+   "usd": 880.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "PSA 10",
+   "usd": 800.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "note": "Japanese Vending Series 2 (Red) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

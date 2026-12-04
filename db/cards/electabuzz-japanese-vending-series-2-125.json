@@ -34,12 +34,85 @@
    "g": "PSA 10",
    "usd": 930,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 76.0,
+   "v": "eBay (auction, 12 bids)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 1075.0,
+   "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 8",
+   "usd": 147.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 1275.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 1288.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 1150.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 1000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 915.0,
+   "v": "eBay (auction, 20 bids)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 900.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 10",
+   "usd": 760.0,
+   "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2026-08-01",
+   "g": "PSA 10",
+   "usd": 1980.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-25",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "eBay (3-year)"
  ],
  "searched": [
   "Alt",

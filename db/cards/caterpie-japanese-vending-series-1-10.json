@@ -1,0 +1,138 @@
+{
+ "id": "caterpie-japanese-vending-series-1-10",
+ "name": "1998 Pokémon Japanese Vending Series 1 (Blue) Caterpie #10",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "CATERPIE",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 1300.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 1350.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 249.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 1625.0,
+   "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 1745.02,
+   "v": "eBay (auction, 5 bids)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 1143.0,
+   "v": "eBay (auction, 49 bids)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 10",
+   "usd": 1800.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "PSA 10",
+   "usd": 981.0,
+   "v": "eBay (auction, 21 bids)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 10",
+   "usd": 1025.0,
+   "v": "eBay (auction, 49 bids)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 10",
+   "usd": 1200.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-14",
+   "g": "PSA 10",
+   "usd": 1012.95,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 910.0,
+   "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "PSA 10",
+   "usd": 920.0,
+   "v": "eBay (auction, 39 bids)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 10",
+   "usd": 1630.0,
+   "v": "eBay (auction, 21 bids)"
+  },
+  {
+   "d": "2026-07-12",
+   "g": "PSA 10",
+   "usd": 1150.0,
+   "v": "eBay (auction, 44 bids)"
+  },
+  {
+   "d": "2026-06-24",
+   "g": "PSA 10",
+   "usd": 860.0,
+   "v": "eBay (auction, 26 bids)"
+  },
+  {
+   "d": "2026-05-23",
+   "g": "PSA 10",
+   "usd": 900.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "note": "Japanese Vending Series 1 (Blue) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

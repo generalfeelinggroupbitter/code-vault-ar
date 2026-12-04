@@ -1,0 +1,60 @@
+{
+ "id": "magnemite-japanese-vending-series-2-81",
+ "name": "1998 Pokémon Japanese Vending Series 2 (Red) Magnemite #81",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "MAGNEMITE",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 920.0,
+   "v": "eBay (auction, 39 bids)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 1300.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 999.95,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 860.67,
+   "v": "eBay (auction, 8 bids)"
+  }
+ ],
+ "note": "Japanese Vending Series 2 (Red) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

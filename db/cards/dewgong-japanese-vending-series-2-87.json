@@ -1,0 +1,60 @@
+{
+ "id": "dewgong-japanese-vending-series-2-87",
+ "name": "1998 Pokémon Japanese Vending Series 2 (Red) Dewgong #87",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "DEWGONG",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 1799.99,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 10",
+   "usd": 1590.58,
+   "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "PSA 10",
+   "usd": 820.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-09",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "note": "Japanese Vending Series 2 (Red) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

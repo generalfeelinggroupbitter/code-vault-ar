@@ -40,6 +40,24 @@
    "g": "PSA 10",
    "usd": 3500,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 900.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 2555.0,
+   "v": "eBay (auction, 70 bids)"
+  },
+  {
+   "d": "2026-04-06",
+   "g": "PSA 8",
+   "usd": 80.0,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
@@ -55,5 +73,8 @@
   "Fanatics"
  ],
  "asOf": "2026-12-04",
- "why": "set"
+ "why": "set",
+ "flags": [
+  "PSA 10 has two price groups ($396 to $3,500): probably two different cards or versions mixed; check and split"
+ ]
 }

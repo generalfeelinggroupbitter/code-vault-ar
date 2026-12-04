@@ -1,0 +1,282 @@
+{
+ "id": "aerodactyl-japanese-vending-series-2-142",
+ "name": "1998 Pokémon Japanese Vending Series 2 (Red) Aerodactyl #142",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "AERODACTYL",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 760.0,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 960.0,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 6",
+   "usd": 105.0,
+   "v": "eBay (auction, 4 bids)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 325.0,
+   "v": "eBay (auction, 20 bids)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 1255.0,
+   "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 1250.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 1300.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 315.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 300.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 280.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 279.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 965.0,
+   "v": "eBay (auction, 4 bids)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 1000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 905.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 255.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 900.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 860.0,
+   "v": "eBay (auction, 29 bids)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 8",
+   "usd": 160.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 9",
+   "usd": 235.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 9",
+   "usd": 230.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 875.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 760.0,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 10",
+   "usd": 835.0,
+   "v": "eBay (auction, 34 bids)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 9",
+   "usd": 240.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 10",
+   "usd": 965.0,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2026-08-11",
+   "g": "PSA 9",
+   "usd": 275.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 782.0,
+   "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2026-08-01",
+   "g": "PSA 10",
+   "usd": 1050.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-01",
+   "g": "PSA 10",
+   "usd": 965.0,
+   "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "PSA 10",
+   "usd": 849.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-17",
+   "g": "PSA 10",
+   "usd": 1250.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 6",
+   "usd": 97.2,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2026-07-09",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 10",
+   "usd": 785.0,
+   "v": "eBay (auction, 5 bids)"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "PSA 10",
+   "usd": 857.0,
+   "v": "eBay (auction, 15 bids)"
+  },
+  {
+   "d": "2026-05-15",
+   "g": "PSA 10",
+   "usd": 875.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "PSA 10",
+   "usd": 780.0,
+   "v": "eBay (auction, 11 bids)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 10",
+   "usd": 775.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 10",
+   "usd": 760.0,
+   "v": "eBay (auction, 68 bids)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-29",
+   "g": "PSA 2",
+   "usd": 75.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "note": "Japanese Vending Series 2 (Red) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
