@@ -17,10 +17,18 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Fanatics"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 2085.0,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2026-09-01",
    "g": "PSA 10",

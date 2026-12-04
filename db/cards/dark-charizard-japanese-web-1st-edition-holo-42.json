@@ -17,10 +17,36 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Fanatics"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 8",
+   "usd": 1725.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 6610.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 2340.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 2760.0,
+   "v": "Fanatics Collect (auction)"
+  },
   {
    "d": "2026-03-28",
    "g": "PSA 10",
