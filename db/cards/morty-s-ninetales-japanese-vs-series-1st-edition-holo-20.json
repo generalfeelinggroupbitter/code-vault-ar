@@ -1,0 +1,33 @@
+{
+ "id": "morty-s-ninetales-japanese-vs-series-1st-edition-holo-20",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Morty's Ninetales #20 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MORTY'S NINETALES",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-02-19",
+   "g": "PSA 10",
+   "usd": 59.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

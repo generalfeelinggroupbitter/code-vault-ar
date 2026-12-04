@@ -1,0 +1,33 @@
+{
+ "id": "rocket-s-suicune-japanese-vs-series-holo-96",
+ "name": "2001 Pokémon Japanese VS Series Rocket's Suicune #96 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S SUICUNE",
+  "JAPANESE",
+  "VS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-06-03",
+   "g": "PSA 9",
+   "usd": 139.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

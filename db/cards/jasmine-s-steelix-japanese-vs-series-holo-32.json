@@ -1,0 +1,39 @@
+{
+ "id": "jasmine-s-steelix-japanese-vs-series-holo-32",
+ "name": "2001 Pokémon Japanese VS Series Jasmine's Steelix #32 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "JASMINE'S STEELIX",
+  "JAPANESE",
+  "VS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-08-03",
+   "g": "PSA 9",
+   "usd": 93.32,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-27",
+   "g": "PSA 9",
+   "usd": 89.0,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -28,6 +28,30 @@
    "g": "PSA 10",
    "usd": 3166.66,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-14",
+   "g": "PSA 9",
+   "usd": 1323.33,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-12",
+   "g": "PSA 9",
+   "usd": 950.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-03",
+   "g": "PSA 9",
+   "usd": 725.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-07",
+   "g": "PSA 9",
+   "usd": 700.0,
+   "v": "eBay (fixed price)"
   }
  ]
 }

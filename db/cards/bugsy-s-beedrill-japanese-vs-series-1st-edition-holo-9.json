@@ -1,0 +1,33 @@
+{
+ "id": "bugsy-s-beedrill-japanese-vs-series-1st-edition-holo-9",
+ "name": "2001 Pokémon Japanese VS Series 1st Edition Bugsy's Beedrill #9 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "BUGSY'S BEEDRILL",
+  "JAPANESE",
+  "VS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "DOUBLE CRISIS",
+  "MAGMA"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-09-05",
+   "g": "PSA 10",
+   "usd": 95.88,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}
