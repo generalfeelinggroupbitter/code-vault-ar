@@ -1,0 +1,56 @@
+{
+ "id": "cubone-japanese-base-expansion-pack-1st-edition-23",
+ "name": "2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Cubone #023 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "CUBONE",
+  "JAPANESE",
+  "#023",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "WIND FROM THE SEA",
+  "SPLIT EARTH",
+  "MYSTERIOUS MOUNTAINS",
+  "TOWN ON NO MAP",
+  "VS",
+  "WEB",
+  "HOLO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "CGC 9",
+   "usd": 139.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "CGC 10",
+   "usd": 140.0,
+   "v": "Fanatics Collect (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Base Expansion Pack (e-Card), card 023/128. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

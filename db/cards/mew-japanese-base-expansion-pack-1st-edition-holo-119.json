@@ -1,0 +1,134 @@
+{
+ "id": "mew-japanese-base-expansion-pack-1st-edition-holo-119",
+ "name": "2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mew #119 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MEW",
+  "JAPANESE",
+  "#119",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "WIND FROM THE SEA",
+  "SPLIT EARTH",
+  "MYSTERIOUS MOUNTAINS",
+  "TOWN ON NO MAP",
+  "VS",
+  "WEB"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 8",
+   "usd": 1050.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 2026.0,
+   "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 9",
+   "usd": 2225.0,
+   "v": "eBay (auction, 46 bids)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8.5",
+   "usd": 750.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 6674.99,
+   "v": "eBay (buy now, 6 sold)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 2200.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 9",
+   "usd": 2700.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 9",
+   "usd": 2280.0,
+   "v": "eBay (auction, 17 bids)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 9",
+   "usd": 2975.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 13999.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 12999.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 10000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "PSA 9",
+   "usd": 2000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 10",
+   "usd": 11900.0,
+   "v": "eBay (auction, 33 bids)"
+  },
+  {
+   "d": "2026-03-04",
+   "g": "PSA 10",
+   "usd": 4250.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Base Expansion Pack (e-Card), card 119/128. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

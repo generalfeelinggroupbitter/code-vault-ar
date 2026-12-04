@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1044 cards, 14272 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1085 cards, 14625 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6589,6 +6589,250 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-09 at $50
 - **CGC 6**: 1 sale, newest 2026-11-23 at $46
 - **CGC Pristine 10**: 1 sale, newest 2026-11-16 at $4,680
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Alakazam #116 Holo 1st Edition
+`alakazam-japanese-base-expansion-pack-1st-edition-holo-116` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 5 sales, newest 2026-10-09 at $4,550
+- **CGC 7.5**: 1 sale, newest 2026-11-19 at $180
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Ampharos #115 Holo 1st Edition
+`ampharos-japanese-base-expansion-pack-1st-edition-holo-115` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-12-01 at $2,247
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Arbok #099 Holo 1st Edition
+`arbok-japanese-base-expansion-pack-1st-edition-holo-99` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $456
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Blastoise #076 1st Edition
+`blastoise-japanese-base-expansion-pack-1st-edition-76` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-06-27 at $2,000
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $103
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Blastoise #108 Holo 1st Edition
+`blastoise-japanese-base-expansion-pack-1st-edition-holo-108` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 33 sales, newest 2026-11-30 at $2,640
+- **PSA 8**: 1 sale, newest 2026-11-30 at $480
+- **PSA 7**: 1 sale, newest 2026-11-16 at $540
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Butterfree #098 Holo 1st Edition
+`butterfree-japanese-base-expansion-pack-1st-edition-holo-98` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $1,680
+- **CGC 10**: 1 sale, newest 2026-11-23 at $276
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Charizard #071 (Unlimited)
+`charizard-japanese-base-expansion-pack-71` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 8**: 1 sale, newest 2026-07-22 at $192
+- **PSA 6**: 1 sale, newest 2025-07-06 at $304
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Charizard #071 1st Edition
+`charizard-japanese-base-expansion-pack-1st-edition-71` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-06-24 at $2,350
+- **CGC 9**: 1 sale, newest 2026-11-23 at $312
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Charizard #103 Holo 1st Edition
+`charizard-japanese-base-expansion-pack-1st-edition-holo-103` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 33 sales, newest 2026-11-25 at $6,000
+- **PSA 9**: 4 sales, newest 2026-12-03 at $1,500
+- **PSA 8**: 1 sale, newest 2026-11-30 at $750
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Clefable #125 Holo 1st Edition
+`clefable-japanese-base-expansion-pack-1st-edition-holo-125` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $228
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $91
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Cloyster #110 Holo 1st Edition
+`cloyster-japanese-base-expansion-pack-1st-edition-holo-110` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 9**: 1 sale, newest 2026-11-16 at $82
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Cubone #023 1st Edition
+`cubone-japanese-base-expansion-pack-1st-edition-23` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-11 at $140
+- **CGC 9**: 1 sale, newest 2026-11-21 at $139
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Dragonite #126 Holo 1st Edition
+`dragonite-japanese-base-expansion-pack-1st-edition-holo-126` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 26 sales, newest 2026-11-12 at $6,300
+- **PSA 9**: 1 sale, newest 2026-10-28 at $2,000
+- **PSA 8**: 1 sale, newest 2026-11-30 at $690
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Feraligatr #112 Holo 1st Edition
+`feraligatr-japanese-base-expansion-pack-1st-edition-holo-112` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 5 sales, newest 2026-11-03 at $2,070
+- **PSA 6**: 1 sale, newest 2026-11-30 at $252
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Gengar #085 1st Edition
+`gengar-japanese-base-expansion-pack-1st-edition-85` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 11 sales, newest 2026-11-09 at $2,600
+- **PSA 9**: 1 sale, newest 2026-11-23 at $312
+- **CGC 7**: 1 sale, newest 2026-11-30 at $180
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Gengar #117 Holo 1st Edition
+`gengar-japanese-base-expansion-pack-1st-edition-holo-117` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 44 sales, newest 2026-12-04 at $5,500
+- **PSA 9**: 7 sales, newest 2026-11-08 at $2,465
+- **CGC 8**: 1 sale, newest 2026-11-23 at $720
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Haunter #041 1st Edition
+`haunter-japanese-base-expansion-pack-1st-edition-41` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-10-05 at $2,000
+- **PSA 9**: 1 sale, newest 2026-10-08 at $1,999
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Kingler #111 Holo 1st Edition
+`kingler-japanese-base-expansion-pack-1st-edition-holo-111` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-23 at $162
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Machamp #121 Holo 1st Edition
+`machamp-japanese-base-expansion-pack-1st-edition-holo-121` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $930
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Magikarp #012 1st Edition
+`magikarp-japanese-base-expansion-pack-1st-edition-12` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-23 at $138
+- **CGC 9.5**: 1 sale, newest 2026-11-23 at $74
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Marill #013 1st Edition
+`marill-japanese-base-expansion-pack-1st-edition-13` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $228
+- **CGC 10**: 1 sale, newest 2026-11-30 at $126
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Meganium #102 Holo 1st Edition
+`meganium-japanese-base-expansion-pack-1st-edition-holo-102` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $900
+- **PSA 9**: 1 sale, newest 2026-11-30 at $192
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Meowth #029 (Unlimited)
+`meowth-japanese-base-expansion-pack-29` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 9**: 1 sale, newest 2025-07-12 at $700
+- **PSA 8**: 1 sale, newest 2024-05-08 at $700
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Meowth #029 1st Edition
+`meowth-japanese-base-expansion-pack-1st-edition-29` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 9**: 1 sale, newest 2026-12-04 at $70
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mew #087 1st Edition
+`mew-japanese-base-expansion-pack-1st-edition-87` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 2 sales, newest 2026-05-14 at $2,001
+- **CGC 7**: 1 sale, newest 2026-11-30 at $91
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mew #119 Holo 1st Edition
+`mew-japanese-base-expansion-pack-1st-edition-holo-119` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 6 sales, newest 2026-11-22 at $6,675
+- **PSA 9**: 7 sales, newest 2026-11-29 at $2,026
+- **PSA 8**: 1 sale, newest 2026-12-04 at $1,050
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $750
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mewtwo #086 1st Edition
+`mewtwo-japanese-base-expansion-pack-1st-edition-86` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-11-09 at $2,001
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mewtwo #118 Holo 1st Edition
+`mewtwo-japanese-base-expansion-pack-1st-edition-holo-118` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 54 sales, newest 2026-11-29 at $3,250
+- **PSA 9**: 1 sale, newest 2026-10-30 at $2,228
+- **PSA 5**: 1 sale, newest 2026-11-16 at $360
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $630
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Ninetales #104 Holo 1st Edition
+`ninetales-japanese-base-expansion-pack-1st-edition-holo-104` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $960
+- **PSA 8**: 1 sale, newest 2026-11-30 at $138
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Pichu #114 Holo 1st Edition
+`pichu-japanese-base-expansion-pack-1st-edition-holo-114` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 10**: 8 sales, newest 2026-11-29 at $2,670
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Pidgeot #123 Holo 1st Edition
+`pidgeot-japanese-base-expansion-pack-1st-edition-holo-123` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-23 at $222
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Pikachu #016 (Unlimited)
+`pikachu-japanese-base-expansion-pack-16` · checked 2026-12-04 · eBay (3-year)
+
+- **PSA 8**: 1 sale, newest 2026-07-22 at $910
+- **PSA 7**: 1 sale, newest 2025-04-26 at $2,750
+- **PSA 6**: 1 sale, newest 2026-05-03 at $711
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Poliwrath #109 Holo 1st Edition
+`poliwrath-japanese-base-expansion-pack-1st-edition-holo-109` · checked 2026-12-04 · Fanatics Collect
+
+- **CGC 9**: 1 sale, newest 2026-11-16 at $138
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Raichu #113 Holo 1st Edition
+`raichu-japanese-base-expansion-pack-1st-edition-holo-113` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 7 sales, newest 2026-11-16 at $1,590
+- **CGC 10**: 1 sale, newest 2026-11-23 at $630
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Rapidash #105 Holo 1st Edition
+`rapidash-japanese-base-expansion-pack-1st-edition-holo-105` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $222
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Skarmory #128 Holo 1st Edition
+`skarmory-japanese-base-expansion-pack-1st-edition-holo-128` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $222
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Typhlosion #106 Holo 1st Edition
+`typhlosion-japanese-base-expansion-pack-1st-edition-holo-106` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 8**: 1 sale, newest 2026-11-30 at $192
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Tyranitar #095 1st Edition
+`tyranitar-japanese-base-expansion-pack-1st-edition-95` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-08-18 at $2,450
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $91
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Tyranitar #127 Holo 1st Edition
+`tyranitar-japanese-base-expansion-pack-1st-edition-holo-127` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 29 sales, newest 2026-11-23 at $3,000
+- **PSA 8**: 1 sale, newest 2026-11-30 at $408
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Venusaur #097 Holo 1st Edition
+`venusaur-japanese-base-expansion-pack-1st-edition-holo-97` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-10-07 at $3,700
+- **PSA 8**: 1 sale, newest 2026-11-30 at $192
+- **CGC 9**: 1 sale, newest 2026-11-23 at $150
+
+## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Vileplume #100 Holo 1st Edition
+`vileplume-japanese-base-expansion-pack-1st-edition-holo-100` · checked 2026-12-04 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $552
+- **PSA 8**: 1 sale, newest 2026-11-30 at $72
 
 ## 2001 Pokémon Neo Discovery 1st Edition Espeon #1/75 Holo
 `espeon-neo-discovery-1st-edition-holo-1` · checked 2026-12-03 · Fanatics

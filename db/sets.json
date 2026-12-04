@@ -236,8 +236,10 @@
    "set": "Japanese e-Card: Base Expansion Pack",
    "year": 2001,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 41
   },
   {
    "set": "Japanese e-Card: The Town on No Map",

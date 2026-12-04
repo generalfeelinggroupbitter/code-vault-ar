@@ -1,0 +1,62 @@
+{
+ "id": "mewtwo-japanese-base-expansion-pack-1st-edition-86",
+ "name": "2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mewtwo #086 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "MEWTWO",
+  "JAPANESE",
+  "#086",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "WIND FROM THE SEA",
+  "SPLIT EARTH",
+  "MYSTERIOUS MOUNTAINS",
+  "TOWN ON NO MAP",
+  "VS",
+  "WEB",
+  "HOLO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 2001.0,
+   "v": "eBay (auction, 42 bids)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 2249.85,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Base Expansion Pack (e-Card), card 086/128. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

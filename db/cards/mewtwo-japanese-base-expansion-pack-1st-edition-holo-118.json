@@ -1,0 +1,386 @@
+{
+ "id": "mewtwo-japanese-base-expansion-pack-1st-edition-holo-118",
+ "name": "2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mewtwo #118 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MEWTWO",
+  "JAPANESE",
+  "#118",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "CARDDASS",
+  "WIND FROM THE SEA",
+  "SPLIT EARTH",
+  "MYSTERIOUS MOUNTAINS",
+  "TOWN ON NO MAP",
+  "VS",
+  "WEB"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 3250.0,
+   "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 4319.69,
+   "v": "eBay (auction, 11 bids)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8.5",
+   "usd": 630.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 5",
+   "usd": 360.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 4350.0,
+   "v": "eBay (auction, 4 bids)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 3960.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 4955.49,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 4501.0,
+   "v": "eBay (auction, 51 bids)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 2228.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 4450.0,
+   "v": "eBay (auction, 45 bids)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 5300.0,
+   "v": "eBay (auction, 32 bids)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 4000.0,
+   "v": "eBay (auction, 36 bids)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 4400.0,
+   "v": "eBay (auction, 33 bids)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 4999.99,
+   "v": "eBay (buy now, 2 sold)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 6000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 5004.0,
+   "v": "eBay (auction, 46 bids)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 4800.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 5650.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 4950.0,
+   "v": "eBay (auction, 81 bids)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 4700.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 4300.0,
+   "v": "eBay (auction, 17 bids)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 4050.0,
+   "v": "eBay (auction, 20 bids)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 10",
+   "usd": 4550.0,
+   "v": "eBay (auction, 29 bids)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 10",
+   "usd": 4400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "PSA 10",
+   "usd": 4050.0,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 4001.0,
+   "v": "eBay (auction, 21 bids)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "PSA 10",
+   "usd": 4400.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2026-08-19",
+   "g": "PSA 10",
+   "usd": 3950.0,
+   "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-08-18",
+   "g": "PSA 10",
+   "usd": 3850.0,
+   "v": "eBay (auction, 21 bids)"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 10",
+   "usd": 3950.0,
+   "v": "eBay (auction, 21 bids)"
+  },
+  {
+   "d": "2026-08-11",
+   "g": "PSA 10",
+   "usd": 4450.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 10",
+   "usd": 3900.0,
+   "v": "eBay (auction, 42 bids)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 10",
+   "usd": 3750.0,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "PSA 10",
+   "usd": 3540.0,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "PSA 10",
+   "usd": 3300.0,
+   "v": "eBay (auction, 44 bids)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "PSA 10",
+   "usd": 4283.0,
+   "v": "eBay (auction, 19 bids)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "PSA 10",
+   "usd": 4150.0,
+   "v": "eBay (auction, 16 bids)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 10",
+   "usd": 4461.0,
+   "v": "eBay (auction, 44 bids)"
+  },
+  {
+   "d": "2026-06-26",
+   "g": "PSA 10",
+   "usd": 4302.0,
+   "v": "eBay (auction, 33 bids)"
+  },
+  {
+   "d": "2026-06-19",
+   "g": "PSA 10",
+   "usd": 3800.0,
+   "v": "eBay (auction, 37 bids)"
+  },
+  {
+   "d": "2026-04-15",
+   "g": "PSA 10",
+   "usd": 4750.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 10",
+   "usd": 4000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-06",
+   "g": "PSA 10",
+   "usd": 3300.0,
+   "v": "eBay (auction, 34 bids)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "PSA 10",
+   "usd": 4250.0,
+   "v": "eBay (auction, 56 bids)"
+  },
+  {
+   "d": "2026-03-26",
+   "g": "PSA 10",
+   "usd": 3883.0,
+   "v": "eBay (auction, 38 bids)"
+  },
+  {
+   "d": "2026-03-26",
+   "g": "PSA 10",
+   "usd": 4250.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 4000.0,
+   "v": "eBay (auction, 23 bids)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "PSA 10",
+   "usd": 4326.0,
+   "v": "eBay (auction, 41 bids)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 10",
+   "usd": 4200.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 10",
+   "usd": 4000.0,
+   "v": "eBay (auction, 55 bids)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 10",
+   "usd": 3100.0,
+   "v": "eBay (auction, 34 bids)"
+  },
+  {
+   "d": "2026-03-04",
+   "g": "PSA 10",
+   "usd": 4050.0,
+   "v": "eBay (auction, 128 bids)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 10",
+   "usd": 3500.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-28",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "PSA 10",
+   "usd": 3069.69,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-12",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Base Expansion Pack (e-Card), card 118/128. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
