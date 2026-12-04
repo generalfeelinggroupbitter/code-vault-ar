@@ -112,17 +112,24 @@
    "g": "PSA 10",
    "usd": 760.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-10",
+   "g": "PSA 10",
+   "usd": 183.5,
+   "v": "eBay (auction, 16 bids)"
   }
  ],
  "note": "Japanese Vending Series 3 (Green) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
  "sources": [
-  "eBay (3-year)",
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "eBay",
+  "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
+  "Goldin",
   "Heritage",
-  "Goldin"
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

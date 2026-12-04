@@ -1,0 +1,43 @@
+{
+ "id": "kingler-japanese-vending-series-3-99",
+ "name": "1998 Pokémon Japanese Vending Series 3 Kingler #99",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "KINGLER",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-08-10",
+   "g": "PSA 10",
+   "usd": 113.5,
+   "v": "eBay (auction, 13 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Vending Series 3 (1998), regular finish.",
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

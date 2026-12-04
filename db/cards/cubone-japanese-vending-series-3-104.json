@@ -749,15 +749,16 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)",
-  "Goldin"
+  "Goldin",
+  "eBay",
+  "eBay (3-year)"
  ],
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
