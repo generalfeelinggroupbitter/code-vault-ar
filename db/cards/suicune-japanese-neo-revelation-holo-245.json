@@ -1,0 +1,80 @@
+{
+ "id": "suicune-japanese-neo-revelation-holo-245",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Suicune #245 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SUICUNE",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-08-16",
+   "g": "PSA 10",
+   "usd": 1450,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "PSA 10",
+   "usd": 1700,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 10",
+   "usd": 1350,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 10",
+   "usd": 1500,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-18",
+   "g": "PSA 10",
+   "usd": 1026,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 10",
+   "usd": 1309,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-26",
+   "g": "PSA 10",
+   "usd": 1350,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "PSA 10",
+   "usd": 1350,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-27",
+   "g": "PSA 10",
+   "usd": 1111.11,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

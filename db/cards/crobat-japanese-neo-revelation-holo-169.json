@@ -1,0 +1,38 @@
+{
+ "id": "crobat-japanese-neo-revelation-holo-169",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Crobat #169 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CROBAT",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 10",
+   "usd": 375,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

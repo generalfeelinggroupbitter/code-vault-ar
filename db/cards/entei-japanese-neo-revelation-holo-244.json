@@ -1,0 +1,62 @@
+{
+ "id": "entei-japanese-neo-revelation-holo-244",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Entei #244 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ENTEI",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 10",
+   "usd": 1050,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 710,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "PSA 10",
+   "usd": 770,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-14",
+   "g": "PSA 10",
+   "usd": 875,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 10",
+   "usd": 925,
+   "v": "eBay (auction)"
+  }
+ ]
+}

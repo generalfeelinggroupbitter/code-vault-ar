@@ -1,0 +1,50 @@
+{
+ "id": "blissey-japanese-neo-revelation-holo-242",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Blissey #242 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "BLISSEY",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 579,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-02",
+   "g": "PSA 10",
+   "usd": 119.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-05",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

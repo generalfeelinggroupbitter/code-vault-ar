@@ -1,0 +1,56 @@
+{
+ "id": "raikou-japanese-neo-revelation-holo-243",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Raikou #243 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "RAIKOU",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-08-08",
+   "g": "PSA 10",
+   "usd": 840,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 10",
+   "usd": 690,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-05",
+   "g": "PSA 10",
+   "usd": 950,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-28",
+   "g": "PSA 10",
+   "usd": 1039.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-30",
+   "g": "PSA 10",
+   "usd": 399.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

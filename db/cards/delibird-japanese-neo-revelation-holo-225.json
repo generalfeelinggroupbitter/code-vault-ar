@@ -1,0 +1,32 @@
+{
+ "id": "delibird-japanese-neo-revelation-holo-225",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Delibird #225 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DELIBIRD",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 420,
+   "v": "eBay (auction)"
+  }
+ ]
+}

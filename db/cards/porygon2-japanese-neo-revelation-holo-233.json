@@ -1,0 +1,32 @@
+{
+ "id": "porygon2-japanese-neo-revelation-holo-233",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Porygon2 #233 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PORYGON2",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-02-05",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

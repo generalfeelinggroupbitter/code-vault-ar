@@ -1,0 +1,38 @@
+{
+ "id": "shining-gyarados-japanese-neo-revelation-holo-130",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Gyarados #130 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SHINING GYARADOS",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2025-08-24",
+   "g": "PSA 10",
+   "usd": 9999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-21",
+   "g": "PSA 10",
+   "usd": 7935,
+   "v": "eBay (auction)"
+  }
+ ]
+}

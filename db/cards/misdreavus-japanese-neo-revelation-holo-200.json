@@ -1,0 +1,32 @@
+{
+ "id": "misdreavus-japanese-neo-revelation-holo-200",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Misdreavus #200 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MISDREAVUS",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2025-11-07",
+   "g": "PSA 10",
+   "usd": 111,
+   "v": "eBay (auction)"
+  }
+ ]
+}

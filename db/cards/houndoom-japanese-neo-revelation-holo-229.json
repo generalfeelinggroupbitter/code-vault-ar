@@ -1,0 +1,56 @@
+{
+ "id": "houndoom-japanese-neo-revelation-holo-229",
+ "name": "2000 Pokémon Japanese Neo 3 (Awakening Legends) Houndoom #229 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "HOUNDOOM",
+  "JAPANESE",
+  "NEO 3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "sales": [
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 1600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 10",
+   "usd": 1775,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 10",
+   "usd": 1145,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-25",
+   "g": "PSA 10",
+   "usd": 540,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-19",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}
