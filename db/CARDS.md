@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1244 cards, 20382 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1244 cards, 20387 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7018,7 +7018,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Blissey #242 Holo
 `blissey-japanese-neo-revelation-holo-242` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $579
+- **PSA 10**: 7 sales, newest 2026-11-15 at $579
 - **PSA 9**: 5 sales, newest 2026-11-17 at $113
 - **PSA 8**: 1 sale, newest 2026-10-03 at $58
 - **CGC 10**: 3 sales, newest 2026-05-04 at $162
@@ -7051,7 +7051,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Entei #244 Holo
 `entei-japanese-neo-revelation-holo-244` · checked 2026-12-05 · -
 
-- **PSA 10**: 10 sales, newest 2026-09-27 at $800
+- **PSA 10**: 11 sales, newest 2026-09-27 at $800
 - **PSA 9**: 9 sales, newest 2026-11-01 at $233
 - **PSA 8**: 8 sales, newest 2026-12-03 at $140
 - **CGC 10**: 1 sale, newest 2026-05-04 at $360
@@ -7076,8 +7076,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `houndoom-japanese-neo-revelation-holo-229` · checked 2026-12-05 · -
 
 - **PSA 10**: 7 sales, newest 2026-11-09 at $1,500
-- **PSA 9**: 15 sales, newest 2026-12-03 at $340
+- **PSA 9**: 16 sales, newest 2026-12-03 at $340
 - **PSA 8**: 8 sales, newest 2026-10-09 at $280
+- **CGC 8**: 1 sale, newest 2021-03-25 at $65
 - **BGS 9**: 1 sale, newest 2026-12-02 at $189
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Jumpluff #189 Holo
@@ -7133,7 +7134,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raikou-japanese-neo-revelation-holo-243` · checked 2026-12-05 · -
 
 - **PSA 10**: 14 sales, newest 2026-11-23 at $644
-- **PSA 9**: 12 sales, newest 2026-12-01 at $230
+- **PSA 9**: 13 sales, newest 2026-12-01 at $230
 - **PSA 8**: 9 sales, newest 2026-12-02 at $86
 - **CGC 10**: 1 sale, newest 2026-06-01 at $210
 - **CGC 9.5**: 1 sale, newest 2026-07-06 at $138

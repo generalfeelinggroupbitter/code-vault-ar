@@ -18,10 +18,11 @@
  ],
  "certs": {},
  "searched": [
-  "eBay",
-  "Goldin",
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -156,6 +157,12 @@
    "g": "PSA 10",
    "usd": 76.8,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2021-06-29",
+   "g": "PSA 10",
+   "usd": 204,
+   "v": "Heritage (auction)"
   }
  ]
 }
