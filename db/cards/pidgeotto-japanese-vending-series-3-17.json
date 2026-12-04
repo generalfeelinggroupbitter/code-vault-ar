@@ -1,0 +1,43 @@
+{
+ "id": "pidgeotto-japanese-vending-series-3-17",
+ "name": "1998 Pokémon Japanese Vending Series 3 Pidgeotto #17",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "PIDGEOTTO",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-09-24",
+   "g": "PSA 10",
+   "usd": 63,
+   "v": "eBay (auction, 22 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Vending Series 3 (1998), regular finish.",
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "imakunis-nasty-plot-japanese-vending-series-3",
+ "name": "1998 Pokémon Japanese Vending Series 3 Imakuni?'s Nasty Plot",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "NASTY PLOT",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-10-24",
+   "g": "PSA 10",
+   "usd": 202.5,
+   "v": "eBay (auction, 12 bids)"
+  },
+  {
+   "d": "2025-09-28",
+   "g": "PSA 10",
+   "usd": 330,
+   "v": "eBay (auction, 23 bids)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "PSA 10",
+   "usd": 158.5,
+   "v": "eBay (auction, 21 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Vending Series 3 (1998), regular finish.",
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
