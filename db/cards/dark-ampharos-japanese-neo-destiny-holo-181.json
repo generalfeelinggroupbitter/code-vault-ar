@@ -18,10 +18,29 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "CGC 9",
+   "usd": 51.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 9",
+   "usd": 54,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 8.5",
+   "usd": 69.6,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2026-09-13",
    "g": "PSA 10",
@@ -41,16 +60,40 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-07-27",
+   "g": "PSA 10",
+   "usd": 504,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-07-26",
    "g": "PSA 9",
    "usd": 71,
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-06-08",
+   "g": "PSA 10",
+   "usd": 660,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "PSA 9",
+   "usd": 72,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-01-20",
    "g": "PSA 9",
    "usd": 69.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-08",
+   "g": "PSA 9",
+   "usd": 62.4,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2025-11-07",
@@ -87,6 +130,12 @@
    "g": "PSA 10",
    "usd": 110,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-09",
+   "g": "CGC 10",
+   "usd": 54,
+   "v": "Fanatics (auction)"
   }
  ]
 }

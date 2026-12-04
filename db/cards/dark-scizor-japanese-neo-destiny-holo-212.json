@@ -30,16 +30,76 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-02",
+   "g": "CGC 9",
+   "usd": 60,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 8.5",
+   "usd": 62.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 9",
+   "usd": 52.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "BGS 9.5",
+   "usd": 432,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 720,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-09-04",
    "g": "PSA 8",
    "usd": 95,
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-08-24",
+   "g": "BGS 9.5",
+   "usd": 276,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-08-06",
    "g": "PSA 8",
    "usd": 74.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 10",
+   "usd": 780,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 9",
+   "usd": 115.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 9",
+   "usd": 91.2,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 8",
+   "usd": 117.6,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-06-06",
@@ -66,16 +126,34 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-05-04",
+   "g": "BGS 8.5",
+   "usd": 79.2,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-04-29",
    "g": "PSA 8",
    "usd": 75,
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-04-13",
+   "g": "CGC 9.5",
+   "usd": 76.8,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-04-07",
    "g": "PSA 9",
    "usd": 150,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "CGC 9",
+   "usd": 57.6,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-03-21",
@@ -94,6 +172,12 @@
    "g": "PSA 10",
    "usd": 225,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-06",
+   "g": "PSA 10",
+   "usd": 216,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2025-07-20",
