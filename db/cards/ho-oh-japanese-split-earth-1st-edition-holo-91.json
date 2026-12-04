@@ -350,6 +350,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-04-17",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "Heritage (auction, lot 78034)"
+  },
+  {
    "d": "2025-02-19",
    "g": "PSA 8",
    "usd": 1098,
@@ -480,6 +486,12 @@
    "g": "PSA 8",
    "usd": 500,
    "v": "eBay (buy now, reserved listing)"
+  },
+  {
+   "d": "2023-10-21",
+   "g": "PSA 10",
+   "usd": 2625,
+   "v": "Heritage (auction, lot 36117)"
   }
  ],
  "note": "1st Edition Crystal-type Ho-Oh, secret rare 091/088 from Japanese Split Earth. The Unlimited copy is a different card. Rows whose title did not state the edition were left out, as were best offers without a confirmed price. A PSA 1 at $2,500 (eBay buy now, Apr 2026) is far above other low grades. Heritage archive prices were hidden behind sign-in.",
@@ -487,13 +499,15 @@
   "Alt",
   "eBay (3-year)",
   "Goldin",
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "other-grades",

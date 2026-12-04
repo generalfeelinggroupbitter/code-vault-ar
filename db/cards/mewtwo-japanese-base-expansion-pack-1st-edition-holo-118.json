@@ -46,6 +46,12 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 4500.0,
+   "v": "Heritage (auction, lot 77101)"
+  },
+  {
    "d": "2026-11-16",
    "g": "PSA 5",
    "usd": 360.0,
@@ -158,6 +164,12 @@
    "g": "PSA 10",
    "usd": 4050.0,
    "v": "eBay (auction, 20 bids)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 3500.0,
+   "v": "Heritage (auction, lot 36102)"
   },
   {
    "d": "2026-09-15",
@@ -374,7 +386,8 @@
  "note": "Japanese Base Expansion Pack (e-Card), card 118/128. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "eBay",

@@ -629,6 +629,12 @@
    "v": "eBay (auction, 6 bids)"
   },
   {
+   "d": "2025-04-17",
+   "g": "PSA 9",
+   "usd": 600.0,
+   "v": "Heritage (auction, lot 78033)"
+  },
+  {
    "d": "2025-04-10",
    "g": "PSA 10",
    "usd": 2000.0,
@@ -646,12 +652,14 @@
  "sources": [
   "Fanatics Collect",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

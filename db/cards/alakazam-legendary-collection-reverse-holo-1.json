@@ -221,6 +221,42 @@
    "g": "CGC 10",
    "usd": 2650,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-05-14",
+   "g": "CGC 9",
+   "usd": 287.5,
+   "v": "Heritage (auction, lot 57069)"
+  },
+  {
+   "d": "2025-04-30",
+   "g": "CGC 9",
+   "usd": 350.0,
+   "v": "Heritage (auction, lot 60061)"
+  },
+  {
+   "d": "2025-04-16",
+   "g": "CGC 8.5",
+   "usd": 325.0,
+   "v": "Heritage (auction, lot 58043)"
+  },
+  {
+   "d": "2024-05-08",
+   "g": "BGS 9",
+   "usd": 250.0,
+   "v": "Heritage (auction, lot 57059)"
+  },
+  {
+   "d": "2022-07-21",
+   "g": "CGC 9.5",
+   "usd": 780.0,
+   "v": "Heritage (auction, lot 77030)"
+  },
+  {
+   "d": "2022-04-19",
+   "g": "CGC 9",
+   "usd": 228.0,
+   "v": "Heritage (auction, lot 68175)"
   }
  ],
  "noSales": [],
@@ -228,7 +264,8 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set",
@@ -237,7 +274,8 @@
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "story": [
   [

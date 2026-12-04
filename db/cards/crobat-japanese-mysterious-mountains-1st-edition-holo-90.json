@@ -104,6 +104,12 @@
    "g": "PSA 10",
    "usd": 2000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-10-21",
+   "g": "PSA 9",
+   "usd": 550.0,
+   "v": "Heritage (auction, lot 37051)"
   }
  ],
  "noSales": [],
@@ -111,12 +117,14 @@
  "sources": [
   "Fanatics Collect",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

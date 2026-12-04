@@ -101,6 +101,24 @@
    "g": "PSA 10",
    "usd": 3357,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-08-31",
+   "g": "CGC 9",
+   "usd": 51.0,
+   "v": "Heritage (auction, lot 60063)"
+  },
+  {
+   "d": "2021-08-24",
+   "g": "CGC 8.5",
+   "usd": 84.0,
+   "v": "Heritage (auction, lot 69140)"
+  },
+  {
+   "d": "2021-01-25",
+   "g": "CGC 8.5",
+   "usd": 126.0,
+   "v": "Heritage (auction, lot 18027)"
   }
  ],
  "noSales": [],
@@ -108,7 +126,8 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set",
@@ -117,7 +136,8 @@
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "story": [
   [

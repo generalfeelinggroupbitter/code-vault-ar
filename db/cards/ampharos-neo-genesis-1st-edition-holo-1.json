@@ -117,6 +117,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-03-25",
+   "g": "CGC 10",
+   "usd": 400.0,
+   "v": "Heritage (auction, lot 59123)"
+  },
+  {
    "d": "2026-03-15",
    "g": "PSA 10",
    "usd": 3950,
@@ -133,6 +139,90 @@
    "g": "PSA 10",
    "usd": 5600,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-11-27",
+   "g": "CGC 9.5",
+   "usd": 124.0,
+   "v": "Heritage (auction, lot 59051)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "CGC 10",
+   "usd": 169.0,
+   "v": "Heritage (auction, lot 78088)"
+  },
+  {
+   "d": "2023-10-21",
+   "g": "BGS 9.5",
+   "usd": 325.0,
+   "v": "Heritage (auction, lot 37033)"
+  },
+  {
+   "d": "2023-02-22",
+   "g": "CGC 7.5",
+   "usd": 59.0,
+   "v": "Heritage (auction, lot 59073)"
+  },
+  {
+   "d": "2023-01-18",
+   "g": "PSA 9",
+   "usd": 79.0,
+   "v": "Heritage (auction, lot 58075)"
+  },
+  {
+   "d": "2023-01-04",
+   "g": "CGC 9",
+   "usd": 71.0,
+   "v": "Heritage (auction, lot 56078)"
+  },
+  {
+   "d": "2022-10-26",
+   "g": "CGC 9",
+   "usd": 71.0,
+   "v": "Heritage (auction, lot 59058)"
+  },
+  {
+   "d": "2022-08-10",
+   "g": "CGC 9",
+   "usd": 139.0,
+   "v": "Heritage (auction, lot 57041)"
+  },
+  {
+   "d": "2022-07-21",
+   "g": "CGC 9.5",
+   "usd": 288.0,
+   "v": "Heritage (auction, lot 77033)"
+  },
+  {
+   "d": "2022-07-13",
+   "g": "CGC 9",
+   "usd": 104.0,
+   "v": "Heritage (auction, lot 57061)"
+  },
+  {
+   "d": "2022-06-22",
+   "g": "CGC 9.5",
+   "usd": 159.0,
+   "v": "Heritage (auction, lot 59107)"
+  },
+  {
+   "d": "2022-01-18",
+   "g": "CGC 9",
+   "usd": 204.0,
+   "v": "Heritage (auction, lot 68158)"
+  },
+  {
+   "d": "2021-05-11",
+   "g": "PSA 10",
+   "usd": 480.0,
+   "v": "Heritage (auction, lot 67103)"
+  },
+  {
+   "d": "2021-01-17",
+   "g": "PSA 9",
+   "usd": 216.0,
+   "v": "Heritage (auction, lot 96252)"
   }
  ],
  "noSales": [],
@@ -140,7 +230,8 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set",
@@ -149,7 +240,8 @@
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "story": [
   [

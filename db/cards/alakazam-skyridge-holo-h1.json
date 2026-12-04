@@ -228,6 +228,24 @@
    "g": "PSA 10",
    "usd": 2899,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-10-04",
+   "g": "BGS 9.5",
+   "usd": 500.0,
+   "v": "Heritage (auction, lot 56167)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "CGC Pristine 10",
+   "usd": 1080.0,
+   "v": "Heritage (auction, lot 77125)"
+  },
+  {
+   "d": "2021-10-19",
+   "g": "CGC 8.5",
+   "usd": 276.0,
+   "v": "Heritage (auction, lot 68159)"
   }
  ],
  "noSales": [],
@@ -235,7 +253,8 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set",
@@ -244,7 +263,8 @@
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "story": [
   [

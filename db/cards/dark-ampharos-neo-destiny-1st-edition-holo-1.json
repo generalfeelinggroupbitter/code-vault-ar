@@ -30,14 +30,21 @@
    "g": "PSA 9",
    "usd": 1230,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-11",
+   "g": "CGC 9",
+   "usd": 325.0,
+   "v": "Heritage (auction, lot 57132)"
   }
  ],
  "noSales": [],
  "note": "1st Edition version. The Unlimited print is a different card with its own prices.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [

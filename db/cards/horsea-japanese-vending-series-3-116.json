@@ -24,10 +24,76 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-24",
+   "g": "CGC 9",
+   "usd": 42.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-11-16",
    "g": "PSA 10",
    "usd": 552,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 9",
+   "usd": 37.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 9",
+   "usd": 34.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 8",
+   "usd": 21.6,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7.5",
+   "usd": 19.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 9",
+   "usd": 37.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 9",
+   "usd": 30.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 7.5",
+   "usd": 18.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 9",
+   "usd": 58.8,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 468.0,
+   "v": "Fanatics Collect (auction)"
   }
  ],
  "noSales": [],
@@ -39,7 +105,8 @@
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

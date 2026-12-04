@@ -140,17 +140,31 @@
    "g": "PSA 10",
    "usd": 900.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 119.0,
+   "v": "Heritage (auction, lot 78106)"
+  },
+  {
+   "d": "2023-10-04",
+   "g": "PSA 10",
+   "usd": 119.0,
+   "v": "Heritage (auction, lot 56164)"
   }
  ],
  "noSales": [],
  "note": "Japanese Wind from the Sea (e-Card), card 073/087. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

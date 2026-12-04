@@ -382,6 +382,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-07-08",
+   "g": "CGC 9",
+   "usd": 194.0,
+   "v": "Heritage (auction, lot 57092)"
+  },
+  {
    "d": "2026-06-05",
    "g": "CGC 8.5",
    "usd": 68,
@@ -452,13 +458,15 @@
   "Alt",
   "eBay (3-year)",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set",

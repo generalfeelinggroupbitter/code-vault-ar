@@ -158,18 +158,32 @@
    "g": "PSA 10",
    "usd": 2000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-10-04",
+   "g": "BGS 9.5",
+   "usd": 325.0,
+   "v": "Heritage (auction, lot 56163)"
+  },
+  {
+   "d": "2022-06-22",
+   "g": "CGC 9",
+   "usd": 119.0,
+   "v": "Heritage (auction, lot 59123)"
   }
  ],
  "noSales": [],
  "note": "Japanese The Town on No Map (e-Card), card 017/092. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

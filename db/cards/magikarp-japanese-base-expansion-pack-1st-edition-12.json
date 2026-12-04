@@ -29,6 +29,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 525.0,
+   "v": "Heritage (auction, lot 56150)"
+  },
+  {
    "d": "2026-11-23",
    "g": "CGC 9.5",
    "usd": 74.4,
@@ -39,12 +45,79 @@
    "g": "CGC 10",
    "usd": 138.0,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 575.0,
+   "v": "Heritage (auction, lot 58157)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 575.0,
+   "v": "Heritage (auction, lot 57147)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 937.5,
+   "v": "Heritage (auction, lot 56136)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 625.0,
+   "v": "Heritage (auction, lot 59152)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 656.25,
+   "v": "Heritage (auction, lot 58128)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 625.0,
+   "v": "Heritage (auction, lot 57128)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 656.25,
+   "v": "Heritage (auction, lot 56102)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 625.0,
+   "v": "Heritage (auction, lot 60117)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 625.0,
+   "v": "Heritage (auction, lot 59111)"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "Heritage (auction, lot 58109)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 10",
+   "usd": 687.5,
+   "v": "Heritage (auction, lot 57107)"
   }
  ],
  "noSales": [],
  "note": "Japanese Base Expansion Pack (e-Card), card 012/128. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Heritage"
  ],
  "searched": [
   "eBay",

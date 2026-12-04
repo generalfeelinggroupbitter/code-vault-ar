@@ -96,10 +96,34 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 7200.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-07",
    "g": "PSA 9",
    "usd": 1925,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 9000.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 10",
+   "usd": 1740.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 8700.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-11-02",
@@ -118,6 +142,12 @@
    "g": "PSA 9",
    "usd": 2475,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 10999.0,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-10-27",
@@ -168,10 +198,22 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-10-12",
+   "g": "CGC 10",
+   "usd": 2220.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-10-11",
    "g": "CGC 10",
    "usd": 9099,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "CGC 9",
+   "usd": 1200.0,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-10-10",
@@ -295,6 +337,12 @@
   },
   {
    "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 6100.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-08-10",
    "g": "PSA 9",
    "usd": 1700,
    "v": "eBay (buy now)"
@@ -348,6 +396,24 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-07-06",
+   "g": "PSA 8",
+   "usd": 738.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-07-06",
+   "g": "PSA 8",
+   "usd": 795.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "PSA 9",
+   "usd": 1098.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-06-23",
    "g": "PSA 10",
    "usd": 6500,
@@ -382,6 +448,12 @@
    "g": "PSA 10",
    "usd": 6450,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "CGC 9",
+   "usd": 575,
+   "v": "Heritage (auction, lot 56042)"
   },
   {
    "d": "2026-04-26",
@@ -472,19 +544,28 @@
    "g": "PSA 10",
    "usd": 4361,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-22",
+   "g": "PSA 9",
+   "usd": 177.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here.",
  "sources": [
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage",
+  "Goldin"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

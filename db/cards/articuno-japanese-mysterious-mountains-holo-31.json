@@ -45,17 +45,25 @@
    "g": "PSA 10",
    "usd": 2000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-10-25",
+   "g": "PSA 9",
+   "usd": 139.0,
+   "v": "Heritage (auction, lot 59124)"
   }
  ],
  "noSales": [],
  "note": "Japanese Mysterious Mountains (e-Card), card 031/088. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

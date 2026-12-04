@@ -24,10 +24,28 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-18",
+   "g": "CGC 7.5",
+   "usd": 40.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-11-16",
    "g": "PSA 10",
    "usd": 6300,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 6.5",
+   "usd": 43.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 5.5",
+   "usd": 44.4,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-17",
@@ -58,19 +76,33 @@
    "g": "PSA 10",
    "usd": 4005,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-29",
+   "g": "PSA 5",
+   "usd": 12.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-02-24",
+   "g": "PSA 9",
+   "usd": 20.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here. A $15,000 eBay fixed-price PSA 10 sale (31 Aug 2026) was left out: well above every auction ($4,005–$6,300).",
  "sources": [
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Goldin"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

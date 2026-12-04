@@ -44,12 +44,19 @@
    "g": "PSA 10",
    "usd": 2000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2021-09-07",
+   "g": "CGC 9",
+   "usd": 126.0,
+   "v": "Heritage (auction, lot 66164)"
   }
  ],
  "noSales": [],
  "note": "Japanese Base Expansion Pack (e-Card), card 115/128. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Heritage"
  ],
  "searched": [
   "eBay",

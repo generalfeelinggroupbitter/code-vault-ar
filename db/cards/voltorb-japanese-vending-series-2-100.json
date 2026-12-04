@@ -48,6 +48,12 @@
    "v": "eBay (auction, 13 bids)"
   },
   {
+   "d": "2026-10-26",
+   "g": "CGC 7.5",
+   "usd": 32.4,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-10-22",
    "g": "CGC 10",
    "usd": 999.99,
@@ -76,6 +82,12 @@
    "g": "PSA 10",
    "usd": 1270.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "CGC 9.5",
+   "usd": 129.0,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-10-05",
@@ -202,7 +214,8 @@
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

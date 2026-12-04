@@ -107,6 +107,36 @@
    "cat": "set",
    "why": "other-grades",
    "added": "2026-12-04"
+  },
+  {
+   "name": "Krabby Japanese Vending Series 2 #98",
+   "cat": "vending",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Vulpix Japanese Vending Series 3 #37",
+   "cat": "vending",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Staryu Japanese Vending Series 3 #120",
+   "cat": "vending",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Pidgeotto Japanese Vending Series 3 #17",
+   "cat": "vending",
+   "why": "set",
+   "added": "2026-12-04"
+  },
+  {
+   "name": "Nidorino Japanese Vending Series 3 #33",
+   "cat": "vending",
+   "why": "set",
+   "added": "2026-12-04"
   }
  ],
  "done": [

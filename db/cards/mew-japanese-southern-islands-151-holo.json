@@ -718,6 +718,12 @@
    "v": "eBay (fixed)"
   },
   {
+   "d": "2024-06-20",
+   "g": "PSA 10",
+   "usd": 500.0,
+   "v": "Heritage (auction, lot 77015)"
+  },
+  {
    "d": "2024-06-16",
    "g": "PSA 10",
    "usd": 622,
@@ -727,12 +733,6 @@
    "d": "2024-05-10",
    "g": "PSA 10",
    "usd": 897,
-   "v": "Goldin (auction)"
-  },
-  {
-   "d": "2024-04-05",
-   "g": "PSA 10",
-   "usd": 1086,
    "v": "Goldin (auction)"
   }
  ],
@@ -744,13 +744,15 @@
   "Alt",
   "eBay (3-year)",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "Heritage"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set",

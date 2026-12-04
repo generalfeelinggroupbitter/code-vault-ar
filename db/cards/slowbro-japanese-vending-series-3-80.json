@@ -43,6 +43,12 @@
   },
   {
    "d": "2026-11-09",
+   "g": "CGC 10",
+   "usd": 168.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
    "g": "PSA 9",
    "usd": 300.0,
    "v": "eBay (buy now)"
@@ -110,6 +116,12 @@
   {
    "d": "2026-10-12",
    "g": "PSA 10",
+   "usd": 1191.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
    "usd": 1025.0,
    "v": "eBay (buy now)"
   },
@@ -142,6 +154,12 @@
    "g": "PSA 9",
    "usd": 299.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "CGC 10",
+   "usd": 175.0,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-10-06",
@@ -196,13 +214,15 @@
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here.",
  "sources": [
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Goldin"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"

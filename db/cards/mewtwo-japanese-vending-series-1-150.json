@@ -39,6 +39,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 5795.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-11-14",
    "g": "PSA 9",
    "usd": 1200,
@@ -61,6 +67,12 @@
    "g": "PSA 9",
    "usd": 1046,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 6300.0,
+   "v": "Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-25",
@@ -199,19 +211,45 @@
    "g": "PSA 10",
    "usd": 6111,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 9",
+   "usd": 488.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-20",
+   "g": "PSA 9",
+   "usd": 57.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-09-15",
+   "g": "CGC 4",
+   "usd": 16.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-07-28",
+   "g": "PSA 6",
+   "usd": 23.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending (1998) sticker-sheet card, regular (non-glossy) finish. The glossy version and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Mewtwo also appears in Vending Series 3 (Nishihara art); that card is kept separately.",
  "sources": [
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Goldin"
  ],
  "searched": [
   "Alt",
   "eBay",
   "Goldin",
-  "Fanatics"
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-04",
  "why": "set"
