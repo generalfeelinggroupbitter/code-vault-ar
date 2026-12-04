@@ -21,13 +21,19 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "sales": [
   {
    "d": "2026-11-23",
    "g": "PSA 10",
    "usd": 78000,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 8150,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-09-06",

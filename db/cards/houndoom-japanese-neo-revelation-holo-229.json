@@ -49,6 +49,12 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-25",
+   "g": "PSA 9",
+   "usd": 369,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-11-09",
    "g": "PSA 10",
    "usd": 1500,
@@ -61,9 +67,51 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 390,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 316,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-09-24",
    "g": "PSA 10",
    "usd": 1600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 345,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 9",
+   "usd": 326.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 9",
+   "usd": 406.54,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 9",
+   "usd": 375,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 9",
+   "usd": 413,
    "v": "eBay (auction)"
   },
   {
