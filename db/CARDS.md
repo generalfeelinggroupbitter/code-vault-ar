@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1423 cards, 22229 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1424 cards, 22248 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8751,6 +8751,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-16 at $552
 - **PSA 8**: 1 sale, newest 2026-11-30 at $72
+
+## 2001 Pokémon Japanese CoroCoro Comics Promo Shining Mew #151 Holo
+`shining-mew-corocoro-comics-promo-151` · checked 2026-12-05 · -
+
+- **PSA 9**: 6 sales, newest 2025-03-09 at $775
+- **PSA 8**: 7 sales, newest 2025-02-12 at $326
+- **PSA 7**: 3 sales, newest 2025-06-24 at $365
+- **PSA 6**: 2 sales, newest 2025-05-11 at $191
+- **PSA 5**: 1 sale, newest 2025-01-07 at $143
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Ampharos #181 Holo
 `dark-ampharos-japanese-neo-destiny-holo-181` · checked 2026-12-05 · -
