@@ -79,12 +79,6 @@
    "v": "eBay (auction, via Alt)"
   },
   {
-   "d": "2026-12-02",
-   "g": "Raw",
-   "usd": 60.0,
-   "v": "eBay (auction, via Alt)"
-  },
-  {
    "d": "2026-12-01",
    "g": "PSA 8",
    "usd": 315.0,
@@ -746,7 +740,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "flags": [
   "PSA 1 sells above PSA 4 ($106 vs $58): check those sales are this card and grade"
@@ -759,6 +753,52 @@
   [
    "Set",
    "Japanese Fossil (1997) holo Mew with the Pokédex number 151 on it, the number of the 151st Pokémon."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   619
+  ],
+  [
+   "PSA 9",
+   3142
+  ],
+  [
+   "PSA 8",
+   1928
+  ],
+  [
+   "PSA 7",
+   969
+  ],
+  [
+   "PSA 6",
+   729
+  ],
+  [
+   "PSA 5",
+   528
+  ],
+  [
+   "PSA 4",
+   326
+  ],
+  [
+   "PSA 3",
+   199
+  ],
+  [
+   "PSA 2",
+   139
+  ],
+  [
+   "PSA 1",
+   478
+  ],
+  [
+   "PSA Authentic",
+   3
   ]
  ]
 }

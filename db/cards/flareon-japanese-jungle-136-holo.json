@@ -583,7 +583,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -593,6 +593,52 @@
   [
    "Set",
    "Japanese Jungle (1997) holo Flareon from the first set that introduced the Eevee trio to the card game."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   731
+  ],
+  [
+   "PSA 9",
+   1870
+  ],
+  [
+   "PSA 8",
+   933
+  ],
+  [
+   "PSA 7",
+   458
+  ],
+  [
+   "PSA 6",
+   322
+  ],
+  [
+   "PSA 5",
+   219
+  ],
+  [
+   "PSA 4",
+   119
+  ],
+  [
+   "PSA 3",
+   51
+  ],
+  [
+   "PSA 2",
+   30
+  ],
+  [
+   "PSA 1",
+   102
+  ],
+  [
+   "PSA Authentic",
+   3
   ]
  ]
 }

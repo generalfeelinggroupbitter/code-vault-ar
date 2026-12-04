@@ -297,12 +297,6 @@
   {
    "d": "2026-04-08",
    "g": "PSA 10",
-   "usd": 3051.0,
-   "v": "eBay (auction, 31 bids)"
-  },
-  {
-   "d": "2026-04-08",
-   "g": "PSA 10",
    "usd": 2125.0,
    "v": "eBay (auction, 11 bids)"
   },
@@ -446,12 +440,6 @@
   },
   {
    "d": "2023-10-20",
-   "g": "PSA 8",
-   "usd": 12.0,
-   "v": "Goldin (auction, 1 bid)"
-  },
-  {
-   "d": "2023-10-20",
    "g": "PSA 9",
    "usd": 20.0,
    "v": "Goldin (auction, 4 bids)"
@@ -501,7 +489,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -511,6 +499,52 @@
   [
    "Set",
    "Japanese Jungle (1997) was the second expansion. This Pikachu is number 25 from that set."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   822
+  ],
+  [
+   "PSA 9",
+   2106
+  ],
+  [
+   "PSA 8",
+   1118
+  ],
+  [
+   "PSA 7",
+   512
+  ],
+  [
+   "PSA 6",
+   376
+  ],
+  [
+   "PSA 5",
+   264
+  ],
+  [
+   "PSA 4",
+   157
+  ],
+  [
+   "PSA 3",
+   82
+  ],
+  [
+   "PSA 2",
+   43
+  ],
+  [
+   "PSA 1",
+   143
+  ],
+  [
+   "PSA Authentic",
+   2
   ]
  ]
 }

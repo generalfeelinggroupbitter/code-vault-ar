@@ -86,12 +86,6 @@
   },
   {
    "d": "2026-11-29",
-   "g": "CGC 7.5",
-   "usd": 20.0,
-   "v": "Fanatics Collect (auction, via Alt)"
-  },
-  {
-   "d": "2026-11-29",
    "g": "PSA 10",
    "usd": 772.0,
    "v": "eBay (auction, via Alt)"
@@ -469,7 +463,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -479,6 +473,48 @@
   [
    "Japan",
    "A holo Pidgeot from Japanese Jungle, 1997. English players got Jungle in 1999."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   412
+  ],
+  [
+   "PSA 9",
+   1262
+  ],
+  [
+   "PSA 8",
+   602
+  ],
+  [
+   "PSA 7",
+   287
+  ],
+  [
+   "PSA 6",
+   226
+  ],
+  [
+   "PSA 5",
+   126
+  ],
+  [
+   "PSA 4",
+   49
+  ],
+  [
+   "PSA 3",
+   31
+  ],
+  [
+   "PSA 2",
+   17
+  ],
+  [
+   "PSA 1",
+   23
   ]
  ]
 }

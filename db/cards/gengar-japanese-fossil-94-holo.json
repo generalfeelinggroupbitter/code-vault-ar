@@ -458,12 +458,6 @@
   },
   {
    "d": "2026-11-02",
-   "g": "PSA 6",
-   "usd": 174.0,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-11-02",
    "g": "PSA 7",
    "usd": 216.0,
    "v": "Fanatics Collect (auction)"
@@ -514,12 +508,6 @@
    "d": "2026-10-12",
    "g": "PSA 4",
    "usd": 96.0,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-10-12",
-   "g": "PSA 10",
-   "usd": 9900.0,
    "v": "Fanatics Collect (auction)"
   },
   {
@@ -763,7 +751,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -773,6 +761,52 @@
   [
    "Set",
    "Japan got Fossil first, in 1997, a couple of years before English-speaking collectors. This is the Japanese holo Gengar, with Japanese text and no 1st Edition stamp."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   584
+  ],
+  [
+   "PSA 9",
+   3336
+  ],
+  [
+   "PSA 8",
+   2364
+  ],
+  [
+   "PSA 7",
+   1127
+  ],
+  [
+   "PSA 6",
+   903
+  ],
+  [
+   "PSA 5",
+   667
+  ],
+  [
+   "PSA 4",
+   425
+  ],
+  [
+   "PSA 3",
+   269
+  ],
+  [
+   "PSA 2",
+   218
+  ],
+  [
+   "PSA 1",
+   762
+  ],
+  [
+   "PSA Authentic",
+   2
   ]
  ]
 }

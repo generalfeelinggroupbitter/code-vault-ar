@@ -475,12 +475,6 @@
    "v": "eBay (fixed price)"
   },
   {
-   "d": "2026-08-02",
-   "g": "PSA 10",
-   "usd": 5300.0,
-   "v": "eBay (auction, 18 bids)"
-  },
-  {
    "d": "2026-07-29",
    "g": "PSA 10",
    "usd": 5800.0,
@@ -763,7 +757,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -773,6 +767,52 @@
   [
    "Set",
    "One of the earliest Dragonite cards ever printed, from the 1997 Japanese Fossil set. No English-style stamps here, just a big orange dragon in holo."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   608
+  ],
+  [
+   "PSA 9",
+   3066
+  ],
+  [
+   "PSA 8",
+   2034
+  ],
+  [
+   "PSA 7",
+   891
+  ],
+  [
+   "PSA 6",
+   758
+  ],
+  [
+   "PSA 5",
+   466
+  ],
+  [
+   "PSA 4",
+   305
+  ],
+  [
+   "PSA 3",
+   155
+  ],
+  [
+   "PSA 2",
+   95
+  ],
+  [
+   "PSA 1",
+   310
+  ],
+  [
+   "PSA Authentic",
+   4
   ]
  ]
 }

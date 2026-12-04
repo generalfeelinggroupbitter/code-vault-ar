@@ -581,7 +581,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "flags": [
   "PSA 1 sells above PSA 2 ($70 vs $26): check those sales are this card and grade"
@@ -594,6 +594,52 @@
   [
    "Set",
    "Japanese Jungle holo, with the Pokédex number #134 as its card number."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   449
+  ],
+  [
+   "PSA 9",
+   2112
+  ],
+  [
+   "PSA 8",
+   1178
+  ],
+  [
+   "PSA 7",
+   469
+  ],
+  [
+   "PSA 6",
+   332
+  ],
+  [
+   "PSA 5",
+   210
+  ],
+  [
+   "PSA 4",
+   101
+  ],
+  [
+   "PSA 3",
+   53
+  ],
+  [
+   "PSA 2",
+   33
+  ],
+  [
+   "PSA 1",
+   94
+  ],
+  [
+   "PSA Authentic",
+   2
   ]
  ]
 }

@@ -403,12 +403,6 @@
    "v": "eBay (fixed price)"
   },
   {
-   "d": "2026-06-03",
-   "g": "PSA 10",
-   "usd": 3400.0,
-   "v": "eBay (auction, 25 bids)"
-  },
-  {
    "d": "2026-05-25",
    "g": "PSA 10",
    "usd": 2562.0,
@@ -620,7 +614,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "flags": [
   "PSA 1 sells above PSA 6 ($70 vs $44): check those sales are this card and grade"
@@ -633,6 +627,52 @@
   [
    "Set",
    "From the 1997 Japanese Jungle set. Japanese cards of the time carry the Pokédex number, so Jolteon is #135."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   792
+  ],
+  [
+   "PSA 9",
+   1925
+  ],
+  [
+   "PSA 8",
+   962
+  ],
+  [
+   "PSA 7",
+   448
+  ],
+  [
+   "PSA 6",
+   348
+  ],
+  [
+   "PSA 5",
+   212
+  ],
+  [
+   "PSA 4",
+   117
+  ],
+  [
+   "PSA 3",
+   55
+  ],
+  [
+   "PSA 2",
+   26
+  ],
+  [
+   "PSA 1",
+   90
+  ],
+  [
+   "PSA Authentic",
+   2
   ]
  ]
 }

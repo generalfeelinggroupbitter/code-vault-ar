@@ -471,7 +471,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "story": [
   [
@@ -481,6 +481,48 @@
   [
    "Set",
    "The holo from the 1997 Japanese Jungle expansion, back when the English version of Jungle was still two years away."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   314
+  ],
+  [
+   "PSA 9",
+   1121
+  ],
+  [
+   "PSA 8",
+   586
+  ],
+  [
+   "PSA 7",
+   252
+  ],
+  [
+   "PSA 6",
+   172
+  ],
+  [
+   "PSA 5",
+   113
+  ],
+  [
+   "PSA 4",
+   63
+  ],
+  [
+   "PSA 3",
+   23
+  ],
+  [
+   "PSA 2",
+   17
+  ],
+  [
+   "PSA 1",
+   21
   ]
  ]
 }
