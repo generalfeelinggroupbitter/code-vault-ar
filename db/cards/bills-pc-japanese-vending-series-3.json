@@ -30,15 +30,23 @@
    "g": "PSA 10",
    "usd": 1500,
    "v": "Heritage (auction, lot 77034)"
+  },
+  {
+   "d": "2025-12-09",
+   "g": "PSA 10",
+   "usd": 650,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending Series 3 (1998). Searched on Heritage only so far.",
  "sources": [
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "searched": [
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

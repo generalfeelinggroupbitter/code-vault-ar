@@ -1,0 +1,44 @@
+{
+ "id": "horsea-of-the-seafoam-islands-japanese-vending-series-3-4",
+ "name": "1998 Pokémon Japanese Vending Series 3 Horsea of the Seafoam Islands #4",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": true,
+ "match": [
+  "HORSEA",
+  "SEAFOAM",
+  "VENDING"
+ ],
+ "not": [
+  "BANDAI",
+  "CARDDASS",
+  "GLOSSY",
+  "MASAKI",
+  "SHEET",
+  "UNPEELED",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "CHINESE",
+  "KOREAN"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-12-15",
+   "g": "PSA 10",
+   "usd": 85,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Vending Series 3 (1998), regular finish.",
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
