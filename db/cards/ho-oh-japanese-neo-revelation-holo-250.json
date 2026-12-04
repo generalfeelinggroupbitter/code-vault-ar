@@ -20,10 +20,53 @@
  "searched": [
   "Fanatics",
   "eBay",
-  "Goldin"
+  "Goldin",
+  "Alt"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 4",
+   "usd": 95,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 375,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 9",
+   "usd": 255,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 457,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 445,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "CGC 5",
+   "usd": 56,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "CGC 9",
+   "usd": 203,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2026-11-23",
    "g": "PSA 10",
@@ -31,10 +74,34 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 990,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 324,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 9",
+   "usd": 199,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-16",
    "g": "PSA 10",
    "usd": 1830,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 238,
+   "v": "Alt (auction)"
   },
   {
    "d": "2026-08-01",

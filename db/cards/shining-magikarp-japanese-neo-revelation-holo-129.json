@@ -20,10 +20,18 @@
  "searched": [
   "Fanatics",
   "eBay",
-  "Goldin"
+  "Goldin",
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 6",
+   "usd": 1500,
+   "v": "Alt (buy now)"
+  },
   {
    "d": "2026-11-23",
    "g": "CGC 5",
@@ -37,16 +45,112 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-22",
+   "g": "CGC 5",
+   "usd": 840,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 10",
+   "usd": 5801,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 8",
+   "usd": 2550,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-09",
    "g": "CGC Authentic",
    "usd": 1230,
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 6155,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 7825,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 2190,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 2700,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "BGS 8.5",
+   "usd": 2040,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "BGS 9",
+   "usd": 4080,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "BGS 9",
+   "usd": 3200,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 6.5",
+   "usd": 1599,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 7",
+   "usd": 1750,
+   "v": "Alt (buy now)"
+  },
+  {
    "d": "2026-10-13",
    "g": "PSA 8",
    "usd": 3080,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 2427,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 8",
+   "usd": 1669,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 6",
+   "usd": 1725,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "BGS 9.5",
+   "usd": 10000,
+   "v": "Alt (buy now)"
   },
   {
    "d": "2026-09-22",
