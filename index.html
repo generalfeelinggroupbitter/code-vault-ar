@@ -445,6 +445,11 @@ html.direct .directload { display: grid; }
 .vtabs { grid-template-columns: 1fr 1fr !important; }
 
 /* details card v2 (matches the display case) */
+.cvd.v2.solid, .info.v2.solid { background: rgba(17,17,17,.97) !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.cvd.v2 .v2livebox, .info.v2 .v2livebox { display: grid; gap: 4px; margin: 4px 0 8px; padding: 14px; border-radius: 14px; background: rgba(255,255,255,.07); text-align: center; }
+.cvd.v2 .v2livebox b, .info.v2 .v2livebox b { font: 800 14px Poppins, sans-serif; color: #fff; } .cvd.v2 .v2livebox small, .info.v2 .v2livebox small { font: 500 11.5px/1.4 Poppins, sans-serif; color: #9a9da3; }
+.cvd.v2 .v2livebox .v2lastsold, .info.v2 .v2livebox .v2lastsold { color: #ff4d5a; font-weight: 700; }
+.cvd.v2 .v2links, .info.v2 .v2links { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 6px; } .cvd.v2 .v2links .v2btn, .info.v2 .v2links .v2btn { margin-top: 8px; background: rgba(255,255,255,.12) !important; position: static !important; padding: 11px 4px; font-size: 12.5px; } .cvd.v2 .v2links .v2btn.red, .info.v2 .v2links .v2btn.red { background: #e80012 !important; }
 .info.v2 { --c: #e80012; display: flex; flex-direction: column; background: rgba(17,17,17,.8) !important; -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); color: #fff; border: 0 !important; border-radius: 22px !important; padding: 16px 16px 12px !important; box-shadow: 0 16px 44px rgba(0,0,0,.35) !important; font-family: Poppins, sans-serif; max-height: 56svh; }
 .info.v2::before { display: none; }
 .info.v2 .v2hd { display: flex; justify-content: space-between; align-items: flex-start; border: 0; padding: 0; }
@@ -2243,9 +2248,16 @@ function cvLiveView(box, d, name, el, money, myG) {
     list.slice(0, 8).forEach((q) => { const r = el(q.url ? "a" : "div", "v2row live" + (String(q.g || "").toLowerCase() === String(myG || "").toLowerCase() ? " me" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
       const mid = el("div", "v2mid"); mid.append(el("small", "", [q.site || q.v || "", q.bids != null ? q.bids + " bids" : "", q.ends ? left(q.ends) : ""].filter(Boolean).join(" · ")));
       r.append(el("span", "v2g", q.g || ""), mid, el("b", "", q.bid ? money(q.bid) : q.usd ? money(q.usd) : "Bid")); box.append(r); });
-  } else box.append(el("div", "v2none", "No live auctions seen on the last check"));
-  const qy = cvLiveQuery(name, d.grader, d.grade), a = el("a", "v2btn"); a.href = "https://www.ebay.com/sch/i.html?_nkw=" + encodeURIComponent(qy) + "&LH_Auction=1&_sop=1"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "🔴 Live auctions on eBay ↗"; box.append(a);
-  box.append(el("div", "v2meta", "Ending soonest first · " + qy));
+  } else {
+    const me = (String(d.grader || "") + " " + String(d.grade || "")).trim().toLowerCase(), last = (d.sales || []).filter((x) => x && x.usd > 0 && !x.x && String(x.g).trim().toLowerCase() === me).sort((p, q) => String(q.d).localeCompare(String(p.d)))[0];
+    const card = el("div", "v2livebox"); card.append(el("b", "", "Nothing live on file for this card"), el("small", "", "Auctions change by the minute. Tap a site below to see what is live right now for this exact card and grade."));
+    if (last) card.append(el("small", "v2lastsold", "Last sold: " + money(last.usd) + " · " + new Date(String(last.d).length === 7 ? last.d + "-15" : last.d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) + (last.v ? " · " + String(last.v).replace(/\s*\(.*\)/, "") : "")));
+    box.append(card);
+  }
+  const qy = cvLiveQuery(name, d.grader, d.grade), row = el("div", "v2links");
+  [["eBay live", "https://www.ebay.com/sch/i.html?_nkw=" + encodeURIComponent(qy) + "&LH_Auction=1&_sop=1", 1], ["Alt", "https://alt.xyz/browse?query=" + encodeURIComponent(qy)], ["Goldin", "https://goldin.co/buy/?search=" + encodeURIComponent(qy)]].forEach(([t, u, red]) => { const b = el("a", "v2btn v2alt" + (red ? " red" : ""), t + " ↗"); b.href = u; b.target = "_blank"; b.rel = "noopener"; row.append(b); });
+  box.append(row, el("div", "v2meta", "Ending soonest first · " + qy));
+  const sh = box.closest && box.closest(".cvd,.info"); if (sh) sh.classList.add("solid");   // a solid panel so the camera / 3D scene never shows through the Live tab
 }
 function buildCallouts() {
   chips.forEach((c) => c.node.remove()); link.querySelectorAll("g").forEach((g) => g.remove()); chips = [];

@@ -4,6 +4,11 @@
       (fewer than 5 in those 6 months: the average of the ones there are).
    2. No sale in this grade in 6 months: use the grades around it (their own 6-month averages).
    3. Nothing nearby either: this grade's older sales, shown as an estimate.
+   4. A neighbouring grade with sales in the 6 months but none in the last month is moved by its own
+      6-month price trend: its newest sale price x (1 + 1.5 x the % change from its oldest 6-month sale
+      to its newest). A rise lifts it, a fall lowers it (owner's rule, 4 Dec 2026).
+   5. Grade 10 with only a 9 selling nearby: the 9's market x 4 when the grade 10 pop is below 20,
+      x 3 when it is 20 or more. No pop on file: no multiplier estimate (the 9 stays a floor).
    Sold prices only. Also draws the Sales tab (pop report + recent transactions) and the vendor price box. */
 (function () {
   const DAY = 864e5, SIX = 183 * DAY;
@@ -34,12 +39,20 @@
     // 2. the grades around it, each from its own last 6 months
     if (!isNaN(my) && G && !special(d.grade)) {
       const by = {}; ok.filter(recent).forEach((x) => { const g = String(x.g); if (!g.toUpperCase().startsWith(G.toUpperCase()) || special(g)) return; const n = num(g); if (isNaN(n) || n === my) return; (by[n] = by[n] || []).push(x); });
-      const side = (n) => { const u = by[n].slice(0, 5); return { g: n, v: avg(u), d: u[0].d, n: u.length, sales: u }; };
+      const side = (n) => { const u = by[n].slice(0, 5), all = by[n], last = all[0], first = all[all.length - 1]; let v = avg(u), adj = null;
+        if (ref - time(last.d) > 30 * DAY && all.length > 1 && time(last.d) > time(first.d) && first.usd > 0) {   // rule 4: nothing in the last month, so move it by its own trend
+          const t = (last.usd - first.usd) / first.usd; v = Math.max(last.usd * 0.2, last.usd * (1 + 1.5 * t)); adj = Math.round(t * 150); }
+        return { g: n, v, d: u[0].d, n: u.length, sales: u, adj }; };
+      const adjNote = (x) => x && x.adj != null ? " (" + gl(x.g) + " has no sale in the last month, so its price is moved " + (x.adj >= 0 ? "up " : "down ") + Math.abs(x.adj) + "% from its 6-month trend)" : "";
       const ns = Object.keys(by).map(Number), loN = ns.filter((n) => n < my).sort((a, b) => b - a)[0], hiN = ns.filter((n) => n > my).sort((a, b) => a - b)[0];
       const lo = loN != null ? side(loN) : null, hi = hiN != null ? side(hiN) : null;
       if (lo && hi && hi.v > lo.v) { const f = (my - lo.g) / (hi.g - lo.g), v = Math.exp(Math.log(lo.v) + (Math.log(hi.v) - Math.log(lo.v)) * f);
         return pack("nearby", v, [], { br: { lo, hi, kind: "between", v }, text: "~" + money(v), label: "Estimate · nearby grades", cap: "Estimate", sub: "between " + gl(lo.g) + " and " + gl(hi.g), meta: "between " + gl(lo.g) + " and " + gl(hi.g) + " · 6 months",
-          basis: "No " + gl(my) + " sale in the last 6 months, so it is priced between " + gl(lo.g) + " (" + money(lo.v) + ") and " + gl(hi.g) + " (" + money(hi.v) + "), from their sales in the last 6 months." + (old.length ? " " + gl(my) + " last sold for " + money(old[0].usd) + " on " + nice(old[0].d) + "." : "") + " An estimate, not a sale." }); }
+          basis: "No " + gl(my) + " sale in the last 6 months, so it is priced between " + gl(lo.g) + " (" + money(lo.v) + ") and " + gl(hi.g) + " (" + money(hi.v) + "), from their sales in the last 6 months." + adjNote(lo) + adjNote(hi) + (old.length ? " " + gl(my) + " last sold for " + money(old[0].usd) + " on " + nice(old[0].d) + "." : "") + " An estimate, not a sale." }); }
+      const pe = my === 10 && lo && lo.g === 9 && !hi && !old.length ? (d.pop || []).find((r) => String(r[0]).trim().toLowerCase() === me) : null;   // rule 5
+      if (pe && +pe[1] >= 0) { const mult = +pe[1] < 20 ? 4 : 3, v = lo.v * mult;
+        return pack("nearby", v, [], { br: { lo, hi: null, kind: "multiple", v }, text: "~" + money(v), label: "Estimate · from " + gl(9), cap: "Estimate", sub: gl(9) + " × " + mult + " (pop " + pe[1] + ")", meta: gl(9) + " × " + mult + " · pop " + pe[1],
+          basis: "No " + gl(10) + " sale on file and only " + gl(9) + " sells nearby (" + money(lo.v) + " over the last 6 months)." + adjNote(lo) + " With a " + gl(10) + " population of " + pe[1] + " (" + (mult === 4 ? "below 20" : "20 or more") + "), it is estimated at " + mult + " times the " + gl(9) + " price. An estimate, not a sale." }); }
       if (!old.length && (lo || hi)) { const s = lo || hi, floor = !!lo;   // only one side sold: a floor or a ceiling
         return pack("nearby", s.v, [], { br: { lo, hi, kind: floor ? "floor" : "cap", v: s.v }, text: floor ? money(s.v) + "+" : "under " + money(s.v), label: "Estimate · nearby grades", cap: "Estimate", sub: gl(s.g) + (floor ? " sells for this" : " sells for this, a higher grade"), meta: "from " + gl(s.g) + " · 6 months",
           basis: "No " + gl(my) + " sale on file. " + gl(s.g) + " averaged " + money(s.v) + " over the last 6 months, so this grade should be " + (floor ? "at least that." : "below that.") + " An estimate, not a sale." }); }

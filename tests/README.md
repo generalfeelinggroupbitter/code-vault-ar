@@ -23,11 +23,14 @@ If any check fails, nothing is released.
 - **Market price (owner's rule, 4 Dec 2026, check 013).** One rule, in `market.js`, used by every pointer, the display case, the vault list and Code Base:
   1. the average of the last 5 sales in the slab's exact grade from the last 6 months (fewer than 5: the ones there are);
   2. no sale in that grade in 6 months: priced from the grades around it, using their own 6-month sales;
-  3. nothing nearby either: the grade's older sales, shown as an estimate.
+  3. nothing nearby either: the grade's older sales, shown as an estimate;
+  4. a neighbouring grade with sales in the 6 months but none in the last month is moved by its own 6-month trend: its newest sale price × (1 + 1.5 × the % change from its oldest 6-month sale to its newest), so a rise lifts it and a fall lowers it (check 016);
+  5. a grade 10 with only a 9 selling nearby: the 9's price × 4 when the grade 10 population is below 20, × 3 when it is 20 or more; no population on file means no multiplier (the 9 stays a floor) (check 016).
   Sold prices only. No page may work out its own market price.
 - **Vendor price.** The Market tab has a vendor switch that shows a client 70, 75, 80, 85, 90 or 95% of the market.
 - **Market tab, top only (4 Dec 2026, check 015).** The price, the vendor price and the tiles; no "By grade" list. Same in display, AR, vault and Scan & Check.
 - **Newest first (4 Dec 2026, check 015).** After a slab is added, the display opens on it.
+- **Live tab (4 Dec 2026, check 017).** Never blank: a clear message, the last sold price, eBay / Alt / Goldin links, and a solid panel so the camera never shows through.
 - **Sales tab.** A pop report by grader and grade, then recent transactions; tapping a grade lists that grade's sales.
 
 ## The world every check runs in
