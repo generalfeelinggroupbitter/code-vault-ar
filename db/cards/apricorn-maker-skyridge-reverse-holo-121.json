@@ -251,6 +251,12 @@
    "g": "PSA 9",
    "usd": 31,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-05-12",
+   "g": "PSA 7",
+   "usd": 13.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
@@ -258,7 +264,8 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Goldin"
  ],
  "asOf": "2026-12-04",
  "why": "set",

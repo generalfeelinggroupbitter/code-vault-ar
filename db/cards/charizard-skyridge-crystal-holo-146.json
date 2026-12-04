@@ -62,6 +62,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 30500.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-11-15",
    "g": "PSA 5",
    "usd": 7200,
@@ -92,6 +98,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 195200.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-10-21",
    "g": "PSA 9",
    "usd": 41900,
@@ -120,6 +132,12 @@
    "g": "PSA 9",
    "usd": 45000,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 37212.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-09-21",
@@ -165,6 +183,18 @@
   },
   {
    "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 107360.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "BGS 9.5",
+   "usd": 34771.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-08-10",
    "g": "PSA 3",
    "usd": 5800,
    "v": "eBay (fixed price)"
@@ -174,6 +204,12 @@
    "g": "PSA 10",
    "usd": 48811,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 10",
+   "usd": 97600.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-07-12",
@@ -188,10 +224,22 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-07-06",
+   "g": "PSA 10",
+   "usd": 85400.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-06-30",
    "g": "PSA 9",
    "usd": 31750,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 9",
+   "usd": 25620.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-06-22",
@@ -204,6 +252,18 @@
    "g": "PSA 9",
    "usd": 28108,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 10",
+   "usd": 109800.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "CGC Pristine 10",
+   "usd": 79300.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-06-16",
@@ -222,20 +282,124 @@
    "g": "PSA 8",
    "usd": 20000,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "BGS 9",
+   "usd": 18686.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "PSA 9",
+   "usd": 25620.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "PSA 10",
+   "usd": 92720.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "BGS 9.5",
+   "usd": 27450.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 48360.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-01-05",
+   "g": "PSA 9",
+   "usd": 13677.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-10-24",
+   "g": "PSA 9",
+   "usd": 14640.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 10",
+   "usd": 29280.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-05-04",
+   "g": "PSA 10",
+   "usd": 30500.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-09-22",
+   "g": "PSA 10",
+   "usd": 14030.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 2",
+   "usd": 1251.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-12-22",
+   "g": "PSA 4",
+   "usd": 1464.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-06-08",
+   "g": "BGS 6.5",
+   "usd": 2160.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-06-02",
+   "g": "BGS 9.5",
+   "usd": 6198.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-05-05",
+   "g": "PSA 10",
+   "usd": 9605.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-05-05",
+   "g": "PSA 9",
+   "usd": 1726.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-03-09",
+   "g": "PSA 10",
+   "usd": 9613.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Holo version. The reverse-holo Crystal Charizard is a different card with lower prices.",
  "sources": [
   "eBay (3-year)",
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "grail",
  "lang": "en",
  "searched": [
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

@@ -32,18 +32,56 @@
    "g": "PSA 7",
    "usd": 252,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-06-08",
+   "g": "CGC 9",
+   "usd": 244.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 9",
+   "usd": 305.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 9",
+   "usd": 317.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-12-22",
+   "g": "PSA 3",
+   "usd": 17.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-12-22",
+   "g": "PSA 5",
+   "usd": 12.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-04-21",
+   "g": "PSA 6",
+   "usd": 32.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Regular holo. The reverse-holo version is a different card.",
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [

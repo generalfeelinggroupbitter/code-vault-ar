@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1161 cards, 16593 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1161 cards, 17040 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7826,19 +7826,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-28 at $42
 
 ## 2002 Pokémon Aquapolis Holo Ampharos #H1/H32
-`ampharos-aquapolis-holo-h1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`ampharos-aquapolis-holo-h1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
 
-- **PSA 10**: 5 sales, newest 2026-11-26 at $30,600
-- **PSA 9**: 3 sales, newest 2026-11-26 at $1,440
+- **PSA 10**: 7 sales, newest 2026-11-26 at $30,600
+- **PSA 9**: 4 sales, newest 2026-11-26 at $1,440
+- **PSA 5**: 1 sale, newest 2023-12-22 at $24
+- **PSA 1**: 1 sale, newest 2023-12-22 at $20
 - **CGC 9.5**: 1 sale, newest 2022-10-19 at $312
 - **Raw**: 3 sales, newest 2026-11-30 at $51
 
 ## 2002 Pokémon Aquapolis Holo Arcanine #H2/H32
-`arcanine-aquapolis-holo-h2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`arcanine-aquapolis-holo-h2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
 
 - **PSA 10**: 10 sales, newest 2026-11-29 at $30,500
-- **PSA 9**: 13 sales, newest 2026-11-30 at $2,340
-- **PSA 8**: 3 sales, newest 2026-11-29 at $1,325
+- **PSA 9**: 17 sales, newest 2026-11-30 at $2,340
+- **PSA 8**: 4 sales, newest 2026-11-29 at $1,325
+- **PSA 6**: 2 sales, newest 2026-06-29 at $776
+- **PSA 4**: 1 sale, newest 2023-12-22 at $34
 - **CGC 10**: 1 sale, newest 2026-03-10 at $4,848
 - **CGC 9.5**: 1 sale, newest 2022-10-19 at $360
 - **CGC 8**: 1 sale, newest 2026-11-28 at $910
@@ -7846,25 +7850,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-30 at $2,025
 
 ## 2002 Pokémon Aquapolis Holo Ariados #H3/165
-`ariados-aquapolis-holo-h3` · checked 2026-12-03 · Fanatics
+`ariados-aquapolis-holo-h3` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $276
+- **PSA 10**: 1 sale, newest 2026-11-30 at $1,588
+- **PSA 9**: 4 sales, newest 2026-11-30 at $276
+- **PSA 8**: 1 sale, newest 2026-02-09 at $45
+- **PSA 5**: 1 sale, newest 2025-09-26 at $33
+- **PSA 3**: 1 sale, newest 2023-12-22 at $12
 
 ## 2002 Pokémon Aquapolis Holo Azumarill #H4/165
-`azumarill-aquapolis-holo-h4` · checked 2026-12-03 · Fanatics
+`azumarill-aquapolis-holo-h4` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $900
+- **PSA 10**: 3 sales, newest 2026-11-30 at $3,965
+- **PSA 9**: 3 sales, newest 2026-11-23 at $900
+- **PSA 8**: 1 sale, newest 2022-12-29 at $23
 
 ## 2002 Pokémon Aquapolis Holo Bellossom #H5/165
-`bellossom-aquapolis-holo-h5` · checked 2026-12-03 · Fanatics
+`bellossom-aquapolis-holo-h5` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2026-11-30 at $7,320
+- **PSA 9**: 2 sales, newest 2026-09-10 at $512
 - **PSA 6**: 1 sale, newest 2026-11-30 at $156
 - **CGC Authentic**: 1 sale, newest 2026-11-23 at $79
 
 ## 2002 Pokémon Aquapolis Holo Blissey #H6/165
-`blissey-aquapolis-holo-h6` · checked 2026-12-03 · Fanatics
+`blissey-aquapolis-holo-h6` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $5,400
+- **PSA 10**: 5 sales, newest 2026-11-30 at $5,400
+- **PSA 9**: 1 sale, newest 2026-02-02 at $146
+- **PSA 7**: 1 sale, newest 2023-12-22 at $37
+- **PSA 6**: 1 sale, newest 2023-12-22 at $20
 
 ## 2002 Pokémon Aquapolis Holo Crystal Kingdra #148/165
 `crystal-kingdra-aquapolis-holo-148` · checked 2026-12-03 · Fanatics
@@ -7912,112 +7927,171 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2026-11-23 at $520
 
 ## 2002 Pokémon Aquapolis Holo Electrode #H7/165
-`electrode-aquapolis-holo-h7` · checked 2026-12-03 · Fanatics
+`electrode-aquapolis-holo-h7` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,600
-- **PSA 6**: 1 sale, newest 2026-11-23 at $150
+- **PSA 10**: 6 sales, newest 2026-11-30 at $3,050
+- **PSA 6**: 2 sales, newest 2026-11-23 at $150
 
 ## 2002 Pokémon Aquapolis Holo Espeon #H9/165
-`espeon-aquapolis-holo-h9` · checked 2026-12-03 · Fanatics
+`espeon-aquapolis-holo-h9` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-05-11 at $13,420
+- **PSA 9**: 1 sale, newest 2026-03-02 at $1,598
+- **PSA 8**: 1 sale, newest 2023-12-22 at $173
+- **PSA 6**: 1 sale, newest 2023-12-22 at $87
 - **PSA 4**: 1 sale, newest 2026-11-30 at $360
+- **CGC 9**: 1 sale, newest 2024-12-01 at $305
 
 ## 2002 Pokémon Aquapolis Holo Exeggutor #H10/165
-`exeggutor-aquapolis-holo-h10` · checked 2026-12-03 · Fanatics
+`exeggutor-aquapolis-holo-h10` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 2 sales, newest 2026-03-02 at $305
 - **PSA 7**: 1 sale, newest 2026-11-30 at $252
+- **PSA 6**: 1 sale, newest 2023-04-21 at $32
+- **PSA 5**: 1 sale, newest 2023-12-22 at $12
+- **PSA 3**: 1 sale, newest 2023-12-22 at $17
+- **CGC 9**: 1 sale, newest 2026-06-08 at $244
 
 ## 2002 Pokémon Aquapolis Holo Houndoom #H11/165
-`houndoom-aquapolis-holo-h11` · checked 2026-12-04 · Fanatics, Heritage
+`houndoom-aquapolis-holo-h11` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $4,800
+- **PSA 9**: 4 sales, newest 2026-11-30 at $4,800
 - **PSA 8**: 1 sale, newest 2026-11-30 at $2,760
 - **PSA 7**: 1 sale, newest 2026-11-30 at $1,680
+- **PSA 4**: 1 sale, newest 2023-12-22 at $49
 - **CGC 9.5**: 1 sale, newest 2022-10-19 at $456
 
 ## 2002 Pokémon Aquapolis Holo Lanturn #H15/165
-`lanturn-aquapolis-holo-h15` · checked 2026-12-03 · Fanatics
+`lanturn-aquapolis-holo-h15` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $5,640
+- **PSA 10**: 3 sales, newest 2026-11-30 at $4,880
+- **PSA 9**: 2 sales, newest 2026-03-02 at $189
+- **PSA 7**: 1 sale, newest 2023-12-22 at $28
+- **PSA 6**: 1 sale, newest 2023-12-22 at $20
 
 ## 2002 Pokémon Aquapolis Holo Magneton #H16/165
-`magneton-aquapolis-holo-h16` · checked 2026-12-03 · Fanatics
+`magneton-aquapolis-holo-h16` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $2,370
+- **PSA 10**: 6 sales, newest 2026-11-30 at $2,074
+- **PSA 8**: 1 sale, newest 2023-12-22 at $43
+- **PSA 7**: 1 sale, newest 2023-12-22 at $27
 
 ## 2002 Pokémon Aquapolis Holo Muk #H17/165
-`muk-aquapolis-holo-h17` · checked 2026-12-03 · Fanatics
+`muk-aquapolis-holo-h17` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $5,400
+- **PSA 10**: 2 sales, newest 2026-11-30 at $5,400
+- **PSA 9**: 1 sale, newest 2026-03-02 at $307
+- **PSA 7**: 1 sale, newest 2023-12-22 at $32
 
 ## 2002 Pokémon Aquapolis Holo Nidoking #H18/165
-`nidoking-aquapolis-holo-h18` · checked 2026-12-03 · Fanatics
+`nidoking-aquapolis-holo-h18` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $3,600
+- **PSA 10**: 5 sales, newest 2026-11-30 at $3,600
+- **PSA 9**: 1 sale, newest 2026-03-02 at $756
 
 ## 2002 Pokémon Aquapolis Holo Octillery #H20/165
-`octillery-aquapolis-holo-h20` · checked 2026-12-03 · Fanatics
+`octillery-aquapolis-holo-h20` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $432
+- **PSA 10**: 1 sale, newest 2023-08-04 at $259
+- **PSA 9**: 2 sales, newest 2026-11-30 at $432
+- **PSA 8**: 2 sales, newest 2025-10-10 at $70
 - **CGC 7**: 1 sale, newest 2026-11-23 at $110
 
 ## 2002 Pokémon Aquapolis Holo Scizor #H21/165
-`scizor-aquapolis-holo-h21` · checked 2026-12-03 · Fanatics
+`scizor-aquapolis-holo-h21` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $990
+- **PSA 10**: 3 sales, newest 2026-11-30 at $6,710
+- **PSA 9**: 2 sales, newest 2026-11-23 at $990
+- **PSA 8**: 1 sale, newest 2026-09-10 at $490
+- **PSA 6**: 1 sale, newest 2023-02-03 at $28
+- **PSA 5**: 1 sale, newest 2023-12-22 at $17
 
 ## 2002 Pokémon Aquapolis Holo Slowking #H22/165
-`slowking-aquapolis-holo-h22` · checked 2026-12-03 · Fanatics
+`slowking-aquapolis-holo-h22` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-11-30 at $22,265
+- **PSA 8**: 3 sales, newest 2026-09-10 at $977
 - **PSA 7**: 1 sale, newest 2026-11-30 at $780
 - **PSA 6**: 1 sale, newest 2026-11-30 at $396
 
 ## 2002 Pokémon Aquapolis Holo Steelix #H23/165
-`steelix-aquapolis-holo-h23` · checked 2026-12-03 · Fanatics
+`steelix-aquapolis-holo-h23` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 3 sales, newest 2026-11-30 at $7,930
 - **PSA 9**: 2 sales, newest 2026-11-30 at $960
-- **PSA 8**: 1 sale, newest 2026-11-23 at $750
+- **PSA 8**: 3 sales, newest 2026-11-23 at $750
+- **PSA 7**: 2 sales, newest 2023-12-22 at $49
 
 ## 2002 Pokémon Aquapolis Holo Sudowoodo #H24/165
-`sudowoodo-aquapolis-holo-h24` · checked 2026-12-04 · Fanatics, Heritage
+`sudowoodo-aquapolis-holo-h24` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,080
+- **PSA 9**: 2 sales, newest 2026-11-30 at $1,080
+- **PSA 8**: 2 sales, newest 2026-08-04 at $406
+- **PSA 7**: 1 sale, newest 2023-12-22 at $37
+- **CGC 10**: 1 sale, newest 2026-05-11 at $732
 - **CGC 9.5**: 1 sale, newest 2022-10-19 at $204
 - **CGC Authentic**: 1 sale, newest 2026-11-23 at $108
 
 ## 2002 Pokémon Aquapolis Holo Suicune #H25/165
-`suicune-aquapolis-holo-h25` · checked 2026-12-03 · Fanatics
+`suicune-aquapolis-holo-h25` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $13,800
+- **PSA 10**: 2 sales, newest 2026-11-30 at $12,200
+- **PSA 9**: 2 sales, newest 2023-09-08 at $192
+- **PSA 8**: 2 sales, newest 2026-09-10 at $963
+- **PSA 6**: 1 sale, newest 2023-12-22 at $68
+- **CGC 9.5**: 1 sale, newest 2024-10-04 at $332
 
 ## 2002 Pokémon Aquapolis Holo Tentacruel #H26/165
-`tentacruel-aquapolis-holo-h26` · checked 2026-12-03 · Fanatics
+`tentacruel-aquapolis-holo-h26` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $516
+- **PSA 10**: 1 sale, newest 2026-11-30 at $5,856
+- **PSA 9**: 2 sales, newest 2026-11-30 at $516
+- **PSA 8**: 3 sales, newest 2026-06-29 at $275
+- **PSA 7**: 1 sale, newest 2023-12-22 at $27
 - **CGC 4.5**: 1 sale, newest 2026-11-23 at $91
 
 ## 2002 Pokémon Aquapolis Holo Tyranitar #H28/165
-`tyranitar-aquapolis-holo-h28` · checked 2026-12-03 · Fanatics
+`tyranitar-aquapolis-holo-h28` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-11-02 at $39,040
 - **PSA 9**: 1 sale, newest 2026-11-30 at $3,960
+- **PSA 8**: 2 sales, newest 2026-06-29 at $2,349
+- **PSA 7**: 1 sale, newest 2026-11-02 at $1,952
+- **PSA 5**: 1 sale, newest 2023-12-22 at $88
+- **PSA 4**: 1 sale, newest 2025-09-26 at $207
+- **PSA 3**: 1 sale, newest 2023-12-22 at $73
+- **BGS 9**: 1 sale, newest 2025-08-22 at $915
+- **BGS 8.5**: 1 sale, newest 2026-11-30 at $1,220
 
 ## 2002 Pokémon Aquapolis Holo Umbreon #H29/165
-`umbreon-aquapolis-holo-h29` · checked 2026-12-04 · Fanatics, Heritage
+`umbreon-aquapolis-holo-h29` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $96,000
-- **PSA 9**: 1 sale, newest 2026-11-23 at $6,000
-- **PSA 8**: 1 sale, newest 2026-11-30 at $3,000
-- **CGC 9**: 1 sale, newest 2022-07-21 at $720
+- **PSA 10**: 3 sales, newest 2026-11-30 at $96,000
+- **PSA 9**: 4 sales, newest 2026-11-23 at $6,000
+- **PSA 8**: 3 sales, newest 2026-11-30 at $2,001
+- **PSA 7**: 1 sale, newest 2023-08-11 at $270
+- **PSA 5**: 2 sales, newest 2023-12-22 at $161
+- **CGC 10**: 1 sale, newest 2026-11-30 at $9,760
+- **CGC 9**: 2 sales, newest 2024-10-04 at $671
 - **BGS 7.5**: 1 sale, newest 2026-11-23 at $1,650
 
 ## 2002 Pokémon Aquapolis Holo Vileplume #H31/165
-`vileplume-aquapolis-holo-h31` · checked 2026-12-03 · Fanatics
+`vileplume-aquapolis-holo-h31` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $8,100
+- **PSA 9**: 3 sales, newest 2026-09-10 at $561
+- **PSA 8**: 1 sale, newest 2026-06-08 at $153
+- **PSA 6**: 1 sale, newest 2023-12-22 at $18
+- **PSA 4**: 1 sale, newest 2023-12-22 at $12
 
 ## 2002 Pokémon Aquapolis Holo Zapdos #H32/165
-`zapdos-aquapolis-holo-h32` · checked 2026-12-03 · Fanatics
+`zapdos-aquapolis-holo-h32` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2023-10-06 at $756
+- **PSA 9**: 2 sales, newest 2026-03-02 at $1,098
+- **PSA 8**: 3 sales, newest 2026-09-10 at $854
+- **PSA 7**: 1 sale, newest 2023-12-22 at $82
+- **CGC 8**: 1 sale, newest 2026-09-28 at $570
 - **CGC 5**: 1 sale, newest 2026-11-23 at $174
 
 ## 2002 Pokémon Aquapolis Reverse Holo Aipom #67/147
@@ -8052,138 +8126,144 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-02-02 at $850
 
 ## 2002 Pokémon Aquapolis Reverse Holo Bellossom #5/165
-`bellossom-aquapolis-reverse-holo-5` · checked 2026-12-03 · Fanatics
+`bellossom-aquapolis-reverse-holo-5` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 7**: 1 sale, newest 2023-06-16 at $8
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $70
 
 ## 2002 Pokémon Aquapolis Reverse Holo Electrode #8/165
-`electrode-aquapolis-reverse-holo-8` · checked 2026-12-03 · Fanatics
+`electrode-aquapolis-reverse-holo-8` · checked 2026-12-04 · Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $2,640
 
 ## 2002 Pokémon Aquapolis Reverse Holo Elekid #9/165
-`elekid-aquapolis-reverse-holo-9` · checked 2026-12-03 · Fanatics
+`elekid-aquapolis-reverse-holo-9` · checked 2026-12-04 · Fanatics
 
 - **CGC 7**: 1 sale, newest 2026-11-23 at $53
 
 ## 2002 Pokémon Aquapolis Reverse Holo Exeggcute #77/165
-`exeggcute-aquapolis-reverse-holo-77` · checked 2026-12-03 · Fanatics
+`exeggcute-aquapolis-reverse-holo-77` · checked 2026-12-04 · Fanatics
 
 - **CGC 9**: 1 sale, newest 2026-12-02 at $140
 
 ## 2002 Pokémon Aquapolis Reverse Holo Exeggutor #12/165
-`exeggutor-aquapolis-reverse-holo-12` · checked 2026-12-03 · Fanatics
+`exeggutor-aquapolis-reverse-holo-12` · checked 2026-12-04 · Fanatics
 
 - **CGC 7**: 1 sale, newest 2026-11-23 at $54
 
 ## 2002 Pokémon Aquapolis Reverse Holo Gloom #49/165
-`gloom-aquapolis-reverse-holo-49` · checked 2026-12-03 · Fanatics
+`gloom-aquapolis-reverse-holo-49` · checked 2026-12-04 · Fanatics
 
 - **CGC 8**: 1 sale, newest 2026-11-23 at $74
 
 ## 2002 Pokémon Aquapolis Reverse Holo Grimer #79/165
-`grimer-aquapolis-reverse-holo-79` · checked 2026-12-03 · Fanatics
+`grimer-aquapolis-reverse-holo-79` · checked 2026-12-04 · Fanatics
 
 - **CGC 4**: 1 sale, newest 2026-11-26 at $55
 
 ## 2002 Pokémon Aquapolis Reverse Holo Growlithe #80/165
-`growlithe-aquapolis-reverse-holo-80` · checked 2026-12-03 · Fanatics
+`growlithe-aquapolis-reverse-holo-80` · checked 2026-12-04 · Fanatics
 
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $168
 
 ## 2002 Pokémon Aquapolis Reverse Holo Hitmonchan #81/165
-`hitmonchan-aquapolis-reverse-holo-81` · checked 2026-12-03 · Fanatics
+`hitmonchan-aquapolis-reverse-holo-81` · checked 2026-12-04 · Fanatics
 
 - **CGC 8**: 1 sale, newest 2026-11-23 at $110
 
 ## 2002 Pokémon Aquapolis Reverse Holo Mankey #92/165
-`mankey-aquapolis-reverse-holo-92` · checked 2026-12-03 · Fanatics
+`mankey-aquapolis-reverse-holo-92` · checked 2026-12-04 · Fanatics
 
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $82
 
 ## 2002 Pokémon Aquapolis Reverse Holo Ninetales #25/165
-`ninetales-aquapolis-reverse-holo-25` · checked 2026-12-03 · Fanatics
+`ninetales-aquapolis-reverse-holo-25` · checked 2026-12-04 · Fanatics
 
 - **CGC 7**: 1 sale, newest 2026-11-23 at $126
 
 ## 2002 Pokémon Aquapolis Reverse Holo Oddish #97/165
-`oddish-aquapolis-reverse-holo-97` · checked 2026-12-03 · Fanatics
+`oddish-aquapolis-reverse-holo-97` · checked 2026-12-04 · Fanatics
 
 - **CGC 7**: 1 sale, newest 2026-11-28 at $60
 
 ## 2002 Pokémon Aquapolis Reverse Holo Onix #98/165
-`onix-aquapolis-reverse-holo-98` · checked 2026-12-03 · Fanatics
+`onix-aquapolis-reverse-holo-98` · checked 2026-12-04 · Fanatics
 
 - **CGC 7**: 1 sale, newest 2026-11-23 at $98
 
 ## 2002 Pokémon Aquapolis Reverse Holo Parasect #27/165
-`parasect-aquapolis-reverse-holo-27` · checked 2026-12-03 · Fanatics
+`parasect-aquapolis-reverse-holo-27` · checked 2026-12-04 · Fanatics
 
 - **CGC 8**: 1 sale, newest 2026-11-23 at $52
 
 ## 2002 Pokémon Aquapolis Reverse Holo Pokemon Park #131/165
-`pokemon-park-aquapolis-reverse-holo-131` · checked 2026-12-03 · Fanatics
+`pokemon-park-aquapolis-reverse-holo-131` · checked 2026-12-04 · Fanatics
 
 - **CGC 8**: 1 sale, newest 2026-11-23 at $86
 
 ## 2002 Pokémon Aquapolis Reverse Holo Psyduck #104/165
-`psyduck-aquapolis-reverse-holo-104` · checked 2026-12-03 · Fanatics
+`psyduck-aquapolis-reverse-holo-104` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 5**: 1 sale, newest 2026-11-30 at $1,380
+- **PSA 4**: 1 sale, newest 2023-12-15 at $15
 
 ## 2002 Pokémon Aquapolis Reverse Holo Pupitar #56/165
-`pupitar-aquapolis-reverse-holo-56` · checked 2026-12-03 · Fanatics
+`pupitar-aquapolis-reverse-holo-56` · checked 2026-12-04 · Fanatics
 
 - **CGC 8**: 1 sale, newest 2026-11-23 at $53
 
 ## 2002 Pokémon Aquapolis Reverse Holo Scyther #57/165
-`scyther-aquapolis-reverse-holo-57` · checked 2026-12-03 · Fanatics
+`scyther-aquapolis-reverse-holo-57` · checked 2026-12-04 · Fanatics
 
 - **CGC 10**: 1 sale, newest 2026-11-23 at $690
 
 ## 2002 Pokémon Aquapolis Reverse Holo Sentret #107/165
-`sentret-aquapolis-reverse-holo-107` · checked 2026-12-03 · Fanatics
+`sentret-aquapolis-reverse-holo-107` · checked 2026-12-04 · Fanatics
 
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $62
 
 ## 2002 Pokémon Aquapolis Reverse Holo Slowking #34/165
-`slowking-aquapolis-reverse-holo-34` · checked 2026-12-03 · Fanatics
+`slowking-aquapolis-reverse-holo-34` · checked 2026-12-04 · Fanatics
 
 - **CGC 6**: 1 sale, newest 2026-11-23 at $110
 
 ## 2002 Pokémon Aquapolis Reverse Holo Smeargle #109/165
-`smeargle-aquapolis-reverse-holo-109` · checked 2026-12-03 · Fanatics
+`smeargle-aquapolis-reverse-holo-109` · checked 2026-12-04 · Fanatics
 
 - **CGC 8**: 1 sale, newest 2026-11-23 at $70
 
 ## 2002 Pokémon Aquapolis Reverse Holo Smoochum #61/165
-`smoochum-aquapolis-reverse-holo-61` · checked 2026-12-03 · Fanatics
+`smoochum-aquapolis-reverse-holo-61` · checked 2026-12-04 · Fanatics
 
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $50
 
 ## 2002 Pokémon Aquapolis Reverse Holo Sudowoodo #36/165
-`sudowoodo-aquapolis-reverse-holo-36` · checked 2026-12-03 · Fanatics
+`sudowoodo-aquapolis-reverse-holo-36` · checked 2026-12-04 · Fanatics
 
 - **CGC 6**: 1 sale, newest 2026-11-23 at $53
 
 ## 2002 Pokémon Aquapolis Reverse Holo Tangela #112/165
-`tangela-aquapolis-reverse-holo-112` · checked 2026-12-03 · Fanatics
+`tangela-aquapolis-reverse-holo-112` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2023-07-07 at $23
 - **CGC 8**: 1 sale, newest 2026-11-26 at $100
 
 ## 2002 Pokémon Aquapolis Reverse Holo Togetic #39/165
-`togetic-aquapolis-reverse-holo-39` · checked 2026-12-03 · Fanatics
+`togetic-aquapolis-reverse-holo-39` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 7**: 1 sale, newest 2023-04-28 at $17
 - **CGC 10**: 1 sale, newest 2026-11-23 at $630
 
 ## 2002 Pokémon Aquapolis Reverse Holo Victreebel #42/165
-`victreebel-aquapolis-reverse-holo-42` · checked 2026-12-03 · Fanatics
+`victreebel-aquapolis-reverse-holo-42` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 2 sales, newest 2023-12-15 at $20
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $84
 
 ## 2002 Pokémon Aquapolis Reverse Holo Vulpix #116/165
-`vulpix-aquapolis-reverse-holo-116` · checked 2026-12-03 · Fanatics
+`vulpix-aquapolis-reverse-holo-116` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2023-05-19 at $32
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $118
 
 ## 2002 Pokémon Expedition Holo Alakazam #1/165
@@ -10157,207 +10237,310 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-30 at $1,470
 
 ## 2002 Pokémon Skyridge Holo Alakazam #H1/H32
-`alakazam-skyridge-holo-h1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`alakazam-skyridge-holo-h1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
 
-- **PSA 10**: 14 sales, newest 2026-08-23 at $7,500
-- **PSA 9**: 8 sales, newest 2026-11-27 at $3,750
-- **PSA 8**: 4 sales, newest 2026-12-02 at $3,050
+- **PSA 10**: 16 sales, newest 2026-11-30 at $17,080
+- **PSA 9**: 9 sales, newest 2026-11-27 at $3,750
+- **PSA 8**: 5 sales, newest 2026-12-02 at $3,050
 - **PSA 4**: 1 sale, newest 2026-12-02 at $950
 - **CGC 10**: 3 sales, newest 2026-11-29 at $3,500
 - **CGC 8.5**: 1 sale, newest 2021-10-19 at $276
-- **BGS 9.5**: 3 sales, newest 2026-12-01 at $2,499
+- **BGS 9.5**: 5 sales, newest 2026-12-01 at $2,499
 - **BGS 9**: 2 sales, newest 2026-12-02 at $1,825
-- **CGC Pristine 10**: 1 sale, newest 2022-11-10 at $1,080
+- **CGC Pristine 10**: 3 sales, newest 2026-11-30 at $5,201
 
 ## 2002 Pokémon Skyridge Holo Articuno #H3/165
-`articuno-skyridge-holo-h3` · checked 2026-12-03 · Fanatics
+`articuno-skyridge-holo-h3` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-26 at $11,000
+- **PSA 10**: 5 sales, newest 2026-11-30 at $8,845
+- **PSA 8**: 1 sale, newest 2026-03-02 at $732
 - **PSA 7**: 1 sale, newest 2026-11-30 at $870
+- **PSA 5**: 1 sale, newest 2023-12-22 at $92
+- **CGC Pristine 10**: 2 sales, newest 2026-10-26 at $10,980
 
 ## 2002 Pokémon Skyridge Holo Beedrill #H4/165
-`beedrill-skyridge-holo-h4` · checked 2026-12-03 · Fanatics
+`beedrill-skyridge-holo-h4` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,000
+- **PSA 10**: 4 sales, newest 2026-11-30 at $2,196
+- **PSA 8**: 2 sales, newest 2026-03-02 at $250
+- **PSA 6**: 1 sale, newest 2026-03-30 at $128
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,545
 
 ## 2002 Pokémon Skyridge Holo Crobat #H5/165
-`crobat-skyridge-holo-h5` · checked 2026-12-03 · Fanatics
+`crobat-skyridge-holo-h5` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,240
+- **PSA 10**: 4 sales, newest 2026-11-30 at $2,778
+- **PSA 9**: 1 sale, newest 2026-03-02 at $553
+- **PSA 8**: 1 sale, newest 2026-11-16 at $439
 - **CGC 10**: 1 sale, newest 2026-11-23 at $1,020
+- **CGC 7.5**: 1 sale, newest 2026-09-28 at $356
 
 ## 2002 Pokémon Skyridge Holo Crystal Celebi #145/165
-`crystal-celebi-skyridge-holo-145` · checked 2026-12-03 · Fanatics
+`crystal-celebi-skyridge-holo-145` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $28,200
+- **PSA 10**: 3 sales, newest 2026-11-30 at $28,200
+- **PSA 9**: 3 sales, newest 2026-05-11 at $4,880
+- **PSA 4**: 1 sale, newest 2023-12-22 at $221
 
 ## 2002 Pokémon Skyridge Holo Crystal Crobat #147/165
-`crystal-crobat-skyridge-holo-147` · checked 2026-12-03 · Fanatics
+`crystal-crobat-skyridge-holo-147` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 3 sales, newest 2026-05-18 at $10,519
+- **PSA 9**: 2 sales, newest 2026-03-02 at $2,440
+- **PSA 8**: 1 sale, newest 2026-11-30 at $1,281
+- **PSA 6**: 2 sales, newest 2024-04-19 at $305
 - **PSA 2**: 1 sale, newest 2026-11-30 at $564
+- **BGS 10**: 1 sale, newest 2022-02-24 at $3,450
 
 ## 2002 Pokémon Skyridge Holo Crystal Golem #148/165
-`crystal-golem-skyridge-holo-148` · checked 2026-12-03 · Fanatics
+`crystal-golem-skyridge-holo-148` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $7,500
-- **PSA 9**: 1 sale, newest 2026-11-23 at $3,360
+- **PSA 10**: 5 sales, newest 2026-11-23 at $7,500
+- **PSA 9**: 5 sales, newest 2026-11-23 at $3,360
 - **PSA 8**: 1 sale, newest 2026-11-23 at $1,560
+- **PSA 7**: 1 sale, newest 2023-09-01 at $182
+- **PSA 4**: 1 sale, newest 2023-12-22 at $116
+- **CGC 9**: 1 sale, newest 2026-06-08 at $1,403
+- **BGS 10**: 1 sale, newest 2022-02-24 at $2,760
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $4,466
 
 ## 2002 Pokémon Skyridge Holo Crystal Ho-Oh #149/165
-`crystal-ho-oh-skyridge-holo-149` · checked 2026-12-03 · Fanatics
+`crystal-ho-oh-skyridge-holo-149` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $8,700
+- **PSA 10**: 3 sales, newest 2026-04-13 at $31,733
+- **PSA 9**: 3 sales, newest 2026-11-23 at $8,700
 - **PSA 8**: 1 sale, newest 2026-11-23 at $5,040
+- **PSA 7**: 3 sales, newest 2026-11-30 at $2,810
+- **PSA 3**: 1 sale, newest 2023-12-22 at $256
+- **PSA 1**: 1 sale, newest 2025-09-26 at $947
 - **BGS 9**: 1 sale, newest 2026-11-23 at $5,160
 
 ## 2002 Pokémon Skyridge Holo Crystal Kabutops #150/165
-`crystal-kabutops-skyridge-holo-150` · checked 2026-12-03 · Fanatics
+`crystal-kabutops-skyridge-holo-150` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $11,100
-- **PSA 9**: 1 sale, newest 2026-11-23 at $4,200
+- **PSA 10**: 5 sales, newest 2026-11-30 at $11,100
+- **PSA 9**: 6 sales, newest 2026-11-30 at $3,050
+- **PSA 7**: 1 sale, newest 2023-12-22 at $282
+- **PSA 6**: 1 sale, newest 2023-05-05 at $98
+- **PSA 5**: 1 sale, newest 2024-01-19 at $167
+- **BGS 9.5**: 1 sale, newest 2026-06-08 at $1,861
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $5,496
 
 ## 2002 Pokémon Skyridge Holo Dewgong #H6/165
-`dewgong-skyridge-holo-h6` · checked 2026-12-03 · Fanatics
+`dewgong-skyridge-holo-h6` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $3,240
-- **PSA 9**: 1 sale, newest 2026-11-30 at $630
+- **PSA 9**: 2 sales, newest 2026-11-30 at $630
+- **PSA 5**: 1 sale, newest 2023-12-22 at $29
+- **CGC 9**: 1 sale, newest 2026-06-08 at $336
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,796
 
 ## 2002 Pokémon Skyridge Holo Flareon #H7/165
-`flareon-skyridge-holo-h7` · checked 2026-12-03 · Fanatics
+`flareon-skyridge-holo-h7` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 2 sales, newest 2026-03-02 at $1,037
+- **PSA 8**: 1 sale, newest 2026-06-08 at $1,220
 - **PSA 7**: 1 sale, newest 2026-11-30 at $1,110
+- **PSA 6**: 1 sale, newest 2023-05-12 at $112
+- **PSA 2**: 1 sale, newest 2023-12-22 at $94
 - **BGS 9.5**: 1 sale, newest 2026-11-23 at $1,890
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $8,540
 
 ## 2002 Pokémon Skyridge Holo Forretress #H8/165
-`forretress-skyridge-holo-h8` · checked 2026-12-03 · Fanatics
+`forretress-skyridge-holo-h8` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $3,120
-- **PSA 8**: 1 sale, newest 2026-11-30 at $288
+- **PSA 9**: 2 sales, newest 2026-06-08 at $351
+- **PSA 8**: 2 sales, newest 2026-11-30 at $288
+- **PSA 7**: 1 sale, newest 2023-12-22 at $51
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,464
 
 ## 2002 Pokémon Skyridge Holo Gengar #H9/165
-`gengar-skyridge-holo-h9` · checked 2026-12-03 · Fanatics
+`gengar-skyridge-holo-h9` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 7**: 1 sale, newest 2026-11-30 at $5,640
-- **CGC 10**: 1 sale, newest 2026-11-23 at $10,200
+- **PSA 10**: 1 sale, newest 2026-11-30 at $128,100
+- **PSA 9**: 3 sales, newest 2026-09-10 at $14,030
+- **PSA 8**: 1 sale, newest 2026-11-09 at $12,200
+- **PSA 7**: 2 sales, newest 2026-11-30 at $5,640
+- **CGC 10**: 4 sales, newest 2026-11-23 at $20,603
+- **CGC 9**: 1 sale, newest 2026-11-09 at $10,383
+- **BGS 10**: 1 sale, newest 2026-10-26 at $209,840
 - **BGS 9**: 1 sale, newest 2026-11-23 at $8,100
 - **CGC 3.5**: 1 sale, newest 2026-11-30 at $1,830
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $37,820
 
 ## 2002 Pokémon Skyridge Holo Gyarados #H10/165
-`gyarados-skyridge-holo-h10` · checked 2026-12-03 · Fanatics
+`gyarados-skyridge-holo-h10` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 6 sales, newest 2026-11-30 at $18,910
+- **PSA 9**: 4 sales, newest 2026-11-30 at $3,660
 - **PSA 8**: 1 sale, newest 2026-11-30 at $3,240
+- **PSA 7**: 1 sale, newest 2026-01-12 at $915
+- **CGC 9**: 1 sale, newest 2026-09-28 at $3,974
+- **BGS 10**: 1 sale, newest 2026-02-16 at $12,533
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $10,984
 
 ## 2002 Pokémon Skyridge Holo Jolteon #H12/165
-`jolteon-skyridge-holo-h12` · checked 2026-12-03 · Fanatics
+`jolteon-skyridge-holo-h12` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $4,080
+- **PSA 10**: 4 sales, newest 2026-11-30 at $4,880
+- **PSA 9**: 1 sale, newest 2026-03-02 at $637
+- **PSA 8**: 1 sale, newest 2026-11-16 at $156
+- **PSA 6**: 1 sale, newest 2024-02-02 at $94
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $2,566
 
 ## 2002 Pokémon Skyridge Holo Kabutops #H13/165
-`kabutops-skyridge-holo-h13` · checked 2026-12-03 · Fanatics
+`kabutops-skyridge-holo-h13` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,000
+- **PSA 10**: 7 sales, newest 2026-11-30 at $2,806
+- **PSA 9**: 1 sale, newest 2026-06-08 at $622
+- **PSA 5**: 1 sale, newest 2023-02-03 at $49
+- **PSA 4**: 1 sale, newest 2023-12-08 at $46
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,832
 
 ## 2002 Pokémon Skyridge Holo Ledian #H14/165
-`ledian-skyridge-holo-h14` · checked 2026-12-03 · Fanatics
+`ledian-skyridge-holo-h14` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $456
+- **PSA 10**: 2 sales, newest 2026-09-28 at $10,492
+- **PSA 9**: 3 sales, newest 2026-11-30 at $456
+- **CGC 9**: 1 sale, newest 2026-06-08 at $305
 
 ## 2002 Pokémon Skyridge Holo Magcargo #H16/165
-`magcargo-skyridge-holo-h16` · checked 2026-12-03 · Fanatics
+`magcargo-skyridge-holo-h16` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $2,760
+- **PSA 10**: 2 sales, newest 2026-11-30 at $2,760
 - **PSA 9**: 1 sale, newest 2026-11-30 at $480
+- **PSA 8**: 2 sales, newest 2024-01-19 at $87
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,525
 
 ## 2002 Pokémon Skyridge Holo Magcargo #H17/165
-`magcargo-skyridge-holo-h17` · checked 2026-12-03 · Fanatics
-
-- **PSA 10**: 1 sale, newest 2026-11-23 at $2,520
-
-## 2002 Pokémon Skyridge Holo Moltres #H20/165
-`moltres-skyridge-holo-h20` · checked 2026-12-03 · Fanatics
-
-- **PSA 10**: 1 sale, newest 2026-11-30 at $8,700
-
-## 2002 Pokémon Skyridge Holo Nidoqueen #H21/165
-`nidoqueen-skyridge-holo-h21` · checked 2026-12-03 · Fanatics
-
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,000
-
-## 2002 Pokémon Skyridge Holo Piloswine #H22/165
-`piloswine-skyridge-holo-h22` · checked 2026-12-03 · Fanatics
+`magcargo-skyridge-holo-h17` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-11-23 at $2,520
+- **PSA 9**: 1 sale, newest 2024-01-19 at $135
+- **PSA 7**: 1 sale, newest 2026-03-02 at $124
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,586
+
+## 2002 Pokémon Skyridge Holo Moltres #H20/165
+`moltres-skyridge-holo-h20` · checked 2026-12-04 · Fanatics, Goldin
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $8,700
+- **PSA 9**: 1 sale, newest 2026-03-02 at $1,037
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $7,259
+
+## 2002 Pokémon Skyridge Holo Nidoqueen #H21/165
+`nidoqueen-skyridge-holo-h21` · checked 2026-12-04 · Fanatics, Goldin
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $3,000
+- **PSA 8**: 1 sale, newest 2026-03-02 at $215
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $2,200
+
+## 2002 Pokémon Skyridge Holo Piloswine #H22/165
+`piloswine-skyridge-holo-h22` · checked 2026-12-04 · Fanatics, Goldin
+
+- **PSA 10**: 6 sales, newest 2026-11-30 at $1,952
 - **PSA 9**: 1 sale, newest 2026-11-30 at $456
+- **PSA 7**: 1 sale, newest 2023-12-22 at $50
 
 ## 2002 Pokémon Skyridge Holo Politoed #H23/165
-`politoed-skyridge-holo-h23` · checked 2026-12-03 · Fanatics
+`politoed-skyridge-holo-h23` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,050
+- **PSA 9**: 3 sales, newest 2026-11-30 at $1,050
+- **PSA 4**: 1 sale, newest 2023-05-05 at $37
+- **BGS 9.5**: 1 sale, newest 2022-02-24 at $360
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $2,751
 
 ## 2002 Pokémon Skyridge Holo Poliwrath #H24/165
-`poliwrath-skyridge-holo-h24` · checked 2026-12-03 · Fanatics
+`poliwrath-skyridge-holo-h24` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $4,920
+- **PSA 10**: 5 sales, newest 2026-11-30 at $4,270
+- **PSA 9**: 1 sale, newest 2023-08-04 at $199
 
 ## 2002 Pokémon Skyridge Holo Raichu #H25/165
-`raichu-skyridge-holo-h25` · checked 2026-12-03 · Fanatics
+`raichu-skyridge-holo-h25` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $8,700
+- **PSA 10**: 3 sales, newest 2026-11-23 at $8,700
+- **PSA 8**: 1 sale, newest 2026-03-02 at $317
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $3,306
 
 ## 2002 Pokémon Skyridge Holo Raikou #H26/165
-`raikou-skyridge-holo-h26` · checked 2026-12-03 · Fanatics
+`raikou-skyridge-holo-h26` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 3 sales, newest 2026-11-30 at $7,320
+- **PSA 9**: 3 sales, newest 2024-02-16 at $305
+- **PSA 3**: 1 sale, newest 2023-02-03 at $44
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $990
+- **BGS 10**: 1 sale, newest 2022-02-24 at $2,190
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $3,791
 
 ## 2002 Pokémon Skyridge Holo Starmie #H28/165
-`starmie-skyridge-holo-h28` · checked 2026-12-03 · Fanatics
+`starmie-skyridge-holo-h28` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $4,080
-- **PSA 9**: 2 sales, newest 2026-11-30 at $720
+- **PSA 10**: 4 sales, newest 2026-11-23 at $4,080
+- **PSA 9**: 3 sales, newest 2026-11-30 at $720
+- **PSA 8**: 2 sales, newest 2024-02-02 at $116
+- **PSA 6**: 1 sale, newest 2024-01-19 at $57
+- **PSA 5**: 1 sale, newest 2023-04-28 at $53
 
 ## 2002 Pokémon Skyridge Holo Steelix #H29/165
-`steelix-skyridge-holo-h29` · checked 2026-12-03 · Fanatics
+`steelix-skyridge-holo-h29` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $4,200
+- **PSA 10**: 2 sales, newest 2026-11-23 at $4,200
+- **PSA 9**: 1 sale, newest 2023-07-21 at $174
+- **PSA 6**: 1 sale, newest 2024-05-03 at $112
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,808
 
 ## 2002 Pokémon Skyridge Holo Umbreon #H30/165
-`umbreon-skyridge-holo-h30` · checked 2026-12-04 · Fanatics, Heritage
+`umbreon-skyridge-holo-h30` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
-- **PSA 10**: 1 sale, newest 2022-06-11 at $3,240
-- **PSA 9**: 2 sales, newest 2026-11-30 at $9,300
+- **PSA 10**: 5 sales, newest 2026-11-30 at $97,601
+- **PSA 9**: 4 sales, newest 2026-11-30 at $9,300
+- **PSA 8**: 1 sale, newest 2026-11-23 at $1,280
+- **PSA 7**: 2 sales, newest 2026-11-16 at $1,098
 - **PSA 5**: 1 sale, newest 2026-11-30 at $2,250
+- **PSA 1**: 1 sale, newest 2025-03-14 at $458
+- **CGC 10**: 1 sale, newest 2026-11-30 at $14,877
 - **BGS 9.5**: 2 sales, newest 2026-11-23 at $8,400
+- **BGS 7.5**: 1 sale, newest 2026-11-09 at $2,684
+- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $41,480
 
 ## 2002 Pokémon Skyridge Holo Vaporeon #H31/165
-`vaporeon-skyridge-holo-h31` · checked 2026-12-03 · Fanatics
+`vaporeon-skyridge-holo-h31` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $1,170
-- **PSA 7**: 1 sale, newest 2026-11-30 at $870
+- **PSA 10**: 2 sales, newest 2026-11-30 at $15,860
+- **PSA 9**: 3 sales, newest 2026-06-08 at $2,442
+- **PSA 8**: 4 sales, newest 2026-11-30 at $1,170
+- **PSA 7**: 3 sales, newest 2026-11-30 at $870
+- **BGS 8**: 1 sale, newest 2026-04-27 at $610
 
 ## 2002 Pokémon Skyridge Holo Xatu #H32/165
-`xatu-skyridge-holo-h32` · checked 2026-12-03 · Fanatics
+`xatu-skyridge-holo-h32` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $2,880
-- **PSA 9**: 1 sale, newest 2026-11-30 at $564
+- **PSA 10**: 4 sales, newest 2026-11-30 at $2,880
+- **PSA 9**: 2 sales, newest 2026-11-30 at $564
+- **PSA 8**: 1 sale, newest 2026-06-08 at $256
+- **PSA 7**: 1 sale, newest 2023-02-24 at $61
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,342
 
 ## 2002 Pokémon Skyridge Reverse Holo Aerodactyl #1/144
 `aerodactyl-skyridge-reverse-holo-1` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
 
-- **PSA 10**: 11 sales, newest 2026-11-30 at $1,861
+- **PSA 10**: 12 sales, newest 2026-11-30 at $1,861
 - **PSA 9**: 6 sales, newest 2026-11-23 at $600
 - **PSA 8**: 3 sales, newest 2026-11-15 at $355
+- **PSA 5**: 1 sale, newest 2024-01-19 at $22
 - **CGC 10**: 2 sales, newest 2023-08-29 at $159
 - **CGC 9.5**: 1 sale, newest 2026-11-29 at $250
 - **BGS 8.5**: 1 sale, newest 2026-11-21 at $188
 - **Raw**: 3 sales, newest 2026-11-23 at $54
 
 ## 2002 Pokémon Skyridge Reverse Holo Apricorn Maker #121/144
-`apricorn-maker-skyridge-reverse-holo-121` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)
+`apricorn-maker-skyridge-reverse-holo-121` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Goldin
 
 - **PSA 10**: 5 sales, newest 2026-01-02 at $330
 - **PSA 9**: 9 sales, newest 2026-11-15 at $105
 - **PSA 8**: 1 sale, newest 2026-08-10 at $37
-- **PSA 7**: 1 sale, newest 2026-11-26 at $76
+- **PSA 7**: 2 sales, newest 2026-11-26 at $76
 - **CGC 10**: 2 sales, newest 2026-07-09 at $85
 - **CGC 9**: 2 sales, newest 2026-07-16 at $55
 - **CGC 8.5**: 4 sales, newest 2026-11-08 at $80
@@ -10366,157 +10549,181 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-10-10 at $119
 
 ## 2002 Pokémon Skyridge Reverse Holo Crobat #6/165
-`crobat-skyridge-reverse-holo-6` · checked 2026-12-03 · Fanatics
+`crobat-skyridge-reverse-holo-6` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-03-02 at $118
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $82
 
 ## 2002 Pokémon Skyridge Reverse Holo Crystal Golem #148/165
-`crystal-golem-skyridge-reverse-holo-148` · checked 2026-12-03 · Fanatics
+`crystal-golem-skyridge-reverse-holo-148` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 2 sales, newest 2026-03-02 at $519
 - **PSA 8**: 2 sales, newest 2026-12-01 at $619
 
 ## 2002 Pokémon Skyridge Reverse Holo Crystal Ho-Oh #149/165
-`crystal-ho-oh-skyridge-reverse-holo-149` · checked 2026-12-03 · Fanatics
+`crystal-ho-oh-skyridge-reverse-holo-149` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,290
+- **PSA 9**: 3 sales, newest 2026-11-30 at $1,290
+- **PSA 7**: 1 sale, newest 2026-11-16 at $317
+- **PSA 4**: 1 sale, newest 2023-01-27 at $97
 
 ## 2002 Pokémon Skyridge Reverse Holo Gengar #10/165
-`gengar-skyridge-reverse-holo-10` · checked 2026-12-03 · Fanatics
+`gengar-skyridge-reverse-holo-10` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $4,320
+- **PSA 10**: 2 sales, newest 2026-11-30 at $17,411
+- **PSA 9**: 2 sales, newest 2026-11-23 at $4,320
+- **PSA 8**: 1 sale, newest 2023-07-28 at $156
 
 ## 2002 Pokémon Skyridge Reverse Holo Golbat #60/165
-`golbat-skyridge-reverse-holo-60` · checked 2026-12-03 · Fanatics
+`golbat-skyridge-reverse-holo-60` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 1 sale, newest 2023-05-26 at $100
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $252
 
 ## 2002 Pokémon Skyridge Reverse Holo Growlithe #62/165
-`growlithe-skyridge-reverse-holo-62` · checked 2026-12-03 · Fanatics
+`growlithe-skyridge-reverse-holo-62` · checked 2026-12-04 · Fanatics
 
 - **CGC 4.5**: 1 sale, newest 2026-11-30 at $81
 
 ## 2002 Pokémon Skyridge Reverse Holo Gyarados #11/165
-`gyarados-skyridge-reverse-holo-11` · checked 2026-12-03 · Fanatics
+`gyarados-skyridge-reverse-holo-11` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $6,900
+- **PSA 10**: 2 sales, newest 2026-11-23 at $6,900
 
 ## 2002 Pokémon Skyridge Reverse Holo Haunter #63/165
-`haunter-skyridge-reverse-holo-63` · checked 2026-12-03 · Fanatics
+`haunter-skyridge-reverse-holo-63` · checked 2026-12-04 · Fanatics
 
 - **PSA 8**: 1 sale, newest 2026-11-30 at $528
 
 ## 2002 Pokémon Skyridge Reverse Holo Hyper Potion #127/165
-`hyper-potion-skyridge-reverse-holo-127` · checked 2026-12-03 · Fanatics
+`hyper-potion-skyridge-reverse-holo-127` · checked 2026-12-04 · Fanatics
 
 - **PSA 8**: 1 sale, newest 2026-11-25 at $81
 
 ## 2002 Pokémon Skyridge Reverse Holo Igglybuff #67/165
-`igglybuff-skyridge-reverse-holo-67` · checked 2026-12-03 · Fanatics
+`igglybuff-skyridge-reverse-holo-67` · checked 2026-12-04 · Fanatics
 
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $138
 
 ## 2002 Pokémon Skyridge Reverse Holo Jolteon #13/165
-`jolteon-skyridge-reverse-holo-13` · checked 2026-12-03 · Fanatics
+`jolteon-skyridge-reverse-holo-13` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $456
+- **PSA 9**: 2 sales, newest 2026-11-23 at $456
+- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $1,830
 
 ## 2002 Pokémon Skyridge Reverse Holo Kabutops #14/165
-`kabutops-skyridge-reverse-holo-14` · checked 2026-12-03 · Fanatics
+`kabutops-skyridge-reverse-holo-14` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 10**: 2 sales, newest 2026-06-01 at $1,244
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $98
 
 ## 2002 Pokémon Skyridge Reverse Holo Kadabra #69/165
-`kadabra-skyridge-reverse-holo-69` · checked 2026-12-03 · Fanatics
+`kadabra-skyridge-reverse-holo-69` · checked 2026-12-04 · Fanatics
 
 - **CGC 9**: 1 sale, newest 2026-11-23 at $234
 
 ## 2002 Pokémon Skyridge Reverse Holo Magikarp #75/165
-`magikarp-skyridge-reverse-holo-75` · checked 2026-12-03 · Fanatics
+`magikarp-skyridge-reverse-holo-75` · checked 2026-12-04 · Fanatics, Goldin
 
 - **CGC 10**: 1 sale, newest 2026-11-23 at $1,350
+- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $2,303
 
 ## 2002 Pokémon Skyridge Reverse Holo Murkrow #79/165
-`murkrow-skyridge-reverse-holo-79` · checked 2026-12-03 · Fanatics
+`murkrow-skyridge-reverse-holo-79` · checked 2026-12-04 · Fanatics
 
 - **BGS 9**: 1 sale, newest 2026-11-26 at $250
 
 ## 2002 Pokémon Skyridge Reverse Holo Natu #80/165
-`natu-skyridge-reverse-holo-80` · checked 2026-12-03 · Fanatics
+`natu-skyridge-reverse-holo-80` · checked 2026-12-04 · Fanatics, Goldin
 
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $50
+- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $702
 
 ## 2002 Pokémon Skyridge Reverse Holo Omastar #23/165
-`omastar-skyridge-reverse-holo-23` · checked 2026-12-03 · Fanatics
+`omastar-skyridge-reverse-holo-23` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-03-02 at $69
 - **CGC Authentic**: 1 sale, newest 2026-11-30 at $79
 
 ## 2002 Pokémon Skyridge Reverse Holo Oracle #138/165
-`oracle-skyridge-reverse-holo-138` · checked 2026-12-03 · Fanatics
+`oracle-skyridge-reverse-holo-138` · checked 2026-12-04 · Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $1,350
 
 ## 2002 Pokémon Skyridge Reverse Holo Piloswine #24/165
-`piloswine-skyridge-reverse-holo-24` · checked 2026-12-03 · Fanatics
+`piloswine-skyridge-reverse-holo-24` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $1,230
+- **PSA 8**: 1 sale, newest 2026-03-02 at $62
 
 ## 2002 Pokémon Skyridge Reverse Holo Politoed #25/165
-`politoed-skyridge-reverse-holo-25` · checked 2026-12-03 · Fanatics
+`politoed-skyridge-reverse-holo-25` · checked 2026-12-04 · Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $3,120
+- **PSA 10**: 2 sales, newest 2026-11-30 at $3,120
 
 ## 2002 Pokémon Skyridge Reverse Holo Raikou #28/165
-`raikou-skyridge-reverse-holo-28` · checked 2026-12-03 · Fanatics
+`raikou-skyridge-reverse-holo-28` · checked 2026-12-04 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $3,720
+- **PSA 9**: 1 sale, newest 2026-04-06 at $348
 
 ## 2002 Pokémon Skyridge Reverse Holo Staryu #103/165
-`staryu-skyridge-reverse-holo-103` · checked 2026-12-03 · Fanatics
+`staryu-skyridge-reverse-holo-103` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2023-05-12 at $17
 - **CGC 9**: 1 sale, newest 2026-11-30 at $150
 
 ## 2002 Pokémon Skyridge Reverse Holo Sunkern #106/165
-`sunkern-skyridge-reverse-holo-106` · checked 2026-12-03 · Fanatics
+`sunkern-skyridge-reverse-holo-106` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 9**: 1 sale, newest 2026-07-06 at $107
 - **CGC 9**: 1 sale, newest 2026-11-30 at $118
 
 ## 2002 Pokémon Skyridge Reverse Holo Umbreon #32/165
-`umbreon-skyridge-reverse-holo-32` · checked 2026-12-03 · Fanatics
+`umbreon-skyridge-reverse-holo-32` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 8**: 1 sale, newest 2026-03-02 at $610
 - **CGC 7**: 1 sale, newest 2026-11-23 at $660
 
 ## 2002 Pokémon Skyridge Reverse Holo Zubat #118/165
-`zubat-skyridge-reverse-holo-118` · checked 2026-12-03 · Fanatics
+`zubat-skyridge-reverse-holo-118` · checked 2026-12-04 · Fanatics, Goldin
 
+- **PSA 5**: 1 sale, newest 2023-04-21 at $8
 - **CGC 5**: 1 sale, newest 2026-11-27 at $85
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Holo
-`charizard-skyridge-crystal-holo-146` · checked 2026-12-03 · eBay (3-year), Fanatics
+`charizard-skyridge-crystal-holo-146` · checked 2026-12-04 · eBay (3-year), Fanatics, Goldin
 
-- **PSA 10**: 1 sale, newest 2026-07-29 at $48,811
-- **PSA 9**: 8 sales, newest 2026-11-22 at $28,100
+- **PSA 10**: 13 sales, newest 2026-10-26 at $195,200
+- **PSA 9**: 15 sales, newest 2026-11-22 at $28,100
 - **PSA 8**: 2 sales, newest 2026-08-18 at $21,000
 - **PSA 6**: 1 sale, newest 2026-10-16 at $16,500
 - **PSA 5**: 1 sale, newest 2026-11-15 at $7,200
-- **PSA 4**: 3 sales, newest 2026-11-29 at $7,952
+- **PSA 4**: 4 sales, newest 2026-11-29 at $7,952
 - **PSA 3**: 3 sales, newest 2026-10-10 at $8,999
-- **PSA 2**: 3 sales, newest 2026-09-10 at $6,300
+- **PSA 2**: 4 sales, newest 2026-09-10 at $6,300
 - **PSA 1**: 10 sales, newest 2026-11-26 at $4,200
+- **BGS 9.5**: 3 sales, newest 2026-08-10 at $34,771
+- **BGS 9**: 1 sale, newest 2026-05-25 at $18,686
 - **BGS 8.5**: 1 sale, newest 2026-11-23 at $13,200
+- **BGS 6.5**: 1 sale, newest 2023-06-08 at $2,160
+- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $79,300
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Reverse Holo
-`charizard-skyridge-crystal-reverse-holo-146` · checked 2026-12-03 · eBay (3-year), Fanatics
+`charizard-skyridge-crystal-reverse-holo-146` · checked 2026-12-04 · eBay (3-year), Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-09-20 at $30,000
+- **PSA 10**: 6 sales, newest 2026-09-20 at $30,000
 - **PSA 9**: 3 sales, newest 2026-11-23 at $6,000
 - **PSA 8**: 3 sales, newest 2026-07-27 at $4,500
-- **PSA 7**: 1 sale, newest 2026-11-21 at $3,750
-- **PSA 6**: 3 sales, newest 2026-10-05 at $3,600
+- **PSA 7**: 2 sales, newest 2026-11-21 at $3,750
+- **PSA 6**: 4 sales, newest 2026-10-05 at $3,600
 - **PSA 3**: 1 sale, newest 2026-08-04 at $1,950
-- **PSA 1**: 1 sale, newest 2026-11-01 at $1,776
+- **PSA 1**: 2 sales, newest 2026-11-01 at $1,776
 - **CGC 9**: 1 sale, newest 2026-11-26 at $9,000
+- **BGS 9**: 2 sales, newest 2026-11-09 at $7,076
 - **BGS 8**: 1 sale, newest 2026-11-23 at $2,760
 - **CGC 2.5**: 1 sale, newest 2026-11-30 at $840
+- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $16,226
 - **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
 
 ## 2004 Pokémon EX Team Rocket Returns Torchic Gold Star #108

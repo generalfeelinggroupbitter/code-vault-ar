@@ -51,10 +51,22 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-11-09",
+   "g": "BGS 9",
+   "usd": 7076.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-11-01",
    "g": "PSA 1",
    "usd": 1776,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 7",
+   "usd": 4026.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-10-25",
@@ -87,6 +99,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-08-10",
+   "g": "CGC Pristine 10",
+   "usd": 16226.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-08-04",
    "g": "PSA 3",
    "usd": 1950,
@@ -111,6 +129,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-06-29",
+   "g": "BGS 9",
+   "usd": 6405.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-06-25",
    "g": "PSA 8",
    "usd": 4200,
@@ -127,20 +151,58 @@
    "g": "PSA 10",
    "usd": 12000,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 10",
+   "usd": 11691.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-10-19",
+   "g": "PSA 10",
+   "usd": 7442.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-05-04",
+   "g": "PSA 10",
+   "usd": 6101.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-20",
+   "g": "PSA 1",
+   "usd": 149.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-09-07",
+   "g": "PSA 6",
+   "usd": 1020.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-03-09",
+   "g": "PSA 10",
+   "usd": 3600.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "note": "Reverse-holo version; the holo Crystal Charizard is a different, pricier card.",
  "sources": [
   "eBay (3-year)",
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "why": "grail",
  "lang": "en",
  "searched": [
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "story": [
   [
