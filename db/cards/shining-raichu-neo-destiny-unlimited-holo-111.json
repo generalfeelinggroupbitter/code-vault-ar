@@ -125,5 +125,47 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Shining_Pokémon_(TCG)",
   "why": "Shining Pokémon have a reflective foil treatment on the Pokémon itself."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   293
+  ],
+  [
+   "PSA 9",
+   889
+  ],
+  [
+   "PSA 8",
+   874
+  ],
+  [
+   "PSA 7",
+   687
+  ],
+  [
+   "PSA 6",
+   609
+  ],
+  [
+   "PSA 5",
+   477
+  ],
+  [
+   "PSA 4",
+   297
+  ],
+  [
+   "PSA 3",
+   179
+  ],
+  [
+   "PSA 2",
+   124
+  ],
+  [
+   "PSA 1",
+   204
+  ]
+ ]
 }
