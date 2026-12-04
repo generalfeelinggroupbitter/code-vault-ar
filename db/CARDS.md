@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1311 cards, 21786 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1311 cards, 21865 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8776,12 +8776,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Clair's Blastoise #46 Holo
 `clair-s-blastoise-japanese-vs-series-1st-edition-holo-46` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $1,281
+- **PSA 10**: 11 sales, newest 2026-11-15 at $1,150
+- **PSA 9**: 8 sales, newest 2026-10-21 at $660
+- **PSA 8**: 5 sales, newest 2026-10-09 at $230
+- **PSA 5**: 1 sale, newest 2026-10-01 at $90
+- **PSA 2**: 1 sale, newest 2026-07-26 at $61
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Falkner's Skarmory #7 Holo
 `falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2025-12-11 at $300
+- **PSA 10**: 20 sales, newest 2026-10-17 at $1,750
+- **PSA 9**: 10 sales, newest 2026-10-21 at $341
+- **PSA 8**: 2 sales, newest 2026-08-01 at $200
+- **PSA 7**: 1 sale, newest 2026-03-01 at $94
+- **PSA 6**: 1 sale, newest 2026-02-24 at $70
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Jasmine's Steelix #32 Holo
 `jasmine-s-steelix-japanese-vs-series-1st-edition-holo-32` · checked 2026-12-05 · -
@@ -8849,8 +8857,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese VS Series 1st Edition Pryce's Sneasel #43 Holo
 `pryce-s-sneasel-japanese-vs-series-1st-edition-holo-43` · checked 2026-12-05 · -
 
-- **PSA 10**: 3 sales, newest 2026-03-21 at $590
-- **PSA 8**: 1 sale, newest 2026-11-30 at $162
+- **PSA 10**: 19 sales, newest 2026-11-28 at $1,150
+- **PSA 9**: 4 sales, newest 2026-11-27 at $300
+- **PSA 8**: 4 sales, newest 2026-11-30 at $162
 - **PSA 7**: 1 sale, newest 2026-12-01 at $220
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Entei #95 Holo
