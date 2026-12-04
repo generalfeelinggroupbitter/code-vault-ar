@@ -30,6 +30,12 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-29",
+   "g": "CGC Pristine 10",
+   "usd": 6900,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-11-14",
    "g": "PSA 10",
    "usd": 9900.0,
@@ -91,10 +97,11 @@
   "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

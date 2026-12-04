@@ -28,6 +28,24 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-27",
+   "g": "PSA 9",
+   "usd": 1000,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 8",
+   "usd": 565,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 9",
+   "usd": 1525,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
    "d": "2026-11-06",
    "g": "PSA 10",
    "usd": 3875.0,
@@ -70,10 +88,22 @@
    "v": "Heritage (auction, lot 37060)"
   },
   {
+   "d": "2026-09-11",
+   "g": "PSA 9",
+   "usd": 941,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-09-10",
    "g": "PSA 10",
    "usd": 2492.0,
    "v": "eBay (auction, 7 bids)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 8",
+   "usd": 550,
+   "v": "Alt sold feed (buy now)"
   },
   {
    "d": "2026-08-22",
@@ -114,10 +144,11 @@
   "Heritage"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

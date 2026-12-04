@@ -29,10 +29,34 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-27",
+   "g": "CGC 4",
+   "usd": 400,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
    "d": "2026-11-04",
    "g": "PSA 10",
    "usd": 10000.0,
    "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 7",
+   "usd": 1150,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "BGS 3",
+   "usd": 345,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 8",
+   "usd": 946,
+   "v": "Alt sold feed (best offer accepted)"
   },
   {
    "d": "2026-09-10",
@@ -72,10 +96,11 @@
   "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

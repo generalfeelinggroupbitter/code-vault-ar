@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18412 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18471 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7482,33 +7482,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `houndoom-japanese-the-town-on-no-map-1st-edition-19` · checked 2026-12-04 · Fanatics Collect
 
 - **PSA 9**: 1 sale, newest 2026-11-09 at $91
+- **CGC 8.5**: 1 sale, newest 2026-11-26 at $55
 
 ## 2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo (Unlimited)
 `houndoom-japanese-the-town-on-no-map-holo-71` · checked 2026-12-04 · eBay (3-year)
 
 - **PSA 10**: 5 sales, newest 2026-07-30 at $5,600
 - **PSA 9**: 2 sales, newest 2026-05-24 at $1,800
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $800
 
 ## 2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo 1st Edition
 `houndoom-japanese-the-town-on-no-map-1st-edition-holo-71` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 34 sales, newest 2026-11-23 at $3,960
-- **PSA 9**: 5 sales, newest 2026-10-18 at $1,659
-- **PSA 8**: 1 sale, newest 2026-11-21 at $1,050
+- **PSA 10**: 35 sales, newest 2026-11-26 at $4,920
+- **PSA 9**: 6 sales, newest 2026-11-29 at $1,100
+- **PSA 8**: 2 sales, newest 2026-11-25 at $760
+- **PSA 7**: 1 sale, newest 2026-11-29 at $880
+- **PSA 6**: 1 sale, newest 2026-11-29 at $800
+- **PSA 5**: 1 sale, newest 2026-10-26 at $450
 - **CGC 8.5**: 1 sale, newest 2022-05-10 at $104
 - **BGS 9.5**: 1 sale, newest 2026-03-30 at $1,600
 
 ## 2001 Pokémon Japanese The Town on No Map Hypno #042 Holo (Unlimited)
 `hypno-japanese-the-town-on-no-map-holo-42` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $1,775
+- **PSA 10**: 3 sales, newest 2026-11-01 at $1,775
+- **PSA 9**: 3 sales, newest 2026-11-29 at $520
+- **PSA 8**: 1 sale, newest 2026-11-23 at $165
 
 ## 2001 Pokémon Japanese The Town on No Map Hypno #042 Holo 1st Edition
 `hypno-japanese-the-town-on-no-map-1st-edition-holo-42` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $900
+- **PSA 10**: 7 sales, newest 2026-12-01 at $838
+- **PSA 9**: 2 sales, newest 2026-11-19 at $350
 - **CGC 9**: 1 sale, newest 2022-05-10 at $204
 - **CGC 8.5**: 1 sale, newest 2026-11-02 at $186
+- **BGS 8.5**: 1 sale, newest 2026-12-02 at $161
 - **CGC 6.5**: 2 sales, newest 2026-11-09 at $82
 - **CGC 7.5**: 1 sale, newest 2026-11-02 at $89
 
@@ -7522,6 +7531,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `jumpluff-japanese-the-town-on-no-map-1st-edition-holo-13` · checked 2026-12-04 · Fanatics Collect
 
 - **CGC 9.5**: 1 sale, newest 2026-11-16 at $89
+- **CGC 6**: 2 sales, newest 2026-11-08 at $26
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $31
 
 ## 2001 Pokémon Japanese The Town on No Map Magneton #074 Holo 1st Edition
 `magneton-japanese-the-town-on-no-map-1st-edition-holo-74` · checked 2026-12-04 · Fanatics Collect
@@ -9232,26 +9243,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gyarados-japanese-mysterious-mountains-holo-28` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
 - **PSA 10**: 5 sales, newest 2026-11-04 at $10,000
-- **PSA 8**: 1 sale, newest 2026-11-30 at $1,140
+- **PSA 8**: 2 sales, newest 2026-11-30 at $1,140
+- **PSA 7**: 1 sale, newest 2026-10-10 at $1,150
 - **BGS 10**: 1 sale, newest 2025-08-31 at $2,750
+- **BGS 3**: 1 sale, newest 2026-10-07 at $345
+- **CGC 4**: 1 sale, newest 2026-11-27 at $400
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gyarados #028 Holo 1st Edition
 `gyarados-japanese-mysterious-mountains-1st-edition-holo-28` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 18 sales, newest 2026-11-16 at $5,280
+- **PSA 10**: 19 sales, newest 2026-12-02 at $7,300
 - **PSA 9**: 4 sales, newest 2026-11-24 at $2,176
+- **PSA 8**: 2 sales, newest 2026-11-29 at $1,140
+- **PSA 4**: 2 sales, newest 2026-11-26 at $532
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $870
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo (Unlimited)
 `houndoom-japanese-mysterious-mountains-holo-70` · checked 2026-12-04 · eBay (3-year)
 
 - **PSA 10**: 5 sales, newest 2026-10-05 at $6,000
+- **PSA 9**: 1 sale, newest 2026-11-15 at $1,300
+- **PSA 8**: 1 sale, newest 2026-09-15 at $540
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $750
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo 1st Edition
 `houndoom-japanese-mysterious-mountains-1st-edition-holo-70` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
 
 - **PSA 10**: 13 sales, newest 2026-11-06 at $3,875
-- **PSA 9**: 1 sale, newest 2026-11-30 at $870
+- **PSA 9**: 4 sales, newest 2026-11-30 at $870
+- **PSA 8**: 2 sales, newest 2026-11-27 at $565
 
 ## 2002 Pokémon Japanese Mysterious Mountains Machamp #053 Holo (Unlimited)
 `machamp-japanese-mysterious-mountains-holo-53` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -9392,6 +9412,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 21 sales, newest 2026-10-08 at $10,000
 - **PSA 9**: 7 sales, newest 2026-10-26 at $2,760
 - **PSA 8**: 2 sales, newest 2026-11-20 at $2,150
+- **PSA 5**: 1 sale, newest 2026-10-31 at $1,125
 - **CGC 9.5**: 1 sale, newest 2026-10-07 at $5,200
 - **BGS 9**: 1 sale, newest 2026-08-30 at $1,692
 
@@ -9452,9 +9473,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Split Earth Kabutops #058 Holo 1st Edition
 `kabutops-japanese-split-earth-1st-edition-holo-58` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-08-10 at $409
-- **PSA 9**: 1 sale, newest 2026-11-30 at $210
+- **PSA 10**: 4 sales, newest 2026-11-21 at $760
+- **PSA 9**: 3 sales, newest 2026-12-02 at $315
+- **PSA 8**: 1 sale, newest 2026-09-07 at $115
 - **CGC 6**: 1 sale, newest 2026-11-09 at $79
+- **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $1,000
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #090 Holo (Crystal type) (Unlimited)
 `kabutops-japanese-split-earth-holo-90` · checked 2026-12-04 · eBay (3-year)
@@ -9661,8 +9684,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #042 Holo 1st Edition
 `kingdra-japanese-wind-from-the-sea-1st-edition-holo-42` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 13 sales, newest 2026-10-18 at $1,700
-- **PSA 9**: 1 sale, newest 2026-11-30 at $264
+- **PSA 10**: 17 sales, newest 2026-11-15 at $961
+- **PSA 9**: 4 sales, newest 2026-12-02 at $231
+- **BGS 7**: 1 sale, newest 2026-11-20 at $95
 
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #089 Holo (Crystal type) (Unlimited)
 `kingdra-japanese-wind-from-the-sea-holo-89` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -9671,11 +9695,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-08-06 at $1,900
 - **PSA 7**: 1 sale, newest 2026-08-12 at $900
 - **CGC 10**: 1 sale, newest 2026-11-30 at $6,900
+- **CGC Pristine 10**: 1 sale, newest 2026-11-29 at $6,900
 
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #089 Holo (Crystal type) 1st Edition
 `kingdra-japanese-wind-from-the-sea-1st-edition-holo-89` · checked 2026-12-04 · Goldin, eBay (3-year)
 
-- **PSA 10**: 19 sales, newest 2026-10-12 at $7,808
+- **PSA 10**: 20 sales, newest 2026-10-12 at $7,808
 - **PSA 9**: 3 sales, newest 2026-11-04 at $2,550
 
 ## 2002 Pokémon Japanese Wind from the Sea Lanturn #045 Holo (Unlimited)

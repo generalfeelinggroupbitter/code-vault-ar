@@ -26,6 +26,24 @@
    "g": "CGC 9.5",
    "usd": 88.8,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 6.5",
+   "usd": 31,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 6",
+   "usd": 26,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 6",
+   "usd": 28,
+   "v": "Alt sold feed (auction)"
   }
  ],
  "noSales": [],
@@ -34,10 +52,11 @@
   "Fanatics Collect"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

@@ -43,6 +43,12 @@
   {
    "d": "2026-09-23",
    "g": "PSA 10",
+   "usd": 6500,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
    "usd": 5999.99,
    "v": "eBay (buy now, 2 sold)"
   },
@@ -162,10 +168,11 @@
   "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

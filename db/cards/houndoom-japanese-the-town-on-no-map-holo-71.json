@@ -24,6 +24,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-29",
+   "g": "CGC 7.5",
+   "usd": 800,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
    "d": "2026-07-30",
    "g": "PSA 10",
    "usd": 5600.0,
@@ -72,10 +78,11 @@
   "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
