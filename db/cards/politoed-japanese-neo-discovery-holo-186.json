@@ -1,0 +1,68 @@
+{
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-04",
+ "id": "politoed-japanese-neo-discovery-holo-186",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Politoed #186 Holo",
+ "match": [
+  "POLITOED",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 930,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 8",
+   "usd": 100,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 10",
+   "usd": 610,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-27",
+   "g": "PSA 10",
+   "usd": 615,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "PSA 9",
+   "usd": 168.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-24",
+   "g": "PSA 9",
+   "usd": 122.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-24",
+   "g": "CGC 9.5",
+   "usd": 84.5,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

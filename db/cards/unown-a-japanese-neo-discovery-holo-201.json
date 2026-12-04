@@ -1,0 +1,86 @@
+{
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "PREMIUM FILE",
+  "REVERSE",
+  "1ST EDITION"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "id": "unown-a-japanese-neo-discovery-holo-201",
+ "name": "2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Unown A #201 Holo",
+ "match": [
+  "UNOWN A",
+  "JAPANESE",
+  "NEO 2"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "CGC 8.5",
+   "usd": 52.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 9.5",
+   "usd": 99.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 9",
+   "usd": 59.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "CGC 10",
+   "usd": 400,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-12",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 10",
+   "usd": 271,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "CGC 10",
+   "usd": 299.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-19",
+   "g": "PSA 10",
+   "usd": 77,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-02",
+   "g": "PSA 9",
+   "usd": 54,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-04-28",
+   "g": "PSA 10",
+   "usd": 85.68,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-04"
+}

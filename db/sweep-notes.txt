@@ -1,4 +1,4 @@
-Sweep notes (updated 2026-12-04 ~22:00 SGT)
+Sweep notes (updated 2026-12-04 ~22:08 SGT)
 - Japanese Neo 1 (Gold, Silver, to a New World): DONE, marked sets-done (17 cards). Fanatics/Heritage/Goldin/Alt/eBay all swept.
 - Japanese Neo 2 (Crossing the Ruins): IN PROGRESS, NOT marked done. Card ids are <name>-japanese-neo-discovery-holo-<no>.
   Cards saved (10): espeon 196, umbreon 197, kabutops 141, tyranitar 248, scizor 212, yanma 193, houndour 228, magnemite 81, hitmontop 237, smeargle 235.
@@ -6,6 +6,7 @@ Sweep notes (updated 2026-12-04 ~22:00 SGT)
   Alt per card done for the 9 above except smeargle (no Alt rows read). Fanatics per card done for all except smeargle (search box at sales-history.fanaticscollect.com, query "japanese neo 2 <name>"; saved only Holo rows of $50 or more, excluded Premium File and Promo).
   Heritage: set search shows only group lots and Premium Files, nothing saved. Goldin: set search shows only group lots; per card espeon only (PSA 9 $48 Oct 2023, not saved).
   Cards NOT yet created (seen in eBay/Alt rows): Politoed #186, Unown A #201, Butterfree #12, Poliwrath, Houndoom #229, Forretress #205?, Beedrill #15, Dark Raichu #26 (PSA label says NEO 2, unsure of set), Slowking, Sneasel etc. Search eBay "japanese neo 2 <name> psa" per card; include Unown A and Politoed (CGC 10 $300-$400 rows seen).
+  3rd shift 22:08: created politoed 186 (eBay page 1 only, offset 50 not read) and unown-a 201 (eBay page 1 only), both searched eBay only; need Alt/Fanatics/Goldin/Heritage per card. eBay emoji (water drop, spiral) in a title = swirl copy, excluded. Umbreon PSA 7 $424.99 (9 Sep 2026) left out as an outlier. Date text from eBay rows loses its comma ("May 302026" = May 30 2026). Next: Butterfree 12, Houndoom 229, Forretress, Beedrill 15, Poliwrath, Slowking, Sneasel, then Neo 3.
   Left out on purpose: swirl copies, AUTO/signed, Premium File 2 and "Promo" rows, group lots.
 - Alt tip: typing the query into the search box (id universal-search-autocomplete) works; the ?query= URL on first load does not. Click page buttons "1" then "2" to read both pages.
 - Sets after Neo 2: Neo 3 (Awakening Legends).
