@@ -19,6 +19,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 900.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "CGC 8.5",
+   "usd": 228.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-01",
    "g": "PSA 10",
    "usd": 6422,
@@ -299,7 +311,8 @@
   "eBay",
   "Goldin",
   "Heritage",
-  "Fanatics"
+  "Fanatics",
+  "Alt"
  ],
  "note": "eBay Seller Hub 3-yr research, single-sale rows only. Left out: signed (Dr Sameji) copy, a $45 PSA 10 row (glitch price), rows with unclear grader/version. The 1 Nov 2026 $6,422 PSA 10 (34-bid auction) is a big jump over the $2,325 of Oct 2025; kept as sold, verify on Alt/Goldin.",
  "asOf": "2026-12-04"
