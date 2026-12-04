@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18085 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18168 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4999,13 +4999,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2024-04-11 at $160
 
 ## 1999 Pokémon Fossil Unlimited Articuno #2/62 Holo
-`articuno-fossil-unlimited-holo-2` · checked 2026-12-03 · Alt, Fanatics
+`articuno-fossil-unlimited-holo-2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)
+> ⚠️ PSA 6 sale of $203 on 2026-02-04 is far from the usual $35 (left out of the price)
 
-- **PSA 9**: 1 sale, newest 2026-11-21 at $315
-- **PSA 8**: 1 sale, newest 2026-11-30 at $106
-- **PSA 7**: 1 sale, newest 2026-12-01 at $75
-- **PSA 5**: 1 sale, newest 2026-11-16 at $59
-- **PSA 4**: 2 sales, newest 2026-11-11 at $28
+- **PSA 10**: 2 sales, newest 2026-09-23 at $4,500
+- **PSA 9**: 12 sales, newest 2026-11-21 at $315
+- **PSA 8**: 21 sales, newest 2026-11-30 at $106
+- **PSA 7**: 24 sales, newest 2026-12-01 at $75
+- **PSA 6**: 9 sales, newest 2026-07-19 at $44
+- **PSA 5**: 10 sales, newest 2026-11-16 at $59
+- **PSA 4**: 6 sales, newest 2026-11-11 at $28
+- **PSA 3**: 1 sale, newest 2026-02-14 at $29
+- **PSA 2**: 2 sales, newest 2026-06-24 at $40
+- **PSA 1**: 2 sales, newest 2026-06-04 at $70
 
 ## 1999 Pokémon Fossil Unlimited Dragonite #4/62 Holo
 `dragonite-fossil-unlimited-holo-4` · checked 2026-12-03 · Alt, Fanatics
