@@ -29,6 +29,12 @@
    "v": "eBay (auction, 25 bids)"
   },
   {
+   "d": "2026-11-19",
+   "g": "PSA 9",
+   "usd": 3448.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-17",
    "g": "PSA 10",
    "usd": 16100.0,
@@ -47,6 +53,12 @@
    "v": "eBay (auction, 22 bids)"
   },
   {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 15812.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-08",
    "g": "PSA 8",
    "usd": 2201.0,
@@ -55,8 +67,20 @@
   {
    "d": "2026-11-05",
    "g": "PSA 9",
+   "usd": 3480.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
    "usd": 3751.0,
    "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 16800.0,
+   "v": "Alt (auction)"
   },
   {
    "d": "2026-10-28",
@@ -522,17 +546,19 @@
   }
  ],
  "noSales": [],
- "note": "Japanese Split Earth (e-Card), card 072/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "note": "Japanese Split Earth (e-Card), card 072/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 12 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
  "sources": [
   "Fanatics Collect",
   "Goldin",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "Alt"
  ],
  "searched": [
   "eBay",
   "Goldin",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "asOf": "2026-12-04",
  "why": "set",

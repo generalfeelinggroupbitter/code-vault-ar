@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1161 cards, 17947 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1161 cards, 17956 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -9445,21 +9445,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-01 at $2,650
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #072 Holo (Unlimited)
-`umbreon-japanese-split-earth-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
+`umbreon-japanese-split-earth-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Alt
 
-- **PSA 10**: 13 sales, newest 2026-10-26 at $17,400
-- **PSA 9**: 9 sales, newest 2026-11-30 at $3,600
+- **PSA 10**: 16 sales, newest 2026-11-26 at $13,860
+- **PSA 9**: 10 sales, newest 2026-11-30 at $3,600
 - **PSA 8**: 1 sale, newest 2026-09-16 at $2,400
 - **PSA 7**: 3 sales, newest 2026-11-23 at $2,000
 - **CGC 9.5**: 1 sale, newest 2026-01-15 at $2,900
 - **CGC 5.5**: 1 sale, newest 2026-11-16 at $930
-- **TAG 10**: 1 sale, newest 2026-10-26 at $19,764
+- **TAG 10**: 2 sales, newest 2026-12-03 at $12,600
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #072 Holo 1st Edition
-`umbreon-japanese-split-earth-1st-edition-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
+`umbreon-japanese-split-earth-1st-edition-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Alt
 
-- **PSA 10**: 33 sales, newest 2026-11-29 at $14,100
-- **PSA 9**: 30 sales, newest 2026-11-17 at $5,249
+- **PSA 10**: 35 sales, newest 2026-11-29 at $14,100
+- **PSA 9**: 32 sales, newest 2026-11-19 at $3,448
 - **PSA 8**: 6 sales, newest 2026-11-08 at $2,201
 - **PSA 7**: 2 sales, newest 2026-10-19 at $1,890
 - **PSA 6**: 3 sales, newest 2026-10-26 at $1,260
