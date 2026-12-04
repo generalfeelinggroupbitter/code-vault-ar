@@ -214,8 +214,10 @@
    "set": "Japanese Crossing the Ruins (Neo 2)",
    "year": 2000,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-04",
+   "cards": 19
   },
   {
    "set": "Japanese Awakening Legends (Neo 3)",
