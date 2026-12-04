@@ -19,6 +19,7 @@
  "certs": {},
  "searched": [
   "Alt",
+  "Fanatics",
   "eBay"
  ],
  "sales": [
@@ -51,6 +52,12 @@
    "g": "PSA 9",
    "usd": 81.0,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 10",
+   "usd": 110.4,
+   "v": "Fanatics (auction, incl. premium)"
   },
   {
    "d": "2026-10-18",
@@ -89,10 +96,34 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-07-20",
+   "g": "CGC 9",
+   "usd": 64.8,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
    "d": "2026-06-21",
    "g": "PSA 10",
    "usd": 650.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 9",
+   "usd": 100.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-06-09",
+   "g": "PSA 9",
+   "usd": 67.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-06-08",
+   "g": "PSA 9",
+   "usd": 91.2,
+   "v": "Fanatics (auction, incl. premium)"
   },
   {
    "d": "2026-06-03",
@@ -107,10 +138,34 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-02-07",
+   "g": "PSA 10",
+   "usd": 245.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-01-20",
    "g": "PSA 10",
    "usd": 300.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-02",
+   "g": "CGC 9.5",
+   "usd": 62.4,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
+   "d": "2025-04-21",
+   "g": "PSA 10",
+   "usd": 132.0,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
+   "d": "2025-04-21",
+   "g": "PSA 10",
+   "usd": 126.0,
+   "v": "Fanatics (auction, incl. premium)"
   }
  ],
  "note": "Japanese Neo 2 (Crossing the Ruins / Neo Discovery JP). eBay Seller Hub 3-yr, single-sale rows; swirl, signed and unclear-title rows left out.",

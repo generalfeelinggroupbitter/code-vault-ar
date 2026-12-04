@@ -19,6 +19,7 @@
  "certs": {},
  "searched": [
   "Alt",
+  "Fanatics",
   "eBay"
  ],
  "sales": [
@@ -113,16 +114,46 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 630.0,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
    "d": "2026-08-08",
    "g": "PSA 10",
    "usd": 575.0,
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-08-03",
+   "g": "CGC 10",
+   "usd": 186.0,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "CGC 9",
+   "usd": 67.2,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
    "d": "2026-08-01",
    "g": "PSA 9",
    "usd": 110.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "CGC 10",
+   "usd": 168.0,
+   "v": "Fanatics (auction, incl. premium)"
   },
   {
    "d": "2026-07-24",
@@ -159,6 +190,18 @@
    "g": "CGC 10",
    "usd": 349.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "CGC 9",
+   "usd": 74.4,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 9",
+   "usd": 110.4,
+   "v": "Fanatics (auction, incl. premium)"
   },
   {
    "d": "2026-05-06",
@@ -203,6 +246,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-01-19",
+   "g": "PSA 8",
+   "usd": 60.0,
+   "v": "Fanatics (auction, incl. premium)"
+  },
+  {
    "d": "2026-01-09",
    "g": "PSA 9",
    "usd": 66.0,
@@ -213,6 +262,18 @@
    "g": "PSA 9",
    "usd": 66.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-02",
+   "g": "CGC 8.5",
+   "usd": 95.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2025-12-01",
+   "g": "PSA 8",
+   "usd": 60.0,
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2025-09-28",
@@ -231,6 +292,12 @@
    "g": "PSA 8",
    "usd": 50.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-01",
+   "g": "CGC 9.5",
+   "usd": 59.0,
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2024-02-27",
