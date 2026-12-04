@@ -19,7 +19,8 @@
  "certs": {},
  "searched": [
   "Fanatics",
-  "eBay"
+  "eBay",
+  "Goldin"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -54,6 +55,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-08-24",
+   "g": "PSA 6",
+   "usd": 1148,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-07-25",
    "g": "PSA 9",
    "usd": 3100,
@@ -66,10 +73,34 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-05-18",
+   "g": "PSA 6",
+   "usd": 1129,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-05-16",
    "g": "PSA 9",
    "usd": 4260,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-21",
+   "g": "PSA 7",
+   "usd": 287,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-09-08",
+   "g": "PSA 7",
+   "usd": 300,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-09-07",
+   "g": "PSA 8",
+   "usd": 570,
+   "v": "Goldin (auction)"
   }
  ]
 }

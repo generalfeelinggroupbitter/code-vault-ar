@@ -20,7 +20,8 @@
  "searched": [
   "Alt",
   "Fanatics",
-  "eBay"
+  "eBay",
+  "Goldin"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -179,6 +180,18 @@
    "g": "PSA 10",
    "usd": 399.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-09-07",
+   "g": "PSA 10",
+   "usd": 144,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-08-18",
+   "g": "PSA 10",
+   "usd": 156,
+   "v": "Goldin (auction)"
   }
  ]
 }
