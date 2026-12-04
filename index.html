@@ -2220,6 +2220,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
     else if (used.length > 1) { tile("low", money(Math.min(...used.map((q) => q.usd)))); tile("high", money(Math.max(...used.map((q) => q.usd)))); }
     const pop = (data.pop || []).find(([g]) => g.toLowerCase() === me); if (pop) tile("pop", String(pop[1]));
     if (tiles.children.length) body.append(tiles);
+    if (window.CVMarket && window.CVMarket.popBar) window.CVMarket.popBar(body, data, s.id);   // graded population bar: Total / PSA / CGC / TAG / BGS
     // no "By grade" list: the Market tab is just the price, the vendor price and its tiles (owner, 4 Dec 2026)
     if (!sales.length && (data.links || []).length) { body.append(el("div", "v2sh", "Check the platforms")); (data.links || []).forEach(([t, u]) => { const a2 = el("a", "v2btn ghost"); a2.href = u; a2.target = "_blank"; a2.rel = "noopener"; a2.textContent = t + " ↗"; body.append(a2); }); }
     if (data.addCert) { const b2 = el("button", "v2btn", "＋ Add to my vault"); b2.type = "button"; b2.addEventListener("click", () => openAdd(data.addCert === "-" ? "" : data.addCert, data.addName)); body.append(b2); }

@@ -2589,6 +2589,7 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
     else if (used.length > 1) { tile("low", cvMoney(Math.min(...used.map((q) => q.usd)))); tile("high", cvMoney(Math.max(...used.map((q) => q.usd)))); }
     if (pop) tile("pop", String(pop[1]));
     if (tiles.children.length) bd.append(tiles);
+    if (window.CVMarket && window.CVMarket.popBar) window.CVMarket.popBar(bd, d, current.id);   // graded population bar: Total / PSA / CGC / TAG / BGS
     // no "By grade" list: the Market tab is just the price, the vendor price and its tiles (owner, 4 Dec 2026)
   } else if (view === "sales") {    // every sale: your grade first, newest first
     if (window.CVMarket) window.CVMarket.salesView(bd, d, current.id);   // pop report by grade, then recent transactions (market.js)

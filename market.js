@@ -76,6 +76,22 @@
   function css() {
     if (document.getElementById("cvMarketCss")) return; const s = el("style"); s.id = "cvMarketCss";
     s.textContent = `
+.mkpb{margin:4px 0 12px;padding:11px 12px 12px;border-radius:14px;background:rgba(255,255,255,.07)}
+.mkpb .mkpbh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font:800 10px Poppins,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9a9da3}
+.mkpb .mkpbh b{font:800 15px Poppins,sans-serif;letter-spacing:0;text-transform:none;color:#fff}
+.mkpb .mkpbt{display:flex;gap:6px;margin:9px 0 10px;flex-wrap:wrap}
+.mkpb .mkpbt button{all:unset;cursor:pointer;padding:5px 11px;border-radius:99px;font:700 11.5px Poppins,sans-serif;color:#d6d8dc;background:rgba(255,255,255,.08)}
+.mkpb .mkpbt button[aria-pressed=true]{background:#fff;color:#111}
+.mkpb .mkpbt button[data-empty]{opacity:.45}
+.mkpb .mkpbbar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.08)}
+.mkpb .mkpbbar i{display:block;height:100%;min-width:3px}
+.mkpb .mkpbbar i.me{outline:2px solid #fff;outline-offset:-2px}
+.mkpb .mkpbl{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:9px;font:600 11.5px Poppins,sans-serif;color:#d6d8dc}
+.mkpb .mkpbl span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.mkpb .mkpbl span.me{color:#fff;font-weight:800}
+.mkpb .mkpbl i{width:9px;height:9px;border-radius:3px;display:inline-block}
+.mkpb .mkpbn{margin-top:8px;font:500 11px Poppins,sans-serif;color:#9a9da3}
+
 .mkvend{margin:2px 0 12px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.07)}
 .mkvend .mkrow{display:flex;align-items:center;justify-content:space-between;gap:10px;font:700 12.5px Poppins,sans-serif;color:#fff}
 .mkvend .mkrow small{display:block;font:500 10.5px Poppins,sans-serif;color:#9a9da3;margin-top:1px}
@@ -182,5 +198,46 @@
     if (used.length && (st.grade === me || st.grade === "all")) box.append(el("div", "mknone", "● counted in the market price"));
   }
 
-  window.CVMarket = { of, money, vendor, setVendor, vendorBox, vendorHead, salesView, SIX_MONTHS_DAYS: 183 };
+
+  /* Population bar (Market tab): graded population of this card, toggled Total / PSA / CGC / TAG / BGS (owner, 4 Dec 2026). */
+  const popPick = {};
+  function popBar(box, d, key) {
+    css();
+    const GR = ["PSA", "CGC", "TAG", "BGS"], COL = { PSA: "#ff4d5a", CGC: "#2bb3a3", TAG: "#8b6cff", BGS: "#e8b23a" };
+    const gOf = (g) => (String(g).match(/^[A-Za-z]+/) || [""])[0].toUpperCase();
+    const gN = (g) => { const m = String(g).match(/(\d+(?:\.\d+)?)/); return m ? parseFloat(m[1]) : -1; };
+    const rank = (g) => gN(g) + (special(g) ? (/black/i.test(g) ? 0.3 : 0.2) : 0);
+    const short = (g) => { const t = String(g).replace(/^[A-Za-z]+\s*/, ""); return /black/i.test(t) ? "BL 10" : /pristine/i.test(t) ? "Pristine 10" : t || "—"; };
+    const by = {}; (d.pop || []).forEach(([g, n]) => { const k = gOf(g); if (!GR.includes(k) || !(n > 0)) return; (by[k] = by[k] || []).push([g, +n]); });
+    const tot = (k) => (by[k] || []).reduce((a, [, n]) => a + n, 0), all = GR.reduce((a, k) => a + tot(k), 0);
+    const me = (String(d.grader || "") + " " + String(d.grade || "")).trim().toLowerCase(), myG = String(d.grader || "").toUpperCase();
+    const st = popPick[key] = popPick[key] || { v: "TOTAL" };
+    const w = el("div", "mkpb");
+    const render = () => { w.textContent = ""; const h = el("div", "mkpbh"), draw = render;
+    const cur = st.v === "TOTAL" ? all : tot(st.v);
+    h.append(el("span", "", st.v === "TOTAL" ? "Graded population" : st.v + " population"), el("b", "", cur ? cur.toLocaleString("en-US") : "—")); w.append(h);
+    const tg = el("div", "mkpbt");
+    ["TOTAL", ...GR].forEach((k) => { const b = el("button", "", k === "TOTAL" ? "Total" : k); b.type = "button"; b.setAttribute("aria-pressed", String(st.v === k)); if (k !== "TOTAL" && !tot(k)) b.dataset.empty = "1";
+      b.addEventListener("click", (e) => { e.stopPropagation(); st.v = k; draw(); }); tg.append(b); });
+    w.append(tg);
+    const bar = el("div", "mkpbbar"), leg = el("div", "mkpbl"), seg = (n, col, lab, mine) => { const i = el("i", mine ? "me" : ""); i.style.width = (n / cur * 100) + "%"; i.style.background = col; i.title = lab + ": " + n.toLocaleString("en-US"); bar.append(i);
+      const sp = el("span", mine ? "me" : ""), dot = el("i"); dot.style.background = col; sp.append(dot, document.createTextNode(lab + " " + n.toLocaleString("en-US") + (cur ? " · " + Math.round(n / cur * 100) + "%" : ""))); leg.append(sp); };
+    if (!cur) {
+      w.append(bar, el("div", "mkpbn", st.v === "TOTAL" ? "No population on file for this card yet. The Miners are adding it." : "No " + st.v + " population on file for this card yet."));
+    } else if (st.v === "TOTAL") {
+      GR.forEach((k) => { if (tot(k)) seg(tot(k), COL[k], k, k === myG); }); w.append(bar, leg);
+    } else {
+      const list = by[st.v].slice().sort((a, b) => rank(b[0]) - rank(a[0])), base = COL[st.v];
+      list.forEach(([g, n], i) => seg(n, "color-mix(in srgb, " + base + " " + Math.max(25, 100 - i * 22) + "%, #222)", short(g), String(g).toLowerCase() === me));
+      w.append(bar, leg);
+      const mine = list.find(([g]) => String(g).toLowerCase() === me);
+      if (mine) { const higher = list.filter(([g]) => rank(g) > rank(mine[0])).reduce((a, [, n]) => a + n, 0); w.append(el("div", "mkpbn", "Your " + mine[0] + ": " + mine[1].toLocaleString("en-US") + " graded, " + higher.toLocaleString("en-US") + " higher")); }
+    }
+    if (d.popAsOf) w.append(el("div", "mkpbn", "Population as of " + d.popAsOf));
+    };
+    render();
+    box.append(w); return w;
+  }
+
+  window.CVMarket = { of, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 183 };
 })();
