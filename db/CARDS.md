@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18364 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18412 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5193,38 +5193,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Giovanni's Machamp #68 Holo
 `giovanni-s-machamp-japanese-challenge-from-the-darkness-68-holo` · checked 2026-12-04 · Fanatics, eBay
+> ⚠️ CGC 8 sells above CGC 8.5 ($88 vs $44): check those sales are this card and grade
 
-- **PSA 10**: 8 sales, newest 2026-04-06 at $676
-- **PSA 9**: 6 sales, newest 2026-04-05 at $64
+- **PSA 10**: 10 sales, newest 2026-11-29 at $432
+- **PSA 9**: 9 sales, newest 2026-12-03 at $201
 - **PSA 7**: 1 sale, newest 2025-08-09 at $21
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $35
-- **CGC 8**: 1 sale, newest 2026-11-09 at $127
+- **PSA 5**: 1 sale, newest 2026-12-02 at $21
+- **CGC 10**: 1 sale, newest 2026-10-28 at $199
+- **CGC 9**: 2 sales, newest 2026-10-28 at $90
+- **CGC 8.5**: 5 sales, newest 2026-11-30 at $35
+- **CGC 8**: 2 sales, newest 2026-12-01 at $49
 - **CGC 7**: 1 sale, newest 2026-11-09 at $23
 - **CGC 5.5**: 1 sale, newest 2026-11-09 at $18
+- **CGC 6**: 1 sale, newest 2026-10-25 at $19
 - **CGC 6.5**: 1 sale, newest 2026-11-16 at $19
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Giovanni's Nidoking #34 Holo
 `giovanni-s-nidoking-japanese-challenge-from-the-darkness-34-holo` · checked 2026-12-04 · Fanatics, eBay
 
-- **PSA 10**: 2 sales, newest 2026-03-16 at $750
-- **PSA 9**: 3 sales, newest 2026-01-22 at $55
+- **PSA 10**: 5 sales, newest 2026-12-01 at $550
+- **PSA 9**: 8 sales, newest 2026-12-02 at $113
+- **PSA 7**: 1 sale, newest 2026-10-31 at $36
+- **PSA 6**: 2 sales, newest 2026-11-03 at $30
+- **PSA 4**: 1 sale, newest 2026-12-01 at $20
+- **CGC 10**: 1 sale, newest 2026-10-30 at $210
 - **CGC 9**: 1 sale, newest 2026-11-09 at $82
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $50
+- **CGC 8.5**: 4 sales, newest 2026-11-30 at $38
 - **CGC 8**: 2 sales, newest 2026-11-30 at $54
-- **CGC 7.5**: 1 sale, newest 2026-11-10 at $44
+- **CGC 7.5**: 2 sales, newest 2026-11-10 at $44
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Giovanni's Persian #53 Holo
 `giovanni-s-persian-japanese-challenge-from-the-darkness-53-holo` · checked 2026-12-04 · Fanatics, eBay
 
 - **PSA 10**: 7 sales, newest 2026-04-19 at $1,025
-- **PSA 9**: 2 sales, newest 2026-04-19 at $96
+- **PSA 9**: 5 sales, newest 2026-12-03 at $127
+- **PSA 8**: 1 sale, newest 2026-12-02 at $80
 - **PSA 7**: 1 sale, newest 2025-10-04 at $35
-- **PSA 6**: 1 sale, newest 2026-01-31 at $35
-- **CGC 9**: 1 sale, newest 2026-11-30 at $49
-- **CGC 8.5**: 4 sales, newest 2026-11-19 at $40
+- **PSA 6**: 2 sales, newest 2026-11-07 at $24
+- **PSA 5**: 1 sale, newest 2026-11-01 at $30
+- **CGC 9**: 2 sales, newest 2026-12-02 at $80
+- **CGC 8.5**: 6 sales, newest 2026-11-30 at $29
+- **BGS 8**: 1 sale, newest 2026-11-08 at $37
 - **CGC 6**: 1 sale, newest 2026-11-30 at $26
 - **CGC 6.5**: 1 sale, newest 2026-12-01 at $32
 - **CGC 7.5**: 3 sales, newest 2026-11-30 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-11-04 at $949
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Beedrill #15 Holo
 `koga-s-beedrill-japanese-challenge-from-the-darkness-15-holo` · checked 2026-12-04 · Fanatics, eBay
@@ -9184,7 +9197,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #043 1st Edition
 `gengar-japanese-mysterious-mountains-1st-edition-43` · checked 2026-12-04 · eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-08-15 at $3,400
+- **PSA 10**: 7 sales, newest 2026-11-29 at $3,800
+- **PSA 9**: 3 sales, newest 2026-11-29 at $875
+- **PSA 7**: 1 sale, newest 2026-09-29 at $445
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo (Unlimited)
 `gengar-japanese-mysterious-mountains-holo-44` · checked 2026-12-04 · eBay (3-year), Alt

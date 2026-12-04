@@ -26,10 +26,52 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 201,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 5",
+   "usd": 21,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 87,
+   "v": "Alt sold feed (best offer accepted)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "CGC 8",
+   "usd": 49,
+   "v": "Alt sold feed (auction)"
+  },
+  {
    "d": "2026-11-30",
    "g": "CGC 8.5",
    "usd": 34.8,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 432,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8.5",
+   "usd": 28,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 91,
+   "v": "Alt sold feed (auction)"
   },
   {
    "d": "2026-11-16",
@@ -60,6 +102,48 @@
    "g": "CGC 7",
    "usd": 22.8,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 8.5",
+   "usd": 61,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "CGC 9",
+   "usd": 90,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "CGC 10",
+   "usd": 199,
+   "v": "Alt sold feed (buy now)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 485,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 9",
+   "usd": 55,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8.5",
+   "usd": 44,
+   "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 6",
+   "usd": 19,
+   "v": "Alt sold feed (auction)"
   },
   {
    "d": "2026-04-06",
@@ -159,10 +243,11 @@
   "eBay"
  ],
  "searched": [
-  "eBay",
+  "Alt",
+  "Fanatics",
   "Goldin",
   "Heritage",
-  "Fanatics"
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
@@ -217,5 +302,8 @@
    "PSA 10",
    804
   ]
+ ],
+ "flags": [
+  "CGC 8 sells above CGC 8.5 ($88 vs $44): check those sales are this card and grade"
  ]
 }
