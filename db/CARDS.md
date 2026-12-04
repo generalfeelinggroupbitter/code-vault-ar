@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1166 cards, 18549 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1166 cards, 18553 verified sales. Updated 2026-12-04. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7224,13 +7224,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Feraligatr #112 Holo 1st Edition
 `feraligatr-japanese-base-expansion-pack-1st-edition-holo-112` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-11-03 at $2,070
+- **PSA 10**: 7 sales, newest 2026-11-19 at $1,438
 - **PSA 6**: 1 sale, newest 2026-11-30 at $252
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Gengar #085 1st Edition
 `gengar-japanese-base-expansion-pack-1st-edition-85` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 11 sales, newest 2026-11-09 at $2,600
+- **PSA 10**: 13 sales, newest 2026-11-19 at $3,500
 - **PSA 9**: 1 sale, newest 2026-11-23 at $312
 - **CGC 7**: 1 sale, newest 2026-11-30 at $180
 
