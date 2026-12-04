@@ -20,7 +20,8 @@
  "searched": [
   "Fanatics",
   "Goldin",
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -91,6 +92,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2025-08-08",
+   "g": "PSA 9",
+   "usd": 1375,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2025-08-05",
    "g": "PSA 9",
    "usd": 1700,
@@ -101,6 +108,18 @@
    "g": "PSA 9",
    "usd": 1220,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-04-30",
+   "g": "CGC 9",
+   "usd": 781.25,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-03-05",
+   "g": "CGC 9",
+   "usd": 781.25,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2025-01-20",
@@ -137,6 +156,12 @@
    "g": "PSA 10",
    "usd": 5160,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-04-10",
+   "g": "CGC 8.5",
+   "usd": 287.5,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2024-03-11",

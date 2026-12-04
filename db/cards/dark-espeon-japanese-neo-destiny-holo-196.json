@@ -116,6 +116,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-06-29",
+   "g": "PSA 7",
+   "usd": 146,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-06-26",
    "g": "PSA 5",
    "usd": 169,
@@ -293,6 +299,24 @@
    "d": "2024-05-10",
    "g": "PSA 9",
    "usd": 79,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-17",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-06",
+   "g": "PSA 9",
+   "usd": 54,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-07-28",
+   "g": "PSA 8",
+   "usd": 52,
    "v": "Goldin (auction)"
   }
  ]
