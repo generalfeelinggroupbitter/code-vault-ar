@@ -74,6 +74,24 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-10-04",
+   "g": "CGC 8.5",
+   "usd": 200,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 270,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 205,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-09-06",
    "g": "PSA 8",
    "usd": 135,
@@ -122,10 +140,34 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-07-27",
+   "g": "PSA 10",
+   "usd": 1050,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 8",
+   "usd": 156,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-07-25",
    "g": "PSA 9",
    "usd": 277.77,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "PSA 8",
+   "usd": 174,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-07-18",

@@ -75,12 +75,6 @@
   },
   {
    "d": "2026-11-22",
-   "g": "PSA 10",
-   "usd": 990,
-   "v": "Alt (auction)"
-  },
-  {
-   "d": "2026-11-22",
    "g": "PSA 9",
    "usd": 324,
    "v": "Alt (auction)"
@@ -102,6 +96,54 @@
    "g": "PSA 8",
    "usd": 238,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 410,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "BGS 9.5",
+   "usd": 870,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 6.5",
+   "usd": 98.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 372,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 10",
+   "usd": 1650,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 8",
+   "usd": 264,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 1590,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 9",
+   "usd": 336,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-08-01",
