@@ -20,7 +20,8 @@
  "searched": [
   "eBay",
   "Goldin",
-  "Alt"
+  "Alt",
+  "Fanatics"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -85,10 +86,10 @@
    "v": "Alt (buy now)"
   },
   {
-   "d": "2026-11-01",
+   "d": "2026-11-02",
    "g": "PSA 10",
    "usd": 540,
-   "v": "Alt (auction)"
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-10-27",
@@ -97,10 +98,64 @@
    "v": "Alt (buy now)"
   },
   {
+   "d": "2026-10-27",
+   "g": "CGC 8.5",
+   "usd": 68,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-10-26",
    "g": "PSA 10",
    "usd": 490,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 580,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 360,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "CGC Pristine 10",
+   "usd": 360,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-10",
+   "g": "CGC 8",
+   "usd": 50,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-07-06",
+   "g": "CGC 10",
+   "usd": 174,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-06",
+   "g": "PSA 10",
+   "usd": 540,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-06-29",
@@ -113,6 +168,48 @@
    "g": "PSA 9",
    "usd": 107.5,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "CGC 9",
+   "usd": 69.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "CGC 8.5",
+   "usd": 51.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "CGC 10",
+   "usd": 112.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "CGC 10",
+   "usd": 138,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "CGC 10",
+   "usd": 156,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "CGC 10",
+   "usd": 144,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "CGC 10",
+   "usd": 186,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-02-28",
