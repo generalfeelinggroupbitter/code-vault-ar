@@ -1,0 +1,50 @@
+{
+ "id": "flareon-japanese-split-earth-1st-edition-holo-17",
+ "name": "2002 Pokémon Japanese Split Earth Flareon #017 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "FLAREON",
+  "SPLIT EARTH",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 7.5",
+   "usd": 252.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 2999.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Split Earth (e-Card), card 017/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

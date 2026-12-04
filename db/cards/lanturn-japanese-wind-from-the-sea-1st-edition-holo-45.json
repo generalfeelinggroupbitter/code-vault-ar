@@ -1,0 +1,73 @@
+{
+ "id": "lanturn-japanese-wind-from-the-sea-1st-edition-holo-45",
+ "name": "2002 Pokémon Japanese Wind from the Sea Lanturn #045 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LANTURN",
+  "WIND FROM THE SEA",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 8",
+   "usd": 121.0,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 5",
+   "usd": 49.2,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 7.5",
+   "usd": 54.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 552.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 7",
+   "usd": 56.4,
+   "v": "Fanatics Collect (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Wind from the Sea (e-Card), card 045/087. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

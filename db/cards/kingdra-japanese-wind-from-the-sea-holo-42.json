@@ -1,0 +1,45 @@
+{
+ "id": "kingdra-japanese-wind-from-the-sea-holo-42",
+ "name": "2002 Pokémon Japanese Wind from the Sea Kingdra #042 Holo (Unlimited)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "KINGDRA",
+  "WIND FROM THE SEA",
+  "#042"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS",
+  "1ST EDITION",
+  "1ST ED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 1335.0,
+   "v": "eBay (auction, 20 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Wind from the Sea (e-Card), card 042/087. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

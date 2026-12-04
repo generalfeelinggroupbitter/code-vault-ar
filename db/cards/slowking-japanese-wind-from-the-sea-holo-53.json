@@ -1,0 +1,68 @@
+{
+ "id": "slowking-japanese-wind-from-the-sea-holo-53",
+ "name": "2002 Pokémon Japanese Wind from the Sea Slowking #053 Holo (Unlimited)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SLOWKING",
+  "WIND FROM THE SEA"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS",
+  "1ST EDITION",
+  "1ST ED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 4400.0,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 10",
+   "usd": 5301.0,
+   "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 10",
+   "usd": 5000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 10",
+   "usd": 3950.0,
+   "v": "eBay (auction, 34 bids)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 10",
+   "usd": 3500.0,
+   "v": "eBay (auction, 46 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Wind from the Sea (e-Card), card 053/087. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

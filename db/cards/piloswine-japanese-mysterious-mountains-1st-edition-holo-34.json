@@ -1,0 +1,49 @@
+{
+ "id": "piloswine-japanese-mysterious-mountains-1st-edition-holo-34",
+ "name": "2002 Pokémon Japanese Mysterious Mountains Piloswine #034 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PILOSWINE",
+  "MYSTERIOUS MOUNTAINS",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "CGC 6.5",
+   "usd": 51.6,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 6",
+   "usd": 58.8,
+   "v": "Fanatics Collect (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Mysterious Mountains (e-Card), card 034/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

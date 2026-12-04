@@ -1,0 +1,56 @@
+{
+ "id": "vaporeon-japanese-split-earth-holo-27",
+ "name": "2002 Pokémon Japanese Split Earth Vaporeon #027 Holo (Unlimited)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "VAPOREON",
+  "SPLIT EARTH"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS",
+  "1ST EDITION",
+  "1ST ED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 5650.0,
+   "v": "eBay (auction, 48 bids)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 5700.0,
+   "v": "eBay (buy now, 2 sold)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 10",
+   "usd": 5655.0,
+   "v": "eBay (auction, 38 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Split Earth (e-Card), card 027/088. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

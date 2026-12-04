@@ -1,0 +1,99 @@
+{
+ "id": "nidoking-japanese-wind-from-the-sea-holo-88",
+ "name": "2002 Pokémon Japanese Wind from the Sea Nidoking #088 Holo (Crystal type) (Unlimited)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "NIDOKING",
+  "WIND FROM THE SEA"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS",
+  "1ST EDITION",
+  "1ST ED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 2600.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 9",
+   "usd": 3100.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-23",
+   "g": "PSA 8",
+   "usd": 2019.0,
+   "v": "eBay (auction, 26 bids)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 10",
+   "usd": 5000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "PSA 10",
+   "usd": 4000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-26",
+   "g": "PSA 10",
+   "usd": 3355.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-11-10",
+   "g": "PSA 9",
+   "usd": 1615.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-26",
+   "g": "PSA 10",
+   "usd": 3416.0,
+   "v": "eBay (auction, 37 bids)"
+  },
+  {
+   "d": "2024-01-15",
+   "g": "PSA 10",
+   "usd": 1800.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-12-29",
+   "g": "PSA 10",
+   "usd": 1750.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Wind from the Sea (e-Card), card 088/087, a Crystal-type secret rare. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Goldin",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

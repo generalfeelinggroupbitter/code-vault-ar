@@ -1,0 +1,109 @@
+{
+ "id": "steelix-japanese-wind-from-the-sea-1st-edition-holo-73",
+ "name": "2002 Pokémon Japanese Wind from the Sea Steelix #073 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "STEELIX",
+  "WIND FROM THE SEA",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 1525.0,
+   "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 1800.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 1625.0,
+   "v": "eBay (auction, 8 bids)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 1510.0,
+   "v": "eBay (auction, 4 bids)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 1645.0,
+   "v": "eBay (auction, 42 bids)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 1400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "CGC 10",
+   "usd": 1500.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "PSA 10",
+   "usd": 1675.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 10",
+   "usd": 1850.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 10",
+   "usd": 1675.0,
+   "v": "eBay (auction, 24 bids)"
+  },
+  {
+   "d": "2026-04-18",
+   "g": "PSA 10",
+   "usd": 1720.0,
+   "v": "eBay (auction, 41 bids)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 1999.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Wind from the Sea (e-Card), card 073/087. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

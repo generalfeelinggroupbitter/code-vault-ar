@@ -1,0 +1,44 @@
+{
+ "id": "xatu-japanese-mysterious-mountains-holo-47",
+ "name": "2002 Pokémon Japanese Mysterious Mountains Xatu #047 Holo (Unlimited)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "XATU",
+  "MYSTERIOUS MOUNTAINS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS",
+  "1ST EDITION",
+  "1ST ED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "CGC 7",
+   "usd": 50.4,
+   "v": "Fanatics Collect (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Mysterious Mountains (e-Card), card 047/088. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

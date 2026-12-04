@@ -1,0 +1,143 @@
+{
+ "id": "umbreon-japanese-split-earth-holo-72",
+ "name": "2002 Pokémon Japanese Split Earth Umbreon #072 Holo (Unlimited)",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "UMBREON",
+  "SPLIT EARTH",
+  "#072"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS",
+  "1ST EDITION",
+  "1ST ED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 3600.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 4050.0,
+   "v": "eBay (auction, 2 bids)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 5.5",
+   "usd": 930.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 9",
+   "usd": 4551.0,
+   "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 17400.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "TAG 10",
+   "usd": 19764.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 20000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 5499.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 18000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-05",
+   "g": "PSA 9",
+   "usd": 3999.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 10",
+   "usd": 14100.0,
+   "v": "eBay (auction, 69 bids)"
+  },
+  {
+   "d": "2026-03-20",
+   "g": "PSA 10",
+   "usd": 16750.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-21",
+   "g": "PSA 10",
+   "usd": 8300.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 10",
+   "usd": 6100.0,
+   "v": "eBay (auction, 84 bids)"
+  },
+  {
+   "d": "2026-01-30",
+   "g": "PSA 10",
+   "usd": 5850.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "CGC 9.5",
+   "usd": 2900.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 10",
+   "usd": 5019.0,
+   "v": "eBay (auction, 66 bids)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Split Earth (e-Card), card 072/088. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect",
+  "Goldin",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}

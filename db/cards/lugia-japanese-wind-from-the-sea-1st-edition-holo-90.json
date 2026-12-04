@@ -1,0 +1,375 @@
+{
+ "id": "lugia-japanese-wind-from-the-sea-1st-edition-holo-90",
+ "name": "2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LUGIA",
+  "WIND FROM THE SEA",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "TEST PRINT",
+  "ERROR",
+  "AQUAPOLIS",
+  "SKYRIDGE",
+  "EXPEDITION",
+  "CARDDASS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 48000.0,
+   "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 4",
+   "usd": 3550.0,
+   "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 75000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 4",
+   "usd": 4650.0,
+   "v": "eBay (auction, 42 bids)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 15000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 19800.0,
+   "v": "eBay (auction, 38 bids)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "BGS 9",
+   "usd": 14100.0,
+   "v": "eBay (auction, 58 bids)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 8",
+   "usd": 15000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "CGC 9.5",
+   "usd": 27000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 54290.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 9",
+   "usd": 24000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "PSA 10",
+   "usd": 68600.0,
+   "v": "eBay (auction, 61 bids)"
+  },
+  {
+   "d": "2026-07-25",
+   "g": "PSA 4",
+   "usd": 4250.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-11",
+   "g": "PSA 10",
+   "usd": 60000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "PSA 8",
+   "usd": 9850.0,
+   "v": "eBay (buy now, 2 sold)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "PSA 10",
+   "usd": 40260.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-05-18",
+   "g": "PSA 10",
+   "usd": 35991.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-04-29",
+   "g": "PSA 9",
+   "usd": 22100.0,
+   "v": "eBay (auction, 47 bids)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 9",
+   "usd": 9400.0,
+   "v": "eBay (auction, 45 bids)"
+  },
+  {
+   "d": "2026-04-08",
+   "g": "PSA 2",
+   "usd": 6888.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 4",
+   "usd": 3000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "CGC 8",
+   "usd": 6300.0,
+   "v": "eBay (auction, 80 bids)"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "PSA 2",
+   "usd": 1785.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "PSA 10",
+   "usd": 19999.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "PSA 10",
+   "usd": 15935.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-14",
+   "g": "PSA 8",
+   "usd": 4450.0,
+   "v": "eBay (auction, 47 bids)"
+  },
+  {
+   "d": "2025-12-23",
+   "g": "PSA 9",
+   "usd": 5300.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-12-16",
+   "g": "PSA 9",
+   "usd": 5000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-12-03",
+   "g": "PSA 8",
+   "usd": 3199.0,
+   "v": "eBay (auction, 1 bids)"
+  },
+  {
+   "d": "2025-11-30",
+   "g": "BGS 8.5",
+   "usd": 4050.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-11-17",
+   "g": "BGS 9.5",
+   "usd": 5000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "PSA 9",
+   "usd": 4501.0,
+   "v": "eBay (auction, 27 bids)"
+  },
+  {
+   "d": "2025-08-15",
+   "g": "PSA 9",
+   "usd": 4999.0,
+   "v": "eBay (auction, 4 bids)"
+  },
+  {
+   "d": "2025-08-04",
+   "g": "PSA 10",
+   "usd": 10600.0,
+   "v": "eBay (auction, 43 bids)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 10",
+   "usd": 10101.78,
+   "v": "eBay (auction, 62 bids)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 9",
+   "usd": 5350.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-05-04",
+   "g": "PSA 9",
+   "usd": 3050.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-04-26",
+   "g": "PSA 8",
+   "usd": 2330.0,
+   "v": "eBay (auction, 59 bids)"
+  },
+  {
+   "d": "2025-04-08",
+   "g": "PSA 8",
+   "usd": 2649.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-05",
+   "g": "PSA 10",
+   "usd": 7000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-02-23",
+   "g": "BGS 9.5",
+   "usd": 2850.0,
+   "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2025-02-16",
+   "g": "PSA 10",
+   "usd": 6000.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-01",
+   "g": "PSA 10",
+   "usd": 5001.0,
+   "v": "eBay (auction, 4 bids)"
+  },
+  {
+   "d": "2024-12-07",
+   "g": "PSA 10",
+   "usd": 5500.0,
+   "v": "eBay (auction, 45 bids)"
+  },
+  {
+   "d": "2024-12-06",
+   "g": "PSA 9",
+   "usd": 2126.0,
+   "v": "eBay (auction, 40 bids)"
+  },
+  {
+   "d": "2024-11-29",
+   "g": "PSA 10",
+   "usd": 4951.89,
+   "v": "eBay (auction, 57 bids)"
+  },
+  {
+   "d": "2024-10-07",
+   "g": "PSA 9",
+   "usd": 2400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-10-01",
+   "g": "PSA 9",
+   "usd": 2400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-07-29",
+   "g": "PSA 10",
+   "usd": 5400.0,
+   "v": "eBay (auction, 28 bids)"
+  },
+  {
+   "d": "2024-07-21",
+   "g": "PSA 10",
+   "usd": 5795.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2024-07-01",
+   "g": "BGS 8",
+   "usd": 1375.0,
+   "v": "eBay (auction, 45 bids)"
+  },
+  {
+   "d": "2024-04-24",
+   "g": "PSA 10",
+   "usd": 5900.0,
+   "v": "eBay (auction, 32 bids)"
+  },
+  {
+   "d": "2024-04-19",
+   "g": "PSA 9",
+   "usd": 2950.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-04-13",
+   "g": "PSA 9",
+   "usd": 2600.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-03-27",
+   "g": "PSA 10",
+   "usd": 6349.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-03-26",
+   "g": "PSA 10",
+   "usd": 6200.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Japanese Wind from the Sea (e-Card), card 090/087, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
+ "sources": [
+  "Fanatics Collect",
+  "Goldin",
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-04",
+ "why": "set"
+}
