@@ -29,6 +29,18 @@
  "asOf": "2026-12-05",
  "sales": [
   {
+   "d": "2026-09-12",
+   "g": "PSA 9",
+   "usd": 510,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "PSA 9",
+   "usd": 425,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-04-26",
    "g": "PSA 8",
    "usd": 113.5,
@@ -47,10 +59,23 @@
    "v": "eBay"
   },
   {
+   "d": "2025-06-08",
+   "g": "PSA 9",
+   "usd": 77,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-04",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2023-03-31",
    "g": "PSA 10",
    "usd": 334,
    "v": "Goldin"
   }
- ]
+ ],
+ "note": "PSA 9 $425 (2026-09-05) and $510 (2026-09-12) are more than 2x the earlier $167.50 sale; eBay research rows seen, lot pages not checked. Reverse-foil rows ($75-250) left out"
 }

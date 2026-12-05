@@ -29,16 +29,52 @@
  "asOf": "2026-12-05",
  "sales": [
   {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 12000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 9",
+   "usd": 3950,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "PSA 9",
+   "usd": 4500,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-08-05",
    "g": "CGC 8.5",
    "usd": 875,
    "v": "Heritage"
   },
   {
+   "d": "2026-06-03",
+   "g": "PSA 9",
+   "usd": 2550,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-20",
+   "g": "PSA 9",
+   "usd": 2200,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-04-22",
    "g": "CGC 6.5",
    "usd": 300,
    "v": "Heritage"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 9",
+   "usd": 1999.99,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-01-11",
@@ -53,10 +89,22 @@
    "v": "eBay"
   },
   {
+   "d": "2025-12-11",
+   "g": "PSA 9",
+   "usd": 850,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-12-09",
    "g": "PSA 8",
    "usd": 450,
    "v": "eBay"
+  },
+  {
+   "d": "2025-11-30",
+   "g": "PSA 9",
+   "usd": 850,
+   "v": "eBay (auction)"
   },
   {
    "d": "2025-11-15",
@@ -65,16 +113,46 @@
    "v": "eBay"
   },
   {
+   "d": "2025-07-11",
+   "g": "PSA 9",
+   "usd": 649,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-06-15",
    "g": "PSA 8",
    "usd": 290,
    "v": "eBay"
   },
   {
+   "d": "2025-02-10",
+   "g": "PSA 9",
+   "usd": 399.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-11-23",
+   "g": "PSA 9",
+   "usd": 275,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2024-06-20",
    "g": "CGC 10",
    "usd": 812.5,
    "v": "Heritage"
+  },
+  {
+   "d": "2024-06-16",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-14",
+   "g": "PSA 9",
+   "usd": 215,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2024-02-14",
@@ -88,5 +166,6 @@
    "usd": 114.5,
    "v": "eBay"
   }
- ]
+ ],
+ "note": "PSA 9 climbed through 2026: $850 (2025-11/12) then $1,999.99 (Mar), $2,200 (May), $2,550 (Jun), $4,500 (Sep 1), $3,950 (Sep 4 auction) and $12,000 (2026-09-30, fixed price) which is more than 2x the sale before; eBay research rows seen, lot pages not checked. Rows labelled 'EX Dragon Frontiers #97' (PSA label slip) left out"
 }

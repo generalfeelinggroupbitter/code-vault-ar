@@ -1,0 +1,95 @@
+{
+ "id": "charmander-ex-dragon-holo-98",
+ "name": "2003 Pokémon EX Dragon Charmander #98 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARMANDER",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "note": "PSA 10 $8,500 (fixed price) and $7,100 (auction), both 2026-09-06, are more than 2x the earlier $425-700 sales; eBay research rows seen, lot pages not checked. City Championships promo #98 rows (swirl/trophy) left out as a different card",
+ "sales": [
+  {
+   "d": "2026-09-06",
+   "g": "PSA 10",
+   "usd": 8500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 10",
+   "usd": 7100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-01",
+   "g": "PSA 10",
+   "usd": 699.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-18",
+   "g": "PSA 10",
+   "usd": 700,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-16",
+   "g": "PSA 10",
+   "usd": 462,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-09",
+   "g": "PSA 10",
+   "usd": 425,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-12-05",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-30",
+   "g": "PSA 10",
+   "usd": 525,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-19",
+   "g": "PSA 10",
+   "usd": 520,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-26",
+   "g": "PSA 10",
+   "usd": 510,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-10",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

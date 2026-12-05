@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1631 cards, 23634 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1632 cards, 23662 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13462,6 +13462,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2024-07-10 at $169
 - **CGC 9.5**: 1 sale, newest 2022-11-30 at $840
 
+## 2003 Pokémon EX Dragon Charmander #98 Holo
+`charmander-ex-dragon-holo-98` · checked 2026-12-05 · -
+
+- **PSA 10**: 11 sales, newest 2026-09-06 at $8,500
+
 ## 2003 Pokémon EX Dragon Charmeleon #99 Holo
 `charmeleon-ex-dragon-holo-99` · checked 2026-12-05 · -
 
@@ -13543,7 +13548,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `rayquaza-ex-ex-dragon-holo-97` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-01-11 at $5,750
-- **PSA 9**: 1 sale, newest 2024-02-14 at $200
+- **PSA 9**: 14 sales, newest 2026-09-30 at $12,000
 - **PSA 8**: 4 sales, newest 2025-12-24 at $485
 - **PSA 7**: 1 sale, newest 2024-01-23 at $114
 - **CGC 10**: 1 sale, newest 2024-06-20 at $812
@@ -13554,7 +13559,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `salamence-ex-dragon-holo-10` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2023-03-31 at $334
-- **PSA 9**: 1 sale, newest 2026-02-17 at $168
+- **PSA 9**: 5 sales, newest 2026-09-12 at $510
 - **PSA 8**: 2 sales, newest 2026-04-26 at $114
 
 ## 2003 Pokémon EX Dragon Vibrava #46 Reverse Foil
