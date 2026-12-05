@@ -1,1 +1,100 @@
-{"id": "entei-ex-ex-team-magma-vs-team-aqua-holo-91", "name": "2004 Pokémon EX Team Magma vs Team Aqua Entei ex #91 Holo", "game": "pokemon", "match": ["ENTEI", "MAGMA", "AQUA"], "not": ["JAPANESE", "1ST EDITION", "ITALIAN", "SWIRL", "REVERSE"], "certs": {}, "sales": [{"d": "2026-05-06", "g": "CGC 9", "usd": 325, "v": "Heritage (auction)"}, {"d": "2022-12-02", "g": "PSA 10", "usd": 1440, "v": "Heritage (auction)"}, {"d": "2022-10-26", "g": "CGC 9", "usd": 154, "v": "Heritage (auction)"}, {"d": "2023-02-24", "g": "PSA 7", "usd": 67, "v": "Goldin (auction)"}], "noSales": [], "sources": ["eBay"], "asOf": "2026-12-05", "lang": "en", "nonHolo": false, "searched": ["Alt", "Fanatics", "Goldin", "Heritage", "eBay"]}
+{
+ "id": "entei-ex-ex-team-magma-vs-team-aqua-holo-91",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Entei ex #91 Holo",
+ "game": "pokemon",
+ "match": [
+  "ENTEI",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-05-06",
+   "g": "CGC 9",
+   "usd": 325,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-02-24",
+   "g": "PSA 7",
+   "usd": 67,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2022-12-02",
+   "g": "PSA 10",
+   "usd": 1440,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-10-26",
+   "g": "CGC 9",
+   "usd": 154,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   30
+  ],
+  [
+   "PSA 9",
+   199
+  ],
+  [
+   "PSA 8",
+   342
+  ],
+  [
+   "PSA 7",
+   234
+  ],
+  [
+   "PSA 6",
+   173
+  ],
+  [
+   "PSA 5",
+   131
+  ],
+  [
+   "PSA 4",
+   51
+  ],
+  [
+   "PSA 3",
+   18
+  ],
+  [
+   "PSA 2",
+   11
+  ],
+  [
+   "PSA 1",
+   37
+  ]
+ ]
+}

@@ -1,1 +1,82 @@
-{"id": "sceptile-ex-ex-team-magma-vs-team-aqua-holo-93", "name": "2004 Pokémon EX Team Magma vs Team Aqua Sceptile ex #93 Holo", "game": "pokemon", "match": ["SCEPTILE", "MAGMA", "AQUA"], "not": ["JAPANESE", "1ST EDITION", "ITALIAN", "SWIRL", "REVERSE"], "certs": {}, "sales": [{"d": "2022-07-21", "g": "CGC 9.5", "usd": 600, "v": "Heritage (auction)"}], "noSales": [], "sources": ["eBay"], "asOf": "2026-12-05", "lang": "en", "nonHolo": false, "searched": ["Alt", "Fanatics", "Goldin", "Heritage", "eBay"]}
+{
+ "id": "sceptile-ex-ex-team-magma-vs-team-aqua-holo-93",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Sceptile ex #93 Holo",
+ "game": "pokemon",
+ "match": [
+  "SCEPTILE",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2022-07-21",
+   "g": "CGC 9.5",
+   "usd": 600,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   38
+  ],
+  [
+   "PSA 9",
+   183
+  ],
+  [
+   "PSA 8",
+   234
+  ],
+  [
+   "PSA 7",
+   147
+  ],
+  [
+   "PSA 6",
+   122
+  ],
+  [
+   "PSA 5",
+   53
+  ],
+  [
+   "PSA 4",
+   35
+  ],
+  [
+   "PSA 3",
+   13
+  ],
+  [
+   "PSA 2",
+   8
+  ],
+  [
+   "PSA 1",
+   25
+  ]
+ ]
+}

@@ -1,1 +1,118 @@
-{"id": "absol-ex-team-magma-vs-team-aqua-holo-96", "name": "2004 Pokémon EX Team Magma vs Team Aqua Absol #96 Holo", "game": "pokemon", "match": ["ABSOL", "MAGMA", "AQUA"], "not": ["JAPANESE", "1ST EDITION", "ITALIAN", "SWIRL", "REVERSE"], "certs": {}, "sales": [{"d": "2026-06-20", "g": "PSA 10", "usd": 4000, "v": "eBay (fixed price)"}, {"d": "2025-10-11", "g": "PSA 9", "usd": 416, "v": "eBay (auction)"}, {"d": "2025-09-22", "g": "PSA 9", "usd": 399.99, "v": "eBay (fixed price)"}, {"d": "2025-08-22", "g": "PSA 9", "usd": 335, "v": "eBay (auction)"}, {"d": "2025-08-15", "g": "PSA 9", "usd": 255, "v": "eBay (auction)"}, {"d": "2022-11-23", "g": "CGC 9.5", "usd": 336, "v": "Heritage (auction)"}, {"d": "2022-10-19", "g": "CGC 9.5", "usd": 264, "v": "Heritage (auction)"}], "noSales": [], "sources": ["eBay"], "asOf": "2026-12-05", "lang": "en", "nonHolo": false, "searched": ["Alt", "Fanatics", "Goldin", "Heritage", "eBay"]}
+{
+ "id": "absol-ex-team-magma-vs-team-aqua-holo-96",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Absol #96 Holo",
+ "game": "pokemon",
+ "match": [
+  "ABSOL",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-06-20",
+   "g": "PSA 10",
+   "usd": 4000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-11",
+   "g": "PSA 9",
+   "usd": 416,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-22",
+   "g": "PSA 9",
+   "usd": 399.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-22",
+   "g": "PSA 9",
+   "usd": 335,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-15",
+   "g": "PSA 9",
+   "usd": 255,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-11-23",
+   "g": "CGC 9.5",
+   "usd": 336,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-10-19",
+   "g": "CGC 9.5",
+   "usd": 264,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   94
+  ],
+  [
+   "PSA 9",
+   345
+  ],
+  [
+   "PSA 8",
+   355
+  ],
+  [
+   "PSA 7",
+   199
+  ],
+  [
+   "PSA 6",
+   105
+  ],
+  [
+   "PSA 5",
+   37
+  ],
+  [
+   "PSA 4",
+   24
+  ],
+  [
+   "PSA 3",
+   7
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   13
+  ]
+ ]
+}

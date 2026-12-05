@@ -1,1 +1,106 @@
-{"id": "raikou-ex-ex-team-magma-vs-team-aqua-holo-92", "name": "2004 Pokémon EX Team Magma vs Team Aqua Raikou ex #92 Holo", "game": "pokemon", "match": ["RAIKOU", "MAGMA", "AQUA"], "not": ["JAPANESE", "1ST EDITION", "ITALIAN", "SWIRL", "REVERSE"], "certs": {}, "sales": [{"d": "2026-08-31", "g": "PSA 9", "usd": 1200, "v": "eBay (fixed price)"}, {"d": "2026-05-13", "g": "CGC 8.5", "usd": 325, "v": "Heritage (auction)"}, {"d": "2025-11-09", "g": "PSA 9", "usd": 600, "v": "eBay (fixed price)"}, {"d": "2025-07-01", "g": "PSA 9", "usd": 357.5, "v": "eBay (fixed price)"}, {"d": "2022-11-10", "g": "CGC Pristine 10", "usd": 960, "v": "Heritage (auction)"}], "noSales": [], "sources": ["eBay"], "asOf": "2026-12-05", "lang": "en", "nonHolo": false, "searched": ["Alt", "Fanatics", "Goldin", "Heritage", "eBay"]}
+{
+ "id": "raikou-ex-ex-team-magma-vs-team-aqua-holo-92",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Raikou ex #92 Holo",
+ "game": "pokemon",
+ "match": [
+  "RAIKOU",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-31",
+   "g": "PSA 9",
+   "usd": 1200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-13",
+   "g": "CGC 8.5",
+   "usd": 325,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-11-09",
+   "g": "PSA 9",
+   "usd": 600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-01",
+   "g": "PSA 9",
+   "usd": 357.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "CGC Pristine 10",
+   "usd": 960,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   52
+  ],
+  [
+   "PSA 9",
+   265
+  ],
+  [
+   "PSA 8",
+   337
+  ],
+  [
+   "PSA 7",
+   231
+  ],
+  [
+   "PSA 6",
+   154
+  ],
+  [
+   "PSA 5",
+   85
+  ],
+  [
+   "PSA 4",
+   39
+  ],
+  [
+   "PSA 3",
+   22
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   35
+  ]
+ ]
+}

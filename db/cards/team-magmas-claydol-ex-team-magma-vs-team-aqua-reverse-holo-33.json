@@ -1,1 +1,74 @@
-{"id": "team-magmas-claydol-ex-team-magma-vs-team-aqua-reverse-holo-33", "name": "2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Claydol #33 Reverse Holo", "game": "pokemon", "match": ["CLAYDOL", "MAGMA", "AQUA", "REVERSE"], "not": ["JAPANESE", "1ST EDITION", "ITALIAN", "SWIRL"], "certs": {}, "sales": [{"d": "2026-06-22", "g": "PSA 10", "usd": 510, "v": "eBay (auction)"}], "noSales": [], "sources": ["eBay"], "asOf": "2026-12-05", "lang": "en", "nonHolo": false, "searched": ["Alt", "Fanatics", "Goldin", "Heritage", "eBay"]}
+{
+ "id": "team-magmas-claydol-ex-team-magma-vs-team-aqua-reverse-holo-33",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Claydol #33 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "CLAYDOL",
+  "MAGMA",
+  "AQUA",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-06-22",
+   "g": "PSA 10",
+   "usd": 510,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   4
+  ],
+  [
+   "PSA 9",
+   29
+  ],
+  [
+   "PSA 8",
+   24
+  ],
+  [
+   "PSA 7",
+   10
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 3",
+   1
+  ]
+ ]
+}

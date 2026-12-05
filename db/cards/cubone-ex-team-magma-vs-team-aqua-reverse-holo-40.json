@@ -1,1 +1,66 @@
-{"id": "cubone-ex-team-magma-vs-team-aqua-reverse-holo-40", "name": "2004 Pokémon EX Team Magma vs Team Aqua Cubone #40 Reverse Holo", "game": "pokemon", "match": ["CUBONE", "MAGMA", "AQUA", "REVERSE"], "not": ["JAPANESE", "1ST EDITION", "ITALIAN", "SWIRL"], "certs": {}, "sales": [{"d": "2026-02-19", "g": "PSA 9", "usd": 81, "v": "eBay (auction)"}], "noSales": [], "sources": ["eBay"], "asOf": "2026-12-05", "lang": "en", "nonHolo": false, "searched": ["Alt", "Fanatics", "Goldin", "Heritage", "eBay"]}
+{
+ "id": "cubone-ex-team-magma-vs-team-aqua-reverse-holo-40",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Cubone #40 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "CUBONE",
+  "MAGMA",
+  "AQUA",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-19",
+   "g": "PSA 9",
+   "usd": 81,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 9",
+   22
+  ],
+  [
+   "PSA 8",
+   18
+  ],
+  [
+   "PSA 7",
+   14
+  ],
+  [
+   "PSA 6",
+   6
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   1
+  ]
+ ]
+}

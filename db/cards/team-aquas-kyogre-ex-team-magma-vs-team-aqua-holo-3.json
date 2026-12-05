@@ -1,1 +1,94 @@
-{"id": "team-aquas-kyogre-ex-team-magma-vs-team-aqua-holo-3", "name": "2004 Pokémon EX Team Magma vs Team Aqua Team Aqua's Kyogre #3 Holo", "game": "pokemon", "match": ["KYOGRE", "MAGMA", "AQUA"], "not": ["JAPANESE", "1ST EDITION", "ITALIAN", "SWIRL", "REVERSE"], "certs": {}, "sales": [{"d": "2025-11-30", "g": "PSA 9", "usd": 200, "v": "eBay (auction)"}, {"d": "2025-06-04", "g": "PSA 9", "usd": 149, "v": "eBay (fixed price)"}, {"d": "2023-01-18", "g": "CGC 9", "usd": 104, "v": "Heritage (auction)"}], "noSales": [], "sources": ["eBay"], "asOf": "2026-12-05", "lang": "en", "nonHolo": false, "searched": ["Alt", "Fanatics", "Goldin", "Heritage", "eBay"]}
+{
+ "id": "team-aquas-kyogre-ex-team-magma-vs-team-aqua-holo-3",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Team Aqua's Kyogre #3 Holo",
+ "game": "pokemon",
+ "match": [
+  "KYOGRE",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-11-30",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-04",
+   "g": "PSA 9",
+   "usd": 149,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-01-18",
+   "g": "CGC 9",
+   "usd": 104,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   32
+  ],
+  [
+   "PSA 9",
+   155
+  ],
+  [
+   "PSA 8",
+   171
+  ],
+  [
+   "PSA 7",
+   74
+  ],
+  [
+   "PSA 6",
+   44
+  ],
+  [
+   "PSA 5",
+   22
+  ],
+  [
+   "PSA 4",
+   10
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 2",
+   5
+  ],
+  [
+   "PSA 1",
+   8
+  ]
+ ]
+}

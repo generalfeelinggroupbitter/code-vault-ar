@@ -1,1 +1,107 @@
-{"id": "blaziken-ex-ex-team-magma-vs-team-aqua-holo-89", "name": "2004 Pokémon EX Team Magma vs Team Aqua Blaziken ex #89 Holo", "game": "pokemon", "match": ["BLAZIKEN", "MAGMA", "AQUA"], "not": ["JAPANESE", "1ST EDITION", "ITALIAN", "SWIRL", "REVERSE"], "certs": {}, "sales": [{"d": "2026-02-20", "g": "PSA 9", "usd": 1000, "v": "eBay (fixed price)"}, {"d": "2024-12-08", "g": "PSA 9", "usd": 210, "v": "eBay (fixed price)"}, {"d": "2023-10-25", "g": "PSA 9", "usd": 134, "v": "Heritage (auction)"}, {"d": "2023-05-24", "g": "PSA 8", "usd": 91, "v": "Heritage (auction)"}, {"d": "2022-07-21", "g": "CGC 9.5", "usd": 690, "v": "Heritage (auction)"}], "noSales": [], "sources": ["eBay"], "asOf": "2026-12-05", "lang": "en", "nonHolo": false, "searched": ["Alt", "Fanatics", "Goldin", "Heritage", "eBay"], "note": "PSA 9 $1,000 on 2026-02-20 is more than 2x the next-lower sale of that grade, kept as a real sale (lot page not checked)."}
+{
+ "id": "blaziken-ex-ex-team-magma-vs-team-aqua-holo-89",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Blaziken ex #89 Holo",
+ "game": "pokemon",
+ "match": [
+  "BLAZIKEN",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-20",
+   "g": "PSA 9",
+   "usd": 1000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-08",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-10-25",
+   "g": "PSA 9",
+   "usd": 134,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-05-24",
+   "g": "PSA 8",
+   "usd": 91,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-07-21",
+   "g": "CGC 9.5",
+   "usd": 690,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "note": "PSA 9 $1,000 on 2026-02-20 is more than 2x the next-lower sale of that grade, kept as a real sale (lot page not checked).",
+ "pop": [
+  [
+   "PSA 10",
+   32
+  ],
+  [
+   "PSA 9",
+   246
+  ],
+  [
+   "PSA 8",
+   301
+  ],
+  [
+   "PSA 7",
+   203
+  ],
+  [
+   "PSA 6",
+   145
+  ],
+  [
+   "PSA 5",
+   86
+  ],
+  [
+   "PSA 4",
+   50
+  ],
+  [
+   "PSA 3",
+   16
+  ],
+  [
+   "PSA 2",
+   7
+  ],
+  [
+   "PSA 1",
+   36
+  ]
+ ]
+}
