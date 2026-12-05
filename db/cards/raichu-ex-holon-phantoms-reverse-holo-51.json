@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-23",
+   "g": "CGC 8",
+   "usd": 126.0,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-02-18",
    "g": "PSA 10",
    "usd": 1999.99,
@@ -26,10 +32,12 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "asOf": "2026-12-06"
 }

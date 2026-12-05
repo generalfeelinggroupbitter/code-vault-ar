@@ -1,0 +1,35 @@
+{
+ "id": "baltoy-ex-holon-phantoms-reverse-holo-59",
+ "name": "2006 Pokémon EX Holon Phantoms Baltoy #59 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BALTOY",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 156.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06"
+}

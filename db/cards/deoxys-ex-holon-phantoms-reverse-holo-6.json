@@ -1,0 +1,35 @@
+{
+ "id": "deoxys-ex-holon-phantoms-reverse-holo-6",
+ "name": "2006 Pokémon EX Holon Phantoms Deoxys #6 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DEOXYS",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 24600.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06"
+}

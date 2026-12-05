@@ -1,0 +1,35 @@
+{
+ "id": "bellossom-ex-holon-phantoms-reverse-holo-19",
+ "name": "2006 Pokémon EX Holon Phantoms Bellossom #19 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BELLOSSOM",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 9",
+   "usd": 105.6,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06"
+}

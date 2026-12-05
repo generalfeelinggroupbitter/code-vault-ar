@@ -18,6 +18,36 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-30",
+   "g": "CGC 5.5",
+   "usd": 132.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 492.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 780.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 990.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 6600.0,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-08-19",
    "g": "PSA 10",
    "usd": 6500.0,
@@ -44,11 +74,13 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 10 $4,950 on 2026-07-17 is more than 2x the next-lower PSA 10 sale ($725), lot page not checked."
+ "note": "High-price notes: PSA 10 $4,950 on 2026-07-17 is more than 2x the next-lower PSA 10 sale ($725), lot page not checked; PSA 9 $780 on 2026-11-30 is more than 2x the next-lower PSA 9 sale ($225), lot page not checked."
 }

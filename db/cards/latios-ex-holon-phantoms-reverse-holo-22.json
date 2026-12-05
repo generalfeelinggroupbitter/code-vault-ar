@@ -1,0 +1,41 @@
+{
+ "id": "latios-ex-holon-phantoms-reverse-holo-22",
+ "name": "2006 Pokémon EX Holon Phantoms Latios #22 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LATIOS",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 516.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 10",
+   "usd": 1170.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06"
+}
