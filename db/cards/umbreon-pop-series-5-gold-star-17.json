@@ -17,6 +17,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "PSA 3",
+   "usd": 11386.0,
+   "v": "Alt (buy now)"
+  },
+  {
    "d": "2026-11-26",
    "g": "PSA 8",
    "usd": 22700,
@@ -29,16 +35,40 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 57600.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 25200.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-11-03",
    "g": "PSA 1",
    "usd": 11211,
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 78000.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-10-30",
    "g": "PSA 7",
    "usd": 30000,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 6",
+   "usd": 18000.0,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-10-20",
@@ -53,6 +83,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-10-05",
+   "g": "PSA 6",
+   "usd": 19200.0,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-10-04",
    "g": "PSA 9",
    "usd": 76100,
@@ -63,6 +99,66 @@
    "g": "PSA 1",
    "usd": 12999,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 9",
+   "usd": 60000.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "PSA 5",
+   "usd": 13200.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-24",
+   "g": "PSA 4",
+   "usd": 11700.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 216000.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 8",
+   "usd": 22800.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 1",
+   "usd": 9000.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "CGC 10",
+   "usd": 30635.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "CGC 10",
+   "usd": 36600.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 7",
+   "usd": 8296.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-06-28",
+   "g": "PSA 7",
+   "usd": 6562.5,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2022-03-05",
@@ -83,10 +179,14 @@
   "eBay (3-year)",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "why": "grail",
  "lang": "en",
  "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "story": [
