@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1635 cards, 23827 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1635 cards, 23840 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13912,22 +13912,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $436,488
 - **PSA 9**: 2 sales, newest 2026-11-16 at $28,800
-- **PSA 8**: 1 sale, newest 2026-11-23 at $13,200
+- **PSA 8**: 2 sales, newest 2026-12-02 at $15,050
 - **PSA 5**: 1 sale, newest 2026-11-23 at $5,280
 - **PSA 4**: 1 sale, newest 2026-11-30 at $4,800
 - **PSA 3**: 1 sale, newest 2024-06-19 at $375
+- **PSA 2**: 1 sale, newest 2026-12-02 at $4,600
 - **BGS 8**: 1 sale, newest 2026-11-16 at $6,900
+- **PSA 8.5**: 1 sale, newest 2026-11-29 at $18,300
 
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Treecko #109 Holo
 `treecko-team-rocket-returns-gold-star-109` · checked 2026-12-05 · eBay (3-year)
 
 - **PSA 10**: 2 sales, newest 2026-11-20 at $174,000
-- **PSA 9**: 3 sales, newest 2026-11-30 at $15,600
-- **PSA 8**: 1 sale, newest 2026-12-03 at $8,400
-- **PSA 7**: 1 sale, newest 2026-11-16 at $6,600
-- **PSA 6**: 1 sale, newest 2026-11-30 at $5,280
+- **PSA 9**: 4 sales, newest 2026-12-02 at $12,600
+- **PSA 8**: 2 sales, newest 2026-12-03 at $8,400
+- **PSA 7**: 2 sales, newest 2026-11-30 at $8,600
+- **PSA 6**: 2 sales, newest 2026-12-02 at $5,650
 - **PSA 5**: 1 sale, newest 2026-11-30 at $4,560
-- **PSA 4**: 1 sale, newest 2026-12-03 at $4,300
+- **PSA 4**: 2 sales, newest 2026-12-03 at $4,300
 
 ## 2004 Pokémon EX Team Rocket Returns Jumpluff #11 Holo
 `jumpluff-ex-team-rocket-returns-holo-11` · checked 2026-12-05 · -
@@ -14010,7 +14012,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `rockets-snorlax-ex-ex-team-rocket-returns-holo-104` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-05-07 at $24,000
-- **PSA 9**: 1 sale, newest 2026-11-30 at $7,200
+- **PSA 9**: 2 sales, newest 2026-12-04 at $8,100
 - **PSA 4**: 1 sale, newest 2026-11-30 at $1,290
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $2,160
 - **CGC 8**: 1 sale, newest 2024-07-03 at $362
@@ -14034,18 +14036,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2004 Pokémon EX Team Rocket Returns Torchic Gold Star #108
 `torchic-team-rocket-returns-gold-star-108` · checked 2026-12-05 · eBay (3-year)
-> ⚠️ PSA 4 sells above PSA 6 ($15,300 vs $9,900): check those sales are this card and grade
+> ⚠️ PSA 5 sells above PSA 6 ($14,000 vs $9,300): check those sales are this card and grade
+> ⚠️ PSA 4 sells above PSA 6 ($15,300 vs $9,300): check those sales are this card and grade
 > ⚠️ PSA 2 sells above PSA 3 ($12,500 vs $7,750): check those sales are this card and grade
 
 - **PSA 10**: 1 sale, newest 2024-12-07 at $35,000
+- **PSA 9**: 1 sale, newest 2026-12-02 at $50,100
 - **PSA 8**: 5 sales, newest 2026-11-30 at $23,400
-- **PSA 7**: 9 sales, newest 2026-11-25 at $13,999
-- **PSA 6**: 11 sales, newest 2026-11-30 at $9,300
+- **PSA 7**: 10 sales, newest 2026-11-29 at $12,606
+- **PSA 6**: 12 sales, newest 2026-12-03 at $8,483
 - **PSA 5**: 9 sales, newest 2026-11-30 at $8,400
 - **PSA 4**: 6 sales, newest 2026-11-29 at $6,855
 - **PSA 3**: 4 sales, newest 2026-11-30 at $4,920
 - **PSA 2**: 5 sales, newest 2026-11-28 at $3,200
-- **PSA 1**: 6 sales, newest 2026-11-22 at $4,150
+- **PSA 1**: 7 sales, newest 2026-11-30 at $9,200
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $11,700
 - **CGC 3**: 1 sale, newest 2022-09-14 at $480
 - **CGC 5.5**: 1 sale, newest 2026-12-03 at $5,100
