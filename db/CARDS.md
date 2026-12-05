@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1531 cards, 23095 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1538 cards, 23152 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14050,6 +14050,58 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 8 sales, newest 2026-11-09 at $228
 - **PSA 7**: 1 sale, newest 2026-09-28 at $195
 - **PSA 6**: 1 sale, newest 2026-12-03 at $73
+
+## 2006 Pokémon POP Series 4 Combusken #6 Holo
+`combusken-pop-series-4-holo-6` · checked 2026-12-05 · -
+
+- **PSA 8**: 2 sales, newest 2026-11-29 at $268
+
+## 2006 Pokémon POP Series 4 Deoxys #2 Holo
+`deoxys-pop-series-4-holo-2` · checked 2026-12-05 · -
+
+- **PSA 9**: 5 sales, newest 2026-11-29 at $3,050
+- **PSA 8**: 2 sales, newest 2026-06-15 at $398
+- **PSA 7**: 1 sale, newest 2026-05-24 at $325
+- **PSA 5**: 1 sale, newest 2026-08-07 at $75
+- **PSA 3**: 1 sale, newest 2026-10-16 at $112
+- **PSA 1**: 3 sales, newest 2026-08-19 at $90
+
+## 2006 Pokémon POP Series 4 Flygon #3 Holo
+`flygon-pop-series-4-holo-3` · checked 2026-12-05 · -
+
+- **PSA 9**: 6 sales, newest 2026-03-25 at $120
+- **PSA 8**: 4 sales, newest 2026-11-08 at $500
+- **PSA 7**: 1 sale, newest 2026-11-08 at $200
+
+## 2006 Pokémon POP Series 4 Mew #4 Holo
+`mew-pop-series-4-holo-4` · checked 2026-12-05 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-11 at $5,495
+- **PSA 8**: 7 sales, newest 2026-11-23 at $1,020
+- **PSA 7**: 1 sale, newest 2026-08-31 at $399
+- **PSA 6**: 4 sales, newest 2026-12-02 at $300
+- **PSA 5**: 2 sales, newest 2026-11-30 at $210
+- **PSA 4**: 2 sales, newest 2026-11-19 at $144
+- **PSA 2**: 1 sale, newest 2026-09-24 at $190
+- **PSA 1**: 1 sale, newest 2026-02-03 at $60
+
+## 2006 Pokémon POP Series 4 Mudkip #11 Holo
+`mudkip-pop-series-4-holo-11` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $480
+
+## 2006 Pokémon POP Series 4 Pikachu #13 Holo
+`pikachu-pop-series-4-holo-13` · checked 2026-12-05 · -
+
+- **PSA 8**: 3 sales, newest 2026-11-30 at $780
+- **PSA 7**: 3 sales, newest 2026-06-26 at $370
+- **PSA 6**: 1 sale, newest 2026-11-16 at $372
+
+## 2006 Pokémon POP Series 4 Squirtle #14 Holo
+`squirtle-pop-series-4-holo-14` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-26 at $1,890
+- **PSA 8**: 1 sale, newest 2026-08-03 at $148
 
 ## 2007 Pokémon Japanese Dawn Dash 1st Edition Glaceon Lv.X Holo
 `glaceon-lv-x-japanese-dawn-dash-1st-edition-holo` · checked 2026-12-05 · -

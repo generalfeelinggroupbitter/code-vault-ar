@@ -1,0 +1,47 @@
+{
+ "id": "combusken-pop-series-4-holo-6",
+ "name": "2006 Pokémon POP Series 4 Combusken #6 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "COMBUSKEN",
+  "POP",
+  "SERIES 4",
+  "6"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 2",
+  "SERIES 3",
+  "SERIES 5",
+  "NON-HOLO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 268.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "PSA 8",
+   "usd": 128.0,
+   "v": "Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}

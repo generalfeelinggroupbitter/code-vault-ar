@@ -1,0 +1,47 @@
+{
+ "id": "squirtle-pop-series-4-holo-14",
+ "name": "2006 Pokémon POP Series 4 Squirtle #14 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SQUIRTLE",
+  "POP",
+  "SERIES 4",
+  "14"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 2",
+  "SERIES 3",
+  "SERIES 5",
+  "NON-HOLO"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 1890.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 8",
+   "usd": 147.5,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}
