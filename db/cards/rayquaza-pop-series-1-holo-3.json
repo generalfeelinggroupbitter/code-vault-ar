@@ -53,6 +53,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 8108,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-09-26",
    "g": "PSA 5",
    "usd": 275,
@@ -62,6 +68,96 @@
    "d": "2026-08-16",
    "g": "PSA 1",
    "usd": 105.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 10",
+   "usd": 13000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 10",
+   "usd": 1645,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 9999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 10",
+   "usd": 6000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 10",
+   "usd": 2750,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-20",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-01",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-19",
+   "g": "PSA 10",
+   "usd": 5161,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-16",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-17",
+   "g": "PSA 10",
+   "usd": 3686,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-17",
+   "g": "PSA 10",
+   "usd": 2275,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 1225,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-16",
+   "g": "PSA 10",
+   "usd": 545,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-07",
+   "g": "PSA 10",
+   "usd": 795.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-13",
+   "g": "PSA 10",
+   "usd": 360,
    "v": "eBay (auction)"
   },
   {
@@ -75,6 +171,13 @@
    "g": "PSA 10",
    "usd": 718.75,
    "v": "Heritage (auction, incl. premium)"
+  },
+  {
+   "d": "2024-03-15",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "eBay (auction)"
   }
- ]
+ ],
+ "note": "High-price note: 2026 PSA 10 eBay sales rose sharply ($5,000 Jan, $9,999.99 Mar, $13,000 27 Apr, $8,108 auction 4 Nov), more than 2x earlier PSA 10 sales ($450-$5,161 in 2024-25). Kept all as real sales read from the eBay sold list, lot pages not checked. Left out: the 2004 'Non-Holo' $295 row."
 }

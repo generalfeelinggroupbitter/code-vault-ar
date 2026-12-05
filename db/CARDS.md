@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1632 cards, 23758 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1632 cards, 23777 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14112,7 +14112,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon POP Series 1 Rayquaza #3 Holo
 `rayquaza-pop-series-1-holo-3` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2024-12-19 at $450
+- **PSA 10**: 19 sales, newest 2026-11-04 at $8,108
 - **PSA 7**: 2 sales, newest 2026-12-02 at $450
 - **PSA 5**: 2 sales, newest 2026-12-03 at $250
 - **PSA 1**: 2 sales, newest 2026-12-01 at $126
@@ -14745,6 +14745,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon POP Series 6 Piplup #15 Holo
 `piplup-pop-series-6-holo-15` · checked 2026-12-05 · -
 
+- **PSA 10**: 2 sales, newest 2026-10-13 at $18,500
 - **PSA 9**: 1 sale, newest 2026-09-25 at $1,700
 
 ## 2007 Pokémon POP Series 6 Turtwig #17 Holo
