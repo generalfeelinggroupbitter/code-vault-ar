@@ -59,6 +59,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2025-12-09",
+   "g": "PSA 7",
+   "usd": 2000.0,
+   "v": "eBay"
+  },
+  {
    "d": "2025-03-26",
    "g": "PSA 8",
    "usd": 1375,
@@ -86,12 +92,14 @@
  "searched": [
   "Fanatics",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "sources": [
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06",
- "note": "PSA 10 $3,240 on 2022-12-02 is more than 2x the next-lower sale (PSA 9 $960 / PSA 8 $1,375 are other grades), lot page not checked.",
+ "note": "PSA 10 $3,240 on 2022-12-02 is more than 2x the next-lower sale (PSA 9 $960 / PSA 8 $1,375 are other grades), lot page not checked. PSA 9 $8,400 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($960), lot page not checked; PSA 10 $81,000 on 2026-11-20 is more than 2x the next-lower PSA 10 sale ($3,240), lot page not checked.",
  "certs": {}
 }

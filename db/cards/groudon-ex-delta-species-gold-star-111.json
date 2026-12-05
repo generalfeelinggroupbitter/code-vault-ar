@@ -61,6 +61,12 @@
    "v": "Heritage"
   },
   {
+   "d": "2026-01-06",
+   "g": "PSA 7",
+   "usd": 2000.0,
+   "v": "eBay"
+  },
+  {
    "d": "2025-07-21",
    "g": "CGC 8.5",
    "usd": 2150.0,
@@ -97,7 +103,9 @@
  ],
  "searched": [
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 9 $1,966 on 2025-06-02 is more than 2x the next-lower PSA 9 sale ($960), lot page not checked; PSA 9 $7,500 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($2,750), lot page not checked."
 }

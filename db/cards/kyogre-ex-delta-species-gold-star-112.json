@@ -89,6 +89,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2025-10-05",
+   "g": "PSA 7",
+   "usd": 2500.0,
+   "v": "eBay"
+  },
+  {
    "d": "2022-06-11",
    "g": "PSA 9",
    "usd": 900,
@@ -97,12 +103,14 @@
  ],
  "searched": [
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "sources": [
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06",
- "note": "",
+ "note": "High-price notes: PSA 9 $10,800 on 2026-11-09 is more than 2x the next-lower PSA 9 sale ($900), lot page not checked.",
  "certs": {}
 }

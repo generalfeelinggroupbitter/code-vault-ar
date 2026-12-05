@@ -36,6 +36,12 @@
    "v": "eBay"
   },
   {
+   "d": "2026-01-28",
+   "g": "PSA 7",
+   "usd": 255.69,
+   "v": "eBay"
+  },
+  {
    "d": "2025-10-03",
    "g": "PSA 8",
    "usd": 462.77,
@@ -62,5 +68,6 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 7 $990 on 2026-11-09 is more than 2x the next-lower PSA 7 sale ($256), lot page not checked; PSA 9 $775 on 2026-02-16 is more than 2x the next-lower PSA 9 sale ($188), lot page not checked."
 }
