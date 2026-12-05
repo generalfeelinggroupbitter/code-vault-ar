@@ -21,10 +21,18 @@
   "eBay"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Goldin"
  ],
  "asOf": "2026-12-06",
  "sales": [
+  {
+   "d": "2026-03-18",
+   "g": "PSA 8",
+   "usd": 249.0,
+   "v": "eBay"
+  },
   {
    "d": "2026-03-15",
    "g": "PSA 9",

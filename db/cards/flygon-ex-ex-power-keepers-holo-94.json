@@ -18,10 +18,11 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "Heritage",
+  "Goldin"
  ],
  "asOf": "2026-12-06",
  "sales": [
@@ -38,10 +39,40 @@
    "v": "eBay"
   },
   {
+   "d": "2026-08-27",
+   "g": "CGC 10",
+   "usd": 525.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 10",
+   "usd": 3125.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-11-14",
+   "g": "PSA 8",
+   "usd": 122.5,
+   "v": "eBay"
+  },
+  {
    "d": "2025-10-18",
    "g": "PSA 10",
    "usd": 2000.0,
    "v": "eBay"
+  },
+  {
+   "d": "2024-07-07",
+   "g": "CGC 9.5",
+   "usd": 102.51,
+   "v": "eBay"
+  },
+  {
+   "d": "2022-10-19",
+   "g": "CGC 9.5",
+   "usd": 124.0,
+   "v": "Heritage (auction)"
   }
  ]
 }

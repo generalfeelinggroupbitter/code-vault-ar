@@ -18,18 +18,27 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "Alt"
  ],
  "searched": [
-  "eBay"
+  "Alt",
+  "Heritage",
+  "Goldin"
  ],
  "asOf": "2026-12-06",
  "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 4200.0,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2026-02-09",
    "g": "PSA 10",
    "usd": 464.97,
    "v": "eBay"
   }
- ]
+ ],
+ "note": "High-price notes: PSA 10 $4,200 on 2026-11-29 is more than 2x the next-lower PSA 10 sale ($465), lot page not checked"
 }

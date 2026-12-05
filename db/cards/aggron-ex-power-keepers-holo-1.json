@@ -1,0 +1,37 @@
+{
+ "id": "aggron-ex-power-keepers-holo-1",
+ "name": "2007 Pokémon EX Power Keepers Aggron #1 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "AGGRON",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Alt",
+  "Heritage",
+  "Goldin"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1769.0,
+   "v": "Alt (auction)"
+  }
+ ]
+}

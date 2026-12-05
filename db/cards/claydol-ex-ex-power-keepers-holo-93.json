@@ -18,17 +18,36 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "Heritage",
+  "Goldin"
  ],
  "asOf": "2026-12-06",
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 2280.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "CGC 9.5",
+   "usd": 152.5,
+   "v": "eBay"
+  },
+  {
    "d": "2026-07-27",
    "g": "PSA 10",
    "usd": 1750.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-12-14",
+   "g": "PSA 8",
+   "usd": 100.0,
    "v": "eBay"
   },
   {
@@ -54,6 +73,12 @@
    "g": "PSA 10",
    "usd": 220.0,
    "v": "eBay"
+  },
+  {
+   "d": "2022-10-19",
+   "g": "CGC 9.5",
+   "usd": 104.0,
+   "v": "Heritage (auction)"
   }
  ],
  "note": "High-price notes: PSA 10 $1,750 on 2026-07-27 is more than 2x the next-lower PSA 10 sale ($600), lot page not checked"

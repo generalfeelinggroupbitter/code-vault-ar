@@ -1,0 +1,49 @@
+{
+ "id": "altaria-ex-power-keepers-holo-2",
+ "name": "2007 Pokémon EX Power Keepers Altaria #2 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ALTARIA",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Alt"
+ ],
+ "searched": [
+  "Alt",
+  "Heritage",
+  "Goldin"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1775.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1980.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1586.0,
+   "v": "Alt (auction)"
+  }
+ ]
+}

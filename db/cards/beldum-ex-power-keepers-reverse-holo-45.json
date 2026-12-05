@@ -1,0 +1,37 @@
+{
+ "id": "beldum-ex-power-keepers-reverse-holo-45",
+ "name": "2007 Pokémon EX Power Keepers Beldum #45 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BELDUM",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay",
+  "Heritage",
+  "Goldin"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-05-24",
+   "g": "CGC 10",
+   "usd": 79.89,
+   "v": "eBay"
+  }
+ ]
+}

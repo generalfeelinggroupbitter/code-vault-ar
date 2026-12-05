@@ -18,10 +18,11 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "Goldin"
  ],
  "searched": [
-  "eBay"
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-06",
  "sales": [
@@ -36,6 +37,13 @@
    "g": "PSA 10",
    "usd": 2170.0,
    "v": "eBay"
+  },
+  {
+   "d": "2023-05-19",
+   "g": "PSA 10",
+   "usd": 210.0,
+   "v": "Goldin (auction)"
   }
- ]
+ ],
+ "note": "High-price notes: PSA 10 $2,170 on 2025-12-21 is more than 2x the next-lower PSA 10 sale ($210), lot page not checked"
 }

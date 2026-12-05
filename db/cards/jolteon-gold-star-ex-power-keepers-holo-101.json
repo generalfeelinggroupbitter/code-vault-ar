@@ -18,13 +18,56 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "Goldin"
  ],
  "searched": [
-  "eBay"
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-06",
  "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 4",
+   "usd": 1225.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 9",
+   "usd": 6350.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 4",
+   "usd": 1125.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 7",
+   "usd": 2370.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 5400.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 3839.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 4",
+   "usd": 1375.0,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2026-08-20",
    "g": "PSA 9",
@@ -50,6 +93,12 @@
    "v": "eBay"
   },
   {
+   "d": "2025-08-31",
+   "g": "PSA 8",
+   "usd": 1699.99,
+   "v": "eBay"
+  },
+  {
    "d": "2025-08-27",
    "g": "PSA 9",
    "usd": 2600.0,
@@ -60,6 +109,43 @@
    "g": "PSA 9",
    "usd": 2300.0,
    "v": "eBay"
+  },
+  {
+   "d": "2023-10-25",
+   "g": "PSA 3",
+   "usd": 124.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-09-23",
+   "g": "CGC 10",
+   "usd": 1375.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-12",
+   "g": "PSA 8",
+   "usd": 312.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "CGC 8",
+   "usd": 492.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-02-24",
+   "g": "BGS Pristine 10",
+   "usd": 4800.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2022-02-22",
+   "g": "CGC 8",
+   "usd": 336.0,
+   "v": "Heritage (auction)"
   }
- ]
+ ],
+ "note": "High-price notes: PSA 8 $1,700 on 2025-08-31 is more than 2x the next-lower PSA 8 sale ($312), lot page not checked; PSA 8 $3,839 on 2026-11-29 is more than 2x the next-lower PSA 8 sale ($1,700), lot page not checked"
 }

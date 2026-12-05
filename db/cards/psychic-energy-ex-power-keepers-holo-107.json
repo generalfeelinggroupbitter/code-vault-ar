@@ -1,0 +1,37 @@
+{
+ "id": "psychic-energy-ex-power-keepers-holo-107",
+ "name": "2007 Pokémon EX Power Keepers Psychic Energy #107 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PSYCHIC ENERGY",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay",
+  "Heritage",
+  "Goldin"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-08-04",
+   "g": "CGC 10",
+   "usd": 60.0,
+   "v": "eBay"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "kabuto-ex-power-keepers-reverse-holo-51",
+ "name": "2007 Pokémon EX Power Keepers Kabuto #51 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KABUTO",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay",
+  "Heritage",
+  "Goldin"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-03-03",
+   "g": "CGC 10",
+   "usd": 99.95,
+   "v": "eBay"
+  }
+ ]
+}

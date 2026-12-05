@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2260 cards, 26496 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2265 cards, 26605 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18402,10 +18402,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-08-03 at $148
 
 ## 2007 Pokémon EX Power Keepers Absol ex #92 Holo
-`absol-ex-ex-power-keepers-holo-92` · checked 2026-12-06 · eBay
+`absol-ex-ex-power-keepers-holo-92` · checked 2026-12-06 · Heritage
 
 - **PSA 10**: 3 sales, newest 2025-12-16 at $2,222
 - **PSA 9**: 3 sales, newest 2026-08-12 at $375
+- **CGC 9.5**: 2 sales, newest 2026-06-10 at $350
+
+## 2007 Pokémon EX Power Keepers Aggron #1 Holo
+`aggron-ex-power-keepers-holo-1` · checked 2026-12-06 · Alt
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $1,769
+
+## 2007 Pokémon EX Power Keepers Altaria #2 Holo
+`altaria-ex-power-keepers-holo-2` · checked 2026-12-06 · Alt
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $1,775
 
 ## 2007 Pokémon EX Power Keepers Anorith #26 Reverse Holo
 `anorith-ex-power-keepers-reverse-holo-26` · checked 2026-12-06 · eBay
@@ -18413,9 +18424,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-11-13 at $72
 
 ## 2007 Pokémon EX Power Keepers Armaldo #3 Holo
-`armaldo-ex-power-keepers-holo-3` · checked 2026-12-06 · eBay
+`armaldo-ex-power-keepers-holo-3` · checked 2026-12-06 · Alt
 
-- **PSA 10**: 1 sale, newest 2025-12-23 at $209
+- **PSA 10**: 2 sales, newest 2026-11-29 at $1,678
 
 ## 2007 Pokémon EX Power Keepers Baltoy #44 Reverse Holo
 `baltoy-ex-power-keepers-reverse-holo-44` · checked 2026-12-06 · eBay
@@ -18423,20 +18434,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-07-16 at $120
 
 ## 2007 Pokémon EX Power Keepers Banette #4 Holo
-`banette-ex-power-keepers-holo-4` · checked 2026-12-06 · eBay
+`banette-ex-power-keepers-holo-4` · checked 2026-12-06 · Alt
 
+- **PSA 10**: 1 sale, newest 2026-11-29 at $1,294
 - **PSA 9**: 1 sale, newest 2026-07-21 at $68
 
-## 2007 Pokémon EX Power Keepers Blaziken #5 Holo
-`blaziken-ex-power-keepers-holo-5` · checked 2026-12-06 · eBay
+## 2007 Pokémon EX Power Keepers Beldum #45 Reverse Holo
+`beldum-ex-power-keepers-reverse-holo-45` · checked 2026-12-06 · eBay
 
-- **PSA 10**: 1 sale, newest 2026-09-09 at $3,000
+- **CGC 10**: 1 sale, newest 2026-05-24 at $80
+
+## 2007 Pokémon EX Power Keepers Blaziken #5 Holo
+`blaziken-ex-power-keepers-holo-5` · checked 2026-12-06 · Alt
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $1,952
 - **PSA 9**: 2 sales, newest 2026-10-03 at $500
 
 ## 2007 Pokémon EX Power Keepers Blaziken #5 Reverse Holo
 `blaziken-ex-power-keepers-reverse-holo-5` · checked 2026-12-06 · eBay
 
 - **PSA 9**: 1 sale, newest 2026-03-15 at $310
+- **PSA 8**: 1 sale, newest 2026-03-18 at $249
 
 ## 2007 Pokémon EX Power Keepers Carvanha #47 Reverse Holo
 `carvanha-ex-power-keepers-reverse-holo-47` · checked 2026-12-06 · eBay
@@ -18444,19 +18462,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-21 at $300
 
 ## 2007 Pokémon EX Power Keepers Charizard #6 Holo
-`charizard-ex-power-keepers-holo-6` · checked 2026-12-06 · eBay
+`charizard-ex-power-keepers-holo-6` · checked 2026-12-06 · Heritage
 
-- **PSA 10**: 2 sales, newest 2026-01-02 at $3,900
-- **PSA 9**: 2 sales, newest 2026-07-14 at $903
+- **PSA 10**: 4 sales, newest 2026-01-02 at $3,900
+- **PSA 9**: 3 sales, newest 2026-07-14 at $903
+- **PSA 8**: 4 sales, newest 2026-04-08 at $388
+- **CGC 9.5**: 1 sale, newest 2022-11-30 at $504
+- **CGC 9**: 1 sale, newest 2026-12-02 at $550
+- **CGC 6**: 1 sale, newest 2026-10-31 at $260
 
 ## 2007 Pokémon EX Power Keepers Charizard #6 Reverse Holo
-`charizard-ex-power-keepers-reverse-holo-6` · checked 2026-12-06 · eBay
+`charizard-ex-power-keepers-reverse-holo-6` · checked 2026-12-06 · Heritage
 
+- **PSA 10**: 1 sale, newest 2026-11-29 at $25,348
 - **PSA 9**: 7 sales, newest 2026-10-05 at $4,000
+- **PSA 8**: 3 sales, newest 2025-08-01 at $205
+- **CGC 9**: 3 sales, newest 2026-01-02 at $450
+- **CGC 8.5**: 1 sale, newest 2026-03-15 at $312
 
 ## 2007 Pokémon EX Power Keepers Charmander #48 Reverse Holo
-`charmander-ex-power-keepers-reverse-holo-48` · checked 2026-12-06 · eBay
+`charmander-ex-power-keepers-reverse-holo-48` · checked 2026-12-06 · Alt
 
+- **PSA 10**: 1 sale, newest 2026-11-29 at $6,600
 - **PSA 9**: 1 sale, newest 2026-02-24 at $204
 
 ## 2007 Pokémon EX Power Keepers Charmeleon #28 Reverse Holo
@@ -18476,10 +18503,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-08-12 at $315
 
 ## 2007 Pokémon EX Power Keepers Claydol ex #93 Holo
-`claydol-ex-ex-power-keepers-holo-93` · checked 2026-12-06 · eBay
+`claydol-ex-ex-power-keepers-holo-93` · checked 2026-12-06 · Heritage
 
-- **PSA 10**: 4 sales, newest 2026-07-27 at $1,750
+- **PSA 10**: 5 sales, newest 2026-12-03 at $2,280
 - **PSA 9**: 1 sale, newest 2025-05-05 at $85
+- **PSA 8**: 1 sale, newest 2025-12-14 at $100
+- **CGC 9.5**: 2 sales, newest 2026-07-29 at $152
 
 ## 2007 Pokémon EX Power Keepers Combusken #29 Reverse Holo
 `combusken-ex-power-keepers-reverse-holo-29` · checked 2026-12-06 · eBay
@@ -18487,14 +18516,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-05-10 at $965
 
 ## 2007 Pokémon EX Power Keepers Cradily #7 Holo
-`cradily-ex-power-keepers-holo-7` · checked 2026-12-06 · eBay
+`cradily-ex-power-keepers-holo-7` · checked 2026-12-06 · Alt
 
+- **PSA 10**: 1 sale, newest 2026-11-29 at $488
 - **PSA 9**: 1 sale, newest 2026-06-17 at $79
 
 ## 2007 Pokémon EX Power Keepers Delcatty #8 Holo
-`delcatty-ex-power-keepers-holo-8` · checked 2026-12-06 · eBay
+`delcatty-ex-power-keepers-holo-8` · checked 2026-12-06 · Alt
 
-- **PSA 10**: 1 sale, newest 2024-03-21 at $178
+- **PSA 10**: 2 sales, newest 2026-11-29 at $1,220
 
 ## 2007 Pokémon EX Power Keepers Delcatty #8 Reverse Holo
 `delcatty-ex-power-keepers-reverse-holo-8` · checked 2026-12-06 · eBay
@@ -18527,20 +18557,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-03-25 at $89
 
 ## 2007 Pokémon EX Power Keepers Flareon Gold Star #100 Holo
-`flareon-gold-star-ex-power-keepers-holo-100` · checked 2026-12-06 · eBay
+`flareon-gold-star-ex-power-keepers-holo-100` · checked 2026-12-06 · Heritage
 
-- **PSA 9**: 6 sales, newest 2026-06-28 at $4,850
-- **PSA 4**: 1 sale, newest 2025-10-15 at $800
+- **PSA 9**: 8 sales, newest 2026-11-29 at $5,100
+- **PSA 8**: 2 sales, newest 2026-11-29 at $3,750
+- **PSA 6**: 1 sale, newest 2026-11-29 at $2,190
+- **PSA 5**: 6 sales, newest 2026-12-04 at $1,900
+- **PSA 4**: 2 sales, newest 2026-11-29 at $1,440
+- **PSA 2**: 1 sale, newest 2026-11-29 at $1,175
+- **CGC 9**: 2 sales, newest 2025-02-28 at $835
+- **CGC 8**: 1 sale, newest 2024-06-05 at $475
 
 ## 2007 Pokémon EX Power Keepers Flygon ex #94 Holo
-`flygon-ex-ex-power-keepers-holo-94` · checked 2026-12-06 · eBay
+`flygon-ex-ex-power-keepers-holo-94` · checked 2026-12-06 · Heritage
 
-- **PSA 10**: 1 sale, newest 2025-10-18 at $2,000
+- **PSA 10**: 2 sales, newest 2026-05-14 at $3,125
 - **PSA 9**: 2 sales, newest 2026-09-23 at $550
+- **PSA 8**: 1 sale, newest 2025-11-14 at $122
+- **CGC 10**: 1 sale, newest 2026-08-27 at $525
+- **CGC 9.5**: 2 sales, newest 2024-07-07 at $103
 
 ## 2007 Pokémon EX Power Keepers Gardevoir #9 Holo
-`gardevoir-ex-power-keepers-holo-9` · checked 2026-12-06 · eBay
+`gardevoir-ex-power-keepers-holo-9` · checked 2026-12-06 · Alt
 
+- **PSA 10**: 1 sale, newest 2026-11-29 at $2,595
 - **PSA 9**: 1 sale, newest 2026-05-10 at $113
 
 ## 2007 Pokémon EX Power Keepers Gardevoir #9 Reverse Holo
@@ -18555,13 +18595,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-05 at $285
 
 ## 2007 Pokémon EX Power Keepers Jolteon Gold Star #101 Holo
-`jolteon-gold-star-ex-power-keepers-holo-101` · checked 2026-12-06 · eBay
+`jolteon-gold-star-ex-power-keepers-holo-101` · checked 2026-12-06 · Goldin
 
-- **PSA 9**: 6 sales, newest 2026-08-20 at $5,350
+- **PSA 9**: 8 sales, newest 2026-12-01 at $6,350
+- **PSA 8**: 3 sales, newest 2026-11-29 at $3,839
+- **PSA 7**: 1 sale, newest 2026-11-29 at $2,370
+- **PSA 4**: 3 sales, newest 2026-12-02 at $1,225
+- **PSA 3**: 1 sale, newest 2023-10-25 at $124
+- **CGC 10**: 1 sale, newest 2023-09-23 at $1,375
+- **CGC 8**: 2 sales, newest 2022-06-11 at $492
+- **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $4,800
+
+## 2007 Pokémon EX Power Keepers Kabuto #51 Reverse Holo
+`kabuto-ex-power-keepers-reverse-holo-51` · checked 2026-12-06 · eBay
+
+- **CGC 10**: 1 sale, newest 2026-03-03 at $100
 
 ## 2007 Pokémon EX Power Keepers Kabutops #10 Holo
-`kabutops-ex-power-keepers-holo-10` · checked 2026-12-06 · eBay
+`kabutops-ex-power-keepers-holo-10` · checked 2026-12-06 · Alt
 
+- **PSA 10**: 1 sale, newest 2026-11-29 at $1,403
 - **PSA 9**: 2 sales, newest 2026-07-11 at $123
 - **PSA 8**: 1 sale, newest 2026-05-22 at $114
 
@@ -18578,9 +18631,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2025-05-26 at $120
 
 ## 2007 Pokémon EX Power Keepers Machamp #11 Holo
-`machamp-ex-power-keepers-holo-11` · checked 2026-12-06 · eBay
+`machamp-ex-power-keepers-holo-11` · checked 2026-12-06 · Alt
 
-- **PSA 10**: 1 sale, newest 2026-02-09 at $465
+- **PSA 10**: 2 sales, newest 2026-11-29 at $4,200
 
 ## 2007 Pokémon EX Power Keepers Machamp #11 Reverse Holo
 `machamp-ex-power-keepers-reverse-holo-11` · checked 2026-12-06 · eBay
@@ -18598,10 +18651,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-03-24 at $850
 
 ## 2007 Pokémon EX Power Keepers Metagross ex #95 Holo
-`metagross-ex-ex-power-keepers-holo-95` · checked 2026-12-06 · eBay
+`metagross-ex-ex-power-keepers-holo-95` · checked 2026-12-06 · Heritage
 
 - **PSA 10**: 4 sales, newest 2026-08-29 at $4,600
 - **PSA 9**: 4 sales, newest 2026-07-30 at $355
+- **PSA 8**: 1 sale, newest 2026-03-01 at $154
+- **CGC 9.5**: 1 sale, newest 2022-11-23 at $129
 
 ## 2007 Pokémon EX Power Keepers Metang #35 Reverse Holo
 `metang-ex-power-keepers-reverse-holo-35` · checked 2026-12-06 · eBay
@@ -18614,20 +18669,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-09-14 at $600
 
 ## 2007 Pokémon EX Power Keepers Pichu #21 Reverse Holo
-`pichu-ex-power-keepers-reverse-holo-21` · checked 2026-12-06 · eBay
+`pichu-ex-power-keepers-reverse-holo-21` · checked 2026-12-06 · Alt
 
-- **PSA 10**: 1 sale, newest 2024-04-25 at $264
+- **PSA 10**: 2 sales, newest 2026-11-29 at $9,000
+- **CGC 10**: 1 sale, newest 2026-03-05 at $170
 
 ## 2007 Pokémon EX Power Keepers Pikachu #57 Reverse Holo
-`pikachu-ex-power-keepers-reverse-holo-57` · checked 2026-12-06 · eBay
+`pikachu-ex-power-keepers-reverse-holo-57` · checked 2026-12-06 · Goldin
 
-- **PSA 10**: 1 sale, newest 2025-12-21 at $2,170
+- **PSA 10**: 2 sales, newest 2025-12-21 at $2,170
 - **PSA 9**: 1 sale, newest 2026-05-14 at $677
 
 ## 2007 Pokémon EX Power Keepers Poochyena #58 Reverse Holo
 `poochyena-ex-power-keepers-reverse-holo-58` · checked 2026-12-06 · eBay
 
 - **PSA 10**: 1 sale, newest 2026-08-04 at $810
+
+## 2007 Pokémon EX Power Keepers Psychic Energy #107 Holo
+`psychic-energy-ex-power-keepers-holo-107` · checked 2026-12-06 · eBay
+
+- **CGC 10**: 1 sale, newest 2026-08-04 at $60
 
 ## 2007 Pokémon EX Power Keepers Raichu #12 Holo
 `raichu-ex-power-keepers-holo-12` · checked 2026-12-06 · eBay
@@ -18636,9 +18697,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-08-09 at $126
 
 ## 2007 Pokémon EX Power Keepers Raichu #12 Reverse Holo
-`raichu-ex-power-keepers-reverse-holo-12` · checked 2026-12-06 · eBay
+`raichu-ex-power-keepers-reverse-holo-12` · checked 2026-12-06 · Goldin
 
+- **PSA 10**: 1 sale, newest 2023-05-19 at $114
 - **PSA 9**: 2 sales, newest 2026-09-23 at $500
+- **PSA 8**: 1 sale, newest 2026-03-21 at $110
 
 ## 2007 Pokémon EX Power Keepers Sableye #22 Reverse Holo
 `sableye-ex-power-keepers-reverse-holo-22` · checked 2026-12-06 · eBay
@@ -18646,10 +18709,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-04 at $1,000
 
 ## 2007 Pokémon EX Power Keepers Salamence ex #96 Holo
-`salamence-ex-ex-power-keepers-holo-96` · checked 2026-12-06 · eBay
+`salamence-ex-ex-power-keepers-holo-96` · checked 2026-12-06 · Heritage
 
 - **PSA 10**: 4 sales, newest 2026-10-17 at $711
 - **PSA 9**: 1 sale, newest 2026-05-31 at $525
+- **PSA 8**: 4 sales, newest 2026-02-17 at $194
+- **CGC 10**: 1 sale, newest 2026-08-23 at $789
+- **CGC 9**: 2 sales, newest 2025-03-13 at $148
+- **CGC 8**: 1 sale, newest 2022-08-17 at $109
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $300
 
 ## 2007 Pokémon EX Power Keepers Sharpedo #38 Reverse Holo
 `sharpedo-ex-power-keepers-reverse-holo-38` · checked 2026-12-06 · eBay
@@ -18663,21 +18731,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-05-10 at $80
 
 ## 2007 Pokémon EX Power Keepers Shiftry ex #97 Holo
-`shiftry-ex-ex-power-keepers-holo-97` · checked 2026-12-06 · eBay
+`shiftry-ex-ex-power-keepers-holo-97` · checked 2026-12-06 · Heritage
 
 - **PSA 10**: 5 sales, newest 2026-11-03 at $4,800
-- **PSA 9**: 1 sale, newest 2025-04-09 at $63
+- **PSA 9**: 2 sales, newest 2025-04-09 at $63
+- **CGC 9**: 1 sale, newest 2026-04-01 at $80
+- **CGC 8.5**: 1 sale, newest 2026-10-06 at $100
 
 ## 2007 Pokémon EX Power Keepers Skarmory ex #98 Holo
-`skarmory-ex-ex-power-keepers-holo-98` · checked 2026-12-06 · eBay
+`skarmory-ex-ex-power-keepers-holo-98` · checked 2026-12-06 · Heritage
 
 - **PSA 10**: 4 sales, newest 2026-02-20 at $1,450
 - **PSA 9**: 2 sales, newest 2025-12-11 at $110
+- **CGC 9.5**: 1 sale, newest 2022-10-19 at $109
 
 ## 2007 Pokémon EX Power Keepers Slaking #13 Holo
-`slaking-ex-power-keepers-holo-13` · checked 2026-12-06 · eBay
+`slaking-ex-power-keepers-holo-13` · checked 2026-12-06 · Alt
 
-- **PSA 10**: 1 sale, newest 2026-11-14 at $1,100
+- **PSA 10**: 3 sales, newest 2026-11-29 at $732
+- **CGC 10**: 1 sale, newest 2026-03-19 at $59
 
 ## 2007 Pokémon EX Power Keepers Slaking #13 Reverse Holo
 `slaking-ex-power-keepers-reverse-holo-13` · checked 2026-12-06 · eBay
@@ -18690,10 +18762,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-03-03 at $120
 
 ## 2007 Pokémon EX Power Keepers Vaporeon Gold Star #102 Holo
-`vaporeon-gold-star-ex-power-keepers-holo-102` · checked 2026-12-06 · eBay
+`vaporeon-gold-star-ex-power-keepers-holo-102` · checked 2026-12-06 · Heritage
 
 - **PSA 10**: 1 sale, newest 2026-02-24 at $25,000
 - **PSA 9**: 2 sales, newest 2026-03-20 at $3,550
+- **PSA 8**: 4 sales, newest 2026-03-09 at $1,999
+- **CGC 9**: 1 sale, newest 2022-06-11 at $630
 
 ## 2007 Pokémon EX Power Keepers Vigoroth #41 Reverse Holo
 `vigoroth-ex-power-keepers-reverse-holo-41` · checked 2026-12-06 · eBay
@@ -18701,10 +18775,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-11-13 at $100
 
 ## 2007 Pokémon EX Power Keepers Walrein ex #99 Holo
-`walrein-ex-ex-power-keepers-holo-99` · checked 2026-12-06 · eBay
+`walrein-ex-ex-power-keepers-holo-99` · checked 2026-12-06 · Heritage
 
-- **PSA 10**: 2 sales, newest 2026-10-10 at $12,500
+- **PSA 10**: 3 sales, newest 2026-11-29 at $2,130
 - **PSA 9**: 2 sales, newest 2026-03-11 at $200
+- **PSA 8**: 1 sale, newest 2026-02-04 at $76
+- **CGC 9.5**: 1 sale, newest 2022-10-05 at $169
+- **CGC 8.5**: 1 sale, newest 2026-04-29 at $100
+- **CGC 8**: 1 sale, newest 2026-09-30 at $100
 
 ## 2007 Pokémon EX Power Keepers Water Energy #105 Holo
 `water-energy-ex-power-keepers-holo-105` · checked 2026-12-06 · eBay

@@ -18,10 +18,11 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "Heritage",
+  "Goldin"
  ],
  "asOf": "2026-12-06",
  "sales": [
@@ -29,6 +30,18 @@
    "d": "2026-10-17",
    "g": "PSA 10",
    "usd": 711.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 7.5",
+   "usd": 300.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "CGC 10",
+   "usd": 789.0,
    "v": "eBay"
   },
   {
@@ -44,9 +57,39 @@
    "v": "eBay"
   },
   {
+   "d": "2026-02-17",
+   "g": "PSA 8",
+   "usd": 194.5,
+   "v": "eBay"
+  },
+  {
    "d": "2025-12-25",
    "g": "PSA 10",
    "usd": 2150.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-04",
+   "g": "PSA 8",
+   "usd": 160.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-13",
+   "g": "CGC 9",
+   "usd": 147.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-10-01",
+   "g": "CGC 9",
+   "usd": 140.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-08-05",
+   "g": "PSA 8",
+   "usd": 90.0,
    "v": "eBay"
   },
   {
@@ -54,6 +97,18 @@
    "g": "PSA 10",
    "usd": 499.0,
    "v": "eBay"
+  },
+  {
+   "d": "2023-03-15",
+   "g": "PSA 8",
+   "usd": 104.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-08-17",
+   "g": "CGC 8",
+   "usd": 109.0,
+   "v": "Heritage (auction)"
   }
  ],
  "note": "High-price notes: PSA 10 $2,150 on 2025-12-25 is more than 2x the next-lower PSA 10 sale ($711), lot page not checked; PSA 10 $6,800 on 2026-03-27 is more than 2x the next-lower PSA 10 sale ($2,150), lot page not checked"
