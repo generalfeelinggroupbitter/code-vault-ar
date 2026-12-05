@@ -1,0 +1,35 @@
+{
+ "id": "machop-ex-legend-maker-reverse-holo-57",
+ "name": "2006 Pokémon EX Legend Maker Machop #57 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MACHOP",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-06-07",
+   "g": "PSA 8",
+   "usd": 72.89,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

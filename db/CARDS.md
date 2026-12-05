@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2061 cards, 25591 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2065 cards, 25624 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16692,10 +16692,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `aerodactyl-ex-legend-maker-holo-1` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 9**: 3 sales, newest 2026-05-04 at $200
+- **PSA 8**: 1 sale, newest 2026-03-13 at $66
 
 ## 2006 Pokémon EX Legend Maker Aerodactyl #1 Reverse Holo
 `aerodactyl-ex-legend-maker-reverse-holo-1` · checked 2026-12-06 · eBay, Heritage
 
+- **PSA 8**: 2 sales, newest 2026-07-05 at $400
 - **CGC 6.5**: 1 sale, newest 2026-07-27 at $120
 
 ## 2006 Pokémon EX Legend Maker Aggron #2 Holo
@@ -16721,7 +16723,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `armaldo-ex-ex-legend-maker-holo-84` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 9**: 4 sales, newest 2026-05-31 at $425
-- **PSA 8**: 3 sales, newest 2025-06-26 at $125
+- **PSA 8**: 4 sales, newest 2026-03-29 at $182
 - **CGC 9.5**: 1 sale, newest 2022-10-12 at $275
 - **CGC 9**: 1 sale, newest 2026-11-04 at $450
 
@@ -16773,11 +16775,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-03-03 at $146
 
 ## 2006 Pokémon EX Legend Maker Dustox ex #86 Holo
-`dustox-ex-ex-legend-maker-holo-86` · checked 2026-12-06 · Fanatics, Heritage
+`dustox-ex-ex-legend-maker-holo-86` · checked 2026-12-06 · Fanatics, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2023-07-19 at $350
-- **PSA 8**: 1 sale, newest 2026-10-31 at $399
+- **PSA 8**: 2 sales, newest 2026-10-31 at $399
 - **CGC 9.5**: 1 sale, newest 2026-09-23 at $204
+
+## 2006 Pokémon EX Legend Maker Electrode #32 Reverse Holo
+`electrode-ex-legend-maker-reverse-holo-32` · checked 2026-12-06 · eBay
+
+- **PSA 8**: 1 sale, newest 2026-03-30 at $53
 
 ## 2006 Pokémon EX Legend Maker Fieldworker #73 Reverse Holo
 `fieldworker-ex-legend-maker-reverse-holo-73` · checked 2026-12-06 · eBay, Fanatics, Heritage
@@ -16789,6 +16796,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `flygon-ex-ex-legend-maker-holo-87` · checked 2026-12-06 · eBay, Alt, Fanatics, Heritage
 
 - **PSA 9**: 2 sales, newest 2026-02-15 at $510
+- **PSA 8**: 1 sale, newest 2026-03-04 at $300
 - **PSA 7**: 1 sale, newest 2026-12-04 at $275
 - **CGC 10**: 1 sale, newest 2026-10-26 at $2,400
 - **CGC 9.5**: 1 sale, newest 2022-10-12 at $360
@@ -16803,6 +16811,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gastly-ex-legend-maker-reverse-holo-52` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-02-17 at $255
+- **PSA 8**: 1 sale, newest 2026-02-19 at $96
 - **PSA 6**: 1 sale, newest 2026-10-27 at $130
 - **CGC 10**: 1 sale, newest 2026-03-05 at $197
 - **CGC 8.5**: 1 sale, newest 2026-12-04 at $120
@@ -16822,7 +16831,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Legend Maker Gengar #5 Reverse Holo
 `gengar-ex-legend-maker-reverse-holo-5` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
-- **PSA 8**: 3 sales, newest 2026-11-06 at $2,700
+- **PSA 8**: 6 sales, newest 2026-11-06 at $2,700
 - **PSA 7**: 1 sale, newest 2026-03-30 at $750
 - **BGS 9**: 1 sale, newest 2026-10-25 at $4,551
 
@@ -16863,7 +16872,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `growlithe-ex-legend-maker-reverse-holo-55` · checked 2026-12-06 · eBay, Alt, Heritage
 
 - **PSA 9**: 2 sales, newest 2026-12-04 at $1,350
-- **PSA 8**: 1 sale, newest 2026-02-05 at $85
+- **PSA 8**: 3 sales, newest 2026-07-23 at $425
 - **CGC 10**: 1 sale, newest 2026-03-19 at $500
 
 ## 2006 Pokémon EX Legend Maker Haunter #35 Reverse Holo
@@ -16886,14 +16895,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-05-10 at $120
 
 ## 2006 Pokémon EX Legend Maker Kabutops #7 Holo
-`kabutops-ex-legend-maker-holo-7` · checked 2026-12-06 · Alt, Fanatics, Heritage
+`kabutops-ex-legend-maker-holo-7` · checked 2026-12-06 · Alt, Fanatics, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2023-11-29 at $300
+- **PSA 8**: 1 sale, newest 2026-03-13 at $59
 - **PSA 1**: 2 sales, newest 2026-12-05 at $58
 
 ## 2006 Pokémon EX Legend Maker Kabutops #7 Reverse Holo
-`kabutops-ex-legend-maker-reverse-holo-7` · checked 2026-12-06 · Alt, Heritage
+`kabutops-ex-legend-maker-reverse-holo-7` · checked 2026-12-06 · Alt, Heritage, eBay
 
+- **PSA 8**: 2 sales, newest 2026-06-07 at $204
 - **PSA 6**: 1 sale, newest 2026-12-04 at $115
 
 ## 2006 Pokémon EX Legend Maker Lairon #38 Reverse Holo
@@ -16918,7 +16929,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `lapras-ex-legend-maker-reverse-holo-8` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 10**: 4 sales, newest 2025-12-24 at $1,000
-- **PSA 8**: 1 sale, newest 2025-12-25 at $52
+- **PSA 8**: 2 sales, newest 2026-06-08 at $195
+- **PSA 7**: 1 sale, newest 2026-04-03 at $71
 
 ## 2006 Pokémon EX Legend Maker Lileep #56 Reverse Holo
 `lileep-ex-legend-maker-reverse-holo-56` · checked 2026-12-06 · eBay, Heritage
@@ -16935,10 +16947,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-04-23 at $535
 
+## 2006 Pokémon EX Legend Maker Machop #57 Reverse Holo
+`machop-ex-legend-maker-reverse-holo-57` · checked 2026-12-06 · eBay
+
+- **PSA 8**: 1 sale, newest 2026-06-07 at $73
+
 ## 2006 Pokémon EX Legend Maker Magby #58 Reverse Holo
 `magby-ex-legend-maker-reverse-holo-58` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-02-28 at $76
+- **PSA 8**: 1 sale, newest 2026-05-23 at $86
 
 ## 2006 Pokémon EX Legend Maker Magmar #21 Reverse Holo
 `magmar-ex-legend-maker-reverse-holo-21` · checked 2026-12-06 · eBay, Heritage
@@ -16979,7 +16997,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mew-ex-ex-legend-maker-holo-88` · checked 2026-12-06 · Alt, Heritage, eBay
 
 - **PSA 9**: 2 sales, newest 2026-03-10 at $1,450
-- **PSA 8**: 1 sale, newest 2025-09-10 at $600
+- **PSA 8**: 2 sales, newest 2026-02-25 at $595
 - **PSA 6**: 1 sale, newest 2026-12-04 at $775
 - **PSA 5**: 1 sale, newest 2026-11-11 at $690
 - **CGC 9.5**: 1 sale, newest 2026-05-18 at $1,400
@@ -16991,6 +17009,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `misdreavus-ex-legend-maker-reverse-holo-40` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 10**: 1 sale, newest 2026-06-01 at $1,668
+- **PSA 8**: 1 sale, newest 2026-06-07 at $57
 
 ## 2006 Pokémon EX Legend Maker Muk #11 Reverse Holo
 `muk-ex-legend-maker-reverse-holo-11` · checked 2026-12-06 · eBay, Heritage
@@ -17031,7 +17050,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-17 at $65,000
 - **PSA 9**: 2 sales, newest 2026-05-10 at $4,000
-- **PSA 8**: 1 sale, newest 2023-08-16 at $525
+- **PSA 8**: 5 sales, newest 2026-07-07 at $2,800
 - **PSA 5**: 1 sale, newest 2026-11-07 at $1,800
 
 ## 2006 Pokémon EX Legend Maker Regirock #91 Gold Star Holo
@@ -17039,7 +17058,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-16 at $50,000
 - **PSA 9**: 3 sales, newest 2025-03-26 at $1,125
-- **PSA 8**: 2 sales, newest 2026-10-26 at $3,450
+- **PSA 8**: 5 sales, newest 2026-10-26 at $3,450
 - **PSA 5**: 1 sale, newest 2026-11-03 at $1,500
 - **PSA 2**: 1 sale, newest 2024-06-19 at $180
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $5,000
@@ -17071,7 +17090,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `seedot-ex-legend-maker-reverse-holo-61` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
 - **PSA 10**: 1 sale, newest 2024-08-24 at $100
-- **PSA 8**: 1 sale, newest 2026-05-01 at $65
+- **PSA 8**: 2 sales, newest 2026-06-07 at $70
 - **CGC 10**: 1 sale, newest 2026-11-10 at $250
 
 ## 2006 Pokémon EX Legend Maker Sentret #62 Reverse Holo
@@ -17102,7 +17121,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Legend Maker Spinda #26 Reverse Holo
 `spinda-ex-legend-maker-reverse-holo-26` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
-- **PSA 8**: 1 sale, newest 2026-01-02 at $75
+- **PSA 8**: 2 sales, newest 2026-03-20 at $120
 - **PSA 7**: 1 sale, newest 2026-12-03 at $124
 
 ## 2006 Pokémon EX Legend Maker Tentacool #66 Reverse Holo
@@ -17148,6 +17167,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-04-13 at $155
 - **CGC 10**: 1 sale, newest 2026-05-14 at $228
 
+## 2006 Pokémon EX Legend Maker Wailord #14 Holo
+`wailord-ex-legend-maker-holo-14` · checked 2026-12-06 · eBay
+
+- **PSA 8**: 1 sale, newest 2026-09-23 at $125
+
 ## 2006 Pokémon EX Legend Maker Wailord #14 Reverse Holo
 `wailord-ex-legend-maker-reverse-holo-14` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
@@ -17165,6 +17189,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `weepinbell-ex-legend-maker-reverse-holo-47` · checked 2026-12-06 · Fanatics, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-11-03 at $236
+
+## 2006 Pokémon EX Legend Maker Wobbuffet #28 Reverse Holo
+`wobbuffet-ex-legend-maker-reverse-holo-28` · checked 2026-12-06 · eBay
+
+- **PSA 8**: 1 sale, newest 2026-06-28 at $85
 
 ## 2006 Pokémon EX Legend Maker Wurmple #70 Reverse Holo
 `wurmple-ex-legend-maker-reverse-holo-70` · checked 2026-12-06 · eBay, Heritage

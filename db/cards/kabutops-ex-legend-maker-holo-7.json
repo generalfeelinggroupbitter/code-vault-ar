@@ -31,6 +31,12 @@
    "v": "Alt (best offer)"
   },
   {
+   "d": "2026-03-13",
+   "g": "PSA 8",
+   "usd": 59.0,
+   "v": "eBay"
+  },
+  {
    "d": "2023-11-29",
    "g": "PSA 10",
    "usd": 300.0,
@@ -41,12 +47,14 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "searched": [
   "Alt",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06"
 }

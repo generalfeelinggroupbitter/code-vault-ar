@@ -22,16 +22,30 @@
    "g": "PSA 6",
    "usd": 115.0,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 8",
+   "usd": 204.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-13",
+   "g": "PSA 8",
+   "usd": 306.51,
+   "v": "eBay"
   }
  ],
  "noSales": [],
  "sources": [
   "Alt",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "searched": [
   "Alt",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06"
 }
