@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1753 cards, 24301 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1753 cards, 24302 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14381,6 +14381,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `entei-ex-ex-team-magma-vs-team-aqua-holo-91` · checked 2026-12-05 · eBay
 
 - **PSA 10**: 1 sale, newest 2022-12-02 at $1,440
+- **PSA 7**: 1 sale, newest 2023-02-24 at $67
 - **CGC 9**: 2 sales, newest 2026-05-06 at $325
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Jigglypuff #41 Reverse Holo
