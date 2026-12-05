@@ -1,0 +1,42 @@
+{
+ "id": "sceptile-ex-ruby-sapphire-holo-11",
+ "name": "2003 Pokémon EX Ruby & Sapphire Sceptile #11 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SCEPTILE",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-11-21",
+   "g": "PSA 9",
+   "usd": 285.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-15",
+   "g": "PSA 9",
+   "usd": 245.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}
