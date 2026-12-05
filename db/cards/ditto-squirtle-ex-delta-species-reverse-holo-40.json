@@ -1,11 +1,11 @@
 {
- "id": "n-s-electrode-ex-delta-species-reverse-holo-21",
- "name": "2005 Pokémon EX Delta Species N's Electrode #21 Reverse Holo",
+ "id": "ditto-squirtle-ex-delta-species-reverse-holo-40",
+ "name": "2005 Pokémon EX Delta Species Ditto Squirtle #40 Reverse Holo",
  "game": "pokemon",
  "lang": "en",
  "nonHolo": false,
  "match": [
-  "ELECTRODE",
+  "DITTO",
   "DELTA SPECIES",
   "REVERSE"
  ],
@@ -18,9 +18,9 @@
  "certs": {},
  "sales": [
   {
-   "d": "2025-08-31",
-   "g": "PSA 10",
-   "usd": 335.0,
+   "d": "2025-10-29",
+   "g": "PSA 9",
+   "usd": 224.5,
    "v": "eBay (auction)"
   }
  ],

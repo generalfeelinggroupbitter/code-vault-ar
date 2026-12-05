@@ -1,0 +1,35 @@
+{
+ "id": "ditto-squirtle-ex-delta-species-reverse-holo-64",
+ "name": "2005 Pokémon EX Delta Species Ditto Squirtle #64 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DITTO",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-10-29",
+   "g": "PSA 9",
+   "usd": 294.98,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}
