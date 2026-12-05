@@ -1,0 +1,35 @@
+{
+ "id": "mudkip-ex-crystal-guardians-reverse-holo-58",
+ "name": "2006 Pokémon EX Crystal Guardians Mudkip #58 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MUDKIP",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-01-15",
+   "g": "PSA 9",
+   "usd": 65.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

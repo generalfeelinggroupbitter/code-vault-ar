@@ -1,0 +1,53 @@
+{
+ "id": "swampert-ex-ex-crystal-guardians-holo-98",
+ "name": "2006 Pokémon EX Crystal Guardians Swampert ex #98 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SWAMPERT EX",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-12-04",
+   "g": "CGC 10",
+   "usd": 341.22,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-25",
+   "g": "CGC 8",
+   "usd": 95.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-21",
+   "g": "CGC 8.5",
+   "usd": 140.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-14",
+   "g": "PSA 8",
+   "usd": 140.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "jirachi-ex-ex-crystal-guardians-holo-94",
+ "name": "2006 Pokémon EX Crystal Guardians Jirachi ex #94 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "JIRACHI EX",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-10-29",
+   "g": "PSA 8",
+   "usd": 217.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-02",
+   "g": "PSA 8",
+   "usd": 97.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-11-12",
+   "g": "CGC 9",
+   "usd": 110.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "note": "High-price notes: PSA 8 $218 on 2025-10-29 is more than 2x the next-lower PSA 8 sale ($97), lot page not checked",
+ "asOf": "2026-12-06"
+}

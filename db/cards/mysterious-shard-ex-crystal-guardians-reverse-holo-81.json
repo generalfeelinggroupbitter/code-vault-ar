@@ -1,0 +1,35 @@
+{
+ "id": "mysterious-shard-ex-crystal-guardians-reverse-holo-81",
+ "name": "2006 Pokémon EX Crystal Guardians Mysterious Shard #81 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MYSTERIOUS SHARD",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-16",
+   "g": "CGC Pristine 10",
+   "usd": 8500.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

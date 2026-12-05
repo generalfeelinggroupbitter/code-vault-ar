@@ -1,0 +1,42 @@
+{
+ "id": "manectric-ex-crystal-guardians-reverse-holo-8",
+ "name": "2006 Pokémon EX Crystal Guardians Manectric #8 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MANECTRIC",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-03-30",
+   "g": "PSA 9",
+   "usd": 169.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-18",
+   "g": "PSA 9",
+   "usd": 61.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 9 $170 on 2026-03-30 is more than 2x the next-lower PSA 9 sale ($62), lot page not checked"
+}

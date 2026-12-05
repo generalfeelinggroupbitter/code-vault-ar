@@ -1,0 +1,35 @@
+{
+ "id": "ludicolo-ex-crystal-guardians-reverse-holo-6",
+ "name": "2006 Pokémon EX Crystal Guardians Ludicolo #6 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LUDICOLO",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-10-11",
+   "g": "PSA 8",
+   "usd": 72.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

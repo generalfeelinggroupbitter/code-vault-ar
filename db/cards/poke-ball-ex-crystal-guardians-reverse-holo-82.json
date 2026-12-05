@@ -1,0 +1,35 @@
+{
+ "id": "poke-ball-ex-crystal-guardians-reverse-holo-82",
+ "name": "2006 Pokémon EX Crystal Guardians Poke Ball #82 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "POKE BALL",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-04-22",
+   "g": "CGC Pristine 10",
+   "usd": 300.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

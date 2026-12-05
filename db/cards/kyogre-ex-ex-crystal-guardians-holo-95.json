@@ -35,6 +35,30 @@
    "g": "PSA 10",
    "usd": 4000.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-06",
+   "g": "PSA 8",
+   "usd": 180.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-26",
+   "g": "PSA 8",
+   "usd": 112.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-19",
+   "g": "CGC 8.5",
+   "usd": 61.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-09-15",
+   "g": "CGC 8.5",
+   "usd": 95.0,
+   "v": "eBay (fixed price)"
   }
  ],
  "asOf": "2026-12-06"

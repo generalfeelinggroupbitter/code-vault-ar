@@ -1,0 +1,35 @@
+{
+ "id": "charmeleon-ex-crystal-guardians-reverse-holo-30",
+ "name": "2006 Pokémon EX Crystal Guardians Charmeleon #30 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARMELEON",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2024-06-07",
+   "g": "PSA 9",
+   "usd": 67.5,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

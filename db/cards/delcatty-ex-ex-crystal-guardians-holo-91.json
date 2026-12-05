@@ -1,0 +1,47 @@
+{
+ "id": "delcatty-ex-ex-crystal-guardians-holo-91",
+ "name": "2006 Pokémon EX Crystal Guardians Delcatty ex #91 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DELCATTY EX",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-02-09",
+   "g": "PSA 8",
+   "usd": 115.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-07",
+   "g": "PSA 8",
+   "usd": 85.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-17",
+   "g": "PSA 8",
+   "usd": 51.9,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

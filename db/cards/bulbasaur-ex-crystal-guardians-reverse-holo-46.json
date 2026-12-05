@@ -1,0 +1,35 @@
+{
+ "id": "bulbasaur-ex-crystal-guardians-reverse-holo-46",
+ "name": "2006 Pokémon EX Crystal Guardians Bulbasaur #46 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BULBASAUR",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-02-26",
+   "g": "PSA 9",
+   "usd": 59.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}
