@@ -426,7 +426,9 @@
    "set": "EX Dragon Frontiers",
    "year": 2006,
    "note": "Gold Star Charizard",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 1
   },
   {
    "set": "EX Hidden Legends",

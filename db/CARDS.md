@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1635 cards, 23876 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1635 cards, 23927 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14430,18 +14430,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-08 at $7,901
 
 ## 2006 Pokémon EX Dragon Frontiers Charizard Gold Star #100/101
-`charizard-dragon-frontiers-gold-star-100` · checked 2026-12-03 · eBay (3-year)
+`charizard-dragon-frontiers-gold-star-100` · checked 2026-12-05 · eBay (3-year)
 
-- **PSA 9**: 2 sales, newest 2026-11-15 at $33,099
-- **PSA 8**: 5 sales, newest 2026-11-23 at $16,500
-- **PSA 7**: 2 sales, newest 2026-11-20 at $12,800
-- **PSA 6**: 3 sales, newest 2026-11-24 at $9,000
-- **PSA 5**: 5 sales, newest 2026-11-29 at $6,000
-- **PSA 4**: 3 sales, newest 2026-11-10 at $5,700
-- **PSA 3**: 3 sales, newest 2026-11-30 at $5,500
+- **PSA 10**: 13 sales, newest 2026-09-19 at $475,000
+- **PSA 9**: 11 sales, newest 2026-11-23 at $40,800
+- **PSA 8**: 11 sales, newest 2026-11-30 at $16,200
+- **PSA 7**: 4 sales, newest 2026-11-20 at $12,800
+- **PSA 6**: 4 sales, newest 2026-11-24 at $9,000
+- **PSA 5**: 7 sales, newest 2026-11-29 at $6,000
+- **PSA 4**: 5 sales, newest 2026-12-03 at $4,200
+- **PSA 3**: 4 sales, newest 2026-11-30 at $5,500
 - **PSA 2**: 2 sales, newest 2026-11-08 at $5,000
-- **PSA 1**: 8 sales, newest 2026-11-22 at $3,850
-- **CGC 4.5**: 1 sale, newest 2026-10-24 at $6,600
+- **PSA 1**: 11 sales, newest 2026-12-03 at $3,400
+- **CGC 10**: 1 sale, newest 2023-09-23 at $8,750
+- **BGS 9**: 1 sale, newest 2026-11-23 at $18,600
+- **BGS 8**: 3 sales, newest 2026-11-16 at $9,600
+- **BGS 2.5**: 1 sale, newest 2022-11-23 at $420
+- **BGS 3**: 1 sale, newest 2026-11-30 at $3,360
+- **BGS 6**: 1 sale, newest 2026-11-23 at $5,760
+- **BGS 7**: 1 sale, newest 2026-12-01 at $9,400
+- **BGS 7.5**: 1 sale, newest 2026-11-30 at $8,700
+- **CGC 4.5**: 2 sales, newest 2026-10-24 at $6,600
+- **CGC 7.5**: 1 sale, newest 2022-06-11 at $1,680
 - **PSA 1.5**: 1 sale, newest 2026-10-20 at $6,000
 - **PSA 6.5**: 1 sale, newest 2026-11-21 at $9,900
 - **PSA 8.5**: 1 sale, newest 2026-11-01 at $25,659
