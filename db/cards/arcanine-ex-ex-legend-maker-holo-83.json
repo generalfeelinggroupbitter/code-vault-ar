@@ -1,0 +1,54 @@
+{
+ "id": "arcanine-ex-ex-legend-maker-holo-83",
+ "name": "2006 Pokémon EX Legend Maker Arcanine ex #83 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ARCANINE-EX",
+  "LEGEND MAKER",
+  "HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "STAMPED",
+  "1ST EDITION",
+  "LOT",
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-01-02",
+   "g": "PSA 9",
+   "usd": 750.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-16",
+   "g": "CGC 6",
+   "usd": 240.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-13",
+   "g": "PSA 9",
+   "usd": 725.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-04",
+   "g": "PSA 8",
+   "usd": 300.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

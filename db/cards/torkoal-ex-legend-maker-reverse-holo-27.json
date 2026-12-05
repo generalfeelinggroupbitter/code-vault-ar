@@ -1,0 +1,35 @@
+{
+ "id": "torkoal-ex-legend-maker-reverse-holo-27",
+ "name": "2006 Pokémon EX Legend Maker Torkoal #27 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "TORKOAL",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-08-28",
+   "g": "PSA 10",
+   "usd": 350.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

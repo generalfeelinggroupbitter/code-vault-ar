@@ -1,0 +1,35 @@
+{
+ "id": "nuzleaf-ex-legend-maker-reverse-holo-41",
+ "name": "2006 Pokémon EX Legend Maker Nuzleaf #41 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "NUZLEAF",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-28",
+   "g": "CGC 10",
+   "usd": 50.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

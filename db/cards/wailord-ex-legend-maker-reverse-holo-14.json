@@ -1,0 +1,48 @@
+{
+ "id": "wailord-ex-legend-maker-reverse-holo-14",
+ "name": "2006 Pokémon EX Legend Maker Wailord #14 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WAILORD",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 1500.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 9",
+   "usd": 190.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-29",
+   "g": "PSA 9",
+   "usd": 137.5,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "note": "High-price notes: PSA 9 $1,500 on 2026-09-24 is more than 2x the next-lower sale ($190), lot page not checked.",
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "tentacruel-ex-legend-maker-reverse-holo-45",
+ "name": "2006 Pokémon EX Legend Maker Tentacruel #45 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "TENTACRUEL",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-24",
+   "g": "PSA 8",
+   "usd": 58.05,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-21",
+   "g": "CGC Pristine 10",
+   "usd": 265.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

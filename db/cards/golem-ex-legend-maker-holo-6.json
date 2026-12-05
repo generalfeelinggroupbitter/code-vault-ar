@@ -1,0 +1,42 @@
+{
+ "id": "golem-ex-legend-maker-holo-6",
+ "name": "2006 Pokémon EX Legend Maker Golem #6 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GOLEM",
+  "LEGEND MAKER",
+  "HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "STAMPED",
+  "1ST EDITION",
+  "LOT",
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-06-06",
+   "g": "PSA 9",
+   "usd": 68.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-18",
+   "g": "PSA 10",
+   "usd": 175.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

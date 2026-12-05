@@ -1,0 +1,36 @@
+{
+ "id": "walrein-ex-ex-legend-maker-holo-89",
+ "name": "2006 Pokémon EX Legend Maker Walrein ex #89 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WALREIN-EX",
+  "LEGEND MAKER",
+  "HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "STAMPED",
+  "1ST EDITION",
+  "LOT",
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-01-04",
+   "g": "PSA 8",
+   "usd": 105.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

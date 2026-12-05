@@ -1,0 +1,42 @@
+{
+ "id": "flygon-ex-ex-legend-maker-holo-87",
+ "name": "2006 Pokémon EX Legend Maker Flygon ex #87 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "FLYGON-EX",
+  "LEGEND MAKER",
+  "HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "STAMPED",
+  "1ST EDITION",
+  "LOT",
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-15",
+   "g": "PSA 9",
+   "usd": 510.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-17",
+   "g": "PSA 9",
+   "usd": 459.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "bellsprout-ex-legend-maker-reverse-holo-49",
+ "name": "2006 Pokémon EX Legend Maker Bellsprout #49 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BELLSPROUT",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-06-03",
+   "g": "CGC Pristine 10",
+   "usd": 110.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "regice-ex-legend-maker-gold-star-holo-90",
+ "name": "2006 Pokémon EX Legend Maker Regice #90 Gold Star Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "REGICE",
+  "LEGEND MAKER",
+  "GOLD STAR"
+ ],
+ "not": [
+  "JAPANESE",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 65000.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 9",
+   "usd": 4000.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "dunsparce-ex-legend-maker-reverse-holo-31",
+ "name": "2006 Pokémon EX Legend Maker Dunsparce #31 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DUNSPARCE",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-03",
+   "g": "PSA 9",
+   "usd": 146.4,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "lairon-ex-legend-maker-reverse-holo-38",
+ "name": "2006 Pokémon EX Legend Maker Lairon #38 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LAIRON",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 3999.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 9",
+   "usd": 150.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-02",
+   "g": "PSA 9",
+   "usd": 82.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

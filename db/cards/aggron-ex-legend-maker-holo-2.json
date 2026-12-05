@@ -1,0 +1,42 @@
+{
+ "id": "aggron-ex-legend-maker-holo-2",
+ "name": "2006 Pokémon EX Legend Maker Aggron #2 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "AGGRON",
+  "LEGEND MAKER",
+  "HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "STAMPED",
+  "1ST EDITION",
+  "LOT",
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-13",
+   "g": "PSA 9",
+   "usd": 97.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-02",
+   "g": "PSA 8",
+   "usd": 50.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

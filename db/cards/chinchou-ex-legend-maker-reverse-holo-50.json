@@ -1,0 +1,41 @@
+{
+ "id": "chinchou-ex-legend-maker-reverse-holo-50",
+ "name": "2006 Pokémon EX Legend Maker Chinchou #50 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHINCHOU",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-16",
+   "g": "CGC 10",
+   "usd": 75.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-07-31",
+   "g": "CGC Pristine 10",
+   "usd": 90.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

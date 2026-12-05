@@ -1,0 +1,73 @@
+{
+ "id": "armaldo-ex-ex-legend-maker-holo-84",
+ "name": "2006 Pokémon EX Legend Maker Armaldo ex #84 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ARMALDO-EX",
+  "LEGEND MAKER",
+  "HOLO"
+ ],
+ "not": [
+  "REVERSE",
+  "STAMPED",
+  "1ST EDITION",
+  "LOT",
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-05-31",
+   "g": "PSA 9",
+   "usd": 425.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-04",
+   "g": "PSA 9",
+   "usd": 275.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-26",
+   "g": "PSA 8",
+   "usd": 125.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-10",
+   "g": "PSA 8",
+   "usd": 92.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-19",
+   "g": "PSA 8",
+   "usd": 88.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-10-11",
+   "g": "PSA 9",
+   "usd": 75.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-05-18",
+   "g": "PSA 9",
+   "usd": 89.88,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "note": "High-price notes: PSA 9 $275 on 2025-10-04 is more than 2x the next-lower sale ($90), lot page not checked.",
+ "asOf": "2026-12-06"
+}

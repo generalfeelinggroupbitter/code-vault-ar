@@ -1,0 +1,35 @@
+{
+ "id": "misdreavus-ex-legend-maker-reverse-holo-40",
+ "name": "2006 Pokémon EX Legend Maker Misdreavus #40 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MISDREAVUS",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-06-01",
+   "g": "PSA 10",
+   "usd": 1668.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

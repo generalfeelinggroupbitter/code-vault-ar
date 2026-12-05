@@ -1,0 +1,36 @@
+{
+ "id": "victreebel-ex-legend-maker-holo-13",
+ "name": "2006 Pokémon EX Legend Maker Victreebel #13 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "VICTREEBEL",
+  "LEGEND MAKER",
+  "HOLO"
+ ],
+ "not": [
+  "STAMPED",
+  "REVERSE",
+  "1ST EDITION",
+  "LOT",
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-30",
+   "g": "CGC 10",
+   "usd": 68.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,108 @@
+{
+ "id": "mew-ex-legend-maker-reverse-holo-10",
+ "name": "2006 Pokémon EX Legend Maker Mew #10 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MEW",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 9",
+   "usd": 6095.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 7",
+   "usd": 920.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 4",
+   "usd": 549.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 8",
+   "usd": 2100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 1.5",
+   "usd": 750.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 8",
+   "usd": 2050.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "PSA 8",
+   "usd": 735.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 9",
+   "usd": 2025.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-02",
+   "g": "PSA 7",
+   "usd": 750.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-04-28",
+   "g": "PSA 9",
+   "usd": 1770.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-03",
+   "g": "PSA 2",
+   "usd": 250.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-11-13",
+   "g": "PSA 9",
+   "usd": 165.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-04-09",
+   "g": "PSA 9",
+   "usd": 100.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "note": "High-price notes: PSA 9 $1,770 on 2026-04-28 is more than 2x the next-lower sale ($165), lot page not checked. PSA 9 $6,095 on 2026-11-27 is more than 2x the next-lower sale ($2,025), lot page not checked. PSA 8 $2,050 on 2026-09-29 is more than 2x the next-lower sale ($735), lot page not checked.",
+ "asOf": "2026-12-06"
+}
