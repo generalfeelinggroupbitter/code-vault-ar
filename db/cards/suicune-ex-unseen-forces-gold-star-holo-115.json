@@ -1,0 +1,41 @@
+{
+ "id": "suicune-ex-unseen-forces-gold-star-holo-115",
+ "name": "2005 Pokémon EX Unseen Forces Suicune #115 Gold Star Holo",
+ "game": "pokemon",
+ "match": [
+  "SUICUNE",
+  "UNSEEN FORCES",
+  "GOLD STAR"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-15",
+   "g": "PSA 9",
+   "usd": 1799.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-03-07",
+   "g": "PSA 10",
+   "usd": 1240.89,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

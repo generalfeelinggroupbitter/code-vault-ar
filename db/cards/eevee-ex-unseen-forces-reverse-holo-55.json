@@ -1,0 +1,41 @@
+{
+ "id": "eevee-ex-unseen-forces-reverse-holo-55",
+ "name": "2005 Pokémon EX Unseen Forces Eevee #55 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "UNSEEN FORCES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-12",
+   "g": "PSA 10",
+   "usd": 4800,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-29",
+   "g": "PSA 10",
+   "usd": 679,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "note": "PSA 10 $4,800 on 2026-03-12 is more than 2x the next sale, lot page not checked"
+}

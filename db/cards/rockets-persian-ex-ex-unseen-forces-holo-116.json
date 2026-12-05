@@ -1,0 +1,35 @@
+{
+ "id": "rockets-persian-ex-ex-unseen-forces-holo-116",
+ "name": "2005 Pokémon EX Unseen Forces Rocket's Persian ex #116 Holo",
+ "game": "pokemon",
+ "match": [
+  "ROCKET'S",
+  "UNSEEN FORCES",
+  "HOLO"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 10000,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "vaporeon-ex-unseen-forces-reverse-holo-19",
+ "name": "2005 Pokémon EX Unseen Forces Vaporeon #19 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "VAPOREON",
+  "UNSEEN FORCES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2023-12-07",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

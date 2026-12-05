@@ -1,0 +1,41 @@
+{
+ "id": "hitmontop-ex-unseen-forces-reverse-holo-26",
+ "name": "2005 Pokémon EX Unseen Forces Hitmontop #26 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "HITMONTOP",
+  "UNSEEN FORCES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-22",
+   "g": "PSA 10",
+   "usd": 2375,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-02",
+   "g": "PSA 10",
+   "usd": 269,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "note": "PSA 10 $2,375 on 2026-03-22 is more than 2x the next sale, lot page not checked"
+}
