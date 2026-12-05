@@ -304,8 +304,10 @@
    "set": "Japanese ADV/PCG era Gold Stars and holos",
    "year": 2003,
    "note": "Golden Sky Silvery Ocean, Mirage Forest, Holon sets",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-05",
+   "cards": 40
   },
   {
    "set": "Japanese DP/LEGEND/BW/XY era chase cards",

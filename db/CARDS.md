@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1473 cards, 22753 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1475 cards, 22765 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13533,6 +13533,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo 1st Edition
 `mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033` · checked 2026-12-05 · -
 
+- **PSA 10**: 1 sale, newest 2026-06-27 at $35,000
 - **PSA 8**: 1 sale, newest 2026-11-09 at $10,500
 - **PSA 6**: 1 sale, newest 2026-01-25 at $2,247
 - **PSA 1**: 1 sale, newest 2025-11-19 at $1,233
@@ -13547,7 +13548,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo 1st Edition
 `torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2025-03-17 at $7,000
+- **PSA 10**: 2 sales, newest 2026-06-27 at $52,500
 - **PSA 9**: 1 sale, newest 2026-03-17 at $11,000
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo Unlimited
@@ -13560,7 +13561,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo 1st Edition
 `treecko-japanese-rocket-gang-strikes-back-gold-star-1st-edition-011` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $48,000
+- **PSA 10**: 3 sales, newest 2026-11-09 at $48,000
 - **PSA 8**: 1 sale, newest 2026-11-09 at $4,680
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo Unlimited
@@ -13625,6 +13626,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2025-10-29 at $553
 - **PSA 2**: 1 sale, newest 2026-11-11 at $910
 - **CGC 4**: 1 sale, newest 2026-11-23 at $840
+
+## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Suicune #032 Holo 1st Edition
+`suicune-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-032` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-09-19 at $21,250
+- **PSA 1**: 1 sale, newest 2026-03-06 at $579
+
+## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Suicune #032 Holo Unlimited
+`suicune-japanese-golden-sky-silvery-ocean-gold-star-032` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $5,300
+- **PSA 8**: 1 sale, newest 2025-12-25 at $1,265
+- **PSA 6**: 1 sale, newest 2025-11-02 at $1,000
+- **PSA 3**: 1 sale, newest 2026-05-02 at $850
+- **PSA 1**: 1 sale, newest 2026-11-01 at $1,675
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Groudon #056 Holo 1st Edition
 `groudon-japanese-holon-research-tower-gold-star-1st-edition-056` · checked 2026-12-05 · -
