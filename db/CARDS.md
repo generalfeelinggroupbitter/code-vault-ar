@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1606 cards, 23481 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1607 cards, 23524 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13447,12 +13447,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `ampharos-ex-ex-dragon-holo-89` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-04-23 at $5,000
-- **PSA 9**: 1 sale, newest 2025-10-26 at $462
+- **PSA 9**: 2 sales, newest 2026-12-02 at $1,200
+- **PSA 8**: 1 sale, newest 2025-09-18 at $140
+- **PSA 6**: 1 sale, newest 2026-12-04 at $239
 
 ## 2003 Pokémon EX Dragon Charizard #100 Holo
 `charizard-ex-dragon-holo-100` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-07-01 at $19,500
+- **PSA 9**: 1 sale, newest 2026-12-02 at $1,750
+- **PSA 8**: 3 sales, newest 2024-07-25 at $310
+- **PSA 7**: 1 sale, newest 2024-01-10 at $252
+- **PSA 6**: 1 sale, newest 2024-07-03 at $219
+- **PSA 5**: 2 sales, newest 2024-07-10 at $169
+- **CGC 9.5**: 1 sale, newest 2022-11-30 at $840
 
 ## 2003 Pokémon EX Dragon Charmeleon #99 Holo
 `charmeleon-ex-dragon-holo-99` · checked 2026-12-05 · -
@@ -13474,6 +13482,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-04-08 at $12,600
 - **PSA 9**: 1 sale, newest 2025-05-31 at $670
+- **PSA 8**: 3 sales, newest 2025-12-19 at $450
+- **PSA 5**: 1 sale, newest 2024-10-09 at $100
 
 ## 2003 Pokémon EX Dragon Flygon #4 Holo
 `flygon-ex-dragon-holo-4` · checked 2026-12-05 · -
@@ -13485,42 +13495,65 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2025-04-09 at $325
 - **PSA 9**: 1 sale, newest 2025-12-07 at $124
+- **PSA 8**: 1 sale, newest 2025-10-29 at $86
+- **CGC 9**: 1 sale, newest 2026-12-04 at $191
 
 ## 2003 Pokémon EX Dragon Kingdra ex #92 Holo
 `kingdra-ex-ex-dragon-holo-92` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2025-10-27 at $950
+- **PSA 10**: 2 sales, newest 2026-05-14 at $3,000
+- **PSA 8**: 1 sale, newest 2025-11-27 at $125
+- **CGC 9.5**: 1 sale, newest 2024-07-03 at $77
+- **CGC 7**: 1 sale, newest 2026-12-05 at $110
+
+## 2003 Pokémon EX Dragon Latias ex #93 Holo
+`latias-ex-ex-dragon-holo-93` · checked 2026-12-05 · -
+
+- **PSA 8**: 5 sales, newest 2025-12-15 at $232
 
 ## 2003 Pokémon EX Dragon Latios ex #94 Holo
 `latios-ex-ex-dragon-holo-94` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-01-29 at $5,000
+- **PSA 8**: 1 sale, newest 2026-02-19 at $400
+- **PSA 7**: 1 sale, newest 2023-12-24 at $90
+- **CGC 5**: 1 sale, newest 2026-12-02 at $156
 
 ## 2003 Pokémon EX Dragon Magcargo ex #95 Holo
 `magcargo-ex-ex-dragon-holo-95` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2025-12-07 at $535
 - **PSA 9**: 1 sale, newest 2025-10-11 at $94
+- **PSA 8**: 1 sale, newest 2025-09-22 at $89
+- **CGC 9.5**: 1 sale, newest 2024-05-01 at $85
 
 ## 2003 Pokémon EX Dragon Muk ex #96 Holo
 `muk-ex-ex-dragon-holo-96` · checked 2026-12-05 · -
 
 - **PSA 9**: 2 sales, newest 2025-10-12 at $132
+- **CGC 9.5**: 1 sale, newest 2024-05-01 at $124
 
 ## 2003 Pokémon EX Dragon Plusle #8 Holo
 `plusle-ex-dragon-holo-8` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-03-12 at $2,500
+- **PSA 7**: 1 sale, newest 2025-10-13 at $50
 
 ## 2003 Pokémon EX Dragon Rayquaza ex #97 Holo
 `rayquaza-ex-ex-dragon-holo-97` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-01-11 at $5,750
 - **PSA 9**: 1 sale, newest 2024-02-14 at $200
+- **PSA 8**: 4 sales, newest 2025-12-24 at $485
+- **PSA 7**: 1 sale, newest 2024-01-23 at $114
+- **CGC 10**: 1 sale, newest 2024-06-20 at $812
+- **CGC 8.5**: 1 sale, newest 2026-08-05 at $875
+- **CGC 6.5**: 1 sale, newest 2026-04-22 at $300
 
 ## 2003 Pokémon EX Dragon Salamence #10 Holo
 `salamence-ex-dragon-holo-10` · checked 2026-12-05 · -
 
+- **PSA 10**: 1 sale, newest 2023-03-31 at $334
 - **PSA 9**: 1 sale, newest 2026-02-17 at $168
 - **PSA 8**: 2 sales, newest 2026-04-26 at $114
 

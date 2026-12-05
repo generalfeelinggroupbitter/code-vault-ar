@@ -20,15 +20,43 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage",
+  "Alt",
+  "Goldin"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC 7",
+   "usd": 110,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-11-27",
+   "g": "PSA 8",
+   "usd": 125,
+   "v": "eBay"
+  },
   {
    "d": "2025-10-27",
    "g": "PSA 10",
    "usd": 950,
    "v": "eBay"
+  },
+  {
+   "d": "2024-07-03",
+   "g": "CGC 9.5",
+   "usd": 77,
+   "v": "Heritage"
   }
  ]
 }
