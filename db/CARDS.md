@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1632 cards, 23706 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1632 cards, 23750 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13901,6 +13901,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Treecko #109 Holo
 `treecko-team-rocket-returns-gold-star-109` · checked 2026-12-03 · eBay (3-year)
 
+- **PSA 10**: 1 sale, newest 2024-08-17 at $4,250
 - **PSA 9**: 1 sale, newest 2025-05-30 at $4,905
 - **PSA 8**: 1 sale, newest 2026-12-03 at $8,400
 - **PSA 5**: 1 sale, newest 2026-11-30 at $4,560
@@ -13932,9 +13933,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Hitmonchan ex #98 Holo
 `rockets-hitmonchan-ex-ex-team-rocket-returns-holo-98` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2025-07-20 at $1,775
-- **PSA 9**: 1 sale, newest 2025-08-21 at $466
-- **PSA 7**: 1 sale, newest 2026-11-30 at $396
+- **PSA 10**: 5 sales, newest 2026-10-26 at $12,000
+- **PSA 9**: 8 sales, newest 2026-11-30 at $1,080
+- **PSA 8**: 8 sales, newest 2026-11-24 at $695
+- **PSA 7**: 4 sales, newest 2026-11-30 at $396
+- **PSA 6**: 4 sales, newest 2026-11-17 at $380
+- **PSA 5**: 2 sales, newest 2026-10-06 at $269
+- **PSA 4**: 2 sales, newest 2026-06-29 at $126
+- **PSA 2**: 2 sales, newest 2026-01-23 at $104
+- **PSA 1**: 3 sales, newest 2026-11-13 at $170
+- **CGC 9**: 2 sales, newest 2026-11-02 at $660
+- **BGS 9.5**: 2 sales, newest 2026-11-23 at $1,170
+- **BGS 9**: 1 sale, newest 2026-10-01 at $800
+- **BGS 8**: 1 sale, newest 2026-06-29 at $384
+- **CGC Pristine 10**: 1 sale, newest 2026-07-20 at $4,080
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Mewtwo ex #99 Holo
 `rockets-mewtwo-ex-ex-team-rocket-returns-holo-99` · checked 2026-12-05 · -
@@ -13970,6 +13982,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-05-07 at $24,000
 - **PSA 4**: 1 sale, newest 2026-11-30 at $1,290
 - **CGC 8**: 1 sale, newest 2024-07-03 at $362
+- **CGC 7.5**: 1 sale, newest 2026-06-17 at $1,500
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Suicune ex #105 Holo
 `rockets-suicune-ex-ex-team-rocket-returns-holo-105` · checked 2026-12-05 · -

@@ -38,6 +38,12 @@
    "g": "PSA 9",
    "usd": 4905,
    "v": "eBay"
+  },
+  {
+   "d": "2024-08-17",
+   "g": "PSA 10",
+   "usd": 4250,
+   "v": "Heritage (auction, with premium)"
   }
  ],
  "noSales": [],
@@ -52,5 +58,6 @@
   "Fanatics",
   "Heritage",
   "Alt"
- ]
+ ],
+ "note": " High-price sale kept (owner rule 5 Dec 2026): PSA 10 $4,250 (Heritage, 2024-08-17). Lot confirmed on Heritage archive (date, grade) on 2026-12-05, but the archive now shows 'Sign in to view price', so the price is as read by an earlier shift and not re-verified."
 }
