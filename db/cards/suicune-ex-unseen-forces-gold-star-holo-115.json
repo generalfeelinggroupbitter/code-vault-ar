@@ -40,6 +40,12 @@
    "v": "eBay"
   },
   {
+   "d": "2025-12-13",
+   "g": "PSA 9",
+   "usd": 1812.5,
+   "v": "Heritage"
+  },
+  {
    "d": "2025-11-10",
    "g": "PSA 9",
    "usd": 2200,
@@ -74,17 +80,46 @@
    "g": "PSA 10",
    "usd": 1240.89,
    "v": "eBay"
+  },
+  {
+   "d": "2023-02-08",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "Heritage"
+  },
+  {
+   "d": "2022-09-24",
+   "g": "PSA 10",
+   "usd": 840,
+   "v": "Heritage"
+  },
+  {
+   "d": "2022-07-15",
+   "g": "CGC Pristine 10",
+   "usd": 972,
+   "v": "Goldin"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 9",
+   "usd": 396,
+   "v": "Heritage"
   }
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Alt",
+  "Heritage"
  ],
- "note": "PSA 8 $2,500 on 2026-09-01 is more than 2x the next sale, lot page not checked"
+ "note": "PSA 9 $1,200 on 2025-07-06 is more than 2x the next sale, lot page not checked; PSA 8 $2,500 on 2026-09-01 is more than 2x the next sale, lot page not checked"
 }

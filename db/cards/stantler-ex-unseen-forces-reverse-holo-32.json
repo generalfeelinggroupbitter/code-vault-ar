@@ -1,0 +1,39 @@
+{
+ "id": "stantler-ex-unseen-forces-reverse-holo-32",
+ "name": "2005 Pokémon EX Unseen Forces Stantler #32 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "STANTLER",
+  "UNSEEN FORCES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2023-09-13",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Heritage"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Alt",
+  "Heritage"
+ ]
+}

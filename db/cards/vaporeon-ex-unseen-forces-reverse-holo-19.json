@@ -35,12 +35,17 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Alt",
+  "Heritage"
  ]
 }

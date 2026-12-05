@@ -19,16 +19,28 @@
    "g": "PSA 10",
    "usd": 430,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-09-20",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Heritage"
   }
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
- ]
+  "eBay",
+  "Goldin",
+  "Alt",
+  "Heritage"
+ ],
+ "note": "PSA 10 $430 on 2026-01-31 is more than 2x the next sale, lot page not checked"
 }

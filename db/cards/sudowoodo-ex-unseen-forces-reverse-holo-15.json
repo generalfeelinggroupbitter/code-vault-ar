@@ -1,0 +1,39 @@
+{
+ "id": "sudowoodo-ex-unseen-forces-reverse-holo-15",
+ "name": "2005 Pokémon EX Unseen Forces Sudowoodo #15 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "SUDOWOODO",
+  "UNSEEN FORCES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-08-28",
+   "g": "PSA 10",
+   "usd": 124,
+   "v": "Heritage"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay",
+  "Goldin",
+  "Alt",
+  "Heritage"
+ ]
+}

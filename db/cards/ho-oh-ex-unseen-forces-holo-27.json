@@ -30,13 +30,18 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Alt",
+  "Heritage"
  ],
  "note": "PSA 10 $55,000 on 2026-09-22 is far above PSA 9 $387; eBay title says \"COSMOS #27 HO-OH-HOLO\", lot page not checked"
 }

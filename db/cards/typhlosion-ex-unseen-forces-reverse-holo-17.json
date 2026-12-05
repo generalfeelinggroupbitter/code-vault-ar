@@ -19,16 +19,27 @@
    "g": "PSA 9",
    "usd": 230,
    "v": "eBay"
+  },
+  {
+   "d": "2024-01-03",
+   "g": "PSA 10",
+   "usd": 179,
+   "v": "Heritage"
   }
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Alt",
+  "Heritage"
  ]
 }

@@ -47,13 +47,18 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Alt",
+  "Heritage"
  ],
  "note": "PSA 10 $4,800 on 2026-03-12 is more than 2x the next sale, lot page not checked"
 }
