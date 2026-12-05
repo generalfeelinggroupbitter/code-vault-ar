@@ -1,0 +1,67 @@
+{
+ "id": "mareep-ex-dragon-reverse-holo-64",
+ "name": "2003 Pokémon EX Dragon Mareep #64 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "MAREEP",
+  "EX DRAGON",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 4061,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 96,
+   "v": "Fanatics Collect (auction, with buyer's premium)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 10",
+   "usd": 1280,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-03",
+   "g": "PSA 10",
+   "usd": 169,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-04-08",
+   "g": "PSA 10",
+   "usd": 114.99,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay",
+  "Fanatics"
+ ],
+ "searched": [
+  "eBay",
+  "Fanatics"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "asOf": "2026-12-05",
+ "note": "PSA 10 $5,000 on 2026-12-02 (Fanatics buy now; title read as \"PSA Population 1 of 9\", Mareep reverse #64 from the owner catch-up list) and PSA 10 $4,061 on 2026-11-24 (eBay) are each more than 2x the next sale ($1,280 on 2026-09-13); lot pages not checked."
+}

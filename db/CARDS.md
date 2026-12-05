@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1876 cards, 24785 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1877 cards, 24791 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13535,6 +13535,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-10-11 at $94
 - **PSA 8**: 1 sale, newest 2025-09-22 at $89
 - **CGC 9.5**: 1 sale, newest 2024-05-01 at $85
+
+## 2003 Pokémon EX Dragon Mareep #64 Reverse Holo
+`mareep-ex-dragon-reverse-holo-64` · checked 2026-12-05 · eBay, Fanatics
+
+- **PSA 10**: 5 sales, newest 2026-12-02 at $5,000
+- **PSA 8**: 1 sale, newest 2026-10-19 at $96
 
 ## 2003 Pokémon EX Dragon Muk ex #96 Holo
 `muk-ex-ex-dragon-holo-96` · checked 2026-12-05 · -
