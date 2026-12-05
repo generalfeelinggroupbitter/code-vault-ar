@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1632 cards, 23750 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1632 cards, 23758 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14311,7 +14311,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2005 Pokémon POP Series 2 Entei #1 Holo
 `entei-pop-series-2-holo-1` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2022-05-23 at $420
+- **PSA 10**: 4 sales, newest 2026-11-16 at $120,000
 - **PSA 9**: 4 sales, newest 2026-11-23 at $720
 - **PSA 8**: 2 sales, newest 2026-10-19 at $630
 - **PSA 7**: 1 sale, newest 2026-11-09 at $94
@@ -14332,6 +14332,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2005 Pokémon POP Series 2 Suicune #4 Holo
 `suicune-pop-series-2-holo-4` · checked 2026-12-05 · -
 
+- **PSA 10**: 1 sale, newest 2026-10-19 at $78,000
 - **PSA 9**: 2 sales, newest 2026-11-02 at $1,920
 - **PSA 8**: 2 sales, newest 2026-11-16 at $252
 - **PSA 7**: 1 sale, newest 2026-12-02 at $300
@@ -14533,7 +14534,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon POP Series 3 Flareon #2 Holo
 `flareon-pop-series-3-holo-2` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-11-16 at $3,480
+- **PSA 10**: 8 sales, newest 2026-11-16 at $3,480
 - **PSA 9**: 3 sales, newest 2026-11-02 at $1,350
 - **PSA 8**: 2 sales, newest 2026-10-26 at $312
 - **PSA 7**: 1 sale, newest 2026-09-10 at $87
@@ -14713,7 +14714,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon POP Series 5 Umbreon Gold Star #17
 `umbreon-pop-series-5-gold-star-17` · checked 2026-12-05 · eBay (3-year), Heritage
 
-- **PSA 10**: 1 sale, newest 2026-08-10 at $216,000
+- **PSA 10**: 3 sales, newest 2026-11-20 at $312,000
 - **PSA 9**: 4 sales, newest 2026-11-16 at $57,600
 - **PSA 8**: 3 sales, newest 2026-11-26 at $22,700
 - **PSA 7**: 3 sales, newest 2026-10-30 at $30,000

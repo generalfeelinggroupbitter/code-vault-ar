@@ -46,10 +46,22 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 26400,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-09-30",
    "g": "PSA 5",
    "usd": 65.0,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 16800,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-09-10",
@@ -107,5 +119,6 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-05",
+ "note": "High-price note: PSA 10 $26,400 (2026-10-19) and $16,800 (2026-09-21) Fanatics are more than 2x the next-lower sale of the same grade ($5,160 on 2026-10-26 is lower than both, earlier $4,400 May 2026); read from the Fanatics sales list, lot page not checked."
 }

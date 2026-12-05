@@ -30,6 +30,12 @@
   },
   {
    "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 312000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-20",
    "g": "PSA 2.5",
    "usd": 14100,
    "v": "eBay (auction)"
@@ -63,6 +69,12 @@
    "g": "PSA 7",
    "usd": 30000,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 456000,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2026-10-26",
@@ -174,7 +186,7 @@
   }
  ],
  "noSales": [],
- "note": "Original 2007 Gold Star. The 2021 Celebrations Classic Collection reprint is a different, far cheaper card; two listings that were really the reprint were left out.",
+ "note": "Original 2007 Gold Star. The 2021 Celebrations Classic Collection reprint is a different, far cheaper card; two listings that were really the reprint were left out. High-price note: PSA 10 $456,000 (2026-10-26) and $312,000 (2026-11-20) Fanatics (with buyer's premium) are more than 2x the next-lower sale of the same grade ($216,000 on 2026-08-10); kept as real sales, rows read from the Fanatics sales list, lot page not checked.",
  "sources": [
   "eBay (3-year)",
   "Heritage"

@@ -45,6 +45,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 78000,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-10-13",
    "g": "PSA 3",
    "usd": 54.0,
@@ -64,5 +70,6 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-05",
+ "note": "High-price note: PSA 10 $78,000 (2026-10-19, Fanatics, pop 1 of 8) has no other PSA 10 sale on file to compare; PSA 9 sales are $480-$1,920. Kept as a real sale from the Fanatics sales list, lot page not checked."
 }

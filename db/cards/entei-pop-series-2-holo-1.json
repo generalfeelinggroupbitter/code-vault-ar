@@ -28,14 +28,32 @@
   },
   {
    "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 120000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
    "g": "PSA 9",
    "usd": 492.0,
    "v": "Fanatics (auction)"
   },
   {
    "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
    "g": "PSA 7",
    "usd": 93.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 660,
    "v": "Fanatics (auction)"
   },
   {
@@ -82,5 +100,6 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-05",
+ "note": "High-price note: PSA 10 $120,000 (2026-11-16, Fanatics, pop 1 of 13) is far more than 2x the next-lower PSA 10 sale ($900 on 2026-11-09, $420 in 2022); kept as a real sale read from the Fanatics sales list, lot page not checked."
 }
