@@ -22,10 +22,19 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "CGC Pristine 10",
+   "usd": 1025.0,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2026-08-19",
    "g": "PSA 8",

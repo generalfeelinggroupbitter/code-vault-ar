@@ -22,10 +22,19 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 8",
+   "usd": 77.0,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2026-09-14",
    "g": "PSA 7",
