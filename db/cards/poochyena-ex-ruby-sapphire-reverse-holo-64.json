@@ -1,0 +1,33 @@
+{
+ "id": "poochyena-ex-ruby-sapphire-reverse-holo-64",
+ "name": "2003 Pokémon EX Ruby & Sapphire Poochyena #64 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "POOCHYENA",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-09-22",
+   "g": "PSA 10",
+   "usd": 114.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

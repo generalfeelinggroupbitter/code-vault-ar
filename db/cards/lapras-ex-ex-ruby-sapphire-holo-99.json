@@ -1,0 +1,34 @@
+{
+ "id": "lapras-ex-ex-ruby-sapphire-holo-99",
+ "name": "2003 Pokémon EX Ruby & Sapphire Lapras ex #99 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LAPRAS EX",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2024-02-25",
+   "g": "PSA 10",
+   "usd": 510,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

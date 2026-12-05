@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1578 cards, 23285 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1584 cards, 23308 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13441,12 +13441,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Aggron #1 Holo
 `aggron-ex-ruby-sapphire-holo-1` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2025-05-07 at $250
+- **PSA 10**: 2 sales, newest 2025-05-07 at $250
 
 ## 2003 Pokémon EX Ruby & Sapphire Blaziken #3 Holo
 `blaziken-ex-ruby-sapphire-holo-3` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2026-05-23 at $4,100
+- **PSA 10**: 3 sales, newest 2026-05-23 at $4,100
+- **PSA 9**: 1 sale, newest 2023-12-31 at $100
+- **PSA 7**: 1 sale, newest 2024-08-09 at $50
 
 ## 2003 Pokémon EX Ruby & Sapphire Camerupt #4 Reverse Holo
 `camerupt-ex-ruby-sapphire-reverse-holo-4` · checked 2026-12-05 · -
@@ -13454,10 +13456,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-12-09 at $150
 - **CGC Pristine 10**: 1 sale, newest 2023-12-31 at $100
 
+## 2003 Pokémon EX Ruby & Sapphire Carvanha #51 Reverse Holo
+`carvanha-ex-ruby-sapphire-reverse-holo-51` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-28 at $1,550
+
 ## 2003 Pokémon EX Ruby & Sapphire Chansey ex #96 Holo
 `chansey-ex-ex-ruby-sapphire-holo-96` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2023-12-15 at $650
+- **PSA 8**: 1 sale, newest 2025-02-08 at $53
 
 ## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Holo
 `delcatty-ex-ruby-sapphire-holo-5` · checked 2026-12-05 · -
@@ -13474,15 +13482,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-06-11 at $7,400
 
+## 2003 Pokémon EX Ruby & Sapphire Hariyama #8 Holo
+`hariyama-ex-ruby-sapphire-holo-8` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-01 at $1,850
+
 ## 2003 Pokémon EX Ruby & Sapphire Hitmonchan ex #98 Holo
 `hitmonchan-ex-ex-ruby-sapphire-holo-98` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2025-01-26 at $675
+- **PSA 10**: 4 sales, newest 2025-05-23 at $900
+- **PSA 7**: 1 sale, newest 2025-10-14 at $52
 
 ## 2003 Pokémon EX Ruby & Sapphire Kirlia #34 Reverse Holo
 `kirlia-ex-ruby-sapphire-reverse-holo-34` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-05-09 at $129
+
+## 2003 Pokémon EX Ruby & Sapphire Lapras ex #99 Holo
+`lapras-ex-ex-ruby-sapphire-holo-99` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-02-25 at $510
 
 ## 2003 Pokémon EX Ruby & Sapphire Lum Berry #84 Reverse Holo
 `lum-berry-ex-ruby-sapphire-reverse-holo-84` · checked 2026-12-05 · -
@@ -13492,12 +13511,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Magmar ex #100 Holo
 `magmar-ex-ex-ruby-sapphire-holo-100` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2025-12-26 at $825
+- **PSA 10**: 4 sales, newest 2025-12-26 at $825
 
 ## 2003 Pokémon EX Ruby & Sapphire Manectric #9 Holo
 `manectric-ex-ruby-sapphire-holo-9` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2026-06-28 at $1,075
+- **PSA 10**: 1 sale, newest 2025-06-23 at $230
 
 ## 2003 Pokémon EX Ruby & Sapphire Mewtwo ex #101 Holo
 `mewtwo-ex-ex-ruby-sapphire-holo-101` · checked 2026-12-05 · -
@@ -13507,13 +13526,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Mightyena #10 Holo
 `mightyena-ex-ruby-sapphire-holo-10` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2026-05-28 at $1,100
+- **PSA 10**: 2 sales, newest 2026-09-02 at $1,153
 - **PSA 9**: 2 sales, newest 2025-12-11 at $70
+- **PSA 7**: 1 sale, newest 2026-09-14 at $55
+
+## 2003 Pokémon EX Ruby & Sapphire Poochyena #64 Reverse Holo
+`poochyena-ex-ruby-sapphire-reverse-holo-64` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-09-22 at $115
 
 ## 2003 Pokémon EX Ruby & Sapphire Scyther ex #102 Holo
 `scyther-ex-ex-ruby-sapphire-holo-102` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2024-07-14 at $800
+- **PSA 10**: 3 sales, newest 2025-02-07 at $750
+
+## 2003 Pokémon EX Ruby & Sapphire Sharpedo #22 Reverse Holo
+`sharpedo-ex-ruby-sapphire-reverse-holo-22` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-10-24 at $300
 
 ## 2003 Pokémon EX Ruby & Sapphire Slaking #12 Holo
 `slaking-ex-ruby-sapphire-holo-12` · checked 2026-12-05 · -
@@ -13523,6 +13553,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Sneasel ex #103 Holo
 `sneasel-ex-ex-ruby-sapphire-holo-103` · checked 2026-12-05 · -
 
+- **PSA 10**: 1 sale, newest 2026-03-05 at $2,200
 - **PSA 7**: 1 sale, newest 2026-04-23 at $90
 
 ## 2003 Pokémon EX Ruby & Sapphire Swampert #13 Holo
@@ -13530,6 +13561,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-08-29 at $6,000
 - **PSA 8**: 1 sale, newest 2026-07-26 at $180
+
+## 2003 Pokémon EX Ruby & Sapphire Swampert #23 Reverse Holo
+`swampert-ex-ruby-sapphire-reverse-holo-23` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-07-07 at $400
 
 ## 2003 Pokémon EX Ruby & Sapphire Wailord #14 Holo
 `wailord-ex-ruby-sapphire-holo-14` · checked 2026-12-05 · -
@@ -13539,7 +13575,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Weezing #24 Reverse Holo
 `weezing-ex-ruby-sapphire-reverse-holo-24` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2026-04-05 at $450
+- **PSA 10**: 2 sales, newest 2025-10-05 at $175
 
 ## 2003 Pokémon EX Ruby & Sapphire Zigzagoon #79 Reverse Holo
 `zigzagoon-ex-ruby-sapphire-reverse-holo-79` · checked 2026-12-05 · -

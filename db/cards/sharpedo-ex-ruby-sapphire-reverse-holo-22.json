@@ -1,0 +1,33 @@
+{
+ "id": "sharpedo-ex-ruby-sapphire-reverse-holo-22",
+ "name": "2003 Pokémon EX Ruby & Sapphire Sharpedo #22 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SHARPEDO",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-10-24",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

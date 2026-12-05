@@ -1,0 +1,33 @@
+{
+ "id": "carvanha-ex-ruby-sapphire-reverse-holo-51",
+ "name": "2003 Pokémon EX Ruby & Sapphire Carvanha #51 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CARVANHA",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 1550,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}
