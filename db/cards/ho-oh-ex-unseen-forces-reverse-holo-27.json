@@ -1,0 +1,34 @@
+{
+ "id": "ho-oh-ex-unseen-forces-reverse-holo-27",
+ "name": "2005 Pokémon EX Unseen Forces Ho-Oh #27 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "HO-OH",
+  "UNSEEN FORCES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-12-01",
+   "g": "PSA 9",
+   "usd": 500,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

@@ -20,6 +20,18 @@
    "g": "PSA 10",
    "usd": 10000,
    "v": "eBay"
+  },
+  {
+   "d": "2025-09-26",
+   "g": "PSA 9",
+   "usd": 395,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-07-24",
+   "g": "PSA 9",
+   "usd": 124.99,
+   "v": "eBay"
   }
  ],
  "noSales": [],
@@ -31,5 +43,6 @@
  "nonHolo": false,
  "searched": [
   "eBay"
- ]
+ ],
+ "note": "PSA 9 $395 on 2025-09-26 is more than 2x the next sale, lot page not checked"
 }

@@ -16,10 +16,28 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-03-18",
+   "g": "PSA 9",
+   "usd": 625,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-02-17",
+   "g": "PSA 9",
+   "usd": 515,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-12-19",
    "g": "PSA 10",
    "usd": 2600,
    "v": "eBay"
+  },
+  {
+   "d": "2025-08-29",
+   "g": "PSA 9",
+   "usd": 391,
+   "v": "eBay (auction)"
   },
   {
    "d": "2024-01-15",
@@ -37,5 +55,6 @@
  "nonHolo": false,
  "searched": [
   "eBay"
- ]
+ ],
+ "note": "PSA 9 $391 on 2025-08-29 is more than 2x the next sale, lot page not checked"
 }

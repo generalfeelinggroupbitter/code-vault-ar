@@ -34,6 +34,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-11-20",
+   "g": "PSA 9",
+   "usd": 1262,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-09-11",
    "g": "PSA 1",
    "usd": 699,
@@ -44,6 +50,12 @@
    "g": "PSA 10",
    "usd": 3700,
    "v": "eBay"
+  },
+  {
+   "d": "2024-08-10",
+   "g": "PSA 9",
+   "usd": 330,
+   "v": "eBay (auction)"
   },
   {
    "d": "2024-03-07",
@@ -62,5 +74,5 @@
  "searched": [
   "eBay"
  ],
- "note": "PSA 10 $3,600 on 2025-12-21 is more than 2x the next sale, lot page not checked; PSA 10 $15,000 on 2026-08-05 is more than 2x the next sale, lot page not checked"
+ "note": "PSA 10 $3,600 on 2025-12-21 is more than 2x the next sale, lot page not checked; PSA 10 $15,000 on 2026-08-05 is more than 2x the next sale, lot page not checked; PSA 9 $1,262 on 2025-11-20 is more than 2x the next sale, lot page not checked"
 }
