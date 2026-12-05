@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "note": "Photos of a PSA 10 slab of the SAME card, taken from a sold listing shown on Alt (sellers' own photos). A card with no entry shows no photo until one is verified: title must name the card number and PSA 10, and the edition must match.",
+ "photos": {
+  "lanturn-japanese-wind-from-the-sea-holo-45": {
+   "url": "https://alt-images.b-cdn.net/external/ebay/ccg/20261126T021526/900097928180.jpg",
+   "title": "2002 Pokemon Wind From the Sea Japanese Lanturn #045 PSA 10",
+   "source": "Sold listing via Alt"
+  },
+  "grimer-japanese-vending-series-2-88": {
+   "url": "https://alt-images.b-cdn.net/external/pwcc_weekly/2026-10-25/6713186/0.jpg",
+   "title": "1998 Pokemon Vending Series 2 Japanese Grimer #088 PSA 10",
+   "source": "Sold listing via Alt"
+  },
+  "onix-japanese-vending-series-2-95": {
+   "url": "https://alt-images.b-cdn.net/external/pwcc_weekly/2026-11-15/6830838/0.jpg",
+   "title": "1998 Pokemon Vending Series 2 Japanese Onix #95 PSA 10",
+   "source": "Sold listing via Alt"
+  },
+  "umbreon-japanese-split-earth-holo-72": {
+   "url": "https://alt-images.b-cdn.net/external/ebay/ccg/20261130T000057/287748143585.jpg",
+   "title": "2002 Pokemon Split Earth Japanese Umbreon #72 PSA 10",
+   "source": "Sold listing via Alt"
+  },
+  "crystal-lugia-aquapolis-holo-149": {
+   "url": "https://alt-images.b-cdn.net/external/pwcc_weekly/2026-11-15/6808786/0.jpg",
+   "title": "2003 Pokemon Aquapolis Lugia #149 PSA 10",
+   "source": "Sold listing via Alt"
+  }
+ }
+}
