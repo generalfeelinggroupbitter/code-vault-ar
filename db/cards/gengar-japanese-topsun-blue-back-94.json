@@ -17,6 +17,7 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "asOf": "2026-12-05",
@@ -24,10 +25,58 @@
  "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
  "sales": [
   {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 18600,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 6.5",
+   "usd": 138,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 9",
+   "usd": 2760,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 10",
+   "usd": 30600,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 8",
+   "usd": 520,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
    "d": "2026-04-15",
    "g": "PSA 8",
    "usd": 509.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-06",
+   "g": "PSA 10",
+   "usd": 3600,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2025-09-29",
+   "g": "CGC 9.5",
+   "usd": 650,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2025-06-02",
+   "g": "CGC 8",
+   "usd": 96,
+   "v": "Fanatics (auction, incl. buyer's premium)"
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1432 cards, 22479 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1432 cards, 22494 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77,7 +77,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1995 Pokémon Japanese Topsun Blue Back Gengar #94
 `gengar-japanese-topsun-blue-back-94` · checked 2026-12-05 · -
 
-- **PSA 8**: 1 sale, newest 2026-04-15 at $510
+- **PSA 10**: 3 sales, newest 2026-11-16 at $18,600
+- **PSA 9**: 1 sale, newest 2026-10-19 at $2,760
+- **PSA 8**: 2 sales, newest 2026-05-03 at $520
+- **CGC 9.5**: 1 sale, newest 2025-09-29 at $650
+- **CGC 8**: 1 sale, newest 2025-06-02 at $96
+- **CGC 6.5**: 1 sale, newest 2026-11-09 at $138
 
 ## 1995 Pokémon Japanese Topsun Blue Back Goldeen #118
 `goldeen-japanese-topsun-blue-back-118` · checked 2026-12-05 · -
@@ -88,7 +93,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gyarados-japanese-topsun-blue-back-130` · checked 2026-12-05 · -
 
 - **PSA 10**: 3 sales, newest 2026-11-10 at $4,600
+- **PSA 9**: 2 sales, newest 2025-10-20 at $132
 - **PSA 8**: 1 sale, newest 2026-11-23 at $91
+- **CGC 7.5**: 1 sale, newest 2026-03-09 at $86
 
 ## 1995 Pokémon Japanese Topsun Blue Back Hitmonchan #107
 `hitmonchan-japanese-topsun-blue-back-107` · checked 2026-12-05 · -
@@ -346,7 +353,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1995 Pokémon Japanese Topsun Green Back Gyarados #130
 `gyarados-japanese-topsun-green-back-130` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2025-07-30 at $520
+- **PSA 10**: 3 sales, newest 2026-06-01 at $1,650
+- **PSA 9**: 1 sale, newest 2026-04-01 at $230
+- **CGC 10**: 1 sale, newest 2025-07-07 at $150
 
 ## 1995 Pokémon Japanese Topsun Green Back Haunter #93
 `haunter-japanese-topsun-green-back-93` · checked 2026-12-05 · -

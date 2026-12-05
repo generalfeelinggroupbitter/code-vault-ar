@@ -17,16 +17,41 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "why": "set",
  "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
  "sales": [
   {
+   "d": "2026-06-01",
+   "g": "PSA 10",
+   "usd": 1650,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 9",
+   "usd": 230,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2026-01-23",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
    "d": "2025-07-30",
    "g": "PSA 10",
    "usd": 520.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-07",
+   "g": "CGC 10",
+   "usd": 150,
+   "v": "Fanatics (auction, incl. buyer's premium)"
   }
  ],
  "asOf": "2026-12-05"
