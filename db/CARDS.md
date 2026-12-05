@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1589 cards, 23425 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1589 cards, 23453 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13506,10 +13506,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `hitmonchan-ex-ex-ruby-sapphire-holo-98` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2025-05-23 at $900
-- **PSA 9**: 2 sales, newest 2025-11-06 at $235
-- **PSA 8**: 2 sales, newest 2025-01-04 at $70
-- **PSA 7**: 1 sale, newest 2025-10-14 at $52
-- **CGC 9**: 1 sale, newest 2026-05-13 at $400
+- **PSA 9**: 9 sales, newest 2026-11-30 at $900
+- **PSA 8**: 4 sales, newest 2026-11-09 at $408
+- **PSA 7**: 3 sales, newest 2026-11-09 at $210
+- **PSA 6**: 1 sale, newest 2026-11-16 at $103
+- **CGC 9**: 2 sales, newest 2026-11-02 at $300
+- **CGC 8.5**: 1 sale, newest 2026-10-19 at $336
+- **CGC 7**: 1 sale, newest 2026-10-10 at $94
 
 ## 2003 Pokémon EX Ruby & Sapphire Kirlia #34 Reverse Holo
 `kirlia-ex-ruby-sapphire-reverse-holo-34` · checked 2026-12-05 · -
@@ -13535,10 +13538,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Magmar ex #100 Holo
 `magmar-ex-ex-ruby-sapphire-holo-100` · checked 2026-12-05 · -
 
-- **PSA 10**: 4 sales, newest 2025-12-26 at $825
-- **PSA 9**: 1 sale, newest 2025-09-23 at $168
-- **PSA 8**: 2 sales, newest 2026-01-03 at $70
+- **PSA 10**: 6 sales, newest 2026-11-16 at $3,600
+- **PSA 9**: 3 sales, newest 2026-11-23 at $528
+- **PSA 8**: 4 sales, newest 2026-10-07 at $229
+- **CGC 10**: 1 sale, newest 2026-09-24 at $376
+- **CGC 9**: 2 sales, newest 2026-11-16 at $230
 - **CGC 8.5**: 1 sale, newest 2026-04-24 at $75
+- **CGC 5**: 1 sale, newest 2026-10-26 at $50
+- **CGC 6.5**: 1 sale, newest 2026-11-30 at $56
+- **CGC 7.5**: 2 sales, newest 2026-10-19 at $120
 
 ## 2003 Pokémon EX Ruby & Sapphire Manectric #9 Holo
 `manectric-ex-ruby-sapphire-holo-9` · checked 2026-12-05 · -

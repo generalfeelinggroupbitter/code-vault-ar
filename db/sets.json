@@ -394,7 +394,9 @@
    "set": "EX Ruby & Sapphire",
    "year": 2003,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 32
   },
   {
    "set": "EX Dragon",
