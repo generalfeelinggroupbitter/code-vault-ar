@@ -11,7 +11,8 @@
   "JAPANESE",
   "1ST EDITION",
   "ITALIAN",
-  "SWIRL"
+  "SWIRL",
+  "STAMPED"
  ],
  "certs": {},
  "sales": [
@@ -26,6 +27,12 @@
    "g": "PSA 9",
    "usd": 455.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-02",
+   "g": "PSA 10",
+   "usd": 3122,
+   "v": "eBay"
   },
   {
    "d": "2025-08-26",
@@ -49,5 +56,6 @@
  "nonHolo": false,
  "searched": [
   "eBay"
- ]
+ ],
+ "note": "PSA 10 $3,122 on 2025-11-02 is more than 2x the next PSA 10 sale ($540), lot page not checked"
 }

@@ -11,6 +11,7 @@
   "JAPANESE",
   "1ST EDITION",
   "ITALIAN",
+  "PORTUGUESE",
   "SWIRL",
   "STAMPED"
  ],
@@ -27,18 +28,28 @@
    "g": "PSA 8",
    "usd": 456.0,
    "v": "Fanatics Collect (auction, w/ premium)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 9",
+   "usd": 465.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-04-23",
+   "g": "PSA 9",
+   "usd": 548.0,
+   "v": "eBay"
   }
  ],
  "noSales": [],
  "sources": [
-  "Fanatics",
-  "Heritage"
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Fanatics",
-  "Heritage"
+  "eBay"
  ]
 }

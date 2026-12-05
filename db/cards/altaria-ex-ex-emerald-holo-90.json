@@ -1,0 +1,37 @@
+{
+ "id": "altaria-ex-ex-emerald-holo-90",
+ "name": "2005 Pokémon EX Emerald Altaria ex #90 Holo",
+ "game": "pokemon",
+ "match": [
+  "ALTARIA",
+  "EMERALD",
+  "HOLO"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "PORTUGUESE",
+  "SWIRL",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-01-17",
+   "g": "PSA 9",
+   "usd": 256.67,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

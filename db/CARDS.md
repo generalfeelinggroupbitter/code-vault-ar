@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1786 cards, 24355 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1798 cards, 24397 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14895,15 +14895,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3.5**: 1 sale, newest 2026-10-26 at $12,000
 - **PSA 1.5**: 2 sales, newest 2026-11-29 at $12,000
 
+## 2005 Pokémon EX Emerald Altaria ex #90 Holo
+`altaria-ex-ex-emerald-holo-90` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-01-17 at $257
+
 ## 2005 Pokémon EX Emerald Blaziken #1 Holo
 `blaziken-ex-emerald-holo-1` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 1 sale, newest 2025-02-26 at $54
+- **PSA 9**: 2 sales, newest 2026-03-13 at $136
 
 ## 2005 Pokémon EX Emerald Blaziken #1 Reverse Holo
 `blaziken-ex-emerald-reverse-holo-1` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 1 sale, newest 2025-07-30 at $150
+- **PSA 9**: 3 sales, newest 2026-07-20 at $775
 
 ## 2005 Pokémon EX Emerald Breloom #22 Reverse Holo
 `breloom-ex-emerald-reverse-holo-22` · checked 2026-12-05 · eBay
@@ -14911,23 +14916,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2024-05-01 at $55
 
 ## 2005 Pokémon EX Emerald Cacturne ex #91 Holo
-`cacturne-ex-ex-emerald-holo-91` · checked 2026-12-05 · eBay, Fanatics
+`cacturne-ex-ex-emerald-holo-91` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $420
+- **PSA 9**: 3 sales, newest 2026-11-30 at $420
 
 ## 2005 Pokémon EX Emerald Camerupt ex #92 Holo
 `camerupt-ex-ex-emerald-holo-92` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 1 sale, newest 2025-09-10 at $280
 
+## 2005 Pokémon EX Emerald Claydol #24 Reverse Holo
+`claydol-ex-emerald-reverse-holo-24` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-01-17 at $59
+
 ## 2005 Pokémon EX Emerald Combusken #25 Reverse Holo
 `combusken-ex-emerald-reverse-holo-25` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 1 sale, newest 2025-11-18 at $120
+- **PSA 9**: 2 sales, newest 2026-04-15 at $275
 
 ## 2005 Pokémon EX Emerald Deoxys #2 Holo
 `deoxys-ex-emerald-holo-2` · checked 2026-12-05 · eBay
 
+- **PSA 10**: 1 sale, newest 2025-12-27 at $1,775
 - **PSA 9**: 2 sales, newest 2025-11-09 at $175
 
 ## 2005 Pokémon EX Emerald Deoxys #2 Reverse Holo
@@ -14935,14 +14946,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 4**: 1 sale, newest 2026-11-30 at $192
 
+## 2005 Pokémon EX Emerald Doduo #45 Reverse Holo
+`doduo-ex-emerald-reverse-holo-45` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-04-26 at $68
+
 ## 2005 Pokémon EX Emerald Duskull #46 Reverse Holo
 `duskull-ex-emerald-reverse-holo-46` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 1 sale, newest 2026-06-08 at $131
+- **PSA 9**: 2 sales, newest 2026-06-08 at $131
+
+## 2005 Pokémon EX Emerald Exploud #3 Holo
+`exploud-ex-emerald-holo-3` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-03-01 at $1,000
 
 ## 2005 Pokémon EX Emerald Farfetch'd #107 Holo
 `farfetchd-ex-emerald-holo-107` · checked 2026-12-05 · eBay
 
+- **PSA 10**: 1 sale, newest 2025-11-15 at $1,099
 - **PSA 9**: 2 sales, newest 2025-07-01 at $64
 
 ## 2005 Pokémon EX Emerald Glalie #13 Reverse Holo
@@ -14953,12 +14975,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2005 Pokémon EX Emerald Groudon #14 Reverse Holo
 `groudon-ex-emerald-reverse-holo-14` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 1 sale, newest 2025-09-03 at $327
+- **PSA 9**: 4 sales, newest 2026-04-02 at $865
 
 ## 2005 Pokémon EX Emerald Groudon #5 Reverse Holo
 `groudon-ex-emerald-reverse-holo-5` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 1 sale, newest 2025-07-10 at $165
+- **PSA 9**: 3 sales, newest 2026-03-18 at $750
+
+## 2005 Pokémon EX Emerald Grovyle #28 Reverse Holo
+`grovyle-ex-emerald-reverse-holo-28` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-02-21 at $142
+
+## 2005 Pokémon EX Emerald Grumpig #29 Reverse Holo
+`grumpig-ex-emerald-reverse-holo-29` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-22 at $120
+
+## 2005 Pokémon EX Emerald Hariyama #31 Reverse Holo
+`hariyama-ex-emerald-reverse-holo-31` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-13 at $90
 
 ## 2005 Pokémon EX Emerald Kirlia #33 Reverse Holo
 `kirlia-ex-emerald-reverse-holo-33` · checked 2026-12-05 · eBay
@@ -14974,7 +15011,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2005 Pokémon EX Emerald Kyogre #6 Holo
 `kyogre-ex-emerald-holo-6` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 2 sales, newest 2025-11-25 at $150
+- **PSA 9**: 3 sales, newest 2026-01-17 at $184
+
+## 2005 Pokémon EX Emerald Larvitar #52 Reverse Holo
+`larvitar-ex-emerald-reverse-holo-52` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-10 at $100
 
 ## 2005 Pokémon EX Emerald Luvdisc #53 Reverse Holo
 `luvdisc-ex-emerald-reverse-holo-53` · checked 2026-12-05 · Fanatics
@@ -14982,8 +15024,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-30 at $53
 
 ## 2005 Pokémon EX Emerald Makuhita #54 Reverse Holo
-`makuhita-ex-emerald-reverse-holo-54` · checked 2026-12-05 · Fanatics
+`makuhita-ex-emerald-reverse-holo-54` · checked 2026-12-05 · eBay
 
+- **PSA 9**: 1 sale, newest 2026-03-19 at $96
 - **CGC 8**: 1 sale, newest 2026-11-30 at $77
 
 ## 2005 Pokémon EX Emerald Medicham ex #95 Holo
@@ -14995,6 +15038,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `meditite-ex-emerald-reverse-holo-55` · checked 2026-12-05 · eBay
 
 - **PSA 10**: 1 sale, newest 2025-08-17 at $249
+- **PSA 9**: 1 sale, newest 2026-03-22 at $88
 
 ## 2005 Pokémon EX Emerald Milotic ex #96 Holo
 `milotic-ex-ex-emerald-holo-96` · checked 2026-12-05 · Fanatics, Heritage
@@ -15008,24 +15052,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-09-14 at $1,181
 
 ## 2005 Pokémon EX Emerald Numel #57 Reverse Holo
-`numel-ex-emerald-reverse-holo-57` · checked 2026-12-05 · Fanatics
+`numel-ex-emerald-reverse-holo-57` · checked 2026-12-05 · eBay
 
+- **PSA 9**: 1 sale, newest 2026-03-13 at $68
 - **CGC 9**: 1 sale, newest 2026-11-30 at $79
 
 ## 2005 Pokémon EX Emerald Pichu #59 Reverse Holo
-`pichu-ex-emerald-reverse-holo-59` · checked 2026-12-05 · Fanatics
+`pichu-ex-emerald-reverse-holo-59` · checked 2026-12-05 · eBay
 
+- **PSA 9**: 1 sale, newest 2026-03-18 at $550
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $720
 
 ## 2005 Pokémon EX Emerald Pikachu #60 Reverse Holo
 `pikachu-ex-emerald-reverse-holo-60` · checked 2026-12-05 · eBay
 
-- **PSA 10**: 1 sale, newest 2024-06-26 at $540
+- **PSA 10**: 2 sales, newest 2025-11-02 at $3,122
 - **PSA 9**: 3 sales, newest 2026-01-17 at $500
 
 ## 2005 Pokémon EX Emerald Raichu ex #97 Holo
-`raichu-ex-ex-emerald-holo-97` · checked 2026-12-05 · Fanatics, Heritage
+`raichu-ex-ex-emerald-holo-97` · checked 2026-12-05 · eBay
 
+- **PSA 9**: 2 sales, newest 2026-05-10 at $465
 - **PSA 8**: 2 sales, newest 2026-12-02 at $400
 
 ## 2005 Pokémon EX Emerald Rayquaza #9 Holo
@@ -15033,19 +15080,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2024-05-05 at $355
 - **PSA 9**: 2 sales, newest 2025-09-12 at $325
-- **PSA 8**: 1 sale, newest 2025-12-18 at $170
+- **PSA 8**: 4 sales, newest 2026-03-26 at $349
+- **PSA 6**: 1 sale, newest 2026-06-09 at $212
 - **PSA 5**: 1 sale, newest 2025-11-24 at $61
 - **PSA 3**: 1 sale, newest 2025-10-15 at $75
 
 ## 2005 Pokémon EX Emerald Rayquaza #9 Reverse Holo
 `rayquaza-ex-emerald-reverse-holo-9` · checked 2026-12-05 · eBay
 
-- **PSA 7**: 1 sale, newest 2025-11-09 at $910
+- **PSA 8**: 2 sales, newest 2026-05-31 at $3,230
+- **PSA 7**: 2 sales, newest 2026-01-19 at $900
 
 ## 2005 Pokémon EX Emerald Regice ex #98 Holo
 `regice-ex-ex-emerald-holo-98` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 1 sale, newest 2026-04-29 at $488
+
+## 2005 Pokémon EX Emerald Rhydon #19 Reverse Holo
+`rhydon-ex-emerald-reverse-holo-19` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-21 at $300
 
 ## 2005 Pokémon EX Emerald Sceptile #10 Holo
 `sceptile-ex-emerald-holo-10` · checked 2026-12-05 · eBay
@@ -15053,21 +15107,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-09-28 at $500
 - **PSA 9**: 1 sale, newest 2025-10-16 at $89
 
+## 2005 Pokémon EX Emerald Sceptile #10 Reverse Holo
+`sceptile-ex-emerald-reverse-holo-10` · checked 2026-12-05 · eBay
+
+- **PSA 8**: 1 sale, newest 2026-02-12 at $230
+
+## 2005 Pokémon EX Emerald Spoink #66 Reverse Holo
+`spoink-ex-emerald-reverse-holo-66` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-13 at $108
+
 ## 2005 Pokémon EX Emerald Swalot #40 Reverse Holo
 `swalot-ex-emerald-reverse-holo-40` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 1 sale, newest 2025-09-26 at $60
 
 ## 2005 Pokémon EX Emerald Swampert #11 Holo
-`swampert-ex-emerald-holo-11` · checked 2026-12-05 · eBay, Fanatics, Heritage
+`swampert-ex-emerald-holo-11` · checked 2026-12-05 · eBay
 
 - **PSA 10**: 1 sale, newest 2026-05-14 at $2,375
-- **PSA 9**: 1 sale, newest 2025-08-09 at $58
+- **PSA 9**: 2 sales, newest 2026-05-22 at $399
 - **BGS 8.5**: 1 sale, newest 2026-11-30 at $74
 
-## 2005 Pokémon EX Emerald Zigzagoon #74 Reverse Holo
-`zigzagoon-ex-emerald-reverse-holo-74` · checked 2026-12-05 · Fanatics
+## 2005 Pokémon EX Emerald Swampert #11 Reverse Holo
+`swampert-ex-emerald-reverse-holo-11` · checked 2026-12-05 · eBay
 
+- **PSA 9**: 1 sale, newest 2026-03-01 at $810
+
+## 2005 Pokémon EX Emerald Zigzagoon #74 Reverse Holo
+`zigzagoon-ex-emerald-reverse-holo-74` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-02-05 at $400
 - **CGC 7**: 1 sale, newest 2026-11-30 at $59
 
 ## 2005 Pokémon Japanese Gift Box Mew Gold Star Mewtwo #002 Holo Unlimited

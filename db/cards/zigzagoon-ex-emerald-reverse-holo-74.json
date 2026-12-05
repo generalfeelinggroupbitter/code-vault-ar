@@ -21,16 +21,23 @@
    "g": "CGC 7",
    "usd": 58.8,
    "v": "Fanatics Collect (auction, w/ premium)"
+  },
+  {
+   "d": "2026-02-05",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "eBay"
   }
  ],
  "noSales": [],
  "sources": [
-  "Fanatics"
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Fanatics"
- ]
+  "eBay"
+ ],
+ "note": "PSA 10 $400 on 2026-02-05 is more than 2x the CGC 7 sale, lot page not checked"
 }

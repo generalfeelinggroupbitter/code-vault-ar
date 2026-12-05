@@ -11,6 +11,7 @@
   "JAPANESE",
   "1ST EDITION",
   "ITALIAN",
+  "PORTUGUESE",
   "SWIRL",
   "STAMPED"
  ],
@@ -21,16 +22,22 @@
    "g": "CGC 9.5",
    "usd": 720.0,
    "v": "Fanatics Collect (auction, w/ premium)"
+  },
+  {
+   "d": "2026-03-18",
+   "g": "PSA 9",
+   "usd": 549.99,
+   "v": "eBay"
   }
  ],
  "noSales": [],
  "sources": [
-  "Fanatics"
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Fanatics"
+  "eBay"
  ]
 }

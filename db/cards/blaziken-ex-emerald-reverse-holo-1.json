@@ -11,11 +11,24 @@
   "JAPANESE",
   "1ST EDITION",
   "ITALIAN",
+  "PORTUGUESE",
   "SWIRL",
   "STAMPED"
  ],
  "certs": {},
  "sales": [
+  {
+   "d": "2026-07-20",
+   "g": "PSA 9",
+   "usd": 775.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "PSA 9",
+   "usd": 677.0,
+   "v": "eBay"
+  },
   {
    "d": "2025-07-30",
    "g": "PSA 9",
