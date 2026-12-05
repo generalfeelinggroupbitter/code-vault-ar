@@ -17,6 +17,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 2051.0,
+   "v": "eBay"
+  },
+  {
    "d": "2025-10-29",
    "g": "PSA 9",
    "usd": 315.0,
@@ -40,5 +46,6 @@
  "searched": [
   "eBay",
   "Heritage"
- ]
+ ],
+ "note": "CGC 10 $2,051 on 2026-10-04 (eBay auction, 53 bids) is the only CGC 10 sale on file; lot page not checked."
 }

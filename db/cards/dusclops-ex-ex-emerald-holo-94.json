@@ -1,0 +1,36 @@
+{
+ "id": "dusclops-ex-ex-emerald-holo-94",
+ "name": "2005 Pokémon EX Emerald Dusclops ex #94 Holo",
+ "game": "pokemon",
+ "match": [
+  "DUSCLOPS",
+  "EMERALD",
+  "HOLO"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-09-27",
+   "g": "PSA 8",
+   "usd": 150.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}
