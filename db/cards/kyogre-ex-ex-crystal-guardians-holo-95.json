@@ -18,12 +18,22 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Fanatics"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Fanatics"
  ],
  "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 7",
+   "usd": 312.0,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2026-03-03",
    "g": "PSA 10",
@@ -59,6 +69,18 @@
    "g": "CGC 8.5",
    "usd": 95.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-03-08",
+   "g": "PSA 9",
+   "usd": 189.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-07-21",
+   "g": "CGC 9",
+   "usd": 159.0,
+   "v": "Heritage (auction)"
   }
  ],
  "asOf": "2026-12-06"

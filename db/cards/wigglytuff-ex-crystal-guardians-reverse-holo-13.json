@@ -1,0 +1,36 @@
+{
+ "id": "wigglytuff-ex-crystal-guardians-reverse-holo-13",
+ "name": "2006 Pokémon EX Crystal Guardians Wigglytuff #13 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WIGGLYTUFF",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "CGC 8",
+   "usd": 64.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

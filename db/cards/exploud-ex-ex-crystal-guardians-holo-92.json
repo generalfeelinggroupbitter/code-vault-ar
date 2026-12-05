@@ -18,12 +18,28 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Fanatics"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Fanatics"
  ],
  "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 144.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 324.0,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2026-01-09",
    "g": "PSA 10",
@@ -37,5 +53,6 @@
    "v": "eBay (auction)"
   }
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 8 $144 on 2026-12-02 is more than 2x the next-lower PSA 8 sale ($64), lot page not checked"
 }

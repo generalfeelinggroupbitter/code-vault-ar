@@ -1,0 +1,36 @@
+{
+ "id": "kingler-ex-crystal-guardians-reverse-holo-22",
+ "name": "2006 Pokémon EX Crystal Guardians Kingler #22 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KINGLER",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8.5",
+   "usd": 96.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

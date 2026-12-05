@@ -18,17 +18,39 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Fanatics"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Fanatics"
  ],
  "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 275.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 588.0,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2026-09-12",
    "g": "PSA 10",
    "usd": 6999.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "CGC 9",
+   "usd": 174.0,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2025-12-30",
@@ -41,6 +63,12 @@
    "g": "PSA 10",
    "usd": 319.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-27",
+   "g": "CGC 10",
+   "usd": 244.0,
+   "v": "Heritage (auction)"
   }
  ],
  "note": "High-price notes: PSA 10 $2,200 on 2025-12-30 is more than 2x the next-lower PSA 10 sale ($319), lot page not checked | PSA 10 $6,999 on 2026-09-12 is more than 2x the next-lower PSA 10 sale ($2,200), lot page not checked",

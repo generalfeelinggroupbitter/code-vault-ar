@@ -18,12 +18,29 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Fanatics"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Heritage"
  ],
  "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 530.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 9",
+   "usd": 100.0,
+   "v": "Fanatics (buy now)"
+  },
   {
    "d": "2026-09-14",
    "g": "PSA 10",
@@ -37,6 +54,6 @@
    "v": "eBay (fixed price)"
   }
  ],
- "note": "High-price notes: PSA 10 $7,500 on 2026-09-14 is more than 2x the next-lower PSA 10 sale ($650), lot page not checked",
+ "note": "High-price notes: PSA 10 $7,500 on 2026-09-14 is more than 2x the next-lower PSA 10 sale ($650), lot page not checked | PSA 9 $530 on 2026-12-04 is more than 2x the next-lower PSA 9 sale ($100), lot page not checked",
  "asOf": "2026-12-06"
 }

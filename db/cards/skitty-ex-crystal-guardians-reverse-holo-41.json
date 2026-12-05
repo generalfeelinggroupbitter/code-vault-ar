@@ -1,0 +1,36 @@
+{
+ "id": "skitty-ex-crystal-guardians-reverse-holo-41",
+ "name": "2006 Pokémon EX Crystal Guardians Skitty #41 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SKITTY",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Heritage"
+ ],
+ "searched": [
+  "Heritage",
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 149.0,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

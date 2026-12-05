@@ -1,0 +1,63 @@
+{
+ "id": "alakazam-ex-crystal-guardians-gold-star-99",
+ "name": "2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ALAKAZAM",
+  "GOLD STAR",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "PROXY",
+  "CUSTOM",
+  "SHEET"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Heritage"
+ ],
+ "searched": [
+  "Heritage",
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2025-12-13",
+   "g": "PSA 9",
+   "usd": 5375.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-06-26",
+   "g": "PSA 5",
+   "usd": 275.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-10-19",
+   "g": "CGC 8",
+   "usd": 396.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-09-21",
+   "g": "CGC 8",
+   "usd": 432.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "CGC 8.5",
+   "usd": 630.0,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

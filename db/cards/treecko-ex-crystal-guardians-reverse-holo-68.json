@@ -1,0 +1,36 @@
+{
+ "id": "treecko-ex-crystal-guardians-reverse-holo-68",
+ "name": "2006 Pokémon EX Crystal Guardians Treecko #68 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "TREECKO",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 10",
+   "usd": 870.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}
