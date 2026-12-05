@@ -42,6 +42,18 @@
    "v": "eBay"
   },
   {
+   "d": "2026-09-20",
+   "g": "PSA 9",
+   "usd": 700.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "PSA 10",
+   "usd": 4550.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-07-23",
    "g": "PSA 8",
    "usd": 425.0,
@@ -96,5 +108,5 @@
   "Heritage"
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 9 $1,350 on 2026-12-04 is more than 2x the next-lower sale ($200), lot page not checked.  PSA 6 $301 on 2026-10-21 is more than 2x the next-lower sale ($64), lot page not checked."
+ "note": "High-price notes: PSA 9 $1,350 on 2026-12-04 is more than 2x the next-lower sale ($200), lot page not checked.  PSA 6 $301 on 2026-10-21 is more than 2x the next-lower sale ($64), lot page not checked.  PSA 9 $700 on 2026-09-20 is more than 2x the next-lower sale ($200), lot page not checked."
 }

@@ -24,9 +24,21 @@
    "v": "eBay"
   },
   {
+   "d": "2026-05-26",
+   "g": "PSA 10",
+   "usd": 1505.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-03-31",
    "g": "PSA 9",
    "usd": 92.51,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-12",
+   "g": "PSA 10",
+   "usd": 600.0,
    "v": "eBay"
   }
  ],
@@ -39,5 +51,6 @@
   "eBay",
   "Heritage"
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 10 $1,505 on 2026-05-26 is more than 2x the next-lower sale ($600), lot page not checked."
 }

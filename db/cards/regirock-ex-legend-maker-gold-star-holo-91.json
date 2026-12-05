@@ -58,6 +58,12 @@
    "v": "eBay"
   },
   {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 5999.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-10-01",
    "g": "PSA 6",
    "usd": 1675.0,
@@ -173,6 +179,6 @@
   "Heritage",
   "Goldin"
  ],
- "note": "High-price notes: PSA 10 $50,000 on 2026-10-16 is more than 2x the next-lower sale ($16,000), lot page not checked. PSA 8 $3,450 on 2026-10-26 is more than 2x the next-lower sale ($1,030), lot page not checked.",
+ "note": "High-price notes: PSA 10 $50,000 on 2026-10-16 is more than 2x the next-lower sale ($16,000), lot page not checked. PSA 8 $3,450 on 2026-10-26 is more than 2x the next-lower sale ($1,030), lot page not checked.  PSA 9 $5,999 on 2026-10-02 is more than 2x the next-lower sale ($1,125), lot page not checked.",
  "asOf": "2026-12-06"
 }
