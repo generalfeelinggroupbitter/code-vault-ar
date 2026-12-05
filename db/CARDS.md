@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1557 cards, 23257 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1578 cards, 23285 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13437,6 +13437,114 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 5**: 1 sale, newest 2023-04-21 at $8
 - **CGC 5**: 1 sale, newest 2026-11-27 at $85
+
+## 2003 Pokémon EX Ruby & Sapphire Aggron #1 Holo
+`aggron-ex-ruby-sapphire-holo-1` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-05-07 at $250
+
+## 2003 Pokémon EX Ruby & Sapphire Blaziken #3 Holo
+`blaziken-ex-ruby-sapphire-holo-3` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-05-23 at $4,100
+
+## 2003 Pokémon EX Ruby & Sapphire Camerupt #4 Reverse Holo
+`camerupt-ex-ruby-sapphire-reverse-holo-4` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-12-09 at $150
+- **CGC Pristine 10**: 1 sale, newest 2023-12-31 at $100
+
+## 2003 Pokémon EX Ruby & Sapphire Chansey ex #96 Holo
+`chansey-ex-ex-ruby-sapphire-holo-96` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2023-12-15 at $650
+
+## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Holo
+`delcatty-ex-ruby-sapphire-holo-5` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-03-01 at $250
+
+## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Reverse Holo
+`delcatty-ex-ruby-sapphire-reverse-holo-5` · checked 2026-12-05 · -
+
+- **CGC 10**: 1 sale, newest 2026-09-17 at $369
+
+## 2003 Pokémon EX Ruby & Sapphire Gardevoir #7 Holo
+`gardevoir-ex-ruby-sapphire-holo-7` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-06-11 at $7,400
+
+## 2003 Pokémon EX Ruby & Sapphire Hitmonchan ex #98 Holo
+`hitmonchan-ex-ex-ruby-sapphire-holo-98` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-01-26 at $675
+
+## 2003 Pokémon EX Ruby & Sapphire Kirlia #34 Reverse Holo
+`kirlia-ex-ruby-sapphire-reverse-holo-34` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-05-09 at $129
+
+## 2003 Pokémon EX Ruby & Sapphire Lum Berry #84 Reverse Holo
+`lum-berry-ex-ruby-sapphire-reverse-holo-84` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-06-21 at $162
+
+## 2003 Pokémon EX Ruby & Sapphire Magmar ex #100 Holo
+`magmar-ex-ex-ruby-sapphire-holo-100` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-12-26 at $825
+
+## 2003 Pokémon EX Ruby & Sapphire Manectric #9 Holo
+`manectric-ex-ruby-sapphire-holo-9` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-06-28 at $1,075
+
+## 2003 Pokémon EX Ruby & Sapphire Mewtwo ex #101 Holo
+`mewtwo-ex-ex-ruby-sapphire-holo-101` · checked 2026-12-05 · -
+
+- **PSA 5**: 1 sale, newest 2025-03-19 at $70
+
+## 2003 Pokémon EX Ruby & Sapphire Mightyena #10 Holo
+`mightyena-ex-ruby-sapphire-holo-10` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-05-28 at $1,100
+- **PSA 9**: 2 sales, newest 2025-12-11 at $70
+
+## 2003 Pokémon EX Ruby & Sapphire Scyther ex #102 Holo
+`scyther-ex-ex-ruby-sapphire-holo-102` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-07-14 at $800
+
+## 2003 Pokémon EX Ruby & Sapphire Slaking #12 Holo
+`slaking-ex-ruby-sapphire-holo-12` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-29 at $4,200
+
+## 2003 Pokémon EX Ruby & Sapphire Sneasel ex #103 Holo
+`sneasel-ex-ex-ruby-sapphire-holo-103` · checked 2026-12-05 · -
+
+- **PSA 7**: 1 sale, newest 2026-04-23 at $90
+
+## 2003 Pokémon EX Ruby & Sapphire Swampert #13 Holo
+`swampert-ex-ruby-sapphire-holo-13` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-08-29 at $6,000
+- **PSA 8**: 1 sale, newest 2026-07-26 at $180
+
+## 2003 Pokémon EX Ruby & Sapphire Wailord #14 Holo
+`wailord-ex-ruby-sapphire-holo-14` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-11-20 at $350
+
+## 2003 Pokémon EX Ruby & Sapphire Weezing #24 Reverse Holo
+`weezing-ex-ruby-sapphire-reverse-holo-24` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-04-05 at $450
+
+## 2003 Pokémon EX Ruby & Sapphire Zigzagoon #79 Reverse Holo
+`zigzagoon-ex-ruby-sapphire-reverse-holo-79` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-12 at $150
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Holo
 `charizard-skyridge-crystal-holo-146` · checked 2026-12-04 · eBay (3-year), Fanatics, Goldin

@@ -1,0 +1,36 @@
+{
+ "id": "delcatty-ex-ruby-sapphire-holo-5",
+ "name": "2003 Pokémon EX Ruby & Sapphire Delcatty #5 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DELCATTY",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-03-01",
+   "g": "PSA 10",
+   "usd": 249.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

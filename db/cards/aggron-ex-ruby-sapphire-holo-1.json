@@ -1,0 +1,36 @@
+{
+ "id": "aggron-ex-ruby-sapphire-holo-1",
+ "name": "2003 Pokémon EX Ruby & Sapphire Aggron #1 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "AGGRON",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-05-07",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

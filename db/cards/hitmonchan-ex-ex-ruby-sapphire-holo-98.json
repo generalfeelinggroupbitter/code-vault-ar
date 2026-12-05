@@ -1,0 +1,42 @@
+{
+ "id": "hitmonchan-ex-ex-ruby-sapphire-holo-98",
+ "name": "2003 Pokémon EX Ruby & Sapphire Hitmonchan ex #98 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "HITMONCHAN EX",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-01-26",
+   "g": "PSA 10",
+   "usd": 675,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-02",
+   "g": "PSA 10",
+   "usd": 610,
+   "v": "eBay (auction)"
+  }
+ ]
+}

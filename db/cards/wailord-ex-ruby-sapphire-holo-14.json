@@ -1,0 +1,36 @@
+{
+ "id": "wailord-ex-ruby-sapphire-holo-14",
+ "name": "2003 Pokémon EX Ruby & Sapphire Wailord #14 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WAILORD",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-11-20",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "zigzagoon-ex-ruby-sapphire-reverse-holo-79",
+ "name": "2003 Pokémon EX Ruby & Sapphire Zigzagoon #79 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ZIGZAGOON",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 150,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "sneasel-ex-ex-ruby-sapphire-holo-103",
+ "name": "2003 Pokémon EX Ruby & Sapphire Sneasel ex #103 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SNEASEL EX",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-04-23",
+   "g": "PSA 7",
+   "usd": 90,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

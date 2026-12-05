@@ -1,0 +1,48 @@
+{
+ "id": "mightyena-ex-ruby-sapphire-holo-10",
+ "name": "2003 Pokémon EX Ruby & Sapphire Mightyena #10 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MIGHTYENA",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-05-28",
+   "g": "PSA 10",
+   "usd": 1100,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-11",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-13",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

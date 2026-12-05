@@ -1,0 +1,48 @@
+{
+ "id": "swampert-ex-ruby-sapphire-holo-13",
+ "name": "2003 Pokémon EX Ruby & Sapphire Swampert #13 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SWAMPERT",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-08-29",
+   "g": "PSA 10",
+   "usd": 6000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 8",
+   "usd": 180,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-17",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

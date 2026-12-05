@@ -1,0 +1,35 @@
+{
+ "id": "lum-berry-ex-ruby-sapphire-reverse-holo-84",
+ "name": "2003 Pokémon EX Ruby & Sapphire Lum Berry #84 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LUM BERRY",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-06-21",
+   "g": "PSA 10",
+   "usd": 161.5,
+   "v": "eBay (auction)"
+  }
+ ]
+}

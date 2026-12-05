@@ -1,0 +1,35 @@
+{
+ "id": "kirlia-ex-ruby-sapphire-reverse-holo-34",
+ "name": "2003 Pokémon EX Ruby & Sapphire Kirlia #34 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KIRLIA",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-05-09",
+   "g": "PSA 10",
+   "usd": 129.49,
+   "v": "eBay (auction)"
+  }
+ ]
+}

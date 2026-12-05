@@ -1,0 +1,36 @@
+{
+ "id": "scyther-ex-ex-ruby-sapphire-holo-102",
+ "name": "2003 Pokémon EX Ruby & Sapphire Scyther ex #102 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SCYTHER EX",
+  "RUBY",
+  "SAPPHIRE",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-07-14",
+   "g": "PSA 10",
+   "usd": 800,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

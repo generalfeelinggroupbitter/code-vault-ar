@@ -1,0 +1,41 @@
+{
+ "id": "camerupt-ex-ruby-sapphire-reverse-holo-4",
+ "name": "2003 Pokémon EX Ruby & Sapphire Camerupt #4 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CAMERUPT",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-12-09",
+   "g": "PSA 10",
+   "usd": 149.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-31",
+   "g": "CGC Pristine 10",
+   "usd": 99.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

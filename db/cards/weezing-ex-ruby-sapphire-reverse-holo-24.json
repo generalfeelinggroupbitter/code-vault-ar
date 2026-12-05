@@ -1,0 +1,35 @@
+{
+ "id": "weezing-ex-ruby-sapphire-reverse-holo-24",
+ "name": "2003 Pokémon EX Ruby & Sapphire Weezing #24 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WEEZING",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "SANDSTORM",
+  "DRAGON"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-04-05",
+   "g": "PSA 10",
+   "usd": 449.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}
