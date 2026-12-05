@@ -20,13 +20,15 @@
  "sources": [
   "Heritage",
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "Alt"
  ],
  "searched": [
   "Heritage",
   "Goldin",
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "Alt"
  ],
  "asOf": "2026-12-06",
  "sales": [
@@ -40,6 +42,12 @@
    "d": "2026-11-29",
    "g": "PSA 10",
    "usd": 2130.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 9",
+   "usd": 435.0,
    "v": "Alt (auction)"
   },
   {
@@ -103,5 +111,5 @@
    "v": "Heritage (auction)"
   }
  ],
- "note": "High-price notes: PSA 10 $2,130 on 2026-11-29 is more than 2x the next-lower PSA 10 sale ($305), lot page not checked; PSA 10 $12,500 on 2026-10-10 is more than 2x the next-lower PSA 10 sale ($2,130), lot page not checked; PSA 9 $200 on 2026-03-11 is more than 2x the next-lower PSA 9 sale ($72), lot page not checked"
+ "note": "High-price notes: PSA 10 $2,130 on 2026-11-29 is more than 2x the next-lower PSA 10 sale ($305), lot page not checked; PSA 10 $12,500 on 2026-10-10 is more than 2x the next-lower PSA 10 sale ($2,130), lot page not checked; PSA 9 $200 on 2026-03-11 is more than 2x the next-lower PSA 9 sale ($72), lot page not checked; PSA 10 $2,130 on 2026-11-30 is more than 2x the next-lower PSA 10 sale ($305), lot page not checked; PSA 9 $435 on 2026-11-24 is more than 2x the next-lower PSA 9 sale ($200), lot page not checked"
 }

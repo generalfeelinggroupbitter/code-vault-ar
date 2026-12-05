@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2270 cards, 26726 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2270 cards, 26730 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18491,6 +18491,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 3 sales, newest 2026-11-16 at $264
 - **CGC 9.5**: 1 sale, newest 2022-11-30 at $504
 - **CGC 9**: 1 sale, newest 2026-12-02 at $550
+- **BGS 8.5**: 2 sales, newest 2024-07-10 at $164
 - **CGC 4**: 1 sale, newest 2026-11-30 at $62
 - **CGC 6**: 1 sale, newest 2026-10-31 at $260
 
@@ -18628,7 +18629,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-05 at $285
 
 ## 2007 Pokémon EX Power Keepers Jolteon Gold Star #101 Holo
-`jolteon-gold-star-ex-power-keepers-holo-101` · checked 2026-12-06 · Goldin, eBay, Fanatics
+`jolteon-gold-star-ex-power-keepers-holo-101` · checked 2026-12-06 · Goldin, eBay, Fanatics, Heritage
 
 - **PSA 9**: 10 sales, newest 2026-12-01 at $6,350
 - **PSA 8**: 3 sales, newest 2026-11-29 at $3,839
@@ -18823,7 +18824,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-02-24 at $25,000
 - **PSA 9**: 2 sales, newest 2026-03-20 at $3,550
-- **PSA 8**: 4 sales, newest 2026-03-09 at $1,999
+- **PSA 8**: 5 sales, newest 2026-03-09 at $1,999
 - **PSA 7**: 5 sales, newest 2026-09-04 at $2,600
 - **PSA 6**: 4 sales, newest 2026-11-30 at $1,920
 - **PSA 2**: 1 sale, newest 2026-11-23 at $2,160
@@ -18836,10 +18837,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-11-13 at $100
 
 ## 2007 Pokémon EX Power Keepers Walrein ex #99 Holo
-`walrein-ex-ex-power-keepers-holo-99` · checked 2026-12-06 · Heritage, eBay, Fanatics
+`walrein-ex-ex-power-keepers-holo-99` · checked 2026-12-06 · Heritage, eBay, Fanatics, Alt
 
 - **PSA 10**: 5 sales, newest 2026-11-30 at $2,130
-- **PSA 9**: 2 sales, newest 2026-03-11 at $200
+- **PSA 9**: 3 sales, newest 2026-11-24 at $435
 - **PSA 8**: 1 sale, newest 2026-02-04 at $76
 - **PSA 7**: 1 sale, newest 2026-07-18 at $65
 - **CGC 9.5**: 1 sale, newest 2022-10-05 at $169
