@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1632 cards, 23777 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1632 cards, 23779 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14956,8 +14956,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2009 Pokémon POP Series 9 Manaphy #2 Holo
 `manaphy-pop-series-9-holo-2` · checked 2026-12-05 · -
 
-- **PSA 9**: 1 sale, newest 2023-12-16 at $54
-- **PSA 8**: 1 sale, newest 2026-06-15 at $100
+- **PSA 9**: 2 sales, newest 2026-09-21 at $1,500
+- **PSA 8**: 2 sales, newest 2026-10-04 at $400
 
 ## 2009 Pokémon POP Series 9 Raichu #3 Cracked Ice Reverse Holo
 `raichu-pop-series-9-cracked-ice-reverse-holo-3` · checked 2026-12-05 · -

@@ -26,6 +26,18 @@
  "asOf": "2026-12-05",
  "sales": [
   {
+   "d": "2026-10-04",
+   "g": "PSA 8",
+   "usd": 400,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 1500,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-06-15",
    "g": "PSA 8",
    "usd": 99.99,
@@ -37,5 +49,6 @@
    "usd": 54,
    "v": "eBay (auction)"
   }
- ]
+ ],
+ "note": "High-price note: PSA 9 $1,500 (2026-09-21, eBay fixed price, 'top pop') and PSA 8 $400 (2026-10-04, eBay fixed price) are more than 2x the next-lower sales of the same grade (PSA 9 $28-$54, PSA 8 $15-$100). Kept as real sales, eBay sold list, lot pages not checked. Swirl rows left out."
 }
