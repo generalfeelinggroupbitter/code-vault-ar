@@ -1,0 +1,53 @@
+{
+ "id": "shiftry-ex-hidden-legends-holo-14",
+ "name": "2004 Pokémon EX Hidden Legends Shiftry #14 Holo",
+ "game": "pokemon",
+ "match": [
+  "SHIFTRY",
+  "HIDDEN LEGENDS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE",
+  "CRACKED ICE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-17",
+   "g": "PSA 10",
+   "usd": 1300,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-11",
+   "g": "PSA 10",
+   "usd": 185.69,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-05",
+   "g": "PSA 10",
+   "usd": 134.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "PSA 10 $1,300 on 2026-09-17 is more than 2x the next sale of that grade, lot page not checked.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

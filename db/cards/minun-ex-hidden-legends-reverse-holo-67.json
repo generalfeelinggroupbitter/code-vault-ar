@@ -1,0 +1,40 @@
+{
+ "id": "minun-ex-hidden-legends-reverse-holo-67",
+ "name": "2004 Pokémon EX Hidden Legends Minun #67 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "MINUN",
+  "HIDDEN LEGENDS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-28",
+   "g": "PSA 9",
+   "usd": 827,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "English card, EX Hidden Legends 2004.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

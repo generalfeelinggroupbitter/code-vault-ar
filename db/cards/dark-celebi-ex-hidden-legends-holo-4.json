@@ -1,0 +1,48 @@
+{
+ "id": "dark-celebi-ex-hidden-legends-holo-4",
+ "name": "2004 Pokémon EX Hidden Legends Dark Celebi #4 Holo",
+ "game": "pokemon",
+ "match": [
+  "DARK CELEBI",
+  "HIDDEN LEGENDS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE",
+  "CRACKED ICE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 8",
+   "usd": 275,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 9",
+   "usd": 450,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "English card, EX Hidden Legends 2004.",
+ "sources": [
+  "Alt",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

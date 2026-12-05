@@ -1,0 +1,40 @@
+{
+ "id": "shiftry-ex-hidden-legends-reverse-holo-14",
+ "name": "2004 Pokémon EX Hidden Legends Shiftry #14 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "SHIFTRY",
+  "HIDDEN LEGENDS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-28",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "English card, EX Hidden Legends 2004.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

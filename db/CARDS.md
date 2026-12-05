@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1635 cards, 23927 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1674 cards, 24063 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13841,6 +13841,225 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 2.5**: 1 sale, newest 2026-11-30 at $840
 - **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $16,226
 - **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
+
+## 2004 Pokémon EX Hidden Legends Bellossom #16 Reverse Holo
+`bellossom-ex-hidden-legends-reverse-holo-16` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 2 sales, newest 2026-04-21 at $500
+
+## 2004 Pokémon EX Hidden Legends Claydol #2 Holo
+`claydol-ex-hidden-legends-holo-2` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 2 sales, newest 2026-09-20 at $1,675
+- **PSA 9**: 1 sale, newest 2026-05-22 at $80
+
+## 2004 Pokémon EX Hidden Legends Dark Celebi #4 Holo
+`dark-celebi-ex-hidden-legends-holo-4` · checked 2026-12-05 · Alt, Heritage
+
+- **PSA 9**: 1 sale, newest 2026-11-25 at $450
+- **PSA 8**: 1 sale, newest 2026-12-04 at $275
+
+## 2004 Pokémon EX Hidden Legends Dark Celebi #4 Reverse Holo
+`dark-celebi-ex-hidden-legends-reverse-holo-4` · checked 2026-12-05 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $1,380
+
+## 2004 Pokémon EX Hidden Legends Electrode #5 Holo
+`electrode-ex-hidden-legends-holo-5` · checked 2026-12-05 · Fanatics, eBay
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $1,860
+
+## 2004 Pokémon EX Hidden Legends Exploud #6 Holo
+`exploud-ex-hidden-legends-holo-6` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $1,200
+
+## 2004 Pokémon EX Hidden Legends Feebas #61 Reverse Holo
+`feebas-ex-hidden-legends-reverse-holo-61` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-05-01 at $145
+
+## 2004 Pokémon EX Hidden Legends Glalie #34 Reverse Holo
+`glalie-ex-hidden-legends-reverse-holo-34` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-28 at $70
+
+## 2004 Pokémon EX Hidden Legends Groudon #102 Holo
+`groudon-ex-hidden-legends-holo-102` · checked 2026-12-05 · Fanatics, eBay
+
+- **PSA 10**: 10 sales, newest 2026-11-23 at $3,120
+- **PSA 9**: 4 sales, newest 2026-05-25 at $350
+
+## 2004 Pokémon EX Hidden Legends Groudon ex ex #93 Holo
+`groudon-ex-ex-hidden-legends-holo-93` · checked 2026-12-05 · Alt, Fanatics, eBay
+
+- **PSA 10**: 3 sales, newest 2026-03-01 at $3,500
+- **PSA 9**: 3 sales, newest 2026-11-30 at $1,230
+- **PSA 8**: 2 sales, newest 2026-12-04 at $1,050
+
+## 2004 Pokémon EX Hidden Legends Heracross #7 Holo
+`heracross-ex-hidden-legends-holo-7` · checked 2026-12-05 · Fanatics, eBay
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $3,240
+
+## 2004 Pokémon EX Hidden Legends Igglybuff #37 Reverse Holo
+`igglybuff-ex-hidden-legends-reverse-holo-37` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-05-10 at $122
+
+## 2004 Pokémon EX Hidden Legends Jirachi #8 Holo
+`jirachi-ex-hidden-legends-holo-8` · checked 2026-12-05 · Fanatics, eBay
+
+- **PSA 10**: 5 sales, newest 2026-09-29 at $8,800
+- **PSA 9**: 4 sales, newest 2026-11-30 at $408
+
+## 2004 Pokémon EX Hidden Legends Kyogre ex ex #94 Holo
+`kyogre-ex-ex-hidden-legends-holo-94` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-10-21 at $14,000
+
+## 2004 Pokémon EX Hidden Legends Loudred #39 Reverse Holo
+`loudred-ex-hidden-legends-reverse-holo-39` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-03-05 at $300
+
+## 2004 Pokémon EX Hidden Legends Machamp #9 Holo
+`machamp-ex-hidden-legends-holo-9` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 2 sales, newest 2026-08-17 at $1,600
+- **PSA 9**: 2 sales, newest 2026-10-01 at $460
+
+## 2004 Pokémon EX Hidden Legends Medicham #10 Holo
+`medicham-ex-hidden-legends-holo-10` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 2 sales, newest 2026-10-21 at $250
+
+## 2004 Pokémon EX Hidden Legends Meditite #65 Reverse Holo
+`meditite-ex-hidden-legends-reverse-holo-65` · checked 2026-12-05 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $5,760
+
+## 2004 Pokémon EX Hidden Legends Metagross #11 Holo
+`metagross-ex-hidden-legends-holo-11` · checked 2026-12-05 · Alt, eBay
+
+- **PSA 10**: 3 sales, newest 2026-07-20 at $1,300
+- **PSA 7**: 1 sale, newest 2026-12-04 at $70
+
+## 2004 Pokémon EX Hidden Legends Metagross #11 Reverse Holo
+`metagross-ex-hidden-legends-reverse-holo-11` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-05-11 at $525
+- **PSA 9**: 1 sale, newest 2026-02-14 at $67
+
+## 2004 Pokémon EX Hidden Legends Metagross ex ex #95 Holo
+`metagross-ex-ex-hidden-legends-holo-95` · checked 2026-12-05 · Heritage, eBay
+
+- **PSA 10**: 4 sales, newest 2026-09-22 at $7,400
+- **PSA 9**: 2 sales, newest 2026-02-17 at $290
+- **PSA 8**: 1 sale, newest 2023-05-24 at $52
+
+## 2004 Pokémon EX Hidden Legends Milotic #12 Holo
+`milotic-ex-hidden-legends-holo-12` · checked 2026-12-05 · Alt, eBay
+
+- **PSA 10**: 5 sales, newest 2026-07-19 at $2,550
+- **PSA 9**: 2 sales, newest 2026-12-03 at $531
+
+## 2004 Pokémon EX Hidden Legends Milotic #12 Reverse Holo
+`milotic-ex-hidden-legends-reverse-holo-12` · checked 2026-12-05 · Fanatics, eBay
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $564
+
+## 2004 Pokémon EX Hidden Legends Minun #67 Reverse Holo
+`minun-ex-hidden-legends-reverse-holo-67` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-28 at $827
+
+## 2004 Pokémon EX Hidden Legends Ninetales #22 Reverse Holo
+`ninetales-ex-hidden-legends-reverse-holo-22` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2025-04-24 at $110
+
+## 2004 Pokémon EX Hidden Legends Ninetales ex ex #96 Holo
+`ninetales-ex-ex-hidden-legends-holo-96` · checked 2026-12-05 · Fanatics, Heritage, eBay
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $9,600
+- **PSA 9**: 4 sales, newest 2026-11-23 at $1,530
+
+## 2004 Pokémon EX Hidden Legends Nuzleaf #45 Reverse Holo
+`nuzleaf-ex-hidden-legends-reverse-holo-45` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-09-17 at $130
+
+## 2004 Pokémon EX Hidden Legends Pinsir #13 Holo
+`pinsir-ex-hidden-legends-holo-13` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 3 sales, newest 2026-04-10 at $1,250
+- **PSA 9**: 1 sale, newest 2026-04-01 at $150
+
+## 2004 Pokémon EX Hidden Legends Regice ex ex #97 Holo
+`regice-ex-ex-hidden-legends-holo-97` · checked 2026-12-05 · Alt, Fanatics, eBay
+
+- **PSA 10**: 8 sales, newest 2026-12-04 at $2,750
+- **PSA 9**: 1 sale, newest 2026-11-23 at $516
+- **PSA 8**: 1 sale, newest 2026-11-30 at $372
+- **PSA 7**: 1 sale, newest 2026-12-04 at $285
+
+## 2004 Pokémon EX Hidden Legends Regirock ex ex #98 Cracked Ice Holo
+`regirock-ex-ex-hidden-legends-cracked-ice-holo-98` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-06-21 at $2,336
+
+## 2004 Pokémon EX Hidden Legends Regirock ex ex #98 Holo
+`regirock-ex-ex-hidden-legends-holo-98` · checked 2026-12-05 · Alt, Fanatics, eBay
+
+- **PSA 10**: 5 sales, newest 2026-12-04 at $2,125
+- **PSA 9**: 4 sales, newest 2026-11-23 at $492
+- **PSA 8**: 1 sale, newest 2026-09-24 at $350
+- **PSA 7**: 2 sales, newest 2026-09-28 at $168
+- **PSA 1**: 1 sale, newest 2026-07-26 at $195
+
+## 2004 Pokémon EX Hidden Legends Registeel ex ex #99 Holo
+`registeel-ex-ex-hidden-legends-holo-99` · checked 2026-12-05 · Alt, Fanatics, eBay
+
+- **PSA 10**: 5 sales, newest 2026-12-04 at $2,800
+- **PSA 9**: 1 sale, newest 2026-11-23 at $516
+
+## 2004 Pokémon EX Hidden Legends Rhydon #46 Reverse Holo
+`rhydon-ex-hidden-legends-reverse-holo-46` · checked 2026-12-05 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $222
+
+## 2004 Pokémon EX Hidden Legends Shiftry #14 Holo
+`shiftry-ex-hidden-legends-holo-14` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 3 sales, newest 2026-09-17 at $1,300
+
+## 2004 Pokémon EX Hidden Legends Shiftry #14 Reverse Holo
+`shiftry-ex-hidden-legends-reverse-holo-14` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-28 at $60
+
+## 2004 Pokémon EX Hidden Legends Vileplume ex ex #100 Holo
+`vileplume-ex-ex-hidden-legends-holo-100` · checked 2026-12-05 · Fanatics, eBay
+
+- **PSA 10**: 2 sales, newest 2026-04-03 at $2,650
+- **PSA 9**: 1 sale, newest 2026-11-23 at $408
+
+## 2004 Pokémon EX Hidden Legends Vulpix #81 Reverse Holo
+`vulpix-ex-hidden-legends-reverse-holo-81` · checked 2026-12-05 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-28 at $104
+
+## 2004 Pokémon EX Hidden Legends Walrein #15 Holo
+`walrein-ex-hidden-legends-holo-15` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $2,500
+
+## 2004 Pokémon EX Hidden Legends Wigglytuff ex ex #101 Holo
+`wigglytuff-ex-ex-hidden-legends-holo-101` · checked 2026-12-05 · Fanatics, eBay
+
+- **PSA 10**: 1 sale, newest 2026-06-14 at $3,333
+- **PSA 9**: 2 sales, newest 2026-11-30 at $540
 
 ## 2004 Pokémon EX Team Rocket Returns Azumarill #1 Holo
 `azumarill-ex-team-rocket-returns-holo-1` · checked 2026-12-05 · -

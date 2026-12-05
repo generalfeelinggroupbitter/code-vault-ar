@@ -434,7 +434,9 @@
    "set": "EX Hidden Legends",
    "year": 2004,
    "note": "Gold Stars",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 39
   },
   {
    "set": "EX FireRed & LeafGreen",

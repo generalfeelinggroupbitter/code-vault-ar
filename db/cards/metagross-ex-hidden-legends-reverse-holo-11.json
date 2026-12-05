@@ -1,0 +1,46 @@
+{
+ "id": "metagross-ex-hidden-legends-reverse-holo-11",
+ "name": "2004 Pokémon EX Hidden Legends Metagross #11 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "METAGROSS",
+  "HIDDEN LEGENDS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-14",
+   "g": "PSA 9",
+   "usd": 67,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-11",
+   "g": "PSA 10",
+   "usd": 525,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "English card, EX Hidden Legends 2004.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

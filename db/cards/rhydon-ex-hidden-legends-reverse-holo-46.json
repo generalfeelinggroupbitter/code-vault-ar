@@ -1,0 +1,40 @@
+{
+ "id": "rhydon-ex-hidden-legends-reverse-holo-46",
+ "name": "2004 Pokémon EX Hidden Legends Rhydon #46 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "RHYDON",
+  "HIDDEN LEGENDS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 222,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "English card, EX Hidden Legends 2004.",
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

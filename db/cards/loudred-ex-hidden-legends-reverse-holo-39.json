@@ -1,0 +1,40 @@
+{
+ "id": "loudred-ex-hidden-legends-reverse-holo-39",
+ "name": "2004 Pokémon EX Hidden Legends Loudred #39 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "LOUDRED",
+  "HIDDEN LEGENDS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-05",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "English card, EX Hidden Legends 2004.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

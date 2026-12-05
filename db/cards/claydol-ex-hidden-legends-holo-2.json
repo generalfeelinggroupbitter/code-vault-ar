@@ -1,0 +1,53 @@
+{
+ "id": "claydol-ex-hidden-legends-holo-2",
+ "name": "2004 Pokémon EX Hidden Legends Claydol #2 Holo",
+ "game": "pokemon",
+ "match": [
+  "CLAYDOL",
+  "HIDDEN LEGENDS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE",
+  "CRACKED ICE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 1675,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-22",
+   "g": "PSA 9",
+   "usd": 79.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-23",
+   "g": "PSA 10",
+   "usd": 249.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "PSA 10 $1,675 on 2026-09-20 is more than 2x the next sale of that grade, lot page not checked.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

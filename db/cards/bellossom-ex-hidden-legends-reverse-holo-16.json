@@ -1,0 +1,46 @@
+{
+ "id": "bellossom-ex-hidden-legends-reverse-holo-16",
+ "name": "2004 Pokémon EX Hidden Legends Bellossom #16 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "BELLOSSOM",
+  "HIDDEN LEGENDS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-04-21",
+   "g": "PSA 9",
+   "usd": 500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 9",
+   "usd": 69,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "PSA 9 $500 on 2026-04-21 is more than 2x the next sale of that grade, lot page not checked.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

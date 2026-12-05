@@ -1,0 +1,59 @@
+{
+ "id": "pinsir-ex-hidden-legends-holo-13",
+ "name": "2004 Pokémon EX Hidden Legends Pinsir #13 Holo",
+ "game": "pokemon",
+ "match": [
+  "PINSIR",
+  "HIDDEN LEGENDS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE",
+  "CRACKED ICE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-04-10",
+   "g": "PSA 10",
+   "usd": 1250,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 9",
+   "usd": 149.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 10",
+   "usd": 760,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-11-03",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "English card, EX Hidden Legends 2004.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "machamp-ex-hidden-legends-holo-9",
+ "name": "2004 Pokémon EX Hidden Legends Machamp #9 Holo",
+ "game": "pokemon",
+ "match": [
+  "MACHAMP",
+  "HIDDEN LEGENDS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE",
+  "CRACKED ICE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-01",
+   "g": "PSA 9",
+   "usd": 459.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "PSA 10",
+   "usd": 1600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-19",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "note": "PSA 10 $1,600 on 2026-08-17 is more than 2x the next sale of that grade, lot page not checked. PSA 9 $459.99 on 2026-10-01 is more than 2x the next sale of that grade, lot page not checked.",
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

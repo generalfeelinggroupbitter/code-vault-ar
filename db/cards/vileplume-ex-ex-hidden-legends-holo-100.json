@@ -1,0 +1,55 @@
+{
+ "id": "vileplume-ex-ex-hidden-legends-holo-100",
+ "name": "2004 Pokémon EX Hidden Legends Vileplume ex ex #100 Holo",
+ "game": "pokemon",
+ "match": [
+  "VILEPLUME",
+  "HIDDEN LEGENDS",
+  "EX"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE",
+  "CRACKED ICE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 408,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-03",
+   "g": "PSA 10",
+   "usd": 2650,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-17",
+   "g": "PSA 10",
+   "usd": 255,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "PSA 10 $2,650 on 2026-04-03 is more than 2x the next sale of that grade, lot page not checked.",
+ "sources": [
+  "Fanatics",
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}

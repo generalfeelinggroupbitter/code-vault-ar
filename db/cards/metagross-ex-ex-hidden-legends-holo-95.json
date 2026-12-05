@@ -1,0 +1,79 @@
+{
+ "id": "metagross-ex-ex-hidden-legends-holo-95",
+ "name": "2004 Pokémon EX Hidden Legends Metagross ex ex #95 Holo",
+ "game": "pokemon",
+ "match": [
+  "METAGROSS",
+  "HIDDEN LEGENDS",
+  "EX"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE",
+  "CRACKED ICE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 7400,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 10",
+   "usd": 4400,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-23",
+   "g": "PSA 10",
+   "usd": 2951,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 10",
+   "usd": 2200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-17",
+   "g": "PSA 9",
+   "usd": 289.81,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-01-10",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-05-24",
+   "g": "PSA 8",
+   "usd": 52,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "PSA 9 $289.81 on 2026-02-17 is more than 2x the next sale of that grade, lot page not checked.",
+ "sources": [
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ]
+}
