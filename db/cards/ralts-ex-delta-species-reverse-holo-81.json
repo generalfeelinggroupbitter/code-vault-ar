@@ -1,0 +1,34 @@
+{
+ "id": "ralts-ex-delta-species-reverse-holo-81",
+ "name": "2005 Pokémon EX Delta Species Ralts #81 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RALTS",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 6600.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

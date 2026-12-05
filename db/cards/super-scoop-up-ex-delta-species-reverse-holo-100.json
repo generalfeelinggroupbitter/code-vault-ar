@@ -1,0 +1,40 @@
+{
+ "id": "super-scoop-up-ex-delta-species-reverse-holo-100",
+ "name": "2005 Pokémon EX Delta Species Super Scoop Up #100 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SUPER SCOOP UP",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 630.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

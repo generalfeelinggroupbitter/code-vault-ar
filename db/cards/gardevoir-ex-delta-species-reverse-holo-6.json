@@ -1,0 +1,41 @@
+{
+ "id": "gardevoir-ex-delta-species-reverse-holo-6",
+ "name": "2005 Pokémon EX Delta Species Gardevoir #6 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GARDEVOIR",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 6300.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "CGC 9.5",
+   "usd": 211.49,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

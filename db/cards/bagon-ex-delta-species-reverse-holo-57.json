@@ -1,0 +1,40 @@
+{
+ "id": "bagon-ex-delta-species-reverse-holo-57",
+ "name": "2005 Pokémon EX Delta Species Bagon #57 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BAGON",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "CGC 10",
+   "usd": 210.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 3120.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

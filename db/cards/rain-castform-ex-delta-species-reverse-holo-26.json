@@ -1,0 +1,34 @@
+{
+ "id": "rain-castform-ex-delta-species-reverse-holo-26",
+ "name": "2005 Pokémon EX Delta Species Rain Castform #26 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RAIN CASTFORM",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-06-23",
+   "g": "CGC 10",
+   "usd": 299.95,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

@@ -1,0 +1,40 @@
+{
+ "id": "holon-research-tower-ex-delta-species-reverse-holo-94",
+ "name": "2005 Pokémon EX Delta Species Holon Research Tower #94 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "HOLON RESEARCH TOWER",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 1080.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 1020.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

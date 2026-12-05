@@ -1,0 +1,34 @@
+{
+ "id": "illumise-ex-delta-species-reverse-holo-45",
+ "name": "2005 Pokémon EX Delta Species Illumise #45 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ILLUMISE",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "CGC 9",
+   "usd": 54.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

@@ -1,0 +1,90 @@
+{
+ "id": "metagross-ex-delta-species-gold-star-113",
+ "name": "2005 Pokémon EX Delta Species Metagross Gold Star #113 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "METAGROSS",
+  "DELTA SPECIES",
+  "GOLD STAR"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 5",
+   "usd": 2370.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 8400.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 81000.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 11100.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 96000.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 4",
+   "usd": 2520.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 4",
+   "usd": 2640.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-03-26",
+   "g": "PSA 8",
+   "usd": 1375,
+   "v": "Heritage"
+  },
+  {
+   "d": "2022-12-02",
+   "g": "PSA 10",
+   "usd": 3240,
+   "v": "Heritage"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 9",
+   "usd": 960,
+   "v": "Heritage"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "sources": [
+  "Heritage"
+ ],
+ "asOf": "2026-12-06",
+ "note": "PSA 10 $3,240 on 2022-12-02 is more than 2x the next-lower sale (PSA 9 $960 / PSA 8 $1,375 are other grades), lot page not checked.",
+ "certs": {}
+}

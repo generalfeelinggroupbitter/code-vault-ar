@@ -18,6 +18,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 1230.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 3360.0,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2024-10-07",
    "g": "PSA 10",
    "usd": 130.0,
@@ -29,7 +41,9 @@
   "eBay"
  ],
  "searched": [
+  "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 10 $3,360 on 2026-11-09 is more than 2x the next-lower PSA 10 sale ($1,230), lot page not checked."
 }

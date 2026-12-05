@@ -1,0 +1,34 @@
+{
+ "id": "holon-energy-gl-ex-delta-species-reverse-holo-105",
+ "name": "2005 Pokémon EX Delta Species Holon Energy Gl #105 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "HOLON ENERGY GL",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 346.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

@@ -1,0 +1,40 @@
+{
+ "id": "taillow-ex-delta-species-reverse-holo-86",
+ "name": "2005 Pokémon EX Delta Species Taillow #86 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "TAILLOW",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "CGC 9",
+   "usd": 61.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "CGC 9",
+   "usd": 56.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

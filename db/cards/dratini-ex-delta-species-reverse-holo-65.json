@@ -17,6 +17,18 @@
  ],
  "sales": [
   {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 3960.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 372.0,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-05-14",
    "g": "PSA 8",
    "usd": 140.0,
@@ -24,6 +36,7 @@
   }
  ],
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "sources": [
