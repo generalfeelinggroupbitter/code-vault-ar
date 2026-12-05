@@ -1,0 +1,74 @@
+{
+ "id": "groudon-japanese-holon-research-tower-gold-star-1st-edition-056",
+ "name": "2005 Pokémon Japanese Holon Research Tower Gold Star Groudon #056 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GROUDON",
+  "JAPANESE",
+  "GOLD STAR",
+  "HOLON RESEARCH TOWER",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-08-20",
+   "g": "PSA 5",
+   "usd": 1900,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 10",
+   "usd": 12000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 1",
+   "usd": 1050,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-08",
+   "g": "PSA 8",
+   "usd": 2600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-14",
+   "g": "PSA 6",
+   "usd": 950,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-21",
+   "g": "PSA 10",
+   "usd": 4862.16,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-11-04",
+   "g": "PSA 7",
+   "usd": 300,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-07",
+   "g": "PSA 10",
+   "usd": 1650,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

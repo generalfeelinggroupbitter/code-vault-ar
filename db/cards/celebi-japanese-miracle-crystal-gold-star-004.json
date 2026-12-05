@@ -1,0 +1,50 @@
+{
+ "id": "celebi-japanese-miracle-crystal-gold-star-004",
+ "name": "2006 Pokémon Japanese Miracle Crystal Gold Star Celebi #004 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CELEBI",
+  "JAPANESE",
+  "GOLD STAR",
+  "MIRACLE CRYSTAL"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-01-30",
+   "g": "PSA 1",
+   "usd": 450,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-09",
+   "g": "PSA 1",
+   "usd": 450,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-07",
+   "g": "PSA 1",
+   "usd": 416.98,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-05",
+   "g": "PSA 2",
+   "usd": 265,
+   "v": "eBay (auction)"
+  }
+ ]
+}

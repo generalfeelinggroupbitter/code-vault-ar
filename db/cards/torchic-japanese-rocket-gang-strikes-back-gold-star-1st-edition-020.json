@@ -1,0 +1,38 @@
+{
+ "id": "torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020",
+ "name": "2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "TORCHIC",
+  "JAPANESE",
+  "GOLD STAR",
+  "ROCKET GANG STRIKES BACK",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-03-17",
+   "g": "PSA 9",
+   "usd": 11000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-17",
+   "g": "PSA 10",
+   "usd": 7000,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

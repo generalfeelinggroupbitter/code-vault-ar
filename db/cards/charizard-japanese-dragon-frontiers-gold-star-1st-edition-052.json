@@ -1,0 +1,44 @@
+{
+ "id": "charizard-japanese-dragon-frontiers-gold-star-1st-edition-052",
+ "name": "2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CHARIZARD",
+  "JAPANESE",
+  "GOLD STAR",
+  "DRAGON FRONTIERS",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-03-07",
+   "g": "PSA 9",
+   "usd": 10000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-18",
+   "g": "PSA 1",
+   "usd": 1400,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-29",
+   "g": "PSA 9",
+   "usd": 9300,
+   "v": "eBay (auction)"
+  }
+ ]
+}

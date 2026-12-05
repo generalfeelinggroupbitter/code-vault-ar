@@ -1,0 +1,68 @@
+{
+ "id": "alakazam-japanese-miracle-crystal-gold-star-1st-edition-033",
+ "name": "2006 Pokémon Japanese Miracle Crystal Gold Star Alakazam #033 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ALAKAZAM",
+  "JAPANESE",
+  "GOLD STAR",
+  "MIRACLE CRYSTAL",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 6",
+   "usd": 1450,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 8",
+   "usd": 5500,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 3999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-23",
+   "g": "PSA 9",
+   "usd": 3051.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-09",
+   "g": "PSA 5",
+   "usd": 985,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-07",
+   "g": "PSA 9",
+   "usd": 2750,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 9",
+   "usd": 2476,
+   "v": "eBay (auction)"
+  }
+ ]
+}

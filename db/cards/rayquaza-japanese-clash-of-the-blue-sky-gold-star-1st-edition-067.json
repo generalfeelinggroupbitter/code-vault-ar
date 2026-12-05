@@ -1,0 +1,38 @@
+{
+ "id": "rayquaza-japanese-clash-of-the-blue-sky-gold-star-1st-edition-067",
+ "name": "2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Rayquaza #067 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "RAYQUAZA",
+  "JAPANESE",
+  "GOLD STAR",
+  "CLASH OF THE BLUE SKY",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-03-07",
+   "g": "PSA 7",
+   "usd": 9500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-22",
+   "g": "PSA 1",
+   "usd": 4150,
+   "v": "eBay (auction)"
+  }
+ ]
+}

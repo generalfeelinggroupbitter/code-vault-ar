@@ -1,0 +1,44 @@
+{
+ "id": "regice-japanese-mirage-forest-gold-star-1st-edition-033",
+ "name": "2005 Pokémon Japanese Mirage Forest Gold Star Regice #033 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "REGICE",
+  "JAPANESE",
+  "GOLD STAR",
+  "MIRAGE FOREST",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 2600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 4",
+   "usd": 1195,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 9",
+   "usd": 2100,
+   "v": "eBay (auction)"
+  }
+ ]
+}

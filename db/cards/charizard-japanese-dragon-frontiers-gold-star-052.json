@@ -1,0 +1,44 @@
+{
+ "id": "charizard-japanese-dragon-frontiers-gold-star-052",
+ "name": "2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CHARIZARD",
+  "JAPANESE",
+  "GOLD STAR",
+  "DRAGON FRONTIERS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 4",
+   "usd": 6000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "PSA 9",
+   "usd": 11300,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-11",
+   "g": "PSA 6",
+   "usd": 1199.99,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

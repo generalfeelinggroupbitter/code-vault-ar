@@ -1,0 +1,50 @@
+{
+ "id": "gyarados-japanese-holon-phantoms-gold-star-008",
+ "name": "2006 Pokémon Japanese Holon Phantoms Gold Star Gyarados #008 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GYARADOS",
+  "JAPANESE",
+  "GOLD STAR",
+  "HOLON PHANTOMS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-06-18",
+   "g": "PSA 4",
+   "usd": 1525,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-31",
+   "g": "PSA 8",
+   "usd": 3400,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-15",
+   "g": "PSA 8",
+   "usd": 2050,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-06",
+   "g": "PSA 7",
+   "usd": 1300,
+   "v": "eBay (auction)"
+  }
+ ]
+}

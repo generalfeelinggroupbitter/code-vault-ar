@@ -1,0 +1,38 @@
+{
+ "id": "mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033",
+ "name": "2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MUDKIP",
+  "JAPANESE",
+  "GOLD STAR",
+  "ROCKET GANG STRIKES BACK",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-01-25",
+   "g": "PSA 6",
+   "usd": 2247.2,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-19",
+   "g": "PSA 1",
+   "usd": 1233,
+   "v": "eBay (auction)"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "raikou-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-039",
+ "name": "2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Raikou #039 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "RAIKOU",
+  "JAPANESE",
+  "GOLD STAR",
+  "GOLDEN SKY",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-03-06",
+   "g": "PSA 2",
+   "usd": 500,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-06",
+   "g": "PSA 10",
+   "usd": 4000,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

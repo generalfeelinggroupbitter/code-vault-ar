@@ -1,0 +1,38 @@
+{
+ "id": "metagross-japanese-holon-research-tower-gold-star-075",
+ "name": "2005 Pokémon Japanese Holon Research Tower Gold Star Metagross #075 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "METAGROSS",
+  "JAPANESE",
+  "GOLD STAR",
+  "HOLON RESEARCH TOWER"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-09-20",
+   "g": "PSA 6",
+   "usd": 1275,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-25",
+   "g": "PSA 10",
+   "usd": 4000,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

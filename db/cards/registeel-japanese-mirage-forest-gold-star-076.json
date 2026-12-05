@@ -1,0 +1,38 @@
+{
+ "id": "registeel-japanese-mirage-forest-gold-star-076",
+ "name": "2005 Pokémon Japanese Mirage Forest Gold Star Registeel #076 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "REGISTEEL",
+  "JAPANESE",
+  "GOLD STAR",
+  "MIRAGE FOREST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 1",
+   "usd": 1675,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-09",
+   "g": "PSA 5",
+   "usd": 900,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

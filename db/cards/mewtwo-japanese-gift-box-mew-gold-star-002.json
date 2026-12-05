@@ -1,0 +1,146 @@
+{
+ "id": "mewtwo-japanese-gift-box-mew-gold-star-002",
+ "name": "2005 Pokémon Japanese Gift Box Mew Gold Star Mewtwo #002 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MEWTWO",
+  "JAPANESE",
+  "GOLD STAR",
+  "GIFT BOX MEW"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-09-19",
+   "g": "PSA 9",
+   "usd": 6600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-05",
+   "g": "PSA 9",
+   "usd": 5700,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 8",
+   "usd": 3152,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "PSA 10",
+   "usd": 17999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 9",
+   "usd": 4200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-02",
+   "g": "PSA 1",
+   "usd": 735,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-28",
+   "g": "PSA 6",
+   "usd": 890,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-25",
+   "g": "PSA 3",
+   "usd": 600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-19",
+   "g": "PSA 2",
+   "usd": 600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-12",
+   "g": "PSA 8",
+   "usd": 1975,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 7",
+   "usd": 1200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-10",
+   "g": "PSA 1",
+   "usd": 875,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-30",
+   "g": "PSA 6",
+   "usd": 936,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-24",
+   "g": "PSA 2",
+   "usd": 550,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-25",
+   "g": "PSA 7",
+   "usd": 910,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-18",
+   "g": "PSA 3",
+   "usd": 700,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-05",
+   "g": "PSA 4",
+   "usd": 440,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-04",
+   "g": "PSA 6",
+   "usd": 861,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-27",
+   "g": "PSA 3",
+   "usd": 475,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-21",
+   "g": "PSA 6",
+   "usd": 680,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "celebi-japanese-miracle-crystal-gold-star-1st-edition-004",
+ "name": "2006 Pokémon Japanese Miracle Crystal Gold Star Celebi #004 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CELEBI",
+  "JAPANESE",
+  "GOLD STAR",
+  "MIRACLE CRYSTAL",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 6",
+   "usd": 2409.75,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 18500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-04",
+   "g": "PSA 5",
+   "usd": 1400,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-23",
+   "g": "PSA 9",
+   "usd": 3383,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 9",
+   "usd": 1775,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-05",
+   "g": "PSA 10",
+   "usd": 6500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-11",
+   "g": "PSA 10",
+   "usd": 6600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-29",
+   "g": "PSA 9",
+   "usd": 1399,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

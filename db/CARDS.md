@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1433 cards, 22499 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1468 cards, 22691 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13488,6 +13488,79 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 5 sales, newest 2026-11-22 at $4,150
 - **PSA 8.5**: 1 sale, newest 2026-11-23 at $23,322
 
+## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo 1st Edition
+`latias-japanese-clash-of-the-blue-sky-gold-star-1st-edition-065` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2025-11-20 at $2,500
+
+## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo Unlimited
+`latias-japanese-clash-of-the-blue-sky-gold-star-065` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-07-24 at $6,650
+- **PSA 6**: 1 sale, newest 2026-10-21 at $3,854
+- **PSA 4**: 1 sale, newest 2026-09-27 at $1,886
+- **PSA 1**: 1 sale, newest 2026-09-26 at $1,650
+
+## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latios #066 Holo 1st Edition
+`latios-japanese-clash-of-the-blue-sky-gold-star-1st-edition-066` · checked 2026-12-05 · -
+
+- **PSA 4**: 1 sale, newest 2026-02-18 at $1,100
+
+## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latios #066 Holo Unlimited
+`latios-japanese-clash-of-the-blue-sky-gold-star-066` · checked 2026-12-05 · -
+
+- **PSA 5**: 2 sales, newest 2026-08-01 at $1,980
+- **PSA 4**: 1 sale, newest 2026-07-22 at $1,644
+
+## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Rayquaza #067 Holo 1st Edition
+`rayquaza-japanese-clash-of-the-blue-sky-gold-star-1st-edition-067` · checked 2026-12-05 · -
+
+- **PSA 7**: 1 sale, newest 2026-03-07 at $9,500
+- **PSA 1**: 1 sale, newest 2026-01-22 at $4,150
+
+## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Rayquaza #067 Holo Unlimited
+`rayquaza-japanese-clash-of-the-blue-sky-gold-star-067` · checked 2026-12-05 · -
+
+- **PSA 5**: 1 sale, newest 2026-01-22 at $4,551
+- **PSA 1**: 2 sales, newest 2026-03-14 at $4,500
+
+## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo 1st Edition
+`mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033` · checked 2026-12-05 · -
+
+- **PSA 6**: 1 sale, newest 2026-01-25 at $2,247
+- **PSA 1**: 1 sale, newest 2025-11-19 at $1,233
+
+## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo Unlimited
+`mudkip-japanese-rocket-gang-strikes-back-gold-star-033` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-01-16 at $7,300
+- **PSA 6**: 1 sale, newest 2026-03-29 at $5,700
+- **PSA 5**: 1 sale, newest 2025-08-16 at $2,500
+
+## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo 1st Edition
+`torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-03-17 at $7,000
+- **PSA 9**: 1 sale, newest 2026-03-17 at $11,000
+
+## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo Unlimited
+`torchic-japanese-rocket-gang-strikes-back-gold-star-020` · checked 2026-12-05 · -
+
+- **PSA 7**: 1 sale, newest 2026-10-06 at $15,000
+
+## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo 1st Edition
+`treecko-japanese-rocket-gang-strikes-back-gold-star-1st-edition-011` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-11-11 at $10,400
+
+## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo Unlimited
+`treecko-japanese-rocket-gang-strikes-back-gold-star-011` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-02-01 at $4,500
+- **PSA 8**: 1 sale, newest 2026-10-07 at $8,100
+- **PSA 7**: 1 sale, newest 2026-08-12 at $4,200
+- **PSA 2**: 1 sale, newest 2025-09-27 at $1,175
+
 ## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
 `rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-03 · eBay (3-year)
 
@@ -13500,6 +13573,112 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 4 sales, newest 2026-11-22 at $10,100
 - **PSA 1**: 14 sales, newest 2026-11-29 at $8,475
 - **PSA 1.5**: 2 sales, newest 2026-11-29 at $12,000
+
+## 2005 Pokémon Japanese Gift Box Mew Gold Star Mewtwo #002 Holo Unlimited
+`mewtwo-japanese-gift-box-mew-gold-star-002` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-05-04 at $17,999
+- **PSA 9**: 3 sales, newest 2026-09-19 at $6,600
+- **PSA 8**: 2 sales, newest 2026-05-17 at $3,152
+- **PSA 7**: 2 sales, newest 2026-02-11 at $1,200
+- **PSA 6**: 4 sales, newest 2026-02-28 at $890
+- **PSA 4**: 1 sale, newest 2025-11-05 at $440
+- **PSA 3**: 3 sales, newest 2026-02-25 at $600
+- **PSA 2**: 2 sales, newest 2026-02-19 at $600
+- **PSA 1**: 2 sales, newest 2026-04-02 at $735
+
+## 2005 Pokémon Japanese Gift Box Mew Gold Star Pikachu #001 Holo Unlimited
+`pikachu-japanese-gift-box-mew-gold-star-001` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-11-11 at $12,464
+- **PSA 9**: 3 sales, newest 2026-09-30 at $10,000
+- **PSA 8**: 1 sale, newest 2026-03-13 at $3,499
+- **PSA 7**: 2 sales, newest 2026-02-02 at $1,800
+- **PSA 6**: 2 sales, newest 2026-01-29 at $1,575
+- **PSA 5**: 1 sale, newest 2026-01-07 at $1,275
+- **PSA 4**: 2 sales, newest 2026-05-18 at $1,800
+- **PSA 3**: 5 sales, newest 2025-12-29 at $808
+- **PSA 2**: 2 sales, newest 2026-01-29 at $700
+- **PSA 1**: 4 sales, newest 2026-04-07 at $1,300
+
+## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Raikou #039 Holo 1st Edition
+`raikou-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-039` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-08-06 at $4,000
+- **PSA 2**: 1 sale, newest 2026-03-06 at $500
+
+## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Raikou #039 Holo Unlimited
+`raikou-japanese-golden-sky-silvery-ocean-gold-star-039` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-10-13 at $4,500
+- **PSA 4**: 1 sale, newest 2025-10-29 at $553
+- **PSA 2**: 1 sale, newest 2026-11-11 at $910
+
+## 2005 Pokémon Japanese Holon Research Tower Gold Star Groudon #056 Holo 1st Edition
+`groudon-japanese-holon-research-tower-gold-star-1st-edition-056` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-06-22 at $12,000
+- **PSA 8**: 1 sale, newest 2026-05-08 at $2,600
+- **PSA 7**: 1 sale, newest 2024-11-04 at $300
+- **PSA 6**: 1 sale, newest 2025-11-14 at $950
+- **PSA 5**: 1 sale, newest 2026-08-20 at $1,900
+- **PSA 1**: 1 sale, newest 2026-05-17 at $1,050
+
+## 2005 Pokémon Japanese Holon Research Tower Gold Star Kyogre #028 Holo 1st Edition
+`kyogre-japanese-holon-research-tower-gold-star-1st-edition-028` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-11-11 at $5,200
+- **PSA 8**: 1 sale, newest 2024-07-05 at $550
+- **PSA 5**: 2 sales, newest 2025-07-27 at $725
+- **PSA 2**: 1 sale, newest 2025-12-10 at $525
+
+## 2005 Pokémon Japanese Holon Research Tower Gold Star Metagross #075 Holo 1st Edition
+`metagross-japanese-holon-research-tower-gold-star-1st-edition-075` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-03-29 at $7,750
+- **PSA 8**: 2 sales, newest 2026-01-17 at $1,850
+- **PSA 2**: 2 sales, newest 2024-01-27 at $225
+- **PSA 1**: 1 sale, newest 2025-04-14 at $192
+
+## 2005 Pokémon Japanese Holon Research Tower Gold Star Metagross #075 Holo Unlimited
+`metagross-japanese-holon-research-tower-gold-star-075` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-06-25 at $4,000
+- **PSA 6**: 1 sale, newest 2025-09-20 at $1,275
+
+## 2005 Pokémon Japanese Mirage Forest Gold Star Regice #033 Holo 1st Edition
+`regice-japanese-mirage-forest-gold-star-1st-edition-033` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-03-15 at $2,100
+- **PSA 8**: 1 sale, newest 2026-11-09 at $2,600
+- **PSA 4**: 1 sale, newest 2026-08-10 at $1,195
+
+## 2005 Pokémon Japanese Mirage Forest Gold Star Regice #033 Holo Unlimited
+`regice-japanese-mirage-forest-gold-star-033` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-08-09 at $2,550
+- **PSA 8**: 1 sale, newest 2026-10-13 at $2,500
+- **PSA 1**: 1 sale, newest 2026-11-20 at $760
+
+## 2005 Pokémon Japanese Mirage Forest Gold Star Regirock #059 Holo 1st Edition
+`regirock-japanese-mirage-forest-gold-star-1st-edition-059` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-11-25 at $3,000
+- **PSA 9**: 1 sale, newest 2026-09-10 at $2,051
+- **PSA 8**: 1 sale, newest 2026-10-21 at $2,099
+- **PSA 4**: 1 sale, newest 2025-12-20 at $471
+
+## 2005 Pokémon Japanese Mirage Forest Gold Star Registeel #076 Holo 1st Edition
+`registeel-japanese-mirage-forest-gold-star-1st-edition-076` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-09 at $2,900
+- **PSA 8**: 1 sale, newest 2026-05-24 at $1,293
+
+## 2005 Pokémon Japanese Mirage Forest Gold Star Registeel #076 Holo Unlimited
+`registeel-japanese-mirage-forest-gold-star-076` · checked 2026-12-05 · -
+
+- **PSA 5**: 1 sale, newest 2026-05-09 at $900
+- **PSA 1**: 1 sale, newest 2026-11-06 at $1,675
 
 ## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
 `alakazam-crystal-guardians-gold-star-99` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
@@ -13570,6 +13749,88 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-02 at $3,900
 - **PSA 8.5**: 1 sale, newest 2026-12-01 at $500
 - **TAG 10**: 1 sale, newest 2026-11-19 at $4,920
+
+## 2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo 1st Edition
+`charizard-japanese-dragon-frontiers-gold-star-1st-edition-052` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2026-03-07 at $10,000
+- **PSA 1**: 1 sale, newest 2025-12-18 at $1,400
+
+## 2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo Unlimited
+`charizard-japanese-dragon-frontiers-gold-star-052` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-04-13 at $11,300
+- **PSA 6**: 1 sale, newest 2025-03-11 at $1,200
+- **PSA 4**: 1 sale, newest 2026-10-22 at $6,000
+
+## 2006 Pokémon Japanese Dragon Frontiers Gold Star Mew #015 Holo 1st Edition
+`mew-japanese-dragon-frontiers-gold-star-1st-edition-015` · checked 2026-12-05 · -
+
+- **PSA 9**: 4 sales, newest 2026-10-02 at $13,433
+- **PSA 8**: 2 sales, newest 2026-08-11 at $5,527
+- **PSA 6**: 1 sale, newest 2026-08-14 at $3,300
+- **PSA 1**: 2 sales, newest 2026-09-30 at $3,700
+
+## 2006 Pokémon Japanese Dragon Frontiers Gold Star Mew #015 Holo Unlimited
+`mew-japanese-dragon-frontiers-gold-star-015` · checked 2026-12-05 · -
+
+- **PSA 7**: 1 sale, newest 2026-01-10 at $1,800
+- **PSA 6**: 2 sales, newest 2026-03-07 at $1,650
+- **PSA 3**: 1 sale, newest 2026-10-16 at $2,600
+- **PSA 1**: 1 sale, newest 2026-09-18 at $3,650
+
+## 2006 Pokémon Japanese Holon Phantoms Gold Star Gyarados #008 Holo 1st Edition
+`gyarados-japanese-holon-phantoms-gold-star-1st-edition-008` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-04-06 at $16,400
+- **PSA 9**: 11 sales, newest 2026-09-23 at $8,100
+- **PSA 8**: 5 sales, newest 2026-10-09 at $5,701
+- **PSA 6**: 4 sales, newest 2025-12-09 at $1,440
+- **PSA 5**: 1 sale, newest 2026-06-18 at $2,250
+- **PSA 4**: 1 sale, newest 2025-03-20 at $549
+- **PSA 3**: 1 sale, newest 2026-07-25 at $1,650
+- **PSA 2**: 3 sales, newest 2026-10-29 at $2,200
+- **PSA 1**: 1 sale, newest 2025-08-10 at $1,000
+
+## 2006 Pokémon Japanese Holon Phantoms Gold Star Gyarados #008 Holo Unlimited
+`gyarados-japanese-holon-phantoms-gold-star-008` · checked 2026-12-05 · -
+
+- **PSA 8**: 2 sales, newest 2026-03-31 at $3,400
+- **PSA 7**: 1 sale, newest 2025-08-06 at $1,300
+- **PSA 4**: 1 sale, newest 2026-06-18 at $1,525
+
+## 2006 Pokémon Japanese Miracle Crystal Gold Star Alakazam #033 Holo 1st Edition
+`alakazam-japanese-miracle-crystal-gold-star-1st-edition-033` · checked 2026-12-05 · -
+
+- **PSA 9**: 4 sales, newest 2026-09-24 at $4,000
+- **PSA 8**: 1 sale, newest 2026-10-23 at $5,500
+- **PSA 6**: 1 sale, newest 2026-11-22 at $1,450
+- **PSA 5**: 1 sale, newest 2026-06-09 at $985
+
+## 2006 Pokémon Japanese Miracle Crystal Gold Star Alakazam #033 Holo Unlimited
+`alakazam-japanese-miracle-crystal-gold-star-033` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-12-03 at $6,870
+- **PSA 9**: 1 sale, newest 2026-10-20 at $5,999
+- **PSA 8**: 1 sale, newest 2026-07-02 at $1,800
+- **PSA 6**: 1 sale, newest 2026-09-01 at $1,961
+- **PSA 5**: 2 sales, newest 2025-12-17 at $610
+- **PSA 3**: 1 sale, newest 2026-05-31 at $1,000
+- **PSA 1**: 1 sale, newest 2025-10-30 at $750
+
+## 2006 Pokémon Japanese Miracle Crystal Gold Star Celebi #004 Holo 1st Edition
+`celebi-japanese-miracle-crystal-gold-star-1st-edition-004` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-09-20 at $18,500
+- **PSA 9**: 3 sales, newest 2026-07-23 at $3,383
+- **PSA 6**: 1 sale, newest 2026-11-01 at $2,410
+- **PSA 5**: 1 sale, newest 2026-08-04 at $1,400
+
+## 2006 Pokémon Japanese Miracle Crystal Gold Star Celebi #004 Holo Unlimited
+`celebi-japanese-miracle-crystal-gold-star-004` · checked 2026-12-05 · -
+
+- **PSA 2**: 1 sale, newest 2025-06-05 at $265
+- **PSA 1**: 3 sales, newest 2026-01-30 at $450
 
 ## 2007 Pokémon POP Series 5 Espeon Gold Star #16
 `espeon-pop-series-5-gold-star-16` · checked 2026-12-03 · eBay (3-year)

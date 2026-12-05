@@ -1,0 +1,44 @@
+{
+ "id": "latios-japanese-clash-of-the-blue-sky-gold-star-066",
+ "name": "2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latios #066 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LATIOS",
+  "JAPANESE",
+  "GOLD STAR",
+  "CLASH OF THE BLUE SKY"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-08-01",
+   "g": "PSA 5",
+   "usd": 1980,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-22",
+   "g": "PSA 4",
+   "usd": 1644,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-15",
+   "g": "PSA 5",
+   "usd": 1501,
+   "v": "eBay (auction)"
+  }
+ ]
+}

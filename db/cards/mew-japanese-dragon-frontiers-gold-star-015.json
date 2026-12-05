@@ -1,0 +1,56 @@
+{
+ "id": "mew-japanese-dragon-frontiers-gold-star-015",
+ "name": "2006 Pokémon Japanese Dragon Frontiers Gold Star Mew #015 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MEW",
+  "JAPANESE",
+  "GOLD STAR",
+  "DRAGON FRONTIERS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "PSA 3",
+   "usd": 2600,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "PSA 1",
+   "usd": 3650,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-07",
+   "g": "PSA 6",
+   "usd": 1650,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-10",
+   "g": "PSA 7",
+   "usd": 1800,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-24",
+   "g": "PSA 6",
+   "usd": 1350,
+   "v": "eBay (auction)"
+  }
+ ]
+}

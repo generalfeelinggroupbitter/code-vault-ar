@@ -1,0 +1,32 @@
+{
+ "id": "latios-japanese-clash-of-the-blue-sky-gold-star-1st-edition-066",
+ "name": "2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latios #066 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LATIOS",
+  "JAPANESE",
+  "GOLD STAR",
+  "CLASH OF THE BLUE SKY",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-02-18",
+   "g": "PSA 4",
+   "usd": 1100,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "regirock-japanese-mirage-forest-gold-star-1st-edition-059",
+ "name": "2005 Pokémon Japanese Mirage Forest Gold Star Regirock #059 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "REGIROCK",
+  "JAPANESE",
+  "GOLD STAR",
+  "MIRAGE FOREST",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 8",
+   "usd": 2099,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 9",
+   "usd": 2051,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-20",
+   "g": "PSA 4",
+   "usd": 471,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-25",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}

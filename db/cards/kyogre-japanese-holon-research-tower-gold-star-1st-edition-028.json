@@ -1,0 +1,62 @@
+{
+ "id": "kyogre-japanese-holon-research-tower-gold-star-1st-edition-028",
+ "name": "2005 Pokémon Japanese Holon Research Tower Gold Star Kyogre #028 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "KYOGRE",
+  "JAPANESE",
+  "GOLD STAR",
+  "HOLON RESEARCH TOWER",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-12-10",
+   "g": "PSA 2",
+   "usd": 525,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-11",
+   "g": "PSA 10",
+   "usd": 5200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-27",
+   "g": "PSA 5",
+   "usd": 725,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-05",
+   "g": "PSA 10",
+   "usd": 2199.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-24",
+   "g": "PSA 5",
+   "usd": 349.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-05",
+   "g": "PSA 8",
+   "usd": 550,
+   "v": "eBay (fixed price)"
+  }
+ ]
+}
