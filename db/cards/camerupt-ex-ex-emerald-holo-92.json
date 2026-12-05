@@ -1,0 +1,36 @@
+{
+ "id": "camerupt-ex-ex-emerald-holo-92",
+ "name": "2005 Pokémon EX Emerald Camerupt ex #92 Holo",
+ "game": "pokemon",
+ "match": [
+  "CAMERUPT",
+  "EMERALD",
+  "HOLO"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-09-10",
+   "g": "PSA 9",
+   "usd": 280.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

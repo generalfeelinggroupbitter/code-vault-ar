@@ -1,0 +1,36 @@
+{
+ "id": "regice-ex-ex-emerald-holo-98",
+ "name": "2005 Pokémon EX Emerald Regice ex #98 Holo",
+ "game": "pokemon",
+ "match": [
+  "REGICE",
+  "EMERALD",
+  "HOLO"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-04-29",
+   "g": "PSA 9",
+   "usd": 487.5,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

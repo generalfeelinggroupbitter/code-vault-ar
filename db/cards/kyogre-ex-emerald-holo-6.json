@@ -1,0 +1,42 @@
+{
+ "id": "kyogre-ex-emerald-holo-6",
+ "name": "2005 Pokémon EX Emerald Kyogre #6 Holo",
+ "game": "pokemon",
+ "match": [
+  "KYOGRE",
+  "EMERALD",
+  "HOLO"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-11-25",
+   "g": "PSA 9",
+   "usd": 150.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-01",
+   "g": "PSA 9",
+   "usd": 125.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}
