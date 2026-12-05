@@ -1,0 +1,60 @@
+{
+ "id": "team-magmas-groudon-ex-team-magma-vs-team-aqua-holo-9",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Groudon #9 Holo",
+ "game": "pokemon",
+ "match": [
+  "GROUDON",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-05-13",
+   "g": "PSA 9",
+   "usd": 591,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "PSA 9",
+   "usd": 219.64,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-31",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-23",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-07",
+   "g": "PSA 9",
+   "usd": 400,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "jirachi-ex-team-magma-vs-team-aqua-holo-97",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Jirachi #97 Holo",
+ "game": "pokemon",
+ "match": [
+  "JIRACHI",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-17",
+   "g": "PSA 10",
+   "usd": 10525,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 9",
+   "usd": 229.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

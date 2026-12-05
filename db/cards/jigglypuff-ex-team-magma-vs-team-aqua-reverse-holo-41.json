@@ -1,0 +1,36 @@
+{
+ "id": "jigglypuff-ex-team-magma-vs-team-aqua-reverse-holo-41",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Jigglypuff #41 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "JIGGLYPUFF",
+  "MAGMA",
+  "AQUA",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-30",
+   "g": "PSA 9",
+   "usd": 196,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}

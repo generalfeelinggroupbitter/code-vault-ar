@@ -1,0 +1,48 @@
+{
+ "id": "team-magmas-torkoal-ex-team-magma-vs-team-aqua-holo-12",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Torkoal #12 Holo",
+ "game": "pokemon",
+ "match": [
+  "TORKOAL",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 157.86,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-20",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 246,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ]
+}
