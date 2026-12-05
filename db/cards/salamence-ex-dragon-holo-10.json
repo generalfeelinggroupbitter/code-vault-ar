@@ -1,0 +1,46 @@
+{
+ "id": "salamence-ex-dragon-holo-10",
+ "name": "2003 Pokémon EX Dragon Salamence #10 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SALAMENCE",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-04-26",
+   "g": "PSA 8",
+   "usd": 113.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-02-17",
+   "g": "PSA 9",
+   "usd": 167.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-16",
+   "g": "PSA 8",
+   "usd": 76,
+   "v": "eBay"
+  }
+ ]
+}

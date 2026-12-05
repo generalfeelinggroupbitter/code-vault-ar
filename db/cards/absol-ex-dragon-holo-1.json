@@ -1,0 +1,34 @@
+{
+ "id": "absol-ex-dragon-holo-1",
+ "name": "2003 Pokémon EX Dragon Absol #1 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ABSOL",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-04-11",
+   "g": "PSA 9",
+   "usd": 105,
+   "v": "eBay"
+  }
+ ]
+}

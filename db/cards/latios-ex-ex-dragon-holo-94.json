@@ -1,0 +1,34 @@
+{
+ "id": "latios-ex-ex-dragon-holo-94",
+ "name": "2003 Pokémon EX Dragon Latios ex #94 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LATIOS EX",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-01-29",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "eBay"
+  }
+ ]
+}

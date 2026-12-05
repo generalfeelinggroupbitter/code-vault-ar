@@ -1,0 +1,46 @@
+{
+ "id": "golem-ex-ex-dragon-holo-91",
+ "name": "2003 Pokémon EX Dragon Golem ex #91 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GOLEM EX",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-12-07",
+   "g": "PSA 9",
+   "usd": 123.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-04-09",
+   "g": "PSA 10",
+   "usd": 325,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-02-10",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "eBay"
+  }
+ ]
+}

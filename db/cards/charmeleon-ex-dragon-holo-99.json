@@ -1,0 +1,40 @@
+{
+ "id": "charmeleon-ex-dragon-holo-99",
+ "name": "2003 Pokémon EX Dragon Charmeleon #99 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARMELEON",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-12-10",
+   "g": "PSA 10",
+   "usd": 799.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 406,
+   "v": "eBay"
+  }
+ ]
+}

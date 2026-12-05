@@ -1,0 +1,34 @@
+{
+ "id": "flygon-ex-dragon-holo-4",
+ "name": "2003 Pokémon EX Dragon Flygon #4 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "FLYGON",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 305.5,
+   "v": "eBay"
+  }
+ ]
+}

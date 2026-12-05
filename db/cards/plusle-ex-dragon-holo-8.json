@@ -1,0 +1,34 @@
+{
+ "id": "plusle-ex-dragon-holo-8",
+ "name": "2003 Pokémon EX Dragon Plusle #8 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PLUSLE",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-03-12",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "eBay"
+  }
+ ]
+}

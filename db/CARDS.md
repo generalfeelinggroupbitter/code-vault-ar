@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1589 cards, 23453 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1606 cards, 23481 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13437,6 +13437,97 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 5**: 1 sale, newest 2023-04-21 at $8
 - **CGC 5**: 1 sale, newest 2026-11-27 at $85
+
+## 2003 Pokémon EX Dragon Absol #1 Holo
+`absol-ex-dragon-holo-1` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-04-11 at $105
+
+## 2003 Pokémon EX Dragon Ampharos ex #89 Holo
+`ampharos-ex-ex-dragon-holo-89` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-04-23 at $5,000
+- **PSA 9**: 1 sale, newest 2025-10-26 at $462
+
+## 2003 Pokémon EX Dragon Charizard #100 Holo
+`charizard-ex-dragon-holo-100` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-07-01 at $19,500
+
+## 2003 Pokémon EX Dragon Charmeleon #99 Holo
+`charmeleon-ex-dragon-holo-99` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-12-10 at $800
+
+## 2003 Pokémon EX Dragon Crawdaunt #3 Holo
+`crawdaunt-ex-dragon-holo-3` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-02-16 at $400
+
+## 2003 Pokémon EX Dragon Dragonair #14 Reverse Foil
+`dragonair-ex-dragon-reverse-holo-14` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2023-12-31 at $170
+
+## 2003 Pokémon EX Dragon Dragonite ex #90 Holo
+`dragonite-ex-ex-dragon-holo-90` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-04-08 at $12,600
+- **PSA 9**: 1 sale, newest 2025-05-31 at $670
+
+## 2003 Pokémon EX Dragon Flygon #4 Holo
+`flygon-ex-dragon-holo-4` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-07-08 at $306
+
+## 2003 Pokémon EX Dragon Golem ex #91 Holo
+`golem-ex-ex-dragon-holo-91` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-04-09 at $325
+- **PSA 9**: 1 sale, newest 2025-12-07 at $124
+
+## 2003 Pokémon EX Dragon Kingdra ex #92 Holo
+`kingdra-ex-ex-dragon-holo-92` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-10-27 at $950
+
+## 2003 Pokémon EX Dragon Latios ex #94 Holo
+`latios-ex-ex-dragon-holo-94` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-01-29 at $5,000
+
+## 2003 Pokémon EX Dragon Magcargo ex #95 Holo
+`magcargo-ex-ex-dragon-holo-95` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-12-07 at $535
+- **PSA 9**: 1 sale, newest 2025-10-11 at $94
+
+## 2003 Pokémon EX Dragon Muk ex #96 Holo
+`muk-ex-ex-dragon-holo-96` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2025-10-12 at $132
+
+## 2003 Pokémon EX Dragon Plusle #8 Holo
+`plusle-ex-dragon-holo-8` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-03-12 at $2,500
+
+## 2003 Pokémon EX Dragon Rayquaza ex #97 Holo
+`rayquaza-ex-ex-dragon-holo-97` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-01-11 at $5,750
+- **PSA 9**: 1 sale, newest 2024-02-14 at $200
+
+## 2003 Pokémon EX Dragon Salamence #10 Holo
+`salamence-ex-dragon-holo-10` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-02-17 at $168
+- **PSA 8**: 2 sales, newest 2026-04-26 at $114
+
+## 2003 Pokémon EX Dragon Vibrava #46 Reverse Foil
+`vibrava-ex-dragon-reverse-holo-46` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-07-18 at $560
 
 ## 2003 Pokémon EX Ruby & Sapphire Aggron #1 Holo
 `aggron-ex-ruby-sapphire-holo-1` · checked 2026-12-05 · -

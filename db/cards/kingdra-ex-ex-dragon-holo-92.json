@@ -1,0 +1,34 @@
+{
+ "id": "kingdra-ex-ex-dragon-holo-92",
+ "name": "2003 Pokémon EX Dragon Kingdra ex #92 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KINGDRA EX",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-10-27",
+   "g": "PSA 10",
+   "usd": 950,
+   "v": "eBay"
+  }
+ ]
+}

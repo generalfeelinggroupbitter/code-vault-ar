@@ -1,0 +1,34 @@
+{
+ "id": "crawdaunt-ex-dragon-holo-3",
+ "name": "2003 Pokémon EX Dragon Crawdaunt #3 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CRAWDAUNT",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "eBay"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "dragonite-ex-ex-dragon-holo-90",
+ "name": "2003 Pokémon EX Dragon Dragonite ex #90 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DRAGONITE EX",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-04-08",
+   "g": "PSA 10",
+   "usd": 12600,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-30",
+   "g": "PSA 10",
+   "usd": 7500,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-31",
+   "g": "PSA 9",
+   "usd": 670,
+   "v": "eBay"
+  }
+ ]
+}

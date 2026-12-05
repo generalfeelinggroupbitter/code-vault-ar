@@ -1,0 +1,34 @@
+{
+ "id": "charizard-ex-dragon-holo-100",
+ "name": "2003 Pokémon EX Dragon Charizard #100 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARIZARD",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-07-01",
+   "g": "PSA 10",
+   "usd": 19500,
+   "v": "eBay"
+  }
+ ]
+}

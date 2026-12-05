@@ -1,0 +1,40 @@
+{
+ "id": "ampharos-ex-ex-dragon-holo-89",
+ "name": "2003 Pokémon EX Dragon Ampharos ex #89 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "AMPHAROS EX",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-04-23",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-26",
+   "g": "PSA 9",
+   "usd": 461.69,
+   "v": "eBay"
+  }
+ ]
+}

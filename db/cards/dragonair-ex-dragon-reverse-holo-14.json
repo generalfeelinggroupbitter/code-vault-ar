@@ -1,0 +1,33 @@
+{
+ "id": "dragonair-ex-dragon-reverse-holo-14",
+ "name": "2003 Pokémon EX Dragon Dragonair #14 Reverse Foil",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DRAGONAIR",
+  "DRAGON",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2023-12-31",
+   "g": "PSA 9",
+   "usd": 169.99,
+   "v": "eBay"
+  }
+ ]
+}

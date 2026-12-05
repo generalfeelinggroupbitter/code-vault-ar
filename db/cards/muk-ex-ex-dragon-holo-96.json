@@ -1,0 +1,40 @@
+{
+ "id": "muk-ex-ex-dragon-holo-96",
+ "name": "2003 Pokémon EX Dragon Muk ex #96 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MUK EX",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-10-12",
+   "g": "PSA 9",
+   "usd": 132.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-20",
+   "g": "PSA 9",
+   "usd": 129.99,
+   "v": "eBay"
+  }
+ ]
+}

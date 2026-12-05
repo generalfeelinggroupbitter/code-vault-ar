@@ -1,0 +1,40 @@
+{
+ "id": "rayquaza-ex-ex-dragon-holo-97",
+ "name": "2003 Pokémon EX Dragon Rayquaza ex #97 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RAYQUAZA EX",
+  "DRAGON",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-01-11",
+   "g": "PSA 10",
+   "usd": 5750,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-02-14",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "eBay"
+  }
+ ]
+}
