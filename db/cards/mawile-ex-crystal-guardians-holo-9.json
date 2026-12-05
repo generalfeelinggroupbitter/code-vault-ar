@@ -1,0 +1,48 @@
+{
+ "id": "mawile-ex-crystal-guardians-holo-9",
+ "name": "2006 Pokémon EX Crystal Guardians Mawile #9 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MAWILE",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 1299.43,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-27",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-23",
+   "g": "PSA 10",
+   "usd": 79.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 10 $1,299 on 2026-09-29 is more than 2x the next-lower PSA 10 sale ($120), lot page not checked"
+}

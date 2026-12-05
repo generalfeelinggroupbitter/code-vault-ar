@@ -1,0 +1,48 @@
+{
+ "id": "aggron-ex-ex-crystal-guardians-holo-89",
+ "name": "2006 Pokémon EX Crystal Guardians Aggron ex #89 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "AGGRON EX",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-12",
+   "g": "PSA 10",
+   "usd": 6999.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-30",
+   "g": "PSA 10",
+   "usd": 2200.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-03",
+   "g": "PSA 10",
+   "usd": 319.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $2,200 on 2025-12-30 is more than 2x the next-lower PSA 10 sale ($319), lot page not checked | PSA 10 $6,999 on 2026-09-12 is more than 2x the next-lower PSA 10 sale ($2,200), lot page not checked",
+ "asOf": "2026-12-06"
+}

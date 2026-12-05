@@ -1,0 +1,35 @@
+{
+ "id": "gulpin-ex-crystal-guardians-reverse-holo-33",
+ "name": "2006 Pokémon EX Crystal Guardians Gulpin #33 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GULPIN",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-05-26",
+   "g": "PSA 10",
+   "usd": 84.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

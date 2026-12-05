@@ -1,0 +1,42 @@
+{
+ "id": "torchic-ex-crystal-guardians-reverse-holo-65",
+ "name": "2006 Pokémon EX Crystal Guardians Torchic #65 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "TORCHIC",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-18",
+   "g": "PSA 10",
+   "usd": 28500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-13",
+   "g": "PSA 10",
+   "usd": 349.6,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $28,500 on 2026-09-18 is more than 2x the next-lower PSA 10 sale ($350), lot page not checked | Torchic reverse PSA 10 $28,500 (2026-09-18) was titled #66 by the seller; two other titles say #65, so it is filed here; number not verified",
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "shuppet-ex-crystal-guardians-reverse-holo-40",
+ "name": "2006 Pokémon EX Crystal Guardians Shuppet #40 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SHUPPET",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 3250.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

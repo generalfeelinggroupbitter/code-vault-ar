@@ -1,0 +1,35 @@
+{
+ "id": "charizard-ex-crystal-guardians-reverse-holo-4",
+ "name": "2006 Pokémon EX Crystal Guardians Charizard #4 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARIZARD",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-07-19",
+   "g": "BGS 9.5",
+   "usd": 8050.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

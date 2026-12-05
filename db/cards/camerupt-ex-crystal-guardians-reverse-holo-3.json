@@ -1,0 +1,35 @@
+{
+ "id": "camerupt-ex-crystal-guardians-reverse-holo-3",
+ "name": "2006 Pokémon EX Crystal Guardians Camerupt #3 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CAMERUPT",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-10-08",
+   "g": "PSA 10",
+   "usd": 250.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

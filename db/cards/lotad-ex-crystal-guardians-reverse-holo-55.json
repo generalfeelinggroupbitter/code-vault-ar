@@ -1,0 +1,35 @@
+{
+ "id": "lotad-ex-crystal-guardians-reverse-holo-55",
+ "name": "2006 Pokémon EX Crystal Guardians Lotad #55 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LOTAD",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-17",
+   "g": "PSA 10",
+   "usd": 2749.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

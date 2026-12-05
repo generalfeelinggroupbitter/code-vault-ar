@@ -1,0 +1,54 @@
+{
+ "id": "blastoise-ex-crystal-guardians-reverse-holo-14",
+ "name": "2006 Pokémon EX Crystal Guardians Blastoise #14 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BLASTOISE",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-08-17",
+   "g": "PSA 10",
+   "usd": 4400.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-09",
+   "g": "PSA 10",
+   "usd": 2500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-29",
+   "g": "PSA 10",
+   "usd": 2400.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-30",
+   "g": "PSA 10",
+   "usd": 329.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 10 $2,400 on 2025-12-29 is more than 2x the next-lower PSA 10 sale ($329), lot page not checked"
+}

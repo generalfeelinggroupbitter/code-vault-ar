@@ -1,0 +1,41 @@
+{
+ "id": "swampert-ex-crystal-guardians-reverse-holo-27",
+ "name": "2006 Pokémon EX Crystal Guardians Swampert #27 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SWAMPERT",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-03-12",
+   "g": "PSA 10",
+   "usd": 2499.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 10",
+   "usd": 2999.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

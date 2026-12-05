@@ -1,0 +1,35 @@
+{
+ "id": "medicham-ex-crystal-guardians-reverse-holo-25",
+ "name": "2006 Pokémon EX Crystal Guardians Medicham #25 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MEDICHAM",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-07-13",
+   "g": "PSA 10",
+   "usd": 152.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

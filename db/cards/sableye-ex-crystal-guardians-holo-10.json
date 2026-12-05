@@ -1,0 +1,90 @@
+{
+ "id": "sableye-ex-crystal-guardians-holo-10",
+ "name": "2006 Pokémon EX Crystal Guardians Sableye #10 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SABLEYE",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 3500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 185.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 200.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 8",
+   "usd": 679.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 400.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 8",
+   "usd": 95.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-24",
+   "g": "PSA 9",
+   "usd": 225.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-18",
+   "g": "PSA 9",
+   "usd": 191.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-19",
+   "g": "PSA 9",
+   "usd": 79.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-28",
+   "g": "PSA 10",
+   "usd": 260.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "note": "High-price notes: PSA 9 $192 on 2026-03-18 is more than 2x the next-lower PSA 9 sale ($79), lot page not checked | PSA 8 $680 on 2026-10-23 is more than 2x the next-lower PSA 8 sale ($200), lot page not checked | PSA 10 $3,500 on 2026-11-26 is more than 2x the next-lower PSA 10 sale ($260), lot page not checked",
+ "asOf": "2026-12-06"
+}

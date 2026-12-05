@@ -1,0 +1,35 @@
+{
+ "id": "exploud-ex-ex-crystal-guardians-holo-92",
+ "name": "2006 Pokémon EX Crystal Guardians Exploud ex #92 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "EXPLOUD EX",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-01-09",
+   "g": "PSA 10",
+   "usd": 1250.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

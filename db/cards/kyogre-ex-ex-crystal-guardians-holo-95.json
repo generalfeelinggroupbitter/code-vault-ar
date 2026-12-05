@@ -1,0 +1,41 @@
+{
+ "id": "kyogre-ex-ex-crystal-guardians-holo-95",
+ "name": "2006 Pokémon EX Crystal Guardians Kyogre ex #95 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KYOGRE EX",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-03-03",
+   "g": "PSA 10",
+   "usd": 5000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 10",
+   "usd": 4000.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

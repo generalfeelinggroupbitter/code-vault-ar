@@ -1,0 +1,38 @@
+{
+ "id": "celebi-ex-crystal-guardians-gold-star-100",
+ "name": "2006 Pokémon EX Crystal Guardians Celebi Gold Star #100",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CELEBI",
+  "GOLD STAR",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "SIGNED",
+  "AUTO",
+  "ERROR",
+  "PROXY",
+  "CUSTOM",
+  "SHEET"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2025-10-31",
+   "g": "PSA 10",
+   "usd": 14000.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

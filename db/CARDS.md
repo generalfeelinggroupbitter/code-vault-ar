@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2129 cards, 26012 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2163 cards, 26080 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16601,6 +16601,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-25 at $75
 - **PSA 1**: 2 sales, newest 2026-11-27 at $92
 
+## 2006 Pokémon EX Crystal Guardians Aggron ex #89 Holo
+`aggron-ex-ex-crystal-guardians-holo-89` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 3 sales, newest 2026-09-12 at $6,999
+
 ## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
 `alakazam-crystal-guardians-gold-star-99` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
 
@@ -16622,6 +16627,174 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $4,801
 - **PSA 1.5**: 1 sale, newest 2026-11-30 at $920
 - **PSA 8.5**: 2 sales, newest 2026-11-08 at $7,901
+
+## 2006 Pokémon EX Crystal Guardians Banette #1 Holo
+`banette-ex-crystal-guardians-holo-1` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 3 sales, newest 2026-06-17 at $1,700
+
+## 2006 Pokémon EX Crystal Guardians Blastoise #14 Reverse Holo
+`blastoise-ex-crystal-guardians-reverse-holo-14` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 4 sales, newest 2026-08-17 at $4,400
+
+## 2006 Pokémon EX Crystal Guardians Blastoise #2 Holo
+`blastoise-ex-crystal-guardians-holo-2` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-10-30 at $15,000
+
+## 2006 Pokémon EX Crystal Guardians Blaziken ex #90 Holo
+`blaziken-ex-ex-crystal-guardians-holo-90` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 3 sales, newest 2026-09-10 at $10,000
+
+## 2006 Pokémon EX Crystal Guardians Bulbasaur #45 Reverse Holo
+`bulbasaur-ex-crystal-guardians-reverse-holo-45` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 2 sales, newest 2026-09-14 at $7,500
+
+## 2006 Pokémon EX Crystal Guardians Cacnea #47 Reverse Holo
+`cacnea-ex-crystal-guardians-reverse-holo-47` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-06-18 at $1,050
+
+## 2006 Pokémon EX Crystal Guardians Camerupt #3 Holo
+`camerupt-ex-crystal-guardians-holo-3` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2024-11-19 at $79
+
+## 2006 Pokémon EX Crystal Guardians Camerupt #3 Reverse Holo
+`camerupt-ex-crystal-guardians-reverse-holo-3` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-10-08 at $250
+
+## 2006 Pokémon EX Crystal Guardians Celebi Gold Star #100
+`celebi-ex-crystal-guardians-gold-star-100` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-10-31 at $14,000
+
+## 2006 Pokémon EX Crystal Guardians Charizard #4 Reverse Holo
+`charizard-ex-crystal-guardians-reverse-holo-4` · checked 2026-12-06 · eBay
+
+- **BGS 9.5**: 1 sale, newest 2026-07-19 at $8,050
+
+## 2006 Pokémon EX Crystal Guardians Charmander #48 Reverse Holo
+`charmander-ex-crystal-guardians-reverse-holo-48` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 5 sales, newest 2026-10-02 at $40,000
+
+## 2006 Pokémon EX Crystal Guardians Dusclops #17 Reverse Holo
+`dusclops-ex-crystal-guardians-reverse-holo-17` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-03-16 at $1,200
+
+## 2006 Pokémon EX Crystal Guardians Duskull #51 Reverse Holo
+`duskull-ex-crystal-guardians-reverse-holo-51` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-05-21 at $130
+
+## 2006 Pokémon EX Crystal Guardians Exploud ex #92 Holo
+`exploud-ex-ex-crystal-guardians-holo-92` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-01-09 at $1,250
+
+## 2006 Pokémon EX Crystal Guardians Groudon ex #93 Holo
+`groudon-ex-ex-crystal-guardians-holo-93` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2024-01-25 at $537
+
+## 2006 Pokémon EX Crystal Guardians Gulpin #33 Reverse Holo
+`gulpin-ex-crystal-guardians-reverse-holo-33` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-05-26 at $84
+
+## 2006 Pokémon EX Crystal Guardians Ivysaur #35 Reverse Holo
+`ivysaur-ex-crystal-guardians-reverse-holo-35` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $7,540
+
+## 2006 Pokémon EX Crystal Guardians Kyogre ex #95 Holo
+`kyogre-ex-ex-crystal-guardians-holo-95` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 2 sales, newest 2026-03-03 at $5,000
+
+## 2006 Pokémon EX Crystal Guardians Lotad #55 Reverse Holo
+`lotad-ex-crystal-guardians-reverse-holo-55` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-09-17 at $2,749
+
+## 2006 Pokémon EX Crystal Guardians Mawile #9 Holo
+`mawile-ex-crystal-guardians-holo-9` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 3 sales, newest 2026-09-29 at $1,299
+
+## 2006 Pokémon EX Crystal Guardians Medicham #25 Reverse Holo
+`medicham-ex-crystal-guardians-reverse-holo-25` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-07-13 at $152
+
+## 2006 Pokémon EX Crystal Guardians Meditite #56 Reverse Holo
+`meditite-ex-crystal-guardians-reverse-holo-56` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-07-17 at $114
+
+## 2006 Pokémon EX Crystal Guardians Numel #59 Reverse Holo
+`numel-ex-crystal-guardians-reverse-holo-59` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-02-21 at $74
+
+## 2006 Pokémon EX Crystal Guardians Sableye #10 Holo
+`sableye-ex-crystal-guardians-holo-10` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 2 sales, newest 2026-11-26 at $3,500
+- **PSA 9**: 4 sales, newest 2026-09-30 at $400
+- **PSA 8**: 4 sales, newest 2026-11-19 at $185
+
+## 2006 Pokémon EX Crystal Guardians Sableye #10 Reverse Holo
+`sableye-ex-crystal-guardians-reverse-holo-10` · checked 2026-12-06 · eBay
+
+- **PSA 9**: 2 sales, newest 2026-11-28 at $1,358
+- **PSA 7**: 1 sale, newest 2026-11-23 at $400
+
+## 2006 Pokémon EX Crystal Guardians Shiftry ex #97 Holo
+`shiftry-ex-ex-crystal-guardians-holo-97` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-03-13 at $1,422
+
+## 2006 Pokémon EX Crystal Guardians Shuppet #40 Reverse Holo
+`shuppet-ex-crystal-guardians-reverse-holo-40` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $3,250
+
+## 2006 Pokémon EX Crystal Guardians Squirtle #63 Reverse Holo
+`squirtle-ex-crystal-guardians-reverse-holo-63` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 4 sales, newest 2026-09-28 at $15,000
+
+## 2006 Pokémon EX Crystal Guardians Swalot #11 Holo
+`swalot-ex-crystal-guardians-holo-11` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 2 sales, newest 2026-03-04 at $370
+
+## 2006 Pokémon EX Crystal Guardians Swampert #27 Reverse Holo
+`swampert-ex-crystal-guardians-reverse-holo-27` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 2 sales, newest 2026-03-12 at $2,500
+
+## 2006 Pokémon EX Crystal Guardians Torchic #65 Reverse Holo
+`torchic-ex-crystal-guardians-reverse-holo-65` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 2 sales, newest 2026-09-18 at $28,500
+
+## 2006 Pokémon EX Crystal Guardians Venusaur #28 Reverse Holo
+`venusaur-ex-crystal-guardians-reverse-holo-28` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2025-11-21 at $1,126
+
+## 2006 Pokémon EX Crystal Guardians Whismur #69 Reverse Holo
+`whismur-ex-crystal-guardians-reverse-holo-69` · checked 2026-12-06 · eBay
+
+- **PSA 10**: 1 sale, newest 2026-08-06 at $2,600
 
 ## 2006 Pokémon EX Dragon Frontiers Charizard Gold Star #100/101
 `charizard-dragon-frontiers-gold-star-100` · checked 2026-12-05 · eBay (3-year)

@@ -1,0 +1,48 @@
+{
+ "id": "banette-ex-crystal-guardians-holo-1",
+ "name": "2006 Pokémon EX Crystal Guardians Banette #1 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BANETTE",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-06-17",
+   "g": "PSA 10",
+   "usd": 1700.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-17",
+   "g": "PSA 10",
+   "usd": 63.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-28",
+   "g": "PSA 10",
+   "usd": 155.04,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $1,700 on 2026-06-17 is more than 2x the next-lower PSA 10 sale ($155), lot page not checked | PSA 10 $155 on 2024-03-28 is more than 2x the next-lower PSA 10 sale ($63), lot page not checked",
+ "asOf": "2026-12-06"
+}

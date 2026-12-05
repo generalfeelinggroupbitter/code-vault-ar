@@ -1,0 +1,48 @@
+{
+ "id": "sableye-ex-crystal-guardians-reverse-holo-10",
+ "name": "2006 Pokémon EX Crystal Guardians Sableye #10 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SABLEYE",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 1358.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 7",
+   "usd": 400.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-13",
+   "g": "PSA 9",
+   "usd": 332.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 9 $1,358 on 2026-11-28 is more than 2x the next-lower PSA 9 sale ($332), lot page not checked"
+}
