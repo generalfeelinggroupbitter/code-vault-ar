@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1632 cards, 23779 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1632 cards, 23784 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8964,6 +8964,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Houndoom #229 Holo
 `dark-houndoom-japanese-neo-destiny-holo-229` · checked 2026-12-05 · -
+> ⚠️ PSA 9 sale of $2,200 on 2026-09-21 is far from the usual $182 (left out of the price)
 
 - **PSA 10**: 11 sales, newest 2026-11-10 at $814
 - **PSA 9**: 8 sales, newest 2026-12-03 at $170
@@ -14526,7 +14527,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 2 sales, newest 2026-11-02 at $1,200
 - **PSA 8**: 1 sale, newest 2023-12-11 at $54
-- **PSA 7**: 1 sale, newest 2026-01-12 at $925
+- **PSA 7**: 2 sales, newest 2026-01-12 at $925
 - **PSA 6**: 2 sales, newest 2026-11-23 at $1,590
 - **PSA 4**: 1 sale, newest 2026-06-28 at $428
 - **PSA 1**: 2 sales, newest 2026-07-22 at $179
@@ -14544,7 +14545,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `ho-oh-ex-pop-series-3-holo-17` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2026-11-02 at $2,160
-- **PSA 9**: 8 sales, newest 2026-11-02 at $1,410
+- **PSA 9**: 9 sales, newest 2026-11-02 at $1,410
 - **PSA 8**: 1 sale, newest 2026-06-22 at $660
 - **PSA 7**: 5 sales, newest 2026-12-02 at $810
 - **PSA 6**: 1 sale, newest 2020-12-22 at $85
@@ -14615,11 +14616,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mudkip-pop-series-4-holo-11` · checked 2026-12-05 · -
 
 - **PSA 9**: 1 sale, newest 2026-11-16 at $480
+- **PSA 7**: 1 sale, newest 2026-10-01 at $3,000
 
 ## 2006 Pokémon POP Series 4 Pikachu #13 Holo
 `pikachu-pop-series-4-holo-13` · checked 2026-12-05 · -
 
-- **PSA 8**: 3 sales, newest 2026-11-30 at $780
+- **PSA 8**: 4 sales, newest 2026-11-30 at $780
 - **PSA 7**: 3 sales, newest 2026-06-26 at $370
 - **PSA 6**: 1 sale, newest 2026-11-16 at $372
 
@@ -14857,6 +14859,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon POP Series 8 Yanmega #5 Holo
 `yanmega-pop-series-8-holo-5` · checked 2026-12-05 · -
 
+- **PSA 10**: 1 sale, newest 2026-03-08 at $3,000
 - **PSA 9**: 1 sale, newest 2024-08-16 at $100
 - **PSA 8**: 1 sale, newest 2025-06-09 at $50
 

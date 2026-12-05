@@ -52,6 +52,13 @@
   },
   {
    "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 2200,
+   "v": "eBay (auction)",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-09-21",
    "g": "CGC 7.5",
    "usd": 58.8,
    "v": "Fanatics (auction)"
@@ -274,5 +281,9 @@
    "PSA 1",
    3
   ]
+ ],
+ "note": "PSA 9 $2,200 on 2026-09-21 is more than 10x the next PSA 9 sale ($201.50), lot page not checked.",
+ "flags": [
+  "PSA 9 sale of $2,200 on 2026-09-21 is far from the usual $182 (left out of the price)"
  ]
 }

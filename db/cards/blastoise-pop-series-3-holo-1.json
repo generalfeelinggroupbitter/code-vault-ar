@@ -52,6 +52,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-01-11",
+   "g": "PSA 7",
+   "usd": 2500,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-10-27",
    "g": "PSA 9",
    "usd": 198.0,
@@ -83,5 +89,6 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-05",
+ "note": "PSA 7 $2,500 on 2026-01-11 is more than 2x the next PSA 7 sale ($925 the next day), lot page not checked."
 }

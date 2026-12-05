@@ -64,6 +64,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-09-17",
+   "g": "PSA 9",
+   "usd": 4150,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-09-15",
    "g": "PSA 1",
    "usd": 155.0,
@@ -173,5 +179,6 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-05",
+ "note": "PSA 9 $4,150 on 2026-09-17 is more than 2x the next PSA 9 sale ($1,410), lot page not checked."
 }
