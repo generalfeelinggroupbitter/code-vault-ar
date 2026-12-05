@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1631 cards, 23580 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1631 cards, 23587 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13571,7 +13571,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `blaziken-ex-ruby-sapphire-holo-3` · checked 2026-12-05 · -
 
 - **PSA 10**: 4 sales, newest 2026-11-30 at $6,000
-- **PSA 9**: 8 sales, newest 2026-06-03 at $338
+- **PSA 9**: 9 sales, newest 2026-10-02 at $750
 - **PSA 8**: 2 sales, newest 2026-10-20 at $310
 - **PSA 7**: 1 sale, newest 2024-08-09 at $50
 - **CGC 10**: 1 sale, newest 2026-09-25 at $998
@@ -13629,7 +13629,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Hitmonchan ex #98 Holo
 `hitmonchan-ex-ex-ruby-sapphire-holo-98` · checked 2026-12-05 · -
 
-- **PSA 10**: 4 sales, newest 2025-05-23 at $900
+- **PSA 10**: 5 sales, newest 2026-09-28 at $16,800
 - **PSA 9**: 9 sales, newest 2026-11-30 at $900
 - **PSA 8**: 4 sales, newest 2026-11-09 at $408
 - **PSA 7**: 3 sales, newest 2026-11-09 at $210
@@ -13647,7 +13647,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Lapras ex #99 Holo
 `lapras-ex-ex-ruby-sapphire-holo-99` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2024-02-25 at $510
+- **PSA 10**: 2 sales, newest 2026-05-14 at $8,125
 - **PSA 9**: 1 sale, newest 2024-08-22 at $165
 - **PSA 8**: 3 sales, newest 2025-10-10 at $100
 - **PSA 7**: 1 sale, newest 2026-12-03 at $300
@@ -13687,7 +13687,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 9 sales, newest 2026-11-16 at $1,230
 - **PSA 7**: 3 sales, newest 2026-12-03 at $837
 - **PSA 6**: 2 sales, newest 2026-11-02 at $810
-- **PSA 5**: 1 sale, newest 2025-03-19 at $70
+- **PSA 5**: 2 sales, newest 2026-11-30 at $432
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $930
 - **CGC 8**: 2 sales, newest 2026-11-02 at $1,080
 - **CGC 4**: 1 sale, newest 2026-11-23 at $252
@@ -13726,9 +13726,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2003 Pokémon EX Ruby & Sapphire Scyther ex #102 Holo
 `scyther-ex-ex-ruby-sapphire-holo-102` · checked 2026-12-05 · -
+> ⚠️ PSA 10 sale of $108,000 on 2026-10-19 is far from the usual $9,300 (left out of the price)
 
 - **PSA 10**: 10 sales, newest 2026-12-02 at $10,999
-- **PSA 9**: 4 sales, newest 2025-08-16 at $330
+- **PSA 9**: 6 sales, newest 2026-10-26 at $1,710
 - **PSA 8**: 3 sales, newest 2026-02-17 at $189
 - **PSA 7**: 2 sales, newest 2026-11-23 at $264
 - **CGC 9**: 1 sale, newest 2026-09-24 at $389
@@ -13753,7 +13754,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-03-05 at $2,200
 - **PSA 9**: 1 sale, newest 2025-07-11 at $130
-- **PSA 8**: 6 sales, newest 2026-03-11 at $100
+- **PSA 8**: 7 sales, newest 2026-11-25 at $229
 - **PSA 7**: 2 sales, newest 2026-12-03 at $225
 
 ## 2003 Pokémon EX Ruby & Sapphire Swampert #13 Holo

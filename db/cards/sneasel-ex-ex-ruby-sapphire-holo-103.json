@@ -37,6 +37,12 @@
    "v": "Alt (fixed price)"
   },
   {
+   "d": "2026-11-25",
+   "g": "PSA 8",
+   "usd": 229,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-04-23",
    "g": "PSA 7",
    "usd": 90,
@@ -90,5 +96,6 @@
    "usd": 50.0,
    "v": "eBay (fixed price)"
   }
- ]
+ ],
+ "note": "PSA 8 $229 on 2026-11-25 is more than 2x the next PSA 8 sale ($100); Heritage, lot page not checked"
 }

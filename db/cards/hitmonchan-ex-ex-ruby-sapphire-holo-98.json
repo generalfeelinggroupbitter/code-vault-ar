@@ -121,6 +121,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 16800,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-05-13",
    "g": "CGC 9",
    "usd": 400.0,
@@ -180,5 +186,6 @@
    "usd": 81.0,
    "v": "eBay (auction)"
   }
- ]
+ ],
+ "note": "PSA 10 $16,800 on 2026-09-28 is more than 2x the next PSA 10 sale ($900 eBay 2025); Fanatics sales list, lot page not checked"
 }
