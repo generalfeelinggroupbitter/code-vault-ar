@@ -1,0 +1,35 @@
+{
+ "id": "rayquaza-ex-holon-phantoms-reverse-holo-16",
+ "name": "2006 Pokémon EX Holon Phantoms Rayquaza #16 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RAYQUAZA",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-12",
+   "g": "PSA 8",
+   "usd": 757.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

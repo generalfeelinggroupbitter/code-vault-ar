@@ -24,6 +24,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-01-27",
+   "g": "PSA 8",
+   "usd": 90.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-08-10",
    "g": "PSA 9",
    "usd": 110.0,
@@ -32,12 +38,12 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "searched": [
-  "eBay",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-06"
 }

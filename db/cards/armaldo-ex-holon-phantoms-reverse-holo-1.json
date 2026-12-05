@@ -1,0 +1,35 @@
+{
+ "id": "armaldo-ex-holon-phantoms-reverse-holo-1",
+ "name": "2006 Pokémon EX Holon Phantoms Armaldo #1 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ARMALDO",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-02-13",
+   "g": "PSA 8",
+   "usd": 75.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

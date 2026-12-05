@@ -43,6 +43,18 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-04-23",
+   "g": "PSA 7",
+   "usd": 7000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-12",
+   "g": "PSA 8",
+   "usd": 6800.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-07-03",
    "g": "PSA 9",
    "usd": 7500.0,
@@ -63,14 +75,14 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "eBay"
  ],
  "searched": [
-  "eBay",
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "note": "High-price notes: PSA 9 $25,800 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($7,500), lot page not checked."

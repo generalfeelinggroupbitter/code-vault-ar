@@ -1,0 +1,35 @@
+{
+ "id": "regirock-ex-holon-phantoms-reverse-holo-28",
+ "name": "2006 Pokémon EX Holon Phantoms Regirock #28 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "REGIROCK",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-05-20",
+   "g": "PSA 7",
+   "usd": 70.69,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

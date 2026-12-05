@@ -30,6 +30,18 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-03-18",
+   "g": "PSA 7",
+   "usd": 105.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-05",
+   "g": "PSA 8",
+   "usd": 132.5,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-08-07",
    "g": "PSA 9",
    "usd": 215.0,
@@ -38,12 +50,12 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "searched": [
-  "eBay",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "note": "High-price notes: PSA 9 $492 on 2026-11-25 is more than 2x the next-lower PSA 9 sale ($215), lot page not checked."

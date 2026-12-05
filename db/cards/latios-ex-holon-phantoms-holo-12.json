@@ -1,0 +1,35 @@
+{
+ "id": "latios-ex-holon-phantoms-holo-12",
+ "name": "2006 Pokémon EX Holon Phantoms Latios #12 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LATIOS",
+  "HOLON PHANTOMS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-10-13",
+   "g": "PSA 8",
+   "usd": 52.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

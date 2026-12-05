@@ -1,0 +1,35 @@
+{
+ "id": "deoxys-ex-holon-phantoms-holo-3",
+ "name": "2006 Pokémon EX Holon Phantoms Deoxys #3 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DEOXYS",
+  "HOLON PHANTOMS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-08-27",
+   "g": "PSA 8",
+   "usd": 50.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}
