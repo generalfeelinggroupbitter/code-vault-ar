@@ -76,10 +76,28 @@
    "v": "Fanatics Collect (auction, with buyer's premium)"
   },
   {
+   "d": "2026-04-26",
+   "g": "PSA 8",
+   "usd": 2118,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-04-15",
    "g": "PSA 8",
    "usd": 2000,
    "v": "Heritage"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 8",
+   "usd": 2899,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "CGC 6.5",
+   "usd": 640,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-01-09",

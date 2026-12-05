@@ -466,7 +466,9 @@
    "set": "EX Unseen Forces",
    "year": 2005,
    "note": "Gold Stars incl. Lugia",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 80
   },
   {
    "set": "EX Delta Species",

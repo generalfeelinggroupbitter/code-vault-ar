@@ -40,6 +40,12 @@
    "v": "Fanatics Collect (auction, with buyer's premium)"
   },
   {
+   "d": "2026-08-10",
+   "g": "CGC 10",
+   "usd": 8250,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-03-15",
    "g": "PSA 10",
    "usd": 20500,
@@ -87,5 +93,5 @@
   "Heritage",
   "eBay"
  ],
- "note": "PSA 10 $20,500 on 2026-03-15 is more than 2x the next sale, lot page not checked"
+ "note": "PSA 10 $20,500 on 2026-03-15 is more than 2x the next sale, lot page not checked; CGC 10 $8,250 on 2026-08-10 is more than 2x the next CGC 10 sale, lot page not checked"
 }

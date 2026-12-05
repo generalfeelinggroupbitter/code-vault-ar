@@ -37,6 +37,18 @@
    "g": "PSA 10",
    "usd": 9150,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "CGC 10",
+   "usd": 1200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-08",
+   "g": "CGC 10",
+   "usd": 205.5,
+   "v": "eBay (auction)"
   }
  ],
  "noSales": [],
@@ -55,5 +67,6 @@
   "Goldin",
   "Heritage",
   "eBay"
- ]
+ ],
+ "note": "CGC 10 $1,200 on 2026-06-15 is more than 2x the other CGC 10 sale ($205.50), lot page not checked"
 }
