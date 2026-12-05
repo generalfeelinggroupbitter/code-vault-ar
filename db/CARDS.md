@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2125 cards, 25944 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2128 cards, 25969 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16709,48 +16709,53 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Holon Phantoms Deoxys #3 Holo
 `deoxys-ex-holon-phantoms-holo-3` · checked 2026-12-06 · eBay
 
+- **PSA 9**: 1 sale, newest 2025-11-27 at $162
 - **PSA 8**: 1 sale, newest 2025-08-27 at $50
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #4 Holo
-`deoxys-ex-holon-phantoms-holo-4` · checked 2026-12-06 · eBay, Fanatics
+`deoxys-ex-holon-phantoms-holo-4` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 2 sales, newest 2026-11-23 at $4,200
+- **PSA 9**: 1 sale, newest 2026-03-18 at $250
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #4 Reverse Holo
-`deoxys-ex-holon-phantoms-reverse-holo-4` · checked 2026-12-06 · eBay, Fanatics
+`deoxys-ex-holon-phantoms-reverse-holo-4` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 1 sale, newest 2026-09-30 at $25,950
+- **PSA 9**: 1 sale, newest 2026-04-19 at $750
 - **CGC 6**: 1 sale, newest 2026-11-23 at $126
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #5 Holo
 `deoxys-ex-holon-phantoms-holo-5` · checked 2026-12-06 · Fanatics, eBay
 
-- **PSA 9**: 1 sale, newest 2025-08-10 at $110
+- **PSA 9**: 2 sales, newest 2025-12-12 at $140
 - **PSA 8**: 1 sale, newest 2026-01-27 at $90
 - **PSA 6**: 1 sale, newest 2026-11-30 at $126
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #5 Reverse Holo
 `deoxys-ex-holon-phantoms-reverse-holo-5` · checked 2026-12-06 · eBay
 
+- **PSA 9**: 1 sale, newest 2026-03-18 at $1,000
 - **PSA 7**: 1 sale, newest 2026-02-13 at $97
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #6 Holo
 `deoxys-ex-holon-phantoms-holo-6` · checked 2026-12-06 · eBay
 
 - **PSA 10**: 2 sales, newest 2026-10-04 at $14,999
-- **PSA 9**: 1 sale, newest 2025-11-09 at $125
+- **PSA 9**: 2 sales, newest 2026-03-11 at $300
 - **PSA 8**: 1 sale, newest 2026-01-14 at $100
 - **PSA 7**: 1 sale, newest 2026-05-18 at $105
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #6 Reverse Holo
-`deoxys-ex-holon-phantoms-reverse-holo-6` · checked 2026-12-06 · Fanatics
+`deoxys-ex-holon-phantoms-reverse-holo-6` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $24,600
+- **PSA 9**: 1 sale, newest 2026-01-07 at $300
 
 ## 2006 Pokémon EX Holon Phantoms Exeggcute #65 Reverse Holo
-`exeggcute-ex-holon-phantoms-reverse-holo-65` · checked 2026-12-06 · Fanatics
+`exeggcute-ex-holon-phantoms-reverse-holo-65` · checked 2026-12-06 · Fanatics, eBay
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $234
+- **PSA 9**: 3 sales, newest 2026-11-30 at $234
 
 ## 2006 Pokémon EX Holon Phantoms Fighting Energy #110 Holo
 `fighting-energy-ex-holon-phantoms-holo-110` · checked 2026-12-06 · eBay
@@ -16795,7 +16800,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gyarados-ex-holon-phantoms-holo-8` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 4 sales, newest 2026-11-23 at $6,600
-- **PSA 9**: 4 sales, newest 2026-11-30 at $780
+- **PSA 9**: 5 sales, newest 2026-11-30 at $780
 - **PSA 8**: 1 sale, newest 2026-11-30 at $492
 - **PSA 7**: 1 sale, newest 2026-05-30 at $262
 - **CGC 5.5**: 1 sale, newest 2026-11-30 at $132
@@ -16812,9 +16817,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-29 at $3,500
 
 ## 2006 Pokémon EX Holon Phantoms Kabutops #9 Holo
-`kabutops-ex-holon-phantoms-holo-9` · checked 2026-12-06 · Fanatics
+`kabutops-ex-holon-phantoms-holo-9` · checked 2026-12-06 · Fanatics, eBay
 
-- **CGC 9**: 1 sale, newest 2026-11-23 at $156
+- **PSA 8**: 1 sale, newest 2026-03-08 at $65
+- **CGC 9**: 2 sales, newest 2026-11-23 at $156
 
 ## 2006 Pokémon EX Holon Phantoms Kabutops #9 Reverse Holo
 `kabutops-ex-holon-phantoms-reverse-holo-9` · checked 2026-12-06 · eBay
@@ -16839,13 +16845,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Holon Phantoms Latias #11 Holo
 `latias-ex-holon-phantoms-holo-11` · checked 2026-12-06 · eBay
 
+- **PSA 9**: 1 sale, newest 2026-01-01 at $125
 - **PSA 7**: 1 sale, newest 2026-01-12 at $65
 
 ## 2006 Pokémon EX Holon Phantoms Latias #11 Reverse Holo
-`latias-ex-holon-phantoms-reverse-holo-11` · checked 2026-12-06 · eBay, Fanatics
+`latias-ex-holon-phantoms-reverse-holo-11` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 1 sale, newest 2025-10-27 at $6,550
+- **PSA 9**: 1 sale, newest 2026-02-05 at $660
 - **CGC 9**: 1 sale, newest 2026-11-23 at $372
+
+## 2006 Pokémon EX Holon Phantoms Latias #21 Holo
+`latias-ex-holon-phantoms-holo-21` · checked 2026-12-06 · eBay
+
+- **PSA 9**: 1 sale, newest 2025-12-14 at $155
 
 ## 2006 Pokémon EX Holon Phantoms Latias #21 Reverse Holo
 `latias-ex-holon-phantoms-reverse-holo-21` · checked 2026-12-06 · eBay
@@ -16882,6 +16895,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Holon Phantoms Mew #111 Holo
 `mew-ex-holon-phantoms-holo-111` · checked 2026-12-06 · Fanatics, eBay
 
+- **PSA 9**: 1 sale, newest 2026-01-22 at $575
 - **PSA 8**: 1 sale, newest 2025-12-11 at $255
 - **PSA 7**: 2 sales, newest 2026-11-30 at $540
 - **PSA 6**: 1 sale, newest 2026-11-30 at $360
@@ -16895,8 +16909,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-01-20 at $322
 
 ## 2006 Pokémon EX Holon Phantoms Mewtwo #103 Gold Star
-`mewtwo-ex-holon-phantoms-gold-star-103` · checked 2026-12-06 · Fanatics
+`mewtwo-ex-holon-phantoms-gold-star-103` · checked 2026-12-06 · Fanatics, eBay
 
+- **PSA 9**: 1 sale, newest 2026-02-01 at $8,500
 - **PSA 7**: 2 sales, newest 2026-11-30 at $7,200
 - **PSA 6**: 1 sale, newest 2026-11-30 at $6,900
 - **CGC 10**: 1 sale, newest 2026-11-23 at $30,600
@@ -16925,11 +16940,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2024-06-08 at $360
 
+## 2006 Pokémon EX Holon Phantoms Pidgey #77 Reverse Holo
+`pidgey-ex-holon-phantoms-reverse-holo-77` · checked 2026-12-06 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-20 at $200
+
 ## 2006 Pokémon EX Holon Phantoms Pikachu #104 Gold Star
 `pikachu-ex-holon-phantoms-gold-star-104` · checked 2026-12-06 · Fanatics, Goldin, eBay
 
 - **PSA 10**: 1 sale, newest 2024-07-05 at $6,500
-- **PSA 9**: 2 sales, newest 2026-11-23 at $25,800
+- **PSA 9**: 3 sales, newest 2026-11-23 at $25,800
 - **PSA 8**: 1 sale, newest 2026-02-12 at $6,800
 - **PSA 7**: 1 sale, newest 2026-04-23 at $7,000
 - **PSA 6**: 2 sales, newest 2026-11-30 at $8,400
@@ -16937,9 +16957,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $16,920
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #78 Reverse Holo
-`pikachu-ex-holon-phantoms-reverse-holo-78` · checked 2026-12-06 · eBay, Fanatics
+`pikachu-ex-holon-phantoms-reverse-holo-78` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 1 sale, newest 2024-02-02 at $320
+- **PSA 9**: 1 sale, newest 2026-03-15 at $475
 - **PSA 7**: 1 sale, newest 2026-11-30 at $468
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #79 Reverse Holo
@@ -16948,9 +16969,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2025-10-26 at $114
 
 ## 2006 Pokémon EX Holon Phantoms Psyduck #81 Reverse Holo
-`psyduck-ex-holon-phantoms-reverse-holo-81` · checked 2026-12-06 · Fanatics
+`psyduck-ex-holon-phantoms-reverse-holo-81` · checked 2026-12-06 · Fanatics, eBay
 
+- **PSA 9**: 1 sale, newest 2025-12-23 at $353
 - **PSA 7**: 1 sale, newest 2026-11-23 at $630
+
+## 2006 Pokémon EX Holon Phantoms Raichu #15 Reverse Holo
+`raichu-ex-holon-phantoms-reverse-holo-15` · checked 2026-12-06 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-03-01 at $599
 
 ## 2006 Pokémon EX Holon Phantoms Raichu #51 Reverse Holo
 `raichu-ex-holon-phantoms-reverse-holo-51` · checked 2026-12-06 · eBay, Fanatics
@@ -16967,7 +16994,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `rayquaza-ex-holon-phantoms-holo-16` · checked 2026-12-06 · Fanatics, Goldin, eBay
 
 - **PSA 10**: 2 sales, newest 2026-10-12 at $34,500
-- **PSA 9**: 3 sales, newest 2026-11-30 at $1,140
+- **PSA 9**: 4 sales, newest 2026-11-30 at $1,140
 - **PSA 8**: 1 sale, newest 2025-12-27 at $305
 - **PSA 7**: 3 sales, newest 2026-12-03 at $495
 
@@ -16989,6 +17016,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Holon Phantoms Regirock #28 Reverse Holo
 `regirock-ex-holon-phantoms-reverse-holo-28` · checked 2026-12-06 · eBay
 
+- **PSA 9**: 1 sale, newest 2026-04-02 at $228
 - **PSA 7**: 1 sale, newest 2026-05-20 at $71
 
 ## 2006 Pokémon EX Holon Phantoms Registeel #29 Reverse Holo
@@ -17024,11 +17052,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Holon Phantoms Vileplume #17 Reverse Holo
 `vileplume-ex-holon-phantoms-reverse-holo-17` · checked 2026-12-06 · eBay
 
-- **PSA 9**: 1 sale, newest 2025-08-29 at $125
+- **PSA 9**: 2 sales, newest 2026-01-02 at $180
 
 ## 2006 Pokémon EX Holon Phantoms Zangoose #34 Reverse Holo
-`zangoose-ex-holon-phantoms-reverse-holo-34` · checked 2026-12-06 · Fanatics
+`zangoose-ex-holon-phantoms-reverse-holo-34` · checked 2026-12-06 · Fanatics, eBay
 
+- **PSA 9**: 1 sale, newest 2026-03-15 at $92
 - **CGC 9.5**: 1 sale, newest 2026-11-30 at $110
 
 ## 2006 Pokémon EX Legend Maker Absol #15 Reverse Holo

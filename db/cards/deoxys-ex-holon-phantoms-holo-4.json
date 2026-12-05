@@ -24,6 +24,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-03-18",
+   "g": "PSA 9",
+   "usd": 250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-02-23",
    "g": "PSA 10",
    "usd": 449.99,
@@ -32,12 +38,12 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "searched": [
-  "eBay",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "note": "High-price notes: PSA 10 $4,200 on 2026-11-23 is more than 2x the next-lower PSA 10 sale ($450), lot page not checked."

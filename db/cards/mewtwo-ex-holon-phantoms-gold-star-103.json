@@ -47,14 +47,22 @@
    "g": "CGC 10",
    "usd": 30600.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "PSA 9",
+   "usd": 8500.0,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-06"
 }

@@ -30,6 +30,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-03-11",
+   "g": "PSA 9",
+   "usd": 299.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-01-14",
    "g": "PSA 8",
    "usd": 100.0,
@@ -56,5 +62,5 @@
   "eBay"
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 10 $14,999 on 2026-10-04 is more than 2x the next-lower PSA 10 sale ($240), lot page not checked."
+ "note": "High-price notes: PSA 10 $14,999 on 2026-10-04 is more than 2x the next-lower PSA 10 sale ($240), lot page not checked.; PSA 9 $300 on 2026-03-11 is more than 2x the next-lower PSA 9 sale ($125), lot page not checked"
 }
