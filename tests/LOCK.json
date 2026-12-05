@@ -16,5 +16,6 @@
  "015_market_top_only_and_newest_first.py": "65dfbae3ac040e6fb2bb91a6e0d8554c81b9f5ad87524f45efeae2c07f312042",
  "016_market_trend_and_ten_multiplier.py": "24d3bb3dad1421a7759e33ac8e0f7a4eaffe9113fced2b634c33558aa66817e1",
  "017_live_tab_never_empty.py": "860c13e506a00c6a98c231dfa5bdcbc8caa8eeb74063ad7ba4ca83739f656ee9",
- "018_holo_pattern_by_set.py": "afa7033d40cade5b7bffccf7f9e6f9778ee75123d2119a2bbd9e74c729f81ee5"
+ "018_holo_pattern_by_set.py": "afa7033d40cade5b7bffccf7f9e6f9778ee75123d2119a2bbd9e74c729f81ee5",
+ "019_card_of_week.py": "27691cfd25edf049160d16dc8c0b89bdb2c0edb010543fa417b8ae93bf92bc49"
 }
