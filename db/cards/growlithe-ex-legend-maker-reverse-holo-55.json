@@ -24,6 +24,12 @@
    "v": "Alt (best offer)"
   },
   {
+   "d": "2026-10-21",
+   "g": "PSA 6",
+   "usd": 301.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-10-18",
    "g": "PSA 7",
    "usd": 325.0,
@@ -90,5 +96,5 @@
   "Heritage"
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 9 $1,350 on 2026-12-04 is more than 2x the next-lower sale ($200), lot page not checked."
+ "note": "High-price notes: PSA 9 $1,350 on 2026-12-04 is more than 2x the next-lower sale ($200), lot page not checked.  PSA 6 $301 on 2026-10-21 is more than 2x the next-lower sale ($64), lot page not checked."
 }

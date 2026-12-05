@@ -37,6 +37,12 @@
    "v": "Heritage (auction)"
   },
   {
+   "d": "2026-08-26",
+   "g": "CGC 10",
+   "usd": 80.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-05-18",
    "g": "CGC 9.5",
    "usd": 1400.0,
@@ -47,6 +53,12 @@
    "g": "CGC 5",
    "usd": 250.0,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 5",
+   "usd": 335.0,
+   "v": "eBay"
   },
   {
    "d": "2026-03-21",
@@ -85,6 +97,12 @@
    "v": "eBay"
   },
   {
+   "d": "2025-11-15",
+   "g": "PSA 5",
+   "usd": 135.91,
+   "v": "eBay"
+  },
+  {
    "d": "2025-09-10",
    "g": "PSA 8",
    "usd": 600.0,
@@ -114,6 +132,6 @@
   "Heritage",
   "eBay"
  ],
- "note": "High-price notes: PSA 9 $1,450 on 2026-03-10 is more than 2x the next-lower sale ($255), lot page not checked.",
+ "note": "High-price notes: PSA 9 $1,450 on 2026-03-10 is more than 2x the next-lower sale ($255), lot page not checked.  PSA 5 $335 on 2026-04-01 is more than 2x the next-lower sale ($136), lot page not checked.",
  "asOf": "2026-12-06"
 }

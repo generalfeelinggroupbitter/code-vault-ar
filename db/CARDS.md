@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2065 cards, 25713 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2065 cards, 25757 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16685,6 +16685,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `absol-ex-legend-maker-reverse-holo-15` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 8**: 2 sales, newest 2026-02-28 at $100
+- **PSA 5**: 1 sale, newest 2026-04-30 at $65
 - **CGC 9**: 1 sale, newest 2026-03-11 at $105
 - **CGC 8**: 1 sale, newest 2026-08-01 at $150
 
@@ -16718,6 +16719,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-06-04 at $300
 - **PSA 7**: 5 sales, newest 2026-11-05 at $860
 - **PSA 6**: 2 sales, newest 2026-07-30 at $360
+- **PSA 5**: 1 sale, newest 2025-07-20 at $200
 - **CGC 9**: 2 sales, newest 2026-10-28 at $1,375
 - **CGC 6**: 1 sale, newest 2025-10-16 at $240
 
@@ -16726,6 +16728,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 4 sales, newest 2026-05-31 at $425
 - **PSA 8**: 4 sales, newest 2026-03-29 at $182
+- **PSA 6**: 1 sale, newest 2026-09-19 at $150
 - **CGC 9.5**: 1 sale, newest 2022-10-12 at $275
 - **CGC 9**: 1 sale, newest 2026-11-04 at $450
 
@@ -16771,6 +16774,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 2 sales, newest 2026-05-20 at $100
 - **PSA 7**: 1 sale, newest 2026-10-18 at $80
+- **CGC 9**: 1 sale, newest 2026-10-10 at $60
 - **CGC Pristine 10**: 1 sale, newest 2025-08-27 at $200
 
 ## 2006 Pokémon EX Legend Maker Dunsparce #31 Reverse Holo
@@ -16812,6 +16816,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `furret-ex-legend-maker-reverse-holo-33` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-06-07 at $131
+- **CGC 9**: 1 sale, newest 2026-08-17 at $155
 
 ## 2006 Pokémon EX Legend Maker Gastly #52 Reverse Holo
 `gastly-ex-legend-maker-reverse-holo-52` · checked 2026-12-06 · eBay, Fanatics, Heritage
@@ -16820,7 +16825,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-02-19 at $96
 - **PSA 7**: 3 sales, newest 2026-11-27 at $208
 - **PSA 6**: 1 sale, newest 2026-10-27 at $130
-- **CGC 10**: 1 sale, newest 2026-03-05 at $197
+- **CGC 10**: 2 sales, newest 2026-03-05 at $197
 - **CGC 8.5**: 1 sale, newest 2026-12-04 at $120
 
 ## 2006 Pokémon EX Legend Maker Gengar #5 Holo
@@ -16830,9 +16835,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-10-24 at $4,050
 - **PSA 8**: 5 sales, newest 2026-11-23 at $479
 - **PSA 7**: 6 sales, newest 2026-12-03 at $320
-- **PSA 6**: 1 sale, newest 2025-10-10 at $53
-- **PSA 3**: 1 sale, newest 2026-12-04 at $200
-- **CGC 10**: 2 sales, newest 2026-10-25 at $3,500
+- **PSA 6**: 5 sales, newest 2026-11-04 at $550
+- **PSA 5**: 1 sale, newest 2026-01-04 at $85
+- **PSA 3**: 2 sales, newest 2026-12-04 at $200
+- **CGC 10**: 3 sales, newest 2026-10-25 at $3,500
 - **CGC 8**: 1 sale, newest 2026-06-10 at $229
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $275
 
@@ -16841,6 +16847,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 6 sales, newest 2026-11-06 at $2,700
 - **PSA 7**: 6 sales, newest 2026-11-14 at $1,313
+- **PSA 6**: 2 sales, newest 2026-11-28 at $510
+- **PSA 4**: 1 sale, newest 2026-05-12 at $400
+- **CGC 9**: 1 sale, newest 2024-02-04 at $118
 - **BGS 9.5**: 1 sale, newest 2026-06-07 at $4,349
 - **BGS 9**: 1 sale, newest 2026-10-25 at $4,551
 
@@ -16859,6 +16868,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2025-08-18 at $175
 - **PSA 9**: 1 sale, newest 2026-06-06 at $68
+- **PSA 8**: 1 sale, newest 2026-10-11 at $92
 - **PSA 7**: 1 sale, newest 2026-10-27 at $60
 
 ## 2006 Pokémon EX Legend Maker Golem #6 Reverse Holo
@@ -16884,13 +16894,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-04 at $1,350
 - **PSA 8**: 3 sales, newest 2026-07-23 at $425
 - **PSA 7**: 3 sales, newest 2026-10-18 at $325
-- **PSA 6**: 1 sale, newest 2026-02-14 at $64
+- **PSA 6**: 2 sales, newest 2026-10-21 at $301
 - **CGC 10**: 1 sale, newest 2026-03-19 at $500
 
 ## 2006 Pokémon EX Legend Maker Haunter #35 Reverse Holo
 `haunter-ex-legend-maker-reverse-holo-35` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
 - **PSA 9**: 1 sale, newest 2024-06-03 at $114
+- **PSA 8**: 1 sale, newest 2026-11-22 at $750
 - **PSA 7**: 1 sale, newest 2026-03-18 at $360
 - **CGC 4**: 1 sale, newest 2026-11-03 at $89
 - **CGC 7.5**: 1 sale, newest 2026-12-04 at $222
@@ -16941,6 +16952,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `lapras-ex-legend-maker-holo-8` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-06-04 at $95
+- **PSA 6**: 1 sale, newest 2026-10-17 at $69
 - **CGC 10**: 1 sale, newest 2026-03-07 at $102
 
 ## 2006 Pokémon EX Legend Maker Lapras #8 Reverse Holo
@@ -16987,6 +16999,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `magnemite-ex-legend-maker-reverse-holo-59` · checked 2026-12-06 · eBay, Heritage
 
 - **PSA 10**: 1 sale, newest 2025-09-06 at $200
+- **CGC 10**: 1 sale, newest 2026-10-25 at $2,499
 
 ## 2006 Pokémon EX Legend Maker Mew #10 Holo
 `mew-ex-legend-maker-holo-10` · checked 2026-12-06 · eBay, Fanatics, Heritage
@@ -17018,7 +17031,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-02-25 at $595
 - **PSA 7**: 3 sales, newest 2026-03-21 at $450
 - **PSA 6**: 2 sales, newest 2026-12-04 at $775
-- **PSA 5**: 1 sale, newest 2026-11-11 at $690
+- **PSA 5**: 3 sales, newest 2026-11-11 at $690
+- **CGC 10**: 1 sale, newest 2026-08-26 at $80
 - **CGC 9.5**: 1 sale, newest 2026-05-18 at $1,400
 - **CGC 9**: 1 sale, newest 2025-07-13 at $400
 - **CGC 8.5**: 1 sale, newest 2026-09-30 at $1,219
@@ -17060,6 +17074,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-03-25 at $2,100
 - **PSA 8**: 2 sales, newest 2026-11-17 at $1,500
 - **PSA 7**: 3 sales, newest 2026-10-29 at $900
+- **PSA 6**: 1 sale, newest 2026-10-18 at $390
+- **CGC 10**: 1 sale, newest 2025-03-02 at $325
 - **CGC 9.5**: 1 sale, newest 2022-07-21 at $1,062
 - **CGC 8.5**: 2 sales, newest 2026-05-27 at $2,625
 
@@ -17085,8 +17101,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2025-03-26 at $1,125
 - **PSA 8**: 5 sales, newest 2026-10-26 at $3,450
 - **PSA 7**: 4 sales, newest 2026-10-18 at $2,850
-- **PSA 6**: 2 sales, newest 2026-09-12 at $1,600
-- **PSA 5**: 1 sale, newest 2026-11-03 at $1,500
+- **PSA 6**: 5 sales, newest 2026-11-01 at $2,025
+- **PSA 5**: 2 sales, newest 2026-11-03 at $1,500
 - **PSA 2**: 1 sale, newest 2024-06-19 at $180
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $5,000
 - **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $2,640
@@ -17098,13 +17114,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-04-13 at $2,300
 - **PSA 8**: 1 sale, newest 2025-09-23 at $1,260
 - **PSA 7**: 8 sales, newest 2026-10-20 at $3,050
-- **PSA 6**: 2 sales, newest 2025-12-16 at $875
-- **PSA 5**: 1 sale, newest 2026-11-07 at $1,800
+- **PSA 6**: 5 sales, newest 2026-11-24 at $2,200
+- **PSA 5**: 2 sales, newest 2026-11-07 at $1,800
 - **PSA 4**: 1 sale, newest 2026-02-10 at $651
 - **PSA 3**: 1 sale, newest 2025-08-06 at $400
-- **CGC 10**: 1 sale, newest 2026-01-24 at $2,350
+- **CGC 10**: 3 sales, newest 2026-01-24 at $2,350
 - **CGC 9**: 2 sales, newest 2026-02-08 at $902
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $5,000
+- **CGC 1.5**: 1 sale, newest 2023-12-12 at $198
 
 ## 2006 Pokémon EX Legend Maker Roselia #42 Reverse Holo
 `roselia-ex-legend-maker-reverse-holo-42` · checked 2026-12-06 · eBay, Heritage
@@ -17179,7 +17196,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Legend Maker Victreebel #13 Holo
 `victreebel-ex-legend-maker-holo-13` · checked 2026-12-06 · eBay, Heritage
 
-- **CGC 10**: 1 sale, newest 2026-03-30 at $68
+- **CGC 10**: 4 sales, newest 2026-10-04 at $200
+- **CGC 8**: 1 sale, newest 2026-10-12 at $55
 
 ## 2006 Pokémon EX Legend Maker Victreebel #13 Reverse Holo
 `victreebel-ex-legend-maker-reverse-holo-13` · checked 2026-12-06 · eBay, Heritage
@@ -17197,6 +17215,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2024-04-13 at $155
 - **PSA 7**: 3 sales, newest 2026-10-13 at $338
+- **PSA 6**: 1 sale, newest 2026-09-28 at $100
 - **CGC 10**: 1 sale, newest 2026-05-14 at $228
 
 ## 2006 Pokémon EX Legend Maker Wailord #14 Holo
@@ -17208,6 +17227,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `wailord-ex-legend-maker-reverse-holo-14` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
 - **PSA 9**: 4 sales, newest 2026-10-27 at $1,800
+- **PSA 6**: 1 sale, newest 2026-11-22 at $138
 
 ## 2006 Pokémon EX Legend Maker Walrein ex #89 Holo
 `walrein-ex-ex-legend-maker-holo-89` · checked 2026-12-06 · eBay, Fanatics, Heritage
