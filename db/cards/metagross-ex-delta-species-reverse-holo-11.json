@@ -1,0 +1,42 @@
+{
+ "id": "metagross-ex-delta-species-reverse-holo-11",
+ "name": "2005 Pokémon EX Delta Species Metagross #11 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "METAGROSS",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-08-24",
+   "g": "PSA 10",
+   "usd": 960.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-02-05",
+   "g": "PSA 10",
+   "usd": 250.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "note": "High-price note: PSA 10 $960 on 2025-08-24 is more than 2x the next-lower sale ($250); kept, lot page not checked."
+}

@@ -1,0 +1,35 @@
+{
+ "id": "vaporeon-ex-delta-species-reverse-holo-18",
+ "name": "2005 Pokémon EX Delta Species Vaporeon #18 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "VAPOREON",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-12-31",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

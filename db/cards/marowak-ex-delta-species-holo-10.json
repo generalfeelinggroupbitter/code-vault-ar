@@ -1,0 +1,35 @@
+{
+ "id": "marowak-ex-delta-species-holo-10",
+ "name": "2005 Pokémon EX Delta Species Marowak #10 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MAROWAK",
+  "DELTA SPECIES"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-05-05",
+   "g": "PSA 10",
+   "usd": 89.99,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

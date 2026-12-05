@@ -1,0 +1,42 @@
+{
+ "id": "lopunny-pop-series-9-holo-9",
+ "name": "2009 Pokémon POP Series 9 Lopunny #9 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LOPUNNY",
+  "POP SERIES 9",
+  "9"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-23",
+   "g": "PSA 8",
+   "usd": 399,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-31",
+   "g": "PSA 8",
+   "usd": 79.99,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "note": "High-price note: PSA 8 $399 on 2026-09-23 (eBay fixed price) is more than 2x the next-lower PSA 8 sale ($79.99, 2026-03-31); kept as a real sale, lot page not checked. Signed (Midori Harada) copies left out."
+}

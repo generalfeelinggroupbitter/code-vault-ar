@@ -1,0 +1,41 @@
+{
+ "id": "vaporeon-ex-delta-species-holo-18",
+ "name": "2005 Pokémon EX Delta Species Vaporeon #18 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "VAPOREON",
+  "DELTA SPECIES"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-12-19",
+   "g": "PSA 10",
+   "usd": 910.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-21",
+   "g": "PSA 10",
+   "usd": 996.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}
