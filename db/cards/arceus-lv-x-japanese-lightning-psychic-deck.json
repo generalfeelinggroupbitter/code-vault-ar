@@ -1,0 +1,30 @@
+{
+ "id": "arceus-lv-x-japanese-lightning-psychic-deck",
+ "name": "2009 Pokémon Japanese Lightning Psychic Deck Arceus Lv.X",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ARCEUS",
+  "JAPANESE",
+  "LIGHTNING"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-10-16",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

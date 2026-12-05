@@ -1,0 +1,30 @@
+{
+ "id": "gallade-4-lv-x-japanese-half-deck-holo",
+ "name": "2008 Pokémon Japanese Gallade Half Deck Gallade 4 Lv.X Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GALLADE 4",
+  "JAPANESE",
+  "HALF DECK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-10-16",
+   "g": "PSA 10",
+   "usd": 70.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1475 cards, 22765 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1487 cards, 22777 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13792,6 +13792,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-12-01 at $500
 - **TAG 10**: 1 sale, newest 2026-11-19 at $4,920
 
+## 2006 Pokémon Japanese Black Star Promo Lucario Lv.X #4
+`lucario-lv-x-japanese-black-star-promo-4` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-07-31 at $300
+
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo 1st Edition
 `charizard-japanese-dragon-frontiers-gold-star-1st-edition-052` · checked 2026-12-05 · -
 
@@ -13881,6 +13886,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2025-06-05 at $265
 - **PSA 1**: 3 sales, newest 2026-01-30 at $450
 
+## 2006 Pokémon Japanese Space-Time Creation 1st Edition Torterra Lv.X Promo
+`torterra-lv-x-japanese-space-time-creation-1st-edition-promo` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-08-27 at $175
+
+## 2007 Pokémon Japanese Dawn Dash 1st Edition Glaceon Lv.X Holo
+`glaceon-lv-x-japanese-dawn-dash-1st-edition-holo` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-08-05 at $200
+
+## 2007 Pokémon Japanese Diamond & Pearl 1st Edition Palkia Lv.X Holo Promo
+`palkia-lv-x-japanese-dp-1st-edition-holo-promo` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-09-28 at $94
+
+## 2007 Pokémon Japanese Official Book Promo Garchomp Lv.X #58 Holo
+`garchomp-lv-x-japanese-official-book-promo-58` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-10-20 at $135
+
+## 2007 Pokémon Japanese Official Visual Book Promo Porygon-Z Lv.X
+`porygon-z-lv-x-japanese-official-visual-book-promo` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-07-24 at $112
+
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Flareon #011 Holo 1st Edition
 `flareon-japanese-world-champions-pack-gold-star-1st-edition-011` · checked 2026-12-05 · -
 
@@ -13930,6 +13960,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2022-03-04 at $2,640
 - **CGC 6**: 1 sale, newest 2022-03-05 at $1,320
 - **PSA 2.5**: 1 sale, newest 2026-11-20 at $14,100
+
+## 2008 Pokémon Japanese Bonds to the End of Time Alakazam Lv.X #42 Holo
+`alakazam-lv-x-japanese-bonds-end-of-time-holo-42` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-08-28 at $155
+
+## 2008 Pokémon Japanese Bonds to the End of Time Luxray GL Lv.X #30 Holo
+`luxray-gl-lv-x-japanese-bonds-end-of-time-holo-30` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-08-29 at $245
+
+## 2008 Pokémon Japanese Galactic's Conquest Dialga G Lv.X #66 Holo
+`dialga-g-lv-x-japanese-galactics-conquest-holo-66` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-07-29 at $400
+
+## 2008 Pokémon Japanese Gallade Half Deck Gallade 4 Lv.X Holo
+`gallade-4-lv-x-japanese-half-deck-holo` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-10-16 at $70
+
+## 2009 Pokémon Japanese Lightning Psychic Deck Arceus Lv.X
+`arceus-lv-x-japanese-lightning-psychic-deck` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-10-16 at $120
+
+## 2009 Pokémon Japanese LV.X Collection Pack Regigigas Lv.X #11 Holo
+`regigigas-lv-x-japanese-collection-pack-holo-11` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2023-12-27 at $50
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
 `naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-04 · eBay, Alt

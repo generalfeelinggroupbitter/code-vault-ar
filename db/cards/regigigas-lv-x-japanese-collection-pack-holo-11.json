@@ -1,0 +1,30 @@
+{
+ "id": "regigigas-lv-x-japanese-collection-pack-holo-11",
+ "name": "2009 Pokémon Japanese LV.X Collection Pack Regigigas Lv.X #11 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "REGIGIGAS",
+  "JAPANESE",
+  "COLLECTION PACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2023-12-27",
+   "g": "PSA 10",
+   "usd": 50.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

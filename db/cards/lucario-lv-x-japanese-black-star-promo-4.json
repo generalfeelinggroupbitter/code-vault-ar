@@ -1,0 +1,31 @@
+{
+ "id": "lucario-lv-x-japanese-black-star-promo-4",
+ "name": "2006 Pokémon Japanese Black Star Promo Lucario Lv.X #4",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LUCARIO",
+  "JAPANESE",
+  "LV.X"
+ ],
+ "not": [
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-07-31",
+   "g": "PSA 10",
+   "usd": 300.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

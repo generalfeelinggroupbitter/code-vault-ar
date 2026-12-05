@@ -1,0 +1,30 @@
+{
+ "id": "luxray-gl-lv-x-japanese-bonds-end-of-time-holo-30",
+ "name": "2008 Pokémon Japanese Bonds to the End of Time Luxray GL Lv.X #30 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LUXRAY GL",
+  "JAPANESE",
+  "BONDS"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-08-29",
+   "g": "PSA 10",
+   "usd": 245.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

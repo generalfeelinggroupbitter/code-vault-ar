@@ -1,0 +1,30 @@
+{
+ "id": "porygon-z-lv-x-japanese-official-visual-book-promo",
+ "name": "2007 Pokémon Japanese Official Visual Book Promo Porygon-Z Lv.X",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PORYGON-Z",
+  "JAPANESE",
+  "VISUAL BOOK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-07-24",
+   "g": "PSA 10",
+   "usd": 112.5,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

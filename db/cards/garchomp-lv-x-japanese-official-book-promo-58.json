@@ -1,0 +1,30 @@
+{
+ "id": "garchomp-lv-x-japanese-official-book-promo-58",
+ "name": "2007 Pokémon Japanese Official Book Promo Garchomp Lv.X #58 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GARCHOMP",
+  "JAPANESE",
+  "OFFICIAL"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-10-20",
+   "g": "PSA 10",
+   "usd": 134.99,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

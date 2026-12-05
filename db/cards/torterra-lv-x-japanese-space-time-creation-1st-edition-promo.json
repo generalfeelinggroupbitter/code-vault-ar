@@ -1,0 +1,30 @@
+{
+ "id": "torterra-lv-x-japanese-space-time-creation-1st-edition-promo",
+ "name": "2006 Pokémon Japanese Space-Time Creation 1st Edition Torterra Lv.X Promo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "TORTERRA",
+  "JAPANESE",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-08-27",
+   "g": "PSA 10",
+   "usd": 175.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

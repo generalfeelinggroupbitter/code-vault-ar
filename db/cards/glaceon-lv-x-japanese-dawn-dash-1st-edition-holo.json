@@ -1,0 +1,31 @@
+{
+ "id": "glaceon-lv-x-japanese-dawn-dash-1st-edition-holo",
+ "name": "2007 Pokémon Japanese Dawn Dash 1st Edition Glaceon Lv.X Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GLACEON",
+  "JAPANESE",
+  "1ST EDITION",
+  "DAWN DASH"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-08-05",
+   "g": "PSA 10",
+   "usd": 199.99,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

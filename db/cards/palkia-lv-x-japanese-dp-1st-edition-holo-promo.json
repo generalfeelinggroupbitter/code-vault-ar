@@ -1,0 +1,30 @@
+{
+ "id": "palkia-lv-x-japanese-dp-1st-edition-holo-promo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl 1st Edition Palkia Lv.X Holo Promo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PALKIA",
+  "JAPANESE",
+  "1ST EDITION"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-09-28",
+   "g": "PSA 10",
+   "usd": 93.75,
+   "v": "eBay (buy now)"
+  }
+ ]
+}
