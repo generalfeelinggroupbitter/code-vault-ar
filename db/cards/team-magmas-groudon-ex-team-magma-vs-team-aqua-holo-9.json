@@ -17,6 +17,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-02",
+   "g": "CGC 9",
+   "usd": 325,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-05-13",
    "g": "PSA 9",
    "usd": 591,
@@ -45,6 +51,12 @@
    "g": "PSA 9",
    "usd": 400,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-05-24",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -55,6 +67,9 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1750 cards, 24271 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1753 cards, 24301 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14357,21 +14357,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-06-20 at $4,000
 - **PSA 9**: 4 sales, newest 2025-10-11 at $416
+- **CGC 9.5**: 2 sales, newest 2022-11-23 at $336
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Blaziken ex #89 Holo
 `blaziken-ex-ex-team-magma-vs-team-aqua-holo-89` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 2 sales, newest 2026-02-20 at $1,000
+- **PSA 9**: 3 sales, newest 2026-02-20 at $1,000
+- **PSA 8**: 1 sale, newest 2023-05-24 at $91
+- **CGC 9.5**: 1 sale, newest 2022-07-21 at $690
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Cradily ex #90 Holo
 `cradily-ex-ex-team-magma-vs-team-aqua-holo-90` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 2 sales, newest 2025-09-07 at $170
+- **CGC 9.5**: 1 sale, newest 2022-10-12 at $228
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Cubone #40 Reverse Holo
 `cubone-ex-team-magma-vs-team-aqua-reverse-holo-40` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 1 sale, newest 2026-02-19 at $81
+
+## 2004 Pokémon EX Team Magma vs Team Aqua Entei ex #91 Holo
+`entei-ex-ex-team-magma-vs-team-aqua-holo-91` · checked 2026-12-05 · eBay
+
+- **PSA 10**: 1 sale, newest 2022-12-02 at $1,440
+- **CGC 9**: 2 sales, newest 2026-05-06 at $325
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Jigglypuff #41 Reverse Holo
 `jigglypuff-ex-team-magma-vs-team-aqua-reverse-holo-41` · checked 2026-12-05 · eBay
@@ -14381,24 +14391,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon EX Team Magma vs Team Aqua Jirachi #97 Holo
 `jirachi-ex-team-magma-vs-team-aqua-holo-97` · checked 2026-12-05 · eBay
 
-- **PSA 10**: 1 sale, newest 2026-09-17 at $10,525
-- **PSA 9**: 1 sale, newest 2025-12-22 at $230
+- **PSA 10**: 2 sales, newest 2026-09-17 at $10,525
+- **PSA 9**: 3 sales, newest 2026-11-30 at $750
+- **CGC Pristine 10**: 1 sale, newest 2022-11-10 at $384
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Raikou ex #92 Holo
 `raikou-ex-ex-team-magma-vs-team-aqua-holo-92` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 3 sales, newest 2026-08-31 at $1,200
+- **CGC 8.5**: 1 sale, newest 2026-05-13 at $325
+- **CGC Pristine 10**: 1 sale, newest 2022-11-10 at $960
+
+## 2004 Pokémon EX Team Magma vs Team Aqua Sceptile ex #93 Holo
+`sceptile-ex-ex-team-magma-vs-team-aqua-holo-93` · checked 2026-12-05 · eBay
+
+- **CGC 9.5**: 1 sale, newest 2022-07-21 at $600
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Suicune ex #94 Holo
 `suicune-ex-ex-team-magma-vs-team-aqua-holo-94` · checked 2026-12-05 · eBay
 
 - **PSA 10**: 1 sale, newest 2025-10-04 at $1,200
+- **PSA 9**: 1 sale, newest 2026-07-08 at $1,625
+- **CGC 9.5**: 1 sale, newest 2022-10-12 at $900
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Swampert ex #95 Holo
 `swampert-ex-ex-team-magma-vs-team-aqua-holo-95` · checked 2026-12-05 · eBay
 
 - **PSA 10**: 1 sale, newest 2026-03-08 at $4,000
-- **PSA 9**: 2 sales, newest 2026-04-06 at $710
+- **PSA 9**: 3 sales, newest 2026-06-10 at $575
+- **CGC 9**: 1 sale, newest 2022-07-21 at $216
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Aqua's Cacturne #1 Holo
 `team-aquas-cacturne-ex-team-magma-vs-team-aqua-holo-1` · checked 2026-12-05 · eBay
@@ -14414,6 +14435,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `team-aquas-kyogre-ex-team-magma-vs-team-aqua-holo-3` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 2 sales, newest 2025-11-30 at $200
+- **CGC 9**: 1 sale, newest 2023-01-18 at $104
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Aqua's Kyogre #3 Reverse Holo
 `team-aquas-kyogre-ex-team-magma-vs-team-aqua-reverse-holo-3` · checked 2026-12-05 · eBay
@@ -14431,15 +14453,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2026-01-27 at $55
 
+## 2004 Pokémon EX Team Magma vs Team Aqua Team Aqua's Sharpedo #5 Holo
+`team-aquas-sharpedo-ex-team-magma-vs-team-aqua-holo-5` · checked 2026-12-05 · eBay
+
+- **CGC Pristine 10**: 1 sale, newest 2022-11-10 at $264
+
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Aqua's Walrein #6 Holo
 `team-aquas-walrein-ex-team-magma-vs-team-aqua-holo-6` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 2 sales, newest 2026-10-09 at $191
+- **CGC 9.5**: 1 sale, newest 2023-01-18 at $109
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Aggron #7 Holo
 `team-magmas-aggron-ex-team-magma-vs-team-aqua-holo-7` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 1 sale, newest 2026-02-20 at $65
+- **CGC 9**: 1 sale, newest 2026-11-30 at $106
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Claydol #33 Reverse Holo
 `team-magmas-claydol-ex-team-magma-vs-team-aqua-reverse-holo-33` · checked 2026-12-05 · eBay
@@ -14457,6 +14486,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2025-12-23 at $2,500
 - **PSA 9**: 4 sales, newest 2026-05-13 at $591
+- **PSA 8**: 1 sale, newest 2023-05-24 at $50
+- **CGC 9**: 1 sale, newest 2026-12-02 at $325
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Groudon #9 Reverse Holo
 `team-magmas-groudon-ex-team-magma-vs-team-aqua-reverse-holo-9` · checked 2026-12-05 · eBay
@@ -14472,16 +14503,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-08-11 at $162
 - **PSA 6**: 2 sales, newest 2026-10-27 at $300
 - **PSA 1**: 1 sale, newest 2026-11-26 at $340
+- **CGC 9.5**: 1 sale, newest 2023-01-18 at $169
+- **CGC Pristine 10**: 1 sale, newest 2023-09-23 at $600
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Houndoom #10 Reverse Holo
 `team-magmas-houndoom-ex-team-magma-vs-team-aqua-reverse-holo-10` · checked 2026-12-05 · eBay
 
 - **PSA 9**: 1 sale, newest 2026-04-20 at $226
 - **PSA 7**: 1 sale, newest 2025-05-26 at $60
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $96
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Rhydon #11 Holo
 `team-magmas-rhydon-ex-team-magma-vs-team-aqua-holo-11` · checked 2026-12-05 · eBay
 
+- **PSA 10**: 1 sale, newest 2026-11-30 at $2,220
 - **PSA 9**: 2 sales, newest 2026-10-01 at $191
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Torkoal #12 Holo

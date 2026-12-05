@@ -27,6 +27,12 @@
    "g": "PSA 9",
    "usd": 149,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-01-18",
+   "g": "CGC 9",
+   "usd": 104,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -37,6 +43,9 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ]
 }

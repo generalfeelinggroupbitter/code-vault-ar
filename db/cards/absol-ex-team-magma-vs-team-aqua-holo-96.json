@@ -45,6 +45,18 @@
    "g": "PSA 9",
    "usd": 255,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-11-23",
+   "g": "CGC 9.5",
+   "usd": 336,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-10-19",
+   "g": "CGC 9.5",
+   "usd": 264,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -55,6 +67,9 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ]
 }

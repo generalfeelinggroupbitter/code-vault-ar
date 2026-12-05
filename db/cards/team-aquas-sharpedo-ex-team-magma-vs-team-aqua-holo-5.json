@@ -1,0 +1,39 @@
+{
+ "id": "team-aquas-sharpedo-ex-team-magma-vs-team-aqua-holo-5",
+ "name": "2004 Pokémon EX Team Magma vs Team Aqua Team Aqua's Sharpedo #5 Holo",
+ "game": "pokemon",
+ "match": [
+  "SHARPEDO",
+  "MAGMA",
+  "AQUA"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "ITALIAN",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2022-11-10",
+   "g": "CGC Pristine 10",
+   "usd": 264,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Heritage"
+ ]
+}

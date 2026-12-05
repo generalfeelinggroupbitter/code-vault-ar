@@ -23,6 +23,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-05-13",
+   "g": "CGC 8.5",
+   "usd": 325,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2025-11-09",
    "g": "PSA 9",
    "usd": 600,
@@ -33,6 +39,12 @@
    "g": "PSA 9",
    "usd": 357.5,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "CGC Pristine 10",
+   "usd": 960,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -43,6 +55,9 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ]
 }
