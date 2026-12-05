@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1631 cards, 23576 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1631 cards, 23580 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13879,6 +13879,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Mudkip #107 Holo
 `mudkip-team-rocket-returns-gold-star-107` · checked 2026-12-03 · eBay (3-year)
 
+- **PSA 10**: 2 sales, newest 2026-11-30 at $436,488
 - **PSA 9**: 1 sale, newest 2025-12-13 at $10,938
 - **PSA 3**: 1 sale, newest 2024-06-19 at $375
 
@@ -13886,6 +13887,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `treecko-team-rocket-returns-gold-star-109` · checked 2026-12-03 · eBay (3-year)
 
 - **PSA 9**: 1 sale, newest 2025-05-30 at $4,905
+- **PSA 8**: 1 sale, newest 2026-12-03 at $8,400
 - **PSA 5**: 1 sale, newest 2026-11-30 at $4,560
 - **PSA 4**: 1 sale, newest 2026-12-03 at $4,300
 
@@ -13979,6 +13981,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 5 sales, newest 2026-11-28 at $3,200
 - **PSA 1**: 5 sales, newest 2026-11-22 at $4,150
 - **CGC 3**: 1 sale, newest 2022-09-14 at $480
+- **CGC 5.5**: 1 sale, newest 2026-12-03 at $5,100
 - **CGC Pristine 10**: 1 sale, newest 2024-12-07 at $21,875
 - **PSA 8.5**: 1 sale, newest 2026-11-23 at $23,322
 
