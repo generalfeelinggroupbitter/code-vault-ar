@@ -402,7 +402,9 @@
    "set": "EX Dragon",
    "year": 2003,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 18
   },
   {
    "set": "EX Team Rocket Returns",
