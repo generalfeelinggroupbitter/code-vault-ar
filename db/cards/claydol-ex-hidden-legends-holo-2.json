@@ -40,7 +40,7 @@
  "sources": [
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
@@ -49,5 +49,31 @@
   "Goldin",
   "Heritage",
   "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   25
+  ],
+  [
+   "PSA 9",
+   89
+  ],
+  [
+   "PSA 8",
+   48
+  ],
+  [
+   "PSA 7",
+   30
+  ],
+  [
+   "PSA 6",
+   10
+  ],
+  [
+   "PSA 5",
+   3
+  ]
  ]
 }
