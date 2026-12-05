@@ -1,0 +1,35 @@
+{
+ "id": "mysterious-fossil-ex-holon-phantoms-reverse-holo-92",
+ "name": "2006 Pokémon EX Holon Phantoms Mysterious Fossil #92 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MYSTERIOUS FOSSIL",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-12",
+   "g": "PSA 10",
+   "usd": 399.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

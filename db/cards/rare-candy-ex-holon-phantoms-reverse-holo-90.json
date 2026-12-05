@@ -1,0 +1,35 @@
+{
+ "id": "rare-candy-ex-holon-phantoms-reverse-holo-90",
+ "name": "2006 Pokémon EX Holon Phantoms Rare Candy #90 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RARE CANDY",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-08",
+   "g": "PSA 10",
+   "usd": 839.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

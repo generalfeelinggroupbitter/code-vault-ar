@@ -1,0 +1,41 @@
+{
+ "id": "mew-ex-ex-holon-phantoms-holo-100",
+ "name": "2006 Pokémon EX Holon Phantoms Mew ex #100 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MEW EX",
+  "HOLON PHANTOMS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-07-28",
+   "g": "PSA 9",
+   "usd": 800.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-10-31",
+   "g": "PSA 10",
+   "usd": 1700.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

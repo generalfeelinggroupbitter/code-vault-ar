@@ -1,0 +1,41 @@
+{
+ "id": "mightyena-ex-ex-holon-phantoms-holo-101",
+ "name": "2006 Pokémon EX Holon Phantoms Mightyena ex #101 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MIGHTYENA EX",
+  "HOLON PHANTOMS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-22",
+   "g": "PSA 10",
+   "usd": 4700.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-07",
+   "g": "PSA 9",
+   "usd": 215.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

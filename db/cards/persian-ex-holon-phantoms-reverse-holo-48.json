@@ -1,0 +1,35 @@
+{
+ "id": "persian-ex-holon-phantoms-reverse-holo-48",
+ "name": "2006 Pokémon EX Holon Phantoms Persian #48 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PERSIAN",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 8000.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

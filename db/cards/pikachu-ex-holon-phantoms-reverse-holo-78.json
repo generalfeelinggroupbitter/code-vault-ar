@@ -1,0 +1,35 @@
+{
+ "id": "pikachu-ex-holon-phantoms-reverse-holo-78",
+ "name": "2006 Pokémon EX Holon Phantoms Pikachu #78 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PIKACHU",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-02-02",
+   "g": "PSA 10",
+   "usd": 320.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

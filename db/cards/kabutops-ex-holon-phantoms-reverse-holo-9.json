@@ -1,0 +1,35 @@
+{
+ "id": "kabutops-ex-holon-phantoms-reverse-holo-9",
+ "name": "2006 Pokémon EX Holon Phantoms Kabutops #9 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KABUTOPS",
+  "HOLON PHANTOMS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-01-30",
+   "g": "PSA 10",
+   "usd": 350.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}
