@@ -31,5 +31,19 @@
   "eBay"
  ],
  "asOf": "2026-12-05",
- "why": "auction"
+ "why": "auction",
+ "story": [
+  [
+   "Origin",
+   "Bulbapedia lists this as a Rare Holo in EX Team Rocket Returns (5/109), with a Japanese twin as わるいヘルガー, 'Bad Houndoom', at 021/084. Art is by Mitsuhiro Arita, the artist behind the very first Charizard."
+  ],
+  [
+   "Set",
+   "EX Team Rocket Returns was released 8 November 2004 in English, a few weeks after the Japanese version, Rocket Gang Strikes Back (15 October 2004). Its story is the return of Team Rocket from the Gold, Silver and Crystal games."
+  ],
+  [
+   "Collector note",
+   "'Dark' Pokémon are ones corrupted by Team Rocket, and they appear in only two sets, the 2000 Team Rocket and this 2004 return (Pokemon.com). Its Shakedown attack makes you pick a card from the opponent's hand, unseen, and discard it."
+  ]
+ ]
 }

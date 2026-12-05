@@ -38,5 +38,19 @@
   "eBay"
  ],
  "asOf": "2026-12-05",
- "why": "auction"
+ "why": "auction",
+ "story": [
+  [
+   "Origin",
+   "Rare Holo ex, 97/109 in EX Team Rocket Returns, illustrated by Ryo Ueda. In Japan it is R団のエンテイ ex, 'R Gang's Entei ex', card 068/084 in Rocket Gang Strikes Back (Bulbapedia)."
+  ],
+  [
+   "Set",
+   "Eleven 'Rocket's' ex cards sit in this set, marked by spikes on the art border and a Team Rocket logo by the attacks. Pokemon.com lists Rocket's Mewtwo ex and Rocket's Entei ex among them."
+  ],
+  [
+   "Collector quirk",
+   "Bulbapedia notes it is printed as a Darkness card, though under normal TCG type rules a Fire legend like Entei would be Fire. Its Dark Condition body removes its Weakness while a Darkness Energy is attached."
+  ]
+ ]
 }
