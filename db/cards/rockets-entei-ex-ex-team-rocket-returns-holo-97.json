@@ -2,6 +2,12 @@
  "id": "rockets-entei-ex-ex-team-rocket-returns-holo-97",
  "sales": [
   {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 2130.0,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2025-06-17",
    "g": "PSA 8",
    "usd": 499.99,
@@ -28,6 +34,7 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "asOf": "2026-12-05",

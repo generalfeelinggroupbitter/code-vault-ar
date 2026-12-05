@@ -19,7 +19,7 @@
    "d": "2026-12-03",
    "g": "PSA 4",
    "usd": 4300,
-   "v": "Fanatics"
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2026-12-03",
@@ -31,7 +31,37 @@
    "d": "2026-11-30",
    "g": "PSA 5",
    "usd": 4560,
-   "v": "Fanatics"
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 15600,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 6",
+   "usd": 5280,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 16000,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 174000,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 7",
+   "usd": 6600,
+   "v": "Fanatics (auction)"
   },
   {
    "d": "2025-05-30",
@@ -50,14 +80,14 @@
  "sources": [
   "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-05",
  "why": "grail",
  "lang": "en",
  "searched": [
-  "eBay",
+  "Alt",
   "Fanatics",
   "Heritage",
-  "Alt"
+  "eBay"
  ],
- "note": " High-price sale kept (owner rule 5 Dec 2026): PSA 10 $4,250 (Heritage, 2024-08-17). Lot confirmed on Heritage archive (date, grade) on 2026-12-05, but the archive now shows 'Sign in to view price', so the price is as read by an earlier shift and not re-verified."
+ "note": "PSA 10 $174,000 on 2026-11-20 (Fanatics Premier Auction, with premium) is more than 2x the next PSA 10 sale ($4,250 Heritage 2024); PSA 9 $15,600 and $16,000 on 2026-11-30 are more than 3x the earlier PSA 9 $4,905. Lot pages not checked."
 }
