@@ -498,7 +498,9 @@
    "set": "EX Crystal Guardians",
    "year": 2006,
    "note": "Gold Stars",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 74
   },
   {
    "set": "EX Power Keepers",
