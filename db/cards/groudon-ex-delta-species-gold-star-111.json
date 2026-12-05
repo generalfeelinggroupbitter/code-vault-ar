@@ -113,5 +113,47 @@
   "eBay"
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 9 $1,966 on 2025-06-02 is more than 2x the next-lower PSA 9 sale ($960), lot page not checked; PSA 9 $7,500 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($2,750), lot page not checked."
+ "note": "High-price notes: PSA 9 $1,966 on 2025-06-02 is more than 2x the next-lower PSA 9 sale ($960), lot page not checked; PSA 9 $7,500 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($2,750), lot page not checked.",
+ "pop": [
+  [
+   "PSA 10",
+   74
+  ],
+  [
+   "PSA 9",
+   277
+  ],
+  [
+   "PSA 8",
+   281
+  ],
+  [
+   "PSA 7",
+   252
+  ],
+  [
+   "PSA 6",
+   244
+  ],
+  [
+   "PSA 5",
+   206
+  ],
+  [
+   "PSA 4",
+   184
+  ],
+  [
+   "PSA 3",
+   125
+  ],
+  [
+   "PSA 2",
+   103
+  ],
+  [
+   "PSA 1",
+   176
+  ]
+ ]
 }

@@ -107,5 +107,47 @@
  ],
  "asOf": "2026-12-06",
  "note": "PSA 10 $3,240 on 2022-12-02 is more than 2x the next-lower sale (PSA 9 $960 / PSA 8 $1,375 are other grades), lot page not checked. PSA 9 $8,400 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($960), lot page not checked; PSA 10 $81,000 on 2026-11-20 is more than 2x the next-lower PSA 10 sale ($3,240), lot page not checked.",
- "certs": {}
+ "certs": {},
+ "pop": [
+  [
+   "PSA 10",
+   66
+  ],
+  [
+   "PSA 9",
+   292
+  ],
+  [
+   "PSA 8",
+   281
+  ],
+  [
+   "PSA 7",
+   228
+  ],
+  [
+   "PSA 6",
+   237
+  ],
+  [
+   "PSA 5",
+   247
+  ],
+  [
+   "PSA 4",
+   174
+  ],
+  [
+   "PSA 3",
+   119
+  ],
+  [
+   "PSA 2",
+   93
+  ],
+  [
+   "PSA 1",
+   162
+  ]
+ ]
 }

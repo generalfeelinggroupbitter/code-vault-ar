@@ -57,5 +57,47 @@
   "eBay"
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 10 $5,160 on 2026-11-23 is more than 2x the next-lower PSA 10 sale ($2,000), lot page not checked."
+ "note": "High-price notes: PSA 10 $5,160 on 2026-11-23 is more than 2x the next-lower PSA 10 sale ($2,000), lot page not checked.",
+ "pop": [
+  [
+   "PSA 10",
+   103
+  ],
+  [
+   "PSA 9",
+   213
+  ],
+  [
+   "PSA 8",
+   187
+  ],
+  [
+   "PSA 7",
+   121
+  ],
+  [
+   "PSA 6",
+   77
+  ],
+  [
+   "PSA 5",
+   49
+  ],
+  [
+   "PSA 4",
+   22
+  ],
+  [
+   "PSA 3",
+   8
+  ],
+  [
+   "PSA 2",
+   6
+  ],
+  [
+   "PSA 1",
+   41
+  ]
+ ]
 }

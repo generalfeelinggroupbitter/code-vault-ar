@@ -118,5 +118,47 @@
  ],
  "asOf": "2026-12-06",
  "note": "High-price notes: PSA 9 $10,800 on 2026-11-09 is more than 2x the next-lower PSA 9 sale ($900), lot page not checked.",
- "certs": {}
+ "certs": {},
+ "pop": [
+  [
+   "PSA 10",
+   73
+  ],
+  [
+   "PSA 9",
+   286
+  ],
+  [
+   "PSA 8",
+   273
+  ],
+  [
+   "PSA 7",
+   246
+  ],
+  [
+   "PSA 6",
+   224
+  ],
+  [
+   "PSA 5",
+   221
+  ],
+  [
+   "PSA 4",
+   191
+  ],
+  [
+   "PSA 3",
+   138
+  ],
+  [
+   "PSA 2",
+   84
+  ],
+  [
+   "PSA 1",
+   189
+  ]
+ ]
 }

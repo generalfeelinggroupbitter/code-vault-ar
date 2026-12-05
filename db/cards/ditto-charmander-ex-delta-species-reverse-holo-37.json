@@ -56,5 +56,47 @@
  ],
  "asOf": "2026-12-06",
  "certs": {},
- "note": "High-price notes: PSA 8 $550 on 2026-07-21 is more than 2x the next-lower PSA 8 sale ($100), lot page not checked."
+ "note": "High-price notes: PSA 8 $550 on 2026-07-21 is more than 2x the next-lower PSA 8 sale ($100), lot page not checked.",
+ "pop": [
+  [
+   "PSA 10",
+   23
+  ],
+  [
+   "PSA 9",
+   95
+  ],
+  [
+   "PSA 8",
+   126
+  ],
+  [
+   "PSA 7",
+   87
+  ],
+  [
+   "PSA 6",
+   38
+  ],
+  [
+   "PSA 5",
+   21
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   5
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   18
+  ]
+ ]
 }
