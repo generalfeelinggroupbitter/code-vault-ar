@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1432 cards, 22494 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1433 cards, 22499 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -174,7 +174,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1995 Pokémon Japanese Topsun Blue Back Pikachu #25
 `pikachu-japanese-topsun-blue-back-25` · checked 2026-12-05 · -
 
-- **PSA 9**: 1 sale, newest 2025-08-27 at $497
+- **PSA 9**: 3 sales, newest 2026-10-26 at $4,920
 
 ## 1995 Pokémon Japanese Topsun Blue Back Poliwrath #62
 `poliwrath-japanese-topsun-blue-back-62` · checked 2026-12-05 · -
@@ -444,6 +444,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pidgey-japanese-topsun-green-back-16` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-05-12 at $309
+
+## 1995 Pokémon Japanese Topsun Green Back Pikachu #25
+`pikachu-japanese-topsun-green-back-25` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-26 at $8,400
+- **PSA 9**: 1 sale, newest 2026-10-14 at $2,400
 
 ## 1995 Pokémon Japanese Topsun Green Back Pinsir #127
 `pinsir-japanese-topsun-green-back-127` · checked 2026-12-05 · -
