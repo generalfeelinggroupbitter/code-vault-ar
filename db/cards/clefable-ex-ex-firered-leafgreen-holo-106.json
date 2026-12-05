@@ -25,6 +25,12 @@
    "g": "PSA 10",
    "usd": 495,
    "v": "eBay"
+  },
+  {
+   "d": "2024-05-01",
+   "g": "CGC 9.5",
+   "usd": 154,
+   "v": "Heritage"
   }
  ],
  "not": [
@@ -38,10 +44,18 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Alt",
+  "Goldin",
+  "Fanatics"
  ],
  "sources": [
-  "eBay"
+  "eBay",
+  "Heritage",
+  "Alt",
+  "Goldin",
+  "Fanatics"
  ],
  "asOf": "2026-12-05",
  "noSales": []

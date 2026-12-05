@@ -1,0 +1,44 @@
+{
+ "id": "electrode-ex-ex-firered-leafgreen-holo-107",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Electrode ex #107 Holo",
+ "game": "pokemon",
+ "match": [
+  "ELECTRODE",
+  "FIRE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 234,
+   "v": "Fanatics Collect"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": []
+}

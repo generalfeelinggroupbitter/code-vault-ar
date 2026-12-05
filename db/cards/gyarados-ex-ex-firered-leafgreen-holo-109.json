@@ -21,6 +21,18 @@
    "v": "eBay"
   },
   {
+   "d": "2026-05-06",
+   "g": "CGC 9",
+   "usd": 600,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-01-05",
+   "g": "BGS 9",
+   "usd": 355,
+   "v": "Goldin"
+  },
+  {
    "d": "2025-07-19",
    "g": "PSA 10",
    "usd": 2900,
@@ -62,10 +74,18 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Alt",
+  "Fanatics"
  ],
  "sources": [
-  "eBay"
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Alt",
+  "Fanatics"
  ],
  "asOf": "2026-12-05",
  "noSales": [],

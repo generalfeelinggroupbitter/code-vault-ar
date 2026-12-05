@@ -9,6 +9,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-04",
+   "g": "PSA 2",
+   "usd": 230,
+   "v": "Fanatics Collect"
+  },
+  {
    "d": "2026-06-17",
    "g": "PSA 10",
    "usd": 15000,
@@ -50,10 +56,18 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "noSales": [],

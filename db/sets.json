@@ -442,7 +442,9 @@
    "set": "EX FireRed & LeafGreen",
    "year": 2004,
    "note": "Gold Stars incl. Charizard",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 51
   },
   {
    "set": "EX Team Magma vs Team Aqua",
