@@ -18,7 +18,8 @@
  ],
  "certs": {},
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "sales": [
   {
@@ -26,6 +27,12 @@
    "g": "PSA 6",
    "usd": 1770,
    "v": "Fanatics (auction, with buyer's premium)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "PSA 9",
+   "usd": 1769,
+   "v": "Goldin (auction, with buyer's premium)"
   }
  ],
  "asOf": "2026-12-05"
