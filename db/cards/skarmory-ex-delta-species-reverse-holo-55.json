@@ -1,0 +1,35 @@
+{
+ "id": "skarmory-ex-delta-species-reverse-holo-55",
+ "name": "2005 Pokémon EX Delta Species Skarmory #55 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SKARMORY",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-20",
+   "g": "PSA 10",
+   "usd": 1900.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

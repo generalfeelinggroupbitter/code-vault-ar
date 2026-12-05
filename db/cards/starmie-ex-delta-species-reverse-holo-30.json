@@ -1,0 +1,35 @@
+{
+ "id": "starmie-ex-delta-species-reverse-holo-30",
+ "name": "2005 Pokémon EX Delta Species Starmie #30 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "STARMIE",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-04",
+   "g": "PSA 10",
+   "usd": 1425.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

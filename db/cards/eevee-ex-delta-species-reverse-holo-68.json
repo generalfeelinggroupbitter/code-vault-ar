@@ -1,0 +1,35 @@
+{
+ "id": "eevee-ex-delta-species-reverse-holo-68",
+ "name": "2005 Pokémon EX Delta Species Eevee #68 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "EEVEE",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-08",
+   "g": "PSA 10",
+   "usd": 4750.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

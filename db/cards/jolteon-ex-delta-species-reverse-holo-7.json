@@ -1,0 +1,53 @@
+{
+ "id": "jolteon-ex-delta-species-reverse-holo-7",
+ "name": "2005 Pokémon EX Delta Species Jolteon #7 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "JOLTEON",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-04-23",
+   "g": "PSA 10",
+   "usd": 3350.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 10",
+   "usd": 3629.12,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-14",
+   "g": "PSA 9",
+   "usd": 484.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-13",
+   "g": "PSA 9",
+   "usd": 560.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

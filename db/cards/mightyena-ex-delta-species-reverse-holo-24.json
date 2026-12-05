@@ -1,0 +1,41 @@
+{
+ "id": "mightyena-ex-delta-species-reverse-holo-24",
+ "name": "2005 Pokémon EX Delta Species Mightyena #24 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MIGHTYENA",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-06-26",
+   "g": "PSA 10",
+   "usd": 1350.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 10",
+   "usd": 1325.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

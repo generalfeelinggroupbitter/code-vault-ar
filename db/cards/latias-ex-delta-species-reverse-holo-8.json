@@ -1,0 +1,47 @@
+{
+ "id": "latias-ex-delta-species-reverse-holo-8",
+ "name": "2005 Pokémon EX Delta Species Latias #8 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LATIAS",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-07-15",
+   "g": "PSA 10",
+   "usd": 5850.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-07",
+   "g": "PSA 10",
+   "usd": 5699.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-27",
+   "g": "PSA 10",
+   "usd": 5855.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "holon-ruins-ex-delta-species-reverse-holo-96",
+ "name": "2005 Pokémon EX Delta Species Holon Ruins #96 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "HOLON RUINS",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-25",
+   "g": "PSA 10",
+   "usd": 500.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

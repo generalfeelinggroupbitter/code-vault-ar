@@ -1,0 +1,41 @@
+{
+ "id": "espeon-ex-delta-species-holo-4",
+ "name": "2005 Pokémon EX Delta Species Espeon #4 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ESPEON",
+  "DELTA SPECIES"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-07-19",
+   "g": "PSA 10",
+   "usd": 4800.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-30",
+   "g": "PSA 9",
+   "usd": 249.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "holon-s-magnemite-ex-delta-species-reverse-holo-70",
+ "name": "2005 Pokémon EX Delta Species Holon's Magnemite #70 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MAGNEMITE",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-07-17",
+   "g": "PSA 10",
+   "usd": 899.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

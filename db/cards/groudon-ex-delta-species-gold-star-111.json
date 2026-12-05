@@ -1,0 +1,36 @@
+{
+ "id": "groudon-ex-delta-species-gold-star-111",
+ "name": "2005 Pokémon EX Delta Species Groudon #111 Gold Star",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GROUDON",
+  "DELTA SPECIES",
+  "GOLD STAR"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-06-02",
+   "g": "PSA 9",
+   "usd": 1966.24,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}

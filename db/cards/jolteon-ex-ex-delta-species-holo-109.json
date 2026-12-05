@@ -1,0 +1,35 @@
+{
+ "id": "jolteon-ex-ex-delta-species-holo-109",
+ "name": "2005 Pokémon EX Delta Species Jolteon ex #109 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "JOLTEON EX",
+  "DELTA SPECIES"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-11-10",
+   "g": "PSA 7",
+   "usd": 74.0,
+   "v": "eBay"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06"
+}
