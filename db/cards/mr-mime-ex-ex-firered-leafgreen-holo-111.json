@@ -1,0 +1,55 @@
+{
+ "id": "mr-mime-ex-ex-firered-leafgreen-holo-111",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Mr. Mime ex #111 Holo",
+ "game": "pokemon",
+ "match": [
+  "MR. MIME",
+  "FIRE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "PSA 10",
+   "usd": 1200,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-20",
+   "g": "PSA 9",
+   "usd": 199,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-15",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "eBay"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": [],
+ "note": "PSA 10 $1,200 on 2026-03-01 is more than 2x the next-lower sale, lot page not checked. PSA 10 $2,500 on 2026-08-30 is more than 2x the next-lower sale, lot page not checked."
+}

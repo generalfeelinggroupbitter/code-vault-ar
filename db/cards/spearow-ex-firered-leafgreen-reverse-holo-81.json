@@ -1,0 +1,43 @@
+{
+ "id": "spearow-ex-firered-leafgreen-reverse-holo-81",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Spearow #81 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "SPEAROW",
+  "FIRE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 3500,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "eBay"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": [],
+ "note": "PSA 10 $3,500 on 2026-11-19 is more than 2x the next-lower sale, lot page not checked."
+}

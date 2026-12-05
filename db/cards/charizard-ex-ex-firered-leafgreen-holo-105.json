@@ -1,0 +1,36 @@
+{
+ "id": "charizard-ex-ex-firered-leafgreen-holo-105",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Charizard ex #105 Holo",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "FIRE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-09-18",
+   "g": "PSA 9",
+   "usd": 3500,
+   "v": "eBay"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": []
+}

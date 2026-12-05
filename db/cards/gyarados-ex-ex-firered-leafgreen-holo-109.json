@@ -1,0 +1,67 @@
+{
+ "id": "gyarados-ex-ex-firered-leafgreen-holo-109",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Gyarados ex #109 Holo",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS",
+  "FIRE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 16499.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-11",
+   "g": "PSA 10",
+   "usd": 12000,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-19",
+   "g": "PSA 10",
+   "usd": 2900,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-19",
+   "g": "PSA 9",
+   "usd": 555,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-08-08",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-04-01",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "eBay"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": [],
+ "note": "PSA 10 $12,000 on 2026-06-11 is more than 2x the next-lower sale, lot page not checked. PSA 9 $555 on 2025-07-19 is more than 2x the next-lower sale, lot page not checked."
+}

@@ -1,0 +1,43 @@
+{
+ "id": "weepinbell-ex-firered-leafgreen-reverse-holo-51",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Weepinbell #51 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "WEEPINBELL",
+  "FIRE",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-07-26",
+   "g": "PSA 10",
+   "usd": 255,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-26",
+   "g": "PSA 10",
+   "usd": 112.5,
+   "v": "eBay"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": [],
+ "note": "PSA 10 $255 on 2025-07-26 is more than 2x the next-lower sale, lot page not checked."
+}

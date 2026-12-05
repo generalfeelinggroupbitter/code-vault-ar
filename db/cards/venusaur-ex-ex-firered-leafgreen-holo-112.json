@@ -1,0 +1,67 @@
+{
+ "id": "venusaur-ex-ex-firered-leafgreen-holo-112",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Venusaur ex #112 Holo",
+ "game": "pokemon",
+ "match": [
+  "VENUSAUR",
+  "FIRE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 9750,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 10",
+   "usd": 9999.95,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 10",
+   "usd": 8200,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-06",
+   "g": "PSA 10",
+   "usd": 2949.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-24",
+   "g": "PSA 9",
+   "usd": 575,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-05-13",
+   "g": "PSA 9",
+   "usd": 335,
+   "v": "eBay"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": [],
+ "note": "PSA 10 $8,200 on 2026-08-15 is more than 2x the next-lower sale, lot page not checked."
+}

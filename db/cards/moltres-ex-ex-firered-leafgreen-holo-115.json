@@ -1,0 +1,67 @@
+{
+ "id": "moltres-ex-ex-firered-leafgreen-holo-115",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Moltres ex #115 Holo",
+ "game": "pokemon",
+ "match": [
+  "MOLTRES",
+  "FIRE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-05",
+   "g": "PSA 10",
+   "usd": 7777,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "PSA 10",
+   "usd": 8000,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-12-07",
+   "g": "PSA 10",
+   "usd": 1201,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-19",
+   "g": "PSA 9",
+   "usd": 386,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-16",
+   "g": "PSA 10",
+   "usd": 850,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-02",
+   "g": "PSA 9",
+   "usd": 325,
+   "v": "eBay"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": [],
+ "note": "PSA 10 $7,777 on 2026-09-05 is more than 2x the next-lower sale, lot page not checked."
+}

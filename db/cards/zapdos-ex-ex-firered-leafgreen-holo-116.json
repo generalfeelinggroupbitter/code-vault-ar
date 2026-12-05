@@ -1,0 +1,48 @@
+{
+ "id": "zapdos-ex-ex-firered-leafgreen-holo-116",
+ "name": "2004 Pokémon EX FireRed & LeafGreen Zapdos ex #116 Holo",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS",
+  "FIRE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-12-23",
+   "g": "PSA 10",
+   "usd": 1600,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-19",
+   "g": "PSA 10",
+   "usd": 970,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-09",
+   "g": "PSA 9",
+   "usd": 189,
+   "v": "eBay"
+  }
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "noSales": []
+}
