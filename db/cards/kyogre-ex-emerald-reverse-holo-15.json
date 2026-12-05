@@ -21,16 +21,24 @@
    "g": "PSA 9",
    "usd": 315.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-28",
+   "g": "PSA 10",
+   "usd": 262.5,
+   "v": "Heritage Auctions"
   }
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ]
 }
