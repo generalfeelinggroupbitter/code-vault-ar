@@ -249,5 +249,47 @@
   "Heritage"
  ],
  "note": "High-price notes: PSA 10 $5,556 on 2026-02-22 is more than 2x the next-lower sale ($500), lot page not checked. CGC 10 $3,500 on 2026-10-25 is more than 2x the next-lower sale ($1,050), lot page not checked. PSA 9 $4,050 on 2026-10-24 is more than 2x the next-lower sale ($450), lot page not checked. PSA 8 $479 on 2026-11-23 is more than 2x the next-lower sale ($200), lot page not checked.  PSA 6 $230 on 2026-10-08 is more than 2x the next-lower sale ($72), lot page not checked. PSA 6 $550 on 2026-11-04 is more than 2x the next-lower sale ($255), lot page not checked.",
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "pop": [
+  [
+   "PSA 10",
+   76
+  ],
+  [
+   "PSA 9",
+   472
+  ],
+  [
+   "PSA 8",
+   619
+  ],
+  [
+   "PSA 7",
+   460
+  ],
+  [
+   "PSA 6",
+   387
+  ],
+  [
+   "PSA 5",
+   199
+  ],
+  [
+   "PSA 4",
+   83
+  ],
+  [
+   "PSA 3",
+   65
+  ],
+  [
+   "PSA 2",
+   25
+  ],
+  [
+   "PSA 1",
+   122
+  ]
+ ]
 }

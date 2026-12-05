@@ -164,5 +164,47 @@
   "Alt"
  ],
  "note": "High-price notes: PSA 8 $760 on 2026-11-08 is more than 2x the next-lower sale ($350), lot page not checked. PSA 9 $3,000 on 2026-11-05 is more than 2x the next-lower sale ($600), lot page not checked.",
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "pop": [
+  [
+   "PSA 10",
+   48
+  ],
+  [
+   "PSA 9",
+   307
+  ],
+  [
+   "PSA 8",
+   324
+  ],
+  [
+   "PSA 7",
+   224
+  ],
+  [
+   "PSA 6",
+   135
+  ],
+  [
+   "PSA 5",
+   69
+  ],
+  [
+   "PSA 4",
+   32
+  ],
+  [
+   "PSA 3",
+   19
+  ],
+  [
+   "PSA 2",
+   11
+  ],
+  [
+   "PSA 1",
+   31
+  ]
+ ]
 }

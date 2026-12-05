@@ -91,5 +91,47 @@
   "Heritage"
  ],
  "note": "High-price notes: PSA 10 $17,700 on 2026-10-12 is more than 2x the next-lower sale ($5,900), lot page not checked.",
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "pop": [
+  [
+   "PSA 10",
+   45
+  ],
+  [
+   "PSA 9",
+   167
+  ],
+  [
+   "PSA 8",
+   179
+  ],
+  [
+   "PSA 7",
+   99
+  ],
+  [
+   "PSA 6",
+   65
+  ],
+  [
+   "PSA 5",
+   51
+  ],
+  [
+   "PSA 4",
+   14
+  ],
+  [
+   "PSA 3",
+   8
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   16
+  ]
+ ]
 }

@@ -180,5 +180,47 @@
   "Goldin"
  ],
  "note": "High-price notes: PSA 10 $50,000 on 2026-10-16 is more than 2x the next-lower sale ($16,000), lot page not checked. PSA 8 $3,450 on 2026-10-26 is more than 2x the next-lower sale ($1,030), lot page not checked.  PSA 9 $5,999 on 2026-10-02 is more than 2x the next-lower sale ($1,125), lot page not checked.",
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "pop": [
+  [
+   "PSA 10",
+   93
+  ],
+  [
+   "PSA 9",
+   279
+  ],
+  [
+   "PSA 8",
+   267
+  ],
+  [
+   "PSA 7",
+   238
+  ],
+  [
+   "PSA 6",
+   247
+  ],
+  [
+   "PSA 5",
+   175
+  ],
+  [
+   "PSA 4",
+   168
+  ],
+  [
+   "PSA 3",
+   103
+  ],
+  [
+   "PSA 2",
+   80
+  ],
+  [
+   "PSA 1",
+   128
+  ]
+ ]
 }

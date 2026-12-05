@@ -88,5 +88,43 @@
   "Heritage"
  ],
  "note": "High-price notes: PSA 10 $1,000 on 2025-12-24 is more than 2x the next-lower sale ($225), lot page not checked.  PSA 10 $3,000 on 2026-09-25 is more than 2x the next-lower sale ($1,000), lot page not checked.",
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "pop": [
+  [
+   "PSA 10",
+   36
+  ],
+  [
+   "PSA 9",
+   125
+  ],
+  [
+   "PSA 8",
+   95
+  ],
+  [
+   "PSA 7",
+   50
+  ],
+  [
+   "PSA 6",
+   25
+  ],
+  [
+   "PSA 5",
+   11
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 1",
+   7
+  ]
+ ]
 }
