@@ -1,1 +1,50 @@
-{"id": "meditite-ex-crystal-guardians-reverse-holo-56", "name": "2006 Pokémon EX Crystal Guardians Meditite #56 Reverse Holo", "game": "pokemon", "lang": "en", "nonHolo": false, "match": ["MEDITITE", "CRYSTAL GUARDIANS", "REVERSE"], "not": ["JAPANESE", "1ST EDITION", "STAMPED", "LOT"], "certs": {}, "noSales": [], "sources": ["eBay"], "searched": ["eBay", "Heritage", "Fanatics"], "sales": [{"d": "2026-09-28", "g": "PSA 9", "usd": 122.47, "v": "eBay (fixed price)"}, {"d": "2026-06-24", "g": "CGC 10", "usd": 565.0, "v": "eBay"}, {"d": "2025-07-17", "g": "PSA 10", "usd": 113.5, "v": "eBay (auction)"}], "asOf": "2026-12-06"}
+{
+ "id": "meditite-ex-crystal-guardians-reverse-holo-56",
+ "name": "2006 Pokémon EX Crystal Guardians Meditite #56 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MEDITITE",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay",
+  "Heritage",
+  "Fanatics",
+  "Goldin"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 122.47,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-24",
+   "g": "CGC 10",
+   "usd": 565.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-17",
+   "g": "PSA 10",
+   "usd": 113.5,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

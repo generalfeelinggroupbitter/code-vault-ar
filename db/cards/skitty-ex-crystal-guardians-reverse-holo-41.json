@@ -1,1 +1,45 @@
-{"id": "skitty-ex-crystal-guardians-reverse-holo-41", "name": "2006 Pokémon EX Crystal Guardians Skitty #41 Reverse Holo", "game": "pokemon", "lang": "en", "nonHolo": false, "match": ["SKITTY", "CRYSTAL GUARDIANS", "REVERSE"], "not": ["JAPANESE", "1ST EDITION", "STAMPED", "LOT"], "certs": {}, "noSales": [], "sources": ["Heritage", "eBay"], "searched": ["Heritage", "Fanatics", "eBay"], "sales": [{"d": "2026-10-31", "g": "CGC 8.5", "usd": 132.0, "v": "eBay"}, {"d": "2023-11-30", "g": "PSA 10", "usd": 149.0, "v": "Heritage (auction)"}], "asOf": "2026-12-06"}
+{
+ "id": "skitty-ex-crystal-guardians-reverse-holo-41",
+ "name": "2006 Pokémon EX Crystal Guardians Skitty #41 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SKITTY",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Heritage",
+  "eBay"
+ ],
+ "searched": [
+  "Heritage",
+  "Fanatics",
+  "eBay",
+  "Goldin"
+ ],
+ "sales": [
+  {
+   "d": "2026-10-31",
+   "g": "CGC 8.5",
+   "usd": 132.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "PSA 10",
+   "usd": 149.0,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

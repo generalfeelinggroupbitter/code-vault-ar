@@ -1,1 +1,45 @@
-{"id": "lairon-ex-crystal-guardians-reverse-holo-36", "name": "2006 Pokémon EX Crystal Guardians Lairon #36 Reverse Holo", "game": "pokemon", "lang": "en", "nonHolo": false, "match": ["LAIRON", "CRYSTAL GUARDIANS", "REVERSE"], "not": ["JAPANESE", "1ST EDITION", "STAMPED", "LOT"], "certs": {}, "noSales": [], "sources": ["Fanatics", "eBay"], "searched": ["Fanatics", "Heritage", "eBay"], "sales": [{"d": "2026-11-30", "g": "PSA 9", "usd": 222.0, "v": "Fanatics (auction)"}, {"d": "2026-09-25", "g": "CGC 10", "usd": 125.0, "v": "eBay"}], "asOf": "2026-12-06"}
+{
+ "id": "lairon-ex-crystal-guardians-reverse-holo-36",
+ "name": "2006 Pokémon EX Crystal Guardians Lairon #36 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LAIRON",
+  "CRYSTAL GUARDIANS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Fanatics",
+  "eBay"
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage",
+  "eBay",
+  "Goldin"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 222.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "CGC 10",
+   "usd": 125.0,
+   "v": "eBay"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

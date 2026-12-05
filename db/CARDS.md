@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2202 cards, 26353 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2202 cards, 26355 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16648,9 +16648,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-06-17 at $1,700
 
 ## 2006 Pokémon EX Crystal Guardians Blastoise #14 Reverse Holo
-`blastoise-ex-crystal-guardians-reverse-holo-14` · checked 2026-12-06 · eBay, Fanatics
+`blastoise-ex-crystal-guardians-reverse-holo-14` · checked 2026-12-06 · eBay, Fanatics, Goldin
 
-- **PSA 10**: 4 sales, newest 2026-08-17 at $4,400
+- **PSA 10**: 5 sales, newest 2026-08-17 at $4,400
 - **PSA 8**: 1 sale, newest 2026-06-07 at $305
 - **PSA 7**: 1 sale, newest 2026-01-30 at $150
 - **PSA 6**: 1 sale, newest 2025-11-15 at $66
@@ -16660,9 +16660,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-26 at $400
 
 ## 2006 Pokémon EX Crystal Guardians Blastoise #2 Holo
-`blastoise-ex-crystal-guardians-holo-2` · checked 2026-12-06 · eBay, Alt, Heritage, Fanatics
+`blastoise-ex-crystal-guardians-holo-2` · checked 2026-12-06 · eBay, Alt, Heritage, Fanatics, Goldin
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $15,000
+- **PSA 10**: 3 sales, newest 2026-10-30 at $15,000
 - **PSA 7**: 5 sales, newest 2026-12-04 at $400
 - **PSA 6**: 1 sale, newest 2026-04-16 at $146
 - **CGC 9**: 2 sales, newest 2025-06-28 at $113

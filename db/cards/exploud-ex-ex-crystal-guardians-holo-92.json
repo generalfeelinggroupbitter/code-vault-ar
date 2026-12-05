@@ -1,1 +1,71 @@
-{"id": "exploud-ex-ex-crystal-guardians-holo-92", "name": "2006 Pokémon EX Crystal Guardians Exploud ex #92 Holo", "game": "pokemon", "lang": "en", "nonHolo": false, "match": ["EXPLOUD EX", "CRYSTAL GUARDIANS"], "not": ["JAPANESE", "1ST EDITION", "STAMPED", "LOT", "REVERSE"], "certs": {}, "noSales": [], "sources": ["eBay", "Heritage", "Fanatics"], "searched": ["eBay", "Heritage", "Fanatics"], "sales": [{"d": "2026-12-02", "g": "PSA 8", "usd": 144.0, "v": "Heritage (auction)"}, {"d": "2026-11-23", "g": "PSA 9", "usd": 324.0, "v": "Fanatics (auction)"}, {"d": "2026-09-24", "g": "CGC 10", "usd": 449.0, "v": "eBay"}, {"d": "2026-03-22", "g": "PSA 7", "usd": 112.5, "v": "eBay"}, {"d": "2026-01-09", "g": "PSA 10", "usd": 1250.0, "v": "eBay (fixed price)"}, {"d": "2025-06-17", "g": "PSA 8", "usd": 64.0, "v": "eBay (auction)"}], "asOf": "2026-12-06", "note": "High-price notes: PSA 8 $144 on 2026-12-02 is more than 2x the next-lower PSA 8 sale ($64), lot page not checked"}
+{
+ "id": "exploud-ex-ex-crystal-guardians-holo-92",
+ "name": "2006 Pokémon EX Crystal Guardians Exploud ex #92 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "EXPLOUD EX",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay",
+  "Heritage",
+  "Fanatics"
+ ],
+ "searched": [
+  "eBay",
+  "Heritage",
+  "Fanatics",
+  "Goldin"
+ ],
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 8",
+   "usd": 144.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 324.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "CGC 10",
+   "usd": 449.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 7",
+   "usd": 112.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-09",
+   "g": "PSA 10",
+   "usd": 1250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-17",
+   "g": "PSA 8",
+   "usd": 64.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 8 $144 on 2026-12-02 is more than 2x the next-lower PSA 8 sale ($64), lot page not checked"
+}

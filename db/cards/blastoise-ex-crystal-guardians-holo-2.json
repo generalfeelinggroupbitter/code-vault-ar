@@ -21,13 +21,15 @@
   "eBay",
   "Alt",
   "Heritage",
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "searched": [
   "eBay",
   "Alt",
   "Heritage",
-  "Fanatics"
+  "Fanatics",
+  "Goldin"
  ],
  "sales": [
   {
@@ -107,6 +109,12 @@
    "g": "CGC 9",
    "usd": 149.0,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-07-15",
+   "g": "PSA 10",
+   "usd": 583.0,
+   "v": "Goldin (auction)"
   }
  ],
  "asOf": "2026-12-06",
