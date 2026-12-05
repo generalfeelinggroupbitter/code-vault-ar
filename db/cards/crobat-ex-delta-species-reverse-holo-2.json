@@ -1,0 +1,46 @@
+{
+ "id": "crobat-ex-delta-species-reverse-holo-2",
+ "name": "2005 Pokémon EX Delta Species Crobat #2 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CROBAT",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-03-09",
+   "g": "PSA 8",
+   "usd": 100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "PSA 8",
+   "usd": 94.95,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-02-14",
+   "g": "PSA 8",
+   "usd": 107.5,
+   "v": "eBay (auction)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

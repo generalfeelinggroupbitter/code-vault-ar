@@ -1,0 +1,34 @@
+{
+ "id": "beedrill-ex-delta-species-holo-1",
+ "name": "2005 Pokémon EX Delta Species Beedrill #1 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BEEDRILL",
+  "DELTA SPECIES"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "sales": [
+  {
+   "d": "2026-06-09",
+   "g": "PSA 8",
+   "usd": 90.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

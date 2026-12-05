@@ -1,0 +1,34 @@
+{
+ "id": "dratini-ex-delta-species-reverse-holo-65",
+ "name": "2005 Pokémon EX Delta Species Dratini #65 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DRATINI",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-05-14",
+   "g": "PSA 8",
+   "usd": 140.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}

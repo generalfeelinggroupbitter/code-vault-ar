@@ -1,0 +1,41 @@
+{
+ "id": "rayquaza-ex-delta-species-reverse-holo-13",
+ "name": "2005 Pokémon EX Delta Species Rayquaza #13 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RAYQUAZA",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-06-20",
+   "g": "PSA 8",
+   "usd": 1100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-28",
+   "g": "PSA 8",
+   "usd": 399.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {},
+ "note": "PSA 8 $1,100 on 2026-06-20 is more than 2x the next-lower PSA 8 sale ($399), lot page not checked."
+}

@@ -1,0 +1,34 @@
+{
+ "id": "volbeat-ex-delta-species-reverse-holo-56",
+ "name": "2005 Pokémon EX Delta Species Volbeat #56 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "VOLBEAT",
+  "DELTA SPECIES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "sales": [
+  {
+   "d": "2026-08-31",
+   "g": "PSA 8",
+   "usd": 85.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "certs": {}
+}
