@@ -1,0 +1,36 @@
+{
+ "id": "rotom-pop-series-9-cracked-ice-reverse-holo-5",
+ "name": "2009 Pokémon POP Series 9 Rotom #5 Cracked Ice Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ROTOM",
+  "POP SERIES 9",
+  "CRACKED ICE"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "NON HOLO"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-08-02",
+   "g": "PSA 9",
+   "usd": 93,
+   "v": "eBay (auction)"
+  }
+ ]
+}

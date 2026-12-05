@@ -1,0 +1,41 @@
+{
+ "id": "manaphy-pop-series-9-holo-2",
+ "name": "2009 Pokémon POP Series 9 Manaphy #2 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MANAPHY",
+  "POP SERIES 9",
+  "2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-06-15",
+   "g": "PSA 8",
+   "usd": 99.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-16",
+   "g": "PSA 9",
+   "usd": 54,
+   "v": "eBay (auction)"
+  }
+ ]
+}

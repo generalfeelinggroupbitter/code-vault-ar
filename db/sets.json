@@ -386,7 +386,9 @@
    "set": "POP Series 9",
    "year": 2009,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 3
   },
   {
    "set": "EX Ruby & Sapphire",

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1554 cards, 23250 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1557 cards, 23257 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14425,6 +14425,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raichu-japanese-soulsilver-collection-1st-edition-holo-33` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-04 at $303
+
+## 2009 Pokémon POP Series 9 Manaphy #2 Holo
+`manaphy-pop-series-9-holo-2` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2023-12-16 at $54
+- **PSA 8**: 1 sale, newest 2026-06-15 at $100
+
+## 2009 Pokémon POP Series 9 Raichu #3 Cracked Ice Reverse Holo
+`raichu-pop-series-9-cracked-ice-reverse-holo-3` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2026-08-27 at $63
+- **PSA 6**: 3 sales, newest 2026-11-02 at $65
+
+## 2009 Pokémon POP Series 9 Rotom #5 Cracked Ice Reverse Holo
+`rotom-pop-series-9-cracked-ice-reverse-holo-5` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-08-02 at $93
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
 `naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-04 · eBay, Alt

@@ -1,0 +1,53 @@
+{
+ "id": "raichu-pop-series-9-cracked-ice-reverse-holo-3",
+ "name": "2009 Pokémon POP Series 9 Raichu #3 Cracked Ice Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RAICHU",
+  "POP SERIES 9",
+  "CRACKED ICE"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 6",
+   "usd": 65,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 6",
+   "usd": 79.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-27",
+   "g": "PSA 8",
+   "usd": 63,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-17",
+   "g": "PSA 6",
+   "usd": 124.99,
+   "v": "eBay (auction)"
+  }
+ ]
+}
