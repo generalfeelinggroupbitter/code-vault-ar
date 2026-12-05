@@ -1,0 +1,45 @@
+{
+ "id": "jolteon-pop-series-3-holo-3",
+ "name": "2006 Pokémon POP Series 3 Jolteon #3 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "JOLTEON",
+  "POP",
+  "SERIES 3",
+  "3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 2",
+  "SERIES 4"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 840.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-05-10",
+   "g": "PSA 9",
+   "usd": 55.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}

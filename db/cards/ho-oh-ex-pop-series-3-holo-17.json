@@ -1,0 +1,177 @@
+{
+ "id": "ho-oh-ex-pop-series-3-holo-17",
+ "name": "2006 Pokémon POP Series 3 Ho-Oh ex #17 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "HO-OH",
+  "POP",
+  "SERIES 3",
+  "17"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 2",
+  "SERIES 4"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 7",
+   "usd": 810.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 1",
+   "usd": 126.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 2160.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 1410.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 3720.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 1711.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 3",
+   "usd": 149.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 1",
+   "usd": 155.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 7",
+   "usd": 400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "PSA 5",
+   "usd": 189.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 7",
+   "usd": 384.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 8",
+   "usd": 660.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-06-02",
+   "g": "PSA 7",
+   "usd": 279.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-09",
+   "g": "PSA 9",
+   "usd": 186.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-12-28",
+   "g": "PSA 1",
+   "usd": 149.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-16",
+   "g": "PSA 9",
+   "usd": 76.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-07-29",
+   "g": "PSA 9",
+   "usd": 588.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-04-22",
+   "g": "PSA 9",
+   "usd": 552.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-03-20",
+   "g": "PSA 9",
+   "usd": 58.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-03-20",
+   "g": "PSA 7",
+   "usd": 62.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-01-16",
+   "g": "PSA 10",
+   "usd": 168.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2021-09-28",
+   "g": "PSA 9",
+   "usd": 350.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2021-05-27",
+   "g": "PSA 9",
+   "usd": 329.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2020-12-22",
+   "g": "PSA 6",
+   "usd": 85.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}

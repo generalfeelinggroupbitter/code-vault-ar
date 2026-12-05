@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1524 cards, 23027 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1531 cards, 23095 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13994,6 +13994,62 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `torterra-lv-x-japanese-space-time-creation-1st-edition-promo` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-08-27 at $175
+
+## 2006 Pokémon POP Series 3 Blastoise #1 Holo
+`blastoise-pop-series-3-holo-1` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-02 at $1,200
+- **PSA 8**: 1 sale, newest 2023-12-11 at $54
+- **PSA 7**: 1 sale, newest 2026-01-12 at $925
+- **PSA 6**: 2 sales, newest 2026-11-23 at $1,590
+- **PSA 4**: 1 sale, newest 2026-06-28 at $428
+- **PSA 1**: 2 sales, newest 2026-07-22 at $179
+
+## 2006 Pokémon POP Series 3 Flareon #2 Holo
+`flareon-pop-series-3-holo-2` · checked 2026-12-05 · -
+
+- **PSA 10**: 6 sales, newest 2026-11-16 at $3,480
+- **PSA 9**: 3 sales, newest 2026-11-02 at $1,350
+- **PSA 8**: 2 sales, newest 2026-10-26 at $312
+- **PSA 7**: 1 sale, newest 2026-09-10 at $87
+- **PSA 5**: 1 sale, newest 2026-09-30 at $65
+
+## 2006 Pokémon POP Series 3 Ho-Oh ex #17 Holo
+`ho-oh-ex-pop-series-3-holo-17` · checked 2026-12-05 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-02 at $2,160
+- **PSA 9**: 8 sales, newest 2026-11-02 at $1,410
+- **PSA 8**: 1 sale, newest 2026-06-22 at $660
+- **PSA 7**: 5 sales, newest 2026-12-02 at $810
+- **PSA 6**: 1 sale, newest 2020-12-22 at $85
+- **PSA 5**: 1 sale, newest 2026-09-01 at $189
+- **PSA 3**: 1 sale, newest 2026-09-30 at $150
+- **PSA 1**: 3 sales, newest 2026-11-16 at $126
+
+## 2006 Pokémon POP Series 3 Jolteon #3 Holo
+`jolteon-pop-series-3-holo-3` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-02 at $840
+
+## 2006 Pokémon POP Series 3 Minun #4 Holo
+`minun-pop-series-3-holo-4` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-02-03 at $152
+
+## 2006 Pokémon POP Series 3 Plusle #5 Holo
+`plusle-pop-series-3-holo-5` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-02 at $630
+- **PSA 8**: 1 sale, newest 2026-11-02 at $264
+
+## 2006 Pokémon POP Series 3 Vaporeon #6 Holo
+`vaporeon-pop-series-3-holo-6` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-05-19 at $2,190
+- **PSA 9**: 6 sales, newest 2026-06-06 at $900
+- **PSA 8**: 8 sales, newest 2026-11-09 at $228
+- **PSA 7**: 1 sale, newest 2026-09-28 at $195
+- **PSA 6**: 1 sale, newest 2026-12-03 at $73
 
 ## 2007 Pokémon Japanese Dawn Dash 1st Edition Glaceon Lv.X Holo
 `glaceon-lv-x-japanese-dawn-dash-1st-edition-holo` · checked 2026-12-05 · -
