@@ -47,6 +47,18 @@
    "v": "eBay"
   },
   {
+   "d": "2026-02-08",
+   "g": "PSA 7",
+   "usd": 720.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-12-29",
+   "g": "PSA 7",
+   "usd": 600.0,
+   "v": "eBay"
+  },
+  {
    "d": "2025-11-15",
    "g": "CGC 10",
    "usd": 2825.0,
@@ -63,6 +75,12 @@
    "g": "CGC 9.5",
    "usd": 1199.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-12",
+   "g": "PSA 7",
+   "usd": 244.5,
+   "v": "eBay"
   },
   {
    "d": "2024-03-19",
@@ -90,5 +108,5 @@
   }
  ],
  "asOf": "2026-12-06",
- "note": "PSA 9 $1,690 on 2025-07-16 is more than 2x the next-lower PSA 9 sale ($640), lot page not checked"
+ "note": "PSA 9 $1,690 on 2025-07-16 is more than 2x the next-lower PSA 9 sale ($640), lot page not checked | PSA 7 $600 on 2025-12-29 is more than 2x the next-lower PSA 7 sale ($244), lot page not checked"
 }
