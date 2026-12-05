@@ -1,0 +1,40 @@
+{
+ "id": "electabuzz-japanese-legend-promo-holo-69",
+ "name": "2009 Pokémon Japanese Legend Promo Electabuzz #069/L-P Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ELECTABUZZ",
+  "JAPANESE",
+  "069"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 910.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 206.0,
+   "v": "Alt (auction)"
+  }
+ ]
+}

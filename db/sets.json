@@ -313,8 +313,10 @@
    "set": "Japanese DP/LEGEND/BW/XY era chase cards",
    "year": 2006,
    "note": "Lv.X, LEGEND, full arts, Poncho Pikachu promos",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-05",
+   "cards": 60
   },
   {
    "set": "POP Series 1",

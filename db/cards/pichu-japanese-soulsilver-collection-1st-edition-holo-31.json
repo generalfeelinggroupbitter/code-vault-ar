@@ -1,0 +1,35 @@
+{
+ "id": "pichu-japanese-soulsilver-collection-1st-edition-holo-31",
+ "name": "2009 Pokémon Japanese SoulSilver Collection 1st Edition Pichu #31 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "PICHU",
+  "JAPANESE",
+  "SOULSILVER",
+  "#31"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 421.0,
+   "v": "Alt (auction)"
+  }
+ ]
+}

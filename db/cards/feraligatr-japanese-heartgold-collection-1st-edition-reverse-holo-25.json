@@ -1,0 +1,35 @@
+{
+ "id": "feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25",
+ "name": "2009 Pokémon Japanese HeartGold Collection 1st Edition Feraligatr #25 Reverse Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "FERALIGATR",
+  "JAPANESE",
+  "HEARTGOLD",
+  "025"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 1127.0,
+   "v": "Alt (auction)"
+  }
+ ]
+}

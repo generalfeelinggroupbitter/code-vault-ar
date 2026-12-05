@@ -1,0 +1,35 @@
+{
+ "id": "raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67",
+ "name": "2010 Pokémon Japanese Reviving Legends 1st Edition Raikou & Suicune LEGEND (Top) #67 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "RAIKOU",
+  "SUICUNE",
+  "JAPANESE",
+  "#67"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 580.0,
+   "v": "Alt (auction)"
+  }
+ ]
+}
