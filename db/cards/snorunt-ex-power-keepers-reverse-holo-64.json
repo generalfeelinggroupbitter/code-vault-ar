@@ -1,0 +1,35 @@
+{
+ "id": "snorunt-ex-power-keepers-reverse-holo-64",
+ "name": "2007 Pokémon EX Power Keepers Snorunt #64 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SNORUNT",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "CGC 9",
+   "usd": 60.0,
+   "v": "Fanatics"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

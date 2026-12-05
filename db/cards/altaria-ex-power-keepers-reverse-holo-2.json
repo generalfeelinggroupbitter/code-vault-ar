@@ -1,0 +1,35 @@
+{
+ "id": "altaria-ex-power-keepers-reverse-holo-2",
+ "name": "2007 Pokémon EX Power Keepers Altaria #2 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ALTARIA",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-09",
+   "g": "PSA 6",
+   "usd": 64.99,
+   "v": "eBay"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

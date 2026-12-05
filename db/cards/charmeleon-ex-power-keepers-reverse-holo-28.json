@@ -18,20 +18,29 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "searched": [
   "eBay",
   "Heritage",
-  "Goldin"
+  "Goldin",
+  "Fanatics"
  ],
  "asOf": "2026-12-06",
  "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 5520.0,
+   "v": "Fanatics (auction)"
+  },
   {
    "d": "2025-06-30",
    "g": "PSA 10",
    "usd": 577.77,
    "v": "eBay"
   }
- ]
+ ],
+ "note": "High-price notes: PSA 10 $5,520 on 2026-11-23 is more than 2x the next-lower PSA 10 sale ($578), lot page not checked"
 }
