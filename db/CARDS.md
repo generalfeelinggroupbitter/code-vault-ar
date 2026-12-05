@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1584 cards, 23308 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1586 cards, 23313 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13466,6 +13466,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2023-12-15 at $650
 - **PSA 8**: 1 sale, newest 2025-02-08 at $53
+- **CGC 8.5**: 1 sale, newest 2026-12-02 at $125
 
 ## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Holo
 `delcatty-ex-ruby-sapphire-holo-5` · checked 2026-12-05 · -
@@ -13476,6 +13477,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `delcatty-ex-ruby-sapphire-reverse-holo-5` · checked 2026-12-05 · -
 
 - **CGC 10**: 1 sale, newest 2026-09-17 at $369
+
+## 2003 Pokémon EX Ruby & Sapphire Electabuzz ex #97 Holo
+`electabuzz-ex-ex-ruby-sapphire-holo-97` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-30 at $480
 
 ## 2003 Pokémon EX Ruby & Sapphire Gardevoir #7 Holo
 `gardevoir-ex-ruby-sapphire-holo-7` · checked 2026-12-05 · -
@@ -13502,6 +13508,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `lapras-ex-ex-ruby-sapphire-holo-99` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-02-25 at $510
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $174
 
 ## 2003 Pokémon EX Ruby & Sapphire Lum Berry #84 Reverse Holo
 `lum-berry-ex-ruby-sapphire-reverse-holo-84` · checked 2026-12-05 · -
@@ -13572,6 +13579,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2025-11-20 at $350
 
+## 2003 Pokémon EX Ruby & Sapphire Wailord #14 Reverse Holo
+`wailord-ex-ruby-sapphire-reverse-holo-14` · checked 2026-12-05 · -
+
+- **CGC 8**: 1 sale, newest 2026-11-30 at $65
+
 ## 2003 Pokémon EX Ruby & Sapphire Weezing #24 Reverse Holo
 `weezing-ex-ruby-sapphire-reverse-holo-24` · checked 2026-12-05 · -
 
@@ -13581,6 +13593,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `zigzagoon-ex-ruby-sapphire-reverse-holo-79` · checked 2026-12-05 · -
 
 - **PSA 8**: 1 sale, newest 2026-10-12 at $150
+- **CGC 10**: 1 sale, newest 2026-11-30 at $120
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Holo
 `charizard-skyridge-crystal-holo-146` · checked 2026-12-04 · eBay (3-year), Fanatics, Goldin

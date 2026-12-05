@@ -1,0 +1,33 @@
+{
+ "id": "wailord-ex-ruby-sapphire-reverse-holo-14",
+ "name": "2003 Pokémon EX Ruby & Sapphire Wailord #14 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WAILORD",
+  "RUBY",
+  "SAPPHIRE",
+  "REVERSE"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 8",
+   "usd": 64.8,
+   "v": "Fanatics (auction, incl. premium)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}
