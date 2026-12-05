@@ -1,0 +1,36 @@
+{
+ "id": "snorlax-lv-x-japanese-dominos-pizza-promo-holo-127",
+ "name": "2008 Pokémon Japanese Promo Domino's Pizza Snorlax Lv.X #127 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "SNORLAX",
+  "JAPANESE",
+  "127"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 3995.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 4200.0,
+   "v": "Fanatics (auction, with premium)"
+  }
+ ]
+}

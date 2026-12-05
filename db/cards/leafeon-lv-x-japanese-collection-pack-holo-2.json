@@ -1,0 +1,30 @@
+{
+ "id": "leafeon-lv-x-japanese-collection-pack-holo-2",
+ "name": "2009 Pokémon Japanese Collection Pack Leafeon Lv.X #2 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "LEAFEON",
+  "JAPANESE",
+  "COLLECTION PACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-05-09",
+   "g": "PSA 9",
+   "usd": 85.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

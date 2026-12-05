@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1487 cards, 22777 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1498 cards, 22790 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13901,6 +13901,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2024-09-28 at $94
 
+## 2007 Pokémon Japanese Diamond & Pearl Promo Winter Challenge Infernape Lv.X #71 Holo
+`infernape-lv-x-japanese-winter-challenge-promo-holo-71` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $1,695
+
+## 2007 Pokémon Japanese Moonlit Pursuit 1st Edition Garchomp Lv.X Holo
+`garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $1,500
+
+## 2007 Pokémon Japanese Moonlit Pursuit Garchomp Lv.X Holo
+`garchomp-lv-x-japanese-moonlit-pursuit-holo` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $2,130
+
 ## 2007 Pokémon Japanese Official Book Promo Garchomp Lv.X #58 Holo
 `garchomp-lv-x-japanese-official-book-promo-58` · checked 2026-12-05 · -
 
@@ -13971,6 +13986,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2024-08-29 at $245
 
+## 2008 Pokémon Japanese Cry from the Mysterious Rhyperior Lv.X Holo
+`rhyperior-lv-x-japanese-cry-from-the-mysterious-holo` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $516
+
+## 2008 Pokémon Japanese DP Promo Drapion Lv.X #123 Holo
+`drapion-lv-x-japanese-dp-promo-holo-123` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-10-07 at $90
+
 ## 2008 Pokémon Japanese Galactic's Conquest Dialga G Lv.X #66 Holo
 `dialga-g-lv-x-japanese-galactics-conquest-holo-66` · checked 2026-12-05 · -
 
@@ -13981,6 +14006,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2024-10-16 at $70
 
+## 2008 Pokémon Japanese Promo Domino's Pizza Snorlax Lv.X #127 Holo
+`snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $3,995
+
+## 2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo
+`gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-11-18 at $500
+
+## 2009 Pokémon Japanese Arceus Lv.X Lightning & Psychic Deck 1st Edition Gengar #6 Holo
+`gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $2,370
+
+## 2009 Pokémon Japanese Collection Pack Leafeon Lv.X #2 Holo
+`leafeon-lv-x-japanese-collection-pack-holo-2` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-05-09 at $85
+
+## 2009 Pokémon Japanese Collection Pack Mewtwo Lv.X #6 Holo
+`mewtwo-lv-x-japanese-collection-pack-holo-6` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $1,200
+- **PSA 9**: 1 sale, newest 2025-06-09 at $60
+
 ## 2009 Pokémon Japanese Lightning Psychic Deck Arceus Lv.X
 `arceus-lv-x-japanese-lightning-psychic-deck` · checked 2026-12-05 · -
 
@@ -13990,6 +14041,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `regigigas-lv-x-japanese-collection-pack-holo-11` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2023-12-27 at $50
+
+## 2009 Pokémon Japanese Platinum Collection Pack Dusknoir #7 Holo
+`dusknoir-japanese-collection-pack-holo-7` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $186
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
 `naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-04 · eBay, Alt

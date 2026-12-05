@@ -1,0 +1,30 @@
+{
+ "id": "infernape-lv-x-japanese-winter-challenge-promo-holo-71",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Promo Winter Challenge Infernape Lv.X #71 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "INFERNAPE",
+  "JAPANESE",
+  "71"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 1695.0,
+   "v": "Fanatics (buy now)"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "drapion-lv-x-japanese-dp-promo-holo-123",
+ "name": "2008 Pokémon Japanese DP Promo Drapion Lv.X #123 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "DRAPION",
+  "JAPANESE",
+  "123"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-10-07",
+   "g": "PSA 9",
+   "usd": 89.95,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

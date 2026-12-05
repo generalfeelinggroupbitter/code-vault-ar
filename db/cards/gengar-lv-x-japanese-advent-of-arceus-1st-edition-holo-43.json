@@ -1,0 +1,31 @@
+{
+ "id": "gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43",
+ "name": "2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GENGAR",
+  "JAPANESE",
+  "ARCEUS",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-11-18",
+   "g": "PSA 9",
+   "usd": 500.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}
