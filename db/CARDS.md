@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2065 cards, 25700 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2065 cards, 25713 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16717,6 +16717,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-01-02 at $750
 - **PSA 8**: 1 sale, newest 2025-06-04 at $300
 - **PSA 7**: 5 sales, newest 2026-11-05 at $860
+- **PSA 6**: 2 sales, newest 2026-07-30 at $360
 - **CGC 9**: 2 sales, newest 2026-10-28 at $1,375
 - **CGC 6**: 1 sale, newest 2025-10-16 at $240
 
@@ -16829,6 +16830,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-10-24 at $4,050
 - **PSA 8**: 5 sales, newest 2026-11-23 at $479
 - **PSA 7**: 6 sales, newest 2026-12-03 at $320
+- **PSA 6**: 1 sale, newest 2025-10-10 at $53
 - **PSA 3**: 1 sale, newest 2026-12-04 at $200
 - **CGC 10**: 2 sales, newest 2026-10-25 at $3,500
 - **CGC 8**: 1 sale, newest 2026-06-10 at $229
@@ -16839,6 +16841,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 6 sales, newest 2026-11-06 at $2,700
 - **PSA 7**: 6 sales, newest 2026-11-14 at $1,313
+- **BGS 9.5**: 1 sale, newest 2026-06-07 at $4,349
 - **BGS 9**: 1 sale, newest 2026-10-25 at $4,551
 
 ## 2006 Pokémon EX Legend Maker Geodude #53 Reverse Holo
@@ -16881,6 +16884,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-04 at $1,350
 - **PSA 8**: 3 sales, newest 2026-07-23 at $425
 - **PSA 7**: 3 sales, newest 2026-10-18 at $325
+- **PSA 6**: 1 sale, newest 2026-02-14 at $64
 - **CGC 10**: 1 sale, newest 2026-03-19 at $500
 
 ## 2006 Pokémon EX Legend Maker Haunter #35 Reverse Holo
@@ -17013,7 +17017,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-03-10 at $1,450
 - **PSA 8**: 2 sales, newest 2026-02-25 at $595
 - **PSA 7**: 3 sales, newest 2026-03-21 at $450
-- **PSA 6**: 1 sale, newest 2026-12-04 at $775
+- **PSA 6**: 2 sales, newest 2026-12-04 at $775
 - **PSA 5**: 1 sale, newest 2026-11-11 at $690
 - **CGC 9.5**: 1 sale, newest 2026-05-18 at $1,400
 - **CGC 9**: 1 sale, newest 2025-07-13 at $400
@@ -17041,6 +17045,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 1 sale, newest 2026-03-03 at $200
 - **PSA 7**: 1 sale, newest 2026-11-08 at $372
+- **PSA 6**: 1 sale, newest 2026-03-03 at $115
 
 ## 2006 Pokémon EX Legend Maker Omastar #23 Reverse Holo
 `omastar-ex-legend-maker-reverse-holo-23` · checked 2026-12-06 · eBay, Heritage
@@ -17070,6 +17075,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-05-10 at $4,000
 - **PSA 8**: 5 sales, newest 2026-07-07 at $2,800
 - **PSA 7**: 6 sales, newest 2026-10-13 at $4,190
+- **PSA 6**: 2 sales, newest 2025-09-06 at $1,100
 - **PSA 5**: 1 sale, newest 2026-11-07 at $1,800
 
 ## 2006 Pokémon EX Legend Maker Regirock #91 Gold Star Holo
@@ -17079,6 +17085,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2025-03-26 at $1,125
 - **PSA 8**: 5 sales, newest 2026-10-26 at $3,450
 - **PSA 7**: 4 sales, newest 2026-10-18 at $2,850
+- **PSA 6**: 2 sales, newest 2026-09-12 at $1,600
 - **PSA 5**: 1 sale, newest 2026-11-03 at $1,500
 - **PSA 2**: 1 sale, newest 2024-06-19 at $180
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $5,000
@@ -17091,6 +17098,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-04-13 at $2,300
 - **PSA 8**: 1 sale, newest 2025-09-23 at $1,260
 - **PSA 7**: 8 sales, newest 2026-10-20 at $3,050
+- **PSA 6**: 2 sales, newest 2025-12-16 at $875
 - **PSA 5**: 1 sale, newest 2026-11-07 at $1,800
 - **PSA 4**: 1 sale, newest 2026-02-10 at $651
 - **PSA 3**: 1 sale, newest 2025-08-06 at $400
