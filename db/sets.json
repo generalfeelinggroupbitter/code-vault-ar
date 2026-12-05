@@ -295,8 +295,10 @@
    "set": "Japanese promos: CoroCoro, Vending, Masaki, Topsun",
    "year": 1997,
    "note": "incl. trophy cards, Tropical Mega Battle",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-05",
+   "cards": 250
   },
   {
    "set": "Japanese ADV/PCG era Gold Stars and holos",
