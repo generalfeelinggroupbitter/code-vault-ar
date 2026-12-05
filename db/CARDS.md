@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2112 cards, 25910 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2112 cards, 25912 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16875,12 +16875,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-06-08 at $360
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #104 Gold Star
-`pikachu-ex-holon-phantoms-gold-star-104` · checked 2026-12-06 · eBay, Fanatics
+`pikachu-ex-holon-phantoms-gold-star-104` · checked 2026-12-06 · eBay, Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2024-07-05 at $6,500
 - **PSA 9**: 2 sales, newest 2026-11-23 at $25,800
 - **PSA 6**: 2 sales, newest 2026-11-30 at $8,400
 - **PSA 1**: 1 sale, newest 2026-11-30 at $3,360
+- **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $16,920
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #78 Reverse Holo
 `pikachu-ex-holon-phantoms-reverse-holo-78` · checked 2026-12-06 · eBay, Fanatics
@@ -16905,10 +16906,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-08-08 at $840
 
 ## 2006 Pokémon EX Holon Phantoms Rayquaza #16 Holo
-`rayquaza-ex-holon-phantoms-holo-16` · checked 2026-12-06 · eBay, Fanatics
+`rayquaza-ex-holon-phantoms-holo-16` · checked 2026-12-06 · eBay, Fanatics, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-10-12 at $34,500
-- **PSA 9**: 2 sales, newest 2026-11-30 at $1,140
+- **PSA 9**: 3 sales, newest 2026-11-30 at $1,140
 - **PSA 7**: 2 sales, newest 2026-12-03 at $495
 
 ## 2006 Pokémon EX Holon Phantoms Rayquaza #26 Reverse Holo
