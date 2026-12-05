@@ -418,7 +418,9 @@
    "set": "EX Deoxys",
    "year": 2005,
    "note": "Gold Star Rayquaza",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 1
   },
   {
    "set": "EX Dragon Frontiers",

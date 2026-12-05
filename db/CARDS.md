@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1635 cards, 23840 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1635 cards, 23876 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14187,16 +14187,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 7 sales, newest 2026-10-19 at $240
 
 ## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
-`rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-03 · eBay (3-year)
+`rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-05 · Alt, Fanatics Collect, Goldin, Heritage, eBay (3-year)
 
-- **PSA 8**: 5 sales, newest 2026-11-11 at $49,200
-- **PSA 7**: 4 sales, newest 2026-10-30 at $45,750
-- **PSA 6**: 4 sales, newest 2026-11-25 at $11,000
-- **PSA 5**: 7 sales, newest 2026-11-22 at $24,000
-- **PSA 4**: 2 sales, newest 2026-10-10 at $22,000
-- **PSA 3**: 5 sales, newest 2026-12-02 at $13,465
-- **PSA 2**: 4 sales, newest 2026-11-22 at $10,100
-- **PSA 1**: 14 sales, newest 2026-11-29 at $8,475
+- **PSA 10**: 2 sales, newest 2026-11-29 at $1,689,700
+- **PSA 9**: 3 sales, newest 2026-11-29 at $122,000
+- **PSA 8**: 6 sales, newest 2026-11-29 at $43,921
+- **PSA 7**: 6 sales, newest 2026-11-15 at $43,000
+- **PSA 6**: 6 sales, newest 2026-11-25 at $11,000
+- **PSA 5**: 9 sales, newest 2026-11-22 at $24,000
+- **PSA 4**: 7 sales, newest 2026-11-30 at $13,800
+- **PSA 3**: 6 sales, newest 2026-12-02 at $13,465
+- **PSA 2**: 5 sales, newest 2026-11-30 at $8,700
+- **PSA 1**: 16 sales, newest 2026-11-29 at $8,475
+- **CGC 8.5**: 1 sale, newest 2022-06-11 at $3,120
+- **BGS 9.5**: 1 sale, newest 2023-06-08 at $9,360
+- **BGS 9**: 1 sale, newest 2026-11-29 at $47,308
+- **BGS 8.5**: 6 sales, newest 2026-11-29 at $24,400
+- **BGS 8**: 1 sale, newest 2026-11-23 at $27,600
+- **Raw**: 1 sale, newest 2026-11-29 at $6,101
+- **BGS 5.5**: 1 sale, newest 2026-11-30 at $11,100
+- **BGS 6.5**: 1 sale, newest 2026-10-26 at $21,000
+- **CGC 2**: 1 sale, newest 2026-11-30 at $6,000
+- **CGC 3.5**: 1 sale, newest 2026-10-26 at $12,000
 - **PSA 1.5**: 2 sales, newest 2026-11-29 at $12,000
 
 ## 2005 Pokémon Japanese Gift Box Mew Gold Star Mewtwo #002 Holo Unlimited
