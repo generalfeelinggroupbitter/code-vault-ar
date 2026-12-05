@@ -48,6 +48,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-04-30",
+   "g": "PSA 7",
+   "usd": 400.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-03-16",
    "g": "PSA 8",
    "usd": 500.0,
@@ -81,5 +87,5 @@
   "eBay"
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 9 $1,530 on 2026-11-09 is more than 2x the next-lower PSA 9 sale ($551), lot page not checked."
+ "note": "High-price notes: PSA 9 $1,530 on 2026-11-09 is more than 2x the next-lower PSA 9 sale ($551), lot page not checked. PSA 7 $400 on 2026-04-30 is more than 2x the next-lower PSA 7 sale ($190), lot page not checked."
 }

@@ -474,7 +474,9 @@
    "set": "EX Delta Species",
    "year": 2005,
    "note": "Gold Stars",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 105
   },
   {
    "set": "EX Legend Maker",

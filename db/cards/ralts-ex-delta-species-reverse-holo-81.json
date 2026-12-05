@@ -21,13 +21,21 @@
    "g": "PSA 10",
    "usd": 6600.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "PSA 7",
+   "usd": 51.0,
+   "v": "eBay"
   }
  ],
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "certs": {}

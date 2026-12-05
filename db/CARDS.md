@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1983 cards, 25306 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1983 cards, 25339 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14967,10 +14967,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-12-23 at $455
 
 ## 2005 Pokémon EX Delta Species Ditto Pikachu #63 Reverse Holo
-`ditto-pikachu-ex-delta-species-reverse-holo-63` · checked 2026-12-06 · Fanatics
+`ditto-pikachu-ex-delta-species-reverse-holo-63` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 1 sale, newest 2026-11-16 at $16,800
 - **PSA 9**: 1 sale, newest 2026-11-23 at $2,520
+- **PSA 7**: 1 sale, newest 2026-07-09 at $510
 
 ## 2005 Pokémon EX Delta Species Ditto Squirtle #40 Reverse Holo
 `ditto-squirtle-ex-delta-species-reverse-holo-40` · checked 2026-12-06 · eBay
@@ -14978,6 +14979,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-30 at $6,000
 - **PSA 9**: 1 sale, newest 2025-10-29 at $224
 - **PSA 8**: 1 sale, newest 2026-07-09 at $455
+- **PSA 7**: 2 sales, newest 2026-09-16 at $266
 
 ## 2005 Pokémon EX Delta Species Ditto Squirtle #64 Reverse Holo
 `ditto-squirtle-ex-delta-species-reverse-holo-64` · checked 2026-12-06 · eBay
@@ -15003,7 +15005,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-09-15 at $6,999
 - **PSA 9**: 1 sale, newest 2026-11-09 at $1,350
 - **PSA 8**: 5 sales, newest 2026-03-15 at $350
-- **PSA 7**: 2 sales, newest 2026-11-30 at $372
+- **PSA 7**: 5 sales, newest 2026-11-30 at $372
 - **PSA 1**: 1 sale, newest 2026-11-16 at $168
 
 ## 2005 Pokémon EX Delta Species Dragonite #3 Reverse Holo
@@ -15039,6 +15041,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-16 at $4,200
 - **PSA 9**: 1 sale, newest 2026-02-05 at $320
 - **PSA 8**: 1 sale, newest 2026-07-01 at $225
+- **PSA 7**: 1 sale, newest 2026-08-15 at $96
 
 ## 2005 Pokémon EX Delta Species Eevee #69 Reverse Holo
 `eevee-ex-delta-species-reverse-holo-69` · checked 2026-12-06 · eBay
@@ -15080,7 +15083,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-02 at $25,200
 - **PSA 9**: 2 sales, newest 2026-11-23 at $1,080
 - **PSA 8**: 6 sales, newest 2026-07-26 at $415
-- **PSA 7**: 1 sale, newest 2025-10-12 at $170
+- **PSA 7**: 2 sales, newest 2026-07-08 at $340
 - **CGC 9.5**: 2 sales, newest 2026-05-06 at $550
 - **CGC 8.5**: 2 sales, newest 2026-11-30 at $516
 - **CGC 6**: 1 sale, newest 2026-11-22 at $290
@@ -15109,7 +15112,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-09 at $114,000
 - **PSA 9**: 5 sales, newest 2026-11-23 at $8,100
 - **PSA 8**: 2 sales, newest 2026-11-16 at $5,160
-- **PSA 7**: 2 sales, newest 2026-11-16 at $3,840
+- **PSA 7**: 3 sales, newest 2026-11-16 at $3,840
 - **CGC 10**: 1 sale, newest 2026-05-14 at $5,500
 - **CGC 8.5**: 1 sale, newest 2025-07-21 at $2,150
 - **CGC Pristine 10**: 1 sale, newest 2023-09-23 at $5,250
@@ -15163,7 +15166,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-30 at $3,000
 - **PSA 9**: 3 sales, newest 2026-02-13 at $275
 - **PSA 8**: 4 sales, newest 2026-11-09 at $396
-- **PSA 7**: 1 sale, newest 2025-11-19 at $70
+- **PSA 7**: 2 sales, newest 2026-06-22 at $140
 - **PSA 1**: 1 sale, newest 2025-08-21 at $61
 - **CGC 9**: 1 sale, newest 2025-10-02 at $149
 - **CGC 7**: 1 sale, newest 2026-11-23 at $132
@@ -15172,9 +15175,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `jolteon-ex-delta-species-reverse-holo-7` · checked 2026-12-06 · eBay
 
 - **PSA 10**: 4 sales, newest 2026-11-23 at $5,400
-- **PSA 9**: 3 sales, newest 2025-12-11 at $571
-- **PSA 7**: 1 sale, newest 2026-11-30 at $372
-- **PSA 5**: 1 sale, newest 2025-10-29 at $70
+- **PSA 9**: 5 sales, newest 2026-09-13 at $975
+- **PSA 7**: 2 sales, newest 2026-11-30 at $372
+- **PSA 5**: 2 sales, newest 2026-07-11 at $150
+- **PSA 1**: 1 sale, newest 2026-09-02 at $175
 - **CGC 10**: 1 sale, newest 2024-10-13 at $168
 
 ## 2005 Pokémon EX Delta Species Jolteon ex #109 Holo
@@ -15211,7 +15215,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-09 at $78,000
 - **PSA 9**: 4 sales, newest 2026-11-15 at $17,000
 - **PSA 8**: 1 sale, newest 2026-11-16 at $5,520
-- **PSA 7**: 1 sale, newest 2025-10-05 at $2,500
+- **PSA 7**: 2 sales, newest 2026-06-08 at $2,225
 - **PSA 6**: 3 sales, newest 2026-11-30 at $2,760
 - **PSA 5**: 1 sale, newest 2026-11-30 at $1,830
 - **PSA 4**: 1 sale, newest 2026-11-30 at $1,830
@@ -15306,6 +15310,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-23 at $6,300
 - **PSA 9**: 2 sales, newest 2025-08-31 at $152
 - **PSA 8**: 2 sales, newest 2026-02-14 at $202
+- **PSA 7**: 1 sale, newest 2026-08-01 at $188
 
 ## 2005 Pokémon EX Delta Species Metagross Gold Star #113 Holo
 `metagross-ex-delta-species-gold-star-113` · checked 2026-12-06 · Heritage, eBay
@@ -15313,7 +15318,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-20 at $81,000
 - **PSA 9**: 4 sales, newest 2026-11-23 at $8,400
 - **PSA 8**: 1 sale, newest 2025-03-26 at $1,375
-- **PSA 7**: 1 sale, newest 2025-12-09 at $2,000
+- **PSA 7**: 2 sales, newest 2026-06-27 at $3,200
 - **PSA 5**: 1 sale, newest 2026-11-30 at $2,370
 - **PSA 4**: 2 sales, newest 2026-11-02 at $2,520
 
@@ -15328,7 +15333,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-11-16 at $15,000
 - **PSA 9**: 3 sales, newest 2026-11-18 at $3,125
-- **PSA 7**: 1 sale, newest 2026-11-09 at $825
+- **PSA 7**: 2 sales, newest 2026-11-09 at $825
 - **CGC 6**: 1 sale, newest 2026-11-16 at $276
 - **PSA 8.5**: 1 sale, newest 2026-11-09 at $1,050
 
@@ -15338,7 +15343,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-20 at $28,200
 - **PSA 9**: 1 sale, newest 2024-12-13 at $214
 - **PSA 8**: 1 sale, newest 2025-08-13 at $350
-- **PSA 7**: 1 sale, newest 2025-10-19 at $305
+- **PSA 7**: 2 sales, newest 2026-02-12 at $305
 - **CGC 8.5**: 1 sale, newest 2026-02-22 at $500
 
 ## 2005 Pokémon EX Delta Species Mightyena #24 Reverse Holo
@@ -15369,9 +15374,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-06-23 at $300
 
 ## 2005 Pokémon EX Delta Species Ralts #81 Reverse Holo
-`ralts-ex-delta-species-reverse-holo-81` · checked 2026-12-06 · Fanatics
+`ralts-ex-delta-species-reverse-holo-81` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 1 sale, newest 2026-11-16 at $6,600
+- **PSA 7**: 1 sale, newest 2026-08-02 at $51
 
 ## 2005 Pokémon EX Delta Species Rapidash #52 Reverse Holo
 `rapidash-ex-delta-species-reverse-holo-52` · checked 2026-12-06 · eBay
@@ -15385,7 +15391,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-16 at $10,200
 - **PSA 9**: 5 sales, newest 2026-03-05 at $440
 - **PSA 8**: 4 sales, newest 2026-11-09 at $690
-- **PSA 7**: 1 sale, newest 2026-11-29 at $325
+- **PSA 7**: 2 sales, newest 2026-11-29 at $325
 - **CGC 9**: 2 sales, newest 2026-11-16 at $516
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $456
 
@@ -15394,7 +15400,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-11-02 at $24,000
 - **PSA 8**: 2 sales, newest 2026-06-20 at $1,100
-- **PSA 7**: 1 sale, newest 2026-11-16 at $1,020
+- **PSA 7**: 2 sales, newest 2026-11-16 at $1,020
 - **CGC 9**: 2 sales, newest 2026-07-18 at $1,399
 - **CGC 7**: 1 sale, newest 2026-11-18 at $700
 
@@ -15404,7 +15410,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-23 at $1,590
 - **PSA 9**: 5 sales, newest 2026-11-09 at $420
 - **PSA 8**: 1 sale, newest 2026-07-01 at $210
-- **PSA 7**: 1 sale, newest 2026-11-23 at $89
+- **PSA 7**: 2 sales, newest 2026-11-23 at $89
 - **CGC 9**: 1 sale, newest 2025-09-01 at $85
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $74
 
@@ -15413,7 +15419,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-08-05 at $5,249
 - **PSA 8**: 1 sale, newest 2026-08-14 at $412
-- **PSA 7**: 1 sale, newest 2026-11-05 at $365
+- **PSA 7**: 2 sales, newest 2026-11-05 at $365
 
 ## 2005 Pokémon EX Delta Species Sandshrew #82 Reverse Holo
 `sandshrew-ex-delta-species-reverse-holo-82` · checked 2026-12-06 · Fanatics
@@ -15446,6 +15452,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 3 sales, newest 2026-11-23 at $7,200
 - **PSA 8**: 3 sales, newest 2026-03-13 at $115
+- **PSA 7**: 1 sale, newest 2026-07-26 at $170
 - **CGC 9**: 1 sale, newest 2026-11-23 at $300
 - **CGC 5.5**: 1 sale, newest 2026-11-24 at $99
 
@@ -15514,6 +15521,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2024-11-10 at $315
 - **PSA 8**: 2 sales, newest 2026-07-17 at $240
+- **PSA 7**: 1 sale, newest 2026-05-17 at $162
 - **CGC 3.5**: 1 sale, newest 2026-11-23 at $65
 
 ## 2005 Pokémon EX Delta Species Tyranitar #16 Reverse Holo
@@ -15521,7 +15529,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 3 sales, newest 2026-11-09 at $1,530
 - **PSA 8**: 3 sales, newest 2026-05-03 at $540
-- **PSA 7**: 2 sales, newest 2025-12-21 at $190
+- **PSA 7**: 3 sales, newest 2026-04-30 at $400
 - **PSA 1**: 1 sale, newest 2026-11-16 at $132
 
 ## 2005 Pokémon EX Delta Species Umbreon #17 Holo
@@ -15530,14 +15538,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-16 at $8,700
 - **PSA 9**: 5 sales, newest 2026-02-23 at $450
 - **PSA 8**: 2 sales, newest 2026-07-06 at $510
-- **PSA 7**: 3 sales, newest 2025-10-22 at $152
+- **PSA 7**: 6 sales, newest 2026-10-27 at $600
 
 ## 2005 Pokémon EX Delta Species Umbreon #17 Reverse Holo
 `umbreon-ex-delta-species-reverse-holo-17` · checked 2026-12-06 · eBay
 
 - **PSA 9**: 2 sales, newest 2026-11-16 at $2,760
 - **PSA 8**: 2 sales, newest 2026-11-23 at $1,320
-- **PSA 7**: 1 sale, newest 2025-12-19 at $400
+- **PSA 7**: 2 sales, newest 2026-05-09 at $650
 - **CGC 10**: 1 sale, newest 2026-11-02 at $4,920
 
 ## 2005 Pokémon EX Delta Species Vaporeon #18 Holo
@@ -15545,7 +15553,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-11-30 at $2,310
 - **PSA 9**: 2 sales, newest 2026-11-23 at $372
-- **PSA 7**: 1 sale, newest 2025-11-06 at $79
+- **PSA 7**: 2 sales, newest 2026-09-10 at $126
 
 ## 2005 Pokémon EX Delta Species Vaporeon #18 Reverse Holo
 `vaporeon-ex-delta-species-reverse-holo-18` · checked 2026-12-06 · eBay

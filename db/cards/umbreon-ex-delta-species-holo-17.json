@@ -24,9 +24,27 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-10-27",
+   "g": "PSA 7",
+   "usd": 600.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 7",
+   "usd": 480.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-07-06",
    "g": "PSA 8",
    "usd": 510.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-24",
+   "g": "PSA 7",
+   "usd": 339.0,
    "v": "eBay"
   },
   {
@@ -99,5 +117,5 @@
   "eBay"
  ],
  "asOf": "2026-12-06",
- "note": "High-price note: PSA 9 $409 on 2025-08-20 is more than 2x the next-lower sale ($131); kept, lot page not checked. PSA 9 $345 on 2025-12-28 is more than 2x the next-lower PSA 9 sale ($131), lot page not checked."
+ "note": "High-price note: PSA 9 $409 on 2025-08-20 is more than 2x the next-lower sale ($131); kept, lot page not checked. PSA 9 $345 on 2025-12-28 is more than 2x the next-lower PSA 9 sale ($131), lot page not checked. PSA 7 $339 on 2026-06-24 is more than 2x the next-lower PSA 7 sale ($152), lot page not checked."
 }
