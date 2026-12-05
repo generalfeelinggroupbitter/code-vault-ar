@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1631 cards, 23587 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1631 cards, 23634 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13565,12 +13565,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Aggron #1 Holo
 `aggron-ex-ruby-sapphire-holo-1` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2025-05-07 at $250
+- **PSA 10**: 5 sales, newest 2026-09-17 at $3,500
 
 ## 2003 Pokémon EX Ruby & Sapphire Blaziken #3 Holo
 `blaziken-ex-ruby-sapphire-holo-3` · checked 2026-12-05 · -
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $6,000
+- **PSA 10**: 5 sales, newest 2026-11-30 at $6,000
 - **PSA 9**: 9 sales, newest 2026-10-02 at $750
 - **PSA 8**: 2 sales, newest 2026-10-20 at $310
 - **PSA 7**: 1 sale, newest 2024-08-09 at $50
@@ -13594,10 +13594,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Chansey ex #96 Holo
 `chansey-ex-ex-ruby-sapphire-holo-96` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2023-12-15 at $650
-- **PSA 9**: 1 sale, newest 2024-05-26 at $68
-- **PSA 8**: 2 sales, newest 2025-12-09 at $53
-- **CGC 8.5**: 2 sales, newest 2026-12-02 at $125
+- **PSA 10**: 5 sales, newest 2026-11-23 at $12,000
+- **PSA 9**: 6 sales, newest 2026-11-30 at $630
+- **PSA 8**: 4 sales, newest 2026-11-02 at $336
+- **PSA 7**: 1 sale, newest 2026-11-09 at $156
+- **PSA 1**: 1 sale, newest 2026-11-02 at $72
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $312
+- **CGC 8.5**: 5 sales, newest 2026-12-02 at $125
+- **CGC 8**: 2 sales, newest 2026-11-16 at $138
 
 ## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Holo
 `delcatty-ex-ruby-sapphire-holo-5` · checked 2026-12-05 · -
@@ -13662,7 +13666,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Magmar ex #100 Holo
 `magmar-ex-ex-ruby-sapphire-holo-100` · checked 2026-12-05 · -
 
-- **PSA 10**: 6 sales, newest 2026-11-16 at $3,600
+- **PSA 10**: 10 sales, newest 2026-11-16 at $3,600
 - **PSA 9**: 3 sales, newest 2026-11-23 at $528
 - **PSA 8**: 4 sales, newest 2026-10-07 at $229
 - **CGC 10**: 1 sale, newest 2026-09-24 at $376
@@ -13675,8 +13679,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Manectric #9 Holo
 `manectric-ex-ruby-sapphire-holo-9` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2025-06-23 at $230
+- **PSA 10**: 12 sales, newest 2026-11-15 at $2,095
 - **PSA 8**: 1 sale, newest 2026-08-19 at $70
+- **CGC 10**: 1 sale, newest 2026-05-22 at $100
 - **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $1,025
 
 ## 2003 Pokémon EX Ruby & Sapphire Mewtwo ex #101 Holo
@@ -13784,7 +13789,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Ruby & Sapphire Weezing #24 Reverse Holo
 `weezing-ex-ruby-sapphire-reverse-holo-24` · checked 2026-12-05 · -
 
-- **PSA 10**: 2 sales, newest 2025-10-05 at $175
+- **PSA 10**: 10 sales, newest 2026-10-16 at $7,600
 
 ## 2003 Pokémon EX Ruby & Sapphire Zigzagoon #79 Reverse Holo
 `zigzagoon-ex-ruby-sapphire-reverse-holo-79` · checked 2026-12-05 · -

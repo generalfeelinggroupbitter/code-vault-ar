@@ -73,6 +73,12 @@
    "v": "Fanatics"
   },
   {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 10500,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-02",
    "g": "PSA 9",
    "usd": 750,
@@ -162,5 +168,6 @@
    "usd": 100,
    "v": "eBay (fixed price)"
   }
- ]
+ ],
+ "note": "PSA 10 $10,500 on 2026-10-09 is more than 2x the next sale ($6,000 Fanatics 2026-11-30, $4,100 eBay 2026-05-23); eBay research row seen (fixed price), lot page not checked"
 }

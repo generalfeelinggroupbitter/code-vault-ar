@@ -37,16 +37,89 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 2094.69,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 3300,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-08-19",
    "g": "PSA 8",
    "usd": 69.99,
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-06-28",
+   "g": "PSA 10",
+   "usd": 1075,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 10",
+   "usd": 1261,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-22",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 10",
+   "usd": 375,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-23",
+   "g": "PSA 10",
+   "usd": 365,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-21",
+   "g": "PSA 10",
+   "usd": 380,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-06-23",
    "g": "PSA 10",
    "usd": 230,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-05",
+   "g": "PSA 10",
+   "usd": 215,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-29",
+   "g": "PSA 10",
+   "usd": 225.7,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-08",
+   "g": "PSA 10",
+   "usd": 139.5,
+   "v": "eBay (auction)"
   }
- ]
+ ],
+ "note": "PSA 10 $1,075 (2026-06-28), $3,000 (2026-09-24), $3,300 (2026-10-18) and $2,094.69 (2026-11-15) are more than 2x the 2025-26 sales ($215-380): price climbed through 2026; eBay research rows seen, lot pages not checked"
 }

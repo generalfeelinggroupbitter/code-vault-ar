@@ -109,9 +109,33 @@
    "v": "Fanatics"
   },
   {
+   "d": "2026-09-01",
+   "g": "PSA 10",
+   "usd": 2899.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-04-24",
    "g": "CGC 8.5",
    "usd": 75.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 10",
+   "usd": 2750,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 10",
+   "usd": 1911,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 10",
+   "usd": 2288.88,
    "v": "eBay (fixed price)"
   },
   {
@@ -156,5 +180,6 @@
    "usd": 599.99,
    "v": "eBay (fixed price)"
   }
- ]
+ ],
+ "note": "PSA 10 prices rose through 2026 (eBay $1,911 Mar 29, $2,288.88 Mar 22, $2,750 Apr 19, $2,899.99 Sep 1, Fanatics $3,600 and $5,640 Nov); $2,288.88 and $2,899.99 are more than 2x the earlier $575-825 sales; eBay research rows seen, lot pages not checked"
 }
