@@ -362,7 +362,9 @@
    "set": "POP Series 6",
    "year": 2007,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 4
   },
   {
    "set": "POP Series 7",

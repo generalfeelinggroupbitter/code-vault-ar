@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1539 cards, 23205 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1543 cards, 23216 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14202,6 +14202,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2022-03-04 at $2,640
 - **CGC 6**: 1 sale, newest 2022-03-05 at $1,320
 - **PSA 2.5**: 1 sale, newest 2026-11-20 at $14,100
+
+## 2007 Pokémon POP Series 6 Chimchar #14 Holo
+`chimchar-pop-series-6-holo-14` · checked 2026-12-05 · -
+
+- **CGC 10**: 1 sale, newest 2026-11-18 at $55
+
+## 2007 Pokémon POP Series 6 Pikachu #9 Holo
+`pikachu-pop-series-6-holo-9` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $4,080
+- **PSA 7**: 1 sale, newest 2026-11-03 at $830
+- **PSA 6**: 3 sales, newest 2026-10-03 at $350
+- **CGC 8.5**: 1 sale, newest 2026-12-01 at $455
+
+## 2007 Pokémon POP Series 6 Piplup #15 Holo
+`piplup-pop-series-6-holo-15` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-25 at $1,700
+
+## 2007 Pokémon POP Series 6 Turtwig #17 Holo
+`turtwig-pop-series-6-holo-17` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-12 at $2,600
+- **PSA 7**: 1 sale, newest 2026-09-27 at $299
+- **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $3,960
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Alakazam Lv.X #42 Holo
 `alakazam-lv-x-japanese-bonds-end-of-time-holo-42` · checked 2026-12-05 · -

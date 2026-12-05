@@ -1,0 +1,70 @@
+{
+ "id": "pikachu-pop-series-6-holo-9",
+ "name": "2007 Pokémon POP Series 6 Pikachu #9 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PIKACHU",
+  "HOLO",
+  "SERIES 6"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "BLEED",
+  "NON-HOLO",
+  "POKEMON DAY",
+  "SERIES 5",
+  "SERIES 7"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 8.5",
+   "usd": 455,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 4080,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 7",
+   "usd": 830,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 6",
+   "usd": 350,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 6",
+   "usd": 249.98,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 6",
+   "usd": 220,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05"
+}
