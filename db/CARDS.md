@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1983 cards, 25283 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1983 cards, 25284 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15303,7 +15303,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `metagross-ex-delta-species-gold-star-113` · checked 2026-12-06 · Heritage
 
 - **PSA 10**: 3 sales, newest 2026-11-20 at $81,000
-- **PSA 9**: 3 sales, newest 2026-11-23 at $8,400
+- **PSA 9**: 4 sales, newest 2026-11-23 at $8,400
 - **PSA 8**: 1 sale, newest 2025-03-26 at $1,375
 - **PSA 5**: 1 sale, newest 2026-11-30 at $2,370
 - **PSA 4**: 2 sales, newest 2026-11-02 at $2,520

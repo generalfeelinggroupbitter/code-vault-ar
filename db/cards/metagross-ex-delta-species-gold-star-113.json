@@ -65,6 +65,12 @@
    "v": "Heritage"
   },
   {
+   "d": "2022-12-29",
+   "g": "PSA 9",
+   "usd": 786.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2022-12-02",
    "g": "PSA 10",
    "usd": 3240,
@@ -79,6 +85,7 @@
  ],
  "searched": [
   "Fanatics",
+  "Goldin",
   "Heritage"
  ],
  "sources": [
