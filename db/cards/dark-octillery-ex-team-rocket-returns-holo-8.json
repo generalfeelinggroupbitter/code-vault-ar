@@ -30,7 +30,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "why": "auction",
  "story": [
   [
@@ -44,6 +44,40 @@
   [
    "Collector note",
    "Dark Pokémon are Team Rocket's corrupted creatures, found only in the 2000 Team Rocket set and this 2004 sequel (Pokemon.com). This one is a Water and Darkness dual type, a rare mix, evolving from Remoraid."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   55
+  ],
+  [
+   "PSA 9",
+   147
+  ],
+  [
+   "PSA 8",
+   89
+  ],
+  [
+   "PSA 7",
+   34
+  ],
+  [
+   "PSA 6",
+   23
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 1",
+   1
   ]
  ]
 }

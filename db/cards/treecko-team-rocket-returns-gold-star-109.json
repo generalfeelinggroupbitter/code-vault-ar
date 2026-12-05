@@ -110,7 +110,7 @@
  "sources": [
   "eBay (3-year)"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "why": "grail",
  "lang": "en",
  "searched": [
@@ -132,6 +132,48 @@
   [
    "Desirability",
    "The same SI piece counted 52 PSA 10s against 286 PSA 9s. Starter Gold Stars are chased for the shiny art that breaks the frame, and a gem copy is a genuine rarity."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   53
+  ],
+  [
+   "PSA 9",
+   287
+  ],
+  [
+   "PSA 8",
+   299
+  ],
+  [
+   "PSA 7",
+   201
+  ],
+  [
+   "PSA 6",
+   205
+  ],
+  [
+   "PSA 5",
+   140
+  ],
+  [
+   "PSA 4",
+   117
+  ],
+  [
+   "PSA 3",
+   82
+  ],
+  [
+   "PSA 2",
+   58
+  ],
+  [
+   "PSA 1",
+   79
   ]
  ]
 }

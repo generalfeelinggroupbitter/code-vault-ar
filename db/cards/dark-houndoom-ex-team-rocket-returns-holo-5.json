@@ -30,7 +30,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "why": "auction",
  "story": [
   [
@@ -44,6 +44,44 @@
   [
    "Collector note",
    "'Dark' Pokémon are ones corrupted by Team Rocket, and they appear in only two sets, the 2000 Team Rocket and this 2004 return (Pokemon.com). Its Shakedown attack makes you pick a card from the opponent's hand, unseen, and discard it."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   49
+  ],
+  [
+   "PSA 9",
+   237
+  ],
+  [
+   "PSA 8",
+   171
+  ],
+  [
+   "PSA 7",
+   75
+  ],
+  [
+   "PSA 6",
+   37
+  ],
+  [
+   "PSA 5",
+   18
+  ],
+  [
+   "PSA 4",
+   3
+  ],
+  [
+   "PSA 3",
+   5
+  ],
+  [
+   "PSA 1",
+   9
   ]
  ]
 }

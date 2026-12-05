@@ -24,7 +24,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "sales": [
   {
    "d": "2026-11-30",
@@ -57,5 +57,47 @@
    "v": "Heritage"
   }
  ],
- "note": "PSA 9 $840 on 2026-11-23 and 2026-11-30 (Fanatics, with premium) are more than 4x the earlier PSA 9 sales ($159, $179.99), lot pages not checked."
+ "note": "PSA 9 $840 on 2026-11-23 and 2026-11-30 (Fanatics, with premium) are more than 4x the earlier PSA 9 sales ($159, $179.99), lot pages not checked.",
+ "pop": [
+  [
+   "PSA 10",
+   78
+  ],
+  [
+   "PSA 9",
+   199
+  ],
+  [
+   "PSA 8",
+   168
+  ],
+  [
+   "PSA 7",
+   113
+  ],
+  [
+   "PSA 6",
+   88
+  ],
+  [
+   "PSA 5",
+   35
+  ],
+  [
+   "PSA 4",
+   17
+  ],
+  [
+   "PSA 3",
+   12
+  ],
+  [
+   "PSA 2",
+   20
+  ],
+  [
+   "PSA 1",
+   3
+  ]
+ ]
 }

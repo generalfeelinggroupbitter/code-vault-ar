@@ -411,7 +411,7 @@
  "sources": [
   "eBay (3-year)"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "why": "grail",
  "lang": "en",
  "flags": [
@@ -440,5 +440,47 @@
   "area": "art",
   "source": "https://insights.collexy.com/database-insight-holofoil-overview-ex-series-era/",
   "why": "EX Team Rocket Returns gold stars are Ultra Rare and so got the Cosmos Holofoil pattern."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   19
+  ],
+  [
+   "PSA 9",
+   232
+  ],
+  [
+   "PSA 8",
+   284
+  ],
+  [
+   "PSA 7",
+   253
+  ],
+  [
+   "PSA 6",
+   239
+  ],
+  [
+   "PSA 5",
+   203
+  ],
+  [
+   "PSA 4",
+   153
+  ],
+  [
+   "PSA 3",
+   99
+  ],
+  [
+   "PSA 2",
+   78
+  ],
+  [
+   "PSA 1",
+   94
+  ]
+ ]
 }

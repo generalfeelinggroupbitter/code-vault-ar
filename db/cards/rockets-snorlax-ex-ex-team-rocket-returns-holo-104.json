@@ -25,7 +25,7 @@
   "eBay",
   "Alt"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "sales": [
   {
    "d": "2026-12-04",
@@ -76,5 +76,47 @@
    "v": "Heritage"
   }
  ],
- "note": " High-price sale kept (owner rule 5 Dec 2026): CGC 7.5 $1,500 (Heritage, 2026-06-17) is more than 2x the CGC 8 $362.50 (Heritage, 2024-07-03). Lot confirmed on Heritage archive (date, grade) on 2026-12-05, but the archive now shows 'Sign in to view price', so the price is as read by an earlier shift and not re-verified."
+ "note": " High-price sale kept (owner rule 5 Dec 2026): CGC 7.5 $1,500 (Heritage, 2026-06-17) is more than 2x the CGC 8 $362.50 (Heritage, 2024-07-03). Lot confirmed on Heritage archive (date, grade) on 2026-12-05, but the archive now shows 'Sign in to view price', so the price is as read by an earlier shift and not re-verified.",
+ "pop": [
+  [
+   "PSA 10",
+   109
+  ],
+  [
+   "PSA 9",
+   335
+  ],
+  [
+   "PSA 8",
+   338
+  ],
+  [
+   "PSA 7",
+   259
+  ],
+  [
+   "PSA 6",
+   234
+  ],
+  [
+   "PSA 5",
+   175
+  ],
+  [
+   "PSA 4",
+   113
+  ],
+  [
+   "PSA 3",
+   92
+  ],
+  [
+   "PSA 2",
+   75
+  ],
+  [
+   "PSA 1",
+   79
+  ]
+ ]
 }

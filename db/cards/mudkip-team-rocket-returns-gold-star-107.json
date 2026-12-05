@@ -92,7 +92,7 @@
  "sources": [
   "eBay (3-year)"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "why": "grail",
  "lang": "en",
  "searched": [
@@ -114,6 +114,48 @@
   [
    "Desirability",
    "SI Collectibles counted 42 PSA 10s and 283 PSA 9s, the middle of the three Hoenn starter Gold Stars, with Torchic having the fewest PSA 10s (19). It called Mudkip the most affordable of the trio."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   42
+  ],
+  [
+   "PSA 9",
+   281
+  ],
+  [
+   "PSA 8",
+   317
+  ],
+  [
+   "PSA 7",
+   216
+  ],
+  [
+   "PSA 6",
+   184
+  ],
+  [
+   "PSA 5",
+   145
+  ],
+  [
+   "PSA 4",
+   111
+  ],
+  [
+   "PSA 3",
+   82
+  ],
+  [
+   "PSA 2",
+   61
+  ],
+  [
+   "PSA 1",
+   87
   ]
  ]
 }

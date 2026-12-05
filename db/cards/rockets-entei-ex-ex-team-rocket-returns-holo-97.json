@@ -37,7 +37,7 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "why": "auction",
  "story": [
   [
@@ -51,6 +51,48 @@
   [
    "Collector quirk",
    "Bulbapedia notes it is printed as a Darkness card, though under normal TCG type rules a Fire legend like Entei would be Fire. Its Dark Condition body removes its Weakness while a Darkness Energy is attached."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   87
+  ],
+  [
+   "PSA 9",
+   297
+  ],
+  [
+   "PSA 8",
+   252
+  ],
+  [
+   "PSA 7",
+   174
+  ],
+  [
+   "PSA 6",
+   116
+  ],
+  [
+   "PSA 5",
+   93
+  ],
+  [
+   "PSA 4",
+   49
+  ],
+  [
+   "PSA 3",
+   33
+  ],
+  [
+   "PSA 2",
+   26
+  ],
+  [
+   "PSA 1",
+   40
   ]
  ]
 }
