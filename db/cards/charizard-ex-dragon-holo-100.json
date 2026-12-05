@@ -29,6 +29,12 @@
  "asOf": "2026-12-05",
  "sales": [
   {
+   "d": "2026-12-04",
+   "g": "PSA 7",
+   "usd": 939,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-12-02",
    "g": "PSA 9",
    "usd": 1750,
@@ -88,5 +94,6 @@
    "usd": 840,
    "v": "Heritage"
   }
- ]
+ ],
+ "note": " PSA 7 $939 on 2026-12-04 (Alt) kept per owner rule; lot page not checked."
 }

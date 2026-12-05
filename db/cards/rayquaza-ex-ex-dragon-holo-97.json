@@ -29,6 +29,36 @@
  "asOf": "2026-12-05",
  "sales": [
   {
+   "d": "2026-12-04",
+   "g": "PSA 5",
+   "usd": 565,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 5",
+   "usd": 707,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 5",
+   "usd": 586,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 5",
+   "usd": 743,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 5",
+   "usd": 456,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-09-30",
    "g": "PSA 9",
    "usd": 12000,
@@ -167,5 +197,5 @@
    "v": "eBay"
   }
  ],
- "note": "PSA 9 climbed through 2026: $850 (2025-11/12) then $1,999.99 (Mar), $2,200 (May), $2,550 (Jun), $4,500 (Sep 1), $3,950 (Sep 4 auction) and $12,000 (2026-09-30, fixed price) which is more than 2x the sale before; eBay research rows seen, lot pages not checked. Rows labelled 'EX Dragon Frontiers #97' (PSA label slip) left out"
+ "note": "PSA 9 climbed through 2026: $850 (2025-11/12) then $1,999.99 (Mar), $2,200 (May), $2,550 (Jun), $4,500 (Sep 1), $3,950 (Sep 4 auction) and $12,000 (2026-09-30, fixed price) which is more than 2x the sale before; eBay research rows seen, lot pages not checked. Rows labelled 'EX Dragon Frontiers #97' (PSA label slip) left out PSA 5 $565-$743 (Nov-Dec 2026, Alt) is more than 2x earlier PSA 5 sales; kept per owner rule, lot pages not checked. Alt best-offer row $700 (27 Nov) and Dragon Frontiers rows left out."
 }
