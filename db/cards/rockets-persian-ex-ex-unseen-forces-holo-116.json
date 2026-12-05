@@ -77,7 +77,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
@@ -87,5 +87,47 @@
   "Heritage",
   "eBay"
  ],
- "note": "PSA 9 $395 on 2025-09-26 is more than 2x the next sale, lot page not checked"
+ "note": "PSA 9 $395 on 2025-09-26 is more than 2x the next sale, lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   44
+  ],
+  [
+   "PSA 9",
+   283
+  ],
+  [
+   "PSA 8",
+   394
+  ],
+  [
+   "PSA 7",
+   226
+  ],
+  [
+   "PSA 6",
+   144
+  ],
+  [
+   "PSA 5",
+   56
+  ],
+  [
+   "PSA 4",
+   25
+  ],
+  [
+   "PSA 3",
+   12
+  ],
+  [
+   "PSA 2",
+   9
+  ],
+  [
+   "PSA 1",
+   11
+  ]
+ ]
 }

@@ -83,7 +83,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
@@ -93,5 +93,47 @@
   "Heritage",
   "eBay"
  ],
- "note": "PSA 10 $20,500 on 2026-03-15 is more than 2x the next sale, lot page not checked; CGC 10 $8,250 on 2026-08-10 is more than 2x the next CGC 10 sale, lot page not checked"
+ "note": "PSA 10 $20,500 on 2026-03-15 is more than 2x the next sale, lot page not checked; CGC 10 $8,250 on 2026-08-10 is more than 2x the next CGC 10 sale, lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   45
+  ],
+  [
+   "PSA 9",
+   255
+  ],
+  [
+   "PSA 8",
+   347
+  ],
+  [
+   "PSA 7",
+   323
+  ],
+  [
+   "PSA 6",
+   305
+  ],
+  [
+   "PSA 5",
+   194
+  ],
+  [
+   "PSA 4",
+   94
+  ],
+  [
+   "PSA 3",
+   55
+  ],
+  [
+   "PSA 2",
+   46
+  ],
+  [
+   "PSA 1",
+   110
+  ]
+ ]
 }

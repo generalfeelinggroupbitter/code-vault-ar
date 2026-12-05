@@ -27,7 +27,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
@@ -35,5 +35,39 @@
   "Goldin",
   "Alt",
   "Heritage"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   20
+  ],
+  [
+   "PSA 9",
+   72
+  ],
+  [
+   "PSA 8",
+   37
+  ],
+  [
+   "PSA 7",
+   14
+  ],
+  [
+   "PSA 6",
+   18
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 4",
+   3
+  ],
+  [
+   "PSA 3",
+   1
+  ]
  ]
 }

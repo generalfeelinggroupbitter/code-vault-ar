@@ -58,7 +58,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
@@ -68,5 +68,43 @@
   "Heritage",
   "eBay"
  ],
- "note": "CGC 10 $1,200 on 2026-06-15 is more than 2x the other CGC 10 sale ($205.50), lot page not checked"
+ "note": "CGC 10 $1,200 on 2026-06-15 is more than 2x the other CGC 10 sale ($205.50), lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   14
+  ],
+  [
+   "PSA 9",
+   92
+  ],
+  [
+   "PSA 8",
+   79
+  ],
+  [
+   "PSA 7",
+   39
+  ],
+  [
+   "PSA 6",
+   27
+  ],
+  [
+   "PSA 5",
+   12
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 1",
+   2
+  ]
+ ]
 }
