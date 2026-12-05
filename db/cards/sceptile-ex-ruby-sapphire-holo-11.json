@@ -23,15 +23,33 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-05-26",
+   "g": "CGC Pristine 10",
+   "usd": 3500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-11-21",
    "g": "PSA 9",
    "usd": 285.0,
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-10-13",
+   "g": "PSA 8",
+   "usd": 107.5,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-08-15",
    "g": "PSA 9",
    "usd": 245.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-21",
+   "g": "CGC 8.5",
+   "usd": 55.0,
    "v": "eBay (fixed price)"
   }
  ],

@@ -19,7 +19,8 @@
  ],
  "certs": {},
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "sales": [
   {
@@ -27,6 +28,12 @@
    "g": "CGC 8",
    "usd": 64.8,
    "v": "Fanatics (auction, incl. premium)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "CGC 9",
+   "usd": 65.0,
+   "v": "eBay (fixed price)"
   }
  ],
  "asOf": "2026-12-05"

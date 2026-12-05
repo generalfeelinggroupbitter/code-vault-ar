@@ -37,6 +37,12 @@
    "g": "PSA 8",
    "usd": 150,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 8",
+   "usd": 79.99,
+   "v": "eBay (auction)"
   }
  ]
 }
