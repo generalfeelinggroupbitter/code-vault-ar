@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2129 cards, 26009 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2129 cards, 26012 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16792,11 +16792,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-23 at $11,100
 - **PSA 7**: 1 sale, newest 2026-02-18 at $4,150
 - **PSA 6**: 1 sale, newest 2026-11-30 at $5,760
-- **PSA 5**: 1 sale, newest 2026-11-30 at $4,320
+- **PSA 5**: 2 sales, newest 2026-11-30 at $4,320
 - **PSA 3**: 1 sale, newest 2026-11-30 at $2,190
 - **PSA 2**: 1 sale, newest 2026-11-30 at $2,100
 - **BGS 7.5**: 1 sale, newest 2026-11-30 at $6,900
-- **CGC 6**: 1 sale, newest 2026-11-23 at $3,600
+- **CGC 6**: 2 sales, newest 2026-11-25 at $3,600
 - **CGC 7.5**: 1 sale, newest 2022-06-12 at $504
 
 ## 2006 Pokémon EX Holon Phantoms Gyarados #8 Holo
@@ -16925,7 +16925,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-09-19 at $262,500
 - **PSA 9**: 3 sales, newest 2026-06-27 at $15,000
-- **PSA 7**: 2 sales, newest 2026-11-30 at $7,200
+- **PSA 7**: 3 sales, newest 2026-11-30 at $7,200
 - **PSA 6**: 1 sale, newest 2026-11-30 at $6,900
 - **PSA 5**: 1 sale, newest 2024-06-19 at $400
 - **CGC 10**: 2 sales, newest 2026-11-23 at $30,600

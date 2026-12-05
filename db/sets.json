@@ -490,7 +490,9 @@
    "set": "EX Holon Phantoms",
    "year": 2006,
    "note": "Gold Star Mew",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 64
   },
   {
    "set": "EX Crystal Guardians",
