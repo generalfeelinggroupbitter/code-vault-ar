@@ -1,0 +1,46 @@
+{
+ "id": "sceptile-pop-series-1-holo-4",
+ "name": "2004 Pokémon POP Series 1 Sceptile #4 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SCEPTILE",
+  "POP",
+  "SERIES 1",
+  "4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 2",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-09-20",
+   "g": "PSA 8",
+   "usd": 150.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "PSA 9",
+   "usd": 1250.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-17",
+   "g": "PSA 8",
+   "usd": 65.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

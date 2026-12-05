@@ -1,0 +1,40 @@
+{
+ "id": "armaldo-ex-pop-series-1-holo-16",
+ "name": "2004 Pokémon POP Series 1 Armaldo ex #16 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ARMALDO",
+  "POP",
+  "SERIES 1",
+  "16"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 2",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 1580.88,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-12",
+   "g": "PSA 7",
+   "usd": 60.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

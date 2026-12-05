@@ -1,0 +1,34 @@
+{
+ "id": "blaziken-pop-series-1-holo-1",
+ "name": "2004 Pokémon POP Series 1 Blaziken #1 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BLAZIKEN",
+  "POP",
+  "SERIES 1",
+  "1"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 2",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-12-29",
+   "g": "PSA 10",
+   "usd": 1555.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

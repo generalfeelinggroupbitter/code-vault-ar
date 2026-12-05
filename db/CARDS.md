@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1511 cards, 22823 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1516 cards, 22862 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13571,6 +13571,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-07 at $8,100
 - **PSA 7**: 1 sale, newest 2026-08-12 at $4,200
 - **PSA 2**: 1 sale, newest 2025-09-27 at $1,175
+
+## 2004 Pokémon POP Series 1 Armaldo ex #16 Holo
+`armaldo-ex-pop-series-1-holo-16` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-28 at $1,581
+- **PSA 7**: 1 sale, newest 2025-06-12 at $60
+
+## 2004 Pokémon POP Series 1 Blaziken #1 Holo
+`blaziken-pop-series-1-holo-1` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-12-29 at $1,555
+
+## 2004 Pokémon POP Series 1 Rayquaza #3 Holo
+`rayquaza-pop-series-1-holo-3` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-12-19 at $450
+- **PSA 1**: 1 sale, newest 2026-08-16 at $105
+
+## 2004 Pokémon POP Series 1 Sceptile #4 Holo
+`sceptile-pop-series-1-holo-4` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-18 at $1,250
+- **PSA 8**: 2 sales, newest 2026-09-20 at $150
+
+## 2004 Pokémon POP Series 1 Tyranitar ex #17 Holo
+`tyranitar-ex-pop-series-1-holo-17` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2026-08-31 at $3,000
+- **PSA 8**: 6 sales, newest 2026-05-24 at $425
+- **PSA 7**: 7 sales, newest 2026-09-23 at $420
+- **PSA 6**: 3 sales, newest 2026-08-09 at $168
+- **PSA 5**: 5 sales, newest 2026-09-12 at $158
+- **PSA 4**: 2 sales, newest 2026-02-05 at $102
+- **PSA 2**: 1 sale, newest 2026-08-30 at $108
+- **PSA 1**: 5 sales, newest 2026-08-23 at $93
 
 ## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
 `rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-03 · eBay (3-year)

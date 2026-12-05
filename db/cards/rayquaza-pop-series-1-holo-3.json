@@ -1,0 +1,40 @@
+{
+ "id": "rayquaza-pop-series-1-holo-3",
+ "name": "2004 Pokémon POP Series 1 Rayquaza #3 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RAYQUAZA",
+  "POP",
+  "SERIES 1",
+  "3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 2",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-08-16",
+   "g": "PSA 1",
+   "usd": 105.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-12-19",
+   "g": "PSA 10",
+   "usd": 450.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}
