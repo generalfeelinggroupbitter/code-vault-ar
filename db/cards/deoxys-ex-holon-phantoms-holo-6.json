@@ -52,6 +52,12 @@
    "g": "PSA 10",
    "usd": 239.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-07-26",
+   "g": "PSA 10",
+   "usd": 287.5,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -59,6 +65,7 @@
   "eBay"
  ],
  "searched": [
+  "Heritage",
   "eBay"
  ],
  "asOf": "2026-12-06",

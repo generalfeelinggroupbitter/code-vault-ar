@@ -28,6 +28,12 @@
    "g": "PSA 9",
    "usd": 227.5,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-09-26",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
@@ -37,5 +43,6 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "PSA 10 $125 (2024-09-26) is below PSA 9 $227.50 (2026-04-02): kept, may be mislabeled by seller."
 }

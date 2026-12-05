@@ -61,16 +61,52 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-12-13",
+   "g": "CGC 9",
+   "usd": 8437.5,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2025-07-03",
    "g": "PSA 9",
    "usd": 7500.0,
    "v": "eBay (buy now)"
   },
   {
+   "d": "2024-12-07",
+   "g": "PSA 10",
+   "usd": 7500.0,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2024-07-05",
    "g": "PSA 10",
    "usd": 6500.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-03-27",
+   "g": "CGC 9",
+   "usd": 2000.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-10-21",
+   "g": "PSA 9",
+   "usd": 2375.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "CGC 9",
+   "usd": 1800.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 8",
+   "usd": 870.0,
+   "v": "Heritage (auction)"
   },
   {
    "d": "2022-02-24",
@@ -88,8 +124,9 @@
  "searched": [
   "Fanatics",
   "Goldin",
+  "Heritage",
   "eBay"
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 9 $25,800 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($7,500), lot page not checked.; PSA 9 $19,999 on 2026-02-24 is more than 2x the next-lower PSA 9 sale ($7,500), lot page not checked"
+ "note": "High-price notes: PSA 9 $25,800 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($7,500), lot page not checked.; PSA 9 $19,999 on 2026-02-24 is more than 2x the next-lower PSA 9 sale ($7,500), lot page not checked | CGC 9 $8,438 Heritage on 2025-12-13 is more than 2x the next sale ($2,000), lot page not checked"
 }

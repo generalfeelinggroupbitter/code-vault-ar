@@ -77,6 +77,12 @@
    "g": "PSA 8",
    "usd": 3555.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-06-12",
+   "g": "CGC 7.5",
+   "usd": 504.0,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -86,6 +92,7 @@
  ],
  "searched": [
   "Fanatics",
+  "Heritage",
   "eBay"
  ],
  "asOf": "2026-12-06",

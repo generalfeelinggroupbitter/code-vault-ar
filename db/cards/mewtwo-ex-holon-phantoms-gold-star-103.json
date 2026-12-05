@@ -49,10 +49,76 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 262500.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "PSA 10",
+   "usd": 78125.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "PSA 9",
+   "usd": 15000.0,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-02-01",
    "g": "PSA 9",
    "usd": 8500.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 10",
+   "usd": 42500.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-08-17",
+   "g": "PSA 10",
+   "usd": 3375.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-06-19",
+   "g": "PSA 5",
+   "usd": 400.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-09-23",
+   "g": "CGC 10",
+   "usd": 2625.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-04-21",
+   "g": "PSA 10",
+   "usd": 3875.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-11-10",
+   "g": "PSA 10",
+   "usd": 3720.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 9",
+   "usd": 1560.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "CGC 8.5",
+   "usd": 870.0,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -62,7 +128,9 @@
  ],
  "searched": [
   "Fanatics",
+  "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "PSA 10 $262,500 Heritage on 2026-09-19 is more than 2x the next sale ($78,125), lot page not checked | PSA 10 $42,500 Heritage on 2025-12-13 is more than 2x the next sale ($3,875), lot page not checked"
 }

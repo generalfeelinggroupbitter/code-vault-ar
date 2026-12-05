@@ -6,14 +6,14 @@
  "nonHolo": false,
  "match": [
   "LATIOS",
-  "HOLON PHANTOMS"
+  "HOLON PHANTOMS",
+  "HOLO"
  ],
  "not": [
   "JAPANESE",
   "1ST EDITION",
   "STAMPED",
-  "LOT",
-  "REVERSE"
+  "LOT"
  ],
  "certs": {},
  "sales": [
@@ -22,6 +22,18 @@
    "g": "PSA 8",
    "usd": 52.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-26",
+   "g": "PSA 10",
+   "usd": 499.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-09-24",
+   "g": "CGC 10",
+   "usd": 129.0,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -29,6 +41,7 @@
   "eBay"
  ],
  "searched": [
+  "Heritage",
   "eBay"
  ],
  "asOf": "2026-12-06"

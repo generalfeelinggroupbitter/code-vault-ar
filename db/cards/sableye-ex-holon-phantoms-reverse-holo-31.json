@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-04",
+   "g": "CGC Pristine 10",
+   "usd": 2655,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-03-08",
    "g": "PSA 10",
    "usd": 1500.0,
@@ -29,7 +35,9 @@
   "eBay"
  ],
  "searched": [
+  "Alt",
   "eBay"
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "CGC Pristine 10 $2,655 on 2026-12-04 (seen on Alt, eBay auction); PSA 10 $1,500 on 2026-03-08 is the next sale, lot page not checked."
 }

@@ -28,6 +28,12 @@
    "g": "PSA 9",
    "usd": 125.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2022-08-17",
+   "g": "CGC 9.5",
+   "usd": 134.0,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -35,6 +41,7 @@
   "eBay"
  ],
  "searched": [
+  "Heritage",
   "eBay"
  ],
  "asOf": "2026-12-06"

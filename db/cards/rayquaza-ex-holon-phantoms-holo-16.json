@@ -42,6 +42,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-07-01",
+   "g": "CGC 8.5",
+   "usd": 375.0,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-03-09",
    "g": "PSA 9",
    "usd": 600.0,
@@ -87,6 +93,7 @@
  "searched": [
   "Fanatics",
   "Goldin",
+  "Heritage",
   "eBay"
  ],
  "asOf": "2026-12-06",

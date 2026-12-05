@@ -36,6 +36,18 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-06-24",
+   "g": "CGC 8.5",
+   "usd": 562.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-04-15",
+   "g": "CGC 7.5",
+   "usd": 194.0,
+   "v": "Heritage (auction)"
+  },
+  {
    "d": "2026-01-22",
    "g": "PSA 9",
    "usd": 575.0,
@@ -52,6 +64,12 @@
    "g": "PSA 7",
    "usd": 191.38,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-08-17",
+   "g": "CGC 9",
+   "usd": 129.0,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
@@ -61,6 +79,7 @@
  ],
  "searched": [
   "Fanatics",
+  "Heritage",
   "eBay"
  ],
  "asOf": "2026-12-06",
