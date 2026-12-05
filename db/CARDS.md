@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1548 cards, 23237 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1554 cards, 23250 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14299,6 +14299,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2026-10-04 at $50
 - **CGC 7**: 1 sale, newest 2026-11-30 at $96
 - **CGC 6**: 1 sale, newest 2026-11-24 at $69
+
+## 2008 Pokémon POP Series 8 Carnivine #7 Reverse Holo (Cracked Ice)
+`carnivine-pop-series-8-reverse-holo-7` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-19 at $15,000
+
+## 2008 Pokémon POP Series 8 Chimchar #12 Reverse Holo (Cracked Ice)
+`chimchar-pop-series-8-reverse-holo-12` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2024-06-28 at $60
+
+## 2008 Pokémon POP Series 8 Happiny #14 Holo
+`happiny-pop-series-8-holo-14` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-09-26 at $80
+- **CGC 9**: 1 sale, newest 2025-10-06 at $50
+- **CGC 8**: 1 sale, newest 2026-08-30 at $50
+
+## 2008 Pokémon POP Series 8 Lucario #2 Holo
+`lucario-pop-series-8-holo-2` · checked 2026-12-05 · -
+
+- **PSA 9**: 3 sales, newest 2025-09-11 at $85
+
+## 2008 Pokémon POP Series 8 Riolu #16 Reverse Holo (Cracked Ice)
+`riolu-pop-series-8-reverse-holo-16` · checked 2026-12-05 · -
+
+- **PSA 6**: 2 sales, newest 2026-12-03 at $150
+
+## 2008 Pokémon POP Series 8 Yanmega #5 Holo
+`yanmega-pop-series-8-holo-5` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2024-08-16 at $100
+- **PSA 8**: 1 sale, newest 2025-06-09 at $50
 
 ## 2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo
 `gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-05 · -

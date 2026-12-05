@@ -1,0 +1,37 @@
+{
+ "id": "carnivine-pop-series-8-reverse-holo-7",
+ "name": "2008 Pokémon POP Series 8 Carnivine #7 Reverse Holo (Cracked Ice)",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CARNIVINE",
+  "REVERSE",
+  "SERIES 8"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 7",
+  "SERIES 9"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 15000,
+   "v": "Fanatics (auction, incl. premium)"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05"
+}

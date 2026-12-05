@@ -1,0 +1,46 @@
+{
+ "id": "yanmega-pop-series-8-holo-5",
+ "name": "2008 Pokémon POP Series 8 Yanmega #5 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "YANMEGA",
+  "HOLO",
+  "SERIES 8"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 7",
+  "SERIES 9",
+  "REVERSE",
+  "CRACKED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-06-09",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-16",
+   "g": "PSA 9",
+   "usd": 99.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "note": "eBay PSA 10 $2,999.99 (8 Mar 2026, fixed price, pop 2) left out: 30x the PSA 9 sales; verify on the lot page."
+}
