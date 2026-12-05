@@ -1,0 +1,79 @@
+{
+ "id": "latios-pop-series-7-holo-4",
+ "name": "2008 Pokémon POP Series 7 Latios #4 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "LATIOS",
+  "HOLO",
+  "SERIES 7"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 6",
+  "SERIES 8"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "CGC 7",
+   "usd": 96,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "CGC 6",
+   "usd": 69,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 2",
+   "usd": 50,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 7",
+   "usd": 299,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 8",
+   "usd": 325,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 6",
+   "usd": 50,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 9",
+   "usd": 1200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 9",
+   "usd": 675,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05"
+}

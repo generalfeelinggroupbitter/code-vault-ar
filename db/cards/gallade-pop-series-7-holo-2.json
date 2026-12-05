@@ -1,0 +1,37 @@
+{
+ "id": "gallade-pop-series-7-holo-2",
+ "name": "2008 Pokémon POP Series 7 Gallade #2 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GALLADE",
+  "HOLO",
+  "SERIES 7"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 6",
+  "SERIES 8"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 2025,
+   "v": "eBay (auction)"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Fanatics",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05"
+}

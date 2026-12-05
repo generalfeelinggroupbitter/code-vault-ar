@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1543 cards, 23216 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1548 cards, 23237 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14262,6 +14262,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-05 · -
 
 - **PSA 10**: 2 sales, newest 2026-12-03 at $3,995
+
+## 2008 Pokémon POP Series 7 Ampharos #1 Holo
+`ampharos-pop-series-7-holo-1` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-11-23 at $1,955
+- **PSA 9**: 1 sale, newest 2025-02-04 at $52
+- **PSA 7**: 1 sale, newest 2026-04-03 at $50
+- **BGS 9**: 1 sale, newest 2026-11-29 at $164
+
+## 2008 Pokémon POP Series 7 Gallade #2 Holo
+`gallade-pop-series-7-holo-2` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-22 at $2,025
+
+## 2008 Pokémon POP Series 7 Kirlia #8 Holo
+`kirlia-pop-series-7-holo-8` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2025-05-13 at $700
+
+## 2008 Pokémon POP Series 7 Latias #3 Holo
+`latias-pop-series-7-holo-3` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2025-12-18 at $90
+- **PSA 7**: 1 sale, newest 2026-07-01 at $122
+- **PSA 6**: 1 sale, newest 2026-09-04 at $80
+- **CGC 9**: 1 sale, newest 2026-11-14 at $235
+
+## 2008 Pokémon POP Series 7 Latios #4 Holo
+`latios-pop-series-7-holo-4` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2026-04-19 at $1,200
+- **PSA 8**: 1 sale, newest 2026-09-20 at $325
+- **PSA 7**: 1 sale, newest 2026-09-30 at $299
+- **PSA 6**: 1 sale, newest 2026-08-28 at $50
+- **PSA 2**: 1 sale, newest 2026-10-04 at $50
+- **CGC 7**: 1 sale, newest 2026-11-30 at $96
+- **CGC 6**: 1 sale, newest 2026-11-24 at $69
 
 ## 2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo
 `gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-05 · -
