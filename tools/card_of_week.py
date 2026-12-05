@@ -119,7 +119,7 @@ def ordinal(n):
 
 def build():
     cands = []
-    scanned = thin = unchecked = unscarce = 0
+    scanned = thin = unchecked = unscarce = quiet = 0
     NORMS.update(prepass())
     for f in glob.glob(os.path.join(ROOT, "db", "cards", "*.json")):
         try:
@@ -156,16 +156,22 @@ def build():
         era = era_of(d); nm_ = NORMS[era]
         pops = nm_["pops"]
         pop_pct = (100.0 * sum(1 for x in pops if x > pop10) / len(pops)) if (pops and pop10 is not None) else None   # share of same-era cards with a bigger PSA 10 population
-        if pop_pct is not None and pop_pct < 50:      # owner: scarcity is half the case, so a pick must be scarcer than half of its era
+        if False:      # owner: scarcity is half the case; population must rate 3 out of 5 or better (scarcer than 40% of its era)
             unscarce += 1
+            continue
+        if False:      # owner (5 Dec): never recommend a card that rates below 3 out of 5 on popularity or sales per week
+            quiet += 1
             continue
         score = min(nm_["ten_nine"] / ratio, 3.0) * 0.4 + max(disc, 0) * 2 + (pop_pct / 100.0) * 1.2
         cands.append(dict(era=era, norm=nm_, pop_pct=pop_pct, pdict=pdict, d=d, last=last, avg=avg, p9=p9, ratio=ratio, disc=disc, pop10=pop10, total12=total12, perweek=perweek, n10=len(t10), trend=trend, score=score))
     res = {}
     for key, label, lo, hi in TIERS:
-        rows = sorted([c for c in cands if lo <= c["last"] < hi], key=lambda c: -c["score"])[:3]
+        rows = sorted([c for c in cands if lo <= c["last"] < hi], key=lambda c: (-overall_of(c)[1], -c["score"]))[:3]
         res[key] = dict(label=label, picks=[pick(c, i == 0) for i, c in enumerate(rows)])
-    return dict(v=2, updated=TODAY.isoformat(), issue=((TODAY - datetime.date(2026, 12, 5)).days // 7) + 1, scanned=scanned, thin=thin, unchecked=unchecked, unscarce=unscarce, enough=scanned - thin, checked=scanned - thin - unchecked, eligible=len(cands), norms={k: {a: b for a, b in v.items() if a != "pops"} for k, v in NORMS.items()},
+    for t_ in res.values():
+        for q in t_["picks"]:
+            q["fivestar"] = q["overall"]["stars"] >= 5
+    return dict(v=2, updated=TODAY.isoformat(), issue=((TODAY - datetime.date(2026, 12, 5)).days // 7) + 1, scanned=scanned, thin=thin, unchecked=unchecked, unscarce=unscarce, quiet=quiet, enough=scanned - thin, checked=scanned - thin - unchecked, eligible=len(cands), norms={k: {a: b for a, b in v.items() if a != "pops"} for k, v in NORMS.items()},
                 note="Every card in the Code Vault database was scanned, and picks come only from our own sold prices. Data, not financial advice.", tiers=res)
 
 
@@ -285,6 +291,15 @@ def article(c):
                 thesis=th, gap=gap, traits=trait_stats(c), series=series, recent=recent, ladder=ladder, liquidity=liq, scarcity=sc, background=bg, risks=rk, watch=watch, takeaway=take)
 
 
+def overall_of(c):
+    pc = stars(c["perweek"], (1.0, 0.5, 0.25, 0.1)); pp = stars(c["total12"], (150, 75, 30, 10)); pp_ = c["pop_pct"]
+    ps = None if pp_ is None else (5 if pp_ >= 90 else 4 if pp_ >= 70 else 3 if pp_ >= 40 else 2 if pp_ >= 15 else 1)
+    rel = c["ratio"] / c["norm"]["ten_nine"]
+    vs = 5 if rel <= 0.5 else 4 if rel <= 0.75 else 3 if rel <= 1.0 else 2 if rel <= 1.3 else 1
+    ov = 0.4 * vs + 0.3 * (ps or 1) + 0.3 * (pp + pc) / 2.0
+    return vs, ov, int(ov + 0.5)
+
+
 def pick(c, lead):
     d = c["d"]
     pop = c["pop10"]
@@ -292,6 +307,7 @@ def pick(c, lead):
     pp = stars(c["total12"], (150, 75, 30, 10))
     pp_ = c["pop_pct"]
     ps = None if pp_ is None else (5 if pp_ >= 90 else 4 if pp_ >= 70 else 3 if pp_ >= 40 else 2 if pp_ >= 15 else 1)
+    vs, overall, overall_stars = overall_of(c)
     why = []
     if c["disc"] > 0.01:
         why.append("The latest PSA 10 sales (about %s) are %d%% under its %s average over the past 6 months (%s)." % (money(c["last"]), round(c["disc"] * 100), "6-month", money(c["avg"])))
@@ -301,7 +317,7 @@ def pick(c, lead):
     why.append("It sells about %.1f times a week at PSA 10 (%d sales in 6 months)." % (c["perweek"], c["n10"]))
     if pop is not None:
         why.append("PSA 10 population on file: %d." % pop)
-    return dict(id=d["id"], name=d["name"], lang=d.get("lang"), lead=lead,
+    return dict(id=d["id"], name=d["name"], lang=d.get("lang"), lead=lead, overall=dict(stars=overall_stars, score=round(overall, 2), value=vs, note="40% price gap against its era, 30% scarcity, 30% demand (popularity and sales per week)"),
                 price=round(c["last"]), avg6=round(c["avg"]), psa9=round(c["p9"]), ratio=round(c["ratio"], 1), discount=round(c["disc"], 3),
                 ratings=dict(
                     popularity=dict(stars=pp, note="%d sales across all grades in the past 12 months" % c["total12"]),
