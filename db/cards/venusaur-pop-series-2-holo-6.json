@@ -39,16 +39,130 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-10-21",
+   "g": "PSA 8",
+   "usd": 399.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 1000.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 1",
+   "usd": 62.4,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 8",
+   "usd": 265.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 7",
+   "usd": 75.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 9",
+   "usd": 650.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-09-22",
    "g": "PSA 10",
    "usd": 6900.0,
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-08-24",
+   "g": "PSA 10",
+   "usd": 5280.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 8",
+   "usd": 81.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 8",
+   "usd": 129.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-04-09",
+   "g": "PSA 8",
+   "usd": 79.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2025-12-29",
+   "g": "PSA 9",
+   "usd": 112.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-10-13",
+   "g": "PSA 10",
+   "usd": 1050.0,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2025-06-24",
    "g": "PSA 9",
    "usd": 68.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-26",
+   "g": "PSA 10",
+   "usd": 336.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-03-04",
+   "g": "PSA 8",
+   "usd": 51.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-10-03",
+   "g": "PSA 9",
+   "usd": 64.8,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-09-18",
+   "g": "PSA 9",
+   "usd": 60.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2022-12-26",
+   "g": "PSA 10",
+   "usd": 300.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2021-06-29",
+   "g": "PSA 10",
+   "usd": 355.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2021-06-29",
+   "g": "PSA 10",
+   "usd": 345.0,
+   "v": "Fanatics (auction)"
   }
  ],
  "searched": [
