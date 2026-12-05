@@ -458,7 +458,9 @@
    "set": "EX Emerald",
    "year": 2005,
    "note": "Gold Stars",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-05",
+   "cards": 66
   },
   {
    "set": "EX Unseen Forces",

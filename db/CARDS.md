@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1801 cards, 24426 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1801 cards, 24427 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15164,7 +15164,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2005 Pokémon EX Emerald Swampert #11 Reverse Holo
 `swampert-ex-emerald-reverse-holo-11` · checked 2026-12-05 · eBay
 
-- **PSA 9**: 1 sale, newest 2026-03-01 at $810
+- **PSA 9**: 2 sales, newest 2026-12-03 at $930
 - **PSA 8**: 1 sale, newest 2026-01-17 at $138
 
 ## 2005 Pokémon EX Emerald Zigzagoon #74 Reverse Holo
