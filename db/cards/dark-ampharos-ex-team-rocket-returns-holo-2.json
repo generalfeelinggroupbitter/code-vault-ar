@@ -1,0 +1,34 @@
+{
+ "id": "dark-ampharos-ex-team-rocket-returns-holo-2",
+ "name": "2004 Pokémon EX Team Rocket Returns Dark Ampharos #2 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DARK AMPHAROS",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-09-06",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "eBay"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "dark-hypno-ex-team-rocket-returns-holo-6",
+ "name": "2004 Pokémon EX Team Rocket Returns Dark Hypno #6 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DARK HYPNO",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-07-16",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 325,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-01-21",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "eBay"
+  }
+ ]
+}

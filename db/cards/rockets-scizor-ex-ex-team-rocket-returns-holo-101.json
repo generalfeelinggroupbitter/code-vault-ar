@@ -1,0 +1,41 @@
+{
+ "id": "rockets-scizor-ex-ex-team-rocket-returns-holo-101",
+ "name": "2004 Pokémon EX Team Rocket Returns Rocket's Scizor ex #101 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S SCIZOR EX",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 4",
+   "usd": 396,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2025-07-15",
+   "g": "PSA 9",
+   "usd": 1075,
+   "v": "eBay"
+  }
+ ]
+}

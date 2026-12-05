@@ -1,0 +1,34 @@
+{
+ "id": "dark-tyranitar-ex-team-rocket-returns-holo-20",
+ "name": "2004 Pokémon EX Team Rocket Returns Dark Tyranitar #20 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DARK TYRANITAR",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-12-23",
+   "g": "PSA 10",
+   "usd": 2100,
+   "v": "eBay"
+  }
+ ]
+}

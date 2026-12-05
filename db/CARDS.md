@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1607 cards, 23524 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1631 cards, 23576 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13826,19 +13826,160 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $16,226
 - **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
 
+## 2004 Pokémon EX Team Rocket Returns Azumarill #1 Holo
+`azumarill-ex-team-rocket-returns-holo-1` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-10-16 at $85
+
+## 2004 Pokémon EX Team Rocket Returns Dark Ampharos #2 Holo
+`dark-ampharos-ex-team-rocket-returns-holo-2` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-09-06 at $100
+
+## 2004 Pokémon EX Team Rocket Returns Dark Crobat #3 Holo
+`dark-crobat-ex-team-rocket-returns-holo-3` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-07-08 at $317
+
+## 2004 Pokémon EX Team Rocket Returns Dark Dragonite #15 Holo
+`dark-dragonite-ex-team-rocket-returns-holo-15` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-11-26 at $570
+- **PSA 9**: 1 sale, newest 2023-06-21 at $375
+- **CGC 9.5**: 1 sale, newest 2023-01-18 at $396
+- **BGS 7.5**: 1 sale, newest 2026-11-30 at $336
+
+## 2004 Pokémon EX Team Rocket Returns Dark Electrode #4 Holo
+`dark-electrode-ex-team-rocket-returns-holo-4` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-07-08 at $248
+
+## 2004 Pokémon EX Team Rocket Returns Dark Hypno #6 Holo
+`dark-hypno-ex-team-rocket-returns-holo-6` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-07-08 at $325
+- **PSA 9**: 2 sales, newest 2025-07-16 at $80
+
+## 2004 Pokémon EX Team Rocket Returns Dark Marowak #7 Holo
+`dark-marowak-ex-team-rocket-returns-holo-7` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-05-12 at $1,600
+- **PSA 9**: 1 sale, newest 2025-12-11 at $135
+
+## 2004 Pokémon EX Team Rocket Returns Dark Slowking #9 Holo
+`dark-slowking-ex-team-rocket-returns-holo-9` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2025-07-13 at $340
+
+## 2004 Pokémon EX Team Rocket Returns Dark Tyranitar #20 Holo
+`dark-tyranitar-ex-team-rocket-returns-holo-20` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-12-23 at $2,100
+
+## 2004 Pokémon EX Team Rocket Returns Gold Star Mudkip #107 Holo
+`mudkip-team-rocket-returns-gold-star-107` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 9**: 1 sale, newest 2025-12-13 at $10,938
+- **PSA 3**: 1 sale, newest 2024-06-19 at $375
+
+## 2004 Pokémon EX Team Rocket Returns Gold Star Treecko #109 Holo
+`treecko-team-rocket-returns-gold-star-109` · checked 2026-12-03 · eBay (3-year)
+
+- **PSA 9**: 1 sale, newest 2025-05-30 at $4,905
+- **PSA 5**: 1 sale, newest 2026-11-30 at $4,560
+- **PSA 4**: 1 sale, newest 2026-12-03 at $4,300
+
+## 2004 Pokémon EX Team Rocket Returns Jumpluff #11 Holo
+`jumpluff-ex-team-rocket-returns-holo-11` · checked 2026-12-05 · -
+
+- **CGC 9.5**: 1 sale, newest 2023-01-18 at $169
+
+## 2004 Pokémon EX Team Rocket Returns Kingdra #12 Holo
+`kingdra-ex-team-rocket-returns-holo-12` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2026-04-04 at $150
+
+## 2004 Pokémon EX Team Rocket Returns Piloswine #13 Holo
+`piloswine-ex-team-rocket-returns-holo-13` · checked 2026-12-05 · -
+
+- **CGC 9.5**: 1 sale, newest 2023-01-18 at $216
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Articuno ex #96 Holo
+`rockets-articuno-ex-ex-team-rocket-returns-holo-96` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-03-10 at $1,065
+- **PSA 9**: 1 sale, newest 2024-01-30 at $282
+- **CGC 10**: 1 sale, newest 2026-05-14 at $1,875
+- **CGC 7.5**: 1 sale, newest 2026-05-06 at $475
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Hitmonchan ex #98 Holo
+`rockets-hitmonchan-ex-ex-team-rocket-returns-holo-98` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-07-20 at $1,775
+- **PSA 9**: 1 sale, newest 2025-08-21 at $466
+- **PSA 7**: 1 sale, newest 2026-11-30 at $396
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Mewtwo ex #99 Holo
+`rockets-mewtwo-ex-ex-team-rocket-returns-holo-99` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2025-07-20 at $7,435
+- **CGC 9**: 1 sale, newest 2026-05-13 at $1,750
+- **CGC 8.5**: 1 sale, newest 2025-03-26 at $1,000
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Moltres ex #100 Holo
+`rockets-moltres-ex-ex-team-rocket-returns-holo-100` · checked 2026-12-05 · -
+
+- **CGC 8.5**: 1 sale, newest 2026-05-13 at $438
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Scizor ex #101 Holo
+`rockets-scizor-ex-ex-team-rocket-returns-holo-101` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-07-15 at $1,075
+- **PSA 4**: 1 sale, newest 2026-11-30 at $396
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Scyther ex #102 Holo
+`rockets-scyther-ex-ex-team-rocket-returns-holo-102` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-10-06 at $800
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Sneasel ex #103 Holo
+`rockets-sneasel-ex-ex-team-rocket-returns-holo-103` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2024-04-13 at $180
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Snorlax ex #104 Holo
+`rockets-snorlax-ex-ex-team-rocket-returns-holo-104` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-05-07 at $24,000
+- **PSA 4**: 1 sale, newest 2026-11-30 at $1,290
+- **CGC 8**: 1 sale, newest 2024-07-03 at $362
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Suicune ex #105 Holo
+`rockets-suicune-ex-ex-team-rocket-returns-holo-105` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2025-09-11 at $1,400
+
+## 2004 Pokémon EX Team Rocket Returns Rocket's Zapdos ex #106 Holo
+`rockets-zapdos-ex-ex-team-rocket-returns-holo-106` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-03-06 at $5,000
+- **CGC 8**: 1 sale, newest 2026-06-24 at $525
+
 ## 2004 Pokémon EX Team Rocket Returns Torchic Gold Star #108
 `torchic-team-rocket-returns-gold-star-108` · checked 2026-12-03 · eBay (3-year)
 > ⚠️ PSA 2 sells above PSA 3 ($12,500 vs $8,000): check those sales are this card and grade
-> ⚠️ PSA 6 sells above PSA 7 ($23,600 vs $14,000): check those sales are this card and grade
 
+- **PSA 10**: 1 sale, newest 2024-12-07 at $35,000
 - **PSA 8**: 3 sales, newest 2026-11-21 at $22,700
 - **PSA 7**: 9 sales, newest 2026-11-25 at $13,999
-- **PSA 6**: 8 sales, newest 2026-11-02 at $10,600
+- **PSA 6**: 9 sales, newest 2026-11-30 at $9,300
 - **PSA 5**: 8 sales, newest 2026-11-29 at $8,100
 - **PSA 4**: 6 sales, newest 2026-11-29 at $6,855
 - **PSA 3**: 3 sales, newest 2026-11-05 at $7,501
 - **PSA 2**: 5 sales, newest 2026-11-28 at $3,200
 - **PSA 1**: 5 sales, newest 2026-11-22 at $4,150
+- **CGC 3**: 1 sale, newest 2022-09-14 at $480
+- **CGC Pristine 10**: 1 sale, newest 2024-12-07 at $21,875
 - **PSA 8.5**: 1 sale, newest 2026-11-23 at $23,322
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo 1st Edition

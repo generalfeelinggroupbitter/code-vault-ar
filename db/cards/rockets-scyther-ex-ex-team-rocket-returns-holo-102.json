@@ -1,0 +1,34 @@
+{
+ "id": "rockets-scyther-ex-ex-team-rocket-returns-holo-102",
+ "name": "2004 Pokémon EX Team Rocket Returns Rocket's Scyther ex #102 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S SCYTHER EX",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-10-06",
+   "g": "PSA 9",
+   "usd": 800,
+   "v": "eBay"
+  }
+ ]
+}

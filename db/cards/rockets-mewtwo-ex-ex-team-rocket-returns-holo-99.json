@@ -1,0 +1,47 @@
+{
+ "id": "rockets-mewtwo-ex-ex-team-rocket-returns-holo-99",
+ "name": "2004 Pokémon EX Team Rocket Returns Rocket's Mewtwo ex #99 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S MEWTWO EX",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-05-13",
+   "g": "CGC 9",
+   "usd": 1750,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-07-20",
+   "g": "PSA 10",
+   "usd": 7435,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-26",
+   "g": "CGC 8.5",
+   "usd": 1000,
+   "v": "Heritage"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "dark-slowking-ex-team-rocket-returns-holo-9",
+ "name": "2004 Pokémon EX Team Rocket Returns Dark Slowking #9 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DARK SLOWKING",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-07-13",
+   "g": "PSA 10",
+   "usd": 340,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 335,
+   "v": "eBay"
+  }
+ ]
+}

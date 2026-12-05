@@ -1,0 +1,34 @@
+{
+ "id": "jumpluff-ex-team-rocket-returns-holo-11",
+ "name": "2004 Pokémon EX Team Rocket Returns Jumpluff #11 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "JUMPLUFF",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2023-01-18",
+   "g": "CGC 9.5",
+   "usd": 169,
+   "v": "Heritage"
+  }
+ ]
+}

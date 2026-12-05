@@ -1,0 +1,53 @@
+{
+ "id": "rockets-articuno-ex-ex-team-rocket-returns-holo-96",
+ "name": "2004 Pokémon EX Team Rocket Returns Rocket's Articuno ex #96 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S ARTICUNO EX",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-05-14",
+   "g": "CGC 10",
+   "usd": 1875,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "CGC 7.5",
+   "usd": 475,
+   "v": "Heritage"
+  },
+  {
+   "d": "2024-03-10",
+   "g": "PSA 10",
+   "usd": 1065,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-01-30",
+   "g": "PSA 9",
+   "usd": 282,
+   "v": "eBay"
+  }
+ ]
+}

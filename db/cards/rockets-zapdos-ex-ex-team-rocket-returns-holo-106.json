@@ -1,0 +1,41 @@
+{
+ "id": "rockets-zapdos-ex-ex-team-rocket-returns-holo-106",
+ "name": "2004 Pokémon EX Team Rocket Returns Rocket's Zapdos ex #106 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S ZAPDOS EX",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay",
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-06-24",
+   "g": "CGC 8",
+   "usd": 525,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-03-06",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "eBay"
+  }
+ ]
+}

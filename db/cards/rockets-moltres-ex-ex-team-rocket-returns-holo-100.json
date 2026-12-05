@@ -1,0 +1,34 @@
+{
+ "id": "rockets-moltres-ex-ex-team-rocket-returns-holo-100",
+ "name": "2004 Pokémon EX Team Rocket Returns Rocket's Moltres ex #100 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S MOLTRES EX",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "Heritage"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-05-13",
+   "g": "CGC 8.5",
+   "usd": 437.5,
+   "v": "Heritage"
+  }
+ ]
+}

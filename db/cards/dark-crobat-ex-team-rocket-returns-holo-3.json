@@ -1,0 +1,34 @@
+{
+ "id": "dark-crobat-ex-team-rocket-returns-holo-3",
+ "name": "2004 Pokémon EX Team Rocket Returns Dark Crobat #3 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DARK CROBAT",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 317,
+   "v": "eBay"
+  }
+ ]
+}

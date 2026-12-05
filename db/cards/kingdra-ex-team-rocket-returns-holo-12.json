@@ -1,0 +1,40 @@
+{
+ "id": "kingdra-ex-team-rocket-returns-holo-12",
+ "name": "2004 Pokémon EX Team Rocket Returns Kingdra #12 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KINGDRA",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-04-04",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-22",
+   "g": "PSA 9",
+   "usd": 115,
+   "v": "eBay"
+  }
+ ]
+}
