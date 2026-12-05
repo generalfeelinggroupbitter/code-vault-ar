@@ -1,0 +1,62 @@
+{
+ "id": "venusaur-pop-series-2-holo-6",
+ "name": "2005 Pokémon POP Series 2 Venusaur #6 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "VENUSAUR",
+  "POP",
+  "SERIES 2",
+  "6"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 9500.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 1",
+   "usd": 92.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 9",
+   "usd": 468.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 6900.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-24",
+   "g": "PSA 9",
+   "usd": 68.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}

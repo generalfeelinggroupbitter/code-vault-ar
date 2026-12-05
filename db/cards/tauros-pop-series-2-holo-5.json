@@ -1,0 +1,44 @@
+{
+ "id": "tauros-pop-series-2-holo-5",
+ "name": "2005 Pokémon POP Series 2 Tauros #5 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "TAUROS",
+  "POP",
+  "SERIES 2",
+  "5"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 2130.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 3720.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}

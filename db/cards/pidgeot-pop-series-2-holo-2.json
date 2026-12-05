@@ -1,0 +1,44 @@
+{
+ "id": "pidgeot-pop-series-2-holo-2",
+ "name": "2005 Pokémon POP Series 2 Pidgeot #2 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PIDGEOT",
+  "POP",
+  "SERIES 2",
+  "2"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 210.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 10",
+   "usd": 2550.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "suicune-pop-series-2-holo-4",
+ "name": "2005 Pokémon POP Series 2 Suicune #4 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SUICUNE",
+  "POP",
+  "SERIES 2",
+  "4"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 7",
+   "usd": 300.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 8",
+   "usd": 252.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 8",
+   "usd": 475.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 1920.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 3",
+   "usd": 54.0,
+   "v": "eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}

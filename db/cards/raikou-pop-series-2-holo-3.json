@@ -1,0 +1,38 @@
+{
+ "id": "raikou-pop-series-2-holo-3",
+ "name": "2005 Pokémon POP Series 2 Raikou #3 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "RAIKOU",
+  "POP",
+  "SERIES 2",
+  "3"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 1",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 2880.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "asOf": "2026-12-05"
+}

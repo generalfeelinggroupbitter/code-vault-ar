@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1517 cards, 22893 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1524 cards, 22982 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13767,6 +13767,57 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 5**: 1 sale, newest 2026-05-09 at $900
 - **PSA 1**: 1 sale, newest 2026-11-06 at $1,675
+
+## 2005 Pokémon POP Series 2 Celebi ex #17 Holo
+`celebi-ex-pop-series-2-holo-17` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-23 at $90,000
+- **PSA 9**: 6 sales, newest 2026-11-30 at $3,360
+- **PSA 8**: 19 sales, newest 2026-12-03 at $2,905
+- **PSA 7**: 11 sales, newest 2026-12-01 at $415
+- **PSA 6**: 10 sales, newest 2026-11-19 at $400
+- **PSA 5**: 11 sales, newest 2026-11-28 at $170
+- **PSA 4**: 5 sales, newest 2026-12-02 at $106
+- **PSA 2**: 1 sale, newest 2026-07-16 at $64
+- **PSA 1**: 4 sales, newest 2026-09-29 at $142
+
+## 2005 Pokémon POP Series 2 Entei #1 Holo
+`entei-pop-series-2-holo-1` · checked 2026-12-05 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-23 at $720
+- **PSA 7**: 1 sale, newest 2026-11-09 at $94
+- **PSA 1**: 1 sale, newest 2026-04-05 at $100
+
+## 2005 Pokémon POP Series 2 Pidgeot #2 Holo
+`pidgeot-pop-series-2-holo-2` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-03-29 at $2,550
+- **PSA 9**: 1 sale, newest 2026-11-02 at $210
+
+## 2005 Pokémon POP Series 2 Raikou #3 Holo
+`raikou-pop-series-2-holo-3` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-02 at $2,880
+
+## 2005 Pokémon POP Series 2 Suicune #4 Holo
+`suicune-pop-series-2-holo-4` · checked 2026-12-05 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-02 at $1,920
+- **PSA 8**: 2 sales, newest 2026-11-16 at $252
+- **PSA 7**: 1 sale, newest 2026-12-02 at $300
+- **PSA 3**: 1 sale, newest 2026-10-13 at $54
+
+## 2005 Pokémon POP Series 2 Tauros #5 Holo
+`tauros-pop-series-2-holo-5` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-16 at $2,130
+
+## 2005 Pokémon POP Series 2 Venusaur #6 Holo
+`venusaur-pop-series-2-holo-6` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $9,500
+- **PSA 9**: 2 sales, newest 2026-11-23 at $468
+- **PSA 1**: 1 sale, newest 2026-11-27 at $92
 
 ## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
 `alakazam-crystal-guardians-gold-star-99` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
