@@ -1,0 +1,35 @@
+{
+ "id": "rockets-entei-ex-ex-team-rocket-returns-holo-97",
+ "sales": [
+  {
+   "d": "2025-06-17",
+   "g": "PSA 8",
+   "usd": 499.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "name": "2004 Pokémon EX Team Rocket Returns Rocket's Entei ex #97 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ROCKET'S ENTEI EX",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "auction"
+}

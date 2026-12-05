@@ -1,0 +1,35 @@
+{
+ "id": "dark-octillery-ex-team-rocket-returns-holo-8",
+ "name": "2004 Pokémon EX Team Rocket Returns Dark Octillery #8 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DARK OCTILLERY",
+  "TEAM ROCKET RETURNS",
+  "HOLO"
+ ],
+ "not": [
+  "SWIRL",
+  "AUTO",
+  "SIGNED",
+  "JAPANESE",
+  "SPANISH",
+  "CHAMPIONSHIP",
+  "REVERSE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-05",
+   "g": "CGC 10",
+   "usd": 240,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "why": "auction"
+}

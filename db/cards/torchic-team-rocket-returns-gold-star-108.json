@@ -316,6 +316,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-08-27",
+   "g": "PSA 8",
+   "usd": 9000,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2024-12-07",
    "g": "PSA 10",
    "usd": 35000,
@@ -339,7 +345,7 @@
  "sources": [
   "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-05",
  "why": "grail",
  "lang": "en",
  "flags": [
