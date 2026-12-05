@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-21",
+   "g": "CGC 10",
+   "usd": 269,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-09-09",
    "g": "PSA 10",
    "usd": 850,
@@ -24,17 +30,19 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay",
+  "Fanatics",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay",
-  "Goldin",
   "Alt",
-  "Heritage"
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
  ]
 }

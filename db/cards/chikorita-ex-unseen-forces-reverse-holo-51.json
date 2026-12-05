@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "Fanatics Collect (auction, with buyer's premium)"
+  },
+  {
    "d": "2026-10-15",
    "g": "PSA 10",
    "usd": 4499.99,
@@ -35,18 +41,20 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay",
+  "Fanatics",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay",
-  "Goldin",
   "Alt",
-  "Heritage"
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "note": "PSA 10 $4,500 on 2026-10-15 is more than 2x the next sale, lot page not checked"
 }

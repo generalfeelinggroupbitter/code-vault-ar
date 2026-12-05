@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1863 cards, 24597 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1876 cards, 24785 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15179,25 +15179,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-04-06 at $450
 - **PSA 9**: 1 sale, newest 2025-09-24 at $128
 
+## 2005 Pokémon EX Unseen Forces Ariados #2 Holo
+`ariados-ex-unseen-forces-holo-2` · checked 2026-12-05 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $810
+
 ## 2005 Pokémon EX Unseen Forces Bellossom #3 Holo
 `bellossom-ex-unseen-forces-holo-3` · checked 2026-12-05 · eBay, Goldin, Heritage
 
 - **PSA 10**: 1 sale, newest 2023-09-13 at $75
 
 ## 2005 Pokémon EX Unseen Forces Bellossom #3 Reverse Holo
-`bellossom-ex-unseen-forces-reverse-holo-3` · checked 2026-12-05 · eBay, Goldin, Heritage
+`bellossom-ex-unseen-forces-reverse-holo-3` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2023-09-13 at $75
+- **PSA 8**: 1 sale, newest 2026-11-16 at $106
 
 ## 2005 Pokémon EX Unseen Forces Blissey ex #101 Holo
-`blissey-ex-ex-unseen-forces-holo-101` · checked 2026-12-05 · eBay, Goldin, Heritage
+`blissey-ex-ex-unseen-forces-holo-101` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 9**: 1 sale, newest 2024-03-02 at $120
+- **PSA 10**: 1 sale, newest 2026-11-30 at $29,400
+- **PSA 9**: 3 sales, newest 2026-11-23 at $420
 
 ## 2005 Pokémon EX Unseen Forces Celebi ex #117 Holo
-`celebi-ex-ex-unseen-forces-holo-117` · checked 2026-12-05 · eBay, Goldin, Heritage
+`celebi-ex-ex-unseen-forces-holo-117` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 9**: 1 sale, newest 2023-07-19 at $600
+- **PSA 9**: 2 sales, newest 2026-11-23 at $5,520
+- **PSA 6**: 2 sales, newest 2026-11-30 at $1,260
+- **CGC 5.5**: 1 sale, newest 2026-11-11 at $750
 
 ## 2005 Pokémon EX Unseen Forces Chansey #20 Reverse Holo
 `chansey-ex-unseen-forces-reverse-holo-20` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15205,58 +15214,83 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-01-13 at $149
 
 ## 2005 Pokémon EX Unseen Forces Chikorita #51 Reverse Holo
-`chikorita-ex-unseen-forces-reverse-holo-51` · checked 2026-12-05 · eBay, Goldin, Heritage
+`chikorita-ex-unseen-forces-reverse-holo-51` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 3 sales, newest 2026-10-15 at $4,500
+- **PSA 9**: 1 sale, newest 2026-11-16 at $300
+
+## 2005 Pokémon EX Unseen Forces Clefable #36 Reverse Holo
+`clefable-ex-unseen-forces-reverse-holo-36` · checked 2026-12-05 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-09 at $222
+- **CGC 8**: 1 sale, newest 2026-11-23 at $50
 
 ## 2005 Pokémon EX Unseen Forces Cyndaquil #54 Reverse Holo
-`cyndaquil-ex-unseen-forces-reverse-holo-54` · checked 2026-12-05 · eBay, Goldin, Heritage
+`cyndaquil-ex-unseen-forces-reverse-holo-54` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2025-11-21 at $800
+- **PSA 10**: 2 sales, newest 2026-11-23 at $6,900
+- **PSA 9**: 1 sale, newest 2026-11-16 at $600
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $180
 
 ## 2005 Pokémon EX Unseen Forces Eevee #55 Reverse Holo
-`eevee-ex-unseen-forces-reverse-holo-55` · checked 2026-12-05 · eBay, Goldin, Heritage
+`eevee-ex-unseen-forces-reverse-holo-55` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 2 sales, newest 2026-03-12 at $4,800
 - **PSA 9**: 3 sales, newest 2026-01-02 at $130
+- **CGC 7**: 1 sale, newest 2026-11-09 at $156
+- **CGC 7.5**: 1 sale, newest 2026-12-03 at $78
 
 ## 2005 Pokémon EX Unseen Forces Entei #113 Gold Star Holo
-`entei-ex-unseen-forces-gold-star-holo-113` · checked 2026-12-05 · eBay, Goldin, Heritage
+`entei-ex-unseen-forces-gold-star-holo-113` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 5 sales, newest 2026-03-19 at $6,999
-- **PSA 9**: 5 sales, newest 2025-12-18 at $1,050
-- **PSA 8**: 2 sales, newest 2025-12-04 at $932
-- **CGC 10**: 1 sale, newest 2024-02-16 at $690
+- **PSA 10**: 7 sales, newest 2026-11-16 at $14,400
+- **PSA 9**: 11 sales, newest 2026-11-30 at $3,000
+- **PSA 8**: 6 sales, newest 2026-11-23 at $1,950
+- **PSA 7**: 2 sales, newest 2026-11-30 at $1,530
+- **CGC 10**: 2 sales, newest 2026-11-16 at $2,880
 - **CGC 9.5**: 1 sale, newest 2022-11-18 at $420
+- **BGS 9.5**: 1 sale, newest 2026-11-09 at $3,720
 - **CGC 7.5**: 1 sale, newest 2025-07-31 at $670
 
 ## 2005 Pokémon EX Unseen Forces Espeon ex #102 Holo
-`espeon-ex-ex-unseen-forces-holo-102` · checked 2026-12-05 · eBay, Goldin, Heritage
+`espeon-ex-ex-unseen-forces-holo-102` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 2 sales, newest 2026-03-15 at $20,500
-- **PSA 9**: 1 sale, newest 2025-08-24 at $2,375
+- **PSA 9**: 2 sales, newest 2026-11-16 at $6,900
 - **PSA 8**: 2 sales, newest 2026-01-14 at $1,300
+- **PSA 7**: 1 sale, newest 2026-11-16 at $2,010
+- **BGS 9**: 1 sale, newest 2026-11-30 at $2,880
+- **BGS 8**: 1 sale, newest 2026-11-30 at $1,770
+
+## 2005 Pokémon EX Unseen Forces Feraligatr #4 Holo
+`feraligatr-ex-unseen-forces-holo-4` · checked 2026-12-05 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-23 at $930
 
 ## 2005 Pokémon EX Unseen Forces Feraligatr #4 Reverse Holo
-`feraligatr-ex-unseen-forces-reverse-holo-4` · checked 2026-12-05 · eBay, Goldin, Heritage
+`feraligatr-ex-unseen-forces-reverse-holo-4` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-08-18 at $4,800
+- **PSA 10**: 2 sales, newest 2026-11-23 at $12,600
+- **PSA 1**: 1 sale, newest 2026-11-09 at $132
 
 ## 2005 Pokémon EX Unseen Forces Feraligatr ex #103 Holo
-`feraligatr-ex-ex-unseen-forces-holo-103` · checked 2026-12-05 · eBay, Goldin, Heritage
+`feraligatr-ex-ex-unseen-forces-holo-103` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-02-16 at $4,000
-- **PSA 9**: 1 sale, newest 2025-08-29 at $347
+- **PSA 10**: 2 sales, newest 2026-11-09 at $8,700
+- **PSA 9**: 5 sales, newest 2026-11-30 at $1,080
+- **PSA 6**: 1 sale, newest 2026-11-09 at $276
 
 ## 2005 Pokémon EX Unseen Forces Flareon #5 Holo
-`flareon-ex-unseen-forces-holo-5` · checked 2026-12-05 · eBay, Goldin, Heritage
+`flareon-ex-unseen-forces-holo-5` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2026-09-17 at $5,000
-- **PSA 9**: 1 sale, newest 2025-09-24 at $122
+- **PSA 9**: 2 sales, newest 2026-11-23 at $540
 
 ## 2005 Pokémon EX Unseen Forces Flareon #5 Reverse Holo
-`flareon-ex-unseen-forces-reverse-holo-5` · checked 2026-12-05 · eBay, Goldin, Heritage
+`flareon-ex-unseen-forces-reverse-holo-5` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
+- **PSA 10**: 1 sale, newest 2026-11-16 at $5,520
+- **PSA 9**: 1 sale, newest 2026-11-25 at $1,395
 - **CGC 10**: 1 sale, newest 2025-08-30 at $248
 
 ## 2005 Pokémon EX Unseen Forces Forretress #6 Holo
@@ -15265,9 +15299,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-09-30 at $1,575
 
 ## 2005 Pokémon EX Unseen Forces Hitmonlee #25 Reverse Holo
-`hitmonlee-ex-unseen-forces-reverse-holo-25` · checked 2026-12-05 · eBay, Goldin, Heritage
+`hitmonlee-ex-unseen-forces-reverse-holo-25` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 2 sales, newest 2025-12-19 at $650
+- **PSA 9**: 1 sale, newest 2026-11-23 at $384
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $162
 
 ## 2005 Pokémon EX Unseen Forces Hitmontop #26 Reverse Holo
 `hitmontop-ex-unseen-forces-reverse-holo-26` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15282,21 +15318,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-02-18 at $387
 
 ## 2005 Pokémon EX Unseen Forces Ho-Oh #27 Reverse Holo
-`ho-oh-ex-unseen-forces-reverse-holo-27` · checked 2026-12-05 · eBay, Goldin, Heritage
+`ho-oh-ex-unseen-forces-reverse-holo-27` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 9**: 1 sale, newest 2025-12-01 at $500
 - **PSA 8**: 1 sale, newest 2025-11-10 at $110
+- **CGC 6**: 1 sale, newest 2026-11-23 at $98
 
 ## 2005 Pokémon EX Unseen Forces Ho-Oh ex #104 Holo
-`ho-oh-ex-ex-unseen-forces-holo-104` · checked 2026-12-05 · eBay, Goldin, Heritage
+`ho-oh-ex-ex-unseen-forces-holo-104` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 9**: 1 sale, newest 2026-02-17 at $595
+- **PSA 10**: 1 sale, newest 2026-11-16 at $24,000
+- **PSA 9**: 4 sales, newest 2026-11-23 at $1,830
 - **PSA 8**: 1 sale, newest 2025-06-10 at $232
+- **PSA 7**: 1 sale, newest 2026-11-13 at $999
+- **CGC 6.5**: 1 sale, newest 2026-11-23 at $162
 
 ## 2005 Pokémon EX Unseen Forces Houndoom #7 Holo
-`houndoom-ex-unseen-forces-holo-7` · checked 2026-12-05 · eBay, Goldin, Heritage
+`houndoom-ex-unseen-forces-holo-7` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-03-11 at $1,725
+- **PSA 10**: 2 sales, newest 2026-11-09 at $6,000
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $79
+
+## 2005 Pokémon EX Unseen Forces Houndoom #7 Reverse Holo
+`houndoom-ex-unseen-forces-reverse-holo-7` · checked 2026-12-05 · Fanatics
+
+- **PSA 8**: 1 sale, newest 2026-11-09 at $372
+- **PSA 7**: 2 sales, newest 2026-11-30 at $126
+
+## 2005 Pokémon EX Unseen Forces Jolteon #8 Holo
+`jolteon-ex-unseen-forces-holo-8` · checked 2026-12-05 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-09 at $3,120
 
 ## 2005 Pokémon EX Unseen Forces Jolteon #8 Reverse Holo
 `jolteon-ex-unseen-forces-reverse-holo-8` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15304,37 +15356,57 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-02-15 at $2,000
 
 ## 2005 Pokémon EX Unseen Forces Lanturn #40 Reverse Holo
-`lanturn-ex-unseen-forces-reverse-holo-40` · checked 2026-12-05 · eBay, Goldin, Heritage
+`lanturn-ex-unseen-forces-reverse-holo-40` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 2 sales, newest 2026-10-06 at $5,500
+- **PSA 7**: 1 sale, newest 2026-11-30 at $86
 
 ## 2005 Pokémon EX Unseen Forces Larvitar #61 Reverse Holo
-`larvitar-ex-unseen-forces-reverse-holo-61` · checked 2026-12-05 · eBay, Goldin, Heritage
+`larvitar-ex-unseen-forces-reverse-holo-61` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2026-10-16 at $5,655
+- **PSA 9**: 1 sale, newest 2026-11-16 at $264
 
 ## 2005 Pokémon EX Unseen Forces Lugia #29 Holo
-`lugia-ex-unseen-forces-holo-29` · checked 2026-12-05 · eBay, Goldin, Heritage
+`lugia-ex-unseen-forces-holo-29` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 8**: 1 sale, newest 2026-03-11 at $175
+- **PSA 9**: 1 sale, newest 2026-11-30 at $1,290
+- **PSA 8**: 3 sales, newest 2026-12-02 at $115
+- **PSA 7**: 1 sale, newest 2026-11-23 at $216
+- **PSA 6**: 1 sale, newest 2026-11-09 at $138
+- **CGC 10**: 2 sales, newest 2026-11-30 at $168
+- **BGS 9.5**: 1 sale, newest 2026-11-09 at $2,040
 
 ## 2005 Pokémon EX Unseen Forces Lugia #29 Reverse Holo
-`lugia-ex-unseen-forces-reverse-holo-29` · checked 2026-12-05 · eBay, Goldin, Heritage
+`lugia-ex-unseen-forces-reverse-holo-29` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $18,100
+- **PSA 10**: 2 sales, newest 2026-12-01 at $18,100
 - **PSA 9**: 2 sales, newest 2025-12-01 at $550
+- **PSA 8**: 1 sale, newest 2026-11-16 at $1,110
+- **PSA 3**: 1 sale, newest 2026-11-23 at $300
 
 ## 2005 Pokémon EX Unseen Forces Lugia ex #105 Holo
-`lugia-ex-ex-unseen-forces-holo-105` · checked 2026-12-05 · eBay, Goldin, Heritage
+`lugia-ex-ex-unseen-forces-holo-105` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2024-05-18 at $3,500
-- **PSA 9**: 2 sales, newest 2025-08-29 at $2,467
-- **PSA 8**: 2 sales, newest 2025-09-17 at $1,300
+- **PSA 10**: 3 sales, newest 2026-11-20 at $99,000
+- **PSA 9**: 5 sales, newest 2026-11-30 at $8,400
+- **PSA 8**: 4 sales, newest 2026-11-09 at $3,360
+- **PSA 7**: 1 sale, newest 2026-11-16 at $2,190
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $1,770
+- **CGC 8**: 1 sale, newest 2026-11-11 at $3,100
+- **BGS 9**: 1 sale, newest 2026-11-23 at $3,600
+- **CGC 1**: 1 sale, newest 2026-11-23 at $222
+
+## 2005 Pokémon EX Unseen Forces Magcargo #41 Reverse Holo
+`magcargo-ex-unseen-forces-reverse-holo-41` · checked 2026-12-05 · Fanatics
+
+- **CGC 10**: 1 sale, newest 2026-11-16 at $252
 
 ## 2005 Pokémon EX Unseen Forces Meganium #9 Holo
-`meganium-ex-unseen-forces-holo-9` · checked 2026-12-05 · eBay, Goldin, Heritage
+`meganium-ex-unseen-forces-holo-9` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 3 sales, newest 2025-12-03 at $240
+- **PSA 10**: 4 sales, newest 2026-11-24 at $1,750
+- **CGC 9**: 1 sale, newest 2026-11-12 at $65
 
 ## 2005 Pokémon EX Unseen Forces Meganium #9 Reverse Holo
 `meganium-ex-unseen-forces-reverse-holo-9` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15342,20 +15414,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-06-11 at $288
 
 ## 2005 Pokémon EX Unseen Forces Meganium ex #106 Holo
-`meganium-ex-ex-unseen-forces-holo-106` · checked 2026-12-05 · eBay, Goldin, Heritage
+`meganium-ex-ex-unseen-forces-holo-106` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 3 sales, newest 2025-11-07 at $2,399
-- **PSA 9**: 1 sale, newest 2025-09-13 at $250
+- **PSA 10**: 5 sales, newest 2026-11-30 at $10,200
+- **PSA 9**: 2 sales, newest 2026-11-23 at $564
+- **CGC 8**: 1 sale, newest 2026-11-16 at $210
+- **CGC 4**: 1 sale, newest 2026-11-23 at $60
+- **CGC 6**: 1 sale, newest 2026-11-16 at $84
 
 ## 2005 Pokémon EX Unseen Forces Miltank #42 Reverse Holo
-`miltank-ex-unseen-forces-reverse-holo-42` · checked 2026-12-05 · eBay, Goldin, Heritage
+`miltank-ex-unseen-forces-reverse-holo-42` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 9**: 1 sale, newest 2026-01-31 at $114
+- **PSA 9**: 2 sales, newest 2026-11-23 at $504
 
 ## 2005 Pokémon EX Unseen Forces Octillery #10 Holo
-`octillery-ex-unseen-forces-holo-10` · checked 2026-12-05 · eBay, Goldin, Heritage
+`octillery-ex-unseen-forces-holo-10` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
+- **PSA 10**: 1 sale, newest 2026-11-16 at $900
 - **PSA 9**: 2 sales, newest 2026-11-16 at $150
+
+## 2005 Pokémon EX Unseen Forces Onix #65 Reverse Holo
+`onix-ex-unseen-forces-reverse-holo-65` · checked 2026-12-05 · Fanatics
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $348
+- **CGC 9**: 1 sale, newest 2026-11-30 at $138
 
 ## 2005 Pokémon EX Unseen Forces Pineco #66 Reverse Holo
 `pineco-ex-unseen-forces-reverse-holo-66` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15367,10 +15449,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-08 at $3,650
 
+## 2005 Pokémon EX Unseen Forces Politoed ex #107 Holo
+`politoed-ex-ex-unseen-forces-holo-107` · checked 2026-12-05 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-09 at $870
+- **PSA 8**: 1 sale, newest 2026-11-09 at $408
+- **PSA 6**: 1 sale, newest 2026-11-09 at $198
+
 ## 2005 Pokémon EX Unseen Forces Poliwrath #11 Holo
-`poliwrath-ex-unseen-forces-holo-11` · checked 2026-12-05 · eBay, Goldin, Heritage
+`poliwrath-ex-unseen-forces-holo-11` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 2 sales, newest 2025-12-28 at $1,500
+- **CGC 9**: 1 sale, newest 2026-11-16 at $126
 
 ## 2005 Pokémon EX Unseen Forces Porygon2 #12 Holo
 `porygon2-ex-unseen-forces-holo-12` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15382,42 +15472,69 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-02-10 at $1,000
 
-## 2005 Pokémon EX Unseen Forces Raikou #114 Gold Star Holo
-`raikou-ex-unseen-forces-gold-star-holo-114` · checked 2026-12-05 · eBay, Goldin, Heritage
+## 2005 Pokémon EX Unseen Forces Quilava #45 Reverse Holo
+`quilava-ex-unseen-forces-reverse-holo-45` · checked 2026-12-05 · Fanatics
 
-- **PSA 10**: 5 sales, newest 2026-08-05 at $15,000
-- **PSA 9**: 6 sales, newest 2025-12-13 at $1,376
-- **PSA 8**: 1 sale, newest 2025-12-13 at $950
+- **PSA 7**: 1 sale, newest 2026-11-30 at $77
+
+## 2005 Pokémon EX Unseen Forces Raikou #114 Gold Star Holo
+`raikou-ex-unseen-forces-gold-star-holo-114` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
+
+- **PSA 10**: 10 sales, newest 2026-11-30 at $14,400
+- **PSA 9**: 9 sales, newest 2026-11-09 at $3,960
+- **PSA 8**: 3 sales, newest 2026-11-30 at $1,800
+- **PSA 7**: 2 sales, newest 2026-11-23 at $2,100
+- **PSA 6**: 1 sale, newest 2026-11-30 at $1,500
 - **PSA 1**: 1 sale, newest 2025-09-11 at $699
 - **CGC 10**: 1 sale, newest 2026-03-16 at $2,000
 - **CGC 9.5**: 1 sale, newest 2022-11-18 at $433
 - **CGC Pristine 10**: 1 sale, newest 2022-07-15 at $732
+- **PSA 8.5**: 1 sale, newest 2026-11-09 at $3,120
 
 ## 2005 Pokémon EX Unseen Forces Rocket's Persian ex #116 Holo
-`rockets-persian-ex-ex-unseen-forces-holo-116` · checked 2026-12-05 · eBay, Goldin, Heritage
+`rockets-persian-ex-ex-unseen-forces-holo-116` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2026-11-10 at $10,000
-- **PSA 9**: 2 sales, newest 2025-09-26 at $395
+- **PSA 9**: 4 sales, newest 2026-11-30 at $840
+- **PSA 8**: 1 sale, newest 2026-11-16 at $324
+- **PSA 7**: 1 sale, newest 2026-11-09 at $204
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $384
+- **BGS 9**: 1 sale, newest 2026-11-23 at $324
 
 ## 2005 Pokémon EX Unseen Forces Scizor ex #108 Holo
-`scizor-ex-ex-unseen-forces-holo-108` · checked 2026-12-05 · eBay, Goldin, Heritage
+`scizor-ex-ex-unseen-forces-holo-108` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
+- **PSA 9**: 1 sale, newest 2026-11-16 at $1,140
+- **PSA 6**: 1 sale, newest 2026-11-09 at $210
 - **CGC 8.5**: 1 sale, newest 2025-08-24 at $200
 
 ## 2005 Pokémon EX Unseen Forces Scyther #46 Reverse Holo
-`scyther-ex-unseen-forces-reverse-holo-46` · checked 2026-12-05 · eBay, Goldin, Heritage
+`scyther-ex-unseen-forces-reverse-holo-46` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $5,300
+- **PSA 10**: 2 sales, newest 2026-11-30 at $5,295
+
+## 2005 Pokémon EX Unseen Forces Slowbro #13 Reverse Holo
+`slowbro-ex-unseen-forces-reverse-holo-13` · checked 2026-12-05 · Fanatics
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $3,480
+
+## 2005 Pokémon EX Unseen Forces Slowking #14 Holo
+`slowking-ex-unseen-forces-holo-14` · checked 2026-12-05 · Fanatics
+
+- **CGC 10**: 1 sale, newest 2026-11-23 at $720
 
 ## 2005 Pokémon EX Unseen Forces Slowking #14 Reverse Holo
-`slowking-ex-unseen-forces-reverse-holo-14` · checked 2026-12-05 · eBay, Goldin, Heritage
+`slowking-ex-unseen-forces-reverse-holo-14` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2026-11-01 at $9,150
+- **PSA 9**: 2 sales, newest 2026-11-23 at $870
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $168
 
 ## 2005 Pokémon EX Unseen Forces Slowpoke #72 Reverse Holo
-`slowpoke-ex-unseen-forces-reverse-holo-72` · checked 2026-12-05 · eBay, Goldin, Heritage
+`slowpoke-ex-unseen-forces-reverse-holo-72` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 9**: 1 sale, newest 2026-08-23 at $500
+- **CGC 9**: 1 sale, newest 2026-11-23 at $264
 
 ## 2005 Pokémon EX Unseen Forces Stantler #32 Reverse Holo
 `stantler-ex-unseen-forces-reverse-holo-32` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15425,10 +15542,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2023-09-13 at $55
 
 ## 2005 Pokémon EX Unseen Forces Steelix ex #109 Holo
-`steelix-ex-ex-unseen-forces-holo-109` · checked 2026-12-05 · eBay, Goldin, Heritage
+`steelix-ex-ex-unseen-forces-holo-109` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 9**: 1 sale, newest 2025-05-30 at $600
 - **PSA 8**: 1 sale, newest 2026-01-03 at $280
+- **CGC 4**: 1 sale, newest 2026-11-12 at $169
 
 ## 2005 Pokémon EX Unseen Forces Sudowoodo #15 Reverse Holo
 `sudowoodo-ex-unseen-forces-reverse-holo-15` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15436,29 +15554,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-08-28 at $124
 
 ## 2005 Pokémon EX Unseen Forces Suicune #115 Gold Star Holo
-`suicune-ex-unseen-forces-gold-star-holo-115` · checked 2026-12-05 · eBay, Goldin, Heritage
+`suicune-ex-unseen-forces-gold-star-holo-115` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 2 sales, newest 2024-03-07 at $1,241
-- **PSA 9**: 8 sales, newest 2026-03-27 at $2,050
-- **PSA 8**: 3 sales, newest 2026-09-01 at $2,500
+- **PSA 9**: 14 sales, newest 2026-11-30 at $3,360
+- **PSA 8**: 4 sales, newest 2026-11-30 at $2,310
+- **PSA 7**: 1 sale, newest 2026-11-23 at $2,010
+- **PSA 4**: 1 sale, newest 2026-11-23 at $1,170
+- **PSA 3**: 1 sale, newest 2026-11-25 at $1,210
+- **CGC 10**: 1 sale, newest 2026-11-16 at $3,720
 - **CGC 9**: 1 sale, newest 2025-07-19 at $898
+- **BGS 9.5**: 1 sale, newest 2026-11-16 at $3,960
 - **CGC Pristine 10**: 1 sale, newest 2022-07-15 at $972
 
+## 2005 Pokémon EX Unseen Forces Sunflora #16 Reverse Holo
+`sunflora-ex-unseen-forces-reverse-holo-16` · checked 2026-12-05 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $2,520
+- **PSA 9**: 1 sale, newest 2026-11-23 at $180
+
 ## 2005 Pokémon EX Unseen Forces Sunkern #76 Reverse Holo
-`sunkern-ex-unseen-forces-reverse-holo-76` · checked 2026-12-05 · eBay, Goldin, Heritage
+`sunkern-ex-unseen-forces-reverse-holo-76` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2025-12-23 at $400
+- **CGC 9**: 1 sale, newest 2026-11-13 at $64
+
+## 2005 Pokémon EX Unseen Forces Teddiursa #77 Reverse Holo
+`teddiursa-ex-unseen-forces-reverse-holo-77` · checked 2026-12-05 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $408
 
 ## 2005 Pokémon EX Unseen Forces Totodile #78 Reverse Holo
-`totodile-ex-unseen-forces-reverse-holo-78` · checked 2026-12-05 · eBay, Goldin, Heritage
+`totodile-ex-unseen-forces-reverse-holo-78` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 3 sales, newest 2026-01-25 at $1,080
+- **PSA 10**: 4 sales, newest 2026-11-16 at $4,800
+- **PSA 9**: 1 sale, newest 2026-11-16 at $552
+- **CGC 8**: 1 sale, newest 2026-12-03 at $98
 
 ## 2005 Pokémon EX Unseen Forces Typhlosion #17 Holo
-`typhlosion-ex-unseen-forces-holo-17` · checked 2026-12-05 · eBay, Goldin, Heritage
+`typhlosion-ex-unseen-forces-holo-17` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2024-08-07 at $311
+- **PSA 10**: 2 sales, newest 2026-11-30 at $4,320
 - **PSA 9**: 1 sale, newest 2025-08-30 at $115
+- **CGC 7**: 1 sale, newest 2026-11-16 at $56
 
 ## 2005 Pokémon EX Unseen Forces Typhlosion #17 Reverse Holo
 `typhlosion-ex-unseen-forces-reverse-holo-17` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15467,31 +15605,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-12-24 at $230
 
 ## 2005 Pokémon EX Unseen Forces Typhlosion ex #110 Holo
-`typhlosion-ex-ex-unseen-forces-holo-110` · checked 2026-12-05 · eBay, Goldin, Heritage
+`typhlosion-ex-ex-unseen-forces-holo-110` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2025-12-19 at $2,600
-- **PSA 9**: 5 sales, newest 2026-03-18 at $625
+- **PSA 9**: 8 sales, newest 2026-11-30 at $1,020
 - **PSA 8**: 2 sales, newest 2025-09-10 at $175
 - **CGC 10**: 2 sales, newest 2025-07-15 at $400
+- **CGC 4**: 1 sale, newest 2026-11-16 at $79
 
 ## 2005 Pokémon EX Unseen Forces Tyranitar ex #111 Holo
-`tyranitar-ex-ex-unseen-forces-holo-111` · checked 2026-12-05 · eBay, Goldin, Heritage
+`tyranitar-ex-ex-unseen-forces-holo-111` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 2 sales, newest 2025-01-18 at $1,900
-- **PSA 9**: 2 sales, newest 2026-02-17 at $1,245
-- **PSA 8**: 1 sale, newest 2025-06-20 at $416
+- **PSA 10**: 4 sales, newest 2026-11-20 at $46,800
+- **PSA 9**: 4 sales, newest 2026-11-30 at $3,240
+- **PSA 8**: 2 sales, newest 2026-11-16 at $1,320
 
 ## 2005 Pokémon EX Unseen Forces Tyrogue #33 Reverse Holo
-`tyrogue-ex-unseen-forces-reverse-holo-33` · checked 2026-12-05 · eBay, Goldin, Heritage
+`tyrogue-ex-unseen-forces-reverse-holo-33` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2026-11-08 at $2,225
+- **CGC 9**: 1 sale, newest 2026-11-16 at $86
 
 ## 2005 Pokémon EX Unseen Forces Umbreon ex #112 Holo
-`umbreon-ex-ex-unseen-forces-holo-112` · checked 2026-12-05 · eBay, Goldin, Heritage
+`umbreon-ex-ex-unseen-forces-holo-112` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 9**: 2 sales, newest 2026-01-09 at $3,249
-- **PSA 8**: 2 sales, newest 2026-04-15 at $2,000
-- **CGC 10**: 1 sale, newest 2025-04-07 at $2,600
+- **PSA 8**: 4 sales, newest 2026-11-23 at $2,160
+- **PSA 7**: 1 sale, newest 2026-11-16 at $1,800
+- **PSA 4**: 1 sale, newest 2026-11-09 at $990
+- **CGC 10**: 2 sales, newest 2026-11-23 at $22,800
+- **CGC 9**: 1 sale, newest 2026-11-09 at $2,760
+- **BGS 8.5**: 1 sale, newest 2026-11-23 at $1,650
+- **BGS 8**: 1 sale, newest 2026-11-16 at $1,950
+- **CGC 2**: 2 sales, newest 2026-11-30 at $288
 
 ## 2005 Pokémon EX Unseen Forces Unown L #L/28 Holo
 `unown-l-ex-unseen-forces-holo-l28` · checked 2026-12-05 · eBay, Goldin, Heritage
@@ -15499,32 +15645,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-11-25 at $221
 
 ## 2005 Pokémon EX Unseen Forces Ursaring #18 Holo
-`ursaring-ex-unseen-forces-holo-18` · checked 2026-12-05 · eBay, Goldin, Heritage
+`ursaring-ex-unseen-forces-holo-18` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2026-09-09 at $850
+- **CGC 10**: 1 sale, newest 2026-11-21 at $269
 
 ## 2005 Pokémon EX Unseen Forces Vaporeon #19 Holo
-`vaporeon-ex-unseen-forces-holo-19` · checked 2026-12-05 · eBay, Goldin, Heritage
+`vaporeon-ex-unseen-forces-holo-19` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-08-01 at $3,150
-- **PSA 9**: 1 sale, newest 2026-05-31 at $240
+- **PSA 10**: 2 sales, newest 2026-11-16 at $3,360
+- **PSA 9**: 2 sales, newest 2026-11-23 at $372
 - **PSA 8**: 1 sale, newest 2025-09-03 at $100
 
 ## 2005 Pokémon EX Unseen Forces Vaporeon #19 Reverse Holo
-`vaporeon-ex-unseen-forces-reverse-holo-19` · checked 2026-12-05 · eBay, Goldin, Heritage
+`vaporeon-ex-unseen-forces-reverse-holo-19` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2023-12-07 at $220
 - **PSA 9**: 2 sales, newest 2026-03-12 at $340
+- **BGS 9**: 1 sale, newest 2026-11-20 at $450
 
 ## 2005 Pokémon EX Unseen Forces Wooper #79 Reverse Holo
-`wooper-ex-unseen-forces-reverse-holo-79` · checked 2026-12-05 · eBay, Goldin, Heritage
+`wooper-ex-unseen-forces-reverse-holo-79` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2025-09-01 at $800
+- **CGC 8**: 1 sale, newest 2026-11-17 at $160
 
 ## 2005 Pokémon EX Unseen Forces Yanma #50 Reverse Holo
-`yanma-ex-unseen-forces-reverse-holo-50` · checked 2026-12-05 · eBay, Goldin, Heritage
+`yanma-ex-unseen-forces-reverse-holo-50` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
 
-- **PSA 10**: 2 sales, newest 2026-01-31 at $430
+- **PSA 10**: 3 sales, newest 2026-11-23 at $2,760
+- **PSA 9**: 2 sales, newest 2026-11-30 at $198
 
 ## 2005 Pokémon Japanese Gift Box Mew Gold Star Mewtwo #002 Holo Unlimited
 `mewtwo-japanese-gift-box-mew-gold-star-002` · checked 2026-12-05 · -

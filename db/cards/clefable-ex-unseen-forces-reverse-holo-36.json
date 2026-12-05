@@ -1,0 +1,40 @@
+{
+ "id": "clefable-ex-unseen-forces-reverse-holo-36",
+ "name": "2005 Pokémon EX Unseen Forces Clefable #36 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "CLEFABLE",
+  "UNSEEN FORCES",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 8",
+   "usd": 50.4,
+   "v": "Fanatics Collect (auction, with buyer's premium)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 222,
+   "v": "Fanatics Collect (auction, with buyer's premium)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05"
+}
