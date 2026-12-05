@@ -18,12 +18,14 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "Alt"
+  "Alt",
+  "eBay"
  ],
  "searched": [
   "Alt",
   "Heritage",
-  "Goldin"
+  "Goldin",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "sales": [

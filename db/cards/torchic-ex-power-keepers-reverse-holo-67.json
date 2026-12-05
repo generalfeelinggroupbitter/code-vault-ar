@@ -1,0 +1,41 @@
+{
+ "id": "torchic-ex-power-keepers-reverse-holo-67",
+ "name": "2007 Pokémon EX Power Keepers Torchic #67 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "TORCHIC",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-02",
+   "g": "PSA 7",
+   "usd": 90.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-25",
+   "g": "PSA 7",
+   "usd": 79.99,
+   "v": "eBay"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

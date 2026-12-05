@@ -18,11 +18,13 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "searched": [
   "Heritage",
-  "Goldin"
+  "Goldin",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "sales": [
@@ -39,9 +41,27 @@
    "v": "eBay"
   },
   {
+   "d": "2026-08-16",
+   "g": "PSA 7",
+   "usd": 450.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 7",
+   "usd": 385.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-07-14",
    "g": "PSA 9",
    "usd": 903.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 7",
+   "usd": 499.0,
    "v": "eBay"
   },
   {
@@ -60,6 +80,12 @@
    "d": "2026-01-02",
    "g": "PSA 10",
    "usd": 3900.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-11-11",
+   "g": "PSA 7",
+   "usd": 150.0,
    "v": "eBay"
   },
   {
@@ -99,6 +125,12 @@
    "v": "Heritage (auction)"
   },
   {
+   "d": "2024-07-30",
+   "g": "PSA 7",
+   "usd": 89.51,
+   "v": "eBay"
+  },
+  {
    "d": "2022-11-30",
    "g": "CGC 9.5",
    "usd": 504.0,
@@ -111,5 +143,5 @@
    "v": "Heritage (auction)"
   }
  ],
- "note": "High-price notes: PSA 9 $903 on 2026-07-14 is more than 2x the next-lower PSA 9 sale ($204), lot page not checked"
+ "note": "High-price notes: PSA 9 $903 on 2026-07-14 is more than 2x the next-lower PSA 9 sale ($204), lot page not checked; PSA 7 $385 on 2026-08-06 is more than 2x the next-lower PSA 7 sale ($150), lot page not checked"
 }

@@ -18,11 +18,13 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "searched": [
   "Heritage",
-  "Goldin"
+  "Goldin",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "sales": [
@@ -42,6 +44,12 @@
    "d": "2026-09-30",
    "g": "CGC 8",
    "usd": 100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-07-18",
+   "g": "PSA 7",
+   "usd": 64.99,
    "v": "eBay"
   },
   {
