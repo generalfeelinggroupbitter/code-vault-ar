@@ -34,6 +34,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-09-19",
+   "g": "PSA 5",
+   "usd": 176.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-06-07",
    "g": "PSA 7",
    "usd": 355.0,
@@ -70,5 +76,6 @@
    "v": "eBay (auction)"
   }
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "PSA 9 $930 on 2026-11-23 is more than 2x the next sale, lot page not checked"
 }

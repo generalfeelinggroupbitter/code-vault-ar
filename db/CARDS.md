@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2202 cards, 26339 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2202 cards, 26353 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16608,6 +16608,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-23 at $588
 - **PSA 8**: 2 sales, newest 2026-12-02 at $275
 - **PSA 7**: 1 sale, newest 2026-03-27 at $100
+- **PSA 5**: 1 sale, newest 2026-08-26 at $71
 - **CGC 10**: 1 sale, newest 2024-03-27 at $244
 - **CGC 9**: 1 sale, newest 2026-05-06 at $174
 
@@ -16619,7 +16620,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 12 sales, newest 2026-12-01 at $4,700
 - **PSA 7**: 6 sales, newest 2026-11-16 at $4,440
 - **PSA 6**: 6 sales, newest 2026-12-02 at $2,480
-- **PSA 5**: 5 sales, newest 2026-12-01 at $3,125
+- **PSA 5**: 6 sales, newest 2026-12-01 at $3,125
 - **CGC 10**: 2 sales, newest 2026-11-30 at $8,540
 - **CGC 9**: 1 sale, newest 2026-11-11 at $5,600
 - **CGC 8.5**: 1 sale, newest 2022-06-11 at $630
@@ -16653,6 +16654,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-06-07 at $305
 - **PSA 7**: 1 sale, newest 2026-01-30 at $150
 - **PSA 6**: 1 sale, newest 2025-11-15 at $66
+- **PSA 5**: 1 sale, newest 2025-11-28 at $53
 - **CGC 10**: 2 sales, newest 2025-07-14 at $450
 - **CGC 9.5**: 1 sale, newest 2026-11-23 at $420
 - **CGC 9**: 1 sale, newest 2026-09-26 at $400
@@ -16714,6 +16716,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-08-12 at $1,726
 - **PSA 7**: 2 sales, newest 2025-10-08 at $1,700
 - **PSA 6**: 2 sales, newest 2026-01-23 at $1,100
+- **PSA 5**: 1 sale, newest 2026-06-09 at $1,500
 - **PSA 2**: 1 sale, newest 2026-12-04 at $1,101
 - **CGC 9**: 1 sale, newest 2022-06-11 at $492
 - **BGS 9**: 1 sale, newest 2026-12-03 at $10,000
@@ -16726,6 +16729,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 6 sales, newest 2026-07-12 at $2,000
 - **PSA 7**: 2 sales, newest 2026-05-27 at $750
 - **PSA 6**: 3 sales, newest 2026-12-04 at $700
+- **PSA 5**: 1 sale, newest 2026-11-08 at $580
 - **PSA 2**: 1 sale, newest 2026-12-04 at $203
 - **PSA 1**: 1 sale, newest 2026-12-05 at $320
 - **CGC 10**: 1 sale, newest 2026-09-11 at $4,000
@@ -16741,6 +16745,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-05-05 at $2,044
 - **PSA 7**: 3 sales, newest 2026-02-08 at $720
 - **PSA 6**: 1 sale, newest 2026-01-08 at $420
+- **PSA 5**: 1 sale, newest 2026-11-20 at $710
 - **CGC 10**: 1 sale, newest 2025-11-15 at $2,825
 - **CGC 9.5**: 1 sale, newest 2025-03-12 at $1,200
 - **CGC 9**: 1 sale, newest 2024-03-19 at $650
@@ -16794,7 +16799,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Crystal Guardians Dugtrio #5 Holo
 `dugtrio-ex-crystal-guardians-holo-5` · checked 2026-12-06 · eBay
 
-- **PSA 9**: 1 sale, newest 2026-09-30 at $150
+- **PSA 9**: 2 sales, newest 2026-10-21 at $260
 - **CGC 10**: 1 sale, newest 2026-09-29 at $175
 
 ## 2006 Pokémon EX Crystal Guardians Dusclops #17 Reverse Holo
@@ -16837,6 +16842,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `grovyle-ex-crystal-guardians-reverse-holo-19` · checked 2026-12-06 · eBay
 
 - **PSA 9**: 2 sales, newest 2025-07-17 at $63
+- **PSA 5**: 1 sale, newest 2026-04-25 at $65
 
 ## 2006 Pokémon EX Crystal Guardians Gulpin #33 Reverse Holo
 `gulpin-ex-crystal-guardians-reverse-holo-33` · checked 2026-12-06 · eBay
@@ -16859,6 +16865,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 6 sales, newest 2026-11-30 at $630
 - **PSA 7**: 3 sales, newest 2026-11-30 at $420
+- **PSA 5**: 1 sale, newest 2026-03-17 at $140
 - **CGC 9.5**: 1 sale, newest 2022-07-21 at $600
 - **CGC 9**: 1 sale, newest 2024-11-12 at $110
 
@@ -16923,6 +16930,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 1 sale, newest 2025-12-24 at $200
 - **PSA 8**: 1 sale, newest 2026-03-15 at $115
+- **PSA 5**: 1 sale, newest 2026-09-25 at $74
 
 ## 2006 Pokémon EX Crystal Guardians Marshtomp #38 Reverse Holo
 `marshtomp-ex-crystal-guardians-reverse-holo-38` · checked 2026-12-06 · Fanatics
@@ -16937,6 +16945,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Crystal Guardians Mawile #9 Reverse Holo
 `mawile-ex-crystal-guardians-reverse-holo-9` · checked 2026-12-06 · eBay
 
+- **PSA 5**: 1 sale, newest 2026-10-28 at $66
 - **CGC 10**: 1 sale, newest 2026-03-03 at $120
 
 ## 2006 Pokémon EX Crystal Guardians Medicham #25 Reverse Holo
@@ -16999,6 +17008,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-11-23 at $660
 - **PSA 8**: 3 sales, newest 2026-02-17 at $185
 - **PSA 7**: 5 sales, newest 2026-03-11 at $174
+- **PSA 5**: 1 sale, newest 2026-08-09 at $139
 
 ## 2006 Pokémon EX Crystal Guardians Shiftry ex #97 Holo
 `shiftry-ex-ex-crystal-guardians-holo-97` · checked 2026-12-06 · eBay, Heritage, Fanatics
@@ -17037,6 +17047,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2025-03-02 at $81
 - **PSA 8**: 4 sales, newest 2026-11-30 at $456
+- **PSA 5**: 1 sale, newest 2026-10-07 at $210
 - **CGC 9**: 1 sale, newest 2026-06-15 at $182
 
 ## 2006 Pokémon EX Crystal Guardians Swalot #11 Holo
@@ -17060,6 +17071,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-23 at $930
 - **PSA 8**: 1 sale, newest 2025-05-14 at $140
 - **PSA 7**: 1 sale, newest 2026-06-07 at $355
+- **PSA 5**: 1 sale, newest 2026-09-19 at $176
 - **CGC 10**: 1 sale, newest 2025-12-04 at $341
 - **CGC 8.5**: 1 sale, newest 2025-05-21 at $140
 - **CGC 8**: 1 sale, newest 2025-05-25 at $95

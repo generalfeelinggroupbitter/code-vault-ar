@@ -429,6 +429,12 @@
    "v": "Heritage (auction, lot 37084)"
   },
   {
+   "d": "2025-12-09",
+   "g": "PSA 5",
+   "usd": 950.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-11-16",
    "g": "PSA 9",
    "usd": 4605,
@@ -538,7 +544,7 @@
   }
  ],
  "noSales": [],
- "note": "Gold Star (star-symbol) Alakazam from EX Crystal Guardians, #99/100. Prices swung hard in late 2026: PSA 10 auctions went $156,000 (Fanatics, 12 Oct), $132,000 (Fanatics, 2 Nov) and $106,003 (Goldin, 30 Nov); PSA 9 from $20,100 (21 Oct) to about $7,000–8,400 in late Nov. Weigh the newest sales. PSA 6 $2,480 on 2026-12-02 is more than 2x the next sale, lot page not checked PSA 5 $1,825 on 2026-11-30 is more than 2x the next sale, lot page not checked PSA 10 $106,003 on 2026-11-30 is more than 2x the next sale, lot page not checked",
+ "note": "Gold Star (star-symbol) Alakazam from EX Crystal Guardians, #99/100. Prices swung hard in late 2026: PSA 10 auctions went $156,000 (Fanatics, 12 Oct), $132,000 (Fanatics, 2 Nov) and $106,003 (Goldin, 30 Nov); PSA 9 from $20,100 (21 Oct) to about $7,000–8,400 in late Nov. Weigh the newest sales. PSA 6 $2,480 on 2026-12-02 is more than 2x the next sale, lot page not checked PSA 5 $1,825 on 2026-11-30 is more than 2x the next sale, lot page not checked PSA 10 $106,003 on 2026-11-30 is more than 2x the next sale, lot page not checked PSA 5 $950 on 2025-12-09 is more than 2x the next sale, lot page not checked",
  "sources": [
   "Alt",
   "Fanatics",
