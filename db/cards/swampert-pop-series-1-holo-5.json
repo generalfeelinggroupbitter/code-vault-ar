@@ -1,0 +1,44 @@
+{
+ "id": "swampert-pop-series-1-holo-5",
+ "name": "2004 Pokémon POP Series 1 Swampert #5 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SWAMPERT",
+  "POP",
+  "SERIES 1",
+  "5"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SERIES 2",
+  "SERIES 3"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 569,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 6",
+   "usd": 54.99,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

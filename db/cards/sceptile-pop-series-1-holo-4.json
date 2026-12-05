@@ -20,10 +20,32 @@
  ],
  "certs": {},
  "searched": [
-  "eBay"
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage",
+  "Fanatics"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 8",
+   "usd": 385,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 8",
+   "usd": 360,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 5",
+   "usd": 59.99,
+   "v": "eBay (buy now)"
+  },
   {
    "d": "2026-09-20",
    "g": "PSA 8",

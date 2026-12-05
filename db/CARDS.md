@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1516 cards, 22862 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1517 cards, 22893 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13582,30 +13582,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `blaziken-pop-series-1-holo-1` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2025-12-29 at $1,555
+- **PSA 7**: 1 sale, newest 2026-12-03 at $148
 
 ## 2004 Pokémon POP Series 1 Rayquaza #3 Holo
 `rayquaza-pop-series-1-holo-3` · checked 2026-12-05 · -
 
-- **PSA 10**: 1 sale, newest 2024-12-19 at $450
-- **PSA 1**: 1 sale, newest 2026-08-16 at $105
+- **PSA 10**: 2 sales, newest 2024-12-19 at $450
+- **PSA 7**: 2 sales, newest 2026-12-02 at $450
+- **PSA 5**: 2 sales, newest 2026-12-03 at $250
+- **PSA 1**: 2 sales, newest 2026-12-01 at $126
 
 ## 2004 Pokémon POP Series 1 Sceptile #4 Holo
 `sceptile-pop-series-1-holo-4` · checked 2026-12-05 · -
 
 - **PSA 9**: 1 sale, newest 2026-09-18 at $1,250
-- **PSA 8**: 2 sales, newest 2026-09-20 at $150
+- **PSA 8**: 4 sales, newest 2026-10-17 at $385
+- **PSA 5**: 1 sale, newest 2026-10-01 at $60
+
+## 2004 Pokémon POP Series 1 Swampert #5 Holo
+`swampert-pop-series-1-holo-5` · checked 2026-12-05 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-12 at $569
+- **PSA 6**: 1 sale, newest 2026-10-04 at $55
 
 ## 2004 Pokémon POP Series 1 Tyranitar ex #17 Holo
 `tyranitar-ex-pop-series-1-holo-17` · checked 2026-12-05 · -
 
-- **PSA 9**: 2 sales, newest 2026-08-31 at $3,000
-- **PSA 8**: 6 sales, newest 2026-05-24 at $425
-- **PSA 7**: 7 sales, newest 2026-09-23 at $420
-- **PSA 6**: 3 sales, newest 2026-08-09 at $168
-- **PSA 5**: 5 sales, newest 2026-09-12 at $158
+- **PSA 9**: 4 sales, newest 2026-11-30 at $516
+- **PSA 8**: 9 sales, newest 2026-06-18 at $775
+- **PSA 7**: 10 sales, newest 2026-12-02 at $586
+- **PSA 6**: 10 sales, newest 2026-12-03 at $318
+- **PSA 5**: 6 sales, newest 2026-11-29 at $182
 - **PSA 4**: 2 sales, newest 2026-02-05 at $102
+- **PSA 3**: 1 sale, newest 2026-10-16 at $178
 - **PSA 2**: 1 sale, newest 2026-08-30 at $108
-- **PSA 1**: 5 sales, newest 2026-08-23 at $93
+- **PSA 1**: 7 sales, newest 2026-10-19 at $240
 
 ## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
 `rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-03 · eBay (3-year)
