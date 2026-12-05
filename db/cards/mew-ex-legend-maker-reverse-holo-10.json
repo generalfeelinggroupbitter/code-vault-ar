@@ -30,6 +30,12 @@
    "v": "eBay"
   },
   {
+   "d": "2026-11-07",
+   "g": "PSA 8",
+   "usd": 2250.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-10-07",
    "g": "PSA 4",
    "usd": 549.0,
@@ -98,10 +104,14 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ],
  "note": "High-price notes: PSA 9 $1,770 on 2026-04-28 is more than 2x the next-lower sale ($165), lot page not checked. PSA 9 $6,095 on 2026-11-27 is more than 2x the next-lower sale ($2,025), lot page not checked. PSA 8 $2,050 on 2026-09-29 is more than 2x the next-lower sale ($735), lot page not checked.",
  "asOf": "2026-12-06"

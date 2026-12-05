@@ -1,0 +1,37 @@
+{
+ "id": "spheal-ex-legend-maker-reverse-holo-65",
+ "name": "2006 Pokémon EX Legend Maker Spheal #65 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SPHEAL",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-31",
+   "g": "CGC 9.5",
+   "usd": 159.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "asOf": "2026-12-06"
+}

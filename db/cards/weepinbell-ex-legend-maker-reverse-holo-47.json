@@ -1,0 +1,37 @@
+{
+ "id": "weepinbell-ex-legend-maker-reverse-holo-47",
+ "name": "2006 Pokémon EX Legend Maker Weepinbell #47 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WEEPINBELL",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-03",
+   "g": "PSA 9",
+   "usd": 236.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "asOf": "2026-12-06"
+}

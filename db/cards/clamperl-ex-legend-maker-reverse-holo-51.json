@@ -32,10 +32,12 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "note": "High-price notes: PSA 10 $1,700 on 2026-09-16 is more than 2x the next-lower sale ($800), lot page not checked.",
  "asOf": "2026-12-06"

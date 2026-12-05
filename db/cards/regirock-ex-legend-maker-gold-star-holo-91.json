@@ -16,6 +16,24 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-08",
+   "g": "BGS 9.5",
+   "usd": 5000.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 5",
+   "usd": 1500.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 8",
+   "usd": 3450.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-10-16",
    "g": "PSA 10",
    "usd": 50000.0,
@@ -32,15 +50,51 @@
    "g": "PSA 8",
    "usd": 1030.0,
    "v": "eBay"
+  },
+  {
+   "d": "2025-03-26",
+   "g": "PSA 9",
+   "usd": 1125.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-03-05",
+   "g": "PSA 9",
+   "usd": 750.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-06-19",
+   "g": "PSA 2",
+   "usd": 180.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 9",
+   "usd": 512.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-02-24",
+   "g": "BGS Pristine 10",
+   "usd": 2640.0,
+   "v": "Goldin (auction)"
   }
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage",
+  "Goldin"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage",
+  "Goldin"
  ],
- "note": "High-price notes: PSA 10 $50,000 on 2026-10-16 is more than 2x the next-lower sale ($16,000), lot page not checked.",
+ "note": "High-price notes: PSA 10 $50,000 on 2026-10-16 is more than 2x the next-lower sale ($16,000), lot page not checked. PSA 8 $3,450 on 2026-10-26 is more than 2x the next-lower sale ($1,030), lot page not checked.",
  "asOf": "2026-12-06"
 }

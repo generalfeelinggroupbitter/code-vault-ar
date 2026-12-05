@@ -16,6 +16,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-08",
+   "g": "BGS 9.5",
+   "usd": 5000.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 5",
+   "usd": 1800.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-04-13",
    "g": "PSA 9",
    "usd": 2300.0,
@@ -44,14 +56,43 @@
    "g": "PSA 8",
    "usd": 1260.0,
    "v": "eBay"
+  },
+  {
+   "d": "2025-08-06",
+   "g": "PSA 3",
+   "usd": 400.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-03-27",
+   "g": "CGC 9",
+   "usd": 575.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-10-21",
+   "g": "PSA 9",
+   "usd": 550.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2022-06-11",
+   "g": "PSA 9",
+   "usd": 492.0,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "High-price notes: PSA 9 $2,300 on 2026-04-13 is more than 2x the next-lower sale ($550), lot page not checked."
 }

@@ -1,0 +1,37 @@
+{
+ "id": "pinsir-ex-legend-maker-reverse-holo-24",
+ "name": "2006 Pokémon EX Legend Maker Pinsir #24 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PINSIR",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "CGC 9",
+   "usd": 75.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "asOf": "2026-12-06"
+}

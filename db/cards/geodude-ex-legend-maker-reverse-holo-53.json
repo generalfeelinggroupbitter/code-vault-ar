@@ -1,0 +1,37 @@
+{
+ "id": "geodude-ex-legend-maker-reverse-holo-53",
+ "name": "2006 Pokémon EX Legend Maker Geodude #53 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GEODUDE",
+  "LEGEND MAKER",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 3600.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "noSales": [],
+ "sources": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -40,14 +40,22 @@
    "g": "PSA 10",
    "usd": 200.0,
    "v": "eBay"
+  },
+  {
+   "d": "2023-07-26",
+   "g": "PSA 10",
+   "usd": 159.0,
+   "v": "Heritage (auction)"
   }
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "note": "High-price notes: PSA 10 $1,000 on 2025-12-24 is more than 2x the next-lower sale ($225), lot page not checked.",
  "asOf": "2026-12-06"

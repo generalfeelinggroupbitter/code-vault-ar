@@ -32,10 +32,12 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Heritage"
  ],
  "asOf": "2026-12-06"
 }

@@ -18,6 +18,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-04",
+   "g": "CGC 7.5",
+   "usd": 222.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "CGC 4",
+   "usd": 89.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2024-06-03",
    "g": "PSA 9",
    "usd": 113.5,
@@ -26,10 +38,14 @@
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics",
+  "Heritage"
  ],
  "asOf": "2026-12-06"
 }
