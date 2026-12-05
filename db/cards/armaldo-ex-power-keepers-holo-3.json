@@ -1,0 +1,35 @@
+{
+ "id": "armaldo-ex-power-keepers-holo-3",
+ "name": "2007 Pokémon EX Power Keepers Armaldo #3 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ARMALDO",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2025-12-23",
+   "g": "PSA 10",
+   "usd": 209.22,
+   "v": "eBay"
+  }
+ ]
+}

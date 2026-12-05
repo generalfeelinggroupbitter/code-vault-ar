@@ -1,0 +1,53 @@
+{
+ "id": "charizard-ex-power-keepers-holo-6",
+ "name": "2007 Pokémon EX Power Keepers Charizard #6 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARIZARD",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-07-14",
+   "g": "PSA 9",
+   "usd": 903.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-20",
+   "g": "PSA 9",
+   "usd": 1100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-02",
+   "g": "PSA 10",
+   "usd": 3900.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-02",
+   "g": "PSA 10",
+   "usd": 2080.0,
+   "v": "eBay"
+  }
+ ]
+}

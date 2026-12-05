@@ -1,0 +1,35 @@
+{
+ "id": "fighting-energy-ex-power-keepers-holo-108",
+ "name": "2007 Pokémon EX Power Keepers Fighting Energy #108 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "FIGHTING ENERGY",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-06-23",
+   "g": "PSA 10",
+   "usd": 99.99,
+   "v": "eBay"
+  }
+ ]
+}

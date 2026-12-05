@@ -1,0 +1,60 @@
+{
+ "id": "salamence-ex-ex-power-keepers-holo-96",
+ "name": "2007 Pokémon EX Power Keepers Salamence ex #96 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SALAMENCE EX",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 711.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 9",
+   "usd": 525.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-27",
+   "g": "PSA 10",
+   "usd": 6800.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-12-25",
+   "g": "PSA 10",
+   "usd": 2150.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-06-15",
+   "g": "PSA 10",
+   "usd": 499.0,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $2,150 on 2025-12-25 is more than 2x the next-lower PSA 10 sale ($711), lot page not checked; PSA 10 $6,800 on 2026-03-27 is more than 2x the next-lower PSA 10 sale ($2,150), lot page not checked"
+}

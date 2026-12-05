@@ -1,0 +1,48 @@
+{
+ "id": "glalie-ex-power-keepers-reverse-holo-30",
+ "name": "2007 Pokémon EX Power Keepers Glalie #30 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GLALIE",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 285.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 199.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "PSA 9",
+   "usd": 78.77,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 9 $200 on 2026-10-04 is more than 2x the next-lower PSA 9 sale ($79), lot page not checked"
+}

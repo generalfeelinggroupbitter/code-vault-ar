@@ -1,0 +1,66 @@
+{
+ "id": "absol-ex-ex-power-keepers-holo-92",
+ "name": "2007 Pokémon EX Power Keepers Absol ex #92 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ABSOL EX",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-08-12",
+   "g": "PSA 9",
+   "usd": 375.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "PSA 9",
+   "usd": 335.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-12-16",
+   "g": "PSA 10",
+   "usd": 2222.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-11-07",
+   "g": "PSA 9",
+   "usd": 172.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-30",
+   "g": "PSA 10",
+   "usd": 599.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-08-15",
+   "g": "PSA 10",
+   "usd": 500.0,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $2,222 on 2025-12-16 is more than 2x the next-lower PSA 10 sale ($600), lot page not checked"
+}

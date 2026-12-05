@@ -1,0 +1,35 @@
+{
+ "id": "charmander-ex-power-keepers-reverse-holo-48",
+ "name": "2007 Pokémon EX Power Keepers Charmander #48 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARMANDER",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-02-24",
+   "g": "PSA 9",
+   "usd": 203.5,
+   "v": "eBay"
+  }
+ ]
+}

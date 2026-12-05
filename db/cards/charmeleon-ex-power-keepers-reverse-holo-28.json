@@ -1,0 +1,35 @@
+{
+ "id": "charmeleon-ex-power-keepers-reverse-holo-28",
+ "name": "2007 Pokémon EX Power Keepers Charmeleon #28 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARMELEON",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2025-06-30",
+   "g": "PSA 10",
+   "usd": 577.77,
+   "v": "eBay"
+  }
+ ]
+}

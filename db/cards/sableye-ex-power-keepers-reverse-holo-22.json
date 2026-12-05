@@ -1,0 +1,42 @@
+{
+ "id": "sableye-ex-power-keepers-reverse-holo-22",
+ "name": "2007 Pokémon EX Power Keepers Sableye #22 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SABLEYE",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 1000.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 9",
+   "usd": 255.0,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 9 $1,000 on 2026-10-04 is more than 2x the next-lower PSA 9 sale ($255), lot page not checked"
+}

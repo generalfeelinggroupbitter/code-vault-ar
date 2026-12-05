@@ -1,0 +1,48 @@
+{
+ "id": "slaking-ex-power-keepers-reverse-holo-13",
+ "name": "2007 Pokémon EX Power Keepers Slaking #13 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SLAKING",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 2313.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 10",
+   "usd": 1200.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-01-25",
+   "g": "PSA 10",
+   "usd": 225.0,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $1,200 on 2026-03-12 is more than 2x the next-lower PSA 10 sale ($225), lot page not checked"
+}

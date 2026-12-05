@@ -1,0 +1,41 @@
+{
+ "id": "water-energy-ex-power-keepers-holo-105",
+ "name": "2007 Pokémon EX Power Keepers Water Energy #105 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WATER ENERGY",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 89.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-02",
+   "g": "PSA 10",
+   "usd": 61.0,
+   "v": "eBay"
+  }
+ ]
+}

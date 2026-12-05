@@ -1,0 +1,35 @@
+{
+ "id": "combusken-ex-power-keepers-reverse-holo-29",
+ "name": "2007 Pokémon EX Power Keepers Combusken #29 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "COMBUSKEN",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-05-10",
+   "g": "PSA 10",
+   "usd": 965.0,
+   "v": "eBay"
+  }
+ ]
+}

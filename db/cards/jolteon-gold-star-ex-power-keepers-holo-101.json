@@ -1,0 +1,65 @@
+{
+ "id": "jolteon-gold-star-ex-power-keepers-holo-101",
+ "name": "2007 Pokémon EX Power Keepers Jolteon Gold Star #101 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "JOLTEON GOLD STAR",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-08-20",
+   "g": "PSA 9",
+   "usd": 5350.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-07-14",
+   "g": "PSA 9",
+   "usd": 4499.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 9",
+   "usd": 3452.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 9",
+   "usd": 4050.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-27",
+   "g": "PSA 9",
+   "usd": 2600.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-02",
+   "g": "PSA 9",
+   "usd": 2300.0,
+   "v": "eBay"
+  }
+ ]
+}

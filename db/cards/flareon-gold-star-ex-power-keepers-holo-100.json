@@ -1,0 +1,71 @@
+{
+ "id": "flareon-gold-star-ex-power-keepers-holo-100",
+ "name": "2007 Pokémon EX Power Keepers Flareon Gold Star #100 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "FLAREON GOLD STAR",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-06-28",
+   "g": "PSA 9",
+   "usd": 4850.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-26",
+   "g": "PSA 9",
+   "usd": 3800.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "PSA 9",
+   "usd": 2700.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-09",
+   "g": "PSA 9",
+   "usd": 2612.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-11-14",
+   "g": "PSA 9",
+   "usd": 3750.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-15",
+   "g": "PSA 4",
+   "usd": 800.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 9",
+   "usd": 2494.0,
+   "v": "eBay"
+  }
+ ]
+}

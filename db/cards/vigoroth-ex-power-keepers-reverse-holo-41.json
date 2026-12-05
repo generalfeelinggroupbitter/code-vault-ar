@@ -1,0 +1,35 @@
+{
+ "id": "vigoroth-ex-power-keepers-reverse-holo-41",
+ "name": "2007 Pokémon EX Power Keepers Vigoroth #41 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "VIGOROTH",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2024-11-13",
+   "g": "PSA 10",
+   "usd": 99.99,
+   "v": "eBay"
+  }
+ ]
+}

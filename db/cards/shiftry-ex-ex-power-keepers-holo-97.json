@@ -1,0 +1,66 @@
+{
+ "id": "shiftry-ex-ex-power-keepers-holo-97",
+ "name": "2007 Pokémon EX Power Keepers Shiftry ex #97 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SHIFTRY EX",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 4800.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 7999.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 3200.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "PSA 10",
+   "usd": 1175.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-04-09",
+   "g": "PSA 9",
+   "usd": 63.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-07-08",
+   "g": "PSA 10",
+   "usd": 200.0,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $1,175 on 2026-06-27 is more than 2x the next-lower PSA 10 sale ($200), lot page not checked; PSA 10 $3,200 on 2026-09-20 is more than 2x the next-lower PSA 10 sale ($1,175), lot page not checked"
+}

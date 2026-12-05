@@ -1,0 +1,41 @@
+{
+ "id": "sharpedo-ex-power-keepers-reverse-holo-38",
+ "name": "2007 Pokémon EX Power Keepers Sharpedo #38 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "SHARPEDO",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-03-08",
+   "g": "PSA 9",
+   "usd": 77.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2023-12-11",
+   "g": "PSA 10",
+   "usd": 175.0,
+   "v": "eBay"
+  }
+ ]
+}

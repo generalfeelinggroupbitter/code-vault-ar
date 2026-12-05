@@ -1,0 +1,47 @@
+{
+ "id": "vaporeon-gold-star-ex-power-keepers-holo-102",
+ "name": "2007 Pokémon EX Power Keepers Vaporeon Gold Star #102 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "VAPOREON GOLD STAR",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-03-20",
+   "g": "PSA 9",
+   "usd": 3550.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-14",
+   "g": "PSA 9",
+   "usd": 4500.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "PSA 10",
+   "usd": 25000.0,
+   "v": "eBay"
+  }
+ ]
+}

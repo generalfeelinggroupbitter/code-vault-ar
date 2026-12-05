@@ -1,0 +1,48 @@
+{
+ "id": "kabutops-ex-power-keepers-holo-10",
+ "name": "2007 Pokémon EX Power Keepers Kabutops #10 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KABUTOPS",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-07-11",
+   "g": "PSA 9",
+   "usd": 123.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-22",
+   "g": "PSA 8",
+   "usd": 113.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-08-20",
+   "g": "PSA 9",
+   "usd": 59.99,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 9 $123 on 2026-07-11 is more than 2x the next-lower PSA 9 sale ($60), lot page not checked"
+}

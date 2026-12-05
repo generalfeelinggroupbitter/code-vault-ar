@@ -1,0 +1,35 @@
+{
+ "id": "pichu-ex-power-keepers-reverse-holo-21",
+ "name": "2007 Pokémon EX Power Keepers Pichu #21 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "PICHU",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2024-04-25",
+   "g": "PSA 10",
+   "usd": 264.0,
+   "v": "eBay"
+  }
+ ]
+}

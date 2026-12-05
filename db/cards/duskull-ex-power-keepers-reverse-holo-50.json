@@ -1,0 +1,35 @@
+{
+ "id": "duskull-ex-power-keepers-reverse-holo-50",
+ "name": "2007 Pokémon EX Power Keepers Duskull #50 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DUSKULL",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2024-10-29",
+   "g": "PSA 10",
+   "usd": 58.0,
+   "v": "eBay"
+  }
+ ]
+}

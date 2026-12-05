@@ -1,0 +1,35 @@
+{
+ "id": "energy-recycle-system-ex-power-keepers-reverse-holo-73",
+ "name": "2007 Pokémon EX Power Keepers Energy Recycle System #73 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ENERGY RECYCLE SYSTEM",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2025-11-23",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "eBay"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "anorith-ex-power-keepers-reverse-holo-26",
+ "name": "2007 Pokémon EX Power Keepers Anorith #26 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ANORITH",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2024-11-13",
+   "g": "PSA 10",
+   "usd": 72.47,
+   "v": "eBay"
+  }
+ ]
+}

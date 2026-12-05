@@ -1,0 +1,41 @@
+{
+ "id": "chinchou-ex-power-keepers-reverse-holo-49",
+ "name": "2007 Pokémon EX Power Keepers Chinchou #49 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHINCHOU",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-08-10",
+   "g": "PSA 9",
+   "usd": 56.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-14",
+   "g": "PSA 10",
+   "usd": 313.97,
+   "v": "eBay"
+  }
+ ]
+}

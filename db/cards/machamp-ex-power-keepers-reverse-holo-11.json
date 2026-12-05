@@ -1,0 +1,35 @@
+{
+ "id": "machamp-ex-power-keepers-reverse-holo-11",
+ "name": "2007 Pokémon EX Power Keepers Machamp #11 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MACHAMP",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-01-05",
+   "g": "PSA 10",
+   "usd": 790.0,
+   "v": "eBay"
+  }
+ ]
+}

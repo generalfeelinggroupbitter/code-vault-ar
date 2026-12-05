@@ -1,0 +1,35 @@
+{
+ "id": "baltoy-ex-power-keepers-reverse-holo-44",
+ "name": "2007 Pokémon EX Power Keepers Baltoy #44 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BALTOY",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2025-07-16",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay"
+  }
+ ]
+}

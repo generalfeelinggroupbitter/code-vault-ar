@@ -1,0 +1,60 @@
+{
+ "id": "claydol-ex-ex-power-keepers-holo-93",
+ "name": "2007 Pokémon EX Power Keepers Claydol ex #93 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CLAYDOL EX",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-07-27",
+   "g": "PSA 10",
+   "usd": 1750.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-23",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-05",
+   "g": "PSA 9",
+   "usd": 85.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-23",
+   "g": "PSA 10",
+   "usd": 325.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-02-26",
+   "g": "PSA 10",
+   "usd": 220.0,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $1,750 on 2026-07-27 is more than 2x the next-lower PSA 10 sale ($600), lot page not checked"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "delcatty-ex-power-keepers-holo-8",
+ "name": "2007 Pokémon EX Power Keepers Delcatty #8 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DELCATTY",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2024-03-21",
+   "g": "PSA 10",
+   "usd": 177.77,
+   "v": "eBay"
+  }
+ ]
+}

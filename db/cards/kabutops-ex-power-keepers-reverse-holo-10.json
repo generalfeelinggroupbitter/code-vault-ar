@@ -1,0 +1,53 @@
+{
+ "id": "kabutops-ex-power-keepers-reverse-holo-10",
+ "name": "2007 Pokémon EX Power Keepers Kabutops #10 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "KABUTOPS",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 750.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 400.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 7",
+   "usd": 64.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-04-20",
+   "g": "PSA 10",
+   "usd": 140.0,
+   "v": "eBay"
+  }
+ ]
+}

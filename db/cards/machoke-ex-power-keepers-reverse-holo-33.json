@@ -1,0 +1,35 @@
+{
+ "id": "machoke-ex-power-keepers-reverse-holo-33",
+ "name": "2007 Pokémon EX Power Keepers Machoke #33 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MACHOKE",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-02-24",
+   "g": "PSA 10",
+   "usd": 450.0,
+   "v": "eBay"
+  }
+ ]
+}

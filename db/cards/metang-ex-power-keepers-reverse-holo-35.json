@@ -1,0 +1,35 @@
+{
+ "id": "metang-ex-power-keepers-reverse-holo-35",
+ "name": "2007 Pokémon EX Power Keepers Metang #35 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "METANG",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2024-04-21",
+   "g": "PSA 10",
+   "usd": 112.5,
+   "v": "eBay"
+  }
+ ]
+}

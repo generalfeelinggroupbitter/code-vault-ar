@@ -1,0 +1,35 @@
+{
+ "id": "gardevoir-ex-power-keepers-holo-9",
+ "name": "2007 Pokémon EX Power Keepers Gardevoir #9 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GARDEVOIR",
+  "POWER KEEPERS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-05-10",
+   "g": "PSA 9",
+   "usd": 112.51,
+   "v": "eBay"
+  }
+ ]
+}

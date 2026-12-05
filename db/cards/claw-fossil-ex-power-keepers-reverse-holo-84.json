@@ -1,0 +1,42 @@
+{
+ "id": "claw-fossil-ex-power-keepers-reverse-holo-84",
+ "name": "2007 Pokémon EX Power Keepers Claw Fossil #84 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CLAW FOSSIL",
+  "POWER KEEPERS",
+  "REVERSE"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "sales": [
+  {
+   "d": "2026-08-12",
+   "g": "PSA 10",
+   "usd": 314.96,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-12-23",
+   "g": "PSA 10",
+   "usd": 52.0,
+   "v": "eBay"
+  }
+ ],
+ "note": "High-price notes: PSA 10 $315 on 2026-08-12 is more than 2x the next-lower PSA 10 sale ($52), lot page not checked"
+}
