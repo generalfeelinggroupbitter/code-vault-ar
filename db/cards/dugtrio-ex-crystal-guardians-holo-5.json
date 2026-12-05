@@ -1,0 +1,35 @@
+{
+ "id": "dugtrio-ex-crystal-guardians-holo-5",
+ "name": "2006 Pokémon EX Crystal Guardians Dugtrio #5 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DUGTRIO",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 149.99,
+   "v": "eBay"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

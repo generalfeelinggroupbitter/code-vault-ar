@@ -18,11 +18,13 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "searched": [
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "sales": [
   {
@@ -30,6 +32,12 @@
    "g": "CGC 10",
    "usd": 870.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2025-12-24",
+   "g": "PSA 9",
+   "usd": 150.0,
+   "v": "eBay"
   }
  ],
  "asOf": "2026-12-06"

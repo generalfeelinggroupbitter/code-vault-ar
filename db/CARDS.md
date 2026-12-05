@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2196 cards, 26221 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2202 cards, 26285 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16605,17 +16605,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `aggron-ex-ex-crystal-guardians-holo-89` · checked 2026-12-06 · eBay, Heritage, Fanatics
 
 - **PSA 10**: 3 sales, newest 2026-09-12 at $6,999
-- **PSA 9**: 1 sale, newest 2026-11-23 at $588
-- **PSA 8**: 1 sale, newest 2026-12-02 at $275
+- **PSA 9**: 2 sales, newest 2026-11-23 at $588
+- **PSA 8**: 2 sales, newest 2026-12-02 at $275
 - **CGC 10**: 1 sale, newest 2024-03-27 at $244
 - **CGC 9**: 1 sale, newest 2026-05-06 at $174
 
 ## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
-`alakazam-crystal-guardians-gold-star-99` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
+`alakazam-crystal-guardians-gold-star-99` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, eBay
 
 - **PSA 10**: 10 sales, newest 2026-11-30 at $106,003
-- **PSA 9**: 25 sales, newest 2026-11-23 at $8,400
-- **PSA 8**: 11 sales, newest 2026-12-01 at $4,700
+- **PSA 9**: 26 sales, newest 2026-11-23 at $8,400
+- **PSA 8**: 12 sales, newest 2026-12-01 at $4,700
 - **PSA 7**: 4 sales, newest 2026-11-16 at $4,440
 - **PSA 6**: 5 sales, newest 2026-12-02 at $2,480
 - **PSA 5**: 5 sales, newest 2026-12-01 at $3,125
@@ -16649,6 +16649,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `blastoise-ex-crystal-guardians-reverse-holo-14` · checked 2026-12-06 · eBay, Fanatics
 
 - **PSA 10**: 4 sales, newest 2026-08-17 at $4,400
+- **PSA 8**: 1 sale, newest 2026-06-07 at $305
 - **CGC 10**: 2 sales, newest 2025-07-14 at $450
 - **CGC 9.5**: 1 sale, newest 2026-11-23 at $420
 
@@ -16672,12 +16673,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `bulbasaur-ex-crystal-guardians-reverse-holo-45` · checked 2026-12-06 · eBay, Alt, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-09-14 at $7,500
-- **PSA 9**: 2 sales, newest 2026-12-04 at $530
+- **PSA 9**: 3 sales, newest 2026-12-04 at $530
 
 ## 2006 Pokémon EX Crystal Guardians Bulbasaur #46 Reverse Holo
 `bulbasaur-ex-crystal-guardians-reverse-holo-46` · checked 2026-12-06 · eBay
 
 - **PSA 9**: 1 sale, newest 2025-02-26 at $60
+- **PSA 8**: 1 sale, newest 2026-09-09 at $325
 
 ## 2006 Pokémon EX Crystal Guardians Cacnea #47 Reverse Holo
 `cacnea-ex-crystal-guardians-reverse-holo-47` · checked 2026-12-06 · eBay, Fanatics
@@ -16694,6 +16696,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `camerupt-ex-crystal-guardians-reverse-holo-3` · checked 2026-12-06 · eBay
 
 - **PSA 10**: 1 sale, newest 2025-10-08 at $250
+- **PSA 9**: 1 sale, newest 2026-03-22 at $80
 
 ## 2006 Pokémon EX Crystal Guardians Celebi Gold Star #100
 `celebi-ex-crystal-guardians-gold-star-100` · checked 2026-12-06 · eBay, Alt, Heritage, Fanatics
@@ -16710,8 +16713,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-ex-crystal-guardians-holo-4` · checked 2026-12-06 · eBay, Alt, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-11-27 at $21,000
-- **PSA 9**: 1 sale, newest 2024-10-28 at $700
-- **PSA 8**: 3 sales, newest 2025-11-16 at $569
+- **PSA 9**: 6 sales, newest 2026-01-19 at $2,800
+- **PSA 8**: 6 sales, newest 2026-07-12 at $2,000
 - **PSA 7**: 1 sale, newest 2026-04-01 at $687
 - **PSA 6**: 2 sales, newest 2026-12-04 at $700
 - **PSA 2**: 1 sale, newest 2026-12-04 at $203
@@ -16724,7 +16727,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-ex-crystal-guardians-reverse-holo-4` · checked 2026-12-06 · eBay, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $96,000
-- **PSA 9**: 1 sale, newest 2023-02-22 at $516
+- **PSA 9**: 3 sales, newest 2025-07-16 at $1,690
+- **PSA 8**: 1 sale, newest 2026-05-05 at $2,044
 - **CGC 10**: 1 sale, newest 2025-11-15 at $2,825
 - **CGC 9.5**: 1 sale, newest 2025-03-12 at $1,200
 - **CGC 9**: 1 sale, newest 2024-03-19 at $650
@@ -16735,7 +16739,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charmander-ex-crystal-guardians-reverse-holo-48` · checked 2026-12-06 · eBay, Fanatics
 
 - **PSA 10**: 5 sales, newest 2026-10-02 at $40,000
-- **PSA 9**: 2 sales, newest 2026-11-30 at $516
+- **PSA 9**: 3 sales, newest 2026-11-30 at $516
 - **CGC 9.5**: 1 sale, newest 2026-03-08 at $96
 
 ## 2006 Pokémon EX Crystal Guardians Charmander #49 Reverse Holo
@@ -16745,14 +16749,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-30 at $204
 
 ## 2006 Pokémon EX Crystal Guardians Charmeleon #29 Reverse Holo
-`charmeleon-ex-crystal-guardians-reverse-holo-29` · checked 2026-12-06 · Fanatics
+`charmeleon-ex-crystal-guardians-reverse-holo-29` · checked 2026-12-06 · Fanatics, eBay
 
+- **PSA 9**: 1 sale, newest 2025-10-28 at $120
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $59
 
 ## 2006 Pokémon EX Crystal Guardians Charmeleon #30 Reverse Holo
 `charmeleon-ex-crystal-guardians-reverse-holo-30` · checked 2026-12-06 · eBay, Alt, Fanatics
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $690
+- **PSA 9**: 3 sales, newest 2026-11-23 at $690
 - **PSA 8**: 1 sale, newest 2026-12-04 at $395
 
 ## 2006 Pokémon EX Crystal Guardians Delcatty ex #91 Holo
@@ -16764,10 +16769,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-04 at $76
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $86
 
+## 2006 Pokémon EX Crystal Guardians Diglett #50 Reverse Holo
+`diglett-ex-crystal-guardians-reverse-holo-50` · checked 2026-12-06 · eBay
+
+- **PSA 8**: 1 sale, newest 2026-05-30 at $150
+
+## 2006 Pokémon EX Crystal Guardians Dugtrio #5 Holo
+`dugtrio-ex-crystal-guardians-holo-5` · checked 2026-12-06 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-09-30 at $150
+
 ## 2006 Pokémon EX Crystal Guardians Dusclops #17 Reverse Holo
 `dusclops-ex-crystal-guardians-reverse-holo-17` · checked 2026-12-06 · eBay
 
 - **PSA 10**: 1 sale, newest 2026-03-16 at $1,200
+- **PSA 9**: 1 sale, newest 2026-04-18 at $170
 
 ## 2006 Pokémon EX Crystal Guardians Duskull #51 Reverse Holo
 `duskull-ex-crystal-guardians-reverse-holo-51` · checked 2026-12-06 · eBay, Fanatics
@@ -16791,19 +16807,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `groudon-ex-ex-crystal-guardians-holo-93` · checked 2026-12-06 · eBay, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2024-01-25 at $537
-- **PSA 8**: 1 sale, newest 2025-06-05 at $225
+- **PSA 9**: 1 sale, newest 2024-03-12 at $90
+- **PSA 8**: 2 sales, newest 2026-06-02 at $570
 - **PSA 1**: 1 sale, newest 2026-11-30 at $156
 - **CGC 9.5**: 1 sale, newest 2022-10-12 at $420
 
 ## 2006 Pokémon EX Crystal Guardians Grovyle #19 Reverse Holo
 `grovyle-ex-crystal-guardians-reverse-holo-19` · checked 2026-12-06 · eBay
 
-- **PSA 9**: 1 sale, newest 2025-02-14 at $68
+- **PSA 9**: 2 sales, newest 2025-07-17 at $63
 
 ## 2006 Pokémon EX Crystal Guardians Gulpin #33 Reverse Holo
 `gulpin-ex-crystal-guardians-reverse-holo-33` · checked 2026-12-06 · eBay
 
 - **PSA 10**: 1 sale, newest 2025-05-26 at $84
+
+## 2006 Pokémon EX Crystal Guardians Igglybuff #21 Reverse Holo
+`igglybuff-ex-crystal-guardians-reverse-holo-21` · checked 2026-12-06 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-04-04 at $200
 
 ## 2006 Pokémon EX Crystal Guardians Ivysaur #35 Reverse Holo
 `ivysaur-ex-crystal-guardians-reverse-holo-35` · checked 2026-12-06 · eBay
@@ -16813,22 +16835,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Crystal Guardians Jirachi ex #94 Holo
 `jirachi-ex-ex-crystal-guardians-holo-94` · checked 2026-12-06 · eBay, Heritage, Fanatics
 
-- **PSA 8**: 3 sales, newest 2026-11-30 at $630
+- **PSA 8**: 6 sales, newest 2026-11-30 at $630
 - **PSA 7**: 1 sale, newest 2026-11-30 at $420
 - **CGC 9.5**: 1 sale, newest 2022-07-21 at $600
 - **CGC 9**: 1 sale, newest 2024-11-12 at $110
 
 ## 2006 Pokémon EX Crystal Guardians Kingler #22 Reverse Holo
-`kingler-ex-crystal-guardians-reverse-holo-22` · checked 2026-12-06 · Fanatics
+`kingler-ex-crystal-guardians-reverse-holo-22` · checked 2026-12-06 · Fanatics, eBay
 
+- **PSA 8**: 1 sale, newest 2026-06-24 at $494
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $96
 
 ## 2006 Pokémon EX Crystal Guardians Kyogre ex #95 Holo
 `kyogre-ex-ex-crystal-guardians-holo-95` · checked 2026-12-06 · eBay, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-03-03 at $5,000
-- **PSA 9**: 1 sale, newest 2023-03-08 at $189
-- **PSA 8**: 2 sales, newest 2025-08-06 at $180
+- **PSA 9**: 3 sales, newest 2026-01-03 at $500
+- **PSA 8**: 4 sales, newest 2026-01-03 at $202
 - **PSA 7**: 1 sale, newest 2026-11-30 at $312
 - **CGC 9**: 1 sale, newest 2022-07-21 at $159
 - **CGC 8.5**: 2 sales, newest 2025-01-19 at $61
@@ -16860,11 +16883,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 8**: 1 sale, newest 2025-10-11 at $72
 
+## 2006 Pokémon EX Crystal Guardians Manectric #8 Holo
+`manectric-ex-crystal-guardians-holo-8` · checked 2026-12-06 · eBay
+
+- **PSA 9**: 1 sale, newest 2026-09-19 at $100
+
 ## 2006 Pokémon EX Crystal Guardians Manectric #8 Reverse Holo
 `manectric-ex-crystal-guardians-reverse-holo-8` · checked 2026-12-06 · eBay, Fanatics
 
-- **PSA 9**: 2 sales, newest 2026-03-30 at $170
+- **PSA 9**: 3 sales, newest 2026-03-30 at $170
 - **PSA 7**: 1 sale, newest 2026-11-27 at $71
+
+## 2006 Pokémon EX Crystal Guardians Marshtomp #24 Reverse Holo
+`marshtomp-ex-crystal-guardians-reverse-holo-24` · checked 2026-12-06 · eBay
+
+- **PSA 9**: 1 sale, newest 2025-12-24 at $200
+- **PSA 8**: 1 sale, newest 2026-03-15 at $115
 
 ## 2006 Pokémon EX Crystal Guardians Marshtomp #38 Reverse Holo
 `marshtomp-ex-crystal-guardians-reverse-holo-38` · checked 2026-12-06 · Fanatics
@@ -16893,14 +16927,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-28 at $122
 
 ## 2006 Pokémon EX Crystal Guardians Mudkip #57 Reverse Holo
-`mudkip-ex-crystal-guardians-reverse-holo-57` · checked 2026-12-06 · Alt
+`mudkip-ex-crystal-guardians-reverse-holo-57` · checked 2026-12-06 · Alt, eBay
 
 - **PSA 9**: 1 sale, newest 2026-12-04 at $994
+- **PSA 8**: 1 sale, newest 2026-05-24 at $203
 
 ## 2006 Pokémon EX Crystal Guardians Mudkip #58 Reverse Holo
 `mudkip-ex-crystal-guardians-reverse-holo-58` · checked 2026-12-06 · eBay
 
 - **PSA 9**: 1 sale, newest 2025-01-15 at $65
+- **PSA 8**: 1 sale, newest 2026-03-08 at $132
 
 ## 2006 Pokémon EX Crystal Guardians Mysterious Shard #81 Reverse Holo
 `mysterious-shard-ex-crystal-guardians-reverse-holo-81` · checked 2026-12-06 · eBay
@@ -16934,14 +16970,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Crystal Guardians Sceptile ex #96 Holo
 `sceptile-ex-ex-crystal-guardians-holo-96` · checked 2026-12-06 · eBay, Fanatics
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $660
-- **PSA 8**: 2 sales, newest 2025-11-15 at $142
+- **PSA 9**: 5 sales, newest 2026-11-23 at $660
+- **PSA 8**: 3 sales, newest 2026-02-17 at $185
 
 ## 2006 Pokémon EX Crystal Guardians Shiftry ex #97 Holo
 `shiftry-ex-ex-crystal-guardians-holo-97` · checked 2026-12-06 · eBay, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-03-13 at $1,422
-- **PSA 9**: 1 sale, newest 2026-11-23 at $420
+- **PSA 9**: 2 sales, newest 2026-11-23 at $420
 - **PSA 8**: 2 sales, newest 2026-11-23 at $162
 - **CGC 10**: 1 sale, newest 2024-03-27 at $144
 - **CGC 9.5**: 1 sale, newest 2022-11-23 at $124
@@ -16965,28 +17001,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `squirtle-ex-crystal-guardians-reverse-holo-63` · checked 2026-12-06 · eBay, Fanatics
 
 - **PSA 10**: 4 sales, newest 2026-09-28 at $15,000
+- **PSA 9**: 2 sales, newest 2026-01-03 at $141
 - **PSA 8**: 2 sales, newest 2026-11-30 at $288
 
 ## 2006 Pokémon EX Crystal Guardians Squirtle #64 Reverse Holo
-`squirtle-ex-crystal-guardians-reverse-holo-64` · checked 2026-12-06 · Fanatics
+`squirtle-ex-crystal-guardians-reverse-holo-64` · checked 2026-12-06 · Fanatics, eBay
 
-- **PSA 8**: 2 sales, newest 2026-11-30 at $456
+- **PSA 10**: 1 sale, newest 2025-03-02 at $81
+- **PSA 8**: 4 sales, newest 2026-11-30 at $456
 
 ## 2006 Pokémon EX Crystal Guardians Swalot #11 Holo
 `swalot-ex-crystal-guardians-holo-11` · checked 2026-12-06 · eBay
 
 - **PSA 10**: 2 sales, newest 2026-03-04 at $370
+- **PSA 9**: 1 sale, newest 2026-09-27 at $90
 
 ## 2006 Pokémon EX Crystal Guardians Swampert #27 Reverse Holo
 `swampert-ex-crystal-guardians-reverse-holo-27` · checked 2026-12-06 · eBay
 
 - **PSA 10**: 2 sales, newest 2026-03-12 at $2,500
+- **PSA 9**: 1 sale, newest 2025-10-19 at $225
+- **PSA 8**: 1 sale, newest 2026-05-20 at $108
 - **CGC 8**: 1 sale, newest 2026-06-10 at $84
 
 ## 2006 Pokémon EX Crystal Guardians Swampert ex #98 Holo
 `swampert-ex-ex-crystal-guardians-holo-98` · checked 2026-12-06 · eBay, Fanatics
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $930
+- **PSA 9**: 2 sales, newest 2026-11-23 at $930
 - **PSA 8**: 1 sale, newest 2025-05-14 at $140
 - **CGC 10**: 1 sale, newest 2025-12-04 at $341
 - **CGC 8.5**: 1 sale, newest 2025-05-21 at $140
@@ -17004,9 +17045,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-27 at $94
 
 ## 2006 Pokémon EX Crystal Guardians Torchic #66 Reverse Holo
-`torchic-ex-crystal-guardians-reverse-holo-66` · checked 2026-12-06 · Fanatics
+`torchic-ex-crystal-guardians-reverse-holo-66` · checked 2026-12-06 · Fanatics, eBay
 
 - **PSA 10**: 1 sale, newest 2026-09-18 at $28,500
+- **PSA 9**: 1 sale, newest 2025-11-11 at $62
 - **PSA 8**: 1 sale, newest 2026-11-30 at $540
 
 ## 2006 Pokémon EX Crystal Guardians Treecko #67 Reverse Holo
@@ -17015,15 +17057,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-01-31 at $52
 
 ## 2006 Pokémon EX Crystal Guardians Treecko #68 Reverse Holo
-`treecko-ex-crystal-guardians-reverse-holo-68` · checked 2026-12-06 · Fanatics
+`treecko-ex-crystal-guardians-reverse-holo-68` · checked 2026-12-06 · Fanatics, eBay
 
+- **PSA 9**: 1 sale, newest 2025-12-24 at $150
 - **CGC 10**: 1 sale, newest 2026-11-30 at $870
 
 ## 2006 Pokémon EX Crystal Guardians Venusaur #28 Reverse Holo
 `venusaur-ex-crystal-guardians-reverse-holo-28` · checked 2026-12-06 · eBay, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-11-21 at $1,126
+- **PSA 9**: 1 sale, newest 2026-02-19 at $275
+- **PSA 8**: 2 sales, newest 2026-03-24 at $190
 - **CGC 7**: 1 sale, newest 2026-11-25 at $180
+
+## 2006 Pokémon EX Crystal Guardians Wartortle #43 Reverse Holo
+`wartortle-ex-crystal-guardians-reverse-holo-43` · checked 2026-12-06 · eBay
+
+- **PSA 8**: 1 sale, newest 2026-10-01 at $465
 
 ## 2006 Pokémon EX Crystal Guardians Whismur #69 Reverse Holo
 `whismur-ex-crystal-guardians-reverse-holo-69` · checked 2026-12-06 · eBay, Fanatics

@@ -1,0 +1,34 @@
+{
+ "id": "wartortle-ex-crystal-guardians-reverse-holo-43",
+ "name": "2006 Pokémon EX Crystal Guardians Wartortle #43 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "WARTORTLE",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-10-01",
+   "g": "PSA 8",
+   "usd": 465.0,
+   "v": "eBay"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

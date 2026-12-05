@@ -35,10 +35,22 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-06-02",
+   "g": "PSA 8",
+   "usd": 570.0,
+   "v": "eBay"
+  },
+  {
    "d": "2025-06-05",
    "g": "PSA 8",
    "usd": 225.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-12",
+   "g": "PSA 9",
+   "usd": 90.0,
+   "v": "eBay"
   },
   {
    "d": "2024-01-25",
@@ -53,5 +65,6 @@
    "v": "Heritage (auction)"
   }
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "PSA 8 $570 on 2026-06-02 is more than 2x the next-lower PSA 8 sale ($225), lot page not checked"
 }

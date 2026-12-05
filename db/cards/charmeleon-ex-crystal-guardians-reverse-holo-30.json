@@ -42,6 +42,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2025-09-26",
+   "g": "PSA 9",
+   "usd": 225.0,
+   "v": "eBay"
+  },
+  {
    "d": "2024-06-07",
    "g": "PSA 9",
    "usd": 67.5,
@@ -49,5 +55,5 @@
   }
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 9 $690 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($68), lot page not checked"
+ "note": "High-price notes: PSA 9 $690 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($68), lot page not checked | PSA 9 $225 on 2025-09-26 is more than 2x the next-lower PSA 9 sale ($68), lot page not checked"
 }

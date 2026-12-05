@@ -1,0 +1,40 @@
+{
+ "id": "marshtomp-ex-crystal-guardians-reverse-holo-24",
+ "name": "2006 Pokémon EX Crystal Guardians Marshtomp #24 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MARSHTOMP",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-03-15",
+   "g": "PSA 8",
+   "usd": 115.49,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-12-24",
+   "g": "PSA 9",
+   "usd": 200.0,
+   "v": "eBay"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

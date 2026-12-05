@@ -399,6 +399,18 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-01-04",
+   "g": "PSA 8",
+   "usd": 2888.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-12-16",
+   "g": "PSA 9",
+   "usd": 4250.0,
+   "v": "eBay"
+  },
+  {
    "d": "2025-12-13",
    "g": "PSA 9",
    "usd": 5375.0,
@@ -514,7 +526,8 @@
   "Fanatics",
   "Goldin",
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "searched": [
   "Alt",

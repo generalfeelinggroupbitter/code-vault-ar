@@ -1,0 +1,34 @@
+{
+ "id": "diglett-ex-crystal-guardians-reverse-holo-50",
+ "name": "2006 Pokémon EX Crystal Guardians Diglett #50 Reverse Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DIGLETT",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-05-30",
+   "g": "PSA 8",
+   "usd": 150.0,
+   "v": "eBay"
+  }
+ ],
+ "asOf": "2026-12-06"
+}

@@ -47,6 +47,24 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-01-03",
+   "g": "PSA 9",
+   "usd": 500.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-03",
+   "g": "PSA 8",
+   "usd": 202.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-11-23",
+   "g": "PSA 8",
+   "usd": 180.0,
+   "v": "eBay"
+  },
+  {
    "d": "2025-08-06",
    "g": "PSA 8",
    "usd": 180.0,
@@ -71,6 +89,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-07-21",
+   "g": "PSA 9",
+   "usd": 138.5,
+   "v": "eBay"
+  },
+  {
    "d": "2023-03-08",
    "g": "PSA 9",
    "usd": 189.0,
@@ -83,5 +107,6 @@
    "v": "Heritage (auction)"
   }
  ],
- "asOf": "2026-12-06"
+ "asOf": "2026-12-06",
+ "note": "PSA 9 $500 on 2026-01-03 is more than 2x the next-lower PSA 9 sale ($189), lot page not checked"
 }

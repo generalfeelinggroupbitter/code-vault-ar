@@ -18,12 +18,14 @@
  "certs": {},
  "noSales": [],
  "sources": [
-  "Alt"
+  "Alt",
+  "eBay"
  ],
  "searched": [
   "Alt",
   "Heritage",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "sales": [
   {
@@ -31,6 +33,12 @@
    "g": "PSA 9",
    "usd": 994.0,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "PSA 8",
+   "usd": 203.19,
+   "v": "eBay"
   }
  ],
  "asOf": "2026-12-06"

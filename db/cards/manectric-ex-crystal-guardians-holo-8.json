@@ -1,0 +1,35 @@
+{
+ "id": "manectric-ex-crystal-guardians-holo-8",
+ "name": "2006 Pokémon EX Crystal Guardians Manectric #8 Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MANECTRIC",
+  "CRYSTAL GUARDIANS"
+ ],
+ "not": [
+  "JAPANESE",
+  "1ST EDITION",
+  "STAMPED",
+  "LOT",
+  "REVERSE"
+ ],
+ "certs": {},
+ "noSales": [],
+ "sources": [
+  "eBay"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sales": [
+  {
+   "d": "2026-09-19",
+   "g": "PSA 9",
+   "usd": 100.0,
+   "v": "eBay"
+  }
+ ],
+ "asOf": "2026-12-06"
+}
