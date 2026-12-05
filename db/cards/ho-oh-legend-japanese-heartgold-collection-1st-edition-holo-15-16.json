@@ -1,0 +1,57 @@
+{
+ "id": "ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16",
+ "name": "2009 Pokémon Japanese HeartGold Collection 1st Edition Ho-Oh LEGEND #15/#16 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "HO-OH",
+  "LEGEND",
+  "JAPANESE",
+  "HEARTGOLD"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 1275.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "PSA 10",
+   "usd": 1100.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-18",
+   "g": "PSA 10",
+   "usd": 560.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-21",
+   "g": "PSA 10",
+   "usd": 420.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-01-31",
+   "g": "PSA 10",
+   "usd": 584.99,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

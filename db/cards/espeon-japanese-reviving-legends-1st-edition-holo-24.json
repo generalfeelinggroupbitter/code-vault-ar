@@ -1,0 +1,33 @@
+{
+ "id": "espeon-japanese-reviving-legends-1st-edition-holo-24",
+ "name": "2010 Pokémon Japanese Reviving Legends 1st Edition Espeon #24 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "ESPEON",
+  "JAPANESE",
+  "REVIVING",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2024-01-07",
+   "g": "PSA 10",
+   "usd": 180.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "chikorita-japanese-hgss-campaign-promo-holo-5",
+ "name": "2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Chikorita #5/L-P Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "CHIKORITA",
+  "JAPANESE",
+  "005"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-04-02",
+   "g": "PSA 10",
+   "usd": 194.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

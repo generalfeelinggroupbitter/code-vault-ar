@@ -1,0 +1,38 @@
+{
+ "id": "totodile-japanese-hgss-campaign-promo-holo-7",
+ "name": "2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Totodile #7/L-P Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "TOTODILE",
+  "JAPANESE",
+  "007"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 725.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 10",
+   "usd": 340.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

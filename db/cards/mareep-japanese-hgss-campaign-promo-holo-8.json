@@ -1,0 +1,32 @@
+{
+ "id": "mareep-japanese-hgss-campaign-promo-holo-8",
+ "name": "2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Mareep #8/L-P Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "MAREEP",
+  "JAPANESE",
+  "008"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "LOT",
+  "SEQUENTIAL"
+ ],
+ "certs": {},
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-05",
+ "sales": [
+  {
+   "d": "2026-02-01",
+   "g": "PSA 10",
+   "usd": 80.0,
+   "v": "eBay (buy now)"
+  }
+ ]
+}

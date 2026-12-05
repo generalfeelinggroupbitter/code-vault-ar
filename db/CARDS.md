@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-1498 cards, 22790 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+1506 cards, 22806 verified sales. Updated 2026-12-05. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14032,6 +14032,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-30 at $1,200
 - **PSA 9**: 1 sale, newest 2025-06-09 at $60
 
+## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Chikorita #5/L-P Holo
+`chikorita-japanese-hgss-campaign-promo-holo-5` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-04-02 at $194
+
+## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Mareep #8/L-P Holo
+`mareep-japanese-hgss-campaign-promo-holo-8` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-02-01 at $80
+
+## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Totodile #7/L-P Holo
+`totodile-japanese-hgss-campaign-promo-holo-7` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-19 at $725
+
+## 2009 Pokémon Japanese HeartGold Collection 1st Edition Ho-Oh LEGEND #15/#16 Holo
+`ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16` · checked 2026-12-05 · -
+
+- **PSA 10**: 5 sales, newest 2026-10-05 at $1,275
+
 ## 2009 Pokémon Japanese Lightning Psychic Deck Arceus Lv.X
 `arceus-lv-x-japanese-lightning-psychic-deck` · checked 2026-12-05 · -
 
@@ -14047,12 +14067,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $186
 
+## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Lugia LEGEND #29 Holo
+`lugia-legend-japanese-soulsilver-collection-1st-edition-holo-29` · checked 2026-12-05 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $1,050
+
+## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Lugia LEGEND #30 Holo
+`lugia-legend-japanese-soulsilver-collection-1st-edition-holo-30` · checked 2026-12-05 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $1,620
+
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
 `naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-04 · eBay, Alt
 
 - **PSA 10**: 1 sale, newest 2026-06-22 at $3,000
 - **PSA 6**: 1 sale, newest 2026-12-02 at $1,510
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
+
+## 2010 Pokémon Japanese Clash at the Summit 1st Edition Palkia & Dialga LEGEND #72 Holo
+`palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $690
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Espeon #24 Holo
+`espeon-japanese-reviving-legends-1st-edition-holo-24` · checked 2026-12-05 · -
+
+- **PSA 10**: 1 sale, newest 2024-01-07 at $180
 
 ## 2012 Pokémon Japanese Black & White Dragon Selection 1st Edition Rayquaza #011 Holo
 `rayquaza-dragon-selection-1st-edition-011-jp` · checked 2026-12-03 · Alt, eBay (3-year), Fanatics, Heritage
