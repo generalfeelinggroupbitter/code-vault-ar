@@ -25,6 +25,12 @@
    "v": "eBay"
   },
   {
+   "d": "2026-12-04",
+   "g": "PSA 5",
+   "usd": 233,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-12-02",
    "g": "PSA 7",
    "usd": 440.0,
@@ -154,7 +160,8 @@
  "searched": [
   "eBay",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "Alt"
  ],
  "note": "High-price notes: PSA 8 $760 on 2026-11-08 is more than 2x the next-lower sale ($350), lot page not checked. PSA 9 $3,000 on 2026-11-05 is more than 2x the next-lower sale ($600), lot page not checked.",
  "asOf": "2026-12-06"

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2065 cards, 25802 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2065 cards, 25808 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16843,7 +16843,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 5 sales, newest 2026-11-04 at $550
 - **PSA 5**: 1 sale, newest 2026-01-04 at $85
 - **PSA 3**: 2 sales, newest 2026-12-04 at $200
-- **CGC 10**: 3 sales, newest 2026-10-25 at $3,500
+- **CGC 10**: 4 sales, newest 2026-12-03 at $1,026
+- **CGC 8.5**: 1 sale, newest 2026-12-03 at $166
 - **CGC 8**: 1 sale, newest 2026-06-10 at $229
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $275
 
@@ -16851,7 +16852,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gengar-ex-legend-maker-reverse-holo-5` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
 - **PSA 8**: 6 sales, newest 2026-11-06 at $2,700
-- **PSA 7**: 6 sales, newest 2026-11-14 at $1,313
+- **PSA 7**: 7 sales, newest 2026-12-03 at $910
 - **PSA 6**: 2 sales, newest 2026-11-28 at $510
 - **PSA 4**: 1 sale, newest 2026-05-12 at $400
 - **CGC 9**: 1 sale, newest 2024-02-04 at $118
@@ -17020,7 +17021,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 8 sales, newest 2026-11-08 at $760
 - **PSA 7**: 4 sales, newest 2026-12-02 at $440
 - **PSA 6**: 2 sales, newest 2026-11-05 at $300
-- **PSA 5**: 1 sale, newest 2026-12-04 at $232
+- **PSA 5**: 2 sales, newest 2026-12-04 at $232
 - **PSA 3**: 1 sale, newest 2026-04-18 at $68
 - **PSA 1**: 1 sale, newest 2026-10-10 at $350
 - **CGC 10**: 1 sale, newest 2025-03-24 at $275
@@ -17029,8 +17030,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Legend Maker Mew #10 Reverse Holo
 `mew-ex-legend-maker-reverse-holo-10` · checked 2026-12-06 · eBay, Fanatics, Heritage
 
-- **PSA 9**: 6 sales, newest 2026-11-27 at $6,095
-- **PSA 8**: 4 sales, newest 2026-11-07 at $2,250
+- **PSA 9**: 7 sales, newest 2026-12-03 at $7,750
+- **PSA 8**: 5 sales, newest 2026-12-03 at $2,475
 - **PSA 7**: 3 sales, newest 2026-11-14 at $920
 - **PSA 4**: 1 sale, newest 2026-10-07 at $549
 - **PSA 2**: 1 sale, newest 2025-09-03 at $250

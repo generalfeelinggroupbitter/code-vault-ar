@@ -482,7 +482,9 @@
    "set": "EX Legend Maker",
    "year": 2006,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 82
   },
   {
    "set": "EX Holon Phantoms",
