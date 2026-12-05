@@ -1,0 +1,32 @@
+{
+ "id": "flareon-japanese-world-champions-pack-gold-star-1st-edition-011",
+ "name": "2007 Pokémon Japanese World Champions Pack Gold Star Flareon #011 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "FLAREON",
+  "JAPANESE",
+  "GOLD STAR",
+  "WORLD CHAMPIONS PACK",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 5760,
+   "v": "Fanatics (auction, with buyer's premium)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

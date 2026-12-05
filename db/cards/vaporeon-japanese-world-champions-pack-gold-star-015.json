@@ -1,0 +1,32 @@
+{
+ "id": "vaporeon-japanese-world-champions-pack-gold-star-015",
+ "name": "2007 Pokémon Japanese World Champions Pack Gold Star Vaporeon #015 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "VAPOREON",
+  "JAPANESE",
+  "GOLD STAR",
+  "WORLD CHAMPIONS PACK"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 5",
+   "usd": 1080,
+   "v": "Fanatics (auction, with buyer's premium)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

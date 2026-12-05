@@ -1,0 +1,32 @@
+{
+ "id": "jolteon-japanese-world-champions-pack-gold-star-1st-edition-027",
+ "name": "2007 Pokémon Japanese World Champions Pack Gold Star Jolteon #027 Holo 1st Edition",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "JOLTEON",
+  "JAPANESE",
+  "GOLD STAR",
+  "WORLD CHAMPIONS PACK",
+  "1ST"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "CGC 4.5",
+   "usd": 780,
+   "v": "Fanatics (auction, with buyer's premium)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

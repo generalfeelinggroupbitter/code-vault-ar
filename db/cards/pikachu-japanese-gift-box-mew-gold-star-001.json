@@ -18,10 +18,53 @@
  ],
  "certs": {},
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "asOf": "2026-12-05",
  "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 40800,
+   "v": "Fanatics (auction, with buyer's premium)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 7500,
+   "v": "Fanatics (auction, with buyer's premium)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 6900,
+   "v": "Fanatics (auction, with buyer's premium)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 3",
+   "usd": 1860,
+   "v": "Fanatics (auction, with buyer's premium)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 6300,
+   "v": "Fanatics (auction, with buyer's premium)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 6000,
+   "v": "Fanatics (auction, with buyer's premium)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 57600,
+   "v": "Fanatics (auction, with buyer's premium)"
+  },
   {
    "d": "2026-09-30",
    "g": "PSA 9",

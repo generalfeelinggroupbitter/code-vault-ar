@@ -1,0 +1,32 @@
+{
+ "id": "groudon-japanese-holon-research-tower-gold-star-056",
+ "name": "2005 Pokémon Japanese Holon Research Tower Gold Star Groudon #056 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "GROUDON",
+  "JAPANESE",
+  "GOLD STAR",
+  "HOLON RESEARCH TOWER"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 19200,
+   "v": "Fanatics (auction, with buyer's premium)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}

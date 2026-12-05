@@ -1,0 +1,32 @@
+{
+ "id": "kyogre-japanese-holon-research-tower-gold-star-028",
+ "name": "2005 Pokémon Japanese Holon Research Tower Gold Star Kyogre #028 Holo Unlimited",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "KYOGRE",
+  "JAPANESE",
+  "GOLD STAR",
+  "HOLON RESEARCH TOWER"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL",
+  "1ST"
+ ],
+ "certs": {},
+ "searched": [
+  "Fanatics"
+ ],
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 6",
+   "usd": 1770,
+   "v": "Fanatics (auction, with buyer's premium)"
+  }
+ ],
+ "asOf": "2026-12-05"
+}
