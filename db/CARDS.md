@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2390 cards, 30116 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2392 cards, 30177 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20089,6 +20089,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `wo-chien-ex-paldea-evolved-special-illustration-rare-257` · checked 2026-12-07 · -
 
 - **CGC 10**: 1 sale, newest 2025-04-09 at $134
+
+## 2023 Pokémon Paradox Rift Iron Valiant ex #249 Special Illustration Rare
+`iron-valiant-ex-paradox-rift-special-illustration-rare-249` · checked 2026-12-07 · -
+
+- **PSA 10**: 34 sales, newest 2026-10-28 at $140
+
+## 2023 Pokémon Paradox Rift Roaring Moon ex #251 Special Illustration Rare
+`roaring-moon-ex-paradox-rift-special-illustration-rare-251` · checked 2026-12-07 · -
+
+- **PSA 10**: 26 sales, newest 2025-12-13 at $176
+- **PSA 9**: 1 sale, newest 2025-04-04 at $60
 
 ## 2023 Pokémon Scarlet & Violet 151 Alakazam ex #201/165 Special Illustration Rare
 `alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-06 · Alt sold, Fanatics sales history, eBay sold
