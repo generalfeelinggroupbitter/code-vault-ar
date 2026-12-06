@@ -339,3 +339,4 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   High-price (>2x) sales kept with note this shift: 1 (BGS Black Label, note only; the sale itself was cut by the cap).
   SKIPPED: Alt pages 2-22 (mostly eBay duplicates; 27 Alt-marketplace rows not filtered), Goldin page 2, Fanatics 'See more', Alt-site per-card.
   NEXT: sets-next 1.
+  87th shift end: ASTRAL RADIANCE not started (0 cards saved). Stopped because Claude_Browser javascript_tool returned "undefined" for every script (tried param names script and code, with and without IIFE), so eBay rows could not be read compactly; get_page_text on eBay research gives aggregated listing rows (avg price, count) that burn context. Next shift: try javascript_tool again (other param name, e.g. "text"/"expression") before reading eBay; alt-art set to sweep: Astral Radiance alts (Palkia V 167, Dialga V 177, Machamp V 172, Beedrill V 161, Starmie V TG13, Zacian V TG21 seen on eBay PSA 10 search).
