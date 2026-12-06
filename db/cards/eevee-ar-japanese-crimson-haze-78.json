@@ -1,0 +1,75 @@
+{
+ "id": "eevee-ar-japanese-crimson-haze-78",
+ "name": "2024 Pokémon Japanese Crimson Haze Eevee #78 AR",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "JAPANESE",
+  "CRIMSON HAZE",
+  "078"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 70.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 81.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 73.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 105.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 108.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "CGC Pristine 10",
+   "usd": 81.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "CGC 10",
+   "usd": 55.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "CGC 10",
+   "usd": 50.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

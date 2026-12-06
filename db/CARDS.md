@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2585 cards, 32563 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2592 cards, 32583 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20946,6 +20946,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-07-28 at $65
 - **Raw**: 3 sales, newest 2026-04-26 at $22
 
+## 2024 Pokémon Japanese Crimson Haze Eevee #78 AR
+`eevee-ar-japanese-crimson-haze-78` · checked 2026-12-07 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-06 at $70
+- **CGC 10**: 2 sales, newest 2026-12-02 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $81
+
+## 2024 Pokémon Japanese Crimson Haze Greninja ex #90 SAR
+`greninja-ex-sar-japanese-crimson-haze-90` · checked 2026-12-07 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-04 at $255
+- **CGC 10**: 1 sale, newest 2026-12-05 at $159
+
+## 2024 Pokémon Japanese Crimson Haze Hisuian Growlithe #75 AR
+`hisuian-growlithe-ar-japanese-crimson-haze-75` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-27 at $54
+
+## 2024 Pokémon Japanese Crimson Haze Infernape #70 AR
+`infernape-ar-japanese-crimson-haze-70` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $50
+
+## 2024 Pokémon Japanese Crimson Haze Perrin #87 Full Art
+`perrin-fa-japanese-crimson-haze-87` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-04 at $95
+
+## 2024 Pokémon Japanese Crimson Haze Sinistcha ex #9 Holo
+`sinistcha-ex-japanese-crimson-haze-9` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-24 at $100
+
 ## 2024 Pokémon Japanese Cyber Judge Bianca's Devotion #97 SAR
 `bianca-devotion-sar-japanese-cyber-judge-97` · checked 2026-12-07 · -
 
@@ -20965,6 +20998,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `shiftry-ar-japanese-cyber-judge-72` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-03 at $60
+
+## 2024 Pokémon Japanese Mask of Change Tatsugiri #112 AR
+`tatsugiri-ar-japanese-mask-of-change-112` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-24 at $50
 
 ## 2024 Pokémon Japanese Wild Force Cinccino #83 AR
 `cinccino-ar-japanese-wild-force-83` · checked 2026-12-07 · -
