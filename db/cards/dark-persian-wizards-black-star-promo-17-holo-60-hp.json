@@ -163,7 +163,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [
@@ -180,5 +180,47 @@
   "area": "art",
   "source": "https://www.collectorscache.com/buylist/pokemon_singles-pokemon_english_promos/dark_persian_17_cosmos_holo_black_star_promo__2000_nintendo_power_magazine/65825",
   "why": "Dark Persian #17 from Nintendo Power is a Cosmos Holo Black Star Promo."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   79
+  ],
+  [
+   "PSA 9",
+   678
+  ],
+  [
+   "PSA 8",
+   895
+  ],
+  [
+   "PSA 7",
+   619
+  ],
+  [
+   "PSA 6",
+   393
+  ],
+  [
+   "PSA 5",
+   233
+  ],
+  [
+   "PSA 4",
+   132
+  ],
+  [
+   "PSA 3",
+   45
+  ],
+  [
+   "PSA 2",
+   20
+  ],
+  [
+   "PSA 1",
+   30
+  ]
+ ]
 }

@@ -495,7 +495,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [
@@ -512,5 +512,47 @@
   "area": "art",
   "source": "https://cardtrader.com/en/cards/mew-cosmos-holo-9-wizards-black-star-promos",
   "why": "Mew Black Star Promo #9 is sold and catalogued as the Cosmos Holo version: dots and circles in the art box."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   289
+  ],
+  [
+   "PSA 9",
+   3412
+  ],
+  [
+   "PSA 8",
+   4507
+  ],
+  [
+   "PSA 7",
+   2237
+  ],
+  [
+   "PSA 6",
+   1228
+  ],
+  [
+   "PSA 5",
+   601
+  ],
+  [
+   "PSA 4",
+   202
+  ],
+  [
+   "PSA 3",
+   78
+  ],
+  [
+   "PSA 2",
+   42
+  ],
+  [
+   "PSA 1",
+   83
+  ]
+ ]
 }

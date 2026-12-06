@@ -578,7 +578,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "flags": [
   "PSA 1 sells above PSA 5 ($130 vs $58): check those sales are this card and grade"
@@ -598,5 +598,47 @@
   "area": "art",
   "source": "https://www.cardtrader.com/en/cards/131729-meowth-cosmos-holo-10-wizards-black-star-promos",
   "why": "Meowth Black Star Promo #10 (Game Boy) is catalogued as Cosmos Holo in the art box."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   73
+  ],
+  [
+   "PSA 9",
+   950
+  ],
+  [
+   "PSA 8",
+   1711
+  ],
+  [
+   "PSA 7",
+   1044
+  ],
+  [
+   "PSA 6",
+   929
+  ],
+  [
+   "PSA 5",
+   1129
+  ],
+  [
+   "PSA 4",
+   854
+  ],
+  [
+   "PSA 3",
+   316
+  ],
+  [
+   "PSA 2",
+   87
+  ],
+  [
+   "PSA 1",
+   125
+  ]
+ ]
 }

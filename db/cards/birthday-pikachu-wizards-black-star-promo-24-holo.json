@@ -331,7 +331,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [
@@ -352,5 +352,47 @@
   "area": "art",
   "source": "https://insights.collexy.com/database-insight-holofoil-overview-wotc-era/",
   "why": "Collexy lists the English holo _____'s Pikachu #24 with Cosmos Holofoil (the non-holo is the Pikachu-tail stamped version)."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   148
+  ],
+  [
+   "PSA 9",
+   2031
+  ],
+  [
+   "PSA 8",
+   3015
+  ],
+  [
+   "PSA 7",
+   1926
+  ],
+  [
+   "PSA 6",
+   943
+  ],
+  [
+   "PSA 5",
+   319
+  ],
+  [
+   "PSA 4",
+   94
+  ],
+  [
+   "PSA 3",
+   42
+  ],
+  [
+   "PSA 2",
+   31
+  ],
+  [
+   "PSA 1",
+   33
+  ]
+ ]
 }

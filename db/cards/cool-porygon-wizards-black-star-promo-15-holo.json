@@ -356,7 +356,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [
@@ -377,5 +377,47 @@
   "area": "art",
   "source": "https://www.collectorscache.com/buylist/pokemon_singles-pokemon_english_promos/sealed_cool_porygon_15_cosmos_holo_promo__nintendo_64_bundle/644348",
   "why": "Cool Porygon #15 (Nintendo 64 bundle) is the Cosmos Holo promo."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   170
+  ],
+  [
+   "PSA 9",
+   1488
+  ],
+  [
+   "PSA 8",
+   1685
+  ],
+  [
+   "PSA 7",
+   528
+  ],
+  [
+   "PSA 6",
+   341
+  ],
+  [
+   "PSA 5",
+   292
+  ],
+  [
+   "PSA 4",
+   146
+  ],
+  [
+   "PSA 3",
+   55
+  ],
+  [
+   "PSA 2",
+   19
+  ],
+  [
+   "PSA 1",
+   39
+  ]
+ ]
 }

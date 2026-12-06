@@ -89,7 +89,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [
@@ -106,5 +106,47 @@
   "area": "art",
   "source": "https://www.collectorscache.com/buylist/pokemon_singles-pokemon_english_promos/dark_persian_17_cosmos_holo_black_star_promo__2000_nintendo_power_magazine/65825",
   "why": "Same Cosmos Holo Dark Persian #17 print; the error only drops the HP text."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   1
+  ],
+  [
+   "PSA 9",
+   78
+  ],
+  [
+   "PSA 8",
+   117
+  ],
+  [
+   "PSA 7",
+   123
+  ],
+  [
+   "PSA 6",
+   31
+  ],
+  [
+   "PSA 5",
+   8
+  ],
+  [
+   "PSA 4",
+   5
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   1
+  ]
+ ]
 }
