@@ -586,7 +586,9 @@
    "set": "Shining Fates",
    "year": 2021,
    "note": "Shiny Vault",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 11
   },
   {
    "set": "Hidden Fates",

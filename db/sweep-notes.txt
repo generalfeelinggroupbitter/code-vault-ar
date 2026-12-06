@@ -376,3 +376,7 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   Sites: Alt set search is only 10 rows/page, 30 pages (90 days), low yield: page 1 read only. Heritage set search: only Charizard VMAX rows, prices say 'Sign in to view price' (not signed in on the page; nothing saved). Fanatics set page (?title=shining fates shiny vault): page 1 read, only Charizard VMAX >= $50 (already on file). Goldin set search: only 2023 BGS lots under $30, nothing saved. eBay PSA 9 set search offset 0: nothing >= $50.
   High-price (>2x) sales kept with note this shift: 0 new.
   TODO shift 3 (last): eBay PSA 10 '-sv107 -vmax' offsets 250 (newest, Jul-Dec 2026) and 100; PSA 9 offset 50; CGC set search; then sets-done "Shining Fates" and skip the rest (cheap cards under $50).
+
+  95th shift (SGT 18:43-~18:50, sandbox clock slow): SHINING FATES (Shiny Vault) DONE, marked sets-done "Shining Fates" (shift 3 of 3, 11 cards). Catch-up list empty. Added Ditto V PSA 10 $56 (Aug 2025 auction). High-price (>2x) sales kept with note this shift: 0 new.
+  PROBLEM: the built-in browser javascript_tool returned "undefined" for every script this shift (even the literal "abc"; console.log also empty), so only get_page_text worked (about 15 rows per 5000 chars). eBay '-sv107 -vmax' offset 250 showed 2025 rows (not sorted by date). Skipped for Shining Fates (done rule): PSA 10 offset 100/250 newest rows, PSA 9 offset 50, CGC, Alt/Heritage/Goldin per card (cheap cards under ~$100).
+  NEXT: sets-next 1. If javascript_tool still returns undefined, tell the owner (reopen the browser pane).

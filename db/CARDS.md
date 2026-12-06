@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2340 cards, 29165 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2340 cards, 29166 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19521,7 +19521,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Shining Fates Ditto V #SV118/SV122 Shiny Vault Holo
 `ditto-v-shining-fates-shiny-vault-sv118` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-09-12 at $125
+- **PSA 10**: 5 sales, newest 2026-09-12 at $125
 
 ## 2021 Pokémon Shining Fates Dragapult #SV062/SV122 Shiny Vault Holo
 `dragapult-shining-fates-shiny-vault-sv062` · checked 2026-12-06 · eBay (3-year)
