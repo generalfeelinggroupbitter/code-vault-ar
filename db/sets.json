@@ -554,7 +554,9 @@
    "set": "Silver Tempest",
    "year": 2022,
    "note": "Lugia V alt",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 1
   },
   {
    "set": "Astral Radiance",

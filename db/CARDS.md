@@ -19533,10 +19533,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-16 at $870
 
 ## 2022 Pokémon Silver Tempest Lugia V #186/195 Alternate Art
-`lugia-v-silver-tempest-alt-art-186` · checked 2026-12-06 · eBay (3-year)
+`lugia-v-silver-tempest-alt-art-186` · checked 2026-12-06 · eBay (3-year), Alt (90 days, first page), Fanatics Collect, Heritage archive, Goldin (page 1)
 
-- **PSA 10**: 87 sales, newest 2026-12-04 at $1,000
-- **PSA 9**: 32 sales, newest 2026-11-16 at $480
+- **PSA 10**: 81 sales, newest 2026-12-05 at $954
+- **PSA 9**: 37 sales, newest 2026-12-05 at $385
+- **CGC 10**: 1 sale, newest 2026-11-30 at $690
 - **CGC 9**: 1 sale, newest 2026-09-24 at $500
 
 ## 2023 Pokémon Crown Zenith Arceus VSTAR #GG70 Galarian Gallery
