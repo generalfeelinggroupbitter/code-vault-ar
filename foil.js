@@ -100,9 +100,10 @@ window.CVAutoFoil = function (label, grader) {
   const named = foilFromLabel(t2), rule = named || foilFromSet(t2);
   let mode = rule ? rule.mode : 1;
   if (mode !== 2 && (fullArtFromLabel(t2) || /\b(v|vmax|vstar|gx)\b/.test(t2))) mode = 3;
-  const key = named ? PATTERN_KEYS[named.pattern] : mode === 3 ? "etched" : rule ? PATTERN_KEYS[rule.pattern] : "rainbow_sheen";
+  const eraCosmos = !named && !rule && yr >= 1996 && yr <= 2011;   // no set rule, but every set from Base Set 2 to Call of Legends (2011) used cosmos foil (Bulbapedia)
+  const key = named ? PATTERN_KEYS[named.pattern] : mode === 3 ? "etched" : rule ? PATTERN_KEYS[rule.pattern] : eraCosmos ? "cosmos" : "rainbow_sheen";
   const card = (CARD[String(grader || "").toUpperCase()] || CARD.PSA).slice(), layout = layoutOf(t2);
-  const why = (NICE[key] || key) + ". " + (named ? "Rule: this card's label names its own foil." : mode === 3 ? "Rule: full art, V, VMAX, VSTAR and GX cards use etched ridges across the whole card." : rule ? "Rule: the set (" + (yr || "year not on label") + " era) uses this foil." : "No rule matched this set, so the plain rainbow sheen is used.");
+  const why = (NICE[key] || key) + ". " + (named ? "Rule: this card's label names its own foil." : mode === 3 ? "Rule: full art, V, VMAX, VSTAR and GX cards use etched ridges across the whole card." : rule ? "Rule: the set (" + (yr || "year not on label") + " era) uses this foil." : eraCosmos ? "Rule: no rule for this exact set, but every set from 2000 to 2011 used cosmos foil (Bulbapedia), and this card is from " + yr + "." : "No rule matched this set, so the plain rainbow sheen is used.");
   return { front: { mode, pattern: key, patternIndex: PATTERN_KEYS.indexOf(key), strength: 1, card, rect: artWindow(card, layout), layout, auto: true, why } };
 };
 window.CVFitFoil = function (foil, img) {
