@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2372 cards, 29417 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2374 cards, 29492 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20003,8 +20003,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-04-02 at $189
 
 ## 2023 Pokémon Scarlet & Violet 151 Alakazam ex #201/165 Special Illustration Rare
-`alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-06 · Alt sold, Fanatics sales history
+`alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-06 · Alt sold, Fanatics sales history, eBay sold
 
+- **PSA 10**: 28 sales, newest 2025-08-12 at $200
 - **PSA 9**: 2 sales, newest 2026-12-05 at $64
 
 ## 2023 Pokémon Scarlet & Violet 151 Blastoise ex #200/165 Special Illustration Rare
@@ -20022,15 +20023,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-12-06 at $299
 - **PSA 7**: 1 sale, newest 2026-11-11 at $216
 
+## 2023 Pokémon Scarlet & Violet 151 Erika's Invitation #203/165 Special Illustration Rare
+`erikas-invitation-scarlet-violet-151-special-illustration-rare-203` · checked 2026-12-06 · eBay sold
+> ⚠️ PSA 10 sale of $800 on 2026-05-01 is far from the usual $100 (left out of the price)
+
+- **PSA 10**: 18 sales, newest 2026-09-02 at $115
+
 ## 2023 Pokémon Scarlet & Violet 151 Giovanni's Charisma #204/165 Special Illustration Rare
 `giovannis-charisma-scarlet-violet-151-special-illustration-rare-204` · checked 2026-12-06 · Fanatics sales history
 
 - **PSA 10**: 1 sale, newest 2026-12-01 at $110
 
 ## 2023 Pokémon Scarlet & Violet 151 Venusaur ex #198/165 Special Illustration Rare
-`venusaur-ex-scarlet-violet-151-special-illustration-rare-198` · checked 2026-12-06 · Fanatics sales history
+`venusaur-ex-scarlet-violet-151-special-illustration-rare-198` · checked 2026-12-06 · Fanatics sales history, eBay sold
 
+- **PSA 10**: 9 sales, newest 2025-05-04 at $300
 - **PSA 9**: 1 sale, newest 2026-11-26 at $90
+
+## 2023 Pokémon Scarlet & Violet 151 Zapdos ex #202/165 Special Illustration Rare
+`zapdos-ex-scarlet-violet-151-special-illustration-rare-202` · checked 2026-12-06 · eBay sold
+
+- **PSA 10**: 20 sales, newest 2025-08-02 at $280
 
 ## 2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle
 `ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-02 · eBay (3-year), Fanatics

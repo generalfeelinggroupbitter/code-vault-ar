@@ -28,15 +28,185 @@
    "g": "PSA 9",
    "usd": 80,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2025-08-12",
+   "g": "PSA 10",
+   "usd": 200.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-11",
+   "g": "PSA 10",
+   "usd": 195.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-06",
+   "g": "PSA 10",
+   "usd": 167.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-04",
+   "g": "PSA 10",
+   "usd": 161.73,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-31",
+   "g": "PSA 10",
+   "usd": 161.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-23",
+   "g": "PSA 10",
+   "usd": 186.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-20",
+   "g": "PSA 10",
+   "usd": 197.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-02",
+   "g": "PSA 10",
+   "usd": 182.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-12",
+   "g": "PSA 10",
+   "usd": 228.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-04",
+   "g": "PSA 10",
+   "usd": 200.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-24",
+   "g": "PSA 10",
+   "usd": 217.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-23",
+   "g": "PSA 10",
+   "usd": 221.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-01",
+   "g": "PSA 10",
+   "usd": 180.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-10-16",
+   "g": "PSA 10",
+   "usd": 129.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-28",
+   "g": "PSA 10",
+   "usd": 117.5,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-06",
+   "g": "PSA 10",
+   "usd": 139.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-24",
+   "g": "PSA 10",
+   "usd": 113.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-01",
+   "g": "PSA 10",
+   "usd": 115.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-06-12",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-06-11",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-05-23",
+   "g": "PSA 10",
+   "usd": 109.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-05-02",
+   "g": "PSA 10",
+   "usd": 109.95,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-04-29",
+   "g": "PSA 10",
+   "usd": 99.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-28",
+   "g": "PSA 10",
+   "usd": 96.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-02-04",
+   "g": "PSA 10",
+   "usd": 105.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-12-28",
+   "g": "PSA 10",
+   "usd": 140.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-12-28",
+   "g": "PSA 10",
+   "usd": 115.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-12-26",
+   "g": "PSA 10",
+   "usd": 119.99,
+   "v": "eBay (buy now)"
   }
  ],
  "sources": [
   "Alt sold",
-  "Fanatics sales history"
+  "Fanatics sales history",
+  "eBay sold"
  ],
  "searched": [
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",

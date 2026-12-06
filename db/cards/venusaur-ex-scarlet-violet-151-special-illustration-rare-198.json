@@ -22,13 +22,69 @@
    "g": "PSA 9",
    "usd": 90,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2025-05-04",
+   "g": "PSA 10",
+   "usd": 299.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-02-23",
+   "g": "PSA 10",
+   "usd": 329.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-11",
+   "g": "PSA 10",
+   "usd": 290.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-08",
+   "g": "PSA 10",
+   "usd": 280.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-12-12",
+   "g": "PSA 10",
+   "usd": 265.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-07-22",
+   "g": "PSA 10",
+   "usd": 159.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-06-22",
+   "g": "PSA 10",
+   "usd": 148.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-06-10",
+   "g": "PSA 10",
+   "usd": 150.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-02-19",
+   "g": "PSA 10",
+   "usd": 179.0,
+   "v": "eBay (buy now)"
   }
  ],
  "sources": [
-  "Fanatics sales history"
+  "Fanatics sales history",
+  "eBay sold"
  ],
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",

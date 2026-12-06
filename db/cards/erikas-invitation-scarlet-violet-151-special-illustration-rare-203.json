@@ -1,0 +1,148 @@
+{
+ "id": "erikas-invitation-scarlet-violet-151-special-illustration-rare-203",
+ "name": "2023 Pokémon Scarlet & Violet 151 Erika's Invitation #203/165 Special Illustration Rare",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ERIKA",
+  "151",
+  "203"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "PORTUGUESE",
+  "30TH"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-02",
+   "g": "PSA 10",
+   "usd": 114.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "PSA 10",
+   "usd": 149.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-05-01",
+   "g": "PSA 10",
+   "usd": 800.0,
+   "v": "eBay (buy now)",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-05-01",
+   "g": "PSA 10",
+   "usd": 145.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 10",
+   "usd": 149.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 90.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-02-12",
+   "g": "PSA 10",
+   "usd": 99.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-23",
+   "g": "PSA 10",
+   "usd": 92.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-20",
+   "g": "PSA 10",
+   "usd": 87.39,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-16",
+   "g": "PSA 10",
+   "usd": 112.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-22",
+   "g": "PSA 10",
+   "usd": 90.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-02-21",
+   "g": "PSA 10",
+   "usd": 105.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-02-04",
+   "g": "PSA 10",
+   "usd": 90.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-11-25",
+   "g": "PSA 10",
+   "usd": 69.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-08",
+   "g": "PSA 10",
+   "usd": 91.5,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-26",
+   "g": "PSA 10",
+   "usd": 75.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-06-13",
+   "g": "PSA 10",
+   "usd": 70.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-05-14",
+   "g": "PSA 10",
+   "usd": 80.0,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay sold"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "why": "set-sweep",
+ "note": "eBay research 'pokemon 151 special illustration rare erikas invitation 203 psa 10' offset 0, single rows only. PSA 10 $800 on 2026-05-01 is more than 2x the next sale ($149.99), eBay research row only, lot page not checked. One row (Dec 8 2023, $155, grade not visible) left out.",
+ "flags": [
+  "PSA 10 sale of $800 on 2026-05-01 is far from the usual $100 (left out of the price)"
+ ]
+}
