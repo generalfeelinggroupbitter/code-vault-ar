@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2309 cards, 28132 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2310 cards, 28260 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19384,14 +19384,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Fusion Strike Espeon VMAX #270/264 Alternate Art
 `espeon-vmax-fusion-strike-alt-art-270` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 28 sales, newest 2026-12-03 at $585
-- **PSA 9**: 25 sales, newest 2026-09-21 at $350
-- **PSA 8**: 45 sales, newest 2026-10-14 at $275
-- **CGC 10**: 1 sale, newest 2026-12-05 at $258
-- **CGC 9.5**: 1 sale, newest 2026-12-04 at $247
-- **CGC 9**: 1 sale, newest 2026-11-19 at $264
+- **PSA 10**: 24 sales, newest 2026-12-03 at $585
+- **PSA 9**: 21 sales, newest 2026-09-21 at $350
+- **PSA 8**: 38 sales, newest 2026-10-14 at $275
+- **CGC 10**: 13 sales, newest 2026-12-05 at $258
+- **CGC 9.5**: 7 sales, newest 2026-12-04 at $247
+- **CGC 9**: 6 sales, newest 2026-11-19 at $264
+- **CGC 8**: 1 sale, newest 2025-12-02 at $208
 - **BGS Pristine 10**: 1 sale, newest 2026-11-26 at $850
-- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $600
+- **CGC Pristine 10**: 9 sales, newest 2026-12-05 at $600
 
 ## 2021 Pokémon Fusion Strike Gengar VMAX #271/264 Alternate Art
 `gengar-vmax-fusion-strike-alt-art-271` · checked 2026-12-06 · eBay (3-year)
@@ -19406,6 +19407,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-16 at $1,050
 - **CGC 7.5**: 1 sale, newest 2026-05-14 at $750
 - **CGC Pristine 10**: 1 sale, newest 2025-05-13 at $1,700
+
+## 2021 Pokémon Fusion Strike Mew VMAX #269/264 Alternate Art
+`mew-vmax-fusion-strike-alt-art-269` · checked 2026-12-06 · eBay (3-year), Alt, Fanatics Collect, Goldin, Heritage
+
+- **PSA 10**: 51 sales, newest 2026-11-30 at $348
+- **PSA 9**: 50 sales, newest 2026-10-24 at $178
+- **PSA 8**: 1 sale, newest 2026-11-25 at $165
+- **CGC 10**: 2 sales, newest 2026-11-09 at $234
+- **CGC 9.5**: 2 sales, newest 2026-10-21 at $444
+- **CGC 9**: 2 sales, newest 2026-11-07 at $177
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $138
+- **BGS 9**: 1 sale, newest 2023-02-10 at $67
+- **CGC Pristine 10**: 1 sale, newest 2026-10-21 at $460
 
 ## 2022 Pokémon Brilliant Stars Charizard V #154 Alternate Art
 `charizard-v-brilliant-stars-154` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay

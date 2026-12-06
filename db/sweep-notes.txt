@@ -318,3 +318,8 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   83rd shift (SGT sandbox clock ~12:43-~12:50, real time longer): FUSION STRIKE alt arts IN PROGRESS (shift 2 of max 3), NOT marked done. Catch-up list empty. Added: gengar-vmax 271 eBay PSA 8 (39) + CGC (30 after dedupe); espeon-vmax 270 eBay PSA 8/9 (47); Heritage set search (only Espeon PSA 9 $114 Dec 2022, saved); Fanatics set page + 4x See more back to 10 Nov 2026 (19 Gengar, 7 Espeon, auction rows saved with premium); Goldin set search (only a Gengar 'Secert Gengar Vmax PSA 9 $180' Dec 2022 with no card number, left out). Searched now: both cards eBay, Alt, Heritage, Fanatics, Goldin.
   High-price (>2x) sales kept with note this shift: 1 (Gengar CGC 10 $2,905 on 2026-06-11, lot page not checked).
   TODO shift 3 (last): eBay CGC for espeon 270; Fanatics rows before 10 Nov 2026; any other Fusion Strike alt arts (eBay PSA 10 first); then sets-done "Fusion Strike". Tip: eBay research row JS: regex on tr text, filter title by card number+name.
+
+  84th shift (SGT 13:13-~13:30): FUSION STRIKE alt arts DONE, marked sets-done "Fusion Strike" (shift 3 of 3, 3 cards). Catch-up list empty. Added eBay CGC for espeon-vmax 270 (38 rows, 120-sale cap reached). NEW card mew-vmax-fusion-strike-alt-art-269: eBay PSA 10 (38) + PSA 9 (45) count==1 rows, Alt (2 auction rows), Fanatics set page 18 rows, Goldin 4, Heritage 2; all five sites searched. Left out: Alt German-Secret PSA 10 $480 (unclear language), CGC AUTH rows.
+  High-price (>2x) sales kept with note this shift: 0.
+  SKIPPED for Fusion Strike (done rule): Mew V 251 and Celebi V 245 alt arts (PSA 10 ~$100-$150, not created), eBay offset 50+, Fanatics older rows.
+  NEXT: sets-next 1.
