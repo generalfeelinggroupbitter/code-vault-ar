@@ -1,0 +1,36 @@
+{
+ "id": "giovannis-charisma-scarlet-violet-151-special-illustration-rare-204",
+ "name": "2023 Pokémon Scarlet & Violet 151 Giovanni's Charisma #204/165 Special Illustration Rare",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARISMA",
+  "151",
+  "204"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "PORTUGUESE",
+  "30TH"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "sources": [
+  "Fanatics sales history"
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "note": "Fanatics set search 'pokemon 151 special illustration rare' page 1 only (to 2026-10-16), sales >= $50. eBay, Alt, Goldin, Heritage not searched (eBay research page was grouped rows, browser script tool returned nothing)."
+}
