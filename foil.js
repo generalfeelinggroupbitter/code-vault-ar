@@ -87,12 +87,18 @@ window.CVAutoFoil = function (label, grader) {
   const yr = +((t.match(/\b(19|20)\d\d\b/) || [])[0] || 0);
   let t2 = t.replace(/\bpokemon game\b/, "pokemon base set").replace(/\bpokemon rocket\b/, "team rocket").replace(/\brev\.?\s*(foil|holo)\b/g, "reverse $1");
   if (yr >= 2010) t2 = t2.replace(/\bex\b/g, "ex-card");   // modern "ex" cards aren't the 2003-07 EX-era sets
+  const NICE = { water_web: "Water web (wavy ripples)", cosmos: "Cosmos (circles and dots)", classic: "Classic starlight", etched: "Etched ridges", rainbow_sheen: "Rainbow sheen", reverse_sheen: "Reverse sheen", sparkle: "Sparkle", swirl: "Swirl", tinsel: "Tinsel", sheen: "Sheen bands", line: "Vertical lines", mirage: "Mirage" };
+  const mk = (pattern, mode, why) => { const key = PATTERN_KEYS[PATTERN_KEYS.indexOf(pattern)] || pattern, card = (CARD[String(grader || "").toUpperCase()] || CARD.PSA).slice(), layout = layoutOf(t2); return { front: { mode, pattern: key, patternIndex: PATTERN_KEYS.indexOf(key), strength: 1, card, rect: artWindow(card, layout), layout, auto: true, why: (NICE[pattern] || pattern) + ". " + why } }; };
+  // Gold Star rule (owner, 7 Dec 2026): every EX-era Gold Star card (2004-2007, the star after the name) has rippling wave foil
+  // over the whole card, not the art-only foil of its set; it is read from the words GOLD STAR on the label.
+  if (/\bgold star\b/.test(t2)) return mk("water_web", 3, "Rule: the label says GOLD STAR, and Gold Star cards carry rippling wave foil across the whole card, whatever the set.");
   const named = foilFromLabel(t2), rule = named || foilFromSet(t2);
   let mode = rule ? rule.mode : 1;
   if (mode !== 2 && (fullArtFromLabel(t2) || /\b(v|vmax|vstar|gx)\b/.test(t2))) mode = 3;
   const key = named ? PATTERN_KEYS[named.pattern] : mode === 3 ? "etched" : rule ? PATTERN_KEYS[rule.pattern] : "rainbow_sheen";
   const card = (CARD[String(grader || "").toUpperCase()] || CARD.PSA).slice(), layout = layoutOf(t2);
-  return { front: { mode, pattern: key, patternIndex: PATTERN_KEYS.indexOf(key), strength: 1, card, rect: artWindow(card, layout), layout, auto: true } };
+  const why = (NICE[key] || key) + ". " + (named ? "Rule: this card's label names its own foil." : mode === 3 ? "Rule: full art, V, VMAX, VSTAR and GX cards use etched ridges across the whole card." : rule ? "Rule: the set (" + (yr || "year not on label") + " era) uses this foil." : "No rule matched this set, so the plain rainbow sheen is used.");
+  return { front: { mode, pattern: key, patternIndex: PATTERN_KEYS.indexOf(key), strength: 1, card, rect: artWindow(card, layout), layout, auto: true, why } };
 };
 window.CVFitFoil = function (foil, img) {
   const f = foil && foil.front; if (!f || !f.auto || f.fitted || !img) return false;
