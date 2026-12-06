@@ -547,7 +547,7 @@ input, textarea, select { font-size: 16px !important; }
 #scanLimit .slic { font-size: 36px; } #scanLimit h3 { margin: 8px 0 6px; font: 800 18px Poppins, sans-serif; } #scanLimit p { margin: 0 0 16px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
 #scanLimit .slok { width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="gallery.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script><script src="gallery.js"></script>
 </head>
 <body>
 <video id="cam" playsinline muted autoplay></video>
@@ -2226,6 +2226,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   if (view === "market") {
     const tiles = el("div", "v2tiles"), tile = (k, v) => { const t = el("div", "v2tile"); t.append(el("b", "", v), el("small", "", k)); tiles.append(t); };
     if (window.CVMarket) window.CVMarket.vendorBox(body, mk && mk.m, drawDetail);
+    if (window.CVList) window.CVList.button(body, () => ({ id: s.id, name: s.name, grader: data.grader, grade: data.grade, cert: s.cert || data.cert, src: urlOf(s, "front"), sales: data.sales, pop: data.pop }));
     const l5 = lastFive(data), used = l5 ? l5.sales : [];
     if (mk && mk.br) { if (mk.br.lo) tile(data.grader + " " + mk.br.lo.g, money(mk.br.lo.v)); if (mk.br.hi) tile(data.grader + " " + mk.br.hi.g, money(mk.br.hi.v)); }
     else if (used.length > 1) { tile("low", money(Math.min(...used.map((q) => q.usd)))); tile("high", money(Math.max(...used.map((q) => q.usd)))); }

@@ -550,7 +550,7 @@ body.visiting .brand h1 { font-size: 20px; max-width: 46vw; overflow: hidden; te
 .topacts { display: flex; align-items: center; gap: 6px; margin-right: 12px; }
 .topacts .holdtop { margin-right: 0; }
 .addtop { width: 24px; height: 24px; flex: none; border-radius: 50%; border: 0; background: #111; color: #fff; display: grid; place-items: center; box-shadow: 0 3px 12px rgba(0,0,0,.3); cursor: pointer; }
-.addtop svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; } .settop svg { width: 14px; height: 14px; stroke-width: 2.2; stroke-linejoin: round; }
+.addtop svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; } .addtop { position: relative; text-decoration: none; } .lcount { position: absolute; top: -5px; right: -6px; min-width: 15px; height: 15px; padding: 0 3px; border-radius: 99px; background: #e80012; color: #fff; font: 800 9px/15px Poppins, sans-serif; text-align: center; font-style: normal; } body.visiting #tbList { display: none; } .settop svg { width: 14px; height: 14px; stroke-width: 2.2; stroke-linejoin: round; }
 html[data-scene="black"] .addtop { background: #fff; color: #111; }
 body.visiting .addtop { display: none; }
 /* details card v2: dark, price bars by grade */
@@ -786,7 +786,7 @@ input, textarea, select { font-size: 16px !important; }
     <h1>code</h1>
   </div>
   <button class="btn primary" id="addBtn" type="button" hidden>+ Add slab</button>
-  <div class="topacts"><button class="addtop settop" id="tbSettings" type="button" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg></button><button class="addtop" id="addTop" type="button" aria-label="Add a slab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+  <div class="topacts"><a class="addtop settop" id="tbList" href="list.html" aria-label="Vendor list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg><i class="lcount" id="lcount" hidden></i></a><button class="addtop settop" id="tbSettings" type="button" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg></button><button class="addtop" id="addTop" type="button" aria-label="Add a slab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
   <a class="holdtop" id="holdTop" href="index.html?go=hold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.6-2.6 6.5-6.2 6.5-2.4 0-3.9-1-5.2-2.7L4 15.2a1.5 1.5 0 0 1 2.3-1.9L8 15"/></svg>Hold your slab</a></div>
 </header>
 
@@ -941,7 +941,7 @@ input, textarea, select { font-size: 16px !important; }
     <p class="gerr" id="gateErr" role="alert"></p>
   </div>
 </div>
-<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>
 (() => {
@@ -2584,6 +2584,7 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
   if (view === "market") {          // how the value is made, then what every grade is worth
     const tiles = el("div", "v2tiles"), tile = (k, v) => { const t = el("div", "v2tile"); t.append(el("b", "", v), el("small", "", k)); tiles.append(t); };
     if (window.CVMarket) window.CVMarket.vendorBox(bd, est && est.m, cvDetail);
+    if (window.CVList) window.CVList.button(bd, () => ({ id: current.id, name: (labelLines(current)[0] || current.name), grader: d.grader, grade: d.grade, cert: current.cert, src: current.frontUrl, sales: d.sales, pop: d.pop }));
     const used = est && est.m ? est.m.sales : [];
     if (est && est.br) { if (est.br.lo) tile(d.grader + " " + est.br.lo.g, cvMoney(est.br.lo.v)); if (est.br.hi) tile(d.grader + " " + est.br.hi.g, cvMoney(est.br.hi.v)); }
     else if (used.length > 1) { tile("low", cvMoney(Math.min(...used.map((q) => q.usd)))); tile("high", cvMoney(Math.max(...used.map((q) => q.usd)))); }
@@ -3594,6 +3595,7 @@ function renderSettings() {
   }
 }
 const closeSet = () => { $("setSheet").hidden = true; };
+(() => { const n = window.CVList ? window.CVList.count() : 0, b = $("lcount"); if (b && n) { b.textContent = n; b.hidden = false; } })();
 $("tbSettings").addEventListener("click", () => { renderSettings(); $("setSheet").hidden = false; });
 $("setSheet").addEventListener("click", (e) => { if (e.target === $("setSheet")) closeSet(); });
 $("setClose").addEventListener("click", closeSet);

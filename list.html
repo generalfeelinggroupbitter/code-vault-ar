@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Vendor list · code</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/code3-apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root { --red: #e80012; --ink: #111; --muted: #6d7178; --line: rgba(0,0,0,.1); --soft: #f3f3f4; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; background: #f7f7f8; color: var(--ink); font: 14px/1.45 Poppins, system-ui, sans-serif; }
+button, input { font: inherit; color: inherit; } button { cursor: pointer; }
+.wrap { max-width: 560px; margin: 0 auto; padding: calc(env(safe-area-inset-top) + 12px) 16px 60px; }
+.back { display: inline-block; padding: 8px 16px; border: 0; border-radius: 99px; background: #fff; color: var(--red); font: 800 14px Poppins, sans-serif; text-decoration: none; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+h1 { margin: 12px 0 2px; font: 800 30px/1.1 Poppins, sans-serif; letter-spacing: -.01em; } .sub { margin: 0 0 14px; color: var(--muted); font-size: 13px; }
+.card { margin: 0 0 14px; padding: 14px; border-radius: 20px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.07), 0 6px 18px rgba(0,0,0,.05); }
+.card h2 { margin: 0 0 8px; font: 800 13px Poppins, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.pcts { display: flex; gap: 6px; flex-wrap: wrap; } .pcts button { padding: 7px 12px; border: 0; border-radius: 99px; background: var(--soft); font: 700 13px Poppins, sans-serif; } .pcts button[aria-pressed=true] { background: #111; color: #fff; }
+.link { border: 0; background: none; color: var(--red); font: 700 12px Poppins, sans-serif; padding: 6px 0 0; text-decoration: underline; }
+.adds { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px; } .adds button { padding: 14px 10px; border: 0; border-radius: 16px; background: var(--red); color: #fff; font: 800 14px Poppins, sans-serif; } .adds button.alt { background: #111; }
+.row { display: grid; grid-template-columns: 64px 1fr; gap: 12px; } .row img, .ph { width: 64px; height: 90px; object-fit: contain; border-radius: 8px; background: var(--soft); display: grid; place-items: center; color: #aaa; font-size: 11px; }
+.nm { font: 800 15px/1.25 Poppins, sans-serif; } .gr { color: var(--red); font: 800 12px Poppins, sans-serif; } .mut { color: var(--muted); font-size: 12px; }
+.mk { margin-top: 6px; font: 700 13px Poppins, sans-serif; } .mk b { font-size: 16px; }
+.ls { margin: 6px 0 0; padding: 8px 10px; border-radius: 12px; background: var(--soft); font-size: 12px; } .ls div { display: flex; justify-content: space-between; gap: 8px; } .ls b { font-weight: 700; }
+.pr { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; } .pr label { font: 700 12px Poppins, sans-serif; color: var(--muted); }
+.pr input { width: 120px; padding: 9px 10px; border: 1.5px solid var(--line); border-radius: 12px; font: 700 15px Poppins, sans-serif; text-align: right; }
+.fin { text-align: right; } .fin b { display: block; font: 800 20px Poppins, sans-serif; color: var(--red); } .fin small { color: var(--muted); font-size: 11px; }
+.rm { float: right; border: 0; background: none; color: #999; font-size: 18px; line-height: 1; }
+.inv h2 { color: var(--ink); font-size: 18px; letter-spacing: .12em; } .meta { display: flex; justify-content: space-between; gap: 8px; margin: 0 0 10px; color: var(--muted); font-size: 12px; }
+.meta input, .inv .f input { width: 100%; padding: 8px 10px; border: 1.5px solid var(--line); border-radius: 10px; font: 600 13px Poppins, sans-serif; } .inv .f { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; } th { text-align: left; padding: 6px 4px; border-bottom: 2px solid var(--ink); font: 800 10.5px Poppins, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); } th:not(:first-child), td:not(:first-child) { text-align: right; white-space: nowrap; }
+td { padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top; } td small { display: block; color: var(--muted); font-size: 11px; }
+.tot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; padding-top: 10px; border-top: 2px solid var(--ink); } .tot span { font: 800 13px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; } .tot b { font: 900 30px Poppins, sans-serif; }
+.note { margin: 8px 0 0; color: var(--muted); font-size: 11px; } .empty { padding: 22px 10px; text-align: center; color: var(--muted); }
+.sheet { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; } .sheet[hidden] { display: none; }
+.sin { width: 100%; max-width: 560px; margin: 0 auto; max-height: 86vh; overflow: auto; background: #fff; border-radius: 24px 24px 0 0; padding: 16px 16px calc(env(safe-area-inset-bottom) + 20px); }
+.sin h3 { margin: 0 0 10px; font: 800 18px Poppins, sans-serif; } .sin .f { display: grid; gap: 8px; } .sin input[type=text], .sin input:not([type]) { width: 100%; padding: 11px 12px; border: 1.5px solid var(--line); border-radius: 12px; font: 600 14px Poppins, sans-serif; }
+.big { width: 100%; margin-top: 10px; padding: 13px; border: 0; border-radius: 14px; background: var(--red); color: #fff; font: 800 15px Poppins, sans-serif; } .big.alt { background: var(--soft); color: var(--ink); } .big:disabled { opacity: .5; }
+.pick { display: flex; gap: 10px; align-items: center; width: 100%; padding: 8px 0; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; } .pick img { width: 40px; height: 56px; object-fit: contain; background: var(--soft); border-radius: 6px; }
+.fprev { max-height: 160px; max-width: 100%; border-radius: 10px; display: block; margin: 0 auto 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="case.html">‹ Back</a>
+  <h1>Vendor list</h1>
+  <p class="sub">Add slabs, set your vendor percentage, and see the invoice total.</p>
+  <div class="card"><h2>Vendor price for every card</h2><div class="pcts" id="defPcts"></div><div class="mut" style="margin-top:6px">Each card uses this % of market unless you pick another % on that card.</div><button class="link" id="resetAll" type="button">Use this % on every card</button></div>
+  <div class="adds"><button id="fromVault" type="button">＋ From my vault</button><button class="alt" id="upload" type="button">⬆ Upload a slab</button></div>
+  <div id="rows"></div>
+  <div class="card inv" id="inv"></div>
+</div>
+<div class="sheet" id="sheet" hidden><div class="sin" id="sin"></div></div>
+<script src="market.js"></script><script src="vlist.js"></script>
+<script>
+(() => {
+const $ = (id) => document.getElementById(id), L = window.CVList, M = window.CVMarket;
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+const usd = (n) => "$" + Math.round(n).toLocaleString("en-US");
+const nice = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? String(x || "") : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
+const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect/g, "").trim();
+const gradeTxt = (it) => (String(it.grader || "") + " " + String(it.grade || "")).trim();
+function calc(it) {   // market, the three latest sales, the vendor % and the final price
+  const d = { grader: it.grader, grade: it.grade, sales: it.sales || [] }, m = M ? M.of(d) : null, me = gradeTxt(it).toLowerCase();
+  const same = (it.sales || []).filter((x) => String(x.g).toLowerCase() === me), pool = same.length ? same : (it.sales || []);
+  const last3 = pool.slice().sort((a, b) => String(b.d).localeCompare(String(a.d))).slice(0, 3), pct = it.pct || L.defaultPct(), mv = m && m.v ? m.v : null, auto = mv ? mv * pct / 100 : null;
+  const fin = it.price > 0 ? it.price : auto;
+  return { m, mv, last3, pct, auto, fin, sameGrade: same.length > 0 };
+}
+function drawDef() { const box = $("defPcts"); box.textContent = ""; L.PCTS.forEach((p) => { const b = el("button", "", p + "%"); b.type = "button"; b.setAttribute("aria-pressed", String(p === L.defaultPct())); b.onclick = () => { L.setDefaultPct(p); draw(); }; box.append(b); }); }
+$("resetAll").onclick = () => { L.all().forEach((x) => { if (x.pct) L.set(x.id, { pct: null }); }); draw(); };
+function drawRows() {
+  const rows = $("rows"); rows.textContent = ""; const items = L.all();
+  if (!items.length) { const c = el("div", "card empty", "Your list is empty. Add slabs from your vault, upload a slab, or tap “Add to vendor list” on any slab’s Market tab."); rows.append(c); return; }
+  items.forEach((it) => {
+    const c = calc(it), card = el("div", "card"), row = el("div", "row"), rm = el("button", "rm", "✕"); rm.type = "button"; rm.setAttribute("aria-label", "Remove"); rm.onclick = () => { L.remove(it.id); draw(); };
+    let ph; if (it.photo) { ph = el("img"); ph.src = it.photo; ph.alt = ""; } else ph = el("div", "ph", "no photo");
+    const tx = el("div"); tx.append(rm, el("div", "nm", it.name || "Slab"), el("div", "gr", gradeTxt(it) || "Grade not set"), it.cert ? el("div", "mut", "Cert " + it.cert) : "");
+    const mk = el("div", "mk"); if (c.mv) { mk.append("Market ", el("b", "", usd(c.mv))); const sm = el("div", "mut", c.m.meta || ""); mk.append(sm); } else mk.append("No market price yet. Type your price below.");
+    tx.append(mk); row.append(ph, tx); card.append(row);
+    if (c.last3.length) { const ls = el("div", "ls"); ls.append(el("div", "mut", "Last " + c.last3.length + " sales" + (c.sameGrade ? "" : " (other grades)"))); c.last3.forEach((x) => { const r = el("div"); r.append(el("span", "", nice(x.d) + " · " + site(x.v) + (c.sameGrade ? "" : " · " + x.g)), el("b", "", usd(x.usd))); ls.append(r); }); card.append(ls); }
+    const pp = el("div", "pcts"); pp.style.marginTop = "10px"; const auto = el("button", "", "Auto " + L.defaultPct() + "%"); auto.type = "button"; auto.setAttribute("aria-pressed", String(!it.pct)); auto.onclick = () => { L.set(it.id, { pct: null }); draw(); }; pp.append(auto);
+    L.PCTS.forEach((p) => { const b = el("button", "", p + "%"); b.type = "button"; b.setAttribute("aria-pressed", String(it.pct === p)); b.onclick = () => { L.set(it.id, { pct: p }); draw(); }; pp.append(b); }); card.append(pp);
+    const pr = el("div", "pr"), lab = el("label", "", "Your price ($)"), inp = el("input"); inp.type = "number"; inp.inputMode = "decimal"; inp.min = "0"; inp.placeholder = c.auto ? String(Math.round(c.auto)) : "0"; if (it.price > 0) inp.value = String(it.price);
+    inp.onchange = () => { const v = parseFloat(inp.value); L.set(it.id, { price: v > 0 ? v : null }); draw(); };
+    const fin = el("div", "fin"); fin.append(el("b", "", c.fin ? usd(c.fin) : "Set a price"), el("small", "", it.price > 0 ? "your price" : c.auto ? c.pct + "% of market" : ""));
+    pr.append(lab, inp, fin); card.append(pr); rows.append(card);
+  });
+}
+function drawInv() {
+  const box = $("inv"); box.textContent = ""; const items = L.all(), now = new Date(), no = "INV-" + String(now.getFullYear()).slice(2) + String(now.getMonth() + 1).padStart(2, "0") + String(now.getDate()).padStart(2, "0");
+  box.append(el("h2", "", "INVOICE")); const meta = el("div", "meta"); meta.append(el("span", "", now.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })), el("span", "", no)); box.append(meta);
+  const f = el("div", "f"); [["seller", "Seller"], ["bill", "Bill to"]].forEach(([k, ph]) => { const i = el("input"); i.placeholder = ph; try { i.value = localStorage.getItem("cv.vlist." + k) || ""; } catch (e) {} i.oninput = () => { try { localStorage.setItem("cv.vlist." + k, i.value); } catch (e) {} }; f.append(i); }); box.append(f);
+  if (!items.length) { box.append(el("div", "empty", "Nothing on the invoice yet.")); return; }
+  const t = el("table"), th = el("tr"); ["Item", "Market", "%", "Price"].forEach((h) => th.append(el("th", "", h))); t.append(th); let total = 0, missing = 0;
+  items.forEach((it) => { const c = calc(it), tr = el("tr"), a = el("td"); a.append(it.name || "Slab", el("small", "", gradeTxt(it))); tr.append(a, el("td", "", c.mv ? usd(c.mv) : "—"), el("td", "", it.price > 0 ? "set" : c.mv ? c.pct + "%" : "—"), el("td", "", c.fin ? usd(c.fin) : "—")); if (c.fin) total += c.fin; else missing++; t.append(tr); });
+  box.append(t); const tot = el("div", "tot"); tot.append(el("span", "", "Total · " + items.length + (items.length === 1 ? " slab" : " slabs")), el("b", "", usd(total))); box.append(tot);
+  if (missing) box.append(el("p", "note", missing + (missing === 1 ? " slab has" : " slabs have") + " no price yet and " + (missing === 1 ? "is" : "are") + " not in the total."));
+  box.append(el("p", "note", "Prices come from sold comps in the Code Vault database. Your own price replaces the vendor % on that slab."));
+}
+function draw() { drawDef(); drawRows(); drawInv(); }
+/* ---- adding slabs ---- */
+const sheet = $("sheet"), sin = $("sin"); sheet.onclick = (e) => { if (e.target === sheet) sheet.hidden = true; };
+const open = (kids) => { sin.textContent = ""; kids.forEach((k) => sin.append(k)); sheet.hidden = false; };
+const idb = () => new Promise((res) => { try { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" }); r.onsuccess = () => { try { const q = r.result.transaction("slabs", "readonly").objectStore("slabs").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); } catch (e) { res([]); } }; r.onerror = () => res([]); } catch (e) { res([]); } });
+$("fromVault").onclick = async () => {
+  const h = el("h3", "", "Add from my vault"), list = el("div"); open([h, list]); list.append(el("div", "empty", "Loading…"));
+  let mine = await idb(), own = []; try { if (localStorage.getItem("cv.owner") === "1") { const hid = JSON.parse(localStorage.getItem("cvar.hidden") || "[]"); own = (await (await fetch("slabs.json", { cache: "no-cache" })).json()).filter((x) => !x.grail && !hid.includes(x.id)); } } catch (e) {}
+  const all = [...own.map((x) => ({ id: "app-" + x.id, name: x.name, info: x.info || {}, src: x.front })), ...mine.map((x) => ({ id: "app-" + x.id, name: x.name, info: x.info || {}, src: x.front ? URL.createObjectURL(x.front) : "" }))];
+  list.textContent = ""; if (!all.length) { list.append(el("div", "empty", "No slabs in your vault yet.")); return; }
+  all.forEach((x) => { const b = el("button", "pick"), im = el("img"); if (x.src) im.src = x.src; const t = el("div"); t.append(el("div", "nm", x.name || "Slab"), el("div", "gr", ((x.info.grader || "") + " " + (x.info.grade || "")).trim()));
+    const add = el("b", "", L.has(x.id) ? "✓ Added" : "＋ Add"); add.style.marginLeft = "auto"; b.append(im, t, add); b.type = "button";
+    b.onclick = async () => { if (L.has(x.id)) return; const photo = await L.thumb(x.src); L.add({ id: x.id, name: x.name, grader: x.info.grader, grade: x.info.grade, cert: x.info.cert, photo, sales: x.info.sales, pop: x.info.pop }); add.textContent = "✓ Added"; draw(); }; list.append(b); });
+};
+let dbIdx = null;
+const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
+const has = (t, w) => { const p = norm(w).trim(); return !!p && t.includes(" " + p + " "); };
+async function dbFind(name, cert) {   // the same matching the scanner uses: cert first, then every match word and no "not" word
+  try { if (!dbIdx) dbIdx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(); } catch (e) { return null; }
+  cert = String(cert || "").replace(/\D/g, ""); let hit = cert ? dbIdx.cards.find((c) => c.c && c.c[cert]) : null;
+  if (!hit) { const t = norm(name); let sc = -1; for (const c of dbIdx.cards) if (c.m.length && c.m.every((w) => has(t, w)) && !(c.x || []).some((w) => has(t, w))) { const v = c.m.reduce((a, w) => a + norm(w).trim().length, 0); if (v > sc) { sc = v; hit = c; } } }
+  if (!hit) return null;
+  try { const c = await (await fetch("db/cards/" + hit.id + ".json?a=" + encodeURIComponent(hit.a || ""))).json(); const g = cert && c.certs && c.certs[cert] ? c.certs[cert] : ""; return { name: c.name, sales: (c.sales || []).filter((x) => !/listing|asking/i.test(x.v || "")), pop: c.pop, certGrade: g }; } catch (e) { return null; }
+}
+$("upload").onclick = () => {
+  const h = el("h3", "", "Upload a slab"), f = el("div", "f"), file = el("input"); file.type = "file"; file.accept = "image/*"; const prev = el("img", "fprev"); prev.hidden = true;
+  const mk = (ph, mode) => { const i = el("input"); i.type = "text"; i.placeholder = ph; if (mode) i.inputMode = mode; return i; };
+  const nm = mk("Card name (for example Charizard Base Set Holo)"), gd = mk("Grader (PSA, CGC, BGS…)"), gr = mk("Grade (10, 9, 8.5…)"), ct = mk("Cert number (helps find the comps)", "numeric");
+  const go = el("button", "big", "Add to list"), msg = el("div", "mut"); go.type = "button"; let blob = null;
+  file.onchange = () => { blob = file.files[0] || null; if (blob) { prev.src = URL.createObjectURL(blob); prev.hidden = false; } };
+  go.onclick = async () => {
+    if (!blob && !nm.value.trim()) { msg.textContent = "Add a photo or type the card name."; return; } go.disabled = true; go.textContent = "Finding comps…";
+    const found = await dbFind(nm.value, ct.value), photo = blob ? await L.thumb(URL.createObjectURL(blob)) : "";
+    let grader = gd.value.trim().toUpperCase(), grade = gr.value.trim(); if (found && found.certGrade) { const m = String(found.certGrade).match(/^(\S+)\s+(.+)$/); if (m) { grader = m[1]; grade = m[2]; } }
+    const r = L.add({ id: "up" + Date.now(), name: (found && found.name) || nm.value.trim() || "Uploaded slab", grader, grade, cert: ct.value.replace(/\D/g, ""), photo, sales: found ? found.sales : [], pop: found ? found.pop : null });
+    sheet.hidden = true; draw(); if (r === "full") alert("Phone storage is full. Remove a slab or two and try again.");
+  };
+  f.append(file, prev, nm, gd, gr, ct); const cancel = el("button", "big alt", "Cancel"); cancel.type = "button"; cancel.onclick = () => (sheet.hidden = true); open([h, f, msg, go, cancel]);
+};
+draw();
+})();
+</script>
+</body>
+</html>
