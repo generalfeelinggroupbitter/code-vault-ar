@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2377 cards, 29840 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2380 cards, 29866 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20002,12 +20002,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-05-17 at $54
 - **CGC Pristine 10**: 2 sales, newest 2025-04-02 at $189
 
+## 2023 Pokémon Obsidian Flames Charizard ex #125 Holo Double Rare
+`charizard-ex-obsidian-flames-double-rare-125` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 15 sales, newest 2026-11-30 at $120
+
 ## 2023 Pokémon Obsidian Flames Charizard ex #223 Special Illustration Rare
 `charizard-ex-obsidian-flames-special-illustration-rare-223` · checked 2026-12-06 · eBay (3-year)
 
 - **PSA 10**: 99 sales, newest 2026-11-24 at $625
 - **PSA 9**: 2 sales, newest 2024-10-18 at $65
 - **PSA 8**: 1 sale, newest 2024-06-26 at $55
+
+## 2023 Pokémon Obsidian Flames Charizard ex #228 Gold Hyper Rare
+`charizard-ex-obsidian-flames-gold-hyper-rare-228` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 5 sales, newest 2026-08-30 at $295
+- **PSA 9**: 2 sales, newest 2026-10-07 at $100
+- **PSA 8**: 1 sale, newest 2026-11-14 at $95
+
+## 2023 Pokémon Obsidian Flames Tyranitar ex #211 Full Art Ultra Rare
+`tyranitar-ex-obsidian-flames-ultra-rare-211` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 3 sales, newest 2026-04-11 at $70
 
 ## 2023 Pokémon Scarlet & Violet 151 Alakazam ex #201/165 Special Illustration Rare
 `alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-06 · Alt sold, Fanatics sales history, eBay sold

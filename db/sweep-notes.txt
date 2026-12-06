@@ -434,3 +434,9 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   High-price (>2x) sales kept with note this shift: 0 (PSA 9 rose steadily $100 -> $700-$1,150; none above 2x its neighbours).
   SKIPPED for Paldean Fates (owner may want a later pass): Mew 232 eBay PSA 8/CGC/BGS, Alt, Goldin, Heritage, Fanatics older pages; Charizard 234 Goldin/Fanatics/Alt/CGC; Gardevoir ex 233, Pikachu 131, Raichu 132, Charizard ex 54, other SIRs (eBay per card), Heritage set search, Alt set search (only page 1 read earlier).
   NEXT SET: run `python3 db/tools/dbtool.py sets-next 1`.
+
+  105th shift (SGT ~23:13-~23:3x, sandbox clock slow): OBSIDIAN FLAMES (2023) IN PROGRESS (shift 1 of max 3), NOT marked done. Catch-up list empty.
+  Saved 5 cards, eBay only (searched ["eBay"]): charizard-ex-obsidian-flames-special-illustration-rare-223 (102 sales PSA 10 offsets 0-150 + a few PSA 9/8), charizard-ex-obsidian-flames-double-rare-125 (15 PSA 10), charizard-ex-obsidian-flames-gold-hyper-rare-228 (8), tyranitar-ex-obsidian-flames-ultra-rare-211 (3).
+  Learned: eBay set-level 'obsidian flames psa 10' is all GROUPED rows (nothing saved); per-card query 'obsidian flames <name> <no> psa 10' gives single rows. Extractor used (JS on tr rows, regex '^(.*?) Edit $price ... (count) $total – Mon D, YYYY', keep count==1) works without localStorage helpers. Charizard ex 215 per-card is mostly grouped (1 single row $77.95 PSA 10, not saved).
+  High-price (>2x) sales kept with note: 2 (Charizard 223 PSA 10 $835 2025-08-30; Charizard 228 Gold PSA 10 $295 2026-08-30), lot pages not checked.
+  TODO shift 2: Charizard 223 PSA 9/8/CGC eBay; Ninetales 199, Pidgeot ex 217, Pidgey 207, Charizard 215 per card; Fanatics set page (?title=obsidian flames); Goldin + Heritage set searches; Alt set search; Alt/Goldin/Fanatics per card for Charizard 223 (top > $500). Then sets-done "Obsidian Flames".

@@ -1,0 +1,73 @@
+{
+ "id": "charizard-ex-obsidian-flames-gold-hyper-rare-228",
+ "name": "2023 Pokémon Obsidian Flames Charizard ex #228 Gold Hyper Rare",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "OBSIDIAN FLAMES",
+  "228"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "certs": {},
+ "note": "eBay per-card search 'charizard ex 228 gold psa', offset 0 only, single-sale rows of $50 or more. PSA 10 $295 on 2026-08-30 is more than 2x the other PSA 10 sales (about $140-$150, 2024-2025), eBay research row, lot page not checked; kept. Not yet searched: more pages, CGC, Alt, Goldin, Fanatics, Heritage.",
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "PSA 8",
+   "usd": 95.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 295.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 9",
+   "usd": 89.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-15",
+   "g": "PSA 10",
+   "usd": 150.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-22",
+   "g": "PSA 10",
+   "usd": 149.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-10-14",
+   "g": "PSA 10",
+   "usd": 139.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-10-11",
+   "g": "PSA 10",
+   "usd": 149.99,
+   "v": "eBay"
+  }
+ ]
+}

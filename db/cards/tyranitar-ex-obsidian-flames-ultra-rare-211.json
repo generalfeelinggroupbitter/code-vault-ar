@@ -1,0 +1,43 @@
+{
+ "id": "tyranitar-ex-obsidian-flames-ultra-rare-211",
+ "name": "2023 Pokémon Obsidian Flames Tyranitar ex #211 Full Art Ultra Rare",
+ "game": "pokemon",
+ "match": [
+  "TYRANITAR",
+  "OBSIDIAN FLAMES",
+  "211"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "certs": {},
+ "note": "eBay per-card search, offset 0 only, single-sale rows of $50 or more. No sale more than 2x its neighbours. Not yet searched: other grades, Alt, Goldin, Fanatics, Heritage.",
+ "sales": [
+  {
+   "d": "2026-04-11",
+   "g": "PSA 10",
+   "usd": 70.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-03-26",
+   "g": "PSA 10",
+   "usd": 63.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-20",
+   "g": "PSA 10",
+   "usd": 79.99,
+   "v": "eBay"
+  }
+ ]
+}
