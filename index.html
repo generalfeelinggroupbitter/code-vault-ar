@@ -571,7 +571,7 @@ input, textarea, select { font-size: 16px !important; }
   </div>
 </div>
 <div class="flash" id="flash"></div>
-<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
+<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realList" type="button" hidden>＋ List</button><button id="realUp" type="button" aria-label="Upload photos to the vendor list">⬆</button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
   <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small><small class="srtip">Tip: on iPhone, tap a box and choose <b>Scan Text</b> to fill it with the camera.</small>
     <img class="srlabel" id="srLabel" alt="">
@@ -1370,7 +1370,17 @@ $("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; 
 let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
 const scanCv = document.createElement("canvas");
 const GUIDE = /hold your slab|point the camera|bring the label|fill the frame/i;   // alignment tips stay hidden
-function setRealText(t, ok) { $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("realBar").classList.toggle("guide", !ok && GUIDE.test(t)); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ""; }
+function listSlab() { return realId ? (infoSlab && infoSlab.id === realId ? infoSlab : slabs.find((q) => q.id === realId)) : null; }
+function syncListBtn() { const b = $("realList"); if (!b || !window.CVList) return; b.hidden = !realId; if (realId) { const on = window.CVList.has(realId); b.textContent = on ? "✓ On list" : "＋ List"; b.disabled = false; } }
+$("realUp").addEventListener("click", () => { location.href = "list.html?upload=1"; });
+$("realList").addEventListener("click", async () => {
+  const s = listSlab(), b = $("realList"); if (!s || !window.CVList) return; if (window.CVList.has(s.id)) { location.href = "list.html"; return; }
+  b.disabled = true; b.textContent = "Adding…"; for (let i = 0; i < 8 && s.info && s.info.pending; i++) await new Promise((r) => setTimeout(r, 400));   // let the comps arrive first
+  const d = s.info || {}, photo = await window.CVList.thumb(s.builtin && !s.front ? "" : urlOf(s, "front"));
+  const r = window.CVList.add({ id: s.id, name: s.name, grader: d.grader, grade: d.grade, cert: d.cert || s.cert, photo, sales: d.sales, pop: d.pop });
+  syncListBtn(); toast(r === "full" ? "Phone storage is full" : "Added to your vendor list"); try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
+});
+function setRealText(t, ok) { syncListBtn(); $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("realBar").classList.toggle("guide", !ok && GUIDE.test(t)); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ""; }
 function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
 function frameBox() {   // the guide frame: bigger while scanning so the slab fills more of the camera picture
   const big = !realId, fw = big ? Math.min(W * 0.64, H * 0.52 * 0.62) : Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * (big ? 0.46 : 0.44);
@@ -1387,7 +1397,7 @@ function placeFrame() {   // no hand in view (or still scanning): pointers ancho
 function setReal(on) {
   if (on && !OWNER && scansUsed() >= FREE_SCANS) { scanLimitSheet(); if (realMode) on = false; else return; }   // out of free scans: stay in AR
   if (on) { scanCounted = false; visionN = 0; }   // each new scan counts once, on its first label read
-  realMode = on; realId = null; document.body.classList.toggle("real", on); $("realClear").hidden = true; $("realPick").hidden = false;
+  realMode = on; realId = null; document.body.classList.toggle("real", on); $("realClear").hidden = true; if ($("realList")) $("realList").hidden = true; $("realPick").hidden = false;
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();

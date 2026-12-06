@@ -117,7 +117,7 @@ $("fromVault").onclick = async () => {
     b.onclick = async () => { if (L.has(x.id)) return; const photo = await L.thumb(x.src); L.add({ id: x.id, name: x.name, grader: x.info.grader, grade: x.info.grade, cert: x.info.cert, photo, sales: x.info.sales, pop: x.info.pop }); add.textContent = "✓ Added"; draw(); }; list.append(b); });
 };
 let dbIdx = null;
-const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
+const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim().replace(/\bIII\b/g, "3").replace(/\bII\b/g, "2").replace(/\bIV\b/g, "4") + " ";
 const has = (t, w) => { const p = norm(w).trim(); return !!p && t.includes(" " + p + " "); };
 async function dbFind(name, cert) {   // the same matching the scanner uses: cert first, then every match word and no "not" word
   try { if (!dbIdx) dbIdx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(); } catch (e) { return null; }
@@ -126,21 +126,51 @@ async function dbFind(name, cert) {   // the same matching the scanner uses: cer
   if (!hit) return null;
   try { const c = await (await fetch("db/cards/" + hit.id + ".json?a=" + encodeURIComponent(hit.a || ""))).json(); const g = cert && c.certs && c.certs[cert] ? c.certs[cert] : ""; return { name: c.name, sales: (c.sales || []).filter((x) => !/listing|asking/i.test(x.v || "")), pop: c.pop, certGrade: g }; } catch (e) { return null; }
 }
+const SCAN_INBOX = "https://codevault-scans.generalfeelinggroup.workers.dev";   // the same label reader the scanner uses
+const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
+const scansUsed = () => { try { return parseInt(localStorage.getItem("cv.scansUsed") || "0", 10) || 0; } catch (e) { return 0; } };
+const title = (t) => String(t || "").toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
+async function readPhoto(blob) {   // the label read from a slab photo: { name, grader, grade, cert, lines… } or { limit: true } or null
+  if (!OWNER && scansUsed() >= 3) return { limit: true };
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(blob); });
+  const k = Math.min(1, 1568 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 20000);
+  try { const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.86) }), signal: ctl.signal }); if (!r.ok) return null; const o = await r.json();
+    if (o && !o.error && !o.none && (o.name || o.cert)) { if (!OWNER) { try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {} } return o; } return null; } catch (e) { return null; } finally { clearTimeout(t); }
+}
+const cleanGrade = (g) => { const m = String(g || "").match(/(pristine\s*)?\d+(\.5)?\s*$/i); return m ? m[0].trim() : String(g || "").trim(); };
+const textOf = (o) => [o.year, o.set, o.name, o.num, ...(o.lines || [])].filter(Boolean).join(" ");
+async function addRead(o, blob, over) {   // find the comps for a read label and put the slab on the list
+  const cert = String(o.cert || o.barcode || "").replace(/\D/g, ""), found = await dbFind(textOf(o), cert), photo = blob ? await L.thumb(URL.createObjectURL(blob)) : "";
+  let grader = String(o.grader || "").toUpperCase().trim(), grade = cleanGrade(o.grade); if (found && found.certGrade) { const m = String(found.certGrade).match(/^(\S+)\s+(.+)$/); if (m) { grader = m[1]; grade = m[2]; } }
+  if (over) { grader = over.grader || grader; grade = over.grade || grade; }
+  return L.add({ id: "up" + Date.now() + Math.floor(Math.random() * 1000), name: (found && found.name) || (over && over.name) || title(o.name) || "Uploaded slab", grader, grade, cert, photo, sales: found ? found.sales : [], pop: found ? found.pop : null });
+}
 $("upload").onclick = () => {
-  const h = el("h3", "", "Upload a slab"), f = el("div", "f"), file = el("input"); file.type = "file"; file.accept = "image/*"; const prev = el("img", "fprev"); prev.hidden = true;
+  const h = el("h3", "", "Upload slab photos"), f = el("div", "f"), file = el("input"); file.type = "file"; file.accept = "image/*"; file.multiple = true; const prev = el("img", "fprev"); prev.hidden = true;
   const mk = (ph, mode) => { const i = el("input"); i.type = "text"; i.placeholder = ph; if (mode) i.inputMode = mode; return i; };
   const nm = mk("Card name (for example Charizard Base Set Holo)"), gd = mk("Grader (PSA, CGC, BGS…)"), gr = mk("Grade (10, 9, 8.5…)"), ct = mk("Cert number (helps find the comps)", "numeric");
-  const go = el("button", "big", "Add to list"), msg = el("div", "mut"); go.type = "button"; let blob = null;
-  file.onchange = () => { blob = file.files[0] || null; if (blob) { prev.src = URL.createObjectURL(blob); prev.hidden = false; } };
+  const go = el("button", "big", "Add to list"), msg = el("div", "mut", "Pick one photo to check what it read, or several to add them all at once. The label is read for you."); go.type = "button"; let blob = null, read = null;
+  file.onchange = async () => {
+    const files = [...file.files]; if (!files.length) return;
+    if (files.length > 1) {   // several photos: read and add each one
+      go.disabled = true; let ok = 0, bad = 0, lim = false;
+      for (let i = 0; i < files.length; i++) { msg.textContent = "Reading " + (i + 1) + " of " + files.length + "…"; const o = await readPhoto(files[i]); if (o && o.limit) { lim = true; break; } if (!o) { bad++; continue; } const r = await addRead(o, files[i]); if (r === "added") ok++; draw(); }
+      msg.textContent = "Added " + ok + " of " + files.length + (bad ? ". " + bad + " couldn't be read, add those one at a time." : ".") + (lim ? " Free scans are used up for now." : ""); go.disabled = false; return;
+    }
+    blob = files[0]; prev.src = URL.createObjectURL(blob); prev.hidden = false; msg.textContent = "Reading the label…"; go.disabled = true; const o = await readPhoto(blob); go.disabled = false;
+    if (o && o.limit) { msg.textContent = "Your free scans are used up. Type the details below."; return; } if (!o) { msg.textContent = "Couldn't read the label. Type the details below."; return; }
+    read = o; nm.value = title(o.name) || nm.value; gd.value = String(o.grader || "").toUpperCase(); gr.value = cleanGrade(o.grade); ct.value = String(o.cert || o.barcode || "").replace(/\D/g, ""); msg.textContent = "Read from the photo. Fix anything that's wrong, then add it.";
+  };
   go.onclick = async () => {
     if (!blob && !nm.value.trim()) { msg.textContent = "Add a photo or type the card name."; return; } go.disabled = true; go.textContent = "Finding comps…";
-    const found = await dbFind(nm.value, ct.value), photo = blob ? await L.thumb(URL.createObjectURL(blob)) : "";
-    let grader = gd.value.trim().toUpperCase(), grade = gr.value.trim(); if (found && found.certGrade) { const m = String(found.certGrade).match(/^(\S+)\s+(.+)$/); if (m) { grader = m[1]; grade = m[2]; } }
-    const r = L.add({ id: "up" + Date.now(), name: (found && found.name) || nm.value.trim() || "Uploaded slab", grader, grade, cert: ct.value.replace(/\D/g, ""), photo, sales: found ? found.sales : [], pop: found ? found.pop : null });
+    const o = { ...(read || {}), name: nm.value.trim() || (read && read.name) || "", cert: ct.value, grader: gd.value, grade: gr.value, lines: read ? read.lines : [] }; if (read && nm.value.trim() !== title(read.name)) { o.year = o.set = o.num = ""; o.lines = []; }   // the name was changed by hand: search by what was typed
+    const r = await addRead(o, blob, { name: nm.value.trim(), grader: gd.value.trim().toUpperCase(), grade: gr.value.trim() });
     sheet.hidden = true; draw(); if (r === "full") alert("Phone storage is full. Remove a slab or two and try again.");
   };
-  f.append(file, prev, nm, gd, gr, ct); const cancel = el("button", "big alt", "Cancel"); cancel.type = "button"; cancel.onclick = () => (sheet.hidden = true); open([h, f, msg, go, cancel]);
+  f.append(file, prev, nm, gd, gr, ct); const cancel = el("button", "big alt", "Close"); cancel.type = "button"; cancel.onclick = () => (sheet.hidden = true); open([h, f, msg, go, cancel]);
 };
+if (/[?&]upload=1/.test(location.search)) $("upload").click();
 draw();
 })();
 </script>
