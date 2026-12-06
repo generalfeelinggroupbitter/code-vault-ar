@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2327 cards, 28777 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2328 cards, 28896 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19308,6 +19308,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 39 sales, newest 2026-11-29 at $1,625
 - **PSA 9**: 6 sales, newest 2026-11-30 at $475
 - **PSA 8**: 1 sale, newest 2026-11-03 at $240
+
+## 2021 Pokémon Celebrations Classic Collection Charizard #4/102 Holo
+`charizard-celebrations-classic-collection-holo-4` · checked 2026-12-06 · eBay (3-year)
+> ⚠️ PSA 10 sale of $2,275 on 2026-10-10 is far from the usual $550 (left out of the price)
+
+- **PSA 10**: 118 sales, newest 2026-12-02 at $557
+- **CGC 10**: 1 sale, newest 2026-07-19 at $250
 
 ## 2021 Pokémon Chilling Reign Blaziken VMAX #201/198 Alternate Art
 `blaziken-vmax-chilling-reign-alt-art-201` · checked 2026-12-06 · -
