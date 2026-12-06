@@ -428,3 +428,9 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   High-price (>2x) sales kept with note this shift: 2 (Charizard 234 PSA 8 $370 Miscut Error 2026-09-28; Mew ex 232 PSA 10 $3,499 2026-01-11; lot pages not checked).
   Learned: eBay 'psa 9' query for Mew ex 232 returned an empty page (maybe slow load); retry with 'mew ex 232 paldean fates psa 9' or per grade.
   TODO shift 3 (last): Mew ex 232 eBay PSA 9/8, CGC/BGS, Alt/Goldin/Fanatics per card (top > $500); Charizard 234 Goldin/Fanatics/Alt/CGC; Gardevoir ex 233, Pikachu 131, Raichu 132, Charizard ex 54 per card eBay PSA 10 only if >= $50; Heritage set search. Then sets-done "Paldean Fates".
+
+  104th shift (SGT ~22:43-~23:05, sandbox clock slow): PALDEAN FATES (2024) marked DONE after 3 shifts (2 cards: Charizard ex 234, Mew ex 232). Catch-up list empty.
+  Added this shift: Mew ex 232 eBay PSA 9 (single-sale rows, offsets 0-200 of 'paldean fates mew ex 232 psa 9'; rows are not date-sorted, newest at offsets 100-200) and Fanatics page 1 (PSA 10, PSA 9, CGC 10, CGC 10 Pristine as its own grade; 17 rows). Card is at the tool's 120-sale cap: now PSA 10 62, PSA 9 51, CGC 10 5, CGC 10 Pristine 1, BGS 9.5 1; oldest sale 2026-05-23. OWNER: the 120 cap per card cuts full comps for hot cards; consider a cap per grade.
+  High-price (>2x) sales kept with note this shift: 0 (PSA 9 rose steadily $100 -> $700-$1,150; none above 2x its neighbours).
+  SKIPPED for Paldean Fates (owner may want a later pass): Mew 232 eBay PSA 8/CGC/BGS, Alt, Goldin, Heritage, Fanatics older pages; Charizard 234 Goldin/Fanatics/Alt/CGC; Gardevoir ex 233, Pikachu 131, Raichu 132, Charizard ex 54, other SIRs (eBay per card), Heritage set search, Alt set search (only page 1 read earlier).
+  NEXT SET: run `python3 db/tools/dbtool.py sets-next 1`.
