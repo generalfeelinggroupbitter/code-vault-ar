@@ -37,10 +37,25 @@
    "g": "CGC 10",
    "usd": 240.0,
    "v": "Alt"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 10",
+   "usd": 325.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-04-11",
+   "g": "BGS 9.5",
+   "usd": 134.0,
+   "v": "Goldin"
   }
  ],
  "searched": [
-  "Alt"
+  "Alt",
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "sources": [],
  "asOf": "2026-12-07"

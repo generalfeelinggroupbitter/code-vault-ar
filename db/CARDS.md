@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2548 cards, 32449 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2548 cards, 32457 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20602,6 +20602,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-ex-holo-japanese-shiny-treasure-115` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-04 at $52
+- **CGC 10**: 1 sale, newest 2025-10-17 at $74
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charizard ex #331/190 Shiny Full Art
 `charizard-ex-fa-shiny-japanese-shiny-treasure-331` · checked 2026-12-07 · -
@@ -20612,8 +20613,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2023 Pokémon Japanese Shiny Treasure ex Charizard ex #349/190 SAR
 `charizard-ex-sar-japanese-shiny-treasure-349` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $317
+- **PSA 10**: 3 sales, newest 2026-12-04 at $317
 - **CGC 10**: 2 sales, newest 2026-12-04 at $191
+- **BGS 9.5**: 1 sale, newest 2025-04-11 at $134
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charmander #210 Shiny Rare
 `charmander-shiny-japanese-shiny-treasure-210` · checked 2026-12-07 · -
@@ -20628,7 +20630,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2023 Pokémon Japanese Shiny Treasure ex Iono #350/190 SAR
 `iono-sar-japanese-shiny-treasure-350` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $87
+- **PSA 10**: 2 sales, newest 2026-12-04 at $87
 - **PSA 9**: 1 sale, newest 2026-12-05 at $59
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Mankey #276 Shiny Rare
@@ -20644,7 +20646,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2023 Pokémon Japanese Shiny Treasure ex Mew ex #347/190 SAR
 `mew-ex-sar-japanese-shiny-treasure-347` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $664
+- **PSA 10**: 6 sales, newest 2026-12-06 at $664
 
 ## 2023 Pokémon Obsidian Flames Absol ex #214 Full Art Ultra Rare
 `absol-ex-obsidian-flames-full-art-ultra-rare-214` · checked 2026-12-06 · Fanatics

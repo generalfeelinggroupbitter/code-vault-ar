@@ -25,13 +25,39 @@
    "g": "PSA 10",
    "usd": 660.0,
    "v": "Alt"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 550.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 10",
+   "usd": 1625.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 10",
+   "usd": 781.25,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 10",
+   "usd": 1812.5,
+   "v": "Heritage"
   }
  ],
  "searched": [
   "Fanatics",
-  "Alt"
+  "Alt",
+  "Heritage",
+  "eBay"
  ],
  "sources": [],
- "note": "PSA 10 $664 Fanatics 2026-12-06 is the only sale on file for this grade so far; lot page not checked.",
+ "note": "PSA 10 $664 Fanatics 2026-12-06 is the only sale on file for this grade so far; lot page not checked. Heritage PSA 10 $1,812.50 (2026-05-14) and $1,625 (2026-09-03) are more than 2x the $660 Alt/Fanatics PSA 10 sales of Dec 2026; lot pages not checked.",
  "asOf": "2026-12-07"
 }

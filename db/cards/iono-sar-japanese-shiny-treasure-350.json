@@ -25,12 +25,21 @@
    "g": "PSA 10",
    "usd": 87.0,
    "v": "Fanatics"
+  },
+  {
+   "d": "2024-04-14",
+   "g": "PSA 10",
+   "usd": 451.0,
+   "v": "Goldin"
   }
  ],
  "searched": [
   "Fanatics",
-  "Alt"
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "note": "PSA 10 $451 Goldin 2024-04-14 is more than 2x the Dec 2026 Fanatics PSA 10 $87 (older auction, lot page not checked)."
 }

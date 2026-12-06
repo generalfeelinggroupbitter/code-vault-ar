@@ -19,10 +19,18 @@
    "g": "PSA 10",
    "usd": 52.0,
    "v": "Fanatics"
+  },
+  {
+   "d": "2025-10-17",
+   "g": "CGC 10",
+   "usd": 74.0,
+   "v": "Goldin"
   }
  ],
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
  "note": "Fanatics showed about 35 identical $52 PSA 10 sales on 2026-12-04 (one seller, many copies); stored as one.",
