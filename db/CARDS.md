@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2299 cards, 27090 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2299 cards, 27226 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19331,18 +19331,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2022 Pokémon Brilliant Stars Charizard V #154 Alternate Art
 `charizard-v-brilliant-stars-154` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
 
-- **PSA 10**: 51 sales, newest 2026-11-27 at $670
-- **PSA 9**: 56 sales, newest 2026-11-29 at $250
-- **PSA 8**: 2 sales, newest 2026-07-13 at $265
+- **PSA 10**: 30 sales, newest 2026-11-27 at $670
+- **PSA 9**: 48 sales, newest 2026-11-29 at $250
+- **PSA 8**: 31 sales, newest 2026-11-23 at $206
 - **CGC 10**: 5 sales, newest 2026-10-10 at $410
 - **CGC 9.5**: 1 sale, newest 2026-07-06 at $435
 - **CGC 9**: 3 sales, newest 2026-11-26 at $218
 - **CGC Pristine 10**: 2 sales, newest 2026-12-02 at $900
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Eevee #TG11
-`eevee-brilliant-stars-tg11` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`eevee-brilliant-stars-tg11` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-10-21 at $480
+- **PSA 10**: 36 sales, newest 2026-11-12 at $575
 - **CGC 10**: 2 sales, newest 2026-10-31 at $95
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Flareon #TG01
@@ -19351,9 +19351,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-31 at $222
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Mimikyu V #TG16
-`mimikyu-v-brilliant-stars-tg16` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage
+`mimikyu-v-brilliant-stars-tg16` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $410
+- **PSA 10**: 35 sales, newest 2026-12-05 at $410
 - **PSA 9**: 1 sale, newest 2026-11-02 at $111
 - **CGC 10**: 1 sale, newest 2026-10-21 at $160
 - **CGC 9**: 1 sale, newest 2026-10-26 at $75
@@ -19361,8 +19361,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-30 at $350
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Mimikyu VMAX #TG17
-`mimikyu-vmax-brilliant-stars-tg17` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`mimikyu-vmax-brilliant-stars-tg17` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
 
+- **PSA 10**: 29 sales, newest 2026-05-02 at $190
 - **CGC 10**: 2 sales, newest 2026-10-31 at $95
 - **CGC 8.5**: 1 sale, newest 2026-11-02 at $75
 
@@ -19372,17 +19373,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-24 at $63
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Sylveon V #TG14
-`sylveon-v-brilliant-stars-tg14` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage
+`sylveon-v-brilliant-stars-tg14` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $165
+- **PSA 10**: 39 sales, newest 2026-10-09 at $165
 - **PSA 9**: 1 sale, newest 2026-12-05 at $75
 - **CGC 9**: 1 sale, newest 2026-11-11 at $69
 - **CGC Pristine 10**: 1 sale, newest 2026-11-03 at $220
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Sylveon VMAX #TG15
-`sylveon-vmax-brilliant-stars-tg15` · checked 2026-12-06 · Heritage
+`sylveon-vmax-brilliant-stars-tg15` · checked 2026-12-06 · Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2025-04-02 at $124
+- **PSA 10**: 2 sales, newest 2026-03-13 at $305
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Umbreon V #TG22
 `umbreon-v-brilliant-stars-tg22` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay

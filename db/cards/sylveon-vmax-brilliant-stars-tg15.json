@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-03-13",
+   "g": "PSA 10",
+   "usd": 305,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-04-02",
    "g": "PSA 10",
    "usd": 124,
@@ -25,12 +31,14 @@
  "noSales": [],
  "note": "Trainer Gallery card. Heritage set search only so far; Alt rows seen Dec 2026 were raw only.",
  "sources": [
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Heritage"
+  "Heritage",
+  "eBay"
  ]
 }
