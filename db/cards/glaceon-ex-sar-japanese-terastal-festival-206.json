@@ -1,0 +1,39 @@
+{
+ "id": "glaceon-ex-sar-japanese-terastal-festival-206",
+ "name": "2024 Pokémon Japanese Terastal Festival ex Glaceon ex #206 SAR",
+ "game": "pokemon",
+ "match": [
+  "GLACEON",
+  "JAPANESE",
+  "TERASTAL FESTIVAL",
+  "206"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-07-06",
+   "g": "PSA 10",
+   "usd": 140.95,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-11-04",
+   "g": "PSA 10",
+   "usd": 152.67,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

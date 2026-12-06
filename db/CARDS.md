@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2615 cards, 32651 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2628 cards, 32733 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21089,11 +21089,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-25 at $85
 - **CGC Pristine 10**: 2 sales, newest 2026-11-26 at $55
 
-## 2024 Pokémon Japanese Super Electric Breaker Palafin ex #207 SAR
-`palafin-ex-sar-japanese-super-electric-breaker-207` · checked 2026-12-07 · -
-
-- **PSA 10**: 1 sale, newest 2026-11-25 at $98
-
 ## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #033 RR
 `pikachu-ex-rr-japanese-super-electric-breaker-033` · checked 2026-12-07 · -
 
@@ -21125,6 +21120,85 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `spheal-ar-japanese-super-electric-breaker-111` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-05-26 at $54
+
+## 2024 Pokémon Japanese Terastal Festival ex Ceruledge ex #203 SAR
+`ceruledge-ex-sar-japanese-terastal-festival-203` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-04 at $87
+
+## 2024 Pokémon Japanese Terastal Festival ex Eevee ex #223 SAR
+`eevee-ex-sar-japanese-terastal-festival-223` · checked 2026-12-07 · -
+
+- **PSA 10**: 23 sales, newest 2026-11-19 at $99
+- **PSA 9**: 1 sale, newest 2026-09-18 at $50
+
+## 2024 Pokémon Japanese Terastal Festival ex Eevee ex #224 SAR
+`eevee-ex-sar-japanese-terastal-festival-224` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-07-03 at $130
+
+## 2024 Pokémon Japanese Terastal Festival ex Espeon ex #211 SAR
+`espeon-ex-sar-japanese-terastal-festival-211` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $132
+- **BGS 9.5**: 1 sale, newest 2026-11-20 at $71
+- **CGC Pristine 10**: 1 sale, newest 2026-06-22 at $200
+
+## 2024 Pokémon Japanese Terastal Festival ex Flareon ex #202 SAR
+`flareon-ex-sar-japanese-terastal-festival-202` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $80
+- **BGS 9.5**: 1 sale, newest 2026-11-20 at $66
+- **CGC Pristine 10**: 1 sale, newest 2026-06-01 at $95
+
+## 2024 Pokémon Japanese Terastal Festival ex Glaceon ex #206 SAR
+`glaceon-ex-sar-japanese-terastal-festival-206` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-07-06 at $141
+
+## 2024 Pokémon Japanese Terastal Festival ex Jolteon ex #209 SAR
+`jolteon-ex-sar-japanese-terastal-festival-209` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-10 at $121
+
+## 2024 Pokémon Japanese Terastal Festival ex Leafeon ex #200 SAR
+`leafeon-ex-sar-japanese-terastal-festival-200` · checked 2026-12-07 · -
+
+- **PSA 10**: 5 sales, newest 2026-10-24 at $124
+- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $94
+
+## 2024 Pokémon Japanese Terastal Festival ex Palafin ex #207 SAR
+`palafin-ex-sar-japanese-terastal-festival-207` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-05 at $63
+
+## 2024 Pokémon Japanese Terastal Festival ex Raging Bolt ex #222 SAR
+`raging-bolt-ex-sar-japanese-terastal-festival-222` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-08-19 at $86
+
+## 2024 Pokémon Japanese Terastal Festival ex Roaring Moon ex #218 SAR
+`roaring-moon-ex-sar-japanese-terastal-festival-218` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-30 at $85
+
+## 2024 Pokémon Japanese Terastal Festival ex Sylveon ex #212 SAR
+`sylveon-ex-sar-japanese-terastal-festival-212` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-14 at $205
+- **BGS 9.5**: 1 sale, newest 2026-12-05 at $85
+- **SGC 10**: 1 sale, newest 2025-05-16 at $153
+
+## 2024 Pokémon Japanese Terastal Festival ex Umbreon ex #217 SAR
+`umbreon-ex-sar-japanese-terastal-festival-217` · checked 2026-12-07 · -
+
+- **PSA 10**: 17 sales, newest 2026-12-05 at $429
+- **BGS 9.5**: 1 sale, newest 2025-04-25 at $366
+
+## 2024 Pokémon Japanese Terastal Festival ex Vaporeon ex #205 SAR
+`vaporeon-ex-sar-japanese-terastal-festival-205` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-05 at $77
 
 ## 2024 Pokémon Japanese Wild Force Cinccino #83 AR
 `cinccino-ar-japanese-wild-force-83` · checked 2026-12-07 · -

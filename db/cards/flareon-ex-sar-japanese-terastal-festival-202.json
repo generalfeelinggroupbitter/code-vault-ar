@@ -1,0 +1,51 @@
+{
+ "id": "flareon-ex-sar-japanese-terastal-festival-202",
+ "name": "2024 Pokémon Japanese Terastal Festival ex Flareon ex #202 SAR",
+ "game": "pokemon",
+ "match": [
+  "FLAREON",
+  "JAPANESE",
+  "TERASTAL FESTIVAL",
+  "202"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-20",
+   "g": "BGS 9.5",
+   "usd": 66.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 80.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-07-03",
+   "g": "PSA 10",
+   "usd": 130.82,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "CGC Pristine 10",
+   "usd": 95.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

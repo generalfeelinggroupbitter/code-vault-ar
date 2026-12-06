@@ -1,0 +1,63 @@
+{
+ "id": "leafeon-ex-sar-japanese-terastal-festival-200",
+ "name": "2024 Pokémon Japanese Terastal Festival ex Leafeon ex #200 SAR",
+ "game": "pokemon",
+ "match": [
+  "LEAFEON",
+  "JAPANESE",
+  "TERASTAL FESTIVAL",
+  "200"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 94.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 124.4,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 105.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-07-14",
+   "g": "PSA 10",
+   "usd": 140.22,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-11-04",
+   "g": "PSA 10",
+   "usd": 154.93,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-08",
+   "g": "PSA 10",
+   "usd": 146.86,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

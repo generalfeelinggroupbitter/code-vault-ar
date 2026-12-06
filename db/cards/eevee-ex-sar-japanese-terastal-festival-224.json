@@ -1,0 +1,39 @@
+{
+ "id": "eevee-ex-sar-japanese-terastal-festival-224",
+ "name": "2024 Pokémon Japanese Terastal Festival ex Eevee ex #224 SAR",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "JAPANESE",
+  "TERASTAL FESTIVAL",
+  "224"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-07-03",
+   "g": "PSA 10",
+   "usd": 130.26,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-12",
+   "g": "PSA 10",
+   "usd": 141.3,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

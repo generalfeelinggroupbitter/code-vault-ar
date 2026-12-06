@@ -1,0 +1,39 @@
+{
+ "id": "raging-bolt-ex-sar-japanese-terastal-festival-222",
+ "name": "2024 Pokémon Japanese Terastal Festival ex Raging Bolt ex #222 SAR",
+ "game": "pokemon",
+ "match": [
+  "RAGING BOLT",
+  "JAPANESE",
+  "TERASTAL FESTIVAL",
+  "222"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-08-19",
+   "g": "PSA 10",
+   "usd": 86.22,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-24",
+   "g": "PSA 10",
+   "usd": 56.09,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

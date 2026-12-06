@@ -1,0 +1,39 @@
+{
+ "id": "ceruledge-ex-sar-japanese-terastal-festival-203",
+ "name": "2024 Pokémon Japanese Terastal Festival ex Ceruledge ex #203 SAR",
+ "game": "pokemon",
+ "match": [
+  "CERULEDGE",
+  "JAPANESE",
+  "TERASTAL FESTIVAL",
+  "203"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 86.82,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-17",
+   "g": "PSA 10",
+   "usd": 67.89,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

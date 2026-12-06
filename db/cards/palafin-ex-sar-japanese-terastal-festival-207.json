@@ -1,0 +1,45 @@
+{
+ "id": "palafin-ex-sar-japanese-terastal-festival-207",
+ "name": "2024 Pokémon Japanese Terastal Festival ex Palafin ex #207 SAR",
+ "game": "pokemon",
+ "match": [
+  "PALAFIN",
+  "JAPANESE",
+  "TERASTAL FESTIVAL",
+  "207"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 63.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 98.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 111.83,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

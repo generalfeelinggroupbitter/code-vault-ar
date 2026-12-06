@@ -1,0 +1,63 @@
+{
+ "id": "sylveon-ex-sar-japanese-terastal-festival-212",
+ "name": "2024 Pokémon Japanese Terastal Festival ex Sylveon ex #212 SAR",
+ "game": "pokemon",
+ "match": [
+  "SYLVEON",
+  "JAPANESE",
+  "TERASTAL FESTIVAL",
+  "212"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "BGS 9.5",
+   "usd": 85.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 204.52,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 236.75,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-01",
+   "g": "PSA 10",
+   "usd": 192.35,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-16",
+   "g": "SGC 10",
+   "usd": 153.0,
+   "v": "Goldin"
+  },
+  {
+   "d": "2025-05-04",
+   "g": "PSA 10",
+   "usd": 241.89,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Fanatics",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
