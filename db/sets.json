@@ -506,7 +506,9 @@
    "set": "EX Power Keepers",
    "year": 2007,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 68
   },
   {
    "set": "Crown Zenith",
