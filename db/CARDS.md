@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2574 cards, 32541 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2585 cards, 32563 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20945,6 +20945,63 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 6 sales, newest 2026-07-28 at $65
 - **Raw**: 3 sales, newest 2026-04-26 at $22
+
+## 2024 Pokémon Japanese Cyber Judge Bianca's Devotion #97 SAR
+`bianca-devotion-sar-japanese-cyber-judge-97` · checked 2026-12-07 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-01 at $50
+
+## 2024 Pokémon Japanese Cyber Judge Iron Boulder ex #87 SR
+`iron-boulder-ex-sr-japanese-cyber-judge-87` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-24 at $102
+
+## 2024 Pokémon Japanese Cyber Judge Sawsbuck #74 AR
+`sawsbuck-ar-japanese-cyber-judge-74` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-13 at $60
+
+## 2024 Pokémon Japanese Cyber Judge Shiftry #72 AR
+`shiftry-ar-japanese-cyber-judge-72` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $60
+
+## 2024 Pokémon Japanese Wild Force Cinccino #83 AR
+`cinccino-ar-japanese-wild-force-83` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $65
+
+## 2024 Pokémon Japanese Wild Force Gastly #80 AR
+`gastly-ar-japanese-wild-force-80` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $100
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $57
+
+## 2024 Pokémon Japanese Wild Force Gengar ex #47 Holo
+`gengar-ex-holo-japanese-wild-force-47` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-04 at $71
+
+## 2024 Pokémon Japanese Wild Force Gengar ex #88 Full Art
+`gengar-ex-fa-japanese-wild-force-88` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-04 at $129
+- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $66
+
+## 2024 Pokémon Japanese Wild Force Gouging Fire ex #93 SAR
+`gouging-fire-ex-sar-japanese-wild-force-93` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-03 at $50
+
+## 2024 Pokémon Japanese Wild Force Raging Bolt ex #95 SAR
+`raging-bolt-ex-sar-japanese-wild-force-95` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $80
+
+## 2024 Pokémon Japanese Wild Force Walking Wake ex #99 UR
+`walking-wake-ex-ur-japanese-wild-force-99` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-07-06 at $53
 
 ## 2024 Pokémon Paldean Fates Charizard ex #234 Special Illustration Rare
 `charizard-ex-paldean-fates-special-illustration-rare-234` · checked 2026-12-06 · eBay (3-year)

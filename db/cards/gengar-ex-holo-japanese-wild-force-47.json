@@ -1,0 +1,45 @@
+{
+ "id": "gengar-ex-holo-japanese-wild-force-47",
+ "name": "2024 Pokémon Japanese Wild Force Gengar ex #47 Holo",
+ "game": "pokemon",
+ "match": [
+  "GENGAR",
+  "JAPANESE",
+  "WILD FORCE",
+  "047"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 71.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 89.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
