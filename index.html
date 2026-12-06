@@ -284,7 +284,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .realbar[hidden] { display: none; }
 .realbar .dot { width: 9px; height: 9px; border-radius: 50%; background: #e80012; flex: none; animation: blink 1.2s infinite; }
 .realbar.ok .dot { background: #63e29b; animation: none; }
-.realbar .torch { padding: 6px 8px; background: rgba(255,255,255,.14); color: #fff; } .realbar .torch svg { width: 16px; height: 16px; display: block; fill: currentColor; }
+#realPick { display: none !important; } .realbar .torch { padding: 6px 8px; background: rgba(255,255,255,.14); color: #fff; } .realbar .torch svg { width: 16px; height: 16px; display: block; fill: currentColor; }
 .realbar .torch[aria-pressed="true"] { background: #ffd54a; color: #000; }
 .realbar #realText { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .realbar button { flex: none; border: 0; border-radius: 999px; padding: 8px 12px; background: var(--fg); color: #000; font: 800 12px Poppins, sans-serif; cursor: pointer; }
@@ -571,7 +571,7 @@ input, textarea, select { font-size: 16px !important; }
   </div>
 </div>
 <div class="flash" id="flash"></div>
-<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realList" type="button" hidden>＋ List</button><button id="realUp" type="button" aria-label="Upload photos to the vendor list">⬆</button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
+<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realList" type="button">Add</button><button id="realUp" type="button" aria-label="Upload photos to the vendor list">Upload</button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
   <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small><small class="srtip">Tip: on iPhone, tap a box and choose <b>Scan Text</b> to fill it with the camera.</small>
     <img class="srlabel" id="srLabel" alt="">
@@ -1371,10 +1371,10 @@ let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx 
 const scanCv = document.createElement("canvas");
 const GUIDE = /hold your slab|point the camera|bring the label|fill the frame/i;   // alignment tips stay hidden
 function listSlab() { return realId ? (infoSlab && infoSlab.id === realId ? infoSlab : slabs.find((q) => q.id === realId)) : null; }
-function syncListBtn() { const b = $("realList"); if (!b || !window.CVList) return; b.hidden = !realId; if (realId) { const on = window.CVList.has(realId); b.textContent = on ? "✓ On list" : "＋ List"; b.disabled = false; } }
+function syncListBtn() { const b = $("realList"); if (!b || !window.CVList) return; b.disabled = false; b.textContent = realId && window.CVList.has(realId) ? "✓ Added" : "Add"; }
 $("realUp").addEventListener("click", () => { location.href = "list.html?upload=1"; });
 $("realList").addEventListener("click", async () => {
-  const s = listSlab(), b = $("realList"); if (!s || !window.CVList) return; if (window.CVList.has(s.id)) { location.href = "list.html"; return; }
+  const s = listSlab(), b = $("realList"); if (!window.CVList) return; if (!s) { toast("Scan a slab first, then tap Add"); return; } if (window.CVList.has(s.id)) { location.href = "list.html"; return; }
   b.disabled = true; b.textContent = "Adding…"; for (let i = 0; i < 8 && s.info && s.info.pending; i++) await new Promise((r) => setTimeout(r, 400));   // let the comps arrive first
   const d = s.info || {}, photo = await window.CVList.thumb(s.builtin && !s.front ? "" : urlOf(s, "front"));
   const r = window.CVList.add({ id: s.id, name: s.name, grader: d.grader, grade: d.grade, cert: d.cert || s.cert, photo, sales: d.sales, pop: d.pop });
@@ -1397,7 +1397,7 @@ function placeFrame() {   // no hand in view (or still scanning): pointers ancho
 function setReal(on) {
   if (on && !OWNER && scansUsed() >= FREE_SCANS) { scanLimitSheet(); if (realMode) on = false; else return; }   // out of free scans: stay in AR
   if (on) { scanCounted = false; visionN = 0; }   // each new scan counts once, on its first label read
-  realMode = on; realId = null; document.body.classList.toggle("real", on); $("realClear").hidden = true; if ($("realList")) $("realList").hidden = true; $("realPick").hidden = false;
+  realMode = on; realId = null; document.body.classList.toggle("real", on); $("realClear").hidden = true; syncListBtn(); $("realPick").hidden = false;
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
