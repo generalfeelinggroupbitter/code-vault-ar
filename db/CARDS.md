@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2472 cards, 32075 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2479 cards, 32124 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19867,6 +19867,46 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-07-12 at $616
 - **PSA 8**: 1 sale, newest 2026-05-10 at $600
 - **BGS 9.5**: 1 sale, newest 2026-04-15 at $700
+
+## 2021 Pokémon Japanese Skyscraping Perfection Copycat #079/067 Full Art
+`copycat-japanese-skyscraping-perfection-full-art-079` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $55
+- **CGC 10**: 1 sale, newest 2023-10-27 at $56
+
+## 2021 Pokémon Japanese Skyscraping Perfection Cresselia #087/067 Full Art
+`cresselia-japanese-skyscraping-perfection-full-art-087` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-07-26 at $60
+
+## 2021 Pokémon Japanese Skyscraping Perfection Duraludon V #076/067 Full Art
+`duraludon-v-japanese-skyscraping-perfection-full-art-076` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-17 at $118
+
+## 2021 Pokémon Japanese Skyscraping Perfection Duraludon VMAX #083/067 Alt Art
+`duraludon-vmax-japanese-skyscraping-perfection-alt-art-083` · checked 2026-12-07 · -
+
+- **PSA 10**: 27 sales, newest 2026-11-28 at $159
+- **PSA 9**: 3 sales, newest 2026-03-07 at $91
+- **BGS 10**: 1 sale, newest 2026-01-11 at $180
+
+## 2021 Pokémon Japanese Skyscraping Perfection Golurk V #070/067 Full Art
+`golurk-v-japanese-skyscraping-perfection-full-art-070` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2025-11-28 at $65
+- **BGS 10**: 1 sale, newest 2026-11-15 at $50
+
+## 2021 Pokémon Japanese Skyscraping Perfection Lycanroc V #071/067 Full Art
+`lycanroc-v-japanese-skyscraping-perfection-full-art-071` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2024-08-22 at $68
+
+## 2021 Pokémon Japanese Skyscraping Perfection Noivern V #074/067 Full Art
+`noivern-v-japanese-skyscraping-perfection-full-art-074` · checked 2026-12-07 · -
+
+- **PSA 10**: 9 sales, newest 2026-11-23 at $78
+- **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $55
 
 ## 2021 Pokémon Japanese VMAX Climax Acerola's Premonition #255/184 Full Art
 `acerolas-premonition-japanese-vmax-climax-full-art-255` · checked 2026-12-07 · -

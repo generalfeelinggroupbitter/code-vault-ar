@@ -1,0 +1,88 @@
+{
+ "id": "noivern-v-japanese-skyscraping-perfection-full-art-074",
+ "name": "2021 Pokémon Japanese Skyscraping Perfection Noivern V #074/067 Full Art",
+ "game": "pokemon",
+ "match": [
+  "NOIVERN",
+  "JAPANESE",
+  "SKYSCRAPING"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 78.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 68.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 132.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 77.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC Pristine 10",
+   "usd": 55.2,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 10",
+   "usd": 109.95,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-24",
+   "g": "PSA 10",
+   "usd": 98.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-03",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-04-06",
+   "g": "PSA 10",
+   "usd": 61.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-08",
+   "g": "PSA 10",
+   "usd": 75.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay",
+  "Alt (auction)"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "Set sweep: all five sites at set level (Heritage, Goldin, Fanatics found almost nothing >= $50); eBay per card PSA search offset 0 for Duraludon VMAX, set-level PSA 10 for the rest. eBay rows with no card number/name in title left out."
+}

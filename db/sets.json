@@ -751,8 +751,10 @@
    "set": "Japanese Skyscraping Perfect",
    "year": 2021,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-07",
+   "cards": 8
   },
   {
    "set": "Japanese Star Birth",

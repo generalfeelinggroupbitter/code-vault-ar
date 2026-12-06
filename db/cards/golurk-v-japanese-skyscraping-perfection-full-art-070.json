@@ -1,0 +1,39 @@
+{
+ "id": "golurk-v-japanese-skyscraping-perfection-full-art-070",
+ "name": "2021 Pokémon Japanese Skyscraping Perfection Golurk V #070/067 Full Art",
+ "game": "pokemon",
+ "match": [
+  "GOLURK",
+  "JAPANESE",
+  "SKYSCRAPING"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "BGS 10",
+   "usd": 50.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2025-11-28",
+   "g": "PSA 10",
+   "usd": 64.99,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "Set sweep: all five sites at set level (Heritage, Goldin, Fanatics found almost nothing >= $50); eBay per card PSA search offset 0 for Duraludon VMAX, set-level PSA 10 for the rest. eBay rows with no card number/name in title left out."
+}

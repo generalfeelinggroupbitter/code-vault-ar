@@ -1,0 +1,33 @@
+{
+ "id": "lycanroc-v-japanese-skyscraping-perfection-full-art-071",
+ "name": "2021 Pokémon Japanese Skyscraping Perfection Lycanroc V #071/067 Full Art",
+ "game": "pokemon",
+ "match": [
+  "LYCANROC",
+  "JAPANESE",
+  "SKYSCRAPING"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-08-22",
+   "g": "PSA 10",
+   "usd": 67.64,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "Set sweep: all five sites at set level (Heritage, Goldin, Fanatics found almost nothing >= $50); eBay per card PSA search offset 0 for Duraludon VMAX, set-level PSA 10 for the rest. eBay rows with no card number/name in title left out."
+}
