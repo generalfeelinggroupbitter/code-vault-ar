@@ -18,6 +18,12 @@
  "sales": [
   {
    "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 600,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-12-05",
    "g": "CGC 10",
    "usd": 258,
    "v": "Alt (auction)"
@@ -39,6 +45,42 @@
    "g": "PSA 10",
    "usd": 485,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "BGS Pristine 10",
+   "usd": 850,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "CGC 9",
+   "usd": 264,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 599,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 599,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 599,
+   "v": "Fanatics (buy now)"
   },
   {
    "d": "2026-10-14",
@@ -585,11 +627,19 @@
    "g": "PSA 8",
    "usd": 97.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-12-28",
+   "g": "PSA 9",
+   "usd": 114,
+   "v": "Heritage (auction)"
   }
  ],
  "searched": [
   "eBay",
-  "Alt"
+  "Alt",
+  "Heritage",
+  "Fanatics"
  ],
  "sources": [
   "eBay (3-year)"
