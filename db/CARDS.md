@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2374 cards, 29492 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2374 cards, 29498 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20017,10 +20017,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-06-16 at $220
 
 ## 2023 Pokémon Scarlet & Violet 151 Charizard ex #199/165 Special Illustration Rare
-`charizard-ex-scarlet-violet-151-special-illustration-rare-199` · checked 2026-12-06 · Fanatics sales history, eBay sold research
+`charizard-ex-scarlet-violet-151-special-illustration-rare-199` · checked 2026-12-06 · Fanatics sales history, eBay sold research, Goldin sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $1,200
-- **PSA 9**: 5 sales, newest 2026-12-06 at $299
+- **PSA 10**: 5 sales, newest 2026-12-05 at $1,200
+- **PSA 9**: 10 sales, newest 2026-12-06 at $299
 - **PSA 7**: 1 sale, newest 2026-11-11 at $216
 
 ## 2023 Pokémon Scarlet & Violet 151 Erika's Invitation #203/165 Special Illustration Rare

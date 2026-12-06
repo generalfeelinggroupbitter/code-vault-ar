@@ -76,15 +76,53 @@
    "g": "PSA 9",
    "usd": 132.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-11-25",
+   "g": "PSA 9",
+   "usd": 100.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-25",
+   "g": "PSA 9",
+   "usd": 99.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-17",
+   "g": "PSA 9",
+   "usd": 124.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-17",
+   "g": "PSA 9",
+   "usd": 126.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-11-17",
+   "g": "PSA 10",
+   "usd": 411.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-10-20",
+   "g": "PSA 9",
+   "usd": 171.0,
+   "v": "Goldin (auction)"
   }
  ],
  "sources": [
   "Fanatics sales history",
-  "eBay sold research"
+  "eBay sold research",
+  "Goldin sold"
  ],
  "searched": [
   "Fanatics",
-  "eBay"
+  "eBay",
+  "Goldin"
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",

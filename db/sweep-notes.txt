@@ -409,3 +409,9 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   Learned: eBay 'pokemon 151 special illustration rare psa 9' offset 0 is all grouped rows; offset 100 only 5 singles. Per-card queries (name + psa 10) give mostly single rows at offset 0. Alt set page 1 (10 rows, newest first) read; 'Best offer' rows skipped.
   High-price (>2x) sales kept with note this shift: 0.
   TODO shift 3 (last): eBay per card 'pokemon 151 special illustration rare <name> psa 10' for Alakazam 201, Zapdos 202 (Alt PSA 10 $315 was a best offer, skipped), Erika 203, Mew ex 205, Venusaur 198; Charizard 199 per card Goldin/Alt (top > $500); Fanatics 'See more'; Heritage (needs sign-in). Then sets-done "Scarlet & Violet 151".
+
+  101st shift (SGT 21:13-~21:30, sandbox clock slow): SCARLET & VIOLET 151 (2023) · illustration rares DONE, marked sets-done "Scarlet & Violet 151" (7 cards; shift 3 of 3). Catch-up list empty.
+  Added: eBay PSA 10 singles (from 'pokemon 151 special illustration rare <name> <no> psa 10' offset 0, grouped rows skipped) for Alakazam 201 (+28), Venusaur 198 (+9, only rows whose title showed PSA 10), NEW cards Zapdos 202 (20 sales) and Erika's Invitation 203 (19 sales); Goldin Charizard 199 per card: 6 sales (PSA 9/10, Oct-Nov 2023, only 6 rows rendered of 42).
+  High-price (>2x) sales kept with note: Erika's Invitation PSA 10 $800 (2026-05-01, eBay research row, lot page not checked; dbtool CHECK flags it 'left out of the price' but the sale is kept).
+  SKIPPED: Mew ex 205 (eBay rows were Japanese/unclear), Heritage (still 'Sign in to view price', OWNER: sign in to Heritage in the pane), Alt page 2+, Fanatics 'See more', eBay PSA 9/8/CGC per card for the new cards, Goldin rows beyond the first 6 (page lazy loads).
+  NEXT: sets-next 1.
