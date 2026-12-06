@@ -1,0 +1,29 @@
+{
+ "id": "yokohama-pikachu-sm-promo-center-281",
+ "name": "2018 Pokémon Japanese Sun & Moon Promo Center Yokohama's Pikachu #281",
+ "game": "pokemon",
+ "match": [
+  "YOKOHAMA",
+  "PIKACHU",
+  "JAPANESE",
+  "281"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 1490.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

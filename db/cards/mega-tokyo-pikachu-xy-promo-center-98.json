@@ -1,0 +1,36 @@
+{
+ "id": "mega-tokyo-pikachu-xy-promo-center-98",
+ "name": "2014 Pokémon Japanese XY Promo Center Mega Tokyo's Pikachu #98",
+ "game": "pokemon",
+ "match": [
+  "MEGA TOKYO",
+  "PIKACHU",
+  "JAPANESE",
+  "98"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "BGS 10 Black Label",
+   "usd": 9300.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 2.5",
+   "usd": 168.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "note": "BGS 10 Black Label $9,300 on 2026-11-30 (Fanatics auction) is the only sale in a top grade on file, so there is no peer to compare; lot page not checked.",
+ "asOf": "2026-12-07"
+}

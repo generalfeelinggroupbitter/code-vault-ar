@@ -1,0 +1,53 @@
+{
+ "id": "tohoku-pikachu-special-box-promo-center-260",
+ "name": "2025 Pokémon Japanese SV Promo Center Special Box Tohoku's Pikachu #260",
+ "game": "pokemon",
+ "match": [
+  "TOHOKU",
+  "PIKACHU",
+  "JAPANESE",
+  "260"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 59.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 8",
+   "usd": 61.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 156.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "CGC 10",
+   "usd": 57.6,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 9",
+   "usd": 55.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

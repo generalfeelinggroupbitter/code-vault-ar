@@ -1,0 +1,30 @@
+{
+ "id": "tohoku-reopening-pikachu-promo-center-88",
+ "name": "2017 Pokémon Japanese SM Promo Center Tohoku Reopening Tohoku's Pikachu #88",
+ "game": "pokemon",
+ "match": [
+  "TOHOKU",
+  "REOPENING",
+  "PIKACHU",
+  "JAPANESE",
+  "88"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 395.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

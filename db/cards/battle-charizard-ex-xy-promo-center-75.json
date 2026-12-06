@@ -1,0 +1,30 @@
+{
+ "id": "battle-charizard-ex-xy-promo-center-75",
+ "name": "2014 Pokémon Japanese XY Promo Center Battle Charizard EX #75",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "BATTLE",
+  "JAPANESE",
+  "PROMO CENTER",
+  "75"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "Fanatics (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

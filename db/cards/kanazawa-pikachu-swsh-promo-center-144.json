@@ -1,0 +1,47 @@
+{
+ "id": "kanazawa-pikachu-swsh-promo-center-144",
+ "name": "2020 Pokémon Japanese Sword & Shield Promo Center Holo Kanazawa's Pikachu #144",
+ "game": "pokemon",
+ "match": [
+  "KANAZAWA",
+  "PIKACHU",
+  "JAPANESE",
+  "144"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 252.0,
+   "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 269.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 256.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 269.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
