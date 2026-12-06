@@ -19521,10 +19521,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-10 at $61
 
 ## 2022 Pokémon Lost Origin Giratina V #186/196 Alternate Art
-`giratina-v-lost-origin-alt-art-186` · checked 2026-12-06 · eBay (3-year)
+`giratina-v-lost-origin-alt-art-186` · checked 2026-12-06 · eBay (3-year), Alt, Heritage, Fanatics Collect, Goldin
 
-- **PSA 10**: 77 sales, newest 2026-10-28 at $3,499
-- **PSA 9**: 43 sales, newest 2026-10-02 at $915
+- **PSA 10**: 78 sales, newest 2026-12-03 at $2,625
+- **PSA 9**: 36 sales, newest 2026-11-30 at $750
+- **PSA 8**: 1 sale, newest 2026-11-16 at $564
+- **CGC 10**: 1 sale, newest 2026-11-02 at $900
+- **CGC 9**: 1 sale, newest 2026-11-02 at $552
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $492
+- **BGS 9.5**: 1 sale, newest 2026-11-22 at $1,450
+- **BGS 9**: 1 sale, newest 2026-11-16 at $870
 
 ## 2023 Pokémon Crown Zenith Arceus VSTAR #GG70 Galarian Gallery
 `arceus-vstar-crown-zenith-gg70` · checked 2026-12-06 · Goldin, Heritage

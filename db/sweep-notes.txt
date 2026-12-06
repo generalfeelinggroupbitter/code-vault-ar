@@ -323,3 +323,8 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   High-price (>2x) sales kept with note this shift: 0.
   SKIPPED for Fusion Strike (done rule): Mew V 251 and Celebi V 245 alt arts (PSA 10 ~$100-$150, not created), eBay offset 50+, Fanatics older rows.
   NEXT: sets-next 1.
+
+  85th shift (SGT 13:43-~13:5x, sandbox clock slow): LOST ORIGIN Giratina V alt DONE, marked sets-done "Lost Origin" (1 card, shift 1 of 1). Catch-up list empty. Card giratina-v-lost-origin-alt-art-186: eBay PSA 10 offset 0+50 and PSA 9 offset 0 (count==1 rows, '(X2)' lot skipped; card at the 120-sale cap, tool keeps newest), Alt set search (Auction/Buy now rows; Alt rows with same price as Fanatics sales were treated as duplicates and dropped), Heritage (3 PSA 10), Fanatics set page 1, Goldin (4). All five sites searched.
+  High-price (>2x) sales kept with note this shift: 0 (PSA 10 rose from ~$1,800 to ~$3,000+ since Aug 2026, many rows, not outliers).
+  SKIPPED for Lost Origin: eBay PSA 8/CGC, offset 100+, Fanatics page 2, Goldin page 2-3, other Lost Origin alt arts (Aerodactyl V 180 PSA 10 ~$250, not created). Alt tip: list is virtualized; scroll in 500px steps and collect rows into a Set each step.
+  NEXT: sets-next 1 (Silver Tempest, Lugia V alt).

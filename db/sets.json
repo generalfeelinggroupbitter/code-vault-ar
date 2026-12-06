@@ -546,7 +546,9 @@
    "set": "Lost Origin",
    "year": 2022,
    "note": "Giratina V alt",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 1
   },
   {
    "set": "Silver Tempest",
