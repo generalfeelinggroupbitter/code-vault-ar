@@ -1,0 +1,45 @@
+{
+ "id": "cynthia-hidden-fates-shiny-vault-sv82",
+ "name": "2019 Pokémon Hidden Fates Cynthia #SV82/SV94 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CYNTHIA",
+  "HIDDEN FATES",
+  "SV82"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-07-14",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-15",
+   "g": "PSA 10",
+   "usd": 320,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-10-28",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "note": "eBay PSA 10 single sales 2024-25 (set search offsets 200-350); newest 2026 sales not yet read."
+}

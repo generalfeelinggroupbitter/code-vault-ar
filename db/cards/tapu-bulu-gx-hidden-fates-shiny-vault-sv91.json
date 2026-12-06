@@ -1,0 +1,33 @@
+{
+ "id": "tapu-bulu-gx-hidden-fates-shiny-vault-sv91",
+ "name": "2019 Pokémon Hidden Fates Tapu Bulu GX #SV91/SV94 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "TAPU",
+  "HIDDEN FATES",
+  "SV91"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-06-06",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "note": "eBay PSA 10 single sales 2024-25 (set search offsets 200-350); newest 2026 sales not yet read."
+}

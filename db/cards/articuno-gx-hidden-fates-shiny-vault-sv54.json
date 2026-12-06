@@ -1,0 +1,45 @@
+{
+ "id": "articuno-gx-hidden-fates-shiny-vault-sv54",
+ "name": "2019 Pokémon Hidden Fates Articuno GX #SV54/SV94 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ARTICUNO",
+  "HIDDEN FATES",
+  "SV54"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-07-28",
+   "g": "PSA 10",
+   "usd": 90.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-13",
+   "g": "PSA 10",
+   "usd": 88.5,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-30",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "note": "eBay PSA 10 single sales 2024-25 (set search offsets 200-350); newest 2026 sales not yet read."
+}

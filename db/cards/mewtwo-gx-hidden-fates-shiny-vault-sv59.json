@@ -1,0 +1,39 @@
+{
+ "id": "mewtwo-gx-hidden-fates-shiny-vault-sv59",
+ "name": "2019 Pokémon Hidden Fates Mewtwo GX #SV59/SV94 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MEWTWO",
+  "HIDDEN FATES",
+  "SV59"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-01-06",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-30",
+   "g": "PSA 10",
+   "usd": 84.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "note": "eBay PSA 10 single sales 2024-25 (set search offsets 200-350); newest 2026 sales not yet read."
+}

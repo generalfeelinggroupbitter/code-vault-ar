@@ -1,0 +1,57 @@
+{
+ "id": "glaceon-gx-hidden-fates-shiny-vault-sv55",
+ "name": "2019 Pokémon Hidden Fates Glaceon GX #SV55/SV94 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "GLACEON",
+  "HIDDEN FATES",
+  "SV55"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-08-12",
+   "g": "PSA 10",
+   "usd": 105.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-18",
+   "g": "PSA 10",
+   "usd": 125.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-29",
+   "g": "PSA 10",
+   "usd": 109,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-28",
+   "g": "PSA 10",
+   "usd": 84.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-12-02",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "note": "eBay PSA 10 single sales 2024-25 (set search offsets 200-350); newest 2026 sales not yet read."
+}
