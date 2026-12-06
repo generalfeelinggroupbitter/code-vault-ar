@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2270 cards, 26791 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2273 cards, 26795 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19350,6 +19350,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 11 sales, newest 2026-12-02 at $240
 - **PSA 6**: 1 sale, newest 2026-11-24 at $210
 - **CGC 10**: 1 sale, newest 2026-11-20 at $285
+
+## 2023 Pokémon Crown Zenith Mewtwo VSTAR #GG44 Galarian Gallery
+`mewtwo-vstar-crown-zenith-gg44` · checked 2026-12-06 · Alt (90-day)
+
+- **PSA 10**: 2 sales, newest 2026-12-05 at $390
+
+## 2023 Pokémon Crown Zenith Origin Forme Palkia VSTAR #GG67 Galarian Gallery Secret Rare
+`origin-forme-palkia-vstar-crown-zenith-gg67` · checked 2026-12-06 · Alt (90-day)
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $294
+
+## 2023 Pokémon Crown Zenith Suicune V #GG38 Galarian Gallery
+`suicune-v-crown-zenith-gg38` · checked 2026-12-06 · Alt (90-day)
+
+- **CGC 10**: 1 sale, newest 2026-12-05 at $61
 
 ## 2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle
 `ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-02 · eBay (3-year), Fanatics

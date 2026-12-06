@@ -1,0 +1,36 @@
+{
+ "id": "origin-forme-palkia-vstar-crown-zenith-gg67",
+ "name": "2023 Pokémon Crown Zenith Origin Forme Palkia VSTAR #GG67 Galarian Gallery Secret Rare",
+ "game": "pokemon",
+ "match": [
+  "CROWN ZENITH",
+  "#GG67"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 294,
+   "v": "Alt (auction)"
+  }
+ ],
+ "noSales": [],
+ "note": "Galarian Gallery secret rare (gold).",
+ "sources": [
+  "Alt (90-day)"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt"
+ ]
+}
