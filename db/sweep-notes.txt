@@ -415,3 +415,9 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   High-price (>2x) sales kept with note: Erika's Invitation PSA 10 $800 (2026-05-01, eBay research row, lot page not checked; dbtool CHECK flags it 'left out of the price' but the sale is kept).
   SKIPPED: Mew ex 205 (eBay rows were Japanese/unclear), Heritage (still 'Sign in to view price', OWNER: sign in to Heritage in the pane), Alt page 2+, Fanatics 'See more', eBay PSA 9/8/CGC per card for the new cards, Goldin rows beyond the first 6 (page lazy loads).
   NEXT: sets-next 1.
+
+  102nd shift (SGT ~21:45-~22:10, sandbox clock slow): PALDEAN FATES (2024) IN PROGRESS (shift 1 of max 3), NOT marked done. Catch-up list empty.
+  Saved 1 card: charizard-ex-paldean-fates-special-illustration-rare-234 (120 sales cap: newest 78 PSA 10 + 42 PSA 9, eBay only; searched eBay (PSA 10 and PSA 9 only, PSA 8/CGC not yet). Per-card eBay query 'paldean fates charizard ex 234 psa 10' gives single rows (n=1) at offsets 0/50/100; grouped rows (n>1, avg price) are skipped. Rows without PSA N in the title skipped. dbtool trims to the newest 120 by date, so pre-trim to keep PSA 10 + PSA 9 mix before upsert.
+  Set-level eBay 'paldean fates shiny psa 10' shows GROUPED rows (avg ~$50), most shiny rares are under $50-ish; likely only SIR/ex cards qualify: Charizard ex 234 (done on eBay), Charizard ex 54 (ex), Mew ex 232/216, Gardevoir ex 233 ($100), Raichu 132, Gengar/Mimikyu SIRs.
+  High-price (>2x) sales kept with note this shift: 3 (Charizard 234 PSA 10 $1,894 30 May 2026; PSA 9 $570 and $405 Mar 2026; lot pages not checked).
+  TODO shift 2: Charizard 234 eBay PSA 8 + CGC, Alt, Fanatics, Goldin, Heritage per card (top sale > $500); then other Paldean Fates SIRs/ex above $50 (eBay per card psa 10 / 9), Alt set search, Heritage set search; then sets-done "Paldean Fates".

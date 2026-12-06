@@ -20054,7 +20054,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2024 Pokémon Paldean Fates Charizard ex #234 Special Illustration Rare
 `charizard-ex-paldean-fates-special-illustration-rare-234` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 120 sales, newest 2026-08-16 at $950
+- **PSA 10**: 78 sales, newest 2026-08-16 at $950
+- **PSA 9**: 42 sales, newest 2026-05-03 at $333
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year)
