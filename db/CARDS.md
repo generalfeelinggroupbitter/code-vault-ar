@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2708 cards, 33109 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2708 cards, 33287 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21833,36 +21833,52 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2025 Pokémon Journey Together Hop's Zacian ex #186 Special Illustration Rare
 `hops-zacian-ex-journey-together-special-illustration-rare-186` · checked 2026-12-07 · -
 
-- **PSA 10**: 11 sales, newest 2025-09-20 at $135
+- **PSA 10**: 28 sales, newest 2026-01-08 at $96
+- **PSA 9**: 1 sale, newest 2025-06-06 at $52
+- **CGC 10**: 2 sales, newest 2026-06-15 at $66
+- **CGC Pristine 10**: 1 sale, newest 2025-06-12 at $230
 
 ## 2025 Pokémon Journey Together Iono's Bellibolt ex #183 Special Illustration Rare
 `ionos-bellibolt-ex-journey-together-special-illustration-rare-183` · checked 2026-12-07 · -
 
-- **PSA 10**: 3 sales, newest 2025-07-19 at $225
+- **PSA 10**: 16 sales, newest 2026-01-05 at $160
+- **PSA 9**: 11 sales, newest 2025-08-23 at $50
+- **CGC 10**: 3 sales, newest 2026-02-24 at $60
 
 ## 2025 Pokémon Journey Together Lillie's Clefairy ex #184 Special Illustration Rare
 `lillies-clefairy-ex-journey-together-special-illustration-rare-184` · checked 2026-12-07 · -
 
-- **PSA 10**: 6 sales, newest 2026-12-02 at $270
-- **PSA 9**: 4 sales, newest 2026-12-05 at $76
+- **PSA 10**: 29 sales, newest 2026-12-02 at $270
+- **PSA 9**: 27 sales, newest 2026-12-05 at $76
+- **CGC 10**: 6 sales, newest 2026-06-16 at $195
+- **CGC 9.5**: 1 sale, newest 2025-12-11 at $150
+- **CGC 9**: 1 sale, newest 2026-01-08 at $120
 - **BGS 10 Black Label**: 1 sale, newest 2026-10-26 at $9,760
+- **CGC Pristine 10**: 1 sale, newest 2025-12-13 at $305
 
 ## 2025 Pokémon Journey Together N's Zoroark ex #185 Special Illustration Rare
 `ns-zoroark-ex-journey-together-special-illustration-rare-185` · checked 2026-12-07 · -
 
-- **PSA 10**: 11 sales, newest 2026-12-04 at $143
+- **PSA 10**: 25 sales, newest 2026-12-04 at $143
+- **PSA 9**: 10 sales, newest 2026-07-01 at $79
+- **CGC 10**: 2 sales, newest 2026-02-19 at $105
+- **CGC 9**: 1 sale, newest 2025-04-21 at $82
 
 ## 2025 Pokémon Journey Together Salamence ex #187 Special Illustration Rare
 `salamence-ex-journey-together-special-illustration-rare-187` · checked 2026-12-07 · -
 
-- **PSA 10**: 16 sales, newest 2026-12-04 at $200
-- **PSA 9**: 4 sales, newest 2026-12-05 at $50
+- **PSA 10**: 34 sales, newest 2026-12-04 at $200
+- **PSA 9**: 18 sales, newest 2026-12-05 at $50
+- **CGC 10**: 4 sales, newest 2026-01-27 at $110
+- **CGC 9.5**: 1 sale, newest 2025-06-07 at $108
 - **BGS 9.5**: 1 sale, newest 2026-12-04 at $84
 
 ## 2025 Pokémon Journey Together Volcanion ex #182 Special Illustration Rare
 `volcanion-ex-journey-together-special-illustration-rare-182` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-08-26 at $90
+- **PSA 10**: 10 sales, newest 2026-08-26 at $90
+- **CGC 10**: 1 sale, newest 2025-06-09 at $71
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $55
 
 ## 2025 Pokémon Prismatic Evolutions Eevee ex #167 Special Illustration Rare
 `eevee-ex-prismatic-evolutions-special-illustration-rare-167` · checked 2026-12-07 · -
