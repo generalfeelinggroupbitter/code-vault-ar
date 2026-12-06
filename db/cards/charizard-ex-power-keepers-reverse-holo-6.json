@@ -50,6 +50,12 @@
    "v": "eBay"
   },
   {
+   "d": "2026-10-02",
+   "g": "PSA 4",
+   "usd": 275.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-09-27",
    "g": "PSA 9",
    "usd": 2950.0,
@@ -146,5 +152,5 @@
    "v": "Heritage (auction)"
   }
  ],
- "note": "High-price notes: CGC 9 $450 on 2026-01-02 is more than 2x the next-lower CGC 9 sale ($179), lot page not checked; PSA 5 $250 on 2026-09-10 is more than 2x the next-lower PSA 5 sale ($110), lot page not checked"
+ "note": "High-price notes: CGC 9 $450 on 2026-01-02 is more than 2x the next-lower CGC 9 sale ($179), lot page not checked; PSA 5 $250 on 2026-09-10 is more than 2x the next-lower PSA 5 sale ($110), lot page not checked; PSA 4 $275 on 2026-10-02 is more than 2x the next-lower PSA 4 sale ($92), lot page not checked"
 }
