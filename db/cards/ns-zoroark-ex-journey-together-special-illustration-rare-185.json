@@ -72,12 +72,20 @@
    "g": "PSA 10",
    "usd": 137.0,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 106.0,
+   "v": "Goldin (auction)"
   }
  ],
  "searched": [
   "Fanatics",
   "eBay",
-  "Alt"
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
  "asOf": "2026-12-07"

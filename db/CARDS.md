@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2708 cards, 33104 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2708 cards, 33109 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21843,19 +21843,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2025 Pokémon Journey Together Lillie's Clefairy ex #184 Special Illustration Rare
 `lillies-clefairy-ex-journey-together-special-illustration-rare-184` · checked 2026-12-07 · -
 
-- **PSA 10**: 5 sales, newest 2026-12-02 at $270
+- **PSA 10**: 6 sales, newest 2026-12-02 at $270
 - **PSA 9**: 4 sales, newest 2026-12-05 at $76
+- **BGS 10 Black Label**: 1 sale, newest 2026-10-26 at $9,760
 
 ## 2025 Pokémon Journey Together N's Zoroark ex #185 Special Illustration Rare
 `ns-zoroark-ex-journey-together-special-illustration-rare-185` · checked 2026-12-07 · -
 
-- **PSA 10**: 10 sales, newest 2026-12-04 at $143
+- **PSA 10**: 11 sales, newest 2026-12-04 at $143
 
 ## 2025 Pokémon Journey Together Salamence ex #187 Special Illustration Rare
 `salamence-ex-journey-together-special-illustration-rare-187` · checked 2026-12-07 · -
 
-- **PSA 10**: 15 sales, newest 2026-12-04 at $200
-- **PSA 9**: 3 sales, newest 2026-12-05 at $50
+- **PSA 10**: 16 sales, newest 2026-12-04 at $200
+- **PSA 9**: 4 sales, newest 2026-12-05 at $50
 - **BGS 9.5**: 1 sale, newest 2026-12-04 at $84
 
 ## 2025 Pokémon Journey Together Volcanion ex #182 Special Illustration Rare

@@ -66,14 +66,28 @@
    "g": "PSA 10",
    "usd": 270.0,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 305.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "BGS 10 Black Label",
+   "usd": 9760.0,
+   "v": "Goldin (auction)"
   }
  ],
  "searched": [
   "Fanatics",
   "eBay",
-  "Alt"
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
- "note": "PSA 10 $799.99 on 2025-10-06 (eBay fixed price) is more than 2x the earlier PSA 10 sales ($350-$375, Jul 2025); lot page not checked.",
+ "note": "PSA 10 $799.99 on 2025-10-06 (eBay fixed price) is more than 2x the earlier PSA 10 sales ($350-$375, Jul 2025); lot page not checked. BGS 10 Black Label $9,760 on 2026-10-26 (Goldin auction, Pop 1) is far more than 2x the PSA 10 sales (~$270-$375); single sale in that grade, lot page not checked.",
  "asOf": "2026-12-07"
 }
