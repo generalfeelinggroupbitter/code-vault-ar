@@ -1,0 +1,41 @@
+{
+ "id": "ionos-bellibolt-ex-journey-together-special-illustration-rare-183",
+ "name": "2025 Pokémon Journey Together Iono's Bellibolt ex #183 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "BELLIBOLT",
+  "JOURNEY TOGETHER",
+  "183"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-05-26",
+   "g": "PSA 10",
+   "usd": 66.76,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-01",
+   "g": "PSA 10",
+   "usd": 182.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-19",
+   "g": "PSA 10",
+   "usd": 225.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

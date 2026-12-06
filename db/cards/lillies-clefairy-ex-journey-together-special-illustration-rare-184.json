@@ -1,0 +1,79 @@
+{
+ "id": "lillies-clefairy-ex-journey-together-special-illustration-rare-184",
+ "name": "2025 Pokémon Journey Together Lillie's Clefairy ex #184 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "CLEFAIRY",
+  "JOURNEY TOGETHER",
+  "184"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-10-06",
+   "g": "PSA 10",
+   "usd": 799.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-01",
+   "g": "PSA 10",
+   "usd": 350.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-16",
+   "g": "PSA 10",
+   "usd": 350.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-24",
+   "g": "PSA 10",
+   "usd": 375.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 9",
+   "usd": 110.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 76.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 80.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 66.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 270.0,
+   "v": "Alt (buy now)"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay",
+  "Alt"
+ ],
+ "sources": [],
+ "note": "PSA 10 $799.99 on 2025-10-06 (eBay fixed price) is more than 2x the earlier PSA 10 sales ($350-$375, Jul 2025); lot page not checked.",
+ "asOf": "2026-12-07"
+}

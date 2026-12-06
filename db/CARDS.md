@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2702 cards, 33051 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2708 cards, 33104 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21829,6 +21829,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `tornadus-master-ball-japanese-white-flare-78` · checked 2026-12-07 · -
 
 - **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $50
+
+## 2025 Pokémon Journey Together Hop's Zacian ex #186 Special Illustration Rare
+`hops-zacian-ex-journey-together-special-illustration-rare-186` · checked 2026-12-07 · -
+
+- **PSA 10**: 11 sales, newest 2025-09-20 at $135
+
+## 2025 Pokémon Journey Together Iono's Bellibolt ex #183 Special Illustration Rare
+`ionos-bellibolt-ex-journey-together-special-illustration-rare-183` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2025-07-19 at $225
+
+## 2025 Pokémon Journey Together Lillie's Clefairy ex #184 Special Illustration Rare
+`lillies-clefairy-ex-journey-together-special-illustration-rare-184` · checked 2026-12-07 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-02 at $270
+- **PSA 9**: 4 sales, newest 2026-12-05 at $76
+
+## 2025 Pokémon Journey Together N's Zoroark ex #185 Special Illustration Rare
+`ns-zoroark-ex-journey-together-special-illustration-rare-185` · checked 2026-12-07 · -
+
+- **PSA 10**: 10 sales, newest 2026-12-04 at $143
+
+## 2025 Pokémon Journey Together Salamence ex #187 Special Illustration Rare
+`salamence-ex-journey-together-special-illustration-rare-187` · checked 2026-12-07 · -
+
+- **PSA 10**: 15 sales, newest 2026-12-04 at $200
+- **PSA 9**: 3 sales, newest 2026-12-05 at $50
+- **BGS 9.5**: 1 sale, newest 2026-12-04 at $84
+
+## 2025 Pokémon Journey Together Volcanion ex #182 Special Illustration Rare
+`volcanion-ex-journey-together-special-illustration-rare-182` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-08-26 at $90
 
 ## 2025 Pokémon Prismatic Evolutions Eevee ex #167 Special Illustration Rare
 `eevee-ex-prismatic-evolutions-special-illustration-rare-167` · checked 2026-12-07 · -
