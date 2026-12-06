@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Heritage"
+  },
+  {
    "d": "2026-10-09",
    "g": "PSA 9",
    "usd": 124.99,
@@ -60,6 +66,18 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-02-17",
+   "g": "PSA 8",
+   "usd": 89,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-14",
+   "g": "PSA 8",
+   "usd": 74.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-01-27",
    "g": "PSA 10",
    "usd": 287,
@@ -70,6 +88,12 @@
    "g": "PSA 9",
    "usd": 99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-02",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "eBay (auction)"
   },
   {
    "d": "2024-12-17",
@@ -126,6 +150,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2024-07-07",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2024-07-02",
    "g": "PSA 9",
    "usd": 58,
@@ -157,11 +187,19 @@
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Heritage",
+  "Goldin"
  ],
  "sources": [
-  "eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)"
+  "eBay (3-year)",
+  "Alt (90 days, set search)",
+  "Fanatics Collect (set search)",
+  "Heritage archive (set search)",
+  "Goldin (set search, no results)"
  ],
  "asOf": "2026-12-06",
- "note": "No sale above 2x the next-lower sale of its grade in this pass."
+ "note": "No sale above 2x the next-lower sale of its grade. Not searched per card on Alt/Fanatics/Goldin/Heritage (set-level only); eBay PSA 8 rows without PSA 8 visible in title left out."
 }

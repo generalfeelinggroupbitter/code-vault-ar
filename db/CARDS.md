@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2317 cards, 28651 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2317 cards, 28678 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19422,34 +19422,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-21 at $460
 
 ## 2022 Pokémon Astral Radiance Beedrill V #161/189 Alternate Art
-`beedrill-v-astral-radiance-alt-art-161` · checked 2026-12-06 · eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)
+`beedrill-v-astral-radiance-alt-art-161` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
 
-- **PSA 10**: 18 sales, newest 2026-10-13 at $158
+- **PSA 10**: 20 sales, newest 2026-12-03 at $175
 - **PSA 9**: 3 sales, newest 2026-03-02 at $50
 
 ## 2022 Pokémon Astral Radiance Machamp V #172/189 Alternate Art
-`machamp-v-astral-radiance-alt-art-172` · checked 2026-12-06 · eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)
+`machamp-v-astral-radiance-alt-art-172` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
 
 - **PSA 10**: 23 sales, newest 2026-10-20 at $430
 - **PSA 9**: 15 sales, newest 2026-02-06 at $160
+- **PSA 8**: 7 sales, newest 2026-01-01 at $115
 
 ## 2022 Pokémon Astral Radiance Origin Forme Dialga V #177/189 Alternate Art
-`origin-forme-dialga-v-astral-radiance-alt-art-177` · checked 2026-12-06 · eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)
+`origin-forme-dialga-v-astral-radiance-alt-art-177` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
 
 - **PSA 10**: 22 sales, newest 2026-10-08 at $165
-- **PSA 9**: 15 sales, newest 2026-11-07 at $60
+- **PSA 9**: 17 sales, newest 2026-11-29 at $47
+- **PSA 8**: 1 sale, newest 2025-02-26 at $55
 
 ## 2022 Pokémon Astral Radiance Origin Forme Palkia V #167/189 Alternate Art
-`origin-forme-palkia-v-astral-radiance-alt-art-167` · checked 2026-12-06 · eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)
+`origin-forme-palkia-v-astral-radiance-alt-art-167` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
 
-- **PSA 10**: 19 sales, newest 2026-06-05 at $375
-- **PSA 9**: 13 sales, newest 2026-10-19 at $110
+- **PSA 10**: 20 sales, newest 2026-12-01 at $287
+- **PSA 9**: 14 sales, newest 2026-12-02 at $80
+- **PSA 8**: 7 sales, newest 2026-04-07 at $70
+- **CGC 10**: 1 sale, newest 2026-12-02 at $80
 
 ## 2022 Pokémon Astral Radiance Starmie V #TG13/TG30 Trainer Gallery
-`starmie-v-astral-radiance-trainer-gallery-tg13` · checked 2026-12-06 · eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)
+`starmie-v-astral-radiance-trainer-gallery-tg13` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
 
-- **PSA 10**: 13 sales, newest 2026-08-16 at $336
+- **PSA 10**: 14 sales, newest 2026-10-28 at $250
 - **PSA 9**: 10 sales, newest 2026-10-09 at $125
+- **PSA 8**: 4 sales, newest 2025-02-17 at $89
 
 ## 2022 Pokémon Brilliant Stars Charizard V #154 Alternate Art
 `charizard-v-brilliant-stars-154` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay

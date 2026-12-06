@@ -60,6 +60,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-01-01",
+   "g": "PSA 8",
+   "usd": 115,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-11-30",
    "g": "PSA 10",
    "usd": 140,
@@ -114,6 +120,18 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-05-04",
+   "g": "PSA 8",
+   "usd": 99,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-22",
+   "g": "PSA 8",
+   "usd": 113.5,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-04-16",
    "g": "PSA 10",
    "usd": 350,
@@ -123,6 +141,12 @@
    "d": "2025-03-11",
    "g": "PSA 9",
    "usd": 164,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-06",
+   "g": "PSA 8",
+   "usd": 85,
    "v": "eBay (fixed price)"
   },
   {
@@ -136,6 +160,12 @@
    "g": "PSA 9",
    "usd": 120,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-04",
+   "g": "PSA 8",
+   "usd": 84,
+   "v": "eBay (auction)"
   },
   {
    "d": "2024-11-23",
@@ -192,6 +222,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-06-06",
+   "g": "PSA 8",
+   "usd": 140,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2024-06-04",
    "g": "PSA 9",
    "usd": 120,
@@ -244,14 +280,28 @@
    "g": "PSA 9",
    "usd": 81,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-12-08",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "eBay (fixed price)"
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Heritage",
+  "Goldin"
  ],
  "sources": [
-  "eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)"
+  "eBay (3-year)",
+  "Alt (90 days, set search)",
+  "Fanatics Collect (set search)",
+  "Heritage archive (set search)",
+  "Goldin (set search, no results)"
  ],
  "asOf": "2026-12-06",
- "note": "No sale above 2x the next-lower sale of its grade in this pass."
+ "note": "No sale above 2x the next-lower sale of its grade. Not searched per card on Alt/Fanatics/Goldin/Heritage (set-level only); eBay PSA 8 rows without PSA 8 visible in title left out."
 }

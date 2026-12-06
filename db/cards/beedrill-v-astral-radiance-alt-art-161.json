@@ -18,6 +18,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt (eBay auction)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Fanatics"
+  },
+  {
    "d": "2026-10-13",
    "g": "PSA 10",
    "usd": 157.5,
@@ -145,11 +157,19 @@
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Heritage",
+  "Goldin"
  ],
  "sources": [
-  "eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)"
+  "eBay (3-year)",
+  "Alt (90 days, set search)",
+  "Fanatics Collect (set search)",
+  "Heritage archive (set search)",
+  "Goldin (set search, no results)"
  ],
  "asOf": "2026-12-06",
- "note": "No sale above 2x the next-lower sale of its grade in this pass."
+ "note": "No sale above 2x the next-lower sale of its grade. Not searched per card on Alt/Fanatics/Goldin/Heritage (set-level only); eBay PSA 8 rows without PSA 8 visible in title left out."
 }
