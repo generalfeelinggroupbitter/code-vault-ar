@@ -1,0 +1,40 @@
+{
+ "id": "munkidori-ex-shrouded-fable-special-illustration-rare-091",
+ "name": "2024 Pokémon Shrouded Fable Munkidori ex #91 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "MUNKIDORI",
+  "SHROUDED FABLE",
+  "91"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-03-23",
+   "g": "PSA 10",
+   "usd": 87.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-02-14",
+   "g": "PSA 10",
+   "usd": 95.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-10-13",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

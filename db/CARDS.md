@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2409 cards, 30462 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2414 cards, 30499 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20180,6 +20180,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-11-30 at $870
 - **BGS 9.5**: 1 sale, newest 2026-07-10 at $1,406
 - **CGC 10 Pristine**: 1 sale, newest 2026-11-16 at $1,800
+
+## 2024 Pokémon Shrouded Fable Cassiopeia #94 Special Illustration Rare
+`cassiopeia-shrouded-fable-special-illustration-rare-094` · checked 2026-12-07 · -
+
+- **PSA 10**: 14 sales, newest 2026-05-03 at $84
+- **PSA 9**: 4 sales, newest 2025-02-20 at $70
+
+## 2024 Pokémon Shrouded Fable Fezandipiti ex #92 Special Illustration Rare
+`fezandipiti-ex-shrouded-fable-special-illustration-rare-092` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2025-08-11 at $98
+
+## 2024 Pokémon Shrouded Fable Munkidori ex #91 Special Illustration Rare
+`munkidori-ex-shrouded-fable-special-illustration-rare-091` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2025-03-23 at $87
+
+## 2024 Pokémon Shrouded Fable Okidogi ex #90 Special Illustration Rare
+`okidogi-ex-shrouded-fable-special-illustration-rare-090` · checked 2026-12-07 · -
+
+- **PSA 10**: 10 sales, newest 2026-12-05 at $93
+
+## 2024 Pokémon Shrouded Fable Pecharunt ex #93 Special Illustration Rare
+`pecharunt-ex-shrouded-fable-special-illustration-rare-093` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-03-13 at $134
 
 ## 2024 Pokémon Temporal Forces Gouging Fire ex #204 Special Illustration Rare
 `gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-07 · -

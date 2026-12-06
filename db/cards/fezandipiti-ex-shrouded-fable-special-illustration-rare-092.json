@@ -1,0 +1,40 @@
+{
+ "id": "fezandipiti-ex-shrouded-fable-special-illustration-rare-092",
+ "name": "2024 Pokémon Shrouded Fable Fezandipiti ex #92 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "FEZANDIPITI",
+  "SHROUDED FABLE",
+  "92"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-08-11",
+   "g": "PSA 10",
+   "usd": 98.45,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-11",
+   "g": "PSA 10",
+   "usd": 80.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-11-17",
+   "g": "PSA 10",
+   "usd": 66.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

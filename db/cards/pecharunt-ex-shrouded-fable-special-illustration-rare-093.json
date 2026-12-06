@@ -1,0 +1,40 @@
+{
+ "id": "pecharunt-ex-shrouded-fable-special-illustration-rare-093",
+ "name": "2024 Pokémon Shrouded Fable Pecharunt ex #93 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "PECHARUNT",
+  "SHROUDED FABLE",
+  "93"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-03-13",
+   "g": "PSA 10",
+   "usd": 134.2,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-28",
+   "g": "PSA 10",
+   "usd": 75.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-01-12",
+   "g": "PSA 10",
+   "usd": 54.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
