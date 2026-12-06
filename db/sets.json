@@ -594,7 +594,9 @@
    "set": "Hidden Fates",
    "year": 2019,
    "note": "Shiny Vault",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 27
   },
   {
    "set": "Scarlet & Violet 151",

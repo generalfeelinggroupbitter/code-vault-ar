@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2367 cards, 29362 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2367 cards, 29372 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19326,12 +19326,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2019 Pokémon Hidden Fates Charizard GX #SV49/SV94 Shiny Vault Holo
 `charizard-gx-hidden-fates-shiny-vault-sv49` · checked 2026-12-06 · eBay (3-year), Fanatics sales history, Goldin
 
-- **PSA 10**: 10 sales, newest 2026-11-16 at $1,170
-- **PSA 9**: 3 sales, newest 2025-02-10 at $450
+- **PSA 10**: 16 sales, newest 2026-11-16 at $1,170
+- **PSA 9**: 6 sales, newest 2026-10-21 at $645
 - **CGC 10**: 2 sales, newest 2026-11-16 at $690
 - **BGS 10**: 1 sale, newest 2022-04-11 at $1,200
 - **BGS 9.5**: 2 sales, newest 2024-07-21 at $378
 - **BGS 9**: 2 sales, newest 2026-12-05 at $650
+- **BGS 10 Black Label**: 1 sale, newest 2026-11-02 at $6,300
 - **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $1,110
 
 ## 2019 Pokémon Hidden Fates Charmander #SV6/SV94 Shiny Vault Holo

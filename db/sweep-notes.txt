@@ -393,3 +393,7 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   High-price (>2x) sales kept with note this shift: 2 (Umbreon PSA 10 $400/$410 eBay 2025 vs $189; Reshiram PSA 10 $177 Fanatics vs $60).
   SKIPPED: Fanatics rows before 19 Oct 2026, Goldin page 2, Alt page 2+, eBay PSA 10 offset 100 and below (grouped), Naganadel/Golisopod/Silvally/Kartana/Tapu Koko/Nihilego/Wooper/Charmeleon not created (all under ~$100).
   TODO shift 3 (last): Heritage (retry set search; if still 'Sign in to view price', skip and note), Alt page 2, Charizard GX and Umbreon GX per card on Fanatics/Goldin if time, then sets-done "Hidden Fates" (use the exact name from sets-next) and move on.
+
+  98th shift (SGT 20:13-~20:25, sandbox clock slow): HIDDEN FATES (Shiny Vault) DONE, marked sets-done "Hidden Fates" (27 cards; shift 3 of 3). Catch-up list empty. Added Fanatics per card for Charizard GX sv49 (10 new sales back to 15 Oct 2026; BGS 10 Black Label $6,300 2 Nov 2026 kept with >2x note, lot page not checked). Umbreon GX per card on Fanatics skipped (set page already covered it).
+  Heritage: still 'Sign in to view price' (pane not signed in, I do not sign in); nothing saved, Heritage NOT searched. OWNER: sign in to Heritage in the browser pane if you want Heritage prices. Skipped: Alt page 2+, Goldin page 2, other cards per card (cheap).
+  NEXT: sets-next 1 (name uses a middle dot; sets-done accepts the short name e.g. "Hidden Fates"). High-price (>2x) sales kept with note this shift: 1.
