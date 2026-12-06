@@ -480,3 +480,9 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   TODO next shift: eBay PSA 9/8/CGC per card; Jolteon 153 and Flareon 146 need another query (most rows grouped); Alt, Fanatics, Goldin, Heritage set + per card for these (Umbreon, Sylveon, Espeon top sales > $500); other Prismatic cards (Pikachu, Eevee, Mew, non-Eeveelution SIRs, Poke Ball/Master Ball holos) not looked at. Then sets-done "Prismatic Evolutions (2025)  · Eeveelutions".
   High-price (>2x) kept with note: 2 (Umbreon PSA 10 $7,777 2026-06-19; Sylveon PSA 10 $1,850 2025-10-07; lot pages not checked). Umbreon PSA 10 $2,000 ('?' grade) skipped.
   Tip: helper db/tools/sweep_add.py only merges with db/cards, so run dbtool upsert on /tmp/<id>.json after the first batch before adding more.
+
+  111th shift (SGT clock 02:13-~02:2x, sandbox clock slow): PRISMATIC EVOLUTIONS (Eeveelutions) still IN PROGRESS (shift 2 of max 3), NOT marked done. Catch-up list empty. Added eBay PSA 9 (set-less per-card query 'prismatic evolutions <name> ex <no> psa 9', offsets 0/50 (umbreon 0-150); count==1 rows only; wraps to old rows on later pages) for all 8 cards: umbreon 161, sylveon 156, espeon 155, leafeon 144, glaceon 150, vaporeon 149, jolteon 153, flareon 146.
+  TOOL LIMIT FOR OWNER: dbtool upsert keeps only the NEWEST 120 sales per card (line ~157 of dbtool.py), so Umbreon 161 (PSA 10 + PSA 9 > 120) and Sylveon 156 lost their oldest sales (2025). Owner wants FULL comps: raise or remove the cap if wanted.
+  GOTCHA: sweep_add.py merges only with db/cards, so run `dbtool upsert` after EVERY batch (I lost batches once and redid them).
+  High-price (>2x) sales this shift: none new (PSA 9 rows consistent).
+  TODO next shift: eBay PSA 8 / CGC per card; Alt, Fanatics, Goldin, Heritage set + per card for Umbreon, Sylveon, Espeon; then sets-done "Prismatic Evolutions (2025)  · Eeveelutions".
