@@ -18,6 +18,30 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 439.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 425.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 400.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 360.0,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-06-04",
    "g": "PSA 10",
    "usd": 617.5,
@@ -115,7 +139,11 @@
   }
  ],
  "searched": [
-  "ebay"
+  "ebay",
+  "fanatics",
+  "alt",
+  "heritage",
+  "goldin"
  ],
  "note": "",
  "asOf": "2026-12-06"

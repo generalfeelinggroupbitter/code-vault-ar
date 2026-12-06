@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 88.8,
+   "v": "Fanatics (auction)"
+  },
+  {
    "d": "2026-09-19",
    "g": "PSA 10",
    "usd": 99.99,
@@ -55,7 +61,11 @@
   }
  ],
  "searched": [
-  "ebay"
+  "ebay",
+  "fanatics",
+  "alt",
+  "heritage",
+  "goldin"
  ],
  "note": "",
  "asOf": "2026-12-06"

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2327 cards, 28771 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2327 cards, 28777 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19324,7 +19324,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Chilling Reign Galarian Moltres V #177/198 Alternate Art
 `galarian-moltres-v-chilling-reign-alt-art-177` · checked 2026-12-06 · -
 
-- **PSA 10**: 9 sales, newest 2026-06-04 at $618
+- **PSA 10**: 13 sales, newest 2026-12-02 at $439
 - **PSA 9**: 7 sales, newest 2025-04-26 at $176
 
 ## 2021 Pokémon Chilling Reign Galarian Rapidash V #168/198 Alternate Art
@@ -19341,7 +19341,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Chilling Reign Galarian Zapdos V #174/198 Alternate Art
 `galarian-zapdos-v-chilling-reign-alt-art-174` · checked 2026-12-06 · -
 
-- **PSA 10**: 6 sales, newest 2026-05-22 at $200
+- **PSA 10**: 7 sales, newest 2026-11-20 at $127
 - **PSA 9**: 2 sales, newest 2026-06-03 at $72
 
 ## 2021 Pokémon Chilling Reign Ice Rider Calyrex VMAX #203/198 Alternate Art
@@ -19359,7 +19359,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Chilling Reign Tornadus V #185/198 Alternate Art
 `tornadus-v-chilling-reign-alt-art-185` · checked 2026-12-06 · -
 
-- **PSA 10**: 6 sales, newest 2026-09-19 at $100
+- **PSA 10**: 7 sales, newest 2026-11-09 at $89
 
 ## 2021 Pokémon Chilling Reign Zeraora V #166/198 Alternate Art
 `zeraora-v-chilling-reign-alt-art-166` · checked 2026-12-06 · -
