@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2592 cards, 32583 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2599 cards, 32591 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21003,6 +21003,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `tatsugiri-ar-japanese-mask-of-change-112` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-24 at $50
+
+## 2024 Pokémon Japanese Night Wanderer Cresselia #71 AR
+`cresselia-ar-japanese-night-wanderer-71` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $81
+
+## 2024 Pokémon Japanese Night Wanderer Houndoom #66 AR
+`houndoom-ar-japanese-night-wanderer-66` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-25 at $73
+
+## 2024 Pokémon Japanese Night Wanderer Kingdra ex #12 Holo
+`kingdra-ex-holo-japanese-night-wanderer-12` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $93
+
+## 2024 Pokémon Japanese Night Wanderer Persian #75 AR
+`persian-ar-japanese-night-wanderer-75` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-24 at $70
+
+## 2024 Pokémon Japanese Stellar Miracle Lapras ex #117 Full Art
+`lapras-ex-fa-japanese-stellar-miracle-117` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $58
+
+## 2024 Pokémon Japanese Stellar Miracle Terapagos ex #133 UR Gold
+`terapagos-ex-ur-gold-japanese-stellar-miracle-133` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $55
+
+## 2024 Pokémon Japanese Stellar Miracle Zeraora #109 AR
+`zeraora-ar-japanese-stellar-miracle-109` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-24 at $70
 
 ## 2024 Pokémon Japanese Wild Force Cinccino #83 AR
 `cinccino-ar-japanese-wild-force-83` · checked 2026-12-07 · -
