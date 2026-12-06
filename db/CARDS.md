@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2428 cards, 30613 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2432 cards, 30860 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20354,6 +20354,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `perrin-twilight-masquerade-special-illustration-rare-220` · checked 2026-12-07 · -
 
 - **CGC 9**: 1 sale, newest 2026-12-04 at $100
+
+## 2025 Pokémon Prismatic Evolutions Espeon ex #155 Special Illustration Rare
+`espeon-ex-prismatic-evolutions-special-illustration-rare-155` · checked 2026-12-07 · -
+
+- **PSA 10**: 27 sales, newest 2026-07-22 at $1,200
+
+## 2025 Pokémon Prismatic Evolutions Leafeon ex #144 Special Illustration Rare
+`leafeon-ex-prismatic-evolutions-special-illustration-rare-144` · checked 2026-12-07 · -
+
+- **PSA 10**: 32 sales, newest 2026-05-01 at $895
+
+## 2025 Pokémon Prismatic Evolutions Sylveon ex #156 Special Illustration Rare
+`sylveon-ex-prismatic-evolutions-special-illustration-rare-156` · checked 2026-12-07 · -
+
+- **PSA 10**: 67 sales, newest 2026-11-05 at $1,000
+- **BGS 9.5**: 1 sale, newest 2026-02-22 at $650
+
+## 2025 Pokémon Prismatic Evolutions Umbreon ex #161 Special Illustration Rare
+`umbreon-ex-prismatic-evolutions-special-illustration-rare-161` · checked 2026-12-07 · -
+
+- **PSA 10**: 120 sales, newest 2026-12-05 at $3,800
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year)
