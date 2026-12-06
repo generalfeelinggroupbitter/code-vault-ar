@@ -682,7 +682,9 @@
    "set": "Prismatic Evolutions",
    "year": 2025,
    "note": "Eeveelutions",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-07",
+   "cards": 9
   },
   {
    "set": "Journey Together",
