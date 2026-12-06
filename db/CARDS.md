@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2398 cards, 30294 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2403 cards, 30333 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20186,10 +20186,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 38 sales, newest 2026-12-04 at $130
 
+## 2024 Pokémon Temporal Forces Iron Crown ex #206 Special Illustration Rare
+`iron-crown-ex-temporal-forces-special-illustration-rare-206` · checked 2026-12-07 · -
+
+- **PSA 10**: 34 sales, newest 2026-12-03 at $140
+- **PSA 9**: 1 sale, newest 2024-08-07 at $65
+
+## 2024 Pokémon Temporal Forces Lickitung #180 Illustration Rare
+`lickitung-temporal-forces-illustration-rare-180` · checked 2026-12-07 · -
+
+- **CGC 10 Pristine**: 1 sale, newest 2026-12-06 at $109
+
 ## 2024 Pokémon Temporal Forces Raging Bolt ex #208 Special Illustration Rare
 `raging-bolt-ex-temporal-forces-special-illustration-rare-208` · checked 2026-12-07 · -
 
 - **PSA 10**: 36 sales, newest 2026-05-18 at $295
+
+## 2024 Pokémon Temporal Forces Raging Bolt ex #218 Gold Rare
+`raging-bolt-ex-temporal-forces-gold-rare-218` · checked 2026-12-07 · -
+
+- **SGC 9.5**: 1 sale, newest 2026-12-04 at $50
+
+## 2024 Pokémon Temporal Forces Snom #168 Illustration Rare
+`snom-temporal-forces-illustration-rare-168` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $249
+
+## 2024 Pokémon Temporal Forces Torterra ex #185 Full Art
+`torterra-ex-temporal-forces-full-art-185` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-03 at $108
 
 ## 2024 Pokémon Temporal Forces Walking Wake ex #205 Special Illustration Rare
 `walking-wake-ex-temporal-forces-special-illustration-rare-205` · checked 2026-12-07 · -

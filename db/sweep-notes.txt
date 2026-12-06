@@ -460,3 +460,7 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   Saved: roaring-moon-ex-paradox-rift-special-illustration-rare-251 (27 eBay sales PSA 10/9, eBay per-card query 'paradox rift roaring moon ex psa 10', filter /251/), iron-valiant-ex-...-249 (34 eBay PSA 10), morpeko-...-206 (Heritage PSA 10 $119 2025-05-28), aipom-...-211 (Fanatics PSA 10 $290 2026-12-04, only sale seen, noted), vanillish-...-190 (Fanatics PSA 10 $110 2026-12-04).
   SKIPPED: eBay PSA 9/8/CGC, offset 50+, per-card Alt/Goldin/Fanatics; Alt set page gives no prices in page text (only image alt titles); Goldin set page has no dates (Iron Jugulis 216 PSA 10 $59 not saved); Gholdengo ex / Garchomp ex per-card eBay not run. High-price (>2x) sales kept with note: 1 (Aipom, no comparison).
   NEXT SET: Temporal Forces (2024), NOT started.
+
+  108th shift cont.: TEMPORAL FORCES (2024) marked DONE (8 cards). Saved: walking-wake-ex-205 (40 eBay), raging-bolt-ex-208 SIR (36), gouging-fire-ex-204 (38), iron-crown-ex-206 (35 incl Heritage PSA 10 $124 2025-05-28), plus Fanatics singles: lickitung 180 CGC 10 Pristine $109, torterra-ex 185 CGC 10 $108, snom 168 PSA 10 $249 (only sale, noted), raging-bolt gold 218 SGC 9.5 $50. Goldin set page has no dates (Raging Bolt 208 PSA 10 $220, Gengar ex 193 PSA 10 $74 seen, not saved).
+  SKIPPED: eBay PSA 9/8/CGC, offsets 50+, per-card Alt/Goldin/Fanatics; Iron Leaves 203, Iron Boulder 207, Eri 210, Bianca's Devotion 209, Morty's Conviction 211 per-card eBay not run. High-price (>2x) kept: 1 (Snom). Alt not run for this set.
+  NEXT: run `sets-next 1`.

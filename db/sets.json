@@ -642,7 +642,9 @@
    "set": "Temporal Forces",
    "year": 2024,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-07",
+   "cards": 8
   },
   {
    "set": "Twilight Masquerade",
