@@ -309,3 +309,4 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   High-price (>2x) sales kept with note this shift: 0 new.
   SKIPPED for Evolving Skies (done rule): eBay PSA 8/CGC for other cards, offset 50+, Glaceon V 175 / Leafeon V 167 / Noivern V 196 not created, Goldin/Fanatics per card.
   NEXT: sets-next 1.
+  81st shift correction: sets-done takes ONLY the set field from sets.json (e.g. "Evolving Skies"), not the full sets-next line. Evolving Skies is now marked done. NEXT: Fusion Strike (2021) Gengar VMAX, Espeon VMAX alts.
