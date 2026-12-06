@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2439 cards, 31334 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2440 cards, 31411 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19501,7 +19501,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2020 Pokémon Japanese Shiny Star V Charizard VMAX #308/190 SSR
 `charizard-vmax-japanese-shiny-star-v-ssr-308` · checked 2026-12-07 · -
 
-- **PSA 10**: 11 sales, newest 2026-02-04 at $200
+- **PSA 10**: 12 sales, newest 2026-02-04 at $200
+- **PSA 9**: 37 sales, newest 2026-11-15 at $78
+
+## 2020 Pokémon Japanese Shiny Star V Gengar #071/190 Holo
+`gengar-japanese-shiny-star-v-holo-071` · checked 2026-12-07 · -
+
+- **PSA 10**: 39 sales, newest 2026-12-06 at $93
 
 ## 2020 Pokémon Japanese Shiny Star V Marnie #198/190 Full Art
 `marnie-japanese-shiny-star-v-full-art-198` · checked 2026-12-07 · -
