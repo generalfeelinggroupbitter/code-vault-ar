@@ -82,3 +82,11 @@ Every slab's holo is settled in this order, before it is shown:
 
 `foil` = `{"pattern": key, "area": "art|reverse|whole|none", "source": "URL", "why": "one sentence"}`. Keys: classic, cosmos, cracked_ice, rainbow_sheen, galaxy, reverse_sheen, fireworks, crosshatch, etched, rainbow_rare, gold, swirl, sparkle, disco, spectratech, confetti, tinsel, sheen, water_web, line, mirage. `area` is where the foil sits: the art box (a normal holo), the body but not the art (reverse), edge to edge (full art, etched, rainbow, gold), or none.
 The **Holo finder** fills `foil` for every card from the internet (Bulbapedia set and card pages, PSA card facts, PriceCharting, TCGplayer, collector guides), never by guessing. The Miner and Scan checker leave `foil` as it is.
+
+
+## TEST PRINTS AND OBSCURE CARDS (owner, 6 Dec 2026)
+Two sets at the end of db/sets.json, "Test prints and trial cards" and "Obscure and oddball cards", are for the comps that are hardest to find. Rules for these two sets only:
+- Keep EVERY real sale, at any price and any grade. The $50 rule and the English non-holo rule do not apply.
+- Set `"why": "test-print"` (or `"obscure"`) on each card file; dbtool then never skips it.
+- Search by words on the slab ("test print", "trial", "proof", "prototype", "sample", "error", "miscut", "staff", "trophy", "promo") on eBay, Alt, Goldin, Heritage and Fanatics, then save one card file per exact version.
+- Few sales is normal. Do not drop a sale for looking high; add a note instead (see the owner rule in the Miner prompt).

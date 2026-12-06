@@ -51,7 +51,7 @@ Card file schema (db/cards/<id>.json):
             are left out for now, like cards with no sale of $50 or more, unless the owner scanned one.
   flags     set by the sanity checks: problems for the Miner to review (e.g. "PSA 1 sells above PSA 5")
             a sale marked x:"outlier" (4x above or below its grade's usual price) is kept on file but never counts in the app
-  why       why it was added: "scan" | "vault" | "other-grades" | "trending" | "grail" | "auction"
+  why       why it was added: "scan" | "vault" | "test-print" | "obscure" | "other-grades" | "trending" | "grail" | "auction"
 """
 import json, os, re, sys, datetime, glob
 
@@ -350,10 +350,10 @@ def main(a):
                 path = os.path.join(CARDS, n["id"] + ".json")
                 out = merge(load(path), n, replace)
                 top = max([float(x.get("usd", 0)) for x in out.get("sales", []) if "·" not in str(x.get("g", ""))] or [0])
-                if top < MIN_USD and out.get("why") not in ("scan", "vault") and not os.path.exists(path):
+                if top < MIN_USD and out.get("why") not in ("scan", "vault", "test-print", "obscure") and not os.path.exists(path):
                     print(f"SKIPPED {n['id']}: common card, no sale of ${MIN_USD} or more (top ${top:,.0f})")
                     continue
-                if out.get("nonHolo") and out.get("lang", "en") == "en" and out.get("why") not in ("scan", "vault") and not os.path.exists(path):
+                if out.get("nonHolo") and out.get("lang", "en") == "en" and out.get("why") not in ("scan", "vault", "test-print", "obscure") and not os.path.exists(path):
                     print(f"SKIPPED {n['id']}: English non-holo cards are left out for now")
                     continue
                 for f_ in sanity(out):
