@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2504 cards, 32386 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2522 cards, 32408 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20285,6 +20285,100 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-12-02 at $24
 - **CGC 8**: 2 sales, newest 2026-10-12 at $20
 - **CGC Pristine 10**: 8 sales, newest 2026-11-10 at $61
+
+## 2022 Pokémon Japanese VSTAR Universe Charizard V #013 Holo
+`charizard-v-japanese-vstar-universe-holo-013` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-03 at $50
+
+## 2022 Pokémon Japanese VSTAR Universe Charizard V #211/172 SAR
+`charizard-v-sar-japanese-vstar-universe-211` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $103
+- **CGC 10**: 1 sale, newest 2026-12-04 at $52
+
+## 2022 Pokémon Japanese VSTAR Universe Charizard VSTAR #014 Holo
+`charizard-vstar-japanese-vstar-universe-holo-014` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $60
+
+## 2022 Pokémon Japanese VSTAR Universe Darkrai VSTAR #228/172 SAR
+`darkrai-vstar-sar-japanese-vstar-universe-228` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $100
+- **PSA 9**: 1 sale, newest 2026-12-03 at $60
+
+## 2022 Pokémon Japanese VSTAR Universe Deoxys VMAX #222/172 SAR
+`deoxys-vmax-sar-japanese-vstar-universe-222` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $92
+
+## 2022 Pokémon Japanese VSTAR Universe Deoxys VSTAR #223/172 SAR
+`deoxys-vstar-sar-japanese-vstar-universe-223` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $76
+
+## 2022 Pokémon Japanese VSTAR Universe Entei V #213/172 SAR
+`entei-v-sar-japanese-vstar-universe-213` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $80
+
+## 2022 Pokémon Japanese VSTAR Universe Gengar #048 Holo
+`gengar-japanese-vstar-universe-holo-048` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $63
+
+## 2022 Pokémon Japanese VSTAR Universe Giratina VSTAR #261/172 SAR
+`giratina-vstar-sar-japanese-vstar-universe-261` · checked 2026-12-07 · -
+
+- **BGS 10**: 1 sale, newest 2026-12-03 at $297
+
+## 2022 Pokémon Japanese VSTAR Universe Glaceon VSTAR #217/172 SAR
+`glaceon-vstar-sar-japanese-vstar-universe-217` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $58
+
+## 2022 Pokémon Japanese VSTAR Universe Hisuian Zoroark VSTAR #234/172 SAR
+`hisuian-zoroark-vstar-sar-japanese-vstar-universe-234` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $83
+
+## 2022 Pokémon Japanese VSTAR Universe Leafeon VSTAR #210/172 SAR
+`leafeon-vstar-sar-japanese-vstar-universe-210` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-05 at $60
+
+## 2022 Pokémon Japanese VSTAR Universe Lucario VSTAR #226/172 SAR
+`lucario-vstar-sar-japanese-vstar-universe-226` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $71
+
+## 2022 Pokémon Japanese VSTAR Universe Mew #183/172 AR
+`mew-ar-japanese-vstar-universe-183` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $110
+- **CGC 10**: 1 sale, newest 2026-12-03 at $103
+
+## 2022 Pokémon Japanese VSTAR Universe Radiant Charizard #015 Holo
+`radiant-charizard-japanese-vstar-universe-holo-015` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $60
+
+## 2022 Pokémon Japanese VSTAR Universe Raikou V #218/172 SAR
+`raikou-v-japanese-vstar-universe-218` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $70
+
+## 2022 Pokémon Japanese VSTAR Universe Rayquaza V #107 Holo
+`rayquaza-v-japanese-vstar-universe-holo-107` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-04 at $55
+
+## 2022 Pokémon Japanese VSTAR Universe Suicune V #215/172 SAR
+`suicune-v-sar-japanese-vstar-universe-215` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $125
+- **CGC 10**: 1 sale, newest 2026-12-03 at $50
 
 ## 2022 Pokémon Lost Origin Giratina V #186/196 Alternate Art
 `giratina-v-lost-origin-alt-art-186` · checked 2026-12-06 · eBay (3-year), Alt, Heritage, Fanatics Collect, Goldin

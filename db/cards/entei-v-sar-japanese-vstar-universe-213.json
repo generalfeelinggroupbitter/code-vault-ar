@@ -1,0 +1,29 @@
+{
+ "id": "entei-v-sar-japanese-vstar-universe-213",
+ "name": "2022 Pokémon Japanese VSTAR Universe Entei V #213/172 SAR",
+ "game": "pokemon",
+ "match": [
+  "ENTEI V",
+  "JAPANESE",
+  "VSTAR UNIVERSE",
+  "213"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 80.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

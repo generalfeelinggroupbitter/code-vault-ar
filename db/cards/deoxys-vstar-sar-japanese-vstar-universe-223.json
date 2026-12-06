@@ -1,0 +1,29 @@
+{
+ "id": "deoxys-vstar-sar-japanese-vstar-universe-223",
+ "name": "2022 Pokémon Japanese VSTAR Universe Deoxys VSTAR #223/172 SAR",
+ "game": "pokemon",
+ "match": [
+  "DEOXYS VSTAR",
+  "JAPANESE",
+  "VSTAR UNIVERSE",
+  "223"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "CGC Pristine 10",
+   "usd": 76.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
