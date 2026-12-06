@@ -1,0 +1,31 @@
+{
+ "id": "lugia-v-japanese-paradigm-trigger-holo-079",
+ "name": "2022 Pokémon Japanese Paradigm Trigger Lugia V #079/098 Holo",
+ "game": "pokemon",
+ "match": [
+  "LUGIA V",
+  "JAPANESE",
+  "PARADIGM TRIGGER",
+  "079"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 84.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Goldin"
+ ],
+ "sources": [],
+ "note": "Fanatics set page; Goldin only 2023 sales under $50.",
+ "asOf": "2026-12-07"
+}

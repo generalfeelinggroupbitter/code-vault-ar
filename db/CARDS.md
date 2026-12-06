@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2502 cards, 32357 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2504 cards, 32386 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20197,6 +20197,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `rotom-v-japanese-lost-abyss-full-art-104` · checked 2026-12-07 · -
 
 - **CGC 10**: 1 sale, newest 2026-12-03 at $50
+
+## 2022 Pokémon Japanese Paradigm Trigger Lugia V #079/098 Holo
+`lugia-v-japanese-paradigm-trigger-holo-079` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $84
+
+## 2022 Pokémon Japanese Paradigm Trigger Lugia V #110/098 Alternate Art
+`lugia-v-alt-art-japanese-paradigm-trigger-110` · checked 2026-12-07 · -
+
+- **PSA 10**: 22 sales, newest 2026-11-30 at $900
+- **PSA 9**: 1 sale, newest 2025-06-25 at $350
+- **PSA 8**: 1 sale, newest 2026-11-29 at $305
+- **CGC 10**: 1 sale, newest 2026-11-22 at $468
+- **BGS 10**: 2 sales, newest 2026-11-30 at $940
+- **CGC Gem Mint 10**: 1 sale, newest 2026-12-01 at $550
 
 ## 2022 Pokémon Japanese Star Birth Arceus V #112/100 Alt Art
 `arceus-v-japanese-star-birth-alt-art-112` · checked 2026-12-07 · -
