@@ -20061,8 +20061,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2024 Pokémon Paldean Fates Mew ex #232 Special Illustration Rare
 `mew-ex-paldean-fates-special-illustration-rare-232` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 118 sales, newest 2026-11-26 at $2,100
-- **PSA 9**: 1 sale, newest 2026-02-22 at $575
+- **PSA 10**: 59 sales, newest 2026-11-26 at $2,100
+- **PSA 9**: 60 sales, newest 2026-11-28 at $650
 - **BGS 9.5**: 1 sale, newest 2026-07-10 at $1,406
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
