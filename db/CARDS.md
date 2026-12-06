@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2308 cards, 27790 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2308 cards, 27877 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19312,8 +19312,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Evolving Skies Dragonite V #192/203 Alternate Art
 `dragonite-v-evolving-skies-alt-art-192` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive)
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $944
-- **PSA 9**: 1 sale, newest 2026-10-21 at $412
+- **PSA 10**: 39 sales, newest 2026-09-30 at $944
+- **PSA 9**: 6 sales, newest 2026-10-21 at $412
 - **CGC 9**: 1 sale, newest 2026-12-04 at $350
 
 ## 2021 Pokémon Evolving Skies Espeon V #180/203 Alternate Art
@@ -19342,7 +19342,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Evolving Skies Rayquaza V #194/203 Alternate Art
 `rayquaza-v-evolving-skies-alt-art-194` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive)
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $900
+- **PSA 10**: 46 sales, newest 2026-11-30 at $900
 - **PSA 9**: 1 sale, newest 2026-12-03 at $370
 - **BGS 9.5**: 1 sale, newest 2026-12-02 at $650
 
