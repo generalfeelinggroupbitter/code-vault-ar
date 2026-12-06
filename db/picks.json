@@ -2,8 +2,8 @@
  "v": 2,
  "updated": "2026-12-06",
  "issue": 1,
- "scanned": 2375,
- "thin": 2142,
+ "scanned": 2376,
+ "thin": 2143,
  "unchecked": 83,
  "unscarce": 0,
  "quiet": 0,
@@ -18,10 +18,10 @@
    "n": 255
   },
   "modern": {
-   "ten_nine": 2.8,
-   "ten_eight": 4.0,
-   "nine_eight": 1.4,
-   "n": 8
+   "ten_nine": 2.7,
+   "ten_eight": 4.2,
+   "nine_eight": 1.5,
+   "n": 9
   }
  },
  "note": "Every card in the Code Vault database was scanned, and picks come only from our own sold prices. Data, not financial advice.",
@@ -59,7 +59,11 @@
        "note": "0.5 PSA 10 sales per week"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://generalfeelinggroupbitter.github.io/code-vault-ar/db/slab-photos/slowking-japanese-wind-from-the-sea-1st-edition-holo-53.jpg",
+      "title": "2002 Pokemon Japanese Wind from the Sea 1st Edition Slowking #053 PSA 10",
+      "source": "Owner's own slab photo; label serial number hidden"
+     },
      "why": [
       "The latest PSA 10 sales (about $3,100) are 13% under its 6-month average over the past 6 months ($3,563).",
       "A PSA 10 costs about 2.8 times a PSA 9 ($1,112) here. The typical gap in our database is about 6.0 times, so the step up to a 10 is smaller than usual for vintage cards.",
@@ -77,13 +81,13 @@
       "gap": [
        "Our database shows a PSA 10 selling for $3,100, a PSA 9 for $1,112.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 2.8 times its PSA 9.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era.",
        "Caution: the PSA 9 price rests on fewer than 3 sales in the past year, so the gap is a rough guide."
       ],
       "traits": [
        "The Pokémon: Slowking cards made up 0.6% of all sales we logged in the past twelve months (142 sales across 13 cards in our database). That ranks 33rd of 701 names by sales volume.",
-       "The era: cards from 2002 account for 12.1% of our twelve-month sales, with a typical PSA 10 around $4,529.",
+       "The era: cards from 2002 account for 12.0% of our twelve-month sales, with a typical PSA 10 around $4,529.",
        "The type: among 417 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 69% of them."
       ],
       "series": [
@@ -274,12 +278,12 @@
       "gap": [
        "Our database shows a PSA 10 selling for $3,492, a PSA 9 for $1,200.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 2.9 times its PSA 9.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
        "The Pokémon: Espeon cards made up 0.9% of all sales we logged in the past twelve months (202 sales across 12 cards in our database). That ranks 19th of 701 names by sales volume.",
-       "The era: cards from 2001 account for 9.7% of our twelve-month sales, with a typical PSA 10 around $1,981.",
+       "The era: cards from 2001 account for 9.6% of our twelve-month sales, with a typical PSA 10 around $1,981.",
        "The type: among 417 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 72% of them."
       ],
       "series": [
@@ -460,7 +464,7 @@
       "gap": [
        "Our database shows a PSA 10 selling for $3,125, a PSA 9 for $1,142.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 2.7 times its PSA 9.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
@@ -635,7 +639,7 @@
       "gap": [
        "Our database shows a PSA 10 selling for $5,760, a PSA 9 for $2,425 and a PSA 8 for $1,289.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 2.4 times its PSA 9 and 4.5 times its PSA 8.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
@@ -838,7 +842,7 @@
       "gap": [
        "Our database shows a PSA 10 selling for $6,600, a PSA 9 for $1,650 and a PSA 8 for $1,050.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 4.0 times its PSA 9 and 6.3 times its PSA 8.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
@@ -1056,13 +1060,13 @@
       "gap": [
        "Our database shows a PSA 10 selling for $6,999, a PSA 9 for $2,763.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 2.5 times its PSA 9.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era.",
        "Caution: the PSA 9 price rests on fewer than 3 sales in the past year, so the gap is a rough guide."
       ],
       "traits": [
        "The Pokémon: Kabutops cards made up 0.7% of all sales we logged in the past twelve months (151 sales across 19 cards in our database). That ranks 28th of 701 names by sales volume.",
-       "The era: cards from 2002 account for 12.1% of our twelve-month sales, with a typical PSA 10 around $4,529.",
+       "The era: cards from 2002 account for 12.0% of our twelve-month sales, with a typical PSA 10 around $4,529.",
        "The type: among 417 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 83% of them."
       ],
       "series": [
@@ -1237,12 +1241,12 @@
       "gap": [
        "Our database shows a PSA 10 selling for $48,461, a PSA 9 for $19,800 and a PSA 8 for $12,425.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 2.4 times its PSA 9 and 3.9 times its PSA 8.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
        "The Pokémon: Lugia cards made up 1.2% of all sales we logged in the past twelve months (276 sales across 12 cards in our database). That ranks 10th of 701 names by sales volume.",
-       "The era: cards from 2002 account for 12.1% of our twelve-month sales, with a typical PSA 10 around $4,529.",
+       "The era: cards from 2002 account for 12.0% of our twelve-month sales, with a typical PSA 10 around $4,529.",
        "The type: among 417 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 95% of them."
       ],
       "series": [
@@ -1435,13 +1439,13 @@
       "gap": [
        "Our database shows a PSA 10 selling for $18,000, a PSA 9 for $8,250 and a PSA 8 for $3,759.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 2.2 times its PSA 9 and 4.8 times its PSA 8.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era.",
        "Caution: the PSA 8 price rests on fewer than 3 sales in the past year, so the gap is a rough guide."
       ],
       "traits": [
-       "The Pokémon: Charizard cards made up 5.1% of all sales we logged in the past twelve months (1117 sales across 37 cards in our database). That ranks 1st of 701 names by sales volume.",
-       "The era: cards from 2002 account for 12.1% of our twelve-month sales, with a typical PSA 10 around $4,529.",
+       "The Pokémon: Charizard cards made up 5.1% of all sales we logged in the past twelve months (1142 sales across 37 cards in our database). That ranks 1st of 701 names by sales volume.",
+       "The era: cards from 2002 account for 12.0% of our twelve-month sales, with a typical PSA 10 around $4,529.",
        "The type: among 417 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 91% of them."
       ],
       "series": [
@@ -1622,13 +1626,13 @@
       "gap": [
        "Our database shows a PSA 10 selling for $17,434, a PSA 9 for $4,648 and a PSA 8 for $3,300.",
        "Among vintage cards in our database (255 with enough sales in every grade), a PSA 10 usually costs about 6.0 times a PSA 9 and about 11.1 times a PSA 8. This card's PSA 10 costs 3.8 times its PSA 9 and 5.3 times its PSA 8.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.8x and 1.4x (small sample: 8 cards).",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.0x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.5x (small sample: 9 cards).",
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era.",
        "Caution: the PSA 8 price rests on fewer than 3 sales in the past year, so the gap is a rough guide."
       ],
       "traits": [
        "The Pokémon: Ho-Oh cards made up 0.6% of all sales we logged in the past twelve months (137 sales across 14 cards in our database). That ranks 38th of 701 names by sales volume.",
-       "The era: cards from 2002 account for 12.1% of our twelve-month sales, with a typical PSA 10 around $4,529.",
+       "The era: cards from 2002 account for 12.0% of our twelve-month sales, with a typical PSA 10 around $4,529.",
        "The type: among 417 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 91% of them."
       ],
       "series": [
