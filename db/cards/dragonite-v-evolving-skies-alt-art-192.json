@@ -1,0 +1,50 @@
+{
+ "id": "dragonite-v-evolving-skies-alt-art-192",
+ "name": "2021 Pokémon Evolving Skies Dragonite V #192/203 Alternate Art",
+ "game": "pokemon",
+ "match": [
+  "EVOLVING SKIES",
+  "#192"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "CGC 9",
+   "usd": 350,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 9",
+   "usd": 412.5,
+   "v": "Heritage (auction, lot 58172)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 943.75,
+   "v": "Heritage (auction, lot 60143)"
+  }
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [
+  "Alt (90 days)",
+  "Fanatics Collect",
+  "Goldin",
+  "Heritage (archive)"
+ ],
+ "asOf": "2026-12-06"
+}

@@ -126,6 +126,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 3999.0,
+   "v": "Fanatics Collect"
+  },
+  {
    "d": "2026-11-22",
    "g": "PSA 10",
    "usd": 3300,
@@ -270,10 +276,22 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-08-10",
+   "g": "BGS 10 Black Label",
+   "usd": 27450.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2026-08-07",
    "g": "PSA 9",
    "usd": 2250.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-04",
+   "g": "BGS 10 Black Label",
+   "usd": 25620.0,
+   "v": "Goldin (auction)"
   },
   {
    "d": "2026-07-31",
@@ -558,6 +576,18 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2023-11-10",
+   "g": "BGS Pristine 10",
+   "usd": 946.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-09-07",
+   "g": "BGS Pristine 10",
+   "usd": 1021.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2023-04-27",
    "g": "CGC Pristine 10",
    "usd": 1000.0,
@@ -567,13 +597,19 @@
  "noSales": [],
  "note": "Alternate art secret rare (#215); PSA prints it as FA/UMBREON VMAX. The regular Umbreon VMAX #95 is a different card.",
  "sources": [
-  "eBay (3-year)",
-  "Heritage"
+  "Fanatics Collect",
+  "Goldin",
+  "Heritage",
+  "Heritage (archive)",
+  "eBay (3-year)"
  ],
  "asOf": "2026-12-04",
  "why": "grail",
  "lang": "en",
  "searched": [
+  "Fanatics",
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "story": [

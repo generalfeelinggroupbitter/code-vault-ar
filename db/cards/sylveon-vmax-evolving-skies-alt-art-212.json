@@ -32,10 +32,22 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 525.0,
+   "v": "Heritage (auction, lot 58176)"
+  },
+  {
    "d": "2026-10-11",
    "g": "PSA 9",
    "usd": 307.9,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 10",
+   "usd": 718.75,
+   "v": "Heritage (auction, lot 56123)"
   },
   {
    "d": "2026-08-07",
@@ -272,6 +284,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-05-28",
+   "g": "PSA 10",
+   "usd": 475.0,
+   "v": "Heritage (auction, lot 59069)"
+  },
+  {
    "d": "2025-04-16",
    "g": "PSA 9",
    "usd": 349.0,
@@ -383,9 +401,15 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
+  "Fanatics",
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "sources": [
+  "Fanatics Collect",
+  "Goldin",
+  "Heritage (archive)",
   "eBay (3-year)"
  ],
  "asOf": "2026-12-06",
