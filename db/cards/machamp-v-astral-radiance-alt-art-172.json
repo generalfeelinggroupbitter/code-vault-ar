@@ -1,0 +1,257 @@
+{
+ "id": "machamp-v-astral-radiance-alt-art-172",
+ "name": "2022 Pokémon Astral Radiance Machamp V #172/189 Alternate Art",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MACHAMP V",
+  "ASTRAL RADIANCE",
+  "#172"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE",
+  "TEST PRINT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 430,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 10",
+   "usd": 416,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-16",
+   "g": "PSA 10",
+   "usd": 345,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 10",
+   "usd": 330.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 9",
+   "usd": 159.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-30",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-06",
+   "g": "PSA 9",
+   "usd": 165,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-06",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-28",
+   "g": "PSA 10",
+   "usd": 381.75,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-28",
+   "g": "PSA 9",
+   "usd": 105,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-17",
+   "g": "PSA 9",
+   "usd": 149,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-09",
+   "g": "PSA 10",
+   "usd": 305,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-23",
+   "g": "PSA 9",
+   "usd": 129,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-11",
+   "g": "PSA 9",
+   "usd": 112.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-16",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-11",
+   "g": "PSA 9",
+   "usd": 164,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-19",
+   "g": "PSA 9",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-08",
+   "g": "PSA 9",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-11-23",
+   "g": "PSA 10",
+   "usd": 249.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-26",
+   "g": "PSA 10",
+   "usd": 247.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-10-25",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-18",
+   "g": "PSA 10",
+   "usd": 234.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-12",
+   "g": "PSA 9",
+   "usd": 112,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-10",
+   "g": "PSA 9",
+   "usd": 108.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-13",
+   "g": "PSA 10",
+   "usd": 243,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-06-10",
+   "g": "PSA 10",
+   "usd": 273,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-06-07",
+   "g": "PSA 10",
+   "usd": 260,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-04",
+   "g": "PSA 9",
+   "usd": 120,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-31",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-06",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-03",
+   "g": "PSA 10",
+   "usd": 263,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-04",
+   "g": "PSA 10",
+   "usd": 199.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-23",
+   "g": "PSA 10",
+   "usd": 157.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-02-24",
+   "g": "PSA 10",
+   "usd": 169.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-12",
+   "g": "PSA 10",
+   "usd": 142.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-12-14",
+   "g": "PSA 9",
+   "usd": 81,
+   "v": "eBay (auction)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)"
+ ],
+ "asOf": "2026-12-06",
+ "note": "No sale above 2x the next-lower sale of its grade in this pass."
+}

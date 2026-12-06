@@ -1,0 +1,155 @@
+{
+ "id": "beedrill-v-astral-radiance-alt-art-161",
+ "name": "2022 Pokémon Astral Radiance Beedrill V #161/189 Alternate Art",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "BEEDRILL V",
+  "ASTRAL RADIANCE",
+  "#161"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE",
+  "TEST PRINT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 157.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 10",
+   "usd": 182.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 158,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-13",
+   "g": "PSA 9",
+   "usd": 58.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-26",
+   "g": "PSA 9",
+   "usd": 51,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-15",
+   "g": "PSA 10",
+   "usd": 125.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-03",
+   "g": "PSA 10",
+   "usd": 102,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-13",
+   "g": "PSA 10",
+   "usd": 110.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-02",
+   "g": "PSA 10",
+   "usd": 108.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-21",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-24",
+   "g": "PSA 10",
+   "usd": 129.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-01",
+   "g": "PSA 10",
+   "usd": 127.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-30",
+   "g": "PSA 10",
+   "usd": 126.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-29",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-13",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-25",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-13",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-31",
+   "g": "PSA 10",
+   "usd": 57.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-09",
+   "g": "PSA 10",
+   "usd": 59.99,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [
+  "eBay (3-year, PSA 10 offsets 0-100, PSA 9 offsets 0-50)"
+ ],
+ "asOf": "2026-12-06",
+ "note": "No sale above 2x the next-lower sale of its grade in this pass."
+}
