@@ -464,3 +464,8 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   108th shift cont.: TEMPORAL FORCES (2024) marked DONE (8 cards). Saved: walking-wake-ex-205 (40 eBay), raging-bolt-ex-208 SIR (36), gouging-fire-ex-204 (38), iron-crown-ex-206 (35 incl Heritage PSA 10 $124 2025-05-28), plus Fanatics singles: lickitung 180 CGC 10 Pristine $109, torterra-ex 185 CGC 10 $108, snom 168 PSA 10 $249 (only sale, noted), raging-bolt gold 218 SGC 9.5 $50. Goldin set page has no dates (Raging Bolt 208 PSA 10 $220, Gengar ex 193 PSA 10 $74 seen, not saved).
   SKIPPED: eBay PSA 9/8/CGC, offsets 50+, per-card Alt/Goldin/Fanatics; Iron Leaves 203, Iron Boulder 207, Eri 210, Bianca's Devotion 209, Morty's Conviction 211 per-card eBay not run. High-price (>2x) kept: 1 (Snom). Alt not run for this set.
   NEXT: run `sets-next 1`.
+
+  108th shift end (SGT clock ~00:52, sandbox clock slow): TWILIGHT MASQUERADE (2024) marked DONE (6 cards). Saved: greninja-ex-214 SIR (101 eBay PSA 10, offsets 0/50/100), carmine-217 SIR (21 eBay), Fanatics singles chansey 187 (PSA 10 $298/$255, CGC 10 Pristine $162), eevee 188 (PSA 10 $265, CGC 9 $75), hisuian-growlithe 181 CGC 10 $50, perrin 220 CGC 9 $100. Heritage: only a master set lot. Goldin set page has no dates: Greninja 214 SGC 10 $519 and PSA 9 $288 seen, NOT saved (need a dated source).
+  SKIPPED: eBay PSA 9/8/CGC, Ogerpon ex 211/212/213/215, Sinistcha 210, Kieran 218, Perrin 220 per-card eBay; per-card Alt/Fanatics/Goldin; Alt set not run. High-price (>2x) kept: 0.
+  Tip: eBay per-card query 'set name <name> ex <no> psa 10' then ex(/<no>/) gives clean single rows; page 2/3 (offset 50/100) hold the newest sales for hot cards.
+  NEXT: run `sets-next 1` (Stellar Crown or next).

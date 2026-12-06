@@ -1,0 +1,41 @@
+{
+ "id": "chansey-twilight-masquerade-illustration-rare-187",
+ "name": "2024 Pokémon Twilight Masquerade Chansey #187 Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "CHANSEY",
+  "TWILIGHT MASQUERADE",
+  "187"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "CGC 10 Pristine",
+   "usd": 162.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 298.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 255.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

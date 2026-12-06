@@ -1,0 +1,35 @@
+{
+ "id": "eevee-twilight-masquerade-illustration-rare-188",
+ "name": "2024 Pokémon Twilight Masquerade Eevee #188 Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "TWILIGHT MASQUERADE",
+  "188"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC 9",
+   "usd": 75.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 265.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
