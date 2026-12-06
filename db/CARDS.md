@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2380 cards, 29866 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2385 cards, 29881 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20002,24 +20002,54 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-05-17 at $54
 - **CGC Pristine 10**: 2 sales, newest 2025-04-02 at $189
 
-## 2023 Pokémon Obsidian Flames Charizard ex #125 Holo Double Rare
-`charizard-ex-obsidian-flames-double-rare-125` · checked 2026-12-06 · eBay (3-year)
+## 2023 Pokémon Obsidian Flames Absol ex #214 Full Art Ultra Rare
+`absol-ex-obsidian-flames-full-art-ultra-rare-214` · checked 2026-12-06 · Fanatics
 
-- **PSA 10**: 15 sales, newest 2026-11-30 at $120
+- **CGC 10 Pristine**: 1 sale, newest 2026-12-03 at $105
+
+## 2023 Pokémon Obsidian Flames Charizard ex #125 Holo Double Rare
+`charizard-ex-obsidian-flames-double-rare-125` · checked 2026-12-06 · Fanatics, eBay (3-year)
+
+- **PSA 10**: 16 sales, newest 2026-12-05 at $85
+
+## 2023 Pokémon Obsidian Flames Charizard ex #215 Full Art Ultra Rare
+`charizard-ex-obsidian-flames-full-art-ultra-rare-215` · checked 2026-12-06 · Fanatics, eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2024-03-03 at $78
+- **PSA 9**: 1 sale, newest 2026-11-26 at $50
+- **CGC 10**: 1 sale, newest 2026-12-05 at $65
 
 ## 2023 Pokémon Obsidian Flames Charizard ex #223 Special Illustration Rare
-`charizard-ex-obsidian-flames-special-illustration-rare-223` · checked 2026-12-06 · eBay (3-year)
+`charizard-ex-obsidian-flames-special-illustration-rare-223` · checked 2026-12-06 · Fanatics, eBay (3-year)
 
-- **PSA 10**: 99 sales, newest 2026-11-24 at $625
-- **PSA 9**: 2 sales, newest 2024-10-18 at $65
+- **PSA 10**: 100 sales, newest 2026-11-29 at $528
+- **PSA 9**: 4 sales, newest 2026-11-26 at $100
 - **PSA 8**: 1 sale, newest 2024-06-26 at $55
+- **CGC 10**: 1 sale, newest 2026-12-04 at $204
+- **CGC 9**: 1 sale, newest 2026-12-04 at $87
 
 ## 2023 Pokémon Obsidian Flames Charizard ex #228 Gold Hyper Rare
-`charizard-ex-obsidian-flames-gold-hyper-rare-228` · checked 2026-12-06 · eBay (3-year)
+`charizard-ex-obsidian-flames-gold-hyper-rare-228` · checked 2026-12-06 · Fanatics, eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-08-30 at $295
+- **PSA 10**: 6 sales, newest 2026-11-26 at $240
 - **PSA 9**: 2 sales, newest 2026-10-07 at $100
 - **PSA 8**: 1 sale, newest 2026-11-14 at $95
+
+## 2023 Pokémon Obsidian Flames Cleffa #202 Illustration Rare
+`cleffa-obsidian-flames-illustration-rare-202` · checked 2026-12-06 · Fanatics
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $422
+
+## 2023 Pokémon Obsidian Flames Lechonk #209 Illustration Rare
+`lechonk-obsidian-flames-illustration-rare-209` · checked 2026-12-06 · Fanatics
+
+- **CGC 10**: 1 sale, newest 2026-11-27 at $85
+
+## 2023 Pokémon Obsidian Flames Ninetales #199 Illustration Rare
+`ninetales-obsidian-flames-illustration-rare-199` · checked 2026-12-06 · Fanatics
+
+- **PSA 9**: 1 sale, newest 2026-12-01 at $60
+- **CGC 9.5**: 1 sale, newest 2026-12-04 at $50
 
 ## 2023 Pokémon Obsidian Flames Tyranitar ex #211 Full Art Ultra Rare
 `tyranitar-ex-obsidian-flames-ultra-rare-211` · checked 2026-12-06 · eBay (3-year)

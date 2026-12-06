@@ -11,16 +11,24 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "sources": [
+  "Fanatics",
   "eBay (3-year)"
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",
  "certs": {},
- "note": "eBay per-card search 'charizard ex 228 gold psa', offset 0 only, single-sale rows of $50 or more. PSA 10 $295 on 2026-08-30 is more than 2x the other PSA 10 sales (about $140-$150, 2024-2025), eBay research row, lot page not checked; kept. Not yet searched: more pages, CGC, Alt, Goldin, Fanatics, Heritage.",
+ "note": "eBay per-card search 'charizard ex 228 gold psa', offset 0 only, single-sale rows of $50 or more. PSA 10 $295 on 2026-08-30 is more than 2x the other PSA 10 sales (about $140-$150, 2024-2025), eBay research row, lot page not checked; kept. Not yet searched: more pages, CGC, Alt, Goldin, Fanatics, Heritage. Fanatics Collect set page (?title=obsidian flames, See more x4, back to 24 Nov 2026), rows of $50 or more added; Fanatics older rows not read.",
  "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 240.0,
+   "v": "Fanatics"
+  },
   {
    "d": "2026-11-14",
    "g": "PSA 8",

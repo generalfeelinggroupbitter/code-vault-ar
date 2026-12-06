@@ -11,16 +11,24 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "sources": [
+  "Fanatics",
   "eBay (3-year)"
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",
  "certs": {},
- "note": "eBay per-card PSA 10 search, offset 0 only, single-sale rows of $50 or more. Jumbo Europe Exclusive and #215 rows left out (other cards). No sale more than 2x its neighbours. Not yet searched: other grades, offset 50+, Alt, Goldin, Fanatics, Heritage.",
+ "note": "eBay per-card PSA 10 search, offset 0 only, single-sale rows of $50 or more. Jumbo Europe Exclusive and #215 rows left out (other cards). No sale more than 2x its neighbours. Not yet searched: other grades, offset 50+, Alt, Goldin, Fanatics, Heritage. Fanatics Collect set page (?title=obsidian flames, See more x4, back to 24 Nov 2026), rows of $50 or more added; Fanatics older rows not read.",
  "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 85.0,
+   "v": "Fanatics"
+  },
   {
    "d": "2026-11-30",
    "g": "PSA 10",
