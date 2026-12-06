@@ -1,3 +1,10 @@
+=== OWNER PRIORITY (7 Dec 2026, 02:30 SGT) - READ FIRST, OVERRIDES EVERY OTHER NOTE BELOW ===
+Go back to JAPANESE sets NOW, starting with the very next shift. Finish the older Japanese sets before any English modern set.
+1. Stop Prismatic Evolutions where it is (leave it NOT marked done; its progress notes below stay valid for later). Do not start Journey Together, Destined Rivals or SV Black Star Promos yet.
+2. Work the Japanese sets in the order `python3 db/tools/dbtool.py sets-next 40` lists them, oldest first: Shiny Star V (2020), Eevee Heroes (2021), VMAX Climax (2021), Fusion Arts, Blue Sky Stream, Skyscraping Perfect, Star Birth, Lost Abyss, Dark Phantasma, Incandescent Arcana, Paradigm Trigger, VSTAR Universe, then the 2023-2025 Japanese sets. Also sweep any older Japanese set (before 2020) that is still unfinished or only half searched.
+3. KEEP GOING RULE still applies: finish a set, mark it done, start the next Japanese set in the same shift.
+4. Only after every Japanese set is done, return to Prismatic Evolutions and the other English modern sets. Delete this block then.
+================================================================================================
 Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
 - Japanese Neo 1 (Gold, Silver, to a New World): DONE, marked sets-done (17 cards). Fanatics/Heritage/Goldin/Alt/eBay all swept.
 - Japanese Neo 2 (Crossing the Ruins): IN PROGRESS, NOT marked done. Card ids are <name>-japanese-neo-discovery-holo-<no>.
