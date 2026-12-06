@@ -1,0 +1,51 @@
+{
+ "id": "pikachu-ex-ur-japanese-super-electric-breaker-136",
+ "name": "2024 Pokémon Japanese Super Electric Breaker Pikachu ex #136 Gold Rare",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "JAPANESE",
+  "SUPER ELECTRIC BREAKER",
+  "136"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "CGC Pristine 10",
+   "usd": 142.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 153.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 115.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 10",
+   "usd": 134.1,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

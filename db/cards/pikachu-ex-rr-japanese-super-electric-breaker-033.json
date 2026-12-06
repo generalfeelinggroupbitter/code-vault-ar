@@ -1,0 +1,45 @@
+{
+ "id": "pikachu-ex-rr-japanese-super-electric-breaker-033",
+ "name": "2024 Pokémon Japanese Super Electric Breaker Pikachu ex #033 RR",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "JAPANESE",
+  "SUPER ELECTRIC BREAKER",
+  "033"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 68.27,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 62.64,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 10",
+   "usd": 64.62,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

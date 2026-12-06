@@ -1,0 +1,93 @@
+{
+ "id": "pikachu-ex-sar-japanese-super-electric-breaker-132",
+ "name": "2024 Pokémon Japanese Super Electric Breaker Pikachu ex #132 SAR",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "JAPANESE",
+  "SUPER ELECTRIC BREAKER",
+  "132"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "CGC 10",
+   "usd": 273.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 482.0,
+   "v": "Goldin"
+  },
+  {
+   "d": "2025-09-04",
+   "g": "PSA 10",
+   "usd": 384.56,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-03",
+   "g": "PSA 10",
+   "usd": 375.35,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-23",
+   "g": "PSA 10",
+   "usd": 379.81,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 349.68,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-19",
+   "g": "PSA 10",
+   "usd": 336.92,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-04-04",
+   "g": "PSA 10",
+   "usd": 343.49,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-02-26",
+   "g": "PSA 10",
+   "usd": 351.25,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-02-19",
+   "g": "PSA 10",
+   "usd": 348.39,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-22",
+   "g": "PSA 10",
+   "usd": 314.07,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "pikachu-ex-sr-japanese-super-electric-breaker-122",
+ "name": "2024 Pokémon Japanese Super Electric Breaker Pikachu ex #122 SR",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "JAPANESE",
+  "SUPER ELECTRIC BREAKER",
+  "122"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 112.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-08-01",
+   "g": "PSA 10",
+   "usd": 88.21,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-02-27",
+   "g": "PSA 10",
+   "usd": 91.53,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-11-14",
+   "g": "PSA 10",
+   "usd": 110.0,
+   "v": "Goldin"
+  },
+  {
+   "d": "2025-01-19",
+   "g": "PSA 10",
+   "usd": 77.08,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

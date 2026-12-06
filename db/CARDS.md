@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2599 cards, 32591 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2615 cards, 32651 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21024,6 +21024,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-24 at $70
 
+## 2024 Pokémon Japanese Paradise Dragona Alolan Exeggutor ex #89 SAR
+`alolan-exeggutor-ex-sar-japanese-paradise-dragona-89` · checked 2026-12-07 · -
+
+- **PSA 10**: 6 sales, newest 2025-09-30 at $58
+
+## 2024 Pokémon Japanese Paradise Dragona Black Kyurem ex #77 Full Art
+`black-kyurem-ex-fa-japanese-paradise-dragona-77` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-11-25 at $50
+
+## 2024 Pokémon Japanese Paradise Dragona Jet Energy #94 Gold Rare Holo
+`jet-energy-gold-japanese-paradise-dragona-94` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-04 at $52
+
+## 2024 Pokémon Japanese Paradise Dragona Latias ex #87
+`latias-ex-japanese-paradise-dragona-87` · checked 2026-12-07 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-04 at $183
+- **CGC 10**: 1 sale, newest 2024-12-09 at $114
+- **CGC Pristine 10**: 1 sale, newest 2024-11-12 at $152
+
+## 2024 Pokémon Japanese Paradise Dragona Latios #70 AR
+`latios-ar-japanese-paradise-dragona-70` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-24 at $70
+
+## 2024 Pokémon Japanese Paradise Dragona Lisia's Appeal #91 SAR
+`lisias-appeal-sar-japanese-paradise-dragona-91` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2025-01-07 at $297
+- **CGC Pristine 10**: 1 sale, newest 2024-11-27 at $267
+
 ## 2024 Pokémon Japanese Stellar Miracle Lapras ex #117 Full Art
 `lapras-ex-fa-japanese-stellar-miracle-117` · checked 2026-12-07 · -
 
@@ -21038,6 +21071,60 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `zeraora-ar-japanese-stellar-miracle-109` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-24 at $70
+
+## 2024 Pokémon Japanese Super Electric Breaker Alolan Dugtrio #116 AR
+`alolan-dugtrio-ar-japanese-super-electric-breaker-116` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-05-18 at $55
+
+## 2024 Pokémon Japanese Super Electric Breaker Hydreigon ex #133 SAR
+`hydreigon-ex-sar-japanese-super-electric-breaker-133` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2025-06-02 at $97
+- **SGC 10**: 1 sale, newest 2025-05-16 at $74
+
+## 2024 Pokémon Japanese Super Electric Breaker Magneton #112 AR
+`magneton-ar-japanese-super-electric-breaker-112` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-25 at $85
+- **CGC Pristine 10**: 2 sales, newest 2026-11-26 at $55
+
+## 2024 Pokémon Japanese Super Electric Breaker Palafin ex #207 SAR
+`palafin-ex-sar-japanese-super-electric-breaker-207` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-25 at $98
+
+## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #033 RR
+`pikachu-ex-rr-japanese-super-electric-breaker-033` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-06 at $68
+
+## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #122 SR
+`pikachu-ex-sr-japanese-super-electric-breaker-122` · checked 2026-12-07 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-04 at $112
+
+## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #132 SAR
+`pikachu-ex-sar-japanese-super-electric-breaker-132` · checked 2026-12-07 · -
+
+- **PSA 10**: 10 sales, newest 2026-03-23 at $482
+- **CGC 10**: 1 sale, newest 2026-12-04 at $273
+
+## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #136 Gold Rare
+`pikachu-ex-ur-japanese-super-electric-breaker-136` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-25 at $153
+- **CGC Pristine 10**: 1 sale, newest 2026-11-28 at $142
+
+## 2024 Pokémon Japanese Super Electric Breaker Scovillain ex #120 Full Art
+`scovillain-ex-fa-japanese-super-electric-breaker-120` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $50
+
+## 2024 Pokémon Japanese Super Electric Breaker Spheal #111 AR
+`spheal-ar-japanese-super-electric-breaker-111` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-05-26 at $54
 
 ## 2024 Pokémon Japanese Wild Force Cinccino #83 AR
 `cinccino-ar-japanese-wild-force-83` · checked 2026-12-07 · -

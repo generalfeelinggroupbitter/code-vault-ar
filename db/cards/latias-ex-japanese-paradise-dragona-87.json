@@ -1,0 +1,87 @@
+{
+ "id": "latias-ex-japanese-paradise-dragona-87",
+ "name": "2024 Pokémon Japanese Paradise Dragona Latias ex #87",
+ "game": "pokemon",
+ "match": [
+  "LATIAS",
+  "JAPANESE",
+  "PARADISE DRAGONA",
+  "087"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 183.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 145.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 10",
+   "usd": 234.0,
+   "v": "Goldin"
+  },
+  {
+   "d": "2026-04-09",
+   "g": "PSA 10",
+   "usd": 162.88,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-20",
+   "g": "PSA 10",
+   "usd": 152.3,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-22",
+   "g": "PSA 10",
+   "usd": 173.03,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-04-07",
+   "g": "PSA 10",
+   "usd": 150.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-02-15",
+   "g": "PSA 10",
+   "usd": 146.6,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-09",
+   "g": "CGC 10",
+   "usd": 113.82,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-11-12",
+   "g": "CGC Pristine 10",
+   "usd": 152.47,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
