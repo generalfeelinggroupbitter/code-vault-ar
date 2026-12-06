@@ -1,0 +1,39 @@
+{
+ "id": "groudon-ar-japanese-raging-surf-69",
+ "name": "2023 Pokémon Japanese Raging Surf Groudon #69 AR",
+ "game": "pokemon",
+ "match": [
+  "GROUDON",
+  "JAPANESE",
+  "RAGING SURF",
+  "069"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "CGC Pristine 10",
+   "usd": 55.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 66.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

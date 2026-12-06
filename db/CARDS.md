@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2557 cards, 32485 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2574 cards, 32541 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20507,6 +20507,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-05-17 at $54
 - **CGC Pristine 10**: 2 sales, newest 2025-04-02 at $189
 
+## 2023 Pokémon Japanese Ancient Roar Morpeko #76 AR
+`morpeko-ar-japanese-ancient-roar-76` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $59
+
+## 2023 Pokémon Japanese Ancient Roar Professor Sada's Vitality #91 SAR
+`professor-sada-vitality-sar-japanese-ancient-roar-91` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-11-21 at $88
+
+## 2023 Pokémon Japanese Ancient Roar Roaring Moon ex #90 SAR
+`roaring-moon-ex-sar-japanese-ancient-roar-90` · checked 2026-12-07 · -
+
+- **PSA 10**: 12 sales, newest 2026-09-29 at $65
+- **CGC 10**: 1 sale, newest 2025-03-22 at $65
+- **CGC Pristine 10**: 1 sale, newest 2025-04-02 at $94
+
+## 2023 Pokémon Japanese Future Flash Altaria ex #90 SAR
+`altaria-ex-sar-japanese-future-flash-90` · checked 2026-12-07 · -
+
+- **PSA 10**: 8 sales, newest 2026-11-29 at $100
+
+## 2023 Pokémon Japanese Future Flash Iron Bundle #71 AR
+`iron-bundle-ar-japanese-future-flash-71` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-13 at $199
+
+## 2023 Pokémon Japanese Future Flash Iron Hands ex #88 SAR
+`iron-hands-ex-sar-japanese-future-flash-88` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-10-27 at $59
+
+## 2023 Pokémon Japanese Future Flash Iron Valiant ex #89 SAR
+`iron-valiant-ex-sar-japanese-future-flash-89` · checked 2026-12-07 · -
+
+- **PSA 10**: 6 sales, newest 2026-07-05 at $65
+
+## 2023 Pokémon Japanese Future Flash Steelix #74 AR
+`steelix-ar-japanese-future-flash-74` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-26 at $55
+
 ## 2023 Pokémon Japanese Pokémon Card 151 Blastoise ex #202/165 SAR
 `blastoise-ex-sar-japanese-151-202` · checked 2026-12-07 · -
 
@@ -20597,6 +20639,53 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-05 at $132
 - **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $90
+
+## 2023 Pokémon Japanese Raging Surf Garchomp ex #85 SAR
+`garchomp-ex-sar-japanese-raging-surf-85` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-24 at $77
+
+## 2023 Pokémon Japanese Raging Surf Garchomp ex #90 UR Gold
+`garchomp-ex-ur-gold-japanese-raging-surf-90` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2023-11-25 at $92
+
+## 2023 Pokémon Japanese Raging Surf Gholdengo ex #87 SAR
+`gholdengo-ex-sar-japanese-raging-surf-87` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-04-19 at $110
+
+## 2023 Pokémon Japanese Raging Surf Groudon #69 AR
+`groudon-ar-japanese-raging-surf-69` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $66
+- **CGC Pristine 10**: 1 sale, newest 2026-11-29 at $55
+
+## 2023 Pokémon Japanese Raging Surf Minun #66 AR
+`minun-ar-japanese-raging-surf-66` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $95
+
+## 2023 Pokémon Japanese Raging Surf Parasol Lady #89 SAR
+`parasol-lady-sar-japanese-raging-surf-89` · checked 2026-12-07 · -
+
+- **PSA 10**: 10 sales, newest 2025-12-18 at $100
+- **PSA 9**: 1 sale, newest 2023-11-25 at $70
+
+## 2023 Pokémon Japanese Raging Surf Rika #88 SAR
+`rika-sar-japanese-raging-surf-88` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-02-03 at $55
+
+## 2023 Pokémon Japanese Raging Surf Tapu Koko ex #86 SAR
+`tapu-koko-ex-sar-japanese-raging-surf-86` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2025-03-16 at $52
+
+## 2023 Pokémon Japanese Raging Surf Yveltal #71 AR
+`yveltal-ar-japanese-raging-surf-71` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-24 at $60
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #125 SR
 `charizard-ex-sr-japanese-ruler-of-the-black-flame-125` · checked 2026-12-07 · -

@@ -1,0 +1,75 @@
+{
+ "id": "altaria-ex-sar-japanese-future-flash-90",
+ "name": "2023 Pokémon Japanese Future Flash Altaria ex #90 SAR",
+ "game": "pokemon",
+ "match": [
+  "ALTARIA",
+  "JAPANESE",
+  "FUTURE FLASH",
+  "090"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 94.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-07-24",
+   "g": "PSA 10",
+   "usd": 95.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-23",
+   "g": "PSA 10",
+   "usd": 75.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-01-20",
+   "g": "PSA 10",
+   "usd": 62.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-07-18",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-03-26",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-03-16",
+   "g": "PSA 10",
+   "usd": 85.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
