@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2489 cards, 32236 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2495 cards, 32340 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20124,6 +20124,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 10**: 1 sale, newest 2026-11-21 at $88
 - **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $500
+
+## 2022 Pokémon Japanese Lost Abyss Aerodactyl V #106/100 Alt Art
+`aerodactyl-v-japanese-lost-abyss-alt-art-106` · checked 2026-12-07 · -
+
+- **PSA 10**: 21 sales, newest 2026-12-04 at $157
+- **PSA 9**: 5 sales, newest 2026-08-07 at $132
+- **BGS 9.5**: 1 sale, newest 2026-09-23 at $89
+
+## 2022 Pokémon Japanese Lost Abyss Aerodactyl VSTAR #118/100 Hyper Rare
+`aerodactyl-vstar-japanese-lost-abyss-hyper-rare-118` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $56
+
+## 2022 Pokémon Japanese Lost Abyss Giratina V #111/100 Alt Art
+`giratina-v-japanese-lost-abyss-alt-art-111` · checked 2026-12-07 · -
+
+- **PSA 10**: 64 sales, newest 2026-12-06 at $1,645
+- **PSA 9**: 6 sales, newest 2026-08-26 at $1,025
+- **PSA 7**: 1 sale, newest 2026-10-20 at $690
+- **BGS 10**: 1 sale, newest 2025-04-08 at $1,200
+- **BGS 9.5**: 1 sale, newest 2023-06-08 at $540
+
+## 2022 Pokémon Japanese Lost Abyss Giratina VSTAR #120/100 Hyper Rare
+`giratina-vstar-japanese-lost-abyss-hyper-rare-120` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-16 at $86
+
+## 2022 Pokémon Japanese Lost Abyss Giratina VSTAR #125/100 Gold UR
+`giratina-vstar-japanese-lost-abyss-gold-ur-125` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2023-02-10 at $79
+
+## 2022 Pokémon Japanese Lost Abyss Rotom V #104/100 Full Art
+`rotom-v-japanese-lost-abyss-full-art-104` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-03 at $50
 
 ## 2022 Pokémon Japanese Star Birth Arceus V #112/100 Alt Art
 `arceus-v-japanese-star-birth-alt-art-112` · checked 2026-12-07 · -

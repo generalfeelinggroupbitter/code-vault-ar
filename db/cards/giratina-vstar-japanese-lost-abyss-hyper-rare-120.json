@@ -1,0 +1,35 @@
+{
+ "id": "giratina-vstar-japanese-lost-abyss-hyper-rare-120",
+ "name": "2022 Pokémon Japanese Lost Abyss Giratina VSTAR #120/100 Hyper Rare",
+ "game": "pokemon",
+ "match": [
+  "GIRATINA",
+  "VSTAR",
+  "JAPANESE",
+  "LOST ABYSS",
+  "120"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 86.4,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "Set sweep: Alt/Fanatics/Goldin/Heritage at set level; eBay per card (Giratina V offset 0+50, Aerodactyl V offset 0)."
+}

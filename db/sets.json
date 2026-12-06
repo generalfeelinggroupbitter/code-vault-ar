@@ -769,8 +769,10 @@
    "set": "Japanese Lost Abyss",
    "year": 2022,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-07",
+   "cards": 6
   },
   {
    "set": "Japanese Dark Phantasma",
