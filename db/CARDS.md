@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2385 cards, 29884 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2390 cards, 30116 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20056,6 +20056,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `tyranitar-ex-obsidian-flames-ultra-rare-211` · checked 2026-12-06 · eBay (3-year)
 
 - **PSA 10**: 3 sales, newest 2026-04-11 at $70
+
+## 2023 Pokémon Paldea Evolved Chien-Pao ex #261 Special Illustration Rare
+`chien-pao-ex-paldea-evolved-special-illustration-rare-261` · checked 2026-12-07 · -
+
+- **PSA 10**: 41 sales, newest 2026-11-27 at $105
+
+## 2023 Pokémon Paldea Evolved Iono #269 Special Illustration Rare
+`iono-paldea-evolved-special-illustration-rare-269` · checked 2026-12-07 · -
+
+- **PSA 10**: 15 sales, newest 2025-03-31 at $166
+- **PSA 9**: 14 sales, newest 2025-03-03 at $63
+- **PSA 8**: 5 sales, newest 2024-07-23 at $61
+
+## 2023 Pokémon Paldea Evolved Magikarp #203 Illustration Rare
+`magikarp-paldea-evolved-illustration-rare-203` · checked 2026-12-07 · -
+> ⚠️ PSA 10 sale of $338 on 2026-11-30 is far from the usual $3,540 (left out of the price)
+> ⚠️ PSA 10 sale of $499 on 2026-11-26 is far from the usual $3,540 (left out of the price)
+> ⚠️ PSA 10 sale of $365 on 2026-09-09 is far from the usual $3,700 (left out of the price)
+
+- **PSA 10**: 111 sales, newest 2026-11-30 at $2,775
+- **PSA 9**: 3 sales, newest 2026-10-13 at $500
+- **PSA 8**: 1 sale, newest 2026-07-16 at $399
+- **CGC 10**: 1 sale, newest 2026-08-17 at $4,250
+
+## 2023 Pokémon Paldea Evolved Meowscarada ex #256 Special Illustration Rare
+`meowscarada-ex-paldea-evolved-special-illustration-rare-256` · checked 2026-12-07 · -
+
+- **PSA 10**: 40 sales, newest 2026-11-15 at $110
+
+## 2023 Pokémon Paldea Evolved Wo-Chien ex #257 Special Illustration Rare
+`wo-chien-ex-paldea-evolved-special-illustration-rare-257` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2025-04-09 at $134
 
 ## 2023 Pokémon Scarlet & Violet 151 Alakazam ex #201/165 Special Illustration Rare
 `alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-06 · Alt sold, Fanatics sales history, eBay sold

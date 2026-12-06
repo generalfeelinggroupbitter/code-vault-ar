@@ -626,7 +626,9 @@
    "set": "Paldea Evolved",
    "year": 2023,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-07",
+   "cards": 5
   },
   {
    "set": "Paradox Rift",
