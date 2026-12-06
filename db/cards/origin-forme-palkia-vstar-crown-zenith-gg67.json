@@ -25,12 +25,16 @@
  "noSales": [],
  "note": "Galarian Gallery secret rare (gold).",
  "sources": [
-  "Alt (90-day)"
+  "Alt (90-day)",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Alt"
+  "Alt",
+  "Goldin",
+  "Heritage"
  ]
 }

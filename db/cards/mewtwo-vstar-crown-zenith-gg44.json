@@ -40,6 +40,30 @@
    "v": "Fanatics Collect (buy now)"
   },
   {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 425,
+   "v": "Heritage (auction, with premium)"
+  },
+  {
+   "d": "2026-08-05",
+   "g": "CGC 9",
+   "usd": 209,
+   "v": "Heritage (auction, with premium)"
+  },
+  {
+   "d": "2025-08-03",
+   "g": "BGS Black Label 10",
+   "usd": 3660,
+   "v": "Goldin (auction, with premium)"
+  },
+  {
+   "d": "2025-02-28",
+   "g": "CGC Pristine 10",
+   "usd": 390,
+   "v": "Goldin (auction, with premium)"
+  },
+  {
    "d": "2025-01-03",
    "g": "PSA 10",
    "usd": 240,
@@ -59,10 +83,12 @@
   }
  ],
  "noSales": [],
- "note": "Galarian Gallery alt art. Alt set search only; eBay research is grouped by title so singles not read. eBay PSA 10 search 2026-12-06: most rows are grouped (2-50 sales, average price) so only count==1 rows saved.",
+ "note": "Galarian Gallery alt art. Alt set search only; eBay research is grouped by title so singles not read. eBay PSA 10 search 2026-12-06: most rows are grouped (2-50 sales, average price) so only count==1 rows saved. BGS Black Label 10 $3,660 (Goldin 2025-08-03) is more than 2x the next sale (CGC Pristine 10 $390-460); Black Label is a rarer grade, lot page not checked.",
  "sources": [
   "Alt (90-day)",
   "Fanatics Collect",
+  "Goldin",
+  "Heritage",
   "eBay (3 yr, single-sale rows only)"
  ],
  "asOf": "2026-12-06",
@@ -71,6 +97,8 @@
  "searched": [
   "Alt",
   "Fanatics",
+  "Goldin",
+  "Heritage",
   "eBay"
  ]
 }

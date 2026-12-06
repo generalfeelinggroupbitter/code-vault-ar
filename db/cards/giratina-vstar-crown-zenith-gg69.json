@@ -194,12 +194,32 @@
    "g": "PSA 10",
    "usd": 495,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-19",
+   "g": "CGC 8.5",
+   "usd": 375,
+   "v": "Heritage (auction, with premium)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "CGC 9",
+   "usd": 234,
+   "v": "Heritage (auction, with premium)"
+  },
+  {
+   "d": "2024-05-17",
+   "g": "BGS Pristine 10",
+   "usd": 244,
+   "v": "Goldin (auction, with premium)"
   }
  ],
  "noSales": [],
- "note": "Galarian Gallery secret (GG69/GG70).",
+ "note": "Galarian Gallery secret (GG69/GG70). Heritage CGC 9 $234 (Jul 2026) sold below CGC 8.5 $375 (Aug 2026): kept as seen.",
  "sources": [
   "Fanatics Collect",
+  "Goldin",
+  "Heritage",
   "eBay (3-year)"
  ],
  "asOf": "2026-12-06",
@@ -207,6 +227,8 @@
  "lang": "en",
  "searched": [
   "Fanatics",
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "story": [

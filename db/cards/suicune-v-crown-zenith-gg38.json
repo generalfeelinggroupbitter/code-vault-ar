@@ -38,19 +38,41 @@
    "g": "CGC 10",
    "usd": 90,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2025-04-02",
+   "g": "CGC Pristine 10",
+   "usd": 189,
+   "v": "Heritage (auction, with premium)"
+  },
+  {
+   "d": "2025-04-02",
+   "g": "CGC Pristine 10",
+   "usd": 174,
+   "v": "Heritage (auction, with premium)"
+  },
+  {
+   "d": "2024-05-17",
+   "g": "BGS 9.5",
+   "usd": 54,
+   "v": "Goldin (auction, with premium)"
   }
  ],
  "noSales": [],
  "note": "Galarian Gallery alt art.",
  "sources": [
   "Alt (90-day)",
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ]
 }

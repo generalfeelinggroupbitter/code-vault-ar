@@ -26,17 +26,27 @@
    "g": "PSA 9",
    "usd": 53,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "CGC Pristine 10",
+   "usd": 209,
+   "v": "Heritage (auction, with premium)"
   }
  ],
  "noSales": [],
  "note": "Galarian Gallery card. Fanatics set search (Dec 2026, rows >= $50) only so far.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Goldin",
+  "Heritage"
  ],
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-06"
 }

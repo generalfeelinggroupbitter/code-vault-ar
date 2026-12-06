@@ -49,12 +49,16 @@
  "noSales": [],
  "note": "Galarian Gallery card. Fanatics set search (Dec 2026, rows >= $50) only so far.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Goldin",
+  "Heritage"
  ],
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-06"
 }
