@@ -931,8 +931,10 @@
    "set": "Japanese Pokémon Center promos (modern)",
    "year": 2016,
    "note": "Poncho Pikachu, Munch, Yu Nagaba, Van Gogh JP",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-07",
+   "cards": 28
   },
   {
    "set": "Diamond & Pearl era (all sets)",

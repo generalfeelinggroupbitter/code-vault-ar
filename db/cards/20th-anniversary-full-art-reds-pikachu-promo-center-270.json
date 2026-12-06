@@ -44,11 +44,40 @@
    "g": "PSA 10",
    "usd": 870.0,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2024-06-20",
+   "g": "PSA 10",
+   "usd": 159.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 9",
+   "usd": 525.0,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-03-11",
+   "g": "CGC 10",
+   "usd": 487.5,
+   "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-03-04",
+   "g": "CGC 8.5",
+   "usd": 312.5,
+   "v": "Heritage (auction)"
   }
  ],
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Alt",
+  "eBay",
+  "Heritage"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "note": "PSA 10 sales of $845-$930 in Nov 2026 (Fanatics) are more than 2x the Heritage PSA 10 $159 (2024-06-20); lot page not checked."
 }

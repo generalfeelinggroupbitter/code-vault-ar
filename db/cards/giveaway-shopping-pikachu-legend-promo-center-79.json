@@ -20,10 +20,20 @@
    "g": "CGC 4.5",
    "usd": 69.6,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2023-09-01",
+   "g": "PSA 9",
+   "usd": 133.0,
+   "v": "Goldin (auction)"
   }
  ],
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Alt",
+  "eBay",
+  "Heritage"
  ],
  "sources": [],
  "asOf": "2026-12-07"

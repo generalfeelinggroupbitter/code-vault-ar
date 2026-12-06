@@ -1,0 +1,33 @@
+{
+ "id": "shibuya-pikachu-promo-center-2",
+ "name": "2019 Pokémon Japanese S-P Promo Center Shibuya Opening Shibuya's Pikachu #002 Holo",
+ "game": "pokemon",
+ "match": [
+  "SHIBUYA",
+  "PIKACHU",
+  "JAPANESE",
+  "002"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "Heritage (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Goldin",
+  "Alt",
+  "eBay",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

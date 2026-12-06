@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2698 cards, 32963 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2701 cards, 32986 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19048,7 +19048,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Japanese Promo Pokemon Center 10th Anniversary Tokyo Pikachu #98
 `10th-anniversary-tokyo-pikachu-promo-center-98` · checked 2026-12-07 · -
 
-- **PSA 9**: 1 sale, newest 2026-12-01 at $1,750
+- **PSA 9**: 3 sales, newest 2026-12-01 at $1,750
 
 ## 2008 Pokémon POP Series 7 Ampharos #1 Holo
 `ampharos-pop-series-7-holo-1` · checked 2026-12-05 · -
@@ -19256,6 +19256,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2010 Pokémon Japanese LEGEND Promo Center Giveaway Shopping Pikachu #79
 `giveaway-shopping-pikachu-legend-promo-center-79` · checked 2026-12-07 · -
 
+- **PSA 9**: 1 sale, newest 2023-09-01 at $133
 - **CGC 4.5**: 1 sale, newest 2026-11-30 at $70
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Espeon #24 Holo
@@ -19272,6 +19273,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2011 Pokémon Japanese BW Promo Tohoku Poke Center Grand Opening Pikachu #120
 `tohoku-poke-center-grand-opening-pikachu-120` · checked 2026-12-07 · -
 
+- **PSA 9**: 1 sale, newest 2025-12-18 at $325
 - **CGC 4.5**: 1 sale, newest 2026-11-30 at $72
 
 ## 2012 Pokémon Japanese Black & White Dragon Selection 1st Edition Rayquaza #011 Holo
@@ -19321,6 +19323,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2014 Pokémon Japanese XY Promo Center Mega Tokyo's Pikachu #98
 `mega-tokyo-pikachu-xy-promo-center-98` · checked 2026-12-07 · -
 
+- **PSA 10**: 1 sale, newest 2022-11-10 at $456
 - **BGS 10 Black Label**: 1 sale, newest 2026-11-30 at $9,300
 - **CGC 2.5**: 1 sale, newest 2026-11-30 at $168
 
@@ -19360,7 +19363,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2016 Pokémon Japanese Sun & Moon Promo Center Sapporo's Pikachu #5
 `sapporo-pikachu-sm-promo-center-5` · checked 2026-12-07 · -
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $750
+- **PSA 9**: 3 sales, newest 2026-11-30 at $750
 
 ## 2016 Pokémon Japanese XY Promo Center Kyoto Okuge-Sama & Maiko-Han Pikachu #221
 `kyoto-okuge-sama-maiko-han-pikachu-promo-center-221` · checked 2026-12-07 · -
@@ -19380,6 +19383,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2017 Pokémon Japanese SM Promo Center Tohoku Reopening Tohoku's Pikachu #88
 `tohoku-reopening-pikachu-promo-center-88` · checked 2026-12-07 · -
 
+- **PSA 10**: 1 sale, newest 2026-12-05 at $1,675
 - **PSA 8**: 1 sale, newest 2026-12-01 at $395
 
 ## 2017 Pokémon Japanese Sun & Moon Promo Center Tohoku Pack Holo Jirachi #89
@@ -19390,7 +19394,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2018 Pokémon Japanese SM Promo Center 20th Anniversary Full Art Red's Pikachu #270
 `20th-anniversary-full-art-reds-pikachu-promo-center-270` · checked 2026-12-07 · -
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $930
+- **PSA 10**: 6 sales, newest 2026-11-30 at $930
+- **PSA 9**: 1 sale, newest 2026-06-03 at $525
+- **CGC 10**: 1 sale, newest 2026-03-11 at $488
+- **CGC 8.5**: 1 sale, newest 2026-03-04 at $312
+
+## 2018 Pokémon Japanese SM Promo Center Tokyo DX Opening Cherry Blossom Afro Pikachu #211
+`cherry-blossom-afro-pikachu-sm-promo-center-211` · checked 2026-12-07 · -
+
+- **CGC 7.5**: 1 sale, newest 2026-03-04 at $209
+
+## 2018 Pokémon Japanese SM Promo Center Tokyo DX Opening Gentlemanly Pikachu #210
+`gentlemanly-pikachu-sm-promo-center-210` · checked 2026-12-07 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-28 at $750
 
 ## 2018 Pokémon Japanese Sun & Moon Promo Center 20th Anniversary Pikachu #224
 `20th-anniversary-pikachu-sm-promo-center-224` · checked 2026-12-07 · -
@@ -19590,9 +19607,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-07-17 at $90
 - **CGC Pristine 10**: 5 sales, newest 2026-12-01 at $70
 
+## 2019 Pokémon Japanese S-P Promo Center Shibuya Opening Shibuya's Pikachu #002 Holo
+`shibuya-pikachu-promo-center-2` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-28 at $750
+
 ## 2019 Pokémon Japanese SM Promo Center Osaka DX Pretend Comedian Pikachu #407
 `osaka-dx-pretend-comedian-pikachu-promo-center-407` · checked 2026-12-07 · -
 
+- **PSA 9**: 1 sale, newest 2026-06-10 at $425
 - **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $542
 
 ## 2019 Pokémon Japanese Sun & Moon Promo Center Gardevoir #408
@@ -19658,7 +19681,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2020 Pokémon Japanese Sword & Shield Promo Center Holo Kanazawa's Pikachu #144
 `kanazawa-pikachu-swsh-promo-center-144` · checked 2026-12-07 · -
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $252
+- **PSA 10**: 5 sales, newest 2026-11-30 at $252
+- **PSA 9**: 1 sale, newest 2026-12-06 at $110
 
 ## 2021 Pokémon Celebrations Classic Collection Charizard #4/102 Holo
 `charizard-celebrations-classic-collection-holo-4` · checked 2026-12-06 · eBay (3-year)
@@ -21763,7 +21787,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2025 Pokémon Japanese SV Promo Center Special Box Hiroshima's Pikachu #261
 `hiroshima-pikachu-special-box-promo-center-261` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $156
+- **PSA 10**: 4 sales, newest 2026-12-05 at $137
+- **PSA 9**: 2 sales, newest 2026-12-06 at $80
 - **CGC 10**: 1 sale, newest 2026-12-04 at $99
 
 ## 2025 Pokémon Japanese SV Promo Center Special Box Tohoku's Pikachu #260

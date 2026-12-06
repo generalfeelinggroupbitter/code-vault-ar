@@ -20,11 +20,28 @@
    "g": "PSA 9",
    "usd": 1750.0,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2022-12-29",
+   "g": "PSA 9",
+   "usd": 102.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-12-18",
+   "g": "PSA 9",
+   "usd": 350.0,
+   "v": "Heritage (auction)"
   }
  ],
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Alt",
+  "eBay",
+  "Heritage"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "note": "PSA 9 $1,750 on 2026-12-01 (Fanatics buy now) is more than 2x the PSA 9 Goldin sale ($102 Dec 2022); lot page not checked. Heritage PSA 9 $350 (2025-12-18) also far below the Fanatics $1,750."
 }
