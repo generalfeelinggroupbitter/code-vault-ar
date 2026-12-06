@@ -634,7 +634,9 @@
    "set": "Paradox Rift",
    "year": 2023,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-07",
+   "cards": 5
   },
   {
    "set": "Temporal Forces",

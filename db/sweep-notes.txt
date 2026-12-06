@@ -455,3 +455,8 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   SKIPPED for Paldea Evolved: Chi-Yu ex 259, Grusha 268, Quaquaval ex 260, Raichu 211 (per-card eBay not run), per-card Fanatics/Alt/Goldin, PSA 9/8/CGC per card, eBay offset 50+ for Iono/Chien-Pao/Meowscarada (Iono page 2 empty). Heritage set search showed only group lots and uncertified lots.
   Tips: eBay extractor stored in eBay localStorage key 'ex3' (eval(localStorage.getItem('ex3')); ex(/name/i) prints date|price|F/A|grade for single-sale rows; dates are local, not shifted). New helper db/tools/sweep_add.py <id> --name --match --site < rows merges rows into /tmp/<id>.json with dedupe (same grade+site, within 2 days and 2%); run dbtool upsert after EACH batch (it reads the card from db/cards).
   NEXT SET: Paradox Rift (2023), NOT started.
+
+  108th shift (SGT clock 00:43-~00:5x, sandbox clock slow): PARADOX RIFT (2023) marked DONE (5 cards, 1 shift; low yield, set mostly <$250). Catch-up list empty.
+  Saved: roaring-moon-ex-paradox-rift-special-illustration-rare-251 (27 eBay sales PSA 10/9, eBay per-card query 'paradox rift roaring moon ex psa 10', filter /251/), iron-valiant-ex-...-249 (34 eBay PSA 10), morpeko-...-206 (Heritage PSA 10 $119 2025-05-28), aipom-...-211 (Fanatics PSA 10 $290 2026-12-04, only sale seen, noted), vanillish-...-190 (Fanatics PSA 10 $110 2026-12-04).
+  SKIPPED: eBay PSA 9/8/CGC, offset 50+, per-card Alt/Goldin/Fanatics; Alt set page gives no prices in page text (only image alt titles); Goldin set page has no dates (Iron Jugulis 216 PSA 10 $59 not saved); Gholdengo ex / Garchomp ex per-card eBay not run. High-price (>2x) sales kept with note: 1 (Aipom, no comparison).
+  NEXT SET: Temporal Forces (2024), NOT started.
