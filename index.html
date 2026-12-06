@@ -26,6 +26,7 @@ if (/[?&]go=(hold|scan|vault|add)/.test(location.search)) document.documentEleme
 :root { --fg: #f1f4f9; --muted: #9aa4b6; --gold: #e80012; --glass: rgba(12,12,16,.66); --line: rgba(255,255,255,.14); }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; height: 100%; background: #000; color: var(--fg); font: 15px/1.45 Poppins, system-ui, sans-serif; overflow: hidden; overscroll-behavior: none; }
+#cam::-webkit-media-controls, #cam::-webkit-media-controls-start-playback-button, #cam::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; }
 #cam { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000; }
 #cam.mirror, #dots.mirror { transform: scaleX(-1); }
 #dots, #gl { position: fixed; inset: 0; width: 100%; height: 100%; }
@@ -252,6 +253,13 @@ body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 .vt .rm.arm { color: #fff; background: #e80012; border-radius: 99px; padding: 5px 10px; }
 .restore { grid-column: 1 / -1; border: 0; background: none; color: var(--muted); font: 700 13px Poppins, sans-serif; text-decoration: underline; padding: 14px; cursor: pointer; }
 .vt .rm { position: static; justify-self: end; margin-top: 2px; border: 0; background: none; color: var(--muted); font: 700 11.5px Poppins, sans-serif; padding: 4px; cursor: pointer; }
+.vgrid.compact { display: flex; flex-direction: column; gap: 8px; }
+.vgrid.compact .vt { grid-template-columns: 46px 1fr auto; grid-template-areas: "ph b val" "ph s rm"; column-gap: 12px; row-gap: 1px; align-items: center; padding: 8px 12px 8px 8px; }
+.vgrid.compact .vt .ph { grid-area: ph; aspect-ratio: auto; width: 46px; height: 64px; margin: 0; }
+.vgrid.compact .vt b { grid-area: b; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vgrid.compact .vt small { grid-area: s; -webkit-line-clamp: 1; font-size: 11px; }
+.vgrid.compact .vt .vrow { grid-area: val; margin: 0; } .vgrid.compact .vt .val { font-size: 14px; }
+.vgrid.compact .vt .rm { grid-area: rm; margin: 0; padding: 2px 0; }
 .vt.active { border-color: rgba(232,0,18,.7); box-shadow: 0 0 22px rgba(232,0,18,.16); }
 .vt.grail { border-color: rgba(232,0,18,.3); background: linear-gradient(170deg, rgba(232,0,18,.12), rgba(255,255,255,.015)); }
 .vt.add { place-content: center; justify-items: center; text-align: center; min-height: 240px; border: 1.5px dashed rgba(255,255,255,.22); background: none; color: var(--muted); font-weight: 700; }
@@ -284,7 +292,8 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .realbar[hidden] { display: none; }
 .realbar .dot { width: 9px; height: 9px; border-radius: 50%; background: #e80012; flex: none; animation: blink 1.2s infinite; }
 .realbar.ok .dot { background: #63e29b; animation: none; }
-#realPick { display: none !important; } .realbar .torch { padding: 6px 8px; background: rgba(255,255,255,.14); color: #fff; } .realbar .torch svg { width: 16px; height: 16px; display: block; fill: currentColor; }
+#realPick { display: none !important; } #infoBtn { display: none !important; } .taphint { max-width: 300px; text-align: center; color: #fff; font: 700 12px/1.35 Poppins, sans-serif; text-shadow: 0 1px 6px rgba(0,0,0,.7); pointer-events: none; }
+.realbar .torch { padding: 6px 8px; background: rgba(255,255,255,.14); color: #fff; } .realbar .torch svg { width: 16px; height: 16px; display: block; fill: currentColor; }
 .realbar .torch[aria-pressed="true"] { background: #ffd54a; color: #000; }
 .realbar #realText { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .realbar button { flex: none; border: 0; border-radius: 999px; padding: 8px 12px; background: var(--fg); color: #000; font: 800 12px Poppins, sans-serif; cursor: pointer; }
@@ -563,9 +572,10 @@ input, textarea, select { font-size: 16px !important; }
 <div class="hint" id="hint" hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.8-2.4 6.5-5.8 6.5-2.4 0-3.9-1.1-5-3L4.2 13.6a1.5 1.5 0 0 1 2.5-1.6L8 14"/></svg></div>
 
 <div class="bottom" id="bottom" hidden>
+  <div class="taphint" id="tapHint">Tap your card to see its details. Tap again to hide them.</div>
   <div class="modesw glass" id="modeSw" role="group" aria-label="What are you holding?"><button id="mAr" type="button" aria-pressed="true">AR Slab</button><button id="mReal" type="button" aria-pressed="false">Scan &amp; Check</button></div>
   <div class="controls">
-    <button class="ctl" id="slabsBtn" type="button"><span class="disc glass"><img id="slabsThumb" alt=""></span>Vault</button>
+    <button class="ctl" id="slabsBtn" type="button"><span class="disc glass"><img id="slabsThumb" alt=""></span><span id="slabsTxt">Vault</span></button>
     <button class="ctl snap" id="snapBtn" type="button" aria-label="Take a photo"><span class="disc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/></svg></span></button>
     <button class="ctl" id="flipBtn" type="button"><span class="disc glass"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6"/><path d="M18.5 3v4h-4M5.5 21v-4h4"/></svg></span>Flip</button>
   </div>
@@ -636,7 +646,7 @@ input, textarea, select { font-size: 16px !important; }
 <section class="vshow" id="vShow" hidden role="dialog" aria-label="Slab">
   <div class="vsh"><button class="vx" id="vsBack" type="button" aria-label="Back to vault">←</button><div><span class="eb" id="vsEb">Vault</span><h2 id="vsName"></h2></div></div>
   <div class="vsstage" id="vsStage"><img id="vsImg" alt=""></div>
-  <p class="vstip" id="vsTip">Tap the slab to hide the pointers · tap a pointer for details</p>
+  <p class="vstip" id="vsTip">Tap the slab to hide its details · tap a pointer for more</p>
   <div class="vsbar"><button class="btn ghost" id="vsFlip" type="button">Flip</button><button class="btn" id="vsHold" type="button">Hold it in AR</button></div>
 </section>
 <div class="sheet" id="addSheet" hidden role="dialog" aria-label="Add a slab">
@@ -1273,6 +1283,7 @@ function renderList() {
   const mine = slabs.filter((s) => !s.grail), grails = slabs.filter((s) => s.grail), g = vaultTab === "grail";
   $("vtMine").setAttribute("aria-selected", String(vaultTab === "mine")); $("vtGrail").setAttribute("aria-selected", String(g)); $("vtScans").setAttribute("aria-selected", String(vaultTab === "scans"));
   const hist = histAll(); $("vtScans").textContent = "Scans · " + hist.length; $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grails · " + grails.length;
+  grid.classList.toggle("compact", vaultTab === "scans" && !vaultPick);
   if (vaultTab === "scans" && !vaultPick) { renderScans(grid, hist); return; }
   $("vEyebrow").textContent = vaultPick ? "Scan & Check" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
   if (VISITOR && !vaultPick) { $("vEyebrow").textContent = VISITOR.kind === "creator" ? "Code Red" : "Vault"; $("vTitle").textContent = "@" + VISITOR.code; }
@@ -1359,7 +1370,7 @@ function closeShowcase(restore) {
   placeInfo(null, null, 0); infoTab = null;
   if (restore) { if (realMode && !realId) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); } else if (prev) renderInfo(prev); }
 }
-const vsTip = () => ($("vsTip").textContent = coOn ? "Tap the slab to hide the pointers · tap a pointer for details" : "Tap the slab to show the pointers");
+const vsTip = () => ($("vsTip").textContent = coOn ? "Tap the slab to hide its details · tap a pointer for more" : "Tap the slab to see its details");
 $("vsImg").addEventListener("click", () => { setPointers(!coOn, true); vsTip(); });
 $("vsBack").addEventListener("click", () => closeShowcase(true));
 $("vsFlip").addEventListener("click", () => { const sc = showcase; if (!sc) return; sc.back = !sc.back; const im = $("vsImg");
@@ -1397,7 +1408,7 @@ function placeFrame() {   // no hand in view (or still scanning): pointers ancho
 function setReal(on) {
   if (on && !OWNER && scansUsed() >= FREE_SCANS) { scanLimitSheet(); if (realMode) on = false; else return; }   // out of free scans: stay in AR
   if (on) { scanCounted = false; visionN = 0; }   // each new scan counts once, on its first label read
-  realMode = on; realId = null; document.body.classList.toggle("real", on); $("realClear").hidden = true; syncListBtn(); $("realPick").hidden = false;
+  realMode = on; realId = null; document.body.classList.toggle("real", on); if ($("slabsTxt")) $("slabsTxt").textContent = on ? "Scans" : "Vault"; $("realClear").hidden = true; syncListBtn(); $("realPick").hidden = false;
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
@@ -1887,10 +1898,12 @@ function showReading(L, preview) {
   $("srSub").textContent = ok ? "Fix anything it misread, then check the market." : "Retake closer to the label, or type the card and grade below.";
   $("snapRes").hidden = false; snapping = "ready";
 }
-function resumeCam() {   // coming back from the phone's camera: make sure the live view is running again
-  setTimeout(() => { const tr = stream && stream.getVideoTracks()[0]; if (!tr || tr.readyState === "ended") startCamera().catch(() => {}); else if (video.paused) video.play().catch(() => {}); }, 300);
+function resumeCam(force) {   // coming back to the app (or from the phone's camera): after a real break the picture can be frozen and shrunk, so start a fresh camera stream
+  setTimeout(() => { const tr = stream && stream.getVideoTracks()[0]; if (force || !tr || tr.readyState === "ended" || tr.muted) startCamera().catch(() => { if (video.paused) video.play().catch(() => {}); }); else if (video.paused) video.play().catch(() => {}); }, 300);
 }
-document.addEventListener("visibilitychange", () => { if (!document.hidden && stream) resumeCam(); });
+let hiddenAt = 0;
+document.addEventListener("visibilitychange", () => { if (document.hidden) { hiddenAt = Date.now(); return; } if (stream) resumeCam(Date.now() - hiddenAt > 1500); });
+window.addEventListener("pageshow", (e) => { if (stream && e.persisted) resumeCam(true); });
 function vaultMatch(L) {   // a slab you already have. With a cert, only the cert decides (one misread digit allowed);
   // without one, grader, grade and every distinctive word of the card name must agree, so "Rayquaza Selection" is never your "Rayquaza EX"
   const c = String(L.cert || "").replace(/\D/g, "");
@@ -2362,7 +2375,7 @@ function setPointers(on, quiet) {
   coOn = on; try { localStorage.setItem("cvar.info", on ? "1" : "0"); } catch (e) {}
   if (!on) { infoTab = null; drawDetail(); }
   $("infoBtn").setAttribute("aria-pressed", String(on)); $("infoBtn").style.opacity = on ? 1 : 0.55;
-  if (!quiet) toast(on ? "Pointers on" : "Pointers hidden. Tap again to show");
+  if (!quiet) toast(on ? "Details showing" : "Details hidden. Tap the card to show them");
 }
 setPointers(coOn, true);
 $("infoBtn").addEventListener("click", () => setPointers(!coOn));
@@ -2407,7 +2420,7 @@ async function autoResearch(s) {
   return !!found.cv;
 }
 function closeSheets() { closeShowcase(false); $("vault").hidden = $("addSheet").hidden = $("scrim").hidden = true; vaultPick = false; }
-$("slabsBtn").addEventListener("click", () => openVault(false));
+$("slabsBtn").addEventListener("click", () => { if (realMode) vaultTab = "scans"; openVault(false); });   // in scan mode this button is "Scans": the list of what you scanned
 $("scrim").addEventListener("click", closeSheets);
 (async () => {
   if (!VISITOR) try { const mine = await store.all(); mine.sort((a, b) => a.created - b.created); slabs = [...BUILTIN, ...mine]; } catch (e) { /* private mode: built-in only */ }

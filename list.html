@@ -29,7 +29,7 @@ h1 { margin: 12px 0 2px; font: 800 30px/1.1 Poppins, sans-serif; letter-spacing:
 .pr { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; } .pr label { font: 700 12px Poppins, sans-serif; color: var(--muted); }
 .pr input { width: 120px; padding: 9px 10px; border: 1.5px solid var(--line); border-radius: 12px; font: 700 15px Poppins, sans-serif; text-align: right; }
 .fin { text-align: right; } .fin b { display: block; font: 800 20px Poppins, sans-serif; color: var(--red); } .fin small { color: var(--muted); font-size: 11px; }
-.rm { float: right; border: 0; background: none; color: #999; font-size: 18px; line-height: 1; }
+.rm { float: right; margin-left: 8px; padding: 6px 12px; border: 1.5px solid rgba(232,0,18,.35); border-radius: 99px; background: #fff; color: var(--red); font: 800 12px Poppins, sans-serif; }
 .inv h2 { color: var(--ink); font-size: 18px; letter-spacing: .12em; } .meta { display: flex; justify-content: space-between; gap: 8px; margin: 0 0 10px; color: var(--muted); font-size: 12px; }
 .meta input, .inv .f input { width: 100%; padding: 8px 10px; border: 1.5px solid var(--line); border-radius: 10px; font: 600 13px Poppins, sans-serif; } .inv .f { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
 table { width: 100%; border-collapse: collapse; font-size: 12.5px; } th { text-align: left; padding: 6px 4px; border-bottom: 2px solid var(--ink); font: 800 10.5px Poppins, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); } th:not(:first-child), td:not(:first-child) { text-align: right; white-space: nowrap; }
@@ -77,7 +77,7 @@ function drawRows() {
   const rows = $("rows"); rows.textContent = ""; const items = L.all();
   if (!items.length) { const c = el("div", "card empty", "Your list is empty. Add slabs from your vault, upload a slab, or tap “Add to vendor list” on any slab’s Market tab."); rows.append(c); return; }
   items.forEach((it) => {
-    const c = calc(it), card = el("div", "card"), row = el("div", "row"), rm = el("button", "rm", "✕"); rm.type = "button"; rm.setAttribute("aria-label", "Remove"); rm.onclick = () => { L.remove(it.id); draw(); };
+    const c = calc(it), card = el("div", "card"), row = el("div", "row"), rm = el("button", "rm", "Remove"); rm.type = "button"; rm.setAttribute("aria-label", "Remove " + (it.name || "slab") + " from the list"); rm.onclick = () => { L.remove(it.id); draw(); };
     let ph; if (it.photo) { ph = el("img"); ph.src = it.photo; ph.alt = ""; } else ph = el("div", "ph", "no photo");
     const tx = el("div"); tx.append(rm, el("div", "nm", it.name || "Slab"), el("div", "gr", gradeTxt(it) || "Grade not set"), it.cert ? el("div", "mut", "Cert " + it.cert) : "");
     const mk = el("div", "mk"); if (c.mv) { mk.append("Market ", el("b", "", usd(c.mv))); const sm = el("div", "mut", c.m.meta || ""); mk.append(sm); } else mk.append("No market price yet. Type your price below.");
