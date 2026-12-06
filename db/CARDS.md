@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2436 cards, 30913 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2436 cards, 31020 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20359,6 +20359,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `espeon-ex-prismatic-evolutions-special-illustration-rare-155` · checked 2026-12-07 · -
 
 - **PSA 10**: 27 sales, newest 2026-07-22 at $1,200
+- **PSA 9**: 34 sales, newest 2026-11-16 at $196
 
 ## 2025 Pokémon Prismatic Evolutions Flareon ex #146 Special Illustration Rare
 `flareon-ex-prismatic-evolutions-special-illustration-rare-146` · checked 2026-12-07 · -
@@ -20379,17 +20380,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `leafeon-ex-prismatic-evolutions-special-illustration-rare-144` · checked 2026-12-07 · -
 
 - **PSA 10**: 32 sales, newest 2026-05-01 at $895
+- **PSA 9**: 38 sales, newest 2026-12-01 at $203
 
 ## 2025 Pokémon Prismatic Evolutions Sylveon ex #156 Special Illustration Rare
 `sylveon-ex-prismatic-evolutions-special-illustration-rare-156` · checked 2026-12-07 · -
 
 - **PSA 10**: 67 sales, newest 2026-11-05 at $1,000
+- **PSA 9**: 35 sales, newest 2026-12-02 at $355
 - **BGS 9.5**: 1 sale, newest 2026-02-22 at $650
 
 ## 2025 Pokémon Prismatic Evolutions Umbreon ex #161 Special Illustration Rare
 `umbreon-ex-prismatic-evolutions-special-illustration-rare-161` · checked 2026-12-07 · -
 
-- **PSA 10**: 120 sales, newest 2026-12-05 at $3,800
+- **PSA 10**: 85 sales, newest 2026-12-05 at $3,800
+- **PSA 9**: 35 sales, newest 2026-12-01 at $1,067
 
 ## 2025 Pokémon Prismatic Evolutions Vaporeon ex #149 Special Illustration Rare
 `vaporeon-ex-prismatic-evolutions-special-illustration-rare-149` · checked 2026-12-07 · -
