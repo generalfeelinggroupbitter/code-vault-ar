@@ -1,0 +1,44 @@
+{
+ "id": "ice-rider-calyrex-vmax-chilling-reign-alt-art-203",
+ "name": "2021 Pokémon Chilling Reign Ice Rider Calyrex VMAX #203/198 Alternate Art",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ICE RIDER CALYREX VMAX",
+  "CHILLING REIGN",
+  "#203"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE",
+  "TEST PRINT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2024-10-03",
+   "g": "PSA 9",
+   "usd": 81.59,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-09-15",
+   "g": "PSA 10",
+   "usd": 61.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-02-20",
+   "g": "PSA 10",
+   "usd": 75.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "ebay"
+ ],
+ "note": "",
+ "asOf": "2026-12-06"
+}

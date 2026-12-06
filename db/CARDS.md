@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2317 cards, 28678 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2327 cards, 28771 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19308,6 +19308,64 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 39 sales, newest 2026-11-29 at $1,625
 - **PSA 9**: 6 sales, newest 2026-11-30 at $475
 - **PSA 8**: 1 sale, newest 2026-11-03 at $240
+
+## 2021 Pokémon Chilling Reign Blaziken VMAX #201/198 Alternate Art
+`blaziken-vmax-chilling-reign-alt-art-201` · checked 2026-12-06 · -
+
+- **PSA 10**: 7 sales, newest 2026-06-24 at $835
+- **PSA 9**: 2 sales, newest 2026-11-08 at $300
+
+## 2021 Pokémon Chilling Reign Galarian Articuno V #170/198 Alternate Art
+`galarian-articuno-v-chilling-reign-alt-art-170` · checked 2026-12-06 · -
+
+- **PSA 10**: 7 sales, newest 2025-07-22 at $154
+- **PSA 9**: 2 sales, newest 2024-09-29 at $60
+
+## 2021 Pokémon Chilling Reign Galarian Moltres V #177/198 Alternate Art
+`galarian-moltres-v-chilling-reign-alt-art-177` · checked 2026-12-06 · -
+
+- **PSA 10**: 9 sales, newest 2026-06-04 at $618
+- **PSA 9**: 7 sales, newest 2025-04-26 at $176
+
+## 2021 Pokémon Chilling Reign Galarian Rapidash V #168/198 Alternate Art
+`galarian-rapidash-v-chilling-reign-alt-art-168` · checked 2026-12-06 · -
+
+- **PSA 10**: 9 sales, newest 2026-11-04 at $260
+- **PSA 9**: 3 sales, newest 2024-07-22 at $51
+
+## 2021 Pokémon Chilling Reign Galarian Slowking V #179/198 Alternate Art
+`galarian-slowking-v-chilling-reign-alt-art-179` · checked 2026-12-06 · -
+
+- **PSA 10**: 9 sales, newest 2026-11-07 at $295
+
+## 2021 Pokémon Chilling Reign Galarian Zapdos V #174/198 Alternate Art
+`galarian-zapdos-v-chilling-reign-alt-art-174` · checked 2026-12-06 · -
+
+- **PSA 10**: 6 sales, newest 2026-05-22 at $200
+- **PSA 9**: 2 sales, newest 2026-06-03 at $72
+
+## 2021 Pokémon Chilling Reign Ice Rider Calyrex VMAX #203/198 Alternate Art
+`ice-rider-calyrex-vmax-chilling-reign-alt-art-203` · checked 2026-12-06 · -
+
+- **PSA 10**: 2 sales, newest 2024-09-15 at $62
+- **PSA 9**: 1 sale, newest 2024-10-03 at $82
+
+## 2021 Pokémon Chilling Reign Shadow Rider Calyrex VMAX #205/198 Alternate Art
+`shadow-rider-calyrex-vmax-chilling-reign-alt-art-205` · checked 2026-12-06 · -
+
+- **PSA 10**: 4 sales, newest 2026-04-03 at $130
+- **PSA 9**: 1 sale, newest 2024-10-03 at $70
+
+## 2021 Pokémon Chilling Reign Tornadus V #185/198 Alternate Art
+`tornadus-v-chilling-reign-alt-art-185` · checked 2026-12-06 · -
+
+- **PSA 10**: 6 sales, newest 2026-09-19 at $100
+
+## 2021 Pokémon Chilling Reign Zeraora V #166/198 Alternate Art
+`zeraora-v-chilling-reign-alt-art-166` · checked 2026-12-06 · -
+
+- **PSA 10**: 11 sales, newest 2026-09-06 at $222
+- **PSA 9**: 5 sales, newest 2026-06-04 at $110
 
 ## 2021 Pokémon Evolving Skies Dragonite V #192/203 Alternate Art
 `dragonite-v-evolving-skies-alt-art-192` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive)
