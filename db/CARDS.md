@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2395 cards, 30180 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2398 cards, 30294 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20180,6 +20180,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 5 sales, newest 2026-11-30 at $870
 - **BGS 9.5**: 1 sale, newest 2026-07-10 at $1,406
 - **CGC 10 Pristine**: 1 sale, newest 2026-11-16 at $1,800
+
+## 2024 Pokémon Temporal Forces Gouging Fire ex #204 Special Illustration Rare
+`gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-07 · -
+
+- **PSA 10**: 38 sales, newest 2026-12-04 at $130
+
+## 2024 Pokémon Temporal Forces Raging Bolt ex #208 Special Illustration Rare
+`raging-bolt-ex-temporal-forces-special-illustration-rare-208` · checked 2026-12-07 · -
+
+- **PSA 10**: 36 sales, newest 2026-05-18 at $295
+
+## 2024 Pokémon Temporal Forces Walking Wake ex #205 Special Illustration Rare
+`walking-wake-ex-temporal-forces-special-illustration-rare-205` · checked 2026-12-07 · -
+
+- **PSA 10**: 39 sales, newest 2026-10-21 at $150
+- **PSA 9**: 1 sale, newest 2026-06-11 at $80
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year)
