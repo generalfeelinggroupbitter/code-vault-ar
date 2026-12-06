@@ -31,6 +31,12 @@
    "g": "PSA 10",
    "usd": 105,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-02-17",
+   "g": "PSA 9",
+   "usd": 66.99,
+   "v": "eBay (buy now)"
   }
  ],
  "sources": [
@@ -41,5 +47,5 @@
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",
- "note": "eBay PSA 10 single sales 2024-25 (set search offsets 200-350); newest 2026 sales not yet read."
+ "note": "eBay PSA 10/9 single sales 2024-25 (set search); newest 2026 sales not yet read."
 }
