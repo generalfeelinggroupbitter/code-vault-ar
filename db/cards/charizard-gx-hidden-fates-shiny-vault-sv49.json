@@ -21,6 +21,18 @@
    "v": "Alt (buy now)"
   },
   {
+   "d": "2025-05-23",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-29",
+   "g": "PSA 10",
+   "usd": 925.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-02-24",
    "g": "PSA 10",
    "usd": 999.99,
@@ -58,12 +70,10 @@
   }
  ],
  "sources": [
-  "eBay (3-year)",
-  "Alt"
+  "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
-  "Alt"
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",

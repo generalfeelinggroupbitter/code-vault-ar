@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2363 cards, 29233 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2363 cards, 29258 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19305,22 +19305,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2019 Pokémon Hidden Fates Altaria GX #SV77/SV94 Shiny Vault Holo
 `altaria-gx-hidden-fates-shiny-vault-sv77` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2025-07-30 at $90
+- **PSA 10**: 3 sales, newest 2025-07-30 at $90
 
 ## 2019 Pokémon Hidden Fates Articuno GX #SV54/SV94 Shiny Vault Holo
 `articuno-gx-hidden-fates-shiny-vault-sv54` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 3 sales, newest 2025-07-28 at $91
+- **PSA 10**: 5 sales, newest 2025-07-28 at $91
 
 ## 2019 Pokémon Hidden Fates Banette GX #SV61/SV94 Shiny Vault Holo
 `banette-gx-hidden-fates-shiny-vault-sv61` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2025-07-21 at $52
+- **PSA 10**: 3 sales, newest 2025-08-23 at $60
 
 ## 2019 Pokémon Hidden Fates Charizard GX #SV49/SV94 Shiny Vault Holo
-`charizard-gx-hidden-fates-shiny-vault-sv49` · checked 2026-12-06 · eBay (3-year), Alt
+`charizard-gx-hidden-fates-shiny-vault-sv49` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 3 sales, newest 2025-02-24 at $1,000
+- **PSA 10**: 5 sales, newest 2025-05-23 at $850
 - **PSA 9**: 3 sales, newest 2025-02-10 at $450
 - **BGS 9**: 1 sale, newest 2026-12-05 at $650
 
@@ -19336,10 +19336,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2025-08-04 at $70
 
 ## 2019 Pokémon Hidden Fates Espeon GX #SV60/SV94 Shiny Vault Holo
-`espeon-gx-hidden-fates-shiny-vault-sv60` · checked 2026-12-06 · eBay (3-year), Alt
+`espeon-gx-hidden-fates-shiny-vault-sv60` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 3 sales, newest 2025-06-28 at $209
-- **PSA 9**: 3 sales, newest 2026-12-05 at $102
+- **PSA 10**: 6 sales, newest 2025-06-28 at $209
+- **PSA 9**: 4 sales, newest 2026-12-05 at $102
 - **CGC 10**: 1 sale, newest 2024-12-03 at $80
 
 ## 2019 Pokémon Hidden Fates Garchomp #SV40/SV94 Shiny Vault Holo
@@ -19350,30 +19350,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2019 Pokémon Hidden Fates Glaceon GX #SV55/SV94 Shiny Vault Holo
 `glaceon-gx-hidden-fates-shiny-vault-sv55` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2025-08-12 at $106
+- **PSA 10**: 7 sales, newest 2025-08-29 at $145
 - **CGC 9**: 1 sale, newest 2025-09-15 at $50
 
 ## 2019 Pokémon Hidden Fates Greninja GX #SV56/SV94 Shiny Vault Holo
 `greninja-gx-hidden-fates-shiny-vault-sv56` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2025-05-27 at $120
+- **PSA 10**: 2 sales, newest 2025-05-31 at $170
 - **PSA 9**: 1 sale, newest 2025-03-13 at $55
 
 ## 2019 Pokémon Hidden Fates Ho-Oh GX #SV50/SV94 Shiny Vault Holo
 `ho-oh-gx-hidden-fates-shiny-vault-sv50` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2025-08-29 at $106
+- **PSA 10**: 5 sales, newest 2025-08-29 at $106
 - **PSA 9**: 1 sale, newest 2025-09-10 at $50
 
 ## 2019 Pokémon Hidden Fates Leafeon GX #SV46/SV94 Shiny Vault Holo
 `leafeon-gx-hidden-fates-shiny-vault-sv46` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2025-08-20 at $190
+- **PSA 10**: 8 sales, newest 2025-08-29 at $240
 
 ## 2019 Pokémon Hidden Fates Lucario GX #SV64/SV94 Shiny Vault Holo
 `lucario-gx-hidden-fates-shiny-vault-sv64` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 9**: 1 sale, newest 2025-09-11 at $70
+- **PSA 10**: 1 sale, newest 2025-04-27 at $135
+- **PSA 9**: 2 sales, newest 2025-09-11 at $70
 
 ## 2019 Pokémon Hidden Fates Lycanroc GX #SV67/SV94 Shiny Vault Holo
 `lycanroc-gx-hidden-fates-shiny-vault-sv67` · checked 2026-12-06 · eBay (3-year)
@@ -19410,7 +19411,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2019 Pokémon Hidden Fates Sylveon GX #SV76/SV94 Shiny Vault Holo
 `sylveon-gx-hidden-fates-shiny-vault-sv76` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 2 sales, newest 2025-02-09 at $240
+- **PSA 10**: 4 sales, newest 2025-05-01 at $270
 
 ## 2019 Pokémon Hidden Fates Tapu Bulu GX #SV91/SV94 Shiny Vault Holo
 `tapu-bulu-gx-hidden-fates-shiny-vault-sv91` · checked 2026-12-06 · eBay (3-year)
@@ -19420,7 +19421,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2019 Pokémon Hidden Fates Umbreon GX #SV69/SV94 Shiny Vault Holo
 `umbreon-gx-hidden-fates-shiny-vault-sv69` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 7 sales, newest 2025-09-19 at $500
+- **PSA 10**: 9 sales, newest 2025-09-19 at $500
+- **PSA 9**: 1 sale, newest 2025-07-15 at $180
 
 ## 2019 Pokémon Hidden Fates Zygarde GX #SV65/SV94 Shiny Vault Holo
 `zygarde-gx-hidden-fates-shiny-vault-sv65` · checked 2026-12-06 · eBay (3-year)

@@ -21,15 +21,33 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2025-07-29",
+   "g": "PSA 9",
+   "usd": 109.99,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-06-28",
    "g": "PSA 10",
    "usd": 209,
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-06-12",
+   "g": "PSA 10",
+   "usd": 230.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-05-03",
    "g": "PSA 9",
    "usd": 100,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-03-19",
+   "g": "PSA 10",
+   "usd": 169.99,
    "v": "eBay (buy now)"
   },
   {
@@ -51,6 +69,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2024-10-23",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2024-08-16",
    "g": "PSA 9",
    "usd": 64.95,
@@ -58,12 +82,10 @@
   }
  ],
  "sources": [
-  "eBay (3-year)",
-  "Alt"
+  "eBay (3-year)"
  ],
  "searched": [
-  "eBay",
-  "Alt"
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",

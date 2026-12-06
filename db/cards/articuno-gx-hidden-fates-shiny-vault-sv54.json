@@ -31,6 +31,18 @@
    "g": "PSA 10",
    "usd": 100,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-03-22",
+   "g": "PSA 10",
+   "usd": 80.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-18",
+   "g": "PSA 10",
+   "usd": 65.0,
+   "v": "eBay (buy now)"
   }
  ],
  "sources": [

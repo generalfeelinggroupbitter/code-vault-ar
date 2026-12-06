@@ -39,6 +39,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-07-15",
+   "g": "PSA 9",
+   "usd": 180.0,
+   "v": "eBay (buy now)"
+  },
+  {
    "d": "2025-06-19",
    "g": "PSA 10",
    "usd": 450,
@@ -55,6 +61,18 @@
    "g": "PSA 10",
    "usd": 439.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-05-10",
+   "g": "PSA 10",
+   "usd": 400.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-05-05",
+   "g": "PSA 10",
+   "usd": 410.0,
+   "v": "eBay (buy now)"
   }
  ],
  "sources": [
@@ -65,5 +83,5 @@
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",
- "note": "eBay PSA 10 single sales 2024-25 (set search offsets 200-350); newest 2026 sales not yet read."
+ "note": "PSA 10 $400 (2025-05-10) and $410 (2025-05-05) are more than 2x the $189 PSA 10 sale of 2024-09-28 (not graded in title); lot page not checked."
 }
