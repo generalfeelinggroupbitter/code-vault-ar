@@ -1,0 +1,38 @@
+{
+ "id": "alolan-ninetales-gx-hidden-fates-shiny-vault-sv53",
+ "name": "2019 Pokémon Hidden Fates Alolan Ninetales GX #SV53/SV94 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "NINETALES",
+  "HIDDEN FATES",
+  "SV53"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 153.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 175.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "sources": [
+  "Fanatics sales history"
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "why": "other-grades",
+ "asOf": "2026-12-06"
+}

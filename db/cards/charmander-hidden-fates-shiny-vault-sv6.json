@@ -1,0 +1,38 @@
+{
+ "id": "charmander-hidden-fates-shiny-vault-sv6",
+ "name": "2019 Pokémon Hidden Fates Charmander #SV6/SV94 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "CHARMANDER",
+  "HIDDEN FATES",
+  "SV6"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 186.0,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 150.0,
+   "v": "Fanatics (auction, with premium)"
+  }
+ ],
+ "sources": [
+  "Fanatics sales history"
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "why": "other-grades",
+ "asOf": "2026-12-06"
+}
