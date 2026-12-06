@@ -1,0 +1,57 @@
+{
+ "id": "mega-latias-ex-sar-japanese-mega-symphonia-88",
+ "name": "2025 Pokémon Japanese Mega Symphonia Mega Latias ex #088 SAR",
+ "game": "pokemon",
+ "match": [
+  "LATIAS",
+  "JAPANESE",
+  "MEGA SYMPHONIA",
+  "88"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 54.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-06-11",
+   "g": "PSA 9",
+   "usd": 50.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-11",
+   "g": "PSA 9",
+   "usd": 54.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-24",
+   "g": "CGC 9",
+   "usd": 66.45,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-15",
+   "g": "CGC 9",
+   "usd": 60.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

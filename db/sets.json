@@ -922,8 +922,10 @@
    "set": "Japanese Mega Brave / Mega Symphonia and later",
    "year": 2025,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-07",
+   "cards": 7
   },
   {
    "set": "Japanese Pokémon Center promos (modern)",

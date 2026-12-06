@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2666 cards, 32883 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2673 cards, 32916 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21598,6 +21598,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-03-23 at $71
 - **CGC 10**: 1 sale, newest 2026-12-03 at $50
 - **CGC Pristine 10**: 1 sale, newest 2026-11-21 at $85
+
+## 2025 Pokémon Japanese Mega Brave Bulbasaur #064 AR
+`bulbasaur-ar-japanese-mega-brave-64` · checked 2026-12-07 · -
+
+- **BGS 10 Pristine**: 1 sale, newest 2026-12-03 at $110
+
+## 2025 Pokémon Japanese Mega Brave Mega Venusaur ex #087 SAR
+`mega-venusaur-ex-sar-japanese-mega-brave-87` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-06 at $75
+
+## 2025 Pokémon Japanese Mega Symphonia Acerola's Mischief #090 SAR
+`acerolas-mischief-sar-japanese-mega-symphonia-90` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $73
+- **PSA 9**: 3 sales, newest 2026-08-15 at $85
+
+## 2025 Pokémon Japanese Mega Symphonia Mega Gardevoir ex #087 SAR
+`mega-gardevoir-ex-sar-japanese-mega-symphonia-87` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-03 at $113
+- **PSA 9**: 15 sales, newest 2026-11-07 at $94
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $85
+
+## 2025 Pokémon Japanese Mega Symphonia Mega Gardevoir ex #092 UR
+`mega-gardevoir-ex-ur-japanese-mega-symphonia-92` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-03-16 at $415
+- **BGS 9.5**: 1 sale, newest 2026-12-03 at $135
+
+## 2025 Pokémon Japanese Mega Symphonia Mega Latias ex #088 SAR
+`mega-latias-ex-sar-japanese-mega-symphonia-88` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $54
+- **PSA 9**: 2 sales, newest 2026-06-11 at $50
+- **CGC 9**: 2 sales, newest 2025-10-24 at $66
+
+## 2025 Pokémon Japanese Mega Symphonia Wally's Compassion #091 SAR
+`wallys-compassion-sar-japanese-mega-symphonia-91` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $50
 
 ## 2025 Pokémon Japanese White Flare Druddigon #150 AR
 `druddigon-ar-japanese-white-flare-150` · checked 2026-12-07 · -
