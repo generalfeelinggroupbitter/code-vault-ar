@@ -1,0 +1,40 @@
+{
+ "id": "jolteon-ex-prismatic-evolutions-special-illustration-rare-153",
+ "name": "2025 Pokémon Prismatic Evolutions Jolteon ex #153 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "JOLTEON EX",
+  "PRISMATIC EVOLUTIONS",
+  "153"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-10-21",
+   "g": "PSA 10",
+   "usd": 598.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-04",
+   "g": "PSA 10",
+   "usd": 675.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-15",
+   "g": "PSA 10",
+   "usd": 486.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

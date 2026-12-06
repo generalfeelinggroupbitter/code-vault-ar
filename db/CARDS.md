@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2432 cards, 30860 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2436 cards, 30913 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20360,6 +20360,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 27 sales, newest 2026-07-22 at $1,200
 
+## 2025 Pokémon Prismatic Evolutions Flareon ex #146 Special Illustration Rare
+`flareon-ex-prismatic-evolutions-special-illustration-rare-146` · checked 2026-12-07 · -
+
+- **PSA 10**: 14 sales, newest 2025-11-16 at $650
+
+## 2025 Pokémon Prismatic Evolutions Glaceon ex #150 Special Illustration Rare
+`glaceon-ex-prismatic-evolutions-special-illustration-rare-150` · checked 2026-12-07 · -
+
+- **PSA 10**: 26 sales, newest 2026-07-01 at $900
+
+## 2025 Pokémon Prismatic Evolutions Jolteon ex #153 Special Illustration Rare
+`jolteon-ex-prismatic-evolutions-special-illustration-rare-153` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2025-10-21 at $598
+
 ## 2025 Pokémon Prismatic Evolutions Leafeon ex #144 Special Illustration Rare
 `leafeon-ex-prismatic-evolutions-special-illustration-rare-144` · checked 2026-12-07 · -
 
@@ -20375,6 +20390,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `umbreon-ex-prismatic-evolutions-special-illustration-rare-161` · checked 2026-12-07 · -
 
 - **PSA 10**: 120 sales, newest 2026-12-05 at $3,800
+
+## 2025 Pokémon Prismatic Evolutions Vaporeon ex #149 Special Illustration Rare
+`vaporeon-ex-prismatic-evolutions-special-illustration-rare-149` · checked 2026-12-07 · -
+
+- **PSA 10**: 9 sales, newest 2026-01-06 at $1,050
+- **CGC 10**: 1 sale, newest 2026-05-09 at $375
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year)
