@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2299 cards, 26923 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2299 cards, 26993 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19329,12 +19329,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-24 at $600
 
 ## 2022 Pokémon Brilliant Stars Charizard V #154 Alternate Art
-`charizard-v-brilliant-stars-154` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`charizard-v-brilliant-stars-154` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
 
-- **PSA 10**: 19 sales, newest 2026-11-27 at $670
-- **PSA 9**: 16 sales, newest 2026-11-29 at $250
-- **PSA 8**: 3 sales, newest 2026-07-13 at $265
-- **CGC 10**: 6 sales, newest 2026-10-10 at $410
+- **PSA 10**: 51 sales, newest 2026-11-27 at $670
+- **PSA 9**: 56 sales, newest 2026-11-29 at $250
+- **PSA 8**: 2 sales, newest 2026-07-13 at $265
+- **CGC 10**: 5 sales, newest 2026-10-10 at $410
 - **CGC 9.5**: 1 sale, newest 2026-07-06 at $435
 - **CGC 9**: 3 sales, newest 2026-11-26 at $218
 - **CGC Pristine 10**: 2 sales, newest 2026-12-02 at $900
