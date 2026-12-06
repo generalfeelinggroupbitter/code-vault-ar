@@ -1,0 +1,61 @@
+{
+ "id": "charizard-japanese-vmax-climax-holo-017",
+ "name": "-",
+ "game": "pokemon",
+ "match": [
+  "-"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 56.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 55.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 64.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2022-05-24",
+   "g": "CGC 10",
+   "usd": 159.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2022-04-12",
+   "g": "CGC 10 Pristine",
+   "usd": 222.0,
+   "v": "Heritage"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "note": "Set-level sweep 2026-12-07 (Alt/Goldin set searches not productive; eBay per card for the main chase cards only).",
+ "asOf": "2026-12-07"
+}

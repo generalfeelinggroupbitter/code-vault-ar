@@ -1,8 +1,15 @@
 # Code Vault comps database
 
-2455 cards, 31786 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2463 cards, 31846 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
+
+## -
+`charizard-japanese-vmax-climax-holo-017` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-04 at $56
+- **CGC 10**: 1 sale, newest 2022-05-24 at $159
+- **CGC 10 Pristine**: 1 sale, newest 2022-04-12 at $222
 
 ## 1995 Pokémon Japanese Topsun Blue Back Abra (no number)
 `abra-japanese-topsun-blue-back` · checked 2026-12-05 · -
@@ -19802,6 +19809,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `vaporeon-v-japanese-eevee-heroes-alt-art-075` · checked 2026-12-07 · -
 
 - **PSA 10**: 4 sales, newest 2025-06-04 at $153
+
+## 2021 Pokémon Japanese VMAX Climax Acerola's Premonition #255/184 Full Art
+`acerolas-premonition-japanese-vmax-climax-full-art-255` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $60
+
+## 2021 Pokémon Japanese VMAX Climax Charizard CHR #187/184
+`charizard-chr-japanese-vmax-climax-187` · checked 2026-12-07 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-04 at $90
+
+## 2021 Pokémon Japanese VMAX Climax Gloria #276/184 Full Art
+`gloria-japanese-vmax-climax-full-art-276` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $58
+
+## 2021 Pokémon Japanese VMAX Climax Pikachu V #222/184 CSR
+`pikachu-v-japanese-vmax-climax-csr-222` · checked 2026-12-07 · -
+
+- **CGC 10 Pristine**: 1 sale, newest 2026-12-02 at $200
+
+## 2021 Pokémon Japanese VMAX Climax Pikachu VMAX #223/184 CSR
+`pikachu-vmax-japanese-vmax-climax-csr-223` · checked 2026-12-07 · -
+> ⚠️ PSA 10 sale of $402 on 2024-03-28 is far from the usual $77 (left out of the price)
+
+- **PSA 10**: 26 sales, newest 2026-11-11 at $210
+- **PSA 9**: 3 sales, newest 2026-07-17 at $125
+- **PSA 8**: 1 sale, newest 2026-09-06 at $56
+- **CGC 9.5**: 1 sale, newest 2024-07-07 at $50
+
+## 2021 Pokémon Japanese VMAX Climax Rayquaza VMAX #252/184 CSR
+`rayquaza-vmax-japanese-vmax-climax-csr-252` · checked 2026-12-07 · -
+
+- **PSA 10**: 11 sales, newest 2026-11-19 at $175
+
+## 2021 Pokémon Japanese VMAX Climax Zekrom CHR #195/184
+`zekrom-chr-japanese-vmax-climax-195` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $84
 
 ## 2021 Pokémon Shining Fates Arctozolt #SV046/SV122 Shiny Vault Holo
 `arctozolt-shining-fates-shiny-vault-sv046` · checked 2026-12-06 · eBay (3-year)

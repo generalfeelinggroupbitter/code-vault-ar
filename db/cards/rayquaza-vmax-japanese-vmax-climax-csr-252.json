@@ -1,0 +1,93 @@
+{
+ "id": "rayquaza-vmax-japanese-vmax-climax-csr-252",
+ "name": "2021 Pokémon Japanese VMAX Climax Rayquaza VMAX #252/184 CSR",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA VMAX",
+  "JAPANESE",
+  "VMAX CLIMAX"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 175.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 10",
+   "usd": 350.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-08-26",
+   "g": "PSA 10",
+   "usd": 129.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-26",
+   "g": "PSA 10",
+   "usd": 110.7,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-28",
+   "g": "PSA 10",
+   "usd": 105.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-12",
+   "g": "PSA 10",
+   "usd": 107.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-28",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-27",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-10",
+   "g": "PSA 10",
+   "usd": 99.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-14",
+   "g": "PSA 10",
+   "usd": 52.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-07-20",
+   "g": "PSA 10",
+   "usd": 64.99,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "note": "Set-level sweep 2026-12-07 (Alt/Goldin set searches not productive; eBay per card for the main chase cards only).",
+ "asOf": "2026-12-07"
+}
