@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2310 cards, 28260 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2311 cards, 28380 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19519,6 +19519,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-12-02 at $24
 - **CGC 8**: 2 sales, newest 2026-10-12 at $20
 - **CGC Pristine 10**: 8 sales, newest 2026-11-10 at $61
+
+## 2022 Pokémon Lost Origin Giratina V #186/196 Alternate Art
+`giratina-v-lost-origin-alt-art-186` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 77 sales, newest 2026-10-28 at $3,499
+- **PSA 9**: 43 sales, newest 2026-10-02 at $915
 
 ## 2023 Pokémon Crown Zenith Arceus VSTAR #GG70 Galarian Gallery
 `arceus-vstar-crown-zenith-gg70` · checked 2026-12-06 · Goldin, Heritage
