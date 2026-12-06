@@ -1,0 +1,35 @@
+{
+ "id": "shaymin-vstar-japanese-star-birth-holo-013",
+ "name": "2022 Pokémon Japanese Star Birth Shaymin VSTAR #013/100 Holo",
+ "game": "pokemon",
+ "match": [
+  "SHAYMIN",
+  "VSTAR",
+  "JAPANESE",
+  "STAR BIRTH",
+  "013"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2023-11-03",
+   "g": "BGS Black Label 10",
+   "usd": 104.0,
+   "v": "Goldin"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "Set sweep: Alt/Fanatics/Goldin/Heritage at set level, eBay per card (offset 0)."
+}

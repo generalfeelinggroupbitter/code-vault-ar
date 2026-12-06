@@ -1,0 +1,60 @@
+{
+ "id": "charizard-vstar-japanese-star-birth-holo-015",
+ "name": "2022 Pokémon Japanese Star Birth Charizard VSTAR #015/100 Holo",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "VSTAR",
+  "JAPANESE",
+  "STAR BIRTH",
+  "015"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 52.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 62.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 56.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "CGC Pristine 10",
+   "usd": 67.0,
+   "v": "Goldin"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay",
+  "Alt (buy now)"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "Set sweep: Alt/Fanatics/Goldin/Heritage at set level, eBay per card (offset 0)."
+}

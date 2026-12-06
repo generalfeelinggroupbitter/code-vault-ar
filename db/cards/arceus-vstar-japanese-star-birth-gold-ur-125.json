@@ -1,0 +1,53 @@
+{
+ "id": "arceus-vstar-japanese-star-birth-gold-ur-125",
+ "name": "2022 Pokémon Japanese Star Birth Arceus VSTAR #125/100 Gold UR",
+ "game": "pokemon",
+ "match": [
+  "ARCEUS",
+  "VSTAR",
+  "JAPANESE",
+  "STAR BIRTH",
+  "125"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 54.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "PSA 10",
+   "usd": 68.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-26",
+   "g": "PSA 10",
+   "usd": 66.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-06",
+   "g": "PSA 10",
+   "usd": 59.99,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "Set sweep: Alt/Fanatics/Goldin/Heritage at set level, eBay per card (offset 0)."
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2479 cards, 32124 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2489 cards, 32236 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20124,6 +20124,64 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC 10**: 1 sale, newest 2026-11-21 at $88
 - **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $500
+
+## 2022 Pokémon Japanese Star Birth Arceus V #112/100 Alt Art
+`arceus-v-japanese-star-birth-alt-art-112` · checked 2026-12-07 · -
+
+- **PSA 10**: 34 sales, newest 2026-12-04 at $145
+- **PSA 9**: 1 sale, newest 2026-04-26 at $90
+
+## 2022 Pokémon Japanese Star Birth Arceus VSTAR #120/100 Hyper Rare
+`arceus-vstar-japanese-star-birth-hyper-rare-120` · checked 2026-12-07 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-04 at $50
+
+## 2022 Pokémon Japanese Star Birth Arceus VSTAR #125/100 Gold UR
+`arceus-vstar-japanese-star-birth-gold-ur-125` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-10-21 at $54
+
+## 2022 Pokémon Japanese Star Birth Charizard V #014/100 Holo
+`charizard-v-japanese-star-birth-holo-014` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 3 sales, newest 2026-12-05 at $58
+
+## 2022 Pokémon Japanese Star Birth Charizard V #102/100 Full Art
+`charizard-v-japanese-star-birth-full-art-102` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $99
+
+## 2022 Pokémon Japanese Star Birth Charizard V #103/100 Alt Art
+`charizard-v-japanese-star-birth-alt-art-103` · checked 2026-12-07 · -
+> ⚠️ PSA 10 sale of $2,068 on 2026-01-15 is far from the usual $310 (left out of the price)
+
+- **PSA 10**: 19 sales, newest 2026-12-03 at $239
+- **PSA 9**: 4 sales, newest 2026-05-24 at $176
+- **PSA 8**: 2 sales, newest 2026-05-24 at $164
+- **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $218
+
+## 2022 Pokémon Japanese Star Birth Charizard VSTAR #015/100 Holo
+`charizard-vstar-japanese-star-birth-holo-015` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-05 at $60
+- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $52
+
+## 2022 Pokémon Japanese Star Birth Charizard VSTAR #118/100 Hyper Rare
+`charizard-vstar-japanese-star-birth-hyper-rare-118` · checked 2026-12-07 · -
+> ⚠️ PSA 10 sale of $1,000 on 2026-03-16 is far from the usual $115 (left out of the price)
+
+- **PSA 10**: 28 sales, newest 2026-11-19 at $128
+- **PSA 9**: 1 sale, newest 2025-01-10 at $50
+
+## 2022 Pokémon Japanese Star Birth Raichu V #106/100 Full Art
+`raichu-v-japanese-star-birth-full-art-106` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $51
+
+## 2022 Pokémon Japanese Star Birth Shaymin VSTAR #013/100 Holo
+`shaymin-vstar-japanese-star-birth-holo-013` · checked 2026-12-07 · -
+
+- **BGS Black Label 10**: 1 sale, newest 2023-11-03 at $104
 
 ## 2022 Pokémon Japanese Sword & Shield S-P Promo Lugia V #324 (Booster Box Bonus Pack)
 `lugia-v-sp-324-get-challenge-jp` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics

@@ -1,0 +1,46 @@
+{
+ "id": "charizard-v-japanese-star-birth-holo-014",
+ "name": "2022 Pokémon Japanese Star Birth Charizard V #014/100 Holo",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "JAPANESE",
+  "STAR BIRTH",
+  "014"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 58.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC Pristine 10",
+   "usd": 51.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2025-10-31",
+   "g": "CGC Pristine 10",
+   "usd": 521.0,
+   "v": "Goldin"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "CGC Pristine 10 $521 (Goldin, 2025-10-31) is about 10x the other CGC Pristine 10 sale on file ($51 Fanatics, 2026-11-25); lot page not checked, kept per owner rule. Set sweep: Alt/Fanatics/Goldin/Heritage at set level, eBay per card (offset 0)."
+}
