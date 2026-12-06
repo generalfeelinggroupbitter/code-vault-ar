@@ -571,7 +571,7 @@ input, textarea, select { font-size: 16px !important; }
   </div>
 </div>
 <div class="flash" id="flash"></div>
-<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realList" type="button">Add</button><button id="realUp" type="button" aria-label="Upload photos to the vendor list">Upload</button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
+<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realList" type="button" hidden>Add</button><button id="realUp" type="button" aria-label="Upload photos to the vendor list">Upload</button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
   <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small><small class="srtip">Tip: on iPhone, tap a box and choose <b>Scan Text</b> to fill it with the camera.</small>
     <img class="srlabel" id="srLabel" alt="">
@@ -1371,7 +1371,7 @@ let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx 
 const scanCv = document.createElement("canvas");
 const GUIDE = /hold your slab|point the camera|bring the label|fill the frame/i;   // alignment tips stay hidden
 function listSlab() { return realId ? (infoSlab && infoSlab.id === realId ? infoSlab : slabs.find((q) => q.id === realId)) : null; }
-function syncListBtn() { const b = $("realList"); if (!b || !window.CVList) return; b.disabled = false; b.textContent = realId && window.CVList.has(realId) ? "✓ Added" : "Add"; }
+function syncListBtn() { const b = $("realList"); if (!b || !window.CVList) return; b.hidden = !realId || /^cert-/.test(realId); b.disabled = false; b.textContent = realId && window.CVList.has(realId) ? "✓ Added" : "Add"; }
 $("realUp").addEventListener("click", () => { location.href = "list.html?upload=1"; });
 $("realList").addEventListener("click", async () => {
   const s = listSlab(), b = $("realList"); if (!window.CVList) return; if (!s) { toast("Scan a slab first, then tap Add"); return; } if (window.CVList.has(s.id)) { location.href = "list.html"; return; }
