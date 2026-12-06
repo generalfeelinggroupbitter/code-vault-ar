@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2443 cards, 31468 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2455 cards, 31786 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19724,6 +19724,84 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $138
 - **BGS 9**: 1 sale, newest 2023-02-10 at $67
 - **CGC Pristine 10**: 1 sale, newest 2026-10-21 at $460
+
+## 2021 Pokémon Japanese Eevee Heroes Eeveelution Set Promo Espeon VMAX #189/S-P
+`espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p` · checked 2026-12-07 · -
+
+- **PSA 10**: 34 sales, newest 2026-12-05 at $350
+- **CGC 10**: 1 sale, newest 2026-11-20 at $234
+- **CGC 9.5**: 1 sale, newest 2025-11-26 at $179
+
+## 2021 Pokémon Japanese Eevee Heroes Espeon V #081/069 Alt Art
+`espeon-v-japanese-eevee-heroes-alt-art-081` · checked 2026-12-07 · -
+
+- **PSA 10**: 29 sales, newest 2026-12-04 at $280
+- **PSA 9**: 3 sales, newest 2026-08-03 at $131
+- **PSA 8**: 1 sale, newest 2026-11-29 at $102
+
+## 2021 Pokémon Japanese Eevee Heroes Flareon V #073/069 Alt Art
+`flareon-v-japanese-eevee-heroes-alt-art-073` · checked 2026-12-07 · -
+
+- **PSA 10**: 21 sales, newest 2026-12-05 at $194
+- **CGC 10**: 1 sale, newest 2025-05-10 at $55
+
+## 2021 Pokémon Japanese Eevee Heroes Glaceon V #077/069 Alt Art
+`glaceon-v-japanese-eevee-heroes-alt-art-077` · checked 2026-12-07 · -
+
+- **PSA 10**: 31 sales, newest 2026-12-05 at $165
+- **PSA 9**: 6 sales, newest 2026-12-01 at $83
+- **PSA 8**: 2 sales, newest 2026-02-28 at $90
+
+## 2021 Pokémon Japanese Eevee Heroes Jolteon V #079/069 Alt Art
+`jolteon-v-japanese-eevee-heroes-alt-art-079` · checked 2026-12-07 · -
+
+- **PSA 10**: 32 sales, newest 2026-10-31 at $168
+- **PSA 9**: 6 sales, newest 2026-10-25 at $68
+- **CGC 10**: 1 sale, newest 2025-06-17 at $125
+
+## 2021 Pokémon Japanese Eevee Heroes Leafeon V #071/069 Alt Art
+`leafeon-v-japanese-eevee-heroes-alt-art-071` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2025-02-06 at $140
+
+## 2021 Pokémon Japanese Eevee Heroes Sylveon V #083/069 Alt Art
+`sylveon-v-japanese-eevee-heroes-alt-art-083` · checked 2026-12-07 · -
+
+- **PSA 10**: 36 sales, newest 2026-12-04 at $171
+- **PSA 9**: 1 sale, newest 2024-07-21 at $65
+- **CGC 9**: 1 sale, newest 2026-01-30 at $90
+
+## 2021 Pokémon Japanese Eevee Heroes Sylveon VMAX #093/069 HR
+`sylveon-vmax-japanese-eevee-heroes-093` · checked 2026-12-07 · -
+
+- **PSA 10**: 35 sales, newest 2026-11-20 at $1,155
+- **PSA 9**: 5 sales, newest 2025-12-18 at $460
+
+## 2021 Pokémon Japanese Eevee Heroes Umbreon V #085/069 Alt Art
+`umbreon-v-japanese-eevee-heroes-alt-art-085` · checked 2026-12-07 · -
+
+- **PSA 10**: 26 sales, newest 2026-11-01 at $472
+- **PSA 9**: 4 sales, newest 2026-12-03 at $152
+
+## 2021 Pokémon Japanese Eevee Heroes Umbreon VMAX #048/069 RRR
+`umbreon-vmax-japanese-eevee-heroes-holo-048` · checked 2026-12-07 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-03 at $104
+- **CGC 10 Pristine**: 1 sale, newest 2026-10-17 at $60
+
+## 2021 Pokémon Japanese Eevee Heroes Umbreon VMAX #095/069 Alt Art
+`umbreon-vmax-japanese-eevee-heroes-alt-art-095` · checked 2026-12-07 · -
+
+- **PSA 10**: 19 sales, newest 2026-11-19 at $3,950
+- **PSA 9**: 3 sales, newest 2026-11-24 at $1,275
+- **PSA 8**: 1 sale, newest 2024-03-11 at $280
+- **BGS 10 Black Label**: 1 sale, newest 2026-08-10 at $25,094
+- **BGS 10 Pristine**: 1 sale, newest 2026-03-02 at $4,002
+
+## 2021 Pokémon Japanese Eevee Heroes Vaporeon V #075/069 Alt Art
+`vaporeon-v-japanese-eevee-heroes-alt-art-075` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2025-06-04 at $153
 
 ## 2021 Pokémon Shining Fates Arctozolt #SV046/SV122 Shiny Vault Holo
 `arctozolt-shining-fates-shiny-vault-sv046` · checked 2026-12-06 · eBay (3-year)

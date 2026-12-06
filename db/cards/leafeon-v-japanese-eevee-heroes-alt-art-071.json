@@ -1,0 +1,45 @@
+{
+ "id": "leafeon-v-japanese-eevee-heroes-alt-art-071",
+ "name": "2021 Pokémon Japanese Eevee Heroes Leafeon V #071/069 Alt Art",
+ "game": "pokemon",
+ "match": [
+  "LEAFEON V",
+  "JAPANESE",
+  "EEVEE HEROES"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-02-06",
+   "g": "PSA 10",
+   "usd": 139.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-02-01",
+   "g": "PSA 10",
+   "usd": 135.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-04-24",
+   "g": "PSA 10",
+   "usd": 159.0,
+   "v": "Heritage"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "note": "Set swept 2026-12-07: eBay per card (PSA search, all grades, offset 0, count==1 rows >= $50); Alt, Fanatics, Goldin, Heritage at set level plus Goldin/Heritage for Umbreon VMAX.",
+ "asOf": "2026-12-07"
+}
