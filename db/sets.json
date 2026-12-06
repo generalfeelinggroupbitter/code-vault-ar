@@ -904,8 +904,10 @@
    "set": "Japanese Glory of Team Rocket",
    "year": 2025,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-07",
+   "cards": 8
   },
   {
    "set": "Japanese Black Bolt / White Flare",

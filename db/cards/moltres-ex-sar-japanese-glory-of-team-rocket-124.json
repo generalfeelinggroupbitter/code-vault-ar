@@ -1,0 +1,39 @@
+{
+ "id": "moltres-ex-sar-japanese-glory-of-team-rocket-124",
+ "name": "2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Moltres ex #124 SAR",
+ "game": "pokemon",
+ "match": [
+  "MOLTRES",
+  "JAPANESE",
+  "GLORY OF TEAM ROCKET",
+  "124"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-06-22",
+   "g": "CGC Pristine 10",
+   "usd": 171.0,
+   "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-10-16",
+   "g": "PSA 9",
+   "usd": 117.12,
+   "v": "eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

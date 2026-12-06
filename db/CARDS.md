@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2646 cards, 32842 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2654 cards, 32861 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21482,6 +21482,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `volcanion-ex-sar-japanese-battle-partners-124` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-06-06 at $58
+
+## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Meowth #109 AR
+`meowth-ar-japanese-glory-of-team-rocket-109` · checked 2026-12-07 · -
+
+- **BGS 10**: 1 sale, newest 2026-12-03 at $65
+
+## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Mewtwo ex #114 SR
+`mewtwo-ex-sr-japanese-glory-of-team-rocket-114` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-03 at $184
+
+## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Mewtwo ex #125 SAR
+`mewtwo-ex-sar-japanese-glory-of-team-rocket-125` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-05 at $425
+- **PSA 9**: 3 sales, newest 2026-12-03 at $223
+- **CGC Pristine 10**: 1 sale, newest 2026-11-24 at $324
+
+## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Mewtwo ex #130 UR
+`mewtwo-ex-ur-japanese-glory-of-team-rocket-130` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $84
+
+## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Moltres ex #124 SAR
+`moltres-ex-sar-japanese-glory-of-team-rocket-124` · checked 2026-12-07 · -
+
+- **PSA 9**: 1 sale, newest 2025-10-16 at $117
+- **CGC Pristine 10**: 1 sale, newest 2026-06-22 at $171
+
+## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Nidoking ex #126 SAR
+`nidoking-ex-sar-japanese-glory-of-team-rocket-126` · checked 2026-12-07 · -
+
+- **PSA 9**: 4 sales, newest 2025-11-19 at $76
+
+## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Weezing #105 AR
+`weezing-ar-japanese-glory-of-team-rocket-105` · checked 2026-12-07 · -
+
+- **PSA 9**: 1 sale, newest 2025-10-18 at $50
+
+## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Wobbuffet #103 AR
+`wobbuffet-ar-japanese-glory-of-team-rocket-103` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $65
+- **BGS 10 Black Label**: 1 sale, newest 2026-12-04 at $900
 
 ## 2025 Pokémon Japanese Heat Wave Arena Cynthia's Garchomp ex #80 SR
 `cynthia-s-garchomp-ex-sr-japanese-heat-wave-arena-80` · checked 2026-12-07 · -

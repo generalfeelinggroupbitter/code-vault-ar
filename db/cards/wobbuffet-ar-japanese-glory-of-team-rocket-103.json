@@ -1,0 +1,40 @@
+{
+ "id": "wobbuffet-ar-japanese-glory-of-team-rocket-103",
+ "name": "2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Wobbuffet #103 AR",
+ "game": "pokemon",
+ "match": [
+  "WOBBUFFET",
+  "JAPANESE",
+  "GLORY OF TEAM ROCKET",
+  "103"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 65.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "BGS 10 Black Label",
+   "usd": 900.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "note": "BGS Black Label $900 on 2026-12-04 (Alt auction) is more than 2x the PSA 10 sale ($65); single sale, lot page not checked.",
+ "asOf": "2026-12-07"
+}
