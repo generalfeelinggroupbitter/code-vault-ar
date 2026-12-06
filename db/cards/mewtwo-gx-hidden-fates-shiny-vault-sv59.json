@@ -1,1 +1,127 @@
-{"id": "mewtwo-gx-hidden-fates-shiny-vault-sv59", "name": "2019 Pokémon Hidden Fates Mewtwo GX #SV59/SV94 Shiny Vault Holo", "game": "pokemon", "lang": "en", "nonHolo": false, "match": ["MEWTWO", "HIDDEN FATES", "SV59"], "not": ["JAPANESE"], "certs": {}, "sales": [{"d": "2026-12-06", "g": "BGS 9.5", "usd": 221, "v": "Alt (auction)"}, {"d": "2026-12-05", "g": "CGC Pristine 10", "usd": 285.0, "v": "Fanatics (buy now)"}, {"d": "2026-11-24", "g": "PSA 10", "usd": 319.0, "v": "Fanatics (buy now)"}, {"d": "2026-11-20", "g": "PSA 10", "usd": 309.0, "v": "Fanatics (buy now)"}, {"d": "2026-11-16", "g": "PSA 10", "usd": 252.0, "v": "Fanatics (auction, with premium)"}, {"d": "2026-11-16", "g": "PSA 10", "usd": 264.0, "v": "Fanatics (auction, with premium)"}, {"d": "2026-11-09", "g": "PSA 10", "usd": 300.0, "v": "Fanatics (auction, with premium)"}, {"d": "2026-11-02", "g": "CGC Pristine 10", "usd": 264.0, "v": "Fanatics (auction, with premium)"}, {"d": "2026-11-02", "g": "CGC 8", "usd": 86.4, "v": "Fanatics (auction, with premium)"}, {"d": "2026-11-02", "g": "CGC 10", "usd": 126.0, "v": "Fanatics (auction, with premium)"}, {"d": "2026-10-20", "g": "PSA 10", "usd": 420.0, "v": "Fanatics (buy now)"}, {"d": "2026-10-19", "g": "CGC 8", "usd": 110.4, "v": "Fanatics (auction, with premium)"}, {"d": "2025-01-06", "g": "PSA 10", "usd": 100, "v": "eBay (buy now)"}, {"d": "2024-09-30", "g": "PSA 10", "usd": 84.99, "v": "eBay (buy now)"}, {"d": "2024-08-24", "g": "PSA 9", "usd": 51, "v": "eBay (buy now)"}], "sources": ["eBay (3-year)", "Alt", "Fanatics sales history"], "searched": ["eBay", "Alt", "Fanatics"], "asOf": "2026-12-06", "why": "other-grades", "note": "eBay PSA 10/9 single sales 2024-25 (set search); newest 2026 sales not yet read."}
+{
+ "id": "mewtwo-gx-hidden-fates-shiny-vault-sv59",
+ "name": "2019 Pokémon Hidden Fates Mewtwo GX #SV59/SV94 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "MEWTWO",
+  "HIDDEN FATES",
+  "SV59"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "BGS 9.5",
+   "usd": 221,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 285.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 319.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 309.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 252.0,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 264.0,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 300.0,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC Pristine 10",
+   "usd": 264.0,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 8",
+   "usd": 86.4,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 10",
+   "usd": 126.0,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 420.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 8",
+   "usd": 110.4,
+   "v": "Fanatics (auction, with premium)"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "PSA 8",
+   "usd": 145.0,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-01-06",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-09-30",
+   "g": "PSA 10",
+   "usd": 84.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-08-24",
+   "g": "PSA 9",
+   "usd": 51,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay (3-year)",
+  "Alt",
+  "Fanatics sales history"
+ ],
+ "searched": [
+  "eBay",
+  "Alt",
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "note": "eBay PSA 10/9 single sales 2024-25 (set search); newest 2026 sales not yet read."
+}

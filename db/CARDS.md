@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2367 cards, 29353 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2367 cards, 29362 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19324,11 +19324,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2025-08-23 at $60
 
 ## 2019 Pokémon Hidden Fates Charizard GX #SV49/SV94 Shiny Vault Holo
-`charizard-gx-hidden-fates-shiny-vault-sv49` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`charizard-gx-hidden-fates-shiny-vault-sv49` · checked 2026-12-06 · eBay (3-year), Fanatics sales history, Goldin
 
 - **PSA 10**: 10 sales, newest 2026-11-16 at $1,170
 - **PSA 9**: 3 sales, newest 2025-02-10 at $450
 - **CGC 10**: 2 sales, newest 2026-11-16 at $690
+- **BGS 10**: 1 sale, newest 2022-04-11 at $1,200
+- **BGS 9.5**: 2 sales, newest 2024-07-21 at $378
 - **BGS 9**: 2 sales, newest 2026-12-05 at $650
 - **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $1,110
 
@@ -19342,6 +19344,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-10-19 at $222
 - **PSA 9**: 1 sale, newest 2024-02-17 at $67
+- **PSA 8**: 1 sale, newest 2026-05-20 at $160
 - **CGC 10**: 1 sale, newest 2026-11-07 at $170
 - **CGC Pristine 10**: 1 sale, newest 2026-11-14 at $280
 
@@ -19396,13 +19399,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 9 sales, newest 2026-11-09 at $168
 - **PSA 9**: 1 sale, newest 2026-10-26 at $55
+- **PSA 8**: 1 sale, newest 2026-08-10 at $61
 
 ## 2019 Pokémon Hidden Fates Lucario GX #SV64/SV94 Shiny Vault Holo
 `lucario-gx-hidden-fates-shiny-vault-sv64` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
 
 - **PSA 10**: 2 sales, newest 2026-10-19 at $204
 - **PSA 9**: 2 sales, newest 2025-09-11 at $70
-- **PSA 8**: 1 sale, newest 2026-10-19 at $55
+- **PSA 8**: 2 sales, newest 2026-10-19 at $55
 - **CGC 10**: 1 sale, newest 2026-11-21 at $99
 - **CGC Pristine 10**: 1 sale, newest 2026-11-02 at $168
 
@@ -19422,6 +19426,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 8 sales, newest 2026-11-24 at $319
 - **PSA 9**: 1 sale, newest 2024-08-24 at $51
+- **PSA 8**: 1 sale, newest 2026-06-16 at $145
 - **CGC 10**: 1 sale, newest 2026-11-02 at $126
 - **CGC 8**: 2 sales, newest 2026-11-02 at $86
 - **BGS 9.5**: 1 sale, newest 2026-12-06 at $221
@@ -19454,6 +19459,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `sylveon-gx-hidden-fates-shiny-vault-sv76` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
 
 - **PSA 10**: 6 sales, newest 2026-11-13 at $329
+- **PSA 8**: 1 sale, newest 2026-06-25 at $180
 - **CGC 10**: 2 sales, newest 2026-11-09 at $225
 
 ## 2019 Pokémon Hidden Fates Tapu Bulu GX #SV91/SV94 Shiny Vault Holo
@@ -19466,6 +19472,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 13 sales, newest 2026-11-28 at $600
 - **PSA 9**: 1 sale, newest 2025-07-15 at $180
+- **PSA 8**: 1 sale, newest 2026-09-03 at $250
 - **CGC 10**: 2 sales, newest 2026-11-02 at $222
 - **CGC 9**: 3 sales, newest 2026-11-23 at $210
 - **CGC 8**: 1 sale, newest 2026-11-05 at $220
