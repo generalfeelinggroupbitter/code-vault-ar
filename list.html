@@ -83,8 +83,8 @@ function drawRows() {
     const mk = el("div", "mk"); if (c.mv) { mk.append("Market ", el("b", "", usd(c.mv))); const sm = el("div", "mut", c.m.meta || ""); mk.append(sm); } else mk.append("No market price yet. Type your price below.");
     tx.append(mk); row.append(ph, tx); card.append(row);
     if (c.last3.length) { const ls = el("div", "ls"); ls.append(el("div", "mut", "Last " + c.last3.length + " sales" + (c.sameGrade ? "" : " (other grades)"))); c.last3.forEach((x) => { const r = el("div"); r.append(el("span", "", nice(x.d) + " · " + site(x.v) + (c.sameGrade ? "" : " · " + x.g)), el("b", "", usd(x.usd))); ls.append(r); }); card.append(ls); }
-    const pp = el("div", "pcts"); pp.style.marginTop = "10px"; const auto = el("button", "", "Auto " + L.defaultPct() + "%"); auto.type = "button"; auto.setAttribute("aria-pressed", String(!it.pct)); auto.onclick = () => { L.set(it.id, { pct: null }); draw(); }; pp.append(auto);
-    L.PCTS.forEach((p) => { const b = el("button", "", p + "%"); b.type = "button"; b.setAttribute("aria-pressed", String(it.pct === p)); b.onclick = () => { L.set(it.id, { pct: p }); draw(); }; pp.append(b); }); card.append(pp);
+    const pp = el("div", "pcts"); pp.style.marginTop = "10px";
+    L.PCTS.forEach((p) => { const b = el("button", "", p + "%"); b.type = "button"; b.setAttribute("aria-pressed", String(c.pct === p)); b.onclick = () => { L.set(it.id, { pct: p }); draw(); }; pp.append(b); }); card.append(pp);
     const pr = el("div", "pr"), lab = el("label", "", "Your price ($)"), inp = el("input"); inp.type = "number"; inp.inputMode = "decimal"; inp.min = "0"; inp.placeholder = c.auto ? String(Math.round(c.auto)) : "0"; if (it.price > 0) inp.value = String(it.price);
     inp.onchange = () => { const v = parseFloat(inp.value); L.set(it.id, { price: v > 0 ? v : null }); draw(); };
     const fin = el("div", "fin"); fin.append(el("b", "", c.fin ? usd(c.fin) : "Set a price"), el("small", "", it.price > 0 ? "your price" : c.auto ? c.pct + "% of market" : ""));
