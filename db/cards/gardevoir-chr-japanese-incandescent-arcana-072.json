@@ -1,0 +1,40 @@
+{
+ "id": "gardevoir-chr-japanese-incandescent-arcana-072",
+ "name": "2022 Pokémon Japanese Incandescent Arcana Gardevoir #072/068 Character Rare",
+ "game": "pokemon",
+ "match": [
+  "GARDEVOIR",
+  "JAPANESE",
+  "INCANDESCENT ARCANA",
+  "072"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 51.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 53.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "note": "Set-level pass only (Alt, Fanatics, eBay grouped rows); Goldin/Heritage set searches had no single-card sales.",
+ "asOf": "2026-12-07"
+}

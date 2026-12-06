@@ -787,8 +787,10 @@
    "set": "Japanese Incandescent Arcana",
    "year": 2022,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-07",
+   "cards": 5
   },
   {
    "set": "Japanese Paradigm Trigger",

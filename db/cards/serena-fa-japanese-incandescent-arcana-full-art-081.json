@@ -1,0 +1,40 @@
+{
+ "id": "serena-fa-japanese-incandescent-arcana-full-art-081",
+ "name": "2022 Pokémon Japanese Incandescent Arcana Serena #081/068 Full Art",
+ "game": "pokemon",
+ "match": [
+  "SERENA",
+  "JAPANESE",
+  "INCANDESCENT ARCANA",
+  "081"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 95.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 70.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "note": "Set-level pass only (Alt, Fanatics, eBay grouped rows); Goldin/Heritage set searches had no single-card sales.",
+ "asOf": "2026-12-07"
+}

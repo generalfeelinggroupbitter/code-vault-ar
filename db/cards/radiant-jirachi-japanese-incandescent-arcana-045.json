@@ -1,0 +1,40 @@
+{
+ "id": "radiant-jirachi-japanese-incandescent-arcana-045",
+ "name": "2022 Pokémon Japanese Incandescent Arcana Radiant Jirachi #045/068 Holo",
+ "game": "pokemon",
+ "match": [
+  "JIRACHI",
+  "JAPANESE",
+  "INCANDESCENT ARCANA",
+  "045"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 53.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 50.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Fanatics",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "note": "Set-level pass only (Alt, Fanatics, eBay grouped rows); Goldin/Heritage set searches had no single-card sales.",
+ "asOf": "2026-12-07"
+}
