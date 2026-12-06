@@ -1,0 +1,50 @@
+{
+ "id": "gengar-chr-japanese-dark-phantasma-full-art-074",
+ "name": "2022 Pokémon Japanese Dark Phantasma Gengar #074/071 Character Rare Full Art",
+ "game": "pokemon",
+ "match": [
+  "GENGAR",
+  "JAPANESE",
+  "DARK PHANTASMA",
+  "074"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 97.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 110.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 103.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "CGC Pristine 10",
+   "usd": 79.0,
+   "v": "Alt (buy now)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Alt (buy now)",
+  "Alt (auction)"
+ ],
+ "sources": [],
+ "note": "IN PROGRESS: Alt only (90 days). eBay shows only grouped rows (count>1) for this card, so single eBay sales still to do via another route; Fanatics/Goldin/Heritage not searched.",
+ "asOf": "2026-12-07"
+}

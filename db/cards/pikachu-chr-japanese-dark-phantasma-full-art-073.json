@@ -1,0 +1,50 @@
+{
+ "id": "pikachu-chr-japanese-dark-phantasma-full-art-073",
+ "name": "2022 Pokémon Japanese Dark Phantasma Pikachu #073/071 Character Rare Full Art",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "JAPANESE",
+  "DARK PHANTASMA",
+  "073"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 180.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 100.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 110.0,
+   "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 113.0,
+   "v": "Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Alt (buy now)",
+  "Alt (auction)"
+ ],
+ "sources": [],
+ "note": "IN PROGRESS: Alt only (90 days). eBay shows only grouped rows for this card; Fanatics/Goldin/Heritage not searched.",
+ "asOf": "2026-12-07"
+}
