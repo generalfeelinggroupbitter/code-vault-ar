@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2299 cards, 26993 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2299 cards, 27090 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19385,17 +19385,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-04-02 at $124
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Umbreon V #TG22
-`umbreon-v-brilliant-stars-tg22` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage
+`umbreon-v-brilliant-stars-tg22` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $240
+- **PSA 10**: 31 sales, newest 2026-11-01 at $240
 - **PSA 9**: 2 sales, newest 2026-12-04 at $65
 - **CGC 10**: 4 sales, newest 2026-12-04 at $84
 - **CGC 9**: 1 sale, newest 2026-11-21 at $64
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Umbreon VMAX #TG23
-`umbreon-vmax-brilliant-stars-tg23` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`umbreon-vmax-brilliant-stars-tg23` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
 
-- **PSA 10**: 1 sale, newest 2026-11-03 at $200
+- **PSA 10**: 27 sales, newest 2026-11-03 at $200
+- **PSA 9**: 40 sales, newest 2026-10-28 at $78
+- **BGS 9.5**: 1 sale, newest 2025-06-23 at $100
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Vaporeon #TG02
 `vaporeon-brilliant-stars-tg02` · checked 2026-12-06 · Fanatics Collect, Heritage, Goldin

@@ -62,15 +62,196 @@
    "g": "CGC 10",
    "usd": 107,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-01-10",
+   "g": "PSA 10",
+   "usd": 599,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-20",
+   "g": "PSA 10",
+   "usd": 277.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-10-12",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-11",
+   "g": "PSA 10",
+   "usd": 240,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-02",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-09-22",
+   "g": "PSA 10",
+   "usd": 245,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-22",
+   "g": "PSA 10",
+   "usd": 230,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-09-01",
+   "g": "PSA 10",
+   "usd": 189.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-21",
+   "g": "PSA 10",
+   "usd": 169.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-16",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-08-15",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-21",
+   "g": "PSA 10",
+   "usd": 132.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-17",
+   "g": "PSA 10",
+   "usd": 159.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-17",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-07-10",
+   "g": "PSA 10",
+   "usd": 151.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-04",
+   "g": "PSA 10",
+   "usd": 175.19,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-06-19",
+   "g": "PSA 10",
+   "usd": 137.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-08",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-03",
+   "g": "PSA 10",
+   "usd": 145,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-05-31",
+   "g": "PSA 10",
+   "usd": 142.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-31",
+   "g": "PSA 10",
+   "usd": 148,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-05-23",
+   "g": "PSA 10",
+   "usd": 141,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-22",
+   "g": "PSA 10",
+   "usd": 149.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-04-19",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-03-12",
+   "g": "PSA 10",
+   "usd": 177.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-02",
+   "g": "PSA 10",
+   "usd": 145,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-11",
+   "g": "PSA 10",
+   "usd": 205,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-07-29",
+   "g": "PSA 10",
+   "usd": 87.95,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-05-02",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-04-21",
+   "g": "PSA 10",
+   "usd": 78.99,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
- "note": "Trainer Gallery card. Fanatics set search only so far (rows >= $50, Oct-Dec 2026). Label may read TG or TG/TG30 wording.",
+ "note": "Trainer Gallery card. Fanatics set search only so far (rows >= $50, Oct-Dec 2026). Label may read TG or TG/TG30 wording. PSA 10 $599 on 2026-01-10 (eBay buy now) is more than 2x the next PSA 10 sales ($300 Oct 2025), lot page not checked; kept per owner rule.",
  "sources": [
   "Fanatics Collect",
   "Alt",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "lang": "en",
@@ -79,6 +260,7 @@
   "Fanatics",
   "Alt",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ]
 }
