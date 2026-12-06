@@ -89,9 +89,14 @@ window.CVAutoFoil = function (label, grader) {
   if (yr >= 2010) t2 = t2.replace(/\bex\b/g, "ex-card");   // modern "ex" cards aren't the 2003-07 EX-era sets
   const NICE = { water_web: "Water web (wavy ripples)", cosmos: "Cosmos (circles and dots)", classic: "Classic starlight", etched: "Etched ridges", rainbow_sheen: "Rainbow sheen", reverse_sheen: "Reverse sheen", sparkle: "Sparkle", swirl: "Swirl", tinsel: "Tinsel", sheen: "Sheen bands", line: "Vertical lines", mirage: "Mirage" };
   const mk = (pattern, mode, why) => { const key = PATTERN_KEYS[PATTERN_KEYS.indexOf(pattern)] || pattern, card = (CARD[String(grader || "").toUpperCase()] || CARD.PSA).slice(), layout = layoutOf(t2); return { front: { mode, pattern: key, patternIndex: PATTERN_KEYS.indexOf(key), strength: 1, card, rect: artWindow(card, layout), layout, auto: true, why: (NICE[pattern] || pattern) + ". " + why } }; };
-  // Gold Star rule (owner, 7 Dec 2026): every EX-era Gold Star card (2004-2007, the star after the name) has rippling wave foil
-  // over the whole card, not the art-only foil of its set; it is read from the words GOLD STAR on the label.
-  if (/\bgold star\b/.test(t2)) return mk("water_web", 3, "Rule: the label says GOLD STAR, and Gold Star cards carry rippling wave foil across the whole card, whatever the set.");
+  // Gold Star rule (researched 7 Dec 2026): Gold Star cards are Ultra Rares of the EX era and carry COSMOS foil (circles, dots and the
+  // occasional swirl) on the art, like the rest of their set (Collexy holofoil database; Bulbapedia: cosmos is the foil from Base Set 2 to
+  // Call of Legends; Goldin lot notes on EX Deoxys Rayquaza Gold Star mention the swirls in its cosmos foil).
+  // The one exception is EX Dragon Frontiers: its Gold Stars (Charizard, Mew) got plain refractor foil on the Pokemon itself.
+  if (/\bgold star\b/.test(t2)) {
+    if (/dragon frontier/.test(t2)) return mk("rainbow_sheen", 1, "Rule: Gold Star in EX Dragon Frontiers, the one set whose Gold Stars have plain smooth foil on the Pokemon instead of cosmos (Collexy, Bulbapedia).");
+    return mk("cosmos", 1, "Rule: the label says GOLD STAR; EX-era Gold Stars carry cosmos foil (circles, dots and a few swirls) like their set (Collexy foil database, Bulbapedia, Goldin lot notes).");
+  }
   const named = foilFromLabel(t2), rule = named || foilFromSet(t2);
   let mode = rule ? rule.mode : 1;
   if (mode !== 2 && (fullArtFromLabel(t2) || /\b(v|vmax|vstar|gx)\b/.test(t2))) mode = 3;

@@ -1,3 +1,4 @@
 {
- "009_delete_slab.py": "Mistake in the check itself (its test slab got renamed by the database, so it couldn't find it). Replaced by 012. Retired with the owner's OK, 3 Dec 2026 22:39."
+ "009_delete_slab.py": "Mistake in the check itself (its test slab got renamed by the database, so it couldn't find it). Replaced by 012. Retired with the owner's OK, 3 Dec 2026 22:39.",
+ "023_gold_star_foil_rule.py": "Rule was wrong (wave foil). Owner said Gold Star is not wave, asked for proper research, and on 7 Dec 2026 approved retiring this check in chat; replaced by 024 (cosmos, Dragon Frontiers exception)."
 }
