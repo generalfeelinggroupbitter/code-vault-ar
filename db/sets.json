@@ -514,7 +514,9 @@
    "set": "Crown Zenith",
    "year": 2023,
    "note": "Galarian Gallery",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 18
   },
   {
    "set": "Brilliant Stars",
