@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2299 cards, 27226 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2306 cards, 27398 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19308,6 +19308,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 39 sales, newest 2026-11-29 at $1,625
 - **PSA 9**: 6 sales, newest 2026-11-30 at $475
 - **PSA 8**: 1 sale, newest 2026-11-03 at $240
+
+## 2021 Pokémon Evolving Skies Espeon V #180/203 Alternate Art
+`espeon-v-evolving-skies-alt-art-180` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 23 sales, newest 2026-10-30 at $500
+
+## 2021 Pokémon Evolving Skies Glaceon VMAX #209/203 Alternate Art
+`glaceon-vmax-evolving-skies-alt-art-209` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 26 sales, newest 2026-01-17 at $470
+
+## 2021 Pokémon Evolving Skies Leafeon VMAX #205/203 Alternate Art
+`leafeon-vmax-evolving-skies-alt-art-205` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 22 sales, newest 2026-04-04 at $590
+
+## 2021 Pokémon Evolving Skies Rayquaza VMAX #218/203 Alternate Art
+`rayquaza-vmax-evolving-skies-alt-art-218` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 30 sales, newest 2026-04-22 at $2,500
+
+## 2021 Pokémon Evolving Skies Sylveon V #184/203 Alternate Art
+`sylveon-v-evolving-skies-alt-art-184` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 25 sales, newest 2026-06-17 at $460
+
+## 2021 Pokémon Evolving Skies Sylveon VMAX #212/203 Alternate Art
+`sylveon-vmax-evolving-skies-alt-art-212` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 20 sales, newest 2026-04-22 at $700
+
+## 2021 Pokémon Evolving Skies Umbreon V #189/203 Alternate Art
+`umbreon-v-evolving-skies-alt-art-189` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 26 sales, newest 2026-01-13 at $900
 
 ## 2021 Pokémon Evolving Skies Umbreon VMAX #215/203 Alternate Art
 `umbreon-vmax-evolving-skies-alt-art-215` · checked 2026-12-04 · eBay (3-year), Heritage
