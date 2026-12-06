@@ -1,0 +1,39 @@
+{
+ "id": "haxorus-ar-japanese-black-bolt-152",
+ "name": "2025 Pokémon Japanese Black Bolt Haxorus #152 AR",
+ "game": "pokemon",
+ "match": [
+  "HAXORUS",
+  "JAPANESE",
+  "BLACK BOLT",
+  "152"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 65.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

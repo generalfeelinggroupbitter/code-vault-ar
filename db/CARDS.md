@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2654 cards, 32861 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2666 cards, 32883 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21483,6 +21483,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-06-06 at $58
 
+## 2025 Pokémon Japanese Black Bolt Cinccino #078 Master Ball Reverse Holo
+`cinccino-master-ball-japanese-black-bolt-78` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $50
+
+## 2025 Pokémon Japanese Black Bolt Haxorus #152 AR
+`haxorus-ar-japanese-black-bolt-152` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-24 at $60
+
+## 2025 Pokémon Japanese Black Bolt Kyurem ex #168 SAR
+`kyurem-ex-sar-japanese-black-bolt-168` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $62
+
+## 2025 Pokémon Japanese Black Bolt Victini #97 AR
+`victini-ar-japanese-black-bolt-97` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $57
+
+## 2025 Pokémon Japanese Black Bolt Zekrom ex #169 SAR
+`zekrom-ex-sar-japanese-black-bolt-169` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $198
+- **CGC Pristine 10**: 1 sale, newest 2026-11-30 at $156
+
+## 2025 Pokémon Japanese Black Bolt Zekrom ex #174 BWR
+`zekrom-ex-bwr-japanese-black-bolt-174` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $570
+- **PSA 9**: 1 sale, newest 2025-08-13 at $310
+
 ## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Meowth #109 AR
 `meowth-ar-japanese-glory-of-team-rocket-109` · checked 2026-12-07 · -
 
@@ -21566,6 +21598,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-03-23 at $71
 - **CGC 10**: 1 sale, newest 2026-12-03 at $50
 - **CGC Pristine 10**: 1 sale, newest 2026-11-21 at $85
+
+## 2025 Pokémon Japanese White Flare Druddigon #150 AR
+`druddigon-ar-japanese-white-flare-150` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $50
+
+## 2025 Pokémon Japanese White Flare Ducklett #22 Master Ball Reverse Holo
+`ducklett-master-ball-japanese-white-flare-22` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-30 at $95
+
+## 2025 Pokémon Japanese White Flare Hydreigon ex #171 SAR
+`hydreigon-ex-sar-japanese-white-flare-171` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-04 at $87
+
+## 2025 Pokémon Japanese White Flare Reshiram ex #168 SAR
+`reshiram-ex-sar-japanese-white-flare-168` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-02 at $95
+- **CGC Pristine 10**: 1 sale, newest 2026-11-30 at $192
+
+## 2025 Pokémon Japanese White Flare Samurott #104 AR
+`samurott-ar-japanese-white-flare-104` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-11-25 at $64
+
+## 2025 Pokémon Japanese White Flare Tornadus #78 Master Ball Reverse Holo
+`tornadus-master-ball-japanese-white-flare-78` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $50
 
 ## 2025 Pokémon Prismatic Evolutions Espeon ex #155 Special Illustration Rare
 `espeon-ex-prismatic-evolutions-special-illustration-rare-155` · checked 2026-12-07 · -
