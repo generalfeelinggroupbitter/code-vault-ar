@@ -1,0 +1,42 @@
+{
+ "id": "zapdos-ex-sar-japanese-151-204",
+ "name": "2023 Pokémon Japanese Pokémon Card 151 Zapdos ex #204/165 SAR",
+ "game": "pokemon",
+ "match": [
+  "ZAPDOS EX",
+  "JAPANESE",
+  "151",
+  "204"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 90.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 132.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 135.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

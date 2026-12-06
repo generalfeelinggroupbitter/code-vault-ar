@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2522 cards, 32408 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2539 cards, 32434 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20506,6 +20506,97 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-05 at $61
 - **BGS 9.5**: 1 sale, newest 2024-05-17 at $54
 - **CGC Pristine 10**: 2 sales, newest 2025-04-02 at $189
+
+## 2023 Pokémon Japanese Pokémon Card 151 Blastoise ex #202/165 SAR
+`blastoise-ex-sar-japanese-151-202` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-05 at $159
+
+## 2023 Pokémon Japanese Pokémon Card 151 Bulbasaur #166/165 AR
+`bulbasaur-ar-japanese-151-166` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $50
+
+## 2023 Pokémon Japanese Pokémon Card 151 Charizard ex #201/165 SAR
+`charizard-ex-sar-japanese-151-201` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $573
+- **CGC 8.5**: 1 sale, newest 2026-12-05 at $228
+
+## 2023 Pokémon Japanese Pokémon Card 151 Charmander #168/165 AR
+`charmander-ar-japanese-151-168` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $64
+
+## 2023 Pokémon Japanese Pokémon Card 151 Exeggutor #103 Master Ball Reverse Holo
+`exeggutor-master-ball-reverse-japanese-151-103` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $65
+
+## 2023 Pokémon Japanese Pokémon Card 151 Geodude #074 Poke Ball Reverse Holo
+`geodude-poke-ball-reverse-japanese-151-074` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $51
+
+## 2023 Pokémon Japanese Pokémon Card 151 Goldeen #118 Master Ball Reverse Holo
+`goldeen-master-ball-reverse-japanese-151-118` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $72
+
+## 2023 Pokémon Japanese Pokémon Card 151 Machoke #067 Master Ball Reverse Holo
+`machoke-master-ball-reverse-japanese-151-067` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $51
+
+## 2023 Pokémon Japanese Pokémon Card 151 Mew ex #205/165 SAR
+`mew-ex-sar-japanese-151-205` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $289
+- **CGC 10**: 1 sale, newest 2026-12-04 at $171
+
+## 2023 Pokémon Japanese Pokémon Card 151 Mewtwo #183/165 AR
+`mewtwo-ar-japanese-151-183` · checked 2026-12-07 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-04 at $52
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $75
+
+## 2023 Pokémon Japanese Pokémon Card 151 Omanyte #180/165 AR
+`omanyte-ar-japanese-151-180` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $53
+
+## 2023 Pokémon Japanese Pokémon Card 151 Persian #053 Poke Ball Reverse Holo
+`persian-poke-ball-reverse-japanese-151-053` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $50
+
+## 2023 Pokémon Japanese Pokémon Card 151 Pikachu #173/165 AR
+`pikachu-ar-japanese-151-173` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-07 at $110
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $70
+
+## 2023 Pokémon Japanese Pokémon Card 151 Squirtle #170/165 AR
+`squirtle-ar-japanese-151-170` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-07 at $67
+
+## 2023 Pokémon Japanese Pokémon Card 151 Venusaur ex #200/165 SAR
+`venusaur-ex-sar-japanese-151-200` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $150
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $125
+
+## 2023 Pokémon Japanese Pokémon Card 151 Wartortle #171/165 AR
+`wartortle-ar-japanese-151-171` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $55
+
+## 2023 Pokémon Japanese Pokémon Card 151 Zapdos ex #204/165 SAR
+`zapdos-ex-sar-japanese-151-204` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-05 at $132
+- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $90
 
 ## 2023 Pokémon Obsidian Flames Absol ex #214 Full Art Ultra Rare
 `absol-ex-obsidian-flames-full-art-ultra-rare-214` · checked 2026-12-06 · Fanatics

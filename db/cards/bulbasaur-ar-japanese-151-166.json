@@ -1,0 +1,35 @@
+{
+ "id": "bulbasaur-ar-japanese-151-166",
+ "name": "2023 Pokémon Japanese Pokémon Card 151 Bulbasaur #166/165 AR",
+ "game": "pokemon",
+ "match": [
+  "BULBASAUR",
+  "JAPANESE",
+  "151",
+  "166"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 50.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "CGC Pristine 10",
+   "usd": 58.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

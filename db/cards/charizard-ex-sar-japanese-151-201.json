@@ -1,0 +1,37 @@
+{
+ "id": "charizard-ex-sar-japanese-151-201",
+ "name": "2023 Pokémon Japanese Pokémon Card 151 Charizard ex #201/165 SAR",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "JAPANESE",
+  "151",
+  "201"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC 8.5",
+   "usd": 228.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 573.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "High price check: PSA 10 $573 (Alt 2026-12-04) vs CGC 8.5 $228 Fanatics; lot page not checked. eBay 2024-26 PSA 10 rows are grouped averages $115-870."
+}

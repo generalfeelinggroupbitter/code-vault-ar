@@ -1,0 +1,35 @@
+{
+ "id": "mew-ex-sar-japanese-151-205",
+ "name": "2023 Pokémon Japanese Pokémon Card 151 Mew ex #205/165 SAR",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "JAPANESE",
+  "151",
+  "205"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 289.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "CGC 10",
+   "usd": 171.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
