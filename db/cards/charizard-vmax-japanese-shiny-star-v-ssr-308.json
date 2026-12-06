@@ -26,10 +26,28 @@
    "v": "eBay"
   },
   {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 189.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 98.0,
+   "v": "Fanatics"
+  },
+  {
    "d": "2026-10-09",
    "g": "PSA 9",
    "usd": 110.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 165.0,
+   "v": "Fanatics"
   },
   {
    "d": "2026-05-24",
@@ -309,9 +327,13 @@
   }
  ],
  "searched": [
-  "eBay"
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
- "note": "eBay PSA 10 single sales only (grouped average rows not saved); other grades, Alt, Goldin, Heritage, Fanatics not yet searched.",
+ "note": "Set-level sweep, all five sites searched at set level (Goldin: nothing found); eBay PSA 10 per card, PSA 9 for Charizard VMAX. Lower grades and per-card Alt/Fanatics not done (set is low value).",
  "asOf": "2026-12-07"
 }

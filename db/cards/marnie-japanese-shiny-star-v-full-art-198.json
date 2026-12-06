@@ -18,12 +18,34 @@
    "g": "PSA 10",
    "usd": 136.0,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-08-19",
+   "g": "PSA 9",
+   "usd": 64.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2023-11-30",
+   "g": "CGC 10",
+   "usd": 134.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2022-08-31",
+   "g": "CGC 9.5",
+   "usd": 139.0,
+   "v": "Heritage"
   }
  ],
  "searched": [
-  "Alt (auction)"
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
- "note": "Found in Alt set search (last 3 days only); eBay etc. not yet searched.",
+ "note": "Set-level sweep, all five sites searched at set level (Goldin: nothing found); eBay PSA 10 per card, PSA 9 for Charizard VMAX. Lower grades and per-card Alt/Fanatics not done (set is low value).",
  "asOf": "2026-12-07"
 }

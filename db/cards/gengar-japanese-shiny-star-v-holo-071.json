@@ -20,6 +20,12 @@
    "v": "eBay"
   },
   {
+   "d": "2026-12-04",
+   "g": "CGC 10 Pristine",
+   "usd": 64.0,
+   "v": "Fanatics"
+  },
+  {
    "d": "2026-12-03",
    "g": "PSA 10",
    "usd": 110.81,
@@ -249,9 +255,13 @@
   }
  ],
  "searched": [
-  "eBay"
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
- "note": "eBay PSA 10 per-card search, offset 0 only; some rows had cut-off titles (assumed #071).",
+ "note": "Set-level sweep, all five sites searched at set level (Goldin: nothing found); eBay PSA 10 per card, PSA 9 for Charizard VMAX. Lower grades and per-card Alt/Fanatics not done (set is low value).",
  "asOf": "2026-12-07"
 }

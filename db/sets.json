@@ -706,8 +706,10 @@
    "set": "Japanese Shiny Star V",
    "year": 2020,
    "note": "",
-   "status": "todo",
-   "lang": "Japanese"
+   "status": "done",
+   "lang": "Japanese",
+   "on": "2026-12-07",
+   "cards": 7
   },
   {
    "set": "Japanese Eevee Heroes",

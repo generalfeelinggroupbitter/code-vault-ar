@@ -20,6 +20,42 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-13",
+   "g": "CGC 10",
+   "usd": 185.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "CGC 10",
+   "usd": 208.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 189.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "CGC 8.5",
+   "usd": 128.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "CGC 10",
+   "usd": 275.0,
+   "v": "Heritage"
+  },
+  {
+   "d": "2025-12-18",
+   "g": "PSA 9",
+   "usd": 262.5,
+   "v": "Heritage"
+  },
+  {
    "d": "2025-08-21",
    "g": "PSA 10",
    "usd": 159.99,
@@ -62,6 +98,12 @@
    "v": "eBay"
   },
   {
+   "d": "2024-06-20",
+   "g": "PSA 10",
+   "usd": 124.0,
+   "v": "Heritage"
+  },
+  {
    "d": "2024-05-17",
    "g": "PSA 10",
    "usd": 109.0,
@@ -69,11 +111,13 @@
   }
  ],
  "searched": [
-  "eBay",
   "Alt",
-  "Alt (auction)"
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
- "note": "eBay single sales only (grouped average rows not saved); Alt, Goldin, Heritage, Fanatics not yet searched.",
+ "note": "Set-level sweep, all five sites searched at set level (Goldin: nothing found); eBay PSA 10 per card, PSA 9 for Charizard VMAX. Lower grades and per-card Alt/Fanatics not done (set is low value).",
  "asOf": "2026-12-07"
 }
