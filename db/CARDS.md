@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2414 cards, 30499 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2421 cards, 30568 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20206,6 +20206,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pecharunt-ex-shrouded-fable-special-illustration-rare-093` · checked 2026-12-07 · -
 
 - **PSA 10**: 3 sales, newest 2026-03-13 at $134
+
+## 2024 Pokémon Stellar Crown Briar #171 Special Illustration Rare
+`briar-stellar-crown-special-illustration-rare-171` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2025-05-24 at $51
+
+## 2024 Pokémon Stellar Crown Dachsbun ex #169 Special Illustration Rare
+`dachsbun-ex-stellar-crown-special-illustration-rare-169` · checked 2026-12-07 · -
+
+- **PSA 10**: 9 sales, newest 2025-04-02 at $100
+
+## 2024 Pokémon Stellar Crown Galvantula ex #168 Special Illustration Rare
+`galvantula-ex-stellar-crown-special-illustration-rare-168` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2025-02-09 at $65
+
+## 2024 Pokémon Stellar Crown Hydrapple ex #167 Special Illustration Rare
+`hydrapple-ex-stellar-crown-special-illustration-rare-167` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2025-05-28 at $60
+
+## 2024 Pokémon Stellar Crown Lacey #172 Special Illustration Rare
+`lacey-stellar-crown-special-illustration-rare-172` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2025-06-01 at $63
+
+## 2024 Pokémon Stellar Crown Squirtle #148 Special Illustration Rare
+`squirtle-stellar-crown-special-illustration-rare-148` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2024-12-05 at $195
+
+## 2024 Pokémon Stellar Crown Terapagos ex #170 Special Illustration Rare
+`terapagos-ex-stellar-crown-special-illustration-rare-170` · checked 2026-12-07 · -
+
+- **PSA 10**: 41 sales, newest 2026-07-08 at $650
+- **PSA 9**: 8 sales, newest 2026-07-01 at $75
 
 ## 2024 Pokémon Temporal Forces Gouging Fire ex #204 Special Illustration Rare
 `gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-07 · -

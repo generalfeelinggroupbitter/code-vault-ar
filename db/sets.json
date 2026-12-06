@@ -666,7 +666,9 @@
    "set": "Stellar Crown",
    "year": 2024,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-07",
+   "cards": 7
   },
   {
    "set": "Surging Sparks",

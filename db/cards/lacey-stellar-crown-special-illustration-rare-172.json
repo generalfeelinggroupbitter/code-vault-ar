@@ -1,0 +1,40 @@
+{
+ "id": "lacey-stellar-crown-special-illustration-rare-172",
+ "name": "2024 Pokémon Stellar Crown Lacey #172 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "LACEY",
+  "STELLAR CROWN",
+  "172"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-06-01",
+   "g": "PSA 10",
+   "usd": 63.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-04-11",
+   "g": "PSA 10",
+   "usd": 86.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-03-02",
+   "g": "PSA 10",
+   "usd": 80.4,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

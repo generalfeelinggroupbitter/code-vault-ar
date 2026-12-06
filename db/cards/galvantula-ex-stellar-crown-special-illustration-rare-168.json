@@ -1,0 +1,40 @@
+{
+ "id": "galvantula-ex-stellar-crown-special-illustration-rare-168",
+ "name": "2024 Pokémon Stellar Crown Galvantula ex #168 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "GALVANTULA",
+  "STELLAR CROWN",
+  "168"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-02-09",
+   "g": "PSA 10",
+   "usd": 65.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-02-04",
+   "g": "PSA 10",
+   "usd": 74.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-11-19",
+   "g": "PSA 10",
+   "usd": 70.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
