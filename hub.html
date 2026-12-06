@@ -488,7 +488,6 @@ input, textarea, select { font-size: 16px !important; }
   </div>
   <nav class="tabs" role="tablist">
     <button id="tCodebase" role="tab" type="button">Code Base</button>
-    <button id="tRed" role="tab" type="button">Code Red<sup class="beta">Beta</sup></button>
     <button id="tMe" role="tab" type="button">Code Name</button>
   </nav>
   <p class="about" id="about"></p>
@@ -1734,7 +1733,7 @@ function render() {
   let h = decodeURIComponent(location.hash.slice(1)) || "base"; if (h === "codebase") h = "base"; route = h;
   const main = $("main"); main.textContent = ""; window.scrollTo(0, 0);
   const tab = h.startsWith("@") ? (INDEX.find((p) => p.code === h.slice(1)) || {}).kind === "creator" ? "red" : "base" : h === "red" || h === "me" ? h : "base";
-  $("tCodebase").setAttribute("aria-selected", String(tab === "base")); $("tRed").setAttribute("aria-selected", String(tab === "red")); $("tMe").setAttribute("aria-selected", String(tab === "me"));
+  $("tCodebase").setAttribute("aria-selected", String(tab === "base")); $("tMe").setAttribute("aria-selected", String(tab === "me"));
   $("about").textContent = "";
   document.body.classList.remove("chatting");
   document.body.classList.toggle("softpg", /^base\/(bases|discover|crew|messages)$/.test(h));
@@ -1742,7 +1741,7 @@ function render() {
   if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
   else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else if (h === "base/messages") renderMessages(main); else if (h === "base/bases") renderMyBases(main); else if (h.startsWith("room/")) renderHomeRoom(main, h.slice(5)); else renderHomeRoom(main);
 }
-$("tCodebase").addEventListener("click", () => go("base")); $("tRed").addEventListener("click", () => go("red")); $("tMe").addEventListener("click", () => go("me"));
+$("tCodebase").addEventListener("click", () => go("base")); $("tMe").addEventListener("click", () => go("me"));
 addEventListener("hashchange", () => { $("sheet").hidden = true; render(); });
 
 Promise.all([
