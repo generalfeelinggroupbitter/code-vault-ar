@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2438 cards, 31332 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2439 cards, 31334 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19496,12 +19496,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-v-japanese-shiny-star-v-ssr-307` · checked 2026-12-07 · -
 
 - **PSA 10**: 7 sales, newest 2025-08-21 at $160
-- **PSA 9**: 1 sale, newest 2024-11-27 at $70
+- **PSA 9**: 2 sales, newest 2026-12-05 at $87
 
 ## 2020 Pokémon Japanese Shiny Star V Charizard VMAX #308/190 SSR
 `charizard-vmax-japanese-shiny-star-v-ssr-308` · checked 2026-12-07 · -
 
 - **PSA 10**: 11 sales, newest 2026-02-04 at $200
+
+## 2020 Pokémon Japanese Shiny Star V Marnie #198/190 Full Art
+`marnie-japanese-shiny-star-v-full-art-198` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $136
 
 ## 2021 Pokémon Celebrations Classic Collection Charizard #4/102 Holo
 `charizard-celebrations-classic-collection-holo-4` · checked 2026-12-06 · eBay (3-year)

@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 87.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2025-08-21",
    "g": "PSA 10",
    "usd": 159.99,
@@ -63,7 +69,9 @@
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Alt (auction)"
  ],
  "sources": [],
  "note": "eBay single sales only (grouped average rows not saved); Alt, Goldin, Heritage, Fanatics not yet searched.",
