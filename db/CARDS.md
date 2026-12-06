@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2497 cards, 32348 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2497 cards, 32349 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20128,7 +20128,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2022 Pokémon Japanese Dark Phantasma Gengar #074/071 Character Rare Full Art
 `gengar-chr-japanese-dark-phantasma-full-art-074` · checked 2026-12-07 · -
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $97
+- **PSA 10**: 4 sales, newest 2026-12-06 at $97
 - **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $79
 
 ## 2022 Pokémon Japanese Dark Phantasma Pikachu #073/071 Character Rare Full Art

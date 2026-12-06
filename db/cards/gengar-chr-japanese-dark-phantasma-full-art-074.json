@@ -37,14 +37,24 @@
    "g": "CGC Pristine 10",
    "usd": 79.0,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 109.0,
+   "v": "Fanatics"
   }
  ],
  "searched": [
   "Alt",
   "Alt (buy now)",
-  "Alt (auction)"
+  "Alt (auction)",
+  "Fanatics",
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "sources": [],
- "note": "IN PROGRESS: Alt only (90 days). eBay shows only grouped rows (count>1) for this card, so single eBay sales still to do via another route; Fanatics/Goldin/Heritage not searched.",
+ "note": "Alt, Fanatics, Goldin, Heritage searched; eBay shows only grouped averages (not saved).",
  "asOf": "2026-12-07"
 }

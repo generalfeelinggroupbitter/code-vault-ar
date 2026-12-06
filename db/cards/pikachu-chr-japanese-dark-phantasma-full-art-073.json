@@ -42,9 +42,13 @@
  "searched": [
   "Alt",
   "Alt (buy now)",
-  "Alt (auction)"
+  "Alt (auction)",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
- "note": "IN PROGRESS: Alt only (90 days). eBay shows only grouped rows for this card; Fanatics/Goldin/Heritage not searched.",
+ "note": "Alt, Fanatics, Goldin, Heritage searched; eBay shows only grouped averages (not saved); no extra single sales >= $50 found.",
  "asOf": "2026-12-07"
 }
