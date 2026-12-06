@@ -1,0 +1,48 @@
+{
+ "id": "sylveon-v-brilliant-stars-tg14",
+ "name": "2022 Pokémon Brilliant Stars Trainer Gallery Sylveon V #TG14",
+ "game": "pokemon",
+ "match": [
+  "BRILLIANT STARS",
+  "#TG14"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE",
+  "PORTUGUESE",
+  "TEST PRINT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "CGC 9",
+   "usd": 69,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "CGC Pristine 10",
+   "usd": 220,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Fanatics Collect (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Trainer Gallery card. Fanatics set search only so far (rows >= $50, Oct-Dec 2026). Label may read TG or TG/TG30 wording.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Fanatics"
+ ]
+}

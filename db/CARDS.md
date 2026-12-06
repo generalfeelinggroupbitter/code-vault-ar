@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2287 cards, 26838 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2296 cards, 26908 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19327,6 +19327,71 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 9 sales, newest 2026-12-02 at $825
 - **PSA 8**: 1 sale, newest 2026-11-29 at $800
 - **PSA 7**: 1 sale, newest 2026-11-24 at $600
+
+## 2022 Pokémon Brilliant Stars Charizard V #154 Alternate Art
+`charizard-v-brilliant-stars-154` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 10**: 16 sales, newest 2026-11-27 at $670
+- **PSA 9**: 13 sales, newest 2026-11-29 at $250
+- **PSA 8**: 2 sales, newest 2026-07-13 at $265
+- **CGC 10**: 5 sales, newest 2026-10-10 at $410
+- **CGC 9.5**: 1 sale, newest 2026-07-06 at $435
+- **CGC 9**: 3 sales, newest 2026-11-26 at $218
+- **CGC Pristine 10**: 2 sales, newest 2026-12-02 at $900
+
+## 2022 Pokémon Brilliant Stars Trainer Gallery Eevee #TG11
+`eevee-brilliant-stars-tg11` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-10-21 at $480
+- **CGC 10**: 2 sales, newest 2026-10-31 at $95
+
+## 2022 Pokémon Brilliant Stars Trainer Gallery Mimikyu V #TG16
+`mimikyu-v-brilliant-stars-tg16` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $399
+- **PSA 9**: 1 sale, newest 2026-11-02 at $111
+- **CGC 10**: 1 sale, newest 2026-10-21 at $160
+- **CGC 9**: 1 sale, newest 2026-10-26 at $75
+- **CGC 8**: 1 sale, newest 2026-11-08 at $69
+- **CGC Pristine 10**: 1 sale, newest 2026-10-30 at $350
+
+## 2022 Pokémon Brilliant Stars Trainer Gallery Mimikyu VMAX #TG17
+`mimikyu-vmax-brilliant-stars-tg17` · checked 2026-12-06 · Fanatics Collect
+
+- **CGC 10**: 2 sales, newest 2026-10-31 at $95
+- **CGC 8.5**: 1 sale, newest 2026-11-02 at $75
+
+## 2022 Pokémon Brilliant Stars Trainer Gallery Sylveon V #TG14
+`sylveon-v-brilliant-stars-tg14` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-10-09 at $165
+- **CGC 9**: 1 sale, newest 2026-11-11 at $69
+- **CGC Pristine 10**: 1 sale, newest 2026-11-03 at $220
+
+## 2022 Pokémon Brilliant Stars Trainer Gallery Umbreon V #TG22
+`umbreon-v-brilliant-stars-tg22` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $240
+- **PSA 9**: 1 sale, newest 2026-10-16 at $73
+- **CGC 10**: 4 sales, newest 2026-12-04 at $84
+- **CGC 9**: 1 sale, newest 2026-11-21 at $64
+
+## 2022 Pokémon Brilliant Stars Trainer Gallery Umbreon VMAX #TG23
+`umbreon-vmax-brilliant-stars-tg23` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-11-03 at $200
+
+## 2022 Pokémon Brilliant Stars Trainer Gallery Vaporeon #TG02
+`vaporeon-brilliant-stars-tg02` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-10-27 at $399
+- **CGC Pristine 10**: 1 sale, newest 2026-10-22 at $300
+
+## 2022 Pokémon Brilliant Stars Trainer Gallery Zekrom #TG05
+`zekrom-brilliant-stars-tg05` · checked 2026-12-06 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-21 at $88
+- **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $500
 
 ## 2022 Pokémon Japanese Sword & Shield S-P Promo Lugia V #324 (Booster Box Bonus Pack)
 `lugia-v-sp-324-get-challenge-jp` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics

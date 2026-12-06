@@ -1,0 +1,42 @@
+{
+ "id": "vaporeon-brilliant-stars-tg02",
+ "name": "2022 Pokémon Brilliant Stars Trainer Gallery Vaporeon #TG02",
+ "game": "pokemon",
+ "match": [
+  "BRILLIANT STARS",
+  "#TG02"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE",
+  "PORTUGUESE",
+  "TEST PRINT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "CGC Pristine 10",
+   "usd": 300,
+   "v": "Fanatics Collect (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Trainer Gallery card. Fanatics set search only so far (rows >= $50, Oct-Dec 2026). Label may read TG or TG/TG30 wording.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "asOf": "2026-12-06",
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Fanatics"
+ ]
+}
