@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2403 cards, 30333 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2404 cards, 30434 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20222,6 +20222,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 39 sales, newest 2026-10-21 at $150
 - **PSA 9**: 1 sale, newest 2026-06-11 at $80
+
+## 2024 Pokémon Twilight Masquerade Greninja ex #214 Special Illustration Rare
+`greninja-ex-twilight-masquerade-special-illustration-rare-214` · checked 2026-12-07 · -
+
+- **PSA 10**: 101 sales, newest 2026-11-15 at $595
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year)
