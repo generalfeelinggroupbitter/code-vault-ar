@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2375 cards, 29618 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2376 cards, 29738 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20054,8 +20054,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2024 Pokémon Paldean Fates Charizard ex #234 Special Illustration Rare
 `charizard-ex-paldean-fates-special-illustration-rare-234` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 78 sales, newest 2026-08-16 at $950
-- **PSA 9**: 42 sales, newest 2026-05-03 at $333
+- **PSA 10**: 54 sales, newest 2026-08-16 at $950
+- **PSA 9**: 41 sales, newest 2026-05-03 at $333
+- **PSA 8**: 25 sales, newest 2026-11-02 at $196
+
+## 2024 Pokémon Paldean Fates Mew ex #232 Special Illustration Rare
+`mew-ex-paldean-fates-special-illustration-rare-232` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 118 sales, newest 2026-11-26 at $2,100
+- **PSA 9**: 1 sale, newest 2026-02-22 at $575
+- **BGS 9.5**: 1 sale, newest 2026-07-10 at $1,406
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year)
