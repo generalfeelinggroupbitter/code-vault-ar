@@ -11,7 +11,10 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
+  "Alt",
   "Fanatics",
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "sources": [
@@ -21,7 +24,7 @@
  "asOf": "2026-12-06",
  "why": "other-grades",
  "certs": {},
- "note": "eBay per-card PSA 10 search, offset 0 only, single-sale rows of $50 or more. Jumbo Europe Exclusive and #215 rows left out (other cards). No sale more than 2x its neighbours. Not yet searched: other grades, offset 50+, Alt, Goldin, Fanatics, Heritage. Fanatics Collect set page (?title=obsidian flames, See more x4, back to 24 Nov 2026), rows of $50 or more added; Fanatics older rows not read.",
+ "note": "eBay per-card PSA 10 search, offset 0 only, single-sale rows of $50 or more. Jumbo Europe Exclusive and #215 rows left out (other cards). No sale more than 2x its neighbours. Not yet searched: other grades, offset 50+, Alt, Goldin, Fanatics, Heritage. Fanatics Collect set page (?title=obsidian flames, See more x4, back to 24 Nov 2026), rows of $50 or more added; Fanatics older rows not read. Set-level Heritage, Goldin and Alt searches done 2026-12-06 (Heritage: only Ninetales PSA 10 single; Goldin: Charizard 228 PSA 9 only non-223 single of $50+; Alt best offers skipped).",
  "sales": [
   {
    "d": "2026-12-05",

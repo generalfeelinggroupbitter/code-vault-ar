@@ -11,6 +11,9 @@
  "lang": "en",
  "nonHolo": false,
  "searched": [
+  "Alt",
+  "Goldin",
+  "Heritage",
   "eBay"
  ],
  "sources": [
@@ -19,7 +22,7 @@
  "asOf": "2026-12-06",
  "why": "other-grades",
  "certs": {},
- "note": "eBay per-card search, offset 0 only, single-sale rows of $50 or more. No sale more than 2x its neighbours. Not yet searched: other grades, Alt, Goldin, Fanatics, Heritage.",
+ "note": "eBay per-card search, offset 0 only, single-sale rows of $50 or more. No sale more than 2x its neighbours. Not yet searched: other grades, Alt, Goldin, Fanatics, Heritage. Set-level Heritage, Goldin and Alt searches done 2026-12-06 (Heritage: only Ninetales PSA 10 single; Goldin: Charizard 228 PSA 9 only non-223 single of $50+; Alt best offers skipped).",
  "sales": [
   {
    "d": "2026-04-11",
