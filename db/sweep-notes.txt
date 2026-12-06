@@ -328,3 +328,5 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   High-price (>2x) sales kept with note this shift: 0 (PSA 10 rose from ~$1,800 to ~$3,000+ since Aug 2026, many rows, not outliers).
   SKIPPED for Lost Origin: eBay PSA 8/CGC, offset 100+, Fanatics page 2, Goldin page 2-3, other Lost Origin alt arts (Aerodactyl V 180 PSA 10 ~$250, not created). Alt tip: list is virtualized; scroll in 500px steps and collect rows into a Set each step.
   NEXT: sets-next 1 (Silver Tempest, Lugia V alt).
+
+  85th shift end: SILVER TEMPEST Lugia V alt IN PROGRESS (shift 1 of max 3), NOT marked done (sets-done "Silver Tempest"). Created lugia-v-silver-tempest-alt-art-186 with eBay PSA 10 offset 0 only (27 rows; offset 0 ended Sep 2025, so PSA 10 offset 50 holds the recent high sales; title filter /186/). TODO: eBay PSA 10 offset 50, PSA 9 offset 0+50, PSA 8, CGC; Alt set search (scroll in 500px steps, collect into a Set); Heritage, Fanatics (?title=silver tempest lugia v), Goldin set-level; Goldin/Fanatics per card only if top eBay > $500 (likely yes). Treat Alt rows with the same price as a Fanatics sale one day apart as duplicates.

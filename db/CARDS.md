@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2311 cards, 28380 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2312 cards, 28407 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19531,6 +19531,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $492
 - **BGS 9.5**: 1 sale, newest 2026-11-22 at $1,450
 - **BGS 9**: 1 sale, newest 2026-11-16 at $870
+
+## 2022 Pokémon Silver Tempest Lugia V #186/195 Alternate Art
+`lugia-v-silver-tempest-alt-art-186` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 26 sales, newest 2025-09-18 at $1,190
+- **CGC 10**: 1 sale, newest 2024-05-05 at $232
 
 ## 2023 Pokémon Crown Zenith Arceus VSTAR #GG70 Galarian Gallery
 `arceus-vstar-crown-zenith-gg70` · checked 2026-12-06 · Goldin, Heritage
