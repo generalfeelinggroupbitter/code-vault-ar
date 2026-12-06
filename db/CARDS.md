@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2628 cards, 32733 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2646 cards, 32842 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21426,6 +21426,102 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `perrin-twilight-masquerade-special-illustration-rare-220` · checked 2026-12-07 · -
 
 - **CGC 9**: 1 sale, newest 2026-12-04 at $100
+
+## 2025 Pokémon Japanese Battle Partners Articuno #102 AR
+`articuno-ar-japanese-battle-partners-102` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-25 at $50
+
+## 2025 Pokémon Japanese Battle Partners Brock's Scouting #123 SR
+`brock-s-scouting-sr-japanese-battle-partners-123` · checked 2026-12-07 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-03 at $50
+
+## 2025 Pokémon Japanese Battle Partners Furret #110 AR
+`furret-ar-japanese-battle-partners-110` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $50
+
+## 2025 Pokémon Japanese Battle Partners Hop's Zacian ex #128 SAR
+`hop-s-zacian-ex-sar-japanese-battle-partners-128` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-14 at $65
+
+## 2025 Pokémon Japanese Battle Partners Iono's Bellibolt ex #125 SAR
+`iono-s-bellibolt-ex-sar-japanese-battle-partners-125` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-06-23 at $242
+
+## 2025 Pokémon Japanese Battle Partners Lillie's Clefairy ex #126 SAR
+`lillie-s-clefairy-ex-sar-japanese-battle-partners-126` · checked 2026-12-07 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-05 at $178
+
+## 2025 Pokémon Japanese Battle Partners N's Reshiram #109 AR
+`n-s-reshiram-ar-japanese-battle-partners-109` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $50
+- **CGC Pristine 10**: 1 sale, newest 2026-12-07 at $50
+
+## 2025 Pokémon Japanese Battle Partners N's Zoroark ex #127 SAR
+`n-s-zoroark-ex-sar-japanese-battle-partners-127` · checked 2026-12-07 · -
+
+- **PSA 10**: 8 sales, newest 2026-04-23 at $85
+
+## 2025 Pokémon Japanese Battle Partners N's Zoroark ex #131 UR (Incorrect Texture Error)
+`n-s-zoroark-ex-ur-texture-error-japanese-battle-partners-131` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-02-16 at $1,099
+
+## 2025 Pokémon Japanese Battle Partners Salamence ex #129 SAR
+`salamence-ex-sar-japanese-battle-partners-129` · checked 2026-12-07 · -
+
+- **PSA 10**: 24 sales, newest 2026-12-06 at $100
+
+## 2025 Pokémon Japanese Battle Partners Volcanion ex #124 SAR
+`volcanion-ex-sar-japanese-battle-partners-124` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-06-06 at $58
+
+## 2025 Pokémon Japanese Heat Wave Arena Cynthia's Garchomp ex #80 SR
+`cynthia-s-garchomp-ex-sr-japanese-heat-wave-arena-80` · checked 2026-12-07 · -
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $55
+
+## 2025 Pokémon Japanese Heat Wave Arena Cynthia's Garchomp ex #87 SAR
+`cynthia-s-garchomp-ex-sar-japanese-heat-wave-arena-87` · checked 2026-12-07 · -
+
+- **PSA 10**: 22 sales, newest 2026-07-30 at $315
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $218
+
+## 2025 Pokémon Japanese Heat Wave Arena Ethan's Adventure #89 SAR
+`ethan-s-adventure-sar-japanese-heat-wave-arena-89` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-01-14 at $119
+
+## 2025 Pokémon Japanese Heat Wave Arena Ethan's Ho-Oh ex #86 SAR
+`ethan-s-ho-oh-ex-sar-japanese-heat-wave-arena-86` · checked 2026-12-07 · -
+
+- **PSA 10**: 20 sales, newest 2026-12-04 at $211
+- **CGC 10**: 2 sales, newest 2026-01-31 at $181
+- **CGC Pristine 10**: 2 sales, newest 2026-12-06 at $115
+
+## 2025 Pokémon Japanese Heat Wave Arena Ethan's Typhlosion #70 AR
+`ethan-s-typhlosion-ar-japanese-heat-wave-arena-70` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-04 at $85
+
+## 2025 Pokémon Japanese Heat Wave Arena Misty's Lapras #72 AR
+`misty-s-lapras-ar-japanese-heat-wave-arena-72` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-06 at $60
+
+## 2025 Pokémon Japanese Heat Wave Arena Misty's Psyduck #71 AR
+`misty-s-psyduck-ar-japanese-heat-wave-arena-71` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-03-23 at $71
+- **CGC 10**: 1 sale, newest 2026-12-03 at $50
+- **CGC Pristine 10**: 1 sale, newest 2026-11-21 at $85
 
 ## 2025 Pokémon Prismatic Evolutions Espeon ex #155 Special Illustration Rare
 `espeon-ex-prismatic-evolutions-special-illustration-rare-155` · checked 2026-12-07 · -
