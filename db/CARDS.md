@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2308 cards, 27877 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2308 cards, 27940 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19343,7 +19343,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `rayquaza-v-evolving-skies-alt-art-194` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive)
 
 - **PSA 10**: 46 sales, newest 2026-11-30 at $900
-- **PSA 9**: 1 sale, newest 2026-12-03 at $370
+- **PSA 9**: 40 sales, newest 2026-12-03 at $370
 - **BGS 9.5**: 1 sale, newest 2026-12-02 at $650
 
 ## 2021 Pokémon Evolving Skies Rayquaza VMAX #218/203 Alternate Art
@@ -19374,13 +19374,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Evolving Skies Umbreon VMAX #215/203 Alternate Art
 `umbreon-vmax-evolving-skies-alt-art-215` · checked 2026-12-04 · Fanatics Collect, Goldin, Heritage, Heritage (archive), eBay (3-year)
 
-- **PSA 10**: 30 sales, newest 2026-12-02 at $3,200
-- **PSA 9**: 53 sales, newest 2026-11-26 at $1,776
-- **PSA 8**: 4 sales, newest 2026-11-28 at $1,825
+- **PSA 10**: 28 sales, newest 2026-12-02 at $3,200
+- **PSA 9**: 51 sales, newest 2026-11-26 at $1,776
+- **PSA 8**: 36 sales, newest 2026-11-28 at $1,825
 - **BGS 9.5**: 1 sale, newest 2025-12-13 at $2,375
 - **BGS 10 Black Label**: 3 sales, newest 2026-08-10 at $27,450
-- **BGS Pristine 10**: 2 sales, newest 2023-11-10 at $946
-- **CGC Pristine 10**: 2 sales, newest 2023-12-20 at $1,125
 - **PSA 1.5**: 1 sale, newest 2026-11-24 at $710
 
 ## 2021 Pokémon Fusion Strike Gengar VMAX #271/264 Alternate Art
