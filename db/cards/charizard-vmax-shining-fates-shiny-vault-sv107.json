@@ -16,10 +16,40 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 95,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-12-05",
    "g": "PSA 10",
    "usd": 234.5,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 260,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 110,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "CGC 9",
+   "usd": 90,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-12-02",
@@ -34,10 +64,28 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 10",
+   "usd": 162,
+   "v": "Fanatics Collect (auction, with premium)"
+  },
+  {
    "d": "2026-11-21",
    "g": "PSA 10",
    "usd": 240.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 10",
+   "usd": 185,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-11-18",
@@ -47,9 +95,69 @@
   },
   {
    "d": "2026-11-16",
+   "g": "CGC 9",
+   "usd": 79.2,
+   "v": "Fanatics Collect (auction, with premium)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "BGS 10 Black Label",
+   "usd": 6900,
+   "v": "Fanatics Collect (auction, with premium)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 84,
+   "v": "Fanatics Collect (auction, with premium)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 10",
+   "usd": 138,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-16",
    "g": "PSA 10",
    "usd": 259.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 265,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 221,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 264,
+   "v": "Fanatics Collect (auction, with premium)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 10",
+   "usd": 144,
+   "v": "Fanatics Collect (auction, with premium)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 252,
+   "v": "Fanatics Collect (auction, with premium)"
   },
   {
    "d": "2026-11-09",
@@ -70,10 +178,22 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 255,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-11-04",
    "g": "PSA 9",
    "usd": 115.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Fanatics Collect (buy now)"
   },
   {
    "d": "2026-11-03",
@@ -614,81 +734,16 @@
    "g": "PSA 10",
    "usd": 249.99,
    "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-03-12",
-   "g": "PSA 9",
-   "usd": 123.5,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-03-10",
-   "g": "PSA 10",
-   "usd": 249.99,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-03-07",
-   "g": "PSA 10",
-   "usd": 249.99,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-03-04",
-   "g": "PSA 10",
-   "usd": 243.02,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-03-04",
-   "g": "PSA 10",
-   "usd": 280.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-01-10",
-   "g": "PSA 9",
-   "usd": 120.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2025-12-28",
-   "g": "PSA 9",
-   "usd": 89.69,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2025-11-19",
-   "g": "PSA 9",
-   "usd": 123.5,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2025-09-01",
-   "g": "PSA 9",
-   "usd": 114.99,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2025-07-22",
-   "g": "PSA 9",
-   "usd": 114.99,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2025-07-22",
-   "g": "PSA 9",
-   "usd": 100.0,
-   "v": "eBay (buy now)"
   }
  ],
  "sources": [
   "eBay (3-year)"
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "asOf": "2026-12-06",
  "why": "other-grades",
- "note": "eBay PSA 10 (Mar-Dec 2026, $210-$350) and PSA 9 (Jul 2025-Nov 2026, $90-$183) single sales; no sale above 2x its neighbours. Older rows past the 120-sale cap not saved."
+ "note": "eBay PSA 10 (Mar-Dec 2026, $210-$350) and PSA 9 single sales; Fanatics Nov-Dec 2026 all grades. HIGH PRICE: BGS 10 Black Label $6,900 on 2026-11-16 (Fanatics auction, with premium) is far above PSA 10 (~$250) - a different, ultra-rare grade, lot page not checked. Older eBay rows past the 120-sale cap not saved."
 }

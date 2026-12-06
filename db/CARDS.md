@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2336 cards, 29144 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2336 cards, 29153 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19502,8 +19502,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Shining Fates Charizard VMAX #SV107/SV122 Shiny Vault Holo
 `charizard-vmax-shining-fates-shiny-vault-sv107` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 87 sales, newest 2026-12-05 at $234
-- **PSA 9**: 24 sales, newest 2026-11-27 at $104
+- **PSA 10**: 94 sales, newest 2026-12-06 at $220
+- **PSA 9**: 20 sales, newest 2026-12-05 at $95
+- **CGC 10**: 3 sales, newest 2026-11-23 at $162
+- **CGC 9**: 2 sales, newest 2026-12-04 at $90
+- **BGS 10 Black Label**: 1 sale, newest 2026-11-16 at $6,900
 
 ## 2021 Pokémon Shining Fates Dedenne #SV051/SV122 Shiny Vault Holo
 `dedenne-shining-fates-shiny-vault-sv051` · checked 2026-12-06 · eBay (3-year)
