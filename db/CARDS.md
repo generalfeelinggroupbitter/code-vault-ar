@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2273 cards, 26795 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2284 cards, 26823 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19343,28 +19343,88 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-12 at $20
 - **CGC Pristine 10**: 8 sales, newest 2026-11-10 at $61
 
-## 2023 Pokémon Crown Zenith Giratina VSTAR #GG69 Galarian Gallery
-`giratina-vstar-crown-zenith-gg69` · checked 2026-12-03 · eBay (3-year)
+## 2023 Pokémon Crown Zenith Darkrai VSTAR #GG50 Galarian Gallery
+`darkrai-vstar-crown-zenith-gg50` · checked 2026-12-06 · Fanatics Collect
 
-- **PSA 10**: 16 sales, newest 2026-12-02 at $400
+- **CGC 10**: 1 sale, newest 2026-11-19 at $70
+- **CGC 9**: 1 sale, newest 2026-11-19 at $70
+
+## 2023 Pokémon Crown Zenith Ditto #GG22 Galarian Gallery
+`ditto-crown-zenith-gg22` · checked 2026-12-06 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-21 at $85
+
+## 2023 Pokémon Crown Zenith Entei V #GG36 Galarian Gallery
+`entei-v-crown-zenith-gg36` · checked 2026-12-06 · Fanatics Collect
+
+- **CGC 10**: 2 sales, newest 2026-11-19 at $80
+
+## 2023 Pokémon Crown Zenith Giratina VSTAR #GG69 Galarian Gallery
+`giratina-vstar-crown-zenith-gg69` · checked 2026-12-06 · Fanatics Collect, eBay (3-year)
+
+- **PSA 10**: 17 sales, newest 2026-12-06 at $410
 - **PSA 9**: 11 sales, newest 2026-12-02 at $240
 - **PSA 6**: 1 sale, newest 2026-11-24 at $210
 - **CGC 10**: 1 sale, newest 2026-11-20 at $285
 
-## 2023 Pokémon Crown Zenith Mewtwo VSTAR #GG44 Galarian Gallery
-`mewtwo-vstar-crown-zenith-gg44` · checked 2026-12-06 · Alt (90-day)
+## 2023 Pokémon Crown Zenith Keldeo #GG07 Galarian Gallery
+`keldeo-crown-zenith-gg07` · checked 2026-12-06 · Fanatics Collect
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $390
+- **CGC 10**: 1 sale, newest 2026-11-19 at $80
+
+## 2023 Pokémon Crown Zenith Lapras #GG05 Galarian Gallery
+`lapras-crown-zenith-gg05` · checked 2026-12-06 · Fanatics Collect
+
+- **CGC 10**: 1 sale, newest 2026-11-19 at $58
+
+## 2023 Pokémon Crown Zenith Latias #GG20 Galarian Gallery
+`latias-crown-zenith-gg20` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $399
+
+## 2023 Pokémon Crown Zenith Leafeon VSTAR #GG35 Galarian Gallery
+`leafeon-vstar-crown-zenith-gg35` · checked 2026-12-06 · Fanatics Collect
+
+- **CGC Pristine 10**: 1 sale, newest 2026-12-02 at $220
+
+## 2023 Pokémon Crown Zenith Mew #GG10 Galarian Gallery
+`mew-crown-zenith-gg10` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 9**: 1 sale, newest 2026-12-03 at $79
+- **CGC 10**: 4 sales, newest 2026-12-02 at $160
+
+## 2023 Pokémon Crown Zenith Mewtwo VSTAR #GG44 Galarian Gallery
+`mewtwo-vstar-crown-zenith-gg44` · checked 2026-12-06 · Alt (90-day), Fanatics Collect, eBay (3 yr, single-sale rows only)
+
+- **PSA 10**: 5 sales, newest 2026-12-05 at $390
+- **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $460
 
 ## 2023 Pokémon Crown Zenith Origin Forme Palkia VSTAR #GG67 Galarian Gallery Secret Rare
 `origin-forme-palkia-vstar-crown-zenith-gg67` · checked 2026-12-06 · Alt (90-day)
 
 - **PSA 10**: 1 sale, newest 2026-12-04 at $294
 
-## 2023 Pokémon Crown Zenith Suicune V #GG38 Galarian Gallery
-`suicune-v-crown-zenith-gg38` · checked 2026-12-06 · Alt (90-day)
+## 2023 Pokémon Crown Zenith Pikachu #GG30 Galarian Gallery
+`pikachu-crown-zenith-gg30` · checked 2026-12-06 · Fanatics Collect
 
-- **CGC 10**: 1 sale, newest 2026-12-05 at $61
+- **CGC 10**: 2 sales, newest 2026-12-06 at $74
+
+## 2023 Pokémon Crown Zenith Raikou V #GG41 Galarian Gallery
+`raikou-v-crown-zenith-gg41` · checked 2026-12-06 · Fanatics Collect
+
+- **PSA 9**: 1 sale, newest 2026-11-26 at $53
+- **CGC 10**: 1 sale, newest 2026-12-05 at $66
+
+## 2023 Pokémon Crown Zenith Riolu #GG26 Galarian Gallery
+`riolu-crown-zenith-gg26` · checked 2026-12-06 · Fanatics Collect
+
+- **CGC Pristine 10**: 1 sale, newest 2026-11-20 at $290
+
+## 2023 Pokémon Crown Zenith Suicune V #GG38 Galarian Gallery
+`suicune-v-crown-zenith-gg38` · checked 2026-12-06 · Alt (90-day), Fanatics Collect
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $210
+- **CGC 10**: 3 sales, newest 2026-12-05 at $61
 
 ## 2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle
 `ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-02 · eBay (3-year), Fanatics

@@ -1,0 +1,60 @@
+{
+ "id": "mew-crown-zenith-gg10",
+ "name": "2023 Pokémon Crown Zenith Mew #GG10 Galarian Gallery",
+ "game": "pokemon",
+ "match": [
+  "CROWN ZENITH",
+  "#GG10"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE",
+  "TEST PRINT",
+  "TEST PRINTS"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 79,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "CGC 10",
+   "usd": 160,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "CGC 10",
+   "usd": 135,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 10",
+   "usd": 120,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 10",
+   "usd": 162,
+   "v": "Fanatics Collect (buy now)"
+  }
+ ],
+ "noSales": [],
+ "note": "Galarian Gallery card. Fanatics set search (Dec 2026, rows >= $50) only so far.",
+ "sources": [
+  "Fanatics Collect"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "searched": [
+  "Fanatics"
+ ],
+ "asOf": "2026-12-06"
+}

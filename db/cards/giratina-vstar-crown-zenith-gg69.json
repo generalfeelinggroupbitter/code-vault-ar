@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 410,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
    "d": "2026-12-02",
    "g": "PSA 10",
    "usd": 400,
@@ -193,12 +199,14 @@
  "noSales": [],
  "note": "Galarian Gallery secret (GG69/GG70).",
  "sources": [
+  "Fanatics Collect",
   "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-06",
  "why": "grail",
  "lang": "en",
  "searched": [
+  "Fanatics",
   "eBay"
  ],
  "story": [

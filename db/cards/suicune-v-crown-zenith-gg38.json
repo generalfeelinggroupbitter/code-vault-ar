@@ -20,17 +20,37 @@
    "g": "CGC 10",
    "usd": 61,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 210,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "CGC 10",
+   "usd": 95,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "CGC 10",
+   "usd": 90,
+   "v": "Fanatics Collect (buy now)"
   }
  ],
  "noSales": [],
  "note": "Galarian Gallery alt art.",
  "sources": [
-  "Alt (90-day)"
+  "Alt (90-day)",
+  "Fanatics Collect"
  ],
  "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Alt"
+  "Alt",
+  "Fanatics"
  ]
 }

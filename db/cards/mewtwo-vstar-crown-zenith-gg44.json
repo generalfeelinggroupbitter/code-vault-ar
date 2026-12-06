@@ -26,17 +26,51 @@
    "g": "PSA 10",
    "usd": 400,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "CGC Pristine 10",
+   "usd": 460,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "CGC Pristine 10",
+   "usd": 460,
+   "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2025-01-03",
+   "g": "PSA 10",
+   "usd": 240,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-03-24",
+   "g": "PSA 10",
+   "usd": 103.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2023-12-22",
+   "g": "PSA 10",
+   "usd": 88,
+   "v": "eBay (buy now)"
   }
  ],
  "noSales": [],
- "note": "Galarian Gallery alt art. Alt set search only; eBay research is grouped by title so singles not read.",
+ "note": "Galarian Gallery alt art. Alt set search only; eBay research is grouped by title so singles not read. eBay PSA 10 search 2026-12-06: most rows are grouped (2-50 sales, average price) so only count==1 rows saved.",
  "sources": [
-  "Alt (90-day)"
+  "Alt (90-day)",
+  "Fanatics Collect",
+  "eBay (3 yr, single-sale rows only)"
  ],
  "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Alt"
+  "Alt",
+  "Fanatics",
+  "eBay"
  ]
 }
