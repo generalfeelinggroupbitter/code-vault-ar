@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2467 cards, 31977 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2472 cards, 32075 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19737,6 +19737,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $138
 - **BGS 9**: 1 sale, newest 2023-02-10 at $67
 - **CGC Pristine 10**: 1 sale, newest 2026-10-21 at $460
+
+## 2021 Pokémon Japanese Blue Sky Stream Dragonite V #074/067 Alt Art
+`dragonite-v-japanese-blue-sky-stream-alt-art-074` · checked 2026-12-07 · -
+
+- **PSA 10**: 31 sales, newest 2026-12-04 at $570
+- **PSA 9**: 8 sales, newest 2026-09-08 at $350
+
+## 2021 Pokémon Japanese Blue Sky Stream Gyarados VMAX #081/067 Hyper Rare
+`gyarados-vmax-japanese-blue-sky-stream-hyper-rare-081` · checked 2026-12-07 · -
+
+- **PSA 10**: 11 sales, newest 2026-11-06 at $75
+
+## 2021 Pokémon Japanese Blue Sky Stream Rayquaza V #075/067 Full Art
+`rayquaza-v-japanese-blue-sky-stream-full-art-075` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $123
+- **PSA 9**: 1 sale, newest 2026-04-17 at $60
+
+## 2021 Pokémon Japanese Blue Sky Stream Rayquaza V #076/067 Alt Art
+`rayquaza-v-japanese-blue-sky-stream-alt-art-076` · checked 2026-12-07 · -
+
+- **PSA 10**: 13 sales, newest 2026-11-30 at $1,150
+- **PSA 9**: 4 sales, newest 2026-02-13 at $450
+- **PSA 8**: 1 sale, newest 2026-05-04 at $345
+- **CGC 10**: 1 sale, newest 2026-12-05 at $386
+
+## 2021 Pokémon Japanese Blue Sky Stream Rayquaza VMAX #083/067 Alt Art
+`rayquaza-vmax-japanese-blue-sky-stream-alt-art-083` · checked 2026-12-07 · -
+
+- **PSA 10**: 21 sales, newest 2026-11-23 at $4,440
+- **PSA 9**: 4 sales, newest 2026-06-10 at $3,000
 
 ## 2021 Pokémon Japanese Eevee Heroes Eeveelution Set Promo Espeon VMAX #189/S-P
 `espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p` · checked 2026-12-07 · -
