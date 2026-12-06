@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2385 cards, 29881 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2385 cards, 29894 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20022,9 +20022,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2023 Pokémon Obsidian Flames Charizard ex #223 Special Illustration Rare
 `charizard-ex-obsidian-flames-special-illustration-rare-223` · checked 2026-12-06 · Fanatics, eBay (3-year)
 
-- **PSA 10**: 100 sales, newest 2026-11-29 at $528
-- **PSA 9**: 4 sales, newest 2026-11-26 at $100
-- **PSA 8**: 1 sale, newest 2024-06-26 at $55
+- **PSA 10**: 54 sales, newest 2026-11-29 at $528
+- **PSA 9**: 64 sales, newest 2026-11-26 at $100
 - **CGC 10**: 1 sale, newest 2026-12-04 at $204
 - **CGC 9**: 1 sale, newest 2026-12-04 at $87
 
