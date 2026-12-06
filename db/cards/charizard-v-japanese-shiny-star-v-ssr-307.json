@@ -1,0 +1,71 @@
+{
+ "id": "charizard-v-japanese-shiny-star-v-ssr-307",
+ "name": "2020 Pokémon Japanese Shiny Star V Charizard V #307/190 SSR",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD V",
+  "JAPANESE",
+  "SHINY STAR V"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-08-21",
+   "g": "PSA 10",
+   "usd": 159.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-08-11",
+   "g": "PSA 10",
+   "usd": 175.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-07-16",
+   "g": "PSA 10",
+   "usd": 149.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-06-01",
+   "g": "PSA 10",
+   "usd": 140.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-05-25",
+   "g": "PSA 10",
+   "usd": 130.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-02-05",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-11-27",
+   "g": "PSA 9",
+   "usd": 69.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-05-17",
+   "g": "PSA 10",
+   "usd": 109.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "note": "eBay single sales only (grouped average rows not saved); Alt, Goldin, Heritage, Fanatics not yet searched.",
+ "asOf": "2026-12-07"
+}

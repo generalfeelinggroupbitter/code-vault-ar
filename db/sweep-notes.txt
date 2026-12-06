@@ -493,3 +493,8 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   GOTCHA: sweep_add.py merges only with db/cards, so run `dbtool upsert` after EVERY batch (I lost batches once and redid them).
   High-price (>2x) sales this shift: none new (PSA 9 rows consistent).
   TODO next shift: eBay PSA 8 / CGC per card; Alt, Fanatics, Goldin, Heritage set + per card for Umbreon, Sylveon, Espeon; then sets-done "Prismatic Evolutions (2025)  · Eeveelutions".
+
+  112th shift (SGT ~02:43-~03:0x, sandbox clock slow): JAPANESE SHINY STAR V (2020) IN PROGRESS (shift 1 of max 3), NOT marked done. Followed the 02:30 owner priority (Prismatic Evolutions left as is). Catch-up list empty.
+  Saved 2 cards, eBay only: charizard-vmax-japanese-shiny-star-v-ssr-308 (11 PSA 10 singles, Sep 2024-Feb 2026), charizard-v-japanese-shiny-star-v-ssr-307 (7 PSA 10 + 1 PSA 9). Per-card eBay query 'shiny star v charizard vmax 308 psa 10' (offset 0) gives singles; set-level 'japanese shiny star v psa 10' offset 0 is all grouped rows, offset 100 singles all < $50.
+  Set is low value: only Charizard VMAX 308, Charizard V 307, Gengar 071 (avg ~$85-125), Kyogre 036, Skyla 195 (~$70) reach $50. High-price (>2x) kept: 0.
+  TODO: eBay PSA 9/8/CGC for 308 and 307 (offsets 0/50); Gengar 071, Kyogre 036, Skyla 195, Dragapult V 317, Suicune 221 (PSA 10 per card); Alt set search 'shiny star v psa' (90 days); Fanatics/Goldin/Heritage set search; then sets-done "Japanese Shiny Star V (2020)" and sets-next 1 (Eevee Heroes).
