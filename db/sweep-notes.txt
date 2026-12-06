@@ -403,3 +403,9 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   PROBLEM: javascript_tool returns "undefined" again (even for an IIFE returning a string), so only get_page_text (5000 chars) works. eBay research page shows GROUPED rows (avg price, total sold) at limit=50 offset=0 for 'pokemon 151 illustration rare psa 10', plus other sets; nothing saved from eBay. Alt, Goldin, Heritage (still 'Sign in to view price') not tried.
   TODO shift 2: reopen browser pane/test javascript_tool; eBay singles for Charizard ex 199, Alakazam 201, Blastoise 200, Venusaur 198, Mew ex 205, Erika 203, Zapdos 202, Mew 151 illustration rares; Alt set search; Fanatics 'See more'; Goldin per card for Charizard 199 (top sale > $500).
   High-price (>2x) sales kept with note this shift: 0.
+
+  100th shift (SGT ~20:43-~21:0x, sandbox clock slow): SCARLET & VIOLET 151 (2023) · illustration rares IN PROGRESS (shift 2 of max 3), NOT marked done. Catch-up list empty. javascript_tool WORKED this shift.
+  Added: Blastoise ex 200 (new card, 31 sales: eBay PSA 10 singles Dec 2023-Aug 2025 from 'pokemon 151 special illustration rare blastoise psa 10' offset 0, PSA 9, Alt PSA 9 $125 / PSA 7 $79 Dec 2026), Charizard 199 PSA 9 $132 (eBay Dec 2023), Alakazam 201 PSA 9 $64 (Alt). 
+  Learned: eBay 'pokemon 151 special illustration rare psa 9' offset 0 is all grouped rows; offset 100 only 5 singles. Per-card queries (name + psa 10) give mostly single rows at offset 0. Alt set page 1 (10 rows, newest first) read; 'Best offer' rows skipped.
+  High-price (>2x) sales kept with note this shift: 0.
+  TODO shift 3 (last): eBay per card 'pokemon 151 special illustration rare <name> psa 10' for Alakazam 201, Zapdos 202 (Alt PSA 10 $315 was a best offer, skipped), Erika 203, Mew ex 205, Venusaur 198; Charizard 199 per card Goldin/Alt (top > $500); Fanatics 'See more'; Heritage (needs sign-in). Then sets-done "Scarlet & Violet 151".

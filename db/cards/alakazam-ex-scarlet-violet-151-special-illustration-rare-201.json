@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 64.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-04",
    "g": "PSA 9",
    "usd": 80,
@@ -25,9 +31,11 @@
   }
  ],
  "sources": [
+  "Alt sold",
   "Fanatics sales history"
  ],
  "searched": [
+  "Alt",
   "Fanatics"
  ],
  "asOf": "2026-12-06",

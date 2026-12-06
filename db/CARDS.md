@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2371 cards, 29384 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2372 cards, 29417 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20003,15 +20003,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-04-02 at $189
 
 ## 2023 Pokémon Scarlet & Violet 151 Alakazam ex #201/165 Special Illustration Rare
-`alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-06 · Fanatics sales history
+`alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-06 · Alt sold, Fanatics sales history
 
-- **PSA 9**: 1 sale, newest 2026-11-04 at $80
+- **PSA 9**: 2 sales, newest 2026-12-05 at $64
+
+## 2023 Pokémon Scarlet & Violet 151 Blastoise ex #200/165 Special Illustration Rare
+`blastoise-ex-scarlet-violet-151-special-illustration-rare-200` · checked 2026-12-06 · Alt sold, eBay sold research
+
+- **PSA 10**: 27 sales, newest 2025-08-09 at $300
+- **PSA 9**: 2 sales, newest 2026-12-05 at $125
+- **PSA 7**: 1 sale, newest 2026-12-05 at $79
+- **BGS 9.5**: 1 sale, newest 2025-06-16 at $220
 
 ## 2023 Pokémon Scarlet & Violet 151 Charizard ex #199/165 Special Illustration Rare
-`charizard-ex-scarlet-violet-151-special-illustration-rare-199` · checked 2026-12-06 · Fanatics sales history
+`charizard-ex-scarlet-violet-151-special-illustration-rare-199` · checked 2026-12-06 · Fanatics sales history, eBay sold research
 
 - **PSA 10**: 4 sales, newest 2026-12-05 at $1,200
-- **PSA 9**: 4 sales, newest 2026-12-06 at $299
+- **PSA 9**: 5 sales, newest 2026-12-06 at $299
 - **PSA 7**: 1 sale, newest 2026-11-11 at $216
 
 ## 2023 Pokémon Scarlet & Violet 151 Giovanni's Charisma #204/165 Special Illustration Rare
