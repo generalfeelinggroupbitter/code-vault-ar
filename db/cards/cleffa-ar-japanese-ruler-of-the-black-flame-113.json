@@ -1,0 +1,45 @@
+{
+ "id": "cleffa-ar-japanese-ruler-of-the-black-flame-113",
+ "name": "2023 Pokémon Japanese Ruler of the Black Flame Cleffa #113 AR",
+ "game": "pokemon",
+ "match": [
+  "2023",
+  "JAPANESE",
+  "BLACK FLAME",
+  "113"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 63.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 88.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt",
+  "eBay",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

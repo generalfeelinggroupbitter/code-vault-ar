@@ -1,0 +1,45 @@
+{
+ "id": "charizard-ex-sr-japanese-ruler-of-the-black-flame-125",
+ "name": "2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #125 SR",
+ "game": "pokemon",
+ "match": [
+  "2023",
+  "JAPANESE",
+  "BLACK FLAME",
+  "125"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC Pristine 10",
+   "usd": 91.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2023-09-22",
+   "g": "PSA 10",
+   "usd": 96.0,
+   "v": "Goldin"
+  },
+  {
+   "d": "2023-09-22",
+   "g": "PSA 10",
+   "usd": 99.0,
+   "v": "Goldin"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "Goldin",
+  "eBay",
+  "Fanatics",
+  "Heritage"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

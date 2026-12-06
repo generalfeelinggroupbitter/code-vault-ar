@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2548 cards, 32457 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2557 cards, 32485 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20597,6 +20597,52 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-05 at $132
 - **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $90
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #125 SR
+`charizard-ex-sr-japanese-ruler-of-the-black-flame-125` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2023-09-22 at $96
+- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $91
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #134 SAR
+`charizard-ex-sar-japanese-ruler-of-the-black-flame-134` · checked 2026-12-07 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-01 at $350
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #139 UR Gold
+`charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-01 at $125
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #66 Holo
+`charizard-ex-japanese-ruler-of-the-black-flame-66` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-04 at $50
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Cleffa #113 AR
+`cleffa-ar-japanese-ruler-of-the-black-flame-113` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-05 at $63
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Gloom #109 AR
+`gloom-ar-japanese-ruler-of-the-black-flame-109` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $65
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Ninetales #110 AR
+`ninetales-ar-japanese-ruler-of-the-black-flame-110` · checked 2026-12-07 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-05 at $81
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Poppy #138 SAR
+`poppy-sar-japanese-ruler-of-the-black-flame-138` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2023-09-22 at $62
+
+## 2023 Pokémon Japanese Ruler of the Black Flame Umbreon #70 Holo
+`umbreon-japanese-ruler-of-the-black-flame-70` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-23 at $64
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charizard ex #115 Holo
 `charizard-ex-holo-japanese-shiny-treasure-115` · checked 2026-12-07 · -
