@@ -578,7 +578,9 @@
    "set": "Celebrations",
    "year": 2021,
    "note": "Classic Collection",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-06",
+   "cards": 2
   },
   {
    "set": "Shining Fates",

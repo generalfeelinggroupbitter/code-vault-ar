@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2329 cards, 29017 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2329 cards, 29016 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19311,16 +19311,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2021 Pokémon Celebrations Classic Collection Charizard #4/102 Holo
 `charizard-celebrations-classic-collection-holo-4` · checked 2026-12-06 · eBay (3-year)
-> ⚠️ PSA 10 sale of $2,275 on 2026-10-10 is far from the usual $550 (left out of the price)
+> ⚠️ PSA 10 sale of $2,275 on 2026-10-10 is far from the usual $535 (left out of the price)
 
-- **PSA 10**: 119 sales, newest 2026-12-02 at $557
-- **CGC 10**: 1 sale, newest 2026-07-19 at $250
+- **PSA 10**: 112 sales, newest 2026-12-05 at $419
+- **PSA 9**: 3 sales, newest 2026-11-29 at $169
+- **CGC 10**: 2 sales, newest 2026-12-02 at $178
+- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $384
 
 ## 2021 Pokémon Celebrations Classic Collection Umbreon Gold Star #17/17 Holo
 `umbreon-gold-star-celebrations-classic-collection-holo-17` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 91 sales, newest 2026-11-15 at $311
-- **PSA 9**: 29 sales, newest 2026-07-07 at $140
+- **PSA 10**: 83 sales, newest 2026-11-30 at $324
+- **PSA 9**: 27 sales, newest 2026-11-26 at $82
+- **CGC 10**: 2 sales, newest 2026-11-30 at $98
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $62
+- **CGC 9**: 2 sales, newest 2026-12-02 at $70
+- **BGS 9.5**: 1 sale, newest 2026-11-30 at $91
+- **CGC Pristine 10**: 4 sales, newest 2026-12-01 at $325
 
 ## 2021 Pokémon Chilling Reign Blaziken VMAX #201/198 Alternate Art
 `blaziken-vmax-chilling-reign-alt-art-201` · checked 2026-12-06 · -
