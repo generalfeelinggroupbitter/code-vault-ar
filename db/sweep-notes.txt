@@ -469,3 +469,9 @@ Sweep notes (updated 2026-12-06 ~11:25 SGT sandbox clock)
   SKIPPED: eBay PSA 9/8/CGC, Ogerpon ex 211/212/213/215, Sinistcha 210, Kieran 218, Perrin 220 per-card eBay; per-card Alt/Fanatics/Goldin; Alt set not run. High-price (>2x) kept: 0.
   Tip: eBay per-card query 'set name <name> ex <no> psa 10' then ex(/<no>/) gives clean single rows; page 2/3 (offset 50/100) hold the newest sales for hot cards.
   NEXT: run `sets-next 1` (Stellar Crown or next).
+
+  109th shift (SGT clock 01:13-~01:4x, sandbox clock slow): SHROUDED FABLE (2024) DONE (5 cards: Okidogi 090, Munkidori 091, Fezandipiti 092, Pecharunt 093, Cassiopeia 094 + PSA 9), STELLAR CROWN (2024) DONE (7 cards: Terapagos 170 PSA 10+9 (49 sales), Dachsbun 169, Galvantula 168, Hydrapple 167, Lacey 172, Briar 171, Squirtle 148), SURGING SPARKS (2024) DONE (7 cards: Pikachu ex 238 (25 sales), Milotic 237, Latias 239, Hydreigon 240, Alolan Exeggutor 242, Lisia's Appeal 246, Jasmine's Gaze 245). Catch-up list empty.
+  Method: eBay set-level query is all GROUPED rows; use 'set name special illustration rare psa 10' (single rows with names) then per-card query + offset 50 for newest sales.
+  SKIPPED: Alt/Fanatics/Goldin/Heritage set and per-card searches for all three sets; eBay PSA 9/8/CGC except Cassiopeia and Terapagos PSA 9, Pikachu 238 PSA 9/8/CGC; Surging Sparks Milotic/Latias/Hydreigon newer pages (offset 50+: page 1 only reached Feb 2025), Terapagos offset 100; Surging Sparks other cards (Cyrus etc.). Rows with grade '?' not saved.
+  High-price (>2x) kept with note: 3 (Terapagos PSA 10 $630/$599.99/$650 Jun-Jul 2026). Pikachu 238 PSA 10 $480 (2026-05-02) is low outlier, kept.
+  NEXT: run `sets-next 1`.

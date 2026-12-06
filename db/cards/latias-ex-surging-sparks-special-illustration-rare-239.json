@@ -1,0 +1,40 @@
+{
+ "id": "latias-ex-surging-sparks-special-illustration-rare-239",
+ "name": "2024 Pokémon Surging Sparks Latias ex #239 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "LATIAS",
+  "SURGING SPARKS",
+  "239"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-02-08",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-01-28",
+   "g": "PSA 10",
+   "usd": 593.75,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-12-29",
+   "g": "PSA 10",
+   "usd": 749.99,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

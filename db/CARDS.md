@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2421 cards, 30568 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2428 cards, 30613 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20242,6 +20242,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 41 sales, newest 2026-07-08 at $650
 - **PSA 9**: 8 sales, newest 2026-07-01 at $75
+
+## 2024 Pokémon Surging Sparks Alolan Exeggutor ex #242 Special Illustration Rare
+`alolan-exeggutor-ex-surging-sparks-special-illustration-rare-242` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2025-01-25 at $200
+
+## 2024 Pokémon Surging Sparks Hydreigon ex #240 Special Illustration Rare
+`hydreigon-ex-surging-sparks-special-illustration-rare-240` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2025-02-10 at $200
+
+## 2024 Pokémon Surging Sparks Jasmine's Gaze #245 Special Illustration Rare
+`jasmine-s-gaze-surging-sparks-special-illustration-rare-245` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2025-02-23 at $142
+
+## 2024 Pokémon Surging Sparks Latias ex #239 Special Illustration Rare
+`latias-ex-surging-sparks-special-illustration-rare-239` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2025-02-08 at $600
+
+## 2024 Pokémon Surging Sparks Lisia's Appeal #246 Special Illustration Rare
+`lisia-s-appeal-surging-sparks-special-illustration-rare-246` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2025-02-23 at $178
+
+## 2024 Pokémon Surging Sparks Milotic ex #237 Special Illustration Rare
+`milotic-ex-surging-sparks-special-illustration-rare-237` · checked 2026-12-07 · -
+
+- **PSA 10**: 10 sales, newest 2025-02-23 at $376
+
+## 2024 Pokémon Surging Sparks Pikachu ex #238 Special Illustration Rare
+`pikachu-ex-surging-sparks-special-illustration-rare-238` · checked 2026-12-07 · -
+
+- **PSA 10**: 23 sales, newest 2026-06-21 at $1,150
+- **PSA 9**: 1 sale, newest 2025-05-22 at $275
+- **BGS 9.5**: 1 sale, newest 2025-01-27 at $850
 
 ## 2024 Pokémon Temporal Forces Gouging Fire ex #204 Special Illustration Rare
 `gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-07 · -

@@ -1,0 +1,34 @@
+{
+ "id": "alolan-exeggutor-ex-surging-sparks-special-illustration-rare-242",
+ "name": "2024 Pokémon Surging Sparks Alolan Exeggutor ex #242 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "EXEGGUTOR",
+  "SURGING SPARKS",
+  "242"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-01-25",
+   "g": "PSA 10",
+   "usd": 199.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-01-05",
+   "g": "PSA 10",
+   "usd": 214.99,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

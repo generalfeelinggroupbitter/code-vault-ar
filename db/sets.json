@@ -674,7 +674,9 @@
    "set": "Surging Sparks",
    "year": 2024,
    "note": "Pikachu ex",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-07",
+   "cards": 7
   },
   {
    "set": "Prismatic Evolutions",
