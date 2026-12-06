@@ -1,0 +1,30 @@
+{
+ "id": "charizard-ex-holo-japanese-shiny-treasure-115",
+ "name": "2023 Pokémon Japanese Shiny Treasure ex Charizard ex #115 Holo",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "JAPANESE",
+  "SHINY TREASURE",
+  "115"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 52.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "note": "Fanatics showed about 35 identical $52 PSA 10 sales on 2026-12-04 (one seller, many copies); stored as one.",
+ "asOf": "2026-12-07"
+}

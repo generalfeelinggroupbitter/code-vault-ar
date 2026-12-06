@@ -1,0 +1,35 @@
+{
+ "id": "charizard-ex-fa-shiny-japanese-shiny-treasure-331",
+ "name": "2023 Pokémon Japanese Shiny Treasure ex Charizard ex #331/190 Shiny Full Art",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "JAPANESE",
+  "SHINY TREASURE",
+  "331"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-07",
+   "g": "CGC Pristine 10",
+   "usd": 52.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

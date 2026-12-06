@@ -1,0 +1,47 @@
+{
+ "id": "charizard-ex-sar-japanese-shiny-treasure-349",
+ "name": "2023 Pokémon Japanese Shiny Treasure ex Charizard ex #349/190 SAR",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "JAPANESE",
+  "SHINY TREASURE",
+  "349"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "CGC 10",
+   "usd": 191.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 317.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 265.0,
+   "v": "Alt"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "CGC 10",
+   "usd": 240.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

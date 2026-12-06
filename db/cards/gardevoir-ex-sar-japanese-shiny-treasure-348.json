@@ -1,0 +1,29 @@
+{
+ "id": "gardevoir-ex-sar-japanese-shiny-treasure-348",
+ "name": "2023 Pokémon Japanese Shiny Treasure ex Gardevoir ex #348/190 SAR",
+ "game": "pokemon",
+ "match": [
+  "GARDEVOIR EX",
+  "JAPANESE",
+  "SHINY TREASURE",
+  "348"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 136.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

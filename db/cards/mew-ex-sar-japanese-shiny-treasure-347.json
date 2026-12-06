@@ -1,0 +1,37 @@
+{
+ "id": "mew-ex-sar-japanese-shiny-treasure-347",
+ "name": "2023 Pokémon Japanese Shiny Treasure ex Mew ex #347/190 SAR",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "JAPANESE",
+  "SHINY TREASURE",
+  "347"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 664.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 660.0,
+   "v": "Alt"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Alt"
+ ],
+ "sources": [],
+ "note": "PSA 10 $664 Fanatics 2026-12-06 is the only sale on file for this grade so far; lot page not checked.",
+ "asOf": "2026-12-07"
+}

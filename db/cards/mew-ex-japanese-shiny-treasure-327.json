@@ -1,0 +1,29 @@
+{
+ "id": "mew-ex-japanese-shiny-treasure-327",
+ "name": "2023 Pokémon Japanese Shiny Treasure ex Mew ex #327 Shiny",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "JAPANESE",
+  "SHINY TREASURE",
+  "327"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "CGC Pristine 10",
+   "usd": 71.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
