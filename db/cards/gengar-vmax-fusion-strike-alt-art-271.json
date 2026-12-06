@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 830,
+   "v": "Alt (buy now)"
+  },
+  {
    "d": "2026-12-02",
    "g": "PSA 9",
    "usd": 825,
@@ -207,11 +213,12 @@
  "sources": [
   "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-06",
  "why": "grail",
  "lang": "en",
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt"
  ],
  "story": [
   [
@@ -228,5 +235,6 @@
   "area": "whole",
   "source": "https://turnzerohq.com/pokemon/full-art-pokemon-cards",
   "why": "Alternate art V/VMAX cards are full arts, which are foil and textured across the whole card."
- }
+ },
+ "nonHolo": false
 }

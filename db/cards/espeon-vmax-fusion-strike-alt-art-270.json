@@ -1,0 +1,316 @@
+{
+ "id": "espeon-vmax-fusion-strike-alt-art-270",
+ "name": "2021 Pokémon Fusion Strike Espeon VMAX #270/264 Alternate Art",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "FUSION STRIKE",
+  "#270"
+ ],
+ "not": [
+  "JAPANESE",
+  "KOREAN",
+  "CHINESE",
+  "TEST PRINT"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC 10",
+   "usd": 258,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "CGC 9.5",
+   "usd": 247,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 585,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 485,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 350.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 9",
+   "usd": 349.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 9",
+   "usd": 369.9,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 9",
+   "usd": 310.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-27",
+   "g": "PSA 9",
+   "usd": 337.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "PSA 10",
+   "usd": 900.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-09",
+   "g": "PSA 9",
+   "usd": 319.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-09",
+   "g": "PSA 9",
+   "usd": 300.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 9",
+   "usd": 310.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-07",
+   "g": "PSA 9",
+   "usd": 230.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 9",
+   "usd": 294.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-04",
+   "g": "PSA 9",
+   "usd": 279.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-19",
+   "g": "PSA 10",
+   "usd": 629.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-19",
+   "g": "PSA 10",
+   "usd": 515.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-17",
+   "g": "PSA 9",
+   "usd": 280.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-07",
+   "g": "PSA 10",
+   "usd": 639.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-23",
+   "g": "PSA 10",
+   "usd": 640.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-13",
+   "g": "PSA 10",
+   "usd": 649.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-09",
+   "g": "PSA 10",
+   "usd": 650.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-06",
+   "g": "PSA 9",
+   "usd": 349.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-02",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-24",
+   "g": "PSA 9",
+   "usd": 309.98,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-19",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-08",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-20",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 10",
+   "usd": 600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-03",
+   "g": "PSA 10",
+   "usd": 550.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-21",
+   "g": "PSA 9",
+   "usd": 319.98,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-06",
+   "g": "PSA 10",
+   "usd": 535.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-04",
+   "g": "PSA 10",
+   "usd": 500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-17",
+   "g": "PSA 9",
+   "usd": 219.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-11-22",
+   "g": "PSA 10",
+   "usd": 415.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-11-10",
+   "g": "PSA 10",
+   "usd": 380.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-14",
+   "g": "PSA 9",
+   "usd": 180.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-23",
+   "g": "PSA 9",
+   "usd": 213.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-01",
+   "g": "PSA 10",
+   "usd": 429.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-24",
+   "g": "PSA 9",
+   "usd": 130.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-26",
+   "g": "PSA 10",
+   "usd": 324.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-24",
+   "g": "PSA 10",
+   "usd": 340.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-20",
+   "g": "PSA 9",
+   "usd": 193.5,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-27",
+   "g": "PSA 10",
+   "usd": 230.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-17",
+   "g": "PSA 9",
+   "usd": 120.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-08",
+   "g": "PSA 9",
+   "usd": 130.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-06",
+   "g": "PSA 10",
+   "usd": 210.0,
+   "v": "eBay (fixed price)"
+  }
+ ],
+ "searched": [
+  "eBay",
+  "Alt"
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "asOf": "2026-12-06"
+}
