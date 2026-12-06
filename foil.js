@@ -110,7 +110,7 @@ const FOIL_HINTS = { classic: "English WotC holo rare foil from Base Set, Jungle
 const AREA = { art: 1, reverse: 2, whole: 3 };
 let dbIdx = null;
 const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
-const hasW = (t, w) => { const q = norm(w).trim(); return !!q && t.includes(" " + q + " "); };
+const hasW = (t, w) => { const q = norm(w).trim(); if (!q) return false; if (t.includes(" " + q + " ")) return true; const pw = q.split(" ").filter((x) => x !== "OF" && x !== "THE" && x !== "AND"); if (pw.length < 2) return false; const tw = t.replace(/\//g, " ").trim().split(" "); return pw.every((x) => tw.indexOf(x) >= 0); };
 async function dbCard(label, cert) {
   if (!dbIdx) dbIdx = fetch("db/index.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json()).catch(() => ({ cards: [] }));
   const idx = await dbIdx, c0 = String(cert || "").replace(/\D/g, "");

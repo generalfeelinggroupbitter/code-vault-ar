@@ -19,5 +19,6 @@
  "018_holo_pattern_by_set.py": "afa7033d40cade5b7bffccf7f9e6f9778ee75123d2119a2bbd9e74c729f81ee5",
  "019_card_of_week.py": "27691cfd25edf049160d16dc8c0b89bdb2c0edb010543fa417b8ae93bf92bc49",
  "020_magazine_editions.py": "f4ef42482a09911f1f45110b21ac01c35731de54199ab05747753317968e5e0f",
- "021_vendor_list.py": "02032699acbbe4f4caa9957069f7523812ddd03c0443fda2f34b152a0ccecea2"
+ "021_vendor_list.py": "02032699acbbe4f4caa9957069f7523812ddd03c0443fda2f34b152a0ccecea2",
+ "022_pct_scan_confidence_psa_labels.py": "c005368f60e9e26c4a9af60eb78db7fa8207dac6c3e015530530260dd3a789c0"
 }

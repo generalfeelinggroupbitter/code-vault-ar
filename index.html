@@ -691,7 +691,7 @@ const syncBuiltin = (async () => {   // the comps database is the source of trut
   dbBusy++;
   try { const idx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(), by = {};
     (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
-    const nrm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ", hasW = (t, w) => { const q = nrm(w).trim(); return !!q && t.includes(" " + q + " "); };
+    const nrm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ", hasW = (t, w) => { const q = nrm(w).trim(); if (!q) return false; if (t.includes(" " + q + " ")) return true; const pw = q.split(" ").filter((x) => x !== "OF" && x !== "THE" && x !== "AND"); if (pw.length < 2) return false; const tw = t.replace(/\//g, " ").trim().split(" "); return pw.every((x) => tw.indexOf(x) >= 0); };
     const byName = (name) => { const t = nrm(name); let hit = null, sc = -1; for (const c of idx.cards || []) if (c.m && c.m.length && c.m.every((w) => hasW(t, w)) && !(c.x || []).some((w) => hasW(t, w))) { const v = c.m.join("").length; if (v > sc) { sc = v; hit = c; } } return hit; };
     await Promise.all(BUILTIN.map(async (s) => { const i = s.info || {}, c = by[String(i.cert || "").replace(/\D/g, "")] || (s.grail ? null : byName(s.name)); if (!c) return;   // by cert, or by the label's words (a friend's slab)
       try { const j = await (await fetch("db/cards/" + c.id + ".json?a=" + encodeURIComponent(c.a || ""))).json();
@@ -1775,7 +1775,7 @@ async function dbIndex() {
   return dbIdx;
 }
 const dbNorm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
-const dbHas = (t, w) => { const p = dbNorm(w).trim(); return !!p && t.includes(" " + p + " "); };
+const dbHas = (t, w) => { const q = dbNorm(w).trim(); if (!q) return false; if (t.includes(" " + q + " ")) return true; const pw = q.split(" ").filter((x) => x !== "OF" && x !== "THE" && x !== "AND"); if (pw.length < 2) return false; const tw = t.replace(/\//g, " ").trim().split(" "); return pw.every((x) => tw.indexOf(x) >= 0); };
 async function dbFind(L) {
   const idx = await dbIndex(); if (!idx) return null;
   const cert = String(L.cert || "").replace(/\D/g, ""); let hit = cert ? idx.cards.find((c) => c.c && c.c[cert]) : null;
@@ -2255,6 +2255,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
     else if (used.length > 1) { tile("low", money(Math.min(...used.map((q) => q.usd)))); tile("high", money(Math.max(...used.map((q) => q.usd)))); }
     const pop = (data.pop || []).find(([g]) => g.toLowerCase() === me); if (pop) tile("pop", String(pop[1]));
     if (tiles.children.length) body.append(tiles);
+    if (window.CVMarket && window.CVMarket.confBar && mk && mk.m) { const cb = window.CVMarket.confBar(mk.m); if (cb) body.append(cb); }
     if (window.CVMarket && window.CVMarket.popBar) window.CVMarket.popBar(body, data, s.id);   // graded population bar: Total / PSA / CGC / TAG / BGS
     // no "By grade" list: the Market tab is just the price, the vendor price and its tiles (owner, 4 Dec 2026)
     if (!sales.length && (data.links || []).length) { body.append(el("div", "v2sh", "Check the platforms")); (data.links || []).forEach(([t, u]) => { const a2 = el("a", "v2btn ghost"); a2.href = u; a2.target = "_blank"; a2.rel = "noopener"; a2.textContent = t + " ↗"; body.append(a2); }); }

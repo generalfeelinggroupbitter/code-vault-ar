@@ -67,6 +67,42 @@
     return null;
   }
 
+
+  /* How sure the market price is, and the range it could sit in: High / Moderate / Low with a bar. */
+  function confidence(m) {
+    if (!m || !(m.v > 0)) return null;
+    let lvl, lo, hi, why;
+    if (m.kind === "last5") {
+      const n = m.n || 1; lvl = n >= 4 ? "High" : n >= 2 ? "Moderate" : "Low";
+      lo = n > 1 ? m.lo : m.v * 0.85; hi = n > 1 ? m.hi : m.v * 1.15;
+      why = n === 1 ? "Only one sale in 6 months" : n + " sales in 6 months";
+    } else if (m.kind === "nearby") {
+      const b = m.br || {}; lvl = b.kind === "between" ? "Moderate" : "Low";
+      if (b.kind === "between" && b.lo && b.hi) { lo = Math.min(b.lo.v, b.hi.v); hi = Math.max(b.lo.v, b.hi.v); } else if (b.kind === "multiple") { lo = m.v * 0.7; hi = m.v * 1.3; } else { lo = m.v * 0.75; hi = m.v * 1.25; }
+      why = b.kind === "between" ? "Estimated from the grades either side" : b.kind === "multiple" ? "Estimated from the grade below" : "Estimated from one nearby grade";
+    } else { lvl = "Low"; lo = m.v * 0.75; hi = m.v * 1.25; why = "No sale in 6 months"; }
+    lo = Math.min(lo, m.v); hi = Math.max(hi, m.v);
+    return { level: lvl, lo, hi, v: m.v, why };
+  }
+  function confBar(m) {
+    const c = confidence(m); if (!c) return null;
+    const col = c.level === "High" ? "#1a9b4b" : c.level === "Moderate" ? "#d9731a" : "#d12a22";
+    const w = el("div", "mkconf"); w.style.cssText = "margin:10px 0 4px;padding:12px 14px;border-radius:16px;background:var(--bg,#f4f4f4);font-family:Poppins,sans-serif";
+    const top = el("div"); top.style.cssText = "display:flex;justify-content:space-between;align-items:center;gap:8px";
+    const a = el("b", "", "Price confidence"); a.style.cssText = "font-size:13px;font-weight:700";
+    const b = el("span", "", "● " + c.level); b.style.cssText = "font-size:13px;font-weight:700;color:" + col;
+    top.append(a, b);
+    const span = Math.max(c.hi - c.lo, c.v * 0.02), min = c.lo - span * 0.9, max = c.hi + span * 0.9, pos = (x) => Math.max(0, Math.min(100, (x - min) / (max - min) * 100));
+    const track = el("div"); track.style.cssText = "position:relative;height:6px;border-radius:3px;background:#e2e2e2;margin:14px 0 8px";
+    const seg = el("div"); seg.style.cssText = "position:absolute;top:0;height:6px;border-radius:3px;background:#111;left:" + pos(c.lo) + "%;width:" + Math.max(2, pos(c.hi) - pos(c.lo)) + "%";
+    const tick = el("div"); tick.style.cssText = "position:absolute;top:-5px;width:2px;height:16px;background:" + col + ";left:" + pos(c.v) + "%";
+    track.append(seg, tick);
+    const lab = el("div"); lab.style.cssText = "display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#666";
+    lab.append(el("span", "", "Low " + money(c.lo)), el("span", "", "High " + money(c.hi)));
+    const why = el("div", "", c.why); why.style.cssText = "font-size:12px;color:#777;margin-top:6px";
+    w.append(top, track, lab, why); return w;
+  }
+
   // ---------- vendor price: 70 to 95 percent of the market, to show a client ----------
   const VKEY = "cv.vendor", PCTS = [70, 75, 80, 85, 90, 95];
   const vendor = () => { try { const v = JSON.parse(localStorage.getItem(VKEY) || "{}"); return { on: !!v.on, pct: PCTS.includes(v.pct) ? v.pct : 80 }; } catch (e) { return { on: false, pct: 80 }; } };
@@ -240,5 +276,5 @@
     box.append(w); return w;
   }
 
-  window.CVMarket = { of, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 183 };
+  window.CVMarket = { of, confidence, confBar, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 183 };
 })();

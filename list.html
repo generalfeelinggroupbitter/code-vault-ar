@@ -21,7 +21,7 @@ h1 { margin: 12px 0 2px; font: 800 30px/1.1 Poppins, sans-serif; letter-spacing:
 .card h2 { margin: 0 0 8px; font: 800 13px Poppins, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .pcts { display: flex; gap: 6px; flex-wrap: wrap; } .pcts button { padding: 7px 12px; border: 0; border-radius: 99px; background: var(--soft); font: 700 13px Poppins, sans-serif; } .pcts button[aria-pressed=true] { background: #111; color: #fff; }
 .link { border: 0; background: none; color: var(--red); font: 700 12px Poppins, sans-serif; padding: 6px 0 0; text-decoration: underline; }
-.adds { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px; } .adds button { padding: 14px 10px; border: 0; border-radius: 16px; background: var(--red); color: #fff; font: 800 14px Poppins, sans-serif; } .adds button.alt { background: #111; }
+.adds { display: grid; grid-template-columns: 1fr 1fr; } .adds #scanGo { grid-column: 1 / -1; background: #fff; color: #111; box-shadow: inset 0 0 0 2px #111; } .adds {  gap: 10px; margin: 0 0 14px; } .adds button { padding: 14px 10px; border: 0; border-radius: 16px; background: var(--red); color: #fff; font: 800 14px Poppins, sans-serif; } .adds button.alt { background: #111; }
 .row { display: grid; grid-template-columns: 64px 1fr; gap: 12px; } .row img, .ph { width: 64px; height: 90px; object-fit: contain; border-radius: 8px; background: var(--soft); display: grid; place-items: center; color: #aaa; font-size: 11px; }
 .nm { font: 800 15px/1.25 Poppins, sans-serif; } .gr { color: var(--red); font: 800 12px Poppins, sans-serif; } .mut { color: var(--muted); font-size: 12px; }
 .mk { margin-top: 6px; font: 700 13px Poppins, sans-serif; } .mk b { font-size: 16px; }
@@ -50,7 +50,7 @@ td { padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top
   <h1>Vendor list</h1>
   <p class="sub">Add slabs, set your vendor percentage, and see the invoice total.</p>
   <div class="card"><h2>Vendor price for every card</h2><div class="pcts" id="defPcts"></div><div class="mut" style="margin-top:6px">Each card uses this % of market unless you pick another % on that card.</div><button class="link" id="resetAll" type="button">Use this % on every card</button></div>
-  <div class="adds"><button id="fromVault" type="button">＋ From my vault</button><button class="alt" id="upload" type="button">⬆ Upload a slab</button></div>
+  <div class="adds"><button id="fromVault" type="button">＋ From my vault</button><button class="alt" id="upload" type="button">⬆ Upload a slab</button><button class="alt" id="scanGo" type="button">▣ Scan a slab</button></div>
   <div id="rows"></div>
   <div class="card inv" id="inv"></div>
 </div>
@@ -81,10 +81,10 @@ function drawRows() {
     let ph; if (it.photo) { ph = el("img"); ph.src = it.photo; ph.alt = ""; } else ph = el("div", "ph", "no photo");
     const tx = el("div"); tx.append(rm, el("div", "nm", it.name || "Slab"), el("div", "gr", gradeTxt(it) || "Grade not set"), it.cert ? el("div", "mut", "Cert " + it.cert) : "");
     const mk = el("div", "mk"); if (c.mv) { mk.append("Market ", el("b", "", usd(c.mv))); const sm = el("div", "mut", c.m.meta || ""); mk.append(sm); } else mk.append("No market price yet. Type your price below.");
-    tx.append(mk); row.append(ph, tx); card.append(row);
+    tx.append(mk); row.append(ph, tx); card.append(row); if (c.m && M && M.confBar) { const cb = M.confBar(c.m); if (cb) card.append(cb); }
     if (c.last3.length) { const ls = el("div", "ls"); ls.append(el("div", "mut", "Last " + c.last3.length + " sales" + (c.sameGrade ? "" : " (other grades)"))); c.last3.forEach((x) => { const r = el("div"); r.append(el("span", "", nice(x.d) + " · " + site(x.v) + (c.sameGrade ? "" : " · " + x.g)), el("b", "", usd(x.usd))); ls.append(r); }); card.append(ls); }
     const pp = el("div", "pcts"); pp.style.marginTop = "10px";
-    L.PCTS.forEach((p) => { const b = el("button", "", p + "%"); b.type = "button"; b.setAttribute("aria-pressed", String(c.pct === p)); b.onclick = () => { L.set(it.id, { pct: p }); draw(); }; pp.append(b); }); card.append(pp);
+    L.PCTS.forEach((p) => { const b = el("button", "", p + "%"); b.type = "button"; b.setAttribute("aria-pressed", String(c.pct === p)); b.onclick = () => { L.set(it.id, { pct: p, price: 0 }); draw(); }; pp.append(b); }); card.append(pp);
     const pr = el("div", "pr"), lab = el("label", "", "Your price ($)"), inp = el("input"); inp.type = "number"; inp.inputMode = "decimal"; inp.min = "0"; inp.placeholder = c.auto ? String(Math.round(c.auto)) : "0"; if (it.price > 0) inp.value = String(it.price);
     inp.onchange = () => { const v = parseFloat(inp.value); L.set(it.id, { price: v > 0 ? v : null }); draw(); };
     const fin = el("div", "fin"); fin.append(el("b", "", c.fin ? usd(c.fin) : "Set a price"), el("small", "", it.price > 0 ? "your price" : c.auto ? c.pct + "% of market" : ""));
@@ -118,7 +118,7 @@ $("fromVault").onclick = async () => {
 };
 let dbIdx = null;
 const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim().replace(/\bIII\b/g, "3").replace(/\bII\b/g, "2").replace(/\bIV\b/g, "4") + " ";
-const has = (t, w) => { const p = norm(w).trim(); return !!p && t.includes(" " + p + " "); };
+const has = (t, w) => { const q = norm(w).trim(); if (!q) return false; if (t.includes(" " + q + " ")) return true; const pw = q.split(" ").filter((x) => x !== "OF" && x !== "THE" && x !== "AND"); if (pw.length < 2) return false; const tw = t.replace(/\//g, " ").trim().split(" "); return pw.every((x) => tw.indexOf(x) >= 0); };
 async function dbFind(name, cert) {   // the same matching the scanner uses: cert first, then every match word and no "not" word
   try { if (!dbIdx) dbIdx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(); } catch (e) { return null; }
   cert = String(cert || "").replace(/\D/g, ""); let hit = cert ? dbIdx.cards.find((c) => c.c && c.c[cert]) : null;
@@ -146,6 +146,7 @@ async function addRead(o, blob, over) {   // find the comps for a read label and
   if (over) { grader = over.grader || grader; grade = over.grade || grade; }
   return L.add({ id: "up" + Date.now() + Math.floor(Math.random() * 1000), name: (found && found.name) || (over && over.name) || title(o.name) || "Uploaded slab", grader, grade, cert, photo, sales: found ? found.sales : [], pop: found ? found.pop : null });
 }
+$("scanGo").onclick = () => { location.href = "index.html?go=scan"; };
 $("upload").onclick = () => {
   const h = el("h3", "", "Upload slab photos"), f = el("div", "f"), file = el("input"); file.type = "file"; file.accept = "image/*"; file.multiple = true; const prev = el("img", "fprev"); prev.hidden = true;
   const mk = (ph, mode) => { const i = el("input"); i.type = "text"; i.placeholder = ph; if (mode) i.inputMode = mode; return i; };
