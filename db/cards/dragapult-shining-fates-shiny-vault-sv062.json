@@ -1,0 +1,33 @@
+{
+ "id": "dragapult-shining-fates-shiny-vault-sv062",
+ "name": "2021 Pokémon Shining Fates Dragapult #SV062/SV122 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "DRAGAPULT",
+  "SHINING FATES",
+  "SV062"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 162,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades",
+ "note": "eBay PSA 10 single sales 2026 (one results page). "
+}
