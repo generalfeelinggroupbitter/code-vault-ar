@@ -290,6 +290,12 @@
    "v": "eBay"
   },
   {
+   "d": "2025-10-03",
+   "g": "PSA 9",
+   "usd": 171.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2025-09-28",
    "g": "PSA 9",
    "usd": 193.99,
@@ -399,7 +405,11 @@
   }
  ],
  "searched": [
-  "eBay"
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
  "asOf": "2026-12-07"

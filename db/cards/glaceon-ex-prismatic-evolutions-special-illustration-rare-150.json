@@ -354,10 +354,20 @@
    "g": "PSA 10",
    "usd": 960.0,
    "v": "eBay"
+  },
+  {
+   "d": "2025-02-25",
+   "g": "CGC 10",
+   "usd": 660.0,
+   "v": "Fanatics (auction)"
   }
  ],
  "searched": [
-  "eBay"
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
  "asOf": "2026-12-07"

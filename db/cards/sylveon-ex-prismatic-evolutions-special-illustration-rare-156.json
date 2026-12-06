@@ -632,6 +632,12 @@
    "v": "eBay"
   },
   {
+   "d": "2025-10-03",
+   "g": "PSA 10",
+   "usd": 1159.0,
+   "v": "Goldin (auction)"
+  },
+  {
    "d": "2025-10-01",
    "g": "PSA 9",
    "usd": 340.0,
@@ -726,16 +732,14 @@
    "g": "PSA 9",
    "usd": 320.0,
    "v": "eBay"
-  },
-  {
-   "d": "2025-06-30",
-   "g": "PSA 9",
-   "usd": 340.0,
-   "v": "eBay"
   }
  ],
  "searched": [
-  "eBay"
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
  "note": "PSA 10 $1,850 on 2025-10-07 is more than 2x the sales around it ($760-$860 in Aug 2025), lot page not checked.",

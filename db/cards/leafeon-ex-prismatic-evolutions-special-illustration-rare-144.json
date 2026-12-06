@@ -50,6 +50,12 @@
    "v": "eBay"
   },
   {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 250.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2026-11-09",
    "g": "PSA 9",
    "usd": 207.5,
@@ -458,6 +464,12 @@
    "v": "eBay"
   },
   {
+   "d": "2025-10-10",
+   "g": "PSA 9",
+   "usd": 271.0,
+   "v": "Fanatics (buy now)"
+  },
+  {
    "d": "2025-10-06",
    "g": "PSA 9",
    "usd": 290.0,
@@ -603,7 +615,11 @@
   }
  ],
  "searched": [
-  "eBay"
+  "Fanatics",
+  "eBay",
+  "Alt",
+  "Goldin",
+  "Heritage"
  ],
  "sources": [],
  "asOf": "2026-12-07"

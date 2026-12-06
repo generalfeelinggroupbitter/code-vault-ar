@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2701 cards, 32986 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2702 cards, 33051 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21830,10 +21830,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $50
 
+## 2025 Pokémon Prismatic Evolutions Eevee ex #167 Special Illustration Rare
+`eevee-ex-prismatic-evolutions-special-illustration-rare-167` · checked 2026-12-07 · -
+
+- **PSA 10**: 41 sales, newest 2026-12-02 at $390
+- **PSA 9**: 11 sales, newest 2026-12-04 at $115
+- **PSA 8**: 1 sale, newest 2026-12-04 at $87
+- **CGC 10**: 1 sale, newest 2026-12-05 at $114
+- **BGS 10**: 1 sale, newest 2026-12-01 at $550
+- **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $363
+- **PSA 8.5**: 1 sale, newest 2026-11-24 at $78
+
 ## 2025 Pokémon Prismatic Evolutions Espeon ex #155 Special Illustration Rare
 `espeon-ex-prismatic-evolutions-special-illustration-rare-155` · checked 2026-12-07 · -
 
-- **PSA 10**: 27 sales, newest 2026-07-22 at $1,200
+- **PSA 10**: 28 sales, newest 2026-10-01 at $1,075
 - **PSA 9**: 67 sales, newest 2026-11-16 at $196
 
 ## 2025 Pokémon Prismatic Evolutions Flareon ex #146 Special Illustration Rare
@@ -21847,38 +21858,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 26 sales, newest 2026-07-01 at $900
 - **PSA 9**: 31 sales, newest 2026-11-12 at $172
+- **CGC 10**: 1 sale, newest 2025-02-25 at $660
 
 ## 2025 Pokémon Prismatic Evolutions Jolteon ex #153 Special Illustration Rare
 `jolteon-ex-prismatic-evolutions-special-illustration-rare-153` · checked 2026-12-07 · -
 
 - **PSA 10**: 3 sales, newest 2025-10-21 at $598
-- **PSA 9**: 61 sales, newest 2026-11-16 at $154
+- **PSA 9**: 62 sales, newest 2026-11-16 at $154
 
 ## 2025 Pokémon Prismatic Evolutions Leafeon ex #144 Special Illustration Rare
 `leafeon-ex-prismatic-evolutions-special-illustration-rare-144` · checked 2026-12-07 · -
 
-- **PSA 10**: 32 sales, newest 2026-05-01 at $895
-- **PSA 9**: 66 sales, newest 2026-12-01 at $203
+- **PSA 10**: 33 sales, newest 2026-11-10 at $250
+- **PSA 9**: 67 sales, newest 2026-12-01 at $203
 
 ## 2025 Pokémon Prismatic Evolutions Sylveon ex #156 Special Illustration Rare
 `sylveon-ex-prismatic-evolutions-special-illustration-rare-156` · checked 2026-12-07 · -
 
-- **PSA 10**: 63 sales, newest 2026-11-05 at $1,000
-- **PSA 9**: 56 sales, newest 2026-12-02 at $355
+- **PSA 10**: 64 sales, newest 2026-11-05 at $1,000
+- **PSA 9**: 55 sales, newest 2026-12-02 at $355
 - **BGS 9.5**: 1 sale, newest 2026-02-22 at $650
 
 ## 2025 Pokémon Prismatic Evolutions Umbreon ex #161 Special Illustration Rare
 `umbreon-ex-prismatic-evolutions-special-illustration-rare-161` · checked 2026-12-07 · -
 
-- **PSA 10**: 85 sales, newest 2026-12-05 at $3,800
-- **PSA 9**: 35 sales, newest 2026-12-01 at $1,067
+- **PSA 10**: 83 sales, newest 2026-12-05 at $3,800
+- **PSA 9**: 36 sales, newest 2026-12-01 at $1,067
+- **BGS 9**: 1 sale, newest 2026-10-28 at $875
 
 ## 2025 Pokémon Prismatic Evolutions Vaporeon ex #149 Special Illustration Rare
 `vaporeon-ex-prismatic-evolutions-special-illustration-rare-149` · checked 2026-12-07 · -
 
-- **PSA 10**: 9 sales, newest 2026-01-06 at $1,050
-- **PSA 9**: 56 sales, newest 2026-12-01 at $249
+- **PSA 10**: 10 sales, newest 2026-01-06 at $1,050
+- **PSA 9**: 57 sales, newest 2026-12-01 at $249
 - **CGC 10**: 1 sale, newest 2026-05-09 at $375
+- **CGC Pristine 10**: 1 sale, newest 2026-06-10 at $1,200
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year)
