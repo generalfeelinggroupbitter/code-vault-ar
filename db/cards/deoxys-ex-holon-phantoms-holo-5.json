@@ -51,7 +51,7 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "story": [
   [
    "Origin",
@@ -60,6 +60,48 @@
   [
    "Desirability",
    "Deoxys δ is card 5/110, a Colorless-type listed as Rare Holo. Holon Phantoms leaned into Delta Species Pokémon, odd types for familiar faces, so this is a Holon-flavoured take on a classic."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   37
+  ],
+  [
+   "PSA 9",
+   209
+  ],
+  [
+   "PSA 8",
+   190
+  ],
+  [
+   "PSA 7",
+   134
+  ],
+  [
+   "PSA 6",
+   82
+  ],
+  [
+   "PSA 5",
+   35
+  ],
+  [
+   "PSA 4",
+   17
+  ],
+  [
+   "PSA 3",
+   9
+  ],
+  [
+   "PSA 2",
+   6
+  ],
+  [
+   "PSA 1",
+   24
   ]
  ]
 }

@@ -112,7 +112,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "note": "High-price notes: PSA 10 $4,950 on 2026-07-17 is more than 2x the next-lower PSA 10 sale ($725), lot page not checked; PSA 9 $780 on 2026-11-30 is more than 2x the next-lower PSA 9 sale ($225), lot page not checked.; PSA 9 $750 on 2026-03-21 is more than 2x the next-lower PSA 9 sale ($350), lot page not checked",
  "story": [
   [
@@ -122,6 +122,48 @@
   [
    "Desirability",
    "Gyarados δ is card 8/110, a Lightning/Metal-type listed as Rare Holo. Holon Phantoms leaned into Delta Species Pokémon, odd types for familiar faces, so this is a Holon-flavoured take on a classic."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   83
+  ],
+  [
+   "PSA 9",
+   454
+  ],
+  [
+   "PSA 8",
+   541
+  ],
+  [
+   "PSA 7",
+   401
+  ],
+  [
+   "PSA 6",
+   276
+  ],
+  [
+   "PSA 5",
+   176
+  ],
+  [
+   "PSA 4",
+   76
+  ],
+  [
+   "PSA 3",
+   39
+  ],
+  [
+   "PSA 2",
+   27
+  ],
+  [
+   "PSA 1",
+   104
   ]
  ]
 }

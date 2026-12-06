@@ -45,7 +45,7 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "story": [
   [
    "Origin",
@@ -58,6 +58,48 @@
   [
    "Desirability",
    "Deoxys δ is card 4/110, a Metal-type listed as Rare Holo in the regular set. Its reverse-holo copy is the shiny-background print of that same card."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   14
+  ],
+  [
+   "PSA 9",
+   91
+  ],
+  [
+   "PSA 8",
+   108
+  ],
+  [
+   "PSA 7",
+   68
+  ],
+  [
+   "PSA 6",
+   50
+  ],
+  [
+   "PSA 5",
+   21
+  ],
+  [
+   "PSA 4",
+   9
+  ],
+  [
+   "PSA 3",
+   4
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   16
   ]
  ]
 }

@@ -31,7 +31,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "story": [
   [
    "Origin",
@@ -40,6 +40,48 @@
   [
    "Collector note",
    "Bulbapedia notes the English FireMist Theme Deck had an exclusive Holofoil version of this card. Reverse holo uses the set's plain refractor-style foil behind the artwork. Illustrated by Mitsuhiro Arita."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   9
+  ],
+  [
+   "PSA 9",
+   77
+  ],
+  [
+   "PSA 8",
+   93
+  ],
+  [
+   "PSA 7",
+   56
+  ],
+  [
+   "PSA 6",
+   48
+  ],
+  [
+   "PSA 5",
+   15
+  ],
+  [
+   "PSA 4",
+   10
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   14
   ]
  ]
 }

@@ -37,7 +37,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "story": [
   [
    "Origin",
@@ -46,6 +46,48 @@
   [
    "Collector note",
    "This is the Reverse Holo finish. Per Bulbapedia, the set's reverse holos use a plain refractor-style foil behind the artwork."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   18
+  ],
+  [
+   "PSA 9",
+   97
+  ],
+  [
+   "PSA 8",
+   99
+  ],
+  [
+   "PSA 7",
+   74
+  ],
+  [
+   "PSA 6",
+   45
+  ],
+  [
+   "PSA 5",
+   25
+  ],
+  [
+   "PSA 4",
+   20
+  ],
+  [
+   "PSA 3",
+   4
+  ],
+  [
+   "PSA 2",
+   3
+  ],
+  [
+   "PSA 1",
+   27
   ]
  ]
 }

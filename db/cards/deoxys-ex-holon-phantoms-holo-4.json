@@ -45,7 +45,7 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "note": "High-price notes: PSA 10 $4,200 on 2026-11-23 is more than 2x the next-lower PSA 10 sale ($450), lot page not checked.",
  "story": [
   [
@@ -55,6 +55,44 @@
   [
    "Desirability",
    "Deoxys δ is card 4/110, a Metal-type listed as Rare Holo. Holon Phantoms leaned into Delta Species Pokémon, odd types for familiar faces, so this is a Holon-flavoured take on a classic."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   36
+  ],
+  [
+   "PSA 9",
+   180
+  ],
+  [
+   "PSA 8",
+   133
+  ],
+  [
+   "PSA 7",
+   96
+  ],
+  [
+   "PSA 6",
+   59
+  ],
+  [
+   "PSA 5",
+   29
+  ],
+  [
+   "PSA 4",
+   15
+  ],
+  [
+   "PSA 3",
+   5
+  ],
+  [
+   "PSA 1",
+   24
   ]
  ]
 }

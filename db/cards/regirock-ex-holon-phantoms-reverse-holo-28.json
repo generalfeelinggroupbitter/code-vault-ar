@@ -43,7 +43,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "note": "PSA 10 $125 (2024-09-26) is below PSA 9 $227.50 (2026-04-02): kept, may be mislabeled by seller.",
  "story": [
   [
@@ -53,6 +53,48 @@
   [
    "Desirability",
    "This is card 28/110, listed as a Rare. Reverse holo means the card is shiny everywhere except the art box, and this set's reverse holofoil uses a plain refractor pattern behind the artwork."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   25
+  ],
+  [
+   "PSA 9",
+   53
+  ],
+  [
+   "PSA 8",
+   35
+  ],
+  [
+   "PSA 7",
+   12
+  ],
+  [
+   "PSA 6",
+   11
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   17
   ]
  ]
 }

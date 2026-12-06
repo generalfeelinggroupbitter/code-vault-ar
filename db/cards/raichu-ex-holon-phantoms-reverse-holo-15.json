@@ -31,7 +31,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "story": [
   [
    "Origin",
@@ -44,6 +44,48 @@
   [
    "Collector note",
    "Its normal holo has the shiny star treatment; this reverse holo version is a different print. Delta Species is the set's big hook: Pokémon wearing the δ symbol get re-typed in unexpected ways, so many are not dual-type."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   5
+  ],
+  [
+   "PSA 9",
+   89
+  ],
+  [
+   "PSA 8",
+   102
+  ],
+  [
+   "PSA 7",
+   63
+  ],
+  [
+   "PSA 6",
+   49
+  ],
+  [
+   "PSA 5",
+   20
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   13
   ]
  ]
 }

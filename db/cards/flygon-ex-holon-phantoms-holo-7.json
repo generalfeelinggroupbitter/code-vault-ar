@@ -39,7 +39,7 @@
   "eBay",
   "Fanatics"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "story": [
   [
    "Origin",
@@ -48,6 +48,48 @@
   [
    "Desirability",
    "Flygon δ is card 7/110, a Grass/Metal-type listed as Rare Holo. Holon Phantoms leaned into Delta Species Pokémon, odd types for familiar faces, so this is a Holon-flavoured take on a classic."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   31
+  ],
+  [
+   "PSA 9",
+   167
+  ],
+  [
+   "PSA 8",
+   134
+  ],
+  [
+   "PSA 7",
+   78
+  ],
+  [
+   "PSA 6",
+   39
+  ],
+  [
+   "PSA 5",
+   28
+  ],
+  [
+   "PSA 4",
+   13
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   10
   ]
  ]
 }

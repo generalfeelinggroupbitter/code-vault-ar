@@ -45,7 +45,7 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "story": [
   [
    "Origin",
@@ -54,6 +54,48 @@
   [
    "Desirability",
    "The Holo version is the shiny-foil Rare. A Reverse Holo version of the same card also exists, so check which finish you are holding."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   59
+  ],
+  [
+   "PSA 9",
+   220
+  ],
+  [
+   "PSA 8",
+   201
+  ],
+  [
+   "PSA 7",
+   81
+  ],
+  [
+   "PSA 6",
+   59
+  ],
+  [
+   "PSA 5",
+   28
+  ],
+  [
+   "PSA 4",
+   11
+  ],
+  [
+   "PSA 3",
+   6
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   14
   ]
  ]
 }
