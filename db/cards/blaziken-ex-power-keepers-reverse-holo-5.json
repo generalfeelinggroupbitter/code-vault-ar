@@ -22,10 +22,11 @@
   "Fanatics"
  ],
  "searched": [
-  "eBay",
-  "Heritage",
+  "Alt",
+  "Fanatics",
   "Goldin",
-  "Fanatics"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "sales": [
@@ -34,6 +35,24 @@
    "g": "CGC 10",
    "usd": 480.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 1",
+   "usd": 115.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 1",
+   "usd": 120.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 8",
+   "usd": 250.0,
+   "v": "eBay"
   },
   {
    "d": "2026-03-18",

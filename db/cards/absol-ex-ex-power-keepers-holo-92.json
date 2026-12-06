@@ -23,13 +23,20 @@
   "Fanatics"
  ],
  "searched": [
-  "Heritage",
+  "Alt",
+  "Fanatics",
   "Goldin",
-  "eBay",
-  "Fanatics"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 8",
+   "usd": 406.0,
+   "v": "Alt (auction)"
+  },
   {
    "d": "2026-11-23",
    "g": "PSA 9",

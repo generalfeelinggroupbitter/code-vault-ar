@@ -23,10 +23,11 @@
   "Fanatics"
  ],
  "searched": [
-  "Heritage",
+  "Alt",
+  "Fanatics",
   "Goldin",
-  "eBay",
-  "Fanatics"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-06",
  "sales": [
@@ -52,6 +53,12 @@
    "d": "2026-09-27",
    "g": "PSA 9",
    "usd": 2950.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 5",
+   "usd": 250.0,
    "v": "eBay"
   },
   {
@@ -103,6 +110,12 @@
    "v": "eBay"
   },
   {
+   "d": "2025-09-13",
+   "g": "PSA 5",
+   "usd": 110.0,
+   "v": "eBay"
+  },
+  {
    "d": "2025-08-01",
    "g": "PSA 8",
    "usd": 205.0,
@@ -133,5 +146,5 @@
    "v": "Heritage (auction)"
   }
  ],
- "note": "High-price notes: CGC 9 $450 on 2026-01-02 is more than 2x the next-lower CGC 9 sale ($179), lot page not checked"
+ "note": "High-price notes: CGC 9 $450 on 2026-01-02 is more than 2x the next-lower CGC 9 sale ($179), lot page not checked; PSA 5 $250 on 2026-09-10 is more than 2x the next-lower PSA 5 sale ($110), lot page not checked"
 }
