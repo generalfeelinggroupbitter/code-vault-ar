@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2336 cards, 29153 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2340 cards, 29165 verified sales. Updated 2026-12-06. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19499,6 +19499,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2023-02-10 at $67
 - **CGC Pristine 10**: 1 sale, newest 2026-10-21 at $460
 
+## 2021 Pokémon Shining Fates Arctozolt #SV046/SV122 Shiny Vault Holo
+`arctozolt-shining-fates-shiny-vault-sv046` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-06-09 at $60
+
 ## 2021 Pokémon Shining Fates Charizard VMAX #SV107/SV122 Shiny Vault Holo
 `charizard-vmax-shining-fates-shiny-vault-sv107` · checked 2026-12-06 · eBay (3-year)
 
@@ -19511,12 +19516,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Shining Fates Dedenne #SV051/SV122 Shiny Vault Holo
 `dedenne-shining-fates-shiny-vault-sv051` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-10-21 at $250
+- **PSA 10**: 2 sales, newest 2026-10-21 at $250
 
 ## 2021 Pokémon Shining Fates Ditto V #SV118/SV122 Shiny Vault Holo
 `ditto-v-shining-fates-shiny-vault-sv118` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 3 sales, newest 2026-09-12 at $125
+- **PSA 10**: 4 sales, newest 2026-09-12 at $125
 
 ## 2021 Pokémon Shining Fates Dragapult #SV062/SV122 Shiny Vault Holo
 `dragapult-shining-fates-shiny-vault-sv062` · checked 2026-12-06 · eBay (3-year)
@@ -19526,17 +19531,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Shining Fates Eternatus V #SV121/SV122 Shiny Vault Holo
 `eternatus-v-shining-fates-shiny-vault-sv121` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-10-18 at $57
+- **PSA 10**: 6 sales, newest 2026-11-24 at $77
+
+## 2021 Pokémon Shining Fates Falinks V #SV115/SV122 Shiny Vault Holo
+`falinks-v-shining-fates-shiny-vault-sv115` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2025-05-29 at $55
+
+## 2021 Pokémon Shining Fates Galarian Zigzagoon #SV078/SV122 Shiny Vault Holo
+`galarian-zigzagoon-shining-fates-shiny-vault-sv078` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-02-12 at $50
+
+## 2021 Pokémon Shining Fates Grimmsnarl V #SV116/SV122 Shiny Vault Holo
+`grimmsnarl-v-shining-fates-shiny-vault-sv116` · checked 2026-12-06 · eBay (3-year)
+
+- **PSA 10**: 1 sale, newest 2026-12-05 at $56
 
 ## 2021 Pokémon Shining Fates Lapras V #SV110/SV122 Shiny Vault Holo
 `lapras-v-shining-fates-shiny-vault-sv110` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-08-15 at $75
+- **PSA 10**: 6 sales, newest 2026-08-15 at $75
 
 ## 2021 Pokémon Shining Fates Suicune #SV022/SV122 Shiny Vault Holo
 `suicune-shining-fates-shiny-vault-sv022` · checked 2026-12-06 · eBay (3-year)
 
-- **PSA 10**: 4 sales, newest 2026-10-18 at $190
+- **PSA 10**: 6 sales, newest 2026-10-29 at $255
 
 ## 2022 Pokémon Astral Radiance Beedrill V #161/189 Alternate Art
 `beedrill-v-astral-radiance-alt-art-161` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)

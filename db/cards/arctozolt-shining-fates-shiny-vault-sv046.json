@@ -1,0 +1,32 @@
+{
+ "id": "arctozolt-shining-fates-shiny-vault-sv046",
+ "name": "2021 Pokémon Shining Fates Arctozolt #SV046/SV122 Shiny Vault Holo",
+ "game": "pokemon",
+ "lang": "en",
+ "nonHolo": false,
+ "match": [
+  "ARCTOZOLT",
+  "SHINING FATES",
+  "SV046"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-06-09",
+   "g": "PSA 10",
+   "usd": 59.99,
+   "v": "eBay (buy now)"
+  }
+ ],
+ "sources": [
+  "eBay (3-year)"
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "asOf": "2026-12-06",
+ "why": "other-grades"
+}
