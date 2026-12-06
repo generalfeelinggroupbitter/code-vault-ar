@@ -267,17 +267,69 @@
    "g": "PSA 10",
    "usd": 975.0,
    "v": "Fanatics Collect (buy now)"
+  },
+  {
+   "d": "2025-05-23",
+   "g": "PSA 9",
+   "usd": 122,
+   "v": "Goldin (with premium)"
+  },
+  {
+   "d": "2025-04-09",
+   "g": "PSA 10",
+   "usd": 425,
+   "v": "Heritage"
+  },
+  {
+   "d": "2024-09-27",
+   "g": "PSA 9",
+   "usd": 149,
+   "v": "Goldin (with premium)"
+  },
+  {
+   "d": "2024-01-03",
+   "g": "PSA 10",
+   "usd": 164,
+   "v": "Heritage"
+  },
+  {
+   "d": "2023-09-01",
+   "g": "CGC 10",
+   "usd": 218,
+   "v": "Goldin (with premium)"
+  },
+  {
+   "d": "2023-08-11",
+   "g": "PSA 10",
+   "usd": 270,
+   "v": "Goldin (with premium)"
+  },
+  {
+   "d": "2023-07-07",
+   "g": "PSA 8",
+   "usd": 109,
+   "v": "Goldin (with premium)"
+  },
+  {
+   "d": "2023-06-02",
+   "g": "PSA 9",
+   "usd": 156,
+   "v": "Goldin (with premium)"
   }
  ],
  "noSales": [],
  "note": "Alt art Charizard V 154/172 (labels say Full Art or Alt Art). Fanatics search only so far (Jul-Dec 2026, rows >= $50); Fanatics \"Full Art\" and \"Alt Art\" titles are the same card #154.",
  "sources": [
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "Goldin",
+  "Heritage"
  ],
  "asOf": "2026-12-06",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "Fanatics"
+  "Fanatics",
+  "Goldin",
+  "Heritage"
  ]
 }
