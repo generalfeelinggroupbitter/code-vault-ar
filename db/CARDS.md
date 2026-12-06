@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2463 cards, 31846 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2467 cards, 31977 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -10,6 +10,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-04 at $56
 - **CGC 10**: 1 sale, newest 2022-05-24 at $159
 - **CGC 10 Pristine**: 1 sale, newest 2022-04-12 at $222
+
+## -
+`mew-vmax-japanese-fusion-arts-hyper-118` · checked 2026-12-07 · -
+
+- **PSA 10**: 41 sales, newest 2026-12-03 at $175
+- **PSA 9**: 1 sale, newest 2026-04-19 at $75
 
 ## 1995 Pokémon Japanese Topsun Blue Back Abra (no number)
 `abra-japanese-topsun-blue-back` · checked 2026-12-05 · -
@@ -19809,6 +19815,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `vaporeon-v-japanese-eevee-heroes-alt-art-075` · checked 2026-12-07 · -
 
 - **PSA 10**: 4 sales, newest 2025-06-04 at $153
+
+## 2021 Pokémon Japanese Fusion Arts Mew V #106/100 SR Alt Art
+`mew-v-japanese-fusion-arts-alt-art-106` · checked 2026-12-07 · -
+
+- **PSA 10**: 34 sales, newest 2026-10-30 at $350
+- **PSA 9**: 4 sales, newest 2026-04-27 at $115
+
+## 2021 Pokémon Japanese Fusion Arts Mew VMAX #040/100 RRR
+`mew-vmax-japanese-fusion-arts-holo-040` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-26 at $59
+- **CGC 10 Pristine**: 1 sale, newest 2026-10-25 at $99
+
+## 2021 Pokémon Japanese Fusion Arts Mew VMAX #119/100 HR
+`mew-vmax-japanese-fusion-arts-hyper-rare-119` · checked 2026-12-07 · -
+> ⚠️ PSA 10 sale of $80 on 2026-08-02 is far from the usual $1,260 (left out of the price)
+
+- **PSA 10**: 40 sales, newest 2026-11-19 at $750
+- **PSA 9**: 4 sales, newest 2026-07-12 at $616
+- **PSA 8**: 1 sale, newest 2026-05-10 at $600
+- **BGS 9.5**: 1 sale, newest 2026-04-15 at $700
 
 ## 2021 Pokémon Japanese VMAX Climax Acerola's Premonition #255/184 Full Art
 `acerolas-premonition-japanese-vmax-climax-full-art-255` · checked 2026-12-07 · -

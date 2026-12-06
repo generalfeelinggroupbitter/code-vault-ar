@@ -1,0 +1,58 @@
+{
+ "id": "mew-vmax-japanese-fusion-arts-holo-040",
+ "name": "2021 Pokémon Japanese Fusion Arts Mew VMAX #040/100 RRR",
+ "game": "pokemon",
+ "match": [
+  "MEW VMAX",
+  "JAPANESE",
+  "FUSION ARTS",
+  "040"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 59.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 60.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 70.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 10 Pristine",
+   "usd": 99.0,
+   "v": "Fanatics"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 63.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay",
+  "Fanatics",
+  "Goldin",
+  "Heritage"
+ ],
+ "sources": [],
+ "note": "Set sweep 2026-12-07: eBay per card for the chase cards, Fanatics/Heritage/Goldin at set level; Alt not productive. Gengar VMAX alt art 020/019 is a High Class Deck card, not Fusion Arts.",
+ "asOf": "2026-12-07"
+}
