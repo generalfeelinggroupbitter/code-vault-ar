@@ -7,6 +7,17 @@ WHERE FROM:
  Skip a sale already saved (same grade and price within 3 days: ingest_alt.py does this).
 Save every completed sale in the window (auction, buy now, accepted best offer), however high or low; never flag or skip one. Not sales: Pending, Unpaid, Relisted (crossed-out price).
 
+
+TESTED BY THE MANAGER 7 Dec 16:58 ON THE OWNER'S MAC (this works, do exactly this):
+ a. Open the card's /external listing (Alt-native listings without /external have no transactions). Japanese No Rarity Charizard: https://alt.xyz/itm/1e092d04-d485-4289-a1ac-c588838eec19/external . Check the title: "No Rarity Symbol" is a different card from the later rarity-symbol print.
+ b. Take a screenshot. Click the grade chip under PSA / BGS / CGC POPULATION (e.g. PSA 9). The 4 rows under RECENT TRANSACTIONS change to that grade.
+ c. Scroll down a little, screenshot, click VIEW ALL. A "Market transactions" panel opens on the right.
+ d. Read the panel. With javascript_tool:
+    const box=[...document.querySelectorAll('div')].filter(e=>/\$/.test(e.innerText||'')&&/SHOW MORE|Auction|Best offer|Buy now/.test(e.innerText)&&e.innerText.length<6000).sort((a,b)=>a.innerText.length-b.innerText.length).find(e=>(e.innerText.match(/\$/g)||[]).length>5); box.innerText.replace(/\n+/g,' | ')
+    (rows: type | date | price, "Relisted" after a price = not a sale). It shows ~15 rows; click SHOW MORE only if the last row is still within 31 days.
+ e. IF javascript_tool returns undefined or nothing: do NOT stop the shift. Read the panel from SCREENSHOTS instead (zoom on the panel; ~8 rows per screen; scroll the panel). With the 1-month rule there are only a few rows per grade, so screenshots are enough. Also try get_page_text. Never end a shift because one tool fails.
+ f. Close the panel (X), click the next chip, repeat. Then the other graders' chips.
+
 How (the owner's own method):
 1. Open https://alt.xyz/browse?query=<set + pokemon + number> in the built-in browser, wait about 14 s (if it fails, type the name into the search box). Open ANY listing of the right card (check set, number, language, edition, holo/reverse).
 2. On the card page scroll to the POP REPORT. Tabs PSA / BGS / CGC / RAW, each with a row of grade chips. Tap a grade chip: "Recent transactions" shows that grade.
