@@ -1507,7 +1507,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     view = v; w.textContent = ""; const act = v === "cr" ? "cr" : v === "more" ? "more" : "cw";
     if (v !== "cw") { const bk = el("button", "cwback", "‹ Back"); bk.type = "button"; bk.addEventListener("click", () => { home("cw"); scrollTo(0, 0); }); w.append(bk); }
     const hd = el("div", "cwmast"); hd.append(el("small", "", fdateLong()), el("h2", "", v === "cards" ? "Picks" : v === "facts" ? "Did you know?" : v === "eds" ? "Editions" : v === "cr" ? "Collectors" : v === "more" ? "More" : "Code Red")); w.append(hd);
-    if (act === "cw") w.append(picRow());
+    if (v === "cw") w.append(picRow());   // tiles only on the Code Red front page, not inside Did you know? (owner, 8 Dec 2026)
     const body = el("div", "cwbody"); w.append(body);
     // no bottom tab bar on Code Red (owner, 8 Dec 2026)
     if (act === "cr") { body.append(lcard("Collectors", "Collector of the week", [soonRow("The collectors behind the hottest graded collections", "Their picks and stories will get their own pages here. The first creators are being picked now.")])); return; }
