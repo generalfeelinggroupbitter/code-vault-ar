@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38831 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38877 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5785,7 +5785,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-01 at $100
 
 ## 1999 Pokémon Base Set Unlimited Nidoking #11/102 Holo
-`nidoking-base-set-unlimited-holo-11` · checked 2026-12-03 · Alt
+`nidoking-base-set-unlimited-holo-11` · checked 2026-12-07 · Alt
 
 - **PSA 10**: 1 sale, newest 2026-11-26 at $2,100
 - **PSA 9**: 1 sale, newest 2026-11-28 at $223
@@ -5793,7 +5793,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-21 at $42
 - **PSA 6**: 6 sales, newest 2026-11-28 at $45
 - **PSA 5**: 1 sale, newest 2026-11-17 at $30
+- **PSA 4**: 4 sales, newest 2026-01-25 at $20
+- **PSA 3**: 15 sales, newest 2026-11-28 at $36
 - **PSA 2**: 1 sale, newest 2026-11-22 at $65
+- **PSA 1**: 1 sale, newest 2026-07-07 at $41
 
 ## 1999 Pokémon Base Set Unlimited Ninetales #12/102 Holo
 `ninetales-base-set-unlimited-holo-12` · checked 2026-12-03 · Alt, eBay (3-year)
@@ -5842,9 +5845,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 4 sales, newest 2026-12-01 at $90
 
 ## 1999 Pokémon Base Set Unlimited Zapdos #16/102 Holo
-`zapdos-base-set-unlimited-holo-16` · checked 2026-12-03 · Alt
+`zapdos-base-set-unlimited-holo-16` · checked 2026-12-07 · Alt
 > ⚠️ PSA 1 sells above PSA 6 ($84 vs $36): check those sales are this card and grade
 > ⚠️ PSA 1 sells above PSA 2 ($84 vs $45): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 3 ($84 vs $38): check those sales are this card and grade
 
 - **PSA 10**: 3 sales, newest 2026-11-29 at $2,175
 - **PSA 9**: 6 sales, newest 2026-12-02 at $212
@@ -5852,6 +5856,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 9 sales, newest 2026-11-30 at $67
 - **PSA 6**: 4 sales, newest 2026-11-29 at $50
 - **PSA 5**: 1 sale, newest 2026-11-26 at $35
+- **PSA 4**: 3 sales, newest 2026-06-18 at $45
+- **PSA 3**: 23 sales, newest 2026-11-03 at $36
 - **PSA 2**: 2 sales, newest 2026-11-25 at $40
 - **PSA 1**: 9 sales, newest 2026-12-01 at $90
 
