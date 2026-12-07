@@ -1,0 +1,29 @@
+{
+ "id": "dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo",
+ "name": "2009 Pokémon Diamond & Pearl Black Star Promo #DP37 Dialga Lv.X Holo",
+ "game": "pokemon",
+ "match": [
+  "DIALGA",
+  "DP37",
+  "BLACK STAR PROMO"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 1",
+   "usd": 78.0,
+   "v": "Fanatics (buy now)"
+  }
+ ],
+ "searched": [
+  "Fanatics",
+  "Fanatics (buy now)"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

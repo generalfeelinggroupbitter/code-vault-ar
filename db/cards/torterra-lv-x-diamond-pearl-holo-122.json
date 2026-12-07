@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-06",
+   "g": "PSA 4",
+   "usd": 86.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-26",
    "g": "PSA 10",
    "usd": 7200.0,
@@ -22,7 +28,9 @@
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Alt",
+  "Alt (auction)"
  ],
  "sources": [],
  "note": "PSA 10 $7,200 on 2026-11-26 is a single eBay sale (no other sales on file yet), lot page not checked.",
