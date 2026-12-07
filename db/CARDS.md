@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42240 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42252 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2150,11 +2150,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-05 at $46
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Wartortle #008
-`wartortle-japanese-base-set-no-rarity-8` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
+`wartortle-japanese-base-set-no-rarity-8` · checked 2026-12-07 · Fanatics Collect, Alt, Goldin
 
 - **PSA 10**: 3 sales, newest 2026-11-09 at $18,600
-- **PSA 9**: 3 sales, newest 2026-11-02 at $900
-- **PSA 8**: 3 sales, newest 2026-11-09 at $461
+- **PSA 9**: 9 sales, newest 2026-11-02 at $900
+- **PSA 8**: 9 sales, newest 2026-11-09 at $461
 - **PSA 7**: 2 sales, newest 2026-11-26 at $265
 - PSA 6: *none found*
 - **PSA 5**: 1 sale, newest 2026-11-20 at $132

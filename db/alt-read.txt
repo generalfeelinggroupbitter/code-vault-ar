@@ -168,3 +168,9 @@ venusaur-japanese-base-set-no-rarity-3-holo | CGC 9 | ALT-READ | 2026-12-07
 venusaur-japanese-base-set-no-rarity-3-holo | CGC 8.5 | ALT-READ | 2026-12-07
 venusaur-japanese-base-set-no-rarity-3-holo | CGC 8 | ALT-READ | 2026-12-07
 venusaur-japanese-base-set-no-rarity-3-holo | ALT-DONE | 2026-12-07
+wartortle-japanese-base-set-no-rarity-8 | PSA 10 | ALT-READ | 2026-12-07
+wartortle-japanese-base-set-no-rarity-8 | PSA 9 | ALT-READ | 2026-12-07
+wartortle-japanese-base-set-no-rarity-8 | PSA 8 | ALT-READ | 2026-12-07
+wartortle-japanese-base-set-no-rarity-8 | BGS 8.5 | ALT-READ | 2026-12-07
+wartortle-japanese-base-set-no-rarity-8 | BGS 8 | ALT-READ | 2026-12-07
+wartortle-japanese-base-set-no-rarity-8 | ALT-DONE | 2026-12-07
