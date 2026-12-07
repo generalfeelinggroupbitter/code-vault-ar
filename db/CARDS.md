@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2968 cards, 45040 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2968 cards, 45078 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20137,13 +20137,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-12 at $352,955
 - **PSA 9**: 8 sales, newest 2026-11-29 at $6,300
-- **PSA 8**: 11 sales, newest 2026-12-04 at $1,400
-- **PSA 7**: 9 sales, newest 2026-12-06 at $650
-- **PSA 6**: 4 sales, newest 2026-12-06 at $355
-- **PSA 5**: 1 sale, newest 2026-09-13 at $275
+- **PSA 8**: 13 sales, newest 2026-12-04 at $1,400
+- **PSA 7**: 13 sales, newest 2026-12-06 at $650
+- **PSA 6**: 5 sales, newest 2026-12-06 at $355
+- **PSA 5**: 2 sales, newest 2026-09-13 at $275
 - **PSA 3**: 1 sale, newest 2026-09-19 at $205
 - **PSA 1**: 5 sales, newest 2026-11-10 at $285
-- **CGC 8.5**: 3 sales, newest 2026-11-04 at $1,550
+- **CGC 8.5**: 4 sales, newest 2026-11-04 at $1,550
+- **CGC 7**: 1 sale, newest 2026-04-26 at $164
 - **BGS 7**: 1 sale, newest 2026-11-19 at $360
 - **BGS 7.5**: 1 sale, newest 2026-10-22 at $900
 - **CGC 5.5**: 1 sale, newest 2026-11-15 at $499
@@ -20176,20 +20177,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Leafeon LV.X #99 Holo
 `leafeon-lv-x-majestic-dawn-99` · checked 2026-12-07 · Alt (31-day), eBay (90-day)
 
-- **PSA 9**: 4 sales, newest 2026-11-15 at $7,500
-- **PSA 8**: 23 sales, newest 2026-11-29 at $1,722
-- **PSA 7**: 16 sales, newest 2026-11-29 at $731
-- **PSA 6**: 14 sales, newest 2026-12-04 at $535
-- **PSA 5**: 8 sales, newest 2026-11-15 at $710
-- **PSA 4**: 5 sales, newest 2026-10-29 at $1,025
+- **PSA 10**: 1 sale, newest 2026-04-28 at $350
+- **PSA 9**: 6 sales, newest 2026-11-15 at $7,500
+- **PSA 8**: 24 sales, newest 2026-11-29 at $1,722
+- **PSA 7**: 18 sales, newest 2026-11-29 at $731
+- **PSA 6**: 20 sales, newest 2026-12-04 at $535
+- **PSA 5**: 9 sales, newest 2026-11-15 at $710
+- **PSA 4**: 7 sales, newest 2026-10-29 at $1,025
 - **PSA 3**: 1 sale, newest 2026-09-18 at $365
-- **PSA 1**: 1 sale, newest 2026-10-08 at $2,000
-- **CGC 8**: 1 sale, newest 2026-11-22 at $765
+- **PSA 1**: 3 sales, newest 2026-10-08 at $2,000
+- **CGC 8**: 2 sales, newest 2026-11-22 at $765
 - **CGC 7**: 4 sales, newest 2026-11-14 at $1,499
 - **BGS 8.5**: 3 sales, newest 2026-11-12 at $1,740
 - **CGC 5**: 1 sale, newest 2026-11-29 at $799
 - **CGC 5.5**: 1 sale, newest 2026-11-14 at $899
-- **CGC 7.5**: 2 sales, newest 2026-12-06 at $999
+- **CGC 7.5**: 3 sales, newest 2026-12-06 at $999
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Mewtwo Reverse Holo
 `mewtwo-majestic-dawn-reverse-holo` · checked 2026-12-07 · -
@@ -20555,15 +20557,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 > ⚠️ PSA 9 has two price groups ($250 to $35,000): probably two different cards or versions mixed; check and split
 > ⚠️ PSA 7 sale of $163 on 2026-11-29 is far from the usual $939 (left out of the price)
 
-- **PSA 9**: 12 sales, newest 2026-12-06 at $5,000
-- **PSA 8**: 18 sales, newest 2026-12-03 at $870
-- **PSA 7**: 29 sales, newest 2026-12-05 at $380
-- **PSA 6**: 11 sales, newest 2026-11-25 at $291
-- **PSA 5**: 7 sales, newest 2026-12-02 at $110
+- **PSA 9**: 13 sales, newest 2026-12-06 at $5,000
+- **PSA 8**: 19 sales, newest 2026-12-03 at $870
+- **PSA 7**: 31 sales, newest 2026-12-05 at $380
+- **PSA 6**: 13 sales, newest 2026-11-25 at $291
+- **PSA 5**: 8 sales, newest 2026-12-02 at $110
 - **PSA 4**: 5 sales, newest 2026-11-01 at $350
-- **PSA 3**: 1 sale, newest 2026-10-20 at $60
+- **PSA 3**: 2 sales, newest 2026-10-20 at $60
 - **PSA 2**: 3 sales, newest 2026-11-03 at $76
-- **PSA 1**: 2 sales, newest 2026-11-28 at $250
+- **PSA 1**: 3 sales, newest 2026-11-28 at $250
 - **CGC 9**: 1 sale, newest 2026-06-14 at $675
 - **CGC 8**: 1 sale, newest 2026-11-22 at $210
 - **BGS 8.5**: 2 sales, newest 2026-09-24 at $845
