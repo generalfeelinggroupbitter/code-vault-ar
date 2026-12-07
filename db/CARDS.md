@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2968 cards, 45384 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2968 cards, 45485 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18931,7 +18931,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon Diamond & Pearl Empoleon Lv.X #120 Holo
 `empoleon-lv-x-diamond-pearl-holo-120` · checked 2026-12-07 · -
 
-- **PSA 8**: 1 sale, newest 2026-11-23 at $625
+- **PSA 10**: 7 sales, newest 2026-10-11 at $28,200
+- **PSA 9**: 22 sales, newest 2026-11-15 at $1,230
+- **PSA 8**: 34 sales, newest 2026-11-26 at $530
+- **PSA 7**: 18 sales, newest 2026-11-18 at $190
+- **PSA 6**: 1 sale, newest 2026-08-30 at $70
+- **PSA 5**: 1 sale, newest 2025-12-10 at $50
+- **PSA 4**: 1 sale, newest 2026-10-04 at $100
+- **PSA 2**: 1 sale, newest 2026-10-10 at $149
+- **CGC 9**: 4 sales, newest 2026-11-14 at $575
+- **CGC 8.5**: 5 sales, newest 2026-09-23 at $250
+- **CGC 8**: 3 sales, newest 2026-11-06 at $399
+- **BGS 9**: 2 sales, newest 2026-08-13 at $652
+- **BGS 8.5**: 1 sale, newest 2026-05-04 at $169
+- **PSA 8.5**: 2 sales, newest 2026-07-31 at $599
 
 ## 2007 Pokémon Diamond & Pearl Infernape Lv.X #121 Holo
 `infernape-lv-x-diamond-pearl-holo-121` · checked 2026-12-07 · -
