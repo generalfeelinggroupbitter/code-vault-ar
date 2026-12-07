@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 48124 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2970 cards, 48314 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20364,6 +20364,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-15 at $425
 - **CGC 8.5**: 1 sale, newest 2026-11-13 at $300
 - **CGC 8**: 1 sale, newest 2026-05-21 at $350
+
+## 2008 Pokémon Diamond & Pearl Stormfront Charizard #103 Holo
+`charizard-stormfront-103-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-15 at $229,644
+- **PSA 9**: 61 sales, newest 2026-12-06 at $3,120
+- **PSA 8**: 62 sales, newest 2026-12-06 at $1,400
+- **PSA 6**: 31 sales, newest 2026-12-04 at $480
+- **CGC 10**: 1 sale, newest 2026-07-20 at $12,500
+- **CGC 9.5**: 1 sale, newest 2026-03-05 at $1,995
+- **CGC 9**: 2 sales, newest 2026-10-29 at $1,801
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $910
+- **CGC 8**: 5 sales, newest 2026-10-18 at $1,525
+- **BGS 9.5**: 2 sales, newest 2026-02-06 at $4,000
+- **BGS 9**: 14 sales, newest 2026-11-11 at $1,875
+- **BGS 8.5**: 3 sales, newest 2026-06-22 at $810
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Charmeleon Secret Rare
 `charmeleon-stormfront-secret-rare-holo` · checked 2026-12-07 · -
