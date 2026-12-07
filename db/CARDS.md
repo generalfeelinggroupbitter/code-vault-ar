@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51675 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 51711 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19792,6 +19792,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-02-17 at $115
 - **CGC 8**: 2 sales, newest 2026-10-21 at $248
 
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu 1st Edition Holo
+`pachirisu-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $456
+- **PSA 9**: 8 sales, newest 2026-10-10 at $65
+- **PSA 8**: 2 sales, newest 2026-08-28 at $31
+
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu Holo
 `pachirisu-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-07 · -
 
@@ -20202,9 +20209,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-03-11 at $149
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Salamence #431 Holo
-`salamence-japanese-diamond-pearl-shining-darkness-holo-431` · checked 2026-12-07 · -
+`salamence-japanese-diamond-pearl-shining-darkness-holo-431` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $1,275
+- **PSA 10**: 12 sales, newest 2026-11-17 at $1,002
+- **PSA 9**: 9 sales, newest 2026-11-13 at $180
+- **PSA 8**: 3 sales, newest 2026-10-10 at $75
 
 ## 2007 Pokémon Japanese Moonlit Pursuit 1st Edition Garchomp Lv.X Holo
 `garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo` · checked 2026-12-08 · -
