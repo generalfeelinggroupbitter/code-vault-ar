@@ -649,3 +649,5 @@ FULL-CHECKED groudon-ex-delta-species-gold-star-111 2026-12-07
 FULL-CHECKED scyther-ex-ex-ruby-sapphire-holo-102 2026-12-07
 FULL-CHECKED lugia-ex-ex-unseen-forces-holo-105 2026-12-07
 FULL-CHECKED mewtwo-base-set-1st-edition-holo-10 2026-12-07
+FULL-CHECKED ivy-pikachu-corocoro-comics-promo-glossy-025 2026-12-07
+FULL-CHECKED metagross-ex-delta-species-gold-star-113 2026-12-07

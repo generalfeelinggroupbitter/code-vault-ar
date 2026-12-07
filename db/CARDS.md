@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34720 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34739 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2263,8 +2263,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-03 at $1,938
 
 ## 1996 Pokémon Japanese CoroCoro Comics Promo Ivy Pikachu #025 Glossy
-`ivy-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-05 · -
+`ivy-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-07 · -
 
+- **PSA 10**: 1 sale, newest 2026-04-03 at $60,000
 - **PSA 9**: 1 sale, newest 2026-01-31 at $22,750
 - **PSA 8**: 3 sales, newest 2026-11-02 at $40,800
 - **PSA 7**: 7 sales, newest 2026-10-26 at $7,930
@@ -15369,14 +15370,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-08-01 at $188
 
 ## 2005 Pokémon EX Delta Species Metagross Gold Star #113 Holo
-`metagross-ex-delta-species-gold-star-113` · checked 2026-12-06 · Heritage, eBay
+`metagross-ex-delta-species-gold-star-113` · checked 2026-12-07 · Heritage, eBay
 
 - **PSA 10**: 3 sales, newest 2026-11-20 at $81,000
 - **PSA 9**: 4 sales, newest 2026-11-23 at $8,400
 - **PSA 8**: 1 sale, newest 2025-03-26 at $1,375
 - **PSA 7**: 2 sales, newest 2026-06-27 at $3,200
-- **PSA 5**: 1 sale, newest 2026-11-30 at $2,370
-- **PSA 4**: 2 sales, newest 2026-11-02 at $2,520
+- **PSA 6**: 4 sales, newest 2026-02-14 at $1,700
+- **PSA 5**: 6 sales, newest 2026-11-30 at $2,370
+- **PSA 4**: 5 sales, newest 2026-11-02 at $2,520
+- **PSA 3**: 2 sales, newest 2026-07-30 at $1,569
+- **PSA 2**: 2 sales, newest 2025-12-09 at $1,000
+- **PSA 1**: 2 sales, newest 2026-10-05 at $2,250
 
 ## 2005 Pokémon EX Delta Species Metang #49 Reverse Holo
 `metang-ex-delta-species-reverse-holo-49` · checked 2026-12-06 · eBay

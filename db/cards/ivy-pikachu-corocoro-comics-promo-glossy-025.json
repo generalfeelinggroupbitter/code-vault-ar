@@ -170,6 +170,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-04-03",
+   "g": "PSA 10",
+   "usd": 60000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-03-08",
    "g": "PSA 6",
    "usd": 1450.0,
@@ -320,5 +326,6 @@
    "v": "Fanatics (auction)"
   }
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-07",
+ "note": "PSA 10 $60,000 eBay fixed price 2026-04-03: single PSA 10 sale found, may be a best-offer price, lot page not checked"
 }
