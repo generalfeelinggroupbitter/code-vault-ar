@@ -658,3 +658,10 @@ FULL-CHECKED shining-mewtwo-japanese-neo-destiny-holo-150 2026-12-07
 FULL-CHECKED surfing-pikachu-mt-fuji-stamp-rally-promo-025 2026-12-07
 FULL-CHECKED tyranitar-ex-ex-unseen-forces-holo-111 2026-12-07
 SHIFT 7 Dec 12:13-12:27 SGT (:13 shift): 15 cards FULL-CHECKED (see FULL-CHECKED lines). Method: eBay research 3yr sold per card (one broad 'psa' query plus a 'psa N' query for missing grades; 1st Ed rows only, SWIRL/other-language/unlabelled-edition rows left out); Alt browse?query=...&soldListings=true only for Naruto/Clefairy (query often drops). Torchic 020 PSA 8 and Treecko 011 PSA 7 eBay rows do not say 1st Ed so are noSales (Alt not opened). Priority 4 (anchor-gaps) still NOT started. Next in queue: squirtle-legendary-collection-reverse-holo-95 (PSA 9), shining-kabutops-japanese-neo-destiny-holo-141, charizard-ex-ex-firered-leafgreen-holo-105.
+FULL-CHECKED squirtle-legendary-collection-reverse-holo-95 2026-12-07
+FULL-CHECKED shining-kabutops-japanese-neo-destiny-holo-141 2026-12-07
+FULL-CHECKED charizard-ex-ex-firered-leafgreen-holo-105 2026-12-07
+FULL-CHECKED latias-japanese-clash-of-the-blue-sky-gold-star-1st-edition-065 2026-12-07
+FULL-CHECKED shining-steelix-japanese-neo-destiny-holo-208 2026-12-07
+FULL-CHECKED alakazam-base-set-1st-edition-holo-1 2026-12-07
+FULL-CHECKED rockets-mewtwo-ex-ex-team-rocket-returns-holo-99 2026-12-07

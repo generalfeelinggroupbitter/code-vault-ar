@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34905 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 35011 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5040,7 +5040,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-31 at $19
 
 ## 1999 Pokémon Base Set 1st Edition Alakazam #1/102 Holo
-`alakazam-base-set-1st-edition-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`alakazam-base-set-1st-edition-holo-1` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Heritage
 
 - **PSA 10**: 5 sales, newest 2026-09-21 at $45,000
 - **PSA 9**: 41 sales, newest 2026-11-30 at $5,160
@@ -5049,6 +5049,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-11-30 at $1,250
 - **PSA 5**: 2 sales, newest 2026-11-29 at $760
 - **PSA 4**: 1 sale, newest 2026-12-02 at $590
+- **PSA 3**: 1 sale, newest 2026-03-24 at $320
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2026-04-01 at $601
 - **CGC 10**: 4 sales, newest 2025-08-16 at $9,011
 - **CGC 9.5**: 3 sales, newest 2026-10-25 at $3,349
 - **CGC 9**: 9 sales, newest 2026-10-07 at $3,100
@@ -9146,14 +9149,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-11-15 at $4,550
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Kabutops #141 Holo
-`shining-kabutops-japanese-neo-destiny-holo-141` · checked 2026-12-05 · -
+`shining-kabutops-japanese-neo-destiny-holo-141` · checked 2026-12-07 · -
 
 - **PSA 10**: 5 sales, newest 2026-10-19 at $48,000
 - **PSA 9**: 6 sales, newest 2025-09-01 at $1,200
 - **PSA 8**: 1 sale, newest 2023-07-28 at $374
 - **PSA 7**: 1 sale, newest 2025-05-11 at $360
+- **PSA 6**: 1 sale, newest 2026-05-16 at $700
+- **PSA 5**: 2 sales, newest 2026-05-04 at $350
+- PSA 4: *none found*
 - **PSA 3**: 2 sales, newest 2026-09-06 at $333
 - **PSA 2**: 1 sale, newest 2026-06-08 at $384
+- **PSA 1**: 2 sales, newest 2024-11-22 at $250
 - **CGC 10**: 1 sale, newest 2023-10-09 at $1,290
 - **CGC 9**: 2 sales, newest 2026-03-21 at $1,200
 - **CGC 8.5**: 1 sale, newest 2025-09-08 at $690
@@ -9219,15 +9226,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2024-05-27 at $432
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Steelix #208 Holo
-`shining-steelix-japanese-neo-destiny-holo-208` · checked 2026-12-05 · -
+`shining-steelix-japanese-neo-destiny-holo-208` · checked 2026-12-07 · -
 
 - **PSA 10**: 3 sales, newest 2026-10-19 at $45,600
 - **PSA 9**: 5 sales, newest 2026-09-28 at $1,740
 - **PSA 8**: 5 sales, newest 2026-09-28 at $1,260
 - **PSA 7**: 2 sales, newest 2025-07-23 at $390
+- **PSA 6**: 3 sales, newest 2026-07-17 at $600
 - **PSA 5**: 1 sale, newest 2026-09-09 at $466
 - **PSA 4**: 1 sale, newest 2026-04-30 at $433
+- **PSA 3**: 1 sale, newest 2026-06-02 at $400
 - **PSA 2**: 1 sale, newest 2024-04-08 at $186
+- PSA 1: *none found*
 - **CGC 8**: 2 sales, newest 2025-10-13 at $660
 - **BGS Pristine 10**: 2 sales, newest 2024-07-23 at $5,880
 - **CGC 5.5**: 1 sale, newest 2026-08-17 at $432
@@ -12683,9 +12693,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-02 at $2,688
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Squirtle #95/110
-`squirtle-legendary-collection-reverse-holo-95` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`squirtle-legendary-collection-reverse-holo-95` · checked 2026-12-07 · Fanatics, Heritage, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $49,410
+- **PSA 9**: 39 sales, newest 2026-12-06 at $3,350
 - **PSA 8**: 1 sale, newest 2026-06-08 at $976
 - **PSA 5**: 2 sales, newest 2026-11-30 at $504
 - **CGC 10**: 1 sale, newest 2026-09-28 at $24,592
@@ -13942,11 +13953,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-07-19 at $208
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charizard ex #105 Holo
-`charizard-ex-ex-firered-leafgreen-holo-105` · checked 2026-12-05 · eBay, Goldin, Heritage, Alt, Fanatics
+`charizard-ex-ex-firered-leafgreen-holo-105` · checked 2026-12-07 · eBay, Goldin, Heritage, Alt, Fanatics
 
 - **PSA 10**: 20 sales, newest 2026-08-22 at $45,655
 - **PSA 9**: 4 sales, newest 2026-04-16 at $4,900
 - **PSA 8**: 2 sales, newest 2025-06-04 at $1,000
+- **PSA 7**: 4 sales, newest 2026-03-08 at $1,402
+- **PSA 6**: 4 sales, newest 2025-12-13 at $626
 - **PSA 5**: 1 sale, newest 2024-06-26 at $350
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charmander #113 Secret Rare Holo
@@ -14746,9 +14759,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-20 at $4,080
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Mewtwo ex #99 Holo
-`rockets-mewtwo-ex-ex-team-rocket-returns-holo-99` · checked 2026-12-06 · -
+`rockets-mewtwo-ex-ex-team-rocket-returns-holo-99` · checked 2026-12-07 · -
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $43,200
+- **PSA 9**: 7 sales, newest 2026-10-17 at $10,300
+- **PSA 8**: 6 sales, newest 2026-10-10 at $5,700
+- **PSA 7**: 7 sales, newest 2026-10-16 at $1,985
+- **PSA 6**: 3 sales, newest 2026-12-06 at $1,400
+- **PSA 5**: 3 sales, newest 2026-09-11 at $1,150
+- **PSA 4**: 2 sales, newest 2026-07-14 at $810
+- **PSA 3**: 2 sales, newest 2026-06-26 at $650
+- **PSA 2**: 2 sales, newest 2026-09-25 at $480
+- **PSA 1**: 1 sale, newest 2026-11-03 at $780
 - **CGC 9**: 1 sale, newest 2026-05-13 at $1,750
 - **CGC 8.5**: 1 sale, newest 2025-03-26 at $1,000
 
@@ -14824,10 +14846,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-23 at $23,322
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo 1st Edition
-`latias-japanese-clash-of-the-blue-sky-gold-star-1st-edition-065` · checked 2026-12-05 · -
+`latias-japanese-clash-of-the-blue-sky-gold-star-1st-edition-065` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $45,600
-- **PSA 8**: 1 sale, newest 2025-11-20 at $2,500
+- **PSA 9**: 3 sales, newest 2026-03-22 at $5,250
+- **PSA 8**: 4 sales, newest 2026-01-25 at $3,107
+- **PSA 7**: 2 sales, newest 2026-10-18 at $4,550
+- **PSA 6**: 3 sales, newest 2026-05-24 at $2,800
+- PSA 5: *none found*
+- **PSA 4**: 2 sales, newest 2026-03-16 at $1,500
+- **PSA 3**: 1 sale, newest 2026-09-19 at $1,625
+- **PSA 1**: 1 sale, newest 2024-03-10 at $280
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo Unlimited
 `latias-japanese-clash-of-the-blue-sky-gold-star-065` · checked 2026-12-05 · -

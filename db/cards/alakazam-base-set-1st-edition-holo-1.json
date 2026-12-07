@@ -265,10 +265,22 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-04-01",
+   "g": "PSA 1",
+   "usd": 601,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-03-28",
    "g": "PSA 9",
    "usd": 6118.18,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-24",
+   "g": "PSA 3",
+   "usd": 319.99,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-03-21",
@@ -739,7 +751,9 @@
    "v": "Heritage (auction, lot 94459)"
   }
  ],
- "noSales": [],
+ "noSales": [
+  "PSA 2"
+ ],
  "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
  "sources": [
   "Alt",
@@ -747,15 +761,15 @@
   "eBay (3-year)",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "pop": [
   [

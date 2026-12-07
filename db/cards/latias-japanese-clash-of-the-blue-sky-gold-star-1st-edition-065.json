@@ -24,7 +24,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-07",
  "sales": [
   {
    "d": "2026-11-30",
@@ -33,10 +33,104 @@
    "v": "Fanatics (auction, with buyer's premium)"
   },
   {
+   "d": "2026-10-18",
+   "g": "PSA 7",
+   "usd": 4550,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 3",
+   "usd": 1625,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 7",
+   "usd": 3850,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "PSA 6",
+   "usd": 2800,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-20",
+   "g": "PSA 6",
+   "usd": 2880,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 9",
+   "usd": 5250,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "PSA 4",
+   "usd": 1500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "PSA 8",
+   "usd": 3107,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-11-20",
    "g": "PSA 8",
    "usd": 2500.05,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-18",
+   "g": "PSA 8",
+   "usd": 2550,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-04",
+   "g": "PSA 9",
+   "usd": 4000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-12",
+   "g": "PSA 4",
+   "usd": 851,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-17",
+   "g": "PSA 8",
+   "usd": 2374.05,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-16",
+   "g": "PSA 6",
+   "usd": 871,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-31",
+   "g": "PSA 9",
+   "usd": 1999,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-10",
+   "g": "PSA 1",
+   "usd": 280.01,
+   "v": "eBay (auction)"
   }
- ]
+ ],
+ "noSales": [
+  "PSA 5"
+ ],
+ "note": "PSA 6 $2,800/$2,880 (May 2026) are more than 2x the $871 PSA 6 (Feb 2025); kept, lot pages not checked. SWIRL copies, Latios, Unlimited and rows not marked 1st Edition left out."
 }
