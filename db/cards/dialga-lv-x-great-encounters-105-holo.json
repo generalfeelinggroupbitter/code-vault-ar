@@ -1,0 +1,163 @@
+{
+ "id": "dialga-lv-x-great-encounters-105-holo",
+ "name": "2008 Pokémon Diamond & Pearl Great Encounters Dialga Lv.X Holo #105",
+ "game": "pokemon",
+ "match": [
+  "DIALGA",
+  "LV.X",
+  "GREAT ENCOUNTERS",
+  "105"
+ ],
+ "not": [
+  "JAPANESE",
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 3",
+   "usd": 107,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 1410,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 7",
+   "usd": 329,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 9",
+   "usd": 2490,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "PSA 7",
+   "usd": 306,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 630,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "BGS 9",
+   "usd": 1009,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 4440,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 9",
+   "usd": 5866,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 9",
+   "usd": 3292.66,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 7",
+   "usd": 1200,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 5000,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 2000,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 3513.21,
+   "v": "eBay",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 7",
+   "usd": 1125,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 7",
+   "usd": 389.64,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 8",
+   "usd": 870,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 8",
+   "usd": 760,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 7",
+   "usd": 499.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 7",
+   "usd": 325,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 8",
+   "usd": 750,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 7",
+   "usd": 294.83,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "flags": [
+  "PSA 8 sale of $3,513 on 2026-10-05 is far from the usual $760 (left out of the price)"
+ ]
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2938 cards, 43432 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2939 cards, 43453 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20019,6 +20019,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `dialga-great-encounters-reverse-holo-16` · checked 2026-12-07 · -
 
 - **PSA 10**: 2 sales, newest 2026-11-19 at $6,000
+
+## 2008 Pokémon Diamond & Pearl Great Encounters Dialga Lv.X Holo #105
+`dialga-lv-x-great-encounters-105-holo` · checked 2026-12-07 · -
+> ⚠️ PSA 8 sale of $3,513 on 2026-10-05 is far from the usual $760 (left out of the price)
+
+- **PSA 9**: 6 sales, newest 2026-11-29 at $1,410
+- **PSA 8**: 5 sales, newest 2026-11-15 at $630
+- **PSA 7**: 8 sales, newest 2026-11-29 at $329
+- **PSA 3**: 1 sale, newest 2026-12-01 at $107
+- **BGS 9**: 1 sale, newest 2026-11-11 at $1,009
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Glameow #68 Reverse Holo
 `glameow-great-encounters-reverse-holo-68` · checked 2026-12-07 · -
