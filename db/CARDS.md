@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52173 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52263 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21405,18 +21405,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-18 at $207
 
 ## 2009 Pokémon Platinum Giratina Lv.X Holo #124
-`giratina-lv-x-platinum-124-holo` · checked 2026-12-07 · -
+`giratina-lv-x-platinum-124-holo` · checked 2026-12-08 · -
 
-- **PSA 9**: 8 sales, newest 2026-12-06 at $1,236
-- **PSA 8**: 12 sales, newest 2026-12-06 at $720
-- **PSA 7**: 5 sales, newest 2026-12-06 at $324
+- **PSA 10**: 3 sales, newest 2026-10-29 at $90,425
+- **PSA 9**: 31 sales, newest 2026-12-06 at $1,236
+- **PSA 8**: 33 sales, newest 2026-12-06 at $720
+- **PSA 7**: 25 sales, newest 2026-12-06 at $324
 - **PSA 6**: 5 sales, newest 2026-11-08 at $255
 - **PSA 3**: 1 sale, newest 2026-11-15 at $300
 - **PSA 1**: 2 sales, newest 2026-10-14 at $191
-- **CGC 8**: 1 sale, newest 2026-10-19 at $598
+- **CGC 9**: 3 sales, newest 2026-10-25 at $1,050
+- **CGC 8.5**: 7 sales, newest 2026-09-01 at $300
+- **CGC 8**: 5 sales, newest 2026-10-19 at $598
+- **BGS 9**: 3 sales, newest 2026-10-22 at $2,500
+- **BGS 8.5**: 1 sale, newest 2026-02-01 at $126
+- **BGS 8**: 3 sales, newest 2026-09-03 at $246
 - **CGC 3.5**: 1 sale, newest 2026-10-20 at $140
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $160
 - **CGC 7.5**: 2 sales, newest 2026-11-26 at $299
+- **PSA 8.5**: 2 sales, newest 2026-06-24 at $600
 
 ## 2009 Pokémon Platinum Palkia G Lv.X Holo #125
 `palkia-g-lv-x-platinum-125-holo` · checked 2026-12-07 · -
