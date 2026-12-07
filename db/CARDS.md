@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 47956 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 48016 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20280,19 +20280,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Glaceon Lv.X Holo #98
 `glaceon-lv-x-majestic-dawn-98-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-26 at $451,412
-- **PSA 9**: 6 sales, newest 2026-11-15 at $8,700
-- **PSA 8**: 30 sales, newest 2026-12-03 at $1,831
+- **PSA 10**: 2 sales, newest 2026-11-26 at $451,412
+- **PSA 9**: 18 sales, newest 2026-11-15 at $8,700
+- **PSA 8**: 50 sales, newest 2026-12-03 at $1,831
 - **PSA 7**: 9 sales, newest 2026-12-05 at $1,500
-- **PSA 6**: 9 sales, newest 2026-11-22 at $787
+- **PSA 6**: 24 sales, newest 2026-11-22 at $787
 - **PSA 5**: 5 sales, newest 2026-10-27 at $1,175
 - **PSA 4**: 2 sales, newest 2026-11-15 at $365
 - **PSA 1**: 3 sales, newest 2026-12-04 at $455
-- **CGC 10**: 1 sale, newest 2026-12-06 at $22,200
-- **CGC 9**: 2 sales, newest 2026-11-01 at $2,225
-- **CGC 8**: 1 sale, newest 2026-11-08 at $1,025
+- **CGC 10**: 2 sales, newest 2026-12-06 at $22,200
+- **CGC 9**: 5 sales, newest 2026-11-01 at $2,225
+- **CGC 8.5**: 4 sales, newest 2026-09-05 at $899
+- **CGC 8**: 3 sales, newest 2026-11-08 at $1,025
 - **CGC 7**: 2 sales, newest 2026-12-02 at $687
-- **BGS 8.5**: 1 sale, newest 2026-12-06 at $925
+- **BGS 9**: 1 sale, newest 2026-05-24 at $890
+- **BGS 8.5**: 2 sales, newest 2026-12-06 at $925
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Leafeon #24 Reverse Holo
 `leafeon-majestic-dawn-reverse-holo-24` · checked 2026-12-07 · -
