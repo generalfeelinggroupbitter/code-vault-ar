@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2942 cards, 43716 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2943 cards, 44055 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20745,6 +20745,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - BGS 9.5: *none found*
 - BGS 9: *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
+
+## 2010 Pokémon HeartGold & SoulSilver Triumphant Mew #97 Holo
+`mew-triumphant-97-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 33 sales, newest 2026-11-19 at $19,668
+- **PSA 9**: 89 sales, newest 2026-11-29 at $1,485
+- **PSA 8**: 114 sales, newest 2026-12-05 at $807
+- **CGC 10**: 15 sales, newest 2026-11-21 at $3,150
+- **CGC 9.5**: 6 sales, newest 2026-11-25 at $1,169
+- **CGC 9**: 27 sales, newest 2026-11-15 at $820
+- **CGC 8.5**: 17 sales, newest 2026-11-05 at $550
+- **CGC 8**: 5 sales, newest 2026-11-26 at $656
+- **BGS 10**: 1 sale, newest 2026-01-08 at $7,000
+- **BGS 9.5**: 11 sales, newest 2026-11-01 at $7,212
+- **BGS 9**: 11 sales, newest 2026-11-29 at $1,210
+- **BGS 8.5**: 7 sales, newest 2026-11-30 at $715
+- **BGS 8**: 1 sale, newest 2026-10-06 at $875
+- **PSA 8.5**: 2 sales, newest 2026-11-29 at $1,050
 
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229
 `15th-anniversary-full-art-pikachu-bw-promo-center-229` · checked 2026-12-07 · -
