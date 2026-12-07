@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51413 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51416 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19996,10 +19996,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-09 at $45
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Honchkrow Holo
-`honchkrow-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`honchkrow-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 2 sales, newest 2026-10-25 at $295
 - **PSA 9**: 1 sale, newest 2026-10-17 at $425
+- **CGC 9**: 2 sales, newest 2026-11-15 at $19
+- **CGC 8**: 1 sale, newest 2026-11-08 at $20
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X 1st Edition Holo
 `lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
