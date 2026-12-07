@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2984 cards, 49092 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2985 cards, 49152 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20932,6 +20932,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $1,200
 - **PSA 9**: 1 sale, newest 2025-06-09 at $60
+
+## 2009 Pokémon Japanese Collection Pack Shaymin Lv.X (Time Space Distortion) #12 Holo
+`shaymin-lv-x-japanese-collection-pack-time-space-distortion-holo-12` · checked 2026-12-08 · -
+
+- **PSA 10**: 34 sales, newest 2026-12-01 at $260
+- **PSA 9**: 19 sales, newest 2026-11-15 at $72
+- **PSA 8**: 1 sale, newest 2026-09-23 at $50
+- **CGC 10**: 2 sales, newest 2026-04-08 at $90
+- **CGC 9**: 1 sale, newest 2026-10-23 at $70
+- **BGS 9.5**: 2 sales, newest 2026-08-23 at $61
+- **BGS 8.5**: 1 sale, newest 2026-02-14 at $16
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Chikorita #5/L-P Holo
 `chikorita-japanese-hgss-campaign-promo-holo-5` · checked 2026-12-05 · -
