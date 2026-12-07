@@ -180,3 +180,14 @@ charmander-japanese-base-set-no-rarity-4 | PSA 8.5 | ALT-READ | 2026-12-07
 charmander-japanese-base-set-no-rarity-4 | PSA 8 | ALT-READ | 2026-12-07
 charmander-japanese-base-set-no-rarity-4 | BGS 8.5 | ALT-READ | 2026-12-07
 charmander-japanese-base-set-no-rarity-4 | ALT-DONE | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | PSA 10 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | PSA 9 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | PSA 8.5 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | PSA 8 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | BGS 8.5 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | BGS 8 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | CGC 9.5 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | CGC 9 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | CGC 8.5 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | CGC 8 | ALT-READ | 2026-12-07
+alakazam-japanese-base-set-no-rarity-65-holo | ALT-DONE | 2026-12-07
