@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3007 cards, 53342 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3007 cards, 53350 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11607,11 +11607,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-09-13 at $2,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) (Unlimited)
-`charizard-japanese-mysterious-mountains-holo-89` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
+`charizard-japanese-mysterious-mountains-holo-89` · checked 2026-12-08 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $52,107
-- **PSA 9**: 5 sales, newest 2026-11-09 at $14,719
-- **PSA 8**: 2 sales, newest 2026-03-17 at $10,500
+- **PSA 10**: 4 sales, newest 2026-11-30 at $52,107
+- **PSA 9**: 7 sales, newest 2026-11-09 at $14,719
+- **PSA 8**: 3 sales, newest 2026-03-17 at $10,500
 - **PSA 7**: 1 sale, newest 2026-10-05 at $14,500
 - PSA 6: *none found*
 - **PSA 5**: 2 sales, newest 2026-04-10 at $6,450
@@ -11621,11 +11621,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-07-05 at $5,400
 - **BGS 10**: 1 sale, newest 2026-10-22 at $222,000
 - **BGS 9.5**: 1 sale, newest 2023-12-16 at $4,250
-- **BGS 9**: 1 sale, newest 2026-06-25 at $10,607
+- **BGS 9**: 3 sales, newest 2026-06-25 at $10,607
+- **BGS 8.5**: 1 sale, newest 2026-06-20 at $9,650
 - **TAG 5**: 1 sale, newest 2026-09-26 at $6,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) 1st Edition
-`charizard-japanese-mysterious-mountains-1st-edition-holo-89` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
+`charizard-japanese-mysterious-mountains-1st-edition-holo-89` · checked 2026-12-08 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
 - **PSA 10**: 58 sales, newest 2026-11-09 at $66,000
 - **PSA 9**: 18 sales, newest 2026-11-29 at $9,350

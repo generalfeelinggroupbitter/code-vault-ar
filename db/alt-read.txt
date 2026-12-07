@@ -2244,3 +2244,8 @@ moltres-majestic-dawn-holo-10 | PSA 10 / 9 / 8.5 (0) / 8; BGS 9 (0) / 8.5 (0) / 
 moltres-majestic-dawn-holo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
 jumpluff-secret-wonders-reverse-holo-11 | PSA 9 / 8 (0 in window); CGC 9.5 (0 in window) / 9 / 8.5 / 8 (0 in window) all read on Alt (12 months) | ALT-READ | 2026-12-08
 jumpluff-secret-wonders-reverse-holo-11 | ALT-DONE | 2026-12-08 (all PSA and CGC chips on the Alt listing read; no BGS tab)
+dialga-great-encounters-reverse-holo-16 | Alt listing fc8ecfb8 is titled plain "Dialga #16" (no Reverse/Holo label) and its PSA 10 chip shows 7 rows for pop 2 (mixed variants), so nothing saved; needs a listing titled Reverse Holo | NOT DONE (variant unclear) | 2026-12-08
+charizard-japanese-mysterious-mountains-1st-edition-holo-89 | PSA 10 / 9 / 8.5 (0) / 8; BGS 10 (0 in window) / 9.5 / 9 (0 in window) / 8.5 / 8 (0); CGC BL (0) / 10 / 9 (0) / 8.5 (0) / 8 (0) all read on Alt (12 months) | ALT-READ | 2026-12-08
+charizard-japanese-mysterious-mountains-1st-edition-holo-89 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+charizard-japanese-mysterious-mountains-holo-89 | PSA 10 / 9 / 8.5 (0) / 8; BGS 10 (0) / 9.5 (0 in window) / 9 / 8.5 / 8 (0 in window); CGC 10 (0) / 9.5 (0 in window) / 9 (0) / 8.5 (0) / 8 (0) all read on Alt (12 months) | ALT-READ | 2026-12-08
+charizard-japanese-mysterious-mountains-holo-89 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
