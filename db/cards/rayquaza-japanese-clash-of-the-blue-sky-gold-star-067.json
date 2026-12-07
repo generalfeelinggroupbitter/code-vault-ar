@@ -19,10 +19,10 @@
  "certs": {},
  "searched": [
   "Alt",
+  "eBay",
   "Fanatics",
   "Goldin",
-  "Heritage",
-  "eBay"
+  "Heritage"
  ],
  "asOf": "2026-12-07",
  "sales": [
@@ -45,16 +45,58 @@
    "v": "Fanatics (auction, with buyer's premium)"
   },
   {
+   "d": "2026-09-13",
+   "g": "PSA 1",
+   "usd": 8500,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-01",
+   "g": "PSA 7",
+   "usd": 17000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "PSA 7",
+   "usd": 15995,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-05",
+   "g": "PSA 6",
+   "usd": 12500,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-04-19",
    "g": "PSA 9",
    "usd": 24000,
    "v": "Fanatics (auction, with buyer's premium)"
   },
   {
+   "d": "2026-04-03",
+   "g": "PSA 6",
+   "usd": 8600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-24",
+   "g": "PSA 8",
+   "usd": 13670,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-03-14",
    "g": "PSA 1",
    "usd": 4500,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 8",
+   "usd": 11500,
+   "v": "Alt-reported eBay (fixed price)"
   },
   {
    "d": "2026-01-29",
@@ -69,10 +111,107 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-01-21",
+   "g": "PSA 8",
+   "usd": 11000,
+   "v": "Alt-reported eBay (fixed price)"
+  },
+  {
    "d": "2025-12-10",
    "g": "PSA 1",
    "usd": 2827,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-12",
+   "g": "PSA 7",
+   "usd": 4544.6,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-10",
+   "g": "PSA 7",
+   "usd": 4000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-18",
+   "g": "PSA 8",
+   "usd": 3400,
+   "v": "Alt-reported eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-28",
+   "g": "PSA 8",
+   "usd": 3680,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-04-26",
+   "g": "PSA 6",
+   "usd": 1600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-02",
+   "g": "PSA 8",
+   "usd": 3750,
+   "v": "Alt-reported eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-27",
+   "g": "PSA 7",
+   "usd": 2300,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-02",
+   "g": "PSA 8",
+   "usd": 3050,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-12-13",
+   "g": "PSA 8",
+   "usd": 3050,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-15",
+   "g": "PSA 8",
+   "usd": 2640,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-01-10",
+   "g": "PSA 8",
+   "usd": 2300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-04-06",
+   "g": "PSA 8",
+   "usd": 3050,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-02-13",
+   "g": "PSA 8",
+   "usd": 1800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2022-01-11",
+   "g": "PSA 8",
+   "usd": 2200,
+   "v": "Alt-reported eBay (fixed price)"
+  },
+  {
+   "d": "2021-11-18",
+   "g": "PSA 8",
+   "usd": 1550,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
- ]
+ ],
+ "note": "PSA 8 sales from Alt card page (Alt transaction list, venue per Alt logo; best-offer rows left out). Mar 2026 $13,670, Mar 2026 $11,500 and Jan 2026 $11,000 are more than 2x the Jan 2025 $3,750 level: kept, lot pages not checked. PSA 7 Jul/May 2026 ($17,000/$15,995 fixed price, >2x the $4,544 auction) and PSA 6 May/Apr 2026 ($12,500/$8,600 fixed price, >2x the $1,600) kept, lot pages not checked. Left out: 1st Edition and SWIRL rows."
 }

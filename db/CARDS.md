@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34313 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34336 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14799,8 +14799,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-16 at $168,000
 - **PSA 9**: 4 sales, newest 2026-11-19 at $66,000
+- **PSA 8**: 14 sales, newest 2026-03-24 at $13,670
+- **PSA 7**: 5 sales, newest 2026-07-01 at $17,000
+- **PSA 6**: 3 sales, newest 2026-05-05 at $12,500
 - **PSA 5**: 1 sale, newest 2026-01-22 at $4,551
-- **PSA 1**: 2 sales, newest 2026-03-14 at $4,500
+- **PSA 1**: 3 sales, newest 2026-09-13 at $8,500
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo 1st Edition
 `mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033` · checked 2026-12-05 · -
