@@ -165,6 +165,30 @@
    "g": "PSA 4",
    "usd": 74.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-10",
+   "g": "CGC 10",
+   "usd": 40000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-13",
+   "g": "CGC 9.5",
+   "usd": 4050,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "BGS 8",
+   "usd": 1900,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "BGS 8",
+   "usd": 1320,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "noSales": [
@@ -190,7 +214,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [
