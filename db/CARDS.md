@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2986 cards, 49788 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2987 cards, 49794 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19897,6 +19897,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `uxie-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-519` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-04 at $575
+
+## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Ampharos #209 1st Edition Holo
+`ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209` · checked 2026-12-08 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $960
+- **PSA 9**: 4 sales, newest 2026-11-15 at $135
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Blastoise 1st Edition Holo
 `blastoise-japanese-diamond-pearl-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -

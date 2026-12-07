@@ -1,0 +1,59 @@
+{
+ "id": "ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Shining Darkness Ampharos #209 1st Edition Holo",
+ "game": "pokemon",
+ "match": [
+  "AMPHAROS",
+  "JAPANESE",
+  "SHINING DARKNESS",
+  "1ST"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 960,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 10",
+   "usd": 1050,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 9",
+   "usd": 102,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-04",
+   "g": "PSA 9",
+   "usd": 120,
+   "v": "Alt-reported eBay (buy now)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-08"
+}

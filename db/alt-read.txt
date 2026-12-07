@@ -1663,3 +1663,8 @@ dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo | BGS 9 | ALT-READ | 20
 dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo | BGS 8.5 | ALT-READ | 2026-12-08
 dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo | BGS 8 | ALT-READ | 2026-12-08
 dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt, no CGC chips; unlimited NoNum)
+ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209 | PSA 10 | ALT-READ | 2026-12-08
+ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209 | PSA 9 | ALT-READ | 2026-12-08
+ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209 | PSA 8 | ALT-READ | 2026-12-08
+ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209 | ALT-DONE | 2026-12-08 (new card; PSA chips only on Alt)
+ampharos-japanese-diamond-pearl-shining-darkness-holo-209 | ALT-DONE | 2026-12-08 (unlimited: Alt-native listing only, no transactions on Alt; Heritage/Goldin not checked)
