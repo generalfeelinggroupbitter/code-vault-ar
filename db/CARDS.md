@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2980 cards, 48608 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2981 cards, 48681 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19976,6 +19976,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `porygon-z-lv-x-japanese-official-visual-book-promo` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-07-24 at $112
+
+## 2007 Pokémon Japanese Shining Darkness Charizard #006 1st Edition Holo
+`charizard-japanese-dp-shining-darkness-1st-edition-holo-6` · checked 2026-12-08 · -
+
+- **PSA 10**: 30 sales, newest 2026-12-06 at $1,825
+- **PSA 9**: 22 sales, newest 2026-12-06 at $500
+- **PSA 8**: 12 sales, newest 2026-11-15 at $194
+- **CGC 10**: 1 sale, newest 2026-01-12 at $300
+- **CGC 9.5**: 1 sale, newest 2026-08-11 at $850
+- **CGC 8.5**: 2 sales, newest 2026-10-07 at $153
+- **CGC 8**: 3 sales, newest 2026-11-01 at $182
+- **BGS 9.5**: 1 sale, newest 2026-09-09 at $2,000
+- **BGS 9**: 1 sale, newest 2026-02-18 at $352
 
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Flareon #011 Holo 1st Edition
 `flareon-japanese-world-champions-pack-gold-star-1st-edition-011` · checked 2026-12-05 · -
