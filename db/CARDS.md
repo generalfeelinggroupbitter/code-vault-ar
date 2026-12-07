@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2972 cards, 48442 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2973 cards, 48462 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20652,6 +20652,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-07-18 at $64
 - **CGC 8.5**: 3 sales, newest 2026-12-06 at $28
 - **BGS 8.5**: 1 sale, newest 2025-12-31 at $39
+
+## 2008 Pokémon Japanese Stormfront Heatran Lv.X #15 1st Edition Holo
+`heatran-lv-x-japanese-stormfront-1st-edition-holo-15` · checked 2026-12-07 · -
+
+- **PSA 10**: 14 sales, newest 2026-12-06 at $666
+- **PSA 9**: 6 sales, newest 2026-11-30 at $58
 
 ## 2008 Pokémon POP Series 7 Ampharos #1 Holo
 `ampharos-pop-series-7-holo-1` · checked 2026-12-05 · -

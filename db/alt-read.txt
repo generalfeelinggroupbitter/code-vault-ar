@@ -1383,3 +1383,7 @@ giratina-japanese-stormfront-1st-edition-holo-48 | CGC 9 | ALT-READ | 2026-12-07
 giratina-japanese-stormfront-1st-edition-holo-48 | CGC 8.5 | ALT-READ | 2026-12-07
 giratina-japanese-stormfront-1st-edition-holo-48 | CGC 8 | ALT-READ | 2026-12-07
 giratina-japanese-stormfront-1st-edition-holo-48 | ALT-DONE | 2026-12-07 (all PSA/BGS/CGC chips on Alt)
+heatran-lv-x-japanese-stormfront-1st-edition-holo-15 | PSA 10 | ALT-READ | 2026-12-07
+heatran-lv-x-japanese-stormfront-1st-edition-holo-15 | PSA 9 | ALT-READ | 2026-12-07
+heatran-lv-x-japanese-stormfront-1st-edition-holo-15 | PSA 8 | ALT-READ | 2026-12-07
+heatran-lv-x-japanese-stormfront-1st-edition-holo-15 | ALT-DONE | 2026-12-07 (all chips on Alt: PSA 10/9/8 only)
