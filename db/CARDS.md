@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 36678 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 36902 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11517,11 +11517,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-04-29 at $4,000
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo 1st Edition
-`gengar-japanese-mysterious-mountains-1st-edition-holo-44` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
+`gengar-japanese-mysterious-mountains-1st-edition-holo-44` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
-- **PSA 10**: 52 sales, newest 2026-11-30 at $12,810
-- **PSA 9**: 27 sales, newest 2026-11-25 at $4,650
-- **PSA 8**: 14 sales, newest 2026-09-13 at $3,600
+- **PSA 10**: 172 sales, newest 2026-11-30 at $12,810
+- **PSA 9**: 95 sales, newest 2026-12-01 at $4,800
+- **PSA 8**: 50 sales, newest 2026-09-13 at $3,600
 - **PSA 7**: 5 sales, newest 2026-11-23 at $3,240
 - **PSA 6**: 1 sale, newest 2026-10-31 at $2,850
 - **PSA 5**: 2 sales, newest 2026-08-29 at $2,250
