@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51458 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51495 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18690,9 +18690,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $1,925
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Luxray Holo
-`luxray-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`luxray-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-24 at $521
+- **PSA 10**: 4 sales, newest 2026-10-24 at $521
+- **PSA 9**: 2 sales, newest 2026-09-20 at $66
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Machamp #074 1st Edition Holo
 `machamp-japanese-diamond-pearl-space-time-creation-1st-edition-holo-74` · checked 2026-12-07 · -
@@ -19915,8 +19916,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam Holo
 `alakazam-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-07 at $1,725
-- **PSA 9**: 1 sale, newest 2026-11-26 at $248
+- **PSA 10**: 18 sales, newest 2026-10-07 at $1,725
+- **PSA 9**: 15 sales, newest 2026-11-26 at $248
+- **PSA 8**: 1 sale, newest 2026-10-03 at $48
 - **CGC 10**: 1 sale, newest 2026-04-15 at $300
 - **CGC 9**: 3 sales, newest 2026-05-16 at $50
 
