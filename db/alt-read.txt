@@ -2031,3 +2031,13 @@ feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 9.5 (1 in windo
 feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 9 (2 in window) | ALT-READ | 2026-12-08
 feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 8.5 / 8 (0 in window; BL skipped) | ALT-READ | 2026-12-08
 feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
+bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 10 (4 in window) | ALT-READ | 2026-12-08
+bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 9 (1 in window) | ALT-READ | 2026-12-08
+bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 8.5 (1 in window) | ALT-READ | 2026-12-08
+bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 9.5 / 8 / 6.5 (0 in window; BL skipped) | ALT-READ | 2026-12-08
+bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA/BGS (no non-1st PSA listing on Alt; only 1st Edition PSA 10 listing found) | ALT-READ | 2026-12-08
+infernape-japanese-diamond-pearl-space-time-creation-holo | PSA 10 (12 in window) | ALT-READ | 2026-12-08
+infernape-japanese-diamond-pearl-space-time-creation-holo | PSA 9 (12 in window) | ALT-READ | 2026-12-08
+infernape-japanese-diamond-pearl-space-time-creation-holo | PSA 8 (0 in window) | ALT-READ | 2026-12-08
+infernape-japanese-diamond-pearl-space-time-creation-holo | CGC 10 / 9.5 / 9 / 8.5 / 8 (0 in window; BL skipped) | ALT-READ | 2026-12-08
+infernape-japanese-diamond-pearl-space-time-creation-holo | ALT-DONE | 2026-12-08 (all PSA/CGC chips on Alt; no BGS chips)

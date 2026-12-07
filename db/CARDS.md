@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51307 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51335 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19922,9 +19922,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-04-19 at $13
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Bastiodon Holo
-`bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-29 at $178
+- **CGC 10**: 4 sales, newest 2026-11-09 at $20
+- **CGC 9**: 1 sale, newest 2026-10-18 at $12
+- **CGC 8.5**: 1 sale, newest 2026-11-11 at $9
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Blissey #128 1st Edition Holo
 `blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128` · checked 2026-12-07 · -
@@ -24610,9 +24613,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-05 at $400
 
 ## Pokémon Japanese Diamond & Pearl Space-Time Creation Infernape Holo
-`infernape-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`infernape-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $1,525
+- **PSA 10**: 12 sales, newest 2026-12-03 at $469
+- **PSA 9**: 12 sales, newest 2026-11-21 at $113
 
 ## Pokémon Japanese Diamond & Pearl Temple Of Anger Deoxys Holo #444
 `deoxys-japanese-diamond-pearl-temple-of-anger-holo-444` · checked 2026-12-07 · -
