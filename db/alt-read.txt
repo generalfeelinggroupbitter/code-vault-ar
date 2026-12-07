@@ -489,3 +489,14 @@ dialga-lv-x-great-encounters-105-holo | CGC 9 | ALT-READ | 2026-12-07
 dialga-lv-x-great-encounters-105-holo | CGC 8.5 | ALT-READ | 2026-12-07
 dialga-lv-x-great-encounters-105-holo | CGC 8 | ALT-READ | 2026-12-07
 dialga-lv-x-great-encounters-105-holo | ALT-DONE | 2026-12-07
+shaymin-lv-x-platinum-126-holo | PSA 10 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | PSA 9 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | PSA 8.5 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | PSA 8 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | BGS 9 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | BGS 8.5 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | BGS 8 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | CGC 9 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | CGC 8.5 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | CGC 8 | ALT-READ | 2026-12-07
+shaymin-lv-x-platinum-126-holo | ALT-DONE | 2026-12-07
