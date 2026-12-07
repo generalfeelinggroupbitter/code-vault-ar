@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2947 cards, 44583 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2947 cards, 44592 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20106,8 +20106,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Garchomp LV.X #97 Holo
 `garchomp-lv-x-majestic-dawn-97` · checked 2026-12-07 · eBay (90-day)
 
-- **PSA 9**: 3 sales, newest 2026-11-23 at $6,500
-- **PSA 8**: 3 sales, newest 2026-12-04 at $1,400
+- **PSA 10**: 1 sale, newest 2026-11-12 at $352,955
+- **PSA 9**: 6 sales, newest 2026-11-29 at $6,300
+- **PSA 8**: 8 sales, newest 2026-12-04 at $1,400
 - **PSA 7**: 6 sales, newest 2026-12-06 at $650
 - **PSA 6**: 4 sales, newest 2026-12-06 at $355
 - **PSA 1**: 2 sales, newest 2026-11-10 at $285
