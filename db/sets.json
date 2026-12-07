@@ -706,7 +706,9 @@
    "set": "SV Black Star Promos",
    "year": 2023,
    "note": "",
-   "status": "todo"
+   "status": "done",
+   "on": "2026-12-07",
+   "cards": 41
   },
   {
    "set": "Japanese Shiny Star V",

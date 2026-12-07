@@ -54,6 +54,18 @@
    "g": "PSA 10",
    "usd": 499.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 4250.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 465.0,
+   "v": "eBay"
   }
  ],
  "searched": [
@@ -61,5 +73,8 @@
  ],
  "sources": [],
  "note": "PSA 10 $4,550 on 2026-12-04 (eBay research row, Pokemon Center ETB promo title) is more than 2x the next sale ($405 on 2026-12-05), lot page not checked.",
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "flags": [
+  "PSA 10 has two price groups ($405 to $4,550): probably two different cards or versions mixed; check and split"
+ ]
 }
