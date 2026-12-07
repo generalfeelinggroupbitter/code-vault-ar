@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2997 cards, 51054 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2997 cards, 51067 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19909,9 +19909,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-23 at $678
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Blissey Holo
-`blissey-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`blissey-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $435
+- **PSA 10**: 5 sales, newest 2026-11-01 at $435
+- **PSA 9**: 6 sales, newest 2026-10-31 at $85
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Celebi Holo
 `celebi-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
@@ -24504,9 +24505,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-04-05 at $57
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Bronzong Holo
-`bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $240
+- **PSA 10**: 5 sales, newest 2026-10-11 at $240
+- **PSA 9**: 1 sale, newest 2026-02-24 at $30
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Magmortar Lv.X Holo
 `magmortar-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
