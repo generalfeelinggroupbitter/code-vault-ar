@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2998 cards, 51108 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2999 cards, 51121 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19946,6 +19946,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-23 at $625
+
+## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Garchomp #504 1st Edition Holo
+`garchomp-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-504` · checked 2026-12-08 · -
+
+- **PSA 10**: 11 sales, newest 2026-11-19 at $865
+- **PSA 9**: 2 sales, newest 2026-05-10 at $42
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Garchomp #504 Holo
 `garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504` · checked 2026-12-07 · -
