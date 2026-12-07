@@ -155,7 +155,7 @@ def merge(old, new, replace=False):
             seen.add(key)
             sales.append(s)
         out["sales"] = sales
-    out["sales"] = sorted(out.get("sales") or [], key=lambda s: str(s.get("d")), reverse=True)[:120]
+    out["sales"] = sorted(out.get("sales") or [], key=lambda s: str(s.get("d")), reverse=True)[:2000]
     out.setdefault("certs", {})
     out.setdefault("not", [])
     out.setdefault("asOf", TODAY)
