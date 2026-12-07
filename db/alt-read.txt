@@ -1223,3 +1223,12 @@ magmar-japanese-base-set-no-rarity-126 | BGS 8.5 | ALT-READ | 2026-12-07 (no sal
 magmar-japanese-base-set-no-rarity-126 | CGC 10 | ALT-READ | 2026-12-07 (no sales in 12 months)
 magmar-japanese-base-set-no-rarity-126 | CGC 8 | ALT-READ | 2026-12-07 (no sales in 12 months)
 magmar-japanese-base-set-no-rarity-126 | ALT-DONE | 2026-12-07
+zapdos-japanese-base-set-no-rarity-145-holo | BGS 9.5 | ALT-READ | 2026-12-07
+zapdos-japanese-base-set-no-rarity-145-holo | BGS 8 | ALT-READ | 2026-12-07
+zapdos-japanese-base-set-no-rarity-145-holo | CGC 8 | ALT-READ | 2026-12-07
+zapdos-japanese-base-set-no-rarity-145-holo | CGC 6 | ALT-READ | 2026-12-07
+zapdos-japanese-base-set-no-rarity-145-holo | BGS 9 | ALT-READ | 2026-12-07 (no sales in 12 months)
+zapdos-japanese-base-set-no-rarity-145-holo | BGS 8.5 | ALT-READ | 2026-12-07 (no sales in 12 months)
+zapdos-japanese-base-set-no-rarity-145-holo | CGC 9.5 | ALT-READ | 2026-12-07 (no sales in 12 months)
+zapdos-japanese-base-set-no-rarity-145-holo | CGC 9 | ALT-READ | 2026-12-07 (no sales in 12 months)
+zapdos-japanese-base-set-no-rarity-145-holo | CGC 8.5 | ALT-READ | 2026-12-07 (no sales in 12 months)
