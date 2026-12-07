@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 46897 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 47052 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -704,12 +704,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 3 sales, newest 2026-11-23 at $312
 - **PSA 2**: 2 sales, newest 2026-11-29 at $212
 - **PSA 1**: 3 sales, newest 2026-10-21 at $362
-- **CGC 10**: 3 sales, newest 2026-11-02 at $5,400
-- **CGC 9**: 5 sales, newest 2026-12-02 at $1,450
-- **CGC 8.5**: 6 sales, newest 2026-05-06 at $1,031
-- **CGC 8**: 1 sale, newest 2023-09-27 at $375
+- **CGC 10**: 12 sales, newest 2026-11-22 at $5,170
+- **CGC 9.5**: 4 sales, newest 2026-02-28 at $1,899
+- **CGC 9**: 21 sales, newest 2026-12-06 at $1,310
+- **CGC 8.5**: 16 sales, newest 2026-11-30 at $1,530
+- **CGC 8**: 24 sales, newest 2026-11-24 at $850
 - **CGC 7**: 1 sale, newest 2026-12-02 at $560
-- **BGS 9.5**: 2 sales, newest 2026-11-29 at $9,760
+- **BGS 10**: 4 sales, newest 2026-10-25 at $72,000
+- **BGS 9.5**: 30 sales, newest 2026-12-06 at $4,763
+- **BGS 9**: 24 sales, newest 2026-11-15 at $2,325
+- **BGS 8.5**: 20 sales, newest 2026-11-21 at $810
+- **BGS 8**: 17 sales, newest 2026-12-06 at $708
 - **Raw**: 4 sales, newest 2026-12-02 at $756
 - **CGC 4.5**: 1 sale, newest 2026-11-23 at $276
 - **CGC 5**: 1 sale, newest 2026-02-18 at $688
