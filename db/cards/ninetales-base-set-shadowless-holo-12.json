@@ -168,18 +168,109 @@
    "g": "PSA 7",
    "usd": 84,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 3",
+   "usd": 26.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 3",
+   "usd": 27.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 3",
+   "usd": 39.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 3",
+   "usd": 44.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-06-20",
+   "g": "PSA 3",
+   "usd": 38.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-11",
+   "g": "PSA 3",
+   "usd": 71.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-27",
+   "g": "PSA 1",
+   "usd": 100.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "PSA 3",
+   "usd": 75.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-15",
+   "g": "PSA 3",
+   "usd": 30.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-07-21",
+   "g": "PSA 3",
+   "usd": 32.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-04-21",
+   "g": "PSA 3",
+   "usd": 500.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-10-22",
+   "g": "PSA 3",
+   "usd": 29.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-03-28",
+   "g": "PSA 3",
+   "usd": 15.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-02-14",
+   "g": "PSA 3",
+   "usd": 20.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-01-03",
+   "g": "PSA 3",
+   "usd": 24.99,
+   "v": "eBay (fixed price, sold)"
   }
  ],
  "noSales": [],
- "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices. Pop: CGC population report (Base Set (Shadowless) - English, plain Shadowless Holo row), read 4 Dec 2026. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "note": "Shadowless version. 1st Edition and Unlimited are different cards with their own prices. Pop: CGC population report (Base Set (Shadowless) - English, plain Shadowless Holo row), read 4 Dec 2026. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. 7 Dec: PSA 3 from eBay 3-yr sold. Many rows are $15-$75 (kept per owner rule, lots not checked). Left out 3 \"No Attack/No Damage/Missing Attack\" ERROR-variant rows ($485.69 Aug 2026, $422 Jan 2024, $432 Nov 2026): different card.",
  "sources": [
   "Alt"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Alt"
+  "Alt",
+  "eBay"
  ],
  "story": [
   [
@@ -326,5 +417,8 @@
    "CGC Authentic Altered",
    6
   ]
+ ],
+ "flags": [
+  "PSA 2 sells above PSA 3 ($70 vs $38): check those sales are this card and grade"
  ]
 }
