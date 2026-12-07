@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2966 cards, 45009 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2967 cards, 45017 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20229,6 +20229,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 5 sales, newest 2026-11-30 at $120
 - **PSA 6**: 4 sales, newest 2026-10-13 at $100
 - PSA 5: *none found*
+
+## 2008 Pokémon Diamond & Pearl Stormfront Dusknoir Lv.X Holo #96
+`dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-27 at $18,000
+- **PSA 9**: 2 sales, newest 2026-11-08 at $730
+- PSA 8: *none found*
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2026-03-06 at $48
+- PSA 5: *none found*
+- **CGC 9.5**: 1 sale, newest 2026-11-20 at $406
+- **CGC 9**: 1 sale, newest 2026-09-30 at $750
+- **BGS 9**: 1 sale, newest 2026-11-11 at $380
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Heatran Lv.X #97 Holo
 `heatran-lv-x-stormfront-holo-97` · checked 2026-12-07 · -
