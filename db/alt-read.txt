@@ -1521,3 +1521,15 @@ arceus-lv-x-japanese-lightning-psychic-deck | PSA 10 | ALT-READ | 2026-12-08
 arceus-lv-x-japanese-lightning-psychic-deck | PSA 9 | ALT-READ | 2026-12-08
 arceus-lv-x-japanese-lightning-psychic-deck | PSA 8 | ALT-READ | 2026-12-08
 arceus-lv-x-japanese-lightning-psychic-deck | ALT-DONE | 2026-12-08 (PSA chips 10/9/8 on Alt; no BGS/CGC chips)
+regigigas-lv-x-japanese-collection-pack-holo-11 | PSA 10 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | PSA 9 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | PSA 8 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | BGS 9.5 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | BGS 9 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | BGS 8.5 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | CGC 10 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | CGC 9.5 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | CGC 9 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | CGC 8.5 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | CGC 8 | ALT-READ | 2026-12-08
+regigigas-lv-x-japanese-collection-pack-holo-11 | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
