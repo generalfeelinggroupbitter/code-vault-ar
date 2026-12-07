@@ -1,3 +1,8 @@
+=== OWNER PRIORITY 5 (7 Dec 2026, 13:30 SGT) - BEST OFFER SALES COUNT. READ FIRST ===
+WHY: the owner's Rayquaza Gold Star PSA 8 was missing the Apr 3, 2026 $20,000 and Mar 2, 2026 $12,750 sales. Alt lists them as "Best offer"; an earlier shift left best-offer rows out. An accepted best offer is a real sale at a real price.
+RULE: from now on SAVE every Alt "Best offer" row exactly like Auction and Buy now rows: v = 'Alt-reported eBay (best offer)' (venue per the Alt logo). Never write "best-offer rows left out" in a note again.
+RE-CHECK: db/best-offer-recheck.txt lists cards whose note says best offers were left out. After the PSA-9-near-PSA-10 job (Priority 4) and before the full check, re-open each on Alt and add the best-offer sales.
+=========================================================================================================
 === OWNER PRIORITY 4 (7 Dec 2026, 11:05 SGT) - PSA 9 SALES NEAR EACH PSA 10 SALE. READ FIRST, THEN CONTINUE THE FULL CHECK ===
 WHY: the new price rule estimates a PSA 10 with no recent sale from its LAST PSA 10 sale, then measures how far the PSA 9 has moved since. It needs PSA 9 sales within about 2 months of that PSA 10 sale date (before and after). The No Rarity Charizard (PSA 10 last sold $641,721 on 14 Sep 2025) has no PSA 9 sale near that date, so its price is only Low confidence.
 JOB: db/anchor-gaps.txt lists 405 cards (highest PSA 10 price first). For the FIRST 40 only, this and next shift: open the card on Alt, find every PSA 9 sale from 2 months before to 2 months after the PSA 10 sale date, and save them (upsert as usual). Also save any PSA 8 sales from that window. Tick the card in db/anchor-gaps.txt by adding ' DONE' to its line. If Alt has none, add nothing and write ' DONE none'.
