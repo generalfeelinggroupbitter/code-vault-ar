@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2995 cards, 51033 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2997 cards, 51054 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19880,11 +19880,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-12-02 at $1,695
 
+## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam #71 1st Edition Holo
+`alakazam-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 9 sales, newest 2026-09-17 at $1,035
+- **PSA 9**: 5 sales, newest 2026-11-05 at $200
+
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam Holo
 `alakazam-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-07 at $1,725
 - **PSA 9**: 1 sale, newest 2026-11-26 at $248
+
+## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Bastiodon #470 1st Edition Holo
+`bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-29 at $178
+- **PSA 9**: 3 sales, newest 2026-11-17 at $38
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Bastiodon Holo
 `bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
