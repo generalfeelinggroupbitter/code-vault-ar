@@ -396,3 +396,16 @@ dialga-g-lv-x-platinum-122-holo | CGC 9 | ALT-READ | 2026-12-07
 dialga-g-lv-x-platinum-122-holo | CGC 8.5 | ALT-READ | 2026-12-07
 dialga-g-lv-x-platinum-122-holo | CGC 8 | ALT-READ | 2026-12-07
 dialga-g-lv-x-platinum-122-holo | ALT-DONE | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | PSA 10 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | PSA 9 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | PSA 8 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | BGS 9.5 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | BGS 9 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | BGS 8.5 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | BGS 8 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | CGC 10 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | CGC 9.5 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | CGC 9 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | CGC 8.5 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | CGC 8 | ALT-READ | 2026-12-07
+darkrai-lv-x-great-encounters-104-holo | ALT-DONE | 2026-12-07
