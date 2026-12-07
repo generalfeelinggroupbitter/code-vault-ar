@@ -1,0 +1,29 @@
+{
+ "id": "empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo",
+ "name": "Pokémon Japanese Diamond & Pearl Space Time Creation Empoleon Lv.X Holo",
+ "game": "pokemon",
+ "match": [
+  "EMPOLEON",
+  "JAPANESE",
+  "SPACE TIME CREATION",
+  "LV.X"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 1900.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -42,11 +42,24 @@
    "g": "PSA 10",
    "usd": 3500.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 3050.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 11100.0,
+   "v": "eBay"
   }
  ],
  "searched": [
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "note": "PSA 10 $11,100 on 2026-09-30 (#442 in title) is more than 2x the other PSA 10 sales ($3,000-$3,500), lot page not checked."
 }

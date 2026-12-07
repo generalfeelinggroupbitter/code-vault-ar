@@ -36,11 +36,18 @@
    "g": "PSA 6",
    "usd": 172.5,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 40000.0,
+   "v": "eBay"
   }
  ],
  "searched": [
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "note": "PSA 10 $40,000 on 2026-10-04 (eBay fixed price) is far above any other PSA 10 on file; lot page not checked."
 }
