@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3005 cards, 53241 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3006 cards, 53293 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20614,14 +20614,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-05-21 at $269
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Reverse Holo
-`dragonite-legends-awakened-reverse-holo-2` · checked 2026-12-07 · -
+`dragonite-legends-awakened-reverse-holo-2` · checked 2026-12-08 · -
 
+- **PSA 9**: 2 sales, newest 2026-09-20 at $3,383
+- **PSA 8**: 12 sales, newest 2026-12-06 at $408
+- **CGC 9**: 1 sale, newest 2026-05-26 at $393
 - **CGC 8**: 1 sale, newest 2026-12-01 at $175
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Froslass #3 Holo
-`froslass-legends-awakened-holo-3` · checked 2026-12-07 · -
+`froslass-legends-awakened-holo-3` · checked 2026-12-08 · -
 
-- **PSA 8**: 1 sale, newest 2026-12-03 at $78
+- **PSA 10**: 1 sale, newest 2026-09-20 at $27,600
+- **PSA 8**: 7 sales, newest 2026-12-03 at $78
+- **CGC 9.5**: 1 sale, newest 2026-02-12 at $45
+- **CGC 9**: 2 sales, newest 2026-05-23 at $40
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $23
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Gliscor Lv.X #141 Holo
 `gliscor-lv-x-legends-awakened-141-holo` · checked 2026-12-08 · -
@@ -20660,6 +20667,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-10-28 at $493
 - **CGC 9**: 3 sales, newest 2026-10-03 at $90
 - **CGC 8.5**: 2 sales, newest 2026-04-25 at $3
+
+## 2008 Pokémon Diamond & Pearl Majestic Dawn Darkrai #3 Holo
+`darkrai-majestic-dawn-holo-3` · checked 2026-12-08 · -
+
+- **PSA 10**: 1 sale, newest 2026-04-12 at $6,000
+- **PSA 9**: 2 sales, newest 2026-08-18 at $595
+- **PSA 8**: 10 sales, newest 2026-10-05 at $383
+- **CGC 10**: 1 sale, newest 2026-04-19 at $540
+- **CGC 9**: 6 sales, newest 2026-10-08 at $900
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $67
+- **BGS 9**: 1 sale, newest 2026-08-25 at $182
+- **BGS 8.5**: 1 sale, newest 2026-11-19 at $138
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Darkrai #3 Reverse Holo
 `darkrai-majestic-dawn-reverse-holo-3` · checked 2026-12-07 · -
