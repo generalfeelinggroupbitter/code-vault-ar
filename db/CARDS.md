@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 51754 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 51777 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20059,9 +20059,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-26 at $1,425
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Raichu Holo
-`raichu-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`raichu-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 3 sales, newest 2026-11-02 at $1,200
+- **PSA 10**: 12 sales, newest 2026-11-02 at $1,200
+- **PSA 9**: 4 sales, newest 2026-09-27 at $91
+- **PSA 8**: 2 sales, newest 2026-08-11 at $46
+- **CGC 10**: 5 sales, newest 2026-11-28 at $196
+- **CGC 9**: 1 sale, newest 2025-12-21 at $24
+- **BGS 10**: 1 sale, newest 2026-09-30 at $537
+- **BGS 8**: 1 sale, newest 2026-11-13 at $55
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Typhlosion Holo
 `typhlosion-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
