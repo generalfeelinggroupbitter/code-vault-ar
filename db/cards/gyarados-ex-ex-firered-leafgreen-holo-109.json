@@ -87,7 +87,7 @@
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "note": "PSA 10 $12,000 on 2026-06-11 is more than 2x the next-lower sale, lot page not checked. PSA 9 $555 on 2025-07-19 is more than 2x the next-lower sale, lot page not checked.",
  "story": [
@@ -98,6 +98,48 @@
   [
    "Desirability",
    "Illustrated by Hikaru Koike, who also drew Blastoise ex in this set. Twister flips two coins to discard Energy; Dragon Rage simply hits for 100."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   153
+  ],
+  [
+   "PSA 9",
+   401
+  ],
+  [
+   "PSA 8",
+   390
+  ],
+  [
+   "PSA 7",
+   225
+  ],
+  [
+   "PSA 6",
+   215
+  ],
+  [
+   "PSA 5",
+   131
+  ],
+  [
+   "PSA 4",
+   61
+  ],
+  [
+   "PSA 3",
+   31
+  ],
+  [
+   "PSA 2",
+   31
+  ],
+  [
+   "PSA 1",
+   89
   ]
  ]
 }

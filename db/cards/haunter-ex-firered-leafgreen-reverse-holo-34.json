@@ -51,7 +51,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -61,6 +61,48 @@
   [
    "Desirability",
    "Illustrated by Ken Sugimori. Its Poké-Power Head Trip confuses one of your own Active Pokémon from the Bench. Odd, but it's a very ghost thing to do."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   25
+  ],
+  [
+   "PSA 9",
+   104
+  ],
+  [
+   "PSA 8",
+   100
+  ],
+  [
+   "PSA 7",
+   56
+  ],
+  [
+   "PSA 6",
+   31
+  ],
+  [
+   "PSA 5",
+   14
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   4
   ]
  ]
 }

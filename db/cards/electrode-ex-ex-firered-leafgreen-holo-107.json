@@ -39,7 +39,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -53,6 +53,44 @@
   [
    "Collector note",
    "Crush and Burn received errata to count discarded Energy cards. The official EX Delta Species set description calls it 'Crash and Burn'."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   131
+  ],
+  [
+   "PSA 9",
+   225
+  ],
+  [
+   "PSA 8",
+   188
+  ],
+  [
+   "PSA 7",
+   101
+  ],
+  [
+   "PSA 6",
+   52
+  ],
+  [
+   "PSA 5",
+   38
+  ],
+  [
+   "PSA 4",
+   11
+  ],
+  [
+   "PSA 3",
+   6
+  ],
+  [
+   "PSA 1",
+   9
   ]
  ]
 }

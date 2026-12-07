@@ -14164,19 +14164,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
 
 ## 2004 Pokémon EX FireRed & LeafGreen Articuno ex #114 Holo
-`articuno-ex-ex-firered-leafgreen-holo-114` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`articuno-ex-ex-firered-leafgreen-holo-114` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2025-12-20 at $2,668
 - **PSA 9**: 1 sale, newest 2026-01-12 at $575
 - **PSA 6**: 1 sale, newest 2026-12-04 at $285
 
 ## 2004 Pokémon EX FireRed & LeafGreen Beedrill #1 Holo
-`beedrill-ex-firered-leafgreen-holo-1` · checked 2026-12-05 · Fanatics, eBay, Alt, Goldin, Heritage
+`beedrill-ex-firered-leafgreen-holo-1` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-11-16 at $150
 
 ## 2004 Pokémon EX FireRed & LeafGreen Blastoise ex #104 Holo
-`blastoise-ex-ex-firered-leafgreen-holo-104` · checked 2026-12-05 · eBay, Fanatics, Alt, Goldin, Heritage
+`blastoise-ex-ex-firered-leafgreen-holo-104` · checked 2026-12-08 · eBay, Fanatics, Alt, Goldin, Heritage
 
 - **PSA 10**: 2 sales, newest 2026-06-17 at $15,000
 - **PSA 9**: 2 sales, newest 2025-06-11 at $749
@@ -14184,12 +14184,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2026-12-04 at $230
 
 ## 2004 Pokémon EX FireRed & LeafGreen Bulbasaur #54 Reverse Holo
-`bulbasaur-ex-firered-leafgreen-reverse-holo-54` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`bulbasaur-ex-firered-leafgreen-reverse-holo-54` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 9**: 1 sale, newest 2025-07-19 at $208
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charizard ex #105 Holo
-`charizard-ex-ex-firered-leafgreen-holo-105` · checked 2026-12-07 · eBay, Goldin, Heritage, Alt, Fanatics
+`charizard-ex-ex-firered-leafgreen-holo-105` · checked 2026-12-08 · eBay, Goldin, Heritage, Alt, Fanatics
 
 - **PSA 10**: 20 sales, newest 2026-08-22 at $45,655
 - **PSA 9**: 4 sales, newest 2026-04-16 at $4,900
@@ -14199,56 +14199,56 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2024-06-26 at $350
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charmander #113 Secret Rare Holo
-`charmander-ex-firered-leafgreen-secret-rare-holo-113` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`charmander-ex-firered-leafgreen-secret-rare-holo-113` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-02-26 at $1,250
 - **PSA 9**: 3 sales, newest 2025-04-22 at $90
 - **PSA 8**: 3 sales, newest 2026-01-18 at $100
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charmander #57 Reverse Holo
-`charmander-ex-firered-leafgreen-reverse-holo-57` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`charmander-ex-firered-leafgreen-reverse-holo-57` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 9**: 1 sale, newest 2025-07-19 at $186
 
 ## 2004 Pokémon EX FireRed & LeafGreen Clefable ex #106 Holo
-`clefable-ex-ex-firered-leafgreen-holo-106` · checked 2026-12-05 · eBay, Heritage, Alt, Goldin, Fanatics
+`clefable-ex-ex-firered-leafgreen-holo-106` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-07-13 at $495
 - **PSA 8**: 2 sales, newest 2025-09-28 at $69
 - **CGC 9.5**: 1 sale, newest 2024-05-01 at $154
 
 ## 2004 Pokémon EX FireRed & LeafGreen Cloyster #20 Reverse Holo
-`cloyster-ex-firered-leafgreen-reverse-holo-20` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`cloyster-ex-firered-leafgreen-reverse-holo-20` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-11-08 at $3,785
 
 ## 2004 Pokémon EX FireRed & LeafGreen Dewgong #3 Holo
-`dewgong-ex-firered-leafgreen-holo-3` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`dewgong-ex-firered-leafgreen-holo-3` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-01-30 at $77
 
 ## 2004 Pokémon EX FireRed & LeafGreen Diglett #61 Reverse Holo
-`diglett-ex-firered-leafgreen-reverse-holo-61` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`diglett-ex-firered-leafgreen-reverse-holo-61` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-08-05 at $1,400
 
 ## 2004 Pokémon EX FireRed & LeafGreen Ditto #4 Holo
-`ditto-ex-firered-leafgreen-holo-4` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`ditto-ex-firered-leafgreen-holo-4` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 9**: 1 sale, newest 2025-08-02 at $51
 
 ## 2004 Pokémon EX FireRed & LeafGreen Doduo #62 Reverse Holo
-`doduo-ex-firered-leafgreen-reverse-holo-62` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`doduo-ex-firered-leafgreen-reverse-holo-62` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-07-19 at $146
 
 ## 2004 Pokémon EX FireRed & LeafGreen Electrode ex #107 Holo
-`electrode-ex-ex-firered-leafgreen-holo-107` · checked 2026-12-05 · Fanatics, eBay, Alt, Goldin, Heritage
+`electrode-ex-ex-firered-leafgreen-holo-107` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
 
 - **PSA 8**: 1 sale, newest 2026-11-09 at $234
 
 ## 2004 Pokémon EX FireRed & LeafGreen Gengar ex #108 Holo
-`gengar-ex-ex-firered-leafgreen-holo-108` · checked 2026-12-07 · eBay, Heritage, Alt, Goldin, Fanatics
+`gengar-ex-ex-firered-leafgreen-holo-108` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-09-30 at $135,100
 - **PSA 9**: 1 sale, newest 2025-07-12 at $2,700
@@ -14258,7 +14258,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 5 sales, newest 2026-08-28 at $1,625
 
 ## 2004 Pokémon EX FireRed & LeafGreen Gyarados ex #109 Holo
-`gyarados-ex-ex-firered-leafgreen-holo-109` · checked 2026-12-05 · eBay, Goldin, Heritage, Alt, Fanatics
+`gyarados-ex-ex-firered-leafgreen-holo-109` · checked 2026-12-08 · eBay, Goldin, Heritage, Alt, Fanatics
 
 - **PSA 10**: 3 sales, newest 2026-09-24 at $16,500
 - **PSA 9**: 3 sales, newest 2025-07-19 at $555
@@ -14267,60 +14267,60 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-01-05 at $355
 
 ## 2004 Pokémon EX FireRed & LeafGreen Haunter #34 Reverse Holo
-`haunter-ex-firered-leafgreen-reverse-holo-34` · checked 2026-12-05 · eBay, Fanatics, Alt, Goldin, Heritage
+`haunter-ex-firered-leafgreen-reverse-holo-34` · checked 2026-12-08 · eBay, Fanatics, Alt, Goldin, Heritage
 
 - **PSA 10**: 2 sales, newest 2026-09-24 at $15,000
 - **CGC 6**: 1 sale, newest 2026-11-03 at $89
 
 ## 2004 Pokémon EX FireRed & LeafGreen Hypno #25 Reverse Holo
-`hypno-ex-firered-leafgreen-reverse-holo-25` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`hypno-ex-firered-leafgreen-reverse-holo-25` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-03-02 at $145
 
 ## 2004 Pokémon EX FireRed & LeafGreen Ivysaur #35 Reverse Holo
-`ivysaur-ex-firered-leafgreen-reverse-holo-35` · checked 2026-12-05 · Fanatics, eBay, Alt, Goldin, Heritage
+`ivysaur-ex-firered-leafgreen-reverse-holo-35` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-10-26 at $432
 
 ## 2004 Pokémon EX FireRed & LeafGreen Kangaskhan #6 Holo
-`kangaskhan-ex-firered-leafgreen-holo-6` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`kangaskhan-ex-firered-leafgreen-holo-6` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-09-17 at $2,989
 
 ## 2004 Pokémon EX FireRed & LeafGreen Kangaskhan #6 Reverse Holo
-`kangaskhan-ex-firered-leafgreen-reverse-holo-6` · checked 2026-12-05 · Fanatics, eBay, Alt, Goldin, Heritage
+`kangaskhan-ex-firered-leafgreen-reverse-holo-6` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-10-14 at $399
 
 ## 2004 Pokémon EX FireRed & LeafGreen Krabby #66 Reverse Holo
-`krabby-ex-firered-leafgreen-reverse-holo-66` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`krabby-ex-firered-leafgreen-reverse-holo-66` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-07-23 at $112
 
 ## 2004 Pokémon EX FireRed & LeafGreen Magnemite #68 Reverse Holo
-`magnemite-ex-firered-leafgreen-reverse-holo-68` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`magnemite-ex-firered-leafgreen-reverse-holo-68` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-09-27 at $3,000
 
 ## 2004 Pokémon EX FireRed & LeafGreen Marowak #7 Holo
-`marowak-ex-firered-leafgreen-holo-7` · checked 2026-12-05 · eBay, Heritage, Alt, Goldin, Fanatics
+`marowak-ex-firered-leafgreen-holo-7` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-10-06 at $4,200
 - **PSA 8**: 1 sale, newest 2026-01-01 at $54
 - **CGC 9.5**: 1 sale, newest 2023-02-01 at $84
 
 ## 2004 Pokémon EX FireRed & LeafGreen Marowak #7 Reverse Holo
-`marowak-ex-firered-leafgreen-reverse-holo-7` · checked 2026-12-05 · Alt, eBay, Goldin, Heritage, Fanatics
+`marowak-ex-firered-leafgreen-reverse-holo-7` · checked 2026-12-08 · Alt, eBay, Goldin, Heritage, Fanatics
 
 - **PSA 8**: 1 sale, newest 2026-12-04 at $191
 
 ## 2004 Pokémon EX FireRed & LeafGreen Meowth #69 Reverse Holo
-`meowth-ex-firered-leafgreen-reverse-holo-69` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`meowth-ex-firered-leafgreen-reverse-holo-69` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-11-03 at $995
 
 ## 2004 Pokémon EX FireRed & LeafGreen Moltres ex #115 Holo
-`moltres-ex-ex-firered-leafgreen-holo-115` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`moltres-ex-ex-firered-leafgreen-holo-115` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 4 sales, newest 2026-09-05 at $7,777
 - **PSA 9**: 3 sales, newest 2026-12-03 at $970
@@ -14333,77 +14333,77 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-24 at $157
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoking #8 Holo
-`nidoking-ex-firered-leafgreen-holo-8` · checked 2026-12-05 · eBay, Heritage, Alt, Goldin, Fanatics
+`nidoking-ex-firered-leafgreen-holo-8` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
 
 - **PSA 10**: 1 sale, newest 2024-01-23 at $172
 - **PSA 8**: 1 sale, newest 2026-01-26 at $76
 - **CGC 9**: 1 sale, newest 2023-02-01 at $61
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoking #8 Reverse Holo
-`nidoking-ex-firered-leafgreen-reverse-holo-8` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`nidoking-ex-firered-leafgreen-reverse-holo-8` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-10-25 at $4,000
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoran #70 Reverse Holo
-`nidoran-ex-firered-leafgreen-reverse-holo-70` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`nidoran-ex-firered-leafgreen-reverse-holo-70` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-08-02 at $660
 - **PSA 9**: 1 sale, newest 2026-12-04 at $103
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoran #71 Reverse Holo
-`nidoran-ex-firered-leafgreen-reverse-holo-71` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`nidoran-ex-firered-leafgreen-reverse-holo-71` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-06-07 at $667
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidorino #41 Reverse Holo
-`nidorino-ex-firered-leafgreen-reverse-holo-41` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`nidorino-ex-firered-leafgreen-reverse-holo-41` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-05-24 at $1,026
 
 ## 2004 Pokémon EX FireRed & LeafGreen Persian #44 Reverse Holo
-`persian-ex-firered-leafgreen-reverse-holo-44` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`persian-ex-firered-leafgreen-reverse-holo-44` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-07-19 at $449
 
 ## 2004 Pokémon EX FireRed & LeafGreen Pidgeot #10 Holo
-`pidgeot-ex-firered-leafgreen-holo-10` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`pidgeot-ex-firered-leafgreen-holo-10` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-06-09 at $170
 - **PSA 8**: 2 sales, newest 2026-11-08 at $110
 
 ## 2004 Pokémon EX FireRed & LeafGreen Pidgeot #10 Reverse Holo
-`pidgeot-ex-firered-leafgreen-reverse-holo-10` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`pidgeot-ex-firered-leafgreen-reverse-holo-10` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-09-26 at $5,000
 
 ## 2004 Pokémon EX FireRed & LeafGreen Pikachu #74 Reverse Holo
-`pikachu-ex-firered-leafgreen-reverse-holo-74` · checked 2026-12-05 · Fanatics, eBay, Alt, Goldin, Heritage
+`pikachu-ex-firered-leafgreen-reverse-holo-74` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-10-26 at $1,950
 
 ## 2004 Pokémon EX FireRed & LeafGreen Poliwrath #11 Holo
-`poliwrath-ex-firered-leafgreen-holo-11` · checked 2026-12-05 · Alt, eBay, Goldin, Heritage, Fanatics
+`poliwrath-ex-firered-leafgreen-holo-11` · checked 2026-12-08 · Alt, eBay, Goldin, Heritage, Fanatics
 
 - **PSA 9**: 1 sale, newest 2026-12-04 at $153
 
 ## 2004 Pokémon EX FireRed & LeafGreen Raichu #12 Holo
-`raichu-ex-firered-leafgreen-holo-12` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`raichu-ex-firered-leafgreen-holo-12` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-03-10 at $1,500
 
 ## 2004 Pokémon EX FireRed & LeafGreen Raichu #12 Reverse Holo
-`raichu-ex-firered-leafgreen-reverse-holo-12` · checked 2026-12-05 · Fanatics, eBay, Alt, Goldin, Heritage
+`raichu-ex-firered-leafgreen-reverse-holo-12` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $4,999
 
 ## 2004 Pokémon EX FireRed & LeafGreen Snorlax #15 Holo
-`snorlax-ex-firered-leafgreen-holo-15` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`snorlax-ex-firered-leafgreen-holo-15` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-04-09 at $400
 - **PSA 8**: 2 sales, newest 2026-02-12 at $85
 
 ## 2004 Pokémon EX FireRed & LeafGreen Snorlax #15 Reverse Holo
-`snorlax-ex-firered-leafgreen-reverse-holo-15` · checked 2026-12-05 · eBay, Heritage, Alt, Goldin, Fanatics
+`snorlax-ex-firered-leafgreen-reverse-holo-15` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-01-14 at $1,062
 - **PSA 9**: 1 sale, newest 2025-09-13 at $199
@@ -14411,50 +14411,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-25 at $262
 
 ## 2004 Pokémon EX FireRed & LeafGreen Spearow #81 Reverse Holo
-`spearow-ex-firered-leafgreen-reverse-holo-81` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`spearow-ex-firered-leafgreen-reverse-holo-81` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-11-19 at $3,500
 
 ## 2004 Pokémon EX FireRed & LeafGreen Squirtle #82 Reverse Holo
-`squirtle-ex-firered-leafgreen-reverse-holo-82` · checked 2026-12-05 · Fanatics, eBay, Alt, Goldin, Heritage
+`squirtle-ex-firered-leafgreen-reverse-holo-82` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
 
 - **PSA 9**: 1 sale, newest 2026-10-26 at $2,520
 
 ## 2004 Pokémon EX FireRed & LeafGreen Squirtle #83 Reverse Holo
-`squirtle-ex-firered-leafgreen-reverse-holo-83` · checked 2026-12-05 · eBay, Fanatics, Alt, Goldin, Heritage
+`squirtle-ex-firered-leafgreen-reverse-holo-83` · checked 2026-12-08 · eBay, Fanatics, Alt, Goldin, Heritage
 
 - **PSA 10**: 1 sale, newest 2025-11-29 at $1,500
 - **PSA 8**: 2 sales, newest 2026-10-26 at $1,440
 
 ## 2004 Pokémon EX FireRed & LeafGreen Tauros #16 Holo
-`tauros-ex-firered-leafgreen-holo-16` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`tauros-ex-firered-leafgreen-holo-16` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-09-18 at $1,025
 
 ## 2004 Pokémon EX FireRed & LeafGreen Tauros #16 Reverse Holo
-`tauros-ex-firered-leafgreen-reverse-holo-16` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`tauros-ex-firered-leafgreen-reverse-holo-16` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2025-09-03 at $206
 
 ## 2004 Pokémon EX FireRed & LeafGreen Venusaur ex #112 Holo
-`venusaur-ex-ex-firered-leafgreen-holo-112` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`venusaur-ex-ex-firered-leafgreen-holo-112` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 4 sales, newest 2026-09-19 at $9,750
 - **PSA 9**: 2 sales, newest 2025-06-24 at $575
 - **PSA 8**: 3 sales, newest 2026-03-10 at $500
 
 ## 2004 Pokémon EX FireRed & LeafGreen Wartortle #50 Reverse Holo
-`wartortle-ex-firered-leafgreen-reverse-holo-50` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`wartortle-ex-firered-leafgreen-reverse-holo-50` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-05-15 at $1,000
 
 ## 2004 Pokémon EX FireRed & LeafGreen Weepinbell #51 Reverse Holo
-`weepinbell-ex-firered-leafgreen-reverse-holo-51` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`weepinbell-ex-firered-leafgreen-reverse-holo-51` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2025-07-26 at $255
 
 ## 2004 Pokémon EX FireRed & LeafGreen Zapdos ex #116 Holo
-`zapdos-ex-ex-firered-leafgreen-holo-116` · checked 2026-12-05 · eBay, Alt, Goldin, Heritage, Fanatics
+`zapdos-ex-ex-firered-leafgreen-holo-116` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
 
 - **PSA 10**: 2 sales, newest 2025-12-23 at $1,600
 - **PSA 9**: 1 sale, newest 2024-12-09 at $189

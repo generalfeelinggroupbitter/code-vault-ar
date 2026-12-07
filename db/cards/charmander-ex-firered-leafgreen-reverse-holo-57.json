@@ -39,7 +39,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -49,6 +49,48 @@
   [
    "Desirability",
    "Illustrated by Kouki Saitou. Its attack, Singe, burns the Defending Pokémon. Not to be confused with the secret rare Charmander at 113, which has a different artist (Ken Sugimori)."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   31
+  ],
+  [
+   "PSA 9",
+   130
+  ],
+  [
+   "PSA 8",
+   136
+  ],
+  [
+   "PSA 7",
+   69
+  ],
+  [
+   "PSA 6",
+   48
+  ],
+  [
+   "PSA 5",
+   10
+  ],
+  [
+   "PSA 4",
+   3
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   2
   ]
  ]
 }

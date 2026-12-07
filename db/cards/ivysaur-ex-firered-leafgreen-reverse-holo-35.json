@@ -39,7 +39,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -49,6 +49,44 @@
   [
    "Desirability",
    "Illustrated by Atsuko Nishida for this set. The same Ivysaur in POP Series 2 was drawn by Ken Sugimori instead."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   42
+  ],
+  [
+   "PSA 9",
+   137
+  ],
+  [
+   "PSA 8",
+   72
+  ],
+  [
+   "PSA 7",
+   19
+  ],
+  [
+   "PSA 6",
+   12
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 1",
+   3
   ]
  ]
 }

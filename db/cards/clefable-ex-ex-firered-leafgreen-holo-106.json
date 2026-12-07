@@ -57,7 +57,7 @@
   "Goldin",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -67,6 +67,48 @@
   [
    "Desirability",
    "Illustrated by Mitsuhiro Arita. Metronome copies any of the Defending Pokémon's attacks ignoring the Energy cost. Moon Impact first appeared on Erika's Clefable in Gym Heroes, a nice callback."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   72
+  ],
+  [
+   "PSA 9",
+   225
+  ],
+  [
+   "PSA 8",
+   240
+  ],
+  [
+   "PSA 7",
+   164
+  ],
+  [
+   "PSA 6",
+   108
+  ],
+  [
+   "PSA 5",
+   64
+  ],
+  [
+   "PSA 4",
+   19
+  ],
+  [
+   "PSA 3",
+   10
+  ],
+  [
+   "PSA 2",
+   6
+  ],
+  [
+   "PSA 1",
+   16
   ]
  ]
 }

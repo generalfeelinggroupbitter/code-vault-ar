@@ -39,7 +39,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -49,6 +49,44 @@
   [
    "Desirability",
    "Illustrated by Atsuko Nishida. Its Sleep Poison attack flips a coin for Asleep and Poisoned, a lot of status for one Energy."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   14
+  ],
+  [
+   "PSA 9",
+   152
+  ],
+  [
+   "PSA 8",
+   128
+  ],
+  [
+   "PSA 7",
+   64
+  ],
+  [
+   "PSA 6",
+   49
+  ],
+  [
+   "PSA 5",
+   15
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 1",
+   3
   ]
  ]
 }

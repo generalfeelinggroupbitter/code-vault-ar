@@ -45,7 +45,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "note": "PSA 10 $1,400 on 2026-08-05 is more than 2x the next-lower sale, lot page not checked.",
  "story": [
@@ -60,6 +60,40 @@
   [
    "Collector note",
    "The French print misspells Diglett's French name Taupiqueur as 'Taupikeur'."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   34
+  ],
+  [
+   "PSA 9",
+   54
+  ],
+  [
+   "PSA 8",
+   23
+  ],
+  [
+   "PSA 7",
+   8
+  ],
+  [
+   "PSA 6",
+   8
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
   ]
  ]
 }

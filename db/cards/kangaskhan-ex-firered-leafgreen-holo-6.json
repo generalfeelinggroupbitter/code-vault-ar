@@ -45,7 +45,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -55,6 +55,48 @@
   [
    "Desirability",
    "Illustrated by Naoyo Kimura. Its Fetch attack, Japanese name 'Child's Errand', draws a card, while One-Two Punch adds a coin-flip bonus."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   33
+  ],
+  [
+   "PSA 9",
+   125
+  ],
+  [
+   "PSA 8",
+   79
+  ],
+  [
+   "PSA 7",
+   20
+  ],
+  [
+   "PSA 6",
+   14
+  ],
+  [
+   "PSA 5",
+   7
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   2
   ]
  ]
 }

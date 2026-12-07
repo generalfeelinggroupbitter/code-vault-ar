@@ -39,7 +39,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -49,6 +49,32 @@
   [
    "Desirability",
    "Illustrated by Masakazu Fukuda. Collect draws a card for one Colorless, and Cat Kick hits for 20."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   25
+  ],
+  [
+   "PSA 9",
+   54
+  ],
+  [
+   "PSA 8",
+   43
+  ],
+  [
+   "PSA 7",
+   24
+  ],
+  [
+   "PSA 6",
+   8
+  ],
+  [
+   "PSA 5",
+   2
   ]
  ]
 }

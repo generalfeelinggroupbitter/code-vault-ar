@@ -69,7 +69,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "note": "PSA 10 $15,000 on 2026-06-17 is more than 2x the next-lower sale, lot page not checked.",
  "story": [
@@ -80,6 +80,48 @@
   [
    "Desirability",
    "Illustrated by Hikaru Koike. Its Poké-Power Energy Rain is a reworked Rain Dance from the Base Set Blastoise, the power behind the famous Raindance deck. Unlike its starter siblings, it has just one attack."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   165
+  ],
+  [
+   "PSA 9",
+   459
+  ],
+  [
+   "PSA 8",
+   488
+  ],
+  [
+   "PSA 7",
+   341
+  ],
+  [
+   "PSA 6",
+   301
+  ],
+  [
+   "PSA 5",
+   203
+  ],
+  [
+   "PSA 4",
+   98
+  ],
+  [
+   "PSA 3",
+   59
+  ],
+  [
+   "PSA 2",
+   37
+  ],
+  [
+   "PSA 1",
+   129
   ]
  ]
 }

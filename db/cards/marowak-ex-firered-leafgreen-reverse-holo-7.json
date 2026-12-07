@@ -39,7 +39,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -49,6 +49,40 @@
   [
    "Collector note",
    "The English set released August 30, 2004 with four secret rares above the 112 total."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   48
+  ],
+  [
+   "PSA 9",
+   95
+  ],
+  [
+   "PSA 8",
+   58
+  ],
+  [
+   "PSA 7",
+   31
+  ],
+  [
+   "PSA 6",
+   19
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 2",
+   1
   ]
  ]
 }

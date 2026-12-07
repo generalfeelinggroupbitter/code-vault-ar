@@ -243,7 +243,7 @@
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "noSales": [],
  "note": "PSA 10 $45,655 on 2026-08-22 is more than 2x the next sale ($22,000, 2026-03-23), eBay research row, lot page not checked.",
  "story": [
@@ -258,6 +258,48 @@
   [
    "Collector note",
    "Its Poké-Body, Energy Flame, makes all Energy attached count as Fire, matching the Stormfront reprint wording of Energy Burn."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   237
+  ],
+  [
+   "PSA 9",
+   702
+  ],
+  [
+   "PSA 8",
+   640
+  ],
+  [
+   "PSA 7",
+   557
+  ],
+  [
+   "PSA 6",
+   459
+  ],
+  [
+   "PSA 5",
+   422
+  ],
+  [
+   "PSA 4",
+   260
+  ],
+  [
+   "PSA 3",
+   182
+  ],
+  [
+   "PSA 2",
+   152
+  ],
+  [
+   "PSA 1",
+   382
   ]
  ]
 }

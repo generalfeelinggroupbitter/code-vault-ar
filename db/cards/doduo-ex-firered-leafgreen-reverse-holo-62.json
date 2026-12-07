@@ -39,7 +39,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
  "story": [
   [
@@ -49,6 +49,32 @@
   [
    "Desirability",
    "Illustrated by Kagemaru Himeno. A 40 HP Colorless bird with Run Around to swap itself out and Random Peck, flipping two coins. Resists Fighting by 30."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   21
+  ],
+  [
+   "PSA 9",
+   39
+  ],
+  [
+   "PSA 8",
+   27
+  ],
+  [
+   "PSA 7",
+   9
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   2
   ]
  ]
 }

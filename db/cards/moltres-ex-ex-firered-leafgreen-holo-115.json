@@ -75,7 +75,49 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "noSales": [],
- "note": "PSA 10 $7,777 on 2026-09-05 is more than 2x the next-lower sale, lot page not checked."
+ "note": "PSA 10 $7,777 on 2026-09-05 is more than 2x the next-lower sale, lot page not checked.",
+ "pop": [
+  [
+   "PSA 10",
+   201
+  ],
+  [
+   "PSA 9",
+   393
+  ],
+  [
+   "PSA 8",
+   334
+  ],
+  [
+   "PSA 7",
+   179
+  ],
+  [
+   "PSA 6",
+   134
+  ],
+  [
+   "PSA 5",
+   87
+  ],
+  [
+   "PSA 4",
+   49
+  ],
+  [
+   "PSA 3",
+   19
+  ],
+  [
+   "PSA 2",
+   11
+  ],
+  [
+   "PSA 1",
+   29
+  ]
+ ]
 }
