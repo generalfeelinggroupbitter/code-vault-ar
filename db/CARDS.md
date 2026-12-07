@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 47561 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 47566 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1582,14 +1582,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-04 at $223
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magmar #126
-`magmar-japanese-base-set-no-rarity-126` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`magmar-japanese-base-set-no-rarity-126` · checked 2026-12-07 · Alt, Goldin, eBay (3-year), Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-09-08 at $14,500
-- **PSA 9**: 10 sales, newest 2026-10-03 at $620
-- **PSA 8**: 5 sales, newest 2026-10-24 at $260
+- **PSA 9**: 12 sales, newest 2026-10-03 at $620
+- **PSA 8**: 7 sales, newest 2026-12-03 at $243
 - **PSA 7**: 1 sale, newest 2026-09-13 at $123
 - **PSA 4**: 1 sale, newest 2026-06-28 at $32
 - **PSA 1**: 1 sale, newest 2026-11-14 at $159
+- **CGC 9**: 1 sale, newest 2025-12-19 at $71
 - **CGC 8.5**: 2 sales, newest 2026-09-29 at $185
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magnemite #081

@@ -1213,3 +1213,13 @@ blastoise-japanese-base-set-9-holo | CGC 9 | ALT-READ | 2026-12-07
 blastoise-japanese-base-set-9-holo | CGC 8.5 | ALT-READ | 2026-12-07
 blastoise-japanese-base-set-9-holo | CGC 8 | ALT-READ | 2026-12-07
 blastoise-japanese-base-set-9-holo | ALT-DONE | 2026-12-07
+magmar-japanese-base-set-no-rarity-126 | PSA 9 | ALT-READ | 2026-12-07
+magmar-japanese-base-set-no-rarity-126 | PSA 8 | ALT-READ | 2026-12-07
+magmar-japanese-base-set-no-rarity-126 | CGC 9 | ALT-READ | 2026-12-07
+magmar-japanese-base-set-no-rarity-126 | CGC 8.5 | ALT-READ | 2026-12-07
+magmar-japanese-base-set-no-rarity-126 | PSA 10 | ALT-READ | 2026-12-07 (no sales in 12 months)
+magmar-japanese-base-set-no-rarity-126 | PSA 8.5 | ALT-READ | 2026-12-07 (no sales in 12 months)
+magmar-japanese-base-set-no-rarity-126 | BGS 8.5 | ALT-READ | 2026-12-07 (no sales in 12 months)
+magmar-japanese-base-set-no-rarity-126 | CGC 10 | ALT-READ | 2026-12-07 (no sales in 12 months)
+magmar-japanese-base-set-no-rarity-126 | CGC 8 | ALT-READ | 2026-12-07 (no sales in 12 months)
+magmar-japanese-base-set-no-rarity-126 | ALT-DONE | 2026-12-07
