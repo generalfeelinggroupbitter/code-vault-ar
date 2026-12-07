@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2997 cards, 51067 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2997 cards, 51097 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19915,9 +19915,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-10-31 at $85
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Celebi Holo
-`celebi-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`celebi-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 6 sales, newest 2026-12-01 at $660
+- **PSA 10**: 22 sales, newest 2026-12-01 at $660
+- **PSA 9**: 11 sales, newest 2026-11-29 at $119
+- **PSA 8**: 3 sales, newest 2026-09-22 at $90
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Electivire Lv.X 1st Edition Holo
 `electivire-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
