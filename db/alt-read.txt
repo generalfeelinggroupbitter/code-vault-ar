@@ -1951,3 +1951,7 @@ celebi-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA 8 (3 in window) | A
 celebi-japanese-diamond-pearl-secret-of-the-lakes-holo | BGS 8.5 (0 on Alt) | ALT-READ | 2026-12-08
 celebi-japanese-diamond-pearl-secret-of-the-lakes-holo | BGS 8 (0 on Alt) | ALT-READ | 2026-12-08
 celebi-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt; no CGC chips)
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-191 | PSA 10 (7 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-191 | PSA 9 (4 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-191 | PSA 8 (0 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-191 | ALT-DONE | 2026-12-08 (new card; all PSA chips on Alt; no BGS/CGC chips)
