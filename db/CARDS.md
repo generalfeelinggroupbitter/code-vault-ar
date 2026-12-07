@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2950 cards, 44717 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2951 cards, 44726 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20094,6 +20094,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-07 at $3,000
 - **PSA 9**: 1 sale, newest 2026-11-12 at $106
+
+## 2008 Pokémon Diamond & Pearl Japanese Moonlit Pursuit Dawn Dash Special Pack #105DPP Palkia Lv.X Holo
+`palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-05 at $1,325
+- **PSA 9**: 1 sale, newest 2026-11-08 at $435
+- **CGC 10**: 2 sales, newest 2026-11-15 at $264
+- **CGC 9**: 1 sale, newest 2026-11-01 at $280
+- **CGC 8**: 1 sale, newest 2026-11-01 at $305
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Reverse Holo
 `dragonite-legends-awakened-reverse-holo-2` · checked 2026-12-07 · -
