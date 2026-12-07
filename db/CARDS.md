@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34336 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34340 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6445,7 +6445,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Japanese Secret Super Battle Promo No. 3 Trainer
 `no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-03 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics
 
+- PSA 10: *none found*
 - **PSA 9**: 2 sales, newest 2026-03-09 at $201,300
+- PSA 8: *none found*
 - **CGC 8**: 1 sale, newest 2025-12-19 at $23,400
 - **BGS 9**: 1 sale, newest 2025-02-21 at $45,600
 
@@ -20048,12 +20050,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2012 Pokémon Japanese Black & White Promo Rayquaza EX #145 Holo (Super Rare Card Set Get!)
 `rayquaza-ex-bw-promo-145-jp` · checked 2026-12-03 · Alt, Card Ladder, Fanatics, Heritage, PokeInvest, eBay (3-year)
 
-- **PSA 10**: 10 sales, newest 2026-10-29 at $159,049
-- **PSA 9**: 7 sales, newest 2026-09-26 at $39,999
+- **PSA 10**: 11 sales, newest 2026-10-29 at $159,049
+- **PSA 9**: 8 sales, newest 2026-09-26 at $39,999
+- PSA 8: *none found*
 - **PSA 7**: 4 sales, newest 2026-08-30 at $11,400
 - **PSA 6**: 1 sale, newest 2024-07 at $900
-- **PSA 4**: 5 sales, newest 2026-11-06 at $12,250
+- **PSA 5**: 1 sale, newest 2025-12-01 at $2,190
+- **PSA 4**: 6 sales, newest 2026-11-06 at $12,250
+- PSA 3: *none found*
 - **PSA 2**: 1 sale, newest 2026-02-28 at $3,000
+- PSA 1: *none found*
 - **CGC 9**: 1 sale, newest 2024-07 at $2,650
 - **BGS 5**: 1 sale, newest 2026-11-22 at $6,300
 - **CGC 2.5**: 2 sales, newest 2025-02-03 at $720

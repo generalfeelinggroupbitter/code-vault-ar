@@ -103,6 +103,12 @@
    "v": "Card Ladder"
   },
   {
+   "d": "2025-12-01",
+   "g": "PSA 5",
+   "usd": 2190,
+   "v": "Fanatics Collect (auction, with buyer's premium)"
+  },
+  {
    "d": "2025-05-11",
    "g": "PSA 9",
    "usd": 3261,
@@ -115,10 +121,22 @@
    "v": "eBay (auction, 28 bids)"
   },
   {
+   "d": "2025-03-01",
+   "g": "PSA 4",
+   "usd": 2150,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-02-03",
    "g": "CGC 2.5",
    "usd": 720.0,
    "v": "Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-12-09",
+   "g": "PSA 9",
+   "usd": 3720,
+   "v": "Fanatics Collect (auction, with buyer's premium)"
   },
   {
    "d": "2024-11-29",
@@ -209,6 +227,12 @@
    "g": "PSA 10",
    "usd": 7800,
    "v": "Fanatics Collect"
+  },
+  {
+   "d": "2020-09-29",
+   "g": "PSA 10",
+   "usd": 2426.6,
+   "v": "Fanatics Collect (auction, with buyer's premium)"
   }
  ],
  "sources": [
@@ -282,5 +306,11 @@
   "Goldin",
   "eBay",
   "Heritage"
- ]
+ ],
+ "noSales": [
+  "PSA 8",
+  "PSA 3",
+  "PSA 1"
+ ],
+ "note": " Full check 7 Dec 2026: Alt card page (PSA pop 10:77, 9:29, 8.5:2, 8:24) shows no PSA 8 transactions; eBay sold 3 yr (3 queries), Fanatics, Heritage, Goldin searched: no PSA 8, 3 or 1 sale found."
 }
