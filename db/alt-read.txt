@@ -107,3 +107,18 @@ blastoise-japanese-base-set-no-rarity-9-holo | PSA 1 | ALT-READ | 2026-12-07
 blastoise-japanese-base-set-no-rarity-9-holo | BGS 9 | ALT-READ | 2026-12-07
 blastoise-japanese-base-set-no-rarity-9-holo | BGS 8 | ALT-READ | 2026-12-07
 blastoise-japanese-base-set-no-rarity-9-holo | ALT-DONE | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | PSA 10 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | PSA 9 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | PSA 8.5 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | PSA 8 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | PSA 6 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | BGS 10 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | BGS 9.5 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | BGS 9 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | BGS 8.5 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | CGC 10 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | CGC 9.5 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | CGC 9 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | CGC 8.5 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | CGC 8 | ALT-READ | 2026-12-07
+pikachu-japanese-base-set-no-rarity-25 | ALT-DONE | 2026-12-07

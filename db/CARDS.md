@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42080 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42138 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1756,18 +1756,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-08 at $67
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pikachu #025
-`pikachu-japanese-base-set-no-rarity-25` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`pikachu-japanese-base-set-no-rarity-25` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-11-02 at $132,000
-- **PSA 9**: 9 sales, newest 2026-11-19 at $6,300
-- **PSA 8**: 14 sales, newest 2026-11-21 at $1,880
+- **PSA 9**: 28 sales, newest 2026-11-19 at $6,300
+- **PSA 8**: 36 sales, newest 2026-12-05 at $1,926
 - **PSA 7**: 10 sales, newest 2026-11-29 at $1,075
-- **PSA 6**: 12 sales, newest 2026-11-14 at $610
+- **PSA 6**: 28 sales, newest 2026-12-05 at $584
 - **PSA 5**: 4 sales, newest 2026-11-03 at $597
 - **PSA 4**: 6 sales, newest 2026-11-15 at $400
 - **PSA 3**: 4 sales, newest 2026-10-24 at $364
 - **PSA 2**: 2 sales, newest 2026-11-18 at $330
 - **PSA 1**: 16 sales, newest 2026-11-15 at $233
+- **CGC 8.5**: 1 sale, newest 2026-08-09 at $870
 - **CGC 8**: 1 sale, newest 2026-10-30 at $1,400
 - **CGC 7**: 1 sale, newest 2026-10-25 at $1,155
 - **Raw**: 4 sales, newest 2026-11-27 at $266
