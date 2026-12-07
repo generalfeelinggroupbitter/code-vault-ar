@@ -2172,3 +2172,8 @@ honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 10 (9 in window
 honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ALT-DONE | 2026-12-08 (PSA and BGS chips on Alt; no CGC tab)
 leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo | PSA 10 (29 in window) / 9 (14) / 8 (4); BGS BL/10/9.5/9/8 (0 in window) / 8.5 (2) | ALT-READ | 2026-12-08
 leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12-08 (PSA and BGS chips on Alt; no CGC tab on this listing)
+lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515 | PSA 10 (3 in window) / 9 (0) / 8 (0) | ALT-READ | 2026-12-08
+lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515 | ALT-DONE | 2026-12-08 (all PSA chips on Alt; no BGS/CGC tab on this listing)
+machamp-japanese-diamond-pearl-space-time-creation-1st-edition-holo-74 | Alt shows one listing only (CGC 9.5, no 1st Edition in title), no PSA; no 1st Edition listing | ALT-SKIP | 2026-12-08
+mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278 | PSA 10 (6) / 9 (7) / 8 (0); CGC BL (3) / 10 (2) / 9.5, 9, 8.5, 8 (0) in window | ALT-READ | 2026-12-08
+mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278 | ALT-DONE | 2026-12-08 (PSA chips on Alt, CGC chips on the CGC listing; no BGS tab)

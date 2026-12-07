@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 51946 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 51965 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20045,9 +20045,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-01-10 at $51
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lumineon #515 1st Edition Holo
-`lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515` · checked 2026-12-07 · -
+`lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $300
+- **PSA 10**: 3 sales, newest 2026-10-26 at $300
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Meganium Holo
 `meganium-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
@@ -20961,9 +20961,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-15 at $1,125
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Mamoswine #278 1st Edition Holo
-`mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278` · checked 2026-12-07 · -
+`mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $190
+- **PSA 10**: 6 sales, newest 2026-10-29 at $190
+- **PSA 9**: 7 sales, newest 2026-11-19 at $130
+- **CGC 10**: 2 sales, newest 2026-11-03 at $59
+- **CGC Pristine 10**: 3 sales, newest 2026-05-04 at $66
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Metagross #434 Holo
 `metagross-japanese-diamond-pearl-temple-of-anger-holo-434` · checked 2026-12-08 · -
