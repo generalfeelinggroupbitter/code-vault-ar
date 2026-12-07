@@ -2162,3 +2162,7 @@ azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 10 (1: Feb 8
 azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ALT-DONE | 2026-12-08 (CGC chips on Alt; listing shows no PSA/BGS tabs)
 bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 10 (4) / BL (2 in window) / 9 (1) / 8.5 (1) / 9.5, 8, 6.5 (none) in window | ALT-READ | 2026-12-08
 bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (all CGC chips on Alt; listing shows CGC tab only)
+blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128 | Alt search shows only the unlimited #128 (already done) and CGC/PSA non-1st listings; no 1st Edition listing | ALT-SKIP | 2026-12-08
+deoxys-japanese-diamond-pearl-temple-of-anger-holo-444 | Alt page-1 search shows only 1st Edition #444 (done under the 1st-edition file); no unlimited listing seen | ALT-SKIP | 2026-12-08
+heatran-japanese-diamond-pearl-heatran-half-deck-holo | PSA 10 (11 in window) / PSA 9 (0) / PSA 8 (0) | ALT-READ | 2026-12-08
+heatran-japanese-diamond-pearl-heatran-half-deck-holo | ALT-DONE | 2026-12-08 (all PSA chips on Alt; no BGS/CGC chips)
