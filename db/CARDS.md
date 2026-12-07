@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3003 cards, 53197 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3004 cards, 53223 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20622,6 +20622,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `froslass-legends-awakened-holo-3` · checked 2026-12-07 · -
 
 - **PSA 8**: 1 sale, newest 2026-12-03 at $78
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Gliscor Lv.X #141 Holo
+`gliscor-lv-x-legends-awakened-141-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-18 at $36,000
+- **PSA 9**: 7 sales, newest 2026-11-08 at $3,720
+- **PSA 8**: 13 sales, newest 2026-11-08 at $560
+- **CGC 9**: 1 sale, newest 2026-03-16 at $225
+- **CGC 8.5**: 2 sales, newest 2026-02-09 at $175
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Mewtwo Lv.X #144 Holo
 `mewtwo-lv-x-legends-awakened-144-holo` · checked 2026-12-08 · -
