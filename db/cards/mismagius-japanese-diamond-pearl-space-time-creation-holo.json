@@ -18,11 +18,17 @@
    "g": "PSA 10",
    "usd": 400.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 455,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-08"
 }
