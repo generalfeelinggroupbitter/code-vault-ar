@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 51777 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 51821 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20076,9 +20076,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-30 at $84
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Tyranitar Holo
-`tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $1,603
+- **PSA 10**: 22 sales, newest 2026-11-08 at $1,603
+- **PSA 9**: 20 sales, newest 2026-11-24 at $168
+- **PSA 8**: 3 sales, newest 2026-09-27 at $85
+- **BGS 9.5**: 1 sale, newest 2025-12-11 at $53
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Uxie #519 1st Edition Holo
 `uxie-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-519` · checked 2026-12-07 · -

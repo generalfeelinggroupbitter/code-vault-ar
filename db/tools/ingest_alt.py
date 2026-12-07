@@ -10,6 +10,7 @@ V = {'A': 'Alt', 'E': 'eBay', 'P': 'PWCC/Fanatics Collect', 'G': 'Goldin', 'H': 
 add = 0
 for r in filter(None, data.split(',')):
     d, u, vt = r.split(':'); day = dt.datetime.strptime(d, '%y%m%d').date(); u = int(u)
+    if day < dt.date.today() - dt.timedelta(days=365): continue   # THE ONE RULE: never save a sale older than 1 year
     if any(g == grade and abs(x - u) < 1 and abs((dd - day).days) <= 3 for g, dd, x in have): continue
     c['sales'].append({'d': day.isoformat(), 'g': grade, 'usd': u, 'v': f'Alt-reported {V[vt[0]]} ({T[vt[1]]})'}); have.append((grade, day, u)); add += 1
 c['asOf'] = dt.date.today().isoformat()   # the app caches a card by ?a=<asOf>, so this must change

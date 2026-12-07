@@ -2152,3 +2152,5 @@ porygon-z-japanese-diamond-pearl-moonlit-pursuit-holo-167 | only Alt-native list
 rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518 | only Alt-native listing found (/research, no transactions) | ALT-SKIP | 2026-12-08
 raichu-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA 10 (11) / 9 (4) / 8 (2); BGS 10 / 8; CGC 10 / 9 read; other BGS/CGC chips empty | ALT-READ | 2026-12-08
 raichu-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (PSA, BGS and CGC chips all read on Alt)
+tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA 10 (22) / 9 (20) / 8 (3); BGS 9.5 (1); BGS 8 none | ALT-READ | 2026-12-08
+tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (PSA and BGS chips read on Alt; no CGC chips)
