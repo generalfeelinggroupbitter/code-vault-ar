@@ -1794,3 +1794,29 @@ gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 9 | ALT-R
 gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 8.5 | ALT-READ | 2026-12-08
 gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08
 gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12-08 (new card; all PSA/BGS/CGC chips on Alt)
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 10 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 9 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 8 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 8.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | BGS 10 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | BGS 9.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | BGS 9 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 10 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | BGS 8.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 9.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 9 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 8.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 8 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | PSA 10 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | PSA 9 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | PSA 8 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS 9 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 10 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS 9.5 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS 8.5 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 9 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 8.5 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
