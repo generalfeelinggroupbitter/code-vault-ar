@@ -1,0 +1,717 @@
+# Grades whose sales on file look too few for the population (pop 100+ with 3 or fewer sales; BGS/CGC pop 20+ with none). Re-read each on Alt with the full Market transactions list. Highest card value first.
+# top sale | card | grade:sales-on-file
+1232200 | charizard-japanese-base-set-no-rarity-6-holo | PSA 8:3
+610000 | mudkip-team-rocket-returns-gold-star-107 | PSA 9:2, PSA 8:2
+481900 | pikachu-legendary-collection-reverse-holo-86 | BGS 9:0
+427000 | venusaur-wizards-black-star-promo-13-holo | PSA 9:2
+200080 | mewtwo-legendary-collection-reverse-holo-29 | PSA 9:1, PSA 8:1, BGS 9.5:0, BGS 9:0, CGC 10:0, CGC 9:0
+200000 | psyduck-legendary-collection-reverse-holo-88 | PSA 9:1, PSA 8:2, BGS 9:0, CGC 10:0, CGC 9:0
+195200 | charizard-skyridge-crystal-holo-146 | CGC 10:0
+175297 | mew-expedition-holo-19 | CGC 10:0, CGC 9:0
+174000 | treecko-team-rocket-returns-gold-star-109 | PSA 8:2, PSA 7:2
+156000 | snorlax-jungle-1st-edition-holo-11 | CGC 10:0, CGC 9:0
+137500 | dark-vaporeon-legendary-collection-reverse-holo-9 | CGC 10:0
+114000 | groudon-ex-delta-species-gold-star-111 | PSA 8:2, PSA 7:3
+102000 | mewtwo-base-set-1st-edition-holo-10 | PSA 8:1
+100500 | shining-tyranitar-japanese-neo-destiny-holo-248 | PSA 7:2
+99000 | lugia-ex-ex-unseen-forces-holo-105 | PSA 7:1
+97601 | umbreon-skyridge-holo-h30 | CGC 9:0
+97600 | gengar-expedition-holo-13 | CGC 10:0, CGC 9:0
+96000 | vaporeon-jungle-1st-edition-holo-12 | CGC 10:0, CGC 9:0
+96000 | suicune-neo-revelation-1st-edition-holo-14 | CGC 10:0, CGC 9:0
+96000 | shining-charizard-neo-destiny-1st-edition-holo-107 | CGC 10:0
+96000 | metagross-ex-delta-species-gold-star-113 | PSA 8:1, PSA 7:2
+78000 | kyogre-ex-delta-species-gold-star-112 | PSA 8:1, PSA 7:2
+72000 | sabrina-s-gengar-gym-heroes-1st-edition-holo-14 | CGC 10:0, CGC 9:0
+65000 | regice-ex-legend-maker-gold-star-holo-90 | PSA 9:3
+63440 | gengar-skyridge-reverse-holo-10 | CGC 9:0
+57600 | gengar-fossil-1st-edition-holo-5 | CGC 10:0, CGC 9:0
+56122 | pichu-neo-genesis-1st-edition-holo-12 | CGC 10:0, CGC 9:0
+55244 | dragonite-expedition-holo-9 | CGC 10:0, CGC 9:0
+55200 | tyranitar-ex-ex-unseen-forces-holo-111 | PSA 8:2
+54900 | dark-raichu-legendary-collection-reverse-holo-7 | CGC 9:0
+49410 | squirtle-legendary-collection-reverse-holo-95 | PSA 8:1, BGS 9:0, CGC 9:0
+48000 | shining-kabutops-japanese-neo-destiny-holo-141 | PSA 8:1
+48000 | espeon-neo-discovery-1st-edition-holo-1 | CGC 10:0, CGC 9:0
+47587 | slowking-neo-genesis-1st-edition-holo-14 | CGC 9:0
+46970 | feraligatr-expedition-holo-12 | CGC 9:0
+45140 | scizor-neo-discovery-1st-edition-holo-10 | CGC 10:0
+45000 | alakazam-base-set-1st-edition-holo-1 | PSA 7:2
+43920 | dark-blastoise-legendary-collection-reverse-holo-4 | CGC 10:0, CGC 9:0
+38750 | dark-persian-legendary-collection-reverse-holo-6 | CGC 10:0, CGC 9:0
+38003 | feraligatr-neo-genesis-1st-edition-holo-5 | CGC 9:0
+37820 | mewtwo-expedition-holo-20 | CGC 10:0, CGC 9:0
+34500 | rayquaza-ex-holon-phantoms-holo-16 | PSA 8:1, PSA 7:3
+33550 | zapdos-base-set-1st-edition-holo-16 | PSA 8:2
+32500 | electrode-legendary-collection-reverse-holo-22 | CGC 10:0, CGC 9:0
+31900 | gengar-japanese-mysterious-mountains-holo-44 | PSA 9:2
+31733 | crystal-ho-oh-skyridge-holo-149 | CGC 9:0
+31200 | jolteon-jungle-1st-edition-holo-4 | CGC 10:0, CGC 9:0
+30600 | ho-oh-neo-revelation-1st-edition-holo-7 | CGC 10:0, CGC 9:0
+30000 | dark-gengar-neo-destiny-1st-edition-holo-6 | CGC 9:0
+30000 | charizard-skyridge-crystal-reverse-holo-146 | CGC 10:0
+29400 | blissey-ex-ex-unseen-forces-holo-101 | PSA 9:3
+28200 | mewtwo-ex-delta-species-reverse-holo-12 | PSA 9:2
+28200 | crystal-celebi-skyridge-holo-145 | CGC 10:0
+27755 | dark-espeon-neo-destiny-1st-edition-holo-4 | CGC 9:0
+25800 | rayquaza-ex-delta-species-reverse-holo-13 | PSA 8:3
+25620 | dugtrio-expedition-holo-10 | CGC 9:0
+25200 | flareon-ex-ex-delta-species-holo-108 | PSA 9:2, PSA 7:2
+24600 | flareon-jungle-1st-edition-holo-3 | CGC 10:0
+24600 | deoxys-ex-holon-phantoms-reverse-holo-6 | PSA 9:1, PSA 8:0
+24600 | dark-persian-wizards-black-star-promo-17-holo-60-hp | PSA 7:1
+24000 | rockets-snorlax-ex-ex-team-rocket-returns-holo-104 | PSA 10:1, PSA 9:2, PSA 8:0, PSA 7:0
+24000 | ho-oh-ex-ex-unseen-forces-holo-104 | PSA 8:1, PSA 7:1
+23704 | blastoise-base-set-shadowless-holo-2 | PSA 9:0, PSA 8:3, PSA 7:1, CGC 9:0
+23180 | gyarados-skyridge-holo-h10 | CGC 10:0
+22800 | umbreon-ex-ex-unseen-forces-holo-112 | PSA 9:2, PSA 7:1
+22800 | nidoking-base-set-1st-edition-holo-11 | PSA 9:0, PSA 8:0, PSA 7:1
+22116 | eevee-legendary-collection-reverse-holo-74 | PSA 9:2, PSA 8:0, BGS 9:0, CGC 9:0
+21960 | crystal-crobat-skyridge-holo-147 | CGC 10:0, CGC 9:0
+21600 | weezing-expedition-holo-32 | CGC 9:0
+21600 | kangaskhan-jungle-1st-edition-holo-5 | CGC 9:0
+20500 | espeon-ex-ex-unseen-forces-holo-102 | PSA 9:2, PSA 8:2, PSA 7:1
+20400 | lugia-ex-unseen-forces-reverse-holo-29 | PSA 9:2, PSA 8:1, PSA 7:0
+20400 | dark-charizard-team-rocket-1st-edition-holo-4 | CGC 9:0
+20100 | tyranitar-neo-discovery-1st-edition-holo-12 | CGC 9:0
+20000 | azumarill-neo-genesis-1st-edition-holo-2 | CGC 9:0
+19886 | magikarp-legendary-collection-reverse-holo-52 | PSA 9:0, PSA 8:3, BGS 9:0, CGC 9:0
+19800 | light-togetic-neo-destiny-1st-edition-holo-15 | CGC 9:0
+19800 | light-dragonite-neo-destiny-1st-edition-holo-14 | CGC 9:0
+19200 | shining-raichu-neo-destiny-1st-edition-holo-111 | CGC 9:0
+19200 | registeel-ex-legend-maker-gold-star-holo-92 | PSA 9:3, PSA 8:1
+19200 | ninetales-base-set-shadowless-holo-12 | PSA 9:3, PSA 7:2, CGC 9:0
+19200 | magneton-base-set-1st-edition-holo-9 | PSA 9:2, PSA 8:2, PSA 7:0
+18910 | blastoise-expedition-holo-4 | CGC 10:0, CGC 9:0
+18300 | blastoise-base-set-1st-edition-holo-2 | PSA 10:0, PSA 9:2, PSA 8:2, PSA 7:3
+18000 | wigglytuff-jungle-1st-edition-holo-16 | CGC 10:0, CGC 9:0
+18000 | charizard-base-set-unlimited-holo-4 | PSA 10:1, PSA 9:3, PSA 7:3, CGC 10:0, CGC 9:0
+17700 | banette-ex-ex-legend-maker-holo-85 | PSA 9:1, PSA 8:1
+17400 | ninetales-base-set-1st-edition-holo-12 | PSA 9:0, PSA 8:2, PSA 7:0
+17087 | vaporeon-skyridge-holo-h31 | CGC 10:0, CGC 9:0
+17080 | alakazam-skyridge-holo-h1 | CGC 9:0
+16999 | umbreon-japanese-split-earth-1st-edition-holo-72 | PSA 7:2
+16875 | venusaur-legendary-collection-reverse-holo-18 | CGC 9:0
+16800 | light-arcanine-neo-destiny-unlimited-holo-12 | PSA 9:2, PSA 8:2, PSA 7:0
+16800 | ditto-pikachu-ex-delta-species-reverse-holo-63 | PSA 9:1, PSA 8:0, PSA 7:1
+16200 | raikou-ex-unseen-forces-gold-star-holo-114 | PSA 7:2
+15600 | togepi-japanese-southern-islands-175 | PSA 8:1, PSA 7:0
+15600 | marill-japanese-southern-islands-183 | PSA 8:1, PSA 7:0
+15000 | venusaur-base-set-shadowless-holo-15 | PSA 10:1, PSA 9:1, PSA 7:1, CGC 9:0
+15000 | mewtwo-ex-delta-species-holo-12 | PSA 9:3, PSA 8:0, PSA 7:2
+15000 | cloyster-expedition-holo-8 | CGC 9:0
+14999 | deoxys-ex-holon-phantoms-holo-6 | PSA 9:2, PSA 8:1, PSA 7:1
+14400 | typhlosion-neo-genesis-1st-edition-holo-17 | PSA 9:1, CGC 10:0
+14400 | entei-ex-unseen-forces-gold-star-holo-113 | PSA 7:2
+14030 | raichu-expedition-holo-25 | CGC 9:0
+14000 | kyogre-ex-ex-hidden-legends-holo-94 | PSA 10:1, PSA 9:0, PSA 8:0, PSA 7:0
+13999 | shining-raichu-japanese-neo-destiny-holo-26 | PSA 7:2
+13999 | mew-japanese-base-expansion-pack-1st-edition-holo-119 | PSA 8:1, PSA 7:0
+13800 | pidgeot-expedition-holo-23 | CGC 9:0
+13800 | dark-blastoise-team-rocket-1st-edition-holo-3 | CGC 10:0, CGC 9:0
+13752 | gyarados-legendary-collection-reverse-holo-12 | CGC 9:0
+12600 | feraligatr-ex-unseen-forces-reverse-holo-4 | PSA 9:0, PSA 8:1
+12600 | dragonite-expedition-reverse-holo-9 | CGC 9:0
+12600 | celebi-neo-revelation-1st-edition-holo-3 | CGC 10:0, CGC 9:0
+12200 | crystal-golem-skyridge-holo-148 | CGC 10:0
+12000 | gengar-fossil-unlimited-holo-5 | PSA 9:0
+12000 | crobat-japanese-mysterious-mountains-1st-edition-holo-90 | PSA 9:1
+11941 | haunter-legendary-collection-reverse-holo-46 | PSA 9:0, CGC 10:0, CGC 9:0
+11700 | ditto-pikachu-ex-delta-species-reverse-holo-39 | PSA 9:1, PSA 8:0
+11590 | ursaring-neo-discovery-1st-edition-holo-15 | CGC 10:0
+11500 | articuno-fossil-1st-edition-holo-2 | CGC 10:0
+11400 | jolteon-ex-ex-delta-species-holo-109 | PSA 9:3, PSA 8:2, PSA 7:2
+11100 | vaporeon-jungle-unlimited-holo-12 | PSA 9:1, PSA 8:1, PSA 7:1
+11100 | nidoking-base-set-shadowless-holo-11 | CGC 9:0
+11100 | crystal-kabutops-skyridge-holo-150 | CGC 10:0, CGC 9:0
+11000 | kabutops-legendary-collection-reverse-holo-27 | PSA 9:1, PSA 8:0, CGC 10:0
+11000 | articuno-skyridge-holo-h3 | CGC 10:0, CGC 9:0
+10999 | snorlax-japanese-vending-series-1-143 | PSA 7:1
+10980 | shining-mewtwo-neo-destiny-unlimited-holo-109 | PSA 9:3, PSA 8:1, PSA 7:2
+10675 | mewtwo-base-set-shadowless-holo-10 | PSA 9:2, CGC 9:0
+10525 | jirachi-ex-team-magma-vs-team-aqua-holo-97 | PSA 9:3, PSA 8:0, PSA 7:0
+10500 | gengar-japanese-base-expansion-pack-1st-edition-holo-117 | PSA 8:0, PSA 7:0
+10492 | ledian-skyridge-holo-h14 | CGC 10:0
+10385 | espeon-neo-discovery-unlimited-holo-1 | PSA 10:3, PSA 9:3, PSA 8:3, PSA 7:3
+10370 | mew-expedition-reverse-holo-19 | CGC 10:0, CGC 9:0
+10370 | charizard-expedition-reverse-holo-6 | CGC 10:0
+10200 | rayquaza-ex-delta-species-holo-13 | PSA 7:2
+10200 | meganium-ex-ex-unseen-forces-holo-106 | PSA 9:2, PSA 8:1, PSA 7:0
+10200 | dark-typhlosion-neo-destiny-1st-edition-holo-10 | CGC 9:0
+10000 | rockets-persian-ex-ex-unseen-forces-holo-116 | PSA 8:1, PSA 7:1
+10000 | mewtwo-japanese-vending-series-1-150 | PSA 8:2
+10000 | flareon-japanese-jungle-136-holo | PSA 7:3
+9760 | charizard-expedition-holo-6 | CGC 10:0, CGC 9:0
+9600 | ninetales-ex-ex-hidden-legends-holo-96 | PSA 10:3, PSA 8:0, PSA 7:0
+9600 | houndoom-neo-discovery-unlimited-holo-4 | PSA 9:1, PSA 8:2, PSA 7:1
+9500 | umbreon-japanese-the-town-on-no-map-holo-68 | PSA 9:1
+9343 | meganium-neo-genesis-1st-edition-holo-11 | CGC 9:0
+9300 | scyther-jungle-1st-edition-holo-10 | CGC 10:0, CGC 9:0
+9217 | articuno-legendary-collection-reverse-holo-2 | CGC 10:0, CGC 9:0
+9200 | shining-gyarados-neo-revelation-1st-edition-holo-65 | CGC 9:0
+9100 | ooyamas-pikachu-japanese-vending-series-3-25 | PSA 7:2
+9000 | rocket-s-mewtwo-gym-challenge-1st-edition-holo-14 | CGC 9:0
+9000 | registeel-ex-ex-hidden-legends-holo-99 | PSA 9:1, PSA 8:0, PSA 7:0
+9000 | pikachu-japanese-vending-series-1-25 | PSA 8:0
+9000 | pidgeot-jungle-1st-edition-holo-8 | CGC 10:0, CGC 9:0
+9000 | kabutops-japanese-split-earth-1st-edition-holo-90 | PSA 9:2
+9000 | gyarados-japanese-mysterious-mountains-1st-edition-holo-28 | PSA 8:2
+9000 | dark-scizor-neo-destiny-1st-edition-holo-9 | CGC 9:0
+9000 | dark-dragonite-team-rocket-unlimited-holo-5 | PSA 9:0, PSA 8:2, PSA 7:1
+8999 | umbreon-japanese-the-town-on-no-map-1st-edition-holo-68 | PSA 7:2
+8999 | espeon-ex-delta-species-reverse-holo-4 | PSA 9:2, PSA 7:1
+8800 | jirachi-ex-hidden-legends-holo-8 | PSA 8:0, PSA 7:0
+8800 | charizard-japanese-base-expansion-pack-1st-edition-holo-103 | PSA 8:1, PSA 7:0
+8786 | lugia-neo-genesis-unlimited-holo-9 | PSA 9:2
+8750 | arcanine-legendary-collection-reverse-holo-36 | CGC 9:0
+8700 | umbreon-ex-delta-species-holo-17 | PSA 10:2, PSA 8:2
+8700 | raichu-skyridge-holo-h25 | CGC 10:0, CGC 9:0
+8700 | moltres-skyridge-holo-h20 | CGC 10:0, CGC 9:0
+8700 | kabutops-neo-discovery-1st-edition-holo-6 | CGC 10:0, CGC 9:0
+8700 | feraligatr-ex-ex-unseen-forces-holo-103 | PSA 8:0, PSA 7:0
+8700 | dark-gengar-neo-destiny-unlimited-holo-6 | PSA 9:2, PSA 8:1, PSA 7:3
+8662 | raikou-skyridge-holo-h26 | CGC 10:0, CGC 9:0
+8540 | shining-raichu-neo-destiny-unlimited-holo-111 | PSA 9:1, PSA 8:1, PSA 7:1
+8540 | flareon-skyridge-holo-h7 | CGC 10:0, CGC 9:0
+8540 | clefable-expedition-holo-7 | CGC 9:0
+8400 | raichu-base-set-2-holo-16 | PSA 9:0, PSA 8:0, PSA 7:0
+8400 | ditto-bulbasaur-ex-delta-species-reverse-holo-36 | PSA 9:1, PSA 8:1
+8125 | ivysaur-legendary-collection-reverse-holo-47 | CGC 10:0, CGC 9:0
+8037 | dark-dragonair-legendary-collection-reverse-holo-38 | CGC 10:0, CGC 9:0
+8000 | regice-ex-ex-hidden-legends-holo-97 | PSA 9:1, PSA 8:1
+7930 | energy-retrieval-legendary-collection-reverse-holo-107 | CGC 9:0
+7900 | blastoise-base-set-unlimited-holo-2 | PSA 10:1, PSA 9:3, CGC 10:0
+7877 | slowking-japanese-wind-from-the-sea-1st-edition-holo-53 | PSA 9:2, PSA 8:0
+7808 | kingdra-japanese-wind-from-the-sea-1st-edition-holo-89 | PSA 9:3
+7800 | poliwrath-base-set-shadowless-holo-13 | PSA 9:1, PSA 8:3, PSA 7:3, CGC 9:0
+7800 | jumpluff-neo-genesis-1st-edition-holo-7 | CGC 10:0, CGC 9:0
+7800 | erika-s-venusaur-gym-challenge-1st-edition-holo-4 | CGC 9:0
+7760 | zapdos-base-set-shadowless-holo-16 | PSA 8:2, PSA 7:1
+7750 | mew-ex-legend-maker-reverse-holo-10 | PSA 7:3
+7662 | houndoom-japanese-the-town-on-no-map-1st-edition-holo-71 | PSA 8:2
+7500 | latios-ex-delta-species-reverse-holo-9 | PSA 9:2, PSA 8:0, PSA 7:0
+7500 | latias-ex-delta-species-reverse-holo-8 | PSA 9:0, PSA 7:1
+7500 | gengar-japanese-base-expansion-pack-1st-edition-85 | PSA 9:1
+7500 | blastoise-expedition-reverse-holo-37 | CGC 9:0
+7400 | metagross-ex-ex-hidden-legends-holo-95 | PSA 9:2, PSA 8:1, PSA 7:0
+7388 | lickitung-japanese-vending-series-1-108 | PSA 9:1
+7320 | dark-porygon2-neo-destiny-1st-edition-holo-8 | CGC 9:0
+7250 | nidoqueen-jungle-1st-edition-holo-7 | CGC 10:0, CGC 9:0
+7200 | jolteon-ex-delta-species-reverse-holo-7 | PSA 8:0, PSA 7:2
+7200 | hitmontop-neo-discovery-1st-edition-holo-3 | CGC 10:0, CGC 9:0
+7200 | ditto-squirtle-ex-delta-species-reverse-holo-64 | PSA 9:1, PSA 8:1
+7200 | ditto-squirtle-ex-delta-species-reverse-holo-40 | PSA 9:1, PSA 8:1
+7200 | ditto-charmander-ex-delta-species-reverse-holo-37 | PSA 8:2
+7200 | dark-feraligatr-neo-destiny-1st-edition-holo-5 | CGC 9:0
+7000 | houndoom-japanese-the-town-on-no-map-holo-71 | PSA 9:2
+7000 | dragonite-japanese-base-expansion-pack-1st-edition-holo-126 | PSA 9:1, PSA 8:1, PSA 7:0
+6999 | dragonite-ex-delta-species-holo-3 | PSA 9:1
+6900 | gyarados-skyridge-reverse-holo-11 | CGC 9:0
+6900 | cyndaquil-ex-unseen-forces-reverse-holo-54 | PSA 9:1
+6900 | blaine-s-arcanine-gym-challenge-1st-edition-holo-1 | CGC 10:0, CGC 9:0
+6750 | pinsir-japanese-vending-series-1-127 | PSA 9:0
+6600 | shining-noctowl-neo-destiny-1st-edition-holo-110 | CGC 10:0, CGC 9:0
+6600 | gyarados-ex-holon-phantoms-holo-8 | PSA 8:2, PSA 7:1
+6600 | chansey-base-set-unlimited-holo-3 | PSA 10:1, PSA 9:3, CGC 10:0, CGC 9:0
+6550 | latias-ex-holon-phantoms-reverse-holo-11 | PSA 9:1, PSA 8:0
+6499 | ditto-japanese-vending-series-2-132 | PSA 9:1
+6300 | onix-japanese-vending-series-2-95 | PSA 8:1
+6300 | moltres-fossil-1st-edition-holo-12 | CGC 10:0, CGC 9:0
+6300 | metagross-ex-delta-species-reverse-holo-11 | PSA 9:2, PSA 8:2
+6300 | gardevoir-ex-delta-species-reverse-holo-6 | PSA 9:0, PSA 8:0
+6300 | feraligatr-neo-genesis-1st-edition-holo-4 | CGC 9:0
+6300 | espeon-ex-delta-species-holo-4 | PSA 10:3, PSA 9:1, PSA 8:1, PSA 7:0
+6300 | ditto-charmander-ex-delta-species-reverse-holo-61 | PSA 9:0, PSA 8:0
+6300 | cool-porygon-wizards-black-star-promo-15-holo | PSA 8:3, PSA 7:0
+6170 | bulbasaur-japanese-vending-series-1-1 | PSA 8:0
+6126 | light-dragonite-neo-destiny-unlimited-holo-14 | PSA 9:2, PSA 8:2, PSA 7:0
+6105 | poliwhirl-japanese-vending-series-1-61 | PSA 9:0
+6100 | fearow-expedition-holo-11 | CGC 9:0
+6000 | snorlax-japanese-jungle-143-holo | PSA 7:0
+6000 | mewtwo-japanese-base-expansion-pack-1st-edition-holo-118 | PSA 9:1, PSA 8:0, PSA 7:0
+6000 | houndoom-ex-unseen-forces-holo-7 | PSA 9:0, PSA 8:0
+6000 | giovanni-s-gyarados-gym-challenge-1st-edition-holo-5 | CGC 10:0, CGC 9:0
+5917 | slowpoke-legendary-collection-reverse-holo-93 | CGC 9:0
+5880 | typhlosion-neo-genesis-1st-edition-holo-18 | CGC 9:0
+5795 | machoke-legendary-collection-reverse-holo-51 | PSA 9:0, PSA 8:2
+5760 | rocket-s-zapdos-gym-challenge-1st-edition-holo-15 | CGC 10:0, CGC 9:0
+5734 | ninetales-expedition-holo-21 | CGC 9:0
+5666 | pikachu-japanese-split-earth-1st-edition-33 | PSA 9:0, PSA 8:0
+5655 | larvitar-ex-unseen-forces-reverse-holo-61 | PSA 9:1
+5640 | vaporeon-ex-delta-species-reverse-holo-18 | PSA 10:3, PSA 9:0, PSA 8:0, PSA 7:1
+5640 | entei-neo-revelation-1st-edition-holo-6 | CGC 10:0, CGC 9:0
+5612 | kabutops-neo-discovery-unlimited-holo-6 | PSA 9:2, PSA 8:0, PSA 7:1
+5600 | dark-charizard-japanese-rocket-6-holo | PSA 7:3
+5520 | flareon-ex-unseen-forces-reverse-holo-5 | PSA 9:1, PSA 8:0
+5520 | electrode-jungle-1st-edition-holo-2 | CGC 10:0, CGC 9:0
+5520 | celebi-ex-ex-unseen-forces-holo-117 | PSA 9:2, PSA 8:0, PSA 7:0
+5500 | tyranitar-japanese-wind-from-the-sea-holo-71 | PSA 9:3
+5490 | flareon-legendary-collection-reverse-holo-10 | PSA 9:1, PSA 8:0, BGS 9:0, CGC 9:0
+5400 | zapdos-fossil-1st-edition-holo-15 | CGC 10:0, CGC 9:0
+5301 | slowking-japanese-wind-from-the-sea-holo-53 | PSA 9:0
+5300 | haunter-japanese-vending-series-3-93 | PSA 8:1
+5280 | venomoth-jungle-1st-edition-holo-13 | CGC 10:0, CGC 9:0
+5280 | latios-ex-delta-species-holo-9 | PSA 9:1, PSA 8:2, PSA 7:2
+5280 | jolteon-ex-delta-species-holo-7 | PSA 10:3, PSA 9:3, PSA 7:2
+5249 | salamence-ex-delta-species-reverse-holo-14 | PSA 9:0, PSA 8:1
+5200 | chansey-japanese-vending-series-1-113 | PSA 9:1
+5200 | articuno-japanese-vending-series-2-144 | PSA 10:2, PSA 9:2
+5200 | alakazam-base-set-2-holo-1 | PSA 9:1, PSA 8:2, PSA 7:0
+5186 | rapidash-legendary-collection-reverse-holo-60 | PSA 9:0, PSA 8:1, CGC 9:0
+5160 | poliwrath-skyridge-holo-h24 | CGC 10:0, CGC 9:0
+5160 | kingdra-neo-genesis-1st-edition-holo-8 | CGC 9:0
+5160 | kabutops-fossil-1st-edition-holo-9 | CGC 10:0, CGC 9:0
+5160 | flareon-ex-delta-species-reverse-holo-5 | PSA 9:2, PSA 8:2, PSA 7:0
+5100 | alakazam-base-set-shadowless-holo-1 | PSA 8:0, PSA 7:2
+5049 | umbreon-japanese-the-town-on-no-map-1st-edition-67 | PSA 9:0, PSA 8:0
+5040 | shining-celebi-neo-destiny-unlimited-holo-106 | PSA 10:3, PSA 9:3, PSA 8:0, PSA 7:3
+5040 | hitmonlee-fossil-1st-edition-holo-7 | CGC 9:0
+5000 | suicune-ex-unseen-forces-gold-star-holo-115 | PSA 10:2, PSA 7:1
+5000 | rockets-zapdos-ex-ex-team-rocket-returns-holo-106 | PSA 9:1, PSA 8:3, PSA 7:0
+5000 | flareon-ex-unseen-forces-holo-5 | PSA 9:2, PSA 8:0, PSA 7:0
+5000 | dewgong-legendary-collection-reverse-holo-40 | CGC 9:0
+4999 | tyranitar-japanese-wind-from-the-sea-1st-edition-holo-71 | PSA 8:3
+4999 | rockets-scizor-ex-ex-team-rocket-returns-holo-101 | PSA 9:2, PSA 8:0, PSA 7:0
+4999 | espeon-japanese-the-town-on-no-map-1st-edition-holo-46 | PSA 9:3, PSA 8:0
+4942 | nidoqueen-legendary-collection-reverse-holo-32 | CGC 10:0
+4938 | pikachu-japanese-split-earth-33 | PSA 9:0
+4920 | victreebel-jungle-1st-edition-holo-14 | CGC 10:0, CGC 9:0
+4920 | umbreon-ex-delta-species-reverse-holo-17 | PSA 9:2, PSA 8:2, PSA 7:2
+4920 | skarmory-neo-genesis-1st-edition-holo-13 | CGC 9:0
+4920 | poliwrath-japanese-vending-series-1-62 | PSA 9:1, PSA 8:1
+4920 | ninetales-expedition-reverse-holo-21 | CGC 9:0
+4920 | magneton-japanese-base-set-no-rarity-82-holo | PSA 8:1
+4907 | poliwrath-neo-discovery-1st-edition-holo-9 | CGC 9:0
+4900 | rocket-s-mewtwo-japanese-challenge-from-the-darkness-150-holo | PSA 7:0
+4880 | jolteon-skyridge-holo-h12 | CGC 10:0, CGC 9:0
+4850 | mewtwo-japanese-vending-series-3-150 | PSA 7:0
+4800 | totodile-ex-unseen-forces-reverse-holo-78 | PSA 9:1
+4800 | erika-s-dragonair-gym-heroes-1st-edition-holo-4 | CGC 10:0
+4800 | eevee-ex-unseen-forces-reverse-holo-55 | PSA 9:3, PSA 8:0
+4750 | eevee-ex-delta-species-reverse-holo-68 | PSA 9:1, PSA 8:1
+4750 | blastoise-japanese-base-expansion-pack-1st-edition-holo-108 | PSA 9:0, PSA 8:1
+4680 | pinsir-jungle-1st-edition-holo-9 | CGC 10:0, CGC 9:0
+4680 | ditto-geodude-ex-delta-species-reverse-holo-62 | PSA 9:0
+4577 | tyranitar-neo-discovery-unlimited-holo-12 | PSA 9:0, PSA 8:2
+4575 | kabutops-skyridge-holo-h13 | CGC 10:0, CGC 9:0
+4560 | shining-magikarp-neo-revelation-1st-edition-holo-66 | CGC 9:0
+4551 | gengar-ex-legend-maker-reverse-holo-5 | PSA 9:0
+4550 | growlithe-ex-legend-maker-reverse-holo-55 | PSA 9:3, PSA 8:3
+4550 | alakazam-japanese-base-expansion-pack-1st-edition-holo-116 | PSA 9:1, PSA 8:3
+4500 | koga-s-beedrill-gym-challenge-unlimited-holo-9 | PSA 9:1, PSA 8:1, PSA 7:0
+4499 | chikorita-ex-unseen-forces-reverse-holo-51 | PSA 9:1
+4331 | light-azumarill-neo-destiny-1st-edition-holo-13 | CGC 9:0
+4320 | typhlosion-ex-unseen-forces-holo-17 | PSA 9:1, PSA 8:2
+4320 | starmie-skyridge-holo-h28 | CGC 10:0, CGC 9:0
+4320 | erika-s-clefable-gym-heroes-1st-edition-holo-3 | CGC 10:0, CGC 9:0
+4320 | crobat-ex-delta-species-reverse-holo-2 | PSA 9:0
+4300 | espeon-japanese-the-town-on-no-map-holo-46 | PSA 10:3
+4270 | dark-scizor-neo-destiny-unlimited-holo-9 | PSA 9:0, PSA 8:2, PSA 7:0
+4200 | steelix-skyridge-holo-h29 | CGC 10:0, CGC 9:0
+4200 | rocket-s-moltres-gym-heroes-1st-edition-holo-12 | CGC 10:0, CGC 9:0
+4200 | deoxys-ex-holon-phantoms-holo-4 | PSA 9:1, PSA 8:0
+4150 | misty-s-gyarados-gym-challenge-1st-edition-holo-13 | CGC 10:0, CGC 9:0
+4080 | marowak-ex-delta-species-reverse-holo-10 | PSA 9:3
+4080 | dark-dugtrio-team-rocket-1st-edition-holo-6 | CGC 10:0
+4050 | tyranitar-japanese-base-expansion-pack-1st-edition-holo-127 | PSA 9:1, PSA 8:1
+4026 | shining-tyranitar-neo-destiny-unlimited-holo-113 | PSA 10:1, PSA 8:1, PSA 7:3
+4000 | swampert-ex-ex-team-magma-vs-team-aqua-holo-95 | PSA 9:3, PSA 8:0, PSA 7:0
+4000 | gyarados-base-set-unlimited-holo-6 | PSA 10:2, PSA 9:2, CGC 10:0, CGC 9:0
+4000 | absol-ex-team-magma-vs-team-aqua-holo-96 | PSA 8:0, PSA 7:0
+3967 | rapidash-expedition-holo-26 | CGC 9:0
+3965 | shining-noctowl-japanese-neo-destiny-holo-164 | PSA 8:3
+3960 | delibird-neo-revelation-1st-edition-holo-5 | CGC 9:0
+3960 | dark-gyarados-team-rocket-1st-edition-holo-8 | CGC 10:0
+3900 | zapdos-japanese-vending-series-2-145 | PSA 9:1
+3900 | arcanine-japanese-the-town-on-no-map-1st-edition-holo-17 | PSA 9:2, PSA 8:1
+3875 | houndoom-japanese-mysterious-mountains-1st-edition-holo-70 | PSA 8:2
+3840 | mewtwo-japanese-base-set-150-holo | CGC 9:0
+3840 | ditto-fossil-1st-edition-holo-3 | CGC 10:0, CGC 9:0
+3840 | blaine-s-charizard-gym-challenge-1st-edition-holo-2 | CGC 9:0
+3800 | gengar-japanese-mysterious-mountains-1st-edition-43 | PSA 9:3
+3750 | team-magmas-houndoom-ex-team-magma-vs-team-aqua-holo-10 | PSA 8:1, PSA 7:1
+3750 | mewtwo-japanese-base-expansion-pack-1st-edition-86 | PSA 9:0
+3720 | regirock-ex-ex-hidden-legends-holo-98 | PSA 8:1
+3720 | raikou-skyridge-reverse-holo-28 | CGC 9:0
+3720 | groudon-ex-hidden-legends-holo-102 | PSA 8:0, PSA 7:0
+3700 | venusaur-japanese-base-expansion-pack-1st-edition-holo-97 | PSA 10:1, PSA 9:0, PSA 8:1
+3660 | mewtwo-base-set-unlimited-holo-10 | PSA 10:1, CGC 10:0, CGC 9:0
+3600 | typhlosion-neo-genesis-unlimited-holo-18 | PSA 9:0, PSA 8:3, PSA 7:2
+3600 | nidoqueen-skyridge-holo-h21 | CGC 10:0, CGC 9:0
+3600 | crobat-skyridge-holo-h5 | CGC 9:0
+3550 | vaporeon-japanese-split-earth-1st-edition-holo-27 | PSA 9:1, PSA 8:0
+3500 | pikachu-ex-legend-maker-holo-93 | PSA 8:2, PSA 7:3
+3500 | nidoran-f-japanese-vending-series-1-29 | PSA 9:0
+3500 | kingdra-ex-holon-phantoms-holo-10 | PSA 9:2, PSA 8:1, PSA 7:1
+3500 | dark-gyarados-japanese-rocket-130-holo | PSA 8:3, PSA 7:3
+3500 | charmander-japanese-vending-series-1-4 | PSA 8:0
+3499 | groudon-ex-ex-hidden-legends-holo-93 | PSA 10:3, PSA 9:3, PSA 8:2, PSA 7:0
+3450 | snorlax-japanese-mysterious-mountains-1st-edition-62 | PSA 9:0
+3360 | vaporeon-ex-unseen-forces-holo-19 | PSA 9:2, PSA 8:1
+3360 | steelix-neo-genesis-1st-edition-holo-15 | CGC 9:0
+3360 | rayquaza-ex-holon-phantoms-reverse-holo-26 | PSA 9:3, PSA 8:0, PSA 7:0
+3360 | dark-houndoom-neo-destiny-unlimited-holo-7 | PSA 9:0, PSA 8:0, PSA 7:1
+3360 | crobat-ex-delta-species-holo-2 | PSA 9:0, PSA 8:0
+3333 | wigglytuff-ex-ex-hidden-legends-holo-101 | PSA 9:2, PSA 8:0, PSA 7:0
+3250 | metagross-ex-delta-species-holo-11 | PSA 9:1, PSA 8:0
+3240 | heracross-ex-hidden-legends-holo-7 | PSA 9:0
+3240 | dewgong-skyridge-holo-h6 | CGC 10:0
+3151 | ditto-japanese-fossil-132-holo | PSA 8:1, PSA 7:0
+3150 | psyduck-japanese-the-town-on-no-map-1st-edition-20 | PSA 9:0, PSA 8:0
+3120 | jolteon-ex-unseen-forces-holo-8 | PSA 9:0, PSA 8:0
+3120 | gardevoir-ex-delta-species-holo-6 | PSA 9:3, PSA 8:0
+3120 | forretress-skyridge-holo-h8 | CGC 10:0, CGC 9:0
+3120 | beedrill-skyridge-holo-h4 | CGC 10:0, CGC 9:0
+3000 | xatu-skyridge-holo-h32 | CGC 10:0, CGC 9:0
+3000 | suicune-japanese-the-town-on-no-map-1st-edition-holo-31 | PSA 9:0, PSA 8:0
+3000 | mew-ex-legend-maker-holo-10 | PSA 9:2
+3000 | alakazam-japanese-split-earth-1st-edition-holo-43 | PSA 9:1
+2999 | pichu-japanese-base-expansion-pack-1st-edition-holo-114 | PSA 9:0, PSA 8:0
+2999 | lapras-ex-legend-maker-reverse-holo-8 | PSA 9:1
+2999 | flareon-japanese-split-earth-1st-edition-holo-17 | PSA 8:0
+2950 | articuno-japanese-mysterious-mountains-1st-edition-holo-31 | PSA 10:3, PSA 9:2
+2938 | machoke-japanese-vending-series-3-67 | PSA 8:0
+2928 | dark-typhlosion-neo-destiny-unlimited-holo-10 | PSA 9:2, PSA 7:2
+2900 | haunter-japanese-fossil-93-holo | PSA 7:0
+2880 | meganium-neo-genesis-unlimited-holo-11 | PSA 9:2, PSA 8:2, PSA 7:1
+2868 | nidorino-legendary-collection-reverse-holo-56 | CGC 9:0
+2848 | arcanine-japanese-mysterious-mountains-1st-edition-holo-17 | PSA 9:0
+2760 | vaporeon-ex-delta-species-holo-18 | PSA 9:2, PSA 8:0, PSA 7:2
+2760 | piloswine-skyridge-holo-h22 | CGC 10:0, CGC 9:0
+2760 | magcargo-skyridge-holo-h16 | CGC 9:0
+2760 | haunter-fossil-1st-edition-holo-6 | CGC 10:0
+2760 | flareon-jungle-unlimited-holo-3 | PSA 10:1, PSA 9:2, PSA 7:0
+2751 | politoed-skyridge-holo-h23 | CGC 10:0, CGC 9:0
+2750 | umbreon-neo-discovery-unlimited-holo-13 | PSA 10:0
+2699 | raichu-japanese-base-expansion-pack-1st-edition-holo-113 | PSA 9:0, PSA 8:0
+2697 | doduo-japanese-vending-series-1-84 | PSA 9:1
+2650 | vileplume-ex-ex-hidden-legends-holo-100 | PSA 10:2, PSA 9:1, PSA 8:0
+2650 | umbreon-japanese-split-earth-1st-edition-71 | PSA 9:0
+2649 | gyarados-japanese-base-set-130-holo | CGC 10:0, CGC 9:0
+2640 | salamence-ex-delta-species-holo-14 | PSA 10:2, PSA 8:1, PSA 7:2
+2640 | rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11 | CGC 10:0
+2640 | poliwrath-base-set-2-holo-15 | PSA 10:1, PSA 9:0, PSA 8:1, PSA 7:0
+2640 | dark-porygon2-neo-destiny-unlimited-holo-8 | PSA 9:1, PSA 8:0, PSA 7:0
+2640 | brock-s-rhydon-gym-heroes-1st-edition-holo-2 | CGC 10:0, CGC 9:0
+2600 | typhlosion-ex-ex-unseen-forces-holo-110 | PSA 8:2, PSA 7:0
+2600 | lapras-japanese-fossil-131-holo | PSA 9:3, PSA 7:2
+2562 | rhydon-japanese-vending-series-3-112 | PSA 9:3
+2550 | milotic-ex-hidden-legends-holo-12 | PSA 9:2, PSA 8:0
+2550 | butterfree-japanese-base-expansion-pack-1st-edition-holo-98 | PSA 10:3, PSA 9:0, PSA 8:0
+2520 | magcargo-skyridge-holo-h17 | CGC 10:0, CGC 9:0
+2520 | houndoom-neo-revelation-1st-edition-holo-8 | CGC 9:0
+2520 | electrode-jungle-unlimited-holo-2 | PSA 9:0, PSA 8:1, PSA 7:0
+2500 | vileplume-japanese-southern-islands-45 | PSA 8:0, PSA 7:0
+2500 | team-magmas-groudon-ex-team-magma-vs-team-aqua-holo-9 | PSA 8:1
+2500 | raichu-japanese-fossil-26-holo | PSA 7:1
+2500 | muk-legendary-collection-reverse-holo-16 | CGC 9:0
+2499 | nidoran-m-japanese-vending-series-1-32 | PSA 9:0
+2450 | tyranitar-japanese-base-expansion-pack-1st-edition-95 | PSA 10:1, PSA 9:0
+2450 | articuno-japanese-fossil-144-holo | PSA 7:1
+2400 | hypno-fossil-1st-edition-holo-8 | CGC 9:0
+2400 | giovanni-s-nidoking-gym-challenge-1st-edition-holo-7 | CGC 10:0, CGC 9:0
+2400 | flygon-ex-ex-legend-maker-holo-87 | PSA 8:1, PSA 7:1
+2370 | dark-alakazam-team-rocket-unlimited-holo-1 | PSA 9:0, PSA 8:0, PSA 7:1
+2350 | charizard-japanese-base-expansion-pack-1st-edition-71 | PSA 10:1, PSA 9:0, PSA 8:0
+2324 | shining-noctowl-neo-destiny-unlimited-holo-110 | PSA 10:3, PSA 9:2, PSA 8:0, PSA 7:0
+2310 | ninetales-base-set-2-holo-13 | PSA 9:0, PSA 8:1, PSA 7:0
+2303 | magikarp-skyridge-reverse-holo-75 | CGC 9:0
+2275 | zapdos-japanese-the-town-on-no-map-1st-edition-holo-38 | PSA 9:0
+2258 | ampharos-japanese-base-expansion-pack-1st-edition-holo-115 | PSA 10:3, PSA 9:0, PSA 8:0
+2250 | entei-japanese-wind-from-the-sea-1st-edition-holo-27 | PSA 9:3
+2247 | team-magmas-claydol-ex-team-magma-vs-team-aqua-holo-8 | PSA 9:1
+2240 | dark-golbat-team-rocket-1st-edition-holo-7 | CGC 10:0
+2220 | team-magmas-rhydon-ex-team-magma-vs-team-aqua-holo-11 | PSA 9:2
+2200 | dark-houndoom-japanese-neo-destiny-holo-229 | PSA 8:1, PSA 7:2
+2190 | misdreavus-neo-revelation-1st-edition-holo-11 | CGC 9:0
+2180 | raikou-japanese-split-earth-1st-edition-holo-39 | PSA 9:0
+2175 | zapdos-base-set-unlimited-holo-16 | PSA 10:3, CGC 10:0, CGC 9:0
+2150 | togetic-japanese-the-town-on-no-map-1st-edition-holo-62 | PSA 9:0
+2130 | rockets-entei-ex-ex-team-rocket-returns-holo-97 | PSA 9:1, PSA 8:1, PSA 7:0
+2100 | raikou-neo-revelation-1st-edition-holo-13 | CGC 10:0, CGC 9:0
+2100 | nidoking-base-set-unlimited-holo-11 | PSA 10:1, PSA 9:1, PSA 7:1, CGC 10:0, CGC 9:0
+2100 | moltres-legendary-collection-reverse-holo-30 | CGC 10:0, CGC 9:0
+2099 | light-arcanine-neo-destiny-1st-edition-holo-12 | CGC 9:0
+2075 | poliwrath-japanese-split-earth-1st-edition-holo-52 | PSA 9:0
+2075 | feraligatr-japanese-base-expansion-pack-1st-edition-holo-112 | PSA 9:0, PSA 8:0
+2074 | moltres-japanese-fossil-146-holo | PSA 7:2
+2074 | kangaskhan-japanese-vending-series-3-115 | PSA 9:2
+2001 | mew-japanese-base-expansion-pack-1st-edition-87 | PSA 10:2, PSA 9:0
+2000 | weedle-japanese-vending-series-1-13 | PSA 9:0
+2000 | spearow-japanese-vending-series-2-21 | PSA 9:3
+2000 | ninetales-japanese-wind-from-the-sea-1st-edition-holo-23 | PSA 9:0
+2000 | muk-japanese-the-town-on-no-map-1st-edition-holo-5 | PSA 10:0, PSA 9:0
+2000 | light-arcanine-japanese-neo-destiny-holo-59 | PSA 7:1
+2000 | jolteon-japanese-split-earth-1st-edition-holo-37 | PSA 10:3, PSA 9:0
+2000 | jolteon-ex-unseen-forces-reverse-holo-8 | PSA 9:1, PSA 8:0
+2000 | blastoise-japanese-base-expansion-pack-1st-edition-76 | PSA 10:1, PSA 9:0
+1999 | nidoking-japanese-the-town-on-no-map-1st-edition-holo-49 | PSA 10:3, PSA 9:0
+1999 | haunter-japanese-base-expansion-pack-1st-edition-41 | PSA 9:1
+1999 | steelix-japanese-wind-from-the-sea-1st-edition-holo-73 | PSA 9:0
+1999 | muk-fossil-1st-edition-holo-13 | CGC 10:0, CGC 9:0
+1980 | raichu-japanese-split-earth-1st-edition-holo-35 | PSA 10:2, PSA 9:0
+1980 | lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | CGC 10:0, CGC 9:0
+1980 | erika-s-vileplume-gym-heroes-1st-edition-holo-5 | CGC 10:0, CGC 9:0
+1980 | electabuzz-japanese-vending-series-2-125 | PSA 9:2, PSA 8:2
+1950 | raichu-japanese-base-set-26-holo | CGC 10:0, CGC 9:0
+1950 | crobat-neo-revelation-1st-edition-holo-4 | CGC 9:0
+1950 | brock-s-ninetales-gym-challenge-1st-edition-holo-3 | CGC 10:0, CGC 9:0
+1950 | blissey-neo-revelation-1st-edition-holo-2 | CGC 9:0
+1937 | zapdos-japanese-base-set-145-holo | CGC 10:0, CGC 9:0
+1920 | misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | CGC 10:0, CGC 9:0
+1920 | hitmonchan-japanese-base-set-107-holo | CGC 10:0, CGC 9:0
+1920 | bellossom-neo-genesis-1st-edition-holo-3 | CGC 10:0, CGC 9:0
+1900 | scizor-japanese-wind-from-the-sea-1st-edition-holo-75 | PSA 9:0
+1891 | seel-legendary-collection-reverse-holo-92 | CGC 10:0
+1888 | kakuna-japanese-vending-series-1-14 | PSA 9:0
+1875 | rockets-articuno-ex-ex-team-rocket-returns-holo-96 | PSA 9:1, PSA 8:0, PSA 7:0
+1860 | electrode-ex-hidden-legends-holo-5 | PSA 9:0
+1860 | caterpie-japanese-vending-series-1-10 | PSA 9:1
+1836 | hypno-japanese-fossil-97-holo | PSA 8:3, PSA 7:0
+1830 | unown-a-neo-discovery-1st-edition-holo-14 | CGC 10:0, CGC 9:0
+1830 | meowth-legendary-collection-reverse-holo-53 | CGC 9:0
+1830 | marowak-ex-delta-species-holo-10 | PSA 9:1
+1830 | charmander-legendary-collection-reverse-holo-70 | CGC 10:0
+1825 | metapod-japanese-vending-series-1-11 | PSA 9:1
+1814 | birthday-pikachu-wizards-black-star-promo-24-holo | PSA 10:1
+1800 | zapdos-japanese-fossil-145-holo | PSA 8:2, PSA 7:0
+1799 | dewgong-japanese-vending-series-2-87 | PSA 9:0
+1770 | tyranitar-ex-delta-species-reverse-holo-16 | PSA 9:3, PSA 8:3, PSA 7:3
+1770 | magneton-fossil-1st-edition-holo-11 | CGC 9:0
+1750 | meganium-ex-unseen-forces-holo-9 | PSA 9:0
+1750 | blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo | PSA 7:2
+1740 | metal-energy-neo-genesis-1st-edition-holo-19 | CGC 9:0
+1725 | wigglytuff-japanese-vending-series-1-40 | PSA 9:0
+1725 | charizard-base-set-2-holo-4 | PSA 9:1, PSA 8:1, PSA 7:1
+1710 | forretress-neo-discovery-1st-edition-holo-2 | CGC 9:0
+1700 | pupitar-expedition-reverse-holo-90 | CGC 10:0, CGC 9:0
+1700 | geodude-japanese-vending-series-1-74 | PSA 9:1
+1700 | erika-gym-heroes-1st-edition-holo-16 | CGC 10:0, CGC 9:0
+1675 | rapidash-japanese-vending-series-1-78 | PSA 9:1
+1650 | dark-gyarados-team-rocket-unlimited-holo-8 | PSA 10:1, PSA 9:0, PSA 8:0, PSA 7:0
+1640 | sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58 | PSA 9:0
+1625 | suicune-ex-ex-team-magma-vs-team-aqua-holo-94 | PSA 9:1, PSA 8:0, PSA 7:0
+1625 | sandshrew-japanese-vending-series-2-27 | PSA 9:0
+1600 | machamp-ex-hidden-legends-holo-9 | PSA 9:2, PSA 8:0
+1600 | dark-marowak-ex-team-rocket-returns-holo-7 | PSA 9:1, PSA 8:0
+1590 | gengar-expedition-reverse-holo-48 | CGC 10:0
+1590 | dark-dragonite-team-rocket-1st-edition-holo-5 | CGC 10:0, CGC 9:0
+1587 | azumarill-neo-genesis-unlimited-holo-2 | PSA 9:1, PSA 8:1, PSA 7:1
+1530 | dark-arbok-team-rocket-1st-edition-holo-2 | CGC 10:0, CGC 9:0
+1525 | tyranitar-japanese-neo-discovery-holo-248 | PSA 7:1
+1519 | shining-kabutops-neo-destiny-unlimited-holo-108 | PSA 10:2, PSA 9:2, PSA 7:1
+1500 | poliwrath-ex-unseen-forces-holo-11 | PSA 9:0
+1500 | lapras-japanese-vending-series-2-131 | PSA 9:2
+1500 | hypno-japanese-the-town-on-no-map-1st-edition-holo-42 | PSA 9:2
+1500 | bills-pc-japanese-vending-series-3 | PSA 10:2, PSA 9:0, PSA 8:0
+1450 | mew-ex-ex-legend-maker-holo-88 | PSA 9:2, PSA 8:2, PSA 7:3
+1450 | meowth-japanese-jungle-52 | PSA 9:1, PSA 8:3
+1440 | rockets-scyther-ex-ex-team-rocket-returns-holo-102 | PSA 9:2, PSA 8:0, PSA 7:0
+1440 | entei-ex-ex-team-magma-vs-team-aqua-holo-91 | PSA 9:0, PSA 8:0, PSA 7:1
+1405 | aerodactyl-ex-legend-maker-holo-1 | PSA 9:3, PSA 8:1
+1400 | rockets-suicune-ex-ex-team-rocket-returns-holo-105 | PSA 9:1, PSA 8:1, PSA 7:1
+1400 | omanyte-japanese-vending-series-2-138 | PSA 9:1
+1375 | arcanine-ex-ex-legend-maker-holo-83 | PSA 9:2, PSA 8:1
+1359 | team-aquas-manectric-ex-team-magma-vs-team-aqua-holo-4 | PSA 9:1
+1350 | zubat-japanese-vending-series-1-41 | PSA 9:0
+1350 | seadra-japanese-vending-series-3-117 | PSA 9:1
+1350 | moltres-japanese-mysterious-mountains-1st-edition-holo-19 | PSA 10:1, PSA 9:0
+1350 | magnemite-neo-discovery-1st-edition-holo-7 | CGC 10:0, CGC 9:0
+1342 | golem-expedition-holo-14 | CGC 9:0
+1336 | misty-s-gyarados-japanese-leaders-stadium-130-holo | PSA 7:3
+1325 | blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo | PSA 8:3, PSA 7:1
+1320 | ninetales-japanese-base-set-38-holo | CGC 9:0
+1300 | wigglytuff-japanese-jungle-40-holo | PSA 7:2
+1300 | metagross-ex-hidden-legends-holo-11 | PSA 9:0, PSA 8:0
+1300 | magnemite-japanese-vending-series-2-81 | PSA 9:2
+1300 | dodrio-japanese-vending-series-1-85 | PSA 10:1, PSA 9:2
+1299 | exeggutor-japanese-jungle-103 | PSA 9:0
+1290 | crystal-ho-oh-skyridge-reverse-holo-149 | CGC 9:0
+1268 | pidgeot-japanese-jungle-18-holo | PSA 7:2
+1265 | poliwrath-base-set-unlimited-holo-13 | PSA 10:1, PSA 9:3, PSA 7:2, CGC 10:0, CGC 9:0
+1260 | aerodactyl-fossil-unlimited-holo-1 | PSA 9:2, PSA 7:2
+1250 | tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30 | PSA 9:0
+1250 | pinsir-ex-hidden-legends-holo-13 | PSA 9:1
+1250 | clefable-japanese-jungle-36-holo | PSA 7:1
+1230 | pinsir-jungle-unlimited-holo-9 | PSA 9:0, PSA 8:1, PSA 7:3
+1230 | gengar-expedition-reverse-holo-13 | CGC 10:0
+1220 | dark-tyranitar-japanese-neo-destiny-holo-248 | PSA 8:2, PSA 7:0
+1200 | shellder-japanese-vending-series-2-90 | PSA 9:2
+1200 | raikou-ex-ex-team-magma-vs-team-aqua-holo-92 | PSA 9:3, PSA 8:0, PSA 7:0
+1200 | poliwrath-japanese-base-set-62-holo | CGC 10:0, CGC 9:0
+1200 | kabutops-japanese-neo-discovery-holo-141 | PSA 7:0
+1185 | poke-ball-japanese-jungle | PSA 9:2
+1170 | latios-ex-holon-phantoms-reverse-holo-22 | PSA 9:0, PSA 8:1
+1170 | gyarados-ex-holon-phantoms-reverse-holo-8 | PSA 9:0, PSA 8:1, PSA 7:2
+1168 | butterfree-japanese-jungle-12 | PSA 9:1
+1150 | houndoom-japanese-neo-discovery-holo-229 | PSA 8:3, PSA 7:0
+1140 | scizor-ex-ex-unseen-forces-holo-108 | PSA 9:1, PSA 8:2, PSA 7:0
+1125 | porygon-japanese-vending-series-1-137 | PSA 9:1
+1125 | exeggutor-japanese-wind-from-the-sea-1st-edition-holo-14 | PSA 9:3
+1110 | squirtle-expedition-reverse-holo-131 | CGC 9:0
+1110 | beedrill-ex-delta-species-holo-1 | PSA 9:0
+1080 | snorlax-jungle-unlimited-holo-11 | PSA 9:2, PSA 8:1, PSA 7:1
+1061 | beedrill-japanese-neo-discovery-holo-15 | PSA 8:3
+1054 | dark-crobat-neo-destiny-unlimited-holo-2 | PSA 9:0, PSA 8:2, PSA 7:0
+1050 | pidgeot-legendary-collection-reverse-holo-33 | CGC 10:0, CGC 9:0
+1050 | magneton-japanese-vending-series-2-82 | PSA 9:3
+1050 | magneton-japanese-base-set-82-holo | CGC 9:0
+1049 | bellossom-japanese-wind-from-the-sea-1st-edition-holo-20 | PSA 10:1, PSA 9:0
+1037 | growlithe-legendary-collection-reverse-holo-45 | CGC 9:0
+1030 | rattata-japanese-vending-series-1-19 | PSA 9:1
+1025 | giovanni-s-persian-japanese-challenge-from-the-darkness-53-holo | PSA 8:1, PSA 7:1
+1025 | aerodactyl-japanese-fossil-142-holo | PSA 9:3, PSA 8:1, PSA 7:1
+1023 | lickitung-japanese-jungle-108 | PSA 9:1
+1020 | meganium-neo-genesis-1st-edition-holo-10 | CGC 10:0, CGC 9:0
+1020 | lt-surge-s-raichu-gym-challenge-unlimited-holo-11 | PSA 10:1, PSA 9:0, PSA 8:0, PSA 7:0
+1020 | dragonite-expedition-reverse-holo-43 | CGC 10:0, CGC 9:0
+1000 | rocket-s-sneak-attack-team-rocket-1st-edition-holo-16 | CGC 10:0, CGC 9:0
+1000 | politoed-japanese-neo-discovery-holo-186 | PSA 8:1
+1000 | persian-japanese-jungle-53 | PSA 9:1
+1000 | kabutops-japanese-split-earth-1st-edition-holo-58 | PSA 9:3
+1000 | here-comes-team-rocket-team-rocket-1st-edition-holo-15 | CGC 10:0, CGC 9:0
+1000 | gyarados-base-set-shadowless-holo-6 | PSA 9:2, PSA 8:0, PSA 7:0
+1000 | grimer-japanese-vending-series-2-88 | PSA 9:3
+1000 | erika-s-venusaur-japanese-challenge-from-the-darkness-3-holo | PSA 7:1
+1000 | eevee-japanese-jungle-133 | PSA 7:0
+1000 | deoxys-ex-holon-phantoms-reverse-holo-5 | PSA 9:1, PSA 8:0
+1000 | dark-scizor-japanese-neo-destiny-holo-212 | PSA 7:0
+1000 | blaziken-ex-ex-team-magma-vs-team-aqua-holo-89 | PSA 9:3, PSA 8:1, PSA 7:0
+999 | cubone-japanese-jungle-104 | PSA 10:1, PSA 9:1, PSA 8:0
+999 | marowak-japanese-jungle-105 | PSA 9:0
+990 | dragonite-ex-delta-species-reverse-holo-3 | PSA 9:2, PSA 8:2, PSA 7:2
+979 | fearow-japanese-vending-series-2-22 | PSA 10:3, PSA 9:0
+977 | shining-steelix-neo-destiny-unlimited-holo-112 | PSA 10:1, PSA 9:1, PSA 8:2, PSA 7:3
+975 | nidoqueen-japanese-mysterious-mountains-1st-edition-holo-10 | PSA 10:1
+960 | ninetales-japanese-base-expansion-pack-1st-edition-holo-104 | PSA 10:1, PSA 9:0
+960 | meganium-japanese-base-expansion-pack-1st-edition-holo-102 | PSA 10:2, PSA 9:1, PSA 8:0
+960 | koga-s-ditto-japanese-challenge-from-the-darkness-132-holo | PSA 8:2, PSA 7:3
+950 | crobat-japanese-split-earth-1st-edition-holo-9 | PSA 9:1
+945 | dark-charizard-team-rocket-unlimited-holo-4 | PSA 10:0, PSA 9:2, PSA 8:1
+937 | magikarp-japanese-base-expansion-pack-1st-edition-12 | PSA 9:0, PSA 8:0
+930 | machamp-japanese-base-expansion-pack-1st-edition-holo-121 | PSA 10:1, PSA 9:0
+930 | feraligatr-ex-unseen-forces-holo-4 | PSA 9:1, PSA 8:0
+930 | dark-crobat-neo-destiny-1st-edition-holo-2 | CGC 9:0
+925 | lanturn-japanese-wind-from-the-sea-1st-edition-holo-45 | PSA 9:2
+918 | wartortle-japanese-southern-islands-8 | PSA 8:0
+910 | tauros-japanese-vending-series-3-128 | PSA 9:3
+910 | slowpoke-japanese-wind-from-the-sea-1st-edition-31 | PSA 10:1, PSA 9:0
+910 | sabrina-s-alakazam-gym-challenge-1st-edition-holo-16 | CGC 10:0, CGC 9:0
+909 | dark-typhlosion-japanese-neo-destiny-holo-157 | PSA 8:1, PSA 7:1
+900 | vileplume-japanese-wind-from-the-sea-1st-edition-holo-4 | PSA 10:2, PSA 9:0
+900 | lapras-japanese-southern-islands-131 | PSA 8:1
+900 | golbat-japanese-vending-series-1-42 | PSA 10:2, PSA 9:0
+899 | misty-s-golduck-japanese-leaders-stadium-55-holo | PSA 10:1, PSA 7:0
+889 | wobbuffet-japanese-neo-discovery-holo-202 | PSA 8:3, PSA 7:0
+878 | dark-slowbro-legendary-collection-reverse-holo-8 | PSA 9:1, PSA 8:1, BGS 9:0
+870 | politoed-ex-ex-unseen-forces-holo-107 | PSA 9:1, PSA 8:2, PSA 7:0
+869 | rocket-s-moltres-japanese-leaders-stadium-146-holo | PSA 10:3, PSA 7:1
+860 | pidgey-japanese-vending-series-1-16 | PSA 10:3, PSA 9:3
+850 | venomoth-japanese-jungle-49-holo | PSA 10:2, PSA 7:1
+850 | ursaring-ex-unseen-forces-holo-18 | PSA 9:0
+850 | rocket-s-scyther-japanese-leaders-stadium-123-holo | PSA 7:2
+850 | dark-feraligatr-japanese-neo-destiny-holo-160 | PSA 8:0, PSA 7:0
+840 | scyther-japanese-jungle-123-holo | PSA 7:1
+840 | rockets-sneasel-ex-ex-team-rocket-returns-holo-103 | PSA 8:0, PSA 7:0
+840 | dark-alakazam-japanese-rocket-65-holo | PSA 8:3, PSA 7:1
+811 | seel-japanese-vending-series-2-86 | PSA 9:1
+800 | lose-japanese-vending-series-3 | PSA 9:0, PSA 8:0
+800 | dark-raichu-team-rocket-1st-edition-holo-83 | CGC 10:0, CGC 9:0
+800 | clefairy-base-set-shadowless-holo-5 | PSA 9:2, PSA 8:0, PSA 7:0, CGC 9:0
+799 | victreebel-japanese-wind-from-the-sea-1st-edition-holo-11 | PSA 10:1, PSA 9:0
+795 | smeargle-japanese-neo-discovery-holo-235 | PSA 9:2, PSA 8:0
+780 | pichu-neo-genesis-unlimited-holo-12 | PSA 9:1, PSA 8:0, PSA 7:1
+780 | light-togetic-japanese-neo-destiny-holo-176 | PSA 7:0
+780 | azumarill-japanese-the-town-on-no-map-1st-edition-holo-26 | PSA 9:2
+764 | erika-s-dragonair-japanese-leaders-stadium-148-holo | PSA 7:2
+758 | magmar-japanese-vending-series-3-126 | PSA 10:3, PSA 9:0
+757 | rayquaza-ex-holon-phantoms-reverse-holo-16 | PSA 9:0, PSA 8:1, PSA 7:0
+754 | poliwag-japanese-vending-series-1-60 | PSA 10:3, PSA 9:0
+750 | weepinbell-japanese-vending-series-3-70 | PSA 10:3, PSA 9:1
+750 | vaporeon-ex-ex-delta-species-holo-110 | PSA 8:3, PSA 7:0
+750 | skarmory-expedition-holo-27 | CGC 9:0
+750 | pinsir-japanese-jungle-127-holo | PSA 7:2
+750 | parasect-japanese-vending-series-1-47 | PSA 9:0
+750 | omanyte-japanese-vending-series-3-138 | PSA 9:1
+750 | nidorina-japanese-vending-series-3-30 | PSA 9:0
+750 | haunter-ex-legend-maker-reverse-holo-35 | PSA 9:1, PSA 8:1
+750 | giovanni-s-nidoking-japanese-challenge-from-the-darkness-34-holo | PSA 8:0, PSA 7:1
+750 | butterfree-japanese-neo-discovery-holo-12 | PSA 8:2
+750 | blaine-s-moltres-gym-heroes-1st-edition-holo-1 | CGC 10:0, CGC 9:0
+749 | dark-ampharos-japanese-neo-destiny-holo-181 | PSA 8:0, PSA 7:0
+734 | bellsprout-japanese-vending-series-3-69 | PSA 9:1
+720 | yanma-japanese-neo-discovery-holo-193 | PSA 8:2
+720 | ursaring-japanese-neo-discovery-holo-217 | PSA 8:1
+720 | slowking-ex-unseen-forces-holo-14 | PSA 9:0, PSA 8:0
+720 | sabrina-s-gengar-gym-heroes-unlimited-holo-14 | PSA 9:0, PSA 8:1, PSA 7:1
+702 | kabuto-legendary-collection-reverse-holo-48 | PSA 9:1, PSA 8:3, CGC 9:0
+700 | magcargo-japanese-split-earth-1st-edition-holo-20 | PSA 10:2, PSA 9:0
+700 | blastoise-base-set-2-holo-2 | PSA 9:1, PSA 7:1
+690 | lapras-fossil-1st-edition-holo-10 | CGC 10:0
+689 | houndour-neo-discovery-1st-edition-holo-5 | CGC 10:0, CGC 9:0
+676 | giovanni-s-machamp-japanese-challenge-from-the-darkness-68-holo | PSA 8:0, PSA 7:1
+667 | lt-surge-s-fearow-japanese-leaders-stadium-22-holo | PSA 10:3, PSA 7:1
+663 | tentacruel-japanese-southern-islands-73 | PSA 9:0, PSA 8:0
+660 | wobbuffet-neo-discovery-1st-edition-holo-16 | CGC 9:0
+660 | mewtwo-expedition-reverse-holo-56 | CGC 10:0
+650 | scizor-japanese-neo-discovery-holo-212 | PSA 8:1, PSA 7:0
+645 | beedrill-japanese-mysterious-mountains-1st-edition-holo-5 | PSA 10:0, PSA 9:0
+633 | venusaur-base-set-unlimited-holo-15 | PSA 10:0, PSA 9:3, CGC 10:0, CGC 9:0
+630 | rocket-s-hitmonchan-japanese-leaders-stadium-107-holo | PSA 8:3, PSA 7:2
+630 | houndour-japanese-neo-discovery-holo-228 | PSA 8:2, PSA 7:0
+630 | forretress-neo-discovery-unlimited-holo-2 | PSA 9:0, PSA 7:0
+630 | dragonite-fossil-unlimited-holo-4 | PSA 9:2, PSA 8:1, PSA 7:2
+630 | dewgong-japanese-mysterious-mountains-1st-edition-holo-25 | PSA 10:1, PSA 9:0
+630 | dark-golbat-japanese-rocket-42-holo | PSA 9:2, PSA 8:0, PSA 7:0
+630 | dark-blastoise-team-rocket-unlimited-holo-3 | PSA 9:1, PSA 8:1, PSA 7:2
+625 | dark-charmeleon-japanese-rocket-5 | PSA 10:3, PSA 9:1, PSA 8:0, PSA 7:0
+619 | crystal-golem-skyridge-reverse-holo-148 | CGC 10:0, CGC 9:0
+615 | dark-machamp-japanese-rocket-68-holo | PSA 9:3, PSA 8:0, PSA 7:2
+608 | jigglypuff-japanese-southern-islands-39 | PSA 9:2, PSA 8:2
+600 | sceptile-ex-ex-team-magma-vs-team-aqua-holo-93 | PSA 9:0, PSA 8:0, PSA 7:0
+600 | poliwrath-japanese-neo-discovery-holo-62 | PSA 8:0
+600 | lickitung-japanese-southern-islands-108 | PSA 9:1, PSA 8:1
+600 | horsea-japanese-vending-series-3-116 | PSA 9:0
+600 | dark-flareon-japanese-rocket-136 | PSA 10:2, PSA 9:3, PSA 8:1, PSA 7:0
+599 | steelix-ex-ex-unseen-forces-holo-109 | PSA 9:1, PSA 7:0
+599 | raichu-ex-holon-phantoms-reverse-holo-15 | PSA 8:0
+599 | brock-s-rhydon-japanese-leaders-stadium-112-holo | PSA 10:3, PSA 8:0
+592 | nidoran-legendary-collection-reverse-holo-83 | PSA 9:1, PSA 8:2, CGC 10:0, CGC 9:0
+588 | light-azumarill-japanese-neo-destiny-holo-184 | PSA 9:1, PSA 8:0
+588 | kabutops-japanese-fossil-141-holo | PSA 8:0, PSA 7:1
+580 | ivysaur-japanese-southern-islands-2 | PSA 9:3, PSA 8:0
+580 | gastly-ex-legend-maker-reverse-holo-52 | PSA 9:2, PSA 8:1
+576 | raichu-fossil-1st-edition-holo-14 | CGC 10:0, CGC 9:0
+576 | arbok-japanese-vending-series-3-24 | PSA 10:3, PSA 9:1
+575 | sandslash-japanese-vending-series-3-28 | PSA 10:2, PSA 9:0
+573 | dark-persian-wizards-black-star-promo-17-holo-no-hp-error | PSA 8:0, PSA 7:3
+570 | eevee-japanese-the-town-on-no-map-1st-edition-58 | PSA 9:2
+566 | walrein-ex-ex-legend-maker-holo-89 | PSA 9:3, PSA 8:2, PSA 7:3
+564 | weezing-japanese-vending-series-3-110 | PSA 9:0
+564 | rocket-s-scyther-gym-heroes-1st-edition-holo-13 | CGC 10:0, CGC 9:0
+564 | muk-japanese-fossil-89-holo | PSA 10:3, PSA 9:3, PSA 7:0
+564 | giovanni-s-persian-gym-challenge-1st-edition-holo-8 | CGC 10:0, CGC 9:0
+564 | flareon-ex-delta-species-holo-5 | PSA 8:2, PSA 7:0
+564 | dark-espeon-neo-destiny-unlimited-holo-4 | PSA 9:1, PSA 8:1, PSA 7:1
+564 | blaine-s-charizard-gym-challenge-unlimited-holo-2 | PSA 10:0, PSA 9:0, PSA 8:1, PSA 7:0
+561 | blastoise-expedition-reverse-holo-4 | CGC 9:0
+555 | dark-jolteon-japanese-rocket-135 | PSA 9:1, PSA 8:1
+552 | vileplume-japanese-base-expansion-pack-1st-edition-holo-100 | PSA 10:1, PSA 9:0
+550 | imakunis-nasty-plot-japanese-vending-series-3 | PSA 9:0, PSA 8:0
+550 | dark-slowbro-japanese-rocket-80-holo | PSA 8:3, PSA 7:1
+549 | tentacool-legendary-collection-reverse-holo-96 | CGC 9:0
+540 | rhydon-japanese-split-earth-1st-edition-holo-55 | PSA 10:1, PSA 9:0
+540 | dark-dugtrio-japanese-rocket-51-holo | PSA 8:1, PSA 7:1
+535 | machamp-ex-legend-maker-holo-9 | PSA 9:0
+525 | electrode-japanese-jungle-101-holo | PSA 7:0
+525 | dark-magneton-japanese-rocket-82-holo | PSA 8:1, PSA 7:0
+525 | dark-crobat-japanese-neo-destiny-holo-169 | PSA 8:0
+516 | golduck-legendary-collection-reverse-holo-43 | CGC 10:0, CGC 9:0
+506 | mysterious-fossil-legendary-collection-reverse-holo-109 | PSA 8:2, CGC 9:0
+504 | dark-vileplume-japanese-rocket-45-holo | PSA 10:2, PSA 9:3, PSA 8:0, PSA 7:0
+500 | pokemon-machine-japanese-vending-series-3 | PSA 10:0, PSA 9:2, PSA 8:0
+500 | ho-oh-ex-unseen-forces-reverse-holo-27 | PSA 9:1, PSA 8:2
+500 | hitmonchan-base-set-shadowless-holo-7 | PSA 9:2, PSA 8:1, CGC 9:0
+500 | exeggutor-japanese-southern-islands-103 | PSA 8:2
+500 | dark-dragonite-legendary-collection-holo-5 | CGC 9:0
+500 | alakazam-japanese-base-set-65-holo | CGC 9:0
