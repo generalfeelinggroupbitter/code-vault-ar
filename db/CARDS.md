@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34762 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34801 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5143,9 +5143,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-06-27 at $35,000
 
 ## 1999 Pokémon Base Set 1st Edition Clefairy #5/102 Holo
-`clefairy-base-set-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+`clefairy-base-set-1st-edition-holo-5` · checked 2026-12-07 · Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $72,000
+- **PSA 9**: 9 sales, newest 2026-11-30 at $4,888
+- **PSA 8**: 8 sales, newest 2026-09-15 at $1,300
+- **PSA 7**: 7 sales, newest 2026-10-18 at $820
+- **PSA 6**: 2 sales, newest 2026-11-12 at $401
+- **PSA 5**: 5 sales, newest 2026-11-07 at $370
+- **PSA 4**: 2 sales, newest 2026-05-17 at $305
+- **PSA 3**: 3 sales, newest 2026-09-13 at $252
+- **PSA 2**: 2 sales, newest 2026-10-25 at $325
+- PSA 1: *none found*
+- CGC 10: *none found*
+- CGC 9.5: *none found*
+- CGC 9: *none found*
+- **CGC 7**: 1 sale, newest 2026-10-18 at $750
+- BGS 10: *none found*
+- BGS 9.5: *none found*
+- BGS 9: *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $300
 
 ## 1999 Pokémon Base Set 1st Edition Gyarados #6/102 Holo
@@ -20051,10 +20067,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-08-02 at $93
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
-`naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-04 · eBay, Alt
+`naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-07 · eBay, Alt
 
 - **PSA 10**: 1 sale, newest 2026-06-22 at $3,000
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
 - **PSA 6**: 2 sales, newest 2026-12-02 at $1,510
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- CGC 10: *none found*
+- CGC 9.5: *none found*
+- CGC 9: *none found*
+- BGS 10: *none found*
+- BGS 9.5: *none found*
+- BGS 9: *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
 
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229
@@ -21895,9 +21925,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 20 sales, newest 2025-08-02 at $280
 
 ## 2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle
-`ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-02 · eBay (3-year), Fanatics
+`ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-07 · eBay (3-year), Fanatics
 
 - **PSA 10**: 6 sales, newest 2026-07-28 at $65
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
+- PSA 4: *none found*
+- PSA 3: *none found*
+- PSA 2: *none found*
+- PSA 1: *none found*
+- CGC 10: *none found*
+- CGC 9.5: *none found*
+- CGC 9: *none found*
+- BGS 10: *none found*
+- BGS 9.5: *none found*
+- BGS 9: *none found*
 - **Raw**: 3 sales, newest 2026-04-26 at $22
 
 ## 2024 Pokémon Japanese Crimson Haze Eevee #78 AR
