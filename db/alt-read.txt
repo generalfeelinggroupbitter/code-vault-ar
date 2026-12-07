@@ -515,3 +515,17 @@ luxray-gl-lv-x-platinum-rising-rivals-109-holo | CGC 9 | ALT-READ | 2026-12-07
 luxray-gl-lv-x-platinum-rising-rivals-109-holo | CGC 8.5 | ALT-READ | 2026-12-07
 luxray-gl-lv-x-platinum-rising-rivals-109-holo | CGC 8 | ALT-READ | 2026-12-07
 luxray-gl-lv-x-platinum-rising-rivals-109-holo | ALT-DONE | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | PSA 10 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | PSA 9 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | PSA 8.5 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | PSA 8 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | BGS 9.5 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | BGS 9 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | BGS 8.5 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | BGS 8 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | CGC 10 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | CGC 9.5 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | CGC 9 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | CGC 8.5 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | CGC 8 | ALT-READ | 2026-12-07
+gengar-lv-x-platinum-arceus-97-holo | ALT-DONE | 2026-12-07
