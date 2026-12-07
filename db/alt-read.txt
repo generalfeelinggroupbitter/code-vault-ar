@@ -191,3 +191,13 @@ alakazam-japanese-base-set-no-rarity-65-holo | CGC 9 | ALT-READ | 2026-12-07
 alakazam-japanese-base-set-no-rarity-65-holo | CGC 8.5 | ALT-READ | 2026-12-07
 alakazam-japanese-base-set-no-rarity-65-holo | CGC 8 | ALT-READ | 2026-12-07
 alakazam-japanese-base-set-no-rarity-65-holo | ALT-DONE | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | PSA 10 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | PSA 9 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | PSA 8.5 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | PSA 8 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | BGS 9 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | CGC 10 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | CGC 9 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | CGC 8.5 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | CGC 8 | ALT-READ | 2026-12-07
+bulbasaur-japanese-base-set-no-rarity-1 | ALT-DONE | 2026-12-07
