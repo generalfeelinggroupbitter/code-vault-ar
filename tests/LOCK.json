@@ -31,5 +31,6 @@
  "030_sales_source_label.py": "7e217a57d622b0f5d21e5c62eaed9284fcc7bd4121087118159fa0ae444eddf6",
  "031_market_old_sale_plus_steps.py": "cfed9d994efeeab21d10cbe5b6d6822e01dc7d68318bc14110d97ae0f00ffb5a",
  "032_market_thin_sale_stands.py": "108326a197bd7e95fd2f7cf54ca656ae9184eb6924bccb0d23e58be86dc456be",
- "033_hand_set_price.py": "1b35f7320ede0f85a0a5a253383dbb45512769d64cb482fb95d72a3029a85106"
+ "033_hand_set_price.py": "1b35f7320ede0f85a0a5a253383dbb45512769d64cb482fb95d72a3029a85106",
+ "034_hand_set_matches_slab.py": "3390f90e173b05d87bc8b82b7042173a332b6b8bdf33ac46318549ec660c9d2e"
 }

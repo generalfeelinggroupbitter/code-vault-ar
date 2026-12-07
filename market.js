@@ -40,7 +40,7 @@
   }
 
   /* Hand-set prices for one-off cards (owner, 7 Dec 2026). */
-  const HAND_SET = [{ re: /disco.*holo test print.*shadowless|shadowless.*disco.*holo test print/i, grade: "CGC AU", usd: 23100, note: "Set by the owner: the CGC Pristine 10 sold for $300,000 (Oct 2026) and only 13 copies are graded by CGC in total, so about 1/13 of it: roughly $23,100. An estimate, not a sale. The two older CGC AU sales ($11,250 and $18,500, Mar and Apr 2026) are over 6 months old." }];
+  const HAND_SET = [{ re: /(?=.*disco)(?=.*charizard)(?=.*test print)|6089193004/i, grade: "CGC AU", usd: 23100, note: "Set by the owner: the CGC Pristine 10 sold for $300,000 (Oct 2026) and only 13 copies are graded by CGC in total, so about 1/13 of it: roughly $23,100. An estimate, not a sale. The two older CGC AU sales ($11,250 and $18,500, Mar and Apr 2026) are over 6 months old." }];
   function of(d, upTo) {   // upTo (YYYY-MM-DD): the market as it stood on that day
     if (!d) return null;
     const G = String(d.grader || "").trim(), me = (G + " " + (d.grade || "")).trim().toLowerCase(), my = num(d.grade), ref = upTo ? time(upTo) + DAY : Date.now();
@@ -59,7 +59,7 @@
         meta: six.length > 1 ? "last " + six.length + " sales · newest weigh most · 6 months" : "from the only sale in 6 months",
         basis: "Weighted average of the last " + (six.length === 1 ? "sale" : six.length + " sales") + " in " + (G + " " + (d.grade || "")).trim() + " from the last 6 months (sales from the last 2 months count 3x, 2 to 4 months 2x, older 1x): " + six.map((x) => money(x.usd) + " (" + nice(x.d) + ")").join(", ") + "." + blend }); }
     // hand-set price (owner, 7 Dec 2026): only when this grade has no sale in the last 6 months. A real recent sale always wins.
-    const hs = HAND_SET.find((h) => h.re.test(String(d.name || "")) && h.grade.toLowerCase() === me);
+    const hay = ["name", "sub", "label", "cert", "certNo", "title", "set"].map((k) => JSON.stringify(d[k] || "")).join(" "), hs = HAND_SET.find((h) => h.re.test(hay) && h.grade.toLowerCase() === me);
     if (hs) return pack("set", hs.usd, [], { text: "~" + money(hs.usd), label: "Estimate · set price", cap: "Estimate", sub: "set from the card's rarity", meta: "no sale in 6 months · set from rarity", basis: hs.note });
     // this grade's older sales (last 5 within 12 months of its newest)
     const old = mine.length ? mine.filter((x) => time(mine[0].d) - time(x.d) <= 365 * DAY).slice(0, 5) : [];
