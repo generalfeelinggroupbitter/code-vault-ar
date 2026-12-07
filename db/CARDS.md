@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2717 cards, 33764 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2717 cards, 33776 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21571,9 +21571,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2025 Pokémon Destined Rivals Cynthia's Garchomp ex #232 Special Illustration Rare
 `cynthias-garchomp-ex-destined-rivals-special-illustration-rare-232` · checked 2026-12-07 · -
 
-- **PSA 10**: 65 sales, newest 2026-11-15 at $330
-- **PSA 9**: 18 sales, newest 2026-12-06 at $140
-- **CGC 10**: 1 sale, newest 2026-12-04 at $206
+- **PSA 10**: 68 sales, newest 2026-12-06 at $305
+- **PSA 9**: 20 sales, newest 2026-12-06 at $140
+- **CGC 10**: 2 sales, newest 2026-12-04 at $206
+- **CGC 9**: 1 sale, newest 2026-11-30 at $115
 
 ## 2025 Pokémon Destined Rivals Ethan's Adventure #236 Special Illustration Rare
 `ethans-adventure-destined-rivals-special-illustration-rare-236` · checked 2026-12-07 · -
@@ -21583,9 +21584,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2025 Pokémon Destined Rivals Ethan's Ho-Oh ex #230 Special Illustration Rare
 `ethans-ho-oh-ex-destined-rivals-special-illustration-rare-230` · checked 2026-12-07 · -
 
-- **PSA 10**: 63 sales, newest 2026-11-15 at $269
+- **PSA 10**: 64 sales, newest 2026-12-01 at $245
 - **PSA 9**: 12 sales, newest 2026-12-06 at $130
-- **CGC 10**: 2 sales, newest 2026-11-25 at $232
+- **CGC 10**: 3 sales, newest 2026-12-04 at $232
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $89
 
 ## 2025 Pokémon Destined Rivals Team Rocket's Crobat ex #234 Special Illustration Rare
 `team-rockets-crobat-ex-destined-rivals-special-illustration-rare-234` · checked 2026-12-07 · -
@@ -21619,8 +21621,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2025 Pokémon Destined Rivals Team Rocket's Nidoking ex #233 Special Illustration Rare
 `team-rockets-nidoking-ex-destined-rivals-special-illustration-rare-233` · checked 2026-12-07 · -
 
-- **PSA 10**: 52 sales, newest 2026-11-15 at $161
-- **PSA 9**: 10 sales, newest 2026-12-03 at $76
+- **PSA 10**: 53 sales, newest 2026-12-01 at $195
+- **PSA 9**: 11 sales, newest 2026-12-03 at $76
 - **CGC 10**: 2 sales, newest 2026-12-01 at $150
 
 ## 2025 Pokémon Japanese Battle Partners Articuno #102 AR

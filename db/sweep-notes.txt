@@ -571,3 +571,5 @@ Sweep notes (updated 2026-12-07 ~07:30 SGT sandbox clock)
   PROBLEM FOR OWNER: Mewtwo 231 is at the 120-sale cap (dbtool.py line 157 keeps newest 120; new sales would push out Jun-Jul 2025 sales). I did NOT add ~40 Mewtwo rows this shift (PSA 10 27 Oct-1 Nov offsets 650, PSA 9 14-20 Nov, CGC 10 $302-$400 Nov-Dec 2026). Raise the cap to ~300 and these can be added.
   NOT yet: eBay PSA 10 offset 700+ (27 Oct back to Jun 2025, check gap vs offsets 0-300), PSA 9 offsets 150+, PSA 8, CGC offset 50; Alt set search; Fanatics, Goldin, Heritage set pages.
   High-price (>2x) sales kept with note this shift: 0 new.
+  121st shift later: Fanatics set search 'title=destined rivals sir' page 1 (30 Nov-6 Dec 2026) saved (non-Mewtwo). Alt set search renders no rows in page text (only filters; skip). Heritage/Goldin not run. DESTINED RIVALS MARKED DONE (sets-done, 9 cards) by the 3-shift done rule; skipped: eBay PSA 10 offset 700+, PSA 9 offset 150+, PSA 8, CGC offset 50, Alt, Goldin, Heritage, all Mewtwo rows added after the 120 cap.
+  NEXT: SV Black Star Promos (2023) (sets-next).
