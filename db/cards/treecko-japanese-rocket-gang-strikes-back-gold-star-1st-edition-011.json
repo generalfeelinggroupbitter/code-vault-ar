@@ -24,7 +24,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-07",
  "sales": [
   {
    "d": "2026-11-09",
@@ -45,10 +45,34 @@
    "v": "Heritage (auction, final price)"
   },
   {
+   "d": "2026-05-10",
+   "g": "PSA 9",
+   "usd": 4800,
+   "v": "eBay (auction, 22 bids)"
+  },
+  {
    "d": "2025-11-11",
    "g": "PSA 10",
    "usd": 10400,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-29",
+   "g": "PSA 9",
+   "usd": 2390,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-14",
+   "g": "PSA 9",
+   "usd": 1000,
+   "v": "eBay (auction, 28 bids)"
   }
- ]
+ ],
+ "noSales": [
+  "PSA 7",
+  "PSA 6",
+  "PSA 5"
+ ],
+ "note": "eBay PSA 7 $4,200 (12 Aug 2026) does not say 1st Edition, so left out; PSA 7/6/5 not found for 1st Edition. Alt not checked for these grades."
 }

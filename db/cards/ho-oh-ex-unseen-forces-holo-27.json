@@ -16,15 +16,99 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-03",
+   "g": "PSA 7",
+   "usd": 125,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 6",
+   "usd": 89.75,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 395.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 6",
+   "usd": 150,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 8",
+   "usd": 450,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-09-22",
    "g": "PSA 10",
    "usd": 55000,
    "v": "eBay"
   },
   {
+   "d": "2026-08-25",
+   "g": "PSA 6",
+   "usd": 67,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "PSA 8",
+   "usd": 159.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-05",
+   "g": "PSA 6",
+   "usd": 30,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-02-18",
    "g": "PSA 9",
    "usd": 387,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-12",
+   "g": "PSA 5",
+   "usd": 49.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-23",
+   "g": "PSA 6",
+   "usd": 47.38,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-27",
+   "g": "PSA 6",
+   "usd": 20.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-19",
+   "g": "PSA 6",
+   "usd": 45,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-07",
+   "g": "PSA 5",
+   "usd": 60,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-24",
+   "g": "PSA 7",
+   "usd": 30,
    "v": "eBay (auction)"
   }
  ],
@@ -34,16 +118,16 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-07",
  "lang": "en",
  "nonHolo": false,
  "searched": [
-  "eBay",
-  "Goldin",
   "Alt",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
- "note": "PSA 10 $55,000 on 2026-09-22 is far above PSA 9 $387; eBay title says \"COSMOS #27 HO-OH-HOLO\", lot page not checked",
+ "note": "PSA 10 $55,000 on 2026-09-22 is far above PSA 9 $387; eBay title says \"COSMOS #27 HO-OH-HOLO\", lot page not checked PSA 7 $125 (3 Dec 2026) is more than 2x the only other PSA 7 sale ($30, May 2024); kept, lot page not checked. Reverse-foil copies left out.",
  "story": [
   [
    "Origin",

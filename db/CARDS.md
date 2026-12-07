@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34846 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34905 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4089,10 +4089,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-06 at $13
 
 ## 1998 Pokémon Japanese Vending Mail-In Masaki Promo Machamp #68 Holo
-`machamp-japanese-vending-masaki-mail-in-promo-68-holo` · checked 2026-12-04 · Alt
+`machamp-japanese-vending-masaki-mail-in-promo-68-holo` · checked 2026-12-07 · Alt
 
 - **PSA 10**: 1 sale, newest 2026-11-19 at $51,300
 - **PSA 9**: 2 sales, newest 2026-11-29 at $2,308
+- **PSA 8**: 1 sale, newest 2024-03-13 at $199
+- PSA 7: *none found*
 - **PSA 6**: 1 sale, newest 2026-12-02 at $700
 - **PSA 5**: 1 sale, newest 2026-11-22 at $560
 - **PSA 4**: 1 sale, newest 2026-11-22 at $360
@@ -5167,7 +5169,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $300
 
 ## 1999 Pokémon Base Set 1st Edition Gyarados #6/102 Holo
-`gyarados-base-set-1st-edition-holo-6` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
+`gyarados-base-set-1st-edition-holo-6` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
 
 - **PSA 10**: 8 sales, newest 2026-11-30 at $40,000
 - **PSA 9**: 5 sales, newest 2026-11-16 at $4,560
@@ -5177,6 +5179,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2025-07-11 at $311
 - **PSA 4**: 3 sales, newest 2026-11-29 at $510
 - **PSA 3**: 2 sales, newest 2026-11-25 at $418
+- PSA 2: *none found*
+- **PSA 1**: 3 sales, newest 2026-04-28 at $750
 - **CGC 10**: 1 sale, newest 2024-12-07 at $3,000
 - **CGC 9**: 3 sales, newest 2025-11-05 at $1,688
 - **CGC 8.5**: 1 sale, newest 2025-07-09 at $781
@@ -14881,10 +14885,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2025-08-16 at $2,500
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo 1st Edition
-`torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020` · checked 2026-12-05 · -
+`torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020` · checked 2026-12-07 · -
 
 - **PSA 10**: 2 sales, newest 2026-06-27 at $52,500
 - **PSA 9**: 1 sale, newest 2026-03-17 at $11,000
+- PSA 8: *none found*
+- **PSA 7**: 1 sale, newest 2025-08-31 at $2,975
+- **PSA 6**: 1 sale, newest 2025-08-17 at $2,801
+- **PSA 5**: 3 sales, newest 2026-12-05 at $8,300
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo Unlimited
 `torchic-japanese-rocket-gang-strikes-back-gold-star-020` · checked 2026-12-05 · -
@@ -14894,10 +14902,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-06 at $15,000
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo 1st Edition
-`treecko-japanese-rocket-gang-strikes-back-gold-star-1st-edition-011` · checked 2026-12-05 · -
+`treecko-japanese-rocket-gang-strikes-back-gold-star-1st-edition-011` · checked 2026-12-07 · -
 
 - **PSA 10**: 3 sales, newest 2026-11-09 at $48,000
+- **PSA 9**: 3 sales, newest 2026-05-10 at $4,800
 - **PSA 8**: 1 sale, newest 2026-11-09 at $4,680
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo Unlimited
 `treecko-japanese-rocket-gang-strikes-back-gold-star-011` · checked 2026-12-05 · -
@@ -16115,10 +16127,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-02-28 at $122
 
 ## 2005 Pokémon EX Unseen Forces Ho-Oh #27 Holo
-`ho-oh-ex-unseen-forces-holo-27` · checked 2026-12-05 · eBay, Goldin, Heritage
+`ho-oh-ex-unseen-forces-holo-27` · checked 2026-12-07 · eBay, Goldin, Heritage
 
 - **PSA 10**: 1 sale, newest 2026-09-22 at $55,000
 - **PSA 9**: 1 sale, newest 2026-02-18 at $387
+- **PSA 8**: 3 sales, newest 2026-11-15 at $395
+- **PSA 7**: 2 sales, newest 2026-12-03 at $125
+- **PSA 6**: 7 sales, newest 2026-12-02 at $90
+- **PSA 5**: 2 sales, newest 2026-02-12 at $50
 
 ## 2005 Pokémon EX Unseen Forces Ho-Oh #27 Reverse Holo
 `ho-oh-ex-unseen-forces-reverse-holo-27` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -18138,7 +18154,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-05-31 at $910
 
 ## 2006 Pokémon EX Legend Maker Regirock #91 Gold Star Holo
-`regirock-ex-legend-maker-gold-star-holo-91` · checked 2026-12-06 · eBay, Fanatics, Heritage, Goldin
+`regirock-ex-legend-maker-gold-star-holo-91` · checked 2026-12-07 · eBay, Fanatics, Heritage, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-10-16 at $50,000
 - **PSA 9**: 4 sales, newest 2026-10-02 at $5,999
@@ -18146,7 +18162,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 4 sales, newest 2026-10-18 at $2,850
 - **PSA 6**: 5 sales, newest 2026-11-01 at $2,025
 - **PSA 5**: 2 sales, newest 2026-11-03 at $1,500
-- **PSA 2**: 1 sale, newest 2024-06-19 at $180
+- **PSA 4**: 3 sales, newest 2026-10-01 at $1,075
+- **PSA 3**: 3 sales, newest 2026-08-09 at $1,000
+- **PSA 2**: 3 sales, newest 2026-08-12 at $830
+- **PSA 1**: 6 sales, newest 2026-09-08 at $1,020
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $5,000
 - **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $2,640
 
@@ -19564,10 +19583,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-01 at $455
 
 ## 2007 Pokémon POP Series 6 Piplup #15 Holo
-`piplup-pop-series-6-holo-15` · checked 2026-12-05 · -
+`piplup-pop-series-6-holo-15` · checked 2026-12-07 · -
 
 - **PSA 10**: 2 sales, newest 2026-10-13 at $18,500
-- **PSA 9**: 1 sale, newest 2026-09-25 at $1,700
+- **PSA 9**: 5 sales, newest 2026-10-07 at $3,000
+- **PSA 8**: 5 sales, newest 2026-10-15 at $1,508
+- **PSA 7**: 4 sales, newest 2026-10-15 at $750
+- **PSA 6**: 2 sales, newest 2026-09-02 at $40
+- PSA 5: *none found*
+- **PSA 4**: 1 sale, newest 2025-09-17 at $20
+- **PSA 3**: 1 sale, newest 2025-05-23 at $9
+- **PSA 1**: 2 sales, newest 2026-09-25 at $120
 
 ## 2007 Pokémon POP Series 6 Turtwig #17 Holo
 `turtwig-pop-series-6-holo-17` · checked 2026-12-05 · -

@@ -23,9 +23,39 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 1508,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 7",
+   "usd": 750,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-13",
    "g": "PSA 10",
    "usd": 18500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 3000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 1",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 9",
+   "usd": 1700,
    "v": "eBay (fixed price)"
   },
   {
@@ -35,21 +65,105 @@
    "v": "eBay (fixed price)"
   },
   {
-   "d": "2026-09-25",
+   "d": "2026-09-02",
+   "g": "PSA 6",
+   "usd": 39.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "PSA 7",
+   "usd": 30,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-02",
+   "g": "PSA 6",
+   "usd": 25.52,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "PSA 1",
+   "usd": 84,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-26",
+   "g": "PSA 8",
+   "usd": 21,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-20",
+   "g": "PSA 7",
+   "usd": 29,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-17",
+   "g": "PSA 4",
+   "usd": 19.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-17",
    "g": "PSA 9",
-   "usd": 1700,
-   "v": "eBay (buy now)"
+   "usd": 88.34,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-23",
+   "g": "PSA 3",
+   "usd": 9,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-25",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-04",
+   "g": "PSA 7",
+   "usd": 11.62,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-25",
+   "g": "PSA 9",
+   "usd": 19.99,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-31",
+   "g": "PSA 8",
+   "usd": 10.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-19",
+   "g": "PSA 8",
+   "usd": 12.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-01-19",
+   "g": "PSA 8",
+   "usd": 15.5,
+   "v": "eBay (auction)"
   }
  ],
  "searched": [
-  "eBay",
-  "Fanatics",
   "Alt",
+  "Fanatics",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
- "asOf": "2026-12-05",
- "note": "High-price note: PSA 10 $50,000 (2026-09-25, eBay fixed price, title says Cosmos Holo, pop 2) and $18,500 (2026-10-13, eBay fixed price, pop 3) are far more than 2x the PSA 9 sales ($1,700); no other PSA 10 sale on file. Kept as real sales read from the eBay sold list, lot page not checked.",
+ "asOf": "2026-12-07",
+ "note": "High-price note: PSA 10 $50,000 (2026-09-25, eBay fixed price, title says Cosmos Holo, pop 2) and $18,500 (2026-10-13, eBay fixed price, pop 3) are far more than 2x the PSA 9 sales ($1,700); no other PSA 10 sale on file. Kept as real sales read from the eBay sold list, lot page not checked. Late-2026 sales are far above older ones and kept per owner rule, lot pages not checked: PSA 8 $1,508 (15 Oct 2026; others $10-$21), PSA 7 $750 (15 Oct 2026; others $12-$30), PSA 9 $1,700/$3,000 (Sep/Oct 2026; others $20-$88). BIG SWIRL copies and Pop Series 8 left out.",
  "story": [
   [
    "Origin",
@@ -59,5 +173,8 @@
    "Collector note",
    "Piplup, Chimchar and Turtwig were the commons that got holo versions, found only in value packs. The set is also odd for having no rare at #17; a Japanese Lucario LV.X promo came in a tin instead."
   ]
+ ],
+ "noSales": [
+  "PSA 5"
  ]
 }

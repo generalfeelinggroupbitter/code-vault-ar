@@ -24,8 +24,20 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-07",
  "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 5",
+   "usd": 8300,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "PSA 5",
+   "usd": 5800,
+   "v": "eBay (auction)"
+  },
   {
    "d": "2026-06-27",
    "g": "PSA 10",
@@ -39,10 +51,32 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-08-31",
+   "g": "PSA 7",
+   "usd": 2975,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-17",
+   "g": "PSA 6",
+   "usd": 2801,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-26",
+   "g": "PSA 5",
+   "usd": 800,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-03-17",
    "g": "PSA 10",
    "usd": 7000,
    "v": "eBay (fixed price)"
   }
- ]
+ ],
+ "noSales": [
+  "PSA 8"
+ ],
+ "note": "PSA 5: $8,300 (5 Dec 2026, 38 bids) and $5,800 are far above the $800 PSA 5 of Apr 2025; kept, lot pages not checked. eBay PSA 8 rows ($14,000-$18,100, Aug-Sep 2026) do not say 1st Edition, so were left out; Alt not checked for PSA 8."
 }

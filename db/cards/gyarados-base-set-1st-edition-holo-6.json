@@ -139,6 +139,12 @@
    "v": "Goldin (auction, 21 bids)"
   },
   {
+   "d": "2026-04-28",
+   "g": "PSA 1",
+   "usd": 750,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-04-27",
    "g": "PSA 8",
    "usd": 1769,
@@ -155,6 +161,12 @@
    "g": "CGC 7",
    "usd": 968.75,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-03-06",
+   "g": "PSA 1",
+   "usd": 500,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-02-04",
@@ -179,6 +191,12 @@
    "g": "CGC 9",
    "usd": 1687.5,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-08-25",
+   "g": "PSA 1",
+   "usd": 420.69,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-08-03",
@@ -337,7 +355,9 @@
    "v": "Heritage (auction)"
   }
  ],
- "noSales": [],
+ "noSales": [
+  "PSA 2"
+ ],
  "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
  "sources": [
   "Alt",
@@ -346,15 +366,15 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "eBay",
   "Fanatics",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "pop": [
   [
