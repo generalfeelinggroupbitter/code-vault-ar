@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 47912 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 47956 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19032,10 +19032,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mesprit-mysterious-treasures-14-holo` · checked 2026-12-07 · -
 > ⚠️ PSA 9 sale of $250 on 2026-09-09 is far from the usual $1,032 (left out of the price)
 
-- **PSA 10**: 1 sale, newest 2026-10-16 at $18,000
-- **PSA 9**: 7 sales, newest 2026-11-05 at $660
-- **PSA 8**: 4 sales, newest 2026-10-19 at $628
-- **CGC 9**: 1 sale, newest 2026-11-12 at $143
+- **PSA 10**: 3 sales, newest 2026-10-16 at $18,000
+- **PSA 9**: 24 sales, newest 2026-11-05 at $660
+- **PSA 8**: 18 sales, newest 2026-11-05 at $218
+- **CGC 10**: 2 sales, newest 2026-06-21 at $115
+- **CGC 9**: 5 sales, newest 2026-11-12 at $143
+- **CGC 8.5**: 5 sales, newest 2026-09-24 at $40
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Raichu #15 Holo
 `raichu-mysterious-treasures-holo-15` · checked 2026-12-07 · -
