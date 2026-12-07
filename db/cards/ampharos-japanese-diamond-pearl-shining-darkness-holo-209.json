@@ -1,0 +1,28 @@
+{
+ "id": "ampharos-japanese-diamond-pearl-shining-darkness-holo-209",
+ "name": "Pokémon Japanese Diamond & Pearl Shining Darkness Ampharos Holo #209",
+ "game": "pokemon",
+ "match": [
+  "AMPHAROS",
+  "JAPANESE",
+  "SHINING DARKNESS"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 1926.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
