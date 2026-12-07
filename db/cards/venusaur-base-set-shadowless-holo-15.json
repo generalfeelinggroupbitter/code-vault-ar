@@ -162,6 +162,234 @@
    "g": "PSA 1",
    "usd": 203,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 3",
+   "usd": 199.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 3",
+   "usd": 215.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 3",
+   "usd": 155.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "PSA 6",
+   "usd": 305.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 6",
+   "usd": 399.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-06-26",
+   "g": "PSA 6",
+   "usd": 350.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-06-10",
+   "g": "PSA 6",
+   "usd": 315.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "PSA 3",
+   "usd": 209.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-04-22",
+   "g": "PSA 3",
+   "usd": 225.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "PSA 6",
+   "usd": 419.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-24",
+   "g": "PSA 6",
+   "usd": 380.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 3",
+   "usd": 135.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-13",
+   "g": "PSA 6",
+   "usd": 372.06,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 6",
+   "usd": 360.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 6",
+   "usd": 349.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 3",
+   "usd": 127.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-25",
+   "g": "PSA 3",
+   "usd": 161.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-09",
+   "g": "PSA 6",
+   "usd": 227.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-02",
+   "g": "PSA 3",
+   "usd": 140.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 6",
+   "usd": 285.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-12-16",
+   "g": "PSA 3",
+   "usd": 113.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-01",
+   "g": "PSA 3",
+   "usd": 120.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-19",
+   "g": "PSA 3",
+   "usd": 145.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-09-03",
+   "g": "PSA 6",
+   "usd": 395.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-24",
+   "g": "PSA 3",
+   "usd": 150.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-16",
+   "g": "PSA 2",
+   "usd": 74.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-05-31",
+   "g": "PSA 3",
+   "usd": 150.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-05-07",
+   "g": "PSA 3",
+   "usd": 110.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-03-20",
+   "g": "PSA 3",
+   "usd": 119.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-11-03",
+   "g": "PSA 3",
+   "usd": 78.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-09-09",
+   "g": "PSA 3",
+   "usd": 81.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-25",
+   "g": "PSA 3",
+   "usd": 83.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-20",
+   "g": "PSA 6",
+   "usd": 250.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-08-17",
+   "g": "PSA 6",
+   "usd": 262.3,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-08-17",
+   "g": "PSA 6",
+   "usd": 150.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-08-14",
+   "g": "PSA 6",
+   "usd": 137.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-09",
+   "g": "PSA 3",
+   "usd": 139.9,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-01-01",
+   "g": "PSA 3",
+   "usd": 129.99,
+   "v": "eBay (fixed price, sold)"
   }
  ],
  "noSales": [],
@@ -170,12 +398,13 @@
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "story": [
   [
