@@ -726,3 +726,32 @@ palkia-lv-x-japanese-dp-1st-edition-holo-promo | CGC 9 | ALT-READ | 2026-12-07
 palkia-lv-x-japanese-dp-1st-edition-holo-promo | CGC 8.5 | ALT-READ | 2026-12-07
 palkia-lv-x-japanese-dp-1st-edition-holo-promo | CGC 8 | ALT-READ | 2026-12-07
 palkia-lv-x-japanese-dp-1st-edition-holo-promo | ALT-DONE | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | PSA 10 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | PSA 9 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | PSA 8.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | PSA 8 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | BGS 9.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | BGS 9 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | BGS 8.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | BGS 8 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | CGC 10 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | CGC 9.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | CGC 9 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | CGC 8.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | CGC 8 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-113-holo | ALT-DONE | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | PSA 10 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | PSA 9 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | PSA 8.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | PSA 8 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | PSA 6 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | BGS 9.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | BGS 9 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | BGS 8.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | BGS 8 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | CGC 10 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | CGC 9.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | CGC 9 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | CGC 8.5 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | CGC 8 | ALT-READ | 2026-12-07
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | ALT-DONE | 2026-12-07

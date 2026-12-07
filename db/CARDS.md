@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2951 cards, 44738 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2953 cards, 44759 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20799,6 +20799,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - BGS 9.5: *none found*
 - BGS 9: *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
+
+## 2010 Pokémon HeartGold & SoulSilver #113 Lugia LEGEND (top half) Holo
+`lugia-legend-heartgold-soulsilver-113-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $7,200
+- **PSA 9**: 4 sales, newest 2026-12-06 at $1,400
+- **PSA 8**: 2 sales, newest 2026-11-15 at $580
+- **CGC 8.5**: 1 sale, newest 2026-12-05 at $704
+- **CGC 8**: 1 sale, newest 2026-11-16 at $265
+
+## 2010 Pokémon HeartGold & SoulSilver #114 Lugia LEGEND (bottom half) Holo
+`lugia-legend-heartgold-soulsilver-114-bottom-half-holo` · checked 2026-12-07 · -
+
+- **PSA 9**: 3 sales, newest 2026-12-06 at $3,550
+- **PSA 8**: 3 sales, newest 2026-12-03 at $600
+- **PSA 6**: 1 sale, newest 2026-11-22 at $400
+- **CGC 9**: 1 sale, newest 2026-11-02 at $860
+- **CGC 8.5**: 1 sale, newest 2026-12-05 at $720
+- **CGC 8**: 2 sales, newest 2026-11-30 at $425
 
 ## 2010 Pokémon HeartGold & SoulSilver Promo Suicune #HGSS21 Holo
 `suicune-hgss-promo-hgss21-holo` · checked 2026-12-07 · -
