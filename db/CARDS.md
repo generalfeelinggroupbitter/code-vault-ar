@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38504 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38559 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8550,12 +8550,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-30 at $516
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Dragonite #5/82 Holo
-`dark-dragonite-team-rocket-unlimited-holo-5` · checked 2026-12-04 · Alt, Fanatics
+`dark-dragonite-team-rocket-unlimited-holo-5` · checked 2026-12-07 · Alt, Fanatics
+> ⚠️ PSA 3 sale of $20 on 2026-09-18 is far from the usual $125 (left out of the price)
+> ⚠️ PSA 9 sale of $48 on 2025-06-07 is far from the usual $302 (left out of the price)
+> ⚠️ PSA 1 sells above PSA 3 ($274 vs $129): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 4 ($274 vs $90): check those sales are this card and grade
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $9,000
+- **PSA 9**: 10 sales, newest 2025-08-29 at $350
 - **PSA 8**: 2 sales, newest 2026-12-01 at $270
 - **PSA 7**: 1 sale, newest 2026-11-30 at $180
 - **PSA 6**: 1 sale, newest 2026-12-01 at $123
+- **PSA 5**: 1 sale, newest 2026-03-05 at $97
+- **PSA 4**: 9 sales, newest 2026-08-19 at $92
+- **PSA 3**: 21 sales, newest 2026-11-01 at $102
+- PSA 2: *none found*
+- **PSA 1**: 14 sales, newest 2026-10-31 at $130
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Dugtrio #6/82 Holo
 `dark-dugtrio-team-rocket-unlimited-holo-6` · checked 2026-12-04 · Fanatics
