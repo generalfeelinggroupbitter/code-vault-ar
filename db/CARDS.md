@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34398 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34443 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14618,10 +14618,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-30 at $436,488
 - **PSA 9**: 2 sales, newest 2026-11-16 at $28,800
 - **PSA 8**: 2 sales, newest 2026-12-02 at $15,050
+- **PSA 7**: 21 sales, newest 2026-09-27 at $20,090
+- **PSA 6**: 18 sales, newest 2026-11-08 at $7,700
 - **PSA 5**: 1 sale, newest 2026-11-23 at $5,280
 - **PSA 4**: 1 sale, newest 2026-11-30 at $4,800
 - **PSA 3**: 1 sale, newest 2024-06-19 at $375
 - **PSA 2**: 1 sale, newest 2026-12-02 at $4,600
+- **PSA 1**: 6 sales, newest 2026-11-03 at $6,100
 - **BGS 8**: 1 sale, newest 2026-11-16 at $6,900
 - **PSA 8.5**: 1 sale, newest 2026-11-29 at $18,300
 
@@ -23165,6 +23168,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Venusaur 15/102 "8-Bit" Holo Test Print, Base Set "Ghost Shadowless" (1999)
 `venusaur-8-bit-holo-test-print-15` · checked 2026-12-03 · Goldin, Heritage, eBay
 
+- PSA 10: *none found*
+- PSA 9: *none found*
+- PSA 8: *none found*
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
 - **CGC 5.5**: 1 sale, newest 2023-04-21 at $6,562
 - **CGC AU**: 1 sale, newest 2026-03-28 at $3,500
 

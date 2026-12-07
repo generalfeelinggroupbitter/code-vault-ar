@@ -54,5 +54,13 @@
   "Fanatics",
   "Heritage"
  ],
- "note": "8-Bit holo test print. Two sales once filed here (CGC 7.5 $3,650 on 22 Nov 2026 and a signed CGC 9) were the Disco test print according to Alt's catalog and were moved to that card on 3 Dec 2026. The two Heritage sales could not be re-checked (Heritage hides prices without sign-in)."
+ "note": "8-Bit holo test print. Two sales once filed here (CGC 7.5 $3,650 on 22 Nov 2026 and a signed CGC 9) were the Disco test print according to Alt's catalog and were moved to that card on 3 Dec 2026. The two Heritage sales could not be re-checked (Heritage hides prices without sign-in). Full check 7 Dec 2026: this 8-Bit test print is not in Alt's catalog; eBay sold 3 yr (query 'venusaur 8-bit test print psa'), Fanatics (only CGC test prints of other types) and Goldin (0 results) show no PSA sale; Heritage hides prices. PSA 10-5 listed in noSales.",
+ "noSales": [
+  "PSA 10",
+  "PSA 9",
+  "PSA 8",
+  "PSA 7",
+  "PSA 6",
+  "PSA 5"
+ ]
 }
