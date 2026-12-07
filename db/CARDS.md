@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2864 cards, 34110 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2864 cards, 34114 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14795,9 +14795,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-01-22 at $4,150
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Rayquaza #067 Holo Unlimited
-`rayquaza-japanese-clash-of-the-blue-sky-gold-star-067` · checked 2026-12-05 · -
+`rayquaza-japanese-clash-of-the-blue-sky-gold-star-067` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-16 at $168,000
+- **PSA 9**: 4 sales, newest 2026-11-19 at $66,000
 - **PSA 5**: 1 sale, newest 2026-01-22 at $4,551
 - **PSA 1**: 2 sales, newest 2026-03-14 at $4,500
 
