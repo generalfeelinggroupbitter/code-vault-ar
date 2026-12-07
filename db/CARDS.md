@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2975 cards, 48517 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2976 cards, 48524 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20648,6 +20648,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-03 at $190
 - **CGC 8**: 1 sale, newest 2026-05-27 at $50
 - **BGS 9.5**: 1 sale, newest 2026-05-15 at $58
+
+## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Torterra #59 Unlimited Holo
+`torterra-japanese-intense-fight-in-the-destroyed-sky-unlimited-holo-59` · checked 2026-12-07 · -
+
+- **PSA 10**: 3 sales, newest 2026-09-27 at $338
+- **PSA 9**: 1 sale, newest 2026-04-01 at $50
+- **PSA 8**: 2 sales, newest 2026-09-11 at $200
+- **CGC 9**: 1 sale, newest 2026-11-15 at $9
 
 ## 2008 Pokémon Japanese Promo Domino's Pizza Snorlax Lv.X #127 Holo
 `snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-05 · -

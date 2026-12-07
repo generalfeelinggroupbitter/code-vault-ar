@@ -1,0 +1,64 @@
+{
+ "id": "torterra-japanese-intense-fight-in-the-destroyed-sky-unlimited-holo-59",
+ "name": "2008 Pokémon Japanese Intense Fight in the Destroyed Sky Torterra #59 Unlimited Holo",
+ "game": "pokemon",
+ "match": [
+  "TORTERRA",
+  "JAPANESE",
+  "INTENSE FIGHT IN THE DESTROYED SKY"
+ ],
+ "not": [
+  "1ST EDITION"
+ ],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 338,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-31",
+   "g": "PSA 8",
+   "usd": 104,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 9",
+   "usd": 9,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
