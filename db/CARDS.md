@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38900 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38952 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5819,13 +5819,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-11-15 at $38
 
 ## 1999 Pokémon Base Set Unlimited Poliwrath #13/102 Holo
-`poliwrath-base-set-unlimited-holo-13` · checked 2026-12-03 · Alt
+`poliwrath-base-set-unlimited-holo-13` · checked 2026-12-07 · Alt
 
 - **PSA 10**: 1 sale, newest 2026-10-30 at $1,265
 - **PSA 9**: 3 sales, newest 2026-11-30 at $130
 - **PSA 8**: 6 sales, newest 2026-12-01 at $100
 - **PSA 7**: 2 sales, newest 2026-11-19 at $56
 - **PSA 6**: 2 sales, newest 2026-11-23 at $25
+- **PSA 5**: 26 sales, newest 2026-11-08 at $37
+- **PSA 4**: 6 sales, newest 2026-11-15 at $22
+- **PSA 3**: 18 sales, newest 2026-09-24 at $30
+- PSA 2: *none found*
+- **PSA 1**: 2 sales, newest 2026-08-04 at $100
 
 ## 1999 Pokémon Base Set Unlimited Raichu #14/102 Holo
 `raichu-base-set-unlimited-holo-14` · checked 2026-12-03 · Alt
