@@ -1049,3 +1049,15 @@ empoleon-lv-x-diamond-pearl-holo-120 | CGC 9 | ALT-READ | 2026-12-07
 empoleon-lv-x-diamond-pearl-holo-120 | CGC 8.5 | ALT-READ | 2026-12-07
 empoleon-lv-x-diamond-pearl-holo-120 | CGC 8 | ALT-READ | 2026-12-07
 empoleon-lv-x-diamond-pearl-holo-120 | ALT-DONE | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | PSA 10 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | PSA 9 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | PSA 8.5 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | PSA 8 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | BGS 9 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | BGS 8.5 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | BGS 8 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | CGC 10 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | CGC 9 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | CGC 8.5 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | CGC 8 | ALT-READ | 2026-12-07
+infernape-lv-x-diamond-pearl-holo-121 | ALT-DONE | 2026-12-07
