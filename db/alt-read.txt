@@ -265,3 +265,7 @@ hitmonchan-japanese-base-set-no-rarity-107-holo | ALT-DONE | 2026-12-07
 mismagius-diamond-pearl-holo-10 | PSA 10 | ALT-READ | 2026-12-07
 mismagius-diamond-pearl-holo-10 | PSA 9 | ALT-READ | 2026-12-07
 mismagius-diamond-pearl-holo-10 | PSA 8 | ALT-READ | 2026-12-07
+chansey-japanese-base-set-no-rarity-113-holo | PSA 10 | ALT-READ | 2026-12-07
+chansey-japanese-base-set-no-rarity-113-holo | PSA 9 | ALT-READ | 2026-12-07
+chansey-japanese-base-set-no-rarity-113-holo | PSA 8 | ALT-READ | 2026-12-07
+chansey-japanese-base-set-no-rarity-113-holo | ALT-DONE | 2026-12-07
