@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2983 cards, 48918 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2983 cards, 48931 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20961,9 +20961,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-03 at $206
 
 ## 2009 Pokémon Japanese Lightning Psychic Deck Arceus Lv.X
-`arceus-lv-x-japanese-lightning-psychic-deck` · checked 2026-12-05 · -
+`arceus-lv-x-japanese-lightning-psychic-deck` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2024-10-16 at $120
+- **PSA 10**: 12 sales, newest 2026-11-29 at $1,530
+- **PSA 9**: 2 sales, newest 2026-10-30 at $455
 
 ## 2009 Pokémon Japanese LV.X Collection Pack Regigigas Lv.X #11 Holo
 `regigigas-lv-x-japanese-collection-pack-holo-11` · checked 2026-12-05 · -
