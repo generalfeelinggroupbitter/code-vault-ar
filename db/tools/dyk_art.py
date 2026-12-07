@@ -19,6 +19,33 @@ def obj(kind,acc):
         px=[(35,32,4,4),(39,36,4,4),(43,40,4,4),(71,32,4,4),(67,36,4,4),(63,40,4,4),(35,36,4,22),(71,36,4,22),(47,40,16,4),(39,58,4,8),(67,58,4,8),(43,66,24,4),(43,48,5,5),(62,48,5,5),(53,56,4,4)]
         s+="".join(R(X+a,Y+b,c,d,k) for a,b,c,d in px)
         return s+R(X+20,Y+96,70,8,pd)+"".join(R(X+16+i*16,Y+114,8,8,"#d9b44a") for i in range(5))
+    if kind=="dino":   # Rhydon: the first sketch was a dinosaur, on paper with a pencil
+        k="#1a1a1a";pa="#f5f5f0"
+        s=R(X,Y+10,110,110,k)+R(X+5,Y+15,100,100,pa)+"".join(R(X+5,Y+30+i*20,100,2,"#c9d6ea") for i in range(4))
+        px=[(25,70,50,25),(65,55,20,20),(80,50,15,10),(90,55,6,6),(15,80,12,8),(8,88,10,6),(30,95,8,15),(60,95,8,15),(70,45,6,10),(40,62,8,8),(52,62,8,8)]
+        s+="".join(R(X+a,Y+b,c,d,"#6b5a45") for a,b,c,d in px)+R(X+86,Y+58,4,4,k)
+        return s+R(X+70,Y+100,40,8,"#ffd43b")+R(X+105,Y+100,8,8,"#e2557a")+R(X+62,Y+102,8,4,k)
+    if kind=="squirrel":   # Pikachu: began as a daifuku; Nishida had a squirrel in mind, not a mouse
+        w="#fbf7f0";s2="#e6dccb";b="#a8642a";k="#1a1a1a"
+        s=R(X+0,Y+70,70,10,w)+R(X-5,Y+80,80,30,w)+R(X-5,Y+100,80,10,s2)+R(X+0,Y+112,70,6,k)+"".join(R(X+5+i*14,Y+86+(i%2)*8,4,4,"#ffffff") for i in range(5))
+        s+=R(X+75,Y+20,20,25,b)+R(X+90,Y+10,15,20,b)+R(X+70,Y+45,30,40,b)+R(X+65,Y+80,40,10,b)+R(X+72,Y+30,8,8,b)+R(X+80,Y+52,6,6,k)+R(X+92,Y+12,6,6,"#c98a4b")
+        return s
+    if kind=="moon":   # Clefairy: the moon-and-star fairy that nearly became the mascot
+        m="#fff3bf";y="#ffd43b";k="#1a1a1a"
+        s=R(X+30,Y+10,40,10,m)+R(X+20,Y+20,30,10,m)+R(X+10,Y+30,30,50,m)+R(X+20,Y+80,30,10,m)+R(X+30,Y+90,40,10,m)
+        s+=R(X+75,Y+30,8,24,y)+R(X+67,Y+38,24,8,y)+R(X+60,Y+70,6,16,y)+R(X+55,Y+75,16,6,y)+R(X+90,Y+80,4,4,"#ffffff")+R(X+15,Y+108,80,14,k)
+        return s+f'<text x="{X+55}" y="{Y+119}" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10" fill="#ffd43b">MASCOT?</text>'
+    if kind=="reel":   # Lugia: born in a movie
+        k="#1a1a1a";g="#9a9aa2"
+        s=R(X+10,Y+5,60,60,k)+R(X+15,Y+10,50,50,g)+R(X+35,Y+30,10,10,k)+R(X+22,Y+17,10,10,k)+R(X+48,Y+17,10,10,k)+R(X+22,Y+43,10,10,k)+R(X+48,Y+43,10,10,k)
+        s+=R(X+40,Y+65,70,40,k)+"".join(R(X+44+i*14,Y+68,6,5,"#f5f5f0")+R(X+44+i*14,Y+97,6,5,"#f5f5f0") for i in range(5))+R(X+46,Y+76,58,18,"#74c0fc")
+        return s+R(X+5,Y+110,100,14,"#e80012")+f'<text x="{X+55}" y="{Y+121}" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10" fill="#ffffff">NOW SHOWING</text>'
+    if kind=="stage":   # Wobbuffet: a comedian's catchphrase
+        k="#1a1a1a"
+        s=R(X+25,Y,60,8,"#fff3bf")+R(X+15,Y+8,80,8,"#fff3bf")+R(X+5,Y+16,100,6,"#fff8d6")
+        s+=R(X+45,Y+30,20,20,"#8a8a96")+R(X+48,Y+33,14,14,"#5c5c66")+R(X+52,Y+50,6,45,k)+R(X+38,Y+95,34,6,k)
+        s+=R(X,Y+101,110,6,"#b85c10")+R(X,Y+107,110,18,"#8a4a10")+R(X+70,Y+55,38,26,"#ffffff")+R(X+75,Y+81,8,6,"#ffffff")
+        return s+f'<text x="{X+89}" y="{Y+72}" text-anchor="middle" font-family="monospace" font-weight="700" font-size="9" fill="#1a1a1a">SO NANSU!</text>'
     if kind=="trophy":
         g="#e0b23a";d="#b8891c"
         return R(X+15,Y+10,80,10,d)+R(X+20,Y+20,70,50,g)+R(X+5,Y+25,15,10,g)+R(X+90,Y+25,15,10,g)+R(X+5,Y+35,10,15,g)+R(X+95,Y+35,10,15,g)+R(X+30,Y+70,50,10,g)+R(X+45,Y+80,20,20,d)+R(X+25,Y+100,60,10,g)+R(X+15,Y+110,80,15,"#1a1a1a")+f'<text x="{X+55}" y="{Y+55}" text-anchor="middle" font-family="monospace" font-weight="700" font-size="26" fill="#1a1a1a">#1</text>'
@@ -48,14 +75,14 @@ def card(num,name,bg,dark,light,acc,kind,l1,l2):
 {obj(kind,acc)}
 </svg>'''
 A=[("mew","151","MEW","#7b2cbf","#5a189a","#c77dff","#f8a5d1","cartcat","snuck in with","300 BYTES"),
-("rhydon","112","RHYDON","#8d6e4a","#5e4630","#b89a74","#ffd8a8","trophy","the first one","EVER DRAWN"),
-("pikachu","025","PIKACHU","#e8a400","#b07c00","#ffd43b","#fff3bf","daifuku","started out as","A DAIFUKU"),
-("clefairy","035","CLEFAIRY","#d6336c","#a61e4d","#f783ac","#ffdeeb","star","nearly the","MASCOT"),
-("lugia","249","LUGIA","#1971c2","#0b4f8a","#74c0fc","#d0ebff","ticket","first seen in","A MOVIE"),
-("wobbuffet","202","WOBBUFFET","#3b5bdb","#2541a8","#91a7ff","#dbe4ff","mic","named after","A COMEDIAN")]
+("rhydon","112","RHYDON","#8d6e4a","#5e4630","#b89a74","#ffd8a8","dino","the first one","EVER DRAWN"),
+("pikachu","025","PIKACHU","#e8a400","#b07c00","#ffd43b","#fff3bf","squirrel","started out as","A DAIFUKU"),
+("clefairy","035","CLEFAIRY","#d6336c","#a61e4d","#f783ac","#ffdeeb","moon","nearly the","MASCOT"),
+("lugia","249","LUGIA","#1971c2","#0b4f8a","#74c0fc","#d0ebff","reel","first seen in","A MOVIE"),
+("wobbuffet","202","WOBBUFFET","#3b5bdb","#2541a8","#91a7ff","#dbe4ff","stage","named after","A COMEDIAN")]
 for a in A:
-    open(f"db/dyk/{a[0]}-v2.svg","w").write(card(*a[1:]))
+    open(f"db/dyk/{a[0]}-v3.svg","w").write(card(*a[1:]))
 j=json.load(open("db/dyk.json"))
 for p in j["posts"]:
-    if not p["photo"]: p["photo"]=p["id"]+"-v2.svg"
+    if not p["photo"]: p["photo"]=p["id"]+"-v3.svg"
 json.dump(j,open("db/dyk.json","w"),ensure_ascii=False,indent=1)
