@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3002 cards, 53128 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3003 cards, 53197 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20600,6 +20600,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-15 at $264
 - **CGC 9**: 1 sale, newest 2026-11-01 at $280
 - **CGC 8**: 1 sale, newest 2026-11-01 at $305
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Holo
+`dragonite-legends-awakened-2-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $161,040
+- **PSA 9**: 9 sales, newest 2026-10-29 at $9,332
+- **PSA 8**: 36 sales, newest 2026-11-23 at $1,800
+- **CGC 9**: 5 sales, newest 2026-11-19 at $990
+- **CGC 8.5**: 9 sales, newest 2026-12-04 at $515
+- **CGC 8**: 5 sales, newest 2026-10-30 at $865
+- **BGS 9**: 2 sales, newest 2026-09-12 at $2,750
+- **BGS 8**: 1 sale, newest 2026-05-21 at $269
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Reverse Holo
 `dragonite-legends-awakened-reverse-holo-2` · checked 2026-12-07 · -
