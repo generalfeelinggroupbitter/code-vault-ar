@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2990 cards, 50689 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2991 cards, 50709 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19904,6 +19904,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-25 at $295
 - **PSA 9**: 1 sale, newest 2026-10-17 at $425
+
+## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X 1st Edition Holo
+`lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 15 sales, newest 2026-11-23 at $2,100
+- **PSA 9**: 2 sales, newest 2026-11-29 at $304
+- **PSA 8**: 3 sales, newest 2026-10-28 at $270
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X Holo
 `lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -

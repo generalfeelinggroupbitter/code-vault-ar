@@ -1826,3 +1826,8 @@ sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | PSA 8 | ALT-READ | 2026-12-
 sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | BGS 8.5 | ALT-READ | 2026-12-08
 sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | BGS 9.5 | ALT-READ | 2026-12-08
 sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt, no CGC chips)
+lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | PSA 10 | ALT-READ | 2026-12-08
+lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | PSA 9 | ALT-READ | 2026-12-08
+lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | PSA 8 | ALT-READ | 2026-12-08
+lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | BGS 9 | ALT-READ | 2026-12-08 (0 transactions on Alt)
+lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ALT-DONE | 2026-12-08 (PSA 10/9/8 on Alt; BGS 9 no Alt sales, Heritage 0)
