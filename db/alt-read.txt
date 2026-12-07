@@ -249,3 +249,7 @@ growlithe-japanese-base-set-no-rarity-58 | PSA 8 | ALT-READ | 2026-12-07
 growlithe-japanese-base-set-no-rarity-58 | PSA 6 | ALT-READ | 2026-12-07
 growlithe-japanese-base-set-no-rarity-58 | BGS 8 | ALT-READ | 2026-12-07
 growlithe-japanese-base-set-no-rarity-58 | ALT-DONE | 2026-12-07
+poliwrath-japanese-base-set-no-rarity-62-holo | PSA 10 | ALT-READ | 2026-12-07
+poliwrath-japanese-base-set-no-rarity-62-holo | PSA 9 | ALT-READ | 2026-12-07
+poliwrath-japanese-base-set-no-rarity-62-holo | PSA 8 | ALT-READ | 2026-12-07
+poliwrath-japanese-base-set-no-rarity-62-holo | ALT-DONE | 2026-12-07

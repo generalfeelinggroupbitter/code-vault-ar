@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42390 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42404 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1864,11 +1864,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-25 at $32
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwrath #062 Holo
-`poliwrath-japanese-base-set-no-rarity-62-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`poliwrath-japanese-base-set-no-rarity-62-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 2 sales, newest 2026-09-24 at $9,000
-- **PSA 8**: 8 sales, newest 2026-11-09 at $3,000
+- **PSA 9**: 7 sales, newest 2026-09-24 at $9,000
+- **PSA 8**: 17 sales, newest 2026-11-09 at $3,000
 - PSA 7: *none found*
 - PSA 6: *none found*
 - **PSA 5**: 5 sales, newest 2026-11-01 at $745
