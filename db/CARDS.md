@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 46089 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 46139 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20051,7 +20051,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Black Star Promo #DP27 Palkia Holo
 `palkia-diamond-pearl-black-star-promo-dp27-holo` · checked 2026-12-07 · -
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $810
+- **PSA 9**: 7 sales, newest 2026-12-03 at $810
+- **PSA 8**: 8 sales, newest 2026-11-01 at $310
+- **CGC 9**: 2 sales, newest 2026-09-24 at $175
+- **CGC 8.5**: 2 sales, newest 2026-11-23 at $103
+- **CGC 8**: 4 sales, newest 2026-10-15 at $100
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo DP28 Mewtwo Lv.X Holo
 `mewtwo-lv-x-diamond-pearl-black-star-promo-dp28-holo` · checked 2026-12-07 · -
@@ -20656,7 +20660,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP50 Arceus Holo
 `arceus-diamond-pearl-black-star-promo-dp50-holo` · checked 2026-12-07 · -
 
+- **PSA 10**: 1 sale, newest 2026-06-12 at $7,300
+- **PSA 9**: 6 sales, newest 2026-10-04 at $2,500
+- **PSA 8**: 9 sales, newest 2026-11-01 at $383
 - **PSA 6**: 1 sale, newest 2026-12-06 at $102
+- **CGC 10**: 2 sales, newest 2026-11-15 at $1,393
+- **CGC 9**: 4 sales, newest 2026-12-06 at $186
+- **CGC 8.5**: 3 sales, newest 2026-12-02 at $250
+- **CGC 8**: 3 sales, newest 2026-10-08 at $237
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo Giratina LV.X #DP38 Holo
 `giratina-lv-x-dp38-black-star-promo` · checked 2026-12-07 · Alt (31-day), eBay (90-day)
