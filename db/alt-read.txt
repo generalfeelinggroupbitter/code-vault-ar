@@ -75,3 +75,4 @@ gengar-fossil-unlimited-holo-5 | PSA 8.5 | 8 | see ingest | 2026-12-07
 RESTART MARKER 2026-12-07 15:21 SGT: from here only ALT-DONE lines count (first-sets queue)
 charizard-japanese-base-set-no-rarity-6-holo | PSA 10 | 307 | alt | 2026-12-07
 charizard-japanese-base-set-no-rarity-6-holo | PSA 9 | 1094 | alt | 2026-12-07
+charizard-japanese-base-set-no-rarity-6-holo | PSA 8.5 | 14 | alt | 2026-12-07
