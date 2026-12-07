@@ -337,9 +337,13 @@
    "v": "eBay (fixed price)"
   }
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-07",
  "flags": [
   "CGC 5 sells above CGC 6.5 ($539 vs $255): check those sales are this card and grade",
   "PSA 1 sells above PSA 2 ($344 vs $210): check those sales are this card and grade"
- ]
+ ],
+ "noSales": [
+  "PSA 10"
+ ],
+ "note": "PSA 10: no sale on eBay 3 yr (grade-specific search), Fanatics, Goldin, Heritage"
 }

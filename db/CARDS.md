@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34583 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34624 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2280,10 +2280,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9 (OC)**: 3 sales, newest 2026-11-09 at $78,000
 
 ## 1996 Pokémon Japanese CoroCoro Comics Promo Jigglypuff #039 Glossy
-`jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-05 · -
+`jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-07 · -
 > ⚠️ CGC 5 sells above CGC 6.5 ($539 vs $255): check those sales are this card and grade
 > ⚠️ PSA 1 sells above PSA 2 ($344 vs $210): check those sales are this card and grade
 
+- PSA 10: *none found*
 - **PSA 9**: 1 sale, newest 2026-10-05 at $134,200
 - **PSA 8**: 4 sales, newest 2026-11-02 at $7,800
 - **PSA 7**: 9 sales, newest 2026-11-23 at $2,400
@@ -9101,7 +9102,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $960
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Charizard #6 Holo
-`shining-charizard-japanese-neo-destiny-holo-6` · checked 2026-12-05 · -
+`shining-charizard-japanese-neo-destiny-holo-6` · checked 2026-12-07 · -
 
 - **PSA 10**: 3 sales, newest 2026-06-15 at $132,000
 - **PSA 9**: 10 sales, newest 2026-11-11 at $15,000
@@ -9111,6 +9112,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-10-14 at $3,899
 - **PSA 4**: 1 sale, newest 2026-11-03 at $4,050
 - **PSA 3**: 1 sale, newest 2026-06-29 at $1,920
+- **PSA 2**: 1 sale, newest 2024-02-19 at $738
 - **PSA 1**: 1 sale, newest 2026-03-04 at $1,481
 - **CGC 9**: 2 sales, newest 2025-06-28 at $2,125
 - **CGC 8.5**: 1 sale, newest 2026-03-16 at $4,680
@@ -10563,12 +10565,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-30 at $1,220
 
 ## 2002 Pokémon Aquapolis Holo Umbreon #H29/165
-`umbreon-aquapolis-holo-h29` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`umbreon-aquapolis-holo-h29` · checked 2026-12-07 · Fanatics, Heritage, Goldin
 
 - **PSA 10**: 3 sales, newest 2026-11-30 at $96,000
 - **PSA 9**: 4 sales, newest 2026-11-23 at $6,000
 - **PSA 8**: 3 sales, newest 2026-11-30 at $2,001
 - **PSA 7**: 1 sale, newest 2023-08-11 at $270
+- **PSA 6**: 24 sales, newest 2026-12-04 at $1,300
 - **PSA 5**: 2 sales, newest 2023-12-22 at $161
 - **CGC 10**: 1 sale, newest 2026-11-30 at $9,760
 - **CGC 9**: 2 sales, newest 2024-10-04 at $671
@@ -13959,11 +13962,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-09 at $234
 
 ## 2004 Pokémon EX FireRed & LeafGreen Gengar ex #108 Holo
-`gengar-ex-ex-firered-leafgreen-holo-108` · checked 2026-12-05 · eBay, Heritage, Alt, Goldin, Fanatics
+`gengar-ex-ex-firered-leafgreen-holo-108` · checked 2026-12-07 · eBay, Heritage, Alt, Goldin, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-09-30 at $135,100
 - **PSA 9**: 1 sale, newest 2025-07-12 at $2,700
 - **PSA 8**: 3 sales, newest 2026-12-03 at $4,450
+- **PSA 7**: 4 sales, newest 2026-05-28 at $2,570
+- **PSA 6**: 7 sales, newest 2026-09-09 at $2,450
+- **PSA 5**: 5 sales, newest 2026-08-28 at $1,625
 
 ## 2004 Pokémon EX FireRed & LeafGreen Gyarados ex #109 Holo
 `gyarados-ex-ex-firered-leafgreen-holo-109` · checked 2026-12-05 · eBay, Goldin, Heritage, Alt, Fanatics

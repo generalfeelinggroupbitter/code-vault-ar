@@ -639,3 +639,7 @@ FULL-CHECKED charizard-japanese-mysterious-mountains-holo-89 2026-12-07
 FULL-CHECKED treecko-team-rocket-returns-gold-star-109 2026-12-07
 FULL-CHECKED gengar-japanese-vending-masaki-promo-94-holo 2026-12-07
 FULL-CHECKED surfing-pikachu-corocoro-comics-promo-glossy-025 2026-12-07
+FULL-CHECKED gengar-ex-ex-firered-leafgreen-holo-108 2026-12-07
+FULL-CHECKED umbreon-aquapolis-holo-h29 2026-12-07
+FULL-CHECKED shining-charizard-japanese-neo-destiny-holo-6 2026-12-07
+FULL-CHECKED jigglypuff-corocoro-comics-promo-glossy-039 2026-12-07

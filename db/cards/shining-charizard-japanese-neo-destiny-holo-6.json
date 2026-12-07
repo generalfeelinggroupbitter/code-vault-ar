@@ -24,7 +24,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-07",
  "sales": [
   {
    "d": "2026-11-22",
@@ -229,6 +229,12 @@
    "g": "CGC 9",
    "usd": 2250,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-02-19",
+   "g": "PSA 2",
+   "usd": 738.0,
+   "v": "eBay (fixed price)"
   }
  ],
  "story": [
