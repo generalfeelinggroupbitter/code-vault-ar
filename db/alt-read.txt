@@ -1329,3 +1329,17 @@ blaziken-great-encounters-holo-1 | CGC 9 | ALT-READ | 2026-12-07
 blaziken-great-encounters-holo-1 | CGC 8.5 | ALT-READ | 2026-12-07
 blaziken-great-encounters-holo-1 | CGC 8 | ALT-READ | 2026-12-07
 blaziken-great-encounters-holo-1 | ALT-DONE | 2026-12-07 (all PSA/BGS/CGC chips on Alt)
+darkrai-great-encounters-holo-3 | PSA 8 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | PSA 8.5 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | PSA 9 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | PSA 10 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | BGS 10 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | BGS 9.5 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | BGS 9 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | BGS 8.5 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | CGC 10 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | CGC 9.5 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | CGC 9 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | CGC 8.5 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | CGC 8 | ALT-READ | 2026-12-07
+darkrai-great-encounters-holo-3 | ALT-DONE | 2026-12-07 (all PSA/BGS/CGC chips on Alt)
