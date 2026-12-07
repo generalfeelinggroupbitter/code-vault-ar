@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2931 cards, 43209 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2932 cards, 43255 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20490,6 +20490,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raichu-japanese-soulsilver-collection-1st-edition-holo-33` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-04 at $303
+
+## 2009 Pokémon Platinum Dialga G Lv.X Holo #122
+`dialga-g-lv-x-platinum-122-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $11,211
+- **PSA 9**: 10 sales, newest 2026-11-22 at $900
+- **PSA 8**: 11 sales, newest 2026-11-21 at $415
+- **PSA 7**: 7 sales, newest 2026-11-01 at $400
+- **PSA 6**: 5 sales, newest 2026-11-02 at $220
+- **PSA 5**: 2 sales, newest 2026-10-08 at $108
+- **PSA 1**: 5 sales, newest 2026-10-15 at $300
+- **CGC 9**: 1 sale, newest 2026-11-15 at $256
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $210
+- **CGC 8**: 2 sales, newest 2026-11-18 at $207
 
 ## 2009 Pokémon Platinum Giratina Lv.X Holo #124
 `giratina-lv-x-platinum-124-holo` · checked 2026-12-07 · -
