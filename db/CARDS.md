@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34624 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34679 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11940,16 +11940,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $54
 
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) (Unlimited)
-`lugia-japanese-wind-from-the-sea-holo-90` · checked 2026-12-04 · eBay (3-year), Alt
+`lugia-japanese-wind-from-the-sea-holo-90` · checked 2026-12-07 · eBay (3-year), Alt
 
 - **PSA 10**: 10 sales, newest 2026-10-29 at $69,000
 - **PSA 9**: 3 sales, newest 2026-11-10 at $13,100
 - **PSA 8**: 2 sales, newest 2026-08-21 at $10,500
+- **PSA 7**: 1 sale, newest 2026-07-06 at $9,500
 - **PSA 6**: 1 sale, newest 2026-07-22 at $6,800
 - **PSA 5**: 1 sale, newest 2026-10-15 at $5,800
 - **PSA 4**: 1 sale, newest 2026-01-23 at $2,499
 - **PSA 3**: 1 sale, newest 2026-09-01 at $3,000
 - **PSA 2**: 2 sales, newest 2026-01-14 at $1,700
+- **PSA 1**: 1 sale, newest 2026-01-26 at $1,700
 - **BGS 9.5**: 3 sales, newest 2026-11-08 at $20,400
 - **BGS 5**: 1 sale, newest 2026-05-17 at $4,750
 
@@ -13777,13 +13779,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-26 at $3,500
 
 ## 2003 Pokémon EX Ruby & Sapphire Scyther ex #102 Holo
-`scyther-ex-ex-ruby-sapphire-holo-102` · checked 2026-12-05 · -
+`scyther-ex-ex-ruby-sapphire-holo-102` · checked 2026-12-07 · -
 > ⚠️ PSA 10 sale of $108,000 on 2026-10-19 is far from the usual $9,300 (left out of the price)
 
 - **PSA 10**: 10 sales, newest 2026-12-02 at $10,999
 - **PSA 9**: 6 sales, newest 2026-10-26 at $1,710
 - **PSA 8**: 3 sales, newest 2026-02-17 at $189
 - **PSA 7**: 2 sales, newest 2026-11-23 at $264
+- **PSA 6**: 7 sales, newest 2026-10-27 at $320
+- **PSA 5**: 3 sales, newest 2025-09-19 at $45
 - **CGC 9**: 1 sale, newest 2026-09-24 at $389
 - **CGC 8.5**: 1 sale, newest 2024-04-17 at $60
 - **CGC 8**: 1 sale, newest 2026-10-12 at $230
@@ -15151,12 +15155,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-09 at $276
 
 ## 2005 Pokémon EX Delta Species Groudon #111 Gold Star
-`groudon-ex-delta-species-gold-star-111` · checked 2026-12-06 · eBay
+`groudon-ex-delta-species-gold-star-111` · checked 2026-12-07 · eBay
 
 - **PSA 10**: 1 sale, newest 2026-11-09 at $114,000
 - **PSA 9**: 5 sales, newest 2026-11-23 at $8,100
 - **PSA 8**: 2 sales, newest 2026-11-16 at $5,160
 - **PSA 7**: 3 sales, newest 2026-11-16 at $3,840
+- **PSA 6**: 9 sales, newest 2026-11-30 at $2,850
+- **PSA 5**: 1 sale, newest 2026-01-15 at $1,500
+- **PSA 4**: 5 sales, newest 2026-09-22 at $2,300
+- **PSA 3**: 3 sales, newest 2026-10-20 at $2,325
+- **PSA 2**: 17 sales, newest 2026-11-13 at $2,025
+- **PSA 1**: 3 sales, newest 2026-11-04 at $1,780
 - **CGC 10**: 1 sale, newest 2026-05-14 at $5,500
 - **CGC 8.5**: 1 sale, newest 2025-07-21 at $2,150
 - **CGC Pristine 10**: 1 sale, newest 2023-09-23 at $5,250
@@ -16602,12 +16612,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 4 sales, newest 2026-09-29 at $142
 
 ## 2005 Pokémon POP Series 2 Entei #1 Holo
-`entei-pop-series-2-holo-1` · checked 2026-12-05 · -
+`entei-pop-series-2-holo-1` · checked 2026-12-07 · -
 
 - **PSA 10**: 4 sales, newest 2026-11-16 at $120,000
 - **PSA 9**: 4 sales, newest 2026-11-23 at $720
 - **PSA 8**: 2 sales, newest 2026-10-19 at $630
 - **PSA 7**: 1 sale, newest 2026-11-09 at $94
+- **PSA 6**: 2 sales, newest 2026-07-28 at $84
+- **PSA 5**: 3 sales, newest 2026-10-07 at $140
 - **PSA 1**: 1 sale, newest 2026-04-05 at $100
 
 ## 2005 Pokémon POP Series 2 Pidgeot #2 Holo

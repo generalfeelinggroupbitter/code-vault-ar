@@ -643,3 +643,7 @@ FULL-CHECKED gengar-ex-ex-firered-leafgreen-holo-108 2026-12-07
 FULL-CHECKED umbreon-aquapolis-holo-h29 2026-12-07
 FULL-CHECKED shining-charizard-japanese-neo-destiny-holo-6 2026-12-07
 FULL-CHECKED jigglypuff-corocoro-comics-promo-glossy-039 2026-12-07
+FULL-CHECKED entei-pop-series-2-holo-1 2026-12-07
+FULL-CHECKED lugia-japanese-wind-from-the-sea-holo-90 2026-12-07
+FULL-CHECKED groudon-ex-delta-species-gold-star-111 2026-12-07
+FULL-CHECKED scyther-ex-ex-ruby-sapphire-holo-102 2026-12-07

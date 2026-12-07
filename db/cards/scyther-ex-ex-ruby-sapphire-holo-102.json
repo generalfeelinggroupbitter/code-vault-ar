@@ -28,7 +28,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-07",
  "sales": [
   {
    "d": "2026-12-02",
@@ -77,6 +77,12 @@
    "g": "CGC 7.5",
    "usd": 186.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 6",
+   "usd": 320.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-10-26",
@@ -146,10 +152,46 @@
    "v": "eBay"
   },
   {
+   "d": "2026-07-26",
+   "g": "PSA 6",
+   "usd": 90.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 6",
+   "usd": 77.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 6",
+   "usd": 89.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 6",
+   "usd": 65.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 6",
+   "usd": 68.56,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-02-17",
    "g": "PSA 8",
    "usd": 189.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-19",
+   "g": "PSA 5",
+   "usd": 45.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-08-16",
@@ -164,6 +206,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-07-27",
+   "g": "PSA 5",
+   "usd": 40.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-06-12",
    "g": "PSA 8",
    "usd": 91.0,
@@ -173,6 +221,12 @@
    "d": "2025-05-31",
    "g": "PSA 9",
    "usd": 170.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-21",
+   "g": "PSA 5",
+   "usd": 26.0,
    "v": "eBay (auction)"
   },
   {
@@ -200,6 +254,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-04-08",
+   "g": "PSA 6",
+   "usd": 30.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2024-03-03",
    "g": "PSA 10",
    "usd": 565.55,
@@ -212,7 +272,7 @@
    "v": "eBay (fixed price)"
   }
  ],
- "note": "PSA 10 $108,000 on 2026-10-19 is more than 2x the next sale ($10,999 on 2026-12-02); Fanatics sales list, lot page not checked",
+ "note": "PSA 10 $108,000 on 2026-10-19 is more than 2x the next sale ($10,999 on 2026-12-02); Fanatics sales list, lot page not checked | PSA 6 $320 eBay fixed price 2026-10-27 is more than 2x the next-lower PSA 6 ($90), lot page not checked",
  "flags": [
   "PSA 10 sale of $108,000 on 2026-10-19 is far from the usual $9,300 (left out of the price)"
  ]
