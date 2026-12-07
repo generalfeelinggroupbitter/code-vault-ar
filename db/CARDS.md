@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2968 cards, 45078 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2968 cards, 45146 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20248,7 +20248,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Stormfront Heatran Lv.X #97 Holo
 `heatran-lv-x-stormfront-holo-97` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $18,000
+- **PSA 10**: 7 sales, newest 2026-12-02 at $18,000
+- **PSA 9**: 22 sales, newest 2026-11-29 at $420
+- **PSA 8**: 15 sales, newest 2026-11-08 at $255
+- **PSA 4**: 1 sale, newest 2026-08-03 at $59
+- **CGC 9**: 3 sales, newest 2026-11-19 at $167
+- **CGC 8.5**: 4 sales, newest 2026-09-04 at $120
+- **CGC 8**: 5 sales, newest 2026-07-18 at $90
+- **BGS 8.5**: 1 sale, newest 2026-04-25 at $95
+- **BGS 8**: 1 sale, newest 2026-11-19 at $71
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Machamp Lv.X #98 Holo
 `machamp-lv-x-stormfront-98-holo` · checked 2026-12-07 · Alt (31-day)
@@ -20780,14 +20788,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2009 Pokémon Platinum Supreme Victors Garchomp C Lv.X Holo #145
 `garchomp-c-lv-x-platinum-supreme-victors-145-holo` · checked 2026-12-07 · -
 
-- **PSA 9**: 10 sales, newest 2026-12-02 at $890
-- **PSA 8**: 6 sales, newest 2026-11-18 at $440
-- **PSA 7**: 7 sales, newest 2026-12-05 at $320
-- **PSA 6**: 6 sales, newest 2026-11-24 at $305
+- **PSA 9**: 12 sales, newest 2026-12-02 at $890
+- **PSA 8**: 9 sales, newest 2026-11-18 at $440
+- **PSA 7**: 9 sales, newest 2026-12-05 at $320
+- **PSA 6**: 8 sales, newest 2026-11-24 at $305
 - **PSA 5**: 3 sales, newest 2026-09-28 at $175
 - **PSA 4**: 1 sale, newest 2026-10-05 at $105
 - **PSA 1**: 3 sales, newest 2026-12-02 at $150
-- **CGC 9**: 2 sales, newest 2026-10-04 at $1,000
+- **CGC 9**: 3 sales, newest 2026-10-04 at $1,000
 - **CGC 8.5**: 3 sales, newest 2026-12-03 at $260
 - **BGS 9**: 2 sales, newest 2026-11-29 at $460
 - **BGS 8**: 1 sale, newest 2026-10-14 at $350

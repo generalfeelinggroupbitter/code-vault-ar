@@ -996,3 +996,15 @@ regigigas-lv-x-stormfront-100-holo | CGC 9 | ALT-READ | 2026-12-07
 regigigas-lv-x-stormfront-100-holo | CGC 8.5 | ALT-READ | 2026-12-07
 regigigas-lv-x-stormfront-100-holo | CGC 8 | ALT-READ | 2026-12-07
 regigigas-lv-x-stormfront-100-holo | ALT-DONE | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | PSA 10 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | PSA 9 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | PSA 8.5 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | PSA 8 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | BGS 9 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | BGS 8.5 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | BGS 8 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | CGC 10 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | CGC 9 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | CGC 8.5 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | CGC 8 | ALT-READ | 2026-12-07
+heatran-lv-x-stormfront-holo-97 | ALT-DONE | 2026-12-07
