@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2923 cards, 42473 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2924 cards, 42517 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1016,11 +1016,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Chansey #113 Holo
-`chansey-japanese-base-set-no-rarity-113-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`chansey-japanese-base-set-no-rarity-113-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 8 sales, newest 2026-09-12 at $20,655
-- **PSA 8**: 13 sales, newest 2026-11-03 at $4,600
+- **PSA 9**: 1 sale, newest 2025-11-12 at $2,500
+- **PSA 8**: 6 sales, newest 2026-10-25 at $8,100
 - **PSA 7**: 3 sales, newest 2026-10-25 at $4,440
 - **PSA 6**: 2 sales, newest 2026-11-11 at $1,700
 - **PSA 5**: 2 sales, newest 2026-03-22 at $425
@@ -20333,6 +20333,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `arceus-diamond-pearl-black-star-promo-dp50-holo` · checked 2026-12-07 · -
 
 - **PSA 6**: 1 sale, newest 2026-12-06 at $102
+
+## 2009 Pokémon Diamond & Pearl Black Star Promo Giratina LV.X #DP38 Holo
+`giratina-lv-x-dp38-black-star-promo` · checked 2026-12-07 · eBay (90-day)
+> ⚠️ PSA 9 has two price groups ($250 to $35,000): probably two different cards or versions mixed; check and split
+> ⚠️ PSA 7 sale of $163 on 2026-11-29 is far from the usual $939 (left out of the price)
+
+- **PSA 9**: 6 sales, newest 2026-12-06 at $5,000
+- **PSA 8**: 11 sales, newest 2026-11-24 at $1,027
+- **PSA 7**: 20 sales, newest 2026-12-05 at $380
+- **PSA 6**: 7 sales, newest 2026-11-25 at $291
+- **PSA 5**: 6 sales, newest 2026-12-02 at $110
+- **PSA 4**: 4 sales, newest 2026-11-01 at $350
+- **PSA 3**: 1 sale, newest 2026-10-20 at $60
+- **PSA 2**: 2 sales, newest 2026-11-03 at $76
+- **PSA 1**: 1 sale, newest 2026-11-28 at $250
 
 ## 2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo
 `gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-05 · -
