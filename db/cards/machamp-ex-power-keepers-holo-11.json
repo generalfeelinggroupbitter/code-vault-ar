@@ -27,7 +27,7 @@
   "Goldin",
   "Fanatics"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-08",
  "sales": [
   {
    "d": "2026-11-30",
@@ -48,5 +48,39 @@
    "v": "eBay"
   }
  ],
- "note": "High-price notes: PSA 10 $4,200 on 2026-11-29 is more than 2x the next-lower PSA 10 sale ($465), lot page not checked"
+ "note": "High-price notes: PSA 10 $4,200 on 2026-11-29 is more than 2x the next-lower PSA 10 sale ($465), lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   43
+  ],
+  [
+   "PSA 9",
+   139
+  ],
+  [
+   "PSA 8",
+   92
+  ],
+  [
+   "PSA 7",
+   31
+  ],
+  [
+   "PSA 6",
+   17
+  ],
+  [
+   "PSA 5",
+   8
+  ],
+  [
+   "PSA 4",
+   5
+  ],
+  [
+   "PSA 1",
+   4
+  ]
+ ]
 }

@@ -29,7 +29,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-08",
  "sales": [
   {
    "d": "2026-12-04",
@@ -254,5 +254,47 @@
    "v": "Heritage (auction)"
   }
  ],
- "note": "High-price notes: PSA 9 $903 on 2026-07-14 is more than 2x the next-lower PSA 9 sale ($204), lot page not checked; PSA 7 $385 on 2026-08-06 is more than 2x the next-lower PSA 7 sale ($150), lot page not checked"
+ "note": "High-price notes: PSA 9 $903 on 2026-07-14 is more than 2x the next-lower PSA 9 sale ($204), lot page not checked; PSA 7 $385 on 2026-08-06 is more than 2x the next-lower PSA 7 sale ($150), lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   151
+  ],
+  [
+   "PSA 9",
+   708
+  ],
+  [
+   "PSA 8",
+   687
+  ],
+  [
+   "PSA 7",
+   576
+  ],
+  [
+   "PSA 6",
+   485
+  ],
+  [
+   "PSA 5",
+   272
+  ],
+  [
+   "PSA 4",
+   155
+  ],
+  [
+   "PSA 3",
+   87
+  ],
+  [
+   "PSA 2",
+   53
+  ],
+  [
+   "PSA 1",
+   153
+  ]
+ ]
 }

@@ -25,7 +25,7 @@
   "Heritage",
   "Goldin"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-08",
  "sales": [
   {
    "d": "2026-11-29",
@@ -46,6 +46,36 @@
   [
    "Japan",
    "The Japanese equivalent, the World Champions Pack, was first sold online from 15 June to 1 July 2007 so Japanese players were not at a disadvantage at the 2007 Worlds (Bulbapedia)."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   38
+  ],
+  [
+   "PSA 9",
+   116
+  ],
+  [
+   "PSA 8",
+   68
+  ],
+  [
+   "PSA 7",
+   25
+  ],
+  [
+   "PSA 6",
+   13
+  ],
+  [
+   "PSA 5",
+   7
+  ],
+  [
+   "PSA 1",
+   2
   ]
  ]
 }

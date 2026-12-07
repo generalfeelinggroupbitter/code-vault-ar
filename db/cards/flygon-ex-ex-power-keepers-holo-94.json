@@ -29,7 +29,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-08",
  "sales": [
   {
    "d": "2026-12-03",
@@ -152,5 +152,47 @@
    "v": "Heritage (auction)"
   }
  ],
- "note": "High-price notes: CGC 9.5 $384 on 2026-11-16 is more than 2x the next-lower CGC 9.5 sale ($124), lot page not checked"
+ "note": "High-price notes: CGC 9.5 $384 on 2026-11-16 is more than 2x the next-lower CGC 9.5 sale ($124), lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   76
+  ],
+  [
+   "PSA 9",
+   357
+  ],
+  [
+   "PSA 8",
+   335
+  ],
+  [
+   "PSA 7",
+   172
+  ],
+  [
+   "PSA 6",
+   101
+  ],
+  [
+   "PSA 5",
+   56
+  ],
+  [
+   "PSA 4",
+   32
+  ],
+  [
+   "PSA 3",
+   16
+  ],
+  [
+   "PSA 2",
+   13
+  ],
+  [
+   "PSA 1",
+   42
+  ]
+ ]
 }

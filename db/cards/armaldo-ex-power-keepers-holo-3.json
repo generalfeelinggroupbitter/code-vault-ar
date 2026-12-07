@@ -25,7 +25,7 @@
   "Heritage",
   "Goldin"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-08",
  "sales": [
   {
    "d": "2026-11-29",
@@ -40,5 +40,39 @@
    "v": "eBay"
   }
  ],
- "note": "High-price notes: PSA 10 $1,678 on 2026-11-29 is more than 2x the next-lower PSA 10 sale ($209), lot page not checked"
+ "note": "High-price notes: PSA 10 $1,678 on 2026-11-29 is more than 2x the next-lower PSA 10 sale ($209), lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   51
+  ],
+  [
+   "PSA 9",
+   133
+  ],
+  [
+   "PSA 8",
+   59
+  ],
+  [
+   "PSA 7",
+   24
+  ],
+  [
+   "PSA 6",
+   11
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ]
+ ]
 }
