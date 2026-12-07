@@ -406,8 +406,10 @@
    "v": "Heritage (auction, lot 36116)"
   }
  ],
- "noSales": [],
- "note": "Japanese Mysterious Mountains (e-Card), card 089/088, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 7 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
+ "noSales": [
+  "PSA 3"
+ ],
+ "note": "Japanese Mysterious Mountains (e-Card), card 089/088, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 7 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source. | PSA 3: no sale on eBay 3 yr (grade-specific search)",
  "sources": [
   "Fanatics Collect",
   "Goldin",
@@ -422,7 +424,7 @@
   "Heritage",
   "Alt"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [

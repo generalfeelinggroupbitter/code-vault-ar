@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34739 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34749 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11373,7 +11373,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 5**: 1 sale, newest 2026-09-26 at $6,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) 1st Edition
-`charizard-japanese-mysterious-mountains-1st-edition-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
+`charizard-japanese-mysterious-mountains-1st-edition-holo-89` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
 - **PSA 10**: 25 sales, newest 2026-11-09 at $66,000
 - **PSA 9**: 11 sales, newest 2026-11-29 at $9,350
@@ -11382,6 +11382,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-15 at $7,300
 - **PSA 5**: 2 sales, newest 2026-04-12 at $6,600
 - **PSA 4**: 2 sales, newest 2026-05-30 at $5,400
+- PSA 3: *none found*
 - **PSA 2**: 3 sales, newest 2026-11-09 at $5,000
 - **PSA 1**: 1 sale, newest 2026-05-10 at $4,000
 - **CGC 10**: 1 sale, newest 2025-08-12 at $11,000
@@ -15267,7 +15268,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-30 at $96
 
 ## 2005 Pokémon EX Delta Species Kyogre Gold Star #112 Holo
-`kyogre-ex-delta-species-gold-star-112` · checked 2026-12-06 · Heritage, eBay
+`kyogre-ex-delta-species-gold-star-112` · checked 2026-12-07 · Heritage, eBay
 
 - **PSA 10**: 1 sale, newest 2026-11-09 at $78,000
 - **PSA 9**: 4 sales, newest 2026-11-15 at $17,000
@@ -15277,6 +15278,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-30 at $1,830
 - **PSA 4**: 1 sale, newest 2026-11-30 at $1,830
 - **PSA 3**: 1 sale, newest 2026-11-30 at $1,470
+- **PSA 2**: 10 sales, newest 2026-10-28 at $1,800
 - **PSA 1**: 1 sale, newest 2026-11-16 at $1,410
 
 ## 2005 Pokémon EX Delta Species Larvitar #73 Reverse Holo

@@ -89,16 +89,76 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-10-28",
+   "g": "PSA 2",
+   "usd": 1800.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 2",
+   "usd": 1850.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-06-08",
    "g": "PSA 7",
    "usd": 2225.0,
    "v": "eBay"
   },
   {
+   "d": "2026-02-08",
+   "g": "PSA 2",
+   "usd": 750.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "PSA 2",
+   "usd": 798.69,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-16",
+   "g": "PSA 2",
+   "usd": 665.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-10-05",
    "g": "PSA 7",
    "usd": 2500.0,
    "v": "eBay"
+  },
+  {
+   "d": "2025-09-24",
+   "g": "PSA 2",
+   "usd": 756.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-31",
+   "g": "PSA 2",
+   "usd": 600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-11",
+   "g": "PSA 2",
+   "usd": 599.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-27",
+   "g": "PSA 2",
+   "usd": 550.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-07",
+   "g": "PSA 2",
+   "usd": 180.5,
+   "v": "eBay (auction)"
   },
   {
    "d": "2022-06-11",
@@ -116,7 +176,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "note": "High-price notes: PSA 9 $10,800 on 2026-11-09 is more than 2x the next-lower PSA 9 sale ($900), lot page not checked.",
  "certs": {},
  "pop": [
