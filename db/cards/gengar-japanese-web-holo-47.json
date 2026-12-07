@@ -50,10 +50,46 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-10-26",
+   "g": "PSA 8",
+   "usd": 10500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 7",
+   "usd": 8875.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 8",
+   "usd": 8000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 8",
+   "usd": 6813.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-09",
+   "g": "PSA 6",
+   "usd": 5049.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-03-04",
    "g": "PSA 10",
    "usd": 16000.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-22",
+   "g": "PSA 6",
+   "usd": 2125.0,
+   "v": "eBay (auction)"
   },
   {
    "d": "2025-03-02",
@@ -62,10 +98,28 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-02-06",
+   "g": "PSA 5",
+   "usd": 599.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2024-12-31",
    "g": "PSA 10",
    "usd": 1300.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-08-13",
+   "g": "PSA 8",
+   "usd": 649.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-05",
+   "g": "PSA 8",
+   "usd": 540.0,
+   "v": "eBay (auction)"
   },
   {
    "d": "2023-12-10",
@@ -91,5 +145,6 @@
    "Set",
    "Web reprinted it as card 047/048 in the e-Card layout, with a Poké-POWER called Power of Darkness. The set came out in Japan on 20 October 2001 and was sold only through Pokémon Center Online."
   ]
- ]
+ ],
+ "note": " PSA 8/7/6/5 (7 Dec): eBay 3yr sold, unlimited card: rows saying 1st Edition, SWIRL, 'Masaki promo', ARS and non-PSA rows left out; rows without '1st' kept as unlimited. PSA 8 $8,000 (23 Sep 2026) and $10,500 (26 Oct 2026) and PSA 7 $8,875 (15 Oct 2026) are >2x the 2024 sales ($540-$650), kept, lot pages not checked; PSA 6 $5,049 (9 Jul 2026) title does not state edition."
 }

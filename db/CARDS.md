@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 35319 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 35357 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -9823,6 +9823,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 15 sales, newest 2026-12-02 at $27,100
 - **PSA 9**: 7 sales, newest 2026-12-01 at $9,101
+- **PSA 8**: 8 sales, newest 2026-10-27 at $12,275
+- **PSA 7**: 3 sales, newest 2026-03-06 at $4,900
+- PSA 6: *none found*
+- **PSA 5**: 2 sales, newest 2026-11-21 at $4,030
 - **BGS Pristine 10**: 1 sale, newest 2025-04-17 at $6,562
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Machamp #48 Holo
@@ -9877,6 +9881,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 7 sales, newest 2026-12-03 at $23,125
 - **PSA 9**: 1 sale, newest 2023-12-10 at $700
+- **PSA 8**: 5 sales, newest 2026-10-26 at $10,500
+- **PSA 7**: 1 sale, newest 2026-10-15 at $8,875
+- **PSA 6**: 2 sales, newest 2026-07-09 at $5,049
+- **PSA 5**: 1 sale, newest 2025-02-06 at $600
 
 ## 2001 Pokémon Japanese Web Series Machamp #48 Holo
 `machamp-japanese-web-holo-48` · checked 2026-12-05 · -
@@ -14886,8 +14894,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `latios-japanese-clash-of-the-blue-sky-gold-star-066` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $34,200
+- **PSA 9**: 6 sales, newest 2026-07-27 at $6,600
+- **PSA 8**: 4 sales, newest 2026-09-20 at $5,499
+- **PSA 7**: 4 sales, newest 2026-05-24 at $2,300
+- **PSA 6**: 1 sale, newest 2024-01-25 at $350
 - **PSA 5**: 2 sales, newest 2026-08-01 at $1,980
 - **PSA 4**: 1 sale, newest 2026-07-22 at $1,644
+- **BGS 9**: 1 sale, newest 2026-07-22 at $5,000
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Rayquaza #067 Holo 1st Edition
 `rayquaza-japanese-clash-of-the-blue-sky-gold-star-1st-edition-067` · checked 2026-12-05 · -

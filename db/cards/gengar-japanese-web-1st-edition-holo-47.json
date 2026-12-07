@@ -17,11 +17,11 @@
  ],
  "certs": {},
  "searched": [
-  "eBay",
   "Alt",
   "Fanatics",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "asOf": "2026-12-05",
  "sales": [
@@ -50,6 +50,12 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-21",
+   "g": "PSA 5",
+   "usd": 4030.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-11-09",
    "g": "PSA 10",
    "usd": 29400.0,
@@ -62,10 +68,52 @@
    "v": "Fanatics Collect (auction)"
   },
   {
+   "d": "2026-11-01",
+   "g": "PSA 5",
+   "usd": 5000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 8",
+   "usd": 12275.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 8",
+   "usd": 8300.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 8",
+   "usd": 8999.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-08-26",
    "g": "PSA 10",
    "usd": 23000.0,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-25",
+   "g": "PSA 8",
+   "usd": 7100.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "PSA 8",
+   "usd": 6501.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "PSA 8",
+   "usd": 5953.0,
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-06-06",
@@ -98,6 +146,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-03-06",
+   "g": "PSA 7",
+   "usd": 4900.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-03-03",
    "g": "PSA 10",
    "usd": 11999.0,
@@ -110,9 +164,21 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-11-16",
+   "g": "PSA 8",
+   "usd": 2900.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-10-31",
    "g": "PSA 10",
    "usd": 7300.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-21",
+   "g": "PSA 7",
+   "usd": 1913.0,
    "v": "eBay (auction)"
   },
   {
@@ -146,6 +212,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2024-12-14",
+   "g": "PSA 7",
+   "usd": 530.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2024-09-14",
    "g": "PSA 9",
    "usd": 949.99,
@@ -162,6 +234,12 @@
    "g": "PSA 9",
    "usd": 799.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-07",
+   "g": "PSA 8",
+   "usd": 560.0,
+   "v": "eBay (auction)"
   }
  ],
  "story": [
@@ -181,5 +259,9 @@
    "Set",
    "Web reprinted it as card 047/048 in the e-Card layout, with a Poké-POWER called Power of Darkness. The set came out in Japan on 20 October 2001 and was sold only through Pokémon Center Online."
   ]
- ]
+ ],
+ "noSales": [
+  "PSA 6"
+ ],
+ "note": " PSA 8/7/6/5 (7 Dec): eBay 3yr sold, rows that say 1st Edition only; unlabelled, SWIRL, ungraded-title rows left out. PSA 6: no 1st Ed row found. PSA 8 $8,300-$12,275 (2026) are >2x the 2024-2025 sales ($560, $2,900), kept, lot pages not checked."
 }

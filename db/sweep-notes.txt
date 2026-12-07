@@ -646,3 +646,6 @@ SHIFT 7 Dec 12:13-12:33 SGT (:13 shift): 24 cards FULL-CHECKED (naruto-pr061, ra
 FULL-CHECKED latias-ex-ex-dragon-holo-93 2026-12-07
 FULL-CHECKED mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033 2026-12-07
 FULL-CHECKED rayquaza-ex-holon-phantoms-holo-16 2026-12-07
+FULL-CHECKED gengar-japanese-web-holo-47 2026-12-07
+FULL-CHECKED gengar-japanese-web-1st-edition-holo-47 2026-12-07
+FULL-CHECKED latios-japanese-clash-of-the-blue-sky-gold-star-066 2026-12-07
