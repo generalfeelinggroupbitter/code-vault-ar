@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42388 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42390 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1323,13 +1323,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-08-24 at $54
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Growlithe #058
-`growlithe-japanese-base-set-no-rarity-58` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`growlithe-japanese-base-set-no-rarity-58` · checked 2026-12-07 · Alt, Goldin, eBay (3-year), Fanatics
 
 - **PSA 10**: 3 sales, newest 2026-09-28 at $9,900
 - **PSA 9**: 13 sales, newest 2026-10-18 at $449
-- **PSA 8**: 6 sales, newest 2026-10-13 at $299
+- **PSA 8**: 7 sales, newest 2026-10-13 at $299
 - **PSA 7**: 3 sales, newest 2024-06-17 at $29
-- **PSA 6**: 3 sales, newest 2026-11-25 at $190
+- **PSA 6**: 4 sales, newest 2026-11-25 at $190
 - **CGC Authentic**: 1 sale, newest 2026-08-15 at $45
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Gust of Wind
