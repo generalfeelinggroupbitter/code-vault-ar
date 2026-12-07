@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2949 cards, 44674 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2950 cards, 44717 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20455,6 +20455,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo` · checked 2026-12-07 · -
 
 - **PSA 1**: 1 sale, newest 2026-12-04 at $78
+
+## 2009 Pokémon Diamond & Pearl Black Star Promo #DP46 Garchomp C Lv.X Fall Collector's Tins Holo
+`garchomp-c-lv-x-diamond-pearl-black-star-promo-dp46-fall-tins-holo` · checked 2026-12-07 · -
+> ⚠️ PSA 1 sells above PSA 2 ($100 vs $57): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 4 ($100 vs $62): check those sales are this card and grade
+
+- **PSA 8**: 9 sales, newest 2026-11-19 at $456
+- **PSA 7**: 13 sales, newest 2026-12-03 at $500
+- **PSA 6**: 2 sales, newest 2026-10-18 at $162
+- **PSA 5**: 2 sales, newest 2026-11-17 at $105
+- **PSA 4**: 2 sales, newest 2026-09-25 at $60
+- **PSA 3**: 1 sale, newest 2026-10-17 at $50
+- **PSA 2**: 2 sales, newest 2026-09-28 at $55
+- **PSA 1**: 6 sales, newest 2026-10-23 at $112
+- **CGC 9**: 2 sales, newest 2026-11-19 at $372
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $202
+- **CGC 8**: 2 sales, newest 2026-12-02 at $250
+- **BGS 8.5**: 1 sale, newest 2026-11-12 at $780
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP47 Rayquaza C Lv.X Holo
 `rayquaza-c-lv-x-diamond-pearl-black-star-promo-dp47-holo` · checked 2026-12-07 · -
