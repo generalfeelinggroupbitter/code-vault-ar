@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51335 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51353 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24518,9 +24518,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-03-17 at $14
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Giratina Holo
-`giratina-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -
+`giratina-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 4 sales, newest 2026-10-10 at $910
+- **PSA 10**: 13 sales, newest 2026-12-03 at $930
+- **PSA 9**: 4 sales, newest 2026-10-31 at $135
+- **PSA 8**: 3 sales, newest 2026-08-23 at $80
+- **CGC 9**: 1 sale, newest 2026-11-22 at $36
+- **CGC 8**: 1 sale, newest 2026-01-04 at $12
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Mesprit Lv.X 1st Edition Holo
 `mesprit-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo` · checked 2026-12-07 · -
