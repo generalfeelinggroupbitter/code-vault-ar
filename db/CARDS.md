@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52854 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52891 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20808,16 +20808,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6**: 1 sale, newest 2026-10-09 at $180
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Regigigas Lv.X Holo #100
-`regigigas-lv-x-stormfront-100-holo` · checked 2026-12-07 · -
+`regigigas-lv-x-stormfront-100-holo` · checked 2026-12-08 · -
 
 - PSA 10: *none found*
-- **PSA 9**: 5 sales, newest 2026-11-29 at $1,495
-- **PSA 8**: 11 sales, newest 2026-12-02 at $335
+- **PSA 9**: 13 sales, newest 2026-11-29 at $1,495
+- **PSA 8**: 32 sales, newest 2026-12-02 at $335
 - **PSA 7**: 1 sale, newest 2026-10-18 at $300
 - **PSA 6**: 2 sales, newest 2026-09-21 at $167
 - PSA 5: *none found*
-- **CGC 9**: 1 sale, newest 2026-11-29 at $204
+- **CGC 9**: 5 sales, newest 2026-11-29 at $204
+- **CGC 8.5**: 3 sales, newest 2026-08-04 at $104
 - **CGC 8**: 2 sales, newest 2026-12-06 at $98
+- **BGS 8.5**: 1 sale, newest 2026-04-23 at $130
 - **BGS 8**: 1 sale, newest 2026-04-21 at $120
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Sableye #48 Reverse Holo
