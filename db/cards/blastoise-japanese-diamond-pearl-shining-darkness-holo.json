@@ -1,0 +1,28 @@
+{
+ "id": "blastoise-japanese-diamond-pearl-shining-darkness-holo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Shining Darkness Blastoise Holo",
+ "game": "pokemon",
+ "match": [
+  "BLASTOISE",
+  "JAPANESE",
+  "SHINING DARKNESS"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 3050.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "claydol-great-encounters-reverse-holo-15",
+ "name": "2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "CLAYDOL",
+  "GREAT ENCOUNTERS",
+  "15",
+  "REVERSE"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 1525.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

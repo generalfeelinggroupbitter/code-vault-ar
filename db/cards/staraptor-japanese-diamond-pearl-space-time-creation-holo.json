@@ -1,0 +1,28 @@
+{
+ "id": "staraptor-japanese-diamond-pearl-space-time-creation-holo",
+ "name": "2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Staraptor Holo",
+ "game": "pokemon",
+ "match": [
+  "STARAPTOR",
+  "JAPANESE",
+  "SPACE-TIME CREATION"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 265.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

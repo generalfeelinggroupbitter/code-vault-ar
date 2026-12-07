@@ -1,0 +1,28 @@
+{
+ "id": "gallade-japanese-diamond-pearl-shining-darkness-holo-333",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Shining Darkness Gallade #333 Holo",
+ "game": "pokemon",
+ "match": [
+  "GALLADE",
+  "JAPANESE",
+  "SHINING DARKNESS"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 550.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
