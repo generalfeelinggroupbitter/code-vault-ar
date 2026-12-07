@@ -349,6 +349,42 @@
    "g": "PSA 8",
    "usd": 1080.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-03-31",
+   "g": "PSA 9",
+   "usd": 13100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-22",
+   "g": "PSA 9",
+   "usd": 5200,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-21",
+   "g": "PSA 8",
+   "usd": 5000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-29",
+   "g": "PSA 8",
+   "usd": 5525,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-04",
+   "g": "PSA 8",
+   "usd": 5000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 8",
+   "usd": 4902,
+   "v": "eBay (auction)"
   }
  ],
  "noSales": [],
@@ -357,7 +393,7 @@
   "Fanatics",
   "Goldin"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
