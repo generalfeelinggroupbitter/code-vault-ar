@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42359 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42375 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1350,11 +1350,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-24 at $45
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Gyarados #130 Holo
-`gyarados-japanese-base-set-no-rarity-130-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`gyarados-japanese-base-set-no-rarity-130-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 2 sales, newest 2026-10-04 at $14,100
-- **PSA 8**: 2 sales, newest 2026-09-15 at $2,845
+- **PSA 9**: 6 sales, newest 2026-10-04 at $14,100
+- **PSA 8**: 14 sales, newest 2026-12-06 at $3,000
 - **PSA 7**: 4 sales, newest 2026-11-01 at $2,500
 - **PSA 6**: 1 sale, newest 2026-10-26 at $957
 - **PSA 5**: 1 sale, newest 2025-10-03 at $260
