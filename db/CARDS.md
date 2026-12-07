@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2962 cards, 44937 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2963 cards, 44943 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20949,6 +20949,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-18 at $4,966
 - **PSA 9**: 3 sales, newest 2026-11-15 at $930
 - **PSA 8**: 1 sale, newest 2026-12-03 at $338
+
+## 2010 Pokémon HeartGold & SoulSilver Unleashed #95 Entei & Suicune LEGEND (bottom half) Holo
+`entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo` · checked 2026-12-07 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-13 at $1,300
+- **PSA 8**: 3 sales, newest 2026-11-15 at $228
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $174
+- **CGC 8**: 1 sale, newest 2026-11-08 at $84
 
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229
 `15th-anniversary-full-art-pikachu-bw-promo-center-229` · checked 2026-12-07 · -

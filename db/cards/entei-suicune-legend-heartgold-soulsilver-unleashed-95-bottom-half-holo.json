@@ -1,0 +1,57 @@
+{
+ "id": "entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo",
+ "name": "2010 Pokémon HeartGold & SoulSilver Unleashed #95 Entei & Suicune LEGEND (bottom half) Holo",
+ "game": "pokemon",
+ "match": [
+  "ENTEI",
+  "SUICUNE",
+  "LEGEND",
+  "95"
+ ],
+ "not": [
+  "94"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 228,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 9",
+   "usd": 1300,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 238,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 8.5",
+   "usd": 174,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 8",
+   "usd": 84,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 8",
+   "usd": 300,
+   "v": "Alt-reported Alt (buy now)"
+  }
+ ],
+ "asOf": "2026-12-07"
+}
