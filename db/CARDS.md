@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2944 cards, 44305 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2945 cards, 44359 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20745,6 +20745,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - BGS 9.5: *none found*
 - BGS 9: *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
+
+## 2010 Pokémon HeartGold & SoulSilver Promo Suicune #HGSS21 Holo
+`suicune-hgss-promo-hgss21-holo` · checked 2026-12-07 · -
+
+- **PSA 9**: 11 sales, newest 2026-11-19 at $3,247
+- **PSA 8**: 26 sales, newest 2026-10-28 at $920
+- **CGC 9**: 1 sale, newest 2026-04-26 at $250
+- **CGC 8.5**: 8 sales, newest 2026-09-21 at $100
+- **CGC 8**: 8 sales, newest 2026-11-19 at $189
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant Mew #97 Holo
 `mew-triumphant-97-holo` · checked 2026-12-07 · -
