@@ -314,3 +314,15 @@ garchomp-c-lv-x-platinum-supreme-victors-145-holo | CGC 10 | ALT-READ | 2026-12-
 garchomp-c-lv-x-platinum-supreme-victors-145-holo | CGC 9 | ALT-READ | 2026-12-07
 garchomp-c-lv-x-platinum-supreme-victors-145-holo | CGC 8.5 | ALT-READ | 2026-12-07
 garchomp-c-lv-x-platinum-supreme-victors-145-holo | CGC 8 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | PSA 10 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | PSA 9 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | PSA 8 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | BGS 9.5 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | BGS 9 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | BGS 8.5 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | CGC 10 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | CGC 9.5 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | CGC 9 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | CGC 8.5 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | CGC 8 | ALT-READ | 2026-12-07
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | ALT-DONE | 2026-12-07
