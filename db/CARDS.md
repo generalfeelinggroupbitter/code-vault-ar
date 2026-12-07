@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51416 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51458 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19743,9 +19743,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-11-01 at $203
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon 1st Edition Holo
-`glaceon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-07 · -
+`glaceon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $950
+- **PSA 10**: 24 sales, newest 2026-11-13 at $950
+- **PSA 9**: 13 sales, newest 2026-11-08 at $153
+- **PSA 8**: 7 sales, newest 2026-11-15 at $112
+- **BGS 9.5**: 1 sale, newest 2026-07-26 at $400
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon Lv.X Holo
 `glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-08 · -
