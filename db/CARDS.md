@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2736 cards, 33802 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2749 cards, 33835 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22071,40 +22071,60 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 5 sales, newest 2026-11-26 at $14
 - **CGC Authentic**: 1 sale, newest 2025-03-17 at $14
 
+## Pokémon SV Black Star Promo #013 Miraidon
+`miraidon-sv-black-star-promo-013-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $105
+
 ## Pokémon SV Black Star Promo #027 Pikachu
 `pikachu-sv-black-star-promo-027-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $148
+- **PSA 10**: 3 sales, newest 2026-12-05 at $148
 
 ## Pokémon SV Black Star Promo #044 Charmander
 `charmander-sv-black-star-promo-044-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 2 sales, newest 2026-12-05 at $405
 
+## Pokémon SV Black Star Promo #046 Bulbasaur
+`bulbasaur-sv-black-star-promo-046-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $165
+
 ## Pokémon SV Black Star Promo #051 Snorlax
 `snorlax-sv-black-star-promo-051-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $244
+- **PSA 10**: 3 sales, newest 2026-12-05 at $244
 
 ## Pokémon SV Black Star Promo #052 Mewtwo
 `mewtwo-sv-black-star-promo-052-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $450
+- **PSA 10**: 2 sales, newest 2026-12-05 at $450
+
+## Pokémon SV Black Star Promo #053 Mew ex
+`mew-ex-sv-black-star-promo-053-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $700
 
 ## Pokémon SV Black Star Promo #056 Charizard ex
 `charizard-ex-sv-black-star-promo-056-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $103
+- **PSA 10**: 3 sales, newest 2026-12-05 at $103
 
 ## Pokémon SV Black Star Promo #066 Iron Bundle
 `iron-bundle-sv-black-star-promo-066-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-06 at $90
 
+## Pokémon SV Black Star Promo #074 Charizard ex
+`charizard-ex-sv-black-star-promo-074-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $140
+
 ## Pokémon SV Black Star Promo #075 Mimikyu
 `mimikyu-sv-black-star-promo-075-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $170
+- **PSA 10**: 3 sales, newest 2026-12-06 at $170
 
 ## Pokémon SV Black Star Promo #085 Pikachu with Grey Felt Hat
 `pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo` · checked 2026-12-07 · -
@@ -22119,7 +22139,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #098 Iron Thorns
 `iron-thorns-sv-black-star-promo-098-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $165
+- **PSA 10**: 2 sales, newest 2026-12-05 at $165
+
+## Pokémon SV Black Star Promo #129 Pecharunt
+`pecharunt-sv-black-star-promo-129-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-02 at $57
 
 ## Pokémon SV Black Star Promo #132 Greninja ex
 `greninja-ex-sv-black-star-promo-132-holo` · checked 2026-12-07 · -
@@ -22129,37 +22154,77 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #159 Magneton
 `magneton-sv-black-star-promo-159-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $160
+- **PSA 10**: 3 sales, newest 2026-12-05 at $160
+
+## Pokémon SV Black Star Promo #161 Charizard ex
+`charizard-ex-sv-black-star-promo-161-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $288
+
+## Pokémon SV Black Star Promo #169 Jolteon
+`jolteon-sv-black-star-promo-169-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $110
 
 ## Pokémon SV Black Star Promo #172 Sylveon
 `sylveon-sv-black-star-promo-172-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-05 at $71
 
+## Pokémon SV Black Star Promo #173 Eevee
+`eevee-sv-black-star-promo-173-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $95
+
 ## Pokémon SV Black Star Promo #174 Eevee ex
 `eevee-ex-sv-black-star-promo-174-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 2 sales, newest 2026-12-05 at $249
 
+## Pokémon SV Black Star Promo #175 Espeon ex
+`espeon-ex-sv-black-star-promo-175-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-04 at $75
+
 ## Pokémon SV Black Star Promo #176 Umbreon ex
 `umbreon-ex-sv-black-star-promo-176-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $110
+- **PSA 10**: 5 sales, newest 2026-12-05 at $110
 
 ## Pokémon SV Black Star Promo #191 Sprigatito
 `sprigatito-sv-black-star-promo-191-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-04 at $750
 
+## Pokémon SV Black Star Promo #196 Charizard ex
+`charizard-ex-sv-black-star-promo-196-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $155
+
 ## Pokémon SV Black Star Promo #200 Eevee
 `eevee-sv-black-star-promo-200-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 2 sales, newest 2026-12-04 at $375
 
+## Pokémon SV Black Star Promo #205 Team Rocket's Mewtwo ex
+`team-rockets-mewtwo-ex-sv-black-star-promo-205-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $66
+
 ## Pokémon SV Black Star Promo #208 Victini
 `victini-sv-black-star-promo-208-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $162
+- **PSA 10**: 2 sales, newest 2026-12-05 at $162
+
+## Pokémon SV Black Star Promo #209 Thundurus
+`thundurus-sv-black-star-promo-209-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $80
+
+## Pokémon SV Black Star Promo #210 Tornadus
+`tornadus-sv-black-star-promo-210-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $475
 
 ## Pokémon SV Black Star Promo #213 Feraligatr
 `feraligatr-sv-black-star-promo-213-holo` · checked 2026-12-07 · -

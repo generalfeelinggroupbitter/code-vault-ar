@@ -1,0 +1,28 @@
+{
+ "id": "bulbasaur-sv-black-star-promo-046-holo",
+ "name": "Pokémon SV Black Star Promo #046 Bulbasaur",
+ "game": "pokemon",
+ "match": [
+  "BULBASAUR",
+  "BLACK STAR PROMO",
+  "046"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 165.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "team-rockets-mewtwo-ex-sv-black-star-promo-205-holo",
+ "name": "Pokémon SV Black Star Promo #205 Team Rocket's Mewtwo ex",
+ "game": "pokemon",
+ "match": [
+  "TEAM ROCKET'S MEWTWO EX",
+  "BLACK STAR PROMO",
+  "205"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 66.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 62.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

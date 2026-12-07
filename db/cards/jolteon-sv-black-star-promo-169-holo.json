@@ -1,0 +1,28 @@
+{
+ "id": "jolteon-sv-black-star-promo-169-holo",
+ "name": "Pokémon SV Black Star Promo #169 Jolteon",
+ "game": "pokemon",
+ "match": [
+  "JOLTEON",
+  "BLACK STAR PROMO",
+  "169"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 110.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

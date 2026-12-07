@@ -1,0 +1,28 @@
+{
+ "id": "tornadus-sv-black-star-promo-210-holo",
+ "name": "Pokémon SV Black Star Promo #210 Tornadus",
+ "game": "pokemon",
+ "match": [
+  "TORNADUS",
+  "BLACK STAR PROMO",
+  "210"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 475.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

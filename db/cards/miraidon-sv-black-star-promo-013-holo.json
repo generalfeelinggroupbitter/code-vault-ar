@@ -1,0 +1,28 @@
+{
+ "id": "miraidon-sv-black-star-promo-013-holo",
+ "name": "Pokémon SV Black Star Promo #013 Miraidon",
+ "game": "pokemon",
+ "match": [
+  "MIRAIDON",
+  "BLACK STAR PROMO",
+  "013"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 105.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

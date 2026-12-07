@@ -1,0 +1,46 @@
+{
+ "id": "charizard-ex-sv-black-star-promo-196-holo",
+ "name": "Pokémon SV Black Star Promo #196 Charizard ex",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "BLACK STAR PROMO",
+  "196"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 155.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 122.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 139.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 161.49,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

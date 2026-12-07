@@ -1,0 +1,35 @@
+{
+ "id": "eevee-sv-black-star-promo-173-holo",
+ "name": "Pokémon SV Black Star Promo #173 Eevee",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "BLACK STAR PROMO",
+  "173"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 95.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 410.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "note": "PSA 10 $410 on 2026-12-02 (eBay auction, 39 bids) is more than 2x the next sale ($95 fixed price 2026-12-03), lot page not checked."
+}

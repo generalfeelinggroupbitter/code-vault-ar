@@ -1,0 +1,28 @@
+{
+ "id": "espeon-ex-sv-black-star-promo-175-holo",
+ "name": "Pokémon SV Black Star Promo #175 Espeon ex",
+ "game": "pokemon",
+ "match": [
+  "ESPEON EX",
+  "BLACK STAR PROMO",
+  "175"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 75.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
