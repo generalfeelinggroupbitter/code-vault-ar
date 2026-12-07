@@ -127,17 +127,17 @@
   }
   function confBar(m) {
     const c = confidence(m); if (!c) return null;
-    const col = c.level === "High" ? "#1a9b4b" : c.level === "Moderate" ? "#d9731a" : "#d12a22";
+    const col = c.level === "High" ? "#1a9b4b" : c.level === "Moderate" ? "#111111" : "#d12a22";   // owner, 7 Dec 2026: High green, Moderate black, Low red
     const w = el("div", "mkconf"); w.style.cssText = "margin:10px 0 4px;padding:12px 14px;border-radius:16px;background:var(--bg,#f4f4f4);font-family:Poppins,sans-serif";
     const top = el("div"); top.style.cssText = "display:flex;justify-content:space-between;align-items:center;gap:8px";
     const a = el("b", "", "Price confidence"); a.style.cssText = "font-size:13px;font-weight:700";
     const b = el("span", "", "● " + c.level); b.style.cssText = "font-size:13px;font-weight:700;color:" + col;
     top.append(a, b);
-    const span = Math.max(c.hi - c.lo, c.v * 0.02), min = c.lo - span * 0.9, max = c.hi + span * 0.9, pos = (x) => Math.max(0, Math.min(100, (x - min) / (max - min) * 100));
-    const track = el("div"); track.style.cssText = "position:relative;height:6px;border-radius:3px;background:#e2e2e2;margin:14px 0 8px";
-    const seg = el("div"); seg.style.cssText = "position:absolute;top:0;height:6px;border-radius:3px;background:#111;left:" + pos(c.lo) + "%;width:" + Math.max(2, pos(c.hi) - pos(c.lo)) + "%";
-    const tick = el("div"); tick.style.cssText = "position:absolute;top:-5px;width:2px;height:16px;background:" + col + ";left:" + pos(c.v) + "%";
-    track.append(seg, tick);
+    // the bar is a gauge (owner, 7 Dec 2026): High fills most of it in green, Moderate about half in black, Low a little in red
+    const fill = c.level === "High" ? 85 : c.level === "Moderate" ? 55 : 25;
+    const track = el("div", "mkconf-track"); track.style.cssText = "position:relative;height:8px;border-radius:4px;background:#e2e2e2;margin:14px 0 8px;overflow:hidden";
+    const seg = el("div", "mkconf-fill"); seg.style.cssText = "position:absolute;left:0;top:0;height:8px;border-radius:4px;background:" + col + ";width:" + fill + "%";
+    track.append(seg);
     const lab = el("div"); lab.style.cssText = "display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#666";
     lab.append(el("span", "", "Low " + money(c.lo)), el("span", "", "High " + money(c.hi)));
     const why = el("div", "", c.why); why.style.cssText = "font-size:12px;color:#777;margin-top:6px";
