@@ -1473,7 +1473,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
   const dykSrc = (p) => !p.photo ? "" : /^https:/.test(p.photo) ? p.photo : "db/dyk/" + p.photo;
   const dykCard = (p, big) => { const c = el("article", "cwdyk" + (big ? " big" : "")), ph = el("div", "cwdykph"); const u = dykSrc(p);
     if (u) { const im = el("img"); im.src = u; im.alt = p.pokemon; im.loading = "lazy"; im.addEventListener("error", () => { im.remove(); ph.classList.add("none"); }); ph.append(im); } else ph.classList.add("none");
-    ph.append(el("b", "", p.pokemon)); const tx = el("div", "cwdyktx"); tx.append(el("small", "", "DID YOU KNOW?  ·  " + fdate(p.date)), el("h3", "", p.title), el("p", "", p.fact));
+    ph.append(el("b", "", p.pokemon)); const tx = el("div", "cwdyktx"); tx.append(el("small", "", "DID YOU KNOW?  ·  " + p.pokemon.toUpperCase()), el("h3", "", p.title), el("p", "", p.fact));
     if (p.source) { const a = el("a", "cwsrc", "Source"); a.href = p.source; a.target = "_blank"; a.rel = "noopener"; tx.append(a); } c.append(ph, tx); return c; };
   const load = () => loadDyk().then(() => list ? Promise.resolve() : fetch("db/editions/index.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json()).then((l) => { list = l; if (!l.length) return; return fetch("db/editions/" + l[0].file + "?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json()).then((j) => { latest = j; data = j; }); }));
   const TIERS = [["budget", "Under $5,000"], ["mid", "$5,000 to $10,000"], ["top", "$10,000 and more"]];
@@ -1508,7 +1508,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     const hd = el("div", "cwmast"); hd.append(el("small", "", fdateLong()), el("h2", "", v === "cards" ? "Picks" : v === "facts" ? "Did you know?" : v === "eds" ? "Editions" : v === "cr" ? "Collectors" : v === "more" ? "More" : "Code Red")); w.append(hd);
     if (act === "cw") w.append(picRow());
     const body = el("div", "cwbody"); w.append(body);
-    const bar = el("nav", "cwbar2"); bar.setAttribute("aria-label", "Code Red sections"); [["cw", "Card of the Week", "today"], ["cr", "Collectors", "people"], ["more", "More", "grid"]].forEach(([k, l, ic]) => { const b = el("button", ""); b.type = "button"; b.setAttribute("aria-current", String(k === act)); b.append(ico(ic), el("span", "", l)); b.addEventListener("click", () => home(k)); bar.append(b); }); w.append(bar);
+    // no bottom tab bar on Code Red (owner, 8 Dec 2026)
     if (act === "cr") { body.append(lcard("Collectors", "Collector of the week", [soonRow("The collectors behind the hottest graded collections", "Their picks and stories will get their own pages here. The first creators are being picked now.")])); return; }
     if (act === "more") { body.append(lcard("Coming to Code Red", "More from the magazine", [soonRow("Grail Watch", "The cards that set new records this month, and what changed."), soonRow("Set Spotlight", "One set, every card ranked by price gap and scarcity."), soonRow("Market Movers", "The biggest weekly price moves in the Code Vault database.")])); return; }
     body.append(el("p", "cwfine", "Loading…"));
