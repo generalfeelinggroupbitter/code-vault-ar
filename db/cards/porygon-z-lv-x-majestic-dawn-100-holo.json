@@ -1,0 +1,103 @@
+{
+ "id": "porygon-z-lv-x-majestic-dawn-100-holo",
+ "name": "2008 Pokémon Diamond & Pearl Majestic Dawn Porygon-Z Lv.X Holo #100",
+ "game": "pokemon",
+ "match": [
+  "PORYGON",
+  "LV.X",
+  "MAJESTIC DAWN",
+  "100"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 520,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 8",
+   "usd": 610,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "PSA 7",
+   "usd": 257,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 7",
+   "usd": 255,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 998,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 7",
+   "usd": 332,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 7",
+   "usd": 216,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 9",
+   "usd": 425,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "CGC 8.5",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 66300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "CGC 9",
+   "usd": 215.99,
+   "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-05-21",
+   "g": "CGC 8",
+   "usd": 349.99,
+   "v": "eBay sold (fixed price)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "noSales": [
+  "PSA 9",
+  "PSA 6",
+  "PSA 5"
+ ]
+}
