@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2968 cards, 45723 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2968 cards, 45845 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19041,7 +19041,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon Diamond & Pearl Raikou #16 Cracked Ice Holo
 `raikou-diamond-pearl-cracked-ice-holo-16` · checked 2026-12-07 · -
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $950
+- **PSA 10**: 1 sale, newest 2026-06-22 at $3,200
+- **PSA 9**: 15 sales, newest 2026-11-30 at $950
+- **PSA 8**: 25 sales, newest 2026-12-06 at $321
+- **CGC 10**: 1 sale, newest 2026-04-16 at $400
+- **CGC 9**: 6 sales, newest 2026-11-29 at $315
+- **CGC 8.5**: 5 sales, newest 2026-12-06 at $199
+- **CGC 8**: 3 sales, newest 2026-11-12 at $143
 
 ## 2007 Pokémon Diamond & Pearl Roserade #13 Reverse Holo
 `roserade-diamond-pearl-reverse-holo-13` · checked 2026-12-07 · -
@@ -20045,7 +20051,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Great Encounters Blaziken #1 Holo
 `blaziken-great-encounters-holo-1` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $7,300
+- **PSA 10**: 22 sales, newest 2026-11-15 at $3,480
+- **PSA 9**: 22 sales, newest 2026-11-29 at $710
+- **PSA 8**: 8 sales, newest 2026-11-28 at $86
+- **CGC 10**: 3 sales, newest 2026-09-12 at $399
+- **CGC 9**: 4 sales, newest 2026-11-01 at $164
+- **CGC 8.5**: 4 sales, newest 2026-09-29 at $71
+- **CGC 8**: 4 sales, newest 2026-12-06 at $44
+- **BGS 8**: 2 sales, newest 2026-10-18 at $72
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Holo
 `claydol-great-encounters-holo-15` · checked 2026-12-07 · -

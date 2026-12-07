@@ -1070,3 +1070,26 @@ darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo | BGS 9 | ALT-READ | 2026-
 darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo | BGS 8.5 | ALT-READ | 2026-12-07
 darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo | BGS 8 | ALT-READ | 2026-12-07
 darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo | ALT-DONE | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | PSA 10 | ALT-READ | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | PSA 9 | ALT-READ | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | PSA 8 | ALT-READ | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | CGC 8.5 | ALT-READ | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | BGS 8.5 | ALT-READ | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | CGC 9 | ALT-READ | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | CGC 10 | ALT-READ | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | CGC 8 | ALT-READ | 2026-12-07
+raikou-diamond-pearl-cracked-ice-holo-16 | ALT-DONE | 2026-12-07
+blaziken-great-encounters-holo-1 | PSA 10 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | PSA 9 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | PSA 8 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | BGS 8 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 10 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 9 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 8.5 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 8 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | BGS 9.5 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | BGS 9 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | BGS 8.5 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC BL | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 9.5 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | ALT-DONE | 2026-12-07
