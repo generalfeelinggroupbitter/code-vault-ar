@@ -1,0 +1,30 @@
+{
+ "id": "palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Shining Darkness Palkia Lv.X Holo (unlimited)",
+ "game": "pokemon",
+ "match": [
+  "PALKIA",
+  "LV.X",
+  "JAPANESE",
+  "SHINING DARKNESS"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 2650.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "note": "Title did not say 1st Edition; may be the same card as the 1st Edition entry, check.",
+ "asOf": "2026-12-07"
+}

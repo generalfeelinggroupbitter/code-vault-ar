@@ -1,0 +1,28 @@
+{
+ "id": "lickilicky-japanese-diamond-pearl-shining-darkness-holo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Shining Darkness Lickilicky Holo",
+ "game": "pokemon",
+ "match": [
+  "LICKILICKY",
+  "JAPANESE",
+  "SHINING DARKNESS"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 912.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pachirisu-japanese-diamond-pearl-dawn-dash-holo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu Holo",
+ "game": "pokemon",
+ "match": [
+  "PACHIRISU",
+  "JAPANESE",
+  "DAWN DASH"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 503.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

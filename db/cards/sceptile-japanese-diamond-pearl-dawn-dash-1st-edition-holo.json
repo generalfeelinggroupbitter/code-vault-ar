@@ -1,0 +1,29 @@
+{
+ "id": "sceptile-japanese-diamond-pearl-dawn-dash-1st-edition-holo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Dawn Dash Sceptile 1st Edition Holo",
+ "game": "pokemon",
+ "match": [
+  "SCEPTILE",
+  "JAPANESE",
+  "DAWN DASH",
+  "1ST"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

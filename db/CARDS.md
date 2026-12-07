@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2788 cards, 33978 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2809 cards, 34017 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18422,7 +18422,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #10 Infernape Lv.X
 `infernape-lv-x-diamond-pearl-black-star-promo-10` · checked 2026-12-07 · -
 
-- **PSA 7**: 1 sale, newest 2026-11-29 at $394
+- **PSA 7**: 2 sales, newest 2026-11-29 at $394
 - **PSA 6**: 1 sale, newest 2026-11-29 at $125
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #DP16 Pikachu Holo
@@ -18439,6 +18439,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mismagius-diamond-pearl-holo-10` · checked 2026-12-07 · -
 
 - **PSA 9**: 1 sale, newest 2026-11-29 at $455
+
+## 2007 Pokémon Diamond & Pearl Secret Wonders Ho-Oh #10 Reverse Holo
+`ho-oh-secret-wonders-reverse-holo-10` · checked 2026-12-07 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-12 at $970
+- **PSA 7**: 1 sale, newest 2026-11-19 at $90
 
 ## 2007 Pokémon Diamond & Pearl Torterra Lv.X #122 Holo
 `torterra-lv-x-diamond-pearl-holo-122` · checked 2026-12-07 · -
@@ -18925,15 +18931,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2024-09-28 at $94
 
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir #332 Holo
+`gardevoir-japanese-diamond-pearl-dawn-dash-holo-332` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $810
+
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir Lv.X Holo
 `gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-27 at $1,076
+- **PSA 10**: 3 sales, newest 2026-11-27 at $1,076
+
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon 1st Edition Holo
+`glaceon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-13 at $950
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon Lv.X Holo
 `glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $1,800
+- **PSA 10**: 3 sales, newest 2026-12-02 at $1,800
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon 1st Edition Holo
 `leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-07 · -
@@ -18945,10 +18961,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-02 at $2,225
 
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu Holo
+`pachirisu-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-10 at $503
+
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Phione #528 Holo
+`phione-japanese-diamond-pearl-dawn-dash-holo-528` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-21 at $400
+
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Sceptile 1st Edition Holo
+`sceptile-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $850
+
+## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Blaziken #307 Holo
+`blaziken-japanese-diamond-pearl-moonlit-pursuit-holo-307` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $335
+
+## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia Lv.X Holo
+`cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-17 at $800
+
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Garchomp Lv.X Holo
 `garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-26 at $1,825
+- **PSA 10**: 3 sales, newest 2026-11-26 at $1,825
+
+## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Honchkrow Lv.X Holo
+`honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-21 at $511
+
+## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Mewtwo #181 Holo
+`mewtwo-japanese-diamond-pearl-moonlit-pursuit-holo-181` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-13 at $1,463
 
 ## 2007 Pokémon Japanese Diamond & Pearl Promo Winter Challenge Infernape Lv.X #71 Holo
 `infernape-lv-x-japanese-winter-challenge-promo-holo-71` · checked 2026-12-05 · -
@@ -18965,15 +19016,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-12-01 at $660
 
+## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Garchomp #504 Holo
+`garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $865
+
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X Holo
 `lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $2,100
 
+## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Mesprit #520 Holo
+`mesprit-japanese-diamond-pearl-secret-of-the-lakes-holo-520` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-13 at $610
+
+## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Typhlosion Holo
+`typhlosion-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-20 at $625
+
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Charizard Holo
 `charizard-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-28 at $2,225
+- **PSA 10**: 4 sales, newest 2026-11-28 at $2,225
+
+## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Darkrai Lv.X Holo
+`darkrai-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $2,450
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Dialga Lv.X Holo
 `dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-07 · -
@@ -18985,20 +19056,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-28 at $821
 
+## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Lickilicky Holo
+`lickilicky-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-17 at $912
+
+## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Ludicolo #322 Holo
+`ludicolo-japanese-diamond-pearl-shining-darkness-holo-322` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-12 at $295
+
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Lugia #299 Holo
 `lugia-japanese-diamond-pearl-shining-darkness-holo-299` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-24 at $2,400
+- **PSA 10**: 4 sales, newest 2026-11-24 at $2,400
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Mew #182 Holo
 `mew-japanese-diamond-pearl-shining-darkness-holo-182` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-28 at $2,513
+- **PSA 10**: 4 sales, newest 2026-11-28 at $2,513
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Palkia Lv.X 1st Edition Holo
 `palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-02 at $2,031
+
+## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Palkia Lv.X Holo (unlimited)
+`palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-17 at $2,650
 
 ## 2007 Pokémon Japanese Moonlit Pursuit 1st Edition Garchomp Lv.X Holo
 `garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo` · checked 2026-12-05 · -
@@ -19116,15 +19202,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-25 at $500
 
+## 2008 Pokémon Diamond & Pearl Great Encounters Dialga #16 Reverse Holo
+`dialga-great-encounters-reverse-holo-16` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $6,000
+
+## 2008 Pokémon Diamond & Pearl Great Encounters Houndoom #18 Reverse Holo
+`houndoom-great-encounters-reverse-holo-18` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-17 at $2,280
+
 ## 2008 Pokémon Diamond & Pearl Great Encounters Porygon-Z #6 Holo
 `porygon-z-great-encounters-holo-6` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-26 at $1,550
 
+## 2008 Pokémon Diamond & Pearl Great Encounters Tangrowth #10 Holo
+`tangrowth-great-encounters-holo-10` · checked 2026-12-07 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-12 at $106
+
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Moltres #10 Holo
 `moltres-majestic-dawn-holo-10` · checked 2026-12-07 · -
 
-- **PSA 8**: 1 sale, newest 2026-11-24 at $310
+- **PSA 8**: 2 sales, newest 2026-11-24 at $310
+- **PSA 6**: 1 sale, newest 2026-11-14 at $170
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Alakazam Lv.X #42 Holo
 `alakazam-lv-x-japanese-bonds-end-of-time-holo-42` · checked 2026-12-05 · -
@@ -19149,7 +19251,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Rayquaza Holo
 `rayquaza-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-25 at $2,500
+- **PSA 10**: 2 sales, newest 2026-11-25 at $2,500
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Yanmega Holo
 `yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -
@@ -19160,6 +19262,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 3 sales, newest 2026-12-04 at $1,670
+
+## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Regigigas Holo
+`regigigas-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-12 at $300
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Luxray Holo
 `luxray-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-07 · -

@@ -1,0 +1,29 @@
+{
+ "id": "honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Honchkrow Lv.X Holo",
+ "game": "pokemon",
+ "match": [
+  "HONCHKROW",
+  "LV.X",
+  "JAPANESE",
+  "MOONLIT PURSUIT"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 511.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

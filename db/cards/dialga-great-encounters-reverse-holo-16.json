@@ -1,0 +1,30 @@
+{
+ "id": "dialga-great-encounters-reverse-holo-16",
+ "name": "2008 Pokémon Diamond & Pearl Great Encounters Dialga #16 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "DIALGA",
+  "GREAT ENCOUNTERS",
+  "16",
+  "REVERSE"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 6000.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "note": "PSA 10 $6,000 on 2026-11-19 is a single eBay sale, lot page not checked.",
+ "asOf": "2026-12-07"
+}
