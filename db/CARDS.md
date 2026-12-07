@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 35165 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 35319 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13597,8 +13597,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2003 Pokémon EX Dragon Latias ex #93 Holo
 `latias-ex-ex-dragon-holo-93` · checked 2026-12-05 · -
 
-- **PSA 10**: 33 sales, newest 2026-10-23 at $27,612
-- **PSA 8**: 7 sales, newest 2025-12-15 at $232
+- **PSA 10**: 31 sales, newest 2026-10-23 at $27,612
+- **PSA 9**: 24 sales, newest 2026-10-23 at $3,050
+- **PSA 8**: 5 sales, newest 2025-12-15 at $232
+- **PSA 7**: 24 sales, newest 2026-11-28 at $549
+- **PSA 6**: 14 sales, newest 2026-10-19 at $600
+- **PSA 5**: 21 sales, newest 2026-11-21 at $290
 - **CGC 9**: 1 sale, newest 2025-01-08 at $200
 
 ## 2003 Pokémon EX Dragon Latios ex #94 Holo
@@ -14906,8 +14910,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-06-27 at $35,000
+- **PSA 9**: 2 sales, newest 2026-03-11 at $10,500
 - **PSA 8**: 1 sale, newest 2026-11-09 at $10,500
+- **PSA 7**: 1 sale, newest 2026-11-25 at $7,588
 - **PSA 6**: 1 sale, newest 2026-01-25 at $2,247
+- **PSA 5**: 1 sale, newest 2025-05-04 at $1,281
 - **PSA 1**: 1 sale, newest 2025-11-19 at $1,233
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo Unlimited
@@ -17691,6 +17698,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-30 at $1,140
 - **PSA 8**: 1 sale, newest 2025-12-27 at $305
 - **PSA 7**: 3 sales, newest 2026-12-03 at $495
+- **PSA 6**: 21 sales, newest 2026-11-29 at $383
+- **PSA 5**: 8 sales, newest 2026-11-17 at $305
+- **PSA 4**: 7 sales, newest 2026-10-26 at $275
+- **PSA 3**: 6 sales, newest 2026-11-07 at $300
+- **PSA 2**: 5 sales, newest 2026-09-29 at $180
+- **PSA 1**: 24 sales, newest 2026-11-18 at $225
 - **CGC 8.5**: 1 sale, newest 2026-07-01 at $375
 
 ## 2006 Pokémon EX Holon Phantoms Rayquaza #16 Reverse Holo
