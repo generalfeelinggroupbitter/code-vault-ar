@@ -1820,3 +1820,9 @@ togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 8.5 | ALT-READ 
 togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-08
 togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08
 togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
+sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | PSA 10 | ALT-READ | 2026-12-08
+sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | PSA 9 | ALT-READ | 2026-12-08
+sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | PSA 8 | ALT-READ | 2026-12-08
+sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | BGS 8.5 | ALT-READ | 2026-12-08
+sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | BGS 9.5 | ALT-READ | 2026-12-08
+sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt, no CGC chips)

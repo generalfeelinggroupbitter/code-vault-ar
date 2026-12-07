@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2990 cards, 50675 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2990 cards, 50689 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19766,10 +19766,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-21 at $400
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Sceptile #304 Holo
-`sceptile-japanese-diamond-pearl-dawn-dash-holo-304` · checked 2026-12-07 · -
+`sceptile-japanese-diamond-pearl-dawn-dash-holo-304` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $850
-- **PSA 9**: 1 sale, newest 2026-11-27 at $180
+- **PSA 10**: 12 sales, newest 2026-11-14 at $600
+- **PSA 9**: 3 sales, newest 2026-11-27 at $180
+- **BGS 8.5**: 2 sales, newest 2026-08-05 at $25
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Sceptile 1st Edition Holo
 `sceptile-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-07 · -
