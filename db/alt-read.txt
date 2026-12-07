@@ -1840,3 +1840,29 @@ lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 9 | ALT-READ 
 lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 8.5 | ALT-READ | 2026-12-08
 lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 8 | ALT-READ | 2026-12-08 (0 on Alt)
 lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | PSA 10 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | PSA 9 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | PSA 8 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | PSA 8.5 | ALT-READ | 2026-12-08 (0)
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | BGS 10 | ALT-READ | 2026-12-08 (0)
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | BGS 9.5 | ALT-READ | 2026-12-08 (0)
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | BGS 9 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | BGS 8.5 | ALT-READ | 2026-12-08 (0)
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | CGC 10 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-08 (0 in window)
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | CGC 9 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | CGC 8.5 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08 (0)
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 10 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 9 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 8 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 6 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | BGS 9.5 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | BGS 9 (0 in window) | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 10 | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 9.5 (0) | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 9 (0 in window) | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 8.5 (0 in window) | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 8 (0) | ALT-READ | 2026-12-08
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)

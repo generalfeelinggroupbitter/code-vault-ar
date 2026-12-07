@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2991 cards, 50733 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2991 cards, 50821 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19804,15 +19804,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-04 at $127
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia Lv.X 1st Edition Holo
-`cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo` · checked 2026-12-07 · -
+`cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $1,250
+- **PSA 10**: 31 sales, newest 2026-11-09 at $1,250
+- **PSA 9**: 15 sales, newest 2026-11-23 at $195
+- **PSA 8**: 1 sale, newest 2026-06-25 at $119
+- **CGC 10**: 3 sales, newest 2026-04-12 at $123
+- **CGC 9**: 2 sales, newest 2026-06-26 at $75
+- **CGC 8.5**: 1 sale, newest 2026-09-23 at $65
+- **BGS 9**: 1 sale, newest 2026-10-30 at $180
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia Lv.X Holo
-`cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-07 · -
+`cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 5 sales, newest 2026-11-17 at $800
-- **PSA 9**: 1 sale, newest 2026-12-04 at $192
+- **PSA 10**: 25 sales, newest 2026-11-17 at $800
+- **PSA 9**: 8 sales, newest 2026-12-04 at $192
+- **PSA 8**: 1 sale, newest 2026-04-21 at $55
+- **PSA 6**: 1 sale, newest 2026-09-16 at $55
+- **CGC 10**: 5 sales, newest 2026-10-29 at $271
+- **BGS 9.5**: 1 sale, newest 2026-03-01 at $58
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Garchomp Lv.X Holo
 `garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-08 · -
