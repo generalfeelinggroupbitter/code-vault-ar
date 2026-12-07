@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3005 cards, 53238 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3005 cards, 53241 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20657,6 +20657,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-28 at $1,580
 - **PSA 8**: 5 sales, newest 2026-10-09 at $350
 - **PSA 7**: 2 sales, newest 2026-05-31 at $19
+- **CGC 10**: 3 sales, newest 2026-10-28 at $493
 - **CGC 9**: 3 sales, newest 2026-10-03 at $90
 - **CGC 8.5**: 2 sales, newest 2026-04-25 at $3
 
