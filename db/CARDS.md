@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2941 cards, 43714 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2942 cards, 43716 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20044,6 +20044,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `latios-great-encounters-reverse-holo-23` · checked 2026-12-07 · -
 
 - **PSA 9**: 2 sales, newest 2026-11-28 at $405
+
+## 2008 Pokémon Diamond & Pearl Great Encounters Palkia #26 Reverse Holo (Burger King Collection 2009)
+`palkia-great-encounters-burger-king-reverse-holo-26` · checked 2026-12-07 · -
+
+- **PSA 9**: 2 sales, newest 2026-09-07 at $800
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Palkia Lv.X Holo #106
 `palkia-lv-x-great-encounters-106-holo` · checked 2026-12-07 · -
