@@ -1933,8 +1933,8 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
   const known = vaultMatch(L);
   const data = await marketFor(L);
   let s;
-  if (known) { s = known; selectSlab(known.id); chkDone("Checks done · comps from your vault"); }   // the very same slab is already researched: keep that and add the live data's links
-  else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; data.pending = !(data.sales && data.sales.length);
+  if (known) { s = known; scanShownId = known.id; selectSlab(known.id); chkDone("Checks done · comps from your vault"); }   // the very same slab is already researched: keep that and add the live data's links
+  else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; scanShownId = s.id; data.pending = !(data.sales && data.sales.length);
     data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); else { applyResearch(s, r); chkDone(r.verified ? "Verified comps · checked " + niceDate(r.verified) : "Checks done · " + ((r.sales || []).length) + " sales on file"); } }); }   // comps already checked on Alt load at once; only new cards go to the web check
   if (known && known.info) known.info.links = data.links;
   snapClose(); if (!known) { infoTab = null; drawDetail(); }
@@ -2213,6 +2213,7 @@ function closeness(g, data) {
   if (isNaN(a) || isNaN(b)) return same ? 5 : 6;
   return Math.abs(a - b) + (same ? 0 : 0.5);
 }
+let scanShownId = null; const isScanView = () => !!infoSlab && infoSlab.id === scanShownId;
 function drawDetail() {   // the details card: dark glass, the number first, price bars by grade, few words (same design as the display case)
   if (!infoTab || !infoData) { info.hidden = true; return; }
   const s = infoSlab, { data } = infoData, me = (data.grader + " " + data.grade).toLowerCase();
@@ -2231,7 +2232,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   const hd = el("div", "v2hd"), L = el("div"), x = el("button", "v2x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => { infoTab = null; drawDetail(); });
   const top = el("div", "v2top");
   if (view === "sales" && last) { top.append(el("span", "v2chip", shortG(last.g)), el("span", "v2cap", "Last sale")); L.append(top, el("div", "v2big", money(last.usd)), el("div", "v2meta", sd(last.d) + "  ·  " + site(last.v))); }
-  else { const vh = view === "market" && mk && mk.m && window.CVMarket ? window.CVMarket.vendorHead(mk.m) : null;   // vendor switch on: the price to show a client
+  else { const vh = view === "market" && isScanView() && mk && mk.m && window.CVMarket ? window.CVMarket.vendorHead(mk.m) : null;   // vendor switch on: the price to show a client
     top.append(el("span", "v2chip", myG), el("span", "v2cap", vh ? vh.cap : mk && (mk.cap || (/^✓? ?Market/.test(mk.label || "") ? "Market" : "")) || "Estimate"));
     L.append(top, el("div", "v2big", vh ? vh.big : mk ? mk.text : est ? money(est.v) : data.pending ? "Checking…" : "—"),
       el("div", "v2meta", vh ? vh.meta : mk ? (mk.meta || mk.sub || "") : est ? "from nearby grades" : data.pending ? "new card · checked tonight" : "no sales yet")); }
@@ -2248,8 +2249,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
       r.append(el("span", "v2g", lab ? lab(q) : shortG(q.g)), mid, el("b", "", money(q.usd))); body.append(r); }); };
   if (view === "market") {
     const tiles = el("div", "v2tiles"), tile = (k, v) => { const t = el("div", "v2tile"); t.append(el("b", "", v), el("small", "", k)); tiles.append(t); };
-    if (window.CVMarket) window.CVMarket.vendorBox(body, mk && mk.m, drawDetail);
-    if (window.CVList) window.CVList.button(body, () => ({ id: s.id, name: s.name, grader: data.grader, grade: data.grade, cert: s.cert || data.cert, src: urlOf(s, "front"), sales: data.sales, pop: data.pop }));
+    if (window.CVMarket && isScanView()) window.CVMarket.vendorBox(body, mk && mk.m, drawDetail);   // vendor price: Scan & Check only (owner, 8 Dec 2026)
     const l5 = lastFive(data), used = l5 ? l5.sales : [];
     if (mk && mk.br) { if (mk.br.lo) tile(data.grader + " " + mk.br.lo.g, money(mk.br.lo.v)); if (mk.br.hi) tile(data.grader + " " + mk.br.hi.g, money(mk.br.hi.v)); }
     else if (used.length > 1) { tile("low", money(Math.min(...used.map((q) => q.usd)))); tile("high", money(Math.max(...used.map((q) => q.usd)))); }
@@ -2257,6 +2257,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
     if (tiles.children.length) body.append(tiles);
     if (window.CVMarket && window.CVMarket.confBar && mk && mk.m) { const cb = window.CVMarket.confBar(mk.m); if (cb) body.append(cb); }
     if (window.CVMarket && window.CVMarket.popBar) window.CVMarket.popBar(body, data, s.id);   // graded population bar: Total / PSA / CGC / TAG / BGS
+    if (window.CVList) window.CVList.button(body, () => ({ id: s.id, name: s.name, grader: data.grader, grade: data.grade, cert: s.cert || data.cert, src: urlOf(s, "front"), sales: data.sales, pop: data.pop }));   // at the bottom (owner, 8 Dec 2026)
     // no "By grade" list: the Market tab is just the price, the vendor price and its tiles (owner, 4 Dec 2026)
     if (!sales.length && (data.links || []).length) { body.append(el("div", "v2sh", "Check the platforms")); (data.links || []).forEach(([t, u]) => { const a2 = el("a", "v2btn ghost"); a2.href = u; a2.target = "_blank"; a2.rel = "noopener"; a2.textContent = t + " ↗"; body.append(a2); }); }
     if (data.addCert) { const b2 = el("button", "v2btn", "＋ Add to my vault"); b2.type = "button"; b2.addEventListener("click", () => openAdd(data.addCert === "-" ? "" : data.addCert, data.addName)); body.append(b2); }

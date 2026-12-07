@@ -34,5 +34,8 @@
  "033_hand_set_price.py": "1b35f7320ede0f85a0a5a253383dbb45512769d64cb482fb95d72a3029a85106",
  "034_hand_set_matches_slab.py": "3390f90e173b05d87bc8b82b7042173a332b6b8bdf33ac46318549ec660c9d2e",
  "035_wheel_no_black_tiles.py": "11952eaba1211bcb22a5ec8eed5e21a01d55d48009d2ebe8b37431937f80cf12",
- "036_confidence_bar_colours.py": "8c8e596390849a09a84806416ae3fbd6de42ca970e3a176792fb9dbfccf4eb5a"
+ "036_confidence_bar_colours.py": "8c8e596390849a09a84806416ae3fbd6de42ca970e3a176792fb9dbfccf4eb5a",
+ "037_market_rule_no_vendor_in_display.py": "353e38b5423551efef6401d87c570dac655a6864b63272c4ed4563b56277146a",
+ "038_market_top_vendor_only_scan.py": "a862335c08856f9c74ccf259e1cbe94adb135c29a4534babae9ddbeac0328600",
+ "039_ar_and_list_buttons_red_tab.py": "ea1911431c6a7a257b49e826a82bf2bf984ef49730a228c843ef28f982c0bb28"
 }
