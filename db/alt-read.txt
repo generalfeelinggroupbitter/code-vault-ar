@@ -2142,3 +2142,5 @@ pachirisu-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12
 pachirisu-japanese-diamond-pearl-dawn-dash-holo | no Alt listing for the unlimited print (search shows only the 1st Edition) | ALT-SKIP | 2026-12-08
 palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | PSA 10 / 9 / 8 / BGS 9 / BGS 8.5 / BGS 8 / CGC BL / 10 / 9 / 8.5 / 8 | ALT-READ | 2026-12-08
 palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | ALT-DONE | 2026-12-08 (PSA, BGS and CGC chips all read on Alt)
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo | PSA 10 (13) / PSA 9 (9) / PSA 8 (6) in window | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo | ALT-DONE | 2026-12-08 (PSA chips on Alt; no BGS/CGC chips on this listing)
