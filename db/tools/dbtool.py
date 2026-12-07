@@ -61,6 +61,7 @@ CARDS = os.path.join(DB, "cards")
 INDEX = os.path.join(DB, "index.json")
 WATCH = os.path.join(DB, "watch.json")
 TODAY = datetime.date.today().isoformat()
+MIN_USD_MODERN = 20   # owner, 7 Dec 2026: cards from 2017 (Sun & Moon) onward are kept from $20, because modern cards sell cheaper
 MIN_USD = 50   # common cards are left out for now: a card is only kept if at least one of its sales (any grade) is $50 or more; the owner's own scans are always kept
 
 
@@ -350,8 +351,11 @@ def main(a):
                 path = os.path.join(CARDS, n["id"] + ".json")
                 out = merge(load(path), n, replace)
                 top = max([float(x.get("usd", 0)) for x in out.get("sales", []) if "·" not in str(x.get("g", ""))] or [0])
-                if top < MIN_USD and out.get("why") not in ("scan", "vault", "test-print", "obscure") and not os.path.exists(path):
-                    print(f"SKIPPED {n['id']}: common card, no sale of ${MIN_USD} or more (top ${top:,.0f})")
+                import re as _re
+                _y = _re.match(r"\s*(\d{4})", str(out.get("name") or ""))
+                _floor = MIN_USD_MODERN if (_y and int(_y.group(1)) >= 2017) else MIN_USD
+                if top < _floor and out.get("why") not in ("scan", "vault", "test-print", "obscure") and not os.path.exists(path):
+                    print(f"SKIPPED {n['id']}: common card, no sale of ${_floor} or more (top ${top:,.0f})")
                     continue
                 if out.get("nonHolo") and out.get("lang", "en") == "en" and out.get("why") not in ("scan", "vault", "test-print", "obscure") and not os.path.exists(path):
                     print(f"SKIPPED {n['id']}: English non-holo cards are left out for now")
