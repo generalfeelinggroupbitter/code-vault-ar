@@ -1694,3 +1694,12 @@ lugia-japanese-diamond-pearl-shining-darkness-holo-299 | BGS 9.5 | ALT-READ | 20
 lugia-japanese-diamond-pearl-shining-darkness-holo-299 | BGS 9 | ALT-READ | 2026-12-08
 lugia-japanese-diamond-pearl-shining-darkness-holo-299 | BGS 8.5 | ALT-READ | 2026-12-08
 lugia-japanese-diamond-pearl-shining-darkness-holo-299 | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt, no CGC chips)
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | PSA 10 | ALT-READ | 2026-12-08
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | PSA 9 | ALT-READ | 2026-12-08
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | PSA 8 | ALT-READ | 2026-12-08
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | BGS 10 | ALT-READ | 2026-12-08
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | BGS 9.5 | ALT-READ | 2026-12-08
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | BGS 9 | ALT-READ | 2026-12-08
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | BGS 8.5 | ALT-READ | 2026-12-08
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | BGS 8 | ALT-READ | 2026-12-08
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt, no CGC chips)
