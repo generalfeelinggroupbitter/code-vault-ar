@@ -397,6 +397,10 @@ details summary { cursor: pointer; color: var(--spot); font-weight: 600; font-si
   box-shadow: 0 8px 20px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.14); opacity: 0; transform: translate(0, 0) scale(.2) rotate(-90deg); pointer-events: none;
   transition: transform .5s cubic-bezier(.2,.9,.25,1.2), opacity .3s, box-shadow .2s; transition-delay: calc(var(--k) * 35ms); }
 .w-item img { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; display: block; pointer-events: none; }
+.w-item .w-ph { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 4px; border-radius: 6px; background: linear-gradient(160deg, #e9e9ee, #bfc1c8); color: #222; font: 700 8px/1.25 "Poppins", sans-serif; text-align: center; white-space: pre-line; overflow: hidden; pointer-events: none; }
+.w-item img { position: relative; opacity: 0; transition: opacity .25s; }
+.w-item.w-ok img { opacity: 1; }
+.w-item.w-ok .w-ph { display: none; }
 .w-item .w-g { position: absolute; left: 50%; bottom: -17px; transform: translateX(-50%); white-space: nowrap; font: 700 9.5px/1 var(--f-body, sans-serif); letter-spacing: .04em; color: #e80012; text-shadow: 0 1px 3px rgba(0,0,0,.8); pointer-events: none; }
 .wheel.open .w-item { opacity: 1; pointer-events: auto; transform: translate(var(--x), var(--y)) scale(1) rotate(var(--r)); }
 .w-item:hover, .w-item:focus-visible { box-shadow: 0 10px 26px rgba(0,0,0,.7), 0 0 0 2px #e80012; }
@@ -2091,7 +2095,7 @@ window.__cvLook = { get() { try { return { ...LOOK_DEF, ...JSON.parse(localStora
 /* ---------- Textures ---------- */
 const maxAniso = renderer.capabilities.getMaxAnisotropy();
 function prepTex(t) { t.anisotropy = maxAniso; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.needsUpdate = true; return t; }
-function loadImage(url) { return new Promise((res, rej) => { const im = new Image(); if (/^https?:/.test(url) && !String(url).startsWith(location.origin)) im.crossOrigin = "anonymous"; im.onload = () => res(im); im.onerror = () => rej(new Error("image")); im.src = url; }); }
+function loadImage(url) { return new Promise((res, rej) => { const im = new Image(); if (/^https?:/.test(url) && !String(url).startsWith(location.origin)) im.crossOrigin = "anonymous"; const to = setTimeout(() => { im.onload = im.onerror = null; rej(new Error("slow image")); }, 9000); im.onload = () => { clearTimeout(to); res(im); }; im.onerror = () => { clearTimeout(to); rej(new Error("image")); }; im.src = url; }); }   // a photo that never arrives (weak signal) falls back instead of leaving a black tile
 function roundRect(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x+r, y); g.arcTo(x+w, y, x+w, y+h, r); g.arcTo(x+w, y+h, x, y+h, r); g.arcTo(x, y+h, x, y, r); g.arcTo(x, y, x+w, y, r); g.closePath(); }
 function wrap(g, text, x, y, maxW, lh, maxLines) {
   const words = String(text).split(/\s+/); let line = "", n = 0;
@@ -2792,7 +2796,9 @@ function renderWheel() {
     const name = labelLines(s)[0] || s.name || "Untitled slab";
     b.dataset.id = s.id; b.setAttribute("aria-label", name + ", " + s.grader + " " + (s.grade || ""));
     if (current && current.id === s.id) b.classList.add("active");
-    const img = document.createElement("img"); img.alt = ""; b.append(img);
+    // a label tile shows at once; the photo covers it when it arrives (owner, 7 Dec 2026: black tiles on a weak signal)
+    const ph = document.createElement("span"); ph.className = "w-ph"; ph.textContent = (s.grader + " " + (s.grade || "")).trim() + "\n" + (labelLines(s)[0] || s.name || ""); b.append(ph);
+    const img = document.createElement("img"); img.alt = ""; img.addEventListener("load", () => { if (img.naturalWidth) b.classList.add("w-ok"); }); b.append(img);
     const gl = document.createElement("span"); gl.className = "w-g"; gl.textContent = (s.grader + " " + (s.grade || "")).replace(/\b(GEM MT|GEM MINT|NM-MT|EX\/NM|AUTHENTIC)\s+/i, "").trim(); b.append(gl);
     // the photo itself, straight into the tile (light on memory: the full-size version is only made for the slab on display).
     // If the iPhone drops a saved photo's link: make a fresh link, then try the back photo, then a drawn slab.
@@ -2802,7 +2808,7 @@ function renderWheel() {
         if (step === 1 && s.frontBlob instanceof Blob) { s.frontUrl = URL.createObjectURL(s.frontBlob); srcCache.delete(keyOf(s, "front")); texCache.delete(keyOf(s, "front")); img.src = s.frontUrl; }
         else if (step <= 2 && (s.backBlob instanceof Blob || urlFor(s, "back"))) { step = 2; img.src = s.backBlob instanceof Blob ? URL.createObjectURL(s.backBlob) : urlFor(s, "back"); }
         else { img.onerror = null; getSide(s, "front").then((src) => { img.src = src.url; }).catch(() => {}); } };
-      img.src = direct; }
+      img.src = direct; setTimeout(() => { if (!img.naturalWidth && img.onerror) img.onerror(); }, 7000); }
     else getSide(s, "front").then((src) => { img.src = src.url; }).catch(() => {});
     b._name = name;
     b.addEventListener("click", (e) => { if (e.detail === 0) choose(s); });   // keyboard: Enter shows it straight away
