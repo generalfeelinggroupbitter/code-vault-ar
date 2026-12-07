@@ -1303,3 +1303,16 @@ glaceon-lv-x-majestic-dawn-98-holo | CGC 9 | ALT-READ | 2026-12-07
 glaceon-lv-x-majestic-dawn-98-holo | CGC 8.5 | ALT-READ | 2026-12-07
 glaceon-lv-x-majestic-dawn-98-holo | CGC 8 | ALT-READ | 2026-12-07
 glaceon-lv-x-majestic-dawn-98-holo | ALT-DONE | 2026-12-07 (all PSA/BGS/CGC chips on Alt)
+palkia-lv-x-great-encounters-106-holo | PSA 1 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | PSA 8 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | PSA 9 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | PSA 10 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | BGS 9.5 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | BGS 9 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | BGS 8.5 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | BGS 8 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | CGC 10 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | CGC 9 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | CGC 8.5 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | CGC 8 | ALT-READ | 2026-12-07
+palkia-lv-x-great-encounters-106-holo | ALT-DONE | 2026-12-07 (all PSA/BGS/CGC chips on Alt)
