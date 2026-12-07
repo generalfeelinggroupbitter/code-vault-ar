@@ -983,3 +983,16 @@ dusknoir-lv-x-stormfront-96-holo | CGC 9 | ALT-READ | 2026-12-07
 dusknoir-lv-x-stormfront-96-holo | CGC 8.5 | ALT-READ | 2026-12-07
 dusknoir-lv-x-stormfront-96-holo | CGC 8 | ALT-READ | 2026-12-07
 dusknoir-lv-x-stormfront-96-holo | ALT-DONE | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | PSA 10 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | PSA 9 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | PSA 8.5 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | PSA 8 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | BGS 9.5 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | BGS 9 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | BGS 8.5 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | BGS 8 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | CGC 10 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | CGC 9 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | CGC 8.5 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | CGC 8 | ALT-READ | 2026-12-07
+regigigas-lv-x-stormfront-100-holo | ALT-DONE | 2026-12-07
