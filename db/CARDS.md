@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51179 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51210 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19810,9 +19810,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-05 at $36
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Blaziken #307 1st Edition Holo
-`blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307` · checked 2026-12-07 · -
+`blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-07 at $499
+- **PSA 10**: 15 sales, newest 2026-12-07 at $499
+- **PSA 9**: 16 sales, newest 2026-11-15 at $93
+- **PSA 8**: 1 sale, newest 2026-12-04 at $35
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Blaziken #307 Holo
 `blaziken-japanese-diamond-pearl-moonlit-pursuit-holo-307` · checked 2026-12-08 · -
