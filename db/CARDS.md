@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 46139 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 46231 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20060,7 +20060,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Black Star Promo DP28 Mewtwo Lv.X Holo
 `mewtwo-lv-x-diamond-pearl-black-star-promo-dp28-holo` · checked 2026-12-07 · -
 
+- **PSA 10**: 1 sale, newest 2026-10-18 at $204,000
+- **PSA 9**: 4 sales, newest 2026-09-13 at $6,900
+- **PSA 8**: 29 sales, newest 2026-10-19 at $4,500
 - **PSA 7**: 1 sale, newest 2026-10-26 at $685
+- **CGC 10**: 2 sales, newest 2026-11-12 at $31,200
+- **CGC 9**: 2 sales, newest 2026-09-26 at $3,457
+- **CGC 8.5**: 6 sales, newest 2026-09-11 at $599
+- **CGC 8**: 8 sales, newest 2026-10-29 at $545
+- **BGS 9**: 1 sale, newest 2026-05-13 at $383
+- **BGS 8**: 5 sales, newest 2026-09-21 at $321
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Arbok #33 Reverse Holo
 `arbok-great-encounters-reverse-holo-33` · checked 2026-12-07 · -
@@ -20627,7 +20636,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP37 Dialga Lv.X Holo
 `dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo` · checked 2026-12-07 · -
 
+- **PSA 9**: 9 sales, newest 2026-11-05 at $2,460
+- **PSA 8**: 15 sales, newest 2026-11-15 at $408
 - **PSA 1**: 1 sale, newest 2026-12-04 at $78
+- **CGC 8.5**: 6 sales, newest 2026-09-13 at $250
+- **CGC 8**: 3 sales, newest 2026-11-29 at $349
+- **PSA 8.5**: 1 sale, newest 2026-08-16 at $265
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP46 Garchomp C Lv.X Fall Collector's Tins Holo
 `garchomp-c-lv-x-diamond-pearl-black-star-promo-dp46-fall-tins-holo` · checked 2026-12-07 · -
