@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34477 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34478 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19998,7 +19998,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-04 · eBay, Alt
 
 - **PSA 10**: 1 sale, newest 2026-06-22 at $3,000
-- **PSA 6**: 1 sale, newest 2026-12-02 at $1,510
+- **PSA 6**: 2 sales, newest 2026-12-02 at $1,510
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
 
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229

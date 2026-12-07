@@ -51,6 +51,12 @@
    "g": "PSA 10",
    "usd": 3000,
    "v": "eBay (your purchase)"
+  },
+  {
+   "d": "2024-08-01",
+   "g": "PSA 6",
+   "usd": 90,
+   "v": "eBay (fixed price)"
   }
  ],
  "note": "Checked Alt and eBay sold listings, 1 Dec 2026. The latest PSA 10 sale is your purchase. Pop: PSA counts as shown on the Alt item page, 3 Dec 2026 (grades 8 and up).",
@@ -67,9 +73,7 @@
  "searched": [
   "Alt",
   "eBay",
-  "Goldin",
-  "Fanatics",
-  "Heritage"
+  "Fanatics"
  ],
  "pop": [
   [

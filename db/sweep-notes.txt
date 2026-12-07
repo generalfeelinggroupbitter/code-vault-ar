@@ -625,3 +625,4 @@ FULL-CHECKED venusaur-8-bit-holo-test-print-15 2026-12-07
 FULL-CHECKED mudkip-team-rocket-returns-gold-star-107 2026-12-07
 FULL-CHECKED pikachu-legendary-collection-reverse-holo-86 2026-12-07
 FULL CHECK shift 7 Dec ~10:13-10:45 SGT: 7 cards checked (Alt chips need real keystrokes in search box; click the card-level result at the bottom of results to get /itm/<id>/research, then click PSA chips + VIEW ALL + SHOW MORE). Next in queue: naruto-ccg-promo-pr061-gen-con-indy, then charizard-japanese-topsun-blue-back-6 ... (run dbtool unaccounted 30).
+FULL CHECK shift 7 Dec ~10:43-10:55 SGT: NOT fully checked: naruto-ccg-promo-pr061-gen-con-indy still lacks PSA 9, 8 (eBay 3yr and Fanatics show none; Alt sold search 90 days shows none; Alt card page with PSA chips NOT reachable: search results had no card-level entry for it, so PSA 9/8 NOT put in noSales). Added PSA 6 $90 eBay 1 Aug 2024. Goldin/Heritage not searched. Next: charizard-japanese-topsun-blue-back-6.
