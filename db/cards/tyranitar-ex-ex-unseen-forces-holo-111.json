@@ -46,10 +46,76 @@
    "v": "Fanatics Collect (auction, with buyer's premium)"
   },
   {
+   "d": "2026-11-04",
+   "g": "PSA 2",
+   "usd": 365,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 2299.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 5",
+   "usd": 230,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-19",
+   "g": "PSA 6",
+   "usd": 290,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-07",
+   "g": "PSA 7",
+   "usd": 600,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-29",
+   "g": "PSA 4",
+   "usd": 200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-05",
+   "g": "PSA 7",
+   "usd": 500,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-23",
+   "g": "PSA 7",
+   "usd": 399,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-02-17",
    "g": "PSA 9",
    "usd": 1245,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 1",
+   "usd": 140,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-10",
+   "g": "PSA 4",
+   "usd": 122.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-15",
+   "g": "PSA 3",
+   "usd": 125,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-08-29",
@@ -58,15 +124,75 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-07-30",
+   "g": "PSA 6",
+   "usd": 200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-05",
+   "g": "PSA 2",
+   "usd": 85.49,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-06-20",
    "g": "PSA 8",
    "usd": 416,
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-05-15",
+   "g": "PSA 5",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-04",
+   "g": "PSA 5",
+   "usd": 125,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-01",
+   "g": "PSA 6",
+   "usd": 150,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-04",
+   "g": "PSA 7",
+   "usd": 210,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-01-18",
    "g": "PSA 10",
    "usd": 1900,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-12-01",
+   "g": "PSA 7",
+   "usd": 172.55,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-10-01",
+   "g": "PSA 7",
+   "usd": 130,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-10",
+   "g": "PSA 7",
+   "usd": 167.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-02-19",
+   "g": "PSA 6",
+   "usd": 112.5,
    "v": "eBay (auction)"
   },
   {
@@ -83,7 +209,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "lang": "en",
  "nonHolo": false,
  "searched": [
@@ -144,5 +270,6 @@
    "Desirability",
    "Mitsuhiro Arita illustrated it. It has four attacks, which a reader claimed was the last card with that many (unverified). Because it is an ex, losing it hands your opponent two Prize cards."
   ]
- ]
+ ],
+ "note": "PSA 7 $2,299.99 (8 Oct 2026, fixed price) is far above the other PSA 7 sales ($130-$600) and PSA 2 $365 (4 Nov 2026, 1 bid) is more than 2x the $85 PSA 2; both kept, lot pages not checked."
 }

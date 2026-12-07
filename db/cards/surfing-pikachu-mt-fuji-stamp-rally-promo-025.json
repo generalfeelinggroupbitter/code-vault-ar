@@ -23,6 +23,30 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-07-13",
+   "g": "PSA 5",
+   "usd": 1200,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "PSA 5",
+   "usd": 350,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-20",
+   "g": "PSA 5",
+   "usd": 865,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-09",
+   "g": "PSA 5",
+   "usd": 400,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-04-07",
    "g": "PSA 8",
    "usd": 766.66,
@@ -59,6 +83,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-10-14",
+   "g": "PSA 6",
+   "usd": 279.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-07-28",
    "g": "PSA 9",
    "usd": 817.49,
@@ -71,11 +101,18 @@
    "v": "Heritage (auction)"
   },
   {
+   "d": "2024-07-24",
+   "g": "PSA 6",
+   "usd": 120,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2024-03-15",
    "g": "PSA 9",
    "usd": 362.5,
    "v": "eBay (fixed price)"
   }
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-07",
+ "note": "PSA 5: $865 (20 Jun 2026) and $1,200 (13 Jul 2026) are more than 2x the $350/$400 PSA 5 sales of the same weeks; kept, lot pages not checked."
 }

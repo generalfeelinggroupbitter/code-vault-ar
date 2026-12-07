@@ -16,10 +16,22 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-15",
+   "g": "PSA 3",
+   "usd": 1350,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-11-07",
    "g": "PSA 5",
    "usd": 1800.0,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 3",
+   "usd": 1750,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-10-17",
@@ -35,15 +47,45 @@
   },
   {
    "d": "2026-09-26",
+   "g": "PSA 4",
+   "usd": 1420.69,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-26",
    "g": "PSA 9",
    "usd": 6000.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 3",
+   "usd": 800.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-05",
+   "g": "PSA 4",
+   "usd": 901,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-07-07",
    "g": "PSA 8",
    "usd": 2800.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-07-03",
+   "g": "PSA 2",
+   "usd": 1050,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 1",
+   "usd": 910,
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-05-10",
@@ -70,10 +112,46 @@
    "v": "eBay"
   },
   {
+   "d": "2026-03-29",
+   "g": "PSA 3",
+   "usd": 710,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-03-18",
    "g": "PSA 7",
    "usd": 1200.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 3",
+   "usd": 675,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-21",
+   "g": "PSA 1",
+   "usd": 636,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-12",
+   "g": "PSA 3",
+   "usd": 605,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-05",
+   "g": "PSA 4",
+   "usd": 710,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-04",
+   "g": "PSA 3",
+   "usd": 750,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-09-06",
@@ -88,6 +166,24 @@
    "v": "eBay"
   },
   {
+   "d": "2025-08-10",
+   "g": "PSA 4",
+   "usd": 650,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-27",
+   "g": "PSA 3",
+   "usd": 551.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-08",
+   "g": "PSA 3",
+   "usd": 350,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-04-22",
    "g": "PSA 7",
    "usd": 630.0,
@@ -98,6 +194,12 @@
    "g": "PSA 6",
    "usd": 399.99,
    "v": "eBay"
+  },
+  {
+   "d": "2024-10-20",
+   "g": "PSA 2",
+   "usd": 180,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2024-08-17",
@@ -137,12 +239,12 @@
   "Heritage"
  ],
  "searched": [
-  "eBay",
   "Fanatics",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
- "asOf": "2026-12-06",
- "note": "High-price notes: PSA 10 $65,000 on 2026-10-17 is more than 2x the next-lower sale ($3,000), lot page not checked. PSA 9 $4,000 on 2026-05-10 is more than 2x the next-lower sale ($750), lot page not checked.",
+ "asOf": "2026-12-07",
+ "note": "High-price notes: PSA 10 $65,000 on 2026-10-17 is more than 2x the next-lower sale ($3,000), lot page not checked. PSA 9 $4,000 on 2026-05-10 is more than 2x the next-lower sale ($750), lot page not checked. PSA 2: the $1,050 (3 Jul 2026, 46-bid auction) is more than 2x the $180 (Oct 2024); kept, lot page not checked.",
  "pop": [
   [
    "PSA 10",

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34801 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34846 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3230,12 +3230,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-29 at $22
 
 ## 1997 Pokémon Japanese Promo Mt. Fuji Stamp Rally Surfing Pikachu #025
-`surfing-pikachu-mt-fuji-stamp-rally-promo-025` · checked 2026-12-05 · -
+`surfing-pikachu-mt-fuji-stamp-rally-promo-025` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-26 at $60,000
 - **PSA 9**: 5 sales, newest 2026-03-09 at $3,000
 - **PSA 8**: 3 sales, newest 2026-04-07 at $767
 - **PSA 7**: 1 sale, newest 2026-01-18 at $335
+- **PSA 6**: 2 sales, newest 2025-10-14 at $280
+- **PSA 5**: 4 sales, newest 2026-07-13 at $1,200
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Alakazam #65 Holo
 `dark-alakazam-japanese-rocket-65-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
@@ -7924,13 +7926,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2025-01-06 at $600
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Magikarp #129 Holo
-`shining-magikarp-japanese-neo-revelation-holo-129` · checked 2026-12-05 · -
+`shining-magikarp-japanese-neo-revelation-holo-129` · checked 2026-12-07 · -
 
 - **PSA 10**: 3 sales, newest 2026-11-23 at $72,000
 - **PSA 9**: 5 sales, newest 2026-11-08 at $6,155
 - **PSA 8**: 7 sales, newest 2026-11-18 at $2,550
 - **PSA 7**: 2 sales, newest 2024-07-21 at $287
 - **PSA 6**: 5 sales, newest 2026-12-02 at $1,500
+- **PSA 5**: 1 sale, newest 2024-09-11 at $309
 - **PSA 4**: 1 sale, newest 2026-03-01 at $478
 - **CGC 10**: 2 sales, newest 2026-11-22 at $5,801
 - **CGC 9**: 3 sales, newest 2026-08-10 at $2,760
@@ -9156,7 +9159,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $528
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Mewtwo #150 Holo
-`shining-mewtwo-japanese-neo-destiny-holo-150` · checked 2026-12-05 · -
+`shining-mewtwo-japanese-neo-destiny-holo-150` · checked 2026-12-07 · -
 
 - **PSA 10**: 6 sales, newest 2026-06-18 at $62,220
 - **PSA 9**: 25 sales, newest 2026-11-15 at $8,600
@@ -9166,6 +9169,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 3 sales, newest 2026-06-04 at $1,625
 - **PSA 4**: 3 sales, newest 2025-05-04 at $456
 - **PSA 3**: 1 sale, newest 2025-06-09 at $375
+- PSA 2: *none found*
 - **PSA 1**: 2 sales, newest 2026-05-08 at $1,500
 - **CGC 10**: 1 sale, newest 2025-04-14 at $3,240
 - **CGC 9.5**: 1 sale, newest 2024-07-01 at $1,440
@@ -16431,11 +16435,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-16 at $79
 
 ## 2005 Pokémon EX Unseen Forces Tyranitar ex #111 Holo
-`tyranitar-ex-ex-unseen-forces-holo-111` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`tyranitar-ex-ex-unseen-forces-holo-111` · checked 2026-12-07 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 4 sales, newest 2026-11-20 at $46,800
 - **PSA 9**: 4 sales, newest 2026-11-30 at $3,240
 - **PSA 8**: 2 sales, newest 2026-11-16 at $1,320
+- **PSA 7**: 8 sales, newest 2026-10-08 at $2,300
+- **PSA 6**: 4 sales, newest 2026-06-19 at $290
+- **PSA 5**: 3 sales, newest 2026-06-21 at $230
+- **PSA 4**: 2 sales, newest 2026-04-29 at $200
+- **PSA 3**: 1 sale, newest 2025-09-15 at $125
+- **PSA 2**: 2 sales, newest 2026-11-04 at $365
+- **PSA 1**: 1 sale, newest 2026-01-18 at $140
 
 ## 2005 Pokémon EX Unseen Forces Tyrogue #33 Reverse Holo
 `tyrogue-ex-unseen-forces-reverse-holo-33` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -18113,7 +18124,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-02 at $75
 
 ## 2006 Pokémon EX Legend Maker Regice #90 Gold Star Holo
-`regice-ex-legend-maker-gold-star-holo-90` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`regice-ex-legend-maker-gold-star-holo-90` · checked 2026-12-07 · eBay, Fanatics, Heritage
 
 - **PSA 10**: 2 sales, newest 2026-10-17 at $65,000
 - **PSA 9**: 3 sales, newest 2026-09-26 at $6,000
@@ -18121,6 +18132,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 6 sales, newest 2026-10-13 at $4,190
 - **PSA 6**: 2 sales, newest 2025-09-06 at $1,100
 - **PSA 5**: 1 sale, newest 2026-11-07 at $1,800
+- **PSA 4**: 4 sales, newest 2026-09-26 at $1,421
+- **PSA 3**: 9 sales, newest 2026-11-15 at $1,350
+- **PSA 2**: 2 sales, newest 2026-07-03 at $1,050
+- **PSA 1**: 2 sales, newest 2026-05-31 at $910
 
 ## 2006 Pokémon EX Legend Maker Regirock #91 Gold Star Holo
 `regirock-ex-legend-maker-gold-star-holo-91` · checked 2026-12-06 · eBay, Fanatics, Heritage, Goldin
