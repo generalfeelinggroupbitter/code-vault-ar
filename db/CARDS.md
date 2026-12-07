@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52802 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52854 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20778,13 +20778,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-19 at $71
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Machamp Lv.X #98 Holo
-`machamp-lv-x-stormfront-98-holo` · checked 2026-12-07 · Alt (31-day)
+`machamp-lv-x-stormfront-98-holo` · checked 2026-12-08 · Alt (31-day)
 
-- **PSA 9**: 2 sales, newest 2026-11-16 at $736
-- **CGC 9**: 1 sale, newest 2026-11-19 at $280
+- **PSA 10**: 4 sales, newest 2026-09-27 at $21,000
+- **PSA 9**: 14 sales, newest 2026-11-16 at $736
+- **PSA 8**: 15 sales, newest 2026-10-17 at $999
+- **CGC 9.5**: 1 sale, newest 2026-05-05 at $284
+- **CGC 9**: 7 sales, newest 2026-11-19 at $280
+- **CGC 8.5**: 6 sales, newest 2026-11-02 at $225
+- **CGC 8**: 2 sales, newest 2026-02-27 at $60
+- **BGS 9**: 4 sales, newest 2026-09-28 at $500
+- **BGS 8**: 1 sale, newest 2026-09-24 at $168
+- **PSA 8.5**: 1 sale, newest 2026-06-15 at $305
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Raichu Lv.X #99 Holo
-`raichu-lv-x-stormfront-holo-99` · checked 2026-12-07 · -
+`raichu-lv-x-stormfront-holo-99` · checked 2026-12-08 · -
 
 - **PSA 10**: 13 sales, newest 2026-10-25 at $16,800
 - **PSA 9**: 23 sales, newest 2026-12-03 at $1,225
