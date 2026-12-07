@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2989 cards, 50093 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2989 cards, 50290 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19701,16 +19701,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-29 at $360
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon Lv.X 1st Edition Holo
-`leafeon-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-07 · -
+`leafeon-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 4 sales, newest 2026-12-02 at $2,225
+- **PSA 10**: 85 sales, newest 2026-12-06 at $1,800
+- **PSA 9**: 34 sales, newest 2026-11-22 at $500
+- **PSA 8**: 10 sales, newest 2026-11-01 at $252
 - **CGC 9**: 1 sale, newest 2026-12-02 at $150
+- **BGS 9.5**: 2 sales, newest 2026-09-16 at $880
+- **BGS 8**: 1 sale, newest 2026-07-03 at $86
+- **PSA 8.5**: 1 sale, newest 2026-05-10 at $180
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon Lv.X Holo
-`leafeon-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-07 · -
+`leafeon-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 3 sales, newest 2026-11-04 at $3,700
-- **PSA 9**: 1 sale, newest 2026-11-30 at $465
+- **PSA 10**: 33 sales, newest 2026-11-23 at $2,180
+- **PSA 9**: 24 sales, newest 2026-12-01 at $797
+- **PSA 8**: 7 sales, newest 2026-11-17 at $240
+- **CGC 10**: 4 sales, newest 2026-10-20 at $1,325
+- **CGC 9**: 2 sales, newest 2026-02-17 at $115
+- **CGC 8**: 2 sales, newest 2026-10-21 at $248
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu Holo
 `pachirisu-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-07 · -
