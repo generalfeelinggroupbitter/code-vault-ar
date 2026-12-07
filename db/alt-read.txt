@@ -2203,3 +2203,7 @@ garchomp-c-lv-x-platinum-supreme-victors-145-holo | PSA 10 / 9 / 8.5 / 8; BGS 9.
 garchomp-c-lv-x-platinum-supreme-victors-145-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt)
 darkrai-lv-x-great-encounters-104-holo | PSA 10 / 9 / 8; BGS 9.5 (0) / 9 (0) / 8.5 / 8; CGC 10 / 9.5 (0) / 9 / 8.5 / 8 all read on Alt (12 months); no PSA 8.5/7 chip on listing | ALT-READ | 2026-12-08
 darkrai-lv-x-great-encounters-104-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+glaceon-lv-x-majestic-dawn-98-holo | PSA 10 / 9 / 8.5 (0) / 8 / 7; BGS 9.5 (0) / 9 / 8.5 / 8 (0); CGC 10 / 9.5 (0) / 9 / 8.5 / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
+glaceon-lv-x-majestic-dawn-98-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt)
+dusknoir-lv-x-stormfront-96-holo | PSA 10 / 9 / 8; BGS 9 / 8.5 / 8 (0); CGC 10 (0) / 9.5 / 9 / 8.5 / 8 all read on Alt (12 months); no PSA 8.5/7 chip on listing | ALT-READ | 2026-12-08
+dusknoir-lv-x-stormfront-96-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52739 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52801 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20642,14 +20642,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 7.5**: 1 sale, newest 2026-10-10 at $650
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Glaceon Lv.X Holo #98
-`glaceon-lv-x-majestic-dawn-98-holo` · checked 2026-12-07 · -
+`glaceon-lv-x-majestic-dawn-98-holo` · checked 2026-12-08 · -
 > ⚠️ PSA 8 sale of $1,010 on 2026-09-03 is far from the usual $4,065 (left out of the price)
 > ⚠️ PSA 6 sale of $3,500 on 2026-10-03 is far from the usual $708 (left out of the price)
 
 - **PSA 10**: 2 sales, newest 2026-11-26 at $451,412
-- **PSA 9**: 18 sales, newest 2026-11-15 at $8,700
+- **PSA 9**: 19 sales, newest 2026-11-15 at $8,700
 - **PSA 8**: 49 sales, newest 2026-12-03 at $1,831
-- **PSA 7**: 9 sales, newest 2026-12-05 at $1,500
+- **PSA 7**: 28 sales, newest 2026-12-05 at $1,500
 - **PSA 6**: 23 sales, newest 2026-11-22 at $787
 - **PSA 5**: 5 sales, newest 2026-10-27 at $1,175
 - **PSA 4**: 2 sales, newest 2026-11-15 at $365
@@ -20749,17 +20749,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-11-19 at $128
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Dusknoir Lv.X Holo #96
-`dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-07 · -
+`dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $18,000
-- **PSA 9**: 2 sales, newest 2026-11-08 at $730
-- PSA 8: *none found*
+- **PSA 10**: 5 sales, newest 2026-11-27 at $18,000
+- **PSA 9**: 13 sales, newest 2026-11-08 at $730
+- **PSA 8**: 19 sales, newest 2026-10-16 at $870
 - PSA 7: *none found*
 - **PSA 6**: 1 sale, newest 2026-03-06 at $48
 - PSA 5: *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-20 at $406
-- **CGC 9**: 1 sale, newest 2026-09-30 at $750
+- **CGC 9**: 4 sales, newest 2026-10-04 at $700
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $470
+- **CGC 8**: 3 sales, newest 2026-09-25 at $200
 - **BGS 9**: 1 sale, newest 2026-11-11 at $380
+- **BGS 8.5**: 1 sale, newest 2026-09-28 at $250
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Heatran Lv.X #97 Holo
 `heatran-lv-x-stormfront-holo-97` · checked 2026-12-07 · -

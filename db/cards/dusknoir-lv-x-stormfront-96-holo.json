@@ -20,7 +20,7 @@
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "sales": [
   {
    "d": "2026-11-27",
@@ -69,6 +69,258 @@
    "g": "PSA 6",
    "usd": 48,
    "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 18000,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 10",
+   "usd": 45563,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "PSA 10",
+   "usd": 14900,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 660,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 990,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 927,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 3500,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 9",
+   "usd": 900,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-08-25",
+   "g": "PSA 9",
+   "usd": 600,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 9",
+   "usd": 607,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 9",
+   "usd": 370,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 9",
+   "usd": 374,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-01-04",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 870,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 695,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 8",
+   "usd": 920,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 8",
+   "usd": 462,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 8",
+   "usd": 299,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 8",
+   "usd": 290,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "PSA 8",
+   "usd": 175,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "PSA 8",
+   "usd": 241,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "PSA 8",
+   "usd": 158,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-06-23",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-06-08",
+   "g": "PSA 8",
+   "usd": 129,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 8",
+   "usd": 193,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-05-16",
+   "g": "PSA 8",
+   "usd": 180,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-05-15",
+   "g": "PSA 8",
+   "usd": 215,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 8",
+   "usd": 178,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-04-14",
+   "g": "PSA 8",
+   "usd": 148,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-04-14",
+   "g": "PSA 8",
+   "usd": 139,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 8",
+   "usd": 142,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-03-31",
+   "g": "PSA 8",
+   "usd": 134,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "BGS 8.5",
+   "usd": 250,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 9",
+   "usd": 700,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "CGC 9",
+   "usd": 230,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-06-02",
+   "g": "CGC 9",
+   "usd": 238,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC 8.5",
+   "usd": 470,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "CGC 8.5",
+   "usd": 175,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "CGC 8",
+   "usd": 200,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-06-30",
+   "g": "CGC 8",
+   "usd": 95,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "CGC 8",
+   "usd": 70,
+   "v": "Alt-reported (auction)"
   }
  ],
  "noSales": [

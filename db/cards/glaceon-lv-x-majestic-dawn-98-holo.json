@@ -809,6 +809,126 @@
    "g": "PSA 8",
    "usd": 524,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 9",
+   "usd": 1950,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 7",
+   "usd": 1250,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 7",
+   "usd": 1121,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 7",
+   "usd": 3138,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 7",
+   "usd": 2880,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 7",
+   "usd": 740,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 7",
+   "usd": 969,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 7",
+   "usd": 717,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-07-15",
+   "g": "PSA 7",
+   "usd": 700,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-06-03",
+   "g": "PSA 7",
+   "usd": 750,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-05-30",
+   "g": "PSA 7",
+   "usd": 700,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-04-18",
+   "g": "PSA 7",
+   "usd": 570,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "PSA 7",
+   "usd": 535,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 7",
+   "usd": 619,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 7",
+   "usd": 584,
+   "v": "Alt-reported (auction)"
+  },
+  {
+   "d": "2026-02-10",
+   "g": "PSA 7",
+   "usd": 455,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 7",
+   "usd": 400,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-01-27",
+   "g": "PSA 7",
+   "usd": 450,
+   "v": "Alt-reported (buy now)"
+  },
+  {
+   "d": "2026-01-24",
+   "g": "PSA 7",
+   "usd": 375,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2025-12-29",
+   "g": "PSA 7",
+   "usd": 330,
+   "v": "Alt-reported (auction)"
   }
  ],
  "searched": [
@@ -816,7 +936,7 @@
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "story": [
   [
    "Set",
