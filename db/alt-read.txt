@@ -1557,3 +1557,17 @@ shaymin-lv-x-japanese-collection-pack-time-space-distortion-holo-12 | CGC 9 | AL
 shaymin-lv-x-japanese-collection-pack-time-space-distortion-holo-12 | CGC 8.5 | ALT-READ | 2026-12-08
 shaymin-lv-x-japanese-collection-pack-time-space-distortion-holo-12 | CGC 8 | ALT-READ | 2026-12-08
 shaymin-lv-x-japanese-collection-pack-time-space-distortion-holo-12 | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt; new card; used text reader that also catches Fanatics rows)
+garchomp-lv-x-japanese-moonlit-pursuit-holo | PSA 10 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | PSA 9 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | PSA 8.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | PSA 8 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | BGS 10 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | BGS 9.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | BGS 9 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | BGS 8.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | CGC 10 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | CGC 9.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | CGC 9 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | CGC 8.5 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | CGC 8 | ALT-READ | 2026-12-08
+garchomp-lv-x-japanese-moonlit-pursuit-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt, unlimited catalog)
