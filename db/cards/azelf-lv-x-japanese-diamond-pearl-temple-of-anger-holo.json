@@ -1,0 +1,29 @@
+{
+ "id": "azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo",
+ "name": "2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf Lv.X Holo",
+ "game": "pokemon",
+ "match": [
+  "AZELF",
+  "LV.X",
+  "JAPANESE",
+  "TEMPLE OF ANGER"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 180.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo",
+ "name": "2007 Pokémon Diamond & Pearl Black Star Promo #DP09 Torterra Lv.X Holo",
+ "game": "pokemon",
+ "match": [
+  "TORTERRA",
+  "LV.X",
+  "BLACK STAR PROMO",
+  "09"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 3150.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "note": "Single sale at this grade, lot page not checked.",
+ "asOf": "2026-12-07"
+}

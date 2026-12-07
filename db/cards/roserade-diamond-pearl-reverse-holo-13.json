@@ -1,0 +1,29 @@
+{
+ "id": "roserade-diamond-pearl-reverse-holo-13",
+ "name": "2007 Pokémon Diamond & Pearl Roserade #13 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "ROSERADE",
+  "DIAMOND & PEARL",
+  "13",
+  "REVERSE"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 294.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

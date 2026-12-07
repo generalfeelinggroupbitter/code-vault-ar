@@ -1,0 +1,29 @@
+{
+ "id": "snover-mysterious-treasures-reverse-holo-101",
+ "name": "2007 Pokémon Diamond & Pearl Mysterious Treasures Snover #101 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "SNOVER",
+  "MYSTERIOUS TREASURES",
+  "101",
+  "REVERSE"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 150.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

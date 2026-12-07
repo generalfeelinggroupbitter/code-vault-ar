@@ -1,0 +1,35 @@
+{
+ "id": "latios-great-encounters-reverse-holo-23",
+ "name": "2008 Pokémon Diamond & Pearl Great Encounters Latios #23 Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "LATIOS",
+  "GREAT ENCOUNTERS",
+  "23",
+  "REVERSE"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 405.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 414.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

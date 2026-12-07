@@ -1,0 +1,28 @@
+{
+ "id": "electivire-japanese-diamond-pearl-space-time-creation-holo",
+ "name": "2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Electivire Holo",
+ "game": "pokemon",
+ "match": [
+  "ELECTIVIRE",
+  "JAPANESE",
+  "SPACE-TIME"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 80.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

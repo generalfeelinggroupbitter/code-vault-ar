@@ -1,0 +1,29 @@
+{
+ "id": "raikou-diamond-pearl-cracked-ice-holo-16",
+ "name": "2007 Pokémon Diamond & Pearl Raikou #16 Cracked Ice Holo",
+ "game": "pokemon",
+ "match": [
+  "RAIKOU",
+  "DIAMOND & PEARL",
+  "16",
+  "CRACKED ICE"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-30",
+   "g": "PSA 9",
+   "usd": 950.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

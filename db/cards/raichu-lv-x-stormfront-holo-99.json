@@ -1,0 +1,29 @@
+{
+ "id": "raichu-lv-x-stormfront-holo-99",
+ "name": "2008 Pokémon Diamond & Pearl Stormfront Raichu Lv.X #99 Holo",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "LV.X",
+  "STORMFRONT",
+  "99"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 1225.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
