@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 39102 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 40469 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6066,9 +6066,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Fossil Unlimited Gengar #5/62 Holo
 `gengar-fossil-unlimited-holo-5` · checked 2026-12-07 · Alt, Fanatics
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $12,000
-- **PSA 9**: 9 sales, newest 2026-02-07 at $350
-- **PSA 8**: 4 sales, newest 2026-11-30 at $288
+- **PSA 10**: 24 sales, newest 2026-12-06 at $13,800
+- **PSA 9**: 357 sales, newest 2026-12-04 at $1,200
+- **PSA 8**: 992 sales, newest 2026-12-06 at $351
 - **PSA 7**: 4 sales, newest 2026-11-24 at $195
 - **PSA 6**: 7 sales, newest 2025-12-19 at $65
 - **PSA 5**: 4 sales, newest 2024-09-07 at $35
@@ -6076,6 +6076,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 22 sales, newest 2026-11-09 at $64
 - PSA 2: *none found*
 - **PSA 1**: 15 sales, newest 2026-08-26 at $160
+- **PSA 8.5**: 8 sales, newest 2026-11-09 at $355
 
 ## 1999 Pokémon Fossil Unlimited Haunter #6/62 Holo
 `haunter-fossil-unlimited-holo-6` · checked 2026-12-04 · Alt, Fanatics
