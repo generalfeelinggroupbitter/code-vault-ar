@@ -12,7 +12,7 @@
   },
   {
    "id": "rhydon",
-   "date": "2026-12-09",
+   "date": "2026-12-02",
    "pokemon": "Rhydon",
    "title": "The very first Pokémon ever designed wasn't Pikachu",
    "fact": "It was Rhydon. Lead designer Ken Sugimori has said the earliest Pokémon were planned to look like dinosaurs, and Rhydon came first, with Clefairy and Lapras among the other early designs. It's #112 in the Pokédex, but it sits at #1 in the original game's internal data, which is also why those statues in every gym are Rhydon.",
@@ -21,7 +21,7 @@
   },
   {
    "id": "pikachu",
-   "date": "2026-12-11",
+   "date": "2026-12-03",
    "pokemon": "Pikachu",
    "title": "Pikachu started life as a dessert",
    "fact": "Designer Atsuko Nishida's first sketch of Pikachu looked like a daifuku, a round Japanese rice-cake sweet, with ears. The cheek pouches came later, and she has said she wasn't drawing a mouse at all: the squirrel was closer to her idea. 'Pika' is the sound of a flash of light; 'chu' she picked because it sounded cute. It only became an 'electric mouse' afterwards.",
@@ -30,7 +30,7 @@
   },
   {
    "id": "clefairy",
-   "date": "2026-12-14",
+   "date": "2026-12-04",
    "pokemon": "Clefairy",
    "title": "Clefairy was almost the face of Pokémon",
    "fact": "In the early days, Clefairy was the lead character in the first Pokémon comic and was widely expected to be the franchise's main mascot. When the anime handed Ash a Pikachu instead, the yellow mouse took off and never looked back. Clefairy still has a cult following, and early Clefairy cards are a favourite with vintage collectors.",
@@ -39,7 +39,7 @@
   },
   {
    "id": "lugia",
-   "date": "2026-12-16",
+   "date": "2026-12-05",
    "pokemon": "Lugia",
    "title": "Lugia was made for a movie, not a game",
    "fact": "Lugia first appeared in Pokémon the Movie 2000, released in Japan in July 1999, months before Gold and Silver came out. It was designed for the film's story by anime writer Takeshi Shudo, and only then joined the games, where it became the cover star of Pokémon Silver. Its film fame is a big reason Lugia cards from that era are still so hotly chased.",
@@ -48,12 +48,48 @@
   },
   {
    "id": "wobbuffet",
-   "date": "2026-12-18",
+   "date": "2026-12-06",
    "pokemon": "Wobbuffet",
    "title": "Wobbuffet's name is a comedian's catchphrase",
    "fact": "In Japan Wobbuffet is called Sonans, from 'sō nansu', a catchphrase of the rakugo comedian Sanpei Hayashiya, which roughly means 'that's the way it is'. Even its salute-like pose nods to him. Its baby form Wynaut is called Sohnano in Japan, meaning 'Really?', so the two names answer each other.",
    "source": "https://en.wikipedia.org/wiki/Wobbuffet",
    "photo": "wobbuffet-v2.svg"
+  },
+  {
+   "id": "snorlax",
+   "date": "2026-12-09",
+   "pokemon": "Snorlax",
+   "title": "Snorlax was based on a real person",
+   "fact": "Pokémon art director Ken Sugimori has confirmed that Snorlax was modelled on Kōji Nishino, a Game Freak planner who has worked on the series since Red and Green. Its Japanese name, Kabigon, is said to come from Nishino's own nickname. You can even meet Nishino himself inside the Game Freak building in Pokémon Black and White.",
+   "source": "https://kotaku.com/the-man-who-inspired-snorlax-1826443575",
+   "photo": "snorlax-v3.svg"
+  },
+  {
+   "id": "charizard",
+   "date": "2026-12-11",
+   "pokemon": "Charizard",
+   "title": "The most famous Pokémon card was painted by one artist",
+   "fact": "The Base Set Charizard, the card every kid on the playground wanted, was illustrated by Mitsuhiro Arita, who has drawn for the Pokémon TCG since the very start. He has said fans still tell him it's their favourite card, more than 20 years and many paintings later. Look for his name in the bottom corner of your Charizard.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(Base_Set_4)",
+   "photo": "charizard-v3.svg"
+  },
+  {
+   "id": "jigglypuff",
+   "date": "2026-12-14",
+   "pokemon": "Jigglypuff",
+   "title": "Jigglypuff's Japanese name means pudding",
+   "fact": "In Japan, Jigglypuff is called Purin, the Japanese word for custard pudding. It may also play on 'puripuri', a word for being in a huff, which fits a Pokémon that scribbles on anyone who falls asleep during its song.",
+   "source": "https://planetwordmuseum.org/the-wonderful-world-of-wordplay-in-pokemon/",
+   "photo": "jigglypuff-v3.svg"
+  },
+  {
+   "id": "illustrator",
+   "date": "2026-12-16",
+   "pokemon": "Pikachu Illustrator",
+   "title": "The rarest Pokémon card was a prize for drawing",
+   "fact": "The Pikachu Illustrator card was never sold in shops. Only 39 were handed out in 1998 to winners of illustration contests in Japan's CoroCoro magazine. The only PSA 10 copy sold for $5,275,000 in 2021, then for $16,492,000 at auction in February 2026, a world record for any trading card.",
+   "source": "https://www.guinnessworldrecords.com/world-records/782465-most-expensive-trading-card-sold-at-auction-overall",
+   "photo": "illustrator-v3.svg"
   }
  ]
 }
