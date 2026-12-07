@@ -72,3 +72,4 @@ torchic-team-rocket-returns-gold-star-108 | CGC 8 | 6 | see ingest | 2026-12-07
 gengar-fossil-unlimited-holo-5 | PSA 10 | 24 | see ingest | 2026-12-07
 gengar-fossil-unlimited-holo-5 | PSA 9 | 361 | see ingest | 2026-12-07
 gengar-fossil-unlimited-holo-5 | PSA 8.5 | 8 | see ingest | 2026-12-07
+RESTART MARKER 2026-12-07 15:21 SGT: from here only ALT-DONE lines count (first-sets queue)

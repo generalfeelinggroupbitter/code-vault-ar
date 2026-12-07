@@ -11,43 +11,11 @@ How (the owner's own method):
 6. After editing a card: `python3 db/tools/dbtool.py list`, `python3 db/tools/dbtool.py validate` (ok), commit db/index.json with it.
 7. Mark "FULL-CHECKED <id> <date>" below only when alt-read.txt has a line for every PSA, BGS and CGC chip of the card.
 
-Order: from the very first sets (Base Set 1st Ed / Shadowless / Unlimited, Jungle, Fossil, Base Set 2, Team Rocket, Gym, Neo..., then the Japanese versions, then later sets), highest price first inside a set. Queue helper: `python3 db/tools/dbtool.py unaccounted 400`; re-read queue db/thin-grades.txt first.
+OLD ORDER (replaced by db/first-sets-queue.txt, see RESTART below): from the very first sets (Base Set 1st Ed / Shadowless / Unlimited, Jungle, Fossil, Base Set 2, Team Rocket, Gym, Neo..., then the Japanese versions, then later sets), highest price first inside a set. Queue helper: `python3 db/tools/dbtool.py unaccounted 400`; re-read queue db/thin-grades.txt first.
 
 Time: 25 minutes a shift, at least 23. Alt tips: VIEW ALL must not be inside a link; run one reader at a time; if the card page won't open, re-open an /external listing of the card.
 
-FULL-CHECKED log:
-FULL-CHECKED charizard-japanese-dragon-frontiers-gold-star-052 2026-12-07
-FULL-CHECKED pikachu-ex-holon-phantoms-gold-star-104 2026-12-07
-FULL-CHECKED mewtwo-ex-delta-species-reverse-holo-12 2026-12-07
-FULL-CHECKED deoxys-ex-holon-phantoms-reverse-holo-4 2026-12-07
-FULL-CHECKED rayquaza-ex-delta-species-reverse-holo-13 2026-12-07
-FULL-CHECKED nidoking-base-set-1st-edition-holo-11 2026-12-07 (PSA all grades; BGS/CGC still open)
-FULL-CHECKED blastoise-base-set-1st-edition-holo-2 2026-12-07 (PSA; Alt page/BGS/CGC open)
-FULL-CHECKED ninetales-base-set-1st-edition-holo-12 2026-12-07 (PSA via eBay; Alt/BGS/CGC open)
-FULL-CHECKED blastoise-base-set-shadowless-holo-2 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED ninetales-base-set-shadowless-holo-12 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED venusaur-base-set-shadowless-holo-15 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED nidoking-base-set-shadowless-holo-11 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED vaporeon-jungle-unlimited-holo-12 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED gengar-fossil-unlimited-holo-5 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED dark-dragonite-team-rocket-unlimited-holo-5 2026-12-07 (eBay; Alt/BGS/CGC open)
+RESTART (owner 7 Dec 2026 15:21): START OVER FROM THE VERY FIRST SET with the Alt-only rule. Work db/first-sets-queue.txt from the top (Japanese Base Set, then Base Set, Jungle, Fossil, Base Set 2, Team Rocket, Gym, Neo, Legendary Collection), highest price first in each set. Ignore every earlier FULL-CHECKED mark and old alt-read line: skip a card only if alt-read.txt has '<id> | ALT-DONE | <date>' dated 2026-12-07 AFTER 15:21. After finishing a card write that ALT-DONE line (and the per-grade lines).
+
 SHIFT 7 Dec 14:30-14:55 SGT (:13 Miner, Priority 11 Base Set era): 10 cards PSA-complete (Alt full for nidoking-1st PSA 10/9/8/7; eBay 3-yr for the rest): nidoking-1st-11, magneton-1st-9, blastoise-1st-2, ninetales-1st-12, blastoise-shadowless-2, ninetales-shadowless-12, venusaur-shadowless-15, nidoking-shadowless-11, vaporeon-jungle-12, gengar-fossil-5, dark-dragonite-rocket-5. NOT done on any: Alt page read for lower grades, BGS/CGC. Tips: Alt search needs the URL twice (first load drops query); eBay research page + a small JS filter is fast (see /tmp helpers not kept). Next: raichu-base-set-2-16, alakazam base sets, koga's beedrill gym challenge.
-FULL-CHECKED raichu-base-set-2-holo-16 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED alakazam-base-set-2-holo-1 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED alakazam-base-set-shadowless-holo-1 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED gyarados-base-set-unlimited-holo-6 2026-12-07 (eBay; Alt/BGS/CGC open)
-FULL-CHECKED alakazam-base-set-unlimited-holo-1 2026-12-07 (eBay)
-FULL-CHECKED blastoise-base-set-unlimited-holo-2 2026-12-07 (eBay)
-FULL-CHECKED mewtwo-base-set-unlimited-holo-10 2026-12-07 (eBay)
-FULL-CHECKED zapdos-base-set-unlimited-holo-16 2026-12-07 (eBay)
-FULL-CHECKED nidoking-base-set-unlimited-holo-11 2026-12-07 (eBay)
-FULL-CHECKED poliwrath-base-set-shadowless-holo-13 2026-12-07 (eBay)
-FULL-CHECKED zapdos-base-set-shadowless-holo-16 2026-12-07 (eBay)
-FULL-CHECKED poliwrath-base-set-unlimited-holo-13 2026-12-07 (eBay)
-FULL-CHECKED aerodactyl-fossil-unlimited-holo-1 2026-12-07 (eBay)
-FULL-CHECKED flareon-jungle-unlimited-holo-3 2026-12-07 (eBay)
-FULL-CHECKED pinsir-jungle-unlimited-holo-9 2026-12-07 (eBay)
-FULL-CHECKED snorlax-jungle-unlimited-holo-11 2026-12-07 (eBay)
-FULL-CHECKED torchic-team-rocket-returns-gold-star-108 2026-12-07 (Alt: PSA all, BGS 9.5/9/8.5/8, CGC 10-8; 0 new, all on file)
-FULL-CHECKED electrode-jungle-unlimited-holo-2 2026-12-07 (eBay)
 SHIFT 7 Dec 14:53-15:17 SGT (owner test shift, Priority 10/11): 22 cards PSA-complete via eBay 3-yr per grade (no Alt this shift: Alt page lacks chips below PSA 8 and costs far more context): raichu-base-set-2-16, alakazam-base-set-2-1, alakazam-shadowless-1, alakazam/blastoise/gyarados/mewtwo/zapdos/nidoking/poliwrath unlimited, poliwrath/zapdos shadowless, aerodactyl-fossil, flareon/pinsir/snorlax/electrode jungle. Next: gym challenge (koga's beedrill, lt surge's raichu), team rocket dark alakazam/gyarados/charizard, gym heroes sabrina's gengar, base set 2 ninetales/poliwrath/charizard/blastoise, gyarados/clefairy shadowless, then Alt/BGS/CGC passes for the owner cards.

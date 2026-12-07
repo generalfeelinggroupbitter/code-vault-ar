@@ -1,0 +1,607 @@
+FIRST-SETS QUEUE (owner 7 Dec 15:21): work from the TOP, in this order. One line per card: <card id> | <set>. A card is DONE only when db/alt-read.txt has a line '<card id> | ALT-DONE | <date>' written AFTER the restart marker, after you read every PSA, BGS and CGC chip on Alt. Earlier FULL-CHECKED marks and earlier alt-read lines do NOT count: the whole queue is redone with the Alt method.
+charizard-japanese-base-set-no-rarity-6-holo | Japanese Base Set
+mewtwo-japanese-base-set-no-rarity-150-holo | Japanese Base Set
+blastoise-japanese-base-set-no-rarity-9-holo | Japanese Base Set
+pikachu-japanese-base-set-no-rarity-25 | Japanese Base Set
+nidoking-japanese-base-set-no-rarity-34-holo | Japanese Base Set
+clefairy-japanese-base-set-no-rarity-35-holo | Japanese Base Set
+squirtle-japanese-base-set-no-rarity-7 | Japanese Base Set
+charizard-japanese-base-set-6-holo | Japanese Base Set
+venusaur-japanese-base-set-no-rarity-3-holo | Japanese Base Set
+wartortle-japanese-base-set-no-rarity-8 | Japanese Base Set
+charmander-japanese-base-set-no-rarity-4 | Japanese Base Set
+alakazam-japanese-base-set-no-rarity-65-holo | Japanese Base Set
+bulbasaur-japanese-base-set-no-rarity-1 | Japanese Base Set
+magmar-japanese-base-set-no-rarity-126 | Japanese Base Set
+charmeleon-japanese-base-set-no-rarity-5 | Japanese Base Set
+ninetales-japanese-base-set-no-rarity-38-holo | Japanese Base Set
+gyarados-japanese-base-set-no-rarity-130-holo | Japanese Base Set
+dratini-japanese-base-set-no-rarity-147 | Japanese Base Set
+machamp-japanese-base-set-no-rarity-68-holo | Japanese Base Set
+growlithe-japanese-base-set-no-rarity-58 | Japanese Base Set
+revive-japanese-base-set-no-rarity | Japanese Base Set
+poliwrath-japanese-base-set-no-rarity-62-holo | Japanese Base Set
+hitmonchan-japanese-base-set-no-rarity-107-holo | Japanese Base Set
+chansey-japanese-base-set-no-rarity-113-holo | Japanese Base Set
+raichu-japanese-base-set-no-rarity-26-holo | Japanese Base Set
+dugtrio-japanese-base-set-no-rarity-51 | Japanese Base Set
+blastoise-japanese-base-set-9-holo | Japanese Base Set
+venusaur-japanese-base-set-3-holo | Japanese Base Set
+nidorino-japanese-base-set-no-rarity-33 | Japanese Base Set
+gastly-japanese-base-set-no-rarity-92 | Japanese Base Set
+magneton-japanese-base-set-no-rarity-82-holo | Japanese Base Set
+zapdos-japanese-base-set-no-rarity-145-holo | Japanese Base Set
+jynx-japanese-base-set-no-rarity-124 | Japanese Base Set
+abra-japanese-base-set-no-rarity-63 | Japanese Base Set
+pokedex-japanese-base-set-no-rarity | Japanese Base Set
+vulpix-japanese-base-set-no-rarity-37 | Japanese Base Set
+sandshrew-japanese-base-set-no-rarity-27 | Japanese Base Set
+onix-japanese-base-set-no-rarity-95 | Japanese Base Set
+mewtwo-japanese-base-set-150-holo | Japanese Base Set
+poliwag-japanese-base-set-no-rarity-60 | Japanese Base Set
+gustofwind-japanese-base-set-no-rarity | Japanese Base Set
+staryu-japanese-base-set-no-rarity-120 | Japanese Base Set
+drowzee-japanese-base-set-no-rarity-96 | Japanese Base Set
+nidoran-japanese-base-set-no-rarity-32 | Japanese Base Set
+ponyta-japanese-base-set-no-rarity-77 | Japanese Base Set
+weedle-japanese-base-set-no-rarity-13 | Japanese Base Set
+koffing-japanese-base-set-no-rarity-109 | Japanese Base Set
+rattata-japanese-base-set-no-rarity-19 | Japanese Base Set
+dewgong-japanese-base-set-no-rarity-87 | Japanese Base Set
+voltorb-japanese-base-set-no-rarity-100 | Japanese Base Set
+gyarados-japanese-base-set-130-holo | Japanese Base Set
+machop-japanese-base-set-no-rarity-66 | Japanese Base Set
+bill-japanese-base-set-no-rarity | Japanese Base Set
+magikarp-japanese-base-set-no-rarity-129 | Japanese Base Set
+itemfinder-japanese-base-set-no-rarity | Japanese Base Set
+diglett-japanese-base-set-no-rarity-50 | Japanese Base Set
+beedrill-japanese-base-set-no-rarity-15 | Japanese Base Set
+pokemontrader-japanese-base-set-no-rarity | Japanese Base Set
+raichu-japanese-base-set-26-holo | Japanese Base Set
+zapdos-japanese-base-set-145-holo | Japanese Base Set
+hitmonchan-japanese-base-set-107-holo | Japanese Base Set
+haunter-japanese-base-set-no-rarity-93 | Japanese Base Set
+poliwhirl-japanese-base-set-no-rarity-61 | Japanese Base Set
+ninetales-japanese-base-set-38-holo | Japanese Base Set
+porygon-japanese-base-set-no-rarity-137 | Japanese Base Set
+poliwrath-japanese-base-set-62-holo | Japanese Base Set
+kakuna-japanese-base-set-no-rarity-14 | Japanese Base Set
+starmie-japanese-base-set-no-rarity-121 | Japanese Base Set
+arcanine-japanese-base-set-no-rarity-59 | Japanese Base Set
+farfetchd-japanese-base-set-no-rarity-83 | Japanese Base Set
+magneton-japanese-base-set-82-holo | Japanese Base Set
+ivysaur-japanese-base-set-no-rarity-2 | Japanese Base Set
+dragonair-japanese-base-set-no-rarity-148 | Japanese Base Set
+pidgeotto-japanese-base-set-no-rarity-17 | Japanese Base Set
+clefairydoll-japanese-base-set-no-rarity | Japanese Base Set
+pokemonbreeder-japanese-base-set-no-rarity | Japanese Base Set
+doublecolorlessenergy-japanese-base-set-no-rarity | Japanese Base Set
+metapod-japanese-base-set-no-rarity-11 | Japanese Base Set
+computersearch-japanese-base-set-no-rarity | Japanese Base Set
+pokemonflute-japanese-base-set-no-rarity | Japanese Base Set
+impostorprofessoroak-japanese-base-set-no-rarity | Japanese Base Set
+professoroak-japanese-base-set-no-rarity | Japanese Base Set
+caterpie-japanese-base-set-no-rarity-10 | Japanese Base Set
+alakazam-japanese-base-set-65-holo | Japanese Base Set
+defender-japanese-base-set-no-rarity | Japanese Base Set
+lass-japanese-base-set-no-rarity | Japanese Base Set
+raticate-japanese-base-set-no-rarity-20 | Japanese Base Set
+superpotion-japanese-base-set-no-rarity | Japanese Base Set
+pidgey-japanese-base-set-no-rarity-16 | Japanese Base Set
+machamp-japanese-base-set-68-holo | Japanese Base Set
+kadabra-japanese-base-set-no-rarity-64 | Japanese Base Set
+maintenance-japanese-base-set-no-rarity | Japanese Base Set
+fullheal-japanese-base-set-no-rarity | Japanese Base Set
+switch-japanese-base-set-no-rarity | Japanese Base Set
+pluspower-japanese-base-set-no-rarity | Japanese Base Set
+scoopup-japanese-base-set-no-rarity | Japanese Base Set
+machoke-japanese-base-set-no-rarity-67 | Japanese Base Set
+tangela-japanese-base-set-no-rarity-114 | Japanese Base Set
+seel-japanese-base-set-no-rarity-86 | Japanese Base Set
+magnemite-japanese-base-set-no-rarity-81 | Japanese Base Set
+electrode-japanese-base-set-no-rarity-101 | Japanese Base Set
+pokemoncenter-japanese-base-set-no-rarity | Japanese Base Set
+chansey-japanese-base-set-113-holo | Japanese Base Set
+lightningenergy-japanese-base-set-no-rarity | Japanese Base Set
+devolutionspray-japanese-base-set-no-rarity | Japanese Base Set
+doduo-japanese-base-set-no-rarity-84 | Japanese Base Set
+potion-japanese-base-set-no-rarity | Japanese Base Set
+clefairy-japanese-base-set-35-holo | Japanese Base Set
+electabuzz-japanese-base-set-no-rarity-125 | Japanese Base Set
+nidoking-japanese-base-set-34-holo | Japanese Base Set
+fireenergy-japanese-base-set-no-rarity | Japanese Base Set
+charizard-base-set-1st-edition-holo-4 | Base Set
+charizard-disco-holo-test-print-4 | Base Set
+mewtwo-base-set-1st-edition-holo-10 | Base Set
+venusaur-base-set-1st-edition-holo-15 | Base Set
+clefairy-base-set-1st-edition-holo-5 | Base Set
+charizard-base-set-shadowless-holo-4 | Base Set
+gyarados-base-set-1st-edition-holo-6 | Base Set
+alakazam-base-set-1st-edition-holo-1 | Base Set
+chansey-base-set-1st-edition-holo-3 | Base Set
+nidoking-base-set-1st-edition-holo-11 | Base Set
+zapdos-base-set-1st-edition-holo-16 | Base Set
+hitmonchan-base-set-1st-edition-holo-7 | Base Set
+poliwrath-base-set-1st-edition-holo-13 | Base Set
+raichu-base-set-1st-edition-holo-14 | Base Set
+blastoise-disco-holo-test-print-2 | Base Set
+venusaur-disco-holo-test-print-15 | Base Set
+blastoise-base-set-shadowless-holo-2 | Base Set
+magneton-base-set-1st-edition-holo-9 | Base Set
+ninetales-base-set-shadowless-holo-12 | Base Set
+blastoise-base-set-1st-edition-holo-2 | Base Set
+charizard-base-set-unlimited-holo-4 | Base Set
+ninetales-base-set-1st-edition-holo-12 | Base Set
+venusaur-base-set-shadowless-holo-15 | Base Set
+nidoking-base-set-shadowless-holo-11 | Base Set
+mewtwo-base-set-shadowless-holo-10 | Base Set
+blastoise-base-set-unlimited-holo-2 | Base Set
+poliwrath-base-set-shadowless-holo-13 | Base Set
+zapdos-base-set-shadowless-holo-16 | Base Set
+chansey-base-set-unlimited-holo-3 | Base Set
+venusaur-8-bit-holo-test-print-15 | Base Set
+alakazam-base-set-shadowless-holo-1 | Base Set
+alakazam-base-set-unlimited-holo-1 | Base Set
+gyarados-base-set-unlimited-holo-6 | Base Set
+mewtwo-base-set-unlimited-holo-10 | Base Set
+zapdos-base-set-unlimited-holo-16 | Base Set
+nidoking-base-set-unlimited-holo-11 | Base Set
+poliwrath-base-set-unlimited-holo-13 | Base Set
+gyarados-base-set-shadowless-holo-6 | Base Set
+clefairy-base-set-shadowless-holo-5 | Base Set
+venusaur-base-set-unlimited-holo-15 | Base Set
+hitmonchan-base-set-shadowless-holo-7 | Base Set
+raichu-base-set-unlimited-holo-14 | Base Set
+magneton-base-set-unlimited-holo-9 | Base Set
+clefairy-base-set-unlimited-holo-5 | Base Set
+raichu-base-set-shadowless-holo-14 | Base Set
+hitmonchan-base-set-unlimited-holo-7 | Base Set
+ninetales-base-set-unlimited-holo-12 | Base Set
+magneton-base-set-shadowless-holo-9 | Base Set
+chansey-base-set-shadowless-holo-3 | Base Set
+snorlax-jungle-1st-edition-holo-11 | Jungle
+vaporeon-jungle-1st-edition-holo-12 | Jungle
+jolteon-jungle-1st-edition-holo-4 | Jungle
+flareon-jungle-1st-edition-holo-3 | Jungle
+kangaskhan-jungle-1st-edition-holo-5 | Jungle
+wigglytuff-jungle-1st-edition-holo-16 | Jungle
+vaporeon-jungle-unlimited-holo-12 | Jungle
+flareon-japanese-jungle-136-holo | Jungle
+scyther-jungle-1st-edition-holo-10 | Jungle
+pidgeot-jungle-1st-edition-holo-8 | Jungle
+nidoqueen-jungle-1st-edition-holo-7 | Jungle
+snorlax-japanese-jungle-143-holo | Jungle
+electrode-jungle-1st-edition-holo-2 | Jungle
+venomoth-jungle-1st-edition-holo-13 | Jungle
+victreebel-jungle-1st-edition-holo-14 | Jungle
+pinsir-jungle-1st-edition-holo-9 | Jungle
+vaporeon-japanese-jungle-134-holo | Jungle
+snorlax-jungle-unlimited-holo-11 | Jungle
+jolteon-japanese-jungle-135-holo | Jungle
+pikachu-japanese-jungle-25 | Jungle
+flareon-jungle-unlimited-holo-3 | Jungle
+electrode-jungle-unlimited-holo-2 | Jungle
+kangaskhan-japanese-jungle-115-holo | Jungle
+dodrio-japanese-jungle-85 | Jungle
+parasect-japanese-jungle-47 | Jungle
+meowth-japanese-jungle-52 | Jungle
+wigglytuff-japanese-jungle-40-holo | Jungle
+exeggutor-japanese-jungle-103 | Jungle
+pidgeot-japanese-jungle-18-holo | Jungle
+clefable-japanese-jungle-36-holo | Jungle
+pinsir-jungle-unlimited-holo-9 | Jungle
+nidorina-japanese-jungle-30 | Jungle
+poke-ball-japanese-jungle | Jungle
+rhydon-japanese-jungle-112 | Jungle
+butterfree-japanese-jungle-12 | Jungle
+weepinbell-japanese-jungle-70 | Jungle
+lickitung-japanese-jungle-108 | Jungle
+eevee-japanese-jungle-133 | Jungle
+persian-japanese-jungle-53 | Jungle
+victreebel-japanese-jungle-71-holo | Jungle
+cubone-japanese-jungle-104 | Jungle
+marowak-japanese-jungle-105 | Jungle
+nidoqueen-japanese-jungle-31-holo | Jungle
+gloom-japanese-jungle-44 | Jungle
+tauros-japanese-jungle-128 | Jungle
+rapidash-japanese-jungle-78 | Jungle
+venomoth-japanese-jungle-49-holo | Jungle
+scyther-japanese-jungle-123-holo | Jungle
+mr-mime-japanese-jungle-122-holo | Jungle
+pinsir-japanese-jungle-127-holo | Jungle
+vileplume-japanese-jungle-45-holo | Jungle
+fearow-japanese-jungle-22 | Jungle
+electrode-japanese-jungle-101-holo | Jungle
+clefable-jungle-1st-edition-holo-1 | Jungle
+jolteon-jungle-unlimited-holo-4 | Jungle
+mr-mime-jungle-1st-edition-holo-6 | Jungle
+vileplume-jungle-1st-edition-holo-15 | Jungle
+primeape-japanese-jungle-57 | Jungle
+goldeen-japanese-jungle-118 | Jungle
+jigglypuff-japanese-jungle-39 | Jungle
+scyther-jungle-unlimited-holo-10 | Jungle
+seaking-japanese-jungle-119 | Jungle
+victreebel-jungle-unlimited-holo-14 | Jungle
+nidoqueen-jungle-unlimited-holo-7 | Jungle
+mr-mime-jungle-unlimited-holo-6 | Jungle
+wigglytuff-jungle-unlimited-holo-16 | Jungle
+vileplume-jungle-unlimited-holo-15 | Jungle
+mankey-japanese-jungle-56 | Jungle
+kangaskhan-jungle-unlimited-holo-5 | Jungle
+clefable-jungle-unlimited-holo-1 | Jungle
+gengar-fossil-1st-edition-holo-5 | Fossil
+gengar-fossil-unlimited-holo-5 | Fossil
+dragonite-fossil-1st-edition-holo-4 | Fossil
+articuno-fossil-1st-edition-holo-2 | Fossil
+gengar-japanese-fossil-94-holo | Fossil
+mew-japanese-fossil-151-holo | Fossil
+dragonite-japanese-fossil-149-holo | Fossil
+moltres-fossil-1st-edition-holo-12 | Fossil
+zapdos-fossil-1st-edition-holo-15 | Fossil
+kabutops-fossil-1st-edition-holo-9 | Fossil
+hitmonlee-fossil-1st-edition-holo-7 | Fossil
+articuno-fossil-unlimited-holo-2 | Fossil
+aerodactyl-fossil-1st-edition-holo-1 | Fossil
+ditto-fossil-1st-edition-holo-3 | Fossil
+ditto-japanese-fossil-132-holo | Fossil
+haunter-japanese-fossil-93-holo | Fossil
+haunter-fossil-1st-edition-holo-6 | Fossil
+lapras-japanese-fossil-131-holo | Fossil
+raichu-japanese-fossil-26-holo | Fossil
+articuno-japanese-fossil-144-holo | Fossil
+hypno-fossil-1st-edition-holo-8 | Fossil
+moltres-japanese-fossil-146-holo | Fossil
+muk-fossil-1st-edition-holo-13 | Fossil
+hypno-japanese-fossil-97-holo | Fossil
+zapdos-japanese-fossil-145-holo | Fossil
+magneton-fossil-1st-edition-holo-11 | Fossil
+aerodactyl-fossil-unlimited-holo-1 | Fossil
+aerodactyl-japanese-fossil-142-holo | Fossil
+fossil-excavation-japanese-vending-series-1 | Fossil
+lapras-fossil-1st-edition-holo-10 | Fossil
+dragonite-fossil-unlimited-holo-4 | Fossil
+kabutops-japanese-fossil-141-holo | Fossil
+raichu-fossil-1st-edition-holo-14 | Fossil
+muk-japanese-fossil-89-holo | Fossil
+mysterious-fossil-legendary-collection-reverse-holo-109 | Fossil
+claw-fossil-ex-power-keepers-reverse-holo-84 | Fossil
+magneton-japanese-fossil-82-holo | Fossil
+slowpoke-japanese-fossil-79 | Fossil
+psyduck-japanese-fossil-54 | Fossil
+gastly-japanese-fossil-92 | Fossil
+mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | Fossil
+graveler-japanese-fossil-75 | Fossil
+moltres-fossil-unlimited-holo-12 | Fossil
+lapras-fossil-unlimited-holo-10 | Fossil
+hypno-fossil-unlimited-holo-8 | Fossil
+raichu-fossil-unlimited-holo-14 | Fossil
+hitmonlee-japanese-fossil-106-holo | Fossil
+tentacool-japanese-fossil-72 | Fossil
+magneton-fossil-unlimited-holo-11 | Fossil
+haunter-fossil-unlimited-holo-6 | Fossil
+kabutops-fossil-unlimited-holo-9 | Fossil
+muk-fossil-unlimited-holo-13 | Fossil
+kabuto-japanese-fossil-140 | Fossil
+magmar-japanese-fossil-126 | Fossil
+omanyte-japanese-fossil-138 | Fossil
+hitmonlee-fossil-unlimited-holo-7 | Fossil
+golem-japanese-fossil-76 | Fossil
+raichu-base-set-2-holo-16 | Base Set 2
+alakazam-base-set-2-holo-1 | Base Set 2
+poliwrath-base-set-2-holo-15 | Base Set 2
+ninetales-base-set-2-holo-13 | Base Set 2
+charizard-base-set-2-holo-4 | Base Set 2
+blastoise-base-set-2-holo-2 | Base Set 2
+venusaur-base-set-2-holo-18 | Base Set 2
+pidgeot-base-set-2-holo-14 | Base Set 2
+gyarados-base-set-2-holo-7 | Base Set 2
+clefairy-base-set-2-holo-6 | Base Set 2
+nidoqueen-base-set-2-holo-12 | Base Set 2
+zapdos-base-set-2-holo-20 | Base Set 2
+mewtwo-base-set-2-holo-10 | Base Set 2
+nidoking-base-set-2-holo-11 | Base Set 2
+scyther-base-set-2-holo-17 | Base Set 2
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | Team Rocket
+dark-charizard-team-rocket-test-print-4-16-spectratech | Team Rocket
+dark-charizard-team-rocket-1st-edition-holo-4 | Team Rocket
+dark-blastoise-team-rocket-1st-edition-holo-3 | Team Rocket
+dark-dragonite-team-rocket-unlimited-holo-5 | Team Rocket
+dark-dugtrio-team-rocket-1st-edition-holo-6 | Team Rocket
+dark-gyarados-team-rocket-1st-edition-holo-8 | Team Rocket
+dark-alakazam-team-rocket-1st-edition-holo-1 | Team Rocket
+team-rockets-mewtwo-ex-destined-rivals-special-illustration-rare-231 | Team Rocket
+dark-alakazam-team-rocket-unlimited-holo-1 | Team Rocket
+dark-golbat-team-rocket-1st-edition-holo-7 | Team Rocket
+dark-gyarados-team-rocket-unlimited-holo-8 | Team Rocket
+dark-dragonite-team-rocket-1st-edition-holo-5 | Team Rocket
+dark-arbok-team-rocket-1st-edition-holo-2 | Team Rocket
+here-comes-team-rocket-team-rocket-1st-edition-holo-15 | Team Rocket
+rocket-s-sneak-attack-team-rocket-1st-edition-holo-16 | Team Rocket
+team-rockets-moltres-ex-destined-rivals-special-illustration-rare-229 | Team Rocket
+dark-charizard-team-rocket-unlimited-holo-4 | Team Rocket
+wobbuffet-ar-japanese-glory-of-team-rocket-103 | Team Rocket
+dark-raichu-team-rocket-1st-edition-holo-83 | Team Rocket
+team-rockets-nidoking-ex-destined-rivals-special-illustration-rare-233 | Team Rocket
+dark-blastoise-team-rocket-unlimited-holo-3 | Team Rocket
+dark-magneton-team-rocket-1st-edition-holo-11 | Team Rocket
+mewtwo-ex-sar-japanese-glory-of-team-rocket-125 | Team Rocket
+team-rockets-crobat-ex-destined-rivals-special-illustration-rare-234 | Team Rocket
+dark-machamp-team-rocket-1st-edition-holo-10 | Team Rocket
+dark-slowbro-team-rocket-1st-edition-holo-12 | Team Rocket
+dark-weezing-team-rocket-1st-edition-holo-14 | Team Rocket
+dark-hypno-team-rocket-1st-edition-holo-9 | Team Rocket
+dark-vileplume-team-rocket-1st-edition-holo-13 | Team Rocket
+mewtwo-ex-sr-japanese-glory-of-team-rocket-114 | Team Rocket
+team-rockets-giovanni-destined-rivals-special-illustration-rare-238 | Team Rocket
+moltres-ex-sar-japanese-glory-of-team-rocket-124 | Team Rocket
+dark-raichu-team-rocket-unlimited-holo-83 | Team Rocket
+dark-arbok-team-rocket-unlimited-holo-2 | Team Rocket
+dark-dugtrio-team-rocket-unlimited-holo-6 | Team Rocket
+dark-weezing-team-rocket-unlimited-holo-14 | Team Rocket
+team-rockets-mewtwo-ex-sv-black-star-promo-205-holo | Team Rocket
+mewtwo-ex-ur-japanese-glory-of-team-rocket-130 | Team Rocket
+dark-golbat-team-rocket-unlimited-holo-7 | Team Rocket
+here-comes-team-rocket-japanese-rocket-holo | Team Rocket
+nidoking-ex-sar-japanese-glory-of-team-rocket-126 | Team Rocket
+meowth-ar-japanese-glory-of-team-rocket-109 | Team Rocket
+weezing-ar-japanese-glory-of-team-rocket-105 | Team Rocket
+sabrina-s-gengar-gym-heroes-1st-edition-holo-14 | Gym Heroes
+erika-s-dragonair-gym-heroes-1st-edition-holo-4 | Gym Heroes
+erika-s-clefable-gym-heroes-1st-edition-holo-3 | Gym Heroes
+rocket-s-moltres-gym-heroes-1st-edition-holo-12 | Gym Heroes
+brock-s-rhydon-gym-heroes-1st-edition-holo-2 | Gym Heroes
+rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11 | Gym Heroes
+erika-s-vileplume-gym-heroes-1st-edition-holo-5 | Gym Heroes
+lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | Gym Heroes
+misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | Gym Heroes
+erika-gym-heroes-1st-edition-holo-16 | Gym Heroes
+blaine-s-moltres-gym-heroes-1st-edition-holo-1 | Gym Heroes
+sabrina-s-gengar-gym-heroes-unlimited-holo-14 | Gym Heroes
+rocket-s-scyther-gym-heroes-1st-edition-holo-13 | Gym Heroes
+lt-surge-s-fearow-gym-heroes-1st-edition-holo-7 | Gym Heroes
+erika-s-dragonair-gym-heroes-unlimited-holo-4 | Gym Heroes
+misty-gym-heroes-1st-edition-holo-18 | Gym Heroes
+brock-gym-heroes-1st-edition-holo-15 | Gym Heroes
+misty-s-seadra-gym-heroes-1st-edition-holo-9 | Gym Heroes
+lt-surge-s-magneton-gym-heroes-unlimited-holo-8 | Gym Heroes
+lt-surge-s-magneton-gym-heroes-1st-edition-holo-8 | Gym Heroes
+rocket-s-scyther-gym-heroes-unlimited-holo-13 | Gym Heroes
+brock-s-rhydon-gym-heroes-unlimited-holo-2 | Gym Heroes
+lt-surge-gym-heroes-1st-edition-holo-17 | Gym Heroes
+the-rocket-s-trap-gym-heroes-1st-edition-holo-19 | Gym Heroes
+rocket-s-hitmonchan-gym-heroes-unlimited-holo-11 | Gym Heroes
+misty-s-seadra-gym-heroes-unlimited-holo-9 | Gym Heroes
+blaine-s-moltres-gym-heroes-unlimited-holo-1 | Gym Heroes
+lt-surge-s-electabuzz-gym-heroes-unlimited-holo-6 | Gym Heroes
+brock-gym-heroes-unlimited-holo-15 | Gym Heroes
+misty-gym-heroes-unlimited-holo-18 | Gym Heroes
+the-rocket-s-trap-gym-heroes-unlimited-holo-19 | Gym Heroes
+erika-s-vileplume-gym-heroes-unlimited-holo-5 | Gym Heroes
+rocket-s-mewtwo-gym-challenge-1st-edition-holo-14 | Gym Challenge
+erika-s-venusaur-gym-challenge-1st-edition-holo-4 | Gym Challenge
+blaine-s-arcanine-gym-challenge-1st-edition-holo-1 | Gym Challenge
+giovanni-s-gyarados-gym-challenge-1st-edition-holo-5 | Gym Challenge
+rocket-s-zapdos-gym-challenge-1st-edition-holo-15 | Gym Challenge
+koga-s-beedrill-gym-challenge-unlimited-holo-9 | Gym Challenge
+misty-s-gyarados-gym-challenge-1st-edition-holo-13 | Gym Challenge
+blaine-s-charizard-gym-challenge-1st-edition-holo-2 | Gym Challenge
+giovanni-s-nidoking-gym-challenge-1st-edition-holo-7 | Gym Challenge
+brock-s-ninetales-gym-challenge-1st-edition-holo-3 | Gym Challenge
+lt-surge-s-raichu-gym-challenge-unlimited-holo-11 | Gym Challenge
+sabrina-s-alakazam-gym-challenge-1st-edition-holo-16 | Gym Challenge
+blaine-s-charizard-gym-challenge-unlimited-holo-2 | Gym Challenge
+giovanni-s-persian-gym-challenge-1st-edition-holo-8 | Gym Challenge
+misty-s-golduck-gym-challenge-1st-edition-holo-12 | Gym Challenge
+rocket-s-mewtwo-gym-challenge-unlimited-holo-14 | Gym Challenge
+koga-s-ditto-gym-challenge-1st-edition-holo-10 | Gym Challenge
+lt-surge-s-raichu-gym-challenge-1st-edition-holo-11 | Gym Challenge
+giovanni-s-machamp-gym-challenge-1st-edition-holo-6 | Gym Challenge
+koga-s-beedrill-gym-challenge-1st-edition-holo-9 | Gym Challenge
+sabrina-gym-challenge-1st-edition-holo-20 | Gym Challenge
+giovanni-gym-challenge-1st-edition-holo-18 | Gym Challenge
+blaine-s-arcanine-gym-challenge-unlimited-holo-1 | Gym Challenge
+blaine-gym-challenge-1st-edition-holo-17 | Gym Challenge
+erika-s-venusaur-gym-challenge-unlimited-holo-4 | Gym Challenge
+koga-gym-challenge-1st-edition-holo-19 | Gym Challenge
+giovanni-s-gyarados-gym-challenge-unlimited-holo-5 | Gym Challenge
+misty-s-gyarados-gym-challenge-unlimited-holo-13 | Gym Challenge
+koga-s-ditto-gym-challenge-unlimited-holo-10 | Gym Challenge
+misty-s-golduck-gym-challenge-unlimited-holo-12 | Gym Challenge
+giovanni-s-persian-gym-challenge-unlimited-holo-8 | Gym Challenge
+blaine-gym-challenge-unlimited-holo-17 | Gym Challenge
+koga-gym-challenge-unlimited-holo-19 | Gym Challenge
+typhlosion-neo-genesis-1st-edition-black-dot-error-17 | Neo Genesis
+lugia-neo-genesis-1st-edition-holo-9 | Neo Genesis
+pichu-neo-genesis-1st-edition-holo-12 | Neo Genesis
+slowking-neo-genesis-1st-edition-holo-14 | Neo Genesis
+feraligatr-neo-genesis-1st-edition-holo-5 | Neo Genesis
+heracross-neo-genesis-1st-edition-holo-6 | Neo Genesis
+azumarill-neo-genesis-1st-edition-holo-2 | Neo Genesis
+lugia-japanese-neo-genesis-holo-249 | Neo Genesis
+typhlosion-neo-genesis-1st-edition-holo-17 | Neo Genesis
+meganium-neo-genesis-1st-edition-holo-11 | Neo Genesis
+lugia-neo-genesis-unlimited-holo-9 | Neo Genesis
+ampharos-neo-genesis-1st-edition-holo-1 | Neo Genesis
+jumpluff-neo-genesis-1st-edition-holo-7 | Neo Genesis
+feraligatr-neo-genesis-1st-edition-holo-4 | Neo Genesis
+typhlosion-neo-genesis-1st-edition-holo-18 | Neo Genesis
+kingdra-neo-genesis-1st-edition-holo-8 | Neo Genesis
+skarmory-neo-genesis-1st-edition-holo-13 | Neo Genesis
+togetic-neo-genesis-1st-edition-holo-16 | Neo Genesis
+typhlosion-neo-genesis-unlimited-holo-18 | Neo Genesis
+steelix-neo-genesis-1st-edition-holo-15 | Neo Genesis
+pichu-japanese-neo-genesis-holo-172 | Neo Genesis
+meganium-neo-genesis-unlimited-holo-11 | Neo Genesis
+typhlosion-japanese-neo-genesis-holo-157 | Neo Genesis
+bellossom-neo-genesis-1st-edition-holo-3 | Neo Genesis
+metal-energy-neo-genesis-1st-edition-holo-19 | Neo Genesis
+azumarill-neo-genesis-unlimited-holo-2 | Neo Genesis
+slowking-japanese-neo-genesis-holo-199 | Neo Genesis
+meganium-neo-genesis-1st-edition-holo-10 | Neo Genesis
+togetic-japanese-neo-genesis-holo-176 | Neo Genesis
+kingdra-japanese-neo-genesis-holo-230 | Neo Genesis
+pichu-neo-genesis-unlimited-holo-12 | Neo Genesis
+azumarill-japanese-neo-genesis-holo-184 | Neo Genesis
+heracross-japanese-neo-genesis-holo-214 | Neo Genesis
+feraligatr-japanese-neo-genesis-holo-160 | Neo Genesis
+ampharos-japanese-neo-genesis-holo-181 | Neo Genesis
+skarmory-japanese-neo-genesis-holo-227 | Neo Genesis
+feraligatr-neo-genesis-unlimited-holo-5 | Neo Genesis
+meganium-japanese-neo-genesis-holo-154 | Neo Genesis
+slowking-neo-genesis-unlimited-holo-14 | Neo Genesis
+feraligatr-neo-genesis-unlimited-holo-4 | Neo Genesis
+celebi-japanese-neo-genesis-holo-251 | Neo Genesis
+forretress-japanese-neo-genesis-holo-205 | Neo Genesis
+bellossom-japanese-neo-genesis-holo-182 | Neo Genesis
+raichu-japanese-neo-genesis-holo-26 | Neo Genesis
+kingdra-neo-genesis-unlimited-holo-8 | Neo Genesis
+steelix-japanese-neo-genesis-holo-208 | Neo Genesis
+umbreon-neo-discovery-1st-edition-holo-13 | Neo Discovery
+espeon-neo-discovery-1st-edition-holo-1 | Neo Discovery
+scizor-neo-discovery-1st-edition-holo-10 | Neo Discovery
+tyranitar-neo-discovery-1st-edition-holo-12 | Neo Discovery
+ursaring-neo-discovery-1st-edition-holo-15 | Neo Discovery
+espeon-neo-discovery-unlimited-holo-1 | Neo Discovery
+houndoom-neo-discovery-unlimited-holo-4 | Neo Discovery
+kabutops-neo-discovery-1st-edition-holo-6 | Neo Discovery
+hitmontop-neo-discovery-1st-edition-holo-3 | Neo Discovery
+kabutops-neo-discovery-unlimited-holo-6 | Neo Discovery
+poliwrath-neo-discovery-1st-edition-holo-9 | Neo Discovery
+tyranitar-neo-discovery-unlimited-holo-12 | Neo Discovery
+umbreon-neo-discovery-unlimited-holo-13 | Neo Discovery
+unown-a-neo-discovery-1st-edition-holo-14 | Neo Discovery
+forretress-neo-discovery-1st-edition-holo-2 | Neo Discovery
+magnemite-neo-discovery-1st-edition-holo-7 | Neo Discovery
+houndour-neo-discovery-1st-edition-holo-5 | Neo Discovery
+wobbuffet-neo-discovery-1st-edition-holo-16 | Neo Discovery
+forretress-neo-discovery-unlimited-holo-2 | Neo Discovery
+yanma-neo-discovery-1st-edition-holo-17 | Neo Discovery
+smeargle-neo-discovery-1st-edition-holo-11 | Neo Discovery
+scizor-neo-discovery-unlimited-holo-10 | Neo Discovery
+yanma-neo-discovery-unlimited-holo-17 | Neo Discovery
+politoed-neo-discovery-unlimited-holo-8 | Neo Discovery
+magnemite-neo-discovery-unlimited-holo-7 | Neo Discovery
+unown-a-neo-discovery-unlimited-holo-14 | Neo Discovery
+wobbuffet-neo-discovery-unlimited-holo-16 | Neo Discovery
+suicune-neo-revelation-1st-edition-holo-14 | Neo Revelation
+ho-oh-neo-revelation-1st-edition-holo-7 | Neo Revelation
+ampharos-neo-revelation-1st-edition-holo-1 | Neo Revelation
+celebi-neo-revelation-1st-edition-holo-3 | Neo Revelation
+shining-gyarados-neo-revelation-1st-edition-holo-65 | Neo Revelation
+entei-neo-revelation-1st-edition-holo-6 | Neo Revelation
+shining-magikarp-neo-revelation-1st-edition-holo-66 | Neo Revelation
+delibird-neo-revelation-1st-edition-holo-5 | Neo Revelation
+houndoom-neo-revelation-1st-edition-holo-8 | Neo Revelation
+misdreavus-neo-revelation-1st-edition-holo-11 | Neo Revelation
+raikou-neo-revelation-1st-edition-holo-13 | Neo Revelation
+blissey-neo-revelation-1st-edition-holo-2 | Neo Revelation
+crobat-neo-revelation-1st-edition-holo-4 | Neo Revelation
+shining-gyarados-neo-revelation-unlimited-holo-65 | Neo Revelation
+shining-magikarp-neo-revelation-unlimited-holo-66 | Neo Revelation
+ho-oh-neo-revelation-unlimited-holo-7 | Neo Revelation
+houndoom-neo-revelation-unlimited-holo-8 | Neo Revelation
+suicune-neo-revelation-unlimited-holo-14 | Neo Revelation
+celebi-neo-revelation-unlimited-holo-3 | Neo Revelation
+entei-neo-revelation-unlimited-holo-6 | Neo Revelation
+porygon2-neo-revelation-1st-edition-holo-12 | Neo Revelation
+raikou-neo-revelation-unlimited-holo-13 | Neo Revelation
+blissey-neo-revelation-unlimited-holo-2 | Neo Revelation
+jumpluff-neo-revelation-1st-edition-holo-9 | Neo Revelation
+misdreavus-neo-revelation-unlimited-holo-11 | Neo Revelation
+shining-charizard-neo-destiny-1st-edition-holo-107 | Neo Destiny
+shining-charizard-neo-destiny-unlimited-holo-107 | Neo Destiny
+dark-gengar-neo-destiny-1st-edition-holo-6 | Neo Destiny
+dark-espeon-neo-destiny-1st-edition-holo-4 | Neo Destiny
+light-dragonite-neo-destiny-1st-edition-holo-14 | Neo Destiny
+light-togetic-neo-destiny-1st-edition-holo-15 | Neo Destiny
+shining-raichu-neo-destiny-1st-edition-holo-111 | Neo Destiny
+light-arcanine-neo-destiny-unlimited-holo-12 | Neo Destiny
+shining-celebi-neo-destiny-1st-edition-holo-106 | Neo Destiny
+shining-mewtwo-neo-destiny-unlimited-holo-109 | Neo Destiny
+dark-typhlosion-neo-destiny-1st-edition-holo-10 | Neo Destiny
+dark-scizor-neo-destiny-1st-edition-holo-9 | Neo Destiny
+dark-gengar-neo-destiny-unlimited-holo-6 | Neo Destiny
+shining-raichu-neo-destiny-unlimited-holo-111 | Neo Destiny
+dark-porygon2-neo-destiny-1st-edition-holo-8 | Neo Destiny
+dark-feraligatr-neo-destiny-1st-edition-holo-5 | Neo Destiny
+shining-noctowl-neo-destiny-1st-edition-holo-110 | Neo Destiny
+light-dragonite-neo-destiny-unlimited-holo-14 | Neo Destiny
+shining-celebi-neo-destiny-unlimited-holo-106 | Neo Destiny
+light-azumarill-neo-destiny-1st-edition-holo-13 | Neo Destiny
+dark-scizor-neo-destiny-unlimited-holo-9 | Neo Destiny
+shining-tyranitar-neo-destiny-unlimited-holo-113 | Neo Destiny
+dark-houndoom-neo-destiny-unlimited-holo-7 | Neo Destiny
+dark-typhlosion-neo-destiny-unlimited-holo-10 | Neo Destiny
+dark-porygon2-neo-destiny-unlimited-holo-8 | Neo Destiny
+shining-noctowl-neo-destiny-unlimited-holo-110 | Neo Destiny
+light-arcanine-neo-destiny-1st-edition-holo-12 | Neo Destiny
+shining-kabutops-neo-destiny-unlimited-holo-108 | Neo Destiny
+dark-ampharos-neo-destiny-1st-edition-holo-1 | Neo Destiny
+dark-crobat-neo-destiny-unlimited-holo-2 | Neo Destiny
+shining-steelix-neo-destiny-unlimited-holo-112 | Neo Destiny
+dark-crobat-neo-destiny-1st-edition-holo-2 | Neo Destiny
+miracle-energy-neo-destiny-1st-edition-holo-16 | Neo Destiny
+dark-espeon-neo-destiny-unlimited-holo-4 | Neo Destiny
+dark-feraligatr-neo-destiny-unlimited-holo-5 | Neo Destiny
+dark-tyranitar-neo-destiny-unlimited-holo-11 | Neo Destiny
+dark-donphan-neo-destiny-1st-edition-holo-3 | Neo Destiny
+charizard-legendary-collection-reverse-holo-3 | Legendary Collection
+pikachu-legendary-collection-reverse-holo-86 | Legendary Collection
+mewtwo-legendary-collection-reverse-holo-29 | Legendary Collection
+psyduck-legendary-collection-reverse-holo-88 | Legendary Collection
+dark-vaporeon-legendary-collection-reverse-holo-9 | Legendary Collection
+dark-raichu-legendary-collection-reverse-holo-7 | Legendary Collection
+drowzee-legendary-collection-reverse-holo-73 | Legendary Collection
+squirtle-legendary-collection-reverse-holo-95 | Legendary Collection
+dark-blastoise-legendary-collection-reverse-holo-4 | Legendary Collection
+dark-persian-legendary-collection-reverse-holo-6 | Legendary Collection
+electrode-legendary-collection-reverse-holo-22 | Legendary Collection
+eevee-legendary-collection-reverse-holo-74 | Legendary Collection
+magikarp-legendary-collection-reverse-holo-52 | Legendary Collection
+alakazam-legendary-collection-reverse-holo-1 | Legendary Collection
+venusaur-legendary-collection-reverse-holo-18 | Legendary Collection
+gengar-legendary-collection-reverse-holo-11 | Legendary Collection
+gyarados-legendary-collection-reverse-holo-12 | Legendary Collection
+snorlax-legendary-collection-reverse-holo-64 | Legendary Collection
+dark-dragonite-legendary-collection-reverse-holo-5 | Legendary Collection
+haunter-legendary-collection-reverse-holo-46 | Legendary Collection
+kabutops-legendary-collection-reverse-holo-27 | Legendary Collection
+articuno-legendary-collection-reverse-holo-2 | Legendary Collection
+arcanine-legendary-collection-reverse-holo-36 | Legendary Collection
+ivysaur-legendary-collection-reverse-holo-47 | Legendary Collection
+dark-dragonair-legendary-collection-reverse-holo-38 | Legendary Collection
+energy-retrieval-legendary-collection-reverse-holo-107 | Legendary Collection
+slowpoke-legendary-collection-reverse-holo-93 | Legendary Collection
+machoke-legendary-collection-reverse-holo-51 | Legendary Collection
+flareon-legendary-collection-reverse-holo-10 | Legendary Collection
+onix-legendary-collection-reverse-holo-84 | Legendary Collection
+rapidash-legendary-collection-reverse-holo-60 | Legendary Collection
+dewgong-legendary-collection-reverse-holo-40 | Legendary Collection
+nidoqueen-legendary-collection-reverse-holo-32 | Legendary Collection
+beedrill-legendary-collection-reverse-holo-20 | Legendary Collection
+nidorino-legendary-collection-reverse-holo-56 | Legendary Collection
+machop-legendary-collection-reverse-holo-79 | Legendary Collection
+muk-legendary-collection-reverse-holo-16 | Legendary Collection
+moltres-legendary-collection-reverse-holo-30 | Legendary Collection
+bulbasaur-legendary-collection-reverse-holo-68 | Legendary Collection
+seel-legendary-collection-reverse-holo-92 | Legendary Collection
+charmander-legendary-collection-reverse-holo-70 | Legendary Collection
+meowth-legendary-collection-reverse-holo-53 | Legendary Collection
+pidgeot-legendary-collection-reverse-holo-33 | Legendary Collection
+growlithe-legendary-collection-reverse-holo-45 | Legendary Collection
+dark-slowbro-legendary-collection-reverse-holo-8 | Legendary Collection
+kabuto-legendary-collection-reverse-holo-48 | Legendary Collection
+nidoran-legendary-collection-reverse-holo-83 | Legendary Collection
+tentacool-legendary-collection-reverse-holo-96 | Legendary Collection
+golduck-legendary-collection-reverse-holo-43 | Legendary Collection
+dark-dragonite-legendary-collection-holo-5 | Legendary Collection
+pokemon-breeder-legendary-collection-reverse-holo-102 | Legendary Collection
+tauros-legendary-collection-reverse-holo-65 | Legendary Collection
+sandshrew-legendary-collection-reverse-holo-91 | Legendary Collection
+metapod-legendary-collection-reverse-holo-54 | Legendary Collection
+butterfree-legendary-collection-reverse-holo-21 | Legendary Collection
+bill-legendary-collection-reverse-holo-108 | Legendary Collection
+dark-blastoise-legendary-collection-holo-4 | Legendary Collection
+dark-vaporeon-legendary-collection-holo-9 | Legendary Collection
+dark-persian-legendary-collection-holo-6 | Legendary Collection
+dark-raichu-legendary-collection-holo-7 | Legendary Collection
