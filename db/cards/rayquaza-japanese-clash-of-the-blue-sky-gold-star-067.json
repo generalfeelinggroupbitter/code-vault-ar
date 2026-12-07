@@ -81,6 +81,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-04-03",
+   "g": "PSA 8",
+   "usd": 20000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-03-24",
    "g": "PSA 8",
    "usd": 13670,
@@ -97,6 +103,12 @@
    "g": "PSA 8",
    "usd": 11500,
    "v": "Alt-reported eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 8",
+   "usd": 12750,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-01-29",
@@ -211,19 +223,21 @@
    "g": "PSA 8",
    "usd": 1550,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-04-03",
-   "g": "PSA 8",
-   "usd": 20000,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-03-02",
-   "g": "PSA 8",
-   "usd": 12750,
-   "v": "Alt-reported eBay (best offer)"
   }
  ],
- "note": "PSA 8 sales from Alt card page (Alt transaction list, venue per Alt logo; best-offer rows INCLUDED (accepted best offers are real sales; owner 7 Dec 2026)). Mar 2026 $13,670, Mar 2026 $11,500 and Jan 2026 $11,000 are more than 2x the Jan 2025 $3,750 level: kept, lot pages not checked. PSA 7 Jul/May 2026 ($17,000/$15,995 fixed price, >2x the $4,544 auction) and PSA 6 May/Apr 2026 ($12,500/$8,600 fixed price, >2x the $1,600) kept, lot pages not checked. Left out: 1st Edition and SWIRL rows."
+ "note": "PSA 8 sales from Alt card page (Alt transaction list, venue per Alt logo; best-offer rows INCLUDED (accepted best offers are real sales; owner 7 Dec 2026)). Mar 2026 $13,670, Mar 2026 $11,500 and Jan 2026 $11,000 are more than 2x the Jan 2025 $3,750 level: kept, lot pages not checked. PSA 7 Jul/May 2026 ($17,000/$15,995 fixed price, >2x the $4,544 auction) and PSA 6 May/Apr 2026 ($12,500/$8,600 fixed price, >2x the $1,600) kept, lot pages not checked. Left out: 1st Edition and SWIRL rows.",
+ "story": [
+  [
+   "Origin",
+   "Debuted in Clash of the Blue Sky (067/082), the very set that launched Gold Star cards in Japan on 1 July 2004. The English version came in EX Deoxys (107/107)."
+  ],
+  [
+   "Collector note",
+   "This Rayquaza is grey-toned instead of its usual green."
+  ],
+  [
+   "Desirability",
+   "The Pokémon Company never published insert rates. A commonly cited estimate is about one per two booster boxes. The English run was 27 cards over ten releases (2004 to 2007) before the type was retired."
+  ]
+ ]
 }
