@@ -585,11 +585,23 @@
    "g": "CGC 8",
    "usd": 150,
    "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "PSA 9",
+   "usd": 1200,
+   "v": "Alt-reported (best offer)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "PSA 9",
+   "usd": 1350,
+   "v": "Alt-reported (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-08"
 }

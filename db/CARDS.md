@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52648 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52739 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20486,10 +20486,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-02 at $400
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai Lv.X Holo #104
-`darkrai-lv-x-great-encounters-104-holo` · checked 2026-12-07 · -
+`darkrai-lv-x-great-encounters-104-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 11 sales, newest 2026-11-26 at $20,924
-- **PSA 9**: 33 sales, newest 2026-11-17 at $1,665
+- **PSA 9**: 35 sales, newest 2026-11-17 at $1,665
 - **PSA 8**: 40 sales, newest 2026-12-02 at $1,050
 - **CGC 10**: 1 sale, newest 2026-03-19 at $1,245
 - **CGC 9**: 4 sales, newest 2026-11-29 at $405
@@ -21486,20 +21486,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-26 at $362
 
 ## 2009 Pokémon Platinum Supreme Victors Garchomp C Lv.X Holo #145
-`garchomp-c-lv-x-platinum-supreme-victors-145-holo` · checked 2026-12-07 · -
+`garchomp-c-lv-x-platinum-supreme-victors-145-holo` · checked 2026-12-08 · -
 
-- **PSA 9**: 12 sales, newest 2026-12-02 at $890
-- **PSA 8**: 9 sales, newest 2026-11-18 at $440
+- **PSA 10**: 8 sales, newest 2026-11-01 at $24,600
+- **PSA 9**: 48 sales, newest 2026-12-02 at $890
+- **PSA 8**: 29 sales, newest 2026-11-18 at $440
 - **PSA 7**: 9 sales, newest 2026-12-05 at $320
 - **PSA 6**: 8 sales, newest 2026-11-24 at $305
 - **PSA 5**: 3 sales, newest 2026-09-28 at $175
 - **PSA 4**: 1 sale, newest 2026-10-05 at $105
 - **PSA 1**: 3 sales, newest 2026-12-02 at $150
-- **CGC 9**: 3 sales, newest 2026-10-04 at $1,000
-- **CGC 8.5**: 3 sales, newest 2026-12-03 at $260
-- **BGS 9**: 2 sales, newest 2026-11-29 at $460
-- **BGS 8**: 1 sale, newest 2026-10-14 at $350
+- **CGC 9**: 12 sales, newest 2026-10-04 at $1,000
+- **CGC 8.5**: 10 sales, newest 2026-12-03 at $260
+- **CGC 8**: 3 sales, newest 2026-06-28 at $89
+- **BGS 9**: 4 sales, newest 2026-11-29 at $460
+- **BGS 8.5**: 2 sales, newest 2026-02-06 at $124
+- **BGS 8**: 2 sales, newest 2026-10-14 at $350
 - **BGS 7.5**: 1 sale, newest 2026-08-26 at $91
+- **PSA 8.5**: 1 sale, newest 2026-06-28 at $357
 
 ## 2009 Pokémon Platinum Supreme Victors Rayquaza C Lv.X Holo #146
 `rayquaza-c-lv-x-platinum-supreme-victors-146-holo` · checked 2026-12-07 · -

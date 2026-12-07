@@ -2199,3 +2199,7 @@ dialga-g-lv-x-platinum-122-holo | PSA 10 (9) / 9 (19) / 8 (21) / 8.5 (0); BGS 9 
 dialga-g-lv-x-platinum-122-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt; no BGS 9.5 or CGC 10 chip)
 charizard-g-lv-x-platinum-supreme-victors-143-holo | PSA 10 / 9 / 8.5 / 8; BGS 9.5 / 9 / 8.5 / 8; CGC 10 / 9.5 (0) / 9 / 8.5 / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
 charizard-g-lv-x-platinum-supreme-victors-143-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt)
+garchomp-c-lv-x-platinum-supreme-victors-145-holo | PSA 10 / 9 / 8.5 / 8; BGS 9.5 (0) / 9 / 8.5 / 8; CGC 10 (0) / 9.5 (0) / 9 / 8.5 / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
+garchomp-c-lv-x-platinum-supreme-victors-145-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt)
+darkrai-lv-x-great-encounters-104-holo | PSA 10 / 9 / 8; BGS 9.5 (0) / 9 (0) / 8.5 / 8; CGC 10 / 9.5 (0) / 9 / 8.5 / 8 all read on Alt (12 months); no PSA 8.5/7 chip on listing | ALT-READ | 2026-12-08
+darkrai-lv-x-great-encounters-104-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
