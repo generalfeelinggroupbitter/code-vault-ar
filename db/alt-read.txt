@@ -2223,3 +2223,5 @@ garchomp-lv-x-majestic-dawn-97 | PSA 10 / 9 / 8.5 / 8; BGS 9.5 (0) / 9 (0) / 8.5
 garchomp-lv-x-majestic-dawn-97 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
 leafeon-lv-x-majestic-dawn-99 | PSA 10 / 9 / 8.5 (0) / 8 / 5; BGS 9 / 8.5 / 8; CGC 10 / 9.5 (0) / 9 / 8.5 / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
 leafeon-lv-x-majestic-dawn-99 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+porygon-z-lv-x-majestic-dawn-100-holo | PSA 10 / 9 / 8.5 (0) / 8 / 7; BGS 9.5 / 9 (0) / 8.5 / 8 (0); CGC 10 / 9.5 (0) / 9 / 8.5 / 8 (0) all read on Alt (12 months) | ALT-READ | 2026-12-08
+porygon-z-lv-x-majestic-dawn-100-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
