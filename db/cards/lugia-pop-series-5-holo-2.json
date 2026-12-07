@@ -52,6 +52,12 @@
    "v": "Alt sold data (auction)"
   },
   {
+   "d": "2026-11-01",
+   "g": "PSA 8",
+   "usd": 2880.0,
+   "v": "Fanatics Collect (weekly auction, Alt-reported price)"
+  },
+  {
    "d": "2026-10-30",
    "g": "PSA 7",
    "usd": 1500,
@@ -76,16 +82,46 @@
    "v": "Alt sold data (best offer)"
   },
   {
+   "d": "2026-10-20",
+   "g": "PSA 8",
+   "usd": 4600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-18",
    "g": "PSA 9",
    "usd": 17500,
    "v": "eBay"
   },
   {
+   "d": "2026-10-17",
+   "g": "PSA 8",
+   "usd": 4059.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 5400.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-10-14",
    "g": "PSA 9",
    "usd": 13369.69,
    "v": "eBay (auction, 35 bids)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 5100.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 5000.0,
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-10-08",
@@ -98,6 +134,18 @@
    "g": "PSA 7",
    "usd": 699.99,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 8",
+   "usd": 4250.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 8",
+   "usd": 4000.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-09-30",
@@ -119,6 +167,12 @@
   },
   {
    "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-22",
    "g": "PSA 9",
    "usd": 7800,
    "v": "eBay (auction, 54 bids)"
@@ -136,6 +190,19 @@
    "v": "eBay"
   },
   {
+   "d": "2026-09-13",
+   "g": "PSA 8",
+   "usd": 1590.0,
+   "v": "Fanatics Collect (weekly auction, Alt-reported price)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 8",
+   "usd": 840.0,
+   "v": "Fanatics Collect (weekly auction, Alt-reported price)",
+   "x": "outlier"
+  },
+  {
    "d": "2026-08-09",
    "g": "PSA 9",
    "usd": 4500,
@@ -148,16 +215,52 @@
    "v": "eBay (auction, 26 bids)"
   },
   {
+   "d": "2026-07-23",
+   "g": "PSA 8",
+   "usd": 910.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-07-22",
    "g": "PSA 7",
    "usd": 313,
    "v": "eBay (auction, 22 bids)"
   },
   {
+   "d": "2026-06-11",
+   "g": "PSA 8",
+   "usd": 1271.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 8",
+   "usd": 1100.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-05-30",
    "g": "PSA 9",
    "usd": 3500,
    "v": "eBay"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 8",
+   "usd": 895.0,
+   "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-04-17",
+   "g": "PSA 8",
+   "usd": 1500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-16",
+   "g": "PSA 8",
+   "usd": 1500.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-03-28",
@@ -172,16 +275,154 @@
    "v": "eBay"
   },
   {
+   "d": "2026-02-22",
+   "g": "PSA 8",
+   "usd": 418.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-18",
+   "g": "PSA 8",
+   "usd": 320.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-01-24",
    "g": "PSA 7",
    "usd": 144.5,
    "v": "eBay (auction, 17 bids)"
   },
   {
+   "d": "2026-01-22",
+   "g": "PSA 8",
+   "usd": 267.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-12-21",
    "g": "PSA 9",
    "usd": 970,
    "v": "eBay (auction, 22 bids)"
+  },
+  {
+   "d": "2025-12-14",
+   "g": "PSA 8",
+   "usd": 240.0,
+   "v": "Fanatics Collect (weekly auction, Alt-reported price)"
+  },
+  {
+   "d": "2025-10-31",
+   "g": "PSA 8",
+   "usd": 285.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-14",
+   "g": "PSA 8",
+   "usd": 276.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-01",
+   "g": "PSA 8",
+   "usd": 243.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-11",
+   "g": "PSA 8",
+   "usd": 355.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "PSA 8",
+   "usd": 270.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-02",
+   "g": "PSA 8",
+   "usd": 280.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-10",
+   "g": "PSA 8",
+   "usd": 275.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-06-18",
+   "g": "PSA 8",
+   "usd": 250.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-25",
+   "g": "PSA 8",
+   "usd": 267.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-18",
+   "g": "PSA 8",
+   "usd": 109.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-27",
+   "g": "PSA 8",
+   "usd": 137.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-16",
+   "g": "PSA 8",
+   "usd": 116.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-29",
+   "g": "PSA 8",
+   "usd": 120.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-12-07",
+   "g": "PSA 8",
+   "usd": 143.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-29",
+   "g": "PSA 8",
+   "usd": 180.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-28",
+   "g": "PSA 8",
+   "usd": 150.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-30",
+   "g": "PSA 8",
+   "usd": 161.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-04-28",
+   "g": "PSA 8",
+   "usd": 252.0,
+   "v": "Fanatics Collect (weekly auction, Alt-reported price)"
+  },
+  {
+   "d": "2024-04-21",
+   "g": "PSA 8",
+   "usd": 170.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2024-04-05",
@@ -196,6 +437,102 @@
    "v": "Goldin (auction, 12 bids)"
   },
   {
+   "d": "2023-12-20",
+   "g": "PSA 8",
+   "usd": 185.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-11-21",
+   "g": "PSA 8",
+   "usd": 200.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-09-28",
+   "g": "PSA 8",
+   "usd": 69.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-09-21",
+   "g": "PSA 8",
+   "usd": 113.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-09-15",
+   "g": "PSA 8",
+   "usd": 128.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-08-31",
+   "g": "PSA 8",
+   "usd": 115.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-08-17",
+   "g": "PSA 8",
+   "usd": 138.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-07-30",
+   "g": "PSA 8",
+   "usd": 92.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-07-14",
+   "g": "PSA 8",
+   "usd": 134.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-07-06",
+   "g": "PSA 8",
+   "usd": 104.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-06-10",
+   "g": "PSA 8",
+   "usd": 120.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-05-30",
+   "g": "PSA 8",
+   "usd": 123.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-05-13",
+   "g": "PSA 8",
+   "usd": 111.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-04-19",
+   "g": "PSA 8",
+   "usd": 128.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-03-29",
+   "g": "PSA 8",
+   "usd": 158.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-12-31",
+   "g": "PSA 8",
+   "usd": 255.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2022-12-29",
    "g": "PSA 7",
    "usd": 77,
@@ -206,6 +543,24 @@
    "g": "PSA 6",
    "usd": 14,
    "v": "Goldin (auction, 2 bids)"
+  },
+  {
+   "d": "2022-12-18",
+   "g": "PSA 8",
+   "usd": 232.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-12-12",
+   "g": "PSA 8",
+   "usd": 138.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2022-10-02",
+   "g": "PSA 8",
+   "usd": 331.0,
+   "v": "eBay (auction)"
   }
  ],
  "pop": [
@@ -244,7 +599,7 @@
    "Top grades are rare: only three PSA 10s on file against dozens of PSA 9s, as prize cards were often handled roughly."
   ]
  ],
- "note": "Holo version. The non-holo Lugia #2 is a different, far cheaper card; its sales carry a 'Non-holo ·' label and never count.",
+ "note": "Holo version. The non-holo Lugia #2 is a different, far cheaper card; its sales carry a 'Non-holo ·' label and never count. Full check 7 Dec 2026: PSA 8 sales from the Alt card page (all grades' history, venue per Alt logo; best-offer and unpaid rows left out). PSA 8 rose steeply in Sep-Oct 2026 ($1,590 on 13 Sep to $4,000-$5,400 from 30 Sep), kept, lot pages not checked. PSA 10: Alt pop 3, no sale on Alt. PSA 10: eBay 22 Sep 2026 $5,000 fixed price kept (title does not say holo; below the PSA 9 prices of that month, treat as uncertain, lot page not checked). eBay 26 Oct 2025 PSA 10 $511 'Rare #2' left out (probably the non-holo, far below PSA 9 holo).",
  "sources": [
   "Alt",
   "eBay (3-year)",
@@ -266,5 +621,11 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Lugia_(POP_Series_5_2)",
   "why": "The holo version of POP 5 Lugia is the Cosmos holofoil print from the DP Gift Blisters."
- }
+ },
+ "noSales": [
+  "PSA 10"
+ ],
+ "flags": [
+  "PSA 8 sale of $840 on 2026-08-23 is far from the usual $4,000 (left out of the price)"
+ ]
 }
