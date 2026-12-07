@@ -268,6 +268,24 @@
    "g": "BGS 9",
    "usd": 460,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "CGC 9",
+   "usd": 450,
+   "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "BGS 7.5",
+   "usd": 91,
+   "v": "eBay sold (auction)"
+  },
+  {
+   "d": "2026-06-23",
+   "g": "BGS 9",
+   "usd": 350,
+   "v": "eBay sold (fixed price)"
   }
  ],
  "searched": [
