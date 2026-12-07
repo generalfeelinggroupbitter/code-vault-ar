@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2971 cards, 48393 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2972 cards, 48442 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20640,6 +20640,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `10th-anniversary-tokyo-pikachu-promo-center-98` · checked 2026-12-07 · -
 
 - **PSA 9**: 3 sales, newest 2026-12-01 at $1,750
+
+## 2008 Pokémon Japanese Stormfront Giratina #48 1st Edition Holo
+`giratina-japanese-stormfront-1st-edition-holo-48` · checked 2026-12-07 · -
+
+- **PSA 10**: 26 sales, newest 2026-11-29 at $425
+- **PSA 9**: 12 sales, newest 2026-12-06 at $93
+- **PSA 8**: 2 sales, newest 2026-10-15 at $75
+- **CGC 10**: 2 sales, newest 2026-07-03 at $300
+- **CGC 9.5**: 1 sale, newest 2026-06-02 at $60
+- **CGC 9**: 2 sales, newest 2026-07-18 at $64
+- **CGC 8.5**: 3 sales, newest 2026-12-06 at $28
+- **BGS 8.5**: 1 sale, newest 2025-12-31 at $39
 
 ## 2008 Pokémon POP Series 7 Ampharos #1 Holo
 `ampharos-pop-series-7-holo-1` · checked 2026-12-05 · -
