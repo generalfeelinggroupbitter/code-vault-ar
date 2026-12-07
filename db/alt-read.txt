@@ -1741,3 +1741,32 @@ leafeon-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS 8.5 | ALT-R
 leafeon-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS BL | ALT-READ | 2026-12-08 (chip not readable)
 leafeon-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | PSA 8.5 | ALT-READ | 2026-12-08
 leafeon-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12-08 (PSA 10/9/8/8.5, BGS, no CGC chips; BL chip not readable)
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | PSA 10 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | PSA 9 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | PSA 8 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 9.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 9 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 8.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 8 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 10 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | CGC 10 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | CGC 9 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | CGC 9.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | CGC 8.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | CGC 8 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt; BL chips not read)
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | PSA 10 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | PSA 9 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | PSA 8 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | PSA 8.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | BGS 9.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | BGS 9 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | BGS 8.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | BGS 8 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | BGS 10 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | CGC 10 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | CGC 9 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | CGC 8.5 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt; BL not read)
