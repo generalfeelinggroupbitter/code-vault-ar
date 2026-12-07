@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2935 cards, 43316 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2936 cards, 43346 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18954,6 +18954,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `garchomp-mysterious-treasures-reverse-holo-9` · checked 2026-12-07 · -
 
 - **PSA 8**: 1 sale, newest 2026-11-30 at $98
+
+## 2007 Pokémon Diamond & Pearl Mysterious Treasures Garchomp Holo #9
+`garchomp-mysterious-treasures-9-holo` · checked 2026-12-07 · -
+> ⚠️ PSA 8 sale of $54 on 2026-09-20 is far from the usual $304 (left out of the price)
+
+- **PSA 9**: 11 sales, newest 2026-12-06 at $399
+- **PSA 8**: 10 sales, newest 2026-11-05 at $310
+- **PSA 7**: 5 sales, newest 2026-11-05 at $70
+- **PSA 6**: 1 sale, newest 2026-09-29 at $67
+- **CGC 10**: 1 sale, newest 2026-12-06 at $1,230
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $77
+- **CGC 8**: 1 sale, newest 2026-11-22 at $86
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Meganium #13 Holo
 `meganium-mysterious-treasures-holo-13` · checked 2026-12-07 · -

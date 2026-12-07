@@ -1,0 +1,216 @@
+{
+ "id": "garchomp-mysterious-treasures-9-holo",
+ "name": "2007 Pokémon Diamond & Pearl Mysterious Treasures Garchomp Holo #9",
+ "game": "pokemon",
+ "match": [
+  "GARCHOMP",
+  "MYSTERIOUS TREASURES",
+  "9"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 9",
+   "usd": 399,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "CGC 10",
+   "usd": 1230,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 500,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 8",
+   "usd": 86,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8.5",
+   "usd": 77,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 1025,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 8",
+   "usd": 310,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 7",
+   "usd": 70,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 8",
+   "usd": 305,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 7",
+   "usd": 145,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 8",
+   "usd": 299,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 1358,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 8",
+   "usd": 305,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 7",
+   "usd": 112.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 9",
+   "usd": 1325,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 8",
+   "usd": 389.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 1080,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 1009,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 304,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 255,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 107.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 175.34,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 7",
+   "usd": 89.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 6",
+   "usd": 67,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 8",
+   "usd": 349.19,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 710,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 8",
+   "usd": 53.59,
+   "v": "eBay",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 9",
+   "usd": 479.5,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 9",
+   "usd": 475,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 9",
+   "usd": 356,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "flags": [
+  "PSA 8 sale of $54 on 2026-09-20 is far from the usual $304 (left out of the price)"
+ ]
+}
