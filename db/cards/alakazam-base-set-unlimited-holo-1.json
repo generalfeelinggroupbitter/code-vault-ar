@@ -410,8 +410,10 @@
    "v": "Heritage (auction, lot 66134)"
   }
  ],
- "noSales": [],
- "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. Pop: CGC population report (Base Set - Unlimited - English, standard Holo row; 1999-2000 print and error variants are counted separately by CGC), read 4 Dec 2026. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "noSales": [
+  "PSA 2"
+ ],
+ "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. Pop: CGC population report (Base Set - Unlimited - English, standard Holo row; 1999-2000 print and error variants are counted separately by CGC), read 4 Dec 2026. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. 7 Dec: PSA 2 none on eBay 3-yr (Alt/BGS/CGC not read).",
  "sources": [
   "Alt",
   "Fanatics",

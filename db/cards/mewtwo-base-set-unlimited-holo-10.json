@@ -254,32 +254,164 @@
    "v": "Alt (buy now)"
   },
   {
+   "d": "2026-11-24",
+   "g": "PSA 3",
+   "usd": 79.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 2",
+   "usd": 41.99,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 3",
+   "usd": 60.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
    "d": "2026-10-03",
    "g": "PSA 9",
    "usd": 475,
    "v": "Fanatics (buy now)"
   },
   {
+   "d": "2026-09-10",
+   "g": "PSA 3",
+   "usd": 75.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 2",
+   "usd": 110.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-07-02",
+   "g": "PSA 2",
+   "usd": 42.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-02",
+   "g": "PSA 2",
+   "usd": 44.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-21",
+   "g": "PSA 3",
+   "usd": 49.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-13",
+   "g": "PSA 2",
+   "usd": 41.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-17",
+   "g": "PSA 3",
+   "usd": 34.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 3",
+   "usd": 40.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 3",
+   "usd": 49.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-07-06",
+   "g": "PSA 3",
+   "usd": 33.5,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-06-23",
+   "g": "PSA 3",
+   "usd": 35.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-05-21",
+   "g": "PSA 3",
+   "usd": 27.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-03-28",
+   "g": "PSA 2",
+   "usd": 25.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-02-03",
+   "g": "PSA 3",
+   "usd": 32.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-11-11",
+   "g": "PSA 3",
+   "usd": 20.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-04-14",
+   "g": "PSA 3",
+   "usd": 11.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-07",
+   "g": "PSA 3",
+   "usd": 11.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-02-19",
+   "g": "PSA 3",
+   "usd": 24.99,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2024-01-05",
    "g": "PSA 7",
    "usd": 45,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-12-17",
+   "g": "PSA 3",
+   "usd": 10.5,
+   "v": "eBay (auction)"
   }
  ],
  "noSales": [],
- "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. Pop: CGC population report (Base Set - Unlimited - English, standard Holo row; 1999-2000 print and error variants are counted separately by CGC), read 4 Dec 2026. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. Pop: CGC population report (Base Set - Unlimited - English, standard Holo row; 1999-2000 print and error variants are counted separately by CGC), read 4 Dec 2026. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. 7 Dec: PSA 3 and PSA 2 from eBay 3-yr sold (edition-less titles taken as Unlimited). PSA 2 $110 (10 Sep 2026) is >2x the next PSA 2 sale, kept, lot not checked.",
  "sources": [
   "Alt",
   "Fanatics",
   "eBay (3-year)"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "eBay",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "story": [
   [
@@ -430,5 +562,8 @@
    "CGC Authentic Altered",
    29
   ]
+ ],
+ "flags": [
+  "PSA 3 sells above PSA 4 ($75 vs $48): check those sales are this card and grade"
  ]
 }

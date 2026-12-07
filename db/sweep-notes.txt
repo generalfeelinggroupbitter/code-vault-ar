@@ -35,3 +35,7 @@ SHIFT 7 Dec 14:30-14:55 SGT (:13 Miner, Priority 11 Base Set era): 10 cards PSA-
 FULL-CHECKED raichu-base-set-2-holo-16 2026-12-07 (eBay; Alt/BGS/CGC open)
 FULL-CHECKED alakazam-base-set-2-holo-1 2026-12-07 (eBay; Alt/BGS/CGC open)
 FULL-CHECKED alakazam-base-set-shadowless-holo-1 2026-12-07 (eBay; Alt/BGS/CGC open)
+FULL-CHECKED gyarados-base-set-unlimited-holo-6 2026-12-07 (eBay; Alt/BGS/CGC open)
+FULL-CHECKED alakazam-base-set-unlimited-holo-1 2026-12-07 (eBay)
+FULL-CHECKED blastoise-base-set-unlimited-holo-2 2026-12-07 (eBay)
+FULL-CHECKED mewtwo-base-set-unlimited-holo-10 2026-12-07 (eBay)

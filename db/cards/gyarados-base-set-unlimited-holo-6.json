@@ -140,6 +140,12 @@
    "v": "Alt (best offer)"
   },
   {
+   "d": "2026-11-15",
+   "g": "PSA 4",
+   "usd": 35.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-11-14",
    "g": "PSA 1",
    "usd": 80,
@@ -198,22 +204,209 @@
    "g": "PSA 5",
    "usd": 43,
    "v": "Alt (buy now)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 3",
+   "usd": 33.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 3",
+   "usd": 35.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "PSA 4",
+   "usd": 30.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "PSA 3",
+   "usd": 150.0,
+   "v": "eBay (auction)",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 4",
+   "usd": 28.91,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-26",
+   "g": "PSA 3",
+   "usd": 35.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "PSA 3",
+   "usd": 27.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "PSA 3",
+   "usd": 23.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-18",
+   "g": "PSA 4",
+   "usd": 37.5,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 3",
+   "usd": 28.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "PSA 4",
+   "usd": 35.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "PSA 3",
+   "usd": 30.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-26",
+   "g": "PSA 3",
+   "usd": 50.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 3",
+   "usd": 25.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-05",
+   "g": "PSA 3",
+   "usd": 25.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-11-21",
+   "g": "PSA 4",
+   "usd": 29.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-09-16",
+   "g": "PSA 3",
+   "usd": 25.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-01",
+   "g": "PSA 3",
+   "usd": 26.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-07-30",
+   "g": "PSA 3",
+   "usd": 15.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-07-12",
+   "g": "PSA 4",
+   "usd": 30.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-05-21",
+   "g": "PSA 3",
+   "usd": 10.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-09",
+   "g": "PSA 3",
+   "usd": 25.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-12-14",
+   "g": "PSA 3",
+   "usd": 17.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-12-06",
+   "g": "PSA 3",
+   "usd": 40.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-04-29",
+   "g": "PSA 4",
+   "usd": 40.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-03-25",
+   "g": "PSA 3",
+   "usd": 24.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-01-17",
+   "g": "PSA 3",
+   "usd": 17.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-01-06",
+   "g": "PSA 4",
+   "usd": 24.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-01-05",
+   "g": "PSA 3",
+   "usd": 10.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2023-12-07",
+   "g": "PSA 3",
+   "usd": 12.0,
+   "v": "eBay (fixed price, sold)"
   }
  ],
  "noSales": [],
- "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. PSA 1 copies selling above PSA 5 and 6 match a real low-grade premium for Base Set PSA 1s (confirmed on Chansey and Zapdos, 3 Dec 2026). Pop: CGC population report (Base Set - Unlimited - English, standard Holo row; 1999-2000 print and error variants are counted separately by CGC), read 4 Dec 2026. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "note": "Unlimited version. 1st Edition and Shadowless are different cards with their own prices. PSA 1 copies selling above PSA 5 and 6 match a real low-grade premium for Base Set PSA 1s (confirmed on Chansey and Zapdos, 3 Dec 2026). Pop: CGC population report (Base Set - Unlimited - English, standard Holo row; 1999-2000 print and error variants are counted separately by CGC), read 4 Dec 2026. PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. 7 Dec: PSA 4 and PSA 3 from eBay 3-yr sold (edition-less titles taken as Unlimited). PSA 3 $150 (27 Jun 2026 auction) is >2x the next PSA 3 sale, kept, lot not checked.",
  "sources": [
   "Alt"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
-  "Alt"
+  "Alt",
+  "eBay"
  ],
  "flags": [
+  "PSA 3 sale of $150 on 2026-06-27 is far from the usual $30 (left out of the price)",
+  "PSA 2 sells above PSA 4 ($58 vs $30): check those sales are this card and grade",
+  "PSA 2 sells above PSA 3 ($58 vs $34): check those sales are this card and grade",
   "PSA 1 sells above PSA 5 ($84 vs $40): check those sales are this card and grade",
-  "PSA 1 sells above PSA 6 ($84 vs $50): check those sales are this card and grade"
+  "PSA 1 sells above PSA 6 ($84 vs $50): check those sales are this card and grade",
+  "PSA 1 sells above PSA 4 ($84 vs $30): check those sales are this card and grade",
+  "PSA 1 sells above PSA 3 ($84 vs $34): check those sales are this card and grade"
  ],
  "story": [
   [

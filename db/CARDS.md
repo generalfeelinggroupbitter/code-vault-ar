@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38763 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38831 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5645,13 +5645,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 6 sales, newest 2026-11-27 at $52
 - **PSA 4**: 1 sale, newest 2026-11-22 at $31
 - **PSA 3**: 1 sale, newest 2026-11-27 at $25
+- PSA 2: *none found*
 - **PSA 1**: 1 sale, newest 2026-11-24 at $111
 - **CGC 10**: 1 sale, newest 2026-05-14 at $488
 - **CGC 9**: 2 sales, newest 2022-12-21 at $94
 - **CGC 8**: 1 sale, newest 2021-10-05 at $74
 
 ## 1999 Pokémon Base Set Unlimited Blastoise #2/102 Holo
-`blastoise-base-set-unlimited-holo-2` · checked 2026-12-04 · Alt, Fanatics Collect
+`blastoise-base-set-unlimited-holo-2` · checked 2026-12-07 · Alt, Fanatics Collect
+> ⚠️ PSA 1 sells above PSA 4 ($130 vs $77): check those sales are this card and grade
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $7,900
 - **PSA 9**: 3 sales, newest 2026-11-30 at $786
@@ -5662,6 +5664,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 5 sales, newest 2026-12-01 at $77
 - **PSA 3**: 1 sale, newest 2026-11-29 at $74
 - **PSA 2**: 1 sale, newest 2026-12-01 at $92
+- **PSA 1**: 16 sales, newest 2026-11-05 at $108
 - **CGC 9**: 2 sales, newest 2026-02-18 at $555
 - **CGC 8.5**: 4 sales, newest 2026-02-09 at $250
 - **CGC 8**: 1 sale, newest 2025-12-01 at $144
@@ -5721,9 +5724,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-23 at $94
 
 ## 1999 Pokémon Base Set Unlimited Gyarados #6/102 Holo
-`gyarados-base-set-unlimited-holo-6` · checked 2026-12-03 · Alt
+`gyarados-base-set-unlimited-holo-6` · checked 2026-12-07 · Alt
+> ⚠️ PSA 3 sale of $150 on 2026-06-27 is far from the usual $30 (left out of the price)
+> ⚠️ PSA 2 sells above PSA 4 ($58 vs $30): check those sales are this card and grade
+> ⚠️ PSA 2 sells above PSA 3 ($58 vs $34): check those sales are this card and grade
 > ⚠️ PSA 1 sells above PSA 5 ($84 vs $40): check those sales are this card and grade
 > ⚠️ PSA 1 sells above PSA 6 ($84 vs $50): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 4 ($84 vs $30): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 3 ($84 vs $34): check those sales are this card and grade
 
 - **PSA 10**: 2 sales, newest 2026-11-29 at $3,070
 - **PSA 9**: 2 sales, newest 2026-11-29 at $298
@@ -5731,6 +5739,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 4 sales, newest 2026-11-25 at $76
 - **PSA 6**: 6 sales, newest 2026-11-30 at $50
 - **PSA 5**: 3 sales, newest 2026-12-02 at $40
+- **PSA 4**: 9 sales, newest 2026-11-15 at $35
+- **PSA 3**: 21 sales, newest 2026-10-16 at $33
 - **PSA 2**: 2 sales, newest 2026-11-27 at $40
 - **PSA 1**: 4 sales, newest 2026-11-17 at $85
 
@@ -5759,7 +5769,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 5 sales, newest 2026-12-01 at $81
 
 ## 1999 Pokémon Base Set Unlimited Mewtwo #10/102 Holo
-`mewtwo-base-set-unlimited-holo-10` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year)
+`mewtwo-base-set-unlimited-holo-10` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year)
+> ⚠️ PSA 3 sells above PSA 4 ($75 vs $48): check those sales are this card and grade
 
 - **PSA 10**: 1 sale, newest 2026-11-29 at $3,660
 - **PSA 9**: 8 sales, newest 2026-12-01 at $380
@@ -5768,6 +5779,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-12-02 at $85
 - **PSA 5**: 7 sales, newest 2026-12-01 at $49
 - **PSA 4**: 2 sales, newest 2026-11-30 at $55
+- **PSA 3**: 16 sales, newest 2026-11-24 at $80
+- **PSA 2**: 6 sales, newest 2026-11-19 at $42
 - **PSA 1**: 1 sale, newest 2026-11-27 at $62
 - **CGC 7.5**: 1 sale, newest 2026-12-01 at $100
 
