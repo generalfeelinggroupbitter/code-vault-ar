@@ -1892,3 +1892,7 @@ dialga-japanese-diamond-pearl-space-time-creation-holo | PSA 10 | ALT-READ | 202
 dialga-japanese-diamond-pearl-space-time-creation-holo | PSA 9 | ALT-READ | 2026-12-08
 dialga-japanese-diamond-pearl-space-time-creation-holo | PSA 8 | ALT-READ | 2026-12-08
 dialga-japanese-diamond-pearl-space-time-creation-holo | ALT-DONE | 2026-12-08 (all PSA chips on Alt; no BGS/CGC chips)
+palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523 | PSA 10 | ALT-READ | 2026-12-08
+palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523 | PSA 9 | ALT-READ | 2026-12-08
+palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523 | PSA 8 (0 on Alt in window) | ALT-READ | 2026-12-08
+palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523 | ALT-DONE | 2026-12-08 (new card; all PSA chips on Alt; no BGS/CGC chips)

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2992 cards, 50950 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2993 cards, 50958 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18698,6 +18698,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `manaphy-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-07 at $406
+
+## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Palkia #523 1st Edition Holo
+`palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523` · checked 2026-12-08 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-06 at $1,975
+- **PSA 9**: 4 sales, newest 2026-11-06 at $359
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Skuntank Holo
 `skuntank-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
