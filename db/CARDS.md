@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38684 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38763 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5418,12 +5418,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-29 at $488
 
 ## 1999 Pokémon Base Set Shadowless Alakazam #1/102 Holo
-`alakazam-base-set-shadowless-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`alakazam-base-set-shadowless-holo-1` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Heritage
 
 - **PSA 10**: 3 sales, newest 2025-07-27 at $5,100
 - **PSA 9**: 11 sales, newest 2026-10-03 at $1,500
+- **PSA 8**: 33 sales, newest 2026-11-05 at $650
 - **PSA 7**: 2 sales, newest 2026-12-02 at $300
+- **PSA 6**: 10 sales, newest 2026-08-20 at $250
 - **PSA 5**: 1 sale, newest 2026-12-01 at $125
+- **PSA 4**: 8 sales, newest 2026-08-19 at $150
+- **PSA 3**: 25 sales, newest 2026-10-24 at $100
+- **PSA 2**: 1 sale, newest 2025-04-21 at $32
+- **PSA 1**: 2 sales, newest 2026-04-15 at $169
 - **CGC 10**: 1 sale, newest 2025-06-06 at $2,500
 - **CGC 9**: 1 sale, newest 2022-05-10 at $360
 - **CGC 8**: 1 sale, newest 2021-09-14 at $156
