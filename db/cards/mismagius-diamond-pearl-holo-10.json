@@ -4,10 +4,12 @@
  "game": "pokemon",
  "match": [
   "MISMAGIUS",
-  "DIAMOND & PEARL",
-  "10/130"
+  "DIAMOND",
+  "10"
  ],
- "not": [],
+ "not": [
+  "REVERSE"
+ ],
  "lang": "en",
  "nonHolo": false,
  "why": "other-grades",
@@ -16,20 +18,32 @@
   {
    "d": "2026-11-29",
    "g": "PSA 9",
-   "usd": 455.0,
-   "v": "eBay"
+   "usd": 455,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 84,
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-11-05",
    "g": "PSA 8",
    "usd": 150.5,
-   "v": "eBay"
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "Reverse Holo · PSA 5",
+   "usd": 35,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2026-10-29",
    "g": "PSA 8",
    "usd": 102.5,
-   "v": "eBay"
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-10-23",
@@ -39,26 +53,91 @@
   },
   {
    "d": "2026-10-22",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
    "g": "PSA 7",
-   "usd": 76.0,
-   "v": "eBay"
+   "usd": 76,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 61,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "Reverse Holo · PSA 9",
+   "usd": 339,
+   "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 69.99,
+   "v": "eBay (buy now)"
   },
   {
    "d": "2026-10-08",
    "g": "PSA 8",
-   "usd": 61.0,
-   "v": "eBay"
+   "usd": 61,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "Reverse Holo · PSA 8",
+   "usd": 122.5,
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-10-04",
    "g": "PSA 9",
    "usd": 325.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 1000,
+   "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "Reverse Holo · PSA 9",
+   "usd": 339,
+   "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "Reverse Holo · PSA 6",
+   "usd": 19.95,
+   "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "PSA 8",
+   "usd": 39.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 9",
+   "usd": 289.65,
+   "v": "eBay (best offer)"
   }
  ],
  "searched": [
+  "Alt",
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-07"
+ "sources": [
+  "Alt",
+  "eBay (90-day)"
+ ],
+ "asOf": "2026-12-07",
+ "note": "Alt: no sales in last 31 days on PSA 7-10 chips; eBay sold shows 90 days only."
 }

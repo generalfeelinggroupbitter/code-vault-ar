@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42425 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42397 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1383,19 +1383,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-14 at $500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Hitmonchan #107 Holo
-`hitmonchan-japanese-base-set-no-rarity-107-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`hitmonchan-japanese-base-set-no-rarity-107-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 11 sales, newest 2026-11-05 at $8,400
-- **PSA 8**: 16 sales, newest 2026-11-02 at $4,200
+- **PSA 9**: 4 sales, newest 2026-11-05 at $8,400
+- **PSA 8**: 6 sales, newest 2026-11-02 at $4,200
 - **PSA 7**: 1 sale, newest 2026-10-24 at $1,605
-- **PSA 6**: 4 sales, newest 2026-10-10 at $800
+- **PSA 6**: 1 sale, newest 2026-10-10 at $800
 - **PSA 5**: 1 sale, newest 2026-10-07 at $604
 - **PSA 4**: 5 sales, newest 2026-11-01 at $725
 - **PSA 3**: 1 sale, newest 2026-09-14 at $398
 - **PSA 2**: 1 sale, newest 2026-10-28 at $500
 - **PSA 1**: 1 sale, newest 2026-09-14 at $300
-- **CGC 9**: 1 sale, newest 2025-12-07 at $810
 - **BGS 8**: 1 sale, newest 2026-10-08 at $990
 - Raw: *none found*
 - **CGC 3.5**: 2 sales, newest 2026-11-09 at $480
@@ -1865,11 +1864,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-25 at $32
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwrath #062 Holo
-`poliwrath-japanese-base-set-no-rarity-62-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`poliwrath-japanese-base-set-no-rarity-62-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 7 sales, newest 2026-09-24 at $9,000
-- **PSA 8**: 17 sales, newest 2026-11-09 at $3,000
+- **PSA 9**: 2 sales, newest 2026-09-24 at $9,000
+- **PSA 8**: 8 sales, newest 2026-11-09 at $3,000
 - PSA 7: *none found*
 - PSA 6: *none found*
 - **PSA 5**: 5 sales, newest 2026-11-01 at $745
@@ -18923,10 +18922,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-08 at $24,100
 
 ## 2007 Pokémon Diamond & Pearl Mismagius #10 Holo
-`mismagius-diamond-pearl-holo-10` · checked 2026-12-07 · -
+`mismagius-diamond-pearl-holo-10` · checked 2026-12-07 · Alt, eBay (90-day)
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $455
-- **PSA 8**: 4 sales, newest 2026-11-05 at $150
+- **PSA 9**: 4 sales, newest 2026-11-29 at $455
+- **PSA 8**: 9 sales, newest 2026-11-22 at $84
 - **PSA 7**: 1 sale, newest 2026-10-22 at $76
 
 ## 2007 Pokémon Diamond & Pearl Mismagius #10 Reverse Holo
