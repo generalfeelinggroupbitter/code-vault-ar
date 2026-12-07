@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2970 cards, 48314 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2971 cards, 48393 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20617,6 +20617,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gallade-4-lv-x-japanese-half-deck-holo` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-10-16 at $70
+
+## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Charizard #92 Holo
+`charizard-japanese-intense-fight-in-the-destroyed-sky-92-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 31 sales, newest 2026-10-18 at $9,300
+- **PSA 9**: 27 sales, newest 2026-12-06 at $865
+- **PSA 8**: 14 sales, newest 2026-11-21 at $625
+- **CGC 9.5**: 1 sale, newest 2026-08-30 at $633
+- **CGC 9**: 2 sales, newest 2026-11-01 at $750
+- **CGC 8**: 1 sale, newest 2025-12-14 at $139
+- **BGS 9.5**: 1 sale, newest 2026-10-18 at $1,391
+- **BGS 9**: 1 sale, newest 2026-10-20 at $937
+- **BGS 8**: 1 sale, newest 2026-09-30 at $416
 
 ## 2008 Pokémon Japanese Promo Domino's Pizza Snorlax Lv.X #127 Holo
 `snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-05 · -
