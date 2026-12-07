@@ -35,6 +35,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-11-30",
+   "g": "PSA 3",
+   "usd": 1484.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-11-26",
    "g": "PSA 10",
    "usd": 17400.0,
@@ -101,6 +107,12 @@
    "v": "eBay (auction, 4 bids)"
   },
   {
+   "d": "2026-10-30",
+   "g": "PSA 3",
+   "usd": 1550.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-10-29",
    "g": "PSA 9",
    "usd": 4620.0,
@@ -135,6 +147,12 @@
    "g": "BGS 8",
    "usd": 3650.0,
    "v": "eBay (auction, 31 bids)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 3",
+   "usd": 1700.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-10-04",
@@ -467,6 +485,12 @@
    "v": "eBay (auction, 38 bids)"
   },
   {
+   "d": "2026-01-22",
+   "g": "PSA 1",
+   "usd": 500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-01-19",
    "g": "PSA 9",
    "usd": 3383.0,
@@ -495,6 +519,12 @@
    "g": "PSA 10",
    "usd": 7251.0,
    "v": "eBay (auction, 6 bids)"
+  },
+  {
+   "d": "2026-01-12",
+   "g": "PSA 4",
+   "usd": 1250.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-12-28",
@@ -605,6 +635,18 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-07-15",
+   "g": "PSA 2",
+   "usd": 425.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-02",
+   "g": "PSA 4",
+   "usd": 475.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-06-24",
    "g": "PSA 10",
    "usd": 3520.0,
@@ -671,14 +713,26 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2024-11-29",
+   "g": "PSA 4",
+   "usd": 232.88,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2024-06-13",
    "g": "PSA 10",
    "usd": 2000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-05-19",
+   "g": "PSA 4",
+   "usd": 281.0,
+   "v": "eBay (auction)"
   }
  ],
  "noSales": [],
- "note": "Japanese Mysterious Mountains (e-Card), card 044/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 8 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
+ "note": "Japanese Mysterious Mountains (e-Card), card 044/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 8 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source. PSA 4/3/2/1 (7 Dec): eBay 3yr sold, rows that say 1st Edition only; #043 (a different Gengar card), swirl (PSA 4 $1,000 on 17 Jan 2026) and unlimited rows left out. PSA 3 $1,484-$1,700 (Oct-Nov 2026) and PSA 4 $1,250 (12 Jan 2026) are >2x the 2024-25 sales ($230-$475), kept; lot pages not checked.",
  "sources": [
   "Fanatics Collect",
   "Goldin",
@@ -687,11 +741,11 @@
   "Alt"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
+  "Goldin",
   "Heritage",
-  "Alt"
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",

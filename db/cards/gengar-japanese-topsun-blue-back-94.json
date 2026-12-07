@@ -22,7 +22,7 @@
  ],
  "asOf": "2026-12-05",
  "why": "set",
- "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
+ "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far. PSA 7/6/5 (7 Dec): eBay 3yr sold; Mewtwo and Magikarp rows from the same search left out. PSA 7 $530 (26 Sep 2026), PSA 6 $250 (3 Sep 2026), PSA 5 $450 (2 Nov 2026) and $200 (21 Aug 2026) are >2x the 2025 sales, kept; lot pages not checked.",
  "sales": [
   {
    "d": "2026-11-16",
@@ -37,16 +37,40 @@
    "v": "Fanatics (auction, incl. buyer's premium)"
   },
   {
+   "d": "2026-11-02",
+   "g": "PSA 5",
+   "usd": 450.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-19",
    "g": "PSA 9",
    "usd": 2760,
    "v": "Fanatics (auction, incl. buyer's premium)"
   },
   {
+   "d": "2026-09-26",
+   "g": "PSA 7",
+   "usd": 530.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-09-14",
    "g": "PSA 10",
    "usd": 30600,
    "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 6",
+   "usd": 250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-21",
+   "g": "PSA 5",
+   "usd": 200.0,
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-05-03",
@@ -61,6 +85,36 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-01-29",
+   "g": "PSA 7",
+   "usd": 139.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-27",
+   "g": "PSA 6",
+   "usd": 115.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-04",
+   "g": "PSA 6",
+   "usd": 145.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-15",
+   "g": "PSA 7",
+   "usd": 107.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-04",
+   "g": "PSA 5",
+   "usd": 140.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-10-06",
    "g": "PSA 10",
    "usd": 3600,
@@ -73,10 +127,82 @@
    "v": "Fanatics (auction, incl. buyer's premium)"
   },
   {
+   "d": "2025-09-12",
+   "g": "PSA 6",
+   "usd": 100.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-21",
+   "g": "PSA 7",
+   "usd": 164.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-05",
+   "g": "PSA 7",
+   "usd": 105.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-13",
+   "g": "PSA 6",
+   "usd": 85.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-06-02",
    "g": "CGC 8",
    "usd": 96,
    "v": "Fanatics (auction, incl. buyer's premium)"
+  },
+  {
+   "d": "2025-05-28",
+   "g": "PSA 7",
+   "usd": 140.89,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-13",
+   "g": "PSA 6",
+   "usd": 50.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-13",
+   "g": "PSA 5",
+   "usd": 96.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-18",
+   "g": "PSA 7",
+   "usd": 86.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-09-12",
+   "g": "PSA 5",
+   "usd": 40.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-22",
+   "g": "PSA 5",
+   "usd": 25.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-27",
+   "g": "PSA 5",
+   "usd": 62.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-13",
+   "g": "PSA 6",
+   "usd": 149.99,
+   "v": "eBay (auction)"
   }
  ]
 }
