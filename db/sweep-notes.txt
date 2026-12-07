@@ -1,3 +1,6 @@
+=== OWNER PRIORITY 6 (7 Dec 2026, 13:25 SGT) - NEVER FLAG OR SKIP A PLATFORM SALE ===
+RULE (owner: "Don't ignore, just add. If it's from the platforms it's real, just add"): every completed sale shown by Alt, eBay, Goldin, Fanatics or Heritage is REAL. SAVE IT, however high or low it looks. NEVER add "x": "outlier" to a sale and never leave one out. This replaces the "more than 20x ... outlier" sentence in your shift prompt. A short note in the card's "note" field is fine for a sale more than 2x the next-lower one (lot page checked or not), but the sale itself is always saved without any flag. Skip only rows that are clearly not this exact card (other edition, lot of several cards, signed/AUTO, listing or asking price, unpaid).
+=========================================================================================================
 === OWNER PRIORITY 5 (7 Dec 2026, 13:30 SGT) - BEST OFFER SALES COUNT. READ FIRST ===
 WHY: the owner's Rayquaza Gold Star PSA 8 was missing the Apr 3, 2026 $20,000 and Mar 2, 2026 $12,750 sales. Alt lists them as "Best offer"; an earlier shift left best-offer rows out. An accepted best offer is a real sale at a real price.
 RULE: from now on SAVE every Alt "Best offer" row exactly like Auction and Buy now rows: v = 'Alt-reported eBay (best offer)' (venue per the Alt logo). Never write "best-offer rows left out" in a note again.
