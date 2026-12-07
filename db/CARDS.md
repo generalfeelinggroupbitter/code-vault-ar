@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 47591 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 47771 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19075,18 +19075,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Charizard Holo #3
 `charizard-secret-wonders-3-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $60,100
-- **PSA 9**: 11 sales, newest 2026-11-29 at $2,400
-- **PSA 8**: 10 sales, newest 2026-12-03 at $621
+- **PSA 10**: 15 sales, newest 2026-11-11 at $60,100
+- **PSA 9**: 54 sales, newest 2026-11-29 at $2,400
+- **PSA 8**: 75 sales, newest 2026-12-03 at $621
 - **PSA 7**: 2 sales, newest 2026-11-23 at $650
 - **PSA 6**: 1 sale, newest 2026-10-01 at $226
 - **PSA 4**: 1 sale, newest 2026-12-01 at $100
 - **PSA 1**: 1 sale, newest 2026-10-22 at $176
-- **CGC 10**: 1 sale, newest 2026-11-08 at $5,520
-- **CGC 9**: 3 sales, newest 2026-12-02 at $811
-- **CGC 8.5**: 2 sales, newest 2026-12-06 at $360
-- **CGC 8**: 2 sales, newest 2026-11-29 at $449
-- **BGS 9**: 1 sale, newest 2026-11-11 at $1,026
+- **CGC 10**: 7 sales, newest 2026-11-08 at $5,520
+- **CGC 9.5**: 1 sale, newest 2026-07-30 at $943
+- **CGC 9**: 14 sales, newest 2026-12-02 at $811
+- **CGC 8.5**: 13 sales, newest 2026-12-06 at $360
+- **CGC 8**: 15 sales, newest 2026-11-29 at $449
+- **BGS 9.5**: 2 sales, newest 2026-06-17 at $2,900
+- **BGS 9**: 8 sales, newest 2026-11-11 at $1,026
+- **BGS 8.5**: 6 sales, newest 2026-10-28 at $1,100
+- **PSA 8.5**: 2 sales, newest 2026-09-29 at $1,249
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Entei #4 Cracked Ice Holo
 `entei-secret-wonders-cracked-ice-holo-4` · checked 2026-12-07 · -
