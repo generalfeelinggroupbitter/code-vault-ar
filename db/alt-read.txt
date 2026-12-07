@@ -174,3 +174,9 @@ wartortle-japanese-base-set-no-rarity-8 | PSA 8 | ALT-READ | 2026-12-07
 wartortle-japanese-base-set-no-rarity-8 | BGS 8.5 | ALT-READ | 2026-12-07
 wartortle-japanese-base-set-no-rarity-8 | BGS 8 | ALT-READ | 2026-12-07
 wartortle-japanese-base-set-no-rarity-8 | ALT-DONE | 2026-12-07
+charmander-japanese-base-set-no-rarity-4 | PSA 10 | ALT-READ | 2026-12-07
+charmander-japanese-base-set-no-rarity-4 | PSA 9 | ALT-READ | 2026-12-07
+charmander-japanese-base-set-no-rarity-4 | PSA 8.5 | ALT-READ | 2026-12-07
+charmander-japanese-base-set-no-rarity-4 | PSA 8 | ALT-READ | 2026-12-07
+charmander-japanese-base-set-no-rarity-4 | BGS 8.5 | ALT-READ | 2026-12-07
+charmander-japanese-base-set-no-rarity-4 | ALT-DONE | 2026-12-07

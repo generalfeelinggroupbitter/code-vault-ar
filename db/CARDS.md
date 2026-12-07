@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42252 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42286 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1055,11 +1055,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 15 sales, newest 2026-11-19 at $2,000
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charmander #004
-`charmander-japanese-base-set-no-rarity-4` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
+`charmander-japanese-base-set-no-rarity-4` · checked 2026-12-07 · Fanatics Collect, Alt, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-11-22 at $15,019
-- **PSA 9**: 4 sales, newest 2026-11-15 at $1,443
-- **PSA 8**: 10 sales, newest 2026-11-01 at $562
+- **PSA 9**: 21 sales, newest 2026-11-15 at $1,443
+- **PSA 8**: 27 sales, newest 2026-11-01 at $562
 - **PSA 7**: 6 sales, newest 2026-10-31 at $350
 - **PSA 6**: 5 sales, newest 2026-11-02 at $216
 - **PSA 5**: 11 sales, newest 2026-12-01 at $200
