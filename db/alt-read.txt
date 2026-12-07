@@ -1770,3 +1770,27 @@ glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-
 glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | CGC 8.5 | ALT-READ | 2026-12-08
 glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08
 glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt; BL not read)
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | PSA 10 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | PSA 9 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | PSA 8 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | CGC 9 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 9.5 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 9 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 8.5 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | BGS 8 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | CGC 10 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | CGC 8.5 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | PSA 10 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | PSA 9 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | PSA 8 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS 10 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS 9 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS 9.5 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | BGS 8 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 10 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 9 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 8.5 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ALT-DONE | 2026-12-08 (new card; all PSA/BGS/CGC chips on Alt)
