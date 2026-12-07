@@ -231,6 +231,15 @@ def sanity(c):
     return flags
 
 
+def unaccounted(c):
+    """Grades that look like they should have sales but have neither a sale nor a noSales mark (owner, 7 Dec 2026: a card is only
+    properly checked when EVERY grade is accounted for). With a pop report: every PSA grade 10..1 that has pop. Without: PSA 10 to 5."""
+    have = {str(x.get("g")) for x in c.get("sales", [])}; none = set(c.get("noSales") or [])
+    pops = {str(p[0]) for p in (c.get("pop") or []) if p and p[1]}
+    ladder = [f"PSA {g}" for g in ("10", "9", "8", "7", "6", "5", "4", "3", "2", "1")]
+    want = [g for g in ladder if g in pops] if pops else ladder[:6]
+    return [g for g in want if g not in have and g not in none]
+
 def grades_of(c):
     gs = []
     for s in c.get("sales", []):
@@ -369,6 +378,8 @@ def main(a):
                     continue
                 save(path, out)
                 print(f"saved {n['id']}: {len(out['sales'])} sales, grades {', '.join(grades_of(out)) or '-'}")
+                _u = unaccounted(out)
+                if _u and out.get("sales"): print(f"UNACCOUNTED {n['id']}: {', '.join(_u)} have no sale and are not in noSales. Search the Alt card page and eBay for each one and add the sales, or list the grade in noSales once searched. The card is NOT fully checked.")
         idx = build_index()
         print(f"index: {idx['count']} cards")
         return 1 if bad else 0
@@ -395,6 +406,18 @@ def main(a):
         cert = a[a.index("--cert") + 1] if "--cert" in a else ""
         c, how = find(a[1], cert)
         print(f"{c['id']} ({how})" if c else "no match")
+        return 0
+    if cmd == "unaccounted":   # the FULL CHECK queue: owner's scanned/vault cards first, then by highest sale
+        n = int(a[1]) if len(a) > 1 and a[1].isdigit() else 30
+        rows = []
+        for f in glob.glob(os.path.join(CARDS, "*.json")):
+            c = json.load(open(f, encoding="utf-8")); u = unaccounted(c)
+            if u and c.get("sales"):
+                top = max(float(x.get("usd", 0)) for x in c["sales"])
+                rows.append((0 if c.get("why") in ("scan", "vault") or c.get("certs") else 1, -top, c["id"], u))
+        rows.sort()
+        print(f"{len(rows)} cards have grades with no sale and no noSales mark (top ${-rows[0][1]:,.0f} first)" if rows else "every card is fully accounted for")
+        for _, t, cid, u in rows[:n]: print(f"{cid}\ttop ${-t:,.0f}\tmissing: {', '.join(u)}")
         return 0
     if cmd == "gaps":
         SITES = ["Alt", "eBay", "Goldin", "Heritage", "Fanatics"]
