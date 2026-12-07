@@ -78,5 +78,47 @@
   }
  ],
  "note": "High-price notes: PSA 10 $8,400 on 2026-09-21 is more than 2x the next-lower PSA 10 sale ($1,175), lot page not checked | PSA 10 $4,050 on 2026-07-12 is more than 2x the next-lower PSA 10 sale ($1,175), lot page not checked",
- "asOf": "2026-12-06"
+ "asOf": "2026-12-08",
+ "pop": [
+  [
+   "PSA 10",
+   48
+  ],
+  [
+   "PSA 9",
+   241
+  ],
+  [
+   "PSA 8",
+   219
+  ],
+  [
+   "PSA 7",
+   100
+  ],
+  [
+   "PSA 6",
+   60
+  ],
+  [
+   "PSA 5",
+   29
+  ],
+  [
+   "PSA 4",
+   10
+  ],
+  [
+   "PSA 3",
+   4
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   27
+  ]
+ ]
 }

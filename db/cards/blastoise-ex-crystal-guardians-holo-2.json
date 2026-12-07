@@ -117,6 +117,48 @@
    "v": "Goldin (auction)"
   }
  ],
- "asOf": "2026-12-06",
- "note": "High-price notes: PSA 7 $400 on 2026-12-04 is more than 2x the next-lower PSA 7 sale ($80), lot page not checked | PSA 10 $15,000 on 2026-10-30 is more than 2x the next-lower PSA 10 sale ($384), lot page not checked PSA 7 $400 on 2026-12-04 is more than 2x the next sale, lot page not checked PSA 10 $15,000 on 2026-10-30 is more than 2x the next sale, lot page not checked"
+ "asOf": "2026-12-08",
+ "note": "High-price notes: PSA 7 $400 on 2026-12-04 is more than 2x the next-lower PSA 7 sale ($80), lot page not checked | PSA 10 $15,000 on 2026-10-30 is more than 2x the next-lower PSA 10 sale ($384), lot page not checked PSA 7 $400 on 2026-12-04 is more than 2x the next sale, lot page not checked PSA 10 $15,000 on 2026-10-30 is more than 2x the next sale, lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   61
+  ],
+  [
+   "PSA 9",
+   426
+  ],
+  [
+   "PSA 8",
+   582
+  ],
+  [
+   "PSA 7",
+   485
+  ],
+  [
+   "PSA 6",
+   312
+  ],
+  [
+   "PSA 5",
+   225
+  ],
+  [
+   "PSA 4",
+   70
+  ],
+  [
+   "PSA 3",
+   48
+  ],
+  [
+   "PSA 2",
+   27
+  ],
+  [
+   "PSA 1",
+   124
+  ]
+ ]
 }

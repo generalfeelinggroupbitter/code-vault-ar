@@ -72,6 +72,48 @@
    "v": "Heritage (auction)"
   }
  ],
- "asOf": "2026-12-06",
- "note": "High-price notes: PSA 8 $162 on 2026-11-23 is more than 2x the next-lower PSA 8 sale ($64), lot page not checked"
+ "asOf": "2026-12-08",
+ "note": "High-price notes: PSA 8 $162 on 2026-11-23 is more than 2x the next-lower PSA 8 sale ($64), lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   69
+  ],
+  [
+   "PSA 9",
+   179
+  ],
+  [
+   "PSA 8",
+   147
+  ],
+  [
+   "PSA 7",
+   85
+  ],
+  [
+   "PSA 6",
+   68
+  ],
+  [
+   "PSA 5",
+   36
+  ],
+  [
+   "PSA 4",
+   11
+  ],
+  [
+   "PSA 3",
+   3
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   21
+  ]
+ ]
 }
