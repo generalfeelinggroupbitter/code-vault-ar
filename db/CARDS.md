@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51408 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51413 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24633,9 +24633,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-11 at $1,675
 
 ## Pokémon Japanese Diamond & Pearl Temple Of Anger Kingdra Holo #134
-`kingdra-japanese-diamond-pearl-temple-of-anger-holo-134` · checked 2026-12-07 · -
+`kingdra-japanese-diamond-pearl-temple-of-anger-holo-134` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $500
+- **PSA 10**: 6 sales, newest 2026-10-12 at $500
+- **PSA 9**: 1 sale, newest 2026-08-06 at $72
 
 ## Pokémon SV Black Star Promo #011 Arcanine
 `arcanine-sv-black-star-promo-011-holo` · checked 2026-12-07 · -

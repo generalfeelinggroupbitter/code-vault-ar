@@ -24,11 +24,41 @@
    "g": "PSA 10",
    "usd": 430.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-05-27",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 9",
+   "usd": 72,
+   "v": "Alt-reported Alt (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-08"
 }
