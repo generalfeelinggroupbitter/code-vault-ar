@@ -45,16 +45,77 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-05-28",
+   "g": "PSA 10",
+   "usd": 119000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 7",
+   "usd": 6499.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-22",
+   "g": "PSA 7",
+   "usd": 5500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-04-13",
    "g": "PSA 9",
    "usd": 11300,
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-01-13",
+   "g": "PSA 10",
+   "usd": 42690.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 7",
+   "usd": 3000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-09",
+   "g": "PSA 5",
+   "usd": 1950.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-04-13",
+   "g": "PSA 10",
+   "usd": 15988.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-03-11",
    "g": "PSA 6",
    "usd": 1199.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-28",
+   "g": "PSA 7",
+   "usd": 1100.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-17",
+   "g": "PSA 10",
+   "usd": 10600.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-04-24",
+   "g": "PSA 5",
+   "usd": 760.0,
+   "v": "eBay (fixed price)"
   }
- ]
+ ],
+ "note": " PSA 10/7/5 (7 Dec): eBay 3yr sold, unlimited card: rows saying 1st Ed and a damaged-slab row left out; rows without '1st' kept as unlimited. PSA 10 $119,000 (28 May 2026, fixed price, 'Ued' title) is >2x the $42,690 sale of 13 Jan 2026 and PSA 7 $5,500-$6,500 (Apr-May 2026) are >2x the Jan 2026 $3,000, all kept; lot pages and best-offer status not checked. Alt, Goldin, Fanatics, Heritage not opened this shift."
 }

@@ -34,6 +34,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-01",
+   "g": "PSA 6",
+   "usd": 120.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-26",
    "g": "PSA 8",
    "usd": 312.0,
@@ -70,6 +76,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-09-03",
+   "g": "PSA 6",
+   "usd": 50.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-05-18",
    "g": "PSA 9",
    "usd": 372.0,
@@ -82,10 +94,22 @@
    "v": "Fanatics (buy now)"
   },
   {
+   "d": "2026-03-01",
+   "g": "PSA 6",
+   "usd": 36.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-01-13",
    "g": "PSA 8",
    "usd": 51.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-29",
+   "g": "PSA 6",
+   "usd": 45.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-02-16",
@@ -98,6 +122,12 @@
    "g": "PSA 10",
    "usd": 1020.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2024-06-06",
+   "g": "PSA 6",
+   "usd": 7.5,
+   "v": "eBay (auction)"
   },
   {
    "d": "2023-06-26",
@@ -120,5 +150,5 @@
   "eBay"
  ],
  "asOf": "2026-12-05",
- "note": "High-price note: PSA 10 $26,400 (2026-10-19) and $16,800 (2026-09-21) Fanatics are more than 2x the next-lower sale of the same grade ($5,160 on 2026-10-26 is lower than both, earlier $4,400 May 2026); read from the Fanatics sales list, lot page not checked."
+ "note": "High-price note: PSA 10 $26,400 (2026-10-19) and $16,800 (2026-09-21) Fanatics are more than 2x the next-lower sale of the same grade ($5,160 on 2026-10-26 is lower than both, earlier $4,400 May 2026); read from the Fanatics sales list, lot page not checked. PSA 6 (7 Dec): eBay 3yr sold; a Flareon+Jolteon+Vaporeon 3-card lot row left out. PSA 6 $120 (1 Nov 2026) is >2x the other 2026 sales ($36-$50), kept; lot page not checked."
 }

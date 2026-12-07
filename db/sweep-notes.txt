@@ -627,27 +627,8 @@ FULL CHECK shift 7 Dec ~10:43-10:55 SGT: NOT fully checked: naruto-ccg-promo-pr0
 SHIFT 7 Dec 11:13-11:28 SGT (:13 shift): NO cards done. Priority 4 card 1 (charizard-japanese-base-set-no-rarity-6-holo) NOT finished: Alt search by typed keystrokes only returns marketplace listings (/itm/<id>/external, which give 'Error loading asset' on /research); could not reach the card-level page this time (no card-level link visible after scrolling to the bottom). Try the autocomplete dropdown suggestion or a card-level result lower on the page. Browser/search start-up used ~14 min. Nothing saved.
 
 SHIFT 7 Dec 11:43-12:03 SGT (:13 shift, 25-min Miner): 19 cards FULL-CHECKED from the unaccounted queue (see FULL-CHECKED lines + git log). Method that worked: Alt card page unreachable (/itm/<id>/research gives Error loading asset), so used eBay 3-yr sold per grade (search "<card> psa N", JS read of tr rows, skip swirl/truncated dates/other versions) plus Alt https://alt.xyz/browse?query=<card>&soldListings=true (navigate, wait ~28 s, scroll collect a[href*="/itm/"] parent text; shows sold Auction/Buy now rows with grade, price, date; no card page needed). Priority 4 (anchor-gaps) NOT started this shift. Next in queue: ramos-select-la-liga-2023-white-sparkle-183, naruto-ccg-promo-pr061-gen-con-indy (Alt-only gaps), then run dbtool unaccounted 30.
-FULL-CHECKED tyranitar-ex-ex-unseen-forces-holo-111 2026-12-07
-FULL-CHECKED squirtle-legendary-collection-reverse-holo-95 2026-12-07
-FULL-CHECKED shining-kabutops-japanese-neo-destiny-holo-141 2026-12-07
-FULL-CHECKED charizard-ex-ex-firered-leafgreen-holo-105 2026-12-07
-FULL-CHECKED latias-japanese-clash-of-the-blue-sky-gold-star-1st-edition-065 2026-12-07
-FULL-CHECKED shining-steelix-japanese-neo-destiny-holo-208 2026-12-07
-FULL-CHECKED alakazam-base-set-1st-edition-holo-1 2026-12-07
-FULL-CHECKED rockets-mewtwo-ex-ex-team-rocket-returns-holo-99 2026-12-07
-FULL-CHECKED gyarados-japanese-holon-phantoms-gold-star-1st-edition-008 2026-12-07
-FULL-CHECKED charmander-ex-crystal-guardians-reverse-holo-48 2026-12-07
-FULL-CHECKED moltres-majestic-dawn-holo-10 2026-12-07
-FULL-CHECKED darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo 2026-12-07
-FULL-CHECKED tyranitar-aquapolis-holo-h28 2026-12-07
-FULL-CHECKED charmeleon-stormfront-secret-rare-holo 2026-12-07
-FULL-CHECKED ampharos-aquapolis-holo-h1 2026-12-07
 SHIFT 7 Dec 12:13-12:33 SGT (:13 shift): 24 cards FULL-CHECKED (naruto-pr061, ramos-183, clefairy-1st-5, magikarp129, regice90, mewtwo150, surfing-pikachu, tyranitar111, ho-oh27, torchic020, treecko011, gyarados6, machamp68, piplup15, regirock91, squirtle95, kabutops141, charizard-ex105, latias065, steelix208, alakazam1, rockets-mewtwo99, gyarados-holon008, charmander-ex48, moltres10, darkrai-dp19, tyranitar-aquapolis-h28, charmeleon-stormfront, ampharos-h1). Method: eBay research 3yr sold per card (one broad 'psa' query plus 'psa N' query for missing grades; 1st Ed rows only; SWIRL/other-language/lot/unlabelled-edition rows left out). Alt opened only for Naruto and Clefairy (query often drops). Torchic 020 PSA 8 and Treecko 011 PSA 7 eBay rows do not say 1st Ed so are noSales (Alt not opened). Priority 4 (anchor-gaps) still NOT started: it needs the Alt card page. Next in queue: latias-ex-ex-dragon-holo-93, mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033, rayquaza-ex-holon-phantoms-holo-16.
-FULL-CHECKED latias-ex-ex-dragon-holo-93 2026-12-07
-FULL-CHECKED mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033 2026-12-07
-FULL-CHECKED rayquaza-ex-holon-phantoms-holo-16 2026-12-07
-FULL-CHECKED gengar-japanese-web-holo-47 2026-12-07
-FULL-CHECKED gengar-japanese-web-1st-edition-holo-47 2026-12-07
+SHIFT 7 Dec 12:43-13:02 SGT (:43 shift, 25-min Miner): 20 cards FULL-CHECKED (latias-ex-93, mudkip-gold-star-1st-033, rayquaza-ex-holon-16, gengar-web-47 unlimited + 1st, latios-gold-star-066, zapdos-1st-16, umbreon-vmax-215, gengar-mm-44 unlimited + 1st, hitmonchan-1st-7, chansey-ex-96, arcanine-h2, gengar-topsun-94, poliwrath-1st-13, torchic-cg-66, blissey-ex-101, flareon-pop3-2, charizard-df-gold-star-052, pikachu-holon-gold-star-104). Method: eBay research 3yr sold, ONE QUERY PER MISSING GRADE ('<card words> psa N', limit 50), read by JS with a per-row regex; unlimited cards keep rows without '1st', 1st Ed cards keep only rows that say 1st; swirl/foreign/lot/other-number rows left out. Alt was NOT opened (card page unreachable per earlier shifts), nor Goldin/Fanatics/Heritage, so 'searched' only lists eBay for the new grades; cards with a top sale of $500+ still owe those sites. Warnings from dbtool to look at: zapdos-1st-16 PSA 1 ($530) above PSA 2 ($329); hitmonchan-1st-7 PSA 1 above PSA 4 and PSA 5 $31 row (kept, flagged). Priority 4 (anchor-gaps) still NOT started (needs Alt card page). Next in queue: mewtwo-ex-delta-species-reverse-holo-12, deoxys-ex-holon-phantoms-reverse-holo-4, rayquaza-ex-delta-species-reverse-holo-13.
 FULL-CHECKED latios-japanese-clash-of-the-blue-sky-gold-star-066 2026-12-07
 FULL-CHECKED zapdos-base-set-1st-edition-holo-16 2026-12-07
 FULL-CHECKED umbreon-vmax-evolving-skies-alt-art-215 2026-12-07
@@ -660,3 +641,6 @@ FULL-CHECKED gengar-japanese-mysterious-mountains-1st-edition-holo-44 2026-12-07
 FULL-CHECKED poliwrath-base-set-1st-edition-holo-13 2026-12-07
 FULL-CHECKED torchic-ex-crystal-guardians-reverse-holo-66 2026-12-07
 FULL-CHECKED blissey-ex-ex-unseen-forces-holo-101 2026-12-07
+FULL-CHECKED flareon-pop-series-3-holo-2 2026-12-07
+FULL-CHECKED charizard-japanese-dragon-frontiers-gold-star-052 2026-12-07
+FULL-CHECKED pikachu-ex-holon-phantoms-gold-star-104 2026-12-07

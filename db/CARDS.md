@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 35648 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 35704 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17707,6 +17707,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-02-12 at $6,800
 - **PSA 7**: 1 sale, newest 2026-04-23 at $7,000
 - **PSA 6**: 2 sales, newest 2026-11-30 at $8,400
+- **PSA 5**: 41 sales, newest 2026-11-08 at $10,100
 - **PSA 1**: 1 sale, newest 2026-11-30 at $3,360
 - **CGC 9**: 3 sales, newest 2025-12-13 at $8,438
 - **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $16,920
@@ -18492,9 +18493,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo Unlimited
 `charizard-japanese-dragon-frontiers-gold-star-052` · checked 2026-12-05 · -
 
+- **PSA 10**: 4 sales, newest 2026-05-28 at $119,000
 - **PSA 9**: 2 sales, newest 2026-11-11 at $26,000
 - **PSA 8**: 1 sale, newest 2026-11-23 at $8,700
+- **PSA 7**: 4 sales, newest 2026-05-17 at $6,500
 - **PSA 6**: 1 sale, newest 2025-03-11 at $1,200
+- **PSA 5**: 2 sales, newest 2025-12-09 at $1,950
 - **PSA 4**: 1 sale, newest 2026-10-22 at $6,000
 
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Mew #015 Holo 1st Edition
@@ -18593,6 +18597,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-02 at $1,350
 - **PSA 8**: 2 sales, newest 2026-10-26 at $312
 - **PSA 7**: 1 sale, newest 2026-09-10 at $87
+- **PSA 6**: 5 sales, newest 2026-11-01 at $120
 - **PSA 5**: 1 sale, newest 2026-09-30 at $65
 
 ## 2006 Pokémon POP Series 3 Ho-Oh ex #17 Holo
