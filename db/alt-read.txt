@@ -916,3 +916,17 @@ steelix-heartgold-soulsilver-unleashed-87-holo | CGC 9 | ALT-READ | 2026-12-07
 steelix-heartgold-soulsilver-unleashed-87-holo | CGC 8.5 | ALT-READ | 2026-12-07
 steelix-heartgold-soulsilver-unleashed-87-holo | CGC 8 | ALT-READ | 2026-12-07
 steelix-heartgold-soulsilver-unleashed-87-holo | ALT-DONE | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | PSA 10 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | PSA 9 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | PSA 8.5 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | PSA 8 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | BGS 9 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | BGS 8.5 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | BGS 8 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | CGC 10 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | CGC 9.5 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | CGC 9 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | CGC 8.5 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | CGC 8 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | CGC 5.5 | ALT-READ | 2026-12-07
+leafeon-lv-x-majestic-dawn-99 | ALT-DONE | 2026-12-07

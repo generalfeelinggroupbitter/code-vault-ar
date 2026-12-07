@@ -468,6 +468,54 @@
    "g": "PSA 6",
    "usd": 700.0,
    "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-05-13",
+   "g": "PSA 9",
+   "usd": 4850,
+   "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "PSA 7",
+   "usd": 700,
+   "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-03-14",
+   "g": "PSA 6",
+   "usd": 498.98,
+   "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-01-13",
+   "g": "PSA 5",
+   "usd": 245,
+   "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-07-15",
+   "g": "BGS 8.5",
+   "usd": 557,
+   "v": "eBay sold (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "CGC 7",
+   "usd": 1575,
+   "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "CGC 7",
+   "usd": 355.01,
+   "v": "eBay sold (auction)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "CGC 7.5",
+   "usd": 535,
+   "v": "eBay sold (fixed price)"
   }
  ],
  "searched": [
