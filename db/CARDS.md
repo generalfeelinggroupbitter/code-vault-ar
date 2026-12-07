@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 46238 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 46897 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -691,14 +691,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-30 at $20
 
 ## 1996 Pokémon Japanese Base Set Charizard #006 Holo
-`charizard-japanese-base-set-6-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
+`charizard-japanese-base-set-6-holo` · checked 2026-12-07 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
 > ⚠️ PSA 2 sells above PSA 3 ($481 vs $318): check those sales are this card and grade
 
-- **PSA 10**: 13 sales, newest 2026-11-30 at $30,600
-- **PSA 9**: 14 sales, newest 2026-11-29 at $1,750
-- **PSA 8**: 7 sales, newest 2026-11-16 at $1,140
+- **PSA 10**: 75 sales, newest 2026-12-06 at $28,200
+- **PSA 9**: 253 sales, newest 2026-12-03 at $2,642
+- **PSA 8**: 212 sales, newest 2026-12-06 at $995
 - **PSA 7**: 10 sales, newest 2026-11-10 at $690
-- **PSA 6**: 6 sales, newest 2026-11-30 at $450
+- **PSA 6**: 150 sales, newest 2026-12-06 at $402
 - **PSA 5**: 4 sales, newest 2026-11-29 at $420
 - **PSA 4**: 2 sales, newest 2026-11-04 at $312
 - **PSA 3**: 3 sales, newest 2026-11-23 at $312
@@ -717,6 +717,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 2 sales, newest 2026-11-23 at $312
 - **CGC 6.5**: 1 sale, newest 2026-04-30 at $512
 - **CGC Perfect 10**: 1 sale, newest 2024-02-17 at $8,125
+- **PSA 8.5**: 9 sales, newest 2026-11-19 at $2,000
 
 ## 1996 Pokémon Japanese Base Set Clefairy #035 Holo
 `clefairy-japanese-base-set-35-holo` · checked 2026-12-03 · Fanatics Collect, Heritage
