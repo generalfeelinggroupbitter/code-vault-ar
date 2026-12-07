@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2947 cards, 44669 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2947 cards, 44670 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20693,6 +20693,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 3 sales, newest 2026-12-02 at $150
 - **CGC 9**: 1 sale, newest 2026-10-04 at $1,000
 - **CGC 8.5**: 3 sales, newest 2026-12-03 at $260
+- **BGS 9**: 1 sale, newest 2026-11-29 at $460
 - **BGS 8**: 1 sale, newest 2026-10-14 at $350
 
 ## 2009 Pokémon Platinum Supreme Victors Rayquaza C Lv.X Holo #146
