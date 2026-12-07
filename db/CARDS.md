@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2968 cards, 45241 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2968 cards, 45384 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19061,9 +19061,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon Diamond & Pearl Torterra Lv.X #122 Holo
 `torterra-lv-x-diamond-pearl-holo-122` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $7,200
-- **PSA 8**: 1 sale, newest 2026-10-08 at $700
+- **PSA 10**: 19 sales, newest 2026-12-06 at $7,500
+- **PSA 9**: 17 sales, newest 2026-11-08 at $1,525
+- **PSA 8**: 38 sales, newest 2026-11-29 at $248
+- **PSA 7**: 46 sales, newest 2026-11-15 at $174
+- **PSA 5**: 3 sales, newest 2026-11-28 at $61
 - **PSA 4**: 1 sale, newest 2026-12-06 at $86
+- **PSA 1**: 4 sales, newest 2026-12-02 at $100
+- **CGC 10**: 1 sale, newest 2026-10-23 at $2,500
+- **CGC 9**: 4 sales, newest 2026-10-23 at $571
+- **CGC 8.5**: 5 sales, newest 2026-11-22 at $144
+- **CGC 8**: 1 sale, newest 2026-04-14 at $125
+- **BGS 9**: 5 sales, newest 2026-08-31 at $365
+- **BGS 8**: 2 sales, newest 2026-11-14 at $160
+- **PSA 8.5**: 1 sale, newest 2026-08-03 at $338
 
 ## 2007 Pokémon EX Power Keepers Absol ex #92 Holo
 `absol-ex-ex-power-keepers-holo-92` · checked 2026-12-06 · Heritage, eBay, Fanatics
