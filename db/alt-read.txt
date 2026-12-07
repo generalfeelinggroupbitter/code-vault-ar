@@ -1866,3 +1866,18 @@ cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 9 (0 in window)
 cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 8.5 (0 in window) | ALT-READ | 2026-12-08
 cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | CGC 8 (0) | ALT-READ | 2026-12-08
 cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | PSA 10 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | PSA 9 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | PSA 8 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | BGS 9.5 (0 on Alt) | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | BGS 8 (0 on Alt) | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 10 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 9 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 8.5 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ALT-DONE | 2026-12-08 (new card; all PSA/BGS/CGC chips on Alt; BGS no Alt sales)
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo | PSA 10 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo | PSA 9 | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo | PSA 8 (0 in window) | ALT-READ | 2026-12-08
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo | ALT-DONE | 2026-12-08 (all PSA chips on Alt; no BGS/CGC chips)

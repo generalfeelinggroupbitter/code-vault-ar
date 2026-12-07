@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2991 cards, 50821 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2992 cards, 50882 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20788,11 +20788,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-14 at $316
 
-## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf Lv.X Holo
-`azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-07 · -
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf Lv.X 1st Edition Holo
+`azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $2,000
-- **PSA 9**: 1 sale, newest 2026-12-04 at $180
+- **PSA 10**: 19 sales, newest 2026-10-25 at $780
+- **PSA 9**: 17 sales, newest 2026-12-06 at $119
+- **PSA 8**: 10 sales, newest 2026-11-09 at $78
+- **CGC 10**: 2 sales, newest 2026-09-29 at $250
+- **CGC 9.5**: 1 sale, newest 2026-07-13 at $60
+- **CGC 9**: 1 sale, newest 2026-01-20 at $55
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $25
+- **CGC 8**: 1 sale, newest 2026-01-11 at $14
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf Lv.X Holo
+`azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 6 sales, newest 2026-11-19 at $1,066
+- **PSA 9**: 5 sales, newest 2026-12-04 at $180
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Deoxys 1st Edition Holo
 `deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-07 · -
