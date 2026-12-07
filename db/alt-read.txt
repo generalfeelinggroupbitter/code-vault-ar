@@ -2154,3 +2154,5 @@ raichu-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA 10 (11) / 9 (4) / 8
 raichu-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (PSA, BGS and CGC chips all read on Alt)
 tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA 10 (22) / 9 (20) / 8 (3); BGS 9.5 (1); BGS 8 none | ALT-READ | 2026-12-08
 tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (PSA and BGS chips read on Alt; no CGC chips)
+tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | PSA 10 (18) / 9 (4) / 8 (2); BGS chips none in window | ALT-READ | 2026-12-08
+tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ALT-DONE | 2026-12-08 (PSA and BGS chips read on Alt; no CGC chips)

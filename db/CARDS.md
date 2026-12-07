@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 51821 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 51844 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24615,9 +24615,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-12 at $1,327
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Tyranitar 1st Edition Holo
-`tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-07 · -
+`tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $2,845
+- **PSA 10**: 18 sales, newest 2026-11-29 at $1,405
+- **PSA 9**: 4 sales, newest 2026-11-15 at $209
+- **PSA 8**: 2 sales, newest 2026-05-27 at $75
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Ampharos Holo #209
 `ampharos-japanese-diamond-pearl-shining-darkness-holo-209` · checked 2026-12-07 · -
