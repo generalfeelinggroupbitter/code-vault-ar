@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 46011 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 46089 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19084,9 +19084,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Ho-Oh #10 Holo
 `ho-oh-secret-wonders-holo-10` · checked 2026-12-07 · -
 
-- **PSA 9**: 2 sales, newest 2026-10-16 at $4,800
-- **PSA 8**: 2 sales, newest 2026-11-07 at $1,000
+- **PSA 10**: 4 sales, newest 2026-10-29 at $59,611
+- **PSA 9**: 26 sales, newest 2026-12-03 at $1,110
+- **PSA 8**: 26 sales, newest 2026-12-04 at $425
 - **PSA 1**: 1 sale, newest 2026-10-10 at $150
+- **CGC 10**: 3 sales, newest 2026-09-20 at $3,840
+- **CGC 9.5**: 1 sale, newest 2026-05-13 at $295
+- **CGC 9**: 6 sales, newest 2026-11-01 at $750
+- **CGC 8.5**: 10 sales, newest 2026-11-01 at $234
+- **CGC 8**: 3 sales, newest 2026-08-07 at $100
+- **BGS 9**: 1 sale, newest 2026-03-01 at $160
+- **BGS 8**: 1 sale, newest 2026-07-14 at $81
+- **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $4,020
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Ho-Oh #10 Reverse Holo
 `ho-oh-secret-wonders-reverse-holo-10` · checked 2026-12-07 · -
