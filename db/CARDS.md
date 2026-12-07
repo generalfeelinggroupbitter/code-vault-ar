@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2994 cards, 50968 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2994 cards, 50988 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24525,9 +24525,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-23 at $55
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Empoleon Lv.X Holo
-`empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $1,900
+- **PSA 10**: 9 sales, newest 2026-11-08 at $2,425
+- **PSA 9**: 10 sales, newest 2026-10-09 at $330
+- **PSA 8**: 2 sales, newest 2026-10-13 at $204
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Mismagius Holo
 `mismagius-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -

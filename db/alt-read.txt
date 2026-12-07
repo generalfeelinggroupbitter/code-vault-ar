@@ -1902,3 +1902,8 @@ palkia-japanese-diamond-pearl-space-time-creation-holo-523 | PSA 8 | ALT-READ | 
 palkia-japanese-diamond-pearl-space-time-creation-holo-523 | BGS 10 (0 on Alt) | ALT-READ | 2026-12-08
 palkia-japanese-diamond-pearl-space-time-creation-holo-523 | BGS 8.5 (0 on Alt) | ALT-READ | 2026-12-08
 palkia-japanese-diamond-pearl-space-time-creation-holo-523 | ALT-DONE | 2026-12-08 (new card; all PSA/BGS chips on Alt; no CGC chips)
+empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 10 | ALT-READ | 2026-12-08
+empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 9 | ALT-READ | 2026-12-08
+empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 8 | ALT-READ | 2026-12-08
+empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo | BGS 9 (0 on Alt) | ALT-READ | 2026-12-08
+empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt; no CGC chips)
