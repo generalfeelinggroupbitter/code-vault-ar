@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52891 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52933 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20504,14 +20504,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $6,000
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Dialga Lv.X Holo #105
-`dialga-lv-x-great-encounters-105-holo` · checked 2026-12-07 · -
+`dialga-lv-x-great-encounters-105-holo` · checked 2026-12-08 · -
 > ⚠️ PSA 8 sale of $3,513 on 2026-10-05 is far from the usual $760 (left out of the price)
 
-- **PSA 9**: 6 sales, newest 2026-11-29 at $1,410
-- **PSA 8**: 5 sales, newest 2026-11-15 at $630
+- **PSA 10**: 3 sales, newest 2026-10-08 at $138,725
+- **PSA 9**: 18 sales, newest 2026-11-29 at $1,410
+- **PSA 8**: 22 sales, newest 2026-11-15 at $630
 - **PSA 7**: 8 sales, newest 2026-11-29 at $329
 - **PSA 3**: 1 sale, newest 2026-12-01 at $107
-- **BGS 9**: 1 sale, newest 2026-11-11 at $1,009
+- **PSA 1**: 2 sales, newest 2026-05-07 at $80
+- **CGC 9**: 3 sales, newest 2026-05-15 at $450
+- **CGC 8**: 3 sales, newest 2026-05-06 at $350
+- **BGS 9.5**: 1 sale, newest 2026-08-30 at $1,920
+- **BGS 9**: 2 sales, newest 2026-11-11 at $1,009
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Glameow #68 Reverse Holo
 `glameow-great-encounters-reverse-holo-68` · checked 2026-12-07 · -
@@ -20544,7 +20549,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-29 at $55
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Palkia Lv.X Holo #106
-`palkia-lv-x-great-encounters-106-holo` · checked 2026-12-07 · -
+`palkia-lv-x-great-encounters-106-holo` · checked 2026-12-08 · -
 > ⚠️ PSA 7 sells above PSA 8 ($900 vs $534): check those sales are this card and grade
 
 - **PSA 10**: 3 sales, newest 2026-10-08 at $145,116

@@ -2215,3 +2215,7 @@ raichu-lv-x-stormfront-holo-99 | PSA 10 / 9 / 8.5 (0 in window) / 8; BGS 9 (0) /
 raichu-lv-x-stormfront-holo-99 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
 regigigas-lv-x-stormfront-100-holo | PSA 10 / 9 / 8.5 / 8; BGS 9.5 (0) / 9 / 8.5 / 8; CGC 10 / 9 / 8.5 / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
 regigigas-lv-x-stormfront-100-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+dialga-lv-x-great-encounters-105-holo | PSA 10 / 9 / 8.5 (0) / 8 / 1; BGS 9.5 / 9 / 8.5 (0) / 8 (0); CGC 10 (0) / 9.5 (0) / 9 / 8.5 (0) / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
+dialga-lv-x-great-encounters-105-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+palkia-lv-x-great-encounters-106-holo | PSA 10 / 9 / 8; BGS 9.5 (0) / 9 (0) / 8.5 / 8 (0); CGC 10 / 9 / 8.5 / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
+palkia-lv-x-great-encounters-106-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
