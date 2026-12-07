@@ -1,0 +1,28 @@
+{
+ "id": "mimikyu-sv-black-star-promo-075-holo",
+ "name": "Pokémon SV Black Star Promo #075 Mimikyu",
+ "game": "pokemon",
+ "match": [
+  "MIMIKYU",
+  "BLACK STAR PROMO",
+  "075"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 169.98,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "charmander-sv-black-star-promo-044-holo",
+ "name": "Pokémon SV Black Star Promo #044 Charmander",
+ "game": "pokemon",
+ "match": [
+  "CHARMANDER",
+  "BLACK STAR PROMO",
+  "044"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 405.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 4550.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "note": "PSA 10 $4,550 on 2026-12-04 (eBay research row, Pokemon Center ETB promo title) is more than 2x the next sale ($405 on 2026-12-05), lot page not checked.",
+ "asOf": "2026-12-07"
+}

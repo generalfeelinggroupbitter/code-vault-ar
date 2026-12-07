@@ -1,0 +1,28 @@
+{
+ "id": "pikachu-sv-black-star-promo-027-holo",
+ "name": "Pokémon SV Black Star Promo #027 Pikachu",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "BLACK STAR PROMO",
+  "027"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 147.5,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

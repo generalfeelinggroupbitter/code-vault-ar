@@ -1,0 +1,28 @@
+{
+ "id": "sylveon-sv-black-star-promo-172-holo",
+ "name": "Pokémon SV Black Star Promo #172 Sylveon",
+ "game": "pokemon",
+ "match": [
+  "SYLVEON",
+  "BLACK STAR PROMO",
+  "172"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 71.01,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

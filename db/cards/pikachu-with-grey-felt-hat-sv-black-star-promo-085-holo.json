@@ -1,0 +1,28 @@
+{
+ "id": "pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo",
+ "name": "Pokémon SV Black Star Promo #085 Pikachu with Grey Felt Hat",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "BLACK STAR PROMO",
+  "085"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 1984.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

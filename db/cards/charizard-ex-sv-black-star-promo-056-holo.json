@@ -1,0 +1,28 @@
+{
+ "id": "charizard-ex-sv-black-star-promo-056-holo",
+ "name": "Pokémon SV Black Star Promo #056 Charizard ex",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "BLACK STAR PROMO",
+  "056"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 102.57,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

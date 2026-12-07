@@ -1,0 +1,28 @@
+{
+ "id": "greninja-ex-sv-black-star-promo-132-holo",
+ "name": "Pokémon SV Black Star Promo #132 Greninja ex",
+ "game": "pokemon",
+ "match": [
+  "GRENINJA",
+  "BLACK STAR PROMO",
+  "132"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 350.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

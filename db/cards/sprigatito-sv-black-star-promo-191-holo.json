@@ -1,0 +1,28 @@
+{
+ "id": "sprigatito-sv-black-star-promo-191-holo",
+ "name": "Pokémon SV Black Star Promo #191 Sprigatito",
+ "game": "pokemon",
+ "match": [
+  "SPRIGATITO",
+  "BLACK STAR PROMO",
+  "191"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 750.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "victini-sv-black-star-promo-208-holo",
+ "name": "Pokémon SV Black Star Promo #208 Victini",
+ "game": "pokemon",
+ "match": [
+  "VICTINI",
+  "BLACK STAR PROMO",
+  "208"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 162.5,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

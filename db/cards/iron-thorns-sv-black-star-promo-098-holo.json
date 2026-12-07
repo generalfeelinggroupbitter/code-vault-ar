@@ -1,0 +1,28 @@
+{
+ "id": "iron-thorns-sv-black-star-promo-098-holo",
+ "name": "Pokémon SV Black Star Promo #098 Iron Thorns",
+ "game": "pokemon",
+ "match": [
+  "IRON THORNS",
+  "BLACK STAR PROMO",
+  "098"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 164.59,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
