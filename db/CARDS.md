@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51148 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51155 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19024,6 +19024,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 15 sales, newest 2026-11-22 at $690
 - **PSA 9**: 9 sales, newest 2026-11-26 at $98
+- **PSA 8**: 1 sale, newest 2026-10-13 at $107
 - **CGC 10**: 1 sale, newest 2026-08-12 at $240
 - **CGC 9**: 2 sales, newest 2026-03-29 at $23
 
@@ -19893,6 +19894,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 9 sales, newest 2026-09-17 at $1,035
 - **PSA 9**: 5 sales, newest 2026-11-05 at $200
+- **PSA 8**: 3 sales, newest 2026-11-01 at $84
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam Holo
 `alakazam-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
@@ -19905,6 +19907,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 4 sales, newest 2026-11-29 at $178
 - **PSA 9**: 3 sales, newest 2026-11-17 at $38
+- **PSA 8**: 2 sales, newest 2026-04-19 at $13
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Bastiodon Holo
 `bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
@@ -19921,6 +19924,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-11-01 at $435
 - **PSA 9**: 6 sales, newest 2026-10-31 at $85
+- **PSA 8**: 1 sale, newest 2026-11-21 at $49
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Celebi Holo
 `celebi-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
