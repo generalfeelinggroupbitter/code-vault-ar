@@ -17,6 +17,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-02",
+   "g": "PSA 6",
+   "usd": 700.0,
+   "v": "eBay"
+  },
+  {
    "d": "2026-11-18",
    "g": "CGC 7",
    "usd": 700.0,
@@ -47,10 +53,58 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-10-22",
+   "g": "PSA 2",
+   "usd": 400.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 1",
+   "usd": 530.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 5",
+   "usd": 625.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 4",
+   "usd": 450.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 1625.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-10-05",
    "g": "PSA 7",
    "usd": 1250.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 6500.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-09-08",
+   "g": "PSA 3",
+   "usd": 369.99,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-08-25",
+   "g": "PSA 1",
+   "usd": 266.0,
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-07-18",
@@ -59,9 +113,27 @@
    "v": "eBay"
   },
   {
+   "d": "2026-06-26",
+   "g": "PSA 2",
+   "usd": 199.99,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-06-20",
    "g": "PSA 8",
    "usd": 1100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-06-13",
+   "g": "PSA 2",
+   "usd": 238.88,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 7",
+   "usd": 475.0,
    "v": "eBay"
   },
   {
@@ -71,9 +143,87 @@
    "v": "eBay"
   },
   {
+   "d": "2026-02-22",
+   "g": "PSA 9",
+   "usd": 980.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-17",
+   "g": "PSA 3",
+   "usd": 150.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 5",
+   "usd": 170.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-29",
+   "g": "PSA 1",
+   "usd": 152.6,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-01-29",
+   "g": "PSA 9",
+   "usd": 837.76,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-14",
+   "g": "PSA 9",
+   "usd": 940.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-10-23",
+   "g": "PSA 3",
+   "usd": 77.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-09-28",
    "g": "PSA 8",
    "usd": 399.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-07",
+   "g": "PSA 9",
+   "usd": 600.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2025-09-07",
+   "g": "PSA 2",
+   "usd": 96.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-12-01",
+   "g": "PSA 9",
+   "usd": 150.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2024-09-08",
+   "g": "PSA 8",
+   "usd": 84.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-23",
+   "g": "PSA 9",
+   "usd": 124.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-05",
+   "g": "PSA 9",
+   "usd": 135.0,
    "v": "eBay"
   }
  ],
@@ -84,9 +234,9 @@
  "sources": [
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "certs": {},
- "note": "PSA 8 $1,100 on 2026-06-20 is more than 2x the next-lower PSA 8 sale ($399), lot page not checked.",
+ "note": "PSA 8 $1,100 on 2026-06-20 is more than 2x the next-lower PSA 8 sale ($399), lot page not checked. Full check 2026-12-07 (eBay 3 yr): PSA 9 $6,500 (5 Oct 2026, eBay) is more than 2x the next-lower PSA 9 sale ($980), lot page not checked. Rows titled plain \"Holo\" (no reverse), Ditto/Holon Phantoms #16 rows left out.",
  "pop": [
   [
    "PSA 10",
@@ -142,5 +292,8 @@
    "Collector note",
    "Delta Species cards have a double helix in the artwork border and a δ symbol in the Evolution box, so the Reverse Holo foil sits behind that design."
   ]
+ ],
+ "flags": [
+  "PSA 1 sells above PSA 2 ($398 vs $239): check those sales are this card and grade"
  ]
 }

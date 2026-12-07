@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 35704 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 35789 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14943,7 +14943,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-16 at $168,000
 - **PSA 9**: 4 sales, newest 2026-11-19 at $66,000
-- **PSA 8**: 14 sales, newest 2026-03-24 at $13,670
+- **PSA 8**: 16 sales, newest 2026-04-03 at $20,000
 - **PSA 7**: 5 sales, newest 2026-07-01 at $17,000
 - **PSA 6**: 3 sales, newest 2026-05-05 at $12,500
 - **PSA 5**: 1 sale, newest 2026-01-22 at $4,551
@@ -15521,12 +15521,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-09 at $1,050
 
 ## 2005 Pokémon EX Delta Species Mewtwo #12 Reverse Holo
-`mewtwo-ex-delta-species-reverse-holo-12` · checked 2026-12-06 · eBay
+`mewtwo-ex-delta-species-reverse-holo-12` · checked 2026-12-07 · eBay
 
 - **PSA 10**: 2 sales, newest 2026-11-20 at $28,200
-- **PSA 9**: 1 sale, newest 2024-12-13 at $214
-- **PSA 8**: 1 sale, newest 2025-08-13 at $350
-- **PSA 7**: 2 sales, newest 2026-02-12 at $305
+- **PSA 9**: 2 sales, newest 2026-11-22 at $3,050
+- **PSA 8**: 5 sales, newest 2026-11-08 at $2,025
+- **PSA 7**: 5 sales, newest 2026-08-30 at $805
+- **PSA 6**: 18 sales, newest 2026-11-30 at $801
+- **PSA 5**: 1 sale, newest 2026-10-27 at $775
+- **PSA 4**: 1 sale, newest 2026-06-22 at $275
+- **PSA 3**: 4 sales, newest 2026-10-27 at $500
+- **PSA 2**: 2 sales, newest 2026-10-14 at $350
+- **PSA 1**: 2 sales, newest 2026-11-30 at $105
 - **CGC 8.5**: 1 sale, newest 2026-02-22 at $500
 
 ## 2005 Pokémon EX Delta Species Mightyena #24 Reverse Holo
@@ -15579,11 +15585,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $456
 
 ## 2005 Pokémon EX Delta Species Rayquaza #13 Reverse Holo
-`rayquaza-ex-delta-species-reverse-holo-13` · checked 2026-12-06 · eBay
+`rayquaza-ex-delta-species-reverse-holo-13` · checked 2026-12-07 · eBay
+> ⚠️ PSA 1 sells above PSA 2 ($398 vs $239): check those sales are this card and grade
 
 - **PSA 10**: 3 sales, newest 2026-11-02 at $24,000
-- **PSA 8**: 2 sales, newest 2026-06-20 at $1,100
-- **PSA 7**: 2 sales, newest 2026-11-16 at $1,020
+- **PSA 9**: 8 sales, newest 2026-10-05 at $6,500
+- **PSA 8**: 3 sales, newest 2026-06-20 at $1,100
+- **PSA 7**: 4 sales, newest 2026-11-16 at $1,020
+- **PSA 6**: 1 sale, newest 2026-12-02 at $700
+- **PSA 5**: 2 sales, newest 2026-10-18 at $625
+- **PSA 4**: 1 sale, newest 2026-10-09 at $450
+- **PSA 3**: 3 sales, newest 2026-09-08 at $370
+- **PSA 2**: 4 sales, newest 2026-10-22 at $400
+- **PSA 1**: 3 sales, newest 2026-10-19 at $530
 - **CGC 9**: 2 sales, newest 2026-07-18 at $1,399
 - **CGC 7**: 1 sale, newest 2026-11-18 at $700
 
@@ -17455,8 +17469,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2006 Pokémon EX Holon Phantoms Deoxys #4 Reverse Holo
 `deoxys-ex-holon-phantoms-reverse-holo-4` · checked 2026-12-07 · Fanatics, eBay
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $25,950
-- **PSA 9**: 1 sale, newest 2026-04-19 at $750
+- **PSA 10**: 2 sales, newest 2026-09-30 at $25,950
+- **PSA 9**: 5 sales, newest 2026-06-07 at $860
+- **PSA 8**: 8 sales, newest 2026-10-26 at $950
+- **PSA 7**: 4 sales, newest 2026-11-03 at $450
+- **PSA 6**: 2 sales, newest 2026-10-21 at $300
+- **PSA 5**: 1 sale, newest 2026-10-10 at $255
+- **PSA 4**: 1 sale, newest 2025-12-14 at $40
+- PSA 3: *none found*
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2026-04-22 at $120
 - **CGC 6**: 1 sale, newest 2026-11-23 at $126
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #5 Holo

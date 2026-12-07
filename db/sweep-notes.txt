@@ -649,3 +649,7 @@ FULL-CHECKED blissey-ex-ex-unseen-forces-holo-101 2026-12-07
 FULL-CHECKED flareon-pop-series-3-holo-2 2026-12-07
 FULL-CHECKED charizard-japanese-dragon-frontiers-gold-star-052 2026-12-07
 FULL-CHECKED pikachu-ex-holon-phantoms-gold-star-104 2026-12-07
+SHIFT 7 Dec 13:13-13:40 SGT (:13 shift): 3 cards FULL-CHECKED via eBay 3-yr per grade (mewtwo-ex-delta-species-reverse-holo-12 +36 sales, deoxys-ex-holon-phantoms-reverse-holo-4 +23, rayquaza-ex-delta-species-reverse-holo-13 +28). Alt not used this shift (card page unreachable). Rows titled plain "Holo", Stamped, #3/#5/#6 siblings left out. Next in queue: deoxys-ex-holon-phantoms-reverse-holo-6, charizard-ex-power-keepers-reverse-holo-6 (run dbtool unaccounted 30).
+FULL-CHECKED mewtwo-ex-delta-species-reverse-holo-12 2026-12-07
+FULL-CHECKED deoxys-ex-holon-phantoms-reverse-holo-4 2026-12-07
+FULL-CHECKED rayquaza-ex-delta-species-reverse-holo-13 2026-12-07
