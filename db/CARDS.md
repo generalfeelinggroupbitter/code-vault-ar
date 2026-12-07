@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 51872 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 51897 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19886,9 +19886,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-04-29 at $100
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Honchkrow Lv.X Holo
-`honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-07 · -
+`honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $511
+- **PSA 10**: 9 sales, newest 2026-11-21 at $511
+- **PSA 9**: 13 sales, newest 2026-12-06 at $105
+- **PSA 8**: 1 sale, newest 2026-05-04 at $27
+- **BGS 9**: 1 sale, newest 2026-06-03 at $75
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Mewtwo #181 Holo
 `mewtwo-japanese-diamond-pearl-moonlit-pursuit-holo-181` · checked 2026-12-08 · -
@@ -20020,6 +20023,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-17 at $425
 - **CGC 9**: 2 sales, newest 2026-11-15 at $19
 - **CGC 8**: 1 sale, newest 2026-11-08 at $20
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $108
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X 1st Edition Holo
 `lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -

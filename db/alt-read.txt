@@ -2166,3 +2166,7 @@ blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128 | Alt se
 deoxys-japanese-diamond-pearl-temple-of-anger-holo-444 | Alt page-1 search shows only 1st Edition #444 (done under the 1st-edition file); no unlimited listing seen | ALT-SKIP | 2026-12-08
 heatran-japanese-diamond-pearl-heatran-half-deck-holo | PSA 10 (11 in window) / PSA 9 (0) / PSA 8 (0) | ALT-READ | 2026-12-08
 heatran-japanese-diamond-pearl-heatran-half-deck-holo | ALT-DONE | 2026-12-08 (all PSA chips on Alt; no BGS/CGC chips)
+honchkrow-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC BL (3) / 10 (0) / 9 (2) / 8.5 (0) / 8 (1) in window | ALT-READ | 2026-12-08
+honchkrow-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (all CGC chips on Alt; listing shows CGC tab only)
+honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | PSA 10 (9 in window) / 9 (13) / 8 (1); BGS 9.5 (0) / 9 (1) / 8.5 (0) | ALT-READ | 2026-12-08
+honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ALT-DONE | 2026-12-08 (PSA and BGS chips on Alt; no CGC tab)
