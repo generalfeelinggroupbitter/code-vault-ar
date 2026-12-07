@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2957 cards, 44843 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2958 cards, 44879 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20857,6 +20857,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-13 at $450
 - **CGC 8**: 1 sale, newest 2026-11-11 at $300
 - **BGS 9**: 1 sale, newest 2026-11-24 at $820
+
+## 2010 Pokémon HeartGold & SoulSilver Triumphant #92 Celebi Holo
+`celebi-heartgold-soulsilver-triumphant-92-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-21 at $7,300
+- **PSA 9**: 15 sales, newest 2026-12-06 at $2,200
+- **PSA 8**: 10 sales, newest 2026-12-01 at $513
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $780
+- **CGC 9**: 1 sale, newest 2026-11-02 at $500
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $305
+- **CGC 8**: 2 sales, newest 2026-12-02 at $159
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #94 Gengar Holo
 `gengar-heartgold-soulsilver-triumphant-94-holo` · checked 2026-12-07 · -
