@@ -68,6 +68,18 @@
    "v": "Alt (best offer)"
   },
   {
+   "d": "2026-10-17",
+   "g": "PSA 7",
+   "usd": 680.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 7",
+   "usd": 432.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-09-10",
    "g": "PSA 9",
    "usd": 1847.0,
@@ -78,6 +90,12 @@
    "g": "PSA 10",
    "usd": 22999.99,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-06-24",
+   "g": "PSA 6",
+   "usd": 230.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-05-11",
@@ -93,14 +111,134 @@
   },
   {
    "d": "2026-03-02",
+   "g": "PSA 8",
+   "usd": 299.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-02",
    "g": "PSA 10",
    "usd": 12201.0,
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-01-03",
+   "g": "PSA 8",
+   "usd": 215.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-30",
+   "g": "PSA 7",
+   "usd": 149.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-08-10",
    "g": "PSA 10",
    "usd": 5300,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-16",
+   "g": "PSA 6",
+   "usd": 70.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-11",
+   "g": "PSA 8",
+   "usd": 174.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-24",
+   "g": "PSA 6",
+   "usd": 79.49,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-21",
+   "g": "PSA 6",
+   "usd": 70.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-03",
+   "g": "PSA 6",
+   "usd": 75.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-15",
+   "g": "PSA 7",
+   "usd": 61.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-11-02",
+   "g": "PSA 6",
+   "usd": 51.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-10-27",
+   "g": "PSA 6",
+   "usd": 70.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-09-18",
+   "g": "PSA 6",
+   "usd": 79.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-13",
+   "g": "PSA 7",
+   "usd": 74.52,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-11",
+   "g": "PSA 7",
+   "usd": 73.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-25",
+   "g": "PSA 8",
+   "usd": 105.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-14",
+   "g": "PSA 8",
+   "usd": 99.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-07",
+   "g": "PSA 6",
+   "usd": 67.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-07",
+   "g": "PSA 6",
+   "usd": 65.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-23",
+   "g": "PSA 7",
+   "usd": 75.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-01-05",
+   "g": "PSA 7",
+   "usd": 80.0,
    "v": "eBay (auction)"
   },
   {
@@ -129,7 +267,7 @@
   }
  ],
  "noSales": [],
- "note": "A $70,000 eBay fixed-price \"sale\" (30 Sep 2026) was left out: about twice the Nov 2026 auctions ($30,600 and $37,200 on Alt).",
+ "note": "A $70,000 eBay fixed-price \"sale\" (30 Sep 2026) was left out: about twice the Nov 2026 auctions ($30,600 and $37,200 on Alt). PSA 7 $680 (17 Oct 2026, 40 bids) and $432 (26 Sep 2026) are far above earlier PSA 7 sales ($61-$150); kept per owner rule, lot pages not checked. A two-card Ampharos+Electrode lot left out.",
  "sources": [
   "Alt",
   "Fanatics",
@@ -137,15 +275,15 @@
   "Heritage",
   "Goldin"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "story": [
   [

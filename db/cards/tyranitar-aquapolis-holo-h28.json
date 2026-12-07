@@ -50,10 +50,58 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-11-01",
+   "g": "PSA 6",
+   "usd": 1196.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 6",
+   "usd": 1600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 6",
+   "usd": 1895.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 6",
+   "usd": 1000.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-03",
+   "g": "PSA 6",
+   "usd": 1075.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "PSA 6",
+   "usd": 1050.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-12",
+   "g": "PSA 6",
+   "usd": 1136.11,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-06-29",
    "g": "PSA 8",
    "usd": 2349.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "PSA 6",
+   "usd": 1200.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-06-08",
@@ -62,10 +110,46 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-06-03",
+   "g": "PSA 6",
+   "usd": 1300.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 6",
+   "usd": 845.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 6",
+   "usd": 860.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-03-02",
    "g": "PSA 10",
    "usd": 11224.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "PSA 6",
+   "usd": 700.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-11",
+   "g": "PSA 6",
+   "usd": 611.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-30",
+   "g": "PSA 6",
+   "usd": 450.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-09-26",
@@ -74,10 +158,52 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2025-09-03",
+   "g": "PSA 6",
+   "usd": 455.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-08-22",
    "g": "BGS 9",
    "usd": 915.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2025-03-23",
+   "g": "PSA 6",
+   "usd": 228.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-03-15",
+   "g": "PSA 6",
+   "usd": 230.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-26",
+   "g": "PSA 6",
+   "usd": 220.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-09",
+   "g": "PSA 6",
+   "usd": 270.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-11-28",
+   "g": "PSA 6",
+   "usd": 250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-03-03",
+   "g": "PSA 6",
+   "usd": 189.31,
+   "v": "eBay (auction)"
   },
   {
    "d": "2023-12-22",
@@ -90,20 +216,27 @@
    "g": "PSA 5",
    "usd": 88.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2023-12-10",
+   "g": "PSA 6",
+   "usd": 117.0,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
- "note": "Regular holo. The reverse-holo version is a different card.",
+ "note": "Regular holo. The reverse-holo version is a different card. PSA 6 rose from $117-$455 (2023-25) to $845-$1,895 (Apr-Oct 2026); all kept per owner rule (e.g. $1,895 on 10 Oct 2026), lot pages not checked. Swirl copy and a lot of 2 left out.",
  "sources": [
   "Fanatics",
   "Goldin"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Fanatics",
-  "Goldin"
+  "Goldin",
+  "eBay"
  ],
  "story": [
   [

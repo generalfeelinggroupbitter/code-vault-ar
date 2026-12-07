@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 35011 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 35165 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -10364,10 +10364,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-28 at $42
 
 ## 2002 Pokémon Aquapolis Holo Ampharos #H1/H32
-`ampharos-aquapolis-holo-h1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
+`ampharos-aquapolis-holo-h1` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
 
 - **PSA 10**: 7 sales, newest 2026-11-26 at $30,600
 - **PSA 9**: 4 sales, newest 2026-11-26 at $1,440
+- **PSA 8**: 5 sales, newest 2026-03-02 at $300
+- **PSA 7**: 8 sales, newest 2026-10-17 at $680
+- **PSA 6**: 10 sales, newest 2026-06-24 at $230
 - **PSA 5**: 1 sale, newest 2023-12-22 at $24
 - **PSA 1**: 1 sale, newest 2023-12-22 at $20
 - **CGC 9.5**: 1 sale, newest 2022-10-19 at $312
@@ -10589,12 +10592,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-23 at $91
 
 ## 2002 Pokémon Aquapolis Holo Tyranitar #H28/165
-`tyranitar-aquapolis-holo-h28` · checked 2026-12-04 · Fanatics, Goldin
+`tyranitar-aquapolis-holo-h28` · checked 2026-12-07 · Fanatics, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-11-02 at $39,040
 - **PSA 9**: 1 sale, newest 2026-11-30 at $3,960
 - **PSA 8**: 2 sales, newest 2026-06-29 at $2,349
 - **PSA 7**: 1 sale, newest 2026-11-02 at $1,952
+- **PSA 6**: 22 sales, newest 2026-11-01 at $1,196
 - **PSA 5**: 1 sale, newest 2023-12-22 at $88
 - **PSA 4**: 1 sale, newest 2025-09-26 at $207
 - **PSA 3**: 1 sale, newest 2023-12-22 at $73
@@ -16903,11 +16907,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-07-19 at $8,050
 
 ## 2006 Pokémon EX Crystal Guardians Charmander #48 Reverse Holo
-`charmander-ex-crystal-guardians-reverse-holo-48` · checked 2026-12-06 · eBay, Fanatics
+`charmander-ex-crystal-guardians-reverse-holo-48` · checked 2026-12-07 · eBay, Fanatics
 
 - **PSA 10**: 5 sales, newest 2026-10-02 at $40,000
 - **PSA 9**: 3 sales, newest 2026-11-30 at $516
+- **PSA 8**: 9 sales, newest 2026-09-22 at $250
+- **PSA 7**: 2 sales, newest 2025-08-09 at $10
 - **PSA 6**: 1 sale, newest 2026-03-25 at $65
+- PSA 5: *none found*
 - **CGC 9.5**: 1 sale, newest 2026-03-08 at $96
 - **CGC 9**: 1 sale, newest 2026-07-05 at $108
 
@@ -18441,13 +18448,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-18 at $3,650
 
 ## 2006 Pokémon Japanese Holon Phantoms Gold Star Gyarados #008 Holo 1st Edition
-`gyarados-japanese-holon-phantoms-gold-star-1st-edition-008` · checked 2026-12-05 · -
+`gyarados-japanese-holon-phantoms-gold-star-1st-edition-008` · checked 2026-12-07 · -
 
 - **PSA 10**: 4 sales, newest 2026-11-16 at $40,800
 - **PSA 9**: 14 sales, newest 2026-11-23 at $5,760
 - **PSA 8**: 5 sales, newest 2026-10-09 at $5,701
+- **PSA 7**: 12 sales, newest 2026-11-22 at $3,150
 - **PSA 6**: 4 sales, newest 2025-12-09 at $1,440
-- **PSA 5**: 3 sales, newest 2026-11-25 at $2,500
+- **PSA 5**: 4 sales, newest 2026-11-25 at $2,500
 - **PSA 4**: 1 sale, newest 2025-03-20 at $549
 - **PSA 3**: 2 sales, newest 2026-11-16 at $1,710
 - **PSA 2**: 3 sales, newest 2026-10-29 at $2,200
@@ -19635,6 +19643,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-04 at $39,100
+- **PSA 9**: 5 sales, newest 2026-02-15 at $860
+- **PSA 8**: 10 sales, newest 2026-11-28 at $530
+- **PSA 7**: 5 sales, newest 2026-10-23 at $580
+- **PSA 6**: 6 sales, newest 2026-11-09 at $375
+- **PSA 5**: 6 sales, newest 2026-09-18 at $118
+- **PSA 4**: 1 sale, newest 2026-03-13 at $44
+- **PSA 2**: 2 sales, newest 2026-10-06 at $200
+- **PSA 1**: 4 sales, newest 2026-10-20 at $168
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo #DP27 Palkia Holo
 `palkia-diamond-pearl-black-star-promo-dp27-holo` · checked 2026-12-07 · -
@@ -19745,14 +19761,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Moltres #10 Holo
 `moltres-majestic-dawn-holo-10` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $40,000
-- **PSA 8**: 2 sales, newest 2026-11-24 at $310
-- **PSA 6**: 2 sales, newest 2026-11-14 at $170
+- **PSA 10**: 4 sales, newest 2026-10-04 at $40,000
+- **PSA 9**: 6 sales, newest 2026-09-22 at $825
+- **PSA 8**: 9 sales, newest 2026-11-24 at $310
+- **PSA 7**: 2 sales, newest 2025-10-26 at $40
+- **PSA 6**: 3 sales, newest 2026-11-14 at $170
+- PSA 5: *none found*
+- **PSA 1**: 1 sale, newest 2026-02-15 at $52
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Charmeleon Secret Rare
 `charmeleon-stormfront-secret-rare-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-02 at $38,900
+- **PSA 9**: 6 sales, newest 2026-09-06 at $1,000
+- **PSA 8**: 11 sales, newest 2026-07-25 at $240
+- **PSA 7**: 5 sales, newest 2026-11-30 at $120
+- **PSA 6**: 4 sales, newest 2026-10-13 at $100
+- PSA 5: *none found*
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Heatran Lv.X #97 Holo
 `heatran-lv-x-stormfront-holo-97` · checked 2026-12-07 · -
