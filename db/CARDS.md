@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51210 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51234 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19823,10 +19823,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 10 sales, newest 2026-10-12 at $96
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia #527 Holo
-`cresselia-japanese-diamond-pearl-moonlit-pursuit-holo-527` · checked 2026-12-07 · -
+`cresselia-japanese-diamond-pearl-moonlit-pursuit-holo-527` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $1,528
-- **PSA 9**: 1 sale, newest 2026-12-04 at $127
+- **PSA 10**: 14 sales, newest 2026-11-05 at $1,260
+- **PSA 9**: 7 sales, newest 2026-12-04 at $127
+- **BGS 9**: 1 sale, newest 2026-03-27 at $43
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia Lv.X 1st Edition Holo
 `cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo` · checked 2026-12-08 · -
@@ -19900,10 +19901,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-11-01 at $84
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam Holo
-`alakazam-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`alakazam-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-07 at $1,725
 - **PSA 9**: 1 sale, newest 2026-11-26 at $248
+- **CGC 10**: 1 sale, newest 2026-04-15 at $300
+- **CGC 9**: 3 sales, newest 2026-05-16 at $50
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Bastiodon #470 1st Edition Holo
 `bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
