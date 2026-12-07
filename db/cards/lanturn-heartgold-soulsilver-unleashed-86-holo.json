@@ -1,0 +1,54 @@
+{
+ "id": "lanturn-heartgold-soulsilver-unleashed-86-holo",
+ "name": "2010 Pokémon HeartGold & SoulSilver Unleashed #86 Lanturn Holo",
+ "game": "pokemon",
+ "match": [
+  "LANTURN",
+  "UNLEASHED",
+  "86"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "CGC 8.5",
+   "usd": 117,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC 8",
+   "usd": 97,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-25",
+   "g": "CGC 8",
+   "usd": 96,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 8",
+   "usd": 152,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 186,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 264,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "asOf": "2026-12-07"
+}

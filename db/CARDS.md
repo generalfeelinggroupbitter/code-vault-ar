@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2963 cards, 44943 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2964 cards, 44949 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20942,6 +20942,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 13 sales, newest 2026-11-01 at $1,320
 - **BGS 8**: 6 sales, newest 2026-10-11 at $1,394
 - **PSA 8.5**: 3 sales, newest 2026-10-13 at $4,000
+
+## 2010 Pokémon HeartGold & SoulSilver Unleashed #86 Lanturn Holo
+`lanturn-heartgold-soulsilver-unleashed-86-holo` · checked 2026-12-07 · -
+
+- **PSA 8**: 3 sales, newest 2026-11-21 at $152
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $117
+- **CGC 8**: 2 sales, newest 2026-11-25 at $97
 
 ## 2010 Pokémon HeartGold & SoulSilver Unleashed #94 Entei & Suicune LEGEND (top half) Holo
 `entei-suicune-legend-heartgold-soulsilver-unleashed-94-holo` · checked 2026-12-07 · -
