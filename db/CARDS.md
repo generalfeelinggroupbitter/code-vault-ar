@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52040 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52173 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20911,9 +20911,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-10-20 at $158
 
 ## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Mewtwo Lv.X 1st Edition Holo
-`mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-1st-edition-holo` · checked 2026-12-07 · -
+`mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-1st-edition-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $1,936
+- **PSA 10**: 56 sales, newest 2026-12-05 at $1,202
+- **PSA 9**: 19 sales, newest 2026-11-08 at $312
+- **PSA 8**: 8 sales, newest 2026-10-08 at $342
+- **CGC 10**: 4 sales, newest 2026-11-15 at $330
+- **CGC 9**: 2 sales, newest 2026-10-25 at $300
+- **CGC 8.5**: 1 sale, newest 2026-03-04 at $91
+- **CGC 8**: 2 sales, newest 2026-11-13 at $200
+- **CGC Pristine 10**: 5 sales, newest 2026-10-11 at $1,530
 
 ## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Mewtwo Lv.X Holo
 `mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-07 · -
@@ -20921,9 +20928,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-04 at $1,670
 
 ## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Regigigas Holo
-`regigigas-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-07 · -
+`regigigas-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 3 sales, newest 2026-11-12 at $300
+- **PSA 10**: 8 sales, newest 2026-11-12 at $300
+- **PSA 9**: 1 sale, newest 2026-06-02 at $50
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf 1st Edition Holo
 `azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
@@ -24671,9 +24679,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-14 at $81
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Venusaur Holo #003
-`venusaur-japanese-diamond-pearl-shining-darkness-holo-003` · checked 2026-12-07 · -
+`venusaur-japanese-diamond-pearl-shining-darkness-holo-003` · checked 2026-12-08 · -
 
-- **PSA 10**: 3 sales, newest 2026-10-09 at $860
+- **PSA 10**: 25 sales, newest 2026-12-06 at $520
+- **PSA 9**: 6 sales, newest 2026-11-20 at $250
+- **PSA 8**: 1 sale, newest 2026-09-16 at $65
+- **PSA 8.5**: 2 sales, newest 2026-07-13 at $270
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Dialga Holo
 `dialga-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
