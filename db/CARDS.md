@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2977 cards, 48550 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2978 cards, 48562 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19638,6 +19638,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-09-29 at $300
 - **CGC 9**: 1 sale, newest 2026-10-25 at $63
 - **CGC 8**: 1 sale, newest 2026-10-05 at $150
+
+## 2007 Pokémon Japanese Diamond & Pearl Constructed Standard Deck Palkia Lv.X #523 1st Edition Holo
+`palkia-lv-x-japanese-dp-constructed-standard-deck-523-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 9 sales, newest 2026-12-04 at $1,000
+- **PSA 9**: 3 sales, newest 2026-12-06 at $121
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir #332 Holo
 `gardevoir-japanese-diamond-pearl-dawn-dash-holo-332` · checked 2026-12-07 · -
