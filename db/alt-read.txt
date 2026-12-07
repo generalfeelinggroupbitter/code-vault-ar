@@ -1316,3 +1316,16 @@ palkia-lv-x-great-encounters-106-holo | CGC 9 | ALT-READ | 2026-12-07
 palkia-lv-x-great-encounters-106-holo | CGC 8.5 | ALT-READ | 2026-12-07
 palkia-lv-x-great-encounters-106-holo | CGC 8 | ALT-READ | 2026-12-07
 palkia-lv-x-great-encounters-106-holo | ALT-DONE | 2026-12-07 (all PSA/BGS/CGC chips on Alt)
+blaziken-great-encounters-holo-1 | PSA 8 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | PSA 9 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | PSA 10 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | BGS 9.5 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | BGS 9 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | BGS 8.5 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | BGS 8 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 10 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 9.5 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 9 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 8.5 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | CGC 8 | ALT-READ | 2026-12-07
+blaziken-great-encounters-holo-1 | ALT-DONE | 2026-12-07 (all PSA/BGS/CGC chips on Alt)
