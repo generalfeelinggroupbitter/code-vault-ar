@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38559 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38587 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7190,9 +7190,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-23 at $19
 
 ## 2000 Pokémon Base Set 2 Raichu #16/130 Holo
-`raichu-base-set-2-holo-16` · checked 2026-12-04 · Fanatics
+`raichu-base-set-2-holo-16` · checked 2026-12-07 · Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $8,400
+- **PSA 9**: 28 sales, newest 2026-08-30 at $299
 - **CGC 8.5**: 2 sales, newest 2026-11-23 at $42
 - **CGC 7**: 1 sale, newest 2026-11-16 at $28
 
