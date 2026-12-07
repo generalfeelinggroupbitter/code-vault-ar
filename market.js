@@ -12,6 +12,7 @@
    6. No sale in 6 months but an older sale in this grade, and a neighbouring grade sells now: anchor on the last sale, find the
       neighbour's price around that date (within 2 months, else between the sales either side), take the ratio, and apply it to the
       neighbour's price now (owner, 7 Dec 2026).
+   5. (replaced 7 Dec 2026) One neighbouring grade only: step it through the vintage / vintage-grail / modern grade step tables; a 10 from a 9 uses the PSA 10 pop tier.
    Sold prices only. Also draws the Sales tab (pop report + recent transactions) and the vendor price box. */
 (function () {
   const DAY = 864e5, SIX = 183 * DAY;
@@ -21,6 +22,22 @@
   const money = (n) => { n = Math.round(n); return n >= 1e6 ? "$" + (n / 1e6).toFixed(n >= 1e7 ? 1 : 2).replace(/\.?0+$/, "") + "M" : n >= 1e4 ? "$" + (n / 1e3).toFixed(1).replace(/\.0$/, "") + "K" : "$" + n.toLocaleString("en-US"); };
   const nice = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? String(x || "") : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
   const avg = (a) => a.reduce((s, x) => s + x.usd, 0) / a.length;
+
+  /* Grade steps (owner, 7 Dec 2026), medians from the database: price of each grade as a share of the grade above it. */
+  const STEP_V = { 8: .52, 7: .64, 6: .74, 5: .82, 4: .83, 3: .89, 2: .97, 1: 1 };           // vintage (2007 and earlier)
+  const STEP_G = { 8: .45, 7: .57, 6: .8, 5: .83, 4: .85, 3: .8, 2: .96, 1: .95 };           // vintage grails (PSA 9 at $5,000 or more)
+  const STEP_M = { 8: .87, 7: .8, 6: .8, 5: .8, 4: .85, 3: .85, 2: .9, 1: .95 };             // modern (2017 on; below 8 few sales, provisional)
+  const tenOver9 = (pop, modern) => modern ? 2.4 : pop == null ? 6.8 : pop < 10 ? 7 : pop < 20 ? 10 : pop < 50 ? 12 : pop < 100 ? 7.5 : pop < 250 ? 5.4 : 5;
+  function steps(d, ng, v, my, popList) {
+    const ym = String(d.name || d.year || "").match(/(?:^|\D)((?:19|20)\d\d)/), y = ym ? +ym[1] : 0, modern = y >= 2008;
+    const G = String(d.grader || "").trim(), pe = (popList || []).find((r) => String(r[0]).trim().toLowerCase() === (G + " 10").toLowerCase()), pop = pe && +pe[1] >= 0 ? +pe[1] : null;
+    const R = (T, g) => g === 9 ? 1 / tenOver9(pop, modern) : T[g];   // R(g): price(g) / price(g+1)
+    const chain = (T, a, b) => { let f = 1; for (let g = a; g < b; g++) f *= R(T, g); return f; };   // price(a) / price(b), a < b
+    const T0 = modern ? STEP_M : STEP_V, p9 = ng === 10 ? v * R(T0, 9) : ng === 9 ? v : v / chain(T0, ng, 9), grail = !modern && p9 >= 5000, T = modern ? STEP_M : grail ? STEP_G : STEP_V;
+    const f = my < ng ? chain(T, my, ng) : 1 / chain(T, ng, my);
+    return isFinite(f) && f > 0 ? { v: v * f, f, grail, modern, lvl: Math.abs(my - ng) === 1 && my !== 10 && ng !== 10 ? "Moderate" : "Low",
+      why: (my === 10 || ng === 10 ? (pop != null ? " and the " + (G + " 10") + " population of " + pop : " (no population on file)") : "") } : null;
+  }
 
   function of(d, upTo) {   // upTo (YYYY-MM-DD): the market as it stood on that day
     if (!d) return null;
@@ -57,13 +74,10 @@
       if (lo && hi && hi.v > lo.v) { const f = (my - lo.g) / (hi.g - lo.g), v = Math.exp(Math.log(lo.v) + (Math.log(hi.v) - Math.log(lo.v)) * f);
         return pack("nearby", v, [], { br: { lo, hi, kind: "between", v }, text: "~" + money(v), label: "Estimate · nearby grades", cap: "Estimate", sub: "between " + gl(lo.g) + " and " + gl(hi.g), meta: "between " + gl(lo.g) + " and " + gl(hi.g) + " · 6 months",
           basis: "No " + gl(my) + " sale in the last 6 months, so it is priced between " + gl(lo.g) + " (" + money(lo.v) + ") and " + gl(hi.g) + " (" + money(hi.v) + "), from their sales in the last 6 months." + adjNote(lo) + adjNote(hi) + (old.length ? " " + gl(my) + " last sold for " + money(old[0].usd) + " on " + nice(old[0].d) + "." : "") + " An estimate, not a sale." }); }
-      const pe = my === 10 && lo && lo.g === 9 && !hi && !old.length ? (d.pop || []).find((r) => String(r[0]).trim().toLowerCase() === me) : null;   // rule 5
-      if (pe && +pe[1] >= 0) { const mult = +pe[1] < 20 ? 4 : 3, v = lo.v * mult;
-        return pack("nearby", v, [], { br: { lo, hi: null, kind: "multiple", v }, text: "~" + money(v), label: "Estimate · from " + gl(9), cap: "Estimate", sub: gl(9) + " × " + mult + " (pop " + pe[1] + ")", meta: gl(9) + " × " + mult + " · pop " + pe[1],
-          basis: "No " + gl(10) + " sale on file and only " + gl(9) + " sells nearby (" + money(lo.v) + " over the last 6 months)." + adjNote(lo) + " With a " + gl(10) + " population of " + pe[1] + " (" + (mult === 4 ? "below 20" : "20 or more") + "), it is estimated at " + mult + " times the " + gl(9) + " price. An estimate, not a sale." }); }
-      if (!old.length && (lo || hi)) { const s = lo || hi, floor = !!lo;   // only one side sold: a floor or a ceiling
-        return pack("nearby", s.v, [], { br: { lo, hi, kind: floor ? "floor" : "cap", v: s.v }, text: floor ? money(s.v) + "+" : "under " + money(s.v), label: "Estimate · nearby grades", cap: "Estimate", sub: gl(s.g) + (floor ? " sells for this" : " sells for this, a higher grade"), meta: "from " + gl(s.g) + " · 6 months",
-          basis: "No " + gl(my) + " sale on file. " + gl(s.g) + " averaged " + money(s.v) + " over the last 6 months, so this grade should be " + (floor ? "at least that." : "below that.") + " An estimate, not a sale." }); }
+      if (!old.length && (lo || hi) && Number.isInteger(my) && my >= 1 && my <= 10) {   // rule 5 (owner, 7 Dec 2026): one neighbour only: step it through the grade step tables
+        const s = lo || hi, st = steps(d, s.g, s.v, my, d.pop);
+        if (st) return pack("nearby", st.v, [], { br: { lo, hi, kind: "steps", v: st.v, lvl: st.lvl }, text: "~" + money(st.v), label: "Estimate · from " + gl(s.g), cap: "Estimate", sub: gl(s.g) + " × " + st.f.toFixed(2) + (st.grail ? " (grail)" : st.modern ? " (modern)" : ""), meta: "from " + gl(s.g) + " · " + (st.grail ? "grail" : st.modern ? "modern" : "vintage") + " steps",
+          basis: "No " + gl(my) + " sale on file and only " + gl(s.g) + " sells nearby (" + money(s.v) + " over the last 6 months)." + adjNote(s) + " Using the database's " + (st.grail ? "grail" : st.modern ? "modern" : "vintage") + " grade steps" + st.why + ", it is estimated at " + st.f.toFixed(2) + " times the " + gl(s.g) + " price. An estimate, not a sale." }); }
       if (old.length && (lo || hi)) {   // rule 6 (owner, 7 Dec 2026): anchor on this grade's last sale, then move it by how far the neighbour has moved since
         const s0 = lo || hi, ng = s0.g, ns2 = ok.filter((x) => { const g = String(x.g); return g.toUpperCase().startsWith(G.toUpperCase()) && !special(g) && num(g) === ng; }), t0 = time(old[0].d);
         let then = null, how = "";
@@ -96,9 +110,9 @@
       lo = n > 1 ? m.lo : m.v * 0.85; hi = n > 1 ? m.hi : m.v * 1.15;
       why = n === 1 ? "Only one sale in 6 months" : n + " sales in 6 months";
     } else if (m.kind === "nearby") {
-      const b = m.br || {}; lvl = b.kind === "between" ? "Moderate" : b.kind === "anchored" ? b.lvl : "Low";
-      if (b.kind === "between" && b.lo && b.hi) { lo = Math.min(b.lo.v, b.hi.v); hi = Math.max(b.lo.v, b.hi.v); } else if (b.kind === "multiple") { lo = m.v * 0.7; hi = m.v * 1.3; } else if (b.kind === "anchored") { lo = m.v * 0.7; hi = m.v * 1.4; } else { lo = m.v * 0.75; hi = m.v * 1.25; }
-      why = b.kind === "between" ? "Estimated from the grades either side" : b.kind === "anchored" ? "From its last sale, moved by the grade next to it" : b.kind === "multiple" ? "Estimated from the grade below" : "Estimated from one nearby grade";
+      const b = m.br || {}; lvl = b.kind === "between" ? "Moderate" : (b.kind === "anchored" || b.kind === "steps") ? b.lvl : "Low";
+      if (b.kind === "between" && b.lo && b.hi) { lo = Math.min(b.lo.v, b.hi.v); hi = Math.max(b.lo.v, b.hi.v); } else if (b.kind === "multiple") { lo = m.v * 0.7; hi = m.v * 1.3; } else if (b.kind === "anchored") { lo = m.v * 0.7; hi = m.v * 1.4; } else if (b.kind === "steps") { lo = m.v * 0.65; hi = m.v * 1.35; } else { lo = m.v * 0.75; hi = m.v * 1.25; }
+      why = b.kind === "between" ? "Estimated from the grades either side" : b.kind === "steps" ? "Estimated from the grade next to it, using grade steps" : b.kind === "anchored" ? "From its last sale, moved by the grade next to it" : b.kind === "multiple" ? "Estimated from the grade below" : "Estimated from one nearby grade";
     } else { lvl = "Low"; lo = m.v * 0.75; hi = m.v * 1.25; why = "No sale in 6 months"; }
     lo = Math.min(lo, m.v); hi = Math.max(hi, m.v);
     return { level: lvl, lo, hi, v: m.v, why };

@@ -1,5 +1,6 @@
 {
  "009_delete_slab.py": "Mistake in the check itself (its test slab got renamed by the database, so it couldn't find it). Replaced by 012. Retired with the owner's OK, 3 Dec 2026 22:39.",
  "023_gold_star_foil_rule.py": "Rule was wrong (wave foil). Owner said Gold Star is not wave, asked for proper research, and on 7 Dec 2026 approved retiring this check in chat; replaced by 024 (cosmos, Dragon Frontiers exception).",
- "013_market_rule.py": "Rule 1 changed: plain average of the last 5 sales became a recency-weighted blend (last 2 months x3), thin sales blended with the other rules. Owner approved in chat 7 Dec 2026 (AskUserQuestion). Replaced by 028, which keeps every other assertion."
+ "013_market_rule.py": "Rule 1 changed: plain average of the last 5 sales became a recency-weighted blend (last 2 months x3), thin sales blended with the other rules. Owner approved in chat 7 Dec 2026 (AskUserQuestion). Replaced by 028, which keeps every other assertion.",
+ "016_market_trend_and_ten_multiplier.py": "Rule 5 changed: the flat 4x / 3x PSA 10 multiplier became the database grade-step tables (vintage, vintage grail, modern; PSA 10 from the pop tier). Owner approved in chat 7 Dec 2026 ('Yes, okay'). Replaced by 029, which keeps the rule 4 assertions."
 }
