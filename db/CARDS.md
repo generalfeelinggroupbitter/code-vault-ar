@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51234 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51257 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18661,9 +18661,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-07-31 at $300
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Electivire Holo
-`electivire-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`electivire-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $80
+- **PSA 10**: 6 sales, newest 2026-12-06 at $520
+- **PSA 9**: 11 sales, newest 2026-12-03 at $80
+- **PSA 8**: 2 sales, newest 2026-10-28 at $40
+- **CGC 10**: 1 sale, newest 2026-10-29 at $120
+- **CGC 9**: 1 sale, newest 2026-05-17 at $30
+- **BGS 9**: 3 sales, newest 2026-10-29 at $50
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Infernape Lv.X 1st Edition Holo
 `infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo` · checked 2026-12-08 · -
