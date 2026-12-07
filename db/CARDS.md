@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42215 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42240 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2097,20 +2097,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 1 sale, newest 2026-11-28 at $60
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Venusaur #003 Holo
-`venusaur-japanese-base-set-no-rarity-3-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Goldin
+`venusaur-japanese-base-set-no-rarity-3-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 1 sale, newest 2026-11-02 at $21,000
-- PSA 8: *none found*
+- **PSA 9**: 9 sales, newest 2026-11-08 at $11,199
+- **PSA 8**: 8 sales, newest 2026-11-08 at $10,200
 - **PSA 7**: 1 sale, newest 2026-07-05 at $1,617
 - PSA 6: *none found*
 - **PSA 5**: 1 sale, newest 2025-02-09 at $200
 - **PSA 4**: 1 sale, newest 2026-11-02 at $1,140
-- **PSA 3**: 1 sale, newest 2025-08-07 at $250
+- **PSA 3**: 6 sales, newest 2026-10-29 at $1,500
 - **PSA 2**: 1 sale, newest 2025-12-20 at $242
 - **PSA 1**: 1 sale, newest 2025-12-20 at $220
+- **CGC 10**: 2 sales, newest 2026-03-04 at $14,000
+- **CGC 9**: 1 sale, newest 2026-01-09 at $3,000
 - **BGS 9.5**: 1 sale, newest 2022-02-24 at $21,000
 - **BGS 9**: 1 sale, newest 2021-09-19 at $3,300
+- **BGS 8.5**: 1 sale, newest 2026-08-16 at $3,660
 - **BGS 8**: 1 sale, newest 2026-11-16 at $5,760
 - Raw: *none found*
 

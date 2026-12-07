@@ -156,3 +156,15 @@ squirtle-japanese-base-set-no-rarity-7 | CGC 9 | ALT-READ | 2026-12-07
 squirtle-japanese-base-set-no-rarity-7 | CGC 8.5 | ALT-READ | 2026-12-07
 squirtle-japanese-base-set-no-rarity-7 | CGC 8 | ALT-READ | 2026-12-07
 squirtle-japanese-base-set-no-rarity-7 | ALT-DONE | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | PSA 10 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | PSA 9 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | PSA 8 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | PSA 3 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | BGS 9 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | BGS 8.5 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | BGS 8 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | CGC 10 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | CGC 9 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | CGC 8.5 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | CGC 8 | ALT-READ | 2026-12-07
+venusaur-japanese-base-set-no-rarity-3-holo | ALT-DONE | 2026-12-07
