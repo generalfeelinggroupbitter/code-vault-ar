@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38147 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38228 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5214,12 +5214,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $372
 
 ## 1999 Pokémon Base Set 1st Edition Magneton #9/102 Holo
-`magneton-base-set-1st-edition-holo-9` · checked 2026-12-03 · Alt, Fanatics
+`magneton-base-set-1st-edition-holo-9` · checked 2026-12-07 · Alt, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-11-16 at $12,600
 - **PSA 9**: 2 sales, newest 2026-11-23 at $2,400
 - **PSA 8**: 2 sales, newest 2026-11-25 at $666
+- **PSA 7**: 29 sales, newest 2026-11-24 at $635
+- **PSA 6**: 5 sales, newest 2026-10-25 at $400
+- **PSA 5**: 35 sales, newest 2026-12-06 at $360
+- **PSA 4**: 11 sales, newest 2026-10-26 at $360
 - **PSA 3**: 1 sale, newest 2026-11-24 at $163
+- **PSA 2**: 1 sale, newest 2025-03-29 at $125
+- PSA 1: *none found*
 
 ## 1999 Pokémon Base Set 1st Edition Mewtwo #10/102 Holo
 `mewtwo-base-set-1st-edition-holo-10` · checked 2026-12-07 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
