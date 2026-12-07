@@ -1,0 +1,28 @@
+{
+ "id": "zorua-sv-black-star-promo-189-holo",
+ "name": "Pokémon SV Black Star Promo #189 N's Zorua",
+ "game": "pokemon",
+ "match": [
+  "N'S ZORUA",
+  "BLACK STAR PROMO",
+  "189"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 80.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

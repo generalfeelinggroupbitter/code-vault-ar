@@ -17,12 +17,31 @@
    "d": "2026-12-03",
    "g": "PSA 10",
    "usd": 95.0,
-   "v": "eBay"
+   "v": "eBay",
+   "x": "outlier"
   },
   {
    "d": "2026-12-02",
    "g": "PSA 10",
    "usd": 410.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 400.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 456.02,
    "v": "eBay"
   }
  ],
@@ -31,5 +50,8 @@
  ],
  "sources": [],
  "asOf": "2026-12-07",
- "note": "PSA 10 $410 on 2026-12-02 (eBay auction, 39 bids) is more than 2x the next sale ($95 fixed price 2026-12-03), lot page not checked."
+ "note": "PSA 10 $410 on 2026-12-02 (eBay auction, 39 bids) is more than 2x the next sale ($95 fixed price 2026-12-03), lot page not checked.",
+ "flags": [
+  "PSA 10 sale of $95 on 2026-12-03 is far from the usual $405 (left out of the price)"
+ ]
 }

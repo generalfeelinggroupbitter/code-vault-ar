@@ -1,0 +1,28 @@
+{
+ "id": "steves-beldum-sv-black-star-promo-207-holo",
+ "name": "Pokémon SV Black Star Promo #207 Steven's Beldum",
+ "game": "pokemon",
+ "match": [
+  "STEVEN'S BELDUM",
+  "BLACK STAR PROMO",
+  "207"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 179.99,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
