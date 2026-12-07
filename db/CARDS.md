@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2940 cards, 43660 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2941 cards, 43714 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20553,6 +20553,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raichu-japanese-soulsilver-collection-1st-edition-holo-33` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-04 at $303
+
+## 2009 Pokémon Platinum Arceus Arceus Lv.X Holo #96
+`arceus-lv-x-platinum-arceus-96-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $39,000
+- **PSA 9**: 10 sales, newest 2026-11-08 at $1,170
+- **PSA 8**: 13 sales, newest 2026-11-29 at $397
+- **PSA 7**: 9 sales, newest 2026-09-27 at $310
+- **PSA 6**: 5 sales, newest 2026-11-01 at $300
+- **PSA 5**: 1 sale, newest 2026-03-25 at $40
+- **PSA 1**: 4 sales, newest 2026-11-02 at $125
+- **CGC 9**: 4 sales, newest 2026-12-05 at $260
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $214
+- **CGC 8**: 2 sales, newest 2026-11-22 at $163
+- **CGC 7**: 1 sale, newest 2026-01-21 at $55
+- **CGC 1**: 1 sale, newest 2026-08-17 at $1,200
 
 ## 2009 Pokémon Platinum Arceus Gengar Lv.X Holo #97
 `gengar-lv-x-platinum-arceus-97-holo` · checked 2026-12-07 · -
