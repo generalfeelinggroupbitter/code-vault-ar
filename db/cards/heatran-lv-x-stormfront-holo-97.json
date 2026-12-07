@@ -367,6 +367,12 @@
    "g": "PSA 10",
    "usd": 12500.0,
    "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "PSA 8",
+   "usd": 300,
+   "v": "Alt-reported (best offer)"
   }
  ],
  "searched": [
@@ -375,5 +381,5 @@
   "eBay sold"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-08"
 }

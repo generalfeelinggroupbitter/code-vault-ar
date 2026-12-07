@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52801 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52802 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20765,11 +20765,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-09-28 at $250
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Heatran Lv.X #97 Holo
-`heatran-lv-x-stormfront-holo-97` · checked 2026-12-07 · -
+`heatran-lv-x-stormfront-holo-97` · checked 2026-12-08 · -
 
 - **PSA 10**: 7 sales, newest 2026-12-02 at $18,000
 - **PSA 9**: 22 sales, newest 2026-11-29 at $420
-- **PSA 8**: 15 sales, newest 2026-11-08 at $255
+- **PSA 8**: 16 sales, newest 2026-12-07 at $300
 - **PSA 4**: 1 sale, newest 2026-08-03 at $59
 - **CGC 9**: 3 sales, newest 2026-11-19 at $167
 - **CGC 8.5**: 4 sales, newest 2026-09-04 at $120
