@@ -80,6 +80,18 @@
    "v": "Fanatics (buy now)"
   },
   {
+   "d": "2026-11-05",
+   "g": "PSA 4",
+   "usd": 30.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 4",
+   "usd": 32.22,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-08-19",
    "g": "BGS 8.5",
    "usd": 42,
@@ -98,6 +110,12 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2025-09-07",
+   "g": "PSA 3",
+   "usd": 23.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
    "d": "2025-08-03",
    "g": "PSA 6",
    "usd": 30,
@@ -108,6 +126,30 @@
    "g": "PSA 6",
    "usd": 25,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2024-06-11",
+   "g": "PSA 4",
+   "usd": 24.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-06-06",
+   "g": "PSA 4",
+   "usd": 27.07,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-05-19",
+   "g": "PSA 4",
+   "usd": 17.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-04-14",
+   "g": "PSA 4",
+   "usd": 24.99,
+   "v": "eBay (fixed price, sold)"
   },
   {
    "d": "2024-04-11",
@@ -128,23 +170,26 @@
    "v": "Heritage (auction, lot 67098)"
   }
  ],
- "noSales": [],
- "note": "Unlimited version. 1st Edition are different cards with their own prices.",
+ "noSales": [
+  "PSA 1",
+  "PSA 2"
+ ],
+ "note": "Unlimited version. 1st Edition are different cards with their own prices. 7 Dec: PSA 4/3 from eBay 3-yr sold; PSA 2 and 1 none. Alt/BGS/CGC not read.",
  "sources": [
   "Alt",
   "Fanatics",
   "eBay (3-year)",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "story": [
   [

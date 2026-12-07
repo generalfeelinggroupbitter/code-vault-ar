@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38952 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 39013 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6023,7 +6023,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $106
 
 ## 1999 Pokémon Fossil Unlimited Aerodactyl #1/62 Holo
-`aerodactyl-fossil-unlimited-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`aerodactyl-fossil-unlimited-holo-1` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Heritage
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $1,260
 - **PSA 9**: 2 sales, newest 2026-11-30 at $115
@@ -6031,6 +6031,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-12-02 at $50
 - **PSA 6**: 2 sales, newest 2025-08-03 at $30
 - **PSA 5**: 1 sale, newest 2026-11-19 at $35
+- **PSA 4**: 6 sales, newest 2026-11-05 at $30
+- **PSA 3**: 1 sale, newest 2025-09-07 at $23
+- PSA 2: *none found*
+- PSA 1: *none found*
 - **CGC 10**: 1 sale, newest 2023-09-23 at $275
 - **BGS 8.5**: 2 sales, newest 2026-08-19 at $42
 - **BGS 7.5**: 1 sale, newest 2024-04-11 at $160
@@ -7023,12 +7027,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-01 at $54
 
 ## 1999 Pokémon Jungle Unlimited Flareon #3/64 Holo
-`flareon-jungle-unlimited-holo-3` · checked 2026-12-04 · Alt, Fanatics
+`flareon-jungle-unlimited-holo-3` · checked 2026-12-07 · Alt, Fanatics
+> ⚠️ PSA 7 sale of $360 on 2025-10-23 is far from the usual $53 (left out of the price)
+> ⚠️ PSA 6 sale of $10 on 2025-05-24 is far from the usual $41 (left out of the price)
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $2,760
 - **PSA 9**: 2 sales, newest 2026-11-23 at $234
 - **PSA 8**: 4 sales, newest 2026-11-30 at $75
+- **PSA 7**: 31 sales, newest 2026-10-07 at $88
+- **PSA 6**: 11 sales, newest 2026-04-16 at $20
 - **PSA 5**: 1 sale, newest 2026-11-16 at $62
+- **PSA 4**: 9 sales, newest 2026-11-05 at $32
+- PSA 3: *none found*
+- **PSA 2**: 3 sales, newest 2026-09-23 at $20
 - **PSA 1**: 1 sale, newest 2026-11-29 at $58
 
 ## 1999 Pokémon Jungle Unlimited Jolteon #4/64 Holo
