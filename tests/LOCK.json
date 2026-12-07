@@ -24,5 +24,6 @@
  "023_gold_star_foil_rule.py": "5fb21aff9055b46e75e6aa4f5e40a5a4850fd5ebf972791221d18ff7e6b638c7",
  "024_gold_star_cosmos_rule.py": "72445b70fe7fff143438813e030af517da849044f9319c943586a3978224b284",
  "025_older_holo_cosmos_fallback.py": "1eab05e6bf7177be7f02b712150bd1d67a19253e88d4634d369fb830a15af6bd",
- "026_own_grade_chip.py": "fdc88f386e76a5db39d6f2e22bc92d27d81f5af09fd143a4ae9eda1fb502da83"
+ "026_own_grade_chip.py": "fdc88f386e76a5db39d6f2e22bc92d27d81f5af09fd143a4ae9eda1fb502da83",
+ "027_market_anchor_last_sale.py": "c3eae5b68822e664e1b64f2f2868175a60e2d8b52d07a73f6aed499ffd98fe37"
 }
