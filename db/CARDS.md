@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2942 cards, 43681 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2940 cards, 43660 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20112,35 +20112,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-15 at $499
 - **PSA 5.5**: 1 sale, newest 2026-11-27 at $520
 
-## 2008 Pokémon Diamond & Pearl Majestic Dawn Glaceon LV.X #98 Holo
-`glaceon-lv-x-majestic-dawn-98` · checked 2026-12-07 · eBay (90-day)
-
-- **PSA 9**: 1 sale, newest 2026-10-25 at $11,988
-- **PSA 8**: 11 sales, newest 2026-11-29 at $1,575
-- **PSA 7**: 3 sales, newest 2026-12-05 at $1,500
-- **PSA 6**: 3 sales, newest 2026-11-22 at $787
-- **PSA 5**: 2 sales, newest 2026-10-27 at $1,175
-- **PSA 4**: 1 sale, newest 2026-11-15 at $365
-- **PSA 1**: 1 sale, newest 2026-12-04 at $455
-- **CGC 9**: 1 sale, newest 2026-11-01 at $2,225
-- **CGC 8**: 1 sale, newest 2026-11-08 at $1,025
-- **CGC 7**: 2 sales, newest 2026-12-02 at $687
-- **BGS 8.5**: 1 sale, newest 2026-12-06 at $925
-
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Glaceon Lv.X Holo #98
 `glaceon-lv-x-majestic-dawn-98-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-26 at $451,412
 - **PSA 9**: 6 sales, newest 2026-11-15 at $8,700
 - **PSA 8**: 30 sales, newest 2026-12-03 at $1,831
-- **PSA 7**: 8 sales, newest 2026-11-01 at $1,990
+- **PSA 7**: 9 sales, newest 2026-12-05 at $1,500
 - **PSA 6**: 9 sales, newest 2026-11-22 at $787
 - **PSA 5**: 5 sales, newest 2026-10-27 at $1,175
-- **PSA 4**: 1 sale, newest 2026-10-02 at $1,405
-- **PSA 1**: 2 sales, newest 2026-09-25 at $350
+- **PSA 4**: 2 sales, newest 2026-11-15 at $365
+- **PSA 1**: 3 sales, newest 2026-12-04 at $455
 - **CGC 10**: 1 sale, newest 2026-12-06 at $22,200
-- **CGC 9**: 1 sale, newest 2026-09-21 at $2,999
+- **CGC 9**: 2 sales, newest 2026-11-01 at $2,225
 - **CGC 8**: 1 sale, newest 2026-11-08 at $1,025
+- **CGC 7**: 2 sales, newest 2026-12-02 at $687
 - **BGS 8.5**: 1 sale, newest 2026-12-06 at $925
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Leafeon #24 Reverse Holo
@@ -20445,11 +20431,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 1**: 1 sale, newest 2026-12-04 at $78
 
-## 2009 Pokémon Diamond & Pearl Black Star Promo #DP38 Giratina Lv.X Holo
-`giratina-lv-x-diamond-pearl-black-star-promo-dp38-holo` · checked 2026-12-07 · -
-
-- **PSA 9**: 3 sales, newest 2026-12-06 at $3,800
-
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP47 Rayquaza C Lv.X Holo
 `rayquaza-c-lv-x-diamond-pearl-black-star-promo-dp47-holo` · checked 2026-12-07 · -
 
@@ -20470,7 +20451,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 > ⚠️ PSA 9 has two price groups ($250 to $35,000): probably two different cards or versions mixed; check and split
 > ⚠️ PSA 7 sale of $163 on 2026-11-29 is far from the usual $939 (left out of the price)
 
-- **PSA 9**: 6 sales, newest 2026-12-06 at $5,000
+- **PSA 9**: 9 sales, newest 2026-12-06 at $5,000
 - **PSA 8**: 11 sales, newest 2026-11-24 at $1,027
 - **PSA 7**: 20 sales, newest 2026-12-05 at $380
 - **PSA 6**: 7 sales, newest 2026-11-25 at $291
