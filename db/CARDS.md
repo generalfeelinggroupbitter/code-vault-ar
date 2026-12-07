@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2968 cards, 45613 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2968 cards, 45708 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20009,15 +20009,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Black Star Promo #DP19 Darkrai Lv.X Holo
 `darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $39,100
-- **PSA 9**: 5 sales, newest 2026-02-15 at $860
-- **PSA 8**: 10 sales, newest 2026-11-28 at $530
+- **PSA 10**: 11 sales, newest 2026-11-15 at $43,200
+- **PSA 9**: 21 sales, newest 2026-12-03 at $1,620
+- **PSA 8**: 46 sales, newest 2026-11-28 at $530
 - **PSA 7**: 5 sales, newest 2026-10-23 at $580
-- **PSA 6**: 6 sales, newest 2026-11-09 at $375
+- **PSA 6**: 36 sales, newest 2026-12-01 at $208
 - **PSA 5**: 6 sales, newest 2026-09-18 at $118
 - **PSA 4**: 1 sale, newest 2026-03-13 at $44
 - **PSA 2**: 2 sales, newest 2026-10-06 at $200
 - **PSA 1**: 4 sales, newest 2026-10-20 at $168
+- **BGS 8.5**: 1 sale, newest 2026-11-24 at $292
+- **BGS 8**: 2 sales, newest 2026-10-31 at $860
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo #DP27 Palkia Holo
 `palkia-diamond-pearl-black-star-promo-dp27-holo` · checked 2026-12-07 · -
