@@ -1,0 +1,28 @@
+{
+ "id": "ho-oh-japanese-diamond-pearl-shining-darkness-holo-300",
+ "name": "Pokémon Japanese Diamond & Pearl Shining Darkness Ho-Oh Holo #300",
+ "game": "pokemon",
+ "match": [
+  "HO-OH",
+  "JAPANESE",
+  "SHINING DARKNESS"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 899.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

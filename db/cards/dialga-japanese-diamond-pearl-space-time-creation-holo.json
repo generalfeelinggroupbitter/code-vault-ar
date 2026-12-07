@@ -1,0 +1,28 @@
+{
+ "id": "dialga-japanese-diamond-pearl-space-time-creation-holo",
+ "name": "Pokémon Japanese Diamond & Pearl Space Time Creation Dialga Holo",
+ "game": "pokemon",
+ "match": [
+  "DIALGA",
+  "JAPANESE",
+  "SPACE TIME CREATION"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 1375.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

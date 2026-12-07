@@ -1,0 +1,30 @@
+{
+ "id": "infernape-lv-x-diamond-pearl-holo-121",
+ "name": "2007 Pokémon Diamond & Pearl Infernape Lv.X #121 Holo",
+ "game": "pokemon",
+ "match": [
+  "INFERNAPE",
+  "DIAMOND & PEARL",
+  "121",
+  "LV.X"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 24100.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "note": "PSA 10 $24,100 on 2026-10-08 is far above any other sale on file, lot page not checked.",
+ "asOf": "2026-12-07"
+}
