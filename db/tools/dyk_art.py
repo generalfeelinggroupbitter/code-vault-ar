@@ -107,5 +107,5 @@ for a in A:
     open(f"db/dyk/{a[0]}-v3.svg","w").write(card(*a[1:]))
 j=json.load(open("db/dyk.json"))
 for p in j["posts"]:
-    if not p["photo"]: p["photo"]=p.get("photo") or p["id"]+"-v3.svg"
+    if not p["photo"]: p["photo"]=p["id"]+"-v3.svg"
 json.dump(j,open("db/dyk.json","w"),ensure_ascii=False,indent=1)
