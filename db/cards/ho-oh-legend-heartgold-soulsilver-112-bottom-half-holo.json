@@ -1,0 +1,80 @@
+{
+ "id": "ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo",
+ "name": "2010 Pokémon HeartGold & SoulSilver #112 Ho-Oh LEGEND (bottom half) Holo",
+ "game": "pokemon",
+ "match": [
+  "HO-OH",
+  "LEGEND",
+  "112"
+ ],
+ "not": [
+  "111"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC 9",
+   "usd": 306,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 8.5",
+   "usd": 295,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8",
+   "usd": 210,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8",
+   "usd": 113,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8",
+   "usd": 108,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 766,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 630,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 8",
+   "usd": 150,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 800,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "asOf": "2026-12-07"
+}

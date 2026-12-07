@@ -755,3 +755,29 @@ lugia-legend-heartgold-soulsilver-114-bottom-half-holo | CGC 9 | ALT-READ | 2026
 lugia-legend-heartgold-soulsilver-114-bottom-half-holo | CGC 8.5 | ALT-READ | 2026-12-07
 lugia-legend-heartgold-soulsilver-114-bottom-half-holo | CGC 8 | ALT-READ | 2026-12-07
 lugia-legend-heartgold-soulsilver-114-bottom-half-holo | ALT-DONE | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | PSA 10 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | PSA 9 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | PSA 8 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | BGS 9.5 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | BGS 9 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | BGS 8.5 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | BGS 8 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | CGC 10 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | CGC 9.5 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | CGC 9 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | CGC 8.5 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | CGC 8 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | ALT-DONE | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | PSA 10 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | PSA 9 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | PSA 8.5 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | PSA 8 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | BGS 9.5 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | BGS 9 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | BGS 8.5 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | BGS 8 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | CGC 10 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | CGC 9 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | CGC 8.5 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | CGC 8 | ALT-READ | 2026-12-07
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | ALT-DONE | 2026-12-07

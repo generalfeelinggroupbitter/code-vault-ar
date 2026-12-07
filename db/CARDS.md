@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2953 cards, 44759 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2955 cards, 44780 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20799,6 +20799,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - BGS 9.5: *none found*
 - BGS 9: *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
+
+## 2010 Pokémon HeartGold & SoulSilver #111 Ho-Oh LEGEND (top half) Holo
+`ho-oh-legend-heartgold-soulsilver-111-top-half-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $19,200
+- **PSA 9**: 1 sale, newest 2026-11-05 at $1,575
+- **PSA 8**: 2 sales, newest 2026-12-06 at $350
+- **CGC 9**: 2 sales, newest 2026-12-06 at $325
+- **CGC 8.5**: 4 sales, newest 2026-12-05 at $286
+- **CGC 8**: 1 sale, newest 2026-11-16 at $173
+
+## 2010 Pokémon HeartGold & SoulSilver #112 Ho-Oh LEGEND (bottom half) Holo
+`ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo` · checked 2026-12-07 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-15 at $766
+- **PSA 8**: 1 sale, newest 2026-11-15 at $200
+- **CGC 9**: 1 sale, newest 2026-12-05 at $306
+- **CGC 8.5**: 1 sale, newest 2026-11-18 at $295
+- **CGC 8**: 4 sales, newest 2026-11-16 at $210
 
 ## 2010 Pokémon HeartGold & SoulSilver #113 Lugia LEGEND (top half) Holo
 `lugia-legend-heartgold-soulsilver-113-holo` · checked 2026-12-07 · -
