@@ -28,10 +28,36 @@
  "sources": [
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "lang": "en",
  "nonHolo": false,
  "searched": [
   "eBay"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   2
+  ],
+  [
+   "PSA 9",
+   31
+  ],
+  [
+   "PSA 8",
+   18
+  ],
+  [
+   "PSA 7",
+   3
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 5",
+   1
+  ]
  ]
 }

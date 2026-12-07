@@ -39,11 +39,53 @@
  "sources": [
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "lang": "en",
  "nonHolo": false,
  "searched": [
   "eBay"
  ],
- "note": "PSA 10 $1,775 on 2025-12-27 is more than 2x the PSA 9 sales, lot page not checked"
+ "note": "PSA 10 $1,775 on 2025-12-27 is more than 2x the PSA 9 sales, lot page not checked",
+ "pop": [
+  [
+   "PSA 10",
+   41
+  ],
+  [
+   "PSA 9",
+   191
+  ],
+  [
+   "PSA 8",
+   223
+  ],
+  [
+   "PSA 7",
+   100
+  ],
+  [
+   "PSA 6",
+   54
+  ],
+  [
+   "PSA 5",
+   19
+  ],
+  [
+   "PSA 4",
+   12
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   7
+  ]
+ ]
 }

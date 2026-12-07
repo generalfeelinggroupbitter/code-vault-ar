@@ -40,12 +40,50 @@
   "eBay",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "lang": "en",
  "nonHolo": false,
  "searched": [
   "eBay",
   "Heritage"
  ],
- "note": "CGC 10 $2,051 on 2026-10-04 (eBay auction, 53 bids) is the only CGC 10 sale on file; lot page not checked."
+ "note": "CGC 10 $2,051 on 2026-10-04 (eBay auction, 53 bids) is the only CGC 10 sale on file; lot page not checked.",
+ "pop": [
+  [
+   "PSA 10",
+   14
+  ],
+  [
+   "PSA 9",
+   91
+  ],
+  [
+   "PSA 8",
+   106
+  ],
+  [
+   "PSA 7",
+   43
+  ],
+  [
+   "PSA 6",
+   23
+  ],
+  [
+   "PSA 5",
+   14
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   4
+  ],
+  [
+   "PSA 1",
+   9
+  ]
+ ]
 }

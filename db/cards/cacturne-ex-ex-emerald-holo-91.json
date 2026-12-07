@@ -46,11 +46,53 @@
  "sources": [
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "lang": "en",
  "nonHolo": false,
  "searched": [
   "eBay"
  ],
- "note": "PSA 9 $420 on 2026-11-30 is more than 2x the next sale of that grade, lot page not checked."
+ "note": "PSA 9 $420 on 2026-11-30 is more than 2x the next sale of that grade, lot page not checked.",
+ "pop": [
+  [
+   "PSA 10",
+   19
+  ],
+  [
+   "PSA 9",
+   134
+  ],
+  [
+   "PSA 8",
+   138
+  ],
+  [
+   "PSA 7",
+   51
+  ],
+  [
+   "PSA 6",
+   36
+  ],
+  [
+   "PSA 5",
+   15
+  ],
+  [
+   "PSA 4",
+   5
+  ],
+  [
+   "PSA 3",
+   4
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   9
+  ]
+ ]
 }

@@ -39,11 +39,53 @@
  "sources": [
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "lang": "en",
  "nonHolo": false,
  "searched": [
   "Heritage"
  ],
- "note": "PSA 10 $2,375 on 2026-05-14 is more than 2x the next sale of that grade, lot page not checked."
+ "note": "PSA 10 $2,375 on 2026-05-14 is more than 2x the next sale of that grade, lot page not checked.",
+ "pop": [
+  [
+   "PSA 10",
+   33
+  ],
+  [
+   "PSA 9",
+   130
+  ],
+  [
+   "PSA 8",
+   101
+  ],
+  [
+   "PSA 7",
+   57
+  ],
+  [
+   "PSA 6",
+   27
+  ],
+  [
+   "PSA 5",
+   18
+  ],
+  [
+   "PSA 4",
+   11
+  ],
+  [
+   "PSA 3",
+   4
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   3
+  ]
+ ]
 }

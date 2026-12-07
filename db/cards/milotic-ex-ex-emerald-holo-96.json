@@ -46,11 +46,53 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "lang": "en",
  "nonHolo": false,
  "searched": [
   "Fanatics",
   "Heritage"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   31
+  ],
+  [
+   "PSA 9",
+   238
+  ],
+  [
+   "PSA 8",
+   266
+  ],
+  [
+   "PSA 7",
+   178
+  ],
+  [
+   "PSA 6",
+   122
+  ],
+  [
+   "PSA 5",
+   96
+  ],
+  [
+   "PSA 4",
+   45
+  ],
+  [
+   "PSA 3",
+   20
+  ],
+  [
+   "PSA 2",
+   11
+  ],
+  [
+   "PSA 1",
+   32
+  ]
  ]
 }
