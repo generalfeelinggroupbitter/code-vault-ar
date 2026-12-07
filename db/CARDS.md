@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52044 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52040 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20621,11 +20621,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Garchomp LV.X #97 Holo
 `garchomp-lv-x-majestic-dawn-97` · checked 2026-12-07 · Alt (31-day), eBay (90-day)
+> ⚠️ PSA 7 sale of $3,450 on 2026-10-13 is far from the usual $800 (left out of the price)
+> ⚠️ PSA 8 sale of $6,500 on 2026-10-03 is far from the usual $980 (left out of the price)
 
 - **PSA 10**: 1 sale, newest 2026-11-12 at $352,955
 - **PSA 9**: 8 sales, newest 2026-11-29 at $6,300
-- **PSA 8**: 13 sales, newest 2026-12-04 at $1,400
-- **PSA 7**: 13 sales, newest 2026-12-06 at $650
+- **PSA 8**: 12 sales, newest 2026-12-04 at $1,400
+- **PSA 7**: 12 sales, newest 2026-12-06 at $650
 - **PSA 6**: 5 sales, newest 2026-12-06 at $355
 - **PSA 5**: 2 sales, newest 2026-09-13 at $275
 - **PSA 3**: 1 sale, newest 2026-09-19 at $205
@@ -20641,12 +20643,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Glaceon Lv.X Holo #98
 `glaceon-lv-x-majestic-dawn-98-holo` · checked 2026-12-07 · -
+> ⚠️ PSA 8 sale of $1,010 on 2026-09-03 is far from the usual $4,065 (left out of the price)
+> ⚠️ PSA 6 sale of $3,500 on 2026-10-03 is far from the usual $708 (left out of the price)
 
 - **PSA 10**: 2 sales, newest 2026-11-26 at $451,412
 - **PSA 9**: 18 sales, newest 2026-11-15 at $8,700
-- **PSA 8**: 50 sales, newest 2026-12-03 at $1,831
+- **PSA 8**: 49 sales, newest 2026-12-03 at $1,831
 - **PSA 7**: 9 sales, newest 2026-12-05 at $1,500
-- **PSA 6**: 24 sales, newest 2026-11-22 at $787
+- **PSA 6**: 23 sales, newest 2026-11-22 at $787
 - **PSA 5**: 5 sales, newest 2026-10-27 at $1,175
 - **PSA 4**: 2 sales, newest 2026-11-15 at $365
 - **PSA 1**: 3 sales, newest 2026-12-04 at $455
