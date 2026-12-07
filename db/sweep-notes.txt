@@ -680,3 +680,5 @@ FULL-CHECKED blastoise-base-set-shadowless-holo-2 2026-12-07 (eBay; Alt/BGS/CGC 
 FULL-CHECKED ninetales-base-set-shadowless-holo-12 2026-12-07 (eBay; Alt/BGS/CGC open)
 FULL-CHECKED venusaur-base-set-shadowless-holo-15 2026-12-07 (eBay; Alt/BGS/CGC open)
 FULL-CHECKED nidoking-base-set-shadowless-holo-11 2026-12-07 (eBay; Alt/BGS/CGC open)
+FULL-CHECKED vaporeon-jungle-unlimited-holo-12 2026-12-07 (eBay; Alt/BGS/CGC open)
+FULL-CHECKED gengar-fossil-unlimited-holo-5 2026-12-07 (eBay; Alt/BGS/CGC open)
