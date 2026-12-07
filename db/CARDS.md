@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2987 cards, 49794 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2987 cards, 49839 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19953,9 +19953,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-01-06 at $68
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Entei #294 Holo
-`entei-japanese-diamond-pearl-shining-darkness-holo-294` · checked 2026-12-07 · -
+`entei-japanese-diamond-pearl-shining-darkness-holo-294` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-28 at $821
+- **PSA 10**: 22 sales, newest 2026-11-28 at $821
+- **PSA 9**: 15 sales, newest 2026-11-29 at $109
+- **PSA 8**: 1 sale, newest 2026-02-10 at $22
+- **CGC 10**: 6 sales, newest 2026-04-12 at $59
+- **CGC 8.5**: 3 sales, newest 2026-10-03 at $30
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Gallade #333 Holo
 `gallade-japanese-diamond-pearl-shining-darkness-holo-333` · checked 2026-12-07 · -
