@@ -11,6 +11,9 @@ def digits(num,x0,y0,s=13,gap=28):
 def R(x,y,w,h,f): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{f}"/>'
 def obj(kind,acc):
     X,Y=215,180  # box 110x130
+    import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+    from dyk_art2 import KINDS
+    if kind in KINDS: return KINDS[kind](acc)
     if kind=="cart":
         return R(X,Y,110,130,"#1a1a1a")+R(X+8,Y,94,122,"#9a9aa2")+R(X+8,Y,94,8,"#b7b7bf")+R(X+22,Y+20,66,60,"#1a1a1a")+R(X+30,Y+28,50,44,"#f5f5f0")+R(X+38,Y+36,34,8,acc)+''.join(R(X+16+i*16,Y+114,8,8,"#d9b44a") for i in range(5))
     if kind=="cartcat":
