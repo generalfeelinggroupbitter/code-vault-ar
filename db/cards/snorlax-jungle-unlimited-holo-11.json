@@ -81,6 +81,30 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 1125.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 1",
+   "usd": 50.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 1",
+   "usd": 500.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 1",
+   "usd": 132.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
    "d": "2026-11-16",
    "g": "PSA 6",
    "usd": 79.2,
@@ -91,20 +115,219 @@
    "g": "PSA 9",
    "usd": 1080,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 1",
+   "usd": 151.25,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 3600.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 3076.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 3750.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 3",
+   "usd": 49.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "PSA 3",
+   "usd": 47.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "PSA 1",
+   "usd": 150.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 3",
+   "usd": 55.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 3",
+   "usd": 87.5,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-07-23",
+   "g": "PSA 1",
+   "usd": 140.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-06-30",
+   "g": "PSA 3",
+   "usd": 52.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-05-20",
+   "g": "PSA 3",
+   "usd": 39.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-05",
+   "g": "PSA 1",
+   "usd": 110.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-04-06",
+   "g": "PSA 3",
+   "usd": 61.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 10",
+   "usd": 3999.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-27",
+   "g": "PSA 3",
+   "usd": 59.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "PSA 3",
+   "usd": 39.99,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 10",
+   "usd": 1725.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "PSA 1",
+   "usd": 90.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-12-31",
+   "g": "PSA 3",
+   "usd": 27.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-12-01",
+   "g": "PSA 3",
+   "usd": 40.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-11-30",
+   "g": "PSA 10",
+   "usd": 1333.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-11-24",
+   "g": "PSA 3",
+   "usd": 40.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-10-16",
+   "g": "PSA 3",
+   "usd": 30.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-09-14",
+   "g": "PSA 3",
+   "usd": 51.56,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "PSA 10",
+   "usd": 795.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-29",
+   "g": "PSA 3",
+   "usd": 70.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-30",
+   "g": "PSA 1",
+   "usd": 70.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-11-10",
+   "g": "PSA 3",
+   "usd": 29.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-08-14",
+   "g": "PSA 3",
+   "usd": 30.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-07-30",
+   "g": "PSA 3",
+   "usd": 15.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-07",
+   "g": "PSA 3",
+   "usd": 40.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-12-31",
+   "g": "PSA 10",
+   "usd": 152.5,
+   "v": "eBay (auction)"
   }
  ],
  "noSales": [],
- "note": "Unlimited version. 1st Edition and No Symbol error are different cards with their own prices.",
+ "note": "Unlimited version. 1st Edition and No Symbol error are different cards with their own prices. 7 Dec: PSA 10/3/1 from eBay 3-yr sold (edition-less titles taken as Unlimited). PSA 1 $500 (24 Nov 2026 fixed price) is >2x the next PSA 1 sale, kept, lot not checked. PSA 10 $152.50 (31 Dec 2023) is far below other PSA 10 sales, kept per owner rule. Alt/BGS/CGC not read.",
  "sources": [
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "story": [
   [
@@ -163,5 +386,9 @@
    "PSA 10",
    39
   ]
+ ],
+ "flags": [
+  "PSA 1 sells above PSA 6 ($150 vs $79): check those sales are this card and grade",
+  "PSA 1 sells above PSA 3 ($150 vs $52): check those sales are this card and grade"
  ]
 }

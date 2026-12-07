@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 39013 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 39102 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7074,13 +7074,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-12-02 at $39
 
 ## 1999 Pokémon Jungle Unlimited Pinsir #9/64 Holo
-`pinsir-jungle-unlimited-holo-9` · checked 2026-12-04 · Alt, Fanatics
+`pinsir-jungle-unlimited-holo-9` · checked 2026-12-07 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-09 at $1,230
+- **PSA 9**: 7 sales, newest 2025-08-25 at $120
 - **PSA 8**: 1 sale, newest 2026-12-01 at $78
 - **PSA 7**: 3 sales, newest 2026-11-30 at $50
 - **PSA 6**: 2 sales, newest 2026-11-14 at $39
+- **PSA 5**: 31 sales, newest 2026-08-28 at $24
 - **PSA 4**: 1 sale, newest 2026-11-11 at $26
+- **PSA 3**: 7 sales, newest 2026-10-17 at $24
+- **PSA 2**: 5 sales, newest 2026-11-03 at $30
+- **PSA 1**: 2 sales, newest 2026-08-11 at $100
 
 ## 1999 Pokémon Jungle Unlimited Scyther #10/64 Holo
 `scyther-jungle-unlimited-holo-10` · checked 2026-12-04 · Alt, Fanatics
@@ -7090,15 +7095,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-11-30 at $27
 
 ## 1999 Pokémon Jungle Unlimited Snorlax #11/64 Holo
-`snorlax-jungle-unlimited-holo-11` · checked 2026-12-04 · Alt, Fanatics
+`snorlax-jungle-unlimited-holo-11` · checked 2026-12-07 · Alt, Fanatics
+> ⚠️ PSA 1 sells above PSA 6 ($150 vs $79): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 3 ($150 vs $52): check those sales are this card and grade
 
+- **PSA 10**: 9 sales, newest 2026-11-29 at $1,125
 - **PSA 9**: 2 sales, newest 2026-11-29 at $427
 - **PSA 8**: 1 sale, newest 2026-11-29 at $294
 - **PSA 7**: 1 sale, newest 2026-12-01 at $163
 - **PSA 6**: 3 sales, newest 2026-11-30 at $86
 - **PSA 5**: 1 sale, newest 2026-11-30 at $82
 - **PSA 4**: 1 sale, newest 2026-12-01 at $59
+- **PSA 3**: 19 sales, newest 2026-09-06 at $50
 - **PSA 2**: 1 sale, newest 2026-11-29 at $50
+- **PSA 1**: 9 sales, newest 2026-11-29 at $50
 
 ## 1999 Pokémon Jungle Unlimited Vaporeon #12/64 Holo
 `vaporeon-jungle-unlimited-holo-12` · checked 2026-12-07 · Alt, Fanatics
