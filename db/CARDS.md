@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2999 cards, 51121 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51148 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19018,6 +19018,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `mismagius-diamond-pearl-reverse-holo-10` · checked 2026-12-07 · -
 
 - **PSA 9**: 1 sale, newest 2026-10-13 at $339
+
+## 2007 Pokémon Diamond & Pearl Moonlit Pursuit Japanese Cresselia #527 1st Edition Holo
+`cresselia-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-527` · checked 2026-12-08 · -
+
+- **PSA 10**: 15 sales, newest 2026-11-22 at $690
+- **PSA 9**: 9 sales, newest 2026-11-26 at $98
+- **CGC 10**: 1 sale, newest 2026-08-12 at $240
+- **CGC 9**: 2 sales, newest 2026-03-29 at $23
 
 ## 2007 Pokémon Diamond & Pearl Munchlax #33 Reverse Holo
 `munchlax-diamond-pearl-reverse-holo-33` · checked 2026-12-07 · -
