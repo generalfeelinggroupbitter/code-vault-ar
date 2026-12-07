@@ -18,6 +18,11 @@ TESTED BY THE MANAGER 7 Dec 16:58 ON THE OWNER'S MAC (this works, do exactly thi
  e. IF javascript_tool returns undefined or nothing: do NOT stop the shift. Read the panel from SCREENSHOTS instead (zoom on the panel; ~8 rows per screen; scroll the panel). With the 1-month rule there are only a few rows per grade, so screenshots are enough. Also try get_page_text. Never end a shift because one tool fails.
  f. Close the panel (X), click the next chip, repeat. Then the other graders' chips.
 
+ORDER OF WORK (owner, 7 Dec 2026 17:35) — this replaces the order below:
+ STEP 1 (from the 18:00 shift): FINISH SWEEPING THE 7 UNSWEPT SETS, English AND Japanese versions: `python3 db/tools/dbtool.py sets-next 7` lists them (Diamond & Pearl era, HeartGold SoulSilver era, Black & White era, XY era, Sun & Moon era, Test prints and trial cards, Obscure and oddball cards). Find the cards with the final method: on Alt search "<set or era> <language> psa" etc., open the cards that sell, and for each card collect comps exactly as in THE ONE RULE (Alt latest month every PSA/BGS/CGC chip; months 2-12 from eBay/Goldin/Heritage/Fanatics). Add each new card with `python3 db/tools/dbtool.py upsert` (the set's note in sets.json says which cards to keep: modern from $20, older from $50, test prints and oddballs at any price). Mark the card ALT-DONE in db/alt-read.txt. When a set is finished: `python3 db/tools/dbtool.py sets-done "<set>" --cards <n>`.
+ STEP 2: when `sets-next` is empty, go back to db/first-sets-queue.txt and re-check every card from the very first set onwards with the final method (as now). While doing so, if Alt shows a card of that set that is NOT in the database, add it.
+ Summary must also say: sets swept (and left), new cards added.
+
 How (the owner's own method):
 1. Open https://alt.xyz/browse?query=<set + pokemon + number> in the built-in browser, wait about 14 s (if it fails, type the name into the search box). Open ANY listing of the right card (check set, number, language, edition, holo/reverse).
 2. On the card page scroll to the POP REPORT. Tabs PSA / BGS / CGC / RAW, each with a row of grade chips. Tap a grade chip: "Recent transactions" shows that grade.
