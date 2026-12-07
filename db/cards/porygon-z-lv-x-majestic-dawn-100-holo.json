@@ -77,15 +77,15 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-01-28",
-   "g": "CGC 9",
-   "usd": 215.99,
-   "v": "eBay sold (fixed price)"
-  },
-  {
    "d": "2026-05-21",
    "g": "CGC 8",
    "usd": 349.99,
+   "v": "eBay sold (fixed price)"
+  },
+  {
+   "d": "2026-01-28",
+   "g": "CGC 9",
+   "usd": 215.99,
    "v": "eBay sold (fixed price)"
   }
  ],
@@ -99,5 +99,15 @@
   "PSA 9",
   "PSA 6",
   "PSA 5"
+ ],
+ "story": [
+  [
+   "Set",
+   "Majestic Dawn came out on 21 May 2008. A six-month gap between expansion blocks meant Japan's Moonlit Pursuit and Dawn Dash were split into two English sets, and Majestic Dawn mostly holds the Dawn Dash cards."
+  ],
+  [
+   "Collector note",
+   "The set added new LV.X cards, and it was printed in English, German, French and Italian, all with Reverse Holos."
+  ]
  ]
 }
