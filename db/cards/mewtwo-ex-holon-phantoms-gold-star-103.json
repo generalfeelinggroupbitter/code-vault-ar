@@ -55,10 +55,46 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 15100.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 8",
+   "usd": 17900.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-09-19",
    "g": "PSA 10",
    "usd": 262500.0,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "PSA 8",
+   "usd": 14437.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 8",
+   "usd": 12567.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 8",
+   "usd": 12800.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 8",
+   "usd": 11500.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-06-27",
@@ -73,6 +109,24 @@
    "v": "Heritage (auction)"
   },
   {
+   "d": "2026-05-25",
+   "g": "PSA 8",
+   "usd": 9000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "PSA 8",
+   "usd": 6600.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 8",
+   "usd": 4600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-02-01",
    "g": "PSA 9",
    "usd": 8500.0,
@@ -85,16 +139,70 @@
    "v": "Heritage (auction)"
   },
   {
+   "d": "2025-10-18",
+   "g": "PSA 8",
+   "usd": 3797.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-10",
+   "g": "PSA 8",
+   "usd": 4200.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-10",
+   "g": "PSA 8",
+   "usd": 4550.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-20",
+   "g": "PSA 8",
+   "usd": 3850.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-03-02",
+   "g": "PSA 8",
+   "usd": 1800.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-09",
+   "g": "PSA 8",
+   "usd": 2125.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-14",
+   "g": "PSA 8",
+   "usd": 1250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2024-08-17",
    "g": "PSA 10",
    "usd": 3375.0,
    "v": "Heritage (auction)"
   },
   {
+   "d": "2024-08-11",
+   "g": "PSA 8",
+   "usd": 952.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2024-06-19",
    "g": "PSA 5",
    "usd": 400.0,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2023-12-16",
+   "g": "PSA 8",
+   "usd": 1100.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2023-09-23",
@@ -137,7 +245,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "note": "PSA 10 $262,500 Heritage on 2026-09-19 is more than 2x the next sale ($78,125), lot page not checked | PSA 10 $42,500 Heritage on 2025-12-13 is more than 2x the next sale ($3,875), lot page not checked",
  "story": [
   [

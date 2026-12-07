@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34478 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34496 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17459,10 +17459,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-05-13 at $875
 
 ## 2006 Pokémon EX Holon Phantoms Mewtwo #103 Gold Star
-`mewtwo-ex-holon-phantoms-gold-star-103` · checked 2026-12-06 · Fanatics, eBay
+`mewtwo-ex-holon-phantoms-gold-star-103` · checked 2026-12-07 · Fanatics, eBay
 
 - **PSA 10**: 6 sales, newest 2026-09-19 at $262,500
 - **PSA 9**: 3 sales, newest 2026-06-27 at $15,000
+- **PSA 8**: 18 sales, newest 2026-11-08 at $15,100
 - **PSA 7**: 3 sales, newest 2026-11-30 at $7,200
 - **PSA 6**: 1 sale, newest 2026-11-30 at $6,900
 - **PSA 5**: 1 sale, newest 2024-06-19 at $400
