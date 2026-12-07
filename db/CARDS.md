@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38610 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38684 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7091,12 +7091,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-18 at $43
 
 ## 2000 Pokémon Base Set 2 Alakazam #1/130 Holo
-`alakazam-base-set-2-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`alakazam-base-set-2-holo-1` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Heritage
 
 - **PSA 10**: 5 sales, newest 2026-11-29 at $5,200
 - **PSA 9**: 1 sale, newest 2026-12-01 at $300
 - **PSA 8**: 2 sales, newest 2026-12-03 at $55
+- **PSA 7**: 7 sales, newest 2026-04-25 at $50
 - **PSA 6**: 1 sale, newest 2026-12-02 at $65
+- **PSA 5**: 5 sales, newest 2026-11-03 at $38
+- **PSA 4**: 1 sale, newest 2026-03-03 at $35
+- **PSA 3**: 3 sales, newest 2026-10-11 at $34
+- PSA 2: *none found*
+- PSA 1: *none found*
 - **CGC 9**: 1 sale, newest 2022-08-31 at $51
 - **CGC 8.5**: 4 sales, newest 2026-12-01 at $81
 
@@ -7191,10 +7197,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 2000 Pokémon Base Set 2 Raichu #16/130 Holo
 `raichu-base-set-2-holo-16` · checked 2026-12-07 · Fanatics
+> ⚠️ PSA 7 sale of $260 on 2025-01-13 is far from the usual $42 (left out of the price)
+> ⚠️ PSA 5 sale of $124 on 2024-05-12 is far from the usual $18 (left out of the price)
+> ⚠️ PSA 1 sells above PSA 5 ($71 vs $40): check those sales are this card and grade
+> ⚠️ PSA 1 sells above PSA 6 ($71 vs $33): check those sales are this card and grade
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $8,400
 - **PSA 9**: 28 sales, newest 2026-08-30 at $299
 - **PSA 8**: 23 sales, newest 2026-07-30 at $120
+- **PSA 7**: 21 sales, newest 2026-11-12 at $90
+- **PSA 6**: 10 sales, newest 2026-08-30 at $32
+- **PSA 5**: 19 sales, newest 2026-09-06 at $26
+- PSA 4: *none found*
+- **PSA 3**: 3 sales, newest 2026-01-27 at $20
+- PSA 2: *none found*
+- **PSA 1**: 5 sales, newest 2026-11-29 at $52
 - **CGC 8.5**: 2 sales, newest 2026-11-23 at $42
 - **CGC 7**: 1 sale, newest 2026-11-16 at $28
 

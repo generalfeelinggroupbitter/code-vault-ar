@@ -79,6 +79,18 @@
    "v": "Fanatics (buy now)"
   },
   {
+   "d": "2026-11-03",
+   "g": "PSA 5",
+   "usd": 38.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 3",
+   "usd": 33.9,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-08-25",
    "g": "PSA 10",
    "usd": 3999.99,
@@ -97,9 +109,93 @@
    "v": "eBay (buy now)"
   },
   {
+   "d": "2026-04-25",
+   "g": "PSA 7",
+   "usd": 50.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
    "d": "2026-03-22",
    "g": "PSA 10",
    "usd": 3357,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 5",
+   "usd": 29.79,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 7",
+   "usd": 38.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 4",
+   "usd": 35.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-02-21",
+   "g": "PSA 7",
+   "usd": 49.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 7",
+   "usd": 39.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-27",
+   "g": "PSA 7",
+   "usd": 28.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-21",
+   "g": "PSA 5",
+   "usd": 34.17,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-29",
+   "g": "PSA 7",
+   "usd": 33.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-19",
+   "g": "PSA 3",
+   "usd": 28.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-06-30",
+   "g": "PSA 5",
+   "usd": 30.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-31",
+   "g": "PSA 5",
+   "usd": 18.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-06",
+   "g": "PSA 7",
+   "usd": 45.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-01-05",
+   "g": "PSA 3",
+   "usd": 12.0,
    "v": "eBay (auction)"
   },
   {
@@ -121,23 +217,26 @@
    "v": "Heritage (auction, lot 18027)"
   }
  ],
- "noSales": [],
- "note": "Base Set 2 (2000) reprint; the 1999 Base Set holos are different cards.",
+ "noSales": [
+  "PSA 1",
+  "PSA 2"
+ ],
+ "note": "Base Set 2 (2000) reprint; the 1999 Base Set holos are different cards. 7 Dec: PSA 7/5/4/3 from eBay 3-yr sold; PSA 2 and 1 none on eBay. Alt/BGS/CGC not read.",
  "sources": [
   "Alt",
   "Fanatics",
   "eBay (3-year)",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "eBay",
-  "Goldin",
   "Fanatics",
-  "Heritage"
+  "Goldin",
+  "Heritage",
+  "eBay"
  ],
  "story": [
   [
