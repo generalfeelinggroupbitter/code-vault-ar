@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2924 cards, 42517 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2924 cards, 42531 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1016,11 +1016,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Chansey #113 Holo
-`chansey-japanese-base-set-no-rarity-113-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`chansey-japanese-base-set-no-rarity-113-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 1 sale, newest 2025-11-12 at $2,500
-- **PSA 8**: 6 sales, newest 2026-10-25 at $8,100
+- **PSA 9**: 8 sales, newest 2026-09-12 at $20,655
+- **PSA 8**: 13 sales, newest 2026-11-03 at $4,600
 - **PSA 7**: 3 sales, newest 2026-10-25 at $4,440
 - **PSA 6**: 2 sales, newest 2026-11-11 at $1,700
 - **PSA 5**: 2 sales, newest 2026-03-22 at $425
