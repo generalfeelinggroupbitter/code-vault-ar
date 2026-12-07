@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2948 cards, 44671 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2949 cards, 44674 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20199,6 +20199,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `heatran-lv-x-stormfront-holo-97` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-02 at $18,000
+
+## 2008 Pokémon Diamond & Pearl Stormfront Machamp Lv.X #98 Holo
+`machamp-lv-x-stormfront-98-holo` · checked 2026-12-07 · Alt (31-day)
+
+- **PSA 9**: 2 sales, newest 2026-11-16 at $736
+- **CGC 9**: 1 sale, newest 2026-11-19 at $280
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Raichu Lv.X #99 Holo
 `raichu-lv-x-stormfront-holo-99` · checked 2026-12-07 · -

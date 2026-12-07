@@ -1,0 +1,43 @@
+{
+ "id": "machamp-lv-x-stormfront-98-holo",
+ "name": "2008 Pokémon Diamond & Pearl Stormfront Machamp Lv.X #98 Holo",
+ "game": "pokemon",
+ "match": [
+  "MACHAMP",
+  "STORMFRONT",
+  "98"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "CGC 9",
+   "usd": 280.0,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 736.0,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 9",
+   "usd": 1175.0,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "Alt (31-day)"
+ ],
+ "note": "Alt latest 31 days read 2026-12-07 for every PSA/BGS/CGC chip. Months 2-12 from eBay/Goldin/Heritage/Fanatics NOT yet read (eBay returned 403 this shift).",
+ "asOf": "2026-12-07"
+}
