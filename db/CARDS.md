@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34530 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34583 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2322,7 +2322,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-01 at $290
 
 ## 1997 Pokémon Japanese CoroCoro Comics Promo Surfing Pikachu #025 Glossy
-`surfing-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-05 · -
+`surfing-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-07 · -
 > ⚠️ PSA 1 sells above PSA 2 ($108 vs $67): check those sales are this card and grade
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $144,000
@@ -2330,6 +2330,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-02 at $1,050
 - **PSA 7**: 3 sales, newest 2026-09-08 at $1,150
 - **PSA 6**: 2 sales, newest 2026-04-29 at $500
+- **PSA 5**: 20 sales, newest 2026-10-19 at $225
 - **PSA 3**: 1 sale, newest 2023-07-07 at $50
 - **PSA 2**: 3 sales, newest 2026-10-26 at $67
 - **PSA 1**: 7 sales, newest 2026-10-26 at $74
@@ -6689,12 +6690,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-11-22 at $1,525
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Gengar #94 Holo
-`gengar-japanese-vending-masaki-promo-94-holo` · checked 2026-12-04 · Alt
+`gengar-japanese-vending-masaki-promo-94-holo` · checked 2026-12-07 · Alt
 
 - **PSA 10**: 1 sale, newest 2026-06-27 at $168,750
 - **PSA 9**: 3 sales, newest 2026-11-26 at $23,926
 - **PSA 8**: 2 sales, newest 2026-11-30 at $12,600
 - **PSA 7**: 4 sales, newest 2026-11-29 at $7,442
+- **PSA 6**: 20 sales, newest 2026-11-15 at $7,800
 - **PSA 5**: 3 sales, newest 2026-11-29 at $4,800
 - **PSA 4**: 1 sale, newest 2026-11-29 at $4,680
 - **PSA 1**: 1 sale, newest 2026-11-28 at $3,851
@@ -11347,14 +11349,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-09-13 at $2,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) (Unlimited)
-`charizard-japanese-mysterious-mountains-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
+`charizard-japanese-mysterious-mountains-holo-89` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $52,107
 - **PSA 9**: 5 sales, newest 2026-11-09 at $14,719
 - **PSA 8**: 2 sales, newest 2026-03-17 at $10,500
+- **PSA 7**: 1 sale, newest 2026-10-05 at $14,500
+- PSA 6: *none found*
 - **PSA 5**: 2 sales, newest 2026-04-10 at $6,450
 - **PSA 4**: 1 sale, newest 2026-10-26 at $5,520
 - **PSA 3**: 1 sale, newest 2026-02-26 at $2,910
+- **PSA 2**: 1 sale, newest 2026-11-26 at $2,900
 - **PSA 1**: 1 sale, newest 2026-07-05 at $5,400
 - **BGS 10**: 1 sale, newest 2026-10-22 at $222,000
 - **BGS 9.5**: 1 sale, newest 2023-12-16 at $4,250
@@ -14637,7 +14642,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-29 at $18,300
 
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Treecko #109 Holo
-`treecko-team-rocket-returns-gold-star-109` · checked 2026-12-06 · eBay (3-year)
+`treecko-team-rocket-returns-gold-star-109` · checked 2026-12-07 · eBay (3-year)
 
 - **PSA 10**: 2 sales, newest 2026-11-20 at $174,000
 - **PSA 9**: 4 sales, newest 2026-12-02 at $12,600
@@ -14646,6 +14651,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-12-02 at $5,650
 - **PSA 5**: 1 sale, newest 2026-11-30 at $4,560
 - **PSA 4**: 2 sales, newest 2026-12-03 at $4,300
+- **PSA 3**: 4 sales, newest 2026-09-26 at $3,500
+- **PSA 2**: 6 sales, newest 2026-11-11 at $3,450
+- **PSA 1**: 1 sale, newest 2026-06-01 at $3,400
 
 ## 2004 Pokémon EX Team Rocket Returns Jumpluff #11 Holo
 `jumpluff-ex-team-rocket-returns-holo-11` · checked 2026-12-06 · -

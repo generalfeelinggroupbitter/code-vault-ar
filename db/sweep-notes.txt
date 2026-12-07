@@ -635,3 +635,7 @@ SHIFT 7 Dec 11:13-11:28 SGT (:13 shift): NO cards done. Priority 4 card 1 (chari
 FULL-CHECKED mewtwo-ex-holon-phantoms-gold-star-103 2026-12-07 (PSA 8 from eBay 3yr, 18 sales; Alt card page unreachable, Alt sold-listings URL ?query=..&soldListings=true does show rows)
 FULL-CHECKED charizard-japanese-topsun-blue-back-6 2026-12-07
 FULL-CHECKED grey-star-jigglypuff-corocoro-comics-promo-glossy-039 2026-12-07
+FULL-CHECKED charizard-japanese-mysterious-mountains-holo-89 2026-12-07
+FULL-CHECKED treecko-team-rocket-returns-gold-star-109 2026-12-07
+FULL-CHECKED gengar-japanese-vending-masaki-promo-94-holo 2026-12-07
+FULL-CHECKED surfing-pikachu-corocoro-comics-promo-glossy-025 2026-12-07

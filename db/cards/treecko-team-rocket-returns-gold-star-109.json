@@ -94,6 +94,72 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-11",
+   "g": "PSA 2",
+   "usd": 3450.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 2",
+   "usd": 6100.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 2",
+   "usd": 6650.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 3",
+   "usd": 3500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-19",
+   "g": "PSA 2",
+   "usd": 2800.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-01",
+   "g": "PSA 3",
+   "usd": 2980.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "PSA 1",
+   "usd": 3400.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "PSA 2",
+   "usd": 2333.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-31",
+   "g": "PSA 3",
+   "usd": 2775.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 3",
+   "usd": 1778.88,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-20",
+   "g": "PSA 2",
+   "usd": 1750.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-05-30",
    "g": "PSA 9",
    "usd": 4905,
@@ -110,7 +176,7 @@
  "sources": [
   "eBay (3-year)"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "why": "grail",
  "lang": "en",
  "searched": [

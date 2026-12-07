@@ -29,6 +29,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-11-26",
+   "g": "PSA 2",
+   "usd": 2900.0,
+   "v": "Alt (auction)"
+  },
+  {
    "d": "2026-11-09",
    "g": "PSA 9",
    "usd": 14719.0,
@@ -45,6 +51,12 @@
    "g": "BGS 10",
    "usd": 222000.0,
    "v": "Alt (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 7",
+   "usd": 14500.0,
+   "v": "Alt (buy now)"
   },
   {
    "d": "2026-09-26",
@@ -131,8 +143,10 @@
    "v": "eBay (auction, 1 bids)"
   }
  ],
- "noSales": [],
- "note": "Japanese Mysterious Mountains (e-Card), card 089/088, a Crystal-type secret rare. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 4 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
+ "noSales": [
+  "PSA 6"
+ ],
+ "note": "Japanese Mysterious Mountains (e-Card), card 089/088, a Crystal-type secret rare. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 4 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source. | PSA 6 not found on eBay 3 yr (grade-specific search); Alt sold list read only for newest 13 rows",
  "sources": [
   "Fanatics Collect",
   "Goldin",
@@ -147,7 +161,7 @@
   "Heritage",
   "Alt"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [
