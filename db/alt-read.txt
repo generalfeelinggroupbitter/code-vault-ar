@@ -211,3 +211,15 @@ charmeleon-japanese-base-set-no-rarity-5 | CGC 9 | ALT-READ | 2026-12-07
 charmeleon-japanese-base-set-no-rarity-5 | CGC 8.5 | ALT-READ | 2026-12-07
 charmeleon-japanese-base-set-no-rarity-5 | CGC 8 | ALT-READ | 2026-12-07
 charmeleon-japanese-base-set-no-rarity-5 | ALT-DONE | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | PSA 10 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | PSA 9 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | PSA 8.5 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | PSA 8 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | BGS 8.5 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | BGS 8 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | CGC 10 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | CGC 9.5 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | CGC 9 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | CGC 8.5 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | CGC 8 | ALT-READ | 2026-12-07
+ninetales-japanese-base-set-no-rarity-38-holo | ALT-DONE | 2026-12-07

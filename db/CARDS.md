@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42342 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42359 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1698,11 +1698,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-12-01 at $29
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Ninetales #038 Holo
-`ninetales-japanese-base-set-no-rarity-38-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`ninetales-japanese-base-set-no-rarity-38-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 3 sales, newest 2026-11-08 at $8,600
-- **PSA 8**: 12 sales, newest 2026-11-16 at $6,000
+- **PSA 9**: 12 sales, newest 2026-11-20 at $9,000
+- **PSA 8**: 16 sales, newest 2026-12-06 at $3,720
 - **PSA 7**: 2 sales, newest 2026-10-11 at $1,370
 - **PSA 6**: 1 sale, newest 2026-09-15 at $600
 - PSA 5: *none found*
@@ -1710,7 +1710,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 2 sales, newest 2026-09-14 at $395
 - **PSA 2**: 1 sale, newest 2026-11-09 at $225
 - PSA 1: *none found*
-- **CGC 10**: 2 sales, newest 2026-09-06 at $14,191
+- **CGC 10**: 3 sales, newest 2026-09-06 at $14,191
+- **CGC 8**: 3 sales, newest 2026-05-20 at $1,025
 - **BGS 9.5**: 1 sale, newest 2022-09-23 at $4,320
 - Raw: *none found*
 - **CGC 4.5**: 1 sale, newest 2026-09-19 at $351
