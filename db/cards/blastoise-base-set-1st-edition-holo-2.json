@@ -149,20 +149,90 @@
    "g": "PSA 5",
    "usd": 2000,
    "v": "Alt (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 3",
+   "usd": 1233.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 3",
+   "usd": 1225.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-15",
+   "g": "PSA 3",
+   "usd": 1600.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-05-26",
+   "g": "PSA 3",
+   "usd": 1400.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-05-15",
+   "g": "PSA 3",
+   "usd": 1450.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-14",
+   "g": "PSA 3",
+   "usd": 1150.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-17",
+   "g": "PSA 3",
+   "usd": 960.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-22",
+   "g": "PSA 3",
+   "usd": 990.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-06-13",
+   "g": "PSA 3",
+   "usd": 690.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-06-05",
+   "g": "PSA 3",
+   "usd": 799.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-05-19",
+   "g": "PSA 3",
+   "usd": 695.0,
+   "v": "eBay (fixed price, sold)"
   }
  ],
- "noSales": [],
- "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "noSales": [
+  "PSA 10",
+  "PSA 2"
+ ],
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. 7 Dec: PSA 3 from eBay 3-yr sold; PSA 10 (eBay: only a $9 junk row ignored; Alt sold search: none) and PSA 2 (eBay: none) listed in noSales. Alt card-page read/BGS/CGC still open.",
  "sources": [
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "pop": [
   [

@@ -31,6 +31,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-06",
+   "g": "PSA 7",
+   "usd": 954.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 5",
+   "usd": 455.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-11-30",
    "g": "CGC 8.5",
    "usd": 870,
@@ -77,20 +89,570 @@
    "g": "PSA 6",
    "usd": 650,
    "v": "Fanatics (buy now)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 5",
+   "usd": 699.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 7",
+   "usd": 1000.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 5",
+   "usd": 725.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 7",
+   "usd": 900.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 3",
+   "usd": 395.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 5",
+   "usd": 635.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 3",
+   "usd": 425.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 5",
+   "usd": 600.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 9",
+   "usd": 3600.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 3",
+   "usd": 450.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 3",
+   "usd": 528.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 3",
+   "usd": 331.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 5",
+   "usd": 696.96,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 5",
+   "usd": 700.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 5",
+   "usd": 550.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 7",
+   "usd": 950.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "PSA 7",
+   "usd": 1000.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 7",
+   "usd": 910.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 9",
+   "usd": 2501.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-21",
+   "g": "PSA 3",
+   "usd": 400.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-07-18",
+   "g": "PSA 3",
+   "usd": 374.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-09",
+   "g": "PSA 2",
+   "usd": 355.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 9",
+   "usd": 2350.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "PSA 7",
+   "usd": 899.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 7",
+   "usd": 1099.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 5",
+   "usd": 650.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-05-20",
+   "g": "PSA 5",
+   "usd": 455.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 7",
+   "usd": 712.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-05",
+   "g": "PSA 7",
+   "usd": 850.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-04-28",
+   "g": "PSA 3",
+   "usd": 375.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "PSA 7",
+   "usd": 890.22,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 5",
+   "usd": 696.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 5",
+   "usd": 660.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 5",
+   "usd": 464.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-10",
+   "g": "PSA 5",
+   "usd": 570.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-03-07",
+   "g": "PSA 9",
+   "usd": 2565.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-02-26",
+   "g": "PSA 5",
+   "usd": 480.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 5",
+   "usd": 450.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-24",
+   "g": "PSA 5",
+   "usd": 415.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2026-01-17",
+   "g": "PSA 5",
+   "usd": 415.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "PSA 7",
+   "usd": 700.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-12-19",
+   "g": "PSA 9",
+   "usd": 2000.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 7",
+   "usd": 450.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-12-05",
+   "g": "PSA 5",
+   "usd": 379.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-11-17",
+   "g": "PSA 5",
+   "usd": 400.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-10-29",
+   "g": "PSA 3",
+   "usd": 299.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-10-04",
+   "g": "PSA 7",
+   "usd": 640.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-10-02",
+   "g": "PSA 9",
+   "usd": 2126.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-28",
+   "g": "PSA 7",
+   "usd": 575.69,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-08",
+   "g": "PSA 5",
+   "usd": 300.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-29",
+   "g": "PSA 5",
+   "usd": 290.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-08-28",
+   "g": "PSA 3",
+   "usd": 399.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-27",
+   "g": "PSA 7",
+   "usd": 575.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-26",
+   "g": "PSA 5",
+   "usd": 335.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-08-20",
+   "g": "PSA 9",
+   "usd": 2000.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-07-23",
+   "g": "PSA 3",
+   "usd": 210.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-06-26",
+   "g": "PSA 7",
+   "usd": 625.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-06-17",
+   "g": "PSA 7",
+   "usd": 500.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-06-12",
+   "g": "PSA 9",
+   "usd": 1481.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-05-03",
+   "g": "PSA 3",
+   "usd": 255.75,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-04-22",
+   "g": "PSA 5",
+   "usd": 360.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-03-09",
+   "g": "PSA 5",
+   "usd": 300.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-03-02",
+   "g": "PSA 7",
+   "usd": 400.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-02-11",
+   "g": "PSA 7",
+   "usd": 449.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-02-05",
+   "g": "PSA 3",
+   "usd": 149.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-01-19",
+   "g": "PSA 7",
+   "usd": 499.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2025-01-09",
+   "g": "PSA 5",
+   "usd": 260.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-12-26",
+   "g": "PSA 5",
+   "usd": 260.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-12-12",
+   "g": "PSA 9",
+   "usd": 1550.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-11-29",
+   "g": "PSA 5",
+   "usd": 304.01,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-11-23",
+   "g": "PSA 7",
+   "usd": 450.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-10-07",
+   "g": "PSA 7",
+   "usd": 375.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-08-02",
+   "g": "PSA 7",
+   "usd": 450.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-06-16",
+   "g": "PSA 7",
+   "usd": 400.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-26",
+   "g": "PSA 9",
+   "usd": 887.94,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-26",
+   "g": "PSA 5",
+   "usd": 300.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-05-01",
+   "g": "PSA 9",
+   "usd": 2214.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-04-23",
+   "g": "PSA 5",
+   "usd": 250.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-04-11",
+   "g": "PSA 9",
+   "usd": 1000.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-04-11",
+   "g": "PSA 7",
+   "usd": 325.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-04-02",
+   "g": "PSA 9",
+   "usd": 117.5,
+   "v": "eBay (auction)",
+   "x": "outlier"
+  },
+  {
+   "d": "2024-03-29",
+   "g": "PSA 9",
+   "usd": 924.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-29",
+   "g": "PSA 5",
+   "usd": 205.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-24",
+   "g": "PSA 7",
+   "usd": 361.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-05",
+   "g": "PSA 9",
+   "usd": 1199.99,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-02-26",
+   "g": "PSA 7",
+   "usd": 307.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-02-20",
+   "g": "PSA 5",
+   "usd": 300.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2024-02-09",
+   "g": "PSA 9",
+   "usd": 1045.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-01-23",
+   "g": "PSA 7",
+   "usd": 365.0,
+   "v": "eBay (fixed price, sold)"
+  },
+  {
+   "d": "2023-12-24",
+   "g": "PSA 5",
+   "usd": 275.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-12-10",
+   "g": "PSA 5",
+   "usd": 223.5,
+   "v": "eBay (auction)"
   }
  ],
- "noSales": [],
- "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "noSales": [
+  "PSA 1"
+ ],
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. 7 Dec: PSA 9/7/5/3/2 from eBay 3-yr sold ($117.50 Apr 2024 PSA 9 auction kept as titled; check lot). PSA 1 none on eBay 3-yr. Alt/BGS/CGC not read.",
  "sources": [
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [
   "Alt",
-  "Fanatics"
+  "Fanatics",
+  "eBay"
  ],
  "pop": [
   [
@@ -153,5 +715,8 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
- }
+ },
+ "flags": [
+  "PSA 9 sale of $118 on 2024-04-02 is far from the usual $1,022 (left out of the price)"
+ ]
 }

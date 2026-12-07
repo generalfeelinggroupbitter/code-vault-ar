@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38228 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38331 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5072,14 +5072,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-02 at $43,666
 
 ## 1999 Pokémon Base Set 1st Edition Blastoise #2/102 Holo
-`blastoise-base-set-1st-edition-holo-2` · checked 2026-12-03 · Alt, Fanatics
+`blastoise-base-set-1st-edition-holo-2` · checked 2026-12-07 · Alt, Fanatics
 
+- PSA 10: *none found*
 - **PSA 9**: 2 sales, newest 2026-11-29 at $9,217
 - **PSA 8**: 2 sales, newest 2026-11-29 at $4,881
 - **PSA 7**: 3 sales, newest 2026-11-22 at $3,401
 - **PSA 6**: 3 sales, newest 2026-11-28 at $2,450
 - **PSA 5**: 1 sale, newest 2026-11-15 at $2,000
 - **PSA 4**: 2 sales, newest 2026-12-01 at $1,400
+- **PSA 3**: 11 sales, newest 2026-10-09 at $1,233
+- PSA 2: *none found*
 - **PSA 1**: 1 sale, newest 2026-11-23 at $720
 - **CGC 9.5**: 1 sale, newest 2026-11-25 at $6,307
 - **BGS 9.5**: 1 sale, newest 2026-11-29 at $18,300
@@ -5276,12 +5279,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-23 at $630
 
 ## 1999 Pokémon Base Set 1st Edition Ninetales #12/102 Holo
-`ninetales-base-set-1st-edition-holo-12` · checked 2026-12-03 · Alt, Fanatics
+`ninetales-base-set-1st-edition-holo-12` · checked 2026-12-07 · Alt, Fanatics
+> ⚠️ PSA 9 sale of $118 on 2024-04-02 is far from the usual $1,022 (left out of the price)
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $17,400
+- **PSA 9**: 15 sales, newest 2026-09-25 at $3,600
 - **PSA 8**: 2 sales, newest 2026-11-25 at $1,880
+- **PSA 7**: 29 sales, newest 2026-12-06 at $954
 - **PSA 6**: 1 sale, newest 2026-11-17 at $650
+- **PSA 5**: 34 sales, newest 2026-12-06 at $455
 - **PSA 4**: 1 sale, newest 2026-11-23 at $360
+- **PSA 3**: 13 sales, newest 2026-10-04 at $395
+- **PSA 2**: 1 sale, newest 2026-07-09 at $355
+- PSA 1: *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $870
 - **CGC 8**: 1 sale, newest 2026-11-23 at $720
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $372
