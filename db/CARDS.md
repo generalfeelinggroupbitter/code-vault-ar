@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34679 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34720 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5183,7 +5183,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-24 at $163
 
 ## 1999 Pokémon Base Set 1st Edition Mewtwo #10/102 Holo
-`mewtwo-base-set-1st-edition-holo-10` · checked 2026-12-03 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
+`mewtwo-base-set-1st-edition-holo-10` · checked 2026-12-07 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
 
 - **PSA 10**: 2 sales, newest 2026-11-23 at $102,000
 - **PSA 9**: 10 sales, newest 2026-12-01 at $7,188
@@ -5192,6 +5192,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 3 sales, newest 2026-11-18 at $1,438
 - **PSA 5**: 2 sales, newest 2026-10-30 at $1,675
 - **PSA 4**: 2 sales, newest 2026-11-06 at $1,000
+- **PSA 3**: 6 sales, newest 2026-06-23 at $1,060
+- PSA 2: *none found*
 - **PSA 1**: 2 sales, newest 2026-11-30 at $480
 - **CGC 10**: 3 sales, newest 2026-11-23 at $7,200
 - **CGC 9**: 3 sales, newest 2023-02-15 at $1,320
@@ -16157,12 +16159,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-23 at $300
 
 ## 2005 Pokémon EX Unseen Forces Lugia ex #105 Holo
-`lugia-ex-ex-unseen-forces-holo-105` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`lugia-ex-ex-unseen-forces-holo-105` · checked 2026-12-07 · Fanatics, Goldin, Heritage, eBay
 
 - **PSA 10**: 3 sales, newest 2026-11-20 at $99,000
 - **PSA 9**: 5 sales, newest 2026-11-30 at $8,400
 - **PSA 8**: 8 sales, newest 2026-11-09 at $3,360
 - **PSA 7**: 1 sale, newest 2026-11-16 at $2,190
+- **PSA 6**: 7 sales, newest 2026-10-28 at $3,500
+- **PSA 5**: 2 sales, newest 2026-11-16 at $1,400
+- **PSA 4**: 13 sales, newest 2026-10-18 at $1,700
+- **PSA 3**: 4 sales, newest 2026-10-20 at $1,150
+- **PSA 2**: 3 sales, newest 2025-08-09 at $340
+- **PSA 1**: 6 sales, newest 2026-11-25 at $610
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $1,770
 - **CGC 8**: 1 sale, newest 2026-11-11 at $3,100
 - **BGS 9**: 1 sale, newest 2026-11-23 at $3,600

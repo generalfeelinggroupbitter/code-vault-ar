@@ -115,6 +115,12 @@
    "v": "Heritage (auction 7458, lot 38045)"
   },
   {
+   "d": "2026-06-23",
+   "g": "PSA 3",
+   "usd": 1060.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-02-25",
    "g": "CGC 8",
    "usd": 1812.5,
@@ -181,10 +187,28 @@
    "v": "Heritage (auction 7410, lot 36085)"
   },
   {
+   "d": "2025-03-05",
+   "g": "PSA 3",
+   "usd": 295.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-12-22",
+   "g": "PSA 3",
+   "usd": 295.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2024-12-11",
    "g": "CGC 6",
    "usd": 450.0,
    "v": "Heritage (auction 332450, lot 57041)"
+  },
+  {
+   "d": "2024-12-04",
+   "g": "PSA 3",
+   "usd": 325.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2024-10-02",
@@ -229,6 +253,12 @@
    "v": "Heritage (auction 332425, lot 58068)"
   },
   {
+   "d": "2024-05-29",
+   "g": "PSA 3",
+   "usd": 349.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2024-05-23",
    "g": "PSA 9",
    "usd": 2000.0,
@@ -239,6 +269,12 @@
    "g": "PSA 9",
    "usd": 2000.0,
    "v": "Heritage (auction 7371, lot 37064)"
+  },
+  {
+   "d": "2024-05-13",
+   "g": "PSA 3",
+   "usd": 290.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2024-04-26",
@@ -361,8 +397,10 @@
    "v": "Heritage (auction 312203, lot 68116)"
   }
  ],
- "noSales": [],
- "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "noSales": [
+  "PSA 2"
+ ],
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. | PSA 3 $1,060 eBay auction 2026-06-23 is more than 2x the next-lower PSA 3 ($349.99), lot page not checked | PSA 2: no sale on eBay 3 yr (grade-specific search)",
  "sources": [
   "Alt",
   "Fanatics",
@@ -370,7 +408,7 @@
   "eBay (3-year)",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-07",
  "why": "set",
  "lang": "en",
  "searched": [

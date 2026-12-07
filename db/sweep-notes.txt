@@ -647,3 +647,5 @@ FULL-CHECKED entei-pop-series-2-holo-1 2026-12-07
 FULL-CHECKED lugia-japanese-wind-from-the-sea-holo-90 2026-12-07
 FULL-CHECKED groudon-ex-delta-species-gold-star-111 2026-12-07
 FULL-CHECKED scyther-ex-ex-ruby-sapphire-holo-102 2026-12-07
+FULL-CHECKED lugia-ex-ex-unseen-forces-holo-105 2026-12-07
+FULL-CHECKED mewtwo-base-set-1st-edition-holo-10 2026-12-07
