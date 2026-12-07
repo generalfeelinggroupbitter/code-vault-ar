@@ -2022,3 +2022,12 @@ garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504 | PSA 9 (1 in windo
 garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504 | PSA 8 (1 in window) | ALT-READ | 2026-12-08
 garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504 | BGS 8 (0 in window) | ALT-READ | 2026-12-08
 garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504 | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt; no CGC chips)
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA 10 (6 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA 9 (7 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | PSA 8 (2 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | BGS 8.5 (0 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 10 (1 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 9.5 (1 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 9 (2 in window) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | CGC 8.5 / 8 (0 in window; BL skipped) | ALT-READ | 2026-12-08
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
