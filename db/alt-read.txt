@@ -640,3 +640,12 @@ leafeon-lv-x-majestic-dawn-99 | CGC 9 | ALT-READ | 2026-12-07
 leafeon-lv-x-majestic-dawn-99 | CGC 8.5 | ALT-READ | 2026-12-07
 leafeon-lv-x-majestic-dawn-99 | CGC 8 | ALT-READ | 2026-12-07
 leafeon-lv-x-majestic-dawn-99 | ALT-DONE | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | PSA 10 | ALT-READ | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | PSA 9 | ALT-READ | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | PSA 8.5 | ALT-READ | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | PSA 8 | ALT-READ | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | CGC 9.5 | ALT-READ | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | CGC 9 | ALT-READ | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | CGC 8.5 | ALT-READ | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | CGC 8 | ALT-READ | 2026-12-07
+giratina-lv-x-dp38-black-star-promo | ALT-DONE | 2026-12-07
