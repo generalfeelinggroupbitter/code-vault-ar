@@ -294,3 +294,11 @@ venusaur-japanese-base-set-3-holo | CGC 9 | ALT-READ | 2026-12-07
 venusaur-japanese-base-set-3-holo | CGC 8.5 | ALT-READ | 2026-12-07
 venusaur-japanese-base-set-3-holo | CGC 8 | ALT-READ | 2026-12-07
 venusaur-japanese-base-set-3-holo | ALT-DONE | 2026-12-07 (PSA 9 read only the last ~31 days; 1-12 month PSA 9 not yet from other platforms)
+nidorino-japanese-base-set-no-rarity-33 | PSA 10 | ALT-READ | 2026-12-07
+nidorino-japanese-base-set-no-rarity-33 | PSA 9 | ALT-READ | 2026-12-07
+nidorino-japanese-base-set-no-rarity-33 | PSA 8 | ALT-READ | 2026-12-07
+nidorino-japanese-base-set-no-rarity-33 | CGC 9.5 | ALT-READ | 2026-12-07
+nidorino-japanese-base-set-no-rarity-33 | CGC 9 | ALT-READ | 2026-12-07
+nidorino-japanese-base-set-no-rarity-33 | CGC 8.5 | ALT-READ | 2026-12-07
+nidorino-japanese-base-set-no-rarity-33 | CGC 8 | ALT-READ | 2026-12-07
+nidorino-japanese-base-set-no-rarity-33 | ALT-DONE | 2026-12-07
