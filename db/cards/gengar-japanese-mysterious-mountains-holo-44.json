@@ -442,6 +442,24 @@
    "g": "PSA 8",
    "usd": 178,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "BGS 9.5",
+   "usd": 7209,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-18",
+   "g": "BGS 9",
+   "usd": 3950,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "CGC 10",
+   "usd": 5900,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "noSales": [
@@ -460,7 +478,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "why": "set",
  "story": [
   [

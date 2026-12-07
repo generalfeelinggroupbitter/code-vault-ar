@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3007 cards, 53350 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3007 cards, 53361 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11596,10 +11596,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-16 at $1,230
 
 ## 2002 Pokémon Japanese Mysterious Mountains Celebi #091 Holo (Crystal type) 1st Edition
-`celebi-japanese-mysterious-mountains-1st-edition-holo-91` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
+`celebi-japanese-mysterious-mountains-1st-edition-holo-91` · checked 2026-12-08 · Fanatics Collect, Goldin, eBay (3-year)
 
-- **PSA 10**: 20 sales, newest 2026-11-02 at $19,300
-- **PSA 9**: 8 sales, newest 2026-11-29 at $3,720
+- **PSA 10**: 26 sales, newest 2026-11-02 at $19,300
+- **PSA 9**: 10 sales, newest 2026-11-29 at $3,720
 - **PSA 8**: 2 sales, newest 2026-12-02 at $6,850
 - **PSA 7**: 1 sale, newest 2026-09-22 at $4,100
 - **BGS 9.5**: 1 sale, newest 2026-03-01 at $6,788
@@ -11692,7 +11692,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-29 at $445
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo (Unlimited)
-`gengar-japanese-mysterious-mountains-holo-44` · checked 2026-12-07 · eBay (3-year), Alt
+`gengar-japanese-mysterious-mountains-holo-44` · checked 2026-12-08 · eBay (3-year), Alt
 
 - **PSA 10**: 20 sales, newest 2026-11-27 at $20,000
 - **PSA 9**: 25 sales, newest 2026-10-07 at $7,200
@@ -11704,7 +11704,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 4 sales, newest 2026-10-25 at $1,720
 - PSA 2: *none found*
 - **PSA 1**: 1 sale, newest 2026-10-15 at $1,680
-- **CGC 10**: 1 sale, newest 2026-11-15 at $8,250
+- **CGC 10**: 2 sales, newest 2026-11-15 at $8,250
+- **BGS 9.5**: 1 sale, newest 2026-11-27 at $7,209
+- **BGS 9**: 1 sale, newest 2026-06-18 at $3,950
 - **TAG 9**: 1 sale, newest 2026-04-29 at $4,000
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo 1st Edition
