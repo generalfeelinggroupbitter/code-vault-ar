@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 47771 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 47855 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20128,9 +20128,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai Lv.X Holo #104
 `darkrai-lv-x-great-encounters-104-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $20,924
-- **PSA 9**: 4 sales, newest 2026-11-17 at $1,665
-- **PSA 8**: 5 sales, newest 2026-12-02 at $1,050
+- **PSA 10**: 11 sales, newest 2026-11-26 at $20,924
+- **PSA 9**: 33 sales, newest 2026-11-17 at $1,665
+- **PSA 8**: 40 sales, newest 2026-12-02 at $1,050
+- **CGC 10**: 1 sale, newest 2026-03-19 at $1,245
+- **CGC 9**: 4 sales, newest 2026-11-29 at $405
+- **CGC 8.5**: 1 sale, newest 2025-12-31 at $100
+- **CGC 8**: 2 sales, newest 2026-07-13 at $269
+- **BGS 8.5**: 1 sale, newest 2026-03-25 at $160
+- **BGS 8**: 2 sales, newest 2026-03-15 at $134
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Dialga #16 Reverse Holo
 `dialga-great-encounters-reverse-holo-16` · checked 2026-12-07 · -
