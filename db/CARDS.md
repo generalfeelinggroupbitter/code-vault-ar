@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51257 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51288 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19707,9 +19707,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-05 at $150
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir #332 Holo
-`gardevoir-japanese-diamond-pearl-dawn-dash-holo-332` · checked 2026-12-07 · -
+`gardevoir-japanese-diamond-pearl-dawn-dash-holo-332` · checked 2026-12-08 · -
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $810
+- **PSA 10**: 17 sales, newest 2026-11-25 at $492
+- **PSA 9**: 6 sales, newest 2026-09-30 at $105
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir Lv.X 1st Edition Holo
 `gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
@@ -19977,9 +19978,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-05-10 at $42
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Garchomp #504 Holo
-`garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504` · checked 2026-12-07 · -
+`garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504` · checked 2026-12-08 · -
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $865
+- **PSA 10**: 13 sales, newest 2026-11-23 at $1,000
+- **PSA 9**: 1 sale, newest 2026-09-23 at $150
+- **PSA 8**: 1 sale, newest 2026-10-09 at $45
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Honchkrow Holo
 `honchkrow-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
