@@ -1,0 +1,29 @@
+{
+ "id": "gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir Lv.X Holo",
+ "game": "pokemon",
+ "match": [
+  "GARDEVOIR",
+  "LV.X",
+  "JAPANESE",
+  "DAWN DASH"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 1076.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "mismagius-diamond-pearl-holo-10",
+ "name": "2007 Pokémon Diamond & Pearl Mismagius #10 Holo",
+ "game": "pokemon",
+ "match": [
+  "MISMAGIUS",
+  "DIAMOND & PEARL",
+  "10/130"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 455.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

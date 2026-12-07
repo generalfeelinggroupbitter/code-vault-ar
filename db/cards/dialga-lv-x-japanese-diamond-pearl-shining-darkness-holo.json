@@ -1,0 +1,29 @@
+{
+ "id": "dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Shining Darkness Dialga Lv.X Holo",
+ "game": "pokemon",
+ "match": [
+  "DIALGA",
+  "LV.X",
+  "JAPANESE",
+  "SHINING DARKNESS"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 2500.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

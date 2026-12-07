@@ -1,0 +1,28 @@
+{
+ "id": "moltres-majestic-dawn-holo-10",
+ "name": "2008 Pokémon Diamond & Pearl Majestic Dawn Moltres #10 Holo",
+ "game": "pokemon",
+ "match": [
+  "MOLTRES",
+  "MAJESTIC DAWN",
+  "10"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 8",
+   "usd": 310.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

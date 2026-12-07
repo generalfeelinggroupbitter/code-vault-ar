@@ -1,0 +1,28 @@
+{
+ "id": "luxray-japanese-diamond-pearl-temple-of-anger-holo",
+ "name": "2008 Pokémon Japanese Diamond & Pearl Temple of Anger Luxray Holo",
+ "game": "pokemon",
+ "match": [
+  "LUXRAY",
+  "JAPANESE",
+  "TEMPLE OF ANGER"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 650.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

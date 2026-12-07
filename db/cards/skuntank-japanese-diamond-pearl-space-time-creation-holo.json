@@ -1,0 +1,28 @@
+{
+ "id": "skuntank-japanese-diamond-pearl-space-time-creation-holo",
+ "name": "2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Skuntank Holo",
+ "game": "pokemon",
+ "match": [
+  "SKUNTANK",
+  "JAPANESE",
+  "SPACE-TIME"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 200.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

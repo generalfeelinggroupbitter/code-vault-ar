@@ -1,0 +1,29 @@
+{
+ "id": "empoleon-lv-x-diamond-pearl-holo-120",
+ "name": "2007 Pokémon Diamond & Pearl Empoleon Lv.X #120 Holo",
+ "game": "pokemon",
+ "match": [
+  "EMPOLEON",
+  "LV.X",
+  "DIAMOND & PEARL",
+  "120"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 625.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

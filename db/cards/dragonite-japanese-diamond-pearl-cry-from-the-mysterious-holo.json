@@ -1,0 +1,28 @@
+{
+ "id": "dragonite-japanese-diamond-pearl-cry-from-the-mysterious-holo",
+ "name": "2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Dragonite Holo",
+ "game": "pokemon",
+ "match": [
+  "DRAGONITE",
+  "JAPANESE",
+  "CRY FROM THE MYSTERIOUS"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 2000.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
