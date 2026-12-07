@@ -122,3 +122,16 @@ pikachu-japanese-base-set-no-rarity-25 | CGC 9 | ALT-READ | 2026-12-07
 pikachu-japanese-base-set-no-rarity-25 | CGC 8.5 | ALT-READ | 2026-12-07
 pikachu-japanese-base-set-no-rarity-25 | CGC 8 | ALT-READ | 2026-12-07
 pikachu-japanese-base-set-no-rarity-25 | ALT-DONE | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | PSA 10 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | PSA 9 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | PSA 8.5 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | PSA 8 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | PSA 5 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | BGS 9 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | BGS 8.5 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | BGS 8 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | CGC 10 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | CGC 9 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | CGC 8.5 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | CGC 8 | ALT-READ | 2026-12-07
+nidoking-japanese-base-set-no-rarity-34-holo | ALT-DONE | 2026-12-07
