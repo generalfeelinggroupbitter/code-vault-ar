@@ -2427,6 +2427,222 @@
    "g": "PSA 8",
    "usd": 1050,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 1",
+   "usd": 4950,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 1",
+   "usd": 6600,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 1",
+   "usd": 8550,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 1",
+   "usd": 3240,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-06",
+   "g": "PSA 1",
+   "usd": 3400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-28",
+   "g": "PSA 1",
+   "usd": 3360,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 1",
+   "usd": 3450,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-02-09",
+   "g": "PSA 1",
+   "usd": 410,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 2",
+   "usd": 5100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "PSA 2",
+   "usd": 4500,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 2",
+   "usd": 3471,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "PSA 2",
+   "usd": 3037,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-06-09",
+   "g": "PSA 2",
+   "usd": 3000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-15",
+   "g": "PSA 2",
+   "usd": 2882,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 2",
+   "usd": 2760,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-11",
+   "g": "PSA 2",
+   "usd": 2499,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-03-27",
+   "g": "PSA 2",
+   "usd": 781,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2022-12-02",
+   "g": "PSA 2",
+   "usd": 375,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 6",
+   "usd": 6500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 6",
+   "usd": 8400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 6",
+   "usd": 10500,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "PSA 6",
+   "usd": 7500,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-06-23",
+   "g": "PSA 6",
+   "usd": 5800,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-17",
+   "g": "PSA 6",
+   "usd": 4000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-10-21",
+   "g": "PSA 6",
+   "usd": 3850,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-10-19",
+   "g": "PSA 6",
+   "usd": 3120,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-04-24",
+   "g": "PSA 6",
+   "usd": 1211,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2025-02-14",
+   "g": "PSA 6",
+   "usd": 1353,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-11-24",
+   "g": "PSA 6",
+   "usd": 942,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-09-07",
+   "g": "PSA 6",
+   "usd": 923,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-05-19",
+   "g": "PSA 6",
+   "usd": 644,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-02-29",
+   "g": "PSA 6",
+   "usd": 640,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2023-12-15",
+   "g": "PSA 6",
+   "usd": 510,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-08-09",
+   "g": "PSA 6",
+   "usd": 770,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2023-03-15",
+   "g": "PSA 6",
+   "usd": 607,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-04-03",
+   "g": "PSA 6",
+   "usd": 492,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "noSales": [],
