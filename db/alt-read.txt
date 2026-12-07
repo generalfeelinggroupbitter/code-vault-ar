@@ -2114,3 +2114,7 @@ mismagius-japanese-diamond-pearl-space-time-creation-holo | PSA 10 (1 in window)
 mismagius-japanese-diamond-pearl-space-time-creation-holo | PSA 9 (0 in window) | ALT-READ | 2026-12-08
 mismagius-japanese-diamond-pearl-space-time-creation-holo | PSA 8 (0 in window) | ALT-READ | 2026-12-08
 mismagius-japanese-diamond-pearl-space-time-creation-holo | ALT-DONE | 2026-12-08 (PSA 10/9/8 chips on Alt; listing titled Mismagius #DP1; extra 8.5 chip not read)
+ho-oh-japanese-diamond-pearl-shining-darkness-holo-300 | PSA 10 (20 in window) | ALT-READ | 2026-12-08
+ho-oh-japanese-diamond-pearl-shining-darkness-holo-300 | PSA 9 (23 in window) | ALT-READ | 2026-12-08
+ho-oh-japanese-diamond-pearl-shining-darkness-holo-300 | PSA 8 (7 in window) | ALT-READ | 2026-12-08
+ho-oh-japanese-diamond-pearl-shining-darkness-holo-300 | ALT-DONE | 2026-12-08 (all PSA chips on Alt; no BGS/CGC chips on this listing)

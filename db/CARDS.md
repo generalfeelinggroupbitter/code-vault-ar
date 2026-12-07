@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51585 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51634 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24598,9 +24598,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-11 at $1,926
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Ho-Oh Holo #300
-`ho-oh-japanese-diamond-pearl-shining-darkness-holo-300` · checked 2026-12-07 · -
+`ho-oh-japanese-diamond-pearl-shining-darkness-holo-300` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-07 at $899
+- **PSA 10**: 20 sales, newest 2026-11-30 at $898
+- **PSA 9**: 23 sales, newest 2026-11-22 at $132
+- **PSA 8**: 7 sales, newest 2026-11-07 at $77
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Raikou Holo #293
 `raikou-japanese-diamond-pearl-shining-darkness-holo-293` · checked 2026-12-08 · -
