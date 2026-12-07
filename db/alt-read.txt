@@ -1495,3 +1495,14 @@ dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | BGS 9 (none) | ALT-R
 dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | BGS 8.5 (none) | ALT-READ | 2026-12-08
 dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | BGS 8 (none) | ALT-READ | 2026-12-08
 dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | ALT-DONE | 2026-12-08 (all PSA/BGS chips on Alt; no CGC chips)
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | PSA 10 | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | PSA 9 | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | PSA 8 | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | BGS 9 | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | BGS 8.5 (none in window) | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | BGS 8 (none in window) | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | CGC 10 | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | CGC 9 | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | CGC 8.5 | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | CGC 8 (none in window) | ALT-READ | 2026-12-08
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
