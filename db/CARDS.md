@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42324 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42342 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1075,14 +1075,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-09-22 at $1,098
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charmeleon #005
-`charmeleon-japanese-base-set-no-rarity-5` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`charmeleon-japanese-base-set-no-rarity-5` · checked 2026-12-07 · Alt, Goldin, eBay (3-year), Fanatics
 
-- **PSA 10**: 6 sales, newest 2026-10-18 at $14,250
-- **PSA 9**: 13 sales, newest 2026-11-21 at $518
-- **PSA 8**: 9 sales, newest 2026-10-26 at $750
+- **PSA 10**: 8 sales, newest 2026-10-18 at $14,250
+- **PSA 9**: 18 sales, newest 2026-11-21 at $518
+- **PSA 8**: 17 sales, newest 2026-10-26 at $750
 - **PSA 7**: 1 sale, newest 2024-04-01 at $47
 - **PSA 5**: 4 sales, newest 2026-09-10 at $275
 - **PSA 2**: 1 sale, newest 2026-09-19 at $66
+- **CGC 8.5**: 1 sale, newest 2025-12-27 at $86
+- **CGC 8**: 1 sale, newest 2026-01-11 at $66
+- **BGS 8**: 1 sale, newest 2026-06-02 at $280
 - **Raw**: 2 sales, newest 2026-11-01 at $35
 - **CGC 4.5**: 2 sales, newest 2026-09-05 at $63
 - **CGC 6**: 1 sale, newest 2026-10-26 at $77

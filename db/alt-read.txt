@@ -201,3 +201,13 @@ bulbasaur-japanese-base-set-no-rarity-1 | CGC 9 | ALT-READ | 2026-12-07
 bulbasaur-japanese-base-set-no-rarity-1 | CGC 8.5 | ALT-READ | 2026-12-07
 bulbasaur-japanese-base-set-no-rarity-1 | CGC 8 | ALT-READ | 2026-12-07
 bulbasaur-japanese-base-set-no-rarity-1 | ALT-DONE | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | PSA 10 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | PSA 9 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | PSA 8 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | BGS 9 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | BGS 8.5 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | BGS 8 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | CGC 9 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | CGC 8.5 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | CGC 8 | ALT-READ | 2026-12-07
+charmeleon-japanese-base-set-no-rarity-5 | ALT-DONE | 2026-12-07
