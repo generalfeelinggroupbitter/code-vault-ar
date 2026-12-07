@@ -657,3 +657,6 @@ FULL-CHECKED chansey-ex-ex-ruby-sapphire-holo-96 2026-12-07
 FULL-CHECKED arcanine-aquapolis-holo-h2 2026-12-07
 FULL-CHECKED gengar-japanese-topsun-blue-back-94 2026-12-07
 FULL-CHECKED gengar-japanese-mysterious-mountains-1st-edition-holo-44 2026-12-07
+FULL-CHECKED poliwrath-base-set-1st-edition-holo-13 2026-12-07
+FULL-CHECKED torchic-ex-crystal-guardians-reverse-holo-66 2026-12-07
+FULL-CHECKED blissey-ex-ex-unseen-forces-holo-101 2026-12-07

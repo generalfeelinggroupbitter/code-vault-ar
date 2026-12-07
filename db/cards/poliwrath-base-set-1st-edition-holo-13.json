@@ -115,6 +115,24 @@
    "v": "Alt (best offer)"
   },
   {
+   "d": "2026-09-10",
+   "g": "PSA 2",
+   "usd": 305.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 3",
+   "usd": 360.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-01",
+   "g": "PSA 3",
+   "usd": 280.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-05-18",
    "g": "PSA 9",
    "usd": 1891,
@@ -145,6 +163,24 @@
    "v": "Goldin (auction, 18 bids)"
   },
   {
+   "d": "2026-04-06",
+   "g": "PSA 3",
+   "usd": 325.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 3",
+   "usd": 260.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 3",
+   "usd": 271.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-03-16",
    "g": "CGC 7",
    "usd": 332,
@@ -161,6 +197,12 @@
    "g": "PSA 9",
    "usd": 2000,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 3",
+   "usd": 333.33,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-02-16",
@@ -187,6 +229,18 @@
    "v": "Heritage (auction)"
   },
   {
+   "d": "2026-01-25",
+   "g": "PSA 3",
+   "usd": 263.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 1",
+   "usd": 341.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-01-14",
    "g": "CGC 8.5",
    "usd": 781.25,
@@ -197,6 +251,18 @@
    "g": "PSA 8",
    "usd": 733,
    "v": "Goldin (auction, 33 bids)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 1",
+   "usd": 316.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-20",
+   "g": "PSA 3",
+   "usd": 164.51,
+   "v": "eBay (auction)"
   },
   {
    "d": "2025-11-05",
@@ -253,6 +319,12 @@
    "v": "Heritage (auction)"
   },
   {
+   "d": "2025-02-01",
+   "g": "PSA 3",
+   "usd": 112.5,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-01-03",
    "g": "CGC 5.5",
    "usd": 201,
@@ -263,6 +335,12 @@
    "g": "CGC 8",
    "usd": 375,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2024-12-01",
+   "g": "PSA 3",
+   "usd": 160.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2024-08-28",
@@ -302,7 +380,7 @@
   }
  ],
  "noSales": [],
- "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. PSA 3/2/1 (7 Dec): eBay 3yr sold, English rows that say 1st Edition; foreign, swirl and a PSA 3 row without 'holo' in the title left out.",
  "sources": [
   "Alt",
   "Fanatics",
@@ -315,10 +393,10 @@
  "lang": "en",
  "searched": [
   "Alt",
-  "eBay",
   "Fanatics",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "eBay"
  ],
  "pop": [
   [

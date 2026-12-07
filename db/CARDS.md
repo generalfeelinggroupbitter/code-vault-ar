@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 35571 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 35648 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5277,6 +5277,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 4 sales, newest 2026-11-13 at $500
 - **PSA 5**: 1 sale, newest 2026-04-29 at $375
 - **PSA 4**: 2 sales, newest 2026-11-16 at $252
+- **PSA 3**: 10 sales, newest 2026-08-15 at $360
+- **PSA 2**: 1 sale, newest 2026-09-10 at $305
+- **PSA 1**: 2 sales, newest 2026-01-18 at $341
 - **CGC 9**: 3 sales, newest 2025-11-05 at $1,062
 - **CGC 8.5**: 1 sale, newest 2026-01-14 at $781
 - **CGC 8**: 2 sales, newest 2024-12-11 at $375
@@ -16092,6 +16095,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $29,400
 - **PSA 9**: 3 sales, newest 2026-11-23 at $420
+- **PSA 8**: 25 sales, newest 2026-11-12 at $583
+- **PSA 7**: 20 sales, newest 2026-10-14 at $300
+- **PSA 6**: 4 sales, newest 2026-04-28 at $90
+- **PSA 5**: 2 sales, newest 2026-11-22 at $200
+- PSA 4: *none found*
+- **PSA 3**: 1 sale, newest 2026-11-21 at $39
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2026-01-27 at $145
 - **CGC 10**: 1 sale, newest 2026-09-13 at $800
 
 ## 2005 Pokémon EX Unseen Forces Celebi ex #117 Holo
@@ -17298,6 +17309,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-09-18 at $28,500
 - **PSA 9**: 1 sale, newest 2025-11-11 at $62
 - **PSA 8**: 1 sale, newest 2026-11-30 at $540
+- **PSA 7**: 6 sales, newest 2026-10-21 at $1,500
+- **PSA 6**: 2 sales, newest 2026-10-15 at $500
+- **PSA 5**: 3 sales, newest 2026-11-13 at $450
 
 ## 2006 Pokémon EX Crystal Guardians Treecko #67 Reverse Holo
 `treecko-ex-crystal-guardians-reverse-holo-67` · checked 2026-12-06 · eBay

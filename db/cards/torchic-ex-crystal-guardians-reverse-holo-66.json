@@ -23,9 +23,9 @@
  ],
  "searched": [
   "Fanatics",
+  "Goldin",
   "Heritage",
-  "eBay",
-  "Goldin"
+  "eBay"
  ],
  "sales": [
   {
@@ -35,9 +35,57 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-13",
+   "g": "PSA 5",
+   "usd": 450.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 7",
+   "usd": 1500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 6",
+   "usd": 500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 7",
+   "usd": 455.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 7",
+   "usd": 300.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-09-18",
    "g": "PSA 10",
    "usd": 28500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 7",
+   "usd": 75.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-19",
+   "g": "PSA 6",
+   "usd": 28.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-12",
+   "g": "PSA 7",
+   "usd": 29.0,
    "v": "eBay (fixed price)"
   },
   {
@@ -45,8 +93,26 @@
    "g": "PSA 9",
    "usd": 61.99,
    "v": "eBay"
+  },
+  {
+   "d": "2025-08-25",
+   "g": "PSA 7",
+   "usd": 30.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-05-12",
+   "g": "PSA 5",
+   "usd": 20.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-07-26",
+   "g": "PSA 5",
+   "usd": 16.99,
+   "v": "eBay (fixed price)"
   }
  ],
  "asOf": "2026-12-06",
- "note": "High-price notes: PSA 10 $28,500 on 2026-09-18 (eBay) is more than 2x the next-lower PSA 10 sale; none other on file, lot page not checked"
+ "note": "High-price notes: PSA 10 $28,500 on 2026-09-18 (eBay) is more than 2x the next-lower PSA 10 sale; none other on file, lot page not checked PSA 7/6/5 (7 Dec): eBay 3yr sold, reverse-holo rows; Japanese, stamped, 1st Ed and lot rows left out. Late-2026 rows are far above the 2024-26 norm of $16-$75: PSA 7 $1,500 (21 Oct 2026), $455, $300; PSA 6 $500 (15 Oct 2026); PSA 5 $450 (13 Nov 2026). All >2x the next-lower sale, kept per owner rule; lot pages not checked."
 }
