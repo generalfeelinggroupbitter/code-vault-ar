@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42375 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42376 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1206,7 +1206,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-18 at $325
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Dratini #147
-`dratini-japanese-base-set-no-rarity-147` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`dratini-japanese-base-set-no-rarity-147` · checked 2026-12-07 · Alt, Goldin, eBay (3-year), Fanatics
 
 - **PSA 10**: 7 sales, newest 2026-09-08 at $12,000
 - **PSA 9**: 10 sales, newest 2026-10-30 at $1,500
@@ -1214,7 +1214,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-10-02 at $150
 - **PSA 5**: 2 sales, newest 2026-09-06 at $53
 - **PSA 4**: 1 sale, newest 2026-10-04 at $40
-- **CGC 8**: 1 sale, newest 2025-04-11 at $30
+- **CGC 8**: 2 sales, newest 2026-01-01 at $30
 - **CGC 6**: 1 sale, newest 2026-10-04 at $97
 - **CGC 7.5**: 1 sale, newest 2026-01-01 at $36
 
