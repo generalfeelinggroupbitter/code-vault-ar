@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42376 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 42388 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1513,11 +1513,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $260
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Machamp #068 Holo
-`machamp-japanese-base-set-no-rarity-68-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`machamp-japanese-base-set-no-rarity-68-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
 
 - PSA 10: *none found*
-- **PSA 9**: 9 sales, newest 2026-11-23 at $7,500
-- **PSA 8**: 12 sales, newest 2026-11-30 at $1,680
+- **PSA 9**: 15 sales, newest 2026-11-23 at $7,500
+- **PSA 8**: 18 sales, newest 2026-11-30 at $1,680
 - **PSA 7**: 3 sales, newest 2026-11-02 at $1,000
 - **PSA 6**: 1 sale, newest 2026-09-09 at $700
 - **PSA 5**: 4 sales, newest 2026-11-14 at $700

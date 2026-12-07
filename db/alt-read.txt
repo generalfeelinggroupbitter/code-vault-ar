@@ -233,3 +233,12 @@ dratini-japanese-base-set-no-rarity-147 | CGC 9 | ALT-READ | 2026-12-07
 dratini-japanese-base-set-no-rarity-147 | CGC 8.5 | ALT-READ | 2026-12-07
 dratini-japanese-base-set-no-rarity-147 | CGC 8 | ALT-READ | 2026-12-07
 dratini-japanese-base-set-no-rarity-147 | ALT-DONE | 2026-12-07 (Alt page shows only CGC chips)
+machamp-japanese-base-set-no-rarity-68-holo | PSA 10 | ALT-READ | 2026-12-07
+machamp-japanese-base-set-no-rarity-68-holo | PSA 9 | ALT-READ | 2026-12-07
+machamp-japanese-base-set-no-rarity-68-holo | PSA 8.5 | ALT-READ | 2026-12-07
+machamp-japanese-base-set-no-rarity-68-holo | PSA 8 | ALT-READ | 2026-12-07
+machamp-japanese-base-set-no-rarity-68-holo | BGS 9 | ALT-READ | 2026-12-07
+machamp-japanese-base-set-no-rarity-68-holo | CGC 9 | ALT-READ | 2026-12-07
+machamp-japanese-base-set-no-rarity-68-holo | CGC 8.5 | ALT-READ | 2026-12-07
+machamp-japanese-base-set-no-rarity-68-holo | CGC 8 | ALT-READ | 2026-12-07
+machamp-japanese-base-set-no-rarity-68-holo | ALT-DONE | 2026-12-07
