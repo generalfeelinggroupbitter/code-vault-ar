@@ -13,6 +13,8 @@ How (the owner's own method):
 
 OLD ORDER (replaced by db/first-sets-queue.txt, see RESTART below): from the very first sets (Base Set 1st Ed / Shadowless / Unlimited, Jungle, Fossil, Base Set 2, Team Rocket, Gym, Neo..., then the Japanese versions, then later sets), highest price first inside a set. Queue helper: `python3 db/tools/dbtool.py unaccounted 400`; re-read queue db/thin-grades.txt first.
 
+PUSH SAFETY: after every 3 cards run commit, `git pull --rebase`, `git push`, then `git status -sb`: it must NOT say 'ahead'. If the pull conflicts on db/CARDS.md or db/index.json: `git checkout --theirs db/CARDS.md db/index.json` (during a rebase 'theirs' is YOUR copy; if unsure take the other side), `git add` both, `git rebase --continue`, run `python3 db/tools/dbtool.py list`, commit, push again. Never end a shift with unpushed commits or a half-finished rebase: finish or `git rebase --abort`, then redo the pull. Unpushed work is lost when the shift ends.
+
 Time: 25 minutes a shift, at least 23. Alt tips: VIEW ALL must not be inside a link; run one reader at a time; if the card page won't open, re-open an /external listing of the card.
 
 RESTART (owner 7 Dec 2026 15:21): START OVER FROM THE VERY FIRST SET with the Alt-only rule. Work db/first-sets-queue.txt from the top (Japanese Base Set, then Base Set, Jungle, Fossil, Base Set 2, Team Rocket, Gym, Neo, Legendary Collection), highest price first in each set. Ignore every earlier FULL-CHECKED mark and old alt-read line: skip a card only if alt-read.txt has '<id> | ALT-DONE | <date>' dated 2026-12-07 AFTER 15:21. After finishing a card write that ALT-DONE line (and the per-grade lines).
