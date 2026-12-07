@@ -57,3 +57,4 @@ mudkip-team-rocket-returns-gold-star-107 | CGC 8 | 9 | 9 | 2026-12-07
 mudkip-team-rocket-returns-gold-star-107 | PSA 1 | 14 | 14 | 2026-12-07
 mudkip-team-rocket-returns-gold-star-107 | PSA 2 | 11 | 11 | 2026-12-07
 mudkip-team-rocket-returns-gold-star-107 | PSA 6 | 35 | see ingest | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | PSA 5 | 25 | see ingest | 2026-12-07
