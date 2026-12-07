@@ -1107,3 +1107,19 @@ charmeleon-stormfront-secret-rare-holo | PSA 8.5 | ALT-READ | 2026-12-07
 charmeleon-stormfront-secret-rare-holo | BGS 8 | ALT-READ | 2026-12-07
 charmeleon-stormfront-secret-rare-holo | CGC 10 | ALT-READ | 2026-12-07
 charmeleon-stormfront-secret-rare-holo | ALT-DONE | 2026-12-07
+buck-s-training-legends-awakened-prerelease-staff-130 | PSA 10 | ALT-READ | 2026-12-07
+buck-s-training-legends-awakened-prerelease-staff-130 | PSA 9 | ALT-READ | 2026-12-07
+buck-s-training-legends-awakened-prerelease-staff-130 | PSA 8 | ALT-READ | 2026-12-07
+buck-s-training-legends-awakened-prerelease-staff-130 | CGC 9 | ALT-READ | 2026-12-07
+buck-s-training-legends-awakened-prerelease-staff-130 | CGC 9.5 | ALT-READ | 2026-12-07
+buck-s-training-legends-awakened-prerelease-staff-130 | CGC 8.5 | ALT-READ | 2026-12-07
+buck-s-training-legends-awakened-prerelease-staff-130 | CGC 8 | ALT-READ | 2026-12-07
+buck-s-training-legends-awakened-prerelease-staff-130 | ALT-DONE | 2026-12-07
+entei-secret-wonders-cracked-ice-holo-4 | PSA 10 | ALT-READ | 2026-12-07
+entei-secret-wonders-cracked-ice-holo-4 | PSA 9 | ALT-READ | 2026-12-07
+entei-secret-wonders-cracked-ice-holo-4 | PSA 8 | ALT-READ | 2026-12-07
+entei-secret-wonders-cracked-ice-holo-4 | CGC 10 | ALT-READ | 2026-12-07
+entei-secret-wonders-cracked-ice-holo-4 | CGC 9 | ALT-READ | 2026-12-07
+entei-secret-wonders-cracked-ice-holo-4 | CGC 8.5 | ALT-READ | 2026-12-07
+entei-secret-wonders-cracked-ice-holo-4 | CGC 8 | ALT-READ | 2026-12-07
+entei-secret-wonders-cracked-ice-holo-4 | ALT-DONE | 2026-12-07
