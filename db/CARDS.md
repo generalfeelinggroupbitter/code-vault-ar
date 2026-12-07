@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2985 cards, 49213 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2985 cards, 49318 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19984,9 +19984,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-14 at $1,275
 
 ## 2007 Pokémon Japanese Moonlit Pursuit 1st Edition Garchomp Lv.X Holo
-`garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo` · checked 2026-12-05 · -
+`garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $1,500
+- **PSA 10**: 46 sales, newest 2026-12-06 at $2,425
+- **PSA 9**: 33 sales, newest 2026-12-01 at $381
+- **PSA 8**: 9 sales, newest 2026-09-22 at $150
+- **CGC 10**: 8 sales, newest 2026-11-29 at $760
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $132
+- **CGC 9**: 3 sales, newest 2026-09-25 at $189
+- **CGC 8.5**: 4 sales, newest 2026-11-13 at $100
+- **CGC 8**: 2 sales, newest 2026-11-15 at $94
 
 ## 2007 Pokémon Japanese Moonlit Pursuit Garchomp Lv.X Holo
 `garchomp-lv-x-japanese-moonlit-pursuit-holo` · checked 2026-12-08 · -
