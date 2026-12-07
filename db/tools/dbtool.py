@@ -400,6 +400,12 @@ def main(a):
         if len(idx["cards"]) != len(glob.glob(os.path.join(CARDS, "*.json"))):
             print("index out of date: run index")
             bad += 1
+        by = {x["id"]: x for x in idx["cards"]}
+        for p in sorted(glob.glob(os.path.join(CARDS, "*.json"))):
+            c = load(p); x = by.get(c.get("id"))
+            if x is None or x.get("n") != len(c.get("sales", [])) or x.get("a", "") != c.get("asOf", ""):
+                print(os.path.basename(p) + ": db/index.json is out of date for this card (sales count or asOf differs): set asOf to today and run `dbtool.py list`. The app shows a stale copy otherwise.")
+                bad += 1
         print("ok" if not bad else f"{bad} problem(s)")
         return 1 if bad else 0
     if cmd == "find":
