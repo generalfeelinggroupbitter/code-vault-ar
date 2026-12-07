@@ -258,7 +258,7 @@
     if (!list.length) { box.append(el("div", "mknone", st.grade === "all" ? "No " + st.grader + " sales on file yet" : "No sale on file in this grade yet. Tap All to see the other grades, or the Market tab for the estimate.")); return; }
     const long = (t) => { t = String(t); const mo = /^\d{4}-\d{2}$/.test(t), x = new Date((mo ? t + "-01" : t) + "T00:00:00"); return isNaN(x) ? t : x.toLocaleDateString("en-US", mo ? { month: "long", year: "numeric" } : { month: "long", day: "numeric", year: "numeric" }); };
     const kind = (v) => { const p = (String(v || "").match(/\(([^)]*)\)/) || ["", ""])[1].toLowerCase(); return /best offer/.test(p) ? "Best offer" : /auction/.test(p) ? "Auction" : /buy now|fixed/.test(p) ? "Buy now" : /your purchase/.test(p) ? "Your purchase" : "Sold"; };
-    const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect| via Alt| \/ Alt/g, "").trim() || "Sale";
+    const site = (v) => String(v || "").replace(/^Alt-reported\s*/i, "").replace(/\s*\(.*\)/, "").replace(/^PWCC\//, "").replace(/ sold data| Collect| via Alt| \/ Alt/g, "").trim() || "Sale";
     let shown = 0; const more = () => {
       list.slice(shown, shown + 12).forEach((q) => { const r = el(q.url ? "a" : "div", "mktx" + (used.includes(q) ? " used" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
         const mid = el("div", "mkm"), pr = el("div", "mkp"); mid.append(el("b", "", kind(q.v)), el("small", "", long(q.d))); pr.append(el("b", "", "$" + Math.round(q.usd).toLocaleString("en-US")), el("small", "", String(q.g)));
