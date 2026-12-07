@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 35357 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 35477 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5194,9 +5194,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 1999 Pokémon Base Set 1st Edition Hitmonchan #7/102 Holo
 `hitmonchan-base-set-1st-edition-holo-7` · checked 2026-12-03 · Alt, Fanatics
+> ⚠️ PSA 5 sale of $31 on 2025-11-17 is far from the usual $365 (left out of the price)
+> ⚠️ PSA 1 sells above PSA 4 ($496 vs $295): check those sales are this card and grade
 
 - **PSA 10**: 1 sale, newest 2026-11-23 at $31,200
+- **PSA 9**: 29 sales, newest 2026-11-01 at $3,400
+- **PSA 8**: 16 sales, newest 2026-09-21 at $1,100
+- **PSA 7**: 4 sales, newest 2026-10-14 at $900
 - **PSA 6**: 7 sales, newest 2026-11-18 at $430
+- **PSA 5**: 31 sales, newest 2026-11-29 at $378
+- **PSA 4**: 12 sales, newest 2026-07-07 at $240
+- **PSA 3**: 9 sales, newest 2026-10-08 at $400
+- **PSA 2**: 4 sales, newest 2026-10-26 at $275
+- **PSA 1**: 4 sales, newest 2026-09-10 at $372
 - **CGC 7**: 1 sale, newest 2026-11-23 at $300
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $372
 
@@ -5350,6 +5360,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## 1999 Pokémon Base Set 1st Edition Zapdos #16/102 Holo
 `zapdos-base-set-1st-edition-holo-16` · checked 2026-12-03 · Alt, Fanatics, eBay, Goldin, Heritage
+> ⚠️ PSA 1 sells above PSA 2 ($530 vs $329): check those sales are this card and grade
 
 - **PSA 10**: 5 sales, newest 2026-11-23 at $25,200
 - **PSA 9**: 7 sales, newest 2026-07-06 at $2,019
@@ -5359,6 +5370,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2024-07-31 at $219
 - **PSA 4**: 2 sales, newest 2026-11-16 at $252
 - **PSA 3**: 1 sale, newest 2026-12-01 at $399
+- **PSA 2**: 6 sales, newest 2026-11-27 at $308
 - **PSA 1**: 2 sales, newest 2026-11-29 at $585
 - **CGC 10**: 1 sale, newest 2024-06-20 at $1,750
 - **CGC 9**: 2 sales, newest 2026-01-14 at $906
@@ -11488,6 +11500,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-09-14 at $4,500
 - **PSA 7**: 3 sales, newest 2026-07-18 at $2,225
 - **PSA 6**: 1 sale, newest 2026-11-18 at $2,375
+- PSA 5: *none found*
+- **PSA 4**: 1 sale, newest 2026-08-25 at $1,025
+- **PSA 3**: 4 sales, newest 2026-10-25 at $1,720
+- PSA 2: *none found*
 - **PSA 1**: 1 sale, newest 2026-10-15 at $1,680
 - **CGC 10**: 1 sale, newest 2026-11-15 at $8,250
 - **TAG 9**: 1 sale, newest 2026-04-29 at $4,000
@@ -20796,9 +20812,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2021 Pokémon Evolving Skies Umbreon VMAX #215/203 Alternate Art
 `umbreon-vmax-evolving-skies-alt-art-215` · checked 2026-12-04 · Fanatics Collect, Goldin, Heritage, Heritage (archive), eBay (3-year)
 
-- **PSA 10**: 28 sales, newest 2026-12-02 at $3,200
-- **PSA 9**: 51 sales, newest 2026-11-26 at $1,776
-- **PSA 8**: 36 sales, newest 2026-11-28 at $1,825
+- **PSA 10**: 27 sales, newest 2026-12-02 at $3,200
+- **PSA 9**: 46 sales, newest 2026-11-26 at $1,776
+- **PSA 8**: 22 sales, newest 2026-11-28 at $1,825
+- **PSA 7**: 10 sales, newest 2026-09-02 at $1,660
+- **PSA 6**: 2 sales, newest 2026-08-08 at $1,600
+- **PSA 5**: 8 sales, newest 2026-11-16 at $1,567
 - **BGS 9.5**: 1 sale, newest 2025-12-13 at $2,375
 - **BGS 10 Black Label**: 3 sales, newest 2026-08-10 at $27,450
 - **PSA 1.5**: 1 sale, newest 2026-11-24 at $710

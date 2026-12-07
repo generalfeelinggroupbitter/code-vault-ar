@@ -234,6 +234,12 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-11-16",
+   "g": "PSA 5",
+   "usd": 1567.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-15",
    "g": "PSA 9",
    "usd": 2055.0,
@@ -255,6 +261,12 @@
    "d": "2026-10-05",
    "g": "PSA 8",
    "usd": 1850.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 5",
+   "usd": 1500.0,
    "v": "eBay (fixed price)"
   },
   {
@@ -282,9 +294,21 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-09-02",
+   "g": "PSA 7",
+   "usd": 1660.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-08-25",
    "g": "PSA 9",
    "usd": 2350.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 5",
+   "usd": 1395.0,
    "v": "eBay (fixed price)"
   },
   {
@@ -306,6 +330,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-08-08",
+   "g": "PSA 6",
+   "usd": 1600.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-08-07",
    "g": "PSA 9",
    "usd": 2250.0,
@@ -324,6 +354,18 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-07-24",
+   "g": "PSA 7",
+   "usd": 1775.99,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "PSA 5",
+   "usd": 1395.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-07-10",
    "g": "PSA 8",
    "usd": 2200.0,
@@ -334,6 +376,12 @@
    "g": "PSA 9",
    "usd": 2180.0,
    "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-07",
+   "g": "PSA 7",
+   "usd": 1650.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-06-27",
@@ -363,6 +411,12 @@
    "d": "2026-06-10",
    "g": "PSA 9",
    "usd": 2245.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-06-10",
+   "g": "PSA 7",
+   "usd": 1700.0,
    "v": "eBay (auction)"
   },
   {
@@ -426,6 +480,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-03-07",
+   "g": "PSA 7",
+   "usd": 1620.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-03-06",
    "g": "PSA 9",
    "usd": 1969.0,
@@ -438,6 +498,18 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-02-28",
+   "g": "PSA 6",
+   "usd": 1725.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "PSA 7",
+   "usd": 1300.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-02-10",
    "g": "PSA 8",
    "usd": 1310.0,
@@ -447,6 +519,12 @@
    "d": "2026-02-03",
    "g": "PSA 9",
    "usd": 1850.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 7",
+   "usd": 1500.0,
    "v": "eBay (fixed price)"
   },
   {
@@ -570,6 +648,24 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2025-11-22",
+   "g": "PSA 5",
+   "usd": 1125.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-11-17",
+   "g": "PSA 5",
+   "usd": 1175.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-13",
+   "g": "PSA 7",
+   "usd": 1500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2025-11-09",
    "g": "PSA 9",
    "usd": 1800.0,
@@ -588,6 +684,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2025-09-27",
+   "g": "PSA 7",
+   "usd": 1450.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2025-09-12",
    "g": "PSA 8",
    "usd": 1500.0,
@@ -597,6 +699,12 @@
    "d": "2025-09-11",
    "g": "PSA 8",
    "usd": 1500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-11",
+   "g": "PSA 7",
+   "usd": 1699.99,
    "v": "eBay (fixed price)"
   },
   {
@@ -618,128 +726,20 @@
    "v": "eBay (fixed price)"
   },
   {
-   "d": "2025-07-27",
-   "g": "PSA 8",
-   "usd": 1075.0,
+   "d": "2025-08-16",
+   "g": "PSA 5",
+   "usd": 843.0,
    "v": "eBay (auction)"
   },
   {
-   "d": "2025-06-28",
-   "g": "PSA 9",
-   "usd": 1375.0,
-   "v": "Heritage (auction, lot 37130)"
-  },
-  {
-   "d": "2025-05-29",
-   "g": "PSA 9",
-   "usd": 1500.0,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2025-05-26",
-   "g": "PSA 8",
-   "usd": 1100.0,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2025-05-20",
-   "g": "PSA 8",
-   "usd": 1149.99,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2025-04-28",
-   "g": "PSA 8",
-   "usd": 1199.99,
+   "d": "2025-08-02",
+   "g": "PSA 5",
+   "usd": 910.0,
    "v": "eBay (auction)"
-  },
-  {
-   "d": "2025-04-26",
-   "g": "PSA 9",
-   "usd": 1310.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2024-12-26",
-   "g": "PSA 8",
-   "usd": 1080.0,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2024-12-22",
-   "g": "PSA 9",
-   "usd": 1275.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2024-12-05",
-   "g": "PSA 8",
-   "usd": 1399.99,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2024-11-29",
-   "g": "PSA 9",
-   "usd": 1150.0,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2024-11-02",
-   "g": "PSA 8",
-   "usd": 840.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2024-10-20",
-   "g": "PSA 8",
-   "usd": 770.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2024-09-19",
-   "g": "PSA 8",
-   "usd": 680.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2024-09-05",
-   "g": "PSA 8",
-   "usd": 654.15,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2024-07-20",
-   "g": "PSA 8",
-   "usd": 620.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2024-07-03",
-   "g": "PSA 8",
-   "usd": 610.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2024-06-21",
-   "g": "PSA 8",
-   "usd": 670.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2024-06-20",
-   "g": "PSA 10",
-   "usd": 1187.5,
-   "v": "Heritage (auction, lot 77085)"
-  },
-  {
-   "d": "2024-06-04",
-   "g": "PSA 8",
-   "usd": 875.0,
-   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
- "note": "Alternate art secret rare (#215); PSA prints it as FA/UMBREON VMAX. The regular Umbreon VMAX #95 is a different card.",
+ "note": "Alternate art secret rare (#215); PSA prints it as FA/UMBREON VMAX. The regular Umbreon VMAX #95 is a different card. PSA 7/6/5 (7 Dec): eBay 3yr sold; every row names Umbreon VMAX 215 Evolving Skies. Prices rose from about $400-$800 (2024) to $1,400-$1,775 (2026) for PSA 7 and PSA 5 ($1,500 on 2 Oct 2026 is >2x the 2024-25 PSA 5 sales), all kept; lot pages not checked.",
  "sources": [
   "Fanatics Collect",
   "Goldin",

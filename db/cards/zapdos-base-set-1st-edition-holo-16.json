@@ -49,6 +49,12 @@
    "v": "eBay (fixed price)"
   },
   {
+   "d": "2026-11-27",
+   "g": "PSA 2",
+   "usd": 308.33,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-11-23",
    "g": "PSA 6",
    "usd": 384,
@@ -88,6 +94,24 @@
    "d": "2026-09-21",
    "g": "PSA 1",
    "usd": 475,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 2",
+   "usd": 350.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "PSA 2",
+   "usd": 411.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 2",
+   "usd": 300.0,
    "v": "eBay (fixed price)"
   },
   {
@@ -139,6 +163,12 @@
    "v": "Goldin (auction, 44 bids)"
   },
   {
+   "d": "2026-03-09",
+   "g": "PSA 2",
+   "usd": 340.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-02-16",
    "g": "PSA 9",
    "usd": 1984,
@@ -173,6 +203,12 @@
    "g": "CGC 6",
    "usd": 159,
    "v": "Heritage (auction)"
+  },
+  {
+   "d": "2025-07-08",
+   "g": "PSA 2",
+   "usd": 40.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2025-06-11",
@@ -266,7 +302,7 @@
   }
  ],
  "noSales": [],
- "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026.",
+ "note": "1st Edition version. Shadowless and Unlimited are different cards with their own prices. Pop: PSA counts from PSA's population report (1999 Pokemon Game), all grades, read 4 Dec 2026. PSA 2 (7 Dec): eBay 3yr sold, rows saying 1st Ed only; a $29.95 row with no edition left out. PSA 2 $40 (8 Jul 2025) is far below the 2026 sales ($300-$411), kept, lot page not checked.",
  "sources": [
   "Alt",
   "Fanatics",
@@ -349,5 +385,8 @@
   "area": "art",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Base Set, Jungle and Fossil holo rares use the Starlight holofoil (starbursts across the art)."
- }
+ },
+ "flags": [
+  "PSA 1 sells above PSA 2 ($530 vs $329): check those sales are this card and grade"
+ ]
 }

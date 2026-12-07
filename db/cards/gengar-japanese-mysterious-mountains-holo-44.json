@@ -48,6 +48,18 @@
    "v": "Alt (auction)"
   },
   {
+   "d": "2026-10-25",
+   "g": "PSA 3",
+   "usd": 1720.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 3",
+   "usd": 1700.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-10-15",
    "g": "PSA 1",
    "usd": 1680.0,
@@ -76,6 +88,12 @@
    "g": "PSA 10",
    "usd": 26000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-08-25",
+   "g": "PSA 4",
+   "usd": 1025.0,
+   "v": "eBay (auction)"
   },
   {
    "d": "2026-07-18",
@@ -114,6 +132,12 @@
    "v": "eBay (auction, 38 bids)"
   },
   {
+   "d": "2026-02-28",
+   "g": "PSA 3",
+   "usd": 769.99,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-01-15",
    "g": "PSA 8",
    "usd": 2200.0,
@@ -142,20 +166,29 @@
    "g": "PSA 10",
    "usd": 7250.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2025-03-14",
+   "g": "PSA 3",
+   "usd": 399.99,
+   "v": "eBay (fixed price)"
   }
  ],
- "noSales": [],
- "note": "Japanese Mysterious Mountains (e-Card), card 044/088. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 1 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
+ "noSales": [
+  "PSA 2",
+  "PSA 5"
+ ],
+ "note": "Japanese Mysterious Mountains (e-Card), card 044/088. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 1 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source. PSA 5/4/3/2 (7 Dec): eBay 3yr sold, unlimited card: 1st Ed, #043 (a different Gengar card), Skyridge-titled rows left out; no unlimited PSA 5 or PSA 2 row found. PSA 3 $1,700-$1,720 (Oct 2026) and PSA 4 $1,025 are >2x the 2025 PSA 3 sale ($400), kept, lot pages not checked.",
  "sources": [
   "eBay (3-year)",
   "Alt"
  ],
  "searched": [
-  "eBay",
-  "Goldin",
+  "Alt",
   "Fanatics",
+  "Goldin",
   "Heritage",
-  "Alt"
+  "eBay"
  ],
  "asOf": "2026-12-04",
  "why": "set",
