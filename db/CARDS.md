@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2995 cards, 51025 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2995 cards, 51033 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24485,9 +24485,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-03 at $405
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Aggron Holo
-`aggron-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`aggron-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $500
+- **PSA 10**: 4 sales, newest 2026-10-04 at $500
+- **PSA 9**: 4 sales, newest 2026-08-23 at $37
+- **BGS 9.5**: 1 sale, newest 2026-04-05 at $57
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Bronzong Holo
 `bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
