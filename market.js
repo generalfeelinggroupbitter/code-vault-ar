@@ -197,7 +197,7 @@
     const pops = {}; (d.pop || []).forEach(([g, n]) => { const k = graderOf(g); (pops[k] = pops[k] || []).push([g, n]); });
     const cnt = {}; sales.forEach((x) => { const k = graderOf(x.g); (cnt[k] = cnt[k] || {})[String(x.g).toLowerCase()] = 1; });
     const graders = [...new Set([G0, ...["PSA", "BGS", "CGC", "TAG", "SGC", "ACE", "RAW"].filter((g) => pops[g] || cnt[g]), ...Object.keys(pops), ...Object.keys(cnt)])].filter(Boolean);
-    const st = pick[key] = pick[key] || { grader: G0 || graders[0], grade: sales.some((x) => String(x.g).toLowerCase() === me) ? me : "all" };
+    const st = pick[key] = pick[key] || { grader: G0 || graders[0], grade: me ? me : "all" };
     if (!graders.includes(st.grader)) st.grader = graders[0];
     const draw = () => salesView(box, d, key);
     // pop report
@@ -212,6 +212,7 @@
       plist.forEach(([g, n]) => cell(tail(g), Number(n || 0).toLocaleString("en-US"), String(g).toLowerCase(), String(g).toLowerCase() === me));
     } else {   // no population on file for this grader: show how many sales each grade has instead
       const by = {}; inG.forEach((x) => { const k = String(x.g).toLowerCase(); (by[k] = by[k] || { g: x.g, n: 0 }).n++; });
+      if (me && graderOf(me) === st.grader && !by[me]) by[me] = { g: me, n: 0 };   // always show the grade being looked at, even with 0 sales
       cell("All", inG.length + " sold", "all");
       Object.values(by).sort((a, b) => (num(b.g) || 0) - (num(a.g) || 0)).forEach((r) => cell(tail(r.g), r.n + " sold", String(r.g).toLowerCase(), String(r.g).toLowerCase() === me));
     }
@@ -221,7 +222,7 @@
     const m = of(d), used = m && m.kind === "last5" ? m.sales : [];
     const list = st.grade === "all" ? inG : inG.filter((x) => String(x.g).toLowerCase() === st.grade || (num(x.g) === num(st.grade) && special(x.g) === special(st.grade) && !isNaN(num(st.grade))));
     box.append(el("div", "mktxh", "Recent transactions"));
-    if (!list.length) { box.append(el("div", "mknone", st.grade === "all" ? "No " + st.grader + " sales on file yet" : "No sale on file in this grade yet")); return; }
+    if (!list.length) { box.append(el("div", "mknone", st.grade === "all" ? "No " + st.grader + " sales on file yet" : "No sale on file in this grade yet. Tap All to see the other grades, or the Market tab for the estimate.")); return; }
     const long = (t) => { t = String(t); const mo = /^\d{4}-\d{2}$/.test(t), x = new Date((mo ? t + "-01" : t) + "T00:00:00"); return isNaN(x) ? t : x.toLocaleDateString("en-US", mo ? { month: "long", year: "numeric" } : { month: "long", day: "numeric", year: "numeric" }); };
     const kind = (v) => { const p = (String(v || "").match(/\(([^)]*)\)/) || ["", ""])[1].toLowerCase(); return /best offer/.test(p) ? "Best offer" : /auction/.test(p) ? "Auction" : /buy now|fixed/.test(p) ? "Buy now" : /your purchase/.test(p) ? "Your purchase" : "Sold"; };
     const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect| via Alt| \/ Alt/g, "").trim() || "Sale";
