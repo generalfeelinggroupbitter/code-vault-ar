@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3004 cards, 53223 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3005 cards, 53238 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20650,6 +20650,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-04-26 at $50
 - **PSA 8**: 1 sale, newest 2026-07-20 at $89
 - **CGC 9**: 1 sale, newest 2026-04-04 at $80
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Regigigas #15 Holo
+`regigigas-legends-awakened-15-holo` · checked 2026-12-08 · -
+
+- **PSA 9**: 3 sales, newest 2026-10-28 at $1,580
+- **PSA 8**: 5 sales, newest 2026-10-09 at $350
+- **PSA 7**: 2 sales, newest 2026-05-31 at $19
+- **CGC 9**: 3 sales, newest 2026-10-03 at $90
+- **CGC 8.5**: 2 sales, newest 2026-04-25 at $3
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Darkrai #3 Reverse Holo
 `darkrai-majestic-dawn-reverse-holo-3` · checked 2026-12-07 · -
