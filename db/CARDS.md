@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2940 cards, 43488 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2941 cards, 43515 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20612,6 +20612,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 3 sales, newest 2026-10-22 at $119
 - **PSA 1**: 2 sales, newest 2026-10-04 at $118
 - **CGC 8**: 2 sales, newest 2026-11-29 at $105
+
+## 2009 Pokémon Platinum Rising Rivals Luxray GL Lv.X Holo #109
+`luxray-gl-lv-x-platinum-rising-rivals-109-holo` · checked 2026-12-07 · -
+
+- **PSA 9**: 8 sales, newest 2026-11-07 at $1,176
+- **PSA 8**: 8 sales, newest 2026-11-19 at $492
+- **PSA 7**: 5 sales, newest 2026-10-08 at $730
+- **PSA 6**: 2 sales, newest 2026-10-13 at $255
+- **PSA 5**: 1 sale, newest 2026-05-02 at $89
+- **PSA 4**: 2 sales, newest 2026-08-27 at $100
+- **CGC 8**: 1 sale, newest 2026-11-15 at $178
 
 ## 2009 Pokémon Platinum Shaymin Lv.X Holo #126
 `shaymin-lv-x-platinum-126-holo` · checked 2026-12-07 · -
