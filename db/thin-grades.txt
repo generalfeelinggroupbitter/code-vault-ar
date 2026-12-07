@@ -2,7 +2,7 @@
 # top sale | card | grade:sales-on-file
 1232200 | torchic-team-rocket-returns-gold-star-108 | OWNER'S CARD, DO FIRST: read every PSA grade 8 to 1, BGS 9.5/9/8.5 and CGC 10/9.5/9/8.5/8 completely (PSA 10, PSA 9 and BGS 8 already done 7 Dec) -- 7 Dec 14:5x: PSA 7,6,5,4,3,2,1 DONE on Alt; BGS 9.5/9/8.5 + CGC still to re-read (BGS/CGC chips: use a BGS/CGC listing) -- 7 Dec 14:4x: BGS 9.5/9/8.5 + CGC 10/9.5/9/8.5/8 re-read on Alt, all already saved, DONE
 1232200 | charizard-japanese-base-set-no-rarity-6-holo | PSA 8:3 DONE 7Dec
-610000 | mudkip-team-rocket-returns-gold-star-107 | PSA 9:2, PSA 8:2
+610000 | mudkip-team-rocket-returns-gold-star-107 | PSA 9:2, PSA 8:2 DONE 7Dec PSA 10-7, BGS, CGC read; PSA 6-1 still to read
 481900 | pikachu-legendary-collection-reverse-holo-86 | BGS 9:0
 427000 | venusaur-wizards-black-star-promo-13-holo | PSA 9:2
 200080 | mewtwo-legendary-collection-reverse-holo-29 | PSA 9:1, PSA 8:1, BGS 9.5:0, BGS 9:0, CGC 10:0, CGC 9:0

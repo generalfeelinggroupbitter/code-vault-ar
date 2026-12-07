@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 37063 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 37407 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14732,20 +14732,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-03-11 at $100
 
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Mudkip #107 Holo
-`mudkip-team-rocket-returns-gold-star-107` · checked 2026-12-06 · eBay (3-year)
+`mudkip-team-rocket-returns-gold-star-107` · checked 2026-12-07 · eBay (3-year)
+> ⚠️ PSA 9 sale of $9,600 on 2022-08-10 is far from the usual $1,692 (left out of the price)
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $436,488
-- **PSA 9**: 2 sales, newest 2026-11-16 at $28,800
-- **PSA 8**: 2 sales, newest 2026-12-02 at $15,050
-- **PSA 7**: 21 sales, newest 2026-09-27 at $20,090
+- **PSA 10**: 17 sales, newest 2026-11-30 at $436,488
+- **PSA 9**: 100 sales, newest 2026-11-26 at $30,000
+- **PSA 8**: 100 sales, newest 2026-12-02 at $15,050
+- **PSA 7**: 56 sales, newest 2026-12-06 at $9,455
 - **PSA 6**: 18 sales, newest 2026-11-08 at $7,700
 - **PSA 5**: 1 sale, newest 2026-11-23 at $5,280
 - **PSA 4**: 1 sale, newest 2026-11-30 at $4,800
 - **PSA 3**: 1 sale, newest 2024-06-19 at $375
 - **PSA 2**: 1 sale, newest 2026-12-02 at $4,600
 - **PSA 1**: 6 sales, newest 2026-11-03 at $6,100
-- **BGS 8**: 1 sale, newest 2026-11-16 at $6,900
-- **PSA 8.5**: 1 sale, newest 2026-11-29 at $18,300
+- **CGC 10**: 11 sales, newest 2026-11-29 at $19,248
+- **CGC 9.5**: 8 sales, newest 2026-11-12 at $15,697
+- **CGC 9**: 17 sales, newest 2026-11-01 at $10,500
+- **CGC 8.5**: 7 sales, newest 2026-11-19 at $10,075
+- **CGC 8**: 9 sales, newest 2026-11-26 at $10,500
+- **BGS 9.5**: 4 sales, newest 2026-11-19 at $45,000
+- **BGS 9**: 6 sales, newest 2026-11-15 at $10,100
+- **BGS 8.5**: 23 sales, newest 2026-11-08 at $10,200
+- **BGS 8**: 7 sales, newest 2026-11-16 at $6,900
+- **PSA 8.5**: 8 sales, newest 2026-11-29 at $18,300
 
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Treecko #109 Holo
 `treecko-team-rocket-returns-gold-star-109` · checked 2026-12-07 · eBay (3-year)

@@ -40,3 +40,17 @@ torchic-team-rocket-returns-gold-star-108 | CGC 9.5 | 6 | 6 | 2026-12-07
 torchic-team-rocket-returns-gold-star-108 | CGC 9 | 10 | 10 | 2026-12-07
 torchic-team-rocket-returns-gold-star-108 | CGC 8.5 | 18 | 18 | 2026-12-07
 torchic-team-rocket-returns-gold-star-108 | CGC 8 | 6 | 6 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | PSA 10 | 17 | 17 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | PSA 9 | 101 | 101 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | PSA 8.5 | 8 | 8 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | PSA 8 | 100 | 100 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | PSA 7 | 55 | 55 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | BGS 9.5 | 4 | 4 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | BGS 9 | 6 | 6 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | BGS 8.5 | 23 | 23 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | BGS 8 | 8 | 8 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | CGC 10 | 11 | 11 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | CGC 9.5 | 8 | 8 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | CGC 9 | 17 | 17 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | CGC 8.5 | 7 | 7 | 2026-12-07
+mudkip-team-rocket-returns-gold-star-107 | CGC 8 | 9 | 9 | 2026-12-07
