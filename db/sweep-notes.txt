@@ -564,3 +564,10 @@ Sweep notes (updated 2026-12-07 ~07:30 SGT sandbox clock)
   NOT yet: eBay PSA 10 offset 550+, PSA 9 offset 100+, PSA 8, CGC, BGS; Alt set search; Fanatics, Goldin, Heritage set pages; giovanni 238 has no new sales; Yanmega 228 skipped (< $50).
   Method that worked: apply.py (/tmp/w, not kept) = key|date|price|F/A|grade|count lines -> sweep_add per card, then dbtool upsert of each /tmp json BEFORE the next batch (sweep_add reads db/cards, not /tmp, so skipping the upsert loses the previous batch). eBay fixed-price rows are kept (Seller Hub shows the paid price).
   High-price (>2x) sale kept with note this shift: Mewtwo 231 PSA 10 $2,500 on 2026-11-13 (eBay fixed price; next sales ~$750-810), lot page not checked = 1.
+
+121st shift (07 Dec, real clock ~08:13-08:3x SGT): DESTINED RIVALS still IN PROGRESS (shift 3 of 3 = last allowed; NOT yet marked done: next shift only needs Alt/Fanatics/Goldin/Heritage set pages then sets-done "Destined Rivals"). Catch-up list empty.
+  Done: eBay 'destined rivals special illustration rare psa 10' sorting=-datelastsold offsets 550, 600, 650 (2 Nov to 27 Oct 2026, mostly dedupe repeats of earlier shifts); psa 9 offset 100 (14-20 Nov 2026); 'cgc' offset 0 (16 Nov-6 Dec 2026). Extractor JS (window.ext, splits innerText on 'preview full size image', flags stamped/swirl/ultra-premium rows) + /tmp/w/apply.py (not kept).
+  LEFT OUT on purpose: Moltres rows titled 'ULTRA-PREMIUM COLLECTION' or 'Stamped' (different product, unclear), Ariana 237 and Yanmega 228 (< $50), grouped rows (count>1).
+  PROBLEM FOR OWNER: Mewtwo 231 is at the 120-sale cap (dbtool.py line 157 keeps newest 120; new sales would push out Jun-Jul 2025 sales). I did NOT add ~40 Mewtwo rows this shift (PSA 10 27 Oct-1 Nov offsets 650, PSA 9 14-20 Nov, CGC 10 $302-$400 Nov-Dec 2026). Raise the cap to ~300 and these can be added.
+  NOT yet: eBay PSA 10 offset 700+ (27 Oct back to Jun 2025, check gap vs offsets 0-300), PSA 9 offsets 150+, PSA 8, CGC offset 50; Alt set search; Fanatics, Goldin, Heritage set pages.
+  High-price (>2x) sales kept with note this shift: 0 new.
