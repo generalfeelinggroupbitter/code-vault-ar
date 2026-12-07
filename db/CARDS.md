@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 35789 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 36069 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14870,14 +14870,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-06-24 at $525
 
 ## 2004 Pokémon EX Team Rocket Returns Torchic Gold Star #108
-`torchic-team-rocket-returns-gold-star-108` · checked 2026-12-06 · eBay (3-year)
+`torchic-team-rocket-returns-gold-star-108` · checked 2026-12-07 · eBay (3-year)
 > ⚠️ PSA 5 sells above PSA 6 ($14,000 vs $9,300): check those sales are this card and grade
 > ⚠️ PSA 4 sells above PSA 6 ($15,300 vs $9,300): check those sales are this card and grade
 > ⚠️ PSA 2 sells above PSA 3 ($12,500 vs $7,750): check those sales are this card and grade
 
-- **PSA 10**: 1 sale, newest 2024-12-07 at $35,000
-- **PSA 9**: 1 sale, newest 2026-12-02 at $50,100
-- **PSA 8**: 5 sales, newest 2026-11-30 at $23,400
+- **PSA 10**: 3 sales, newest 2026-09-10 at $2,700,000
+- **PSA 9**: 84 sales, newest 2026-12-02 at $50,100
+- **PSA 8**: 90 sales, newest 2026-11-30 at $23,400
 - **PSA 7**: 10 sales, newest 2026-11-29 at $12,606
 - **PSA 6**: 12 sales, newest 2026-12-03 at $8,483
 - **PSA 5**: 9 sales, newest 2026-11-30 at $8,400
@@ -14885,7 +14885,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 4 sales, newest 2026-11-30 at $4,920
 - **PSA 2**: 5 sales, newest 2026-11-28 at $3,200
 - **PSA 1**: 7 sales, newest 2026-11-30 at $9,200
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $11,700
+- **CGC 10**: 9 sales, newest 2026-10-01 at $210,000
+- **CGC 9.5**: 6 sales, newest 2026-10-18 at $36,000
+- **CGC 9**: 10 sales, newest 2026-06-07 at $9,100
+- **CGC 8.5**: 18 sales, newest 2026-11-22 at $18,313
+- **CGC 8**: 6 sales, newest 2026-10-22 at $14,610
+- **BGS 9.5**: 4 sales, newest 2026-09-17 at $271,500
+- **BGS 9**: 18 sales, newest 2026-11-19 at $23,788
+- **BGS 8.5**: 24 sales, newest 2026-11-01 at $15,600
+- **BGS 8**: 16 sales, newest 2026-09-15 at $28,000
 - **CGC 3**: 1 sale, newest 2022-09-14 at $480
 - **CGC 5.5**: 1 sale, newest 2026-12-03 at $5,100
 - **CGC Pristine 10**: 1 sale, newest 2024-12-07 at $21,875
