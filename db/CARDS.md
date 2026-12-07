@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2947 cards, 44592 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2947 cards, 44603 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20104,19 +20104,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-02 at $280
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Garchomp LV.X #97 Holo
-`garchomp-lv-x-majestic-dawn-97` · checked 2026-12-07 · eBay (90-day)
+`garchomp-lv-x-majestic-dawn-97` · checked 2026-12-07 · Alt (31-day), eBay (90-day)
 
 - **PSA 10**: 1 sale, newest 2026-11-12 at $352,955
-- **PSA 9**: 6 sales, newest 2026-11-29 at $6,300
-- **PSA 8**: 8 sales, newest 2026-12-04 at $1,400
-- **PSA 7**: 6 sales, newest 2026-12-06 at $650
+- **PSA 9**: 8 sales, newest 2026-11-29 at $6,300
+- **PSA 8**: 10 sales, newest 2026-12-04 at $1,400
+- **PSA 7**: 9 sales, newest 2026-12-06 at $650
 - **PSA 6**: 4 sales, newest 2026-12-06 at $355
+- **PSA 5**: 1 sale, newest 2026-09-13 at $275
+- **PSA 3**: 1 sale, newest 2026-09-19 at $205
 - **PSA 1**: 2 sales, newest 2026-11-10 at $285
 - **CGC 8.5**: 2 sales, newest 2026-11-04 at $1,550
 - **BGS 7**: 1 sale, newest 2026-11-19 at $360
 - **BGS 7.5**: 1 sale, newest 2026-10-22 at $900
 - **CGC 5.5**: 1 sale, newest 2026-11-15 at $499
+- **CGC 7.5**: 1 sale, newest 2026-09-29 at $1,200
 - **PSA 5.5**: 1 sale, newest 2026-11-27 at $520
+- **TAG 7.5**: 1 sale, newest 2026-10-10 at $650
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Glaceon Lv.X Holo #98
 `glaceon-lv-x-majestic-dawn-98-holo` · checked 2026-12-07 · -
