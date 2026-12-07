@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 40469 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 40561 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7022,10 +7022,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-29 at $40
 
 ## 1999 Pokémon Jungle Unlimited Electrode #2/64 Holo
-`electrode-jungle-unlimited-holo-2` · checked 2026-12-04 · Alt, Fanatics
+`electrode-jungle-unlimited-holo-2` · checked 2026-12-07 · Alt, Fanatics
 
 - **PSA 10**: 1 sale, newest 2026-11-02 at $2,520
+- **PSA 9**: 15 sales, newest 2026-10-08 at $150
 - **PSA 8**: 1 sale, newest 2026-12-01 at $54
+- **PSA 7**: 27 sales, newest 2026-11-25 at $62
+- **PSA 6**: 11 sales, newest 2026-09-19 at $25
+- **PSA 5**: 24 sales, newest 2026-10-16 at $50
+- **PSA 4**: 3 sales, newest 2026-05-20 at $18
+- **PSA 3**: 11 sales, newest 2026-11-16 at $14
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2024-06-23 at $29
 
 ## 1999 Pokémon Jungle Unlimited Flareon #3/64 Holo
 `flareon-jungle-unlimited-holo-3` · checked 2026-12-07 · Alt, Fanatics
