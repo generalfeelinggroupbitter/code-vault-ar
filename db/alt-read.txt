@@ -326,3 +326,16 @@ dialga-g-lv-x-japanese-galactics-conquest-holo-66 | CGC 9 | ALT-READ | 2026-12-0
 dialga-g-lv-x-japanese-galactics-conquest-holo-66 | CGC 8.5 | ALT-READ | 2026-12-07
 dialga-g-lv-x-japanese-galactics-conquest-holo-66 | CGC 8 | ALT-READ | 2026-12-07
 dialga-g-lv-x-japanese-galactics-conquest-holo-66 | ALT-DONE | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | PSA 10 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | PSA 9 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | PSA 8.5 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | PSA 8 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | PSA 7 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | BGS 9.5 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | BGS 9 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | BGS 8.5 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | BGS 8 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | CGC 9 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | CGC 8.5 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | CGC 8 | ALT-READ | 2026-12-07
+palkia-g-lv-x-platinum-125-holo | ALT-DONE | 2026-12-07
