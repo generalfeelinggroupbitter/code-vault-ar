@@ -2240,3 +2240,7 @@ dragonite-legends-awakened-reverse-holo-2 | PSA 10 (0) / 9 / 8; BGS 9 (0) / 8.5 
 dragonite-legends-awakened-reverse-holo-2 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
 darkrai-majestic-dawn-holo-3 | PSA 10 / 9 / 8; BGS 9 / 8.5; CGC 10 / 9 / 8.5 / 8 (0 in window) all read on Alt (12 months) | ALT-READ | 2026-12-08
 darkrai-majestic-dawn-holo-3 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+moltres-majestic-dawn-holo-10 | PSA 10 / 9 / 8.5 (0) / 8; BGS 9 (0) / 8.5 (0) / 8; CGC 10 (0 in window) / 9.5 / 9 / 8.5 / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
+moltres-majestic-dawn-holo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+jumpluff-secret-wonders-reverse-holo-11 | PSA 9 / 8 (0 in window); CGC 9.5 (0 in window) / 9 / 8.5 / 8 (0 in window) all read on Alt (12 months) | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-reverse-holo-11 | ALT-DONE | 2026-12-08 (all PSA and CGC chips on the Alt listing read; no BGS tab)

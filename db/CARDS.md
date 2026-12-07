@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3006 cards, 53293 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3007 cards, 53342 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19174,6 +19174,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-01 at $11,622
 
+## 2007 Pokémon Diamond & Pearl Secret Wonders Jumpluff #11 Reverse Holo
+`jumpluff-secret-wonders-reverse-holo-11` · checked 2026-12-08 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-22 at $276
+- **CGC 9**: 2 sales, newest 2026-11-26 at $35
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $10
+
 ## 2007 Pokémon Diamond & Pearl Torterra Lv.X #122 Holo
 `torterra-lv-x-diamond-pearl-holo-122` · checked 2026-12-07 · -
 
@@ -20768,15 +20775,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-29 at $300
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Moltres #10 Holo
-`moltres-majestic-dawn-holo-10` · checked 2026-12-07 · -
+`moltres-majestic-dawn-holo-10` · checked 2026-12-08 · -
 
-- **PSA 10**: 4 sales, newest 2026-10-04 at $40,000
-- **PSA 9**: 6 sales, newest 2026-09-22 at $825
-- **PSA 8**: 9 sales, newest 2026-11-24 at $310
+- **PSA 10**: 9 sales, newest 2026-10-22 at $35,052
+- **PSA 9**: 20 sales, newest 2026-12-06 at $824
+- **PSA 8**: 20 sales, newest 2026-12-02 at $262
 - **PSA 7**: 2 sales, newest 2025-10-26 at $40
 - **PSA 6**: 3 sales, newest 2026-11-14 at $170
 - PSA 5: *none found*
 - **PSA 1**: 1 sale, newest 2026-02-15 at $52
+- **CGC 9.5**: 1 sale, newest 2026-04-04 at $185
+- **CGC 9**: 3 sales, newest 2026-11-21 at $300
+- **CGC 8.5**: 6 sales, newest 2026-11-26 at $80
+- **CGC 8**: 4 sales, newest 2026-11-25 at $78
+- **BGS 8**: 1 sale, newest 2026-10-03 at $150
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Porygon-Z Lv.X Holo #100
 `porygon-z-lv-x-majestic-dawn-100-holo` · checked 2026-12-08 · -
