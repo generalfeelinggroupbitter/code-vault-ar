@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 37007 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 37059 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11441,9 +11441,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) 1st Edition
 `charizard-japanese-mysterious-mountains-1st-edition-holo-89` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
-- **PSA 10**: 25 sales, newest 2026-11-09 at $66,000
-- **PSA 9**: 11 sales, newest 2026-11-29 at $9,350
-- **PSA 8**: 2 sales, newest 2026-05-20 at $10,700
+- **PSA 10**: 62 sales, newest 2026-11-09 at $66,000
+- **PSA 9**: 20 sales, newest 2026-11-29 at $9,350
+- **PSA 8**: 8 sales, newest 2026-05-20 at $10,700
 - **PSA 7**: 5 sales, newest 2026-08-21 at $8,500
 - **PSA 6**: 1 sale, newest 2026-11-15 at $7,300
 - **PSA 5**: 2 sales, newest 2026-04-12 at $6,600
