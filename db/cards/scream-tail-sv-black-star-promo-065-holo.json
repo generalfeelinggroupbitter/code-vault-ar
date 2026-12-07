@@ -1,0 +1,28 @@
+{
+ "id": "scream-tail-sv-black-star-promo-065-holo",
+ "name": "Pokémon SV Black Star Promo #065 Scream Tail",
+ "game": "pokemon",
+ "match": [
+  "SCREAM TAIL",
+  "BLACK STAR PROMO",
+  "065"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 270.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

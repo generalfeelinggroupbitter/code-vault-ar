@@ -1,0 +1,28 @@
+{
+ "id": "pikachu-world-championships-sv-black-star-promo-190-holo",
+ "name": "Pokémon SV Black Star Promo #190 Pikachu World Championships",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU WORLD CHAMPIONSHIPS",
+  "BLACK STAR PROMO",
+  "190"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 150.0,
+   "v": "Fanatics"
+  }
+ ],
+ "searched": [
+  "Fanatics"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -24,10 +24,17 @@
    "g": "PSA 10",
    "usd": 135.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 9",
+   "usd": 50.0,
+   "v": "Fanatics"
   }
  ],
  "searched": [
-  "eBay"
+  "eBay",
+  "Fanatics"
  ],
  "sources": [],
  "asOf": "2026-12-07"
