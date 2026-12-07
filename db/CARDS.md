@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2946 cards, 44504 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2947 cards, 44583 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20815,6 +20815,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-03 at $580
+
+## 2011 Pokémon HeartGold & SoulSilver Call of Legends Raikou #SL9 Holo
+`raikou-call-of-legends-sl9-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 5 sales, newest 2026-09-20 at $204,000
+- **PSA 9**: 31 sales, newest 2026-12-03 at $1,980
+- **PSA 8**: 24 sales, newest 2026-12-06 at $824
+- **CGC 8.5**: 5 sales, newest 2026-10-30 at $667
+- **CGC 8**: 7 sales, newest 2026-10-18 at $810
+- **BGS 9.5**: 1 sale, newest 2026-10-02 at $9,099
+- **BGS 9**: 5 sales, newest 2026-11-08 at $2,025
+- **BGS 8.5**: 1 sale, newest 2026-12-05 at $676
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Rayquaza #SL10 Holo
 `rayquaza-call-of-legends-sl10-holo` · checked 2026-12-07 · -
