@@ -1679,3 +1679,10 @@ entei-japanese-diamond-pearl-shining-darkness-holo-294 | CGC 9 | ALT-READ | 2026
 entei-japanese-diamond-pearl-shining-darkness-holo-294 | CGC 8.5 | ALT-READ | 2026-12-08
 entei-japanese-diamond-pearl-shining-darkness-holo-294 | CGC 8 | ALT-READ | 2026-12-08
 entei-japanese-diamond-pearl-shining-darkness-holo-294 | ALT-DONE | 2026-12-08 (all PSA/BGS/CGC chips on Alt)
+entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294 | PSA 10 | ALT-READ | 2026-12-08
+entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294 | PSA 9 | ALT-READ | 2026-12-08
+entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294 | PSA 8 | ALT-READ | 2026-12-08
+entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294 | BGS 10 | ALT-READ | 2026-12-08
+entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294 | BGS 9 | ALT-READ | 2026-12-08
+entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294 | BGS 8.5 | ALT-READ | 2026-12-08
+entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294 | ALT-DONE | 2026-12-08 (new card; PSA+BGS chips on Alt, no CGC; BGS had no sales)
