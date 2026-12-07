@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 36392 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 36420 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1085,10 +1085,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-03-06 at $122
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Clefairy #035 Holo
-`clefairy-japanese-base-set-no-rarity-35-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`clefairy-japanese-base-set-no-rarity-35-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-02-22 at $55,000
-- **PSA 9**: 3 sales, newest 2026-11-02 at $13,200
+- **PSA 9**: 16 sales, newest 2026-11-02 at $13,200
 - **PSA 8**: 8 sales, newest 2026-11-23 at $3,000
 - **PSA 7**: 2 sales, newest 2026-11-24 at $1,750
 - **PSA 6**: 1 sale, newest 2026-10-10 at $631
@@ -5425,10 +5425,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 6 sales, newest 2026-10-27 at $111
 
 ## 1999 Pokémon Base Set Shadowless Charizard #4/102 Holo
-`charizard-base-set-shadowless-holo-4` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
+`charizard-base-set-shadowless-holo-4` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
 
 - **PSA 10**: 1 sale, newest 2025-02-23 at $55,293
-- **PSA 9**: 6 sales, newest 2026-11-30 at $11,101
+- **PSA 9**: 21 sales, newest 2026-11-30 at $11,101
 - **PSA 8**: 9 sales, newest 2026-11-26 at $4,800
 - **PSA 7**: 15 sales, newest 2026-12-01 at $3,600
 - **PSA 6**: 15 sales, newest 2026-12-01 at $2,225
