@@ -412,8 +412,14 @@
    "v": "Heritage (auction, lot 36115)"
   }
  ],
- "noSales": [],
- "note": "Japanese Wind from the Sea (e-Card), card 090/087, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 8 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source.",
+ "noSales": [
+  "PSA 1",
+  "PSA 3",
+  "PSA 5",
+  "PSA 6",
+  "PSA 7"
+ ],
+ "note": "Japanese Wind from the Sea (e-Card), card 090/087, a Crystal-type secret rare. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards. Alt sold (last 90 days) checked 4 Dec 2026: Alt's own sales added (edition as in Alt's catalog); best-offer, relisted, unpaid and raw rows left out. Alt also lists 8 eBay/Goldin/Fanatics sale(s) not on file here; left out until re-checked at the source. | PSA 7, 6, 5, 3, 1: no 1st Edition sale on eBay 3 yr (grade-specific searches)",
  "sources": [
   "Fanatics Collect",
   "Goldin",
@@ -428,7 +434,7 @@
   "Heritage",
   "Alt"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "why": "set",
  "story": [
   [

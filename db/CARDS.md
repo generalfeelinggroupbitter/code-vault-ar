@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34749 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34762 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11960,13 +11960,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 5**: 1 sale, newest 2026-05-17 at $4,750
 
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) 1st Edition
-`lugia-japanese-wind-from-the-sea-1st-edition-holo-90` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
+`lugia-japanese-wind-from-the-sea-1st-edition-holo-90` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
 - **PSA 10**: 28 sales, newest 2026-11-23 at $48,000
 - **PSA 9**: 16 sales, newest 2026-10-14 at $19,800
 - **PSA 8**: 7 sales, newest 2026-10-19 at $15,000
+- PSA 7: *none found*
+- PSA 6: *none found*
+- PSA 5: *none found*
 - **PSA 4**: 4 sales, newest 2026-11-15 at $3,550
+- PSA 3: *none found*
 - **PSA 2**: 2 sales, newest 2026-04-08 at $6,888
+- PSA 1: *none found*
 - **CGC 9.5**: 1 sale, newest 2026-08-22 at $27,000
 - **CGC 8**: 1 sale, newest 2026-03-15 at $6,300
 - **BGS 9.5**: 2 sales, newest 2025-11-17 at $5,000
@@ -16650,12 +16655,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-09-25 at $250
 
 ## 2005 Pokémon POP Series 2 Suicune #4 Holo
-`suicune-pop-series-2-holo-4` · checked 2026-12-05 · -
+`suicune-pop-series-2-holo-4` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-19 at $78,000
 - **PSA 9**: 2 sales, newest 2026-11-02 at $1,920
 - **PSA 8**: 2 sales, newest 2026-11-16 at $252
 - **PSA 7**: 1 sale, newest 2026-12-02 at $300
+- **PSA 6**: 9 sales, newest 2026-09-28 at $90
+- **PSA 5**: 4 sales, newest 2026-11-27 at $45
 - **PSA 3**: 1 sale, newest 2026-10-13 at $54
 
 ## 2005 Pokémon POP Series 2 Tauros #5 Holo

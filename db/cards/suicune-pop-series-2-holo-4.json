@@ -27,10 +27,22 @@
    "v": "Alt (buy now)"
   },
   {
+   "d": "2026-11-27",
+   "g": "PSA 5",
+   "usd": 45.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-11-16",
    "g": "PSA 8",
    "usd": 252.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 5",
+   "usd": 35.0,
+   "v": "eBay (fixed price)"
   },
   {
    "d": "2026-11-07",
@@ -45,6 +57,12 @@
    "v": "Fanatics (auction)"
   },
   {
+   "d": "2026-11-02",
+   "g": "PSA 5",
+   "usd": 44.99,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-10-19",
    "g": "PSA 10",
    "usd": 78000,
@@ -57,10 +75,70 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-09-28",
+   "g": "PSA 6",
+   "usd": 90.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-08-31",
    "g": "PSA 9",
    "usd": 480.0,
    "v": "Fanatics (auction)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 6",
+   "usd": 98.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-08-06",
+   "g": "PSA 6",
+   "usd": 40.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "PSA 6",
+   "usd": 51.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-05-04",
+   "g": "PSA 6",
+   "usd": 50.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-11-09",
+   "g": "PSA 6",
+   "usd": 9.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-10-26",
+   "g": "PSA 6",
+   "usd": 24.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-17",
+   "g": "PSA 5",
+   "usd": 29.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-08-31",
+   "g": "PSA 6",
+   "usd": 10.5,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-03",
+   "g": "PSA 6",
+   "usd": 25.0,
+   "v": "eBay (fixed price)"
   }
  ],
  "searched": [
@@ -70,6 +148,6 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
- "note": "High-price note: PSA 10 $78,000 (2026-10-19, Fanatics, pop 1 of 8) has no other PSA 10 sale on file to compare; PSA 9 sales are $480-$1,920. Kept as a real sale from the Fanatics sales list, lot page not checked."
+ "asOf": "2026-12-07",
+ "note": "High-price note: PSA 10 $78,000 (2026-10-19, Fanatics, pop 1 of 8) has no other PSA 10 sale on file to compare; PSA 9 sales are $480-$1,920. Kept as a real sale from the Fanatics sales list, lot page not checked. | PSA 5 SWIRL row left out"
 }

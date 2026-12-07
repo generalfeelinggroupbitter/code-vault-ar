@@ -622,24 +622,9 @@ Sweep notes (updated 2026-12-07 ~07:30 SGT sandbox clock)
   High-price (>2x) kept with note: Moltres Majestic Dawn #10 PSA 10 $40,000 (4 Oct), Infernape Lv.X #121 PSA 10 $24,100 (8 Oct), Slowking GE reverse #28 PSA 10 $9,336, Jumpluff SW #11 PSA 10 $11,622, Charmeleon Stormfront Secret Rare PSA 10 $38,900, Rayquaza CFM PSA 10 $11,100 = 6. Also kept without extra note (single sales, no lower sale to compare): Blaziken GE #1 PSA 10 $7,300/$7,500, Torterra Lv.X #122 PSA 10 $10,738.75, Ho-Oh SW PSA 9 $4,800/$6,500 (HOLOBLEED), Dialga GE reverse PSA 10 $5,999, Dragonite CFM $5,300.
   Method that worked (helpers in /tmp/w, not kept): JS extractor splitting innerText on 'preview full size image' -> 'date|price|F/A|grade|title'; m.py matches the title to an existing card (name + JPN/1st/Lv.X/reverse + set words) and apply.py runs sweep_add + dbtool upsert per card, creating a new card from the title when none matches. PITFALLS: (1) a regex-order bug put two Salamence Shining Darkness sales into Salamence Stormfront and a non-Lv.X Infernape sale into the Lv.X card; both fixed with upsert --replace. If you rebuild this helper, check that new-card rules are specific. (2) sweep_add dedupe drops two real sales within 2 days and 2% price (e.g. Salamence $1,275 / $1,250; re-added by hand).
   NOT yet for D&P: eBay PSA 10 offset 400+ (back to Jul 2023), PSA 9 offset 50+, PSA 8, CGC; Alt per card; Fanatics page 2+; Goldin; Heritage. NEXT shift (3rd, last allowed): do those quickly, then sets-done "Diamond & Pearl era (all sets)", then HeartGold SoulSilver, Black & White. Priority 2 re-pass of modern sets and Priority 3 FULL CHECK still open (the :13 shifts own FULL CHECK).
-FULL-CHECKED rayquaza-japanese-clash-of-the-blue-sky-gold-star-067 2026-12-07
-FULL-CHECKED no-3-trainer-secret-super-battle-1999-jp 2026-12-07
-FULL-CHECKED rayquaza-ex-bw-promo-145-jp 2026-12-07
-FULL-CHECKED lugia-pop-series-5-holo-2 2026-12-07
-FULL-CHECKED venusaur-8-bit-holo-test-print-15 2026-12-07
-FULL-CHECKED mudkip-team-rocket-returns-gold-star-107 2026-12-07
-FULL-CHECKED pikachu-legendary-collection-reverse-holo-86 2026-12-07
 FULL CHECK shift 7 Dec ~10:13-10:45 SGT: 7 cards checked (Alt chips need real keystrokes in search box; click the card-level result at the bottom of results to get /itm/<id>/research, then click PSA chips + VIEW ALL + SHOW MORE). Next in queue: naruto-ccg-promo-pr061-gen-con-indy, then charizard-japanese-topsun-blue-back-6 ... (run dbtool unaccounted 30).
 FULL CHECK shift 7 Dec ~10:43-10:55 SGT: NOT fully checked: naruto-ccg-promo-pr061-gen-con-indy still lacks PSA 9, 8 (eBay 3yr and Fanatics show none; Alt sold search 90 days shows none; Alt card page with PSA chips NOT reachable: search results had no card-level entry for it, so PSA 9/8 NOT put in noSales). Added PSA 6 $90 eBay 1 Aug 2024. Goldin/Heritage not searched. Next: charizard-japanese-topsun-blue-back-6.
 SHIFT 7 Dec 11:13-11:28 SGT (:13 shift): NO cards done. Priority 4 card 1 (charizard-japanese-base-set-no-rarity-6-holo) NOT finished: Alt search by typed keystrokes only returns marketplace listings (/itm/<id>/external, which give 'Error loading asset' on /research); could not reach the card-level page this time (no card-level link visible after scrolling to the bottom). Try the autocomplete dropdown suggestion or a card-level result lower on the page. Browser/search start-up used ~14 min. Nothing saved.
-FULL-CHECKED mewtwo-ex-holon-phantoms-gold-star-103 2026-12-07 (PSA 8 from eBay 3yr, 18 sales; Alt card page unreachable, Alt sold-listings URL ?query=..&soldListings=true does show rows)
-FULL-CHECKED charizard-japanese-topsun-blue-back-6 2026-12-07
-FULL-CHECKED grey-star-jigglypuff-corocoro-comics-promo-glossy-039 2026-12-07
-FULL-CHECKED charizard-japanese-mysterious-mountains-holo-89 2026-12-07
-FULL-CHECKED treecko-team-rocket-returns-gold-star-109 2026-12-07
-FULL-CHECKED gengar-japanese-vending-masaki-promo-94-holo 2026-12-07
-FULL-CHECKED surfing-pikachu-corocoro-comics-promo-glossy-025 2026-12-07
-FULL-CHECKED gengar-ex-ex-firered-leafgreen-holo-108 2026-12-07
 FULL-CHECKED umbreon-aquapolis-holo-h29 2026-12-07
 FULL-CHECKED shining-charizard-japanese-neo-destiny-holo-6 2026-12-07
 FULL-CHECKED jigglypuff-corocoro-comics-promo-glossy-039 2026-12-07
@@ -653,3 +638,7 @@ FULL-CHECKED ivy-pikachu-corocoro-comics-promo-glossy-025 2026-12-07
 FULL-CHECKED metagross-ex-delta-species-gold-star-113 2026-12-07
 FULL-CHECKED kyogre-ex-delta-species-gold-star-112 2026-12-07
 FULL-CHECKED charizard-japanese-mysterious-mountains-1st-edition-holo-89 2026-12-07
+FULL-CHECKED suicune-pop-series-2-holo-4 2026-12-07
+FULL-CHECKED lugia-japanese-wind-from-the-sea-1st-edition-holo-90 2026-12-07
+
+SHIFT 7 Dec 11:43-12:03 SGT (:13 shift, 25-min Miner): 19 cards FULL-CHECKED from the unaccounted queue (see FULL-CHECKED lines + git log). Method that worked: Alt card page unreachable (/itm/<id>/research gives Error loading asset), so used eBay 3-yr sold per grade (search "<card> psa N", JS read of tr rows, skip swirl/truncated dates/other versions) plus Alt https://alt.xyz/browse?query=<card>&soldListings=true (navigate, wait ~28 s, scroll collect a[href*="/itm/"] parent text; shows sold Auction/Buy now rows with grade, price, date; no card page needed). Priority 4 (anchor-gaps) NOT started this shift. Next in queue: ramos-select-la-liga-2023-white-sparkle-183, naruto-ccg-promo-pr061-gen-con-indy (Alt-only gaps), then run dbtool unaccounted 30.
