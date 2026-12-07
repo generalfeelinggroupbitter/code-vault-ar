@@ -1,0 +1,114 @@
+{
+ "id": "mesprit-mysterious-treasures-14-holo",
+ "name": "2007 Pokémon Diamond & Pearl Mysterious Treasures Mesprit Holo #14",
+ "game": "pokemon",
+ "match": [
+  "MESPRIT",
+  "MYSTERIOUS TREASURES",
+  "14"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 660,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 1032,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 960,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 9",
+   "usd": 1050,
+   "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 8",
+   "usd": 628.13,
+   "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 18000,
+   "v": "eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 1259,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 280,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 385,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 290,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 1999.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 499.99,
+   "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 9",
+   "usd": 249.99,
+   "v": "eBay (best offer)",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "CGC 9",
+   "usd": 143,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt",
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07",
+ "flags": [
+  "PSA 9 sale of $250 on 2026-09-09 is far from the usual $1,032 (left out of the price)"
+ ]
+}
