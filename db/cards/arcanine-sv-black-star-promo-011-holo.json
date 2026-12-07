@@ -1,0 +1,28 @@
+{
+ "id": "arcanine-sv-black-star-promo-011-holo",
+ "name": "Pokémon SV Black Star Promo #011 Arcanine",
+ "game": "pokemon",
+ "match": [
+  "ARCANINE",
+  "BLACK STAR PROMO",
+  "011"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 500.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

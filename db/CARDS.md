@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2755 cards, 33867 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2757 cards, 33898 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22071,10 +22071,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 5 sales, newest 2026-11-26 at $14
 - **CGC Authentic**: 1 sale, newest 2025-03-17 at $14
 
+## Pokémon SV Black Star Promo #011 Arcanine
+`arcanine-sv-black-star-promo-011-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $500
+
 ## Pokémon SV Black Star Promo #013 Miraidon
 `miraidon-sv-black-star-promo-013-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $105
+- **PSA 10**: 3 sales, newest 2026-12-03 at $105
 
 ## Pokémon SV Black Star Promo #027 Pikachu
 `pikachu-sv-black-star-promo-027-holo` · checked 2026-12-07 · -
@@ -22094,7 +22099,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #051 Snorlax
 `snorlax-sv-black-star-promo-051-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $244
+- **PSA 10**: 6 sales, newest 2026-12-05 at $244
 
 ## Pokémon SV Black Star Promo #052 Mewtwo
 `mewtwo-sv-black-star-promo-052-holo` · checked 2026-12-07 · -
@@ -22109,7 +22114,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #056 Charizard ex
 `charizard-ex-sv-black-star-promo-056-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $103
+- **PSA 10**: 5 sales, newest 2026-12-05 at $103
 
 ## Pokémon SV Black Star Promo #066 Iron Bundle
 `iron-bundle-sv-black-star-promo-066-holo` · checked 2026-12-07 · -
@@ -22124,7 +22129,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #075 Mimikyu
 `mimikyu-sv-black-star-promo-075-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $170
+- **PSA 10**: 8 sales, newest 2026-12-06 at $170
 
 ## Pokémon SV Black Star Promo #085 Pikachu with Grey Felt Hat
 `pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo` · checked 2026-12-07 · -
@@ -22144,12 +22149,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #129 Pecharunt
 `pecharunt-sv-black-star-promo-129-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $57
+- **PSA 10**: 2 sales, newest 2026-12-02 at $57
 
 ## Pokémon SV Black Star Promo #131 Kingdra ex
 `kingdra-ex-sv-black-star-promo-131-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $245
+- **PSA 10**: 4 sales, newest 2026-11-30 at $245
 
 ## Pokémon SV Black Star Promo #132 Greninja ex
 `greninja-ex-sv-black-star-promo-132-holo` · checked 2026-12-07 · -
@@ -22164,7 +22169,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #159 Magneton
 `magneton-sv-black-star-promo-159-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $160
+- **PSA 10**: 5 sales, newest 2026-12-05 at $160
 
 ## Pokémon SV Black Star Promo #161 Charizard ex
 `charizard-ex-sv-black-star-promo-161-holo` · checked 2026-12-07 · -
@@ -22186,6 +22191,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-12-03 at $110
 
+## Pokémon SV Black Star Promo #170 Leafeon
+`leafeon-sv-black-star-promo-170-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $65
+
 ## Pokémon SV Black Star Promo #172 Sylveon
 `sylveon-sv-black-star-promo-172-holo` · checked 2026-12-07 · -
 
@@ -22193,9 +22203,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 ## Pokémon SV Black Star Promo #173 Eevee
 `eevee-sv-black-star-promo-173-holo` · checked 2026-12-07 · -
-> ⚠️ PSA 10 sale of $95 on 2026-12-03 is far from the usual $405 (left out of the price)
+> ⚠️ PSA 10 has two price groups ($78 to $456): probably two different cards or versions mixed; check and split
 
-- **PSA 10**: 4 sales, newest 2026-12-02 at $410
+- **PSA 10**: 9 sales, newest 2026-12-03 at $95
 
 ## Pokémon SV Black Star Promo #174 Eevee ex
 `eevee-ex-sv-black-star-promo-174-holo` · checked 2026-12-07 · -
@@ -22205,12 +22215,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #175 Espeon ex
 `espeon-ex-sv-black-star-promo-175-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $75
+- **PSA 10**: 7 sales, newest 2026-12-04 at $75
 
 ## Pokémon SV Black Star Promo #176 Umbreon ex
 `umbreon-ex-sv-black-star-promo-176-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 6 sales, newest 2026-12-05 at $110
+- **PSA 10**: 10 sales, newest 2026-12-05 at $110
 
 ## Pokémon SV Black Star Promo #189 N's Zorua
 `zorua-sv-black-star-promo-189-holo` · checked 2026-12-07 · -
@@ -22245,7 +22255,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #208 Victini
 `victini-sv-black-star-promo-208-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $162
+- **PSA 10**: 7 sales, newest 2026-12-05 at $162
 
 ## Pokémon SV Black Star Promo #209 Thundurus
 `thundurus-sv-black-star-promo-209-holo` · checked 2026-12-07 · -
@@ -22260,7 +22270,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## Pokémon SV Black Star Promo #213 Feraligatr
 `feraligatr-sv-black-star-promo-213-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $125
+- **PSA 10**: 3 sales, newest 2026-12-06 at $125
 
 ## Venusaur 15/102 "8-Bit" Holo Test Print, Base Set "Ghost Shadowless" (1999)
 `venusaur-8-bit-holo-test-print-15` · checked 2026-12-03 · Goldin, Heritage, eBay

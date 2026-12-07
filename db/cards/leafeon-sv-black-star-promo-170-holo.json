@@ -1,0 +1,28 @@
+{
+ "id": "leafeon-sv-black-star-promo-170-holo",
+ "name": "Pokémon SV Black Star Promo #170 Leafeon",
+ "game": "pokemon",
+ "match": [
+  "LEAFEON",
+  "BLACK STAR PROMO",
+  "170"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 64.99,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

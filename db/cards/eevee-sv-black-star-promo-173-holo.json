@@ -17,8 +17,7 @@
    "d": "2026-12-03",
    "g": "PSA 10",
    "usd": 95.0,
-   "v": "eBay",
-   "x": "outlier"
+   "v": "eBay"
   },
   {
    "d": "2026-12-02",
@@ -43,6 +42,30 @@
    "g": "PSA 10",
    "usd": 456.02,
    "v": "eBay"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 78.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 100.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-30",
+   "g": "PSA 10",
+   "usd": 95.0,
+   "v": "eBay"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 91.5,
+   "v": "eBay"
   }
  ],
  "searched": [
@@ -50,8 +73,8 @@
  ],
  "sources": [],
  "asOf": "2026-12-07",
- "note": "PSA 10 $410 on 2026-12-02 (eBay auction, 39 bids) is more than 2x the next sale ($95 fixed price 2026-12-03), lot page not checked.",
+ "note": "PSA 10 $410 on 2026-12-02 (eBay auction, 39 bids) is more than 2x the next sale ($95 fixed price 2026-12-03), lot page not checked. PSA 10 sales span $78 to $456 (e.g. $456.02 and $410 auctions, 2026-11-30 and 12-02, vs $78-$120 fixed price); likely different promo versions share SVP 173 (ETB illustration rare vs Prismatic Evolutions), titles unclear, lot pages not checked.",
  "flags": [
-  "PSA 10 sale of $95 on 2026-12-03 is far from the usual $405 (left out of the price)"
+  "PSA 10 has two price groups ($78 to $456): probably two different cards or versions mixed; check and split"
  ]
 }
