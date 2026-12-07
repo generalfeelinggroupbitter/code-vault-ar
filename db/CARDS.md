@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2968 cards, 45845 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2968 cards, 45935 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20282,12 +20282,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2008 Pokémon Diamond & Pearl Stormfront Charmeleon Secret Rare
 `charmeleon-stormfront-secret-rare-holo` · checked 2026-12-07 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $38,900
-- **PSA 9**: 6 sales, newest 2026-09-06 at $1,000
-- **PSA 8**: 11 sales, newest 2026-07-25 at $240
+- **PSA 10**: 13 sales, newest 2026-11-26 at $24,484
+- **PSA 9**: 35 sales, newest 2026-11-17 at $543
+- **PSA 8**: 31 sales, newest 2026-11-30 at $250
 - **PSA 7**: 5 sales, newest 2026-11-30 at $120
 - **PSA 6**: 4 sales, newest 2026-10-13 at $100
 - PSA 5: *none found*
+- **CGC 9.5**: 2 sales, newest 2026-11-26 at $166
+- **CGC 9**: 5 sales, newest 2026-10-22 at $550
+- **CGC 8.5**: 12 sales, newest 2026-11-18 at $103
+- **CGC 8**: 3 sales, newest 2026-07-11 at $115
+- **BGS 9.5**: 3 sales, newest 2026-05-21 at $480
+- **BGS 9**: 1 sale, newest 2026-10-10 at $460
+- **BGS 8.5**: 3 sales, newest 2026-11-19 at $128
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Dusknoir Lv.X Holo #96
 `dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-07 · -
