@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 42439 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2923 cards, 42473 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18923,10 +18923,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-08 at $24,100
 
 ## 2007 Pokémon Diamond & Pearl Mismagius #10 Holo
-`mismagius-diamond-pearl-holo-10` · checked 2026-12-07 · -
+`mismagius-diamond-pearl-holo-10` · checked 2026-12-07 · Alt, eBay (90-day)
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $455
-- **PSA 8**: 4 sales, newest 2026-11-05 at $150
+- **PSA 9**: 4 sales, newest 2026-11-29 at $455
+- **PSA 8**: 9 sales, newest 2026-11-22 at $84
 - **PSA 7**: 1 sale, newest 2026-10-22 at $76
 
 ## 2007 Pokémon Diamond & Pearl Mismagius #10 Reverse Holo
@@ -20020,6 +20020,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `darkrai-majestic-dawn-reverse-holo-3` · checked 2026-12-07 · -
 
 - **CGC 9**: 1 sale, newest 2026-12-02 at $280
+
+## 2008 Pokémon Diamond & Pearl Majestic Dawn Glaceon LV.X #98 Holo
+`glaceon-lv-x-majestic-dawn-98` · checked 2026-12-07 · eBay (90-day)
+
+- **PSA 9**: 1 sale, newest 2026-10-25 at $11,988
+- **PSA 8**: 11 sales, newest 2026-11-29 at $1,575
+- **PSA 7**: 3 sales, newest 2026-12-05 at $1,500
+- **PSA 6**: 3 sales, newest 2026-11-22 at $787
+- **PSA 5**: 2 sales, newest 2026-10-27 at $1,175
+- **PSA 4**: 1 sale, newest 2026-11-15 at $365
+- **PSA 1**: 1 sale, newest 2026-12-04 at $455
+- **CGC 9**: 1 sale, newest 2026-11-01 at $2,225
+- **CGC 8**: 1 sale, newest 2026-11-08 at $1,025
+- **CGC 7**: 2 sales, newest 2026-12-02 at $687
+- **BGS 8.5**: 1 sale, newest 2026-12-06 at $925
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Leafeon #24 Reverse Holo
 `leafeon-majestic-dawn-reverse-holo-24` · checked 2026-12-07 · -
