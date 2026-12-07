@@ -19,11 +19,18 @@
    "g": "PSA 10",
    "usd": 335.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 850.0,
+   "v": "eBay"
   }
  ],
  "searched": [
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "note": "PSA 10 $850 on 2026-11-07 is 2.5x the $335 sale of 2026-11-20 (earlier in time but listed first), lot page not checked."
 }

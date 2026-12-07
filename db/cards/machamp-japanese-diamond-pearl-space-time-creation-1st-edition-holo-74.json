@@ -1,0 +1,29 @@
+{
+ "id": "machamp-japanese-diamond-pearl-space-time-creation-1st-edition-holo-74",
+ "name": "2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Machamp #074 1st Edition Holo",
+ "game": "pokemon",
+ "match": [
+  "MACHAMP",
+  "JAPANESE",
+  "SPACE-TIME",
+  "1ST"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 315.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "manaphy-japanese-diamond-pearl-space-time-creation-holo",
+ "name": "2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Manaphy Holo",
+ "game": "pokemon",
+ "match": [
+  "MANAPHY",
+  "JAPANESE",
+  "SPACE-TIME"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 406.01,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}

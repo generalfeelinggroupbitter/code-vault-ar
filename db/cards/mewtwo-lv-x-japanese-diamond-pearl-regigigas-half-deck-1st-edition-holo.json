@@ -1,0 +1,29 @@
+{
+ "id": "mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-1st-edition-holo",
+ "name": "2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Mewtwo Lv.X 1st Edition Holo",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO",
+  "JAPANESE",
+  "HALF DECK",
+  "1ST"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 1936.0,
+   "v": "eBay"
+  }
+ ],
+ "searched": [
+  "eBay"
+ ],
+ "sources": [],
+ "asOf": "2026-12-07"
+}
