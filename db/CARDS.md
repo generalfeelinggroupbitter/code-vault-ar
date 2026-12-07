@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51495 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51528 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18685,9 +18685,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-06 at $125
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Lucario Holo
-`lucario-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`lucario-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $1,925
+- **PSA 10**: 14 sales, newest 2026-11-29 at $1,126
+- **PSA 9**: 12 sales, newest 2026-10-17 at $295
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Luxray Holo
 `luxray-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
@@ -20035,10 +20036,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $465
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Mesprit #520 Holo
-`mesprit-japanese-diamond-pearl-secret-of-the-lakes-holo-520` · checked 2026-12-07 · -
+`mesprit-japanese-diamond-pearl-secret-of-the-lakes-holo-520` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-13 at $610
-- **PSA 9**: 1 sale, newest 2026-11-02 at $75
+- **PSA 10**: 4 sales, newest 2026-11-13 at $610
+- **PSA 9**: 7 sales, newest 2026-11-02 at $75
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Raichu #27 1st Edition Holo
 `raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27` · checked 2026-12-07 · -
