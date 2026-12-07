@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 38877 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 38900 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5582,7 +5582,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-03-27 at $100
 
 ## 1999 Pokémon Base Set Shadowless Poliwrath #13/102 Holo
-`poliwrath-base-set-shadowless-holo-13` · checked 2026-12-03 · Alt, Fanatics
+`poliwrath-base-set-shadowless-holo-13` · checked 2026-12-07 · Alt, Fanatics
 
 - **PSA 10**: 2 sales, newest 2026-11-12 at $7,800
 - **PSA 9**: 1 sale, newest 2026-11-15 at $312
@@ -5590,6 +5590,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-11-19 at $97
 - **PSA 6**: 1 sale, newest 2026-11-29 at $136
 - **PSA 5**: 1 sale, newest 2026-11-26 at $50
+- **PSA 4**: 2 sales, newest 2025-09-23 at $50
+- **PSA 3**: 13 sales, newest 2026-11-10 at $50
+- PSA 2: *none found*
+- **PSA 1**: 1 sale, newest 2026-07-25 at $108
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $174
 - **CGC 8**: 1 sale, newest 2026-11-23 at $174
 
@@ -5621,7 +5625,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-22 at $200
 
 ## 1999 Pokémon Base Set Shadowless Zapdos #16/102 Holo
-`zapdos-base-set-shadowless-holo-16` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), eBay, Goldin, Heritage
+`zapdos-base-set-shadowless-holo-16` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), eBay, Goldin, Heritage
 
 - **PSA 10**: 1 sale, newest 2026-11-07 at $7,760
 - **PSA 9**: 5 sales, newest 2026-11-30 at $552
@@ -5629,7 +5633,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2024-11-22 at $94
 - **PSA 6**: 2 sales, newest 2026-11-25 at $140
 - **PSA 5**: 1 sale, newest 2025-09-19 at $67
+- **PSA 4**: 4 sales, newest 2026-08-16 at $61
 - **PSA 3**: 2 sales, newest 2026-11-21 at $50
+- **PSA 2**: 3 sales, newest 2026-04-29 at $65
 - **PSA 1**: 3 sales, newest 2026-10-05 at $140
 - **CGC 9**: 1 sale, newest 2025-07-02 at $144
 - **CGC 7**: 1 sale, newest 2024-10-11 at $45
