@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2955 cards, 44780 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2957 cards, 44843 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20846,6 +20846,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-04-26 at $250
 - **CGC 8.5**: 8 sales, newest 2026-09-21 at $100
 - **CGC 8**: 8 sales, newest 2026-11-19 at $189
+
+## 2010 Pokémon HeartGold & SoulSilver Triumphant #91 Absol Holo
+`absol-heartgold-soulsilver-triumphant-91-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 6 sales, newest 2026-11-29 at $5,040
+- **PSA 9**: 11 sales, newest 2026-12-05 at $660
+- **PSA 8**: 9 sales, newest 2026-12-06 at $405
+- **CGC 10**: 1 sale, newest 2026-11-19 at $1,321
+- **CGC 8.5**: 2 sales, newest 2026-11-13 at $450
+- **CGC 8**: 1 sale, newest 2026-11-11 at $300
+- **BGS 9**: 1 sale, newest 2026-11-24 at $820
+
+## 2010 Pokémon HeartGold & SoulSilver Triumphant #94 Gengar Holo
+`gengar-heartgold-soulsilver-triumphant-94-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $20,949
+- **PSA 9**: 16 sales, newest 2026-11-29 at $3,450
+- **CGC 10**: 3 sales, newest 2026-11-23 at $4,300
+- **CGC 9**: 4 sales, newest 2026-12-06 at $1,230
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $1,360
+- **CGC 8**: 1 sale, newest 2026-11-15 at $890
+- **BGS 9.5**: 1 sale, newest 2026-11-29 at $4,200
+- **BGS 8.5**: 3 sales, newest 2026-11-19 at $1,275
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant Mew #97 Holo
 `mew-triumphant-97-holo` · checked 2026-12-07 · -
