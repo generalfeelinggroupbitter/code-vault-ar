@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2986 cards, 49520 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2986 cards, 49619 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20581,9 +20581,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-30 at $516
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Dragonite #180 1st Edition Holo
-`dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180` · checked 2026-12-07 · -
+`dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $2,325
+- **PSA 10**: 30 sales, newest 2026-11-24 at $2,000
+- **PSA 9**: 42 sales, newest 2026-12-01 at $385
+- **PSA 8**: 16 sales, newest 2026-12-03 at $180
+- **CGC 10**: 3 sales, newest 2026-11-15 at $535
+- **CGC 9.5**: 2 sales, newest 2026-11-05 at $348
+- **CGC 8.5**: 2 sales, newest 2026-10-29 at $191
+- **CGC 8**: 1 sale, newest 2026-05-10 at $96
+- **BGS 9.5**: 1 sale, newest 2026-03-12 at $275
+- **BGS 9**: 1 sale, newest 2026-12-02 at $255
+- **BGS 8.5**: 2 sales, newest 2026-07-11 at $299
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Dragonite Holo
 `dragonite-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
