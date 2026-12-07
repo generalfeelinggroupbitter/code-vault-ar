@@ -1,5 +1,5 @@
 # PSA 10 last sale is older than 6 months and no PSA 9 sale within 2 months of it. price | card | PSA 10 last sale date. Highest first.
-641721 | charizard-japanese-base-set-no-rarity-6-holo | 2025-09-14
+641721 | charizard-japanese-base-set-no-rarity-6-holo | 2025-09-14 DONE +2 PSA9 in window (Alt Aug 27k Fanatics, Sep 38k eBay)
 231800 | blastoise-japanese-base-set-no-rarity-9-holo | 2025-12-07
 146400 | lugia-neo-genesis-1st-edition-holo-9 | 2026-04-27
 56122 | pichu-neo-genesis-1st-edition-holo-12 | 2026-04-13

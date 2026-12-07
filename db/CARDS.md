@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 36069 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 36098 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1030,11 +1030,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-09-06 at $233
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charizard #006 Holo
-`charizard-japanese-base-set-no-rarity-6-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year), Heritage, Goldin
+`charizard-japanese-base-set-no-rarity-6-holo` · checked 2026-12-07 · Alt, Fanatics Collect, eBay (3-year), Heritage, Goldin
 
-- **PSA 10**: 3 sales, newest 2025-09-14 at $641,721
-- **PSA 9**: 5 sales, newest 2026-11-23 at $156,000
-- **PSA 8**: 3 sales, newest 2026-10-25 at $152,500
+- **PSA 10**: 4 sales, newest 2026-03-07 at $1,232,200
+- **PSA 9**: 12 sales, newest 2026-11-23 at $156,000
+- **PSA 8**: 24 sales, newest 2026-10-25 at $152,500
 - **PSA 7**: 8 sales, newest 2026-11-23 at $36,000
 - **PSA 6**: 5 sales, newest 2026-11-09 at $14,945
 - **PSA 5**: 11 sales, newest 2026-11-16 at $17,400
