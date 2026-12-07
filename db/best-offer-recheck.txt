@@ -1,6 +1,6 @@
 # Cards whose note says best-offer rows were left out. Re-open the card on Alt and add the best-offer sales (v: 'Alt-reported eBay (best offer)').
 gengar-japanese-mysterious-mountains-1st-edition-holo-44 DONE 7Dec PSA 9+8 (Alt best offers added)
-lugia-japanese-wind-from-the-sea-1st-edition-holo-90
+lugia-japanese-wind-from-the-sea-1st-edition-holo-90 DONE 7Dec PSA 10/9/8 (Alt best offers added)
 charizard-japanese-mysterious-mountains-1st-edition-holo-89
 gengar-japanese-mysterious-mountains-holo-44 DONE 7Dec PSA 10/9/8 (Alt best offers added)
 machamp-japanese-vending-masaki-mail-in-promo-68-holo

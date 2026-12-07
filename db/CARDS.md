@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 36947 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 37007 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12036,9 +12036,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) 1st Edition
 `lugia-japanese-wind-from-the-sea-1st-edition-holo-90` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
-- **PSA 10**: 28 sales, newest 2026-11-23 at $48,000
-- **PSA 9**: 16 sales, newest 2026-10-14 at $19,800
-- **PSA 8**: 7 sales, newest 2026-10-19 at $15,000
+- **PSA 10**: 67 sales, newest 2026-11-23 at $48,000
+- **PSA 9**: 26 sales, newest 2026-11-10 at $13,100
+- **PSA 8**: 18 sales, newest 2026-11-01 at $11,400
 - PSA 7: *none found*
 - PSA 6: *none found*
 - PSA 5: *none found*
