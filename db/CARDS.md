@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34496 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34530 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48,11 +48,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-02 at $5,109
 
 ## 1995 Pokémon Japanese Topsun Blue Back Charizard #6
-`charizard-japanese-topsun-blue-back-6` · checked 2026-12-05 · -
+`charizard-japanese-topsun-blue-back-6` · checked 2026-12-07 · eBay
 
 - **PSA 10**: 5 sales, newest 2026-11-20 at $49,200
 - **PSA 9**: 3 sales, newest 2026-11-10 at $6,000
 - **PSA 8**: 2 sales, newest 2026-11-16 at $1,230
+- **PSA 7**: 16 sales, newest 2026-10-06 at $1,450
+- **PSA 6**: 6 sales, newest 2026-11-29 at $650
+- **PSA 5**: 4 sales, newest 2026-05-02 at $600
 - **PSA 3**: 1 sale, newest 2026-10-12 at $432
 - **BGS 9.5**: 1 sale, newest 2026-11-09 at $7,800
 
@@ -6280,11 +6283,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2023-03-13 at $55
 
 ## 1999 Pokémon Japanese CoroCoro Comics Promo Grey Star Jigglypuff #039 Glossy
-`grey-star-jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-05 · -
+`grey-star-jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-07 · -
+> ⚠️ PSA 7 sale of $15,000 on 2026-07-21 is far from the usual $2,532 (left out of the price)
 
 - **PSA 10**: 1 sale, newest 2026-10-19 at $228,000
+- **PSA 9**: 2 sales, newest 2026-08-18 at $2,250
 - **PSA 8**: 4 sales, newest 2026-11-01 at $1,325
+- **PSA 7**: 5 sales, newest 2026-04-20 at $4,500
 - **PSA 6**: 2 sales, newest 2026-09-07 at $1,500
+- **PSA 5**: 1 sale, newest 2026-07-08 at $2,660
 - **PSA 1**: 1 sale, newest 2026-11-16 at $108
 
 ## 1999 Pokémon Japanese Neo Genesis Ampharos #181 Holo

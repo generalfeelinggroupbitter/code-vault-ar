@@ -47,6 +47,49 @@
    "v": "eBay (auction)"
   },
   {
+   "d": "2026-08-18",
+   "g": "PSA 9",
+   "usd": 2250.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-07-21",
+   "g": "PSA 7",
+   "usd": 14999.99,
+   "v": "eBay (fixed price)",
+   "x": "outlier"
+  },
+  {
+   "d": "2026-07-08",
+   "g": "PSA 5",
+   "usd": 2659.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-20",
+   "g": "PSA 7",
+   "usd": 4500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 7",
+   "usd": 2565.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-04-08",
+   "g": "PSA 7",
+   "usd": 2500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-04-03",
+   "g": "PSA 7",
+   "usd": 2000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
    "d": "2026-01-13",
    "g": "PSA 8",
    "usd": 140.0,
@@ -63,7 +106,23 @@
    "g": "PSA 8",
    "usd": 199.99,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-10-21",
+   "g": "PSA 7",
+   "usd": 500.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-09-21",
+   "g": "PSA 9",
+   "usd": 365.5,
+   "v": "eBay (auction)"
   }
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-07",
+ "note": "PSA 7 $14,999.99 eBay fixed price 2026-07-21 is more than 2x the next sale ($4,500), lot page not checked | PSA 9 $2,250 eBay fixed price 2026-08-18 is more than 2x the next-lower PSA 9 ($365.50), lot page not checked. Non-glossy SINGING rows left out.",
+ "flags": [
+  "PSA 7 sale of $15,000 on 2026-07-21 is far from the usual $2,532 (left out of the price)"
+ ]
 }
