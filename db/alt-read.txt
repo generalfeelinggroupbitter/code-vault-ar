@@ -670,3 +670,10 @@ garchomp-c-lv-x-platinum-supreme-victors-145-holo | CGC 9 | ALT-READ | 2026-12-0
 garchomp-c-lv-x-platinum-supreme-victors-145-holo | CGC 8.5 | ALT-READ | 2026-12-07
 garchomp-c-lv-x-platinum-supreme-victors-145-holo | CGC 8 | ALT-READ | 2026-12-07
 garchomp-c-lv-x-platinum-supreme-victors-145-holo | ALT-DONE | 2026-12-07
+lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | PSA 9 | ALT-READ | 2026-12-07
+lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | PSA 8.5 | ALT-READ | 2026-12-07
+lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | PSA 8 | ALT-READ | 2026-12-07
+lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | BGS 9.5 | ALT-READ | 2026-12-07
+lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | BGS 9 | ALT-READ | 2026-12-07
+lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | BGS 8.5 | ALT-READ | 2026-12-07
+lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | ALT-DONE | 2026-12-07
