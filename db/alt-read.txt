@@ -715,3 +715,14 @@ palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo | CGC 9 | ALT-READ | 202
 palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo | CGC 8.5 | ALT-READ | 2026-12-07
 palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo | CGC 8 | ALT-READ | 2026-12-07
 palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo | ALT-DONE | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | PSA 10 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | PSA 9 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | PSA 8 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | BGS 9.5 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | BGS 9 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | CGC 10 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | CGC 9.5 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | CGC 9 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | CGC 8.5 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | CGC 8 | ALT-READ | 2026-12-07
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | ALT-DONE | 2026-12-07
