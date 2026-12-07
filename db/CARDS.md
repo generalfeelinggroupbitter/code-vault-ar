@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 37059 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 37063 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11441,9 +11441,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 2002 Pokémon Japanese Mysterious Mountains Charizard #089 Holo (Crystal type) 1st Edition
 `charizard-japanese-mysterious-mountains-1st-edition-holo-89` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
 
-- **PSA 10**: 62 sales, newest 2026-11-09 at $66,000
-- **PSA 9**: 20 sales, newest 2026-11-29 at $9,350
-- **PSA 8**: 8 sales, newest 2026-05-20 at $10,700
+- **PSA 10**: 58 sales, newest 2026-11-09 at $66,000
+- **PSA 9**: 18 sales, newest 2026-11-29 at $9,350
+- **PSA 8**: 7 sales, newest 2026-05-20 at $10,700
 - **PSA 7**: 5 sales, newest 2026-08-21 at $8,500
 - **PSA 6**: 1 sale, newest 2026-11-15 at $7,300
 - **PSA 5**: 2 sales, newest 2026-04-12 at $6,600
@@ -11451,11 +11451,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 3: *none found*
 - **PSA 2**: 3 sales, newest 2026-11-09 at $5,000
 - **PSA 1**: 1 sale, newest 2026-05-10 at $4,000
-- **CGC 10**: 1 sale, newest 2025-08-12 at $11,000
+- **CGC 10**: 4 sales, newest 2026-02-19 at $14,400
+- CGC 9: *none found*
 - **CGC 8.5**: 2 sales, newest 2025-08-08 at $4,400
-- **BGS 10**: 1 sale, newest 2024-08-14 at $33,433
-- **BGS 9.5**: 3 sales, newest 2026-04-23 at $16,100
-- **BGS 9**: 1 sale, newest 2024-02-13 at $5,000
+- CGC 8: *none found*
+- **BGS 10**: 2 sales, newest 2025-08-08 at $35,000
+- **BGS 9.5**: 6 sales, newest 2026-04-23 at $16,100
+- **BGS 9**: 3 sales, newest 2024-12-15 at $3,183
+- **BGS 8.5**: 2 sales, newest 2026-01-25 at $6,000
+- BGS 8: *none found*
 - **BGS 4.5**: 1 sale, newest 2026-05-11 at $3,000
 - **CGC 3.5**: 1 sale, newest 2026-05-17 at $4,000
 - **CGC 4**: 2 sales, newest 2026-06-22 at $3,995
