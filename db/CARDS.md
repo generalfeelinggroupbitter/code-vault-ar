@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2981 cards, 48760 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2982 cards, 48803 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19997,6 +19997,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 3 sales, newest 2026-11-01 at $182
 - **BGS 9.5**: 1 sale, newest 2026-09-09 at $2,000
 - **BGS 9**: 1 sale, newest 2026-02-18 at $352
+
+## 2007 Pokémon Japanese Shining Darkness Darkrai Lv.X 1st Edition Holo
+`darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 21 sales, newest 2026-11-19 at $2,450
+- **PSA 9**: 11 sales, newest 2026-10-11 at $1,076
+- **PSA 8**: 4 sales, newest 2026-09-27 at $250
+- **CGC 9**: 3 sales, newest 2026-11-05 at $156
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $192
+- **BGS 10**: 2 sales, newest 2026-08-13 at $3,057
 
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Flareon #011 Holo 1st Edition
 `flareon-japanese-world-champions-pack-gold-star-1st-edition-011` · checked 2026-12-05 · -
