@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2960 cards, 44918 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2962 cards, 44937 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20918,6 +20918,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-06 at $875
 - **PSA 8.5**: 2 sales, newest 2026-11-29 at $1,050
 
+## 2010 Pokémon HeartGold & SoulSilver Undaunted #85 Slowking Holo
+`slowking-undaunted-85-holo` · checked 2026-12-07 · -
+
+- **PSA 9**: 7 sales, newest 2026-11-25 at $1,600
+- **PSA 8**: 3 sales, newest 2026-11-23 at $422
+- **CGC 9**: 1 sale, newest 2026-11-29 at $396
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $225
+- **CGC 8**: 1 sale, newest 2026-11-16 at $285
+
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted Umbreon #86 Holo
 `umbreon-undaunted-86-holo` · checked 2026-12-07 · -
 
@@ -20933,6 +20942,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 13 sales, newest 2026-11-01 at $1,320
 - **BGS 8**: 6 sales, newest 2026-10-11 at $1,394
 - **PSA 8.5**: 3 sales, newest 2026-10-13 at $4,000
+
+## 2010 Pokémon HeartGold & SoulSilver Unleashed #94 Entei & Suicune LEGEND (top half) Holo
+`entei-suicune-legend-heartgold-soulsilver-unleashed-94-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-18 at $4,966
+- **PSA 9**: 3 sales, newest 2026-11-15 at $930
+- **PSA 8**: 1 sale, newest 2026-12-03 at $338
 
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229
 `15th-anniversary-full-art-pikachu-bw-promo-center-229` · checked 2026-12-07 · -
