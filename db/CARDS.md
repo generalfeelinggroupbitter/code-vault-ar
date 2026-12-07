@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51377 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51408 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24540,9 +24540,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-03 at $165
 
 ## Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon Holo #158
-`leafeon-japanese-diamond-pearl-dawn-dash-holo-158` · checked 2026-12-07 · -
+`leafeon-japanese-diamond-pearl-dawn-dash-holo-158` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $641
+- **PSA 10**: 16 sales, newest 2026-11-22 at $438
+- **PSA 9**: 13 sales, newest 2026-11-03 at $57
+- **PSA 8**: 4 sales, newest 2026-12-06 at $35
 
 ## Pokémon Japanese Diamond & Pearl Dawn Dash Phione 1st Edition Holo
 `phione-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-07 · -
