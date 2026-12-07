@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2943 cards, 44055 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2944 cards, 44305 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20763,6 +20763,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 7 sales, newest 2026-11-30 at $715
 - **BGS 8**: 1 sale, newest 2026-10-06 at $875
 - **PSA 8.5**: 2 sales, newest 2026-11-29 at $1,050
+
+## 2010 Pokémon HeartGold & SoulSilver Undaunted Umbreon #86 Holo
+`umbreon-undaunted-86-holo` · checked 2026-12-07 · -
+
+- **PSA 10**: 24 sales, newest 2026-11-29 at $66,000
+- **PSA 9**: 118 sales, newest 2026-12-03 at $5,545
+- **CGC 10**: 7 sales, newest 2026-11-22 at $4,920
+- **CGC 9.5**: 2 sales, newest 2026-10-18 at $3,960
+- **CGC 9**: 12 sales, newest 2026-11-19 at $1,450
+- **CGC 8.5**: 29 sales, newest 2026-11-13 at $1,600
+- **CGC 8**: 16 sales, newest 2026-11-18 at $660
+- **BGS 9.5**: 7 sales, newest 2026-11-19 at $5,933
+- **BGS 9**: 13 sales, newest 2026-11-19 at $2,219
+- **BGS 8.5**: 13 sales, newest 2026-11-01 at $1,320
+- **BGS 8**: 6 sales, newest 2026-10-11 at $1,394
+- **PSA 8.5**: 3 sales, newest 2026-10-13 at $4,000
 
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229
 `15th-anniversary-full-art-pikachu-bw-promo-center-229` · checked 2026-12-07 · -
