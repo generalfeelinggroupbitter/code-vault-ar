@@ -85,6 +85,12 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 15600.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-10-26",
    "g": "BGS 8.5",
    "usd": 12444.0,
@@ -103,6 +109,18 @@
    "v": "Goldin (auction)"
   },
   {
+   "d": "2026-09-04",
+   "g": "PSA 9",
+   "usd": 18600.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "PSA 9",
+   "usd": 16950.0,
+   "v": "eBay (auction)"
+  },
+  {
    "d": "2026-08-16",
    "g": "BGS 9.5",
    "usd": 32940.0,
@@ -113,10 +131,196 @@
    "g": "CGC 8",
    "usd": 1342.0,
    "v": "Goldin (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 9",
+   "usd": 6100.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 9",
+   "usd": 5555.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 9",
+   "usd": 3000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 9",
+   "usd": 3360.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 9",
+   "usd": 2999.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 9",
+   "usd": 3087.49,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2026-01-17",
+   "g": "PSA 9",
+   "usd": 2999.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-16",
+   "g": "PSA 9",
+   "usd": 3000.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-12",
+   "g": "PSA 9",
+   "usd": 2720.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-12-07",
+   "g": "PSA 9",
+   "usd": 2325.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-09-15",
+   "g": "PSA 9",
+   "usd": 2750.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-07-18",
+   "g": "PSA 9",
+   "usd": 2300.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-07-13",
+   "g": "PSA 9",
+   "usd": 1950.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-05-02",
+   "g": "PSA 9",
+   "usd": 1002.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-04-12",
+   "g": "PSA 9",
+   "usd": 1150.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-02-23",
+   "g": "PSA 9",
+   "usd": 865.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-02-13",
+   "g": "PSA 9",
+   "usd": 860.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2025-01-21",
+   "g": "PSA 9",
+   "usd": 700.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2025-01-02",
+   "g": "PSA 9",
+   "usd": 850.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-10-20",
+   "g": "PSA 9",
+   "usd": 730.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-07",
+   "g": "PSA 9",
+   "usd": 1400.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-10-04",
+   "g": "PSA 9",
+   "usd": 810.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-09-24",
+   "g": "PSA 9",
+   "usd": 998.25,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-06-16",
+   "g": "PSA 9",
+   "usd": 725.0,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-05-19",
+   "g": "PSA 9",
+   "usd": 610.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-05-18",
+   "g": "PSA 9",
+   "usd": 250.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-04-21",
+   "g": "PSA 9",
+   "usd": 710.0,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2024-03-20",
+   "g": "PSA 9",
+   "usd": 749.99,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-01-31",
+   "g": "PSA 9",
+   "usd": 609.95,
+   "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2023-12-17",
+   "g": "PSA 9",
+   "usd": 561.02,
+   "v": "eBay (auction)"
+  },
+  {
+   "d": "2023-12-12",
+   "g": "PSA 9",
+   "usd": 690.0,
+   "v": "eBay (fixed price)"
   }
  ],
  "noSales": [],
- "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card. Pop: CGC population report (Legendary Collection - English), read 4 Dec 2026. PSA and BGS counts as shown on the Alt item page, 4 Dec 2026 (grades 8 and up).",
+ "note": "Reverse holo (fireworks pattern). The regular card is a different, cheaper card. Pop: CGC population report (Legendary Collection - English), read 4 Dec 2026. PSA and BGS counts as shown on the Alt item page, 4 Dec 2026 (grades 8 and up). Full check 7 Dec 2026: PSA 9 from eBay sold 3 yr (query 'pikachu legendary collection reverse holo 86 psa 9', 34 sales). PSA 9 Aug-Nov 2026 $16,950, $18,600, $15,600 are more than 2x the $6,100 of Apr 2026 and far above earlier $250-$6,100: kept, lot pages not checked (the $250 May 2024 row is also unusual, kept). Left out: 'potential PSA 9' raw card row.",
  "sources": [
   "Fanatics",
   "Heritage",

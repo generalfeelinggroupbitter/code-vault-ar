@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 34443 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 34477 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12562,6 +12562,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `pikachu-legendary-collection-reverse-holo-86` · checked 2026-12-04 · Fanatics, Heritage, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $199,808
+- **PSA 9**: 34 sales, newest 2026-11-08 at $15,600
 - **PSA 8**: 4 sales, newest 2026-12-02 at $6,400
 - **PSA 7**: 1 sale, newest 2026-11-30 at $3,600
 - **PSA 5**: 1 sale, newest 2026-11-30 at $1,410

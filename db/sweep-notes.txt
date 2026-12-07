@@ -623,3 +623,5 @@ FULL-CHECKED rayquaza-ex-bw-promo-145-jp 2026-12-07
 FULL-CHECKED lugia-pop-series-5-holo-2 2026-12-07
 FULL-CHECKED venusaur-8-bit-holo-test-print-15 2026-12-07
 FULL-CHECKED mudkip-team-rocket-returns-gold-star-107 2026-12-07
+FULL-CHECKED pikachu-legendary-collection-reverse-holo-86 2026-12-07
+FULL CHECK shift 7 Dec ~10:13-10:45 SGT: 7 cards checked (Alt chips need real keystrokes in search box; click the card-level result at the bottom of results to get /itm/<id>/research, then click PSA chips + VIEW ALL + SHOW MORE). Next in queue: naruto-ccg-promo-pr061-gen-con-indy, then charizard-japanese-topsun-blue-back-6 ... (run dbtool unaccounted 30).
