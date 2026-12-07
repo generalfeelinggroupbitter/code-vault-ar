@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2922 cards, 36098 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2922 cards, 36392 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -960,11 +960,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-24 at $56
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Blastoise #009 Holo
-`blastoise-japanese-base-set-no-rarity-9-holo` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`blastoise-japanese-base-set-no-rarity-9-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
 
 - **PSA 10**: 1 sale, newest 2025-12-07 at $231,800
-- **PSA 9**: 1 sale, newest 2026-10-04 at $36,000
-- **PSA 8**: 4 sales, newest 2026-11-09 at $9,300
+- **PSA 9**: 5 sales, newest 2026-10-04 at $36,000
+- **PSA 8**: 51 sales, newest 2026-11-09 at $9,300
 - **PSA 7**: 2 sales, newest 2026-10-25 at $6,300
 - **PSA 6**: 5 sales, newest 2026-10-31 at $2,157
 - **PSA 5**: 4 sales, newest 2026-11-02 at $2,880
@@ -8083,11 +8083,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-30 at $36
 
 ## 2000 Pokémon Neo Genesis 1st Edition Lugia #9/111 Holo
-`lugia-neo-genesis-1st-edition-holo-9` · checked 2026-12-04 · Fanatics, Goldin
+`lugia-neo-genesis-1st-edition-holo-9` · checked 2026-12-07 · Fanatics, Goldin
 
 - **PSA 10**: 2 sales, newest 2026-04-27 at $146,400
-- **PSA 9**: 6 sales, newest 2026-11-30 at $13,800
-- **PSA 8**: 12 sales, newest 2026-11-30 at $3,480
+- **PSA 9**: 8 sales, newest 2026-11-30 at $13,800
+- **PSA 8**: 16 sales, newest 2026-11-30 at $3,480
 - **PSA 7**: 4 sales, newest 2026-11-30 at $4,026
 - **PSA 6**: 3 sales, newest 2026-06-08 at $2,928
 - **PSA 5**: 3 sales, newest 2026-01-12 at $917
@@ -8128,10 +8128,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-23 at $1,740
 
 ## 2000 Pokémon Neo Genesis 1st Edition Pichu #12/111 Holo
-`pichu-neo-genesis-1st-edition-holo-12` · checked 2026-12-04 · Fanatics, Goldin
+`pichu-neo-genesis-1st-edition-holo-12` · checked 2026-12-07 · Fanatics, Goldin
 
 - **PSA 10**: 1 sale, newest 2026-04-13 at $56,122
-- **PSA 9**: 1 sale, newest 2026-11-23 at $1,650
+- **PSA 9**: 238 sales, newest 2026-12-02 at $2,125
 - **PSA 8**: 5 sales, newest 2026-10-26 at $915
 - **PSA 7**: 2 sales, newest 2026-04-20 at $348
 - **PSA 5**: 2 sales, newest 2023-11-03 at $24
