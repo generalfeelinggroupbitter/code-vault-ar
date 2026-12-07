@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 53051 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3002 cards, 53128 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20610,6 +20610,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `froslass-legends-awakened-holo-3` · checked 2026-12-07 · -
 
 - **PSA 8**: 1 sale, newest 2026-12-03 at $78
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Mewtwo Lv.X #144 Holo
+`mewtwo-lv-x-legends-awakened-144-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 5 sales, newest 2026-10-25 at $78,000
+- **PSA 9**: 24 sales, newest 2026-12-06 at $2,880
+- **PSA 8**: 34 sales, newest 2026-11-22 at $780
+- **CGC 9**: 1 sale, newest 2026-07-04 at $949
+- **CGC 8.5**: 3 sales, newest 2026-11-24 at $700
+- **CGC 8**: 5 sales, newest 2026-11-22 at $307
+- **BGS 9**: 5 sales, newest 2026-10-29 at $1,771
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Prerelease Staff #130 Buck's Training
 `buck-s-training-legends-awakened-prerelease-staff-130` · checked 2026-12-07 · -
