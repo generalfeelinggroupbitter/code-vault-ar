@@ -5,5 +5,6 @@
  "016_market_trend_and_ten_multiplier.py": "Rule 5 changed: the flat 4x / 3x PSA 10 multiplier became the database grade-step tables (vintage, vintage grail, modern; PSA 10 from the pop tier). Owner approved in chat 7 Dec 2026 ('Yes, okay'). Replaced by 029, which keeps the rule 4 assertions.",
  "028_market_rule_weighted.py": "Thin sales (1 or 2 in 6 months) were blended with the nearby-grade estimate. Owner approved in chat 7 Dec 2026: a lone recent sale is the comp. Replaced by 032.",
  "015_market_top_only_and_newest_first.py": "Required the vendor price switch on every Market tab. Owner, chat 8 Dec 2026 00:23-00:26: remove vendor price, keep it only in Scan & Check (approved retiring). Replaced by 038.",
- "032_market_thin_sale_stands.py": "Required the vendor price switch on the display and vault Market tabs. Owner approved retiring in chat 8 Dec 2026 (vendor price only in Scan & Check). Replaced by 037."
+ "032_market_thin_sale_stands.py": "Required the vendor price switch on the display and vault Market tabs. Owner approved retiring in chat 8 Dec 2026 (vendor price only in Scan & Check). Replaced by 037.",
+ "041_did_you_know_posts.py": "Tested a newest-first list of Did you know? posts. Owner, chat 8 Dec 2026 02:12: the page shows one post (the hero's post from its headline, otherwise random) with a Surprise me button; owner approved retiring. Replaced by 042."
 }

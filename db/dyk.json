@@ -8,7 +8,7 @@
    "title": "Mew was snuck into the game at the last minute",
    "fact": "Game Freak programmer Shigeki Morimoto slipped Mew into Pokémon Red and Green right at the end of development, after the games had already been bug-tested and the team had been told to make no more changes. Freeing up debug code left about 300 bytes, just enough for one more Pokémon. It was meant as a staff secret, and it became the most famous mystery of the playground.",
    "source": "https://en.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)",
-   "photo": "mew.svg"
+   "photo": "mew-v2.svg"
   },
   {
    "id": "rhydon",
@@ -17,7 +17,7 @@
    "title": "The very first Pokémon ever designed wasn't Pikachu",
    "fact": "It was Rhydon. Lead designer Ken Sugimori has said the earliest Pokémon were planned to look like dinosaurs, and Rhydon came first, with Clefairy and Lapras among the other early designs. It's #112 in the Pokédex, but it sits at #1 in the original game's internal data, which is also why those statues in every gym are Rhydon.",
    "source": "https://www.guinnessworldrecords.com/world-records/118127-first-pokemon-character",
-   "photo": "rhydon.svg"
+   "photo": "rhydon-v2.svg"
   },
   {
    "id": "pikachu",
@@ -26,7 +26,7 @@
    "title": "Pikachu started life as a dessert",
    "fact": "Designer Atsuko Nishida's first sketch of Pikachu looked like a daifuku, a round Japanese rice-cake sweet, with ears. The cheek pouches came later, and she has said she wasn't drawing a mouse at all: the squirrel was closer to her idea. 'Pika' is the sound of a flash of light; 'chu' she picked because it sounded cute. It only became an 'electric mouse' afterwards.",
    "source": "https://www.pokemon.com/uk/pokemon-news/creator-profile-the-creators-of-pikachu",
-   "photo": "pikachu.svg"
+   "photo": "pikachu-v2.svg"
   },
   {
    "id": "clefairy",
@@ -35,7 +35,7 @@
    "title": "Clefairy was almost the face of Pokémon",
    "fact": "In the early days, Clefairy was the lead character in the first Pokémon comic and was widely expected to be the franchise's main mascot. When the anime handed Ash a Pikachu instead, the yellow mouse took off and never looked back. Clefairy still has a cult following, and early Clefairy cards are a favourite with vintage collectors.",
    "source": "https://www.denofgeek.com/games/how-pikachu-became-pokemons-mascot/",
-   "photo": "clefairy.svg"
+   "photo": "clefairy-v2.svg"
   },
   {
    "id": "lugia",
@@ -44,7 +44,7 @@
    "title": "Lugia was made for a movie, not a game",
    "fact": "Lugia first appeared in Pokémon the Movie 2000, released in Japan in July 1999, months before Gold and Silver came out. It was designed for the film's story by anime writer Takeshi Shudo, and only then joined the games, where it became the cover star of Pokémon Silver. Its film fame is a big reason Lugia cards from that era are still so hotly chased.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Lugia_Movie",
-   "photo": "lugia.svg"
+   "photo": "lugia-v2.svg"
   },
   {
    "id": "wobbuffet",
@@ -53,7 +53,7 @@
    "title": "Wobbuffet's name is a comedian's catchphrase",
    "fact": "In Japan Wobbuffet is called Sonans, from 'sō nansu', a catchphrase of the rakugo comedian Sanpei Hayashiya, which roughly means 'that's the way it is'. Even its salute-like pose nods to him. Its baby form Wynaut is called Sohnano in Japan, meaning 'Really?', so the two names answer each other.",
    "source": "https://en.wikipedia.org/wiki/Wobbuffet",
-   "photo": "wobbuffet.svg"
+   "photo": "wobbuffet-v2.svg"
   }
  ]
 }
