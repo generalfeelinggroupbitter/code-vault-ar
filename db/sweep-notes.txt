@@ -1,15 +1,20 @@
-THE ONE RULE (owner, 7 Dec 2026 14:52). There are no other rules in this file. Older notes are in db/sweep-notes-archive.txt: do NOT read or follow them.
+THE ONE RULE (owner, updated 7 Dec 2026 16:28). There are no other rules in this file. Older notes are in db/sweep-notes-archive.txt: do NOT read or follow them.
 
-ALT IS THE ONLY SOURCE YOU GO TO FIRST. Get every comp from Alt. Only if Alt has no sales for a card or a grade, go to Heritage or Goldin for that grade.
+WHAT TO COLLECT: only the LAST 12 MONTHS of completed sales (never save a sale older than 1 year from today).
+WHERE FROM:
+ 1. ALT for the LATEST 1 MONTH (last 31 days). Open the card on Alt, tap each grade chip (PSA, BGS, CGC), VIEW ALL, read down only until the sales are older than 31 days, then stop. No scrolling to the oldest sale.
+ 2. Everything between 1 month and 12 months old comes from the OTHER platforms: eBay sold (research page, last 365 days, one query per grade), Goldin, Heritage, Fanatics. Save only rows dated within the last 12 months.
+ Skip a sale already saved (same grade and price within 3 days: ingest_alt.py does this).
+Save every completed sale in the window (auction, buy now, accepted best offer), however high or low; never flag or skip one. Not sales: Pending, Unpaid, Relisted (crossed-out price).
 
 How (the owner's own method):
 1. Open https://alt.xyz/browse?query=<set + pokemon + number> in the built-in browser, wait about 14 s (if it fails, type the name into the search box). Open ANY listing of the right card (check set, number, language, edition, holo/reverse).
 2. On the card page scroll to the POP REPORT. Tabs PSA / BGS / CGC / RAW, each with a row of grade chips. Tap a grade chip: "Recent transactions" shows that grade.
-3. Tap VIEW ALL (not inside a link), then SHOW MORE until the oldest sale.
-4. Do every chip of PSA, BGS and CGC.
+3. Tap VIEW ALL (not inside a link), then SHOW MORE only until a row is older than 31 days.
+4. Do every chip of PSA, BGS and CGC (steps 2-3 above apply per chip; stop reading a chip once rows are older than 31 days).
 5. Save every completed sale (auction, buy now, accepted best offer), however high or low; never skip or flag one. Not sales: Pending, Unpaid, Relisted (crossed-out price). Tools: db/tools/alt_read.js (reader), `python3 db/tools/ingest_alt.py <card-id> "<grade>" "<line>"` (saves and sets asOf). Log each grade in db/alt-read.txt.
 6. After editing a card: `python3 db/tools/dbtool.py list`, `python3 db/tools/dbtool.py validate` (ok), commit db/index.json with it.
-7. Mark "FULL-CHECKED <id> <date>" below only when alt-read.txt has a line for every PSA, BGS and CGC chip of the card.
+7. Mark "FULL-CHECKED <id> <date>" below only when alt-read.txt has a line for every PSA, BGS and CGC chip of the card AND the 1-12 month window was read on the other platforms.
 
 OLD ORDER (replaced by db/first-sets-queue.txt, see RESTART below): from the very first sets (Base Set 1st Ed / Shadowless / Unlimited, Jungle, Fossil, Base Set 2, Team Rocket, Gym, Neo..., then the Japanese versions, then later sets), highest price first inside a set. Queue helper: `python3 db/tools/dbtool.py unaccounted 400`; re-read queue db/thin-grades.txt first.
 
