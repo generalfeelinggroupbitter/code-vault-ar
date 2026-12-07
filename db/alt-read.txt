@@ -1232,3 +1232,9 @@ zapdos-japanese-base-set-no-rarity-145-holo | BGS 8.5 | ALT-READ | 2026-12-07 (n
 zapdos-japanese-base-set-no-rarity-145-holo | CGC 9.5 | ALT-READ | 2026-12-07 (no sales in 12 months)
 zapdos-japanese-base-set-no-rarity-145-holo | CGC 9 | ALT-READ | 2026-12-07 (no sales in 12 months)
 zapdos-japanese-base-set-no-rarity-145-holo | CGC 8.5 | ALT-READ | 2026-12-07 (no sales in 12 months)
+zapdos-japanese-base-set-no-rarity-145-holo | PSA 5 | ALT-READ | 2026-12-07
+zapdos-japanese-base-set-no-rarity-145-holo | PSA 8 | ALT-READ | 2026-12-07
+zapdos-japanese-base-set-no-rarity-145-holo | PSA 9 | ALT-READ | 2026-12-07
+zapdos-japanese-base-set-no-rarity-145-holo | PSA 10 | ALT-READ | 2026-12-07 (no sales in 12 months)
+zapdos-japanese-base-set-no-rarity-145-holo | PSA 8.5 | ALT-READ | 2026-12-07 (no sales in 12 months)
+zapdos-japanese-base-set-no-rarity-145-holo | ALT-DONE | 2026-12-07 (PSA chips 5/8/8.5/9/10 only; Alt shows no PSA 2/6/7 chips)
