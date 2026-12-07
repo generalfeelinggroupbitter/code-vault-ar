@@ -29,5 +29,6 @@
  "028_market_rule_weighted.py": "dc799d76bdfe3a56872d1d0de5c79b7b5e345f1ae231529ba5952951185c3117",
  "029_grade_steps.py": "574035c9984ce74eef916e048994a683d3389ac11bdbb218ff671f4580ba54fb",
  "030_sales_source_label.py": "7e217a57d622b0f5d21e5c62eaed9284fcc7bd4121087118159fa0ae444eddf6",
- "031_market_old_sale_plus_steps.py": "cfed9d994efeeab21d10cbe5b6d6822e01dc7d68318bc14110d97ae0f00ffb5a"
+ "031_market_old_sale_plus_steps.py": "cfed9d994efeeab21d10cbe5b6d6822e01dc7d68318bc14110d97ae0f00ffb5a",
+ "032_market_thin_sale_stands.py": "108326a197bd7e95fd2f7cf54ca656ae9184eb6924bccb0d23e58be86dc456be"
 }

@@ -1,6 +1,6 @@
 /* The one market rule, shared by every page (display case, AR pointers, vault, Code Base).
    Owner's rule, 4 Dec 2026:
-   1. Market = the recency-weighted average (last 2 months x3, 2-4 months x2, older x1; thin sales are blended with the other rules) of the last 5 sales in this exact grade from the last 6 months
+   1. Market = the recency-weighted average (last 2 months x3, 2-4 months x2, older x1; a lone recent sale stands alone, never blended) of the last 5 sales in this exact grade from the last 6 months
       (fewer than 5 in those 6 months: the average of the ones there are).
    2. No sale in this grade in 6 months: use the grades around it (their own 6-month averages).
    3. Nothing nearby either: this grade's older sales, shown as an estimate.
@@ -52,9 +52,6 @@
     if (six.length) {
       const wt = (x) => { const a = (ref - time(x.d)) / DAY; return a <= 60 ? 3 : a <= 120 ? 2 : 1; };   // owner, 7 Dec 2026: the closest 2 months count most
       let v = six.reduce((t, x) => t + x.usd * wt(x), 0) / six.reduce((t, x) => t + wt(x), 0), blend = "";
-      if (six.length <= 2) {   // thin: stack in what the grades around it, or its own older sale, say
-        const rest = (d.sales || []).filter((x) => !(x && six.includes(x))), alt = of({ ...d, sales: rest }, upTo);
-        if (alt && alt.kind === "nearby" && alt.v > 0 && alt.br && (alt.br.kind === "between" || alt.br.kind === "anchored")) { const w = six.length === 1 ? 0.5 : 0.7; blend = " Only " + (six.length === 1 ? "one sale" : "two sales") + " in 6 months, so it is blended " + Math.round(w * 100) + "/" + Math.round((1 - w) * 100) + " with the estimate from " + (alt.br && alt.br.kind === "anchored" ? "its older sale and the grade next to it" : "the grades around it") + " (" + money(alt.v) + ")."; v = w * v + (1 - w) * alt.v; } }
       return pack("last5", v, six, { text: money(v), label: (d.verified ? "✓ " : "") + "Market · last " + six.length, cap: "Market",
         sub: (six.length > 1 ? money(Math.min(...six.map((x) => x.usd))) + " – " + money(Math.max(...six.map((x) => x.usd))) + " · " : "") + "newest " + nice(six[0].d),
         meta: six.length > 1 ? "last " + six.length + " sales · newest weigh most · 6 months" : "from the only sale in 6 months",
