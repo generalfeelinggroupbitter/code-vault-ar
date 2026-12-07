@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2969 cards, 47052 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2969 cards, 47561 verified sales. Updated 2026-12-07. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -648,11 +648,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-28 at $108
 
 ## 1996 Pokémon Japanese Base Set Blastoise #009 Holo
-`blastoise-japanese-base-set-9-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year), Heritage
+`blastoise-japanese-base-set-9-holo` · checked 2026-12-07 · Alt, Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 7 sales, newest 2026-11-30 at $3,840
-- **PSA 9**: 6 sales, newest 2026-11-23 at $360
-- **PSA 8**: 4 sales, newest 2026-11-16 at $228
+- **PSA 10**: 80 sales, newest 2026-12-06 at $4,911
+- **PSA 9**: 215 sales, newest 2026-12-06 at $445
+- **PSA 8**: 136 sales, newest 2026-12-06 at $204
 - **PSA 7**: 1 sale, newest 2026-11-16 at $180
 - PSA 6: *none found*
 - PSA 5: *none found*
@@ -660,10 +660,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 2 sales, newest 2026-11-13 at $99
 - **PSA 2**: 1 sale, newest 2026-11-26 at $99
 - PSA 1: *none found*
-- **CGC 10**: 5 sales, newest 2026-11-09 at $1,200
-- **CGC 9**: 1 sale, newest 2025-06-04 at $174
+- **CGC 10**: 12 sales, newest 2026-11-09 at $1,200
+- **CGC 9.5**: 8 sales, newest 2026-10-18 at $325
+- **CGC 9**: 17 sales, newest 2026-11-29 at $255
+- **CGC 8.5**: 10 sales, newest 2026-12-03 at $148
+- **CGC 8**: 11 sales, newest 2026-12-06 at $120
 - **CGC 7**: 1 sale, newest 2026-11-30 at $120
-- **BGS 8.5**: 1 sale, newest 2026-04-10 at $262
+- **BGS 9.5**: 9 sales, newest 2026-11-12 at $908
+- **BGS 9**: 17 sales, newest 2026-12-05 at $201
+- **BGS 8.5**: 14 sales, newest 2026-11-15 at $270
+- **BGS 8**: 3 sales, newest 2026-07-02 at $150
 - **Raw**: 2 sales, newest 2026-11-30 at $108
 - **CGC 2.5**: 1 sale, newest 2026-11-05 at $48
 - **CGC 5.5**: 2 sales, newest 2026-11-16 at $74
@@ -671,6 +677,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-03 at $194
 - **CGC Authentic**: 1 sale, newest 2026-11-16 at $55
 - **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $5,760
+- **PSA 8.5**: 1 sale, newest 2026-08-24 at $550
 
 ## 1996 Pokémon Japanese Base Set Chansey #113 Holo
 `chansey-japanese-base-set-113-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Heritage

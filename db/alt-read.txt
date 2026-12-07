@@ -1198,3 +1198,18 @@ charizard-japanese-base-set-6-holo | CGC 9 | ALT-READ | 2026-12-07
 charizard-japanese-base-set-6-holo | CGC 8.5 | ALT-READ | 2026-12-07
 charizard-japanese-base-set-6-holo | CGC 8 | ALT-READ | 2026-12-07
 charizard-japanese-base-set-6-holo | ALT-DONE | 2026-12-07
+blastoise-japanese-base-set-9-holo | PSA 10 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | PSA 8.5 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | PSA 8 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | BGS 10 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | BGS 9.5 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | PSA 9 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | BGS 9 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | BGS 8.5 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | BGS 8 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | CGC 10 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | CGC 9.5 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | CGC 9 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | CGC 8.5 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | CGC 8 | ALT-READ | 2026-12-07
+blastoise-japanese-base-set-9-holo | ALT-DONE | 2026-12-07
