@@ -942,3 +942,17 @@ palkia-great-encounters-burger-king-reverse-holo-26 | PSA 10 | ALT-READ | 2026-1
 palkia-great-encounters-burger-king-reverse-holo-26 | PSA 9 | ALT-READ | 2026-12-07
 palkia-great-encounters-burger-king-reverse-holo-26 | PSA 8 | ALT-READ | 2026-12-07
 palkia-great-encounters-burger-king-reverse-holo-26 | ALT-DONE | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | PSA 10 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | PSA 9 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | PSA 8.5 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | PSA 8 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | BGS 9.5 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | BGS 9 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | BGS 8.5 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | BGS 8 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | CGC 10 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | CGC 9.5 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | CGC 9 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | CGC 8.5 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | CGC 8 | ALT-READ | 2026-12-07
+garchomp-lv-x-majestic-dawn-97 | ALT-DONE | 2026-12-07
