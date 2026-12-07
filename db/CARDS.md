@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-2992 cards, 50882 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+2992 cards, 50950 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20807,10 +20807,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-12-04 at $180
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Deoxys 1st Edition Holo
-`deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-07 · -
+`deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 4 sales, newest 2026-10-10 at $1,124
-- **PSA 9**: 1 sale, newest 2026-11-29 at $122
+- **PSA 10**: 24 sales, newest 2026-11-24 at $1,550
+- **PSA 9**: 24 sales, newest 2026-11-29 at $122
+- **PSA 8**: 7 sales, newest 2026-11-08 at $86
+- **BGS 9.5**: 1 sale, newest 2026-03-19 at $223
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Luxray Holo
 `luxray-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-07 · -
@@ -24503,9 +24505,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-09 at $860
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Dialga Holo
-`dialga-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`dialga-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $1,375
+- **PSA 10**: 12 sales, newest 2026-11-18 at $1,949
+- **PSA 9**: 5 sales, newest 2026-11-09 at $100
+- **PSA 8**: 1 sale, newest 2026-09-23 at $55
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Empoleon Lv.X Holo
 `empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
