@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51550 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51581 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19883,9 +19883,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-21 at $511
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Mewtwo #181 Holo
-`mewtwo-japanese-diamond-pearl-moonlit-pursuit-holo-181` · checked 2026-12-07 · -
+`mewtwo-japanese-diamond-pearl-moonlit-pursuit-holo-181` · checked 2026-12-08 · -
 
-- **PSA 10**: 5 sales, newest 2026-11-13 at $1,463
+- **PSA 10**: 19 sales, newest 2026-11-13 at $1,463
+- **PSA 9**: 11 sales, newest 2026-12-06 at $189
+- **PSA 8**: 3 sales, newest 2026-09-29 at $149
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Porygon-Z #167 Holo
 `porygon-z-japanese-diamond-pearl-moonlit-pursuit-holo-167` · checked 2026-12-07 · -
@@ -20928,9 +20930,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-29 at $190
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Metagross #434 Holo
-`metagross-japanese-diamond-pearl-temple-of-anger-holo-434` · checked 2026-12-07 · -
+`metagross-japanese-diamond-pearl-temple-of-anger-holo-434` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $660
+- **PSA 10**: 5 sales, newest 2026-10-13 at $660
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Porygon-Z Lv.X Holo
 `porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-07 · -
