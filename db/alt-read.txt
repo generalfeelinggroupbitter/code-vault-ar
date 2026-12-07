@@ -2197,3 +2197,5 @@ arceus-lv-x-platinum-arceus-96-holo | PSA 10 (4) / 9 (13) / 8 (21) / 8.5 (0); BG
 arceus-lv-x-platinum-arceus-96-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt)
 dialga-g-lv-x-platinum-122-holo | PSA 10 (9) / 9 (19) / 8 (21) / 8.5 (0); BGS 9 (2) / 8.5 (1) / 8 (0); CGC 9.5 (4) / 9 (5) / 8.5 (10) / 8 (4) in window | ALT-READ | 2026-12-08
 dialga-g-lv-x-platinum-122-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt; no BGS 9.5 or CGC 10 chip)
+charizard-g-lv-x-platinum-supreme-victors-143-holo | PSA 10 / 9 / 8.5 / 8; BGS 9.5 / 9 / 8.5 / 8; CGC 10 / 9.5 (0) / 9 / 8.5 / 8 all read on Alt (12 months) | ALT-READ | 2026-12-08
+charizard-g-lv-x-platinum-supreme-victors-143-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt)

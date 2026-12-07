@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3001 cards, 52386 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3001 cards, 52648 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21465,19 +21465,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-06-02 at $57
 
 ## 2009 Pokémon Platinum Supreme Victors Charizard G Lv.X Holo #143
-`charizard-g-lv-x-platinum-supreme-victors-143-holo` · checked 2026-12-07 · -
+`charizard-g-lv-x-platinum-supreme-victors-143-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $49,667
-- **PSA 9**: 36 sales, newest 2026-12-06 at $1,890
-- **PSA 8**: 17 sales, newest 2026-12-05 at $800
+- **PSA 10**: 32 sales, newest 2026-12-06 at $49,667
+- **PSA 9**: 119 sales, newest 2026-12-06 at $1,890
+- **PSA 8**: 99 sales, newest 2026-12-05 at $800
 - **PSA 7**: 8 sales, newest 2026-10-26 at $1,200
 - **PSA 6**: 9 sales, newest 2026-10-26 at $525
 - **PSA 5**: 3 sales, newest 2026-10-26 at $425
 - **PSA 3**: 2 sales, newest 2026-10-11 at $300
 - **PSA 1**: 5 sales, newest 2026-11-06 at $290
-- **CGC 9**: 2 sales, newest 2026-11-20 at $1,045
-- **CGC 8.5**: 5 sales, newest 2026-11-30 at $570
-- **BGS 9**: 2 sales, newest 2026-12-06 at $1,302
+- **CGC 10**: 2 sales, newest 2026-05-15 at $4,249
+- **CGC 9**: 13 sales, newest 2026-11-20 at $1,045
+- **CGC 8.5**: 27 sales, newest 2026-11-30 at $570
+- **CGC 8**: 14 sales, newest 2026-11-04 at $850
+- **BGS 9.5**: 3 sales, newest 2026-10-04 at $10,100
+- **BGS 9**: 10 sales, newest 2026-12-06 at $1,302
+- **BGS 8.5**: 7 sales, newest 2026-10-27 at $730
+- **BGS 8**: 2 sales, newest 2026-09-24 at $801
+- **PSA 8.5**: 1 sale, newest 2026-02-26 at $362
 
 ## 2009 Pokémon Platinum Supreme Victors Garchomp C Lv.X Holo #145
 `garchomp-c-lv-x-platinum-supreme-victors-145-holo` · checked 2026-12-07 · -
