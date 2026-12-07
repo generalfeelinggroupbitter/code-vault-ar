@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3000 cards, 51647 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3000 cards, 51675 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20862,9 +20862,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-23 at $235
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck Gliscor Lv.X Holo
-`gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-07 · -
+`gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 4 sales, newest 2026-10-14 at $798
+- **PSA 10**: 24 sales, newest 2026-11-04 at $570
+- **PSA 9**: 8 sales, newest 2026-12-06 at $148
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck Heatran Holo
 `heatran-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-07 · -
