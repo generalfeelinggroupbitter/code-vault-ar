@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54375 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54427 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20733,9 +20733,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2025-12-18 at $208
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Porygon-Z #6 Holo
-`porygon-z-great-encounters-holo-6` · checked 2026-12-07 · -
+`porygon-z-great-encounters-holo-6` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-26 at $1,550
+- **PSA 10**: 20 sales, newest 2026-12-06 at $1,680
+- **PSA 9**: 19 sales, newest 2026-11-15 at $325
+- **PSA 8**: 6 sales, newest 2026-10-31 at $140
+- **CGC 10**: 4 sales, newest 2026-07-17 at $150
+- **CGC 9**: 2 sales, newest 2026-11-22 at $41
+- **CGC 8.5**: 1 sale, newest 2026-06-07 at $29
+- **CGC 8**: 1 sale, newest 2026-12-04 at $43
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Slowking #28 Reverse Holo
 `slowking-great-encounters-reverse-holo-28` · checked 2026-12-07 · -
