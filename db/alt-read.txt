@@ -3217,3 +3217,9 @@ rhydon-japanese-jungle-112 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the
 weepinbell-japanese-jungle-70 | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 39 from Alt; pop 30 grades
 lickitung-japanese-jungle-108 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 43 from Alt; pop 27 grades
 eevee-japanese-jungle-133 | ONEREAD-DONE | 2026-12-08 | replaced 25 sales of the last 12 months with 111 from Alt; pop 36 grades
+persian-japanese-jungle-53 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 35 from Alt; pop 31 grades
+victreebel-japanese-jungle-71-holo | ONEREAD-DONE | 2026-12-08 | replaced 29 sales of the last 12 months with 167 from Alt; pop 41 grades
+cubone-japanese-jungle-104 | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 100 from Alt; pop 36 grades
+poke-ball-japanese-jungle | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+butterfree-japanese-jungle-12 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+marowak-japanese-jungle-105 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
