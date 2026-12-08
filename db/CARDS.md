@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57791 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 57932 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1505,18 +1505,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-10 at $170
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Jynx #124
-`jynx-japanese-base-set-no-rarity-124` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`jynx-japanese-base-set-no-rarity-124` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/48ca1716-904e-43f7-9ecb-0a71282dcb70/external
 
-- **PSA 10**: 4 sales, newest 2026-08-29 at $4,500
-- **PSA 9**: 7 sales, newest 2026-09-29 at $1,000
-- **PSA 8**: 7 sales, newest 2026-07-11 at $315
-- **PSA 7**: 2 sales, newest 2026-06-28 at $73
-- **PSA 6**: 1 sale, newest 2026-09-26 at $153
-- **PSA 5**: 2 sales, newest 2026-10-05 at $62
-- **PSA 4**: 1 sale, newest 2026-09-26 at $90
-- **CGC 8.5**: 2 sales, newest 2026-10-14 at $350
-- **CGC 8**: 1 sale, newest 2026-11-04 at $320
-- **CGC 6**: 2 sales, newest 2026-11-08 at $97
+- **PSA 10**: 40 sales, newest 2026-11-29 at $1,200
+- **PSA 9**: 49 sales, newest 2026-12-06 at $99
+- **PSA 8**: 22 sales, newest 2026-11-22 at $24
+- **PSA 7**: 5 sales, newest 2026-12-01 at $49
+- **PSA 6**: 3 sales, newest 2026-09-21 at $60
+- **PSA 5**: 2 sales, newest 2026-02-15 at $12
+- **PSA 4**: 4 sales, newest 2026-11-14 at $32
+- **PSA 1**: 2 sales, newest 2026-07-15 at $150
+- **CGC 10**: 7 sales, newest 2026-08-23 at $123
+- **CGC 9**: 6 sales, newest 2026-10-04 at $36
+- **CGC 8.5**: 12 sales, newest 2026-11-29 at $19
+- **CGC 8**: 4 sales, newest 2026-11-11 at $14
+- **CGC 7**: 4 sales, newest 2026-11-29 at $14
+- **BGS 9**: 1 sale, newest 2026-11-01 at $93
+- **CGC 3.5**: 1 sale, newest 2026-10-22 at $11
+- **CGC 5**: 1 sale, newest 2026-08-23 at $12
+- **CGC 6**: 1 sale, newest 2026-05-28 at $9
+- **CGC 7.5**: 2 sales, newest 2026-11-11 at $10
+- **CGC Authentic**: 3 sales, newest 2026-07-26 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $1,500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Kadabra #064
 `kadabra-japanese-base-set-no-rarity-64` · checked 2026-12-03 · Fanatics Collect, Alt
