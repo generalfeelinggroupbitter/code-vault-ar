@@ -2604,3 +2604,14 @@ arbok-great-encounters-reverse-holo-33 | CGC 9 | ALT-READ | 2026-12-08
 arbok-great-encounters-reverse-holo-33 | CGC 8.5 | ALT-READ | 2026-12-08
 arbok-great-encounters-reverse-holo-33 | CGC 8 | ALT-READ | 2026-12-08
 arbok-great-encounters-reverse-holo-33 | ALT-DONE | 2026-12-08 (all PSA and CGC chips on the Alt listing read; no BGS chips; Relisted rows excluded)
+slowking-great-encounters-reverse-holo-28 | PSA 10 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | PSA 9 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | PSA 8 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | BGS 9 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | CGC Pristine 10 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | CGC 10 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | CGC 9.5 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | CGC 9 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | CGC 8.5 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | CGC 8 | ALT-READ | 2026-12-08
+slowking-great-encounters-reverse-holo-28 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read; Relisted/Unpaid rows excluded)
