@@ -3142,3 +3142,5 @@ hitmonchan-base-set-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-08 | replaced 59
 poliwrath-base-set-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-08 | replaced 38 sales of the last 12 months with 163 from Alt; pop 40 grades
 blastoise-disco-holo-test-print-2 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 11 from Alt; pop 12 grades
 venusaur-disco-holo-test-print-15 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 6 from Alt; pop 8 grades
+raichu-base-set-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-08 | replaced 84 sales of the last 12 months with 161 from Alt; pop 26 grades
+blastoise-disco-holo-test-print-2 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 11 from Alt; pop 12 grades
