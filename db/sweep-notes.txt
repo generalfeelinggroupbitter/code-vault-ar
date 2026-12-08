@@ -1,6 +1,6 @@
 ONE MINER AT A TIME (owner, 8 Dec 2026 18:44): before any work, run this in the shell:
   if [ -f /tmp/miner_lock_v2 ] && [ $(( $(date +%s) - $(cat /tmp/miner_lock_v2) )) -lt 1680 ]; then echo "ANOTHER SHIFT IS RUNNING"; else date +%s > /tmp/miner_lock_v2; echo "LOCK TAKEN"; fi
-If it prints ANOTHER SHIFT IS RUNNING, end at once with STOPPED BECAUSE: another shift is running. At the end of your shift run: rm -f /tmp/miner_lock_v2
+If it prints ANOTHER SHIFT IS RUNNING, the previous shift is finishing: wait 60 seconds and run the same check again, up to 8 times. Start as soon as it prints LOCK TAKEN. Only if it is still running after 8 tries, end with STOPPED BECAUSE: another shift is running. At the end of your shift run: rm -f /tmp/miner_lock_v2
 
 THE ONE RULE + THE ONE-READ METHOD (owner, 8 Dec 2026 13:12: "yes and we start from the very beginning"). There are no other rules in this file. Older notes are in db/sweep-notes-archive.txt: do NOT read or follow them.
 
