@@ -3009,3 +3009,4 @@ RESTART MARKER 2026-12-08 13:20 SGT: ONE-READ method, start from the very beginn
 charizard-japanese-base-set-no-rarity-6-holo | ONEREAD-DONE | 2026-12-08 | replaced 494 sales of the last 12 months with 108 from Alt
 mewtwo-japanese-base-set-no-rarity-150-holo | ONEREAD-DONE | 2026-12-08 | replaced 47 sales of the last 12 months with 67 from Alt
 blastoise-japanese-base-set-no-rarity-9-holo | ONEREAD-DONE | 2026-12-08 | replaced 55 sales of the last 12 months with 105 from Alt
+pikachu-japanese-base-set-no-rarity-25 | ONEREAD-DONE | 2026-12-08 | replaced 141 sales of the last 12 months with 160 from Alt
