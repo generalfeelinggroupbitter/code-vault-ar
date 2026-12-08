@@ -1,3 +1,9 @@
+SAVE MEMORY (owner, 8 Dec 2026 19:40: shifts were ending after ~8 cards because memory filled up). Every card must cost as little as possible:
+  - Load the reader with the one line in step 2, never paste the file.
+  - Never take screenshots and never use get_page_text / read_page on Alt pages, unless the reader itself fails on that card.
+  - To find a card on Alt's search page, use the find tool for the exact card (e.g. "1st Edition Machamp #8 result link"), not the whole page text.
+  - Never print a card file, git diff or long command output; add "| tail -2" to long commands.
+
 SHIFT LOG (owner, 8 Dec 2026 19:35): as the LAST thing before you end (also when you end early), append one line to db/shift-log.txt and push it:
   <start HH:MM> | <end HH:MM> | <minutes> | <cards done> | STOPPED BECAUSE: <reason, in plain words, e.g. "my context is nearly full", "25 minutes up", "Alt blocked">
 If you feel your context getting full, write the log line FIRST, then end.
@@ -16,7 +22,9 @@ ORDER OF WORK: START FROM THE VERY BEGINNING. Work db/first-sets-queue.txt from 
 
 HOW, PER CARD (one tab, one card at a time):
  1. Find the card's OWN sales-history page on Alt: https://alt.xyz/itm/<id>/external . If the card file's "sources" already has one, use it. Otherwise search https://alt.xyz/browse?query=<year set pokemon number> (wait ~6 s) and open a result for the exact card; if its page has no POP REPORT / RECENT TRANSACTIONS (a shop listing), try another result or add /external. Shop listing pages have no sales: never read those.
- 2. Wait ~5 s, then paste the whole of db/tools/alt_oneread.js into javascript_tool.
+ 2. Wait ~5 s, then run THIS ONE LINE in javascript_tool (it loads the reader from GitHub, so you never paste the long file; saves memory, owner 8 Dec 19:40):
+    await new Promise(r=>setTimeout(r,3000)); (0,eval)(await (await fetch("https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/main/db/tools/alt_oneread.js",{cache:"no-store"})).text())
+    (Only if that fails, paste db/tools/alt_oneread.js as before.)
  3. CHECK "title" is EXACTLY your card: set, number, No Rarity vs rarity symbol, 1st Edition vs Unlimited vs Shadowless, holo vs reverse, language. If not, go back to step 1. Never save another card's sales.
  4. CAP (owner, 8 Dec 2026 18:33): the 16 newest sales PER GRADE, which is what Alt shows on the page without clicking. Do NOT open chips, VIEW ALL or SHOW MORE any more; "busy" is always empty. The reader and the save step trim to 16 per grade for you.
  4b. POPULATION (owner, 8 Dec 14:12): the reader also returns Alt's PSA/BGS/CGC pop as POP entries inside "rows". Pass "rows" UNCHANGED to the save step: it stores the pop for you (this is the one exception to "never touch pop"; PopPop is switched off (owner, 8 Dec 14:12): this is now the only way pop gets saved).
