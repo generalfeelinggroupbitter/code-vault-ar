@@ -1,7 +1,8 @@
 ================ THE MACHINE: THIS IS NOW THE METHOD (owner, 8 Dec 2026 20:10) ================
 The machine reads the cards from Alt by itself inside ONE browser tab; you only start it, collect small packed batches and save them.
 Tested 8 Dec: 8 Jungle cards in about 4 minutes, all saved with sales and population. Use this instead of steps 1-5 below.
- M1. Take the lock (ONE MINER AT A TIME below), git pull --rebase.
+ M1. Take the lock (ONE MINER AT A TIME below), git pull --rebase, then: python3 db/tools/stop_check.py
+     STOP SWITCH (owner, 8 Dec 21:55): if stop_check.py or apply_batch.py ever prints STOP SWITCH IS ON, do exactly what it says and end the shift.
  M2. In the shell: python3 db/tools/machine_queue.py 60   -> one line of JSON (the next 60 cards).
  M3. preview_start https://alt.xyz/browse , wait 5 s, then in javascript_tool run this ONE line:
        first get the exact version in the shell:  git rev-parse HEAD   (GitHub serves "main" from a cache that can be minutes old;

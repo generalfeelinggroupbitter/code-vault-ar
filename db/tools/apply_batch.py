@@ -22,3 +22,5 @@ for c in cards:
 subprocess.run([sys.executable, "db/tools/dbtool.py", "list"], capture_output=True)
 v = subprocess.run([sys.executable, "db/tools/dbtool.py", "validate"], capture_output=True, text=True)
 print(f"saved {ok} of {len(cards)} | validate: {(v.stdout or v.stderr).strip().splitlines()[-1] if (v.stdout or v.stderr).strip() else '?'}")
+# THE STOP SWITCH (owner, 8 Dec 2026 21:55): checked after every batch
+sys.exit(subprocess.run([sys.executable, "db/tools/stop_check.py"]).returncode)
