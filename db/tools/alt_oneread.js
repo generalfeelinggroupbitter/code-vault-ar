@@ -24,11 +24,14 @@
   const T = { AUCTION: "a", BEST_OFFER: "b", BUY_NOW: "n", FIXED_PRICE: "f" };
   const all = [...out.values()], by = {};
   all.forEach((t) => (by[g(t)] = by[g(t)] || []).push(t));
-  const busy = Object.entries(by).filter(([k, v]) => v.length >= 16 && v.length < 50 && v.map((t) => t.date).sort()[0] >= cut && !/^Raw/.test(k)).map(([k]) => k);   // cap: 50 newest sales per grade (owner, 8 Dec 13:53)
-  const per = {};   // at most the 50 newest per grade, here too, so a busy card's output stays short (a full shift's context)
+  // CAP (owner, 8 Dec 2026 18:25): the 50 newest sales PER GRADING COMPANY (PSA, BGS, CGC), across all its grades
+  const co = (k) => k.split(" ")[0], inWin = {}; all.forEach((t) => { const k = g(t); if (t.date >= cut && !/^Raw/.test(k)) inWin[co(k)] = (inWin[co(k)] || 0) + 1; });
+  const busy = Object.entries(by).filter(([k, v]) => v.length >= 16 && (inWin[co(k)] || 0) < 50 && v.map((t) => t.date).sort()[0] >= cut && !/^Raw/.test(k)).map(([k]) => k);   // only open more rows while that company is still under 50
+  const per = {};
   const rows = all.filter((t) => t.date >= cut && !t.consolidatedSkippedReason && !t.subjectToChange && !/^Raw/.test(g(t)) && +t.price > 0)
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0))
+    .filter((t) => (per[co(g(t))] = (per[co(g(t))] || 0) + 1) <= 50)
     .sort((a, b) => (g(a) < g(b) ? -1 : g(a) > g(b) ? 1 : a.date < b.date ? 1 : -1))
-    .filter((t) => (per[g(t)] = (per[g(t)] || 0) + 1) <= 50)
     .map((t) => g(t) + "|" + t.date.slice(2).replace(/-/g, "") + "|" + Math.round(+t.price) + "|" + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a"));
   // population (owner, 8 Dec 2026 14:12): Alt's pop report is on the same page; it rides along in "rows" as POP entries, so the save step stores it too
   const pop = [...(window.__cvPop || new Map())].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return "POP|" + name(co, parseFloat(gn)) + "|" + n; });
