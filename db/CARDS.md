@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54744 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54862 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19038,9 +19038,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-17 at $1,000
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #DP16 Pikachu Holo
-`pikachu-diamond-pearl-black-star-promo-dp16` · checked 2026-12-07 · -
+`pikachu-diamond-pearl-black-star-promo-dp16` · checked 2026-12-08 · -
 
+- **PSA 8**: 4 sales, newest 2026-10-03 at $4,939
 - **PSA 7**: 1 sale, newest 2026-12-04 at $1,200
+- **PSA 2**: 1 sale, newest 2026-11-15 at $48
+- **CGC 8.5**: 2 sales, newest 2026-10-24 at $2,025
+- **CGC 8**: 1 sale, newest 2026-10-31 at $1,700
+- **BGS 8.5**: 1 sale, newest 2026-03-10 at $750
 
 ## 2007 Pokémon Diamond & Pearl Buizel #72 Reverse Holo
 `buizel-diamond-pearl-reverse-holo-72` · checked 2026-12-07 · -
@@ -20784,9 +20789,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-09-30 at $9,336
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Swampert #9 Holo
-`swampert-great-encounters-holo-9` · checked 2026-12-07 · -
+`swampert-great-encounters-holo-9` · checked 2026-12-08 · -
 
-- **PSA 8**: 1 sale, newest 2026-11-29 at $158
+- **PSA 10**: 17 sales, newest 2026-11-22 at $3,840
+- **PSA 9**: 22 sales, newest 2026-10-25 at $252
+- **PSA 8**: 10 sales, newest 2026-11-29 at $158
+- **CGC 10**: 7 sales, newest 2026-10-25 at $360
+- **CGC 9**: 6 sales, newest 2026-10-06 at $100
+- **CGC 8**: 1 sale, newest 2026-08-16 at $38
+- **CGC Pristine 10**: 3 sales, newest 2026-09-04 at $1,290
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Tangela #87 Reverse Holo
 `tangela-great-encounters-reverse-holo-87` · checked 2026-12-07 · -
@@ -20794,10 +20805,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-03 at $170
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Tangrowth #10 Holo
-`tangrowth-great-encounters-holo-10` · checked 2026-12-07 · -
+`tangrowth-great-encounters-holo-10` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $3,000
-- **PSA 9**: 1 sale, newest 2026-11-12 at $106
+- **PSA 10**: 15 sales, newest 2026-11-22 at $1,080
+- **PSA 9**: 10 sales, newest 2026-11-12 at $106
+- **PSA 8**: 2 sales, newest 2026-05-12 at $20
+- **CGC 10**: 10 sales, newest 2026-10-03 at $78
+- **CGC 9**: 2 sales, newest 2026-10-06 at $40
+- **CGC 8**: 3 sales, newest 2026-09-14 at $19
+- **CGC Pristine 10**: 5 sales, newest 2026-11-07 at $720
 
 ## 2008 Pokémon Diamond & Pearl Japanese Moonlit Pursuit Dawn Dash Special Pack #105DPP Palkia Lv.X Holo
 `palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo` · checked 2026-12-07 · -
