@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3038 cards, 55838 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3039 cards, 55881 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21403,10 +21403,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-11-27 at $650
 
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Magnezone Lv.X 1st Edition Holo
+`magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 11 sales, newest 2026-10-15 at $1,125
+- **PSA 9**: 9 sales, newest 2026-12-06 at $203
+- **PSA 8**: 1 sale, newest 2026-07-05 at $57
+- **CGC 10**: 1 sale, newest 2026-10-04 at $150
+- **CGC 9.5**: 1 sale, newest 2026-10-07 at $179
+- **CGC 9**: 3 sales, newest 2026-11-29 at $46
+- **CGC 8**: 1 sale, newest 2026-11-25 at $70
+- **BGS 8.5**: 1 sale, newest 2026-01-09 at $58
+
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Magnezone Lv.X Holo
-`magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-07 · -
+`magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 4 sales, newest 2026-10-15 at $1,125
+- **CGC 9**: 1 sale, newest 2026-12-06 at $38
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Mamoswine #278 1st Edition Holo
 `mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278` · checked 2026-12-08 · -
@@ -25197,9 +25210,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-14 at $1,100
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Uxie Lv.X Holo
-`uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -
+`uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 2 sales, newest 2026-10-03 at $165
+- **PSA 10**: 9 sales, newest 2026-11-19 at $900
+- **PSA 9**: 5 sales, newest 2026-10-09 at $194
+- **PSA 8**: 2 sales, newest 2026-10-08 at $166
 
 ## Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon Holo #158
 `leafeon-japanese-diamond-pearl-dawn-dash-holo-158` · checked 2026-12-08 · -

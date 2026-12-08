@@ -2786,3 +2786,27 @@ porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | BGS 9 |
 porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | BGS 8.5 | ALT-READ | 2026-12-08
 porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-08
 porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ALT-DONE | 2026-12-08 (new card; all PSA, BGS and CGC chips read)
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | PSA 10 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | PSA 9 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | PSA 8 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | BGS 8.5 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 10 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 9.5 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 9 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 8 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | BGS 9 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | BGS 8 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | CGC 8.5 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ALT-DONE | 2026-12-08 (new card; all PSA, BGS and CGC chips read)
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo | CGC 10 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo | CGC 9.5 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo | CGC 9 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo | CGC 8.5 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo | CGC 8 | ALT-READ | 2026-12-08
+magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo | ALT-DONE | 2026-12-08 (Alt listing has only CGC chips; all read)
+uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | PSA 10 | ALT-READ | 2026-12-08
+uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | PSA 9 | ALT-READ | 2026-12-08
+uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | PSA 8 | ALT-READ | 2026-12-08
+uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | PSA 7 | ALT-READ | 2026-12-08
+uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | BGS 9.5 | ALT-READ | 2026-12-08
+uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | ALT-DONE | 2026-12-08 (all PSA and BGS chips read; no CGC)
