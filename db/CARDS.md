@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56930 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56954 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1402,23 +1402,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-14 at $500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Hitmonchan #107 Holo
-`hitmonchan-japanese-base-set-no-rarity-107-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`hitmonchan-japanese-base-set-no-rarity-107-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/da79705e-49ae-49d6-8206-4df97987780b/external
 
 - PSA 10: *none found*
-- **PSA 9**: 11 sales, newest 2026-11-05 at $8,400
-- **PSA 8**: 16 sales, newest 2026-11-02 at $4,200
-- **PSA 7**: 1 sale, newest 2026-10-24 at $1,605
-- **PSA 6**: 4 sales, newest 2026-10-10 at $800
-- **PSA 5**: 1 sale, newest 2026-10-07 at $604
-- **PSA 4**: 5 sales, newest 2026-11-01 at $725
-- **PSA 3**: 1 sale, newest 2026-09-14 at $398
-- **PSA 2**: 1 sale, newest 2026-10-28 at $500
-- **PSA 1**: 1 sale, newest 2026-09-14 at $300
-- **CGC 9**: 1 sale, newest 2025-12-07 at $810
+- **PSA 9**: 10 sales, newest 2026-11-05 at $8,400
+- **PSA 8**: 15 sales, newest 2026-11-01 at $4,200
+- **PSA 7**: 4 sales, newest 2026-10-24 at $1,605
+- **PSA 6**: 5 sales, newest 2026-10-10 at $800
+- **PSA 5**: 8 sales, newest 2026-10-07 at $604
+- **PSA 4**: 6 sales, newest 2026-11-01 at $725
+- **PSA 3**: 5 sales, newest 2026-09-14 at $398
+- **PSA 2**: 3 sales, newest 2026-12-07 at $204
+- **PSA 1**: 7 sales, newest 2026-09-14 at $300
+- **CGC 9**: 2 sales, newest 2026-01-09 at $988
 - **BGS 8**: 1 sale, newest 2026-10-08 at $990
 - Raw: *none found*
-- **CGC 3.5**: 2 sales, newest 2026-11-09 at $480
+- **CGC 3.5**: 1 sale, newest 2026-11-08 at $480
 - **CGC 4**: 1 sale, newest 2026-09-19 at $281
+- **CGC 5**: 1 sale, newest 2026-01-18 at $143
+- **PSA 1.5**: 1 sale, newest 2026-01-18 at $56
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Impostor Professor Oak
 `impostorprofessoroak-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin

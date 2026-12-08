@@ -3019,3 +3019,4 @@ ninetales-japanese-base-set-no-rarity-38-holo | ONEREAD-DONE | 2026-12-08 | repl
 gyarados-japanese-base-set-no-rarity-130-holo | ONEREAD-DONE | 2026-12-08 | replaced 34 sales of the last 12 months with 57 from Alt
 machamp-japanese-base-set-no-rarity-68-holo | ONEREAD-DONE | 2026-12-08 | replaced 50 sales of the last 12 months with 82 from Alt
 poliwrath-japanese-base-set-no-rarity-62-holo | ONEREAD-DONE | 2026-12-08 | replaced 40 sales of the last 12 months with 52 from Alt
+hitmonchan-japanese-base-set-no-rarity-107-holo | ONEREAD-DONE | 2026-12-08 | replaced 45 sales of the last 12 months with 69 from Alt
