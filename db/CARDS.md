@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56953 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56981 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1031,20 +1031,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Chansey #113 Holo
-`chansey-japanese-base-set-no-rarity-113-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`chansey-japanese-base-set-no-rarity-113-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/7bf012d3-0d11-49c7-b022-8f25c5352b9e/external
 
 - PSA 10: *none found*
 - **PSA 9**: 8 sales, newest 2026-09-12 at $20,655
 - **PSA 8**: 13 sales, newest 2026-11-03 at $4,600
-- **PSA 7**: 3 sales, newest 2026-10-25 at $4,440
-- **PSA 6**: 2 sales, newest 2026-11-11 at $1,700
-- **PSA 5**: 2 sales, newest 2026-03-22 at $425
-- **PSA 4**: 8 sales, newest 2026-11-23 at $600
-- **PSA 3**: 1 sale, newest 2026-11-01 at $600
+- **PSA 7**: 5 sales, newest 2026-10-25 at $4,440
+- **PSA 6**: 5 sales, newest 2026-11-11 at $1,700
+- **PSA 5**: 14 sales, newest 2026-11-11 at $700
+- **PSA 4**: 10 sales, newest 2026-11-22 at $600
+- **PSA 3**: 9 sales, newest 2026-11-01 at $600
 - **PSA 2**: 1 sale, newest 2026-11-04 at $405
-- PSA 1: *none found*
+- **PSA 1**: 2 sales, newest 2026-08-30 at $360
 - Raw: *none found*
-- **CGC 5**: 1 sale, newest 2026-09-06 at $233
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charizard #006 Holo
 `charizard-japanese-base-set-no-rarity-6-holo` · checked 2026-12-08 · Alt, Fanatics Collect, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/4350a6bf-5817-4f42-814b-8778c5f726b3/external

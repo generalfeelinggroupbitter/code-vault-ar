@@ -3021,3 +3021,4 @@ machamp-japanese-base-set-no-rarity-68-holo | ONEREAD-DONE | 2026-12-08 | replac
 poliwrath-japanese-base-set-no-rarity-62-holo | ONEREAD-DONE | 2026-12-08 | replaced 40 sales of the last 12 months with 52 from Alt
 hitmonchan-japanese-base-set-no-rarity-107-holo | ONEREAD-DONE | 2026-12-08 | replaced 45 sales of the last 12 months with 69 from Alt
 growlithe-japanese-base-set-no-rarity-58 | ONEREAD-DONE | 2026-12-08 | replaced 17 sales of the last 12 months with 16 from Alt
+chansey-japanese-base-set-no-rarity-113-holo | ONEREAD-DONE | 2026-12-08 | replaced 37 sales of the last 12 months with 65 from Alt
