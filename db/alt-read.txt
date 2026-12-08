@@ -3451,3 +3451,11 @@ typhlosion-neo-genesis-1st-edition-holo-18 | MACHINE-FAIL | 2026-12-09 | no exac
 kingdra-neo-genesis-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 skarmory-neo-genesis-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 togetic-neo-genesis-1st-edition-holo-16 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+steelix-neo-genesis-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 153 from Alt; pop 39 grades
+meganium-neo-genesis-unlimited-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 143 from Alt; pop 43 grades
+bellossom-neo-genesis-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 157 from Alt; pop 41 grades
+metal-energy-neo-genesis-1st-edition-holo-19 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 105 from Alt; pop 37 grades
+azumarill-neo-genesis-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 166 from Alt; pop 43 grades
+meganium-neo-genesis-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 166 from Alt; pop 42 grades
+pichu-neo-genesis-unlimited-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 196 from Alt; pop 46 grades
+feraligatr-neo-genesis-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 139 from Alt; pop 45 grades
