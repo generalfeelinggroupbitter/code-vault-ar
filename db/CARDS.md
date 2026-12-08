@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3021 cards, 53995 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3022 cards, 54012 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18699,6 +18699,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `lucario-lv-x-japanese-black-star-promo-4` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-07-31 at $300
+
+## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation 1st Edition Lucario #506 Holo
+`lucario-japanese-diamond-pearl-space-time-creation-1st-edition-holo-506` · checked 2026-12-08 · -
+
+- **PSA 10**: 4 sales, newest 2026-05-06 at $740
+- **PSA 9**: 8 sales, newest 2026-10-12 at $250
+- **PSA 8**: 5 sales, newest 2026-11-04 at $185
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Electivire Holo
 `electivire-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
