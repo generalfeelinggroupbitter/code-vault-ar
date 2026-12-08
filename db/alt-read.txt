@@ -3513,3 +3513,11 @@ celebi-neo-revelation-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact 
 shining-gyarados-neo-revelation-1st-edition-holo-65 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
 entei-neo-revelation-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
 shining-magikarp-neo-revelation-1st-edition-holo-66 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+houndoom-neo-revelation-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 161 from Alt; pop 38 grades
+misdreavus-neo-revelation-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 112 from Alt; pop 30 grades
+blissey-neo-revelation-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 117 from Alt; pop 39 grades
+crobat-neo-revelation-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 92 from Alt; pop 32 grades
+shining-magikarp-neo-revelation-unlimited-holo-66 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 287 from Alt; pop 56 grades
+ho-oh-neo-revelation-unlimited-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 29 from Alt; pop 17 grades
+suicune-neo-revelation-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 195 from Alt; pop 48 grades
+celebi-neo-revelation-unlimited-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 159 from Alt; pop 46 grades
