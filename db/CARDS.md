@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 61321 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 61334 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2111,13 +2111,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $84
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwhirl #061
-`poliwhirl-japanese-base-set-no-rarity-61` · checked 2026-12-03 · Heritage, Alt
+`poliwhirl-japanese-base-set-no-rarity-61` · checked 2026-12-08 · Heritage, Alt, https://alt.xyz/itm/595736b3-8410-4035-bbc1-a3628b8d4b2f/external
 
-- **PSA 10**: 1 sale, newest 2026-03-28 at $1,375
-- **PSA 9**: 1 sale, newest 2026-09-26 at $445
-- **PSA 8**: 5 sales, newest 2026-10-20 at $275
-- **CGC 5**: 1 sale, newest 2026-10-09 at $69
-- **CGC 5.5**: 1 sale, newest 2026-10-25 at $32
+- **PSA 10**: 3 sales, newest 2026-07-28 at $2,800
+- **PSA 9**: 7 sales, newest 2026-09-26 at $445
+- **PSA 8**: 11 sales, newest 2026-10-20 at $275
+- **PSA 6**: 1 sale, newest 2025-12-28 at $30
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwrath #062 Holo
 `poliwrath-japanese-base-set-no-rarity-62-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/06765738-98dd-406d-8d0e-9d940a7c3d5f/external
