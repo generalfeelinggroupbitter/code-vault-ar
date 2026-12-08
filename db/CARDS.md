@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3037 cards, 55767 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3038 cards, 55838 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21421,6 +21421,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 5 sales, newest 2026-10-13 at $660
 
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Porygon-Z Lv.X 1st Edition Holo
+`porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 21 sales, newest 2026-11-19 at $652
+- **PSA 9**: 13 sales, newest 2026-11-11 at $332
+- **PSA 8**: 4 sales, newest 2026-10-10 at $150
+- **CGC 10**: 6 sales, newest 2026-11-16 at $178
+- **CGC 9**: 2 sales, newest 2026-09-28 at $69
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $55
+- **CGC 8**: 1 sale, newest 2026-08-30 at $37
+
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Porygon-Z Lv.X Holo
 `porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-07 · -
 
@@ -21715,9 +21726,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-10-11 at $662
 
 ## 2009 Pokémon Japanese Arceus Lv.X Lightning & Psychic Deck 1st Edition Gengar #6 Holo
-`gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6` · checked 2026-12-05 · -
+`gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $2,370
+- **PSA 10**: 12 sales, newest 2026-11-30 at $2,370
+- **PSA 9**: 8 sales, newest 2026-11-22 at $253
+- **PSA 8**: 4 sales, newest 2026-10-08 at $248
 
 ## 2009 Pokémon Japanese Collection Pack Leafeon Lv.X #2 Holo
 `leafeon-lv-x-japanese-collection-pack-holo-2` · checked 2026-12-05 · -
