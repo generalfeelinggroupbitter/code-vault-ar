@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57643 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 57745 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1382,16 +1382,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-10-03 at $325
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Gastly #092
-`gastly-japanese-base-set-no-rarity-92` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`gastly-japanese-base-set-no-rarity-92` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/2232e205-d06a-4ae0-aeed-828411b2c27a/external
 
-- **PSA 10**: 7 sales, newest 2026-08-31 at $4,999
-- **PSA 9**: 7 sales, newest 2026-10-14 at $500
-- **PSA 8**: 5 sales, newest 2026-03-24 at $180
-- **PSA 7**: 3 sales, newest 2026-09-05 at $89
-- **PSA 6**: 2 sales, newest 2026-10-09 at $100
+- **PSA 10**: 40 sales, newest 2026-12-07 at $257
+- **PSA 9**: 52 sales, newest 2026-11-27 at $40
+- **PSA 8**: 27 sales, newest 2026-12-02 at $60
+- **PSA 7**: 4 sales, newest 2026-06-06 at $35
+- **PSA 6**: 2 sales, newest 2026-07-29 at $22
+- **PSA 2**: 1 sale, newest 2026-07-15 at $16
 - **CGC 8.5**: 1 sale, newest 2024-02-05 at $29
-- **Raw**: 1 sale, newest 2026-10-26 at $90
-- **CGC 6**: 1 sale, newest 2026-08-24 at $54
+- **BGS 9**: 2 sales, newest 2026-11-14 at $64
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Growlithe #058
 `growlithe-japanese-base-set-no-rarity-58` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/d59d8a92-b174-451e-ba86-d8425e923f66/external
