@@ -2984,3 +2984,16 @@ phanpy-japanese-hgss-campaign-promo-holo-9 | PSA 9 | ALT-READ | 2026-12-08
 phanpy-japanese-hgss-campaign-promo-holo-9 | PSA 8 | ALT-READ | 2026-12-08
 phanpy-japanese-hgss-campaign-promo-holo-9 | BGS 9.5 | ALT-READ | 2026-12-08
 phanpy-japanese-hgss-campaign-promo-holo-9 | ALT-DONE | 2026-12-08 (new card; all chips on Alt listing read)
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | PSA 10 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | PSA 9 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | PSA 8 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | BGS 9.5 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | BGS 9 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | BGS 8.5 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | BGS 8 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | CGC 10 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | CGC 9.5 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | CGC 9 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | CGC 8.5 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | CGC 8 | ALT-READ | 2026-12-08
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | ALT-DONE | 2026-12-08 (new card; all PSA, BGS, CGC chips read)

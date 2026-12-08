@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3051 cards, 56845 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3052 cards, 56935 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21816,6 +21816,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-10-19 at $725
 - **PSA 9**: 1 sale, newest 2026-08-27 at $300
+
+## 2009 Pokémon Japanese HeartGold Collection 1st Edition Blissey #54 Holo
+`blissey-japanese-heartgold-collection-1st-edition-holo-54` · checked 2026-12-08 · -
+
+- **PSA 10**: 43 sales, newest 2026-11-29 at $493
+- **PSA 9**: 27 sales, newest 2026-12-01 at $120
+- **PSA 8**: 11 sales, newest 2026-09-28 at $50
+- **CGC 10**: 4 sales, newest 2026-09-30 at $250
+- **CGC 9**: 2 sales, newest 2026-11-16 at $156
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $53
+- **CGC 8**: 2 sales, newest 2026-07-12 at $36
 
 ## 2009 Pokémon Japanese HeartGold Collection 1st Edition Feraligatr #25 Reverse Holo
 `feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25` · checked 2026-12-05 · -
