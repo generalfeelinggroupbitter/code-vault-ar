@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54306 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54355 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19160,10 +19160,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $450
 
 ## 2007 Pokémon Diamond & Pearl Palkia #11 Holo
-`palkia-diamond-pearl-holo-11` · checked 2026-12-07 · -
+`palkia-diamond-pearl-holo-11` · checked 2026-12-08 · -
 
-- **PSA 8**: 1 sale, newest 2026-12-06 at $191
-- **CGC 8.5**: 1 sale, newest 2026-12-05 at $161
+- **PSA 10**: 1 sale, newest 2026-07-05 at $7,500
+- **PSA 9**: 8 sales, newest 2026-10-22 at $1,525
+- **PSA 8**: 29 sales, newest 2026-12-06 at $191
+- **CGC 9.5**: 2 sales, newest 2026-07-05 at $174
+- **CGC 9**: 3 sales, newest 2026-09-23 at $250
+- **CGC 8.5**: 6 sales, newest 2026-12-05 at $161
+- **CGC 8**: 2 sales, newest 2026-05-08 at $18
 
 ## 2007 Pokémon Diamond & Pearl Raikou #16 Cracked Ice Holo
 `raikou-diamond-pearl-cracked-ice-holo-16` · checked 2026-12-07 · -
