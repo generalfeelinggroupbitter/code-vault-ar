@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3007 cards, 53575 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3007 cards, 53618 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11769,19 +11769,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-29 at $930
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo (Unlimited)
-`houndoom-japanese-mysterious-mountains-holo-70` · checked 2026-12-04 · eBay (3-year)
+`houndoom-japanese-mysterious-mountains-holo-70` · checked 2026-12-08 · eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-10-05 at $6,000
-- **PSA 9**: 1 sale, newest 2026-11-15 at $1,300
-- **PSA 8**: 1 sale, newest 2026-09-15 at $540
+- **PSA 10**: 6 sales, newest 2026-10-05 at $6,000
+- **PSA 9**: 5 sales, newest 2026-11-15 at $1,300
+- **PSA 8**: 2 sales, newest 2026-09-15 at $540
 - **CGC 9.5**: 1 sale, newest 2026-09-13 at $750
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo 1st Edition
-`houndoom-japanese-mysterious-mountains-1st-edition-holo-70` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`houndoom-japanese-mysterious-mountains-1st-edition-holo-70` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage
 
-- **PSA 10**: 13 sales, newest 2026-11-06 at $3,875
-- **PSA 9**: 4 sales, newest 2026-11-30 at $870
-- **PSA 8**: 2 sales, newest 2026-11-27 at $565
+- **PSA 10**: 23 sales, newest 2026-11-06 at $3,875
+- **PSA 9**: 18 sales, newest 2026-11-30 at $870
+- **PSA 8**: 11 sales, newest 2026-11-27 at $565
+- **CGC 10**: 3 sales, newest 2026-03-17 at $1,000
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $1,000
 
 ## 2002 Pokémon Japanese Mysterious Mountains Machamp #053 Holo (Unlimited)
 `machamp-japanese-mysterious-mountains-holo-53` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)

@@ -69,6 +69,42 @@
    "g": "PSA 10",
    "usd": 3901.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 10",
+   "usd": 1500,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 1400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 9",
+   "usd": 990,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 9",
+   "usd": 1200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 9",
+   "usd": 399,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 8",
+   "usd": 694,
+   "v": "Alt-reported eBay (buy now)"
   }
  ],
  "noSales": [],
@@ -83,7 +119,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-08",
  "why": "set",
  "story": [
   [
