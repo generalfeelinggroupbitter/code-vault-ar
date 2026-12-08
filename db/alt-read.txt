@@ -2717,3 +2717,17 @@ charizard-platinum-arceus-cracked-ice-holo-1 | BGS 9 | ALT-READ | 2026-12-08 (no
 charizard-platinum-arceus-cracked-ice-holo-1 | BGS 8.5 | ALT-READ | 2026-12-08 (no sales)
 charizard-platinum-arceus-cracked-ice-holo-1 | BGS 8 | ALT-READ | 2026-12-08 (no sales)
 charizard-platinum-arceus-cracked-ice-holo-1 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read; Relisted/Unpaid excluded, Listing Price rows kept)
+salamence-lv-x-platinum-arceus-98-holo | PSA 10 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | PSA 9 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | PSA 8.5 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | PSA 8 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | BGS 9 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | BGS 8.5 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | CGC 10 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | CGC 9.5 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | CGC 9 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | CGC 8.5 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | CGC 8 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | CGC 5 | ALT-READ | 2026-12-08
+salamence-lv-x-platinum-arceus-98-holo | BGS 8 | ALT-READ | 2026-12-08 (no sales)
+salamence-lv-x-platinum-arceus-98-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read; Relisted rows excluded)

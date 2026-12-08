@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3034 cards, 55397 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3035 cards, 55492 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21821,6 +21821,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 8 sales, newest 2026-12-06 at $210
 - **CGC 8**: 11 sales, newest 2026-12-01 at $200
 - **PSA 8.5**: 2 sales, newest 2026-08-06 at $600
+
+## 2009 Pokémon Platinum Arceus #98 Salamence Lv.X Holo
+`salamence-lv-x-platinum-arceus-98-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 7 sales, newest 2026-11-19 at $21,665
+- **PSA 9**: 18 sales, newest 2026-11-17 at $1,275
+- **PSA 8**: 41 sales, newest 2026-12-06 at $372
+- **CGC 10**: 1 sale, newest 2026-02-06 at $1,200
+- **CGC 9.5**: 1 sale, newest 2026-02-13 at $70
+- **CGC 9**: 3 sales, newest 2026-11-08 at $355
+- **CGC 8.5**: 10 sales, newest 2026-11-16 at $178
+- **CGC 8**: 4 sales, newest 2026-10-12 at $300
+- **BGS 9**: 1 sale, newest 2026-05-31 at $255
+- **BGS 8.5**: 5 sales, newest 2026-11-29 at $193
+- **CGC 5**: 3 sales, newest 2026-12-07 at $75
+- **PSA 8.5**: 1 sale, newest 2026-04-29 at $248
 
 ## 2009 Pokémon Platinum Arceus Arceus Lv.X Holo #96
 `arceus-lv-x-platinum-arceus-96-holo` · checked 2026-12-08 · -
