@@ -7,5 +7,9 @@
  "015_market_top_only_and_newest_first.py": "Required the vendor price switch on every Market tab. Owner, chat 8 Dec 2026 00:23-00:26: remove vendor price, keep it only in Scan & Check (approved retiring). Replaced by 038.",
  "032_market_thin_sale_stands.py": "Required the vendor price switch on the display and vault Market tabs. Owner approved retiring in chat 8 Dec 2026 (vendor price only in Scan & Check). Replaced by 037.",
  "041_did_you_know_posts.py": "Tested a newest-first list of Did you know? posts. Owner, chat 8 Dec 2026 02:12: the page shows one post (the hero's post from its headline, otherwise random) with a Surprise me button; owner approved retiring. Replaced by 042.",
- "042_did_you_know_random_surprise.py": "Clicked the Surprise me button. Owner, chat 8 Dec 2026 10:08-10:09: remove the Surprise me button, tapping the image shows another fact; approved retiring 042 and changing 046/048/049. Replaced by 052."
+ "042_did_you_know_random_surprise.py": "Clicked the Surprise me button. Owner, chat 8 Dec 2026 10:08-10:09: remove the Surprise me button, tapping the image shows another fact; approved retiring 042 and changing 046/048/049. Replaced by 052.",
+ "027_market_anchor_last_sale.py": "The 6-month market rule was replaced by the last-month rule (owner agreed 8 Dec 2026 12:42, OK'd retiring the 6-month checks 12:45, switched it on 17:24). Replaced by 056.",
+ "029_grade_steps.py": "The 6-month market rule was replaced by the last-month rule (owner agreed 8 Dec 2026 12:42, OK'd retiring the 6-month checks 12:45, switched it on 17:24). Replaced by 056.",
+ "031_market_old_sale_plus_steps.py": "The 6-month market rule was replaced by the last-month rule (owner agreed 8 Dec 2026 12:42, OK'd retiring the 6-month checks 12:45, switched it on 17:24). Replaced by 056.",
+ "037_market_rule_no_vendor_in_display.py": "The 6-month market rule was replaced by the last-month rule (owner agreed 8 Dec 2026 12:42, OK'd retiring the 6-month checks 12:45, switched it on 17:24). Replaced by 056."
 }
