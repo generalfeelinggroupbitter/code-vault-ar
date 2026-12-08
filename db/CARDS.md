@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57462 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 57493 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2051,19 +2051,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-20 at $56
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Revive
-`revive-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
+`revive-japanese-base-set-no-rarity` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/651042b4-cb0d-453b-890f-80b23505bb48/external
 
-- **PSA 10**: 3 sales, newest 2026-11-02 at $5,160
-- **PSA 9**: 3 sales, newest 2026-09-26 at $360
-- **PSA 8**: 1 sale, newest 2026-09-28 at $147
-- **PSA 7**: 1 sale, newest 2026-10-04 at $91
+- **PSA 10**: 13 sales, newest 2026-12-03 at $500
+- **PSA 9**: 9 sales, newest 2026-09-30 at $65
+- **PSA 8**: 4 sales, newest 2026-10-21 at $10
+- **PSA 7**: 1 sale, newest 2026-08-27 at $13
 - PSA 6: *none found*
 - PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
+- **CGC 10**: 3 sales, newest 2026-11-20 at $34
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $10
+- **CGC 9**: 3 sales, newest 2026-07-30 at $5
+- **CGC 8.5**: 2 sales, newest 2026-11-17 at $15
 - Raw: *none found*
+- **CGC 5.5**: 1 sale, newest 2026-08-08 at $6
+- **CGC 6**: 2 sales, newest 2026-10-10 at $7
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Sandshrew #027
 `sandshrew-japanese-base-set-no-rarity-27` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics

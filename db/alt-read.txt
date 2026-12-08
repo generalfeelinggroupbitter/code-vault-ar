@@ -3030,3 +3030,4 @@ wartortle-japanese-base-set-no-rarity-8 | ONEREAD-DONE | 2026-12-08 | replaced 2
 magmar-japanese-base-set-no-rarity-126 | ONEREAD-DONE | 2026-12-08 | replaced 18 sales of the last 12 months with 22 from Alt
 charmeleon-japanese-base-set-no-rarity-5 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 47 from Alt
 dratini-japanese-base-set-no-rarity-147 | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 4 from Alt
+revive-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 8 sales of the last 12 months with 39 from Alt
