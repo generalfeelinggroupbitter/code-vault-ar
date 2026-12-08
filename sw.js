@@ -1,5 +1,5 @@
-// Code Vault app: keeps the app working on a weak connection. Pages and data come fresh when online; slab photos are kept.
-const V = "cv-app-273", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
+// Code Vault app: pages and data open at once from the phone's copy and refresh in the background; live data asked fresh comes from the network; slab photos are kept.
+const V = "cv-app-274", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 let trimming = false;
@@ -13,5 +13,10 @@ self.addEventListener("fetch", (e) => {
   const img = /\.(jpe?g|png|webp)$/i.test(u.pathname);
   const key = u.origin + u.pathname;   // one stored copy per file, whatever the ?query
   if (img) { e.respondWith(caches.open(V).then(async (c) => { const hit = await c.match(key); const net = fetch(e.request).then((r) => { if (r.ok) { c.put(key, r.clone()).then(() => trim(c)); } return r; }).catch(() => hit); return hit || net; })); return; }
-  e.respondWith(fetch(e.request, { cache: "no-store" }).then((r) => { if (r.ok) { const cp = r.clone(); caches.open(V).then((c) => c.put(key, cp).then(() => trim(c))); } return r; }).catch(() => caches.match(key).then((r) => r || caches.match("./index.html"))));
+  const fresh = () => fetch(e.request, { cache: "no-store" }).then((r) => { if (r.ok) { const cp = r.clone(); caches.open(V).then((c) => c.put(key, cp).then(() => trim(c))); } return r; });
+  // 9 Dec 02:05 (owner: "laggy page to page"): pages and the card list open at once from the phone's copy and refresh in the background
+  // for the next visit. Live data the page asks for fresh (cache no-cache / no-store, e.g. visitor profiles) still comes from the network first.
+  if (e.request.cache === "no-cache" || e.request.cache === "no-store" || e.request.cache === "reload" || /[?&]t=\d{12,}/.test(u.search)) {
+    e.respondWith(fresh().catch(() => caches.match(key).then((r) => r || caches.match("./index.html")))); return; }
+  e.respondWith(caches.match(key).then((hit) => { const net = fresh().catch(() => hit || caches.match("./index.html")); if (hit) { e.waitUntil(net.then(() => {}, () => {})); return hit; } return net; }));
 });
