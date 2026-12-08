@@ -3050,3 +3050,6 @@ poliwag-japanese-base-set-no-rarity-60 | ONEREAD-DONE | 2026-12-08 | replaced 17
 gustofwind-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 84 from Alt; pop 32 grades
 staryu-japanese-base-set-no-rarity-120 | ONEREAD-DONE | 2026-12-08 | replaced 12 sales of the last 12 months with 103 from Alt; pop 29 grades
 drowzee-japanese-base-set-no-rarity-96 | ONEREAD-DONE | 2026-12-08 | replaced 11 sales of the last 12 months with 135 from Alt; pop 29 grades
+nidoran-japanese-base-set-no-rarity-32 | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 108 from Alt; pop 33 grades
+ponyta-japanese-base-set-no-rarity-77 | ONEREAD-DONE | 2026-12-08 | replaced 15 sales of the last 12 months with 102 from Alt; pop 32 grades
+weedle-japanese-base-set-no-rarity-13 | ONEREAD-DONE | 2026-12-08 | replaced 8 sales of the last 12 months with 80 from Alt; pop 29 grades
