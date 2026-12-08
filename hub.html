@@ -443,7 +443,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .dykv .cwsurprise::after { content: ""; position: absolute; top: 0; bottom: 0; left: -40%; width: 30%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .45), transparent); transform: skewX(-20deg); animation: dykshine 3s ease-in-out infinite; }
 body.redpg .top .tabs { display: none !important; }
 html.dyklock, html.dyklock body { overflow: hidden; overscroll-behavior: none; height: 100%; }
-.dykv .cwback { float: right; margin: 0 !important; } .dykv .cwdykslot .cwdykph { min-height: 80px !important; }
+.dykv .cwback { float: right; margin: 0 0 10px 8px !important; } .dykv .cwdykslot .cwdykph { min-height: 80px !important; }
 .dykv .cwdykhint { clear: both; margin: 0 0 6px; padding: 5px 10px; border-radius: 12px; background: #fff4e6; color: #b45309; font: 700 12.5px Poppins, sans-serif; text-align: center; }
 .dykv .cwdykslot .cwdykph { cursor: pointer; -webkit-tap-highlight-color: transparent; } .dykv .cwdykslot .cwdykph img { animation: dykwiggle 5s ease-in-out infinite; transform-origin: 50% 60%; }
 @keyframes dykwiggle { 0%, 86% { transform: none; } 89% { transform: rotate(-4deg) scale(1.03); } 92% { transform: rotate(4deg) scale(1.03); } 95% { transform: rotate(-3deg); } 98% { transform: rotate(2deg); } 100% { transform: none; } }
@@ -1503,6 +1503,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
   const dykSrc = (p) => !p.photo ? "" : /^https:/.test(p.photo) ? p.photo : "db/dyk/" + p.photo;
   const dykCard = (p, big) => { const c = el("article", "cwdyk" + (big ? " big" : "")), ph = el("div", "cwdykph"); const u = dykSrc(p);
     if (p.bg) ph.style.background = p.bg;   // image sits on its own type colour, no cream bars (owner, 8 Dec 2026)
+    if (p.bg) { const m = String(p.bg).match(/^#?([0-9a-f]{6})$/i); if (m) { const n = parseInt(m[1], 16), mix = (v) => Math.round(v * 0.16 + 255 * 0.84); c.style.background = "rgb(" + mix(n >> 16) + "," + mix((n >> 8) & 255) + "," + mix(n & 255) + ")"; c.dataset.tint = "1"; } }   // the fact area in a light shade of the picture's colour (owner, 8 Dec 2026)
     if (u) { const im = el("img"); im.decoding = "async"; im.src = u; im.alt = p.pokemon; im.addEventListener("error", () => { im.remove(); ph.classList.add("none"); }); ph.append(im); } else ph.classList.add("none");
     ph.append(el("b", "", p.pokemon)); const tx = el("div", "cwdyktx"); tx.append(el("small", "", "DID YOU KNOW?  ·  " + p.pokemon.toUpperCase()), el("h3", "", p.title), el("p", "", p.fact));
     if (p.source) { const a = el("a", "cwsrc", "Source"); a.href = p.source; a.target = "_blank"; a.rel = "noopener"; tx.append(a); } c.append(ph, tx); return c; };
