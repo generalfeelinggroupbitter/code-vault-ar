@@ -3112,3 +3112,5 @@ scoopup-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 2 sal
 machoke-japanese-base-set-no-rarity-67 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 90 from Alt; pop 32 grades
 tangela-japanese-base-set-no-rarity-114 | ONEREAD-DONE | 2026-12-08 | replaced 14 sales of the last 12 months with 121 from Alt; pop 29 grades
 seel-japanese-base-set-no-rarity-86 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 66 from Alt; pop 31 grades
+magnemite-japanese-base-set-no-rarity-81 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 129 from Alt; pop 32 grades
+electrode-japanese-base-set-no-rarity-101 | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 28 from Alt; pop 15 grades
