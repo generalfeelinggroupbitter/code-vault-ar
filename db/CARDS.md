@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54464 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54484 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20854,9 +20854,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-19 at $138
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Darkrai #3 Reverse Holo
-`darkrai-majestic-dawn-reverse-holo-3` · checked 2026-12-07 · -
+`darkrai-majestic-dawn-reverse-holo-3` · checked 2026-12-08 · -
 
-- **CGC 9**: 1 sale, newest 2026-12-02 at $280
+- **PSA 10**: 5 sales, newest 2026-11-15 at $9,300
+- **PSA 9**: 6 sales, newest 2026-11-08 at $432
+- **PSA 8**: 3 sales, newest 2026-10-30 at $650
+- **PSA 7**: 1 sale, newest 2026-04-23 at $34
+- **CGC 10**: 2 sales, newest 2026-08-22 at $90
+- **CGC 9**: 4 sales, newest 2026-12-02 at $280
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Garchomp LV.X #97 Holo
 `garchomp-lv-x-majestic-dawn-97` · checked 2026-12-08 · Alt (31-day), eBay (90-day)
