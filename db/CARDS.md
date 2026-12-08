@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3049 cards, 56804 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3050 cards, 56812 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22476,6 +22476,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-03 at $580
+
+## 2010 Pokémon Japanese Reviving Legends Unlimited Tyranitar #44 Super Rare
+`tyranitar-japanese-reviving-legends-unlimited-super-rare-44` · checked 2026-12-08 · -
+
+- **PSA 10**: 2 sales, newest 2026-09-16 at $3,563
+- **PSA 9**: 3 sales, newest 2026-07-15 at $525
+- **PSA 8**: 3 sales, newest 2026-09-12 at $300
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Raikou #SL9 Holo
 `raikou-call-of-legends-sl9-holo` · checked 2026-12-07 · -
