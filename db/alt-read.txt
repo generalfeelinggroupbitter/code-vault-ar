@@ -3343,3 +3343,11 @@ claw-fossil-ex-power-keepers-reverse-holo-84 | ONEREAD-DONE | 2026-12-09 | repla
 psyduck-japanese-fossil-54 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 119 from Alt; pop 34 grades
 graveler-japanese-fossil-75 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 52 from Alt; pop 32 grades
 hypno-fossil-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 232 from Alt; pop 47 grades
+haunter-fossil-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 267 from Alt; pop 50 grades
+kabuto-japanese-fossil-140 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 44 from Alt; pop 19 grades
+magmar-japanese-fossil-126 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 17 from Alt; pop 17 grades
+dark-arbok-team-rocket-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 242 from Alt; pop 49 grades
+dark-dugtrio-team-rocket-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 174 from Alt; pop 42 grades
+dark-golbat-team-rocket-unlimited-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 161 from Alt; pop 43 grades
+weezing-ar-japanese-glory-of-team-rocket-105 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 110 from Alt; pop 25 grades
+sabrina-s-gengar-gym-heroes-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 10 sales of the last 12 months with 237 from Alt; pop 35 grades
