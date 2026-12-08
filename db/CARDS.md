@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3007 cards, 53618 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3007 cards, 53673 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11792,9 +11792,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-09 at $72
 
 ## 2002 Pokémon Japanese Mysterious Mountains Machamp #053 Holo 1st Edition
-`machamp-japanese-mysterious-mountains-1st-edition-holo-53` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`machamp-japanese-mysterious-mountains-1st-edition-holo-53` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
 
-- **CGC 8**: 2 sales, newest 2026-11-05 at $192
+- **PSA 10**: 37 sales, newest 2026-11-22 at $900
+- **PSA 9**: 12 sales, newest 2026-11-27 at $352
+- **PSA 8**: 2 sales, newest 2026-10-08 at $332
+- **CGC 10**: 1 sale, newest 2026-01-25 at $186
+- **CGC 9.5**: 1 sale, newest 2026-04-21 at $200
+- **CGC 8**: 4 sales, newest 2026-11-05 at $192
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $98
 
 ## 2002 Pokémon Japanese Mysterious Mountains Magcargo #056 Holo (Unlimited)
