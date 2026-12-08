@@ -9,7 +9,7 @@
 import json, sys, os, time, datetime as dt
 # OWNER STOP (8 Dec 2026 18:34): any shift that started before this moment (the 18:31 shift on the old cap) must stop now.
 try:
-    if int(open("/tmp/shift_start").read().strip()) < 1765190100:
+    if int(open("/tmp/shift_start").read().strip()) < 1796726100:
         sys.exit("STOP: the owner stopped this shift at 18:35 (the cap changed to 16 per grade). Do NOT save this card. Commit and push what is already saved, close the browser tab, and end the shift now with STOPPED BECAUSE: owner stopped the shift.")
 except (FileNotFoundError, ValueError):
     pass
