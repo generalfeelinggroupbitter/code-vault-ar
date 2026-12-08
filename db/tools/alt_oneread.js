@@ -16,7 +16,10 @@
   let st = rk && root[rk]; st = st && st.stateNode && st.stateNode.current || st;
   const stack = [st]; while (stack.length) { const f = stack.pop(); if (!f) continue; scan(f.memoizedProps, 0); let s = f.memoizedState, i = 0; while (s && i < 30) { scan(s.memoizedState, 0); s = s.next; i++; } if (f.child) stack.push(f.child); if (f.sibling) stack.push(f.sibling); }
   const cut = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
-  const g = (t) => { const a = t.attributes || {}; const n = parseFloat(a.gradeNumber); return (a.gradingCompany || "Raw") + (isNaN(n) ? "" : " " + n); };
+  // Alt writes CGC Pristine 10 and BGS Black Label 10 as grade "10.5" (checked 8 Dec 2026 on the No Rarity Charizard: CGC 10.5 pop 1 = our CGC Pristine 10)
+  const top = (co) => co === "CGC" ? "CGC Pristine 10" : co === "BGS" ? "BGS Black Label 10" : co + " 10.5";
+  const name = (co, n) => isNaN(n) ? co : n === 10.5 ? top(co) : n === 0 ? co + " Authentic" : co + " " + n;
+  const g = (t) => { const a = t.attributes || {}; return name(a.gradingCompany || "Raw", parseFloat(a.gradeNumber)); };
   const H = { "eBay": "E", "Goldin Auctions": "G", "Heritage Auctions": "H", "Alt": "A", "CardHobby": "C" };
   const T = { AUCTION: "a", BEST_OFFER: "b", BUY_NOW: "n", FIXED_PRICE: "f" };
   const all = [...out.values()], by = {};
@@ -26,6 +29,6 @@
     .sort((a, b) => (g(a) < g(b) ? -1 : g(a) > g(b) ? 1 : a.date < b.date ? 1 : -1))
     .map((t) => g(t) + "|" + t.date.slice(2).replace(/-/g, "") + "|" + Math.round(+t.price) + "|" + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a"));
   // population (owner, 8 Dec 2026 14:12): Alt's pop report is on the same page; it rides along in "rows" as POP entries, so the save step stores it too
-  const pop = [...(window.__cvPop || new Map())].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"), x = parseFloat(gn); return "POP|" + co + " " + (x === 0 ? "Authentic" : x) + "|" + n; });
+  const pop = [...(window.__cvPop || new Map())].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return "POP|" + name(co, parseFloat(gn)) + "|" + n; });
   return { title: document.title.replace(/ \| Alt$/, ""), sales_read: all.length, in_12_months: rows.length, pop_grades: pop.length, busy, rows: rows.concat(pop).join(",") };
 })();

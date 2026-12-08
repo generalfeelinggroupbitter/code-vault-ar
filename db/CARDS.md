@@ -671,16 +671,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 13 sales, newest 2026-11-15 at $270
 - **BGS 8**: 3 sales, newest 2026-07-02 at $150
 - **BGS 1.5**: 1 sale, newest 2026-01-26 at $100
-- **BGS 10.5**: 2 sales, newest 2026-10-25 at $207,404
 - **BGS 3**: 1 sale, newest 2026-07-18 at $63
 - **BGS 4**: 1 sale, newest 2026-08-02 at $71
 - **BGS 5**: 2 sales, newest 2026-03-08 at $66
 - **BGS 6**: 3 sales, newest 2026-04-24 at $999
 - **BGS 7**: 2 sales, newest 2026-08-27 at $101
 - **BGS 7.5**: 5 sales, newest 2026-08-28 at $235
+- **BGS Black Label 10**: 2 sales, newest 2026-10-25 at $207,404
 - **CGC 0**: 6 sales, newest 2026-11-15 at $55
 - **CGC 1.5**: 1 sale, newest 2026-11-08 at $35
-- **CGC 10.5**: 4 sales, newest 2026-11-29 at $5,760
 - **CGC 2**: 2 sales, newest 2026-08-02 at $46
 - **CGC 2.5**: 3 sales, newest 2026-11-04 at $48
 - **CGC 3.5**: 3 sales, newest 2026-10-26 at $59
@@ -691,6 +690,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 9 sales, newest 2026-11-19 at $80
 - **CGC 6.5**: 14 sales, newest 2026-11-24 at $103
 - **CGC 7.5**: 14 sales, newest 2026-12-06 at $160
+- **CGC Pristine 10**: 4 sales, newest 2026-11-29 at $5,760
 - **PSA 0**: 2 sales, newest 2026-09-13 at $1,525
 - **PSA 1.5**: 3 sales, newest 2026-08-23 at $216
 - **PSA 7.5**: 1 sale, newest 2026-07-19 at $300
@@ -743,7 +743,6 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 22 sales, newest 2026-11-21 at $810
 - **BGS 8**: 18 sales, newest 2026-12-06 at $708
 - **BGS 0**: 3 sales, newest 2026-09-26 at $356
-- **BGS 10.5**: 1 sale, newest 2026-08-09 at $518,500
 - **BGS 2**: 1 sale, newest 2026-08-13 at $202
 - **BGS 3**: 1 sale, newest 2026-05-13 at $248
 - **BGS 3.5**: 2 sales, newest 2026-09-13 at $259
@@ -755,10 +754,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6.5**: 2 sales, newest 2026-11-20 at $450
 - **BGS 7**: 9 sales, newest 2026-10-01 at $480
 - **BGS 7.5**: 11 sales, newest 2026-12-01 at $531
+- **BGS Black Label 10**: 1 sale, newest 2026-08-09 at $518,500
 - **CGC 0**: 9 sales, newest 2026-11-29 at $4,575
 - **CGC 1**: 4 sales, newest 2026-05-24 at $250
 - **CGC 1.5**: 5 sales, newest 2026-10-19 at $279
-- **CGC 10.5**: 4 sales, newest 2026-10-25 at $22,200
 - **CGC 2**: 2 sales, newest 2026-02-16 at $132
 - **CGC 2.5**: 3 sales, newest 2026-07-21 at $164
 - **CGC 3**: 13 sales, newest 2026-11-03 at $275
@@ -771,6 +770,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 16 sales, newest 2026-11-28 at $590
 - **CGC 7.5**: 10 sales, newest 2026-11-05 at $378
 - **CGC Perfect 10**: 1 sale, newest 2024-02-17 at $8,125
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $22,200
 - **PSA 0**: 16 sales, newest 2026-12-06 at $3,352
 - **PSA 1.5**: 3 sales, newest 2026-08-29 at $580
 - **PSA 3.5**: 1 sale, newest 2026-11-13 at $1,800
@@ -2366,12 +2366,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 5 sales, newest 2026-11-01 at $380
 - **BGS 8.5**: 14 sales, newest 2026-12-02 at $255
 - **BGS 8**: 4 sales, newest 2026-11-15 at $194
-- **BGS 10.5**: 1 sale, newest 2026-08-09 at $123,220
 - **BGS 6**: 2 sales, newest 2026-03-21 at $40
 - **BGS 7**: 2 sales, newest 2026-04-01 at $76
 - **BGS 7.5**: 2 sales, newest 2026-10-20 at $100
+- **BGS Black Label 10**: 1 sale, newest 2026-08-09 at $123,220
 - **CGC 0**: 5 sales, newest 2026-11-15 at $55
-- **CGC 10.5**: 4 sales, newest 2026-11-17 at $10,000
 - **CGC 2**: 2 sales, newest 2026-08-02 at $50
 - **CGC 3**: 1 sale, newest 2026-08-02 at $36
 - **CGC 3.5**: 3 sales, newest 2026-11-04 at $44
@@ -2382,6 +2381,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 5 sales, newest 2026-11-25 at $85
 - **CGC 6.5**: 7 sales, newest 2026-11-18 at $119
 - **CGC 7.5**: 5 sales, newest 2026-11-15 at $134
+- **CGC Pristine 10**: 4 sales, newest 2026-11-17 at $10,000
 - **PSA 0**: 1 sale, newest 2026-02-10 at $1,100
 - **PSA 1.5**: 1 sale, newest 2026-10-02 at $191
 - **PSA 6.5**: 1 sale, newest 2026-01-31 at $135
