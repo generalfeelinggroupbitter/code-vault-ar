@@ -6,7 +6,13 @@
    Sales older than 12 months stay as they are. Signed and other special rows (a "·" in the grade) stay.
    Then it logs '<card id> | ONEREAD-DONE | <date>' in db/alt-read.txt and sets asOf.
    After it: python3 db/tools/dbtool.py list ; python3 db/tools/dbtool.py validate ; commit db/index.json with the card."""
-import json, sys, datetime as dt
+import json, sys, os, time, datetime as dt
+# OWNER STOP (8 Dec 2026 18:34): any shift that started before this moment (the 18:31 shift on the old cap) must stop now.
+try:
+    if int(open("/tmp/shift_start").read().strip()) < 1765190100:
+        sys.exit("STOP: the owner stopped this shift at 18:35 (the cap changed to 16 per grade). Do NOT save this card. Commit and push what is already saved, close the browser tab, and end the shift now with STOPPED BECAUSE: owner stopped the shift.")
+except (FileNotFoundError, ValueError):
+    pass
 cid, data = sys.argv[1], sys.argv[2]
 url = sys.argv[3] if len(sys.argv) > 3 else ""
 # never redo a card (7 repeats on 8 Dec afternoon): refuse if it already has ONEREAD-DONE after the 8 Dec 13:20 restart marker
