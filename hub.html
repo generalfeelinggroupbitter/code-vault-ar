@@ -1462,7 +1462,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
       const c = el("button", "cwc lead cwcov"); c.type = "button"; c.append(el("span", "cwtag", l + (p.fivestar ? "  ·  5-star pick" : "  ·  top rated")), el("div", "cwn", p.name), el("div", "cwp2", p.article.headline.split(": ")[1] || ""), el("div", "cwov", "Overall " + star(p.overall.stars) + "  " + p.overall.stars + "/5" + (p.fivestar ? "" : "  ·  no card in this range reached 5/5")));
       const pr = el("div", "cwp"); pr.append("PSA 10 about ", el("b", "", usd(p.price)), "  ·  PSA 10 is " + p.ratio.toFixed(1) + "x a PSA 9"); c.append(pr, el("span", "cwread", "Read the analysis ›")); c.addEventListener("click", () => article(p, l)); w.append(c);
       if (t.picks.length > 1) { const more = el("div", "cwmore"); more.append(el("small", "", "Also on our list: ")); t.picks.slice(1).forEach((q) => { const b = el("button", "cwlink", q.name); b.type = "button"; b.addEventListener("click", () => article(q, l)); more.append(b); }); w.append(more); } });
-    w.append(el("p", "cwfine", "Updated " + data.updated + ". " + data.note + " This is data, not financial advice."));
+    w.append(el("p", "cwfine", "Updated " + data.updated + ". " + data.note));
     const soon = el("div", "cwsoon"); soon.append(el("b", "", "Featured creators"), "Code Red will also feature the hottest collections and the stories behind them. The first creators are being picked now."); w.append(soon);
   };
   const fdate = (d) => new Date(d + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
@@ -1530,7 +1530,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
             slot.append(sm); };
           show(); } }
       else if (v === "eds") body.append(lcard("All editions", "Pick one to read", list.map((e, i) => edrow(e, i))));
-      body.append(el("p", "cwfine", "Updated " + d.updated + ". " + d.note + " This is data, not financial advice."));
+      if (v !== "facts") body.append(el("p", "cwfine", "Updated " + d.updated + ". " + d.note));   // no fine print on Did you know? (owner, 8 Dec 2026); note already says not financial advice
     }).catch(() => { body.textContent = ""; body.append(el("div", "empty", "Code Red isn't available right now. Check back soon.")); });
   };
   const soonRow = (t, s) => { const r = el("div", "cwrow soon"), tx = el("span", "cwrt"); tx.append(el("b", "", t), el("small", "", s)); r.append(tx, el("span", "cwlock", "Soon")); return r; };
