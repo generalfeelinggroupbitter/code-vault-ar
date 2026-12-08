@@ -3165,3 +3165,6 @@ alakazam-base-set-unlimited-holo-1 | ONEREAD-DONE | 2026-12-08 | replaced 57 sal
 gyarados-base-set-unlimited-holo-6 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 233 from Alt; pop 40 grades
 mewtwo-base-set-unlimited-holo-10 | ONEREAD-DONE | 2026-12-08 | replaced 50 sales of the last 12 months with 464 from Alt; pop 59 grades
 zapdos-base-set-unlimited-holo-16 | ONEREAD-DONE | 2026-12-08 | replaced 59 sales of the last 12 months with 401 from Alt; pop 57 grades
+nidoking-base-set-unlimited-holo-11 | ONEREAD-DONE | 2026-12-08 | replaced 32 sales of the last 12 months with 381 from Alt; pop 53 grades
+poliwrath-base-set-unlimited-holo-13 | ONEREAD-DONE | 2026-12-08 | replaced 37 sales of the last 12 months with 360 from Alt; pop 55 grades
+gyarados-base-set-shadowless-holo-6 | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 290 from Alt; pop 53 grades
