@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3007 cards, 53673 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3008 cards, 53746 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21044,6 +21044,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `heatran-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 9 sales, newest 2026-10-20 at $158
+
+## 2008 Pokémon Japanese Diamond & Pearl Promos Pokémon Quiz Rally Prize Pikachu #113
+`pikachu-japanese-diamond-pearl-promo-pokemon-quiz-rally-prize-113` · checked 2026-12-08 · -
+
+- **PSA 10**: 45 sales, newest 2026-12-03 at $3,500
+- **PSA 9**: 15 sales, newest 2026-11-01 at $710
+- **PSA 8**: 11 sales, newest 2026-11-12 at $475
+- **CGC 8**: 2 sales, newest 2026-11-11 at $250
 
 ## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Mewtwo Lv.X 1st Edition Holo
 `mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-1st-edition-holo` · checked 2026-12-08 · -
