@@ -3440,3 +3440,14 @@ meganium-neo-genesis-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 
 jumpluff-neo-genesis-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 136 from Alt; pop 36 grades
 feraligatr-neo-genesis-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 193 from Alt; pop 40 grades
 typhlosion-neo-genesis-unlimited-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 181 from Alt; pop 47 grades
+giovanni-s-gyarados-gym-challenge-unlimited-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+misty-s-golduck-gym-challenge-unlimited-holo-12 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+lugia-neo-genesis-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+pichu-neo-genesis-1st-edition-holo-12 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+heracross-neo-genesis-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+lugia-neo-genesis-unlimited-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+ampharos-neo-genesis-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+typhlosion-neo-genesis-1st-edition-holo-18 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+kingdra-neo-genesis-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+skarmory-neo-genesis-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+togetic-neo-genesis-1st-edition-holo-16 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
