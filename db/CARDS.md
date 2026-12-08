@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 63043 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 63459 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -900,26 +900,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-03 at $1,300
 
 ## 1996 Pokémon Japanese Base Set Machamp #068 Holo
-`machamp-japanese-base-set-68-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year), Heritage
+`machamp-japanese-base-set-68-holo` · checked 2026-12-08 · Alt, Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/829bec41-c955-4907-bc77-467de62a1f5c/external
 
-- **PSA 10**: 4 sales, newest 2025-10-02 at $475
-- PSA 9: *none found*
-- **PSA 8**: 1 sale, newest 2026-11-30 at $74
-- PSA 7: *none found*
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 2 sales, newest 2026-11-16 at $300
-- **CGC 9**: 2 sales, newest 2026-11-30 at $65
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $58
-- **CGC 7**: 1 sale, newest 2026-12-01 at $24
+- **PSA 10**: 54 sales, newest 2026-11-30 at $898
+- **PSA 9**: 50 sales, newest 2026-12-06 at $150
+- **PSA 8**: 31 sales, newest 2026-11-29 at $74
+- **PSA 7**: 8 sales, newest 2026-11-29 at $60
+- **PSA 6**: 12 sales, newest 2026-11-22 at $33
+- **PSA 5**: 5 sales, newest 2026-11-15 at $37
+- **PSA 4**: 3 sales, newest 2026-12-06 at $32
+- **PSA 3**: 1 sale, newest 2026-05-30 at $25
+- **PSA 2**: 2 sales, newest 2026-05-17 at $20
+- **PSA 1**: 8 sales, newest 2026-10-07 at $100
+- **CGC 10**: 16 sales, newest 2026-11-16 at $350
+- **CGC 9.5**: 4 sales, newest 2026-06-21 at $180
+- **CGC 9**: 20 sales, newest 2026-12-03 at $90
+- **CGC 8.5**: 15 sales, newest 2026-12-03 at $60
+- **CGC 8**: 7 sales, newest 2026-12-01 at $58
+- **CGC 7**: 7 sales, newest 2026-12-04 at $35
+- **BGS 9.5**: 5 sales, newest 2026-10-28 at $895
+- **BGS 9**: 1 sale, newest 2026-06-24 at $153
+- **BGS 8.5**: 3 sales, newest 2026-09-30 at $72
+- **BGS 8**: 1 sale, newest 2026-05-16 at $31
 - Raw: *none found*
-- **CGC 4.5**: 1 sale, newest 2026-11-16 at $20
-- **CGC 5.5**: 1 sale, newest 2026-11-09 at $24
-- **CGC 6.5**: 2 sales, newest 2026-11-30 at $12
+- **BGS 7**: 2 sales, newest 2026-06-01 at $25
+- **BGS Black Label 10**: 1 sale, newest 2026-10-25 at $39,650
+- **CGC 1.5**: 1 sale, newest 2026-07-27 at $17
+- **CGC 4**: 3 sales, newest 2026-05-17 at $16
+- **CGC 4.5**: 5 sales, newest 2026-11-15 at $20
+- **CGC 5**: 1 sale, newest 2026-01-13 at $22
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $17
+- **CGC 6**: 3 sales, newest 2026-07-30 at $13
+- **CGC 6.5**: 5 sales, newest 2026-11-29 at $12
+- **CGC 7.5**: 7 sales, newest 2026-12-01 at $51
+- **CGC Authentic**: 2 sales, newest 2026-07-05 at $19
 
 ## 1996 Pokémon Japanese Base Set Magneton #082 Holo
 `magneton-japanese-base-set-82-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/af49c81a-b16a-4bcf-843e-e980c3cd17fd/external
@@ -2062,20 +2076,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-06-20 at $61
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pidgey #016
-`pidgey-japanese-base-set-no-rarity-16` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
+`pidgey-japanese-base-set-no-rarity-16` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/974ca601-a0fc-45f2-99f0-bbd211c378a0/external
 
-- PSA 10: *none found*
-- **PSA 9**: 2 sales, newest 2026-10-13 at $490
-- **PSA 8**: 2 sales, newest 2026-11-12 at $285
-- PSA 7: *none found*
+- **PSA 10**: 35 sales, newest 2026-11-15 at $252
+- **PSA 9**: 24 sales, newest 2026-11-30 at $26
+- **PSA 8**: 8 sales, newest 2026-11-15 at $28
+- **PSA 7**: 3 sales, newest 2026-11-02 at $10
 - PSA 6: *none found*
-- **PSA 5**: 1 sale, newest 2026-10-02 at $95
+- PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
+- **CGC 10**: 18 sales, newest 2026-10-16 at $53
+- **CGC 9.5**: 2 sales, newest 2026-10-29 at $18
+- **CGC 9**: 16 sales, newest 2026-11-10 at $15
+- **CGC 8.5**: 26 sales, newest 2026-11-18 at $14
+- **CGC 8**: 8 sales, newest 2026-11-27 at $9
+- **CGC 7**: 2 sales, newest 2026-11-27 at $6
+- **BGS 9.5**: 1 sale, newest 2026-03-30 at $85
+- **BGS 9**: 1 sale, newest 2026-01-20 at $20
 - Raw: *none found*
-- **CGC 7.5**: 1 sale, newest 2026-11-08 at $67
+- **CGC 3.5**: 1 sale, newest 2026-05-02 at $7
+- **CGC 4**: 1 sale, newest 2026-09-13 at $2
+- **CGC 7.5**: 3 sales, newest 2026-11-11 at $9
+- **CGC Authentic**: 1 sale, newest 2026-11-26 at $48
+- **CGC Pristine 10**: 3 sales, newest 2026-11-16 at $109
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pikachu #025
 `pikachu-japanese-base-set-no-rarity-25` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/d73feac8-1886-48d6-b482-bd38d1d07cad/external

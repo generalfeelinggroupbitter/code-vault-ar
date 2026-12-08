@@ -3101,3 +3101,5 @@ defender-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 5 sa
 lass-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 31 from Alt; pop 10 grades
 raticate-japanese-base-set-no-rarity-20 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 103 from Alt; pop 27 grades
 superpotion-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 51 from Alt; pop 27 grades
+pidgey-japanese-base-set-no-rarity-16 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 152 from Alt; pop 35 grades
+machamp-japanese-base-set-68-holo | ONEREAD-DONE | 2026-12-08 | replaced 11 sales of the last 12 months with 280 from Alt; pop 44 grades
