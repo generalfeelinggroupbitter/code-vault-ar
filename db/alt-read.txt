@@ -3024,3 +3024,4 @@ growlithe-japanese-base-set-no-rarity-58 | ONEREAD-DONE | 2026-12-08 | replaced 
 chansey-japanese-base-set-no-rarity-113-holo | ONEREAD-DONE | 2026-12-08 | replaced 37 sales of the last 12 months with 65 from Alt
 charmander-japanese-base-set-no-rarity-4 | ONEREAD-DONE | 2026-12-08 | replaced 87 sales of the last 12 months with 108 from Alt
 zapdos-japanese-base-set-no-rarity-145-holo | ONEREAD-DONE | 2026-12-08 | replaced 42 sales of the last 12 months with 52 from Alt
+charizard-japanese-base-set-6-holo | ONEREAD-DONE | 2026-12-08 | replaced 861 sales of the last 12 months with 1242 from Alt
