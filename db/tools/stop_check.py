@@ -15,4 +15,11 @@ if cutoff and start and start <= cutoff:
     print("STOP SWITCH IS ON (the owner asked to stop this shift): run cvMachine.stop(), save what is left, write your shift log line "
           "with STOPPED BECAUSE: owner stop, rm -f /tmp/miner_lock_v2, close the tab and end now.")
     sys.exit(3)
+# A shift that starts AFTER the switch was turned on waits until the stopped shift has written its log line (or 15 minutes have passed), so two shifts never overlap.
+import time
+if cutoff and start > cutoff and time.time() - cutoff < 900:
+    log = subprocess.run(["git", "show", "origin/main:db/shift-log.txt"], capture_output=True, text=True).stdout
+    if "owner stop" not in log.split(str(cutoff))[-1] and not any("owner stop" in l for l in log.splitlines()[-3:]):
+        print("WAIT: the stopped shift is still finishing. Do not open Alt yet: wait 60 seconds (sleep 60) and run python3 db/tools/stop_check.py again until it says carry on.")
+        sys.exit(4)
 print("stop switch: off, carry on")
