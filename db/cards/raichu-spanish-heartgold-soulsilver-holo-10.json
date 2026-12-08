@@ -1,0 +1,35 @@
+{
+ "id": "raichu-spanish-heartgold-soulsilver-holo-10",
+ "name": "2010 Pokémon HeartGold & SoulSilver Spanish #10 Raichu Holo",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "HEARTGOLD",
+  "SPANISH",
+  "10"
+ ],
+ "not": [],
+ "lang": "es",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "asOf": "2026-12-08",
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "CGC 9.5",
+   "usd": 150,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "CGC 8.5",
+   "usd": 55,
+   "v": "Alt-reported Alt (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": []
+}

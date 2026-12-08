@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3043 cards, 56110 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3045 cards, 56427 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22201,6 +22201,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 8 sales, newest 2026-09-21 at $100
 - **CGC 8**: 8 sales, newest 2026-11-19 at $189
 
+## 2010 Pokémon HeartGold & SoulSilver Spanish #10 Raichu Holo
+`raichu-spanish-heartgold-soulsilver-holo-10` · checked 2026-12-08 · -
+
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $150
+- **CGC 8.5**: 1 sale, newest 2026-09-29 at $55
+
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #91 Absol Holo
 `absol-heartgold-soulsilver-triumphant-91-holo` · checked 2026-12-07 · -
 
@@ -22300,6 +22306,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 16 sales, newest 2026-11-17 at $560
 - **PSA 8**: 7 sales, newest 2026-07-26 at $129
 - **CGC 9**: 2 sales, newest 2026-06-20 at $223
+
+## 2010 Pokémon HeartGold & SoulSilver Undaunted #81 Espeon Holo
+`espeon-heartgold-soulsilver-undaunted-81-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 15 sales, newest 2026-11-29 at $43,310
+- **PSA 9**: 87 sales, newest 2026-12-02 at $2,651
+- **PSA 8**: 134 sales, newest 2026-12-06 at $900
+- **CGC 10**: 5 sales, newest 2026-10-04 at $6,300
+- **CGC 9.5**: 1 sale, newest 2026-06-28 at $1,200
+- **CGC 9**: 11 sales, newest 2026-11-29 at $1,000
+- **CGC 8.5**: 26 sales, newest 2026-12-06 at $360
+- **CGC 8**: 16 sales, newest 2026-11-18 at $455
+- **BGS 9.5**: 2 sales, newest 2026-08-10 at $4,210
+- **BGS 9**: 4 sales, newest 2026-09-30 at $1,949
+- **BGS 8.5**: 9 sales, newest 2026-11-30 at $807
+- **BGS 8**: 4 sales, newest 2026-10-05 at $675
+- **PSA 8.5**: 1 sale, newest 2026-03-01 at $341
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted #83 Raichu Holo
 `raichu-heartgold-soulsilver-undaunted-83-holo` · checked 2026-12-08 · -
