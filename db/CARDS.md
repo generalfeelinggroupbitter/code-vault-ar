@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3027 cards, 55103 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3028 cards, 55130 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22117,6 +22117,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-09-26 at $82
 - **CGC 8.5**: 2 sales, newest 2026-09-28 at $40
 - **CGC 8**: 2 sales, newest 2026-10-01 at $70
+
+## 2010 Pokémon Heartgold & Soulsilver Undaunted #10 Umbreon Reverse Holo
+`umbreon-undaunted-reverse-holo-10` · checked 2026-12-08 · -
+
+- **PSA 10**: 2 sales, newest 2026-02-15 at $8,400
+- **PSA 9**: 16 sales, newest 2026-11-17 at $560
+- **PSA 8**: 7 sales, newest 2026-07-26 at $129
+- **CGC 9**: 2 sales, newest 2026-06-20 at $223
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted #85 Slowking Holo
 `slowking-undaunted-85-holo` · checked 2026-12-07 · -
