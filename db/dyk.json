@@ -8,7 +8,8 @@
    "title": "Mew was snuck into the game at the last minute",
    "fact": "Game Freak programmer Shigeki Morimoto slipped Mew into Red and Green after testing had finished and the team was told to stop changing things. Freeing up debug code left about 300 bytes, just enough for one more Pokémon.",
    "source": "https://en.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)",
-   "photo": "mew-v3.svg"
+   "photo": "mew-v3.svg",
+   "bg": "#7b2cbf"
   },
   {
    "id": "rhydon",
@@ -17,7 +18,8 @@
    "title": "The very first Pokémon ever designed wasn't Pikachu",
    "fact": "Rhydon was the very first Pokémon designed; the earliest ones were planned to look like dinosaurs. It's #112 in the Pokédex but #1 in the original game's internal data, which is why the statues in every gym are Rhydon.",
    "source": "https://www.guinnessworldrecords.com/world-records/118127-first-pokemon-character",
-   "photo": "rhydon-v3.svg"
+   "photo": "rhydon-v3.svg",
+   "bg": "#8d6e4a"
   },
   {
    "id": "pikachu",
@@ -26,7 +28,8 @@
    "title": "Pikachu started life as a dessert",
    "fact": "Atsuko Nishida's first sketch of Pikachu looked like a daifuku, a round Japanese rice cake, with ears. She has said a squirrel was closer to her idea than a mouse. 'Pika' is the sound of a flash; 'chu' she picked because it sounded cute.",
    "source": "https://www.pokemon.com/uk/pokemon-news/creator-profile-the-creators-of-pikachu",
-   "photo": "pikachu-v3.svg"
+   "photo": "pikachu-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "clefairy",
@@ -35,7 +38,8 @@
    "title": "Clefairy was almost the face of Pokémon",
    "fact": "Clefairy starred in the first Pokémon comic and was widely expected to be the main mascot. When the anime gave Ash a Pikachu instead, the yellow mouse took off. Early Clefairy cards are still a favourite with vintage collectors.",
    "source": "https://www.denofgeek.com/games/how-pikachu-became-pokemons-mascot/",
-   "photo": "clefairy-v3.svg"
+   "photo": "clefairy-v3.svg",
+   "bg": "#d6336c"
   },
   {
    "id": "lugia",
@@ -44,7 +48,8 @@
    "title": "Lugia was made for a movie, not a game",
    "fact": "Lugia first appeared in Pokémon the Movie 2000, released in Japan in July 1999, months before Gold and Silver. Anime writer Takeshi Shudo created it for the film, and only then did it join the games as the cover star of Silver.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Lugia_Movie",
-   "photo": "lugia-v3.svg"
+   "photo": "lugia-v3.svg",
+   "bg": "#1971c2"
   },
   {
    "id": "wobbuffet",
@@ -53,7 +58,8 @@
    "title": "Wobbuffet's name is a comedian's catchphrase",
    "fact": "In Japan Wobbuffet is called Sonans, from 'sō nansu', the catchphrase of rakugo comedian Sanpei Hayashiya. Its baby form Wynaut is Sohnano, meaning 'Really?', so the two names answer each other.",
    "source": "https://en.wikipedia.org/wiki/Wobbuffet",
-   "photo": "wobbuffet-v3.svg"
+   "photo": "wobbuffet-v3.svg",
+   "bg": "#3b5bdb"
   },
   {
    "id": "snorlax",
@@ -62,7 +68,8 @@
    "title": "Snorlax was based on a real person",
    "fact": "Ken Sugimori has confirmed Snorlax was modelled on Kōji Nishino, a Game Freak planner since Red and Green. Its Japanese name, Kabigon, is said to come from his nickname. You can even meet Nishino in Pokémon Black and White.",
    "source": "https://kotaku.com/the-man-who-inspired-snorlax-1826443575",
-   "photo": "snorlax-v3.svg"
+   "photo": "snorlax-v3.svg",
+   "bg": "#2b7a78"
   },
   {
    "id": "charizard",
@@ -71,7 +78,8 @@
    "title": "The most famous Pokémon card was painted by one artist",
    "fact": "The Base Set Charizard was painted by Mitsuhiro Arita, who has drawn for the Pokémon card game since the very start. He says fans still tell him it is their favourite card. Look for his name in the bottom corner of yours.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(Base_Set_4)",
-   "photo": "charizard-v3.svg"
+   "photo": "charizard-v3.svg",
+   "bg": "#e8590c"
   },
   {
    "id": "jigglypuff",
@@ -80,7 +88,8 @@
    "title": "Jigglypuff's Japanese name means pudding",
    "fact": "In Japan, Jigglypuff is called Purin, the Japanese word for custard pudding. It may also play on 'puripuri', a word for being in a huff, which fits a Pokémon that scribbles on anyone who falls asleep during its song.",
    "source": "https://planetwordmuseum.org/the-wonderful-world-of-wordplay-in-pokemon/",
-   "photo": "jigglypuff-v3.svg"
+   "photo": "jigglypuff-v3.svg",
+   "bg": "#e64980"
   },
   {
    "id": "illustrator",
@@ -89,7 +98,8 @@
    "title": "The rarest Pokémon card was a prize for drawing",
    "fact": "The Pikachu Illustrator card was never sold in shops: only 39 were given to winners of CoroCoro drawing contests in 1998. The only PSA 10 sold for $5,275,000 in 2021, then for $16,492,000 in February 2026, a world record.",
    "source": "https://www.guinnessworldrecords.com/world-records/782465-most-expensive-trading-card-sold-at-auction-overall",
-   "photo": "illustrator-v3.svg"
+   "photo": "illustrator-v3.svg",
+   "bg": "#f08c00"
   },
   {
    "id": "porygon",
@@ -98,7 +108,8 @@
    "title": "One Pokémon episode was banned forever",
    "fact": "In December 1997 a Pokémon episode flashed bright red and blue lights, and about 685 viewers in Japan were taken to hospital. It has never been shown again anywhere. Porygon starred in it and has not appeared in the anime since.",
    "source": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
-   "photo": "porygon-v3.svg"
+   "photo": "porygon-v3.svg",
+   "bg": "#868e96"
   },
   {
    "id": "hitmonlee",
@@ -107,7 +118,8 @@
    "title": "Two fighters are named after movie stars",
    "fact": "Hitmonlee's English name nods to Bruce Lee, and Hitmonchan's to Jackie Chan. In Japan they were named after real fighters instead: kickboxer Tadashi Sawamura and boxer Hiroyuki Ebihara.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Hitmonlee_(Pok%C3%A9mon)",
-   "photo": "hitmonlee-v3.svg"
+   "photo": "hitmonlee-v3.svg",
+   "bg": "#c92a2a"
   },
   {
    "id": "ekans",
@@ -116,7 +128,8 @@
    "title": "Ekans is just a word read backwards",
    "fact": "Read Ekans from right to left and you get snake. Its evolution Arbok works the same way, as kobra spelled backwards. The designers simply flipped the word for what each Pokémon is.",
    "source": "https://pokemondb.net/etymology",
-   "photo": "ekans-v3.svg"
+   "photo": "ekans-v3.svg",
+   "bg": "#862e9c"
   },
   {
    "id": "tajiri",
@@ -125,7 +138,8 @@
    "title": "Pokémon began with a boy who collected bugs",
    "fact": "Satoshi Tajiri grew up catching insects in the suburbs of Tokyo, and friends nicknamed him Dr. Bug. When he saw the Game Boy link cable, he pictured bugs crawling along it from one Game Boy to another. That picture became the idea of trading Pokémon.",
    "source": "https://en.wikipedia.org/wiki/Satoshi_Tajiri",
-   "photo": "tajiri-v3.svg"
+   "photo": "tajiri-v3.svg",
+   "bg": "#5c940d"
   },
   {
    "id": "jynx",
@@ -134,7 +148,8 @@
    "title": "Jynx was repainted after complaints",
    "fact": "Jynx first had jet-black skin. After critics in the United States said the design looked like a racist caricature, its skin was changed to purple in later games and artwork. Old cards and episodes still show the first look.",
    "source": "https://en.wikipedia.org/wiki/Jynx_(Pok%C3%A9mon)",
-   "photo": "jynx-v3.svg"
+   "photo": "jynx-v3.svg",
+   "bg": "#1098ad"
   },
   {
    "id": "magikarp",
@@ -143,7 +158,8 @@
    "title": "The weakest fish turns into a dragon for a reason",
    "fact": "Magikarp evolving into Gyarados comes from an old Chinese legend. It says a carp that leaps all the way up a waterfall called the Dragon Gate turns into a dragon. That is why a useless, splashing fish becomes one of the scariest Pokémon.",
    "source": "https://en.wikipedia.org/wiki/Magikarp_and_Gyarados",
-   "photo": "magikarp-v3.svg"
+   "photo": "magikarp-v3.svg",
+   "bg": "#1971c2"
   },
   {
    "id": "kadabra",
@@ -152,7 +168,8 @@
    "title": "A spoon bender kept Kadabra off cards for 20 years",
    "fact": "In 2000 illusionist Uri Geller sued, saying Kadabra copied him; its Japanese name is Yungeller. No new Kadabra card was printed for about 20 years. Geller dropped his objection in 2020, and Kadabra returned in the 2023 set 151.",
    "source": "https://kotaku.com/pokemon-tcg-uri-geller-kadabra-card-ban-nintendo-1850050358",
-   "photo": "kadabra-v3.svg"
+   "photo": "kadabra-v3.svg",
+   "bg": "#c2255c"
   },
   {
    "id": "goldstar",
@@ -161,7 +178,8 @@
    "title": "The first English Gold Stars were the Hoenn starters",
    "fact": "Gold Star cards show a Pokémon in its rare shiny colours, with a small star by its name. In English they debuted in EX Team Rocket Returns in November 2004, with Mudkip, Torchic and Treecko. You were only allowed one Gold Star in your deck.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/EX_Team_Rocket_Returns_(TCG)",
-   "photo": "goldstar-v3.svg"
+   "photo": "goldstar-v3.svg",
+   "bg": "#e8590c"
   },
   {
    "id": "shadowless",
@@ -170,7 +188,8 @@
    "title": "Shadowless cards are missing one small shadow",
    "fact": "The earliest English Base Set cards have no drop shadow along the right side of the art box. Wizards of the Coast added it later, for the Unlimited print. Shadowless copies also end their copyright line with 99, which Unlimited cards drop.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/1st_Edition_(TCG)",
-   "photo": "shadowless-v3.svg"
+   "photo": "shadowless-v3.svg",
+   "bg": "#e8590c"
   },
   {
    "id": "norarity",
@@ -179,7 +198,8 @@
    "title": "Japan's very first cards had no rarity symbol",
    "fact": "The Japanese Base Set came out on 20 October 1996. Its first print run left out the small rarity symbol in the bottom-right corner. Collectors call these No Rarity cards, and they are much scarcer than the later prints that have the symbol.",
    "source": "https://www.cardtrader.com/en/games/pokemon/expansions/expansion-pack-starter-pack-no-rarity/categories",
-   "photo": "norarity-v3.svg"
+   "photo": "norarity-v3.svg",
+   "bg": "#1971c2"
   },
   {
    "id": "alakazam",
@@ -188,7 +208,8 @@
    "title": "Abra's family is named after real magicians",
    "fact": "In Japan, Abra is called Casey, after the American psychic Edgar Cayce. Alakazam is called Foodin, after escape artist Harry Houdini. In English the three names make a magic spell instead: Abra, Kadabra, Alakazam.",
    "source": "https://www.nintendolife.com/news/2021/04/feature_pokemon_origin_stories_-_the_inspiration_behind_your_favourite_pocket_monsters",
-   "photo": "alakazam-v3.svg"
+   "photo": "alakazam-v3.svg",
+   "bg": "#c2255c"
   },
   {
    "id": "kangaskhan",
@@ -197,7 +218,8 @@
    "title": "Kangaskhan's name hides a famous warlord",
    "fact": "Kangaskhan mixes kangaroo with Genghis Khan, the founder of the Mongol Empire. The ridges on its shoulders even look like the armour Mongol warriors wore. Its Japanese name, Garura, has no Khan in it at all.",
    "source": "https://www.nintendolife.com/news/2021/04/feature_pokemon_origin_stories_-_the_inspiration_behind_your_favourite_pocket_monsters",
-   "photo": "kangaskhan-v3.svg"
+   "photo": "kangaskhan-v3.svg",
+   "bg": "#868e96"
   },
   {
    "id": "trophy",
@@ -206,7 +228,8 @@
    "title": "The first tournament prize was Pikachu with a trophy",
    "fact": "Japan's first official Pokémon card tournaments began in 1997. Winners got No.1, No.2 or No.3 Trainer cards showing Pikachu lifting a gold, silver or bronze trophy. So few were made that they rank among the rarest cards ever.",
    "source": "https://www.cgccards.com/news/article/12196/",
-   "photo": "trophy-v3.svg"
+   "photo": "trophy-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "jet",
@@ -215,7 +238,8 @@
    "title": "Pikachu has flown on real planes since 1998",
    "fact": "All Nippon Airways unveiled the first Pokémon Jets on 1 July 1998, timed with the first movie. One later flew passengers from Tokyo to New York. In 2022, Singapore's Scoot became the first airline outside Japan to fly a Pokémon jet.",
    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Jet",
-   "photo": "jet-v3.svg"
+   "photo": "jet-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "marill",
@@ -224,7 +248,8 @@
    "title": "Pikablu was never a real Pokémon",
    "fact": "In 1998 a round blue mouse showed up in a Pikachu short film, before anyone knew about Gold and Silver. Kids decided it was a secret Pokémon called Pikablu, hidden somewhere in Red and Blue. It turned out to be Marill, from the next games.",
    "source": "https://www.techradar.com/news/gaming/gotta-debunk-em-all-the-pokemon-rumors-and-urban-legends-we-all-fell-for-1315898",
-   "photo": "marill-v3.svg"
+   "photo": "marill-v3.svg",
+   "bg": "#1971c2"
   },
   {
    "id": "togepi",
@@ -233,7 +258,8 @@
    "title": "Togepi hatched on TV before it was in any game",
    "fact": "Misty's Togepi hatched in an episode that aired in Japan in June 1998. Gold and Silver, the games it comes from, were still more than a year away. Fans knew it as a mystery Pokémon long before they could catch one.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/New_Pok%C3%A9mon",
-   "photo": "togepi-v3.svg"
+   "photo": "togepi-v3.svg",
+   "bg": "#e64980"
   },
   {
    "id": "rotom",
@@ -242,7 +268,8 @@
    "title": "Rotom is motor spelled backwards",
    "fact": "Rotom can slip inside a washing machine, fridge, fan, lawn mower or microwave and take it over. Its name is motor read backwards, because every one of those machines runs on a motor.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Rotom_(Pok%C3%A9mon)",
-   "photo": "rotom-v3.svg"
+   "photo": "rotom-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "franchise",
@@ -251,7 +278,8 @@
    "title": "Pokémon is the best-selling franchise of all time",
    "fact": "Guinness World Records lists Pokémon as the best-selling media franchise ever, with about US$147 billion grossed by April 2024. That is well ahead of Star Wars and Marvel. Most of the money comes from toys and merchandise, not the games.",
    "source": "https://www.guinnessworldrecords.com/world-records/777090-best-selling-media-franchise",
-   "photo": "franchise-v3.svg"
+   "photo": "franchise-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "redgreen",
@@ -260,7 +288,8 @@
    "title": "The first games took six years to make",
    "fact": "Satoshi Tajiri pitched his monster-catching idea to Nintendo around 1990. Pokémon Red and Green only reached Japanese shops on 27 February 1996. That date is now celebrated every year as Pokémon Day.",
    "source": "https://www.gameinformer.com/b/features/archive/2016/12/25/pok-233-mon-red-amp-blue-a-look-back-at-the-20-year-journey-to-catch-em-all.aspx",
-   "photo": "redgreen-v3.svg"
+   "photo": "redgreen-v3.svg",
+   "bg": "#e8590c"
   },
   {
    "id": "unown",
@@ -269,7 +298,8 @@
    "title": "Unown is a whole alphabet",
    "fact": "Gold and Silver had 26 Unown, each shaped like a letter from A to Z. Ruby and Sapphire added two more: an exclamation mark and a question mark. The Pokédex says nobody knows which came first, the letters or the Unown.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Unown_(Pok%C3%A9mon)",
-   "photo": "unown-v3.svg"
+   "photo": "unown-v3.svg",
+   "bg": "#c2255c"
   },
   {
    "id": "ditto",
@@ -278,7 +308,8 @@
    "title": "Ditto and Mew weigh exactly the same",
    "fact": "Both are listed at 4.0 kg in the Pokédex, both are pink, and both can use Transform. That is why many fans believe Ditto is a failed attempt to clone Mew. It is still only a fan theory.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Ditto_(Pok%C3%A9mon)",
-   "photo": "ditto-v3.svg"
+   "photo": "ditto-v3.svg",
+   "bg": "#868e96"
   },
   {
    "id": "pokecenter",
@@ -287,7 +318,8 @@
    "title": "The first Pokémon Center opened in 1998",
    "fact": "The first official Pokémon shop opened in Nihonbashi, Tokyo, in April 1998. Guinness calls it the first store ever built for a single video game franchise. Twenty years later, in 2018, a new flagship came back to the same neighbourhood.",
    "source": "https://www.guinnessworldrecords.com/world-records/419506-first-videogame-franchise-store",
-   "photo": "pokecenter-v3.svg"
+   "photo": "pokecenter-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "pcsingapore",
@@ -296,7 +328,8 @@
    "title": "Singapore has the first permanent Pokémon Center outside Japan",
    "fact": "Pokémon Center Singapore opened inside Jewel Changi Airport on 17 April 2019. It was the first permanent Pokémon Center outside Japan. The next one abroad, in Taipei, did not open until December 2023.",
    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Center",
-   "photo": "pcsingapore-v3.svg"
+   "photo": "pcsingapore-v3.svg",
+   "bg": "#2f9e44"
   },
   {
    "id": "missingno",
@@ -305,7 +338,8 @@
    "title": "A glitch could copy your items",
    "fact": "In Red and Blue, a trick on the east coast of Cinnabar Island could bring out a glitch called MissingNo. Meeting it added 128 to whatever item sat in the sixth slot of your bag. Players used it to pile up Rare Candies and Master Balls.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch",
-   "photo": "missingno-v3.svg"
+   "photo": "missingno-v3.svg",
+   "bg": "#495057"
   },
   {
    "id": "wizards",
@@ -314,7 +348,8 @@
    "title": "The maker of Magic printed the first English cards",
    "fact": "From 1999 to 2003, Wizards of the Coast, the makers of Magic: The Gathering, published English Pokémon cards. The rights then moved to The Pokémon Company, starting with EX Ruby & Sapphire in June 2003.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Wizards_of_the_Coast",
-   "photo": "wizards-v3.svg"
+   "photo": "wizards-v3.svg",
+   "bg": "#343a40"
   },
   {
    "id": "skyridge",
@@ -323,7 +358,8 @@
    "title": "Skyridge only got one print run",
    "fact": "Skyridge was the last set Wizards of the Coast made. Because its licence ended, the set was printed only once. That short supply is a big reason sealed Skyridge and its Crystal cards cost so much today.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Wizards_of_the_Coast",
-   "photo": "skyridge-v3.svg"
+   "photo": "skyridge-v3.svg",
+   "bg": "#1971c2"
   },
   {
    "id": "hasbro",
@@ -332,7 +368,8 @@
    "title": "Pokémon helped sell a company for $325 million",
    "fact": "In a few years, Pokémon cards earned Wizards of the Coast more than Magic did in its first ten. In September 1999, toy giant Hasbro bought Wizards for US$325 million, largely because of the Pokémon licence.",
    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
-   "photo": "hasbro-v3.svg"
+   "photo": "hasbro-v3.svg",
+   "bg": "#343a40"
   },
   {
    "id": "shining",
@@ -341,7 +378,8 @@
    "title": "The first shiny cards were a fish and its dragon",
    "fact": "Shining cards show a Pokémon in its rare alternate colours. The first two were Shining Magikarp and Shining Gyarados, secret cards in Neo Revelation in 2001, probably because the red Gyarados was famous from Gold and Silver.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Shining_Pok%C3%A9mon_(TCG)",
-   "photo": "shining-v3.svg"
+   "photo": "shining-v3.svg",
+   "bg": "#1971c2"
   },
   {
    "id": "redgyarados",
@@ -350,7 +388,8 @@
    "title": "One shiny was guaranteed for years",
    "fact": "Gold and Silver have a red Gyarados waiting at the Lake of Rage. For more than a decade it was the only Shiny Pokémon every player was sure to meet. That only changed with Black 2 and White 2.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Shining_Gyarados_(Neo_Revelation_65)",
-   "photo": "redgyarados-v3.svg"
+   "photo": "redgyarados-v3.svg",
+   "bg": "#1971c2"
   },
   {
    "id": "snap",
@@ -359,7 +398,8 @@
    "title": "Players' own photos became real cards",
    "fact": "In 1999 Japan ran contests for the best shots taken in Pokémon Snap on the Nintendo 64. Ten winning photos were printed as real cards, with the player's name where the artist's name usually goes. Only 15 or 20 copies of each were made.",
    "source": "https://www.fanaticscollect.com/premier/faadf5d8-457e-11f0-9585-020a9b0b0301/1999-pokemon-japanese-64-mario-stadium-best-photo-contest-articuno-144-bgs-85",
-   "photo": "snap-v3.svg"
+   "photo": "snap-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "pogo",
@@ -368,7 +408,8 @@
    "title": "Pokémon GO made $206.5 million in its first month",
    "fact": "Pokémon GO launched on 6 July 2016 and grossed US$206.5 million in its first month, a Guinness world record. It passed $100 million in just 20 days. Japan only got the game halfway through that first month.",
    "source": "https://www.guinnessworldrecords.com/news/2016/8/pokemon-go-catches-five-world-records-439327",
-   "photo": "pogo-v3.svg"
+   "photo": "pogo-v3.svg",
+   "bg": "#2f9e44"
   },
   {
    "id": "ereader",
@@ -377,7 +418,8 @@
    "title": "Some cards could be scanned into a Game Boy",
    "fact": "Expedition (2002) was the first English set with dot code strips. Swiping a card through the Nintendo e-Reader on a Game Boy Advance unlocked Pokédex entries, sounds or even mini-games.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Nintendo_e-Reader",
-   "photo": "ereader-v3.svg"
+   "photo": "ereader-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "legendary",
@@ -386,7 +428,8 @@
    "title": "Reverse holos started with Legendary Collection",
    "fact": "Legendary Collection, from May 2002, reprinted favourites from the first four sets. It was the first Pokémon set with reverse holos, where the shine covers the card but not the art. Its fireworks foil pattern has never been used again.",
    "source": "https://www.beckett.com/news/the-five-most-valuable-cards-in-pokemons-legendary-collection-set/",
-   "photo": "legendary-v3.svg"
+   "photo": "legendary-v3.svg",
+   "bg": "#e8590c"
   },
   {
    "id": "base2",
@@ -395,7 +438,8 @@
    "title": "Base Set 2 has no 1st Edition cards",
    "fact": "Base Set 2 came out in February 2000 and was made of reprints from Base Set and Jungle. Because every card was a reprint, it never had a 1st Edition run. It was also the first English set to use the cosmos holo pattern.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Base_Set_2_(TCG)",
-   "photo": "base2-v3.svg"
+   "photo": "base2-v3.svg",
+   "bg": "#2f9e44"
   },
   {
    "id": "machamp",
@@ -404,7 +448,8 @@
    "title": "Every Base Set Machamp has the 1st Edition stamp",
    "fact": "Base Set Machamp was never in booster packs. It came only in the 2-Player Starter Set, and every copy carries the 1st Edition stamp. There is no Base Set Machamp without it.",
    "source": "https://cardcodex.com/blog/what-are-shadowless-pokemon-cards/",
-   "photo": "machamp-v3.svg"
+   "photo": "machamp-v3.svg",
+   "bg": "#c92a2a"
   },
   {
    "id": "carddass",
@@ -413,7 +458,8 @@
    "title": "Pokémon cards came out before the card game",
    "fact": "In September 1996, Bandai sold Pokémon Carddass cards from vending machines in Japan. That was a month before the official card game launched on 20 October 1996. Collectors count them as the oldest Pokémon cards.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Base_Set_(TCG)",
-   "photo": "carddass-v3.svg"
+   "photo": "carddass-v3.svg",
+   "bg": "#e8a400"
   },
   {
    "id": "firespin",
@@ -422,7 +468,8 @@
    "title": "Base Set Charizard hit harder than any other card",
    "fact": "Charizard's Fire Spin did 100 damage, more than any other card in the original Base Set. That power made it the card every kid on the playground wanted.",
    "source": "https://www.fanaticscollect.com/premier/6eb971f4-e911-11ed-aa85-0a58a9feac02",
-   "photo": "firespin-v3.svg"
+   "photo": "firespin-v3.svg",
+   "bg": "#e8590c"
   },
   {
    "id": "familytrophy",
@@ -431,7 +478,8 @@
    "title": "There was a tournament for parents and kids",
    "fact": "In May 1998 Japan held the Kangaskhan Parent/Child Mega Battle, where kids played in teams with a parent. The prize was a special Kangaskhan card, a nod to the Pokémon that carries its baby in a pouch. It is now one of the rarest promo cards.",
    "source": "https://www.cgccomics.com/news/article/9003/rare-pokemon-trophy-cards/",
-   "photo": "familytrophy-v3.svg"
+   "photo": "familytrophy-v3.svg",
+   "bg": "#868e96"
   },
   {
    "id": "pcny",
@@ -440,7 +488,8 @@
    "title": "New York had a Pokémon Center back in 2001",
    "fact": "Nintendo opened a Pokémon Center at Rockefeller Center in New York on 16 November 2001. It was the first Pokémon Center outside Japan. It later turned into Nintendo World, a general Nintendo store.",
    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Center",
-   "photo": "pcny-v3.svg"
+   "photo": "pcny-v3.svg",
+   "bg": "#343a40"
   },
   {
    "id": "newtypes",
@@ -449,7 +498,8 @@
    "title": "Dark and Steel types were added to fix battles",
    "fact": "Gold and Silver, first shown at Nintendo Space World in 1997, added two new types: Dark and Steel. They were meant to balance battles, where Psychic Pokémon had ruled Red and Blue. Umbreon was one of the first Dark types.",
    "source": "https://en.wikipedia.org/wiki/List_of_generation_II_Pok%C3%A9mon",
-   "photo": "newtypes-v3.svg"
+   "photo": "newtypes-v3.svg",
+   "bg": "#343a40"
   }
  ]
 }
