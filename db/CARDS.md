@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 67198 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 67393 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5962,22 +5962,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 4 sales, newest 2026-07-20 at $1,400
 
 ## 1999 Pokémon Base Set 1st Edition Hitmonchan #7/102 Holo
-`hitmonchan-base-set-1st-edition-holo-7` · checked 2026-12-03 · Alt, Fanatics
+`hitmonchan-base-set-1st-edition-holo-7` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/645a4bd6-6d0f-49d0-9cec-29c345f68136/external
 > ⚠️ PSA 5 sale of $31 on 2025-11-17 is far from the usual $365 (left out of the price)
 > ⚠️ PSA 1 sells above PSA 4 ($496 vs $295): check those sales are this card and grade
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $31,200
-- **PSA 9**: 29 sales, newest 2026-11-01 at $3,400
-- **PSA 8**: 16 sales, newest 2026-09-21 at $1,100
-- **PSA 7**: 4 sales, newest 2026-10-14 at $900
-- **PSA 6**: 7 sales, newest 2026-11-18 at $430
+- **PSA 10**: 11 sales, newest 2026-11-22 at $31,200
+- **PSA 9**: 34 sales, newest 2026-11-29 at $3,380
+- **PSA 8**: 22 sales, newest 2026-12-07 at $1,216
+- **PSA 7**: 15 sales, newest 2026-12-06 at $561
+- **PSA 6**: 20 sales, newest 2026-12-07 at $600
 - **PSA 5**: 31 sales, newest 2026-11-29 at $378
-- **PSA 4**: 12 sales, newest 2026-07-07 at $240
-- **PSA 3**: 9 sales, newest 2026-10-08 at $400
+- **PSA 4**: 21 sales, newest 2026-12-07 at $360
+- **PSA 3**: 10 sales, newest 2026-10-08 at $400
 - **PSA 2**: 4 sales, newest 2026-10-26 at $275
-- **PSA 1**: 4 sales, newest 2026-09-10 at $372
-- **CGC 7**: 1 sale, newest 2026-11-23 at $300
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $372
+- **PSA 1**: 5 sales, newest 2026-09-10 at $372
+- **BGS 9.5**: 2 sales, newest 2026-06-07 at $4,320
+- **BGS 9**: 4 sales, newest 2026-04-14 at $1,394
+- **BGS 8.5**: 6 sales, newest 2026-11-30 at $532
+- **BGS 8**: 2 sales, newest 2026-01-31 at $700
+- **PSA 8.5**: 2 sales, newest 2026-09-08 at $1,111
 
 ## 1999 Pokémon Base Set 1st Edition Magneton #9/102 Holo
 `magneton-base-set-1st-edition-holo-9` · checked 2026-12-07 · Alt, Fanatics
@@ -6086,26 +6089,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $372
 
 ## 1999 Pokémon Base Set 1st Edition Poliwrath #13/102 Holo
-`poliwrath-base-set-1st-edition-holo-13` · checked 2026-12-03 · Alt, Fanatics, eBay (3-year), Goldin, Heritage
+`poliwrath-base-set-1st-edition-holo-13` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Goldin, Heritage, https://alt.xyz/itm/618fbada-df45-4c83-b414-d1addb36f2ea/external
 
-- **PSA 10**: 5 sales, newest 2026-11-08 at $22,468
-- **PSA 9**: 7 sales, newest 2026-11-22 at $2,980
-- **PSA 8**: 6 sales, newest 2026-11-15 at $1,250
-- **PSA 7**: 6 sales, newest 2026-11-21 at $620
-- **PSA 6**: 4 sales, newest 2026-11-13 at $500
-- **PSA 5**: 1 sale, newest 2026-04-29 at $375
-- **PSA 4**: 2 sales, newest 2026-11-16 at $252
-- **PSA 3**: 10 sales, newest 2026-08-15 at $360
-- **PSA 2**: 1 sale, newest 2026-09-10 at $305
-- **PSA 1**: 2 sales, newest 2026-01-18 at $341
-- **CGC 9**: 3 sales, newest 2025-11-05 at $1,062
-- **CGC 8.5**: 1 sale, newest 2026-01-14 at $781
-- **CGC 8**: 2 sales, newest 2024-12-11 at $375
-- **CGC 7**: 2 sales, newest 2026-03-16 at $332
-- **CGC 4.5**: 1 sale, newest 2025-06-25 at $119
-- **CGC 5.5**: 1 sale, newest 2025-01-03 at $201
-- **CGC 6.5**: 3 sales, newest 2026-03-04 at $275
-- **CGC 7.5**: 1 sale, newest 2026-01-28 at $475
+- **PSA 10**: 14 sales, newest 2026-11-01 at $29,400
+- **PSA 9**: 15 sales, newest 2026-11-30 at $2,800
+- **PSA 8**: 15 sales, newest 2026-11-30 at $1,200
+- **PSA 7**: 17 sales, newest 2026-11-30 at $900
+- **PSA 6**: 18 sales, newest 2026-11-28 at $547
+- **PSA 5**: 15 sales, newest 2026-12-02 at $440
+- **PSA 4**: 13 sales, newest 2026-11-18 at $248
+- **PSA 3**: 9 sales, newest 2026-08-15 at $360
+- **PSA 2**: 4 sales, newest 2026-09-10 at $305
+- **PSA 1**: 3 sales, newest 2026-08-25 at $300
+- **CGC 10**: 2 sales, newest 2026-10-25 at $4,080
+- **CGC 9.5**: 1 sale, newest 2026-01-06 at $1,600
+- **CGC 9**: 7 sales, newest 2026-10-15 at $1,499
+- **CGC 8.5**: 10 sales, newest 2026-11-01 at $861
+- **CGC 8**: 7 sales, newest 2026-11-08 at $552
+- **CGC 7**: 5 sales, newest 2026-09-17 at $670
+- **BGS 9**: 2 sales, newest 2026-05-31 at $1,662
+- **BGS 8.5**: 3 sales, newest 2026-11-30 at $676
+- **BGS 8**: 1 sale, newest 2026-07-19 at $570
+- **BGS 5**: 1 sale, newest 2026-08-12 at $276
+- **BGS 7**: 1 sale, newest 2026-10-18 at $630
+- **CGC 3.5**: 1 sale, newest 2026-12-05 at $250
+- **CGC 4**: 1 sale, newest 2026-08-20 at $300
+- **CGC 4.5**: 2 sales, newest 2026-03-09 at $330
+- **CGC 5**: 2 sales, newest 2026-09-28 at $499
+- **CGC 5.5**: 4 sales, newest 2026-10-04 at $420
+- **CGC 6.5**: 6 sales, newest 2026-09-01 at $515
+- **CGC 7.5**: 3 sales, newest 2026-08-17 at $500
+- **PSA 8.5**: 1 sale, newest 2025-12-17 at $610
 
 ## 1999 Pokémon Base Set 1st Edition Raichu #14/102 Holo
 `raichu-base-set-1st-edition-holo-14` · checked 2026-12-03 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
