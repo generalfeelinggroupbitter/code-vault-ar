@@ -3296,3 +3296,6 @@ kabutops-fossil-unlimited-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales 
 muk-fossil-unlimited-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 285 from Alt; pop 50 grades
 omanyte-japanese-fossil-138 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 75 from Alt; pop 33 grades
 hitmonlee-fossil-unlimited-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 228 from Alt; pop 52 grades
+raichu-base-set-2-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 42 sales of the last 12 months with 198 from Alt; pop 36 grades
+alakazam-base-set-2-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 214 from Alt; pop 34 grades
+poliwrath-base-set-2-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 222 from Alt; pop 37 grades
