@@ -3117,3 +3117,4 @@ electrode-japanese-base-set-no-rarity-101 | ONEREAD-DONE | 2026-12-08 | replaced
 pokemoncenter-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 57 from Alt; pop 24 grades
 chansey-japanese-base-set-113-holo | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 299 from Alt; pop 45 grades
 lightningenergy-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 72 from Alt; pop 24 grades
+devolutionspray-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 31 from Alt; pop 26 grades

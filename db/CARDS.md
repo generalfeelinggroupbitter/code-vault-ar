@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 64551 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 64580 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1378,10 +1378,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $51
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Devolution Spray
-`devolutionspray-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
+`devolutionspray-japanese-base-set-no-rarity` · checked 2026-12-08 · Alt, Goldin, https://alt.xyz/itm/6c4b8bcf-adbb-4015-be48-49a46f4b678f/external
 
-- **PSA 7**: 1 sale, newest 2026-10-06 at $250
-- **CGC 6**: 1 sale, newest 2026-10-14 at $190
+- **PSA 10**: 4 sales, newest 2026-09-15 at $1,158
+- **PSA 9**: 8 sales, newest 2026-11-12 at $54
+- **PSA 8**: 4 sales, newest 2026-09-20 at $22
+- **PSA 7**: 2 sales, newest 2026-09-11 at $30
+- **CGC 10**: 1 sale, newest 2026-10-13 at $180
+- **CGC 9.5**: 1 sale, newest 2026-05-03 at $60
+- **CGC 8.5**: 4 sales, newest 2026-10-26 at $15
+- **CGC 8**: 1 sale, newest 2026-11-29 at $11
+- **CGC 5.5**: 1 sale, newest 2026-11-19 at $4
+- **CGC 7.5**: 1 sale, newest 2026-11-27 at $6
+- **CGC Authentic**: 2 sales, newest 2026-02-28 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $527
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Dewgong #087
 `dewgong-japanese-base-set-no-rarity-87` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/21fdb1e1-904c-4fb1-8c04-022ce6a556a1/external
