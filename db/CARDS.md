@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 58273 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 58644 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -889,24 +889,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-09 at $20
 
 ## 1996 Pokémon Japanese Base Set Mewtwo #150 Holo
-`mewtwo-japanese-base-set-150-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Heritage
+`mewtwo-japanese-base-set-150-holo` · checked 2026-12-08 · Alt, Fanatics Collect, Heritage, https://alt.xyz/itm/833b041a-2ad2-4411-813e-60cc98deb7e6/external
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $3,720
-- **PSA 9**: 3 sales, newest 2026-11-30 at $470
-- **PSA 8**: 1 sale, newest 2026-11-30 at $180
-- PSA 7: *none found*
-- **PSA 6**: 1 sale, newest 2026-11-28 at $70
-- **PSA 5**: 1 sale, newest 2026-11-16 at $91
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 3 sales, newest 2026-10-28 at $812
-- **CGC 8**: 1 sale, newest 2026-11-30 at $152
-- **BGS 8.5**: 1 sale, newest 2026-11-23 at $126
+- **PSA 10**: 51 sales, newest 2026-12-07 at $3,800
+- **PSA 9**: 50 sales, newest 2026-12-02 at $475
+- **PSA 8**: 50 sales, newest 2026-12-07 at $143
+- **PSA 7**: 43 sales, newest 2026-11-24 at $113
+- **PSA 6**: 15 sales, newest 2026-11-27 at $70
+- **PSA 5**: 14 sales, newest 2026-11-15 at $91
+- **PSA 4**: 16 sales, newest 2026-11-23 at $80
+- **PSA 3**: 8 sales, newest 2026-11-14 at $102
+- **PSA 2**: 7 sales, newest 2026-11-14 at $102
+- **PSA 1**: 16 sales, newest 2026-12-06 at $53
+- **CGC 10**: 16 sales, newest 2026-11-24 at $945
+- **CGC 9.5**: 1 sale, newest 2026-06-21 at $348
+- **CGC 9**: 17 sales, newest 2026-11-23 at $350
+- **CGC 8.5**: 12 sales, newest 2026-12-06 at $77
+- **CGC 8**: 10 sales, newest 2026-11-30 at $152
+- **CGC 7**: 2 sales, newest 2026-11-06 at $86
+- **BGS 9.5**: 5 sales, newest 2026-10-31 at $1,225
+- **BGS 9**: 5 sales, newest 2026-10-29 at $377
+- **BGS 8.5**: 5 sales, newest 2026-11-29 at $103
+- **BGS 8**: 2 sales, newest 2026-07-23 at $126
 - Raw: *none found*
-- **CGC 3.5**: 1 sale, newest 2026-11-09 at $47
-- **CGC 6**: 1 sale, newest 2026-11-09 at $53
+- **BGS 4.5**: 1 sale, newest 2026-03-14 at $59
+- **BGS 7**: 1 sale, newest 2026-10-16 at $64
+- **CGC 3**: 2 sales, newest 2026-11-08 at $41
+- **CGC 3.5**: 2 sales, newest 2026-11-08 at $47
+- **CGC 4**: 2 sales, newest 2026-11-03 at $45
+- **CGC 4.5**: 4 sales, newest 2026-10-29 at $66
+- **CGC 5**: 2 sales, newest 2026-10-20 at $40
+- **CGC 5.5**: 4 sales, newest 2026-12-05 at $90
+- **CGC 6**: 6 sales, newest 2026-11-08 at $53
+- **CGC 6.5**: 3 sales, newest 2026-10-11 at $65
+- **CGC 7.5**: 6 sales, newest 2026-11-28 at $120
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $28
+- **CGC Pristine 10**: 6 sales, newest 2026-09-24 at $5,500
+- **PSA 6.5**: 1 sale, newest 2026-05-05 at $200
+- **PSA Authentic**: 1 sale, newest 2026-08-29 at $1,725
 
 ## 1996 Pokémon Japanese Base Set Nidoking #034 Holo
 `nidoking-japanese-base-set-34-holo` · checked 2026-12-03 · Fanatics Collect
