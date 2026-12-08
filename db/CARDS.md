@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54969 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3025 cards, 55018 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21417,6 +21417,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `gallade-4-lv-x-japanese-half-deck-holo` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-10-16 at $70
+
+## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 Lv.X #4 Holo 1st Edition
+`infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4` · checked 2026-12-08 · -
+
+- **PSA 10**: 31 sales, newest 2026-12-06 at $1,025
+- **PSA 9**: 13 sales, newest 2026-11-30 at $270
+- **PSA 8**: 5 sales, newest 2026-12-04 at $203
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Charizard #92 Holo
 `charizard-japanese-intense-fight-in-the-destroyed-sky-92-holo` · checked 2026-12-07 · -
