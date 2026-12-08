@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54732 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54740 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21125,9 +21125,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-04-21 at $120
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Sableye #48 Reverse Holo
-`sableye-stormfront-reverse-holo-48` · checked 2026-12-07 · -
+`sableye-stormfront-reverse-holo-48` · checked 2026-12-08 · -
 
-- **PSA 8**: 1 sale, newest 2026-11-07 at $100
+- **PSA 9**: 2 sales, newest 2026-11-19 at $967
+- **PSA 8**: 3 sales, newest 2026-11-07 at $100
+- **CGC 10**: 1 sale, newest 2026-09-14 at $78
+- **CGC 9**: 2 sales, newest 2026-10-11 at $106
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $70
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Salamence #24 Reverse Holo
 `salamence-stormfront-reverse-holo-24` · checked 2026-12-08 · -
