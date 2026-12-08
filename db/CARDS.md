@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 68347 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 68402 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5761,16 +5761,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Base Set 1st Edition Alakazam #1/102 Holo
 `alakazam-base-set-1st-edition-holo-1` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Heritage, https://alt.xyz/itm/9cf98842-8a4a-4ac0-ae20-7e2363b13fa8/external
 
-- **PSA 10**: 15 sales, newest 2026-11-19 at $43,800
-- **PSA 9**: 26 sales, newest 2026-11-29 at $5,160
+- **PSA 10**: 20 sales, newest 2026-11-19 at $43,800
+- **PSA 9**: 29 sales, newest 2026-11-29 at $5,160
 - **PSA 8**: 22 sales, newest 2026-11-26 at $2,654
-- **PSA 7**: 12 sales, newest 2026-12-03 at $1,100
+- **PSA 7**: 17 sales, newest 2026-12-03 at $1,100
 - **PSA 6**: 13 sales, newest 2026-12-05 at $1,094
 - **PSA 5**: 15 sales, newest 2026-11-29 at $760
-- **PSA 4**: 10 sales, newest 2026-12-06 at $682
-- **PSA 3**: 7 sales, newest 2026-11-28 at $475
-- **PSA 2**: 2 sales, newest 2026-11-01 at $450
-- **PSA 1**: 2 sales, newest 2026-12-06 at $482
+- **PSA 4**: 14 sales, newest 2026-12-06 at $682
+- **PSA 3**: 12 sales, newest 2026-11-28 at $475
+- **PSA 2**: 4 sales, newest 2026-11-01 at $450
+- **PSA 1**: 7 sales, newest 2026-12-06 at $482
 - **CGC 10**: 4 sales, newest 2025-08-16 at $9,011
 - **CGC 9.5**: 4 sales, newest 2026-10-25 at $3,349
 - **CGC 9**: 12 sales, newest 2026-10-07 at $3,100
@@ -5794,7 +5794,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 12 sales, newest 2026-11-08 at $1,110
 - **CGC Authentic**: 3 sales, newest 2026-08-09 at $5,915
 - **CGC Pristine 10**: 1 sale, newest 2026-10-02 at $43,666
-- **PSA 4.5**: 1 sale, newest 2026-08-02 at $818
+- **PSA 4.5**: 2 sales, newest 2026-08-02 at $818
 - **PSA 6.5**: 1 sale, newest 2026-10-07 at $1,351
 - **PSA 8.5**: 1 sale, newest 2026-09-05 at $2,175
 
@@ -5842,16 +5842,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Base Set 1st Edition Chansey #3/102 Holo
 `chansey-base-set-1st-edition-holo-3` · checked 2026-12-08 · Alt, Fanatics, eBay, Goldin, Heritage, https://alt.xyz/itm/72543d9b-42fa-41d5-8b47-cf9292d2d3b7/external
 
-- **PSA 10**: 5 sales, newest 2026-11-12 at $276,001
-- **PSA 9**: 29 sales, newest 2026-12-06 at $3,260
+- **PSA 10**: 7 sales, newest 2026-11-12 at $276,001
+- **PSA 9**: 33 sales, newest 2026-12-06 at $3,260
 - **PSA 8**: 16 sales, newest 2026-11-24 at $2,025
 - **PSA 7**: 22 sales, newest 2026-12-06 at $1,000
 - **PSA 6**: 15 sales, newest 2026-11-28 at $370
 - **PSA 5**: 16 sales, newest 2026-12-07 at $330
-- **PSA 4**: 11 sales, newest 2026-12-07 at $320
-- **PSA 3**: 4 sales, newest 2026-10-25 at $348
-- **PSA 2**: 3 sales, newest 2026-11-27 at $225
-- **PSA 1**: 5 sales, newest 2026-11-15 at $276
+- **PSA 4**: 15 sales, newest 2026-12-07 at $320
+- **PSA 3**: 8 sales, newest 2026-10-25 at $348
+- **PSA 2**: 6 sales, newest 2026-11-27 at $225
+- **PSA 1**: 13 sales, newest 2026-11-15 at $276
 - **CGC 10**: 7 sales, newest 2026-10-18 at $12,000
 - **CGC 9**: 11 sales, newest 2026-11-17 at $2,850
 - **CGC 8.5**: 12 sales, newest 2026-11-29 at $1,100

@@ -3148,3 +3148,6 @@ blastoise-base-set-shadowless-holo-2 | ONEREAD-DONE | 2026-12-08 | replaced 27 s
 magneton-base-set-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 187 from Alt; pop 38 grades
 ninetales-base-set-shadowless-holo-12 | ONEREAD-DONE | 2026-12-08 | replaced 31 sales of the last 12 months with 208 from Alt; pop 52 grades
 blastoise-base-set-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-08 | replaced 27 sales of the last 12 months with 293 from Alt; pop 53 grades
+charizard-disco-holo-test-print-4 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 4 from Alt; pop 6 grades
+alakazam-base-set-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-08 | replaced 177 sales of the last 12 months with 207 from Alt; pop 44 grades
+chansey-base-set-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 202 sales of the last 12 months with 227 from Alt; pop 51 grades
