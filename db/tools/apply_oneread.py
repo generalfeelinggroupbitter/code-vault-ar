@@ -9,7 +9,7 @@
 import json, sys, os, time, datetime as dt
 # OWNER STOP (8 Dec 2026 18:45): two Miner shifts were running at once and redoing the same cards (they share /tmp/shift_start on the Mac).
 # Every save is refused until 19:05 so both stop; the 19:06 shift then runs alone.
-if time.time() < 1796728200 and "--owner" not in sys.argv:
+if time.time() < 1796727900 and "--owner" not in sys.argv:
     sys.exit("STOP: the owner stopped all Miner shifts until 19:05 (two were running at once). Do NOT save this card. Commit and push what is already saved, close the browser tab, and end the shift now with STOPPED BECAUSE: owner stopped the shift.")
 cid, data = sys.argv[1], sys.argv[2]
 url = sys.argv[3] if len(sys.argv) > 3 else ""
