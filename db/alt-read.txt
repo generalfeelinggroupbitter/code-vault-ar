@@ -2651,3 +2651,13 @@ umbreon-undaunted-reverse-holo-10 | CGC 9 | ALT-READ | 2026-12-08
 umbreon-undaunted-reverse-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08 (newest sale Oct 2025, older than 12 months)
 umbreon-undaunted-reverse-holo-10 | CGC 8 | ALT-READ | 2026-12-08 (no sales)
 umbreon-undaunted-reverse-holo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+umbreon-undaunted-german-holo-10 | BGS 9.5 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-german-holo-10 | BGS 9 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-german-holo-10 | BGS 8.5 | ALT-READ | 2026-12-08 (only a 2024 sale)
+umbreon-undaunted-german-holo-10 | BGS 8 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-german-holo-10 | CGC 10 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-german-holo-10 | CGC 9.5 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-german-holo-10 | CGC 9 | ALT-READ | 2026-12-08
+umbreon-undaunted-german-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08 (only a 2024 sale)
+umbreon-undaunted-german-holo-10 | CGC 8 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-german-holo-10 | ALT-DONE | 2026-12-08 (no PSA grades exist; all BGS and CGC chips read)

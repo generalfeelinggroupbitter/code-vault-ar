@@ -1,0 +1,30 @@
+{
+ "id": "umbreon-undaunted-german-holo-10",
+ "name": "2010 Pokémon Heartgold & Soulsilver Undaunted German #10 Umbreon Holo",
+ "game": "pokemon",
+ "lang": "de",
+ "nonHolo": false,
+ "match": [
+  "UMBREON",
+  "UNDAUNTED",
+  "GERMAN"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "SWIRL"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt"
+ ],
+ "asOf": "2026-12-08",
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "CGC 9",
+   "usd": 306.0,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ]
+}
