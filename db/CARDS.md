@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3050 cards, 56812 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3051 cards, 56845 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21803,6 +21803,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-02-01 at $80
 - **PSA 9**: 1 sale, newest 2026-06-04 at $90
+
+## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Phanpy #9/L-P Holo
+`phanpy-japanese-hgss-campaign-promo-holo-9` · checked 2026-12-08 · -
+
+- **PSA 10**: 26 sales, newest 2026-12-04 at $380
+- **PSA 9**: 5 sales, newest 2026-10-04 at $82
+- **PSA 8**: 2 sales, newest 2026-10-31 at $76
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Totodile #7/L-P Holo
 `totodile-japanese-hgss-campaign-promo-holo-7` · checked 2026-12-05 · -
