@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3046 cards, 56522 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3047 cards, 56619 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22272,6 +22272,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-12-04 at $300
 - **CGC 9**: 3 sales, newest 2026-12-06 at $168
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $355
+
+## 2010 Pokémon HeartGold & SoulSilver Triumphant Magnezone #96 Holo
+`magnezone-heartgold-soulsilver-triumphant-96-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 30 sales, newest 2026-11-29 at $2,520
+- **PSA 9**: 33 sales, newest 2026-11-15 at $405
+- **PSA 8**: 16 sales, newest 2026-10-10 at $350
+- **CGC 10**: 4 sales, newest 2026-10-04 at $565
+- **CGC 9.5**: 1 sale, newest 2026-04-09 at $75
+- **CGC 9**: 7 sales, newest 2026-10-01 at $150
+- **CGC 8.5**: 2 sales, newest 2026-09-19 at $53
+- **CGC 8**: 4 sales, newest 2026-06-21 at $66
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant Mew #97 Holo
 `mew-triumphant-97-holo` · checked 2026-12-07 · -
