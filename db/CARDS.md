@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 62264 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 62280 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1290,10 +1290,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-06-10 at $350
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Clefairy Doll
-`clefairydoll-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
+`clefairydoll-japanese-base-set-no-rarity` · checked 2026-12-08 · Alt, Goldin, https://alt.xyz/itm/dd2f5ab7-af0d-45aa-be59-d63573ef018c/external
 
-- **PSA 8**: 2 sales, newest 2026-10-14 at $960
+- **PSA 9**: 1 sale, newest 2026-07-06 at $1,142
+- **PSA 8**: 6 sales, newest 2026-10-14 at $960
 - **PSA 6**: 1 sale, newest 2026-11-15 at $253
+- **PSA 4**: 1 sale, newest 2026-06-14 at $130
+- **CGC 8.5**: 2 sales, newest 2026-01-01 at $138
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Computer Search
 `computersearch-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
@@ -1365,15 +1368,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $80
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Double Colorless Energy
-`doublecolorlessenergy-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+`doublecolorlessenergy-japanese-base-set-no-rarity` · checked 2026-12-08 · Fanatics Collect, https://alt.xyz/itm/43c0572a-7214-4d77-bf0d-394706510fa5/external
 
 - PSA 10: *none found*
-- **PSA 9**: 1 sale, newest 2026-11-02 at $930
-- PSA 8: *none found*
-- PSA 7: *none found*
-- PSA 6: *none found*
+- **PSA 9**: 4 sales, newest 2026-11-01 at $930
+- **PSA 8**: 2 sales, newest 2026-06-29 at $450
+- **PSA 7**: 1 sale, newest 2026-06-14 at $150
+- **PSA 6**: 1 sale, newest 2026-04-24 at $115
 - PSA 5: *none found*
-- PSA 4: *none found*
+- **PSA 4**: 1 sale, newest 2026-11-13 at $100
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*

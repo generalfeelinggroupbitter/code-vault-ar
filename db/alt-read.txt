@@ -3085,3 +3085,5 @@ farfetchd-japanese-base-set-no-rarity-83 | ONEREAD-DONE | 2026-12-08 | replaced 
 magneton-japanese-base-set-82-holo | ONEREAD-DONE | 2026-12-08 | replaced 12 sales of the last 12 months with 253 from Alt; pop 44 grades
 ivysaur-japanese-base-set-no-rarity-2 | ONEREAD-DONE | 2026-12-08 | replaced 19 sales of the last 12 months with 47 from Alt; pop 23 grades
 dragonair-japanese-base-set-no-rarity-148 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 19 from Alt; pop 12 grades
+clefairydoll-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 11 from Alt; pop 15 grades
+doublecolorlessenergy-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 9 from Alt; pop 11 grades
