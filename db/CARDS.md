@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 58644 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 58774 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1991,15 +1991,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwag #060
-`poliwag-japanese-base-set-no-rarity-60` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`poliwag-japanese-base-set-no-rarity-60` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/ab0c4c87-b439-422c-9e68-b297c71a9326/external
 
-- **PSA 10**: 10 sales, newest 2026-10-19 at $3,840
-- **PSA 9**: 19 sales, newest 2026-08-27 at $260
-- **PSA 8**: 10 sales, newest 2026-10-24 at $172
-- **PSA 7**: 3 sales, newest 2026-10-12 at $128
-- **PSA 6**: 3 sales, newest 2026-09-08 at $88
+- **PSA 10**: 42 sales, newest 2026-12-06 at $250
+- **PSA 9**: 39 sales, newest 2026-12-06 at $29
+- **PSA 8**: 18 sales, newest 2026-12-06 at $14
+- **PSA 7**: 7 sales, newest 2026-11-02 at $9
+- **PSA 6**: 3 sales, newest 2026-08-27 at $17
+- **CGC 10**: 22 sales, newest 2026-11-24 at $34
+- **CGC 9.5**: 4 sales, newest 2026-11-22 at $18
+- **CGC 9**: 12 sales, newest 2026-11-15 at $12
+- **CGC 8.5**: 11 sales, newest 2026-11-10 at $10
+- **CGC 8**: 7 sales, newest 2026-11-11 at $7
 - **CGC 7**: 1 sale, newest 2023-12-11 at $14
-- **CGC 6**: 2 sales, newest 2025-12-08 at $14
+- **CGC 6**: 2 sales, newest 2026-10-04 at $7
+- **CGC 6.5**: 2 sales, newest 2026-05-15 at $1
+- **CGC 7.5**: 3 sales, newest 2026-11-11 at $5
+- **CGC Authentic**: 4 sales, newest 2026-11-22 at $203
+- **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $84
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwhirl #061
 `poliwhirl-japanese-base-set-no-rarity-61` · checked 2026-12-03 · Heritage, Alt

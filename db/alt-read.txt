@@ -3046,3 +3046,4 @@ vulpix-japanese-base-set-no-rarity-37 | ONEREAD-DONE | 2026-12-08 | replaced 24 
 sandshrew-japanese-base-set-no-rarity-27 | ONEREAD-DONE | 2026-12-08 | replaced 21 sales of the last 12 months with 48 from Alt; pop 27 grades
 onix-japanese-base-set-no-rarity-95 | ONEREAD-DONE | 2026-12-08 | replaced 15 sales of the last 12 months with 42 from Alt; pop 12 grades
 mewtwo-japanese-base-set-150-holo | ONEREAD-DONE | 2026-12-08 | replaced 14 sales of the last 12 months with 385 from Alt; pop 49 grades
+poliwag-japanese-base-set-no-rarity-60 | ONEREAD-DONE | 2026-12-08 | replaced 17 sales of the last 12 months with 147 from Alt; pop 30 grades
