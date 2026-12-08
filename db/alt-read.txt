@@ -3536,3 +3536,14 @@ dark-gengar-neo-destiny-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 
 dark-porygon2-neo-destiny-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 79 from Alt; pop 30 grades
 dark-feraligatr-neo-destiny-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 83 from Alt; pop 30 grades
 shining-noctowl-neo-destiny-1st-edition-holo-110 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 102 from Alt; pop 36 grades
+raikou-neo-revelation-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+shining-gyarados-neo-revelation-unlimited-holo-65 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+houndoom-neo-revelation-unlimited-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+entei-neo-revelation-unlimited-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+blissey-neo-revelation-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+shining-charizard-neo-destiny-1st-edition-holo-107 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-espeon-neo-destiny-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+shining-raichu-neo-destiny-1st-edition-holo-111 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+shining-mewtwo-neo-destiny-unlimited-holo-109 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-typhlosion-neo-destiny-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+shining-raichu-neo-destiny-unlimited-holo-111 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
