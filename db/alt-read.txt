@@ -3499,3 +3499,17 @@ wobbuffet-neo-discovery-unlimited-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced
 ho-oh-neo-revelation-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 168 from Alt; pop 45 grades
 ampharos-neo-revelation-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 111 from Alt; pop 33 grades
 delibird-neo-revelation-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 55 from Alt; pop 33 grades
+umbreon-neo-discovery-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+houndoom-neo-discovery-unlimited-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+kabutops-neo-discovery-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+poliwrath-neo-discovery-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+unown-a-neo-discovery-1st-edition-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+wobbuffet-neo-discovery-1st-edition-holo-16 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+forretress-neo-discovery-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+scizor-neo-discovery-unlimited-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+magnemite-neo-discovery-unlimited-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+suicune-neo-revelation-1st-edition-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+celebi-neo-revelation-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+shining-gyarados-neo-revelation-1st-edition-holo-65 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+entei-neo-revelation-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+shining-magikarp-neo-revelation-1st-edition-holo-66 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing

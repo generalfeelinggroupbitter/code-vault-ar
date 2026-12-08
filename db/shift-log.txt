@@ -17,3 +17,4 @@
 02:33 | 03:29 | 55 | 23 | STOPPED BECAUSE: 55 minutes up (3 batches saved 8+8+7; 11 MACHINE-FAIL all 'Alt showed: nothing'; machine slow ~2.5 min/card; 0 strays reported)
 03:33 | 04:29 | 56 | 23 | STOPPED BECAUSE: 55 minutes up
 04:33 | 05:28 | 55 | 8 | STOPPED BECAUSE: 55 minutes up (1 batch of 8 saved; last 6 cards did not save: save_batch printed 'saved ?'; 20 MACHINE-FAIL, mostly Japanese Neo, 'Alt showed: nothing'; 1 stray)
+05:33 | 06:29 | 55 | 12 | STOPPED BECAUSE: 55 minutes up (2 batches 8+4 saved; 14 MACHINE-FAIL all 'Alt showed: nothing', Neo Discovery/Revelation; machine ~3 min/card; 2 strays)
