@@ -12,3 +12,4 @@
 22:56 | 23:51 | 54 | 35 | STOPPED BECAUSE: 55 minutes up
 1796747550 | STOP SWITCH ON (owner 00:33): 23:56 shift stops at its next save; the new shift waits for its log line
 23:56 | 00:34 | 37 | 11 | STOPPED BECAUSE: owner stop (11 cards saved in 2 batches + 1 partial of 3; 14 MACHINE-FAIL, mostly old matcher before the owner's fix)
+00:33 | 01:21 | 45 | 28 | STOPPED BECAUSE: queue empty

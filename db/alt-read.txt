@@ -3321,3 +3321,17 @@ mewtwo-ex-sr-japanese-glory-of-team-rocket-114 | ONEREAD-DONE | 2026-12-09 | rep
 team-rockets-giovanni-destined-rivals-special-illustration-rare-238 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 112 from Alt; pop 22 grades
 mr-mime-jungle-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 236 from Alt; pop 48 grades
 goldeen-japanese-jungle-118 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 73 from Alt; pop 31 grades
+gengar-fossil-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 328 from Alt; pop 48 grades
+articuno-fossil-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 82 sales of the last 12 months with 255 from Alt; pop 47 grades
+gengar-japanese-fossil-94-holo | ONEREAD-DONE | 2026-12-09 | replaced 111 sales of the last 12 months with 330 from Alt; pop 52 grades
+kabutops-fossil-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 233 from Alt; pop 47 grades
+vaporeon-japanese-jungle-134-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+marowak-japanese-jungle-105 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+jolteon-jungle-unlimited-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+jigglypuff-japanese-jungle-39 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+victreebel-jungle-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+kangaskhan-jungle-unlimited-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+clefable-jungle-unlimited-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+hitmonlee-fossil-1st-edition-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+articuno-fossil-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+aerodactyl-fossil-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
