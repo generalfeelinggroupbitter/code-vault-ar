@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 61613 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 61657 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2179,20 +2179,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-18 at $136
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Porygon #137
-`porygon-japanese-base-set-no-rarity-137` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`porygon-japanese-base-set-no-rarity-137` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/6daa4240-a41b-4ea1-9fc8-245bc0159641/external
 
-- **PSA 9**: 12 sales, newest 2026-05-16 at $325
-- **PSA 8**: 7 sales, newest 2026-10-03 at $300
-- **PSA 7**: 3 sales, newest 2026-04-23 at $80
-- **PSA 6**: 2 sales, newest 2026-10-09 at $100
-- **PSA 4**: 1 sale, newest 2026-08-14 at $43
-- **CGC 10**: 2 sales, newest 2026-10-18 at $1,250
-- **CGC 9.5**: 1 sale, newest 2026-10-13 at $135
-- **CGC 8**: 1 sale, newest 2026-11-29 at $48
-- **CGC 7**: 4 sales, newest 2026-11-12 at $175
-- **CGC 6**: 1 sale, newest 2026-09-13 at $40
-- **CGC 6.5**: 1 sale, newest 2026-01-01 at $16
-- **CGC 7.5**: 1 sale, newest 2026-10-25 at $37
+- **PSA 10**: 15 sales, newest 2026-10-03 at $628
+- **PSA 9**: 21 sales, newest 2026-10-02 at $60
+- **PSA 8**: 10 sales, newest 2026-12-05 at $36
+- **PSA 7**: 3 sales, newest 2026-10-30 at $12
+- **CGC 10**: 3 sales, newest 2026-04-12 at $35
+- **CGC 9.5**: 4 sales, newest 2026-11-19 at $22
+- **CGC 9**: 7 sales, newest 2026-11-01 at $16
+- **CGC 8.5**: 4 sales, newest 2026-11-10 at $11
+- **CGC 8**: 2 sales, newest 2026-11-10 at $9
+- **BGS 9**: 1 sale, newest 2026-11-01 at $34
+- **BGS 8.5**: 1 sale, newest 2026-01-31 at $49
+- **CGC 3.5**: 1 sale, newest 2026-05-08 at $20
+- **CGC 6**: 1 sale, newest 2025-12-26 at $10
+- **CGC 7.5**: 3 sales, newest 2026-11-29 at $11
+- **CGC Pristine 10**: 4 sales, newest 2026-06-21 at $181
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Potion
 `potion-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin

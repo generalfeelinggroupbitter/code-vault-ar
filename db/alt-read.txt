@@ -3077,3 +3077,4 @@ hitmonchan-japanese-base-set-107-holo | ONEREAD-DONE | 2026-12-08 | replaced 9 s
 haunter-japanese-base-set-no-rarity-93 | ONEREAD-DONE | 2026-12-08 | replaced 19 sales of the last 12 months with 23 from Alt; pop 10 grades
 poliwhirl-japanese-base-set-no-rarity-61 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 22 from Alt; pop 10 grades
 ninetales-japanese-base-set-38-holo | ONEREAD-DONE | 2026-12-08 | replaced 8 sales of the last 12 months with 287 from Alt; pop 44 grades
+porygon-japanese-base-set-no-rarity-137 | ONEREAD-DONE | 2026-12-08 | replaced 21 sales of the last 12 months with 65 from Alt; pop 32 grades
