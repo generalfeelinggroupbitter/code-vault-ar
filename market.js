@@ -6,8 +6,8 @@
        but one of the others did, price it from that sale with the database's ratio (a BGS 9.5 or CGC 10 sells for about 1.3x a PSA 9 modern, 1.6-1.7x vintage).
    3. No sale in the last month: estimate from the neighbouring grade(s) of the same grader that sold in the last month, with the grade step tables
       (vintage / vintage grail / modern; a 10 from a 9 by the PSA 10 pop tier). Both neighbours sold: priced between them.
-   4. No neighbour sold in the last month either: take the neighbouring grade's LATEST sale and step it with the multiplier.
-      This grade's own older sale is never used for the estimate (owner, 8 Dec 2026 17:20: no "middle", no anchor).
+   4. Nobody nearby sold in the last month: take THE LATEST SALE among this grade and the grades either side. If it is this grade's own,
+      that is the price; if it is a neighbour's, step it with the multiplier (owner, 8 Dec 2026 17:23). No "middle", no anchor.
    Sold prices only. Also draws the Sales tab (pop report + recent transactions) and the vendor price box. */
 (function () {
   const DAY = 864e5, SIX = 31 * DAY;   // "recent" = the last month (owner, 8 Dec 2026); the name stays for the callers
@@ -78,11 +78,21 @@
       const ns = Object.keys(by).map(Number), loN = ns.filter((n) => n < my).sort((a, b) => b - a)[0], hiN = ns.filter((n) => n > my).sort((a, b) => a - b)[0];
       const lo = loN != null ? side(loN) : null, hi = hiN != null ? side(hiN) : null;
       const adj = (x) => !!x && Math.abs(x.g - my) <= 1, adjOne = adj(lo) && adj(hi) ? null : adj(lo) ? lo : adj(hi) ? hi : null;
-      if (lo && hi && hi.v > lo.v && ((adj(lo) && adj(hi)) || !adjOne)) { const f = (my - lo.g) / (hi.g - lo.g), v = Math.exp(Math.log(lo.v) + (Math.log(hi.v) - Math.log(lo.v)) * f);
+      const fresh = (x) => !!x && !x.stale;
+      if (!fresh(lo) && !fresh(hi) && (lo || hi || old.length)) {   // step 4 (owner, 8 Dec 2026 17:23): nobody nearby sold in the last month: take THE LATEST SALE of this grade or the grades either side, and step it with the multiplier
+        const nb = [lo, hi].filter(Boolean).sort((a, b) => time(b.d) - time(a.d) || Math.abs(a.g - my) - Math.abs(b.g - my))[0];
+        if (old.length && (!nb || time(old[0].d) >= time(nb.d))) { const v = old[0].usd;
+          return pack("older", v, [old[0]], { text: "~" + money(v), label: "Estimate · latest sale", cap: "Estimate", sub: "last sold " + nice(old[0].d), meta: "no sale in the last month · last sold " + nice(old[0].d),
+            basis: "No sale in the last month in " + gl(my) + " or the grades either side. The latest sale among them is this grade's own: " + money(v) + " on " + nice(old[0].d) + ". An estimate, not a sale." }); }
+        if (nb && Number.isInteger(my) && my >= 1 && my <= 10) { const st = steps(d, nb.g, nb.v, my, d.pop);
+          if (st) return pack("nearby", st.v, [], { br: { lo, hi, kind: "steps", v: st.v, lvl: "Low" }, text: "~" + money(st.v), label: "Estimate · from " + gl(nb.g), cap: "Estimate", sub: gl(nb.g) + " × " + st.f.toFixed(2), meta: "no sale in the last month · from " + gl(nb.g),
+            basis: "No sale in the last month in " + gl(my) + " or the grades either side. The latest sale among them is " + gl(nb.g) + ": " + money(nb.v) + " on " + nice(nb.d) + ". Using the database's " + (st.grail ? "grail" : st.modern ? "modern" : "vintage") + " grade steps" + st.why + ", " + gl(my) + " is " + st.f.toFixed(2) + " times that. An estimate, not a sale." }); }
+      }
+      if (lo && hi && hi.v > lo.v && fresh(lo) === fresh(hi)) { const f = (my - lo.g) / (hi.g - lo.g), v = Math.exp(Math.log(lo.v) + (Math.log(hi.v) - Math.log(lo.v)) * f);
         return pack("nearby", v, [], { br: { lo, hi, kind: "between", v }, text: "~" + money(v), label: "Estimate · nearby grades", cap: "Estimate", sub: "between " + gl(lo.g) + " and " + gl(hi.g), meta: "between " + gl(lo.g) + " and " + gl(hi.g) + " · last month",
           basis: "No " + gl(my) + " sale in the last month, so it is priced between " + gl(lo.g) + " (" + money(lo.v) + ") and " + gl(hi.g) + " (" + money(hi.v) + ")." + adjNote(lo) + adjNote(hi) + (old.length ? " " + gl(my) + " last sold for " + money(old[0].usd) + " on " + nice(old[0].d) + "." : "") + " An estimate, not a sale." }); }
       if ((lo || hi) && Number.isInteger(my) && my >= 1 && my <= 10) {   // step 3: a neighbour sold in the last month: step it through the grade step tables
-        const s = adjOne || (lo && hi ? (my - lo.g <= hi.g - my ? lo : hi) : lo || hi), st = steps(d, s.g, s.v, my, d.pop);
+        const s = fresh(lo) && fresh(hi) ? (my - lo.g <= hi.g - my ? lo : hi) : fresh(lo) ? lo : fresh(hi) ? hi : null, st = s && steps(d, s.g, s.v, my, d.pop);
         if (st) return pack("nearby", st.v, [], { br: { lo, hi, kind: "steps", v: st.v, lvl: st.lvl }, text: "~" + money(st.v), label: "Estimate · from " + gl(s.g), cap: "Estimate", sub: gl(s.g) + " × " + st.f.toFixed(2) + (st.grail ? " (grail)" : st.modern ? " (modern)" : ""), meta: "from " + gl(s.g) + " · " + (st.grail ? "grail" : st.modern ? "modern" : "vintage") + " steps",
           basis: "No " + gl(my) + " sale in the last month, so it comes from the neighbouring grade " + gl(s.g) + " (" + (s.stale ? "its latest sale, " + money(s.v) + " on " + nice(s.d) : money(s.v) + " over the last month") + ")." + " Using the database's " + (st.grail ? "grail" : st.modern ? "modern" : "vintage") + " grade steps" + st.why + ", it is estimated at " + st.f.toFixed(2) + " times the " + gl(s.g) + " price. An estimate, not a sale." }); }
     }
