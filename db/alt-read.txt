@@ -3529,3 +3529,10 @@ shining-charizard-neo-destiny-unlimited-holo-107 | ONEREAD-DONE | 2026-12-09 | r
 dark-gengar-neo-destiny-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 122 from Alt; pop 32 grades
 light-dragonite-neo-destiny-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 102 from Alt; pop 34 grades
 light-togetic-neo-destiny-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 128 from Alt; pop 35 grades
+light-arcanine-neo-destiny-unlimited-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 164 from Alt; pop 41 grades
+shining-celebi-neo-destiny-1st-edition-holo-106 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 108 from Alt; pop 37 grades
+dark-scizor-neo-destiny-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 82 from Alt; pop 32 grades
+dark-gengar-neo-destiny-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 201 from Alt; pop 46 grades
+dark-porygon2-neo-destiny-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 79 from Alt; pop 30 grades
+dark-feraligatr-neo-destiny-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 83 from Alt; pop 30 grades
+shining-noctowl-neo-destiny-1st-edition-holo-110 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 102 from Alt; pop 36 grades
