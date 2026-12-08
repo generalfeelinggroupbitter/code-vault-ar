@@ -78,7 +78,7 @@
           else for (const q of [c.n || c.q, c.q, c.q.replace(/\bbase set\b/, "game"), c.q + " holo", c.q.replace(/ \d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
             await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
             await sleep(2500);   // let every result's name arrive before matching
-            cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(6000);
+            cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
           if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(6000); continue; }
           let best = null, bestUrl = "", bestName = "";
@@ -89,7 +89,7 @@
           else if (sales(best) < 5) M.fail.push({ id: c.id, why: "thin read (" + sales(best) + " sales) on " + bestUrl + ": not saved" });
           else M.done.push({ id: c.id, url: bestUrl, title: best.title, rows: best.rows });
         } catch (e) { M.fail.push({ id: c.id, why: String(e).slice(0, 80) }); }
-        await sleep(6000); }
+        await sleep(2000); }
       M.running = false; M.now = ""; })();
     return M.status(); };
   return "machine ready: " + M.status();
