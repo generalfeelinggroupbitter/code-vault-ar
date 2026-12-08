@@ -3095,3 +3095,6 @@ caterpie-japanese-base-set-no-rarity-10 | ONEREAD-DONE | 2026-12-08 | replaced 5
 starmie-japanese-base-set-no-rarity-121 | ONEREAD-DONE | 2026-12-08 | replaced 22 sales of the last 12 months with 49 from Alt; pop 23 grades
 pidgeotto-japanese-base-set-no-rarity-17 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 11 from Alt; pop 17 grades
 alakazam-japanese-base-set-65-holo | ONEREAD-DONE | 2026-12-08 | replaced 12 sales of the last 12 months with 377 from Alt; pop 49 grades
+pokemonbreeder-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 41 from Alt; pop 25 grades
+impostorprofessoroak-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 31 from Alt; pop 29 grades
+defender-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 41 from Alt; pop 22 grades
