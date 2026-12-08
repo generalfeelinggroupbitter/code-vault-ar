@@ -3044,3 +3044,4 @@ abra-japanese-base-set-no-rarity-63 | ONEREAD-DONE | 2026-12-08 | replaced 18 sa
 pokedex-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 46 from Alt; pop 27 grades
 vulpix-japanese-base-set-no-rarity-37 | ONEREAD-DONE | 2026-12-08 | replaced 24 sales of the last 12 months with 138 from Alt; pop 30 grades
 sandshrew-japanese-base-set-no-rarity-27 | ONEREAD-DONE | 2026-12-08 | replaced 21 sales of the last 12 months with 48 from Alt; pop 27 grades
+onix-japanese-base-set-no-rarity-95 | ONEREAD-DONE | 2026-12-08 | replaced 15 sales of the last 12 months with 42 from Alt; pop 12 grades

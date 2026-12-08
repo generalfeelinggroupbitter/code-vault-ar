@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 58246 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 58273 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1835,23 +1835,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-08-30 at $799
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Onix #095
-`onix-japanese-base-set-no-rarity-95` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
+`onix-japanese-base-set-no-rarity-95` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/5976fcb3-1341-4d96-89c3-61e51df4aed6/external
 
-- **PSA 10**: 5 sales, newest 2026-11-23 at $3,960
-- **PSA 9**: 3 sales, newest 2026-10-04 at $320
-- **PSA 8**: 1 sale, newest 2026-10-30 at $185
-- **PSA 7**: 2 sales, newest 2026-09-28 at $75
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 10**: 9 sales, newest 2026-11-22 at $3,960
+- **PSA 9**: 14 sales, newest 2026-10-04 at $320
+- **PSA 8**: 8 sales, newest 2026-10-30 at $185
+- **PSA 7**: 5 sales, newest 2026-09-28 at $75
+- **PSA 6**: 1 sale, newest 2026-05-30 at $38
+- **PSA 5**: 1 sale, newest 2026-03-30 at $15
+- **PSA 4**: 1 sale, newest 2026-08-10 at $42
+- **PSA 3**: 1 sale, newest 2026-08-10 at $11
 - PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 8**: 1 sale, newest 2026-10-04 at $74
-- **BGS 9**: 1 sale, newest 2026-11-02 at $122
+- **PSA 1**: 1 sale, newest 2026-04-08 at $50
+- **BGS 9**: 1 sale, newest 2026-11-01 at $122
 - Raw: *none found*
-- **CGC 5.5**: 1 sale, newest 2026-09-10 at $56
-- **CGC 7.5**: 1 sale, newest 2026-11-24 at $76
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pidgeotto #017
 `pidgeotto-japanese-base-set-no-rarity-17` · checked 2026-12-03 · Alt, Goldin, Fanatics, eBay (3-year)
