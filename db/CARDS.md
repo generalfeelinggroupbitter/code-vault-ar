@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54427 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54449 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21089,10 +21089,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-27 at $365
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Sceptile #10 Holo
-`sceptile-stormfront-holo-10` · checked 2026-12-07 · -
+`sceptile-stormfront-holo-10` · checked 2026-12-08 · -
 
-- **PSA 9**: 1 sale, newest 2026-10-10 at $850
-- **PSA 8**: 2 sales, newest 2026-10-07 at $250
+- **PSA 9**: 10 sales, newest 2026-12-03 at $522
+- **PSA 8**: 15 sales, newest 2026-11-29 at $262
 - **PSA 7**: 2 sales, newest 2026-11-02 at $150
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Alakazam Lv.X #42 Holo
