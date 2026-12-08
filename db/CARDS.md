@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54449 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54463 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21094,6 +21094,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 10 sales, newest 2026-12-03 at $522
 - **PSA 8**: 15 sales, newest 2026-11-29 at $262
 - **PSA 7**: 2 sales, newest 2026-11-02 at $150
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $271
+- **CGC 9**: 1 sale, newest 2026-09-29 at $150
+- **CGC 8.5**: 5 sales, newest 2026-10-23 at $100
+- **CGC 8**: 5 sales, newest 2026-10-23 at $90
+- **BGS 9.5**: 1 sale, newest 2026-03-29 at $178
+- **BGS 9**: 1 sale, newest 2026-05-17 at $91
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Alakazam Lv.X #42 Holo
 `alakazam-lv-x-japanese-bonds-end-of-time-holo-42` · checked 2026-12-05 · -
