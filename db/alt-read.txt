@@ -2328,3 +2328,16 @@ dialga-diamond-pearl-black-star-promo-dp49-holo | CGC 10 (0 in 12 months) | ALT-
 dialga-diamond-pearl-black-star-promo-dp49-holo | CGC 9 (0 in 12 months) | ALT-READ | 2026-12-08
 dialga-diamond-pearl-black-star-promo-dp49-holo | CGC 8.5 | ALT-READ | 2026-12-08
 dialga-diamond-pearl-black-star-promo-dp49-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+infernape-lv-x-diamond-pearl-black-star-promo-10 | PSA 10 | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | PSA 9 | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | PSA 8.5 (0 in 12 months) | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | PSA 8 | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | PSA 6 | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | BGS 9 (0 in 12 months) | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | BGS 8.5 (0 in 12 months) | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | CGC 10 | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | CGC 9.5 (0 in 12 months) | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | CGC 9 | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | CGC 8.5 | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | CGC 8 | ALT-READ | 2026-12-08
+infernape-lv-x-diamond-pearl-black-star-promo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)

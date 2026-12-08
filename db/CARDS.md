@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54174 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54256 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19003,10 +19003,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-08-03 at $148
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #10 Infernape Lv.X
-`infernape-lv-x-diamond-pearl-black-star-promo-10` · checked 2026-12-07 · -
+`infernape-lv-x-diamond-pearl-black-star-promo-10` · checked 2026-12-08 · -
 
+- **PSA 10**: 4 sales, newest 2026-10-15 at $84,568
+- **PSA 9**: 11 sales, newest 2026-11-29 at $2,130
+- **PSA 8**: 26 sales, newest 2026-11-22 at $650
 - **PSA 7**: 3 sales, newest 2026-11-29 at $394
-- **PSA 6**: 2 sales, newest 2026-11-29 at $125
+- **PSA 6**: 34 sales, newest 2026-12-01 at $140
+- **CGC 10**: 1 sale, newest 2026-05-17 at $5,520
+- **CGC 9**: 1 sale, newest 2025-12-28 at $144
+- **CGC 8.5**: 1 sale, newest 2026-06-09 at $155
+- **CGC 8**: 6 sales, newest 2026-10-20 at $599
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #DP09 Torterra Lv.X Holo
 `torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo` · checked 2026-12-07 · -
