@@ -3098,3 +3098,6 @@ alakazam-japanese-base-set-65-holo | ONEREAD-DONE | 2026-12-08 | replaced 12 sal
 pokemonbreeder-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 41 from Alt; pop 25 grades
 impostorprofessoroak-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 31 from Alt; pop 29 grades
 defender-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 41 from Alt; pop 22 grades
+lass-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 31 from Alt; pop 10 grades
+raticate-japanese-base-set-no-rarity-20 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 103 from Alt; pop 27 grades
+superpotion-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 51 from Alt; pop 27 grades
