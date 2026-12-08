@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56886 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56918 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1533,22 +1533,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $260
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Machamp #068 Holo
-`machamp-japanese-base-set-no-rarity-68-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`machamp-japanese-base-set-no-rarity-68-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/529754b8-6cac-4273-99af-cc0c95a96de1/external
 
 - PSA 10: *none found*
-- **PSA 9**: 15 sales, newest 2026-11-23 at $7,500
-- **PSA 8**: 18 sales, newest 2026-11-30 at $1,680
-- **PSA 7**: 3 sales, newest 2026-11-02 at $1,000
-- **PSA 6**: 1 sale, newest 2026-09-09 at $700
-- **PSA 5**: 4 sales, newest 2026-11-14 at $700
-- **PSA 4**: 2 sales, newest 2026-10-13 at $340
-- **PSA 3**: 4 sales, newest 2026-11-30 at $276
-- PSA 2: *none found*
-- **PSA 1**: 3 sales, newest 2026-09-06 at $222
+- **PSA 9**: 14 sales, newest 2026-11-22 at $7,500
+- **PSA 8**: 19 sales, newest 2026-11-29 at $1,680
+- **PSA 7**: 6 sales, newest 2026-11-02 at $1,000
+- **PSA 6**: 9 sales, newest 2026-09-09 at $700
+- **PSA 5**: 6 sales, newest 2026-11-14 at $700
+- **PSA 4**: 4 sales, newest 2026-10-13 at $340
+- **PSA 3**: 9 sales, newest 2026-11-29 at $276
+- **PSA 2**: 1 sale, newest 2026-03-02 at $130
+- **PSA 1**: 4 sales, newest 2026-09-06 at $222
+- **CGC 9**: 1 sale, newest 2026-03-19 at $1,200
 - **CGC 8**: 1 sale, newest 2026-09-26 at $1,200
 - Raw: *none found*
-- **CGC 5**: 2 sales, newest 2026-10-09 at $302
+- **CGC 0**: 1 sale, newest 2026-04-29 at $22
+- **CGC 2.5**: 1 sale, newest 2026-05-14 at $83
+- **CGC 4.5**: 1 sale, newest 2026-07-03 at $350
+- **CGC 5**: 4 sales, newest 2026-10-09 at $302
 - **CGC 5.5**: 1 sale, newest 2026-10-12 at $616
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $352
+- **CGC 7.5**: 3 sales, newest 2026-08-09 at $460
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Machoke #067
 `machoke-japanese-base-set-no-rarity-67` · checked 2026-12-03 · Alt, Goldin, eBay (3-year)
