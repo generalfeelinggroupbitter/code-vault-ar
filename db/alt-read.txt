@@ -3121,3 +3121,6 @@ devolutionspray-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replac
 doduo-japanese-base-set-no-rarity-84 | ONEREAD-DONE | 2026-12-08 | replaced 16 sales of the last 12 months with 104 from Alt; pop 31 grades
 potion-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 92 from Alt; pop 28 grades
 clefairy-japanese-base-set-35-holo | ONEREAD-DONE | 2026-12-08 | replaced 8 sales of the last 12 months with 295 from Alt; pop 45 grades
+electabuzz-japanese-base-set-no-rarity-125 | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 12 from Alt; pop 10 grades
+doduo-japanese-base-set-no-rarity-84 | ONEREAD-DONE | 2026-12-08 | replaced 104 sales of the last 12 months with 31 from Alt; pop 11 grades
+potion-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 92 sales of the last 12 months with 30 from Alt; pop 10 grades
