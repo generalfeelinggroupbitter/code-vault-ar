@@ -3018,3 +3018,4 @@ bulbasaur-japanese-base-set-no-rarity-1 | ONEREAD-DONE | 2026-12-08 | replaced 9
 ninetales-japanese-base-set-no-rarity-38-holo | ONEREAD-DONE | 2026-12-08 | replaced 41 sales of the last 12 months with 74 from Alt
 gyarados-japanese-base-set-no-rarity-130-holo | ONEREAD-DONE | 2026-12-08 | replaced 34 sales of the last 12 months with 57 from Alt
 machamp-japanese-base-set-no-rarity-68-holo | ONEREAD-DONE | 2026-12-08 | replaced 50 sales of the last 12 months with 82 from Alt
+poliwrath-japanese-base-set-no-rarity-62-holo | ONEREAD-DONE | 2026-12-08 | replaced 40 sales of the last 12 months with 52 from Alt

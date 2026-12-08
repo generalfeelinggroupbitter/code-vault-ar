@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56918 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56930 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1904,22 +1904,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-25 at $32
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwrath #062 Holo
-`poliwrath-japanese-base-set-no-rarity-62-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`poliwrath-japanese-base-set-no-rarity-62-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/06765738-98dd-406d-8d0e-9d940a7c3d5f/external
 
 - PSA 10: *none found*
 - **PSA 9**: 7 sales, newest 2026-09-24 at $9,000
-- **PSA 8**: 17 sales, newest 2026-11-09 at $3,000
-- PSA 7: *none found*
-- PSA 6: *none found*
-- **PSA 5**: 5 sales, newest 2026-11-01 at $745
-- **PSA 4**: 2 sales, newest 2026-11-23 at $456
+- **PSA 8**: 17 sales, newest 2026-11-08 at $3,000
+- **PSA 7**: 2 sales, newest 2026-01-09 at $330
+- **PSA 6**: 3 sales, newest 2026-03-02 at $325
+- **PSA 5**: 9 sales, newest 2026-11-01 at $745
+- **PSA 4**: 5 sales, newest 2026-11-22 at $456
 - **PSA 3**: 2 sales, newest 2026-10-11 at $450
-- **PSA 2**: 3 sales, newest 2026-11-30 at $288
-- PSA 1: *none found*
-- **CGC 8.5**: 1 sale, newest 2026-10-12 at $2,350
-- **Raw**: 1 sale, newest 2026-09-13 at $130
-- **CGC 3.5**: 1 sale, newest 2026-10-10 at $435
-- **CGC 4.5**: 1 sale, newest 2026-09-19 at $351
+- **PSA 2**: 5 sales, newest 2026-11-29 at $288
+- **PSA 1**: 2 sales, newest 2026-09-16 at $449
+- Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Ponyta #077
 `ponyta-japanese-base-set-no-rarity-77` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
