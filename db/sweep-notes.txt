@@ -16,7 +16,8 @@ Tested 8 Dec: 8 Jungle cards in about 4 minutes, all saved with sales and popula
      Then commit (db/cards, db/index.json, db/CARDS.md, db/alt-read.txt, db/strays-to-check.txt) and push.
  M5. Cards the machine could not do (cvMachine.fail): at the end append one line each to db/alt-read.txt:
        <card id> | MACHINE-FAIL | <date> | <reason>     (they are skipped next time and the owner checks them)
- M6. At 23 minutes: cvMachine.stop(), wait for the card in hand, take and save the rest, write the shift log, close the tab, release the lock.
+ M6. (Never put stop(), a wait and take() in ONE javascript call: it times out after 45 s and the batch is lost. One call each.)
+     At 23 minutes: cvMachine.stop(), wait for the card in hand, take and save the rest, write the shift log, close the tab, release the lock.
 Never print a card file or the batch text again after saving. Strays are listed by apply_batch: name them in your summary.
 =================================================================================================
 
