@@ -3069,3 +3069,4 @@ bill-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 11 sales
 magikarp-japanese-base-set-no-rarity-129 | ONEREAD-DONE | 2026-12-08 | replaced 14 sales of the last 12 months with 140 from Alt; pop 37 grades
 itemfinder-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 10 from Alt; pop 10 grades
 diglett-japanese-base-set-no-rarity-50 | ONEREAD-DONE | 2026-12-08 | replaced 22 sales of the last 12 months with 116 from Alt; pop 34 grades
+beedrill-japanese-base-set-no-rarity-15 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 54 from Alt; pop 29 grades

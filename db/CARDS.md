@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 60493 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 60537 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1049,20 +1049,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-01-01 at $56
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Beedrill #015
-`beedrill-japanese-base-set-no-rarity-15` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`beedrill-japanese-base-set-no-rarity-15` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/92cb5802-c64a-484c-a0a8-f75cc52e8a2a/external
 
-- PSA 10: *none found*
-- **PSA 9**: 3 sales, newest 2026-11-02 at $2,280
-- **PSA 8**: 2 sales, newest 2026-10-28 at $700
-- **PSA 7**: 2 sales, newest 2026-10-12 at $550
-- **PSA 6**: 1 sale, newest 2026-09-05 at $175
+- **PSA 10**: 15 sales, newest 2026-11-05 at $2,499
+- **PSA 9**: 10 sales, newest 2026-12-06 at $42
+- **PSA 8**: 4 sales, newest 2026-08-30 at $38
+- **PSA 7**: 1 sale, newest 2026-02-27 at $30
+- **PSA 6**: 2 sales, newest 2026-11-12 at $25
 - PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
-- **Raw**: 1 sale, newest 2026-11-19 at $188
-- **CGC 6.5**: 1 sale, newest 2026-09-19 at $307
+- **CGC 10**: 4 sales, newest 2026-11-18 at $655
+- **CGC 9**: 6 sales, newest 2026-10-26 at $28
+- **CGC 8.5**: 1 sale, newest 2026-11-10 at $13
+- **CGC 8**: 2 sales, newest 2026-11-11 at $21
+- **CGC 7**: 2 sales, newest 2026-11-26 at $7
+- **BGS 9**: 1 sale, newest 2026-11-22 at $37
+- Raw: *none found*
+- **BGS 5.5**: 1 sale, newest 2026-08-03 at $99
+- **CGC 3.5**: 3 sales, newest 2026-08-09 at $8
+- **CGC Authentic**: 2 sales, newest 2026-05-10 at $10
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Bill
 `bill-japanese-base-set-no-rarity` · checked 2026-12-08 · Alt, Goldin, https://alt.xyz/itm/d8079465-9c8c-4bb5-a9b7-bcf1a90077b8/external
