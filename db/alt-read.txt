@@ -3433,3 +3433,10 @@ koga-gym-challenge-unlimited-holo-19 | ONEREAD-DONE | 2026-12-09 | replaced 3 sa
 typhlosion-neo-genesis-1st-edition-black-dot-error-17 | ONEREAD-DONE | 2026-12-09 | replaced 32 sales of the last 12 months with 18 from Alt; pop 11 grades
 slowking-neo-genesis-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 231 from Alt; pop 41 grades
 feraligatr-neo-genesis-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 163 from Alt; pop 44 grades
+azumarill-neo-genesis-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 31 sales of the last 12 months with 185 from Alt; pop 41 grades
+lugia-japanese-neo-genesis-holo-249 | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 388 from Alt; pop 55 grades
+typhlosion-neo-genesis-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 256 from Alt; pop 53 grades
+meganium-neo-genesis-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 167 from Alt; pop 42 grades
+jumpluff-neo-genesis-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 136 from Alt; pop 36 grades
+feraligatr-neo-genesis-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 193 from Alt; pop 40 grades
+typhlosion-neo-genesis-unlimited-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 181 from Alt; pop 47 grades
