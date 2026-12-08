@@ -3015,3 +3015,4 @@ clefairy-japanese-base-set-no-rarity-35-holo | ONEREAD-DONE | 2026-12-08 | repla
 squirtle-japanese-base-set-no-rarity-7 | ONEREAD-DONE | 2026-12-08 | replaced 97 sales of the last 12 months with 135 from Alt
 alakazam-japanese-base-set-no-rarity-65-holo | ONEREAD-DONE | 2026-12-08 | replaced 51 sales of the last 12 months with 88 from Alt
 bulbasaur-japanese-base-set-no-rarity-1 | ONEREAD-DONE | 2026-12-08 | replaced 96 sales of the last 12 months with 117 from Alt
+ninetales-japanese-base-set-no-rarity-38-holo | ONEREAD-DONE | 2026-12-08 | replaced 41 sales of the last 12 months with 74 from Alt

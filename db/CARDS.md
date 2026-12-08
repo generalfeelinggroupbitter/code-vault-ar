@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56830 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56863 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1724,24 +1724,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-12-01 at $29
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Ninetales #038 Holo
-`ninetales-japanese-base-set-no-rarity-38-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`ninetales-japanese-base-set-no-rarity-38-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/ff29010f-5a3c-4316-a524-22843d3b6993/external
 
 - PSA 10: *none found*
 - **PSA 9**: 12 sales, newest 2026-11-20 at $9,000
-- **PSA 8**: 16 sales, newest 2026-12-06 at $3,720
-- **PSA 7**: 2 sales, newest 2026-10-11 at $1,370
-- **PSA 6**: 1 sale, newest 2026-09-15 at $600
-- PSA 5: *none found*
-- **PSA 4**: 1 sale, newest 2026-10-18 at $450
-- **PSA 3**: 2 sales, newest 2026-09-14 at $395
-- **PSA 2**: 1 sale, newest 2026-11-09 at $225
-- PSA 1: *none found*
+- **PSA 8**: 15 sales, newest 2026-11-15 at $6,000
+- **PSA 7**: 7 sales, newest 2026-10-16 at $1,820
+- **PSA 6**: 3 sales, newest 2026-09-17 at $510
+- **PSA 5**: 3 sales, newest 2026-10-28 at $1,000
+- **PSA 4**: 8 sales, newest 2026-10-18 at $450
+- **PSA 3**: 4 sales, newest 2026-09-14 at $395
+- **PSA 2**: 4 sales, newest 2026-11-09 at $225
+- **PSA 1**: 3 sales, newest 2026-09-14 at $325
 - **CGC 10**: 3 sales, newest 2026-09-06 at $14,191
 - **CGC 8**: 3 sales, newest 2026-05-20 at $1,025
 - **BGS 9.5**: 1 sale, newest 2022-09-23 at $4,320
 - Raw: *none found*
+- **CGC 4**: 1 sale, newest 2025-12-08 at $120
 - **CGC 4.5**: 1 sale, newest 2026-09-19 at $351
-- **CGC 6**: 1 sale, newest 2026-09-14 at $639
+- **CGC 5**: 1 sale, newest 2026-07-09 at $250
+- **CGC 5.5**: 2 sales, newest 2026-05-14 at $181
+- **CGC 6**: 3 sales, newest 2026-09-14 at $639
+- **CGC 6.5**: 1 sale, newest 2026-01-13 at $250
+- **CGC 7.5**: 2 sales, newest 2026-08-30 at $799
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Onix #095
 `onix-japanese-base-set-no-rarity-95` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
