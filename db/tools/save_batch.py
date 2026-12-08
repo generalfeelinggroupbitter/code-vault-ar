@@ -5,7 +5,7 @@
 import subprocess, sys, time
 R = lambda *a: subprocess.run(list(a), capture_output=True, text=True)
 a = subprocess.run([sys.executable, "db/tools/apply_batch.py", "@/tmp/batch.txt"], capture_output=True, text=True)
-out = a.stdout.strip().splitlines()
+out = (a.stdout + "\n" + a.stderr).strip().splitlines()
 saved = next((l for l in out if l.startswith("saved ")), "saved ?")
 n = saved.split()[1] if len(saved.split()) > 1 else "?"
 R("git", "add", "-A", "db")
@@ -17,5 +17,9 @@ for _ in range(3):
 ahead = "ahead" in R("git", "status", "-sb").stdout.splitlines()[0]
 for l in out:
     if l.startswith(("STRAYS", "     STRAYS", "BATCH", "SKIP")) or "STOP SWITCH" in l: print(l[:200])
+if not saved.split()[1:2] or saved.split()[1] == "?":
+    print("NOT SAVED: the batch text was damaged. In javascript_tool run cvMachine.retake(), then take(8) again in its own call and write the text with cat > /tmp/batch.txt <<'EOF' exactly.")
+    for l in out[-3:]: print("  " + l[:200])
+    sys.exit(2)
 print(saved + (" | NOT PUSHED, run again" if ahead else " | pushed"))
 sys.exit(a.returncode)

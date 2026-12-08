@@ -10,7 +10,7 @@ START:  python3 db/tools/shift_start.py
 LOOP, every 3 minutes (wait with sleep 100 at most: a shell command is cut off at 2 minutes):
         cvMachine.status()   -> when done >= 8, in ITS OWN javascript call:  r = await cvMachine.take(8); r.text
         Write that text EXACTLY into /tmp/batch.txt (cat > /tmp/batch.txt <<'EOF' ... EOF), then:  python3 db/tools/save_batch.py
-        It saves, commits and pushes. If it says STOP SWITCH IS ON, go to END. If it says NOT PUSHED, run it again.
+        It saves, commits and pushes. If it says STOP SWITCH IS ON, go to END. If it says NOT PUSHED, run it again. If it says NOT SAVED: run cvMachine.retake() and take(8) again (never lose a batch).
         If status shows left < 10, run shift_start.py again and run its line (cards already done are skipped).
 
 END (at 53 minutes):

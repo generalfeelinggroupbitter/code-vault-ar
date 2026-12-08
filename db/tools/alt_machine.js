@@ -49,10 +49,12 @@
   const load = async (url, test, max = 20000) => { let fresh = false; frame.onload = () => { fresh = true; }; frame.src = url; const t0 = Date.now(); await sleep(600);   // 9 Dec 00:58: wait for the NEW page's load event instead of a fixed 2.5 s
     while (Date.now() - t0 < max) { try { if (fresh && test(frame.contentDocument)) return true; } catch (e) {} await sleep(500); } return false; };
   // Alt's SOLD listings search (soldListings=true): each result links to /itm/<id>/sold, the card's sales-history page (owner's test, 8 Dec 20:05)
-  const hitsOf = (doc) => { const hits = new Map(); for (const img of doc.querySelectorAll("a[href*='/itm/'][href$='/sold'] img")) { const href = img.closest("a").getAttribute("href");
+  // 9 Dec 07:45: read each result from its LINK, not its picture. In a tab nobody is looking at, Alt never draws the pictures,
+  // so night shifts saw "nothing" for cards that are on Alt (Raikou Neo Revelation and more).
+  const hitsOf = (doc) => { const hits = new Map(); for (const img of doc.querySelectorAll("a[href*='/itm/'][href$='/sold']")) { const href = img.getAttribute("href");
       const fk = Object.keys(img).find((k) => k.startsWith("__reactFiber")); let f = fk && img[fk], nm = "";
       for (let i = 0; f && i < 25 && !nm; i++, f = f.return) { const p = f.memoizedProps || {}; for (const v of Object.values(p)) { if (v && typeof v === "object" && typeof v.name === "string" && (/#/.test(v.name) || /^(19|20)\d\d /.test(v.name))) { nm = v.name; break; } } }
-      if (!hits.has(href)) hits.set(href, ["https://alt.xyz" + href, nm || img.alt || ""]); } return [...hits.values()]; };
+      if (!hits.has(href) || (!hits.get(href)[1] && nm)) hits.set(href, ["https://alt.xyz" + href, nm || ""]); } return [...hits.values()]; };
   const read = (doc) => { const out = new Map(), pop = new Map();
     walk(doc, (o) => { if (o.__typename === "MarketTransaction" && o.id) { out.set(o.id, o); return true; } if (o.__typename === "CardPop") { pop.set(o.gradingCompany + "|" + o.gradeNumber, o.count); return true; } return false; });
     const cut = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
@@ -69,7 +71,8 @@
   M._match = (name, id, n) => matches(name, { id }, want(id, n || ""));   // for testing
   M.status = () => (M.running ? "RUNNING" : "STOPPED") + " | done " + M.done.length + " | failed " + M.fail.length + " | left " + M.queue.length + (M.now ? " | now " + M.now : "") + (M.fail.length ? " | last fail: " + M.fail[M.fail.length - 1].id + " (" + M.fail[M.fail.length - 1].why + ")" : "");
   M.stop = () => { M.queue = []; return M.status(); };
-  M.take = async (n = 10) => { const part = M.done.splice(0, n), json = JSON.stringify(part);
+  M.retake = () => { M.done.unshift(...(M.last || [])); M.last = []; return M.status(); };   // 9 Dec: a batch that didn't save can be taken again
+  M.take = async (n = 10) => { const part = M.done.splice(0, n), json = JSON.stringify(part); M.last = part;
     const gz = await new Response(new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();
     let b = ""; const u = new Uint8Array(gz); for (let i = 0; i < u.length; i += 0x8000) b += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
     return { cards: part.length, text: btoa(b) }; };
