@@ -22,25 +22,27 @@
       if (Array.isArray(o)) { for (const x of o.slice(0, 800)) scan(x, d + 1); return; }
       for (const k of Object.keys(o)) { if (k === "_owner" || k === "return" || k === "child" || k === "sibling" || k === "stateNode" || k.startsWith("__react")) continue; try { scan(o[k], d + 1); } catch (e) {} } };
     const stack = [fiberRoot(doc)]; while (stack.length) { const f = stack.pop(); if (!f) continue; scan(f.memoizedProps, 0); let s = f.memoizedState, i = 0; while (s && i < 30) { scan(s.memoizedState, 0); s = s.next; i++; } if (f.child) stack.push(f.child); if (f.sibling) stack.push(f.sibling); } };
-  // what the card id says about the card
-  const want = (id) => { const w = id.toLowerCase(); const num = (w.match(/-(\d+)(?:-holo)?$/) || w.match(/-(\d+)-/) || [])[1];
-    return { num, poke: w.split("-")[0], first: /1st-edition/.test(w), shadowless: /shadowless/.test(w), unlimited: /unlimited/.test(w), norarity: /no-rarity/.test(w), japanese: /japanese/.test(w), holo: /holo/.test(w), reverse: /reverse/.test(w) }; };
-  const matches = (name, card, wn) => { const n = name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#. ]/g, " ");
-    if (wn.num && /#/.test(n) && !new RegExp("#0*" + wn.num + "\\b").test(n)) return false;   // Japanese cards on Alt often have no number
-    if (!n.replace(/\s/g, "").includes(wn.poke.replace(/[^a-z]/g, ""))) return false;
+  // 9 Dec 01:15: matching rebuilt so every set can be read (e-series H numbers, Gold Star, promos, SAR, Lv.X, Japanese sets...).
+  // A result matches when it has the card's number, its edition/variant flags, and EVERY meaningful word of the card id (Pokemon name and set words).
+  const OPT = new Set(["holo", "reverse", "unlimited", "1st", "edition", "japanese", "the", "of", "s", "d", "f", "m", "series", "rare", "illustration", "sar", "ar", "art", "alt", "special", "secret", "hyper", "ultra", "full", "back", "no", "rarity", "shadowless", "glossy", "center", "wizards", "and", "from", "on", "symbol", "test", "print", "version", "foil", "nonholo", "non", "card", "cosmos", "swirl", "regular", "diamond", "pearl"]);
+  const want = (id, nm = "") => { const t = id.toLowerCase().split("-"); const nums = t.filter((x) => /^h?\d+$/.test(x)); const num = nums.length ? nums[nums.length - 1].replace(/^(h?)0*(\d)/, "$1$2") : undefined;
+    const words = t.filter((x) => !/^h?\d+$/.test(x) && !OPT.has(x) && x.length > 1);
+    return { num, words, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
+  const ALIAS = { base: /\b(base|game|basic|expansion pack)\b/, set: /\b(set|game|basic|expansion pack)\b/, rocket: /\brocket/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
+  const matches = (name, card, wn) => { const n = " " + name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['\u2019]/g, "").replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#]+/g, " ") + " ";
+    if (wn.num && /#/.test(n)) { const m = wn.num.match(/^(h?)(\d+)$/); if (!new RegExp("#" + m[1] + "0*" + m[2] + "[a-z]*\\b").test(n)) return false; }
+    for (const w of wn.words) { const re = ALIAS[w] || new RegExp("\\b" + w + "s?\\b"); if (!re.test(n)) return false; }
     if (wn.first !== /1st edition/.test(n)) return false;
     if (wn.shadowless !== /shadowless/.test(n)) return false;
     if (wn.japanese !== /japanese/.test(n)) return false;
     if (wn.norarity !== /no rarity/.test(n)) return false;
     if (wn.reverse !== /reverse/.test(n)) return false;
-    if (wn.holo && !/holo/.test(n)) return false;
-    // 8 Dec 20:40: lookalikes Alt mixes into the results: other languages, stamp / error variants, Base Set 2, other sets
+    if (wn.holo && !wn.reverse && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos)\b/.test(n)) return false;
     const id = card.id.toLowerCase();
     for (const w of ["italian", "german", "french", "spanish", "portuguese", "korean", "chinese", "dutch", "polish", "grey stamp", "gray stamp", "thin stamp", "error", "no symbol", "staff", "prerelease", "w stamp", "promo", "base set 2", "legendary collection", "1st edition r", "holo r "])
-      if (n.includes(w) && !id.includes(w.replace(/ /g, "-"))) return false;
+      if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-"))) return false;
     if (/ r #/.test(n) && !/-r-/.test(id)) return false;
-    const set = (id.match(/(?:japanese-)?(base-set|jungle|fossil|team-rocket|gym-heroes|gym-challenge|neo-genesis|neo-discovery|neo-revelation|neo-destiny)/) || [])[1];
-    if (set) { const sw = set.replace(/-/g, " "); if (!(n.includes(sw) || (set === "base-set" && /pokemon (game|base)\b/.test(n)))) return false; }
+    if (/base-set-2/.test(id) && !/base set 2|base 2/.test(n)) return false;
     return true; };
   let frame = document.getElementById("cvMachineFrame");
   if (!frame) { frame = document.createElement("iframe"); frame.id = "cvMachineFrame"; frame.style.cssText = "position:fixed;left:0;top:0;width:1280px;height:900px;opacity:0.01;pointer-events:none;z-index:-1;"; document.body.append(frame); }
@@ -64,7 +66,7 @@
       .forEach((t) => (grp[g(t)] = grp[g(t)] || []).push(t.date.slice(2).replace(/-/g, "") + ":" + Math.round(+t.price) + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a")));
     const pp = [...pop].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return name(co, parseFloat(gn)) + ":" + n; });
     return { title: doc.title.replace(/ \| Alt$/, ""), sales: out.size, rows: Object.entries(grp).map(([k, v]) => k + "=" + v.join(",")).concat(pp.length ? ["POP=" + pp.join(",")] : []).join(";") }; };
-  M._match = (name, id) => matches(name, { id }, want(id));   // for testing
+  M._match = (name, id, n) => matches(name, { id }, want(id, n || ""));   // for testing
   M.status = () => (M.running ? "RUNNING" : "STOPPED") + " | done " + M.done.length + " | failed " + M.fail.length + " | left " + M.queue.length + (M.now ? " | now " + M.now : "") + (M.fail.length ? " | last fail: " + M.fail[M.fail.length - 1].id + " (" + M.fail[M.fail.length - 1].why + ")" : "");
   M.stop = () => { M.queue = []; return M.status(); };
   M.take = async (n = 10) => { const part = M.done.splice(0, n), json = JSON.stringify(part);
@@ -72,7 +74,7 @@
     let b = ""; const u = new Uint8Array(gz); for (let i = 0; i < u.length; i += 0x8000) b += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
     return { cards: part.length, text: btoa(b) }; };
   M.start = (cards) => { M.queue.push(...cards); if (M.running) return M.status(); M.running = true;
-    (async () => { while (M.queue.length) { const c = M.queue.shift(), wn = want(c.id); M.now = c.id;
+    (async () => { while (M.queue.length) { const c = M.queue.shift(), wn = want(c.id, c.n || ""); M.now = c.id;
         try {   // 8 Dec 20:35: try up to 3 matching sold listings (and a second search wording) and keep the fullest read; a thin read is never saved
           const sales = (r) => (r.rows.match(/\d{6}:/g) || []).length;
           const readUrl = async (url) => { const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
@@ -80,7 +82,7 @@
             return ok ? read(frame.contentDocument) : null; };
           let cands = [], seen = [];   // 9 Dec 01:05: on a no-match, log the names Alt showed, so the matching can be fixed
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
-          else for (const q of [c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k)) {
+          else for (const q of [c.n || c.q, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
             await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
             await sleep(2500);   // let every result's name arrive before matching
             const allHits = hitsOf(frame.contentDocument); seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
