@@ -1,22 +1,23 @@
-MINER INSTRUCTIONS (owner, 8 Dec 2026 22:50). Short on purpose: read this once (1 minute), then work.
+MINER INSTRUCTIONS (owner, 9 Dec 2026 00:55). Read once (30 seconds), then work.
 
-ONE SHIFT AN HOUR, 55 MINUTES. Start: date +%s > /tmp/shift_start. Work until 53 minutes, never past 57.
-Minutes so far: echo $(( ($(date +%s)-$(cat /tmp/shift_start))/60 ))
+ONE SHIFT, 55 MINUTES. Work until 53 minutes, never past 57. Minutes so far: echo $(( ($(date +%s)-$(cat /tmp/shift_start))/60 ))
 
-1. git pull --rebase, then: python3 db/tools/stop_check.py
-   STOP SWITCH IS ON -> end now. WAIT -> sleep 60 and run it again.
-2. python3 db/tools/machine_queue.py 120   -> one line of JSON (the next cards).
-3. preview_start https://alt.xyz/browse (ONE tab, pass its tabId every time), wait 5 s. Get the version: git rev-parse HEAD. In javascript_tool:
-     (0,eval)(await (await fetch("https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/<SHA>/db/tools/alt_machine.js")).text())
-   then: cvMachine.start(<the JSON>)
-4. Every 3 minutes: cvMachine.status(). To wait, use sleep 100 at most (a shell command is cut off at 2 minutes and shows Failed). When done >= 8, in ITS OWN javascript call: r = await cvMachine.take(8); r.text
-   Write the text EXACTLY into /tmp/batch.txt (cat > /tmp/batch.txt <<'EOF' ... EOF), then: python3 db/tools/apply_batch.py @/tmp/batch.txt
-   Commit (git add -A db) and push; git status -sb must not say "ahead". If it prints STOP SWITCH IS ON, go to step 6.
-5. If the queue runs low (left < 10), run step 2 again and cvMachine.start(<new JSON>) (cards already done are skipped).
-6. At 53 minutes: cvMachine.stop(), wait for the card in hand, take and save the rest (one call each, never stop+wait+take in one call).
-   Cards in cvMachine.fail: add one line each to db/alt-read.txt:  <id> | MACHINE-FAIL | <date> | <reason>
-   Add your line to db/shift-log.txt:  <start HH:MM> | <end HH:MM> | <minutes> | <cards saved> | STOPPED BECAUSE: <reason>
-   Commit, push, close the tab, end.
+START:  python3 db/tools/shift_start.py
+        It prints ONE line: open ONE Alt tab (preview_start https://alt.xyz/browse, pass its tabId every time), wait 5 s,
+        run that line in javascript_tool. Done: the machine is reading.
+        (If it prints STOP SWITCH IS ON: end the shift. If it prints WAIT: sleep 60 and run it again.)
+
+LOOP, every 3 minutes (wait with sleep 100 at most: a shell command is cut off at 2 minutes):
+        cvMachine.status()   -> when done >= 8, in ITS OWN javascript call:  r = await cvMachine.take(8); r.text
+        Write that text EXACTLY into /tmp/batch.txt (cat > /tmp/batch.txt <<'EOF' ... EOF), then:  python3 db/tools/save_batch.py
+        It saves, commits and pushes. If it says STOP SWITCH IS ON, go to END. If it says NOT PUSHED, run it again.
+        If status shows left < 10, run shift_start.py again and run its line (cards already done are skipped).
+
+END (at 53 minutes):
+        cvMachine.stop(); wait for the card in hand; take and save the rest (one javascript call each, never stop+wait+take together).
+        Cards in cvMachine.fail: add one line each to db/alt-read.txt:  <id> | MACHINE-FAIL | <date> | <reason>
+        Add your line to db/shift-log.txt:  <start HH:MM> | <end HH:MM> | <minutes> | <cards saved> | STOPPED BECAUSE: <reason>
+        git add -A db, commit, push, close the tab, end.
 
 RULES: last 12 months of Alt sales only, 16 newest per grade (the save step does this). Never remove a sale; strays are listed for the owner.
 Never guess a card: no match = MACHINE-FAIL. Never print a card file or a batch text. Read only on Alt: never bid, buy, sign in or pass a CAPTCHA.
