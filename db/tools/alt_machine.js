@@ -20,7 +20,7 @@
   // what the card id says about the card
   const want = (id) => { const w = id.toLowerCase(); const num = (w.match(/-(\d+)(?:-holo)?$/) || w.match(/-(\d+)-/) || [])[1];
     return { num, poke: w.split("-")[0], first: /1st-edition/.test(w), shadowless: /shadowless/.test(w), unlimited: /unlimited/.test(w), norarity: /no-rarity/.test(w), japanese: /japanese/.test(w), holo: /holo/.test(w), reverse: /reverse/.test(w) }; };
-  const matches = (name, card, wn) => { const n = name.toLowerCase().replace(/[^a-z0-9#. ]/g, " ");
+  const matches = (name, card, wn) => { const n = name.toLowerCase().replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#. ]/g, " ");
     if (wn.num && /#/.test(n) && !new RegExp("#0*" + wn.num + "\\b").test(n)) return false;   // Japanese cards on Alt often have no number
     if (!n.replace(/\s/g, "").includes(wn.poke.replace(/[^a-z]/g, ""))) return false;
     if (wn.first !== /1st edition/.test(n)) return false;
@@ -34,8 +34,11 @@
   if (!frame) { frame = document.createElement("iframe"); frame.id = "cvMachineFrame"; frame.style.cssText = "position:fixed;left:0;top:0;width:1280px;height:900px;opacity:0.01;pointer-events:none;z-index:-1;"; document.body.append(frame); }
   const load = async (url, test, max = 20000) => { frame.src = url; const t0 = Date.now(); await sleep(2500);
     while (Date.now() - t0 < max) { try { if (test(frame.contentDocument)) return true; } catch (e) {} await sleep(800); } return false; };
-  const hitsOf = (doc) => { const hits = new Map(); for (const img of doc.querySelectorAll("img")) { const fk = Object.keys(img).find((k) => k.startsWith("__reactFiber")); let f = fk && img[fk];
-      for (let i = 0; f && i < 25; i++, f = f.return) { const h = f.memoizedProps && f.memoizedProps.listingHit; if (h) { hits.set(h.assetId, [h.itemId, h.name]); break; } } } return [...hits.values()]; };
+  // Alt's SOLD listings search (soldListings=true): each result links to /itm/<id>/sold, the card's sales-history page (owner's test, 8 Dec 20:05)
+  const hitsOf = (doc) => { const hits = new Map(); for (const img of doc.querySelectorAll("a[href*='/itm/'][href$='/sold'] img")) { const href = img.closest("a").getAttribute("href");
+      const fk = Object.keys(img).find((k) => k.startsWith("__reactFiber")); let f = fk && img[fk], nm = "";
+      for (let i = 0; f && i < 25 && !nm; i++, f = f.return) { const p = f.memoizedProps || {}; for (const v of Object.values(p)) { if (v && typeof v === "object" && typeof v.name === "string" && /#/.test(v.name)) { nm = v.name; break; } } }
+      if (!hits.has(href)) hits.set(href, ["https://alt.xyz" + href, nm || img.alt || ""]); } return [...hits.values()]; };
   const read = (doc) => { const out = new Map(), pop = new Map();
     walk(doc, (o) => { if (o.__typename === "MarketTransaction" && o.id) { out.set(o.id, o); return true; } if (o.__typename === "CardPop") { pop.set(o.gradingCompany + "|" + o.gradeNumber, o.count); return true; } return false; });
     const cut = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
@@ -57,11 +60,11 @@
     return { cards: part.length, text: btoa(b) }; };
   M.start = (cards) => { M.queue.push(...cards); if (M.running) return M.status(); M.running = true;
     (async () => { while (M.queue.length) { const c = M.queue.shift(), wn = want(c.id); M.now = c.id;
-        try { let hitName = ""; let url = c.url && /alt\.xyz\/itm\//.test(c.url) ? c.url.replace(/\/?$/, "").replace(/(\/external)?$/, "/external") : "";
-          if (!url) { await load("/browse?query=" + encodeURIComponent(c.q), (d) => hitsOf(d).length > 0);
+        try { let hitName = ""; let url = c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url) ? c.url : "";
+          if (!url) { await load("/browse?query=" + encodeURIComponent(c.q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
             const hit = hitsOf(frame.contentDocument).find(([, nm]) => matches(nm || "", c, wn));   // [itemId, name]: /itm/ pages use the itemId
             if (!hit) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(9000); continue; }
-            url = "https://alt.xyz/itm/" + hit[0] + "/external"; hitName = hit[1]; await sleep(9000); }
+            url = hit[0]; hitName = hit[1]; await sleep(9000); }
           const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
           await sleep(1500); const r = read(frame.contentDocument); if (hitName) r.title = hitName;   // the frame keeps Alt's default title; the matched search name is the card's name
           if (!matches(r.title, c, wn)) { M.fail.push({ id: c.id, why: "page title does not match: " + r.title }); }
