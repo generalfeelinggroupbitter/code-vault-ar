@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 60391 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 60493 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1279,16 +1279,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-02-19 at $7
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Diglett #050
-`diglett-japanese-base-set-no-rarity-50` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`diglett-japanese-base-set-no-rarity-50` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/73edcfb4-7645-4e64-8d6b-57b7fe2ab6b7/external
 
-- **PSA 10**: 7 sales, newest 2026-09-05 at $2,385
-- **PSA 9**: 15 sales, newest 2026-11-21 at $345
-- **PSA 8**: 7 sales, newest 2026-11-27 at $300
-- **PSA 6**: 3 sales, newest 2026-11-13 at $100
-- **PSA 1**: 1 sale, newest 2026-11-08 at $78
-- **CGC 9**: 2 sales, newest 2026-09-14 at $160
-- **CGC 8.5**: 4 sales, newest 2026-11-06 at $90
+- **PSA 10**: 36 sales, newest 2026-11-27 at $179
+- **PSA 9**: 29 sales, newest 2026-11-27 at $24
+- **PSA 8**: 8 sales, newest 2026-10-21 at $13
+- **PSA 7**: 2 sales, newest 2026-11-06 at $11
+- **CGC 10**: 21 sales, newest 2026-11-24 at $33
+- **CGC 9.5**: 1 sale, newest 2026-06-14 at $14
+- **CGC 9**: 12 sales, newest 2026-11-11 at $13
+- **CGC 8.5**: 13 sales, newest 2026-11-28 at $11
+- **CGC 8**: 5 sales, newest 2026-11-11 at $7
+- **CGC 7**: 1 sale, newest 2026-07-12 at $11
+- **CGC 6.5**: 1 sale, newest 2025-12-14 at $10
+- **CGC 7.5**: 1 sale, newest 2025-12-14 at $10
 - **CGC Authentic**: 1 sale, newest 2025-04-14 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-04-12 at $162
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Doduo #084
 `doduo-japanese-base-set-no-rarity-84` · checked 2026-12-03 · Alt, Goldin, Fanatics, eBay (3-year)
@@ -1553,10 +1559,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-14 at $250
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Item Finder
-`itemfinder-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
+`itemfinder-japanese-base-set-no-rarity` · checked 2026-12-08 · Alt, Goldin, https://alt.xyz/itm/3ec00e59-11f3-4d8e-8e11-3ff5f0362f61/external
 
-- **PSA 9**: 1 sale, newest 2026-10-05 at $2,450
-- **PSA 8**: 1 sale, newest 2026-09-25 at $550
+- **PSA 10**: 1 sale, newest 2026-01-01 at $13,000
+- **PSA 9**: 4 sales, newest 2026-10-05 at $2,450
+- **PSA 8**: 2 sales, newest 2026-09-25 at $550
+- **PSA 7**: 2 sales, newest 2026-06-14 at $220
+- **PSA 6**: 1 sale, newest 2026-06-28 at $32
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Ivysaur #002
 `ivysaur-japanese-base-set-no-rarity-2` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin

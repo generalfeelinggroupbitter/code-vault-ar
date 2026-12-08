@@ -3067,3 +3067,5 @@ ponyta-japanese-base-set-no-rarity-77 | ONEREAD-DONE | 2026-12-08 | replaced 102
 machop-japanese-base-set-no-rarity-66 | ONEREAD-DONE | 2026-12-08 | replaced 16 sales of the last 12 months with 134 from Alt; pop 32 grades
 bill-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 11 sales of the last 12 months with 83 from Alt; pop 29 grades
 magikarp-japanese-base-set-no-rarity-129 | ONEREAD-DONE | 2026-12-08 | replaced 14 sales of the last 12 months with 140 from Alt; pop 37 grades
+itemfinder-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 10 from Alt; pop 10 grades
+diglett-japanese-base-set-no-rarity-50 | ONEREAD-DONE | 2026-12-08 | replaced 22 sales of the last 12 months with 116 from Alt; pop 34 grades
