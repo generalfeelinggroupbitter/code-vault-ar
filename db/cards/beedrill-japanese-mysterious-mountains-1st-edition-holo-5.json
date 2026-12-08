@@ -50,6 +50,216 @@
    "g": "PSA 8",
    "usd": 123,
    "v": "Alt sold feed (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 533,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 577,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 567,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 532,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 630,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 531,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "PSA 10",
+   "usd": 365,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 580,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 10",
+   "usd": 526,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-04",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-23",
+   "g": "PSA 10",
+   "usd": 536,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-20",
+   "g": "PSA 10",
+   "usd": 700,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-21",
+   "g": "PSA 10",
+   "usd": 575,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-02-28",
+   "g": "PSA 10",
+   "usd": 284,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-01-05",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2025-12-23",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2025-12-11",
+   "g": "PSA 10",
+   "usd": 210,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 9",
+   "usd": 226,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 299,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 314,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-05",
+   "g": "PSA 9",
+   "usd": 215,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "PSA 9",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 8",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 8",
+   "usd": 131,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-06-17",
+   "g": "PSA 8",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "CGC 10",
+   "usd": 167,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-17",
+   "g": "CGC 9",
+   "usd": 79,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "CGC 8.5",
+   "usd": 74,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "noSales": [],
@@ -65,7 +275,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-08",
  "why": "set",
  "story": [
   [

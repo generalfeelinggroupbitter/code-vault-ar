@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3007 cards, 53491 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3007 cards, 53575 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11584,9 +11584,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-02 at $47
 
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo 1st Edition
-`beedrill-japanese-mysterious-mountains-1st-edition-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`beedrill-japanese-mysterious-mountains-1st-edition-holo-5` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
 
-- **PSA 8**: 1 sale, newest 2026-11-01 at $123
+- **PSA 10**: 20 sales, newest 2026-10-12 at $533
+- **PSA 9**: 8 sales, newest 2026-10-28 at $226
+- **PSA 8**: 4 sales, newest 2026-11-01 at $123
+- **CGC 10**: 2 sales, newest 2026-06-28 at $167
+- **CGC 9**: 1 sale, newest 2026-04-17 at $79
+- **CGC 8.5**: 1 sale, newest 2026-03-08 at $74
 - **CGC 7**: 1 sale, newest 2026-11-02 at $82
 - **CGC 6**: 1 sale, newest 2026-11-25 at $64
 - **CGC 6.5**: 1 sale, newest 2026-11-02 at $43
@@ -11679,10 +11684,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-02 at $44
 
 ## 2002 Pokémon Japanese Mysterious Mountains Dewgong #025 Holo 1st Edition
-`dewgong-japanese-mysterious-mountains-1st-edition-holo-25` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`dewgong-japanese-mysterious-mountains-1st-edition-holo-25` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $630
-- **BGS 8.5**: 1 sale, newest 2026-11-11 at $105
+- **PSA 10**: 24 sales, newest 2026-11-09 at $630
+- **PSA 9**: 18 sales, newest 2026-10-19 at $299
+- **PSA 8**: 2 sales, newest 2026-10-13 at $226
+- **CGC 10**: 1 sale, newest 2026-07-24 at $225
+- **CGC 9**: 2 sales, newest 2026-03-20 at $117
+- **CGC 8.5**: 1 sale, newest 2026-01-12 at $54
+- **BGS 8.5**: 2 sales, newest 2026-11-11 at $105
+- **BGS 8**: 1 sale, newest 2026-03-14 at $80
 - **CGC 5.5**: 1 sale, newest 2026-11-02 at $54
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #043 (Unlimited)
