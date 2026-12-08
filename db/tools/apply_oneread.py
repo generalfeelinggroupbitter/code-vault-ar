@@ -50,6 +50,29 @@ for s in new:
     cnt[s["g"]] = cnt.get(s["g"], 0) + 1
     if cnt[s["g"]] <= 16: capped.append(s)
 new = capped
+# STRAYS (owner, 8 Dec 2026 18:39: "all miners will check with me on these strays"): a sale far below the rest of its grade, or below the
+# grade under it, is probably a different item (a fake slab, a keychain, another card). It is still SAVED (never skip a sale), but it is
+# listed in db/strays-to-check.txt for the owner to decide; the Miner must name it in its shift summary. Nothing is removed without the owner.
+import statistics
+def _num(g):
+    try: return float(g.split(" ")[-1])
+    except ValueError: return None
+_by = {}
+for s in new: _by.setdefault(s["g"], []).append(s["usd"])
+_med = {g: statistics.median(v) for g, v in _by.items()}
+strays = []
+for s in new:
+    g, u, n = s["g"], s["usd"], _num(s["g"])
+    co = g.split(" ")[0]
+    below = [k for k in _med if k.split(" ")[0] == co and _num(k) is not None and n is not None and _num(k) < n and len(_by[k]) >= 3]
+    nb = max(below, key=_num) if below else None
+    if (len(_by[g]) >= 3 and u < 0.35 * _med[g]) or (nb and u < 0.5 * _med[nb]):
+        strays.append(s)
+if strays:
+    with open("db/strays-to-check.txt", "a") as sf:
+        for s in strays:
+            sf.write(f"{cid} | {s['g']} | ${s['usd']:,} | {s['d']} | {s['v']} | grade median ${_med[s['g']]:,.0f} | OPEN\n")
+    print(f"STRAYS TO CHECK WITH THE OWNER ({len(strays)}): " + "; ".join(f"{s['g']} ${s['usd']:,} {s['d']}" for s in strays) + "  (saved; listed in db/strays-to-check.txt; name them in your shift summary)")
 old = c.get("sales") or []
 keep = [s for s in old if str(s.get("d", ""))[:10] < cut or "·" in str(s.get("g", ""))]
 removed = len(old) - len(keep)
