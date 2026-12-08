@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 60537 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 60544 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2066,20 +2066,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-07 at $90
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pokémon Trader
-`pokemontrader-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
+`pokemontrader-japanese-base-set-no-rarity` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/87f8703a-b215-4b83-bcb8-f3f7ef1fea6f/external
 
-- PSA 10: *none found*
-- **PSA 9**: 3 sales, newest 2026-11-09 at $2,040
-- PSA 8: *none found*
-- **PSA 7**: 1 sale, newest 2026-10-06 at $650
-- PSA 6: *none found*
+- **PSA 10**: 3 sales, newest 2026-06-14 at $21,000
+- **PSA 9**: 5 sales, newest 2026-11-08 at $2,040
+- **PSA 8**: 3 sales, newest 2026-04-23 at $260
+- **PSA 7**: 2 sales, newest 2026-10-06 at $650
+- **PSA 6**: 2 sales, newest 2026-05-24 at $500
 - PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
-- **CGC 9**: 3 sales, newest 2026-11-13 at $1,000
-- **CGC 8**: 1 sale, newest 2026-10-12 at $550
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Poliwag #060
