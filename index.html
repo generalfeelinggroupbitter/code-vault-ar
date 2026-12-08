@@ -557,6 +557,28 @@ input, textarea, select { font-size: 16px !important; }
 #scanLimit .slok { width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
 </style>
 <script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script><script src="gallery.js"></script>
+<style>
+/* Add a slab: a full page of its own, nothing from the camera behind it (owner, 8 Dec 2026) */
+#addSheet { top: 0; bottom: 0; max-width: none; max-height: none; height: 100svh; border-radius: 0; z-index: 40; align-content: start; background: #fff; padding: calc(env(safe-area-inset-top, 0px) + 14px) max(18px, calc((100vw - 520px) / 2)) calc(env(safe-area-inset-bottom, 0px) + 18px); }
+#addSheet .addtop { display: flex; align-items: center; gap: 10px; } #addSheet .addtop h2 { font: 800 22px Poppins, sans-serif; color: #111; }
+#addSheet .addtop .vx { position: static; width: 38px; height: 38px; border-radius: 50%; border: 0; background: #f1f2f4; color: #111; font-size: 18px; }
+.addtip { display: grid; gap: 6px; padding: 14px 16px; border-radius: 16px; background: #f6f7f9; font: 500 12.5px/1.45 Poppins, sans-serif; color: #4b4f56; }
+.addtip > b { font: 800 14.5px Poppins, sans-serif; color: #111; } .addtip small { font: 500 12px/1.45 Poppins, sans-serif; color: #6d7178; } .addtip small b { color: #e80012; }
+.cropbar { display: flex; gap: 10px; justify-content: center; } .cropbar .swap { flex: 1; }
+#addSheet .row { margin-top: auto; position: sticky; bottom: calc(-18px - env(safe-area-inset-bottom, 0px)); background: #fff; padding: 10px 0 calc(env(safe-area-inset-bottom, 0px) + 18px); z-index: 2; }
+.cropper { position: fixed; inset: 0; z-index: 50; background: #0b0c0e; display: grid; grid-template-rows: auto 1fr auto; gap: 12px; padding: calc(env(safe-area-inset-top, 0px) + 14px) 16px calc(env(safe-area-inset-bottom, 0px) + 16px); color: #fff; }
+.cropper[hidden] { display: none; }
+.crtop { display: grid; gap: 2px; text-align: center; font: 800 17px Poppins, sans-serif; } .crtop small { font: 500 12.5px Poppins, sans-serif; color: #a9adb4; }
+.crstage { min-height: 0; display: grid; place-items: center; }
+.crwrap { position: relative; display: inline-block; max-width: 100%; max-height: 100%; line-height: 0; touch-action: none; }
+.crwrap img { max-width: calc(100vw - 32px); max-height: calc(100svh - 220px); display: block; }
+.crbox { position: absolute; box-shadow: 0 0 0 9999px rgba(0,0,0,.55); outline: 2px solid #fff; touch-action: none; cursor: move; }
+.crbox i { position: absolute; width: 26px; height: 26px; border: 4px solid #e80012; background: rgba(255,255,255,.15); }
+.crbox i[data-c="tl"] { left: 0; top: 0; border-right: 0; border-bottom: 0; } .crbox i[data-c="tr"] { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+.crbox i[data-c="bl"] { left: 0; bottom: 0; border-right: 0; border-top: 0; } .crbox i[data-c="br"] { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+.crwrap { overflow: hidden; }
+.crrow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; } .crrow .btn { white-space: nowrap; padding-left: 8px; padding-right: 8px; }
+</style>
 </head>
 <body>
 <video id="cam" playsinline muted autoplay></video>
@@ -650,13 +672,16 @@ input, textarea, select { font-size: 16px !important; }
   <div class="vsbar"><button class="btn ghost" id="vsFlip" type="button">Flip</button><button class="btn" id="vsHold" type="button">Hold it in AR</button></div>
 </section>
 <div class="sheet" id="addSheet" hidden role="dialog" aria-label="Add a slab">
-  <h2>Add a slab</h2>
+  <div class="addtop"><button class="vx" id="addBackBtn" type="button" aria-label="Back">←</button><h2>Add a slab</h2></div>
+  <div class="addtip"><b>📄 Use slab scans, not photos</b><span>Your grader's scans of the front and back look best. PSA and CGC show them on the cert page for most newer certs.</span>
+    <small>* No scans? (older PSA certs, BGS) Take a straight photo on a plain, dark background, then tap <b>✂ Crop</b> to trim it to the slab. We even out the colours for you.</small></div>
   <label class="addpick" for="aBoth" id="aBothBtn"><b>＋ Choose your scans</b><small>Front and back together. We'll read the label for you.</small></label>
   <input type="file" id="aBoth" accept="image/*" multiple hidden>
   <div class="picks" id="aPicks" hidden>
     <label class="pick" for="aFront"><img id="aFrontPrev" alt="" hidden><span>Front<small>tap to change</small></span></label>
     <label class="pick" for="aBack"><img id="aBackPrev" alt="" hidden><span>Back<small id="aBackHint">auto if skipped</small></span></label>
   </div>
+  <div class="cropbar" id="aCrops" hidden><button class="swap" id="aCropF" type="button">✂ Crop front</button><button class="swap" id="aCropB" type="button" hidden>✂ Crop back</button></div>
   <button class="swap" id="aSwap" type="button" hidden>⇄ Swap front and back</button>
   <input type="file" id="aFront" accept="image/*" hidden>
   <input type="file" id="aBack" accept="image/*" hidden>
@@ -667,6 +692,11 @@ input, textarea, select { font-size: 16px !important; }
   <label class="field">Cert number<input id="aCert" type="text" inputmode="numeric" placeholder="e.g. 123773306" autocomplete="off" maxlength="16"></label>
   </details>
   <div class="row"><button class="btn ghost" id="addCancel" type="button">Cancel</button><button class="btn" id="addSave" type="button" disabled>Add slab</button></div>
+</div>
+<div class="cropper" id="cropper" hidden role="dialog" aria-label="Crop">
+  <div class="crtop"><b>Crop to the slab</b><small>Drag the corners to the edges of the slab</small></div>
+  <div class="crstage"><div class="crwrap" id="crWrap"><img id="crImg" alt=""><div class="crbox" id="crBox"><i data-c="tl"></i><i data-c="tr"></i><i data-c="bl"></i><i data-c="br"></i></div></div></div>
+  <div class="crrow"><button class="btn ghost" id="crRot" type="button">⟳ Rotate</button><button class="btn ghost" id="crCancel" type="button">Cancel</button><button class="btn" id="crDone" type="button">Done</button></div>
 </div>
 
 <script type="module">
@@ -2446,7 +2476,7 @@ $("scrim").addEventListener("click", closeSheets);
 // add a slab: pick both scans at once; the label is read for you (grader, grade, cert, card) and front/back are sorted
 let addFront = null, addBack = null, addRead = null, addTok = 0;
 const showPrev = (img, f) => { const im = $(img); if (im.src && im.src.startsWith("blob:")) URL.revokeObjectURL(im.src); if (f) { im.src = URL.createObjectURL(f); im.hidden = false; } else { im.hidden = true; im.removeAttribute("src"); } };
-function addSync() { showPrev("aFrontPrev", addFront); showPrev("aBackPrev", addBack); $("aPicks").hidden = !addFront; $("aSwap").hidden = !(addFront && addBack); $("aBothBtn").classList.toggle("small", !!addFront); $("addSave").disabled = !addFront; }
+function addSync() { showPrev("aFrontPrev", addFront); showPrev("aBackPrev", addBack); $("aPicks").hidden = !addFront; $("aSwap").hidden = !(addFront && addBack); $("aBothBtn").classList.toggle("small", !!addFront); $("addSave").disabled = !addFront; $("aCrops").hidden = !addFront; $("aCropB").hidden = !addBack; }
 async function readScan(file) {   // Claude reads one photo's label through the scan service
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
   const k = Math.min(1, 1568 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
@@ -2482,10 +2512,42 @@ $("aBoth").addEventListener("change", () => { const fs = [...$("aBoth").files]; 
 $("aFront").addEventListener("change", () => { const f = $("aFront").files[0]; if (!f) return; addFront = f; addSync(); addDetect(); });
 $("aBack").addEventListener("change", () => { const f = $("aBack").files[0]; if (!f) return; addBack = f; addSync(); if (!addRead) addDetect(); });
 $("aSwap").addEventListener("click", () => { [addFront, addBack] = [addBack, addFront]; addSync(); });
+// crop a photo to the slab (owner, 8 Dec 2026: for old certs and BGS that have no scans); the colours are evened out on save
+let crSide = null, crSrc = null, crB = [0.04, 0.04, 0.96, 0.96];
+const crLoad = (blob) => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(blob); });
+function crDraw() { const b = $("crBox").style; b.left = crB[0] * 100 + "%"; b.top = crB[1] * 100 + "%"; b.width = (crB[2] - crB[0]) * 100 + "%"; b.height = (crB[3] - crB[1]) * 100 + "%"; }
+async function crOpen(side) {
+  const f = side === "front" ? addFront : addBack; if (!f) return; crSide = side; crSrc = await crLoad(f);
+  $("crImg").src = crSrc.src; crB = [0.04, 0.04, 0.96, 0.96]; crDraw(); $("cropper").hidden = false;
+}
+window.__crOpen = crOpen;
+$("aCropF").addEventListener("click", () => crOpen("front")); $("aCropB").addEventListener("click", () => crOpen("back"));
+$("crCancel").addEventListener("click", () => { $("cropper").hidden = true; });
+$("crRot").addEventListener("click", async () => {
+  const c = document.createElement("canvas"), w = crSrc.naturalWidth, h = crSrc.naturalHeight; c.width = h; c.height = w; const g = c.getContext("2d");
+  g.translate(h, 0); g.rotate(Math.PI / 2); g.drawImage(crSrc, 0, 0);
+  const blob = await new Promise((r) => c.toBlob(r, "image/jpeg", 0.95)); crSrc = await crLoad(blob); $("crImg").src = crSrc.src; crB = [0.04, 0.04, 0.96, 0.96]; crDraw();
+});
+$("crDone").addEventListener("click", async () => {
+  const W = crSrc.naturalWidth, H = crSrc.naturalHeight, x = Math.round(crB[0] * W), y = Math.round(crB[1] * H), w = Math.round((crB[2] - crB[0]) * W), h = Math.round((crB[3] - crB[1]) * H);
+  const c = document.createElement("canvas"); c.width = w; c.height = h; c.getContext("2d").drawImage(crSrc, x, y, w, h, 0, 0, w, h);
+  const blob = await new Promise((r) => c.toBlob(r, "image/jpeg", 0.92)), file = new File([blob], crSide + "-cropped.jpg", { type: "image/jpeg" });
+  if (crSide === "front") addFront = file; else addBack = file; $("cropper").hidden = true; addSync();
+});
+(() => {   // drag a corner, or the whole box
+  let drag = null;
+  $("crBox").addEventListener("pointerdown", (e) => { const r = $("crWrap").getBoundingClientRect(); drag = { c: e.target.dataset.c || "move", x: e.clientX, y: e.clientY, w: r.width, h: r.height, b: crB.slice() }; $("crBox").setPointerCapture(e.pointerId); e.preventDefault(); });
+  $("crBox").addEventListener("pointermove", (e) => { if (!drag) return; const dx = (e.clientX - drag.x) / drag.w, dy = (e.clientY - drag.y) / drag.h, b = drag.b.slice(), M = 0.1, cl = (v) => Math.max(0, Math.min(1, v));
+    if (drag.c === "move") { const bw = b[2] - b[0], bh = b[3] - b[1]; b[0] = cl(Math.min(b[0] + dx, 1 - bw)); b[1] = cl(Math.min(b[1] + dy, 1 - bh)); b[2] = b[0] + bw; b[3] = b[1] + bh; }
+    else { if (drag.c[1] === "l") b[0] = cl(Math.min(b[0] + dx, b[2] - M)); else b[2] = cl(Math.max(b[2] + dx, b[0] + M)); if (drag.c[0] === "t") b[1] = cl(Math.min(b[1] + dy, b[3] - M)); else b[3] = cl(Math.max(b[3] + dy, b[1] + M)); }
+    crB = b; crDraw(); });
+  const end = () => { drag = null; }; $("crBox").addEventListener("pointerup", end); $("crBox").addEventListener("pointercancel", end);
+})();
+$("addBackBtn").addEventListener("click", () => $("addCancel").click());
 function openAdd(cert, name) {
   addFront = addBack = null; addRead = null; addTok++; addSync(); $("aDetect").hidden = true; $("aMore").open = false;
   $("aFront").value = $("aBack").value = $("aBoth").value = ""; $("aName").value = name || ""; $("aCert").value = cert || ""; $("aGrader").value = $("aGrade").value = "";
-  $("vault").hidden = true; info.hidden = true; $("addSheet").hidden = false; $("scrim").hidden = false;
+  $("vault").hidden = true; info.hidden = true; $("addSheet").hidden = false; $("addSheet").scrollTop = 0;   // a full page of its own (owner, 8 Dec 2026)
 }
 $("addCancel").addEventListener("click", () => { if (GO === "add") { location.replace("case.html"); return; } closeSheets(); });
 // Even out a slab scan (same as tools/even_scans.py): label whites made neutral, the same black and white points, colour strength nudged to one level
