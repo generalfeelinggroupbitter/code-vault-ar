@@ -3211,3 +3211,4 @@ exeggutor-japanese-jungle-103 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of 
 clefable-japanese-jungle-36-holo | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 176 from Alt; pop 45 grades
 meowth-japanese-jungle-52 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
 pidgeot-japanese-jungle-18-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+electrode-jungle-unlimited-holo-2 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
