@@ -2692,3 +2692,15 @@ roserade-diamond-pearl-holo-13 | PSA 8.5 | ALT-READ | 2026-12-08 (no sales in la
 roserade-diamond-pearl-holo-13 | BGS 8.5 | ALT-READ | 2026-12-08 (no sales in last 12 months)
 roserade-diamond-pearl-holo-13 | CGC 10 | ALT-READ | 2026-12-08 (no sales in last 12 months)
 roserade-diamond-pearl-holo-13 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read; CGC BL chip skipped)
+torterra-diamond-pearl-holo-17 | PSA 10 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | PSA 9 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | PSA 8.5 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | PSA 8 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | CGC 9.5 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | CGC 9 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | CGC 8.5 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | CGC 8 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | CGC 5.5 | ALT-READ | 2026-12-08
+torterra-diamond-pearl-holo-17 | BGS 8.5 | ALT-READ | 2026-12-08 (no sales)
+torterra-diamond-pearl-holo-17 | CGC 10 | ALT-READ | 2026-12-08 (no sales)
+torterra-diamond-pearl-holo-17 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read; Relisted/Unpaid excluded)
