@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 58942 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 59066 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1318,21 +1318,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-01-01 at $36
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Drowzee #096
-`drowzee-japanese-base-set-no-rarity-96` · checked 2026-12-03 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`drowzee-japanese-base-set-no-rarity-96` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/b925edd6-919b-499a-bf6e-24f36bc5bc7e/external
 
-- **PSA 10**: 2 sales, newest 2026-10-03 at $3,660
-- **PSA 9**: 4 sales, newest 2026-11-23 at $930
-- **PSA 8**: 2 sales, newest 2026-10-24 at $171
-- **PSA 7**: 1 sale, newest 2026-09-26 at $86
-- **PSA 6**: 1 sale, newest 2026-10-04 at $74
-- PSA 5: *none found*
+- **PSA 10**: 40 sales, newest 2026-11-29 at $188
+- **PSA 9**: 25 sales, newest 2026-11-15 at $43
+- **PSA 8**: 3 sales, newest 2026-10-13 at $29
+- PSA 7: *none found*
+- **PSA 6**: 1 sale, newest 2026-03-04 at $30
+- **PSA 5**: 1 sale, newest 2026-11-22 at $36
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
-- **CGC 9**: 1 sale, newest 2026-11-12 at $279
-- **CGC 8.5**: 1 sale, newest 2026-11-06 at $148
+- **CGC 10**: 16 sales, newest 2026-11-29 at $28
+- **CGC 9.5**: 6 sales, newest 2026-11-01 at $18
+- **CGC 9**: 9 sales, newest 2026-11-11 at $29
+- **CGC 8.5**: 8 sales, newest 2026-11-11 at $12
+- **CGC 8**: 13 sales, newest 2026-11-11 at $7
 - Raw: *none found*
+- **CGC 6.5**: 3 sales, newest 2026-11-11 at $6
+- **CGC 7.5**: 5 sales, newest 2026-11-11 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-11-09 at $100
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Dugtrio #051
 `dugtrio-japanese-base-set-no-rarity-51` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/9e108d72-061c-4c9f-b56e-a3fc4cf8b2f8/external
