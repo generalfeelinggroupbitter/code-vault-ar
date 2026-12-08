@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3033 cards, 55243 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3034 cards, 55397 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21808,6 +21808,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `raichu-japanese-soulsilver-collection-1st-edition-holo-33` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-04 at $303
+
+## 2009 Pokémon Platinum Arceus #1 Charizard Cracked Ice Holo
+`charizard-platinum-arceus-cracked-ice-holo-1` · checked 2026-12-08 · -
+
+- **PSA 10**: 7 sales, newest 2026-11-05 at $20,599
+- **PSA 9**: 25 sales, newest 2026-12-06 at $1,311
+- **PSA 8**: 54 sales, newest 2026-11-29 at $500
+- **PSA 6**: 44 sales, newest 2026-12-07 at $225
+- **CGC 9.5**: 1 sale, newest 2026-02-19 at $405
+- **CGC 9**: 2 sales, newest 2026-03-19 at $200
+- **CGC 8.5**: 8 sales, newest 2026-12-06 at $210
+- **CGC 8**: 11 sales, newest 2026-12-01 at $200
+- **PSA 8.5**: 2 sales, newest 2026-08-06 at $600
 
 ## 2009 Pokémon Platinum Arceus Arceus Lv.X Holo #96
 `arceus-lv-x-platinum-arceus-96-holo` · checked 2026-12-08 · -
