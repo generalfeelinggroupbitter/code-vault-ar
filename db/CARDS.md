@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 72176 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 72518 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7184,21 +7184,57 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 4 sales, newest 2026-12-01 at $90
 
 ## 1999 Pokémon Base Set Unlimited Zapdos #16/102 Holo
-`zapdos-base-set-unlimited-holo-16` · checked 2026-12-07 · Alt
+`zapdos-base-set-unlimited-holo-16` · checked 2026-12-08 · Alt, https://alt.xyz/itm/5a3d35dc-8bf0-437a-8734-4d9de2020758/external
 > ⚠️ PSA 1 sells above PSA 6 ($84 vs $36): check those sales are this card and grade
 > ⚠️ PSA 1 sells above PSA 2 ($84 vs $45): check those sales are this card and grade
 > ⚠️ PSA 1 sells above PSA 3 ($84 vs $38): check those sales are this card and grade
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $2,175
-- **PSA 9**: 6 sales, newest 2026-12-02 at $212
-- **PSA 8**: 15 sales, newest 2026-12-01 at $135
-- **PSA 7**: 9 sales, newest 2026-11-30 at $67
-- **PSA 6**: 4 sales, newest 2026-11-29 at $50
-- **PSA 5**: 1 sale, newest 2026-11-26 at $35
-- **PSA 4**: 3 sales, newest 2026-06-18 at $45
-- **PSA 3**: 23 sales, newest 2026-11-03 at $36
-- **PSA 2**: 2 sales, newest 2026-11-25 at $40
-- **PSA 1**: 9 sales, newest 2026-12-01 at $90
+- **PSA 10**: 16 sales, newest 2026-12-05 at $1,533
+- **PSA 9**: 14 sales, newest 2026-12-05 at $229
+- **PSA 8**: 14 sales, newest 2026-12-06 at $123
+- **PSA 7**: 14 sales, newest 2026-11-30 at $67
+- **PSA 6**: 16 sales, newest 2026-12-05 at $50
+- **PSA 5**: 15 sales, newest 2026-11-26 at $35
+- **PSA 4**: 16 sales, newest 2026-12-03 at $34
+- **PSA 3**: 31 sales, newest 2026-11-11 at $28
+- **PSA 2**: 9 sales, newest 2026-11-25 at $40
+- **PSA 1**: 16 sales, newest 2026-12-03 at $85
+- **CGC 10**: 15 sales, newest 2026-11-22 at $372
+- **CGC 9.5**: 11 sales, newest 2026-10-18 at $156
+- **CGC 9**: 14 sales, newest 2026-12-05 at $85
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $50
+- **CGC 8**: 15 sales, newest 2026-12-05 at $51
+- **CGC 7**: 16 sales, newest 2026-11-20 at $36
+- **BGS 9.5**: 1 sale, newest 2026-08-02 at $338
+- **BGS 9**: 16 sales, newest 2026-11-15 at $153
+- **BGS 8.5**: 14 sales, newest 2026-11-26 at $74
+- **BGS 8**: 13 sales, newest 2026-12-03 at $30
+- **BGS 4.5**: 1 sale, newest 2026-03-04 at $24
+- **BGS 5**: 1 sale, newest 2026-10-27 at $15
+- **BGS 5.5**: 3 sales, newest 2026-10-18 at $20
+- **BGS 6.5**: 1 sale, newest 2026-01-05 at $25
+- **BGS 7.5**: 6 sales, newest 2026-12-01 at $35
+- **CGC 1.5**: 1 sale, newest 2026-12-03 at $50
+- **CGC 3.5**: 3 sales, newest 2026-12-02 at $14
+- **CGC 4**: 1 sale, newest 2026-11-07 at $25
+- **CGC 4.5**: 6 sales, newest 2026-11-19 at $16
+- **CGC 5**: 6 sales, newest 2026-11-04 at $5
+- **CGC 5.5**: 15 sales, newest 2026-11-14 at $45
+- **CGC 6**: 13 sales, newest 2026-12-04 at $35
+- **CGC 6.5**: 16 sales, newest 2026-10-27 at $44
+- **CGC 7.5**: 16 sales, newest 2026-11-29 at $66
+- **CGC Authentic**: 16 sales, newest 2026-11-01 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-04-05 at $1,326
+- **PSA 1.5**: 1 sale, newest 2026-03-14 at $99
+- **PSA 7.5**: 1 sale, newest 2026-03-12 at $54
+- **PSA 8.5**: 6 sales, newest 2026-11-26 at $167
+- **PSA Authentic**: 1 sale, newest 2026-08-29 at $300
+- **SGC 10**: 2 sales, newest 2026-11-08 at $338
+- **SGC 5**: 1 sale, newest 2026-07-06 at $13
+- **SGC 6**: 2 sales, newest 2026-11-22 at $30
+- **SGC 7**: 1 sale, newest 2026-06-30 at $45
+- **SGC 8**: 1 sale, newest 2026-05-22 at $64
+- **SGC 9**: 2 sales, newest 2026-06-03 at $61
 
 ## 1999 Pokémon Fossil 1st Edition Aerodactyl #1/62 Holo
 `aerodactyl-fossil-1st-edition-holo-1` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
