@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 60002 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 60054 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1630,8 +1630,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Koffing #109
 `koffing-japanese-base-set-no-rarity-109` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/7cd5ed46-0e57-41de-a0d1-1851f8af2d6b/external
 
-- **PSA 10**: 21 sales, newest 2026-11-25 at $194
-- **PSA 9**: 25 sales, newest 2026-11-15 at $75
+- **PSA 10**: 38 sales, newest 2026-11-25 at $194
+- **PSA 9**: 30 sales, newest 2026-11-15 at $75
 - **PSA 8**: 8 sales, newest 2026-12-06 at $16
 - **PSA 7**: 6 sales, newest 2026-11-28 at $10
 - **PSA 6**: 1 sale, newest 2026-11-02 at $10
@@ -2431,8 +2431,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Weedle #013
 `weedle-japanese-base-set-no-rarity-13` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/d096e6e1-619a-4ced-b427-1c239d73711d/external
 
-- **PSA 10**: 15 sales, newest 2026-11-18 at $141
-- **PSA 9**: 16 sales, newest 2026-11-26 at $45
+- **PSA 10**: 35 sales, newest 2026-11-18 at $141
+- **PSA 9**: 26 sales, newest 2026-11-26 at $45
 - **PSA 8**: 5 sales, newest 2026-11-06 at $19
 - PSA 7: *none found*
 - **PSA 6**: 3 sales, newest 2026-11-02 at $10
