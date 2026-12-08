@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 67393 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 67397 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26101,7 +26101,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-10 at $1,200
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
-`blastoise-disco-holo-test-print-2` · checked 2026-12-03 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year)
+`blastoise-disco-holo-test-print-2` · checked 2026-12-08 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year), https://alt.xyz/itm/b0c4fa69-8e18-4cb3-875f-cc1184acbc99/external
 
 - PSA 10: *none found*
 - PSA 9: *none found*
@@ -26113,14 +26113,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
-- **CGC 10**: 3 sales, newest 2026-03-30 at $27,500
-- **CGC 9.5**: 3 sales, newest 2026-04-13 at $11,400
+- **CGC 10**: 4 sales, newest 2026-03-30 at $27,500
+- **CGC 9.5**: 3 sales, newest 2026-04-12 at $11,400
 - **CGC 8**: 1 sale, newest 2023-11 at $10,675
 - Raw: *none found*
 - **CGC 4.5**: 1 sale, newest 2023-04-21 at $15,625
-- **CGC 5.5**: 2 sales, newest 2026-05-25 at $5,880
-- **CGC 7.5**: 2 sales, newest 2025-12-29 at $5,400
-- **CGC AU**: 1 sale, newest 2026-06-27 at $4,000
+- **CGC 5.5**: 3 sales, newest 2026-05-24 at $5,880
+- **CGC 7.5**: 2 sales, newest 2025-12-28 at $5,400
+- **CGC Authentic**: 1 sale, newest 2026-06-27 at $4,000
 
 ## Charizard 4/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `charizard-disco-holo-test-print-4` · checked 2026-12-08 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/f24e3b02-b0dc-4fcf-b295-33bbde1aaf22/external
@@ -26545,7 +26545,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC AU**: 1 sale, newest 2026-03-28 at $3,500
 
 ## Venusaur 15/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
-`venusaur-disco-holo-test-print-15` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Heritage
+`venusaur-disco-holo-test-print-15` · checked 2026-12-08 · Alt, eBay (3-year), Goldin, Heritage, https://alt.xyz/itm/94ffe2eb-2ffe-46ca-9401-ad7b6a4af6c5/external
 
 - PSA 10: *none found*
 - PSA 9: *none found*
@@ -26557,6 +26557,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
+- **CGC 10**: 2 sales, newest 2026-03-19 at $23,600
 - **CGC 8**: 3 sales, newest 2026-04-28 at $8,999
 - Raw: *none found*
 - **CGC 5.5**: 1 sale, newest 2023-04-21 at $6,562

@@ -3140,3 +3140,5 @@ zapdos-base-set-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-08 | replaced 27 sa
 charizard-base-set-shadowless-holo-4 | NOTE | 2026-12-08 | removed PSA 10 $5,000 eBay best offer 2026-04-11 (ebay.com/itm/389877397668): listing gone, price is under even a PSA 9 ($11K+), not a real PSA 10 Shadowless Charizard (owner OK 18:38)
 hitmonchan-base-set-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-08 | replaced 59 sales of the last 12 months with 129 from Alt; pop 27 grades
 poliwrath-base-set-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-08 | replaced 38 sales of the last 12 months with 163 from Alt; pop 40 grades
+blastoise-disco-holo-test-print-2 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 11 from Alt; pop 12 grades
+venusaur-disco-holo-test-print-15 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 6 from Alt; pop 8 grades

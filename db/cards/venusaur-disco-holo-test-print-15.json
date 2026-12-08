@@ -18,8 +18,7 @@
    "d": "2026-11-22",
    "g": "CGC 7.5",
    "usd": 3650,
-   "v": "eBay (auction, 41 bids; Alt lists it as the Disco test print)",
-   "url": "https://www.ebay.com/itm/137934678298"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-08",
@@ -31,19 +30,31 @@
    "d": "2026-04-28",
    "g": "CGC 8",
    "usd": 8999,
-   "v": "eBay (fixed price)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-03-28",
    "g": "CGC Authentic",
    "usd": 3500,
-   "v": "Heritage (auction)"
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "CGC 10",
+   "usd": 23600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "CGC 10",
+   "usd": 16134,
+   "v": "Alt-reported Goldin (auction)"
   },
   {
    "d": "2025-12-08",
    "g": "CGC 8",
    "usd": 3461,
-   "v": "eBay (auction, 35 bids)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2023-09-07",
@@ -76,7 +87,8 @@
   "Alt",
   "eBay (3-year)",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "https://alt.xyz/itm/94ffe2eb-2ffe-46ca-9401-ad7b6a4af6c5/external"
  ],
  "searched": [
   "Alt",
@@ -84,7 +96,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-08",
  "why": "other-grades",
  "story": [
   [
@@ -101,5 +113,39 @@
   "area": "art",
   "source": "https://www.cgccards.com/news/article/14311/",
   "why": "Genuine Base Set \"Disco\" holo test prints carry the Disco holo pattern in the art box; CGC has graded Disco examples of the Base Set holos."
- }
+ },
+ "pop": [
+  [
+   "CGC 10",
+   7
+  ],
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC 5",
+   2
+  ],
+  [
+   "CGC 3.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ]
+ ]
 }
