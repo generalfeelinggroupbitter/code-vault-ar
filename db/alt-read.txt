@@ -2864,3 +2864,39 @@ pachirisu-japanese-diamond-pearl-dawn-dash-holo | CGC 9 | ALT-READ | 2026-12-08
 pachirisu-japanese-diamond-pearl-dawn-dash-holo | CGC 8.5 | ALT-READ | 2026-12-08
 pachirisu-japanese-diamond-pearl-dawn-dash-holo | CGC 8 | ALT-READ | 2026-12-08
 pachirisu-japanese-diamond-pearl-dawn-dash-holo | ALT-DONE | 2026-12-08 (Alt listing has only CGC chips; all read)
+raichu-heartgold-soulsilver-reverse-holo-10 | PSA 10 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | PSA 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | PSA 8 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | BGS 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | BGS 8.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | BGS 8 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | CGC 9.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | CGC 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | CGC 8 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-reverse-holo-10 | ALT-DONE | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | PSA 10 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | PSA 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | PSA 8.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | PSA 8 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | BGS 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | BGS 8.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | CGC 10 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | CGC 9.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | CGC 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | CGC 8 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-holo-10 | ALT-DONE | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | PSA 10 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | PSA 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | PSA 8.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | PSA 8 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | BGS 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | BGS 8.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | BGS 8 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | CGC 10 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | CGC 9.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | CGC 9 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | CGC 8.5 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | CGC 8 | ALT-READ | 2026-12-08
+raichu-heartgold-soulsilver-undaunted-83-holo | ALT-DONE | 2026-12-08

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3040 cards, 55943 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3043 cards, 56110 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22134,6 +22134,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - BGS 9: *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
 
+## 2010 Pokémon HeartGold & SoulSilver #10 Raichu Holo
+`raichu-heartgold-soulsilver-holo-10` · checked 2026-12-08 · -
+
+- **PSA 10**: 2 sales, newest 2026-04-03 at $2,287
+- **PSA 9**: 8 sales, newest 2026-11-15 at $420
+- **PSA 8**: 8 sales, newest 2026-09-07 at $139
+- **CGC 9**: 5 sales, newest 2026-11-16 at $158
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $128
+- **CGC 8**: 5 sales, newest 2026-11-16 at $78
+- **BGS 8.5**: 1 sale, newest 2026-11-29 at $103
+
+## 2010 Pokémon HeartGold & SoulSilver #10 Raichu Reverse Holo
+`raichu-heartgold-soulsilver-reverse-holo-10` · checked 2026-12-08 · -
+
+- **PSA 9**: 2 sales, newest 2026-06-21 at $228
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $62
+- **CGC 8.5**: 1 sale, newest 2026-04-28 at $40
+- **CGC 8**: 2 sales, newest 2026-11-16 at $51
+- **BGS 8.5**: 1 sale, newest 2026-11-28 at $76
+
 ## 2010 Pokémon HeartGold & SoulSilver #111 Ho-Oh LEGEND (top half) Holo
 `ho-oh-legend-heartgold-soulsilver-111-top-half-holo` · checked 2026-12-07 · -
 
@@ -22280,6 +22300,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 16 sales, newest 2026-11-17 at $560
 - **PSA 8**: 7 sales, newest 2026-07-26 at $129
 - **CGC 9**: 2 sales, newest 2026-06-20 at $223
+
+## 2010 Pokémon HeartGold & SoulSilver Undaunted #83 Raichu Holo
+`raichu-heartgold-soulsilver-undaunted-83-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 4 sales, newest 2026-09-23 at $30,200
+- **PSA 9**: 35 sales, newest 2026-11-15 at $1,020
+- **PSA 8**: 55 sales, newest 2026-11-22 at $720
+- **CGC 10**: 2 sales, newest 2026-04-14 at $1,150
+- **CGC 9**: 5 sales, newest 2026-11-12 at $565
+- **CGC 8.5**: 13 sales, newest 2026-11-29 at $400
+- **CGC 8**: 5 sales, newest 2026-11-16 at $265
+- **BGS 9**: 5 sales, newest 2026-09-27 at $1,060
+- **BGS 8.5**: 2 sales, newest 2026-10-21 at $710
+- **BGS 8**: 1 sale, newest 2026-11-22 at $213
+- **PSA 8.5**: 1 sale, newest 2026-07-05 at $330
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted #85 Slowking Holo
 `slowking-undaunted-85-holo` · checked 2026-12-07 · -

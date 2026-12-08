@@ -1,0 +1,217 @@
+{
+ "id": "raichu-heartgold-soulsilver-holo-10",
+ "name": "2010 Pokémon HeartGold & SoulSilver #10 Raichu Holo",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "HEARTGOLD",
+  "10",
+  "HOLO"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "asOf": "2026-12-08",
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "BGS 8.5",
+   "usd": 103,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 9",
+   "usd": 158,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8.5",
+   "usd": 128,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8",
+   "usd": 78,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 420,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 9",
+   "usd": 1400,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "CGC 8",
+   "usd": 113,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC 8.5",
+   "usd": 149,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 9",
+   "usd": 2500,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 788,
+   "v": "Alt-reported Alt (best offer - price shown tagged Listing Price)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "CGC 8",
+   "usd": 90,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "CGC 9",
+   "usd": 119,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 8",
+   "usd": 139,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-08-31",
+   "g": "CGC 9",
+   "usd": 90,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "CGC 8",
+   "usd": 60,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "PSA 8",
+   "usd": 65,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "CGC 9",
+   "usd": 81,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2026-06-06",
+   "g": "PSA 9",
+   "usd": 320,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-06-06",
+   "g": "PSA 8",
+   "usd": 120,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 8",
+   "usd": 48,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "PSA 9",
+   "usd": 236,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-04-04",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-04-03",
+   "g": "PSA 10",
+   "usd": 2287,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 8",
+   "usd": 45,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-02-19",
+   "g": "CGC 9",
+   "usd": 67,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-01-07",
+   "g": "CGC 8.5",
+   "usd": 25,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2025-12-29",
+   "g": "PSA 8",
+   "usd": 48,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2025-12-23",
+   "g": "PSA 10",
+   "usd": 1600,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2025-12-23",
+   "g": "PSA 8",
+   "usd": 43,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "PSA 8",
+   "usd": 29,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2025-12-14",
+   "g": "CGC 8",
+   "usd": 16,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": []
+}

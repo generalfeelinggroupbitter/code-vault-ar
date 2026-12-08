@@ -1,0 +1,65 @@
+{
+ "id": "raichu-heartgold-soulsilver-reverse-holo-10",
+ "name": "2010 Pokémon HeartGold & SoulSilver #10 Raichu Reverse Holo",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "HEARTGOLD",
+  "10",
+  "REVERSE"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "asOf": "2026-12-08",
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "BGS 8.5",
+   "usd": 76,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8",
+   "usd": 51,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8",
+   "usd": 42,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 9",
+   "usd": 228,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-04-28",
+   "g": "CGC 8.5",
+   "usd": 40,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2026-04-24",
+   "g": "PSA 9",
+   "usd": 450,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "CGC 9.5",
+   "usd": 62,
+   "v": "Alt-reported Alt (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": []
+}
