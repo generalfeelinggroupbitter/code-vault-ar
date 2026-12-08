@@ -83,7 +83,9 @@
           let cands = [], seen = [];   // 9 Dec 01:05: on a no-match, log the names Alt showed, so the matching can be fixed
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
           else for (const q of [c.n || c.q, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
-            await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
+            {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
+              const url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
+              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { await sleep(3000); await load(url, (d) => hitsOf(d).length > 0, 25000); } }
             await sleep(2500);   // let every result's name arrive before matching
             const allHits = hitsOf(frame.contentDocument); seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
