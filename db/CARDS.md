@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 67123 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 67032 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6247,7 +6247,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `charizard-base-set-shadowless-holo-4` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Goldin, Heritage, https://alt.xyz/itm/8df8e55f-855d-468d-9ac3-1f2a90e8472e/external
 
 - **PSA 10**: 5 sales, newest 2026-11-08 at $264,000
-- **PSA 9**: 67 sales, newest 2026-12-07 at $4,000
+- **PSA 9**: 31 sales, newest 2026-12-07 at $4,000
 - **PSA 8**: 17 sales, newest 2026-12-07 at $5,250
 - **PSA 7**: 19 sales, newest 2026-12-01 at $3,600
 - **PSA 6**: 21 sales, newest 2026-12-06 at $2,050
@@ -6262,10 +6262,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 8 sales, newest 2026-10-28 at $5,500
 - **CGC 8**: 9 sales, newest 2026-11-11 at $3,250
 - **CGC 7**: 16 sales, newest 2026-11-01 at $2,010
-- **BGS 9.5**: 16 sales, newest 2026-11-29 at $26,840
-- **BGS 9**: 19 sales, newest 2026-10-08 at $5,760
-- **BGS 8.5**: 43 sales, newest 2026-12-03 at $3,721
-- **BGS 8**: 35 sales, newest 2026-12-06 at $3,000
+- **BGS 9.5**: 14 sales, newest 2026-11-29 at $26,840
+- **BGS 9**: 17 sales, newest 2026-10-08 at $5,760
+- **BGS 8.5**: 15 sales, newest 2026-12-03 at $3,721
+- **BGS 8**: 13 sales, newest 2026-12-06 at $3,000
 - **BGS 1**: 2 sales, newest 2026-11-08 at $601
 - **BGS 2.5**: 3 sales, newest 2026-11-01 at $1,000
 - **BGS 3**: 2 sales, newest 2026-06-02 at $1,000
@@ -6286,7 +6286,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 2 sales, newest 2026-06-25 at $850
 - **CGC 3.5**: 7 sales, newest 2026-11-12 at $899
 - **CGC 4**: 9 sales, newest 2026-10-14 at $1,199
-- **CGC 4.5**: 15 sales, newest 2026-12-03 at $1,000
+- **CGC 4.5**: 14 sales, newest 2026-12-03 at $1,000
 - **CGC 5**: 16 sales, newest 2026-11-29 at $1,020
 - **CGC 5.5**: 16 sales, newest 2026-11-06 at $1,380
 - **CGC 6**: 14 sales, newest 2026-11-22 at $1,125
