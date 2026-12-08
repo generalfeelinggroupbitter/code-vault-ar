@@ -3058,3 +3058,6 @@ rattata-japanese-base-set-no-rarity-19 | ONEREAD-DONE | 2026-12-08 | replaced 14
 dewgong-japanese-base-set-no-rarity-87 | ONEREAD-DONE | 2026-12-08 | replaced 16 sales of the last 12 months with 56 from Alt; pop 32 grades
 voltorb-japanese-base-set-no-rarity-100 | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 94 from Alt; pop 32 grades
 gyarados-japanese-base-set-130-holo | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 345 from Alt; pop 47 grades
+voltorb-japanese-base-set-no-rarity-100 | ONEREAD-DONE | 2026-12-08 | replaced 94 sales of the last 12 months with 115 from Alt; pop 32 grades
+dewgong-japanese-base-set-no-rarity-87 | ONEREAD-DONE | 2026-12-08 | replaced 56 sales of the last 12 months with 62 from Alt; pop 32 grades
+rattata-japanese-base-set-no-rarity-19 | ONEREAD-DONE | 2026-12-08 | replaced 94 sales of the last 12 months with 120 from Alt; pop 31 grades

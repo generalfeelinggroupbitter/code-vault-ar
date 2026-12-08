@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 59949 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 60002 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1258,8 +1258,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Dewgong #087
 `dewgong-japanese-base-set-no-rarity-87` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/21fdb1e1-904c-4fb1-8c04-022ce6a556a1/external
 
-- **PSA 10**: 17 sales, newest 2026-11-18 at $258
-- **PSA 9**: 17 sales, newest 2026-10-16 at $125
+- **PSA 10**: 22 sales, newest 2026-11-18 at $258
+- **PSA 9**: 18 sales, newest 2026-10-16 at $125
 - **PSA 8**: 8 sales, newest 2026-11-27 at $23
 - **PSA 7**: 1 sale, newest 2024-05-06 at $19
 - **PSA 5**: 1 sale, newest 2026-03-04 at $15
@@ -2169,8 +2169,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Rattata #019
 `rattata-japanese-base-set-no-rarity-19` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/d06be96b-8436-4716-8599-77e1b2e01163/external
 
-- **PSA 10**: 16 sales, newest 2026-11-25 at $187
-- **PSA 9**: 17 sales, newest 2026-12-02 at $50
+- **PSA 10**: 39 sales, newest 2026-11-25 at $187
+- **PSA 9**: 20 sales, newest 2026-12-02 at $50
 - **PSA 8**: 9 sales, newest 2026-11-10 at $15
 - PSA 7: *none found*
 - PSA 6: *none found*
@@ -2363,8 +2363,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Voltorb #100
 `voltorb-japanese-base-set-no-rarity-100` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/e3b2cfc0-b966-4ba9-9f55-b8cbcfadd51c/external
 
-- **PSA 10**: 15 sales, newest 2026-11-27 at $180
-- **PSA 9**: 16 sales, newest 2026-11-21 at $38
+- **PSA 10**: 30 sales, newest 2026-11-27 at $180
+- **PSA 9**: 22 sales, newest 2026-11-21 at $38
 - **PSA 8**: 8 sales, newest 2026-11-22 at $19
 - **PSA 7**: 3 sales, newest 2026-10-20 at $12
 - **PSA 6**: 1 sale, newest 2026-09-20 at $16
