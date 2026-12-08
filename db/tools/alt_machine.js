@@ -21,7 +21,7 @@
   const want = (id) => { const w = id.toLowerCase(); const num = (w.match(/-(\d+)(?:-holo)?$/) || w.match(/-(\d+)-/) || [])[1];
     return { num, poke: w.split("-")[0], first: /1st-edition/.test(w), shadowless: /shadowless/.test(w), unlimited: /unlimited/.test(w), norarity: /no-rarity/.test(w), japanese: /japanese/.test(w), holo: /holo/.test(w), reverse: /reverse/.test(w) }; };
   const matches = (name, card, wn) => { const n = name.toLowerCase().replace(/[^a-z0-9#. ]/g, " ");
-    if (wn.num && !new RegExp("#0*" + wn.num + "\\b").test(n)) return false;
+    if (wn.num && /#/.test(n) && !new RegExp("#0*" + wn.num + "\\b").test(n)) return false;   // Japanese cards on Alt often have no number
     if (!n.replace(/\s/g, "").includes(wn.poke.replace(/[^a-z]/g, ""))) return false;
     if (wn.first !== /1st edition/.test(n)) return false;
     if (wn.shadowless !== /shadowless/.test(n)) return false;
