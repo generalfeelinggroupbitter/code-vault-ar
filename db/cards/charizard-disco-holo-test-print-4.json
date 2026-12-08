@@ -10,30 +10,28 @@
  "not": [],
  "sales": [
   {
-   "d": "2026-10-23",
+   "d": "2026-10-22",
    "g": "CGC Pristine 10",
    "usd": 300000,
-   "v": "Fanatics Collect (Premier)",
-   "url": "https://sales-history.fanaticscollect.com/?q=disco%20charizard"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-04-21",
-   "g": "CGC AU",
+   "g": "CGC Authentic",
    "usd": 18500,
-   "v": "eBay (best offer)",
-   "x": "listprice"
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-03-28",
-   "g": "CGC AU",
+   "g": "CGC Authentic",
    "usd": 11250,
-   "v": "Heritage"
+   "v": "Alt-reported Heritage (auction)"
   },
   {
-   "d": "2026-02-16",
+   "d": "2026-02-15",
    "g": "CGC 8",
    "usd": 38440,
-   "v": "Goldin"
+   "v": "Alt-reported Goldin (auction)"
   },
   {
    "d": "2025-05-23",
@@ -59,18 +57,15 @@
   "Fanatics",
   "Goldin",
   "Heritage",
-  "eBay"
+  "eBay",
+  "https://alt.xyz/itm/f24e3b02-b0dc-4fcf-b295-33bbde1aaf22/external"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-08",
  "why": "vault",
  "certs": {
   "6089193004": "CGC AU"
  },
  "pop": [
-  [
-   "CGC Pristine 10",
-   1
-  ],
   [
    "CGC 10",
    4
@@ -85,6 +80,14 @@
   ],
   [
    "CGC 5.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Pristine 10",
    1
   ],
   [

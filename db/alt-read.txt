@@ -3131,3 +3131,6 @@ venusaur-base-set-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-08 | replaced 91 
 clefairy-base-set-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-08 | replaced 28 sales of the last 12 months with 258 from Alt; pop 49 grades
 charizard-base-set-shadowless-holo-4 | ONEREAD-DONE | 2026-12-08 | replaced 79 sales of the last 12 months with 592 from Alt; pop 59 grades
 gyarados-base-set-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-08 | replaced 26 sales of the last 12 months with 231 from Alt; pop 43 grades
+charizard-disco-holo-test-print-4 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 4 from Alt; pop 6 grades
+alakazam-base-set-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-08 | replaced 56 sales of the last 12 months with 177 from Alt; pop 44 grades
+chansey-base-set-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 28 sales of the last 12 months with 202 from Alt; pop 51 grades

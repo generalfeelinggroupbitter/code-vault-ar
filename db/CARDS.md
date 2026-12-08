@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 66827 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 67123 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5759,33 +5759,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-31 at $19
 
 ## 1999 Pokémon Base Set 1st Edition Alakazam #1/102 Holo
-`alakazam-base-set-1st-edition-holo-1` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Heritage
+`alakazam-base-set-1st-edition-holo-1` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Heritage, https://alt.xyz/itm/9cf98842-8a4a-4ac0-ae20-7e2363b13fa8/external
 
-- **PSA 10**: 5 sales, newest 2026-09-21 at $45,000
-- **PSA 9**: 41 sales, newest 2026-11-30 at $5,160
-- **PSA 8**: 16 sales, newest 2026-11-26 at $2,654
-- **PSA 7**: 2 sales, newest 2026-11-29 at $1,700
-- **PSA 6**: 2 sales, newest 2026-11-30 at $1,250
-- **PSA 5**: 2 sales, newest 2026-11-29 at $760
-- **PSA 4**: 1 sale, newest 2026-12-02 at $590
-- **PSA 3**: 1 sale, newest 2026-03-24 at $320
-- PSA 2: *none found*
-- **PSA 1**: 1 sale, newest 2026-04-01 at $601
+- **PSA 10**: 15 sales, newest 2026-11-19 at $43,800
+- **PSA 9**: 26 sales, newest 2026-11-29 at $5,160
+- **PSA 8**: 22 sales, newest 2026-11-26 at $2,654
+- **PSA 7**: 12 sales, newest 2026-12-03 at $1,100
+- **PSA 6**: 13 sales, newest 2026-12-05 at $1,094
+- **PSA 5**: 15 sales, newest 2026-11-29 at $760
+- **PSA 4**: 10 sales, newest 2026-12-06 at $682
+- **PSA 3**: 7 sales, newest 2026-11-28 at $475
+- **PSA 2**: 2 sales, newest 2026-11-01 at $450
+- **PSA 1**: 2 sales, newest 2026-12-06 at $482
 - **CGC 10**: 4 sales, newest 2025-08-16 at $9,011
-- **CGC 9.5**: 3 sales, newest 2026-10-25 at $3,349
-- **CGC 9**: 9 sales, newest 2026-10-07 at $3,100
-- **CGC 8.5**: 4 sales, newest 2026-01-28 at $1,125
-- **CGC 8**: 11 sales, newest 2025-06-18 at $906
-- **CGC 7**: 1 sale, newest 2024-06-05 at $400
+- **CGC 9.5**: 4 sales, newest 2026-10-25 at $3,349
+- **CGC 9**: 12 sales, newest 2026-10-07 at $3,100
+- **CGC 8.5**: 7 sales, newest 2026-11-01 at $2,025
+- **CGC 8**: 18 sales, newest 2026-12-06 at $1,476
+- **CGC 7**: 5 sales, newest 2026-11-28 at $999
 - **BGS 9.5**: 2 sales, newest 2026-04-15 at $8,900
-- **BGS 9**: 3 sales, newest 2026-07-19 at $3,329
-- **BGS 8**: 1 sale, newest 2026-11-30 at $1,260
+- **BGS 9**: 5 sales, newest 2026-11-08 at $2,400
+- **BGS 8.5**: 2 sales, newest 2026-10-06 at $2,400
+- **BGS 8**: 7 sales, newest 2026-10-06 at $2,000
 - **Raw**: 2 sales, newest 2025-10-01 at $275
-- **CGC 4.5**: 1 sale, newest 2021-12-07 at $104
-- **CGC 5.5**: 1 sale, newest 2025-05-21 at $300
-- **CGC 6**: 1 sale, newest 2026-02-04 at $500
-- **CGC 7.5**: 5 sales, newest 2025-06-25 at $438
+- **BGS 5**: 2 sales, newest 2026-08-31 at $612
+- **BGS 6**: 1 sale, newest 2026-08-12 at $658
+- **BGS 7.5**: 3 sales, newest 2026-11-11 at $900
+- **CGC 3.5**: 1 sale, newest 2026-08-22 at $445
+- **CGC 4**: 1 sale, newest 2026-05-18 at $466
+- **CGC 4.5**: 3 sales, newest 2026-08-19 at $599
+- **CGC 5**: 5 sales, newest 2026-10-07 at $899
+- **CGC 5.5**: 7 sales, newest 2026-09-29 at $854
+- **CGC 6**: 7 sales, newest 2026-11-12 at $730
+- **CGC 7.5**: 12 sales, newest 2026-11-08 at $1,110
+- **CGC Authentic**: 3 sales, newest 2026-08-09 at $5,915
 - **CGC Pristine 10**: 1 sale, newest 2026-10-02 at $43,666
+- **PSA 4.5**: 1 sale, newest 2026-08-02 at $818
+- **PSA 6.5**: 1 sale, newest 2026-10-07 at $1,351
+- **PSA 8.5**: 1 sale, newest 2026-09-05 at $2,175
 
 ## 1999 Pokémon Base Set 1st Edition Blastoise #2/102 Holo
 `blastoise-base-set-1st-edition-holo-2` · checked 2026-12-07 · Alt, Fanatics
@@ -5808,28 +5819,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-28 at $1,345
 
 ## 1999 Pokémon Base Set 1st Edition Chansey #3/102 Holo
-`chansey-base-set-1st-edition-holo-3` · checked 2026-12-07 · Alt, Fanatics, eBay, Goldin, Heritage
+`chansey-base-set-1st-edition-holo-3` · checked 2026-12-08 · Alt, Fanatics, eBay, Goldin, Heritage, https://alt.xyz/itm/72543d9b-42fa-41d5-8b47-cf9292d2d3b7/external
 
-- **PSA 10**: 1 sale, newest 2025-03-22 at $40,000
-- **PSA 9**: 18 sales, newest 2026-02-16 at $2,759
-- **PSA 8**: 4 sales, newest 2026-11-25 at $2,025
-- **PSA 7**: 7 sales, newest 2026-11-30 at $960
-- **PSA 6**: 3 sales, newest 2026-11-29 at $370
-- **PSA 5**: 3 sales, newest 2026-11-29 at $305
-- **PSA 4**: 1 sale, newest 2026-11-25 at $268
-- **PSA 3**: 1 sale, newest 2024-10-02 at $139
-- **PSA 2**: 2 sales, newest 2026-11-27 at $255
-- **PSA 1**: 4 sales, newest 2026-11-16 at $276
-- **CGC 9**: 1 sale, newest 2025-11-05 at $1,500
-- **CGC 8.5**: 2 sales, newest 2026-01-14 at $600
-- **CGC 8**: 4 sales, newest 2026-11-23 at $780
-- **BGS 8.5**: 1 sale, newest 2024-07-12 at $543
-- **BGS 7**: 1 sale, newest 2026-11-30 at $468
-- **BGS 7.5**: 1 sale, newest 2026-05-04 at $617
-- **CGC 5.5**: 1 sale, newest 2025-06-11 at $154
-- **CGC 6**: 1 sale, newest 2025-06-25 at $169
-- **CGC 6.5**: 3 sales, newest 2026-03-16 at $287
-- **CGC 7.5**: 3 sales, newest 2026-11-23 at $492
+- **PSA 10**: 5 sales, newest 2026-11-12 at $276,001
+- **PSA 9**: 29 sales, newest 2026-12-06 at $3,260
+- **PSA 8**: 16 sales, newest 2026-11-24 at $2,025
+- **PSA 7**: 22 sales, newest 2026-12-06 at $1,000
+- **PSA 6**: 15 sales, newest 2026-11-28 at $370
+- **PSA 5**: 16 sales, newest 2026-12-07 at $330
+- **PSA 4**: 11 sales, newest 2026-12-07 at $320
+- **PSA 3**: 4 sales, newest 2026-10-25 at $348
+- **PSA 2**: 3 sales, newest 2026-11-27 at $225
+- **PSA 1**: 5 sales, newest 2026-11-15 at $276
+- **CGC 10**: 7 sales, newest 2026-10-18 at $12,000
+- **CGC 9**: 11 sales, newest 2026-11-17 at $2,850
+- **CGC 8.5**: 12 sales, newest 2026-11-29 at $1,100
+- **CGC 8**: 14 sales, newest 2026-11-22 at $780
+- **CGC 7**: 4 sales, newest 2026-11-26 at $510
+- **BGS 9.5**: 2 sales, newest 2026-02-05 at $8,000
+- **BGS 9**: 8 sales, newest 2026-10-07 at $2,705
+- **BGS 8.5**: 6 sales, newest 2026-07-26 at $801
+- **BGS 8**: 13 sales, newest 2026-11-11 at $820
+- **BGS 7**: 1 sale, newest 2026-11-29 at $468
+- **BGS 7.5**: 6 sales, newest 2026-11-16 at $632
+- **CGC 1**: 1 sale, newest 2026-03-13 at $270
+- **CGC 2**: 1 sale, newest 2026-07-29 at $250
+- **CGC 3.5**: 1 sale, newest 2026-09-13 at $160
+- **CGC 5**: 1 sale, newest 2025-12-21 at $162
+- **CGC 5.5**: 5 sales, newest 2026-12-05 at $375
+- **CGC 6**: 5 sales, newest 2026-11-01 at $480
+- **CGC 6.5**: 5 sales, newest 2026-05-21 at $393
+- **CGC 7.5**: 6 sales, newest 2026-11-22 at $492
+- **CGC Authentic**: 1 sale, newest 2025-12-21 at $216
 
 ## 1999 Pokémon Base Set 1st Edition Charizard #4/102 Holo
 `charizard-base-set-1st-edition-holo-4` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year)
@@ -26063,7 +26084,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC AU**: 1 sale, newest 2026-06-27 at $4,000
 
 ## Charizard 4/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
-`charizard-disco-holo-test-print-4` · checked 2026-12-03 · Fanatics, Goldin, Heritage, eBay
+`charizard-disco-holo-test-print-4` · checked 2026-12-08 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/f24e3b02-b0dc-4fcf-b295-33bbde1aaf22/external
 
 - PSA 10: *none found*
 - PSA 9: *none found*
@@ -26075,10 +26096,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
-- **CGC 8**: 2 sales, newest 2026-02-16 at $38,440
+- **CGC 8**: 2 sales, newest 2026-02-15 at $38,440
 - Raw: *none found*
-- **CGC AU**: 1 sale, newest 2026-03-28 at $11,250
-- **CGC Pristine 10**: 2 sales, newest 2026-10-23 at $300,000
+- **CGC Authentic**: 2 sales, newest 2026-04-21 at $18,500
+- **CGC Pristine 10**: 2 sales, newest 2026-10-22 at $300,000
 
 ## Darkrai Fan Club Promo #007
 `darkrai-fan-club-promo-007` · checked 2026-12-04 · Alt, eBay, Heritage, Fanatics
