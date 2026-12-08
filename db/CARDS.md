@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3039 cards, 55909 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3039 cards, 55917 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18780,9 +18780,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-03 at $200
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Staraptor Holo
-`staraptor-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`staraptor-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-14 at $265
+- **CGC 10**: 4 sales, newest 2026-11-08 at $67
+- **CGC 9**: 3 sales, newest 2026-11-25 at $40
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Torterra Holo
 `torterra-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
@@ -20143,10 +20145,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-04-06 at $35
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Swampert #310 Holo
-`swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310` · checked 2026-12-07 · -
+`swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310` · checked 2026-12-08 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-07 at $810
 - **PSA 9**: 1 sale, newest 2026-11-25 at $120
+- **CGC 9**: 1 sale, newest 2025-12-16 at $11
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Umbreon #164 Holo
 `umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164` · checked 2026-12-08 · -

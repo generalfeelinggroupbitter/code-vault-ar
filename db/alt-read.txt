@@ -2840,3 +2840,15 @@ rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518 | CGC 9 | ALT-READ | 2026-
 rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518 | CGC 8.5 | ALT-READ | 2026-12-08
 rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518 | CGC 8 | ALT-READ | 2026-12-08
 rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518 | ALT-DONE | 2026-12-08 (Alt listing has only CGC chips; all read)
+swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310 | CGC 10 | ALT-READ | 2026-12-08
+swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310 | CGC 9.5 | ALT-READ | 2026-12-08
+swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310 | CGC 9 | ALT-READ | 2026-12-08
+swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310 | CGC 8.5 | ALT-READ | 2026-12-08
+swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310 | CGC 8 | ALT-READ | 2026-12-08
+swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310 | ALT-DONE | 2026-12-08 (Alt listing has only CGC chips; all read)
+staraptor-japanese-diamond-pearl-space-time-creation-holo | CGC 10 | ALT-READ | 2026-12-08
+staraptor-japanese-diamond-pearl-space-time-creation-holo | CGC 9 | ALT-READ | 2026-12-08
+staraptor-japanese-diamond-pearl-space-time-creation-holo | CGC 9.5 | ALT-READ | 2026-12-08
+staraptor-japanese-diamond-pearl-space-time-creation-holo | CGC 8.5 | ALT-READ | 2026-12-08
+staraptor-japanese-diamond-pearl-space-time-creation-holo | CGC 8 | ALT-READ | 2026-12-08
+staraptor-japanese-diamond-pearl-space-time-creation-holo | ALT-DONE | 2026-12-08 (Alt listing has only CGC chips; all read)
