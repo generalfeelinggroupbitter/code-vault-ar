@@ -3146,3 +3146,5 @@ raichu-base-set-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-08 | replaced 84 sa
 blastoise-disco-holo-test-print-2 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 11 from Alt; pop 12 grades
 blastoise-base-set-shadowless-holo-2 | ONEREAD-DONE | 2026-12-08 | replaced 27 sales of the last 12 months with 313 from Alt; pop 56 grades
 magneton-base-set-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 187 from Alt; pop 38 grades
+ninetales-base-set-shadowless-holo-12 | ONEREAD-DONE | 2026-12-08 | replaced 31 sales of the last 12 months with 208 from Alt; pop 52 grades
+blastoise-base-set-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-08 | replaced 27 sales of the last 12 months with 293 from Alt; pop 53 grades
