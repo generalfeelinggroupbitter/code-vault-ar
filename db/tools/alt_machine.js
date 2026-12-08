@@ -75,7 +75,7 @@
             return ok ? read(frame.contentDocument) : null; };
           let cands = [];
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
-          else for (const q of [c.q, c.q.replace(/\bbase set\b/, "game")].filter((x, k, a) => a.indexOf(x) === k)) {
+          else for (const q of [c.q, c.q.replace(/\bbase set\b/, "game"), c.q + " holo", c.q.replace(/ \d+$/, "")].filter((x, k, a) => a.indexOf(x) === k)) {
             await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
             await sleep(2500);   // let every result's name arrive before matching
             cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(6000);
