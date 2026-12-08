@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3018 cards, 53894 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3020 cards, 53960 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19761,6 +19761,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-11-03 at $46
 - **PSA 8**: 1 sale, newest 2026-11-17 at $34
 
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Gardevoir #332 Holo
+`gardevoir-japanese-diamond-pearl-dawn-dash-1st-edition-holo-332` · checked 2026-12-08 · -
+
+- **PSA 10**: 22 sales, newest 2026-11-28 at $710
+- **PSA 9**: 28 sales, newest 2026-12-06 at $123
+- **PSA 8**: 3 sales, newest 2026-04-12 at $24
+
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Jolteon #162 Holo
 `jolteon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-162` · checked 2026-12-08 · -
 
@@ -19903,6 +19910,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `sceptile-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-15 at $850
+
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Togekiss #204 Holo
+`togekiss-japanese-diamond-pearl-dawn-dash-holo-204` · checked 2026-12-08 · -
+
+- **PSA 10**: 5 sales, newest 2026-09-20 at $372
+- **PSA 9**: 7 sales, newest 2026-12-04 at $72
+- **PSA 8**: 1 sale, newest 2026-08-03 at $17
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Togekiss 1st Edition Holo
 `togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
