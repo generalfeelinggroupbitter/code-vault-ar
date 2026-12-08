@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 62348 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 62405 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1177,21 +1177,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 3 sales, newest 2026-09-07 at $126
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Caterpie #010
-`caterpie-japanese-base-set-no-rarity-10` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
+`caterpie-japanese-base-set-no-rarity-10` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/b7576635-2d8d-43f0-9a4f-519bd8fcefdc/external
 
-- PSA 10: *none found*
-- **PSA 9**: 1 sale, newest 2026-11-23 at $504
-- **PSA 8**: 2 sales, newest 2026-11-12 at $248
-- PSA 7: *none found*
-- PSA 6: *none found*
+- **PSA 10**: 2 sales, newest 2026-08-30 at $4,320
+- **PSA 9**: 15 sales, newest 2026-11-22 at $504
+- **PSA 8**: 10 sales, newest 2026-12-03 at $198
+- **PSA 7**: 2 sales, newest 2026-11-15 at $177
+- **PSA 6**: 1 sale, newest 2026-10-04 at $73
 - PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
-- **CGC 8.5**: 1 sale, newest 2026-12-01 at $93
-- **CGC 8**: 1 sale, newest 2026-10-04 at $90
+- **CGC 8.5**: 2 sales, newest 2026-12-01 at $93
+- **CGC 8**: 2 sales, newest 2026-10-04 at $90
 - Raw: *none found*
+- **CGC Authentic**: 1 sale, newest 2026-01-15 at $15
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Chansey #113 Holo
 `chansey-japanese-base-set-no-rarity-113-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/7bf012d3-0d11-49c7-b022-8f25c5352b9e/external
@@ -2361,17 +2362,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-18 at $218
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Starmie #121
-`starmie-japanese-base-set-no-rarity-121` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`starmie-japanese-base-set-no-rarity-121` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/b3148aa7-a71b-4c73-8972-1ac21e1f7cb1/external
 
-- **PSA 10**: 9 sales, newest 2026-06-06 at $1,151
-- **PSA 9**: 16 sales, newest 2026-09-26 at $400
-- **PSA 8**: 11 sales, newest 2026-11-11 at $134
-- **PSA 7**: 5 sales, newest 2026-10-03 at $101
-- **PSA 5**: 3 sales, newest 2026-10-12 at $44
+- **PSA 10**: 14 sales, newest 2026-11-26 at $3,120
+- **PSA 9**: 25 sales, newest 2026-09-26 at $212
+- **PSA 8**: 14 sales, newest 2026-11-11 at $134
+- **PSA 7**: 7 sales, newest 2026-09-04 at $89
+- **PSA 6**: 3 sales, newest 2026-12-02 at $74
+- **PSA 5**: 6 sales, newest 2026-10-11 at $44
 - **PSA 3**: 1 sale, newest 2025-11-30 at $18
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $125
+- **CGC 8.5**: 2 sales, newest 2026-10-26 at $125
 - **CGC 8**: 1 sale, newest 2025-09-06 at $40
 - **CGC 5.5**: 1 sale, newest 2026-10-10 at $69
+- **CGC 7.5**: 1 sale, newest 2026-03-15 at $44
 - **CGC Authentic**: 1 sale, newest 2025-03-17 at $18
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Staryu #120

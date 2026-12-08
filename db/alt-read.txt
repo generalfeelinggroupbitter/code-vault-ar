@@ -3091,3 +3091,5 @@ metapod-japanese-base-set-no-rarity-11 | ONEREAD-DONE | 2026-12-08 | replaced 13
 computersearch-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 11 from Alt; pop 13 grades
 pokemonflute-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 24 from Alt; pop 10 grades
 professoroak-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 28 from Alt; pop 20 grades
+caterpie-japanese-base-set-no-rarity-10 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 35 from Alt; pop 20 grades
+starmie-japanese-base-set-no-rarity-121 | ONEREAD-DONE | 2026-12-08 | replaced 22 sales of the last 12 months with 49 from Alt; pop 23 grades
