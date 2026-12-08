@@ -1473,12 +1473,41 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
   const ladder = (rows) => { const box = el("div", "cwlad"), mx = Math.max(...rows.map((r) => r.usd));
     rows.forEach((r) => { const row = el("div", "cwlr"), bar = el("span", "cwbar"); bar.style.width = Math.max(6, (r.usd / mx) * 100) + "%";
       row.append(el("b", "", r.grade), bar, el("i", "", usd(r.usd)), el("small", "", r.n + (r.n === 1 ? " sale" : " sales") + (r.multiple ? "  ·  PSA 10 is " + r.multiple + "x (database norm " + r.typical + "x)" : ""))); box.append(row); }); return box; };
+  const trendChart = (tr, buy) => {   // owner, 9 Dec 2026: every PSA 10 sale of the last 12 months, the fair-price band and today's price
+    const pts = (tr && tr.points) || []; if (pts.length < 3) return el("p", "cwp2", "Not enough sales yet to draw the trend.");
+    const W = 320, H = 170, L = 8, R = 8, T = 14, B = 26, t0 = +new Date(pts[0].d), t1 = Math.max(+new Date(pts[pts.length - 1].d), t0 + 864e5);
+    const vs = pts.map((q) => q.v).concat(buy ? [buy.fair.lo, buy.fair.hi] : []), lo = Math.min(...vs) * 0.9, hi = Math.max(...vs) * 1.08;
+    const X = (d) => L + ((+new Date(d) - t0) / (t1 - t0)) * (W - L - R), Y = (v) => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+    const svg = sv("svg", { viewBox: "0 0 " + W + " " + H, class: "cwchart", role: "img", "aria-label": "Every PSA 10 sale in the last 12 months with the fair price band" });
+    if (buy) { svg.append(sv("rect", { x: L, y: Y(buy.fair.hi), width: W - L - R, height: Math.max(2, Y(buy.fair.lo) - Y(buy.fair.hi)), fill: "#2f9e44", opacity: 0.13 }));
+      const ft = sv("text", { x: W - R, y: Y(buy.fair.hi) - 4, "text-anchor": "end", class: "cwt m" }); ft.textContent = "fair price " + usd(buy.fair.lo) + " to " + usd(buy.fair.hi); svg.append(ft); }
+    const avg = []; pts.forEach((q, i) => { const w_ = pts.slice(Math.max(0, i - 2), i + 1); avg.push({ d: q.d, v: w_.reduce((s, x) => s + x.v, 0) / w_.length }); });
+    svg.append(sv("path", { d: avg.map((q, i) => (i ? "L" : "M") + X(q.d).toFixed(1) + " " + Y(q.v).toFixed(1)).join(" "), fill: "none", stroke: "#e11d2e", "stroke-width": 2.5, "stroke-linejoin": "round" }));
+    pts.forEach((q) => svg.append(sv("circle", { cx: X(q.d), cy: Y(q.v), r: 3, fill: "#fff", stroke: "#e11d2e", "stroke-width": 1.5 })));
+    const last = pts[pts.length - 1], lt = sv("text", { x: X(last.d), y: Y(last.v) - 8, "text-anchor": "end", class: "cwt" }); lt.textContent = usd(last.v); svg.append(lt);
+    [pts[0], last].forEach((q, i) => { const t = sv("text", { x: X(q.d), y: H - 8, "text-anchor": i ? "end" : "start", class: "cwt m" }); t.textContent = q.d.slice(0, 7); svg.append(t); });
+    return svg;
+  };
+  const rangeBar = (tr, buy) => {   // the 12-month low to high, the fair band and where today's price sits
+    const box = el("div", "cwrange"), W = 320, H = 64, L = 10, R = 10, lo = Math.min(tr.low, buy.fair.lo), hi = Math.max(tr.high, buy.fair.hi), X = (v) => L + ((v - lo) / Math.max(1, hi - lo)) * (W - L - R);
+    const svg = sv("svg", { viewBox: "0 0 " + W + " " + H, class: "cwchart", role: "img", "aria-label": "12-month price range and today's price" });
+    svg.append(sv("rect", { x: X(tr.low), y: 22, width: Math.max(2, X(tr.high) - X(tr.low)), height: 12, rx: 6, fill: "#e9ecef" }));
+    svg.append(sv("rect", { x: X(buy.fair.lo), y: 22, width: Math.max(3, X(buy.fair.hi) - X(buy.fair.lo)), height: 12, rx: 6, fill: "#2f9e44", opacity: 0.45 }));
+    svg.append(sv("path", { d: "M" + X(buy.price) + " 16 L" + (X(buy.price) - 6) + " 6 L" + (X(buy.price) + 6) + " 6 Z", fill: "#e11d2e" }));
+    [[tr.low, "start", "12-mo low " + usd(tr.low)], [tr.high, "end", "high " + usd(tr.high)]].forEach(([v, an, tx]) => { const t = sv("text", { x: X(v), y: 52, "text-anchor": an, class: "cwt m" }); t.textContent = tx; svg.append(t); });
+    const nt = sv("text", { x: Math.min(W - R, Math.max(L, X(buy.price))), y: 62, "text-anchor": "middle", class: "cwt" }); nt.textContent = ""; svg.append(nt);
+    box.append(svg, el("p", "cwfine", "Red arrow: today's price (" + usd(buy.price) + "). Green: a fair price on our data. Grey: the last 12 months' range.")); return box;
+  };
+  const signals = (buy) => { const u = el("ul", "cwy"); buy.signals.forEach((g) => u.append(el("li", "", (g.ok ? "✓ " : "✗ ") + g.label))); return u; };
   const article = (p, tierLabel, backFn) => {
     w.textContent = ""; const a = p.article, back = el("button", "cwback", backFn ? "‹ Back" : "‹ Back to this edition"); back.type = "button"; back.addEventListener("click", backFn || issue);
     w.append(back, el("span", "cwtag", tierLabel + "  ·  Edition " + data.issue + "  ·  " + fdate(data.updated)), el("h2", "cwh1", a.headline), el("p", "cwsub", a.deck));
     const pr = el("div", "cwp"); pr.append("PSA 10 recently about ", el("b", "", usd(p.price)), "  ·  6-month average " + usd(p.avg6)); w.append(pr);
     const ovr = rate("Overall", { stars: p.overall.stars, note: p.overall.note + (p.fivestar ? "" : ". No card in this price range scored 5/5 this week; this is the highest.") }); ovr.classList.add("cwovr"); w.append(ovr);
-    w.append(rate("Popularity", p.ratings.popularity), rate("Population", p.ratings.population), rate("Sales per week", p.ratings.salesPerWeek));
+    const RL = [["popularity", "Pokémon popularity"], ["priceGap", "Price gap vs step table"], ["population", "Population"], ["setTier", "Set tier"], ["newSets", "New sets coming up"], ["salesPerWeek", "Sales per week"], ["risk", "Steady prices (low risk)"]];
+    RL.forEach(([k, l]) => { if (p.ratings[k]) w.append(rate(l, p.ratings[k])); });
+    if (a.buy && a.trend) { const v = el("div", "cwp"); v.append(el("b", "", a.buy.verdict), "  ·  " + a.buy.score + " of 6 buying signals"); w.append(sec("Buying opportunity", [v, rangeBar(a.trend, a.buy), signals(a.buy), ...paras(a.buy.text)]));
+      w.append(sec("Price trend: every PSA 10 sale, last 12 months", [trendChart(a.trend, a.buy), ...paras(a.trend.text), el("p", "cwfine", "Dots: each PSA 10 sale. Line: average of the last 3 sales. Green band: a fair price on our data.")])); }
     w.append(sec("The case in short", paras(a.thesis)), sec("The grade gap: PSA 10 vs 9 vs 8", [ladder(a.ladder), ...paras(a.gap)]), sec("PSA 10 prices, month by month", [chart(a.series), el("p", "cwfine", "Median PSA 10 sold price per month, from our own sales. Months with few sales are less reliable.")]));
     if (a.recent.length) w.append(sec("Latest PSA 10 sales", [bullets(a.recent.map((r) => r.d + "  ·  " + usd(r.usd) + (r.venue ? "  ·  " + r.venue : "")))]));
     w.append(sec("How often it sells", paras(a.liquidity)), sec("Scarcity", paras(a.scarcity)));
@@ -1489,7 +1518,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
   const issue = () => {
     w.textContent = ""; const bk = el("button", "cwback", "‹ All editions"); bk.type = "button"; bk.addEventListener("click", () => home("cw")); w.append(bk, el("span", "cwtag", "Code Red Weekly  ·  Edition " + data.issue + "  ·  " + fdate(data.updated)), el("h2", "cwh1", "Card of the Week"),
       el("p", "cwsub", "We scanned all " + data.scanned.toLocaleString("en-US") + " cards in the Code Vault database. " + data.enough + " had enough recent PSA 10 and PSA 9 sales to compare, " + data.checked + " of those were checked on four or more sites and have a PSA 10 population on file, and " + data.eligible + " were scarce enough to rate. Each gets an overall score out of 5 from its price gap against its own era, its scarcity and its demand. Only a 5/5 card is called a 5-star pick, and we say so when no card reaches it. Vintage and modern are measured separately."));
-    [["budget", "Under $5,000"], ["mid", "$5,000 to $10,000"], ["top", "$10,000 and more"]].forEach(([k, l]) => { const t = data.tiers[k]; if (!t || !t.picks.length) { w.append(soonTile(l, "No pick this week", "No card in this price range scored 3 out of 5 or better on popularity, population and sales per week, so we are not recommending one.")); return; } const p = t.picks[0];
+    [["entry", "Under $1,000"], ["budget", "$1,000 to $5,000"], ["mid", "$5,000 to $10,000"], ["top", "$10,000 and more"]].forEach(([k, l]) => { const t = data.tiers[k]; if (!t || !t.picks.length) { w.append(soonTile(l, "No pick this week", "No card in this price range scored 3 out of 5 or better on popularity, population and sales per week, so we are not recommending one.")); return; } const p = t.picks[0];
       const c = el("button", "cwc lead cwcov"); c.type = "button"; c.append(el("span", "cwtag", l + (p.fivestar ? "  ·  5-star pick" : "  ·  top rated")), el("div", "cwn", p.name), el("div", "cwp2", p.article.headline.split(": ")[1] || ""), el("div", "cwov", "Overall " + star(p.overall.stars) + "  " + p.overall.stars + "/5" + (p.fivestar ? "" : "  ·  no card in this range reached 5/5")));
       const pr = el("div", "cwp"); pr.append("PSA 10 about ", el("b", "", usd(p.price)), "  ·  PSA 10 is " + p.ratio.toFixed(1) + "x a PSA 9"); c.append(pr, el("span", "cwread", "Read the analysis ›")); c.addEventListener("click", () => article(p, l)); w.append(c);
       if (t.picks.length > 1) { const more = el("div", "cwmore"); more.append(el("small", "", "Also on our list: ")); t.picks.slice(1).forEach((q) => { const b = el("button", "cwlink", q.name); b.type = "button"; b.addEventListener("click", () => article(q, l)); more.append(b); }); w.append(more); } });
@@ -1513,7 +1542,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     ph.append(el("b", "", p.pokemon)); const tx = el("div", "cwdyktx"); tx.append(el("small", "", "DID YOU KNOW?  ·  " + p.pokemon.toUpperCase()), el("h3", "", p.title), el("p", "", p.fact));
     if (p.source) { const a = el("a", "cwsrc", "Source"); a.href = p.source; a.target = "_blank"; a.rel = "noopener"; tx.append(a); } c.append(ph, tx); return c; };
   const load = () => loadDyk().then(() => list ? Promise.resolve() : fetch("db/editions/index.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json()).then((l) => { list = l; if (!l.length) return; return fetch("db/editions/" + l[0].file + "?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json()).then((j) => { latest = j; data = j; }); }));
-  const TIERS = [["budget", "Under $5,000"], ["mid", "$5,000 to $10,000"], ["top", "$10,000 and more"]];
+  const TIERS = [["entry", "Under $1,000"], ["budget", "$1,000 to $5,000"], ["mid", "$5,000 to $10,000"], ["top", "$10,000 and more"]];
   const allPicks = (d) => TIERS.flatMap(([k, l]) => ((d.tiers[k] && d.tiers[k].picks) || []).map((p) => ({ p, l })));
   const thumb = (p) => { const t = el("span", "cwth"); if (p.photo) { const im = el("img"); im.src = p.photo.url || p.photo; im.alt = ""; im.loading = "lazy"; im.referrerPolicy = "no-referrer"; im.addEventListener("error", () => im.remove()); t.append(im); } t.append(el("b", "", (short(p.name).match(/#\S+/) || ["★"])[0])); return t; };
   const lcard = (kicker, title, rows, foot) => { const c = el("section", "cwlist"), bn = el("div", "cwbanner"); bn.append(el("small", "", kicker), el("h3", "", title)); c.append(bn); rows.forEach((r) => c.append(r)); if (foot) c.append(el("p", "cwlfoot", foot)); return c; };
@@ -1558,7 +1587,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     if (act === "more") { body.append(lcard("Coming to Code Red", "More from the magazine", [soonRow("Grail Watch", "The cards that set new records this month, and what changed."), soonRow("Set Spotlight", "One set, every card ranked by price gap and scarcity."), soonRow("Market Movers", "The biggest weekly price moves in the Code Vault database.")])); return; }
     body.append(el("p", "cwfine", "Loading…"));
     load().then(() => { body.textContent = ""; if (!latest) { body.append(el("div", "empty", "The first edition is on its way.")); return; } data = latest; const d = latest, all = allPicks(d);
-      if (v === "cw") { body.append(hero(d, all)); body.append(lcard("This week", "Three picks, three price ranges", TIERS.map(([k, l]) => { const t = d.tiers[k]; return t && t.picks.length ? prow(t.picks[0], l) : soonRow(l, "No pick this week. Nothing in this range scored well enough."); }), "Scored out of 5 from price gap against its era, scarcity and demand. Data, not financial advice.")); }
+      if (v === "cw") { body.append(hero(d, all)); body.append(lcard("This week", "Four picks, four price ranges", TIERS.map(([k, l]) => { const t = d.tiers[k]; return t && t.picks.length ? prow(t.picks[0], l) : soonRow(l, "No pick this week. Nothing in this range scored well enough."); }), "Scored out of 5 from price gap against its era, scarcity and demand. Data, not financial advice.")); }
       else if (v === "cards") {   // owner, 8 Dec 2026: just the date and the cards picked, one per category, 3 a week
         const c = el("section", "cwlist"), bn = el("div", "cwbanner"); bn.append(el("small", "", "PICKED " + fdate(d.updated).toUpperCase()), el("h3", "", "This week's 3 picks")); c.append(bn);
         TIERS.forEach(([k, l]) => { const t = d.tiers[k]; c.append(el("div", "cwcat", l)); c.append(t && t.picks.length ? prow(t.picks[0], l) : soonRow("No pick this week", "Nothing in this range scored well enough.")); });

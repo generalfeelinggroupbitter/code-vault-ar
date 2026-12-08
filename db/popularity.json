@@ -1,0 +1,14 @@
+{
+ "note": "Pokémon of the Year 2020 (official fan vote with Google, 6.6 million votes). Used by the Picks of the week popularity score together with our own sales volume.",
+ "source": "https://www.animenewsnetwork.com/interest/2020-02-28/greninja-wins-pokemon-of-the-year-in-official-fan-vote/.156332",
+ "overall": ["Greninja","Lucario","Mimikyu","Charizard","Umbreon","Sylveon","Garchomp","Rayquaza","Gardevoir","Gengar","Dragapult","Tyranitar","Bulbasaur","Toxtricity","Lugia","Rowlet","Aegislash","Chandelure","Pikachu","Eevee","Luxray","Decidueye","Zoroark","Lycanroc","Corviknight","Flygon","Hydreigon","Sceptile","Blaziken","Snom"],
+ "byGeneration": [
+  ["Charizard","Gengar","Bulbasaur","Pikachu","Eevee","Dragonite","Mew","Mewtwo","Arcanine","Lapras"],
+  ["Umbreon","Tyranitar","Lugia","Typhlosion","Scizor","Ampharos","Espeon","Cyndaquil","Suicune","Totodile"],
+  ["Rayquaza","Gardevoir","Flygon","Sceptile","Blaziken","Mudkip","Metagross","Jirachi","Milotic","Absol"],
+  ["Lucario","Garchomp","Luxray","Piplup","Infernape","Darkrai","Glaceon","Arceus","Empoleon","Giratina"],
+  ["Chandelure","Zoroark","Hydreigon","Volcarona","Haxorus","Serperior","Oshawott","Zekrom","Victini","Reshiram"],
+  ["Greninja","Sylveon","Aegislash","Noivern","Goodra","Talonflame","Dedenne","Yveltal","Goomy","Tyrantrum"],
+  ["Mimikyu","Rowlet","Decidueye","Lycanroc","Zeraora","Incineroar","Golisopod","Primarina","Bewear","Solgaleo"],
+  ["Dragapult","Toxtricity","Corviknight","Snom","Alcremie","Cinderace","Zacian","Yamper","Wooloo","Inteleon"]]
+}

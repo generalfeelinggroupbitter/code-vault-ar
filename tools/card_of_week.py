@@ -8,7 +8,10 @@ import json, glob, os, statistics as st, datetime, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today()
 TEN_OVER_NINE = 5.8          # typical PSA 10 / PSA 9 price multiple measured on our own database (5 Dec 2026)
-TIERS = [("budget", "Under $5,000", 0, 5000), ("mid", "$5,000 to $10,000", 5000, 10000), ("top", "$10,000 and more", 10000, 1e12)]
+TIERS = [("entry", "Under $1,000", 0, 1000), ("budget", "$1,000 to $5,000", 1000, 5000), ("mid", "$5,000 to $10,000", 5000, 10000), ("top", "$10,000 and more", 10000, 1e12)]   # owner, 9 Dec 2026: an under-$1k band too
+WEIGHTS = dict(popularity=.20, priceGap=.20, population=.15, setTier=.15, newSets=.10, salesPerWeek=.10, risk=.10)   # owner, 9 Dec 2026: five criteria, then sales per week and price swings added
+POLL = json.load(open(os.path.join(ROOT, "db", "popularity.json")))
+UPCOMING = json.load(open(os.path.join(ROOT, "db", "upcoming.json")))
 
 
 def day(s):
@@ -41,6 +44,7 @@ def money(v):
 
 
 ALL = []
+ALL_SP = []
 PHOTOS = {}
 try:
     PHOTOS = json.load(open(os.path.join(ROOT, "db", "slab-photos.json"))).get("photos", {})
@@ -49,9 +53,19 @@ except Exception:
 VINTAGE_UNTIL = 2007          # owner: vintage and modern are two different spectrums
 
 
-def era_of(d):
+def year_of(d):
     y = (d.get("name") or "0000").split()[0]
-    return "vintage" if (y.isdigit() and int(y) <= VINTAGE_UNTIL) else "modern"
+    return int(y) if y.isdigit() else 0
+
+
+def era_of(d):   # owner, 9 Dec 2026: vintage to 2003 (WotC + e-Series), mid 2003-2016 (EX to XY), modern 2017+
+    y = year_of(d); ex = "-ex-" in (d.get("id") or "") or " EX " in (d.get("name") or "")
+    return "vintage" if (y and y <= 2003 and not ex) else "mid" if (y and y <= 2016) else "modern"
+
+
+def tier_stars(d):   # owner: Gold Stars are the priciest, then other vintage, then mid era, then modern
+    if "gold-star" in (d.get("id") or ""): return 5
+    return {"vintage": 4, "mid": 3, "modern": 2}[era_of(d)]
 
 
 def pop_dict(d):
@@ -60,7 +74,7 @@ def pop_dict(d):
 
 def prepass():
     """Measure, from our own database, the typical PSA 10/9/8 price gaps and the PSA 10 population spread, for vintage and modern separately."""
-    m = {"vintage": dict(a=[], b=[], c=[], pops=[]), "modern": dict(a=[], b=[], c=[], pops=[])}
+    m = {e: dict(a=[], b=[], c=[], pops=[]) for e in ("vintage", "mid", "modern")}
     for f in glob.glob(os.path.join(ROOT, "db", "cards", "*.json")):
         try:
             d = json.load(open(f))
@@ -83,6 +97,143 @@ def prepass():
 
 
 NORMS = {}
+
+# ---- the owner's five criteria (9 Dec 2026) ----
+def _recent_ids(days=28):   # cards picked in the last 4 weeks are skipped (owner)
+    ids = set(); ed = os.path.join(ROOT, "db", "editions")
+    for f in glob.glob(os.path.join(ed, "issue-*.json")):
+        try:
+            j = json.load(open(f)); dd = datetime.date.fromisoformat(j.get("updated", "2000-01-01"))
+        except Exception:
+            continue
+        if 0 < (TODAY - dd).days <= days:
+            for t in (j.get("tiers") or {}).values():
+                ids.update(p_["id"] for p_ in t.get("picks", []))
+    return ids
+
+
+RECENT = _recent_ids()
+POLL_ALL = [n.lower() for n in POLL["overall"]]
+POLL_GEN = [[n.lower() for n in g] for g in POLL["byGeneration"]]
+POLL_NAMES = sorted(set(POLL_ALL + [n for g in POLL_GEN for n in g]), key=len, reverse=True)
+UP = {}
+for s_ in UPCOMING.get("sets", []):
+    for n in s_.get("pokemon", []):
+        UP.setdefault(n.lower(), []).append(s_)
+
+
+def species(d):
+    pk = " " + ((d.get("match") or [""])[0] or d.get("id", "").replace("-", " ")).lower().replace("'", "") + " "
+    for n in POLL_NAMES:
+        if (" " + n + " ") in pk:
+            return n
+    w = [x for x in pk.split() if x not in ("dark", "light", "shining", "s", "team", "rockets", "blaines", "brocks", "mistys", "erikas", "sabrinas", "giovannis", "lt", "surges", "kogas", "holo", "ex", "gx", "v", "vmax", "vstar")]
+    return w[-1] if w else pk.strip()
+
+
+VOL = {}
+
+
+def poll_score(sp):   # 1.0 = Pokémon of the Year; top 30 overall 1.0 to 0.6; a generation's top 10 0.55 to 0.3
+    if sp in POLL_ALL:
+        return 1.0 - 0.4 * POLL_ALL.index(sp) / 29.0
+    for g in POLL_GEN:
+        if sp in g:
+            return 0.55 - 0.025 * g.index(sp)
+    return 0.0
+
+
+def popularity_of(d):
+    sp = species(d); vols = sorted(VOL.values()); v = VOL.get(sp, 0)
+    vp = (sum(1 for x in vols if x < v) / len(vols)) if vols else 0
+    sc = 0.6 * poll_score(sp) + 0.4 * vp
+    return sp, sc, vp
+
+
+def ten_over_nine(pop, modern):   # same table as the app's market rule (market.js tenOver9)
+    if modern: return 4.4
+    if pop is None: return 7.8
+    return 7 if pop < 10 else 10.4 if pop < 20 else 12.3 if pop < 50 else 8.2 if pop < 100 else 5.6 if pop < 250 else 5.1
+
+
+STEP8 = {"old": .52, "grail": .46, "modern": .43}   # PSA 8 as a share of PSA 9 (market.js STEP_V / STEP_G / STEP_M)
+
+
+def gap_of(c):   # how far the PSA 10 sits from what the step table expects, given its PSA 9 (and PSA 8)
+    d = c["d"]; modern = year_of(d) >= 2008
+    exp10 = c["p9"] * ten_over_nine(c["pop10"], modern)
+    g = exp10 / c["last"] if c["last"] else 1.0   # > 1: the PSA 10 is cheaper than the table expects
+    if c.get("p8"):
+        k = "modern" if modern else ("grail" if c["p9"] >= 5000 else "old")
+        g98 = (c["p8"] / STEP8[k]) / c["p9"]   # > 1: the PSA 9 is cheap against its PSA 8
+        g = 0.75 * g + 0.25 * g98
+    return g, exp10
+
+
+def s5(x, cuts):   # 0..1-ish value to stars using cut points for 5,4,3,2
+    for n, cut in zip((5, 4, 3, 2), cuts):
+        if x >= cut:
+            return n
+    return 1
+
+
+def criteria(c):
+    d = c["d"]
+    sp, psc, vp = popularity_of(d)
+    g, exp10 = gap_of(c)
+    up = UP.get(sp, [])
+    pp_ = c["pop_pct"]
+    _p = [p for _, p in sales_of(d, "PSA 10", 365)]
+    cv_ = (st.pstdev(_p) / st.mean(_p)) if len(_p) >= 2 and st.mean(_p) else 0.5
+    r = dict(
+        popularity=dict(stars=s5(psc, (.75, .55, .35, .15)), note=("%s: %s; its cards sell more than %d%% of Pokémon in our database" % (sp.title(), ("#%d in the Pokémon of the Year poll" % (POLL_ALL.index(sp) + 1)) if sp in POLL_ALL else ("a top-10 pick of its generation in the Pokémon of the Year poll" if poll_score(sp) else "not in the poll's top lists"), round(vp * 100)))),
+        priceGap=dict(stars=s5(g, (1.35, 1.1, 0.9, 0.7)), note="Step table expects a PSA 10 near %s from its PSA 9; it sells for %s (%s)" % (money(exp10), money(c["last"]), "cheaper than the table" if g > 1.05 else "in line with the table" if g >= 0.9 else "dearer than the table")),
+        newSets=dict(stars=5 if up else 1, note=("Featured in: " + "; ".join("%s (%s)" % (u["name"], u["date"]) for u in up)) if up else "Not in any set announced for the next two months"),
+        population=dict(stars=(None if pp_ is None else 5 if pp_ >= 90 else 4 if pp_ >= 70 else 3 if pp_ >= 40 else 2 if pp_ >= 15 else 1), note=("PSA 10 population %d, scarcer than %d%% of %s-era cards" % (c["pop10"], round(pp_), c["era"])) if pp_ is not None else "No PSA 10 population on file yet"),
+        salesPerWeek=dict(stars=s5(c["perweek"], (0.5, 0.3, 0.15, 0.08)), note="%.2f PSA 10 sales a week over the last 6 months (we keep the 16 newest sales per grade)" % c["perweek"]),
+        risk=dict(stars=(5 if cv_ <= .12 else 4 if cv_ <= .2 else 3 if cv_ <= .3 else 2 if cv_ <= .45 else 1), note="Price swings: PSA 10 sales vary about %d%% around their average over 12 months (fewer stars = bumpier)" % round(cv_ * 100)),
+        setTier=dict(stars=tier_stars(d), note={5: "Gold Star", 4: "Vintage (to 2003)", 3: "Mid era (2003 to 2016)", 2: "Modern (2017 on)"}[tier_stars(d)]))
+    ov = sum(WEIGHTS[k] * (r[k]["stars"] or 1) for k in WEIGHTS)
+    return r, ov, g, exp10
+
+
+def trend_of(c):   # owner, 9 Dec 2026: full trend analysis and buying opportunities
+    d = c["d"]; t10 = sales_of(d, "PSA 10", 365)
+    pts = [p for _, p in t10]
+    def med(lo, hi):
+        v = [p for dd, p in t10 if lo <= (TODAY - dd).days < hi]
+        return st.median(v) if v else None
+    m3, m36, m612 = med(0, 91), med(91, 182), med(182, 366)
+    lo_, hi_ = min(pts), max(pts)
+    pos = (c["last"] - lo_) / (hi_ - lo_) if hi_ > lo_ else 0.5
+    ch = lambda a, b: (a / b - 1) if (a and b) else None
+    c3, c6 = ch(m3, m36), ch(m3, m612)
+    n_recent = len([1 for dd, _ in t10 if (TODAY - dd).days <= 91]); n_prev = len([1 for dd, _ in t10 if 91 < (TODAY - dd).days <= 182])
+    direction = "rising" if (c3 or 0) > 0.08 else "falling" if (c3 or 0) < -0.08 else "steady"
+    pts_out = [dict(d=dd.isoformat(), v=round(p)) for dd, p in sorted(t10)]
+    words = ["Over the last 3 months the PSA 10 has been %s%s." % (direction, (" (%+d%% against the 3 months before)" % round(c3 * 100)) if c3 is not None else "")]
+    if c6 is not None: words.append("Against 6 to 12 months ago it is %+d%%." % round(c6 * 100))
+    words.append("Its 12-month range is %s to %s; today's price (%s) sits %d%% of the way up that range." % (money(lo_), money(hi_), money(c["last"]), round(pos * 100)))
+    words.append("Sales pace: %d PSA 10 sales in the last 3 months against %d in the 3 months before." % (n_recent, n_prev))
+    return dict(direction=direction, m3=m3 and round(m3), m36=m36 and round(m36), m612=m612 and round(m612), low=round(lo_), high=round(hi_), pos=round(pos, 2),
+                change3=c3 and round(c3, 3), change6=c6 and round(c6, 3), recentSales=n_recent, prevSales=n_prev, points=pts_out, text=words)
+
+
+def buy_of(c, tr, g, exp10):
+    sig = [
+        ("Below its 6-month average", c["last"] < c["avg"] * 0.97),
+        ("Cheaper than the step table expects", g > 1.05),
+        ("In the lower third of its 12-month range", tr["pos"] <= 0.34),
+        ("Demand steady or rising", tr["recentSales"] >= tr["prevSales"]),
+        ("Price not falling", tr["direction"] != "falling"),
+        ("Scarce PSA 10", (c["pop_pct"] or 0) >= 70)]
+    n = sum(1 for _, ok in sig if ok)
+    verdict = "Strong buying opportunity" if n >= 5 else "Buying opportunity" if n == 4 else "Fair price" if n >= 2 else "Wait for a better price"
+    fair_lo = min(exp10, c["avg"]); fair_hi = max(exp10, c["avg"])
+    return dict(verdict=verdict, signals=[dict(label=l, ok=bool(ok)) for l, ok in sig], score=n,
+                fair=dict(lo=round(fair_lo), hi=round(fair_hi)), price=round(c["last"]),
+                text=["%d of 6 buying signals are on." % n, "A fair PSA 10 price on our data is about %s to %s (the step table from its PSA 9, and its 6-month average). Today it is %s." % (money(fair_lo), money(fair_hi), money(c["last"])), "A read of past sales, not a forecast and not financial advice."])
+
 
 
 def trait_stats(c):
@@ -129,17 +280,19 @@ def build():
         scanned += 1
         _n12 = sum(1 for x in d.get("sales") or [] if day(x.get("d") or "") and 0 <= (TODAY - day(x["d"])).days <= 365)
         _p10 = [p_ for _, p_ in sales_of(d, "PSA 10", 365)]
+        ALL_SP.append((species(d), _n12))
         ALL.append(dict(pk=((d.get("match") or [""])[0] or "").title(), yr=(d.get("name") or "0000").split()[0], lang=d.get("lang"), holo=not d.get("nonHolo"), n12=_n12, p10=(st.median(_p10) if _p10 else None), id=d.get("id")))
-        t10 = sales_of(d, "PSA 10", 180)
+        t10 = sales_of(d, "PSA 10", 365)   # owner, 9 Dec 2026: 4 PSA 10 + 2 PSA 9 sales in the last 12 months (we keep the 16 newest per grade)
         t9 = sales_of(d, "PSA 9", 365)
-        if len(t10) < 4 or len(t9) < 2:
+        if len(t10) < 4 or len(t9) < 2 or (d.get("id") in RECENT):
             thin += 1
             continue
         pdict = pop_dict(d)
-        if len(d.get("searched") or []) < 4 or pdict.get("PSA 10") is None:   # owner: only cards we have properly checked, with a PSA 10 population on file
+        if pdict.get("PSA 10") is None:   # a PSA 10 population must be on file (the 4-sites rule went when the Miners moved to Alt only)
             unchecked += 1
             continue
-        last = st.median([p for _, p in t10[:3]])
+        month = [p for dd, p in t10 if (TODAY - dd).days <= 30]
+        last = st.mean(month) if month else t10[0][1]   # the app's market rule: last month's sales, otherwise the latest sale
         avg = st.mean([p for _, p in t10])
         p9 = st.median([p for _, p in t9[:5]])
         ratio = last / p9 if p9 else None
@@ -152,7 +305,7 @@ def build():
         disc = 1 - last / avg
         pop10 = dict((g, n) for g, n in (d.get("pop") or [])).get("PSA 10")
         total12 = sum(1 for s in d.get("sales") or [] if (day(s.get("d") or "") and 0 <= (TODAY - day(s["d"])).days <= 365))
-        perweek = len(t10) / (180 / 7)
+        perweek = len([1 for dd, _ in t10 if (TODAY - dd).days <= 180]) / (180 / 7)
         era = era_of(d); nm_ = NORMS[era]
         pops = nm_["pops"]
         pop_pct = (100.0 * sum(1 for x in pops if x > pop10) / len(pops)) if (pops and pop10 is not None) else None   # share of same-era cards with a bigger PSA 10 population
@@ -162,8 +315,11 @@ def build():
         if False:      # owner (5 Dec): never recommend a card that rates below 3 out of 5 on popularity or sales per week
             quiet += 1
             continue
-        score = min(nm_["ten_nine"] / ratio, 3.0) * 0.4 + max(disc, 0) * 2 + (pop_pct / 100.0) * 1.2
-        cands.append(dict(era=era, norm=nm_, pop_pct=pop_pct, pdict=pdict, d=d, last=last, avg=avg, p9=p9, ratio=ratio, disc=disc, pop10=pop10, total12=total12, perweek=perweek, n10=len(t10), trend=trend, score=score))
+        score = 0
+        _t8 = sales_of(d, "PSA 8", 365)
+        cands.append(dict(p8=(st.median([p for _, p in _t8[:5]]) if _t8 else None), era=era, norm=nm_, pop_pct=pop_pct, pdict=pdict, d=d, last=last, avg=avg, p9=p9, ratio=ratio, disc=disc, pop10=pop10, total12=total12, perweek=perweek, n10=len(t10), trend=trend, score=score))
+    for x in ALL_SP:
+        VOL[x[0]] = VOL.get(x[0], 0) + x[1]
     res = {}
     for key, label, lo, hi in TIERS:
         rows = sorted([c for c in cands if lo <= c["last"] < hi], key=lambda c: (-overall_of(c)[1], -c["score"]))[:3]
@@ -287,17 +443,14 @@ def article(c):
              "Any change in the PSA 10 population. New gem-rate copies increase supply." if c["pop10"] is not None else "The PSA 10 population once we have it on file.",
              "Whether the PSA 9 price (%s) moves, since it sets the size of the gap." % money(c["p9"])]
     take = "On our data, %s scores %d out of 5 for sales per week, %s for population and %d out of 5 for popularity. This is a read of past sales, not a forecast." % (nm, stars(c["perweek"], (1.0, 0.5, 0.25, 0.1)), "%s out of 5" % (("5" if c["pop10"] < 10 else "4" if c["pop10"] < 30 else "3" if c["pop10"] < 100 else "2" if c["pop10"] < 300 else "1") if c["pop10"] is not None else "n/a"), stars(c["total12"], (150, 75, 30, 10)))
-    return dict(headline=nm + ": a PSA 10 priced below its recent level" if disc > 0.05 else nm + ": a PSA 10 holding steady", deck="Why this card tops the list this week, with the numbers behind it.",
+    _r, _ov, _g, _exp = criteria(c); _tr = trend_of(c)
+    return dict(trend=_tr, buy=buy_of(c, _tr, _g, _exp), headline=nm + ": a PSA 10 priced below its recent level" if disc > 0.05 else nm + ": a PSA 10 holding steady", deck="Why this card tops the list this week, with the numbers behind it.",
                 thesis=th, gap=gap, traits=trait_stats(c), series=series, recent=recent, ladder=ladder, liquidity=liq, scarcity=sc, background=bg, risks=rk, watch=watch, takeaway=take)
 
 
 def overall_of(c):
-    pc = stars(c["perweek"], (1.0, 0.5, 0.25, 0.1)); pp = stars(c["total12"], (150, 75, 30, 10)); pp_ = c["pop_pct"]
-    ps = None if pp_ is None else (5 if pp_ >= 90 else 4 if pp_ >= 70 else 3 if pp_ >= 40 else 2 if pp_ >= 15 else 1)
-    rel = c["ratio"] / c["norm"]["ten_nine"]
-    vs = 5 if rel <= 0.5 else 4 if rel <= 0.75 else 3 if rel <= 1.0 else 2 if rel <= 1.3 else 1
-    ov = 0.4 * vs + 0.3 * (ps or 1) + 0.3 * (pp + pc) / 2.0
-    return vs, ov, int(ov + 0.5)
+    r, ov, g, exp10 = criteria(c)
+    return r["priceGap"]["stars"], ov, int(ov + 0.5)
 
 
 def pick(c, lead):
@@ -307,7 +460,7 @@ def pick(c, lead):
     pp = stars(c["total12"], (150, 75, 30, 10))
     pp_ = c["pop_pct"]
     ps = None if pp_ is None else (5 if pp_ >= 90 else 4 if pp_ >= 70 else 3 if pp_ >= 40 else 2 if pp_ >= 15 else 1)
-    vs, overall, overall_stars = overall_of(c)
+    r_, overall, _g, _exp = criteria(c); overall_stars = int(overall + 0.5); vs = r_["priceGap"]["stars"]
     why = []
     if c["disc"] > 0.01:
         why.append("The latest PSA 10 sales (about %s) are %d%% under its %s average over the past 6 months (%s)." % (money(c["last"]), round(c["disc"] * 100), "6-month", money(c["avg"])))
@@ -317,12 +470,9 @@ def pick(c, lead):
     why.append("It sells about %.1f times a week at PSA 10 (%d sales in 6 months)." % (c["perweek"], c["n10"]))
     if pop is not None:
         why.append("PSA 10 population on file: %d." % pop)
-    return dict(id=d["id"], name=d["name"], lang=d.get("lang"), lead=lead, overall=dict(stars=overall_stars, score=round(overall, 2), value=vs, note="40% price gap against its era, 30% scarcity, 30% demand (popularity and sales per week)"),
+    return dict(id=d["id"], name=d["name"], lang=d.get("lang"), lead=lead, overall=dict(stars=overall_stars, score=round(overall, 2), value=vs, note="20% Pokémon popularity, 20% price gap against the step table, 15% population, 15% set tier, 10% new sets coming up, 10% sales per week, 10% steady prices"),
                 price=round(c["last"]), avg6=round(c["avg"]), psa9=round(c["p9"]), ratio=round(c["ratio"], 1), discount=round(c["disc"], 3),
-                ratings=dict(
-                    popularity=dict(stars=pp, note="%d sales across all grades in the past 12 months" % c["total12"]),
-                    population=dict(stars=ps, note=("PSA 10 population %d, scarcer than %d%% of %s cards" % (pop, round(c["pop_pct"]), c["era"])) if pop is not None else "No PSA 10 population on file yet"),
-                    salesPerWeek=dict(stars=pc, note="%.1f PSA 10 sales per week" % c["perweek"])),
+                ratings=r_,
                 photo=PHOTOS.get(d["id"]), why=why, article=article(c))
 
 
@@ -331,7 +481,7 @@ if __name__ == "__main__":
     p = os.path.join(ROOT, "db", "picks.json")
     json.dump(out, open(p, "w"), indent=1, ensure_ascii=False)
     for k, t in out["tiers"].items():
-        print(k, t["label"], [x["name"][:40] + " " + str(x["ratings"]["popularity"]["stars"]) + str(x["ratings"]["population"]["stars"]) + str(x["ratings"]["salesPerWeek"]["stars"]) for x in t["picks"]])
+        print(k, t["label"], [x["name"][:44] + " | " + str(x["overall"]["score"]) + " " + "".join(str(x["ratings"][q]["stars"]) for q in WEIGHTS) + " " + x["article"]["buy"]["verdict"] for x in t["picks"]])
     # archive this issue as an edition (one per week) so the magazine keeps every past edition
     ed = os.path.join(ROOT, "db", "editions"); os.makedirs(ed, exist_ok=True)
     n = out["issue"]; fn = "issue-%03d.json" % n

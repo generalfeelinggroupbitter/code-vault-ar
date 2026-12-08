@@ -1,0 +1,10 @@
+{
+ "note": "Sets and products coming up in the next two months, and the Pokémon they feature. Refreshed by research each month (owner, 9 Dec 2026). Pokémon here get the 'new sets coming up' boost in the Picks of the week.",
+ "updated": "2026-12-09",
+ "sets": [
+  {"name": "Pokémon Day 2027 Collection (stamped Pikachu promo)", "date": "2027-01-29", "pokemon": ["Pikachu"], "source": "https://icv2.com/articles/news/view/63870/pokemon-day-2027-collection-hits-preorder"},
+  {"name": "Mega Evolution: Flowing Fists (Mega Lucario Z ex)", "date": "2027-02-06", "pokemon": ["Lucario"], "source": "https://www.pikawiz.com/guides/pokemon-tcg-release-schedule"},
+  {"name": "Mega Rayquaza ex Premium Tournament Collection", "date": "2027-02-12", "pokemon": ["Rayquaza"], "source": "https://tcgdropradar.com/blog/pokemon-tcg-2027-preview/"},
+  {"name": "Japan: Aura Seeker (Mega Lucario Z ex)", "date": "2026-12-17", "pokemon": ["Lucario"], "source": "https://billsarchive.com/calendar.html?region=chinese"}
+ ]
+}
