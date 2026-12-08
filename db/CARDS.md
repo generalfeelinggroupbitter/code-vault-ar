@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56863 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56886 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1370,20 +1370,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-24 at $45
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Gyarados #130 Holo
-`gyarados-japanese-base-set-no-rarity-130-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin
+`gyarados-japanese-base-set-no-rarity-130-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/3f389b33-a1b7-48f4-b855-a22ce8409da5/external
 
 - PSA 10: *none found*
 - **PSA 9**: 6 sales, newest 2026-10-04 at $14,100
-- **PSA 8**: 14 sales, newest 2026-12-06 at $3,000
-- **PSA 7**: 4 sales, newest 2026-11-01 at $2,500
-- **PSA 6**: 1 sale, newest 2026-10-26 at $957
-- **PSA 5**: 1 sale, newest 2025-10-03 at $260
-- **PSA 4**: 4 sales, newest 2026-11-30 at $504
-- **PSA 3**: 2 sales, newest 2026-10-11 at $658
-- **PSA 2**: 1 sale, newest 2026-05-16 at $300
+- **PSA 8**: 14 sales, newest 2026-11-20 at $3,207
+- **PSA 7**: 7 sales, newest 2026-11-01 at $2,500
+- **PSA 6**: 6 sales, newest 2026-10-27 at $846
+- **PSA 5**: 6 sales, newest 2026-06-28 at $900
+- **PSA 4**: 11 sales, newest 2026-11-29 at $504
+- **PSA 3**: 5 sales, newest 2026-12-07 at $461
+- **PSA 2**: 3 sales, newest 2026-07-22 at $275
 - **PSA 1**: 2 sales, newest 2026-10-24 at $449
 - Raw: *none found*
-- **BGS 7.5**: 2 sales, newest 2026-11-16 at $2,250
 - **PSA 8.5**: 1 sale, newest 2026-10-04 at $8,500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Haunter #093
