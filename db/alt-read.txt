@@ -3130,3 +3130,4 @@ mewtwo-base-set-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-08 | replaced 21 sa
 venusaur-base-set-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-08 | replaced 91 sales of the last 12 months with 361 from Alt; pop 52 grades
 clefairy-base-set-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-08 | replaced 28 sales of the last 12 months with 258 from Alt; pop 49 grades
 charizard-base-set-shadowless-holo-4 | ONEREAD-DONE | 2026-12-08 | replaced 79 sales of the last 12 months with 592 from Alt; pop 59 grades
+gyarados-base-set-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-08 | replaced 26 sales of the last 12 months with 231 from Alt; pop 43 grades
