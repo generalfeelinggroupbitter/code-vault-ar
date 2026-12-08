@@ -25,7 +25,7 @@
   // what the card id says about the card
   const want = (id) => { const w = id.toLowerCase(); const num = (w.match(/-(\d+)(?:-holo)?$/) || w.match(/-(\d+)-/) || [])[1];
     return { num, poke: w.split("-")[0], first: /1st-edition/.test(w), shadowless: /shadowless/.test(w), unlimited: /unlimited/.test(w), norarity: /no-rarity/.test(w), japanese: /japanese/.test(w), holo: /holo/.test(w), reverse: /reverse/.test(w) }; };
-  const matches = (name, card, wn) => { const n = name.toLowerCase().replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#. ]/g, " ");
+  const matches = (name, card, wn) => { const n = name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#. ]/g, " ");
     if (wn.num && /#/.test(n) && !new RegExp("#0*" + wn.num + "\\b").test(n)) return false;   // Japanese cards on Alt often have no number
     if (!n.replace(/\s/g, "").includes(wn.poke.replace(/[^a-z]/g, ""))) return false;
     if (wn.first !== /1st edition/.test(n)) return false;
@@ -49,7 +49,7 @@
   // Alt's SOLD listings search (soldListings=true): each result links to /itm/<id>/sold, the card's sales-history page (owner's test, 8 Dec 20:05)
   const hitsOf = (doc) => { const hits = new Map(); for (const img of doc.querySelectorAll("a[href*='/itm/'][href$='/sold'] img")) { const href = img.closest("a").getAttribute("href");
       const fk = Object.keys(img).find((k) => k.startsWith("__reactFiber")); let f = fk && img[fk], nm = "";
-      for (let i = 0; f && i < 25 && !nm; i++, f = f.return) { const p = f.memoizedProps || {}; for (const v of Object.values(p)) { if (v && typeof v === "object" && typeof v.name === "string" && /#/.test(v.name)) { nm = v.name; break; } } }
+      for (let i = 0; f && i < 25 && !nm; i++, f = f.return) { const p = f.memoizedProps || {}; for (const v of Object.values(p)) { if (v && typeof v === "object" && typeof v.name === "string" && (/#/.test(v.name) || /^(19|20)\d\d /.test(v.name))) { nm = v.name; break; } } }
       if (!hits.has(href)) hits.set(href, ["https://alt.xyz" + href, nm || img.alt || ""]); } return [...hits.values()]; };
   const read = (doc) => { const out = new Map(), pop = new Map();
     walk(doc, (o) => { if (o.__typename === "MarketTransaction" && o.id) { out.set(o.id, o); return true; } if (o.__typename === "CardPop") { pop.set(o.gradingCompany + "|" + o.gradeNumber, o.count); return true; } return false; });
@@ -80,7 +80,7 @@
             return ok ? read(frame.contentDocument) : null; };
           let cands = [];
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
-          else for (const q of [c.n || c.q, c.q, c.q.replace(/\bbase set\b/, "game"), c.q + " holo", c.q.replace(/ \d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
+          else for (const q of [c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k)) {
             await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
             await sleep(2500);   // let every result's name arrive before matching
             cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
