@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56996 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56610 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1045,29 +1045,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-09-06 at $233
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charizard #006 Holo
-`charizard-japanese-base-set-no-rarity-6-holo` · checked 2026-12-07 · Alt, Fanatics Collect, eBay (3-year), Heritage, Goldin
+`charizard-japanese-base-set-no-rarity-6-holo` · checked 2026-12-08 · Alt, Fanatics Collect, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/4350a6bf-5817-4f42-814b-8778c5f726b3/external
 
-- **PSA 10**: 310 sales, newest 2026-11-29 at $35,393
-- **PSA 9**: 1067 sales, newest 2026-12-03 at $2,642
-- **PSA 8**: 110 sales, newest 2026-12-06 at $995
-- **PSA 7**: 8 sales, newest 2026-11-23 at $36,000
-- **PSA 6**: 5 sales, newest 2026-11-09 at $14,945
-- **PSA 5**: 11 sales, newest 2026-11-16 at $17,400
-- **PSA 4**: 5 sales, newest 2026-11-06 at $8,506
-- **PSA 3**: 5 sales, newest 2026-10-28 at $10,500
-- **PSA 2**: 8 sales, newest 2026-11-29 at $5,850
-- **PSA 1**: 31 sales, newest 2026-12-02 at $6,000
+- **PSA 10**: 243 sales, newest 2026-03-07 at $1,232,200
+- **PSA 9**: 822 sales, newest 2026-11-22 at $156,000
+- **PSA 8**: 24 sales, newest 2026-10-25 at $152,500
+- **PSA 7**: 16 sales, newest 2026-11-22 at $36,000
+- **PSA 6**: 16 sales, newest 2026-11-08 at $14,945
+- **PSA 5**: 14 sales, newest 2026-12-06 at $10,566
+- **PSA 4**: 7 sales, newest 2026-11-06 at $8,506
+- **PSA 3**: 12 sales, newest 2026-10-28 at $10,500
+- **PSA 2**: 10 sales, newest 2026-11-29 at $5,850
+- **PSA 1**: 16 sales, newest 2026-12-02 at $6,000
 - **CGC 10**: 2 sales, newest 2026-03-29 at $96,100
 - **CGC 9.5**: 1 sale, newest 2023-07-07 at $93,750
 - **CGC 9**: 1 sale, newest 2026-11-05 at $91,999
 - **BGS 9**: 1 sale, newest 2026-01-07 at $22,000
 - **BGS 8.5**: 3 sales, newest 2026-03-02 at $24,000
 - **BGS 8**: 1 sale, newest 2025-09-20 at $6,000
-- **Raw**: 2 sales, newest 2026-11-19 at $183
-- **BGS 7.5**: 1 sale, newest 2026-09-30 at $28,000
-- **CGC 6.5**: 1 sale, newest 2022-03-04 at $3,720
+- Raw: *none found*
+- **BGS 7**: 2 sales, newest 2026-06-19 at $10,500
+- **CGC 3**: 2 sales, newest 2026-07-10 at $495
+- **CGC 6.5**: 2 sales, newest 2026-06-28 at $8,510
 - **CGC 7.5**: 1 sale, newest 2026-10-25 at $13,420
-- **PSA 8.5**: 15 sales, newest 2026-11-19 at $2,000
+- **PSA 6.5**: 1 sale, newest 2026-10-19 at $30,000
+- **PSA 8.5**: 6 sales, newest 2026-05-17 at $43,926
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charmander #004
 `charmander-japanese-base-set-no-rarity-4` · checked 2026-12-07 · Fanatics Collect, Alt, Goldin
