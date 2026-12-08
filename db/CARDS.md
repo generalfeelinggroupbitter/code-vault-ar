@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54904 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54928 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20736,9 +20736,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-23 at $662
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Houndoom #18 Reverse Holo
-`houndoom-great-encounters-reverse-holo-18` · checked 2026-12-07 · -
+`houndoom-great-encounters-reverse-holo-18` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-17 at $2,280
+- **PSA 10**: 9 sales, newest 2026-11-22 at $2,220
+- **PSA 9**: 6 sales, newest 2026-10-07 at $800
+- **PSA 8**: 2 sales, newest 2026-10-04 at $53
+- **PSA 6**: 1 sale, newest 2026-10-09 at $44
+- **CGC 10**: 1 sale, newest 2026-03-07 at $135
+- **CGC 9**: 3 sales, newest 2026-09-10 at $100
+- **CGC 8.5**: 3 sales, newest 2026-11-11 at $33
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Latios #23 Reverse Holo
 `latios-great-encounters-reverse-holo-23` · checked 2026-12-08 · -

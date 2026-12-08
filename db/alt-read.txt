@@ -2582,3 +2582,15 @@ claydol-great-encounters-reverse-holo-15 | CGC 8.5 | ALT-READ | 2026-12-08
 claydol-great-encounters-reverse-holo-15 | CGC 8 | ALT-READ | 2026-12-08
 claydol-great-encounters-reverse-holo-15 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on the Alt research page; Relisted rows excluded)
 claydol-great-encounters-holo-15 | NOTE | 2026-12-08 Alt has no listing for the plain 2008 holo (search shows only reverse holo, foreign and Celebrations/Crosshatch prints); not done
+houndoom-great-encounters-reverse-holo-18 | PSA 10 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | PSA 9 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | PSA 8 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | PSA 6 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | BGS 9 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | CGC Pristine 10 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | CGC 10 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | CGC 9.5 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | CGC 9 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | CGC 8.5 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | CGC 8 | ALT-READ | 2026-12-08
+houndoom-great-encounters-reverse-holo-18 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read; Unpaid/Relisted rows excluded)
