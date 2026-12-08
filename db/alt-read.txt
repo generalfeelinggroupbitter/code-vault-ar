@@ -3291,3 +3291,33 @@ dark-gyarados-team-rocket-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replace
 rocket-s-sneak-attack-team-rocket-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 155 from Alt; pop 38 grades
 team-rockets-moltres-ex-destined-rivals-special-illustration-rare-229 | ONEREAD-DONE | 2026-12-09 | replaced 34 sales of the last 12 months with 174 from Alt; pop 32 grades
 dark-blastoise-team-rocket-unlimited-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 318 from Alt; pop 53 grades
+blastoise-base-set-2-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+gyarados-base-set-2-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+zapdos-base-set-2-holo-20 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+mewtwo-base-set-2-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+nidoking-base-set-2-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-charizard-team-rocket-test-print-4-16-spectratech | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-charizard-team-rocket-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-blastoise-team-rocket-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-gyarados-team-rocket-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-alakazam-team-rocket-unlimited-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-dragonite-team-rocket-1st-edition-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-arbok-team-rocket-1st-edition-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+here-comes-team-rocket-team-rocket-1st-edition-holo-15 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-charizard-team-rocket-unlimited-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+wobbuffet-ar-japanese-glory-of-team-rocket-103 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-raichu-team-rocket-1st-edition-holo-83 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+team-rockets-nidoking-ex-destined-rivals-special-illustration-rare-233 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+mewtwo-ex-sar-japanese-glory-of-team-rocket-125 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+team-rockets-crobat-ex-destined-rivals-special-illustration-rare-234 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-machamp-team-rocket-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-hypno-team-rocket-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-magneton-team-rocket-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 189 from Alt; pop 44 grades
+dark-slowbro-team-rocket-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 209 from Alt; pop 40 grades
+dark-weezing-team-rocket-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 186 from Alt; pop 38 grades
+dark-vileplume-team-rocket-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 175 from Alt; pop 40 grades
+mewtwo-ex-sr-japanese-glory-of-team-rocket-114 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 98 from Alt; pop 26 grades
+team-rockets-giovanni-destined-rivals-special-illustration-rare-238 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 112 from Alt; pop 22 grades
+mr-mime-jungle-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 236 from Alt; pop 48 grades
+goldeen-japanese-jungle-118 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 73 from Alt; pop 31 grades
