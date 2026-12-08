@@ -60,18 +60,25 @@
     return { cards: part.length, text: btoa(b) }; };
   M.start = (cards) => { M.queue.push(...cards); if (M.running) return M.status(); M.running = true;
     (async () => { while (M.queue.length) { const c = M.queue.shift(), wn = want(c.id); M.now = c.id;
-        try { let hitName = ""; let url = c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url) ? c.url : "";
-          if (!url) { await load("/browse?query=" + encodeURIComponent(c.q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
-            const hit = hitsOf(frame.contentDocument).find(([, nm]) => matches(nm || "", c, wn));   // [itemId, name]: /itm/ pages use the itemId
-            if (!hit) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(10000); continue; }
-            url = hit[0]; hitName = hit[1]; await sleep(10000); }
-          const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
-          // wait until the page has finished loading its sales (the count stops growing for 3 checks in a row)
-          let last = -1, same = 0; for (let k = 0; k < 20 && same < 3; k++) { await sleep(1500); let n = 0; walk(frame.contentDocument, (o) => (o.__typename === "MarketTransaction" || o.__typename === "CardPop" ? (n++, true) : false)); same = n === last ? same + 1 : 0; last = n; }
-          const r = read(frame.contentDocument); if (hitName) r.title = hitName;   // the frame keeps Alt's default title; the matched search name is the card's name
-          if (!matches(r.title, c, wn)) { M.fail.push({ id: c.id, why: "page title does not match: " + r.title }); }
-          else if (!ok || !r.rows) { M.fail.push({ id: c.id, why: "no sales on " + url }); }
-          else M.done.push({ id: c.id, url, title: r.title, rows: r.rows });
+        try {   // 8 Dec 20:35: try up to 3 matching sold listings (and a second search wording) and keep the fullest read; a thin read is never saved
+          const sales = (r) => (r.rows.match(/\d{6}:/g) || []).length;
+          const readUrl = async (url) => { const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
+            let last = -1, same = 0; for (let k = 0; k < 20 && same < 3; k++) { await sleep(1500); let n = 0; walk(frame.contentDocument, (o) => (o.__typename === "MarketTransaction" || o.__typename === "CardPop" ? (n++, true) : false)); same = n === last ? same + 1 : 0; last = n; }
+            return ok ? read(frame.contentDocument) : null; };
+          let cands = [];
+          if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
+          else for (const q of [c.q, c.q.replace(/\bbase set\b/, "game")].filter((x, k, a) => a.indexOf(x) === k)) {
+            await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
+            cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(10000);
+            if (cands.length) break; }
+          if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(10000); continue; }
+          let best = null, bestUrl = "", bestName = "";
+          for (const [url, nm] of cands) { const r = await readUrl(url); if (r && (!best || sales(r) > sales(best))) { best = r; bestUrl = url; bestName = nm; } if (best && sales(best) >= 20) break; await sleep(10000); }
+          if (best && bestName) best.title = bestName;   // the frame keeps Alt's default title; the matched search name is the card's name
+          if (!best || !best.rows) M.fail.push({ id: c.id, why: "no sales on " + (bestUrl || cands[0][0]) });
+          else if (bestName && !matches(best.title, c, wn)) M.fail.push({ id: c.id, why: "page title does not match: " + best.title });
+          else if (sales(best) < 5) M.fail.push({ id: c.id, why: "thin read (" + sales(best) + " sales) on " + bestUrl + ": not saved" });
+          else M.done.push({ id: c.id, url: bestUrl, title: best.title, rows: best.rows });
         } catch (e) { M.fail.push({ id: c.id, why: String(e).slice(0, 80) }); }
         await sleep(10000); }
       M.running = false; M.now = ""; })();
