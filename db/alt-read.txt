@@ -2919,3 +2919,15 @@ espeon-heartgold-soulsilver-undaunted-81-holo | CGC 9 | ALT-READ | 2026-12-08
 espeon-heartgold-soulsilver-undaunted-81-holo | CGC 8.5 | ALT-READ | 2026-12-08
 espeon-heartgold-soulsilver-undaunted-81-holo | CGC 8 | ALT-READ | 2026-12-08
 espeon-heartgold-soulsilver-undaunted-81-holo | ALT-DONE | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | PSA 10 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | PSA 9 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | PSA 8 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | BGS 9 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | BGS 8.5 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | BGS 8 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | CGC 10 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | CGC 9.5 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | CGC 9 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | CGC 8.5 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | CGC 8 | ALT-READ | 2026-12-08
+blissey-heartgold-soulsilver-holo-106 | ALT-DONE | 2026-12-08

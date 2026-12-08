@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3045 cards, 56427 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3046 cards, 56522 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22153,6 +22153,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-04-28 at $40
 - **CGC 8**: 2 sales, newest 2026-11-16 at $51
 - **BGS 8.5**: 1 sale, newest 2026-11-28 at $76
+
+## 2010 Pokémon HeartGold & SoulSilver #106 Blissey Prime Holo
+`blissey-heartgold-soulsilver-holo-106` · checked 2026-12-08 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $19,200
+- **PSA 9**: 32 sales, newest 2026-11-30 at $700
+- **PSA 8**: 28 sales, newest 2026-11-08 at $288
+- **CGC 10**: 1 sale, newest 2026-11-08 at $1,230
+- **CGC 9.5**: 1 sale, newest 2026-12-02 at $304
+- **CGC 9**: 6 sales, newest 2026-09-29 at $299
+- **CGC 8.5**: 14 sales, newest 2026-11-29 at $113
+- **CGC 8**: 9 sales, newest 2026-11-29 at $95
+- **BGS 8.5**: 2 sales, newest 2026-04-26 at $100
 
 ## 2010 Pokémon HeartGold & SoulSilver #111 Ho-Oh LEGEND (top half) Holo
 `ho-oh-legend-heartgold-soulsilver-111-top-half-holo` · checked 2026-12-07 · -
