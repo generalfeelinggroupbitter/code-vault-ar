@@ -2,3 +2,6 @@
 # card | grade | price | date | source | grade median | OPEN / REMOVED (owner OK) / KEPT (owner OK)
 charizard-base-set-shadowless-holo-4 | PSA 10 | $5,000 | 2026-04-11 | Alt-reported eBay (best offer) | grade median $175,000 | REMOVED (owner OK 8 Dec 18:38)
 raichu-base-set-1st-edition-holo-14 | PSA 9 | $1,226 | 2026-08-19 | Alt-reported eBay (auction) | grade median $4,125 | OPEN
+blastoise-base-set-shadowless-holo-2 | BGS 8.5 | $330 | 2026-01-06 | Alt-reported eBay (auction) | grade median $865 | OPEN
+blastoise-base-set-shadowless-holo-2 | CGC 5.5 | $132 | 2026-01-01 | Alt-reported Alt (auction) | grade median $242 | OPEN
+blastoise-base-set-shadowless-holo-2 | PSA 8.5 | $712 | 2025-12-09 | Alt-reported eBay (auction) | grade median $1,799 | OPEN
