@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3048 cards, 56674 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3049 cards, 56804 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22446,6 +22446,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-11-30 at $690
+
+## 2010 Pokémon Japanese HeartGold & SoulSilver Reviving Legends 1st Edition Tyranitar #44 Holo
+`tyranitar-japanese-reviving-legends-1st-edition-holo-44` · checked 2026-12-08 · -
+
+- **PSA 10**: 82 sales, newest 2026-12-06 at $1,470
+- **PSA 9**: 33 sales, newest 2026-12-07 at $435
+- **PSA 8**: 7 sales, newest 2026-11-24 at $203
+- **PSA 7**: 2 sales, newest 2026-08-21 at $200
+- **CGC 10**: 2 sales, newest 2026-08-02 at $850
+- **CGC 9.5**: 1 sale, newest 2026-10-08 at $499
+- **CGC 9**: 1 sale, newest 2026-05-07 at $187
+- **CGC 8**: 1 sale, newest 2026-01-06 at $70
+- **BGS 10**: 1 sale, newest 2026-10-11 at $3,840
 
 ## 2010 Pokémon Japanese LEGEND Promo Center Giveaway Shopping Pikachu #79
 `giveaway-shopping-pikachu-legend-promo-center-79` · checked 2026-12-07 · -
