@@ -2620,3 +2620,13 @@ infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4 | PSA 10 | ALT-READ | 202
 infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4 | PSA 9 | ALT-READ | 2026-12-08
 infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4 | PSA 8 | ALT-READ | 2026-12-08
 infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4 | ALT-DONE | 2026-12-08 (Alt listing has only a PSA tab; chips 10, 9, 8 read; 9.5 and 8.5 chips have no transactions; no BGS/CGC)
+umbreon-undaunted-cracked-ice-holo-10 | PSA 9 | ALT-READ | 2026-12-08
+umbreon-undaunted-cracked-ice-holo-10 | PSA 10 | ALT-READ | 2026-12-08 (2 sales, both older than 12 months)
+umbreon-undaunted-cracked-ice-holo-10 | PSA 8 | ALT-READ | 2026-12-08
+umbreon-undaunted-cracked-ice-holo-10 | PSA 8.5 | ALT-READ | 2026-12-08
+umbreon-undaunted-cracked-ice-holo-10 | BGS 8.5 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-cracked-ice-holo-10 | CGC 10 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-cracked-ice-holo-10 | CGC 9 | ALT-READ | 2026-12-08
+umbreon-undaunted-cracked-ice-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08
+umbreon-undaunted-cracked-ice-holo-10 | CGC 8 | ALT-READ | 2026-12-08
+umbreon-undaunted-cracked-ice-holo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read; PSA 10 sales are older than 12 months)
