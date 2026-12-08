@@ -78,18 +78,18 @@
           else for (const q of [c.q, c.q.replace(/\bbase set\b/, "game")].filter((x, k, a) => a.indexOf(x) === k)) {
             await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
             await sleep(2500);   // let every result's name arrive before matching
-            cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(10000);
+            cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(6000);
             if (cands.length) break; }
-          if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(10000); continue; }
+          if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(6000); continue; }
           let best = null, bestUrl = "", bestName = "";
-          for (const [url, nm] of cands) { const r = await readUrl(url); if (r && (!best || sales(r) > sales(best))) { best = r; bestUrl = url; bestName = nm; } if (best && sales(best) >= 20) break; await sleep(10000); }
+          for (const [url, nm] of cands) { const r = await readUrl(url); if (r && (!best || sales(r) > sales(best))) { best = r; bestUrl = url; bestName = nm; } if (best && sales(best) >= 5) break; await sleep(6000); }
           if (best && bestName) best.title = bestName;   // the frame keeps Alt's default title; the matched search name is the card's name
           if (!best || !best.rows) M.fail.push({ id: c.id, why: "no sales on " + (bestUrl || cands[0][0]) });
           else if (bestName && !matches(best.title, c, wn)) M.fail.push({ id: c.id, why: "page title does not match: " + best.title });
           else if (sales(best) < 5) M.fail.push({ id: c.id, why: "thin read (" + sales(best) + " sales) on " + bestUrl + ": not saved" });
           else M.done.push({ id: c.id, url: bestUrl, title: best.title, rows: best.rows });
         } catch (e) { M.fail.push({ id: c.id, why: String(e).slice(0, 80) }); }
-        await sleep(10000); }
+        await sleep(6000); }
       M.running = false; M.now = ""; })();
     return M.status(); };
   return "machine ready: " + M.status();

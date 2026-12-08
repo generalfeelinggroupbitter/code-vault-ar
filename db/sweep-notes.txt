@@ -4,7 +4,9 @@ Tested 8 Dec: 8 Jungle cards in about 4 minutes, all saved with sales and popula
  M1. Take the lock (ONE MINER AT A TIME below), git pull --rebase.
  M2. In the shell: python3 db/tools/machine_queue.py 60   -> one line of JSON (the next 60 cards).
  M3. preview_start https://alt.xyz/browse , wait 5 s, then in javascript_tool run this ONE line:
-       (0,eval)(await (await fetch("https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/main/db/tools/alt_machine.js",{cache:"no-store"})).text())
+       first get the exact version in the shell:  git rev-parse HEAD   (GitHub serves "main" from a cache that can be minutes old;
+       the 20:46 shift ran an old machine because of that), then run, with <SHA> replaced by that value:
+       (0,eval)(await (await fetch("https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/<SHA>/db/tools/alt_machine.js")).text())
      then:  cvMachine.start(<the JSON from M2>)
  M4. Every 4 minutes: cvMachine.status(). When "done" is 8 or more: r = await cvMachine.take(8); r.text
      Write that text EXACTLY into /tmp/batch.txt (cat > /tmp/batch.txt <<'EOF' ... EOF), then:
