@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 61317 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 61321 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1537,20 +1537,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-04 at $8,500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Haunter #093
-`haunter-japanese-base-set-no-rarity-93` · checked 2026-12-03 · Alt, eBay (3-year), Fanatics
+`haunter-japanese-base-set-no-rarity-93` · checked 2026-12-08 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/abd85951-8410-4c1b-9acb-81519e9affdd/external
 
-- **PSA 10**: 1 sale, newest 2025-02-26 at $120
-- **PSA 9**: 8 sales, newest 2026-11-03 at $1,190
-- **PSA 8**: 11 sales, newest 2026-10-26 at $720
+- **PSA 10**: 2 sales, newest 2026-03-06 at $5,000
+- **PSA 9**: 9 sales, newest 2026-11-03 at $1,190
+- **PSA 8**: 14 sales, newest 2026-10-25 at $720
 - **PSA 7**: 5 sales, newest 2026-10-20 at $550
-- **PSA 6**: 1 sale, newest 2026-11-20 at $153
+- **PSA 6**: 2 sales, newest 2026-11-20 at $153
 - **PSA 5**: 1 sale, newest 2026-04-15 at $180
+- **PSA 4**: 3 sales, newest 2026-09-02 at $120
 - **CGC 8.5**: 2 sales, newest 2025-04-21 at $42
-- **CGC 8**: 1 sale, newest 2026-11-06 at $305
-- **CGC 5**: 1 sale, newest 2026-02-26 at $54
-- **CGC 6**: 1 sale, newest 2026-10-14 at $280
-- **CGC 6.5**: 1 sale, newest 2026-07-19 at $106
-- **CGC 7.5**: 1 sale, newest 2026-10-14 at $500
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Hitmonchan #107 Holo
 `hitmonchan-japanese-base-set-no-rarity-107-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/da79705e-49ae-49d6-8206-4df97987780b/external

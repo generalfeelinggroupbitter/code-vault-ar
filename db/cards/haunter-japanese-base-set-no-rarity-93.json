@@ -31,116 +31,140 @@
   {
    "d": "2026-11-20",
    "g": "PSA 6",
-   "usd": 153.0,
-   "v": "Alt (auction)"
-  },
-  {
-   "d": "2026-11-06",
-   "g": "CGC 8",
-   "usd": 305.0,
-   "v": "Alt (auction)"
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-03",
    "g": "PSA 9",
-   "usd": 1190.0,
-   "v": "Alt (auction)"
+   "usd": 1190,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-26",
+   "d": "2026-10-25",
    "g": "PSA 8",
    "usd": 720,
-   "v": "Fanatics (auction)"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-20",
    "g": "PSA 7",
-   "usd": 550.0,
-   "v": "Alt (buy now)"
-  },
-  {
-   "d": "2026-10-14",
-   "g": "CGC 6",
-   "usd": 280.0,
-   "v": "Alt (buy now)"
-  },
-  {
-   "d": "2026-10-14",
-   "g": "CGC 7.5",
-   "usd": 500.0,
-   "v": "Alt (best offer)"
+   "usd": 550,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-27",
    "g": "PSA 8",
-   "usd": 759.99,
-   "v": "eBay (fixed price)"
+   "usd": 760,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-24",
    "g": "PSA 8",
-   "usd": 750.0,
-   "v": "Alt (buy now)"
+   "usd": 750,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-15",
    "g": "PSA 9",
    "usd": 1500,
-   "v": "Fanatics (buy now)"
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "PSA 4",
+   "usd": 120,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-27",
+   "g": "PSA 8",
+   "usd": 426,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-08-16",
    "g": "PSA 8",
-   "usd": 570.0,
-   "v": "eBay (fixed price)"
+   "usd": 570,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-07-19",
-   "g": "CGC 6.5",
-   "usd": 106.39,
-   "v": "eBay (auction)"
+   "d": "2026-07-06",
+   "g": "PSA 4",
+   "usd": 85,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-06-29",
+   "d": "2026-06-28",
    "g": "PSA 9",
    "usd": 312,
-   "v": "Fanatics (auction)"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-05-30",
    "g": "PSA 8",
-   "usd": 551.0,
-   "v": "eBay (auction)"
+   "usd": 551,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 6",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-05-16",
    "g": "PSA 9",
-   "usd": 404.0,
-   "v": "eBay (auction)"
+   "usd": 404,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-09",
+   "g": "PSA 8",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-25",
+   "g": "PSA 4",
+   "usd": 79,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-15",
    "g": "PSA 5",
    "usd": 180,
-   "v": "Fanatics (buy now)"
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-04-11",
    "g": "PSA 8",
-   "usd": 118.5,
-   "v": "eBay (auction)"
+   "usd": 119,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-02-26",
-   "g": "CGC 5",
-   "usd": 54,
-   "v": "Fanatics (buy now)"
+   "d": "2026-03-06",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-02-23",
    "g": "PSA 8",
-   "usd": 144.99,
-   "v": "eBay (fixed price)"
+   "usd": 145,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-05",
+   "g": "PSA 8",
+   "usd": 143,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-19",
+   "g": "PSA 9",
+   "usd": 345,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-12-02",
@@ -237,7 +261,8 @@
  "sources": [
   "Alt",
   "eBay (3-year)",
-  "Fanatics"
+  "Fanatics",
+  "https://alt.xyz/itm/abd85951-8410-4c1b-9acb-81519e9affdd/external"
  ],
  "searched": [
   "Heritage",
@@ -246,7 +271,7 @@
   "eBay",
   "Fanatics"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-08",
  "why": "set",
  "story": [
   [
@@ -269,6 +294,46 @@
   "why": "Japanese Expansion Pack (1996): only the 16 holo rares are holo; this card is a non-holo print."
  },
  "pop": [
+  [
+   "PSA 10",
+   18
+  ],
+  [
+   "PSA 9",
+   78
+  ],
+  [
+   "PSA 8",
+   63
+  ],
+  [
+   "PSA 7",
+   37
+  ],
+  [
+   "PSA 6",
+   23
+  ],
+  [
+   "PSA 5",
+   11
+  ],
+  [
+   "PSA 4",
+   9
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   4
+  ],
   [
    "CGC 9",
    3
