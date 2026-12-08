@@ -3391,3 +3391,11 @@ brock-s-rhydon-gym-heroes-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replace
 lt-surge-gym-heroes-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 112 from Alt; pop 23 grades
 the-rocket-s-trap-gym-heroes-1st-edition-holo-19 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 110 from Alt; pop 28 grades
 rocket-s-hitmonchan-gym-heroes-unlimited-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 189 from Alt; pop 47 grades
+blaine-s-moltres-gym-heroes-unlimited-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 229 from Alt; pop 50 grades
+lt-surge-s-electabuzz-gym-heroes-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 159 from Alt; pop 42 grades
+misty-gym-heroes-unlimited-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 142 from Alt; pop 41 grades
+the-rocket-s-trap-gym-heroes-unlimited-holo-19 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 113 from Alt; pop 37 grades
+rocket-s-mewtwo-gym-challenge-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 169 from Alt; pop 41 grades
+erika-s-venusaur-gym-challenge-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 197 from Alt; pop 42 grades
+giovanni-s-gyarados-gym-challenge-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 175 from Alt; pop 42 grades
+rocket-s-zapdos-gym-challenge-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 158 from Alt; pop 43 grades
