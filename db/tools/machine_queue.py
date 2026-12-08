@@ -15,6 +15,9 @@ for cid in ids:
     txt = open(f"db/cards/{cid}.json").read()
     url = next(iter(re.findall(r'https://alt\.xyz/itm/[0-9a-f-]+/(?:sold|external)', txt)), "")
     w = [x for x in cid.split("-") if x not in ("holo", "unlimited")]
-    out.append({"id": cid, "q": "pokemon " + " ".join(w), "url": url})
+    # 8 Dec 21:50 (owner): search first by the card's official name, e.g. "2000 Pokemon Gym Challenge 1st Edition Blaine's Charizard #2 Holo"
+    nm = json.loads(txt).get("name", "")
+    nm = re.sub(r"(#\w+)/\w+", r"\1", nm.replace("Pokémon", "Pokemon").replace("é", "e")).strip()
+    out.append({"id": cid, "n": nm, "q": "pokemon " + " ".join(w), "url": url})
     if len(out) >= n: break
 print(json.dumps(out, separators=(",", ":")))
