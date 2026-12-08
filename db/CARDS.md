@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54709 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54724 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20976,9 +20976,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-12-06 at $999
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Mewtwo Reverse Holo
-`mewtwo-majestic-dawn-reverse-holo` · checked 2026-12-07 · -
+`mewtwo-majestic-dawn-reverse-holo` · checked 2026-12-08 · -
 
+- **PSA 10**: 1 sale, newest 2026-11-15 at $16,852
+- **PSA 9**: 2 sales, newest 2026-07-27 at $710
+- **PSA 8**: 5 sales, newest 2026-08-26 at $225
 - **PSA 7**: 1 sale, newest 2026-11-29 at $300
+- **CGC 9**: 6 sales, newest 2026-09-21 at $275
+- **CGC 8.5**: 1 sale, newest 2026-03-13 at $95
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Moltres #10 Holo
 `moltres-majestic-dawn-holo-10` · checked 2026-12-08 · -
