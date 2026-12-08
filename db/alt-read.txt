@@ -3032,3 +3032,4 @@ charmeleon-japanese-base-set-no-rarity-5 | ONEREAD-DONE | 2026-12-08 | replaced 
 dratini-japanese-base-set-no-rarity-147 | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 4 from Alt
 revive-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 8 sales of the last 12 months with 39 from Alt
 raichu-japanese-base-set-no-rarity-26-holo | ONEREAD-DONE | 2026-12-08 | replaced 24 sales of the last 12 months with 28 from Alt
+dugtrio-japanese-base-set-no-rarity-51 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 18 from Alt

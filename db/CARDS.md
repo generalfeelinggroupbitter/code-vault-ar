@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57497 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 57505 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1287,16 +1287,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Dugtrio #051
-`dugtrio-japanese-base-set-no-rarity-51` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`dugtrio-japanese-base-set-no-rarity-51` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/9e108d72-061c-4c9f-b56e-a3fc4cf8b2f8/external
 
 - **PSA 10**: 1 sale, newest 2024-08-12 at $6,900
-- **PSA 9**: 2 sales, newest 2026-09-08 at $3,000
-- **PSA 8**: 7 sales, newest 2026-02-28 at $600
-- **PSA 7**: 5 sales, newest 2026-11-03 at $257
-- **PSA 6**: 1 sale, newest 2026-10-03 at $125
+- **PSA 9**: 4 sales, newest 2026-09-08 at $3,000
+- **PSA 8**: 11 sales, newest 2026-10-06 at $1,029
+- **PSA 7**: 6 sales, newest 2026-11-03 at $257
+- **PSA 6**: 2 sales, newest 2026-10-09 at $200
+- **PSA 5**: 1 sale, newest 2026-07-28 at $79
 - **PSA 3**: 1 sale, newest 2026-10-02 at $73
 - **CGC 9**: 1 sale, newest 2024-02-19 at $198
-- **CGC 6**: 1 sale, newest 2026-09-19 at $263
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Electabuzz #125
 `electabuzz-japanese-base-set-no-rarity-125` · checked 2026-12-03 · Fanatics Collect
