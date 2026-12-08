@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 71214 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 71571 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6737,21 +6737,57 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-06 at $55
 
 ## 1999 Pokémon Base Set Unlimited Alakazam #1/102 Holo
-`alakazam-base-set-unlimited-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage
+`alakazam-base-set-unlimited-holo-1` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Heritage, https://alt.xyz/itm/f5c6905a-b551-4b17-aacc-52475e716089/external
 
-- **PSA 10**: 20 sales, newest 2026-11-29 at $2,220
-- **PSA 9**: 9 sales, newest 2026-11-29 at $276
-- **PSA 8**: 7 sales, newest 2026-12-01 at $173
-- **PSA 7**: 10 sales, newest 2026-11-29 at $86
-- **PSA 6**: 4 sales, newest 2026-11-29 at $52
-- **PSA 5**: 6 sales, newest 2026-11-27 at $52
-- **PSA 4**: 1 sale, newest 2026-11-22 at $31
-- **PSA 3**: 1 sale, newest 2026-11-27 at $25
-- PSA 2: *none found*
-- **PSA 1**: 1 sale, newest 2026-11-24 at $111
-- **CGC 10**: 1 sale, newest 2026-05-14 at $488
-- **CGC 9**: 2 sales, newest 2022-12-21 at $94
-- **CGC 8**: 1 sale, newest 2021-10-05 at $74
+- **PSA 10**: 18 sales, newest 2026-11-29 at $2,220
+- **PSA 9**: 17 sales, newest 2026-12-07 at $450
+- **PSA 8**: 15 sales, newest 2026-12-07 at $118
+- **PSA 7**: 16 sales, newest 2026-12-07 at $110
+- **PSA 6**: 14 sales, newest 2026-12-07 at $58
+- **PSA 5**: 15 sales, newest 2026-12-05 at $45
+- **PSA 4**: 14 sales, newest 2026-12-06 at $29
+- **PSA 3**: 16 sales, newest 2026-11-27 at $25
+- **PSA 2**: 12 sales, newest 2026-10-18 at $55
+- **PSA 1**: 9 sales, newest 2026-12-06 at $100
+- **CGC 10**: 16 sales, newest 2026-11-27 at $625
+- **CGC 9.5**: 7 sales, newest 2026-10-21 at $158
+- **CGC 9**: 17 sales, newest 2026-11-20 at $180
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $114
+- **CGC 8**: 17 sales, newest 2026-12-03 at $125
+- **CGC 7**: 13 sales, newest 2026-11-06 at $45
+- **BGS 9.5**: 7 sales, newest 2026-11-19 at $690
+- **BGS 9**: 16 sales, newest 2026-11-15 at $128
+- **BGS 8.5**: 14 sales, newest 2026-11-04 at $88
+- **BGS 8**: 14 sales, newest 2026-12-06 at $82
+- **BGS 3.5**: 1 sale, newest 2026-02-20 at $30
+- **BGS 5.5**: 4 sales, newest 2026-09-04 at $45
+- **BGS 6**: 3 sales, newest 2026-08-26 at $28
+- **BGS 6.5**: 1 sale, newest 2026-01-15 at $48
+- **BGS 7.5**: 3 sales, newest 2026-11-05 at $85
+- **BGS Authentic**: 1 sale, newest 2026-04-20 at $300
+- **CGC 1**: 1 sale, newest 2026-09-01 at $50
+- **CGC 1.5**: 1 sale, newest 2025-12-24 at $50
+- **CGC 3**: 2 sales, newest 2026-08-04 at $30
+- **CGC 3.5**: 5 sales, newest 2026-11-01 at $18
+- **CGC 4**: 6 sales, newest 2026-09-25 at $26
+- **CGC 4.5**: 12 sales, newest 2026-11-01 at $20
+- **CGC 5**: 11 sales, newest 2026-10-08 at $31
+- **CGC 5.5**: 8 sales, newest 2026-10-02 at $41
+- **CGC 6**: 15 sales, newest 2026-11-15 at $43
+- **CGC 6.5**: 16 sales, newest 2026-11-30 at $22
+- **CGC 7.5**: 16 sales, newest 2026-11-28 at $45
+- **CGC Authentic**: 9 sales, newest 2026-12-02 at $30
+- **PSA 4.5**: 1 sale, newest 2026-01-14 at $100
+- **PSA 6.5**: 1 sale, newest 2026-11-01 at $100
+- **PSA 7.5**: 2 sales, newest 2026-08-29 at $125
+- **PSA 8.5**: 3 sales, newest 2026-08-15 at $160
+- **PSA Authentic**: 1 sale, newest 2026-10-18 at $69
+- **SGC 5**: 2 sales, newest 2026-07-02 at $40
+- **SGC 6**: 5 sales, newest 2026-06-08 at $42
+- **SGC 7**: 4 sales, newest 2026-09-07 at $36
+- **SGC 8**: 2 sales, newest 2026-04-15 at $77
+- **SGC 8.5**: 1 sale, newest 2026-06-17 at $105
+- **SGC 9**: 1 sale, newest 2026-03-14 at $110
 
 ## 1999 Pokémon Base Set Unlimited Blastoise #2/102 Holo
 `blastoise-base-set-unlimited-holo-2` · checked 2026-12-08 · Alt, Fanatics Collect, https://alt.xyz/itm/7de64298-4545-452f-9745-1ebbcf5a4d8a/external
