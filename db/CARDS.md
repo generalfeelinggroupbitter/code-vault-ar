@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3026 cards, 55076 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3027 cards, 55103 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22106,6 +22106,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 8 sales, newest 2026-12-01 at $340
 - **CGC 8**: 7 sales, newest 2026-09-29 at $250
 - **PSA 8.5**: 1 sale, newest 2026-06-20 at $700
+
+## 2010 Pokémon Heartgold & Soulsilver Undaunted #10 Umbreon Nightfall Theme Deck
+`umbreon-undaunted-nightfall-theme-deck-holo-10` · checked 2026-12-08 · -
+
+- **PSA 10**: 1 sale, newest 2026-04-26 at $3,240
+- **PSA 9**: 10 sales, newest 2026-10-13 at $535
+- **PSA 8**: 8 sales, newest 2026-11-15 at $245
+- **CGC 10**: 2 sales, newest 2026-09-25 at $499
+- **CGC 9**: 2 sales, newest 2026-09-26 at $82
+- **CGC 8.5**: 2 sales, newest 2026-09-28 at $40
+- **CGC 8**: 2 sales, newest 2026-10-01 at $70
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted #85 Slowking Holo
 `slowking-undaunted-85-holo` · checked 2026-12-07 · -

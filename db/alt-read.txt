@@ -2630,3 +2630,13 @@ umbreon-undaunted-cracked-ice-holo-10 | CGC 9 | ALT-READ | 2026-12-08
 umbreon-undaunted-cracked-ice-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08
 umbreon-undaunted-cracked-ice-holo-10 | CGC 8 | ALT-READ | 2026-12-08
 umbreon-undaunted-cracked-ice-holo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read; PSA 10 sales are older than 12 months)
+umbreon-undaunted-nightfall-theme-deck-holo-10 | PSA 10 | ALT-READ | 2026-12-08 (only 1 sale in 12 months)
+umbreon-undaunted-nightfall-theme-deck-holo-10 | PSA 9 | ALT-READ | 2026-12-08
+umbreon-undaunted-nightfall-theme-deck-holo-10 | PSA 8 | ALT-READ | 2026-12-08
+umbreon-undaunted-nightfall-theme-deck-holo-10 | BGS 8 | ALT-READ | 2026-12-08 (no sales)
+umbreon-undaunted-nightfall-theme-deck-holo-10 | CGC 10 | ALT-READ | 2026-12-08
+umbreon-undaunted-nightfall-theme-deck-holo-10 | CGC 9.5 | ALT-READ | 2026-12-08 (only a 2023 sale)
+umbreon-undaunted-nightfall-theme-deck-holo-10 | CGC 9 | ALT-READ | 2026-12-08
+umbreon-undaunted-nightfall-theme-deck-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08
+umbreon-undaunted-nightfall-theme-deck-holo-10 | CGC 8 | ALT-READ | 2026-12-08
+umbreon-undaunted-nightfall-theme-deck-holo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read; Relisted rows excluded)
