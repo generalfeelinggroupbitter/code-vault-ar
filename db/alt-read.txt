@@ -3247,3 +3247,11 @@ mankey-japanese-jungle-56 | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the 
 gengar-fossil-unlimited-holo-5 | ONEREAD-DONE | 2026-12-08 | replaced 407 sales of the last 12 months with 360 from Alt; pop 53 grades
 dragonite-fossil-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-08 | replaced 16 sales of the last 12 months with 328 from Alt; pop 50 grades
 mew-japanese-fossil-151-holo | ONEREAD-DONE | 2026-12-08 | replaced 99 sales of the last 12 months with 271 from Alt; pop 55 grades
+dragonite-japanese-fossil-149-holo | ONEREAD-DONE | 2026-12-08 | replaced 96 sales of the last 12 months with 317 from Alt; pop 51 grades
+moltres-fossil-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-08 | replaced 15 sales of the last 12 months with 250 from Alt; pop 47 grades
+zapdos-fossil-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-08 | replaced 12 sales of the last 12 months with 230 from Alt; pop 44 grades
+ditto-fossil-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 11 sales of the last 12 months with 222 from Alt; pop 42 grades
+ditto-japanese-fossil-132-holo | ONEREAD-DONE | 2026-12-08 | replaced 41 sales of the last 12 months with 198 from Alt; pop 43 grades
+haunter-japanese-fossil-93-holo | ONEREAD-DONE | 2026-12-08 | replaced 25 sales of the last 12 months with 188 from Alt; pop 45 grades
+raichu-japanese-fossil-26-holo | ONEREAD-DONE | 2026-12-08 | replaced 41 sales of the last 12 months with 176 from Alt; pop 45 grades
+articuno-japanese-fossil-144-holo | ONEREAD-DONE | 2026-12-08 | replaced 33 sales of the last 12 months with 229 from Alt; pop 45 grades
