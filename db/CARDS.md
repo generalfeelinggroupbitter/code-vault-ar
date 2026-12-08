@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3020 cards, 53960 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3021 cards, 53995 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17064,6 +17064,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 6 sales, newest 2026-10-21 at $399
 - **PSA 7**: 1 sale, newest 2026-09-25 at $75
 - **PSA 1**: 2 sales, newest 2026-11-27 at $92
+
+## 2006 Pokémon Diamond & Pearl Japanese Promo Official Visual Book Lucario Lv.X #004DPP Holo
+`lucario-lv-x-japanese-diamond-pearl-promo-official-visual-book-004dpp-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 10 sales, newest 2026-11-19 at $4,440
+- **PSA 9**: 15 sales, newest 2026-11-25 at $837
+- **PSA 8**: 4 sales, newest 2026-08-18 at $370
+- **CGC 10**: 5 sales, newest 2026-03-07 at $281
+- **CGC 9**: 1 sale, newest 2026-08-20 at $175
 
 ## 2006 Pokémon EX Crystal Guardians Aggron ex #89 Holo
 `aggron-ex-ex-crystal-guardians-holo-89` · checked 2026-12-08 · eBay, Heritage, Fanatics
