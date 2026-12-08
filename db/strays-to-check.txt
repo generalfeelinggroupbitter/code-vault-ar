@@ -85,3 +85,8 @@ charizard-base-set-unlimited-holo-4 | PSA Authentic | $162 | 2026-09-27 | Alt-re
 charizard-base-set-unlimited-holo-4 | PSA 4.5 | $415 | 2026-08-13 | Alt-reported eBay (auction) | grade median $1,738 | OPEN
 charizard-base-set-unlimited-holo-4 | PSA 3.5 | $320 | 2026-01-27 | Alt-reported eBay (best offer) | grade median $1,500 | OPEN
 ninetales-base-set-1st-edition-holo-12 | PSA 10 | $2,000 | 2026-02-17 | Alt-reported eBay (auction) | grade median $26,362 | OPEN
+venusaur-base-set-shadowless-holo-15 | CGC 4 | $101 | 2026-01-18 | Alt-reported Goldin (auction) | grade median $159 | OPEN
+venusaur-base-set-shadowless-holo-15 | CGC 4.5 | $74 | 2026-01-15 | Alt-reported eBay (auction) | grade median $182 | OPEN
+nidoking-base-set-shadowless-holo-11 | PSA 2 | $46 | 2026-11-28 | Alt-reported eBay (auction) | grade median $48 | OPEN
+nidoking-base-set-shadowless-holo-11 | PSA 2 | $16 | 2026-09-08 | Alt-reported eBay (auction) | grade median $48 | OPEN
+nidoking-base-set-shadowless-holo-11 | PSA 2 | $29 | 2026-01-29 | Alt-reported eBay (auction) | grade median $48 | OPEN
