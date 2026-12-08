@@ -3406,3 +3406,14 @@ blaine-s-charizard-gym-challenge-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | 
 misty-s-golduck-gym-challenge-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 146 from Alt; pop 36 grades
 rocket-s-mewtwo-gym-challenge-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 263 from Alt; pop 50 grades
 lt-surge-s-raichu-gym-challenge-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 136 from Alt; pop 35 grades
+rocket-s-scyther-gym-heroes-unlimited-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+misty-s-seadra-gym-heroes-unlimited-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+brock-gym-heroes-unlimited-holo-15 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+erika-s-vileplume-gym-heroes-unlimited-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blaine-s-arcanine-gym-challenge-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+koga-s-beedrill-gym-challenge-unlimited-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+giovanni-s-nidoking-gym-challenge-1st-edition-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+brock-s-ninetales-gym-challenge-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+lt-surge-s-raichu-gym-challenge-unlimited-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+giovanni-s-persian-gym-challenge-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+koga-s-ditto-gym-challenge-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
