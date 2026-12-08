@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 61081 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 61317 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -847,23 +847,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-06-20 at $1,261
 
 ## 1996 Pokémon Japanese Base Set Hitmonchan #107 Holo
-`hitmonchan-japanese-base-set-107-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Heritage
+`hitmonchan-japanese-base-set-107-holo` · checked 2026-12-08 · Alt, Fanatics Collect, Heritage, https://alt.xyz/itm/ae7671cc-3d10-4ffb-9781-2441ee1f2043/external
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $1,920
-- **PSA 9**: 2 sales, newest 2026-11-29 at $91
-- PSA 8: *none found*
-- **PSA 7**: 1 sale, newest 2026-11-23 at $41
-- **PSA 6**: 1 sale, newest 2026-11-30 at $31
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 8**: 1 sale, newest 2026-11-23 at $49
+- **PSA 10**: 34 sales, newest 2026-12-02 at $1,100
+- **PSA 9**: 50 sales, newest 2026-12-02 at $100
+- **PSA 8**: 35 sales, newest 2026-12-07 at $56
+- **PSA 7**: 10 sales, newest 2026-11-22 at $41
+- **PSA 6**: 10 sales, newest 2026-11-29 at $31
+- **PSA 5**: 10 sales, newest 2026-11-12 at $45
+- **PSA 4**: 4 sales, newest 2026-07-15 at $22
+- **PSA 3**: 1 sale, newest 2026-03-08 at $30
+- **PSA 2**: 2 sales, newest 2026-08-09 at $14
+- **PSA 1**: 7 sales, newest 2026-11-06 at $165
+- **CGC 10**: 9 sales, newest 2026-11-07 at $395
+- **CGC 9**: 21 sales, newest 2026-12-03 at $80
+- **CGC 8.5**: 11 sales, newest 2026-12-04 at $63
+- **CGC 8**: 7 sales, newest 2026-11-22 at $49
+- **CGC 7**: 3 sales, newest 2026-11-01 at $23
+- **BGS 9.5**: 1 sale, newest 2026-04-24 at $250
+- **BGS 9**: 3 sales, newest 2026-10-12 at $140
+- **BGS 8.5**: 3 sales, newest 2026-11-29 at $52
+- **BGS 8**: 1 sale, newest 2026-03-08 at $53
 - Raw: *none found*
-- **CGC 5.5**: 1 sale, newest 2026-11-30 at $20
-- **CGC 6**: 1 sale, newest 2026-11-09 at $40
-- **CGC Pristine 10**: 1 sale, newest 2022-11-10 at $192
+- **BGS 6.5**: 1 sale, newest 2026-10-28 at $50
+- **BGS 7.5**: 1 sale, newest 2026-03-04 at $400
+- **CGC 4.5**: 1 sale, newest 2026-02-08 at $14
+- **CGC 5**: 1 sale, newest 2026-02-03 at $15
+- **CGC 5.5**: 2 sales, newest 2026-11-29 at $20
+- **CGC 6**: 6 sales, newest 2026-11-09 at $40
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $17
+- **CGC 7.5**: 9 sales, newest 2026-11-26 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-08-03 at $1,300
 
 ## 1996 Pokémon Japanese Base Set Machamp #068 Holo
 `machamp-japanese-base-set-68-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year), Heritage
