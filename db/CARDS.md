@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54928 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54942 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20645,9 +20645,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 5 sales, newest 2026-09-21 at $321
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Arbok #33 Reverse Holo
-`arbok-great-encounters-reverse-holo-33` · checked 2026-12-07 · -
+`arbok-great-encounters-reverse-holo-33` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $2,500
+- **PSA 10**: 6 sales, newest 2026-11-04 at $2,500
+- **PSA 9**: 3 sales, newest 2026-08-26 at $65
+- **CGC 10**: 2 sales, newest 2026-04-12 at $57
+- **CGC 9**: 1 sale, newest 2026-10-30 at $60
+- **CGC 8.5**: 2 sales, newest 2026-09-06 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-06-29 at $300
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Blaziken #1 Holo
 `blaziken-great-encounters-holo-1` · checked 2026-12-07 · -
