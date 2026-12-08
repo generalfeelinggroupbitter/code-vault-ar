@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3022 cards, 54012 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3023 cards, 54025 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18736,6 +18736,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 14 sales, newest 2026-11-29 at $1,126
 - **PSA 9**: 12 sales, newest 2026-10-17 at $295
+- **PSA 8**: 1 sale, newest 2026-11-21 at $101
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Luxray Holo
 `luxray-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
@@ -21133,6 +21134,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 `yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -
 
 - **PSA 10**: 2 sales, newest 2026-11-23 at $235
+
+## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck 1st Edition Lucario Holo
+`lucario-japanese-diamond-pearl-heatran-half-deck-1st-edition-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 9 sales, newest 2026-12-06 at $128
+- **PSA 9**: 2 sales, newest 2026-11-14 at $16
+- **PSA 8**: 1 sale, newest 2026-09-22 at $31
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck Gliscor Lv.X Holo
 `gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-08 · -
