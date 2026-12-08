@@ -3399,3 +3399,10 @@ rocket-s-mewtwo-gym-challenge-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | 
 erika-s-venusaur-gym-challenge-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 197 from Alt; pop 42 grades
 giovanni-s-gyarados-gym-challenge-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 175 from Alt; pop 42 grades
 rocket-s-zapdos-gym-challenge-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 158 from Alt; pop 43 grades
+misty-s-gyarados-gym-challenge-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 145 from Alt; pop 41 grades
+blaine-s-charizard-gym-challenge-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 219 from Alt; pop 52 grades
+sabrina-s-alakazam-gym-challenge-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 154 from Alt; pop 38 grades
+blaine-s-charizard-gym-challenge-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 311 from Alt; pop 54 grades
+misty-s-golduck-gym-challenge-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 146 from Alt; pop 36 grades
+rocket-s-mewtwo-gym-challenge-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 263 from Alt; pop 50 grades
+lt-surge-s-raichu-gym-challenge-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 136 from Alt; pop 35 grades
