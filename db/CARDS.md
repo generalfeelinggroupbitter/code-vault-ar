@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57393 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 57429 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2178,25 +2178,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 1 sale, newest 2026-11-28 at $60
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Venusaur #003 Holo
-`venusaur-japanese-base-set-no-rarity-3-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Goldin
+`venusaur-japanese-base-set-no-rarity-3-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Goldin, https://alt.xyz/itm/51b628a3-5184-4c5d-8cff-e6744e47dba0/external
 
 - PSA 10: *none found*
 - **PSA 9**: 9 sales, newest 2026-11-08 at $11,199
-- **PSA 8**: 8 sales, newest 2026-11-08 at $10,200
-- **PSA 7**: 1 sale, newest 2026-07-05 at $1,617
-- PSA 6: *none found*
-- **PSA 5**: 1 sale, newest 2025-02-09 at $200
-- **PSA 4**: 1 sale, newest 2026-11-02 at $1,140
-- **PSA 3**: 6 sales, newest 2026-10-29 at $1,500
-- **PSA 2**: 1 sale, newest 2025-12-20 at $242
-- **PSA 1**: 1 sale, newest 2025-12-20 at $220
+- **PSA 8**: 10 sales, newest 2026-12-06 at $7,278
+- **PSA 7**: 4 sales, newest 2026-07-05 at $2,500
+- **PSA 6**: 6 sales, newest 2026-06-24 at $1,656
+- **PSA 5**: 11 sales, newest 2026-10-22 at $1,170
+- **PSA 4**: 11 sales, newest 2026-12-07 at $1,013
+- **PSA 3**: 8 sales, newest 2026-10-29 at $1,425
+- **PSA 2**: 7 sales, newest 2026-12-07 at $494
+- **PSA 1**: 8 sales, newest 2026-11-27 at $524
 - **CGC 10**: 2 sales, newest 2026-03-04 at $14,000
 - **CGC 9**: 1 sale, newest 2026-01-09 at $3,000
 - **BGS 9.5**: 1 sale, newest 2022-02-24 at $21,000
 - **BGS 9**: 1 sale, newest 2021-09-19 at $3,300
 - **BGS 8.5**: 1 sale, newest 2026-08-16 at $3,660
-- **BGS 8**: 1 sale, newest 2026-11-16 at $5,760
+- **BGS 8**: 1 sale, newest 2026-11-15 at $5,760
 - Raw: *none found*
+- **BGS 6**: 1 sale, newest 2026-11-08 at $1,280
+- **CGC 4**: 1 sale, newest 2026-10-09 at $1,170
+- **CGC 6**: 2 sales, newest 2026-11-16 at $1,480
+- **CGC 6.5**: 1 sale, newest 2026-07-10 at $1,400
+- **PSA 0**: 2 sales, newest 2026-09-19 at $4,000
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Voltorb #100
 `voltorb-japanese-base-set-no-rarity-100` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
@@ -2231,21 +2236,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-05 at $46
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Wartortle #008
-`wartortle-japanese-base-set-no-rarity-8` · checked 2026-12-07 · Fanatics Collect, Alt, Goldin
+`wartortle-japanese-base-set-no-rarity-8` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/99bcf46d-fef8-4108-ac55-28c8a97ce110/external
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $18,600
-- **PSA 9**: 9 sales, newest 2026-11-02 at $900
-- **PSA 8**: 9 sales, newest 2026-11-09 at $461
-- **PSA 7**: 2 sales, newest 2026-11-26 at $265
+- PSA 8: *none found*
+- PSA 7: *none found*
 - PSA 6: *none found*
-- **PSA 5**: 1 sale, newest 2026-11-20 at $132
+- PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
-- **CGC 9.5**: 2 sales, newest 2026-11-08 at $799
+- **CGC 9.5**: 3 sales, newest 2026-11-08 at $799
+- **CGC 8.5**: 1 sale, newest 2026-01-18 at $84
+- **CGC 8**: 1 sale, newest 2026-07-19 at $143
 - Raw: *none found*
-- **CGC 6.5**: 2 sales, newest 2026-11-09 at $108
+- **CGC 4**: 1 sale, newest 2026-01-17 at $55
+- **CGC 5.5**: 2 sales, newest 2026-07-24 at $60
+- **CGC 6**: 1 sale, newest 2026-07-28 at $73
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $108
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Weedle #013
 `weedle-japanese-base-set-no-rarity-13` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
