@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54654 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54685 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19253,12 +19253,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $4,020
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Ho-Oh #10 Reverse Holo
-`ho-oh-secret-wonders-reverse-holo-10` · checked 2026-12-07 · -
+`ho-oh-secret-wonders-reverse-holo-10` · checked 2026-12-08 · -
 
-- **PSA 9**: 2 sales, newest 2026-11-12 at $970
-- **PSA 8**: 2 sales, newest 2026-10-28 at $316
+- **PSA 10**: 1 sale, newest 2026-04-09 at $7,500
+- **PSA 9**: 11 sales, newest 2026-11-22 at $660
+- **PSA 8**: 13 sales, newest 2026-11-08 at $309
 - **PSA 7**: 1 sale, newest 2026-11-19 at $90
 - **PSA 1**: 1 sale, newest 2026-10-09 at $175
+- **CGC 10**: 1 sale, newest 2026-07-05 at $566
+- **CGC 9.5**: 1 sale, newest 2026-03-02 at $62
+- **CGC 9**: 4 sales, newest 2026-10-04 at $130
+- **CGC 8.5**: 2 sales, newest 2026-11-09 at $198
+- **CGC 8**: 2 sales, newest 2026-10-18 at $91
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Jumpluff #11 Holo
 `jumpluff-secret-wonders-holo-11` · checked 2026-12-07 · -
