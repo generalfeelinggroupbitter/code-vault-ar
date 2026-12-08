@@ -3114,3 +3114,5 @@ tangela-japanese-base-set-no-rarity-114 | ONEREAD-DONE | 2026-12-08 | replaced 1
 seel-japanese-base-set-no-rarity-86 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 66 from Alt; pop 31 grades
 magnemite-japanese-base-set-no-rarity-81 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 129 from Alt; pop 32 grades
 electrode-japanese-base-set-no-rarity-101 | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 28 from Alt; pop 15 grades
+pokemoncenter-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 57 from Alt; pop 24 grades
+chansey-japanese-base-set-113-holo | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 299 from Alt; pop 45 grades
