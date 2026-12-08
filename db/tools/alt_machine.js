@@ -1,0 +1,75 @@
+// THE MACHINE (owner, 8 Dec 2026 19:50): reads many cards from Alt on its own, inside ONE Alt tab, without the Miner copying every sale.
+// Load it on any alt.xyz page:
+//   (0,eval)(await (await fetch("https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/main/db/tools/alt_machine.js",{cache:"no-store"})).text())
+// Start:   cvMachine.start([{id:"machamp-base-set-1st-edition-holo-8", q:"1999 pokemon base set machamp 1st edition holo 8", url:""}, ...])
+// Watch:   cvMachine.status()      -> short line: done / failed / now working on
+// Collect: await cvMachine.take(n) -> one packed text for the next n finished cards (gzip + base64), already removed from the machine
+// For each card it searches Alt (unless the card's Alt url is given), picks the result whose name matches the card exactly
+// (number, Pokemon, 1st Edition / Shadowless / Unlimited, No Rarity, Japanese, holo), opens that card's /external page in a hidden
+// frame, and reads every sale of the last 12 months (16 newest per grade) and the PSA / BGS / CGC population. Read only, polite pace.
+(() => {
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const M = window.cvMachine = window.cvMachine || {};
+  M.done = M.done || []; M.fail = M.fail || []; M.queue = M.queue || []; M.now = M.now || "";
+  const fiberRoot = (doc) => { const root = doc.getElementById("root"), rk = root && Object.keys(root).find((k) => k.startsWith("__reactContainer")); let st = rk && root[rk]; return st && st.stateNode && st.stateNode.current || st; };
+  const walk = (doc, visit) => { const seen = new WeakSet();
+    const scan = (o, d) => { if (!o || typeof o !== "object" || d > 6 || seen.has(o)) return; seen.add(o); if (visit(o)) return;
+      if (Array.isArray(o)) { for (const x of o.slice(0, 800)) scan(x, d + 1); return; }
+      for (const k of Object.keys(o)) { if (k === "_owner" || k === "return" || k === "child" || k === "sibling" || k === "stateNode" || k.startsWith("__react")) continue; try { scan(o[k], d + 1); } catch (e) {} } };
+    const stack = [fiberRoot(doc)]; while (stack.length) { const f = stack.pop(); if (!f) continue; scan(f.memoizedProps, 0); let s = f.memoizedState, i = 0; while (s && i < 30) { scan(s.memoizedState, 0); s = s.next; i++; } if (f.child) stack.push(f.child); if (f.sibling) stack.push(f.sibling); } };
+  // what the card id says about the card
+  const want = (id) => { const w = id.toLowerCase(); const num = (w.match(/-(\d+)(?:-holo)?$/) || w.match(/-(\d+)-/) || [])[1];
+    return { num, poke: w.split("-")[0], first: /1st-edition/.test(w), shadowless: /shadowless/.test(w), unlimited: /unlimited/.test(w), norarity: /no-rarity/.test(w), japanese: /japanese/.test(w), holo: /holo/.test(w), reverse: /reverse/.test(w) }; };
+  const matches = (name, card, wn) => { const n = name.toLowerCase().replace(/[^a-z0-9#. ]/g, " ");
+    if (wn.num && !new RegExp("#0*" + wn.num + "\\b").test(n)) return false;
+    if (!n.replace(/\s/g, "").includes(wn.poke.replace(/[^a-z]/g, ""))) return false;
+    if (wn.first !== /1st edition/.test(n)) return false;
+    if (wn.shadowless !== /shadowless/.test(n)) return false;
+    if (wn.japanese !== /japanese/.test(n)) return false;
+    if (wn.norarity !== /no rarity/.test(n)) return false;
+    if (wn.reverse !== /reverse/.test(n)) return false;
+    if (wn.holo && !/holo/.test(n)) return false;
+    return true; };
+  let frame = document.getElementById("cvMachineFrame");
+  if (!frame) { frame = document.createElement("iframe"); frame.id = "cvMachineFrame"; frame.style.cssText = "position:fixed;left:-4000px;top:0;width:1280px;height:900px;"; document.body.append(frame); }
+  const load = async (url, test, max = 20000) => { frame.src = url; const t0 = Date.now(); await sleep(2500);
+    while (Date.now() - t0 < max) { try { if (test(frame.contentDocument)) return true; } catch (e) {} await sleep(800); } return false; };
+  const hitsOf = (doc) => { const hits = new Map(); for (const img of doc.querySelectorAll("img")) { const fk = Object.keys(img).find((k) => k.startsWith("__reactFiber")); let f = fk && img[fk];
+      for (let i = 0; f && i < 25; i++, f = f.return) { const h = f.memoizedProps && f.memoizedProps.listingHit; if (h) { hits.set(h.assetId, h.name); break; } } } return [...hits]; };
+  const read = (doc) => { const out = new Map(), pop = new Map();
+    walk(doc, (o) => { if (o.__typename === "MarketTransaction" && o.id) { out.set(o.id, o); return true; } if (o.__typename === "CardPop") { pop.set(o.gradingCompany + "|" + o.gradeNumber, o.count); return true; } return false; });
+    const cut = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+    const top = (co) => co === "CGC" ? "CGC Pristine 10" : co === "BGS" ? "BGS Black Label 10" : co + " 10.5";
+    const name = (co, n) => isNaN(n) ? co : n === 10.5 ? top(co) : n === 0 ? co + " Authentic" : co + " " + n;
+    const g = (t) => { const a = t.attributes || {}; return name(a.gradingCompany || "Raw", parseFloat(a.gradeNumber)); };
+    const H = { "eBay": "E", "Goldin Auctions": "G", "Heritage Auctions": "H", "Alt": "A", "CardHobby": "C" }, T = { AUCTION: "a", BEST_OFFER: "b", BUY_NOW: "n", FIXED_PRICE: "f" };
+    const per = {}, grp = {};
+    [...out.values()].filter((t) => t.date >= cut && !t.consolidatedSkippedReason && !t.subjectToChange && !/^Raw/.test(g(t)) && +t.price > 0)
+      .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).filter((t) => (per[g(t)] = (per[g(t)] || 0) + 1) <= 16)
+      .forEach((t) => (grp[g(t)] = grp[g(t)] || []).push(t.date.slice(2).replace(/-/g, "") + ":" + Math.round(+t.price) + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a")));
+    const pp = [...pop].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return name(co, parseFloat(gn)) + ":" + n; });
+    return { title: doc.title.replace(/ \| Alt$/, ""), sales: out.size, rows: Object.entries(grp).map(([k, v]) => k + "=" + v.join(",")).concat(pp.length ? ["POP=" + pp.join(",")] : []).join(";") }; };
+  M.status = () => (M.running ? "RUNNING" : "STOPPED") + " | done " + M.done.length + " | failed " + M.fail.length + " | left " + M.queue.length + (M.now ? " | now " + M.now : "") + (M.fail.length ? " | last fail: " + M.fail[M.fail.length - 1].id + " (" + M.fail[M.fail.length - 1].why + ")" : "");
+  M.stop = () => { M.queue = []; return M.status(); };
+  M.take = async (n = 10) => { const part = M.done.splice(0, n), json = JSON.stringify(part);
+    const gz = await new Response(new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();
+    let b = ""; const u = new Uint8Array(gz); for (let i = 0; i < u.length; i += 0x8000) b += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
+    return { cards: part.length, text: btoa(b) }; };
+  M.start = (cards) => { M.queue.push(...cards); if (M.running) return M.status(); M.running = true;
+    (async () => { while (M.queue.length) { const c = M.queue.shift(), wn = want(c.id); M.now = c.id;
+        try { let url = c.url && /alt\.xyz\/itm\//.test(c.url) ? c.url.replace(/\/?$/, "").replace(/(\/external)?$/, "/external") : "";
+          if (!url) { await load("/browse?query=" + encodeURIComponent(c.q), (d) => hitsOf(d).length > 0);
+            const hit = hitsOf(frame.contentDocument).find(([, nm]) => matches(nm || "", c, wn));
+            if (!hit) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(9000); continue; }
+            url = "https://alt.xyz/itm/" + hit[0] + "/external"; await sleep(9000); }
+          const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
+          await sleep(1500); const r = read(frame.contentDocument);
+          if (!matches(r.title, c, wn)) { M.fail.push({ id: c.id, why: "page title does not match: " + r.title }); }
+          else if (!ok || !r.rows) { M.fail.push({ id: c.id, why: "no sales on " + url }); }
+          else M.done.push({ id: c.id, url, title: r.title, rows: r.rows });
+        } catch (e) { M.fail.push({ id: c.id, why: String(e).slice(0, 80) }); }
+        await sleep(9000); }
+      M.running = false; M.now = ""; })();
+    return M.status(); };
+  return "machine ready: " + M.status();
+})();
