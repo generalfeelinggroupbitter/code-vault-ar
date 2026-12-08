@@ -3063,3 +3063,5 @@ dewgong-japanese-base-set-no-rarity-87 | ONEREAD-DONE | 2026-12-08 | replaced 56
 rattata-japanese-base-set-no-rarity-19 | ONEREAD-DONE | 2026-12-08 | replaced 94 sales of the last 12 months with 120 from Alt; pop 31 grades
 koffing-japanese-base-set-no-rarity-109 | ONEREAD-DONE | 2026-12-08 | replaced 107 sales of the last 12 months with 129 from Alt; pop 32 grades
 weedle-japanese-base-set-no-rarity-13 | ONEREAD-DONE | 2026-12-08 | replaced 80 sales of the last 12 months with 110 from Alt; pop 29 grades
+ponyta-japanese-base-set-no-rarity-77 | ONEREAD-DONE | 2026-12-08 | replaced 102 sales of the last 12 months with 123 from Alt; pop 32 grades
+machop-japanese-base-set-no-rarity-66 | ONEREAD-DONE | 2026-12-08 | replaced 16 sales of the last 12 months with 134 from Alt; pop 32 grades

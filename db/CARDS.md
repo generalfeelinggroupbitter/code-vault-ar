@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 60054 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 60193 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1706,15 +1706,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-03-10 at $35
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Machop #066
-`machop-japanese-base-set-no-rarity-66` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`machop-japanese-base-set-no-rarity-66` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/0c2c9bb7-bb73-414a-840e-1219cd91f9fe/external
 
-- **PSA 10**: 5 sales, newest 2026-09-12 at $2,600
-- **PSA 9**: 14 sales, newest 2026-10-20 at $300
-- **PSA 8**: 5 sales, newest 2026-11-27 at $300
-- **PSA 7**: 1 sale, newest 2026-10-03 at $175
-- **PSA 6**: 1 sale, newest 2026-09-28 at $83
+- **PSA 10**: 42 sales, newest 2026-12-02 at $174
+- **PSA 9**: 29 sales, newest 2026-12-06 at $33
+- **PSA 8**: 13 sales, newest 2026-11-15 at $23
+- **PSA 7**: 2 sales, newest 2026-10-18 at $11
+- **PSA 6**: 2 sales, newest 2026-09-05 at $15
 - **PSA 5**: 2 sales, newest 2024-09-26 at $18
-- **CGC 9**: 1 sale, newest 2026-01-30 at $50
+- **PSA 4**: 1 sale, newest 2026-10-17 at $24
+- **CGC 10**: 13 sales, newest 2026-09-25 at $46
+- **CGC 9.5**: 5 sales, newest 2026-11-01 at $16
+- **CGC 9**: 9 sales, newest 2026-11-10 at $19
+- **CGC 8.5**: 10 sales, newest 2026-11-10 at $7
+- **CGC 8**: 7 sales, newest 2026-11-10 at $6
+- **CGC 6**: 3 sales, newest 2026-11-10 at $6
+- **CGC 7.5**: 2 sales, newest 2026-11-11 at $3
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-11-16 at $114
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magikarp #129
 `magikarp-japanese-base-set-no-rarity-129` · checked 2026-12-03 · Fanatics Collect, Alt
@@ -2090,8 +2099,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Ponyta #077
 `ponyta-japanese-base-set-no-rarity-77` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/21f0be28-109c-4abb-98f6-e83afbed9fc9/external
 
-- **PSA 10**: 15 sales, newest 2026-10-30 at $235
-- **PSA 9**: 16 sales, newest 2026-11-17 at $20
+- **PSA 10**: 31 sales, newest 2026-10-30 at $235
+- **PSA 9**: 21 sales, newest 2026-11-17 at $20
 - **PSA 8**: 8 sales, newest 2026-09-29 at $21
 - **PSA 7**: 1 sale, newest 2026-10-30 at $12
 - **PSA 6**: 1 sale, newest 2026-05-13 at $16
