@@ -13,8 +13,10 @@ f = f"db/cards/{cid}.json"; c = json.load(open(f))
 today = dt.date.today(); cut = (today - dt.timedelta(days=365)).isoformat()
 V = {"A": "Alt", "E": "eBay", "P": "PWCC/Fanatics Collect", "G": "Goldin", "H": "Heritage", "C": "CardHobby"}
 T = {"a": "auction", "b": "best offer", "n": "buy now", "f": "fixed price"}
-new = []
+new = []; pop = []
 for r in filter(None, data.split(",")):
+    if r.startswith("POP|"):   # population from the same Alt page (owner, 8 Dec 2026 14:12)
+        _, g, n = r.split("|"); pop.append([g, int(n)]); continue
     g, d, u, vt = r.split("|")
     day = dt.datetime.strptime(d, "%y%m%d").date()
     if day.isoformat() < cut: continue
@@ -31,7 +33,17 @@ removed = len(old) - len(keep)
 c["sales"] = sorted(keep + new, key=lambda s: s["d"], reverse=True)
 src = c.get("sources") or []
 if url and url not in src: c["sources"] = src + [url]
+if pop:   # Alt's counts replace the same grades; grades Alt does not list (e.g. CGC Pristine 10, Black Label) stay
+    order = {"PSA": 0, "BGS": 1, "CGC": 2}
+    have = {g for g, _ in pop}
+    keep_pop = [p for p in (c.get("pop") or []) if p[0] not in have]
+    def key(p):
+        co, _, gr = p[0].partition(" "); 
+        try: v = float(gr)
+        except ValueError: v = -1
+        return (order.get(co, 9), -v)
+    c["pop"] = sorted(pop, key=key) + keep_pop
 c["asOf"] = today.isoformat()
 open(f, "w").write(json.dumps(c, indent=1, ensure_ascii=False) + "\n")
-with open("db/alt-read.txt", "a") as log: log.write(f"{cid} | ONEREAD-DONE | {today.isoformat()} | replaced {removed} sales of the last 12 months with {len(new)} from Alt\n")
-print(cid, f"replaced {removed} sales of the last 12 months with {len(new)} from Alt")
+with open("db/alt-read.txt", "a") as log: log.write(f"{cid} | ONEREAD-DONE | {today.isoformat()} | replaced {removed} sales of the last 12 months with {len(new)} from Alt" + (f"; pop {len(pop)} grades" if pop else "") + "\n")
+print(cid, f"replaced {removed} sales of the last 12 months with {len(new)} from Alt" + (f"; pop {len(pop)} grades" if pop else ""))

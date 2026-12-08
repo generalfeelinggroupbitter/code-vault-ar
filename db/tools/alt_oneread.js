@@ -9,6 +9,7 @@
   const out = window.__cvSales || (window.__cvSales = new Map()), seen = new WeakSet();
   const scan = (o, d) => { if (!o || typeof o !== "object" || d > 6 || seen.has(o)) return; seen.add(o);
     if (o.__typename === "MarketTransaction" && o.id) { out.set(o.id, o); return; }
+    if (o.__typename === "CardPop") { (window.__cvPop = window.__cvPop || new Map()).set(o.gradingCompany + "|" + o.gradeNumber, o.count); return; }
     if (Array.isArray(o)) { for (const x of o.slice(0, 800)) scan(x, d + 1); return; }
     for (const k of Object.keys(o)) { if (k === "_owner" || k === "return" || k === "child" || k === "sibling" || k === "stateNode" || k.startsWith("__react")) continue; try { scan(o[k], d + 1); } catch (e) {} } };
   const root = document.getElementById("root"), rk = root && Object.keys(root).find((k) => k.startsWith("__reactContainer"));
@@ -24,5 +25,7 @@
   const rows = all.filter((t) => t.date >= cut && !t.consolidatedSkippedReason && !t.subjectToChange && !/^Raw/.test(g(t)) && +t.price > 0)
     .sort((a, b) => (g(a) < g(b) ? -1 : g(a) > g(b) ? 1 : a.date < b.date ? 1 : -1))
     .map((t) => g(t) + "|" + t.date.slice(2).replace(/-/g, "") + "|" + Math.round(+t.price) + "|" + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a"));
-  return { title: document.title.replace(/ \| Alt$/, ""), sales_read: all.length, in_12_months: rows.length, busy, rows: rows.join(",") };
+  // population (owner, 8 Dec 2026 14:12): Alt's pop report is on the same page; it rides along in "rows" as POP entries, so the save step stores it too
+  const pop = [...(window.__cvPop || new Map())].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"), x = parseFloat(gn); return "POP|" + co + " " + (x === 0 ? "Authentic" : x) + "|" + n; });
+  return { title: document.title.replace(/ \| Alt$/, ""), sales_read: all.length, in_12_months: rows.length, pop_grades: pop.length, busy, rows: rows.concat(pop).join(",") };
 })();
