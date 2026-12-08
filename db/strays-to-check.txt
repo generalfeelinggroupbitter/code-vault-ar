@@ -1,105 +1,32 @@
 # Sales that look like a different item (fake slab, keychain, another card). Saved, waiting for the owner's decision (owner, 8 Dec 2026 18:39).
 # card | grade | price | date | source | grade median | OPEN / REMOVED (owner OK) / KEPT (owner OK)
 charizard-base-set-shadowless-holo-4 | PSA 10 | $5,000 | 2026-04-11 | Alt-reported eBay (best offer) | grade median $175,000 | REMOVED (owner OK 8 Dec 18:38)
-raichu-base-set-1st-edition-holo-14 | PSA 9 | $1,226 | 2026-08-19 | Alt-reported eBay (auction) | grade median $4,125 | OPEN
-blastoise-base-set-shadowless-holo-2 | BGS 8.5 | $330 | 2026-01-06 | Alt-reported eBay (auction) | grade median $865 | OPEN
-blastoise-base-set-shadowless-holo-2 | CGC 5.5 | $132 | 2026-01-01 | Alt-reported Alt (auction) | grade median $242 | OPEN
-blastoise-base-set-shadowless-holo-2 | PSA 8.5 | $712 | 2025-12-09 | Alt-reported eBay (auction) | grade median $1,799 | OPEN
-ninetales-base-set-shadowless-holo-12 | PSA 3 | $26 | 2026-09-23 | Alt-reported eBay (auction) | grade median $39 | OPEN
-ninetales-base-set-shadowless-holo-12 | PSA 2 | $50 | 2026-08-19 | Alt-reported eBay (best offer) | grade median $69 | OPEN
-ninetales-base-set-shadowless-holo-12 | PSA 2 | $40 | 2026-03-04 | Alt-reported eBay (auction) | grade median $69 | OPEN
-blastoise-base-set-1st-edition-holo-2 | PSA 10 | $16,800 | 2026-01-08 | Alt-reported eBay (best offer) | grade median $83,591 | OPEN
-blastoise-base-set-1st-edition-holo-2 | PSA 8.5 | $2,125 | 2025-12-17 | Alt-reported Heritage (auction) | grade median $5,450 | OPEN
-alakazam-base-set-1st-edition-holo-1 | CGC Authentic | $190 | 2026-01-17 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $777 | OPEN
-chansey-base-set-1st-edition-holo-3 | PSA 10 | $28,060 | 2026-08-23 | Alt-reported Goldin (auction) | grade median $201,798 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $300 | 2026-12-07 | Alt-reported eBay (best offer) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $355 | 2026-12-07 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $305 | 2026-12-07 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $340 | 2026-12-07 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $340 | 2026-12-07 | Alt-reported eBay (best offer) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $349 | 2026-12-07 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $350 | 2026-12-07 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $350 | 2026-12-07 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $350 | 2026-12-07 | Alt-reported eBay (best offer) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $311 | 2026-12-07 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $400 | 2026-12-07 | Alt-reported eBay (best offer) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $420 | 2026-12-07 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 6 | $417 | 2026-12-07 | Alt-reported eBay (auction) | grade median $475 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 6 | $425 | 2026-12-07 | Alt-reported eBay (auction) | grade median $475 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $310 | 2026-12-06 | Alt-reported eBay (best offer) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $318 | 2026-12-06 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $360 | 2026-12-06 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $380 | 2026-12-06 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $395 | 2026-12-06 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $415 | 2026-12-06 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $475 | 2026-12-06 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 6 | $420 | 2026-12-06 | Alt-reported eBay (best offer) | grade median $475 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 6 | $436 | 2026-12-06 | Alt-reported eBay (auction) | grade median $475 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $297 | 2026-12-05 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $356 | 2026-12-05 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 6 | $440 | 2026-12-05 | Alt-reported eBay (auction) | grade median $475 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $290 | 2026-12-04 | Alt-reported eBay (best offer) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $300 | 2026-12-04 | Alt-reported eBay (best offer) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $340 | 2026-12-04 | Alt-reported eBay (best offer) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $350 | 2026-12-04 | Alt-reported eBay (best offer) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $375 | 2026-12-04 | Alt-reported eBay (best offer) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $385 | 2026-12-04 | Alt-reported eBay (best offer) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $392 | 2026-12-04 | Alt-reported eBay (best offer) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $450 | 2026-12-04 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 6 | $420 | 2026-12-04 | Alt-reported eBay (best offer) | grade median $475 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $310 | 2026-12-03 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $325 | 2026-12-03 | Alt-reported eBay (best offer) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $330 | 2026-12-03 | Alt-reported eBay (best offer) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $375 | 2026-12-03 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $445 | 2026-12-03 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $400 | 2026-12-03 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $425 | 2026-12-03 | Alt-reported eBay (best offer) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 5 | $430 | 2026-12-03 | Alt-reported eBay (auction) | grade median $400 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 6 | $409 | 2026-12-03 | Alt-reported Alt (auction) | grade median $475 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $330 | 2026-12-02 | Alt-reported eBay (best offer) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $251 | 2026-12-02 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $295 | 2026-12-02 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $325 | 2026-12-02 | Alt-reported eBay (best offer) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $521 | 2026-12-02 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4 | $340 | 2026-12-01 | Alt-reported eBay (auction) | grade median $350 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $289 | 2026-11-30 | Alt-reported eBay (best offer) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $280 | 2026-11-30 | Alt-reported eBay (best offer) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $340 | 2026-11-30 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $279 | 2026-11-29 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $300 | 2026-11-29 | Alt-reported eBay (best offer) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3 | $399 | 2026-11-29 | Alt-reported eBay (auction) | grade median $314 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $320 | 2026-11-28 | Alt-reported eBay (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $191 | 2026-11-26 | Alt-reported Alt (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $222 | 2026-11-22 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $265 | 2026-11-22 | Alt-reported eBay (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $244 | 2026-11-21 | Alt-reported eBay (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $263 | 2026-11-21 | Alt-reported eBay (best offer) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $343 | 2026-11-17 | Alt-reported eBay (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $280 | 2026-11-12 | Alt-reported eBay (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $295 | 2026-11-12 | Alt-reported eBay (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $330 | 2026-11-12 | Alt-reported eBay (auction) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 2 | $285 | 2026-11-11 | Alt-reported eBay (best offer) | grade median $290 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA Authentic | $187 | 2026-11-07 | Alt-reported eBay (auction) | grade median $2,500 | OPEN
-charizard-base-set-unlimited-holo-4 | BGS Authentic | $67 | 2026-10-11 | Alt-reported eBay (auction) | grade median $305 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA Authentic | $162 | 2026-09-27 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $2,500 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 4.5 | $415 | 2026-08-13 | Alt-reported eBay (auction) | grade median $1,738 | OPEN
-charizard-base-set-unlimited-holo-4 | PSA 3.5 | $320 | 2026-01-27 | Alt-reported eBay (best offer) | grade median $1,500 | OPEN
-ninetales-base-set-1st-edition-holo-12 | PSA 10 | $2,000 | 2026-02-17 | Alt-reported eBay (auction) | grade median $26,362 | OPEN
-venusaur-base-set-shadowless-holo-15 | CGC 4 | $101 | 2026-01-18 | Alt-reported Goldin (auction) | grade median $159 | OPEN
-venusaur-base-set-shadowless-holo-15 | CGC 4.5 | $74 | 2026-01-15 | Alt-reported eBay (auction) | grade median $182 | OPEN
-nidoking-base-set-shadowless-holo-11 | PSA 2 | $46 | 2026-11-28 | Alt-reported eBay (auction) | grade median $48 | OPEN
-nidoking-base-set-shadowless-holo-11 | PSA 2 | $16 | 2026-09-08 | Alt-reported eBay (auction) | grade median $48 | OPEN
-nidoking-base-set-shadowless-holo-11 | PSA 2 | $29 | 2026-01-29 | Alt-reported eBay (auction) | grade median $48 | OPEN
-mewtwo-base-set-shadowless-holo-10 | PSA 2 | $55 | 2026-08-24 | Alt-reported eBay (auction) | grade median $64 | OPEN
-mewtwo-base-set-shadowless-holo-10 | PSA 2 | $55 | 2026-08-08 | Alt-reported eBay (auction) | grade median $64 | OPEN
-mewtwo-base-set-shadowless-holo-10 | PSA 2 | $49 | 2026-06-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $64 | OPEN
-mewtwo-base-set-shadowless-holo-10 | PSA 2 | $52 | 2026-06-21 | Alt-reported eBay (auction) | grade median $64 | OPEN
-mewtwo-base-set-shadowless-holo-10 | PSA 2 | $69 | 2026-03-28 | Alt-reported eBay (auction) | grade median $64 | OPEN
-mewtwo-base-set-shadowless-holo-10 | PSA 2 | $53 | 2026-03-15 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $64 | OPEN
-mewtwo-base-set-shadowless-holo-10 | PSA 2 | $58 | 2026-02-25 | Alt-reported eBay (auction) | grade median $64 | OPEN
-mewtwo-base-set-shadowless-holo-10 | CGC 5.5 | $35 | 2025-12-21 | Alt-reported eBay (auction) | grade median $70 | OPEN
-blastoise-base-set-unlimited-holo-2 | CGC 2 | $36 | 2026-11-22 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $36 | OPEN
-blastoise-base-set-unlimited-holo-2 | PSA 2 | $52 | 2026-11-05 | Alt-reported Alt (auction) | grade median $83 | OPEN
-blastoise-base-set-unlimited-holo-2 | PSA 2 | $60 | 2026-10-22 | Alt-reported eBay (auction) | grade median $83 | OPEN
-blastoise-base-set-unlimited-holo-2 | PSA 2 | $40 | 2026-10-15 | Alt-reported Alt (auction) | grade median $83 | OPEN
+alakazam-japanese-base-set-65-holo | BGS 7.5 | $27 | 2026-05-16 | Alt-reported Alt (auction) | grade median $508 | OPEN
 blastoise-base-set-unlimited-holo-2 | BGS 8 | $9 | 2026-10-07 | Alt-reported Alt (auction) | grade median $268 | OPEN
+blastoise-japanese-base-set-9-holo | BGS 6 | $145 | 2025-12-23 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $900 | OPEN
+charizard-japanese-base-set-6-holo | CGC 10 | $780 | 2025-12-19 | Alt-reported eBay (auction) | grade median $5,170 | OPEN
+charizard-japanese-base-set-no-rarity-6-holo | PSA 8 | $11,100 | 2025-12-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $50,000 | OPEN
+charmander-japanese-base-set-no-rarity-4 | PSA 7 | $52 | 2026-04-06 | Alt-reported eBay (auction) | grade median $288 | OPEN
+doublecolorlessenergy-japanese-base-set-no-rarity | PSA 9 | $225 | 2026-01-14 | Alt-reported eBay (best offer) | grade median $915 | OPEN
+fireenergy-japanese-base-set-no-rarity | CGC 9 | $1 | 2026-10-20 | Alt-reported eBay (auction) | grade median $35 | OPEN
+kadabra-japanese-base-set-no-rarity-64 | PSA 5 | $13 | 2026-02-17 | Alt-reported eBay (auction) | grade median $143 | OPEN
+koffing-japanese-base-set-no-rarity-109 | CGC 10 | $6 | 2026-01-17 | Alt-reported eBay (auction) | grade median $45 | OPEN
+lightningenergy-japanese-base-set-no-rarity | CGC 8 | $1 | 2026-12-05 | Alt-reported eBay (auction) | grade median $18 | OPEN
+maintenance-japanese-base-set-no-rarity | PSA 9 | $6 | 2026-04-25 | Alt-reported eBay (auction) | grade median $68 | OPEN
+nidoking-japanese-base-set-34-holo | PSA 4 | $5 | 2026-08-09 | Alt-reported eBay (auction) | grade median $28 | OPEN
+nidoking-japanese-base-set-34-holo | PSA 1 | $16 | 2026-02-14 | Alt-reported eBay (auction) | grade median $100 | OPEN
+nidorino-japanese-base-set-no-rarity-33 | CGC 9 | $1 | 2026-11-29 | Alt-reported eBay (auction) | grade median $14 | OPEN
+pidgey-japanese-base-set-no-rarity-16 | CGC 8 | $1 | 2026-11-11 | Alt-reported eBay (auction) | grade median $12 | OPEN
+pikachu-japanese-base-set-no-rarity-25 | PSA 3 | $66 | 2025-12-27 | Alt-reported eBay (auction) | grade median $362 | OPEN
+pikachu-japanese-base-set-no-rarity-25 | PSA 3 | $53 | 2025-12-13 | Alt-reported eBay (auction) | grade median $362 | OPEN
+pikachu-japanese-base-set-no-rarity-25 | PSA 3 | $56 | 2025-12-13 | Alt-reported eBay (auction) | grade median $362 | OPEN
+pikachu-japanese-base-set-no-rarity-25 | PSA 3 | $61 | 2025-12-13 | Alt-reported eBay (auction) | grade median $362 | OPEN
+pikachu-japanese-base-set-no-rarity-25 | PSA 4 | $69 | 2025-12-13 | Alt-reported eBay (auction) | grade median $427 | OPEN
+pikachu-japanese-base-set-no-rarity-25 | PSA 4 | $70 | 2025-12-13 | Alt-reported eBay (auction) | grade median $427 | OPEN
+pokemonbreeder-japanese-base-set-no-rarity | PSA 9 | $6 | 2026-05-03 | Alt-reported eBay (auction) | grade median $60 | OPEN
+pokemontrader-japanese-base-set-no-rarity | PSA 8 | $60 | 2026-02-08 | Alt-reported eBay (auction) | grade median $260 | OPEN
+poliwrath-japanese-base-set-62-holo | PSA 5 | $9 | 2026-08-09 | Alt-reported eBay (auction) | grade median $37 | OPEN
+rattata-japanese-base-set-no-rarity-19 | PSA 8 | $3 | 2026-02-09 | Alt-reported eBay (auction) | grade median $24 | OPEN
+squirtle-japanese-base-set-no-rarity-7 | CGC 8 | $67 | 2026-01-01 | Alt-reported eBay (auction) | grade median $364 | OPEN
+weedle-japanese-base-set-no-rarity-13 | CGC 8 | $1 | 2026-08-07 | Alt-reported eBay (auction) | grade median $6 | OPEN
+zapdos-japanese-base-set-145-holo | BGS 8.5 | $16 | 2025-12-17 | Alt-reported eBay (auction) | grade median $128 | OPEN

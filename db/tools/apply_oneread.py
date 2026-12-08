@@ -60,7 +60,8 @@ for s in new:
     co = g.split(" ")[0]
     below = [k for k in _med if k.split(" ")[0] == co and _num(k) is not None and n is not None and _num(k) < n and len(_by[k]) >= 3]
     nb = max(below, key=_num) if below else None
-    if (len(_by[g]) >= 3 and u < 0.35 * _med[g]) or (nb and u < 0.5 * _med[nb]):
+    # both must hold (8 Dec 19:14: the either/or test flagged ~100 normal sales): far below its own grade AND below the grade under it
+    if "Authentic" not in g and len(_by[g]) >= 3 and u < 0.25 * _med[g] and (not nb or u < 0.5 * _med[nb]):
         strays.append(s)
 if strays:
     with open("db/strays-to-check.txt", "a") as sf:
