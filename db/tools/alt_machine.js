@@ -63,8 +63,8 @@
         try { let hitName = ""; let url = c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url) ? c.url : "";
           if (!url) { await load("/browse?query=" + encodeURIComponent(c.q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
             const hit = hitsOf(frame.contentDocument).find(([, nm]) => matches(nm || "", c, wn));   // [itemId, name]: /itm/ pages use the itemId
-            if (!hit) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(9000); continue; }
-            url = hit[0]; hitName = hit[1]; await sleep(9000); }
+            if (!hit) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(10000); continue; }
+            url = hit[0]; hitName = hit[1]; await sleep(10000); }
           const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
           // wait until the page has finished loading its sales (the count stops growing for 3 checks in a row)
           let last = -1, same = 0; for (let k = 0; k < 20 && same < 3; k++) { await sleep(1500); let n = 0; walk(frame.contentDocument, (o) => (o.__typename === "MarketTransaction" || o.__typename === "CardPop" ? (n++, true) : false)); same = n === last ? same + 1 : 0; last = n; }
@@ -73,7 +73,7 @@
           else if (!ok || !r.rows) { M.fail.push({ id: c.id, why: "no sales on " + url }); }
           else M.done.push({ id: c.id, url, title: r.title, rows: r.rows });
         } catch (e) { M.fail.push({ id: c.id, why: String(e).slice(0, 80) }); }
-        await sleep(9000); }
+        await sleep(10000); }
       M.running = false; M.now = ""; })();
     return M.status(); };
   return "machine ready: " + M.status();

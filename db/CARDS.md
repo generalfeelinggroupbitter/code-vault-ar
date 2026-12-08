@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 74655 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 76512 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8493,34 +8493,104 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-02 at $31
 
 ## 1999 Pokémon Jungle 1st Edition Flareon #3/64 Holo
-`flareon-jungle-1st-edition-holo-3` · checked 2026-12-03 · Alt, Fanatics
+`flareon-jungle-1st-edition-holo-3` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/86ed8998-be5c-410c-94b4-05f9d0839738/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-30 at $8,700
-- **PSA 9**: 2 sales, newest 2026-11-30 at $690
-- **PSA 8**: 1 sale, newest 2026-11-23 at $630
-- **PSA 7**: 3 sales, newest 2026-12-01 at $225
-- **PSA 5**: 1 sale, newest 2026-10-26 at $113
+- **PSA 10**: 16 sales, newest 2026-11-29 at $10,200
+- **PSA 9**: 13 sales, newest 2026-12-06 at $1,050
+- **PSA 8**: 14 sales, newest 2026-12-03 at $389
+- **PSA 7**: 13 sales, newest 2026-11-30 at $225
+- **PSA 6**: 16 sales, newest 2026-12-06 at $149
+- **PSA 5**: 16 sales, newest 2026-11-26 at $125
+- **PSA 4**: 16 sales, newest 2026-10-17 at $75
 - **PSA 3**: 1 sale, newest 2026-11-29 at $105
-- **CGC 9**: 1 sale, newest 2026-10-26 at $600
+- **PSA 2**: 4 sales, newest 2026-10-17 at $100
+- **PSA 1**: 5 sales, newest 2026-10-22 at $300
+- **CGC 10**: 11 sales, newest 2026-11-12 at $1,566
+- **CGC 9.5**: 5 sales, newest 2026-11-19 at $653
+- **CGC 9**: 15 sales, newest 2026-10-25 at $600
+- **CGC 8.5**: 14 sales, newest 2026-11-29 at $211
+- **CGC 8**: 12 sales, newest 2026-09-30 at $299
+- **CGC 7**: 3 sales, newest 2026-10-02 at $230
+- **BGS 9.5**: 1 sale, newest 2026-10-10 at $5,000
+- **BGS 9**: 5 sales, newest 2026-12-05 at $700
+- **BGS 8.5**: 12 sales, newest 2026-11-28 at $340
+- **BGS 8**: 5 sales, newest 2026-09-20 at $183
+- **BGS 6**: 1 sale, newest 2026-10-25 at $123
+- **BGS 6.5**: 1 sale, newest 2026-05-16 at $76
+- **BGS 7**: 1 sale, newest 2026-10-18 at $181
+- **BGS 7.5**: 2 sales, newest 2026-12-05 at $255
+- **CGC 4**: 1 sale, newest 2026-02-24 at $65
+- **CGC 4.5**: 1 sale, newest 2026-10-16 at $70
+- **CGC 5**: 1 sale, newest 2026-02-27 at $60
+- **CGC 5.5**: 3 sales, newest 2026-12-04 at $113
+- **CGC 6**: 4 sales, newest 2026-12-06 at $135
+- **CGC 6.5**: 2 sales, newest 2026-08-02 at $105
+- **CGC 7.5**: 3 sales, newest 2026-11-30 at $171
+- **PSA 8.5**: 3 sales, newest 2026-10-13 at $1,400
+- **SGC 5**: 1 sale, newest 2026-01-03 at $68
+- **SGC 6**: 1 sale, newest 2026-04-03 at $140
 
 ## 1999 Pokémon Jungle 1st Edition Jolteon #4/64 Holo
-`jolteon-jungle-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+`jolteon-jungle-1st-edition-holo-4` · checked 2026-12-08 · Fanatics, https://alt.xyz/itm/f891f373-02ad-4472-8f45-ca9622ada82b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $25,800
-- **PSA 9**: 2 sales, newest 2026-10-26 at $1,800
-- **PSA 8**: 1 sale, newest 2026-11-04 at $649
-- **PSA 7**: 1 sale, newest 2026-11-09 at $240
-- **PSA 6**: 2 sales, newest 2026-11-16 at $200
+- **PSA 10**: 16 sales, newest 2026-11-19 at $25,800
+- **PSA 9**: 14 sales, newest 2026-12-07 at $1,326
+- **PSA 8**: 13 sales, newest 2026-11-29 at $386
+- **PSA 7**: 13 sales, newest 2026-12-07 at $145
+- **PSA 6**: 16 sales, newest 2026-11-26 at $210
+- **PSA 5**: 15 sales, newest 2026-11-29 at $128
+- **PSA 4**: 14 sales, newest 2026-11-29 at $77
+- **PSA 3**: 4 sales, newest 2026-09-23 at $71
+- **PSA 2**: 2 sales, newest 2026-08-23 at $51
+- **PSA 1**: 6 sales, newest 2026-09-23 at $200
+- **CGC 10**: 12 sales, newest 2026-10-26 at $3,850
+- **CGC 9.5**: 10 sales, newest 2026-11-05 at $910
+- **CGC 9**: 16 sales, newest 2026-11-25 at $550
+- **CGC 8.5**: 15 sales, newest 2026-11-11 at $244
+- **CGC 8**: 14 sales, newest 2026-11-15 at $199
+- **CGC 7**: 5 sales, newest 2026-12-07 at $160
+- **BGS 9.5**: 2 sales, newest 2026-04-24 at $2,250
+- **BGS 9**: 8 sales, newest 2026-11-15 at $509
+- **BGS 8.5**: 15 sales, newest 2026-11-28 at $273
+- **BGS 8**: 7 sales, newest 2026-06-21 at $250
+- **BGS 6**: 2 sales, newest 2026-07-23 at $100
+- **BGS 7**: 3 sales, newest 2026-11-26 at $61
+- **BGS 7.5**: 5 sales, newest 2026-10-18 at $162
+- **CGC 4.5**: 2 sales, newest 2026-08-30 at $79
+- **CGC 6**: 4 sales, newest 2026-11-26 at $78
+- **CGC 6.5**: 5 sales, newest 2026-11-12 at $128
+- **CGC 7.5**: 15 sales, newest 2026-10-29 at $250
+- **PSA 7.5**: 1 sale, newest 2026-07-26 at $275
+- **PSA 8.5**: 4 sales, newest 2026-11-08 at $700
 
 ## 1999 Pokémon Jungle 1st Edition Kangaskhan #5/64 Holo
-`kangaskhan-jungle-1st-edition-holo-5` · checked 2026-12-03 · Alt, Fanatics
+`kangaskhan-jungle-1st-edition-holo-5` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/0f725cdc-70a1-4ac4-8680-f94bdf8a48bb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-20 at $21,600
-- **PSA 9**: 2 sales, newest 2026-11-16 at $552
-- **PSA 8**: 2 sales, newest 2026-12-01 at $219
-- **PSA 7**: 2 sales, newest 2026-12-02 at $180
-- **CGC 10**: 1 sale, newest 2026-11-16 at $9,900
-- **CGC 9.5**: 1 sale, newest 2026-11-23 at $252
+- **PSA 10**: 13 sales, newest 2026-11-26 at $27,000
+- **PSA 9**: 13 sales, newest 2026-11-17 at $629
+- **PSA 8**: 16 sales, newest 2026-12-07 at $200
+- **PSA 7**: 16 sales, newest 2026-12-06 at $124
+- **PSA 6**: 15 sales, newest 2026-11-01 at $95
+- **PSA 5**: 16 sales, newest 2026-10-25 at $70
+- **PSA 4**: 10 sales, newest 2026-09-02 at $50
+- **PSA 1**: 6 sales, newest 2026-10-29 at $190
+- **CGC 10**: 13 sales, newest 2026-11-26 at $1,338
+- **CGC 9.5**: 3 sales, newest 2026-11-22 at $252
+- **CGC 9**: 11 sales, newest 2026-11-05 at $203
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $166
+- **CGC 8**: 7 sales, newest 2026-10-26 at $123
+- **CGC 7**: 2 sales, newest 2026-09-06 at $72
+- **BGS 9**: 1 sale, newest 2026-08-13 at $201
+- **BGS 8.5**: 11 sales, newest 2026-10-09 at $250
+- **BGS 6.5**: 2 sales, newest 2026-05-13 at $49
+- **BGS 7.5**: 1 sale, newest 2025-12-16 at $50
+- **CGC 5**: 2 sales, newest 2026-11-02 at $61
+- **CGC 5.5**: 1 sale, newest 2026-02-13 at $30
+- **CGC 6**: 1 sale, newest 2026-09-22 at $89
+- **CGC 7.5**: 3 sales, newest 2026-09-14 at $100
+- **CGC Pristine 10**: 1 sale, newest 2026-11-15 at $9,900
+- **PSA 8.5**: 10 sales, newest 2026-10-22 at $351
+- **PSA Authentic**: 1 sale, newest 2026-07-25 at $362
 
 ## 1999 Pokémon Jungle 1st Edition Mr. Mime #6/64 Holo
 `mr-mime-jungle-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
@@ -8537,16 +8607,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-16 at $408
 
 ## 1999 Pokémon Jungle 1st Edition Pidgeot #8/64 Holo
-`pidgeot-jungle-1st-edition-holo-8` · checked 2026-12-03 · Alt, Fanatics
+`pidgeot-jungle-1st-edition-holo-8` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/a64f9aeb-a2f9-4936-95ad-7ab7d4490458/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $9,000
-- **PSA 9**: 2 sales, newest 2026-11-30 at $764
-- **PSA 8**: 3 sales, newest 2026-11-02 at $240
-- **PSA 7**: 1 sale, newest 2026-12-01 at $125
-- **PSA 6**: 1 sale, newest 2026-10-25 at $125
-- **PSA 5**: 1 sale, newest 2026-12-01 at $49
-- **CGC 8.5**: 2 sales, newest 2026-11-09 at $204
-- **BGS 8.5**: 1 sale, newest 2026-11-16 at $156
+- **PSA 10**: 16 sales, newest 2026-11-10 at $7,900
+- **PSA 9**: 14 sales, newest 2026-11-30 at $764
+- **PSA 8**: 16 sales, newest 2026-12-07 at $235
+- **PSA 7**: 16 sales, newest 2026-12-01 at $125
+- **PSA 6**: 16 sales, newest 2026-12-06 at $115
+- **PSA 5**: 14 sales, newest 2026-12-01 at $49
+- **PSA 4**: 3 sales, newest 2026-10-03 at $50
+- **PSA 3**: 2 sales, newest 2026-11-04 at $40
+- **PSA 2**: 1 sale, newest 2026-06-29 at $90
+- **PSA 1**: 7 sales, newest 2026-10-03 at $180
+- **CGC 10**: 12 sales, newest 2026-10-26 at $1,775
+- **CGC 9.5**: 7 sales, newest 2026-11-26 at $332
+- **CGC 9**: 16 sales, newest 2026-10-12 at $350
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $275
+- **CGC 8**: 12 sales, newest 2026-11-23 at $123
+- **CGC 7**: 5 sales, newest 2026-11-16 at $52
+- **BGS 9**: 4 sales, newest 2026-11-03 at $393
+- **BGS 8.5**: 11 sales, newest 2026-11-15 at $156
+- **BGS 8**: 4 sales, newest 2026-11-08 at $86
+- **CGC 5.5**: 1 sale, newest 2026-01-12 at $35
+- **CGC 6.5**: 2 sales, newest 2026-11-02 at $111
+- **CGC 7.5**: 4 sales, newest 2026-10-11 at $103
+- **CGC Pristine 10**: 1 sale, newest 2026-01-19 at $4,312
+- **PSA 8.5**: 1 sale, newest 2026-05-07 at $329
 
 ## 1999 Pokémon Jungle 1st Edition Pinsir #9/64 Holo
 `pinsir-jungle-1st-edition-holo-9` · checked 2026-12-03 · Alt, Fanatics
@@ -8559,15 +8645,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-02 at $34
 
 ## 1999 Pokémon Jungle 1st Edition Scyther #10/64 Holo
-`scyther-jungle-1st-edition-holo-10` · checked 2026-12-03 · Fanatics
+`scyther-jungle-1st-edition-holo-10` · checked 2026-12-08 · Fanatics, https://alt.xyz/itm/ff56ec1f-8d8c-41c9-b889-befc3a2bc8ea/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $6,300
-- **PSA 9**: 3 sales, newest 2026-11-16 at $630
-- **PSA 7**: 1 sale, newest 2026-11-17 at $229
-- **PSA 6**: 1 sale, newest 2026-11-09 at $101
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $210
-- **CGC 8**: 1 sale, newest 2026-10-26 at $180
-- **CGC 7.5**: 1 sale, newest 2026-11-02 at $110
+- **PSA 10**: 15 sales, newest 2026-11-22 at $6,300
+- **PSA 9**: 16 sales, newest 2026-12-04 at $636
+- **PSA 8**: 13 sales, newest 2026-12-02 at $247
+- **PSA 7**: 13 sales, newest 2026-12-02 at $188
+- **PSA 6**: 16 sales, newest 2026-12-03 at $99
+- **PSA 5**: 16 sales, newest 2026-12-02 at $75
+- **PSA 4**: 10 sales, newest 2026-11-06 at $58
+- **PSA 3**: 3 sales, newest 2026-10-08 at $70
+- **PSA 2**: 1 sale, newest 2026-11-08 at $88
+- **PSA 1**: 6 sales, newest 2026-11-29 at $110
+- **CGC 10**: 8 sales, newest 2026-11-05 at $1,300
+- **CGC 9.5**: 6 sales, newest 2026-10-08 at $500
+- **CGC 9**: 14 sales, newest 2026-12-07 at $275
+- **CGC 8.5**: 13 sales, newest 2026-12-01 at $120
+- **CGC 8**: 10 sales, newest 2026-10-25 at $180
+- **CGC 7**: 2 sales, newest 2026-11-07 at $140
+- **BGS 9.5**: 1 sale, newest 2025-12-14 at $610
+- **BGS 9**: 1 sale, newest 2025-12-30 at $330
+- **BGS 8.5**: 13 sales, newest 2026-10-07 at $225
+- **BGS 8**: 8 sales, newest 2026-11-28 at $132
+- **BGS 6**: 1 sale, newest 2026-01-11 at $60
+- **BGS 7**: 1 sale, newest 2025-12-22 at $77
+- **CGC 4**: 1 sale, newest 2026-05-03 at $48
+- **CGC 4.5**: 1 sale, newest 2025-12-23 at $69
+- **CGC 5.5**: 2 sales, newest 2026-08-18 at $61
+- **CGC 6**: 1 sale, newest 2026-11-25 at $132
+- **CGC 6.5**: 2 sales, newest 2026-05-31 at $34
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $110
+- **CGC Authentic**: 1 sale, newest 2026-09-24 at $808
+- **CGC Pristine 10**: 2 sales, newest 2026-09-25 at $6,999
+- **PSA 8.5**: 3 sales, newest 2026-10-06 at $300
+- **SGC 5**: 1 sale, newest 2026-10-23 at $88
 
 ## 1999 Pokémon Jungle 1st Edition Snorlax #11/64 Holo
 `snorlax-jungle-1st-edition-holo-11` · checked 2026-12-03 · Alt, Fanatics
@@ -8583,15 +8694,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-02 at $324
 
 ## 1999 Pokémon Jungle 1st Edition Vaporeon #12/64 Holo
-`vaporeon-jungle-1st-edition-holo-12` · checked 2026-12-03 · Fanatics
+`vaporeon-jungle-1st-edition-holo-12` · checked 2026-12-08 · Fanatics, https://alt.xyz/itm/39695d5b-b4f0-4f88-94ca-bea6c5f06139/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $96,000
-- **PSA 9**: 2 sales, newest 2026-11-16 at $1,170
-- **PSA 8**: 5 sales, newest 2026-11-23 at $500
-- **PSA 7**: 1 sale, newest 2026-10-23 at $260
-- **PSA 6**: 1 sale, newest 2026-10-26 at $200
-- **PSA 5**: 1 sale, newest 2026-11-16 at $103
-- **CGC 6**: 1 sale, newest 2026-11-16 at $70
+- **PSA 10**: 12 sales, newest 2026-11-22 at $96,000
+- **PSA 9**: 16 sales, newest 2026-12-07 at $1,200
+- **PSA 8**: 15 sales, newest 2026-11-29 at $641
+- **PSA 7**: 13 sales, newest 2026-12-06 at $282
+- **PSA 6**: 16 sales, newest 2026-12-04 at $143
+- **PSA 5**: 15 sales, newest 2026-12-06 at $149
+- **PSA 4**: 15 sales, newest 2026-11-18 at $100
+- **PSA 3**: 11 sales, newest 2026-11-01 at $112
+- **PSA 2**: 1 sale, newest 2026-06-01 at $111
+- **PSA 1**: 16 sales, newest 2026-10-29 at $123
+- **CGC 10**: 16 sales, newest 2026-11-27 at $4,725
+- **CGC 9.5**: 14 sales, newest 2026-11-20 at $660
+- **CGC 9**: 16 sales, newest 2026-11-05 at $559
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $216
+- **CGC 8**: 11 sales, newest 2026-11-15 at $190
+- **CGC 7**: 1 sale, newest 2026-11-03 at $212
+- **BGS 9**: 10 sales, newest 2026-09-07 at $670
+- **BGS 8.5**: 15 sales, newest 2026-11-29 at $300
+- **BGS 8**: 4 sales, newest 2026-05-25 at $245
+- **BGS 5**: 1 sale, newest 2026-09-16 at $94
+- **BGS 7**: 1 sale, newest 2026-09-06 at $196
+- **BGS 7.5**: 5 sales, newest 2026-10-18 at $198
+- **CGC 5.5**: 2 sales, newest 2026-10-31 at $110
+- **CGC 6**: 5 sales, newest 2026-11-15 at $70
+- **CGC 6.5**: 5 sales, newest 2026-04-23 at $140
+- **CGC 7.5**: 10 sales, newest 2026-10-02 at $225
+- **CGC Authentic**: 1 sale, newest 2026-09-11 at $100
+- **PSA 8.5**: 3 sales, newest 2026-09-10 at $535
+- **PSA Authentic**: 1 sale, newest 2025-12-29 at $999
+- **SGC 4**: 2 sales, newest 2026-06-02 at $70
+- **SGC 7**: 1 sale, newest 2026-03-08 at $149
 
 ## 1999 Pokémon Jungle 1st Edition Venomoth #13/64 Holo
 `venomoth-jungle-1st-edition-holo-13` · checked 2026-12-03 · Alt, Fanatics
@@ -8620,13 +8755,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-29 at $100
 
 ## 1999 Pokémon Jungle 1st Edition Wigglytuff #16/64 Holo
-`wigglytuff-jungle-1st-edition-holo-16` · checked 2026-12-03 · Alt, Fanatics
+`wigglytuff-jungle-1st-edition-holo-16` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/6d97c8b4-91d2-48bb-9d58-a8d25ed28c8e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $8,400
-- **PSA 9**: 1 sale, newest 2026-11-16 at $348
-- **PSA 8**: 1 sale, newest 2026-10-26 at $180
-- **PSA 7**: 2 sales, newest 2026-12-01 at $112
-- **CGC 6**: 1 sale, newest 2026-11-05 at $35
+- **PSA 10**: 14 sales, newest 2026-11-22 at $8,400
+- **PSA 9**: 15 sales, newest 2026-11-28 at $350
+- **PSA 8**: 15 sales, newest 2026-11-27 at $99
+- **PSA 7**: 16 sales, newest 2026-12-01 at $112
+- **PSA 6**: 14 sales, newest 2026-11-27 at $86
+- **PSA 5**: 15 sales, newest 2026-11-16 at $50
+- **PSA 4**: 6 sales, newest 2026-10-08 at $75
+- **PSA 3**: 2 sales, newest 2026-07-28 at $32
+- **PSA 1**: 8 sales, newest 2026-09-30 at $170
+- **CGC 10**: 12 sales, newest 2026-11-27 at $920
+- **CGC 9.5**: 4 sales, newest 2026-09-30 at $99
+- **CGC 9**: 16 sales, newest 2026-11-15 at $163
+- **CGC 8.5**: 16 sales, newest 2026-12-07 at $81
+- **CGC 8**: 8 sales, newest 2026-11-03 at $84
+- **CGC 7**: 6 sales, newest 2026-11-03 at $76
+- **BGS 9.5**: 1 sale, newest 2026-05-31 at $373
+- **BGS 9**: 3 sales, newest 2026-10-01 at $817
+- **BGS 8.5**: 9 sales, newest 2026-11-29 at $158
+- **BGS 8**: 7 sales, newest 2026-09-15 at $121
+- **BGS 7**: 1 sale, newest 2026-08-02 at $61
+- **BGS 7.5**: 1 sale, newest 2026-02-21 at $65
+- **CGC 3.5**: 1 sale, newest 2026-04-26 at $26
+- **CGC 4**: 1 sale, newest 2026-08-30 at $31
+- **CGC 5**: 1 sale, newest 2026-09-07 at $51
+- **CGC 5.5**: 1 sale, newest 2026-01-01 at $42
+- **CGC 6**: 6 sales, newest 2026-11-20 at $40
+- **CGC 6.5**: 5 sales, newest 2026-08-30 at $40
+- **CGC 7.5**: 4 sales, newest 2026-09-20 at $65
+- **CGC Authentic**: 2 sales, newest 2026-09-20 at $150
+- **PSA 8.5**: 6 sales, newest 2026-10-19 at $325
 
 ## 1999 Pokémon Jungle Unlimited Clefable #1/64 Holo
 `clefable-jungle-unlimited-holo-1` · checked 2026-12-04 · Alt, Fanatics
@@ -8734,19 +8894,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 9 sales, newest 2026-11-29 at $50
 
 ## 1999 Pokémon Jungle Unlimited Vaporeon #12/64 Holo
-`vaporeon-jungle-unlimited-holo-12` · checked 2026-12-07 · Alt, Fanatics
+`vaporeon-jungle-unlimited-holo-12` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/aba40afa-bfb3-44fb-8064-a5ed35a40911/sold
 > ⚠️ PSA 1 sells above PSA 4 ($59 vs $29): check those sales are this card and grade
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $11,100
-- **PSA 9**: 1 sale, newest 2026-11-30 at $348
-- **PSA 8**: 1 sale, newest 2026-12-01 at $105
-- **PSA 7**: 1 sale, newest 2026-11-16 at $77
-- **PSA 6**: 23 sales, newest 2026-10-07 at $40
-- **PSA 5**: 1 sale, newest 2026-11-29 at $42
-- **PSA 4**: 5 sales, newest 2026-12-01 at $22
-- **PSA 3**: 12 sales, newest 2026-11-18 at $22
-- **PSA 2**: 3 sales, newest 2026-03-01 at $20
-- **PSA 1**: 3 sales, newest 2026-11-29 at $61
+- **PSA 10**: 6 sales, newest 2026-11-29 at $11,100
+- **PSA 9**: 15 sales, newest 2026-12-07 at $400
+- **PSA 8**: 15 sales, newest 2026-12-07 at $163
+- **PSA 7**: 14 sales, newest 2026-12-06 at $78
+- **PSA 6**: 25 sales, newest 2026-12-04 at $42
+- **PSA 5**: 15 sales, newest 2026-11-29 at $42
+- **PSA 4**: 15 sales, newest 2026-12-06 at $23
+- **PSA 3**: 27 sales, newest 2026-11-18 at $22
+- **PSA 2**: 12 sales, newest 2026-07-13 at $37
+- **PSA 1**: 14 sales, newest 2026-12-06 at $50
+- **CGC 10**: 16 sales, newest 2026-11-12 at $726
+- **CGC 9.5**: 6 sales, newest 2026-08-12 at $275
+- **CGC 9**: 16 sales, newest 2026-12-07 at $149
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $135
+- **CGC 8**: 15 sales, newest 2026-12-05 at $70
+- **CGC 7**: 16 sales, newest 2026-11-21 at $38
+- **BGS 9**: 10 sales, newest 2026-10-12 at $165
+- **BGS 8.5**: 15 sales, newest 2026-11-20 at $150
+- **BGS 8**: 10 sales, newest 2026-11-26 at $76
+- **BGS 5**: 1 sale, newest 2026-11-08 at $33
+- **BGS 6.5**: 5 sales, newest 2026-12-03 at $35
+- **BGS 7**: 2 sales, newest 2026-04-21 at $32
+- **BGS 7.5**: 8 sales, newest 2026-11-29 at $38
+- **BGS Authentic**: 1 sale, newest 2026-11-29 at $31
+- **CGC 3**: 1 sale, newest 2026-09-23 at $43
+- **CGC 3.5**: 2 sales, newest 2026-07-28 at $24
+- **CGC 4**: 11 sales, newest 2026-10-11 at $28
+- **CGC 4.5**: 10 sales, newest 2026-11-01 at $24
+- **CGC 5**: 8 sales, newest 2026-11-30 at $22
+- **CGC 5.5**: 16 sales, newest 2026-11-09 at $35
+- **CGC 6**: 16 sales, newest 2026-11-22 at $25
+- **CGC 6.5**: 15 sales, newest 2026-12-07 at $30
+- **CGC 7.5**: 16 sales, newest 2026-11-29 at $39
+- **CGC Authentic**: 16 sales, newest 2026-11-29 at $18
+- **PSA 1.5**: 2 sales, newest 2026-11-29 at $50
+- **PSA 8.5**: 5 sales, newest 2026-11-21 at $110
+- **PSA Authentic**: 3 sales, newest 2026-09-03 at $153
+- **SGC 5**: 2 sales, newest 2026-04-25 at $24
+- **SGC 7**: 3 sales, newest 2026-07-08 at $21
+- **SGC 9**: 1 sale, newest 2026-10-17 at $220
 
 ## 1999 Pokémon Jungle Unlimited Victreebel #14/64 Holo
 `victreebel-jungle-unlimited-holo-14` · checked 2026-12-04 · Alt, Fanatics

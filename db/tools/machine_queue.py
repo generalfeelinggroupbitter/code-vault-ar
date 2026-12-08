@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""The next cards for THE MACHINE, as one line of JSON to paste into cvMachine.start(...). Owner, 8 Dec 2026.
+   python3 db/tools/machine_queue.py 50
+   Takes db/first-sets-queue.txt from the top (then the rest of db/cards), skipping cards already ONEREAD-DONE
+   after the 8 Dec 13:20 restart marker. A card whose file already has an Alt /sold or /external link uses it."""
+import json, os, re, sys
+n = int(sys.argv[1]) if len(sys.argv) > 1 else 50
+log = open("db/alt-read.txt").read().split("RESTART MARKER 2026-12-08 13:20", 1)[-1]
+done = {l.split(" | ")[0] for l in log.splitlines() if "ONEREAD-DONE" in l or "MACHINE-FAIL" in l}
+ids = [l.split(" | ")[0].strip() for l in open("db/first-sets-queue.txt").read().splitlines()[1:] if l.strip()]
+ids += sorted(f[:-5] for f in os.listdir("db/cards") if f.endswith(".json") and f[:-5] not in ids)
+out = []
+for cid in ids:
+    if cid in done or not os.path.exists(f"db/cards/{cid}.json"): continue
+    txt = open(f"db/cards/{cid}.json").read()
+    url = next(iter(re.findall(r'https://alt\.xyz/itm/[0-9a-f-]+/(?:sold|external)', txt)), "")
+    w = [x for x in cid.split("-") if x not in ("holo", "unlimited")]
+    out.append({"id": cid, "q": "pokemon " + " ".join(w), "url": url})
+    if len(out) >= n: break
+print(json.dumps(out, separators=(",", ":")))

@@ -3172,3 +3172,11 @@ clefairy-base-set-shadowless-holo-5 | ONEREAD-DONE | 2026-12-08 | replaced 3 sal
 venusaur-base-set-unlimited-holo-15 | ONEREAD-DONE | 2026-12-08 | replaced 36 sales of the last 12 months with 491 from Alt; pop 59 grades
 hitmonchan-base-set-shadowless-holo-7 | ONEREAD-DONE | 2026-12-08 | replaced 24 sales of the last 12 months with 218 from Alt; pop 49 grades
 raichu-base-set-unlimited-holo-14 | ONEREAD-DONE | 2026-12-08 | replaced 33 sales of the last 12 months with 378 from Alt; pop 54 grades
+vaporeon-jungle-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-08 | replaced 12 sales of the last 12 months with 270 from Alt; pop 46 grades
+jolteon-jungle-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-08 | replaced 8 sales of the last 12 months with 258 from Alt; pop 48 grades
+flareon-jungle-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 17 sales of the last 12 months with 222 from Alt; pop 43 grades
+kangaskhan-jungle-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 191 from Alt; pop 44 grades
+wigglytuff-jungle-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 216 from Alt; pop 44 grades
+vaporeon-jungle-unlimited-holo-12 | ONEREAD-DONE | 2026-12-08 | replaced 27 sales of the last 12 months with 397 from Alt; pop 55 grades
+scyther-jungle-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 204 from Alt; pop 46 grades
+pidgeot-jungle-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-08 | replaced 12 sales of the last 12 months with 201 from Alt; pop 43 grades
