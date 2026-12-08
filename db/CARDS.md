@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3039 cards, 55893 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3039 cards, 55909 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20131,9 +20131,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-09-29 at $149
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Porygon-Z #167 Holo
-`porygon-z-japanese-diamond-pearl-moonlit-pursuit-holo-167` · checked 2026-12-07 · -
+`porygon-z-japanese-diamond-pearl-moonlit-pursuit-holo-167` · checked 2026-12-08 · -
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $71
+- **PSA 10**: 3 sales, newest 2026-10-19 at $371
+- **PSA 9**: 5 sales, newest 2026-12-03 at $71
+- **PSA 8**: 1 sale, newest 2026-05-17 at $30
+- **CGC 10**: 1 sale, newest 2026-01-01 at $31
+- **CGC 9.5**: 1 sale, newest 2026-10-30 at $40
+- **CGC 9**: 3 sales, newest 2026-11-15 at $22
+- **CGC 8**: 1 sale, newest 2026-11-22 at $20
+- **BGS 9.5**: 1 sale, newest 2026-04-06 at $35
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Swampert #310 Holo
 `swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310` · checked 2026-12-07 · -
@@ -25236,9 +25243,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-09-28 at $48
 
 ## Pokémon Japanese Diamond & Pearl Moonlit Pursuit Rotom Holo #518
-`rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518` · checked 2026-12-07 · -
+`rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518` · checked 2026-12-08 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-03 at $405
+- **CGC 8**: 1 sale, newest 2026-12-06 at $16
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Aggron Holo
 `aggron-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
