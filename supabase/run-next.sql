@@ -261,3 +261,66 @@ create policy "read poll votes" on public.poll_votes for select to authenticated
 create policy "members vote in polls" on public.poll_votes for insert to authenticated with check (user_id = auth.uid() and public.is_member(base_id));
 create policy "own poll votes remove" on public.poll_votes for delete to authenticated using (user_id = auth.uid());
 grant select, insert, delete on public.poll_votes to authenticated;
+
+-- 10. Moderation (owner, 9 Dec 2026): people edit or delete their own threads and comments; a base owner makes members admins;
+--     the owner and admins delete any thread or comment, remove members and ban them (a banned person can't rejoin).
+alter table public.base_members add column if not exists role text not null default 'member' check (role in ('member', 'admin'));
+alter table public.base_threads add column if not exists edited_at timestamptz;
+alter table public.thread_comments add column if not exists edited_at timestamptz;
+create table if not exists public.base_bans (
+  base_id text not null references public.bases on delete cascade,
+  user_id uuid not null references auth.users on delete cascade,
+  code text not null default '',
+  by_id uuid not null default auth.uid() references auth.users on delete cascade,
+  at timestamptz not null default now(),
+  primary key (base_id, user_id)
+);
+create or replace function public.is_owner(b text) returns boolean language sql stable security definer set search_path = public as
+$$ select exists (select 1 from bases where id = b and created_by = auth.uid()) $$;
+create or replace function public.is_mod(b text) returns boolean language sql stable security definer set search_path = public as
+$$ select public.is_owner(b) or exists (select 1 from base_members where base_id = b and user_id = auth.uid() and role = 'admin') $$;
+create or replace function public.is_banned(b text, u uuid) returns boolean language sql stable security definer set search_path = public as
+$$ select exists (select 1 from base_bans where base_id = b and user_id = u) $$;
+grant execute on function public.is_owner(text), public.is_mod(text), public.is_banned(text, uuid) to authenticated;
+drop policy if exists "own threads remove" on public.base_threads;
+drop policy if exists "remove threads" on public.base_threads;
+drop policy if exists "edit own threads" on public.base_threads;
+create policy "remove threads" on public.base_threads for delete to authenticated using (user_id = auth.uid() or public.is_mod(base_id));
+create policy "edit own threads" on public.base_threads for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+drop policy if exists "own comments remove" on public.thread_comments;
+drop policy if exists "remove comments" on public.thread_comments;
+drop policy if exists "edit own comments" on public.thread_comments;
+create policy "remove comments" on public.thread_comments for delete to authenticated using (user_id = auth.uid() or public.is_mod(base_id));
+create policy "edit own comments" on public.thread_comments for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+grant update on public.base_threads, public.thread_comments to authenticated;
+drop policy if exists "owner sets roles" on public.base_members;
+create policy "owner sets roles" on public.base_members for update to authenticated using (public.is_owner(base_id)) with check (public.is_owner(base_id));
+grant update on public.base_members to authenticated;
+drop policy if exists "leave" on public.base_members;
+drop policy if exists "leave or removed" on public.base_members;
+create policy "leave or removed" on public.base_members for delete to authenticated using (user_id = auth.uid()
+  or (public.is_mod(base_id) and not exists (select 1 from public.bases b where b.id = base_id and b.created_by = user_id) and (role <> 'admin' or public.is_owner(base_id))));
+drop policy if exists "join public" on public.base_members;
+create policy "join public" on public.base_members for insert to authenticated with check (user_id = auth.uid() and not public.is_banned(base_id, auth.uid())
+  and exists (select 1 from public.bases b where b.id = base_id and (b.visibility = 'public' or b.created_by = auth.uid())));
+alter table public.base_bans enable row level security;
+drop policy if exists "mods see bans" on public.base_bans;
+drop policy if exists "mods ban" on public.base_bans;
+drop policy if exists "mods unban" on public.base_bans;
+create policy "mods see bans" on public.base_bans for select to authenticated using (public.is_mod(base_id) or user_id = auth.uid());
+create policy "mods ban" on public.base_bans for insert to authenticated with check (public.is_mod(base_id) and by_id = auth.uid()
+  and not exists (select 1 from public.bases b where b.id = base_id and b.created_by = user_id));
+create policy "mods unban" on public.base_bans for delete to authenticated using (public.is_mod(base_id));
+grant select, insert, delete on public.base_bans to authenticated;
+create or replace function public.join_with_key(k text) returns text language plpgsql security definer set search_path = public as $$
+declare b text; c text;
+begin
+  if auth.uid() is null then return null; end if;
+  select base_id into b from base_keys where upper(regexp_replace(key, '[^A-Za-z0-9]', '', 'g')) = upper(regexp_replace(k, '[^A-Za-z0-9]', '', 'g'));
+  if b is null then return null; end if;
+  if exists (select 1 from base_bans where base_id = b and user_id = auth.uid()) then return null; end if;   -- banned: the key doesn't work
+  select code into c from people where user_id = auth.uid();
+  insert into base_members (base_id, user_id, code) values (b, auth.uid(), coalesce(c, '')) on conflict do nothing;
+  return b;
+end $$;
+notify pgrst, 'reload schema';

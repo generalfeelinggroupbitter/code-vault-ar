@@ -519,6 +519,10 @@ html.dyklock, html.dyklock body { overflow: hidden; overscroll-behavior: none; h
 input, textarea, select { font-size: 16px !important; }
 
 /* threads (owner, 9 Dec 2026) */
+.thmod { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; } .mini.ghost.danger, .modbtn.armed, .thcmod button.armed { color: var(--red); } .mini.armed { background: var(--red) !important; color: #fff !important; }
+.thcmod { display: flex; gap: 12px; margin-top: 6px; } .thcmod button { border: 0; background: none; padding: 0; font: 700 12px Poppins, sans-serif; color: var(--muted); }
+.modbar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; } .modbtn { background: #fff; box-shadow: inset 0 0 0 1.5px #e4e4e7; border-radius: 99px; padding: 5px 10px; font: 700 12px Poppins, sans-serif; }
+.admintag { background: #eef4ff !important; color: #2f5bd3 !important; }
 .mlink { justify-content: space-between; } .mlink .mgo { font: 800 22px Poppins, sans-serif; color: var(--muted); }
 .thacts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; } .thacts .mini.ghost { background: var(--soft); color: #111; }
 .thsort { margin-left: auto; display: flex; gap: 4px; background: var(--soft); border-radius: 99px; padding: 3px; } .thsort button { border: 0; background: none; border-radius: 99px; padding: 6px 12px; font: 700 12px Poppins, sans-serif; } .thsort button.on { background: #111; color: #fff; }
@@ -914,6 +918,15 @@ async function threadsOf(id, fresh) {
   let d = null; if (live()) { try { d = await CVSocial.threads(id); } catch (e) { console.warn(e); } }
   if (!d) d = thLocal(id); d.polls = d.polls || []; d.t = Date.now(); TH[id] = d; return d;
 }
+const isAdminOf = (b, code) => (b.admins || []).includes(code);
+const isModOf = (b) => canEditBase(b) || isAdminOf(b, myProfile().code);
+function twoTap(btn, label, fn) {   // a delete needs a second tap (no pop-up dialogs)
+  btn.addEventListener("click", (e) => { e.stopPropagation(); if (btn.dataset.armed) { fn(); return; } btn.dataset.armed = "1"; const was = btn.textContent; btn.textContent = label; btn.classList.add("armed");
+    setTimeout(() => { if (btn.isConnected) { delete btn.dataset.armed; btn.textContent = was; btn.classList.remove("armed"); } }, 3500); });
+}
+async function modRefresh() { if (live()) { await applySocial(false).catch(() => {}); } TH_CLEAR(); render(); }
+const TH_CLEAR = () => Object.keys(TH).forEach((k) => delete TH[k]);
+async function banUser(b, code) { if (!live()) { toast("Sign in to manage members"); return; } await CVSocial.ban(b.id, code).then(() => toast("@" + code + " is banned from " + b.name), liveErr); modRefresh(); }
 const pinnedOf = (b) => (live() ? b.pinned : store.get("pin." + b.id, null)) || null;
 function setPin(b, tid) { if (live()) { b.pinned = tid; CVSocial.updateBase(b.id, { pinned: tid }).catch(liveErr); } else store.set("pin." + b.id, tid); toast(tid ? "Pinned as the topic of the day" : "Unpinned"); }
 const BADGE_TIERS = [[200, "👑", "Legend"], [100, "💎", "Diamond"], [50, "🥇", "Gold"], [20, "🥈", "Silver"], [5, "🥉", "Bronze"], [0, "🌱", "Newcomer"]];
@@ -995,10 +1008,27 @@ async function renderThread(main, id, tid) {
   const up = el("button", "thup wide" + (iUp ? " on" : ""), "▲ " + ups.length + (ups.length === 1 ? " upvote" : " upvotes")); up.type = "button";
   up.addEventListener("click", () => voteThread(b, id, t, !iUp).then(() => render())); bar.append(up);
   if (canEditBase(b)) { const p = el("button", "mini ghost", pinned ? "Unpin" : "📌 Pin as topic of the day"); p.type = "button"; p.addEventListener("click", () => { setPin(b, pinned ? null : t.id); render(); }); bar.append(p); }
+  const own = t.code === me, mod = isModOf(b);
+  if (own || mod) { const mb = el("div", "thmod");
+    if (own) { const ed = el("button", "mini ghost", "✏️ Edit"); ed.type = "button"; ed.addEventListener("click", () => go("b/" + id + "/t/" + t.id + "/edit")); mb.append(ed); }
+    const del = el("button", "mini ghost danger", "🗑 Delete thread"); del.type = "button";
+    twoTap(del, "Tap again to delete", async () => { if (live()) { const ok = await CVSocial.deleteThread(t.id).then(() => true, (er) => { liveErr(er); return false; }); if (!ok) return; }
+      d.threads = d.threads.filter((x) => x.id !== t.id); d.comments = d.comments.filter((x) => x.thread_id !== t.id); if (!live()) thSave(id, d); if (pinnedOf(b) === t.id) setPin(b, null); toast("Thread deleted"); go("b/" + id); });
+    mb.append(del);
+    if (mod && !own && t.code !== (b.owner || "") && !(isAdminOf(b, t.code) && !canEditBase(b))) { const bn = el("button", "mini ghost danger", "🚫 Ban @" + t.code); bn.type = "button"; twoTap(bn, "Tap again to ban @" + t.code, () => banUser(b, t.code)); mb.append(bn); }
+    card.append(mb); }
+  if (t.edited_at) by.append(" · edited");
   card.append(bar); main.append(card);
   const cs = d.comments.filter((c) => c.thread_id === t.id);
   main.append(el("div", "sec", "Comments · " + cs.length));
-  cs.forEach((c) => { const r = el("div", "thcom"); const n = el("b", "", "@" + c.code); n.addEventListener("click", () => go("@" + c.code)); const h_ = el("small", "thmeta"); h_.append(n, " ", tierChip(d, c.code), " · " + when(c.at)); r.append(h_, el("p", "", c.text)); main.append(r); });
+  cs.forEach((c) => { const r = el("div", "thcom"); const n = el("b", "", "@" + c.code); n.addEventListener("click", () => go("@" + c.code)); const h_ = el("small", "thmeta"); h_.append(n, " ", tierChip(d, c.code), " · " + when(c.at) + (c.edited_at ? " · edited" : "")); const ptx = el("p", "", c.text); r.append(h_, ptx);
+    if (c.code === me || mod) { const cb = el("div", "thcmod");
+      if (c.code === me) { const e1 = el("button", "", "Edit"); e1.type = "button"; e1.addEventListener("click", () => { const ta2 = el("textarea"); ta2.value = c.text; ta2.maxLength = 1000; ta2.rows = 3; const sv2 = el("button", "mini", "Save"); sv2.type = "button";
+          sv2.addEventListener("click", async () => { const v = ta2.value.trim(); if (!v) return; if (live()) { const ok = await CVSocial.editComment(c.id, v).then(() => true, (er) => { liveErr(er); return false; }); if (!ok) return; } c.text = v; c.edited_at = new Date().toISOString(); if (!live()) thSave(id, d); render(); });
+          ptx.replaceWith(ta2); cb.replaceWith(sv2); ta2.focus(); }); cb.append(e1); }
+      const x1 = el("button", "", "Delete"); x1.type = "button"; twoTap(x1, "Tap again to delete", async () => { if (live()) { const ok = await CVSocial.deleteComment(c.id).then(() => true, (er) => { liveErr(er); return false; }); if (!ok) return; } d.comments = d.comments.filter((y) => y.id !== c.id); if (!live()) thSave(id, d); toast("Comment deleted"); render(); }); cb.append(x1);
+      r.append(cb); }
+    main.append(r); });
   if (!cs.length) main.append(el("div", "empty", "No comments yet."));
   if (!member) { main.append(el("div", "rhint", "Join this base to comment.")); return; }
   const f = el("form", "thform"), ta = el("textarea"); ta.placeholder = "Add a comment"; ta.maxLength = 1000; ta.rows = 3; const sb = el("button", "mini", "Comment"); sb.type = "submit"; f.append(ta, sb); main.append(f);
@@ -1008,10 +1038,17 @@ async function renderThread(main, id, tid) {
     else { c = { id: Date.now(), thread_id: t.id, code: me, text, at: new Date().toISOString() }; d.comments.push(c); thSave(id, d); }
     if (live() && c) d.comments.push(c); sb.disabled = false; if (c) { toast("Comment posted · +2 points"); render(); } });
 }
-function renderNewThread(main, id, poll) {
+async function renderNewThread(main, id, poll, editId) {
   const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
   const back = el("button", "back", "← " + b.name); back.type = "button"; back.addEventListener("click", () => go("b/" + id)); main.append(back);
   if (!isMember(b) || (poll && !canEditBase(b))) { main.append(el("div", "empty", poll ? "Only the base owner can start a poll." : "Join this base to start a thread.")); return; }
+  if (editId) { const d0 = await threadsOf(id), t0 = d0.threads.find((x) => x.id === editId); if (!t0 || t0.code !== myProfile().code) { main.append(el("div", "empty", "You can only edit your own threads.")); return; }
+    main.append(el("h2", "thh", "Edit thread")); const f = el("form", "thform"), ti = el("input"); ti.value = t0.title; ti.maxLength = 120; const ta = el("textarea"); ta.value = t0.body || ""; ta.maxLength = 2000; ta.rows = 6;
+    const sb = el("button", "mini", "Save changes"); sb.type = "submit"; f.append(ti, ta, sb); main.append(f);
+    f.addEventListener("submit", async (e) => { e.preventDefault(); const title = ti.value.trim(), body = ta.value.trim(); if (!title) { toast("Give it a title"); return; }
+      if (live()) { const ok = await CVSocial.editThread(editId, title, body).then(() => true, (er) => { liveErr(er); return false; }); if (!ok) return; }
+      Object.assign(t0, { title, body, edited_at: new Date().toISOString() }); if (!live()) thSave(id, d0); toast("Saved"); go("b/" + id + "/t/" + editId); });
+    return; }
   main.append(el("h2", "thh", poll ? "📊 Start a poll" : "Start a thread"));
   const f = el("form", "thform"), ti = el("input"); ti.placeholder = poll ? "Your question" : "Title"; ti.maxLength = 120; f.append(ti);
   const ta = el("textarea"); ta.placeholder = poll ? "A few words about it (optional)" : "What do you want to talk about?"; ta.maxLength = 2000; ta.rows = 5; f.append(ta);
@@ -1036,10 +1073,23 @@ async function renderMembers(main, id) {   // owner, 9 Dec 2026: the members liv
   const badgeLine = (code) => { const g = badgesOf(d, code), w_ = el("div", "badges"); w_.append(el("span", "chip", g.tier[1] + " " + g.tier[2] + " · " + g.pts + " pts")); g.ach.forEach((a) => w_.append(el("span", "chip plain", a))); return w_; };
   const rows = [];
   if (member && myProfile().code) { const me = myProfile(), meP = { ...me, kind: "collector", slabs: MINE.length, thumbs: MINE.slice(0, 3).map((x) => x.front).filter(Boolean), visibility: "public", self: true };
-    const r = rowFor(meP); r.classList.add("meRow"); const nm = r.querySelector(".tx b"); if (nm) { nm.textContent = "@" + me.code + " · you"; if (canEditBase(b)) nm.append(el("small", "ownertag", "owner")); } r.querySelector(".tx").append(badgeLine(me.code)); rows.push([badgesOf(d, me.code).pts + 1e6 * 0, r]); }
-  ppl.forEach((p) => { const r = rowFor(p); if (p.code === (b.owner || "")) { const nm = r.querySelector(".tx b"); if (nm) nm.append(el("small", "ownertag", "owner")); } r.querySelector(".tx").append(badgeLine(p.code)); rows.push([badgesOf(d, p.code).pts + (p.code === (b.owner || "") ? 1e6 : 0), r]); });
+    const r = rowFor(meP); r.classList.add("meRow"); const nm = r.querySelector(".tx b"); if (nm) { nm.textContent = "@" + me.code + " · you"; if (canEditBase(b)) nm.append(el("small", "ownertag", "owner")); else if (isAdminOf(b, me.code)) nm.append(el("small", "ownertag admintag", "🛡️ admin")); } r.querySelector(".tx").append(badgeLine(me.code)); rows.push([badgesOf(d, me.code).pts + 1e6 * 0, r]); }
+  const owner = canEditBase(b), mod = isModOf(b);
+  const tool = (label, fn, two) => { const x = el("span", "modbtn", label); x.setAttribute("role", "button"); if (two) twoTap(x, two, fn); else x.addEventListener("click", (e) => { e.stopPropagation(); fn(); }); return x; };
+  ppl.forEach((p) => { const r = rowFor(p), isOwn = p.code === (b.owner || ""), adm = isAdminOf(b, p.code), nm = r.querySelector(".tx b");
+    if (nm && isOwn) nm.append(el("small", "ownertag", "owner")); else if (nm && adm) nm.append(el("small", "ownertag admintag", "🛡️ admin"));
+    r.querySelector(".tx").append(badgeLine(p.code));
+    if (mod && !isOwn && (!adm || owner)) { const tb = el("div", "modbar");
+      if (owner) tb.append(tool(adm ? "Remove admin" : "🛡️ Make admin", async () => { if (!live()) { toast("Sign in to manage members"); return; } await CVSocial.setRole(id, p.code, adm ? "member" : "admin").then(() => toast(adm ? "@" + p.code + " is no longer an admin" : "@" + p.code + " is now an admin"), liveErr); modRefresh(); }));
+      tb.append(tool("Remove", async () => { if (!live()) { toast("Sign in to manage members"); return; } await CVSocial.removeMember(id, p.code).then(() => toast("@" + p.code + " removed"), liveErr); modRefresh(); }, "Tap again to remove"));
+      tb.append(tool("🚫 Ban", () => banUser(b, p.code), "Tap again to ban"));
+      r.querySelector(".tx").append(tb); }
+    rows.push([badgesOf(d, p.code).pts + (isOwn ? 1e6 : adm ? 5e5 : 0), r]); });
   rows.sort((x, y) => y[0] - x[0]).forEach(([, r]) => main.append(r));
   if (!rows.length) main.append(el("div", "empty", "No members yet."));
+  if (mod && live()) { const banned = await CVSocial.bans(id); if (banned.length) { main.append(el("div", "sec", "Banned · " + banned.length));
+    banned.forEach((c) => { const r = el("div", "row"); const tx = el("div", "tx"); tx.append(el("b", "", "@" + c)); const u = el("button", "mini ghost", "Unban"); u.type = "button";
+      u.addEventListener("click", async () => { await CVSocial.unban(id, c).then(() => toast("@" + c + " can join again"), liveErr); render(); }); r.append(tx, u); main.append(r); }); } }
 }
 
 /* ---------- base chat ----------
@@ -1999,7 +2049,7 @@ function render() {
   document.body.classList.toggle("redpg", tab === "red");   // Code Red has no Code Base / Code Name tabs (owner, 8 Dec 2026 10:09)
   document.body.classList.toggle("softpg", /^base\/(bases|discover|crew|messages)$/.test(h));
   $("tCodebase").classList.toggle("has", totalUnread() > 0 || !!(live() && CVSocial.unreadDms().length));
-  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (/^b\/.+\/members$/.test(h)) renderMembers(main, h.slice(2, -8)); else if (/^b\/.+\/t\/\d+$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)$/); renderThread(main, m_[1], +m_[2]); } else if (/^b\/.+\/(new|poll)$/.test(h)) { const m_ = h.match(/^b\/(.+)\/(new|poll)$/); renderNewThread(main, m_[1], m_[2] === "poll"); } else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
+  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (/^b\/.+\/members$/.test(h)) renderMembers(main, h.slice(2, -8)); else if (/^b\/.+\/t\/\d+\/edit$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)\/edit$/); renderNewThread(main, m_[1], false, +m_[2]); } else if (/^b\/.+\/t\/\d+$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)$/); renderThread(main, m_[1], +m_[2]); } else if (/^b\/.+\/(new|poll)$/.test(h)) { const m_ = h.match(/^b\/(.+)\/(new|poll)$/); renderNewThread(main, m_[1], m_[2] === "poll"); } else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
   else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else if (h === "base/messages") renderMessages(main); else if (h === "base/bases") renderMyBases(main); else if (h.startsWith("room/")) renderHomeRoom(main, h.slice(5)); else renderHomeRoom(main);
 }
 $("tCodebase").addEventListener("click", () => go("base")); $("tMe").addEventListener("click", () => go("me"));

@@ -36,7 +36,7 @@
         rest("people?select=user_id,code,pic,bio,ig,dm,allows,visibility,slabs,thumbs,updated_at&limit=2000"),
         rest("follows?select=follower,followee"),
         rest("bases?select=*&order=created_at.desc&limit=500"),
-        rest("base_members?select=base_id,user_id,code&limit=5000"),
+        rest("base_members?select=*&limit=5000"),
         rest("base_keys?select=base_id,key"),
         rest("dms?select=id,from_id,to_id,text,at&order=at.desc&limit=500"),
       ]);
@@ -70,6 +70,7 @@
   function bases() {
     return S.bases.map((b) => ({ id: b.id, name: b.name, about: b.about, visibility: b.visibility, color: b.color, icon: b.icon, pic: b.pic, theme: b.theme, pinned: b.pinned || null, key: S.keys[b.id] || "",
       mine: b.created_by === S.uid, owner: codeOf(b.created_by), members: S.members.filter((m) => m.base_id === b.id && m.user_id !== S.uid).map((m) => m.code || codeOf(m.user_id)).filter(Boolean),
+      admins: S.members.filter((m) => m.base_id === b.id && m.role === "admin").map((m) => m.code || codeOf(m.user_id)).filter(Boolean),
       chat: (S.msgs[b.id] || []).map((m) => ({ id: m.id, from: m.code, text: m.text, at: m.at })), live: true }));
   }
   const myBaseIds = () => S.members.filter((m) => m.user_id === S.uid).map((m) => m.base_id);
@@ -116,6 +117,17 @@
   }
   async function newThread(id, title, body, myCode, options) { const row = { base_id: id, user_id: S.uid, code: myCode, title, body }; if (options && options.length) { row.kind = "poll"; row.options = options; }
     const r = await rest("base_threads", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify(row) }); return r && r[0]; }
+  // moderation (owner, 9 Dec 2026)
+  async function editThread(tid, title, body) { await rest("base_threads?id=eq." + tid, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ title, body, edited_at: new Date().toISOString() }) }); }
+  async function deleteThread(tid) { await rest("base_threads?id=eq." + tid, { method: "DELETE" }); }
+  async function editComment(cid, text) { await rest("thread_comments?id=eq." + cid, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ text, edited_at: new Date().toISOString() }) }); }
+  async function deleteComment(cid) { await rest("thread_comments?id=eq." + cid, { method: "DELETE" }); }
+  async function setRole(id, code, role) { const u = uidFor(code); if (!u) throw new Error("no such person"); await rest("base_members?base_id=eq." + q(id) + "&user_id=eq." + u, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ role }) });
+    S.members.forEach((m) => { if (m.base_id === id && m.user_id === u) m.role = role; }); }
+  async function removeMember(id, code) { const u = uidFor(code); if (!u) throw new Error("no such person"); await rest("base_members?base_id=eq." + q(id) + "&user_id=eq." + u, { method: "DELETE" }); S.members = S.members.filter((m) => !(m.base_id === id && m.user_id === u)); }
+  async function ban(id, code) { const u = uidFor(code); if (!u) throw new Error("no such person"); await rest("base_bans", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ base_id: id, user_id: u, code, by_id: S.uid }) }); await removeMember(id, code).catch(() => {}); }
+  async function unban(id, code) { const u = uidFor(code); if (!u) throw new Error("no such person"); await rest("base_bans?base_id=eq." + q(id) + "&user_id=eq." + u, { method: "DELETE" }); }
+  async function bans(id) { const r = await rest("base_bans?select=code,user_id,at&base_id=eq." + q(id)).catch(() => []); return (r || []).map((x) => x.code || codeOf(x.user_id)); }
   async function pollVote(id, threadId, myCode, choice) {
     await rest("poll_votes?thread_id=eq." + threadId + "&user_id=eq." + S.uid, { method: "DELETE" });
     await rest("poll_votes", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ base_id: id, thread_id: threadId, user_id: S.uid, code: myCode, choice }) });
@@ -216,5 +228,5 @@
   }
 
   window.CVSocial = { S, load, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
-    publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf, threads, newThread, comment, vote, pollVote };
+    publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf, threads, newThread, comment, vote, pollVote, editThread, deleteThread, editComment, deleteComment, setRole, removeMember, ban, unban, bans };
 })();

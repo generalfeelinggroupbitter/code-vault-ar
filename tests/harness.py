@@ -51,7 +51,7 @@ def token(uid):
 
 class FakeSupabase:
     def __init__(self):
-        self.db = {k: [] for k in ["profiles", "slabs", "posts", "people", "follows", "bases", "base_members", "base_keys", "base_messages", "dms", "base_threads", "thread_comments", "thread_votes", "poll_votes"]}
+        self.db = {k: [] for k in ["profiles", "slabs", "posts", "people", "follows", "bases", "base_members", "base_keys", "base_messages", "dms", "base_threads", "thread_comments", "thread_votes", "poll_votes", "base_bans"]}
         self.files = {}
         self.ids = itertools.count(1)
 
@@ -59,6 +59,9 @@ class FakeSupabase:
         a = req.headers.get("authorization", "")[7:]
         try: return json.loads(base64.urlsafe_b64decode(a.split(".")[1] + "==").decode())["sub"]
         except Exception: return None
+
+    def _owner(self, b, u): return any(x["id"] == b and x["created_by"] == u for x in self.db["bases"])
+    def _mod(self, b, u): return self._owner(b, u) or any(m["base_id"] == b and m["user_id"] == u and m.get("role") == "admin" for m in self.db["base_members"])
 
     def _member(self, b, u): return any(m["base_id"] == b and m["user_id"] == u for m in self.db["base_members"])
 
@@ -69,6 +72,7 @@ class FakeSupabase:
         if t == "base_keys": return any(b["id"] == row["base_id"] and b["created_by"] == u for b in self.db["bases"])
         if t == "base_messages": return self._member(row["base_id"], u)
         if t == "dms": return row["from_id"] == u or row["to_id"] == u
+        if t == "base_bans": return self._mod(row["base_id"], u) or row["user_id"] == u
         if t in ("base_threads", "thread_comments", "thread_votes", "poll_votes"): return self._member(row["base_id"], u) or any(b["id"] == row["base_id"] and b["visibility"] == "public" for b in self.db["bases"])
         return True
 
@@ -130,7 +134,11 @@ class FakeSupabase:
                 if t == "follows":
                     if r["follower"] != me: return route.fulfill(status=403, body="policy")
                     if any(f["follower"] == r["follower"] and f["followee"] == r["followee"] for f in rows): continue
+                if t == "base_bans":
+                    if not self._mod(r["base_id"], me) or self._owner(r["base_id"], r["user_id"]): return route.fulfill(status=403, body="policy")
+                    if any(x["base_id"] == r["base_id"] and x["user_id"] == r["user_id"] for x in rows): continue
                 if t == "base_members":
+                    if any(x["base_id"] == r["base_id"] and x["user_id"] == me for x in self.db.get("base_bans", [])): return route.fulfill(status=403, body="policy")
                     b = next(b for b in self.db["bases"] if b["id"] == r["base_id"])
                     if r["user_id"] != me or not (b["visibility"] == "public" or b["created_by"] == me): return route.fulfill(status=403, body="policy")
                     if self._member(r["base_id"], me): continue
@@ -153,10 +161,18 @@ class FakeSupabase:
             return route.fulfill(status=201, body=json.dumps(ret) if "representation" in req.headers.get("prefer", "") else "")
         if m == "PATCH":
             body = json.loads(req.post_data)
-            for r in self._filter(rows, qs): r.update(body)
+            for r in self._filter(rows, qs):
+                if t in ("base_threads", "thread_comments") and r.get("user_id") != me: return route.fulfill(status=403, body="policy")
+                if t == "base_members" and not self._owner(r["base_id"], me): return route.fulfill(status=403, body="policy")
+                r.update(body)
             return route.fulfill(status=204, body="")
         if m == "DELETE":
-            dead = self._filter(rows, qs); self.db[t] = [r for r in rows if r not in dead]
+            dead = self._filter(rows, qs)
+            for r in dead:
+                if t in ("base_threads", "thread_comments") and r.get("user_id") != me and not self._mod(r["base_id"], me): return route.fulfill(status=403, body="policy")
+                if t == "base_members" and r["user_id"] != me and (not self._mod(r["base_id"], me) or self._owner(r["base_id"], r["user_id"]) or (r.get("role") == "admin" and not self._owner(r["base_id"], me))): return route.fulfill(status=403, body="policy")
+                if t == "base_bans" and not self._mod(r["base_id"], me): return route.fulfill(status=403, body="policy")
+            self.db[t] = [r for r in rows if r not in dead]
             return route.fulfill(status=204, body="")
         return route.fulfill(status=405, body="")
 
