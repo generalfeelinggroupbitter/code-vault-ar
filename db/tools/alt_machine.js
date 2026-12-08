@@ -29,6 +29,13 @@
     if (wn.norarity !== /no rarity/.test(n)) return false;
     if (wn.reverse !== /reverse/.test(n)) return false;
     if (wn.holo && !/holo/.test(n)) return false;
+    // 8 Dec 20:40: lookalikes Alt mixes into the results: other languages, stamp / error variants, Base Set 2, other sets
+    const id = card.id.toLowerCase();
+    for (const w of ["italian", "german", "french", "spanish", "portuguese", "korean", "chinese", "dutch", "polish", "grey stamp", "gray stamp", "thin stamp", "error", "no symbol", "staff", "prerelease", "w stamp", "promo", "base set 2", "legendary collection", "1st edition r", "holo r "])
+      if (n.includes(w) && !id.includes(w.replace(/ /g, "-"))) return false;
+    if (/ r #/.test(n) && !/-r-/.test(id)) return false;
+    const set = (id.match(/(?:japanese-)?(base-set|jungle|fossil|team-rocket|gym-heroes|gym-challenge|neo-genesis|neo-discovery|neo-revelation|neo-destiny)/) || [])[1];
+    if (set) { const sw = set.replace(/-/g, " "); if (!(n.includes(sw) || (set === "base-set" && /pokemon (game|base)\b/.test(n)))) return false; }
     return true; };
   let frame = document.getElementById("cvMachineFrame");
   if (!frame) { frame = document.createElement("iframe"); frame.id = "cvMachineFrame"; frame.style.cssText = "position:fixed;left:0;top:0;width:1280px;height:900px;opacity:0.01;pointer-events:none;z-index:-1;"; document.body.append(frame); }
@@ -52,6 +59,7 @@
       .forEach((t) => (grp[g(t)] = grp[g(t)] || []).push(t.date.slice(2).replace(/-/g, "") + ":" + Math.round(+t.price) + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a")));
     const pp = [...pop].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return name(co, parseFloat(gn)) + ":" + n; });
     return { title: doc.title.replace(/ \| Alt$/, ""), sales: out.size, rows: Object.entries(grp).map(([k, v]) => k + "=" + v.join(",")).concat(pp.length ? ["POP=" + pp.join(",")] : []).join(";") }; };
+  M._match = (name, id) => matches(name, { id }, want(id));   // for testing
   M.status = () => (M.running ? "RUNNING" : "STOPPED") + " | done " + M.done.length + " | failed " + M.fail.length + " | left " + M.queue.length + (M.now ? " | now " + M.now : "") + (M.fail.length ? " | last fail: " + M.fail[M.fail.length - 1].id + " (" + M.fail[M.fail.length - 1].why + ")" : "");
   M.stop = () => { M.queue = []; return M.status(); };
   M.take = async (n = 10) => { const part = M.done.splice(0, n), json = JSON.stringify(part);
@@ -69,6 +77,7 @@
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
           else for (const q of [c.q, c.q.replace(/\bbase set\b/, "game")].filter((x, k, a) => a.indexOf(x) === k)) {
             await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
+            await sleep(2500);   // let every result's name arrive before matching
             cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(10000);
             if (cands.length) break; }
           if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(10000); continue; }
