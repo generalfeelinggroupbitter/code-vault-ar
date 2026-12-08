@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3011 cards, 53792 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3014 cards, 53812 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19825,6 +19825,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 4 sales, newest 2026-10-12 at $255
 - **BGS 8**: 4 sales, newest 2026-09-17 at $101
 
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Jolteon #162 Holo
+`jolteon-japanese-diamond-pearl-dawn-dash-holo-162` · checked 2026-12-08 · -
+
+- **PSA 10**: 4 sales, newest 2026-08-24 at $186
+- **PSA 9**: 2 sales, newest 2026-10-11 at $59
+
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon 1st Edition Holo
 `leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
 
@@ -19893,6 +19899,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-15 at $45
 - **CGC 8.5**: 1 sale, newest 2026-10-09 at $10
 - **BGS 9**: 1 sale, newest 2026-12-05 at $36
+
+## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit 1st Edition Vaporeon #160 Holo
+`vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160` · checked 2026-12-08 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-23 at $170
+- **PSA 9**: 3 sales, newest 2026-11-03 at $51
+- **PSA 8**: 1 sale, newest 2026-06-09 at $40
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Blaziken #307 1st Edition Holo
 `blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307` · checked 2026-12-08 · -
@@ -19972,6 +19985,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-07 at $810
 - **PSA 9**: 1 sale, newest 2026-11-25 at $120
+
+## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Vaporeon #160 Holo
+`vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160` · checked 2026-12-08 · -
+
+- **PSA 10**: 4 sales, newest 2026-10-12 at $995
+- **PSA 9**: 1 sale, newest 2026-02-10 at $26
+- **PSA 8**: 1 sale, newest 2026-10-15 at $30
 
 ## 2007 Pokémon Japanese Diamond & Pearl Promo Winter Challenge Infernape Lv.X #71 Holo
 `infernape-lv-x-japanese-diamond-pearl-winter-challenge-promo-71` · checked 2026-12-07 · -

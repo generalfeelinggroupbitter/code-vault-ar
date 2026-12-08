@@ -1,0 +1,60 @@
+{
+ "id": "vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160",
+ "name": "2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Vaporeon #160 Holo",
+ "game": "pokemon",
+ "lang": "jp",
+ "nonHolo": false,
+ "match": [
+  "VAPOREON",
+  "JAPANESE",
+  "MOONLIT PURSUIT"
+ ],
+ "not": [
+  "SIGNED",
+  "AUTO",
+  "1ST EDITION"
+ ],
+ "certs": {},
+ "searched": [
+  "Alt"
+ ],
+ "asOf": "2026-12-08",
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 995,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-03-17",
+   "g": "PSA 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-03-04",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (buy now)"
+  },
+  {
+   "d": "2026-02-10",
+   "g": "PSA 9",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ]
+}
