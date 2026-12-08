@@ -3288,3 +3288,11 @@ magneton-japanese-fossil-82-holo | ONEREAD-DONE | 2026-12-09 | replaced 14 sales
 slowpoke-japanese-fossil-79 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 54 from Alt; pop 18 grades
 butterfree-japanese-jungle-12 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 50 from Alt; pop 32 grades
 poke-ball-japanese-jungle | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 37 from Alt; pop 30 grades
+moltres-fossil-unlimited-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 275 from Alt; pop 53 grades
+lapras-fossil-unlimited-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 353 from Alt; pop 54 grades
+hitmonlee-japanese-fossil-106-holo | ONEREAD-DONE | 2026-12-09 | replaced 15 sales of the last 12 months with 194 from Alt; pop 46 grades
+tentacool-japanese-fossil-72 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 32 from Alt; pop 17 grades
+kabutops-fossil-unlimited-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 263 from Alt; pop 50 grades
+muk-fossil-unlimited-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 285 from Alt; pop 50 grades
+omanyte-japanese-fossil-138 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 75 from Alt; pop 33 grades
+hitmonlee-fossil-unlimited-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 228 from Alt; pop 52 grades
