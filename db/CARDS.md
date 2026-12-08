@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 87147 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 87699 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3417,24 +3417,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-01-11 at $114
 
 ## 1997 Pokémon Japanese Fossil Moltres #146 Holo
-`moltres-japanese-fossil-146-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`moltres-japanese-fossil-146-holo` · checked 2026-12-08 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/6c05f94e-9b6b-42c9-a50a-9ab52454b2c4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-02 at $1,000
-- **PSA 9**: 8 sales, newest 2026-12-02 at $113
-- **PSA 8**: 7 sales, newest 2026-12-02 at $70
-- **PSA 7**: 2 sales, newest 2026-11-26 at $49
-- **PSA 6**: 1 sale, newest 2026-11-18 at $34
-- PSA 5: *none found*
-- PSA 4: *none found*
-- **PSA 3**: 2 sales, newest 2026-11-27 at $21
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 2 sales, newest 2026-11-18 at $244
-- **CGC 9**: 1 sale, newest 2026-08-17 at $51
-- **CGC 7**: 1 sale, newest 2026-11-22 at $31
-- **Raw**: 5 sales, newest 2026-11-28 at $81
-- **CGC 6.5**: 1 sale, newest 2026-11-22 at $31
-- **CGC Authentic**: 1 sale, newest 2026-12-02 at $29
+- **PSA 10**: 15 sales, newest 2026-12-05 at $1,200
+- **PSA 9**: 16 sales, newest 2026-12-04 at $113
+- **PSA 8**: 16 sales, newest 2026-12-07 at $75
+- **PSA 7**: 16 sales, newest 2026-12-07 at $58
+- **PSA 6**: 8 sales, newest 2026-11-18 at $34
+- **PSA 5**: 6 sales, newest 2026-12-06 at $16
+- **PSA 4**: 2 sales, newest 2026-09-27 at $34
+- **PSA 3**: 3 sales, newest 2026-12-06 at $23
+- **PSA 2**: 1 sale, newest 2026-02-10 at $25
+- **PSA 1**: 5 sales, newest 2026-11-26 at $40
+- **CGC 10**: 10 sales, newest 2026-12-02 at $179
+- **CGC 9.5**: 3 sales, newest 2026-11-01 at $81
+- **CGC 9**: 15 sales, newest 2026-11-26 at $85
+- **CGC 8.5**: 15 sales, newest 2026-11-08 at $62
+- **CGC 8**: 7 sales, newest 2026-12-01 at $70
+- **CGC 7**: 7 sales, newest 2026-12-02 at $25
+- **BGS 9**: 2 sales, newest 2026-07-11 at $114
+- **BGS 8.5**: 3 sales, newest 2026-12-01 at $68
+- **CGC 2.5**: 1 sale, newest 2026-11-10 at $13
+- **CGC 3.5**: 3 sales, newest 2026-09-11 at $15
+- **CGC 4**: 1 sale, newest 2026-03-30 at $17
+- **CGC 4.5**: 3 sales, newest 2026-11-01 at $19
+- **CGC 5**: 1 sale, newest 2026-10-25 at $23
+- **CGC 5.5**: 5 sales, newest 2026-11-11 at $20
+- **CGC 6**: 2 sales, newest 2026-11-08 at $18
+- **CGC 6.5**: 4 sales, newest 2026-11-22 at $31
+- **CGC 7.5**: 6 sales, newest 2026-11-29 at $57
+- **CGC Authentic**: 5 sales, newest 2026-12-02 at $29
+- **TAG**: 1 sale, newest 2026-04-09 at $17
 
 ## 1997 Pokémon Japanese Fossil Muk #89 Holo
 `muk-japanese-fossil-89-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
@@ -8368,14 +8381,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-16 at $576
 
 ## 1999 Pokémon Fossil 1st Edition Hypno #8/62 Holo
-`hypno-fossil-1st-edition-holo-8` · checked 2026-12-03 · Alt, Fanatics
+`hypno-fossil-1st-edition-holo-8` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/cbe8f9b8-f72f-4f5f-9b2a-70fe93a4f408/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $2,100
-- **PSA 9**: 1 sale, newest 2026-11-16 at $324
-- **PSA 8**: 1 sale, newest 2026-12-01 at $126
-- **PSA 5**: 1 sale, newest 2026-11-23 at $35
-- **CGC 10**: 1 sale, newest 2026-11-16 at $564
-- **CGC 7**: 1 sale, newest 2026-11-27 at $45
+- **PSA 10**: 12 sales, newest 2026-11-29 at $2,318
+- **PSA 9**: 15 sales, newest 2026-12-02 at $305
+- **PSA 8**: 12 sales, newest 2026-12-06 at $120
+- **PSA 7**: 12 sales, newest 2026-11-22 at $100
+- **PSA 6**: 15 sales, newest 2026-11-25 at $73
+- **PSA 5**: 7 sales, newest 2026-11-22 at $35
+- **PSA 4**: 1 sale, newest 2026-07-02 at $40
+- **PSA 3**: 4 sales, newest 2026-07-27 at $23
+- **PSA 2**: 1 sale, newest 2026-07-09 at $150
+- **PSA 1**: 3 sales, newest 2026-11-29 at $109
+- **CGC 10**: 14 sales, newest 2026-11-16 at $470
+- **CGC 9.5**: 4 sales, newest 2026-10-18 at $234
+- **CGC 9**: 16 sales, newest 2026-11-16 at $103
+- **CGC 8.5**: 16 sales, newest 2026-11-18 at $120
+- **CGC 8**: 6 sales, newest 2026-09-02 at $99
+- **CGC 7**: 2 sales, newest 2026-11-27 at $45
+- **BGS 9.5**: 3 sales, newest 2026-10-29 at $444
+- **BGS 9**: 4 sales, newest 2026-11-24 at $177
+- **BGS 8.5**: 12 sales, newest 2026-11-08 at $135
+- **BGS 8**: 1 sale, newest 2026-08-10 at $82
+- **CGC 3**: 1 sale, newest 2026-11-01 at $45
+- **CGC 4**: 1 sale, newest 2026-01-07 at $15
+- **CGC 5**: 1 sale, newest 2026-05-24 at $42
+- **CGC 5.5**: 1 sale, newest 2026-06-12 at $33
+- **CGC 6.5**: 3 sales, newest 2026-06-15 at $36
+- **CGC 7.5**: 9 sales, newest 2026-11-29 at $97
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-04-20 at $2,001
+- **PSA 7.5**: 1 sale, newest 2026-11-06 at $140
+- **PSA 8.5**: 1 sale, newest 2026-11-04 at $138
 
 ## 1999 Pokémon Fossil 1st Edition Kabutops #9/62 Holo
 `kabutops-fossil-1st-edition-holo-9` · checked 2026-12-03 · Alt, Fanatics
@@ -8492,21 +8529,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-02-01 at $145
 
 ## 1999 Pokémon Fossil Unlimited Aerodactyl #1/62 Holo
-`aerodactyl-fossil-unlimited-holo-1` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Heritage
+`aerodactyl-fossil-unlimited-holo-1` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Heritage, https://alt.xyz/itm/d00c5d46-8543-4241-8b1f-97015ed34bba/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $1,260
-- **PSA 9**: 2 sales, newest 2026-11-30 at $115
-- **PSA 8**: 4 sales, newest 2026-12-01 at $92
-- **PSA 7**: 2 sales, newest 2026-12-02 at $50
-- **PSA 6**: 2 sales, newest 2025-08-03 at $30
-- **PSA 5**: 1 sale, newest 2026-11-19 at $35
-- **PSA 4**: 6 sales, newest 2026-11-05 at $30
-- **PSA 3**: 1 sale, newest 2025-09-07 at $23
+- **PSA 10**: 11 sales, newest 2026-11-29 at $1,260
+- **PSA 9**: 16 sales, newest 2026-11-29 at $115
+- **PSA 8**: 15 sales, newest 2026-12-04 at $90
+- **PSA 7**: 15 sales, newest 2026-12-03 at $51
+- **PSA 6**: 18 sales, newest 2026-12-07 at $42
+- **PSA 5**: 16 sales, newest 2026-11-26 at $50
+- **PSA 4**: 16 sales, newest 2026-11-05 at $30
+- **PSA 3**: 8 sales, newest 2026-07-28 at $55
 - PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 1 sale, newest 2023-09-23 at $275
-- **BGS 8.5**: 2 sales, newest 2026-08-19 at $42
-- **BGS 7.5**: 1 sale, newest 2024-04-11 at $160
+- **PSA 1**: 14 sales, newest 2026-11-29 at $48
+- **CGC 10**: 6 sales, newest 2026-10-02 at $400
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $144
+- **CGC 9**: 16 sales, newest 2026-12-05 at $212
+- **CGC 8.5**: 15 sales, newest 2026-11-25 at $77
+- **CGC 8**: 14 sales, newest 2026-12-01 at $70
+- **CGC 7**: 11 sales, newest 2026-11-15 at $26
+- **BGS 9.5**: 1 sale, newest 2026-10-18 at $385
+- **BGS 9**: 3 sales, newest 2026-09-23 at $83
+- **BGS 8.5**: 6 sales, newest 2026-11-08 at $46
+- **BGS 8**: 4 sales, newest 2026-12-04 at $70
+- **BGS 6**: 1 sale, newest 2026-01-26 at $16
+- **BGS 6.5**: 1 sale, newest 2026-02-13 at $99
+- **BGS 7.5**: 3 sales, newest 2026-08-23 at $37
+- **BGS Authentic**: 1 sale, newest 2026-11-29 at $31
+- **CGC 3.5**: 1 sale, newest 2026-11-08 at $13
+- **CGC 5**: 5 sales, newest 2026-11-23 at $25
+- **CGC 5.5**: 5 sales, newest 2026-11-01 at $18
+- **CGC 6**: 4 sales, newest 2026-09-27 at $25
+- **CGC 6.5**: 7 sales, newest 2026-11-11 at $18
+- **CGC 7.5**: 14 sales, newest 2026-12-03 at $45
+- **CGC Authentic**: 13 sales, newest 2026-09-27 at $29
+- **PSA 3.5**: 1 sale, newest 2026-10-25 at $40
+- **PSA 8.5**: 1 sale, newest 2026-10-14 at $80
+- **PSA Authentic**: 1 sale, newest 2026-08-10 at $74
+- **SGC 7**: 1 sale, newest 2026-09-20 at $10
 
 ## 1999 Pokémon Fossil Unlimited Articuno #2/62 Holo
 `articuno-fossil-unlimited-holo-2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)

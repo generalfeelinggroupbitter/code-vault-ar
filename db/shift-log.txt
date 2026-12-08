@@ -9,3 +9,4 @@
 13:46Z | 14:11Z | 24 | 9 saved (6+3), 2 MACHINE-FAIL | STOPPED BECAUSE: owner stop switch (24 min worked)
 21:57 | 22:20 | 23 | 0 cards saved (3 read by machine but the batch was lost: my take() call timed out in the browser, so the text never reached me; 1 MACHINE-FAIL) | STOPPED BECAUSE: 25 minutes up (machine very slow ~4 min/card; waited ~6 min for stop switch at start). NOTE: never call stop()+wait+take() in one javascript call, it times out at 45 s and take() drains the cards.
 22:26 | 22:50 | 24 | 11 | STOPPED BECAUSE: 25 minutes up (machine very slow ~2 min/card; 3 MACHINE-FAIL)
+22:56 | 23:51 | 54 | 35 | STOPPED BECAUSE: 55 minutes up

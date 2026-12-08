@@ -3255,3 +3255,26 @@ ditto-japanese-fossil-132-holo | ONEREAD-DONE | 2026-12-08 | replaced 41 sales o
 haunter-japanese-fossil-93-holo | ONEREAD-DONE | 2026-12-08 | replaced 25 sales of the last 12 months with 188 from Alt; pop 45 grades
 raichu-japanese-fossil-26-holo | ONEREAD-DONE | 2026-12-08 | replaced 41 sales of the last 12 months with 176 from Alt; pop 45 grades
 articuno-japanese-fossil-144-holo | ONEREAD-DONE | 2026-12-08 | replaced 33 sales of the last 12 months with 229 from Alt; pop 45 grades
+hypno-fossil-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 180 from Alt; pop 40 grades
+moltres-japanese-fossil-146-holo | ONEREAD-DONE | 2026-12-08 | replaced 45 sales of the last 12 months with 180 from Alt; pop 45 grades
+aerodactyl-fossil-unlimited-holo-1 | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 257 from Alt; pop 47 grades
+jolteon-jungle-unlimited-holo-4 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+mr-mime-jungle-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+goldeen-japanese-jungle-118 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+jigglypuff-japanese-jungle-39 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+victreebel-jungle-unlimited-holo-14 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+kangaskhan-jungle-unlimited-holo-5 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+clefable-jungle-unlimited-holo-1 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+gengar-fossil-1st-edition-holo-5 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+articuno-fossil-1st-edition-holo-2 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+gengar-japanese-fossil-94-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+kabutops-fossil-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+hitmonlee-fossil-1st-edition-holo-7 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+articuno-fossil-unlimited-holo-2 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+aerodactyl-fossil-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+haunter-fossil-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+lapras-japanese-fossil-131-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+muk-fossil-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+hypno-japanese-fossil-97-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+zapdos-japanese-fossil-145-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+magneton-fossil-1st-edition-holo-11 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
