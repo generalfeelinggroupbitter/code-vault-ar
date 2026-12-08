@@ -3291,28 +3291,6 @@ dark-gyarados-team-rocket-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replace
 rocket-s-sneak-attack-team-rocket-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 155 from Alt; pop 38 grades
 team-rockets-moltres-ex-destined-rivals-special-illustration-rare-229 | ONEREAD-DONE | 2026-12-09 | replaced 34 sales of the last 12 months with 174 from Alt; pop 32 grades
 dark-blastoise-team-rocket-unlimited-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 318 from Alt; pop 53 grades
-blastoise-base-set-2-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-gyarados-base-set-2-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-zapdos-base-set-2-holo-20 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-mewtwo-base-set-2-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-nidoking-base-set-2-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-charizard-team-rocket-test-print-4-16-spectratech | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-charizard-team-rocket-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-blastoise-team-rocket-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-gyarados-team-rocket-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-alakazam-team-rocket-unlimited-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-dragonite-team-rocket-1st-edition-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-arbok-team-rocket-1st-edition-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-here-comes-team-rocket-team-rocket-1st-edition-holo-15 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-charizard-team-rocket-unlimited-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-wobbuffet-ar-japanese-glory-of-team-rocket-103 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-raichu-team-rocket-1st-edition-holo-83 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-team-rockets-nidoking-ex-destined-rivals-special-illustration-rare-233 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-mewtwo-ex-sar-japanese-glory-of-team-rocket-125 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-team-rockets-crobat-ex-destined-rivals-special-illustration-rare-234 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-machamp-team-rocket-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-hypno-team-rocket-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 dark-magneton-team-rocket-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 189 from Alt; pop 44 grades
 dark-slowbro-team-rocket-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 209 from Alt; pop 40 grades
 dark-weezing-team-rocket-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 186 from Alt; pop 38 grades
@@ -3325,16 +3303,6 @@ gengar-fossil-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales 
 articuno-fossil-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 82 sales of the last 12 months with 255 from Alt; pop 47 grades
 gengar-japanese-fossil-94-holo | ONEREAD-DONE | 2026-12-09 | replaced 111 sales of the last 12 months with 330 from Alt; pop 52 grades
 kabutops-fossil-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 233 from Alt; pop 47 grades
-vaporeon-japanese-jungle-134-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-marowak-japanese-jungle-105 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-jolteon-jungle-unlimited-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-jigglypuff-japanese-jungle-39 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-victreebel-jungle-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-kangaskhan-jungle-unlimited-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-clefable-jungle-unlimited-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-hitmonlee-fossil-1st-edition-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-articuno-fossil-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-aerodactyl-fossil-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 haunter-fossil-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 222 from Alt; pop 41 grades
 lapras-japanese-fossil-131-holo | ONEREAD-DONE | 2026-12-09 | replaced 27 sales of the last 12 months with 179 from Alt; pop 40 grades
 zapdos-japanese-fossil-145-holo | ONEREAD-DONE | 2026-12-09 | replaced 22 sales of the last 12 months with 204 from Alt; pop 45 grades
@@ -3351,38 +3319,6 @@ dark-dugtrio-team-rocket-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced
 dark-golbat-team-rocket-unlimited-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 161 from Alt; pop 43 grades
 weezing-ar-japanese-glory-of-team-rocket-105 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 110 from Alt; pop 25 grades
 sabrina-s-gengar-gym-heroes-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 10 sales of the last 12 months with 237 from Alt; pop 35 grades
-muk-fossil-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-hypno-japanese-fossil-97-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-muk-japanese-fossil-89-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-mysterious-fossil-legendary-collection-reverse-holo-109 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-gastly-japanese-fossil-92 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-raichu-fossil-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-magneton-fossil-unlimited-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-golem-japanese-fossil-76 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-moltres-ex-sar-japanese-glory-of-team-rocket-124 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-dark-raichu-team-rocket-unlimited-holo-83 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-dark-weezing-team-rocket-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-team-rockets-mewtwo-ex-sv-black-star-promo-205-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-mewtwo-ex-ur-japanese-glory-of-team-rocket-130 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-here-comes-team-rocket-japanese-rocket-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-nidoking-ex-sar-japanese-glory-of-team-rocket-126 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-meowth-ar-japanese-glory-of-team-rocket-109 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-erika-s-dragonair-gym-heroes-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-erika-s-clefable-gym-heroes-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-erika-s-vileplume-gym-heroes-1st-edition-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-erika-gym-heroes-1st-edition-holo-16 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-blaine-s-moltres-gym-heroes-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-lt-surge-s-fearow-gym-heroes-1st-edition-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-erika-s-dragonair-gym-heroes-unlimited-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-misty-gym-heroes-1st-edition-holo-18 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-brock-gym-heroes-1st-edition-holo-15 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-misty-s-seadra-gym-heroes-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-lt-surge-s-magneton-gym-heroes-unlimited-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
-lt-surge-s-magneton-gym-heroes-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
 rocket-s-moltres-gym-heroes-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 152 from Alt; pop 29 grades
 brock-s-rhydon-gym-heroes-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 158 from Alt; pop 30 grades
 sabrina-s-gengar-gym-heroes-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 365 from Alt; pop 52 grades
@@ -3406,17 +3342,6 @@ blaine-s-charizard-gym-challenge-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | 
 misty-s-golduck-gym-challenge-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 146 from Alt; pop 36 grades
 rocket-s-mewtwo-gym-challenge-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 263 from Alt; pop 50 grades
 lt-surge-s-raichu-gym-challenge-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 136 from Alt; pop 35 grades
-rocket-s-scyther-gym-heroes-unlimited-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-misty-s-seadra-gym-heroes-unlimited-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-brock-gym-heroes-unlimited-holo-15 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-erika-s-vileplume-gym-heroes-unlimited-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-blaine-s-arcanine-gym-challenge-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-koga-s-beedrill-gym-challenge-unlimited-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-giovanni-s-nidoking-gym-challenge-1st-edition-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-brock-s-ninetales-gym-challenge-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-lt-surge-s-raichu-gym-challenge-unlimited-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-giovanni-s-persian-gym-challenge-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-koga-s-ditto-gym-challenge-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
 giovanni-s-machamp-gym-challenge-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 143 from Alt; pop 37 grades
 koga-s-beedrill-gym-challenge-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 129 from Alt; pop 33 grades
 sabrina-gym-challenge-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 105 from Alt; pop 32 grades
@@ -3440,17 +3365,6 @@ meganium-neo-genesis-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 
 jumpluff-neo-genesis-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 136 from Alt; pop 36 grades
 feraligatr-neo-genesis-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 193 from Alt; pop 40 grades
 typhlosion-neo-genesis-unlimited-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 181 from Alt; pop 47 grades
-giovanni-s-gyarados-gym-challenge-unlimited-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-misty-s-golduck-gym-challenge-unlimited-holo-12 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-lugia-neo-genesis-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-pichu-neo-genesis-1st-edition-holo-12 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-heracross-neo-genesis-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-lugia-neo-genesis-unlimited-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-ampharos-neo-genesis-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-typhlosion-neo-genesis-1st-edition-holo-18 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-kingdra-neo-genesis-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-skarmory-neo-genesis-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-togetic-neo-genesis-1st-edition-holo-16 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 steelix-neo-genesis-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 153 from Alt; pop 39 grades
 meganium-neo-genesis-unlimited-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 143 from Alt; pop 43 grades
 bellossom-neo-genesis-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 157 from Alt; pop 41 grades
@@ -3459,26 +3373,6 @@ azumarill-neo-genesis-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 
 meganium-neo-genesis-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 166 from Alt; pop 42 grades
 pichu-neo-genesis-unlimited-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 196 from Alt; pop 46 grades
 feraligatr-neo-genesis-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 139 from Alt; pop 45 grades
-pichu-japanese-neo-genesis-holo-172 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-typhlosion-japanese-neo-genesis-holo-157 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-slowking-japanese-neo-genesis-holo-199 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-togetic-japanese-neo-genesis-holo-176 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-kingdra-japanese-neo-genesis-holo-230 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-azumarill-japanese-neo-genesis-holo-184 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-heracross-japanese-neo-genesis-holo-214 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-feraligatr-japanese-neo-genesis-holo-160 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-ampharos-japanese-neo-genesis-holo-181 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-skarmory-japanese-neo-genesis-holo-227 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-meganium-japanese-neo-genesis-holo-154 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-celebi-japanese-neo-genesis-holo-251 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-forretress-japanese-neo-genesis-holo-205 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-bellossom-japanese-neo-genesis-holo-182 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-raichu-japanese-neo-genesis-holo-26 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-kingdra-neo-genesis-unlimited-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-steelix-japanese-neo-genesis-holo-208 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-espeon-neo-discovery-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-scizor-neo-discovery-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-espeon-neo-discovery-unlimited-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 slowking-neo-genesis-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 215 from Alt; pop 47 grades
 feraligatr-neo-genesis-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 141 from Alt; pop 45 grades
 tyranitar-neo-discovery-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 136 from Alt; pop 39 grades
@@ -3499,20 +3393,6 @@ wobbuffet-neo-discovery-unlimited-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced
 ho-oh-neo-revelation-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 168 from Alt; pop 45 grades
 ampharos-neo-revelation-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 111 from Alt; pop 33 grades
 delibird-neo-revelation-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 55 from Alt; pop 33 grades
-umbreon-neo-discovery-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-houndoom-neo-discovery-unlimited-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-kabutops-neo-discovery-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-poliwrath-neo-discovery-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-unown-a-neo-discovery-1st-edition-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-wobbuffet-neo-discovery-1st-edition-holo-16 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-forretress-neo-discovery-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-scizor-neo-discovery-unlimited-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-magnemite-neo-discovery-unlimited-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-suicune-neo-revelation-1st-edition-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-celebi-neo-revelation-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-shining-gyarados-neo-revelation-1st-edition-holo-65 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-entei-neo-revelation-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-shining-magikarp-neo-revelation-1st-edition-holo-66 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
 houndoom-neo-revelation-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 161 from Alt; pop 38 grades
 misdreavus-neo-revelation-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 112 from Alt; pop 30 grades
 blissey-neo-revelation-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 117 from Alt; pop 39 grades
@@ -3536,14 +3416,3 @@ dark-gengar-neo-destiny-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 
 dark-porygon2-neo-destiny-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 79 from Alt; pop 30 grades
 dark-feraligatr-neo-destiny-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 83 from Alt; pop 30 grades
 shining-noctowl-neo-destiny-1st-edition-holo-110 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 102 from Alt; pop 36 grades
-raikou-neo-revelation-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-shining-gyarados-neo-revelation-unlimited-holo-65 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-houndoom-neo-revelation-unlimited-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-entei-neo-revelation-unlimited-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-blissey-neo-revelation-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-shining-charizard-neo-destiny-1st-edition-holo-107 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-espeon-neo-destiny-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-shining-raichu-neo-destiny-1st-edition-holo-111 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-shining-mewtwo-neo-destiny-unlimited-holo-109 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-typhlosion-neo-destiny-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-shining-raichu-neo-destiny-unlimited-holo-111 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
