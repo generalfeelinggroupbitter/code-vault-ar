@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57790 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 57791 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2304,12 +2304,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Zapdos #145 Holo
-`zapdos-japanese-base-set-no-rarity-145-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/12a97ece-261a-417e-af0b-a8ea3426da1d/external
+`zapdos-japanese-base-set-no-rarity-145-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/12a97ece-261a-417e-af0b-a8ea3426da1d/external, https://alt.xyz/itm/5505198a-57eb-4f4a-ae22-1af8874cb192/external
 
 - PSA 10: *none found*
 - **PSA 9**: 2 sales, newest 2026-08-20 at $4,400
 - **PSA 8**: 15 sales, newest 2026-11-01 at $4,680
-- **PSA 7**: 4 sales, newest 2026-08-06 at $900
+- **PSA 7**: 5 sales, newest 2026-08-06 at $900
 - **PSA 6**: 5 sales, newest 2026-10-12 at $749
 - **PSA 5**: 10 sales, newest 2026-11-07 at $560
 - **PSA 4**: 10 sales, newest 2026-11-04 at $499

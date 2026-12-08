@@ -287,6 +287,12 @@
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
+   "d": "2026-02-12",
+   "g": "PSA 7",
+   "usd": 1500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-02-11",
    "g": "PSA 8",
    "usd": 1692,
@@ -375,7 +381,8 @@
   "eBay (3-year)",
   "Alt",
   "Goldin",
-  "https://alt.xyz/itm/12a97ece-261a-417e-af0b-a8ea3426da1d/external"
+  "https://alt.xyz/itm/12a97ece-261a-417e-af0b-a8ea3426da1d/external",
+  "https://alt.xyz/itm/5505198a-57eb-4f4a-ae22-1af8874cb192/external"
  ],
  "searched": [
   "Alt",
@@ -420,8 +427,56 @@
    142
   ],
   [
+   "PSA 7.5",
+   1
+  ],
+  [
+   "PSA 7",
+   57
+  ],
+  [
+   "PSA 6",
+   47
+  ],
+  [
+   "PSA 5",
+   42
+  ],
+  [
+   "PSA 4",
+   43
+  ],
+  [
+   "PSA 3",
+   27
+  ],
+  [
+   "PSA 2",
+   20
+  ],
+  [
+   "PSA 1.5",
+   2
+  ],
+  [
+   "PSA 1",
+   27
+  ],
+  [
+   "PSA Authentic",
+   2
+  ],
+  [
    "BGS 8",
    2
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "BGS 5",
+   1
   ],
   [
    "CGC Pristine 10",
