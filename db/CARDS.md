@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 58774 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 58851 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1432,21 +1432,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-05-30 at $46
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Gust of Wind
-`gustofwind-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
+`gustofwind-japanese-base-set-no-rarity` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/4cdd987a-318e-467b-aab9-658bea9b9d40/external
 
-- **PSA 10**: 3 sales, newest 2026-11-02 at $2,760
-- **PSA 9**: 2 sales, newest 2026-09-28 at $222
-- PSA 8: *none found*
-- **PSA 7**: 1 sale, newest 2023-07-21 at $16
-- PSA 6: *none found*
+- **PSA 10**: 23 sales, newest 2026-12-07 at $170
+- **PSA 9**: 11 sales, newest 2026-12-05 at $50
+- **PSA 8**: 3 sales, newest 2026-10-04 at $19
+- **PSA 7**: 2 sales, newest 2026-05-18 at $12
+- **PSA 6**: 2 sales, newest 2026-07-27 at $22
 - PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
-- **CGC 9**: 1 sale, newest 2026-10-13 at $155
+- **CGC 10**: 8 sales, newest 2026-11-21 at $59
+- **CGC 9**: 9 sales, newest 2026-11-10 at $14
+- **CGC 8.5**: 8 sales, newest 2026-11-10 at $7
+- **CGC 8**: 13 sales, newest 2026-11-27 at $11
+- **CGC 7**: 1 sale, newest 2026-11-11 at $4
+- **BGS 9**: 2 sales, newest 2026-01-21 at $25
 - Raw: *none found*
-- **CGC 6.5**: 1 sale, newest 2026-11-24 at $45
+- **CGC 6**: 1 sale, newest 2026-09-02 at $13
+- **CGC 7.5**: 2 sales, newest 2026-11-27 at $6
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Gyarados #130 Holo
 `gyarados-japanese-base-set-no-rarity-130-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/3f389b33-a1b7-48f4-b855-a22ce8409da5/external
