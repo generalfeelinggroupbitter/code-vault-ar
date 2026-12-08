@@ -3089,3 +3089,5 @@ clefairydoll-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 
 doublecolorlessenergy-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 9 from Alt; pop 11 grades
 metapod-japanese-base-set-no-rarity-11 | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 35 from Alt; pop 13 grades
 computersearch-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 11 from Alt; pop 13 grades
+pokemonflute-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 24 from Alt; pop 10 grades
+professoroak-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 28 from Alt; pop 20 grades

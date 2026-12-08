@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 62309 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 62348 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2109,12 +2109,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-04 at $69
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pokémon Flute
-`pokemonflute-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
+`pokemonflute-japanese-base-set-no-rarity` · checked 2026-12-08 · Alt, Goldin, https://alt.xyz/itm/422c41cb-298d-4cf9-925a-e3ee4b87e5bc/external
 
-- **PSA 9**: 4 sales, newest 2026-10-13 at $699
-- **PSA 8**: 3 sales, newest 2026-11-22 at $121
-- **PSA 7**: 1 sale, newest 2026-09-26 at $104
-- **CGC 7**: 1 sale, newest 2026-10-07 at $90
+- **PSA 10**: 1 sale, newest 2026-07-11 at $612
+- **PSA 9**: 9 sales, newest 2026-10-13 at $699
+- **PSA 8**: 9 sales, newest 2026-11-22 at $121
+- **PSA 7**: 3 sales, newest 2026-09-26 at $104
+- **PSA 5**: 2 sales, newest 2026-04-12 at $16
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Pokémon Trader
 `pokemontrader-japanese-base-set-no-rarity` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/87f8703a-b215-4b83-bcb8-f3f7ef1fea6f/external
@@ -2224,12 +2225,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-25 at $86
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Professor Oak
-`professoroak-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
+`professoroak-japanese-base-set-no-rarity` · checked 2026-12-08 · Alt, Goldin, https://alt.xyz/itm/b43658bb-005b-4e38-8361-db809191082b/external
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $550
-- **PSA 8**: 1 sale, newest 2026-09-08 at $250
-- **PSA 7**: 1 sale, newest 2026-09-30 at $125
+- **PSA 9**: 9 sales, newest 2026-10-21 at $629
+- **PSA 8**: 9 sales, newest 2026-09-08 at $250
+- **PSA 7**: 2 sales, newest 2026-09-30 at $125
+- **PSA 6**: 1 sale, newest 2026-10-29 at $37
+- **PSA 5**: 1 sale, newest 2026-06-01 at $74
+- **CGC 9**: 1 sale, newest 2026-01-01 at $46
+- **CGC 8.5**: 2 sales, newest 2026-03-15 at $158
+- **CGC 4**: 1 sale, newest 2026-07-28 at $12
 - **CGC 6**: 1 sale, newest 2026-10-10 at $77
+- **CGC 6.5**: 1 sale, newest 2026-11-24 at $89
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Raichu #026 Holo
 `raichu-japanese-base-set-no-rarity-26-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/453bf08b-6f3f-46d0-9f8e-992c192e277f/external
