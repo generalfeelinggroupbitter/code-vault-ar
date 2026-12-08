@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3047 cards, 56619 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3048 cards, 56674 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22302,6 +22302,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 7 sales, newest 2026-11-30 at $715
 - **BGS 8**: 1 sale, newest 2026-10-06 at $875
 - **PSA 8.5**: 2 sales, newest 2026-11-29 at $1,050
+
+## 2010 Pokémon HeartGold & SoulSilver Triumphant Rapidash #8 Holo
+`rapidash-heartgold-soulsilver-triumphant-8-holo` · checked 2026-12-08 · -
+
+- **PSA 10**: 7 sales, newest 2026-11-18 at $3,550
+- **PSA 9**: 20 sales, newest 2026-11-01 at $255
+- **PSA 8**: 9 sales, newest 2026-10-08 at $100
+- **CGC 10**: 3 sales, newest 2026-10-15 at $650
+- **CGC 9.5**: 3 sales, newest 2026-09-30 at $119
+- **CGC 9**: 7 sales, newest 2026-10-18 at $92
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $45
+- **CGC 8**: 2 sales, newest 2026-10-13 at $50
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $360
+- **BGS 9**: 1 sale, newest 2026-05-12 at $50
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted #10 Umbreon Cracked Ice Holo
 `umbreon-undaunted-cracked-ice-holo-10` · checked 2026-12-08 · -

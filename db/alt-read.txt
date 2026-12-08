@@ -2945,3 +2945,16 @@ magnezone-heartgold-soulsilver-triumphant-96-holo | CGC 8 | ALT-READ | 2026-12-0
 magnezone-heartgold-soulsilver-triumphant-96-holo | CGC 8.5 | ALT-READ | 2026-12-08
 magnezone-heartgold-soulsilver-triumphant-96-holo | CGC 9.5 | ALT-READ | 2026-12-08
 magnezone-heartgold-soulsilver-triumphant-96-holo | ALT-DONE | 2026-12-08 (new card; all PSA, BGS, CGC chips on the Alt listing read)
+rapidash-heartgold-soulsilver-triumphant-8-holo | PSA 10 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | PSA 9 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | PSA 8 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | BGS 9.5 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | BGS 9 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | BGS 8.5 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | BGS 8 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | CGC 10 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | CGC 9.5 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | CGC 9 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | CGC 8.5 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | CGC 8 | ALT-READ | 2026-12-08
+rapidash-heartgold-soulsilver-triumphant-8-holo | ALT-DONE | 2026-12-08 (new card; all PSA, BGS, CGC chips on the Alt listing read)
