@@ -28,7 +28,7 @@
   const want = (id, nm = "") => { const t = id.toLowerCase().split("-"); const nums = t.filter((x) => /^h?\d+$/.test(x)); const num = nums.length ? nums[nums.length - 1].replace(/^(h?)0*(\d)/, "$1$2") : undefined;
     const words = t.filter((x) => !/^h?\d+$/.test(x) && !OPT.has(x) && x.length > 1);
     return { num, words, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
-  const ALIAS = { base: /\b(base|game)\b/, set: /\b(set|game)\b/, rocket: /\brocket/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
+  const ALIAS = { base: /\b(base|game|basic|expansion pack)\b/, set: /\b(set|game|basic|expansion pack)\b/, rocket: /\brocket/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
   const matches = (name, card, wn) => { const n = " " + name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['\u2019]/g, "").replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#]+/g, " ") + " ";
     if (wn.num && /#/.test(n)) { const m = wn.num.match(/^(h?)(\d+)$/); if (!new RegExp("#" + m[1] + "0*" + m[2] + "[a-z]*\\b").test(n)) return false; }
     for (const w of wn.words) { const re = ALIAS[w] || new RegExp("\\b" + w + "s?\\b"); if (!re.test(n)) return false; }
@@ -37,7 +37,7 @@
     if (wn.japanese !== /japanese/.test(n)) return false;
     if (wn.norarity !== /no rarity/.test(n)) return false;
     if (wn.reverse !== /reverse/.test(n)) return false;
-    if (wn.holo && !wn.reverse && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration)\b/.test(n)) return false;
+    if (wn.holo && !wn.reverse && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos)\b/.test(n)) return false;
     const id = card.id.toLowerCase();
     for (const w of ["italian", "german", "french", "spanish", "portuguese", "korean", "chinese", "dutch", "polish", "grey stamp", "gray stamp", "thin stamp", "error", "no symbol", "staff", "prerelease", "w stamp", "promo", "base set 2", "legendary collection", "1st edition r", "holo r "])
       if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-"))) return false;
