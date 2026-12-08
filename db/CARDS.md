@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54862 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54904 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19274,9 +19274,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-18 at $91
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Jumpluff #11 Holo
-`jumpluff-secret-wonders-holo-11` · checked 2026-12-07 · -
+`jumpluff-secret-wonders-holo-11` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $11,622
+- **PSA 10**: 4 sales, newest 2026-11-15 at $9,900
+- **PSA 9**: 6 sales, newest 2026-09-29 at $350
+- **PSA 8**: 9 sales, newest 2026-11-28 at $45
+- **PSA 7**: 1 sale, newest 2026-01-21 at $9
+- **CGC 9**: 4 sales, newest 2026-12-06 at $186
+- **CGC 8.5**: 1 sale, newest 2026-08-20 at $7
+- **CGC 8**: 1 sale, newest 2026-01-16 at $20
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Jumpluff #11 Reverse Holo
 `jumpluff-secret-wonders-reverse-holo-11` · checked 2026-12-08 · -
@@ -20661,9 +20667,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-25 at $500
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Reverse Holo
-`claydol-great-encounters-reverse-holo-15` · checked 2026-12-07 · -
+`claydol-great-encounters-reverse-holo-15` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $1,525
+- **PSA 10**: 10 sales, newest 2026-10-15 at $1,525
+- **PSA 9**: 1 sale, newest 2026-10-29 at $223
+- **CGC 10**: 2 sales, newest 2026-10-02 at $69
+- **CGC 9**: 3 sales, newest 2026-10-04 at $13
+- **CGC 8**: 1 sale, newest 2026-09-13 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $99
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai #3 Holo
 `darkrai-great-encounters-holo-3` · checked 2026-12-07 · -

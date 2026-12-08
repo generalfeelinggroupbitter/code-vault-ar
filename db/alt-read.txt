@@ -2560,3 +2560,25 @@ swampert-great-encounters-holo-9 | CGC 9 | ALT-READ | 2026-12-08
 swampert-great-encounters-holo-9 | CGC 8.5 | ALT-READ | 2026-12-08
 swampert-great-encounters-holo-9 | CGC 8 | ALT-READ | 2026-12-08
 swampert-great-encounters-holo-9 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read; Unpaid/Relisted rows excluded)
+jumpluff-secret-wonders-holo-11 | PSA 10 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | PSA 9 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | PSA 8 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | PSA 7 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | BGS 9 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | CGC 10 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | CGC 9.5 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | CGC 9 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | CGC 8.5 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | CGC 8 | ALT-READ | 2026-12-08
+jumpluff-secret-wonders-holo-11 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read; Relisted/Listing Price rows excluded)
+claydol-great-encounters-reverse-holo-15 | PSA 10 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | PSA 9 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | BGS 8 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | CGC Pristine 10 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | CGC 10 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | CGC 9.5 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | CGC 9 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | CGC 8.5 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | CGC 8 | ALT-READ | 2026-12-08
+claydol-great-encounters-reverse-holo-15 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on the Alt research page; Relisted rows excluded)
+claydol-great-encounters-holo-15 | NOTE | 2026-12-08 Alt has no listing for the plain 2008 holo (search shows only reverse holo, foreign and Celebrations/Crosshatch prints); not done
