@@ -736,3 +736,69 @@ RESTART (owner 7 Dec 2026 15:21): START OVER FROM THE VERY FIRST SET with the Al
 
 SHIFT 7 Dec 14:30-14:55 SGT (:13 Miner, Priority 11 Base Set era): 10 cards PSA-complete (Alt full for nidoking-1st PSA 10/9/8/7; eBay 3-yr for the rest): nidoking-1st-11, magneton-1st-9, blastoise-1st-2, ninetales-1st-12, blastoise-shadowless-2, ninetales-shadowless-12, venusaur-shadowless-15, nidoking-shadowless-11, vaporeon-jungle-12, gengar-fossil-5, dark-dragonite-rocket-5. NOT done on any: Alt page read for lower grades, BGS/CGC. Tips: Alt search needs the URL twice (first load drops query); eBay research page + a small JS filter is fast (see /tmp helpers not kept). Next: raichu-base-set-2-16, alakazam base sets, koga's beedrill gym challenge.
 SHIFT 7 Dec 14:53-15:17 SGT (owner test shift, Priority 10/11): 22 cards PSA-complete via eBay 3-yr per grade (no Alt this shift: Alt page lacks chips below PSA 8 and costs far more context): raichu-base-set-2-16, alakazam-base-set-2-1, alakazam-shadowless-1, alakazam/blastoise/gyarados/mewtwo/zapdos/nidoking/poliwrath unlimited, poliwrath/zapdos shadowless, aerodactyl-fossil, flareon/pinsir/snorlax/electrode jungle. Next: gym challenge (koga's beedrill, lt surge's raichu), team rocket dark alakazam/gyarados/charizard, gym heroes sabrina's gengar, base set 2 ninetales/poliwrath/charizard/blastoise, gyarados/clefairy shadowless, then Alt/BGS/CGC passes for the owner cards.
+================ THE MACHINE: THIS IS NOW THE METHOD (owner, 8 Dec 2026 20:10) ================
+The machine reads the cards from Alt by itself inside ONE browser tab; you only start it, collect small packed batches and save them.
+Tested 8 Dec: 8 Jungle cards in about 4 minutes, all saved with sales and population. Use this instead of steps 1-5 below.
+ M1. Take the lock (ONE MINER AT A TIME below), git pull --rebase, then: python3 db/tools/stop_check.py
+     STOP SWITCH (owner, 8 Dec 21:55): if stop_check.py or apply_batch.py ever prints STOP SWITCH IS ON, do exactly what it says and end the shift. If it prints WAIT, sleep 60 and run it again until it says carry on (never open Alt before that).
+ M2. In the shell: python3 db/tools/machine_queue.py 60   -> one line of JSON (the next 60 cards).
+ M3. preview_start https://alt.xyz/browse , wait 5 s, then in javascript_tool run this ONE line:
+       first get the exact version in the shell:  git rev-parse HEAD   (GitHub serves "main" from a cache that can be minutes old;
+       the 20:46 shift ran an old machine because of that), then run, with <SHA> replaced by that value:
+       (0,eval)(await (await fetch("https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/<SHA>/db/tools/alt_machine.js")).text())
+     then:  cvMachine.start(<the JSON from M2>)
+ M4. Every 4 minutes: cvMachine.status(). When "done" is 8 or more: r = await cvMachine.take(8); r.text
+     Write that text EXACTLY into /tmp/batch.txt (cat > /tmp/batch.txt <<'EOF' ... EOF), then:
+       python3 db/tools/apply_batch.py @/tmp/batch.txt
+     If it says BATCH TEXT DAMAGED, the copy went wrong: tell the owner in the shift log, do not guess.
+     Then commit (db/cards, db/index.json, db/CARDS.md, db/alt-read.txt, db/strays-to-check.txt) and push.
+ M5. Cards the machine could not do (cvMachine.fail): at the end append one line each to db/alt-read.txt:
+       <card id> | MACHINE-FAIL | <date> | <reason>     (they are skipped next time and the owner checks them)
+ M6. (Never put stop(), a wait and take() in ONE javascript call: it times out after 45 s and the batch is lost. One call each.)
+     At 23 minutes: cvMachine.stop(), wait for the card in hand, take and save the rest, write the shift log, close the tab, release the lock.
+Never print a card file or the batch text again after saving. Strays are listed by apply_batch: name them in your summary.
+=================================================================================================
+
+SAVE MEMORY (owner, 8 Dec 2026 19:40: shifts were ending after ~8 cards because memory filled up). Every card must cost as little as possible:
+  - Load the reader with the one line in step 2, never paste the file.
+  - Never take screenshots and never use get_page_text / read_page on Alt pages, unless the reader itself fails on that card.
+  - To find a card on Alt's search page, use the find tool for the exact card (e.g. "1st Edition Machamp #8 result link"), not the whole page text.
+  - Never print a card file, git diff or long command output; add "| tail -2" to long commands.
+
+SHIFT LOG (owner, 8 Dec 2026 19:35): as the LAST thing before you end (also when you end early), append one line to db/shift-log.txt and push it:
+  <start HH:MM> | <end HH:MM> | <minutes> | <cards done> | STOPPED BECAUSE: <reason, in plain words, e.g. "my context is nearly full", "25 minutes up", "Alt blocked">
+If you feel your context getting full, write the log line FIRST, then end.
+
+ONE MINER AT A TIME (owner, 8 Dec 2026 18:44): before any work, run this in the shell:
+  if [ -f /tmp/miner_lock_v2 ] && [ $(( $(date +%s) - $(cat /tmp/miner_lock_v2) )) -lt 1680 ]; then echo "ANOTHER SHIFT IS RUNNING"; else date +%s > /tmp/miner_lock_v2; echo "LOCK TAKEN"; fi
+If it prints ANOTHER SHIFT IS RUNNING, the previous shift is finishing: wait 60 seconds and run the same check again, up to 8 times. Start as soon as it prints LOCK TAKEN. Only if it is still running after 8 tries, end with STOPPED BECAUSE: another shift is running. At the end of your shift run: rm -f /tmp/miner_lock_v2
+
+THE ONE RULE + THE ONE-READ METHOD (owner, 8 Dec 2026 13:12: "yes and we start from the very beginning"). There are no other rules in this file. Older notes are in db/sweep-notes-archive.txt: do NOT read or follow them.
+
+WHAT TO COLLECT: only the LAST 12 MONTHS of completed sales, ALL FROM ALT, for every PSA, BGS and CGC grade. Only if Alt has no sales at all for a card, look on Heritage or Goldin (then eBay).
+
+WHY THE NEW METHOD: tested by the manager on 8 Dec on the Japanese No Rarity Charizard. Reading the card's OWN sales-history page as data gives every grade in one go (about 30 s a card instead of 2-3 min) and it can't mix in another card. The old way mixed about 240 regular Japanese Base Charizard PSA 9 sales ($2-3K) into the No Rarity Charizard (real PSA 9s: $80K-$156K).
+
+ORDER OF WORK: START FROM THE VERY BEGINNING. Work db/first-sets-queue.txt from the TOP (Japanese Base Set No Rarity Charizard first), one card after another. A card is DONE only with a line '<card id> | ONEREAD-DONE | <date>' in db/alt-read.txt AFTER the "RESTART MARKER 2026-12-08 13:20" line. Before every card: `grep -c '^<card id> | ONEREAD-DONE' db/alt-read.txt`; 1 or more = skip it. (ALT-DONE lines from before do NOT count: every card is redone with this method.) When the queue is finished, go on with the rest of db/cards set by set, then the 7 unswept sets (`python3 db/tools/dbtool.py sets-next 7`).
+
+HOW, PER CARD (one tab, one card at a time):
+ 1. Find the card's OWN sales-history page on Alt: https://alt.xyz/itm/<id>/external . If the card file's "sources" already has one, use it. Otherwise search https://alt.xyz/browse?query=<year set pokemon number> (wait ~6 s) and open a result for the exact card; if its page has no POP REPORT / RECENT TRANSACTIONS (a shop listing), try another result or add /external. Shop listing pages have no sales: never read those.
+ 2. Wait ~5 s, then run THIS ONE LINE in javascript_tool (it loads the reader from GitHub, so you never paste the long file; saves memory, owner 8 Dec 19:40):
+    await new Promise(r=>setTimeout(r,3000)); (0,eval)(await (await fetch("https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/main/db/tools/alt_oneread.js",{cache:"no-store"})).text())
+    (Only if that fails, paste db/tools/alt_oneread.js as before.)
+ 3. CHECK "title" is EXACTLY your card: set, number, No Rarity vs rarity symbol, 1st Edition vs Unlimited vs Shadowless, holo vs reverse, language. If not, go back to step 1. Never save another card's sales.
+ 4. CAP (owner, 8 Dec 2026 18:33): the 16 newest sales PER GRADE, which is what Alt shows on the page without clicking. Do NOT open chips, VIEW ALL or SHOW MORE any more; "busy" is always empty. The reader and the save step trim to 16 per grade for you.
+ 4b. POPULATION (owner, 8 Dec 14:12): the reader also returns Alt's PSA/BGS/CGC pop as POP entries inside "rows". Pass "rows" UNCHANGED to the save step: it stores the pop for you (this is the one exception to "never touch pop"; PopPop is switched off (owner, 8 Dec 14:12): this is now the only way pop gets saved).
+ 5. Save: `python3 db/tools/apply_oneread.py <card id> "<rows>" "<the /external url>"`. It REPLACES the card's last-12-months sales with Alt's (this cleans out wrong-card sales) and writes the ONEREAD-DONE line.
+ 5b. STRAYS (owner, 8 Dec 2026 18:39): if the save step prints "STRAYS TO CHECK WITH THE OWNER", those sales look like a different item (fake slab, keychain, another card). Keep them saved, do NOT delete or edit them yourself: the owner decides. Commit db/strays-to-check.txt with the card and list every stray in your <routine_summary> under "STRAYS FOR THE OWNER".
+ 6. `python3 db/tools/dbtool.py list` then `python3 db/tools/dbtool.py validate` (must print ok). Commit db/index.json with the card.
+ If javascript_tool returns nothing: do NOT stop the shift; fall back to the old way for that card (chip, VIEW ALL, read the panel; db/tools/alt_read.js + ingest_alt.py) and note it in the summary.
+
+SAVING RULES: every completed sale in the window is kept, however high or low (auction, buy now, accepted best offer). Relisted / Listing Price and Pending rows are not sales (Alt marks them in its data; the reader leaves them out). Never touch "pop" or "story".
+
+PUSH SAFETY: after every 3 cards: commit, `git pull --rebase`, `git push`, then `git status -sb` must NOT say 'ahead'. If the pull conflicts on db/CARDS.md or db/index.json: take either side, then rerun `python3 db/tools/dbtool.py list` and commit.
+
+SUMMARY must say: cards ONEREAD-DONE (ids), seconds per card on average, busy grades opened, wrong-card sales removed (the "replaced X with Y" lines), any card where the title did not match or the reader failed.
+
+SHIFT LOG (newest last):
+8 Dec shift (Miner, :45): done doduo-84, potion, fireenergy, electabuzz-125 (all No Rarity Symbol pages), clefairy-35-holo, nidoking-34-holo. LESSONS: (1) Alt has SEPARATE pages for "No Rarity Symbol" and the rarity-symbol print: search "pokemon japanese basic <name> no rarity symbol" (sometimes titled "Base Japanese #84 Doduo"); check pop is small (No Rarity PSA 10 pop is tens, not hundreds). Doduo and Potion were first saved from the rarity-symbol page by mistake and redone with --again. (2) Alt calls the Japanese Base Set "Expansion Pack" on some pages. (3) 1st Edition Charizard has NO /external page, only shop listings and /sold pages; the /sold page (https://alt.xyz/itm/<id>/sold) mixes other cards' sales (PSA 10 at $1,750, BGS 10 at $15): NOT SAVED, charizard-base-set-1st-edition-holo-4 still open. Needs the manager's decision. (4) Busy grades with no chip (PSA 7 and lower on big cards) can only give the newest 16.
