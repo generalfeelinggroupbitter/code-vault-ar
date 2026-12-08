@@ -3104,3 +3104,6 @@ superpotion-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 5
 pidgey-japanese-base-set-no-rarity-16 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 152 from Alt; pop 35 grades
 machamp-japanese-base-set-68-holo | ONEREAD-DONE | 2026-12-08 | replaced 11 sales of the last 12 months with 280 from Alt; pop 44 grades
 kadabra-japanese-base-set-no-rarity-64 | ONEREAD-DONE | 2026-12-08 | replaced 33 sales of the last 12 months with 127 from Alt; pop 36 grades
+maintenance-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 26 from Alt; pop 11 grades
+fullheal-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 33 from Alt; pop 28 grades
+switch-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 82 from Alt; pop 26 grades
