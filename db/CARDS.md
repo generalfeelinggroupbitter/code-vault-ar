@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57505 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 57451 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -648,36 +648,56 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-28 at $108
 
 ## 1996 Pokémon Japanese Base Set Blastoise #009 Holo
-`blastoise-japanese-base-set-9-holo` · checked 2026-12-07 · Alt, Fanatics Collect, eBay (3-year), Heritage
+`blastoise-japanese-base-set-9-holo` · checked 2026-12-08 · Alt, Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/df4fc291-d239-4987-93a9-cafab83c6a19/external
 
-- **PSA 10**: 80 sales, newest 2026-12-06 at $4,911
-- **PSA 9**: 215 sales, newest 2026-12-06 at $445
-- **PSA 8**: 136 sales, newest 2026-12-06 at $204
-- **PSA 7**: 1 sale, newest 2026-11-16 at $180
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- **PSA 3**: 2 sales, newest 2026-11-13 at $99
-- **PSA 2**: 1 sale, newest 2026-11-26 at $99
-- PSA 1: *none found*
-- **CGC 10**: 12 sales, newest 2026-11-09 at $1,200
+- **PSA 10**: 53 sales, newest 2026-12-06 at $4,911
+- **PSA 9**: 54 sales, newest 2026-12-06 at $340
+- **PSA 8**: 52 sales, newest 2026-12-04 at $300
+- **PSA 7**: 14 sales, newest 2026-11-22 at $174
+- **PSA 6**: 14 sales, newest 2026-11-15 at $108
+- **PSA 5**: 15 sales, newest 2026-12-02 at $105
+- **PSA 4**: 14 sales, newest 2026-10-11 at $65
+- **PSA 3**: 15 sales, newest 2026-11-13 at $99
+- **PSA 2**: 14 sales, newest 2026-11-25 at $99
+- **PSA 1**: 15 sales, newest 2026-11-26 at $100
+- **CGC 10**: 12 sales, newest 2026-11-04 at $1,525
 - **CGC 9.5**: 8 sales, newest 2026-10-18 at $325
-- **CGC 9**: 17 sales, newest 2026-11-29 at $255
+- **CGC 9**: 18 sales, newest 2026-11-29 at $255
 - **CGC 8.5**: 10 sales, newest 2026-12-03 at $148
-- **CGC 8**: 11 sales, newest 2026-12-06 at $120
-- **CGC 7**: 1 sale, newest 2026-11-30 at $120
-- **BGS 9.5**: 9 sales, newest 2026-11-12 at $908
-- **BGS 9**: 17 sales, newest 2026-12-05 at $201
-- **BGS 8.5**: 14 sales, newest 2026-11-15 at $270
+- **CGC 8**: 12 sales, newest 2026-12-03 at $128
+- **CGC 7**: 12 sales, newest 2026-11-30 at $120
+- **BGS 9.5**: 10 sales, newest 2026-11-12 at $908
+- **BGS 9**: 18 sales, newest 2026-12-05 at $201
+- **BGS 8.5**: 13 sales, newest 2026-11-15 at $270
 - **BGS 8**: 3 sales, newest 2026-07-02 at $150
-- **Raw**: 2 sales, newest 2026-11-30 at $108
-- **CGC 2.5**: 1 sale, newest 2026-11-05 at $48
-- **CGC 5.5**: 2 sales, newest 2026-11-16 at $74
-- **CGC 6**: 1 sale, newest 2026-11-20 at $80
-- **CGC 7.5**: 1 sale, newest 2026-12-03 at $194
-- **CGC Authentic**: 1 sale, newest 2026-11-16 at $55
-- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $5,760
+- **BGS 1.5**: 1 sale, newest 2026-01-26 at $100
+- **BGS 10.5**: 2 sales, newest 2026-10-25 at $207,404
+- **BGS 3**: 1 sale, newest 2026-07-18 at $63
+- **BGS 4**: 1 sale, newest 2026-08-02 at $71
+- **BGS 5**: 2 sales, newest 2026-03-08 at $66
+- **BGS 6**: 3 sales, newest 2026-04-24 at $999
+- **BGS 7**: 2 sales, newest 2026-08-27 at $101
+- **BGS 7.5**: 5 sales, newest 2026-08-28 at $235
+- **CGC 0**: 6 sales, newest 2026-11-15 at $55
+- **CGC 1.5**: 1 sale, newest 2026-11-08 at $35
+- **CGC 10.5**: 4 sales, newest 2026-11-29 at $5,760
+- **CGC 2**: 2 sales, newest 2026-08-02 at $46
+- **CGC 2.5**: 3 sales, newest 2026-11-04 at $48
+- **CGC 3.5**: 3 sales, newest 2026-10-26 at $59
+- **CGC 4**: 4 sales, newest 2026-12-05 at $57
+- **CGC 4.5**: 7 sales, newest 2026-11-08 at $43
+- **CGC 5**: 8 sales, newest 2026-11-24 at $51
+- **CGC 5.5**: 14 sales, newest 2026-12-06 at $100
+- **CGC 6**: 9 sales, newest 2026-11-19 at $80
+- **CGC 6.5**: 14 sales, newest 2026-11-24 at $103
+- **CGC 7.5**: 14 sales, newest 2026-12-06 at $160
+- **PSA 0**: 2 sales, newest 2026-09-13 at $1,525
+- **PSA 1.5**: 3 sales, newest 2026-08-23 at $216
+- **PSA 7.5**: 1 sale, newest 2026-07-19 at $300
 - **PSA 8.5**: 1 sale, newest 2026-08-24 at $550
+- **SGC 8**: 2 sales, newest 2026-05-31 at $132
+- **SGC 8.5**: 2 sales, newest 2026-04-12 at $181
+- **TAG 10**: 1 sale, newest 2026-11-12 at $2,719
 
 ## 1996 Pokémon Japanese Base Set Chansey #113 Holo
 `chansey-japanese-base-set-113-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Heritage
