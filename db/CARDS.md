@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 62280 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 62309 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1299,9 +1299,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-01-01 at $138
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Computer Search
-`computersearch-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
+`computersearch-japanese-base-set-no-rarity` · checked 2026-12-08 · Alt, Goldin, https://alt.xyz/itm/5802e9d5-6b25-4a17-ad96-8240cc9c14dc/external
 
-- **PSA 8**: 3 sales, newest 2026-09-25 at $750
+- **PSA 10**: 1 sale, newest 2026-01-27 at $8,500
+- **PSA 9**: 1 sale, newest 2026-02-16 at $900
+- **PSA 8**: 7 sales, newest 2026-09-25 at $750
+- **PSA 7**: 1 sale, newest 2026-04-29 at $400
 - **PSA 6**: 1 sale, newest 2026-10-24 at $449
 - **CGC 3**: 1 sale, newest 2026-10-10 at $120
 
@@ -1879,16 +1882,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-04 at $32
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Metapod #011
-`metapod-japanese-base-set-no-rarity-11` · checked 2026-12-03 · Alt, Goldin, Fanatics, eBay (3-year)
+`metapod-japanese-base-set-no-rarity-11` · checked 2026-12-08 · Alt, Goldin, Fanatics, eBay (3-year), https://alt.xyz/itm/05891266-a471-4e67-af58-86fa3acde1b8/external
 
-- **PSA 10**: 2 sales, newest 2026-02-06 at $921
-- **PSA 9**: 7 sales, newest 2026-10-17 at $294
-- **PSA 8**: 2 sales, newest 2026-05-07 at $122
-- **PSA 7**: 1 sale, newest 2025-11-30 at $45
-- **PSA 6**: 1 sale, newest 2026-07-18 at $29
-- **CGC 8.5**: 2 sales, newest 2026-10-11 at $125
-- **CGC 8**: 1 sale, newest 2026-11-08 at $91
-- **CGC 5.5**: 1 sale, newest 2026-10-31 at $50
+- **PSA 10**: 5 sales, newest 2026-11-10 at $4,150
+- **PSA 9**: 17 sales, newest 2026-10-16 at $294
+- **PSA 8**: 8 sales, newest 2026-11-27 at $114
+- **PSA 7**: 3 sales, newest 2026-04-25 at $600
+- **PSA 6**: 3 sales, newest 2026-09-09 at $50
+- **PSA 4**: 2 sales, newest 2026-07-28 at $46
+- **PSA 2.5**: 1 sale, newest 2026-08-10 at $26
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Mewtwo #150 Holo
 `mewtwo-japanese-base-set-no-rarity-150-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/43c27add-f929-4695-b9f6-bdf41991d654/external

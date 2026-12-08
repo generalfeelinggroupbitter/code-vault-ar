@@ -3087,3 +3087,5 @@ ivysaur-japanese-base-set-no-rarity-2 | ONEREAD-DONE | 2026-12-08 | replaced 19 
 dragonair-japanese-base-set-no-rarity-148 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 19 from Alt; pop 12 grades
 clefairydoll-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 11 from Alt; pop 15 grades
 doublecolorlessenergy-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 9 from Alt; pop 11 grades
+metapod-japanese-base-set-no-rarity-11 | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 35 from Alt; pop 13 grades
+computersearch-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 11 from Alt; pop 13 grades
