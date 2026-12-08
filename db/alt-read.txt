@@ -3155,3 +3155,5 @@ charizard-base-set-unlimited-holo-4 | ONEREAD-DONE | 2026-12-08 | replaced 39 sa
 ninetales-base-set-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-08 | replaced 53 sales of the last 12 months with 165 from Alt; pop 38 grades
 venusaur-base-set-shadowless-holo-15 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 315 from Alt; pop 55 grades
 nidoking-base-set-shadowless-holo-11 | ONEREAD-DONE | 2026-12-08 | replaced 26 sales of the last 12 months with 206 from Alt; pop 49 grades
+mewtwo-base-set-shadowless-holo-10 | ONEREAD-DONE | 2026-12-08 | replaced 40 sales of the last 12 months with 302 from Alt; pop 57 grades
+blastoise-base-set-unlimited-holo-2 | ONEREAD-DONE | 2026-12-08 | replaced 64 sales of the last 12 months with 511 from Alt; pop 56 grades

@@ -90,3 +90,16 @@ venusaur-base-set-shadowless-holo-15 | CGC 4.5 | $74 | 2026-01-15 | Alt-reported
 nidoking-base-set-shadowless-holo-11 | PSA 2 | $46 | 2026-11-28 | Alt-reported eBay (auction) | grade median $48 | OPEN
 nidoking-base-set-shadowless-holo-11 | PSA 2 | $16 | 2026-09-08 | Alt-reported eBay (auction) | grade median $48 | OPEN
 nidoking-base-set-shadowless-holo-11 | PSA 2 | $29 | 2026-01-29 | Alt-reported eBay (auction) | grade median $48 | OPEN
+mewtwo-base-set-shadowless-holo-10 | PSA 2 | $55 | 2026-08-24 | Alt-reported eBay (auction) | grade median $64 | OPEN
+mewtwo-base-set-shadowless-holo-10 | PSA 2 | $55 | 2026-08-08 | Alt-reported eBay (auction) | grade median $64 | OPEN
+mewtwo-base-set-shadowless-holo-10 | PSA 2 | $49 | 2026-06-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $64 | OPEN
+mewtwo-base-set-shadowless-holo-10 | PSA 2 | $52 | 2026-06-21 | Alt-reported eBay (auction) | grade median $64 | OPEN
+mewtwo-base-set-shadowless-holo-10 | PSA 2 | $69 | 2026-03-28 | Alt-reported eBay (auction) | grade median $64 | OPEN
+mewtwo-base-set-shadowless-holo-10 | PSA 2 | $53 | 2026-03-15 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $64 | OPEN
+mewtwo-base-set-shadowless-holo-10 | PSA 2 | $58 | 2026-02-25 | Alt-reported eBay (auction) | grade median $64 | OPEN
+mewtwo-base-set-shadowless-holo-10 | CGC 5.5 | $35 | 2025-12-21 | Alt-reported eBay (auction) | grade median $70 | OPEN
+blastoise-base-set-unlimited-holo-2 | CGC 2 | $36 | 2026-11-22 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $36 | OPEN
+blastoise-base-set-unlimited-holo-2 | PSA 2 | $52 | 2026-11-05 | Alt-reported Alt (auction) | grade median $83 | OPEN
+blastoise-base-set-unlimited-holo-2 | PSA 2 | $60 | 2026-10-22 | Alt-reported eBay (auction) | grade median $83 | OPEN
+blastoise-base-set-unlimited-holo-2 | PSA 2 | $40 | 2026-10-15 | Alt-reported Alt (auction) | grade median $83 | OPEN
+blastoise-base-set-unlimited-holo-2 | BGS 8 | $9 | 2026-10-07 | Alt-reported Alt (auction) | grade median $268 | OPEN
