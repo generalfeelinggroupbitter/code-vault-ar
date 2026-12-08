@@ -5,7 +5,7 @@
    Shifts that start later are not affected. Exit code 3 = stop, 0 = carry on."""
 import os, subprocess, sys
 subprocess.run(["git", "fetch", "-q", "origin", "main"], capture_output=True, timeout=60)
-r = subprocess.run(["git", "show", "origin/main:db/STOP"], capture_output=True, text=True)
+r = subprocess.run(["git", "show", "FETCH_HEAD:db/STOP"], capture_output=True, text=True)
 if r.returncode != 0 and os.path.exists("db/STOP"): r = subprocess.CompletedProcess([], 0, open("db/STOP").read(), "")
 try: cutoff = int(r.stdout.split()[0]) if r.returncode == 0 else 0
 except Exception: cutoff = 0
@@ -18,7 +18,7 @@ if cutoff and start and start <= cutoff:
 # A shift that starts AFTER the switch was turned on waits until the stopped shift has written its log line (or 15 minutes have passed), so two shifts never overlap.
 import time
 if cutoff and start > cutoff and time.time() - cutoff < 900:
-    log = subprocess.run(["git", "show", "origin/main:db/shift-log.txt"], capture_output=True, text=True).stdout
+    log = subprocess.run(["git", "show", "FETCH_HEAD:db/shift-log.txt"], capture_output=True, text=True).stdout
     if "owner stop" not in log.split(str(cutoff))[-1] and not any("owner stop" in l for l in log.splitlines()[-3:]):
         print("WAIT: the stopped shift is still finishing. Do not open Alt yet: wait 60 seconds (sleep 60) and run python3 db/tools/stop_check.py again until it says carry on.")
         sys.exit(4)
