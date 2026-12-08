@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 108444 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 110552 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -13654,11 +13654,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 2 sales, newest 2026-10-29 at $126
 
 ## 2000 Pokémon Neo Genesis Unlimited Feraligatr #4/111 Holo
-`feraligatr-neo-genesis-unlimited-holo-4` · checked 2026-12-04 · Fanatics, Goldin
+`feraligatr-neo-genesis-unlimited-holo-4` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/b4e4be0d-e6eb-46a4-9d98-a0b73770fe41/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-27 at $243
-- **PSA 8**: 1 sale, newest 2023-09-29 at $38
-- **PSA 5**: 1 sale, newest 2023-09-08 at $8
+- **PSA 10**: 6 sales, newest 2026-10-08 at $8,725
+- **PSA 9**: 16 sales, newest 2026-11-27 at $243
+- **PSA 8**: 15 sales, newest 2026-12-04 at $160
+- **PSA 7**: 14 sales, newest 2026-11-29 at $95
+- **PSA 6**: 15 sales, newest 2026-11-10 at $90
+- **PSA 5**: 11 sales, newest 2026-10-11 at $70
+- **PSA 4**: 2 sales, newest 2026-03-11 at $65
+- **PSA 3**: 3 sales, newest 2026-03-01 at $50
+- **PSA 1**: 3 sales, newest 2026-11-25 at $77
+- **CGC 10**: 2 sales, newest 2026-11-26 at $436
+- **CGC 9.5**: 3 sales, newest 2026-11-24 at $150
+- **CGC 9**: 10 sales, newest 2026-10-01 at $199
+- **CGC 8.5**: 9 sales, newest 2026-11-15 at $106
+- **CGC 8**: 4 sales, newest 2026-09-13 at $145
+- **CGC 7**: 5 sales, newest 2026-08-11 at $74
+- **BGS 9.5**: 1 sale, newest 2026-11-05 at $440
+- **BGS 9**: 1 sale, newest 2026-10-06 at $235
+- **BGS 8.5**: 3 sales, newest 2026-10-07 at $120
+- **BGS 8**: 1 sale, newest 2026-10-11 at $143
+- **BGS 1**: 1 sale, newest 2026-07-05 at $56
+- **CGC 1**: 1 sale, newest 2026-07-05 at $36
+- **CGC 4.5**: 1 sale, newest 2025-12-18 at $29
+- **CGC 5**: 3 sales, newest 2026-07-12 at $68
+- **CGC 5.5**: 4 sales, newest 2026-10-18 at $56
+- **CGC 6**: 2 sales, newest 2026-11-08 at $72
+- **CGC 6.5**: 1 sale, newest 2026-03-10 at $38
+- **CGC 7.5**: 3 sales, newest 2026-06-21 at $79
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $42
+- **SGC 7**: 1 sale, newest 2026-07-16 at $50
+- **SGC 8**: 1 sale, newest 2026-01-22 at $70
 
 ## 2000 Pokémon Neo Genesis Unlimited Feraligatr #5/111 Holo
 `feraligatr-neo-genesis-unlimited-holo-5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/052af2d8-4054-4dbc-abf1-bc5308e3c804/sold
@@ -13788,14 +13815,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-29 at $315
 
 ## 2000 Pokémon Neo Genesis Unlimited Slowking #14/111 Holo
-`slowking-neo-genesis-unlimited-holo-14` · checked 2026-12-04 · Fanatics, Goldin
+`slowking-neo-genesis-unlimited-holo-14` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/6e472d5b-25db-4614-a84f-d3a538023865/sold
 
-- **PSA 8**: 8 sales, newest 2024-01-19 at $33
-- **PSA 7**: 7 sales, newest 2026-11-30 at $106
-- **PSA 6**: 2 sales, newest 2023-06-16 at $12
-- **PSA 5**: 2 sales, newest 2026-08-17 at $31
-- **PSA 4**: 1 sale, newest 2023-06-09 at $8
-- **BGS 8.5**: 2 sales, newest 2026-08-31 at $146
+- **PSA 10**: 1 sale, newest 2026-10-25 at $40,260
+- **PSA 9**: 16 sales, newest 2026-11-30 at $700
+- **PSA 8**: 24 sales, newest 2026-12-02 at $173
+- **PSA 7**: 17 sales, newest 2026-11-29 at $106
+- **PSA 6**: 15 sales, newest 2026-12-06 at $63
+- **PSA 5**: 17 sales, newest 2026-12-01 at $75
+- **PSA 4**: 9 sales, newest 2026-11-29 at $45
+- **PSA 3**: 15 sales, newest 2026-10-28 at $70
+- **PSA 2**: 1 sale, newest 2025-12-11 at $60
+- **PSA 1**: 9 sales, newest 2026-11-02 at $110
+- **CGC 10**: 4 sales, newest 2026-11-08 at $2,150
+- **CGC 9.5**: 1 sale, newest 2025-12-22 at $199
+- **CGC 9**: 14 sales, newest 2026-11-18 at $300
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $150
+- **CGC 8**: 15 sales, newest 2026-11-18 at $125
+- **CGC 7**: 3 sales, newest 2026-12-06 at $165
+- **BGS 9.5**: 1 sale, newest 2026-10-19 at $1,063
+- **BGS 9**: 8 sales, newest 2026-10-11 at $350
+- **BGS 8.5**: 8 sales, newest 2026-11-29 at $95
+- **BGS 8**: 1 sale, newest 2026-05-03 at $60
+- **BGS 6**: 1 sale, newest 2026-04-10 at $40
+- **BGS 7.5**: 1 sale, newest 2026-08-02 at $107
+- **CGC 4**: 3 sales, newest 2026-10-08 at $38
+- **CGC 5**: 2 sales, newest 2026-09-13 at $40
+- **CGC 5.5**: 4 sales, newest 2026-11-28 at $45
+- **CGC 6**: 3 sales, newest 2026-04-02 at $26
+- **CGC 6.5**: 7 sales, newest 2026-11-15 at $40
+- **CGC 7.5**: 6 sales, newest 2026-11-23 at $66
+- **CGC Authentic**: 8 sales, newest 2026-11-08 at $40
+- **PSA 8.5**: 2 sales, newest 2026-05-29 at $188
+- **PSA Authentic**: 1 sale, newest 2026-02-11 at $400
 
 ## 2000 Pokémon Neo Genesis Unlimited Typhlosion #18/111 Holo
 `typhlosion-neo-genesis-unlimited-holo-18` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/1281773e-060a-4e45-b3ce-029b4ec86676/sold
@@ -15804,27 +15856,71 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-04-20 at $519
 
 ## 2001 Pokémon Neo Discovery 1st Edition Forretress #2/75 Holo
-`forretress-neo-discovery-1st-edition-holo-2` · checked 2026-12-04 · Fanatics, Goldin
+`forretress-neo-discovery-1st-edition-holo-2` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/622c2b4d-4d1b-407e-b963-f8d9601be5cc/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $1,710
-- **PSA 9**: 2 sales, newest 2026-06-29 at $137
-- **PSA 8**: 1 sale, newest 2023-11-03 at $32
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,680
+- **PSA 9**: 17 sales, newest 2026-10-25 at $305
+- **PSA 8**: 16 sales, newest 2026-12-04 at $71
+- **PSA 7**: 13 sales, newest 2026-11-10 at $117
+- **PSA 6**: 1 sale, newest 2026-11-21 at $110
+- **PSA 5**: 1 sale, newest 2026-10-11 at $51
+- **PSA 3**: 1 sale, newest 2026-03-02 at $24
+- **PSA 1**: 1 sale, newest 2026-07-28 at $150
+- **CGC 10**: 4 sales, newest 2026-05-07 at $350
+- **CGC 9.5**: 2 sales, newest 2026-10-18 at $216
+- **CGC 9**: 4 sales, newest 2026-09-04 at $150
+- **CGC 8.5**: 4 sales, newest 2026-11-19 at $115
+- **CGC 8**: 3 sales, newest 2026-09-12 at $109
+- **BGS 9**: 1 sale, newest 2026-07-05 at $114
+- **BGS 8.5**: 1 sale, newest 2026-05-12 at $99
+- **CGC 5.5**: 1 sale, newest 2026-06-07 at $30
+- **PSA 8.5**: 1 sale, newest 2026-03-18 at $100
 
 ## 2001 Pokémon Neo Discovery 1st Edition Hitmontop #3/75 Holo
-`hitmontop-neo-discovery-1st-edition-holo-3` · checked 2026-12-04 · Fanatics, Goldin
+`hitmontop-neo-discovery-1st-edition-holo-3` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/1475a4a9-1e93-418a-8e55-ec3b88c0851e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $7,200
-- **PSA 9**: 1 sale, newest 2026-11-30 at $384
-- **PSA 8**: 1 sale, newest 2025-07-11 at $87
-- **CGC 2**: 1 sale, newest 2026-11-23 at $25
+- **PSA 10**: 14 sales, newest 2026-11-22 at $7,200
+- **PSA 9**: 16 sales, newest 2026-11-29 at $384
+- **PSA 8**: 16 sales, newest 2026-12-06 at $144
+- **PSA 7**: 7 sales, newest 2026-10-25 at $170
+- **PSA 6**: 2 sales, newest 2026-04-16 at $58
+- **PSA 5**: 1 sale, newest 2026-12-05 at $100
+- **PSA 4**: 1 sale, newest 2026-10-08 at $56
+- **PSA 3**: 1 sale, newest 2026-07-01 at $30
+- **PSA 2**: 1 sale, newest 2026-07-07 at $47
+- **PSA 1**: 1 sale, newest 2026-06-06 at $93
+- **CGC 10**: 13 sales, newest 2026-10-06 at $1,150
+- **CGC 9.5**: 2 sales, newest 2026-09-30 at $350
+- **CGC 9**: 7 sales, newest 2026-11-25 at $285
+- **CGC 8.5**: 3 sales, newest 2026-11-04 at $256
+- **CGC 8**: 1 sale, newest 2026-01-05 at $80
+- **BGS 9.5**: 2 sales, newest 2026-10-02 at $1,999
+- **BGS 8.5**: 3 sales, newest 2026-08-30 at $106
+- **CGC 2**: 1 sale, newest 2026-11-22 at $25
+- **PSA 8.5**: 3 sales, newest 2026-11-26 at $126
 
 ## 2001 Pokémon Neo Discovery 1st Edition Houndour #5/75 Holo
-`houndour-neo-discovery-1st-edition-holo-5` · checked 2026-12-04 · Fanatics, Goldin
+`houndour-neo-discovery-1st-edition-holo-5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/205084e9-e589-4b8e-9d20-e228b8f82227/sold
 
-- **PSA 9**: 2 sales, newest 2026-06-29 at $689
-- **PSA 8**: 4 sales, newest 2026-04-20 at $251
-- **PSA 6**: 2 sales, newest 2026-11-23 at $216
-- **CGC 7.5**: 2 sales, newest 2026-11-23 at $168
+- **PSA 10**: 6 sales, newest 2026-10-22 at $75,750
+- **PSA 9**: 17 sales, newest 2026-12-06 at $1,250
+- **PSA 8**: 15 sales, newest 2026-11-29 at $553
+- **PSA 7**: 14 sales, newest 2026-11-06 at $340
+- **PSA 6**: 8 sales, newest 2026-12-07 at $250
+- **PSA 5**: 3 sales, newest 2026-11-24 at $230
+- **PSA 1**: 1 sale, newest 2026-11-11 at $235
+- **CGC 10**: 8 sales, newest 2026-11-13 at $2,100
+- **CGC 9.5**: 3 sales, newest 2026-03-27 at $495
+- **CGC 9**: 15 sales, newest 2026-10-10 at $535
+- **CGC 8.5**: 2 sales, newest 2026-11-19 at $252
+- **CGC 8**: 1 sale, newest 2026-06-07 at $255
+- **CGC 7**: 1 sale, newest 2026-06-03 at $250
+- **BGS 9.5**: 1 sale, newest 2026-08-30 at $3,000
+- **BGS 9**: 5 sales, newest 2026-11-15 at $901
+- **CGC 4.5**: 1 sale, newest 2025-12-09 at $98
+- **CGC 6**: 1 sale, newest 2026-10-19 at $240
+- **CGC 7.5**: 2 sales, newest 2026-11-22 at $168
+- **CGC Pristine 10**: 2 sales, newest 2026-09-23 at $20,000
 
 ## 2001 Pokémon Neo Discovery 1st Edition Kabutops #6/75 Holo
 `kabutops-neo-discovery-1st-edition-holo-6` · checked 2026-12-04 · Fanatics, Goldin
@@ -15836,12 +15932,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $156
 
 ## 2001 Pokémon Neo Discovery 1st Edition Magnemite #7/75 Holo
-`magnemite-neo-discovery-1st-edition-holo-7` · checked 2026-12-04 · Fanatics, Goldin
+`magnemite-neo-discovery-1st-edition-holo-7` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/09a4a6ea-19f6-43ec-86b3-267ae8a67313/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $1,290
-- **PSA 9**: 1 sale, newest 2024-04-05 at $43
-- **PSA 8**: 1 sale, newest 2023-10-06 at $52
-- **PSA 6**: 1 sale, newest 2023-08-11 at $16
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,499
+- **PSA 9**: 16 sales, newest 2026-11-22 at $71
+- **PSA 8**: 17 sales, newest 2026-11-20 at $120
+- **PSA 7**: 8 sales, newest 2026-11-22 at $100
+- **PSA 6**: 3 sales, newest 2026-05-25 at $99
+- **PSA 5**: 3 sales, newest 2026-08-09 at $46
+- **CGC 10**: 14 sales, newest 2026-11-19 at $348
+- **CGC 9.5**: 4 sales, newest 2026-06-21 at $170
+- **CGC 9**: 1 sale, newest 2026-01-08 at $90
+- **CGC 8.5**: 4 sales, newest 2026-09-17 at $115
+- **CGC 8**: 2 sales, newest 2026-08-26 at $86
+- **CGC 7**: 2 sales, newest 2026-11-03 at $72
+- **BGS 8.5**: 2 sales, newest 2026-08-30 at $88
 
 ## 2001 Pokémon Neo Discovery 1st Edition Poliwrath #9/75 Holo
 `poliwrath-neo-discovery-1st-edition-holo-9` · checked 2026-12-04 · Fanatics, Goldin
@@ -15861,20 +15966,56 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-23 at $408
 
 ## 2001 Pokémon Neo Discovery 1st Edition Smeargle #11/75 Holo
-`smeargle-neo-discovery-1st-edition-holo-11` · checked 2026-12-04 · Fanatics, Goldin
+`smeargle-neo-discovery-1st-edition-holo-11` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/4bb5e211-a1a8-4b5a-9dea-950e893d0073/sold
 
-- **PSA 9**: 2 sales, newest 2024-04-05 at $207
-- **PSA 8**: 6 sales, newest 2026-11-30 at $252
-- **PSA 7**: 1 sale, newest 2026-04-20 at $101
+- **PSA 10**: 7 sales, newest 2026-10-04 at $84,000
+- **PSA 9**: 18 sales, newest 2026-11-05 at $1,125
+- **PSA 8**: 19 sales, newest 2026-11-29 at $252
+- **PSA 7**: 12 sales, newest 2026-11-29 at $228
+- **PSA 6**: 8 sales, newest 2026-11-13 at $220
+- **PSA 5**: 1 sale, newest 2026-10-11 at $45
+- **PSA 4**: 1 sale, newest 2026-11-20 at $42
+- **CGC 10**: 4 sales, newest 2026-11-26 at $686
+- **CGC 9.5**: 2 sales, newest 2026-02-26 at $299
+- **CGC 9**: 7 sales, newest 2026-11-19 at $312
+- **CGC 8.5**: 8 sales, newest 2026-09-10 at $200
+- **CGC 8**: 3 sales, newest 2026-09-23 at $285
+- **BGS 9.5**: 3 sales, newest 2026-09-01 at $1,750
+- **BGS 9**: 4 sales, newest 2026-10-30 at $343
+- **BGS 8.5**: 1 sale, newest 2026-05-06 at $255
+- **BGS 8**: 2 sales, newest 2026-10-20 at $240
+- **CGC 5.5**: 1 sale, newest 2026-08-26 at $58
+- **PSA 8.5**: 1 sale, newest 2026-06-24 at $350
 
 ## 2001 Pokémon Neo Discovery 1st Edition Tyranitar #12/75 Holo
-`tyranitar-neo-discovery-1st-edition-holo-12` · checked 2026-12-04 · Fanatics, Goldin
+`tyranitar-neo-discovery-1st-edition-holo-12` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/7899a523-d55c-4f76-a32b-e06a09c2b013/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-20 at $20,100
-- **PSA 9**: 2 sales, newest 2026-11-23 at $1,560
-- **PSA 8**: 1 sale, newest 2023-10-27 at $148
-- **PSA 5**: 1 sale, newest 2023-10-06 at $39
-- **CGC 10**: 1 sale, newest 2026-11-30 at $3,720
+- **PSA 10**: 16 sales, newest 2026-11-19 at $20,100
+- **PSA 9**: 15 sales, newest 2026-12-06 at $1,375
+- **PSA 8**: 17 sales, newest 2026-12-07 at $668
+- **PSA 7**: 15 sales, newest 2026-12-02 at $610
+- **PSA 6**: 9 sales, newest 2026-12-03 at $485
+- **PSA 5**: 3 sales, newest 2026-05-10 at $100
+- **PSA 4**: 3 sales, newest 2026-10-09 at $200
+- **PSA 1**: 4 sales, newest 2026-11-29 at $168
+- **CGC 10**: 9 sales, newest 2026-11-29 at $3,720
+- **CGC 9.5**: 4 sales, newest 2026-09-28 at $1,202
+- **CGC 9**: 3 sales, newest 2026-10-23 at $1,400
+- **CGC 8.5**: 4 sales, newest 2026-11-16 at $711
+- **CGC 8**: 1 sale, newest 2026-10-02 at $475
+- **BGS 9.5**: 8 sales, newest 2026-10-16 at $3,600
+- **BGS 9**: 11 sales, newest 2026-11-08 at $961
+- **BGS 8.5**: 3 sales, newest 2026-09-03 at $635
+- **BGS 7.5**: 1 sale, newest 2026-01-18 at $387
+- **CGC 4**: 1 sale, newest 2026-11-04 at $269
+- **CGC 5**: 1 sale, newest 2026-12-07 at $300
+- **CGC 5.5**: 1 sale, newest 2026-11-20 at $435
+- **CGC 6.5**: 1 sale, newest 2025-12-30 at $300
+- **CGC 7.5**: 1 sale, newest 2026-11-05 at $450
+- **CGC Authentic**: 1 sale, newest 2026-10-24 at $300
+- **CGC Pristine 10**: 2 sales, newest 2026-01-24 at $6,999
+- **PSA 3.5**: 2 sales, newest 2026-07-04 at $178
+- **PSA 8.5**: 2 sales, newest 2026-10-03 at $1,490
 
 ## 2001 Pokémon Neo Discovery 1st Edition Umbreon #13/75 Holo
 `umbreon-neo-discovery-1st-edition-holo-13` · checked 2026-12-04 · Fanatics, Heritage, Goldin
@@ -15897,14 +16038,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-09 at $504
 
 ## 2001 Pokémon Neo Discovery 1st Edition Ursaring #15/75 Holo
-`ursaring-neo-discovery-1st-edition-holo-15` · checked 2026-12-04 · Fanatics, Goldin
+`ursaring-neo-discovery-1st-edition-holo-15` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/3241e2a7-ddae-4be0-ac9a-6da6e5f3f246/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $3,720
-- **PSA 9**: 4 sales, newest 2026-11-30 at $348
-- **PSA 8**: 1 sale, newest 2023-10-27 at $43
-- **PSA 5**: 1 sale, newest 2023-05-05 at $23
-- **CGC 9**: 1 sale, newest 2023-09-15 at $59
-- **CGC 6**: 1 sale, newest 2026-11-30 at $82
+- **PSA 10**: 15 sales, newest 2026-11-22 at $3,720
+- **PSA 9**: 18 sales, newest 2026-12-02 at $325
+- **PSA 8**: 16 sales, newest 2026-11-02 at $320
+- **PSA 7**: 10 sales, newest 2026-10-29 at $190
+- **PSA 6**: 2 sales, newest 2026-10-19 at $150
+- **PSA 5**: 2 sales, newest 2026-07-11 at $125
+- **PSA 4**: 2 sales, newest 2026-07-13 at $86
+- **PSA 1**: 1 sale, newest 2026-09-10 at $144
+- **CGC 10**: 10 sales, newest 2026-09-27 at $559
+- **CGC 9.5**: 2 sales, newest 2026-06-03 at $159
+- **CGC 9**: 5 sales, newest 2026-12-03 at $215
+- **CGC 8.5**: 2 sales, newest 2026-10-15 at $160
+- **BGS 8.5**: 2 sales, newest 2026-11-08 at $181
+- **CGC 6**: 1 sale, newest 2026-11-29 at $82
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $94
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $4,440
+- **PSA 8.5**: 1 sale, newest 2026-06-24 at $150
 
 ## 2001 Pokémon Neo Discovery 1st Edition Wobbuffet #16/75 Holo
 `wobbuffet-neo-discovery-1st-edition-holo-16` · checked 2026-12-04 · Fanatics, Goldin
@@ -15915,10 +16067,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-03-30 at $96
 
 ## 2001 Pokémon Neo Discovery 1st Edition Yanma #17/75 Holo
-`yanma-neo-discovery-1st-edition-holo-17` · checked 2026-12-04 · Fanatics
+`yanma-neo-discovery-1st-edition-holo-17` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/44797f87-2f88-4a37-880f-34bece9471c4/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $456
-- **PSA 8**: 1 sale, newest 2026-11-09 at $198
+- **PSA 10**: 5 sales, newest 2026-10-22 at $216,000
+- **PSA 9**: 13 sales, newest 2026-11-22 at $456
+- **PSA 8**: 16 sales, newest 2026-12-06 at $152
+- **PSA 7**: 15 sales, newest 2026-11-16 at $123
+- **PSA 6**: 3 sales, newest 2026-08-28 at $45
+- **PSA 5**: 5 sales, newest 2026-11-01 at $53
+- **PSA 4**: 1 sale, newest 2026-08-03 at $50
+- **PSA 1**: 1 sale, newest 2026-08-11 at $50
+- **CGC 10**: 3 sales, newest 2026-10-16 at $5,000
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $1,140
+- **CGC 9**: 15 sales, newest 2026-11-01 at $210
+- **CGC 8.5**: 4 sales, newest 2026-11-19 at $130
+- **CGC 8**: 4 sales, newest 2026-05-14 at $65
+- **CGC 7**: 1 sale, newest 2026-02-09 at $15
+- **BGS 9.5**: 1 sale, newest 2026-03-06 at $700
+- **BGS 9**: 1 sale, newest 2026-01-20 at $103
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $70
+- **BGS 7.5**: 1 sale, newest 2026-03-20 at $60
+- **CGC 4.5**: 1 sale, newest 2026-07-12 at $36
+- **CGC 7.5**: 2 sales, newest 2026-03-03 at $59
+- **PSA 8.5**: 1 sale, newest 2025-12-28 at $82
 
 ## 2001 Pokémon Neo Discovery Unlimited Espeon #1/75 Holo
 `espeon-neo-discovery-unlimited-holo-1` · checked 2026-12-04 · Fanatics, Goldin
@@ -15957,15 +16128,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2023-05-19 at $6
 
 ## 2001 Pokémon Neo Discovery Unlimited Kabutops #6/75 Holo
-`kabutops-neo-discovery-unlimited-holo-6` · checked 2026-12-04 · Fanatics, Goldin
+`kabutops-neo-discovery-unlimited-holo-6` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/194dae81-fb5a-4fdd-a8d8-ea0bb03d4c66/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-27 at $5,612
-- **PSA 9**: 2 sales, newest 2026-11-21 at $395
-- **PSA 7**: 1 sale, newest 2023-06-09 at $13
-- **PSA 6**: 2 sales, newest 2026-11-16 at $46
-- **PSA 5**: 2 sales, newest 2024-05-17 at $24
-- **PSA 4**: 1 sale, newest 2023-07-21 at $18
-- **CGC 5**: 1 sale, newest 2026-11-30 at $48
+- **PSA 10**: 4 sales, newest 2026-10-03 at $9,000
+- **PSA 9**: 17 sales, newest 2026-11-24 at $299
+- **PSA 8**: 16 sales, newest 2026-11-16 at $283
+- **PSA 7**: 17 sales, newest 2026-12-06 at $105
+- **PSA 6**: 15 sales, newest 2026-11-29 at $86
+- **PSA 5**: 12 sales, newest 2026-09-29 at $81
+- **PSA 4**: 5 sales, newest 2026-10-04 at $40
+- **PSA 3**: 2 sales, newest 2026-11-20 at $41
+- **PSA 1**: 1 sale, newest 2026-08-27 at $40
+- **CGC 10**: 8 sales, newest 2026-11-13 at $436
+- **CGC 9.5**: 4 sales, newest 2026-10-12 at $399
+- **CGC 9**: 12 sales, newest 2026-11-29 at $183
+- **CGC 8.5**: 16 sales, newest 2026-11-16 at $133
+- **CGC 8**: 8 sales, newest 2026-12-04 at $200
+- **CGC 7**: 1 sale, newest 2026-10-25 at $84
+- **BGS 9.5**: 1 sale, newest 2026-09-09 at $262
+- **BGS 9**: 2 sales, newest 2026-03-22 at $195
+- **BGS 8.5**: 4 sales, newest 2026-09-19 at $131
+- **BGS 8**: 1 sale, newest 2026-08-18 at $200
+- **CGC 4**: 1 sale, newest 2026-10-18 at $42
+- **CGC 5**: 2 sales, newest 2026-11-29 at $48
+- **CGC 5.5**: 2 sales, newest 2026-07-03 at $54
+- **CGC 6**: 1 sale, newest 2026-02-15 at $40
+- **CGC 6.5**: 1 sale, newest 2026-11-05 at $53
+- **CGC 7.5**: 3 sales, newest 2026-11-12 at $140
+- **CGC Pristine 10**: 2 sales, newest 2026-08-06 at $2,302
+- **PSA 8.5**: 1 sale, newest 2026-10-25 at $222
 
 ## 2001 Pokémon Neo Discovery Unlimited Magnemite #7/75 Holo
 `magnemite-neo-discovery-unlimited-holo-7` · checked 2026-12-04 · Fanatics, Goldin
@@ -15973,13 +16164,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-30 at $82
 
 ## 2001 Pokémon Neo Discovery Unlimited Politoed #8/75 Holo
-`politoed-neo-discovery-unlimited-holo-8` · checked 2026-12-04 · Fanatics, Goldin
+`politoed-neo-discovery-unlimited-holo-8` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/057b1715-89d5-4fd1-9df6-bc93030bcc96/sold
 
-- **PSA 8**: 1 sale, newest 2023-12-01 at $23
-- **PSA 7**: 1 sale, newest 2026-11-30 at $79
-- **PSA 6**: 4 sales, newest 2026-11-16 at $43
-- **PSA 5**: 1 sale, newest 2023-09-08 at $8
-- **CGC 9**: 1 sale, newest 2026-11-30 at $103
+- **PSA 10**: 1 sale, newest 2026-10-25 at $5,400
+- **PSA 9**: 15 sales, newest 2026-11-22 at $301
+- **PSA 8**: 16 sales, newest 2026-11-21 at $250
+- **PSA 7**: 15 sales, newest 2026-11-29 at $79
+- **PSA 6**: 16 sales, newest 2026-12-07 at $90
+- **PSA 5**: 5 sales, newest 2026-10-22 at $61
+- **PSA 4**: 2 sales, newest 2026-10-11 at $50
+- **PSA 3**: 2 sales, newest 2026-10-22 at $61
+- **PSA 1**: 6 sales, newest 2026-09-06 at $120
+- **CGC 10**: 5 sales, newest 2026-07-12 at $288
+- **CGC 9**: 9 sales, newest 2026-11-29 at $103
+- **CGC 8.5**: 10 sales, newest 2026-12-03 at $175
+- **CGC 8**: 1 sale, newest 2026-04-06 at $78
+- **BGS 9**: 1 sale, newest 2026-07-06 at $185
+- **BGS 8**: 2 sales, newest 2026-05-16 at $90
+- **CGC 3**: 1 sale, newest 2026-10-18 at $44
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $41
+- **CGC 6**: 2 sales, newest 2026-09-27 at $53
+- **CGC 6.5**: 3 sales, newest 2026-08-23 at $47
+- **CGC 7.5**: 2 sales, newest 2026-07-20 at $65
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $41
+- **SGC 8**: 2 sales, newest 2026-06-21 at $39
 
 ## 2001 Pokémon Neo Discovery Unlimited Scizor #10/75 Holo
 `scizor-neo-discovery-unlimited-holo-10` · checked 2026-12-04 · Fanatics, Goldin
@@ -15990,45 +16198,107 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-16 at $33
 
 ## 2001 Pokémon Neo Discovery Unlimited Tyranitar #12/75 Holo
-`tyranitar-neo-discovery-unlimited-holo-12` · checked 2026-12-04 · Fanatics, Goldin
+`tyranitar-neo-discovery-unlimited-holo-12` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/26f96216-168e-4b22-9d68-2689b6d194ad/sold
 
-- **PSA 10**: 3 sales, newest 2026-07-20 at $4,577
-- **PSA 8**: 2 sales, newest 2024-02-02 at $46
-- **PSA 7**: 4 sales, newest 2026-11-16 at $159
-- **PSA 6**: 2 sales, newest 2023-10-27 at $24
-- **PSA 4**: 1 sale, newest 2023-06-09 at $18
-- **PSA 1**: 1 sale, newest 2023-05-19 at $16
-- **CGC 10**: 2 sales, newest 2026-11-16 at $840
-- **CGC 9**: 1 sale, newest 2026-11-30 at $276
-- **CGC 7.5**: 1 sale, newest 2026-11-09 at $84
+- **PSA 10**: 17 sales, newest 2026-10-18 at $9,300
+- **PSA 9**: 14 sales, newest 2026-12-06 at $606
+- **PSA 8**: 18 sales, newest 2026-12-07 at $330
+- **PSA 7**: 16 sales, newest 2026-12-04 at $180
+- **PSA 6**: 17 sales, newest 2026-11-09 at $113
+- **PSA 5**: 16 sales, newest 2026-11-15 at $110
+- **PSA 4**: 16 sales, newest 2026-12-01 at $52
+- **PSA 3**: 6 sales, newest 2026-11-04 at $111
+- **PSA 2**: 6 sales, newest 2026-10-10 at $65
+- **PSA 1**: 10 sales, newest 2026-11-27 at $109
+- **CGC 10**: 9 sales, newest 2026-12-01 at $1,000
+- **CGC 9.5**: 1 sale, newest 2026-08-21 at $450
+- **CGC 9**: 9 sales, newest 2026-12-02 at $193
+- **CGC 8.5**: 9 sales, newest 2026-11-01 at $186
+- **CGC 8**: 9 sales, newest 2026-11-25 at $229
+- **CGC 7**: 4 sales, newest 2026-11-02 at $225
+- **CGC 3**: 1 sale, newest 2026-10-18 at $58
+- **CGC 3.5**: 1 sale, newest 2026-02-24 at $35
+- **CGC 5.5**: 2 sales, newest 2026-10-18 at $133
+- **CGC 6**: 2 sales, newest 2026-11-28 at $115
+- **CGC 6.5**: 1 sale, newest 2026-08-09 at $96
+- **CGC 7.5**: 2 sales, newest 2026-12-02 at $104
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $113
+- **SGC 10**: 1 sale, newest 2026-07-23 at $725
 
 ## 2001 Pokémon Neo Discovery Unlimited Umbreon #13/75 Holo
-`umbreon-neo-discovery-unlimited-holo-13` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`umbreon-neo-discovery-unlimited-holo-13` · checked 2026-12-09 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/f7db7875-426b-4b34-9632-cc9d2377ed10/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-30 at $1,342
-- **PSA 8**: 7 sales, newest 2026-12-01 at $880
-- **PSA 7**: 10 sales, newest 2026-11-30 at $528
-- **PSA 6**: 1 sale, newest 2026-08-17 at $433
-- **PSA 5**: 1 sale, newest 2023-08-04 at $108
-- **PSA 4**: 2 sales, newest 2024-06-21 at $149
-- **PSA 3**: 1 sale, newest 2026-06-22 at $262
-- **PSA 2**: 2 sales, newest 2024-11-15 at $61
-- **CGC 10**: 2 sales, newest 2026-05-14 at $2,750
-- **CGC 9**: 1 sale, newest 2026-11-30 at $840
-- **CGC 8**: 1 sale, newest 2026-11-30 at $564
-- **CGC 4**: 1 sale, newest 2026-11-23 at $264
-- **CGC 7.5**: 1 sale, newest 2026-11-30 at $504
+- **PSA 10**: 14 sales, newest 2026-11-21 at $17,500
+- **PSA 9**: 17 sales, newest 2026-12-07 at $2,290
+- **PSA 8**: 16 sales, newest 2026-12-07 at $950
+- **PSA 7**: 18 sales, newest 2026-12-04 at $700
+- **PSA 6**: 16 sales, newest 2026-12-02 at $455
+- **PSA 5**: 14 sales, newest 2026-12-06 at $365
+- **PSA 4**: 15 sales, newest 2026-11-25 at $385
+- **PSA 3**: 16 sales, newest 2026-12-06 at $306
+- **PSA 2**: 10 sales, newest 2026-11-06 at $400
+- **PSA 1**: 14 sales, newest 2026-12-03 at $281
+- **CGC 10**: 16 sales, newest 2026-11-04 at $4,850
+- **CGC 9.5**: 6 sales, newest 2026-09-17 at $2,500
+- **CGC 9**: 13 sales, newest 2026-11-29 at $840
+- **CGC 8.5**: 15 sales, newest 2026-10-28 at $840
+- **CGC 8**: 16 sales, newest 2026-12-05 at $1,000
+- **CGC 7**: 7 sales, newest 2026-10-09 at $699
+- **BGS 9.5**: 6 sales, newest 2026-10-07 at $6,100
+- **BGS 9**: 15 sales, newest 2026-12-04 at $1,451
+- **BGS 8.5**: 14 sales, newest 2026-10-20 at $1,100
+- **BGS 8**: 12 sales, newest 2026-11-22 at $661
+- **BGS 5**: 1 sale, newest 2026-08-09 at $290
+- **BGS 6**: 4 sales, newest 2026-10-03 at $499
+- **BGS 6.5**: 1 sale, newest 2026-11-09 at $470
+- **BGS 7**: 2 sales, newest 2026-06-06 at $750
+- **BGS 7.5**: 3 sales, newest 2026-09-28 at $650
+- **BGS Authentic**: 1 sale, newest 2026-05-18 at $540
+- **CGC 3**: 1 sale, newest 2026-03-24 at $238
+- **CGC 3.5**: 2 sales, newest 2026-10-18 at $288
+- **CGC 4**: 5 sales, newest 2026-11-22 at $264
+- **CGC 4.5**: 5 sales, newest 2026-09-22 at $400
+- **CGC 5**: 2 sales, newest 2026-11-11 at $294
+- **CGC 5.5**: 4 sales, newest 2026-07-30 at $264
+- **CGC 6**: 7 sales, newest 2026-12-05 at $474
+- **CGC 6.5**: 3 sales, newest 2026-10-14 at $550
+- **CGC 7.5**: 9 sales, newest 2026-11-30 at $600
+- **CGC Authentic**: 5 sales, newest 2026-11-22 at $228
+- **PSA 6.5**: 2 sales, newest 2026-10-29 at $432
+- **PSA 8.5**: 8 sales, newest 2026-11-14 at $1,075
+- **PSA Authentic**: 1 sale, newest 2026-10-08 at $2,500
+- **SGC 1**: 1 sale, newest 2026-06-10 at $249
+- **SGC 8.5**: 1 sale, newest 2026-03-01 at $699
 
 ## 2001 Pokémon Neo Discovery Unlimited Unown A #14/75 Holo
-`unown-a-neo-discovery-unlimited-holo-14` · checked 2026-12-04 · Fanatics, Goldin
+`unown-a-neo-discovery-unlimited-holo-14` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/023cbaa3-ebe6-46dc-a531-e7a83ee4cdb8/sold
 
-- **PSA 8**: 1 sale, newest 2023-05-19 at $20
-- **PSA 7**: 5 sales, newest 2024-04-12 at $18
-- **PSA 6**: 2 sales, newest 2026-11-16 at $35
-- **BGS 7.5**: 1 sale, newest 2026-11-16 at $23
-- **CGC 6**: 2 sales, newest 2026-11-30 at $22
-- **CGC 6.5**: 1 sale, newest 2026-11-09 at $20
-- **PSA 8.5**: 1 sale, newest 2026-11-30 at $74
+- **PSA 10**: 11 sales, newest 2026-10-13 at $3,750
+- **PSA 9**: 14 sales, newest 2026-10-19 at $106
+- **PSA 8**: 17 sales, newest 2026-11-20 at $58
+- **PSA 7**: 20 sales, newest 2026-10-15 at $45
+- **PSA 6**: 10 sales, newest 2026-11-15 at $35
+- **PSA 5**: 3 sales, newest 2026-09-10 at $20
+- **PSA 4**: 5 sales, newest 2026-11-17 at $32
+- **PSA 3**: 3 sales, newest 2026-07-28 at $20
+- **PSA 2**: 1 sale, newest 2026-04-29 at $22
+- **PSA 1**: 1 sale, newest 2026-02-07 at $40
+- **CGC 10**: 5 sales, newest 2026-07-12 at $126
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $138
+- **CGC 9**: 16 sales, newest 2026-12-02 at $88
+- **CGC 8.5**: 12 sales, newest 2026-12-05 at $45
+- **CGC 8**: 10 sales, newest 2026-11-14 at $33
+- **CGC 7**: 5 sales, newest 2026-12-02 at $11
+- **BGS 8.5**: 3 sales, newest 2026-11-22 at $36
+- **BGS 8**: 3 sales, newest 2026-07-26 at $37
+- **BGS 7.5**: 1 sale, newest 2026-11-15 at $23
+- **CGC 1**: 1 sale, newest 2026-06-19 at $60
+- **CGC 5.5**: 1 sale, newest 2026-01-13 at $20
+- **CGC 6**: 4 sales, newest 2026-11-29 at $22
+- **CGC 6.5**: 3 sales, newest 2026-11-08 at $20
+- **CGC 7.5**: 3 sales, newest 2026-05-03 at $20
+- **CGC Authentic**: 3 sales, newest 2026-09-27 at $12
+- **PSA 8.5**: 3 sales, newest 2026-11-29 at $74
 
 ## 2001 Pokémon Neo Discovery Unlimited Wobbuffet #16/75 Holo
 `wobbuffet-neo-discovery-unlimited-holo-16` · checked 2026-12-04 · Fanatics, Goldin
@@ -16041,10 +16311,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $52
 
 ## 2001 Pokémon Neo Discovery Unlimited Yanma #17/75 Holo
-`yanma-neo-discovery-unlimited-holo-17` · checked 2026-12-04 · Fanatics
+`yanma-neo-discovery-unlimited-holo-17` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/ba35b39f-5d25-45a2-92f5-c2715ae8eeea/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $118
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $46
+- **PSA 10**: 5 sales, newest 2026-10-25 at $24,000
+- **PSA 9**: 16 sales, newest 2026-12-06 at $212
+- **PSA 8**: 16 sales, newest 2026-10-14 at $69
+- **PSA 7**: 13 sales, newest 2026-12-05 at $71
+- **PSA 6**: 14 sales, newest 2026-11-15 at $41
+- **PSA 5**: 6 sales, newest 2026-10-26 at $20
+- **PSA 4**: 1 sale, newest 2025-12-22 at $14
+- **PSA 2**: 1 sale, newest 2026-10-26 at $45
+- **PSA 1**: 2 sales, newest 2026-12-04 at $53
+- **CGC 10**: 5 sales, newest 2026-09-06 at $258
+- **CGC 9.5**: 1 sale, newest 2026-11-02 at $111
+- **CGC 9**: 8 sales, newest 2026-10-13 at $70
+- **CGC 8.5**: 13 sales, newest 2026-12-03 at $100
+- **CGC 8**: 5 sales, newest 2026-08-13 at $43
+- **CGC 7**: 3 sales, newest 2026-10-31 at $30
+- **BGS 9.5**: 1 sale, newest 2026-03-08 at $252
+- **BGS 9**: 1 sale, newest 2026-04-23 at $54
+- **BGS 8.5**: 3 sales, newest 2026-09-16 at $55
+- **BGS 8**: 1 sale, newest 2026-09-03 at $23
+- **CGC 3.5**: 1 sale, newest 2026-11-01 at $2
+- **CGC 5**: 1 sale, newest 2026-11-08 at $19
+- **CGC 5.5**: 1 sale, newest 2026-09-21 at $17
+- **CGC 6**: 1 sale, newest 2026-01-28 at $15
+- **CGC 7.5**: 4 sales, newest 2026-11-28 at $31
+- **CGC Authentic**: 5 sales, newest 2026-10-09 at $4
+- **PSA 8.5**: 1 sale, newest 2026-09-27 at $150
 
 ## 2001 Pokémon Neo Revelation 1st Edition Ampharos #1/64 Holo
 `ampharos-neo-revelation-1st-edition-holo-1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage

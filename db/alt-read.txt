@@ -3479,3 +3479,19 @@ steelix-japanese-neo-genesis-holo-208 | MACHINE-FAIL | 2026-12-09 | no exact mat
 espeon-neo-discovery-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 scizor-neo-discovery-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 espeon-neo-discovery-unlimited-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+slowking-neo-genesis-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 215 from Alt; pop 47 grades
+feraligatr-neo-genesis-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 141 from Alt; pop 45 grades
+tyranitar-neo-discovery-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 136 from Alt; pop 39 grades
+ursaring-neo-discovery-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 86 from Alt; pop 31 grades
+hitmontop-neo-discovery-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 94 from Alt; pop 31 grades
+kabutops-neo-discovery-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 154 from Alt; pop 40 grades
+tyranitar-neo-discovery-unlimited-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 180 from Alt; pop 39 grades
+umbreon-neo-discovery-unlimited-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 21 sales of the last 12 months with 325 from Alt; pop 54 grades
+forretress-neo-discovery-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 85 from Alt; pop 30 grades
+magnemite-neo-discovery-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 88 from Alt; pop 29 grades
+houndour-neo-discovery-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 103 from Alt; pop 33 grades
+yanma-neo-discovery-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 95 from Alt; pop 30 grades
+smeargle-neo-discovery-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 97 from Alt; pop 33 grades
+yanma-neo-discovery-unlimited-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 129 from Alt; pop 38 grades
+politoed-neo-discovery-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 115 from Alt; pop 42 grades
+unown-a-neo-discovery-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 153 from Alt; pop 40 grades
