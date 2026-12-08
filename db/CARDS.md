@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57932 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 58062 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -950,17 +950,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-04 at $78
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Abra #063
-`abra-japanese-base-set-no-rarity-63` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`abra-japanese-base-set-no-rarity-63` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/e35d0832-ca2c-4073-90d6-885c78a2d585/external
 
-- **PSA 10**: 10 sales, newest 2026-10-13 at $4,177
-- **PSA 9**: 14 sales, newest 2026-10-03 at $340
-- **PSA 8**: 5 sales, newest 2026-10-28 at $300
-- **PSA 7**: 1 sale, newest 2025-12-04 at $59
-- **PSA 6**: 5 sales, newest 2026-10-05 at $120
+- **PSA 10**: 49 sales, newest 2026-12-04 at $270
+- **PSA 9**: 40 sales, newest 2026-11-15 at $56
+- **PSA 8**: 9 sales, newest 2026-10-20 at $20
+- **PSA 7**: 2 sales, newest 2026-07-05 at $19
+- **PSA 6**: 1 sale, newest 2026-03-04 at $15
 - **PSA 5**: 1 sale, newest 2024-01-08 at $14
-- **CGC 9**: 1 sale, newest 2026-01-01 at $91
-- **CGC 8.5**: 1 sale, newest 2025-05-05 at $18
-- **CGC Authentic**: 1 sale, newest 2026-04-22 at $15
+- **CGC 10**: 16 sales, newest 2026-12-02 at $31
+- **CGC 9.5**: 1 sale, newest 2025-12-13 at $33
+- **CGC 9**: 10 sales, newest 2026-11-15 at $126
+- **CGC 8.5**: 12 sales, newest 2026-11-18 at $16
+- **CGC 8**: 8 sales, newest 2026-11-11 at $6
+- **BGS 8.5**: 1 sale, newest 2026-11-09 at $25
+- **CGC 3**: 1 sale, newest 2026-05-05 at $6
+- **CGC 6.5**: 2 sales, newest 2026-08-30 at $7
+- **CGC 7.5**: 4 sales, newest 2026-11-11 at $8
+- **CGC Authentic**: 10 sales, newest 2026-09-27 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-05-17 at $276
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Alakazam #065 Holo
 `alakazam-japanese-base-set-no-rarity-65-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/0c768cb4-220a-4f7a-b36c-c94ab9627bb6/external
