@@ -3383,3 +3383,11 @@ brock-gym-heroes-1st-edition-holo-15 | MACHINE-FAIL | 2026-12-09 | no exact matc
 misty-s-seadra-gym-heroes-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
 lt-surge-s-magneton-gym-heroes-unlimited-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
 lt-surge-s-magneton-gym-heroes-1st-edition-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (Alt showed nothing)
+rocket-s-moltres-gym-heroes-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 152 from Alt; pop 29 grades
+brock-s-rhydon-gym-heroes-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 158 from Alt; pop 30 grades
+sabrina-s-gengar-gym-heroes-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 365 from Alt; pop 52 grades
+rocket-s-scyther-gym-heroes-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 154 from Alt; pop 39 grades
+brock-s-rhydon-gym-heroes-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 198 from Alt; pop 47 grades
+lt-surge-gym-heroes-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 112 from Alt; pop 23 grades
+the-rocket-s-trap-gym-heroes-1st-edition-holo-19 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 110 from Alt; pop 28 grades
+rocket-s-hitmonchan-gym-heroes-unlimited-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 189 from Alt; pop 47 grades
