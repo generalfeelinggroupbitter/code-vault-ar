@@ -24,40 +24,220 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-09",
-   "g": "PSA 9",
-   "usd": 295.0,
-   "v": "eBay (buy now)"
+   "d": "2026-12-06",
+   "g": "CGC 8.5",
+   "usd": 21,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-28",
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 35,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-26",
    "g": "PSA 9",
-   "usd": 330.0,
-   "v": "eBay (auction, 3 bids)"
+   "usd": 98,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 3150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 295,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 9",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "CGC 9",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 9",
+   "usd": 24,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 1",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "CGC 9",
+   "usd": 32,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-18",
    "g": "PSA 9",
-   "usd": 320.0,
-   "v": "eBay (auction, 24 bids)"
+   "usd": 320,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-02",
    "g": "PSA 9",
-   "usd": 270.0,
-   "v": "eBay (buy now)"
+   "usd": 270,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-08-21",
+   "d": "2026-08-30",
+   "g": "CGC 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "CGC 9",
+   "usd": 43,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-05",
+   "g": "CGC 8.5",
+   "usd": 29,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "CGC 10",
+   "usd": 175,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "CGC 8.5",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "CGC 10",
+   "usd": 30,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-29",
    "g": "PSA 9",
-   "usd": 246.0,
-   "v": "eBay (buy now)"
+   "usd": 45,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-05-11",
+   "d": "2026-06-09",
+   "g": "PSA 9",
+   "usd": 37,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 9",
+   "usd": 27,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-30",
+   "g": "CGC 8",
+   "usd": 14,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-05-29",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-12",
+   "g": "PSA 8",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "CGC 8",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "CGC 9",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "CGC 10",
+   "usd": 38,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-15",
    "g": "PSA 10",
-   "usd": 839.0,
-   "v": "eBay (buy now)"
+   "usd": 535,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "CGC 9",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 9",
+   "usd": 35,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 9",
+   "usd": 18,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-01-04",
+   "g": "PSA 9",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-23",
+   "g": "PSA 9",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "CGC 9",
+   "usd": 8,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-12-10",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2025-08-10",
@@ -68,14 +248,15 @@
  ],
  "note": "Japanese Vending Series 1 (Blue) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/8b8133a3-619f-418c-89f3-0deafc96134c/sold"
  ],
  "searched": [
   "eBay",
   "Heritage",
   "Goldin"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-09",
  "why": "set",
  "story": [
   [
@@ -115,6 +296,54 @@
   [
    "PSA 1",
    1
+  ],
+  [
+   "BGS 9",
+   1
+  ],
+  [
+   "CGC 10",
+   12
+  ],
+  [
+   "CGC 9.5",
+   5
+  ],
+  [
+   "CGC 9",
+   52
+  ],
+  [
+   "CGC 8.5",
+   11
+  ],
+  [
+   "CGC 8",
+   4
+  ],
+  [
+   "CGC 7.5",
+   1
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 4",
+   1
+  ],
+  [
+   "CGC Authentic",
+   2
   ]
  ]
 }

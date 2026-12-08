@@ -3278,3 +3278,11 @@ muk-fossil-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-08 | no exact match in A
 hypno-japanese-fossil-97-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
 zapdos-japanese-fossil-145-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
 magneton-fossil-1st-edition-holo-11 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+aerodactyl-japanese-fossil-142-holo | ONEREAD-DONE | 2026-12-09 | replaced 10 sales of the last 12 months with 180 from Alt; pop 45 grades
+fossil-excavation-japanese-vending-series-1 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 36 from Alt; pop 19 grades
+lapras-fossil-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 230 from Alt; pop 44 grades
+dragonite-fossil-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 375 from Alt; pop 57 grades
+kabutops-japanese-fossil-141-holo | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 191 from Alt; pop 43 grades
+raichu-fossil-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 229 from Alt; pop 42 grades
+magneton-japanese-fossil-82-holo | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 164 from Alt; pop 43 grades
+slowpoke-japanese-fossil-79 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 54 from Alt; pop 18 grades
