@@ -1,0 +1,28 @@
+// ONE-READ reader for an Alt card's sales-history page (https://alt.xyz/itm/<id>/external). Owner OK 8 Dec 2026 13:12.
+// Paste the whole file into javascript_tool (the card's /external page, ~5 s after it opens). It returns:
+//   title  - the page title: CHECK it is exactly your card (set, number, No Rarity / 1st Edition / Shadowless, holo or reverse, language)
+//   rows   - "grade|YYMMDD|price|type" for every completed sale in the last 12 months, all graders and grades at once
+//            (Alt marks Relisted / Listing Price and Pending rows in its own data; those are left out here)
+//   busy   - grades whose 16 newest rows are ALL inside 12 months: open that grade's chip, VIEW ALL, SHOW MORE until a row is older
+//            than 12 months, then run this file again (it keeps what it already read) and those grades fill in.
+(() => {
+  const out = window.__cvSales || (window.__cvSales = new Map()), seen = new WeakSet();
+  const scan = (o, d) => { if (!o || typeof o !== "object" || d > 6 || seen.has(o)) return; seen.add(o);
+    if (o.__typename === "MarketTransaction" && o.id) { out.set(o.id, o); return; }
+    if (Array.isArray(o)) { for (const x of o.slice(0, 800)) scan(x, d + 1); return; }
+    for (const k of Object.keys(o)) { if (k === "_owner" || k === "return" || k === "child" || k === "sibling" || k === "stateNode" || k.startsWith("__react")) continue; try { scan(o[k], d + 1); } catch (e) {} } };
+  const root = document.getElementById("root"), rk = root && Object.keys(root).find((k) => k.startsWith("__reactContainer"));
+  let st = rk && root[rk]; st = st && st.stateNode && st.stateNode.current || st;
+  const stack = [st]; while (stack.length) { const f = stack.pop(); if (!f) continue; scan(f.memoizedProps, 0); let s = f.memoizedState, i = 0; while (s && i < 30) { scan(s.memoizedState, 0); s = s.next; i++; } if (f.child) stack.push(f.child); if (f.sibling) stack.push(f.sibling); }
+  const cut = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  const g = (t) => { const a = t.attributes || {}; const n = parseFloat(a.gradeNumber); return (a.gradingCompany || "Raw") + (isNaN(n) ? "" : " " + n); };
+  const H = { "eBay": "E", "Goldin Auctions": "G", "Heritage Auctions": "H", "Alt": "A", "CardHobby": "C" };
+  const T = { AUCTION: "a", BEST_OFFER: "b", BUY_NOW: "n", FIXED_PRICE: "f" };
+  const all = [...out.values()], by = {};
+  all.forEach((t) => (by[g(t)] = by[g(t)] || []).push(t));
+  const busy = Object.entries(by).filter(([k, v]) => v.length >= 16 && v.map((t) => t.date).sort()[0] >= cut && !/^Raw/.test(k)).map(([k]) => k);
+  const rows = all.filter((t) => t.date >= cut && !t.consolidatedSkippedReason && !t.subjectToChange && !/^Raw/.test(g(t)) && +t.price > 0)
+    .sort((a, b) => (g(a) < g(b) ? -1 : g(a) > g(b) ? 1 : a.date < b.date ? 1 : -1))
+    .map((t) => g(t) + "|" + t.date.slice(2).replace(/-/g, "") + "|" + Math.round(+t.price) + "|" + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a"));
+  return { title: document.title.replace(/ \| Alt$/, ""), sales_read: all.length, in_12_months: rows.length, busy, rows: rows.join(",") };
+})();

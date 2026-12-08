@@ -1,4 +1,4 @@
-FIRST-SETS QUEUE (owner 7 Dec 15:21): work from the TOP, in this order. One line per card: <card id> | <set>. A card is DONE only when db/alt-read.txt has a line '<card id> | ALT-DONE | <date>' written AFTER the restart marker, after you read every PSA, BGS and CGC chip on Alt. Earlier FULL-CHECKED marks and earlier alt-read lines do NOT count: the whole queue is redone with the Alt method.
+FIRST-SETS QUEUE (owner 7 Dec 15:21; ONE-READ restart 8 Dec 13:20): work from the TOP, in this order. One line per card: <card id> | <set>. A card is DONE only when db/alt-read.txt has '<card id> | ONEREAD-DONE | <date>' after the 'RESTART MARKER 2026-12-08 13:20' line. Method: db/sweep-notes.txt.
 charizard-japanese-base-set-no-rarity-6-holo | Japanese Base Set
 mewtwo-japanese-base-set-no-rarity-150-holo | Japanese Base Set
 blastoise-japanese-base-set-no-rarity-9-holo | Japanese Base Set
