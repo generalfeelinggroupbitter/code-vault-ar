@@ -5,3 +5,4 @@
 20:46 | 21:10 | 24 | 5 cards saved (machine slow ~2 min/card, 7 MACHINE-FAIL no Alt match) | STOPPED BECAUSE: 25 minutes up
 21:12 | NOTE | 7 MACHINE-FAIL cards of the 20:46 shift cleared for a retry: that shift loaded an old cached copy of the machine. Miners now load the machine by commit SHA; machine faster (6 s gaps, stops at the first full read)
 21:16 | 21:42 | 25 | 8 cards saved (machine, pop), 2 MACHINE-FAIL | STOPPED BECAUSE: 25 minutes up
+21:46 | 22:01 | 15 | 0 cards saved (old machine; no batch pushed in 15 minutes) | STOPPED BECAUSE: owner stop (switched to the new machine; the 21:56 shift carries on)
