@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56809 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56830 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -991,24 +991,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6.5**: 2 sales, newest 2026-10-26 at $1,850
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Bulbasaur #001
-`bulbasaur-japanese-base-set-no-rarity-1` · checked 2026-12-07 · Alt, Goldin, eBay (3-year), Fanatics
+`bulbasaur-japanese-base-set-no-rarity-1` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/a8fa6753-f152-4f34-8901-d0275023debd/external
 
 - **PSA 10**: 15 sales, newest 2026-11-11 at $13,000
-- **PSA 9**: 50 sales, newest 2026-10-20 at $1,077
+- **PSA 9**: 47 sales, newest 2026-10-18 at $845
 - **PSA 8**: 26 sales, newest 2026-11-15 at $490
-- **PSA 7**: 9 sales, newest 2026-11-15 at $370
-- **PSA 6**: 9 sales, newest 2026-11-23 at $125
-- **PSA 5**: 5 sales, newest 2026-07-28 at $208
+- **PSA 7**: 16 sales, newest 2026-12-02 at $265
+- **PSA 6**: 15 sales, newest 2026-11-23 at $125
+- **PSA 5**: 11 sales, newest 2026-08-06 at $201
+- **PSA 4**: 3 sales, newest 2026-08-25 at $100
 - **PSA 3**: 3 sales, newest 2026-11-04 at $220
-- **PSA 2**: 1 sale, newest 2026-08-27 at $113
-- **PSA 1**: 2 sales, newest 2026-09-23 at $200
+- **PSA 2**: 2 sales, newest 2026-08-27 at $90
+- **PSA 1**: 3 sales, newest 2026-09-23 at $200
 - **CGC 9**: 2 sales, newest 2026-11-13 at $495
 - **CGC 8.5**: 1 sale, newest 2026-10-14 at $375
 - **CGC 7**: 2 sales, newest 2026-11-18 at $161
 - **BGS 9**: 2 sales, newest 2026-05-10 at $539
-- **Raw**: 5 sales, newest 2026-11-22 at $79
-- **CGC 6.5**: 1 sale, newest 2026-09-07 at $126
-- **CGC Authentic**: 2 sales, newest 2026-01-30 at $33
+- **CGC 0**: 2 sales, newest 2026-01-29 at $33
+- **CGC 3**: 1 sale, newest 2026-07-19 at $51
+- **CGC 4.5**: 1 sale, newest 2026-09-04 at $62
+- **CGC 5.5**: 1 sale, newest 2025-12-28 at $50
+- **CGC 6.5**: 3 sales, newest 2026-09-07 at $126
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Caterpie #010
 `caterpie-japanese-base-set-no-rarity-10` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin
