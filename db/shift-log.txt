@@ -16,3 +16,4 @@
 01:56 | 02:30 | 55 | 16 | STOPPED BECAUSE: 55 minutes up (16 cards saved in 2 batches; last batch of 5 did not save: save_batch printed 'saved ?'; 32 MACHINE-FAIL, nearly all 'Alt showed: nothing')
 02:33 | 03:29 | 55 | 23 | STOPPED BECAUSE: 55 minutes up (3 batches saved 8+8+7; 11 MACHINE-FAIL all 'Alt showed: nothing'; machine slow ~2.5 min/card; 0 strays reported)
 03:33 | 04:29 | 56 | 23 | STOPPED BECAUSE: 55 minutes up
+04:33 | 05:28 | 55 | 8 | STOPPED BECAUSE: 55 minutes up (1 batch of 8 saved; last 6 cards did not save: save_batch printed 'saved ?'; 20 MACHINE-FAIL, mostly Japanese Neo, 'Alt showed: nothing'; 1 stray)

@@ -3459,3 +3459,23 @@ azumarill-neo-genesis-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 
 meganium-neo-genesis-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 166 from Alt; pop 42 grades
 pichu-neo-genesis-unlimited-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 196 from Alt; pop 46 grades
 feraligatr-neo-genesis-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 139 from Alt; pop 45 grades
+pichu-japanese-neo-genesis-holo-172 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+typhlosion-japanese-neo-genesis-holo-157 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+slowking-japanese-neo-genesis-holo-199 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+togetic-japanese-neo-genesis-holo-176 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+kingdra-japanese-neo-genesis-holo-230 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+azumarill-japanese-neo-genesis-holo-184 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+heracross-japanese-neo-genesis-holo-214 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+feraligatr-japanese-neo-genesis-holo-160 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+ampharos-japanese-neo-genesis-holo-181 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+skarmory-japanese-neo-genesis-holo-227 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+meganium-japanese-neo-genesis-holo-154 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+celebi-japanese-neo-genesis-holo-251 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+forretress-japanese-neo-genesis-holo-205 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+bellossom-japanese-neo-genesis-holo-182 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+raichu-japanese-neo-genesis-holo-26 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+kingdra-neo-genesis-unlimited-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+steelix-japanese-neo-genesis-holo-208 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+espeon-neo-discovery-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+scizor-neo-discovery-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+espeon-neo-discovery-unlimited-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
