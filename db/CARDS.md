@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3039 cards, 55917 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3039 cards, 55940 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18792,9 +18792,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-21 at $600
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Torterra Lv.X Holo
-`torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
 
-- **PSA 10**: 1 sale, newest 2026-10-14 at $3,171
+- **PSA 10**: 18 sales, newest 2026-12-03 at $1,740
+- **PSA 9**: 5 sales, newest 2026-10-31 at $233
+- **PSA 8**: 1 sale, newest 2026-02-20 at $45
 
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo 1st Edition
 `charizard-japanese-dragon-frontiers-gold-star-1st-edition-052` · checked 2026-12-05 · -

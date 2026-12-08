@@ -2852,3 +2852,7 @@ staraptor-japanese-diamond-pearl-space-time-creation-holo | CGC 9.5 | ALT-READ |
 staraptor-japanese-diamond-pearl-space-time-creation-holo | CGC 8.5 | ALT-READ | 2026-12-08
 staraptor-japanese-diamond-pearl-space-time-creation-holo | CGC 8 | ALT-READ | 2026-12-08
 staraptor-japanese-diamond-pearl-space-time-creation-holo | ALT-DONE | 2026-12-08 (Alt listing has only CGC chips; all read)
+torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 10 | ALT-READ | 2026-12-08
+torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 9 | ALT-READ | 2026-12-08
+torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 8 | ALT-READ | 2026-12-08
+torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | ALT-DONE | 2026-12-08 (Alt listing has only PSA 10/9/8 chips; all read)
