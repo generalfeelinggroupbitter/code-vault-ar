@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54140 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54174 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21474,9 +21474,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-25 at $4,200
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP49 Dialga Holo
-`dialga-diamond-pearl-black-star-promo-dp49-holo` · checked 2026-12-07 · -
+`dialga-diamond-pearl-black-star-promo-dp49-holo` · checked 2026-12-08 · -
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $2,300
+- **PSA 10**: 3 sales, newest 2026-09-13 at $33,600
+- **PSA 9**: 4 sales, newest 2026-11-30 at $2,300
+- **PSA 8**: 11 sales, newest 2026-10-18 at $500
+- **PSA 7**: 10 sales, newest 2026-10-31 at $310
+- **CGC 8.5**: 1 sale, newest 2026-11-24 at $289
+- **CGC 8**: 5 sales, newest 2026-11-10 at $123
+- **BGS 8**: 1 sale, newest 2026-10-08 at $275
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP50 Arceus Holo
 `arceus-diamond-pearl-black-star-promo-dp50-holo` · checked 2026-12-07 · -
