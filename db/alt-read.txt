@@ -3283,3 +3283,11 @@ clefairy-base-set-2-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the
 nidoqueen-base-set-2-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 186 from Alt; pop 33 grades
 scyther-base-set-2-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 197 from Alt; pop 33 grades
 dark-dragonite-team-rocket-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 37 sales of the last 12 months with 284 from Alt; pop 50 grades
+dark-dugtrio-team-rocket-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 184 from Alt; pop 43 grades
+dark-alakazam-team-rocket-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 12 sales of the last 12 months with 231 from Alt; pop 42 grades
+team-rockets-mewtwo-ex-destined-rivals-special-illustration-rare-231 | ONEREAD-DONE | 2026-12-09 | replaced 49 sales of the last 12 months with 226 from Alt; pop 34 grades
+dark-golbat-team-rocket-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 194 from Alt; pop 40 grades
+dark-gyarados-team-rocket-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 200 from Alt; pop 47 grades
+rocket-s-sneak-attack-team-rocket-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 155 from Alt; pop 38 grades
+team-rockets-moltres-ex-destined-rivals-special-illustration-rare-229 | ONEREAD-DONE | 2026-12-09 | replaced 34 sales of the last 12 months with 174 from Alt; pop 32 grades
+dark-blastoise-team-rocket-unlimited-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 318 from Alt; pop 53 grades
