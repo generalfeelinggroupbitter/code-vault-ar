@@ -3127,3 +3127,4 @@ potion-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 92 sal
 nidoking-japanese-base-set-34-holo | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 325 from Alt; pop 47 grades
 fireenergy-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 79 from Alt; pop 24 grades
 mewtwo-base-set-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-08 | replaced 21 sales of the last 12 months with 314 from Alt; pop 49 grades
+venusaur-base-set-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-08 | replaced 91 sales of the last 12 months with 361 from Alt; pop 52 grades

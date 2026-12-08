@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 65609 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 65879 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6085,42 +6085,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 7 sales, newest 2026-11-23 at $432
 
 ## 1999 Pokémon Base Set 1st Edition Venusaur #15/102 Holo
-`venusaur-base-set-1st-edition-holo-15` · checked 2026-12-03 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
+`venusaur-base-set-1st-edition-holo-15` · checked 2026-12-08 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/dc6e92ea-cb25-44a5-befc-0ba44c0fd68a/external
 
-- **PSA 10**: 7 sales, newest 2026-11-23 at $78,000
-- **PSA 9**: 9 sales, newest 2026-11-23 at $6,600
-- **PSA 8**: 9 sales, newest 2026-11-22 at $5,500
-- **PSA 7**: 6 sales, newest 2026-11-26 at $2,884
-- **PSA 6**: 5 sales, newest 2026-11-30 at $1,530
-- **PSA 5**: 8 sales, newest 2026-11-30 at $1,450
-- **PSA 4**: 5 sales, newest 2026-11-28 at $1,125
-- **PSA 3**: 8 sales, newest 2026-11-29 at $810
-- **PSA 2**: 2 sales, newest 2026-10-27 at $1,200
-- **PSA 1**: 3 sales, newest 2026-11-23 at $630
-- **CGC 10**: 2 sales, newest 2026-11-05 at $8,424
+- **PSA 10**: 28 sales, newest 2026-12-03 at $73,384
+- **PSA 9**: 54 sales, newest 2026-12-05 at $6,113
+- **PSA 8**: 54 sales, newest 2026-12-03 at $4,050
+- **PSA 7**: 17 sales, newest 2026-12-07 at $2,450
+- **PSA 6**: 18 sales, newest 2026-12-03 at $1,700
+- **PSA 5**: 18 sales, newest 2026-11-30 at $1,450
+- **PSA 4**: 16 sales, newest 2026-11-28 at $1,125
+- **PSA 3**: 17 sales, newest 2026-11-29 at $810
+- **PSA 2**: 10 sales, newest 2026-10-26 at $805
+- **PSA 1**: 11 sales, newest 2026-12-06 at $430
+- **CGC 10**: 7 sales, newest 2026-11-05 at $8,424
 - **CGC 9.5**: 2 sales, newest 2026-09-11 at $5,250
-- **CGC 9**: 3 sales, newest 2026-09-12 at $4,000
-- **CGC 8.5**: 3 sales, newest 2026-09-02 at $3,600
-- **CGC 8**: 4 sales, newest 2026-09-02 at $2,849
-- **CGC 7**: 3 sales, newest 2026-11-26 at $1,899
-- **BGS 9.5**: 2 sales, newest 2026-02-22 at $9,500
-- **BGS 9**: 3 sales, newest 2026-11-23 at $3,850
-- **BGS 8.5**: 5 sales, newest 2026-11-26 at $1,987
-- **BGS 8**: 3 sales, newest 2026-10-11 at $3,000
-- **BGS 6**: 2 sales, newest 2026-05-02 at $2,000
-- **BGS 6.5**: 2 sales, newest 2026-11-28 at $1,351
-- **BGS 7**: 2 sales, newest 2026-01-11 at $1,375
-- **BGS 7.5**: 2 sales, newest 2026-10-21 at $2,850
+- **CGC 9**: 13 sales, newest 2026-09-22 at $4,500
+- **CGC 8.5**: 7 sales, newest 2026-11-08 at $3,120
+- **CGC 8**: 6 sales, newest 2026-09-02 at $2,849
+- **CGC 7**: 4 sales, newest 2026-08-14 at $2,199
+- **BGS 9.5**: 5 sales, newest 2026-07-14 at $7,800
+- **BGS 9**: 13 sales, newest 2026-11-23 at $3,850
+- **BGS 8.5**: 15 sales, newest 2026-11-26 at $1,987
+- **BGS 8**: 11 sales, newest 2026-12-03 at $3,400
+- **BGS 5.5**: 1 sale, newest 2026-07-26 at $1,050
+- **BGS 6**: 6 sales, newest 2026-06-21 at $1,540
+- **BGS 6.5**: 3 sales, newest 2026-11-28 at $1,351
+- **BGS 7**: 4 sales, newest 2026-04-26 at $1,888
+- **BGS 7.5**: 10 sales, newest 2026-11-11 at $1,727
 - **CGC 2.5**: 1 sale, newest 2026-02-21 at $600
 - **CGC 3.5**: 2 sales, newest 2026-09-24 at $1,150
-- **CGC 4**: 1 sale, newest 2026-09-06 at $1,099
+- **CGC 4**: 3 sales, newest 2026-10-13 at $825
 - **CGC 4.5**: 3 sales, newest 2026-11-27 at $1,400
 - **CGC 5**: 2 sales, newest 2026-10-18 at $1,369
-- **CGC 5.5**: 2 sales, newest 2026-05-27 at $942
-- **CGC 6**: 1 sale, newest 2026-02-27 at $1,079
+- **CGC 5.5**: 3 sales, newest 2026-09-05 at $985
+- **CGC 6**: 3 sales, newest 2026-05-10 at $1,650
 - **CGC 6.5**: 2 sales, newest 2026-08-26 at $1,614
-- **CGC 7.5**: 4 sales, newest 2026-12-01 at $1,950
-- **PSA 8.5**: 2 sales, newest 2026-11-15 at $4,300
+- **CGC 7.5**: 5 sales, newest 2026-12-01 at $1,950
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $1,020
+- **PSA 6.5**: 3 sales, newest 2026-07-03 at $2,500
+- **PSA 7.5**: 2 sales, newest 2026-10-05 at $4,495
+- **PSA 8.5**: 5 sales, newest 2026-11-15 at $4,300
+- **PSA Authentic**: 4 sales, newest 2026-08-21 at $2,000
+- **TAG 3**: 1 sale, newest 2026-10-15 at $1,031
 
 ## 1999 Pokémon Base Set 1st Edition Zapdos #16/102 Holo
 `zapdos-base-set-1st-edition-holo-16` · checked 2026-12-03 · Alt, Fanatics, eBay, Goldin, Heritage
