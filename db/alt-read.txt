@@ -2745,3 +2745,12 @@ zapdos-g-platinum-arceus-12-holo | BGS 9 | ALT-READ | 2026-12-08 (no sales in la
 zapdos-g-platinum-arceus-12-holo | BGS 8.5 | ALT-READ | 2026-12-08 (no sales in last 12 months)
 zapdos-g-platinum-arceus-12-holo | CGC 9.5 | ALT-READ | 2026-12-08 (no sales in last 12 months)
 zapdos-g-platinum-arceus-12-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read; Dec 3 2026 PSA 10 payment-processing row excluded; CGC BL/AUTH skipped)
+arceus-japanese-platinum-promo-theatrical-release-41 | PSA 10 | ALT-READ | 2026-12-08
+arceus-japanese-platinum-promo-theatrical-release-41 | PSA 9 | ALT-READ | 2026-12-08
+arceus-japanese-platinum-promo-theatrical-release-41 | PSA 8 | ALT-READ | 2026-12-08
+arceus-japanese-platinum-promo-theatrical-release-41 | CGC 10 | ALT-READ | 2026-12-08
+arceus-japanese-platinum-promo-theatrical-release-41 | CGC 9.5 | ALT-READ | 2026-12-08
+arceus-japanese-platinum-promo-theatrical-release-41 | CGC 9 | ALT-READ | 2026-12-08
+arceus-japanese-platinum-promo-theatrical-release-41 | CGC 8.5 | ALT-READ | 2026-12-08
+arceus-japanese-platinum-promo-theatrical-release-41 | CGC 8 | ALT-READ | 2026-12-08
+arceus-japanese-platinum-promo-theatrical-release-41 | ALT-DONE | 2026-12-08 (all PSA and CGC chips read; no BGS chips; CGC BL skipped)
