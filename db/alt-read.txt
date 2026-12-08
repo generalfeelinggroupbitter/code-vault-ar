@@ -3185,3 +3185,15 @@ magneton-base-set-shadowless-holo-9 | ONEREAD-DONE | 2026-12-08 | replaced 2 sal
 nidoqueen-jungle-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 176 from Alt; pop 44 grades
 pinsir-jungle-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-08 | replaced 14 sales of the last 12 months with 250 from Alt; pop 45 grades
 kangaskhan-japanese-jungle-115-holo | ONEREAD-DONE | 2026-12-08 | replaced 52 sales of the last 12 months with 199 from Alt; pop 44 grades
+charizard-base-set-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-08 | replaced 120 sales of the last 12 months with 335 from Alt; pop 56 grades
+magneton-base-set-unlimited-holo-9 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 328 from Alt; pop 54 grades
+hitmonchan-base-set-unlimited-holo-7 | ONEREAD-DONE | 2026-12-08 | replaced 41 sales of the last 12 months with 396 from Alt; pop 56 grades
+chansey-base-set-shadowless-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 227 from Alt; pop 52 grades
+snorlax-japanese-jungle-143-holo | ONEREAD-DONE | 2026-12-08 | replaced 113 sales of the last 12 months with 260 from Alt; pop 47 grades
+venusaur-8-bit-holo-test-print-15 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+clefairy-base-set-unlimited-holo-5 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+ninetales-base-set-unlimited-holo-12 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+snorlax-jungle-1st-edition-holo-11 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+flareon-japanese-jungle-136-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+electrode-jungle-1st-edition-holo-2 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+venomoth-jungle-1st-edition-holo-13 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search

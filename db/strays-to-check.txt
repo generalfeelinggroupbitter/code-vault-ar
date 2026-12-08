@@ -34,3 +34,12 @@ alakazam-base-set-unlimited-holo-1 | SGC 6 | $5 | 2026-05-20 | Alt-reported Alt 
 zapdos-base-set-unlimited-holo-16 | CGC 5 | $5 | 2026-11-04 | Alt-reported eBay (best offer) | grade median $21 | OPEN
 raichu-base-set-shadowless-holo-14 | BGS 6 | $63 | 2025-12-31 | Alt-reported eBay (auction) | grade median $358 | OPEN
 pinsir-jungle-1st-edition-holo-9 | CGC 5 | $3 | 2025-12-24 | Alt-reported eBay (auction) | grade median $21 | OPEN
+charizard-base-set-1st-edition-holo-4 | PSA 10 | $1,750 | 2026-12-03 | Alt-reported eBay (auction) | grade median $990,000 | OPEN
+charizard-base-set-1st-edition-holo-4 | PSA 10 | $17,000 | 2026-10-15 | Alt-reported eBay (best offer) | grade median $990,000 | OPEN
+charizard-base-set-1st-edition-holo-4 | PSA 10 | $4,950 | 2026-10-08 | Alt-reported eBay (best offer) | grade median $990,000 | OPEN
+charizard-base-set-1st-edition-holo-4 | CGC 10 | $6 | 2026-07-31 | Alt-reported eBay (auction) | grade median $105,825 | OPEN
+charizard-base-set-1st-edition-holo-4 | CGC 10 | $10,000 | 2026-07-15 | Alt-reported eBay (auction) | grade median $105,825 | OPEN
+charizard-base-set-1st-edition-holo-4 | CGC 7.5 | $620 | 2026-04-20 | Alt-reported eBay (auction) | grade median $18,300 | OPEN
+charizard-base-set-1st-edition-holo-4 | PSA 8.5 | $35 | 2026-03-12 | Alt-reported eBay (best offer) | grade median $40,024 | OPEN
+charizard-base-set-1st-edition-holo-4 | CGC 6 | $1,000 | 2026-03-08 | Alt-reported eBay (auction) | grade median $14,640 | OPEN
+charizard-base-set-1st-edition-holo-4 | BGS 9.5 | $10,200 | 2025-12-11 | Alt-reported eBay (auction) | grade median $80,990 | OPEN
