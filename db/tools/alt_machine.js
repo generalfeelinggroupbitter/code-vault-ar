@@ -78,14 +78,14 @@
           const readUrl = async (url) => { const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
             let last = -1, same = 0; for (let k = 0; k < 20 && same < 3; k++) { await sleep(1500); let n = 0; walk(frame.contentDocument, (o) => (o.__typename === "MarketTransaction" || o.__typename === "CardPop" ? (n++, true) : false)); same = n === last ? same + 1 : 0; last = n; }
             return ok ? read(frame.contentDocument) : null; };
-          let cands = [];
+          let cands = [], seen = [];   // 9 Dec 01:05: on a no-match, log the names Alt showed, so the matching can be fixed
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
           else for (const q of [c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k)) {
             await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
             await sleep(2500);   // let every result's name arrive before matching
-            cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
+            const allHits = hitsOf(frame.contentDocument); seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
-          if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(6000); continue; }
+          if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search; Alt showed: " + (seen.join(" / ") || "nothing") }); await sleep(6000); continue; }
           let best = null, bestUrl = "", bestName = "";
           for (const [url, nm] of cands) { const r = await readUrl(url); if (r && (!best || sales(r) > sales(best))) { best = r; bestUrl = url; bestName = nm; } if (best && sales(best) >= 5) break; await sleep(6000); }
           if (best && bestName) best.title = bestName;   // the frame keeps Alt's default title; the matched search name is the card's name
