@@ -3209,3 +3209,11 @@ parasect-japanese-jungle-47 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of th
 wigglytuff-japanese-jungle-40-holo | ONEREAD-DONE | 2026-12-08 | replaced 34 sales of the last 12 months with 148 from Alt; pop 44 grades
 exeggutor-japanese-jungle-103 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 56 from Alt; pop 32 grades
 clefable-japanese-jungle-36-holo | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 176 from Alt; pop 45 grades
+meowth-japanese-jungle-52 | ONEREAD-DONE | 2026-12-08 | replaced 11 sales of the last 12 months with 115 from Alt; pop 35 grades
+pidgeot-japanese-jungle-18-holo | ONEREAD-DONE | 2026-12-08 | replaced 55 sales of the last 12 months with 196 from Alt; pop 44 grades
+pinsir-jungle-unlimited-holo-9 | ONEREAD-DONE | 2026-12-08 | replaced 30 sales of the last 12 months with 116 from Alt; pop 29 grades
+nidorina-japanese-jungle-30 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 34 from Alt; pop 29 grades
+rhydon-japanese-jungle-112 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 37 from Alt; pop 30 grades
+weepinbell-japanese-jungle-70 | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 39 from Alt; pop 30 grades
+lickitung-japanese-jungle-108 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 43 from Alt; pop 27 grades
+eevee-japanese-jungle-133 | ONEREAD-DONE | 2026-12-08 | replaced 25 sales of the last 12 months with 111 from Alt; pop 36 grades
