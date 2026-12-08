@@ -1,21 +1,16 @@
 /* The one market rule, shared by every page (display case, AR pointers, vault, Code Base).
-   Owner's rule, 4 Dec 2026:
-   1. Market = the recency-weighted average (last 2 months x3, 2-4 months x2, older x1; a lone recent sale stands alone, never blended) of the last 5 sales in this exact grade from the last 6 months
-      (fewer than 5 in those 6 months: the average of the ones there are).
-   2. No sale in this grade in 6 months: use the grades around it (their own 6-month averages).
-   3. Nothing nearby either: this grade's older sales, shown as an estimate.
-   4. A neighbouring grade with sales in the 6 months but none in the last month is moved by its own
-      6-month price trend: its newest sale price x (1 + 1.5 x the % change from its oldest 6-month sale
-      to its newest). A rise lifts it, a fall lowers it (owner's rule, 4 Dec 2026).
-   5. Grade 10 with only a 9 selling nearby: the 9's market x 4 when the grade 10 pop is below 20,
-      x 3 when it is 20 or more. No pop on file: no multiplier estimate (the 9 stays a floor).
-   6. No sale in 6 months but an older sale in this grade, and a neighbouring grade sells now: anchor on the last sale, find the
-      neighbour's price around that date (within 2 months, else between the sales either side), take the ratio, and apply it to the
-      neighbour's price now (owner, 7 Dec 2026).
-   5. (replaced 7 Dec 2026) One neighbouring grade only: step it through the vintage / vintage-grail / modern grade step tables; a 10 from a 9 uses the PSA 10 pop tier.
+   Owner's rule, 8 Dec 2026 (replaces the 6-month rule of 4 and 7 Dec): the Pokémon market moves fast, so "recent" means the LAST MONTH.
+   1. Sales in this exact grade in the last month: the last 5 of them, the newest counting most.
+   2. Only one sale in the last month: that sale stands on its own.
+   2b. Matching grades (owner, 8 Dec 2026): a PSA 9, a BGS 9.5 and a CGC 10 sell for about the same. When this grade has no sale in the last month
+       but one of the others did, price it from that sale with the database's ratio (a BGS 9.5 or CGC 10 sells for about 1.3x a PSA 9 modern, 1.6-1.7x vintage).
+   3. No sale in the last month: estimate from the neighbouring grade(s) of the same grader that sold in the last month, with the grade step tables
+      (vintage / vintage grail / modern; a 10 from a 9 by the PSA 10 pop tier). Both neighbours sold: priced between them.
+   4. No neighbour sold in the last month either: anchor on this grade's last sale and move it by how much the nearest grade that did sell in the last
+      month (e.g. PSA 8 or PSA 7 for a PSA 10) has moved since then.
    Sold prices only. Also draws the Sales tab (pop report + recent transactions) and the vendor price box. */
 (function () {
-  const DAY = 864e5, SIX = 183 * DAY;
+  const DAY = 864e5, SIX = 31 * DAY;   // "recent" = the last month (owner, 8 Dec 2026); the name stays for the callers
   const num = (g) => { const m = String(g || "").match(/(\d+(?:\.\d+)?)\s*$/); return m ? parseFloat(m[1]) : NaN; };
   const time = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime();
   const special = (g) => /pristine|black/i.test(String(g || ""));
@@ -23,11 +18,11 @@
   const nice = (x) => { const t = new Date(String(x).length === 7 ? x + "-15" : x); return isNaN(t) ? String(x || "") : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
   const avg = (a) => a.reduce((s, x) => s + x.usd, 0) / a.length;
 
-  /* Grade steps (owner, 7 Dec 2026), medians from the database: price of each grade as a share of the grade above it. */
-  const STEP_V = { 8: .52, 7: .64, 6: .74, 5: .82, 4: .83, 3: .89, 2: .97, 1: 1 };           // vintage (2007 and earlier)
-  const STEP_G = { 8: .45, 7: .57, 6: .8, 5: .83, 4: .85, 3: .8, 2: .96, 1: .95 };           // vintage grails (PSA 9 at $5,000 or more)
-  const STEP_M = { 8: .87, 7: .8, 6: .8, 5: .8, 4: .85, 3: .85, 2: .9, 1: .95 };             // modern (2017 on; below 8 few sales, provisional)
-  const tenOver9 = (pop, modern) => modern ? 2.4 : pop == null ? 6.8 : pop < 10 ? 7 : pop < 20 ? 10 : pop < 50 ? 12 : pop < 100 ? 7.5 : pop < 250 ? 5.4 : 5;
+  /* Grade steps (owner, 7 Dec 2026; re-measured on 2,976 cards' last-12-month sales and updated 8 Dec 2026), medians from the database: price of each grade as a share of the grade above it. */
+  const STEP_V = { 8: .52, 7: .64, 6: .71, 5: .82, 4: .78, 3: .95, 2: .98, 1: 1 };           // vintage (2007 and earlier)
+  const STEP_G = { 8: .46, 7: .65, 6: .72, 5: .81, 4: .83, 3: .82, 2: .88, 1: 1 };           // vintage grails (PSA 9 at $5,000 or more)
+  const STEP_M = { 8: .43, 7: .75, 6: .71, 5: .64, 4: .85, 3: .85, 2: .9, 1: .95 };             // modern (2008 on; 4 and below: too few sales, provisional)
+  const tenOver9 = (pop, modern) => modern ? 4.4 : pop == null ? 7.8 : pop < 10 ? 7 : pop < 20 ? 10.4 : pop < 50 ? 12.3 : pop < 100 ? 8.2 : pop < 250 ? 5.6 : 5.1;
   function steps(d, ng, v, my, popList) {
     const ym = String(d.name || d.year || "").match(/(?:^|\D)((?:19|20)\d\d)/), y = ym ? +ym[1] : 0, modern = y >= 2008;
     const G = String(d.grader || "").trim(), pe = (popList || []).find((r) => String(r[0]).trim().toLowerCase() === (G + " 10").toLowerCase()), pop = pe && +pe[1] >= 0 ? +pe[1] : null;
@@ -52,18 +47,27 @@
     // 1. this grade, last 6 months, last 5
     const six = mine.filter(recent).slice(0, 5);
     if (six.length) {
-      const wt = (x) => { const a = (ref - time(x.d)) / DAY; return a <= 60 ? 3 : a <= 120 ? 2 : 1; };   // owner, 7 Dec 2026: the closest 2 months count most
+      const wt = (x) => 5 - six.indexOf(x);   // newest counts most: 5, 4, 3, 2, 1 (owner, 8 Dec 2026)
       let v = six.reduce((t, x) => t + x.usd * wt(x), 0) / six.reduce((t, x) => t + wt(x), 0), blend = "";
       return pack("last5", v, six, { text: money(v), label: (d.verified ? "✓ " : "") + "Market · last " + six.length, cap: "Market",
         sub: (six.length > 1 ? money(Math.min(...six.map((x) => x.usd))) + " – " + money(Math.max(...six.map((x) => x.usd))) + " · " : "") + "newest " + nice(six[0].d),
-        meta: six.length > 1 ? "last " + six.length + " sales · newest weigh most · 6 months" : "from the only sale in 6 months",
-        basis: "Weighted average of the last " + (six.length === 1 ? "sale" : six.length + " sales") + " in " + (G + " " + (d.grade || "")).trim() + " from the last 6 months (sales from the last 2 months count 3x, 2 to 4 months 2x, older 1x): " + six.map((x) => money(x.usd) + " (" + nice(x.d) + ")").join(", ") + "." + blend }); }
-    // hand-set price (owner, 7 Dec 2026): only when this grade has no sale in the last 6 months. A real recent sale always wins.
+        meta: six.length > 1 ? "last " + six.length + " sales · newest weigh most · last month" : "from the only sale in the last month",
+        basis: "Weighted average of the last " + (six.length === 1 ? "sale" : six.length + " sales") + " in " + (G + " " + (d.grade || "")).trim() + " from the last month (the newest counts most): " + six.map((x) => money(x.usd) + " (" + nice(x.d) + ")").join(", ") + "." + blend }); }
+    // hand-set price (owner, 7 Dec 2026): only when this grade has no sale in the last month. A real recent sale always wins.
     const hay = ["name", "sub", "label", "cert", "certNo", "title", "set"].map((k) => JSON.stringify(d[k] || "")).join(" "), hs = HAND_SET.find((h) => h.re.test(hay) && h.grade.toLowerCase() === me);
-    if (hs) return pack("set", hs.usd, [], { text: "~" + money(hs.usd), label: "Estimate · set price", cap: "Estimate", sub: "set from the card's rarity", meta: "no sale in 6 months · set from rarity", basis: hs.note });
+    if (hs) return pack("set", hs.usd, [], { text: "~" + money(hs.usd), label: "Estimate · set price", cap: "Estimate", sub: "set from the card's rarity", meta: "no sale in the last month · set from rarity", basis: hs.note });
     // this grade's older sales (last 5 within 12 months of its newest)
     const old = mine.length ? mine.filter((x) => time(mine[0].d) - time(x.d) <= 365 * DAY).slice(0, 5) : [];
-    // 2. the grades around it, each from its own last 6 months
+    // 2b. matching grades (owner, 8 Dec 2026): PSA 9 = BGS 9.5 = CGC 10, roughly. Ratios to a PSA 9 measured on the database (8 Dec 2026).
+    const ymm = String(d.name || d.year || "").match(/(?:^|\D)((?:19|20)\d\d)/), modernCard = ymm ? +ymm[1] >= 2008 : false;
+    const EQ = { "psa 9": 1, "bgs 9.5": modernCard ? 1.31 : 1.66, "cgc 10": modernCard ? 1.33 : 1.57 };
+    if (EQ[me] != null) {
+      const twin = Object.keys(EQ).filter((k) => k !== me).map((k) => ({ k, s: ok.filter(recent).filter((x) => String(x.g).trim().toLowerCase() === k).slice(0, 5) })).filter((t) => t.s.length).sort((a, b) => time(b.s[0].d) - time(a.s[0].d))[0];
+      if (twin) { const tw = twin.s.reduce((t, x, i) => t + x.usd * (5 - i), 0) / twin.s.reduce((t, x, i) => t + (5 - i), 0), v = tw / EQ[twin.k] * EQ[me], nm = twin.k.toUpperCase().replace("BGS", "BGS").replace("CGC", "CGC");
+        return pack("nearby", v, [], { br: { kind: "twin", v, lvl: "Moderate" }, text: "~" + money(v), label: "Estimate · from " + nm, cap: "Estimate", sub: "from " + nm + " · matching grade", meta: "no sale in the last month · from " + nm,
+          basis: "No " + (G + " " + (d.grade || "")).trim() + " sale in the last month. A PSA 9, a BGS 9.5 and a CGC 10 sell for about the same, so it is priced from the " + nm + " sales in the last month (" + twin.s.map((x) => money(x.usd) + " " + nice(x.d)).join(", ") + ")" + (EQ[me] === EQ[twin.k] ? "." : ", using the database's ratio for " + (modernCard ? "modern" : "vintage") + " cards (BGS 9.5 and CGC 10 run about " + EQ["cgc 10"].toFixed(2) + "-" + EQ["bgs 9.5"].toFixed(2) + " times a PSA 9).") + " An estimate, not a sale." }); }
+    }
+    // 3. the neighbouring grades of the same grader that sold in the last month
     if (!isNaN(my) && G && !special(d.grade)) {
       const by = {}; ok.filter(recent).forEach((x) => { const g = String(x.g); if (!g.toUpperCase().startsWith(G.toUpperCase()) || special(g)) return; const n = num(g); if (isNaN(n) || n === my) return; (by[n] = by[n] || []).push(x); });
       const side = (n) => { const u = by[n].slice(0, 5), all = by[n], last = all[0], first = all[all.length - 1]; let v = avg(u), adj = null;
@@ -73,14 +77,15 @@
       const adjNote = (x) => x && x.adj != null ? " (" + gl(x.g) + " has no sale in the last month, so its price is moved " + (x.adj >= 0 ? "up " : "down ") + Math.abs(x.adj) + "% from its 6-month trend)" : "";
       const ns = Object.keys(by).map(Number), loN = ns.filter((n) => n < my).sort((a, b) => b - a)[0], hiN = ns.filter((n) => n > my).sort((a, b) => a - b)[0];
       const lo = loN != null ? side(loN) : null, hi = hiN != null ? side(hiN) : null;
-      if (lo && hi && hi.v > lo.v) { const f = (my - lo.g) / (hi.g - lo.g), v = Math.exp(Math.log(lo.v) + (Math.log(hi.v) - Math.log(lo.v)) * f);
-        return pack("nearby", v, [], { br: { lo, hi, kind: "between", v }, text: "~" + money(v), label: "Estimate · nearby grades", cap: "Estimate", sub: "between " + gl(lo.g) + " and " + gl(hi.g), meta: "between " + gl(lo.g) + " and " + gl(hi.g) + " · 6 months",
-          basis: "No " + gl(my) + " sale in the last 6 months, so it is priced between " + gl(lo.g) + " (" + money(lo.v) + ") and " + gl(hi.g) + " (" + money(hi.v) + "), from their sales in the last 6 months." + adjNote(lo) + adjNote(hi) + (old.length ? " " + gl(my) + " last sold for " + money(old[0].usd) + " on " + nice(old[0].d) + "." : "") + " An estimate, not a sale." }); }
-      if (!old.length && (lo || hi) && Number.isInteger(my) && my >= 1 && my <= 10) {   // rule 5 (owner, 7 Dec 2026): one neighbour only: step it through the grade step tables
-        const s = lo || hi, st = steps(d, s.g, s.v, my, d.pop);
+      const adj = (x) => !!x && Math.abs(x.g - my) <= 1, adjOne = adj(lo) ? lo : adj(hi) ? hi : null;   // "neighbouring" = the grade right next to it (owner, 8 Dec 2026)
+      if (lo && hi && hi.v > lo.v && ((adj(lo) && adj(hi)) || !old.length)) { const f = (my - lo.g) / (hi.g - lo.g), v = Math.exp(Math.log(lo.v) + (Math.log(hi.v) - Math.log(lo.v)) * f);
+        return pack("nearby", v, [], { br: { lo, hi, kind: "between", v }, text: "~" + money(v), label: "Estimate · nearby grades", cap: "Estimate", sub: "between " + gl(lo.g) + " and " + gl(hi.g), meta: "between " + gl(lo.g) + " and " + gl(hi.g) + " · last month",
+          basis: "No " + gl(my) + " sale in the last month, so it is priced between " + gl(lo.g) + " (" + money(lo.v) + ") and " + gl(hi.g) + " (" + money(hi.v) + "), from their sales in the last month." + adjNote(lo) + adjNote(hi) + (old.length ? " " + gl(my) + " last sold for " + money(old[0].usd) + " on " + nice(old[0].d) + "." : "") + " An estimate, not a sale." }); }
+      if ((adjOne || !old.length) && (lo || hi) && Number.isInteger(my) && my >= 1 && my <= 10) {   // step 3: a neighbour sold in the last month: step it through the grade step tables
+        const s = adjOne || lo || hi, st = steps(d, s.g, s.v, my, d.pop);
         if (st) return pack("nearby", st.v, [], { br: { lo, hi, kind: "steps", v: st.v, lvl: st.lvl }, text: "~" + money(st.v), label: "Estimate · from " + gl(s.g), cap: "Estimate", sub: gl(s.g) + " × " + st.f.toFixed(2) + (st.grail ? " (grail)" : st.modern ? " (modern)" : ""), meta: "from " + gl(s.g) + " · " + (st.grail ? "grail" : st.modern ? "modern" : "vintage") + " steps",
-          basis: "No " + gl(my) + " sale on file and only " + gl(s.g) + " sells nearby (" + money(s.v) + " over the last 6 months)." + adjNote(s) + " Using the database's " + (st.grail ? "grail" : st.modern ? "modern" : "vintage") + " grade steps" + st.why + ", it is estimated at " + st.f.toFixed(2) + " times the " + gl(s.g) + " price. An estimate, not a sale." }); }
-      if (old.length && (lo || hi)) {   // rule 6 (owner, 7 Dec 2026): anchor on this grade's last sale, then move it by how far the neighbour has moved since
+          basis: "No " + gl(my) + " sale on file and only " + gl(s.g) + " sells nearby (" + money(s.v) + " over the last month)." + adjNote(s) + " Using the database's " + (st.grail ? "grail" : st.modern ? "modern" : "vintage") + " grade steps" + st.why + ", it is estimated at " + st.f.toFixed(2) + " times the " + gl(s.g) + " price. An estimate, not a sale." }); }
+      if (old.length && (lo || hi)) {   // step 4 (owner, 7 and 8 Dec 2026): no neighbour sold in the last month: anchor on this grade's last sale, move it by how far the nearest grade that did sell has moved since
         const s0 = lo || hi, ng = s0.g, ns2 = ok.filter((x) => { const g = String(x.g); return g.toUpperCase().startsWith(G.toUpperCase()) && !special(g) && num(g) === ng; }), t0 = time(old[0].d);
         let then = null, how = "";
         const close = ns2.filter((x) => Math.abs(time(x.d) - t0) <= 60 * DAY);
@@ -90,20 +95,20 @@
           else if (bef || aft) { then = (bef || aft).usd; how = "sold " + money(then) + " on " + nice((bef || aft).d); } }
         if (then > 0 && old[0].usd > 0) { const ratio = old[0].usd / then, v = ratio * s0.v, near = close.length > 0 && t0 > ref - 400 * DAY;
           return pack("nearby", v, [], { br: { lo, hi, kind: "anchored", v, lvl: near ? "Moderate" : "Low" }, text: "~" + money(v), label: "Estimate · from last sale", cap: "Estimate", sub: gl(my) + " last sale × " + gl(ng) + " growth", meta: "last sold " + nice(old[0].d) + " · " + gl(ng) + " moved since",
-            basis: "No " + gl(my) + " sale in the last 6 months. Its last sale was " + money(old[0].usd) + " on " + nice(old[0].d) + ". Around then " + gl(ng) + " " + how + ", so " + gl(my) + " sold for about " + ratio.toFixed(1) + " times the " + gl(ng) + " price. " + gl(ng) + " is " + money(s0.v) + " now, so " + gl(my) + " is estimated at " + ratio.toFixed(1) + " times that." + adjNote(s0) + " An estimate, not a sale." }); }
+            basis: "No " + gl(my) + " sale in the last month. Its last sale was " + money(old[0].usd) + " on " + nice(old[0].d) + ". Around then " + gl(ng) + " " + how + ", so " + gl(my) + " sold for about " + ratio.toFixed(1) + " times the " + gl(ng) + " price. " + gl(ng) + " is " + money(s0.v) + " now, so " + gl(my) + " is estimated at " + ratio.toFixed(1) + " times that." + adjNote(s0) + " An estimate, not a sale." }); }
         if (Number.isInteger(my) && my >= 1 && my <= 10 && !special(d.grade)) {   // no neighbour sale near the old sale to compare with: stack the old sale and the grade steps
           const sp = steps(d, ng, s0.v, my, d.pop), oa = avg(old);
           if (sp && sp.v > 0 && oa > 0) { let v = Math.sqrt(oa * sp.v); if (lo && v < lo.v) v = lo.v; if (hi && v > hi.v) v = hi.v;
-            return pack("nearby", v, [], { br: { lo, hi, kind: "stacked", v, lvl: "Low" }, text: "~" + money(v), label: "Estimate · old sale + steps", cap: "Estimate", sub: "last sold " + nice(old[0].d) + " · " + gl(ng) + " steps", meta: "no sale in 6 months · last sold " + nice(old[0].d),
-              basis: "No " + gl(my) + " sale in the last 6 months. Its last sale was " + money(old[0].usd) + " on " + nice(old[0].d) + ", and " + gl(ng) + " has no sale from around then to compare with. So it is the middle of that old sale (" + money(oa) + ") and the " + gl(ng) + " price now (" + money(s0.v) + ") stepped to " + gl(my) + " with the database's " + (sp.grail ? "grail" : sp.modern ? "modern" : "vintage") + " steps (" + money(sp.v) + ")" + sp.why + "." + adjNote(s0) + " An estimate, not a sale." }); } } }
+            return pack("nearby", v, [], { br: { lo, hi, kind: "stacked", v, lvl: "Low" }, text: "~" + money(v), label: "Estimate · old sale + steps", cap: "Estimate", sub: "last sold " + nice(old[0].d) + " · " + gl(ng) + " steps", meta: "no sale in the last month · last sold " + nice(old[0].d),
+              basis: "No " + gl(my) + " sale in the last month. Its last sale was " + money(old[0].usd) + " on " + nice(old[0].d) + ", and " + gl(ng) + " has no sale from around then to compare with. So it is the middle of that old sale (" + money(oa) + ") and the " + gl(ng) + " price now (" + money(s0.v) + ") stepped to " + gl(my) + " with the database's " + (sp.grail ? "grail" : sp.modern ? "modern" : "vintage") + " steps (" + money(sp.v) + ")" + sp.why + "." + adjNote(s0) + " An estimate, not a sale." }); } } }
       if (old.length && (lo || hi)) { let v = avg(old); if (lo && v < lo.v) v = lo.v; if (hi && v > hi.v) v = hi.v;   // older sales, kept in line with what neighbours sell for now
-        return pack("older", v, old, { br: null, text: "~" + money(v), label: "Estimate · older sales", cap: "Estimate", sub: "last sold " + nice(old[0].d), meta: "no sale in 6 months · last sold " + nice(old[0].d),
-          basis: "No " + gl(my) + " sale in the last 6 months. Based on its last " + (old.length === 1 ? "sale" : old.length + " sales") + " (newest " + nice(old[0].d) + ")" + (v !== avg(old) ? ", adjusted to stay in line with " + gl((lo && v === lo.v ? lo : hi).g) + " sales from the last 6 months" : "") + ". An estimate, not a sale." }); }
+        return pack("older", v, old, { br: null, text: "~" + money(v), label: "Estimate · older sales", cap: "Estimate", sub: "last sold " + nice(old[0].d), meta: "no sale in the last month · last sold " + nice(old[0].d),
+          basis: "No " + gl(my) + " sale in the last month. Based on its last " + (old.length === 1 ? "sale" : old.length + " sales") + " (newest " + nice(old[0].d) + ")" + (v !== avg(old) ? ", adjusted to stay in line with " + gl((lo && v === lo.v ? lo : hi).g) + " sales from the last 6 months" : "") + ". An estimate, not a sale." }); }
     }
     // 3. only older sales in this grade
     if (old.length) { const v = avg(old);
-      return pack("older", v, old, { text: "~" + money(v), label: "Estimate · older sales", cap: "Estimate", sub: "last sold " + nice(old[0].d), meta: "no sale in 6 months · last sold " + nice(old[0].d),
-        basis: "No sale in this grade in the last 6 months. Based on its last " + (old.length === 1 ? "sale" : old.length + " sales") + " (newest " + nice(old[0].d) + "). An estimate, not a sale." }); }
+      return pack("older", v, old, { text: "~" + money(v), label: "Estimate · older sales", cap: "Estimate", sub: "last sold " + nice(old[0].d), meta: "no sale in the last month · last sold " + nice(old[0].d),
+        basis: "No sale in this grade in the last month. Based on its last " + (old.length === 1 ? "sale" : old.length + " sales") + " (newest " + nice(old[0].d) + "). An estimate, not a sale." }); }
     return null;
   }
 
@@ -115,13 +120,13 @@
     if (m.kind === "last5") {
       const n = m.n || 1; lvl = n >= 4 ? "High" : n >= 2 ? "Moderate" : "Low";
       lo = n > 1 ? m.lo : m.v * 0.85; hi = n > 1 ? m.hi : m.v * 1.15;
-      why = n === 1 ? "Only one sale in 6 months" : n + " sales in 6 months";
+      why = n === 1 ? "Only one sale in the last month" : n + " sales in the last month";
     } else if (m.kind === "nearby") {
-      const b = m.br || {}; lvl = b.kind === "between" ? "Moderate" : (b.kind === "anchored" || b.kind === "steps" || b.kind === "stacked") ? b.lvl : "Low";
-      if (b.kind === "between" && b.lo && b.hi) { lo = Math.min(b.lo.v, b.hi.v); hi = Math.max(b.lo.v, b.hi.v); } else if (b.kind === "multiple") { lo = m.v * 0.7; hi = m.v * 1.3; } else if (b.kind === "anchored") { lo = m.v * 0.7; hi = m.v * 1.4; } else if (b.kind === "steps") { lo = m.v * 0.65; hi = m.v * 1.35; } else if (b.kind === "stacked") { lo = m.v * 0.6; hi = m.v * 1.6; } else { lo = m.v * 0.75; hi = m.v * 1.25; }
-      why = b.kind === "between" ? "Estimated from the grades either side" : b.kind === "stacked" ? "From its old sale and the grade next to it" : b.kind === "steps" ? "Estimated from the grade next to it, using grade steps" : b.kind === "anchored" ? "From its last sale, moved by the grade next to it" : b.kind === "multiple" ? "Estimated from the grade below" : "Estimated from one nearby grade";
+      const b = m.br || {}; lvl = b.kind === "between" ? "Moderate" : (b.kind === "anchored" || b.kind === "steps" || b.kind === "stacked" || b.kind === "twin") ? b.lvl : "Low";
+      if (b.kind === "between" && b.lo && b.hi) { lo = Math.min(b.lo.v, b.hi.v); hi = Math.max(b.lo.v, b.hi.v); } else if (b.kind === "multiple") { lo = m.v * 0.7; hi = m.v * 1.3; } else if (b.kind === "anchored") { lo = m.v * 0.7; hi = m.v * 1.4; } else if (b.kind === "twin") { lo = m.v * 0.75; hi = m.v * 1.3; } else if (b.kind === "steps") { lo = m.v * 0.65; hi = m.v * 1.35; } else if (b.kind === "stacked") { lo = m.v * 0.6; hi = m.v * 1.6; } else { lo = m.v * 0.75; hi = m.v * 1.25; }
+      why = b.kind === "twin" ? "Estimated from a matching grade (PSA 9 / BGS 9.5 / CGC 10)" : b.kind === "between" ? "Estimated from the grades either side" : b.kind === "stacked" ? "From its old sale and the grade next to it" : b.kind === "steps" ? "Estimated from the grade next to it, using grade steps" : b.kind === "anchored" ? "From its last sale, moved by the grade next to it" : b.kind === "multiple" ? "Estimated from the grade below" : "Estimated from one nearby grade";
     } else if (m.kind === "set") { lvl = "Low"; lo = m.v * 0.5; hi = m.v * 1.5; why = "Set from the card's rarity (13 graded by CGC)"; }
-    else { lvl = "Low"; lo = m.v * 0.75; hi = m.v * 1.25; why = "No sale in 6 months"; }
+    else { lvl = "Low"; lo = m.v * 0.75; hi = m.v * 1.25; why = "No sale in the last month"; }
     lo = Math.min(lo, m.v); hi = Math.max(hi, m.v);
     return { level: lvl, lo, hi, v: m.v, why };
   }
@@ -318,5 +323,5 @@
     box.append(w); return w;
   }
 
-  window.CVMarket = { of, confidence, confBar, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 183 };
+  window.CVMarket = { of, confidence, confBar, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 31, RECENT_DAYS: 31 };
 })();
