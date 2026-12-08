@@ -3425,3 +3425,11 @@ blaine-s-arcanine-gym-challenge-unlimited-holo-1 | ONEREAD-DONE | 2026-12-09 | r
 blaine-gym-challenge-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 109 from Alt; pop 33 grades
 erika-s-venusaur-gym-challenge-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 233 from Alt; pop 49 grades
 koga-gym-challenge-1st-edition-holo-19 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 105 from Alt; pop 30 grades
+misty-s-gyarados-gym-challenge-unlimited-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 212 from Alt; pop 50 grades
+koga-s-ditto-gym-challenge-unlimited-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 142 from Alt; pop 42 grades
+giovanni-s-persian-gym-challenge-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 196 from Alt; pop 46 grades
+blaine-gym-challenge-unlimited-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 116 from Alt; pop 37 grades
+koga-gym-challenge-unlimited-holo-19 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 97 from Alt; pop 40 grades
+typhlosion-neo-genesis-1st-edition-black-dot-error-17 | ONEREAD-DONE | 2026-12-09 | replaced 32 sales of the last 12 months with 18 from Alt; pop 11 grades
+slowking-neo-genesis-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 231 from Alt; pop 41 grades
+feraligatr-neo-genesis-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 163 from Alt; pop 44 grades
