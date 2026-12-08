@@ -18,11 +18,29 @@
    "g": "PSA 10",
    "usd": 477.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC 9",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC 8",
+   "usd": 11,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-08"
 }

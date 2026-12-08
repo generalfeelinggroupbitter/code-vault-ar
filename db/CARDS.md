@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3039 cards, 55881 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3039 cards, 55893 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21303,14 +21303,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-12-06 at $163
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Rhyperior Lv.X 1st Edition Holo
-`rhyperior-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo` · checked 2026-12-07 · -
+`rhyperior-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-23 at $876
+- **CGC 10**: 4 sales, newest 2026-11-25 at $209
+- **CGC 9**: 1 sale, newest 2026-02-28 at $44
+- **CGC 8.5**: 2 sales, newest 2026-12-05 at $40
+- **CGC 8**: 2 sales, newest 2026-06-14 at $16
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Spiritomb Holo
-`spiritomb-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -
+`spiritomb-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
 
 - **PSA 10**: 1 sale, newest 2026-10-17 at $477
+- **CGC 9**: 1 sale, newest 2026-10-18 at $16
+- **CGC 8**: 2 sales, newest 2026-10-25 at $17
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Yanmega Holo
 `yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -
