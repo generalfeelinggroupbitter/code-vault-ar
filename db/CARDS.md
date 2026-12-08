@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3029 cards, 55135 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3030 cards, 55165 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19001,6 +19001,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-26 at $1,890
 - **PSA 8**: 1 sale, newest 2026-08-03 at $148
+
+## 2007 Pokémon Diamond & Pearl #6 Lucario Reverse Holo
+`lucario-diamond-pearl-reverse-holo-6` · checked 2026-12-08 · -
+
+- **PSA 10**: 1 sale, newest 2026-05-25 at $9,000
+- **PSA 9**: 3 sales, newest 2026-10-21 at $2,950
+- **PSA 8**: 18 sales, newest 2026-11-24 at $128
+- **CGC 10**: 1 sale, newest 2026-08-09 at $305
+- **CGC 9**: 2 sales, newest 2026-08-01 at $123
+- **CGC 8.5**: 5 sales, newest 2026-09-04 at $55
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #10 Infernape Lv.X
 `infernape-lv-x-diamond-pearl-black-star-promo-10` · checked 2026-12-08 · -

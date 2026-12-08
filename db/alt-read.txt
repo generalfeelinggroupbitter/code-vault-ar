@@ -2661,3 +2661,13 @@ umbreon-undaunted-german-holo-10 | CGC 9 | ALT-READ | 2026-12-08
 umbreon-undaunted-german-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08 (only a 2024 sale)
 umbreon-undaunted-german-holo-10 | CGC 8 | ALT-READ | 2026-12-08 (no sales)
 umbreon-undaunted-german-holo-10 | ALT-DONE | 2026-12-08 (no PSA grades exist; all BGS and CGC chips read)
+lucario-diamond-pearl-reverse-holo-6 | PSA 10 | ALT-READ | 2026-12-08
+lucario-diamond-pearl-reverse-holo-6 | PSA 9 | ALT-READ | 2026-12-08
+lucario-diamond-pearl-reverse-holo-6 | PSA 8 | ALT-READ | 2026-12-08
+lucario-diamond-pearl-reverse-holo-6 | CGC 10 | ALT-READ | 2026-12-08
+lucario-diamond-pearl-reverse-holo-6 | CGC 9 | ALT-READ | 2026-12-08
+lucario-diamond-pearl-reverse-holo-6 | CGC 8.5 | ALT-READ | 2026-12-08
+lucario-diamond-pearl-reverse-holo-6 | BGS 8.5 | ALT-READ | 2026-12-08 (no sales)
+lucario-diamond-pearl-reverse-holo-6 | CGC 9.5 | ALT-READ | 2026-12-08 (only 2023-24 sales)
+lucario-diamond-pearl-reverse-holo-6 | CGC 8 | ALT-READ | 2026-12-08 (newest Oct 2025, older than 12 months)
+lucario-diamond-pearl-reverse-holo-6 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt research page)
