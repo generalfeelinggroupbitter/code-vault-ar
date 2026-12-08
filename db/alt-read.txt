@@ -3082,3 +3082,6 @@ poliwrath-japanese-base-set-62-holo | ONEREAD-DONE | 2026-12-08 | replaced 8 sal
 kakuna-japanese-base-set-no-rarity-14 | ONEREAD-DONE | 2026-12-08 | replaced 11 sales of the last 12 months with 18 from Alt; pop 19 grades
 arcanine-japanese-base-set-no-rarity-59 | ONEREAD-DONE | 2026-12-08 | replaced 16 sales of the last 12 months with 29 from Alt; pop 12 grades
 farfetchd-japanese-base-set-no-rarity-83 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 20 from Alt; pop 11 grades
+magneton-japanese-base-set-82-holo | ONEREAD-DONE | 2026-12-08 | replaced 12 sales of the last 12 months with 253 from Alt; pop 44 grades
+ivysaur-japanese-base-set-no-rarity-2 | ONEREAD-DONE | 2026-12-08 | replaced 19 sales of the last 12 months with 47 from Alt; pop 23 grades
+dragonair-japanese-base-set-no-rarity-148 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 19 from Alt; pop 12 grades
