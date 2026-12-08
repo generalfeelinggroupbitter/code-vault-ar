@@ -3012,3 +3012,4 @@ blastoise-japanese-base-set-no-rarity-9-holo | ONEREAD-DONE | 2026-12-08 | repla
 pikachu-japanese-base-set-no-rarity-25 | ONEREAD-DONE | 2026-12-08 | replaced 141 sales of the last 12 months with 160 from Alt
 nidoking-japanese-base-set-no-rarity-34-holo | ONEREAD-DONE | 2026-12-08 | replaced 59 sales of the last 12 months with 71 from Alt
 clefairy-japanese-base-set-no-rarity-35-holo | ONEREAD-DONE | 2026-12-08 | replaced 48 sales of the last 12 months with 71 from Alt
+squirtle-japanese-base-set-no-rarity-7 | ONEREAD-DONE | 2026-12-08 | replaced 97 sales of the last 12 months with 135 from Alt

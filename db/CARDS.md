@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56734 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56772 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2050,21 +2050,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-18 at $180
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Squirtle #007
-`squirtle-japanese-base-set-no-rarity-7` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`squirtle-japanese-base-set-no-rarity-7` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/2f7bdeb6-a2f8-4510-b247-719168358395/external
 
-- **PSA 10**: 7 sales, newest 2026-11-09 at $27,600
-- **PSA 9**: 38 sales, newest 2026-11-15 at $1,538
-- **PSA 8**: 21 sales, newest 2026-11-29 at $549
-- **PSA 7**: 8 sales, newest 2026-11-21 at $267
-- **PSA 6**: 4 sales, newest 2026-11-12 at $235
-- **PSA 5**: 3 sales, newest 2026-11-30 at $247
-- **PSA 4**: 1 sale, newest 2026-09-11 at $100
-- **PSA 3**: 1 sale, newest 2026-09-09 at $100
-- **PSA 2**: 1 sale, newest 2026-10-06 at $90
-- **PSA 1**: 4 sales, newest 2026-11-09 at $260
+- **PSA 10**: 6 sales, newest 2026-11-08 at $27,600
+- **PSA 9**: 42 sales, newest 2026-11-15 at $1,538
+- **PSA 8**: 23 sales, newest 2026-11-29 at $549
+- **PSA 7**: 13 sales, newest 2026-11-21 at $267
+- **PSA 6**: 13 sales, newest 2026-11-12 at $235
+- **PSA 5**: 16 sales, newest 2026-11-30 at $247
+- **PSA 4**: 3 sales, newest 2026-09-11 at $100
+- **PSA 3**: 2 sales, newest 2026-09-09 at $100
+- **PSA 2**: 2 sales, newest 2026-10-06 at $90
+- **PSA 1**: 5 sales, newest 2026-12-06 at $265
 - **CGC 9**: 2 sales, newest 2026-10-27 at $900
 - **CGC 8**: 4 sales, newest 2026-11-02 at $599
-- **Raw**: 3 sales, newest 2026-11-24 at $103
+- Raw: *none found*
+- **CGC 0**: 2 sales, newest 2026-01-21 at $35
+- **CGC 5.5**: 1 sale, newest 2026-07-19 at $76
+- **CGC 6**: 1 sale, newest 2026-01-19 at $40
 - **CGC 7.5**: 3 sales, newest 2026-11-18 at $218
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Starmie #121
