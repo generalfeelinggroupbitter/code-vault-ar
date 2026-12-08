@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 60544 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 60791 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2522,21 +2522,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 4 sales, newest 2026-11-23 at $25
 
 ## 1996 Pokémon Japanese Base Set Raichu #026 Holo
-`raichu-japanese-base-set-26-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Heritage
+`raichu-japanese-base-set-26-holo` · checked 2026-12-08 · Alt, Fanatics Collect, Heritage, https://alt.xyz/itm/fd0d7db2-1367-4d8c-be56-50bbba44adb7/external
 
-- **PSA 10**: 4 sales, newest 2026-11-23 at $1,710
-- **PSA 9**: 1 sale, newest 2026-11-16 at $264
-- PSA 8: *none found*
-- **PSA 7**: 1 sale, newest 2026-11-30 at $62
-- PSA 6: *none found*
-- PSA 5: *none found*
-- **PSA 4**: 1 sale, newest 2026-11-30 at $39
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 8**: 1 sale, newest 2026-11-30 at $65
+- **PSA 10**: 23 sales, newest 2026-11-30 at $1,555
+- **PSA 9**: 50 sales, newest 2026-12-01 at $250
+- **PSA 8**: 33 sales, newest 2026-11-22 at $89
+- **PSA 7**: 11 sales, newest 2026-12-05 at $100
+- **PSA 6**: 8 sales, newest 2026-11-24 at $51
+- **PSA 5**: 4 sales, newest 2026-11-22 at $60
+- **PSA 4**: 4 sales, newest 2026-11-29 at $39
+- **PSA 3**: 2 sales, newest 2026-10-12 at $895
+- **PSA 2**: 1 sale, newest 2026-11-27 at $33
+- **PSA 1**: 5 sales, newest 2026-11-19 at $103
+- **CGC 10**: 12 sales, newest 2026-11-08 at $565
+- **CGC 9.5**: 2 sales, newest 2026-03-02 at $120
+- **CGC 9**: 19 sales, newest 2026-12-03 at $150
+- **CGC 8.5**: 13 sales, newest 2026-11-30 at $63
+- **CGC 8**: 12 sales, newest 2026-12-05 at $61
+- **CGC 7**: 6 sales, newest 2026-10-11 at $41
+- **BGS 10**: 1 sale, newest 2026-04-05 at $3,000
+- **BGS 9.5**: 2 sales, newest 2026-11-08 at $439
+- **BGS 9**: 2 sales, newest 2026-06-12 at $155
+- **BGS 8.5**: 3 sales, newest 2026-07-25 at $235
+- **BGS 8**: 1 sale, newest 2026-05-07 at $125
 - Raw: *none found*
+- **BGS 6**: 1 sale, newest 2026-03-22 at $367
 - **BGS 7**: 1 sale, newest 2026-11-30 at $35
+- **BGS Black Label 10**: 1 sale, newest 2026-10-25 at $122,000
+- **CGC 3.5**: 4 sales, newest 2026-10-18 at $31
+- **CGC 4.5**: 1 sale, newest 2026-06-10 at $25
+- **CGC 5**: 1 sale, newest 2026-10-25 at $26
+- **CGC 5.5**: 2 sales, newest 2026-11-15 at $24
+- **CGC 6**: 6 sales, newest 2026-11-08 at $24
+- **CGC 6.5**: 6 sales, newest 2026-11-08 at $20
+- **CGC 7.5**: 3 sales, newest 2026-11-02 at $60
+- **CGC Authentic**: 7 sales, newest 2026-10-25 at $19
+- **CGC Pristine 10**: 6 sales, newest 2026-11-19 at $1,813
+- **SGC 6**: 1 sale, newest 2026-02-08 at $27
+- **SGC 7**: 1 sale, newest 2026-09-25 at $90
+- **SGC 7.5**: 1 sale, newest 2026-04-17 at $40
 
 ## 1996 Pokémon Japanese Base Set Venusaur #003 Holo
 `venusaur-japanese-base-set-3-holo` · checked 2026-12-08 · Alt, Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/d4519df9-1b13-4a19-a55c-41a368aa29b6/external
