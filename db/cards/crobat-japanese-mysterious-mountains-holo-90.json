@@ -51,6 +51,18 @@
    "g": "PSA 10",
    "usd": 2000.0,
    "v": "eBay (buy now)"
+  },
+  {
+   "d": "2026-01-14",
+   "g": "PSA 10",
+   "usd": 3299,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 9",
+   "usd": 1474,
+   "v": "Alt-reported eBay (buy now)"
   }
  ],
  "noSales": [],
@@ -65,7 +77,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-08",
  "why": "set",
  "story": [
   [

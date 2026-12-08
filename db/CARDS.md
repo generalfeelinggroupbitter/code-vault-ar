@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3007 cards, 53361 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3007 cards, 53400 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11652,9 +11652,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 2 sales, newest 2026-06-22 at $3,995
 
 ## 2002 Pokémon Japanese Mysterious Mountains Crobat #090 Holo (Crystal type) (Unlimited)
-`crobat-japanese-mysterious-mountains-holo-90` · checked 2026-12-04 · eBay (3-year)
+`crobat-japanese-mysterious-mountains-holo-90` · checked 2026-12-08 · eBay (3-year)
 
-- **PSA 10**: 5 sales, newest 2026-11-26 at $16,838
+- **PSA 10**: 6 sales, newest 2026-11-26 at $16,838
+- **PSA 9**: 1 sale, newest 2026-03-08 at $1,474
 
 ## 2002 Pokémon Japanese Mysterious Mountains Crobat #090 Holo (Crystal type) 1st Edition
 `crobat-japanese-mysterious-mountains-1st-edition-holo-90` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage
@@ -11739,13 +11740,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-27 at $400
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gyarados #028 Holo 1st Edition
-`gyarados-japanese-mysterious-mountains-1st-edition-holo-28` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`gyarados-japanese-mysterious-mountains-1st-edition-holo-28` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
 
-- **PSA 10**: 19 sales, newest 2026-12-02 at $7,300
-- **PSA 9**: 4 sales, newest 2026-11-24 at $2,176
-- **PSA 8**: 2 sales, newest 2026-11-29 at $1,140
+- **PSA 10**: 37 sales, newest 2026-12-06 at $6,190
+- **PSA 9**: 14 sales, newest 2026-11-24 at $2,176
+- **PSA 8**: 7 sales, newest 2026-11-29 at $1,140
 - **PSA 4**: 2 sales, newest 2026-11-26 at $532
+- **CGC 9.5**: 1 sale, newest 2025-12-09 at $931
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $870
+- **CGC 8**: 1 sale, newest 2026-08-29 at $818
+- **BGS 9**: 1 sale, newest 2026-08-23 at $1,285
+- **BGS 8**: 1 sale, newest 2026-10-29 at $930
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo (Unlimited)
 `houndoom-japanese-mysterious-mountains-holo-70` · checked 2026-12-04 · eBay (3-year)
