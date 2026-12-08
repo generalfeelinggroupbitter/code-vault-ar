@@ -3110,3 +3110,5 @@ switch-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 13 sal
 pluspower-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 52 from Alt; pop 23 grades
 scoopup-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 24 from Alt; pop 23 grades
 machoke-japanese-base-set-no-rarity-67 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 90 from Alt; pop 32 grades
+tangela-japanese-base-set-no-rarity-114 | ONEREAD-DONE | 2026-12-08 | replaced 14 sales of the last 12 months with 121 from Alt; pop 29 grades
+seel-japanese-base-set-no-rarity-86 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 66 from Alt; pop 31 grades
