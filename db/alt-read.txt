@@ -3135,3 +3135,5 @@ charizard-disco-holo-test-print-4 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales
 alakazam-base-set-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-08 | replaced 56 sales of the last 12 months with 177 from Alt; pop 44 grades
 chansey-base-set-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 28 sales of the last 12 months with 202 from Alt; pop 51 grades
 charizard-base-set-shadowless-holo-4 | ONEREAD-DONE | 2026-12-08 | replaced 592 sales of the last 12 months with 501 from Alt; pop 59 grades
+nidoking-base-set-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-08 | replaced 167 sales of the last 12 months with 167 from Alt; pop 37 grades
+zapdos-base-set-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-08 | replaced 27 sales of the last 12 months with 193 from Alt; pop 45 grades
