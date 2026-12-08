@@ -6,7 +6,7 @@ import json, sys, datetime as dt
 cid, grade, data = sys.argv[1], sys.argv[2], sys.argv[3]
 f = f'db/cards/{cid}.json'; c = json.load(open(f))
 have = [(s['g'], dt.date.fromisoformat(s['d'][:10]), s['usd']) for s in c['sales']]
-V = {'A': 'Alt', 'E': 'eBay', 'P': 'PWCC/Fanatics Collect', 'G': 'Goldin', 'H': 'Heritage'}; T = {'a': 'auction', 'b': 'best offer', 'n': 'buy now', 'f': 'fixed price'}
+V = {'A': 'Alt', 'E': 'eBay', 'P': 'PWCC/Fanatics Collect', 'G': 'Goldin', 'H': 'Heritage', 'C': 'CardHobby'}; T = {'a': 'auction', 'b': 'best offer', 'n': 'buy now', 'f': 'fixed price'}
 add = 0
 for r in filter(None, data.split(',')):
     d, u, vt = r.split(':'); day = dt.datetime.strptime(d, '%y%m%d').date(); u = int(u)
