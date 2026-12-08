@@ -3199,7 +3199,6 @@ venomoth-jungle-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-08 | replaced 13 sa
 victreebel-jungle-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 230 from Alt; pop 42 grades
 snorlax-jungle-unlimited-holo-11 | ONEREAD-DONE | 2026-12-08 | replaced 34 sales of the last 12 months with 335 from Alt; pop 52 grades
 venusaur-8-bit-holo-test-print-15 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
-vaporeon-japanese-jungle-134-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
 jolteon-japanese-jungle-135-holo | ONEREAD-DONE | 2026-12-08 | replaced 81 sales of the last 12 months with 204 from Alt; pop 47 grades
 pikachu-japanese-jungle-25 | ONEREAD-DONE | 2026-12-08 | replaced 63 sales of the last 12 months with 220 from Alt; pop 41 grades
 flareon-jungle-unlimited-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 41 sales of the last 12 months with 300 from Alt; pop 52 grades
@@ -3220,9 +3219,6 @@ eevee-japanese-jungle-133 | ONEREAD-DONE | 2026-12-08 | replaced 25 sales of the
 persian-japanese-jungle-53 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 35 from Alt; pop 31 grades
 victreebel-japanese-jungle-71-holo | ONEREAD-DONE | 2026-12-08 | replaced 29 sales of the last 12 months with 167 from Alt; pop 41 grades
 cubone-japanese-jungle-104 | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 100 from Alt; pop 36 grades
-poke-ball-japanese-jungle | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
-butterfree-japanese-jungle-12 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
-marowak-japanese-jungle-105 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
 nidoqueen-japanese-jungle-31-holo | ONEREAD-DONE | 2026-12-08 | replaced 38 sales of the last 12 months with 171 from Alt; pop 43 grades
 gloom-japanese-jungle-44 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 42 from Alt; pop 31 grades
 tauros-japanese-jungle-128 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 35 from Alt; pop 31 grades

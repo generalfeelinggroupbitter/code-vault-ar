@@ -82,7 +82,9 @@
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
           else for (const q of [c.n || c.q, c.q, c.q.replace(/\bbase set\b/, "game"), c.q + " holo", c.q.replace(/ \d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
             await load("/browse?query=" + encodeURIComponent(q) + "&soldListings=true&sortBy=newest_first", (d) => hitsOf(d).length > 0);
-            await sleep(2500);   // let every result's name arrive before matching
+            {   // 8 Dec 23:52: wait until the results' names have actually loaded and stopped changing (a slowed hidden tab needs longer than a fixed 2.5 s)
+              let last = -1, same = 0; for (let k = 0; k < 15 && same < 2; k++) { await sleep(1000); const h = hitsOf(frame.contentDocument), named = h.filter(([, nm]) => nm).length;
+                same = (named === h.length && named === last) ? same + 1 : 0; last = named; } }
             cands = hitsOf(frame.contentDocument).filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
           if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(6000); continue; }
