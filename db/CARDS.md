@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 58851 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 58942 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2220,14 +2220,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-03-17 at $18
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Staryu #120
-`staryu-japanese-base-set-no-rarity-120` · checked 2026-12-03 · Heritage, Alt, Goldin
+`staryu-japanese-base-set-no-rarity-120` · checked 2026-12-08 · Heritage, Alt, Goldin, https://alt.xyz/itm/50562dce-ea28-4c72-8801-4485e47f09e3/external
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $3,700
-- **PSA 9**: 4 sales, newest 2026-10-17 at $340
-- **PSA 8**: 5 sales, newest 2026-11-27 at $158
-- **CGC 9**: 1 sale, newest 2026-11-14 at $189
-- **CGC 8.5**: 1 sale, newest 2026-11-06 at $90
-- **CGC 5**: 1 sale, newest 2026-10-19 at $76
+- **PSA 10**: 27 sales, newest 2026-12-06 at $164
+- **PSA 9**: 18 sales, newest 2026-11-15 at $36
+- **PSA 8**: 4 sales, newest 2026-11-18 at $16
+- **PSA 7**: 4 sales, newest 2026-11-28 at $11
+- **CGC 10**: 19 sales, newest 2026-12-02 at $46
+- **CGC 9.5**: 2 sales, newest 2026-11-03 at $22
+- **CGC 9**: 12 sales, newest 2026-11-11 at $8
+- **CGC 8.5**: 7 sales, newest 2026-11-10 at $10
+- **CGC 8**: 2 sales, newest 2026-11-10 at $10
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $10
+- **CGC Authentic**: 2 sales, newest 2026-06-07 at $435
+- **CGC Pristine 10**: 5 sales, newest 2026-10-24 at $195
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Super Potion
 `superpotion-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
