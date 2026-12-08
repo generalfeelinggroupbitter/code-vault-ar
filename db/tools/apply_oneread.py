@@ -18,6 +18,19 @@ today = dt.date.today(); cut = (today - dt.timedelta(days=365)).isoformat()
 V = {"A": "Alt", "E": "eBay", "P": "PWCC/Fanatics Collect", "G": "Goldin", "H": "Heritage", "C": "CardHobby"}
 T = {"a": "auction", "b": "best offer", "n": "buy now", "f": "fixed price"}
 new = []; pop = []
+if "=" in data:   # SHORTHAND (8 Dec 2026 18:26): "PSA 9=261126:1200Ea,261015:900Eb;...;POP=PSA 9:123,PSA 10:45" -> the old row form
+    import re
+    rows = []
+    for grp in filter(None, data.split(";")):
+        k, items = grp.split("=", 1)
+        for it in filter(None, items.split(",")):
+            if k == "POP":
+                g, n = it.rsplit(":", 1); rows.append(f"POP|{g}|{n}")
+            else:
+                m = re.fullmatch(r"(\d{6}):(\d+)([A-Z])([a-z])", it.strip())
+                if not m: sys.exit(f"could not read sale '{it}' under {k}: paste the reader's rows unchanged")
+                rows.append(f"{k}|{m[1]}|{m[2]}|{m[3]}{m[4]}")
+    data = ",".join(rows)
 for r in filter(None, data.split(",")):
     if r.startswith("POP|"):   # population from the same Alt page (owner, 8 Dec 2026 14:12)
         _, g, n = r.split("|"); pop.append([g, int(n)]); continue

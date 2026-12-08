@@ -1,10 +1,10 @@
 // ONE-READ reader for an Alt card's sales-history page (https://alt.xyz/itm/<id>/external). Owner OK 8 Dec 2026 13:12.
 // Paste the whole file into javascript_tool (the card's /external page, ~5 s after it opens). It returns:
 //   title  - the page title: CHECK it is exactly your card (set, number, No Rarity / 1st Edition / Shadowless, holo or reverse, language)
-//   rows   - "grade|YYMMDD|price|type" for every completed sale in the last 12 months, all graders and grades at once
+//   rows   - SHORTHAND "PSA 9=YYMMDD:priceHt,...;PSA 10=...;POP=PSA 9:n,..." (each grade once); the 50 newest sales per grading company (owner, 8 Dec 18:25)
 //            (Alt marks Relisted / Listing Price and Pending rows in its own data; those are left out here)
 //   busy   - grades whose 16 newest rows are ALL inside 12 months: open that grade's chip, VIEW ALL, SHOW MORE until a row is older
-//            than 12 months OR the grade has 50 sales (owner's cap, 8 Dec 13:53), then run this file again (it keeps what it already read) and those grades fill in.
+//            than 12 months (only while its company is under 50 sales), then run this file again (it keeps what it already read) and those grades fill in.
 (() => {
   const out = window.__cvSales || (window.__cvSales = new Map()), seen = new WeakSet();
   const scan = (o, d) => { if (!o || typeof o !== "object" || d > 6 || seen.has(o)) return; seen.add(o);
@@ -32,8 +32,11 @@
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0))
     .filter((t) => (per[co(g(t))] = (per[co(g(t))] || 0) + 1) <= 50)
     .sort((a, b) => (g(a) < g(b) ? -1 : g(a) > g(b) ? 1 : a.date < b.date ? 1 : -1))
-    .map((t) => g(t) + "|" + t.date.slice(2).replace(/-/g, "") + "|" + Math.round(+t.price) + "|" + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a"));
+    .map((t) => [g(t), t.date.slice(2).replace(/-/g, "") + ":" + Math.round(+t.price) + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a")]);
+  // SHORTHAND (owner OK, 8 Dec 2026 18:26): each grade written once, then its sales: "PSA 9=261126:1200Ea,261015:900Eb;PSA 10=..."; pop as "POP=PSA 9:123,PSA 10:45"
+  const grp = {}; rows.forEach(([k, v]) => (grp[k] = grp[k] || []).push(v));
   // population (owner, 8 Dec 2026 14:12): Alt's pop report is on the same page; it rides along in "rows" as POP entries, so the save step stores it too
-  const pop = [...(window.__cvPop || new Map())].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return "POP|" + name(co, parseFloat(gn)) + "|" + n; });
-  return { title: document.title.replace(/ \| Alt$/, ""), sales_read: all.length, in_12_months: rows.length, pop_grades: pop.length, busy, rows: rows.concat(pop).join(",") };
+  const pop = [...(window.__cvPop || new Map())].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return name(co, parseFloat(gn)) + ":" + n; });
+  const packed = Object.entries(grp).map(([k, v]) => k + "=" + v.join(",")).concat(pop.length ? ["POP=" + pop.join(",")] : []).join(";");
+  return { title: document.title.replace(/ \| Alt$/, ""), sales_read: all.length, in_12_months: rows.length, pop_grades: pop.length, busy, rows: packed };
 })();
