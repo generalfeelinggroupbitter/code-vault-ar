@@ -3053,3 +3053,6 @@ drowzee-japanese-base-set-no-rarity-96 | ONEREAD-DONE | 2026-12-08 | replaced 11
 nidoran-japanese-base-set-no-rarity-32 | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 108 from Alt; pop 33 grades
 ponyta-japanese-base-set-no-rarity-77 | ONEREAD-DONE | 2026-12-08 | replaced 15 sales of the last 12 months with 102 from Alt; pop 32 grades
 weedle-japanese-base-set-no-rarity-13 | ONEREAD-DONE | 2026-12-08 | replaced 8 sales of the last 12 months with 80 from Alt; pop 29 grades
+koffing-japanese-base-set-no-rarity-109 | ONEREAD-DONE | 2026-12-08 | replaced 17 sales of the last 12 months with 107 from Alt; pop 32 grades
+rattata-japanese-base-set-no-rarity-19 | ONEREAD-DONE | 2026-12-08 | replaced 14 sales of the last 12 months with 94 from Alt; pop 31 grades
+dewgong-japanese-base-set-no-rarity-87 | ONEREAD-DONE | 2026-12-08 | replaced 16 sales of the last 12 months with 56 from Alt; pop 32 grades
