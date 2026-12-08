@@ -3162,3 +3162,5 @@ zapdos-base-set-shadowless-holo-16 | ONEREAD-DONE | 2026-12-08 | replaced 17 sal
 chansey-base-set-unlimited-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 47 sales of the last 12 months with 375 from Alt; pop 52 grades
 alakazam-base-set-shadowless-holo-1 | ONEREAD-DONE | 2026-12-08 | replaced 59 sales of the last 12 months with 224 from Alt; pop 52 grades
 alakazam-base-set-unlimited-holo-1 | ONEREAD-DONE | 2026-12-08 | replaced 57 sales of the last 12 months with 414 from Alt; pop 57 grades
+gyarados-base-set-unlimited-holo-6 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 233 from Alt; pop 40 grades
+mewtwo-base-set-unlimited-holo-10 | ONEREAD-DONE | 2026-12-08 | replaced 50 sales of the last 12 months with 464 from Alt; pop 59 grades
