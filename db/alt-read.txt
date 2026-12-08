@@ -3034,3 +3034,4 @@ revive-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 8 sale
 raichu-japanese-base-set-no-rarity-26-holo | ONEREAD-DONE | 2026-12-08 | replaced 24 sales of the last 12 months with 28 from Alt
 dugtrio-japanese-base-set-no-rarity-51 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 18 from Alt
 blastoise-japanese-base-set-9-holo | ONEREAD-DONE | 2026-12-08 | replaced 535 sales of the last 12 months with 481 from Alt
+venusaur-japanese-base-set-3-holo | ONEREAD-DONE | 2026-12-08 | replaced 301 sales of the last 12 months with 433 from Alt
