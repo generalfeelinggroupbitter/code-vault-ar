@@ -2856,3 +2856,5 @@ torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 10 | ALT-REA
 torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 9 | ALT-READ | 2026-12-08
 torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | PSA 8 | ALT-READ | 2026-12-08
 torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | ALT-DONE | 2026-12-08 (Alt listing has only PSA 10/9/8 chips; all read)
+torterra-japanese-diamond-pearl-space-time-creation-1st-edition-holo | BGS 10 | ALT-READ | 2026-12-08
+torterra-japanese-diamond-pearl-space-time-creation-1st-edition-holo | ALT-DONE | 2026-12-08 (new card; Alt listing has only a BGS 10 chip; read)

@@ -1,0 +1,29 @@
+{
+ "id": "torterra-japanese-diamond-pearl-space-time-creation-1st-edition-holo",
+ "name": "2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Torterra 1st Edition Holo",
+ "game": "pokemon",
+ "match": [
+  "TORTERRA",
+  "JAPANESE",
+  "SPACE-TIME CREATION",
+  "1ST EDITION"
+ ],
+ "not": [],
+ "lang": "jp",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "asOf": "2026-12-08",
+ "sales": [
+  {
+   "d": "2026-04-05",
+   "g": "BGS 10",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ]
+}
