@@ -2341,3 +2341,14 @@ infernape-lv-x-diamond-pearl-black-star-promo-10 | CGC 9 | ALT-READ | 2026-12-08
 infernape-lv-x-diamond-pearl-black-star-promo-10 | CGC 8.5 | ALT-READ | 2026-12-08
 infernape-lv-x-diamond-pearl-black-star-promo-10 | CGC 8 | ALT-READ | 2026-12-08
 infernape-lv-x-diamond-pearl-black-star-promo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | PSA 10 (0 in 12 months) | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | PSA 9 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | PSA 8 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | BGS 9 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | PSA 5 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | BGS 8.5 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | BGS 8 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | CGC 9 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | CGC 8.5 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | CGC 8 | ALT-READ | 2026-12-08
+torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
