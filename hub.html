@@ -930,10 +930,10 @@ function badgesOf(d, code) {   // points: a thread 5, a comment 2, each upvote y
   return { pts, tier, next: nxt, ach, threads: mine.length, comments: nC, ups };
 }
 const tierChip = (d, code) => { const g = badgesOf(d, code); const c = el("span", "tierchip", g.tier[1]); c.title = g.tier[2] + " · " + g.pts + " points"; return c; };
-function threadCard(b, id, d, t, member, pinned) {
+function threadCard(b, id, d, t, member, pinned, redraw) {
   const ups = d.votes.filter((v) => v.thread_id === t.id), mine = ups.some((v) => v.code === myProfile().code), nC = d.comments.filter((c) => c.thread_id === t.id).length;
   const c = el("div", "thr" + (pinned ? " pinned" : "")), up = el("button", "thup" + (mine ? " on" : "")); up.type = "button"; up.append(el("span", "", "▲"), el("b", "", String(ups.length)));
-  up.addEventListener("click", (e) => { e.stopPropagation(); voteThread(b, id, t, !mine).then(() => render()); });
+  up.addEventListener("click", (e) => { e.stopPropagation(); voteThread(b, id, t, !mine).then(() => (redraw ? redraw() : render())); });
   const tx = el("button", "thtx"); tx.type = "button";
   if (pinned) tx.append(el("span", "thpin", "📌 Topic of the day"));
   tx.append(el("b", "", (t.kind === "poll" ? "📊 " : "") + t.title));
@@ -947,23 +947,27 @@ async function voteThread(b, id, t, on) {
   const d = await threadsOf(id); d.votes = d.votes.filter((v) => !(v.thread_id === t.id && v.code === code)); if (on) d.votes.push({ thread_id: t.id, code });
   if (live()) await CVSocial.vote(id, t.id, code, on).catch(liveErr); else thSave(id, d);
 }
-function threadsBlock(main, b, id, member) {
+function threadsBlock(main, b, id, member) {   // New / Top and upvotes redraw just the threads, never the whole page (owner, 9 Dec 2026)
   const head = el("div", "sec"); head.append(el("span", "", "Threads")); main.append(head);
   const box = el("div", "thbox"); main.append(box); box.append(el("div", "empty", "Loading threads…"));
-  const sort = store.get("thsort", "new");
   threadsOf(id).then((d) => {
     box.textContent = "";
     const acts = el("div", "thacts");
     if (member) { const n = el("button", "mini", "+ Start a thread"); n.type = "button"; n.addEventListener("click", () => go("b/" + id + "/new")); acts.append(n);
       if (canEditBase(b)) { const p = el("button", "mini ghost", "📊 Start a poll"); p.type = "button"; p.addEventListener("click", () => go("b/" + id + "/poll")); acts.append(p); } }
-    const tabs = el("div", "thsort"); [["new", "New"], ["top", "Top"]].forEach(([k, l]) => { const t = el("button", k === sort ? "on" : "", l); t.type = "button"; t.addEventListener("click", () => { store.set("thsort", k); render(); }); tabs.append(t); });
-    acts.append(tabs); box.append(acts);
-    const pin = pinnedOf(b), pt = pin && d.threads.find((t) => t.id === pin);
-    if (pt) box.append(threadCard(b, id, d, pt, member, true));
-    const score = (t) => d.votes.filter((v) => v.thread_id === t.id).length * 2 + d.comments.filter((c) => c.thread_id === t.id).length;
-    const list = d.threads.filter((t) => !pt || t.id !== pt.id).sort((x, y) => sort === "top" ? score(y) - score(x) || (x.at < y.at ? 1 : -1) : (x.at < y.at ? 1 : -1));
-    list.forEach((t) => box.append(threadCard(b, id, d, t, member, false)));
-    if (!d.threads.length) box.append(el("div", "empty", member ? "No threads yet. Start the first one and earn your first badge!" : "No threads yet."));
+    const tabs = el("div", "thsort"), list = el("div", "thlist");
+    const paint = () => {
+      const sort = store.get("thsort", "new"); tabs.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x.dataset.k === sort));
+      list.textContent = "";
+      const pin = pinnedOf(b), pt = pin && d.threads.find((t) => t.id === pin);
+      if (pt) list.append(threadCard(b, id, d, pt, member, true, paint));
+      const score = (t) => d.votes.filter((v) => v.thread_id === t.id).length * 2 + d.comments.filter((c) => c.thread_id === t.id).length;
+      d.threads.filter((t) => !pt || t.id !== pt.id).sort((x, y) => sort === "top" ? score(y) - score(x) || (x.at < y.at ? 1 : -1) : (x.at < y.at ? 1 : -1))
+        .forEach((t) => list.append(threadCard(b, id, d, t, member, false, paint)));
+      if (!d.threads.length) list.append(el("div", "empty", member ? "No threads yet. Start the first one and earn your first badge!" : "No threads yet."));
+    };
+    [["new", "New"], ["top", "Top"]].forEach(([k, l]) => { const t = el("button", "", l); t.type = "button"; t.dataset.k = k; t.addEventListener("click", () => { store.set("thsort", k); paint(); }); tabs.append(t); });
+    acts.append(tabs); box.append(acts, list); paint();
     if (!member) box.append(el("div", "rhint", "Join this base to start threads, comment and earn badges."));
   });
 }
@@ -1280,6 +1284,7 @@ function dockOnKeyboard(bar, inp) {
   const sb = bar.querySelector("button"); ["pointerdown", "mousedown"].forEach((t) => sb.addEventListener(t, (e) => e.preventDefault()));   // tapping Send keeps the bar in place until the message is sent
 }
 /* Code's own keyboard (no longer used for the base chat; kept for reference) */
+window.codeKeys = codeKeys;   // for the checks
 function codeKeys(inp, submit) {
   inp.readOnly = true; inp.setAttribute("inputmode", "none"); inp.classList.add("ckin");
   let kb = null, layer = 0, shift = true, held = null, pos = 0;   // pos: where the cursor is, in characters
@@ -1333,7 +1338,12 @@ function codeKeys(inp, submit) {
     document.body.append(kb); draw(); prev(); requestAnimationFrame(() => kb && kb.classList.add("up"));
     setTimeout(() => document.addEventListener("pointerdown", away, true), 0);
   };
-  ["click", "touchend"].forEach((t) => inp.addEventListener(t, (e) => { e.preventDefault(); open(); })); inp.addEventListener("focus", () => inp.blur());
+  // owner, 9 Dec 2026: the keyboard popped up while scrolling (a scroll that ended on the bar counted as a tap). Only a real tap opens it now.
+  let t0 = null; inp.addEventListener("touchstart", (e) => { const t = e.touches[0]; t0 = { x: t.clientX, y: t.clientY, at: Date.now(), sy: scrollY }; }, { passive: true });
+  inp.addEventListener("touchend", (e) => { const t = e.changedTouches[0], s0 = t0; t0 = null;
+    if (!s0 || Math.abs(t.clientX - s0.x) > 10 || Math.abs(t.clientY - s0.y) > 10 || Math.abs(scrollY - s0.sy) > 4 || Date.now() - s0.at > 600) return;   // a scroll or a long press: not a tap
+    e.preventDefault(); open(); });
+  inp.addEventListener("click", (e) => { e.preventDefault(); open(); }); inp.addEventListener("focus", () => inp.blur());
   inp.addEventListener("input", () => { pos = chars().length; prev(); });
   window.addEventListener("hashchange", close, { once: true });
 }
