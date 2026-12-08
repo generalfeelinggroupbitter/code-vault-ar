@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 67199 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 67198 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6271,7 +6271,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 ## 1999 Pokémon Base Set Shadowless Charizard #4/102 Holo
 `charizard-base-set-shadowless-holo-4` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Goldin, Heritage, https://alt.xyz/itm/8df8e55f-855d-468d-9ac3-1f2a90e8472e/external
 
-- **PSA 10**: 5 sales, newest 2026-11-08 at $264,000
+- **PSA 10**: 4 sales, newest 2026-11-08 at $264,000
 - **PSA 9**: 31 sales, newest 2026-12-07 at $4,000
 - **PSA 8**: 17 sales, newest 2026-12-07 at $5,250
 - **PSA 7**: 19 sales, newest 2026-12-01 at $3,600
