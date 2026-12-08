@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3024 cards, 54740 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3024 cards, 54744 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19169,9 +19169,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-03-31 at $63
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Snover #101 Reverse Holo
-`snover-mysterious-treasures-reverse-holo-101` · checked 2026-12-07 · -
+`snover-mysterious-treasures-reverse-holo-101` · checked 2026-12-08 · -
 
-- **PSA 9**: 1 sale, newest 2026-12-02 at $150
+- **PSA 9**: 2 sales, newest 2026-12-02 at $150
+- **CGC 10**: 2 sales, newest 2026-10-21 at $150
+- **CGC 8**: 1 sale, newest 2026-10-26 at $11
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Ursaring #38 Reverse Holo
 `ursaring-mysterious-treasures-reverse-holo-38` · checked 2026-12-07 · -

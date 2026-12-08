@@ -19,11 +19,35 @@
    "g": "PSA 9",
    "usd": 150.0,
    "v": "eBay"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 128,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "CGC 10",
+   "usd": 150,
+   "v": "Alt-reported Alt (buy now)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "CGC 10",
+   "usd": 31,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 8",
+   "usd": 11,
+   "v": "Alt-reported Alt (best offer)"
   }
  ],
  "searched": [
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-08"
 }

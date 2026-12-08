@@ -2520,3 +2520,13 @@ sableye-stormfront-reverse-holo-48 | CGC 9 | ALT-READ | 2026-12-08
 sableye-stormfront-reverse-holo-48 | CGC 8.5 | ALT-READ | 2026-12-08
 sableye-stormfront-reverse-holo-48 | CGC 8 | ALT-READ | 2026-12-08
 sableye-stormfront-reverse-holo-48 | ALT-DONE | 2026-12-08 (all PSA and CGC chips on the Alt listing read; no BGS chips)
+snover-mysterious-treasures-reverse-holo-101 | PSA 9 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | PSA 8 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | BGS 9 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | BGS 8 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | CGC 10 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | CGC 9.5 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | CGC 9 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | CGC 8.5 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | CGC 8 | ALT-READ | 2026-12-08
+snover-mysterious-treasures-reverse-holo-101 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
