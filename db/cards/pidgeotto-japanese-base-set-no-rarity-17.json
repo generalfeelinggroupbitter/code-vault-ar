@@ -29,40 +29,70 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-08",
+   "d": "2026-10-07",
    "g": "PSA 8",
-   "usd": 1000.0,
-   "v": "Fanatics Collect (buy now)"
+   "usd": 1000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-10-04",
    "g": "PSA 8",
-   "usd": 695.0,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2026-09-13",
-   "g": "PSA 8",
-   "usd": 275.0,
-   "v": "eBay (fixed price)"
+   "usd": 695,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-09-06",
    "g": "PSA 7",
-   "usd": 191.0,
-   "v": "Alt (auction)"
+   "usd": 191,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-29",
+   "g": "PSA 7",
+   "usd": 258,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-14",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "PSA 6",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "PSA 8",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-06-21",
    "g": "PSA 3",
-   "usd": 44.0,
-   "v": "eBay (auction)"
+   "usd": 44,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-20",
+   "g": "PSA 1",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-02-26",
    "g": "PSA 8",
-   "usd": 450.0,
-   "v": "eBay (fixed price)"
+   "usd": 450,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-20",
+   "g": "PSA 8",
+   "usd": 340,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-10-26",
@@ -118,7 +148,8 @@
   "Alt",
   "Goldin",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/32eb9fef-2bd6-4bc7-abd6-fc31a0acbe3a/external"
  ],
  "searched": [
   "Heritage",
@@ -126,7 +157,7 @@
   "Goldin",
   "eBay"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-08",
  "why": "set",
  "story": [
   [
@@ -149,6 +180,46 @@
   "why": "Japanese Expansion Pack (1996): only the 16 holo rares are holo; this card is a non-holo print."
  },
  "pop": [
+  [
+   "PSA 10",
+   14
+  ],
+  [
+   "PSA 9",
+   38
+  ],
+  [
+   "PSA 8",
+   42
+  ],
+  [
+   "PSA 7",
+   29
+  ],
+  [
+   "PSA 6",
+   16
+  ],
+  [
+   "PSA 5",
+   11
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   5
+  ],
+  [
+   "PSA 2",
+   3
+  ],
+  [
+   "PSA 1",
+   4
+  ],
   [
    "CGC 9.5",
    1
