@@ -3125,3 +3125,4 @@ electabuzz-japanese-base-set-no-rarity-125 | ONEREAD-DONE | 2026-12-08 | replace
 doduo-japanese-base-set-no-rarity-84 | ONEREAD-DONE | 2026-12-08 | replaced 104 sales of the last 12 months with 31 from Alt; pop 11 grades
 potion-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 92 sales of the last 12 months with 30 from Alt; pop 10 grades
 nidoking-japanese-base-set-34-holo | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 325 from Alt; pop 47 grades
+fireenergy-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 79 from Alt; pop 24 grades
