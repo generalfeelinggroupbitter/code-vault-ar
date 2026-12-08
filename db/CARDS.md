@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 60791 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 61081 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2611,22 +2611,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8.5**: 1 sale, newest 2026-08-13 at $174
 
 ## 1996 Pokémon Japanese Base Set Zapdos #145 Holo
-`zapdos-japanese-base-set-145-holo` · checked 2026-12-03 · Alt, Fanatics Collect, eBay (3-year), Heritage
+`zapdos-japanese-base-set-145-holo` · checked 2026-12-08 · Alt, Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/6bac56f6-c014-48aa-be6a-16f013441631/external
 
-- **PSA 10**: 1 sale, newest 2025-02-19 at $275
-- **PSA 9**: 1 sale, newest 2024-01-24 at $52
-- **PSA 8**: 1 sale, newest 2026-11-09 at $145
-- PSA 7: *none found*
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **Raw**: 1 sale, newest 2026-11-29 at $51
-- **CGC 3**: 1 sale, newest 2026-11-30 at $26
-- **CGC 4**: 1 sale, newest 2026-11-19 at $56
-- **CGC Pristine 10**: 1 sale, newest 2026-09-03 at $1,938
+- **PSA 10**: 46 sales, newest 2026-12-06 at $980
+- **PSA 9**: 51 sales, newest 2026-11-23 at $199
+- **PSA 8**: 47 sales, newest 2026-11-19 at $120
+- **PSA 7**: 14 sales, newest 2026-12-05 at $63
+- **PSA 6**: 14 sales, newest 2026-12-06 at $56
+- **PSA 5**: 5 sales, newest 2026-08-09 at $26
+- **PSA 4**: 5 sales, newest 2026-11-07 at $53
+- **PSA 3**: 3 sales, newest 2026-12-03 at $34
+- **PSA 2**: 4 sales, newest 2026-11-27 at $35
+- **PSA 1**: 13 sales, newest 2026-11-13 at $67
+- **CGC 10**: 6 sales, newest 2026-11-12 at $301
+- **CGC 9.5**: 2 sales, newest 2026-05-31 at $138
+- **CGC 9**: 17 sales, newest 2026-11-24 at $156
+- **CGC 8.5**: 8 sales, newest 2026-11-09 at $109
+- **CGC 8**: 9 sales, newest 2026-12-01 at $61
+- **CGC 7**: 1 sale, newest 2026-08-31 at $35
+- **BGS 10**: 1 sale, newest 2026-01-20 at $1,500
+- **BGS 9.5**: 1 sale, newest 2026-02-02 at $400
+- **BGS 9**: 4 sales, newest 2026-06-12 at $158
+- **BGS 8.5**: 4 sales, newest 2026-11-18 at $136
+- **BGS 8**: 1 sale, newest 2026-05-18 at $56
+- **BGS 7.5**: 2 sales, newest 2026-06-18 at $79
+- **CGC 3**: 3 sales, newest 2026-11-29 at $26
+- **CGC 4**: 1 sale, newest 2026-11-18 at $56
+- **CGC 4.5**: 2 sales, newest 2026-07-20 at $25
+- **CGC 5**: 4 sales, newest 2026-11-02 at $21
+- **CGC 5.5**: 1 sale, newest 2026-11-08 at $37
+- **CGC 6**: 2 sales, newest 2026-05-21 at $27
+- **CGC 6.5**: 5 sales, newest 2026-07-05 at $32
+- **CGC 7.5**: 6 sales, newest 2026-11-11 at $33
+- **CGC Authentic**: 7 sales, newest 2026-10-04 at $26
+- **CGC Pristine 10**: 8 sales, newest 2026-10-29 at $2,812
 
 ## 1996 Pokémon Japanese CoroCoro Comics Promo Ivy Pikachu #025 Glossy
 `ivy-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-07 · -
