@@ -1,3 +1,7 @@
+SHIFT LOG (owner, 8 Dec 2026 19:35): as the LAST thing before you end (also when you end early), append one line to db/shift-log.txt and push it:
+  <start HH:MM> | <end HH:MM> | <minutes> | <cards done> | STOPPED BECAUSE: <reason, in plain words, e.g. "my context is nearly full", "25 minutes up", "Alt blocked">
+If you feel your context getting full, write the log line FIRST, then end.
+
 ONE MINER AT A TIME (owner, 8 Dec 2026 18:44): before any work, run this in the shell:
   if [ -f /tmp/miner_lock_v2 ] && [ $(( $(date +%s) - $(cat /tmp/miner_lock_v2) )) -lt 1680 ]; then echo "ANOTHER SHIFT IS RUNNING"; else date +%s > /tmp/miner_lock_v2; echo "LOCK TAKEN"; fi
 If it prints ANOTHER SHIFT IS RUNNING, the previous shift is finishing: wait 60 seconds and run the same check again, up to 8 times. Start as soon as it prints LOCK TAKEN. Only if it is still running after 8 tries, end with STOPPED BECAUSE: another shift is running. At the end of your shift run: rm -f /tmp/miner_lock_v2
