@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 60193 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 60391 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1065,16 +1065,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-19 at $307
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Bill
-`bill-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
+`bill-japanese-base-set-no-rarity` · checked 2026-12-08 · Alt, Goldin, https://alt.xyz/itm/d8079465-9c8c-4bb5-a9b7-bcf1a90077b8/external
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $2,500
-- **PSA 9**: 4 sales, newest 2026-10-10 at $320
-- **PSA 8**: 1 sale, newest 2025-03-07 at $41
-- **PSA 7**: 1 sale, newest 2026-09-26 at $56
-- **CGC 9**: 2 sales, newest 2026-10-11 at $229
-- **CGC 7**: 1 sale, newest 2026-10-25 at $46
-- **CGC 4.5**: 1 sale, newest 2026-11-17 at $33
-- **CGC 6.5**: 1 sale, newest 2026-11-24 at $56
+- **PSA 10**: 27 sales, newest 2026-12-07 at $170
+- **PSA 9**: 13 sales, newest 2026-11-22 at $19
+- **PSA 8**: 4 sales, newest 2026-11-22 at $21
+- **PSA 7**: 1 sale, newest 2026-08-16 at $11
+- **PSA 6**: 2 sales, newest 2026-10-04 at $32
+- **CGC 10**: 9 sales, newest 2026-11-20 at $23
+- **CGC 9.5**: 4 sales, newest 2026-11-26 at $16
+- **CGC 9**: 9 sales, newest 2026-11-13 at $18
+- **CGC 8.5**: 6 sales, newest 2026-11-19 at $19
+- **CGC 8**: 5 sales, newest 2026-11-27 at $12
+- **CGC 5.5**: 1 sale, newest 2026-08-10 at $12
+- **CGC 7.5**: 1 sale, newest 2026-11-07 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-09-10 at $128
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Blastoise #009 Holo
 `blastoise-japanese-base-set-no-rarity-9-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/42b0fc68-85ad-458d-95b4-b4bed9b8ca72/external
@@ -1726,20 +1731,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-16 at $114
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magikarp #129
-`magikarp-japanese-base-set-no-rarity-129` · checked 2026-12-03 · Fanatics Collect, Alt
+`magikarp-japanese-base-set-no-rarity-129` · checked 2026-12-08 · Fanatics Collect, Alt, https://alt.xyz/itm/89e77dfc-1c0e-4513-8995-64e34456e9aa/external
 
-- PSA 10: *none found*
-- **PSA 9**: 2 sales, newest 2026-11-08 at $2,500
-- **PSA 8**: 3 sales, newest 2026-11-20 at $620
-- **PSA 7**: 2 sales, newest 2026-10-11 at $486
-- **PSA 6**: 2 sales, newest 2026-11-12 at $304
-- **PSA 5**: 2 sales, newest 2026-10-15 at $240
+- **PSA 10**: 24 sales, newest 2026-11-15 at $1,017
+- **PSA 9**: 35 sales, newest 2026-12-07 at $80
+- **PSA 8**: 12 sales, newest 2026-11-25 at $31
+- **PSA 7**: 6 sales, newest 2026-08-25 at $17
+- **PSA 6**: 5 sales, newest 2026-10-06 at $14
+- **PSA 5**: 2 sales, newest 2026-08-14 at $17
 - PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 3**: 1 sale, newest 2026-10-10 at $35
 - PSA 2: *none found*
-- PSA 1: *none found*
-- **Raw**: 2 sales, newest 2026-10-28 at $180
-- **CGC 5.5**: 1 sale, newest 2026-10-04 at $223
+- **PSA 1**: 3 sales, newest 2026-11-08 at $101
+- **CGC 10**: 7 sales, newest 2026-11-17 at $200
+- **CGC 9.5**: 2 sales, newest 2026-04-02 at $38
+- **CGC 9**: 14 sales, newest 2026-11-13 at $84
+- **CGC 8.5**: 9 sales, newest 2026-11-15 at $25
+- **CGC 8**: 6 sales, newest 2026-11-11 at $12
+- **CGC 7**: 1 sale, newest 2026-10-17 at $12
+- Raw: *none found*
+- **CGC 5**: 1 sale, newest 2026-04-29 at $18
+- **CGC Authentic**: 8 sales, newest 2026-11-09 at $19
+- **CGC Pristine 10**: 4 sales, newest 2026-08-23 at $840
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magmar #126
 `magmar-japanese-base-set-no-rarity-126` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/6807678c-f343-4ee7-a99d-1eba0b509eb2/external
