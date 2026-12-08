@@ -38,12 +38,11 @@ for r in filter(None, data.split(",")):
     day = dt.datetime.strptime(d, "%y%m%d").date()
     if day.isoformat() < cut: continue
     new.append({"d": day.isoformat(), "g": g, "usd": int(u), "v": f"Alt-reported {V.get(vt[0], 'Alt')} ({T.get(vt[1], 'auction')})"})
-# owner's cap (8 Dec 2026 18:25): at most the 100 newest sales PER GRADING COMPANY (PSA, BGS, CGC), across all its grades (8 Dec 18:28)
+# owner's cap (8 Dec 2026 18:33): at most the 16 newest sales PER GRADE, so every grade (PSA 10 included) keeps its sales
 new.sort(key=lambda s: s["d"], reverse=True); cnt = {}; capped = []
 for s in new:
-    co = s["g"].split(" ")[0]
-    cnt[co] = cnt.get(co, 0) + 1
-    if cnt[co] <= 100: capped.append(s)
+    cnt[s["g"]] = cnt.get(s["g"], 0) + 1
+    if cnt[s["g"]] <= 16: capped.append(s)
 new = capped
 old = c.get("sales") or []
 keep = [s for s in old if str(s.get("d", ""))[:10] < cut or "·" in str(s.get("g", ""))]
