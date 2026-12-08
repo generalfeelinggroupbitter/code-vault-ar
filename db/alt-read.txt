@@ -3035,3 +3035,4 @@ raichu-japanese-base-set-no-rarity-26-holo | ONEREAD-DONE | 2026-12-08 | replace
 dugtrio-japanese-base-set-no-rarity-51 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 18 from Alt
 blastoise-japanese-base-set-9-holo | ONEREAD-DONE | 2026-12-08 | replaced 535 sales of the last 12 months with 481 from Alt
 venusaur-japanese-base-set-3-holo | ONEREAD-DONE | 2026-12-08 | replaced 301 sales of the last 12 months with 433 from Alt
+nidorino-japanese-base-set-no-rarity-33 | ONEREAD-DONE | 2026-12-08 | replaced 25 sales of the last 12 months with 85 from Alt; pop 29 grades
