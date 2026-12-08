@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 57453 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 57461 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1122,21 +1122,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-09-22 at $1,098
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Charmeleon #005
-`charmeleon-japanese-base-set-no-rarity-5` · checked 2026-12-07 · Alt, Goldin, eBay (3-year), Fanatics
+`charmeleon-japanese-base-set-no-rarity-5` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/e00ef418-f4b9-429a-ac22-571f169e9733/external
 
 - **PSA 10**: 8 sales, newest 2026-10-18 at $14,250
 - **PSA 9**: 18 sales, newest 2026-11-21 at $518
 - **PSA 8**: 17 sales, newest 2026-10-26 at $750
-- **PSA 7**: 1 sale, newest 2024-04-01 at $47
-- **PSA 5**: 4 sales, newest 2026-09-10 at $275
-- **PSA 2**: 1 sale, newest 2026-09-19 at $66
+- **PSA 7**: 2 sales, newest 2026-12-06 at $264
+- **PSA 6**: 2 sales, newest 2026-04-14 at $108
+- **PSA 5**: 5 sales, newest 2026-09-10 at $275
+- **PSA 2**: 3 sales, newest 2026-09-19 at $66
 - **CGC 8.5**: 1 sale, newest 2025-12-27 at $86
 - **CGC 8**: 1 sale, newest 2026-01-11 at $66
 - **BGS 8**: 1 sale, newest 2026-06-02 at $280
-- **Raw**: 2 sales, newest 2026-11-01 at $35
 - **CGC 4.5**: 2 sales, newest 2026-09-05 at $63
-- **CGC 6**: 1 sale, newest 2026-10-26 at $77
-- **CGC 6.5**: 2 sales, newest 2026-03-06 at $122
+- **CGC 6**: 1 sale, newest 2026-10-25 at $77
+- **CGC 6.5**: 2 sales, newest 2026-03-05 at $122
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Clefairy #035 Holo
 `clefairy-japanese-base-set-no-rarity-35-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/424e2c62-080f-4a21-9eed-f2c1068a395c/external
@@ -1626,16 +1626,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-04 at $223
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magmar #126
-`magmar-japanese-base-set-no-rarity-126` · checked 2026-12-07 · Alt, Goldin, eBay (3-year), Fanatics
+`magmar-japanese-base-set-no-rarity-126` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/6807678c-f343-4ee7-a99d-1eba0b509eb2/external
 
-- **PSA 10**: 1 sale, newest 2026-09-08 at $14,500
 - **PSA 9**: 12 sales, newest 2026-10-03 at $620
-- **PSA 8**: 7 sales, newest 2026-12-03 at $243
+- **PSA 8**: 8 sales, newest 2026-12-03 at $243
 - **PSA 7**: 1 sale, newest 2026-09-13 at $123
+- **PSA 5**: 2 sales, newest 2026-05-30 at $76
 - **PSA 4**: 1 sale, newest 2026-06-28 at $32
-- **PSA 1**: 1 sale, newest 2026-11-14 at $159
+- **PSA 1**: 2 sales, newest 2026-11-14 at $159
 - **CGC 9**: 1 sale, newest 2025-12-19 at $71
 - **CGC 8.5**: 2 sales, newest 2026-09-29 at $185
+- **CGC 7**: 1 sale, newest 2026-04-12 at $25
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Magnemite #081
 `magnemite-japanese-base-set-no-rarity-81` · checked 2026-12-03 · Fanatics Collect, Alt, Goldin

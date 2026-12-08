@@ -3027,3 +3027,5 @@ zapdos-japanese-base-set-no-rarity-145-holo | ONEREAD-DONE | 2026-12-08 | replac
 charizard-japanese-base-set-6-holo | ONEREAD-DONE | 2026-12-08 | replaced 861 sales of the last 12 months with 1242 from Alt
 venusaur-japanese-base-set-no-rarity-3-holo | ONEREAD-DONE | 2026-12-08 | replaced 31 sales of the last 12 months with 84 from Alt
 wartortle-japanese-base-set-no-rarity-8 | ONEREAD-DONE | 2026-12-08 | replaced 28 sales of the last 12 months with 11 from Alt
+magmar-japanese-base-set-no-rarity-126 | ONEREAD-DONE | 2026-12-08 | replaced 18 sales of the last 12 months with 22 from Alt
+charmeleon-japanese-base-set-no-rarity-5 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 47 from Alt
