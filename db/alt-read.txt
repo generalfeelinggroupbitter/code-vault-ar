@@ -3223,3 +3223,11 @@ cubone-japanese-jungle-104 | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the
 poke-ball-japanese-jungle | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
 butterfree-japanese-jungle-12 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
 marowak-japanese-jungle-105 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+nidoqueen-japanese-jungle-31-holo | ONEREAD-DONE | 2026-12-08 | replaced 38 sales of the last 12 months with 171 from Alt; pop 43 grades
+gloom-japanese-jungle-44 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 42 from Alt; pop 31 grades
+tauros-japanese-jungle-128 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 35 from Alt; pop 31 grades
+rapidash-japanese-jungle-78 | ONEREAD-DONE | 2026-12-08 | replaced 1 sales of the last 12 months with 38 from Alt; pop 29 grades
+venomoth-japanese-jungle-49-holo | ONEREAD-DONE | 2026-12-08 | replaced 23 sales of the last 12 months with 164 from Alt; pop 41 grades
+scyther-japanese-jungle-123-holo | ONEREAD-DONE | 2026-12-08 | replaced 32 sales of the last 12 months with 182 from Alt; pop 43 grades
+mr-mime-japanese-jungle-122-holo | ONEREAD-DONE | 2026-12-08 | replaced 21 sales of the last 12 months with 89 from Alt; pop 27 grades
+pinsir-japanese-jungle-127-holo | ONEREAD-DONE | 2026-12-08 | replaced 34 sales of the last 12 months with 176 from Alt; pop 45 grades
