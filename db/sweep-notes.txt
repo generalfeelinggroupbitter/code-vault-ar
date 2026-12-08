@@ -9,7 +9,7 @@ Minutes so far: echo $(( ($(date +%s)-$(cat /tmp/shift_start))/60 ))
 3. preview_start https://alt.xyz/browse (ONE tab, pass its tabId every time), wait 5 s. Get the version: git rev-parse HEAD. In javascript_tool:
      (0,eval)(await (await fetch("https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/<SHA>/db/tools/alt_machine.js")).text())
    then: cvMachine.start(<the JSON>)
-4. Every 3 minutes: cvMachine.status(). When done >= 8, in ITS OWN javascript call: r = await cvMachine.take(8); r.text
+4. Every 3 minutes: cvMachine.status(). To wait, use sleep 100 at most (a shell command is cut off at 2 minutes and shows Failed). When done >= 8, in ITS OWN javascript call: r = await cvMachine.take(8); r.text
    Write the text EXACTLY into /tmp/batch.txt (cat > /tmp/batch.txt <<'EOF' ... EOF), then: python3 db/tools/apply_batch.py @/tmp/batch.txt
    Commit (git add -A db) and push; git status -sb must not say "ahead". If it prints STOP SWITCH IS ON, go to step 6.
 5. If the queue runs low (left < 10), run step 2 again and cvMachine.start(<new JSON>) (cards already done are skipped).
