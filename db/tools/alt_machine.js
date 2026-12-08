@@ -66,7 +66,9 @@
             if (!hit) { M.fail.push({ id: c.id, why: "no exact match in Alt search" }); await sleep(9000); continue; }
             url = hit[0]; hitName = hit[1]; await sleep(9000); }
           const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
-          await sleep(1500); const r = read(frame.contentDocument); if (hitName) r.title = hitName;   // the frame keeps Alt's default title; the matched search name is the card's name
+          // wait until the page has finished loading its sales (the count stops growing for 3 checks in a row)
+          let last = -1, same = 0; for (let k = 0; k < 20 && same < 3; k++) { await sleep(1500); let n = 0; walk(frame.contentDocument, (o) => (o.__typename === "MarketTransaction" || o.__typename === "CardPop" ? (n++, true) : false)); same = n === last ? same + 1 : 0; last = n; }
+          const r = read(frame.contentDocument); if (hitName) r.title = hitName;   // the frame keeps Alt's default title; the matched search name is the card's name
           if (!matches(r.title, c, wn)) { M.fail.push({ id: c.id, why: "page title does not match: " + r.title }); }
           else if (!ok || !r.rows) { M.fail.push({ id: c.id, why: "no sales on " + url }); }
           else M.done.push({ id: c.id, url, title: r.title, rows: r.rows });
