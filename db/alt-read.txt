@@ -3495,3 +3495,7 @@ smeargle-neo-discovery-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replace
 yanma-neo-discovery-unlimited-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 129 from Alt; pop 38 grades
 politoed-neo-discovery-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 115 from Alt; pop 42 grades
 unown-a-neo-discovery-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 153 from Alt; pop 40 grades
+wobbuffet-neo-discovery-unlimited-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 117 from Alt; pop 38 grades
+ho-oh-neo-revelation-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 168 from Alt; pop 45 grades
+ampharos-neo-revelation-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 111 from Alt; pop 33 grades
+delibird-neo-revelation-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 55 from Alt; pop 33 grades
