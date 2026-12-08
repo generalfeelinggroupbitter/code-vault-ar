@@ -3231,3 +3231,11 @@ venomoth-japanese-jungle-49-holo | ONEREAD-DONE | 2026-12-08 | replaced 23 sales
 scyther-japanese-jungle-123-holo | ONEREAD-DONE | 2026-12-08 | replaced 32 sales of the last 12 months with 182 from Alt; pop 43 grades
 mr-mime-japanese-jungle-122-holo | ONEREAD-DONE | 2026-12-08 | replaced 21 sales of the last 12 months with 89 from Alt; pop 27 grades
 pinsir-japanese-jungle-127-holo | ONEREAD-DONE | 2026-12-08 | replaced 34 sales of the last 12 months with 176 from Alt; pop 45 grades
+vileplume-japanese-jungle-45-holo | ONEREAD-DONE | 2026-12-08 | replaced 25 sales of the last 12 months with 164 from Alt; pop 46 grades
+fearow-japanese-jungle-22 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 38 from Alt; pop 27 grades
+electrode-japanese-jungle-101-holo | ONEREAD-DONE | 2026-12-08 | replaced 21 sales of the last 12 months with 170 from Alt; pop 43 grades
+clefable-jungle-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 200 from Alt; pop 43 grades
+vileplume-jungle-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 176 from Alt; pop 44 grades
+primeape-japanese-jungle-57 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 31 from Alt; pop 29 grades
+scyther-jungle-unlimited-holo-10 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 258 from Alt; pop 53 grades
+seaking-japanese-jungle-119 | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 48 from Alt; pop 32 grades
