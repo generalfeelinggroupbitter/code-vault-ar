@@ -3286,3 +3286,5 @@ kabutops-japanese-fossil-141-holo | ONEREAD-DONE | 2026-12-09 | replaced 18 sale
 raichu-fossil-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 229 from Alt; pop 42 grades
 magneton-japanese-fossil-82-holo | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 164 from Alt; pop 43 grades
 slowpoke-japanese-fossil-79 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 54 from Alt; pop 18 grades
+butterfree-japanese-jungle-12 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 50 from Alt; pop 32 grades
+poke-ball-japanese-jungle | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 37 from Alt; pop 30 grades

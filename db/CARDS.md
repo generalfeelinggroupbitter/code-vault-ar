@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 89087 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 89167 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3608,11 +3608,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2023-05-26 at $148
 
 ## 1997 Pokémon Japanese Jungle Butterfree #12
-`butterfree-japanese-jungle-12` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect
+`butterfree-japanese-jungle-12` · checked 2026-12-09 · eBay (3-year), Goldin, Fanatics Collect, https://alt.xyz/itm/1ac430e5-bcc5-4f6a-969c-96ecd735b6a6/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-12 at $835
-- **PSA 9**: 1 sale, newest 2026-11-30 at $42
-- **PSA 8**: 5 sales, newest 2026-11-30 at $16
+- **PSA 10**: 6 sales, newest 2026-11-04 at $900
+- **PSA 9**: 15 sales, newest 2026-11-29 at $42
+- **PSA 8**: 5 sales, newest 2026-11-29 at $16
+- **PSA 7**: 2 sales, newest 2026-06-17 at $29
+- **PSA 6**: 1 sale, newest 2026-11-22 at $16
+- **CGC 10**: 10 sales, newest 2026-10-16 at $150
+- **CGC 9.5**: 1 sale, newest 2026-03-10 at $21
+- **CGC 9**: 4 sales, newest 2026-11-15 at $16
+- **CGC 8.5**: 5 sales, newest 2026-10-18 at $14
+- **CGC 8**: 1 sale, newest 2026-09-18 at $15
+- **CGC 4.5**: 1 sale, newest 2026-01-11 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $70
 
 ## 1997 Pokémon Japanese Jungle Clefable #36 Holo
 `clefable-japanese-jungle-36-holo` · checked 2026-12-08 · eBay (3-year), Goldin, Fanatics Collect, Alt, https://alt.xyz/itm/e78668e2-8e7f-47d0-907a-250ee3927d58/sold
@@ -4201,10 +4210,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-04-12 at $21
 
 ## 1997 Pokémon Japanese Jungle Poke Ball
-`poke-ball-japanese-jungle` · checked 2026-12-04 · eBay (3-year), Goldin
+`poke-ball-japanese-jungle` · checked 2026-12-09 · eBay (3-year), Goldin, https://alt.xyz/itm/31987185-9a55-4ab2-838e-849e9749d298/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-16 at $1,185
-- **PSA 9**: 2 sales, newest 2023-11-25 at $12
+- **PSA 10**: 7 sales, newest 2026-11-24 at $229
+- **PSA 9**: 7 sales, newest 2026-10-27 at $14
+- **PSA 8**: 1 sale, newest 2026-09-30 at $22
+- **CGC 10**: 6 sales, newest 2026-09-30 at $40
+- **CGC 9**: 2 sales, newest 2026-05-17 at $15
+- **CGC 8.5**: 5 sales, newest 2026-08-26 at $13
+- **CGC 8**: 3 sales, newest 2026-11-29 at $8
+- **BGS 9.5**: 1 sale, newest 2026-03-12 at $50
+- **CGC 5**: 1 sale, newest 2026-09-20 at $19
+- **CGC 7.5**: 5 sales, newest 2026-11-14 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-09-28 at $175
 
 ## 1997 Pokémon Japanese Jungle Primeape #57
 `primeape-japanese-jungle-57` · checked 2026-12-08 · Fanatics Collect, https://alt.xyz/itm/53ff885f-f2c7-401e-8ac0-ed2badf1b683/sold
