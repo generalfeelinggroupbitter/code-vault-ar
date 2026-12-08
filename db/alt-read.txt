@@ -3335,3 +3335,11 @@ clefable-jungle-unlimited-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in
 hitmonlee-fossil-1st-edition-holo-7 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 articuno-fossil-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 aerodactyl-fossil-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+haunter-fossil-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 222 from Alt; pop 41 grades
+lapras-japanese-fossil-131-holo | ONEREAD-DONE | 2026-12-09 | replaced 27 sales of the last 12 months with 179 from Alt; pop 40 grades
+zapdos-japanese-fossil-145-holo | ONEREAD-DONE | 2026-12-09 | replaced 22 sales of the last 12 months with 204 from Alt; pop 45 grades
+magneton-fossil-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 208 from Alt; pop 44 grades
+claw-fossil-ex-power-keepers-reverse-holo-84 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 8 from Alt; pop 12 grades
+psyduck-japanese-fossil-54 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 119 from Alt; pop 34 grades
+graveler-japanese-fossil-75 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 52 from Alt; pop 32 grades
+hypno-fossil-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 232 from Alt; pop 47 grades

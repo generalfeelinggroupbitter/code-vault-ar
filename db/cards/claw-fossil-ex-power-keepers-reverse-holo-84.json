@@ -19,7 +19,8 @@
  "noSales": [],
  "sources": [
   "eBay",
-  "Fanatics"
+  "Fanatics",
+  "https://alt.xyz/itm/81b010a4-01fb-4e65-909b-dc757edc4b11/sold"
  ],
  "searched": [
   "eBay",
@@ -27,25 +28,55 @@
   "Goldin",
   "Fanatics"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "sales": [
   {
-   "d": "2026-11-23",
+   "d": "2026-11-22",
    "g": "PSA 10",
-   "usd": 492.0,
-   "v": "Fanatics (auction)"
+   "usd": 492,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "CGC 8.5",
+   "usd": 11,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-08-12",
    "g": "PSA 10",
-   "usd": 314.96,
-   "v": "eBay"
+   "usd": 315,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "PSA 8",
+   "usd": 28,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-20",
+   "g": "PSA 9",
+   "usd": 38,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "CGC 10",
+   "usd": 32,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-12-23",
    "g": "PSA 10",
-   "usd": 52.0,
-   "v": "eBay"
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "note": "High-price notes: PSA 10 $315 on 2026-08-12 is more than 2x the next-lower PSA 10 sale ($52), lot page not checked",
@@ -65,6 +96,38 @@
   [
    "PSA 7",
    7
+  ],
+  [
+   "CGC 10",
+   8
+  ],
+  [
+   "CGC 9",
+   11
+  ],
+  [
+   "CGC 8.5",
+   4
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   2
   ]
  ]
 }
