@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56711 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56734 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1106,22 +1106,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-03-06 at $122
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Clefairy #035 Holo
-`clefairy-japanese-base-set-no-rarity-35-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`clefairy-japanese-base-set-no-rarity-35-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/424e2c62-080f-4a21-9eed-f2c1068a395c/external
 
-- **PSA 10**: 1 sale, newest 2026-02-22 at $55,000
-- **PSA 9**: 16 sales, newest 2026-11-02 at $13,200
-- **PSA 8**: 20 sales, newest 2026-12-06 at $2,640
-- **PSA 7**: 2 sales, newest 2026-11-24 at $1,750
-- **PSA 6**: 1 sale, newest 2026-10-10 at $631
-- **PSA 5**: 3 sales, newest 2026-11-01 at $1,100
-- **PSA 4**: 3 sales, newest 2026-10-10 at $594
+- **PSA 9**: 15 sales, newest 2026-11-01 at $13,200
+- **PSA 8**: 18 sales, newest 2026-11-22 at $3,000
+- **PSA 7**: 8 sales, newest 2026-11-24 at $1,750
+- **PSA 6**: 7 sales, newest 2026-10-25 at $750
+- **PSA 5**: 10 sales, newest 2026-11-01 at $1,100
+- **PSA 4**: 6 sales, newest 2026-11-05 at $367
 - **PSA 3**: 4 sales, newest 2026-09-27 at $445
-- **PSA 2**: 1 sale, newest 2026-05-16 at $212
-- **PSA 1**: 3 sales, newest 2026-09-27 at $293
+- **PSA 2**: 2 sales, newest 2026-05-16 at $213
+- **PSA 1**: 4 sales, newest 2026-12-07 at $216
 - **CGC 7**: 2 sales, newest 2026-10-03 at $888
 - **BGS 8**: 1 sale, newest 2025-08-03 at $397
-- **Raw**: 2 sales, newest 2026-10-29 at $230
+- Raw: *none found*
 - **CGC 3.5**: 1 sale, newest 2026-09-19 at $333
+- **CGC 4**: 1 sale, newest 2026-02-19 at $194
+- **CGC 5**: 2 sales, newest 2026-06-16 at $255
+- **CGC 6**: 1 sale, newest 2025-12-22 at $200
+- **CGC 6.5**: 1 sale, newest 2026-06-10 at $350
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Clefairy Doll
 `clefairydoll-japanese-base-set-no-rarity` · checked 2026-12-03 · Alt, Goldin
