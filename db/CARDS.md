@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3014 cards, 53812 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3016 cards, 53869 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19900,6 +19900,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-09 at $10
 - **BGS 9**: 1 sale, newest 2026-12-05 at $36
 
+## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit 1st Edition Umbreon #164 Holo
+`umbreon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-164` · checked 2026-12-08 · -
+
+- **PSA 10**: 29 sales, newest 2026-11-27 at $777
+- **PSA 9**: 6 sales, newest 2026-09-27 at $195
+- **PSA 8**: 6 sales, newest 2026-10-03 at $76
+
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit 1st Edition Vaporeon #160 Holo
 `vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160` · checked 2026-12-08 · -
 
@@ -19985,6 +19992,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-07 at $810
 - **PSA 9**: 1 sale, newest 2026-11-25 at $120
+
+## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Umbreon #164 Holo
+`umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164` · checked 2026-12-08 · -
+
+- **PSA 10**: 5 sales, newest 2026-07-19 at $810
+- **PSA 9**: 7 sales, newest 2026-10-18 at $168
+- **PSA 8**: 3 sales, newest 2026-11-10 at $85
+- **PSA 8.5**: 1 sale, newest 2026-09-17 at $100
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Vaporeon #160 Holo
 `vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160` · checked 2026-12-08 · -

@@ -2285,3 +2285,7 @@ vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160 | PSA 10 / 9 / 8 read o
 vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
 vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160 | PSA 10 / 9 / 8; BGS 9.5 (0 in 12 months) / 9 (0) read on Alt (12 months); no CGC chips | ALT-READ | 2026-12-08
 vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+umbreon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-164 | PSA 10 / 9 / 8 / 8.5 (0) read on Alt (12 months); Alt page has no BGS or CGC chips | ALT-READ | 2026-12-08
+umbreon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-164 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
+umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164 | PSA 10 / 9 / 8.5 / 8 read on Alt (12 months); Alt page has no BGS or CGC chips | ALT-READ | 2026-12-08
+umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
