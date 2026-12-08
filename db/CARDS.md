@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 64757 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 65044 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -826,23 +826,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-12 at $35,563
 
 ## 1996 Pokémon Japanese Base Set Clefairy #035 Holo
-`clefairy-japanese-base-set-35-holo` · checked 2026-12-03 · Fanatics Collect, Heritage
+`clefairy-japanese-base-set-35-holo` · checked 2026-12-08 · Fanatics Collect, Heritage, https://alt.xyz/itm/7f1e0b17-59ad-4e55-a247-5d4f0fbc07e3/external
 
-- **PSA 10**: 1 sale, newest 2023-11-30 at $154
-- **PSA 9**: 2 sales, newest 2026-11-16 at $180
-- **PSA 8**: 2 sales, newest 2026-11-08 at $188
-- PSA 7: *none found*
-- PSA 6: *none found*
+- **PSA 10**: 47 sales, newest 2026-11-23 at $1,225
+- **PSA 9**: 51 sales, newest 2026-11-15 at $108
+- **PSA 8**: 34 sales, newest 2026-12-06 at $79
+- **PSA 7**: 14 sales, newest 2026-09-12 at $45
+- **PSA 6**: 8 sales, newest 2026-11-07 at $29
 - PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 8.5**: 2 sales, newest 2026-11-23 at $49
-- **CGC 7**: 2 sales, newest 2026-11-30 at $23
+- **PSA 4**: 3 sales, newest 2026-09-20 at $35
+- **PSA 3**: 1 sale, newest 2026-08-16 at $33
+- **PSA 2**: 1 sale, newest 2026-05-03 at $17
+- **PSA 1**: 3 sales, newest 2026-11-27 at $100
+- **CGC 10**: 10 sales, newest 2026-11-16 at $417
+- **CGC 9.5**: 5 sales, newest 2026-04-14 at $149
+- **CGC 9**: 27 sales, newest 2026-12-03 at $75
+- **CGC 8.5**: 26 sales, newest 2026-12-05 at $40
+- **CGC 8**: 5 sales, newest 2026-12-04 at $55
+- **CGC 7**: 11 sales, newest 2026-11-29 at $23
+- **BGS 9.5**: 3 sales, newest 2026-08-09 at $336
+- **BGS 9**: 4 sales, newest 2026-05-16 at $27
+- **BGS 8.5**: 3 sales, newest 2026-11-29 at $38
 - Raw: *none found*
-- **CGC 5.5**: 1 sale, newest 2026-11-16 at $23
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $50
+- **BGS 6**: 1 sale, newest 2026-04-15 at $21
+- **BGS 7.5**: 1 sale, newest 2026-03-13 at $40
+- **CGC 4**: 1 sale, newest 2025-12-21 at $14
+- **CGC 5**: 5 sales, newest 2026-11-08 at $13
+- **CGC 5.5**: 2 sales, newest 2026-11-15 at $23
+- **CGC 6**: 9 sales, newest 2026-11-08 at $19
+- **CGC 6.5**: 4 sales, newest 2026-09-06 at $30
+- **CGC 7.5**: 7 sales, newest 2026-12-04 at $35
+- **CGC Authentic**: 6 sales, newest 2026-10-25 at $35
+- **CGC Pristine 10**: 4 sales, newest 2026-09-04 at $1,750
+- **SGC 6**: 1 sale, newest 2026-07-28 at $36
+- **SGC 8.5**: 1 sale, newest 2026-05-31 at $75
 
 ## 1996 Pokémon Japanese Base Set Gyarados #130 Holo
 `gyarados-japanese-base-set-130-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/a8dde6c9-e569-4f31-8b33-237b6a27d3a7/external
