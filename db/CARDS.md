@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 64480 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 64551 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1814,11 +1814,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-03-07 at $23
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Lightning Energy
-`lightningenergy-japanese-base-set-no-rarity` · checked 2026-12-03 · Fanatics Collect
+`lightningenergy-japanese-base-set-no-rarity` · checked 2026-12-08 · Fanatics Collect, https://alt.xyz/itm/5842b9fb-8277-42c0-9671-0a84dd3e9505/external
 
-- PSA 10: *none found*
-- PSA 9: *none found*
-- PSA 8: *none found*
+- **PSA 10**: 30 sales, newest 2026-12-07 at $154
+- **PSA 9**: 7 sales, newest 2026-12-03 at $36
+- **PSA 8**: 1 sale, newest 2026-04-18 at $22
 - PSA 7: *none found*
 - PSA 6: *none found*
 - PSA 5: *none found*
@@ -1826,8 +1826,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 3: *none found*
 - PSA 2: *none found*
 - PSA 1: *none found*
+- **CGC 10**: 9 sales, newest 2026-10-25 at $62
+- **CGC 9.5**: 2 sales, newest 2026-03-02 at $99
+- **CGC 9**: 10 sales, newest 2026-10-18 at $14
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $3
+- **CGC 8**: 4 sales, newest 2026-12-05 at $1
+- **BGS 9.5**: 1 sale, newest 2026-03-03 at $31
 - Raw: *none found*
-- **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $260
+- **CGC 7.5**: 1 sale, newest 2026-04-22 at $10
+- **CGC Authentic**: 3 sales, newest 2026-05-13 at $9
+- **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $260
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Machamp #068 Holo
 `machamp-japanese-base-set-no-rarity-68-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin, https://alt.xyz/itm/529754b8-6cac-4273-99af-cc0c95a96de1/external
