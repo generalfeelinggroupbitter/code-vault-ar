@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 56610 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 56630 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1649,21 +1649,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-31 at $50
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Mewtwo #150 Holo
-`mewtwo-japanese-base-set-no-rarity-150-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Alt, Goldin
+`mewtwo-japanese-base-set-no-rarity-150-holo` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Alt, Goldin, https://alt.xyz/itm/43c27add-f929-4695-b9f6-bdf41991d654/external
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $603,900
+- **PSA 10**: 1 sale, newest 2025-12-28 at $50,000
 - **PSA 9**: 9 sales, newest 2026-10-18 at $50,400
 - **PSA 8**: 15 sales, newest 2026-11-26 at $5,896
-- **PSA 7**: 2 sales, newest 2026-11-23 at $3,480
-- **PSA 6**: 3 sales, newest 2026-10-13 at $2,499
-- **PSA 5**: 2 sales, newest 2026-11-01 at $1,978
-- **PSA 4**: 1 sale, newest 2026-09-26 at $1,300
-- **PSA 3**: 4 sales, newest 2026-10-18 at $913
-- PSA 2: *none found*
-- **PSA 1**: 2 sales, newest 2026-10-18 at $462
+- **PSA 7**: 4 sales, newest 2026-11-22 at $3,480
+- **PSA 6**: 5 sales, newest 2026-10-13 at $2,499
+- **PSA 5**: 7 sales, newest 2026-11-23 at $1,950
+- **PSA 4**: 5 sales, newest 2026-10-10 at $1,495
+- **PSA 3**: 5 sales, newest 2026-10-18 at $913
+- **PSA 2**: 1 sale, newest 2026-03-25 at $396
+- **PSA 1**: 9 sales, newest 2026-12-07 at $461
 - **BGS 8.5**: 2 sales, newest 2026-09-04 at $3,888
 - **BGS 8**: 3 sales, newest 2026-10-16 at $4,211
-- **Raw**: 2 sales, newest 2026-10-28 at $900
+- Raw: *none found*
+- **BGS 4**: 1 sale, newest 2026-11-29 at $750
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Nidoking #034 Holo
 `nidoking-japanese-base-set-no-rarity-34-holo` · checked 2026-12-07 · Fanatics Collect, eBay (3-year), Heritage, Alt, Goldin

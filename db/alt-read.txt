@@ -3007,3 +3007,4 @@ cyndaquil-japanese-hgss-campaign-promo-holo-6 | BGS 8.5 | ALT-READ | 2026-12-08
 cyndaquil-japanese-hgss-campaign-promo-holo-6 | ALT-DONE | 2026-12-08 (new card; all chips on Alt listing read)
 RESTART MARKER 2026-12-08 13:20 SGT: ONE-READ method, start from the very beginning (db/first-sets-queue.txt top). Only ONEREAD-DONE lines after this count.
 charizard-japanese-base-set-no-rarity-6-holo | ONEREAD-DONE | 2026-12-08 | replaced 494 sales of the last 12 months with 108 from Alt
+mewtwo-japanese-base-set-no-rarity-150-holo | ONEREAD-DONE | 2026-12-08 | replaced 47 sales of the last 12 months with 67 from Alt
