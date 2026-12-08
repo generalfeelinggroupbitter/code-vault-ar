@@ -3275,20 +3275,6 @@ hitmonlee-fossil-unlimited-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales
 raichu-base-set-2-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 42 sales of the last 12 months with 198 from Alt; pop 36 grades
 alakazam-base-set-2-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 214 from Alt; pop 34 grades
 poliwrath-base-set-2-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 222 from Alt; pop 37 grades
-muk-japanese-fossil-89-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-mysterious-fossil-legendary-collection-reverse-holo-109 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-claw-fossil-ex-power-keepers-reverse-holo-84 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-psyduck-japanese-fossil-54 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-gastly-japanese-fossil-92 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | MACHINE-FAIL | 2026-12-09 | thin read (4 sales), not saved (read with the machine before the owner's 00:5x matching fix; worth a retry)
-graveler-japanese-fossil-75 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-hypno-fossil-unlimited-holo-8 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-raichu-fossil-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-magneton-fossil-unlimited-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-haunter-fossil-unlimited-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-kabuto-japanese-fossil-140 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-magmar-japanese-fossil-126 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
-golem-japanese-fossil-76 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (read with the machine before the owner's 00:5x matching fix; worth a retry)
 ninetales-base-set-2-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 188 from Alt; pop 45 grades
 charizard-base-set-2-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 17 sales of the last 12 months with 461 from Alt; pop 48 grades
 venusaur-base-set-2-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 10 sales of the last 12 months with 306 from Alt; pop 53 grades
