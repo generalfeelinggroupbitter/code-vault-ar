@@ -3076,3 +3076,4 @@ zapdos-japanese-base-set-145-holo | ONEREAD-DONE | 2026-12-08 | replaced 5 sales
 hitmonchan-japanese-base-set-107-holo | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 245 from Alt; pop 43 grades
 haunter-japanese-base-set-no-rarity-93 | ONEREAD-DONE | 2026-12-08 | replaced 19 sales of the last 12 months with 23 from Alt; pop 10 grades
 poliwhirl-japanese-base-set-no-rarity-61 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 22 from Alt; pop 10 grades
+ninetales-japanese-base-set-38-holo | ONEREAD-DONE | 2026-12-08 | replaced 8 sales of the last 12 months with 287 from Alt; pop 44 grades
