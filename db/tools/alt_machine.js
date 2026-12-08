@@ -44,8 +44,8 @@
     return true; };
   let frame = document.getElementById("cvMachineFrame");
   if (!frame) { frame = document.createElement("iframe"); frame.id = "cvMachineFrame"; frame.style.cssText = "position:fixed;left:0;top:0;width:1280px;height:900px;opacity:0.01;pointer-events:none;z-index:-1;"; document.body.append(frame); }
-  const load = async (url, test, max = 20000) => { frame.src = url; const t0 = Date.now(); await sleep(2500);
-    while (Date.now() - t0 < max) { try { if (test(frame.contentDocument)) return true; } catch (e) {} await sleep(800); } return false; };
+  const load = async (url, test, max = 20000) => { let fresh = false; frame.onload = () => { fresh = true; }; frame.src = url; const t0 = Date.now(); await sleep(600);   // 9 Dec 00:58: wait for the NEW page's load event instead of a fixed 2.5 s
+    while (Date.now() - t0 < max) { try { if (fresh && test(frame.contentDocument)) return true; } catch (e) {} await sleep(500); } return false; };
   // Alt's SOLD listings search (soldListings=true): each result links to /itm/<id>/sold, the card's sales-history page (owner's test, 8 Dec 20:05)
   const hitsOf = (doc) => { const hits = new Map(); for (const img of doc.querySelectorAll("a[href*='/itm/'][href$='/sold'] img")) { const href = img.closest("a").getAttribute("href");
       const fk = Object.keys(img).find((k) => k.startsWith("__reactFiber")); let f = fk && img[fk], nm = "";
