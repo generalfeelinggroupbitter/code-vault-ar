@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3030 cards, 55165 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3032 cards, 55205 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19001,6 +19001,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 1 sale, newest 2026-10-26 at $1,890
 - **PSA 8**: 1 sale, newest 2026-08-03 at $148
+
+## 2007 Pokémon Diamond & Pearl #13 Roserade Holo
+`roserade-diamond-pearl-holo-13` · checked 2026-12-08 · -
+
+- **PSA 9**: 4 sales, newest 2026-10-25 at $576
+- **PSA 8**: 4 sales, newest 2026-10-01 at $65
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $75
+- **CGC 9**: 1 sale, newest 2026-05-24 at $50
+- **CGC 8.5**: 2 sales, newest 2026-10-14 at $35
+- **CGC 8**: 1 sale, newest 2026-01-31 at $1
+
+## 2007 Pokémon Diamond & Pearl #14 Shiftry Holo
+`shiftry-diamond-pearl-holo-14` · checked 2026-12-08 · -
+
+- **PSA 9**: 12 sales, newest 2026-09-26 at $165
+- **PSA 8**: 11 sales, newest 2026-10-29 at $200
+- **CGC 9**: 3 sales, newest 2026-10-19 at $38
+- **CGC 8.5**: 1 sale, newest 2025-12-14 at $25
 
 ## 2007 Pokémon Diamond & Pearl #6 Lucario Reverse Holo
 `lucario-diamond-pearl-reverse-holo-6` · checked 2026-12-08 · -

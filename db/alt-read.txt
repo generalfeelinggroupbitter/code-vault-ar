@@ -2671,3 +2671,24 @@ lucario-diamond-pearl-reverse-holo-6 | BGS 8.5 | ALT-READ | 2026-12-08 (no sales
 lucario-diamond-pearl-reverse-holo-6 | CGC 9.5 | ALT-READ | 2026-12-08 (only 2023-24 sales)
 lucario-diamond-pearl-reverse-holo-6 | CGC 8 | ALT-READ | 2026-12-08 (newest Oct 2025, older than 12 months)
 lucario-diamond-pearl-reverse-holo-6 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt research page)
+shiftry-diamond-pearl-holo-14 | PSA 9 | ALT-READ | 2026-12-08
+shiftry-diamond-pearl-holo-14 | PSA 8 | ALT-READ | 2026-12-08
+shiftry-diamond-pearl-holo-14 | CGC 9 | ALT-READ | 2026-12-08
+shiftry-diamond-pearl-holo-14 | CGC 8.5 | ALT-READ | 2026-12-08
+shiftry-diamond-pearl-holo-14 | PSA 10 | ALT-READ | 2026-12-08 (no sales)
+shiftry-diamond-pearl-holo-14 | BGS 9 | ALT-READ | 2026-12-08 (no sales)
+shiftry-diamond-pearl-holo-14 | CGC 10 | ALT-READ | 2026-12-08 (no sales)
+shiftry-diamond-pearl-holo-14 | CGC 9.5 | ALT-READ | 2026-12-08 (no sales)
+shiftry-diamond-pearl-holo-14 | CGC 8 | ALT-READ | 2026-12-08 (no sales)
+shiftry-diamond-pearl-holo-14 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read on Alt research page)
+roserade-diamond-pearl-holo-13 | PSA 9 | ALT-READ | 2026-12-08
+roserade-diamond-pearl-holo-13 | PSA 8 | ALT-READ | 2026-12-08
+roserade-diamond-pearl-holo-13 | CGC 9.5 | ALT-READ | 2026-12-08
+roserade-diamond-pearl-holo-13 | CGC 9 | ALT-READ | 2026-12-08
+roserade-diamond-pearl-holo-13 | CGC 8.5 | ALT-READ | 2026-12-08
+roserade-diamond-pearl-holo-13 | CGC 8 | ALT-READ | 2026-12-08
+roserade-diamond-pearl-holo-13 | PSA 10 | ALT-READ | 2026-12-08 (no sales in last 12 months)
+roserade-diamond-pearl-holo-13 | PSA 8.5 | ALT-READ | 2026-12-08 (no sales in last 12 months)
+roserade-diamond-pearl-holo-13 | BGS 8.5 | ALT-READ | 2026-12-08 (no sales in last 12 months)
+roserade-diamond-pearl-holo-13 | CGC 10 | ALT-READ | 2026-12-08 (no sales in last 12 months)
+roserade-diamond-pearl-holo-13 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read; CGC BL chip skipped)
