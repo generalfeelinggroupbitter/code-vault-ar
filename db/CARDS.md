@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3016 cards, 53869 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3018 cards, 53894 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19747,6 +19747,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-10-25 at $63
 - **CGC 8**: 1 sale, newest 2026-10-05 at $150
 
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Espeon #163 Holo
+`espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163` · checked 2026-12-08 · -
+
+- **PSA 10**: 5 sales, newest 2026-09-27 at $435
+- **PSA 9**: 10 sales, newest 2026-10-22 at $167
+- **PSA 8**: 2 sales, newest 2026-10-09 at $84
+
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Flareon #159 Holo
 `flareon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-159` · checked 2026-12-08 · -
 
@@ -19759,6 +19766,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 7 sales, newest 2026-10-08 at $350
 - **PSA 9**: 10 sales, newest 2026-10-28 at $87
+
+## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Espeon #163 Holo
+`espeon-japanese-diamond-pearl-dawn-dash-holo-163` · checked 2026-12-08 · -
+
+- **PSA 10**: 5 sales, newest 2026-08-26 at $500
+- **PSA 9**: 2 sales, newest 2026-11-15 at $45
+- **PSA 8**: 1 sale, newest 2026-10-11 at $53
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Flareon #159 Holo
 `flareon-japanese-diamond-pearl-dawn-dash-holo-159` · checked 2026-12-08 · -
