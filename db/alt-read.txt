@@ -3180,3 +3180,7 @@ wigglytuff-jungle-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-08 | replaced 7 s
 vaporeon-jungle-unlimited-holo-12 | ONEREAD-DONE | 2026-12-08 | replaced 27 sales of the last 12 months with 397 from Alt; pop 55 grades
 scyther-jungle-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 204 from Alt; pop 46 grades
 pidgeot-jungle-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-08 | replaced 12 sales of the last 12 months with 201 from Alt; pop 43 grades
+charizard-base-set-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-08 | Alt gave 0 sales; save would have wiped 120 existing sales, file restored, owner to decide
+raichu-base-set-shadowless-holo-14 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 202 from Alt; pop 49 grades
+magneton-base-set-shadowless-holo-9 | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 201 from Alt; pop 48 grades
+nidoqueen-jungle-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 176 from Alt; pop 44 grades

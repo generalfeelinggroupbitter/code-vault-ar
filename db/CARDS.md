@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 76512 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 77079 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6576,9 +6576,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6.5**: 1 sale, newest 2026-07-09 at $70
 
 ## 1999 Pokémon Base Set Shadowless Magneton #9/102 Holo
-`magneton-base-set-shadowless-holo-9` · checked 2026-12-03 · Alt
+`magneton-base-set-shadowless-holo-9` · checked 2026-12-08 · Alt, https://alt.xyz/itm/6683b1c5-1bf3-4bcf-9bf2-dadf50b4640c/sold
 
-- **PSA 7**: 2 sales, newest 2026-11-27 at $144
+- **PSA 10**: 9 sales, newest 2026-11-12 at $6,925
+- **PSA 9**: 15 sales, newest 2026-12-05 at $418
+- **PSA 8**: 14 sales, newest 2026-11-16 at $250
+- **PSA 7**: 15 sales, newest 2026-12-03 at $119
+- **PSA 6**: 16 sales, newest 2026-12-04 at $50
+- **PSA 5**: 15 sales, newest 2026-11-16 at $40
+- **PSA 4**: 16 sales, newest 2026-12-03 at $70
+- **PSA 3**: 10 sales, newest 2026-12-01 at $51
+- **PSA 2**: 5 sales, newest 2026-10-12 at $21
+- **PSA 1**: 7 sales, newest 2026-11-10 at $124
+- **CGC 10**: 2 sales, newest 2026-11-19 at $656
+- **CGC 9**: 8 sales, newest 2026-11-03 at $356
+- **CGC 8.5**: 12 sales, newest 2026-11-29 at $120
+- **CGC 8**: 9 sales, newest 2026-11-16 at $200
+- **CGC 7**: 5 sales, newest 2026-07-02 at $79
+- **BGS 9**: 4 sales, newest 2026-09-12 at $305
+- **BGS 8.5**: 1 sale, newest 2026-02-19 at $260
+- **BGS 8**: 3 sales, newest 2026-08-12 at $250
+- **BGS 4.5**: 1 sale, newest 2026-06-07 at $30
+- **BGS 6**: 1 sale, newest 2026-01-16 at $45
+- **BGS 7.5**: 1 sale, newest 2026-06-12 at $90
+- **BGS Authentic**: 1 sale, newest 2026-07-26 at $262
+- **CGC 5**: 5 sales, newest 2026-11-20 at $40
+- **CGC 5.5**: 3 sales, newest 2026-12-01 at $51
+- **CGC 6**: 3 sales, newest 2026-10-25 at $70
+- **CGC 6.5**: 7 sales, newest 2026-11-16 at $32
+- **CGC 7.5**: 5 sales, newest 2026-09-13 at $107
+- **CGC Authentic**: 2 sales, newest 2026-02-15 at $28
+- **PSA 8.5**: 4 sales, newest 2026-05-04 at $233
+- **SGC 5**: 1 sale, newest 2026-11-18 at $27
+- **SGC 6**: 1 sale, newest 2026-04-16 at $55
 
 ## 1999 Pokémon Base Set Shadowless Mewtwo #10/102 Holo
 `mewtwo-base-set-shadowless-holo-10` · checked 2026-12-08 · Alt, Fanatics, eBay (3-year), Goldin, Heritage, https://alt.xyz/itm/d398085a-bd3c-41ed-a505-3694abd514f4/external
@@ -6741,12 +6771,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-04-19 at $279
 
 ## 1999 Pokémon Base Set Shadowless Raichu #14/102 Holo
-`raichu-base-set-shadowless-holo-14` · checked 2026-12-03 · Alt
+`raichu-base-set-shadowless-holo-14` · checked 2026-12-08 · Alt, https://alt.xyz/itm/93454527-6958-4ba5-a05e-11e7be5e492e/sold
 
-- **PSA 7**: 2 sales, newest 2026-11-30 at $210
-- **PSA 6**: 1 sale, newest 2026-11-24 at $133
-- **PSA 4**: 1 sale, newest 2026-11-21 at $85
-- **PSA 1**: 1 sale, newest 2026-11-29 at $109
+- **PSA 10**: 1 sale, newest 2026-11-08 at $50,400
+- **PSA 9**: 16 sales, newest 2026-11-08 at $990
+- **PSA 8**: 16 sales, newest 2026-12-06 at $322
+- **PSA 7**: 15 sales, newest 2026-11-30 at $270
+- **PSA 6**: 14 sales, newest 2026-11-24 at $133
+- **PSA 5**: 15 sales, newest 2026-11-06 at $114
+- **PSA 4**: 15 sales, newest 2026-12-04 at $90
+- **PSA 3**: 11 sales, newest 2026-10-04 at $80
+- **PSA 2**: 2 sales, newest 2026-10-04 at $75
+- **PSA 1**: 14 sales, newest 2026-12-06 at $77
+- **CGC 9.5**: 2 sales, newest 2026-10-09 at $2,000
+- **CGC 9**: 8 sales, newest 2026-10-02 at $545
+- **CGC 8.5**: 8 sales, newest 2026-10-13 at $450
+- **CGC 8**: 11 sales, newest 2026-08-30 at $146
+- **CGC 7**: 8 sales, newest 2026-09-21 at $139
+- **BGS 9**: 3 sales, newest 2026-10-12 at $800
+- **BGS 8.5**: 5 sales, newest 2026-10-19 at $247
+- **BGS 8**: 5 sales, newest 2026-10-14 at $242
+- **BGS 6**: 3 sales, newest 2026-11-15 at $358
+- **BGS 6.5**: 1 sale, newest 2026-08-23 at $98
+- **BGS 7**: 1 sale, newest 2026-06-20 at $150
+- **CGC 3**: 1 sale, newest 2026-03-15 at $27
+- **CGC 3.5**: 2 sales, newest 2026-10-28 at $70
+- **CGC 4**: 1 sale, newest 2026-11-22 at $44
+- **CGC 4.5**: 3 sales, newest 2026-07-23 at $36
+- **CGC 5**: 4 sales, newest 2026-09-22 at $100
+- **CGC 5.5**: 3 sales, newest 2026-10-08 at $85
+- **CGC 6**: 5 sales, newest 2026-10-03 at $92
+- **CGC 6.5**: 2 sales, newest 2026-05-07 at $67
+- **CGC 7.5**: 3 sales, newest 2026-10-30 at $201
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $74
+- **PSA 8.5**: 2 sales, newest 2026-08-21 at $595
+- **SGC 8**: 1 sale, newest 2026-09-07 at $106
 
 ## 1999 Pokémon Base Set Shadowless Venusaur #15/102 Holo
 `venusaur-base-set-shadowless-holo-15` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/9bb170e0-4638-4d50-859e-a8ec76ff015f/external
@@ -8601,10 +8660,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-16 at $198
 
 ## 1999 Pokémon Jungle 1st Edition Nidoqueen #7/64 Holo
-`nidoqueen-jungle-1st-edition-holo-7` · checked 2026-12-03 · Alt, Fanatics
+`nidoqueen-jungle-1st-edition-holo-7` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/1abce6a7-54c3-481d-ba72-aed0d9f831eb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $7,250
-- **PSA 9**: 3 sales, newest 2026-11-16 at $408
+- **PSA 10**: 16 sales, newest 2026-11-30 at $7,250
+- **PSA 9**: 14 sales, newest 2026-11-28 at $455
+- **PSA 8**: 10 sales, newest 2026-11-29 at $143
+- **PSA 7**: 15 sales, newest 2026-12-02 at $86
+- **PSA 6**: 16 sales, newest 2026-12-03 at $79
+- **PSA 5**: 15 sales, newest 2026-11-24 at $54
+- **PSA 4**: 7 sales, newest 2026-08-31 at $57
+- **PSA 3**: 1 sale, newest 2026-01-16 at $33
+- **PSA 2**: 1 sale, newest 2026-03-07 at $50
+- **PSA 1**: 2 sales, newest 2026-11-08 at $70
+- **CGC 10**: 9 sales, newest 2026-08-09 at $1,050
+- **CGC 9.5**: 1 sale, newest 2026-11-05 at $355
+- **CGC 9**: 16 sales, newest 2026-10-27 at $168
+- **CGC 8.5**: 16 sales, newest 2026-12-07 at $89
+- **CGC 8**: 2 sales, newest 2026-11-23 at $131
+- **CGC 7**: 5 sales, newest 2026-12-07 at $86
+- **BGS 9.5**: 2 sales, newest 2026-09-27 at $1,440
+- **BGS 9**: 5 sales, newest 2026-08-19 at $269
+- **BGS 8.5**: 5 sales, newest 2026-09-28 at $190
+- **BGS 8**: 1 sale, newest 2026-08-30 at $92
+- **BGS 3**: 1 sale, newest 2025-12-27 at $16
+- **BGS 5.5**: 1 sale, newest 2026-09-15 at $56
+- **BGS 7**: 1 sale, newest 2026-04-12 at $48
+- **CGC 4.5**: 1 sale, newest 2026-03-15 at $50
+- **CGC 5**: 1 sale, newest 2026-02-28 at $39
+- **CGC 5.5**: 1 sale, newest 2026-03-16 at $52
+- **CGC 6**: 3 sales, newest 2026-07-14 at $49
+- **CGC 6.5**: 2 sales, newest 2026-05-06 at $45
+- **CGC 7.5**: 4 sales, newest 2026-08-18 at $45
+- **CGC Pristine 10**: 1 sale, newest 2026-11-12 at $3,717
+- **PSA 8.5**: 1 sale, newest 2026-11-15 at $350
 
 ## 1999 Pokémon Jungle 1st Edition Pidgeot #8/64 Holo
 `pidgeot-jungle-1st-edition-holo-8` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/a64f9aeb-a2f9-4936-95ad-7ab7d4490458/sold
