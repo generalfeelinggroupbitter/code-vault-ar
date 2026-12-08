@@ -23,6 +23,9 @@ ORDER OF WORK (owner, 7 Dec 2026 17:35) — this replaces the order below:
  BEFORE ADDING A NEW CARD: `ls db/cards | grep -i <pokemon>` and look for the same set + number (e.g. glaceon-lv-x-majestic-dawn-98 vs ...-98-holo). If it exists, add the sales to THAT file; never make a second file for the same card.
  DO NOT REDO A CARD that already has an ALT-DONE line after the restart marker (grep it first): those are finished, even if they were done before the 21:42 Alt-12-months change. Stay on the 7 unswept sets until `sets-next` is empty; do not go back to Japanese Base Set before that.
  STEP 2: when `sets-next` is empty, go back to db/first-sets-queue.txt and re-check every card from the very first set onwards with the final method (as now). While doing so, if Alt shows a card of that set that is NOT in the database, add it.
+ NOT PART OF STEP 1 (8 Dec 09:05): Japanese 'Mysterious Mountains', 'The Town on No Map', 'Wind from the Sea', 'Split Earth' are e-Card sets (2002), not Diamond & Pearl, even though the names sound similar to 'Cry from the Mysterious'. Leave them for STEP 2.
+ BEFORE EVERY CARD run `grep -c '^<card id> | ALT-DONE' db/alt-read.txt`; if it prints 1 or more, skip it (31 cards were done twice last night).
+ WHEN AN ERA IS FINISHED, run sets-done for it straight away so progress shows.
  Summary must also say: sets swept (and left), new cards added.
 
 How (the owner's own method):
