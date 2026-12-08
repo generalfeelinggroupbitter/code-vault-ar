@@ -3190,3 +3190,8 @@ magneton-base-set-unlimited-holo-9 | ONEREAD-DONE | 2026-12-08 | replaced 43 sal
 hitmonchan-base-set-unlimited-holo-7 | ONEREAD-DONE | 2026-12-08 | replaced 41 sales of the last 12 months with 396 from Alt; pop 56 grades
 chansey-base-set-shadowless-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 227 from Alt; pop 52 grades
 snorlax-japanese-jungle-143-holo | ONEREAD-DONE | 2026-12-08 | replaced 113 sales of the last 12 months with 260 from Alt; pop 47 grades
+clefairy-base-set-unlimited-holo-5 | ONEREAD-DONE | 2026-12-08 | replaced 42 sales of the last 12 months with 350 from Alt; pop 54 grades
+ninetales-base-set-unlimited-holo-12 | ONEREAD-DONE | 2026-12-08 | replaced 20 sales of the last 12 months with 414 from Alt; pop 58 grades
+snorlax-jungle-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-08 | replaced 18 sales of the last 12 months with 296 from Alt; pop 46 grades
+flareon-japanese-jungle-136-holo | ONEREAD-DONE | 2026-12-08 | replaced 76 sales of the last 12 months with 239 from Alt; pop 46 grades
+electrode-jungle-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-08 | replaced 10 sales of the last 12 months with 170 from Alt; pop 41 grades
