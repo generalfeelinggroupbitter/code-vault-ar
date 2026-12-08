@@ -517,6 +517,26 @@ html.dyklock, html.dyklock body { overflow: hidden; overscroll-behavior: none; h
 .dopt.sw { width: 32px; height: 32px; padding: 0; border-radius: 50%; } .dopt.on { box-shadow: 0 0 0 2.5px #e80012; border-color: #fff; }
 
 input, textarea, select { font-size: 16px !important; }
+
+/* threads (owner, 9 Dec 2026) */
+.mlink { justify-content: space-between; } .mlink .mgo { font: 800 22px Poppins, sans-serif; color: var(--muted); }
+.thacts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; } .thacts .mini.ghost { background: var(--soft); color: #111; }
+.thsort { margin-left: auto; display: flex; gap: 4px; background: var(--soft); border-radius: 99px; padding: 3px; } .thsort button { border: 0; background: none; border-radius: 99px; padding: 6px 12px; font: 700 12px Poppins, sans-serif; } .thsort button.on { background: #111; color: #fff; }
+.thr { display: flex; gap: 10px; align-items: stretch; background: #fff; box-shadow: inset 0 0 0 1.5px #ececee; border-radius: 16px; padding: 10px; margin-bottom: 8px; } .thr.pinned { box-shadow: inset 0 0 0 2px var(--red); background: #fff7f7; }
+.thup { border: 0; border-radius: 12px; background: var(--soft); min-width: 46px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font: 800 13px Poppins, sans-serif; color: #555; } .thup.on { background: var(--red); color: #fff; }
+.thup.wide { flex-direction: row; padding: 9px 14px; gap: 6px; }
+.thtx { border: 0; background: none; text-align: left; flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 2px 0; min-width: 0; } .thtx b { font: 700 15px Poppins, sans-serif; line-height: 1.3; overflow-wrap: anywhere; }
+.thmeta { color: var(--muted); font: 500 12px Poppins, sans-serif; } .thmeta b { color: #111; cursor: pointer; }
+.thpin { font: 800 11px Poppins, sans-serif; color: var(--red); letter-spacing: .04em; text-transform: uppercase; }
+.tierchip { font-size: 13px; } .tierkey { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; } .tierkey span { background: var(--soft); border-radius: 99px; padding: 5px 10px; font: 600 12px Poppins, sans-serif; }
+.badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+.thpost { background: #fff; box-shadow: inset 0 0 0 1.5px #ececee; border-radius: 18px; padding: 14px; margin: 8px 0; } .thpost h2 { margin: 6px 0; font: 800 20px Poppins, sans-serif; line-height: 1.25; overflow-wrap: anywhere; }
+.thbody { white-space: pre-wrap; line-height: 1.55; margin: 10px 0; overflow-wrap: anywhere; } .thbar { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; } .thbar .mini.ghost { background: var(--soft); color: #111; }
+.thcom { background: var(--soft); border-radius: 14px; padding: 10px 12px; margin-bottom: 8px; } .thcom p { margin: 4px 0 0; white-space: pre-wrap; line-height: 1.5; overflow-wrap: anywhere; }
+.thform { display: flex; flex-direction: column; gap: 8px; margin: 10px 0 30px; } .thform input, .thform textarea { border: 0; border-radius: 14px; background: var(--soft); padding: 12px; font: 500 15px Poppins, sans-serif; resize: vertical; } .thform .mini { align-self: flex-end; }
+.thh { font: 800 22px Poppins, sans-serif; margin: 8px 0; }
+.poll { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; } .popt { position: relative; overflow: hidden; border: 0; border-radius: 12px; background: var(--soft); padding: 12px; display: flex; justify-content: space-between; gap: 8px; text-align: left; font: 600 14px Poppins, sans-serif; }
+.popt .pbar { position: absolute; left: 0; top: 0; bottom: 0; background: #ffd9dc; z-index: 0; } .popt b, .popt small { position: relative; z-index: 1; } .popt.on { box-shadow: inset 0 0 0 2px var(--red); }
 </style>
 <script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
@@ -876,25 +896,146 @@ async function renderBase(main, id) {
     later.shift(); const sec = el("div", "sec", "About this base"); main.append(sec, ...later);
   } else main.append(...later);
   if (member) baseChatInline(roomEl, b, id); else main.append(el("div", "rhint", "Join this base to chat with its members."));
-  const ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
-  main.append(el("div", "sec", "Members · " + (ppl.length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0))));
-  if (member && myProfile().code) {   // you, listed like everyone else, in light pink
-    const me = myProfile(), meP = { ...me, code: me.code, kind: "collector", slabs: MINE.length, thumbs: MINE.slice(0, 3).map((x) => x.front).filter(Boolean), visibility: "public", self: true };
-    const r = rowFor(meP); r.classList.add("meRow"); const nm = r.querySelector(".tx b"); if (nm) { nm.textContent = "@" + me.code + " · you"; if (canEditBase(b)) nm.append(el("small", "ownertag", "owner")); } main.append(r);
-  }
-  const ownerCode = b.owner || "";   // whoever made the base gets a small "owner" beside their name
-  [...ppl].sort((x, y) => (y.code === ownerCode) - (x.code === ownerCode)).forEach((p) => { const r = rowFor(p); if (p.code === ownerCode) { const nm = r.querySelector(".tx b"); if (nm) nm.append(el("small", "ownertag", "owner")); } main.append(r); });
-  main.append(el("div", "sec", "Showcase"));
-  const g = el("div", "cgrid"); main.append(g); let n = 0;
-  for (const p0 of ppl.filter((p) => canSee(p) || member)) {
-    const p = await profile(p0.code);
-    p.slabs.forEach((s) => {
-      n++; const c = el("button", "ccard"); c.type = "button"; const ph = el("div", "ph"), im = el("img"); im.src = s.front; im.alt = ""; im.loading = "lazy"; ph.append(im);
-      c.append(ph, el("b", "", s.name), el("small", "", gradeOf(s) + " · @" + p.code)); c.addEventListener("click", () => openSlab(p, s)); g.append(c);
-    });
-  }
-  if (!n) main.append(el("div", "empty", "No slabs shown in this base yet."));
+  const nMem = (b.members || []).length + (member && !(b.members || []).includes(myProfile().code) ? 1 : 0);   // owner, 9 Dec 2026: members live on their own page
+  const ml = el("button", "row mlink"); ml.type = "button"; const mtx = el("div", "tx"); mtx.append(el("b", "", "👥 Members · " + nMem), el("small", "bmeta", "See who's here, their badges and activity"));
+  ml.append(mtx, el("span", "mgo", "›")); ml.addEventListener("click", () => go("b/" + id + "/members")); main.append(ml);
+  threadsBlock(main, b, id, member);   // the showcase is gone (owner, 9 Dec 2026): threads instead
   if (member) { acts.classList.add("basefoot"); main.append(acts); }
+}
+
+/* ---------- threads (owner, 9 Dec 2026) ----------
+   Reddit-style: members start threads, comment and upvote. The base owner pins a "topic of the day" (one of the threads) or starts a poll.
+   Badges are tiered by how active someone is in the base. Signed in, everything is shared (Supabase); otherwise it lives on this phone. */
+const TH = {};
+const thLocal = (id) => store.get("threads." + id, { threads: [], comments: [], votes: [], polls: [] });
+const thSave = (id, d) => store.set("threads." + id, { threads: d.threads, comments: d.comments, votes: d.votes, polls: d.polls });
+async function threadsOf(id, fresh) {
+  if (!fresh && TH[id] && Date.now() - TH[id].t < 15000) return TH[id];
+  let d = null; if (live()) { try { d = await CVSocial.threads(id); } catch (e) { console.warn(e); } }
+  if (!d) d = thLocal(id); d.polls = d.polls || []; d.t = Date.now(); TH[id] = d; return d;
+}
+const pinnedOf = (b) => (live() ? b.pinned : store.get("pin." + b.id, null)) || null;
+function setPin(b, tid) { if (live()) { b.pinned = tid; CVSocial.updateBase(b.id, { pinned: tid }).catch(liveErr); } else store.set("pin." + b.id, tid); toast(tid ? "Pinned as the topic of the day" : "Unpinned"); }
+const BADGE_TIERS = [[200, "👑", "Legend"], [100, "💎", "Diamond"], [50, "🥇", "Gold"], [20, "🥈", "Silver"], [5, "🥉", "Bronze"], [0, "🌱", "Newcomer"]];
+function badgesOf(d, code) {   // points: a thread 5, a comment 2, each upvote your threads get 1, each poll you vote in 1
+  const mine = d.threads.filter((t) => t.code === code), myIds = new Set(mine.map((t) => t.id));
+  const nC = d.comments.filter((c) => c.code === code).length, ups = d.votes.filter((v) => myIds.has(v.thread_id) && v.code !== code).length, nP = d.polls.filter((v) => v.code === code).length;
+  const pts = mine.length * 5 + nC * 2 + ups + nP, tier = BADGE_TIERS.find((t) => pts >= t[0]), nxt = [...BADGE_TIERS].reverse().find((t) => t[0] > pts);
+  const ach = [];
+  if (mine.length) ach.push("✍️ First thread");
+  if (mine.some((t) => d.comments.filter((c) => c.thread_id === t.id).length >= 5)) ach.push("🔥 Conversation starter");
+  if (mine.some((t) => d.votes.filter((v) => v.thread_id === t.id).length >= 5)) ach.push("⭐ Crowd favourite");
+  if (nC >= 25) ach.push("💬 Chatterbox");
+  if (nP >= 3) ach.push("🗳️ Voter");
+  return { pts, tier, next: nxt, ach, threads: mine.length, comments: nC, ups };
+}
+const tierChip = (d, code) => { const g = badgesOf(d, code); const c = el("span", "tierchip", g.tier[1]); c.title = g.tier[2] + " · " + g.pts + " points"; return c; };
+function threadCard(b, id, d, t, member, pinned) {
+  const ups = d.votes.filter((v) => v.thread_id === t.id), mine = ups.some((v) => v.code === myProfile().code), nC = d.comments.filter((c) => c.thread_id === t.id).length;
+  const c = el("div", "thr" + (pinned ? " pinned" : "")), up = el("button", "thup" + (mine ? " on" : "")); up.type = "button"; up.append(el("span", "", "▲"), el("b", "", String(ups.length)));
+  up.addEventListener("click", (e) => { e.stopPropagation(); voteThread(b, id, t, !mine).then(() => render()); });
+  const tx = el("button", "thtx"); tx.type = "button";
+  if (pinned) tx.append(el("span", "thpin", "📌 Topic of the day"));
+  tx.append(el("b", "", (t.kind === "poll" ? "📊 " : "") + t.title));
+  const meta = el("small", "thmeta"); meta.append("@" + t.code + " ", tierChip(d, t.code), " · " + when(t.at) + " · 💬 " + nC + (t.kind === "poll" ? (() => { const n_ = d.polls.filter((v) => v.thread_id === t.id).length; return " · " + n_ + (n_ === 1 ? " vote" : " votes"); })() : "")); tx.append(meta);
+  tx.addEventListener("click", () => go("b/" + id + "/t/" + t.id));
+  c.append(up, tx); return c;
+}
+async function voteThread(b, id, t, on) {
+  const code = myProfile().code; if (!code) { toast("Pick your Code Name first"); go("me"); return; }
+  if (!isMember(b)) { toast("Join the base to vote"); return; }
+  const d = await threadsOf(id); d.votes = d.votes.filter((v) => !(v.thread_id === t.id && v.code === code)); if (on) d.votes.push({ thread_id: t.id, code });
+  if (live()) await CVSocial.vote(id, t.id, code, on).catch(liveErr); else thSave(id, d);
+}
+function threadsBlock(main, b, id, member) {
+  const head = el("div", "sec"); head.append(el("span", "", "Threads")); main.append(head);
+  const box = el("div", "thbox"); main.append(box); box.append(el("div", "empty", "Loading threads…"));
+  const sort = store.get("thsort", "new");
+  threadsOf(id).then((d) => {
+    box.textContent = "";
+    const acts = el("div", "thacts");
+    if (member) { const n = el("button", "mini", "+ Start a thread"); n.type = "button"; n.addEventListener("click", () => go("b/" + id + "/new")); acts.append(n);
+      if (canEditBase(b)) { const p = el("button", "mini ghost", "📊 Start a poll"); p.type = "button"; p.addEventListener("click", () => go("b/" + id + "/poll")); acts.append(p); } }
+    const tabs = el("div", "thsort"); [["new", "New"], ["top", "Top"]].forEach(([k, l]) => { const t = el("button", k === sort ? "on" : "", l); t.type = "button"; t.addEventListener("click", () => { store.set("thsort", k); render(); }); tabs.append(t); });
+    acts.append(tabs); box.append(acts);
+    const pin = pinnedOf(b), pt = pin && d.threads.find((t) => t.id === pin);
+    if (pt) box.append(threadCard(b, id, d, pt, member, true));
+    const score = (t) => d.votes.filter((v) => v.thread_id === t.id).length * 2 + d.comments.filter((c) => c.thread_id === t.id).length;
+    const list = d.threads.filter((t) => !pt || t.id !== pt.id).sort((x, y) => sort === "top" ? score(y) - score(x) || (x.at < y.at ? 1 : -1) : (x.at < y.at ? 1 : -1));
+    list.forEach((t) => box.append(threadCard(b, id, d, t, member, false)));
+    if (!d.threads.length) box.append(el("div", "empty", member ? "No threads yet. Start the first one and earn your first badge!" : "No threads yet."));
+    if (!member) box.append(el("div", "rhint", "Join this base to start threads, comment and earn badges."));
+  });
+}
+async function renderThread(main, id, tid) {
+  const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
+  const back = el("button", "back", "← " + b.name); back.type = "button"; back.addEventListener("click", () => go("b/" + id)); main.append(back);
+  const d = await threadsOf(id, true), t = d.threads.find((x) => x.id === tid); if (!t) { main.append(el("div", "empty", "That thread is gone.")); return; }
+  const member = isMember(b), me = myProfile().code, pinned = pinnedOf(b) === t.id;
+  const card = el("div", "thpost"); if (pinned) card.append(el("span", "thpin", "📌 Topic of the day"));
+  card.append(el("h2", "", (t.kind === "poll" ? "📊 " : "") + t.title));
+  const by = el("small", "thmeta"); const who = el("b", "", "@" + t.code); who.addEventListener("click", () => go("@" + t.code)); by.append(who, " ", tierChip(d, t.code), " · " + when(t.at)); card.append(by);
+  if (t.body) card.append(el("p", "thbody", t.body));
+  if (t.kind === "poll") {
+    const votes = d.polls.filter((v) => v.thread_id === t.id), total = votes.length, mine = votes.find((v) => v.code === me), pl = el("div", "poll");
+    (t.options || []).forEach((o, i) => { const n = votes.filter((v) => v.choice === i).length, pct = total ? Math.round((100 * n) / total) : 0;
+      const r = el("button", "popt" + (mine && mine.choice === i ? " on" : "")); r.type = "button"; const bar = el("span", "pbar"); bar.style.width = (mine ? pct : 0) + "%";
+      r.append(bar, el("b", "", o), el("small", "", mine ? pct + "% · " + n : ""));
+      r.addEventListener("click", async () => { if (!me) { toast("Pick your Code Name first"); go("me"); return; } if (!member) { toast("Join the base to vote"); return; }
+        d.polls = d.polls.filter((v) => !(v.thread_id === t.id && v.code === me)); d.polls.push({ thread_id: t.id, code: me, choice: i });
+        if (live()) await CVSocial.pollVote(id, t.id, me, i).catch(liveErr); else thSave(id, d); render(); });
+      pl.append(r); });
+    pl.append(el("small", "thmeta", total + (total === 1 ? " vote" : " votes") + (mine ? "" : " · tap an answer to vote"))); card.append(pl);
+  }
+  const ups = d.votes.filter((v) => v.thread_id === t.id), iUp = ups.some((v) => v.code === me), bar = el("div", "thbar");
+  const up = el("button", "thup wide" + (iUp ? " on" : ""), "▲ " + ups.length + (ups.length === 1 ? " upvote" : " upvotes")); up.type = "button";
+  up.addEventListener("click", () => voteThread(b, id, t, !iUp).then(() => render())); bar.append(up);
+  if (canEditBase(b)) { const p = el("button", "mini ghost", pinned ? "Unpin" : "📌 Pin as topic of the day"); p.type = "button"; p.addEventListener("click", () => { setPin(b, pinned ? null : t.id); render(); }); bar.append(p); }
+  card.append(bar); main.append(card);
+  const cs = d.comments.filter((c) => c.thread_id === t.id);
+  main.append(el("div", "sec", "Comments · " + cs.length));
+  cs.forEach((c) => { const r = el("div", "thcom"); const n = el("b", "", "@" + c.code); n.addEventListener("click", () => go("@" + c.code)); const h_ = el("small", "thmeta"); h_.append(n, " ", tierChip(d, c.code), " · " + when(c.at)); r.append(h_, el("p", "", c.text)); main.append(r); });
+  if (!cs.length) main.append(el("div", "empty", "No comments yet."));
+  if (!member) { main.append(el("div", "rhint", "Join this base to comment.")); return; }
+  const f = el("form", "thform"), ta = el("textarea"); ta.placeholder = "Add a comment"; ta.maxLength = 1000; ta.rows = 3; const sb = el("button", "mini", "Comment"); sb.type = "submit"; f.append(ta, sb); main.append(f);
+  f.addEventListener("submit", async (e) => { e.preventDefault(); const text = ta.value.trim(); if (!text) return; if (!me) { toast("Pick your Code Name first"); go("me"); return; }
+    sb.disabled = true; let c = null;
+    if (live()) c = await CVSocial.comment(id, t.id, text, me).catch((er) => { liveErr(er); return null; });
+    else { c = { id: Date.now(), thread_id: t.id, code: me, text, at: new Date().toISOString() }; d.comments.push(c); thSave(id, d); }
+    if (live() && c) d.comments.push(c); sb.disabled = false; if (c) { toast("Comment posted · +2 points"); render(); } });
+}
+function renderNewThread(main, id, poll) {
+  const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
+  const back = el("button", "back", "← " + b.name); back.type = "button"; back.addEventListener("click", () => go("b/" + id)); main.append(back);
+  if (!isMember(b) || (poll && !canEditBase(b))) { main.append(el("div", "empty", poll ? "Only the base owner can start a poll." : "Join this base to start a thread.")); return; }
+  main.append(el("h2", "thh", poll ? "📊 Start a poll" : "Start a thread"));
+  const f = el("form", "thform"), ti = el("input"); ti.placeholder = poll ? "Your question" : "Title"; ti.maxLength = 120; f.append(ti);
+  const ta = el("textarea"); ta.placeholder = poll ? "A few words about it (optional)" : "What do you want to talk about?"; ta.maxLength = 2000; ta.rows = 5; f.append(ta);
+  const opts = []; if (poll) { for (let i = 0; i < 4; i++) { const o = el("input"); o.placeholder = "Answer " + (i + 1) + (i > 1 ? " (optional)" : ""); o.maxLength = 60; opts.push(o); f.append(o); } }
+  const sb = el("button", "mini", poll ? "Start poll" : "Post thread"); sb.type = "submit"; f.append(sb); main.append(f);
+  f.addEventListener("submit", async (e) => { e.preventDefault(); const me = myProfile().code; if (!me) { toast("Pick your Code Name first"); go("me"); return; }
+    const title = ti.value.trim(), body = ta.value.trim(), options = opts.map((o) => o.value.trim()).filter(Boolean);
+    if (!title) { toast(poll ? "Write your question" : "Give it a title"); return; } if (poll && options.length < 2) { toast("A poll needs at least 2 answers"); return; }
+    sb.disabled = true; const d = await threadsOf(id); let t = null;
+    if (live()) t = await CVSocial.newThread(id, title, body, me, poll ? options : null).catch((er) => { liveErr(er); return null; });
+    else { t = { id: Date.now(), base_id: id, code: me, title, body, at: new Date().toISOString(), kind: poll ? "poll" : "post", options: poll ? options : [] }; d.threads.unshift(t); thSave(id, d); }
+    if (live() && t) { t.kind = t.kind || (poll ? "poll" : "post"); t.options = t.options || (poll ? options : []); d.threads.unshift(t); }
+    sb.disabled = false; if (t) { toast(poll ? "Poll started" : "Thread posted · +5 points"); go("b/" + id + "/t/" + t.id); } });
+}
+async function renderMembers(main, id) {   // owner, 9 Dec 2026: the members live on their own page, with badges
+  const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
+  const back = el("button", "back", "← " + b.name); back.type = "button"; back.addEventListener("click", () => go("b/" + id)); main.append(back);
+  const member = isMember(b), ppl = (b.members || []).map((c) => INDEX.find((p) => p.code === c)).filter(Boolean), d = await threadsOf(id);
+  main.append(el("h2", "thh", "Members of " + b.name));
+  const tiers = el("div", "tierkey"); [...BADGE_TIERS].reverse().forEach((t) => tiers.append(el("span", "", t[1] + " " + t[2] + (t[0] ? " " + t[0] + "+" : ""))));
+  main.append(tiers, el("p", "thmeta", "Points: a thread 5 · a comment 2 · each upvote you get 1 · each poll you vote in 1"));
+  const badgeLine = (code) => { const g = badgesOf(d, code), w_ = el("div", "badges"); w_.append(el("span", "chip", g.tier[1] + " " + g.tier[2] + " · " + g.pts + " pts")); g.ach.forEach((a) => w_.append(el("span", "chip plain", a))); return w_; };
+  const rows = [];
+  if (member && myProfile().code) { const me = myProfile(), meP = { ...me, kind: "collector", slabs: MINE.length, thumbs: MINE.slice(0, 3).map((x) => x.front).filter(Boolean), visibility: "public", self: true };
+    const r = rowFor(meP); r.classList.add("meRow"); const nm = r.querySelector(".tx b"); if (nm) { nm.textContent = "@" + me.code + " · you"; if (canEditBase(b)) nm.append(el("small", "ownertag", "owner")); } r.querySelector(".tx").append(badgeLine(me.code)); rows.push([badgesOf(d, me.code).pts + 1e6 * 0, r]); }
+  ppl.forEach((p) => { const r = rowFor(p); if (p.code === (b.owner || "")) { const nm = r.querySelector(".tx b"); if (nm) nm.append(el("small", "ownertag", "owner")); } r.querySelector(".tx").append(badgeLine(p.code)); rows.push([badgesOf(d, p.code).pts + (p.code === (b.owner || "") ? 1e6 : 0), r]); });
+  rows.sort((x, y) => y[0] - x[0]).forEach(([, r]) => main.append(r));
+  if (!rows.length) main.append(el("div", "empty", "No members yet."));
 }
 
 /* ---------- base chat ----------
@@ -1848,7 +1989,7 @@ function render() {
   document.body.classList.toggle("redpg", tab === "red");   // Code Red has no Code Base / Code Name tabs (owner, 8 Dec 2026 10:09)
   document.body.classList.toggle("softpg", /^base\/(bases|discover|crew|messages)$/.test(h));
   $("tCodebase").classList.toggle("has", totalUnread() > 0 || !!(live() && CVSocial.unreadDms().length));
-  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
+  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (/^b\/.+\/members$/.test(h)) renderMembers(main, h.slice(2, -8)); else if (/^b\/.+\/t\/\d+$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)$/); renderThread(main, m_[1], +m_[2]); } else if (/^b\/.+\/(new|poll)$/.test(h)) { const m_ = h.match(/^b\/(.+)\/(new|poll)$/); renderNewThread(main, m_[1], m_[2] === "poll"); } else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
   else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else if (h === "base/messages") renderMessages(main); else if (h === "base/bases") renderMyBases(main); else if (h.startsWith("room/")) renderHomeRoom(main, h.slice(5)); else renderHomeRoom(main);
 }
 $("tCodebase").addEventListener("click", () => go("base")); $("tMe").addEventListener("click", () => go("me"));

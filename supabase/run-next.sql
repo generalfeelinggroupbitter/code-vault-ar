@@ -183,3 +183,81 @@ grant select, insert on public.base_keys to authenticated;
 grant select, insert on public.base_messages to authenticated;
 grant select, insert on public.dms to authenticated;
 grant execute on function public.is_member(text), public.join_with_key(text), public.can_dm(uuid) to authenticated;
+
+-- 8. Threads in bases, Reddit style (owner, 9 Dec 2026): members start threads, comment and upvote; anyone who can see a public base can read.
+create table if not exists public.base_threads (
+  id bigint generated always as identity primary key,
+  base_id text not null references public.bases on delete cascade,
+  user_id uuid not null default auth.uid() references auth.users on delete cascade,
+  code text not null default '',
+  title text not null check (char_length(title) between 1 and 120),
+  body text not null default '' check (char_length(body) <= 2000),
+  at timestamptz not null default now()
+);
+create index if not exists base_threads_by_base on public.base_threads (base_id, at desc);
+create table if not exists public.thread_comments (
+  id bigint generated always as identity primary key,
+  thread_id bigint not null references public.base_threads on delete cascade,
+  base_id text not null references public.bases on delete cascade,
+  user_id uuid not null default auth.uid() references auth.users on delete cascade,
+  code text not null default '',
+  text text not null check (char_length(text) between 1 and 1000),
+  at timestamptz not null default now()
+);
+create index if not exists thread_comments_by_base on public.thread_comments (base_id, at);
+create table if not exists public.thread_votes (
+  thread_id bigint not null references public.base_threads on delete cascade,
+  base_id text not null references public.bases on delete cascade,
+  user_id uuid not null default auth.uid() references auth.users on delete cascade,
+  code text not null default '',
+  primary key (thread_id, user_id)
+);
+create or replace function public.can_read_base(b text) returns boolean language sql stable security definer set search_path = public as
+$$ select public.is_member(b) or exists (select 1 from bases where id = b and visibility = 'public') $$;
+grant execute on function public.can_read_base(text) to authenticated;
+alter table public.base_threads enable row level security;
+alter table public.thread_comments enable row level security;
+alter table public.thread_votes enable row level security;
+drop policy if exists "read threads" on public.base_threads;
+drop policy if exists "members start threads" on public.base_threads;
+drop policy if exists "own threads remove" on public.base_threads;
+create policy "read threads" on public.base_threads for select to authenticated using (public.can_read_base(base_id));
+create policy "members start threads" on public.base_threads for insert to authenticated with check (user_id = auth.uid() and public.is_member(base_id));
+create policy "own threads remove" on public.base_threads for delete to authenticated using (user_id = auth.uid());
+drop policy if exists "read comments" on public.thread_comments;
+drop policy if exists "members comment" on public.thread_comments;
+drop policy if exists "own comments remove" on public.thread_comments;
+create policy "read comments" on public.thread_comments for select to authenticated using (public.can_read_base(base_id));
+create policy "members comment" on public.thread_comments for insert to authenticated with check (user_id = auth.uid() and public.is_member(base_id));
+create policy "own comments remove" on public.thread_comments for delete to authenticated using (user_id = auth.uid());
+drop policy if exists "read votes" on public.thread_votes;
+drop policy if exists "members vote" on public.thread_votes;
+drop policy if exists "own votes remove" on public.thread_votes;
+create policy "read votes" on public.thread_votes for select to authenticated using (public.can_read_base(base_id));
+create policy "members vote" on public.thread_votes for insert to authenticated with check (user_id = auth.uid() and public.is_member(base_id));
+create policy "own votes remove" on public.thread_votes for delete to authenticated using (user_id = auth.uid());
+grant select, insert, delete on public.base_threads, public.thread_comments, public.thread_votes to authenticated;
+
+-- 9. Topic of the day and polls (owner, 9 Dec 2026): a base owner pins one thread, or starts a poll that members vote on.
+alter table public.bases add column if not exists pinned bigint;
+alter table public.base_threads add column if not exists kind text not null default 'post' check (kind in ('post', 'poll'));
+alter table public.base_threads add column if not exists options jsonb not null default '[]'::jsonb;
+drop policy if exists "members start threads" on public.base_threads;
+create policy "members start threads" on public.base_threads for insert to authenticated with check (user_id = auth.uid() and public.is_member(base_id)
+  and (kind = 'post' or exists (select 1 from public.bases b where b.id = base_id and b.created_by = auth.uid())));
+create table if not exists public.poll_votes (
+  thread_id bigint not null references public.base_threads on delete cascade,
+  base_id text not null references public.bases on delete cascade,
+  user_id uuid not null default auth.uid() references auth.users on delete cascade,
+  code text not null default '',
+  choice int not null check (choice between 0 and 9),
+  primary key (thread_id, user_id)
+);
+alter table public.poll_votes enable row level security;
+drop policy if exists "read poll votes" on public.poll_votes;
+drop policy if exists "members vote in polls" on public.poll_votes;
+drop policy if exists "own poll votes remove" on public.poll_votes;
+create policy "read poll votes" on public.poll_votes for select to authenticated using (public.can_read_base(base_id));
+create policy "members vote in polls" on public.poll_votes for insert to authenticated with check (user_id = auth.uid() and public.is_member(base_id));
+create policy "own poll votes remove" on public.poll_votes for delete to authenticated using (user_id = auth.uid());
+grant select, insert, delete on public.poll_votes to authenticated;

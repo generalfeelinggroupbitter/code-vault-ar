@@ -51,7 +51,7 @@ def token(uid):
 
 class FakeSupabase:
     def __init__(self):
-        self.db = {k: [] for k in ["profiles", "slabs", "posts", "people", "follows", "bases", "base_members", "base_keys", "base_messages", "dms"]}
+        self.db = {k: [] for k in ["profiles", "slabs", "posts", "people", "follows", "bases", "base_members", "base_keys", "base_messages", "dms", "base_threads", "thread_comments", "thread_votes", "poll_votes"]}
         self.files = {}
         self.ids = itertools.count(1)
 
@@ -69,6 +69,7 @@ class FakeSupabase:
         if t == "base_keys": return any(b["id"] == row["base_id"] and b["created_by"] == u for b in self.db["bases"])
         if t == "base_messages": return self._member(row["base_id"], u)
         if t == "dms": return row["from_id"] == u or row["to_id"] == u
+        if t in ("base_threads", "thread_comments", "thread_votes", "poll_votes"): return self._member(row["base_id"], u) or any(b["id"] == row["base_id"] and b["visibility"] == "public" for b in self.db["bases"])
         return True
 
     @staticmethod
@@ -136,6 +137,12 @@ class FakeSupabase:
                 if t == "base_messages":
                     if not self._member(r["base_id"], me): return route.fulfill(status=403, body="policy")
                     r["id"] = next(self.ids); r["at"] = time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.gmtime())
+                if t in ("base_threads", "thread_comments", "thread_votes", "poll_votes"):
+                    if r.get("user_id") != me or not self._member(r["base_id"], me): return route.fulfill(status=403, body="policy")
+                    if t == "base_threads" and r.get("kind") == "poll" and not any(b["id"] == r["base_id"] and b["created_by"] == me for b in self.db["bases"]): return route.fulfill(status=403, body="policy")
+                    if t == "base_threads": r.setdefault("kind", "post"); r.setdefault("options", [])
+                    if t in ("thread_votes", "poll_votes") and any(v["thread_id"] == r["thread_id"] and v["user_id"] == me for v in rows): continue
+                    if t not in ("thread_votes", "poll_votes"): r["id"] = next(self.ids); r["at"] = time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.gmtime())
                 if t == "dms":
                     to = next(p for p in self.db["people"] if p["user_id"] == r["to_id"])
                     ok = to.get("dm") == "everyone" or (to.get("dm") == "crew" and any(f["follower"] == r["to_id"] and f["followee"] == me for f in self.db["follows"]))

@@ -68,7 +68,7 @@
     return S.people.filter((p) => p.user_id !== S.uid).map((p) => ({ code: p.code, uid: p.user_id, pic: p.pic, bio: p.bio, ig: p.ig, dm: p.dm, allows: p.allows || [], visibility: p.visibility, slabs: p.slabs, thumbs: p.thumbs || [], kind: "collector", color: "#111", live: true }));
   }
   function bases() {
-    return S.bases.map((b) => ({ id: b.id, name: b.name, about: b.about, visibility: b.visibility, color: b.color, icon: b.icon, pic: b.pic, theme: b.theme, key: S.keys[b.id] || "",
+    return S.bases.map((b) => ({ id: b.id, name: b.name, about: b.about, visibility: b.visibility, color: b.color, icon: b.icon, pic: b.pic, theme: b.theme, pinned: b.pinned || null, key: S.keys[b.id] || "",
       mine: b.created_by === S.uid, owner: codeOf(b.created_by), members: S.members.filter((m) => m.base_id === b.id && m.user_id !== S.uid).map((m) => m.code || codeOf(m.user_id)).filter(Boolean),
       chat: (S.msgs[b.id] || []).map((m) => ({ id: m.id, from: m.code, text: m.text, at: m.at })), live: true }));
   }
@@ -106,6 +106,24 @@
     const rows = await rest("base_messages?select=id,base_id,code,text,at&base_id=eq." + q(id) + "&id=gt." + (afterId || 0) + "&order=id.asc&limit=100");
     (rows || []).forEach((m) => { const L = (S.msgs[id] = S.msgs[id] || []); if (!L.some((x) => x.id === m.id)) L.push(m); });
     return (rows || []).map((m) => ({ id: m.id, from: m.code, text: m.text, at: m.at }));
+  }
+  // threads (owner, 9 Dec 2026): Reddit-style posts in a base, with comments and upvotes
+  async function threads(id) {
+    const [t, c, v, pv] = await Promise.all([rest("base_threads?select=id,base_id,code,title,body,at,kind,options&base_id=eq." + q(id) + "&order=at.desc&limit=200"),
+      rest("thread_comments?select=id,thread_id,code,text,at&base_id=eq." + q(id) + "&order=at.asc&limit=2000"), rest("thread_votes?select=thread_id,code&base_id=eq." + q(id) + "&limit=5000"),
+      rest("poll_votes?select=thread_id,code,choice&base_id=eq." + q(id) + "&limit=5000").catch(() => [])]);
+    return { threads: t || [], comments: c || [], votes: v || [], polls: pv || [] };
+  }
+  async function newThread(id, title, body, myCode, options) { const row = { base_id: id, user_id: S.uid, code: myCode, title, body }; if (options && options.length) { row.kind = "poll"; row.options = options; }
+    const r = await rest("base_threads", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify(row) }); return r && r[0]; }
+  async function pollVote(id, threadId, myCode, choice) {
+    await rest("poll_votes?thread_id=eq." + threadId + "&user_id=eq." + S.uid, { method: "DELETE" });
+    await rest("poll_votes", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ base_id: id, thread_id: threadId, user_id: S.uid, code: myCode, choice }) });
+  }
+  async function comment(id, threadId, text, myCode) { const r = await rest("thread_comments", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ base_id: id, thread_id: threadId, user_id: S.uid, code: myCode, text }) }); return r && r[0]; }
+  async function vote(id, threadId, myCode, on) {
+    if (on) await rest("thread_votes", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ base_id: id, thread_id: threadId, user_id: S.uid, code: myCode }) });
+    else await rest("thread_votes?thread_id=eq." + threadId + "&user_id=eq." + S.uid, { method: "DELETE" });
   }
   async function dm(code, text) { const u = uidFor(code); if (!u) throw new Error("no such person"); const r = await rest("dms", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ from_id: S.uid, to_id: u, text }) }); if (r && r[0]) S.dms.push(r[0]); }
   async function newDms() {
@@ -198,5 +216,5 @@
   }
 
   window.CVSocial = { S, load, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
-    publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf };
+    publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf, threads, newThread, comment, vote, pollVote };
 })();
