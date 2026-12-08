@@ -2754,3 +2754,19 @@ arceus-japanese-platinum-promo-theatrical-release-41 | CGC 9 | ALT-READ | 2026-1
 arceus-japanese-platinum-promo-theatrical-release-41 | CGC 8.5 | ALT-READ | 2026-12-08
 arceus-japanese-platinum-promo-theatrical-release-41 | CGC 8 | ALT-READ | 2026-12-08
 arceus-japanese-platinum-promo-theatrical-release-41 | ALT-DONE | 2026-12-08 (all PSA and CGC chips read; no BGS chips; CGC BL skipped)
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | PSA 10 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | PSA 9 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | PSA 8 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | BGS 9.5 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | BGS 9 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | BGS 8.5 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | CGC 10 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | CGC 9 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | CGC 8.5 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | CGC 8 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | PSA 1 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | PSA 8.5 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | BGS 10 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | BGS 8 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | CGC 9.5 | ALT-READ | 2026-12-08
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips read)

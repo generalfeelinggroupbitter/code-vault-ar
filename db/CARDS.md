@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3037 cards, 55605 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3037 cards, 55767 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21700,9 +21700,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-05 at $115
 
 ## 2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo
-`gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-05 · -
+`gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-08 · -
 
-- **PSA 9**: 1 sale, newest 2025-11-18 at $500
+- **PSA 10**: 69 sales, newest 2026-12-06 at $6,300
+- **PSA 9**: 52 sales, newest 2026-12-01 at $1,000
+- **PSA 8**: 18 sales, newest 2026-11-22 at $540
+- **PSA 1**: 8 sales, newest 2026-11-13 at $260
+- **CGC 10**: 3 sales, newest 2026-09-25 at $3,799
+- **CGC 9**: 3 sales, newest 2026-11-19 at $933
+- **CGC 8.5**: 1 sale, newest 2026-10-30 at $539
+- **CGC 8**: 2 sales, newest 2026-06-01 at $420
+- **BGS 9.5**: 2 sales, newest 2026-11-19 at $2,313
+- **BGS 9**: 2 sales, newest 2026-11-12 at $1,100
+- **BGS 8.5**: 3 sales, newest 2026-10-11 at $662
 
 ## 2009 Pokémon Japanese Arceus Lv.X Lightning & Psychic Deck 1st Edition Gengar #6 Holo
 `gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6` · checked 2026-12-05 · -
