@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 58105 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 58219 verified sales. Updated 2026-12-08. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -2279,19 +2279,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - Raw: *none found*
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Vulpix #037
-`vulpix-japanese-base-set-no-rarity-37` · checked 2026-12-03 · Alt, Goldin, eBay (3-year), Fanatics
+`vulpix-japanese-base-set-no-rarity-37` · checked 2026-12-08 · Alt, Goldin, eBay (3-year), Fanatics, https://alt.xyz/itm/e171cb62-d77f-4f9c-9eb5-03f031f00729/external
 
-- **PSA 10**: 8 sales, newest 2026-11-13 at $4,000
-- **PSA 9**: 22 sales, newest 2026-09-29 at $360
-- **PSA 8**: 10 sales, newest 2026-10-03 at $175
-- **PSA 7**: 4 sales, newest 2026-10-03 at $145
-- **PSA 6**: 2 sales, newest 2026-10-05 at $91
-- **PSA 5**: 1 sale, newest 2026-09-09 at $80
-- **CGC 10**: 1 sale, newest 2026-08-08 at $355
-- **CGC 9**: 3 sales, newest 2026-11-20 at $260
-- **CGC 8**: 1 sale, newest 2026-09-08 at $63
+- **PSA 10**: 42 sales, newest 2026-11-25 at $238
+- **PSA 9**: 39 sales, newest 2026-11-22 at $36
+- **PSA 8**: 12 sales, newest 2026-11-17 at $30
+- **PSA 7**: 5 sales, newest 2026-10-03 at $33
+- **PSA 6**: 1 sale, newest 2024-01-08 at $13
+- **PSA 5**: 2 sales, newest 2026-10-16 at $26
+- **CGC 10**: 10 sales, newest 2026-07-20 at $55
+- **CGC 9.5**: 2 sales, newest 2026-09-26 at $34
+- **CGC 9**: 23 sales, newest 2026-11-08 at $11
+- **CGC 8.5**: 9 sales, newest 2026-11-10 at $10
+- **CGC 8**: 10 sales, newest 2026-11-10 at $7
 - **CGC 7**: 1 sale, newest 2024-03-25 at $20
-- **CGC 7.5**: 1 sale, newest 2026-09-05 at $46
+- **CGC 5.5**: 1 sale, newest 2026-07-12 at $8
+- **CGC 6.5**: 2 sales, newest 2026-11-27 at $16
+- **CGC 7.5**: 1 sale, newest 2026-11-10 at $4
+- **CGC Authentic**: 3 sales, newest 2026-11-02 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-06-21 at $214
+- **PSA Authentic**: 1 sale, newest 2026-03-22 at $17
 
 ## 1996 Pokémon Japanese Base Set No Rarity Symbol Wartortle #008
 `wartortle-japanese-base-set-no-rarity-8` · checked 2026-12-08 · Fanatics Collect, Alt, Goldin, https://alt.xyz/itm/99bcf46d-fef8-4108-ac55-28c8a97ce110/external
