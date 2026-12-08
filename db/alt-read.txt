@@ -2483,3 +2483,14 @@ ho-oh-secret-wonders-reverse-holo-10 | CGC 9 | ALT-READ | 2026-12-08
 ho-oh-secret-wonders-reverse-holo-10 | CGC 8.5 | ALT-READ | 2026-12-08
 ho-oh-secret-wonders-reverse-holo-10 | CGC 8 | ALT-READ | 2026-12-08
 ho-oh-secret-wonders-reverse-holo-10 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read; Unpaid rows excluded)
+latios-great-encounters-reverse-holo-23 | PSA 10 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | PSA 9 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | PSA 8 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | BGS 8.5 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | BGS 8 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | CGC BL | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | CGC 10 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | CGC 9 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | CGC 8.5 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | CGC 8 | ALT-READ | 2026-12-08
+latios-great-encounters-reverse-holo-23 | ALT-DONE | 2026-12-08 (all PSA, BGS and CGC chips on the Alt listing read)
