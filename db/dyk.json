@@ -6,7 +6,7 @@
    "date": "2026-12-07",
    "pokemon": "Mew",
    "title": "Mew was snuck into the game at the last minute",
-   "fact": "Game Freak programmer Shigeki Morimoto slipped Mew into Red and Green after testing had finished and the team was told to stop changing things. Freeing up debug code left about 300 bytes, just enough for one more Pokémon.",
+   "fact": "Game Freak programmer Shigeki Morimoto slipped Mew into Red and Green after testing had finished and the team was told to stop changing things. Freeing up debug code left about 300 bytes, just enough for one more Pok\u00e9mon.",
    "source": "https://en.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)",
    "photo": "mew-v3.svg",
    "bg": "#7b2cbf"
@@ -15,8 +15,8 @@
    "id": "rhydon",
    "date": "2026-12-02",
    "pokemon": "Rhydon",
-   "title": "The very first Pokémon ever designed wasn't Pikachu",
-   "fact": "Rhydon was the very first Pokémon designed; the earliest ones were planned to look like dinosaurs. It's #112 in the Pokédex but #1 in the original game's internal data, which is why the statues in every gym are Rhydon.",
+   "title": "The very first Pok\u00e9mon ever designed wasn't Pikachu",
+   "fact": "Rhydon was the very first Pok\u00e9mon designed; the earliest ones were planned to look like dinosaurs. It's #112 in the Pok\u00e9dex but #1 in the original game's internal data, which is why the statues in every gym are Rhydon.",
    "source": "https://www.guinnessworldrecords.com/world-records/118127-first-pokemon-character",
    "photo": "rhydon-v3.svg",
    "bg": "#8d6e4a"
@@ -35,8 +35,8 @@
    "id": "clefairy",
    "date": "2026-12-04",
    "pokemon": "Clefairy",
-   "title": "Clefairy was almost the face of Pokémon",
-   "fact": "Clefairy starred in the first Pokémon comic and was widely expected to be the main mascot. When the anime gave Ash a Pikachu instead, the yellow mouse took off. Early Clefairy cards are still a favourite with vintage collectors.",
+   "title": "Clefairy was almost the face of Pok\u00e9mon",
+   "fact": "Clefairy starred in the first Pok\u00e9mon comic and was widely expected to be the main mascot. When the anime gave Ash a Pikachu instead, the yellow mouse took off. Early Clefairy cards are still a favourite with vintage collectors.",
    "source": "https://www.denofgeek.com/games/how-pikachu-became-pokemons-mascot/",
    "photo": "clefairy-v3.svg",
    "bg": "#d6336c"
@@ -46,7 +46,7 @@
    "date": "2026-12-05",
    "pokemon": "Lugia",
    "title": "Lugia was made for a movie, not a game",
-   "fact": "Lugia first appeared in Pokémon the Movie 2000, released in Japan in July 1999, months before Gold and Silver. Anime writer Takeshi Shudo created it for the film, and only then did it join the games as the cover star of Silver.",
+   "fact": "Lugia first appeared in Pok\u00e9mon the Movie 2000, released in Japan in July 1999, months before Gold and Silver. Anime writer Takeshi Shudo created it for the film, and only then did it join the games as the cover star of Silver.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Lugia_Movie",
    "photo": "lugia-v3.svg",
    "bg": "#1971c2"
@@ -56,7 +56,7 @@
    "date": "2026-12-06",
    "pokemon": "Wobbuffet",
    "title": "Wobbuffet's name is a comedian's catchphrase",
-   "fact": "In Japan Wobbuffet is called Sonans, from 'sō nansu', the catchphrase of rakugo comedian Sanpei Hayashiya. Its baby form Wynaut is Sohnano, meaning 'Really?', so the two names answer each other.",
+   "fact": "In Japan Wobbuffet is called Sonans, from 's\u014d nansu', the catchphrase of rakugo comedian Sanpei Hayashiya. Its baby form Wynaut is Sohnano, meaning 'Really?', so the two names answer each other.",
    "source": "https://en.wikipedia.org/wiki/Wobbuffet",
    "photo": "wobbuffet-v3.svg",
    "bg": "#3b5bdb"
@@ -66,7 +66,7 @@
    "date": "2026-12-07",
    "pokemon": "Snorlax",
    "title": "Snorlax was based on a real person",
-   "fact": "Ken Sugimori has confirmed Snorlax was modelled on Kōji Nishino, a Game Freak planner since Red and Green. Its Japanese name, Kabigon, is said to come from his nickname. You can even meet Nishino in Pokémon Black and White.",
+   "fact": "Ken Sugimori has confirmed Snorlax was modelled on K\u014dji Nishino, a Game Freak planner since Red and Green. Its Japanese name, Kabigon, is said to come from his nickname. You can even meet Nishino in Pok\u00e9mon Black and White.",
    "source": "https://kotaku.com/the-man-who-inspired-snorlax-1826443575",
    "photo": "snorlax-v3.svg",
    "bg": "#2b7a78"
@@ -75,8 +75,8 @@
    "id": "charizard",
    "date": "2026-12-07",
    "pokemon": "Charizard",
-   "title": "The most famous Pokémon card was painted by one artist",
-   "fact": "The Base Set Charizard was painted by Mitsuhiro Arita, who has drawn for the Pokémon card game since the very start. He says fans still tell him it is their favourite card. Look for his name in the bottom corner of yours.",
+   "title": "The most famous Pok\u00e9mon card was painted by one artist",
+   "fact": "The Base Set Charizard was painted by Mitsuhiro Arita, who has drawn for the Pok\u00e9mon card game since the very start. He says fans still tell him it is their favourite card. Look for his name in the bottom corner of yours.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(Base_Set_4)",
    "photo": "charizard-v3.svg",
    "bg": "#e8590c"
@@ -86,7 +86,7 @@
    "date": "2026-12-07",
    "pokemon": "Jigglypuff",
    "title": "Jigglypuff's Japanese name means pudding",
-   "fact": "In Japan, Jigglypuff is called Purin, the Japanese word for custard pudding. It may also play on 'puripuri', a word for being in a huff, which fits a Pokémon that scribbles on anyone who falls asleep during its song.",
+   "fact": "In Japan, Jigglypuff is called Purin, the Japanese word for custard pudding. It may also play on 'puripuri', a word for being in a huff, which fits a Pok\u00e9mon that scribbles on anyone who falls asleep during its song.",
    "source": "https://planetwordmuseum.org/the-wonderful-world-of-wordplay-in-pokemon/",
    "photo": "jigglypuff-v3.svg",
    "bg": "#e64980"
@@ -95,7 +95,7 @@
    "id": "illustrator",
    "date": "2026-12-07",
    "pokemon": "Pikachu Illustrator",
-   "title": "The rarest Pokémon card was a prize for drawing",
+   "title": "The rarest Pok\u00e9mon card was a prize for drawing",
    "fact": "The Pikachu Illustrator card was never sold in shops: only 39 were given to winners of CoroCoro drawing contests in 1998. The only PSA 10 sold for $5,275,000 in 2021, then for $16,492,000 in February 2026, a world record.",
    "source": "https://www.guinnessworldrecords.com/world-records/782465-most-expensive-trading-card-sold-at-auction-overall",
    "photo": "illustrator-v3.svg",
@@ -105,8 +105,8 @@
    "id": "porygon",
    "date": "2026-12-01",
    "pokemon": "Porygon",
-   "title": "One Pokémon episode was banned forever",
-   "fact": "In December 1997 a Pokémon episode flashed bright red and blue lights, and about 685 viewers in Japan were taken to hospital. It has never been shown again anywhere. Porygon starred in it and has not appeared in the anime since.",
+   "title": "One Pok\u00e9mon episode was banned forever",
+   "fact": "In December 1997 a Pok\u00e9mon episode flashed bright red and blue lights, and about 685 viewers in Japan were taken to hospital. It has never been shown again anywhere. Porygon starred in it and has not appeared in the anime since.",
    "source": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
    "photo": "porygon-v3.svg",
    "bg": "#868e96"
@@ -126,7 +126,7 @@
    "date": "2026-12-01",
    "pokemon": "Ekans",
    "title": "Ekans is just a word read backwards",
-   "fact": "Read Ekans from right to left and you get snake. Its evolution Arbok works the same way, as kobra spelled backwards. The designers simply flipped the word for what each Pokémon is.",
+   "fact": "Read Ekans from right to left and you get snake. Its evolution Arbok works the same way, as kobra spelled backwards. The designers simply flipped the word for what each Pok\u00e9mon is.",
    "source": "https://pokemondb.net/etymology",
    "photo": "ekans-v3.svg",
    "bg": "#862e9c"
@@ -135,8 +135,8 @@
    "id": "tajiri",
    "date": "2026-12-01",
    "pokemon": "Satoshi Tajiri",
-   "title": "Pokémon began with a boy who collected bugs",
-   "fact": "Satoshi Tajiri grew up catching insects in the suburbs of Tokyo, and friends nicknamed him Dr. Bug. When he saw the Game Boy link cable, he pictured bugs crawling along it from one Game Boy to another. That picture became the idea of trading Pokémon.",
+   "title": "Pok\u00e9mon began with a boy who collected bugs",
+   "fact": "Satoshi Tajiri grew up catching insects in the suburbs of Tokyo, and friends nicknamed him Dr. Bug. When he saw the Game Boy link cable, he pictured bugs crawling along it from one Game Boy to another. That picture became the idea of trading Pok\u00e9mon.",
    "source": "https://en.wikipedia.org/wiki/Satoshi_Tajiri",
    "photo": "tajiri-v3.svg",
    "bg": "#5c940d"
@@ -156,7 +156,7 @@
    "date": "2026-12-01",
    "pokemon": "Magikarp",
    "title": "The weakest fish turns into a dragon for a reason",
-   "fact": "Magikarp evolving into Gyarados comes from an old Chinese legend. It says a carp that leaps all the way up a waterfall called the Dragon Gate turns into a dragon. That is why a useless, splashing fish becomes one of the scariest Pokémon.",
+   "fact": "Magikarp evolving into Gyarados comes from an old Chinese legend. It says a carp that leaps all the way up a waterfall called the Dragon Gate turns into a dragon. That is why a useless, splashing fish becomes one of the scariest Pok\u00e9mon.",
    "source": "https://en.wikipedia.org/wiki/Magikarp_and_Gyarados",
    "photo": "magikarp-v3.svg",
    "bg": "#1971c2"
@@ -176,7 +176,7 @@
    "date": "2026-12-01",
    "pokemon": "Gold Star cards",
    "title": "The first English Gold Stars were the Hoenn starters",
-   "fact": "Gold Star cards show a Pokémon in its rare shiny colours, with a small star by its name. In English they debuted in EX Team Rocket Returns in November 2004, with Mudkip, Torchic and Treecko. You were only allowed one Gold Star in your deck.",
+   "fact": "Gold Star cards show a Pok\u00e9mon in its rare shiny colours, with a small star by its name. In English they debuted in EX Team Rocket Returns in November 2004, with Mudkip, Torchic and Treecko. You were only allowed one Gold Star in your deck.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/EX_Team_Rocket_Returns_(TCG)",
    "photo": "goldstar-v3.svg",
    "bg": "#e8590c"
@@ -226,7 +226,7 @@
    "date": "2026-12-01",
    "pokemon": "Trophy Pikachu",
    "title": "The first tournament prize was Pikachu with a trophy",
-   "fact": "Japan's first official Pokémon card tournaments began in 1997. Winners got No.1, No.2 or No.3 Trainer cards showing Pikachu lifting a gold, silver or bronze trophy. So few were made that they rank among the rarest cards ever.",
+   "fact": "Japan's first official Pok\u00e9mon card tournaments began in 1997. Winners got No.1, No.2 or No.3 Trainer cards showing Pikachu lifting a gold, silver or bronze trophy. So few were made that they rank among the rarest cards ever.",
    "source": "https://www.cgccards.com/news/article/12196/",
    "photo": "trophy-v3.svg",
    "bg": "#e8a400"
@@ -234,9 +234,9 @@
   {
    "id": "jet",
    "date": "2026-12-01",
-   "pokemon": "Pokémon Jet",
+   "pokemon": "Pok\u00e9mon Jet",
    "title": "Pikachu has flown on real planes since 1998",
-   "fact": "All Nippon Airways unveiled the first Pokémon Jets on 1 July 1998, timed with the first movie. One later flew passengers from Tokyo to New York. In 2022, Singapore's Scoot became the first airline outside Japan to fly a Pokémon jet.",
+   "fact": "All Nippon Airways unveiled the first Pok\u00e9mon Jets on 1 July 1998, timed with the first movie. One later flew passengers from Tokyo to New York. In 2022, Singapore's Scoot became the first airline outside Japan to fly a Pok\u00e9mon jet.",
    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Jet",
    "photo": "jet-v3.svg",
    "bg": "#e8a400"
@@ -245,8 +245,8 @@
    "id": "marill",
    "date": "2026-12-01",
    "pokemon": "Marill",
-   "title": "Pikablu was never a real Pokémon",
-   "fact": "In 1998 a round blue mouse showed up in a Pikachu short film, before anyone knew about Gold and Silver. Kids decided it was a secret Pokémon called Pikablu, hidden somewhere in Red and Blue. It turned out to be Marill, from the next games.",
+   "title": "Pikablu was never a real Pok\u00e9mon",
+   "fact": "In 1998 a round blue mouse showed up in a Pikachu short film, before anyone knew about Gold and Silver. Kids decided it was a secret Pok\u00e9mon called Pikablu, hidden somewhere in Red and Blue. It turned out to be Marill, from the next games.",
    "source": "https://www.techradar.com/news/gaming/gotta-debunk-em-all-the-pokemon-rumors-and-urban-legends-we-all-fell-for-1315898",
    "photo": "marill-v3.svg",
    "bg": "#1971c2"
@@ -256,7 +256,7 @@
    "date": "2026-12-01",
    "pokemon": "Togepi",
    "title": "Togepi hatched on TV before it was in any game",
-   "fact": "Misty's Togepi hatched in an episode that aired in Japan in June 1998. Gold and Silver, the games it comes from, were still more than a year away. Fans knew it as a mystery Pokémon long before they could catch one.",
+   "fact": "Misty's Togepi hatched in an episode that aired in Japan in June 1998. Gold and Silver, the games it comes from, were still more than a year away. Fans knew it as a mystery Pok\u00e9mon long before they could catch one.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/New_Pok%C3%A9mon",
    "photo": "togepi-v3.svg",
    "bg": "#e64980"
@@ -274,9 +274,9 @@
   {
    "id": "franchise",
    "date": "2026-12-01",
-   "pokemon": "Pokémon",
-   "title": "Pokémon is the best-selling franchise of all time",
-   "fact": "Guinness World Records lists Pokémon as the best-selling media franchise ever, with about US$147 billion grossed by April 2024. That is well ahead of Star Wars and Marvel. Most of the money comes from toys and merchandise, not the games.",
+   "pokemon": "Pok\u00e9mon",
+   "title": "Pok\u00e9mon is the best-selling franchise of all time",
+   "fact": "Guinness World Records lists Pok\u00e9mon as the best-selling media franchise ever, with about US$147 billion grossed by April 2024. That is well ahead of Star Wars and Marvel. Most of the money comes from toys and merchandise, not the games.",
    "source": "https://www.guinnessworldrecords.com/world-records/777090-best-selling-media-franchise",
    "photo": "franchise-v3.svg",
    "bg": "#e8a400"
@@ -284,9 +284,9 @@
   {
    "id": "redgreen",
    "date": "2026-12-01",
-   "pokemon": "Pokémon Red and Green",
+   "pokemon": "Pok\u00e9mon Red and Green",
    "title": "The first games took six years to make",
-   "fact": "Satoshi Tajiri pitched his monster-catching idea to Nintendo around 1990. Pokémon Red and Green only reached Japanese shops on 27 February 1996. That date is now celebrated every year as Pokémon Day.",
+   "fact": "Satoshi Tajiri pitched his monster-catching idea to Nintendo around 1990. Pok\u00e9mon Red and Green only reached Japanese shops on 27 February 1996. That date is now celebrated every year as Pok\u00e9mon Day.",
    "source": "https://www.gameinformer.com/b/features/archive/2016/12/25/pok-233-mon-red-amp-blue-a-look-back-at-the-20-year-journey-to-catch-em-all.aspx",
    "photo": "redgreen-v3.svg",
    "bg": "#e8590c"
@@ -296,7 +296,7 @@
    "date": "2026-12-01",
    "pokemon": "Unown",
    "title": "Unown is a whole alphabet",
-   "fact": "Gold and Silver had 26 Unown, each shaped like a letter from A to Z. Ruby and Sapphire added two more: an exclamation mark and a question mark. The Pokédex says nobody knows which came first, the letters or the Unown.",
+   "fact": "Gold and Silver had 26 Unown, each shaped like a letter from A to Z. Ruby and Sapphire added two more: an exclamation mark and a question mark. The Pok\u00e9dex says nobody knows which came first, the letters or the Unown.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Unown_(Pok%C3%A9mon)",
    "photo": "unown-v3.svg",
    "bg": "#c2255c"
@@ -306,7 +306,7 @@
    "date": "2026-12-01",
    "pokemon": "Ditto",
    "title": "Ditto and Mew weigh exactly the same",
-   "fact": "Both are listed at 4.0 kg in the Pokédex, both are pink, and both can use Transform. That is why many fans believe Ditto is a failed attempt to clone Mew. It is still only a fan theory.",
+   "fact": "Both are listed at 4.0 kg in the Pok\u00e9dex, both are pink, and both can use Transform. That is why many fans believe Ditto is a failed attempt to clone Mew. It is still only a fan theory.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Ditto_(Pok%C3%A9mon)",
    "photo": "ditto-v3.svg",
    "bg": "#868e96"
@@ -314,9 +314,9 @@
   {
    "id": "pokecenter",
    "date": "2026-12-01",
-   "pokemon": "Pokémon Center",
-   "title": "The first Pokémon Center opened in 1998",
-   "fact": "The first official Pokémon shop opened in Nihonbashi, Tokyo, in April 1998. Guinness calls it the first store ever built for a single video game franchise. Twenty years later, in 2018, a new flagship came back to the same neighbourhood.",
+   "pokemon": "Pok\u00e9mon Center",
+   "title": "The first Pok\u00e9mon Center opened in 1998",
+   "fact": "The first official Pok\u00e9mon shop opened in Nihonbashi, Tokyo, in April 1998. Guinness calls it the first store ever built for a single video game franchise. Twenty years later, in 2018, a new flagship came back to the same neighbourhood.",
    "source": "https://www.guinnessworldrecords.com/world-records/419506-first-videogame-franchise-store",
    "photo": "pokecenter-v3.svg",
    "bg": "#e8a400"
@@ -324,9 +324,9 @@
   {
    "id": "pcsingapore",
    "date": "2026-12-01",
-   "pokemon": "Pokémon Center Singapore",
-   "title": "Singapore has the first permanent Pokémon Center outside Japan",
-   "fact": "Pokémon Center Singapore opened inside Jewel Changi Airport on 17 April 2019. It was the first permanent Pokémon Center outside Japan. The next one abroad, in Taipei, did not open until December 2023.",
+   "pokemon": "Pok\u00e9mon Center Singapore",
+   "title": "Singapore has the first permanent Pok\u00e9mon Center outside Japan",
+   "fact": "Pok\u00e9mon Center Singapore opened inside Jewel Changi Airport on 17 April 2019. It was the first permanent Pok\u00e9mon Center outside Japan. The next one abroad, in Taipei, did not open until December 2023.",
    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Center",
    "photo": "pcsingapore-v3.svg",
    "bg": "#2f9e44"
@@ -346,7 +346,7 @@
    "date": "2026-12-01",
    "pokemon": "Wizards of the Coast",
    "title": "The maker of Magic printed the first English cards",
-   "fact": "From 1999 to 2003, Wizards of the Coast, the makers of Magic: The Gathering, published English Pokémon cards. The rights then moved to The Pokémon Company, starting with EX Ruby & Sapphire in June 2003.",
+   "fact": "From 1999 to 2003, Wizards of the Coast, the makers of Magic: The Gathering, published English Pok\u00e9mon cards. The rights then moved to The Pok\u00e9mon Company, starting with EX Ruby & Sapphire in June 2003.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Wizards_of_the_Coast",
    "photo": "wizards-v3.svg",
    "bg": "#343a40"
@@ -365,8 +365,8 @@
    "id": "hasbro",
    "date": "2026-12-01",
    "pokemon": "Wizards of the Coast",
-   "title": "Pokémon helped sell a company for $325 million",
-   "fact": "In a few years, Pokémon cards earned Wizards of the Coast more than Magic did in its first ten. In September 1999, toy giant Hasbro bought Wizards for US$325 million, largely because of the Pokémon licence.",
+   "title": "Pok\u00e9mon helped sell a company for $325 million",
+   "fact": "In a few years, Pok\u00e9mon cards earned Wizards of the Coast more than Magic did in its first ten. In September 1999, toy giant Hasbro bought Wizards for US$325 million, largely because of the Pok\u00e9mon licence.",
    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
    "photo": "hasbro-v3.svg",
    "bg": "#343a40"
@@ -376,7 +376,7 @@
    "date": "2026-12-01",
    "pokemon": "Shining Magikarp",
    "title": "The first shiny cards were a fish and its dragon",
-   "fact": "Shining cards show a Pokémon in its rare alternate colours. The first two were Shining Magikarp and Shining Gyarados, secret cards in Neo Revelation in 2001, probably because the red Gyarados was famous from Gold and Silver.",
+   "fact": "Shining cards show a Pok\u00e9mon in its rare alternate colours. The first two were Shining Magikarp and Shining Gyarados, secret cards in Neo Revelation in 2001, probably because the red Gyarados was famous from Gold and Silver.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Shining_Pok%C3%A9mon_(TCG)",
    "photo": "shining-v3.svg",
    "bg": "#1971c2"
@@ -386,7 +386,7 @@
    "date": "2026-12-01",
    "pokemon": "Gyarados",
    "title": "One shiny was guaranteed for years",
-   "fact": "Gold and Silver have a red Gyarados waiting at the Lake of Rage. For more than a decade it was the only Shiny Pokémon every player was sure to meet. That only changed with Black 2 and White 2.",
+   "fact": "Gold and Silver have a red Gyarados waiting at the Lake of Rage. For more than a decade it was the only Shiny Pok\u00e9mon every player was sure to meet. That only changed with Black 2 and White 2.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Shining_Gyarados_(Neo_Revelation_65)",
    "photo": "redgyarados-v3.svg",
    "bg": "#1971c2"
@@ -394,9 +394,9 @@
   {
    "id": "snap",
    "date": "2026-12-01",
-   "pokemon": "Pokémon Snap cards",
+   "pokemon": "Pok\u00e9mon Snap cards",
    "title": "Players' own photos became real cards",
-   "fact": "In 1999 Japan ran contests for the best shots taken in Pokémon Snap on the Nintendo 64. Ten winning photos were printed as real cards, with the player's name where the artist's name usually goes. Only 15 or 20 copies of each were made.",
+   "fact": "In 1999 Japan ran contests for the best shots taken in Pok\u00e9mon Snap on the Nintendo 64. Ten winning photos were printed as real cards, with the player's name where the artist's name usually goes. Only 15 or 20 copies of each were made.",
    "source": "https://www.fanaticscollect.com/premier/faadf5d8-457e-11f0-9585-020a9b0b0301/1999-pokemon-japanese-64-mario-stadium-best-photo-contest-articuno-144-bgs-85",
    "photo": "snap-v3.svg",
    "bg": "#e8a400"
@@ -404,9 +404,9 @@
   {
    "id": "pogo",
    "date": "2026-12-01",
-   "pokemon": "Pokémon GO",
-   "title": "Pokémon GO made $206.5 million in its first month",
-   "fact": "Pokémon GO launched on 6 July 2016 and grossed US$206.5 million in its first month, a Guinness world record. It passed $100 million in just 20 days. Japan only got the game halfway through that first month.",
+   "pokemon": "Pok\u00e9mon GO",
+   "title": "Pok\u00e9mon GO made $206.5 million in its first month",
+   "fact": "Pok\u00e9mon GO launched on 6 July 2016 and grossed US$206.5 million in its first month, a Guinness world record. It passed $100 million in just 20 days. Japan only got the game halfway through that first month.",
    "source": "https://www.guinnessworldrecords.com/news/2016/8/pokemon-go-catches-five-world-records-439327",
    "photo": "pogo-v3.svg",
    "bg": "#2f9e44"
@@ -416,7 +416,7 @@
    "date": "2026-12-01",
    "pokemon": "e-Reader cards",
    "title": "Some cards could be scanned into a Game Boy",
-   "fact": "Expedition (2002) was the first English set with dot code strips. Swiping a card through the Nintendo e-Reader on a Game Boy Advance unlocked Pokédex entries, sounds or even mini-games.",
+   "fact": "Expedition (2002) was the first English set with dot code strips. Swiping a card through the Nintendo e-Reader on a Game Boy Advance unlocked Pok\u00e9dex entries, sounds or even mini-games.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Nintendo_e-Reader",
    "photo": "ereader-v3.svg",
    "bg": "#e8a400"
@@ -426,7 +426,7 @@
    "date": "2026-12-01",
    "pokemon": "Legendary Collection",
    "title": "Reverse holos started with Legendary Collection",
-   "fact": "Legendary Collection, from May 2002, reprinted favourites from the first four sets. It was the first Pokémon set with reverse holos, where the shine covers the card but not the art. Its fireworks foil pattern has never been used again.",
+   "fact": "Legendary Collection, from May 2002, reprinted favourites from the first four sets. It was the first Pok\u00e9mon set with reverse holos, where the shine covers the card but not the art. Its fireworks foil pattern has never been used again.",
    "source": "https://www.beckett.com/news/the-five-most-valuable-cards-in-pokemons-legendary-collection-set/",
    "photo": "legendary-v3.svg",
    "bg": "#e8590c"
@@ -455,8 +455,8 @@
    "id": "carddass",
    "date": "2026-12-01",
    "pokemon": "Carddass cards",
-   "title": "Pokémon cards came out before the card game",
-   "fact": "In September 1996, Bandai sold Pokémon Carddass cards from vending machines in Japan. That was a month before the official card game launched on 20 October 1996. Collectors count them as the oldest Pokémon cards.",
+   "title": "Pok\u00e9mon cards came out before the card game",
+   "fact": "In September 1996, Bandai sold Pok\u00e9mon Carddass cards from vending machines in Japan. That was a month before the official card game launched on 20 October 1996. Collectors count them as the oldest Pok\u00e9mon cards.",
    "source": "https://bulbapedia.bulbagarden.net/wiki/Base_Set_(TCG)",
    "photo": "carddass-v3.svg",
    "bg": "#e8a400"
@@ -476,7 +476,7 @@
    "date": "2026-12-01",
    "pokemon": "Kangaskhan",
    "title": "There was a tournament for parents and kids",
-   "fact": "In May 1998 Japan held the Kangaskhan Parent/Child Mega Battle, where kids played in teams with a parent. The prize was a special Kangaskhan card, a nod to the Pokémon that carries its baby in a pouch. It is now one of the rarest promo cards.",
+   "fact": "In May 1998 Japan held the Kangaskhan Parent/Child Mega Battle, where kids played in teams with a parent. The prize was a special Kangaskhan card, a nod to the Pok\u00e9mon that carries its baby in a pouch. It is now one of the rarest promo cards.",
    "source": "https://www.cgccomics.com/news/article/9003/rare-pokemon-trophy-cards/",
    "photo": "familytrophy-v3.svg",
    "bg": "#868e96"
@@ -484,9 +484,9 @@
   {
    "id": "pcny",
    "date": "2026-12-01",
-   "pokemon": "Pokémon Center New York",
-   "title": "New York had a Pokémon Center back in 2001",
-   "fact": "Nintendo opened a Pokémon Center at Rockefeller Center in New York on 16 November 2001. It was the first Pokémon Center outside Japan. It later turned into Nintendo World, a general Nintendo store.",
+   "pokemon": "Pok\u00e9mon Center New York",
+   "title": "New York had a Pok\u00e9mon Center back in 2001",
+   "fact": "Nintendo opened a Pok\u00e9mon Center at Rockefeller Center in New York on 16 November 2001. It was the first Pok\u00e9mon Center outside Japan. It later turned into Nintendo World, a general Nintendo store.",
    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Center",
    "photo": "pcny-v3.svg",
    "bg": "#343a40"
@@ -496,10 +496,510 @@
    "date": "2026-12-01",
    "pokemon": "Umbreon",
    "title": "Dark and Steel types were added to fix battles",
-   "fact": "Gold and Silver, first shown at Nintendo Space World in 1997, added two new types: Dark and Steel. They were meant to balance battles, where Psychic Pokémon had ruled Red and Blue. Umbreon was one of the first Dark types.",
+   "fact": "Gold and Silver, first shown at Nintendo Space World in 1997, added two new types: Dark and Steel. They were meant to balance battles, where Psychic Pok\u00e9mon had ruled Red and Blue. Umbreon was one of the first Dark types.",
    "source": "https://en.wikipedia.org/wiki/List_of_generation_II_Pok%C3%A9mon",
    "photo": "newtypes-v3.svg",
    "bg": "#343a40"
+  },
+  {
+   "id": "topsun",
+   "date": "2026-12-08",
+   "pokemon": "Topsun cards",
+   "title": "Some of the first Pok\u00e9mon cards came with gum",
+   "fact": "Topsun cards were sold in Japan in 1997, two cards and a stick of chewing gum to a pack. The set covers the original Pok\u00e9mon except Mew, and many say 1995 on them even though they came out in 1997.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Topsun_cards",
+   "photo": "topsun-v3.svg",
+   "bg": "#2f9e44"
+  },
+  {
+   "id": "billions",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon cards",
+   "title": "Over 85 billion Pok\u00e9mon cards have been printed",
+   "fact": "By March 2026 The Pok\u00e9mon Company had printed more than 85 billion cards since 1996, about 10 billion of them in the last year alone. They are sold in over 90 countries and regions.",
+   "source": "https://www.pokeguardian.com/3191786_pokemon-cards-continue-strong-sales-as-total-production-hits-85-billion",
+   "photo": "billions-v3.svg",
+   "bg": "#1971c2"
+  },
+  {
+   "id": "darkraichu",
+   "date": "2026-12-08",
+   "pokemon": "Dark Raichu",
+   "title": "The first secret rare was numbered 83 of 82",
+   "fact": "Team Rocket has 82 cards, but a holo Dark Raichu numbered 83/82 hid in its packs. Wizards of the Coast made it especially for the English set, and it was the card game's first secret card.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Dark_Raichu_(Team_Rocket_83)",
+   "photo": "darkraichu-v3.svg",
+   "bg": "#5f3dc4"
+  },
+  {
+   "id": "redcheeks",
+   "date": "2026-12-08",
+   "pokemon": "Pikachu",
+   "title": "Base Set Pikachu's cheeks were painted the wrong colour",
+   "fact": "Mitsuhiro Arita drew Pikachu with yellow cheeks because it is giving off sparks. Early English prints recoloured them red. About half of 1st Edition and Shadowless Pikachus have red cheeks; Unlimited prints are all yellow.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Pikachu_(Base_Set_58)",
+   "photo": "redcheeks-v3.svg",
+   "bg": "#e03131"
+  },
+  {
+   "id": "e3pikachu",
+   "date": "2026-12-08",
+   "pokemon": "Pikachu",
+   "title": "The first English promo card was handed out at a games show",
+   "fact": "A Pikachu card given away at the E3 video game expo in 1999 is the very first English promotional Pok\u00e9mon card, even though it isn't part of a numbered promo set.",
+   "source": "https://m.bulbapedia.bulbagarden.net/wiki/Pikachu_(Base_Set_58)",
+   "photo": "e3pikachu-v3.svg",
+   "bg": "#f08c00"
+  },
+  {
+   "id": "pocketmonsters",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon",
+   "title": "Pok\u00e9mon is short for Pocket Monsters",
+   "fact": "The name comes from the Japanese Poketto Monsut\u0101, Pocket Monsters, shortened to Pok\u00e9mon. The accent on the \u00e9 is there to show English speakers how to say it.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon",
+   "photo": "pocketmonsters-v3.svg",
+   "bg": "#c92a2a"
+  },
+  {
+   "id": "capsule",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon",
+   "title": "Pok\u00e9mon was first called Capsule Monsters",
+   "fact": "While the first games were being made, the working title was Capsule Monsters, inspired by capsule toys. It later became Pocket Monsters, shortened to Pok\u00e9mon.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow",
+   "photo": "capsule-v3.svg",
+   "bg": "#7048e8"
+  },
+  {
+   "id": "linkcable",
+   "date": "2026-12-08",
+   "pokemon": "Satoshi Tajiri",
+   "title": "Trading Pok\u00e9mon came from bugs crossing a cable",
+   "fact": "Satoshi Tajiri pictured insects crawling along the Game Boy link cable from one player to another. That image became the idea of trading Pok\u00e9mon between two games.",
+   "source": "https://en.wikipedia.org/wiki/Satoshi_Tajiri",
+   "photo": "linkcable-v3.svg",
+   "bg": "#2b8a3e"
+  },
+  {
+   "id": "pokemonday",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon Day",
+   "title": "Pok\u00e9mon has a birthday: 27 February",
+   "fact": "Pok\u00e9mon Red and Green came out in Japan on 27 February 1996. That date is now celebrated every year as Pok\u00e9mon Day, often with big announcements.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow",
+   "photo": "pokemonday-v3.svg",
+   "bg": "#e8590c"
+  },
+  {
+   "id": "tcglaunch",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon TCG",
+   "title": "The card game started in Japan in October 1996",
+   "fact": "Media Factory published the first Pok\u00e9mon cards for the card game in Japan in October 1996, eight months after the first games. The English cards followed in January 1999.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
+   "photo": "tcglaunch-v3.svg",
+   "bg": "#364fc7"
+  },
+  {
+   "id": "basecount",
+   "date": "2026-12-08",
+   "pokemon": "Base Set",
+   "title": "Base Set has 102 cards",
+   "fact": "The first English set has 102 cards, including 16 holo rares. It was based on Japan's first Expansion Pack, released in 1996.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Base_Set_(TCG)",
+   "photo": "basecount-v3.svg",
+   "bg": "#495057"
+  },
+  {
+   "id": "jungle",
+   "date": "2026-12-08",
+   "pokemon": "Jungle",
+   "title": "Jungle's holos and non-holos share the same art",
+   "fact": "Jungle's 16 rare Pok\u00e9mon were each printed twice: once as a holo and once as a non-holo with exactly the same picture. Only the shiny foil and the star tell them apart.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Jungle_(TCG)",
+   "photo": "jungle-v3.svg",
+   "bg": "#2b8a3e"
+  },
+  {
+   "id": "darkpokemon",
+   "date": "2026-12-08",
+   "pokemon": "Team Rocket",
+   "title": "Team Rocket brought Dark Pok\u00e9mon to the cards",
+   "fact": "The Team Rocket set of 2000 introduced Dark Pok\u00e9mon: grumpier versions of familiar Pok\u00e9mon said to be raised by Team Rocket, like Dark Charizard and Dark Blastoise.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_(TCG)",
+   "photo": "darkpokemon-v3.svg",
+   "bg": "#343a40"
+  },
+  {
+   "id": "babies",
+   "date": "2026-12-08",
+   "pokemon": "Neo Genesis",
+   "title": "Baby Pok\u00e9mon first appeared in Neo Genesis",
+   "fact": "Neo Genesis, the first set with Gold and Silver Pok\u00e9mon, brought Baby Pok\u00e9mon like Pichu and Cleffa to the card game.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Neo_Genesis_(TCG)",
+   "photo": "babies-v3.svg",
+   "bg": "#f59f00"
+  },
+  {
+   "id": "crystal",
+   "date": "2026-12-08",
+   "pokemon": "Crystal Pok\u00e9mon",
+   "title": "Crystal cards could be any type",
+   "fact": "Crystal Pok\u00e9mon in Aquapolis and Skyridge had a Crystal Type power: their type changed to match the basic Energy attached to them. They are now among the most wanted e-Series cards.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Crystal_Pok%C3%A9mon_(TCG)",
+   "photo": "crystal-v3.svg",
+   "bg": "#1098ad"
+  },
+  {
+   "id": "nintendotakeover",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon TCG",
+   "title": "The English cards moved from Wizards to Pok\u00e9mon itself",
+   "fact": "Wizards of the Coast published English cards until 2003. From EX Ruby & Sapphire onward, the cards were published by The Pok\u00e9mon Company's own team.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
+   "photo": "nintendotakeover-v3.svg",
+   "bg": "#1864ab"
+  },
+  {
+   "id": "pokemonex",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon-ex",
+   "title": "Pok\u00e9mon-ex cards give up two prize cards",
+   "fact": "Pok\u00e9mon-ex arrived with EX Ruby & Sapphire in 2003. They were stronger than normal Pok\u00e9mon, but when one was Knocked Out your opponent took two Prize cards instead of one.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon-ex_(TCG)",
+   "photo": "pokemonex-v3.svg",
+   "bg": "#d9480f"
+  },
+  {
+   "id": "lvx",
+   "date": "2026-12-08",
+   "pokemon": "Lv.X",
+   "title": "Lv.X cards were played on top of another card",
+   "fact": "Introduced in the Diamond & Pearl era in 2007, a Lv.X card went on top of the same Pok\u00e9mon already in play, keeping its attacks and adding new ones.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_LV.X_(TCG)",
+   "photo": "lvx-v3.svg",
+   "bg": "#495057"
+  },
+  {
+   "id": "delta",
+   "date": "2026-12-08",
+   "pokemon": "Delta Species",
+   "title": "Delta Species Pok\u00e9mon had the wrong types on purpose",
+   "fact": "EX Delta Species in 2005 introduced \u03b4 Pok\u00e9mon: familiar Pok\u00e9mon with unusual types, like a Lightning Charmander.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Delta_Species_(TCG)",
+   "photo": "delta-v3.svg",
+   "bg": "#0b7285"
+  },
+  {
+   "id": "mega",
+   "date": "2026-12-08",
+   "pokemon": "Mega Evolution",
+   "title": "Mega Evolving used to end your turn",
+   "fact": "When Mega Evolution cards arrived in the XY era in 2014, Mega Evolving a Pok\u00e9mon ended your turn straight away, unless you had a special Spirit Link tool attached.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_(TCG)",
+   "photo": "mega-v3.svg",
+   "bg": "#862e9c"
+  },
+  {
+   "id": "vmax",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon VMAX",
+   "title": "VMAX cards give up three prize cards",
+   "fact": "Pok\u00e9mon VMAX came with the Sword & Shield era. They are huge, with very high HP, but Knocking one Out gives your opponent three Prize cards.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_VMAX_(TCG)",
+   "photo": "vmax-v3.svg",
+   "bg": "#c2255c"
+  },
+  {
+   "id": "imakuni",
+   "date": "2026-12-08",
+   "pokemon": "Imakuni?",
+   "title": "A real singer has his own Pok\u00e9mon cards",
+   "fact": "Imakuni? is a Japanese musician and comedian who sang Pok\u00e9mon songs. He became a card himself, Imakuni?, and has cards named after his Pok\u00e9mon, like Imakuni?'s Doduo.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Imakuni%3F",
+   "photo": "imakuni-v3.svg",
+   "bg": "#e64980"
+  },
+  {
+   "id": "birthday",
+   "date": "2026-12-08",
+   "pokemon": "Pikachu",
+   "title": "One promo card had a blank for your name",
+   "fact": "Birthday Pikachu, Wizards Black Star Promo 24, shows Pikachu at a party and is called _____'s Pikachu: the blank is there to write in your own name.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/_____%27s_Pikachu_(Wizards_Promo_24)",
+   "photo": "birthday-v3.svg",
+   "bg": "#f76707"
+  },
+  {
+   "id": "ancientmew",
+   "date": "2026-12-08",
+   "pokemon": "Mew",
+   "title": "Ancient Mew came from a movie ticket",
+   "fact": "Ancient Mew, with its mysterious ancient-looking text, was handed out to people watching Pok\u00e9mon the Movie 2000 in cinemas. It was never sold in packs.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Ancient_Mew_(Wizards_Promo)",
+   "photo": "ancientmew-v3.svg",
+   "bg": "#c2255c"
+  },
+  {
+   "id": "firstmovie",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon: The First Movie",
+   "title": "The first Pok\u00e9mon movie opened at number 1 in America",
+   "fact": "Pok\u00e9mon: The First Movie topped the US box office on its opening weekend in November 1999, taking about US$31 million in three days.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon:_The_First_Movie",
+   "photo": "firstmovie-v3.svg",
+   "bg": "#5f3dc4"
+  },
+  {
+   "id": "moviepromo",
+   "date": "2026-12-08",
+   "pokemon": "Movie promo cards",
+   "title": "Cinemas gave out free Pok\u00e9mon cards",
+   "fact": "People watching Pok\u00e9mon: The First Movie in American cinemas in 1999 got free promo cards. Electabuzz, Mewtwo, Pikachu and Dragonite were handed out over the film's run.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Wizards_Black_Star_Promos_(TCG)",
+   "photo": "moviepromo-v3.svg",
+   "bg": "#364fc7"
+  },
+  {
+   "id": "schools",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon cards",
+   "title": "Some schools banned Pok\u00e9mon cards",
+   "fact": "In 1999 so many children were trading and squabbling over Pok\u00e9mon cards at break time that schools in the US, Britain and elsewhere banned them from playgrounds.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
+   "photo": "schools-v3.svg",
+   "bg": "#e8590c"
+  },
+  {
+   "id": "worlds",
+   "date": "2026-12-08",
+   "pokemon": "World Championships",
+   "title": "The first Pok\u00e9mon World Championships were in 2004",
+   "fact": "The first World Championships for the card game were held in 2004. Today Worlds brings together the best card, video game, Pok\u00e9mon GO and Unite players every August.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_World_Championships",
+   "photo": "worlds-v3.svg",
+   "bg": "#1971c2"
+  },
+  {
+   "id": "ikue",
+   "date": "2026-12-08",
+   "pokemon": "Pikachu",
+   "title": "Pikachu has the same voice in every language",
+   "fact": "Ikue \u014ctani has voiced Pikachu in the anime since 1997, and her voice is kept in nearly every country, so Pikachu sounds the same everywhere.",
+   "source": "https://en.wikipedia.org/wiki/Ikue_%C5%8Ctani",
+   "photo": "ikue-v3.svg",
+   "bg": "#fab005"
+  },
+  {
+   "id": "parade",
+   "date": "2026-12-08",
+   "pokemon": "Pikachu",
+   "title": "Pikachu floats over New York every Thanksgiving",
+   "fact": "A giant Pikachu balloon first flew in the Macy's Thanksgiving Day Parade in 2001, and Pikachu has been a regular in the parade ever since.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Macy%27s_Thanksgiving_Day_Parade_balloons",
+   "photo": "parade-v3.svg",
+   "bg": "#1971c2"
+  },
+  {
+   "id": "hooh",
+   "date": "2026-12-08",
+   "pokemon": "Ho-Oh",
+   "title": "Ho-Oh flew past in the very first episode",
+   "fact": "At the end of the anime's first episode in 1997, Ash sees a golden bird fly over a rainbow. It was Ho-Oh, years before it appeared in any game.",
+   "source": "https://en.wikipedia.org/wiki/Ho-Oh",
+   "photo": "hooh-v3.svg",
+   "bg": "#e8590c"
+  },
+  {
+   "id": "kanto",
+   "date": "2026-12-08",
+   "pokemon": "Kanto",
+   "title": "Kanto is a real place in Japan",
+   "fact": "The first Pok\u00e9mon region is based on the real Kant\u014d region around Tokyo, and Johto is based on the Kansai region next door.",
+   "source": "https://en.wikipedia.org/wiki/Kanto_(Pok%C3%A9mon)",
+   "photo": "kanto-v3.svg",
+   "bg": "#2f9e44"
+  },
+  {
+   "id": "fairy",
+   "date": "2026-12-08",
+   "pokemon": "Fairy type",
+   "title": "The Fairy type only arrived in 2013",
+   "fact": "Pok\u00e9mon X and Y added the Fairy type in 2013. Old favourites like Clefairy and Jigglypuff were changed to Fairy, partly to balance out the powerful Dragon types.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_X_and_Y",
+   "photo": "fairy-v3.svg",
+   "bg": "#e64980"
+  },
+  {
+   "id": "magnemite",
+   "date": "2026-12-08",
+   "pokemon": "Magnemite",
+   "title": "Magnemite changed type after the first games",
+   "fact": "Magnemite and Magneton were pure Electric types in Red and Blue. When the Steel type arrived in Gold and Silver, they became Electric and Steel.",
+   "source": "https://en.wikipedia.org/wiki/Magnemite",
+   "photo": "magnemite-v3.svg",
+   "bg": "#868e96"
+  },
+  {
+   "id": "eevee",
+   "date": "2026-12-08",
+   "pokemon": "Eevee",
+   "title": "Eevee can evolve into eight different Pok\u00e9mon",
+   "fact": "No other Pok\u00e9mon has as many evolutions as Eevee: Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon and Sylveon.",
+   "source": "https://en.wikipedia.org/wiki/Eevee",
+   "photo": "eevee-v3.svg",
+   "bg": "#a0522d"
+  },
+  {
+   "id": "arcanine",
+   "date": "2026-12-08",
+   "pokemon": "Arcanine",
+   "title": "Arcanine is called the Legendary Pok\u00e9mon",
+   "fact": "In the Pok\u00e9dex, Arcanine's category is the Legendary Pok\u00e9mon, even though it isn't a Legendary. Collectors still love it for that grand title.",
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Arcanine_(Pok%C3%A9mon)",
+   "photo": "arcanine-v3.svg",
+   "bg": "#e8590c"
+  },
+  {
+   "id": "charizardtype",
+   "date": "2026-12-08",
+   "pokemon": "Charizard",
+   "title": "Charizard isn't a Dragon type",
+   "fact": "Despite looking like a dragon, Charizard is Fire and Flying. Only Mega Charizard X, from 2013, finally became Fire and Dragon.",
+   "source": "https://en.wikipedia.org/wiki/Charizard",
+   "photo": "charizardtype-v3.svg",
+   "bg": "#e8590c"
+  },
+  {
+   "id": "detective",
+   "date": "2026-12-08",
+   "pokemon": "Detective Pikachu",
+   "title": "The first live-action Pok\u00e9mon film came out in 2019",
+   "fact": "Pok\u00e9mon Detective Pikachu, released in 2019, was the first live-action Pok\u00e9mon movie, with Ryan Reynolds voicing a talking, coffee-loving Pikachu.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Detective_Pikachu",
+   "photo": "detective-v3.svg",
+   "bg": "#f08c00"
+  },
+  {
+   "id": "pocketapp",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon TCG Pocket",
+   "title": "You can open digital packs every day",
+   "fact": "Pok\u00e9mon TCG Pocket, launched on phones in October 2024, lets players open free digital booster packs each day and collect cards with special immersive art.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game_Pocket",
+   "photo": "pocketapp-v3.svg",
+   "bg": "#1c7ed6"
+  },
+  {
+   "id": "tpc",
+   "date": "2026-12-08",
+   "pokemon": "The Pok\u00e9mon Company",
+   "title": "Three companies own Pok\u00e9mon together",
+   "fact": "The Pok\u00e9mon Company is jointly owned by Nintendo, Game Freak and Creatures, the three companies behind the first games.",
+   "source": "https://en.wikipedia.org/wiki/The_Pok%C3%A9mon_Company",
+   "photo": "tpc-v3.svg",
+   "bg": "#c92a2a"
+  },
+  {
+   "id": "creatures",
+   "date": "2026-12-08",
+   "pokemon": "Creatures Inc.",
+   "title": "The card game is made by Creatures",
+   "fact": "Creatures Inc., one of Pok\u00e9mon's three owners, develops the Pok\u00e9mon Trading Card Game. Its founder Tsunekazu Ishihara is the president of The Pok\u00e9mon Company.",
+   "source": "https://en.wikipedia.org/wiki/Creatures_Inc.",
+   "photo": "creatures-v3.svg",
+   "bg": "#5c940d"
+  },
+  {
+   "id": "psa",
+   "date": "2026-12-08",
+   "pokemon": "PSA",
+   "title": "Card grading started in 1991",
+   "fact": "Professional Sports Authenticator, PSA, began grading cards in 1991, first for sports cards. It now grades millions of Pok\u00e9mon cards on its 1 to 10 scale.",
+   "source": "https://en.wikipedia.org/wiki/Professional_Sports_Authenticator",
+   "photo": "psa-v3.svg",
+   "bg": "#c92a2a"
+  },
+  {
+   "id": "record",
+   "date": "2026-12-08",
+   "pokemon": "Pikachu Illustrator",
+   "title": "The most expensive trading card ever sold is a Pikachu",
+   "fact": "On 16 February 2026 Logan Paul's PSA 10 Pikachu Illustrator sold at Goldin for US$16,492,000, a Guinness World Record for any trading card at auction. He had bought it in 2021 for US$5,275,000.",
+   "source": "https://www.guinnessworldrecords.com/world-records/782465-most-expensive-trading-card-sold-at-auction-overall",
+   "photo": "record-v3.svg",
+   "bg": "#343a40"
+  },
+  {
+   "id": "sugimori",
+   "date": "2026-12-08",
+   "pokemon": "Ken Sugimori",
+   "title": "One artist finalised the first 151 designs",
+   "fact": "Ken Sugimori, art director of the first games, finalised the designs of all the original Pok\u00e9mon so they had one look, and drew many of the early Base Set cards too.",
+   "source": "https://en.wikipedia.org/wiki/Ken_Sugimori",
+   "photo": "sugimori-v3.svg",
+   "bg": "#7048e8"
+  },
+  {
+   "id": "usalaunch",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon Red and Blue",
+   "title": "Red and Blue reached America in 1998",
+   "fact": "Pok\u00e9mon Red and Blue arrived in North America in September 1998, more than two years after Japan. The anime and cards followed soon after and Pok\u00e9mania began.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow",
+   "photo": "usalaunch-v3.svg",
+   "bg": "#1971c2"
+  },
+  {
+   "id": "yellow",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon Yellow",
+   "title": "Pok\u00e9mon Yellow let Pikachu follow you",
+   "fact": "Pok\u00e9mon Yellow, inspired by the anime, gives you Pikachu as your first Pok\u00e9mon, and it walks behind you and shows how much it likes you.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Yellow",
+   "photo": "yellow-v3.svg",
+   "bg": "#fab005"
+  },
+  {
+   "id": "meowth",
+   "date": "2026-12-08",
+   "pokemon": "Meowth",
+   "title": "Team Rocket's Meowth taught himself to talk",
+   "fact": "In the anime, Meowth learned to walk and talk like a human to impress a female Meowth, which is why he is the only one in Team Rocket who speaks.",
+   "source": "https://en.wikipedia.org/wiki/Meowth",
+   "photo": "meowth-v3.svg",
+   "bg": "#d9a404"
+  },
+  {
+   "id": "pikachuname",
+   "date": "2026-12-08",
+   "pokemon": "Pikachu",
+   "title": "Pikachu's name is two little sounds",
+   "fact": "Pika is a Japanese word for a sparkling flash, and chu is the squeak a mouse makes. Put together: a sparkly squeak.",
+   "source": "https://en.wikipedia.org/wiki/Pikachu",
+   "photo": "pikachuname-v3.svg",
+   "bg": "#e03131"
+  },
+  {
+   "id": "ashname",
+   "date": "2026-12-08",
+   "pokemon": "Ash and Gary",
+   "title": "Ash and his rival are named after Pok\u00e9mon's creators",
+   "fact": "In Japan, Ash is Satoshi, after creator Satoshi Tajiri, and his rival Gary is Shigeru, after Shigeru Miyamoto, Tajiri's mentor at Nintendo.",
+   "source": "https://en.wikipedia.org/wiki/Ash_Ketchum",
+   "photo": "ashname-v3.svg",
+   "bg": "#e03131"
+  },
+  {
+   "id": "decksize",
+   "date": "2026-12-08",
+   "pokemon": "Pok\u00e9mon TCG",
+   "title": "A Pok\u00e9mon deck has exactly 60 cards",
+   "fact": "Every standard deck is exactly 60 cards, with no more than four copies of any card except basic Energy. You win by taking all six of your Prize cards.",
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
+   "photo": "decksize-v3.svg",
+   "bg": "#495057"
   }
  ]
 }
