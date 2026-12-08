@@ -3206,3 +3206,8 @@ flareon-jungle-unlimited-holo-3 | ONEREAD-DONE | 2026-12-08 | replaced 41 sales 
 electrode-jungle-unlimited-holo-2 | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 223 from Alt; pop 51 grades
 dodrio-japanese-jungle-85 | ONEREAD-DONE | 2026-12-08 | replaced 6 sales of the last 12 months with 55 from Alt; pop 27 grades
 parasect-japanese-jungle-47 | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 40 from Alt; pop 26 grades
+wigglytuff-japanese-jungle-40-holo | ONEREAD-DONE | 2026-12-08 | replaced 34 sales of the last 12 months with 148 from Alt; pop 44 grades
+exeggutor-japanese-jungle-103 | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 56 from Alt; pop 32 grades
+clefable-japanese-jungle-36-holo | ONEREAD-DONE | 2026-12-08 | replaced 43 sales of the last 12 months with 176 from Alt; pop 45 grades
+meowth-japanese-jungle-52 | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
+pidgeot-japanese-jungle-18-holo | MACHINE-FAIL | 2026-12-08 | no exact match in Alt search
