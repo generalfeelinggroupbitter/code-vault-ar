@@ -9,6 +9,10 @@
 import json, sys, datetime as dt
 cid, data = sys.argv[1], sys.argv[2]
 url = sys.argv[3] if len(sys.argv) > 3 else ""
+# never redo a card (7 repeats on 8 Dec afternoon): refuse if it already has ONEREAD-DONE after the 8 Dec 13:20 restart marker
+_log = open("db/alt-read.txt").read().split("RESTART MARKER 2026-12-08 13:20", 1)[-1]
+if f"\n{cid} | ONEREAD-DONE" in "\n" + _log and "--again" not in sys.argv:
+    sys.exit(f"{cid} is ALREADY ONEREAD-DONE: skip it and take the next card in db/first-sets-queue.txt")
 f = f"db/cards/{cid}.json"; c = json.load(open(f))
 today = dt.date.today(); cut = (today - dt.timedelta(days=365)).isoformat()
 V = {"A": "Alt", "E": "eBay", "P": "PWCC/Fanatics Collect", "G": "Goldin", "H": "Heritage", "C": "CardHobby"}
