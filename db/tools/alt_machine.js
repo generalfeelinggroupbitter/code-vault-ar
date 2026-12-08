@@ -8,7 +8,12 @@
 // (number, Pokemon, 1st Edition / Shadowless / Unlimited, No Rarity, Japanese, holo), opens that card's /external page in a hidden
 // frame, and reads every sale of the last 12 months (16 newest per grade) and the PSA / BGS / CGC population. Read only, polite pace.
 (() => {
-  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  // 8 Dec 22:52: Chrome slows timers in a hidden tab to once a minute after ~5 minutes ("intensive throttling"),
+  // which made shifts take ~2 min a card while short tests took 30 s. Timers inside a Web Worker are not throttled that way.
+  let wk = null, wid = 0; const wcb = new Map();
+  try { wk = new Worker(URL.createObjectURL(new Blob(["onmessage=e=>setTimeout(()=>postMessage(e.data[0]),e.data[1])"], { type: "text/javascript" })));
+        wk.onmessage = (e) => { const f = wcb.get(e.data); wcb.delete(e.data); if (f) f(); }; } catch (e) { wk = null; }
+  const sleep = (ms) => new Promise((r) => { if (!wk) return setTimeout(r, ms); const i = ++wid; wcb.set(i, r); wk.postMessage([i, ms]); });
   const M = window.cvMachine = window.cvMachine || {};
   M.done = M.done || []; M.fail = M.fail || []; M.queue = M.queue || []; M.now = M.now || "";
   const fiberRoot = (doc) => { const root = doc.getElementById("root"), rk = root && Object.keys(root).find((k) => k.startsWith("__reactContainer")); let st = rk && root[rk]; return st && st.stateNode && st.stateNode.current || st; };
