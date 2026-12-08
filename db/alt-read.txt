@@ -3107,3 +3107,6 @@ kadabra-japanese-base-set-no-rarity-64 | ONEREAD-DONE | 2026-12-08 | replaced 33
 maintenance-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 5 sales of the last 12 months with 26 from Alt; pop 11 grades
 fullheal-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 33 from Alt; pop 28 grades
 switch-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 13 sales of the last 12 months with 82 from Alt; pop 26 grades
+pluspower-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 4 sales of the last 12 months with 52 from Alt; pop 23 grades
+scoopup-japanese-base-set-no-rarity | ONEREAD-DONE | 2026-12-08 | replaced 2 sales of the last 12 months with 24 from Alt; pop 23 grades
+machoke-japanese-base-set-no-rarity-67 | ONEREAD-DONE | 2026-12-08 | replaced 9 sales of the last 12 months with 90 from Alt; pop 32 grades
