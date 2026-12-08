@@ -1,1 +1,2 @@
 # One line per Miner shift: start | end | minutes | cards | why it stopped (owner, 8 Dec 2026)
+19:46 | 19:53 | 6 | gyarados-6, poliwrath-13, nidoking-11, clefairy-shadowless-5, venusaur-unlimited-15, hitmonchan-shadowless-7, raichu-unlimited-14 (7 cards, pop saved) | STOPPED BECAUSE: my context is nearly full (each card's rows cost ~9k tokens)

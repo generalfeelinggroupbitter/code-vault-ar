@@ -3170,3 +3170,5 @@ poliwrath-base-set-unlimited-holo-13 | ONEREAD-DONE | 2026-12-08 | replaced 37 s
 gyarados-base-set-shadowless-holo-6 | ONEREAD-DONE | 2026-12-08 | replaced 7 sales of the last 12 months with 290 from Alt; pop 53 grades
 clefairy-base-set-shadowless-holo-5 | ONEREAD-DONE | 2026-12-08 | replaced 3 sales of the last 12 months with 191 from Alt; pop 50 grades
 venusaur-base-set-unlimited-holo-15 | ONEREAD-DONE | 2026-12-08 | replaced 36 sales of the last 12 months with 491 from Alt; pop 59 grades
+hitmonchan-base-set-shadowless-holo-7 | ONEREAD-DONE | 2026-12-08 | replaced 24 sales of the last 12 months with 218 from Alt; pop 49 grades
+raichu-base-set-unlimited-holo-14 | ONEREAD-DONE | 2026-12-08 | replaced 33 sales of the last 12 months with 378 from Alt; pop 54 grades
