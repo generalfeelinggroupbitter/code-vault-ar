@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 173489 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 173563 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20678,9 +20678,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-22 at $74
 
 ## 2002 Pokémon Aquapolis Reverse Holo Grimer #79/165
-`grimer-aquapolis-reverse-holo-79` · checked 2026-12-04 · Fanatics
+`grimer-aquapolis-reverse-holo-79` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/3b070455-e908-4e7f-9602-60933d887279/sold
 
-- **CGC 4**: 1 sale, newest 2026-11-26 at $55
+- **PSA 10**: 2 sales, newest 2026-10-29 at $4,320
+- **PSA 9**: 4 sales, newest 2026-09-24 at $709
+- **PSA 8**: 5 sales, newest 2026-10-21 at $475
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $56
+- **CGC 9**: 1 sale, newest 2026-12-02 at $250
+- **CGC 8.5**: 2 sales, newest 2026-09-29 at $320
+- **CGC 8**: 3 sales, newest 2026-11-26 at $135
+- **BGS 8.5**: 1 sale, newest 2026-12-02 at $244
+- **CGC 4**: 1 sale, newest 2026-11-25 at $55
 
 ## 2002 Pokémon Aquapolis Reverse Holo Growlithe #80/165
 `growlithe-aquapolis-reverse-holo-80` · checked 2026-12-04 · Fanatics
@@ -32191,10 +32199,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-25 at $85
 
 ## 2006 Pokémon EX Legend Maker Grimer #54 Reverse Holo
-`grimer-ex-legend-maker-reverse-holo-54` · checked 2026-12-06 · eBay, Heritage
+`grimer-ex-legend-maker-reverse-holo-54` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/ab7fbf76-3051-486b-85c0-ddbf21f7e067/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-09 at $400
-- **PSA 7**: 2 sales, newest 2026-10-07 at $120
+- **PSA 10**: 8 sales, newest 2026-11-15 at $1,950
+- **PSA 9**: 14 sales, newest 2026-11-14 at $305
+- **PSA 8**: 3 sales, newest 2026-06-28 at $63
+- **PSA 7**: 10 sales, newest 2026-10-07 at $120
+- **PSA 6**: 5 sales, newest 2026-09-15 at $45
+- **PSA 5**: 1 sale, newest 2026-11-09 at $60
+- **PSA 1**: 1 sale, newest 2026-12-02 at $170
+- **CGC 10**: 5 sales, newest 2026-11-15 at $324
+- **CGC 9.5**: 1 sale, newest 2026-04-21 at $110
+- **CGC 9**: 1 sale, newest 2026-03-18 at $47
+- **CGC 8.5**: 5 sales, newest 2026-09-29 at $66
+- **CGC 7.5**: 2 sales, newest 2026-11-16 at $30
+- **CGC Pristine 10**: 3 sales, newest 2026-11-01 at $1,500
 
 ## 2006 Pokémon EX Legend Maker Growlithe #55 Reverse Holo
 `growlithe-ex-legend-maker-reverse-holo-55` · checked 2026-12-06 · eBay, Alt, Heritage

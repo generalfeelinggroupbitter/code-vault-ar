@@ -4196,3 +4196,5 @@ graveler-ex-legend-maker-reverse-holo-34 | ONEREAD-DONE | 2026-12-10 | replaced 
 graveler-japanese-vending-series-3-75 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 76 from Alt; pop 23 grades
 greninja-ex-sv-black-star-promo-132-holo | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 181 from Alt; pop 34 grades
 greninja-gx-hidden-fates-shiny-vault-sv56 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 110 from Alt; pop 31 grades
+grimer-aquapolis-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 20 from Alt; pop 21 grades
+grimer-ex-legend-maker-reverse-holo-54 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 59 from Alt; pop 24 grades
