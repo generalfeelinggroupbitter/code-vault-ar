@@ -3995,3 +3995,5 @@ eevee-ex-delta-species-reverse-holo-69 | ONEREAD-DONE | 2026-12-10 | replaced 3 
 eevee-ex-sar-japanese-terastal-festival-223 | ONEREAD-DONE | 2026-12-10 | replaced 24 sales of the last 12 months with 143 from Alt; pop 30 grades
 eevee-ex-sar-japanese-terastal-festival-224 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 156 from Alt; pop 29 grades
 eevee-ex-sv-black-star-promo-174-holo | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 222 from Alt; pop 34 grades
+eevee-ex-unseen-forces-reverse-holo-55 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 78 from Alt; pop 28 grades
+eevee-hidden-fates-shiny-vault-sv41 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 95 from Alt; pop 24 grades
