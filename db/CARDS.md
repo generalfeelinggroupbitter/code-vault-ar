@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 163925 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 164112 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14750,17 +14750,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-24 at $210
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Espeon #196 Holo
-`espeon-japanese-neo-discovery-holo-196` · checked 2026-12-05 · -
+`espeon-japanese-neo-discovery-holo-196` · checked 2026-12-10 · https://alt.xyz/itm/42b0e53d-0e00-4ad5-82ac-08d1b53d26b0/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-16 at $1,350
-- **PSA 9**: 16 sales, newest 2026-11-21 at $320
-- **PSA 8**: 10 sales, newest 2026-11-03 at $300
-- **PSA 7**: 16 sales, newest 2026-11-20 at $146
-- **PSA 6**: 1 sale, newest 2026-08-31 at $110
-- **CGC 10**: 1 sale, newest 2024-09-03 at $180
-- **CGC 9**: 3 sales, newest 2026-11-23 at $198
-- **CGC 8**: 4 sales, newest 2026-12-03 at $86
-- **BGS 9.5**: 1 sale, newest 2026-11-22 at $1,025
+- **PSA 10**: 16 sales, newest 2026-12-04 at $1,556
+- **PSA 9**: 16 sales, newest 2026-12-06 at $345
+- **PSA 8**: 15 sales, newest 2026-12-06 at $312
+- **PSA 7**: 17 sales, newest 2026-12-06 at $174
+- **PSA 6**: 14 sales, newest 2026-12-03 at $100
+- **PSA 5**: 6 sales, newest 2026-12-08 at $79
+- **PSA 4**: 7 sales, newest 2026-08-05 at $95
+- **PSA 3**: 2 sales, newest 2026-04-14 at $35
+- **PSA 2**: 2 sales, newest 2026-09-09 at $120
+- **PSA 1**: 7 sales, newest 2026-11-08 at $117
+- **CGC 10**: 16 sales, newest 2026-12-03 at $600
+- **CGC 9.5**: 2 sales, newest 2026-11-24 at $290
+- **CGC 9**: 17 sales, newest 2026-11-28 at $275
+- **CGC 8.5**: 13 sales, newest 2026-12-03 at $180
+- **CGC 8**: 14 sales, newest 2026-12-03 at $86
+- **CGC 7**: 6 sales, newest 2026-11-30 at $125
+- **BGS 9.5**: 8 sales, newest 2026-11-22 at $1,025
+- **BGS 9**: 4 sales, newest 2026-09-15 at $380
+- **BGS 8.5**: 9 sales, newest 2026-11-26 at $180
+- **BGS 8**: 1 sale, newest 2026-08-03 at $195
+- **BGS 6**: 1 sale, newest 2026-03-27 at $99
+- **BGS 6.5**: 1 sale, newest 2026-10-19 at $150
+- **BGS 7**: 2 sales, newest 2026-07-19 at $154
+- **CGC 2**: 1 sale, newest 2026-11-08 at $54
+- **CGC 2.5**: 1 sale, newest 2026-10-18 at $48
+- **CGC 4**: 3 sales, newest 2026-10-24 at $100
+- **CGC 5**: 1 sale, newest 2026-08-09 at $135
+- **CGC 5.5**: 1 sale, newest 2026-09-04 at $22
+- **CGC 6**: 7 sales, newest 2026-12-04 at $135
+- **CGC 7.5**: 6 sales, newest 2026-11-01 at $118
+- **CGC Authentic**: 4 sales, newest 2026-04-26 at $25
+- **CGC Pristine 10**: 8 sales, newest 2026-12-02 at $1,300
+- **PSA 8.5**: 2 sales, newest 2026-11-06 at $390
+- **PSA Authentic**: 1 sale, newest 2026-08-16 at $504
+- **SGC 4**: 1 sale, newest 2026-06-28 at $70
+- **SGC 9.5**: 1 sale, newest 2026-04-20 at $234
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Forretress #205 Holo
 `forretress-japanese-neo-discovery-holo-205` · checked 2026-12-05 · -
@@ -18128,12 +18155,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-09 at $3,720
 
 ## 2001 Pokémon Japanese The Town on No Map Espeon #046 Holo 1st Edition
-`espeon-japanese-the-town-on-no-map-1st-edition-holo-46` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`espeon-japanese-the-town-on-no-map-1st-edition-holo-46` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/1a53199b-ffd1-4cbd-8c91-49e8f3f19796/sold
 
-- **PSA 10**: 34 sales, newest 2026-11-26 at $3,000
-- **PSA 9**: 3 sales, newest 2026-11-16 at $1,080
-- **CGC 10**: 1 sale, newest 2026-11-23 at $1,890
-- **CGC 9**: 2 sales, newest 2022-06-22 at $159
+- **PSA 10**: 16 sales, newest 2026-11-26 at $3,000
+- **PSA 9**: 13 sales, newest 2026-12-03 at $1,075
+- **PSA 8**: 8 sales, newest 2026-10-18 at $756
+- **PSA 7**: 4 sales, newest 2026-11-09 at $627
+- **PSA 5**: 2 sales, newest 2026-07-20 at $290
+- **PSA 2**: 1 sale, newest 2026-06-03 at $222
+- **PSA 1**: 1 sale, newest 2026-10-18 at $400
+- **CGC 10**: 4 sales, newest 2026-11-22 at $1,890
+- **CGC 9**: 3 sales, newest 2026-05-03 at $410
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $527
+- **CGC 8**: 2 sales, newest 2026-05-11 at $330
+- **CGC 7**: 1 sale, newest 2026-06-21 at $502
+- **CGC 5.5**: 2 sales, newest 2026-12-03 at $211
+- **CGC 6.5**: 1 sale, newest 2026-11-04 at $291
 - **CGC 7.5**: 1 sale, newest 2026-09-27 at $408
 
 ## 2001 Pokémon Japanese The Town on No Map Goldeen #022 1st Edition

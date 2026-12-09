@@ -4035,3 +4035,5 @@ espeon-ex-sar-japanese-terastal-festival-211 | ONEREAD-DONE | 2026-12-10 | repla
 espeon-gx-hidden-fates-shiny-vault-sv60 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 113 from Alt; pop 31 grades
 espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 17 from Alt; pop 6 grades
 espeon-japanese-diamond-pearl-dawn-dash-holo-163 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 8 from Alt; pop 7 grades
+espeon-japanese-neo-discovery-holo-196 | ONEREAD-DONE | 2026-12-10 | replaced 55 sales of the last 12 months with 223 from Alt; pop 46 grades
+espeon-japanese-the-town-on-no-map-1st-edition-holo-46 | ONEREAD-DONE | 2026-12-10 | replaced 39 sales of the last 12 months with 58 from Alt; pop 32 grades
