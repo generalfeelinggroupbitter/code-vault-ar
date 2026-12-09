@@ -4099,3 +4099,5 @@ flareon-skyridge-holo-h7 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the l
 flareon-sv-black-star-promo-167-holo | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 162 from Alt; pop 28 grades
 flareon-v-japanese-eevee-heroes-alt-art-073 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 61 from Alt; pop 24 grades
 flash-japanese-vending-series-2 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 21 from Alt; pop 8 grades
+flygon-ex-dragon-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 79 from Alt; pop 30 grades
+flygon-ex-ex-legend-maker-holo-87 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 89 from Alt; pop 38 grades

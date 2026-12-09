@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 167342 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 167501 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25169,9 +25169,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-10-15 at $48,900
 
 ## 2003 Pokémon EX Dragon Flygon #4 Holo
-`flygon-ex-dragon-holo-4` · checked 2026-12-05 · -
+`flygon-ex-dragon-holo-4` · checked 2026-12-10 · https://alt.xyz/itm/2f91781e-8428-4e7e-b580-eb348c7e8bf2/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-08 at $306
+- **PSA 10**: 14 sales, newest 2026-10-29 at $4,800
+- **PSA 9**: 16 sales, newest 2026-11-01 at $300
+- **PSA 8**: 13 sales, newest 2026-12-07 at $210
+- **PSA 7**: 2 sales, newest 2026-11-21 at $125
+- **PSA 6**: 3 sales, newest 2026-11-28 at $80
+- **PSA 5**: 1 sale, newest 2026-10-18 at $76
+- **PSA 4**: 1 sale, newest 2026-03-15 at $29
+- **CGC 10**: 6 sales, newest 2026-11-22 at $312
+- **CGC 9.5**: 2 sales, newest 2026-04-05 at $101
+- **CGC 9**: 7 sales, newest 2026-09-24 at $150
+- **CGC 8.5**: 8 sales, newest 2026-10-23 at $150
+- **CGC 7**: 1 sale, newest 2026-12-02 at $48
+- **BGS 9.5**: 1 sale, newest 2026-08-03 at $239
+- **CGC 6**: 2 sales, newest 2026-11-11 at $45
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $37
+- **CGC Pristine 10**: 2 sales, newest 2026-03-06 at $600
 
 ## 2003 Pokémon EX Dragon Golem ex #91 Holo
 `golem-ex-ex-dragon-holo-91` · checked 2026-12-05 · -
@@ -31421,14 +31436,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-15 at $151
 
 ## 2006 Pokémon EX Legend Maker Flygon ex #87 Holo
-`flygon-ex-ex-legend-maker-holo-87` · checked 2026-12-06 · eBay, Alt, Fanatics, Heritage
+`flygon-ex-ex-legend-maker-holo-87` · checked 2026-12-10 · eBay, Alt, Fanatics, Heritage, https://alt.xyz/itm/406f09e8-7e6c-47d6-8fcc-575f787a87d1/sold
 
-- **PSA 9**: 5 sales, newest 2026-09-29 at $1,250
-- **PSA 8**: 1 sale, newest 2026-03-04 at $300
-- **PSA 7**: 1 sale, newest 2026-12-04 at $275
-- **CGC 10**: 1 sale, newest 2026-10-26 at $2,400
-- **CGC 9.5**: 1 sale, newest 2022-10-12 at $360
-- **CGC 9**: 1 sale, newest 2026-09-23 at $408
+- **PSA 10**: 9 sales, newest 2026-11-15 at $12,600
+- **PSA 9**: 13 sales, newest 2026-11-29 at $933
+- **PSA 8**: 16 sales, newest 2026-11-19 at $450
+- **PSA 7**: 9 sales, newest 2026-12-04 at $275
+- **PSA 6**: 8 sales, newest 2026-10-20 at $265
+- **PSA 5**: 4 sales, newest 2026-11-29 at $104
+- **PSA 4**: 3 sales, newest 2026-10-23 at $180
+- **PSA 2**: 1 sale, newest 2026-09-11 at $65
+- **PSA 1**: 1 sale, newest 2026-01-02 at $117
+- **CGC 10**: 6 sales, newest 2026-11-01 at $1,230
+- **CGC 9.5**: 3 sales, newest 2026-11-27 at $600
+- **CGC 9**: 3 sales, newest 2026-09-23 at $400
+- **CGC 8.5**: 4 sales, newest 2026-11-16 at $218
+- **CGC 7**: 1 sale, newest 2026-10-02 at $255
+- **BGS 9**: 2 sales, newest 2026-09-27 at $619
+- **BGS 8**: 2 sales, newest 2026-03-29 at $199
+- **BGS 4**: 1 sale, newest 2026-11-19 at $69
+- **CGC 7.5**: 1 sale, newest 2026-12-07 at $250
+- **CGC Pristine 10**: 3 sales, newest 2026-06-14 at $6,500
 
 ## 2006 Pokémon EX Legend Maker Furret #33 Reverse Holo
 `furret-ex-legend-maker-reverse-holo-33` · checked 2026-12-06 · eBay, Heritage
