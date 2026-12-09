@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 138690 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 138822 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17574,16 +17574,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-16 at $85
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Bugsy's Scizor #13 Holo
-`bugsy-s-scizor-japanese-vs-series-1st-edition-holo-13` · checked 2026-12-05 · -
+`bugsy-s-scizor-japanese-vs-series-1st-edition-holo-13` · checked 2026-12-09 · https://alt.xyz/itm/8871d2f0-ce7b-40e2-b438-2fc3777eaab2/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-30 at $4,920
-- **PSA 9**: 25 sales, newest 2026-12-01 at $1,100
-- **PSA 8**: 12 sales, newest 2026-11-23 at $492
-- **PSA 7**: 2 sales, newest 2026-11-16 at $480
-- **PSA 6**: 4 sales, newest 2026-05-14 at $300
-- **CGC 8.5**: 1 sale, newest 2026-02-02 at $180
-- **CGC 8**: 1 sale, newest 2026-05-11 at $630
-- **BGS 9.5**: 2 sales, newest 2026-10-19 at $1,250
+- **PSA 10**: 18 sales, newest 2026-11-29 at $4,920
+- **PSA 9**: 23 sales, newest 2026-12-01 at $1,100
+- **PSA 8**: 20 sales, newest 2026-12-02 at $755
+- **PSA 7**: 10 sales, newest 2026-11-27 at $580
+- **PSA 6**: 7 sales, newest 2026-11-19 at $500
+- **PSA 5**: 3 sales, newest 2026-07-08 at $500
+- **PSA 2**: 1 sale, newest 2026-01-18 at $124
+- **CGC 9.5**: 2 sales, newest 2026-01-19 at $270
+- **CGC 9**: 2 sales, newest 2026-10-10 at $999
+- **CGC 8.5**: 3 sales, newest 2026-08-25 at $620
+- **CGC 8**: 3 sales, newest 2026-09-24 at $625
+- **BGS 9.5**: 3 sales, newest 2026-10-19 at $1,250
+- **BGS 9**: 1 sale, newest 2026-10-13 at $850
+- **BGS 8.5**: 1 sale, newest 2026-08-09 at $533
+- **BGS 8**: 2 sales, newest 2026-10-08 at $478
+- **CGC 6.5**: 2 sales, newest 2026-11-12 at $325
+- **CGC 7.5**: 1 sale, newest 2025-12-16 at $150
+- **CGC Pristine 10**: 1 sale, newest 2026-08-11 at $4,750
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Clair's Blastoise #46 Holo
 `clair-s-blastoise-japanese-vs-series-1st-edition-holo-46` · checked 2026-12-05 · -
@@ -26548,10 +26558,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2.5**: 1 sale, newest 2026-03-24 at $66
 
 ## 2006 Pokémon EX Crystal Guardians Bulbasaur #45 Reverse Holo
-`bulbasaur-ex-crystal-guardians-reverse-holo-45` · checked 2026-12-08 · eBay, Alt, Fanatics
+`bulbasaur-ex-crystal-guardians-reverse-holo-45` · checked 2026-12-09 · eBay, Alt, Fanatics, https://alt.xyz/itm/268ca9d1-fd98-496e-a443-eb44125f7de1/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-14 at $7,500
-- **PSA 9**: 3 sales, newest 2026-12-04 at $530
+- **PSA 10**: 13 sales, newest 2026-11-18 at $4,300
+- **PSA 9**: 16 sales, newest 2026-12-06 at $505
+- **PSA 8**: 16 sales, newest 2026-12-03 at $573
+- **PSA 7**: 7 sales, newest 2026-11-06 at $182
+- **PSA 6**: 5 sales, newest 2026-12-03 at $104
+- **PSA 4**: 1 sale, newest 2026-07-26 at $43
+- **PSA 1**: 4 sales, newest 2026-07-08 at $120
+- **CGC 10**: 5 sales, newest 2026-12-06 at $615
+- **CGC 9**: 9 sales, newest 2026-11-01 at $258
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $125
+- **CGC 8**: 1 sale, newest 2026-10-02 at $180
+- **BGS 9.5**: 1 sale, newest 2026-11-30 at $1,000
+- **BGS 9**: 1 sale, newest 2026-01-05 at $60
+- **BGS 8.5**: 1 sale, newest 2026-12-06 at $105
+- **BGS 8**: 2 sales, newest 2026-10-26 at $188
+- **CGC 5.5**: 1 sale, newest 2026-05-08 at $35
+- **CGC 6.5**: 2 sales, newest 2026-10-25 at $99
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $80
+- **CGC Authentic**: 1 sale, newest 2026-09-01 at $45
+- **PSA 8.5**: 1 sale, newest 2026-10-25 at $530
+- **PSA Authentic**: 3 sales, newest 2026-07-11 at $650
 
 ## 2006 Pokémon EX Crystal Guardians Bulbasaur #46 Reverse Holo
 `bulbasaur-ex-crystal-guardians-reverse-holo-46` · checked 2026-12-08 · eBay
