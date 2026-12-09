@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135260 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135270 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19929,26 +19929,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-28 at $1,775
 
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo (Unlimited)
-`beedrill-japanese-mysterious-mountains-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`beedrill-japanese-mysterious-mountains-holo-5` · checked 2026-12-09 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/711fab04-d71b-474c-b4a4-d2896715e8f2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $710
-- **PSA 9**: 1 sale, newest 2026-10-26 at $228
-- **PSA 8**: 1 sale, newest 2026-11-17 at $153
-- **CGC 7**: 1 sale, newest 2026-11-02 at $60
-- **CGC 5.5**: 1 sale, newest 2026-11-02 at $47
+- **PSA 10**: 6 sales, newest 2026-11-04 at $710
+- **PSA 9**: 3 sales, newest 2026-10-25 at $228
+- **PSA 8**: 2 sales, newest 2026-11-17 at $153
+- **PSA 6**: 1 sale, newest 2026-08-02 at $50
+- **CGC 7**: 1 sale, newest 2026-11-01 at $60
+- **BGS 9.5**: 1 sale, newest 2026-08-09 at $260
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $47
+- **CGC Authentic**: 1 sale, newest 2026-04-17 at $55
 
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo 1st Edition
-`beedrill-japanese-mysterious-mountains-1st-edition-holo-5` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
+`beedrill-japanese-mysterious-mountains-1st-edition-holo-5` · checked 2026-12-09 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/1a9bf66f-c765-4293-8bba-499364f697ce/sold
 
-- **PSA 10**: 20 sales, newest 2026-10-12 at $533
+- **PSA 10**: 15 sales, newest 2026-10-12 at $533
 - **PSA 9**: 8 sales, newest 2026-10-28 at $226
 - **PSA 8**: 4 sales, newest 2026-11-01 at $123
+- **PSA 7**: 1 sale, newest 2026-03-31 at $75
+- **PSA 6**: 2 sales, newest 2026-09-24 at $125
 - **CGC 10**: 2 sales, newest 2026-06-28 at $167
 - **CGC 9**: 1 sale, newest 2026-04-17 at $79
 - **CGC 8.5**: 1 sale, newest 2026-03-08 at $74
-- **CGC 7**: 1 sale, newest 2026-11-02 at $82
+- **CGC 7**: 1 sale, newest 2026-11-01 at $82
 - **CGC 6**: 1 sale, newest 2026-11-25 at $64
-- **CGC 6.5**: 1 sale, newest 2026-11-02 at $43
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $43
+- **CGC 7.5**: 1 sale, newest 2026-12-08 at $66
 - **CGC Pristine 10**: 1 sale, newest 2026-11-03 at $645
 
 ## 2002 Pokémon Japanese Mysterious Mountains Celebi #091 Holo (Crystal type) (Unlimited)

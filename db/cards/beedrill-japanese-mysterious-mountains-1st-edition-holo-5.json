@@ -22,34 +22,46 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-08",
+   "g": "CGC 7.5",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-25",
    "g": "CGC 6",
    "usd": 64,
-   "v": "Alt sold feed (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-03",
    "g": "CGC Pristine 10",
    "usd": 645,
-   "v": "Alt sold feed (auction)"
-  },
-  {
-   "d": "2026-11-02",
-   "g": "CGC 7",
-   "usd": 81.6,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-11-02",
-   "g": "CGC 6.5",
-   "usd": 43.2,
-   "v": "Fanatics Collect (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-01",
    "g": "PSA 8",
    "usd": 123,
-   "v": "Alt sold feed (auction)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 7",
+   "usd": 82,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 6.5",
+   "usd": 43,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 9",
+   "usd": 226,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-12",
@@ -73,6 +85,18 @@
    "d": "2026-10-03",
    "g": "PSA 10",
    "usd": 567,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 299,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 314,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -100,6 +124,24 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-09-24",
+   "g": "PSA 6",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 8",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-15",
+   "g": "PSA 8",
+   "usd": 131,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-09-06",
    "g": "PSA 10",
    "usd": 365,
@@ -118,10 +160,34 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-08-23",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-05",
+   "g": "PSA 9",
+   "usd": 215,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-08-04",
    "g": "PSA 10",
    "usd": 550,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "CGC 10",
+   "usd": 167,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-17",
+   "g": "PSA 8",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-23",
@@ -133,120 +199,12 @@
    "d": "2026-05-20",
    "g": "PSA 10",
    "usd": 700,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-21",
    "g": "PSA 10",
    "usd": 450,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-03-21",
-   "g": "PSA 10",
-   "usd": 575,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-02-28",
-   "g": "PSA 10",
-   "usd": 284,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-01-05",
-   "g": "PSA 10",
-   "usd": 400,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2025-12-23",
-   "g": "PSA 10",
-   "usd": 250,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2025-12-11",
-   "g": "PSA 10",
-   "usd": 210,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
-   "d": "2026-10-28",
-   "g": "PSA 9",
-   "usd": 226,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-09-30",
-   "g": "PSA 9",
-   "usd": 299,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
-   "d": "2026-09-29",
-   "g": "PSA 9",
-   "usd": 314,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-08-23",
-   "g": "PSA 9",
-   "usd": 250,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-08-05",
-   "g": "PSA 9",
-   "usd": 215,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-02-22",
-   "g": "PSA 9",
-   "usd": 150,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-02-01",
-   "g": "PSA 9",
-   "usd": 81,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2025-12-22",
-   "g": "PSA 9",
-   "usd": 60,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-22",
-   "g": "PSA 8",
-   "usd": 125,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-09-15",
-   "g": "PSA 8",
-   "usd": 131,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-06-17",
-   "g": "PSA 8",
-   "usd": 110,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-06-28",
-   "g": "CGC 10",
-   "usd": 167,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-02-01",
-   "g": "CGC 10",
-   "usd": 100,
    "v": "Alt-reported eBay (best offer)"
   },
   {
@@ -256,9 +214,45 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-03-31",
+   "g": "PSA 7",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "PSA 6",
+   "usd": 68,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-03-08",
    "g": "CGC 8.5",
    "usd": 74,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "PSA 9",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 9",
+   "usd": 60,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -266,7 +260,8 @@
  "note": "Japanese Mysterious Mountains (e-Card), card 005/088. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/1a9bf66f-c765-4293-8bba-499364f697ce/sold"
  ],
  "searched": [
   "Alt",
@@ -275,7 +270,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "why": "set",
  "story": [
   [
@@ -289,32 +284,100 @@
  ],
  "pop": [
   [
-   "PSA 4",
-   1
-  ],
-  [
-   "PSA 5",
-   1
-  ],
-  [
-   "PSA 6",
-   4
-  ],
-  [
-   "PSA 7",
-   12
-  ],
-  [
-   "PSA 8",
-   32
+   "PSA 10",
+   223
   ],
   [
    "PSA 9",
    108
   ],
   [
-   "PSA 10",
-   223
+   "PSA 8",
+   32
+  ],
+  [
+   "PSA 7",
+   12
+  ],
+  [
+   "PSA 6",
+   4
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "BGS 9.5",
+   3
+  ],
+  [
+   "BGS 9",
+   3
+  ],
+  [
+   "BGS 8.5",
+   5
+  ],
+  [
+   "BGS 8",
+   2
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "BGS 4",
+   1
+  ],
+  [
+   "CGC 10",
+   10
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   18
+  ],
+  [
+   "CGC 8.5",
+   10
+  ],
+  [
+   "CGC 8",
+   4
+  ],
+  [
+   "CGC 7.5",
+   5
+  ],
+  [
+   "CGC 7",
+   3
+  ],
+  [
+   "CGC 6.5",
+   3
+  ],
+  [
+   "CGC 6",
+   3
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   6
   ]
  ]
 }

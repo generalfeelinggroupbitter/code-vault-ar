@@ -3615,3 +3615,5 @@ bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-
 bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 8 from Alt; pop 12 grades
 beedrill-ex-delta-species-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 81 from Alt; pop 31 grades
 beedrill-ex-delta-species-reverse-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 52 from Alt; pop 27 grades
+beedrill-japanese-mysterious-mountains-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 40 sales of the last 12 months with 39 from Alt; pop 24 grades
+beedrill-japanese-mysterious-mountains-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 16 from Alt; pop 17 grades
