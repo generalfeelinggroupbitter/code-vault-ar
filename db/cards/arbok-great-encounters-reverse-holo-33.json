@@ -17,8 +17,14 @@
   {
    "d": "2026-11-04",
    "g": "PSA 10",
-   "usd": 2500.0,
-   "v": "eBay"
+   "usd": 2500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "CGC 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-23",
@@ -33,6 +39,18 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
+   "d": "2026-09-06",
+   "g": "CGC 8.5",
+   "usd": 14,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-08-16",
    "g": "PSA 10",
    "usd": 728,
@@ -45,34 +63,28 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-01",
-   "g": "PSA 10",
-   "usd": 300,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-08-26",
-   "g": "PSA 9",
-   "usd": 65,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-06-29",
    "g": "PSA 9",
    "usd": 60,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-05-27",
-   "g": "PSA 9",
-   "usd": 72,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
    "d": "2026-06-29",
    "g": "CGC Pristine 10",
    "usd": 300,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-27",
+   "g": "PSA 9",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "CGC 8.5",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-12",
@@ -81,34 +93,82 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-03-01",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-02-23",
    "g": "CGC 10",
    "usd": 72,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-10-30",
-   "g": "CGC 9",
-   "usd": 60,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-09-06",
-   "g": "CGC 8.5",
-   "usd": 14,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-05-17",
-   "g": "CGC 8.5",
-   "usd": 10,
-   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/ddba9f9f-09e8-4949-b3f9-79918e0c7512/sold"
+ ],
  "note": "Single sale, lot page not checked.",
- "asOf": "2026-12-08"
+ "asOf": "2026-12-09",
+ "pop": [
+  [
+   "PSA 10",
+   7
+  ],
+  [
+   "PSA 9",
+   9
+  ],
+  [
+   "PSA 8",
+   2
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "CGC 10",
+   15
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   7
+  ],
+  [
+   "CGC 8.5",
+   6
+  ],
+  [
+   "CGC 8",
+   5
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC Authentic",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   6
+  ]
+ ]
 }

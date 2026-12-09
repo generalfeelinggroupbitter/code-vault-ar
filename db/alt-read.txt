@@ -3565,3 +3565,5 @@ ampharos-japanese-diamond-pearl-shining-darkness-holo-209 | ONEREAD-DONE | 2026-
 ampharos-japanese-wind-from-the-sea-1st-edition-holo-49 | ONEREAD-DONE | 2026-12-09 | replaced 29 sales of the last 12 months with 58 from Alt; pop 25 grades
 anorith-ex-power-keepers-reverse-holo-26 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 13 from Alt; pop 24 grades
 arbok-expedition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 17 sales of the last 12 months with 96 from Alt; pop 33 grades
+arbok-great-encounters-reverse-holo-33 | ONEREAD-DONE | 2026-12-09 | replaced 15 sales of the last 12 months with 15 from Alt; pop 14 grades
+arbok-japanese-topsun-green-back-24 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 14 from Alt; pop 9 grades

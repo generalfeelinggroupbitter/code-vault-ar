@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132753 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132766 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -303,9 +303,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-16 at $13
 
 ## 1995 Pokémon Japanese Topsun Green Back Arbok #24
-`arbok-japanese-topsun-green-back-24` · checked 2026-12-05 · -
+`arbok-japanese-topsun-green-back-24` · checked 2026-12-09 · https://alt.xyz/itm/fbf764f3-f980-4e76-8ff9-a0168ab9ffe6/sold
 
-- **PSA 10**: 1 sale, newest 2026-01-23 at $550
+- **PSA 10**: 7 sales, newest 2026-10-13 at $892
+- **PSA 9**: 3 sales, newest 2026-10-31 at $126
+- **PSA 7**: 1 sale, newest 2026-08-27 at $50
+- **PSA 6**: 3 sales, newest 2026-11-28 at $26
 
 ## 1995 Pokémon Japanese Topsun Green Back Arcanine #59
 `arcanine-japanese-topsun-green-back-59` · checked 2026-12-05 · -
@@ -29484,7 +29487,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 5 sales, newest 2026-09-21 at $321
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Arbok #33 Reverse Holo
-`arbok-great-encounters-reverse-holo-33` · checked 2026-12-08 · -
+`arbok-great-encounters-reverse-holo-33` · checked 2026-12-09 · https://alt.xyz/itm/ddba9f9f-09e8-4949-b3f9-79918e0c7512/sold
 
 - **PSA 10**: 6 sales, newest 2026-11-04 at $2,500
 - **PSA 9**: 3 sales, newest 2026-08-26 at $65
