@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 154573 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 154860 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23350,20 +23350,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 2.5**: 1 sale, newest 2026-11-23 at $23
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Typhlosion #10/105 Holo
-`dark-typhlosion-neo-destiny-unlimited-holo-10` · checked 2026-12-04 · Fanatics, Goldin
+`dark-typhlosion-neo-destiny-unlimited-holo-10` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/b7663c64-f366-4ea5-8e27-1a52e7381f2a/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-27 at $2,928
-- **PSA 9**: 2 sales, newest 2026-11-30 at $372
-- **PSA 8**: 7 sales, newest 2026-03-16 at $336
-- **PSA 7**: 2 sales, newest 2023-11-03 at $22
-- **PSA 6**: 1 sale, newest 2023-07-14 at $42
-- **PSA 5**: 1 sale, newest 2026-11-16 at $42
-- **PSA 4**: 1 sale, newest 2024-01-19 at $12
-- **PSA 3**: 1 sale, newest 2023-09-29 at $9
-- **PSA 1**: 2 sales, newest 2026-11-21 at $65
-- **CGC 4.5**: 1 sale, newest 2026-11-30 at $31
-- **CGC 5**: 1 sale, newest 2026-11-23 at $48
-- **CGC 6**: 1 sale, newest 2026-11-16 at $96
+- **PSA 10**: 15 sales, newest 2026-12-02 at $2,900
+- **PSA 9**: 15 sales, newest 2026-11-29 at $372
+- **PSA 8**: 22 sales, newest 2026-12-05 at $175
+- **PSA 7**: 15 sales, newest 2026-11-07 at $145
+- **PSA 6**: 17 sales, newest 2026-11-20 at $90
+- **PSA 5**: 16 sales, newest 2026-11-24 at $90
+- **PSA 4**: 9 sales, newest 2026-11-19 at $60
+- **PSA 3**: 3 sales, newest 2026-11-12 at $52
+- **PSA 2**: 3 sales, newest 2026-10-21 at $79
+- **PSA 1**: 10 sales, newest 2026-12-06 at $105
+- **CGC 10**: 3 sales, newest 2026-05-21 at $504
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $120
+- **CGC 9**: 9 sales, newest 2026-11-29 at $133
+- **CGC 8.5**: 11 sales, newest 2026-11-11 at $110
+- **CGC 8**: 14 sales, newest 2026-11-04 at $200
+- **CGC 7**: 8 sales, newest 2026-10-28 at $75
+- **BGS 9**: 1 sale, newest 2026-10-04 at $350
+- **BGS 8**: 1 sale, newest 2026-04-05 at $111
+- **BGS 6.5**: 1 sale, newest 2026-09-22 at $65
+- **BGS 7**: 1 sale, newest 2026-03-31 at $67
+- **BGS 7.5**: 2 sales, newest 2026-10-25 at $89
+- **CGC 2.5**: 1 sale, newest 2026-09-13 at $25
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $31
+- **CGC 5**: 1 sale, newest 2026-11-22 at $48
+- **CGC 5.5**: 6 sales, newest 2026-11-20 at $130
+- **CGC 6**: 5 sales, newest 2026-11-15 at $96
+- **CGC 6.5**: 2 sales, newest 2026-07-24 at $32
+- **CGC 7.5**: 6 sales, newest 2026-10-23 at $150
+- **CGC Authentic**: 2 sales, newest 2026-07-26 at $65
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $2,156
+- **PSA 1.5**: 1 sale, newest 2026-08-09 at $153
+- **PSA 8.5**: 2 sales, newest 2026-11-10 at $300
+- **SGC 7**: 4 sales, newest 2026-10-26 at $93
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Tyranitar #11/105 Holo
 `dark-tyranitar-neo-destiny-unlimited-holo-11` · checked 2026-12-04 · Fanatics, Goldin
@@ -25691,10 +25712,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-28 at $3,716
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Tyranitar #20 Holo
-`dark-tyranitar-ex-team-rocket-returns-holo-20` · checked 2026-12-05 · -
+`dark-tyranitar-ex-team-rocket-returns-holo-20` · checked 2026-12-10 · https://alt.xyz/itm/56cb8860-b4c5-4056-9ce0-67b32b6f356e/sold
 
-- **PSA 10**: 1 sale, newest 2025-12-23 at $2,100
-- **PSA 8**: 1 sale, newest 2026-03-11 at $100
+- **PSA 10**: 10 sales, newest 2026-11-18 at $683
+- **PSA 9**: 16 sales, newest 2026-12-04 at $220
+- **PSA 8**: 14 sales, newest 2026-11-20 at $54
+- **PSA 7**: 8 sales, newest 2026-09-15 at $77
+- **PSA 6**: 1 sale, newest 2026-10-31 at $46
+- **PSA 1**: 1 sale, newest 2026-09-26 at $45
+- **CGC 10**: 16 sales, newest 2026-11-29 at $84
+- **CGC 9.5**: 1 sale, newest 2026-09-06 at $34
+- **CGC 9**: 12 sales, newest 2026-10-20 at $75
+- **CGC 8.5**: 7 sales, newest 2026-09-27 at $16
+- **BGS 9.5**: 1 sale, newest 2026-09-29 at $150
+- **BGS 9**: 1 sale, newest 2026-01-18 at $153
+- **BGS 8.5**: 2 sales, newest 2026-11-15 at $126
+- **CGC 5.5**: 2 sales, newest 2026-09-13 at $23
+- **CGC 7.5**: 6 sales, newest 2026-10-04 at $14
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $19
 
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Mudkip #107 Holo
 `mudkip-team-rocket-returns-gold-star-107` · checked 2026-12-07 · eBay (3-year)
