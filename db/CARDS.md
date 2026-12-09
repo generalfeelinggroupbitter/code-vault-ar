@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 138588 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 138690 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17558,9 +17558,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-05-07 at $130
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Bugsy's Beedrill #9 Holo
-`bugsy-s-beedrill-japanese-vs-series-1st-edition-holo-9` · checked 2026-12-05 · -
+`bugsy-s-beedrill-japanese-vs-series-1st-edition-holo-9` · checked 2026-12-09 · https://alt.xyz/itm/9ddb84cb-f48b-4057-a7cb-f8f2f816ec0c/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-05 at $96
+- **PSA 10**: 17 sales, newest 2026-11-04 at $268
+- **PSA 9**: 14 sales, newest 2026-10-27 at $79
+- **PSA 8**: 3 sales, newest 2026-10-23 at $86
+- **PSA 7**: 2 sales, newest 2026-07-23 at $39
+- **CGC 10**: 3 sales, newest 2026-11-01 at $106
+- **CGC 9**: 5 sales, newest 2026-11-29 at $34
+- **CGC 8.5**: 2 sales, newest 2026-08-30 at $25
+- **CGC 7**: 1 sale, newest 2026-10-29 at $29
+- **CGC 6.5**: 1 sale, newest 2025-12-19 at $10
+- **CGC 7.5**: 1 sale, newest 2026-10-21 at $38
+- **CGC Authentic**: 1 sale, newest 2026-06-12 at $29
+- **CGC Pristine 10**: 1 sale, newest 2025-12-16 at $85
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Bugsy's Scizor #13 Holo
 `bugsy-s-scizor-japanese-vs-series-1st-edition-holo-13` · checked 2026-12-05 · -
@@ -34884,9 +34895,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $25
 
 ## 2025 Pokémon Japanese Battle Partners Brock's Scouting #123 SR
-`brock-s-scouting-sr-japanese-battle-partners-123` · checked 2026-12-07 · -
+`brock-s-scouting-sr-japanese-battle-partners-123` · checked 2026-12-09 · https://alt.xyz/itm/cf8cf62f-bea5-4b8b-9c48-a12709b6c202/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $50
+- **PSA 10**: 14 sales, newest 2026-11-21 at $26
+- **PSA 9**: 3 sales, newest 2026-12-03 at $50
+- **PSA 8**: 2 sales, newest 2026-03-15 at $6
+- **CGC 10**: 15 sales, newest 2026-11-19 at $5
+- **CGC 9**: 3 sales, newest 2026-10-11 at $3
+- **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $25
 
 ## 2025 Pokémon Japanese Battle Partners Furret #110 AR
 `furret-ar-japanese-battle-partners-110` · checked 2026-12-07 · -
