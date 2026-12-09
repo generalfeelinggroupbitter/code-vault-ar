@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 159360 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 159442 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26739,16 +26739,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-08-12 at $550
 
 ## 2005 Pokémon EX Delta Species Dratini #65 Reverse Holo
-`dratini-ex-delta-species-reverse-holo-65` · checked 2026-12-06 · eBay
+`dratini-ex-delta-species-reverse-holo-65` · checked 2026-12-10 · eBay, https://alt.xyz/itm/a343db36-6be8-43b7-a691-7b261d90fc3b/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $3,960
-- **PSA 9**: 1 sale, newest 2026-11-16 at $372
-- **PSA 8**: 1 sale, newest 2026-05-14 at $140
+- **PSA 10**: 6 sales, newest 2026-11-22 at $3,960
+- **PSA 9**: 16 sales, newest 2026-11-15 at $372
+- **PSA 8**: 10 sales, newest 2026-10-23 at $250
+- **PSA 7**: 2 sales, newest 2026-11-08 at $99
+- **PSA 6**: 1 sale, newest 2026-04-06 at $37
+- **PSA 5**: 2 sales, newest 2026-04-11 at $21
+- **PSA 1**: 1 sale, newest 2026-10-04 at $180
+- **CGC 10**: 5 sales, newest 2026-11-30 at $707
+- **CGC 9.5**: 3 sales, newest 2026-06-23 at $225
+- **CGC 9**: 3 sales, newest 2026-11-29 at $93
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $68
+- **CGC 8**: 1 sale, newest 2026-09-04 at $48
+- **BGS 9**: 1 sale, newest 2026-08-20 at $125
 
 ## 2005 Pokémon EX Delta Species Dratini #66 Reverse Holo
-`dratini-ex-delta-species-reverse-holo-66` · checked 2026-12-06 · Fanatics
+`dratini-ex-delta-species-reverse-holo-66` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/301976e0-1f8d-436e-b801-ece828e3ecd4/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-16 at $396
+- **PSA 10**: 7 sales, newest 2026-11-08 at $3,650
+- **PSA 9**: 13 sales, newest 2026-11-29 at $450
+- **PSA 8**: 9 sales, newest 2026-11-18 at $190
+- **PSA 7**: 2 sales, newest 2026-11-08 at $104
+- **BGS 9**: 1 sale, newest 2026-12-03 at $366
 
 ## 2005 Pokémon EX Delta Species Drowzee #67 Reverse Holo
 `drowzee-ex-delta-species-reverse-holo-67` · checked 2026-12-06 · eBay
