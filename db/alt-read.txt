@@ -3486,3 +3486,11 @@ brock-gym-heroes-unlimited-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 1 sale
 erika-s-vileplume-gym-heroes-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 194 from Alt; pop 47 grades
 blaine-s-arcanine-gym-challenge-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 184 from Alt; pop 43 grades
 koga-s-beedrill-gym-challenge-unlimited-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 161 from Alt; pop 42 grades
+giovanni-s-nidoking-gym-challenge-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 146 from Alt; pop 39 grades
+brock-s-ninetales-gym-challenge-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 131 from Alt; pop 35 grades
+lt-surge-s-raichu-gym-challenge-unlimited-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 163 from Alt; pop 45 grades
+giovanni-s-persian-gym-challenge-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 148 from Alt; pop 35 grades
+koga-s-ditto-gym-challenge-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 137 from Alt; pop 39 grades
+giovanni-s-gyarados-gym-challenge-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 213 from Alt; pop 48 grades
+misty-s-golduck-gym-challenge-unlimited-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 155 from Alt; pop 43 grades
+lugia-neo-genesis-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 31 sales of the last 12 months with 362 from Alt; pop 59 grades
