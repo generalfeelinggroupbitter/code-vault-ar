@@ -3629,3 +3629,5 @@ bellossom-ex-unseen-forces-reverse-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced
 bellossom-japanese-neo-genesis-holo-182 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 146 from Alt; pop 39 grades
 bellossom-japanese-wind-from-the-sea-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 51 from Alt; pop 27 grades
 bellsprout-ex-legend-maker-reverse-holo-49 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 42 from Alt; pop 21 grades
+bellsprout-japanese-vending-series-3-69 | ONEREAD-DONE | 2026-12-09 | replaced 15 sales of the last 12 months with 101 from Alt; pop 32 grades
+bill-legendary-collection-reverse-holo-108 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 100 from Alt; pop 33 grades
