@@ -3731,3 +3731,17 @@ charizard-v-sar-japanese-vstar-universe-211 | ONEREAD-DONE | 2026-12-09 | replac
 charizard-vmax-shining-fates-shiny-vault-sv107 | ONEREAD-DONE | 2026-12-09 | replaced 120 sales of the last 12 months with 213 from Alt; pop 43 grades
 charizard-vstar-japanese-star-birth-holo-015 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 177 from Alt; pop 36 grades
 charizard-vstar-japanese-star-birth-hyper-rare-118 | ONEREAD-DONE | 2026-12-09 | replaced 12 sales of the last 12 months with 76 from Alt; pop 31 grades
+bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+bulbasaur-ex-firered-leafgreen-reverse-holo-54 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Bulbasaur #54 (x3)
+camerupt-ex-crystal-guardians-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+carvanha-ex-ruby-sapphire-reverse-holo-51 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+celebi-japanese-neo-genesis-holo-251 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+chansey-ex-ex-ruby-sapphire-holo-96 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+charizard-ex-ex-firered-leafgreen-holo-105 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Charizard Ex #105 (x3)
+charizard-ex-obsidian-flames-double-rare-125 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Obsidian Flames Charizard Ex #125 (x3)
+charizard-ex-obsidian-flames-gold-hyper-rare-228 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Obsidian Flames Hyper Rare Charizard Ex #228 (x3)
+charizard-ex-sv-black-star-promo-074-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+charizard-japanese-diamond-pearl-shining-darkness-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+charizard-japanese-dp-shining-darkness-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2007 Pokemon Shining Darkness Japanese 1st Edition Holo Charizard #006 (x2)
+charizard-skyridge-crystal-holo-146 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+charizard-skyridge-crystal-reverse-holo-146 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 1987 Fleer Isiah Thomas #106 / 2023 Panini Obsidian Electric Etch Contra Dj Moore #16 / 2025 Pokemon TCG Scarlet & Violet White Flare Sawk Master Ball Reverse #049 (Alt resting)
