@@ -4157,3 +4157,5 @@ giratina-japanese-stormfront-1st-edition-holo-48 | ONEREAD-DONE | 2026-12-10 | r
 giratina-vstar-sar-japanese-vstar-universe-261 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 116 from Alt; pop 31 grades
 glaceon-ex-sar-japanese-terastal-festival-206 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 152 from Alt; pop 31 grades
 glaceon-gx-hidden-fates-shiny-vault-sv55 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 120 from Alt; pop 31 grades
+glaceon-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 45 sales of the last 12 months with 45 from Alt; pop 16 grades
+glaceon-japanese-diamond-pearl-dawn-dash-holo-161 | ONEREAD-DONE | 2026-12-10 | replaced 24 sales of the last 12 months with 28 from Alt; pop 10 grades

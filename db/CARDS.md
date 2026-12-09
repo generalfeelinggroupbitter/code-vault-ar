@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172122 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172126 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33970,19 +33970,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-12 at $485
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon #161 Holo
-`glaceon-japanese-diamond-pearl-dawn-dash-holo-161` · checked 2026-12-08 · -
+`glaceon-japanese-diamond-pearl-dawn-dash-holo-161` · checked 2026-12-10 · https://alt.xyz/itm/5bc4cae3-5bf0-4a2b-864a-3eb1fe211e1e/sold
 
 - **PSA 10**: 11 sales, newest 2026-11-13 at $1,200
-- **PSA 9**: 11 sales, newest 2026-10-28 at $182
-- **PSA 8**: 1 sale, newest 2026-03-27 at $103
+- **PSA 9**: 12 sales, newest 2026-12-07 at $224
+- **PSA 8**: 3 sales, newest 2026-09-29 at $88
+- **PSA 6**: 1 sale, newest 2026-11-01 at $60
 - **BGS 9.5**: 2 sales, newest 2026-11-01 at $203
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon 1st Edition Holo
-`glaceon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
+`glaceon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/650547ac-821c-47fe-bef5-14518723cf4b/sold
 
-- **PSA 10**: 24 sales, newest 2026-11-13 at $950
+- **PSA 10**: 16 sales, newest 2026-12-08 at $780
 - **PSA 9**: 13 sales, newest 2026-11-08 at $153
 - **PSA 8**: 7 sales, newest 2026-11-15 at $112
+- **PSA 7**: 2 sales, newest 2026-06-04 at $85
+- **PSA 6**: 2 sales, newest 2026-03-28 at $23
+- **PSA 5**: 3 sales, newest 2026-08-26 at $70
+- **PSA 1**: 1 sale, newest 2026-09-30 at $50
 - **BGS 9.5**: 1 sale, newest 2026-07-26 at $400
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon Lv.X Holo
