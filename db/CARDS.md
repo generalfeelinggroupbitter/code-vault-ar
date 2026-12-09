@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 136100 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 136550 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -9682,44 +9682,88 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-23 at $90
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Arcanine #59 Holo
-`blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
+`blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo` · checked 2026-12-09 · Fanatics, Heritage, eBay, https://alt.xyz/itm/1b37264a-1094-4284-b1fa-5e1d28d63811/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-12 at $1,325
-- **PSA 9**: 11 sales, newest 2026-12-02 at $168
-- **PSA 8**: 3 sales, newest 2025-09-14 at $43
-- **PSA 7**: 1 sale, newest 2025-09-23 at $35
-- **PSA 6**: 1 sale, newest 2026-12-01 at $50
-- **CGC 10**: 2 sales, newest 2026-11-11 at $189
-- **CGC 9**: 2 sales, newest 2026-11-30 at $91
-- **CGC 8.5**: 2 sales, newest 2026-12-01 at $135
-- **CGC 8**: 1 sale, newest 2026-12-02 at $66
-- **CGC 7**: 5 sales, newest 2026-12-02 at $70
+- **PSA 10**: 15 sales, newest 2026-11-29 at $900
+- **PSA 9**: 20 sales, newest 2026-12-08 at $175
+- **PSA 8**: 16 sales, newest 2026-12-07 at $126
+- **PSA 7**: 17 sales, newest 2026-11-29 at $65
+- **PSA 6**: 14 sales, newest 2026-12-04 at $50
+- **PSA 5**: 13 sales, newest 2026-11-28 at $59
+- **PSA 4**: 6 sales, newest 2026-11-07 at $39
+- **PSA 3**: 1 sale, newest 2026-05-25 at $34
+- **PSA 2**: 3 sales, newest 2026-07-26 at $41
+- **PSA 1**: 2 sales, newest 2026-06-12 at $50
+- **CGC 10**: 15 sales, newest 2026-11-25 at $250
+- **CGC 9.5**: 4 sales, newest 2026-11-18 at $199
+- **CGC 9**: 16 sales, newest 2026-12-06 at $105
+- **CGC 8.5**: 16 sales, newest 2026-12-01 at $135
+- **CGC 8**: 9 sales, newest 2026-12-02 at $66
+- **CGC 7**: 9 sales, newest 2026-12-02 at $70
+- **BGS 9**: 5 sales, newest 2026-10-02 at $139
+- **BGS 8.5**: 3 sales, newest 2026-09-19 at $84
+- **BGS 8**: 2 sales, newest 2026-07-19 at $41
+- **BGS 3.5**: 1 sale, newest 2026-10-11 at $56
 - **BGS 7.5**: 1 sale, newest 2026-11-11 at $44
-- **CGC 6.5**: 1 sale, newest 2026-11-09 at $30
+- **CGC 3**: 1 sale, newest 2026-08-02 at $13
+- **CGC 5**: 2 sales, newest 2026-10-31 at $48
+- **CGC 6**: 1 sale, newest 2026-06-16 at $25
+- **CGC 6.5**: 2 sales, newest 2026-09-23 at $40
+- **CGC 7.5**: 6 sales, newest 2026-11-26 at $68
+- **CGC Authentic**: 4 sales, newest 2026-03-29 at $42
+- **CGC Pristine 10**: 1 sale, newest 2026-04-19 at $1,226
+- **SGC 10**: 1 sale, newest 2026-03-27 at $299
+- **SGC 6**: 1 sale, newest 2026-02-09 at $35
+- **SGC 8**: 1 sale, newest 2026-01-07 at $35
+- **SGC 8.5**: 1 sale, newest 2026-11-09 at $260
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Charizard #6 Holo
-`blaine-s-charizard-japanese-challenge-from-the-darkness-6-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+`blaine-s-charizard-japanese-challenge-from-the-darkness-6-holo` · checked 2026-12-09 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/30da20e8-4847-4f7b-8253-cc611a94711f/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-30 at $2,500
-- **PSA 9**: 21 sales, newest 2026-12-02 at $422
-- **PSA 8**: 10 sales, newest 2026-11-30 at $265
-- **PSA 7**: 8 sales, newest 2026-12-02 at $155
-- **PSA 6**: 2 sales, newest 2026-11-29 at $196
-- **PSA 5**: 3 sales, newest 2026-11-26 at $143
-- **PSA 4**: 2 sales, newest 2026-11-30 at $173
-- **PSA 2**: 1 sale, newest 2026-11-29 at $91
-- **PSA 1**: 2 sales, newest 2026-12-01 at $175
-- **CGC 9**: 1 sale, newest 2026-11-29 at $430
-- **CGC 8.5**: 3 sales, newest 2026-11-29 at $261
-- **CGC 8**: 1 sale, newest 2026-11-27 at $240
-- **CGC 7**: 2 sales, newest 2026-11-30 at $150
-- **BGS 8.5**: 2 sales, newest 2026-11-29 at $554
-- **Raw**: 10 sales, newest 2026-11-29 at $161
-- **CGC 4**: 1 sale, newest 2026-11-09 at $138
-- **CGC 4.5**: 1 sale, newest 2026-11-30 at $91
-- **CGC 6.5**: 1 sale, newest 2026-11-12 at $155
-- **CGC 7.5**: 2 sales, newest 2026-11-26 at $234
-- **CGC Authentic**: 1 sale, newest 2026-11-16 at $156
+- **PSA 10**: 16 sales, newest 2026-11-30 at $2,500
+- **PSA 9**: 24 sales, newest 2026-12-06 at $505
+- **PSA 8**: 18 sales, newest 2026-12-08 at $299
+- **PSA 7**: 16 sales, newest 2026-12-08 at $300
+- **PSA 6**: 16 sales, newest 2026-11-29 at $196
+- **PSA 5**: 16 sales, newest 2026-12-07 at $145
+- **PSA 4**: 14 sales, newest 2026-12-07 at $141
+- **PSA 3**: 15 sales, newest 2026-10-06 at $143
+- **PSA 2**: 14 sales, newest 2026-11-29 at $91
+- **PSA 1**: 14 sales, newest 2026-12-01 at $175
+- **CGC 10**: 14 sales, newest 2026-12-06 at $1,035
+- **CGC 9.5**: 5 sales, newest 2026-11-07 at $825
+- **CGC 9**: 14 sales, newest 2026-11-29 at $430
+- **CGC 8.5**: 13 sales, newest 2026-12-08 at $267
+- **CGC 8**: 15 sales, newest 2026-11-27 at $240
+- **CGC 7**: 12 sales, newest 2026-11-29 at $150
+- **BGS 9.5**: 15 sales, newest 2026-12-06 at $1,446
+- **BGS 9**: 14 sales, newest 2026-11-01 at $564
+- **BGS 8.5**: 12 sales, newest 2026-11-29 at $554
+- **BGS 8**: 2 sales, newest 2026-09-11 at $300
+- **BGS 5**: 3 sales, newest 2026-06-22 at $203
+- **BGS 7**: 7 sales, newest 2026-11-22 at $308
+- **BGS 7.5**: 3 sales, newest 2026-11-11 at $225
+- **CGC 3**: 1 sale, newest 2026-10-20 at $125
+- **CGC 3.5**: 2 sales, newest 2026-09-24 at $115
+- **CGC 4**: 1 sale, newest 2026-11-08 at $138
+- **CGC 4.5**: 5 sales, newest 2026-11-29 at $91
+- **CGC 5**: 1 sale, newest 2026-04-21 at $113
+- **CGC 5.5**: 5 sales, newest 2026-11-10 at $150
+- **CGC 6**: 2 sales, newest 2026-11-25 at $140
+- **CGC 6.5**: 11 sales, newest 2026-12-08 at $160
+- **CGC 7.5**: 14 sales, newest 2026-11-26 at $234
+- **CGC Authentic**: 5 sales, newest 2026-11-15 at $156
+- **CGC Pristine 10**: 4 sales, newest 2026-10-29 at $4,999
+- **PSA 7.5**: 1 sale, newest 2026-01-12 at $134
+- **PSA 8.5**: 4 sales, newest 2026-05-22 at $515
+- **PSA Authentic**: 2 sales, newest 2026-04-12 at $2,550
+- **SGC 10**: 1 sale, newest 2026-10-15 at $1,025
+- **SGC 4**: 1 sale, newest 2026-03-27 at $103
+- **SGC 5**: 1 sale, newest 2026-07-02 at $90
+- **SGC 6**: 1 sale, newest 2026-01-11 at $107
+- **SGC 7**: 1 sale, newest 2026-02-18 at $110
+- **SGC 8**: 3 sales, newest 2026-07-08 at $216
+- **SGC 9**: 1 sale, newest 2026-06-30 at $500
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Moltres #146 Holo
 `blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
