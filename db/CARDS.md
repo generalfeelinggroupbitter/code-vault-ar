@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 157838 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 157859 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32993,15 +32993,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 5**: 1 sale, newest 2026-05-20 at $50
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Dialga #16 Reverse Holo
-`dialga-great-encounters-reverse-holo-16` · checked 2026-12-08 · -
+`dialga-great-encounters-reverse-holo-16` · checked 2026-12-10 · https://alt.xyz/itm/74a7b551-3253-4c01-96dc-8f1b02b1aee6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-19 at $6,000
+- **PSA 10**: 7 sales, newest 2026-11-19 at $6,000
 - **PSA 9**: 2 sales, newest 2026-12-01 at $458
 - **PSA 8**: 2 sales, newest 2026-10-18 at $252
+- **PSA 4**: 1 sale, newest 2026-01-19 at $16
 - **CGC 10**: 1 sale, newest 2026-02-13 at $75
 - **CGC 9.5**: 1 sale, newest 2026-05-02 at $69
 - **CGC 9**: 1 sale, newest 2026-08-10 at $60
 - **CGC 8.5**: 1 sale, newest 2026-08-30 at $24
+- **CGC 7**: 1 sale, newest 2026-04-17 at $34
+- **CGC 6.5**: 1 sale, newest 2026-11-03 at $35
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Dialga Lv.X Holo #105
 `dialga-lv-x-great-encounters-105-holo` · checked 2026-12-08 · -
@@ -33962,15 +33965,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-25 at $4,200
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP49 Dialga Holo
-`dialga-diamond-pearl-black-star-promo-dp49-holo` · checked 2026-12-08 · -
+`dialga-diamond-pearl-black-star-promo-dp49-holo` · checked 2026-12-10 · https://alt.xyz/itm/39bad080-e6f7-42a3-a155-aae14d2442eb/sold
 
 - **PSA 10**: 3 sales, newest 2026-09-13 at $33,600
 - **PSA 9**: 4 sales, newest 2026-11-30 at $2,300
 - **PSA 8**: 11 sales, newest 2026-10-18 at $500
 - **PSA 7**: 10 sales, newest 2026-10-31 at $310
+- **PSA 6**: 5 sales, newest 2026-10-10 at $105
+- **PSA 5**: 1 sale, newest 2026-09-26 at $40
+- **PSA 4**: 2 sales, newest 2026-06-26 at $20
 - **CGC 8.5**: 1 sale, newest 2026-11-24 at $289
 - **CGC 8**: 5 sales, newest 2026-11-10 at $123
+- **CGC 7**: 1 sale, newest 2026-10-23 at $105
 - **BGS 8**: 1 sale, newest 2026-10-08 at $275
+- **CGC 7.5**: 5 sales, newest 2026-08-16 at $35
+- **CGC Authentic**: 1 sale, newest 2026-11-27 at $13
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP50 Arceus Holo
 `arceus-diamond-pearl-black-star-promo-dp50-holo` · checked 2026-12-09 · https://alt.xyz/itm/36e194c0-0eef-45a1-994d-d7fe1e04b3e3/sold
