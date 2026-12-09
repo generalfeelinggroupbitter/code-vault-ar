@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 137658 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 137830 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28953,20 +28953,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $840
 
 ## 2007 Pokémon EX Power Keepers Blaziken #5 Holo
-`blaziken-ex-power-keepers-holo-5` · checked 2026-12-08 · Alt, eBay, Fanatics
+`blaziken-ex-power-keepers-holo-5` · checked 2026-12-09 · Alt, eBay, Fanatics, https://alt.xyz/itm/3deda9d7-ec4f-4c12-bf1c-806fcaf5b23e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $1,952
-- **PSA 9**: 3 sales, newest 2026-11-30 at $252
-- **PSA 8**: 2 sales, newest 2026-10-08 at $350
-- **PSA 7**: 2 sales, newest 2026-11-26 at $89
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,952
+- **PSA 9**: 16 sales, newest 2026-12-03 at $260
+- **PSA 8**: 12 sales, newest 2026-11-07 at $191
+- **PSA 7**: 8 sales, newest 2026-12-01 at $135
+- **PSA 6**: 6 sales, newest 2026-11-25 at $45
+- **PSA 4**: 1 sale, newest 2026-04-11 at $20
+- **PSA 1**: 4 sales, newest 2026-10-31 at $70
+- **CGC 10**: 4 sales, newest 2026-07-26 at $264
+- **CGC 9.5**: 4 sales, newest 2026-10-21 at $600
+- **CGC 9**: 10 sales, newest 2026-08-30 at $40
+- **CGC 8.5**: 3 sales, newest 2026-10-08 at $70
+- **CGC 8**: 3 sales, newest 2026-10-16 at $60
+- **BGS 9.5**: 1 sale, newest 2026-02-16 at $203
+- **BGS 9**: 2 sales, newest 2026-09-13 at $158
+- **CGC 4**: 1 sale, newest 2026-07-18 at $3
+- **CGC 4.5**: 1 sale, newest 2026-07-26 at $10
+- **CGC 6**: 3 sales, newest 2026-11-11 at $59
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $31
+- **CGC Pristine 10**: 4 sales, newest 2026-11-18 at $1,393
 
 ## 2007 Pokémon EX Power Keepers Blaziken #5 Reverse Holo
-`blaziken-ex-power-keepers-reverse-holo-5` · checked 2026-12-08 · eBay, Fanatics
+`blaziken-ex-power-keepers-reverse-holo-5` · checked 2026-12-09 · eBay, Fanatics, https://alt.xyz/itm/b5b52d70-b9b5-4018-bdbb-4193eb4895bc/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-15 at $310
-- **PSA 8**: 2 sales, newest 2026-08-28 at $250
-- **PSA 1**: 2 sales, newest 2026-10-15 at $115
-- **CGC 10**: 1 sale, newest 2026-11-16 at $480
+- **PSA 10**: 14 sales, newest 2026-11-08 at $6,300
+- **PSA 9**: 14 sales, newest 2026-11-12 at $1,250
+- **PSA 8**: 16 sales, newest 2026-10-29 at $405
+- **PSA 7**: 4 sales, newest 2026-10-14 at $330
+- **PSA 6**: 2 sales, newest 2026-11-08 at $102
+- **PSA 5**: 1 sale, newest 2026-10-06 at $85
+- **PSA 1**: 14 sales, newest 2026-10-23 at $125
+- **CGC 10**: 2 sales, newest 2026-11-15 at $480
+- **CGC 9.5**: 1 sale, newest 2026-07-26 at $192
+- **CGC 9**: 3 sales, newest 2026-10-26 at $450
+- **CGC 8.5**: 10 sales, newest 2026-11-15 at $216
+- **CGC 7**: 1 sale, newest 2026-03-24 at $80
+- **BGS 9.5**: 1 sale, newest 2026-08-07 at $1,000
+- **BGS 9**: 1 sale, newest 2026-07-05 at $225
+- **CGC 4.5**: 1 sale, newest 2026-10-14 at $28
+- **CGC 5.5**: 1 sale, newest 2026-11-05 at $90
+- **CGC 6.5**: 1 sale, newest 2026-10-30 at $139
 
 ## 2007 Pokémon EX Power Keepers Cacturne #27 Reverse Holo
 `cacturne-ex-power-keepers-reverse-holo-27` · checked 2026-12-08 · Fanatics
