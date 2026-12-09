@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172376 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172421 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18379,9 +18379,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-05 at $120
 
 ## 2001 Pokémon Japanese The Town on No Map Golduck #021 Holo (Unlimited)
-`golduck-japanese-the-town-on-no-map-holo-21` · checked 2026-12-04 · eBay (3-year)
+`golduck-japanese-the-town-on-no-map-holo-21` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/b8d26ea8-943a-477d-b2e1-fbabd9d39b9d/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-11 at $1,799
+- **CGC 8.5**: 2 sales, newest 2026-10-17 at $48
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $1,799
 
 ## 2001 Pokémon Japanese The Town on No Map Growlithe #014 1st Edition
 `growlithe-japanese-the-town-on-no-map-1st-edition-14` · checked 2026-12-04 · Fanatics Collect
@@ -31236,9 +31237,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-03-03 at $35
 
 ## 2006 Pokémon EX Holon Phantoms Golduck #43 Reverse Holo
-`golduck-ex-holon-phantoms-reverse-holo-43` · checked 2026-12-07 · eBay, Fanatics
+`golduck-ex-holon-phantoms-reverse-holo-43` · checked 2026-12-10 · eBay, Fanatics, https://alt.xyz/itm/7397945a-cf63-490f-80e5-29a87baf9d37/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $10,200
+- **PSA 10**: 5 sales, newest 2026-11-26 at $9,518
+- **PSA 9**: 10 sales, newest 2026-11-15 at $408
+- **PSA 8**: 8 sales, newest 2026-12-06 at $267
+- **PSA 7**: 3 sales, newest 2026-12-08 at $107
+- **PSA 6**: 1 sale, newest 2026-01-10 at $38
+- **PSA 5**: 1 sale, newest 2026-04-23 at $25
+- **PSA 1**: 2 sales, newest 2026-10-22 at $71
+- **CGC 10**: 1 sale, newest 2026-03-13 at $199
+- **CGC 9.5**: 6 sales, newest 2026-09-27 at $141
+- **CGC 9**: 1 sale, newest 2026-03-02 at $78
+- **CGC 8.5**: 3 sales, newest 2026-12-03 at $96
+- **BGS 9**: 2 sales, newest 2026-09-15 at $285
+- **CGC 6.5**: 1 sale, newest 2026-09-04 at $24
+- **PSA Authentic**: 1 sale, newest 2026-03-28 at $1,188
 
 ## 2006 Pokémon EX Holon Phantoms Gyarados #102 Gold Star
 `gyarados-ex-holon-phantoms-gold-star-102` · checked 2026-12-06 · Fanatics, eBay

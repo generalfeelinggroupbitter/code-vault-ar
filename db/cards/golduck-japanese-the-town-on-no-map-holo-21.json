@@ -23,16 +23,29 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-17",
+   "g": "CGC 8.5",
+   "usd": 48,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-10-11",
-   "g": "CGC 10",
-   "usd": 1799.0,
-   "v": "eBay (buy now)"
+   "g": "CGC Pristine 10",
+   "usd": 1799,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "CGC 8.5",
+   "usd": 45,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   }
  ],
  "noSales": [],
  "note": "Japanese The Town on No Map (e-Card), card 021/092. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/b8d26ea8-943a-477d-b2e1-fbabd9d39b9d/sold"
  ],
  "searched": [
   "eBay",
@@ -40,7 +53,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-10",
  "why": "set",
  "story": [
   [
@@ -50,6 +63,44 @@
   [
    "Set",
    "A holo from The Town on No Map, an e-series Japanese set from 2001 with e-Reader dot codes. This is the Unlimited print."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   11
+  ],
+  [
+   "PSA 9",
+   15
+  ],
+  [
+   "PSA 8",
+   3
+  ],
+  [
+   "BGS 9.5",
+   1
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 8.5",
+   3
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   1
   ]
  ]
 }

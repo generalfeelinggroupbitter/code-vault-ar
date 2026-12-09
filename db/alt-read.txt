@@ -4180,3 +4180,5 @@ golbat-ex-delta-species-reverse-holo-43 | ONEREAD-DONE | 2026-12-10 | replaced 1
 golbat-skyridge-reverse-holo-60 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 30 from Alt; pop 20 grades
 goldeen-expedition-reverse-holo-111 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 49 from Alt; pop 25 grades
 goldeen-japanese-the-town-on-no-map-1st-edition-22 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 34 from Alt; pop 15 grades
+golduck-ex-holon-phantoms-reverse-holo-43 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 45 from Alt; pop 25 grades
+golduck-japanese-the-town-on-no-map-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 3 from Alt; pop 9 grades
