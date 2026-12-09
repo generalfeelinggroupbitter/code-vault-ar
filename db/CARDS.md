@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 139777 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 139874 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25465,10 +25465,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $2,760
 
 ## 2005 Pokémon EX Emerald Camerupt ex #92 Holo
-`camerupt-ex-ex-emerald-holo-92` · checked 2026-12-08 · eBay
+`camerupt-ex-ex-emerald-holo-92` · checked 2026-12-09 · eBay, https://alt.xyz/itm/e0cd6823-0394-4dd0-843e-d0eb24c6a603/sold
 
-- **PSA 9**: 1 sale, newest 2025-09-10 at $280
+- **PSA 10**: 3 sales, newest 2026-11-05 at $38,206
+- **PSA 9**: 9 sales, newest 2026-11-24 at $920
+- **PSA 8**: 15 sales, newest 2026-11-18 at $330
+- **PSA 7**: 7 sales, newest 2026-11-04 at $225
+- **PSA 6**: 2 sales, newest 2026-09-13 at $100
+- **PSA 5**: 2 sales, newest 2026-11-20 at $100
+- **PSA 3**: 1 sale, newest 2026-10-27 at $89
+- **PSA 1**: 1 sale, newest 2026-07-22 at $83
 - **CGC 10**: 1 sale, newest 2026-06-05 at $500
+- **CGC 9.5**: 2 sales, newest 2026-08-19 at $189
+- **CGC 9**: 5 sales, newest 2026-11-01 at $360
+- **CGC 8.5**: 2 sales, newest 2026-04-19 at $198
+- **CGC 8**: 1 sale, newest 2026-03-06 at $94
+- **BGS 9**: 2 sales, newest 2026-04-13 at $176
+- **CGC 5.5**: 1 sale, newest 2026-10-07 at $70
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $72
+- **CGC 7.5**: 1 sale, newest 2026-07-11 at $103
+- **SGC 8**: 1 sale, newest 2026-09-02 at $125
 
 ## 2005 Pokémon EX Emerald Claydol #24 Reverse Holo
 `claydol-ex-emerald-reverse-holo-24` · checked 2026-12-08 · eBay
@@ -26742,10 +26758,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-11-19 at $79
 
 ## 2006 Pokémon EX Crystal Guardians Camerupt #3 Reverse Holo
-`camerupt-ex-crystal-guardians-reverse-holo-3` · checked 2026-12-08 · eBay
+`camerupt-ex-crystal-guardians-reverse-holo-3` · checked 2026-12-09 · eBay, https://alt.xyz/itm/16b0c06f-6b0c-433a-b74b-8fc684eeca8d/sold
 
-- **PSA 10**: 1 sale, newest 2025-10-08 at $250
-- **PSA 9**: 1 sale, newest 2026-03-22 at $80
+- **PSA 10**: 4 sales, newest 2026-10-27 at $7,500
+- **PSA 9**: 10 sales, newest 2026-11-08 at $233
+- **PSA 8**: 9 sales, newest 2026-10-07 at $68
+- **PSA 7**: 2 sales, newest 2026-10-10 at $100
+- **CGC 10**: 4 sales, newest 2026-08-21 at $150
+- **CGC 9.5**: 2 sales, newest 2026-10-27 at $145
+- **CGC 9**: 3 sales, newest 2026-11-08 at $78
+- **CGC 8.5**: 3 sales, newest 2026-09-20 at $23
+- **CGC 8**: 1 sale, newest 2026-05-27 at $22
+- **CGC 7**: 1 sale, newest 2026-01-19 at $16
+- **CGC 7.5**: 3 sales, newest 2026-11-22 at $26
+- **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $725
 
 ## 2006 Pokémon EX Crystal Guardians Celebi Gold Star #100
 `celebi-ex-crystal-guardians-gold-star-100` · checked 2026-12-06 · eBay, Alt, Heritage, Fanatics

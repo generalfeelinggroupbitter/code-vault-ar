@@ -3687,3 +3687,5 @@ butterfree-legendary-collection-reverse-holo-21 | ONEREAD-DONE | 2026-12-09 | re
 cacnea-ex-crystal-guardians-reverse-holo-47 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 57 from Alt; pop 20 grades
 cacturne-ex-ex-emerald-holo-91 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 56 from Alt; pop 31 grades
 cacturne-ex-power-keepers-reverse-holo-27 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 25 from Alt; pop 22 grades
+camerupt-ex-crystal-guardians-reverse-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 43 from Alt; pop 25 grades
+camerupt-ex-ex-emerald-holo-92 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 56 from Alt; pop 31 grades
