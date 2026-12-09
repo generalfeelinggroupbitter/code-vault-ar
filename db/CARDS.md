@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 156389 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 156500 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24595,9 +24595,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-16 at $138
 
 ## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Holo
-`delcatty-ex-ruby-sapphire-holo-5` · checked 2026-12-05 · -
+`delcatty-ex-ruby-sapphire-holo-5` · checked 2026-12-10 · https://alt.xyz/itm/be63c87b-a65c-4461-bc33-61e88b27d993/sold
 
-- **PSA 10**: 1 sale, newest 2025-03-01 at $250
+- **PSA 10**: 10 sales, newest 2026-09-23 at $2,956
+- **PSA 9**: 14 sales, newest 2026-11-22 at $180
+- **PSA 8**: 15 sales, newest 2026-11-07 at $178
+- **PSA 7**: 7 sales, newest 2026-11-29 at $51
+- **PSA 6**: 2 sales, newest 2026-12-07 at $40
+- **PSA 5**: 1 sale, newest 2026-05-22 at $18
+- **CGC 10**: 7 sales, newest 2026-06-06 at $250
+- **CGC 9.5**: 3 sales, newest 2026-11-03 at $92
+- **CGC 9**: 5 sales, newest 2026-10-11 at $103
+- **CGC 8.5**: 2 sales, newest 2026-09-14 at $64
+- **CGC 8**: 1 sale, newest 2026-11-11 at $33
+- **CGC 7**: 2 sales, newest 2026-09-06 at $24
+- **BGS 9**: 1 sale, newest 2026-05-10 at $60
+- **CGC 5.5**: 1 sale, newest 2026-11-10 at $13
+- **CGC 6**: 2 sales, newest 2026-11-11 at $13
+- **CGC Authentic**: 1 sale, newest 2026-06-18 at $40
 
 ## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Reverse Holo
 `delcatty-ex-ruby-sapphire-reverse-holo-5` · checked 2026-12-05 · -
@@ -31473,9 +31488,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-08-05 at $416
 
 ## 2007 Pokémon EX Power Keepers Delcatty #8 Reverse Holo
-`delcatty-ex-power-keepers-reverse-holo-8` · checked 2026-12-08 · eBay
+`delcatty-ex-power-keepers-reverse-holo-8` · checked 2026-12-10 · eBay, https://alt.xyz/itm/771888fc-39c6-4baf-bbf0-1136ec26fbc9/sold
 
-- **PSA 9**: 2 sales, newest 2026-05-01 at $100
+- **PSA 10**: 1 sale, newest 2026-02-04 at $750
+- **PSA 9**: 16 sales, newest 2026-10-08 at $380
+- **PSA 8**: 5 sales, newest 2026-10-28 at $108
+- **PSA 7**: 1 sale, newest 2026-06-28 at $37
+- **PSA 6**: 1 sale, newest 2026-10-08 at $50
+- **CGC 10**: 3 sales, newest 2026-10-14 at $800
+- **CGC 9**: 3 sales, newest 2026-11-01 at $88
+- **CGC 8.5**: 1 sale, newest 2026-07-29 at $20
+- **BGS 9**: 3 sales, newest 2026-11-05 at $450
+- **BGS 8.5**: 1 sale, newest 2026-11-15 at $78
+- **CGC Authentic**: 4 sales, newest 2026-10-17 at $20
+- **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $192
 
 ## 2007 Pokémon EX Power Keepers Drake's Stadium #72 Reverse Holo
 `drake-s-stadium-ex-power-keepers-reverse-holo-72` · checked 2026-12-08 · eBay

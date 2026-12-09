@@ -3911,3 +3911,5 @@ dark-vaporeon-legendary-collection-holo-9 | MACHINE-FAIL | 2026-12-10 | no exact
 darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2007 Pokemon Shining Darkness Japanese 1st Edition Darkrai Lv X
 deck-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+delcatty-ex-power-keepers-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 40 from Alt; pop 24 grades
+delcatty-ex-ruby-sapphire-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 73 from Alt; pop 30 grades
