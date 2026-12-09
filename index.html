@@ -2501,7 +2501,12 @@ $("scrim").addEventListener("click", closeSheets);
 // add a slab: pick both scans at once; the label is read for you (grader, grade, cert, card) and front/back are sorted
 let addFront = null, addBack = null, addRead = null, addTok = 0;
 const showPrev = (img, f) => { const im = $(img); if (im.src && im.src.startsWith("blob:")) URL.revokeObjectURL(im.src); if (f) { im.src = URL.createObjectURL(f); im.hidden = false; } else { im.hidden = true; im.removeAttribute("src"); } };
-function addSync() { showPrev("aFrontPrev", addFront); showPrev("aBackPrev", addBack); $("aPicks").hidden = !addFront; $("aSwap").hidden = !(addFront && addBack); $("aBothBtn").classList.toggle("small", !!addFront); $("addSave").disabled = !addFront; $("aCrops").hidden = !addFront; $("aCropB").hidden = !addBack; }
+// 9 Dec 22:18 (owner): "the add slab thing will be grey until the thing has been read": Add slab stays grey while the label is read and the comps are looked up
+let addPhase = "", addComps = null;
+function addBtn() { const b = $("addSave"); if (!b || b.textContent === "Saving…") return; const manual = addPhase === "none" && $("aName").value.trim() && $("aName").value.trim() !== "My slab";
+  b.disabled = !addFront || addPhase === "reading" || addPhase === "comps" || (addPhase === "none" && !manual) || !addPhase;
+  b.textContent = addPhase === "reading" ? "Reading label…" : addPhase === "comps" ? "Finding comps…" : addPhase === "none" && !manual ? "Type the card name" : "Add slab"; }
+function addSync() { showPrev("aFrontPrev", addFront); showPrev("aBackPrev", addBack); $("aPicks").hidden = !addFront; $("aSwap").hidden = !(addFront && addBack); $("aBothBtn").classList.toggle("small", !!addFront); addBtn(); $("aCrops").hidden = !addFront; $("aCropB").hidden = !addBack; }
 async function readScan(file) {   // Claude reads one photo's label through the scan service
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
   const k = Math.min(1, 1568 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
@@ -2522,19 +2527,24 @@ function detectShow(state, L) {
 let addDetecting = null;
 function addDetect() { return (addDetecting = addDetect0().finally(() => { addDetecting = null; })); }
 async function addDetect0() {
-  const tok = ++addTok; addRead = null; detectShow("busy");
+  const tok = ++addTok; addRead = null; addComps = null; addPhase = "reading"; addBtn(); detectShow("busy");
   const files = [addFront, addBack].filter(Boolean), reads = await Promise.all(files.map(readScan)); if (tok !== addTok) return;
   // the side with a readable label (name or grade) is the front; graders print the label on the front
   const score = (o) => (o && !o.none ? (o.name ? 2 : 0) + (o.grade ? 2 : 0) + (o.cert ? 1 : 0) : 0);
   if (files.length === 2 && score(reads[1]) > score(reads[0])) { [addFront, addBack] = [addBack, addFront]; reads.reverse(); addSync(); }
   const o = reads.find((x) => score(x) > 0);
-  if (!o) { detectShow("none"); return; }
+  if (!o) { addPhase = "none"; addBtn(); detectShow("none"); return; }
   const L = visionL(o); if (!L.cert) { const other = reads.find((x) => x && x !== o && x.cert); if (other) L.cert = String(other.cert).replace(/\D/g, ""); }   // some slabs print the cert on the back
   addRead = L; const nm = (L.full || L.name || "").replace(/\s+/g, " ").trim();
   $("aName").value = nm ? nm.replace(/\b([A-Z])([A-Z']+)\b/g, (m, a2, b2) => a2 + b2.toLowerCase()) : $("aName").value;
   $("aGrader").value = L.grader || ""; $("aGrade").value = L.grade || ""; $("aCert").value = L.cert || "";
   detectShow("ok", L);
+  addPhase = "comps"; addBtn();
+  try { const r = await Promise.race([dbFind(L), new Promise((ok) => setTimeout(() => ok(null), 12000))]); if (tok !== addTok) return; addComps = r;
+    const d = $("aDetect"), m = document.createElement("small"); m.className = "dcomps"; m.textContent = r && r.sales && r.sales.length ? "Comps found · " + r.sales.length + " sales" : "New card · its comps are checked tonight"; const tx = d.querySelector("div"); if (tx) tx.append(document.createElement("br"), m); } catch (e) {}
+  if (tok === addTok) { addPhase = "ready"; addBtn(); }
 }
+$("aName").addEventListener("input", addBtn);
 $("aBoth").addEventListener("change", () => { const fs = [...$("aBoth").files]; if (!fs.length) return; addFront = fs[0]; addBack = fs[1] || null; addSync(); addDetect(); $("aBoth").value = ""; });
 $("aFront").addEventListener("change", () => { const f = $("aFront").files[0]; if (!f) return; addFront = f; addSync(); addDetect(); });
 $("aBack").addEventListener("change", () => { const f = $("aBack").files[0]; if (!f) return; addBack = f; addSync(); if (!addRead) addDetect(); });
@@ -2572,7 +2582,7 @@ $("crDone").addEventListener("click", async () => {
 })();
 $("addBackBtn").addEventListener("click", () => $("addCancel").click());
 function openAdd(cert, name) {
-  addFront = addBack = null; addRead = null; addTok++; addSync(); $("aDetect").hidden = true; $("aMore").open = false;
+  addFront = addBack = null; addRead = null; addComps = null; addPhase = ""; addTok++; addSync(); $("aDetect").hidden = true; $("aMore").open = false;
   $("aFront").value = $("aBack").value = $("aBoth").value = ""; $("aName").value = name || ""; $("aCert").value = cert || ""; $("aGrader").value = $("aGrade").value = "";
   $("vault").hidden = true; info.hidden = true; $("addSheet").hidden = false; $("addSheet").scrollTop = 0;   // a full page of its own (owner, 8 Dec 2026)
 }
@@ -2612,10 +2622,11 @@ $("addSave").addEventListener("click", async () => {
     if (!back) { try { back = await autoBack(addFront, name, cert); auto = !!back; } catch (e) { back = null; } }
     const s = { id: "s" + Date.now(), name, cert, autoBack: auto, front: await shrink(addFront, 1100), back, created: Date.now(),
       info: { grader, grade, cert, lines: addRead ? addRead.lines : [], pending: true } };
+    if (addComps) { try { applyResearch(s, addComps); } catch (e) {} }   // the comps found while adding go in at once
     try { await store.put(s); } catch (e) { toast("Added for now (this browser can't save it)"); }
     if (GO === "add") { toast("Added to your vault"); const r = autoResearch(s).catch(() => {}); await Promise.race([r, new Promise((ok) => setTimeout(ok, 5000))]); location.replace("case.html"); return; }   // back to the case, where it now shows
     slabs.push(s); closeSheets(); selectSlab(s.id); toast("Added. Scanning for sales and history…"); autoResearch(s).then((ok) => toast(ok ? "Found it. Market data loaded" : "Added. No public sales found yet"));
-  } finally { btn.disabled = false; btn.textContent = "Add slab"; }
+  } finally { btn.textContent = "Add slab"; addBtn(); }
 });
 
 /* ---------- Camera + hand tracking ---------- */
