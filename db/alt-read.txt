@@ -3856,3 +3856,5 @@ dark-gyarados-japanese-rocket-130-holo | ONEREAD-DONE | 2026-12-10 | replaced 53
 dark-houndoom-ex-team-rocket-returns-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 100 from Alt; pop 36 grades
 dark-houndoom-japanese-neo-destiny-holo-229 | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 78 from Alt; pop 21 grades
 dark-houndoom-neo-destiny-unlimited-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 126 from Alt; pop 38 grades
+dark-hypno-ex-team-rocket-returns-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 87 from Alt; pop 31 grades
+dark-jolteon-japanese-rocket-135 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 126 from Alt; pop 33 grades
