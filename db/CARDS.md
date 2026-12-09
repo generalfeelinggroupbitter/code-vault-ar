@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 157381 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 157628 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36281,14 +36281,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-05-18 at $108
 
 ## 2022 Pokémon Japanese VSTAR Universe Deoxys VMAX #222/172 SAR
-`deoxys-vmax-sar-japanese-vstar-universe-222` · checked 2026-12-07 · -
+`deoxys-vmax-sar-japanese-vstar-universe-222` · checked 2026-12-10 · https://alt.xyz/itm/24ca17b5-5def-467d-bc8b-d851fc649b9d/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $92
+- **PSA 10**: 16 sales, newest 2026-12-05 at $66
+- **PSA 9**: 14 sales, newest 2026-10-07 at $32
+- **PSA 8**: 1 sale, newest 2026-07-09 at $50
+- **PSA 7**: 1 sale, newest 2025-12-20 at $21
+- **PSA 6**: 1 sale, newest 2026-04-12 at $14
+- **CGC 10**: 15 sales, newest 2026-12-06 at $12
+- **CGC 9.5**: 6 sales, newest 2026-11-11 at $28
+- **CGC 9**: 14 sales, newest 2026-11-10 at $9
+- **CGC 8.5**: 5 sales, newest 2026-11-10 at $5
+- **CGC 8**: 3 sales, newest 2026-06-18 at $25
+- **BGS 10**: 14 sales, newest 2026-11-15 at $98
+- **BGS 9.5**: 16 sales, newest 2026-10-18 at $29
+- **BGS 9**: 3 sales, newest 2026-10-18 at $20
+- **BGS Black Label 10**: 12 sales, newest 2026-11-29 at $690
+- **CGC Authentic**: 1 sale, newest 2026-06-30 at $25
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $42
+- **SGC 10**: 1 sale, newest 2026-04-25 at $30
 
 ## 2022 Pokémon Japanese VSTAR Universe Deoxys VSTAR #223/172 SAR
-`deoxys-vstar-sar-japanese-vstar-universe-223` · checked 2026-12-07 · -
+`deoxys-vstar-sar-japanese-vstar-universe-223` · checked 2026-12-10 · https://alt.xyz/itm/071a54af-776d-4a2e-921b-df0121109f2c/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $76
+- **PSA 10**: 16 sales, newest 2026-12-08 at $69
+- **PSA 9**: 16 sales, newest 2026-12-06 at $30
+- **PSA 8**: 3 sales, newest 2026-11-11 at $21
+- **CGC 10**: 16 sales, newest 2026-12-06 at $40
+- **CGC 9.5**: 4 sales, newest 2026-07-19 at $34
+- **CGC 9**: 15 sales, newest 2026-09-10 at $25
+- **CGC 8.5**: 5 sales, newest 2026-10-18 at $11
+- **CGC 8**: 2 sales, newest 2026-10-25 at $14
+- **BGS 10**: 5 sales, newest 2026-07-08 at $47
+- **BGS 9.5**: 7 sales, newest 2026-07-26 at $50
+- **BGS 9**: 1 sale, newest 2026-08-16 at $40
+- **BGS Black Label 10**: 1 sale, newest 2026-03-18 at $1,008
+- **CGC 7.5**: 1 sale, newest 2026-03-01 at $13
+- **CGC Authentic**: 5 sales, newest 2026-09-22 at $20
+- **CGC Pristine 10**: 13 sales, newest 2026-12-03 at $76
 
 ## 2022 Pokémon Japanese VSTAR Universe Entei V #213/172 SAR
 `entei-v-sar-japanese-vstar-universe-213` · checked 2026-12-07 · -
