@@ -3965,3 +3965,5 @@ dugtrio-expedition-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the
 dugtrio-expedition-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 38 from Alt; pop 23 grades
 dugtrio-japanese-topsun-blue-back-51 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 16 from Alt; pop 11 grades
 dunsparce-ex-legend-maker-reverse-holo-31 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 46 from Alt; pop 18 grades
+dusclops-ex-crystal-guardians-reverse-holo-17 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 42 from Alt; pop 27 grades
+dusclops-ex-ex-emerald-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 73 from Alt; pop 35 grades

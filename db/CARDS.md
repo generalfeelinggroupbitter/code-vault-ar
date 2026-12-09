@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 159932 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 160045 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27605,9 +27605,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-30 at $1,500
 
 ## 2005 Pokémon EX Emerald Dusclops ex #94 Holo
-`dusclops-ex-ex-emerald-holo-94` · checked 2026-12-08 · eBay
+`dusclops-ex-ex-emerald-holo-94` · checked 2026-12-10 · eBay, https://alt.xyz/itm/88cadb99-786f-4952-a48b-3877a863db40/sold
 
-- **PSA 8**: 1 sale, newest 2025-09-27 at $150
+- **PSA 10**: 3 sales, newest 2026-11-01 at $14,400
+- **PSA 9**: 15 sales, newest 2026-11-29 at $560
+- **PSA 8**: 14 sales, newest 2026-11-30 at $300
+- **PSA 7**: 7 sales, newest 2026-11-26 at $267
+- **PSA 6**: 4 sales, newest 2026-10-05 at $200
+- **PSA 3**: 1 sale, newest 2026-04-19 at $53
+- **PSA 1**: 5 sales, newest 2026-08-24 at $75
+- **CGC 10**: 7 sales, newest 2026-10-19 at $1,499
+- **CGC 9.5**: 1 sale, newest 2026-11-29 at $277
+- **CGC 9**: 8 sales, newest 2026-11-01 at $276
+- **CGC 8.5**: 3 sales, newest 2026-08-04 at $185
+- **CGC 8**: 2 sales, newest 2026-09-10 at $139
+- **BGS 9**: 1 sale, newest 2026-09-29 at $435
+- **BGS 8.5**: 2 sales, newest 2026-12-01 at $245
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $118
 
 ## 2005 Pokémon EX Emerald Duskull #46 Reverse Holo
 `duskull-ex-emerald-reverse-holo-46` · checked 2026-12-08 · eBay
@@ -29174,10 +29188,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-28 at $300
 
 ## 2006 Pokémon EX Crystal Guardians Dusclops #17 Reverse Holo
-`dusclops-ex-crystal-guardians-reverse-holo-17` · checked 2026-12-08 · eBay
+`dusclops-ex-crystal-guardians-reverse-holo-17` · checked 2026-12-10 · eBay, https://alt.xyz/itm/5d7fc947-098a-493f-950e-ad4e0e1a8414/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-16 at $1,200
-- **PSA 9**: 1 sale, newest 2026-04-18 at $170
+- **PSA 10**: 6 sales, newest 2026-09-08 at $3,200
+- **PSA 9**: 15 sales, newest 2026-11-21 at $226
+- **PSA 8**: 8 sales, newest 2026-10-04 at $125
+- **PSA 7**: 2 sales, newest 2026-09-30 at $60
+- **CGC 10**: 6 sales, newest 2026-08-24 at $140
+- **CGC 9**: 2 sales, newest 2026-09-23 at $95
+- **CGC 8.5**: 2 sales, newest 2026-10-06 at $69
+- **CGC 8**: 1 sale, newest 2026-11-05 at $75
 
 ## 2006 Pokémon EX Crystal Guardians Duskull #51 Reverse Holo
 `duskull-ex-crystal-guardians-reverse-holo-51` · checked 2026-12-08 · eBay, Fanatics
