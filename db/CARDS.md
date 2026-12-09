@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 145155 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 145350 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27217,10 +27217,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-16 at $13,100
 
 ## 2006 Pokémon EX Crystal Guardians Charmeleon #29 Reverse Holo
-`charmeleon-ex-crystal-guardians-reverse-holo-29` · checked 2026-12-08 · Fanatics, eBay
+`charmeleon-ex-crystal-guardians-reverse-holo-29` · checked 2026-12-09 · Fanatics, eBay, https://alt.xyz/itm/f185bf40-ba6d-40a9-8ef8-1a5f25275fde/sold
 
-- **PSA 9**: 1 sale, newest 2025-10-28 at $120
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $59
+- **PSA 10**: 5 sales, newest 2026-09-24 at $15,120
+- **PSA 9**: 16 sales, newest 2026-12-07 at $425
+- **PSA 8**: 14 sales, newest 2026-11-08 at $480
+- **PSA 7**: 6 sales, newest 2026-09-23 at $140
+- **PSA 6**: 4 sales, newest 2026-10-19 at $150
+- **PSA 5**: 2 sales, newest 2026-08-31 at $49
+- **PSA 1**: 7 sales, newest 2026-11-18 at $170
+- **CGC 10**: 2 sales, newest 2026-11-22 at $1,890
+- **CGC 9**: 5 sales, newest 2026-11-02 at $243
+- **CGC 8.5**: 2 sales, newest 2026-11-09 at $204
+- **CGC 8**: 1 sale, newest 2026-06-28 at $77
+- **CGC 5.5**: 1 sale, newest 2026-10-06 at $50
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $59
 
 ## 2006 Pokémon EX Crystal Guardians Charmeleon #30 Reverse Holo
 `charmeleon-ex-crystal-guardians-reverse-holo-30` · checked 2026-12-08 · eBay, Alt, Fanatics
@@ -36490,11 +36501,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-05 at $148
 
 ## Pokémon SV Black Star Promo #044 Charmander
-`charmander-sv-black-star-promo-044-holo` · checked 2026-12-07 · -
+`charmander-sv-black-star-promo-044-holo` · checked 2026-12-09 · https://alt.xyz/itm/2ddd44e6-301b-4338-8451-96f98258619c/sold
 > ⚠️ PSA 10 has two price groups ($405 to $4,550): probably two different cards or versions mixed; check and split
 
-- **PSA 10**: 6 sales, newest 2026-12-05 at $405
-- **PSA 9**: 3 sales, newest 2026-12-06 at $141
+- **PSA 10**: 12 sales, newest 2026-12-04 at $4,550
+- **PSA 9**: 15 sales, newest 2026-12-06 at $172
+- **PSA 8**: 14 sales, newest 2026-12-02 at $195
+- **PSA 7**: 14 sales, newest 2026-12-06 at $138
+- **PSA 6**: 5 sales, newest 2026-05-09 at $220
+- **PSA 5**: 1 sale, newest 2025-12-18 at $71
+- **PSA 3**: 1 sale, newest 2026-09-24 at $153
+- **PSA 1**: 1 sale, newest 2026-03-29 at $444
+- **CGC 10**: 11 sales, newest 2026-11-16 at $565
+- **CGC 9.5**: 5 sales, newest 2026-11-15 at $162
+- **CGC 9**: 15 sales, newest 2026-11-09 at $165
+- **CGC 8.5**: 13 sales, newest 2026-11-29 at $66
+- **CGC 8**: 2 sales, newest 2026-05-28 at $119
+- **BGS 9**: 3 sales, newest 2026-10-28 at $240
+- **BGS 8.5**: 3 sales, newest 2026-07-28 at $103
+- **CGC 7.5**: 1 sale, newest 2026-07-26 at $129
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $138
+- **Factory Sealed**: 13 sales, newest 2026-12-07 at $140
+- **PSA 8.5**: 6 sales, newest 2026-10-21 at $225
+- **SGC 10**: 1 sale, newest 2026-04-24 at $1,650
+- **SGC 8.5**: 1 sale, newest 2026-03-09 at $130
+- **SGC 9.5**: 2 sales, newest 2026-09-29 at $175
 
 ## Pokémon SV Black Star Promo #046 Bulbasaur
 `bulbasaur-sv-black-star-promo-046-holo` · checked 2026-12-09 · https://alt.xyz/itm/2280e0e2-4171-4774-aacc-620d67bef217/sold
