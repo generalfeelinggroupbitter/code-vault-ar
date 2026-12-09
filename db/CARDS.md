@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 139963 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 140099 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25840,11 +25840,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-07-17 at $115
 
 ## 2005 Pokémon EX Unseen Forces Celebi ex #117 Holo
-`celebi-ex-ex-unseen-forces-holo-117` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`celebi-ex-ex-unseen-forces-holo-117` · checked 2026-12-09 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/2877d6a9-128b-46a5-9808-8d0340e6be80/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $5,520
-- **PSA 6**: 2 sales, newest 2026-11-30 at $1,260
+- **PSA 10**: 4 sales, newest 2026-12-03 at $126,000
+- **PSA 9**: 14 sales, newest 2026-11-22 at $5,520
+- **PSA 8**: 11 sales, newest 2026-11-30 at $3,350
+- **PSA 7**: 14 sales, newest 2026-11-10 at $1,900
+- **PSA 6**: 15 sales, newest 2026-12-07 at $1,800
+- **PSA 5**: 15 sales, newest 2026-12-07 at $1,450
+- **PSA 4**: 6 sales, newest 2026-09-25 at $800
+- **PSA 3**: 3 sales, newest 2026-10-20 at $1,000
+- **PSA 2**: 5 sales, newest 2026-09-04 at $500
+- **PSA 1**: 8 sales, newest 2026-11-28 at $450
+- **CGC 10**: 8 sales, newest 2026-11-02 at $8,988
+- **CGC 9.5**: 1 sale, newest 2026-09-16 at $4,000
+- **CGC 9**: 1 sale, newest 2026-08-31 at $2,000
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $2,070
+- **CGC 8**: 1 sale, newest 2026-11-01 at $1,635
+- **BGS 9.5**: 4 sales, newest 2026-10-29 at $9,900
+- **BGS 9**: 4 sales, newest 2026-09-19 at $2,800
+- **BGS 8.5**: 8 sales, newest 2026-12-03 at $1,860
+- **BGS 8**: 4 sales, newest 2026-07-29 at $911
+- **CGC 5**: 1 sale, newest 2026-09-05 at $635
 - **CGC 5.5**: 1 sale, newest 2026-11-11 at $750
+- **CGC 6.5**: 3 sales, newest 2026-11-28 at $612
+- **CGC 7.5**: 2 sales, newest 2026-12-07 at $1,500
+- **CGC Authentic**: 1 sale, newest 2026-02-21 at $324
+- **PSA Authentic**: 2 sales, newest 2026-07-26 at $378
+- **SGC 8**: 1 sale, newest 2026-01-11 at $700
 
 ## 2005 Pokémon EX Unseen Forces Chansey #20 Reverse Holo
 `chansey-ex-unseen-forces-reverse-holo-20` · checked 2026-12-06 · eBay, Goldin, Heritage
@@ -30156,11 +30179,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-21 at $49
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Celebi Holo
-`celebi-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`celebi-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-09 · https://alt.xyz/itm/9cafb19d-2348-4148-a529-1fbb0722984e/sold
 
-- **PSA 10**: 22 sales, newest 2026-12-01 at $660
-- **PSA 9**: 11 sales, newest 2026-11-29 at $119
+- **PSA 10**: 16 sales, newest 2026-12-01 at $660
+- **PSA 9**: 14 sales, newest 2026-11-29 at $119
 - **PSA 8**: 3 sales, newest 2026-09-22 at $90
+- **PSA 6**: 1 sale, newest 2026-06-13 at $22
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Electivire Lv.X 1st Edition Holo
 `electivire-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -

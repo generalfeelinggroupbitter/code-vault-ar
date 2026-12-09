@@ -3695,3 +3695,5 @@ cascoon-ex-legend-maker-reverse-holo-30 | ONEREAD-DONE | 2026-12-09 | replaced 2
 caterpie-japanese-topsun-blue-back-10 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 12 from Alt; pop 21 grades
 caterpie-japanese-topsun-green-back-10 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 4 from Alt; pop 9 grades
 caterpie-japanese-vending-series-1-10 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 21 from Alt; pop 16 grades
+celebi-ex-ex-unseen-forces-holo-117 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 142 from Alt; pop 43 grades
+celebi-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-09 | replaced 36 sales of the last 12 months with 34 from Alt; pop 10 grades
