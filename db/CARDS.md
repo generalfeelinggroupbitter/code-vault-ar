@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 161028 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 161060 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6405,15 +6405,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-09-05 at $750
 
 ## 1998 Pokémon Japanese Vending Series 1 Eevee #133
-`eevee-japanese-vending-series-1-133` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`eevee-japanese-vending-series-1-133` · checked 2026-12-10 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/e63165f1-615b-4a99-9508-ac8a4ef61d4e/sold
 
-- **PSA 10**: 36 sales, newest 2026-11-14 at $1,300
-- **PSA 9**: 18 sales, newest 2026-12-03 at $299
-- **PSA 8**: 10 sales, newest 2026-11-21 at $133
-- **PSA 7**: 3 sales, newest 2026-09-12 at $117
-- **PSA 6**: 1 sale, newest 2026-11-30 at $62
-- **CGC 9.5**: 1 sale, newest 2026-03-01 at $119
-- **CGC 7**: 1 sale, newest 2026-10-08 at $70
+- **PSA 10**: 17 sales, newest 2026-12-05 at $1,190
+- **PSA 9**: 16 sales, newest 2026-12-08 at $257
+- **PSA 8**: 9 sales, newest 2026-11-21 at $133
+- **PSA 7**: 5 sales, newest 2026-09-12 at $117
+- **PSA 6**: 2 sales, newest 2026-11-29 at $62
+- **PSA 5**: 3 sales, newest 2026-12-03 at $38
+- **PSA 4**: 2 sales, newest 2026-11-10 at $70
+- **BGS 8.5**: 1 sale, newest 2025-12-22 at $59
+- **PSA 8.5**: 1 sale, newest 2026-05-10 at $82
 
 ## 1998 Pokémon Japanese Vending Series 1 Lickitung #108
 `lickitung-japanese-vending-series-1-108` · checked 2026-12-04 · Fanatics, eBay (3-year)
@@ -18019,11 +18021,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-08-02 at $8
 
 ## 2001 Pokémon Japanese The Town on No Map Eevee #058 1st Edition
-`eevee-japanese-the-town-on-no-map-1st-edition-58` · checked 2026-12-04 · Fanatics Collect
+`eevee-japanese-the-town-on-no-map-1st-edition-58` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/9618ab05-08ba-4eb7-89c7-1a7baea71179/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-20 at $570
-- **PSA 9**: 2 sales, newest 2026-11-20 at $99
-- **CGC Pristine 10**: 1 sale, newest 2026-11-14 at $350
+- **PSA 10**: 15 sales, newest 2026-11-20 at $570
+- **PSA 9**: 11 sales, newest 2026-12-04 at $64
+- **PSA 8**: 3 sales, newest 2026-10-11 at $75
+- **PSA 7**: 3 sales, newest 2026-09-06 at $38
+- **CGC 10**: 8 sales, newest 2026-12-06 at $113
+- **CGC 9.5**: 1 sale, newest 2026-10-13 at $223
+- **CGC 9**: 5 sales, newest 2026-09-20 at $35
+- **CGC 8.5**: 1 sale, newest 2026-03-22 at $29
+- **BGS 9.5**: 1 sale, newest 2026-06-21 at $198
+- **BGS 9**: 1 sale, newest 2026-04-05 at $55
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-11-14 at $350
 
 ## 2001 Pokémon Japanese The Town on No Map Electrode #036 Holo (Unlimited)
 `electrode-japanese-the-town-on-no-map-holo-36` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
