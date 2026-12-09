@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 139513 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 139701 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21392,10 +21392,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2025-12-09 at $635
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Butterfree #21/110
-`butterfree-legendary-collection-reverse-holo-21` · checked 2026-12-04 · Fanatics, Goldin
+`butterfree-legendary-collection-reverse-holo-21` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/7a44fef3-6ad6-4ef9-9fb4-7bade3644ca3/sold
 
-- **PSA 5**: 1 sale, newest 2023-12-22 at $33
-- **CGC 9**: 1 sale, newest 2026-11-30 at $384
+- **PSA 10**: 13 sales, newest 2026-12-03 at $24,738
+- **PSA 9**: 14 sales, newest 2026-11-27 at $1,199
+- **PSA 8**: 16 sales, newest 2026-12-07 at $465
+- **PSA 7**: 16 sales, newest 2026-11-08 at $360
+- **PSA 6**: 13 sales, newest 2026-11-27 at $350
+- **PSA 5**: 7 sales, newest 2026-11-19 at $270
+- **PSA 4**: 6 sales, newest 2026-09-17 at $300
+- **PSA 2**: 1 sale, newest 2026-08-13 at $250
+- **PSA 1**: 5 sales, newest 2026-10-11 at $300
+- **CGC 10**: 2 sales, newest 2026-07-12 at $1,140
+- **CGC 9.5**: 4 sales, newest 2026-10-22 at $1,288
+- **CGC 9**: 6 sales, newest 2026-11-29 at $384
+- **CGC 8.5**: 7 sales, newest 2026-10-04 at $480
+- **CGC 8**: 5 sales, newest 2026-11-16 at $379
+- **CGC 7**: 4 sales, newest 2026-10-12 at $560
+- **BGS 9**: 1 sale, newest 2026-07-28 at $455
+- **BGS 8.5**: 4 sales, newest 2026-11-14 at $518
+- **BGS 8**: 1 sale, newest 2026-01-03 at $135
+- **CGC 6**: 2 sales, newest 2026-12-05 at $200
+- **CGC 6.5**: 2 sales, newest 2026-06-23 at $140
+- **CGC 7.5**: 4 sales, newest 2026-10-22 at $470
+- **CGC Authentic**: 2 sales, newest 2026-02-22 at $110
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Charizard #3/110
 `charizard-legendary-collection-reverse-holo-3` · checked 2026-12-04 · Fanatics, Heritage, Goldin
@@ -26686,10 +26706,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-03-06 at $60
 
 ## 2006 Pokémon EX Crystal Guardians Cacnea #47 Reverse Holo
-`cacnea-ex-crystal-guardians-reverse-holo-47` · checked 2026-12-08 · eBay, Fanatics
+`cacnea-ex-crystal-guardians-reverse-holo-47` · checked 2026-12-09 · eBay, Fanatics, https://alt.xyz/itm/f060f0f7-76ba-4bad-b33d-153c6fb3bf42/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-18 at $1,050
-- **CGC 10**: 1 sale, newest 2026-11-30 at $198
+- **PSA 10**: 15 sales, newest 2026-11-01 at $2,520
+- **PSA 9**: 16 sales, newest 2026-10-25 at $271
+- **PSA 8**: 4 sales, newest 2026-11-01 at $87
+- **PSA 7**: 2 sales, newest 2026-10-06 at $30
+- **PSA 5**: 1 sale, newest 2026-04-11 at $30
+- **CGC 10**: 4 sales, newest 2026-11-29 at $198
+- **CGC 9**: 7 sales, newest 2026-11-08 at $48
+- **CGC 8.5**: 2 sales, newest 2026-03-26 at $30
+- **CGC 4.5**: 1 sale, newest 2026-06-12 at $19
+- **CGC 5**: 1 sale, newest 2026-09-06 at $16
+- **CGC Authentic**: 2 sales, newest 2026-12-02 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-05-10 at $350
 
 ## 2006 Pokémon EX Crystal Guardians Camerupt #3 Holo
 `camerupt-ex-crystal-guardians-holo-3` · checked 2026-12-08 · eBay
