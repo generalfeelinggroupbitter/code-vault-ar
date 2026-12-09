@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 152873 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 153036 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25420,16 +25420,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-07-15 at $62
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Marowak #7 Holo
-`dark-marowak-ex-team-rocket-returns-holo-7` · checked 2026-12-06 · -
+`dark-marowak-ex-team-rocket-returns-holo-7` · checked 2026-12-10 · https://alt.xyz/itm/ae0b100f-3c58-4e33-9c52-ea42f63db25f/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-12 at $1,600
-- **PSA 9**: 1 sale, newest 2025-12-11 at $135
-- **CGC 10**: 1 sale, newest 2026-03-27 at $239
+- **PSA 10**: 8 sales, newest 2026-11-08 at $3,000
+- **PSA 9**: 15 sales, newest 2026-11-26 at $276
+- **PSA 8**: 14 sales, newest 2026-10-29 at $263
+- **PSA 7**: 6 sales, newest 2026-10-02 at $115
+- **PSA 6**: 3 sales, newest 2026-10-18 at $115
+- **PSA 1**: 1 sale, newest 2026-04-03 at $70
+- **CGC 10**: 12 sales, newest 2026-10-30 at $865
+- **CGC 9.5**: 2 sales, newest 2026-11-20 at $204
+- **CGC 9**: 6 sales, newest 2026-10-19 at $270
+- **CGC 8.5**: 5 sales, newest 2026-11-05 at $151
+- **CGC 8**: 2 sales, newest 2026-11-05 at $210
+- **CGC 7**: 2 sales, newest 2026-11-23 at $89
+- **CGC 3**: 1 sale, newest 2026-08-04 at $48
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $59
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $17
+- **PSA 8.5**: 1 sale, newest 2026-07-02 at $200
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Octillery #8 Holo
-`dark-octillery-ex-team-rocket-returns-holo-8` · checked 2026-12-06 · -
+`dark-octillery-ex-team-rocket-returns-holo-8` · checked 2026-12-10 · https://alt.xyz/itm/a54e9cdb-6e20-4bd4-881b-e45044a0a82e/sold
 
-- **CGC 10**: 1 sale, newest 2026-08-05 at $240
+- **PSA 10**: 16 sales, newest 2026-11-15 at $1,290
+- **PSA 9**: 16 sales, newest 2026-11-26 at $175
+- **PSA 8**: 10 sales, newest 2026-11-11 at $300
+- **PSA 7**: 10 sales, newest 2026-10-15 at $40
+- **PSA 6**: 1 sale, newest 2026-10-15 at $25
+- **PSA 5**: 1 sale, newest 2026-07-14 at $11
+- **CGC 10**: 8 sales, newest 2026-10-03 at $250
+- **CGC 9.5**: 3 sales, newest 2026-05-17 at $55
+- **CGC 9**: 6 sales, newest 2026-11-10 at $71
+- **CGC 8.5**: 8 sales, newest 2026-10-14 at $60
+- **CGC 8**: 1 sale, newest 2026-10-19 at $75
+- **CGC 7**: 1 sale, newest 2026-11-08 at $43
+- **BGS 9**: 1 sale, newest 2026-10-15 at $127
+- **BGS 7.5**: 1 sale, newest 2026-10-11 at $35
+- **CGC 3**: 1 sale, newest 2026-09-20 at $11
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $18
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $18
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Slowking #9 Holo
 `dark-slowking-ex-team-rocket-returns-holo-9` · checked 2026-12-06 · -
