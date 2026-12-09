@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 137830 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 137947 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22931,16 +22931,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-11-22 at $150
 
 ## 2003 Pokémon EX Ruby & Sapphire Blaziken #3 Holo
-`blaziken-ex-ruby-sapphire-holo-3` · checked 2026-12-05 · -
+`blaziken-ex-ruby-sapphire-holo-3` · checked 2026-12-09 · https://alt.xyz/itm/5b5dea4f-38c4-46b3-a320-c02d12697600/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $6,000
-- **PSA 9**: 9 sales, newest 2026-10-02 at $750
-- **PSA 8**: 2 sales, newest 2026-10-20 at $310
-- **PSA 7**: 1 sale, newest 2024-08-09 at $50
-- **CGC 10**: 1 sale, newest 2026-09-25 at $998
-- **CGC 9**: 2 sales, newest 2026-11-09 at $252
-- **CGC 8.5**: 2 sales, newest 2026-11-22 at $189
-- **CGC 5.5**: 1 sale, newest 2026-11-12 at $57
+- **PSA 10**: 17 sales, newest 2026-11-29 at $6,893
+- **PSA 9**: 21 sales, newest 2026-12-01 at $880
+- **PSA 8**: 12 sales, newest 2026-12-06 at $290
+- **PSA 7**: 17 sales, newest 2026-12-03 at $139
+- **PSA 6**: 11 sales, newest 2026-11-01 at $65
+- **PSA 5**: 3 sales, newest 2026-11-18 at $69
+- **PSA 4**: 1 sale, newest 2026-09-06 at $53
+- **PSA 3**: 1 sale, newest 2026-10-01 at $45
+- **PSA 2**: 2 sales, newest 2026-09-14 at $25
+- **PSA 1**: 2 sales, newest 2026-04-03 at $130
+- **CGC 10**: 7 sales, newest 2026-11-05 at $2,350
+- **CGC 9.5**: 3 sales, newest 2026-10-21 at $416
+- **CGC 9**: 16 sales, newest 2026-11-08 at $252
+- **CGC 8.5**: 4 sales, newest 2026-11-21 at $189
+- **CGC 8**: 5 sales, newest 2026-11-22 at $115
+- **CGC 7**: 1 sale, newest 2026-02-04 at $40
+- **BGS 9.5**: 1 sale, newest 2026-02-04 at $342
+- **BGS 8.5**: 1 sale, newest 2026-04-28 at $197
+- **BGS 8**: 1 sale, newest 2025-12-10 at $90
+- **CGC 4.5**: 2 sales, newest 2026-07-26 at $23
+- **CGC 5.5**: 4 sales, newest 2026-11-22 at $48
+- **CGC 6**: 2 sales, newest 2026-06-11 at $61
+- **CGC 6.5**: 1 sale, newest 2026-09-06 at $30
+- **CGC 7.5**: 2 sales, newest 2026-11-29 at $150
+- **CGC Authentic**: 3 sales, newest 2026-09-27 at $14
+- **SGC 10**: 2 sales, newest 2026-10-08 at $1,800
 
 ## 2003 Pokémon EX Ruby & Sapphire Camerupt #4 Reverse Holo
 `camerupt-ex-ruby-sapphire-reverse-holo-4` · checked 2026-12-05 · -
@@ -30282,16 +30300,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-29 at $300
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Blaziken #1 Holo
-`blaziken-great-encounters-holo-1` · checked 2026-12-07 · -
+`blaziken-great-encounters-holo-1` · checked 2026-12-09 · https://alt.xyz/itm/de406c2c-e146-4ef3-88cc-d51118435f37/sold
 
-- **PSA 10**: 22 sales, newest 2026-11-15 at $3,480
-- **PSA 9**: 22 sales, newest 2026-11-29 at $710
+- **PSA 10**: 15 sales, newest 2026-11-15 at $3,480
+- **PSA 9**: 14 sales, newest 2026-11-29 at $710
 - **PSA 8**: 8 sales, newest 2026-11-28 at $86
+- **PSA 7**: 7 sales, newest 2026-12-02 at $100
+- **PSA 6**: 1 sale, newest 2026-10-02 at $37
+- **PSA 5**: 1 sale, newest 2026-06-11 at $37
+- **PSA 4**: 1 sale, newest 2026-07-23 at $21
+- **PSA 1**: 2 sales, newest 2026-07-05 at $81
 - **CGC 10**: 3 sales, newest 2026-09-12 at $399
 - **CGC 9**: 4 sales, newest 2026-11-01 at $164
 - **CGC 8.5**: 4 sales, newest 2026-09-29 at $71
-- **CGC 8**: 4 sales, newest 2026-12-06 at $44
+- **CGC 8**: 3 sales, newest 2026-06-14 at $30
 - **BGS 8**: 2 sales, newest 2026-10-18 at $72
+- **CGC 3**: 1 sale, newest 2026-11-08 at $17
+- **CGC 7.5**: 1 sale, newest 2026-04-04 at $30
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Holo
 `claydol-great-encounters-holo-15` · checked 2026-12-07 · -

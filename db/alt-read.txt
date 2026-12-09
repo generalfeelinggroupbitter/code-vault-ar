@@ -3647,3 +3647,5 @@ blaziken-ex-ex-crystal-guardians-holo-90 | ONEREAD-DONE | 2026-12-09 | replaced 
 blaziken-ex-ex-team-magma-vs-team-aqua-holo-89 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 130 from Alt; pop 44 grades
 blaziken-ex-power-keepers-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 100 from Alt; pop 29 grades
 blaziken-ex-power-keepers-reverse-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 87 from Alt; pop 28 grades
+blaziken-ex-ruby-sapphire-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 15 sales of the last 12 months with 134 from Alt; pop 39 grades
+blaziken-great-encounters-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 69 sales of the last 12 months with 67 from Alt; pop 32 grades
