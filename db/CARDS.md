@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 123109 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 123368 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12699,9 +12699,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-03-01 at $400
 
 ## 2000 Pokémon Gym Heroes 1st Edition Brock #15/132 Holo
-`brock-gym-heroes-1st-edition-holo-15` · checked 2026-12-03 · Fanatics
+`brock-gym-heroes-1st-edition-holo-15` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/39948b0b-57b4-44cd-a7ae-39952c53350b/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $234
+- **PSA 10**: 7 sales, newest 2026-11-19 at $4,980
+- **PSA 9**: 15 sales, newest 2026-11-28 at $218
+- **PSA 8**: 16 sales, newest 2026-12-08 at $121
+- **PSA 7**: 8 sales, newest 2026-11-01 at $151
+- **PSA 6**: 6 sales, newest 2026-09-07 at $50
+- **PSA 5**: 2 sales, newest 2026-03-14 at $59
+- **CGC 10**: 12 sales, newest 2026-07-31 at $569
+- **CGC 9.5**: 6 sales, newest 2026-12-06 at $175
+- **CGC 9**: 12 sales, newest 2026-11-16 at $200
+- **CGC 8.5**: 8 sales, newest 2026-07-19 at $70
+- **CGC 8**: 1 sale, newest 2026-01-30 at $65
+- **CGC 7**: 1 sale, newest 2026-07-24 at $75
+- **BGS 9.5**: 6 sales, newest 2026-10-15 at $1,000
+- **BGS 9**: 4 sales, newest 2026-10-21 at $165
+- **BGS 8.5**: 4 sales, newest 2026-05-03 at $44
+- **CGC 6**: 1 sale, newest 2026-09-30 at $70
+- **CGC 7.5**: 2 sales, newest 2026-11-17 at $70
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $192
+- **CGC Pristine 10**: 3 sales, newest 2026-04-19 at $1,950
+- **PSA 8.5**: 2 sales, newest 2026-04-12 at $83
+- **PSA Authentic**: 2 sales, newest 2026-11-14 at $140
 
 ## 2000 Pokémon Gym Heroes 1st Edition Brock's Rhydon #2/132 Holo
 `brock-s-rhydon-gym-heroes-1st-edition-holo-2` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/62d1b820-d501-4c65-b802-eb4ed456911c/sold
@@ -12921,9 +12941,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-17 at $750
 
 ## 2000 Pokémon Gym Heroes 1st Edition Misty's Seadra #9/132 Holo
-`misty-s-seadra-gym-heroes-1st-edition-holo-9` · checked 2026-12-03 · Fanatics
+`misty-s-seadra-gym-heroes-1st-edition-holo-9` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/f422100e-ec32-4323-b508-fac9cc7ced05/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $276
+- **PSA 10**: 16 sales, newest 2026-11-29 at $2,379
+- **PSA 9**: 16 sales, newest 2026-11-30 at $342
+- **PSA 8**: 16 sales, newest 2026-12-08 at $146
+- **PSA 7**: 12 sales, newest 2026-11-22 at $111
+- **PSA 6**: 8 sales, newest 2026-08-16 at $228
+- **PSA 4**: 3 sales, newest 2026-07-31 at $75
+- **PSA 1**: 2 sales, newest 2026-09-12 at $148
+- **CGC 10**: 16 sales, newest 2026-12-02 at $360
+- **CGC 9.5**: 1 sale, newest 2026-10-20 at $275
+- **CGC 9**: 16 sales, newest 2026-11-24 at $210
+- **CGC 8.5**: 5 sales, newest 2026-08-17 at $128
+- **CGC 8**: 4 sales, newest 2026-06-25 at $95
+- **BGS 9.5**: 4 sales, newest 2026-12-02 at $310
+- **BGS 9**: 4 sales, newest 2026-06-11 at $275
+- **BGS 8.5**: 1 sale, newest 2026-08-30 at $174
+- **BGS 7.5**: 3 sales, newest 2026-12-03 at $110
+- **CGC 7.5**: 3 sales, newest 2026-11-09 at $125
+- **CGC Pristine 10**: 12 sales, newest 2026-10-25 at $2,070
+- **SGC 6**: 1 sale, newest 2026-10-24 at $60
 
 ## 2000 Pokémon Gym Heroes 1st Edition Misty's Tentacruel #10/132 Holo
 `misty-s-tentacruel-gym-heroes-1st-edition-holo-10` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/0835e5af-35e8-4285-b319-387e2c552b78/sold
