@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 153036 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 153196 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5447,9 +5447,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-12 at $276
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Persian #53
-`dark-persian-japanese-rocket-53` · checked 2026-12-04 · Fanatics Collect
+`dark-persian-japanese-rocket-53` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/422636aa-0ebc-4c0c-b6be-3833db93c4fb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $132
+- **PSA 10**: 16 sales, newest 2026-11-22 at $132
+- **PSA 9**: 11 sales, newest 2026-12-05 at $17
+- **PSA 8**: 5 sales, newest 2026-08-27 at $20
+- **PSA 7**: 2 sales, newest 2026-11-09 at $16
+- **PSA 6**: 1 sale, newest 2026-09-12 at $27
+- **CGC 10**: 13 sales, newest 2026-08-19 at $21
+- **CGC 9.5**: 6 sales, newest 2026-09-27 at $13
+- **CGC 9**: 6 sales, newest 2026-11-15 at $12
+- **CGC 8**: 3 sales, newest 2026-09-14 at $18
+- **CGC 7**: 1 sale, newest 2026-09-27 at $10
+- **CGC 7.5**: 1 sale, newest 2026-07-14 at $7
+- **CGC Authentic**: 4 sales, newest 2026-05-24 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-10-27 at $196
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Primeape #57
 `dark-primeape-japanese-rocket-57` · checked 2026-12-04 · Fanatics Collect
@@ -21851,9 +21863,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-02 at $500
 
 ## 2002 Pokémon Legendary Collection Holo Dark Persian #6/110
-`dark-persian-legendary-collection-holo-6` · checked 2026-12-03 · Fanatics
+`dark-persian-legendary-collection-holo-6` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/18661118-9d75-49b9-916e-9342d120a5ad/sold
 
+- **PSA 10**: 10 sales, newest 2026-11-01 at $12,000
+- **PSA 9**: 14 sales, newest 2026-11-01 at $336
+- **PSA 8**: 16 sales, newest 2026-12-06 at $110
+- **PSA 7**: 9 sales, newest 2026-11-29 at $61
+- **PSA 6**: 4 sales, newest 2026-10-11 at $55
+- **PSA 5**: 1 sale, newest 2026-11-07 at $40
+- **PSA 4**: 1 sale, newest 2026-05-12 at $25
+- **CGC 10**: 3 sales, newest 2026-09-16 at $550
+- **CGC 9.5**: 2 sales, newest 2026-11-25 at $179
+- **CGC 9**: 9 sales, newest 2026-09-29 at $150
+- **CGC 8.5**: 6 sales, newest 2026-11-14 at $81
+- **CGC 8**: 4 sales, newest 2026-10-26 at $83
+- **BGS 9.5**: 2 sales, newest 2026-09-01 at $300
+- **BGS 9**: 1 sale, newest 2026-03-17 at $87
+- **BGS 8.5**: 1 sale, newest 2026-10-25 at $130
+- **CGC 4**: 1 sale, newest 2026-11-08 at $11
 - **CGC 5.5**: 1 sale, newest 2026-12-01 at $100
+- **CGC 6.5**: 1 sale, newest 2026-03-19 at $25
+- **CGC 7.5**: 3 sales, newest 2026-12-06 at $44
+- **PSA 8.5**: 1 sale, newest 2026-09-10 at $98
 
 ## 2002 Pokémon Legendary Collection Holo Dark Raichu #7/110
 `dark-raichu-legendary-collection-holo-7` · checked 2026-12-03 · Fanatics

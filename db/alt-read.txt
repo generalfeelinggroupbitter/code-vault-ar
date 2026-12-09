@@ -3864,3 +3864,5 @@ dark-machoke-japanese-rocket-67 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales o
 dark-magneton-japanese-rocket-82-holo | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 177 from Alt; pop 43 grades
 dark-marowak-ex-team-rocket-returns-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 80 from Alt; pop 32 grades
 dark-octillery-ex-team-rocket-returns-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 88 from Alt; pop 27 grades
+dark-persian-japanese-rocket-53 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 72 from Alt; pop 33 grades
+dark-persian-legendary-collection-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 90 from Alt; pop 33 grades
