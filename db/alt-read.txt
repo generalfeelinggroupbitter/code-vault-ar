@@ -3559,3 +3559,5 @@ altaria-ex-power-keepers-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales o
 altaria-ex-power-keepers-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 37 from Alt; pop 25 grades
 altaria-gx-hidden-fates-shiny-vault-sv77 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 73 from Alt; pop 25 grades
 ampharos-aquapolis-holo-h1 | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 91 from Alt; pop 35 grades
+ampharos-expedition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 13 sales of the last 12 months with 118 from Alt; pop 40 grades
+ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 7 from Alt; pop 7 grades

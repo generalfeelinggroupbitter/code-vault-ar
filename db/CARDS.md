@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132502 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132608 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19234,19 +19234,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-17 at $950
 
 ## 2002 Pokémon Expedition Holo Ampharos #2/165
-`ampharos-expedition-holo-2` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
+`ampharos-expedition-holo-2` · checked 2026-12-09 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/125e81ac-fd0f-48bf-9830-646265d4c745/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $33,550
-- **PSA 9**: 2 sales, newest 2026-11-30 at $1,958
-- **PSA 8**: 2 sales, newest 2026-11-30 at $516
-- **PSA 7**: 1 sale, newest 2026-04-27 at $155
-- **PSA 5**: 1 sale, newest 2023-12-22 at $17
-- **CGC 10**: 1 sale, newest 2023-09-23 at $400
+- **PSA 10**: 12 sales, newest 2026-11-29 at $33,550
+- **PSA 9**: 14 sales, newest 2026-11-30 at $1,958
+- **PSA 8**: 15 sales, newest 2026-11-29 at $600
+- **PSA 7**: 11 sales, newest 2026-11-11 at $500
+- **PSA 6**: 11 sales, newest 2026-11-07 at $255
+- **PSA 5**: 6 sales, newest 2026-11-03 at $200
+- **PSA 4**: 3 sales, newest 2026-11-19 at $150
+- **PSA 3**: 2 sales, newest 2026-10-07 at $85
+- **PSA 1**: 3 sales, newest 2026-06-25 at $98
+- **CGC 10**: 7 sales, newest 2026-11-08 at $2,550
 - **CGC 9.5**: 1 sale, newest 2022-10-05 at $312
-- **CGC 9**: 1 sale, newest 2022-08-31 at $159
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $360
-- **BGS 9.5**: 1 sale, newest 2026-07-05 at $3,500
-- **Raw**: 2 sales, newest 2026-12-02 at $120
+- **CGC 9**: 9 sales, newest 2026-11-02 at $699
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $360
+- **CGC 8**: 3 sales, newest 2026-11-08 at $372
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $6,300
+- **BGS 9**: 5 sales, newest 2026-05-02 at $365
+- **BGS 8.5**: 4 sales, newest 2026-11-19 at $357
+- **CGC 3.5**: 1 sale, newest 2026-10-24 at $100
+- **CGC 5.5**: 1 sale, newest 2026-09-06 at $132
+- **CGC 6**: 1 sale, newest 2026-11-11 at $104
+- **CGC 6.5**: 3 sales, newest 2026-11-17 at $200
+- **CGC 7.5**: 4 sales, newest 2026-09-20 at $156
+- **CGC Pristine 10**: 1 sale, newest 2026-11-26 at $20,572
+- **PSA 8.5**: 1 sale, newest 2026-06-07 at $492
 
 ## 2002 Pokémon Expedition Holo Arbok #3/165
 `arbok-expedition-holo-3` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
@@ -29091,10 +29104,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-08-01 at $35
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Ampharos #209 1st Edition Holo
-`ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209` · checked 2026-12-08 · -
+`ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209` · checked 2026-12-09 · https://alt.xyz/itm/0f4702d1-6456-4a75-89d7-b49e6d82215c/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-02 at $960
 - **PSA 9**: 4 sales, newest 2026-11-15 at $135
+- **PSA 7**: 1 sale, newest 2026-04-21 at $45
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Blastoise 1st Edition Holo
 `blastoise-japanese-diamond-pearl-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -
