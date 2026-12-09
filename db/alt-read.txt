@@ -3506,3 +3506,11 @@ azumarill-japanese-neo-genesis-holo-184 | ONEREAD-DONE | 2026-12-09 | replaced 8
 feraligatr-japanese-neo-genesis-holo-160 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 178 from Alt; pop 44 grades
 ampharos-japanese-neo-genesis-holo-181 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 178 from Alt; pop 40 grades
 skarmory-japanese-neo-genesis-holo-227 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 162 from Alt; pop 42 grades
+abra-japanese-vending-series-1-63 | ONEREAD-DONE | 2026-12-09 | replaced 38 sales of the last 12 months with 91 from Alt; pop 27 grades
+azumarill-ex-delta-species-reverse-holo-19 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 67 from Alt; pop 24 grades
+absol-ex-legend-maker-reverse-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 70 from Alt; pop 32 grades
+ampharos-ex-unseen-forces-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 67 from Alt; pop 30 grades
+absol-ex-ex-power-keepers-holo-92 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 106 from Alt; pop 36 grades
+alakazam-expedition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 15 sales of the last 12 months with 165 from Alt; pop 41 grades
+aerodactyl-skyridge-reverse-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 22 sales of the last 12 months with 39 from Alt; pop 25 grades
+alakazam-legendary-collection-reverse-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 38 sales of the last 12 months with 213 from Alt; pop 46 grades
