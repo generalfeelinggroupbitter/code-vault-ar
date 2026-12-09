@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 139874 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 139912 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23157,10 +23157,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-10-08 at $1,800
 
 ## 2003 Pokémon EX Ruby & Sapphire Camerupt #4 Reverse Holo
-`camerupt-ex-ruby-sapphire-reverse-holo-4` · checked 2026-12-05 · -
+`camerupt-ex-ruby-sapphire-reverse-holo-4` · checked 2026-12-09 · https://alt.xyz/itm/9f9c509a-d36b-4b97-bd0b-72ae25503f77/sold
 
 - **PSA 10**: 1 sale, newest 2024-12-09 at $150
-- **CGC Pristine 10**: 1 sale, newest 2023-12-31 at $100
+- **PSA 9**: 3 sales, newest 2026-10-05 at $200
+- **PSA 8**: 5 sales, newest 2026-10-03 at $60
+- **PSA 7**: 1 sale, newest 2026-06-14 at $22
+- **CGC 10**: 3 sales, newest 2026-10-14 at $250
+- **CGC 9.5**: 1 sale, newest 2026-04-18 at $39
+- **CGC 9**: 2 sales, newest 2026-11-05 at $80
+- **CGC 8.5**: 2 sales, newest 2026-07-12 at $20
+- **CGC 8**: 1 sale, newest 2026-03-29 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-08-26 at $600
 
 ## 2003 Pokémon EX Ruby & Sapphire Carvanha #51 Reverse Holo
 `carvanha-ex-ruby-sapphire-reverse-holo-51` · checked 2026-12-05 · -
@@ -29321,9 +29329,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-02 at $30
 
 ## 2007 Pokémon EX Power Keepers Carvanha #47 Reverse Holo
-`carvanha-ex-power-keepers-reverse-holo-47` · checked 2026-12-08 · eBay
+`carvanha-ex-power-keepers-reverse-holo-47` · checked 2026-12-09 · eBay, https://alt.xyz/itm/822cf755-8cb3-443a-aeaa-bb9ae390665e/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-21 at $300
+- **PSA 9**: 2 sales, newest 2026-10-04 at $195
+- **PSA 8**: 4 sales, newest 2026-10-22 at $135
+- **PSA 7**: 3 sales, newest 2026-10-03 at $11
+- **CGC 10**: 2 sales, newest 2026-09-11 at $189
+- **CGC 9.5**: 1 sale, newest 2026-01-04 at $32
+- **CGC 9**: 4 sales, newest 2026-11-05 at $45
+- **CGC 8.5**: 1 sale, newest 2026-07-19 at $32
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $26
+- **CGC Pristine 10**: 2 sales, newest 2026-07-12 at $252
 
 ## 2007 Pokémon EX Power Keepers Charizard #6 Holo
 `charizard-ex-power-keepers-holo-6` · checked 2026-12-08 · Heritage, eBay, Fanatics
