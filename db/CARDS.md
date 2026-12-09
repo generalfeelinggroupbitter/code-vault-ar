@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133318 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133420 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30613,16 +30613,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-08 at $275
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP50 Arceus Holo
-`arceus-diamond-pearl-black-star-promo-dp50-holo` · checked 2026-12-07 · -
+`arceus-diamond-pearl-black-star-promo-dp50-holo` · checked 2026-12-09 · https://alt.xyz/itm/36e194c0-0eef-45a1-994d-d7fe1e04b3e3/sold
 
 - **PSA 10**: 1 sale, newest 2026-06-12 at $7,300
 - **PSA 9**: 6 sales, newest 2026-10-04 at $2,500
-- **PSA 8**: 9 sales, newest 2026-11-01 at $383
-- **PSA 6**: 1 sale, newest 2026-12-06 at $102
+- **PSA 8**: 8 sales, newest 2026-10-13 at $675
+- **PSA 7**: 11 sales, newest 2026-11-25 at $158
+- **PSA 6**: 16 sales, newest 2026-12-06 at $102
+- **PSA 5**: 6 sales, newest 2026-07-17 at $114
+- **PSA 4**: 2 sales, newest 2026-08-18 at $40
+- **PSA 1**: 6 sales, newest 2026-10-29 at $100
 - **CGC 10**: 2 sales, newest 2026-11-15 at $1,393
 - **CGC 9**: 4 sales, newest 2026-12-06 at $186
 - **CGC 8.5**: 3 sales, newest 2026-12-02 at $250
 - **CGC 8**: 3 sales, newest 2026-10-08 at $237
+- **CGC 7**: 2 sales, newest 2026-07-02 at $25
+- **BGS 6**: 1 sale, newest 2026-11-19 at $26
+- **BGS 7.5**: 1 sale, newest 2026-11-19 at $81
+- **CGC 5**: 1 sale, newest 2026-01-01 at $11
+- **CGC 5.5**: 3 sales, newest 2026-10-11 at $29
+- **CGC 6**: 1 sale, newest 2026-03-10 at $13
+- **CGC 6.5**: 2 sales, newest 2026-09-08 at $75
+- **CGC 7.5**: 4 sales, newest 2026-11-29 at $52
+- **CGC Authentic**: 2 sales, newest 2026-05-15 at $21
+- **PSA 7.5**: 2 sales, newest 2026-10-21 at $480
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo Giratina LV.X #DP38 Holo
 `giratina-lv-x-dp38-black-star-promo` · checked 2026-12-07 · Alt (31-day), eBay (90-day)
@@ -32582,10 +32596,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Gem Mint 10**: 1 sale, newest 2026-12-01 at $550
 
 ## 2022 Pokémon Japanese Star Birth Arceus V #112/100 Alt Art
-`arceus-v-japanese-star-birth-alt-art-112` · checked 2026-12-07 · -
+`arceus-v-japanese-star-birth-alt-art-112` · checked 2026-12-09 · https://alt.xyz/itm/a9b841f1-6775-487b-9983-33385c246ccd/sold
 
-- **PSA 10**: 34 sales, newest 2026-12-04 at $145
-- **PSA 9**: 1 sale, newest 2026-04-26 at $90
+- **PSA 10**: 33 sales, newest 2026-12-06 at $76
+- **PSA 9**: 8 sales, newest 2026-11-08 at $26
+- **PSA 8**: 3 sales, newest 2026-10-22 at $32
+- **PSA 7**: 2 sales, newest 2026-08-22 at $26
+- **CGC 10**: 15 sales, newest 2026-11-11 at $55
+- **CGC 9**: 1 sale, newest 2026-04-23 at $46
+- **CGC 8.5**: 2 sales, newest 2026-03-15 at $29
+- **BGS 10**: 3 sales, newest 2026-11-15 at $120
+- **BGS 9.5**: 1 sale, newest 2026-05-15 at $80
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $37
+- **CGC Pristine 10**: 10 sales, newest 2026-08-17 at $77
 
 ## 2022 Pokémon Japanese Star Birth Arceus VSTAR #120/100 Hyper Rare
 `arceus-vstar-japanese-star-birth-hyper-rare-120` · checked 2026-12-07 · -

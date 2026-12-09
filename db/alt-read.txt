@@ -3577,3 +3577,5 @@ arcanine-japanese-the-town-on-no-map-holo-17 | ONEREAD-DONE | 2026-12-09 | repla
 arcanine-japanese-topsun-green-back-59 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 17 from Alt; pop 23 grades
 arcanine-legendary-collection-reverse-holo-36 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 176 from Alt; pop 41 grades
 arcanine-sv-black-star-promo-011-holo | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 90 from Alt; pop 22 grades
+arceus-diamond-pearl-black-star-promo-dp50-holo | ONEREAD-DONE | 2026-12-09 | replaced 29 sales of the last 12 months with 87 from Alt; pop 32 grades
+arceus-v-japanese-star-birth-alt-art-112 | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 62 from Alt; pop 24 grades
