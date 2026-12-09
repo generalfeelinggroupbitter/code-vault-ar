@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 146077 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 146201 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19840,13 +19840,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-25 at $3,650
 
 ## 2002 Pokémon Expedition Holo Clefable #7/165
-`clefable-expedition-holo-7` · checked 2026-12-04 · Fanatics, Goldin
+`clefable-expedition-holo-7` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/db790bba-d688-4a0b-ac91-1f17043cc233/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-11 at $8,540
-- **PSA 9**: 3 sales, newest 2026-11-30 at $480
-- **PSA 8**: 1 sale, newest 2026-04-27 at $207
-- **PSA 6**: 1 sale, newest 2023-12-15 at $23
-- **PSA 5**: 2 sales, newest 2024-05-24 at $29
+- **PSA 10**: 16 sales, newest 2026-11-22 at $15,600
+- **PSA 9**: 17 sales, newest 2026-11-29 at $480
+- **PSA 8**: 12 sales, newest 2026-11-15 at $387
+- **PSA 7**: 15 sales, newest 2026-11-16 at $240
+- **PSA 6**: 10 sales, newest 2026-11-29 at $98
+- **PSA 5**: 5 sales, newest 2026-10-31 at $145
+- **PSA 4**: 2 sales, newest 2026-10-08 at $85
+- **PSA 3**: 2 sales, newest 2026-10-12 at $120
+- **PSA 1**: 1 sale, newest 2026-09-29 at $185
+- **CGC 10**: 5 sales, newest 2026-11-30 at $810
+- **CGC 9.5**: 3 sales, newest 2026-10-25 at $609
+- **CGC 9**: 4 sales, newest 2026-10-01 at $428
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $160
+- **CGC 8**: 2 sales, newest 2026-11-07 at $245
+- **CGC 7**: 1 sale, newest 2026-10-28 at $153
+- **BGS 9.5**: 1 sale, newest 2025-12-21 at $324
+- **BGS 9**: 4 sales, newest 2026-11-19 at $434
+- **BGS 8.5**: 2 sales, newest 2026-10-21 at $280
+- **BGS 8**: 1 sale, newest 2026-05-19 at $235
+- **CGC 4**: 1 sale, newest 2026-03-24 at $45
+- **CGC 7.5**: 3 sales, newest 2026-10-07 at $225
+- **CGC Authentic**: 2 sales, newest 2026-04-09 at $64
+- **PSA 8.5**: 1 sale, newest 2026-05-06 at $371
 
 ## 2002 Pokémon Expedition Holo Cloyster #8/165
 `cloyster-expedition-holo-8` · checked 2026-12-04 · Fanatics, Goldin
@@ -26198,10 +26216,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-05-20 at $653
 
 ## 2005 Pokémon EX Unseen Forces Clefable #36 Reverse Holo
-`clefable-ex-unseen-forces-reverse-holo-36` · checked 2026-12-06 · Fanatics
+`clefable-ex-unseen-forces-reverse-holo-36` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/e0b23ea7-bcc5-40e3-bdb6-5c817022e807/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-09 at $222
-- **CGC 8**: 1 sale, newest 2026-11-23 at $50
+- **CGC 10**: 3 sales, newest 2026-08-09 at $216
+- **CGC 9.5**: 1 sale, newest 2026-04-29 at $86
+- **CGC 9**: 9 sales, newest 2026-10-31 at $123
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $51
+- **CGC 8**: 1 sale, newest 2026-11-22 at $50
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $24
+- **CGC Pristine 10**: 1 sale, newest 2026-06-21 at $1,320
 
 ## 2005 Pokémon EX Unseen Forces Cyndaquil #54 Reverse Holo
 `cyndaquil-ex-unseen-forces-reverse-holo-54` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
