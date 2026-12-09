@@ -3987,3 +3987,5 @@ drake-s-stadium-ex-power-keepers-reverse-holo-72 | MACHINE-FAIL | 2026-12-10 | n
 dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 dusknoir-lv-x-stormfront-96-holo | ONEREAD-DONE | 2026-12-10 | replaced 50 sales of the last 12 months with 81 from Alt; pop 31 grades
 duskull-ex-crystal-guardians-reverse-holo-51 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 46 from Alt; pop 27 grades
+duskull-ex-emerald-reverse-holo-46 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 14 from Alt; pop 14 grades
+duskull-ex-power-keepers-reverse-holo-50 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 24 from Alt; pop 20 grades

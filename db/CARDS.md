@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 160121 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 160157 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27624,9 +27624,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-26 at $118
 
 ## 2005 Pokémon EX Emerald Duskull #46 Reverse Holo
-`duskull-ex-emerald-reverse-holo-46` · checked 2026-12-08 · eBay
+`duskull-ex-emerald-reverse-holo-46` · checked 2026-12-10 · eBay, https://alt.xyz/itm/0c184ab1-5200-435f-98cf-33c310ba950d/sold
 
-- **PSA 9**: 2 sales, newest 2026-06-08 at $131
+- **CGC 10**: 4 sales, newest 2026-06-21 at $222
+- **CGC 9.5**: 1 sale, newest 2026-11-15 at $104
+- **CGC 9**: 5 sales, newest 2026-11-15 at $89
+- **CGC 5.5**: 2 sales, newest 2026-11-27 at $29
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $18
 
 ## 2005 Pokémon EX Emerald Exploud #3 Holo
 `exploud-ex-emerald-holo-3` · checked 2026-12-08 · eBay
@@ -32050,9 +32054,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-03-22 at $76
 
 ## 2007 Pokémon EX Power Keepers Duskull #50 Reverse Holo
-`duskull-ex-power-keepers-reverse-holo-50` · checked 2026-12-08 · eBay
+`duskull-ex-power-keepers-reverse-holo-50` · checked 2026-12-10 · eBay, https://alt.xyz/itm/3369ac65-629d-4200-918e-45dda20f62a4/sold
 
-- **PSA 10**: 1 sale, newest 2024-10-29 at $58
+- **PSA 10**: 2 sales, newest 2026-02-01 at $600
+- **PSA 9**: 5 sales, newest 2026-09-28 at $200
+- **PSA 8**: 4 sales, newest 2026-10-10 at $160
+- **PSA 7**: 1 sale, newest 2026-10-03 at $45
+- **PSA 4**: 1 sale, newest 2026-06-06 at $14
+- **CGC 10**: 6 sales, newest 2026-09-05 at $118
+- **CGC 9.5**: 2 sales, newest 2026-07-14 at $60
+- **CGC 9**: 3 sales, newest 2026-10-07 at $100
+- **CGC 8.5**: 1 sale, newest 2025-12-14 at $15
 
 ## 2007 Pokémon EX Power Keepers Energy Recycle System #73 Reverse Holo
 `energy-recycle-system-ex-power-keepers-reverse-holo-73` · checked 2026-12-08 · eBay
