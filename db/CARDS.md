@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 147307 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 147379 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23079,10 +23079,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-10-10 at $119
 
 ## 2002 Pokémon Skyridge Reverse Holo Crobat #6/165
-`crobat-skyridge-reverse-holo-6` · checked 2026-12-04 · Fanatics, Goldin
+`crobat-skyridge-reverse-holo-6` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/ccdd1e39-3a6e-4b12-9fda-bb5c7f9190b5/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-02 at $118
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $82
+- **PSA 10**: 4 sales, newest 2026-11-19 at $2,587
+- **PSA 9**: 11 sales, newest 2026-12-06 at $380
+- **PSA 8**: 7 sales, newest 2026-10-08 at $300
+- **PSA 7**: 1 sale, newest 2026-04-09 at $93
+- **PSA 6**: 2 sales, newest 2026-08-24 at $115
+- **PSA 5**: 1 sale, newest 2026-10-25 at $96
+- **CGC 9.5**: 1 sale, newest 2026-02-08 at $52
+- **CGC 9**: 2 sales, newest 2026-11-30 at $315
+- **CGC 8.5**: 3 sales, newest 2026-11-30 at $200
+- **CGC 8**: 1 sale, newest 2026-01-11 at $70
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $82
+- **CGC Pristine 10**: 1 sale, newest 2025-12-14 at $368
 
 ## 2002 Pokémon Skyridge Reverse Holo Crystal Golem #148/165
 `crystal-golem-skyridge-reverse-holo-148` · checked 2026-12-04 · Fanatics, Goldin
@@ -25163,9 +25173,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $3,840
 
 ## 2005 Pokémon EX Delta Species Cubone #60 Reverse Holo
-`cubone-ex-delta-species-reverse-holo-60` · checked 2026-12-06 · Fanatics
+`cubone-ex-delta-species-reverse-holo-60` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/bd0ca8e3-888d-48f9-b597-9f8cdd7d0558/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $2,070
+- **PSA 10**: 4 sales, newest 2026-11-15 at $2,070
+- **PSA 9**: 8 sales, newest 2026-11-11 at $1,250
+- **PSA 8**: 6 sales, newest 2026-11-30 at $349
+- **PSA 7**: 2 sales, newest 2026-11-10 at $150
+- **PSA 6**: 1 sale, newest 2026-12-02 at $123
+- **CGC 10**: 10 sales, newest 2026-09-24 at $450
+- **CGC 9**: 3 sales, newest 2026-09-20 at $118
+- **CGC 8.5**: 2 sales, newest 2026-10-13 at $425
+- **CGC 5.5**: 1 sale, newest 2026-10-02 at $50
+- **CGC 6.5**: 1 sale, newest 2026-06-17 at $67
+- **CGC Pristine 10**: 2 sales, newest 2026-09-13 at $1,500
 
 ## 2005 Pokémon EX Delta Species Ditto #35 Reverse Holo
 `ditto-ex-delta-species-reverse-holo-35` · checked 2026-12-06 · eBay

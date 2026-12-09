@@ -3802,3 +3802,5 @@ cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | MACHINE-FAIL | 2026
 crystal-celebi-skyridge-holo-145 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2003 Pokemon Skyridge Holo Celebi #145 / 2003 Pokemon Skyridge German Celebi #145 / 2003 Pokemon Skyridge Holo Celebi #145
 crystal-crobat-skyridge-holo-147 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2003 Pokemon Skyridge Holo Crobat #147 (x3)
 crystal-golem-skyridge-holo-148 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+crobat-skyridge-reverse-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 35 from Alt; pop 24 grades
+cubone-ex-delta-species-reverse-holo-60 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 40 from Alt; pop 25 grades
