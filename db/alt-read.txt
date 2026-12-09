@@ -3866,3 +3866,5 @@ dark-marowak-ex-team-rocket-returns-holo-7 | ONEREAD-DONE | 2026-12-10 | replace
 dark-octillery-ex-team-rocket-returns-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 88 from Alt; pop 27 grades
 dark-persian-japanese-rocket-53 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 72 from Alt; pop 33 grades
 dark-persian-legendary-collection-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 90 from Alt; pop 33 grades
+dark-persian-legendary-collection-reverse-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 152 from Alt; pop 38 grades
+dark-porygon2-japanese-neo-destiny-holo-233 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 120 from Alt; pop 35 grades
