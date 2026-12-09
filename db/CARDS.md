@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 147414 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 147537 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20250,11 +20250,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-31 at $380
 
 ## 2002 Pokémon Expedition Reverse Holo Cyndaquil #105/165
-`cyndaquil-expedition-reverse-holo-105` · checked 2026-12-04 · Fanatics, Goldin
+`cyndaquil-expedition-reverse-holo-105` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/2fd91767-106c-43ff-b23e-95096d61d43e/sold
 
-- **PSA 7**: 1 sale, newest 2023-10-13 at $15
+- **PSA 10**: 3 sales, newest 2026-10-25 at $4,920
+- **PSA 9**: 11 sales, newest 2026-11-22 at $520
+- **PSA 8**: 10 sales, newest 2026-12-08 at $255
+- **PSA 7**: 3 sales, newest 2026-08-23 at $103
 - **PSA 5**: 1 sale, newest 2023-06-16 at $8
-- **CGC 9**: 1 sale, newest 2026-11-30 at $198
+- **PSA 3**: 2 sales, newest 2026-10-11 at $98
+- **PSA 1**: 1 sale, newest 2026-04-30 at $140
 
 ## 2002 Pokémon Expedition Reverse Holo Dragonite #43/165
 `dragonite-expedition-reverse-holo-43` · checked 2026-12-04 · Fanatics
@@ -33602,13 +33606,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-02 at $108
 
 ## 2019 Pokémon Hidden Fates Cynthia #SV82/SV94 Shiny Vault Holo
-`cynthia-hidden-fates-shiny-vault-sv82` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`cynthia-hidden-fates-shiny-vault-sv82` · checked 2026-12-09 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/2a564f29-bc11-497c-b153-03c09048b574/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-19 at $222
-- **PSA 9**: 1 sale, newest 2024-02-17 at $67
-- **PSA 8**: 1 sale, newest 2026-05-20 at $160
-- **CGC 10**: 1 sale, newest 2026-11-07 at $170
-- **CGC Pristine 10**: 1 sale, newest 2026-11-14 at $280
+- **PSA 10**: 19 sales, newest 2026-12-06 at $245
+- **PSA 9**: 13 sales, newest 2026-11-30 at $113
+- **PSA 8**: 11 sales, newest 2026-08-18 at $178
+- **PSA 7**: 1 sale, newest 2026-08-16 at $80
+- **CGC 10**: 16 sales, newest 2026-11-19 at $153
+- **CGC 9.5**: 1 sale, newest 2026-06-23 at $185
+- **CGC 9**: 9 sales, newest 2026-11-01 at $190
+- **CGC 8**: 1 sale, newest 2026-01-11 at $103
+- **BGS 10**: 5 sales, newest 2026-10-25 at $350
+- **BGS 9.5**: 8 sales, newest 2026-10-11 at $168
+- **BGS 9**: 1 sale, newest 2026-12-06 at $106
+- **BGS Black Label 10**: 2 sales, newest 2026-08-27 at $12,000
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $108
+- **CGC Pristine 10**: 15 sales, newest 2026-11-14 at $280
 
 ## 2019 Pokémon Hidden Fates Darkrai GX #SV70/SV94 Shiny Vault Holo
 `darkrai-gx-hidden-fates-shiny-vault-sv70` · checked 2026-12-06 · Fanatics sales history
