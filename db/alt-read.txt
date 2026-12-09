@@ -4066,3 +4066,5 @@ fearow-expedition-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the 
 fearow-japanese-topsun-blue-back-22 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 24 grades
 fearow-japanese-topsun-green-back-22 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 10 from Alt; pop 9 grades
 fearow-japanese-vending-series-2-22 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 23 from Alt; pop 15 grades
+feraligatr-ex-ex-unseen-forces-holo-103 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 124 from Alt; pop 43 grades
+feraligatr-ex-unseen-forces-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 89 from Alt; pop 29 grades

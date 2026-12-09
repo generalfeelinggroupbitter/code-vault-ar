@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 165248 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 165453 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28662,9 +28662,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-11-08 at $7,100
 
 ## 2005 Pokémon EX Unseen Forces Feraligatr #4 Holo
-`feraligatr-ex-unseen-forces-holo-4` · checked 2026-12-06 · Fanatics
+`feraligatr-ex-unseen-forces-holo-4` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/e0c8fee2-91a0-4fbb-98d3-645a613b74ee/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $930
+- **PSA 10**: 9 sales, newest 2026-11-01 at $7,200
+- **PSA 9**: 12 sales, newest 2026-11-29 at $710
+- **PSA 8**: 14 sales, newest 2026-10-26 at $1,055
+- **PSA 7**: 10 sales, newest 2026-10-13 at $300
+- **PSA 6**: 5 sales, newest 2026-10-08 at $139
+- **PSA 5**: 3 sales, newest 2026-08-16 at $25
+- **PSA 4**: 2 sales, newest 2026-07-26 at $46
+- **PSA 1**: 3 sales, newest 2026-10-09 at $128
+- **CGC 10**: 11 sales, newest 2026-12-06 at $403
+- **CGC 9.5**: 1 sale, newest 2026-01-12 at $100
+- **CGC 9**: 9 sales, newest 2026-11-27 at $499
+- **CGC 8.5**: 2 sales, newest 2026-02-28 at $80
+- **CGC 8**: 1 sale, newest 2026-10-07 at $200
+- **CGC 6**: 2 sales, newest 2026-10-13 at $255
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $77
+- **CGC Pristine 10**: 4 sales, newest 2026-11-09 at $3,050
 
 ## 2005 Pokémon EX Unseen Forces Feraligatr #4 Reverse Holo
 `feraligatr-ex-unseen-forces-reverse-holo-4` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -28674,11 +28689,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-09 at $132
 
 ## 2005 Pokémon EX Unseen Forces Feraligatr ex #103 Holo
-`feraligatr-ex-ex-unseen-forces-holo-103` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`feraligatr-ex-ex-unseen-forces-holo-103` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/abf9393a-7a71-4e1e-9fac-673ee83bbc08/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $8,700
-- **PSA 9**: 5 sales, newest 2026-11-30 at $1,080
-- **PSA 6**: 1 sale, newest 2026-11-09 at $276
+- **PSA 10**: 12 sales, newest 2026-12-03 at $13,800
+- **PSA 9**: 16 sales, newest 2026-11-29 at $1,080
+- **PSA 8**: 15 sales, newest 2026-11-29 at $455
+- **PSA 7**: 11 sales, newest 2026-11-22 at $208
+- **PSA 6**: 14 sales, newest 2026-11-25 at $154
+- **PSA 5**: 2 sales, newest 2026-06-15 at $150
+- **PSA 3**: 2 sales, newest 2026-09-19 at $124
+- **PSA 1**: 11 sales, newest 2026-11-09 at $140
+- **CGC 10**: 3 sales, newest 2026-10-05 at $2,400
+- **CGC 9.5**: 2 sales, newest 2026-10-05 at $450
+- **CGC 9**: 9 sales, newest 2026-12-05 at $397
+- **CGC 8.5**: 2 sales, newest 2026-09-22 at $305
+- **CGC 8**: 2 sales, newest 2026-11-01 at $312
+- **CGC 7**: 3 sales, newest 2026-07-11 at $150
+- **BGS 9.5**: 1 sale, newest 2026-05-26 at $2,300
+- **BGS 9**: 5 sales, newest 2026-10-15 at $870
+- **BGS 8.5**: 2 sales, newest 2026-11-15 at $420
+- **BGS 6.5**: 1 sale, newest 2026-11-19 at $176
+- **BGS 7.5**: 1 sale, newest 2026-10-01 at $276
+- **CGC 3.5**: 1 sale, newest 2026-06-07 at $13
+- **CGC 6.5**: 1 sale, newest 2026-10-16 at $155
+- **CGC 7.5**: 2 sales, newest 2026-09-25 at $250
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $54
+- **CGC Pristine 10**: 3 sales, newest 2026-07-11 at $3,999
 
 ## 2005 Pokémon EX Unseen Forces Flareon #5 Holo
 `flareon-ex-unseen-forces-holo-5` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
