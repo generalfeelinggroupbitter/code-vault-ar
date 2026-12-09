@@ -3611,3 +3611,5 @@ banette-ex-crystal-guardians-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 1 sal
 banette-ex-ex-legend-maker-holo-85 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 91 from Alt; pop 39 grades
 banette-ex-power-keepers-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 74 from Alt; pop 27 grades
 banette-gx-hidden-fates-shiny-vault-sv61 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 75 from Alt; pop 26 grades
+bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 9 from Alt; pop 4 grades
+bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 8 from Alt; pop 12 grades

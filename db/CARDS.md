@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135132 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135131 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29349,16 +29349,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-10-01 at $64
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Bastiodon #470 1st Edition Holo
-`bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
+`bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-09 · https://alt.xyz/itm/fd4f4118-0c42-442a-81aa-cfdec6b960b7/sold
 
 - **PSA 10**: 4 sales, newest 2026-11-29 at $178
 - **PSA 9**: 3 sales, newest 2026-11-17 at $38
 - **PSA 8**: 2 sales, newest 2026-04-19 at $13
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Bastiodon Holo
-`bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-09 · https://alt.xyz/itm/9dfd2fc8-5d64-4e6e-8213-1e1d04af1289/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $178
 - **CGC 10**: 4 sales, newest 2026-11-09 at $20
 - **CGC 9**: 1 sale, newest 2026-10-18 at $12
 - **CGC 8.5**: 1 sale, newest 2026-11-11 at $9
