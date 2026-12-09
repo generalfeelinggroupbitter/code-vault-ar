@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 164981 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 165112 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28166,11 +28166,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-11 at $365
 
 ## 2005 Pokémon EX Emerald Farfetch'd #107 Holo
-`farfetchd-ex-emerald-holo-107` · checked 2026-12-08 · eBay
+`farfetchd-ex-emerald-holo-107` · checked 2026-12-10 · eBay, https://alt.xyz/itm/9fa15483-7ccb-4b2a-b054-5ce44679c95e/sold
 
-- **PSA 10**: 1 sale, newest 2025-11-15 at $1,099
-- **PSA 9**: 2 sales, newest 2025-07-01 at $64
-- **CGC 9**: 1 sale, newest 2025-02-24 at $55
+- **PSA 10**: 7 sales, newest 2026-11-26 at $4,920
+- **PSA 9**: 17 sales, newest 2026-11-01 at $485
+- **PSA 8**: 15 sales, newest 2026-11-17 at $275
+- **PSA 7**: 10 sales, newest 2026-12-08 at $94
+- **PSA 6**: 3 sales, newest 2026-08-28 at $70
+- **PSA 5**: 1 sale, newest 2026-04-17 at $48
+- **CGC 10**: 7 sales, newest 2026-10-11 at $552
+- **CGC 9.5**: 1 sale, newest 2026-05-10 at $119
+- **CGC 9**: 10 sales, newest 2026-11-03 at $250
+- **CGC 8.5**: 5 sales, newest 2026-10-10 at $90
+- **BGS 9.5**: 2 sales, newest 2026-10-01 at $1,140
+- **BGS 9**: 1 sale, newest 2026-11-19 at $99
+- **CGC 5.5**: 1 sale, newest 2026-01-30 at $16
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $84
+- **PSA 8.5**: 1 sale, newest 2026-10-10 at $350
 
 ## 2005 Pokémon EX Emerald Glalie #13 Reverse Holo
 `glalie-ex-emerald-reverse-holo-13` · checked 2026-12-08 · eBay
@@ -29807,9 +29819,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-24 at $153
 
 ## 2006 Pokémon EX Crystal Guardians Fearow #18 Reverse Holo
-`fearow-ex-crystal-guardians-reverse-holo-18` · checked 2026-12-08 · eBay
+`fearow-ex-crystal-guardians-reverse-holo-18` · checked 2026-12-10 · eBay, https://alt.xyz/itm/bee9d726-5c94-4c0e-bc0d-7121853f5e58/sold
 
-- **CGC 10**: 1 sale, newest 2026-04-16 at $200
+- **PSA 10**: 4 sales, newest 2026-07-16 at $15,000
+- **PSA 9**: 15 sales, newest 2026-12-06 at $380
+- **PSA 8**: 11 sales, newest 2026-11-25 at $104
+- **PSA 7**: 7 sales, newest 2026-11-28 at $91
+- **PSA 6**: 1 sale, newest 2026-04-12 at $18
+- **PSA 4**: 1 sale, newest 2026-12-03 at $35
+- **CGC 10**: 2 sales, newest 2026-05-12 at $238
+- **CGC 9.5**: 3 sales, newest 2026-09-13 at $110
+- **CGC 9**: 3 sales, newest 2026-09-20 at $65
+- **CGC 8.5**: 6 sales, newest 2026-11-25 at $73
+- **CGC 7**: 1 sale, newest 2026-01-19 at $25
 
 ## 2006 Pokémon EX Crystal Guardians Groudon ex #93 Holo
 `groudon-ex-ex-crystal-guardians-holo-93` · checked 2026-12-08 · eBay, Heritage, Fanatics

@@ -4060,3 +4060,5 @@ exploud-ex-emerald-holo-3 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the 
 exploud-ex-ex-crystal-guardians-holo-92 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 85 from Alt; pop 34 grades
 exploud-ex-hidden-legends-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 65 from Alt; pop 22 grades
 falinks-v-shining-fates-shiny-vault-sv115 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 60 from Alt; pop 23 grades
+farfetchd-ex-emerald-holo-107 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 78 from Alt; pop 28 grades
+fearow-ex-crystal-guardians-reverse-holo-18 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 54 from Alt; pop 24 grades
