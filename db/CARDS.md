@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 166001 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 166052 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32845,14 +32845,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-11-23 at $100
 
 ## 2007 Pokémon EX Power Keepers Fighting Energy #108 Holo
-`fighting-energy-ex-power-keepers-holo-108` · checked 2026-12-08 · eBay
+`fighting-energy-ex-power-keepers-holo-108` · checked 2026-12-10 · eBay, https://alt.xyz/itm/58308d7c-ea4a-4dfd-a4b6-7374e284185d/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-23 at $100
+- **PSA 10**: 7 sales, newest 2026-06-28 at $79
+- **PSA 9**: 5 sales, newest 2026-09-28 at $30
+- **PSA 8**: 12 sales, newest 2026-11-05 at $6
+- **PSA 7**: 1 sale, newest 2026-07-23 at $2
+- **CGC 9**: 1 sale, newest 2026-03-28 at $16
+- **CGC 8.5**: 2 sales, newest 2026-10-14 at $19
+- **CGC 5.5**: 1 sale, newest 2026-01-25 at $5
 
 ## 2007 Pokémon EX Power Keepers Fire Energy #104 Holo
-`fire-energy-ex-power-keepers-holo-104` · checked 2026-12-08 · eBay
+`fire-energy-ex-power-keepers-holo-104` · checked 2026-12-10 · eBay, https://alt.xyz/itm/ae7f3ebc-0d88-461f-9744-09d00bd44ee9/sold
 
-- **PSA 10**: 1 sale, newest 2025-03-25 at $89
+- **PSA 10**: 4 sales, newest 2026-05-03 at $79
+- **PSA 9**: 7 sales, newest 2026-10-25 at $24
+- **PSA 8**: 9 sales, newest 2026-11-05 at $13
+- **PSA 7**: 1 sale, newest 2026-08-13 at $4
+- **CGC 10**: 1 sale, newest 2026-08-30 at $15
+- **CGC 9.5**: 1 sale, newest 2026-10-06 at $110
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $10
 
 ## 2007 Pokémon EX Power Keepers Flareon Gold Star #100 Holo
 `flareon-gold-star-ex-power-keepers-holo-100` · checked 2026-12-06 · Heritage, eBay, Fanatics

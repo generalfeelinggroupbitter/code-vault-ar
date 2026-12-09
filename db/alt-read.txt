@@ -4079,3 +4079,5 @@ fieldworker-ex-legend-maker-reverse-holo-73 | ONEREAD-DONE | 2026-12-10 | replac
 fighting-energy-ex-holon-phantoms-holo-110 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 27 from Alt; pop 23 grades
 falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 feebas-ex-hidden-legends-reverse-holo-61 | MACHINE-FAIL | 2026-12-10 | no sales on https://alt.xyz/itm/4b486678-381c-45e4-a688-a0964476b98d/sold
+fighting-energy-ex-power-keepers-holo-108 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 29 from Alt; pop 22 grades
+fire-energy-ex-power-keepers-holo-104 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 23 from Alt; pop 23 grades
