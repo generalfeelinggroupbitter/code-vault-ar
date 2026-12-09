@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172085 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172195 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37672,11 +37672,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-19 at $253
 
 ## 2021 Pokémon Japanese Eevee Heroes Glaceon V #077/069 Alt Art
-`glaceon-v-japanese-eevee-heroes-alt-art-077` · checked 2026-12-07 · -
+`glaceon-v-japanese-eevee-heroes-alt-art-077` · checked 2026-12-10 · https://alt.xyz/itm/41276015-9a58-41a0-892f-c8794574d990/sold
 
-- **PSA 10**: 31 sales, newest 2026-12-05 at $165
-- **PSA 9**: 6 sales, newest 2026-12-01 at $83
-- **PSA 8**: 2 sales, newest 2026-02-28 at $90
+- **PSA 10**: 14 sales, newest 2025-11-03 at $160
+- **PSA 9**: 3 sales, newest 2025-04-07 at $100
+- **PSA 8**: 1 sale, newest 2025-11-22 at $97
+- **BGS 10**: 1 sale, newest 2026-05-29 at $306
+- **BGS 9.5**: 2 sales, newest 2026-04-27 at $100
+- **BGS 9**: 2 sales, newest 2026-11-29 at $77
 
 ## 2021 Pokémon Japanese Eevee Heroes Jolteon V #079/069 Alt Art
 `jolteon-v-japanese-eevee-heroes-alt-art-079` · checked 2026-12-07 · -
@@ -38536,9 +38539,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $369
 
 ## 2022 Pokémon Japanese VSTAR Universe Glaceon VSTAR #217/172 SAR
-`glaceon-vstar-sar-japanese-vstar-universe-217` · checked 2026-12-07 · -
+`glaceon-vstar-sar-japanese-vstar-universe-217` · checked 2026-12-10 · https://alt.xyz/itm/e4284898-2e62-489a-bfb9-247c5c79d28e/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $58
+- **PSA 10**: 16 sales, newest 2026-12-09 at $80
+- **PSA 9**: 16 sales, newest 2026-12-03 at $36
+- **PSA 8**: 1 sale, newest 2026-07-17 at $40
+- **PSA 7**: 1 sale, newest 2026-05-16 at $350
+- **PSA 5**: 1 sale, newest 2026-04-23 at $30
+- **CGC 10**: 15 sales, newest 2026-12-07 at $59
+- **CGC 9.5**: 6 sales, newest 2026-10-04 at $31
+- **CGC 9**: 9 sales, newest 2026-09-27 at $31
+- **CGC 8.5**: 1 sale, newest 2026-03-08 at $18
+- **CGC 8**: 1 sale, newest 2026-10-29 at $44
+- **BGS 10**: 16 sales, newest 2026-10-26 at $118
+- **BGS 9.5**: 14 sales, newest 2026-11-11 at $41
+- **BGS 9**: 1 sale, newest 2026-05-07 at $37
+- **BGS Black Label 10**: 11 sales, newest 2026-11-01 at $1,008
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $23
+- **CGC Pristine 10**: 14 sales, newest 2026-12-08 at $60
+- **SGC 10**: 1 sale, newest 2026-09-01 at $10
 
 ## 2022 Pokémon Japanese VSTAR Universe Hisuian Zoroark VSTAR #234/172 SAR
 `hisuian-zoroark-vstar-sar-japanese-vstar-universe-234` · checked 2026-12-07 · -

@@ -14,130 +14,34 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-05",
-   "g": "PSA 10",
-   "usd": 165.0,
-   "v": "Alt"
+   "d": "2026-11-29",
+   "g": "BGS 9",
+   "usd": 77,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-12-03",
-   "g": "PSA 10",
-   "usd": 195.0,
-   "v": "Alt"
+   "d": "2026-05-29",
+   "g": "BGS 10",
+   "usd": 306,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-12-01",
-   "g": "PSA 9",
-   "usd": 83.0,
-   "v": "Fanatics"
+   "d": "2026-04-27",
+   "g": "BGS 9.5",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-11-16",
-   "g": "PSA 10",
-   "usd": 176.0,
-   "v": "Fanatics"
+   "d": "2026-03-12",
+   "g": "BGS 9.5",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-10",
-   "g": "PSA 10",
-   "usd": 180.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-11-10",
-   "g": "PSA 10",
-   "usd": 223.38,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-10-24",
-   "g": "PSA 10",
-   "usd": 199.99,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-08-31",
-   "g": "PSA 10",
-   "usd": 300.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-07-18",
-   "g": "PSA 10",
-   "usd": 260.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-07-15",
-   "g": "PSA 10",
-   "usd": 185.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-07-14",
-   "g": "PSA 9",
-   "usd": 76.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-07-04",
-   "g": "PSA 10",
-   "usd": 230.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-04-11",
-   "g": "PSA 9",
-   "usd": 92.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-03-27",
-   "g": "PSA 10",
-   "usd": 170.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-03-04",
-   "g": "PSA 10",
-   "usd": 199.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-03-01",
-   "g": "PSA 10",
-   "usd": 165.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-02-28",
-   "g": "PSA 8",
-   "usd": 90.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-02-20",
-   "g": "PSA 10",
-   "usd": 169.99,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-01-14",
-   "g": "PSA 10",
-   "usd": 180.3,
-   "v": "eBay"
-  },
-  {
-   "d": "2025-12-19",
-   "g": "PSA 10",
-   "usd": 163.5,
-   "v": "eBay"
-  },
-  {
-   "d": "2025-12-18",
-   "g": "PSA 10",
-   "usd": 104.0,
-   "v": "Heritage"
+   "d": "2025-12-21",
+   "g": "BGS 9",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-11-22",
@@ -255,7 +159,35 @@
   "Goldin",
   "Heritage"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/41276015-9a58-41a0-892f-c8794574d990/sold"
+ ],
  "note": "Set swept 2026-12-07: eBay per card (PSA search, all grades, offset 0, count==1 rows >= $50); Alt, Fanatics, Goldin, Heritage at set level plus Goldin/Heritage for Umbreon VMAX.",
- "asOf": "2026-12-07"
+ "asOf": "2026-12-10",
+ "pop": [
+  [
+   "BGS 10",
+   4
+  ],
+  [
+   "BGS 9.5",
+   48
+  ],
+  [
+   "BGS 9",
+   23
+  ],
+  [
+   "BGS 8.5",
+   5
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "BGS 4.5",
+   1
+  ]
+ ]
 }

@@ -4161,3 +4161,5 @@ glaceon-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-
 glaceon-japanese-diamond-pearl-dawn-dash-holo-161 | ONEREAD-DONE | 2026-12-10 | replaced 24 sales of the last 12 months with 28 from Alt; pop 10 grades
 glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 118 sales of the last 12 months with 102 from Alt; pop 34 grades
 glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 | replaced 90 sales of the last 12 months with 65 from Alt; pop 31 grades
+glaceon-v-japanese-eevee-heroes-alt-art-077 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 5 from Alt; pop 6 grades
+glaceon-vstar-sar-japanese-vstar-universe-217 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 127 from Alt; pop 27 grades
