@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172421 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172460 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -486,9 +486,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-28 at $979
 
 ## 1995 Pokémon Japanese Topsun Green Back Golduck #55
-`golduck-japanese-topsun-green-back-55` · checked 2026-12-05 · -
+`golduck-japanese-topsun-green-back-55` · checked 2026-12-10 · https://alt.xyz/itm/198e5094-9dd9-44fe-8258-8cddd4113aaa/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $66
+- **PSA 10**: 1 sale, newest 2026-01-11 at $336
+- **PSA 9**: 5 sales, newest 2026-12-03 at $66
+- **PSA 7**: 3 sales, newest 2026-11-20 at $14
+- **PSA 5**: 1 sale, newest 2026-11-30 at $39
+- **CGC 9**: 1 sale, newest 2025-12-28 at $21
+- **CGC 8**: 1 sale, newest 2026-01-02 at $27
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $17
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $10
 
 ## 1995 Pokémon Japanese Topsun Green Back Growlithe #58
 `growlithe-japanese-topsun-green-back-58` · checked 2026-12-05 · -
@@ -6877,13 +6884,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2025-12-24 at $10
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Golduck #55
-`golduck-japanese-vending-series-3-55` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`golduck-japanese-vending-series-3-55` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/2d3a1d16-8fda-4c3b-9ecd-adad03d2243f/sold
 
-- **PSA 10**: 9 sales, newest 2026-10-11 at $1,535
-- **PSA 9**: 5 sales, newest 2026-11-12 at $287
-- **PSA 8**: 1 sale, newest 2026-09-17 at $100
-- **CGC 10**: 1 sale, newest 2026-11-09 at $200
-- **CGC 9**: 1 sale, newest 2026-10-27 at $112
+- **PSA 10**: 18 sales, newest 2026-12-06 at $2,200
+- **PSA 9**: 16 sales, newest 2026-12-02 at $200
+- **PSA 8**: 4 sales, newest 2026-09-21 at $65
+- **PSA 6**: 2 sales, newest 2026-11-18 at $50
+- **PSA 3**: 2 sales, newest 2026-08-25 at $21
+- **PSA 1**: 1 sale, newest 2026-08-23 at $140
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Hypno #97
 `hypno-japanese-vending-series-3-97` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
