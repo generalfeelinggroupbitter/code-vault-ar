@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 143876 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 144113 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34112,17 +34112,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-12 at $230
 
 ## 2022 Pokémon Japanese Star Birth Charizard VSTAR #015/100 Holo
-`charizard-vstar-japanese-star-birth-holo-015` · checked 2026-12-07 · -
+`charizard-vstar-japanese-star-birth-holo-015` · checked 2026-12-09 · https://alt.xyz/itm/9adc31d2-b1e0-461c-a95d-b45e89418b9a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $60
-- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $52
+- **PSA 10**: 14 sales, newest 2026-12-05 at $60
+- **PSA 9**: 16 sales, newest 2026-12-06 at $48
+- **PSA 8**: 3 sales, newest 2026-11-29 at $21
+- **PSA 7**: 1 sale, newest 2026-01-18 at $12
+- **CGC 10**: 16 sales, newest 2026-12-08 at $8
+- **CGC 9.5**: 16 sales, newest 2026-11-11 at $13
+- **CGC 9**: 12 sales, newest 2026-11-28 at $15
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $14
+- **CGC 8**: 12 sales, newest 2026-10-04 at $15
+- **CGC 7**: 1 sale, newest 2026-04-26 at $23
+- **BGS 10**: 1 sale, newest 2026-06-26 at $71
+- **BGS 9.5**: 8 sales, newest 2026-11-17 at $21
+- **BGS 9**: 9 sales, newest 2026-12-03 at $29
+- **BGS 8**: 1 sale, newest 2026-11-19 at $24
+- **BGS Black Label 10**: 2 sales, newest 2026-07-10 at $665
+- **CGC 5**: 1 sale, newest 2026-08-11 at $10
+- **CGC 6**: 3 sales, newest 2026-08-26 at $8
+- **CGC 7.5**: 6 sales, newest 2026-10-28 at $12
+- **CGC Authentic**: 11 sales, newest 2026-11-09 at $9
+- **CGC Pristine 10**: 14 sales, newest 2026-12-08 at $29
+- **SGC 10**: 12 sales, newest 2026-12-05 at $16
+- **SGC 9.5**: 3 sales, newest 2026-09-07 at $25
 
 ## 2022 Pokémon Japanese Star Birth Charizard VSTAR #118/100 Hyper Rare
-`charizard-vstar-japanese-star-birth-hyper-rare-118` · checked 2026-12-07 · -
+`charizard-vstar-japanese-star-birth-hyper-rare-118` · checked 2026-12-09 · https://alt.xyz/itm/93b2da3b-562e-493e-a82f-7e79571691d4/sold
 > ⚠️ PSA 10 sale of $1,000 on 2026-03-16 is far from the usual $115 (left out of the price)
 
-- **PSA 10**: 28 sales, newest 2026-11-19 at $128
-- **PSA 9**: 1 sale, newest 2025-01-10 at $50
+- **PSA 10**: 26 sales, newest 2026-12-02 at $119
+- **PSA 9**: 8 sales, newest 2026-09-30 at $60
+- **PSA 8**: 1 sale, newest 2026-09-20 at $38
+- **PSA 7**: 1 sale, newest 2026-04-14 at $66
+- **PSA 6**: 2 sales, newest 2026-11-01 at $50
+- **CGC 10**: 16 sales, newest 2026-12-06 at $39
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $26
+- **CGC 9**: 4 sales, newest 2026-09-28 at $99
+- **CGC 8.5**: 2 sales, newest 2026-06-12 at $54
+- **BGS 10**: 5 sales, newest 2026-07-05 at $156
+- **BGS 9.5**: 12 sales, newest 2026-11-08 at $77
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $99
 
 ## 2022 Pokémon Japanese Star Birth Raichu V #106/100 Full Art
 `raichu-v-japanese-star-birth-full-art-106` · checked 2026-12-07 · -
