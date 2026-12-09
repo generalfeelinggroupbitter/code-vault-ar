@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 170079 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 170412 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11307,17 +11307,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-25 at $2,968
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Gengar #94 Holo
-`gengar-japanese-vending-masaki-promo-94-holo` · checked 2026-12-07 · Alt
+`gengar-japanese-vending-masaki-promo-94-holo` · checked 2026-12-10 · Alt, https://alt.xyz/itm/c7dd34cc-a0d3-48b0-bb27-a1dc87b14c8a/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-27 at $168,750
-- **PSA 9**: 3 sales, newest 2026-11-26 at $23,926
-- **PSA 8**: 2 sales, newest 2026-11-30 at $12,600
-- **PSA 7**: 4 sales, newest 2026-11-29 at $7,442
-- **PSA 6**: 20 sales, newest 2026-11-15 at $7,800
-- **PSA 5**: 3 sales, newest 2026-11-29 at $4,800
-- **PSA 4**: 1 sale, newest 2026-11-29 at $4,680
-- **PSA 1**: 1 sale, newest 2026-11-28 at $3,851
-- **CGC 8.5**: 1 sale, newest 2026-09-03 at $7,812
+- **PSA 10**: 10 sales, newest 2026-11-19 at $316,565
+- **PSA 9**: 16 sales, newest 2026-12-03 at $24,600
+- **PSA 8**: 14 sales, newest 2026-12-06 at $13,700
+- **PSA 7**: 14 sales, newest 2026-12-06 at $10,000
+- **PSA 6**: 23 sales, newest 2026-11-18 at $6,937
+- **PSA 5**: 15 sales, newest 2026-12-06 at $4,551
+- **PSA 4**: 14 sales, newest 2026-11-15 at $5,300
+- **PSA 3**: 6 sales, newest 2026-12-05 at $3,950
+- **PSA 2**: 6 sales, newest 2026-12-06 at $2,707
+- **PSA 1**: 7 sales, newest 2026-11-28 at $3,851
+- **CGC 9.5**: 1 sale, newest 2026-06-22 at $22,000
+- **CGC 9**: 4 sales, newest 2026-10-15 at $17,400
+- **CGC 8.5**: 9 sales, newest 2026-10-14 at $14,499
+- **CGC 7**: 4 sales, newest 2026-11-01 at $6,300
+- **BGS 9.5**: 3 sales, newest 2026-09-04 at $34,800
+- **BGS 9**: 7 sales, newest 2026-11-08 at $13,200
+- **BGS 8.5**: 9 sales, newest 2026-09-13 at $9,800
+- **BGS 8**: 6 sales, newest 2026-09-20 at $10,000
+- **BGS 3.5**: 1 sale, newest 2026-10-16 at $4,550
+- **BGS 6**: 1 sale, newest 2026-04-20 at $3,900
+- **BGS 7.5**: 8 sales, newest 2026-09-30 at $9,000
+- **CGC 3.5**: 2 sales, newest 2026-10-25 at $4,100
+- **CGC 6**: 4 sales, newest 2026-10-25 at $5,656
+- **CGC 7.5**: 6 sales, newest 2026-11-01 at $9,000
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $5,400
+- **PSA 1.5**: 1 sale, newest 2026-07-04 at $4,200
+- **PSA 7.5**: 1 sale, newest 2026-01-18 at $5,100
+- **SGC 10**: 1 sale, newest 2026-05-03 at $18,600
+- **SGC 6**: 1 sale, newest 2026-11-06 at $7,400
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Golem #76 Holo
 `golem-japanese-vending-masaki-promo-76-holo` · checked 2026-12-04 · Alt
@@ -38249,9 +38269,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $67
 
 ## 2022 Pokémon Japanese VSTAR Universe Gengar #048 Holo
-`gengar-japanese-vstar-universe-holo-048` · checked 2026-12-07 · -
+`gengar-japanese-vstar-universe-holo-048` · checked 2026-12-10 · https://alt.xyz/itm/258587a2-5a54-42cf-95cc-1bd5889de4f3/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $63
+- **PSA 10**: 14 sales, newest 2026-12-08 at $74
+- **PSA 9**: 14 sales, newest 2026-12-08 at $35
+- **PSA 8**: 2 sales, newest 2026-03-25 at $16
+- **PSA 7**: 2 sales, newest 2026-04-03 at $10
+- **PSA 6**: 3 sales, newest 2026-06-26 at $11
+- **PSA 5**: 2 sales, newest 2026-09-28 at $10
+- **CGC 10**: 14 sales, newest 2026-12-05 at $22
+- **CGC 9.5**: 16 sales, newest 2026-11-19 at $13
+- **CGC 9**: 11 sales, newest 2026-12-02 at $11
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $10
+- **CGC 8**: 14 sales, newest 2026-12-05 at $8
+- **CGC 7**: 8 sales, newest 2026-09-20 at $8
+- **BGS 10**: 4 sales, newest 2026-11-03 at $112
+- **BGS 9.5**: 2 sales, newest 2026-10-14 at $61
+- **BGS 8.5**: 1 sale, newest 2026-01-25 at $8
+- **BGS 8**: 1 sale, newest 2026-01-25 at $10
+- **CGC 4.5**: 2 sales, newest 2026-10-06 at $10
+- **CGC 5**: 1 sale, newest 2026-08-12 at $5
+- **CGC 6**: 1 sale, newest 2026-11-01 at $7
+- **CGC 7.5**: 13 sales, newest 2026-10-25 at $8
+- **CGC Authentic**: 15 sales, newest 2026-12-04 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $28
+- **PSA 8.5**: 3 sales, newest 2026-11-29 at $30
 
 ## 2022 Pokémon Japanese VSTAR Universe Giratina VSTAR #261/172 SAR
 `giratina-vstar-sar-japanese-vstar-universe-261` · checked 2026-12-07 · -
