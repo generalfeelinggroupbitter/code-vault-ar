@@ -388,8 +388,18 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .setrow.planrow { background: #fff3f4; } .setrow.planrow span::before { content: "⭐ "; }
 .plans { display: grid; gap: 12px; margin-top: 6px; }
 .plan { position: relative; background: var(--soft); border-radius: 20px; padding: 18px 16px 16px; }
-.plan.best { background: #fff; box-shadow: inset 0 0 0 2.5px #e80012, 0 10px 26px rgba(232,0,18,.14); }
-.plan .ptag { position: absolute; top: -10px; right: 16px; background: #e80012; color: #fff; border-radius: 99px; padding: 4px 10px; font: 800 11.5px Poppins, sans-serif; letter-spacing: .02em; }
+.plan.best { color: #fff; background: radial-gradient(120% 90% at 0% 0%, #ff3b4a 0%, #e80012 38%, #7a0009 100%); box-shadow: 0 14px 34px rgba(232,0,18,.35); overflow: hidden; padding: 22px 18px 18px; }
+.plan.best::before { content: ""; position: absolute; inset: -40%; background: linear-gradient(115deg, transparent 40%, rgba(255,255,255,.28) 48%, rgba(255,230,160,.22) 52%, transparent 60%); animation: holo 4.5s ease-in-out infinite; pointer-events: none; }
+@keyframes holo { 0% { transform: translateX(-35%); } 60%, 100% { transform: translateX(35%); } }
+@media (prefers-reduced-motion: reduce) { .plan.best::before { animation: none; } }
+.plan.best > * { position: relative; }
+.plan .ptag { border-radius: 99px; padding: 5px 12px; font: 800 12px Poppins, sans-serif; letter-spacing: .02em; }
+.plan.best .ptag { position: static; display: inline-block; margin-bottom: 8px; background: #fff; color: #e80012; }
+.plan.best h3 { font-size: 22px; } .plan.best .pprice { font-size: 34px; } .plan.best .pprice small { color: rgba(255,255,255,.8); }
+.plan.best .pday { margin: -8px 0 12px; font: 700 13px Poppins, sans-serif; color: #ffe3a3; }
+.plan.best li { font-weight: 600; } .plan.best li::before { content: "★ "; color: #ffe3a3; }
+.plan.best .big { background: #fff; color: #e80012; box-shadow: 0 6px 16px rgba(0,0,0,.18); }
+.plan.best.cur .big { background: rgba(255,255,255,.25); color: #fff; box-shadow: none; }
 .plan h3 { margin: 0; font: 800 18px Poppins, sans-serif; } .plan .pprice { margin: 2px 0 10px; font: 800 26px Poppins, sans-serif; } .plan .pprice small { font: 600 13px Poppins, sans-serif; color: var(--muted); }
 .plan ul { margin: 0 0 12px; padding: 0; list-style: none; display: grid; gap: 6px; } .plan li { font: 500 14px/1.4 Poppins, sans-serif; } .plan li::before { content: "✓ "; color: #e80012; font-weight: 800; }
 .plan .big { width: 100%; padding: 12px; } .plan.cur .big { background: #fff; color: var(--muted); box-shadow: inset 0 0 0 2px #d8d9dc; }
@@ -2069,10 +2079,11 @@ function renderPlans(main) {
   const cur = CVPlans.plan(), own = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
   main.append(el("div", "hint", own ? "You're the owner: no scan limit." : "You're on " + cur.name + (cur.id === "free" ? " · " + Math.max(0, 3 - used) + " of 3 free scans left" : "")));
   const box = el("div", "plans");
-  CVPlans.PLANS.forEach((p) => {
+  [...CVPlans.PLANS].sort((a, b) => b.price - a.price).forEach((p) => {   // the best-value plan sits on top
     const c = el("div", "plan" + (p.tag ? " best" : "") + (p.id === cur.id ? " cur" : "")); c.dataset.plan = p.id;
     if (p.tag) c.append(el("div", "ptag", p.tag));
     c.append(el("h3", "", p.name)); const pp = el("div", "pprice", CVPlans.price(p)); if (p.per) pp.append(el("small", "", " / " + p.per)); c.append(pp);
+    if (p.day) c.append(el("div", "pday", p.day));
     const ul = el("ul"); p.perks.forEach((x) => ul.append(el("li", "", x))); c.append(ul);
     const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "unlimited" ? "Go Unlimited" : "Choose Plus"); b.type = "button";
     if (p.id === cur.id || p.id === "free") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
