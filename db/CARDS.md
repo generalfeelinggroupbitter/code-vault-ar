@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132356 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132502 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18745,17 +18745,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-28 at $42
 
 ## 2002 Pokémon Aquapolis Holo Ampharos #H1/H32
-`ampharos-aquapolis-holo-h1` · checked 2026-12-07 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
+`ampharos-aquapolis-holo-h1` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/40d8476e-dd93-4b76-9ae3-caab9f005421/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-26 at $30,600
-- **PSA 9**: 4 sales, newest 2026-11-26 at $1,440
-- **PSA 8**: 5 sales, newest 2026-03-02 at $300
-- **PSA 7**: 8 sales, newest 2026-10-17 at $680
-- **PSA 6**: 10 sales, newest 2026-06-24 at $230
-- **PSA 5**: 1 sale, newest 2023-12-22 at $24
-- **PSA 1**: 1 sale, newest 2023-12-22 at $20
+- **PSA 10**: 17 sales, newest 2026-11-26 at $30,600
+- **PSA 9**: 17 sales, newest 2026-11-26 at $1,440
+- **PSA 8**: 15 sales, newest 2026-11-15 at $815
+- **PSA 7**: 13 sales, newest 2026-10-21 at $692
+- **PSA 6**: 16 sales, newest 2026-11-18 at $223
+- **PSA 5**: 6 sales, newest 2026-07-08 at $204
+- **PSA 1**: 9 sales, newest 2026-11-04 at $166
+- **CGC 10**: 3 sales, newest 2026-10-08 at $4,184
 - **CGC 9.5**: 1 sale, newest 2022-10-19 at $312
-- **Raw**: 3 sales, newest 2026-11-30 at $51
+- **CGC 9**: 1 sale, newest 2026-02-01 at $234
+- **CGC 8.5**: 2 sales, newest 2026-10-07 at $750
+- **CGC 7**: 1 sale, newest 2026-11-11 at $345
+- **BGS 9.5**: 1 sale, newest 2026-08-09 at $1,825
+- **BGS 9**: 3 sales, newest 2026-09-07 at $1,000
+- **BGS 8.5**: 1 sale, newest 2026-04-05 at $276
+- **BGS 8**: 1 sale, newest 2026-06-21 at $235
+- **CGC 2**: 1 sale, newest 2026-09-22 at $149
+- **CGC 5**: 1 sale, newest 2026-10-01 at $190
+- **CGC 6.5**: 1 sale, newest 2026-07-12 at $126
+- **CGC 7.5**: 2 sales, newest 2026-10-04 at $444
+- **CGC Pristine 10**: 1 sale, newest 2026-10-15 at $36,324
 
 ## 2002 Pokémon Aquapolis Holo Arcanine #H2/H32
 `arcanine-aquapolis-holo-h2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
@@ -31458,9 +31470,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-01-16 at $100
 
 ## 2019 Pokémon Hidden Fates Altaria GX #SV77/SV94 Shiny Vault Holo
-`altaria-gx-hidden-fates-shiny-vault-sv77` · checked 2026-12-06 · eBay (3-year)
+`altaria-gx-hidden-fates-shiny-vault-sv77` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/28edaec3-7793-4248-a8c1-16fb430ce492/sold
 
-- **PSA 10**: 3 sales, newest 2025-07-30 at $90
+- **PSA 10**: 19 sales, newest 2026-12-02 at $99
+- **PSA 9**: 15 sales, newest 2026-12-07 at $30
+- **PSA 8**: 6 sales, newest 2026-11-19 at $29
+- **CGC 10**: 14 sales, newest 2026-11-25 at $59
+- **CGC 9.5**: 1 sale, newest 2026-10-16 at $23
+- **CGC 9**: 7 sales, newest 2026-11-29 at $20
+- **CGC 8.5**: 1 sale, newest 2026-02-27 at $11
+- **BGS 10**: 1 sale, newest 2026-01-24 at $255
+- **BGS 9.5**: 1 sale, newest 2026-04-12 at $71
+- **BGS 9**: 2 sales, newest 2026-04-23 at $25
+- **BGS 8**: 1 sale, newest 2026-08-23 at $12
+- **CGC Authentic**: 1 sale, newest 2026-05-07 at $170
+- **CGC Pristine 10**: 6 sales, newest 2026-11-03 at $100
+- **SGC 10**: 1 sale, newest 2026-10-08 at $13
 
 ## 2019 Pokémon Hidden Fates Articuno GX #SV54/SV94 Shiny Vault Holo
 `articuno-gx-hidden-fates-shiny-vault-sv54` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
