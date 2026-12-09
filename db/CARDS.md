@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 164112 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 164369 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18150,9 +18150,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-02 at $51
 
 ## 2001 Pokémon Japanese The Town on No Map Espeon #046 Holo (Unlimited)
-`espeon-japanese-the-town-on-no-map-holo-46` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`espeon-japanese-the-town-on-no-map-holo-46` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/2e9ac16e-1ec8-47b6-a44d-1d5d98d2a11e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $3,720
+- **PSA 10**: 7 sales, newest 2026-11-08 at $3,720
+- **PSA 9**: 4 sales, newest 2026-11-03 at $1,725
+- **PSA 8**: 6 sales, newest 2026-08-30 at $735
+- **PSA 7**: 3 sales, newest 2026-07-11 at $500
+- **PSA 6**: 3 sales, newest 2026-11-15 at $500
+- **PSA 5**: 1 sale, newest 2026-10-18 at $324
+- **PSA 4**: 1 sale, newest 2026-07-26 at $280
+- **PSA 1**: 1 sale, newest 2026-10-17 at $350
+- **CGC 10**: 1 sale, newest 2026-03-11 at $1,100
+- **CGC 9**: 1 sale, newest 2026-01-14 at $305
+- **BGS 7**: 1 sale, newest 2026-07-03 at $385
 
 ## 2001 Pokémon Japanese The Town on No Map Espeon #046 Holo 1st Edition
 `espeon-japanese-the-town-on-no-map-1st-edition-holo-46` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/1a53199b-ffd1-4cbd-8c91-49e8f3f19796/sold
@@ -19054,19 +19064,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-12-28 at $82
 
 ## 2001 Pokémon Neo Discovery Unlimited Espeon #1/75 Holo
-`espeon-neo-discovery-unlimited-holo-1` · checked 2026-12-04 · Fanatics, Goldin
+`espeon-neo-discovery-unlimited-holo-1` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/39f677f1-e679-4543-8dac-1536e1c8a71c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $8,700
-- **PSA 9**: 3 sales, newest 2026-11-23 at $630
-- **PSA 8**: 3 sales, newest 2026-11-09 at $370
-- **PSA 7**: 3 sales, newest 2026-03-02 at $209
-- **PSA 6**: 3 sales, newest 2026-11-24 at $178
-- **PSA 5**: 3 sales, newest 2026-09-07 at $159
-- **PSA 4**: 1 sale, newest 2024-03-01 at $27
-- **PSA 3**: 1 sale, newest 2026-11-09 at $103
-- **PSA 2**: 1 sale, newest 2023-10-06 at $23
-- **PSA 1**: 1 sale, newest 2023-06-16 at $23
-- **CGC 2.5**: 1 sale, newest 2026-11-30 at $84
+- **PSA 10**: 16 sales, newest 2026-11-22 at $8,700
+- **PSA 9**: 14 sales, newest 2026-12-05 at $655
+- **PSA 8**: 16 sales, newest 2026-12-04 at $450
+- **PSA 7**: 17 sales, newest 2026-12-04 at $365
+- **PSA 6**: 15 sales, newest 2026-12-08 at $275
+- **PSA 5**: 16 sales, newest 2026-11-26 at $161
+- **PSA 4**: 17 sales, newest 2026-10-25 at $185
+- **PSA 3**: 15 sales, newest 2026-11-02 at $138
+- **PSA 2**: 5 sales, newest 2026-10-29 at $161
+- **PSA 1**: 15 sales, newest 2026-10-18 at $163
+- **CGC 10**: 6 sales, newest 2026-10-18 at $2,800
+- **CGC 9.5**: 1 sale, newest 2026-02-23 at $399
+- **CGC 9**: 16 sales, newest 2026-11-02 at $375
+- **CGC 8.5**: 16 sales, newest 2026-11-17 at $365
+- **CGC 8**: 15 sales, newest 2026-10-18 at $400
+- **CGC 7**: 2 sales, newest 2026-10-25 at $252
+- **BGS 9.5**: 1 sale, newest 2026-06-20 at $1,350
+- **BGS 9**: 7 sales, newest 2026-11-18 at $770
+- **BGS 8.5**: 4 sales, newest 2026-10-28 at $255
+- **BGS 8**: 5 sales, newest 2026-11-01 at $298
+- **BGS 5**: 2 sales, newest 2025-12-29 at $122
+- **BGS 6.5**: 1 sale, newest 2026-12-08 at $77
+- **BGS 7**: 1 sale, newest 2026-01-18 at $145
+- **CGC 1**: 1 sale, newest 2026-10-24 at $125
+- **CGC 2.5**: 1 sale, newest 2026-11-29 at $84
+- **CGC 3**: 2 sales, newest 2026-12-06 at $111
+- **CGC 3.5**: 1 sale, newest 2026-09-08 at $159
+- **CGC 5**: 1 sale, newest 2026-09-05 at $284
+- **CGC 5.5**: 2 sales, newest 2026-10-22 at $165
+- **CGC 6**: 4 sales, newest 2026-09-20 at $192
+- **CGC 6.5**: 2 sales, newest 2026-06-02 at $200
+- **CGC 7.5**: 6 sales, newest 2026-12-04 at $275
+- **CGC Authentic**: 3 sales, newest 2026-05-07 at $175
+- **CGC Pristine 10**: 1 sale, newest 2026-02-21 at $3,000
+- **PSA 1.5**: 2 sales, newest 2026-08-09 at $418
+- **PSA 7.5**: 1 sale, newest 2026-01-14 at $200
+- **PSA 8.5**: 1 sale, newest 2026-04-19 at $425
+- **SGC 4**: 1 sale, newest 2025-12-13 at $65
+- **SGC 8.5**: 1 sale, newest 2026-09-07 at $275
+- **SGC 9**: 1 sale, newest 2026-03-16 at $275
 
 ## 2001 Pokémon Neo Discovery Unlimited Forretress #2/75 Holo
 `forretress-neo-discovery-unlimited-holo-2` · checked 2026-12-04 · Fanatics, Goldin
