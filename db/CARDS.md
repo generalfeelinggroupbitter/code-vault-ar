@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132086 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132253 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -10509,12 +10509,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-05-19 at $8,000
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Alakazam #65 Holo
-`alakazam-japanese-vending-masaki-promo-65-holo` · checked 2026-12-04 · Alt, eBay
+`alakazam-japanese-vending-masaki-promo-65-holo` · checked 2026-12-09 · Alt, eBay, https://alt.xyz/itm/9bd2e1be-4c77-4cd1-b18a-711a4bf0d606/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-26 at $7,890
-- **PSA 8**: 3 sales, newest 2026-11-28 at $2,492
-- **PSA 7**: 2 sales, newest 2026-11-22 at $1,892
-- **PSA 6**: 2 sales, newest 2026-11-22 at $1,525
+- **PSA 10**: 5 sales, newest 2026-10-22 at $132,000
+- **PSA 9**: 18 sales, newest 2026-11-26 at $7,890
+- **PSA 8**: 15 sales, newest 2026-11-28 at $2,492
+- **PSA 7**: 15 sales, newest 2026-11-22 at $1,892
+- **PSA 6**: 16 sales, newest 2026-12-06 at $1,400
+- **PSA 5**: 15 sales, newest 2026-11-22 at $1,220
+- **PSA 4**: 7 sales, newest 2026-10-29 at $1,020
+- **PSA 3**: 1 sale, newest 2026-05-11 at $804
+- **PSA 2**: 5 sales, newest 2026-11-01 at $788
+- **PSA 1**: 2 sales, newest 2026-11-08 at $1,225
+- **BGS 9**: 5 sales, newest 2026-11-22 at $3,120
+- **BGS 8.5**: 6 sales, newest 2026-12-02 at $2,325
+- **BGS 8**: 3 sales, newest 2026-08-20 at $1,606
+- **BGS 7**: 1 sale, newest 2026-10-04 at $2,250
+- **PSA 8.5**: 1 sale, newest 2026-06-25 at $2,968
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Gengar #94 Holo
 `gengar-japanese-vending-masaki-promo-94-holo` · checked 2026-12-07 · Alt
@@ -21767,17 +21778,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-08-24 at $1,220
 
 ## 2002 Pokémon Skyridge Holo Alakazam #H1/H32
-`alakazam-skyridge-holo-h1` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
+`alakazam-skyridge-holo-h1` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/bcfda4a2-1ec2-49c4-9822-4ac0d639b93d/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-30 at $17,080
-- **PSA 9**: 9 sales, newest 2026-11-27 at $3,750
-- **PSA 8**: 5 sales, newest 2026-12-02 at $3,050
-- **PSA 4**: 1 sale, newest 2026-12-02 at $950
-- **CGC 10**: 3 sales, newest 2026-11-29 at $3,500
-- **CGC 8.5**: 1 sale, newest 2021-10-19 at $276
-- **BGS 9.5**: 5 sales, newest 2026-12-01 at $2,499
-- **BGS 9**: 2 sales, newest 2026-12-02 at $1,825
-- **CGC Pristine 10**: 3 sales, newest 2026-11-30 at $5,201
+- **PSA 10**: 12 sales, newest 2026-12-03 at $14,974
+- **PSA 9**: 17 sales, newest 2026-11-27 at $3,750
+- **PSA 8**: 17 sales, newest 2026-12-02 at $3,050
+- **PSA 7**: 10 sales, newest 2026-12-08 at $2,252
+- **PSA 6**: 5 sales, newest 2026-09-19 at $1,200
+- **PSA 5**: 1 sale, newest 2026-11-29 at $820
+- **PSA 4**: 5 sales, newest 2026-12-02 at $950
+- **PSA 1**: 2 sales, newest 2026-11-14 at $1,200
+- **CGC 10**: 5 sales, newest 2026-11-29 at $3,500
+- **CGC 9**: 6 sales, newest 2026-10-28 at $2,325
+- **CGC 8.5**: 2 sales, newest 2026-11-28 at $1,801
+- **CGC 8**: 2 sales, newest 2026-05-18 at $1,199
+- **BGS 9.5**: 7 sales, newest 2026-12-01 at $2,499
+- **BGS 9**: 7 sales, newest 2026-12-02 at $1,825
+- **BGS 8.5**: 3 sales, newest 2026-10-28 at $2,275
+- **BGS 8**: 1 sale, newest 2026-09-21 at $1,425
+- **CGC 4**: 1 sale, newest 2026-10-22 at $697
+- **CGC 7.5**: 1 sale, newest 2026-01-14 at $589
+- **CGC Pristine 10**: 4 sales, newest 2026-11-29 at $5,201
+- **PSA 8.5**: 1 sale, newest 2026-11-05 at $1,651
 
 ## 2002 Pokémon Skyridge Holo Articuno #H3/165
 `articuno-skyridge-holo-h3` · checked 2026-12-04 · Fanatics, Goldin
