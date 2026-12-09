@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133916 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 134037 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27038,11 +27038,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-07 at $1,675
 
 ## 2006 Pokémon EX Legend Maker Aron #48 Reverse Holo
-`aron-ex-legend-maker-reverse-holo-48` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`aron-ex-legend-maker-reverse-holo-48` · checked 2026-12-09 · eBay, Fanatics, Heritage, https://alt.xyz/itm/c0a20ae7-1dd2-4172-8743-a4f063fb8163/sold
 
-- **PSA 9**: 1 sale, newest 2026-08-25 at $190
-- **PSA 7**: 1 sale, newest 2026-09-21 at $69
-- **CGC 10**: 2 sales, newest 2026-10-29 at $60
+- **PSA 10**: 2 sales, newest 2026-08-04 at $3,000
+- **PSA 9**: 16 sales, newest 2026-11-27 at $246
+- **PSA 8**: 9 sales, newest 2026-12-07 at $200
+- **PSA 7**: 2 sales, newest 2026-09-21 at $69
+- **PSA 6**: 3 sales, newest 2026-09-08 at $45
+- **PSA 5**: 3 sales, newest 2026-09-07 at $35
+- **CGC 10**: 8 sales, newest 2026-10-04 at $492
+- **CGC 9.5**: 4 sales, newest 2026-10-15 at $494
+- **CGC 9**: 6 sales, newest 2026-09-22 at $185
+- **CGC 8.5**: 3 sales, newest 2026-09-06 at $31
+- **CGC 7.5**: 1 sale, newest 2026-02-25 at $16
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-09-24 at $1,250
 
 ## 2006 Pokémon EX Legend Maker Banette ex #85 Holo
 `banette-ex-ex-legend-maker-holo-85` · checked 2026-12-06 · eBay, Fanatics, Heritage
@@ -28339,9 +28349,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-01 at $31
 
 ## 2007 Pokémon EX Power Keepers Armaldo #3 Holo
-`armaldo-ex-power-keepers-holo-3` · checked 2026-12-08 · Alt
+`armaldo-ex-power-keepers-holo-3` · checked 2026-12-09 · Alt, https://alt.xyz/itm/937e5de2-9d22-400a-ac6f-370633bec339/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $1,678
+- **PSA 10**: 16 sales, newest 2026-12-06 at $710
+- **PSA 9**: 15 sales, newest 2026-11-10 at $200
+- **PSA 8**: 14 sales, newest 2026-11-05 at $66
+- **PSA 7**: 3 sales, newest 2026-10-08 at $53
+- **PSA 6**: 1 sale, newest 2026-09-27 at $16
+- **CGC 10**: 6 sales, newest 2026-11-16 at $94
+- **CGC 9.5**: 2 sales, newest 2026-08-28 at $58
+- **CGC 9**: 3 sales, newest 2026-10-15 at $42
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $16
+- **CGC 8**: 1 sale, newest 2026-10-11 at $19
+- **CGC 5**: 1 sale, newest 2026-07-26 at $7
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-07-26 at $204
 
 ## 2007 Pokémon EX Power Keepers Baltoy #44 Reverse Holo
 `baltoy-ex-power-keepers-reverse-holo-44` · checked 2026-12-08 · eBay
