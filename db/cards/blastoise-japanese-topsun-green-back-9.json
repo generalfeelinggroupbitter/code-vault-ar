@@ -26,17 +26,107 @@
   {
    "d": "2026-11-16",
    "g": "PSA 10",
-   "usd": 3470.0,
-   "v": "eBay (auction)"
+   "usd": 3470,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-06-08",
+   "d": "2026-10-31",
+   "g": "PSA 9",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 900,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 4050,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 9",
+   "usd": 438,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 9",
+   "usd": 374,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 5500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 9",
+   "usd": 480,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-07-15",
+   "g": "PSA 6",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-07",
    "g": "PSA 4",
-   "usd": 64.8,
-   "v": "Fanatics (auction)"
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 8",
+   "usd": 175,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-15",
+   "g": "PSA 9",
+   "usd": 199,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-08",
+   "g": "PSA 4",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-19",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-25",
+   "g": "PSA 8",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-09",
  "story": [
   [
    "Origin",
@@ -49,6 +139,71 @@
   [
    "Set",
    "The first Topsun set covers the Red and Green Pokémon except Mew, who was added late in development. Why Mew is missing is unexplained."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8d4c43cb-58ac-41e6-a36c-eebd371158ee/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   63
+  ],
+  [
+   "PSA 9",
+   70
+  ],
+  [
+   "PSA 8",
+   68
+  ],
+  [
+   "PSA 7",
+   36
+  ],
+  [
+   "PSA 6",
+   45
+  ],
+  [
+   "PSA 5",
+   37
+  ],
+  [
+   "PSA 4",
+   24
+  ],
+  [
+   "PSA 3",
+   11
+  ],
+  [
+   "PSA 2",
+   10
+  ],
+  [
+   "PSA 1",
+   10
+  ],
+  [
+   "PSA Authentic",
+   1
+  ],
+  [
+   "BGS 9.5",
+   3
+  ],
+  [
+   "BGS 8.5",
+   3
+  ],
+  [
+   "BGS 7.5",
+   2
+  ],
+  [
+   "BGS 6.5",
+   1
   ]
  ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 137349 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 137402 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -333,10 +333,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-03-22 at $31
 
 ## 1995 Pokémon Japanese Topsun Green Back Blastoise #9
-`blastoise-japanese-topsun-green-back-9` · checked 2026-12-05 · -
+`blastoise-japanese-topsun-green-back-9` · checked 2026-12-09 · https://alt.xyz/itm/8d4c43cb-58ac-41e6-a36c-eebd371158ee/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $3,470
-- **PSA 4**: 1 sale, newest 2026-06-08 at $65
+- **PSA 10**: 3 sales, newest 2026-11-16 at $3,470
+- **PSA 9**: 9 sales, newest 2026-10-31 at $1,000
+- **PSA 8**: 2 sales, newest 2026-05-17 at $175
+- **PSA 6**: 1 sale, newest 2026-07-15 at $70
+- **PSA 4**: 2 sales, newest 2026-06-07 at $65
 
 ## 1995 Pokémon Japanese Topsun Green Back Caterpie #10
 `caterpie-japanese-topsun-green-back-10` · checked 2026-12-05 · -
@@ -25174,10 +25177,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-03-13 at $136
 
 ## 2005 Pokémon EX Emerald Blaziken #1 Reverse Holo
-`blaziken-ex-emerald-reverse-holo-1` · checked 2026-12-08 · eBay
+`blaziken-ex-emerald-reverse-holo-1` · checked 2026-12-09 · eBay, https://alt.xyz/itm/c9f29b9b-77f0-454b-9275-0daf1b44c86b/sold
 
-- **PSA 9**: 3 sales, newest 2026-07-20 at $775
-- **PSA 8**: 1 sale, newest 2025-10-15 at $80
+- **PSA 10**: 1 sale, newest 2026-10-11 at $31,800
+- **PSA 9**: 13 sales, newest 2026-10-25 at $1,710
+- **PSA 8**: 8 sales, newest 2026-10-18 at $860
+- **PSA 7**: 4 sales, newest 2026-10-08 at $300
+- **PSA 6**: 1 sale, newest 2026-07-26 at $200
+- **PSA 2**: 2 sales, newest 2026-09-03 at $175
+- **PSA 1**: 1 sale, newest 2026-04-12 at $300
+- **CGC 10**: 4 sales, newest 2026-08-14 at $780
+- **CGC 9**: 2 sales, newest 2026-06-21 at $372
+- **CGC 8.5**: 1 sale, newest 2026-03-30 at $250
+- **BGS 9**: 1 sale, newest 2026-09-06 at $466
+- **CGC 6**: 2 sales, newest 2026-10-12 at $189
+- **CGC 6.5**: 1 sale, newest 2026-06-03 at $95
+- **CGC 7.5**: 1 sale, newest 2026-04-15 at $250
 
 ## 2005 Pokémon EX Emerald Breloom #22 Reverse Holo
 `breloom-ex-emerald-reverse-holo-22` · checked 2026-12-08 · eBay
