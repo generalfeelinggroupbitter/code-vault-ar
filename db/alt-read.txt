@@ -4085,3 +4085,5 @@ flaaffy-expedition-reverse-holo-77 | ONEREAD-DONE | 2026-12-10 | replaced 1 sale
 flareon-ex-delta-species-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 116 from Alt; pop 42 grades
 flareon-ex-delta-species-reverse-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 103 from Alt; pop 33 grades
 flareon-ex-ex-delta-species-holo-108 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 131 from Alt; pop 36 grades
+flareon-ex-sar-japanese-terastal-festival-202 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 149 from Alt; pop 30 grades
+flareon-ex-unseen-forces-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 83 from Alt; pop 34 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 166409 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 166635 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28840,10 +28840,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-11 at $3,999
 
 ## 2005 Pokémon EX Unseen Forces Flareon #5 Holo
-`flareon-ex-unseen-forces-holo-5` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`flareon-ex-unseen-forces-holo-5` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/77b52922-c650-440d-af79-a86e11d8d961/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-17 at $5,000
-- **PSA 9**: 2 sales, newest 2026-11-23 at $540
+- **PSA 10**: 9 sales, newest 2026-09-17 at $5,000
+- **PSA 9**: 17 sales, newest 2026-11-22 at $540
+- **PSA 8**: 15 sales, newest 2026-12-05 at $265
+- **PSA 7**: 6 sales, newest 2026-10-11 at $178
+- **PSA 6**: 4 sales, newest 2026-11-02 at $204
+- **PSA 5**: 2 sales, newest 2026-08-10 at $73
+- **PSA 1**: 2 sales, newest 2026-08-23 at $71
+- **CGC 10**: 9 sales, newest 2026-09-20 at $850
+- **CGC 9.5**: 1 sale, newest 2026-09-29 at $375
+- **CGC 9**: 8 sales, newest 2026-11-29 at $213
+- **CGC 8.5**: 4 sales, newest 2026-11-14 at $177
+- **CGC 8**: 1 sale, newest 2026-06-14 at $158
+- **CGC 7**: 1 sale, newest 2026-09-04 at $125
+- **BGS 9**: 4 sales, newest 2026-12-02 at $293
+- **CGC 7.5**: 1 sale, newest 2026-07-26 at $40
 
 ## 2005 Pokémon EX Unseen Forces Flareon #5 Reverse Holo
 `flareon-ex-unseen-forces-reverse-holo-5` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -38665,11 +38678,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-05-18 at $80
 
 ## 2024 Pokémon Japanese Terastal Festival ex Flareon ex #202 SAR
-`flareon-ex-sar-japanese-terastal-festival-202` · checked 2026-12-07 · -
+`flareon-ex-sar-japanese-terastal-festival-202` · checked 2026-12-10 · https://alt.xyz/itm/3b3f102b-218b-4b7d-b31b-806f6f157336/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $80
-- **BGS 9.5**: 1 sale, newest 2026-11-20 at $66
-- **CGC Pristine 10**: 1 sale, newest 2026-06-01 at $95
+- **PSA 10**: 16 sales, newest 2026-12-08 at $100
+- **PSA 9**: 15 sales, newest 2026-12-06 at $107
+- **PSA 8**: 10 sales, newest 2026-09-27 at $84
+- **PSA 7**: 3 sales, newest 2026-08-16 at $43
+- **PSA 6**: 3 sales, newest 2026-08-22 at $114
+- **PSA 5**: 2 sales, newest 2026-10-05 at $45
+- **CGC 10**: 15 sales, newest 2026-12-06 at $55
+- **CGC 9.5**: 9 sales, newest 2026-11-09 at $69
+- **CGC 9**: 16 sales, newest 2026-10-06 at $40
+- **CGC 8.5**: 7 sales, newest 2026-10-20 at $36
+- **CGC 8**: 2 sales, newest 2026-04-27 at $35
+- **BGS 10**: 15 sales, newest 2026-11-27 at $175
+- **BGS 9.5**: 16 sales, newest 2026-11-19 at $66
+- **BGS 9**: 4 sales, newest 2026-10-30 at $25
+- **CGC Authentic**: 3 sales, newest 2026-05-22 at $68
+- **CGC Pristine 10**: 12 sales, newest 2026-12-04 at $85
+- **TAG 10**: 1 sale, newest 2026-07-23 at $89
 
 ## 2024 Pokémon Japanese Terastal Festival ex Glaceon ex #206 SAR
 `glaceon-ex-sar-japanese-terastal-festival-206` · checked 2026-12-07 · -
