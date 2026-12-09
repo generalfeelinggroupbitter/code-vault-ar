@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 129659 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 129805 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18,10 +18,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-04-19 at $75
 
 ## 1995 Pokémon Japanese Topsun Blue Back Abra (no number)
-`abra-japanese-topsun-blue-back` · checked 2026-12-05 · -
+`abra-japanese-topsun-blue-back` · checked 2026-12-09 · https://alt.xyz/itm/29ff5cb1-9601-4820-ba20-57aa8be188b0/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-05 at $666
-- **PSA 9**: 1 sale, newest 2024-04-21 at $700
+- **PSA 10**: 2 sales, newest 2026-10-16 at $4,800
+- **PSA 9**: 2 sales, newest 2026-10-22 at $512
+- **PSA 8**: 2 sales, newest 2026-07-23 at $118
+- **PSA 6**: 1 sale, newest 2025-12-29 at $27
 
 ## 1995 Pokémon Japanese Topsun Blue Back Alakazam #65
 `alakazam-japanese-topsun-blue-back-65` · checked 2026-12-05 · -
@@ -285,9 +287,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-16 at $216
 
 ## 1995 Pokémon Japanese Topsun Green Back Abra #63
-`abra-japanese-topsun-green-back-63` · checked 2026-12-05 · -
+`abra-japanese-topsun-green-back-63` · checked 2026-12-09 · https://alt.xyz/itm/e4c98113-4ea1-4146-98a6-adcba2d8d3ef/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $58
+- **PSA 9**: 1 sale, newest 2026-11-29 at $58
+- **PSA 8**: 3 sales, newest 2026-09-12 at $36
+- **CGC 8**: 1 sale, newest 2026-11-15 at $24
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $13
 
 ## 1995 Pokémon Japanese Topsun Green Back Arbok #24
 `arbok-japanese-topsun-green-back-24` · checked 2026-12-05 · -
@@ -18908,18 +18913,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-23 at $174
 
 ## 2002 Pokémon Aquapolis Reverse Holo Aipom #67/147
-`aipom-aquapolis-reverse-holo-67` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)
+`aipom-aquapolis-reverse-holo-67` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), https://alt.xyz/itm/45f86040-5d00-47f4-83b4-9cadd5e05271/sold
 
 - **PSA 9**: 3 sales, newest 2026-07-20 at $300
-- **PSA 7**: 1 sale, newest 2026-10-31 at $188
+- **PSA 8**: 1 sale, newest 2026-02-21 at $56
+- **PSA 7**: 2 sales, newest 2026-10-31 at $188
 - **PSA 1**: 1 sale, newest 2026-10-10 at $120
-- **CGC 10**: 1 sale, newest 2026-03-21 at $125
-- **CGC 9.5**: 1 sale, newest 2026-06-11 at $118
-- **CGC 9**: 1 sale, newest 2026-09-29 at $225
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $82
-- **CGC 8**: 1 sale, newest 2026-11-10 at $148
-- **BGS 9.5**: 1 sale, newest 2026-05-12 at $140
-- **Raw**: 3 sales, newest 2026-11-02 at $142
+- **CGC 9**: 3 sales, newest 2026-09-29 at $225
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $82
+- **CGC 8**: 2 sales, newest 2026-11-10 at $123
 - **CGC 7.5**: 1 sale, newest 2026-11-26 at $66
 
 ## 2002 Pokémon Aquapolis Reverse Holo Arcanine #2/147
@@ -19624,15 +19626,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-05 at $4,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Arcanine #017 Holo 1st Edition
-`arcanine-japanese-mysterious-mountains-1st-edition-holo-17` · checked 2026-12-08 · eBay (3-year)
+`arcanine-japanese-mysterious-mountains-1st-edition-holo-17` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/9dab7825-ce3b-4069-85bf-c420ee4b4326/sold
 
-- **PSA 10**: 36 sales, newest 2026-12-03 at $2,000
-- **PSA 9**: 5 sales, newest 2026-12-07 at $1,000
+- **PSA 10**: 14 sales, newest 2026-12-03 at $2,000
+- **PSA 9**: 5 sales, newest 2026-12-07 at $850
 - **PSA 8**: 1 sale, newest 2026-02-21 at $243
-- **CGC 10**: 1 sale, newest 2026-05-07 at $2,350
+- **PSA 7**: 2 sales, newest 2026-11-02 at $420
+- **PSA 3**: 1 sale, newest 2026-02-21 at $134
 - **CGC 9**: 1 sale, newest 2026-03-23 at $355
 - **CGC 8.5**: 1 sale, newest 2026-04-02 at $315
+- **BGS 9.5**: 1 sale, newest 2026-09-27 at $865
+- **BGS 9**: 1 sale, newest 2026-03-15 at $371
 - **BGS 8.5**: 1 sale, newest 2026-11-11 at $311
+- **CGC Pristine 10**: 1 sale, newest 2026-05-07 at $2,350
 
 ## 2002 Pokémon Japanese Mysterious Mountains Articuno #031 Holo (Unlimited)
 `articuno-japanese-mysterious-mountains-holo-31` · checked 2026-12-04 · eBay (3-year), Heritage
@@ -19937,10 +19943,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-09 at $50
 
 ## 2002 Pokémon Japanese Split Earth Alakazam #042 1st Edition
-`alakazam-japanese-split-earth-1st-edition-42` · checked 2026-12-04 · eBay (3-year)
+`alakazam-japanese-split-earth-1st-edition-42` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/0717ea72-879c-44d0-93e1-ae8982b4fc48/sold
 
-- **PSA 10**: 4 sales, newest 2026-09-19 at $2,000
-- **PSA 9**: 1 sale, newest 2026-09-25 at $150
+- **PSA 10**: 11 sales, newest 2026-11-29 at $1,050
+- **PSA 9**: 3 sales, newest 2026-10-25 at $201
+- **PSA 8**: 1 sale, newest 2026-10-08 at $195
+- **PSA 7**: 2 sales, newest 2026-11-06 at $140
+- **PSA 6**: 1 sale, newest 2026-10-08 at $174
+- **CGC 9**: 1 sale, newest 2026-10-25 at $56
 
 ## 2002 Pokémon Japanese Split Earth Alakazam #043 Holo (Unlimited)
 `alakazam-japanese-split-earth-holo-43` · checked 2026-12-04 · eBay (3-year)
@@ -22802,9 +22812,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2024-12-09 at $189
 
 ## 2004 Pokémon EX Hidden Legends Bellossom #16 Reverse Holo
-`bellossom-ex-hidden-legends-reverse-holo-16` · checked 2026-12-06 · eBay
+`bellossom-ex-hidden-legends-reverse-holo-16` · checked 2026-12-09 · eBay, https://alt.xyz/itm/83eec10c-c34a-4502-9550-f1c0cb73a5b9/sold
 
-- **PSA 9**: 2 sales, newest 2026-04-21 at $500
+- **CGC 10**: 3 sales, newest 2026-10-13 at $399
+- **CGC 9**: 3 sales, newest 2026-10-14 at $150
+- **CGC 7**: 1 sale, newest 2025-12-16 at $19
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $27
+- **CGC 7.5**: 1 sale, newest 2026-11-10 at $45
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $6
 
 ## 2004 Pokémon EX Hidden Legends Claydol #2 Holo
 `claydol-ex-hidden-legends-holo-2` · checked 2026-12-06 · eBay
@@ -24364,9 +24379,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 2 sales, newest 2026-11-29 at $12,000
 
 ## 2005 Pokémon EX Emerald Altaria ex #90 Holo
-`altaria-ex-ex-emerald-holo-90` · checked 2026-12-08 · eBay
+`altaria-ex-ex-emerald-holo-90` · checked 2026-12-09 · eBay, https://alt.xyz/itm/00aab6b3-80f1-4ecb-8bec-439247ed2e46/sold
 
-- **PSA 9**: 1 sale, newest 2026-01-17 at $257
+- **PSA 10**: 3 sales, newest 2026-11-22 at $25,800
+- **PSA 9**: 16 sales, newest 2026-12-07 at $1,200
+- **PSA 8**: 15 sales, newest 2026-11-24 at $330
+- **PSA 7**: 8 sales, newest 2026-11-18 at $265
+- **PSA 6**: 4 sales, newest 2026-10-10 at $320
+- **PSA 5**: 2 sales, newest 2026-11-14 at $123
+- **PSA 1**: 1 sale, newest 2026-06-10 at $135
+- **CGC 10**: 6 sales, newest 2026-11-29 at $1,075
+- **CGC 9**: 4 sales, newest 2026-11-15 at $384
+- **CGC 8.5**: 1 sale, newest 2026-09-19 at $400
+- **CGC 7**: 2 sales, newest 2026-10-10 at $223
+- **BGS 9.5**: 3 sales, newest 2026-11-30 at $1,500
+- **BGS 9**: 4 sales, newest 2026-10-02 at $610
+- **CGC 5**: 2 sales, newest 2026-11-20 at $175
+- **CGC 6.5**: 1 sale, newest 2026-07-11 at $133
+- **CGC 7.5**: 2 sales, newest 2026-09-23 at $237
+- **PSA Authentic**: 1 sale, newest 2026-01-04 at $61
 
 ## 2005 Pokémon EX Emerald Blaziken #1 Holo
 `blaziken-ex-emerald-holo-1` · checked 2026-12-08 · eBay
@@ -26011,9 +26042,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-19 at $4,920
 
 ## 2006 Pokémon EX Holon Phantoms Armaldo #1 Reverse Holo
-`armaldo-ex-holon-phantoms-reverse-holo-1` · checked 2026-12-07 · eBay
+`armaldo-ex-holon-phantoms-reverse-holo-1` · checked 2026-12-09 · eBay, https://alt.xyz/itm/0c92aced-2699-4b3d-8388-fd9a8ff021e1/sold
 
-- **PSA 8**: 1 sale, newest 2026-02-13 at $75
+- **PSA 10**: 2 sales, newest 2026-06-14 at $1,675
+- **PSA 9**: 15 sales, newest 2026-12-03 at $370
+- **PSA 8**: 16 sales, newest 2026-12-07 at $188
+- **PSA 7**: 7 sales, newest 2026-11-09 at $153
+- **PSA 1**: 1 sale, newest 2026-10-03 at $76
+- **CGC 10**: 3 sales, newest 2026-06-21 at $312
+- **CGC 9.5**: 2 sales, newest 2026-07-05 at $170
+- **CGC 9**: 3 sales, newest 2026-10-15 at $468
+- **CGC 8.5**: 4 sales, newest 2026-11-05 at $143
+- **CGC 8**: 1 sale, newest 2026-10-16 at $200
+- **CGC Pristine 10**: 3 sales, newest 2026-07-04 at $1,000
 
 ## 2006 Pokémon EX Holon Phantoms Baltoy #59 Reverse Holo
 `baltoy-ex-holon-phantoms-reverse-holo-59` · checked 2026-12-06 · Fanatics

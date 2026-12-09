@@ -16,24 +16,73 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-04-21",
-   "g": "PSA 9",
-   "usd": 500,
-   "v": "eBay (fixed price)"
+   "d": "2026-11-10",
+   "g": "CGC 7.5",
+   "usd": 45,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-28",
-   "g": "PSA 9",
-   "usd": 69,
-   "v": "eBay (auction)"
+   "d": "2026-10-25",
+   "g": "CGC Authentic",
+   "usd": 6,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "CGC 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "CGC 10",
+   "usd": 399,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-03",
+   "g": "BGS 8.5",
+   "usd": 27,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "CGC 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "CGC 9",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "CGC 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "CGC 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-16",
+   "g": "CGC 7",
+   "usd": 19,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "noSales": [],
  "note": "PSA 9 $500 on 2026-04-21 is more than 2x the next sale of that grade, lot page not checked.",
  "sources": [
-  "eBay"
+  "eBay",
+  "https://alt.xyz/itm/83eec10c-c34a-4502-9550-f1c0cb73a5b9/sold"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-09",
  "lang": "en",
  "nonHolo": false,
  "searched": [
@@ -44,6 +93,54 @@
   "eBay"
  ],
  "pop": [
+  [
+   "BGS 9",
+   1
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "CGC 10",
+   12
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   14
+  ],
+  [
+   "CGC 8.5",
+   10
+  ],
+  [
+   "CGC 8",
+   4
+  ],
+  [
+   "CGC 7.5",
+   4
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   2
+  ],
   [
    "PSA 10",
    14

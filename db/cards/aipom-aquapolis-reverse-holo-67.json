@@ -28,91 +28,97 @@
    "d": "2026-11-26",
    "g": "CGC 7.5",
    "usd": 66,
-   "v": "eBay (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-23",
+   "d": "2026-11-22",
    "g": "CGC 8.5",
-   "usd": 81.6,
-   "v": "Fanatics (auction)"
+   "usd": 82,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-11-10",
    "g": "CGC 8",
-   "usd": 148.23,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-11-02",
-   "g": "Raw",
-   "usd": 142.5,
-   "v": "eBay (buy now)"
+   "usd": 123,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-31",
    "g": "PSA 7",
    "usd": 188,
-   "v": "eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-19",
-   "g": "Raw",
-   "usd": 51,
-   "v": "Alt (auction)"
+   "d": "2026-10-15",
+   "g": "PSA 7",
+   "usd": 150,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-10-10",
    "g": "PSA 1",
    "usd": 120,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-10-04",
-   "g": "Raw",
-   "usd": 63.98,
-   "v": "eBay (buy now)"
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-09-29",
    "g": "CGC 9",
    "usd": 225,
-   "v": "eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-07-20",
    "g": "PSA 9",
-   "usd": 299.95,
-   "v": "eBay (buy now)"
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-06-11",
-   "g": "CGC 9.5",
-   "usd": 117.5,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-05-12",
-   "g": "BGS 9.5",
-   "usd": 140,
-   "v": "eBay (buy now)"
+   "d": "2026-07-19",
+   "g": "CGC 8",
+   "usd": 55,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-05-11",
    "g": "PSA 9",
    "usd": 250,
-   "v": "eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-21",
-   "g": "CGC 10",
-   "usd": 125,
-   "v": "eBay (buy now)"
+   "d": "2026-04-12",
+   "g": "CGC 9",
+   "usd": 38,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-03-13",
    "g": "PSA 9",
    "usd": 120,
-   "v": "eBay (buy now)"
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "CGC 8.5",
+   "usd": 28,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "CGC 9",
+   "usd": 36,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-21",
+   "g": "PSA 8",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-29",
+   "g": "CGC 8.5",
+   "usd": 24,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "noSales": [],
@@ -120,9 +126,10 @@
  "sources": [
   "Alt",
   "Fanatics",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/45f86040-5d00-47f4-83b4-9cadd5e05271/sold"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-09",
  "why": "set",
  "lang": "en",
  "searched": [
@@ -151,5 +158,83 @@
   "area": "reverse",
   "source": "https://bulbapedia.bulbagarden.net/wiki/Holofoil",
   "why": "Expedition-era reverse holos have a plain refractor holofoil over everything except the art."
- }
+ },
+ "pop": [
+  [
+   "PSA 10",
+   6
+  ],
+  [
+   "PSA 9",
+   19
+  ],
+  [
+   "PSA 8.5",
+   2
+  ],
+  [
+   "PSA 8",
+   25
+  ],
+  [
+   "PSA 7",
+   9
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "BGS 9.5",
+   1
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "CGC 10",
+   3
+  ],
+  [
+   "CGC 9.5",
+   3
+  ],
+  [
+   "CGC 9",
+   15
+  ],
+  [
+   "CGC 8.5",
+   10
+  ],
+  [
+   "CGC 8",
+   5
+  ],
+  [
+   "CGC 7.5",
+   3
+  ],
+  [
+   "CGC 6.5",
+   3
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ]
+ ]
 }
