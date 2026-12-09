@@ -3679,3 +3679,5 @@ bulbasaur-ex-crystal-guardians-reverse-holo-46 | ONEREAD-DONE | 2026-12-09 | rep
 bulbasaur-japanese-vending-series-1-1 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 74 from Alt; pop 30 grades
 bulbasaur-legendary-collection-reverse-holo-68 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 157 from Alt; pop 43 grades
 bulbasaur-sv-black-star-promo-046-holo | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 151 from Alt; pop 29 grades
+butterfree-expedition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 100 from Alt; pop 36 grades
+butterfree-expedition-reverse-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 51 from Alt; pop 26 grades

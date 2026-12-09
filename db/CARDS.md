@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 139258 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 139403 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19665,12 +19665,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-10-28 at $941
 
 ## 2002 Pokémon Expedition Holo Butterfree #5/165
-`butterfree-expedition-holo-5` · checked 2026-12-04 · Fanatics, Goldin
+`butterfree-expedition-holo-5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/0f65612c-093f-438a-84e0-d52ba6851e13/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $1,200
-- **PSA 8**: 1 sale, newest 2026-06-29 at $398
-- **PSA 7**: 1 sale, newest 2024-02-02 at $34
-- **CGC 9**: 1 sale, newest 2026-11-30 at $336
+- **PSA 10**: 6 sales, newest 2026-11-19 at $222,000
+- **PSA 9**: 15 sales, newest 2026-11-30 at $1,125
+- **PSA 8**: 15 sales, newest 2026-11-28 at $800
+- **PSA 7**: 16 sales, newest 2026-11-22 at $300
+- **PSA 6**: 10 sales, newest 2026-11-29 at $223
+- **PSA 5**: 3 sales, newest 2026-09-18 at $205
+- **PSA 4**: 3 sales, newest 2026-10-29 at $178
+- **PSA 2**: 1 sale, newest 2026-08-24 at $93
+- **CGC 10**: 4 sales, newest 2026-11-08 at $4,920
+- **CGC 9.5**: 1 sale, newest 2026-09-20 at $949
+- **CGC 9**: 7 sales, newest 2026-11-29 at $336
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $492
+- **CGC 8**: 4 sales, newest 2026-11-21 at $500
+- **CGC 7**: 2 sales, newest 2026-06-08 at $160
+- **BGS 9**: 1 sale, newest 2026-06-14 at $338
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $208
+- **BGS 8**: 1 sale, newest 2026-11-09 at $447
+- **CGC 2.5**: 1 sale, newest 2026-12-07 at $123
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $180
+- **CGC 7.5**: 4 sales, newest 2026-10-28 at $325
+- **CGC Pristine 10**: 3 sales, newest 2026-11-19 at $41,125
 
 ## 2002 Pokémon Expedition Holo Charizard #6/165
 `charizard-expedition-holo-6` · checked 2026-12-04 · Fanatics, Goldin
@@ -19922,12 +19939,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-28 at $350
 
 ## 2002 Pokémon Expedition Reverse Holo Butterfree #5/165
-`butterfree-expedition-reverse-holo-5` · checked 2026-12-04 · Fanatics, Goldin
+`butterfree-expedition-reverse-holo-5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/dbf8bd85-75a4-4a13-bfa1-c41279e8c13b/sold
 
-- **PSA 8**: 1 sale, newest 2023-02-17 at $23
-- **PSA 6**: 1 sale, newest 2023-12-29 at $15
-- **CGC 10**: 1 sale, newest 2026-11-30 at $4,800
-- **CGC 9**: 1 sale, newest 2026-11-30 at $174
+- **PSA 10**: 3 sales, newest 2026-11-08 at $4,050
+- **PSA 9**: 12 sales, newest 2026-11-26 at $224
+- **PSA 8**: 7 sales, newest 2026-11-05 at $203
+- **PSA 7**: 8 sales, newest 2026-10-06 at $106
+- **PSA 6**: 3 sales, newest 2026-07-28 at $89
+- **PSA 5**: 2 sales, newest 2026-09-27 at $59
+- **PSA 4**: 2 sales, newest 2026-09-24 at $73
+- **PSA 3**: 1 sale, newest 2026-08-31 at $27
+- **PSA 2**: 1 sale, newest 2026-08-25 at $59
+- **PSA 1**: 3 sales, newest 2026-10-21 at $81
+- **CGC 10**: 1 sale, newest 2026-08-27 at $251
+- **CGC 9**: 2 sales, newest 2026-11-29 at $174
+- **CGC 8.5**: 1 sale, newest 2026-04-19 at $43
+- **CGC 8**: 2 sales, newest 2026-11-19 at $108
+- **CGC 7**: 1 sale, newest 2026-11-21 at $51
+- **CGC 5.5**: 1 sale, newest 2026-07-05 at $59
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $101
+- **CGC Pristine 10**: 2 sales, newest 2026-11-29 at $4,800
 
 ## 2002 Pokémon Expedition Reverse Holo Charizard #40/165
 `charizard-expedition-reverse-holo-40` · checked 2026-12-04 · Fanatics, Goldin
