@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 166635 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 166723 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28859,11 +28859,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-07-26 at $40
 
 ## 2005 Pokémon EX Unseen Forces Flareon #5 Reverse Holo
-`flareon-ex-unseen-forces-reverse-holo-5` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`flareon-ex-unseen-forces-reverse-holo-5` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/a0d5578d-37c6-4810-9f7e-d890c60db737/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $5,520
-- **PSA 9**: 1 sale, newest 2026-11-25 at $1,395
-- **CGC 10**: 1 sale, newest 2025-08-30 at $248
+- **PSA 10**: 14 sales, newest 2026-11-15 at $5,520
+- **PSA 9**: 14 sales, newest 2026-11-24 at $1,395
+- **PSA 8**: 11 sales, newest 2026-10-12 at $665
+- **PSA 7**: 11 sales, newest 2026-10-27 at $350
+- **PSA 6**: 6 sales, newest 2026-11-30 at $210
+- **PSA 5**: 2 sales, newest 2026-03-11 at $90
+- **PSA 2**: 2 sales, newest 2026-10-15 at $120
+- **PSA 1**: 1 sale, newest 2026-01-09 at $150
+- **CGC 10**: 6 sales, newest 2026-06-21 at $750
+- **CGC 9**: 4 sales, newest 2026-11-22 at $449
+- **CGC 8.5**: 3 sales, newest 2026-10-06 at $803
+- **CGC 8**: 3 sales, newest 2026-11-10 at $255
+- **CGC 7**: 1 sale, newest 2026-01-28 at $103
+- **BGS 9.5**: 3 sales, newest 2026-10-14 at $2,000
+- **BGS 8**: 1 sale, newest 2026-11-11 at $285
+- **CGC 4**: 1 sale, newest 2026-06-08 at $110
+- **CGC 5.5**: 2 sales, newest 2026-11-02 at $180
+- **CGC 6.5**: 1 sale, newest 2026-02-11 at $57
+- **CGC 7.5**: 3 sales, newest 2026-10-04 at $260
+- **CGC Pristine 10**: 1 sale, newest 2026-01-21 at $950
+- **PSA 3.5**: 1 sale, newest 2026-04-09 at $160
 
 ## 2005 Pokémon EX Unseen Forces Forretress #6 Holo
 `forretress-ex-unseen-forces-holo-6` · checked 2026-12-06 · eBay, Goldin, Heritage
@@ -33272,7 +33290,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-09 at $84
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Flareon #159 Holo
-`flareon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-159` · checked 2026-12-08 · -
+`flareon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-159` · checked 2026-12-10 · https://alt.xyz/itm/5512f239-22af-4d6c-92a1-aa8f4dbc3424/sold
 
 - **PSA 10**: 15 sales, newest 2026-09-29 at $225
 - **PSA 9**: 6 sales, newest 2026-11-03 at $46

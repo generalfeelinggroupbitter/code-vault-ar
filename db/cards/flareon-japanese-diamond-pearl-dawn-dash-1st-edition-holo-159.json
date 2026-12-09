@@ -18,13 +18,31 @@
  "searched": [
   "Alt"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-10",
  "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "PSA 8",
+   "usd": 34,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 9",
+   "usd": 46,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2026-09-29",
    "g": "PSA 10",
    "usd": 225,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-23",
@@ -51,10 +69,34 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-08-06",
+   "g": "PSA 9",
+   "usd": 44,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "PSA 9",
+   "usd": 57,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-06-26",
    "g": "PSA 10",
    "usd": 169,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-17",
@@ -109,48 +151,27 @@
    "g": "PSA 10",
    "usd": 83,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-03",
-   "g": "PSA 9",
-   "usd": 46,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-09",
-   "g": "PSA 9",
-   "usd": 75,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-08-06",
-   "g": "PSA 9",
-   "usd": 44,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-20",
-   "g": "PSA 9",
-   "usd": 55,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-07-16",
-   "g": "PSA 9",
-   "usd": 40,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-05",
-   "g": "PSA 9",
-   "usd": 57,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-17",
-   "g": "PSA 8",
-   "usd": 34,
-   "v": "Alt-reported eBay (auction)"
   }
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5512f239-22af-4d6c-92a1-aa8f4dbc3424/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   41
+  ],
+  [
+   "PSA 9",
+   31
+  ],
+  [
+   "PSA 8",
+   7
+  ],
+  [
+   "PSA 6",
+   1
+  ]
  ]
 }
