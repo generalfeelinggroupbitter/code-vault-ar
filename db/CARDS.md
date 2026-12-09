@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 161286 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 161593 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24873,10 +24873,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-08 at $6
 
 ## 2003 Pokémon EX Ruby & Sapphire Electabuzz ex #97 Holo
-`electabuzz-ex-ex-ruby-sapphire-holo-97` · checked 2026-12-05 · -
+`electabuzz-ex-ex-ruby-sapphire-holo-97` · checked 2026-12-10 · https://alt.xyz/itm/b7aa28e3-441b-47dd-9630-e4e46cc03e63/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $480
-- **PSA 8**: 2 sales, newest 2025-09-03 at $76
+- **PSA 10**: 10 sales, newest 2026-11-25 at $4,938
+- **PSA 9**: 17 sales, newest 2026-12-01 at $1,025
+- **PSA 8**: 17 sales, newest 2026-11-29 at $334
+- **PSA 7**: 16 sales, newest 2026-11-30 at $198
+- **PSA 6**: 16 sales, newest 2026-11-28 at $118
+- **PSA 5**: 14 sales, newest 2026-12-06 at $63
+- **PSA 4**: 2 sales, newest 2026-08-31 at $48
+- **PSA 3**: 1 sale, newest 2026-10-03 at $50
+- **PSA 1**: 10 sales, newest 2026-10-31 at $105
+- **CGC 10**: 8 sales, newest 2026-12-05 at $790
+- **CGC 9.5**: 8 sales, newest 2026-11-22 at $449
+- **CGC 9**: 12 sales, newest 2026-11-11 at $499
+- **CGC 8.5**: 12 sales, newest 2026-11-15 at $126
+- **CGC 8**: 7 sales, newest 2026-11-15 at $144
+- **CGC 7**: 1 sale, newest 2026-11-15 at $110
+- **BGS 9.5**: 3 sales, newest 2026-03-24 at $255
+- **BGS 9**: 4 sales, newest 2026-11-12 at $599
+- **BGS 8.5**: 7 sales, newest 2026-12-09 at $233
+- **CGC 2.5**: 1 sale, newest 2026-11-08 at $35
+- **CGC 3.5**: 1 sale, newest 2026-10-31 at $69
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $26
+- **CGC 5**: 5 sales, newest 2026-11-22 at $67
+- **CGC 5.5**: 1 sale, newest 2026-11-10 at $38
+- **CGC 6**: 2 sales, newest 2026-09-21 at $87
+- **CGC 6.5**: 2 sales, newest 2026-10-18 at $89
+- **CGC 7.5**: 6 sales, newest 2026-09-23 at $85
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $18
+- **PSA 4.5**: 2 sales, newest 2026-08-10 at $60
+- **PSA 8.5**: 1 sale, newest 2026-11-26 at $317
 
 ## 2003 Pokémon EX Ruby & Sapphire Gardevoir #7 Holo
 `gardevoir-ex-ruby-sapphire-holo-7` · checked 2026-12-05 · -
@@ -39333,9 +39360,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-06 at $16
 
 ## Pokémon SV Black Star Promo #200 Eevee
-`eevee-sv-black-star-promo-200-holo` · checked 2026-12-07 · -
+`eevee-sv-black-star-promo-200-holo` · checked 2026-12-10 · https://alt.xyz/itm/0847b091-d702-44f3-91c1-570c44d4bb99/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $375
+- **PSA 10**: 16 sales, newest 2026-12-07 at $450
+- **PSA 9**: 16 sales, newest 2026-12-09 at $20
+- **PSA 8**: 16 sales, newest 2026-11-27 at $15
+- **PSA 7**: 2 sales, newest 2026-11-20 at $23
+- **PSA 6**: 1 sale, newest 2026-05-31 at $15
+- **PSA 5**: 1 sale, newest 2026-05-14 at $31
+- **PSA 4**: 1 sale, newest 2026-05-10 at $26
+- **CGC 10**: 11 sales, newest 2026-12-08 at $36
+- **CGC 9.5**: 16 sales, newest 2026-11-30 at $7
+- **CGC 8**: 8 sales, newest 2026-12-04 at $10
+- **BGS 9**: 4 sales, newest 2026-11-03 at $11
+- **BGS 8.5**: 1 sale, newest 2026-05-03 at $11
+- **CGC 7.5**: 15 sales, newest 2026-12-04 at $7
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $6
+- **CGC Pristine 10**: 12 sales, newest 2026-11-01 at $300
+- **PSA 8.5**: 1 sale, newest 2026-10-28 at $33
 
 ## Pokémon SV Black Star Promo #205 Team Rocket's Mewtwo ex
 `team-rockets-mewtwo-ex-sv-black-star-promo-205-holo` · checked 2026-12-09 · https://alt.xyz/itm/a7f9e185-8b99-44cf-bd39-941e9f70739b/sold

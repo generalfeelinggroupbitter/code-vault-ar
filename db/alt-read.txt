@@ -4001,3 +4001,5 @@ eevee-japanese-the-town-on-no-map-1st-edition-58 | ONEREAD-DONE | 2026-12-10 | r
 eevee-japanese-vending-series-1-133 | ONEREAD-DONE | 2026-12-10 | replaced 67 sales of the last 12 months with 53 from Alt; pop 15 grades
 eevee-legendary-collection-reverse-holo-74 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 172 from Alt; pop 42 grades
 eevee-sv-black-star-promo-173-holo | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 69 from Alt; pop 16 grades
+eevee-sv-black-star-promo-200-holo | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 124 from Alt; pop 24 grades
+electabuzz-ex-ex-ruby-sapphire-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 187 from Alt; pop 39 grades
