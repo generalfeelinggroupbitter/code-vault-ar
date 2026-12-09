@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 140439 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 140958 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26880,35 +26880,91 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-03 at $10,000
 
 ## 2006 Pokémon EX Crystal Guardians Charizard #4 Holo
-`charizard-ex-crystal-guardians-holo-4` · checked 2026-12-08 · eBay, Alt, Heritage, Fanatics
+`charizard-ex-crystal-guardians-holo-4` · checked 2026-12-09 · eBay, Alt, Heritage, Fanatics, https://alt.xyz/itm/f76c3d71-f7aa-4401-b450-054c9c01b1a4/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $21,000
-- **PSA 9**: 6 sales, newest 2026-01-19 at $2,800
-- **PSA 8**: 6 sales, newest 2026-07-12 at $2,000
-- **PSA 7**: 2 sales, newest 2026-05-27 at $750
-- **PSA 6**: 3 sales, newest 2026-12-04 at $700
-- **PSA 5**: 1 sale, newest 2026-11-08 at $580
-- **PSA 2**: 1 sale, newest 2026-12-04 at $203
-- **PSA 1**: 1 sale, newest 2026-12-05 at $320
-- **CGC 10**: 1 sale, newest 2026-09-11 at $4,000
-- **CGC 9.5**: 1 sale, newest 2024-12-05 at $525
-- **CGC 8**: 2 sales, newest 2026-11-23 at $600
-- **CGC 3.5**: 1 sale, newest 2025-12-08 at $160
+- **PSA 10**: 12 sales, newest 2026-11-26 at $21,000
+- **PSA 9**: 17 sales, newest 2026-12-06 at $3,500
+- **PSA 8**: 17 sales, newest 2026-12-02 at $1,041
+- **PSA 7**: 16 sales, newest 2026-12-06 at $765
+- **PSA 6**: 15 sales, newest 2026-12-05 at $562
+- **PSA 5**: 16 sales, newest 2026-12-01 at $560
+- **PSA 4**: 12 sales, newest 2026-11-26 at $500
+- **PSA 3**: 12 sales, newest 2026-12-08 at $330
+- **PSA 2**: 15 sales, newest 2026-12-04 at $203
+- **PSA 1**: 16 sales, newest 2026-12-06 at $297
+- **CGC 10**: 14 sales, newest 2026-12-06 at $4,350
+- **CGC 9.5**: 2 sales, newest 2026-09-16 at $1,600
+- **CGC 9**: 15 sales, newest 2026-12-07 at $1,503
+- **CGC 8.5**: 10 sales, newest 2026-11-15 at $1,227
+- **CGC 8**: 10 sales, newest 2026-11-22 at $600
+- **CGC 7**: 1 sale, newest 2026-11-23 at $500
+- **BGS 9**: 11 sales, newest 2026-11-21 at $2,500
+- **BGS 8.5**: 7 sales, newest 2026-12-06 at $1,026
+- **BGS 8**: 7 sales, newest 2026-10-15 at $2,400
+- **BGS 2**: 1 sale, newest 2026-03-17 at $230
+- **BGS 4.5**: 1 sale, newest 2026-06-14 at $287
+- **BGS 6**: 2 sales, newest 2026-08-18 at $540
+- **BGS 6.5**: 2 sales, newest 2026-10-29 at $1,250
+- **BGS 7**: 3 sales, newest 2026-11-08 at $750
+- **BGS 7.5**: 4 sales, newest 2026-11-01 at $900
+- **CGC 1.5**: 1 sale, newest 2026-02-18 at $104
+- **CGC 2**: 1 sale, newest 2026-04-26 at $70
+- **CGC 3**: 4 sales, newest 2026-11-11 at $275
+- **CGC 3.5**: 4 sales, newest 2026-12-02 at $270
+- **CGC 4**: 2 sales, newest 2026-12-06 at $315
+- **CGC 4.5**: 6 sales, newest 2026-11-15 at $350
+- **CGC 5**: 5 sales, newest 2026-10-20 at $636
+- **CGC 5.5**: 6 sales, newest 2026-10-19 at $600
+- **CGC 6**: 7 sales, newest 2026-11-15 at $515
+- **CGC 6.5**: 2 sales, newest 2026-10-11 at $588
+- **CGC 7.5**: 6 sales, newest 2026-10-12 at $735
+- **CGC Authentic**: 9 sales, newest 2026-11-24 at $399
+- **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $13,808
+- **PSA 1.5**: 4 sales, newest 2026-07-11 at $480
+- **PSA 8.5**: 3 sales, newest 2026-10-27 at $2,000
+- **PSA Authentic**: 6 sales, newest 2026-10-15 at $607
+- **SGC 1**: 1 sale, newest 2026-11-04 at $250
+- **SGC 2**: 1 sale, newest 2026-11-04 at $350
+- **SGC 3**: 1 sale, newest 2026-08-30 at $325
 
 ## 2006 Pokémon EX Crystal Guardians Charizard #4 Reverse Holo
-`charizard-ex-crystal-guardians-reverse-holo-4` · checked 2026-12-08 · eBay, Heritage, Fanatics
+`charizard-ex-crystal-guardians-reverse-holo-4` · checked 2026-12-09 · eBay, Heritage, Fanatics, https://alt.xyz/itm/cf09218f-d01d-472d-8e91-d2abea6d0646/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $96,000
-- **PSA 9**: 3 sales, newest 2025-07-16 at $1,690
-- **PSA 8**: 1 sale, newest 2026-05-05 at $2,044
-- **PSA 7**: 3 sales, newest 2026-02-08 at $720
-- **PSA 6**: 1 sale, newest 2026-01-08 at $420
-- **PSA 5**: 1 sale, newest 2026-11-20 at $710
-- **CGC 10**: 1 sale, newest 2025-11-15 at $2,825
-- **CGC 9.5**: 1 sale, newest 2025-03-12 at $1,200
-- **CGC 9**: 1 sale, newest 2024-03-19 at $650
-- **CGC 8.5**: 2 sales, newest 2026-10-01 at $2,000
-- **BGS 9.5**: 1 sale, newest 2026-07-19 at $8,050
+- **PSA 10**: 9 sales, newest 2026-11-29 at $73,810
+- **PSA 9**: 17 sales, newest 2026-11-24 at $7,601
+- **PSA 8**: 13 sales, newest 2026-12-06 at $3,250
+- **PSA 7**: 16 sales, newest 2026-11-29 at $1,920
+- **PSA 6**: 12 sales, newest 2026-11-29 at $1,176
+- **PSA 5**: 16 sales, newest 2026-12-08 at $729
+- **PSA 4**: 16 sales, newest 2026-11-26 at $670
+- **PSA 3**: 12 sales, newest 2026-11-18 at $515
+- **PSA 2**: 13 sales, newest 2026-11-24 at $419
+- **PSA 1**: 12 sales, newest 2026-12-04 at $410
+- **CGC 10**: 14 sales, newest 2026-12-08 at $5,500
+- **CGC 9.5**: 2 sales, newest 2026-03-08 at $2,700
+- **CGC 9**: 16 sales, newest 2026-12-03 at $2,220
+- **CGC 8.5**: 11 sales, newest 2026-11-01 at $1,500
+- **CGC 8**: 7 sales, newest 2026-11-18 at $2,000
+- **CGC 7**: 6 sales, newest 2026-10-30 at $2,500
+- **BGS 9.5**: 5 sales, newest 2026-10-02 at $10,999
+- **BGS 9**: 9 sales, newest 2026-11-12 at $4,237
+- **BGS 8.5**: 11 sales, newest 2026-11-15 at $3,053
+- **BGS 8**: 4 sales, newest 2026-10-20 at $2,750
+- **BGS 6.5**: 2 sales, newest 2026-10-11 at $997
+- **BGS 7**: 3 sales, newest 2026-10-06 at $1,030
+- **BGS 7.5**: 2 sales, newest 2026-10-26 at $2,025
+- **BGS Authentic**: 1 sale, newest 2026-12-06 at $700
+- **CGC 2.5**: 2 sales, newest 2026-10-14 at $399
+- **CGC 4.5**: 3 sales, newest 2026-11-15 at $555
+- **CGC 5**: 1 sale, newest 2026-04-15 at $875
+- **CGC 5.5**: 4 sales, newest 2026-08-27 at $699
+- **CGC 6**: 6 sales, newest 2026-10-13 at $999
+- **CGC 6.5**: 1 sale, newest 2026-09-06 at $850
+- **CGC 7.5**: 2 sales, newest 2026-09-27 at $1,250
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $540
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $60,000
+- **PSA 8.5**: 2 sales, newest 2026-10-20 at $7,200
+- **PSA Authentic**: 1 sale, newest 2025-12-09 at $2,750
 
 ## 2006 Pokémon EX Crystal Guardians Charmander #48 Reverse Holo
 `charmander-ex-crystal-guardians-reverse-holo-48` · checked 2026-12-08 · eBay, Fanatics

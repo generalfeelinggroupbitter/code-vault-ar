@@ -3705,3 +3705,5 @@ chansey-ex-unseen-forces-reverse-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 
 chansey-japanese-topsun-blue-back-113 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 20 from Alt; pop 26 grades
 chansey-japanese-topsun-green-back-113 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 10 from Alt; pop 9 grades
 chansey-japanese-vending-series-1-113 | ONEREAD-DONE | 2026-12-09 | replaced 21 sales of the last 12 months with 47 from Alt; pop 13 grades
+charizard-ex-crystal-guardians-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 16 sales of the last 12 months with 298 from Alt; pop 55 grades
+charizard-ex-crystal-guardians-reverse-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 245 from Alt; pop 50 grades
