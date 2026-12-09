@@ -3852,3 +3852,5 @@ dark-flareon-japanese-rocket-136 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales 
 dark-gloom-japanese-rocket-44 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 37 from Alt; pop 17 grades
 dark-golbat-japanese-rocket-42-holo | ONEREAD-DONE | 2026-12-09 | replaced 15 sales of the last 12 months with 170 from Alt; pop 42 grades
 dark-golduck-japanese-rocket-55 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 88 from Alt; pop 31 grades
+dark-gyarados-japanese-rocket-130-holo | ONEREAD-DONE | 2026-12-10 | replaced 53 sales of the last 12 months with 227 from Alt; pop 44 grades
+dark-houndoom-ex-team-rocket-returns-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 100 from Alt; pop 36 grades
