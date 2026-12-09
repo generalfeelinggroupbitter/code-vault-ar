@@ -3783,3 +3783,5 @@ crawdaunt-ex-dragon-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the
 crawdaunt-ex-ex-holon-phantoms-holo-99 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 97 from Alt; pop 39 grades
 cresselia-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-527 | ONEREAD-DONE | 2026-12-09 | replaced 28 sales of the last 12 months with 32 from Alt; pop 20 grades
 cresselia-japanese-diamond-pearl-moonlit-pursuit-holo-527 | ONEREAD-DONE | 2026-12-09 | replaced 22 sales of the last 12 months with 22 from Alt; pop 7 grades
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | ONEREAD-DONE | 2026-12-09 | replaced 54 sales of the last 12 months with 46 from Alt; pop 26 grades
+crobat-ex-delta-species-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 106 from Alt; pop 32 grades

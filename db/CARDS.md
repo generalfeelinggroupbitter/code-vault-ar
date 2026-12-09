@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 146954 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 147050 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25080,9 +25080,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-06-16 at $75
 
 ## 2005 Pokémon EX Delta Species Crobat #2 Holo
-`crobat-ex-delta-species-holo-2` · checked 2026-12-06 · eBay
+`crobat-ex-delta-species-holo-2` · checked 2026-12-09 · eBay, https://alt.xyz/itm/e69600cb-8e3e-4396-8fb5-4d3cb1a45a59/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $1,230
+- **PSA 10**: 15 sales, newest 2026-11-26 at $1,640
+- **PSA 9**: 14 sales, newest 2026-11-14 at $339
+- **PSA 8**: 14 sales, newest 2026-12-04 at $83
+- **PSA 7**: 15 sales, newest 2026-11-05 at $76
+- **PSA 6**: 7 sales, newest 2026-10-08 at $54
+- **PSA 5**: 4 sales, newest 2026-10-12 at $50
+- **PSA 4**: 2 sales, newest 2026-09-26 at $22
+- **PSA 3**: 1 sale, newest 2026-04-16 at $40
+- **PSA 1**: 1 sale, newest 2026-06-04 at $100
+- **CGC 10**: 7 sales, newest 2026-07-29 at $153
+- **CGC 9.5**: 2 sales, newest 2026-09-07 at $85
+- **CGC 9**: 5 sales, newest 2026-12-02 at $63
+- **CGC 8.5**: 5 sales, newest 2026-10-23 at $92
+- **CGC 8**: 4 sales, newest 2026-06-21 at $38
+- **BGS 9.5**: 3 sales, newest 2026-05-27 at $323
+- **BGS 9**: 1 sale, newest 2026-01-15 at $40
+- **CGC 5**: 1 sale, newest 2026-08-20 at $34
+- **CGC 6**: 1 sale, newest 2026-03-08 at $36
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $16
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $30
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $16
+- **PSA 8.5**: 1 sale, newest 2026-08-24 at $70
 
 ## 2005 Pokémon EX Delta Species Crobat #2 Reverse Holo
 `crobat-ex-delta-species-reverse-holo-2` · checked 2026-12-06 · eBay
@@ -30713,15 +30734,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-03-27 at $43
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia Lv.X 1st Edition Holo
-`cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo` · checked 2026-12-08 · -
+`cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo` · checked 2026-12-09 · https://alt.xyz/itm/6b364d99-e197-4c4b-87ef-c7f809143aa6/sold
 
-- **PSA 10**: 31 sales, newest 2026-11-09 at $1,250
-- **PSA 9**: 15 sales, newest 2026-11-23 at $195
+- **PSA 10**: 16 sales, newest 2026-12-08 at $721
+- **PSA 9**: 16 sales, newest 2026-11-23 at $195
 - **PSA 8**: 1 sale, newest 2026-06-25 at $119
+- **PSA 1**: 2 sales, newest 2026-09-16 at $105
 - **CGC 10**: 3 sales, newest 2026-04-12 at $123
 - **CGC 9**: 2 sales, newest 2026-06-26 at $75
 - **CGC 8.5**: 1 sale, newest 2026-09-23 at $65
 - **BGS 9**: 1 sale, newest 2026-10-30 at $180
+- **CGC 1.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-10-08 at $750
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia Lv.X Holo
 `cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-08 · -
