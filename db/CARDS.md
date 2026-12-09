@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 165777 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 165975 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31237,10 +31237,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-17 at $274
 
 ## 2006 Pokémon EX Legend Maker Fieldworker #73 Reverse Holo
-`fieldworker-ex-legend-maker-reverse-holo-73` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`fieldworker-ex-legend-maker-reverse-holo-73` · checked 2026-12-10 · eBay, Fanatics, Heritage, https://alt.xyz/itm/131ad16b-fe46-44ba-8333-5f27ea8c5668/sold
 
-- **PSA 8**: 1 sale, newest 2026-01-10 at $135
-- **PSA 7**: 2 sales, newest 2026-10-27 at $590
+- **PSA 10**: 4 sales, newest 2026-11-08 at $6,600
+- **PSA 9**: 11 sales, newest 2026-11-04 at $910
+- **PSA 8**: 10 sales, newest 2026-11-07 at $199
+- **PSA 7**: 10 sales, newest 2026-11-05 at $580
+- **PSA 6**: 3 sales, newest 2026-10-07 at $300
+- **PSA 5**: 1 sale, newest 2026-05-11 at $74
+- **PSA 2**: 1 sale, newest 2026-10-22 at $114
+- **CGC 10**: 6 sales, newest 2026-11-25 at $1,550
+- **CGC 9**: 4 sales, newest 2026-06-24 at $390
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $210
+- **BGS 9**: 1 sale, newest 2026-03-17 at $350
+- **BGS 8**: 1 sale, newest 2026-10-25 at $317
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $151
 
 ## 2006 Pokémon EX Legend Maker Flygon ex #87 Holo
 `flygon-ex-ex-legend-maker-holo-87` · checked 2026-12-06 · eBay, Alt, Fanatics, Heritage
@@ -40124,9 +40135,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-03 at $475
 
 ## Pokémon SV Black Star Promo #213 Feraligatr
-`feraligatr-sv-black-star-promo-213-holo` · checked 2026-12-07 · -
+`feraligatr-sv-black-star-promo-213-holo` · checked 2026-12-10 · https://alt.xyz/itm/be19eb26-7c3c-4d51-ac50-bcc89787256b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $125
+- **PSA 10**: 15 sales, newest 2026-12-08 at $130
+- **PSA 9**: 16 sales, newest 2026-12-09 at $17
+- **PSA 8**: 16 sales, newest 2026-12-07 at $14
+- **PSA 7**: 3 sales, newest 2026-03-29 at $10
+- **PSA 6**: 5 sales, newest 2026-10-31 at $15
+- **PSA 5**: 1 sale, newest 2026-02-11 at $8
+- **CGC 10**: 15 sales, newest 2026-12-03 at $15
+- **CGC 9.5**: 15 sales, newest 2026-11-30 at $9
+- **CGC 9**: 14 sales, newest 2026-12-09 at $10
+- **CGC 8.5**: 16 sales, newest 2026-10-25 at $4
+- **CGC 8**: 7 sales, newest 2026-12-04 at $6
+- **BGS 9.5**: 2 sales, newest 2026-09-27 at $30
+- **CGC 5**: 1 sale, newest 2026-05-21 at $11
+- **CGC Authentic**: 3 sales, newest 2026-10-18 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-21 at $65
+- **PSA 8.5**: 1 sale, newest 2026-03-23 at $15
 
 ## Venusaur 15/102 "8-Bit" Holo Test Print, Base Set "Ghost Shadowless" (1999)
 `venusaur-8-bit-holo-test-print-15` · checked 2026-12-09 · Goldin, Heritage, eBay
