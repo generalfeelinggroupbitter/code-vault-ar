@@ -27,3 +27,4 @@
 12:44 | 12:49 | 5 | 0 | STOPPED BECAUSE: owner stop (restart on the one-minute notes; written by the manager) | Alt rests: 0
 12:49 | 13:11 | 22 | 0 | STOPPED BECAUSE: owner stop (reading frame stuck, machine fixed; written by the manager) | Alt rests: ?
 12:19 | 13:14 | 54 | 2 | STOPPED BECAUSE: owner stop (stop switch on at save) | Alt rests: many (machine slow; 'url is not defined' bug hit 2 cards, tell owner to fix alt_machine.js) 
+13:15 | 13:15 | 0 | 0 | STOPPED BECAUSE: owner stop (stop switch on at start) | Alt rests: 0
