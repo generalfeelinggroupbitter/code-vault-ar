@@ -3749,3 +3749,5 @@ charizard-vstar-japanese-vstar-universe-holo-014 | ONEREAD-DONE | 2026-12-09 | r
 charmander-ex-crystal-guardians-reverse-holo-48 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 99 from Alt; pop 36 grades
 charmander-ex-crystal-guardians-reverse-holo-49 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 97 from Alt; pop 34 grades
 charmander-ex-dragon-holo-98 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 129 from Alt; pop 37 grades
+charmander-ex-firered-leafgreen-reverse-holo-57 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 1 from Alt
+charmander-ex-power-keepers-reverse-holo-48 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 62 from Alt; pop 30 grades

@@ -10,6 +10,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-27",
+   "g": "BGS 9.5",
+   "usd": 1225,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2025-07-19",
    "g": "PSA 9",
    "usd": 186.5,
@@ -37,9 +43,10 @@
   "Alt",
   "Goldin",
   "Heritage",
-  "Fanatics"
+  "Fanatics",
+  "https://alt.xyz/itm/fa6c7914-3ee9-45e0-a9c4-49ad132ab5a8/sold"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "noSales": [],
  "story": [
   [

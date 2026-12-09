@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 144631 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 144690 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23659,9 +23659,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-01-18 at $100
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charmander #57 Reverse Holo
-`charmander-ex-firered-leafgreen-reverse-holo-57` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`charmander-ex-firered-leafgreen-reverse-holo-57` · checked 2026-12-09 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/fa6c7914-3ee9-45e0-a9c4-49ad132ab5a8/sold
 
 - **PSA 9**: 1 sale, newest 2025-07-19 at $186
+- **BGS 9.5**: 1 sale, newest 2026-11-27 at $1,225
 
 ## 2004 Pokémon EX FireRed & LeafGreen Clefable ex #106 Holo
 `clefable-ex-ex-firered-leafgreen-holo-106` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
@@ -29732,11 +29733,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2025-12-24 at $190
 
 ## 2007 Pokémon EX Power Keepers Charmander #48 Reverse Holo
-`charmander-ex-power-keepers-reverse-holo-48` · checked 2026-12-08 · Alt, eBay, Fanatics
+`charmander-ex-power-keepers-reverse-holo-48` · checked 2026-12-09 · Alt, eBay, Fanatics, https://alt.xyz/itm/7442a568-62ef-4776-add6-0d961a682e91/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $6,600
-- **PSA 9**: 1 sale, newest 2026-02-24 at $204
-- **PSA 7**: 1 sale, newest 2026-05-10 at $85
+- **PSA 10**: 14 sales, newest 2026-11-29 at $6,600
+- **PSA 9**: 9 sales, newest 2026-09-22 at $650
+- **PSA 8**: 7 sales, newest 2026-12-07 at $500
+- **PSA 7**: 7 sales, newest 2026-10-25 at $233
+- **PSA 6**: 3 sales, newest 2026-11-02 at $350
+- **PSA 5**: 1 sale, newest 2026-03-10 at $100
+- **PSA 3**: 2 sales, newest 2026-08-03 at $75
+- **PSA 2**: 2 sales, newest 2026-10-03 at $80
+- **CGC 9**: 6 sales, newest 2026-11-22 at $159
+- **CGC 8.5**: 4 sales, newest 2026-07-19 at $143
+- **CGC 8**: 1 sale, newest 2026-04-25 at $100
+- **BGS 9**: 1 sale, newest 2026-04-05 at $104
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $60
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $32
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $2,880
 
 ## 2007 Pokémon EX Power Keepers Charmeleon #28 Reverse Holo
 `charmeleon-ex-power-keepers-reverse-holo-28` · checked 2026-12-08 · eBay, Fanatics
