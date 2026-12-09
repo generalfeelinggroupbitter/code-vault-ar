@@ -3542,3 +3542,20 @@ espeon-v-japanese-eevee-heroes-alt-art-081 | ONEREAD-DONE | 2026-12-09 | replace
 articuno-ar-japanese-battle-partners-102 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 188 from Alt; pop 27 grades
 blaziken-vmax-chilling-reign-alt-art-201 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 134 from Alt; pop 39 grades
 absol-ex-obsidian-flames-full-art-ultra-rare-214 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 88 from Alt; pop 27 grades
+aggron-ex-ex-crystal-guardians-holo-89 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+arcanine-sv-black-star-promo-011-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+articuno-ex-ex-firered-leafgreen-holo-114 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+ampharos-japanese-wind-from-the-sea-1st-edition-holo-49 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+arcanine-japanese-the-town-on-no-map-1st-edition-holo-17 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+aggron-ex-ruby-sapphire-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+dark-ampharos-japanese-neo-destiny-holo-181 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+butterfree-japanese-southern-islands-12 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 1999 Pokemon Southern Islands Promo Japanese Rainbow Island Butterfree #012 (x3)
+arbok-great-encounters-reverse-holo-33 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+ceruledge-ex-sar-japanese-terastal-festival-203 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+arceus-v-japanese-star-birth-alt-art-112 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blissey-neo-revelation-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
