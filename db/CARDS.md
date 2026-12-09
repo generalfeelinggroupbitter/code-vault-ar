@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 145350 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 145545 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23246,9 +23246,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-13 at $4,560
 
 ## 2003 Pokémon EX Dragon Charmeleon #99 Holo
-`charmeleon-ex-dragon-holo-99` · checked 2026-12-05 · -
+`charmeleon-ex-dragon-holo-99` · checked 2026-12-09 · https://alt.xyz/itm/5c0f5391-183d-4979-80ea-919f73ca6b24/sold
 
-- **PSA 10**: 2 sales, newest 2025-12-10 at $800
+- **PSA 10**: 15 sales, newest 2026-11-29 at $5,124
+- **PSA 9**: 15 sales, newest 2026-12-01 at $407
+- **PSA 8**: 16 sales, newest 2026-12-07 at $225
+- **PSA 7**: 16 sales, newest 2026-11-14 at $275
+- **PSA 6**: 7 sales, newest 2026-11-19 at $215
+- **PSA 5**: 3 sales, newest 2026-07-25 at $99
+- **PSA 4**: 1 sale, newest 2026-07-01 at $100
+- **PSA 3**: 3 sales, newest 2026-11-15 at $90
+- **PSA 2**: 1 sale, newest 2026-06-22 at $60
+- **PSA 1**: 3 sales, newest 2026-06-20 at $153
+- **CGC 10**: 14 sales, newest 2026-10-11 at $1,200
+- **CGC 9.5**: 3 sales, newest 2026-10-22 at $799
+- **CGC 9**: 5 sales, newest 2026-09-30 at $299
+- **CGC 8.5**: 5 sales, newest 2026-12-05 at $239
+- **CGC 8**: 1 sale, newest 2026-11-15 at $134
+- **BGS 9.5**: 3 sales, newest 2026-04-19 at $412
+- **BGS 9**: 3 sales, newest 2026-03-22 at $203
+- **BGS 7.5**: 1 sale, newest 2026-06-06 at $119
+- **CGC 5**: 2 sales, newest 2026-05-18 at $59
+- **CGC 6**: 1 sale, newest 2026-09-23 at $75
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $138
+- **CGC Pristine 10**: 1 sale, newest 2026-01-05 at $980
+- **SGC 9**: 1 sale, newest 2025-12-25 at $150
 
 ## 2003 Pokémon EX Dragon Crawdaunt #3 Holo
 `crawdaunt-ex-dragon-holo-3` · checked 2026-12-05 · -
@@ -27234,10 +27256,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $59
 
 ## 2006 Pokémon EX Crystal Guardians Charmeleon #30 Reverse Holo
-`charmeleon-ex-crystal-guardians-reverse-holo-30` · checked 2026-12-08 · eBay, Alt, Fanatics
+`charmeleon-ex-crystal-guardians-reverse-holo-30` · checked 2026-12-09 · eBay, Alt, Fanatics, https://alt.xyz/itm/578d8d88-f5bc-4f50-b70f-9391a3a0da24/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-23 at $690
-- **PSA 8**: 1 sale, newest 2026-12-04 at $395
+- **PSA 10**: 3 sales, newest 2026-11-01 at $24,000
+- **PSA 9**: 14 sales, newest 2026-12-03 at $1,081
+- **PSA 8**: 11 sales, newest 2026-12-04 at $395
+- **PSA 7**: 11 sales, newest 2026-11-29 at $250
+- **PSA 6**: 5 sales, newest 2026-11-20 at $250
+- **PSA 5**: 2 sales, newest 2026-04-12 at $23
+- **PSA 4**: 1 sale, newest 2026-12-08 at $56
+- **PSA 3**: 1 sale, newest 2026-08-02 at $36
+- **PSA 1**: 6 sales, newest 2026-11-04 at $123
+- **CGC 10**: 5 sales, newest 2026-12-03 at $871
+- **CGC 9**: 7 sales, newest 2026-10-12 at $441
+- **CGC 8.5**: 3 sales, newest 2026-10-01 at $190
+- **CGC 8**: 3 sales, newest 2026-10-11 at $396
+- **BGS 9.5**: 3 sales, newest 2026-11-05 at $2,671
+- **BGS 8.5**: 3 sales, newest 2026-10-07 at $720
+- **CGC Authentic**: 1 sale, newest 2026-03-12 at $100
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $10,500
 
 ## 2006 Pokémon EX Crystal Guardians Delcatty ex #91 Holo
 `delcatty-ex-ex-crystal-guardians-holo-91` · checked 2026-12-08 · eBay, Alt, Heritage, Fanatics
