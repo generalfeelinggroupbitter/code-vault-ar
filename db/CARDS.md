@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135644 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135828 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -10014,14 +10014,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-13 at $550
 
 ## 1999 Pokémon Japanese Neo Genesis Bellossom #182 Holo
-`bellossom-japanese-neo-genesis-holo-182` · checked 2026-12-04 · -
+`bellossom-japanese-neo-genesis-holo-182` · checked 2026-12-09 · https://alt.xyz/itm/360f544a-2e78-4acd-9167-9971a0265440/sold
 
-- **PSA 10**: 5 sales, newest 2026-01-26 at $150
-- **PSA 9**: 1 sale, newest 2026-10-21 at $65
-- **PSA 8**: 2 sales, newest 2026-11-10 at $73
-- **CGC 9**: 1 sale, newest 2026-11-11 at $26
-- **CGC 8.5**: 2 sales, newest 2026-11-10 at $18
-- **CGC 8**: 2 sales, newest 2025-10-19 at $17
+- **PSA 10**: 19 sales, newest 2026-12-06 at $138
+- **PSA 9**: 14 sales, newest 2026-12-06 at $120
+- **PSA 8**: 14 sales, newest 2026-12-06 at $14
+- **PSA 7**: 5 sales, newest 2026-12-03 at $23
+- **PSA 6**: 4 sales, newest 2026-10-24 at $27
+- **PSA 4**: 2 sales, newest 2026-07-15 at $28
+- **CGC 10**: 12 sales, newest 2026-11-12 at $56
+- **CGC 9.5**: 5 sales, newest 2026-06-28 at $52
+- **CGC 9**: 16 sales, newest 2026-11-21 at $22
+- **CGC 8.5**: 9 sales, newest 2026-11-25 at $30
+- **CGC 8**: 12 sales, newest 2026-11-30 at $30
+- **CGC 7**: 4 sales, newest 2026-11-15 at $20
+- **BGS 9.5**: 3 sales, newest 2026-12-05 at $100
+- **BGS 9**: 3 sales, newest 2026-10-21 at $45
+- **BGS 8.5**: 2 sales, newest 2026-08-02 at $24
+- **BGS 8**: 1 sale, newest 2026-09-06 at $37
+- **BGS 7.5**: 1 sale, newest 2025-12-11 at $30
+- **CGC 5**: 1 sale, newest 2026-10-02 at $9
+- **CGC 5.5**: 2 sales, newest 2026-11-08 at $16
+- **CGC 6**: 6 sales, newest 2026-11-08 at $14
+- **CGC 6.5**: 4 sales, newest 2026-10-25 at $14
+- **CGC 7.5**: 7 sales, newest 2026-11-01 at $23
+- **CGC Authentic**: 4 sales, newest 2026-09-13 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-10-03 at $425
 
 ## 1999 Pokémon Japanese Neo Genesis Celebi #251 Holo
 `celebi-japanese-neo-genesis-holo-251` · checked 2026-12-04 · -
@@ -25317,10 +25335,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-31 at $284
 
 ## 2005 Pokémon EX Unseen Forces Bellossom #3 Reverse Holo
-`bellossom-ex-unseen-forces-reverse-holo-3` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`bellossom-ex-unseen-forces-reverse-holo-3` · checked 2026-12-09 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/b5ed18ce-cd47-4ae5-b820-76610307148f/sold
 
-- **PSA 10**: 1 sale, newest 2023-09-13 at $75
-- **PSA 8**: 1 sale, newest 2026-11-16 at $106
+- **PSA 10**: 3 sales, newest 2026-11-01 at $6,900
+- **PSA 9**: 13 sales, newest 2026-11-03 at $322
+- **PSA 8**: 8 sales, newest 2026-12-06 at $68
+- **PSA 7**: 6 sales, newest 2026-10-03 at $70
+- **PSA 6**: 1 sale, newest 2026-09-25 at $50
+- **PSA 5**: 1 sale, newest 2026-08-16 at $42
+- **PSA 1**: 1 sale, newest 2026-12-07 at $120
+- **CGC 10**: 8 sales, newest 2026-10-10 at $450
+- **CGC 9.5**: 1 sale, newest 2026-02-15 at $50
+- **CGC 9**: 3 sales, newest 2026-06-21 at $62
+- **CGC 8.5**: 2 sales, newest 2026-09-06 at $48
 
 ## 2005 Pokémon EX Unseen Forces Blissey ex #101 Holo
 `blissey-ex-ex-unseen-forces-holo-101` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
