@@ -3542,4 +3542,3 @@ espeon-v-japanese-eevee-heroes-alt-art-081 | ONEREAD-DONE | 2026-12-09 | replace
 articuno-ar-japanese-battle-partners-102 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 188 from Alt; pop 27 grades
 blaziken-vmax-chilling-reign-alt-art-201 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 134 from Alt; pop 39 grades
 absol-ex-obsidian-flames-full-art-ultra-rare-214 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 88 from Alt; pop 27 grades
-butterfree-japanese-southern-islands-12 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 1999 Pokemon Southern Islands Promo Japanese Rainbow Island Butterfree #012 (x3)
