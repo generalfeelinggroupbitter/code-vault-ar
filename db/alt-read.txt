@@ -4025,3 +4025,5 @@ entei-japanese-wind-from-the-sea-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 
 entei-neo-revelation-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 157 from Alt; pop 41 grades
 entei-neo-revelation-unlimited-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 185 from Alt; pop 45 grades
 entei-v-sar-japanese-vstar-universe-213 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 115 from Alt; pop 29 grades
+erika-s-dragonair-japanese-leaders-stadium-148-holo | ONEREAD-DONE | 2026-12-10 | replaced 48 sales of the last 12 months with 164 from Alt; pop 44 grades
+erika-s-venusaur-japanese-challenge-from-the-darkness-3-holo | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 267 from Alt; pop 45 grades

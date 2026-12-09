@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 162845 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 163182 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5836,23 +5836,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-14 at $26
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Erika's Dragonair #148 Holo
-`erika-s-dragonair-japanese-leaders-stadium-148-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+`erika-s-dragonair-japanese-leaders-stadium-148-holo` · checked 2026-12-10 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/f7bd43ff-b9e3-418e-8ac2-c45f3d53e885/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $519
-- **PSA 9**: 12 sales, newest 2026-12-02 at $131
-- **PSA 8**: 8 sales, newest 2026-12-02 at $86
-- **PSA 7**: 2 sales, newest 2026-11-30 at $45
-- **PSA 4**: 2 sales, newest 2026-11-03 at $29
-- **PSA 3**: 1 sale, newest 2025-08-22 at $22
-- **PSA 1**: 1 sale, newest 2026-11-01 at $42
-- **CGC 10**: 2 sales, newest 2026-11-16 at $275
-- **CGC 9**: 3 sales, newest 2026-11-06 at $109
-- **CGC 8.5**: 1 sale, newest 2026-11-06 at $32
-- **CGC 8**: 10 sales, newest 2026-11-30 at $50
-- **CGC 7**: 1 sale, newest 2026-11-23 at $29
-- **Raw**: 4 sales, newest 2026-11-28 at $76
-- **CGC 5**: 1 sale, newest 2026-11-07 at $35
-- **CGC 6**: 1 sale, newest 2026-11-18 at $22
+- **PSA 10**: 18 sales, newest 2026-11-29 at $519
+- **PSA 9**: 19 sales, newest 2026-12-08 at $156
+- **PSA 8**: 16 sales, newest 2026-12-04 at $90
+- **PSA 7**: 14 sales, newest 2026-11-30 at $45
+- **PSA 6**: 7 sales, newest 2026-09-09 at $36
+- **PSA 5**: 11 sales, newest 2026-09-24 at $36
+- **PSA 4**: 9 sales, newest 2026-11-03 at $29
+- **PSA 3**: 4 sales, newest 2026-09-20 at $9
+- **PSA 2**: 1 sale, newest 2025-12-16 at $10
+- **PSA 1**: 2 sales, newest 2026-11-01 at $42
+- **CGC 10**: 5 sales, newest 2026-11-16 at $275
+- **CGC 9.5**: 1 sale, newest 2026-05-28 at $76
+- **CGC 9**: 10 sales, newest 2026-11-06 at $109
+- **CGC 8.5**: 14 sales, newest 2026-11-06 at $32
+- **CGC 8**: 15 sales, newest 2026-11-29 at $50
+- **CGC 7**: 2 sales, newest 2026-11-22 at $29
+- **BGS 9.5**: 1 sale, newest 2026-08-02 at $400
+- **BGS 8.5**: 3 sales, newest 2026-06-04 at $75
+- **BGS 8**: 2 sales, newest 2026-05-15 at $60
+- **BGS 7.5**: 3 sales, newest 2026-07-28 at $79
+- **CGC 4.5**: 2 sales, newest 2026-05-13 at $33
+- **CGC 5**: 3 sales, newest 2026-11-07 at $35
+- **CGC 6**: 6 sales, newest 2026-11-17 at $22
+- **CGC 7.5**: 1 sale, newest 2026-04-15 at $40
+- **CGC Authentic**: 3 sales, newest 2026-09-13 at $26
+- **PSA Authentic**: 1 sale, newest 2026-02-10 at $387
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Erika's Vileplume #45 Holo
 `erika-s-vileplume-japanese-leaders-stadium-45-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
@@ -10345,25 +10356,46 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-04-18 at $212
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Erika's Venusaur #3 Holo
-`erika-s-venusaur-japanese-challenge-from-the-darkness-3-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`erika-s-venusaur-japanese-challenge-from-the-darkness-3-holo` · checked 2026-12-10 · Alt, Fanatics, eBay, https://alt.xyz/itm/daba65c7-670f-4044-ba8e-5b34bcf0d9e0/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-22 at $696
-- **PSA 9**: 8 sales, newest 2026-11-30 at $188
-- **PSA 8**: 9 sales, newest 2026-12-02 at $143
-- **PSA 7**: 1 sale, newest 2026-11-27 at $74
-- **PSA 6**: 3 sales, newest 2026-11-30 at $53
-- **PSA 5**: 1 sale, newest 2026-11-23 at $60
-- **CGC 9.5**: 1 sale, newest 2026-11-22 at $123
-- **CGC 8.5**: 4 sales, newest 2026-11-30 at $92
-- **CGC 8**: 1 sale, newest 2026-12-01 at $90
-- **BGS 8.5**: 1 sale, newest 2026-11-26 at $115
-- **Raw**: 8 sales, newest 2026-12-01 at $61
-- **CGC 2**: 1 sale, newest 2026-11-16 at $29
-- **CGC 5.5**: 1 sale, newest 2026-11-30 at $49
-- **CGC 6**: 1 sale, newest 2026-11-30 at $46
-- **CGC 7.5**: 3 sales, newest 2026-12-01 at $71
+- **PSA 10**: 15 sales, newest 2026-12-06 at $861
+- **PSA 9**: 16 sales, newest 2026-12-07 at $183
+- **PSA 8**: 16 sales, newest 2026-12-03 at $140
+- **PSA 7**: 16 sales, newest 2026-12-04 at $66
+- **PSA 6**: 14 sales, newest 2026-11-30 at $53
+- **PSA 5**: 16 sales, newest 2026-11-23 at $60
+- **PSA 4**: 15 sales, newest 2026-11-16 at $59
+- **PSA 3**: 8 sales, newest 2026-11-15 at $35
+- **PSA 2**: 1 sale, newest 2026-04-04 at $69
+- **PSA 1**: 5 sales, newest 2026-11-15 at $51
+- **CGC 10**: 14 sales, newest 2026-11-16 at $300
+- **CGC 9.5**: 4 sales, newest 2026-11-22 at $123
+- **CGC 9**: 15 sales, newest 2026-11-01 at $126
+- **CGC 8.5**: 14 sales, newest 2026-12-07 at $103
+- **CGC 8**: 16 sales, newest 2026-12-01 at $90
+- **CGC 7**: 8 sales, newest 2026-11-14 at $70
+- **BGS 9.5**: 3 sales, newest 2026-10-09 at $250
+- **BGS 9**: 6 sales, newest 2026-10-01 at $190
+- **BGS 8.5**: 6 sales, newest 2026-11-26 at $115
+- **BGS 8**: 3 sales, newest 2026-11-18 at $164
+- **BGS 7.5**: 1 sale, newest 2026-10-06 at $125
+- **CGC 2**: 1 sale, newest 2026-11-15 at $29
+- **CGC 3.5**: 3 sales, newest 2026-11-08 at $37
+- **CGC 4**: 2 sales, newest 2026-09-16 at $48
+- **CGC 5**: 1 sale, newest 2026-08-24 at $40
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $49
+- **CGC 6**: 3 sales, newest 2026-11-30 at $46
+- **CGC 6.5**: 6 sales, newest 2026-11-11 at $46
+- **CGC 7.5**: 16 sales, newest 2026-12-01 at $71
+- **CGC Authentic**: 10 sales, newest 2026-11-08 at $25
+- **CGC Pristine 10**: 5 sales, newest 2026-11-18 at $1,675
 - **PSA 8.5**: 1 sale, newest 2026-11-20 at $199
-- **SGC 8**: 1 sale, newest 2026-11-22 at $84
+- **PSA Authentic**: 1 sale, newest 2026-06-10 at $195
+- **SGC 5**: 1 sale, newest 2026-06-01 at $44
+- **SGC 7**: 1 sale, newest 2026-05-05 at $70
+- **SGC 8**: 5 sales, newest 2026-11-22 at $84
+- **SGC 8.5**: 1 sale, newest 2025-12-13 at $47
+- **SGC 9**: 1 sale, newest 2026-04-08 at $120
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Giovanni's Gyarados #130 Holo
 `giovanni-s-gyarados-japanese-challenge-from-the-darkness-130-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
