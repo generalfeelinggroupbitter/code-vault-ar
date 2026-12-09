@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 161674 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 161763 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19951,10 +19951,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2026-11-23 at $520
 
 ## 2002 Pokémon Aquapolis Holo Electrode #H7/165
-`electrode-aquapolis-holo-h7` · checked 2026-12-04 · Fanatics, Goldin
+`electrode-aquapolis-holo-h7` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/f4a74429-ffee-4ba5-b661-73315bd6bd7e/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $3,050
-- **PSA 6**: 2 sales, newest 2026-11-23 at $150
+- **PSA 10**: 15 sales, newest 2026-12-04 at $3,000
+- **PSA 9**: 11 sales, newest 2026-11-26 at $426
+- **PSA 8**: 16 sales, newest 2026-11-21 at $198
+- **PSA 7**: 6 sales, newest 2026-08-30 at $168
+- **PSA 6**: 3 sales, newest 2026-11-22 at $150
+- **PSA 4**: 2 sales, newest 2026-10-19 at $118
+- **PSA 1**: 6 sales, newest 2026-11-09 at $133
+- **CGC 10**: 1 sale, newest 2025-12-28 at $444
+- **CGC 9.5**: 1 sale, newest 2026-08-23 at $264
+- **CGC 9**: 4 sales, newest 2026-09-26 at $345
+- **CGC 8.5**: 2 sales, newest 2026-10-16 at $299
+- **CGC 8**: 1 sale, newest 2026-10-13 at $250
+- **BGS 9**: 1 sale, newest 2026-01-29 at $164
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $150
+- **PSA 7.5**: 1 sale, newest 2026-12-02 at $396
 
 ## 2002 Pokémon Aquapolis Holo Espeon #H9/165
 `espeon-aquapolis-holo-h9` · checked 2026-12-04 · Fanatics, Goldin
@@ -20162,9 +20175,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-06-25 at $20
 
 ## 2002 Pokémon Aquapolis Reverse Holo Electrode #8/165
-`electrode-aquapolis-reverse-holo-8` · checked 2026-12-04 · Fanatics
+`electrode-aquapolis-reverse-holo-8` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/09dc1aba-d8d9-41ff-96ba-22a9d4606b89/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $2,640
+- **PSA 10**: 3 sales, newest 2026-11-29 at $2,640
+- **PSA 9**: 6 sales, newest 2026-11-25 at $192
+- **PSA 8**: 1 sale, newest 2026-10-12 at $150
+- **PSA 7**: 1 sale, newest 2026-08-09 at $96
+- **PSA 6**: 4 sales, newest 2026-05-01 at $115
+- **CGC 10**: 1 sale, newest 2026-11-26 at $280
+- **CGC 9**: 3 sales, newest 2026-10-04 at $156
+- **CGC 8.5**: 2 sales, newest 2026-11-26 at $94
+- **CGC 8**: 3 sales, newest 2026-09-30 at $100
+- **BGS 8.5**: 2 sales, newest 2026-10-09 at $179
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $40
 
 ## 2002 Pokémon Aquapolis Reverse Holo Elekid #9/165
 `elekid-aquapolis-reverse-holo-9` · checked 2026-12-04 · Fanatics
