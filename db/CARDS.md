@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 147050 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 147113 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20586,14 +20586,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-03-08 at $1,474
 
 ## 2002 Pokémon Japanese Mysterious Mountains Crobat #090 Holo (Crystal type) 1st Edition
-`crobat-japanese-mysterious-mountains-1st-edition-holo-90` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Heritage
+`crobat-japanese-mysterious-mountains-1st-edition-holo-90` · checked 2026-12-09 · Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/165e8f44-a703-49e9-997d-04eec28b0591/sold
 
-- **PSA 10**: 11 sales, newest 2026-10-06 at $12,000
-- **PSA 9**: 1 sale, newest 2023-10-21 at $550
-- **PSA 8**: 1 sale, newest 2026-10-08 at $2,500
+- **PSA 10**: 15 sales, newest 2026-10-06 at $12,000
+- **PSA 9**: 6 sales, newest 2026-03-13 at $1,800
+- **PSA 8**: 2 sales, newest 2026-10-08 at $2,500
+- **PSA 7**: 1 sale, newest 2026-08-30 at $1,350
+- **PSA 6**: 1 sale, newest 2026-07-07 at $780
+- **PSA 5**: 3 sales, newest 2026-08-23 at $1,500
 - **CGC 9**: 1 sale, newest 2026-10-23 at $1,932
 - **BGS 9.5**: 1 sale, newest 2026-06-07 at $2,325
-- **CGC 5**: 1 sale, newest 2026-11-23 at $600
+- **CGC 5**: 1 sale, newest 2026-11-22 at $600
 
 ## 2002 Pokémon Japanese Mysterious Mountains Dewgong #025 Holo (Unlimited)
 `dewgong-japanese-mysterious-mountains-holo-25` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -25106,10 +25109,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-24 at $70
 
 ## 2005 Pokémon EX Delta Species Crobat #2 Reverse Holo
-`crobat-ex-delta-species-reverse-holo-2` · checked 2026-12-06 · eBay
+`crobat-ex-delta-species-reverse-holo-2` · checked 2026-12-09 · eBay, https://alt.xyz/itm/80e50b75-e88f-47b4-b818-237cc51cc534/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $4,320
-- **PSA 8**: 3 sales, newest 2026-03-09 at $100
+- **PSA 10**: 3 sales, newest 2026-11-15 at $4,320
+- **PSA 9**: 11 sales, newest 2026-09-14 at $350
+- **PSA 8**: 10 sales, newest 2026-11-17 at $238
+- **PSA 7**: 2 sales, newest 2026-05-18 at $66
+- **PSA 6**: 1 sale, newest 2026-02-28 at $30
+- **PSA 1**: 3 sales, newest 2026-08-22 at $300
+- **CGC 10**: 8 sales, newest 2026-07-26 at $291
+- **CGC 9.5**: 2 sales, newest 2026-05-24 at $180
+- **CGC 9**: 4 sales, newest 2026-10-20 at $250
+- **CGC 8.5**: 3 sales, newest 2026-10-22 at $221
+- **CGC 8**: 1 sale, newest 2026-08-30 at $62
+- **BGS 9**: 1 sale, newest 2026-05-31 at $148
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $40
+- **CGC 7.5**: 1 sale, newest 2026-11-30 at $47
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $3,840
 
 ## 2005 Pokémon EX Delta Species Cubone #60 Reverse Holo
 `cubone-ex-delta-species-reverse-holo-60` · checked 2026-12-06 · Fanatics
