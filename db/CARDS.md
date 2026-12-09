@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 148651 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 148707 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24316,9 +24316,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6.5**: 1 sale, newest 2026-09-27 at $148
 
 ## 2004 Pokémon EX Hidden Legends Dark Celebi #4 Reverse Holo
-`dark-celebi-ex-hidden-legends-reverse-holo-4` · checked 2026-12-06 · Fanatics
+`dark-celebi-ex-hidden-legends-reverse-holo-4` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/55b93d91-7660-420e-a286-cafe06a37d7a/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,380
+- **PSA 10**: 4 sales, newest 2026-09-20 at $19,800
+- **PSA 9**: 16 sales, newest 2026-12-03 at $959
+- **PSA 8**: 5 sales, newest 2026-10-11 at $1,000
+- **PSA 7**: 3 sales, newest 2026-10-07 at $400
+- **PSA 6**: 2 sales, newest 2026-10-07 at $265
+- **PSA 5**: 4 sales, newest 2026-09-28 at $159
+- **PSA 3**: 1 sale, newest 2026-03-04 at $41
+- **PSA 1**: 2 sales, newest 2026-08-03 at $325
+- **CGC 10**: 5 sales, newest 2026-10-01 at $1,999
+- **CGC 9.5**: 4 sales, newest 2026-04-18 at $316
+- **CGC 9**: 1 sale, newest 2026-10-19 at $1,000
+- **CGC 8.5**: 3 sales, newest 2026-10-15 at $484
+- **BGS 9**: 1 sale, newest 2026-04-01 at $175
+- **CGC 2**: 1 sale, newest 2026-10-24 at $49
+- **CGC 4**: 2 sales, newest 2026-11-12 at $200
+- **CGC 5.5**: 1 sale, newest 2026-05-30 at $39
+- **CGC 6**: 1 sale, newest 2026-11-22 at $104
+- **CGC 6.5**: 1 sale, newest 2026-12-01 at $150
 
 ## 2004 Pokémon EX Hidden Legends Electrode #5 Holo
 `electrode-ex-hidden-legends-holo-5` · checked 2026-12-06 · Fanatics, eBay
