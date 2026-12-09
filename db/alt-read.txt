@@ -4015,3 +4015,5 @@ electrode-japanese-the-town-on-no-map-holo-36 | ONEREAD-DONE | 2026-12-10 | repl
 electrode-japanese-topsun-green-back-101 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 10 from Alt; pop 8 grades
 electrode-legendary-collection-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 139 from Alt; pop 37 grades
 elekid-aquapolis-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 18 grades
+energy-retrieval-legendary-collection-reverse-holo-107 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 83 from Alt; pop 32 grades
+entei-ex-ex-team-magma-vs-team-aqua-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 129 from Alt; pop 44 grades

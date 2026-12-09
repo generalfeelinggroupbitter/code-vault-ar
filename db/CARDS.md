@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 162047 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 162255 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22892,11 +22892,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $8,700
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Energy Retrieval #107/110
-`energy-retrieval-legendary-collection-reverse-holo-107` · checked 2026-12-04 · Fanatics, Goldin
+`energy-retrieval-legendary-collection-reverse-holo-107` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/79ea811f-fda6-42a5-8402-6138e53f74a7/sold
 
-- **PSA 7**: 1 sale, newest 2023-12-22 at $22
-- **CGC 8**: 2 sales, newest 2026-11-30 at $89
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $7,930
+- **PSA 10**: 5 sales, newest 2026-09-27 at $18,000
+- **PSA 9**: 14 sales, newest 2026-11-12 at $1,800
+- **PSA 8**: 15 sales, newest 2026-11-05 at $198
+- **PSA 7**: 10 sales, newest 2026-10-03 at $164
+- **PSA 6**: 6 sales, newest 2026-10-04 at $118
+- **PSA 5**: 3 sales, newest 2026-11-01 at $60
+- **PSA 4**: 2 sales, newest 2026-10-11 at $130
+- **PSA 2**: 1 sale, newest 2026-10-05 at $51
+- **PSA 1**: 2 sales, newest 2026-10-13 at $169
+- **CGC 10**: 6 sales, newest 2026-10-18 at $2,880
+- **CGC 9**: 1 sale, newest 2026-04-28 at $157
+- **CGC 8.5**: 2 sales, newest 2026-10-15 at $150
+- **CGC 8**: 2 sales, newest 2026-11-29 at $89
+- **BGS 9.5**: 1 sale, newest 2026-04-12 at $660
+- **BGS 9**: 2 sales, newest 2026-06-10 at $132
+- **BGS 8**: 1 sale, newest 2026-04-11 at $90
+- **BGS 7.5**: 2 sales, newest 2026-06-07 at $71
+- **CGC 5.5**: 2 sales, newest 2026-11-16 at $49
+- **CGC 6**: 1 sale, newest 2026-09-16 at $65
+- **CGC 6.5**: 1 sale, newest 2026-10-01 at $95
+- **CGC Authentic**: 2 sales, newest 2026-05-04 at $222
+- **CGC Pristine 10**: 2 sales, newest 2026-06-17 at $7,930
+- **PSA 8.5**: 1 sale, newest 2026-04-04 at $99
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Flareon #10/110
 `flareon-legendary-collection-reverse-holo-10` · checked 2026-12-04 · Fanatics, Goldin
@@ -25881,11 +25901,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-22 at $1,650
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Entei ex #91 Holo
-`entei-ex-ex-team-magma-vs-team-aqua-holo-91` · checked 2026-12-06 · eBay
+`entei-ex-ex-team-magma-vs-team-aqua-holo-91` · checked 2026-12-10 · eBay, https://alt.xyz/itm/6f6d1481-0158-444c-9f3a-1680b8f5bb2c/sold
 
-- **PSA 10**: 1 sale, newest 2022-12-02 at $1,440
-- **PSA 7**: 1 sale, newest 2023-02-24 at $67
-- **CGC 9**: 2 sales, newest 2026-05-06 at $325
+- **PSA 10**: 5 sales, newest 2026-11-12 at $40,950
+- **PSA 9**: 14 sales, newest 2026-12-08 at $1,700
+- **PSA 8**: 14 sales, newest 2026-12-03 at $1,100
+- **PSA 7**: 14 sales, newest 2026-10-07 at $900
+- **PSA 6**: 13 sales, newest 2026-11-15 at $530
+- **PSA 5**: 9 sales, newest 2026-12-05 at $315
+- **PSA 4**: 3 sales, newest 2026-10-19 at $250
+- **PSA 3**: 1 sale, newest 2026-03-27 at $150
+- **PSA 1**: 5 sales, newest 2026-10-25 at $340
+- **CGC 10**: 8 sales, newest 2026-11-26 at $2,119
+- **CGC 9**: 15 sales, newest 2026-11-25 at $930
+- **CGC 8.5**: 7 sales, newest 2026-09-03 at $275
+- **CGC 8**: 1 sale, newest 2026-04-05 at $204
+- **BGS 10**: 1 sale, newest 2026-10-01 at $70,079
+- **BGS 9.5**: 2 sales, newest 2026-10-22 at $3,841
+- **BGS 9**: 4 sales, newest 2026-11-08 at $1,080
+- **BGS 8.5**: 2 sales, newest 2026-10-13 at $1,250
+- **BGS 8**: 3 sales, newest 2026-11-25 at $465
+- **CGC 2.5**: 1 sale, newest 2026-11-24 at $80
+- **CGC 4.5**: 2 sales, newest 2026-11-22 at $132
+- **CGC 6**: 2 sales, newest 2026-09-05 at $229
+- **CGC 7.5**: 2 sales, newest 2026-10-21 at $550
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $288
+- **PSA 5.5**: 1 sale, newest 2026-10-16 at $580
+- **PSA 8.5**: 1 sale, newest 2026-11-22 at $810
+- **PSA Authentic**: 1 sale, newest 2026-02-26 at $47
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Jigglypuff #41 Reverse Holo
 `jigglypuff-ex-team-magma-vs-team-aqua-reverse-holo-41` · checked 2026-12-06 · eBay
