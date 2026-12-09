@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 156500 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 156601 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14933,14 +14933,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $466
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Delibird #225 Holo
-`delibird-japanese-neo-revelation-holo-225` · checked 2026-12-05 · -
+`delibird-japanese-neo-revelation-holo-225` · checked 2026-12-10 · https://alt.xyz/itm/d8367af2-7f85-4d38-9c92-811caa984017/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-13 at $500
-- **PSA 9**: 5 sales, newest 2026-11-23 at $65
-- **CGC 10**: 3 sales, newest 2026-10-26 at $94
-- **CGC 9.5**: 2 sales, newest 2026-07-06 at $59
-- **CGC 9**: 1 sale, newest 2026-11-29 at $56
-- **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $550
+- **PSA 10**: 20 sales, newest 2026-11-20 at $500
+- **PSA 9**: 16 sales, newest 2026-12-03 at $105
+- **PSA 8**: 7 sales, newest 2026-07-09 at $36
+- **PSA 7**: 4 sales, newest 2026-10-24 at $31
+- **PSA 6**: 3 sales, newest 2026-11-02 at $24
+- **PSA 3**: 1 sale, newest 2026-08-09 at $32
+- **CGC 10**: 10 sales, newest 2026-12-04 at $173
+- **CGC 9.5**: 3 sales, newest 2026-07-05 at $59
+- **CGC 9**: 8 sales, newest 2026-11-29 at $56
+- **CGC 8.5**: 5 sales, newest 2026-11-08 at $31
+- **CGC 8**: 5 sales, newest 2026-12-01 at $36
+- **CGC 7**: 2 sales, newest 2026-11-01 at $18
+- **BGS 9**: 1 sale, newest 2026-02-23 at $43
+- **BGS 8.5**: 2 sales, newest 2026-10-23 at $9
+- **BGS 4.5**: 1 sale, newest 2026-08-01 at $40
+- **CGC 4.5**: 1 sale, newest 2026-07-23 at $18
+- **CGC 5**: 1 sale, newest 2026-10-26 at $67
+- **CGC 5.5**: 1 sale, newest 2026-07-07 at $15
+- **CGC 6.5**: 1 sale, newest 2026-02-08 at $13
+- **CGC 7.5**: 4 sales, newest 2026-11-22 at $23
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $22
+- **CGC Pristine 10**: 2 sales, newest 2026-11-23 at $550
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Entei #244 Holo
 `entei-japanese-neo-revelation-holo-244` · checked 2026-12-05 · -
@@ -24615,9 +24631,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-18 at $40
 
 ## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Reverse Holo
-`delcatty-ex-ruby-sapphire-reverse-holo-5` · checked 2026-12-05 · -
+`delcatty-ex-ruby-sapphire-reverse-holo-5` · checked 2026-12-10 · https://alt.xyz/itm/1ae1f345-b1bd-41b4-a72b-1ce726c938b8/sold
 
-- **CGC 10**: 1 sale, newest 2026-09-17 at $369
+- **PSA 9**: 6 sales, newest 2026-09-10 at $250
+- **PSA 8**: 2 sales, newest 2026-08-31 at $60
+- **PSA 7**: 4 sales, newest 2026-10-01 at $170
+- **CGC 10**: 3 sales, newest 2026-09-11 at $280
+- **CGC 9**: 1 sale, newest 2026-04-06 at $30
+- **CGC 8.5**: 6 sales, newest 2026-05-24 at $45
+- **CGC 8**: 1 sale, newest 2026-07-12 at $48
+- **CGC 6.5**: 1 sale, newest 2025-12-24 at $15
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $6
 
 ## 2003 Pokémon EX Ruby & Sapphire Electabuzz ex #97 Holo
 `electabuzz-ex-ex-ruby-sapphire-holo-97` · checked 2026-12-05 · -

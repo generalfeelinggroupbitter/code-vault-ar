@@ -3913,3 +3913,5 @@ darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo | MACHINE-FAIL | 2026
 deck-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 delcatty-ex-power-keepers-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 40 from Alt; pop 24 grades
 delcatty-ex-ruby-sapphire-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 73 from Alt; pop 30 grades
+delcatty-ex-ruby-sapphire-reverse-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 25 from Alt; pop 23 grades
+delibird-japanese-neo-revelation-holo-225 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 91 from Alt; pop 32 grades
