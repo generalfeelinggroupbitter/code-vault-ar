@@ -6,9 +6,9 @@
     { id: "free", name: "Free", price: 0, per: "", scans: 3, vault: 3, groups: 1, tag: "",
       perks: ["3 free scans to try Scan & Check", "Add 3 slabs to your vault", "Access to AR mode with your slabs", "Join 1 public base"] },
     { id: "plus", name: "Plus", price: 5, per: "month", scans: 15, vault: 15, groups: 3, tag: "",
-      perks: ["15 scans a month", "Add 15 slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join up to 3 public bases", "Start your own public base", "Start at 🥈 Silver in every base"] },
-    { id: "unlimited", name: "Unlimited", price: 9.99, per: "month", scans: Infinity, vault: Infinity, groups: Infinity, tag: "★ Best value", day: "That's about 33¢ a day",
-      perks: ["Unlimited scans, scan every slab you see", "Add all your slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join as many public bases as you like", "Start your own public base", "Jump straight to 🥇 Gold in every base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
+      perks: ["15 scans a month", "Add 15 slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join up to 3 public bases", "Start your own public base", "Start at Silver in every base"] },
+    { id: "unlimited", name: "Unlimited", price: 9.99, per: "month", scans: Infinity, vault: Infinity, groups: Infinity, tag: "Best value", day: "About 33¢ a day",
+      perks: ["Unlimited scans, scan every slab you see", "Add all your slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join as many public bases as you like", "Start your own public base", "Start at Gold in every base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
   ];
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   const tier = () => { const t = get("cv.plan", "free"); return PLANS.some((p) => p.id === t) ? t : "free"; };
