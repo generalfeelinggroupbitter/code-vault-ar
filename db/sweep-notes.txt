@@ -16,6 +16,6 @@ LOOP every 3 min (sleep 100 max):
 END (53 min): cvMachine.stop(); take and save the rest (one call each).
   Each cvMachine.fail -> line in db/alt-read.txt: <id> | MACHINE-FAIL | <date> | <reason>
   db/shift-log.txt: <start HH:MM> | <end HH:MM> | <min> | <cards saved> | STOPPED BECAUSE: <reason> | Alt rests: <cvMachine.blocked or 0>
-  git add -A db, commit, push, close the tab.
+  git add -A db, commit, push. Do NOT close the Alt tab (closing it can close the browser for the next shift).
 
 RULES: never guess a card, never remove a sale, never print a card file or batch, read only on Alt (no bid, buy, sign-in, CAPTCHA).
