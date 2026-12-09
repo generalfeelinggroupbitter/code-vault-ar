@@ -3725,3 +3725,5 @@ charizard-japanese-topsun-blue-back-6 | ONEREAD-DONE | 2026-12-09 | replaced 26 
 charizard-japanese-topsun-green-back-6 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 74 from Alt; pop 39 grades
 charizard-legendary-collection-reverse-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 6 from Alt; pop 3 grades
 charizard-v-japanese-star-birth-alt-art-103 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 99 from Alt; pop 33 grades
+charizard-v-japanese-star-birth-full-art-102 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 71 from Alt; pop 29 grades
+charizard-v-japanese-star-birth-holo-014 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 172 from Alt; pop 34 grades
