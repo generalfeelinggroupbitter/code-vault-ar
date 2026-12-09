@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 168108 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 168249 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31554,10 +31554,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-06-14 at $6,500
 
 ## 2006 Pokémon EX Legend Maker Furret #33 Reverse Holo
-`furret-ex-legend-maker-reverse-holo-33` · checked 2026-12-06 · eBay, Heritage
+`furret-ex-legend-maker-reverse-holo-33` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/11fc2022-541f-4e31-9e96-5a5d0ff2d7f6/sold
 
-- **PSA 9**: 2 sales, newest 2026-08-27 at $170
-- **CGC 9**: 1 sale, newest 2026-08-17 at $155
+- **PSA 10**: 1 sale, newest 2026-02-04 at $900
+- **PSA 9**: 9 sales, newest 2026-11-04 at $380
+- **PSA 8**: 6 sales, newest 2026-09-07 at $78
+- **PSA 7**: 4 sales, newest 2026-10-08 at $76
+- **PSA 6**: 1 sale, newest 2026-03-12 at $35
+- **CGC 10**: 3 sales, newest 2026-10-07 at $360
+- **CGC 9.5**: 3 sales, newest 2026-03-10 at $65
+- **CGC 9**: 3 sales, newest 2026-10-14 at $150
+- **CGC 8.5**: 2 sales, newest 2026-09-13 at $41
+- **CGC 8**: 1 sale, newest 2026-09-13 at $34
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $29
 
 ## 2006 Pokémon EX Legend Maker Gastly #52 Reverse Holo
 `gastly-ex-legend-maker-reverse-holo-52` · checked 2026-12-06 · eBay, Fanatics, Heritage
@@ -39380,9 +39389,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $25
 
 ## 2025 Pokémon Japanese Battle Partners Furret #110 AR
-`furret-ar-japanese-battle-partners-110` · checked 2026-12-07 · -
+`furret-ar-japanese-battle-partners-110` · checked 2026-12-10 · https://alt.xyz/itm/362f4a04-df71-4853-b75a-68ba41288b61/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $50
+- **PSA 10**: 15 sales, newest 2026-12-07 at $50
+- **PSA 9**: 12 sales, newest 2026-10-17 at $21
+- **PSA 8**: 3 sales, newest 2026-06-30 at $15
+- **PSA 7**: 1 sale, newest 2026-07-20 at $7
+- **PSA 6**: 1 sale, newest 2026-10-17 at $11
+- **PSA 4**: 1 sale, newest 2026-08-10 at $12
+- **CGC 10**: 16 sales, newest 2026-12-02 at $18
+- **CGC 9.5**: 9 sales, newest 2026-10-18 at $4
+- **CGC 9**: 14 sales, newest 2026-12-03 at $17
+- **CGC 8.5**: 7 sales, newest 2026-11-15 at $7
+- **CGC 8**: 3 sales, newest 2026-11-15 at $6
+- **CGC 7**: 4 sales, newest 2026-11-18 at $14
+- **BGS 9.5**: 1 sale, newest 2026-01-19 at $8
+- **BGS Black Label 10**: 1 sale, newest 2026-08-02 at $1,057
+- **CGC 6**: 1 sale, newest 2026-11-18 at $9
+- **CGC 6.5**: 2 sales, newest 2026-10-26 at $23
+- **CGC 7.5**: 2 sales, newest 2026-09-22 at $15
+- **CGC Authentic**: 4 sales, newest 2026-03-12 at $5
+- **CGC Pristine 10**: 14 sales, newest 2026-11-27 at $18
 
 ## 2025 Pokémon Japanese Battle Partners Hop's Zacian ex #128 SAR
 `hop-s-zacian-ex-sar-japanese-battle-partners-128` · checked 2026-12-07 · -

@@ -4109,3 +4109,5 @@ forretress-japanese-neo-discovery-holo-205 | ONEREAD-DONE | 2026-12-10 | replace
 forretress-japanese-split-earth-1st-edition-holo-75 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 53 from Alt; pop 24 grades
 forretress-neo-discovery-unlimited-holo-2 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 88 from Alt; pop 29 grades
 forretress-skyridge-holo-h8 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 85 from Alt; pop 30 grades
+furret-ar-japanese-battle-partners-110 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 111 from Alt; pop 29 grades
+furret-ex-legend-maker-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 34 from Alt; pop 20 grades
