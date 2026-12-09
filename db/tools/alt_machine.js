@@ -108,11 +108,15 @@
             return ok ? read(frame.contentDocument) : null; };
           let cands = [], seen = [];   // 9 Dec 01:05: on a no-match, log the names Alt showed, so the matching can be fixed
           let url = "";   // 13:58: declared here so the junk-results retry can reach it (it threw "url is not defined")
+          // 14:40 (found by the manager, owner's 14:08 shift): Alt returns NOTHING for some long official names (e.g. "1999 Pokemon Japanese
+          // Neo Genesis Heracross 214 Holo") while "heracross 214 japanese" finds it at once. An empty result is a bad wording, not Alt
+          // resting: go straight to the next wording, and try a SHORT one (the card's own words + number) second.
+          const short = [...wn.words, wn.num || "", wn.japanese ? "japanese" : ""].join(" ").replace(/\s+/g, " ").trim();
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
-          else for (const q of [c.n || c.q, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
+          else for (const q of [c.n || c.q, short, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
               url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
-              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { for (const w of [60000]) { M.blocked = (M.blocked || 0) + 1; M.saw = sees(); M.waitUntil = Date.now() + w; await sleep(w); M.waitUntil = 0; newFrame(); if (await load(url, (d) => hitsOf(d).length > 0, 25000)) break; } } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
+              if (!(await load(url, (d) => hitsOf(d).length > 0, 12000))) { seen = []; continue; } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
             await sleep(2500);   // let every result's name arrive before matching
             let allHits = hitsOf(frame.contentDocument);
             // 10:55: a resting Alt can also show OTHER results (football cards, the last search's card): none share a word with this card, so wait and search again
