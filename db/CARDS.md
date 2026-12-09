@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 146201 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 146292 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20187,15 +20187,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-24 at $77
 
 ## 2002 Pokémon Expedition Reverse Holo Clefable #41/165
-`clefable-expedition-reverse-holo-41` · checked 2026-12-04 · Fanatics, Goldin
+`clefable-expedition-reverse-holo-41` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/c8ddee64-2050-431a-8708-2a071a7c2972/sold
 
-- **PSA 4**: 1 sale, newest 2023-04-21 at $8
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $156
+- **PSA 10**: 7 sales, newest 2026-10-04 at $4,200
+- **PSA 9**: 9 sales, newest 2026-11-22 at $295
+- **PSA 8**: 7 sales, newest 2026-10-09 at $200
+- **PSA 7**: 2 sales, newest 2026-10-12 at $125
+- **PSA 6**: 1 sale, newest 2026-10-12 at $130
+- **PSA 5**: 2 sales, newest 2026-09-29 at $83
+- **PSA 4**: 2 sales, newest 2026-01-18 at $50
+- **CGC 10**: 7 sales, newest 2026-10-05 at $1,500
+- **CGC 9.5**: 4 sales, newest 2026-11-29 at $156
+- **CGC 9**: 3 sales, newest 2026-08-27 at $70
+- **CGC 8.5**: 1 sale, newest 2026-04-22 at $115
+- **CGC 8**: 1 sale, newest 2026-02-26 at $34
+- **CGC 7**: 1 sale, newest 2026-10-08 at $89
+- **CGC 4**: 1 sale, newest 2026-11-22 at $23
+- **CGC 6.5**: 2 sales, newest 2026-09-13 at $42
+- **CGC 7.5**: 1 sale, newest 2026-03-17 at $32
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $48
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $2,520
 
 ## 2002 Pokémon Expedition Reverse Holo Clefairy #101/165
-`clefairy-expedition-reverse-holo-101` · checked 2026-12-04 · Fanatics
+`clefairy-expedition-reverse-holo-101` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/e9a29a79-00bd-4544-bbe6-24c7b603b08c/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $264
+- **PSA 9**: 6 sales, newest 2026-12-04 at $600
+- **PSA 8**: 13 sales, newest 2026-11-15 at $192
+- **PSA 7**: 4 sales, newest 2026-11-01 at $124
+- **PSA 5**: 1 sale, newest 2026-11-07 at $46
+- **PSA 1**: 1 sale, newest 2026-06-01 at $104
+- **CGC 10**: 2 sales, newest 2026-05-10 at $455
+- **CGC 9.5**: 4 sales, newest 2026-11-29 at $264
+- **CGC 9**: 2 sales, newest 2026-06-30 at $168
+- **CGC 8.5**: 5 sales, newest 2026-11-18 at $136
+- **CGC 8**: 1 sale, newest 2026-09-20 at $60
+- **CGC Pristine 10**: 1 sale, newest 2025-12-31 at $380
 
 ## 2002 Pokémon Expedition Reverse Holo Cyndaquil #105/165
 `cyndaquil-expedition-reverse-holo-105` · checked 2026-12-04 · Fanatics, Goldin

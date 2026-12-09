@@ -3771,3 +3771,5 @@ claydol-ex-hidden-legends-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales 
 claydol-great-encounters-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 73 from Alt; pop 20 grades
 clefable-ex-unseen-forces-reverse-holo-36 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 18 from Alt; pop 14 grades
 clefable-expedition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 112 from Alt; pop 35 grades
+clefable-expedition-reverse-holo-41 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 53 from Alt; pop 25 grades
+clefairy-expedition-reverse-holo-101 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 40 from Alt; pop 25 grades
