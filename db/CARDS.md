@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133058 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133318 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20821,13 +20821,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 4**: 1 sale, newest 2026-09-28 at $398
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Arcanine #36/110
-`arcanine-legendary-collection-reverse-holo-36` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`arcanine-legendary-collection-reverse-holo-36` · checked 2026-12-09 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/af1ba5b5-ca13-4f94-8279-c501f9e42460/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-14 at $8,750
-- **PSA 9**: 1 sale, newest 2026-10-19 at $5,185
-- **PSA 8**: 1 sale, newest 2026-05-25 at $781
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $600
-- **PSA 8.5**: 1 sale, newest 2026-11-30 at $900
+- **PSA 10**: 11 sales, newest 2026-11-08 at $16,200
+- **PSA 9**: 14 sales, newest 2026-11-15 at $1,835
+- **PSA 8**: 15 sales, newest 2026-11-29 at $969
+- **PSA 7**: 15 sales, newest 2026-12-07 at $558
+- **PSA 6**: 16 sales, newest 2026-11-28 at $500
+- **PSA 5**: 13 sales, newest 2026-11-21 at $750
+- **PSA 4**: 13 sales, newest 2026-11-23 at $280
+- **PSA 3**: 4 sales, newest 2026-10-11 at $420
+- **PSA 2**: 1 sale, newest 2026-02-26 at $175
+- **PSA 1**: 8 sales, newest 2026-11-26 at $264
+- **CGC 10**: 6 sales, newest 2026-11-26 at $2,386
+- **CGC 9.5**: 2 sales, newest 2026-12-03 at $854
+- **CGC 9**: 12 sales, newest 2026-12-03 at $690
+- **CGC 8.5**: 8 sales, newest 2026-12-08 at $750
+- **CGC 8**: 4 sales, newest 2026-11-18 at $799
+- **CGC 7**: 2 sales, newest 2026-11-15 at $599
+- **BGS 9.5**: 2 sales, newest 2026-11-22 at $4,320
+- **BGS 9**: 3 sales, newest 2026-09-20 at $945
+- **BGS 8.5**: 4 sales, newest 2026-11-20 at $676
+- **BGS 8**: 3 sales, newest 2026-11-08 at $480
+- **BGS 7**: 1 sale, newest 2026-09-04 at $362
+- **CGC 4**: 1 sale, newest 2026-11-07 at $300
+- **CGC 5**: 1 sale, newest 2026-06-22 at $249
+- **CGC 5.5**: 1 sale, newest 2026-11-07 at $350
+- **CGC 6**: 2 sales, newest 2026-10-11 at $599
+- **CGC 6.5**: 3 sales, newest 2026-09-05 at $449
+- **CGC 7.5**: 4 sales, newest 2026-10-03 at $650
+- **CGC Pristine 10**: 1 sale, newest 2026-02-09 at $12,999
+- **PSA 1.5**: 1 sale, newest 2026-03-15 at $299
+- **PSA 6.5**: 1 sale, newest 2026-07-16 at $700
+- **PSA 8.5**: 4 sales, newest 2026-11-29 at $900
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Articuno #2/110
 `articuno-legendary-collection-reverse-holo-2` · checked 2026-12-04 · Fanatics, Goldin
@@ -34674,9 +34700,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-08-06 at $72
 
 ## Pokémon SV Black Star Promo #011 Arcanine
-`arcanine-sv-black-star-promo-011-holo` · checked 2026-12-07 · -
+`arcanine-sv-black-star-promo-011-holo` · checked 2026-12-09 · https://alt.xyz/itm/ecec5e64-bcdb-4082-a999-c33fb315925a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $500
+- **PSA 10**: 15 sales, newest 2026-12-06 at $750
+- **PSA 9**: 14 sales, newest 2026-12-03 at $35
+- **PSA 8**: 16 sales, newest 2026-11-26 at $17
+- **PSA 7**: 2 sales, newest 2026-10-10 at $9
+- **CGC 10**: 15 sales, newest 2026-09-10 at $45
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $11
+- **CGC 9**: 5 sales, newest 2026-11-26 at $24
+- **CGC 8.5**: 8 sales, newest 2026-07-20 at $10
+- **CGC 8**: 8 sales, newest 2026-11-08 at $7
+- **BGS 9**: 1 sale, newest 2026-10-27 at $50
+- **CGC 7.5**: 3 sales, newest 2026-09-12 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-05-25 at $169
 
 ## Pokémon SV Black Star Promo #013 Miraidon
 `miraidon-sv-black-star-promo-013-holo` · checked 2026-12-07 · -

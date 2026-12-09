@@ -3575,3 +3575,5 @@ arcanine-japanese-mysterious-mountains-holo-17 | ONEREAD-DONE | 2026-12-09 | rep
 arcanine-japanese-the-town-on-no-map-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 30 sales of the last 12 months with 55 from Alt; pop 30 grades
 arcanine-japanese-the-town-on-no-map-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 26 from Alt; pop 27 grades
 arcanine-japanese-topsun-green-back-59 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 17 from Alt; pop 23 grades
+arcanine-legendary-collection-reverse-holo-36 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 176 from Alt; pop 41 grades
+arcanine-sv-black-star-promo-011-holo | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 90 from Alt; pop 22 grades
