@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 165975 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 166001 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30566,9 +30566,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-30 at $234
 
 ## 2006 Pokémon EX Holon Phantoms Fighting Energy #110 Holo
-`fighting-energy-ex-holon-phantoms-holo-110` · checked 2026-12-06 · eBay
+`fighting-energy-ex-holon-phantoms-holo-110` · checked 2026-12-10 · eBay, https://alt.xyz/itm/4b21a980-f72e-4caf-a96f-4ac0f9582d40/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-29 at $242
+- **PSA 10**: 3 sales, newest 2026-08-29 at $200
+- **PSA 9**: 11 sales, newest 2026-10-05 at $35
+- **PSA 8**: 1 sale, newest 2026-05-21 at $33
+- **PSA 7**: 2 sales, newest 2026-08-02 at $4
+- **PSA 5**: 1 sale, newest 2026-10-08 at $9
+- **CGC 10**: 2 sales, newest 2026-10-07 at $9
+- **CGC 9.5**: 1 sale, newest 2026-07-05 at $14
+- **CGC 9**: 5 sales, newest 2026-09-06 at $8
+- **CGC 8**: 1 sale, newest 2026-05-24 at $12
 
 ## 2006 Pokémon EX Holon Phantoms Flygon #7 Holo
 `flygon-ex-holon-phantoms-holo-7` · checked 2026-12-07 · eBay, Fanatics
