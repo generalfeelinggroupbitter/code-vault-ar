@@ -31,7 +31,7 @@
     [/japanese-neo-genesis/, ["neo", "genesis"], /\b(neo 1|neo genesis|to a new world)\b/],
     [/japanese-neo-discovery/, ["neo", "discovery"], /\b(neo 2|neo discovery|crossing the ruins)\b/],
     [/japanese-neo-revelation/, ["neo", "revelation"], /\b(neo 3|neo revelation|awakening legends)\b/],
-    [/japanese-neo-destiny/, ["neo", "destiny"], /\b(neo 4|neo destiny|darkness and to light)\b/],
+    [/japanese-neo-destiny/, ["neo", "destiny"], /\b(neo 4|neo destiny|darkne?s+,? and to light)\b/],
     [/carddass/, ["vending"], null],                       // Alt: "Bandai Carddass Japanese Green Prism ..." (sometimes no "Vending")
     [/shiny-vault/, ["shiny", "vault"], /#sv\d/],          // Alt: "Hidden Fates Alolan Ninetales Gx #SV53"
     [/bonds-end-of-time/, ["end"], /bonds to the end of time/],
@@ -44,7 +44,8 @@
     return { num, words, sets, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
   const ALIAS = { base: /\b(base|game|basic|expansion pack)\b/, set: /\b(set|game|basic|expansion pack)\b/, rocket: /\brocket/, team: /\b(team|rocket)/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, pop: /\b(pop|organized play)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
   const matches = (name, card, wn) => { const n = " " + name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['\u2019]/g, "").replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#]+/g, " ") + " ";
-    if (wn.num && /#/.test(n)) { const m = wn.num.match(/^(h?)(\d+)$/); if (!new RegExp("#" + m[1] + "0*" + m[2] + "[a-z]*\\b").test(n)) return false; }
+    if (wn.num && /#/.test(n) && !/#nonum\b/.test(n)) {   // 15:55: Alt writes "#NoNum" for cards it has no number for
+ const m = wn.num.match(/^(h?)(\d+)$/); if (!new RegExp("#" + m[1] + "0*" + m[2] + "[a-z]*\\b").test(n)) return false; }
     for (const w of wn.words) { const re = ALIAS[w] || new RegExp("\\b" + w + "s?\\b"); if (!re.test(n)) return false; }
     for (const re of wn.sets || []) if (!re.test(n)) return false;
     if (wn.first !== /1st edition/.test(n)) return false;
@@ -52,10 +53,10 @@
     if (wn.japanese !== /japanese/.test(n) && !(wn.japanese && JP_ONLY.test(n))) return false;
     if (wn.norarity !== /no rarity/.test(n)) return false;
     if (wn.reverse !== /reverse/.test(n)) return false;
-    if (wn.holo && !wn.reverse && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos)\b/.test(n)) return false;
+    if (wn.holo && !wn.reverse && !wn.japanese && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos)\b/.test(n)) return false;
     const id = card.id.toLowerCase();
     for (const w of ["italian", "german", "french", "spanish", "portuguese", "korean", "chinese", "dutch", "polish", "grey stamp", "gray stamp", "thin stamp", "error", "no symbol", "staff", "prerelease", "w stamp", "promo", "base set 2", "legendary collection", "1st edition r", "holo r "])
-      if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-"))) return false;
+      if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-")) && !(w === "promo" && /southern-islands|corocoro|vending|topsun/.test(id))) return false;
     if (/ r #/.test(n) && !/-r-/.test(id)) return false;
     if (/base-set-2/.test(id) && !/base set 2|base 2/.test(n)) return false;
     return true; };

@@ -3,6 +3,13 @@ try { new (require("vm").Script)("(async () => {\n" + require("fs").readFileSync
 let src = require("fs").readFileSync("db/tools/alt_machine.js", "utf8"); src = src.slice(src.indexOf("  // 9 Dec 01:15"), src.indexOf("  let frame"));
 eval(src.replace(/^\s*const /gm, "var "));
 const T = [
+ ["espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163","2007 Dawn Dash - Dp4 Japanese 1st Edition Espeon",1],
+ ["espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163","2007 Pokemon Diamond and Pearl Dawn Dash Japanese Espeon #NoNum",0],   // 9 Dec 15:55: the 17-card check
+ ["dark-ampharos-japanese-neo-destiny-holo-181","2001 Pokemon Darknes and To Light Japanese Holo Dark Ampharos #181",1],
+ ["butterfree-japanese-southern-islands-12","1999 Pokemon Southern Islands Promo Japanese Rainbow Island Butterfree #012",1],
+ ["aggron-ex-ex-crystal-guardians-holo-89","2006 Pokemon Ex Crystal Guardians Holo Aggron Ex #89",1],
+ ["ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209","2007 Pokemon Japanese Diamond and Pearl Shining Darkness Holo 1st Edition Ampharos #209",1],
+ ["arbok-great-encounters-reverse-holo-33","2008 Pokemon Diamond and Pearl Great Encounters Reverse Holo Arbok #33",1],
  ["abra-japanese-topsun-blue-back","1995 Pokemon Topsun Blue Backs Abra",1],   // 9 Dec 11:00: names Alt showed in the set-name check
  ["abra-japanese-topsun-green-back-63","1997 Pokemon Topsun Green Backs Abra #63",1],
  ["abra-japanese-topsun-green-back-63","1995 Pokemon Topsun Blue Backs Abra #63",0],
