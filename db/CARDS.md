@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132766 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132860 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6244,12 +6244,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-19 at $110
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Arbok #24
-`arbok-japanese-vending-series-3-24` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
+`arbok-japanese-vending-series-3-24` · checked 2026-12-09 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/65918c0f-427f-4b87-a98f-63df683bc135/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-02 at $480
-- **PSA 9**: 1 sale, newest 2026-04-19 at $50
-- **PSA 8**: 2 sales, newest 2026-10-19 at $95
-- **CGC 5**: 1 sale, newest 2026-11-28 at $18
+- **PSA 10**: 14 sales, newest 2026-11-25 at $556
+- **PSA 9**: 16 sales, newest 2026-11-28 at $112
+- **PSA 8**: 4 sales, newest 2026-10-19 at $95
+- **PSA 6**: 1 sale, newest 2025-12-24 at $10
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Golduck #55
 `golduck-japanese-vending-series-3-55` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -18773,20 +18773,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-15 at $36,324
 
 ## 2002 Pokémon Aquapolis Holo Arcanine #H2/H32
-`arcanine-aquapolis-holo-h2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Heritage, Goldin
+`arcanine-aquapolis-holo-h2` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/0dc990ed-f709-4902-a57f-7a2ee4b180fb/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-29 at $30,500
-- **PSA 9**: 17 sales, newest 2026-11-30 at $2,340
-- **PSA 8**: 4 sales, newest 2026-11-29 at $1,325
-- **PSA 7**: 14 sales, newest 2026-11-27 at $800
-- **PSA 6**: 3 sales, newest 2026-06-29 at $776
-- **PSA 5**: 11 sales, newest 2026-11-15 at $709
-- **PSA 4**: 2 sales, newest 2025-10-23 at $250
-- **CGC 10**: 1 sale, newest 2026-03-10 at $4,848
+- **PSA 10**: 18 sales, newest 2026-11-29 at $30,500
+- **PSA 9**: 16 sales, newest 2026-11-26 at $2,460
+- **PSA 8**: 15 sales, newest 2026-11-29 at $1,325
+- **PSA 7**: 19 sales, newest 2026-11-27 at $800
+- **PSA 6**: 12 sales, newest 2026-11-09 at $900
+- **PSA 5**: 12 sales, newest 2026-11-15 at $709
+- **PSA 4**: 5 sales, newest 2026-11-13 at $590
+- **PSA 3**: 1 sale, newest 2026-05-26 at $272
+- **PSA 2**: 6 sales, newest 2026-10-10 at $500
+- **PSA 1**: 4 sales, newest 2026-04-28 at $260
+- **CGC 10**: 1 sale, newest 2026-01-04 at $930
 - **CGC 9.5**: 1 sale, newest 2022-10-19 at $360
-- **CGC 8**: 1 sale, newest 2026-11-28 at $910
-- **Raw**: 2 sales, newest 2026-12-03 at $350
+- **CGC 9**: 3 sales, newest 2026-11-15 at $1,325
+- **CGC 8**: 5 sales, newest 2026-11-28 at $910
+- **CGC 7**: 1 sale, newest 2026-11-19 at $800
+- **BGS 9.5**: 2 sales, newest 2026-07-02 at $3,360
+- **BGS 9**: 4 sales, newest 2026-11-26 at $1,125
+- **BGS 8.5**: 1 sale, newest 2026-10-02 at $1,300
+- **BGS 2**: 1 sale, newest 2025-12-25 at $141
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $504
+- **CGC 7.5**: 1 sale, newest 2026-10-09 at $1,010
 - **CGC Pristine 10**: 1 sale, newest 2025-03-30 at $2,025
+- **PSA 1.5**: 2 sales, newest 2026-09-09 at $361
+- **PSA Authentic**: 1 sale, newest 2026-05-13 at $203
 
 ## 2002 Pokémon Aquapolis Holo Ariados #H3/165
 `ariados-aquapolis-holo-h3` · checked 2026-12-04 · Fanatics, Goldin
