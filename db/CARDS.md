@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 156601 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 156780 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27236,16 +27236,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2025-11-09 at $175
 
 ## 2005 Pokémon EX Emerald Deoxys #2 Reverse Holo
-`deoxys-ex-emerald-reverse-holo-2` · checked 2026-12-08 · Fanatics
+`deoxys-ex-emerald-reverse-holo-2` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/3ec7dd4a-e51c-4199-aefc-a6db10bcbdff/sold
 
-- **PSA 4**: 1 sale, newest 2026-11-30 at $192
-- **CGC 8.5**: 1 sale, newest 2026-07-04 at $500
+- **PSA 10**: 1 sale, newest 2026-08-30 at $78,000
+- **PSA 9**: 16 sales, newest 2026-11-18 at $5,500
+- **PSA 8**: 15 sales, newest 2026-11-29 at $1,725
+- **PSA 7**: 12 sales, newest 2026-12-01 at $790
+- **PSA 6**: 5 sales, newest 2026-12-06 at $449
+- **PSA 5**: 1 sale, newest 2026-11-18 at $400
+- **PSA 4**: 2 sales, newest 2026-11-29 at $192
+- **PSA 1**: 4 sales, newest 2026-07-23 at $350
+- **CGC 10**: 2 sales, newest 2026-08-11 at $2,800
+- **CGC 9**: 5 sales, newest 2026-09-29 at $950
+- **CGC 8.5**: 2 sales, newest 2026-07-04 at $500
+- **CGC 8**: 2 sales, newest 2026-10-12 at $700
+- **BGS 9.5**: 1 sale, newest 2026-11-22 at $3,101
+- **BGS 9**: 1 sale, newest 2026-07-30 at $696
+- **CGC 7.5**: 1 sale, newest 2026-06-18 at $120
+- **CGC Pristine 10**: 2 sales, newest 2026-10-11 at $31,800
+- **PSA 8.5**: 1 sale, newest 2026-10-03 at $2,800
 
 ## 2005 Pokémon EX Emerald Deoxys ex #93 Holo
-`deoxys-ex-ex-emerald-holo-93` · checked 2026-12-08 · eBay
+`deoxys-ex-ex-emerald-holo-93` · checked 2026-12-10 · eBay, https://alt.xyz/itm/26ff5ddb-d8bf-40f7-9143-2c13ded0cb25/sold
 
-- **PSA 8**: 1 sale, newest 2025-06-20 at $175
-- **CGC 8.5**: 1 sale, newest 2025-12-14 at $275
+- **PSA 10**: 3 sales, newest 2026-11-19 at $42,000
+- **PSA 9**: 15 sales, newest 2026-11-28 at $3,050
+- **PSA 8**: 14 sales, newest 2026-12-05 at $1,773
+- **PSA 7**: 11 sales, newest 2026-10-18 at $950
+- **PSA 6**: 7 sales, newest 2026-12-05 at $675
+- **PSA 5**: 8 sales, newest 2026-10-27 at $610
+- **PSA 4**: 2 sales, newest 2026-04-03 at $275
+- **PSA 3**: 2 sales, newest 2026-05-10 at $212
+- **PSA 2**: 1 sale, newest 2026-11-04 at $380
+- **PSA 1**: 5 sales, newest 2026-12-04 at $220
+- **CGC 10**: 10 sales, newest 2026-10-22 at $4,079
+- **CGC 9**: 11 sales, newest 2026-09-22 at $898
+- **CGC 8.5**: 5 sales, newest 2026-09-27 at $630
+- **CGC 8**: 4 sales, newest 2026-11-01 at $690
+- **BGS 9.5**: 2 sales, newest 2026-10-03 at $7,800
+- **BGS 9**: 2 sales, newest 2026-09-20 at $810
+- **BGS 8.5**: 1 sale, newest 2026-09-29 at $1,825
+- **BGS 8**: 1 sale, newest 2026-11-22 at $516
+- **CGC 4**: 1 sale, newest 2026-11-15 at $110
+- **CGC 7.5**: 1 sale, newest 2026-01-20 at $203
+- **CGC Pristine 10**: 4 sales, newest 2026-11-29 at $10,370
 
 ## 2005 Pokémon EX Emerald Doduo #45 Reverse Holo
 `doduo-ex-emerald-reverse-holo-45` · checked 2026-12-08 · eBay
