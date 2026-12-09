@@ -6,9 +6,9 @@
     { id: "free", name: "Free", price: 0, per: "", scans: 3, groups: 1, tag: "",
       perks: ["3 free scans to try Scan & Check", "Join 1 public base", "Unlimited AR with your own slabs"] },
     { id: "plus", name: "Plus", price: 5, per: "month", scans: 30, groups: 3, tag: "",
-      perks: ["30 scans a month", "Join up to 3 public bases", "Start your own public base"] },
+      perks: ["30 scans a month", "Access to your digital vault", "Join up to 3 public bases", "Start your own public base"] },
     { id: "unlimited", name: "Unlimited", price: 9.99, per: "month", scans: Infinity, groups: Infinity, tag: "★ Best value", day: "That's about 33¢ a day",
-      perks: ["Unlimited scans, scan every slab you see", "Join as many public bases as you like", "Start your own public base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
+      perks: ["Unlimited scans, scan every slab you see", "Access to your digital vault", "Join as many public bases as you like", "Start your own public base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
   ];
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   const tier = () => { const t = get("cv.plan", "free"); return PLANS.some((p) => p.id === t) ? t : "free"; };
