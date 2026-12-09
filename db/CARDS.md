@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 157919 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 157969 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28856,10 +28856,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-04 at $2,000
 
 ## 2006 Pokémon EX Crystal Guardians Diglett #50 Reverse Holo
-`diglett-ex-crystal-guardians-reverse-holo-50` · checked 2026-12-08 · eBay
+`diglett-ex-crystal-guardians-reverse-holo-50` · checked 2026-12-10 · eBay, https://alt.xyz/itm/4d98932d-4e99-4303-b744-e2181fb4750f/sold
 
-- **PSA 8**: 1 sale, newest 2026-05-30 at $150
-- **CGC 9.5**: 1 sale, newest 2026-07-04 at $120
+- **PSA 9**: 12 sales, newest 2026-11-29 at $349
+- **PSA 8**: 8 sales, newest 2026-10-12 at $390
+- **PSA 7**: 5 sales, newest 2026-12-06 at $77
+- **PSA 5**: 3 sales, newest 2026-07-20 at $39
+- **CGC 10**: 6 sales, newest 2026-11-16 at $388
+- **CGC 9.5**: 3 sales, newest 2026-07-04 at $120
+- **CGC 9**: 5 sales, newest 2026-10-07 at $175
+- **CGC 8.5**: 3 sales, newest 2026-09-18 at $114
+- **CGC 8**: 1 sale, newest 2026-11-25 at $66
+- **CGC 7**: 1 sale, newest 2026-05-18 at $36
+- **BGS 8**: 1 sale, newest 2026-11-13 at $85
+- **CGC 6**: 1 sale, newest 2026-11-09 at $45
+- **CGC 6.5**: 1 sale, newest 2026-07-05 at $23
+- **CGC 7.5**: 1 sale, newest 2026-10-31 at $105
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $28
 
 ## 2006 Pokémon EX Crystal Guardians Dugtrio #5 Holo
 `dugtrio-ex-crystal-guardians-holo-5` · checked 2026-12-08 · eBay
@@ -32594,11 +32607,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 1 sale, newest 2026-08-02 at $28
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Dialga Lv.X Holo
-`dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-08 · -
+`dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-10 · https://alt.xyz/itm/c17e1d84-e557-4eac-9c71-6c16f7281db4/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-29 at $2,500
+- **PSA 10**: 14 sales, newest 2026-11-29 at $2,500
 - **PSA 9**: 8 sales, newest 2026-10-31 at $394
 - **PSA 8**: 4 sales, newest 2026-11-25 at $183
+- **PSA 6**: 1 sale, newest 2026-07-05 at $38
 - **BGS 8.5**: 1 sale, newest 2026-01-06 at $68
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Entei #294 1st Edition Holo

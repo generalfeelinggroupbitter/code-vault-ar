@@ -3935,3 +3935,5 @@ dialga-diamond-pearl-black-star-promo-dp49-holo | ONEREAD-DONE | 2026-12-10 | re
 dialga-great-encounters-reverse-holo-16 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 18 from Alt; pop 20 grades
 dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo | ONEREAD-DONE | 2026-12-10 | replaced 35 sales of the last 12 months with 85 from Alt; pop 35 grades
 dialga-lv-x-great-encounters-105-holo | ONEREAD-DONE | 2026-12-10 | replaced 64 sales of the last 12 months with 73 from Alt; pop 31 grades
+dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 28 from Alt; pop 15 grades
+diglett-ex-crystal-guardians-reverse-holo-50 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 52 from Alt; pop 26 grades
