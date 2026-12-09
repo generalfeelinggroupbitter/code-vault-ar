@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 146292 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 146444 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95,9 +95,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-03 at $715
 
 ## 1995 Pokémon Japanese Topsun Blue Back Clefairy #35
-`clefairy-japanese-topsun-blue-back-35` · checked 2026-12-05 · -
+`clefairy-japanese-topsun-blue-back-35` · checked 2026-12-09 · https://alt.xyz/itm/917c8f9c-ba73-40c8-9bcb-30ea7139bf0e/sold
 
-- **PSA 10**: 2 sales, newest 2024-08-25 at $433
+- **PSA 10**: 3 sales, newest 2026-09-14 at $1,415
+- **PSA 9**: 2 sales, newest 2026-10-31 at $250
+- **PSA 8**: 3 sales, newest 2026-10-25 at $150
+- **PSA 7**: 2 sales, newest 2026-12-05 at $61
+- **PSA 4**: 1 sale, newest 2026-11-08 at $37
 
 ## 1995 Pokémon Japanese Topsun Blue Back Dugtrio #51
 `dugtrio-japanese-topsun-blue-back-51` · checked 2026-12-05 · -
@@ -35164,9 +35168,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-14 at $95
 
 ## 2023 Pokémon Obsidian Flames Cleffa #202 Illustration Rare
-`cleffa-obsidian-flames-illustration-rare-202` · checked 2026-12-06 · Fanatics
+`cleffa-obsidian-flames-illustration-rare-202` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/eb3df358-97d1-4e24-82ad-c88fe592abc9/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $422
+- **PSA 10**: 16 sales, newest 2026-12-08 at $430
+- **PSA 9**: 14 sales, newest 2026-12-06 at $40
+- **PSA 8**: 15 sales, newest 2026-12-07 at $30
+- **PSA 7**: 15 sales, newest 2026-11-22 at $30
+- **PSA 6**: 5 sales, newest 2026-09-25 at $35
+- **CGC 10**: 16 sales, newest 2026-11-10 at $70
+- **CGC 9.5**: 9 sales, newest 2026-08-09 at $42
+- **CGC 9**: 16 sales, newest 2026-12-08 at $50
+- **CGC 8.5**: 14 sales, newest 2026-11-11 at $23
+- **CGC 8**: 2 sales, newest 2026-09-08 at $27
+- **BGS 9**: 7 sales, newest 2026-11-07 at $30
+- **BGS 8.5**: 1 sale, newest 2026-04-19 at $31
+- **CGC Authentic**: 4 sales, newest 2026-08-30 at $30
+- **CGC Pristine 10**: 3 sales, newest 2026-12-05 at $249
+- **PSA 8.5**: 3 sales, newest 2026-05-26 at $61
+- **SGC 8.5**: 1 sale, newest 2026-04-03 at $20
+- **SGC 9**: 1 sale, newest 2026-08-07 at $15
+- **SGC 9.5**: 2 sales, newest 2026-06-27 at $51
 
 ## 2023 Pokémon Obsidian Flames Lechonk #209 Illustration Rare
 `lechonk-obsidian-flames-illustration-rare-209` · checked 2026-12-06 · Fanatics
