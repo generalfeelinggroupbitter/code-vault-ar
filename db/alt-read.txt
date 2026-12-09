@@ -4129,3 +4129,5 @@ gardevoir-ex-power-keepers-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced
 gardevoir-ex-ruby-sapphire-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 111 from Alt; pop 38 grades
 gardevoir-japanese-diamond-pearl-dawn-dash-1st-edition-holo-332 | ONEREAD-DONE | 2026-12-10 | replaced 53 sales of the last 12 months with 34 from Alt; pop 9 grades
 gardevoir-japanese-diamond-pearl-dawn-dash-holo-332 | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 25 from Alt; pop 8 grades
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 63 sales of the last 12 months with 58 from Alt; pop 27 grades
+gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 | replaced 47 sales of the last 12 months with 35 from Alt; pop 24 grades

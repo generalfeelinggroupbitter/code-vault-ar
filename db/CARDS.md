@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 169242 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 169225 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33621,26 +33621,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-09-06 at $11
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir Lv.X 1st Edition Holo
-`gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
+`gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/126ce887-5276-4f0c-975b-9679cfa27323/sold
 
-- **PSA 10**: 29 sales, newest 2026-11-29 at $898
-- **PSA 9**: 19 sales, newest 2026-11-15 at $180
+- **PSA 10**: 15 sales, newest 2026-11-29 at $898
+- **PSA 9**: 15 sales, newest 2026-11-15 at $180
 - **PSA 8**: 7 sales, newest 2026-09-30 at $199
+- **PSA 7**: 2 sales, newest 2026-09-24 at $100
+- **PSA 6**: 2 sales, newest 2026-06-07 at $47
+- **PSA 1**: 1 sale, newest 2026-08-25 at $70
 - **CGC 10**: 1 sale, newest 2025-12-22 at $76
-- **CGC 9.5**: 2 sales, newest 2026-10-04 at $96
-- **CGC 9**: 1 sale, newest 2026-08-14 at $110
-- **CGC 8.5**: 2 sales, newest 2026-09-13 at $51
+- **CGC 9.5**: 4 sales, newest 2026-10-11 at $149
+- **CGC 9**: 2 sales, newest 2026-12-09 at $190
+- **CGC 8.5**: 3 sales, newest 2026-09-13 at $51
 - **CGC 8**: 1 sale, newest 2026-08-30 at $50
 - **BGS 10**: 1 sale, newest 2026-03-29 at $800
 - **BGS 9**: 1 sale, newest 2026-05-03 at $100
+- **CGC 5.5**: 2 sales, newest 2026-06-18 at $37
+- **CGC Authentic**: 2 sales, newest 2026-10-12 at $24
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir Lv.X Holo
-`gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-08 · -
+`gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-10 · https://alt.xyz/itm/ea455d7b-ad45-4fc4-b264-127d1e7c771a/sold
 
-- **PSA 10**: 30 sales, newest 2026-11-29 at $970
+- **PSA 10**: 13 sales, newest 2026-11-29 at $970
 - **PSA 9**: 15 sales, newest 2026-10-14 at $280
 - **PSA 8**: 1 sale, newest 2026-05-05 at $75
+- **PSA 7**: 1 sale, newest 2026-10-30 at $103
 - **CGC 9**: 2 sales, newest 2026-05-17 at $72
+- **CGC 3**: 1 sale, newest 2026-08-11 at $33
+- **CGC 7.5**: 1 sale, newest 2026-09-16 at $51
+- **CGC Pristine 10**: 2 sales, newest 2026-08-12 at $485
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon #161 Holo
 `glaceon-japanese-diamond-pearl-dawn-dash-holo-161` · checked 2026-12-08 · -
