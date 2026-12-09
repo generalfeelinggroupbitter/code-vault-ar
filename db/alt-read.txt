@@ -3721,3 +3721,5 @@ charizard-expedition-reverse-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 4 sal
 charizard-gx-hidden-fates-shiny-vault-sv49 | ONEREAD-DONE | 2026-12-09 | replaced 20 sales of the last 12 months with 178 from Alt; pop 42 grades
 charizard-japanese-mysterious-mountains-1st-edition-holo-89 | ONEREAD-DONE | 2026-12-09 | replaced 55 sales of the last 12 months with 51 from Alt; pop 40 grades
 charizard-japanese-mysterious-mountains-holo-89 | ONEREAD-DONE | 2026-12-09 | replaced 22 sales of the last 12 months with 25 from Alt; pop 36 grades
+charizard-japanese-topsun-blue-back-6 | ONEREAD-DONE | 2026-12-09 | replaced 26 sales of the last 12 months with 102 from Alt; pop 37 grades
+charizard-japanese-topsun-green-back-6 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 74 from Alt; pop 39 grades

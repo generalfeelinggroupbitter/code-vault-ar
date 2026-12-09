@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 143182 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 143326 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74,16 +74,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-22 at $7
 
 ## 1995 Pokémon Japanese Topsun Blue Back Charizard #6
-`charizard-japanese-topsun-blue-back-6` · checked 2026-12-07 · eBay
+`charizard-japanese-topsun-blue-back-6` · checked 2026-12-09 · eBay, https://alt.xyz/itm/af2664d7-6e73-43b2-956d-766dbcf682b6/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-20 at $49,200
-- **PSA 9**: 3 sales, newest 2026-11-10 at $6,000
-- **PSA 8**: 2 sales, newest 2026-11-16 at $1,230
-- **PSA 7**: 16 sales, newest 2026-10-06 at $1,450
-- **PSA 6**: 6 sales, newest 2026-11-29 at $650
-- **PSA 5**: 4 sales, newest 2026-05-02 at $600
-- **PSA 3**: 1 sale, newest 2026-10-12 at $432
-- **BGS 9.5**: 1 sale, newest 2026-11-09 at $7,800
+- **PSA 10**: 6 sales, newest 2026-11-19 at $49,200
+- **PSA 9**: 16 sales, newest 2026-12-06 at $8,000
+- **PSA 8**: 16 sales, newest 2026-12-07 at $1,650
+- **PSA 7**: 20 sales, newest 2026-11-29 at $768
+- **PSA 6**: 14 sales, newest 2026-11-01 at $1,000
+- **PSA 5**: 11 sales, newest 2026-10-09 at $600
+- **PSA 4**: 6 sales, newest 2026-10-09 at $800
+- **PSA 3**: 6 sales, newest 2026-11-15 at $600
+- **PSA 2**: 3 sales, newest 2026-01-10 at $403
+- **PSA 1**: 8 sales, newest 2026-12-02 at $1,100
+- **CGC 8.5**: 1 sale, newest 2025-12-09 at $810
+- **BGS 9.5**: 1 sale, newest 2026-11-08 at $7,800
+- **BGS 8**: 2 sales, newest 2026-10-15 at $1,258
+- **BGS 5**: 1 sale, newest 2026-05-19 at $497
+- **CGC 4.5**: 1 sale, newest 2026-11-22 at $310
+- **CGC 5.5**: 1 sale, newest 2026-02-08 at $1,464
+- **CGC 7.5**: 1 sale, newest 2026-04-03 at $715
 
 ## 1995 Pokémon Japanese Topsun Blue Back Clefairy #35
 `clefairy-japanese-topsun-blue-back-35` · checked 2026-12-05 · -
@@ -370,12 +379,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-07-27 at $51
 
 ## 1995 Pokémon Japanese Topsun Green Back Charizard #6
-`charizard-japanese-topsun-green-back-6` · checked 2026-12-05 · -
+`charizard-japanese-topsun-green-back-6` · checked 2026-12-09 · https://alt.xyz/itm/db5e155a-1604-490f-a39e-54626ab6e8ef/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-05 at $13,800
-- **PSA 9**: 3 sales, newest 2026-04-30 at $2,312
-- **PSA 8**: 3 sales, newest 2026-11-02 at $1,470
-- **PSA 6**: 1 sale, newest 2025-05-22 at $474
+- **PSA 10**: 4 sales, newest 2026-12-03 at $19,800
+- **PSA 9**: 16 sales, newest 2026-11-24 at $2,314
+- **PSA 8**: 9 sales, newest 2026-11-05 at $1,675
+- **PSA 7**: 10 sales, newest 2026-11-30 at $512
+- **PSA 6**: 8 sales, newest 2026-10-07 at $620
+- **PSA 5**: 3 sales, newest 2026-10-14 at $600
+- **PSA 4**: 7 sales, newest 2026-10-08 at $550
+- **PSA 3**: 7 sales, newest 2026-11-01 at $400
+- **PSA 2**: 5 sales, newest 2026-12-08 at $213
+- **PSA 1**: 1 sale, newest 2025-12-31 at $300
+- **CGC 10**: 1 sale, newest 2026-10-25 at $6,720
+- **CGC 8.5**: 1 sale, newest 2026-12-08 at $587
+- **CGC 8**: 1 sale, newest 2026-09-20 at $900
+- **CGC 7**: 1 sale, newest 2026-06-07 at $400
+- **BGS 9.5**: 1 sale, newest 2026-01-18 at $1,008
+- **BGS 9**: 1 sale, newest 2026-05-27 at $1,625
+- **BGS 6**: 1 sale, newest 2026-03-01 at $243
 
 ## 1995 Pokémon Japanese Topsun Green Back Charmeleon #5
 `charmeleon-japanese-topsun-green-back-5` · checked 2026-12-05 · -
