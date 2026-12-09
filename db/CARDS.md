@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 147379 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 147411 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17432,9 +17432,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-02-25 at $11
 
 ## 2001 Pokémon Japanese The Town on No Map Cubone #050 (Unlimited)
-`cubone-japanese-the-town-on-no-map-50` · checked 2026-12-04 · eBay (3-year)
+`cubone-japanese-the-town-on-no-map-50` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/426c1a13-4393-4549-b891-a99faf669d42/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $1,500
+- **PSA 10**: 3 sales, newest 2026-10-29 at $1,500
 
 ## 2001 Pokémon Japanese The Town on No Map Drowzee #040 1st Edition
 `drowzee-japanese-the-town-on-no-map-1st-edition-40` · checked 2026-12-04 · Fanatics Collect
@@ -24448,9 +24448,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-15 at $70
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Cubone #40 Reverse Holo
-`cubone-ex-team-magma-vs-team-aqua-reverse-holo-40` · checked 2026-12-06 · eBay
+`cubone-ex-team-magma-vs-team-aqua-reverse-holo-40` · checked 2026-12-09 · eBay, https://alt.xyz/itm/5b2c61ad-0d86-4e03-9f1b-1279cf3a37fa/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-19 at $81
+- **PSA 9**: 6 sales, newest 2026-11-01 at $770
+- **PSA 8**: 4 sales, newest 2026-11-23 at $150
+- **PSA 7**: 1 sale, newest 2026-11-20 at $80
+- **PSA 6**: 2 sales, newest 2026-10-01 at $200
+- **CGC 10**: 2 sales, newest 2026-04-19 at $312
+- **CGC 9**: 4 sales, newest 2026-08-09 at $98
+- **CGC 8.5**: 3 sales, newest 2026-07-19 at $288
+- **CGC 8**: 1 sale, newest 2026-10-05 at $225
+- **CGC 5.5**: 1 sale, newest 2026-09-08 at $135
+- **CGC 6**: 2 sales, newest 2026-10-27 at $350
+- **CGC Authentic**: 1 sale, newest 2026-03-27 at $35
+- **CGC Pristine 10**: 4 sales, newest 2026-11-22 at $1,650
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Entei ex #91 Holo
 `entei-ex-ex-team-magma-vs-team-aqua-holo-91` · checked 2026-12-06 · eBay
