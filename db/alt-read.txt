@@ -4091,3 +4091,5 @@ flareon-ex-unseen-forces-reverse-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2
 flareon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-159 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 21 from Alt; pop 4 grades
 flareon-japanese-diamond-pearl-dawn-dash-holo-159 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 8 from Alt; pop 6 grades
 flareon-japanese-split-earth-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 47 from Alt; pop 26 grades
+flareon-japanese-split-earth-holo-17 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 19 from Alt; pop 27 grades
+flareon-japanese-topsun-blue-back-136 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 23 grades
