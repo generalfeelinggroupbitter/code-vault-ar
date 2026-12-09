@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 157377 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 157381 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33632,11 +33632,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-04-04 at $16
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Deoxys 1st Edition Holo
-`deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
+`deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/f74fe107-e4d1-4a58-ab84-f9bc97b36ece/sold
 
-- **PSA 10**: 24 sales, newest 2026-11-24 at $1,550
-- **PSA 9**: 24 sales, newest 2026-11-29 at $122
+- **PSA 10**: 16 sales, newest 2026-12-08 at $1,009
+- **PSA 9**: 15 sales, newest 2026-12-08 at $190
 - **PSA 8**: 7 sales, newest 2026-11-08 at $86
+- **PSA 7**: 1 sale, newest 2026-11-05 at $100
+- **PSA 6**: 1 sale, newest 2026-12-03 at $41
 - **BGS 9.5**: 1 sale, newest 2026-03-19 at $223
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Luxray Holo
@@ -38354,9 +38356,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 12 sales, newest 2026-11-21 at $113
 
 ## Pokémon Japanese Diamond & Pearl Temple Of Anger Deoxys Holo #444
-`deoxys-japanese-diamond-pearl-temple-of-anger-holo-444` · checked 2026-12-07 · -
+`deoxys-japanese-diamond-pearl-temple-of-anger-holo-444` · checked 2026-12-10 · https://alt.xyz/itm/7aa3dd42-544e-4635-85c8-93b918230681/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-11 at $1,675
+- **PSA 10**: 3 sales, newest 2026-11-05 at $1,633
+- **PSA 9**: 4 sales, newest 2026-10-21 at $399
+- **PSA 8**: 2 sales, newest 2026-12-07 at $60
+- **PSA 7**: 1 sale, newest 2026-09-18 at $49
+- **PSA 6**: 1 sale, newest 2026-09-06 at $34
+- **PSA 4**: 1 sale, newest 2026-07-23 at $33
+- **CGC 10**: 4 sales, newest 2026-12-01 at $300
+- **CGC 8.5**: 1 sale, newest 2026-01-11 at $23
+- **BGS 8.5**: 2 sales, newest 2026-07-13 at $75
+- **CGC 5**: 1 sale, newest 2026-11-22 at $23
+- **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $516
 
 ## Pokémon Japanese Diamond & Pearl Temple Of Anger Kingdra Holo #134
 `kingdra-japanese-diamond-pearl-temple-of-anger-holo-134` · checked 2026-12-08 · -

@@ -3923,3 +3923,5 @@ deoxys-ex-holon-phantoms-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales o
 deoxys-ex-holon-phantoms-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 119 from Alt; pop 34 grades
 deoxys-ex-holon-phantoms-reverse-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 20 sales of the last 12 months with 83 from Alt; pop 30 grades
 deoxys-ex-holon-phantoms-reverse-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 94 from Alt; pop 29 grades
+deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 56 sales of the last 12 months with 41 from Alt; pop 12 grades
+deoxys-japanese-diamond-pearl-temple-of-anger-holo-444 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 22 from Alt; pop 17 grades
