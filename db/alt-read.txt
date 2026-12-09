@@ -3699,3 +3699,5 @@ celebi-ex-ex-unseen-forces-holo-117 | ONEREAD-DONE | 2026-12-09 | replaced 4 sal
 celebi-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-09 | replaced 36 sales of the last 12 months with 34 from Alt; pop 10 grades
 celebi-japanese-mysterious-mountains-1st-edition-holo-91 | ONEREAD-DONE | 2026-12-09 | replaced 29 sales of the last 12 months with 31 from Alt; pop 35 grades
 celebi-japanese-mysterious-mountains-holo-91 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 5 from Alt; pop 28 grades
+celebi-neo-revelation-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 139 from Alt; pop 41 grades
+ceruledge-ex-sar-japanese-terastal-festival-203 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 97 from Alt; pop 24 grades

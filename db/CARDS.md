@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 140102 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 140333 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18564,12 +18564,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-11-15 at $396
 
 ## 2001 Pokémon Neo Revelation 1st Edition Celebi #3/64 Holo
-`celebi-neo-revelation-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
+`celebi-neo-revelation-1st-edition-holo-3` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/f61aeda8-06eb-4ace-af58-f24b63f7d477/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $12,600
-- **PSA 8**: 1 sale, newest 2026-11-30 at $564
-- **BGS 9**: 1 sale, newest 2026-11-30 at $468
-- **PSA 8.5**: 1 sale, newest 2026-11-30 at $456
+- **PSA 10**: 16 sales, newest 2026-11-26 at $13,780
+- **PSA 9**: 16 sales, newest 2026-11-15 at $1,140
+- **PSA 8**: 16 sales, newest 2026-12-06 at $855
+- **PSA 7**: 16 sales, newest 2026-11-26 at $325
+- **PSA 6**: 7 sales, newest 2026-11-16 at $350
+- **PSA 5**: 3 sales, newest 2026-07-07 at $130
+- **PSA 4**: 2 sales, newest 2026-11-11 at $114
+- **PSA 3**: 3 sales, newest 2026-12-01 at $232
+- **PSA 1**: 3 sales, newest 2026-05-17 at $124
+- **CGC 10**: 3 sales, newest 2026-11-05 at $2,025
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $252
+- **CGC 9**: 15 sales, newest 2026-12-02 at $388
+- **CGC 8.5**: 8 sales, newest 2026-10-09 at $618
+- **CGC 8**: 7 sales, newest 2026-10-03 at $425
+- **CGC 7**: 1 sale, newest 2026-12-07 at $225
+- **BGS 9.5**: 5 sales, newest 2026-11-15 at $1,710
+- **BGS 9**: 1 sale, newest 2026-11-29 at $468
+- **BGS 8.5**: 7 sales, newest 2026-08-23 at $373
+- **BGS 8**: 1 sale, newest 2026-11-08 at $395
+- **CGC 3**: 1 sale, newest 2026-11-04 at $225
+- **CGC 6.5**: 1 sale, newest 2025-12-20 at $77
+- **CGC 7.5**: 1 sale, newest 2026-09-15 at $325
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $384
+- **PSA 7.5**: 1 sale, newest 2026-08-23 at $614
+- **PSA 8.5**: 2 sales, newest 2026-11-29 at $456
 
 ## 2001 Pokémon Neo Revelation 1st Edition Crobat #4/64 Holo
 `crobat-neo-revelation-1st-edition-holo-4` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/479dc4cd-cf02-4766-9708-5e99df4c4618/sold
@@ -34684,9 +34705,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-05-26 at $54
 
 ## 2024 Pokémon Japanese Terastal Festival ex Ceruledge ex #203 SAR
-`ceruledge-ex-sar-japanese-terastal-festival-203` · checked 2026-12-07 · -
+`ceruledge-ex-sar-japanese-terastal-festival-203` · checked 2026-12-09 · https://alt.xyz/itm/1b8e0fc8-7911-4452-b5a1-0bf42048bb08/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $87
+- **PSA 10**: 17 sales, newest 2026-12-08 at $57
+- **PSA 9**: 11 sales, newest 2026-12-05 at $16
+- **PSA 8**: 1 sale, newest 2026-03-27 at $30
+- **PSA 7**: 1 sale, newest 2026-09-01 at $65
+- **PSA 6**: 1 sale, newest 2026-03-01 at $20
+- **PSA 5**: 2 sales, newest 2026-06-12 at $29
+- **CGC 10**: 14 sales, newest 2026-11-16 at $12
+- **CGC 9.5**: 7 sales, newest 2026-10-27 at $8
+- **CGC 9**: 9 sales, newest 2026-10-23 at $20
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $16
+- **CGC 8**: 4 sales, newest 2026-11-01 at $16
+- **BGS 10**: 7 sales, newest 2026-05-31 at $95
+- **BGS 9.5**: 5 sales, newest 2026-09-10 at $32
+- **CGC Authentic**: 1 sale, newest 2026-08-08 at $40
+- **CGC Pristine 10**: 14 sales, newest 2026-12-07 at $56
 
 ## 2024 Pokémon Japanese Terastal Festival ex Eevee ex #223 SAR
 `eevee-ex-sar-japanese-terastal-festival-223` · checked 2026-12-07 · -
