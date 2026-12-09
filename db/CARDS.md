@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133020 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133058 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -311,9 +311,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 3 sales, newest 2026-11-28 at $26
 
 ## 1995 Pokémon Japanese Topsun Green Back Arcanine #59
-`arcanine-japanese-topsun-green-back-59` · checked 2026-12-05 · -
+`arcanine-japanese-topsun-green-back-59` · checked 2026-12-09 · https://alt.xyz/itm/ff4b0909-87ca-4251-ac18-f1a6fd23cf47/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-31 at $1,009
+- **PSA 10**: 7 sales, newest 2026-10-31 at $1,275
+- **PSA 9**: 1 sale, newest 2026-10-05 at $175
+- **PSA 8**: 1 sale, newest 2026-11-02 at $140
+- **PSA 5**: 1 sale, newest 2026-01-29 at $24
+- **PSA 2**: 1 sale, newest 2026-10-01 at $40
+- **CGC 7**: 2 sales, newest 2026-10-25 at $25
+- **CGC 5.5**: 2 sales, newest 2026-09-10 at $20
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $1,500
 
 ## 1995 Pokémon Japanese Topsun Green Back Beedrill #15
 `beedrill-japanese-topsun-green-back-15` · checked 2026-12-05 · -
@@ -17057,10 +17065,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-04-07 at $960
 
 ## 2001 Pokémon Japanese The Town on No Map Arcanine #017 Holo (Unlimited)
-`arcanine-japanese-the-town-on-no-map-holo-17` · checked 2026-12-04 · eBay (3-year)
+`arcanine-japanese-the-town-on-no-map-holo-17` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/bfc3a1f7-5d80-4345-9ad1-c69d93c695e7/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $4,050
-- **PSA 9**: 2 sales, newest 2026-10-12 at $1,699
+- **PSA 10**: 9 sales, newest 2026-11-30 at $4,050
+- **PSA 9**: 10 sales, newest 2026-10-18 at $1,525
+- **PSA 8**: 1 sale, newest 2026-10-25 at $745
+- **PSA 7**: 1 sale, newest 2026-07-10 at $305
+- **PSA 6**: 1 sale, newest 2026-10-11 at $252
+- **PSA 5**: 1 sale, newest 2026-06-28 at $125
+- **CGC 9**: 1 sale, newest 2026-11-20 at $570
+- **CGC 8**: 1 sale, newest 2026-03-14 at $194
+- **BGS 9**: 1 sale, newest 2026-01-03 at $290
 
 ## 2001 Pokémon Japanese The Town on No Map Arcanine #017 Holo 1st Edition
 `arcanine-japanese-the-town-on-no-map-1st-edition-holo-17` · checked 2026-12-09 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/bdb933f4-9390-4d74-aa9b-e0b9eda5917f/sold

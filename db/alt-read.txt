@@ -3573,3 +3573,5 @@ arcanine-aquapolis-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 29 sale
 arcanine-ex-ex-legend-maker-holo-83 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 127 from Alt; pop 43 grades
 arcanine-japanese-mysterious-mountains-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 21 from Alt; pop 21 grades
 arcanine-japanese-the-town-on-no-map-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 30 sales of the last 12 months with 55 from Alt; pop 30 grades
+arcanine-japanese-the-town-on-no-map-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 26 from Alt; pop 27 grades
+arcanine-japanese-topsun-green-back-59 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 17 from Alt; pop 23 grades
