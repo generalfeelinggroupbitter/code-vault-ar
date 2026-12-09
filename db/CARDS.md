@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 167682 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 167789 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28966,9 +28966,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3.5**: 1 sale, newest 2026-04-09 at $160
 
 ## 2005 Pokémon EX Unseen Forces Forretress #6 Holo
-`forretress-ex-unseen-forces-holo-6` · checked 2026-12-06 · eBay, Goldin, Heritage
+`forretress-ex-unseen-forces-holo-6` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/cf52aac3-0bf4-4df2-8aeb-e309b71c85d7/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $1,575
+- **PSA 10**: 5 sales, newest 2026-09-30 at $1,575
+- **PSA 9**: 7 sales, newest 2026-11-19 at $150
+- **PSA 8**: 8 sales, newest 2026-10-18 at $61
+- **PSA 7**: 1 sale, newest 2026-09-07 at $48
+- **PSA 6**: 1 sale, newest 2026-09-07 at $16
+- **CGC 10**: 8 sales, newest 2026-11-02 at $203
+- **CGC 9.5**: 1 sale, newest 2026-07-19 at $34
+- **CGC 9**: 5 sales, newest 2026-10-25 at $32
+- **CGC 8.5**: 3 sales, newest 2026-09-06 at $25
+- **CGC 7.5**: 2 sales, newest 2026-11-04 at $26
+- **CGC Pristine 10**: 4 sales, newest 2026-09-30 at $1,000
 
 ## 2005 Pokémon EX Unseen Forces Hitmonlee #25 Reverse Holo
 `hitmonlee-ex-unseen-forces-reverse-holo-25` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -30774,10 +30784,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-13 at $134
 
 ## 2006 Pokémon EX Holon Phantoms Flygon #7 Reverse Holo
-`flygon-ex-holon-phantoms-reverse-holo-7` · checked 2026-12-07 · eBay
+`flygon-ex-holon-phantoms-reverse-holo-7` · checked 2026-12-10 · eBay, https://alt.xyz/itm/5111b6f5-21f1-415d-b377-78f189998144/sold
 
-- **PSA 8**: 1 sale, newest 2026-02-07 at $175
-- **CGC 10**: 1 sale, newest 2026-05-14 at $300
+- **PSA 10**: 3 sales, newest 2026-11-29 at $8,662
+- **PSA 9**: 12 sales, newest 2026-11-12 at $860
+- **PSA 8**: 11 sales, newest 2026-11-29 at $267
+- **PSA 7**: 11 sales, newest 2026-12-08 at $160
+- **PSA 6**: 3 sales, newest 2026-11-20 at $171
+- **PSA 5**: 2 sales, newest 2026-11-11 at $125
+- **PSA 1**: 4 sales, newest 2026-11-09 at $114
+- **CGC 10**: 9 sales, newest 2026-11-04 at $967
+- **CGC 9.5**: 2 sales, newest 2026-03-17 at $250
+- **CGC 9**: 3 sales, newest 2026-11-19 at $331
+- **CGC 8.5**: 1 sale, newest 2026-03-03 at $68
+- **CGC 5**: 2 sales, newest 2026-11-10 at $110
+- **CGC 7.5**: 1 sale, newest 2026-12-04 at $170
+- **PSA Authentic**: 1 sale, newest 2026-10-31 at $1,300
 
 ## 2006 Pokémon EX Holon Phantoms Gloom #42 Reverse Holo
 `gloom-ex-holon-phantoms-reverse-holo-42` · checked 2026-12-07 · eBay

@@ -4103,3 +4103,5 @@ flygon-ex-dragon-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the la
 flygon-ex-ex-legend-maker-holo-87 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 89 from Alt; pop 38 grades
 flygon-ex-ex-power-keepers-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 106 from Alt; pop 37 grades
 flygon-ex-holon-phantoms-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 91 from Alt; pop 32 grades
+flygon-ex-holon-phantoms-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 65 from Alt; pop 28 grades
+forretress-ex-unseen-forces-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 45 from Alt; pop 22 grades
