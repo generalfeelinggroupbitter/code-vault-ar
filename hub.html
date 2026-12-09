@@ -2148,5 +2148,6 @@ addEventListener("visibilitychange", () => { if (!document.hidden && SOC) applyS
 <script>(function () { var m; try { m = sessionStorage.getItem("cv.camMsg"); sessionStorage.removeItem("cv.camMsg"); } catch (e) {} if (!m) return;   /* back from a camera that didn't open: say why, briefly */
   var d = document.createElement("div"); d.textContent = m; d.style.cssText = "position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 96px);z-index:99;background:rgba(17,17,17,.9);color:#fff;font:600 13.5px/1.4 Poppins,sans-serif;padding:12px 14px;border-radius:14px;text-align:center";
   var show = function () { document.body.append(d); setTimeout(function () { d.remove(); }, 4200); }; if (document.body) show(); else document.addEventListener("DOMContentLoaded", show); })();</script>
+<script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); document.addEventListener("visibilitychange", function () { if (!document.hidden) r.update().catch(function () {}); }); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
 </body>
 </html>

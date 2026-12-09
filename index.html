@@ -2656,7 +2656,7 @@ try { if (/[?&]beta=1/.test(location.search)) localStorage.setItem("cvar.beta", 
 // the home-screen app: works offline for the vault, and shows how to install when opened in the browser
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 if (!standalone && /iPhone|iPad|iPod/.test(navigator.userAgent)) $("instHint").hidden = false;
-if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => r.update()).catch(() => {}); let had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", () => { if (had && !done) { done = true; location.reload(); } had = true; }); }   // a new version loads itself
+if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => { r.update(); document.addEventListener("visibilitychange", () => { if (!document.hidden) r.update().catch(() => {}); }); }).catch(() => {});   /* 9 Dec 21:26: also checks for a new version each time the app comes back to the screen */ let had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", () => { if (had && !done) { done = true; location.reload(); } had = true; }); }   // a new version loads itself
 $("go").addEventListener("click", async (ev) => {
   if (ev.isTrusted) wantScan = false;
   const go = $("go"), lab = (wantScan ? $("goScan") : go).querySelector("b"), was = lab.textContent; go.disabled = $("goScan").disabled = true; $("startErr").textContent = "";

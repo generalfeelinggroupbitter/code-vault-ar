@@ -3900,7 +3900,7 @@ if (!VISIT) (async () => {
 })();
 })();
 </script>
-<script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
+<script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); document.addEventListener("visibilitychange", function () { if (!document.hidden) r.update().catch(function () {}); }); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
 <script>(function () {   /* opened from your Code Base room: a ✕ takes you straight back there */
   var q = new URLSearchParams(location.search), b = (q.get("back") || "").replace(/[^a-z0-9_.@\/#-]/gi, ""); if (!b) return;
   if (q.get("vault")) { document.addEventListener("DOMContentLoaded", function () { setTimeout(function () { var h = document.querySelector(".brand .home-btn"); if (h) h.href = "hub.html#" + b; }, 1500); }); return; }   // a friend's vault already has a back arrow: no extra ✕
