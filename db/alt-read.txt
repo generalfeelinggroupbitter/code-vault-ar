@@ -4052,3 +4052,5 @@ exeggcute-japanese-topsun-blue-back-102 | ONEREAD-DONE | 2026-12-10 | replaced 0
 exeggcute-japanese-topsun-green-back-102 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 7 from Alt; pop 9 grades
 exeggutor-aquapolis-holo-h10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 94 from Alt; pop 33 grades
 exeggutor-aquapolis-reverse-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 20 grades
+exeggutor-japanese-southern-islands-103 | ONEREAD-DONE | 2026-12-10 | replaced 19 sales of the last 12 months with 95 from Alt; pop 32 grades
+exeggutor-japanese-topsun-green-back-103 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 8 grades
