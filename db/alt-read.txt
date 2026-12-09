@@ -3789,3 +3789,5 @@ crobat-ex-delta-species-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 4 
 crobat-japanese-mysterious-mountains-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 29 from Alt; pop 28 grades
 crobat-japanese-mysterious-mountains-holo-90 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 9 from Alt; pop 24 grades
 crobat-japanese-neo-revelation-holo-169 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 98 from Alt; pop 35 grades
+crobat-japanese-split-earth-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 48 from Alt; pop 22 grades
+crobat-skyridge-holo-h5 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 79 from Alt; pop 34 grades

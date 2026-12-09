@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 147197 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 147307 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20839,12 +20839,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-11-17 at $261
 
 ## 2002 Pokémon Japanese Split Earth Crobat #009 Holo 1st Edition
-`crobat-japanese-split-earth-1st-edition-holo-9` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`crobat-japanese-split-earth-1st-edition-holo-9` · checked 2026-12-09 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/687f6183-8955-42a8-96f1-975a6bcfc9d8/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-18 at $770
-- **PSA 9**: 1 sale, newest 2026-11-12 at $463
-- **CGC 7**: 1 sale, newest 2026-11-09 at $86
-- **CGC 7.5**: 1 sale, newest 2026-11-10 at $75
+- **PSA 10**: 16 sales, newest 2026-12-06 at $763
+- **PSA 9**: 12 sales, newest 2026-11-12 at $463
+- **PSA 8**: 8 sales, newest 2026-11-04 at $315
+- **PSA 7**: 2 sales, newest 2026-07-25 at $165
+- **PSA 5**: 1 sale, newest 2026-02-27 at $47
+- **CGC 10**: 4 sales, newest 2026-10-26 at $550
+- **CGC 9.5**: 2 sales, newest 2026-04-07 at $329
+- **CGC 7**: 1 sale, newest 2026-11-08 at $86
+- **CGC 7.5**: 1 sale, newest 2026-11-09 at $75
 - **CGC Pristine 10**: 1 sale, newest 2026-04-30 at $475
 
 ## 2002 Pokémon Japanese Split Earth Flareon #017 Holo (Unlimited)
@@ -22780,13 +22785,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-04 at $2,301
 
 ## 2002 Pokémon Skyridge Holo Crobat #H5/165
-`crobat-skyridge-holo-h5` · checked 2026-12-04 · Fanatics, Goldin
+`crobat-skyridge-holo-h5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/d1079b69-c92f-4318-b452-ade962340abd/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $2,778
-- **PSA 9**: 1 sale, newest 2026-03-02 at $553
-- **PSA 8**: 1 sale, newest 2026-11-16 at $439
-- **CGC 10**: 1 sale, newest 2026-11-23 at $1,020
-- **CGC 7.5**: 1 sale, newest 2026-09-28 at $356
+- **PSA 10**: 13 sales, newest 2026-12-03 at $3,600
+- **PSA 9**: 15 sales, newest 2026-11-26 at $931
+- **PSA 8**: 16 sales, newest 2026-11-15 at $439
+- **PSA 7**: 5 sales, newest 2026-10-18 at $564
+- **PSA 6**: 1 sale, newest 2026-04-24 at $360
+- **PSA 5**: 1 sale, newest 2026-06-29 at $173
+- **PSA 4**: 1 sale, newest 2026-09-30 at $280
+- **PSA 1**: 3 sales, newest 2026-10-03 at $300
+- **CGC 10**: 9 sales, newest 2026-11-22 at $1,020
+- **CGC 9**: 5 sales, newest 2026-09-29 at $664
+- **CGC 8.5**: 1 sale, newest 2026-11-19 at $452
+- **BGS 9.5**: 4 sales, newest 2026-11-11 at $930
+- **BGS 9**: 1 sale, newest 2026-12-01 at $650
+- **BGS 8**: 1 sale, newest 2026-07-10 at $600
+- **CGC 5**: 1 sale, newest 2026-02-09 at $192
+- **CGC 6**: 1 sale, newest 2026-03-23 at $170
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $356
 
 ## 2002 Pokémon Skyridge Holo Crystal Celebi #145/165
 `crystal-celebi-skyridge-holo-145` · checked 2026-12-04 · Fanatics, Goldin
