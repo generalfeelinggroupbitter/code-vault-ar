@@ -3870,3 +3870,5 @@ dark-persian-legendary-collection-reverse-holo-6 | ONEREAD-DONE | 2026-12-10 | r
 dark-porygon2-japanese-neo-destiny-holo-233 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 120 from Alt; pop 35 grades
 dark-porygon2-neo-destiny-unlimited-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 99 from Alt; pop 36 grades
 dark-primeape-japanese-rocket-57 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 16 grades
+dark-raichu-legendary-collection-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 122 from Alt; pop 38 grades
+dark-raichu-legendary-collection-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 196 from Alt; pop 47 grades

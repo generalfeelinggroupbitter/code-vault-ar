@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 153579 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 153891 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21910,9 +21910,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-10 at $98
 
 ## 2002 Pokémon Legendary Collection Holo Dark Raichu #7/110
-`dark-raichu-legendary-collection-holo-7` · checked 2026-12-03 · Fanatics
+`dark-raichu-legendary-collection-holo-7` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/188aacb3-b76a-487d-b51e-32957c9bf8e0/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $91
+- **PSA 10**: 4 sales, newest 2026-09-27 at $48,000
+- **PSA 9**: 14 sales, newest 2026-11-16 at $1,350
+- **PSA 8**: 16 sales, newest 2026-12-07 at $210
+- **PSA 7**: 15 sales, newest 2026-11-30 at $86
+- **PSA 6**: 12 sales, newest 2026-10-15 at $65
+- **PSA 5**: 2 sales, newest 2026-10-10 at $51
+- **PSA 4**: 1 sale, newest 2026-09-12 at $43
+- **PSA 1**: 1 sale, newest 2026-03-18 at $85
+- **CGC 10**: 4 sales, newest 2026-09-07 at $470
+- **CGC 9**: 14 sales, newest 2026-11-07 at $207
+- **CGC 8.5**: 13 sales, newest 2026-11-29 at $91
+- **CGC 8**: 4 sales, newest 2026-10-25 at $98
+- **CGC 7**: 1 sale, newest 2026-09-08 at $39
+- **BGS 9**: 1 sale, newest 2026-04-06 at $225
+- **BGS 8.5**: 7 sales, newest 2026-10-03 at $239
+- **BGS 8**: 2 sales, newest 2026-10-29 at $175
+- **BGS 5**: 1 sale, newest 2026-05-03 at $18
+- **CGC 3.5**: 1 sale, newest 2026-08-07 at $40
+- **CGC 5**: 1 sale, newest 2026-11-22 at $20
+- **CGC 6**: 2 sales, newest 2026-11-29 at $26
+- **CGC 6.5**: 2 sales, newest 2026-08-16 at $50
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $56
+- **TAG**: 1 sale, newest 2026-09-04 at $113
 
 ## 2002 Pokémon Legendary Collection Holo Dark Vaporeon #9/110
 `dark-vaporeon-legendary-collection-holo-9` · checked 2026-12-03 · Fanatics
@@ -22332,13 +22354,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-03-29 at $165
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Raichu #7/110
-`dark-raichu-legendary-collection-reverse-holo-7` · checked 2026-12-04 · Fanatics, Goldin
+`dark-raichu-legendary-collection-reverse-holo-7` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/e807f351-6d30-4612-9e3f-fb7b3975fce9/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $54,900
-- **PSA 9**: 1 sale, newest 2026-05-25 at $1,973
-- **PSA 8**: 1 sale, newest 2026-10-26 at $2,532
-- **PSA 3**: 1 sale, newest 2026-11-30 at $234
-- **PSA 7.5**: 1 sale, newest 2026-11-30 at $600
+- **PSA 10**: 16 sales, newest 2026-11-29 at $54,900
+- **PSA 9**: 15 sales, newest 2026-11-29 at $1,750
+- **PSA 8**: 11 sales, newest 2026-11-29 at $1,075
+- **PSA 7**: 15 sales, newest 2026-11-27 at $725
+- **PSA 6**: 15 sales, newest 2026-12-03 at $648
+- **PSA 5**: 16 sales, newest 2026-11-01 at $444
+- **PSA 4**: 8 sales, newest 2026-10-29 at $587
+- **PSA 3**: 16 sales, newest 2026-12-04 at $185
+- **PSA 2**: 5 sales, newest 2026-10-09 at $360
+- **PSA 1**: 9 sales, newest 2026-10-01 at $357
+- **CGC 10**: 4 sales, newest 2026-11-29 at $5,280
+- **CGC 9.5**: 1 sale, newest 2026-10-22 at $2,710
+- **CGC 9**: 9 sales, newest 2026-11-13 at $1,675
+- **CGC 8.5**: 5 sales, newest 2026-11-05 at $1,500
+- **CGC 8**: 5 sales, newest 2026-11-07 at $900
+- **CGC 7**: 3 sales, newest 2026-05-19 at $325
+- **BGS 9.5**: 1 sale, newest 2026-05-03 at $2,125
+- **BGS 9**: 3 sales, newest 2026-09-23 at $1,900
+- **BGS 8.5**: 5 sales, newest 2026-11-19 at $1,026
+- **BGS 8**: 5 sales, newest 2026-11-08 at $870
+- **BGS 7**: 1 sale, newest 2026-06-08 at $398
+- **CGC 3.5**: 2 sales, newest 2026-10-16 at $399
+- **CGC 4**: 1 sale, newest 2026-11-01 at $324
+- **CGC 5.5**: 1 sale, newest 2026-09-30 at $504
+- **CGC 6**: 3 sales, newest 2026-05-17 at $256
+- **CGC 6.5**: 6 sales, newest 2026-11-11 at $650
+- **CGC 7.5**: 7 sales, newest 2026-11-29 at $510
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $198
+- **PSA 7.5**: 1 sale, newest 2026-11-29 at $600
+- **PSA 8.5**: 1 sale, newest 2026-03-10 at $800
+- **PSA Authentic**: 5 sales, newest 2026-11-05 at $2,025
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Slowbro #8/110
 `dark-slowbro-legendary-collection-reverse-holo-8` · checked 2026-12-04 · Fanatics, Goldin
