@@ -3818,3 +3818,4 @@ dark-blastoise-japanese-web-1st-edition-holo-44 | ONEREAD-DONE | 2026-12-09 | re
 dark-blastoise-japanese-web-holo-44 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 23 from Alt; pop 24 grades
 dark-blastoise-legendary-collection-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 123 from Alt; pop 43 grades
 dark-blastoise-legendary-collection-reverse-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 213 from Alt; pop 47 grades
+dark-celebi-ex-hidden-legends-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 186 from Alt; pop 44 grades
