@@ -3429,13 +3429,6 @@ muk-japanese-fossil-89-holo | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of t
 raichu-fossil-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 266 from Alt; pop 52 grades
 gyarados-base-set-2-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 193 from Alt; pop 49 grades
 zapdos-base-set-2-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 195 from Alt; pop 35 grades
-vaporeon-japanese-jungle-134-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-kangaskhan-jungle-unlimited-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-articuno-fossil-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-mysterious-fossil-legendary-collection-reverse-holo-109 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-gastly-japanese-fossil-92 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-magneton-fossil-unlimited-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-golem-japanese-fossil-76 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
 mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | MACHINE-FAIL | 2026-12-09 | thin read (4 sales): not saved
 blastoise-base-set-2-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed only Base Set (not Base Set 2) Blastoise #2
 mewtwo-base-set-2-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 251 from Alt; pop 36 grades
@@ -3458,9 +3451,6 @@ erika-s-dragonair-gym-heroes-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | re
 rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 146 from Alt; pop 35 grades
 erika-s-vileplume-gym-heroes-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 130 from Alt; pop 29 grades
 erika-gym-heroes-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 118 from Alt; pop 31 grades
-erika-s-clefable-gym-heroes-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 dark-charizard-team-rocket-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 17 sales of the last 12 months with 356 from Alt; pop 58 grades
 dark-arbok-team-rocket-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 201 from Alt; pop 39 grades
 wobbuffet-ar-japanese-glory-of-team-rocket-103 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 130 from Alt; pop 27 grades
@@ -3473,6 +3463,3 @@ blaine-s-moltres-gym-heroes-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | rep
 lt-surge-s-fearow-gym-heroes-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 137 from Alt; pop 31 grades
 erika-s-dragonair-gym-heroes-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 195 from Alt; pop 48 grades
 misty-gym-heroes-1st-edition-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 117 from Alt; pop 33 grades
-dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (nothing shown)
-dark-charizard-team-rocket-test-print-4-16-spectratech | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (only Spectratech test print listing)
-dark-weezing-team-rocket-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (nothing shown)

@@ -1,4 +1,17 @@
 FIRST-SETS QUEUE (owner 7 Dec 15:21; ONE-READ restart 8 Dec 13:20): work from the TOP, in this order. One line per card: <card id> | <set>. A card is DONE only when db/alt-read.txt has '<card id> | ONEREAD-DONE | <date>' after the 'RESTART MARKER 2026-12-08 13:20' line. Method: db/sweep-notes.txt.
+vaporeon-japanese-jungle-134-holo | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+kangaskhan-jungle-unlimited-holo-5 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+articuno-fossil-unlimited-holo-2 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+mysterious-fossil-legendary-collection-reverse-holo-109 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+gastly-japanese-fossil-92 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+magneton-fossil-unlimited-holo-11 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+golem-japanese-fossil-76 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+erika-s-clefable-gym-heroes-1st-edition-holo-3 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+dark-charizard-team-rocket-test-print-4-16-spectratech | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
+dark-weezing-team-rocket-unlimited-holo-14 | retry (owner 9 Dec 11:33: no-matches from Alt's rest periods)
 charizard-japanese-base-set-no-rarity-6-holo | Japanese Base Set
 mewtwo-japanese-base-set-no-rarity-150-holo | Japanese Base Set
 blastoise-japanese-base-set-no-rarity-9-holo | Japanese Base Set
@@ -175,7 +188,6 @@ electrode-jungle-1st-edition-holo-2 | Jungle
 venomoth-jungle-1st-edition-holo-13 | Jungle
 victreebel-jungle-1st-edition-holo-14 | Jungle
 pinsir-jungle-1st-edition-holo-9 | Jungle
-vaporeon-japanese-jungle-134-holo | Jungle
 snorlax-jungle-unlimited-holo-11 | Jungle
 jolteon-japanese-jungle-135-holo | Jungle
 pikachu-japanese-jungle-25 | Jungle
@@ -227,7 +239,6 @@ mr-mime-jungle-unlimited-holo-6 | Jungle
 wigglytuff-jungle-unlimited-holo-16 | Jungle
 vileplume-jungle-unlimited-holo-15 | Jungle
 mankey-japanese-jungle-56 | Jungle
-kangaskhan-jungle-unlimited-holo-5 | Jungle
 clefable-jungle-unlimited-holo-1 | Jungle
 gengar-fossil-1st-edition-holo-5 | Fossil
 gengar-fossil-unlimited-holo-5 | Fossil
@@ -240,7 +251,6 @@ moltres-fossil-1st-edition-holo-12 | Fossil
 zapdos-fossil-1st-edition-holo-15 | Fossil
 kabutops-fossil-1st-edition-holo-9 | Fossil
 hitmonlee-fossil-1st-edition-holo-7 | Fossil
-articuno-fossil-unlimited-holo-2 | Fossil
 aerodactyl-fossil-1st-edition-holo-1 | Fossil
 ditto-fossil-1st-edition-holo-3 | Fossil
 ditto-japanese-fossil-132-holo | Fossil
@@ -263,12 +273,10 @@ dragonite-fossil-unlimited-holo-4 | Fossil
 kabutops-japanese-fossil-141-holo | Fossil
 raichu-fossil-1st-edition-holo-14 | Fossil
 muk-japanese-fossil-89-holo | Fossil
-mysterious-fossil-legendary-collection-reverse-holo-109 | Fossil
 claw-fossil-ex-power-keepers-reverse-holo-84 | Fossil
 magneton-japanese-fossil-82-holo | Fossil
 slowpoke-japanese-fossil-79 | Fossil
 psyduck-japanese-fossil-54 | Fossil
-gastly-japanese-fossil-92 | Fossil
 mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | Fossil
 graveler-japanese-fossil-75 | Fossil
 moltres-fossil-unlimited-holo-12 | Fossil
@@ -277,7 +285,6 @@ hypno-fossil-unlimited-holo-8 | Fossil
 raichu-fossil-unlimited-holo-14 | Fossil
 hitmonlee-japanese-fossil-106-holo | Fossil
 tentacool-japanese-fossil-72 | Fossil
-magneton-fossil-unlimited-holo-11 | Fossil
 haunter-fossil-unlimited-holo-6 | Fossil
 kabutops-fossil-unlimited-holo-9 | Fossil
 muk-fossil-unlimited-holo-13 | Fossil
@@ -285,7 +292,6 @@ kabuto-japanese-fossil-140 | Fossil
 magmar-japanese-fossil-126 | Fossil
 omanyte-japanese-fossil-138 | Fossil
 hitmonlee-fossil-unlimited-holo-7 | Fossil
-golem-japanese-fossil-76 | Fossil
 raichu-base-set-2-holo-16 | Base Set 2
 alakazam-base-set-2-holo-1 | Base Set 2
 poliwrath-base-set-2-holo-15 | Base Set 2
@@ -301,8 +307,6 @@ zapdos-base-set-2-holo-20 | Base Set 2
 mewtwo-base-set-2-holo-10 | Base Set 2
 nidoking-base-set-2-holo-11 | Base Set 2
 scyther-base-set-2-holo-17 | Base Set 2
-dark-charizard-dark-gyarados-team-rocket-test-print-holo | Team Rocket
-dark-charizard-team-rocket-test-print-4-16-spectratech | Team Rocket
 dark-charizard-team-rocket-1st-edition-holo-4 | Team Rocket
 dark-blastoise-team-rocket-1st-edition-holo-3 | Team Rocket
 dark-dragonite-team-rocket-unlimited-holo-5 | Team Rocket
@@ -337,7 +341,6 @@ moltres-ex-sar-japanese-glory-of-team-rocket-124 | Team Rocket
 dark-raichu-team-rocket-unlimited-holo-83 | Team Rocket
 dark-arbok-team-rocket-unlimited-holo-2 | Team Rocket
 dark-dugtrio-team-rocket-unlimited-holo-6 | Team Rocket
-dark-weezing-team-rocket-unlimited-holo-14 | Team Rocket
 team-rockets-mewtwo-ex-sv-black-star-promo-205-holo | Team Rocket
 mewtwo-ex-ur-japanese-glory-of-team-rocket-130 | Team Rocket
 dark-golbat-team-rocket-unlimited-holo-7 | Team Rocket
@@ -347,13 +350,10 @@ meowth-ar-japanese-glory-of-team-rocket-109 | Team Rocket
 weezing-ar-japanese-glory-of-team-rocket-105 | Team Rocket
 sabrina-s-gengar-gym-heroes-1st-edition-holo-14 | Gym Heroes
 erika-s-dragonair-gym-heroes-1st-edition-holo-4 | Gym Heroes
-erika-s-clefable-gym-heroes-1st-edition-holo-3 | Gym Heroes
 rocket-s-moltres-gym-heroes-1st-edition-holo-12 | Gym Heroes
 brock-s-rhydon-gym-heroes-1st-edition-holo-2 | Gym Heroes
 rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11 | Gym Heroes
 erika-s-vileplume-gym-heroes-1st-edition-holo-5 | Gym Heroes
-lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | Gym Heroes
-misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | Gym Heroes
 erika-gym-heroes-1st-edition-holo-16 | Gym Heroes
 blaine-s-moltres-gym-heroes-1st-edition-holo-1 | Gym Heroes
 sabrina-s-gengar-gym-heroes-unlimited-holo-14 | Gym Heroes
