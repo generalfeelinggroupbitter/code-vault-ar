@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 131074 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 131526 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31572,10 +31572,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-01 at $325
 
 ## 2021 Pokémon Chilling Reign Blaziken VMAX #201/198 Alternate Art
-`blaziken-vmax-chilling-reign-alt-art-201` · checked 2026-12-06 · -
+`blaziken-vmax-chilling-reign-alt-art-201` · checked 2026-12-09 · https://alt.xyz/itm/96282d0e-0bf0-4445-9e5b-fcf56a4daec7/sold
 
-- **PSA 10**: 7 sales, newest 2026-06-24 at $835
-- **PSA 9**: 2 sales, newest 2026-11-08 at $300
+- **PSA 10**: 18 sales, newest 2026-12-06 at $549
+- **PSA 9**: 17 sales, newest 2026-12-06 at $275
+- **PSA 8**: 13 sales, newest 2026-11-07 at $307
+- **PSA 7**: 2 sales, newest 2026-08-14 at $240
+- **PSA 6**: 4 sales, newest 2026-11-25 at $325
+- **PSA 5**: 1 sale, newest 2026-02-06 at $160
+- **PSA 3**: 2 sales, newest 2026-04-15 at $140
+- **CGC 10**: 15 sales, newest 2026-12-02 at $375
+- **CGC 9.5**: 5 sales, newest 2026-07-12 at $288
+- **CGC 9**: 11 sales, newest 2026-11-02 at $243
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $252
+- **CGC 8**: 2 sales, newest 2026-10-23 at $258
+- **CGC 7**: 1 sale, newest 2026-03-22 at $240
+- **BGS 10**: 5 sales, newest 2026-07-22 at $950
+- **BGS 9.5**: 14 sales, newest 2026-10-18 at $305
+- **BGS 9**: 4 sales, newest 2026-06-21 at $240
+- **BGS 8.5**: 1 sale, newest 2026-10-18 at $233
+- **BGS Black Label 10**: 2 sales, newest 2026-04-20 at $8,973
+- **CGC 6**: 1 sale, newest 2026-02-01 at $234
+- **CGC Authentic**: 3 sales, newest 2026-07-05 at $288
+- **CGC Pristine 10**: 15 sales, newest 2026-12-05 at $650
+- **SGC 10**: 1 sale, newest 2026-01-24 at $425
+- **SGC 9**: 1 sale, newest 2026-05-25 at $290
 
 ## 2021 Pokémon Chilling Reign Galarian Articuno V #170/198 Alternate Art
 `galarian-articuno-v-chilling-reign-alt-art-170` · checked 2026-12-06 · -
@@ -31783,11 +31804,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2025-11-26 at $179
 
 ## 2021 Pokémon Japanese Eevee Heroes Espeon V #081/069 Alt Art
-`espeon-v-japanese-eevee-heroes-alt-art-081` · checked 2026-12-07 · -
+`espeon-v-japanese-eevee-heroes-alt-art-081` · checked 2026-12-09 · https://alt.xyz/itm/b2468b79-0437-4bc5-93ec-86c4850c941e/sold
 
-- **PSA 10**: 29 sales, newest 2026-12-04 at $280
-- **PSA 9**: 3 sales, newest 2026-08-03 at $131
-- **PSA 8**: 1 sale, newest 2026-11-29 at $102
+- **PSA 10**: 28 sales, newest 2026-12-07 at $233
+- **PSA 9**: 16 sales, newest 2026-11-12 at $145
+- **PSA 8**: 2 sales, newest 2026-11-29 at $103
+- **PSA 7**: 1 sale, newest 2026-08-11 at $145
+- **PSA 6**: 1 sale, newest 2026-08-11 at $130
+- **CGC 10**: 9 sales, newest 2026-11-16 at $113
+- **CGC 9.5**: 1 sale, newest 2026-01-17 at $99
+- **CGC 9**: 1 sale, newest 2026-05-28 at $150
+- **CGC 8.5**: 1 sale, newest 2026-06-02 at $103
+- **BGS 10**: 4 sales, newest 2026-12-08 at $340
+- **BGS 9.5**: 7 sales, newest 2026-12-05 at $111
+- **CGC Pristine 10**: 10 sales, newest 2026-12-03 at $280
 
 ## 2021 Pokémon Japanese Eevee Heroes Flareon V #073/069 Alt Art
 `flareon-v-japanese-eevee-heroes-alt-art-073` · checked 2026-12-07 · -
@@ -32820,9 +32850,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-06 at $664
 
 ## 2023 Pokémon Obsidian Flames Absol ex #214 Full Art Ultra Rare
-`absol-ex-obsidian-flames-full-art-ultra-rare-214` · checked 2026-12-06 · Fanatics
+`absol-ex-obsidian-flames-full-art-ultra-rare-214` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/4ae50d2d-7e98-4bbb-9f82-15d96d1269ec/sold
 
-- **CGC 10 Pristine**: 1 sale, newest 2026-12-03 at $105
+- **PSA 10**: 15 sales, newest 2026-11-30 at $70
+- **PSA 9**: 15 sales, newest 2026-12-06 at $23
+- **PSA 8**: 15 sales, newest 2026-12-06 at $30
+- **PSA 7**: 3 sales, newest 2026-08-03 at $7
+- **CGC 10**: 13 sales, newest 2026-10-25 at $19
+- **CGC 9.5**: 4 sales, newest 2026-06-07 at $11
+- **CGC 9**: 9 sales, newest 2026-12-01 at $14
+- **CGC 8.5**: 4 sales, newest 2026-07-14 at $25
+- **CGC 8**: 1 sale, newest 2026-10-18 at $10
+- **CGC 7**: 1 sale, newest 2025-12-28 at $10
+- **BGS 8.5**: 1 sale, newest 2026-06-13 at $15
+- **CGC 7.5**: 1 sale, newest 2025-12-28 at $12
+- **CGC Authentic**: 1 sale, newest 2026-06-18 at $5
+- **CGC Pristine 10**: 5 sales, newest 2026-12-03 at $105
 
 ## 2023 Pokémon Obsidian Flames Charizard ex #125 Holo Double Rare
 `charizard-ex-obsidian-flames-double-rare-125` · checked 2026-12-06 · Fanatics, eBay (3-year)
@@ -33622,9 +33665,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-07-07 at $77
 
 ## 2025 Pokémon Japanese Battle Partners Articuno #102 AR
-`articuno-ar-japanese-battle-partners-102` · checked 2026-12-07 · -
+`articuno-ar-japanese-battle-partners-102` · checked 2026-12-09 · https://alt.xyz/itm/67d7c701-1e69-4f47-9851-fe136995492f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-25 at $50
+- **PSA 10**: 15 sales, newest 2026-12-08 at $42
+- **PSA 9**: 11 sales, newest 2026-12-06 at $26
+- **PSA 8**: 16 sales, newest 2026-11-20 at $28
+- **PSA 7**: 4 sales, newest 2026-09-19 at $16
+- **PSA 6**: 1 sale, newest 2026-03-04 at $10
+- **PSA 5**: 1 sale, newest 2026-07-17 at $14
+- **CGC 10**: 15 sales, newest 2026-12-07 at $15
+- **CGC 9.5**: 15 sales, newest 2026-12-01 at $18
+- **CGC 9**: 15 sales, newest 2026-12-02 at $7
+- **CGC 8.5**: 16 sales, newest 2026-11-19 at $12
+- **CGC 8**: 11 sales, newest 2026-11-29 at $7
+- **CGC 7**: 1 sale, newest 2026-06-21 at $10
+- **BGS 10**: 13 sales, newest 2026-08-18 at $86
+- **BGS 9.5**: 16 sales, newest 2026-11-22 at $21
+- **BGS 9**: 3 sales, newest 2026-05-17 at $15
+- **BGS 8.5**: 1 sale, newest 2026-03-24 at $11
+- **BGS 8**: 1 sale, newest 2026-03-24 at $11
+- **BGS Black Label 10**: 3 sales, newest 2026-06-23 at $1,575
+- **CGC 7.5**: 2 sales, newest 2026-09-26 at $8
+- **CGC Authentic**: 12 sales, newest 2026-11-19 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $25
 
 ## 2025 Pokémon Japanese Battle Partners Brock's Scouting #123 SR
 `brock-s-scouting-sr-japanese-battle-partners-123` · checked 2026-12-07 · -
