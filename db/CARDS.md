@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132608 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132661 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20373,11 +20373,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-09 at $2,060
 
 ## 2002 Pokémon Japanese Wind from the Sea Ampharos #049 Holo 1st Edition
-`ampharos-japanese-wind-from-the-sea-1st-edition-holo-49` · checked 2026-12-04 · eBay (3-year)
+`ampharos-japanese-wind-from-the-sea-1st-edition-holo-49` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/76c3ef75-4221-40eb-aad5-d8840b2b5573/sold
 
-- **PSA 10**: 24 sales, newest 2026-11-22 at $2,025
-- **PSA 9**: 4 sales, newest 2026-11-25 at $262
-- **PSA 7**: 1 sale, newest 2026-11-19 at $200
+- **PSA 10**: 16 sales, newest 2026-12-06 at $859
+- **PSA 9**: 16 sales, newest 2026-11-25 at $262
+- **PSA 8**: 4 sales, newest 2026-11-01 at $221
+- **PSA 7**: 2 sales, newest 2026-11-19 at $200
+- **PSA 6**: 5 sales, newest 2026-11-12 at $130
+- **PSA 5**: 1 sale, newest 2026-11-01 at $89
+- **PSA 2**: 1 sale, newest 2026-10-27 at $89
+- **PSA 1**: 1 sale, newest 2026-11-27 at $139
+- **CGC 10**: 3 sales, newest 2026-03-21 at $500
+- **CGC 9.5**: 1 sale, newest 2026-01-18 at $98
+- **CGC 9**: 1 sale, newest 2026-08-12 at $225
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $141
+- **CGC 8**: 1 sale, newest 2026-03-19 at $177
+- **CGC 6**: 1 sale, newest 2026-11-01 at $60
+- **CGC 7.5**: 2 sales, newest 2026-05-26 at $105
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $35
+- **CGC Pristine 10**: 1 sale, newest 2026-03-02 at $778
 
 ## 2002 Pokémon Japanese Wind from the Sea Bellossom #020 Holo (Unlimited)
 `bellossom-japanese-wind-from-the-sea-holo-20` · checked 2026-12-04 · eBay (3-year)
@@ -34511,9 +34525,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-05-27 at $75
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Ampharos Holo #209
-`ampharos-japanese-diamond-pearl-shining-darkness-holo-209` · checked 2026-12-07 · -
+`ampharos-japanese-diamond-pearl-shining-darkness-holo-209` · checked 2026-12-09 · https://alt.xyz/itm/50d9878e-18d1-462e-a21f-1f40601ea28a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $1,926
+- **PSA 10**: 13 sales, newest 2026-11-09 at $1,813
+- **PSA 9**: 12 sales, newest 2026-10-30 at $235
+- **PSA 8**: 1 sale, newest 2026-08-05 at $250
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Ho-Oh Holo #300
 `ho-oh-japanese-diamond-pearl-shining-darkness-holo-300` · checked 2026-12-08 · -

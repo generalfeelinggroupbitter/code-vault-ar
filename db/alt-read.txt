@@ -3561,3 +3561,5 @@ altaria-gx-hidden-fates-shiny-vault-sv77 | ONEREAD-DONE | 2026-12-09 | replaced 
 ampharos-aquapolis-holo-h1 | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 91 from Alt; pop 35 grades
 ampharos-expedition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 13 sales of the last 12 months with 118 from Alt; pop 40 grades
 ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 7 from Alt; pop 7 grades
+ampharos-japanese-diamond-pearl-shining-darkness-holo-209 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 26 from Alt; pop 9 grades
+ampharos-japanese-wind-from-the-sea-1st-edition-holo-49 | ONEREAD-DONE | 2026-12-09 | replaced 29 sales of the last 12 months with 58 from Alt; pop 25 grades
