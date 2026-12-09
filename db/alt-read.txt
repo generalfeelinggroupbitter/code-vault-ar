@@ -3961,3 +3961,5 @@ drowzee-ex-delta-species-reverse-holo-67 | ONEREAD-DONE | 2026-12-10 | replaced 
 drowzee-japanese-the-town-on-no-map-1st-edition-40 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 41 from Alt; pop 16 grades
 drowzee-legendary-collection-reverse-holo-73 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 131 from Alt; pop 37 grades
 dugtrio-ex-crystal-guardians-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 85 from Alt; pop 27 grades
+dugtrio-expedition-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 104 from Alt; pop 32 grades
+dugtrio-expedition-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 38 from Alt; pop 23 grades
