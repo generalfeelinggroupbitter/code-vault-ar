@@ -4135,3 +4135,5 @@ gastly-ex-legend-maker-reverse-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 10
 gastly-japanese-vending-series-3-92 | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 103 from Alt; pop 26 grades
 gengar-ex-legend-maker-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 229 from Alt; pop 47 grades
 gengar-expedition-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 246 from Alt; pop 48 grades
+gengar-expedition-reverse-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 108 from Alt; pop 36 grades
+gengar-expedition-reverse-holo-48 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 109 from Alt; pop 35 grades
