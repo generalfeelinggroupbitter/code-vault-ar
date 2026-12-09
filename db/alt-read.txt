@@ -4117,3 +4117,5 @@ galarian-rapidash-v-chilling-reign-alt-art-168 | ONEREAD-DONE | 2026-12-10 | rep
 galarian-slowking-v-chilling-reign-alt-art-179 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 126 from Alt; pop 32 grades
 galarian-zapdos-v-chilling-reign-alt-art-174 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 95 from Alt; pop 31 grades
 galarian-zigzagoon-shining-fates-shiny-vault-sv078 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 20 from Alt; pop 16 grades
+gallade-japanese-diamond-pearl-shining-darkness-holo-333 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 11 from Alt; pop 7 grades
+garchomp-hidden-fates-shiny-vault-sv40 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 59 from Alt; pop 24 grades

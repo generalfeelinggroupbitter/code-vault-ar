@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 168796 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 168857 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34072,11 +34072,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $550
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Gallade #333 Holo
-`gallade-japanese-diamond-pearl-shining-darkness-holo-333` · checked 2026-12-08 · -
+`gallade-japanese-diamond-pearl-shining-darkness-holo-333` · checked 2026-12-10 · https://alt.xyz/itm/7737c623-e788-4001-942b-a1d5629db39e/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-15 at $550
+- **PSA 10**: 3 sales, newest 2026-10-11 at $560
 - **PSA 9**: 2 sales, newest 2026-09-27 at $40
 - **PSA 8**: 2 sales, newest 2026-10-23 at $45
+- **PSA 7**: 2 sales, newest 2026-10-28 at $47
+- **PSA 6**: 2 sales, newest 2026-12-05 at $29
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Lickilicky Holo
 `lickilicky-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-08 · -
@@ -36648,10 +36650,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-11-04 at $375
 
 ## 2019 Pokémon Hidden Fates Garchomp #SV40/SV94 Shiny Vault Holo
-`garchomp-hidden-fates-shiny-vault-sv40` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`garchomp-hidden-fates-shiny-vault-sv40` · checked 2026-12-10 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/6f368931-f387-4259-bade-af295cdf7aae/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-05 at $60
-- **CGC Pristine 10**: 1 sale, newest 2026-10-23 at $51
+- **PSA 10**: 15 sales, newest 2026-12-07 at $100
+- **PSA 9**: 15 sales, newest 2026-11-27 at $40
+- **PSA 8**: 1 sale, newest 2026-05-04 at $34
+- **PSA 7**: 1 sale, newest 2026-02-22 at $9
+- **CGC 10**: 8 sales, newest 2026-11-23 at $21
+- **CGC 9.5**: 2 sales, newest 2026-11-01 at $20
+- **CGC 9**: 4 sales, newest 2026-11-19 at $19
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $13
+- **BGS 9.5**: 2 sales, newest 2026-04-08 at $30
+- **CGC Authentic**: 1 sale, newest 2026-01-16 at $79
+- **CGC Pristine 10**: 9 sales, newest 2026-11-15 at $81
+- **PSA Authentic**: 1 sale, newest 2026-04-30 at $140
 
 ## 2019 Pokémon Hidden Fates Glaceon GX #SV55/SV94 Shiny Vault Holo
 `glaceon-gx-hidden-fates-shiny-vault-sv55` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
