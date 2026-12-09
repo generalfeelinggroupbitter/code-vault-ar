@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 144410 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 144631 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23166,9 +23166,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 1**: 1 sale, newest 2026-10-29 at $3,960
 
 ## 2003 Pokémon EX Dragon Charmander #98 Holo
-`charmander-ex-dragon-holo-98` · checked 2026-12-05 · -
+`charmander-ex-dragon-holo-98` · checked 2026-12-09 · https://alt.xyz/itm/2879758e-a2e0-4a02-a9ee-3d9b3240983c/sold
 
-- **PSA 10**: 11 sales, newest 2026-09-06 at $8,500
+- **PSA 10**: 25 sales, newest 2026-12-06 at $4,125
+- **PSA 9**: 13 sales, newest 2026-11-22 at $1,527
+- **PSA 8**: 16 sales, newest 2026-12-02 at $425
+- **PSA 7**: 15 sales, newest 2026-11-30 at $290
+- **PSA 6**: 12 sales, newest 2026-11-04 at $320
+- **PSA 5**: 3 sales, newest 2026-11-26 at $190
+- **PSA 4**: 1 sale, newest 2026-08-01 at $220
+- **PSA 3**: 2 sales, newest 2026-08-23 at $130
+- **PSA 1**: 3 sales, newest 2026-09-01 at $215
+- **CGC 10**: 7 sales, newest 2026-10-11 at $1,500
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $324
+- **CGC 9**: 8 sales, newest 2026-10-24 at $750
+- **CGC 8.5**: 10 sales, newest 2026-12-05 at $365
+- **CGC 8**: 2 sales, newest 2026-04-05 at $150
+- **CGC 7**: 2 sales, newest 2026-11-15 at $126
+- **BGS 9.5**: 6 sales, newest 2026-09-13 at $590
+- **BGS 9**: 3 sales, newest 2026-09-26 at $520
+- **BGS 8.5**: 2 sales, newest 2026-08-22 at $240
+- **CGC 7.5**: 2 sales, newest 2026-10-11 at $195
+- **CGC Pristine 10**: 5 sales, newest 2026-09-13 at $4,560
 
 ## 2003 Pokémon EX Dragon Charmeleon #99 Holo
 `charmeleon-ex-dragon-holo-99` · checked 2026-12-05 · -
@@ -27116,12 +27135,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-07-01 at $138
 
 ## 2006 Pokémon EX Crystal Guardians Charmander #49 Reverse Holo
-`charmander-ex-crystal-guardians-reverse-holo-49` · checked 2026-12-08 · eBay, Fanatics
+`charmander-ex-crystal-guardians-reverse-holo-49` · checked 2026-12-09 · eBay, Fanatics, https://alt.xyz/itm/17146fe6-eb8b-41da-83a6-29efb076d065/sold
 
-- **PSA 9**: 1 sale, newest 2024-06-07 at $82
-- **PSA 7**: 1 sale, newest 2026-03-13 at $188
-- **CGC 9.5**: 1 sale, newest 2026-10-11 at $1,000
-- **CGC 8**: 1 sale, newest 2026-11-30 at $204
+- **PSA 10**: 10 sales, newest 2026-11-19 at $18,600
+- **PSA 9**: 13 sales, newest 2026-12-02 at $1,000
+- **PSA 8**: 14 sales, newest 2026-11-17 at $510
+- **PSA 7**: 15 sales, newest 2026-12-06 at $320
+- **PSA 6**: 5 sales, newest 2026-11-19 at $250
+- **PSA 5**: 4 sales, newest 2026-11-09 at $210
+- **PSA 4**: 3 sales, newest 2026-12-01 at $143
+- **PSA 2**: 1 sale, newest 2026-07-06 at $200
+- **PSA 1**: 2 sales, newest 2026-10-25 at $500
+- **CGC 10**: 8 sales, newest 2026-11-08 at $2,025
+- **CGC 9.5**: 3 sales, newest 2026-10-11 at $1,000
+- **CGC 9**: 3 sales, newest 2026-12-07 at $426
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $326
+- **CGC 8**: 5 sales, newest 2026-11-29 at $204
+- **CGC 7**: 3 sales, newest 2026-11-23 at $137
+- **BGS 9**: 2 sales, newest 2026-06-13 at $450
+- **BGS 8.5**: 1 sale, newest 2026-09-26 at $500
+- **CGC 5.5**: 2 sales, newest 2026-11-26 at $125
+- **CGC 6**: 1 sale, newest 2026-11-11 at $175
+- **CGC Authentic**: 1 sale, newest 2026-02-22 at $135
+- **CGC Pristine 10**: 1 sale, newest 2026-09-16 at $13,100
 
 ## 2006 Pokémon EX Crystal Guardians Charmeleon #29 Reverse Holo
 `charmeleon-ex-crystal-guardians-reverse-holo-29` · checked 2026-12-08 · Fanatics, eBay

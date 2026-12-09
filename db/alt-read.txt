@@ -3747,3 +3747,5 @@ charizard-skyridge-crystal-holo-146 | MACHINE-FAIL | 2026-12-09 | no exact match
 charizard-skyridge-crystal-reverse-holo-146 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 1987 Fleer Isiah Thomas #106 / 2023 Panini Obsidian Electric Etch Contra Dj Moore #16 / 2025 Pokemon TCG Scarlet & Violet White Flare Sawk Master Ball Reverse #049 (Alt resting)
 charizard-vstar-japanese-vstar-universe-holo-014 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 213 from Alt; pop 38 grades
 charmander-ex-crystal-guardians-reverse-holo-48 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 99 from Alt; pop 36 grades
+charmander-ex-crystal-guardians-reverse-holo-49 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 97 from Alt; pop 34 grades
+charmander-ex-dragon-holo-98 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 129 from Alt; pop 37 grades
