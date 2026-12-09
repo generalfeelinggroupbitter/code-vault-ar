@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 171861 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172122 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37089,11 +37089,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-30 at $140
 
 ## 2019 Pokémon Hidden Fates Glaceon GX #SV55/SV94 Shiny Vault Holo
-`glaceon-gx-hidden-fates-shiny-vault-sv55` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`glaceon-gx-hidden-fates-shiny-vault-sv55` · checked 2026-12-10 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/d980f88d-9aae-4d30-be56-f252fec50a15/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-24 at $123
-- **CGC 9**: 1 sale, newest 2025-09-15 at $50
-- **CGC Pristine 10**: 3 sales, newest 2026-12-05 at $150
+- **PSA 10**: 23 sales, newest 2026-12-08 at $150
+- **PSA 9**: 15 sales, newest 2026-12-05 at $46
+- **PSA 8**: 5 sales, newest 2026-09-12 at $30
+- **PSA 7**: 4 sales, newest 2026-08-31 at $58
+- **CGC 10**: 15 sales, newest 2026-10-18 at $60
+- **CGC 9.5**: 4 sales, newest 2026-11-02 at $50
+- **CGC 9**: 17 sales, newest 2026-11-12 at $45
+- **CGC 8.5**: 6 sales, newest 2026-11-02 at $45
+- **CGC 8**: 3 sales, newest 2026-11-02 at $19
+- **BGS 10**: 3 sales, newest 2026-11-21 at $213
+- **BGS 9.5**: 11 sales, newest 2026-11-15 at $61
+- **BGS 9**: 5 sales, newest 2026-12-06 at $48
+- **BGS Black Label 10**: 1 sale, newest 2026-08-09 at $5,185
+- **CGC Pristine 10**: 15 sales, newest 2026-12-04 at $150
+- **SGC 9**: 1 sale, newest 2026-10-18 at $50
 
 ## 2019 Pokémon Hidden Fates Greninja GX #SV56/SV94 Shiny Vault Holo
 `greninja-gx-hidden-fates-shiny-vault-sv56` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
@@ -39491,9 +39503,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-07-23 at $89
 
 ## 2024 Pokémon Japanese Terastal Festival ex Glaceon ex #206 SAR
-`glaceon-ex-sar-japanese-terastal-festival-206` · checked 2026-12-07 · -
+`glaceon-ex-sar-japanese-terastal-festival-206` · checked 2026-12-10 · https://alt.xyz/itm/85a1951b-1d73-4ac2-b77b-41a90750cc51/sold
 
-- **PSA 10**: 2 sales, newest 2026-07-06 at $141
+- **PSA 10**: 17 sales, newest 2026-12-07 at $100
+- **PSA 9**: 14 sales, newest 2026-11-19 at $54
+- **PSA 8**: 10 sales, newest 2026-12-06 at $43
+- **PSA 7**: 1 sale, newest 2026-08-16 at $48
+- **PSA 6**: 2 sales, newest 2026-10-25 at $72
+- **PSA 1**: 1 sale, newest 2026-11-19 at $67
+- **CGC 10**: 14 sales, newest 2026-12-09 at $50
+- **CGC 9.5**: 9 sales, newest 2026-11-26 at $31
+- **CGC 9**: 16 sales, newest 2026-11-15 at $42
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $53
+- **CGC 8**: 3 sales, newest 2026-09-18 at $51
+- **CGC 7**: 1 sale, newest 2026-09-27 at $38
+- **BGS 10**: 11 sales, newest 2026-08-29 at $350
+- **BGS 9.5**: 16 sales, newest 2026-11-30 at $62
+- **BGS 9**: 9 sales, newest 2026-10-30 at $32
+- **BGS Black Label 10**: 3 sales, newest 2026-11-22 at $3,450
+- **CGC 6.5**: 2 sales, newest 2026-04-23 at $20
+- **CGC 7.5**: 1 sale, newest 2026-12-08 at $35
+- **CGC Authentic**: 4 sales, newest 2026-09-06 at $53
+- **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $83
 
 ## 2024 Pokémon Japanese Terastal Festival ex Jolteon ex #209 SAR
 `jolteon-ex-sar-japanese-terastal-festival-209` · checked 2026-12-07 · -

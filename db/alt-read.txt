@@ -4155,3 +4155,5 @@ girafarig-ex-legend-maker-reverse-holo-16 | ONEREAD-DONE | 2026-12-10 | replaced
 giratina-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 19 from Alt; pop 10 grades
 giratina-japanese-stormfront-1st-edition-holo-48 | ONEREAD-DONE | 2026-12-10 | replaced 48 sales of the last 12 months with 50 from Alt; pop 25 grades
 giratina-vstar-sar-japanese-vstar-universe-261 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 116 from Alt; pop 31 grades
+glaceon-ex-sar-japanese-terastal-festival-206 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 152 from Alt; pop 31 grades
+glaceon-gx-hidden-fates-shiny-vault-sv55 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 120 from Alt; pop 31 grades
