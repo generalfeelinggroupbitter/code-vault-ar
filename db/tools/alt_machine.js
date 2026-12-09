@@ -61,7 +61,10 @@
     return true; };
   let frame = document.getElementById("cvMachineFrame");
   if (!frame) { frame = document.createElement("iframe"); frame.id = "cvMachineFrame"; frame.style.cssText = "position:fixed;left:0;top:0;width:1280px;height:900px;opacity:0.01;pointer-events:none;z-index:-1;"; document.body.append(frame); }
-  const load = async (url, test, max = 20000) => { let fresh = false; frame.onload = () => { fresh = true; }; frame.src = url; const t0 = Date.now(); await sleep(600);   // 9 Dec 00:58: wait for the NEW page's load event instead of a fixed 2.5 s
+  // 9 Dec 12:10 (owner: "fix everything"): a steady pace. Alt rests after bursts of searches, so searches are kept at least 20 s apart
+  // (sales pages, which don't search, aren't slowed). Steady beats bursts: fewer rests, more cards an hour.
+  M.gap = M.gap || 20000; let lastSearch = 0;
+  const load = async (url, test, max = 20000) => { if (/\/browse\?/.test(url)) { const w = lastSearch + M.gap - Date.now(); if (w > 0) await sleep(w); lastSearch = Date.now(); } let fresh = false; frame.onload = () => { fresh = true; }; frame.src = url; const t0 = Date.now(); await sleep(600);   // 9 Dec 00:58: wait for the NEW page's load event instead of a fixed 2.5 s
     while (Date.now() - t0 < max) { try { if (fresh && test(frame.contentDocument)) return true; } catch (e) {} await sleep(500); } return false; };
   // Alt's SOLD listings search (soldListings=true): each result links to /itm/<id>/sold, the card's sales-history page (owner's test, 8 Dec 20:05)
   // 9 Dec 07:45: read each result from its LINK, not its picture. In a tab nobody is looking at, Alt never draws the pictures,
