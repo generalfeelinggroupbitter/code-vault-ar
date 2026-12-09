@@ -3637,3 +3637,5 @@ blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo | ONEREAD-DONE | 
 blastoise-ex-crystal-guardians-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 167 from Alt; pop 44 grades
 blastoise-ex-crystal-guardians-reverse-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 126 from Alt; pop 36 grades
 blastoise-expedition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 164 from Alt; pop 45 grades
+blastoise-expedition-reverse-holo-37 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 95 from Alt; pop 40 grades
+blastoise-expedition-reverse-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 92 from Alt; pop 35 grades
