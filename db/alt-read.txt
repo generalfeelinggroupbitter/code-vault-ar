@@ -4009,3 +4009,5 @@ electivire-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ON
 electivire-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 28 from Alt; pop 11 grades
 electrode-aquapolis-holo-h7 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 69 from Alt; pop 33 grades
 electrode-aquapolis-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 27 from Alt; pop 22 grades
+electrode-ex-hidden-legends-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 58 from Alt; pop 27 grades
+electrode-ex-legend-maker-reverse-holo-32 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 47 from Alt; pop 21 grades

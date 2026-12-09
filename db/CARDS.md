@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 161763 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 161864 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25545,9 +25545,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-12-01 at $150
 
 ## 2004 Pokémon EX Hidden Legends Electrode #5 Holo
-`electrode-ex-hidden-legends-holo-5` · checked 2026-12-06 · Fanatics, eBay
+`electrode-ex-hidden-legends-holo-5` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/3201eda7-8a2a-4cc6-a284-3242f9a43b50/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $1,860
+- **PSA 10**: 3 sales, newest 2026-11-29 at $1,860
+- **PSA 9**: 12 sales, newest 2026-11-15 at $115
+- **PSA 8**: 8 sales, newest 2026-08-26 at $105
+- **PSA 7**: 5 sales, newest 2026-11-30 at $27
+- **PSA 6**: 2 sales, newest 2026-10-27 at $25
+- **CGC 10**: 3 sales, newest 2026-11-21 at $550
+- **CGC 9.5**: 1 sale, newest 2026-10-09 at $108
+- **CGC 9**: 11 sales, newest 2026-10-03 at $100
+- **CGC 8.5**: 5 sales, newest 2026-11-09 at $47
+- **CGC 8**: 2 sales, newest 2026-11-01 at $36
+- **CGC 7**: 2 sales, newest 2026-04-18 at $20
+- **BGS 9.5**: 1 sale, newest 2026-01-26 at $153
+- **CGC Pristine 10**: 3 sales, newest 2026-08-26 at $1,050
 
 ## 2004 Pokémon EX Hidden Legends Exploud #6 Holo
 `exploud-ex-hidden-legends-holo-6` · checked 2026-12-06 · eBay
@@ -30633,10 +30645,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-22 at $145
 
 ## 2006 Pokémon EX Legend Maker Electrode #32 Reverse Holo
-`electrode-ex-legend-maker-reverse-holo-32` · checked 2026-12-06 · eBay
+`electrode-ex-legend-maker-reverse-holo-32` · checked 2026-12-10 · eBay, https://alt.xyz/itm/106cae3c-197d-4162-81ee-abac4353d5e2/sold
 
-- **PSA 8**: 1 sale, newest 2026-03-30 at $53
-- **PSA 7**: 1 sale, newest 2026-05-15 at $60
+- **PSA 9**: 10 sales, newest 2026-11-29 at $240
+- **PSA 8**: 11 sales, newest 2026-09-16 at $135
+- **PSA 7**: 3 sales, newest 2026-11-02 at $125
+- **PSA 6**: 4 sales, newest 2026-11-08 at $136
+- **PSA 4**: 2 sales, newest 2026-07-26 at $21
+- **CGC 10**: 6 sales, newest 2026-11-29 at $348
+- **CGC 9.5**: 4 sales, newest 2026-11-18 at $96
+- **CGC 9**: 1 sale, newest 2026-02-22 at $50
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $53
+- **CGC 8**: 1 sale, newest 2026-08-15 at $29
+- **CGC Authentic**: 2 sales, newest 2026-11-03 at $125
+- **CGC Pristine 10**: 1 sale, newest 2026-01-17 at $274
 
 ## 2006 Pokémon EX Legend Maker Fieldworker #73 Reverse Holo
 `fieldworker-ex-legend-maker-reverse-holo-73` · checked 2026-12-06 · eBay, Fanatics, Heritage
