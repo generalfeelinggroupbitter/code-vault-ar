@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135578 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135644 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25301,10 +25301,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-12 at $9
 
 ## 2005 Pokémon EX Unseen Forces Bellossom #3 Holo
-`bellossom-ex-unseen-forces-holo-3` · checked 2026-12-06 · eBay, Goldin, Heritage
+`bellossom-ex-unseen-forces-holo-3` · checked 2026-12-09 · eBay, Goldin, Heritage, https://alt.xyz/itm/eb38cb5e-82bb-4f38-8b4f-eeb34ce78a0b/sold
 
-- **PSA 10**: 1 sale, newest 2023-09-13 at $75
-- **CGC 10**: 1 sale, newest 2026-02-08 at $85
+- **PSA 10**: 10 sales, newest 2026-11-22 at $1,376
+- **PSA 9**: 15 sales, newest 2026-11-10 at $178
+- **PSA 8**: 3 sales, newest 2026-12-06 at $27
+- **PSA 7**: 1 sale, newest 2026-03-28 at $15
+- **CGC 10**: 5 sales, newest 2026-10-22 at $203
+- **CGC 9**: 4 sales, newest 2026-07-17 at $43
+- **CGC 8**: 1 sale, newest 2026-05-14 at $22
+- **CGC 7**: 1 sale, newest 2026-07-23 at $42
+- **BGS 9.5**: 1 sale, newest 2026-10-18 at $598
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $13
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $25
+- **CGC Pristine 10**: 1 sale, newest 2025-12-31 at $284
 
 ## 2005 Pokémon EX Unseen Forces Bellossom #3 Reverse Holo
 `bellossom-ex-unseen-forces-reverse-holo-3` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -26704,9 +26714,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-11 at $250
 
 ## 2006 Pokémon EX Holon Phantoms Bellossom #19 Reverse Holo
-`bellossom-ex-holon-phantoms-reverse-holo-19` · checked 2026-12-07 · Fanatics
+`bellossom-ex-holon-phantoms-reverse-holo-19` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/e3abaade-470b-4b3a-b6d5-b95ce3f5ec60/sold
 
-- **CGC 9**: 1 sale, newest 2026-12-01 at $106
+- **PSA 10**: 3 sales, newest 2026-10-25 at $6,900
+- **PSA 9**: 4 sales, newest 2026-09-01 at $226
+- **PSA 8**: 3 sales, newest 2026-11-09 at $96
+- **PSA 7**: 4 sales, newest 2026-10-06 at $90
+- **CGC 10**: 1 sale, newest 2026-03-23 at $143
+- **CGC 9.5**: 3 sales, newest 2026-10-15 at $230
+- **CGC 9**: 4 sales, newest 2026-11-29 at $106
+- **CGC 8**: 2 sales, newest 2026-11-15 at $57
+- **CGC 7.5**: 1 sale, newest 2026-06-07 at $50
 
 ## 2006 Pokémon EX Holon Phantoms Blaziken #20 Reverse Holo
 `blaziken-ex-holon-phantoms-reverse-holo-20` · checked 2026-12-07 · Fanatics
