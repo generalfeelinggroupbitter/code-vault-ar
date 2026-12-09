@@ -3806,3 +3806,5 @@ crobat-skyridge-reverse-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of
 cubone-ex-delta-species-reverse-holo-60 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 40 from Alt; pop 25 grades
 cubone-ex-team-magma-vs-team-aqua-reverse-holo-40 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 31 from Alt; pop 21 grades
 cubone-japanese-the-town-on-no-map-50 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 3 from Alt; pop 5 grades
+cubone-japanese-vending-series-3-104 | ONEREAD-DONE | 2026-12-09 | replaced 120 sales of the last 12 months with 50 from Alt; pop 12 grades
+cyndaquil-ex-unseen-forces-reverse-holo-54 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 76 from Alt; pop 27 grades
