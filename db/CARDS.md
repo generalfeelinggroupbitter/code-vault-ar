@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 161893 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 162047 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20198,9 +20198,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $40
 
 ## 2002 Pokémon Aquapolis Reverse Holo Elekid #9/165
-`elekid-aquapolis-reverse-holo-9` · checked 2026-12-04 · Fanatics
+`elekid-aquapolis-reverse-holo-9` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/28c420d9-b12c-40d6-805b-83c14a3ee14e/sold
 
-- **CGC 7**: 1 sale, newest 2026-11-23 at $53
+- **PSA 10**: 4 sales, newest 2026-09-14 at $3,500
+- **PSA 9**: 9 sales, newest 2026-10-27 at $400
+- **PSA 6**: 1 sale, newest 2026-10-25 at $125
+- **PSA 4**: 1 sale, newest 2026-04-05 at $71
+- **CGC 10**: 1 sale, newest 2026-10-04 at $720
+- **CGC 9**: 2 sales, newest 2026-11-26 at $173
+- **CGC 8.5**: 2 sales, newest 2026-11-19 at $94
+- **CGC 8**: 2 sales, newest 2026-10-08 at $110
+- **CGC 7**: 1 sale, newest 2026-11-22 at $53
 
 ## 2002 Pokémon Aquapolis Reverse Holo Exeggcute #77/165
 `exeggcute-aquapolis-reverse-holo-77` · checked 2026-12-04 · Fanatics
@@ -22856,13 +22864,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-09-04 at $4,417
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Electrode #22/110
-`electrode-legendary-collection-reverse-holo-22` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`electrode-legendary-collection-reverse-holo-22` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/bd129264-441f-435b-9130-0be52fcc2cf8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $9,455
-- **PSA 9**: 2 sales, newest 2026-06-18 at $573
-- **PSA 5**: 1 sale, newest 2026-11-30 at $156
-- **PSA 3**: 1 sale, newest 2026-02-23 at $43
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $3,417
+- **PSA 10**: 15 sales, newest 2026-11-05 at $6,415
+- **PSA 9**: 15 sales, newest 2026-11-26 at $775
+- **PSA 8**: 13 sales, newest 2026-12-08 at $320
+- **PSA 7**: 15 sales, newest 2026-11-24 at $309
+- **PSA 6**: 13 sales, newest 2026-11-03 at $275
+- **PSA 5**: 14 sales, newest 2026-11-29 at $156
+- **PSA 4**: 5 sales, newest 2026-10-18 at $198
+- **PSA 3**: 3 sales, newest 2026-07-17 at $150
+- **PSA 2**: 1 sale, newest 2026-06-29 at $168
+- **PSA 1**: 6 sales, newest 2026-11-10 at $140
+- **CGC 10**: 4 sales, newest 2026-10-31 at $2,001
+- **CGC 9**: 11 sales, newest 2026-09-30 at $529
+- **CGC 8.5**: 7 sales, newest 2026-12-03 at $212
+- **CGC 8**: 2 sales, newest 2026-04-26 at $151
+- **CGC 7**: 1 sale, newest 2026-11-11 at $255
+- **BGS 9.5**: 3 sales, newest 2026-09-22 at $1,999
+- **BGS 9**: 2 sales, newest 2026-05-09 at $370
+- **BGS 8.5**: 1 sale, newest 2026-11-09 at $404
+- **BGS 8**: 1 sale, newest 2026-07-05 at $181
+- **BGS 7.5**: 1 sale, newest 2026-06-21 at $129
+- **CGC 5**: 1 sale, newest 2026-02-01 at $62
+- **CGC 7.5**: 1 sale, newest 2026-01-16 at $80
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $77
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $8,700
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Energy Retrieval #107/110
 `energy-retrieval-legendary-collection-reverse-holo-107` · checked 2026-12-04 · Fanatics, Goldin

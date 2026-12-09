@@ -4013,3 +4013,5 @@ electrode-ex-hidden-legends-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2 sale
 electrode-ex-legend-maker-reverse-holo-32 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 47 from Alt; pop 21 grades
 electrode-japanese-the-town-on-no-map-holo-36 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 24 from Alt; pop 20 grades
 electrode-japanese-topsun-green-back-101 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 10 from Alt; pop 8 grades
+electrode-legendary-collection-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 139 from Alt; pop 37 grades
+elekid-aquapolis-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 18 grades
