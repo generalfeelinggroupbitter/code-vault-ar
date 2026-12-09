@@ -13,5 +13,6 @@
  "031_market_old_sale_plus_steps.py": "The 6-month market rule was replaced by the last-month rule (owner agreed 8 Dec 2026 12:42, OK'd retiring the 6-month checks 12:45, switched it on 17:24). Replaced by 056.",
  "037_market_rule_no_vendor_in_display.py": "The 6-month market rule was replaced by the last-month rule (owner agreed 8 Dec 2026 12:42, OK'd retiring the 6-month checks 12:45, switched it on 17:24). Replaced by 056.",
  "043_picks_page_date_three.py": "Required exactly 3 price categories on the Picks page. Owner, chat 9 Dec 2026 02:20: add an under-$1,000 band; approved retiring 043 at 02:3x. Replaced by 063 (4 categories).",
- "071_miner_live_page.py": "Miner live page removed. Owner, chat 9 Dec 2026 13:04: 'just delete the thing, it doesn't do anything'. No replacement."
+ "071_miner_live_page.py": "Miner live page removed. Owner, chat 9 Dec 2026 13:04: 'just delete the thing, it doesn't do anything'. No replacement.",
+ "075_plans_under_code_name.py": "Required Plus at 30 scans and the row named 'Plans & subscription'. Owner, chat 9 Dec 2026 17:54-18:01: Plus is 15 scans a month, call it 'Subscription plans'; approved retiring ('Yes, retire the old check'). Replaced by 076 and 077."
 }

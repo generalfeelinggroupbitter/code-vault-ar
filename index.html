@@ -2004,7 +2004,7 @@ const FREE_SCANS = 3, scansUsed = () => { try { return parseInt(localStorage.get
 let scanCounted = false;
 function scanLimitSheet() {   // owner, 9 Dec 17:31: a gentle pop-up when the free scans run out, pointing to the plans under Code Name
   let w = document.getElementById("scanLimit"); if (w) { w.hidden = false; return; }
-  w = document.createElement("div"); w.id = "scanLimit"; w.innerHTML = '<div class="slbox"><div class="slic">📷</div><h3>You\'ve used your free scans</h3><p>Want to keep scanning? <b>Plus</b> gives you 30 scans a month for $5, or go <b>Unlimited</b> for $9.99 a month. Plans live under <b>Code Name</b>.</p><a class="slok slplans" href="hub.html#me/plans">See plans</a><button type="button" class="slnot">Not now</button></div>';
+  w = document.createElement("div"); w.id = "scanLimit"; w.innerHTML = '<div class="slbox"><div class="slic">📷</div><h3>You\'ve used your free scans</h3><p>Want to keep scanning? <b>Plus</b> gives you 15 scans a month for $5, or go <b>Unlimited</b> for $9.99 a month. Plans live under <b>Code Name</b>.</p><a class="slok slplans" href="hub.html#me/plans">See plans</a><button type="button" class="slnot">Not now</button></div>';
   w.addEventListener("click", (e) => { if (e.target === w || e.target.closest(".slnot")) w.hidden = true; }); document.body.append(w);
 }
 function countScan() {

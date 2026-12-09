@@ -3,17 +3,18 @@
 // Plans live under Code Name (hub.html#me/plans).
 (function () {
   const PLANS = [
-    { id: "free", name: "Free", price: 0, per: "", scans: 3, groups: 1, tag: "",
-      perks: ["3 free scans to try Scan & Check", "Join 1 public base", "Unlimited AR with your own slabs"] },
-    { id: "plus", name: "Plus", price: 5, per: "month", scans: 30, groups: 3, tag: "",
-      perks: ["30 scans a month", "Access to your digital vault", "Join up to 3 public bases", "Start your own public base"] },
-    { id: "unlimited", name: "Unlimited", price: 9.99, per: "month", scans: Infinity, groups: Infinity, tag: "★ Best value", day: "That's about 33¢ a day",
-      perks: ["Unlimited scans, scan every slab you see", "Access to your digital vault", "Join as many public bases as you like", "Start your own public base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
+    { id: "free", name: "Free", price: 0, per: "", scans: 3, vault: 3, groups: 1, tag: "",
+      perks: ["3 free scans to try Scan & Check", "A 3-slab digital vault, for AR only", "Join 1 public base"] },
+    { id: "plus", name: "Plus", price: 5, per: "month", scans: 15, vault: 15, groups: 3, tag: "",
+      perks: ["15 scans a month", "A 15-slab digital vault", "View and tap your friends' slabs in AR", "Join up to 3 public bases", "Start your own public base", "Start at 🥈 Silver in every base"] },
+    { id: "unlimited", name: "Unlimited", price: 9.99, per: "month", scans: Infinity, vault: Infinity, groups: Infinity, tag: "★ Best value", day: "That's about 33¢ a day",
+      perks: ["Unlimited scans, scan every slab you see", "An unlimited digital vault", "View and tap your friends' slabs in AR", "Join as many public bases as you like", "Start your own public base", "Jump straight to 🥇 Gold in every base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
   ];
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   const tier = () => { const t = get("cv.plan", "free"); return PLANS.some((p) => p.id === t) ? t : "free"; };
   const plan = () => PLANS.find((p) => p.id === tier());
+  const floorOf = (t) => ({ plus: 20, unlimited: 50 })[t] || 0;   // badge points a plan starts you at: Plus = 🥈 Silver (20), Unlimited = 🥇 Gold (50)
   const price = (p) => (p.price ? "$" + (p.price % 1 ? p.price.toFixed(2) : p.price) : "$0");
-  window.CVPlans = { PLANS, tier, plan, price, PLANS_URL: "hub.html#me/plans",
+  window.CVPlans = { PLANS, tier, plan, price, floorOf, PLANS_URL: "hub.html#me/plans",
     LAUNCH_NOTE: "Subscriptions open when Code Vault launches on the App Store and Google Play. You'll pay through your Apple or Google account, and you can manage or cancel any time here." };
 })();
