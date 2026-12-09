@@ -4131,3 +4131,5 @@ gardevoir-japanese-diamond-pearl-dawn-dash-1st-edition-holo-332 | ONEREAD-DONE |
 gardevoir-japanese-diamond-pearl-dawn-dash-holo-332 | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 25 from Alt; pop 8 grades
 gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 63 sales of the last 12 months with 58 from Alt; pop 27 grades
 gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 | replaced 47 sales of the last 12 months with 35 from Alt; pop 24 grades
+gastly-ex-legend-maker-reverse-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 109 from Alt; pop 30 grades
+gastly-japanese-vending-series-3-92 | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 103 from Alt; pop 26 grades

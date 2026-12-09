@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 169225 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 169381 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6986,13 +6986,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-03-22 at $186
 
 ## 1998 Pokémon Japanese Vending Series 3 Gastly #092
-`gastly-japanese-vending-series-3-92` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`gastly-japanese-vending-series-3-92` · checked 2026-12-10 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/731bd0d0-30b2-4adb-b26c-185a33a14b24/sold
 
-- **PSA 10**: 25 sales, newest 2026-11-16 at $900
-- **PSA 9**: 10 sales, newest 2026-11-08 at $242
-- **PSA 8**: 7 sales, newest 2026-11-15 at $135
+- **PSA 10**: 13 sales, newest 2026-12-06 at $735
+- **PSA 9**: 16 sales, newest 2026-12-08 at $160
+- **PSA 8**: 14 sales, newest 2026-11-15 at $135
 - **PSA 7**: 2 sales, newest 2026-10-01 at $100
-- **CGC 10**: 2 sales, newest 2026-03-29 at $108
+- **PSA 6**: 1 sale, newest 2026-02-25 at $35
+- **PSA 5**: 1 sale, newest 2026-09-25 at $39
+- **PSA 4**: 2 sales, newest 2026-11-27 at $32
+- **PSA 3**: 1 sale, newest 2026-09-10 at $43
+- **PSA 1**: 4 sales, newest 2026-11-18 at $101
+- **CGC 10**: 16 sales, newest 2026-11-23 at $256
+- **CGC 9.5**: 2 sales, newest 2026-08-30 at $113
+- **CGC 9**: 10 sales, newest 2026-11-16 at $92
+- **CGC 8.5**: 5 sales, newest 2026-09-11 at $70
+- **CGC 8**: 3 sales, newest 2026-11-11 at $100
+- **BGS 9.5**: 1 sale, newest 2026-04-20 at $128
+- **CGC 4**: 2 sales, newest 2026-11-19 at $31
+- **CGC 5**: 1 sale, newest 2026-08-23 at $17
+- **CGC 5.5**: 1 sale, newest 2026-11-19 at $46
+- **CGC 6**: 1 sale, newest 2026-08-23 at $16
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $19
+- **CGC Pristine 10**: 6 sales, newest 2026-10-15 at $706
 
 ## 1998 Pokémon Japanese Vending Series 3 Graveler #075
 `graveler-japanese-vending-series-3-75` · checked 2026-12-04 · Fanatics, Goldin, eBay
@@ -31620,15 +31636,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-12 at $29
 
 ## 2006 Pokémon EX Legend Maker Gastly #52 Reverse Holo
-`gastly-ex-legend-maker-reverse-holo-52` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`gastly-ex-legend-maker-reverse-holo-52` · checked 2026-12-10 · eBay, Fanatics, Heritage, https://alt.xyz/itm/9c05c711-7b1f-4cea-81ba-b66323f2e9f0/sold
 
-- **PSA 10**: 1 sale, newest 2026-01-17 at $500
-- **PSA 9**: 2 sales, newest 2026-09-26 at $580
-- **PSA 8**: 1 sale, newest 2026-02-19 at $96
-- **PSA 7**: 3 sales, newest 2026-11-27 at $208
-- **PSA 6**: 1 sale, newest 2026-10-27 at $130
-- **CGC 10**: 2 sales, newest 2026-03-05 at $197
-- **CGC 8.5**: 1 sale, newest 2026-12-04 at $120
+- **PSA 10**: 16 sales, newest 2026-12-08 at $12,000
+- **PSA 9**: 16 sales, newest 2026-11-30 at $945
+- **PSA 8**: 16 sales, newest 2026-11-20 at $520
+- **PSA 7**: 8 sales, newest 2026-11-27 at $208
+- **PSA 6**: 5 sales, newest 2026-10-26 at $130
+- **PSA 4**: 2 sales, newest 2026-11-28 at $55
+- **PSA 1**: 4 sales, newest 2026-10-23 at $160
+- **CGC 10**: 16 sales, newest 2026-11-16 at $645
+- **CGC 9.5**: 2 sales, newest 2026-04-26 at $209
+- **CGC 9**: 5 sales, newest 2026-09-29 at $275
+- **CGC 8.5**: 10 sales, newest 2026-12-04 at $120
+- **CGC 8**: 1 sale, newest 2026-03-19 at $55
+- **BGS 9.5**: 2 sales, newest 2026-06-03 at $306
+- **BGS 9**: 1 sale, newest 2026-06-24 at $275
+- **CGC 7.5**: 1 sale, newest 2026-01-24 at $36
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $41
+- **CGC Pristine 10**: 2 sales, newest 2026-04-19 at $2,035
+- **PSA Authentic**: 2 sales, newest 2026-10-27 at $250
 
 ## 2006 Pokémon EX Legend Maker Gengar #5 Holo
 `gengar-ex-legend-maker-holo-5` · checked 2026-12-06 · eBay, Alt, Fanatics, Heritage
