@@ -4137,3 +4137,5 @@ gengar-ex-legend-maker-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of
 gengar-expedition-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 246 from Alt; pop 48 grades
 gengar-expedition-reverse-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 108 from Alt; pop 36 grades
 gengar-expedition-reverse-holo-48 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 109 from Alt; pop 35 grades
+gengar-japanese-mysterious-mountains-1st-edition-43 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 53 from Alt; pop 24 grades
+gengar-japanese-mysterious-mountains-holo-44 | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 35 from Alt; pop 33 grades
