@@ -3832,3 +3832,5 @@ dark-charizard-japanese-web-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-09 | re
 dark-charizard-japanese-web-holo-42 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 27 from Alt; pop 26 grades
 dark-charmeleon-japanese-rocket-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 117 from Alt; pop 37 grades
 dark-crobat-japanese-neo-destiny-holo-169 | ONEREAD-DONE | 2026-12-09 | replaced 20 sales of the last 12 months with 104 from Alt; pop 34 grades
+dark-crobat-neo-destiny-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 72 from Alt; pop 28 grades
+dark-crobat-neo-destiny-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 103 from Alt; pop 39 grades
