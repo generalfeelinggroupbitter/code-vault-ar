@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 134532 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 134609 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18880,11 +18880,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-19 at $228
 
 ## 2002 Pokémon Aquapolis Holo Azumarill #H4/165
-`azumarill-aquapolis-holo-h4` · checked 2026-12-04 · Fanatics, Goldin
+`azumarill-aquapolis-holo-h4` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/9008ad8a-1a35-40f7-8199-a73028035242/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $3,965
-- **PSA 9**: 3 sales, newest 2026-11-23 at $900
-- **PSA 8**: 1 sale, newest 2022-12-29 at $23
+- **PSA 10**: 16 sales, newest 2026-11-29 at $3,965
+- **PSA 9**: 16 sales, newest 2026-11-26 at $551
+- **PSA 8**: 17 sales, newest 2026-12-05 at $570
+- **PSA 7**: 9 sales, newest 2026-11-19 at $340
+- **PSA 6**: 1 sale, newest 2026-09-20 at $176
+- **PSA 5**: 4 sales, newest 2026-10-19 at $170
+- **PSA 4**: 1 sale, newest 2026-04-02 at $110
+- **PSA 1**: 3 sales, newest 2026-10-22 at $211
+- **CGC 10**: 1 sale, newest 2025-12-16 at $243
+- **CGC 9.5**: 2 sales, newest 2026-03-31 at $400
+- **CGC 9**: 3 sales, newest 2026-11-10 at $345
+- **CGC 7**: 2 sales, newest 2026-11-15 at $170
+- **CGC 5.5**: 1 sale, newest 2026-09-13 at $180
+- **CGC 6**: 2 sales, newest 2026-11-24 at $128
+- **CGC 6.5**: 2 sales, newest 2026-10-22 at $90
+- **CGC Authentic**: 1 sale, newest 2026-08-11 at $615
+- **PSA 8.5**: 1 sale, newest 2025-12-31 at $200
+- **SGC 6**: 1 sale, newest 2026-11-07 at $109
 
 ## 2002 Pokémon Aquapolis Holo Bellossom #H5/165
 `bellossom-aquapolis-holo-h5` · checked 2026-12-04 · Fanatics, Goldin
@@ -30474,10 +30489,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-01-11 at $14
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf Lv.X Holo
-`azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-08 · -
+`azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-09 · https://alt.xyz/itm/59d553b6-9925-4a1d-95d6-a516e8b8c26b/sold
 
 - **PSA 10**: 6 sales, newest 2026-11-19 at $1,066
-- **PSA 9**: 5 sales, newest 2026-12-04 at $180
+- **PSA 9**: 4 sales, newest 2026-10-27 at $223
+- **PSA 7**: 1 sale, newest 2026-10-03 at $100
+- **PSA 5**: 1 sale, newest 2026-04-04 at $16
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Deoxys 1st Edition Holo
 `deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -

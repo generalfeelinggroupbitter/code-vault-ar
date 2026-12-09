@@ -3599,3 +3599,5 @@ articuno-japanese-vending-series-2-144 | ONEREAD-DONE | 2026-12-09 | replaced 5 
 articuno-japanese-web-holo-45 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 24 from Alt; pop 16 grades
 articuno-legendary-collection-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 203 from Alt; pop 41 grades
 articuno-skyridge-holo-h3 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 118 from Alt; pop 39 grades
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 12 from Alt; pop 7 grades
+azumarill-aquapolis-holo-h4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 82 from Alt; pop 37 grades
