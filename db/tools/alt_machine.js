@@ -88,11 +88,12 @@
           else for (const q of [c.n || c.q, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
               const url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
-              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { await sleep(3000); await load(url, (d) => hitsOf(d).length > 0, 25000); } }
+              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { M.blocked = (M.blocked || 0) + 1; await sleep(60000); await load(url, (d) => hitsOf(d).length > 0, 25000); } }   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
             await sleep(2500);   // let every result's name arrive before matching
             const allHits = hitsOf(frame.contentDocument); seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
-          if (!cands.length) { M.fail.push({ id: c.id, why: "no exact match in Alt search; Alt showed: " + (seen.join(" / ") || "nothing") }); await sleep(6000); continue; }
+          if (!cands.length) { if (!seen.length && !c.again) { c.again = 1; M.queue.push(c); await sleep(30000); continue; }   // Alt showed nothing: it was resting, so try this card again at the end
+            M.fail.push({ id: c.id, why: "no exact match in Alt search; Alt showed: " + (seen.join(" / ") || "nothing") }); await sleep(6000); continue; }
           let best = null, bestUrl = "", bestName = "";
           for (const [url, nm] of cands) { const r = await readUrl(url); if (r && (!best || sales(r) > sales(best))) { best = r; bestUrl = url; bestName = nm; } if (best && sales(best) >= 5) break; await sleep(6000); }
           if (best && bestName) best.title = bestName;   // the frame keeps Alt's default title; the matched search name is the card's name
