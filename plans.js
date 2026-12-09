@@ -1,14 +1,14 @@
-// Code Vault plans (owner, 9 Dec 2026 17:37): Free 3 scans, Plus $5 a month, Unlimited $9.99 a month (USD).
+// Code Vault plans (owner, 9 Dec 2026 17:37; vault and AR wording 18:14): Free 3 scans, Plus $5 a month, Unlimited $9.99 a month (USD).
 // Subscriptions are paid through the App Store and Google Play once the store apps launch. Until then everyone is on Free.
 // Plans live under Code Name (hub.html#me/plans).
 (function () {
   const PLANS = [
     { id: "free", name: "Free", price: 0, per: "", scans: 3, vault: 3, groups: 1, tag: "",
-      perks: ["3 free scans to try Scan & Check", "A 3-slab digital vault, for AR only", "Join 1 public base"] },
+      perks: ["3 free scans to try Scan & Check", "Add 3 slabs to your vault", "Access to AR mode with your slabs", "Join 1 public base"] },
     { id: "plus", name: "Plus", price: 5, per: "month", scans: 15, vault: 15, groups: 3, tag: "",
-      perks: ["15 scans a month", "A 15-slab digital vault", "View and tap your friends' slabs in AR", "Join up to 3 public bases", "Start your own public base", "Start at 🥈 Silver in every base"] },
+      perks: ["15 scans a month", "Add 15 slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join up to 3 public bases", "Start your own public base", "Start at 🥈 Silver in every base"] },
     { id: "unlimited", name: "Unlimited", price: 9.99, per: "month", scans: Infinity, vault: Infinity, groups: Infinity, tag: "★ Best value", day: "That's about 33¢ a day",
-      perks: ["Unlimited scans, scan every slab you see", "An unlimited digital vault", "View and tap your friends' slabs in AR", "Join as many public bases as you like", "Start your own public base", "Jump straight to 🥇 Gold in every base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
+      perks: ["Unlimited scans, scan every slab you see", "Add all your slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join as many public bases as you like", "Start your own public base", "Jump straight to 🥇 Gold in every base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
   ];
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   const tier = () => { const t = get("cv.plan", "free"); return PLANS.some((p) => p.id === t) ? t : "free"; };

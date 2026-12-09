@@ -1,0 +1,15 @@
+TITLE = "Subscription plans: Free 'Add 3 slabs to your vault', Plus 'Add 15 slabs', Unlimited 'Add all your slabs'; every plan says 'Access to AR mode with your slabs', no 'unlimited AR'"
+# Owner, 9 Dec 2026 18:14: "Add 3 slabs to your vault to free / Add 15 slabs to your vault to plus / Add all your slabs to vault to unlimited /
+# Remove unlimited scans with ar for all / Just write access to AR mode with your slabs to all".
+
+
+def run(w):
+    pg = w.bob.go("hub.html#me/plans", 3500)
+    cards = {c.get_attribute("data-plan"): c.inner_text() for c in pg.query_selector_all(".plan")}
+    assert set(cards) == {"free", "plus", "unlimited"}, "the plans shown are " + str(sorted(cards))
+    want = {"free": "Add 3 slabs to your vault", "plus": "Add 15 slabs to your vault", "unlimited": "Add all your slabs to your vault"}
+    for k, t in cards.items():
+        assert want[k] in t, k + " is missing " + repr(want[k]) + ": " + t
+        assert "Access to AR mode with your slabs" in t, k + " doesn't say 'Access to AR mode with your slabs': " + t
+        assert "unlimited ar" not in t.lower(), k + " still mentions unlimited AR: " + t
+    assert "15 scans a month" in cards["plus"] and "friends' slabs in AR" in cards["plus"], "Plus lost its scans or friends' AR: " + cards["plus"]
