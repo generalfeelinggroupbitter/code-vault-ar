@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132007 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132040 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20049,11 +20049,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-22 at $327
 
 ## 2002 Pokémon Japanese Split Earth Alakazam #043 Holo 1st Edition
-`alakazam-japanese-split-earth-1st-edition-holo-43` · checked 2026-12-04 · eBay (3-year)
+`alakazam-japanese-split-earth-1st-edition-holo-43` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/3a7f492e-abcc-4ab1-964e-d1b78a9a9c71/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-26 at $2,125
-- **PSA 9**: 1 sale, newest 2026-09-18 at $1,000
-- **PSA 7**: 1 sale, newest 2026-09-10 at $450
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,700
+- **PSA 9**: 15 sales, newest 2026-11-15 at $963
+- **PSA 8**: 11 sales, newest 2026-10-25 at $618
+- **PSA 7**: 3 sales, newest 2026-10-28 at $550
+- **PSA 6**: 1 sale, newest 2026-10-08 at $373
+- **PSA 5**: 1 sale, newest 2026-10-10 at $270
+- **CGC 10**: 2 sales, newest 2026-02-01 at $468
+- **CGC 9.5**: 3 sales, newest 2026-10-16 at $1,000
+- **CGC 8**: 1 sale, newest 2026-04-17 at $250
+- **BGS 9**: 1 sale, newest 2026-04-30 at $700
+- **BGS 8.5**: 1 sale, newest 2026-03-26 at $365
 - **BGS 7.5**: 1 sale, newest 2026-11-17 at $261
 
 ## 2002 Pokémon Japanese Split Earth Crobat #009 Holo 1st Edition
@@ -28847,13 +28855,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-11-01 at $84
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam Holo
-`alakazam-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`alakazam-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-09 · https://alt.xyz/itm/7fa0a85a-a3b3-44dc-81e3-586b1ce4bf7a/sold
 
-- **PSA 10**: 18 sales, newest 2026-10-07 at $1,725
+- **PSA 10**: 16 sales, newest 2026-10-07 at $1,725
 - **PSA 9**: 15 sales, newest 2026-11-26 at $248
 - **PSA 8**: 1 sale, newest 2026-10-03 at $48
-- **CGC 10**: 1 sale, newest 2026-04-15 at $300
-- **CGC 9**: 3 sales, newest 2026-05-16 at $50
+- **PSA 4**: 1 sale, newest 2026-10-04 at $20
+- **BGS 8.5**: 2 sales, newest 2026-10-01 at $64
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Bastiodon #470 1st Edition Holo
 `bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
