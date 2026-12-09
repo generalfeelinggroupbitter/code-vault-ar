@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172996 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 173092 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11424,11 +11424,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-11-06 at $7,400
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Golem #76 Holo
-`golem-japanese-vending-masaki-promo-76-holo` · checked 2026-12-04 · Alt
+`golem-japanese-vending-masaki-promo-76-holo` · checked 2026-12-10 · Alt, https://alt.xyz/itm/6b79287f-dffa-48da-b4a7-76e963e2c08a/sold
 
-- **PSA 7**: 1 sale, newest 2026-12-02 at $872
-- **PSA 6**: 3 sales, newest 2026-11-22 at $720
-- **PSA 4**: 1 sale, newest 2026-11-28 at $585
+- **PSA 10**: 9 sales, newest 2026-11-19 at $52,920
+- **PSA 9**: 15 sales, newest 2026-11-01 at $3,600
+- **PSA 8**: 15 sales, newest 2026-11-17 at $1,292
+- **PSA 7**: 16 sales, newest 2026-12-03 at $870
+- **PSA 6**: 16 sales, newest 2026-11-22 at $824
+- **PSA 5**: 5 sales, newest 2026-11-17 at $660
+- **PSA 4**: 7 sales, newest 2026-11-28 at $585
+- **PSA 1**: 3 sales, newest 2026-09-06 at $760
+- **BGS 9.5**: 2 sales, newest 2026-03-25 at $5,250
+- **BGS 9**: 3 sales, newest 2026-11-29 at $1,882
+- **BGS 8.5**: 1 sale, newest 2026-08-18 at $1,650
+- **BGS 7.5**: 1 sale, newest 2026-12-02 at $830
+- **PSA 8.5**: 1 sale, newest 2026-02-21 at $1,000
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Omastar #139 Holo
 `omastar-japanese-vending-masaki-promo-139-holo` · checked 2026-12-04 · Alt
@@ -22234,13 +22244,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $1,226
 
 ## 2002 Pokémon Japanese Split Earth Golem #089 Holo (Crystal type) (Unlimited)
-`golem-japanese-split-earth-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
+`golem-japanese-split-earth-holo-89` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/71e5b687-4083-4609-87f4-a75cea2432ce/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $4,575
-- **PSA 8**: 1 sale, newest 2026-11-14 at $2,600
-- **CGC 10**: 1 sale, newest 2026-02-16 at $1,643
-- **CGC 7**: 1 sale, newest 2026-11-16 at $960
-- **BGS 8.5**: 1 sale, newest 2026-05-27 at $1,815
+- **PSA 10**: 6 sales, newest 2026-11-29 at $4,575
+- **PSA 8**: 2 sales, newest 2026-11-14 at $2,600
+- **PSA 6**: 1 sale, newest 2026-07-24 at $969
+- **PSA 5**: 3 sales, newest 2026-12-06 at $955
+- **CGC 10**: 1 sale, newest 2026-02-15 at $1,643
+- **CGC 7**: 1 sale, newest 2026-11-15 at $960
+- **BGS 8.5**: 1 sale, newest 2026-05-27 at $1,500
 
 ## 2002 Pokémon Japanese Split Earth Golem #089 Holo (Crystal type) 1st Edition
 `golem-japanese-split-earth-1st-edition-holo-89` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/9ba08f1f-9441-447e-a799-b7eb888c94d9/sold
