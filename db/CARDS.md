@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 149559 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 149840 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5051,9 +5051,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-18 at $400
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Dragonair #148
-`dark-dragonair-japanese-rocket-148` · checked 2026-12-04 · Goldin, Fanatics Collect
+`dark-dragonair-japanese-rocket-148` · checked 2026-12-09 · Goldin, Fanatics Collect, https://alt.xyz/itm/a8e3ffa3-0ae1-45c3-b623-d0c57290d132/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-26 at $312
+- **PSA 10**: 15 sales, newest 2026-12-03 at $300
+- **PSA 9**: 16 sales, newest 2026-12-03 at $68
+- **PSA 8**: 15 sales, newest 2026-12-07 at $50
+- **PSA 7**: 5 sales, newest 2026-09-26 at $25
+- **PSA 6**: 6 sales, newest 2026-10-17 at $24
+- **PSA 5**: 1 sale, newest 2026-10-16 at $17
+- **PSA 4**: 2 sales, newest 2026-08-27 at $20
+- **PSA 3**: 1 sale, newest 2026-03-30 at $20
+- **PSA 2**: 3 sales, newest 2026-10-31 at $17
+- **PSA 1**: 1 sale, newest 2026-12-04 at $60
+- **CGC 10**: 9 sales, newest 2026-11-29 at $35
+- **CGC 9.5**: 5 sales, newest 2026-11-29 at $26
+- **CGC 9**: 15 sales, newest 2026-11-29 at $30
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $16
+- **CGC 8**: 3 sales, newest 2026-07-20 at $7
+- **CGC 5.5**: 1 sale, newest 2026-09-30 at $15
+- **CGC Authentic**: 6 sales, newest 2026-10-11 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $215
+- **PSA Authentic**: 1 sale, newest 2026-06-16 at $1,500
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Dragonite #149 Holo
 `dark-dragonite-japanese-rocket-149-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
@@ -21934,14 +21952,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8.5**: 1 sale, newest 2025-12-11 at $666
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Dragonair #38/110
-`dark-dragonair-legendary-collection-reverse-holo-38` · checked 2026-12-04 · Fanatics, Goldin
+`dark-dragonair-legendary-collection-reverse-holo-38` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/efa65a7b-cb39-47c2-a7a5-60bceb38de4d/sold
 
-- **PSA 9**: 1 sale, newest 2026-06-18 at $1,342
-- **PSA 8**: 1 sale, newest 2026-10-19 at $4,371
-- **PSA 6**: 1 sale, newest 2024-02-18 at $73
-- **BGS 9**: 1 sale, newest 2026-12-01 at $1,177
-- **CGC Authentic**: 1 sale, newest 2026-12-01 at $300
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $8,037
+- **PSA 10**: 13 sales, newest 2026-11-05 at $28,679
+- **PSA 9**: 15 sales, newest 2026-11-29 at $2,275
+- **PSA 8**: 15 sales, newest 2026-11-24 at $1,703
+- **PSA 7**: 13 sales, newest 2026-12-03 at $575
+- **PSA 6**: 15 sales, newest 2026-11-22 at $625
+- **PSA 5**: 13 sales, newest 2026-12-06 at $370
+- **PSA 4**: 8 sales, newest 2026-11-03 at $340
+- **PSA 3**: 2 sales, newest 2026-06-10 at $200
+- **PSA 2**: 1 sale, newest 2026-07-05 at $189
+- **PSA 1**: 7 sales, newest 2026-09-30 at $450
+- **CGC 10**: 5 sales, newest 2026-11-29 at $3,600
+- **CGC 9.5**: 7 sales, newest 2026-10-18 at $3,240
+- **CGC 9**: 15 sales, newest 2026-12-08 at $927
+- **CGC 8.5**: 8 sales, newest 2026-09-20 at $950
+- **CGC 8**: 7 sales, newest 2026-11-01 at $780
+- **CGC 7**: 4 sales, newest 2026-09-27 at $516
+- **BGS 9.5**: 2 sales, newest 2026-09-15 at $7,000
+- **BGS 9**: 6 sales, newest 2026-12-01 at $1,177
+- **BGS 8.5**: 3 sales, newest 2026-07-09 at $1,488
+- **BGS 8**: 3 sales, newest 2026-09-27 at $824
+- **CGC 2**: 1 sale, newest 2026-02-21 at $80
+- **CGC 4.5**: 2 sales, newest 2026-11-07 at $470
+- **CGC 5.5**: 1 sale, newest 2026-07-12 at $198
+- **CGC 6.5**: 3 sales, newest 2026-06-07 at $415
+- **CGC 7.5**: 5 sales, newest 2026-12-03 at $1,200
+- **CGC Authentic**: 2 sales, newest 2026-11-30 at $300
+- **CGC Pristine 10**: 2 sales, newest 2026-06-17 at $8,037
+- **PSA 8.5**: 1 sale, newest 2026-11-05 at $1,172
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Dragonite #5/110
 `dark-dragonite-legendary-collection-reverse-holo-5` · checked 2026-12-04 · Fanatics, Goldin
