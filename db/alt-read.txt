@@ -3727,3 +3727,5 @@ charizard-legendary-collection-reverse-holo-3 | ONEREAD-DONE | 2026-12-09 | repl
 charizard-v-japanese-star-birth-alt-art-103 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 99 from Alt; pop 33 grades
 charizard-v-japanese-star-birth-full-art-102 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 71 from Alt; pop 29 grades
 charizard-v-japanese-star-birth-holo-014 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 172 from Alt; pop 34 grades
+charizard-v-sar-japanese-vstar-universe-211 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 151 from Alt; pop 29 grades
+charizard-vmax-shining-fates-shiny-vault-sv107 | ONEREAD-DONE | 2026-12-09 | replaced 120 sales of the last 12 months with 213 from Alt; pop 43 grades

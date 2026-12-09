@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 143634 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 143876 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33736,13 +33736,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-06 at $19
 
 ## 2021 Pokémon Shining Fates Charizard VMAX #SV107/SV122 Shiny Vault Holo
-`charizard-vmax-shining-fates-shiny-vault-sv107` · checked 2026-12-06 · eBay (3-year)
+`charizard-vmax-shining-fates-shiny-vault-sv107` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/46bacb01-d4cb-4cc7-8e15-2870c574c7c3/sold
 
-- **PSA 10**: 94 sales, newest 2026-12-06 at $220
-- **PSA 9**: 20 sales, newest 2026-12-05 at $95
-- **CGC 10**: 3 sales, newest 2026-11-23 at $162
-- **CGC 9**: 2 sales, newest 2026-12-04 at $90
-- **BGS 10 Black Label**: 1 sale, newest 2026-11-16 at $6,900
+- **PSA 10**: 15 sales, newest 2026-12-09 at $245
+- **PSA 9**: 16 sales, newest 2026-12-08 at $133
+- **PSA 8**: 16 sales, newest 2026-11-01 at $108
+- **PSA 7**: 5 sales, newest 2026-07-23 at $100
+- **PSA 6**: 4 sales, newest 2026-08-19 at $91
+- **PSA 5**: 1 sale, newest 2026-01-14 at $76
+- **PSA 4**: 5 sales, newest 2026-10-20 at $151
+- **PSA 3**: 1 sale, newest 2026-03-29 at $60
+- **PSA 1**: 1 sale, newest 2026-07-05 at $118
+- **CGC 10**: 16 sales, newest 2026-12-06 at $115
+- **CGC 9.5**: 16 sales, newest 2026-11-26 at $93
+- **CGC 9**: 15 sales, newest 2026-12-05 at $105
+- **CGC 8.5**: 16 sales, newest 2026-09-20 at $98
+- **CGC 8**: 4 sales, newest 2026-09-22 at $96
+- **BGS 10**: 15 sales, newest 2026-11-08 at $308
+- **BGS 9.5**: 15 sales, newest 2026-11-22 at $190
+- **BGS 9**: 4 sales, newest 2026-07-18 at $125
+- **BGS 8.5**: 1 sale, newest 2026-02-12 at $96
+- **BGS 8**: 1 sale, newest 2026-02-26 at $89
+- **BGS Black Label 10**: 11 sales, newest 2026-12-08 at $3,983
+- **CGC 1.5**: 1 sale, newest 2026-03-18 at $65
+- **CGC Pristine 10**: 15 sales, newest 2026-12-05 at $260
+- **SGC 10**: 10 sales, newest 2026-11-13 at $120
+- **SGC 9**: 3 sales, newest 2026-11-13 at $80
+- **SGC 9.5**: 6 sales, newest 2026-11-24 at $80
 
 ## 2021 Pokémon Shining Fates Dedenne #SV051/SV122 Shiny Vault Holo
 `dedenne-shining-fates-shiny-vault-sv051` · checked 2026-12-06 · eBay (3-year)
@@ -34157,10 +34177,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-08-30 at $17
 
 ## 2022 Pokémon Japanese VSTAR Universe Charizard V #211/172 SAR
-`charizard-v-sar-japanese-vstar-universe-211` · checked 2026-12-07 · -
+`charizard-v-sar-japanese-vstar-universe-211` · checked 2026-12-09 · https://alt.xyz/itm/028efcfe-3ad0-45d7-b12d-69289183f39d/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $103
-- **CGC 10**: 1 sale, newest 2026-12-04 at $52
+- **PSA 10**: 14 sales, newest 2026-12-07 at $81
+- **PSA 9**: 14 sales, newest 2026-11-29 at $51
+- **PSA 8**: 7 sales, newest 2026-10-08 at $46
+- **PSA 7**: 3 sales, newest 2026-11-22 at $35
+- **PSA 6**: 3 sales, newest 2026-10-18 at $31
+- **PSA 5**: 1 sale, newest 2026-04-19 at $31
+- **PSA 4**: 1 sale, newest 2026-09-09 at $31
+- **CGC 10**: 14 sales, newest 2026-12-08 at $51
+- **CGC 9.5**: 13 sales, newest 2026-12-02 at $31
+- **CGC 9**: 16 sales, newest 2026-12-02 at $39
+- **CGC 8.5**: 3 sales, newest 2026-10-26 at $64
+- **CGC 8**: 2 sales, newest 2026-10-18 at $23
+- **CGC 7**: 1 sale, newest 2026-02-25 at $16
+- **BGS 10**: 16 sales, newest 2026-11-15 at $110
+- **BGS 9.5**: 13 sales, newest 2026-09-28 at $49
+- **BGS 9**: 1 sale, newest 2026-01-13 at $45
+- **BGS Black Label 10**: 5 sales, newest 2026-11-23 at $2,900
+- **CGC 6**: 1 sale, newest 2026-03-15 at $22
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $26
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $90
+- **SGC 10**: 3 sales, newest 2026-09-02 at $53
 
 ## 2022 Pokémon Japanese VSTAR Universe Charizard VSTAR #014 Holo
 `charizard-vstar-japanese-vstar-universe-holo-014` · checked 2026-12-07 · -
