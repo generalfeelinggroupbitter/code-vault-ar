@@ -18,8 +18,20 @@
  "searched": [
   "Alt"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-10",
  "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 9",
+   "usd": 167,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 8",
+   "usd": 84,
+   "v": "Alt-reported eBay (auction)"
+  },
   {
    "d": "2026-09-27",
    "g": "PSA 10",
@@ -33,9 +45,27 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-08-08",
+   "g": "PSA 9",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-08-06",
    "g": "PSA 10",
    "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-08",
+   "g": "PSA 8",
+   "usd": 80,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -43,30 +73,6 @@
    "g": "PSA 10",
    "usd": 193,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-02-03",
-   "g": "PSA 10",
-   "usd": 180,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-10-22",
-   "g": "PSA 9",
-   "usd": 167,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-08-08",
-   "g": "PSA 9",
-   "usd": 73,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-28",
-   "g": "PSA 9",
-   "usd": 100,
-   "v": "Alt-reported eBay (buy now)"
   },
   {
    "d": "2026-06-18",
@@ -84,7 +90,7 @@
    "d": "2026-04-16",
    "g": "PSA 9",
    "usd": 61,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-15",
@@ -111,16 +117,39 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-09",
-   "g": "PSA 8",
-   "usd": 84,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-08",
-   "g": "PSA 8",
-   "usd": 80,
-   "v": "Alt-reported eBay (buy now)"
+   "d": "2026-02-03",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
   }
+ ],
+ "sources": [
+  "https://alt.xyz/itm/416e5cc4-672f-46f0-b7c6-2601d42b24eb/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   51
+  ],
+  [
+   "PSA 9",
+   86
+  ],
+  [
+   "PSA 8",
+   16
+  ],
+  [
+   "PSA 7",
+   5
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "PSA 5",
+   2
+  ]
  ]
 }

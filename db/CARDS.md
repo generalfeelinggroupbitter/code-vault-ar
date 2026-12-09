@@ -32833,7 +32833,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-05 at $150
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Espeon #163 Holo
-`espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163` · checked 2026-12-08 · -
+`espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163` · checked 2026-12-10 · https://alt.xyz/itm/416e5cc4-672f-46f0-b7c6-2601d42b24eb/sold
 
 - **PSA 10**: 5 sales, newest 2026-09-27 at $435
 - **PSA 9**: 10 sales, newest 2026-10-22 at $167
@@ -32860,11 +32860,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 10 sales, newest 2026-10-28 at $87
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Espeon #163 Holo
-`espeon-japanese-diamond-pearl-dawn-dash-holo-163` · checked 2026-12-08 · -
+`espeon-japanese-diamond-pearl-dawn-dash-holo-163` · checked 2026-12-10 · https://alt.xyz/itm/f4b3f259-068a-44ee-a1f8-b5380b8f2a10/sold
 
 - **PSA 10**: 5 sales, newest 2026-08-26 at $500
 - **PSA 9**: 2 sales, newest 2026-11-15 at $45
-- **PSA 8**: 1 sale, newest 2026-10-11 at $53
+- **PSA 7**: 1 sale, newest 2026-09-20 at $14
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Flareon #159 Holo
 `flareon-japanese-diamond-pearl-dawn-dash-holo-159` · checked 2026-12-08 · -
