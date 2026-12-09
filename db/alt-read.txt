@@ -3595,3 +3595,5 @@ articuno-ex-ex-firered-leafgreen-holo-114 | ONEREAD-DONE | 2026-12-09 | replaced
 articuno-gx-hidden-fates-shiny-vault-sv54 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 99 from Alt; pop 29 grades
 articuno-japanese-mysterious-mountains-1st-edition-holo-31 | ONEREAD-DONE | 2026-12-09 | replaced 65 sales of the last 12 months with 45 from Alt; pop 30 grades
 articuno-japanese-mysterious-mountains-holo-31 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 1 from Alt; pop 7 grades
+articuno-japanese-vending-series-2-144 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 102 from Alt; pop 31 grades
+articuno-japanese-web-holo-45 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 24 from Alt; pop 16 grades

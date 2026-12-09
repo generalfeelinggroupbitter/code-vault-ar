@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 134106 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 134224 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6108,13 +6108,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-26 at $14
 
 ## 1998 Pokémon Japanese Vending Series 2 Articuno #144
-`articuno-japanese-vending-series-2-144` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`articuno-japanese-vending-series-2-144` · checked 2026-12-09 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/a2d7a292-76cc-4efb-b137-9cc41a8d7e4a/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-27 at $5,200
-- **PSA 9**: 2 sales, newest 2026-01-31 at $70
-- **PSA 8**: 1 sale, newest 2026-01-02 at $65
-- **CGC 10**: 1 sale, newest 2026-05-28 at $310
-- **CGC 5.5**: 1 sale, newest 2026-10-26 at $54
+- **PSA 10**: 15 sales, newest 2026-11-23 at $3,250
+- **PSA 9**: 16 sales, newest 2026-12-05 at $511
+- **PSA 8**: 16 sales, newest 2026-12-06 at $215
+- **PSA 7**: 10 sales, newest 2026-12-07 at $104
+- **PSA 6**: 7 sales, newest 2026-11-22 at $203
+- **PSA 5**: 1 sale, newest 2026-09-26 at $48
+- **PSA 4**: 2 sales, newest 2026-02-24 at $27
+- **PSA 3**: 1 sale, newest 2026-10-03 at $39
+- **CGC 10**: 5 sales, newest 2026-10-21 at $1,525
+- **CGC 9.5**: 2 sales, newest 2026-10-08 at $500
+- **CGC 9**: 10 sales, newest 2026-11-30 at $450
+- **CGC 8.5**: 5 sales, newest 2026-11-13 at $154
+- **CGC 8**: 5 sales, newest 2026-11-02 at $294
+- **BGS 9**: 1 sale, newest 2026-10-09 at $400
+- **BGS 8.5**: 1 sale, newest 2026-10-26 at $360
+- **CGC 5.5**: 1 sale, newest 2026-10-16 at $100
+- **CGC 6**: 2 sales, newest 2026-11-30 at $104
+- **CGC 6.5**: 1 sale, newest 2026-11-13 at $102
+- **CGC 7.5**: 2 sales, newest 2026-09-02 at $36
+- **CGC Pristine 10**: 1 sale, newest 2026-04-23 at $1,287
 
 ## 1998 Pokémon Japanese Vending Series 2 Ditto #132
 `ditto-japanese-vending-series-2-132` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -17699,10 +17714,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-23 at $264
 
 ## 2001 Pokémon Japanese Web Series Articuno #45 Holo
-`articuno-japanese-web-holo-45` · checked 2026-12-05 · -
+`articuno-japanese-web-holo-45` · checked 2026-12-09 · https://alt.xyz/itm/7e60d327-38af-4e28-b971-dbe7a17ada90/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-18 at $1,800
-- **PSA 9**: 1 sale, newest 2024-03-16 at $85
+- **PSA 10**: 11 sales, newest 2026-11-18 at $1,800
+- **PSA 9**: 7 sales, newest 2026-11-24 at $1,000
+- **PSA 8**: 5 sales, newest 2026-11-14 at $340
+- **CGC 9**: 1 sale, newest 2026-04-27 at $500
+- **CGC 7**: 1 sale, newest 2026-07-26 at $575
+- **BGS 9**: 1 sale, newest 2026-10-28 at $660
+- **CGC 7.5**: 1 sale, newest 2026-10-12 at $250
 
 ## 2001 Pokémon Japanese Web Series Dark Blastoise #44 Holo
 `dark-blastoise-japanese-web-holo-44` · checked 2026-12-05 · -
