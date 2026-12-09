@@ -3458,3 +3458,17 @@ erika-s-dragonair-gym-heroes-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | re
 rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 146 from Alt; pop 35 grades
 erika-s-vileplume-gym-heroes-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 130 from Alt; pop 29 grades
 erika-gym-heroes-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 118 from Alt; pop 31 grades
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-charizard-team-rocket-test-print-4-16-spectratech | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-charizard-team-rocket-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-arbok-team-rocket-1st-edition-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+wobbuffet-ar-japanese-glory-of-team-rocket-103 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-machamp-team-rocket-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-hypno-team-rocket-1st-edition-holo-9 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-weezing-team-rocket-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+team-rockets-mewtwo-ex-sv-black-star-promo-205-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+mewtwo-ex-ur-japanese-glory-of-team-rocket-130 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+nidoking-ex-sar-japanese-glory-of-team-rocket-126 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+erika-s-clefable-gym-heroes-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
