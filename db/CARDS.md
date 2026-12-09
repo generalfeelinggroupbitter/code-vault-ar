@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 169259 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 169242 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33582,11 +33582,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-17 at $34
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Gardevoir #332 Holo
-`gardevoir-japanese-diamond-pearl-dawn-dash-1st-edition-holo-332` · checked 2026-12-08 · -
+`gardevoir-japanese-diamond-pearl-dawn-dash-1st-edition-holo-332` · checked 2026-12-10 · https://alt.xyz/itm/2aac3c57-8449-41e4-9d6c-5eacb4410be3/sold
 
-- **PSA 10**: 22 sales, newest 2026-11-28 at $710
-- **PSA 9**: 28 sales, newest 2026-12-06 at $123
+- **PSA 10**: 16 sales, newest 2026-12-08 at $606
+- **PSA 9**: 14 sales, newest 2026-12-06 at $123
 - **PSA 8**: 3 sales, newest 2026-04-12 at $24
+- **PSA 7**: 1 sale, newest 2026-11-27 at $65
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Jolteon #162 Holo
 `jolteon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-162` · checked 2026-12-08 · -
@@ -33611,10 +33612,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-19 at $39
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir #332 Holo
-`gardevoir-japanese-diamond-pearl-dawn-dash-holo-332` · checked 2026-12-08 · -
+`gardevoir-japanese-diamond-pearl-dawn-dash-holo-332` · checked 2026-12-10 · https://alt.xyz/itm/b4c7fc28-2134-4a2e-8ff3-edaa8b11e6a3/sold
 
-- **PSA 10**: 17 sales, newest 2026-11-25 at $492
+- **PSA 10**: 15 sales, newest 2026-11-25 at $492
 - **PSA 9**: 6 sales, newest 2026-09-30 at $105
+- **PSA 8**: 1 sale, newest 2026-09-12 at $60
+- **PSA 7**: 2 sales, newest 2026-12-05 at $83
+- **PSA 4**: 1 sale, newest 2026-09-06 at $11
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir Lv.X 1st Edition Holo
 `gardevoir-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
