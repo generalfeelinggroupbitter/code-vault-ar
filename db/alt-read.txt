@@ -3898,3 +3898,16 @@ dedenne-shining-fates-shiny-vault-sv051 | ONEREAD-DONE | 2026-12-10 | replaced 2
 delcatty-ex-ex-crystal-guardians-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 99 from Alt; pop 33 grades
 delcatty-ex-legend-maker-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 82 from Alt; pop 25 grades
 delcatty-ex-power-keepers-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 77 from Alt; pop 25 grades
+dark-crobat-ex-team-rocket-returns-holo-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Team Rocket Returns Reverse Foil Dark Crobat #3 (x3)
+dark-dragonite-legendary-collection-holo-5 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dark-electrode-japanese-rocket-101 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dark-gengar-japanese-neo-destiny-holo-94 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dark-hypno-japanese-rocket-97-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dark-muk-japanese-rocket-89 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dark-raticate-japanese-rocket-20 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 1997 Pokemon Team Rocket Japanese Raticate #20 (x3)
+dark-scizor-neo-destiny-unlimited-holo-9 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dark-typhlosion-neo-destiny-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dark-vaporeon-legendary-collection-holo-9 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2007 Pokemon Shining Darkness Japanese 1st Edition Darkrai Lv X
+deck-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
