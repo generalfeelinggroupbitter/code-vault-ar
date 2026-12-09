@@ -3896,3 +3896,5 @@ darkrai-vstar-sar-japanese-vstar-universe-228 | ONEREAD-DONE | 2026-12-10 | repl
 deck-exchange-extra-rule-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 63 from Alt; pop 29 grades
 dedenne-shining-fates-shiny-vault-sv051 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 31 from Alt; pop 13 grades
 delcatty-ex-ex-crystal-guardians-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 99 from Alt; pop 33 grades
+delcatty-ex-legend-maker-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 82 from Alt; pop 25 grades
+delcatty-ex-power-keepers-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 77 from Alt; pop 25 grades
