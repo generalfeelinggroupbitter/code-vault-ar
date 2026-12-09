@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 149401 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 149559 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17143,12 +17143,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-12-14 at $19
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Donphan #232 Holo
-`dark-donphan-japanese-neo-destiny-holo-232` · checked 2026-12-05 · -
+`dark-donphan-japanese-neo-destiny-holo-232` · checked 2026-12-09 · https://alt.xyz/itm/5bca182f-8b1f-454a-8a94-1351ece3329f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-11 at $415
-- **PSA 9**: 5 sales, newest 2026-08-30 at $66
-- **CGC 10**: 1 sale, newest 2026-09-07 at $67
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $50
+- **PSA 10**: 18 sales, newest 2026-11-24 at $420
+- **PSA 9**: 17 sales, newest 2026-12-06 at $52
+- **PSA 8**: 14 sales, newest 2026-11-29 at $35
+- **PSA 7**: 6 sales, newest 2026-11-26 at $26
+- **PSA 6**: 1 sale, newest 2026-06-23 at $25
+- **PSA 5**: 2 sales, newest 2026-08-02 at $18
+- **CGC 10**: 11 sales, newest 2026-10-30 at $173
+- **CGC 9.5**: 3 sales, newest 2026-11-18 at $100
+- **CGC 9**: 16 sales, newest 2026-12-01 at $60
+- **CGC 8.5**: 5 sales, newest 2026-12-03 at $50
+- **CGC 8**: 1 sale, newest 2026-10-25 at $30
+- **BGS 9**: 2 sales, newest 2026-08-16 at $34
+- **BGS 7.5**: 1 sale, newest 2026-05-17 at $38
+- **CGC 5.5**: 1 sale, newest 2026-08-08 at $28
+- **CGC 6.5**: 1 sale, newest 2026-03-26 at $18
+- **CGC 7.5**: 4 sales, newest 2026-11-15 at $22
+- **CGC Authentic**: 3 sales, newest 2026-08-18 at $250
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Espeon #196 Holo
 `dark-espeon-japanese-neo-destiny-holo-196` · checked 2026-12-05 · -
@@ -22380,9 +22393,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 3 sales, newest 2026-11-26 at $294
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Donphan #3/105 Holo
-`dark-donphan-neo-destiny-1st-edition-holo-3` · checked 2026-12-04 · Fanatics
+`dark-donphan-neo-destiny-1st-edition-holo-3` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/3208bde6-a469-4e02-bc43-6be995588128/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-16 at $180
+- **PSA 10**: 16 sales, newest 2026-11-08 at $3,120
+- **PSA 9**: 13 sales, newest 2026-11-29 at $430
+- **PSA 8**: 12 sales, newest 2026-11-15 at $180
+- **PSA 7**: 4 sales, newest 2026-08-20 at $229
+- **PSA 6**: 1 sale, newest 2026-10-09 at $199
+- **PSA 1**: 1 sale, newest 2026-09-14 at $190
+- **CGC 10**: 3 sales, newest 2026-06-02 at $500
+- **CGC 9**: 2 sales, newest 2026-05-04 at $185
+- **CGC 8.5**: 2 sales, newest 2026-10-15 at $250
+- **CGC 8**: 3 sales, newest 2026-12-04 at $350
+- **BGS 8.5**: 1 sale, newest 2026-07-28 at $153
+- **CGC 3.5**: 1 sale, newest 2026-05-05 at $60
+- **CGC 5**: 1 sale, newest 2026-06-17 at $74
+- **CGC 7.5**: 2 sales, newest 2026-11-18 at $45
+- **PSA 8.5**: 1 sale, newest 2026-10-18 at $405
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Espeon #4/105 Holo
 `dark-espeon-neo-destiny-1st-edition-holo-4` · checked 2026-12-04 · Fanatics, Goldin
