@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 145545 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 145639 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -400,9 +400,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6**: 1 sale, newest 2026-03-01 at $243
 
 ## 1995 Pokémon Japanese Topsun Green Back Charmeleon #5
-`charmeleon-japanese-topsun-green-back-5` · checked 2026-12-05 · -
+`charmeleon-japanese-topsun-green-back-5` · checked 2026-12-09 · https://alt.xyz/itm/2313c95d-4c17-4044-9de2-7e481875edca/sold
 
-- **PSA 9**: 1 sale, newest 2025-08-10 at $51
+- **PSA 10**: 3 sales, newest 2026-10-25 at $5,185
+- **PSA 9**: 6 sales, newest 2026-10-22 at $500
+- **PSA 8**: 3 sales, newest 2026-10-24 at $180
+- **PSA 7**: 2 sales, newest 2026-11-15 at $41
+- **PSA 6**: 3 sales, newest 2026-12-03 at $90
+- **PSA 5**: 7 sales, newest 2026-11-05 at $100
+- **PSA 4**: 2 sales, newest 2026-12-04 at $32
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $58
+- **CGC 6**: 1 sale, newest 2026-01-11 at $26
+- **CGC 7.5**: 1 sale, newest 2026-10-02 at $110
 
 ## 1995 Pokémon Japanese Topsun Green Back Electrode #101
 `electrode-japanese-topsun-green-back-101` · checked 2026-12-05 · -
@@ -29856,9 +29865,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $2,880
 
 ## 2007 Pokémon EX Power Keepers Charmeleon #28 Reverse Holo
-`charmeleon-ex-power-keepers-reverse-holo-28` · checked 2026-12-08 · eBay, Fanatics
+`charmeleon-ex-power-keepers-reverse-holo-28` · checked 2026-12-09 · eBay, Fanatics, https://alt.xyz/itm/a96218b4-36da-414f-877b-c18a37adaefb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $5,520
+- **PSA 10**: 16 sales, newest 2026-11-22 at $5,520
+- **PSA 9**: 10 sales, newest 2026-08-08 at $256
+- **PSA 8**: 9 sales, newest 2026-12-07 at $219
+- **PSA 7**: 8 sales, newest 2026-12-02 at $128
+- **PSA 6**: 3 sales, newest 2026-09-29 at $100
+- **PSA 1**: 3 sales, newest 2026-11-03 at $155
+- **CGC 10**: 2 sales, newest 2026-07-12 at $288
+- **CGC 9.5**: 1 sale, newest 2026-01-11 at $62
+- **CGC 9**: 5 sales, newest 2026-09-15 at $160
+- **CGC 8.5**: 3 sales, newest 2026-06-07 at $64
+- **CGC 8**: 1 sale, newest 2026-04-12 at $31
+- **BGS 9.5**: 1 sale, newest 2026-11-22 at $449
+- **BGS 9**: 1 sale, newest 2026-03-31 at $150
+- **BGS 8.5**: 1 sale, newest 2026-04-05 at $102
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $23
+- **PSA Authentic**: 1 sale, newest 2026-08-15 at $500
 
 ## 2007 Pokémon EX Power Keepers Chinchou #49 Reverse Holo
 `chinchou-ex-power-keepers-reverse-holo-49` · checked 2026-12-08 · eBay

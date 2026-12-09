@@ -3759,3 +3759,5 @@ charmander-sv-black-star-promo-044-holo | ONEREAD-DONE | 2026-12-09 | replaced 9
 charmeleon-ex-crystal-guardians-reverse-holo-29 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 65 from Alt; pop 30 grades
 charmeleon-ex-crystal-guardians-reverse-holo-30 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 78 from Alt; pop 37 grades
 charmeleon-ex-dragon-holo-99 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 120 from Alt; pop 37 grades
+charmeleon-ex-power-keepers-reverse-holo-28 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 66 from Alt; pop 29 grades
+charmeleon-japanese-topsun-green-back-5 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 29 from Alt; pop 24 grades
