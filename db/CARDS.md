@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 171710 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 171744 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31969,9 +31969,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-29 at $3,600
 
 ## 2006 Pokémon EX Legend Maker Girafarig #16 Reverse Holo
-`girafarig-ex-legend-maker-reverse-holo-16` · checked 2026-12-06 · Heritage
+`girafarig-ex-legend-maker-reverse-holo-16` · checked 2026-12-10 · Heritage, https://alt.xyz/itm/c29fa48f-4d15-4510-a55c-9e161b7ae1ac/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-25 at $189
+- **PSA 10**: 6 sales, newest 2026-10-18 at $6,000
+- **PSA 9**: 9 sales, newest 2026-11-25 at $189
+- **PSA 8**: 5 sales, newest 2026-11-27 at $125
+- **PSA 7**: 1 sale, newest 2026-07-05 at $60
+- **PSA 5**: 1 sale, newest 2025-12-26 at $30
+- **CGC 10**: 5 sales, newest 2026-11-08 at $492
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $80
+- **CGC 9**: 4 sales, newest 2026-10-11 at $148
+- **CGC 8.5**: 1 sale, newest 2026-03-21 at $23
+- **CGC 6**: 1 sale, newest 2026-10-25 at $44
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $17
+- **CGC Pristine 10**: 3 sales, newest 2026-10-11 at $2,136
 
 ## 2006 Pokémon EX Legend Maker Golem #6 Holo
 `golem-ex-legend-maker-holo-6` · checked 2026-12-06 · eBay, Fanatics, Heritage
@@ -40475,13 +40486,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-03-17 at $14
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Giratina Holo
-`giratina-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
+`giratina-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-10 · https://alt.xyz/itm/68207f82-a498-4a03-8da3-705980db2a10/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-03 at $930
-- **PSA 9**: 4 sales, newest 2026-10-31 at $135
+- **PSA 10**: 11 sales, newest 2026-12-03 at $930
+- **PSA 9**: 5 sales, newest 2026-12-08 at $130
 - **PSA 8**: 3 sales, newest 2026-08-23 at $80
-- **CGC 9**: 1 sale, newest 2026-11-22 at $36
-- **CGC 8**: 1 sale, newest 2026-01-04 at $12
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Mesprit Lv.X 1st Edition Holo
 `mesprit-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo` · checked 2026-12-08 · -
