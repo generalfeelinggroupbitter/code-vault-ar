@@ -23,28 +23,10 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-21",
-   "g": "PSA 10",
-   "usd": 2950.0,
-   "v": "eBay (auction, 25 bids)"
-  },
-  {
-   "d": "2026-09-14",
-   "g": "PSA 10",
-   "usd": 2888.88,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-04-09",
-   "g": "PSA 10",
-   "usd": 2000.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-03-28",
-   "g": "PSA 10",
-   "usd": 2000.0,
-   "v": "eBay (buy now)"
+   "d": "2026-10-12",
+   "g": "CGC 7.5",
+   "usd": 232,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2023-10-25",
@@ -57,7 +39,8 @@
  "note": "Japanese Mysterious Mountains (e-Card), card 031/088. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "https://alt.xyz/itm/a7a69664-070f-499a-ad69-5e5f29ddd939/sold"
  ],
  "searched": [
   "Alt",
@@ -66,7 +49,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-09",
  "why": "set",
  "story": [
   [
@@ -79,6 +62,34 @@
   ]
  ],
  "pop": [
+  [
+   "CGC 10",
+   2
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8.5",
+   3
+  ],
+  [
+   "CGC 8",
+   4
+  ],
+  [
+   "CGC 7.5",
+   4
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
   [
    "PSA 1",
    4

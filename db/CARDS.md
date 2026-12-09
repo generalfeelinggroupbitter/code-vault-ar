@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 134129 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 134106 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19861,18 +19861,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-07 at $2,350
 
 ## 2002 Pokémon Japanese Mysterious Mountains Articuno #031 Holo (Unlimited)
-`articuno-japanese-mysterious-mountains-holo-31` · checked 2026-12-04 · eBay (3-year), Heritage
+`articuno-japanese-mysterious-mountains-holo-31` · checked 2026-12-09 · eBay (3-year), Heritage, https://alt.xyz/itm/a7a69664-070f-499a-ad69-5e5f29ddd939/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $2,950
 - **PSA 9**: 1 sale, newest 2023-10-25 at $139
+- **CGC 7.5**: 1 sale, newest 2026-10-12 at $232
 
 ## 2002 Pokémon Japanese Mysterious Mountains Articuno #031 Holo 1st Edition
-`articuno-japanese-mysterious-mountains-1st-edition-holo-31` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
+`articuno-japanese-mysterious-mountains-1st-edition-holo-31` · checked 2026-12-09 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/169acf68-0443-4c1f-9c23-940d4cedaf79/sold
 
-- **PSA 10**: 34 sales, newest 2026-11-21 at $2,950
-- **PSA 9**: 24 sales, newest 2026-11-05 at $849
-- **PSA 8**: 6 sales, newest 2026-11-30 at $432
+- **PSA 10**: 16 sales, newest 2026-11-21 at $2,950
+- **PSA 9**: 16 sales, newest 2026-11-05 at $849
+- **PSA 8**: 6 sales, newest 2026-11-29 at $432
+- **PSA 5**: 2 sales, newest 2026-10-14 at $315
+- **PSA 2**: 1 sale, newest 2026-08-24 at $124
+- **PSA 1**: 1 sale, newest 2026-08-17 at $120
 - **CGC 10**: 1 sale, newest 2026-07-05 at $560
+- **CGC Pristine 10**: 2 sales, newest 2026-09-28 at $1,775
 
 ## 2002 Pokémon Japanese Mysterious Mountains Beedrill #005 Holo (Unlimited)
 `beedrill-japanese-mysterious-mountains-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
