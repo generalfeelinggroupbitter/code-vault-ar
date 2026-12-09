@@ -3933,3 +3933,5 @@ dewgong-legendary-collection-reverse-holo-40 | ONEREAD-DONE | 2026-12-10 | repla
 dewgong-skyridge-holo-h6 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 96 from Alt; pop 34 grades
 dialga-diamond-pearl-black-star-promo-dp49-holo | ONEREAD-DONE | 2026-12-10 | replaced 35 sales of the last 12 months with 50 from Alt; pop 25 grades
 dialga-great-encounters-reverse-holo-16 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 18 from Alt; pop 20 grades
+dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo | ONEREAD-DONE | 2026-12-10 | replaced 35 sales of the last 12 months with 85 from Alt; pop 35 grades
+dialga-lv-x-great-encounters-105-holo | ONEREAD-DONE | 2026-12-10 | replaced 64 sales of the last 12 months with 73 from Alt; pop 31 grades
