@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 168857 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 168858 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33894,15 +33894,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-03-18 at $15
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Garchomp #504 1st Edition Holo
-`garchomp-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-504` · checked 2026-12-08 · -
+`garchomp-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-504` · checked 2026-12-10 · https://alt.xyz/itm/1d27d5e3-4b91-4537-8ee0-60b3451c875b/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-19 at $865
+- **PSA 10**: 13 sales, newest 2026-11-19 at $865
 - **PSA 9**: 2 sales, newest 2026-05-10 at $42
+- **PSA 1**: 1 sale, newest 2026-03-22 at $32
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Garchomp #504 Holo
-`garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504` · checked 2026-12-08 · -
+`garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504` · checked 2026-12-10 · https://alt.xyz/itm/34b83337-a9f1-4aed-a213-71c3a5adcc07/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-23 at $1,000
+- **PSA 10**: 11 sales, newest 2026-11-23 at $1,000
 - **PSA 9**: 1 sale, newest 2026-09-23 at $150
 - **PSA 8**: 1 sale, newest 2026-10-09 at $45
 
