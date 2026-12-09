@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132661 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132753 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19262,16 +19262,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-07 at $492
 
 ## 2002 Pokémon Expedition Holo Arbok #3/165
-`arbok-expedition-holo-3` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage
+`arbok-expedition-holo-3` · checked 2026-12-09 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/e0223243-934d-4de0-9457-800de426f26f/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $9,600
-- **PSA 9**: 6 sales, newest 2026-10-25 at $610
-- **PSA 5**: 1 sale, newest 2024-02-02 at $15
+- **PSA 10**: 11 sales, newest 2026-11-29 at $9,600
+- **PSA 9**: 16 sales, newest 2026-11-26 at $416
+- **PSA 8**: 15 sales, newest 2026-11-23 at $247
+- **PSA 7**: 14 sales, newest 2026-11-03 at $225
+- **PSA 6**: 1 sale, newest 2026-07-04 at $204
+- **PSA 5**: 3 sales, newest 2026-06-21 at $65
 - **PSA 4**: 1 sale, newest 2023-06-16 at $8
-- **CGC 10**: 3 sales, newest 2026-11-22 at $725
-- **CGC 9**: 2 sales, newest 2022-08-31 at $104
-- **Raw**: 3 sales, newest 2026-12-02 at $140
+- **PSA 3**: 1 sale, newest 2026-04-14 at $50
+- **PSA 2**: 1 sale, newest 2026-02-26 at $40
+- **PSA 1**: 3 sales, newest 2026-11-15 at $112
+- **CGC 10**: 5 sales, newest 2026-12-06 at $599
+- **CGC 9.5**: 2 sales, newest 2026-10-03 at $300
+- **CGC 9**: 6 sales, newest 2026-08-24 at $225
+- **CGC 8.5**: 5 sales, newest 2026-10-29 at $182
+- **CGC 8**: 4 sales, newest 2026-09-20 at $156
+- **CGC 7**: 1 sale, newest 2026-02-22 at $59
+- **BGS 9.5**: 2 sales, newest 2026-09-24 at $910
+- **BGS 9**: 3 sales, newest 2026-10-08 at $366
+- **BGS 8.5**: 1 sale, newest 2026-11-16 at $168
+- **BGS 8**: 1 sale, newest 2026-05-17 at $210
+- **CGC 5.5**: 1 sale, newest 2026-10-04 at $60
+- **CGC 6.5**: 2 sales, newest 2026-09-09 at $60
 - **CGC Pristine 10**: 1 sale, newest 2026-02-15 at $716
+- **PSA 8.5**: 1 sale, newest 2026-10-10 at $538
 
 ## 2002 Pokémon Expedition Holo Blastoise #4/165
 `blastoise-expedition-holo-4` · checked 2026-12-04 · Fanatics, Goldin
@@ -28142,9 +28158,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-09 at $29
 
 ## 2007 Pokémon EX Power Keepers Anorith #26 Reverse Holo
-`anorith-ex-power-keepers-reverse-holo-26` · checked 2026-12-08 · eBay
+`anorith-ex-power-keepers-reverse-holo-26` · checked 2026-12-09 · eBay, https://alt.xyz/itm/2b7d84cc-234f-4da7-b567-494167b22da5/sold
 
-- **PSA 10**: 1 sale, newest 2024-11-13 at $72
+- **PSA 10**: 3 sales, newest 2026-04-12 at $460
+- **PSA 9**: 2 sales, newest 2026-06-14 at $78
+- **PSA 8**: 1 sale, newest 2026-07-31 at $34
+- **PSA 7**: 1 sale, newest 2026-10-30 at $60
+- **CGC 10**: 3 sales, newest 2026-12-03 at $372
+- **CGC 9**: 2 sales, newest 2026-09-06 at $28
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $31
 
 ## 2007 Pokémon EX Power Keepers Armaldo #3 Holo
 `armaldo-ex-power-keepers-holo-3` · checked 2026-12-08 · Alt
