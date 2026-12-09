@@ -3429,3 +3429,12 @@ muk-japanese-fossil-89-holo | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of t
 raichu-fossil-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 266 from Alt; pop 52 grades
 gyarados-base-set-2-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 193 from Alt; pop 49 grades
 zapdos-base-set-2-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 195 from Alt; pop 35 grades
+vaporeon-japanese-jungle-134-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+kangaskhan-jungle-unlimited-holo-5 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+articuno-fossil-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+mysterious-fossil-legendary-collection-reverse-holo-109 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+gastly-japanese-fossil-92 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+magneton-fossil-unlimited-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+golem-japanese-fossil-76 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | MACHINE-FAIL | 2026-12-09 | thin read (4 sales): not saved
+blastoise-base-set-2-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed only Base Set (not Base Set 2) Blastoise #2

@@ -19,3 +19,4 @@
 04:33 | 05:28 | 55 | 8 | STOPPED BECAUSE: 55 minutes up (1 batch of 8 saved; last 6 cards did not save: save_batch printed 'saved ?'; 20 MACHINE-FAIL, mostly Japanese Neo, 'Alt showed: nothing'; 1 stray)
 05:33 | 06:29 | 55 | 12 | STOPPED BECAUSE: 55 minutes up (2 batches 8+4 saved; 14 MACHINE-FAIL all 'Alt showed: nothing', Neo Discovery/Revelation; machine ~3 min/card; 2 strays)
 06:33 | 07:28 | 55 | 23 | STOPPED BECAUSE: 55 minutes up
+07:33 | 08:28 | 55 | 13 | STOPPED BECAUSE: 55 minutes up (page reload mid-shift lost first ~18 min of reads; 2 batches 8+5 saved; 9 MACHINE-FAIL; 1 stray: muk-japanese-fossil-89-holo PSA 3 $4)
