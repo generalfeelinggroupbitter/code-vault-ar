@@ -1201,7 +1201,7 @@ function autoMask(s, side) {   // resolves to true when a new map was made
       // holo from the label first; then find the card in this photo and let Claude name the foil from the photo itself (same check as the app's own slabs)
       let moved = fit && window.CVFitFoil && window.CVFitFoil(s.foil, im);
       if (fit && window.CVResolveFoil) { const i = s.info || {}, cert = String(i.cert || s.cert || "").replace(/\D/g, "");   // identify the card, then its holo (database, else the internet)
-        if (await window.CVResolveFoil(s.foil, { label: [s.name, i.set, i.title].filter(Boolean).join(" "), cert, key: cert ? "cert:" + cert : "slab:" + s.id, img: im })) moved = true;
+        if (await window.CVResolveFoil(s.foil, { label: [slabWords(s), i.set, i.title].filter(Boolean).join(" "), cert, key: cert ? "cert:" + cert : "slab:" + s.id, img: im })) moved = true;
         if (!f.mode) { res(true); return; }
         if (!VISIT && !s.builtin) { try { await store.put(s); } catch (e) {} } }   // saved with the slab, so it's asked once
       if ((f.mode || 1) !== 1) { res(!!moved); return; }
@@ -1210,7 +1210,7 @@ function autoMask(s, side) {   // resolves to true when a new map was made
   autoMasks.set(k, pr); return pr;
 }
 function withFoil(s) {   // a slab without hand-set foil gets its holo from its label (added slabs, friends' slabs)
-  if (s && !s.foil && !s.grail && window.CVAutoFoil) { const i = s.info || {}; const f = window.CVAutoFoil([s.name, s.sub, i.set, i.title].filter(Boolean).join(" "), i.grader); if (f) s.foil = f; }
+  if (s && !s.foil && !s.grail && window.CVAutoFoil) { const i = s.info || {}; const f = window.CVAutoFoil([slabWords(s), s.sub, i.set, i.title].filter(Boolean).join(" "), i.grader); if (f) s.foil = f; }
   return s;
 }
 function selectSlab(id) {
@@ -2430,11 +2430,25 @@ async function webEstimate(s, found) {   // comps in seconds from a quick web se
   }
   return false;
 }
+// 9 Dec 21:19 (owner's Lapras Fossil 1st Ed): a slab saved before its label was read is named "My slab", so its comps and holo were never found.
+// Its words are now its name plus the label lines read from its photo, and a nameless slab has its label read again from its front photo.
+const DEFAULT_NAME = "My slab";
+function slabWords(x) { const i = (x && x.info) || {}; return [x && x.name && x.name !== DEFAULT_NAME ? x.name : "", ...(i.lines || [])].filter(Boolean).join(" ").trim(); }
+async function relabel(x) {   // resolves to true when the label was read and the slab updated
+  const i = x.info || (x.info = {}); if (x.builtin || (x.name && x.name !== DEFAULT_NAME) || (i.lines && i.lines.length) || x.relabelTried > Date.now() - 6 * 3600e3) return false;
+  if (!(x.front instanceof Blob)) return false;
+  x.relabelTried = Date.now(); const o = await readScan(x.front); if (!o || o.none) { try { await store.put(x); } catch (e) {} return false; }
+  const L = visionL(o), nm = (L.full || L.name || "").replace(/\s+/g, " ").trim(); if (!nm && !(L.lines && L.lines.length)) return false;
+  if (nm) x.name = nm.replace(/\b([A-Z])([A-Z']+)\b/g, (m, a2, b2) => a2 + b2.toLowerCase());
+  i.lines = L.lines || []; i.grader = i.grader || L.grader || ""; i.grade = i.grade || L.grade || ""; if (!x.cert && L.cert) x.cert = i.cert = String(L.cert).replace(/\D/g, "");
+  if (x.foil && x.foil.front && x.foil.front.auto) delete x.foil;   // its holo is worked out again from the real card
+  delete x.sentToMiner; delete x.webChecked; try { await store.put(x); } catch (e) {} return true;
+}
 async function autoResearch(s) {
   const gm = String(s.name).match(/\b(PSA|CGC|BGS|SGC|TAG|ACE)\s*(pristine\s*)?(10|[1-9](\.5)?|authentic)\b/i), had = s.info || {};
   const found = { ...had, grader: had.grader || (gm ? gm[1].toUpperCase() : ""), grade: had.grade || (gm ? (gm[2] ? "Pristine " : "") + gm[3].replace(/^a/, "A") : ""), cert: s.cert || had.cert || "", pop: had.pop || [], sales: had.sales || [] };
   try {   // the verified comps database first: instant, and checked
-    const L = { ...parseLabel(""), grader: found.grader, grade: found.grade, cert: found.cert, name: String(s.name).toUpperCase(), text: String(s.name).toUpperCase(), full: s.name };
+    const w = slabWords(s), L = { ...parseLabel(""), grader: found.grader, grade: found.grade, cert: found.cert, name: w.toUpperCase(), text: w.toUpperCase(), full: w };
     const r = await dbFind(L); if (r) { s.info = found; applyResearch(s, r); try { await store.put(s); } catch (e) {} return true; }
     // not in the database yet: tell the Miner, so its next run checks this card on every site
     if (!s.sentToMiner) { const note = { key: found.cert ? "cert:" + found.cert : "card:" + String(s.name).toLowerCase().replace(/[^a-z0-9]+/g, "-") + ":" + (found.grader + "-" + found.grade).toLowerCase(), name: s.name, grader: found.grader, grade: found.grade, cert: found.cert, from: "vault" };
@@ -2457,7 +2471,7 @@ $("slabsBtn").addEventListener("click", () => { if (realMode) vaultTab = "scans"
 $("scrim").addEventListener("click", closeSheets);
 (async () => {
   if (!VISITOR) try { const mine = await store.all(); mine.sort((a, b) => a.created - b.created); slabs = [...BUILTIN, ...mine]; } catch (e) { /* private mode: built-in only */ }
-  if (!VISITOR) slabs.filter((x) => !x.builtin && !x.sentToMiner && !(x.info && x.info.verified)).forEach((x) => autoResearch(x).catch(() => {}));
+  if (!VISITOR) slabs.filter((x) => !x.builtin && !(x.info && x.info.verified)).forEach((x) => relabel(x).catch(() => false).then((re) => { if (re) { try { renderList(); } catch (e) {} if (infoFor === x.id) { renderInfo(x); try { selectSlab(x.id); } catch (e) {} } } return autoResearch(x); }).catch(() => {}));   // 9 Dec 21:19: every open re-checks the database for slabs still waiting (the Miner adds cards all day), not just the first time
   if (!VISITOR) slabs.filter((x) => !x.builtin && x.info && x.info.verified).forEach(async (x) => {   // already looked up: pick up fixes and new sales from the database
     try { const i = x.info, r = await dbFind({ ...parseLabel(""), grader: i.grader, grade: i.grade, cert: x.cert || i.cert || "", name: String(x.name).toUpperCase(), text: String(x.name).toUpperCase(), full: x.name });
       const same = (k) => JSON.stringify(r[k] || null) === JSON.stringify(i[k] || null) || !(r[k] && r[k].length);   // story, pop and notes the Historian/Miner add later must reach slabs saved before
@@ -2495,7 +2509,9 @@ function detectShow(state, L) {
   const c = document.createElement("small"); c.textContent = L.cert ? "Cert " + L.cert : "No cert found";
   const tx = document.createElement("div"); tx.append(n, c); d.append(g, tx);
 }
-async function addDetect() {
+let addDetecting = null;
+function addDetect() { return (addDetecting = addDetect0().finally(() => { addDetecting = null; })); }
+async function addDetect0() {
   const tok = ++addTok; addRead = null; detectShow("busy");
   const files = [addFront, addBack].filter(Boolean), reads = await Promise.all(files.map(readScan)); if (tok !== addTok) return;
   // the side with a readable label (name or grade) is the front; graders print the label on the front
@@ -2580,6 +2596,7 @@ async function shrink(file, maxH) {
 $("addSave").addEventListener("click", async () => {
   if (!addFront) return; const btn = $("addSave"); btn.disabled = true; btn.textContent = "Saving…";
   try {
+    if (addDetecting) await Promise.race([addDetecting, new Promise((ok) => setTimeout(ok, 20000))]);   // 9 Dec 21:19: wait for the label read, so the slab is saved with its real name
     const name = $("aName").value.trim() || "My slab", cert = $("aCert").value.replace(/\D/g, ""), grader = $("aGrader").value.trim().toUpperCase(), grade = $("aGrade").value.trim();
     let back = addBack ? await shrink(addBack, 1100) : null, auto = false;
     if (!back) { try { back = await autoBack(addFront, name, cert); auto = !!back; } catch (e) { back = null; } }
