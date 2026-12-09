@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135490 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135578 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18918,12 +18918,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-11-07 at $109
 
 ## 2002 Pokémon Aquapolis Holo Bellossom #H5/165
-`bellossom-aquapolis-holo-h5` · checked 2026-12-04 · Fanatics, Goldin
+`bellossom-aquapolis-holo-h5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/9d32fc6c-8ccf-411a-b677-f43622107161/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $7,320
-- **PSA 9**: 2 sales, newest 2026-09-10 at $512
-- **PSA 6**: 1 sale, newest 2026-11-30 at $156
-- **CGC Authentic**: 1 sale, newest 2026-11-23 at $79
+- **PSA 10**: 10 sales, newest 2026-11-29 at $7,320
+- **PSA 9**: 15 sales, newest 2026-11-29 at $535
+- **PSA 8**: 16 sales, newest 2026-11-29 at $271
+- **PSA 7**: 8 sales, newest 2026-09-27 at $270
+- **PSA 6**: 3 sales, newest 2026-12-06 at $106
+- **PSA 5**: 1 sale, newest 2026-10-25 at $280
+- **PSA 4**: 2 sales, newest 2026-10-14 at $200
+- **CGC 10**: 4 sales, newest 2026-11-29 at $610
+- **CGC 9.5**: 1 sale, newest 2026-09-22 at $400
+- **CGC 9**: 3 sales, newest 2026-09-24 at $295
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $325
+- **CGC 8**: 1 sale, newest 2026-07-05 at $156
+- **CGC 7**: 1 sale, newest 2026-10-04 at $150
+- **BGS 9**: 1 sale, newest 2026-08-25 at $368
+- **BGS 7.5**: 1 sale, newest 2026-11-15 at $188
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $119
+- **CGC Authentic**: 1 sale, newest 2026-11-22 at $79
+- **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $5,040
 
 ## 2002 Pokémon Aquapolis Holo Blissey #H6/165
 `blissey-aquapolis-holo-h6` · checked 2026-12-04 · Fanatics, Goldin
@@ -19179,10 +19193,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $5,000
 
 ## 2002 Pokémon Aquapolis Reverse Holo Bellossom #5/165
-`bellossom-aquapolis-reverse-holo-5` · checked 2026-12-04 · Fanatics, Goldin
+`bellossom-aquapolis-reverse-holo-5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/5e42c2cc-83cd-4ad6-ac0c-314ed4641b63/sold
 
-- **PSA 7**: 1 sale, newest 2023-06-16 at $8
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $70
+- **PSA 10**: 2 sales, newest 2026-06-06 at $2,200
+- **PSA 9**: 8 sales, newest 2026-10-03 at $239
+- **PSA 8**: 3 sales, newest 2026-10-02 at $100
+- **PSA 7**: 2 sales, newest 2025-12-23 at $25
+- **CGC 9**: 2 sales, newest 2026-10-11 at $138
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $70
+- **CGC 5**: 1 sale, newest 2026-06-25 at $20
 
 ## 2002 Pokémon Aquapolis Reverse Holo Electrode #8/165
 `electrode-aquapolis-reverse-holo-8` · checked 2026-12-04 · Fanatics
