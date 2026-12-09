@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 156114 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 156236 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28720,13 +28720,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $10,500
 
 ## 2006 Pokémon EX Crystal Guardians Delcatty ex #91 Holo
-`delcatty-ex-ex-crystal-guardians-holo-91` · checked 2026-12-08 · eBay, Alt, Heritage, Fanatics
+`delcatty-ex-ex-crystal-guardians-holo-91` · checked 2026-12-10 · eBay, Alt, Heritage, Fanatics, https://alt.xyz/itm/edc75148-f1bb-425e-93ce-542b57bdbcd0/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-14 at $2,250
-- **PSA 9**: 2 sales, newest 2026-11-30 at $360
-- **PSA 8**: 3 sales, newest 2026-02-09 at $115
-- **PSA 6**: 1 sale, newest 2026-12-04 at $76
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $86
+- **PSA 10**: 11 sales, newest 2026-10-22 at $8,940
+- **PSA 9**: 16 sales, newest 2026-11-29 at $411
+- **PSA 8**: 17 sales, newest 2026-11-22 at $173
+- **PSA 7**: 7 sales, newest 2026-10-18 at $223
+- **PSA 6**: 10 sales, newest 2026-12-04 at $76
+- **PSA 5**: 4 sales, newest 2026-11-04 at $101
+- **PSA 4**: 1 sale, newest 2026-09-29 at $40
+- **PSA 2**: 1 sale, newest 2026-07-28 at $220
+- **CGC 10**: 5 sales, newest 2026-11-26 at $432
+- **CGC 9**: 4 sales, newest 2026-11-22 at $153
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $192
+- **CGC 8**: 3 sales, newest 2026-12-07 at $325
+- **CGC 7**: 2 sales, newest 2026-10-25 at $132
+- **BGS 9**: 2 sales, newest 2026-09-26 at $325
+- **BGS 8.5**: 2 sales, newest 2026-10-08 at $350
+- **CGC 4.5**: 1 sale, newest 2026-09-10 at $79
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $55
+- **CGC 6.5**: 1 sale, newest 2026-05-05 at $36
+- **CGC 7.5**: 4 sales, newest 2026-11-22 at $86
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $62
+- **CGC Pristine 10**: 2 sales, newest 2026-07-04 at $2,000
 
 ## 2006 Pokémon EX Crystal Guardians Diglett #50 Reverse Holo
 `diglett-ex-crystal-guardians-reverse-holo-50` · checked 2026-12-08 · eBay
@@ -35528,9 +35544,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 6 sales, newest 2026-11-24 at $80
 
 ## 2021 Pokémon Shining Fates Dedenne #SV051/SV122 Shiny Vault Holo
-`dedenne-shining-fates-shiny-vault-sv051` · checked 2026-12-06 · eBay (3-year)
+`dedenne-shining-fates-shiny-vault-sv051` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/a5b567fc-dea1-45e7-a586-233f693cfab8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $250
+- **PSA 10**: 9 sales, newest 2026-10-21 at $250
+- **PSA 9**: 5 sales, newest 2026-11-07 at $8
+- **PSA 8**: 2 sales, newest 2026-08-04 at $20
+- **PSA 7**: 1 sale, newest 2026-04-03 at $9
+- **CGC 10**: 3 sales, newest 2026-11-15 at $19
+- **CGC 9.5**: 2 sales, newest 2026-08-09 at $7
+- **CGC 9**: 7 sales, newest 2026-12-02 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-09-06 at $62
 
 ## 2021 Pokémon Shining Fates Ditto V #SV118/SV122 Shiny Vault Holo
 `ditto-v-shining-fates-shiny-vault-sv118` · checked 2026-12-06 · eBay (3-year)

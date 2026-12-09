@@ -3894,3 +3894,5 @@ darkrai-lv-x-great-encounters-104-holo | ONEREAD-DONE | 2026-12-10 | replaced 97
 darkrai-lv-x-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-10 | replaced 59 sales of the last 12 months with 48 from Alt; pop 24 grades
 darkrai-vstar-sar-japanese-vstar-universe-228 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 128 from Alt; pop 27 grades
 deck-exchange-extra-rule-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 63 from Alt; pop 29 grades
+dedenne-shining-fates-shiny-vault-sv051 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 31 from Alt; pop 13 grades
+delcatty-ex-ex-crystal-guardians-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 99 from Alt; pop 33 grades
