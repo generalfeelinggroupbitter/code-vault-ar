@@ -3555,3 +3555,5 @@ alakazam-japanese-split-earth-holo-43 | ONEREAD-DONE | 2026-12-09 | replaced 4 s
 alakazam-japanese-topsun-blue-back-65 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 33 from Alt; pop 10 grades
 alakazam-japanese-vending-masaki-promo-65-holo | ONEREAD-DONE | 2026-12-09 | replaced 10 sales of the last 12 months with 113 from Alt; pop 28 grades
 alakazam-skyridge-holo-h1 | ONEREAD-DONE | 2026-12-09 | replaced 39 sales of the last 12 months with 103 from Alt; pop 38 grades
+altaria-ex-power-keepers-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 71 from Alt; pop 22 grades
+altaria-ex-power-keepers-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 37 from Alt; pop 25 grades

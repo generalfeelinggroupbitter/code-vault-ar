@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132253 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132356 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28072,14 +28072,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-10-24 at $195
 
 ## 2007 Pokémon EX Power Keepers Altaria #2 Holo
-`altaria-ex-power-keepers-holo-2` · checked 2026-12-08 · Alt, Fanatics
+`altaria-ex-power-keepers-holo-2` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/552da308-470a-47f5-8e0e-bcf639f4df9d/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $1,980
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,980
+- **PSA 9**: 15 sales, newest 2026-11-15 at $211
+- **PSA 8**: 13 sales, newest 2026-11-05 at $89
+- **PSA 7**: 3 sales, newest 2026-08-10 at $40
+- **PSA 6**: 3 sales, newest 2026-10-11 at $50
+- **CGC 10**: 4 sales, newest 2026-09-15 at $238
+- **CGC 9.5**: 2 sales, newest 2026-08-02 at $29
+- **CGC 9**: 5 sales, newest 2026-10-01 at $95
+- **CGC 8.5**: 6 sales, newest 2026-11-09 at $40
+- **BGS 9.5**: 1 sale, newest 2026-10-01 at $150
+- **CGC 7.5**: 2 sales, newest 2026-09-19 at $16
+- **SGC 7**: 1 sale, newest 2026-08-12 at $16
 
 ## 2007 Pokémon EX Power Keepers Altaria #2 Reverse Holo
-`altaria-ex-power-keepers-reverse-holo-2` · checked 2026-12-08 · eBay
+`altaria-ex-power-keepers-reverse-holo-2` · checked 2026-12-09 · eBay, https://alt.xyz/itm/2e122234-0a5c-4942-a3c9-0420f6a51622/sold
 
-- **PSA 6**: 1 sale, newest 2026-09-09 at $65
+- **PSA 10**: 1 sale, newest 2026-05-17 at $2,501
+- **PSA 9**: 11 sales, newest 2026-10-29 at $520
+- **PSA 8**: 12 sales, newest 2026-10-11 at $275
+- **PSA 7**: 3 sales, newest 2026-11-04 at $103
+- **PSA 6**: 4 sales, newest 2026-12-06 at $28
+- **PSA 1**: 1 sale, newest 2026-04-13 at $70
+- **CGC 10**: 1 sale, newest 2026-03-05 at $130
+- **CGC 8**: 1 sale, newest 2026-03-01 at $28
+- **CGC 5**: 1 sale, newest 2026-11-22 at $18
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $30
+- **CGC Authentic**: 1 sale, newest 2026-04-09 at $29
 
 ## 2007 Pokémon EX Power Keepers Anorith #26 Reverse Holo
 `anorith-ex-power-keepers-reverse-holo-26` · checked 2026-12-08 · eBay
