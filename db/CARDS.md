@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 166189 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 166409 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27496,22 +27496,54 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-10 at $500
 
 ## 2005 Pokémon EX Delta Species Flareon #5 Reverse Holo
-`flareon-ex-delta-species-reverse-holo-5` · checked 2026-12-06 · eBay
+`flareon-ex-delta-species-reverse-holo-5` · checked 2026-12-10 · eBay, https://alt.xyz/itm/6761c21e-3ccc-4262-b794-28a0d4e7b95d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $5,160
-- **PSA 9**: 2 sales, newest 2026-01-29 at $500
-- **PSA 8**: 2 sales, newest 2026-01-19 at $275
+- **PSA 10**: 12 sales, newest 2026-12-03 at $7,895
+- **PSA 9**: 17 sales, newest 2026-12-07 at $1,990
+- **PSA 8**: 14 sales, newest 2026-11-23 at $750
+- **PSA 7**: 14 sales, newest 2026-11-26 at $371
+- **PSA 6**: 8 sales, newest 2026-11-21 at $226
+- **PSA 5**: 4 sales, newest 2026-10-31 at $265
+- **PSA 4**: 1 sale, newest 2026-06-18 at $175
+- **PSA 3**: 1 sale, newest 2026-12-07 at $180
+- **PSA 2**: 2 sales, newest 2026-08-05 at $123
+- **PSA 1**: 7 sales, newest 2026-08-24 at $195
+- **CGC 10**: 9 sales, newest 2026-11-19 at $1,260
+- **CGC 9.5**: 2 sales, newest 2026-09-27 at $949
+- **CGC 9**: 6 sales, newest 2026-10-10 at $850
+- **CGC 8.5**: 1 sale, newest 2026-04-22 at $189
+- **BGS 9.5**: 1 sale, newest 2026-09-26 at $1,600
+- **BGS 9**: 1 sale, newest 2026-07-30 at $343
+- **BGS 8**: 3 sales, newest 2026-11-01 at $510
+- **CGC 5.5**: 2 sales, newest 2026-08-24 at $115
+- **PSA 8.5**: 1 sale, newest 2026-01-19 at $241
 
 ## 2005 Pokémon EX Delta Species Flareon ex #108 Holo
-`flareon-ex-ex-delta-species-holo-108` · checked 2026-12-06 · eBay
+`flareon-ex-ex-delta-species-holo-108` · checked 2026-12-10 · eBay, https://alt.xyz/itm/f6d9d012-6871-444e-a5bd-921d063f3178/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $25,200
-- **PSA 9**: 2 sales, newest 2026-11-23 at $1,080
-- **PSA 8**: 6 sales, newest 2026-07-26 at $415
-- **PSA 7**: 2 sales, newest 2026-07-08 at $340
-- **CGC 9.5**: 2 sales, newest 2026-05-06 at $550
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $516
-- **CGC 6**: 1 sale, newest 2026-11-22 at $290
+- **PSA 10**: 7 sales, newest 2026-11-01 at $25,200
+- **PSA 9**: 15 sales, newest 2026-11-22 at $1,495
+- **PSA 8**: 18 sales, newest 2026-11-29 at $763
+- **PSA 7**: 16 sales, newest 2026-11-08 at $465
+- **PSA 6**: 7 sales, newest 2026-12-05 at $527
+- **PSA 5**: 6 sales, newest 2026-11-05 at $143
+- **PSA 4**: 8 sales, newest 2026-10-11 at $200
+- **PSA 3**: 3 sales, newest 2026-10-05 at $160
+- **PSA 1**: 9 sales, newest 2026-10-25 at $313
+- **CGC 10**: 5 sales, newest 2026-09-14 at $2,175
+- **CGC 9.5**: 5 sales, newest 2026-11-19 at $1,425
+- **CGC 9**: 11 sales, newest 2026-11-04 at $833
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $516
+- **CGC 8**: 6 sales, newest 2026-11-15 at $455
+- **CGC 7**: 1 sale, newest 2026-01-08 at $138
+- **BGS 9**: 3 sales, newest 2026-06-28 at $500
+- **BGS 8.5**: 2 sales, newest 2026-11-16 at $975
+- **CGC 2.5**: 1 sale, newest 2026-12-06 at $100
+- **CGC 3.5**: 1 sale, newest 2026-09-08 at $110
+- **CGC 5**: 1 sale, newest 2026-11-07 at $148
+- **CGC 6**: 5 sales, newest 2026-11-22 at $300
+- **CGC 7.5**: 2 sales, newest 2026-06-18 at $215
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $84
 
 ## 2005 Pokémon EX Delta Species Gardevoir #6 Holo
 `gardevoir-ex-delta-species-holo-6` · checked 2026-12-06 · eBay
