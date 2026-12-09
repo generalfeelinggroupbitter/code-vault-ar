@@ -16,7 +16,7 @@ LOOP, every 3 minutes (wait with sleep 100 at most: a shell command is cut off a
 END (at 53 minutes):
         cvMachine.stop(); wait for the card in hand; take and save the rest (one javascript call each, never stop+wait+take together).
         Cards in cvMachine.fail: add one line each to db/alt-read.txt:  <id> | MACHINE-FAIL | <date> | <reason>
-        Add your line to db/shift-log.txt:  <start HH:MM> | <end HH:MM> | <minutes> | <cards saved> | STOPPED BECAUSE: <reason>
+        Add your line to db/shift-log.txt:  <start HH:MM> | <end HH:MM> | <minutes> | <cards saved> | STOPPED BECAUSE: <reason> | Alt rests: <cvMachine.blocked or 0>
         git add -A db, commit, push, close the tab, end.
 
 ALT RESTS: after many searches Alt shows nothing or wrong cards for a few minutes. The machine waits it out by itself (status says
