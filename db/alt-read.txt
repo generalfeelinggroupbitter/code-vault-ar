@@ -3639,3 +3639,5 @@ blastoise-ex-crystal-guardians-reverse-holo-14 | ONEREAD-DONE | 2026-12-09 | rep
 blastoise-expedition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 164 from Alt; pop 45 grades
 blastoise-expedition-reverse-holo-37 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 95 from Alt; pop 40 grades
 blastoise-expedition-reverse-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 92 from Alt; pop 35 grades
+blastoise-japanese-diamond-pearl-shining-darkness-1st-edition-holo | ONEREAD-DONE | 2026-12-09 | replaced 45 sales of the last 12 months with 30 from Alt; pop 14 grades
+blastoise-japanese-topsun-blue-back-9 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 40 from Alt; pop 14 grades

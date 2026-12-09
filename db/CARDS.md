@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 137330 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 137349 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39,13 +39,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-06-29 at $184
 
 ## 1995 Pokémon Japanese Topsun Blue Back Blastoise #9
-`blastoise-japanese-topsun-blue-back-9` · checked 2026-12-05 · -
+`blastoise-japanese-topsun-blue-back-9` · checked 2026-12-09 · https://alt.xyz/itm/c1ec40a6-22bc-4efc-848a-6cb125f51baa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $7,200
-- **PSA 9**: 2 sales, newest 2026-10-16 at $1,000
-- **PSA 8**: 1 sale, newest 2026-01-02 at $162
-- **PSA 6**: 2 sales, newest 2026-11-02 at $204
-- **PSA 5**: 1 sale, newest 2026-11-02 at $300
+- **PSA 10**: 4 sales, newest 2026-11-01 at $7,200
+- **PSA 9**: 7 sales, newest 2026-10-16 at $1,000
+- **PSA 8**: 7 sales, newest 2026-11-29 at $256
+- **PSA 7**: 8 sales, newest 2026-11-20 at $544
+- **PSA 6**: 7 sales, newest 2026-11-17 at $175
+- **PSA 5**: 4 sales, newest 2026-11-01 at $300
+- **PSA 4**: 3 sales, newest 2026-10-28 at $130
+- **PSA 2**: 2 sales, newest 2026-07-20 at $30
 
 ## 1995 Pokémon Japanese Topsun Blue Back Caterpie #10
 `caterpie-japanese-topsun-blue-back-10` · checked 2026-12-05 · -
@@ -29847,15 +29850,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-04-21 at $45
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Blastoise 1st Edition Holo
-`blastoise-japanese-diamond-pearl-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -
+`blastoise-japanese-diamond-pearl-shining-darkness-1st-edition-holo` · checked 2026-12-09 · https://alt.xyz/itm/521579fe-9910-4438-837c-bed71f518694/sold
 
-- **PSA 10**: 25 sales, newest 2026-11-29 at $900
+- **PSA 10**: 16 sales, newest 2026-11-29 at $900
 - **PSA 9**: 8 sales, newest 2026-11-15 at $320
 - **PSA 8**: 4 sales, newest 2026-10-04 at $250
-- **CGC 10**: 3 sales, newest 2026-11-15 at $233
-- **CGC 9.5**: 1 sale, newest 2026-03-15 at $97
-- **CGC 8.5**: 2 sales, newest 2026-11-25 at $68
-- **CGC 8**: 2 sales, newest 2026-05-01 at $80
+- **PSA 7**: 1 sale, newest 2026-02-06 at $30
+- **PSA 6**: 1 sale, newest 2026-03-21 at $30
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Blastoise Holo
 `blastoise-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-08 · -
