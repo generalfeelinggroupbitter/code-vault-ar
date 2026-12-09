@@ -4105,3 +4105,5 @@ flygon-ex-ex-power-keepers-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 15 sal
 flygon-ex-holon-phantoms-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 91 from Alt; pop 32 grades
 flygon-ex-holon-phantoms-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 65 from Alt; pop 28 grades
 forretress-ex-unseen-forces-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 45 from Alt; pop 22 grades
+forretress-japanese-neo-discovery-holo-205 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 120 from Alt; pop 36 grades
+forretress-japanese-split-earth-1st-edition-holo-75 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 53 from Alt; pop 24 grades

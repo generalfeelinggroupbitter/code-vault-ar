@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 167789 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 167944 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14845,13 +14845,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-04-20 at $234
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Forretress #205 Holo
-`forretress-japanese-neo-discovery-holo-205` · checked 2026-12-05 · -
+`forretress-japanese-neo-discovery-holo-205` · checked 2026-12-10 · https://alt.xyz/itm/f94145da-e827-424a-94d1-bc9fa42ca71e/sold
 
-- **PSA 10**: 17 sales, newest 2026-11-24 at $204
-- **PSA 9**: 3 sales, newest 2026-09-30 at $59
-- **CGC 10**: 2 sales, newest 2026-08-04 at $194
-- **CGC 9.5**: 1 sale, newest 2025-12-08 at $55
-- **CGC Pristine 10**: 1 sale, newest 2025-03-10 at $84
+- **PSA 10**: 23 sales, newest 2026-11-24 at $204
+- **PSA 9**: 16 sales, newest 2026-12-03 at $65
+- **PSA 8**: 12 sales, newest 2026-11-24 at $42
+- **PSA 7**: 5 sales, newest 2026-08-02 at $15
+- **PSA 6**: 2 sales, newest 2026-10-12 at $16
+- **PSA 4**: 1 sale, newest 2026-06-09 at $13
+- **CGC 10**: 16 sales, newest 2026-11-25 at $131
+- **CGC 9.5**: 3 sales, newest 2026-08-27 at $57
+- **CGC 9**: 9 sales, newest 2026-11-22 at $26
+- **CGC 8.5**: 12 sales, newest 2026-12-02 at $22
+- **CGC 8**: 6 sales, newest 2026-12-01 at $36
+- **CGC 7**: 3 sales, newest 2026-11-08 at $18
+- **BGS 9.5**: 2 sales, newest 2026-10-09 at $159
+- **BGS 9**: 1 sale, newest 2026-02-26 at $35
+- **BGS 8.5**: 2 sales, newest 2026-09-03 at $16
+- **CGC 5**: 1 sale, newest 2026-01-04 at $11
+- **CGC 6**: 2 sales, newest 2026-11-01 at $19
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $16
+- **CGC 7.5**: 6 sales, newest 2026-12-02 at $17
+- **CGC Authentic**: 3 sales, newest 2026-03-29 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-09-18 at $615
+- **SGC 9.5**: 1 sale, newest 2026-07-19 at $26
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Hitmontop #237 Holo
 `hitmontop-japanese-neo-discovery-holo-237` · checked 2026-12-05 · -
@@ -21952,11 +21969,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $252
 
 ## 2002 Pokémon Japanese Split Earth Forretress #075 Holo 1st Edition
-`forretress-japanese-split-earth-1st-edition-holo-75` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`forretress-japanese-split-earth-1st-edition-holo-75` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/34fbcb0a-8754-4734-a0c8-79c8101f502b/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-03 at $250
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $62
-- **CGC 6**: 1 sale, newest 2026-11-02 at $42
+- **PSA 10**: 16 sales, newest 2026-10-27 at $675
+- **PSA 9**: 15 sales, newest 2026-12-03 at $250
+- **PSA 8**: 4 sales, newest 2026-08-09 at $88
+- **PSA 7**: 2 sales, newest 2026-06-21 at $125
+- **CGC 10**: 1 sale, newest 2026-09-19 at $172
+- **CGC 9.5**: 2 sales, newest 2026-03-22 at $91
+- **CGC 9**: 5 sales, newest 2026-09-27 at $100
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $62
+- **CGC 8**: 1 sale, newest 2026-09-25 at $45
+- **CGC 7**: 2 sales, newest 2026-11-01 at $32
+- **CGC 6**: 1 sale, newest 2026-11-01 at $42
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $28
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $1,226
 
 ## 2002 Pokémon Japanese Split Earth Golem #089 Holo (Crystal type) (Unlimited)
 `golem-japanese-split-earth-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
