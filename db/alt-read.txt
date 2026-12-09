@@ -3643,3 +3643,5 @@ blastoise-japanese-diamond-pearl-shining-darkness-1st-edition-holo | ONEREAD-DON
 blastoise-japanese-topsun-blue-back-9 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 40 from Alt; pop 14 grades
 blastoise-japanese-topsun-green-back-9 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 17 from Alt; pop 15 grades
 blaziken-ex-emerald-reverse-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 40 from Alt; pop 28 grades
+blaziken-ex-ex-crystal-guardians-holo-90 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 131 from Alt; pop 41 grades
+blaziken-ex-ex-team-magma-vs-team-aqua-holo-89 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 130 from Alt; pop 44 grades

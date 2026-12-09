@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 137402 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 137658 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23739,11 +23739,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-10 at $839
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Blaziken ex #89 Holo
-`blaziken-ex-ex-team-magma-vs-team-aqua-holo-89` · checked 2026-12-06 · eBay
+`blaziken-ex-ex-team-magma-vs-team-aqua-holo-89` · checked 2026-12-09 · eBay, https://alt.xyz/itm/0bde12e9-0aad-474b-a143-c28206e1ce9f/sold
 
-- **PSA 9**: 3 sales, newest 2026-02-20 at $1,000
-- **PSA 8**: 1 sale, newest 2023-05-24 at $91
-- **CGC 9.5**: 1 sale, newest 2022-07-21 at $690
+- **PSA 10**: 4 sales, newest 2026-11-29 at $56,120
+- **PSA 9**: 14 sales, newest 2026-11-25 at $2,275
+- **PSA 8**: 16 sales, newest 2026-11-28 at $578
+- **PSA 7**: 15 sales, newest 2026-11-29 at $687
+- **PSA 6**: 14 sales, newest 2026-11-25 at $600
+- **PSA 5**: 5 sales, newest 2026-11-28 at $350
+- **PSA 4**: 3 sales, newest 2026-08-09 at $144
+- **PSA 3**: 2 sales, newest 2026-09-06 at $113
+- **PSA 2**: 1 sale, newest 2026-07-21 at $150
+- **PSA 1**: 7 sales, newest 2026-10-26 at $380
+- **CGC 10**: 10 sales, newest 2026-11-15 at $2,130
+- **CGC 9.5**: 6 sales, newest 2026-09-22 at $1,099
+- **CGC 9**: 9 sales, newest 2026-10-19 at $1,750
+- **CGC 8.5**: 1 sale, newest 2025-12-16 at $290
+- **CGC 8**: 3 sales, newest 2026-08-26 at $428
+- **BGS 9.5**: 3 sales, newest 2026-11-26 at $1,875
+- **BGS 9**: 5 sales, newest 2026-09-13 at $660
+- **BGS 8.5**: 3 sales, newest 2026-10-07 at $901
+- **BGS 8**: 3 sales, newest 2026-10-11 at $572
+- **BGS 2.5**: 1 sale, newest 2026-07-21 at $225
+- **BGS 7**: 1 sale, newest 2026-10-18 at $339
+- **CGC 3**: 1 sale, newest 2026-09-13 at $75
+- **CGC 4**: 1 sale, newest 2026-07-26 at $103
+- **CGC 6**: 1 sale, newest 2026-03-10 at $215
+- **CGC 7.5**: 2 sales, newest 2026-11-10 at $475
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $198
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $15,266
+- **PSA 8.5**: 1 sale, newest 2026-11-29 at $820
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Cradily ex #90 Holo
 `cradily-ex-ex-team-magma-vs-team-aqua-holo-90` · checked 2026-12-06 · eBay
@@ -26381,12 +26406,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-17 at $750
 
 ## 2006 Pokémon EX Crystal Guardians Blaziken ex #90 Holo
-`blaziken-ex-ex-crystal-guardians-holo-90` · checked 2026-12-08 · eBay, Heritage
+`blaziken-ex-ex-crystal-guardians-holo-90` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/68624157-ae54-4bbd-b234-b71d8931f7be/sold
 
-- **PSA 10**: 4 sales, newest 2026-09-10 at $10,000
-- **PSA 8**: 2 sales, newest 2026-11-25 at $425
-- **PSA 7**: 1 sale, newest 2026-04-16 at $212
-- **CGC 8.5**: 1 sale, newest 2024-09-15 at $100
+- **PSA 10**: 9 sales, newest 2026-11-18 at $13,600
+- **PSA 9**: 16 sales, newest 2026-11-07 at $1,675
+- **PSA 8**: 17 sales, newest 2026-11-25 at $425
+- **PSA 7**: 16 sales, newest 2026-11-27 at $305
+- **PSA 6**: 11 sales, newest 2026-11-03 at $300
+- **PSA 5**: 6 sales, newest 2026-11-20 at $299
+- **PSA 4**: 4 sales, newest 2026-10-02 at $105
+- **PSA 3**: 2 sales, newest 2026-11-09 at $150
+- **PSA 2**: 4 sales, newest 2026-10-23 at $115
+- **PSA 1**: 16 sales, newest 2026-11-23 at $90
+- **CGC 10**: 5 sales, newest 2026-11-15 at $1,410
+- **CGC 9.5**: 1 sale, newest 2026-05-24 at $372
+- **CGC 9**: 4 sales, newest 2026-10-03 at $646
+- **CGC 8.5**: 5 sales, newest 2026-10-18 at $372
+- **CGC 8**: 1 sale, newest 2026-07-19 at $299
+- **CGC 7**: 1 sale, newest 2026-10-20 at $410
+- **BGS 9**: 7 sales, newest 2026-12-08 at $600
+- **BGS 3.5**: 1 sale, newest 2026-11-19 at $47
+- **CGC 4**: 1 sale, newest 2026-06-20 at $85
+- **CGC 6.5**: 1 sale, newest 2026-02-15 at $128
+- **CGC 7.5**: 1 sale, newest 2026-10-07 at $191
+- **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $6,000
+- **PSA 2.5**: 1 sale, newest 2026-03-24 at $66
 
 ## 2006 Pokémon EX Crystal Guardians Bulbasaur #45 Reverse Holo
 `bulbasaur-ex-crystal-guardians-reverse-holo-45` · checked 2026-12-08 · eBay, Alt, Fanatics
