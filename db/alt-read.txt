@@ -3461,3 +3461,11 @@ erika-gym-heroes-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 2 sa
 erika-s-clefable-gym-heroes-1st-edition-holo-3 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
+dark-charizard-team-rocket-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 17 sales of the last 12 months with 356 from Alt; pop 58 grades
+dark-arbok-team-rocket-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 201 from Alt; pop 39 grades
+wobbuffet-ar-japanese-glory-of-team-rocket-103 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 130 from Alt; pop 27 grades
+dark-machamp-team-rocket-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 205 from Alt; pop 45 grades
+dark-hypno-team-rocket-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 199 from Alt; pop 40 grades
+team-rockets-mewtwo-ex-sv-black-star-promo-205-holo | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 112 from Alt; pop 24 grades
+mewtwo-ex-ur-japanese-glory-of-team-rocket-130 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 82 from Alt; pop 23 grades
+nidoking-ex-sar-japanese-glory-of-team-rocket-126 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 83 from Alt; pop 21 grades
