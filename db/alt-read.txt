@@ -3607,3 +3607,5 @@ azurill-ex-delta-species-reverse-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 
 bagon-ex-delta-species-reverse-holo-57 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 39 from Alt; pop 23 grades
 bagon-ex-delta-species-reverse-holo-58 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 43 from Alt; pop 24 grades
 baltoy-ex-holon-phantoms-reverse-holo-59 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 44 from Alt; pop 22 grades
+banette-ex-crystal-guardians-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 62 from Alt; pop 27 grades
+banette-ex-ex-legend-maker-holo-85 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 91 from Alt; pop 39 grades

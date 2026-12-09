@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 134841 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 134985 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26021,9 +26021,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2022-10-19 at $396
 
 ## 2006 Pokémon EX Crystal Guardians Banette #1 Holo
-`banette-ex-crystal-guardians-holo-1` · checked 2026-12-08 · eBay
+`banette-ex-crystal-guardians-holo-1` · checked 2026-12-09 · eBay, https://alt.xyz/itm/927a1120-3d64-4223-aec0-2101d469b657/sold
 
-- **PSA 10**: 3 sales, newest 2026-06-17 at $1,700
+- **PSA 10**: 8 sales, newest 2026-10-04 at $3,720
+- **PSA 9**: 16 sales, newest 2026-12-05 at $173
+- **PSA 8**: 15 sales, newest 2026-11-24 at $130
+- **PSA 7**: 8 sales, newest 2026-11-05 at $51
+- **PSA 6**: 2 sales, newest 2026-07-12 at $30
+- **CGC 10**: 6 sales, newest 2026-09-20 at $850
+- **CGC 9.5**: 2 sales, newest 2026-09-13 at $56
+- **CGC 8.5**: 3 sales, newest 2026-10-29 at $45
+- **CGC 8**: 3 sales, newest 2026-10-11 at $32
+- **CGC Authentic**: 1 sale, newest 2026-07-04 at $15
 
 ## 2006 Pokémon EX Crystal Guardians Blastoise #14 Reverse Holo
 `blastoise-ex-crystal-guardians-reverse-holo-14` · checked 2026-12-08 · eBay, Fanatics, Goldin
@@ -27196,14 +27205,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-24 at $1,250
 
 ## 2006 Pokémon EX Legend Maker Banette ex #85 Holo
-`banette-ex-ex-legend-maker-holo-85` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`banette-ex-ex-legend-maker-holo-85` · checked 2026-12-09 · eBay, Fanatics, Heritage, https://alt.xyz/itm/89ec8235-6c9f-4961-81c9-552bc2255b93/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-12 at $17,700
-- **PSA 9**: 1 sale, newest 2024-09-19 at $130
-- **PSA 8**: 1 sale, newest 2026-01-17 at $171
-- **PSA 7**: 3 sales, newest 2026-12-01 at $550
-- **CGC 8**: 1 sale, newest 2026-10-28 at $480
-- **CGC 7.5**: 1 sale, newest 2026-11-27 at $187
+- **PSA 10**: 12 sales, newest 2026-11-12 at $16,544
+- **PSA 9**: 17 sales, newest 2026-12-03 at $1,770
+- **PSA 8**: 16 sales, newest 2026-12-02 at $530
+- **PSA 7**: 11 sales, newest 2026-12-01 at $550
+- **PSA 6**: 5 sales, newest 2026-11-30 at $240
+- **PSA 5**: 2 sales, newest 2026-08-09 at $123
+- **PSA 4**: 1 sale, newest 2026-11-30 at $180
+- **PSA 3**: 4 sales, newest 2026-11-30 at $170
+- **PSA 1**: 1 sale, newest 2026-10-27 at $153
+- **CGC 10**: 5 sales, newest 2026-11-15 at $1,350
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $511
+- **CGC 9**: 3 sales, newest 2026-08-13 at $350
+- **CGC 8.5**: 3 sales, newest 2026-09-24 at $350
+- **CGC 8**: 3 sales, newest 2026-11-15 at $198
+- **BGS 9**: 1 sale, newest 2026-03-23 at $360
+- **CGC 4**: 1 sale, newest 2026-05-05 at $37
+- **CGC 6**: 1 sale, newest 2026-03-03 at $90
+- **CGC 6.5**: 1 sale, newest 2026-07-12 at $98
+- **CGC 7.5**: 2 sales, newest 2026-11-26 at $187
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $31
+- **PSA Authentic**: 1 sale, newest 2026-05-09 at $145
 
 ## 2006 Pokémon EX Legend Maker Bellsprout #49 Reverse Holo
 `bellsprout-ex-legend-maker-reverse-holo-49` · checked 2026-12-06 · eBay, Heritage
