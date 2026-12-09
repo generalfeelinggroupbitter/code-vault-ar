@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 155251 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 155440 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5538,23 +5538,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-06-02 at $67
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Vileplume #45 Holo
-`dark-vileplume-japanese-rocket-45-holo` · checked 2026-12-04 · Goldin, Fanatics Collect, Alt
+`dark-vileplume-japanese-rocket-45-holo` · checked 2026-12-10 · Goldin, Fanatics Collect, Alt, https://alt.xyz/itm/1832963d-89d3-482d-b11c-6745e619e1e7/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $504
-- **PSA 9**: 3 sales, newest 2026-11-09 at $98
-- PSA 8: *none found*
-- PSA 7: *none found*
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 8**: 1 sale, newest 2026-11-29 at $22
-- **BGS 9.5**: 1 sale, newest 2025-04-04 at $59
+- **PSA 10**: 15 sales, newest 2026-12-07 at $435
+- **PSA 9**: 17 sales, newest 2026-12-04 at $89
+- **PSA 8**: 15 sales, newest 2026-12-04 at $38
+- **PSA 7**: 3 sales, newest 2026-08-03 at $37
+- **PSA 6**: 8 sales, newest 2026-12-06 at $15
+- **PSA 5**: 6 sales, newest 2026-11-28 at $35
+- **PSA 4**: 1 sale, newest 2026-11-27 at $41
+- **PSA 3**: 1 sale, newest 2026-05-25 at $40
+- **PSA 2**: 1 sale, newest 2026-05-06 at $49
+- **PSA 1**: 2 sales, newest 2026-05-28 at $55
+- **CGC 10**: 16 sales, newest 2026-12-08 at $150
+- **CGC 9.5**: 3 sales, newest 2026-07-31 at $129
+- **CGC 9**: 16 sales, newest 2026-11-01 at $61
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $43
+- **CGC 8**: 5 sales, newest 2026-11-29 at $22
+- **CGC 7**: 6 sales, newest 2026-11-08 at $22
+- **BGS 10**: 1 sale, newest 2026-04-05 at $560
+- **BGS 9.5**: 3 sales, newest 2026-01-24 at $110
+- **BGS 9**: 8 sales, newest 2026-11-24 at $42
+- **BGS 8**: 1 sale, newest 2026-02-19 at $20
 - Raw: *none found*
-- **CGC 6.5**: 1 sale, newest 2026-11-29 at $16
-- **CGC 7.5**: 1 sale, newest 2026-11-30 at $21
+- **BGS 7**: 1 sale, newest 2026-06-12 at $20
+- **BGS 7.5**: 1 sale, newest 2025-12-15 at $12
+- **CGC 4**: 1 sale, newest 2026-09-15 at $21
+- **CGC 5**: 1 sale, newest 2026-02-08 at $12
+- **CGC 5.5**: 2 sales, newest 2026-07-26 at $14
+- **CGC 6**: 2 sales, newest 2026-09-13 at $25
+- **CGC 6.5**: 7 sales, newest 2026-12-03 at $15
+- **CGC 7.5**: 13 sales, newest 2026-11-30 at $21
+- **CGC Authentic**: 5 sales, newest 2026-06-14 at $13
+- **SGC 8**: 1 sale, newest 2026-03-29 at $20
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Weezing #110 Holo
 `dark-weezing-japanese-rocket-110-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
@@ -18503,11 +18519,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-15 at $2,400
 
 ## 2001 Pokémon Japanese Web Series Dark Venusaur #41 Holo
-`dark-venusaur-japanese-web-holo-41` · checked 2026-12-05 · -
+`dark-venusaur-japanese-web-holo-41` · checked 2026-12-10 · https://alt.xyz/itm/12091574-23bc-4559-9407-e44e78a5515b/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-12 at $2,033
-- **PSA 9**: 8 sales, newest 2026-11-24 at $730
-- **BGS 9**: 1 sale, newest 2026-09-02 at $525
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,581
+- **PSA 9**: 13 sales, newest 2026-11-24 at $730
+- **PSA 6**: 1 sale, newest 2026-11-10 at $427
+- **CGC 9.5**: 1 sale, newest 2026-09-08 at $800
+- **BGS 8**: 1 sale, newest 2026-11-30 at $285
 
 ## 2001 Pokémon Japanese Web Series Gengar #47 Holo
 `gengar-japanese-web-holo-47` · checked 2026-12-05 · -
