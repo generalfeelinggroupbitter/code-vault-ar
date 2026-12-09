@@ -1,6 +1,20 @@
+// 9 Dec 11:05: the whole machine must parse (a missing brace once slipped through)
+try { new (require("vm").Script)("(async () => {\n" + require("fs").readFileSync("db/tools/alt_machine.js", "utf8") + "\n})"); } catch (e) { console.log("THE MACHINE DOES NOT PARSE: " + e.message); process.exit(1); }
 let src = require("fs").readFileSync("db/tools/alt_machine.js", "utf8"); src = src.slice(src.indexOf("  // 9 Dec 01:15"), src.indexOf("  let frame"));
 eval(src.replace(/^\s*const /gm, "var "));
 const T = [
+ ["abra-japanese-topsun-blue-back","1995 Pokemon Topsun Blue Backs Abra",1],   // 9 Dec 11:00: names Alt showed in the set-name check
+ ["abra-japanese-topsun-green-back-63","1997 Pokemon Topsun Green Backs Abra #63",1],
+ ["abra-japanese-topsun-green-back-63","1995 Pokemon Topsun Blue Backs Abra #63",0],
+ ["aerodactyl-japanese-neo-revelation-holo-142","2000 Pokemon Neo 3 Awakening Legends Japanese Holo Aerodactyl #142",1],
+ ["ampharos-japanese-neo-genesis-holo-181","2000 Pokemon Neo 1 Gold Silver To A New World Japanese Holo Ampharos #181",1],
+ ["ampharos-japanese-neo-genesis-holo-181","2000 Pokemon Neo 3 Awakening Legends Japanese Holo Ampharos #181",0],
+ ["alakazam-bandai-carddass-vending-1996-green-prism-65","1996 Pokemon Bandai Carddass Japanese Green Prism Alakazam #65",1,"1996 Pokemon Japanese Bandai Carddass Vending Green Prism Alakazam #065"],
+ ["alakazam-bandai-carddass-vending-1996-green-prism-65","1996 Pokemon Bandai Carddass Japanese Red Prism Alakazam #65",0,"1996 Pokemon Japanese Bandai Carddass Vending Green Prism Alakazam #065"],
+ ["alolan-ninetales-gx-hidden-fates-shiny-vault-sv53","2019 Pokemon Sun and Moon Hidden Fates Alolan Ninetales Gx #SV53",1],
+ ["ampharos-pop-series-7-holo-1","2008 Pokemon Organized Play Series 7 Holo Ampharos #1",1],
+ ["ampharos-pop-series-7-holo-1","2008 Pokemon Organized Play Series 8 Holo Ampharos #1",0],
+ ["espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163","2020 Panini Prizm Joe Burrow #307",0],
  ["dark-charizard-team-rocket-1st-edition-holo-4","2000 Pokemon Rocket 1st Edition Holo Dark Charizard #4",1],   // 9 Dec 09:31: Alt calls Team Rocket just "Rocket"
  ["dark-weezing-team-rocket-unlimited-holo-14","2000 Pokemon Rocket Holo Dark Weezing #14",1],
  ["dark-weezing-team-rocket-unlimited-holo-14","2000 Pokemon Rocket 1st Edition Holo Dark Weezing #14",0],

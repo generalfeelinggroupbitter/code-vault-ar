@@ -25,16 +25,31 @@
   // 9 Dec 01:15: matching rebuilt so every set can be read (e-series H numbers, Gold Star, promos, SAR, Lv.X, Japanese sets...).
   // A result matches when it has the card's number, its edition/variant flags, and EVERY meaningful word of the card id (Pokemon name and set words).
   const OPT = new Set(["holo", "reverse", "unlimited", "1st", "edition", "japanese", "the", "of", "s", "d", "f", "m", "series", "rare", "illustration", "sar", "ar", "ur", "sr", "chr", "rr", "art", "alt", "special", "secret", "hyper", "ultra", "full", "back", "no", "rarity", "shadowless", "glossy", "center", "wizards", "and", "from", "on", "symbol", "test", "print", "version", "foil", "nonholo", "non", "card", "cosmos", "swirl", "regular", "diamond", "pearl"]);
+  // 9 Dec 11:00 (owner): THE TRANSLATION LIST. Where Alt names a set differently from us, the set's words are swapped for what Alt calls it.
+  // Checked in the browser against Alt's own search results for the 139 biggest sets still to read.
+  const SETMAP = [
+    [/japanese-neo-genesis/, ["neo", "genesis"], /\b(neo 1|neo genesis|to a new world)\b/],
+    [/japanese-neo-discovery/, ["neo", "discovery"], /\b(neo 2|neo discovery|crossing the ruins)\b/],
+    [/japanese-neo-revelation/, ["neo", "revelation"], /\b(neo 3|neo revelation|awakening legends)\b/],
+    [/japanese-neo-destiny/, ["neo", "destiny"], /\b(neo 4|neo destiny|darkness and to light)\b/],
+    [/carddass/, ["vending"], null],                       // Alt: "Bandai Carddass Japanese Green Prism ..." (sometimes no "Vending")
+    [/shiny-vault/, ["shiny", "vault"], /#sv\d/],          // Alt: "Hidden Fates Alolan Ninetales Gx #SV53"
+    [/bonds-end-of-time/, ["end"], /bonds to the end of time/],
+  ];
+  const JP_ONLY = /\b(topsun|top sun|carddass|vending|quick starters?|coro ?coro|neo [1-4]|awakening legends|crossing the ruins|to a new world|darkness and to light)\b/;   // Alt leaves "Japanese" off these
   const want = (id, nm = "") => { const t = id.toLowerCase().split("-"); const nums = t.filter((x) => /^h?\d+$/.test(x)); const num = nums.length ? nums[nums.length - 1].replace(/^(h?)0*(\d)/, "$1$2") : undefined;
-    const words = t.filter((x) => !/^h?\d+$/.test(x) && !OPT.has(x) && x.length > 1);
-    return { num, words, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
-  const ALIAS = { base: /\b(base|game|basic|expansion pack)\b/, set: /\b(set|game|basic|expansion pack)\b/, rocket: /\brocket/, team: /\b(team|rocket)/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
+    let words = t.filter((x) => !/^h?\d+$/.test(x) && !OPT.has(x) && x.length > 1); const sets = [];
+    for (const [re, drop, alt] of SETMAP) if (re.test(id)) { words = words.filter((w) => !drop.includes(w)); if (alt) sets.push(alt); }
+    const ser = id.match(/pop-series-(\d+)/); if (ser) sets.push(new RegExp("\\bseries " + ser[1] + "\\b"));   // POP Series 7 is not Series 8
+    return { num, words, sets, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
+  const ALIAS = { base: /\b(base|game|basic|expansion pack)\b/, set: /\b(set|game|basic|expansion pack)\b/, rocket: /\brocket/, team: /\b(team|rocket)/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, pop: /\b(pop|organized play)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
   const matches = (name, card, wn) => { const n = " " + name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['\u2019]/g, "").replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#]+/g, " ") + " ";
     if (wn.num && /#/.test(n)) { const m = wn.num.match(/^(h?)(\d+)$/); if (!new RegExp("#" + m[1] + "0*" + m[2] + "[a-z]*\\b").test(n)) return false; }
     for (const w of wn.words) { const re = ALIAS[w] || new RegExp("\\b" + w + "s?\\b"); if (!re.test(n)) return false; }
+    for (const re of wn.sets || []) if (!re.test(n)) return false;
     if (wn.first !== /1st edition/.test(n)) return false;
     if (wn.shadowless !== /shadowless/.test(n)) return false;
-    if (wn.japanese !== /japanese/.test(n)) return false;
+    if (wn.japanese !== /japanese/.test(n) && !(wn.japanese && JP_ONLY.test(n))) return false;
     if (wn.norarity !== /no rarity/.test(n)) return false;
     if (wn.reverse !== /reverse/.test(n)) return false;
     if (wn.holo && !wn.reverse && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos)\b/.test(n)) return false;
@@ -88,9 +103,12 @@
           else for (const q of [c.n || c.q, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
               const url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
-              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { for (const w of [60000, 120000, 180000]) { M.blocked = (M.blocked || 0) + 1; await sleep(w); if (await load(url, (d) => hitsOf(d).length > 0, 25000)) break; } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
+              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { for (const w of [60000, 120000, 180000]) { M.blocked = (M.blocked || 0) + 1; await sleep(w); if (await load(url, (d) => hitsOf(d).length > 0, 25000)) break; } } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
             await sleep(2500);   // let every result's name arrive before matching
-            const allHits = hitsOf(frame.contentDocument); seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
+            let allHits = hitsOf(frame.contentDocument);
+            // 10:55: a resting Alt can also show OTHER results (football cards, the last search's card): none share a word with this card, so wait and search again
+            const junk = (h) => h.length && !h.some(([, nm]) => wn.words.some((w) => (nm || "").toLowerCase().includes(w)));
+            for (const w of [60000, 120000, 180000]) { if (!junk(allHits)) break; M.blocked = (M.blocked || 0) + 1; await sleep(w); await load(url, (d) => hitsOf(d).length > 0, 25000); await sleep(2500); allHits = hitsOf(frame.contentDocument); } seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
           if (!cands.length) { if (!seen.length && !c.again) { c.again = 1; M.queue.push(c); await sleep(30000); continue; }   // Alt showed nothing: it was resting, so try this card again at the end
             M.fail.push({ id: c.id, why: "no exact match in Alt search; Alt showed: " + (seen.join(" / ") || "nothing") }); await sleep(6000); continue; }
