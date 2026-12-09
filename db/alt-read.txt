@@ -3633,3 +3633,5 @@ bellsprout-japanese-vending-series-3-69 | ONEREAD-DONE | 2026-12-09 | replaced 1
 bill-legendary-collection-reverse-holo-108 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 100 from Alt; pop 33 grades
 blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo | ONEREAD-DONE | 2026-12-09 | replaced 22 sales of the last 12 months with 195 from Alt; pop 47 grades
 blaine-s-charizard-japanese-challenge-from-the-darkness-6-holo | ONEREAD-DONE | 2026-12-09 | replaced 62 sales of the last 12 months with 339 from Alt; pop 56 grades
+blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo | ONEREAD-DONE | 2026-12-09 | replaced 54 sales of the last 12 months with 217 from Alt; pop 45 grades
+blastoise-ex-crystal-guardians-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 167 from Alt; pop 44 grades

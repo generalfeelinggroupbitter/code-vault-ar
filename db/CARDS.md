@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 136550 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 136871 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -9766,26 +9766,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-06-30 at $500
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Blaine's Moltres #146 Holo
-`blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+`blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo` · checked 2026-12-09 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/e8f92115-0cee-492b-8ac8-0864a4b783c9/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-29 at $884
-- **PSA 9**: 15 sales, newest 2026-11-29 at $132
-- **PSA 8**: 6 sales, newest 2026-12-02 at $79
-- **PSA 7**: 2 sales, newest 2026-11-30 at $48
-- **PSA 6**: 1 sale, newest 2026-12-02 at $61
-- **PSA 5**: 2 sales, newest 2026-11-19 at $46
-- **PSA 4**: 1 sale, newest 2026-11-23 at $41
-- **CGC 10**: 2 sales, newest 2026-11-28 at $410
-- **CGC 8.5**: 1 sale, newest 2026-11-29 at $87
-- **CGC 8**: 2 sales, newest 2026-11-26 at $65
-- **CGC 7**: 2 sales, newest 2026-11-22 at $45
-- **BGS 9.5**: 1 sale, newest 2026-11-29 at $347
-- **Raw**: 9 sales, newest 2026-11-28 at $55
-- **CGC 3**: 1 sale, newest 2026-11-12 at $22
-- **CGC 4.5**: 1 sale, newest 2026-11-02 at $24
-- **CGC 6**: 1 sale, newest 2026-11-29 at $50
-- **CGC 7.5**: 2 sales, newest 2026-11-15 at $35
-- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $1,000
+- **PSA 10**: 17 sales, newest 2026-12-06 at $1,400
+- **PSA 9**: 19 sales, newest 2026-12-07 at $150
+- **PSA 8**: 13 sales, newest 2026-12-07 at $83
+- **PSA 7**: 16 sales, newest 2026-11-30 at $48
+- **PSA 6**: 16 sales, newest 2026-12-02 at $61
+- **PSA 5**: 9 sales, newest 2026-11-19 at $46
+- **PSA 4**: 6 sales, newest 2026-11-23 at $41
+- **PSA 3**: 2 sales, newest 2026-09-30 at $30
+- **PSA 2**: 2 sales, newest 2026-09-03 at $45
+- **PSA 1**: 6 sales, newest 2026-10-15 at $110
+- **CGC 10**: 15 sales, newest 2026-12-06 at $375
+- **CGC 9.5**: 3 sales, newest 2026-11-04 at $139
+- **CGC 9**: 16 sales, newest 2026-11-08 at $185
+- **CGC 8.5**: 15 sales, newest 2026-11-29 at $87
+- **CGC 8**: 14 sales, newest 2026-11-26 at $65
+- **CGC 7**: 10 sales, newest 2026-11-22 at $45
+- **BGS 9.5**: 7 sales, newest 2026-11-29 at $347
+- **BGS 9**: 4 sales, newest 2026-11-01 at $153
+- **BGS 8.5**: 2 sales, newest 2026-05-31 at $86
+- **CGC 3**: 1 sale, newest 2026-11-11 at $22
+- **CGC 4**: 1 sale, newest 2026-06-05 at $19
+- **CGC 4.5**: 3 sales, newest 2026-11-01 at $24
+- **CGC 5**: 2 sales, newest 2026-07-19 at $72
+- **CGC 6**: 4 sales, newest 2026-11-29 at $50
+- **CGC 6.5**: 2 sales, newest 2026-12-04 at $51
+- **CGC 7.5**: 9 sales, newest 2026-12-06 at $30
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $17
+- **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $1,000
+- **SGC 10**: 1 sale, newest 2026-03-01 at $500
+- **SGC 8**: 1 sale, newest 2026-11-04 at $70
+- **SGC 9.5**: 1 sale, newest 2026-04-18 at $212
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Erika's Venusaur #3 Holo
 `erika-s-venusaur-japanese-challenge-from-the-darkness-3-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
@@ -26257,15 +26270,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-26 at $400
 
 ## 2006 Pokémon EX Crystal Guardians Blastoise #2 Holo
-`blastoise-ex-crystal-guardians-holo-2` · checked 2026-12-08 · eBay, Alt, Heritage, Fanatics, Goldin
+`blastoise-ex-crystal-guardians-holo-2` · checked 2026-12-09 · eBay, Alt, Heritage, Fanatics, Goldin, https://alt.xyz/itm/c78885c4-1831-447a-b2a5-60ab6509d5b9/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-30 at $15,000
-- **PSA 7**: 5 sales, newest 2026-12-04 at $400
-- **PSA 6**: 1 sale, newest 2026-04-16 at $146
-- **CGC 9**: 2 sales, newest 2025-06-28 at $113
-- **CGC 8.5**: 1 sale, newest 2026-02-09 at $115
-- **CGC 8**: 1 sale, newest 2026-10-04 at $250
-- **CGC 6.5**: 1 sale, newest 2026-11-23 at $98
+- **PSA 10**: 17 sales, newest 2026-12-08 at $5,500
+- **PSA 9**: 14 sales, newest 2026-11-26 at $720
+- **PSA 8**: 15 sales, newest 2026-12-07 at $520
+- **PSA 7**: 15 sales, newest 2026-12-08 at $292
+- **PSA 6**: 15 sales, newest 2026-12-05 at $180
+- **PSA 5**: 15 sales, newest 2026-12-06 at $120
+- **PSA 4**: 6 sales, newest 2026-11-26 at $120
+- **PSA 3**: 2 sales, newest 2026-08-03 at $110
+- **PSA 2**: 2 sales, newest 2026-10-25 at $130
+- **PSA 1**: 16 sales, newest 2026-10-18 at $113
+- **CGC 10**: 4 sales, newest 2026-11-16 at $1,375
+- **CGC 9.5**: 1 sale, newest 2026-10-02 at $550
+- **CGC 9**: 12 sales, newest 2026-11-26 at $425
+- **CGC 8.5**: 10 sales, newest 2026-11-04 at $303
+- **CGC 8**: 4 sales, newest 2026-11-02 at $350
+- **CGC 7**: 2 sales, newest 2026-11-17 at $188
+- **BGS 9.5**: 2 sales, newest 2026-08-30 at $621
+- **BGS 9**: 4 sales, newest 2026-11-01 at $456
+- **BGS 8.5**: 1 sale, newest 2026-11-09 at $300
+- **CGC 5**: 1 sale, newest 2026-03-01 at $81
+- **CGC 5.5**: 1 sale, newest 2025-12-09 at $44
+- **CGC 6**: 2 sales, newest 2026-10-23 at $149
+- **CGC 6.5**: 4 sales, newest 2026-11-22 at $98
+- **CGC 7.5**: 2 sales, newest 2026-09-27 at $186
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $50
+- **PSA 8.5**: 2 sales, newest 2026-10-17 at $750
 
 ## 2006 Pokémon EX Crystal Guardians Blaziken ex #90 Holo
 `blaziken-ex-ex-crystal-guardians-holo-90` · checked 2026-12-08 · eBay, Heritage
