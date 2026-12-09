@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 158242 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 158357 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6142,14 +6142,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-19 at $31
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Dodrio #85
-`dodrio-japanese-vending-series-1-85` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`dodrio-japanese-vending-series-1-85` · checked 2026-12-10 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/ffad31c4-0193-4871-a283-c23a6503b8db/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $1,300
-- **PSA 9**: 2 sales, newest 2026-10-23 at $124
-- **PSA 8**: 2 sales, newest 2026-11-19 at $100
-- **CGC 9**: 2 sales, newest 2026-10-27 at $65
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $28
-- **CGC 8**: 1 sale, newest 2026-10-26 at $23
+- **PSA 10**: 3 sales, newest 2026-10-04 at $6,500
+- **PSA 9**: 5 sales, newest 2026-10-12 at $280
+- **PSA 8**: 9 sales, newest 2026-11-12 at $80
+- **PSA 6**: 1 sale, newest 2026-04-13 at $30
+- **CGC 9**: 6 sales, newest 2026-11-07 at $81
+- **CGC 8.5**: 1 sale, newest 2026-05-28 at $13
+- **CGC 8**: 4 sales, newest 2026-07-04 at $20
+- **CGC 7**: 1 sale, newest 2026-09-14 at $24
+- **CGC 6.5**: 1 sale, newest 2026-11-19 at $20
+- **CGC 7.5**: 1 sale, newest 2026-03-27 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-05-26 at $228
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Doduo #84
 `doduo-japanese-vending-series-1-84` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -35898,9 +35903,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-06 at $62
 
 ## 2021 Pokémon Shining Fates Ditto V #SV118/SV122 Shiny Vault Holo
-`ditto-v-shining-fates-shiny-vault-sv118` · checked 2026-12-06 · eBay (3-year)
+`ditto-v-shining-fates-shiny-vault-sv118` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/a01775fc-ce52-4e02-9435-276583807c29/sold
 
-- **PSA 10**: 5 sales, newest 2026-09-12 at $125
+- **PSA 10**: 17 sales, newest 2026-12-09 at $100
+- **PSA 9**: 16 sales, newest 2026-12-07 at $38
+- **PSA 8**: 3 sales, newest 2026-09-10 at $8
+- **CGC 10**: 14 sales, newest 2026-12-06 at $55
+- **CGC 9.5**: 7 sales, newest 2026-12-08 at $33
+- **CGC 9**: 15 sales, newest 2026-11-13 at $19
+- **CGC 8.5**: 2 sales, newest 2026-07-30 at $6
+- **BGS 9.5**: 2 sales, newest 2026-10-29 at $41
+- **BGS 9**: 1 sale, newest 2026-03-13 at $16
+- **CGC Authentic**: 3 sales, newest 2026-11-20 at $145
+- **CGC Pristine 10**: 16 sales, newest 2026-10-29 at $83
 
 ## 2021 Pokémon Shining Fates Dragapult #SV062/SV122 Shiny Vault Holo
 `dragapult-shining-fates-shiny-vault-sv062` · checked 2026-12-06 · eBay (3-year)
