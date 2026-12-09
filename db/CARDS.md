@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135399 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135490 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22086,12 +22086,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-25 at $10,980
 
 ## 2002 Pokémon Skyridge Holo Beedrill #H4/165
-`beedrill-skyridge-holo-h4` · checked 2026-12-04 · Fanatics, Goldin
+`beedrill-skyridge-holo-h4` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/7f916a2b-16a2-48cb-8c9d-bfc686f741e6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $2,196
-- **PSA 8**: 2 sales, newest 2026-03-02 at $250
-- **PSA 6**: 1 sale, newest 2026-03-30 at $128
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,545
+- **PSA 10**: 14 sales, newest 2026-11-29 at $3,000
+- **PSA 9**: 16 sales, newest 2026-12-04 at $406
+- **PSA 8**: 15 sales, newest 2026-11-09 at $511
+- **PSA 7**: 2 sales, newest 2026-06-27 at $255
+- **PSA 6**: 4 sales, newest 2026-10-27 at $300
+- **PSA 4**: 1 sale, newest 2026-09-07 at $169
+- **PSA 1**: 3 sales, newest 2026-03-13 at $120
+- **CGC 10**: 5 sales, newest 2026-10-04 at $900
+- **CGC 9**: 5 sales, newest 2026-12-07 at $255
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $203
+- **CGC 8**: 2 sales, newest 2026-07-28 at $250
+- **CGC 7**: 1 sale, newest 2026-12-03 at $407
+- **BGS 9.5**: 2 sales, newest 2026-10-21 at $1,281
+- **BGS 9**: 4 sales, newest 2026-12-06 at $341
+- **CGC Pristine 10**: 6 sales, newest 2026-11-04 at $2,301
 
 ## 2002 Pokémon Skyridge Holo Crobat #H5/165
 `crobat-skyridge-holo-h5` · checked 2026-12-04 · Fanatics, Goldin
@@ -28606,9 +28617,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $1,080
 
 ## 2007 Pokémon EX Power Keepers Beldum #45 Reverse Holo
-`beldum-ex-power-keepers-reverse-holo-45` · checked 2026-12-08 · eBay
+`beldum-ex-power-keepers-reverse-holo-45` · checked 2026-12-09 · eBay, https://alt.xyz/itm/21ea1d37-99d6-4b6b-9eab-48a2bab8b065/sold
 
-- **CGC 10**: 1 sale, newest 2026-05-24 at $80
+- **PSA 9**: 5 sales, newest 2026-10-18 at $326
+- **PSA 8**: 4 sales, newest 2026-11-15 at $41
+- **PSA 6**: 2 sales, newest 2026-06-07 at $25
+- **CGC 10**: 3 sales, newest 2026-09-12 at $195
+- **CGC 8**: 1 sale, newest 2026-11-01 at $31
+- **CGC 5.5**: 1 sale, newest 2026-10-30 at $16
+- **CGC Authentic**: 1 sale, newest 2026-04-14 at $5
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $840
 
 ## 2007 Pokémon EX Power Keepers Blaziken #5 Holo
 `blaziken-ex-power-keepers-holo-5` · checked 2026-12-08 · Alt, eBay, Fanatics
