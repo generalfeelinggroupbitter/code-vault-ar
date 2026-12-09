@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 162549 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 162845 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19592,11 +19592,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-13 at $265
 
 ## 2001 Pokémon Neo Revelation Unlimited Entei #6/64 Holo
-`entei-neo-revelation-unlimited-holo-6` · checked 2026-12-03 · Fanatics
+`entei-neo-revelation-unlimited-holo-6` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/bac78bf0-8ae0-49ff-9652-5a4773d90a05/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $264
-- **PSA 7**: 1 sale, newest 2026-11-30 at $156
-- **PSA 2**: 1 sale, newest 2026-11-30 at $65
+- **PSA 10**: 3 sales, newest 2026-10-04 at $66,000
+- **PSA 9**: 15 sales, newest 2026-10-11 at $1,225
+- **PSA 8**: 16 sales, newest 2026-12-02 at $375
+- **PSA 7**: 15 sales, newest 2026-12-07 at $250
+- **PSA 6**: 14 sales, newest 2026-11-23 at $138
+- **PSA 5**: 15 sales, newest 2026-11-29 at $141
+- **PSA 4**: 13 sales, newest 2026-11-21 at $110
+- **PSA 3**: 8 sales, newest 2026-10-01 at $140
+- **PSA 2**: 3 sales, newest 2026-11-29 at $65
+- **PSA 1**: 5 sales, newest 2026-11-20 at $70
+- **CGC 10**: 4 sales, newest 2026-11-01 at $1,020
+- **CGC 9.5**: 3 sales, newest 2026-10-04 at $899
+- **CGC 9**: 14 sales, newest 2026-11-27 at $399
+- **CGC 8.5**: 10 sales, newest 2026-10-03 at $325
+- **CGC 8**: 10 sales, newest 2026-10-17 at $280
+- **CGC 7**: 4 sales, newest 2026-09-14 at $127
+- **BGS 9.5**: 3 sales, newest 2026-09-25 at $4,496
+- **BGS 9**: 5 sales, newest 2026-11-03 at $664
+- **BGS 8.5**: 4 sales, newest 2026-10-02 at $265
+- **BGS 8**: 3 sales, newest 2026-11-23 at $250
+- **CGC 3**: 1 sale, newest 2026-03-04 at $60
+- **CGC 4.5**: 1 sale, newest 2026-10-06 at $115
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $103
+- **CGC 6**: 1 sale, newest 2026-01-09 at $95
+- **CGC 6.5**: 2 sales, newest 2026-09-06 at $126
+- **CGC 7.5**: 5 sales, newest 2026-10-22 at $225
+- **CGC Authentic**: 1 sale, newest 2026-07-02 at $165
+- **PSA 8.5**: 1 sale, newest 2026-02-21 at $330
+- **PSA Authentic**: 1 sale, newest 2026-01-07 at $160
+- **SGC 4**: 2 sales, newest 2026-05-23 at $75
+- **SGC 6**: 1 sale, newest 2026-04-05 at $130
+- **SGC 7**: 1 sale, newest 2026-02-01 at $120
 
 ## 2001 Pokémon Neo Revelation Unlimited Ho-Oh #7/64 Holo
 `ho-oh-neo-revelation-unlimited-holo-7` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/57bfefef-2993-4d95-bf5e-43c4c034a4cb/sold
@@ -37101,9 +37130,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-12-03 at $76
 
 ## 2022 Pokémon Japanese VSTAR Universe Entei V #213/172 SAR
-`entei-v-sar-japanese-vstar-universe-213` · checked 2026-12-07 · -
+`entei-v-sar-japanese-vstar-universe-213` · checked 2026-12-10 · https://alt.xyz/itm/1b7568de-e278-4a77-ac17-e2487b9bf5bd/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $80
+- **PSA 10**: 16 sales, newest 2026-12-08 at $58
+- **PSA 9**: 16 sales, newest 2026-12-05 at $65
+- **PSA 8**: 4 sales, newest 2026-12-06 at $30
+- **PSA 7**: 1 sale, newest 2026-05-26 at $28
+- **CGC 10**: 16 sales, newest 2026-12-07 at $45
+- **CGC 9.5**: 7 sales, newest 2026-11-29 at $25
+- **CGC 9**: 13 sales, newest 2026-11-22 at $19
+- **CGC 8.5**: 3 sales, newest 2026-11-04 at $20
+- **CGC 8**: 2 sales, newest 2026-09-28 at $45
+- **CGC 7**: 1 sale, newest 2025-12-26 at $19
+- **BGS 10**: 5 sales, newest 2026-11-19 at $82
+- **BGS 9.5**: 12 sales, newest 2026-11-01 at $41
+- **BGS Black Label 10**: 2 sales, newest 2026-08-09 at $840
+- **CGC 7.5**: 1 sale, newest 2026-02-15 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $67
 
 ## 2022 Pokémon Japanese VSTAR Universe Gengar #048 Holo
 `gengar-japanese-vstar-universe-holo-048` · checked 2026-12-07 · -

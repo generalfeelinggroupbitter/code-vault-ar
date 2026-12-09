@@ -4023,3 +4023,5 @@ entei-japanese-neo-revelation-holo-244 | ONEREAD-DONE | 2026-12-10 | replaced 30
 entei-japanese-wind-from-the-sea-1st-edition-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 39 from Alt; pop 26 grades
 entei-japanese-wind-from-the-sea-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 40 from Alt; pop 28 grades
 entei-neo-revelation-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 157 from Alt; pop 41 grades
+entei-neo-revelation-unlimited-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 185 from Alt; pop 45 grades
+entei-v-sar-japanese-vstar-universe-213 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 115 from Alt; pop 29 grades
