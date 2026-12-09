@@ -5,7 +5,7 @@ ONE SHIFT, 55 MINUTES. Work until 53 minutes, never past 57. Minutes so far: ech
 START:  python3 db/tools/shift_start.py
         It prints ONE line: open ONE Alt tab (preview_start https://alt.xyz/browse, pass its tabId every time), wait 5 s,
         run that line in javascript_tool. Done: the machine is reading.
-        (If it prints STOP SWITCH IS ON: end the shift. If it prints WAIT: sleep 60 and run it again.)
+        (If it prints ANOTHER SHIFT IS ALREADY RUNNING: end at once, write nothing. If it prints STOP SWITCH IS ON: end the shift. If it prints WAIT: sleep 60 and run it again.)
 
 LOOP, every 3 minutes (wait with sleep 100 at most: a shell command is cut off at 2 minutes):
         cvMachine.status()   -> when done >= 8, in ITS OWN javascript call:  r = await cvMachine.take(8); r.text
