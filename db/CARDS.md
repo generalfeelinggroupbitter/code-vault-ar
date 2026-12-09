@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 150212 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 150621 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5118,24 +5118,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-07-22 at $260
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Dugtrio #51 Holo
-`dark-dugtrio-japanese-rocket-51-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`dark-dugtrio-japanese-rocket-51-holo` · checked 2026-12-09 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/d1147fd6-17c2-4916-bd4c-c0a430b673aa/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $441
-- **PSA 9**: 4 sales, newest 2026-11-30 at $89
-- **PSA 8**: 1 sale, newest 2026-11-23 at $51
-- **PSA 7**: 1 sale, newest 2026-10-26 at $24
-- **PSA 6**: 1 sale, newest 2026-11-16 at $31
-- **PSA 5**: 2 sales, newest 2026-11-09 at $34
-- PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 10**: 15 sales, newest 2026-12-06 at $435
+- **PSA 9**: 16 sales, newest 2026-11-29 at $89
+- **PSA 8**: 15 sales, newest 2026-12-04 at $40
+- **PSA 7**: 14 sales, newest 2026-11-03 at $32
+- **PSA 6**: 14 sales, newest 2026-11-29 at $27
+- **PSA 5**: 4 sales, newest 2026-11-08 at $34
+- **PSA 4**: 3 sales, newest 2026-09-29 at $35
+- **PSA 3**: 2 sales, newest 2026-10-21 at $36
 - PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 1 sale, newest 2026-12-02 at $113
-- **CGC 8.5**: 1 sale, newest 2026-12-01 at $60
-- **CGC 7**: 1 sale, newest 2026-11-29 at $46
+- **PSA 1**: 2 sales, newest 2026-05-21 at $35
+- **CGC 10**: 16 sales, newest 2026-12-03 at $165
+- **CGC 9.5**: 2 sales, newest 2026-12-03 at $140
+- **CGC 9**: 15 sales, newest 2026-12-07 at $71
+- **CGC 8.5**: 12 sales, newest 2026-12-03 at $62
+- **CGC 8**: 9 sales, newest 2026-11-22 at $47
+- **CGC 7**: 6 sales, newest 2026-11-29 at $46
+- **BGS 9.5**: 3 sales, newest 2026-08-09 at $156
+- **BGS 9**: 4 sales, newest 2026-06-28 at $35
 - Raw: *none found*
-- **CGC 7.5**: 1 sale, newest 2026-12-02 at $13
-- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $325
+- **BGS 4**: 1 sale, newest 2026-07-09 at $34
+- **BGS 6.5**: 1 sale, newest 2026-11-15 at $25
+- **BGS 7.5**: 2 sales, newest 2026-07-26 at $23
+- **CGC 3.5**: 2 sales, newest 2026-09-22 at $17
+- **CGC 4.5**: 2 sales, newest 2026-02-08 at $11
+- **CGC 5**: 3 sales, newest 2026-09-22 at $17
+- **CGC 5.5**: 1 sale, newest 2026-07-05 at $10
+- **CGC 6**: 3 sales, newest 2026-11-01 at $25
+- **CGC 6.5**: 6 sales, newest 2026-11-22 at $20
+- **CGC 7.5**: 11 sales, newest 2026-12-02 at $13
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $12
+- **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $325
+- **SGC 10**: 1 sale, newest 2026-01-29 at $108
+- **SGC 9**: 2 sales, newest 2026-08-03 at $65
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Electrode #101
 `dark-electrode-japanese-rocket-101` · checked 2026-12-04 · Fanatics Collect
@@ -22005,14 +22022,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-05 at $1,172
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Dragonite #5/110
-`dark-dragonite-legendary-collection-reverse-holo-5` · checked 2026-12-04 · Fanatics, Goldin
+`dark-dragonite-legendary-collection-reverse-holo-5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/945d672b-ccec-430e-ad23-a1727e68aa5c/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $5,640
-- **PSA 1**: 1 sale, newest 2026-03-23 at $459
-- **CGC 10**: 1 sale, newest 2026-10-26 at $12,200
-- **CGC 9.5**: 1 sale, newest 2026-09-28 at $10,370
-- **CGC 9**: 1 sale, newest 2026-06-08 at $2,563
-- **CGC 8**: 1 sale, newest 2026-11-30 at $1,350
+- **PSA 10**: 12 sales, newest 2026-11-26 at $85,560
+- **PSA 9**: 16 sales, newest 2026-11-29 at $5,640
+- **PSA 8**: 13 sales, newest 2026-12-06 at $2,275
+- **PSA 7**: 16 sales, newest 2026-12-07 at $1,805
+- **PSA 6**: 16 sales, newest 2026-12-05 at $1,450
+- **PSA 5**: 15 sales, newest 2026-11-30 at $820
+- **PSA 4**: 15 sales, newest 2026-11-28 at $820
+- **PSA 3**: 10 sales, newest 2026-12-07 at $591
+- **PSA 2**: 7 sales, newest 2026-11-23 at $495
+- **PSA 1**: 15 sales, newest 2026-10-31 at $1,375
+- **CGC 10**: 11 sales, newest 2026-12-02 at $8,300
+- **CGC 9.5**: 7 sales, newest 2026-11-07 at $12,250
+- **CGC 9**: 15 sales, newest 2026-12-01 at $2,550
+- **CGC 8.5**: 3 sales, newest 2026-09-17 at $2,578
+- **CGC 8**: 5 sales, newest 2026-11-29 at $1,350
+- **CGC 7**: 2 sales, newest 2026-03-03 at $750
+- **BGS 9.5**: 5 sales, newest 2026-10-25 at $9,900
+- **BGS 9**: 15 sales, newest 2026-11-22 at $2,900
+- **BGS 8.5**: 2 sales, newest 2026-09-24 at $4,050
+- **BGS 8**: 3 sales, newest 2026-11-19 at $1,740
+- **BGS 2.5**: 1 sale, newest 2026-10-02 at $520
+- **BGS 3.5**: 1 sale, newest 2026-05-02 at $560
+- **BGS 5.5**: 1 sale, newest 2026-10-10 at $1,050
+- **BGS 6**: 1 sale, newest 2026-08-12 at $1,050
+- **BGS 7**: 3 sales, newest 2026-07-26 at $1,176
+- **BGS 7.5**: 2 sales, newest 2026-09-23 at $1,750
+- **CGC 2**: 1 sale, newest 2026-02-17 at $267
+- **CGC 3**: 1 sale, newest 2026-11-22 at $516
+- **CGC 3.5**: 1 sale, newest 2026-03-27 at $253
+- **CGC 4.5**: 5 sales, newest 2026-11-29 at $900
+- **CGC 5**: 2 sales, newest 2026-12-05 at $880
+- **CGC 5.5**: 1 sale, newest 2026-05-31 at $720
+- **CGC 6**: 2 sales, newest 2026-10-20 at $1,750
+- **CGC 6.5**: 4 sales, newest 2026-09-27 at $1,325
+- **CGC 7.5**: 7 sales, newest 2026-11-18 at $1,304
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $630
+- **PSA 2.5**: 1 sale, newest 2026-03-18 at $376
+- **PSA 8.5**: 2 sales, newest 2026-11-15 at $4,560
+- **PSA Authentic**: 1 sale, newest 2026-10-19 at $4,850
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Persian #6/110
 `dark-persian-legendary-collection-reverse-holo-6` · checked 2026-12-04 · Fanatics, Heritage, Goldin

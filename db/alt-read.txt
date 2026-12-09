@@ -3840,3 +3840,5 @@ dark-dragonair-japanese-rocket-148 | ONEREAD-DONE | 2026-12-09 | replaced 2 sale
 dark-dragonair-legendary-collection-reverse-holo-38 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 178 from Alt; pop 46 grades
 dark-dragonite-ex-team-rocket-returns-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 180 from Alt; pop 40 grades
 dark-dragonite-japanese-rocket-149-holo | ONEREAD-DONE | 2026-12-09 | replaced 102 sales of the last 12 months with 295 from Alt; pop 50 grades
+dark-dragonite-legendary-collection-reverse-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 241 from Alt; pop 50 grades
+dark-dugtrio-japanese-rocket-51-holo | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 193 from Alt; pop 44 grades
