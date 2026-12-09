@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 152379 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 152639 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5328,30 +5328,63 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $355
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Kadabra #64
-`dark-kadabra-japanese-rocket-64` · checked 2026-12-04 · Fanatics Collect
+`dark-kadabra-japanese-rocket-64` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/f5f0ad91-4a86-490a-ab0a-8d03a80f52cf/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $276
-- **PSA 9**: 1 sale, newest 2026-10-29 at $40
+- **PSA 10**: 15 sales, newest 2026-12-06 at $280
+- **PSA 9**: 15 sales, newest 2026-11-24 at $35
+- **PSA 8**: 3 sales, newest 2026-10-27 at $35
+- **PSA 7**: 4 sales, newest 2026-10-04 at $28
+- **PSA 6**: 2 sales, newest 2026-06-07 at $32
+- **PSA 5**: 1 sale, newest 2026-04-10 at $19
+- **PSA 4**: 1 sale, newest 2026-03-21 at $12
+- **PSA 1**: 1 sale, newest 2026-09-21 at $60
+- **CGC 10**: 8 sales, newest 2026-11-19 at $65
+- **CGC 9**: 3 sales, newest 2026-11-29 at $1
+- **CGC 8.5**: 7 sales, newest 2026-11-05 at $15
+- **CGC 8**: 4 sales, newest 2026-07-28 at $11
+- **CGC 7**: 2 sales, newest 2026-11-08 at $6
+- **CGC 7.5**: 1 sale, newest 2026-03-06 at $20
+- **CGC Authentic**: 4 sales, newest 2026-05-24 at $7
+- **CGC Pristine 10**: 4 sales, newest 2026-10-27 at $133
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Machamp #68 Holo
-`dark-machamp-japanese-rocket-68-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`dark-machamp-japanese-rocket-68-holo` · checked 2026-12-10 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/0504f100-b566-414c-99c4-0fca89efe679/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-02 at $395
-- **PSA 9**: 3 sales, newest 2026-11-20 at $100
-- PSA 8: *none found*
-- **PSA 7**: 2 sales, newest 2026-12-02 at $41
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- **PSA 3**: 1 sale, newest 2026-11-30 at $31
-- **PSA 2**: 1 sale, newest 2026-11-23 at $30
+- **PSA 10**: 17 sales, newest 2026-12-06 at $666
+- **PSA 9**: 17 sales, newest 2026-12-06 at $105
+- **PSA 8**: 15 sales, newest 2026-12-08 at $46
+- **PSA 7**: 16 sales, newest 2026-12-02 at $41
+- **PSA 6**: 15 sales, newest 2026-11-08 at $33
+- **PSA 5**: 5 sales, newest 2026-10-04 at $35
+- **PSA 4**: 3 sales, newest 2026-07-27 at $35
+- **PSA 3**: 3 sales, newest 2026-09-29 at $65
+- **PSA 2**: 3 sales, newest 2026-11-23 at $30
 - **PSA 1**: 1 sale, newest 2026-11-23 at $70
-- **CGC 9**: 2 sales, newest 2026-11-30 at $62
-- **CGC 7**: 1 sale, newest 2026-11-29 at $20
+- **CGC 10**: 10 sales, newest 2026-08-02 at $203
+- **CGC 9.5**: 1 sale, newest 2026-01-31 at $59
+- **CGC 9**: 16 sales, newest 2026-12-07 at $95
+- **CGC 8.5**: 16 sales, newest 2026-11-26 at $77
+- **CGC 8**: 13 sales, newest 2026-12-03 at $40
+- **CGC 7**: 10 sales, newest 2026-11-29 at $20
+- **BGS 9.5**: 2 sales, newest 2026-06-16 at $150
+- **BGS 9**: 7 sales, newest 2026-11-09 at $108
+- **BGS 8.5**: 2 sales, newest 2026-08-09 at $40
 - Raw: *none found*
+- **BGS 7**: 1 sale, newest 2026-07-05 at $31
+- **BGS 7.5**: 1 sale, newest 2026-05-30 at $69
 - **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $450
-- **CGC 6.5**: 2 sales, newest 2026-11-29 at $19
-- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $575
+- **CGC 4**: 2 sales, newest 2026-02-14 at $20
+- **CGC 4.5**: 2 sales, newest 2026-10-29 at $38
+- **CGC 5**: 3 sales, newest 2026-10-18 at $26
+- **CGC 5.5**: 5 sales, newest 2026-11-08 at $14
+- **CGC 6**: 2 sales, newest 2026-07-23 at $18
+- **CGC 6.5**: 7 sales, newest 2026-11-29 at $19
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $30
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-11-19 at $575
+- **PSA Authentic**: 1 sale, newest 2026-05-09 at $710
+- **SGC 7**: 1 sale, newest 2026-11-17 at $47
+- **SGC 9**: 1 sale, newest 2026-07-02 at $70
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Machoke #67
 `dark-machoke-japanese-rocket-67` · checked 2026-12-04 · Fanatics Collect
