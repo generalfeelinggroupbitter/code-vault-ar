@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 142905 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 143183 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20071,13 +20071,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-08 at $1,527
 
 ## 2002 Pokémon Expedition Reverse Holo Charizard #6/165
-`charizard-expedition-reverse-holo-6` · checked 2026-12-04 · Fanatics, Goldin
+`charizard-expedition-reverse-holo-6` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/fae4a3f1-16e6-4a90-afaa-c5e10033faac/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-18 at $10,370
-- **PSA 9**: 2 sales, newest 2026-04-27 at $806
-- **PSA 7**: 1 sale, newest 2026-11-16 at $195
-- **PSA 6**: 1 sale, newest 2024-02-23 at $93
-- **CGC 9**: 1 sale, newest 2026-11-30 at $720
+- **PSA 10**: 11 sales, newest 2026-11-15 at $9,000
+- **PSA 9**: 17 sales, newest 2026-12-06 at $978
+- **PSA 8**: 16 sales, newest 2026-12-06 at $560
+- **PSA 7**: 13 sales, newest 2026-10-13 at $765
+- **PSA 6**: 11 sales, newest 2026-12-02 at $300
+- **PSA 5**: 5 sales, newest 2026-11-12 at $340
+- **PSA 4**: 2 sales, newest 2026-06-13 at $114
+- **PSA 3**: 1 sale, newest 2026-05-22 at $65
+- **PSA 2**: 1 sale, newest 2026-11-20 at $183
+- **PSA 1**: 13 sales, newest 2026-12-02 at $235
+- **CGC 10**: 5 sales, newest 2026-09-29 at $3,700
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $725
+- **CGC 9**: 8 sales, newest 2026-12-01 at $915
+- **CGC 8.5**: 2 sales, newest 2026-05-06 at $450
+- **CGC 8**: 4 sales, newest 2026-10-28 at $505
+- **BGS 9.5**: 1 sale, newest 2026-07-19 at $895
+- **BGS 9**: 2 sales, newest 2026-05-10 at $1,075
+- **BGS 8.5**: 1 sale, newest 2026-02-09 at $208
+- **CGC 3**: 1 sale, newest 2026-05-09 at $288
+- **CGC 3.5**: 1 sale, newest 2026-09-01 at $153
+- **CGC 5**: 2 sales, newest 2026-10-11 at $275
+- **CGC 5.5**: 1 sale, newest 2026-12-08 at $181
+- **CGC 6.5**: 3 sales, newest 2026-09-20 at $300
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $276
+- **PSA 1.5**: 1 sale, newest 2026-11-29 at $320
+- **PSA 8.5**: 1 sale, newest 2026-10-07 at $1,500
 
 ## 2002 Pokémon Expedition Reverse Holo Charmander #97/165
 `charmander-expedition-reverse-holo-97` · checked 2026-12-04 · Fanatics, Goldin
@@ -32999,16 +33020,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-11-01 at $74
 
 ## 2019 Pokémon Hidden Fates Charizard GX #SV49/SV94 Shiny Vault Holo
-`charizard-gx-hidden-fates-shiny-vault-sv49` · checked 2026-12-06 · eBay (3-year), Fanatics sales history, Goldin
+`charizard-gx-hidden-fates-shiny-vault-sv49` · checked 2026-12-09 · eBay (3-year), Fanatics sales history, Goldin, https://alt.xyz/itm/f8b4a0e5-637f-40b8-9068-12f3b30beea1/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-16 at $1,170
-- **PSA 9**: 6 sales, newest 2026-10-21 at $645
-- **CGC 10**: 2 sales, newest 2026-11-16 at $690
-- **BGS 10**: 1 sale, newest 2022-04-11 at $1,200
-- **BGS 9.5**: 2 sales, newest 2024-07-21 at $378
-- **BGS 9**: 2 sales, newest 2026-12-05 at $650
-- **BGS 10 Black Label**: 1 sale, newest 2026-11-02 at $6,300
-- **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $1,110
+- **PSA 10**: 20 sales, newest 2026-12-04 at $1,525
+- **PSA 9**: 18 sales, newest 2026-12-05 at $620
+- **PSA 8**: 16 sales, newest 2026-12-08 at $460
+- **PSA 7**: 2 sales, newest 2026-05-27 at $600
+- **PSA 5**: 1 sale, newest 2026-03-20 at $275
+- **PSA 4**: 2 sales, newest 2026-09-15 at $310
+- **PSA 3**: 1 sale, newest 2026-11-09 at $410
+- **PSA 1**: 3 sales, newest 2026-11-22 at $288
+- **CGC 10**: 15 sales, newest 2026-11-20 at $593
+- **CGC 9.5**: 9 sales, newest 2026-12-05 at $550
+- **CGC 9**: 15 sales, newest 2026-11-19 at $426
+- **CGC 8.5**: 4 sales, newest 2026-08-03 at $575
+- **CGC 7**: 1 sale, newest 2026-04-04 at $453
+- **BGS 10**: 17 sales, newest 2026-12-05 at $1,428
+- **BGS 9.5**: 17 sales, newest 2026-12-07 at $655
+- **BGS 9**: 15 sales, newest 2026-12-05 at $650
+- **BGS 8.5**: 2 sales, newest 2026-10-11 at $530
+- **BGS Black Label 10**: 13 sales, newest 2026-11-19 at $5,400
+- **CGC 1**: 1 sale, newest 2026-10-06 at $350
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $420
+- **CGC Pristine 10**: 14 sales, newest 2026-11-22 at $1,110
+- **SGC 10**: 1 sale, newest 2026-03-03 at $900
+- **SGC 9.5**: 1 sale, newest 2026-01-28 at $457
 
 ## 2019 Pokémon Hidden Fates Charmander #SV6/SV94 Shiny Vault Holo
 `charmander-hidden-fates-shiny-vault-sv6` · checked 2026-12-06 · Fanatics sales history

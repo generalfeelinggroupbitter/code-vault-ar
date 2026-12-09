@@ -3717,3 +3717,5 @@ charizard-ex-sv-black-star-promo-161-holo | ONEREAD-DONE | 2026-12-09 | replaced
 charizard-ex-sv-black-star-promo-196-holo | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 159 from Alt; pop 25 grades
 charizard-expedition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 10 sales of the last 12 months with 278 from Alt; pop 52 grades
 charizard-expedition-reverse-holo-40 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 113 from Alt; pop 39 grades
+charizard-expedition-reverse-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 124 from Alt; pop 45 grades
+charizard-gx-hidden-fates-shiny-vault-sv49 | ONEREAD-DONE | 2026-12-09 | replaced 20 sales of the last 12 months with 178 from Alt; pop 42 grades
