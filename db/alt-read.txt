@@ -3424,3 +3424,8 @@ clefable-jungle-unlimited-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales 
 hitmonlee-fossil-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 12 sales of the last 12 months with 210 from Alt; pop 43 grades
 aerodactyl-fossil-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 206 from Alt; pop 44 grades
 muk-fossil-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 177 from Alt; pop 37 grades
+hypno-japanese-fossil-97-holo | ONEREAD-DONE | 2026-12-09 | replaced 16 sales of the last 12 months with 184 from Alt; pop 46 grades
+muk-japanese-fossil-89-holo | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 162 from Alt; pop 41 grades
+raichu-fossil-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 266 from Alt; pop 52 grades
+gyarados-base-set-2-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 193 from Alt; pop 49 grades
+zapdos-base-set-2-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 195 from Alt; pop 35 grades
