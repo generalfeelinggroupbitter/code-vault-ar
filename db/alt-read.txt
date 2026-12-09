@@ -3685,3 +3685,5 @@ butterfree-japanese-neo-discovery-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced
 butterfree-japanese-southern-islands-12 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 93 from Alt; pop 29 grades
 butterfree-legendary-collection-reverse-holo-21 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 134 from Alt; pop 33 grades
 cacnea-ex-crystal-guardians-reverse-holo-47 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 57 from Alt; pop 20 grades
+cacturne-ex-ex-emerald-holo-91 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 56 from Alt; pop 31 grades
+cacturne-ex-power-keepers-reverse-holo-27 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 25 from Alt; pop 22 grades

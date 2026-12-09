@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 139701 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 139777 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25444,10 +25444,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-02-22 at $170
 
 ## 2005 Pokémon EX Emerald Cacturne ex #91 Holo
-`cacturne-ex-ex-emerald-holo-91` · checked 2026-12-08 · eBay
+`cacturne-ex-ex-emerald-holo-91` · checked 2026-12-09 · eBay, https://alt.xyz/itm/53d476ea-42d4-47e0-a8f1-8df039df727b/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $420
-- **PSA 8**: 1 sale, newest 2026-03-01 at $114
+- **PSA 9**: 17 sales, newest 2026-11-29 at $420
+- **PSA 8**: 15 sales, newest 2026-11-30 at $300
+- **PSA 7**: 4 sales, newest 2026-10-16 at $310
+- **PSA 6**: 1 sale, newest 2026-10-08 at $180
+- **PSA 5**: 1 sale, newest 2026-01-10 at $70
+- **PSA 4**: 2 sales, newest 2026-05-02 at $60
+- **PSA 3**: 1 sale, newest 2026-11-18 at $101
+- **PSA 1**: 2 sales, newest 2026-11-09 at $103
+- **CGC 10**: 1 sale, newest 2026-11-01 at $630
+- **CGC 9.5**: 4 sales, newest 2026-09-29 at $410
+- **CGC 9**: 1 sale, newest 2026-05-04 at $252
+- **CGC 8.5**: 3 sales, newest 2026-10-14 at $244
+- **BGS 9.5**: 1 sale, newest 2026-03-14 at $690
+- **BGS 9**: 1 sale, newest 2026-10-04 at $475
+- **CGC 5.5**: 1 sale, newest 2026-12-02 at $50
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $29
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $2,760
 
 ## 2005 Pokémon EX Emerald Camerupt ex #92 Holo
 `camerupt-ex-ex-emerald-holo-92` · checked 2026-12-08 · eBay
@@ -29267,10 +29282,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-30 at $139
 
 ## 2007 Pokémon EX Power Keepers Cacturne #27 Reverse Holo
-`cacturne-ex-power-keepers-reverse-holo-27` · checked 2026-12-08 · Fanatics
+`cacturne-ex-power-keepers-reverse-holo-27` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/4751e1dc-4058-4d0a-9738-ee785fa14072/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $2,070
-- **CGC 9**: 1 sale, newest 2026-11-30 at $96
+- **PSA 10**: 2 sales, newest 2026-11-22 at $2,070
+- **PSA 9**: 3 sales, newest 2026-06-11 at $110
+- **PSA 8**: 5 sales, newest 2026-12-04 at $91
+- **PSA 7**: 2 sales, newest 2026-11-04 at $50
+- **CGC 10**: 3 sales, newest 2026-09-27 at $178
+- **CGC 9.5**: 2 sales, newest 2026-07-19 at $31
+- **CGC 9**: 5 sales, newest 2026-11-29 at $96
+- **CGC 8.5**: 2 sales, newest 2026-04-14 at $23
+- **CGC 8**: 1 sale, newest 2026-08-02 at $30
 
 ## 2007 Pokémon EX Power Keepers Carvanha #47 Reverse Holo
 `carvanha-ex-power-keepers-reverse-holo-47` · checked 2026-12-08 · eBay
