@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 153454 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 153579 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5464,9 +5464,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-27 at $196
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Primeape #57
-`dark-primeape-japanese-rocket-57` · checked 2026-12-04 · Fanatics Collect
+`dark-primeape-japanese-rocket-57` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/e90ed744-1e8a-44a4-8767-28bf9be1618a/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $276
+- **CGC 10**: 6 sales, newest 2026-09-17 at $42
+- **CGC 9.5**: 3 sales, newest 2026-09-11 at $25
+- **CGC 9**: 2 sales, newest 2026-11-08 at $12
+- **CGC 8.5**: 4 sales, newest 2026-05-31 at $11
+- **CGC 3.5**: 1 sale, newest 2025-12-21 at $7
+- **CGC 5.5**: 1 sale, newest 2026-10-04 at $4
+- **CGC 6.5**: 1 sale, newest 2026-09-12 at $12
+- **CGC 7.5**: 2 sales, newest 2026-09-14 at $19
+- **CGC Authentic**: 7 sales, newest 2026-05-10 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-05-17 at $132
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Rapidash #78
 `dark-rapidash-japanese-rocket-78` · checked 2026-12-04 · Fanatics Collect
@@ -23189,11 +23198,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-09 at $126
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Porygon2 #8/105 Holo
-`dark-porygon2-neo-destiny-unlimited-holo-8` · checked 2026-12-04 · Fanatics, Goldin
+`dark-porygon2-neo-destiny-unlimited-holo-8` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/0328cdcb-7787-46f7-b438-ce9ac2058e94/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $2,640
-- **PSA 9**: 1 sale, newest 2024-04-12 at $100
-- **PSA 6**: 1 sale, newest 2023-12-29 at $17
+- **PSA 10**: 17 sales, newest 2026-11-26 at $23,400
+- **PSA 9**: 13 sales, newest 2026-09-24 at $170
+- **PSA 8**: 15 sales, newest 2026-11-11 at $153
+- **PSA 7**: 11 sales, newest 2026-11-15 at $96
+- **PSA 6**: 7 sales, newest 2026-11-25 at $72
+- **PSA 5**: 3 sales, newest 2026-07-09 at $65
+- **PSA 3**: 1 sale, newest 2026-07-20 at $45
+- **PSA 2**: 1 sale, newest 2026-04-20 at $23
+- **CGC 10**: 3 sales, newest 2026-07-05 at $475
+- **CGC 9.5**: 1 sale, newest 2026-02-09 at $115
+- **CGC 9**: 10 sales, newest 2026-10-19 at $200
+- **CGC 8.5**: 3 sales, newest 2026-10-22 at $150
+- **CGC 8**: 7 sales, newest 2026-11-21 at $86
+- **CGC 7**: 2 sales, newest 2026-08-16 at $65
+- **BGS 8**: 2 sales, newest 2026-02-02 at $40
+- **CGC 5**: 1 sale, newest 2026-11-01 at $51
+- **CGC 6**: 2 sales, newest 2026-09-20 at $40
+- **CGC 7.5**: 2 sales, newest 2026-05-16 at $70
+- **PSA 8.5**: 1 sale, newest 2026-07-08 at $170
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Scizor #9/105 Holo
 `dark-scizor-neo-destiny-unlimited-holo-9` · checked 2026-12-04 · Fanatics, Goldin
