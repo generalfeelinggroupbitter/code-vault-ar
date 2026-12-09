@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172238 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172305 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25143,10 +25143,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-18 at $1,000
 
 ## 2002 Pokémon Skyridge Reverse Holo Golbat #60/165
-`golbat-skyridge-reverse-holo-60` · checked 2026-12-04 · Fanatics, Goldin
+`golbat-skyridge-reverse-holo-60` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/6c63c2f1-d869-4633-8bc2-3c30ea765b17/sold
 
-- **PSA 10**: 1 sale, newest 2023-05-26 at $100
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $252
+- **PSA 10**: 4 sales, newest 2026-10-29 at $2,490
+- **PSA 9**: 7 sales, newest 2026-11-02 at $536
+- **PSA 8**: 3 sales, newest 2026-11-02 at $305
+- **PSA 7**: 1 sale, newest 2026-11-15 at $203
+- **PSA 6**: 1 sale, newest 2026-09-20 at $310
+- **PSA 1**: 1 sale, newest 2026-09-06 at $220
+- **CGC 10**: 2 sales, newest 2026-11-19 at $420
+- **CGC 9.5**: 1 sale, newest 2026-08-23 at $396
+- **CGC 9**: 3 sales, newest 2026-10-15 at $405
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $252
+- **CGC 8**: 2 sales, newest 2026-09-13 at $360
+- **BGS 9**: 2 sales, newest 2026-11-03 at $510
+- **BGS 7.5**: 1 sale, newest 2026-07-18 at $280
+- **CGC Pristine 10**: 1 sale, newest 2026-01-22 at $350
 
 ## 2002 Pokémon Skyridge Reverse Holo Growlithe #62/165
 `growlithe-skyridge-reverse-holo-62` · checked 2026-12-04 · Fanatics
@@ -28031,9 +28043,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-07 at $3,500
 
 ## 2005 Pokémon EX Delta Species Golbat #43 Reverse Holo
-`golbat-ex-delta-species-reverse-holo-43` · checked 2026-12-06 · Fanatics
+`golbat-ex-delta-species-reverse-holo-43` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/821a86d1-98ac-40cd-9886-1285305f7276/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-09 at $276
+- **PSA 10**: 8 sales, newest 2026-10-29 at $2,600
+- **PSA 9**: 11 sales, newest 2026-11-15 at $324
+- **PSA 8**: 7 sales, newest 2026-11-08 at $276
+- **PSA 7**: 3 sales, newest 2026-10-23 at $130
+- **PSA 5**: 1 sale, newest 2026-06-14 at $25
+- **CGC 10**: 3 sales, newest 2026-05-31 at $210
+- **CGC 9**: 3 sales, newest 2026-08-02 at $38
+- **CGC 8.5**: 2 sales, newest 2026-09-22 at $73
+- **CGC 7.5**: 1 sale, newest 2026-06-07 at $28
 
 ## 2005 Pokémon EX Delta Species Groudon #111 Gold Star
 `groudon-ex-delta-species-gold-star-111` · checked 2026-12-07 · eBay

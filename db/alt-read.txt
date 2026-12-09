@@ -4176,3 +4176,5 @@ glalie-ex-power-keepers-reverse-holo-30 | ONEREAD-DONE | 2026-12-10 | replaced 3
 glameow-great-encounters-reverse-holo-68 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 6 from Alt; pop 14 grades
 gloom-aquapolis-reverse-holo-49 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 14 from Alt; pop 20 grades
 gloom-ex-holon-phantoms-reverse-holo-42 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 19 from Alt; pop 19 grades
+golbat-ex-delta-species-reverse-holo-43 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 39 from Alt; pop 19 grades
+golbat-skyridge-reverse-holo-60 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 30 from Alt; pop 20 grades
