@@ -23,61 +23,217 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-09",
  "sales": [
   {
    "d": "2026-11-28",
    "g": "PSA 8",
-   "usd": 1725.0,
-   "v": "Alt (auction)"
+   "usd": 1725,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-26",
    "g": "PSA 10",
-   "usd": 6610.0,
-   "v": "Alt (auction)"
+   "usd": 6610,
+   "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-11-23",
+   "d": "2026-11-22",
    "g": "PSA 8",
-   "usd": 2340.0,
-   "v": "Fanatics Collect (auction)"
+   "usd": 2340,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-26",
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 6360,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 7216,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 8470,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
    "g": "PSA 9",
-   "usd": 2760.0,
-   "v": "Fanatics Collect (auction)"
+   "usd": 2760,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-03-28",
+   "d": "2026-10-15",
    "g": "PSA 10",
-   "usd": 9750.0,
-   "v": "eBay (fixed price)"
+   "usd": 9476,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-02-11",
+   "d": "2026-10-07",
    "g": "PSA 10",
-   "usd": 4649.0,
-   "v": "eBay (auction)"
+   "usd": 9601,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-02-11",
+   "d": "2026-10-06",
    "g": "PSA 10",
-   "usd": 3600.0,
-   "v": "eBay (fixed price)"
+   "usd": 9999,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2025-12-19",
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 9312,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 3050,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 9000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 8",
+   "usd": 1490,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 8400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 9",
+   "usd": 2640,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-12",
+   "g": "PSA 10",
+   "usd": 8888,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "PSA 9",
+   "usd": 3400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 8",
+   "usd": 1325,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 9",
+   "usd": 3500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 10",
+   "usd": 9000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-11",
+   "g": "PSA 10",
+   "usd": 9485,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 6855,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "BGS 10",
+   "usd": 9000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 10",
+   "usd": 7800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 9",
+   "usd": 2100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "BGS 10",
+   "usd": 8600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 9",
+   "usd": 3200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 9",
+   "usd": 1625,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 8",
+   "usd": 1050,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "PSA 8",
+   "usd": 1200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 9",
+   "usd": 1680,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "PSA 8",
+   "usd": 1200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "BGS 5",
+   "usd": 455,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-18",
    "g": "PSA 7",
-   "usd": 590.0,
-   "v": "Goldin (auction)"
-  },
-  {
-   "d": "2025-12-13",
-   "g": "PSA 10",
-   "usd": 3125.0,
-   "v": "Heritage (auction)"
+   "usd": 590,
+   "v": "Alt-reported Goldin (auction)"
   },
   {
    "d": "2025-11-12",
@@ -132,6 +288,75 @@
   [
    "Collector note",
    "Packs were sold only through Pokémon Center Online, ten cards each with one holo, in clear plastic with a barcoded cover card instead of foil. Collector forum posters say the barcode digits reveal which holo is inside a sealed pack."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/210953f0-38a7-4f0f-adcd-af2922abcc65/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   337
+  ],
+  [
+   "PSA 9",
+   133
+  ],
+  [
+   "PSA 8.5",
+   2
+  ],
+  [
+   "PSA 8",
+   64
+  ],
+  [
+   "PSA 7",
+   30
+  ],
+  [
+   "PSA 6",
+   11
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   7
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "BGS 10",
+   3
+  ],
+  [
+   "BGS 9.5",
+   11
+  ],
+  [
+   "BGS 9",
+   7
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "BGS 5",
+   1
   ]
  ]
 }

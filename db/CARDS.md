@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 148985 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 149033 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18044,12 +18044,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $3,240
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Dark Charizard #42 Holo
-`dark-charizard-japanese-web-1st-edition-holo-42` · checked 2026-12-05 · -
+`dark-charizard-japanese-web-1st-edition-holo-42` · checked 2026-12-09 · https://alt.xyz/itm/210953f0-38a7-4f0f-adcd-af2922abcc65/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-26 at $6,610
-- **PSA 9**: 3 sales, newest 2026-10-26 at $2,760
-- **PSA 8**: 2 sales, newest 2026-11-28 at $1,725
-- **PSA 7**: 1 sale, newest 2025-12-19 at $590
+- **PSA 10**: 19 sales, newest 2026-11-26 at $6,610
+- **PSA 9**: 11 sales, newest 2026-10-25 at $2,760
+- **PSA 8**: 7 sales, newest 2026-11-28 at $1,725
+- **PSA 7**: 1 sale, newest 2025-12-18 at $590
+- **BGS 10**: 2 sales, newest 2026-08-09 at $9,000
+- **BGS 5**: 1 sale, newest 2026-01-18 at $455
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Dark Venusaur #41 Holo
 `dark-venusaur-japanese-web-1st-edition-holo-41` · checked 2026-12-05 · -
@@ -18110,10 +18112,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-08 at $1,050
 
 ## 2001 Pokémon Japanese Web Series Dark Charizard #42 Holo
-`dark-charizard-japanese-web-holo-42` · checked 2026-12-05 · -
+`dark-charizard-japanese-web-holo-42` · checked 2026-12-09 · https://alt.xyz/itm/2bbe24c1-7ed3-4791-8f78-381eedb7b234/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-02 at $8,100
-- **PSA 9**: 4 sales, newest 2026-11-24 at $2,740
+- **PSA 10**: 20 sales, newest 2026-11-19 at $6,878
+- **PSA 9**: 7 sales, newest 2026-11-24 at $2,740
+- **PSA 8**: 1 sale, newest 2025-12-30 at $800
+- **PSA 7**: 2 sales, newest 2026-07-19 at $1,925
+- **PSA 5**: 2 sales, newest 2026-09-02 at $1,250
+- **BGS 9**: 1 sale, newest 2026-10-15 at $2,400
 
 ## 2001 Pokémon Japanese Web Series Dark Venusaur #41 Holo
 `dark-venusaur-japanese-web-holo-41` · checked 2026-12-05 · -

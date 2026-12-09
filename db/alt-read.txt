@@ -3828,3 +3828,5 @@ crystal-kabutops-skyridge-holo-150 | MACHINE-FAIL | 2026-12-09 | no exact match 
 crystal-kingdra-aquapolis-holo-148 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2003 Pokemon Aquapolis Holo Kingdra #148 (x3)
 crystal-lugia-aquapolis-holo-149 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2026 Pokemon 30th Celebration Classic Collection Confetti Holo Lugia #149 (x3)
 crystal-nidoking-aquapolis-holo-150 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2003 Pokemon Aquapolis Holo Nidoking #150 (x3)
+dark-charizard-japanese-web-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 35 from Alt; pop 16 grades
+dark-charizard-japanese-web-holo-42 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 27 from Alt; pop 26 grades
