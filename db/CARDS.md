@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 134224 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 134532 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20907,13 +20907,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2026-11-29 at $900
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Articuno #2/110
-`articuno-legendary-collection-reverse-holo-2` · checked 2026-12-04 · Fanatics, Goldin
+`articuno-legendary-collection-reverse-holo-2` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/18074700-c105-40e4-beae-c09ed41cf2e4/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $2,520
-- **CGC 8.5**: 1 sale, newest 2026-10-05 at $1,830
-- **BGS 9.5**: 1 sale, newest 2026-05-25 at $4,335
-- **CGC 4**: 1 sale, newest 2026-11-30 at $252
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $9,217
+- **PSA 10**: 15 sales, newest 2026-11-04 at $17,300
+- **PSA 9**: 17 sales, newest 2026-12-06 at $1,936
+- **PSA 8**: 16 sales, newest 2026-12-07 at $1,250
+- **PSA 7**: 14 sales, newest 2026-12-07 at $700
+- **PSA 6**: 15 sales, newest 2026-11-29 at $910
+- **PSA 5**: 14 sales, newest 2026-12-03 at $404
+- **PSA 4**: 4 sales, newest 2026-09-24 at $450
+- **PSA 3**: 2 sales, newest 2026-05-28 at $255
+- **PSA 2**: 4 sales, newest 2026-09-23 at $300
+- **PSA 1**: 14 sales, newest 2026-11-28 at $421
+- **CGC 10**: 14 sales, newest 2026-12-08 at $4,000
+- **CGC 9.5**: 3 sales, newest 2026-10-16 at $3,800
+- **CGC 9**: 12 sales, newest 2026-11-25 at $1,425
+- **CGC 8.5**: 13 sales, newest 2026-11-27 at $780
+- **CGC 8**: 2 sales, newest 2026-03-08 at $340
+- **CGC 7**: 3 sales, newest 2026-12-02 at $700
+- **BGS 9.5**: 6 sales, newest 2026-10-15 at $9,709
+- **BGS 9**: 4 sales, newest 2026-11-08 at $2,850
+- **BGS 8.5**: 6 sales, newest 2026-09-26 at $1,999
+- **BGS 8**: 2 sales, newest 2026-11-07 at $910
+- **CGC 3**: 1 sale, newest 2026-10-16 at $350
+- **CGC 3.5**: 2 sales, newest 2026-11-18 at $235
+- **CGC 4**: 1 sale, newest 2026-11-29 at $252
+- **CGC 4.5**: 1 sale, newest 2026-11-06 at $365
+- **CGC 5.5**: 5 sales, newest 2026-11-27 at $252
+- **CGC 6**: 2 sales, newest 2026-11-11 at $500
+- **CGC 6.5**: 3 sales, newest 2026-09-27 at $689
+- **CGC 7.5**: 6 sales, newest 2026-10-19 at $840
+- **CGC Pristine 10**: 2 sales, newest 2026-06-17 at $9,217
+- **SGC 7**: 1 sale, newest 2026-10-04 at $1,100
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Beedrill #20/110
 `beedrill-legendary-collection-reverse-holo-20` · checked 2026-12-04 · Fanatics, Heritage, Goldin
@@ -21979,13 +22004,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-05 at $1,651
 
 ## 2002 Pokémon Skyridge Holo Articuno #H3/165
-`articuno-skyridge-holo-h3` · checked 2026-12-04 · Fanatics, Goldin
+`articuno-skyridge-holo-h3` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/d8fd9e5e-1173-4f1b-ae02-ad3d8b38c23f/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $8,845
-- **PSA 8**: 1 sale, newest 2026-03-02 at $732
-- **PSA 7**: 1 sale, newest 2026-11-30 at $870
-- **PSA 5**: 1 sale, newest 2023-12-22 at $92
-- **CGC Pristine 10**: 2 sales, newest 2026-10-26 at $10,980
+- **PSA 10**: 17 sales, newest 2026-11-29 at $9,560
+- **PSA 9**: 15 sales, newest 2026-11-26 at $1,711
+- **PSA 8**: 16 sales, newest 2026-11-29 at $1,425
+- **PSA 7**: 6 sales, newest 2026-11-29 at $870
+- **PSA 6**: 9 sales, newest 2026-10-18 at $1,360
+- **PSA 5**: 4 sales, newest 2026-12-07 at $662
+- **PSA 4**: 1 sale, newest 2026-06-07 at $350
+- **PSA 2**: 1 sale, newest 2026-12-03 at $500
+- **PSA 1**: 6 sales, newest 2026-08-20 at $337
+- **CGC 10**: 11 sales, newest 2026-11-19 at $2,295
+- **CGC 9.5**: 1 sale, newest 2026-01-19 at $611
+- **CGC 9**: 2 sales, newest 2026-09-23 at $1,500
+- **CGC 8.5**: 1 sale, newest 2026-10-28 at $1,425
+- **CGC 8**: 1 sale, newest 2026-09-25 at $1,000
+- **BGS 9.5**: 6 sales, newest 2026-11-11 at $2,550
+- **BGS 9**: 10 sales, newest 2026-10-05 at $2,279
+- **BGS 8.5**: 4 sales, newest 2026-11-08 at $906
+- **BGS 8**: 1 sale, newest 2026-11-26 at $1,000
+- **BGS 7**: 1 sale, newest 2026-11-24 at $949
+- **CGC 5.5**: 1 sale, newest 2025-12-14 at $360
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $780
+- **CGC Pristine 10**: 5 sales, newest 2026-10-25 at $10,980
 
 ## 2002 Pokémon Skyridge Holo Beedrill #H4/165
 `beedrill-skyridge-holo-h4` · checked 2026-12-04 · Fanatics, Goldin

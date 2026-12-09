@@ -3597,3 +3597,5 @@ articuno-japanese-mysterious-mountains-1st-edition-holo-31 | ONEREAD-DONE | 2026
 articuno-japanese-mysterious-mountains-holo-31 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 1 from Alt; pop 7 grades
 articuno-japanese-vending-series-2-144 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 102 from Alt; pop 31 grades
 articuno-japanese-web-holo-45 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 24 from Alt; pop 16 grades
+articuno-legendary-collection-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 203 from Alt; pop 41 grades
+articuno-skyridge-holo-h3 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 118 from Alt; pop 39 grades
