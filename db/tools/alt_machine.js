@@ -113,8 +113,17 @@
           // Neo Genesis Heracross 214 Holo") while "heracross 214 japanese" finds it at once. An empty result is a bad wording, not Alt
           // resting: go straight to the next wording, and try a SHORT one (the card's own words + number) second.
           const short = [...wn.words, wn.num || "", wn.japanese ? "japanese" : ""].join(" ").replace(/\s+/g, " ").trim();
+          // 16:05 (owner: "fix the terms the Miners search with"): Alt files sets under its own names, so the FIRST search is just the
+          // Pokemon's name + number (+ "japanese"), e.g. "arcanine 17 japanese": the 17-card check found every card this way. The matcher
+          // still checks the set, edition and holo on the result, so the short search can't save a wrong card.
+          const pokeOf = (nm) => { const [pre, post = ""] = nm.split("#"); const after = post.replace(/^\S+/, "").replace(/[,(].*$/, "").replace(/\b(holo|reverse|1st|edition|unlimited|sar|ar|alt|art|full|secret|rare)\b.*$/i, "").trim();
+            let w = ((/^\d{4} /.test(nm) && !/promos?\s*$/i.test(pre.trim())) || !after ? pre.replace(/(\s+(holo|reverse|1st|edition|unlimited))+\s*$/i, "") : after).replace(/\(.*?\)/g, " ").replace(/[^A-Za-z0-9' .-]/g, " ").trim().split(/\s+/);
+            const tail = []; if (/^(ex|v|gx|vmax|vstar|lv\.?x?|star)$/i.test(w[w.length - 1] || "")) tail.unshift(w.pop());
+            const name = [w.pop()]; if (w.length && (/(dark|light|shining|crystal|mega|alolan|galarian|hisuian|paldean|radiant|team|rocket's|'s)$/i.test(w[w.length - 1]))) name.unshift(w.pop());
+            return [...name, ...tail].join(" "); };
+          const named = c.n && c.n.includes("#") ? [pokeOf(c.n), wn.num || "", wn.japanese ? "japanese" : ""].join(" ").replace(/\s+/g, " ").trim() : "";
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
-          else for (const q of [c.n || c.q, short, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
+          else for (const q of [named, short, c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k)) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
               url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
               if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { seen = []; continue; } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
