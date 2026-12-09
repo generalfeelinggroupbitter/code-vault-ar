@@ -3844,3 +3844,5 @@ dark-dragonite-legendary-collection-reverse-holo-5 | ONEREAD-DONE | 2026-12-09 |
 dark-dugtrio-japanese-rocket-51-holo | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 193 from Alt; pop 44 grades
 dark-electrode-ex-team-rocket-returns-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 63 from Alt; pop 26 grades
 dark-espeon-japanese-neo-destiny-holo-196 | ONEREAD-DONE | 2026-12-09 | replaced 44 sales of the last 12 months with 190 from Alt; pop 44 grades
+dark-espeon-neo-destiny-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 106 from Alt; pop 39 grades
+dark-espeon-neo-destiny-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 188 from Alt; pop 47 grades

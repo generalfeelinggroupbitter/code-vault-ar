@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 150830 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 151114 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22538,11 +22538,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-18 at $405
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Espeon #4/105 Holo
-`dark-espeon-neo-destiny-1st-edition-holo-4` · checked 2026-12-04 · Fanatics, Goldin
+`dark-espeon-neo-destiny-1st-edition-holo-4` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/fcf2fbce-38c2-43cb-8613-d46ccfae8600/sold
 
-- **PSA 10**: 1 sale, newest 2026-04-20 at $27,755
-- **PSA 9**: 1 sale, newest 2026-11-30 at $2,400
-- **PSA 8**: 2 sales, newest 2026-11-23 at $1,200
+- **PSA 10**: 16 sales, newest 2026-10-29 at $73,200
+- **PSA 9**: 14 sales, newest 2026-11-29 at $2,400
+- **PSA 8**: 16 sales, newest 2026-12-08 at $1,375
+- **PSA 7**: 10 sales, newest 2026-12-02 at $1,300
+- **PSA 6**: 6 sales, newest 2026-12-03 at $1,075
+- **PSA 5**: 4 sales, newest 2026-08-01 at $560
+- **PSA 4**: 3 sales, newest 2026-10-06 at $697
+- **PSA 3**: 1 sale, newest 2026-03-27 at $300
+- **PSA 1**: 1 sale, newest 2026-03-26 at $565
+- **CGC 10**: 4 sales, newest 2026-11-02 at $5,656
+- **CGC 9.5**: 1 sale, newest 2026-05-24 at $1,830
+- **CGC 9**: 5 sales, newest 2026-11-08 at $1,925
+- **CGC 8.5**: 5 sales, newest 2026-09-09 at $1,600
+- **CGC 8**: 2 sales, newest 2026-11-28 at $1,400
+- **CGC 7**: 2 sales, newest 2026-11-28 at $900
+- **BGS 9**: 4 sales, newest 2026-12-03 at $1,302
+- **BGS 8.5**: 2 sales, newest 2026-10-25 at $2,430
+- **BGS 8**: 2 sales, newest 2026-10-05 at $1,800
+- **BGS 5.5**: 1 sale, newest 2026-11-11 at $752
+- **BGS 6**: 1 sale, newest 2026-10-31 at $970
+- **CGC 5.5**: 1 sale, newest 2026-10-22 at $1,085
+- **CGC 6**: 1 sale, newest 2026-11-13 at $1,050
+- **CGC 6.5**: 2 sales, newest 2026-08-02 at $840
+- **CGC 7.5**: 2 sales, newest 2026-09-14 at $880
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Feraligatr #5/105 Holo
 `dark-feraligatr-neo-destiny-1st-edition-holo-5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/51792332-7d03-428a-8ab0-d9538491e77e/sold
@@ -22807,13 +22828,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $70
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Espeon #4/105 Holo
-`dark-espeon-neo-destiny-unlimited-holo-4` · checked 2026-12-04 · Fanatics, Goldin
+`dark-espeon-neo-destiny-unlimited-holo-4` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/b660af1b-33d3-417f-b0d7-3147bd25087c/sold
 
-- **PSA 9**: 1 sale, newest 2023-03-10 at $222
-- **PSA 8**: 1 sale, newest 2026-11-30 at $564
-- **PSA 7**: 1 sale, newest 2026-06-08 at $323
-- **PSA 5**: 4 sales, newest 2026-11-23 at $312
-- **CGC 2.5**: 2 sales, newest 2026-12-02 at $125
+- **PSA 10**: 7 sales, newest 2026-11-01 at $18,000
+- **PSA 9**: 16 sales, newest 2026-10-25 at $2,456
+- **PSA 8**: 15 sales, newest 2026-11-29 at $564
+- **PSA 7**: 14 sales, newest 2026-12-06 at $526
+- **PSA 6**: 16 sales, newest 2026-12-03 at $410
+- **PSA 5**: 16 sales, newest 2026-11-24 at $313
+- **PSA 4**: 8 sales, newest 2026-12-08 at $250
+- **PSA 3**: 3 sales, newest 2026-11-06 at $180
+- **PSA 2**: 3 sales, newest 2026-11-09 at $172
+- **PSA 1**: 14 sales, newest 2026-11-11 at $350
+- **CGC 10**: 5 sales, newest 2026-11-08 at $3,840
+- **CGC 9.5**: 1 sale, newest 2026-08-10 at $1,199
+- **CGC 9**: 9 sales, newest 2026-10-12 at $999
+- **CGC 8.5**: 15 sales, newest 2026-11-15 at $625
+- **CGC 8**: 12 sales, newest 2026-12-03 at $525
+- **CGC 7**: 3 sales, newest 2026-11-19 at $465
+- **BGS 9**: 5 sales, newest 2026-11-08 at $1,230
+- **BGS 8.5**: 6 sales, newest 2026-10-27 at $750
+- **BGS 4**: 1 sale, newest 2026-02-23 at $150
+- **BGS 6.5**: 1 sale, newest 2026-10-06 at $317
+- **BGS 7**: 1 sale, newest 2026-10-05 at $480
+- **BGS 7.5**: 1 sale, newest 2026-11-02 at $650
+- **CGC 2.5**: 2 sales, newest 2026-12-01 at $125
+- **CGC 3**: 1 sale, newest 2026-08-30 at $138
+- **CGC 4**: 2 sales, newest 2026-12-08 at $215
+- **CGC 4.5**: 2 sales, newest 2026-11-01 at $178
+- **CGC 6**: 2 sales, newest 2026-10-12 at $295
+- **CGC 6.5**: 3 sales, newest 2026-12-06 at $359
+- **CGC 7.5**: 2 sales, newest 2026-11-26 at $383
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $144
+- **SGC 9**: 1 sale, newest 2026-12-07 at $407
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Feraligatr #5/105 Holo
 `dark-feraligatr-neo-destiny-unlimited-holo-5` · checked 2026-12-04 · Fanatics, Goldin
