@@ -554,7 +554,8 @@ input, textarea, select { font-size: 16px !important; }
 .freeleft { display: block; margin-top: 3px; color: #e80012 !important; font-weight: 700 !important; }
 #scanLimit .slbox { background: #fff; border-radius: 22px; padding: 24px 22px 18px; max-width: 320px; text-align: center; font-family: Poppins, sans-serif; color: #111; box-shadow: 0 16px 40px rgba(0,0,0,.3); }
 #scanLimit .slic { font-size: 36px; } #scanLimit h3 { margin: 8px 0 6px; font: 800 18px Poppins, sans-serif; } #scanLimit p { margin: 0 0 16px; color: #6d7178; font: 500 14px/1.5 Poppins, sans-serif; }
-#scanLimit .slok { width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
+#scanLimit .slok { display: block; box-sizing: border-box; width: 100%; border: 0; border-radius: 99px; padding: 12px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; text-decoration: none; }
+#scanLimit .slnot { width: 100%; margin-top: 6px; border: 0; background: none; padding: 10px; color: #6d7178; font: 700 14px Poppins, sans-serif; }
 </style>
 <script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script><script src="gallery.js"></script>
 <style>
@@ -1998,13 +1999,13 @@ function sharpness(src, x, y, w, h) {   // how crisp the label area is (average 
 function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
 // Claude reads the label from the photo (via the scan service): far more reliable than on-phone text reading
 let visionN = 0, visionWait = 0;   // at most 30 label reads a session, and a pause after a photo with no label
-/* Beta: each person gets 3 free scans (a scan reads labels with the owner's API). AR is unlimited. The owner's phone has no limit */
+/* Free plan: each person gets 3 free scans (Plus and Unlimited come with the store apps; see plans.js) (a scan reads labels with the owner's API). AR is unlimited. The owner's phone has no limit */
 const FREE_SCANS = 3, scansUsed = () => { try { return parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0; } catch (e) { return 0; } };
 let scanCounted = false;
-function scanLimitSheet() {
+function scanLimitSheet() {   // owner, 9 Dec 17:31: a gentle pop-up when the free scans run out, pointing to the plans under Code Name
   let w = document.getElementById("scanLimit"); if (w) { w.hidden = false; return; }
-  w = document.createElement("div"); w.id = "scanLimit"; w.innerHTML = '<div class="slbox"><div class="slic">📷</div><h3>You\'ve used your 3 free scans</h3><p>Scanning is limited while Code is in beta. AR is unlimited, so add your own slabs and keep playing with them.</p><button type="button" class="slok">Got it</button></div>';
-  w.addEventListener("click", (e) => { if (e.target === w || e.target.closest(".slok")) w.hidden = true; }); document.body.append(w);
+  w = document.createElement("div"); w.id = "scanLimit"; w.innerHTML = '<div class="slbox"><div class="slic">📷</div><h3>You\'ve used your free scans</h3><p>Want to keep scanning? <b>Plus</b> gives you 30 scans a month for $5, or go <b>Unlimited</b> for $9.99 a month. Plans live under <b>Code Name</b>.</p><a class="slok slplans" href="hub.html#me/plans">See plans</a><button type="button" class="slnot">Not now</button></div>';
+  w.addEventListener("click", (e) => { if (e.target === w || e.target.closest(".slnot")) w.hidden = true; }); document.body.append(w);
 }
 function countScan() {
   if (OWNER || scanCounted) return; scanCounted = true;
@@ -2630,7 +2631,7 @@ async function loadModel() {
   else { try { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } }
 }
 let wantScan = false;
-function showFreeLeft() { if (OWNER) return; const n = Math.max(0, FREE_SCANS - scansUsed()), f = $("freeLeft"); if (!f) return; f.hidden = false; f.textContent = n ? n + " free scan" + (n === 1 ? "" : "s") + " left in beta" : "No free scans left in beta · AR is unlimited"; }
+function showFreeLeft() { if (OWNER) return; const n = Math.max(0, FREE_SCANS - scansUsed()), f = $("freeLeft"); if (!f) return; f.hidden = false; f.textContent = n ? n + " free scan" + (n === 1 ? "" : "s") + " left · plans in Code Name" : "No free scans left · see plans in Code Name"; }
 showFreeLeft();
 $("goScan").addEventListener("click", (e) => { if (!OWNER && scansUsed() >= FREE_SCANS) { e.stopImmediatePropagation(); scanLimitSheet(); return; } scanCounted = false; visionN = 0; wantScan = true; $("go").click(); });
 $("goVault").addEventListener("click", () => openVault(false));

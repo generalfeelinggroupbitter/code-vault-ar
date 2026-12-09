@@ -385,6 +385,15 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .rchips { display: flex; flex-wrap: wrap; gap: 6px; } .rchips span { background: var(--soft); border-radius: 99px; padding: 5px 10px; font: 600 12px Poppins, sans-serif; color: #3d4046; }
 #sheetIn { position: relative; } .shx { position: absolute; top: 12px; right: 12px; z-index: 3; width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--soft); color: var(--ink); font: 800 14px Poppins, sans-serif; cursor: pointer; }
 .setrow { display: flex; align-items: center; gap: 8px; width: 100%; border: 0; background: var(--soft); border-radius: 16px; padding: 14px 16px; margin: 0 0 10px; cursor: pointer; text-align: left; font: 600 14px Poppins, sans-serif; color: var(--ink); }
+.setrow.planrow { background: #fff3f4; } .setrow.planrow span::before { content: "⭐ "; }
+.plans { display: grid; gap: 12px; margin-top: 6px; }
+.plan { position: relative; background: var(--soft); border-radius: 20px; padding: 18px 16px 16px; }
+.plan.best { background: #fff; box-shadow: inset 0 0 0 2.5px #e80012, 0 10px 26px rgba(232,0,18,.14); }
+.plan .ptag { position: absolute; top: -10px; right: 16px; background: #e80012; color: #fff; border-radius: 99px; padding: 4px 10px; font: 800 11.5px Poppins, sans-serif; letter-spacing: .02em; }
+.plan h3 { margin: 0; font: 800 18px Poppins, sans-serif; } .plan .pprice { margin: 2px 0 10px; font: 800 26px Poppins, sans-serif; } .plan .pprice small { font: 600 13px Poppins, sans-serif; color: var(--muted); }
+.plan ul { margin: 0 0 12px; padding: 0; list-style: none; display: grid; gap: 6px; } .plan li { font: 500 14px/1.4 Poppins, sans-serif; } .plan li::before { content: "✓ "; color: #e80012; font-weight: 800; }
+.plan .big { width: 100%; padding: 12px; } .plan.cur .big { background: #fff; color: var(--muted); box-shadow: inset 0 0 0 2px #d8d9dc; }
+.plannote { margin: 14px 2px 0; color: var(--muted); font: 500 12.5px/1.5 Poppins, sans-serif; text-align: center; }
 .setrow span { flex: 1; } .setrow b { font: 800 14px Poppins, sans-serif; color: #e80012; } .setrow i { font-style: normal; font-size: 18px; color: #9a9da3; transition: transform .2s; } .setrow.open i { transform: rotate(90deg); }
 .field.folded { margin-top: -4px; }
 .rstyle { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 10px 0 2px; font: 600 12px Poppins, sans-serif; color: #9a9da3; } .rstyle b { font: 800 12.5px Poppins, sans-serif; color: var(--ink); }
@@ -558,7 +567,7 @@ input, textarea, select { font-size: 16px !important; }
 .thcoms .sec { margin-top: 0; } .thcoms .thcom { background: #fff; border-left: 3px solid #ffc2c8; border-radius: 12px; box-shadow: 0 1px 2px rgba(232,0,18,.06); }
 .thcoms .empty { background: #fff; border-radius: 14px; } .thcoms .thform { margin: 10px 0 0; } .thcoms .thform textarea { background: #fff; box-shadow: inset 0 0 0 1.5px #ffdfe2; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
+<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
 <body>
 <header class="top">
@@ -1999,6 +2008,8 @@ function renderMe(main) {
   { const pp = el("div", "ppic"), b = el("button", "ppbtn"); b.type = "button"; b.setAttribute("aria-label", "Change profile picture"); b.append(avatar({ ...me, code: me.code || "you" }, 84), el("span", "ppcam", "📷"));
     b.addEventListener("click", setProfilePic); pp.append(b, el("button", "piclink", me.pic || me.gpic ? "Change profile picture" : "Add a profile picture")); pp.lastChild.type = "button"; pp.lastChild.addEventListener("click", setProfilePic); main.append(pp); }
   main.append(el("h2", "", me.code ? "@" + me.code : "Pick your Code Name"));
+  { const pr = el("button", "setrow planrow"); pr.type = "button"; pr.append(el("span", "", "Plans & subscription"), el("b", "", CVPlans.plan().name), el("i", "", "›"));   // owner, 9 Dec 17:31: make it clear Code Name is where you subscribe
+    pr.addEventListener("click", () => go("me/plans")); main.append(pr); }
   const f1 = el("label", "field"), w = el("div", "cnwrap"), cn = el("input"), hint = el("div", "hint");
   cn.value = me.code; cn.placeholder = "yourname"; cn.autocapitalize = "off"; cn.spellcheck = false; cn.maxLength = 20;
   w.append(el("i", "", "@"), cn); f1.append(el("span", "", "Code Name"), w, hint);
@@ -2050,25 +2061,45 @@ function renderMe(main) {
   out.addEventListener("click", () => { try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {} location.href = "case.html"; }); main.append(out);
 }
 
+/* ---------- Code Name › Plans & subscription (owner, 9 Dec 2026 17:37) ---------- */
+function renderPlans(main) {
+  const back = el("button", "piclink", "‹ Code Name"); back.type = "button"; back.addEventListener("click", () => go("me")); main.append(back);
+  main.append(el("h2", "", "Plans & subscription"));
+  let used = 0; try { used = parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0; } catch (e) {}
+  const cur = CVPlans.plan(), own = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
+  main.append(el("div", "hint", own ? "You're the owner: no scan limit." : "You're on " + cur.name + (cur.id === "free" ? " · " + Math.max(0, 3 - used) + " of 3 free scans left" : "")));
+  const box = el("div", "plans");
+  CVPlans.PLANS.forEach((p) => {
+    const c = el("div", "plan" + (p.tag ? " best" : "") + (p.id === cur.id ? " cur" : "")); c.dataset.plan = p.id;
+    if (p.tag) c.append(el("div", "ptag", p.tag));
+    c.append(el("h3", "", p.name)); const pp = el("div", "pprice", CVPlans.price(p)); if (p.per) pp.append(el("small", "", " / " + p.per)); c.append(pp);
+    const ul = el("ul"); p.perks.forEach((x) => ul.append(el("li", "", x))); c.append(ul);
+    const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "unlimited" ? "Go Unlimited" : "Choose Plus"); b.type = "button";
+    if (p.id === cur.id || p.id === "free") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
+    c.append(b); box.append(c);
+  });
+  main.append(box, el("div", "plannote", CVPlans.LAUNCH_NOTE));
+}
+
 /* ---------- routing ---------- */
 let route = "codebase";
 function go(r) { location.hash = r; }
 const ABOUT = {
   base: "Code Base: join Bases, clubs around what you collect (public, or private with a key), and keep your Crew of friends.",
   red: "Code Red: the hottest collections from creators. Hold their slabs in AR and hear the story behind each one.",
-  me: "Code Name: your profile. Pick your @name, write a bio and choose who can see your vault.",
+  me: "Code Name: your profile. Pick your @name, write a bio, choose who can see your vault, and manage your plan.",
 };
 function render() {
   let h = decodeURIComponent(location.hash.slice(1)) || "base"; if (h === "codebase") h = "base"; route = h;
   const main = $("main"); main.textContent = ""; window.scrollTo(0, 0);
-  const tab = h.startsWith("@") ? (INDEX.find((p) => p.code === h.slice(1)) || {}).kind === "creator" ? "red" : "base" : h === "red" || h === "me" ? h : "base";
+  const tab = h.startsWith("@") ? (INDEX.find((p) => p.code === h.slice(1)) || {}).kind === "creator" ? "red" : "base" : h === "red" || h === "me" ? h : h === "me/plans" ? "me" : "base";
   $("tCodebase").setAttribute("aria-selected", String(tab === "base")); $("tMe").setAttribute("aria-selected", String(tab === "me"));
   $("about").textContent = "";
   document.body.classList.remove("chatting");
   document.body.classList.toggle("redpg", tab === "red");   // Code Red has no Code Base / Code Name tabs (owner, 8 Dec 2026 10:09)
   document.body.classList.toggle("softpg", /^base\/(bases|discover|crew|messages)$/.test(h));
   $("tCodebase").classList.toggle("has", totalUnread() > 0 || !!(live() && CVSocial.unreadDms().length));
-  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (/^b\/.+\/members$/.test(h)) renderMembers(main, h.slice(2, -8)); else if (/^b\/.+\/t\/\d+\/edit$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)\/edit$/); renderNewThread(main, m_[1], false, +m_[2]); } else if (/^b\/.+\/t\/\d+$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)$/); renderThread(main, m_[1], +m_[2]); } else if (/^b\/.+\/(new|poll)$/.test(h)) { const m_ = h.match(/^b\/(.+)\/(new|poll)$/); renderNewThread(main, m_[1], m_[2] === "poll"); } else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main);
+  if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (/^b\/.+\/members$/.test(h)) renderMembers(main, h.slice(2, -8)); else if (/^b\/.+\/t\/\d+\/edit$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)\/edit$/); renderNewThread(main, m_[1], false, +m_[2]); } else if (/^b\/.+\/t\/\d+$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)$/); renderThread(main, m_[1], +m_[2]); } else if (/^b\/.+\/(new|poll)$/.test(h)) { const m_ = h.match(/^b\/(.+)\/(new|poll)$/); renderNewThread(main, m_[1], m_[2] === "poll"); } else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main); else if (h === "me/plans") renderPlans(main);
   else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else if (h === "base/messages") renderMessages(main); else if (h === "base/bases") renderMyBases(main); else if (h.startsWith("room/")) renderHomeRoom(main, h.slice(5)); else renderHomeRoom(main);
 }
 $("tCodebase").addEventListener("click", () => go("base")); $("tMe").addEventListener("click", () => go("me"));
