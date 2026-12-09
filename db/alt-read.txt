@@ -4058,3 +4058,5 @@ exeggutor-japanese-wind-from-the-sea-1st-edition-holo-14 | ONEREAD-DONE | 2026-1
 exeggutor-japanese-wind-from-the-sea-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 21 from Alt; pop 22 grades
 exploud-ex-emerald-holo-3 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 54 from Alt; pop 22 grades
 exploud-ex-ex-crystal-guardians-holo-92 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 85 from Alt; pop 34 grades
+exploud-ex-hidden-legends-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 65 from Alt; pop 22 grades
+falinks-v-shining-fates-shiny-vault-sv115 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 60 from Alt; pop 23 grades

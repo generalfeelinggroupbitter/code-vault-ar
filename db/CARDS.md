@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 164857 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 164981 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25870,9 +25870,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-26 at $1,050
 
 ## 2004 Pokémon EX Hidden Legends Exploud #6 Holo
-`exploud-ex-hidden-legends-holo-6` · checked 2026-12-06 · eBay
+`exploud-ex-hidden-legends-holo-6` · checked 2026-12-10 · eBay, https://alt.xyz/itm/44a3f5c0-e7aa-4760-95d7-b4280c0fc2d1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $1,200
+- **PSA 10**: 16 sales, newest 2026-12-07 at $911
+- **PSA 9**: 11 sales, newest 2026-10-24 at $120
+- **PSA 8**: 3 sales, newest 2026-10-19 at $73
+- **PSA 7**: 4 sales, newest 2026-09-05 at $25
+- **CGC 10**: 12 sales, newest 2026-08-21 at $85
+- **CGC 9.5**: 2 sales, newest 2026-10-01 at $75
+- **CGC 9**: 7 sales, newest 2026-11-25 at $85
+- **CGC 8**: 2 sales, newest 2026-11-16 at $22
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-10-25 at $639
 
 ## 2004 Pokémon EX Hidden Legends Feebas #61 Reverse Holo
 `feebas-ex-hidden-legends-reverse-holo-61` · checked 2026-12-06 · eBay
@@ -36872,9 +36881,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-03 at $76
 
 ## 2021 Pokémon Shining Fates Falinks V #SV115/SV122 Shiny Vault Holo
-`falinks-v-shining-fates-shiny-vault-sv115` · checked 2026-12-06 · eBay (3-year)
+`falinks-v-shining-fates-shiny-vault-sv115` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/03c751f6-4da2-4fcb-add5-bbc92cf240b9/sold
 
-- **PSA 10**: 1 sale, newest 2025-05-29 at $55
+- **PSA 10**: 16 sales, newest 2026-11-29 at $33
+- **PSA 9**: 11 sales, newest 2026-12-04 at $23
+- **PSA 5**: 1 sale, newest 2026-08-29 at $25
+- **CGC 10**: 15 sales, newest 2026-12-02 at $20
+- **CGC 9.5**: 1 sale, newest 2026-09-06 at $8
+- **CGC 9**: 8 sales, newest 2026-10-16 at $19
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $7
+- **CGC Pristine 10**: 8 sales, newest 2026-10-10 at $14
 
 ## 2021 Pokémon Shining Fates Galarian Zigzagoon #SV078/SV122 Shiny Vault Holo
 `galarian-zigzagoon-shining-fates-shiny-vault-sv078` · checked 2026-12-06 · eBay (3-year)
