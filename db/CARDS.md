@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135131 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135260 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24159,16 +24159,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-06-09 at $164
 
 ## 2005 Pokémon EX Delta Species Beedrill #1 Holo
-`beedrill-ex-delta-species-holo-1` · checked 2026-12-06 · eBay
+`beedrill-ex-delta-species-holo-1` · checked 2026-12-09 · eBay, https://alt.xyz/itm/7d3d7be7-8d81-4564-bc50-8e49b3eada0d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $900
-- **PSA 8**: 1 sale, newest 2026-06-09 at $90
-- **CGC 9**: 1 sale, newest 2026-11-23 at $77
+- **PSA 10**: 13 sales, newest 2026-12-01 at $910
+- **PSA 9**: 13 sales, newest 2026-10-07 at $245
+- **PSA 8**: 14 sales, newest 2026-11-14 at $114
+- **PSA 6**: 3 sales, newest 2026-08-23 at $18
+- **PSA 5**: 4 sales, newest 2026-07-13 at $25
+- **PSA 1**: 3 sales, newest 2026-11-28 at $100
+- **CGC 10**: 5 sales, newest 2026-05-04 at $155
+- **CGC 9.5**: 6 sales, newest 2026-05-19 at $60
+- **CGC 9**: 9 sales, newest 2026-11-22 at $77
+- **CGC 8.5**: 3 sales, newest 2026-12-02 at $31
+- **CGC 8**: 1 sale, newest 2026-05-24 at $30
+- **BGS 7**: 2 sales, newest 2026-10-25 at $60
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 5**: 1 sale, newest 2026-09-06 at $13
+- **CGC 6**: 1 sale, newest 2026-06-17 at $36
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $17
 
 ## 2005 Pokémon EX Delta Species Beedrill #1 Reverse Holo
-`beedrill-ex-delta-species-reverse-holo-1` · checked 2026-12-06 · eBay
+`beedrill-ex-delta-species-reverse-holo-1` · checked 2026-12-09 · eBay, https://alt.xyz/itm/daf73dbf-89f5-4495-b46b-eb456fd03a0f/sold
 
-- **PSA 9**: 1 sale, newest 2025-09-07 at $102
+- **PSA 10**: 5 sales, newest 2026-08-09 at $2,900
+- **PSA 9**: 7 sales, newest 2026-08-23 at $239
+- **PSA 8**: 13 sales, newest 2026-09-19 at $150
+- **PSA 7**: 10 sales, newest 2026-10-10 at $150
+- **PSA 6**: 3 sales, newest 2026-11-12 at $96
+- **PSA 5**: 1 sale, newest 2026-08-22 at $55
+- **PSA 4**: 1 sale, newest 2026-03-24 at $31
+- **PSA 1**: 2 sales, newest 2026-07-02 at $100
+- **CGC 10**: 1 sale, newest 2026-05-31 at $234
+- **CGC 9**: 2 sales, newest 2026-10-10 at $300
+- **CGC 8.5**: 1 sale, newest 2026-03-19 at $68
+- **CGC 8**: 2 sales, newest 2026-12-08 at $46
+- **CGC 7**: 2 sales, newest 2026-10-16 at $89
+- **CGC 7.5**: 3 sales, newest 2026-06-16 at $75
 
 ## 2005 Pokémon EX Delta Species Crobat #2 Holo
 `crobat-ex-delta-species-holo-2` · checked 2026-12-06 · eBay

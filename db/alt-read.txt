@@ -3613,3 +3613,5 @@ banette-ex-power-keepers-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales o
 banette-gx-hidden-fates-shiny-vault-sv61 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 75 from Alt; pop 26 grades
 bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 9 from Alt; pop 4 grades
 bastiodon-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 8 from Alt; pop 12 grades
+beedrill-ex-delta-species-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 81 from Alt; pop 31 grades
+beedrill-ex-delta-species-reverse-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 52 from Alt; pop 27 grades
