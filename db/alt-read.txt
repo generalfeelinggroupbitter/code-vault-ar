@@ -3473,3 +3473,6 @@ blaine-s-moltres-gym-heroes-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | rep
 lt-surge-s-fearow-gym-heroes-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 137 from Alt; pop 31 grades
 erika-s-dragonair-gym-heroes-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 195 from Alt; pop 48 grades
 misty-gym-heroes-1st-edition-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 117 from Alt; pop 33 grades
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (nothing shown)
+dark-charizard-team-rocket-test-print-4-16-spectratech | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (only Spectratech test print listing)
+dark-weezing-team-rocket-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search (nothing shown)
