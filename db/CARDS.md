@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 166723 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 166750 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21915,14 +21915,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-22 at $4,800
 
 ## 2002 Pokémon Japanese Split Earth Flareon #017 Holo 1st Edition
-`flareon-japanese-split-earth-1st-edition-holo-17` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`flareon-japanese-split-earth-1st-edition-holo-17` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/3621b5c8-41c5-431e-a522-4b8f6a2e15b9/sold
 
-- **PSA 10**: 13 sales, newest 2026-10-14 at $3,000
-- **PSA 9**: 4 sales, newest 2026-11-22 at $1,200
-- **PSA 6**: 1 sale, newest 2026-11-20 at $250
-- **CGC 8.5**: 1 sale, newest 2026-09-14 at $446
+- **PSA 10**: 15 sales, newest 2026-10-22 at $3,083
+- **PSA 9**: 15 sales, newest 2026-11-22 at $1,200
+- **PSA 8**: 4 sales, newest 2026-10-02 at $570
+- **PSA 7**: 3 sales, newest 2026-07-19 at $333
+- **PSA 6**: 2 sales, newest 2026-11-20 at $250
+- **PSA 1**: 1 sale, newest 2026-06-04 at $325
+- **CGC 10**: 1 sale, newest 2026-02-21 at $348
+- **CGC 8.5**: 2 sales, newest 2026-09-14 at $446
 - **CGC 7**: 1 sale, newest 2026-11-27 at $410
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $252
+- **BGS 9**: 1 sale, newest 2026-08-26 at $612
+- **BGS 8**: 1 sale, newest 2026-08-30 at $348
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $252
 
 ## 2002 Pokémon Japanese Split Earth Forretress #075 Holo 1st Edition
 `forretress-japanese-split-earth-1st-edition-holo-75` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -33317,11 +33323,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-20 at $14
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Flareon #159 Holo
-`flareon-japanese-diamond-pearl-dawn-dash-holo-159` · checked 2026-12-08 · -
+`flareon-japanese-diamond-pearl-dawn-dash-holo-159` · checked 2026-12-10 · https://alt.xyz/itm/0a7fedc5-03b1-4a8f-9775-ae70dcf72e42/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-27 at $243
 - **PSA 9**: 3 sales, newest 2026-10-20 at $60
 - **PSA 8**: 2 sales, newest 2026-11-06 at $40
+- **PSA 6**: 1 sale, newest 2026-10-13 at $17
 - **PSA 1**: 1 sale, newest 2026-11-19 at $39
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Gardevoir #332 Holo

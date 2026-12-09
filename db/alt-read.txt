@@ -4089,3 +4089,5 @@ flareon-ex-sar-japanese-terastal-festival-202 | ONEREAD-DONE | 2026-12-10 | repl
 flareon-ex-unseen-forces-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 83 from Alt; pop 34 grades
 flareon-ex-unseen-forces-reverse-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 90 from Alt; pop 33 grades
 flareon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-159 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 21 from Alt; pop 4 grades
+flareon-japanese-diamond-pearl-dawn-dash-holo-159 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 8 from Alt; pop 6 grades
+flareon-japanese-split-earth-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 47 from Alt; pop 26 grades
