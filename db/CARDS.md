@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 158357 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 158393 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6157,15 +6157,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-26 at $228
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Doduo #84
-`doduo-japanese-vending-series-1-84` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`doduo-japanese-vending-series-1-84` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/85b4932b-614b-41bc-8d77-eedadf27f44b/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-31 at $2,697
-- **PSA 9**: 1 sale, newest 2026-10-24 at $255
-- **PSA 8**: 1 sale, newest 2026-08-02 at $95
-- **CGC 9**: 1 sale, newest 2026-08-23 at $67
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $34
-- **CGC 6**: 1 sale, newest 2026-10-19 at $23
-- **CGC 7.5**: 1 sale, newest 2026-10-26 at $20
+- **PSA 10**: 14 sales, newest 2026-11-15 at $2,808
+- **PSA 9**: 15 sales, newest 2026-11-28 at $120
+- **PSA 8**: 11 sales, newest 2026-10-24 at $95
+- **PSA 5**: 3 sales, newest 2026-03-03 at $25
+- **PSA 4**: 1 sale, newest 2026-09-08 at $35
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Fossil Excavation
 `fossil-excavation-japanese-vending-series-1` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/8b8133a3-619f-418c-89f3-0deafc96134c/sold
@@ -27376,9 +27374,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-29 at $10,370
 
 ## 2005 Pokémon EX Emerald Doduo #45 Reverse Holo
-`doduo-ex-emerald-reverse-holo-45` · checked 2026-12-08 · eBay
+`doduo-ex-emerald-reverse-holo-45` · checked 2026-12-10 · eBay, https://alt.xyz/itm/1bc7e365-d84b-456b-bcb9-36354a65b893/sold
 
-- **PSA 9**: 1 sale, newest 2026-04-26 at $68
+- **CGC 9**: 1 sale, newest 2026-11-01 at $89
+- **CGC 8**: 1 sale, newest 2026-10-19 at $55
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-09-30 at $1,500
 
 ## 2005 Pokémon EX Emerald Dusclops ex #94 Holo
 `dusclops-ex-ex-emerald-holo-94` · checked 2026-12-08 · eBay
