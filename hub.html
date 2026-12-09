@@ -541,6 +541,22 @@ input, textarea, select { font-size: 16px !important; }
 .thh { font: 800 22px Poppins, sans-serif; margin: 8px 0; }
 .poll { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; } .popt { position: relative; overflow: hidden; border: 0; border-radius: 12px; background: var(--soft); padding: 12px; display: flex; justify-content: space-between; gap: 8px; text-align: left; font: 600 14px Poppins, sans-serif; }
 .popt .pbar { position: absolute; left: 0; top: 0; bottom: 0; background: #ffd9dc; z-index: 0; } .popt b, .popt small { position: relative; z-index: 1; } .popt.on { box-shadow: inset 0 0 0 2px var(--red); }
+/* threads look (owner, 9 Dec 2026): a light red panel, white cards, clear meta chips */
+.thbox { background: #fff3f4; box-shadow: inset 0 0 0 1.5px #ffdfe2; border-radius: 22px; padding: 12px; margin-bottom: 14px; }
+.thbox .thacts { margin-bottom: 12px; } .thbox .thacts .mini.ghost { background: #fff; color: #111; } .thbox .thsort { background: #fff; } .thbox .thsort button.on { background: var(--red); }
+.thbox .thr { background: #fff; box-shadow: 0 1px 3px rgba(232,0,18,.07), inset 0 0 0 1px #ffe6e8; border-radius: 16px; padding: 12px; margin-bottom: 10px; gap: 12px; }
+.thbox .thr:last-child { margin-bottom: 0; } .thbox .thr.pinned { box-shadow: inset 0 0 0 2px var(--red), 0 2px 8px rgba(232,0,18,.12); }
+.thbox .thup, .thpost .thup { background: #fff1f2; color: #b3000e; } .thbox .thup.on, .thpost .thup.on { background: var(--red); color: #fff; }
+.thtx { gap: 6px; } .thprev { color: #555; font: 400 13px/1.45 Poppins, sans-serif; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.thchips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; } .thchips > span { background: #f6f6f7; border-radius: 99px; padding: 3px 9px; font: 600 11.5px Poppins, sans-serif; color: #555; white-space: nowrap; }
+.thchips > span.who { background: #fff1f2; color: #b3000e; }
+.thpin { display: inline-block; align-self: flex-start; background: var(--red); color: #fff; border-radius: 99px; padding: 3px 9px; font-size: 10.5px; }
+.thbox .empty { background: #fff; border-radius: 14px; }
+.thpost { box-shadow: inset 0 0 0 1.5px #ffdfe2; border-top: 4px solid var(--red); border-radius: 18px; padding: 16px; } .thpost .thbody { color: #222; }
+.thpost .thmod, .thpost .thbar { border-top: 1px solid #f1e3e4; padding-top: 10px; }
+.thcoms { background: #fff3f4; box-shadow: inset 0 0 0 1.5px #ffdfe2; border-radius: 22px; padding: 12px; margin: 10px 0 30px; }
+.thcoms .sec { margin-top: 0; } .thcoms .thcom { background: #fff; border-left: 3px solid #ffc2c8; border-radius: 12px; box-shadow: 0 1px 2px rgba(232,0,18,.06); }
+.thcoms .empty { background: #fff; border-radius: 14px; } .thcoms .thform { margin: 10px 0 0; } .thcoms .thform textarea { background: #fff; box-shadow: inset 0 0 0 1.5px #ffdfe2; }
 </style>
 <script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
@@ -950,7 +966,10 @@ function threadCard(b, id, d, t, member, pinned, redraw) {
   const tx = el("button", "thtx"); tx.type = "button";
   if (pinned) tx.append(el("span", "thpin", "📌 Topic of the day"));
   tx.append(el("b", "", (t.kind === "poll" ? "📊 " : "") + t.title));
-  const meta = el("small", "thmeta"); meta.append("@" + t.code + " ", tierChip(d, t.code), " · " + when(t.at) + " · 💬 " + nC + (t.kind === "poll" ? (() => { const n_ = d.polls.filter((v) => v.thread_id === t.id).length; return " · " + n_ + (n_ === 1 ? " vote" : " votes"); })() : "")); tx.append(meta);
+  if (t.body) tx.append(el("span", "thprev", t.body.replace(/\s+/g, " ").slice(0, 160)));
+  const meta = el("small", "thmeta thchips"), who = el("span", "who"); who.append("@" + t.code + " ", tierChip(d, t.code)); meta.append(who, el("span", "", when(t.at)), el("span", "", "💬 " + nC));
+  if (t.kind === "poll") { const n_ = d.polls.filter((v) => v.thread_id === t.id).length; meta.append(el("span", "", "📊 " + n_ + (n_ === 1 ? " vote" : " votes"))); }
+  tx.append(meta);
   tx.addEventListener("click", () => go("b/" + id + "/t/" + t.id));
   c.append(up, tx); return c;
 }
@@ -961,10 +980,10 @@ async function voteThread(b, id, t, on) {
   if (live()) await CVSocial.vote(id, t.id, code, on).catch(liveErr); else thSave(id, d);
 }
 function threadsBlock(main, b, id, member) {   // New / Top and upvotes redraw just the threads, never the whole page (owner, 9 Dec 2026)
-  const head = el("div", "sec"); head.append(el("span", "", "Threads")); main.append(head);
+  const head = el("div", "sec"), hn = el("span", "", "Threads"); head.append(hn); main.append(head);
   const box = el("div", "thbox"); main.append(box); box.append(el("div", "empty", "Loading threads…"));
   threadsOf(id).then((d) => {
-    box.textContent = "";
+    box.textContent = ""; if (d.threads.length) hn.textContent = "Threads · " + d.threads.length;
     const acts = el("div", "thacts");
     if (member) { const n = el("button", "mini", "+ Start a thread"); n.type = "button"; n.addEventListener("click", () => go("b/" + id + "/new")); acts.append(n);
       if (canEditBase(b)) { const p = el("button", "mini ghost", "📊 Start a poll"); p.type = "button"; p.addEventListener("click", () => go("b/" + id + "/poll")); acts.append(p); } }
@@ -1019,7 +1038,7 @@ async function renderThread(main, id, tid) {
     card.append(mb); }
   if (t.edited_at) by.append(" · edited");
   card.append(bar); main.append(card);
-  const cs = d.comments.filter((c) => c.thread_id === t.id);
+  const cs = d.comments.filter((c) => c.thread_id === t.id), page = main; main = el("div", "thcoms"); page.append(main);
   main.append(el("div", "sec", "Comments · " + cs.length));
   cs.forEach((c) => { const r = el("div", "thcom"); const n = el("b", "", "@" + c.code); n.addEventListener("click", () => go("@" + c.code)); const h_ = el("small", "thmeta"); h_.append(n, " ", tierChip(d, c.code), " · " + when(c.at) + (c.edited_at ? " · edited" : "")); const ptx = el("p", "", c.text); r.append(h_, ptx);
     if (c.code === me || mod) { const cb = el("div", "thcmod");
