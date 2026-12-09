@@ -23,10 +23,100 @@
  "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
  "sales": [
   {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 64,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 6",
+   "usd": 12,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 5",
+   "usd": 36,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-07",
+   "g": "PSA 9",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 6",
+   "usd": 48,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "PSA 7",
+   "usd": 48,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-23",
+   "g": "PSA 5",
+   "usd": 38,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "PSA 8",
+   "usd": 44,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "PSA 10",
+   "usd": 2190,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-01-11",
    "g": "PSA 9",
-   "usd": 59.49,
-   "v": "eBay (buy now)"
+   "usd": 59,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-08",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2025-12-18",
+   "g": "PSA 9",
+   "usd": 42,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2025-07-24",
@@ -35,5 +125,54 @@
    "v": "eBay (auction)"
   }
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-10",
+ "sources": [
+  "https://alt.xyz/itm/d8051189-50c9-44b7-8c3c-d4b0025bec93/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   6
+  ],
+  [
+   "PSA 9",
+   15
+  ],
+  [
+   "PSA 8",
+   17
+  ],
+  [
+   "PSA 7",
+   10
+  ],
+  [
+   "PSA 6",
+   12
+  ],
+  [
+   "PSA 5",
+   9
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "BGS 8.5",
+   1
+  ]
+ ]
 }

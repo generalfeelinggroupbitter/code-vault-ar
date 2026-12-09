@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 159872 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 159932 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104,10 +104,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-11-08 at $37
 
 ## 1995 Pokémon Japanese Topsun Blue Back Dugtrio #51
-`dugtrio-japanese-topsun-blue-back-51` · checked 2026-12-05 · -
+`dugtrio-japanese-topsun-blue-back-51` · checked 2026-12-10 · https://alt.xyz/itm/d8051189-50c9-44b7-8c3c-d4b0025bec93/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-24 at $142
-- **PSA 9**: 1 sale, newest 2026-01-11 at $59
+- **PSA 10**: 2 sales, newest 2026-01-25 at $2,190
+- **PSA 9**: 8 sales, newest 2026-12-02 at $64
+- **PSA 8**: 1 sale, newest 2026-02-15 at $44
+- **PSA 7**: 2 sales, newest 2026-10-08 at $50
+- **PSA 6**: 2 sales, newest 2026-09-21 at $12
+- **PSA 5**: 2 sales, newest 2026-09-13 at $36
 
 ## 1995 Pokémon Japanese Topsun Blue Back Electabuzz (no number)
 `electabuzz-japanese-topsun-blue-back` · checked 2026-12-05 · -
@@ -30417,9 +30421,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-17 at $65
 
 ## 2006 Pokémon EX Legend Maker Dunsparce #31 Reverse Holo
-`dunsparce-ex-legend-maker-reverse-holo-31` · checked 2026-12-06 · eBay, Heritage
+`dunsparce-ex-legend-maker-reverse-holo-31` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/f8bed7c0-65b0-4435-8f23-8e540cdbda82/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-03 at $146
+- **PSA 10**: 5 sales, newest 2026-11-22 at $2,250
+- **PSA 9**: 5 sales, newest 2026-11-04 at $295
+- **PSA 8**: 5 sales, newest 2026-09-12 at $64
+- **PSA 7**: 10 sales, newest 2026-12-02 at $40
+- **PSA 6**: 5 sales, newest 2026-10-22 at $40
+- **CGC 10**: 4 sales, newest 2026-11-29 at $208
+- **CGC 9.5**: 1 sale, newest 2026-03-18 at $33
+- **CGC 9**: 3 sales, newest 2026-11-27 at $85
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $28
+- **CGC 8**: 2 sales, newest 2026-09-27 at $31
+- **CGC 7**: 1 sale, newest 2026-09-20 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-10-30 at $2,000
 
 ## 2006 Pokémon EX Legend Maker Dustox ex #86 Holo
 `dustox-ex-ex-legend-maker-holo-86` · checked 2026-12-06 · Fanatics, Heritage, eBay
