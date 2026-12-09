@@ -5002,7 +5002,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-12 at $312
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Gyarados #130 Holo
-`dark-gyarados-japanese-rocket-130-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`dark-gyarados-japanese-rocket-130-holo` · checked 2026-12-09 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
 
 - **PSA 10**: 33 sales, newest 2026-11-17 at $1,099
 - **PSA 9**: 6 sales, newest 2026-11-23 at $179

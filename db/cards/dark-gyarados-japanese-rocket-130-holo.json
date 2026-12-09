@@ -407,7 +407,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-09",
  "why": "set",
  "story": [
   [
@@ -464,5 +464,11 @@
    "PSA Authentic",
    1
   ]
- ]
+ ],
+ "foil": {
+  "pattern": "galaxy",
+  "area": "art",
+  "source": "owner, 9 Dec 2026 (his own slab)",
+  "why": "The owner checked his slab: the holo is small star speckles, not the round cosmos circles."
+ }
 }

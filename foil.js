@@ -139,9 +139,12 @@ function setFoil(f, key, area, how) {
   return changed;
 }
 window.CVResolveFoil = async function (foil, opts) {
-  const f = foil && foil.front; if (!f || !f.auto || f.resolved) return false;
+  const f = foil && foil.front; if (!f || !f.auto || f.resolved === "db") return false;
   const o = opts || {}, once = (window.__cvFoilAsked = window.__cvFoilAsked || new Set()), k = o.key || o.label;
   if (once.has(k)) return false; once.add(k);
+  if (f.resolved) {   // 9 Dec 17:30 (owner's Dark Gyarados): a slab whose foil came from the web or the era rule takes the database's foil once the database has one
+    try { const c = await dbCard(o.label, o.cert); if (c && c.f && c.f.p) { if (c.f.a === "none") { f.mode = 0; f.resolved = "db"; return true; } return setFoil(f, c.f.p, c.f.a, "db") || true; } } catch (e) {}
+    return false; }
   try {   // 1 + 2: the exact card's foil from the database
     const c = await dbCard(o.label, o.cert);
     if (c && c.f && c.f.p) { if (c.f.a === "none") { f.mode = 0; f.resolved = "db"; return true; } return setFoil(f, c.f.p, c.f.a, "db") || true; }
