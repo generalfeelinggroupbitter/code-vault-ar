@@ -557,8 +557,6 @@ input, textarea, select { font-size: 16px !important; }
 .thcoms { background: #fff3f4; box-shadow: inset 0 0 0 1.5px #ffdfe2; border-radius: 22px; padding: 12px; margin: 10px 0 30px; }
 .thcoms .sec { margin-top: 0; } .thcoms .thcom { background: #fff; border-left: 3px solid #ffc2c8; border-radius: 12px; box-shadow: 0 1px 2px rgba(232,0,18,.06); }
 .thcoms .empty { background: #fff; border-radius: 14px; } .thcoms .thform { margin: 10px 0 0; } .thcoms .thform textarea { background: #fff; box-shadow: inset 0 0 0 1.5px #ffdfe2; }
-.mnr .mnrtop { background: #fff3f4; box-shadow: inset 0 0 0 1.5px #ffdfe2; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 4px; } .mnr .mnrtop.on { background: var(--red); color: #fff; box-shadow: none; } .mnr .mnrtop b { font: 800 18px Poppins, sans-serif; }
-.mnr .mnrrow { background: #fff; box-shadow: inset 0 0 0 1px #ececee; border-radius: 12px; padding: 9px 12px; margin-bottom: 6px; font: 500 13px/1.45 Poppins, sans-serif; overflow-wrap: anywhere; }
 </style>
 <script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
@@ -2060,39 +2058,9 @@ const ABOUT = {
   red: "Code Red: the hottest collections from creators. Hold their slabs in AR and hear the story behind each one.",
   me: "Code Name: your profile. Pick your @name, write a bio and choose who can see your vault.",
 };
-// MINER LIVE (owner, 9 Dec 12:55: "can I see what the shift is doing"): hub.html#miner. Reads what the shifts post to GitHub
-// (heartbeat every 3 min, the shift lock, saves, the shift log) and refreshes itself every minute. Nothing here touches Alt.
-const MINER_RAW = "https://raw.githubusercontent.com/generalfeelinggroupbitter/code-vault-ar/main/db/", MINER_API = "https://api.github.com/repos/generalfeelinggroupbitter/code-vault-ar/commits?per_page=40";
-function renderMiner(main) {
-  const box = el("div", "mnr"); main.append(el("h1", "thh", "⛏️ Miner live"), box);
-  const sgt = (d) => new Date(d).toLocaleTimeString("en-SG", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Singapore" });
-  const get = (f) => fetch(MINER_RAW + f + "?t=" + Date.now(), { cache: "no-store" }).then((r) => (r.ok ? r.text() : "")).catch(() => "");
-  const draw = async () => {
-    if (route !== "miner") return;
-    const [beat, lock, log, commits] = await Promise.all([get("HEARTBEAT"), get("SHIFT_LOCK"), get("shift-log.txt"),
-      fetch(MINER_API, { cache: "no-store" }).then((r) => (r.ok ? r.json() : [])).catch(() => [])]);
-    const start = +(lock.split(/\s/)[0] || 0) * 1000, mins = start ? Math.floor((Date.now() - start) / 60000) : -1, running = start && mins < 58;
-    const saves = (Array.isArray(commits) ? commits : []).map((c) => ({ at: Date.parse(c.commit.author.date), msg: c.commit.message.split("\n")[0] }));
-    const mine = saves.filter((c) => c.at >= start && /Full check .*: (\d+) cards/.test(c.msg));
-    const cards = mine.reduce((n, c) => n + +c.msg.match(/: (\d+) cards/)[1], 0);
-    box.textContent = "";
-    const top = el("div", "mnrtop" + (running ? " on" : ""));
-    top.append(el("b", "", running ? "Shift running · minute " + mins : "No shift running"), el("small", "", running ? "Started " + sgt(start) + " · " + cards + " cards saved so far" : "Next shift at :19 past the hour"));
-    box.append(top);
-    box.append(el("div", "sec", "Latest status (every 3 min)"), el("div", "mnrrow", beat.trim() || "No status yet. Shifts from 14:19 post one every 3 minutes."));
-    box.append(el("div", "sec", "Recent activity"));
-    saves.slice(0, 12).forEach((c) => { const r = el("div", "mnrrow"); r.append(el("b", "", sgt(c.at) + "  "), c.msg.replace(/^Full check [\d-]+ [\d:]+: /, "Saved ")); box.append(r); });
-    if (!saves.length) box.append(el("div", "mnrrow", "Couldn't reach GitHub just now; trying again in a minute."));
-    box.append(el("div", "sec", "Last shifts"));
-    log.trim().split("\n").slice(-6).reverse().forEach((l) => box.append(el("div", "mnrrow", l)));
-    box.append(el("small", "thmeta", "Updated " + sgt(Date.now()) + " · refreshes every minute"));
-  };
-  draw(); const t = setInterval(() => (route === "miner" ? draw() : clearInterval(t)), 60000);
-}
 function render() {
   let h = decodeURIComponent(location.hash.slice(1)) || "base"; if (h === "codebase") h = "base"; route = h;
   const main = $("main"); main.textContent = ""; window.scrollTo(0, 0);
-  if (h === "miner") { renderMiner(main); return; }
   const tab = h.startsWith("@") ? (INDEX.find((p) => p.code === h.slice(1)) || {}).kind === "creator" ? "red" : "base" : h === "red" || h === "me" ? h : "base";
   $("tCodebase").setAttribute("aria-selected", String(tab === "base")); $("tMe").setAttribute("aria-selected", String(tab === "me"));
   $("about").textContent = "";
