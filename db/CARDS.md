@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 151992 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 152173 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17358,18 +17358,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-23 at $324
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Houndoom #229 Holo
-`dark-houndoom-japanese-neo-destiny-holo-229` · checked 2026-12-05 · -
+`dark-houndoom-japanese-neo-destiny-holo-229` · checked 2026-12-10 · https://alt.xyz/itm/b9b59210-34fd-41f8-addc-8b254f088f2f/sold
 > ⚠️ PSA 9 sale of $2,200 on 2026-09-21 is far from the usual $182 (left out of the price)
 
-- **PSA 10**: 11 sales, newest 2026-11-10 at $814
-- **PSA 9**: 8 sales, newest 2026-12-03 at $170
-- **PSA 8**: 1 sale, newest 2026-06-03 at $86
-- **PSA 7**: 2 sales, newest 2026-08-02 at $75
-- **CGC 10**: 4 sales, newest 2026-05-04 at $228
+- **PSA 10**: 20 sales, newest 2026-12-08 at $825
+- **PSA 9**: 16 sales, newest 2026-12-05 at $176
+- **PSA 8**: 16 sales, newest 2026-11-13 at $81
+- **PSA 7**: 6 sales, newest 2026-10-28 at $75
+- **PSA 6**: 6 sales, newest 2026-12-06 at $55
+- **PSA 5**: 3 sales, newest 2026-10-01 at $40
+- **PSA 4**: 3 sales, newest 2026-07-15 at $30
+- **PSA 3**: 1 sale, newest 2026-05-19 at $31
+- **PSA 1**: 2 sales, newest 2026-11-20 at $96
+- **CGC 10**: 2 sales, newest 2025-06-16 at $98
 - **CGC 9.5**: 1 sale, newest 2025-06-09 at $65
-- **CGC 9**: 3 sales, newest 2026-05-16 at $100
-- **BGS 9**: 1 sale, newest 2026-03-30 at $77
-- **CGC 7.5**: 1 sale, newest 2026-09-21 at $59
+- **CGC 9**: 2 sales, newest 2025-11-17 at $54
+- **BGS 9.5**: 1 sale, newest 2026-04-11 at $135
+- **BGS 9**: 2 sales, newest 2026-07-26 at $199
+- **BGS 8.5**: 5 sales, newest 2026-05-03 at $49
+- **BGS 5.5**: 1 sale, newest 2026-11-10 at $41
+- **BGS 6**: 1 sale, newest 2026-08-11 at $30
+- **BGS 7.5**: 1 sale, newest 2026-04-19 at $71
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Porygon2 #233 Holo
 `dark-porygon2-japanese-neo-destiny-holo-233` · checked 2026-12-05 · -
@@ -23008,11 +23017,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 4**: 1 sale, newest 2026-04-09 at $310
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Houndoom #7/105 Holo
-`dark-houndoom-neo-destiny-unlimited-holo-7` · checked 2026-12-04 · Fanatics, Goldin
+`dark-houndoom-neo-destiny-unlimited-holo-7` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/9ab44c7f-f780-499f-a673-0b72add8c5d3/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $3,360
-- **PSA 7**: 1 sale, newest 2023-05-19 at $29
-- **CGC 5.5**: 1 sale, newest 2026-11-23 at $101
+- **PSA 10**: 14 sales, newest 2026-12-06 at $3,100
+- **PSA 9**: 15 sales, newest 2026-11-26 at $389
+- **PSA 8**: 16 sales, newest 2026-12-07 at $975
+- **PSA 7**: 17 sales, newest 2026-11-26 at $198
+- **PSA 6**: 9 sales, newest 2026-12-06 at $123
+- **PSA 5**: 7 sales, newest 2026-12-02 at $160
+- **PSA 4**: 5 sales, newest 2026-09-29 at $93
+- **PSA 2**: 4 sales, newest 2026-11-14 at $82
+- **PSA 1**: 7 sales, newest 2026-12-07 at $103
+- **CGC 10**: 4 sales, newest 2026-05-19 at $606
+- **CGC 9**: 5 sales, newest 2026-11-16 at $271
+- **CGC 8.5**: 8 sales, newest 2026-11-15 at $203
+- **CGC 8**: 4 sales, newest 2026-08-09 at $132
+- **CGC 7**: 1 sale, newest 2026-10-06 at $213
+- **BGS 9.5**: 1 sale, newest 2026-11-04 at $770
+- **BGS 9**: 2 sales, newest 2026-10-02 at $325
+- **BGS 8.5**: 2 sales, newest 2026-10-25 at $228
+- **BGS 6**: 1 sale, newest 2026-06-05 at $125
+- **BGS 7.5**: 1 sale, newest 2026-08-02 at $106
+- **CGC 3.5**: 1 sale, newest 2026-10-18 at $74
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $101
+- **CGC 6**: 1 sale, newest 2026-07-19 at $104
+- **CGC 6.5**: 1 sale, newest 2026-05-30 at $112
+- **CGC 7.5**: 1 sale, newest 2026-08-09 at $126
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Porygon2 #8/105 Holo
 `dark-porygon2-neo-destiny-unlimited-holo-8` · checked 2026-12-04 · Fanatics, Goldin
