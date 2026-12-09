@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132976 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133020 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17063,14 +17063,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-12 at $1,699
 
 ## 2001 Pokémon Japanese The Town on No Map Arcanine #017 Holo 1st Edition
-`arcanine-japanese-the-town-on-no-map-1st-edition-holo-17` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`arcanine-japanese-the-town-on-no-map-1st-edition-holo-17` · checked 2026-12-09 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/bdb933f4-9390-4d74-aa9b-e0b9eda5917f/sold
 
-- **PSA 10**: 27 sales, newest 2026-12-02 at $3,000
-- **PSA 9**: 2 sales, newest 2026-11-28 at $797
-- **PSA 8**: 1 sale, newest 2026-10-10 at $729
-- **CGC 10**: 1 sale, newest 2026-07-07 at $2,250
-- **CGC 9**: 1 sale, newest 2022-06-22 at $119
-- **BGS 9.5**: 1 sale, newest 2023-10-04 at $325
+- **PSA 10**: 17 sales, newest 2026-12-02 at $3,000
+- **PSA 9**: 14 sales, newest 2026-11-28 at $797
+- **PSA 8**: 9 sales, newest 2026-11-22 at $507
+- **PSA 7**: 2 sales, newest 2026-10-01 at $480
+- **PSA 6**: 1 sale, newest 2026-05-06 at $300
+- **PSA 5**: 2 sales, newest 2026-10-26 at $400
+- **PSA 1**: 1 sale, newest 2025-12-23 at $190
+- **CGC 10**: 1 sale, newest 2026-11-15 at $854
+- **CGC 9**: 3 sales, newest 2026-10-14 at $649
+- **CGC 8.5**: 2 sales, newest 2026-08-17 at $300
+- **BGS 9.5**: 2 sales, newest 2026-08-30 at $780
+- **BGS 8.5**: 1 sale, newest 2026-07-22 at $305
+- **BGS Authentic**: 1 sale, newest 2026-07-16 at $285
+- **CGC 5.5**: 1 sale, newest 2026-11-04 at $285
+- **CGC Pristine 10**: 1 sale, newest 2026-07-07 at $2,250
 
 ## 2001 Pokémon Japanese The Town on No Map Ariados #009 Holo (Unlimited)
 `ariados-japanese-the-town-on-no-map-holo-9` · checked 2026-12-04 · Fanatics Collect
@@ -19787,9 +19796,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 5 sales, newest 2026-11-17 at $1,500
 
 ## 2002 Pokémon Japanese Mysterious Mountains Arcanine #017 Holo (Unlimited)
-`arcanine-japanese-mysterious-mountains-holo-17` · checked 2026-12-04 · eBay (3-year)
+`arcanine-japanese-mysterious-mountains-holo-17` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/bee27be1-7068-43a1-bbc3-5d8737a0c5a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-05 at $4,500
+- **PSA 10**: 10 sales, newest 2026-10-11 at $5,640
+- **PSA 9**: 7 sales, newest 2026-10-29 at $863
+- **PSA 8**: 2 sales, newest 2026-10-10 at $725
+- **CGC 7.5**: 1 sale, newest 2025-12-10 at $200
+- **CGC Pristine 10**: 1 sale, newest 2026-09-09 at $2,000
 
 ## 2002 Pokémon Japanese Mysterious Mountains Arcanine #017 Holo 1st Edition
 `arcanine-japanese-mysterious-mountains-1st-edition-holo-17` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/9dab7825-ce3b-4069-85bf-c420ee4b4326/sold
