@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 166793 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 166983 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -476,10 +476,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-09-13 at $25
 
 ## 1995 Pokémon Japanese Topsun Green Back Flareon #136
-`flareon-japanese-topsun-green-back-136` · checked 2026-12-05 · -
+`flareon-japanese-topsun-green-back-136` · checked 2026-12-10 · https://alt.xyz/itm/4f9c623b-6dd3-4721-b765-80dd0a063747/sold
 
-- **PSA 10**: 1 sale, newest 2026-04-28 at $1,375
-- **PSA 9**: 2 sales, newest 2026-03-23 at $70
+- **PSA 10**: 2 sales, newest 2026-11-29 at $1,098
+- **PSA 9**: 5 sales, newest 2026-10-12 at $302
+- **PSA 7**: 3 sales, newest 2026-11-19 at $32
+- **CGC 8**: 1 sale, newest 2026-08-26 at $65
+- **CGC 7**: 1 sale, newest 2026-03-03 at $41
+- **CGC Pristine 10**: 1 sale, newest 2026-04-28 at $979
 
 ## 1995 Pokémon Japanese Topsun Green Back Golduck #55
 `golduck-japanese-topsun-green-back-55` · checked 2026-12-05 · -
@@ -23279,10 +23283,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-04-04 at $99
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Flareon #10/110
-`flareon-legendary-collection-reverse-holo-10` · checked 2026-12-04 · Fanatics, Goldin
+`flareon-legendary-collection-reverse-holo-10` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/9d3cad90-99be-4ddc-b2da-def5ebd08a49/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-26 at $5,490
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $564
+- **PSA 10**: 15 sales, newest 2026-11-23 at $23,755
+- **PSA 9**: 13 sales, newest 2026-12-06 at $2,950
+- **PSA 8**: 16 sales, newest 2026-12-07 at $1,097
+- **PSA 7**: 13 sales, newest 2026-11-15 at $610
+- **PSA 6**: 13 sales, newest 2026-11-29 at $590
+- **PSA 5**: 12 sales, newest 2026-11-23 at $610
+- **PSA 4**: 12 sales, newest 2026-12-01 at $250
+- **PSA 3**: 5 sales, newest 2026-11-20 at $326
+- **PSA 2**: 2 sales, newest 2026-10-08 at $370
+- **PSA 1**: 12 sales, newest 2026-11-22 at $350
+- **CGC 10**: 9 sales, newest 2026-12-03 at $6,103
+- **CGC 9.5**: 2 sales, newest 2026-04-11 at $999
+- **CGC 9**: 10 sales, newest 2026-11-03 at $1,136
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $564
+- **CGC 8**: 7 sales, newest 2026-12-03 at $755
+- **CGC 7**: 3 sales, newest 2026-09-20 at $540
+- **BGS 9.5**: 1 sale, newest 2026-07-14 at $2,550
+- **BGS 9**: 4 sales, newest 2026-10-26 at $2,655
+- **BGS 8.5**: 7 sales, newest 2026-11-26 at $702
+- **BGS 8**: 1 sale, newest 2026-07-26 at $710
+- **CGC 3.5**: 2 sales, newest 2026-10-18 at $299
+- **CGC 5**: 1 sale, newest 2026-10-15 at $499
+- **CGC 5.5**: 3 sales, newest 2026-10-21 at $599
+- **CGC 6.5**: 1 sale, newest 2026-02-01 at $233
+- **CGC 7.5**: 5 sales, newest 2026-10-13 at $750
+- **CGC Authentic**: 2 sales, newest 2026-06-07 at $228
+- **SGC 3**: 1 sale, newest 2026-11-02 at $280
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Gengar #11/110
 `gengar-legendary-collection-reverse-holo-11` · checked 2026-12-04 · Fanatics, Goldin
