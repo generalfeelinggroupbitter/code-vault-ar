@@ -3872,3 +3872,5 @@ dark-porygon2-neo-destiny-unlimited-holo-8 | ONEREAD-DONE | 2026-12-10 | replace
 dark-primeape-japanese-rocket-57 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 16 grades
 dark-raichu-legendary-collection-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 122 from Alt; pop 38 grades
 dark-raichu-legendary-collection-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 196 from Alt; pop 47 grades
+dark-rapidash-japanese-rocket-78 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 70 from Alt; pop 28 grades
+dark-scizor-japanese-neo-destiny-holo-212 | ONEREAD-DONE | 2026-12-10 | replaced 24 sales of the last 12 months with 100 from Alt; pop 33 grades
