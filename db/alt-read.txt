@@ -4163,3 +4163,12 @@ glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | r
 glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 | replaced 90 sales of the last 12 months with 65 from Alt; pop 31 grades
 glaceon-v-japanese-eevee-heroes-alt-art-077 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 5 from Alt; pop 6 grades
 glaceon-vstar-sar-japanese-vstar-universe-217 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 127 from Alt; pop 27 grades
+flareon-gold-star-ex-power-keepers-holo-100 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+forretress-japanese-neo-genesis-holo-205 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2000 Pokemon Neo 2 Crossing the Ruins Japanese Holo Forretress #205
+gengar-ex-ex-firered-leafgreen-holo-108 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+gengar-ex-legend-maker-reverse-holo-5 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+gengar-japanese-mysterious-mountains-1st-edition-holo-44 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+gengar-japanese-mysterious-mountains-43 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2002 Pokemon Mysterious Mountains Japanese 1st Edition Gengar #43
+gengar-japanese-topsun-blue-back-94 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+geodude-ex-legend-maker-reverse-holo-53 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+glalie-ex-emerald-reverse-holo-13 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
