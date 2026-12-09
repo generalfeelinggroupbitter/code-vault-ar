@@ -4113,3 +4113,5 @@ furret-ar-japanese-battle-partners-110 | ONEREAD-DONE | 2026-12-10 | replaced 1 
 furret-ex-legend-maker-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 34 from Alt; pop 20 grades
 galarian-articuno-v-chilling-reign-alt-art-170 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 102 from Alt; pop 35 grades
 galarian-moltres-v-chilling-reign-alt-art-177 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 144 from Alt; pop 35 grades
+galarian-rapidash-v-chilling-reign-alt-art-168 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 76 from Alt; pop 28 grades
+galarian-slowking-v-chilling-reign-alt-art-179 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 126 from Alt; pop 32 grades
