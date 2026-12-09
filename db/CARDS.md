@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133532 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133768 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22410,12 +22410,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-22 at $3,000
 
 ## 2003 Pokémon EX Dragon Ampharos ex #89 Holo
-`ampharos-ex-ex-dragon-holo-89` · checked 2026-12-05 · -
+`ampharos-ex-ex-dragon-holo-89` · checked 2026-12-09 · https://alt.xyz/itm/a6a50daa-5038-4123-810b-bcdf735d2c3c/sold
 
-- **PSA 10**: 1 sale, newest 2026-04-23 at $5,000
-- **PSA 9**: 2 sales, newest 2026-12-02 at $1,200
-- **PSA 8**: 1 sale, newest 2025-09-18 at $140
-- **PSA 6**: 1 sale, newest 2026-12-04 at $239
+- **PSA 10**: 13 sales, newest 2026-11-29 at $17,690
+- **PSA 9**: 17 sales, newest 2026-12-01 at $1,200
+- **PSA 8**: 15 sales, newest 2026-11-29 at $832
+- **PSA 7**: 15 sales, newest 2026-11-05 at $799
+- **PSA 6**: 14 sales, newest 2026-12-04 at $239
+- **PSA 5**: 16 sales, newest 2026-11-28 at $213
+- **PSA 4**: 4 sales, newest 2026-10-06 at $270
+- **PSA 3**: 1 sale, newest 2026-04-10 at $75
+- **PSA 2**: 2 sales, newest 2026-11-30 at $187
+- **PSA 1**: 9 sales, newest 2026-11-22 at $135
+- **CGC 10**: 16 sales, newest 2026-11-12 at $1,996
+- **CGC 9.5**: 5 sales, newest 2026-11-01 at $2,125
+- **CGC 9**: 10 sales, newest 2026-11-20 at $750
+- **CGC 8.5**: 8 sales, newest 2026-10-03 at $403
+- **CGC 8**: 6 sales, newest 2026-11-08 at $435
+- **BGS 9.5**: 4 sales, newest 2026-09-07 at $5,000
+- **BGS 9**: 1 sale, newest 2026-09-07 at $569
+- **BGS 8.5**: 2 sales, newest 2026-08-22 at $345
+- **BGS 8**: 1 sale, newest 2026-11-09 at $475
+- **BGS 3.5**: 1 sale, newest 2026-03-11 at $73
+- **BGS 7.5**: 1 sale, newest 2026-09-11 at $213
+- **CGC 6**: 1 sale, newest 2026-10-11 at $252
+- **CGC 6.5**: 3 sales, newest 2026-10-24 at $300
+- **CGC Pristine 10**: 13 sales, newest 2026-11-12 at $10,470
 
 ## 2003 Pokémon EX Dragon Charizard #100 Holo
 `charizard-ex-dragon-holo-100` · checked 2026-12-05 · -
@@ -28217,9 +28237,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-13 at $2,569
 
 ## 2007 Pokémon EX Power Keepers Aggron #1 Holo
-`aggron-ex-power-keepers-holo-1` · checked 2026-12-08 · Alt
+`aggron-ex-power-keepers-holo-1` · checked 2026-12-09 · Alt, https://alt.xyz/itm/489291ab-dc9b-4e1a-beda-ce7adef05970/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $1,769
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,769
+- **PSA 9**: 16 sales, newest 2026-11-09 at $300
+- **PSA 8**: 5 sales, newest 2026-08-03 at $50
+- **PSA 7**: 4 sales, newest 2026-11-15 at $39
+- **PSA 6**: 4 sales, newest 2026-08-09 at $33
+- **CGC 10**: 4 sales, newest 2026-10-10 at $275
+- **CGC 9**: 5 sales, newest 2026-09-07 at $75
+- **CGC 8.5**: 1 sale, newest 2026-10-30 at $100
+- **CGC 8**: 1 sale, newest 2026-10-11 at $28
+- **CGC 7**: 1 sale, newest 2026-04-10 at $25
+- **BGS 9**: 1 sale, newest 2026-09-30 at $66
+- **BGS 8**: 1 sale, newest 2026-01-29 at $19
+- **CGC 5.5**: 1 sale, newest 2026-05-28 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-08-26 at $750
+- **SGC 9**: 1 sale, newest 2026-11-03 at $41
 
 ## 2007 Pokémon EX Power Keepers Aggron #1 Reverse Holo
 `aggron-ex-power-keepers-reverse-holo-1` · checked 2026-12-08 · eBay
