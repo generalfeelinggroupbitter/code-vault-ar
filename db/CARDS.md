@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133741 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133827 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17105,12 +17105,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-08 at $25
 
 ## 2001 Pokémon Japanese The Town on No Map Ariados #009 Holo 1st Edition
-`ariados-japanese-the-town-on-no-map-1st-edition-holo-9` · checked 2026-12-04 · Fanatics Collect
+`ariados-japanese-the-town-on-no-map-1st-edition-holo-9` · checked 2026-12-09 · Fanatics Collect, https://alt.xyz/itm/22d738d2-7f86-46cf-b1ce-a6c9cb036063/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-27 at $200
-- **PSA 8**: 1 sale, newest 2026-09-16 at $80
+- **PSA 10**: 14 sales, newest 2026-11-26 at $290
+- **PSA 9**: 9 sales, newest 2026-12-04 at $155
+- **PSA 8**: 4 sales, newest 2026-09-16 at $80
+- **PSA 7**: 1 sale, newest 2026-04-21 at $50
 - **PSA 6**: 1 sale, newest 2026-11-15 at $26
+- **CGC 10**: 4 sales, newest 2026-09-17 at $108
+- **CGC 9**: 3 sales, newest 2026-10-18 at $84
+- **CGC 8.5**: 1 sale, newest 2026-11-04 at $66
 - **CGC 8**: 1 sale, newest 2026-09-06 at $72
+- **CGC 7**: 3 sales, newest 2026-11-08 at $26
+- **BGS 9.5**: 1 sale, newest 2026-03-16 at $70
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $25
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-10-16 at $375
 
 ## 2001 Pokémon Japanese The Town on No Map Azumarill #026 Holo (Unlimited)
 `azumarill-japanese-the-town-on-no-map-holo-26` · checked 2026-12-04 · Fanatics Collect
@@ -25060,9 +25070,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-24 at $180
 
 ## 2005 Pokémon EX Unseen Forces Ariados #2 Holo
-`ariados-ex-unseen-forces-holo-2` · checked 2026-12-06 · Fanatics
+`ariados-ex-unseen-forces-holo-2` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/9c9ee6dd-bbfb-4981-8a59-8d2e5e83e4c6/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $810
+- **PSA 10**: 3 sales, newest 2026-11-08 at $810
+- **PSA 9**: 10 sales, newest 2026-10-08 at $125
+- **PSA 8**: 10 sales, newest 2026-11-05 at $68
+- **PSA 7**: 4 sales, newest 2026-10-08 at $39
+- **PSA 6**: 2 sales, newest 2026-10-07 at $16
+- **PSA 5**: 1 sale, newest 2026-08-28 at $13
+- **CGC 10**: 3 sales, newest 2026-03-18 at $60
+- **CGC 9.5**: 3 sales, newest 2026-05-20 at $22
+- **CGC 9**: 4 sales, newest 2026-07-10 at $38
+- **CGC 8.5**: 3 sales, newest 2026-08-09 at $12
+- **CGC 8**: 3 sales, newest 2026-09-11 at $50
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $9
 
 ## 2005 Pokémon EX Unseen Forces Bellossom #3 Holo
 `bellossom-ex-unseen-forces-holo-3` · checked 2026-12-06 · eBay, Goldin, Heritage
