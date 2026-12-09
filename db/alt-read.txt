@@ -4097,3 +4097,5 @@ flareon-japanese-topsun-green-back-136 | ONEREAD-DONE | 2026-12-10 | replaced 3 
 flareon-legendary-collection-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 182 from Alt; pop 42 grades
 flareon-skyridge-holo-h7 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 135 from Alt; pop 38 grades
 flareon-sv-black-star-promo-167-holo | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 162 from Alt; pop 28 grades
+flareon-v-japanese-eevee-heroes-alt-art-073 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 61 from Alt; pop 24 grades
+flash-japanese-vending-series-2 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 21 from Alt; pop 8 grades

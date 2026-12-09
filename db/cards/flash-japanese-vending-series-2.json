@@ -24,65 +24,144 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 5",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-10-25",
    "g": "PSA 10",
-   "usd": 1400.0,
-   "v": "eBay (buy now)"
+   "usd": 1400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 546,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-23",
    "g": "PSA 9",
-   "usd": 289.99,
-   "v": "eBay (buy now)"
+   "usd": 290,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-09-20",
    "g": "PSA 10",
-   "usd": 860.0,
-   "v": "eBay (auction, 23 bids)"
-  },
-  {
-   "d": "2026-09-04",
-   "g": "PSA 10",
-   "usd": 1432.0,
-   "v": "eBay (buy now)"
+   "usd": 860,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-01",
    "g": "PSA 10",
-   "usd": 1500.0,
-   "v": "eBay (buy now)"
+   "usd": 1500,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-08-31",
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 1100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-27",
    "g": "PSA 9",
-   "usd": 1000.0,
-   "v": "eBay (auction, 1 bids)"
+   "usd": 175,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-12",
+   "d": "2026-08-10",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-12",
+   "g": "PSA 10",
+   "usd": 296,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-29",
    "g": "PSA 10",
    "usd": 500,
-   "v": "eBay (buy now)"
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 8",
+   "usd": 11,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-15",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 10",
+   "usd": 458,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "PSA 9",
+   "usd": 59,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-01-03",
    "g": "PSA 10",
    "usd": 299,
-   "v": "eBay (buy now)"
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "note": "Japanese Vending Series 2 (Red) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
  "sources": [
   "eBay",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/765d1f0b-7f79-422e-bbc9-0904dabec64c/sold"
  ],
  "searched": [
   "Goldin",
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-10",
  "why": "set",
  "story": [
   [
@@ -121,6 +200,10 @@
   ],
   [
    "PSA 2",
+   1
+  ],
+  [
+   "BGS 9.5",
    1
   ]
  ]

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 167274 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 167342 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6592,10 +6592,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-08-02 at $8
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Flash
-`flash-japanese-vending-series-2` · checked 2026-12-04 · eBay, eBay (3-year)
+`flash-japanese-vending-series-2` · checked 2026-12-10 · eBay, eBay (3-year), https://alt.xyz/itm/765d1f0b-7f79-422e-bbc9-0904dabec64c/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-25 at $1,400
-- **PSA 9**: 2 sales, newest 2026-09-23 at $290
+- **PSA 10**: 11 sales, newest 2026-10-25 at $1,400
+- **PSA 9**: 8 sales, newest 2026-12-04 at $80
+- **PSA 8**: 1 sale, newest 2026-05-17 at $11
+- **PSA 5**: 1 sale, newest 2026-11-23 at $26
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Hitmonchan #107
 `hitmonchan-japanese-vending-series-2-107` · checked 2026-12-04 · Goldin, eBay, eBay (3-year)
@@ -36968,10 +36970,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-12-03 at $280
 
 ## 2021 Pokémon Japanese Eevee Heroes Flareon V #073/069 Alt Art
-`flareon-v-japanese-eevee-heroes-alt-art-073` · checked 2026-12-07 · -
+`flareon-v-japanese-eevee-heroes-alt-art-073` · checked 2026-12-10 · https://alt.xyz/itm/fd08c7e9-3aba-40af-95e2-dbba8be221b0/sold
 
-- **PSA 10**: 21 sales, newest 2026-12-05 at $194
-- **CGC 10**: 1 sale, newest 2025-05-10 at $55
+- **PSA 10**: 30 sales, newest 2026-12-06 at $251
+- **PSA 9**: 16 sales, newest 2026-11-10 at $90
+- **PSA 8**: 2 sales, newest 2026-08-19 at $85
+- **PSA 7**: 1 sale, newest 2026-01-23 at $71
+- **CGC 10**: 7 sales, newest 2026-09-13 at $84
+- **CGC 9**: 5 sales, newest 2026-09-27 at $79
+- **CGC 8.5**: 2 sales, newest 2026-09-08 at $88
+- **BGS 9.5**: 3 sales, newest 2026-08-23 at $99
+- **BGS Black Label 10**: 1 sale, newest 2026-06-17 at $4,500
+- **CGC 6.5**: 1 sale, newest 2026-01-26 at $60
+- **CGC Pristine 10**: 9 sales, newest 2026-11-19 at $253
 
 ## 2021 Pokémon Japanese Eevee Heroes Glaceon V #077/069 Alt Art
 `glaceon-v-japanese-eevee-heroes-alt-art-077` · checked 2026-12-07 · -
