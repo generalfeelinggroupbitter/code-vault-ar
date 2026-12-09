@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 151477 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 151718 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5197,29 +5197,55 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-11 at $110
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Golbat #42 Holo
-`dark-golbat-japanese-rocket-42-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`dark-golbat-japanese-rocket-42-holo` · checked 2026-12-09 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/f1692b83-4dc2-448a-a5e5-5e1f6dfcd060/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $325
-- **PSA 9**: 2 sales, newest 2026-11-09 at $125
-- PSA 8: *none found*
-- PSA 7: *none found*
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
+- **PSA 10**: 16 sales, newest 2026-11-30 at $325
+- **PSA 9**: 16 sales, newest 2026-12-04 at $75
+- **PSA 8**: 14 sales, newest 2026-12-06 at $49
+- **PSA 7**: 13 sales, newest 2026-07-19 at $45
+- **PSA 6**: 5 sales, newest 2026-12-01 at $45
+- **PSA 5**: 8 sales, newest 2026-11-19 at $16
+- **PSA 4**: 2 sales, newest 2026-11-03 at $20
+- **PSA 3**: 2 sales, newest 2026-11-19 at $17
+- **PSA 2**: 2 sales, newest 2026-05-05 at $20
 - PSA 1: *none found*
-- **CGC 10**: 2 sales, newest 2026-11-11 at $154
-- **CGC 9**: 2 sales, newest 2026-11-30 at $28
-- **CGC 8.5**: 3 sales, newest 2026-11-30 at $25
+- **CGC 10**: 15 sales, newest 2026-11-11 at $154
+- **CGC 9**: 16 sales, newest 2026-11-30 at $28
+- **CGC 8.5**: 7 sales, newest 2026-11-30 at $25
+- **CGC 8**: 13 sales, newest 2026-11-25 at $22
+- **CGC 7**: 4 sales, newest 2026-11-09 at $26
+- **BGS 9.5**: 1 sale, newest 2026-03-26 at $50
+- **BGS 9**: 1 sale, newest 2026-08-07 at $65
+- **BGS 8.5**: 3 sales, newest 2026-08-28 at $150
 - Raw: *none found*
-- **CGC 7.5**: 1 sale, newest 2026-11-29 at $18
-- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $275
+- **BGS 6.5**: 1 sale, newest 2026-09-13 at $30
+- **CGC 4.5**: 2 sales, newest 2026-09-20 at $20
+- **CGC 5**: 1 sale, newest 2026-08-02 at $24
+- **CGC 5.5**: 3 sales, newest 2026-11-02 at $10
+- **CGC 6**: 1 sale, newest 2026-11-08 at $18
+- **CGC 6.5**: 7 sales, newest 2026-11-11 at $10
+- **CGC 7.5**: 5 sales, newest 2026-11-29 at $18
+- **CGC Authentic**: 8 sales, newest 2026-09-27 at $17
+- **CGC Pristine 10**: 6 sales, newest 2026-11-19 at $275
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Golduck #55
-`dark-golduck-japanese-rocket-55` · checked 2026-12-04 · Heritage, Fanatics Collect
+`dark-golduck-japanese-rocket-55` · checked 2026-12-09 · Heritage, Fanatics Collect, https://alt.xyz/itm/3146fd98-b0d8-4724-bb1c-252cf8219570/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $312
+- **PSA 10**: 16 sales, newest 2026-11-04 at $495
+- **PSA 9**: 16 sales, newest 2026-11-27 at $41
+- **PSA 8**: 4 sales, newest 2026-12-04 at $40
+- **PSA 7**: 2 sales, newest 2026-10-04 at $91
+- **PSA 6**: 5 sales, newest 2026-10-10 at $41
+- **CGC 10**: 7 sales, newest 2026-11-09 at $150
+- **CGC 9.5**: 4 sales, newest 2026-12-06 at $26
+- **CGC 9**: 9 sales, newest 2026-11-20 at $37
+- **CGC 8.5**: 6 sales, newest 2026-10-12 at $19
+- **CGC 8**: 3 sales, newest 2026-09-06 at $12
+- **CGC 6.5**: 1 sale, newest 2026-09-06 at $6
+- **CGC 7.5**: 6 sales, newest 2026-11-01 at $18
+- **CGC Authentic**: 5 sales, newest 2026-10-30 at $349
+- **CGC Pristine 10**: 3 sales, newest 2026-10-01 at $160
+- **PSA Authentic**: 1 sale, newest 2026-11-16 at $475
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Gyarados #130 Holo
 `dark-gyarados-japanese-rocket-130-holo` · checked 2026-12-09 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
