@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 169381 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 169816 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20995,12 +20995,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-03-16 at $2,400
 
 ## 2002 Pokémon Expedition Holo Gengar #13/165
-`gengar-expedition-holo-13` · checked 2026-12-04 · Fanatics, Goldin
+`gengar-expedition-holo-13` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/8cfb38cd-9291-4a2e-9238-4538f9c8b401/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $97,600
-- **PSA 9**: 8 sales, newest 2026-11-30 at $3,660
-- **PSA 8**: 5 sales, newest 2026-11-30 at $1,950
-- **BGS 9.5**: 1 sale, newest 2026-08-10 at $7,442
+- **PSA 10**: 15 sales, newest 2026-12-03 at $96,601
+- **PSA 9**: 16 sales, newest 2026-12-06 at $4,450
+- **PSA 8**: 16 sales, newest 2026-12-04 at $2,875
+- **PSA 7**: 16 sales, newest 2026-12-02 at $1,681
+- **PSA 6**: 15 sales, newest 2026-12-04 at $1,150
+- **PSA 5**: 15 sales, newest 2026-12-07 at $800
+- **PSA 4**: 14 sales, newest 2026-12-06 at $552
+- **PSA 3**: 8 sales, newest 2026-09-02 at $449
+- **PSA 2**: 6 sales, newest 2026-09-11 at $493
+- **PSA 1**: 15 sales, newest 2026-12-07 at $533
+- **CGC 10**: 13 sales, newest 2026-11-22 at $6,600
+- **CGC 9.5**: 3 sales, newest 2026-08-04 at $3,300
+- **CGC 9**: 8 sales, newest 2026-11-03 at $3,200
+- **CGC 8.5**: 6 sales, newest 2026-11-03 at $2,182
+- **CGC 8**: 9 sales, newest 2026-11-23 at $1,954
+- **CGC 7**: 1 sale, newest 2026-10-25 at $1,530
+- **BGS 9.5**: 11 sales, newest 2026-10-11 at $13,387
+- **BGS 9**: 13 sales, newest 2026-11-16 at $2,938
+- **BGS 8.5**: 14 sales, newest 2026-12-03 at $1,440
+- **BGS 8**: 5 sales, newest 2026-09-27 at $1,979
+- **BGS 6.5**: 1 sale, newest 2026-08-27 at $660
+- **BGS 7.5**: 1 sale, newest 2026-10-04 at $1,700
+- **CGC 3**: 1 sale, newest 2026-04-08 at $275
+- **CGC 4**: 2 sales, newest 2026-12-06 at $500
+- **CGC 4.5**: 1 sale, newest 2026-10-13 at $799
+- **CGC 5**: 1 sale, newest 2026-03-16 at $474
+- **CGC 5.5**: 3 sales, newest 2026-10-05 at $831
+- **CGC 6**: 1 sale, newest 2026-09-12 at $849
+- **CGC 6.5**: 4 sales, newest 2026-11-28 at $1,275
+- **CGC 7.5**: 3 sales, newest 2026-11-15 at $1,440
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $372
+- **PSA 6.5**: 1 sale, newest 2026-08-16 at $1,000
+- **PSA 7.5**: 2 sales, newest 2026-09-26 at $1,550
+- **PSA 8.5**: 5 sales, newest 2026-08-27 at $2,600
+- **PSA Authentic**: 2 sales, newest 2026-07-04 at $475
+- **SGC 7**: 1 sale, newest 2026-02-15 at $465
 
 ## 2002 Pokémon Expedition Holo Golem #14/165
 `golem-expedition-holo-14` · checked 2026-12-04 · Fanatics, Goldin
@@ -31658,19 +31690,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-10-27 at $250
 
 ## 2006 Pokémon EX Legend Maker Gengar #5 Holo
-`gengar-ex-legend-maker-holo-5` · checked 2026-12-06 · eBay, Alt, Fanatics, Heritage
+`gengar-ex-legend-maker-holo-5` · checked 2026-12-10 · eBay, Alt, Fanatics, Heritage, https://alt.xyz/itm/f0319f34-99f4-46c0-bfc1-0509130a87dd/sold
 
-- **PSA 10**: 2 sales, newest 2026-02-22 at $5,556
-- **PSA 9**: 8 sales, newest 2026-10-24 at $4,050
-- **PSA 8**: 5 sales, newest 2026-11-23 at $479
-- **PSA 7**: 6 sales, newest 2026-12-03 at $320
-- **PSA 6**: 5 sales, newest 2026-11-04 at $550
-- **PSA 5**: 1 sale, newest 2026-01-04 at $85
-- **PSA 3**: 2 sales, newest 2026-12-04 at $200
-- **CGC 10**: 4 sales, newest 2026-12-03 at $1,026
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $166
-- **CGC 8**: 1 sale, newest 2026-06-10 at $229
-- **CGC 7.5**: 1 sale, newest 2026-11-29 at $275
+- **PSA 10**: 16 sales, newest 2026-11-29 at $19,777
+- **PSA 9**: 17 sales, newest 2026-12-06 at $810
+- **PSA 8**: 15 sales, newest 2026-12-06 at $525
+- **PSA 7**: 17 sales, newest 2026-12-06 at $350
+- **PSA 6**: 17 sales, newest 2026-12-06 at $350
+- **PSA 5**: 16 sales, newest 2026-12-09 at $179
+- **PSA 4**: 8 sales, newest 2026-12-05 at $150
+- **PSA 3**: 14 sales, newest 2026-12-04 at $200
+- **PSA 2**: 3 sales, newest 2026-10-28 at $90
+- **PSA 1**: 16 sales, newest 2026-11-01 at $191
+- **CGC 10**: 16 sales, newest 2026-12-03 at $1,026
+- **CGC 9.5**: 2 sales, newest 2026-10-20 at $2,900
+- **CGC 9**: 15 sales, newest 2026-10-20 at $800
+- **CGC 8.5**: 12 sales, newest 2026-12-03 at $166
+- **CGC 8**: 13 sales, newest 2026-11-16 at $248
+- **CGC 7**: 3 sales, newest 2026-11-11 at $229
+- **BGS 9.5**: 2 sales, newest 2026-06-06 at $1,750
+- **BGS 9**: 3 sales, newest 2026-09-21 at $730
+- **BGS 8.5**: 5 sales, newest 2026-11-22 at $866
+- **BGS 8**: 1 sale, newest 2026-11-15 at $214
+- **BGS 6**: 1 sale, newest 2026-11-26 at $203
+- **CGC 3.5**: 2 sales, newest 2026-09-13 at $163
+- **CGC 4.5**: 2 sales, newest 2026-12-08 at $113
+- **CGC 5**: 2 sales, newest 2026-10-10 at $150
+- **CGC 5.5**: 1 sale, newest 2026-04-12 at $44
+- **CGC 6**: 1 sale, newest 2026-11-15 at $156
+- **CGC 6.5**: 4 sales, newest 2026-11-08 at $115
+- **CGC 7.5**: 8 sales, newest 2026-11-28 at $275
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-08-27 at $9,554
+- **PSA 6.5**: 1 sale, newest 2026-04-10 at $165
+- **PSA 8.5**: 1 sale, newest 2026-09-29 at $690
+- **PSA Authentic**: 2 sales, newest 2026-11-08 at $335
 
 ## 2006 Pokémon EX Legend Maker Gengar #5 Reverse Holo
 `gengar-ex-legend-maker-reverse-holo-5` · checked 2026-12-06 · eBay, Fanatics, Heritage
