@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 160045 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 160121 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29200,10 +29200,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-05 at $75
 
 ## 2006 Pokémon EX Crystal Guardians Duskull #51 Reverse Holo
-`duskull-ex-crystal-guardians-reverse-holo-51` · checked 2026-12-08 · eBay, Fanatics
+`duskull-ex-crystal-guardians-reverse-holo-51` · checked 2026-12-10 · eBay, Fanatics, https://alt.xyz/itm/1aea7ce2-bf47-47f9-b6ff-954403db4892/sold
 
-- **PSA 10**: 1 sale, newest 2025-05-21 at $130
-- **CGC 9**: 1 sale, newest 2026-12-01 at $90
+- **PSA 10**: 9 sales, newest 2026-11-08 at $3,720
+- **PSA 9**: 8 sales, newest 2026-11-18 at $238
+- **PSA 8**: 10 sales, newest 2026-11-22 at $120
+- **PSA 7**: 1 sale, newest 2026-12-05 at $53
+- **CGC 10**: 5 sales, newest 2026-10-18 at $300
+- **CGC 9.5**: 2 sales, newest 2026-09-27 at $89
+- **CGC 9**: 3 sales, newest 2026-11-30 at $90
+- **CGC 8.5**: 3 sales, newest 2026-03-18 at $35
+- **CGC 5.5**: 1 sale, newest 2026-02-15 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-11-15 at $2,760
 
 ## 2006 Pokémon EX Crystal Guardians Exploud ex #92 Holo
 `exploud-ex-ex-crystal-guardians-holo-92` · checked 2026-12-08 · eBay, Heritage, Fanatics
@@ -33748,20 +33756,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-11-19 at $128
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Dusknoir Lv.X Holo #96
-`dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-08 · -
+`dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-10 · https://alt.xyz/itm/34495be1-27bb-4a04-a6c5-fb7cef5b1578/sold
 
 - **PSA 10**: 5 sales, newest 2026-11-27 at $18,000
 - **PSA 9**: 13 sales, newest 2026-11-08 at $730
-- **PSA 8**: 19 sales, newest 2026-10-16 at $870
-- PSA 7: *none found*
-- **PSA 6**: 1 sale, newest 2026-03-06 at $48
-- PSA 5: *none found*
+- **PSA 8**: 14 sales, newest 2026-10-16 at $870
+- **PSA 7**: 14 sales, newest 2026-12-06 at $193
+- **PSA 6**: 9 sales, newest 2026-11-20 at $82
+- **PSA 5**: 6 sales, newest 2026-10-06 at $150
+- **PSA 3**: 1 sale, newest 2026-09-25 at $45
+- **PSA 1**: 2 sales, newest 2026-09-25 at $90
 - **CGC 9.5**: 1 sale, newest 2026-11-20 at $406
 - **CGC 9**: 4 sales, newest 2026-10-04 at $700
 - **CGC 8.5**: 2 sales, newest 2026-10-18 at $470
 - **CGC 8**: 3 sales, newest 2026-09-25 at $200
+- **CGC 7**: 1 sale, newest 2026-05-12 at $59
 - **BGS 9**: 1 sale, newest 2026-11-11 at $380
 - **BGS 8.5**: 1 sale, newest 2026-09-28 at $250
+- **CGC 5.5**: 1 sale, newest 2026-01-04 at $24
+- **CGC 6.5**: 1 sale, newest 2026-08-12 at $32
+- **CGC 7.5**: 1 sale, newest 2026-08-09 at $83
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $34
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Heatran Lv.X #97 Holo
 `heatran-lv-x-stormfront-holo-97` · checked 2026-12-08 · -

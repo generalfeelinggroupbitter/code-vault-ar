@@ -3985,3 +3985,5 @@ dragapult-shining-fates-shiny-vault-sv062 | MACHINE-FAIL | 2026-12-10 | no exact
 dragonite-expedition-reverse-holo-9 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 drake-s-stadium-ex-power-keepers-reverse-holo-72 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2007 Pokemon Ex Power Keepers Drake's Stadium #72 / 2007 Pokemon Ex Power Keepers Drake's Stadium #72 / 2007 Pokemon Ex Power Keepers Drake's Stadium #72
 dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dusknoir-lv-x-stormfront-96-holo | ONEREAD-DONE | 2026-12-10 | replaced 50 sales of the last 12 months with 81 from Alt; pop 31 grades
+duskull-ex-crystal-guardians-reverse-holo-51 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 46 from Alt; pop 27 grades
