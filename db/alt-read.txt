@@ -3502,3 +3502,11 @@ typhlosion-neo-genesis-1st-edition-holo-18 | ONEREAD-DONE | 2026-12-09 | replace
 kingdra-neo-genesis-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 174 from Alt; pop 43 grades
 skarmory-neo-genesis-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 181 from Alt; pop 36 grades
 togetic-neo-genesis-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 167 from Alt; pop 42 grades
+pichu-japanese-neo-genesis-holo-172 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 112 from Alt; pop 29 grades
+slowking-japanese-neo-genesis-holo-199 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 202 from Alt; pop 43 grades
+togetic-japanese-neo-genesis-holo-176 | ONEREAD-DONE | 2026-12-09 | replaced 12 sales of the last 12 months with 195 from Alt; pop 44 grades
+kingdra-japanese-neo-genesis-holo-230 | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 164 from Alt; pop 41 grades
+azumarill-japanese-neo-genesis-holo-184 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 173 from Alt; pop 43 grades
+feraligatr-japanese-neo-genesis-holo-160 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 178 from Alt; pop 44 grades
+ampharos-japanese-neo-genesis-holo-181 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 178 from Alt; pop 40 grades
+skarmory-japanese-neo-genesis-holo-227 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 162 from Alt; pop 42 grades

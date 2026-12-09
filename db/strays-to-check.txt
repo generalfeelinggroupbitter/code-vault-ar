@@ -79,3 +79,5 @@ unown-a-neo-discovery-unlimited-holo-14 | CGC 9 | $14 | 2026-02-26 | Alt-reporte
 wobbuffet-neo-discovery-unlimited-holo-16 | PSA 9 | $45 | 2026-05-22 | Alt-reported CardHobby (auction) | grade median $274 | OPEN
 muk-japanese-fossil-89-holo | PSA 3 | $4 | 2026-07-05 | Alt-reported eBay (auction) | grade median $18 | OPEN
 brock-gym-heroes-unlimited-holo-15 | CGC 10 | $37 | 2026-06-05 | Alt-reported eBay (auction) | grade median $156 | OPEN
+ampharos-japanese-neo-genesis-holo-181 | CGC 8 | $7 | 2026-04-11 | Alt-reported eBay (auction) | grade median $32 | OPEN
+ampharos-japanese-neo-genesis-holo-181 | CGC 10 | $31 | 2025-12-11 | Alt-reported Alt (auction) | grade median $125 | OPEN
