@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 131526 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 131673 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26643,17 +26643,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-03-18 at $112
 
 ## 2006 Pokémon EX Legend Maker Aerodactyl #1 Holo
-`aerodactyl-ex-legend-maker-holo-1` · checked 2026-12-06 · eBay, Heritage
+`aerodactyl-ex-legend-maker-holo-1` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/1ea192e2-ffc0-4c4d-8b6c-2bf60a13efab/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-06 at $1,405
-- **PSA 9**: 3 sales, newest 2026-05-04 at $200
-- **PSA 8**: 1 sale, newest 2026-03-13 at $66
+- **PSA 10**: 9 sales, newest 2026-11-29 at $6,000
+- **PSA 9**: 17 sales, newest 2026-11-29 at $301
+- **PSA 8**: 15 sales, newest 2026-11-08 at $252
+- **PSA 7**: 15 sales, newest 2026-11-27 at $99
+- **PSA 6**: 6 sales, newest 2026-12-01 at $80
+- **PSA 5**: 3 sales, newest 2026-11-23 at $60
+- **PSA 4**: 1 sale, newest 2026-12-07 at $39
+- **PSA 3**: 1 sale, newest 2026-03-01 at $29
+- **PSA 1**: 1 sale, newest 2026-07-21 at $70
+- **CGC 10**: 5 sales, newest 2026-11-08 at $300
+- **CGC 9.5**: 1 sale, newest 2026-07-05 at $83
+- **CGC 9**: 12 sales, newest 2026-11-30 at $150
+- **CGC 8.5**: 3 sales, newest 2026-09-21 at $100
+- **CGC 8**: 2 sales, newest 2026-03-05 at $60
+- **BGS 9**: 1 sale, newest 2026-04-17 at $98
+- **BGS 8**: 1 sale, newest 2026-05-15 at $113
+- **CGC 3.5**: 2 sales, newest 2026-10-13 at $25
+- **CGC 6**: 1 sale, newest 2026-05-03 at $20
+- **CGC 7.5**: 1 sale, newest 2026-07-19 at $42
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $24
 
 ## 2006 Pokémon EX Legend Maker Aerodactyl #1 Reverse Holo
-`aerodactyl-ex-legend-maker-reverse-holo-1` · checked 2026-12-06 · eBay, Heritage
+`aerodactyl-ex-legend-maker-reverse-holo-1` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/19297f83-7c0f-4b1f-8ba2-b5b343d2545d/sold
 
-- **PSA 8**: 2 sales, newest 2026-07-05 at $400
-- **CGC 6.5**: 1 sale, newest 2026-07-27 at $120
+- **PSA 9**: 3 sales, newest 2026-10-25 at $2,850
+- **PSA 8**: 12 sales, newest 2026-12-08 at $550
+- **PSA 7**: 9 sales, newest 2026-10-20 at $426
+- **PSA 6**: 4 sales, newest 2026-11-01 at $269
+- **PSA 5**: 6 sales, newest 2026-11-07 at $250
+- **PSA 1**: 2 sales, newest 2026-10-18 at $120
+- **CGC 10**: 3 sales, newest 2026-11-01 at $1,800
+- **CGC 9.5**: 1 sale, newest 2026-05-04 at $400
+- **CGC 9**: 1 sale, newest 2026-09-09 at $379
+- **CGC 8.5**: 3 sales, newest 2026-10-12 at $250
+- **CGC 8**: 3 sales, newest 2026-11-22 at $158
+- **CGC 7**: 3 sales, newest 2026-11-22 at $94
+- **CGC 5**: 1 sale, newest 2026-07-30 at $50
+- **CGC 6**: 1 sale, newest 2026-10-25 at $86
+- **CGC 6.5**: 2 sales, newest 2026-07-27 at $120
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $31
 
 ## 2006 Pokémon EX Legend Maker Aggron #2 Holo
 `aggron-ex-legend-maker-holo-2` · checked 2026-12-06 · eBay, Heritage
