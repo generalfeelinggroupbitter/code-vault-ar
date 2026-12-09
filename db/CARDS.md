@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 145833 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 145938 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25780,9 +25780,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-09-02 at $125
 
 ## 2005 Pokémon EX Emerald Claydol #24 Reverse Holo
-`claydol-ex-emerald-reverse-holo-24` · checked 2026-12-08 · eBay
+`claydol-ex-emerald-reverse-holo-24` · checked 2026-12-09 · eBay, https://alt.xyz/itm/14c86663-e4c8-4b75-91c5-eed2c76d72e0/sold
 
-- **PSA 9**: 1 sale, newest 2026-01-17 at $59
+- **CGC 10**: 1 sale, newest 2026-10-18 at $480
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $156
+- **CGC 9**: 5 sales, newest 2026-11-15 at $107
+- **CGC 8**: 1 sale, newest 2026-09-27 at $70
+- **CGC 7**: 1 sale, newest 2026-08-30 at $49
 
 ## 2005 Pokémon EX Emerald Combusken #25 Reverse Holo
 `combusken-ex-emerald-reverse-holo-25` · checked 2026-12-08 · eBay
@@ -29941,14 +29945,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-06 at $11
 
 ## 2007 Pokémon EX Power Keepers Claydol ex #93 Holo
-`claydol-ex-ex-power-keepers-holo-93` · checked 2026-12-08 · Heritage, eBay, Fanatics
+`claydol-ex-ex-power-keepers-holo-93` · checked 2026-12-09 · Heritage, eBay, Fanatics, https://alt.xyz/itm/f4508fd2-8f0f-4082-84a9-f0c77b3f774f/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $2,280
-- **PSA 9**: 3 sales, newest 2026-11-30 at $348
-- **PSA 8**: 1 sale, newest 2025-12-14 at $100
-- **PSA 7**: 1 sale, newest 2026-02-06 at $54
-- **PSA 5**: 1 sale, newest 2026-08-01 at $52
-- **CGC 9.5**: 2 sales, newest 2026-07-29 at $152
+- **PSA 10**: 16 sales, newest 2026-12-03 at $2,280
+- **PSA 9**: 16 sales, newest 2026-12-08 at $650
+- **PSA 8**: 16 sales, newest 2026-12-05 at $199
+- **PSA 7**: 12 sales, newest 2026-12-02 at $225
+- **PSA 6**: 6 sales, newest 2026-11-10 at $100
+- **PSA 5**: 2 sales, newest 2026-10-25 at $106
+- **PSA 4**: 1 sale, newest 2025-12-23 at $43
+- **PSA 1**: 6 sales, newest 2026-12-08 at $70
+- **CGC 10**: 3 sales, newest 2026-07-26 at $312
+- **CGC 9.5**: 3 sales, newest 2026-11-01 at $276
+- **CGC 9**: 8 sales, newest 2026-10-07 at $300
+- **CGC 8.5**: 8 sales, newest 2026-10-20 at $180
+- **CGC 8**: 4 sales, newest 2026-12-08 at $72
+- **BGS 9.5**: 2 sales, newest 2026-09-06 at $390
+- **BGS 9**: 3 sales, newest 2026-11-08 at $350
+- **BGS 5.5**: 1 sale, newest 2026-01-28 at $31
+- **CGC Authentic**: 2 sales, newest 2026-10-18 at $26
+- **PSA 8.5**: 1 sale, newest 2026-10-06 at $450
 
 ## 2007 Pokémon EX Power Keepers Combusken #29 Reverse Holo
 `combusken-ex-power-keepers-reverse-holo-29` · checked 2026-12-08 · eBay
