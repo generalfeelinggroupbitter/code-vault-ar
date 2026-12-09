@@ -3609,3 +3609,5 @@ bagon-ex-delta-species-reverse-holo-58 | ONEREAD-DONE | 2026-12-09 | replaced 3 
 baltoy-ex-holon-phantoms-reverse-holo-59 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 44 from Alt; pop 22 grades
 banette-ex-crystal-guardians-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 62 from Alt; pop 27 grades
 banette-ex-ex-legend-maker-holo-85 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 91 from Alt; pop 39 grades
+banette-ex-power-keepers-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 74 from Alt; pop 27 grades
+banette-gx-hidden-fates-shiny-vault-sv61 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 75 from Alt; pop 26 grades

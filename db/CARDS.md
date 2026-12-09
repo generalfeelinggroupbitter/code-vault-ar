@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 134985 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135132 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28536,10 +28536,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-07-16 at $120
 
 ## 2007 Pokémon EX Power Keepers Banette #4 Holo
-`banette-ex-power-keepers-holo-4` · checked 2026-12-08 · Alt
+`banette-ex-power-keepers-holo-4` · checked 2026-12-09 · Alt, https://alt.xyz/itm/d37de94d-dd5d-4ec2-b191-1b5441b6676c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $1,294
-- **PSA 9**: 1 sale, newest 2026-07-21 at $68
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,294
+- **PSA 9**: 16 sales, newest 2026-11-05 at $170
+- **PSA 8**: 15 sales, newest 2026-11-29 at $66
+- **PSA 7**: 2 sales, newest 2026-11-22 at $48
+- **PSA 6**: 1 sale, newest 2026-11-29 at $29
+- **PSA 1**: 1 sale, newest 2026-09-04 at $60
+- **CGC 10**: 4 sales, newest 2026-10-18 at $510
+- **CGC 9**: 7 sales, newest 2026-10-08 at $63
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $35
+- **CGC 8**: 5 sales, newest 2026-10-13 at $40
+- **CGC 7**: 1 sale, newest 2026-10-19 at $18
+- **CGC 6**: 1 sale, newest 2026-11-10 at $12
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $1,080
 
 ## 2007 Pokémon EX Power Keepers Beldum #45 Reverse Holo
 `beldum-ex-power-keepers-reverse-holo-45` · checked 2026-12-08 · eBay
@@ -31929,9 +31941,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-28 at $160
 
 ## 2019 Pokémon Hidden Fates Banette GX #SV61/SV94 Shiny Vault Holo
-`banette-gx-hidden-fates-shiny-vault-sv61` · checked 2026-12-06 · eBay (3-year)
+`banette-gx-hidden-fates-shiny-vault-sv61` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/01af71c6-2295-4e25-bb00-b588836bcdd4/sold
 
-- **PSA 10**: 3 sales, newest 2025-08-23 at $60
+- **PSA 10**: 19 sales, newest 2026-11-27 at $150
+- **PSA 9**: 13 sales, newest 2026-11-23 at $26
+- **PSA 8**: 4 sales, newest 2026-10-31 at $19
+- **PSA 7**: 1 sale, newest 2026-10-21 at $23
+- **CGC 10**: 15 sales, newest 2026-10-30 at $23
+- **CGC 9**: 9 sales, newest 2026-11-24 at $26
+- **CGC 8.5**: 1 sale, newest 2026-09-26 at $18
+- **BGS 10**: 1 sale, newest 2026-05-05 at $285
+- **BGS 9.5**: 3 sales, newest 2026-03-12 at $11
+- **CGC Pristine 10**: 12 sales, newest 2026-11-01 at $74
 
 ## 2019 Pokémon Hidden Fates Charizard GX #SV49/SV94 Shiny Vault Holo
 `charizard-gx-hidden-fates-shiny-vault-sv49` · checked 2026-12-06 · eBay (3-year), Fanatics sales history, Goldin
