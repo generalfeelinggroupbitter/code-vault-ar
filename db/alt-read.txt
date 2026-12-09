@@ -3860,3 +3860,5 @@ dark-hypno-ex-team-rocket-returns-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 
 dark-jolteon-japanese-rocket-135 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 126 from Alt; pop 33 grades
 dark-kadabra-japanese-rocket-64 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 75 from Alt; pop 31 grades
 dark-machamp-japanese-rocket-68-holo | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 205 from Alt; pop 45 grades
+dark-machoke-japanese-rocket-67 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 72 from Alt; pop 29 grades
+dark-magneton-japanese-rocket-82-holo | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 177 from Alt; pop 43 grades
