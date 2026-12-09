@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 141882 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 142238 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29575,16 +29575,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8.5**: 1 sale, newest 2026-11-05 at $494
 
 ## 2007 Pokémon EX Power Keepers Charizard #6 Reverse Holo
-`charizard-ex-power-keepers-reverse-holo-6` · checked 2026-12-08 · Heritage, eBay, Fanatics
+`charizard-ex-power-keepers-reverse-holo-6` · checked 2026-12-09 · Heritage, eBay, Fanatics, https://alt.xyz/itm/76ee95c1-ec21-4840-97a5-e4cca7ae7731/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $25,348
-- **PSA 9**: 7 sales, newest 2026-10-05 at $4,000
-- **PSA 8**: 3 sales, newest 2025-08-01 at $205
-- **PSA 5**: 2 sales, newest 2026-09-10 at $250
-- **PSA 4**: 2 sales, newest 2026-10-02 at $275
-- **CGC 10**: 1 sale, newest 2026-11-23 at $3,600
-- **CGC 9**: 3 sales, newest 2026-01-02 at $450
-- **CGC 8.5**: 1 sale, newest 2026-03-15 at $312
+- **PSA 10**: 8 sales, newest 2026-11-29 at $25,348
+- **PSA 9**: 15 sales, newest 2026-11-30 at $2,065
+- **PSA 8**: 19 sales, newest 2026-12-02 at $1,399
+- **PSA 7**: 14 sales, newest 2026-11-23 at $462
+- **PSA 6**: 14 sales, newest 2026-11-17 at $400
+- **PSA 5**: 13 sales, newest 2026-11-26 at $345
+- **PSA 4**: 13 sales, newest 2026-12-07 at $255
+- **PSA 3**: 8 sales, newest 2026-11-19 at $135
+- **PSA 2**: 5 sales, newest 2026-10-14 at $250
+- **PSA 1**: 16 sales, newest 2026-11-25 at $213
+- **CGC 10**: 4 sales, newest 2026-11-22 at $3,600
+- **CGC 9.5**: 4 sales, newest 2026-11-14 at $1,349
+- **CGC 9**: 9 sales, newest 2026-07-19 at $665
+- **CGC 8.5**: 4 sales, newest 2026-06-26 at $500
+- **CGC 8**: 4 sales, newest 2026-10-29 at $899
+- **CGC 7**: 2 sales, newest 2026-11-16 at $525
+- **BGS 9.5**: 1 sale, newest 2026-05-18 at $1,427
+- **BGS 9**: 4 sales, newest 2026-11-26 at $1,189
+- **BGS 8.5**: 6 sales, newest 2026-11-15 at $926
+- **CGC 4**: 2 sales, newest 2026-11-22 at $162
+- **CGC 4.5**: 1 sale, newest 2026-10-04 at $250
+- **CGC 5.5**: 1 sale, newest 2026-10-03 at $350
+- **CGC 6**: 2 sales, newest 2026-04-03 at $140
+- **CGC 7.5**: 1 sale, newest 2026-09-21 at $449
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $396
+- **PSA 6.5**: 1 sale, newest 2026-11-22 at $400
+- **SGC 7**: 1 sale, newest 2025-12-24 at $190
 
 ## 2007 Pokémon EX Power Keepers Charmander #48 Reverse Holo
 `charmander-ex-power-keepers-reverse-holo-48` · checked 2026-12-08 · Alt, eBay, Fanatics
@@ -36159,9 +36178,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-05 at $70
 
 ## Pokémon SV Black Star Promo #056 Charizard ex
-`charizard-ex-sv-black-star-promo-056-holo` · checked 2026-12-07 · -
+`charizard-ex-sv-black-star-promo-056-holo` · checked 2026-12-09 · https://alt.xyz/itm/0d7d5687-2a5d-419b-9cb8-fbceb3f0ed76/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-05 at $103
+- **PSA 10**: 13 sales, newest 2026-12-07 at $120
+- **PSA 9**: 16 sales, newest 2026-12-08 at $45
+- **PSA 8**: 15 sales, newest 2026-11-30 at $32
+- **PSA 7**: 7 sales, newest 2026-07-29 at $24
+- **PSA 6**: 5 sales, newest 2026-11-18 at $25
+- **PSA 5**: 2 sales, newest 2026-02-01 at $26
+- **PSA 3**: 1 sale, newest 2026-07-06 at $12
+- **PSA 2**: 1 sale, newest 2026-06-23 at $26
+- **CGC 10**: 16 sales, newest 2026-12-04 at $80
+- **CGC 9.5**: 15 sales, newest 2026-11-17 at $22
+- **CGC 9**: 16 sales, newest 2026-12-08 at $30
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $16
+- **CGC 8**: 16 sales, newest 2026-12-03 at $23
+- **CGC 7**: 4 sales, newest 2026-10-11 at $13
+- **BGS 9.5**: 4 sales, newest 2026-03-19 at $58
+- **BGS 9**: 2 sales, newest 2026-05-31 at $32
+- **BGS 8.5**: 1 sale, newest 2026-08-12 at $17
+- **BGS 8**: 1 sale, newest 2026-04-01 at $17
+- **CGC 4**: 2 sales, newest 2026-07-06 at $20
+- **CGC 5**: 1 sale, newest 2026-04-07 at $15
+- **CGC 6**: 2 sales, newest 2026-11-15 at $12
+- **CGC 7.5**: 10 sales, newest 2026-11-25 at $10
+- **CGC Authentic**: 4 sales, newest 2026-10-11 at $11
+- **CGC Pristine 10**: 15 sales, newest 2026-11-07 at $108
+- **PSA 8.5**: 1 sale, newest 2026-02-21 at $45
+- **SGC 10**: 15 sales, newest 2026-11-30 at $48
+- **SGC 9**: 1 sale, newest 2026-01-05 at $25
+- **SGC 9.5**: 6 sales, newest 2026-11-29 at $25
 
 ## Pokémon SV Black Star Promo #065 Scream Tail
 `scream-tail-sv-black-star-promo-065-holo` · checked 2026-12-07 · -
