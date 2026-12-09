@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 159068 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 159384 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20494,15 +20494,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $8,735
 
 ## 2002 Pokémon Expedition Holo Dragonite #9/165
-`dragonite-expedition-holo-9` · checked 2026-12-04 · Fanatics, Goldin
+`dragonite-expedition-holo-9` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/875fbd07-5ad7-43c1-a358-35736987a9ff/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-18 at $55,244
-- **PSA 9**: 1 sale, newest 2026-06-18 at $2,684
-- **PSA 8**: 2 sales, newest 2026-11-30 at $2,644
-- **PSA 5**: 2 sales, newest 2023-12-22 at $57
-- **PSA 4**: 1 sale, newest 2023-05-05 at $47
-- **BGS 9.5**: 1 sale, newest 2026-05-25 at $8,540
-- **BGS 8.5**: 1 sale, newest 2026-11-30 at $1,470
+- **PSA 10**: 11 sales, newest 2026-11-19 at $139,200
+- **PSA 9**: 14 sales, newest 2026-12-06 at $4,200
+- **PSA 8**: 14 sales, newest 2026-12-05 at $3,358
+- **PSA 7**: 14 sales, newest 2026-12-06 at $1,579
+- **PSA 6**: 13 sales, newest 2026-12-01 at $796
+- **PSA 5**: 18 sales, newest 2026-12-06 at $750
+- **PSA 4**: 13 sales, newest 2026-11-01 at $630
+- **PSA 3**: 6 sales, newest 2026-08-09 at $426
+- **PSA 2**: 4 sales, newest 2026-11-08 at $312
+- **PSA 1**: 14 sales, newest 2026-10-04 at $455
+- **CGC 10**: 13 sales, newest 2026-11-22 at $5,056
+- **CGC 9**: 5 sales, newest 2026-12-04 at $2,000
+- **CGC 8.5**: 10 sales, newest 2026-12-03 at $1,020
+- **CGC 8**: 6 sales, newest 2026-12-06 at $1,425
+- **CGC 7**: 3 sales, newest 2026-11-28 at $1,036
+- **BGS 9.5**: 10 sales, newest 2026-11-08 at $8,200
+- **BGS 9**: 16 sales, newest 2026-12-03 at $2,100
+- **BGS 8.5**: 11 sales, newest 2026-11-29 at $1,470
+- **BGS 8**: 6 sales, newest 2026-12-03 at $1,050
+- **CGC 1**: 1 sale, newest 2026-04-06 at $140
+- **CGC 4**: 4 sales, newest 2026-11-15 at $234
+- **CGC 4.5**: 3 sales, newest 2026-10-13 at $550
+- **CGC 5**: 3 sales, newest 2026-11-01 at $752
+- **CGC 5.5**: 4 sales, newest 2026-10-05 at $699
+- **CGC 6**: 3 sales, newest 2026-10-28 at $1,126
+- **CGC 6.5**: 8 sales, newest 2026-11-18 at $900
+- **CGC 7.5**: 4 sales, newest 2026-10-03 at $1,199
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $456
+- **PSA 6.5**: 1 sale, newest 2026-09-02 at $1,000
+- **PSA 8.5**: 2 sales, newest 2026-08-02 at $3,000
+- **SGC 6**: 1 sale, newest 2026-11-06 at $700
 
 ## 2002 Pokémon Expedition Holo Dugtrio #10/165
 `dugtrio-expedition-holo-10` · checked 2026-12-04 · Fanatics, Goldin
@@ -20854,9 +20878,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-04-30 at $140
 
 ## 2002 Pokémon Expedition Reverse Holo Dragonite #43/165
-`dragonite-expedition-reverse-holo-43` · checked 2026-12-04 · Fanatics
+`dragonite-expedition-reverse-holo-43` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/49adccca-582c-4f1f-87f9-38522b80242b/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $1,020
+- **PSA 10**: 6 sales, newest 2026-10-29 at $35,600
+- **PSA 9**: 13 sales, newest 2026-11-24 at $1,775
+- **PSA 8**: 16 sales, newest 2026-12-07 at $758
+- **PSA 7**: 9 sales, newest 2026-06-25 at $450
+- **PSA 6**: 7 sales, newest 2026-10-08 at $460
+- **PSA 5**: 8 sales, newest 2026-11-07 at $380
+- **PSA 4**: 1 sale, newest 2026-03-27 at $120
+- **PSA 1**: 6 sales, newest 2026-07-13 at $275
+- **CGC 10**: 7 sales, newest 2026-12-05 at $3,500
+- **CGC 9.5**: 2 sales, newest 2026-11-29 at $1,020
+- **CGC 9**: 3 sales, newest 2026-04-01 at $305
+- **CGC 8**: 2 sales, newest 2026-09-26 at $400
+- **CGC 4**: 2 sales, newest 2026-08-09 at $192
+- **CGC 5**: 1 sale, newest 2026-11-16 at $269
+- **CGC 6**: 1 sale, newest 2026-08-28 at $220
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $310
+- **CGC 7.5**: 2 sales, newest 2026-11-19 at $308
+- **CGC Pristine 10**: 1 sale, newest 2026-09-23 at $10,558
+- **PSA 8.5**: 1 sale, newest 2026-10-09 at $659
 
 ## 2002 Pokémon Expedition Reverse Holo Dragonite #9/165
 `dragonite-expedition-reverse-holo-9` · checked 2026-12-04 · Fanatics, Goldin
