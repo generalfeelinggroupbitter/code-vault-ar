@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 146950 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 146954 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29538,13 +29538,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-13 at $339
 
 ## 2007 Pokémon Diamond & Pearl Moonlit Pursuit Japanese Cresselia #527 1st Edition Holo
-`cresselia-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-527` · checked 2026-12-08 · -
+`cresselia-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-527` · checked 2026-12-09 · https://alt.xyz/itm/ebd17bfe-6164-41f5-a0fe-83edfd42c6fd/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-22 at $690
-- **PSA 9**: 9 sales, newest 2026-11-26 at $98
+- **PSA 10**: 16 sales, newest 2026-11-22 at $690
+- **PSA 9**: 10 sales, newest 2026-11-26 at $98
 - **PSA 8**: 1 sale, newest 2026-10-13 at $107
+- **PSA 6**: 1 sale, newest 2026-08-28 at $46
 - **CGC 10**: 1 sale, newest 2026-08-12 at $240
 - **CGC 9**: 2 sales, newest 2026-03-29 at $23
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $26
 
 ## 2007 Pokémon Diamond & Pearl Munchlax #33 Reverse Holo
 `munchlax-diamond-pearl-reverse-holo-33` · checked 2026-12-07 · -
@@ -30703,10 +30705,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 4 sales, newest 2026-10-11 at $67
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia #527 Holo
-`cresselia-japanese-diamond-pearl-moonlit-pursuit-holo-527` · checked 2026-12-08 · -
+`cresselia-japanese-diamond-pearl-moonlit-pursuit-holo-527` · checked 2026-12-09 · https://alt.xyz/itm/80ada90b-da70-40a9-b06c-db890aef10d4/sold
 
 - **PSA 10**: 14 sales, newest 2026-11-05 at $1,260
-- **PSA 9**: 7 sales, newest 2026-12-04 at $127
+- **PSA 9**: 6 sales, newest 2026-11-20 at $150
+- **PSA 7**: 1 sale, newest 2026-08-06 at $24
 - **BGS 9**: 1 sale, newest 2026-03-27 at $43
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia Lv.X 1st Edition Holo

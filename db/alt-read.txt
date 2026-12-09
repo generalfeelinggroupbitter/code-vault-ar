@@ -3781,3 +3781,5 @@ cradily-ex-ex-team-magma-vs-team-aqua-holo-90 | ONEREAD-DONE | 2026-12-09 | repl
 cradily-ex-power-keepers-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 67 from Alt; pop 23 grades
 crawdaunt-ex-dragon-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 125 from Alt; pop 40 grades
 crawdaunt-ex-ex-holon-phantoms-holo-99 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 97 from Alt; pop 39 grades
+cresselia-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-527 | ONEREAD-DONE | 2026-12-09 | replaced 28 sales of the last 12 months with 32 from Alt; pop 20 grades
+cresselia-japanese-diamond-pearl-moonlit-pursuit-holo-527 | ONEREAD-DONE | 2026-12-09 | replaced 22 sales of the last 12 months with 22 from Alt; pop 7 grades
