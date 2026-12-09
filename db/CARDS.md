@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 140099 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 140102 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20287,20 +20287,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-03 at $645
 
 ## 2002 Pokémon Japanese Mysterious Mountains Celebi #091 Holo (Crystal type) (Unlimited)
-`celebi-japanese-mysterious-mountains-holo-91` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`celebi-japanese-mysterious-mountains-holo-91` · checked 2026-12-09 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/16dfa92f-5f47-43b1-a300-655ef666ae22/sold
 
-- **PSA 10**: 4 sales, newest 2026-01-21 at $11,000
-- **PSA 9**: 1 sale, newest 2026-11-30 at $3,720
+- **PSA 10**: 5 sales, newest 2026-10-08 at $28,414
+- **PSA 7**: 1 sale, newest 2026-03-07 at $2,790
 - **PSA 5**: 1 sale, newest 2026-11-26 at $2,280
-- **CGC 4**: 1 sale, newest 2026-11-16 at $1,230
+- **CGC 4**: 1 sale, newest 2026-11-15 at $1,230
 
 ## 2002 Pokémon Japanese Mysterious Mountains Celebi #091 Holo (Crystal type) 1st Edition
-`celebi-japanese-mysterious-mountains-1st-edition-holo-91` · checked 2026-12-08 · Fanatics Collect, Goldin, eBay (3-year)
+`celebi-japanese-mysterious-mountains-1st-edition-holo-91` · checked 2026-12-09 · Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/06c22e98-52d3-406e-acee-640133cd94ab/sold
 
-- **PSA 10**: 26 sales, newest 2026-11-02 at $19,300
+- **PSA 10**: 25 sales, newest 2026-11-02 at $19,300
 - **PSA 9**: 10 sales, newest 2026-11-29 at $3,720
-- **PSA 8**: 2 sales, newest 2026-12-02 at $6,850
+- **PSA 8**: 3 sales, newest 2026-12-01 at $6,850
 - **PSA 7**: 1 sale, newest 2026-09-22 at $4,100
+- **PSA 2**: 2 sales, newest 2026-08-16 at $1,530
 - **BGS 9.5**: 1 sale, newest 2026-03-01 at $6,788
 - **CGC 7.5**: 1 sale, newest 2026-08-21 at $2,331
 - **PSA 1.5**: 1 sale, newest 2026-09-13 at $2,500

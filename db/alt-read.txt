@@ -3697,3 +3697,5 @@ caterpie-japanese-topsun-green-back-10 | ONEREAD-DONE | 2026-12-09 | replaced 0 
 caterpie-japanese-vending-series-1-10 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 21 from Alt; pop 16 grades
 celebi-ex-ex-unseen-forces-holo-117 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 142 from Alt; pop 43 grades
 celebi-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-09 | replaced 36 sales of the last 12 months with 34 from Alt; pop 10 grades
+celebi-japanese-mysterious-mountains-1st-edition-holo-91 | ONEREAD-DONE | 2026-12-09 | replaced 29 sales of the last 12 months with 31 from Alt; pop 35 grades
+celebi-japanese-mysterious-mountains-holo-91 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 5 from Alt; pop 28 grades
