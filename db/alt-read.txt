@@ -3848,3 +3848,5 @@ dark-espeon-neo-destiny-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replace
 dark-espeon-neo-destiny-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 188 from Alt; pop 47 grades
 dark-feraligatr-japanese-neo-destiny-holo-160 | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 120 from Alt; pop 39 grades
 dark-feraligatr-neo-destiny-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 109 from Alt; pop 37 grades
+dark-flareon-japanese-rocket-136 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 128 from Alt; pop 33 grades
+dark-gloom-japanese-rocket-44 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 37 from Alt; pop 17 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 151320 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 151477 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5160,18 +5160,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-12 at $144
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Flareon #136
-`dark-flareon-japanese-rocket-136` · checked 2026-12-04 · Goldin, Fanatics Collect
+`dark-flareon-japanese-rocket-136` · checked 2026-12-09 · Goldin, Fanatics Collect, https://alt.xyz/itm/37809ba9-e67b-4f2a-875d-7f8a9d99d0fb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $564
-- **PSA 9**: 3 sales, newest 2026-11-05 at $63
-- **PSA 8**: 1 sale, newest 2026-11-04 at $29
-- **TAG 10**: 1 sale, newest 2026-10-12 at $537
+- **PSA 10**: 16 sales, newest 2026-12-07 at $425
+- **PSA 9**: 17 sales, newest 2026-11-25 at $94
+- **PSA 8**: 15 sales, newest 2026-11-25 at $34
+- **PSA 7**: 9 sales, newest 2026-11-19 at $27
+- **PSA 6**: 4 sales, newest 2026-10-30 at $40
+- **PSA 5**: 1 sale, newest 2026-09-20 at $12
+- **PSA 1**: 1 sale, newest 2026-02-27 at $50
+- **CGC 10**: 12 sales, newest 2026-12-05 at $75
+- **CGC 9.5**: 5 sales, newest 2026-11-29 at $31
+- **CGC 9**: 16 sales, newest 2026-11-12 at $28
+- **CGC 8.5**: 5 sales, newest 2026-12-03 at $27
+- **CGC 8**: 8 sales, newest 2026-11-29 at $11
+- **BGS 8.5**: 1 sale, newest 2026-05-16 at $23
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $12
+- **CGC 7.5**: 4 sales, newest 2026-11-11 at $8
+- **CGC Authentic**: 9 sales, newest 2026-10-11 at $20
+- **CGC Pristine 10**: 3 sales, newest 2026-05-24 at $975
+- **PSA 8.5**: 1 sale, newest 2026-05-31 at $85
+- **PSA Authentic**: 1 sale, newest 2026-11-08 at $393
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Gloom #44
-`dark-gloom-japanese-rocket-44` · checked 2026-12-04 · Fanatics Collect
+`dark-gloom-japanese-rocket-44` · checked 2026-12-09 · Fanatics Collect, https://alt.xyz/itm/041ac3ec-4f23-4330-b9d7-773c8016be5b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $144
-- **PSA 8**: 2 sales, newest 2026-11-15 at $20
+- **CGC 10**: 5 sales, newest 2026-10-04 at $47
+- **CGC 9.5**: 4 sales, newest 2026-09-27 at $13
+- **CGC 9**: 6 sales, newest 2026-10-25 at $12
+- **CGC 8.5**: 8 sales, newest 2026-10-06 at $18
+- **CGC 8**: 3 sales, newest 2026-12-06 at $8
+- **CGC 7**: 3 sales, newest 2026-11-01 at $23
+- **CGC 6**: 3 sales, newest 2026-11-01 at $19
+- **CGC 6.5**: 1 sale, newest 2026-03-08 at $16
+- **CGC Authentic**: 2 sales, newest 2026-07-12 at $5
+- **CGC Pristine 10**: 2 sales, newest 2026-09-11 at $110
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Golbat #42 Holo
 `dark-golbat-japanese-rocket-42-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
