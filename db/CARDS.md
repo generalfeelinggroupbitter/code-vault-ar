@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 129805 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 130475 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4776,25 +4776,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 4 sales, newest 2026-07-13 at $1,200
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Alakazam #65 Holo
-`dark-alakazam-japanese-rocket-65-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`dark-alakazam-japanese-rocket-65-holo` · checked 2026-12-09 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/4c079775-ab16-4a85-b67f-b570c4cd1485/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $660
-- **PSA 9**: 10 sales, newest 2026-11-29 at $89
-- **PSA 8**: 3 sales, newest 2026-11-28 at $72
-- **PSA 7**: 1 sale, newest 2026-11-30 at $65
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 2 sales, newest 2026-11-11 at $179
-- **CGC 9**: 1 sale, newest 2026-11-30 at $70
-- **CGC 8.5**: 1 sale, newest 2026-12-01 at $72
+- **PSA 10**: 16 sales, newest 2026-12-07 at $661
+- **PSA 9**: 22 sales, newest 2026-12-07 at $120
+- **PSA 8**: 15 sales, newest 2026-11-27 at $72
+- **PSA 7**: 14 sales, newest 2026-11-30 at $65
+- **PSA 6**: 14 sales, newest 2026-12-03 at $31
+- **PSA 5**: 3 sales, newest 2026-09-13 at $41
+- **PSA 4**: 7 sales, newest 2026-10-08 at $25
+- **PSA 3**: 3 sales, newest 2026-12-03 at $27
+- **PSA 2**: 3 sales, newest 2026-07-15 at $32
+- **PSA 1**: 3 sales, newest 2026-10-10 at $110
+- **CGC 10**: 16 sales, newest 2026-12-06 at $219
+- **CGC 9.5**: 2 sales, newest 2026-11-05 at $163
+- **CGC 9**: 16 sales, newest 2026-12-04 at $102
+- **CGC 8.5**: 16 sales, newest 2026-12-01 at $72
+- **CGC 8**: 10 sales, newest 2026-11-25 at $34
+- **CGC 7**: 8 sales, newest 2026-11-15 at $32
+- **BGS 9.5**: 1 sale, newest 2026-02-07 at $214
+- **BGS 9**: 1 sale, newest 2026-09-23 at $119
+- **BGS 8.5**: 1 sale, newest 2026-08-26 at $52
+- **BGS 8**: 2 sales, newest 2026-08-20 at $66
 - Raw: *none found*
-- **CGC 4.5**: 1 sale, newest 2026-11-29 at $12
-- **CGC 5.5**: 1 sale, newest 2026-11-29 at $17
+- **BGS 6**: 1 sale, newest 2026-07-08 at $45
+- **BGS 7**: 1 sale, newest 2026-07-04 at $30
+- **CGC 2.5**: 1 sale, newest 2026-03-20 at $60
+- **CGC 3.5**: 1 sale, newest 2026-11-08 at $14
+- **CGC 4**: 3 sales, newest 2026-11-09 at $18
+- **CGC 4.5**: 3 sales, newest 2026-11-29 at $12
+- **CGC 5**: 3 sales, newest 2026-11-15 at $23
+- **CGC 5.5**: 3 sales, newest 2026-11-29 at $17
+- **CGC 6**: 3 sales, newest 2026-11-08 at $23
+- **CGC 6.5**: 7 sales, newest 2026-10-31 at $24
+- **CGC 7.5**: 4 sales, newest 2026-11-15 at $65
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $14
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $688
+- **SGC 7**: 1 sale, newest 2026-09-01 at $30
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Arbok #24 Holo
 `dark-arbok-japanese-rocket-24-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
@@ -17259,13 +17277,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 10 sales, newest 2026-12-01 at $2,205
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Bruno's Steelix #84 Holo
-`bruno-s-steelix-japanese-vs-series-1st-edition-holo-84` · checked 2026-12-05 · -
+`bruno-s-steelix-japanese-vs-series-1st-edition-holo-84` · checked 2026-12-09 · https://alt.xyz/itm/9268b110-c7b3-41de-bf80-01b48360b752/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-07 at $2,226
-- **PSA 9**: 8 sales, newest 2026-12-03 at $550
-- **PSA 8**: 4 sales, newest 2026-09-26 at $363
-- **PSA 6**: 1 sale, newest 2026-07-18 at $210
-- **PSA 4**: 1 sale, newest 2026-10-26 at $182
+- **PSA 10**: 17 sales, newest 2026-11-19 at $1,500
+- **PSA 9**: 16 sales, newest 2026-12-03 at $550
+- **PSA 8**: 15 sales, newest 2026-11-29 at $415
+- **PSA 7**: 7 sales, newest 2026-10-14 at $250
+- **PSA 6**: 4 sales, newest 2026-11-04 at $228
+- **PSA 5**: 1 sale, newest 2026-08-23 at $181
+- **PSA 4**: 2 sales, newest 2026-10-26 at $182
+- **PSA 2**: 1 sale, newest 2026-10-24 at $128
+- **CGC 10**: 3 sales, newest 2026-10-16 at $799
+- **CGC 9**: 5 sales, newest 2026-11-26 at $275
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $312
+- **CGC 7**: 2 sales, newest 2026-06-14 at $350
+- **BGS 9.5**: 3 sales, newest 2025-12-25 at $300
+- **BGS 9**: 2 sales, newest 2026-05-30 at $350
+- **CGC 6**: 1 sale, newest 2026-04-13 at $158
+- **CGC 7.5**: 2 sales, newest 2026-05-07 at $130
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Bugsy's Beedrill #9 Holo
 `bugsy-s-beedrill-japanese-vs-series-1st-edition-holo-9` · checked 2026-12-05 · -
@@ -21103,10 +21132,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2022-11-30 at $408
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Ampharos #1/105 Holo
-`dark-ampharos-neo-destiny-1st-edition-holo-1` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`dark-ampharos-neo-destiny-1st-edition-holo-1` · checked 2026-12-09 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/cb617b03-8d09-4c53-bfd0-0a84a57b92bc/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-23 at $1,230
-- **CGC 9**: 1 sale, newest 2026-03-11 at $325
+- **PSA 10**: 15 sales, newest 2026-11-19 at $7,537
+- **PSA 9**: 16 sales, newest 2026-12-07 at $930
+- **PSA 8**: 15 sales, newest 2026-11-28 at $572
+- **PSA 7**: 12 sales, newest 2026-11-17 at $356
+- **PSA 6**: 2 sales, newest 2026-09-27 at $330
+- **PSA 5**: 1 sale, newest 2026-11-03 at $240
+- **CGC 10**: 3 sales, newest 2026-03-18 at $780
+- **CGC 9.5**: 1 sale, newest 2026-02-11 at $350
+- **CGC 9**: 5 sales, newest 2026-08-19 at $589
+- **CGC 8.5**: 4 sales, newest 2026-10-22 at $720
+- **CGC 8**: 2 sales, newest 2026-09-30 at $415
+- **BGS 9**: 1 sale, newest 2026-08-30 at $600
+- **BGS 8.5**: 1 sale, newest 2026-05-26 at $425
+- **BGS 8**: 1 sale, newest 2026-09-30 at $500
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $162
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $222
+- **CGC 7.5**: 1 sale, newest 2026-07-28 at $375
+- **CGC Pristine 10**: 1 sale, newest 2026-10-22 at $12,300
+- **PSA 8.5**: 1 sale, newest 2026-09-25 at $533
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Crobat #2/105 Holo
 `dark-crobat-neo-destiny-1st-edition-holo-2` · checked 2026-12-04 · Fanatics, Goldin
@@ -22099,9 +22145,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-27 at $85
 
 ## 2003 Pokémon EX Dragon Absol #1 Holo
-`absol-ex-dragon-holo-1` · checked 2026-12-05 · -
+`absol-ex-dragon-holo-1` · checked 2026-12-09 · https://alt.xyz/itm/19924265-22b0-4ba8-91e6-7045524670b4/sold
 
-- **PSA 9**: 1 sale, newest 2025-04-11 at $105
+- **PSA 10**: 8 sales, newest 2026-11-26 at $3,400
+- **PSA 9**: 12 sales, newest 2026-12-06 at $385
+- **PSA 8**: 14 sales, newest 2026-11-29 at $191
+- **PSA 7**: 5 sales, newest 2026-10-03 at $175
+- **PSA 6**: 7 sales, newest 2026-10-26 at $90
+- **PSA 5**: 2 sales, newest 2026-10-23 at $90
+- **PSA 4**: 2 sales, newest 2026-08-03 at $65
+- **PSA 3**: 1 sale, newest 2026-11-01 at $105
+- **PSA 1**: 1 sale, newest 2026-09-03 at $175
+- **CGC 10**: 5 sales, newest 2026-10-04 at $1,100
+- **CGC 9.5**: 1 sale, newest 2026-01-11 at $150
+- **CGC 9**: 5 sales, newest 2026-10-19 at $325
+- **CGC 8.5**: 5 sales, newest 2026-10-26 at $225
+- **CGC 8**: 1 sale, newest 2026-04-05 at $162
+- **BGS 9.5**: 2 sales, newest 2026-09-30 at $799
+- **BGS 8.5**: 1 sale, newest 2026-06-22 at $130
+- **CGC 5.5**: 1 sale, newest 2026-07-24 at $55
+- **CGC 6**: 1 sale, newest 2026-09-21 at $97
+- **CGC 6.5**: 1 sale, newest 2026-12-02 at $83
+- **CGC 7.5**: 4 sales, newest 2026-11-22 at $115
+- **CGC Pristine 10**: 2 sales, newest 2026-09-22 at $3,000
 
 ## 2003 Pokémon EX Dragon Ampharos ex #89 Holo
 `ampharos-ex-ex-dragon-holo-89` · checked 2026-12-05 · -
@@ -23036,11 +23102,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-30 at $540
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Absol #96 Holo
-`absol-ex-team-magma-vs-team-aqua-holo-96` · checked 2026-12-06 · eBay
+`absol-ex-team-magma-vs-team-aqua-holo-96` · checked 2026-12-09 · eBay, https://alt.xyz/itm/1ee32945-730f-4042-8d9e-bd66f8e54990/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-20 at $4,000
-- **PSA 9**: 4 sales, newest 2025-10-11 at $416
-- **CGC 9.5**: 2 sales, newest 2022-11-23 at $336
+- **PSA 10**: 14 sales, newest 2026-11-15 at $6,000
+- **PSA 9**: 20 sales, newest 2026-12-06 at $745
+- **PSA 8**: 16 sales, newest 2026-11-29 at $780
+- **PSA 7**: 16 sales, newest 2026-12-07 at $315
+- **PSA 6**: 9 sales, newest 2026-11-29 at $810
+- **PSA 5**: 3 sales, newest 2026-08-20 at $224
+- **PSA 1**: 3 sales, newest 2026-06-17 at $200
+- **CGC 10**: 7 sales, newest 2026-10-05 at $1,250
+- **CGC 9.5**: 3 sales, newest 2026-01-03 at $320
+- **CGC 9**: 11 sales, newest 2026-11-24 at $510
+- **CGC 8.5**: 7 sales, newest 2026-12-02 at $400
+- **BGS 9.5**: 2 sales, newest 2026-09-22 at $1,000
+- **BGS 9**: 3 sales, newest 2026-06-17 at $510
+- **BGS 8.5**: 2 sales, newest 2026-08-02 at $325
+- **CGC Authentic**: 1 sale, newest 2026-07-01 at $1,000
+- **CGC Pristine 10**: 1 sale, newest 2026-02-15 at $1,550
+- **PSA Authentic**: 1 sale, newest 2026-09-10 at $839
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Blaziken ex #89 Holo
 `blaziken-ex-ex-team-magma-vs-team-aqua-holo-89` · checked 2026-12-06 · eBay
@@ -23210,10 +23290,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-09-28 at $158
 
 ## 2004 Pokémon EX Team Rocket Returns Azumarill #1 Holo
-`azumarill-ex-team-rocket-returns-holo-1` · checked 2026-12-06 · -
+`azumarill-ex-team-rocket-returns-holo-1` · checked 2026-12-09 · https://alt.xyz/itm/4e102ba8-9b4f-4e50-a7f9-4cd995a134e7/sold
 
-- **PSA 9**: 1 sale, newest 2025-10-16 at $85
-- **CGC 9**: 1 sale, newest 2026-02-22 at $70
+- **PSA 10**: 1 sale, newest 2026-07-18 at $3,400
+- **PSA 9**: 13 sales, newest 2026-11-26 at $310
+- **PSA 8**: 16 sales, newest 2026-11-27 at $141
+- **PSA 7**: 2 sales, newest 2026-11-11 at $150
+- **PSA 6**: 3 sales, newest 2026-09-01 at $44
+- **PSA 3**: 1 sale, newest 2026-04-01 at $17
+- **CGC 10**: 3 sales, newest 2026-11-12 at $588
+- **CGC 9.5**: 1 sale, newest 2026-03-30 at $109
+- **CGC 9**: 12 sales, newest 2026-11-22 at $149
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $98
+- **CGC 8**: 2 sales, newest 2026-12-06 at $74
+- **BGS 8**: 1 sale, newest 2026-09-06 at $47
+- **CGC 5**: 1 sale, newest 2026-01-27 at $12
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $26
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $56
+- **CGC 7.5**: 3 sales, newest 2026-11-02 at $45
+- **CGC Pristine 10**: 1 sale, newest 2026-11-12 at $2,340
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Ampharos #2 Holo
 `dark-ampharos-ex-team-rocket-returns-holo-2` · checked 2026-12-06 · -
@@ -31100,9 +31195,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-06 at $1,490
 
 ## 2019 Pokémon Hidden Fates Alolan Ninetales GX #SV53/SV94 Shiny Vault Holo
-`alolan-ninetales-gx-hidden-fates-shiny-vault-sv53` · checked 2026-12-06 · Fanatics sales history
+`alolan-ninetales-gx-hidden-fates-shiny-vault-sv53` · checked 2026-12-09 · Fanatics sales history, https://alt.xyz/itm/9b643a2b-8fb8-40f4-acc4-2be13278177c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-28 at $153
+- **PSA 10**: 16 sales, newest 2026-12-07 at $145
+- **PSA 9**: 15 sales, newest 2026-11-28 at $39
+- **PSA 8**: 4 sales, newest 2026-05-21 at $36
+- **PSA 7**: 1 sale, newest 2026-09-20 at $10
+- **CGC 10**: 16 sales, newest 2026-10-17 at $60
+- **CGC 9.5**: 4 sales, newest 2026-08-16 at $55
+- **CGC 9**: 9 sales, newest 2026-12-03 at $48
+- **BGS 10**: 1 sale, newest 2026-10-05 at $204
+- **BGS 9.5**: 5 sales, newest 2026-10-18 at $34
+- **BGS 9**: 3 sales, newest 2026-03-19 at $30
+- **BGS 8**: 1 sale, newest 2025-12-16 at $15
+- **BGS Black Label 10**: 2 sales, newest 2026-02-01 at $2,200
+- **CGC 6.5**: 1 sale, newest 2026-05-20 at $13
+- **CGC Pristine 10**: 16 sales, newest 2026-10-29 at $130
+- **SGC 10**: 1 sale, newest 2026-01-16 at $100
 
 ## 2019 Pokémon Hidden Fates Altaria GX #SV77/SV94 Shiny Vault Holo
 `altaria-gx-hidden-fates-shiny-vault-sv77` · checked 2026-12-06 · eBay (3-year)
@@ -34001,12 +34110,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-06 at $16
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Aggron Holo
-`aggron-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`aggron-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-09 · https://alt.xyz/itm/eb64da7a-1ec4-415b-afa6-1cf2928b6772/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-04 at $500
+- **PSA 10**: 4 sales, newest 2026-10-09 at $500
 - **PSA 9**: 4 sales, newest 2026-08-23 at $37
 - **BGS 9.5**: 1 sale, newest 2026-04-05 at $57
-- **BGS 8.5**: 1 sale, newest 2026-11-12 at $25
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Bronzong Holo
 `bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -

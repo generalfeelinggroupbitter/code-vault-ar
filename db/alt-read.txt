@@ -3522,3 +3522,11 @@ abra-japanese-topsun-blue-back | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of
 bellossom-ex-hidden-legends-reverse-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 10 from Alt; pop 12 grades
 alakazam-japanese-split-earth-1st-edition-42 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 19 from Alt; pop 15 grades
 arcanine-japanese-mysterious-mountains-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-09 | replaced 46 sales of the last 12 months with 29 from Alt; pop 24 grades
+dark-alakazam-japanese-rocket-65-holo | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 198 from Alt; pop 45 grades
+absol-ex-team-magma-vs-team-aqua-holo-96 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 113 from Alt; pop 35 grades
+aggron-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-09 | replaced 10 sales of the last 12 months with 9 from Alt; pop 8 grades
+bruno-s-steelix-japanese-vs-series-1st-edition-holo-84 | ONEREAD-DONE | 2026-12-09 | replaced 17 sales of the last 12 months with 79 from Alt; pop 32 grades
+alolan-ninetales-gx-hidden-fates-shiny-vault-sv53 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 95 from Alt; pop 28 grades
+dark-ampharos-neo-destiny-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 84 from Alt; pop 31 grades
+azumarill-ex-team-rocket-returns-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 65 from Alt; pop 26 grades
+absol-ex-dragon-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 80 from Alt; pop 34 grades
