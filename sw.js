@@ -1,7 +1,15 @@
 // Code Vault app: pages and data open at once from the phone's copy and refresh in the background; live data asked fresh comes from the network; slab photos are kept.
-const V = "cv-app-282", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
+const V = "cv-app-283", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
-self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+// 9 Dec 09:10 (owner: "laggy again"): a new version used to throw away the phone's whole copy (every slab photo and data file),
+// so each release made every page download again. Now the new version carries the old copies over (they still refresh in the background).
+async function carry() {
+  const nc = await caches.open(V);
+  for (const k of await caches.keys()) { if (k === V) continue;
+    try { const oc = await caches.open(k); for (const req of await oc.keys()) { if (!(await nc.match(req))) { const r = await oc.match(req); if (r) await nc.put(req, r); } } } catch (e) {}
+    await caches.delete(k); }
+}
+self.addEventListener("activate", (e) => { e.waitUntil(carry().catch(() => {}).then(() => self.clients.claim())); });
 let trimming = false;
 async function trim(c) {   // keep the newest 160 files; older ones are dropped so storage never piles up
   if (trimming) return; trimming = true;
