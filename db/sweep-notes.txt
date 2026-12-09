@@ -7,7 +7,7 @@ START: python3 db/tools/shift_start.py
   run the printed line in javascript_tool. Then LEAVE THE MACHINE ALONE: never restart or reload it (tested: 10/10 cards, 0 Alt rests).
 
 LOOP every 3 min (sleep 100 max):
-  cvMachine.status(). "WAITING FOR ALT" is normal: keep looping.
+  cvMachine.status(), then: python3 db/tools/beat.py "<that status text>"  (lets the owner see you). "WAITING FOR ALT" is normal: keep looping.
   done >= 8 -> own call: r = await cvMachine.take(8); r.text -> write it EXACTLY to /tmp/batch.txt (cat > ... <<'EOF') ->
   python3 db/tools/save_batch.py.  NOT PUSHED -> run again.  NOT SAVED -> cvMachine.retake(), take(8) again.  STOP SWITCH -> END.
   left < 10 -> run shift_start.py and its line again.
