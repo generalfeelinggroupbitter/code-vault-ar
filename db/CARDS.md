@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 155057 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 155251 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18430,11 +18430,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 5**: 1 sale, newest 2026-01-18 at $455
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Dark Venusaur #41 Holo
-`dark-venusaur-japanese-web-1st-edition-holo-41` · checked 2026-12-05 · -
+`dark-venusaur-japanese-web-1st-edition-holo-41` · checked 2026-12-10 · https://alt.xyz/itm/df098cfa-8a3b-4031-b728-5634bd28aef2/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-03 at $1,899
-- **PSA 9**: 3 sales, newest 2026-08-05 at $1,126
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $348
+- **PSA 10**: 20 sales, newest 2026-12-03 at $1,899
+- **PSA 9**: 4 sales, newest 2026-10-30 at $737
+- **PSA 8**: 2 sales, newest 2026-09-26 at $450
+- **PSA 7**: 2 sales, newest 2026-06-09 at $475
+- **PSA 6**: 1 sale, newest 2026-10-06 at $365
+- **CGC 10**: 2 sales, newest 2026-05-31 at $950
+- **CGC 9**: 1 sale, newest 2026-11-04 at $460
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $348
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Gengar #47 Holo
 `gengar-japanese-web-1st-edition-holo-47` · checked 2026-12-05 · -
@@ -22478,16 +22483,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-10 at $610
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Vaporeon #9/110
-`dark-vaporeon-legendary-collection-reverse-holo-9` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`dark-vaporeon-legendary-collection-reverse-holo-9` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/fa661106-f4e0-462a-820b-97d67eb613e9/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-19 at $137,500
-- **PSA 9**: 2 sales, newest 2026-10-26 at $4,271
-- **PSA 8**: 3 sales, newest 2026-11-30 at $1,440
-- **PSA 6**: 1 sale, newest 2024-02-18 at $93
-- **CGC 9**: 1 sale, newest 2026-11-30 at $1,320
-- **CGC 8.5**: 1 sale, newest 2026-10-05 at $1,680
+- **PSA 10**: 5 sales, newest 2026-10-18 at $78,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $1,999
+- **PSA 8**: 13 sales, newest 2026-11-29 at $1,440
+- **PSA 7**: 13 sales, newest 2026-12-03 at $493
+- **PSA 6**: 17 sales, newest 2026-12-07 at $416
+- **PSA 5**: 14 sales, newest 2026-11-29 at $424
+- **PSA 4**: 9 sales, newest 2026-09-27 at $424
+- **PSA 3**: 5 sales, newest 2026-09-08 at $300
+- **PSA 2**: 2 sales, newest 2026-09-29 at $300
+- **PSA 1**: 11 sales, newest 2026-11-24 at $420
+- **CGC 10**: 8 sales, newest 2026-12-03 at $3,310
+- **CGC 9.5**: 4 sales, newest 2026-09-21 at $2,200
+- **CGC 9**: 14 sales, newest 2026-12-03 at $804
+- **CGC 8.5**: 10 sales, newest 2026-10-04 at $2,000
+- **CGC 8**: 7 sales, newest 2026-11-25 at $800
+- **CGC 7**: 4 sales, newest 2026-09-30 at $700
+- **BGS 9.5**: 2 sales, newest 2026-08-25 at $2,915
+- **BGS 9**: 5 sales, newest 2026-11-15 at $900
+- **BGS 8.5**: 10 sales, newest 2026-11-08 at $990
+- **BGS 8**: 2 sales, newest 2026-11-15 at $870
+- **CGC 1**: 1 sale, newest 2026-10-18 at $350
+- **CGC 2**: 1 sale, newest 2026-01-31 at $143
+- **CGC 5**: 4 sales, newest 2026-11-22 at $428
 - **CGC 5.5**: 1 sale, newest 2026-12-01 at $912
-- **CGC 6.5**: 1 sale, newest 2025-03-26 at $179
+- **CGC 6**: 2 sales, newest 2026-11-23 at $450
+- **CGC 6.5**: 3 sales, newest 2026-11-20 at $550
+- **CGC 7.5**: 3 sales, newest 2026-10-04 at $800
+- **PSA 8.5**: 1 sale, newest 2026-03-14 at $700
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dewgong #40/110
 `dewgong-legendary-collection-reverse-holo-40` · checked 2026-12-04 · Fanatics, Heritage, Goldin

@@ -3882,3 +3882,5 @@ dark-typhlosion-neo-destiny-unlimited-holo-10 | ONEREAD-DONE | 2026-12-10 | repl
 dark-tyranitar-ex-team-rocket-returns-holo-20 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 100 from Alt; pop 39 grades
 dark-tyranitar-japanese-neo-destiny-holo-248 | ONEREAD-DONE | 2026-12-10 | replaced 16 sales of the last 12 months with 79 from Alt; pop 21 grades
 dark-tyranitar-neo-destiny-unlimited-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 135 from Alt; pop 43 grades
+dark-vaporeon-legendary-collection-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 185 from Alt; pop 47 grades
+dark-venusaur-japanese-web-1st-edition-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 27 from Alt; pop 21 grades
