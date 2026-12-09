@@ -3551,3 +3551,5 @@ aggron-ex-ruby-sapphire-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of
 alakazam-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-09 | replaced 17 sales of the last 12 months with 18 from Alt; pop 10 grades
 alakazam-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-09 | replaced 38 sales of the last 12 months with 35 from Alt; pop 12 grades
 alakazam-japanese-split-earth-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 55 from Alt; pop 30 grades
+alakazam-japanese-split-earth-holo-43 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 19 from Alt; pop 21 grades
+alakazam-japanese-topsun-blue-back-65 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 33 from Alt; pop 10 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132040 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132086 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26,9 +26,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2025-12-29 at $27
 
 ## 1995 Pokémon Japanese Topsun Blue Back Alakazam #65
-`alakazam-japanese-topsun-blue-back-65` · checked 2026-12-05 · -
+`alakazam-japanese-topsun-blue-back-65` · checked 2026-12-09 · https://alt.xyz/itm/ed2f439f-2c77-4640-8798-a1952b51f3ad/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-23 at $210
+- **PSA 10**: 3 sales, newest 2026-10-29 at $6,371
+- **PSA 9**: 10 sales, newest 2026-11-23 at $400
+- **PSA 8**: 7 sales, newest 2026-11-05 at $122
+- **PSA 7**: 4 sales, newest 2026-10-21 at $250
+- **PSA 6**: 4 sales, newest 2026-06-07 at $53
+- **PSA 5**: 2 sales, newest 2026-09-13 at $141
+- **PSA 4**: 2 sales, newest 2026-11-20 at $25
+- **PSA 3**: 1 sale, newest 2026-03-25 at $40
+- **PSA 1**: 1 sale, newest 2026-06-29 at $184
 
 ## 1995 Pokémon Japanese Topsun Blue Back Blastoise #9
 `blastoise-japanese-topsun-blue-back-9` · checked 2026-12-05 · -
@@ -20042,10 +20050,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-25 at $56
 
 ## 2002 Pokémon Japanese Split Earth Alakazam #043 Holo (Unlimited)
-`alakazam-japanese-split-earth-holo-43` · checked 2026-12-04 · eBay (3-year)
+`alakazam-japanese-split-earth-holo-43` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/48f14c55-275a-44d0-881c-db868379f83c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-06 at $5,600
-- **PSA 8**: 1 sale, newest 2026-11-28 at $650
+- **PSA 10**: 8 sales, newest 2026-11-06 at $5,600
+- **PSA 9**: 2 sales, newest 2026-10-13 at $959
+- **PSA 8**: 5 sales, newest 2026-11-28 at $650
+- **PSA 7**: 1 sale, newest 2026-07-23 at $420
+- **PSA 1**: 1 sale, newest 2026-03-08 at $250
+- **CGC 9**: 1 sale, newest 2025-12-16 at $330
 - **CGC 7.5**: 1 sale, newest 2026-09-22 at $327
 
 ## 2002 Pokémon Japanese Split Earth Alakazam #043 Holo 1st Edition
