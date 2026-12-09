@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 171744 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 171861 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35734,16 +35734,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-01 at $1,750
 
 ## 2008 Pokémon Japanese Stormfront Giratina #48 1st Edition Holo
-`giratina-japanese-stormfront-1st-edition-holo-48` · checked 2026-12-07 · -
+`giratina-japanese-stormfront-1st-edition-holo-48` · checked 2026-12-10 · https://alt.xyz/itm/7038a96c-6ae5-4a59-bd89-90c002ba4566/sold
 
-- **PSA 10**: 26 sales, newest 2026-11-29 at $425
+- **PSA 10**: 15 sales, newest 2026-11-29 at $425
 - **PSA 9**: 12 sales, newest 2026-12-06 at $93
-- **PSA 8**: 2 sales, newest 2026-10-15 at $75
+- **PSA 8**: 3 sales, newest 2026-10-15 at $75
+- **PSA 7**: 1 sale, newest 2026-12-02 at $65
+- **PSA 6**: 3 sales, newest 2026-09-24 at $100
 - **CGC 10**: 2 sales, newest 2026-07-03 at $300
 - **CGC 9.5**: 1 sale, newest 2026-06-02 at $60
 - **CGC 9**: 2 sales, newest 2026-07-18 at $64
-- **CGC 8.5**: 3 sales, newest 2026-12-06 at $28
+- **CGC 8.5**: 2 sales, newest 2026-03-05 at $23
+- **CGC 7**: 1 sale, newest 2026-11-11 at $12
 - **BGS 8.5**: 1 sale, newest 2025-12-31 at $39
+- **CGC 2.5**: 2 sales, newest 2026-09-26 at $10
+- **CGC 4**: 1 sale, newest 2026-08-02 at $6
+- **CGC 4.5**: 2 sales, newest 2026-09-26 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-08-09 at $432
 
 ## 2008 Pokémon Japanese Stormfront Heatran Lv.X #15 1st Edition Holo
 `heatran-lv-x-japanese-stormfront-1st-edition-holo-15` · checked 2026-12-07 · -
@@ -38475,9 +38482,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-11-29 at $30
 
 ## 2022 Pokémon Japanese VSTAR Universe Giratina VSTAR #261/172 SAR
-`giratina-vstar-sar-japanese-vstar-universe-261` · checked 2026-12-07 · -
+`giratina-vstar-sar-japanese-vstar-universe-261` · checked 2026-12-10 · https://alt.xyz/itm/170dfd6f-e9f8-4334-a5b8-0c1b987cc024/sold
 
-- **BGS 10**: 1 sale, newest 2026-12-03 at $297
+- **PSA 10**: 15 sales, newest 2026-12-08 at $216
+- **PSA 9**: 14 sales, newest 2026-12-07 at $124
+- **PSA 8**: 2 sales, newest 2026-05-26 at $191
+- **PSA 7**: 2 sales, newest 2026-11-29 at $94
+- **PSA 5**: 1 sale, newest 2026-12-07 at $113
+- **PSA 1**: 2 sales, newest 2026-06-24 at $89
+- **CGC 10**: 14 sales, newest 2026-12-02 at $182
+- **CGC 9.5**: 2 sales, newest 2026-04-06 at $199
+- **CGC 9**: 3 sales, newest 2026-10-13 at $216
+- **CGC 8.5**: 2 sales, newest 2026-07-07 at $229
+- **CGC 8**: 1 sale, newest 2026-03-01 at $96
+- **CGC 7**: 1 sale, newest 2026-04-26 at $113
+- **BGS 10**: 12 sales, newest 2026-12-03 at $297
+- **BGS 9.5**: 14 sales, newest 2026-11-15 at $222
+- **BGS 9**: 3 sales, newest 2026-08-16 at $144
+- **BGS Black Label 10**: 13 sales, newest 2026-12-03 at $1,878
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $369
 
 ## 2022 Pokémon Japanese VSTAR Universe Glaceon VSTAR #217/172 SAR
 `glaceon-vstar-sar-japanese-vstar-universe-217` · checked 2026-12-07 · -
