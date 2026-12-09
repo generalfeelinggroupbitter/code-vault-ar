@@ -3591,3 +3591,5 @@ ariados-japanese-the-town-on-no-map-holo-9 | ONEREAD-DONE | 2026-12-09 | replace
 armaldo-ex-ex-legend-maker-holo-84 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 83 from Alt; pop 33 grades
 armaldo-ex-power-keepers-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 67 from Alt; pop 25 grades
 aron-ex-legend-maker-reverse-holo-48 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 60 from Alt; pop 26 grades
+articuno-ex-ex-firered-leafgreen-holo-114 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 1 from Alt
+articuno-gx-hidden-fates-shiny-vault-sv54 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 99 from Alt; pop 29 grades

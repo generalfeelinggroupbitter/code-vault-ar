@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 134037 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 134129 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22869,11 +22869,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
 
 ## 2004 Pokémon EX FireRed & LeafGreen Articuno ex #114 Holo
-`articuno-ex-ex-firered-leafgreen-holo-114` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`articuno-ex-ex-firered-leafgreen-holo-114` · checked 2026-12-09 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/a9295fbc-8de6-4e4d-9ca0-471521f43366/sold
 
-- **PSA 10**: 2 sales, newest 2025-12-20 at $2,668
-- **PSA 9**: 1 sale, newest 2026-01-12 at $575
-- **PSA 6**: 1 sale, newest 2026-12-04 at $285
+- **TAG 7.5**: 1 sale, newest 2025-12-18 at $127
 
 ## 2004 Pokémon EX FireRed & LeafGreen Beedrill #1 Holo
 `beedrill-ex-firered-leafgreen-holo-1` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
@@ -31744,10 +31742,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-10-08 at $13
 
 ## 2019 Pokémon Hidden Fates Articuno GX #SV54/SV94 Shiny Vault Holo
-`articuno-gx-hidden-fates-shiny-vault-sv54` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`articuno-gx-hidden-fates-shiny-vault-sv54` · checked 2026-12-09 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/cbc7ae94-f012-47d2-b121-efcca03eab2b/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-24 at $169
-- **CGC 10**: 2 sales, newest 2026-11-02 at $58
+- **PSA 10**: 18 sales, newest 2026-12-08 at $100
+- **PSA 9**: 14 sales, newest 2026-12-07 at $50
+- **PSA 8**: 9 sales, newest 2026-11-16 at $40
+- **CGC 10**: 16 sales, newest 2026-11-30 at $45
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $32
+- **CGC 9**: 12 sales, newest 2026-09-20 at $37
+- **CGC 8.5**: 1 sale, newest 2026-08-26 at $29
+- **CGC 7**: 1 sale, newest 2026-11-01 at $26
+- **BGS 10**: 2 sales, newest 2026-09-20 at $550
+- **BGS 9.5**: 10 sales, newest 2026-10-25 at $46
+- **BGS 8.5**: 1 sale, newest 2026-07-10 at $41
+- **CGC 7.5**: 1 sale, newest 2026-08-27 at $42
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $25
+- **CGC Pristine 10**: 16 sales, newest 2026-11-28 at $160
 
 ## 2019 Pokémon Hidden Fates Banette GX #SV61/SV94 Shiny Vault Holo
 `banette-gx-hidden-fates-shiny-vault-sv61` · checked 2026-12-06 · eBay (3-year)
