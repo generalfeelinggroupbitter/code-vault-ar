@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 134609 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 134669 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17142,17 +17142,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-16 at $375
 
 ## 2001 Pokémon Japanese The Town on No Map Azumarill #026 Holo (Unlimited)
-`azumarill-japanese-the-town-on-no-map-holo-26` · checked 2026-12-04 · Fanatics Collect
+`azumarill-japanese-the-town-on-no-map-holo-26` · checked 2026-12-09 · Fanatics Collect, https://alt.xyz/itm/5e6e3d7f-fbec-4548-a5d7-2a1c92827542/sold
 
-- **PSA 6**: 1 sale, newest 2026-11-09 at $62
-- **CGC 5.5**: 1 sale, newest 2026-11-09 at $44
+- **PSA 10**: 5 sales, newest 2026-08-23 at $810
+- **PSA 9**: 4 sales, newest 2026-08-10 at $222
+- **PSA 8**: 3 sales, newest 2026-10-10 at $199
+- **PSA 7**: 1 sale, newest 2026-09-27 at $82
+- **PSA 6**: 2 sales, newest 2026-12-03 at $107
+- **PSA 4**: 1 sale, newest 2026-12-08 at $71
+- **CGC 9**: 2 sales, newest 2026-11-06 at $181
+- **CGC 5.5**: 1 sale, newest 2026-11-08 at $44
+- **CGC 7.5**: 2 sales, newest 2026-06-07 at $156
 
 ## 2001 Pokémon Japanese The Town on No Map Azumarill #026 Holo 1st Edition
-`azumarill-japanese-the-town-on-no-map-1st-edition-holo-26` · checked 2026-12-04 · Fanatics Collect
+`azumarill-japanese-the-town-on-no-map-1st-edition-holo-26` · checked 2026-12-09 · Fanatics Collect, https://alt.xyz/itm/f665c367-11d6-4905-893b-460dd0321902/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-23 at $780
-- **PSA 9**: 2 sales, newest 2026-11-29 at $200
-- **CGC 7**: 1 sale, newest 2026-11-09 at $106
+- **PSA 10**: 16 sales, newest 2026-12-04 at $875
+- **PSA 9**: 16 sales, newest 2026-11-29 at $200
+- **PSA 8**: 4 sales, newest 2026-10-14 at $355
+- **PSA 6**: 3 sales, newest 2026-09-12 at $75
+- **PSA 4**: 1 sale, newest 2026-10-13 at $114
+- **CGC 9**: 1 sale, newest 2026-04-05 at $89
+- **CGC 8**: 1 sale, newest 2026-02-24 at $45
+- **CGC 7**: 3 sales, newest 2026-11-08 at $106
+- **BGS 8.5**: 1 sale, newest 2026-05-16 at $100
+- **CGC 5.5**: 1 sale, newest 2026-12-06 at $69
+- **CGC 7.5**: 1 sale, newest 2026-06-25 at $62
 
 ## 2001 Pokémon Japanese The Town on No Map Blissey #065 1st Edition
 `blissey-japanese-the-town-on-no-map-1st-edition-65` · checked 2026-12-04 · Fanatics Collect

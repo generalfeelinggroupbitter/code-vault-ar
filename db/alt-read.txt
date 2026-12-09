@@ -3601,3 +3601,5 @@ articuno-legendary-collection-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | repla
 articuno-skyridge-holo-h3 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 118 from Alt; pop 39 grades
 azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 12 from Alt; pop 7 grades
 azumarill-aquapolis-holo-h4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 82 from Alt; pop 37 grades
+azumarill-japanese-the-town-on-no-map-1st-edition-holo-26 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 48 from Alt; pop 26 grades
+azumarill-japanese-the-town-on-no-map-holo-26 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 21 from Alt; pop 17 grades
