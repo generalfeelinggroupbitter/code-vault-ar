@@ -3810,3 +3810,5 @@ cubone-japanese-vending-series-3-104 | ONEREAD-DONE | 2026-12-09 | replaced 120 
 cyndaquil-ex-unseen-forces-reverse-holo-54 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 76 from Alt; pop 27 grades
 cyndaquil-expedition-reverse-holo-105 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 29 from Alt; pop 12 grades
 cynthia-hidden-fates-shiny-vault-sv82 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 99 from Alt; pop 33 grades
+dark-ampharos-ex-team-rocket-returns-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 73 from Alt; pop 32 grades
+dark-ampharos-japanese-neo-destiny-holo-181 | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 127 from Alt; pop 35 grades
