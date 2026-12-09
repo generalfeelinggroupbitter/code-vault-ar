@@ -3605,3 +3605,5 @@ azumarill-japanese-the-town-on-no-map-1st-edition-holo-26 | ONEREAD-DONE | 2026-
 azumarill-japanese-the-town-on-no-map-holo-26 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 21 from Alt; pop 17 grades
 azurill-ex-delta-species-reverse-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 54 from Alt; pop 25 grades
 bagon-ex-delta-species-reverse-holo-57 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 39 from Alt; pop 23 grades
+bagon-ex-delta-species-reverse-holo-58 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 43 from Alt; pop 24 grades
+baltoy-ex-holon-phantoms-reverse-holo-59 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 44 from Alt; pop 22 grades
