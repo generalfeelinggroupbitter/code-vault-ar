@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 144113 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 144410 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27095,16 +27095,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-12-09 at $2,750
 
 ## 2006 Pokémon EX Crystal Guardians Charmander #48 Reverse Holo
-`charmander-ex-crystal-guardians-reverse-holo-48` · checked 2026-12-08 · eBay, Fanatics
+`charmander-ex-crystal-guardians-reverse-holo-48` · checked 2026-12-09 · eBay, Fanatics, https://alt.xyz/itm/bec79008-2f27-46b5-8330-890f42d038f4/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-02 at $40,000
-- **PSA 9**: 3 sales, newest 2026-11-30 at $516
-- **PSA 8**: 9 sales, newest 2026-09-22 at $250
-- **PSA 7**: 2 sales, newest 2025-08-09 at $10
-- **PSA 6**: 1 sale, newest 2026-03-25 at $65
-- PSA 5: *none found*
-- **CGC 9.5**: 1 sale, newest 2026-03-08 at $96
-- **CGC 9**: 1 sale, newest 2026-07-05 at $108
+- **PSA 10**: 17 sales, newest 2026-12-06 at $6,766
+- **PSA 9**: 15 sales, newest 2026-11-29 at $516
+- **PSA 8**: 17 sales, newest 2026-12-01 at $325
+- **PSA 7**: 6 sales, newest 2026-11-01 at $284
+- **PSA 6**: 6 sales, newest 2026-10-10 at $150
+- **PSA 5**: 2 sales, newest 2026-10-07 at $125
+- **PSA 1**: 6 sales, newest 2026-11-08 at $126
+- **CGC 10**: 12 sales, newest 2026-11-15 at $1,200
+- **CGC 9.5**: 4 sales, newest 2026-08-11 at $250
+- **CGC 9**: 6 sales, newest 2026-09-27 at $250
+- **CGC 8.5**: 3 sales, newest 2026-04-04 at $70
+- **CGC 8**: 2 sales, newest 2026-11-16 at $153
+- **CGC 7**: 1 sale, newest 2026-09-30 at $99
+- **CGC 7.5**: 3 sales, newest 2026-11-25 at $150
+- **CGC Authentic**: 2 sales, newest 2026-10-30 at $1,200
+- **CGC Pristine 10**: 2 sales, newest 2026-09-16 at $3,909
+- **PSA Authentic**: 3 sales, newest 2026-07-01 at $138
 
 ## 2006 Pokémon EX Crystal Guardians Charmander #49 Reverse Holo
 `charmander-ex-crystal-guardians-reverse-holo-49` · checked 2026-12-08 · eBay, Fanatics
@@ -34232,9 +34241,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 3 sales, newest 2026-09-02 at $53
 
 ## 2022 Pokémon Japanese VSTAR Universe Charizard VSTAR #014 Holo
-`charizard-vstar-japanese-vstar-universe-holo-014` · checked 2026-12-07 · -
+`charizard-vstar-japanese-vstar-universe-holo-014` · checked 2026-12-09 · https://alt.xyz/itm/41574cfa-0d2d-4c68-821d-cf53d4e843e2/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $60
+- **PSA 10**: 15 sales, newest 2026-12-08 at $55
+- **PSA 9**: 15 sales, newest 2026-12-03 at $24
+- **PSA 8**: 8 sales, newest 2026-12-05 at $14
+- **PSA 6**: 1 sale, newest 2025-12-14 at $9
+- **PSA 5**: 1 sale, newest 2026-01-05 at $15
+- **CGC 10**: 16 sales, newest 2026-12-08 at $30
+- **CGC 9.5**: 15 sales, newest 2026-12-02 at $9
+- **CGC 9**: 16 sales, newest 2026-12-02 at $8
+- **CGC 8.5**: 14 sales, newest 2026-12-03 at $11
+- **CGC 8**: 12 sales, newest 2026-11-24 at $10
+- **CGC 7**: 2 sales, newest 2026-03-22 at $7
+- **BGS 10**: 4 sales, newest 2026-11-12 at $34
+- **BGS 9.5**: 16 sales, newest 2026-11-11 at $19
+- **BGS 9**: 5 sales, newest 2026-04-12 at $11
+- **BGS 8.5**: 2 sales, newest 2026-04-12 at $9
+- **BGS 7.5**: 2 sales, newest 2026-04-12 at $5
+- **BGS Black Label 10**: 4 sales, newest 2026-09-05 at $1,499
+- **CGC 5.5**: 2 sales, newest 2026-08-03 at $21
+- **CGC 6**: 2 sales, newest 2026-03-19 at $8
+- **CGC 6.5**: 2 sales, newest 2026-12-08 at $10
+- **CGC 7.5**: 8 sales, newest 2026-11-16 at $5
+- **CGC Authentic**: 15 sales, newest 2026-11-27 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $26
+- **SGC 10**: 15 sales, newest 2026-12-05 at $11
+- **SGC 9**: 2 sales, newest 2026-01-22 at $9
+- **SGC 9.5**: 3 sales, newest 2026-08-25 at $55
 
 ## 2022 Pokémon Japanese VSTAR Universe Darkrai VSTAR #228/172 SAR
 `darkrai-vstar-sar-japanese-vstar-universe-228` · checked 2026-12-07 · -
