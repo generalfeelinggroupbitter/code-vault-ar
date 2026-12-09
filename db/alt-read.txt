@@ -4188,3 +4188,5 @@ golduck-legendary-collection-reverse-holo-43 | ONEREAD-DONE | 2026-12-10 | repla
 golem-ex-ex-dragon-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 148 from Alt; pop 41 grades
 golem-ex-legend-maker-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 79 from Alt; pop 28 grades
 golem-ex-legend-maker-reverse-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 62 from Alt; pop 23 grades
+golem-expedition-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 99 from Alt; pop 33 grades
+golem-japanese-split-earth-1st-edition-holo-89 | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 44 from Alt; pop 32 grades

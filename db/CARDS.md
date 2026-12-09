@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172884 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172996 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21157,14 +21157,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-02-15 at $465
 
 ## 2002 Pokémon Expedition Holo Golem #14/165
-`golem-expedition-holo-14` · checked 2026-12-04 · Fanatics, Goldin
+`golem-expedition-holo-14` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/c61f6ab3-06fb-42a6-8b08-5ca5f721e1ee/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $1,342
-- **PSA 9**: 5 sales, newest 2026-11-30 at $288
-- **PSA 7**: 1 sale, newest 2023-06-23 at $20
+- **PSA 10**: 15 sales, newest 2026-11-29 at $1,342
+- **PSA 9**: 18 sales, newest 2026-11-29 at $288
+- **PSA 8**: 16 sales, newest 2026-12-06 at $201
+- **PSA 7**: 5 sales, newest 2026-08-20 at $150
+- **PSA 6**: 5 sales, newest 2026-12-02 at $67
+- **PSA 5**: 4 sales, newest 2026-10-23 at $82
+- **PSA 4**: 1 sale, newest 2026-06-09 at $60
 - **PSA 1**: 1 sale, newest 2023-12-22 at $17
-- **CGC 10**: 1 sale, newest 2023-08-25 at $127
-- **CGC 8.5**: 1 sale, newest 2025-10-10 at $37
+- **CGC 10**: 6 sales, newest 2026-11-05 at $492
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $325
+- **CGC 9**: 8 sales, newest 2026-11-29 at $133
+- **CGC 8.5**: 6 sales, newest 2026-12-01 at $108
+- **CGC 8**: 10 sales, newest 2026-11-08 at $96
+- **CGC 7**: 2 sales, newest 2026-09-13 at $82
+- **BGS 9**: 1 sale, newest 2026-04-06 at $133
+- **CGC 6.5**: 1 sale, newest 2026-10-28 at $68
+- **CGC 7.5**: 1 sale, newest 2026-10-02 at $191
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $31
+- **CGC Pristine 10**: 1 sale, newest 2026-10-22 at $3,652
+- **PSA 8.5**: 1 sale, newest 2026-03-22 at $120
 
 ## 2002 Pokémon Expedition Holo Kingler #15/165
 `kingler-expedition-holo-15` · checked 2026-12-04 · Fanatics, Goldin
@@ -22229,14 +22243,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-05-27 at $1,815
 
 ## 2002 Pokémon Japanese Split Earth Golem #089 Holo (Crystal type) 1st Edition
-`golem-japanese-split-earth-1st-edition-holo-89` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
+`golem-japanese-split-earth-1st-edition-holo-89` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/9ba08f1f-9441-447e-a799-b7eb888c94d9/sold
 
-- **PSA 10**: 21 sales, newest 2026-10-08 at $10,000
-- **PSA 9**: 7 sales, newest 2026-10-26 at $2,760
-- **PSA 8**: 2 sales, newest 2026-11-20 at $2,150
-- **PSA 5**: 1 sale, newest 2026-10-31 at $1,125
-- **CGC 9.5**: 1 sale, newest 2026-10-07 at $5,200
+- **PSA 10**: 21 sales, newest 2026-10-18 at $9,600
+- **PSA 9**: 10 sales, newest 2026-10-25 at $2,760
+- **PSA 8**: 9 sales, newest 2026-11-20 at $2,150
+- **PSA 5**: 2 sales, newest 2026-10-31 at $1,125
+- **PSA 3**: 1 sale, newest 2026-03-25 at $632
+- **PSA 1**: 2 sales, newest 2026-11-26 at $1,100
+- **CGC 9**: 1 sale, newest 2026-04-10 at $1,300
 - **BGS 9**: 1 sale, newest 2026-08-30 at $1,692
+- **BGS 8**: 1 sale, newest 2026-03-16 at $920
+- **CGC 5.5**: 1 sale, newest 2026-01-27 at $499
+- **PSA Authentic**: 1 sale, newest 2026-08-09 at $1,614
 
 ## 2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo (Crystal type, Unlimited)
 `ho-oh-japanese-split-earth-holo-91` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Fanatics Collect
