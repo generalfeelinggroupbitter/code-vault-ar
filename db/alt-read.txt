@@ -3463,3 +3463,11 @@ blaine-s-moltres-gym-heroes-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | rep
 lt-surge-s-fearow-gym-heroes-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 137 from Alt; pop 31 grades
 erika-s-dragonair-gym-heroes-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 195 from Alt; pop 48 grades
 misty-gym-heroes-1st-edition-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 117 from Alt; pop 33 grades
+vaporeon-japanese-jungle-134-holo | ONEREAD-DONE | 2026-12-09 | replaced 59 sales of the last 12 months with 229 from Alt; pop 45 grades
+kangaskhan-jungle-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 340 from Alt; pop 55 grades
+mysterious-fossil-legendary-collection-reverse-holo-109 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 102 from Alt; pop 35 grades
+gastly-japanese-fossil-92 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 43 from Alt; pop 18 grades
+magneton-fossil-unlimited-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 240 from Alt; pop 48 grades
+erika-s-clefable-gym-heroes-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 135 from Alt; pop 35 grades
+lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 130 from Alt; pop 31 grades
+misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 150 from Alt; pop 33 grades
