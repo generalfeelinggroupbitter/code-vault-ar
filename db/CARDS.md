@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 116070 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 118098 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11441,21 +11441,79 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-05-07 at $55
 
 ## 2000 Pokémon Base Set 2 Mewtwo #10/130 Holo
-`mewtwo-base-set-2-holo-10` · checked 2026-12-04 · Fanatics
+`mewtwo-base-set-2-holo-10` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/5ccc202d-a75a-4e65-a3ab-2d650d18d7a6/sold
 
-- **PSA 6**: 1 sale, newest 2026-11-30 at $58
-- **PSA 5**: 1 sale, newest 2026-11-17 at $50
-- **PSA 1**: 2 sales, newest 2026-11-27 at $126
-- **CGC 8**: 1 sale, newest 2026-11-21 at $70
-- **CGC 4**: 1 sale, newest 2026-11-23 at $25
+- **PSA 10**: 16 sales, newest 2026-11-12 at $7,210
+- **PSA 9**: 12 sales, newest 2026-11-26 at $314
+- **PSA 8**: 16 sales, newest 2026-12-08 at $205
+- **PSA 7**: 16 sales, newest 2026-11-29 at $166
+- **PSA 6**: 15 sales, newest 2026-12-06 at $60
+- **PSA 5**: 13 sales, newest 2026-11-17 at $54
+- **PSA 4**: 10 sales, newest 2026-11-16 at $46
+- **PSA 3**: 6 sales, newest 2026-10-22 at $53
+- **PSA 2**: 1 sale, newest 2026-05-18 at $80
+- **PSA 1**: 16 sales, newest 2026-12-05 at $140
+- **CGC 10**: 3 sales, newest 2026-10-14 at $999
+- **CGC 9.5**: 5 sales, newest 2026-11-27 at $204
+- **CGC 9**: 16 sales, newest 2026-11-25 at $155
+- **CGC 8.5**: 16 sales, newest 2026-11-21 at $110
+- **CGC 8**: 16 sales, newest 2026-12-07 at $100
+- **CGC 7**: 6 sales, newest 2026-09-11 at $50
+- **BGS 9.5**: 1 sale, newest 2026-04-04 at $666
+- **BGS 9**: 4 sales, newest 2026-10-03 at $165
+- **BGS 8.5**: 5 sales, newest 2026-11-17 at $190
+- **BGS 8**: 3 sales, newest 2026-11-22 at $66
+- **BGS 6.5**: 1 sale, newest 2026-08-08 at $44
+- **BGS 7**: 1 sale, newest 2026-09-11 at $57
+- **BGS 7.5**: 2 sales, newest 2026-11-16 at $80
+- **CGC 1**: 1 sale, newest 2026-07-05 at $43
+- **CGC 3.5**: 1 sale, newest 2026-05-10 at $25
+- **CGC 4**: 1 sale, newest 2026-11-22 at $25
+- **CGC 4.5**: 2 sales, newest 2026-11-08 at $22
+- **CGC 5**: 3 sales, newest 2026-09-26 at $35
+- **CGC 5.5**: 2 sales, newest 2026-09-11 at $43
+- **CGC 6**: 5 sales, newest 2026-07-26 at $29
+- **CGC 6.5**: 5 sales, newest 2026-11-01 at $41
+- **CGC 7.5**: 14 sales, newest 2026-11-30 at $47
+- **CGC Authentic**: 10 sales, newest 2026-10-25 at $18
+- **PSA 8.5**: 2 sales, newest 2026-08-12 at $153
+- **SGC 10**: 1 sale, newest 2025-12-14 at $552
+- **SGC 6**: 1 sale, newest 2026-05-24 at $36
+- **SGC 7**: 2 sales, newest 2026-08-30 at $54
+- **SGC 8.5**: 1 sale, newest 2026-10-25 at $59
 
 ## 2000 Pokémon Base Set 2 Nidoking #11/130 Holo
-`nidoking-base-set-2-holo-11` · checked 2026-12-04 · Fanatics
+`nidoking-base-set-2-holo-11` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/3070014f-186e-4bc1-b43d-8554b24a2821/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $74
-- **CGC 8**: 1 sale, newest 2026-11-16 at $56
-- **CGC 7**: 1 sale, newest 2026-11-16 at $29
-- **CGC 6**: 1 sale, newest 2026-11-16 at $18
+- **PSA 10**: 6 sales, newest 2026-11-05 at $10,088
+- **PSA 9**: 14 sales, newest 2026-11-20 at $190
+- **PSA 8**: 11 sales, newest 2026-12-06 at $68
+- **PSA 7**: 14 sales, newest 2026-11-22 at $60
+- **PSA 6**: 15 sales, newest 2026-11-07 at $38
+- **PSA 5**: 14 sales, newest 2026-12-06 at $24
+- **PSA 4**: 7 sales, newest 2026-11-23 at $25
+- **PSA 3**: 2 sales, newest 2026-08-22 at $22
+- **PSA 2**: 2 sales, newest 2026-09-23 at $50
+- **PSA 1**: 8 sales, newest 2026-10-15 at $110
+- **CGC 10**: 12 sales, newest 2026-11-14 at $1,000
+- **CGC 9.5**: 2 sales, newest 2026-07-06 at $122
+- **CGC 9**: 16 sales, newest 2026-10-30 at $100
+- **CGC 8.5**: 16 sales, newest 2026-12-07 at $60
+- **CGC 8**: 15 sales, newest 2026-12-02 at $65
+- **CGC 7**: 12 sales, newest 2026-11-15 at $29
+- **BGS 9**: 5 sales, newest 2026-11-30 at $68
+- **BGS 8.5**: 1 sale, newest 2026-10-26 at $68
+- **BGS 7.5**: 1 sale, newest 2026-02-28 at $30
+- **CGC 3.5**: 1 sale, newest 2026-10-18 at $16
+- **CGC 4**: 1 sale, newest 2026-03-26 at $14
+- **CGC 4.5**: 1 sale, newest 2026-09-27 at $18
+- **CGC 5**: 1 sale, newest 2026-02-03 at $30
+- **CGC 5.5**: 3 sales, newest 2026-07-26 at $17
+- **CGC 6**: 3 sales, newest 2026-11-15 at $18
+- **CGC 6.5**: 1 sale, newest 2026-08-30 at $18
+- **CGC 7.5**: 9 sales, newest 2026-11-18 at $44
+- **CGC Authentic**: 5 sales, newest 2026-11-08 at $11
+- **SGC 8**: 3 sales, newest 2026-10-17 at $31
 
 ## 2000 Pokémon Base Set 2 Nidoqueen #12/130 Holo
 `nidoqueen-base-set-2-holo-12` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/3843014f-97dc-4dd9-b3f8-6406d303fafe/sold
@@ -14183,12 +14241,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-01 at $115
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Blastoise #3/82 Holo
-`dark-blastoise-team-rocket-1st-edition-holo-3` · checked 2026-12-03 · Alt, Fanatics
+`dark-blastoise-team-rocket-1st-edition-holo-3` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/3bc9a10b-9e6c-4800-a41e-5a2bca2bdc59/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $13,800
-- **PSA 9**: 2 sales, newest 2026-11-23 at $1,170
-- **PSA 8**: 1 sale, newest 2026-11-17 at $600
-- **PSA 7**: 1 sale, newest 2026-12-01 at $430
+- **PSA 10**: 15 sales, newest 2026-11-29 at $13,800
+- **PSA 9**: 14 sales, newest 2026-11-22 at $1,440
+- **PSA 8**: 16 sales, newest 2026-12-07 at $670
+- **PSA 7**: 15 sales, newest 2026-12-01 at $430
+- **PSA 6**: 14 sales, newest 2026-12-06 at $365
+- **PSA 5**: 15 sales, newest 2026-11-30 at $300
+- **PSA 4**: 13 sales, newest 2026-09-08 at $208
+- **PSA 3**: 4 sales, newest 2026-09-01 at $180
+- **PSA 2**: 5 sales, newest 2026-07-29 at $155
+- **PSA 1**: 13 sales, newest 2026-11-01 at $324
+- **CGC 10**: 15 sales, newest 2026-11-19 at $3,188
+- **CGC 9.5**: 10 sales, newest 2026-10-18 at $1,755
+- **CGC 9**: 16 sales, newest 2026-11-19 at $610
+- **CGC 8.5**: 16 sales, newest 2026-12-07 at $510
+- **CGC 8**: 16 sales, newest 2026-11-01 at $530
+- **CGC 7**: 10 sales, newest 2026-11-30 at $355
+- **BGS 9.5**: 14 sales, newest 2026-11-29 at $1,800
+- **BGS 9**: 16 sales, newest 2026-12-06 at $771
+- **BGS 8.5**: 12 sales, newest 2026-12-02 at $605
+- **BGS 8**: 6 sales, newest 2026-11-26 at $398
+- **BGS 6**: 1 sale, newest 2026-02-08 at $225
+- **BGS 7.5**: 7 sales, newest 2026-11-06 at $440
+- **BGS Authentic**: 1 sale, newest 2026-04-27 at $130
+- **CGC 2.5**: 1 sale, newest 2026-04-10 at $190
+- **CGC 3.5**: 2 sales, newest 2026-12-01 at $200
+- **CGC 4**: 4 sales, newest 2026-11-28 at $220
+- **CGC 4.5**: 3 sales, newest 2026-12-02 at $250
+- **CGC 5**: 3 sales, newest 2026-11-17 at $356
+- **CGC 5.5**: 8 sales, newest 2026-11-15 at $264
+- **CGC 6**: 2 sales, newest 2026-05-22 at $300
+- **CGC 6.5**: 5 sales, newest 2026-09-06 at $320
+- **CGC 7.5**: 10 sales, newest 2026-11-16 at $395
+- **CGC Authentic**: 2 sales, newest 2026-12-06 at $228
+- **CGC Pristine 10**: 2 sales, newest 2026-11-12 at $9,900
+- **PSA 7.5**: 1 sale, newest 2026-09-23 at $470
+- **PSA 8.5**: 7 sales, newest 2026-11-08 at $761
+- **PSA Authentic**: 2 sales, newest 2026-09-23 at $1,200
+- **SGC 1**: 1 sale, newest 2026-03-03 at $175
+- **SGC 10**: 1 sale, newest 2026-04-28 at $2,175
+- **SGC 7**: 1 sale, newest 2026-03-03 at $300
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Charizard #4/82 Holo
 `dark-charizard-team-rocket-1st-edition-holo-4` · checked 2026-12-03 · Alt, Fanatics
@@ -14204,12 +14298,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-23 at $576
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Dragonite #5/82 Holo
-`dark-dragonite-team-rocket-1st-edition-holo-5` · checked 2026-12-03 · Alt, Fanatics
+`dark-dragonite-team-rocket-1st-edition-holo-5` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/14c128ee-8c1a-40d5-9c68-9d5bd99edb44/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $1,380
-- **PSA 8**: 3 sales, newest 2026-11-23 at $679
-- **PSA 7**: 1 sale, newest 2026-12-01 at $460
-- **PSA 6**: 1 sale, newest 2026-12-01 at $340
+- **PSA 10**: 16 sales, newest 2026-11-15 at $27,000
+- **PSA 9**: 15 sales, newest 2026-12-07 at $1,550
+- **PSA 8**: 14 sales, newest 2026-12-06 at $1,136
+- **PSA 7**: 15 sales, newest 2026-12-01 at $460
+- **PSA 6**: 14 sales, newest 2026-12-01 at $340
+- **PSA 5**: 16 sales, newest 2026-11-29 at $315
+- **PSA 4**: 16 sales, newest 2026-12-02 at $213
+- **PSA 3**: 6 sales, newest 2026-10-09 at $185
+- **PSA 2**: 10 sales, newest 2026-10-14 at $260
+- **PSA 1**: 14 sales, newest 2026-12-06 at $204
+- **CGC 10**: 16 sales, newest 2026-11-18 at $2,827
+- **CGC 9.5**: 8 sales, newest 2026-11-15 at $960
+- **CGC 9**: 15 sales, newest 2026-12-06 at $763
+- **CGC 8.5**: 14 sales, newest 2026-11-29 at $488
+- **CGC 8**: 16 sales, newest 2026-11-18 at $510
+- **CGC 7**: 3 sales, newest 2026-11-06 at $450
+- **BGS 9.5**: 13 sales, newest 2026-10-11 at $3,960
+- **BGS 9**: 16 sales, newest 2026-12-06 at $900
+- **BGS 8.5**: 14 sales, newest 2026-11-26 at $785
+- **BGS 8**: 6 sales, newest 2026-09-20 at $444
+- **BGS 5**: 2 sales, newest 2026-10-25 at $408
+- **BGS 6.5**: 1 sale, newest 2026-08-27 at $350
+- **BGS 7**: 4 sales, newest 2026-12-03 at $415
+- **BGS 7.5**: 1 sale, newest 2026-05-03 at $400
+- **CGC 3**: 1 sale, newest 2026-10-22 at $225
+- **CGC 3.5**: 1 sale, newest 2026-04-11 at $175
+- **CGC 4**: 1 sale, newest 2026-03-14 at $175
+- **CGC 4.5**: 3 sales, newest 2026-11-02 at $250
+- **CGC 5**: 3 sales, newest 2026-11-14 at $265
+- **CGC 5.5**: 2 sales, newest 2026-10-06 at $350
+- **CGC 6**: 4 sales, newest 2026-11-09 at $450
+- **CGC 7.5**: 6 sales, newest 2026-11-05 at $338
+- **CGC Authentic**: 3 sales, newest 2026-09-09 at $365
+- **CGC Pristine 10**: 1 sale, newest 2025-12-20 at $7,400
+- **PSA 1.5**: 5 sales, newest 2026-09-07 at $510
+- **PSA 8.5**: 8 sales, newest 2026-10-04 at $1,200
+- **PSA Authentic**: 4 sales, newest 2026-08-09 at $2,500
+- **SGC 6**: 1 sale, newest 2026-02-21 at $226
+- **SGC 7**: 3 sales, newest 2026-11-01 at $468
+- **SGC 8**: 1 sale, newest 2026-01-24 at $400
+- **SGC 9**: 2 sales, newest 2026-09-23 at $750
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Dugtrio #6/82 Holo
 `dark-dugtrio-team-rocket-1st-edition-holo-6` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/b1d4077b-ec31-433c-ad65-548fcc98a529/sold
@@ -14271,12 +14402,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-11 at $1,344
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Gyarados #8/82 Holo
-`dark-gyarados-team-rocket-1st-edition-holo-8` · checked 2026-12-03 · Fanatics
+`dark-gyarados-team-rocket-1st-edition-holo-8` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/87a0dad8-9de6-424c-a46d-e866c8b2b63f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $3,720
-- **PSA 9**: 6 sales, newest 2026-11-28 at $597
-- **PSA 8**: 1 sale, newest 2026-11-24 at $267
-- **CGC 9**: 1 sale, newest 2026-11-17 at $400
+- **PSA 10**: 15 sales, newest 2026-12-04 at $4,150
+- **PSA 9**: 16 sales, newest 2026-12-06 at $485
+- **PSA 8**: 15 sales, newest 2026-12-04 at $311
+- **PSA 7**: 14 sales, newest 2026-12-06 at $195
+- **PSA 6**: 16 sales, newest 2026-11-27 at $65
+- **PSA 5**: 16 sales, newest 2026-10-22 at $143
+- **PSA 4**: 3 sales, newest 2026-11-20 at $115
+- **PSA 3**: 2 sales, newest 2026-08-09 at $91
+- **PSA 1**: 9 sales, newest 2026-11-12 at $180
+- **CGC 10**: 16 sales, newest 2026-11-16 at $810
+- **CGC 9.5**: 8 sales, newest 2026-10-04 at $600
+- **CGC 9**: 15 sales, newest 2026-11-16 at $400
+- **CGC 8.5**: 15 sales, newest 2026-11-26 at $195
+- **CGC 8**: 9 sales, newest 2026-09-13 at $238
+- **CGC 7**: 8 sales, newest 2026-12-08 at $170
+- **BGS 9.5**: 7 sales, newest 2026-11-15 at $1,020
+- **BGS 9**: 16 sales, newest 2026-11-01 at $584
+- **BGS 8.5**: 10 sales, newest 2026-11-16 at $250
+- **BGS 8**: 5 sales, newest 2026-10-04 at $170
+- **BGS 6.5**: 1 sale, newest 2026-09-07 at $140
+- **BGS 7.5**: 1 sale, newest 2026-06-29 at $127
+- **CGC 4**: 1 sale, newest 2026-10-21 at $100
+- **CGC 4.5**: 1 sale, newest 2026-12-06 at $92
+- **CGC 5**: 1 sale, newest 2026-10-24 at $125
+- **CGC 5.5**: 3 sales, newest 2026-11-06 at $98
+- **CGC 6**: 1 sale, newest 2026-10-11 at $118
+- **CGC 6.5**: 1 sale, newest 2025-12-17 at $96
+- **CGC 7.5**: 1 sale, newest 2026-06-21 at $70
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $138
+- **CGC Pristine 10**: 4 sales, newest 2026-10-15 at $4,320
+- **PSA 8.5**: 4 sales, newest 2026-05-24 at $322
+- **SGC 4**: 1 sale, newest 2026-04-26 at $46
+- **SGC 8**: 1 sale, newest 2026-05-10 at $154
+- **SGC 9**: 3 sales, newest 2026-08-29 at $178
 
 ## 2000 Pokémon Team Rocket 1st Edition Dark Hypno #9/82 Holo
 `dark-hypno-team-rocket-1st-edition-holo-9` · checked 2026-12-03 · Alt, Fanatics
@@ -14421,11 +14582,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-07-09 at $105
 
 ## 2000 Pokémon Team Rocket 1st Edition Here Comes Team Rocket #15/82 Holo
-`here-comes-team-rocket-team-rocket-1st-edition-holo-15` · checked 2026-12-03 · Alt, Fanatics
+`here-comes-team-rocket-team-rocket-1st-edition-holo-15` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/911c75f9-abf0-4abf-9045-65260243ab6b/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $1,000
-- **PSA 9**: 2 sales, newest 2026-11-23 at $150
-- **PSA 8**: 3 sales, newest 2026-12-01 at $110
+- **PSA 10**: 13 sales, newest 2026-12-04 at $800
+- **PSA 9**: 16 sales, newest 2026-12-06 at $150
+- **PSA 8**: 16 sales, newest 2026-12-08 at $91
+- **PSA 7**: 15 sales, newest 2026-12-07 at $66
+- **PSA 6**: 5 sales, newest 2026-11-26 at $22
+- **PSA 5**: 2 sales, newest 2026-05-10 at $40
+- **CGC 10**: 15 sales, newest 2026-11-25 at $159
+- **CGC 9.5**: 9 sales, newest 2026-11-19 at $104
+- **CGC 9**: 16 sales, newest 2026-11-22 at $105
+- **CGC 8.5**: 14 sales, newest 2026-11-28 at $45
+- **CGC 8**: 16 sales, newest 2026-10-07 at $80
+- **CGC 7**: 1 sale, newest 2026-12-07 at $71
+- **BGS 9.5**: 3 sales, newest 2026-11-15 at $186
+- **BGS 9**: 6 sales, newest 2026-08-01 at $170
+- **CGC 4**: 1 sale, newest 2026-09-22 at $99
+- **CGC 7.5**: 3 sales, newest 2026-05-31 at $40
+- **CGC Authentic**: 3 sales, newest 2026-11-24 at $180
+- **CGC Pristine 10**: 1 sale, newest 2026-10-21 at $1,850
+- **PSA 1.5**: 1 sale, newest 2026-07-29 at $31
+- **PSA 8.5**: 1 sale, newest 2026-08-09 at $79
 
 ## 2000 Pokémon Team Rocket 1st Edition Rocket's Sneak Attack #16/82 Holo
 `rocket-s-sneak-attack-team-rocket-1st-edition-holo-16` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/361b8bfb-2e0c-4dca-89a9-7dc94363c1c4/sold
@@ -14477,10 +14655,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-07-19 at $21,960
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Alakazam #1/82 Holo
-`dark-alakazam-team-rocket-unlimited-holo-1` · checked 2026-12-04 · Alt, Fanatics
+`dark-alakazam-team-rocket-unlimited-holo-1` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/4a501e2d-76e6-4a8a-9216-38b3c7c71c39/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $2,370
-- **PSA 7**: 1 sale, newest 2026-12-01 at $70
+- **PSA 10**: 6 sales, newest 2026-11-29 at $2,370
+- **PSA 9**: 13 sales, newest 2026-12-07 at $189
+- **PSA 8**: 13 sales, newest 2026-12-07 at $249
+- **PSA 7**: 13 sales, newest 2026-12-05 at $165
+- **PSA 6**: 15 sales, newest 2026-11-27 at $60
+- **PSA 5**: 11 sales, newest 2026-12-02 at $47
+- **PSA 4**: 13 sales, newest 2026-09-27 at $38
+- **PSA 3**: 3 sales, newest 2026-08-04 at $40
+- **PSA 2**: 3 sales, newest 2026-12-04 at $61
+- **PSA 1**: 11 sales, newest 2026-10-31 at $65
+- **CGC 10**: 5 sales, newest 2026-11-22 at $350
+- **CGC 9.5**: 3 sales, newest 2026-04-14 at $160
+- **CGC 9**: 16 sales, newest 2026-11-18 at $150
+- **CGC 8.5**: 16 sales, newest 2026-11-19 at $125
+- **CGC 8**: 10 sales, newest 2026-12-03 at $69
+- **CGC 7**: 6 sales, newest 2026-10-26 at $65
+- **BGS 9.5**: 1 sale, newest 2026-03-16 at $190
+- **BGS 9**: 3 sales, newest 2026-11-01 at $200
+- **BGS 8.5**: 4 sales, newest 2026-10-15 at $95
+- **BGS 8**: 1 sale, newest 2026-05-27 at $135
+- **BGS 6.5**: 1 sale, newest 2026-09-06 at $28
+- **BGS Authentic**: 2 sales, newest 2026-09-15 at $21
+- **CGC 2.5**: 2 sales, newest 2026-08-28 at $13
+- **CGC 3**: 1 sale, newest 2026-10-18 at $24
+- **CGC 4.5**: 3 sales, newest 2026-07-05 at $75
+- **CGC 5.5**: 1 sale, newest 2026-09-27 at $22
+- **CGC 6.5**: 5 sales, newest 2026-10-12 at $35
+- **CGC 7.5**: 7 sales, newest 2026-11-01 at $55
+- **CGC Authentic**: 1 sale, newest 2026-03-08 at $49
+- **PSA 7.5**: 1 sale, newest 2026-11-11 at $107
+- **PSA 8.5**: 2 sales, newest 2026-07-16 at $90
+- **SGC 6**: 2 sales, newest 2026-07-26 at $52
+- **SGC 7**: 1 sale, newest 2026-08-23 at $34
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Arbok #2/82 Holo
 `dark-arbok-team-rocket-unlimited-holo-2` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/594bb766-5c90-4f37-907c-055084766d4d/sold
@@ -14564,14 +14773,61 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-12-13 at $164
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Charizard #4/82 Holo
-`dark-charizard-team-rocket-unlimited-holo-4` · checked 2026-12-04 · Alt, Fanatics
+`dark-charizard-team-rocket-unlimited-holo-4` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/f625b526-42e4-49b4-95bb-4bd07c15a116/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-27 at $945
-- **PSA 8**: 1 sale, newest 2026-12-01 at $700
-- **PSA 7**: 4 sales, newest 2026-12-01 at $295
-- **PSA 6**: 3 sales, newest 2026-11-30 at $216
-- **PSA 4**: 1 sale, newest 2026-11-30 at $138
-- **PSA 8.5**: 1 sale, newest 2026-11-30 at $516
+- **PSA 10**: 12 sales, newest 2026-10-11 at $13,200
+- **PSA 9**: 14 sales, newest 2026-12-07 at $896
+- **PSA 8**: 15 sales, newest 2026-12-07 at $500
+- **PSA 7**: 13 sales, newest 2026-12-07 at $295
+- **PSA 6**: 14 sales, newest 2026-12-05 at $220
+- **PSA 5**: 15 sales, newest 2026-12-06 at $242
+- **PSA 4**: 15 sales, newest 2026-12-07 at $147
+- **PSA 3**: 15 sales, newest 2026-12-07 at $119
+- **PSA 2**: 15 sales, newest 2026-12-06 at $115
+- **PSA 1**: 15 sales, newest 2026-12-06 at $173
+- **CGC 10**: 15 sales, newest 2026-11-08 at $1,590
+- **CGC 9.5**: 9 sales, newest 2026-10-18 at $960
+- **CGC 9**: 15 sales, newest 2026-12-03 at $488
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $315
+- **CGC 8**: 16 sales, newest 2026-11-11 at $400
+- **CGC 7**: 11 sales, newest 2026-11-21 at $179
+- **BGS 9.5**: 6 sales, newest 2026-07-12 at $1,925
+- **BGS 9**: 15 sales, newest 2026-11-22 at $489
+- **BGS 8.5**: 13 sales, newest 2026-12-04 at $335
+- **BGS 8**: 14 sales, newest 2026-12-01 at $408
+- **BGS 3**: 1 sale, newest 2025-12-22 at $176
+- **BGS 4**: 2 sales, newest 2026-03-29 at $191
+- **BGS 4.5**: 2 sales, newest 2026-11-15 at $138
+- **BGS 5**: 2 sales, newest 2026-08-23 at $225
+- **BGS 5.5**: 2 sales, newest 2026-10-26 at $381
+- **BGS 6**: 1 sale, newest 2026-07-14 at $185
+- **BGS 6.5**: 2 sales, newest 2026-11-18 at $215
+- **BGS 7**: 3 sales, newest 2026-09-07 at $315
+- **BGS 7.5**: 3 sales, newest 2026-07-26 at $255
+- **CGC 1**: 1 sale, newest 2026-05-07 at $80
+- **CGC 1.5**: 1 sale, newest 2026-04-26 at $72
+- **CGC 2**: 4 sales, newest 2026-09-08 at $88
+- **CGC 2.5**: 2 sales, newest 2026-10-18 at $125
+- **CGC 3**: 5 sales, newest 2026-10-29 at $135
+- **CGC 3.5**: 4 sales, newest 2026-11-15 at $94
+- **CGC 4**: 4 sales, newest 2026-10-19 at $150
+- **CGC 4.5**: 8 sales, newest 2026-12-06 at $159
+- **CGC 5**: 8 sales, newest 2026-11-24 at $212
+- **CGC 5.5**: 4 sales, newest 2026-06-12 at $235
+- **CGC 6**: 16 sales, newest 2026-11-30 at $275
+- **CGC 6.5**: 8 sales, newest 2026-11-15 at $204
+- **CGC 7.5**: 16 sales, newest 2026-11-04 at $330
+- **CGC Authentic**: 8 sales, newest 2026-11-15 at $252
+- **CGC Pristine 10**: 2 sales, newest 2026-09-25 at $7,891
+- **PSA 1.5**: 4 sales, newest 2026-06-06 at $230
+- **PSA 7.5**: 1 sale, newest 2026-07-26 at $465
+- **PSA 8.5**: 7 sales, newest 2026-11-29 at $516
+- **PSA Authentic**: 1 sale, newest 2026-02-13 at $72
+- **SGC 2**: 1 sale, newest 2026-03-20 at $85
+- **SGC 4**: 1 sale, newest 2026-07-07 at $155
+- **SGC 6**: 3 sales, newest 2026-09-12 at $150
+- **SGC 7**: 4 sales, newest 2026-04-30 at $210
+- **SGC 9.5**: 1 sale, newest 2026-06-14 at $750
 
 ## 2000 Pokémon Team Rocket Unlimited Dark Dragonite #5/82 Holo
 `dark-dragonite-team-rocket-unlimited-holo-5` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/2f38cdad-a8ae-4127-84c6-fa35fe1ce2da/sold

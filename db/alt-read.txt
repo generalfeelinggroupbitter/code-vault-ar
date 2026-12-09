@@ -3438,3 +3438,11 @@ magneton-fossil-unlimited-holo-11 | MACHINE-FAIL | 2026-12-09 | no exact match i
 golem-japanese-fossil-76 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
 mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | MACHINE-FAIL | 2026-12-09 | thin read (4 sales): not saved
 blastoise-base-set-2-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed only Base Set (not Base Set 2) Blastoise #2
+mewtwo-base-set-2-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 251 from Alt; pop 36 grades
+nidoking-base-set-2-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 201 from Alt; pop 37 grades
+dark-blastoise-team-rocket-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 319 from Alt; pop 55 grades
+dark-gyarados-team-rocket-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 240 from Alt; pop 48 grades
+dark-alakazam-team-rocket-unlimited-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 195 from Alt; pop 44 grades
+dark-dragonite-team-rocket-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 314 from Alt; pop 50 grades
+here-comes-team-rocket-team-rocket-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 157 from Alt; pop 35 grades
+dark-charizard-team-rocket-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 12 sales of the last 12 months with 405 from Alt; pop 58 grades
