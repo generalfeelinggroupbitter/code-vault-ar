@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 158497 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 158659 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24474,9 +24474,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-11-04 at $70
 
 ## 2003 Pokémon EX Dragon Dragonair #14 Reverse Foil
-`dragonair-ex-dragon-reverse-holo-14` · checked 2026-12-05 · -
+`dragonair-ex-dragon-reverse-holo-14` · checked 2026-12-10 · https://alt.xyz/itm/ffd85a2c-afdc-48d1-ae26-2c09cb3a88a6/sold
 
-- **PSA 9**: 1 sale, newest 2023-12-31 at $170
+- **PSA 9**: 5 sales, newest 2026-11-22 at $641
+- **PSA 8**: 8 sales, newest 2026-11-01 at $450
+- **PSA 7**: 8 sales, newest 2026-12-02 at $315
+- **PSA 6**: 1 sale, newest 2026-03-27 at $55
+- **PSA 5**: 1 sale, newest 2026-10-22 at $178
+- **PSA 1**: 1 sale, newest 2026-10-15 at $112
+- **CGC 10**: 3 sales, newest 2026-11-02 at $1,999
+- **CGC 9.5**: 1 sale, newest 2026-07-15 at $224
+- **CGC 9**: 3 sales, newest 2026-11-15 at $210
+- **CGC 8.5**: 4 sales, newest 2026-11-04 at $175
+- **CGC 8**: 2 sales, newest 2026-03-16 at $53
+- **BGS 8.5**: 1 sale, newest 2026-10-28 at $495
+- **CGC 5**: 1 sale, newest 2026-09-13 at $43
+- **CGC 6.5**: 1 sale, newest 2026-11-07 at $130
 
 ## 2003 Pokémon EX Dragon Dragonite ex #90 Holo
 `dragonite-ex-ex-dragon-holo-90` · checked 2026-12-05 · -
@@ -26594,13 +26607,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-09 at $132
 
 ## 2005 Pokémon EX Delta Species Dragonite #3 Holo
-`dragonite-ex-delta-species-holo-3` · checked 2026-12-06 · eBay
+`dragonite-ex-delta-species-holo-3` · checked 2026-12-10 · eBay, https://alt.xyz/itm/fdf10dc1-f26c-4114-8c42-facbdebcf63c/sold
 
-- **PSA 10**: 4 sales, newest 2026-09-15 at $6,999
-- **PSA 9**: 1 sale, newest 2026-11-09 at $1,350
-- **PSA 8**: 5 sales, newest 2026-03-15 at $350
-- **PSA 7**: 5 sales, newest 2026-11-30 at $372
-- **PSA 1**: 1 sale, newest 2026-11-16 at $168
+- **PSA 10**: 16 sales, newest 2026-10-29 at $10,200
+- **PSA 9**: 16 sales, newest 2026-12-07 at $1,350
+- **PSA 8**: 17 sales, newest 2026-12-07 at $830
+- **PSA 7**: 17 sales, newest 2026-11-29 at $372
+- **PSA 6**: 13 sales, newest 2026-11-11 at $415
+- **PSA 5**: 6 sales, newest 2026-12-06 at $250
+- **PSA 4**: 5 sales, newest 2026-11-27 at $240
+- **PSA 2**: 6 sales, newest 2026-11-25 at $135
+- **PSA 1**: 8 sales, newest 2026-11-15 at $168
+- **CGC 10**: 6 sales, newest 2026-10-04 at $2,450
+- **CGC 9.5**: 1 sale, newest 2026-09-04 at $899
+- **CGC 9**: 8 sales, newest 2026-12-06 at $675
+- **CGC 8.5**: 4 sales, newest 2026-09-22 at $327
+- **CGC 8**: 2 sales, newest 2026-11-14 at $356
+- **CGC 7**: 3 sales, newest 2026-12-02 at $255
+- **BGS 8.5**: 1 sale, newest 2026-11-08 at $613
+- **BGS 6**: 1 sale, newest 2026-11-14 at $600
+- **CGC 6**: 2 sales, newest 2026-04-26 at $125
+- **CGC 6.5**: 2 sales, newest 2026-12-02 at $163
+- **CGC 7.5**: 4 sales, newest 2026-10-26 at $315
+- **CGC Pristine 10**: 1 sale, newest 2026-04-28 at $3,290
 
 ## 2005 Pokémon EX Delta Species Dragonite #3 Reverse Holo
 `dragonite-ex-delta-species-reverse-holo-3` · checked 2026-12-06 · eBay
