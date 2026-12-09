@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 150621 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 150830 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17220,21 +17220,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-08-18 at $250
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Espeon #196 Holo
-`dark-espeon-japanese-neo-destiny-holo-196` · checked 2026-12-05 · -
+`dark-espeon-japanese-neo-destiny-holo-196` · checked 2026-12-09 · https://alt.xyz/itm/f7e1ca6a-14dc-450f-8258-31cb0f03426c/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-22 at $1,980
-- **PSA 9**: 18 sales, newest 2026-11-23 at $435
-- **PSA 8**: 7 sales, newest 2026-11-20 at $375
-- **PSA 7**: 4 sales, newest 2026-06-29 at $146
-- **PSA 6**: 1 sale, newest 2026-08-31 at $216
-- **PSA 5**: 1 sale, newest 2026-06-26 at $169
-- **PSA 1**: 2 sales, newest 2026-11-08 at $125
-- **CGC 9.5**: 3 sales, newest 2026-12-03 at $335
-- **CGC 9**: 3 sales, newest 2026-10-12 at $336
-- **BGS 8**: 2 sales, newest 2026-11-22 at $261
-- **CGC 5.5**: 1 sale, newest 2026-11-23 at $103
-- **CGC Authentic**: 1 sale, newest 2026-06-15 at $162
-- **CGC Pristine 10**: 1 sale, newest 2025-06-15 at $450
+- **PSA 10**: 17 sales, newest 2026-12-08 at $1,825
+- **PSA 9**: 22 sales, newest 2026-12-06 at $416
+- **PSA 8**: 18 sales, newest 2026-12-03 at $350
+- **PSA 7**: 14 sales, newest 2026-11-29 at $175
+- **PSA 6**: 11 sales, newest 2026-10-13 at $200
+- **PSA 5**: 13 sales, newest 2026-11-13 at $144
+- **PSA 4**: 4 sales, newest 2026-09-03 at $89
+- **PSA 3**: 2 sales, newest 2026-10-01 at $179
+- **PSA 2**: 1 sale, newest 2026-08-09 at $100
+- **PSA 1**: 15 sales, newest 2026-12-06 at $93
+- **CGC 10**: 10 sales, newest 2026-11-30 at $425
+- **CGC 9.5**: 5 sales, newest 2026-12-03 at $335
+- **CGC 9**: 15 sales, newest 2026-10-18 at $198
+- **CGC 8.5**: 12 sales, newest 2026-10-12 at $300
+- **CGC 8**: 5 sales, newest 2026-12-04 at $188
+- **BGS 10**: 1 sale, newest 2026-07-10 at $2,447
+- **BGS 9.5**: 4 sales, newest 2026-10-20 at $700
+- **BGS 9**: 7 sales, newest 2026-11-11 at $295
+- **BGS 8.5**: 2 sales, newest 2026-12-07 at $163
+- **BGS 8**: 7 sales, newest 2026-11-22 at $261
+- **BGS 7**: 4 sales, newest 2026-11-11 at $178
+- **CGC 5.5**: 2 sales, newest 2026-11-22 at $103
+- **CGC 7.5**: 4 sales, newest 2026-11-05 at $194
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $162
+- **CGC Pristine 10**: 2 sales, newest 2026-08-15 at $1,700
+- **PSA 6.5**: 1 sale, newest 2026-07-12 at $153
+- **SGC 10**: 1 sale, newest 2026-09-27 at $800
+- **SGC 9**: 1 sale, newest 2026-02-04 at $150
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Feraligatr #160 Holo
 `dark-feraligatr-japanese-neo-destiny-holo-160` · checked 2026-12-05 · -
@@ -25096,10 +25111,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 5**: 1 sale, newest 2026-09-01 at $550
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Electrode #4 Holo
-`dark-electrode-ex-team-rocket-returns-holo-4` · checked 2026-12-06 · -
+`dark-electrode-ex-team-rocket-returns-holo-4` · checked 2026-12-09 · https://alt.xyz/itm/8cb1122c-b30b-4bf8-b7bc-b10cadbf835c/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-08 at $248
-- **PSA 8**: 1 sale, newest 2025-08-22 at $69
+- **PSA 10**: 9 sales, newest 2026-10-01 at $3,000
+- **PSA 9**: 13 sales, newest 2026-11-15 at $325
+- **PSA 8**: 14 sales, newest 2026-10-13 at $200
+- **PSA 7**: 3 sales, newest 2026-10-09 at $70
+- **PSA 6**: 3 sales, newest 2026-05-20 at $33
+- **CGC 10**: 2 sales, newest 2026-05-24 at $222
+- **CGC 9.5**: 3 sales, newest 2026-11-01 at $133
+- **CGC 9**: 10 sales, newest 2026-10-19 at $100
+- **CGC 8.5**: 1 sale, newest 2026-05-11 at $85
+- **CGC 8**: 1 sale, newest 2026-08-26 at $93
+- **BGS 9.5**: 1 sale, newest 2026-05-07 at $135
+- **BGS 9**: 1 sale, newest 2026-10-01 at $200
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $56
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $52
+- **CGC Pristine 10**: 2 sales, newest 2026-09-06 at $1,500
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Houndoom #5 Holo
 `dark-houndoom-ex-team-rocket-returns-holo-5` · checked 2026-12-06 · -
