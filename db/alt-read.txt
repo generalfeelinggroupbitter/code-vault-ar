@@ -3530,3 +3530,11 @@ alolan-ninetales-gx-hidden-fates-shiny-vault-sv53 | ONEREAD-DONE | 2026-12-09 | 
 dark-ampharos-neo-destiny-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 84 from Alt; pop 31 grades
 azumarill-ex-team-rocket-returns-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 65 from Alt; pop 26 grades
 absol-ex-dragon-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 80 from Alt; pop 34 grades
+beedrill-japanese-neo-discovery-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 24 sales of the last 12 months with 96 from Alt; pop 40 grades
+charizard-v-japanese-vstar-universe-holo-013 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 163 from Alt; pop 28 grades
+aerodactyl-japanese-neo-revelation-holo-142 | ONEREAD-DONE | 2026-12-09 | replaced 28 sales of the last 12 months with 135 from Alt; pop 40 grades
+articuno-japanese-web-1st-edition-holo-45 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 30 from Alt; pop 19 grades
+azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 56 from Alt; pop 21 grades
+espeon-neo-discovery-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 158 from Alt; pop 39 grades
+arctozolt-shining-fates-shiny-vault-sv046 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 17 from Alt; pop 14 grades
+charizard-stormfront-103-holo | ONEREAD-DONE | 2026-12-09 | replaced 184 sales of the last 12 months with 199 from Alt; pop 48 grades
