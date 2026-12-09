@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 138334 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 138588 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5328,42 +5328,65 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-29 at $22
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Brock's Ninetales #38 Holo
-`brock-s-ninetales-japanese-leaders-stadium-38-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+`brock-s-ninetales-japanese-leaders-stadium-38-holo` · checked 2026-12-09 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/72b4860b-0ba1-48d8-9eee-77e3336c6d52/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-16 at $560
-- **PSA 9**: 19 sales, newest 2026-11-29 at $89
-- **PSA 8**: 5 sales, newest 2026-10-16 at $116
-- **PSA 7**: 4 sales, newest 2026-11-24 at $55
-- **PSA 6**: 1 sale, newest 2026-10-12 at $43
-- **PSA 1**: 1 sale, newest 2026-11-30 at $50
-- **CGC 10**: 2 sales, newest 2026-11-23 at $150
-- **CGC 9.5**: 1 sale, newest 2026-11-13 at $80
-- **CGC 9**: 3 sales, newest 2026-10-30 at $95
-- **CGC 8.5**: 1 sale, newest 2026-10-30 at $70
-- **CGC 8**: 3 sales, newest 2026-12-01 at $41
-- **CGC 7**: 1 sale, newest 2026-11-08 at $22
-- **CGC 5.5**: 1 sale, newest 2026-10-13 at $15
-- **CGC 7.5**: 1 sale, newest 2026-11-08 at $22
-- **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $468
+- **PSA 10**: 17 sales, newest 2026-11-16 at $560
+- **PSA 9**: 17 sales, newest 2026-12-06 at $147
+- **PSA 8**: 16 sales, newest 2026-10-16 at $116
+- **PSA 7**: 14 sales, newest 2026-11-24 at $55
+- **PSA 6**: 11 sales, newest 2026-10-12 at $43
+- **PSA 5**: 4 sales, newest 2026-09-30 at $50
+- **PSA 1**: 2 sales, newest 2026-11-30 at $50
+- **CGC 10**: 8 sales, newest 2026-12-06 at $124
+- **CGC 9.5**: 2 sales, newest 2026-11-13 at $80
+- **CGC 9**: 11 sales, newest 2026-10-30 at $95
+- **CGC 8.5**: 11 sales, newest 2026-10-30 at $70
+- **CGC 8**: 11 sales, newest 2026-12-01 at $41
+- **CGC 7**: 2 sales, newest 2026-11-08 at $22
+- **BGS 9**: 1 sale, newest 2026-04-24 at $109
+- **BGS 8.5**: 1 sale, newest 2026-07-26 at $29
+- **BGS 5.5**: 1 sale, newest 2026-08-15 at $16
+- **BGS 7.5**: 1 sale, newest 2026-08-30 at $18
+- **BGS Authentic**: 1 sale, newest 2026-09-15 at $21
+- **CGC 3**: 1 sale, newest 2026-07-08 at $25
+- **CGC 5.5**: 2 sales, newest 2026-10-13 at $15
+- **CGC 6**: 2 sales, newest 2026-09-02 at $15
+- **CGC 6.5**: 2 sales, newest 2026-08-23 at $17
+- **CGC 7.5**: 6 sales, newest 2026-11-08 at $22
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $468
+- **SGC 7**: 1 sale, newest 2026-08-23 at $29
+- **SGC 9**: 1 sale, newest 2026-06-27 at $50
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Brock's Rhydon #112 Holo
-`brock-s-rhydon-japanese-leaders-stadium-112-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`brock-s-rhydon-japanese-leaders-stadium-112-holo` · checked 2026-12-09 · Alt, Fanatics, eBay, https://alt.xyz/itm/91a1cf10-9ca4-4f33-bffb-c383bbe72320/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-28 at $459
-- **PSA 9**: 10 sales, newest 2026-11-27 at $98
-- **PSA 7**: 4 sales, newest 2026-12-02 at $35
-- **PSA 6**: 3 sales, newest 2026-11-27 at $30
-- **PSA 5**: 3 sales, newest 2026-11-03 at $23
-- **CGC 10**: 1 sale, newest 2026-11-26 at $125
-- **CGC 9.5**: 2 sales, newest 2026-11-06 at $109
-- **CGC 9**: 4 sales, newest 2026-11-09 at $64
-- **CGC 8.5**: 5 sales, newest 2026-11-23 at $52
-- **CGC 8**: 3 sales, newest 2026-12-01 at $46
-- **CGC 7**: 2 sales, newest 2026-11-15 at $16
-- **CGC 5.5**: 1 sale, newest 2026-11-29 at $14
-- **CGC 6**: 2 sales, newest 2026-11-13 at $13
-- **CGC 6.5**: 1 sale, newest 2026-11-08 at $14
-- **CGC 7.5**: 2 sales, newest 2026-11-09 at $35
+- **PSA 10**: 14 sales, newest 2026-11-28 at $459
+- **PSA 9**: 17 sales, newest 2026-12-08 at $120
+- **PSA 8**: 16 sales, newest 2026-10-25 at $41
+- **PSA 7**: 12 sales, newest 2026-12-02 at $35
+- **PSA 6**: 9 sales, newest 2026-11-27 at $30
+- **PSA 5**: 11 sales, newest 2026-11-03 at $23
+- **PSA 4**: 1 sale, newest 2025-12-22 at $25
+- **PSA 3**: 1 sale, newest 2026-10-04 at $11
+- **PSA 2**: 2 sales, newest 2026-10-20 at $20
+- **PSA 1**: 3 sales, newest 2026-09-11 at $50
+- **CGC 10**: 13 sales, newest 2026-11-26 at $125
+- **CGC 9.5**: 5 sales, newest 2026-11-06 at $109
+- **CGC 9**: 13 sales, newest 2026-11-09 at $64
+- **CGC 8.5**: 15 sales, newest 2026-11-23 at $52
+- **CGC 8**: 12 sales, newest 2026-12-01 at $46
+- **CGC 7**: 6 sales, newest 2026-11-15 at $16
+- **BGS 9.5**: 4 sales, newest 2026-07-31 at $264
+- **BGS 8.5**: 1 sale, newest 2026-05-06 at $63
+- **CGC 4.5**: 5 sales, newest 2026-10-18 at $20
+- **CGC 5**: 3 sales, newest 2026-08-23 at $17
+- **CGC 5.5**: 5 sales, newest 2026-11-29 at $14
+- **CGC 6**: 7 sales, newest 2026-11-13 at $13
+- **CGC 6.5**: 6 sales, newest 2026-11-08 at $14
+- **CGC 7.5**: 12 sales, newest 2026-11-09 at $35
+- **CGC Authentic**: 5 sales, newest 2026-09-04 at $32
+- **CGC Pristine 10**: 1 sale, newest 2026-11-04 at $700
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Erika's Clefable #36 Holo
 `erika-s-clefable-japanese-leaders-stadium-36-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
