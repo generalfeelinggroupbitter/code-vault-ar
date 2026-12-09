@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 159384 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 159360 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33745,25 +33745,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-30 at $516
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Dragonite #180 1st Edition Holo
-`dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180` · checked 2026-12-08 · -
+`dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180` · checked 2026-12-10 · https://alt.xyz/itm/bacb63e4-1889-489f-9468-1a588583937f/sold
 
-- **PSA 10**: 30 sales, newest 2026-11-24 at $2,000
-- **PSA 9**: 42 sales, newest 2026-12-01 at $385
-- **PSA 8**: 16 sales, newest 2026-12-03 at $180
+- **PSA 10**: 14 sales, newest 2026-11-24 at $2,000
+- **PSA 9**: 16 sales, newest 2026-12-01 at $385
+- **PSA 8**: 13 sales, newest 2026-12-03 at $180
+- **PSA 7**: 10 sales, newest 2026-12-03 at $186
+- **PSA 6**: 4 sales, newest 2026-07-19 at $98
+- **PSA 5**: 1 sale, newest 2026-12-06 at $120
+- **PSA 1**: 1 sale, newest 2026-07-18 at $100
 - **CGC 10**: 3 sales, newest 2026-11-15 at $535
 - **CGC 9.5**: 2 sales, newest 2026-11-05 at $348
 - **CGC 8.5**: 2 sales, newest 2026-10-29 at $191
 - **CGC 8**: 1 sale, newest 2026-05-10 at $96
+- **CGC 7**: 1 sale, newest 2026-07-19 at $103
 - **BGS 9.5**: 1 sale, newest 2026-03-12 at $275
 - **BGS 9**: 1 sale, newest 2026-12-02 at $255
 - **BGS 8.5**: 2 sales, newest 2026-07-11 at $299
+- **CGC 4.5**: 2 sales, newest 2026-11-13 at $40
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $43
+- **CGC 6**: 2 sales, newest 2026-03-20 at $90
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $760
+- **CGC Pristine 10**: 2 sales, newest 2026-10-22 at $1,900
+- **PSA Authentic**: 1 sale, newest 2026-07-18 at $1,700
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Dragonite Holo
-`dragonite-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
+`dragonite-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-10 · https://alt.xyz/itm/9d166939-1b8c-4f70-b293-a746b0b1bd10/sold
 
-- **PSA 10**: 26 sales, newest 2026-11-24 at $2,000
-- **PSA 9**: 14 sales, newest 2026-12-01 at $385
+- **PSA 10**: 14 sales, newest 2026-11-22 at $2,500
+- **PSA 9**: 11 sales, newest 2026-11-14 at $400
 - **PSA 8**: 8 sales, newest 2026-12-02 at $255
+- **PSA 7**: 3 sales, newest 2026-10-06 at $154
+- **PSA 6**: 6 sales, newest 2026-11-22 at $85
+- **PSA 1**: 1 sale, newest 2026-10-14 at $200
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Rayquaza #442 1st Edition Holo
 `rayquaza-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-442` · checked 2026-12-08 · -

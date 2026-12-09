@@ -3953,3 +3953,5 @@ dragonite-ex-delta-species-reverse-holo-3 | ONEREAD-DONE | 2026-12-10 | replaced
 dragonite-ex-ex-dragon-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 263 from Alt; pop 47 grades
 dragonite-expedition-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 233 from Alt; pop 48 grades
 dragonite-expedition-reverse-holo-43 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 90 from Alt; pop 34 grades
+dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180 | ONEREAD-DONE | 2026-12-10 | replaced 99 sales of the last 12 months with 80 from Alt; pop 29 grades
+dragonite-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-10 | replaced 48 sales of the last 12 months with 43 from Alt; pop 16 grades
