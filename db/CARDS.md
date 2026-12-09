@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 167501 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 167682 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30753,10 +30753,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-05-24 at $12
 
 ## 2006 Pokémon EX Holon Phantoms Flygon #7 Holo
-`flygon-ex-holon-phantoms-holo-7` · checked 2026-12-07 · eBay, Fanatics
+`flygon-ex-holon-phantoms-holo-7` · checked 2026-12-10 · eBay, Fanatics, https://alt.xyz/itm/eda6146f-fcf7-48e6-8071-dfc32d294a9e/sold
 
-- **PSA 9**: 1 sale, newest 2025-08-25 at $65
-- **CGC 10**: 1 sale, newest 2026-11-23 at $336
+- **PSA 10**: 9 sales, newest 2026-11-26 at $4,680
+- **PSA 9**: 15 sales, newest 2026-11-06 at $333
+- **PSA 8**: 14 sales, newest 2026-12-06 at $105
+- **PSA 7**: 9 sales, newest 2026-11-20 at $158
+- **PSA 6**: 6 sales, newest 2026-11-18 at $130
+- **PSA 5**: 3 sales, newest 2026-10-26 at $51
+- **PSA 4**: 2 sales, newest 2026-11-09 at $31
+- **PSA 1**: 2 sales, newest 2026-10-20 at $90
+- **CGC 10**: 11 sales, newest 2026-12-07 at $304
+- **CGC 9.5**: 4 sales, newest 2026-10-04 at $114
+- **CGC 9**: 7 sales, newest 2026-12-08 at $180
+- **CGC 8.5**: 4 sales, newest 2026-07-05 at $68
+- **CGC 8**: 2 sales, newest 2026-11-11 at $44
+- **BGS 9**: 1 sale, newest 2026-07-12 at $160
+- **CGC 4.5**: 1 sale, newest 2026-11-22 at $19
+- **CGC 5**: 1 sale, newest 2026-09-20 at $13
+- **PSA 8.5**: 1 sale, newest 2026-05-13 at $134
 
 ## 2006 Pokémon EX Holon Phantoms Flygon #7 Reverse Holo
 `flygon-ex-holon-phantoms-reverse-holo-7` · checked 2026-12-07 · eBay
@@ -33069,17 +33084,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-30 at $2,520
 
 ## 2007 Pokémon EX Power Keepers Flygon ex #94 Holo
-`flygon-ex-ex-power-keepers-holo-94` · checked 2026-12-08 · Heritage, eBay, Fanatics
+`flygon-ex-ex-power-keepers-holo-94` · checked 2026-12-10 · Heritage, eBay, Fanatics, https://alt.xyz/itm/048fa35d-98a6-482c-ba54-b53093bc945f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $4,920
-- **PSA 9**: 7 sales, newest 2026-11-30 at $540
-- **PSA 8**: 1 sale, newest 2025-11-14 at $122
-- **PSA 7**: 1 sale, newest 2026-12-03 at $211
-- **PSA 6**: 1 sale, newest 2026-07-31 at $125
-- **PSA 5**: 2 sales, newest 2026-08-11 at $75
-- **PSA 4**: 1 sale, newest 2026-09-27 at $96
-- **CGC 10**: 1 sale, newest 2026-08-27 at $525
-- **CGC 9.5**: 3 sales, newest 2026-11-16 at $384
+- **PSA 10**: 11 sales, newest 2026-11-26 at $4,955
+- **PSA 9**: 16 sales, newest 2026-11-30 at $720
+- **PSA 8**: 17 sales, newest 2026-11-18 at $345
+- **PSA 7**: 15 sales, newest 2026-12-03 at $211
+- **PSA 6**: 9 sales, newest 2026-11-15 at $126
+- **PSA 5**: 7 sales, newest 2026-12-07 at $79
+- **PSA 4**: 2 sales, newest 2026-09-27 at $96
+- **PSA 1**: 7 sales, newest 2026-11-11 at $160
+- **CGC 10**: 7 sales, newest 2026-09-30 at $1,000
+- **CGC 9.5**: 6 sales, newest 2026-11-15 at $384
+- **CGC 9**: 4 sales, newest 2026-11-07 at $350
+- **CGC 8.5**: 4 sales, newest 2026-10-02 at $220
+- **CGC 7**: 1 sale, newest 2026-04-04 at $105
+- **BGS 5**: 1 sale, newest 2026-05-01 at $85
+- **CGC 3**: 1 sale, newest 2026-10-04 at $43
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $35
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $62
+- **CGC Pristine 10**: 1 sale, newest 2026-08-29 at $3,799
 
 ## 2007 Pokémon EX Power Keepers Gardevoir #9 Holo
 `gardevoir-ex-power-keepers-holo-9` · checked 2026-12-08 · Alt
