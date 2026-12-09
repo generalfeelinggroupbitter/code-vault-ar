@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 173563 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 173674 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28939,10 +28939,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2024-02-11 at $52
 
 ## 2005 Pokémon EX Emerald Groudon #14 Reverse Holo
-`groudon-ex-emerald-reverse-holo-14` · checked 2026-12-08 · eBay
+`groudon-ex-emerald-reverse-holo-14` · checked 2026-12-10 · eBay, https://alt.xyz/itm/d162c0a1-6aed-439f-ae08-bad61d362621/sold
 
-- **PSA 9**: 4 sales, newest 2026-04-02 at $865
-- **PSA 8**: 3 sales, newest 2026-02-21 at $275
+- **PSA 10**: 1 sale, newest 2026-10-18 at $28,200
+- **PSA 9**: 16 sales, newest 2026-12-03 at $2,237
+- **PSA 8**: 17 sales, newest 2026-12-08 at $1,000
+- **PSA 7**: 8 sales, newest 2026-12-03 at $614
+- **PSA 6**: 4 sales, newest 2026-11-12 at $600
+- **PSA 1**: 2 sales, newest 2026-10-18 at $120
+- **CGC 10**: 9 sales, newest 2026-11-09 at $2,150
+- **CGC 9.5**: 1 sale, newest 2026-09-28 at $1,050
+- **CGC 9**: 2 sales, newest 2026-08-09 at $348
+- **CGC 8.5**: 1 sale, newest 2026-06-19 at $229
+- **CGC Pristine 10**: 2 sales, newest 2026-05-10 at $2,600
 
 ## 2005 Pokémon EX Emerald Groudon #5 Reverse Holo
 `groudon-ex-emerald-reverse-holo-5` · checked 2026-12-08 · eBay
@@ -38169,9 +38178,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-16 at $22
 
 ## 2021 Pokémon Shining Fates Grimmsnarl V #SV116/SV122 Shiny Vault Holo
-`grimmsnarl-v-shining-fates-shiny-vault-sv116` · checked 2026-12-06 · eBay (3-year)
+`grimmsnarl-v-shining-fates-shiny-vault-sv116` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/902fc76b-8c6c-4db4-b448-c466aa83286a/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $56
+- **PSA 10**: 16 sales, newest 2026-12-08 at $45
+- **PSA 9**: 8 sales, newest 2026-10-29 at $38
+- **PSA 8**: 1 sale, newest 2026-03-06 at $7
+- **CGC 10**: 11 sales, newest 2026-10-13 at $15
+- **CGC 9.5**: 1 sale, newest 2026-01-01 at $15
+- **CGC 9**: 11 sales, newest 2026-12-02 at $3
+- **CGC Pristine 10**: 8 sales, newest 2026-08-22 at $22
 
 ## 2021 Pokémon Shining Fates Lapras V #SV110/SV122 Shiny Vault Holo
 `lapras-v-shining-fates-shiny-vault-sv110` · checked 2026-12-06 · eBay (3-year)

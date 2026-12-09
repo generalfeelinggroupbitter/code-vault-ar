@@ -4198,3 +4198,5 @@ greninja-ex-sv-black-star-promo-132-holo | ONEREAD-DONE | 2026-12-10 | replaced 
 greninja-gx-hidden-fates-shiny-vault-sv56 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 110 from Alt; pop 31 grades
 grimer-aquapolis-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 20 from Alt; pop 21 grades
 grimer-ex-legend-maker-reverse-holo-54 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 59 from Alt; pop 24 grades
+grimmsnarl-v-shining-fates-shiny-vault-sv116 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 56 from Alt; pop 24 grades
+groudon-ex-emerald-reverse-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 61 from Alt; pop 28 grades
