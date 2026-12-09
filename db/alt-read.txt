@@ -4143,3 +4143,5 @@ gengar-japanese-vending-masaki-promo-94-holo | ONEREAD-DONE | 2026-12-10 | repla
 gengar-japanese-vstar-universe-holo-048 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 175 from Alt; pop 30 grades
 gengar-japanese-web-1st-edition-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 43 from Alt; pop 29 grades
 gengar-japanese-web-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 32 from Alt; pop 24 grades
+gengar-legendary-collection-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 274 from Alt; pop 51 grades
+gengar-skyridge-holo-h9 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 237 from Alt; pop 50 grades
