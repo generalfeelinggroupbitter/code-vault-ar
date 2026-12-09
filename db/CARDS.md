@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 164463 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 164475 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -124,9 +124,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-03-27 at $30
 
 ## 1995 Pokémon Japanese Topsun Blue Back Exeggcute #102
-`exeggcute-japanese-topsun-blue-back-102` · checked 2026-12-05 · -
+`exeggcute-japanese-topsun-blue-back-102` · checked 2026-12-10 · https://alt.xyz/itm/8470db1e-a62e-4dc8-8ca1-3640c197fc0c/sold
 
 - **PSA 10**: 1 sale, newest 2025-09-07 at $380
+- **PSA 9**: 2 sales, newest 2026-07-20 at $90
+- **PSA 8**: 2 sales, newest 2026-09-26 at $59
+- **PSA 3**: 1 sale, newest 2026-11-18 at $39
 
 ## 1995 Pokémon Japanese Topsun Blue Back Fearow #22
 `fearow-japanese-topsun-blue-back-22` · checked 2026-12-05 · -
@@ -436,9 +439,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-09-20 at $22
 
 ## 1995 Pokémon Japanese Topsun Green Back Exeggcute #102
-`exeggcute-japanese-topsun-green-back-102` · checked 2026-12-05 · -
+`exeggcute-japanese-topsun-green-back-102` · checked 2026-12-10 · https://alt.xyz/itm/e05e280f-b2a9-48bf-be2e-200b7d47db86/sold
 
-- **PSA 10**: 1 sale, newest 2024-07-10 at $175
+- **PSA 10**: 2 sales, newest 2026-11-01 at $340
+- **PSA 9**: 2 sales, newest 2026-09-06 at $37
+- **PSA 7**: 1 sale, newest 2026-08-16 at $30
+- **PSA 5**: 3 sales, newest 2026-11-05 at $8
 
 ## 1995 Pokémon Japanese Topsun Green Back Exeggutor #103
 `exeggutor-japanese-topsun-green-back-103` · checked 2026-12-05 · -

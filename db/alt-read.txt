@@ -4048,3 +4048,5 @@ erika-s-clefable-japanese-leaders-stadium-36-holo | MACHINE-FAIL | 2026-12-10 | 
 espeon-aquapolis-holo-h9 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 espeon-ex-sv-black-star-promo-175-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 exeggcute-ex-holon-phantoms-reverse-holo-65 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2006 Pokemon Ex Holon Phantoms Holo Exeggcute #65
+exeggcute-japanese-topsun-blue-back-102 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 5 from Alt; pop 9 grades
+exeggcute-japanese-topsun-green-back-102 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 7 from Alt; pop 9 grades
