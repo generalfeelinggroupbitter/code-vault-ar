@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 162365 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 162549 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19363,12 +19363,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-10 at $1,500
 
 ## 2001 Pokémon Neo Revelation 1st Edition Entei #6/64 Holo
-`entei-neo-revelation-1st-edition-holo-6` · checked 2026-12-03 · Fanatics
+`entei-neo-revelation-1st-edition-holo-6` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/0ff9254c-29e9-4df0-a005-e6cb2d7dc7fe/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $2,130
-- **PSA 7**: 1 sale, newest 2026-11-23 at $432
-- **BGS 9.5**: 1 sale, newest 2026-11-23 at $5,640
-- **BGS 8**: 1 sale, newest 2026-11-23 at $504
+- **PSA 10**: 8 sales, newest 2026-11-29 at $122,000
+- **PSA 9**: 14 sales, newest 2026-11-26 at $1,860
+- **PSA 8**: 16 sales, newest 2026-12-07 at $811
+- **PSA 7**: 16 sales, newest 2026-12-08 at $665
+- **PSA 6**: 14 sales, newest 2026-11-14 at $215
+- **PSA 5**: 14 sales, newest 2026-11-25 at $500
+- **PSA 4**: 4 sales, newest 2026-11-30 at $200
+- **PSA 3**: 1 sale, newest 2026-10-15 at $385
+- **PSA 2**: 1 sale, newest 2026-04-26 at $200
+- **PSA 1**: 4 sales, newest 2026-09-30 at $375
+- **CGC 10**: 11 sales, newest 2026-12-08 at $3,749
+- **CGC 9.5**: 4 sales, newest 2026-07-12 at $1,225
+- **CGC 9**: 12 sales, newest 2026-10-03 at $1,600
+- **CGC 8.5**: 7 sales, newest 2026-12-03 at $750
+- **CGC 8**: 4 sales, newest 2026-09-23 at $650
+- **BGS 9.5**: 2 sales, newest 2026-11-22 at $5,640
+- **BGS 9**: 7 sales, newest 2026-07-17 at $780
+- **BGS 8.5**: 9 sales, newest 2026-11-28 at $650
+- **BGS 8**: 3 sales, newest 2026-11-22 at $504
+- **BGS 6**: 1 sale, newest 2026-01-18 at $243
+- **BGS 7.5**: 1 sale, newest 2026-02-08 at $290
+- **CGC 4**: 1 sale, newest 2026-05-28 at $225
+- **CGC 4.5**: 1 sale, newest 2026-02-10 at $200
+- **CGC 6**: 2 sales, newest 2026-10-06 at $550
 
 ## 2001 Pokémon Neo Revelation 1st Edition Ho-Oh #7/64 Holo
 `ho-oh-neo-revelation-1st-edition-holo-7` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/2b7b4407-70e4-477c-b5b7-d8b543619168/sold
@@ -21908,10 +21928,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-01-26 at $100
 
 ## 2002 Pokémon Japanese Wind from the Sea Entei #027 Holo (Unlimited)
-`entei-japanese-wind-from-the-sea-holo-27` · checked 2026-12-04 · eBay (3-year)
+`entei-japanese-wind-from-the-sea-holo-27` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/83ff2f18-4d9f-4c2a-8474-ab63454a8c10/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-26 at $1,620
+- **PSA 10**: 15 sales, newest 2026-11-26 at $1,620
+- **PSA 9**: 10 sales, newest 2026-11-15 at $520
+- **PSA 8**: 1 sale, newest 2026-01-20 at $185
+- **PSA 7**: 1 sale, newest 2026-05-03 at $190
 - **PSA 6**: 1 sale, newest 2026-11-29 at $126
+- **PSA 5**: 2 sales, newest 2026-09-07 at $200
+- **CGC 9**: 1 sale, newest 2026-05-02 at $325
+- **CGC 8.5**: 2 sales, newest 2026-02-01 at $84
+- **BGS 9.5**: 5 sales, newest 2026-10-21 at $503
+- **CGC Pristine 10**: 2 sales, newest 2026-02-20 at $825
 
 ## 2002 Pokémon Japanese Wind from the Sea Entei #027 Holo 1st Edition
 `entei-japanese-wind-from-the-sea-1st-edition-holo-27` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/efc22ad9-2cfd-4852-8694-263ed9e76888/sold
