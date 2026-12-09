@@ -5,7 +5,7 @@
    javascript_tool on the Alt tab. Exit 3 = stop switch on (end the shift), 4 = wait 60 s and run again."""
 import json, os, subprocess, sys, time
 R = lambda *a: subprocess.run(list(a), capture_output=True, text=True)
-if not os.path.exists("/tmp/shift_start") or time.time() - os.path.getmtime("/tmp/shift_start") > 4200:
+if not os.path.exists("/tmp/shift_start") or time.time() - os.path.getmtime("/tmp/shift_start") > 8000:
     open("/tmp/shift_start", "w").write(str(int(time.time())))
 R("git", "pull", "-q", "--rebase")
 s = subprocess.run([sys.executable, "db/tools/stop_check.py"], capture_output=True, text=True)
@@ -15,7 +15,7 @@ if s.returncode: print(s.stdout.strip()); sys.exit(s.returncode)
 mine = int(open("/tmp/shift_start").read().split()[0])
 try: lock = int(open("db/SHIFT_LOCK").read().split()[0])
 except Exception: lock = 0
-if lock and lock != mine and time.time() - lock < 50 * 60:
+if lock and lock != mine and time.time() - lock < 110 * 60:
     print("ANOTHER SHIFT IS ALREADY RUNNING (started %s). Do not open Alt. End now: no tab, no log line, nothing to save." % time.strftime("%H:%M", time.localtime(lock)))
     sys.exit(5)
 open("db/SHIFT_LOCK", "w").write("%d\nThe shift that is running started at this time (shift_start.py). One shift at a time.\n" % mine)

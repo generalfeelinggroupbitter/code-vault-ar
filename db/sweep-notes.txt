@@ -1,4 +1,4 @@
-MINER NOTES. Read once (1 minute), then work. Shift = 55 minutes; stop work at minute 53.
+MINER NOTES. Read once (1 minute), then work. Shift = 115 minutes; stop work at minute 113.
 
 1. START: python3 db/tools/shift_start.py
    "ANOTHER SHIFT IS ALREADY RUNNING" -> end now.  "STOP SWITCH IS ON" -> step 4.  "WAIT" -> sleep 60, run again.
