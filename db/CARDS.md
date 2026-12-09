@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 138955 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 139258 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21318,11 +21318,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-03 at $1,000
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Bulbasaur #68/110
-`bulbasaur-legendary-collection-reverse-holo-68` · checked 2026-12-04 · Fanatics, Goldin
+`bulbasaur-legendary-collection-reverse-holo-68` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/72335472-7b9b-4925-9050-7c1e82037b4a/sold
 
-- **PSA 9**: 2 sales, newest 2026-06-08 at $1,556
-- **CGC 9**: 1 sale, newest 2026-09-28 at $2,087
-- **CGC 5**: 1 sale, newest 2026-11-30 at $372
+- **PSA 10**: 3 sales, newest 2026-10-29 at $43,924
+- **PSA 9**: 13 sales, newest 2026-12-06 at $2,550
+- **PSA 8**: 15 sales, newest 2026-11-16 at $1,105
+- **PSA 7**: 14 sales, newest 2026-12-07 at $648
+- **PSA 6**: 15 sales, newest 2026-12-08 at $550
+- **PSA 5**: 16 sales, newest 2026-11-22 at $456
+- **PSA 4**: 6 sales, newest 2026-11-16 at $375
+- **PSA 3**: 3 sales, newest 2026-10-01 at $388
+- **PSA 2**: 3 sales, newest 2026-10-05 at $475
+- **PSA 1**: 12 sales, newest 2026-11-27 at $385
+- **CGC 10**: 2 sales, newest 2026-10-29 at $3,884
+- **CGC 9.5**: 2 sales, newest 2026-08-31 at $1,709
+- **CGC 9**: 12 sales, newest 2026-11-16 at $1,137
+- **CGC 8.5**: 9 sales, newest 2026-10-08 at $1,465
+- **CGC 8**: 4 sales, newest 2026-09-02 at $676
+- **CGC 7**: 3 sales, newest 2026-07-21 at $500
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $6,600
+- **BGS 9**: 6 sales, newest 2026-11-08 at $1,807
+- **BGS 8.5**: 2 sales, newest 2026-10-25 at $1,136
+- **BGS 8**: 3 sales, newest 2026-06-22 at $650
+- **CGC 2.5**: 1 sale, newest 2026-10-06 at $399
+- **CGC 4**: 1 sale, newest 2026-11-11 at $450
+- **CGC 5**: 1 sale, newest 2026-11-29 at $372
+- **CGC 5.5**: 1 sale, newest 2026-10-10 at $599
+- **CGC 6**: 2 sales, newest 2026-11-11 at $500
+- **CGC 6.5**: 2 sales, newest 2026-11-19 at $405
+- **CGC 7.5**: 1 sale, newest 2026-01-13 at $325
+- **CGC Authentic**: 2 sales, newest 2026-03-28 at $1,063
+- **PSA 1.5**: 1 sale, newest 2025-12-09 at $635
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Butterfree #21/110
 `butterfree-legendary-collection-reverse-holo-21` · checked 2026-12-04 · Fanatics, Goldin
@@ -35677,9 +35703,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-06 at $141
 
 ## Pokémon SV Black Star Promo #046 Bulbasaur
-`bulbasaur-sv-black-star-promo-046-holo` · checked 2026-12-07 · -
+`bulbasaur-sv-black-star-promo-046-holo` · checked 2026-12-09 · https://alt.xyz/itm/2280e0e2-4171-4774-aacc-620d67bef217/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $165
+- **PSA 10**: 12 sales, newest 2026-12-08 at $275
+- **PSA 9**: 13 sales, newest 2026-12-08 at $32
+- **PSA 8**: 14 sales, newest 2026-12-06 at $52
+- **PSA 7**: 4 sales, newest 2026-09-29 at $20
+- **PSA 6**: 2 sales, newest 2026-05-11 at $9
+- **PSA 5**: 1 sale, newest 2026-01-31 at $10
+- **PSA 4**: 1 sale, newest 2026-08-06 at $26
+- **PSA 1**: 1 sale, newest 2026-05-23 at $25
+- **CGC 10**: 14 sales, newest 2026-11-23 at $20
+- **CGC 9.5**: 15 sales, newest 2026-10-18 at $11
+- **CGC 9**: 8 sales, newest 2026-12-05 at $13
+- **CGC 8.5**: 13 sales, newest 2026-11-29 at $7
+- **CGC 8**: 10 sales, newest 2026-11-29 at $7
+- **CGC 7**: 9 sales, newest 2026-10-25 at $7
+- **CGC 6**: 1 sale, newest 2026-06-17 at $2
+- **CGC 7.5**: 8 sales, newest 2026-10-14 at $12
+- **CGC Authentic**: 16 sales, newest 2026-11-02 at $10
+- **CGC Pristine 10**: 9 sales, newest 2026-11-13 at $29
 
 ## Pokémon SV Black Star Promo #051 Snorlax
 `snorlax-sv-black-star-promo-051-holo` · checked 2026-12-07 · -

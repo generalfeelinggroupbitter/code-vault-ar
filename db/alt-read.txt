@@ -3677,3 +3677,5 @@ bugsy-s-scizor-japanese-vs-series-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-0
 bulbasaur-ex-crystal-guardians-reverse-holo-45 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 90 from Alt; pop 32 grades
 bulbasaur-ex-crystal-guardians-reverse-holo-46 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 75 from Alt; pop 30 grades
 bulbasaur-japanese-vending-series-1-1 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 74 from Alt; pop 30 grades
+bulbasaur-legendary-collection-reverse-holo-68 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 157 from Alt; pop 43 grades
+bulbasaur-sv-black-star-promo-046-holo | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 151 from Alt; pop 29 grades
