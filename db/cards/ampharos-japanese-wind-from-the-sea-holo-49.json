@@ -23,46 +23,23 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-09",
-   "g": "PSA 10",
-   "usd": 2060.0,
-   "v": "eBay (auction, 37 bids)"
+   "d": "2026-04-07",
+   "g": "CGC Authentic",
+   "usd": 55,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-10-13",
-   "g": "PSA 10",
-   "usd": 2064.0,
-   "v": "eBay (auction, 59 bids)"
-  },
-  {
-   "d": "2026-09-27",
-   "g": "PSA 10",
-   "usd": 2052.0,
-   "v": "eBay (auction, 29 bids)"
-  },
-  {
-   "d": "2026-09-08",
-   "g": "PSA 10",
-   "usd": 1575.0,
-   "v": "eBay (auction, 17 bids)"
-  },
-  {
-   "d": "2026-03-22",
-   "g": "PSA 10",
-   "usd": 1825.0,
-   "v": "eBay (auction, 39 bids)"
-  },
-  {
-   "d": "2026-01-28",
-   "g": "PSA 10",
-   "usd": 899.99,
-   "v": "eBay (buy now)"
+   "d": "2026-02-01",
+   "g": "CGC 10",
+   "usd": 324,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "noSales": [],
  "note": "Japanese Wind from the Sea (e-Card), card 049/087. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/6cc55978-835a-4d85-89dc-355b74853220/sold"
  ],
  "searched": [
   "Alt",
@@ -71,7 +48,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-09",
  "why": "set",
  "story": [
   [
@@ -84,6 +61,54 @@
   ]
  ],
  "pop": [
+  [
+   "CGC 10",
+   2
+  ],
+  [
+   "CGC 9",
+   3
+  ],
+  [
+   "CGC 8.5",
+   4
+  ],
+  [
+   "CGC 8",
+   4
+  ],
+  [
+   "CGC 7.5",
+   1
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6.5",
+   3
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC 4",
+   1
+  ],
+  [
+   "CGC 3",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
   [
    "PSA 1",
    1

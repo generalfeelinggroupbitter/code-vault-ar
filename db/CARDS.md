@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133768 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133741 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20441,9 +20441,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2023-10-11 at $149
 
 ## 2002 Pokémon Japanese Wind from the Sea Ampharos #049 Holo (Unlimited)
-`ampharos-japanese-wind-from-the-sea-holo-49` · checked 2026-12-04 · eBay (3-year)
+`ampharos-japanese-wind-from-the-sea-holo-49` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/6cc55978-835a-4d85-89dc-355b74853220/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-09 at $2,060
+- **CGC 10**: 1 sale, newest 2026-02-01 at $324
+- **CGC Authentic**: 1 sale, newest 2026-04-07 at $55
 
 ## 2002 Pokémon Japanese Wind from the Sea Ampharos #049 Holo 1st Edition
 `ampharos-japanese-wind-from-the-sea-1st-edition-holo-49` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/76c3ef75-4221-40eb-aad5-d8840b2b5573/sold
@@ -22228,17 +22229,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-21 at $188
 
 ## 2002 Pokémon Skyridge Reverse Holo Apricorn Maker #121/144
-`apricorn-maker-skyridge-reverse-holo-121` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year), Goldin
+`apricorn-maker-skyridge-reverse-holo-121` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Goldin, https://alt.xyz/itm/7729a726-799a-44c6-8824-1bc385376637/sold
 
-- **PSA 10**: 5 sales, newest 2026-01-02 at $330
-- **PSA 9**: 9 sales, newest 2026-11-15 at $105
-- **PSA 8**: 1 sale, newest 2026-08-10 at $37
-- **PSA 7**: 2 sales, newest 2026-11-26 at $76
-- **CGC 10**: 2 sales, newest 2026-07-09 at $85
-- **CGC 9**: 2 sales, newest 2026-07-16 at $55
-- **CGC 8.5**: 4 sales, newest 2026-11-08 at $80
+- **PSA 10**: 3 sales, newest 2025-08-31 at $142
+- **PSA 9**: 7 sales, newest 2025-10-07 at $65
+- **PSA 7**: 1 sale, newest 2023-05-12 at $13
+- **CGC 9**: 1 sale, newest 2025-09-04 at $37
+- **CGC 8.5**: 1 sale, newest 2024-05-25 at $30
 - **BGS 9**: 2 sales, newest 2026-10-28 at $46
-- **Raw**: 11 sales, newest 2026-10-29 at $65
 - **CGC Pristine 10**: 1 sale, newest 2024-10-10 at $119
 
 ## 2002 Pokémon Skyridge Reverse Holo Crobat #6/165
