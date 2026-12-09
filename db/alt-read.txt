@@ -3812,3 +3812,5 @@ cyndaquil-expedition-reverse-holo-105 | ONEREAD-DONE | 2026-12-09 | replaced 1 s
 cynthia-hidden-fates-shiny-vault-sv82 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 99 from Alt; pop 33 grades
 dark-ampharos-ex-team-rocket-returns-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 73 from Alt; pop 32 grades
 dark-ampharos-japanese-neo-destiny-holo-181 | ONEREAD-DONE | 2026-12-09 | replaced 11 sales of the last 12 months with 127 from Alt; pop 35 grades
+dark-arbok-japanese-rocket-24-holo | ONEREAD-DONE | 2026-12-09 | replaced 22 sales of the last 12 months with 174 from Alt; pop 48 grades
+dark-blastoise-japanese-rocket-9-holo | ONEREAD-DONE | 2026-12-09 | replaced 75 sales of the last 12 months with 297 from Alt; pop 51 grades
