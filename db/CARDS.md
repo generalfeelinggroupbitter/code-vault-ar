@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 157222 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 157377 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29349,19 +29349,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-04 at $238
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #4 Reverse Holo
-`deoxys-ex-holon-phantoms-reverse-holo-4` · checked 2026-12-07 · Fanatics, eBay
+`deoxys-ex-holon-phantoms-reverse-holo-4` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/d32d69b0-0b35-418f-a1d9-7f3c2fc483b2/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-30 at $25,950
-- **PSA 9**: 5 sales, newest 2026-06-07 at $860
-- **PSA 8**: 8 sales, newest 2026-10-26 at $950
-- **PSA 7**: 4 sales, newest 2026-11-03 at $450
-- **PSA 6**: 2 sales, newest 2026-10-21 at $300
-- **PSA 5**: 1 sale, newest 2026-10-10 at $255
-- **PSA 4**: 1 sale, newest 2025-12-14 at $40
-- PSA 3: *none found*
+- **PSA 10**: 6 sales, newest 2026-10-29 at $17,389
+- **PSA 9**: 15 sales, newest 2026-12-03 at $1,275
+- **PSA 8**: 18 sales, newest 2026-11-26 at $672
+- **PSA 7**: 10 sales, newest 2026-09-30 at $360
+- **PSA 6**: 8 sales, newest 2026-10-21 at $220
+- **PSA 5**: 2 sales, newest 2026-10-10 at $255
+- **PSA 4**: 2 sales, newest 2026-01-28 at $60
+- **PSA 3**: 1 sale, newest 2026-01-08 at $46
 - PSA 2: *none found*
-- **PSA 1**: 1 sale, newest 2026-04-22 at $120
-- **CGC 6**: 1 sale, newest 2026-11-23 at $126
+- **PSA 1**: 3 sales, newest 2026-10-12 at $200
+- **CGC 10**: 10 sales, newest 2026-10-22 at $2,598
+- **CGC 9.5**: 1 sale, newest 2026-10-11 at $650
+- **CGC 9**: 1 sale, newest 2026-08-24 at $650
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $205
+- **CGC 8**: 1 sale, newest 2026-04-03 at $200
+- **BGS 9**: 3 sales, newest 2026-09-30 at $675
+- **BGS 8.5**: 2 sales, newest 2026-10-21 at $650
+- **CGC 3**: 1 sale, newest 2026-02-01 at $12
+- **CGC 5**: 1 sale, newest 2026-11-14 at $180
+- **CGC 6**: 1 sale, newest 2026-11-22 at $126
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $160
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #5 Holo
 `deoxys-ex-holon-phantoms-holo-5` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/e907d8ec-1dcb-4779-a1ef-3baa36d6f2c9/sold
@@ -29395,10 +29405,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-04-14 at $192
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #5 Reverse Holo
-`deoxys-ex-holon-phantoms-reverse-holo-5` · checked 2026-12-07 · eBay
+`deoxys-ex-holon-phantoms-reverse-holo-5` · checked 2026-12-10 · eBay, https://alt.xyz/itm/044e1098-b0d9-47e4-a119-e84ac2996f84/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-18 at $1,000
-- **PSA 7**: 1 sale, newest 2026-02-13 at $97
+- **PSA 10**: 10 sales, newest 2026-10-29 at $16,800
+- **PSA 9**: 13 sales, newest 2026-11-22 at $1,600
+- **PSA 8**: 12 sales, newest 2026-12-02 at $1,825
+- **PSA 7**: 16 sales, newest 2026-11-30 at $545
+- **PSA 6**: 8 sales, newest 2026-11-10 at $625
+- **PSA 5**: 1 sale, newest 2026-10-03 at $300
+- **PSA 4**: 1 sale, newest 2026-06-11 at $100
+- **PSA 1**: 9 sales, newest 2026-10-13 at $217
+- **CGC 10**: 8 sales, newest 2026-10-19 at $5,575
+- **CGC 9.5**: 3 sales, newest 2026-11-26 at $816
+- **CGC 9**: 3 sales, newest 2026-08-24 at $800
+- **CGC 8.5**: 3 sales, newest 2026-10-07 at $916
+- **CGC 8**: 2 sales, newest 2026-10-01 at $650
+- **BGS 8.5**: 2 sales, newest 2026-11-22 at $540
+- **CGC 6.5**: 1 sale, newest 2026-05-31 at $190
+- **CGC 7.5**: 1 sale, newest 2026-12-08 at $450
+- **PSA Authentic**: 1 sale, newest 2026-05-03 at $2,396
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #6 Holo
 `deoxys-ex-holon-phantoms-holo-6` · checked 2026-12-10 · eBay, https://alt.xyz/itm/7579ca4f-efd5-4767-af03-0de66ccc21a9/sold
