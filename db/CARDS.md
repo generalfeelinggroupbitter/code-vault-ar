@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 168686 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 168796 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36976,10 +36976,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-05-24 at $70
 
 ## 2021 Pokémon Chilling Reign Galarian Zapdos V #174/198 Alternate Art
-`galarian-zapdos-v-chilling-reign-alt-art-174` · checked 2026-12-06 · -
+`galarian-zapdos-v-chilling-reign-alt-art-174` · checked 2026-12-10 · https://alt.xyz/itm/a9ad0c84-5e9b-460a-bfd6-d9b5ca482752/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-20 at $127
-- **PSA 9**: 2 sales, newest 2026-06-03 at $72
+- **PSA 10**: 20 sales, newest 2026-12-07 at $158
+- **PSA 9**: 17 sales, newest 2026-12-06 at $43
+- **PSA 8**: 12 sales, newest 2026-11-07 at $60
+- **PSA 6**: 1 sale, newest 2026-04-26 at $45
+- **CGC 10**: 16 sales, newest 2026-11-22 at $47
+- **CGC 9.5**: 2 sales, newest 2026-04-26 at $65
+- **CGC 9**: 10 sales, newest 2026-10-11 at $48
+- **CGC 8.5**: 1 sale, newest 2026-03-15 at $75
+- **CGC 8**: 1 sale, newest 2026-08-09 at $47
+- **BGS 10**: 1 sale, newest 2026-01-31 at $305
+- **BGS 9.5**: 3 sales, newest 2026-10-12 at $52
+- **BGS 8.5**: 1 sale, newest 2026-04-26 at $39
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $44
+- **CGC Pristine 10**: 8 sales, newest 2026-09-09 at $181
+- **PSA 1.5**: 1 sale, newest 2026-09-23 at $120
+- **SGC 10**: 2 sales, newest 2026-09-15 at $63
+- **SGC 9.5**: 3 sales, newest 2026-11-20 at $57
 
 ## 2021 Pokémon Chilling Reign Ice Rider Calyrex VMAX #203/198 Alternate Art
 `ice-rider-calyrex-vmax-chilling-reign-alt-art-203` · checked 2026-12-06 · -
@@ -37447,9 +37462,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-10-10 at $14
 
 ## 2021 Pokémon Shining Fates Galarian Zigzagoon #SV078/SV122 Shiny Vault Holo
-`galarian-zigzagoon-shining-fates-shiny-vault-sv078` · checked 2026-12-06 · eBay (3-year)
+`galarian-zigzagoon-shining-fates-shiny-vault-sv078` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/ad02104e-1fe2-4136-9701-afa6b811772b/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-12 at $50
+- **PSA 10**: 8 sales, newest 2026-10-11 at $133
+- **PSA 9**: 2 sales, newest 2026-06-08 at $18
+- **CGC 10**: 3 sales, newest 2026-11-27 at $36
+- **CGC 9.5**: 1 sale, newest 2026-08-26 at $15
+- **CGC 9**: 5 sales, newest 2026-10-25 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-02-16 at $22
 
 ## 2021 Pokémon Shining Fates Grimmsnarl V #SV116/SV122 Shiny Vault Holo
 `grimmsnarl-v-shining-fates-shiny-vault-sv116` · checked 2026-12-06 · eBay (3-year)
