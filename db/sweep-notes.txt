@@ -19,6 +19,9 @@ END (at 53 minutes):
         Add your line to db/shift-log.txt:  <start HH:MM> | <end HH:MM> | <minutes> | <cards saved> | STOPPED BECAUSE: <reason> | Alt rests: <cvMachine.blocked or 0>
         git add -A db, commit, push, close the tab, end.
 
+THE TESTED WAY (owner's test 9 Dec 12:15: 10 of 10 cards, Alt rested 0 times): one Alt tab, start the machine once, then leave it alone.
+Your only jobs are status, take(8) and save_batch. The machine spaces its searches 20 s apart itself.
+
 ALT RESTS: after many searches Alt shows nothing or wrong cards for a few minutes. The machine waits it out by itself (status says
 WAITING FOR ALT). That is normal: NEVER restart or reload the machine for it, just keep looping. Only if status has not changed for 10+ minutes
 AND it does not say WAITING, run cvMachine.status() once more, then tell the owner in the shift log.

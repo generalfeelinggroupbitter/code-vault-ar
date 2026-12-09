@@ -94,8 +94,8 @@
     const gz = await new Response(new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();
     let b = ""; const u = new Uint8Array(gz); for (let i = 0; i < u.length; i += 0x8000) b += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
     return { cards: part.length, text: btoa(b) }; };
-  M.start = (cards) => { M.queue.push(...cards); if (M.running) return M.status(); M.running = true;
-    (async () => { while (M.queue.length) { const c = M.queue.shift(), wn = want(c.id, c.n || ""); M.now = c.id;
+  M.start = (cards) => { M.queue.push(...cards); if (M.running) return M.status(); M.running = true; const gen = M.gen = (M.gen || 0) + 1;   // 12:20: only ONE reading loop ever runs (a second loop would double the searches)
+    (async () => { while (M.queue.length && M.gen === gen) { const c = M.queue.shift(), wn = want(c.id, c.n || ""); M.now = c.id;
         try {   // 8 Dec 20:35: try up to 3 matching sold listings (and a second search wording) and keep the fullest read; a thin read is never saved
           const sales = (r) => (r.rows.match(/\d{6}:/g) || []).length;
           const readUrl = async (url) => { const ok = await load(url, (d) => { let n = 0; walk(d, (o) => (o.__typename === "MarketTransaction" ? (n++, true) : false)); return n > 0; });
