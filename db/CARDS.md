@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 155823 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 155912 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32662,18 +32662,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $99
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai #3 Holo
-`darkrai-great-encounters-holo-3` · checked 2026-12-07 · -
+`darkrai-great-encounters-holo-3` · checked 2026-12-10 · https://alt.xyz/itm/f94f3677-9903-4bcb-9411-89d6e5efa7d4/sold
 
-- **PSA 10**: 19 sales, newest 2026-12-06 at $4,800
+- **PSA 10**: 14 sales, newest 2026-11-15 at $3,600
 - **PSA 9**: 16 sales, newest 2026-12-04 at $540
 - **PSA 8**: 7 sales, newest 2026-11-29 at $156
+- **PSA 7**: 5 sales, newest 2026-11-08 at $150
+- **PSA 6**: 1 sale, newest 2026-10-06 at $70
+- **PSA 5**: 2 sales, newest 2026-11-01 at $80
+- **PSA 1**: 1 sale, newest 2026-09-02 at $170
 - **CGC 10**: 6 sales, newest 2026-11-27 at $565
-- **CGC 9**: 3 sales, newest 2026-08-30 at $90
-- **CGC 8.5**: 3 sales, newest 2026-12-06 at $113
+- **CGC 9**: 4 sales, newest 2026-08-30 at $90
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $113
 - **CGC 8**: 3 sales, newest 2026-09-20 at $30
 - **BGS 10**: 1 sale, newest 2026-10-11 at $11,100
 - **BGS 9.5**: 1 sale, newest 2026-11-26 at $712
 - **BGS 9**: 1 sale, newest 2026-09-03 at $164
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $16
 - **PSA 8.5**: 1 sale, newest 2026-10-02 at $400
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai Lv.X Holo #104
@@ -34790,10 +34795,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-14 at $280
 
 ## 2019 Pokémon Hidden Fates Darkrai GX #SV70/SV94 Shiny Vault Holo
-`darkrai-gx-hidden-fates-shiny-vault-sv70` · checked 2026-12-06 · Fanatics sales history
+`darkrai-gx-hidden-fates-shiny-vault-sv70` · checked 2026-12-10 · Fanatics sales history, https://alt.xyz/itm/49c57d5c-b52d-46cd-8ffa-bd44dd088a9d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-07 at $300
-- **CGC 10**: 1 sale, newest 2026-11-09 at $129
+- **PSA 10**: 16 sales, newest 2026-12-07 at $255
+- **PSA 9**: 14 sales, newest 2026-12-05 at $74
+- **PSA 8**: 6 sales, newest 2026-08-15 at $70
+- **PSA 6**: 1 sale, newest 2026-03-08 at $42
+- **CGC 10**: 16 sales, newest 2026-12-04 at $150
+- **CGC 9.5**: 1 sale, newest 2026-05-24 at $62
+- **CGC 9**: 7 sales, newest 2026-11-11 at $71
+- **CGC 8**: 1 sale, newest 2026-09-20 at $74
+- **BGS 9.5**: 4 sales, newest 2026-08-16 at $170
+- **BGS 8.5**: 1 sale, newest 2026-06-05 at $90
+- **BGS Black Label 10**: 1 sale, newest 2026-08-23 at $4,575
+- **CGC 7.5**: 1 sale, newest 2026-03-27 at $30
+- **CGC Pristine 10**: 15 sales, newest 2026-11-27 at $189
 
 ## 2019 Pokémon Hidden Fates Eevee #SV41/SV94 Shiny Vault Holo
 `eevee-hidden-fates-shiny-vault-sv41` · checked 2026-12-06 · eBay (3-year)

@@ -3888,3 +3888,5 @@ dark-venusaur-japanese-web-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 7 sale
 dark-vileplume-japanese-rocket-45-holo | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 175 from Alt; pop 43 grades
 dark-weezing-japanese-rocket-110-holo | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 168 from Alt; pop 43 grades
 dark-weezing-team-rocket-unlimited-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 229 from Alt; pop 47 grades
+darkrai-great-encounters-holo-3 | ONEREAD-DONE | 2026-12-10 | replaced 60 sales of the last 12 months with 67 from Alt; pop 31 grades
+darkrai-gx-hidden-fates-shiny-vault-sv70 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 84 from Alt; pop 27 grades
