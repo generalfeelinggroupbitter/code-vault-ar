@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 164475 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 164587 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20170,14 +20170,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2024-12-01 at $305
 
 ## 2002 Pokémon Aquapolis Holo Exeggutor #H10/165
-`exeggutor-aquapolis-holo-h10` · checked 2026-12-04 · Fanatics, Goldin
+`exeggutor-aquapolis-holo-h10` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/079dfe4d-bc68-4adc-ad61-3ffee16bb832/sold
 
-- **PSA 9**: 2 sales, newest 2026-03-02 at $305
-- **PSA 7**: 1 sale, newest 2026-11-30 at $252
-- **PSA 6**: 1 sale, newest 2023-04-21 at $32
-- **PSA 5**: 1 sale, newest 2023-12-22 at $12
-- **PSA 3**: 1 sale, newest 2023-12-22 at $17
-- **CGC 9**: 1 sale, newest 2026-06-08 at $244
+- **PSA 10**: 13 sales, newest 2026-10-18 at $33,600
+- **PSA 9**: 16 sales, newest 2026-11-26 at $1,213
+- **PSA 8**: 15 sales, newest 2026-11-18 at $415
+- **PSA 7**: 12 sales, newest 2026-11-29 at $315
+- **PSA 6**: 9 sales, newest 2026-12-02 at $233
+- **PSA 5**: 2 sales, newest 2026-10-05 at $175
+- **PSA 3**: 3 sales, newest 2026-10-04 at $135
+- **PSA 2**: 1 sale, newest 2026-09-03 at $59
+- **PSA 1**: 4 sales, newest 2026-07-31 at $190
+- **CGC 10**: 3 sales, newest 2026-10-25 at $1,880
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $850
+- **CGC 9**: 7 sales, newest 2026-11-15 at $345
+- **CGC 8.5**: 3 sales, newest 2026-10-05 at $399
+- **CGC 8**: 1 sale, newest 2026-09-13 at $312
+- **CGC 7**: 1 sale, newest 2026-11-11 at $340
+- **BGS 9.5**: 3 sales, newest 2026-05-27 at $749
+- **BGS 9**: 1 sale, newest 2026-06-24 at $422
+- **CGC 6.5**: 1 sale, newest 2026-10-28 at $250
 
 ## 2002 Pokémon Aquapolis Holo Houndoom #H11/165
 `houndoom-aquapolis-holo-h11` · checked 2026-12-04 · Fanatics, Heritage, Goldin
@@ -20404,9 +20416,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-26 at $160
 
 ## 2002 Pokémon Aquapolis Reverse Holo Exeggutor #12/165
-`exeggutor-aquapolis-reverse-holo-12` · checked 2026-12-04 · Fanatics
+`exeggutor-aquapolis-reverse-holo-12` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/f81915cd-ae16-4ebf-975b-2f7a31020865/sold
 
-- **CGC 7**: 1 sale, newest 2026-11-23 at $54
+- **PSA 10**: 1 sale, newest 2026-05-17 at $1,411
+- **PSA 9**: 9 sales, newest 2026-11-10 at $234
+- **PSA 8**: 2 sales, newest 2026-06-17 at $81
+- **PSA 7**: 4 sales, newest 2026-11-25 at $125
+- **PSA 4**: 1 sale, newest 2026-03-01 at $22
+- **CGC 9**: 2 sales, newest 2026-10-16 at $150
+- **CGC 8.5**: 1 sale, newest 2026-11-26 at $133
+- **CGC 8**: 1 sale, newest 2026-10-24 at $150
+- **CGC 7**: 1 sale, newest 2026-11-22 at $54
+- **CGC 7.5**: 1 sale, newest 2026-05-09 at $33
 
 ## 2002 Pokémon Aquapolis Reverse Holo Gloom #49/165
 `gloom-aquapolis-reverse-holo-49` · checked 2026-12-04 · Fanatics
