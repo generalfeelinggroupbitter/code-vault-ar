@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172305 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172376 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18368,11 +18368,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-27 at $408
 
 ## 2001 Pokémon Japanese The Town on No Map Goldeen #022 1st Edition
-`goldeen-japanese-the-town-on-no-map-1st-edition-22` · checked 2026-12-04 · Fanatics Collect
+`goldeen-japanese-the-town-on-no-map-1st-edition-22` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/cb2e8c89-512f-49ae-8c24-c156f943ee3f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-20 at $199
-- **PSA 9**: 2 sales, newest 2026-11-20 at $42
-- **CGC 10**: 1 sale, newest 2026-11-05 at $120
+- **PSA 10**: 16 sales, newest 2026-11-20 at $199
+- **PSA 9**: 11 sales, newest 2026-11-20 at $42
+- **PSA 8**: 1 sale, newest 2026-02-20 at $9
+- **PSA 7**: 1 sale, newest 2026-07-26 at $32
+- **CGC 10**: 2 sales, newest 2026-10-09 at $101
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $6
 - **CGC Pristine 10**: 2 sales, newest 2026-11-05 at $120
 
 ## 2001 Pokémon Japanese The Town on No Map Golduck #021 Holo (Unlimited)
@@ -21603,10 +21606,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-12 at $3,290
 
 ## 2002 Pokémon Expedition Reverse Holo Goldeen #111/165
-`goldeen-expedition-reverse-holo-111` · checked 2026-12-04 · Fanatics, Goldin
+`goldeen-expedition-reverse-holo-111` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/a08463f9-3e02-48b0-8612-5bf41dae780c/sold
 
+- **PSA 10**: 4 sales, newest 2026-10-29 at $2,550
+- **PSA 9**: 14 sales, newest 2026-11-22 at $210
+- **PSA 8**: 5 sales, newest 2026-06-18 at $43
+- **PSA 7**: 4 sales, newest 2026-11-19 at $39
+- **PSA 6**: 4 sales, newest 2026-10-28 at $33
+- **PSA 5**: 1 sale, newest 2026-06-16 at $35
 - **PSA 4**: 1 sale, newest 2023-10-06 at $6
-- **CGC 9**: 1 sale, newest 2026-11-30 at $106
+- **CGC 10**: 4 sales, newest 2026-09-06 at $180
+- **CGC 9.5**: 1 sale, newest 2026-11-20 at $156
+- **CGC 9**: 7 sales, newest 2026-11-29 at $106
+- **CGC 8.5**: 1 sale, newest 2026-07-26 at $51
+- **CGC 8**: 3 sales, newest 2026-09-20 at $49
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $25
 
 ## 2002 Pokémon Expedition Reverse Holo Haunter #80/165
 `haunter-expedition-reverse-holo-80` · checked 2026-12-04 · Fanatics
