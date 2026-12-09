@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 163182 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 163370 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5866,23 +5866,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-02-10 at $387
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Erika's Vileplume #45 Holo
-`erika-s-vileplume-japanese-leaders-stadium-45-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`erika-s-vileplume-japanese-leaders-stadium-45-holo` · checked 2026-12-10 · Alt, Fanatics, eBay, https://alt.xyz/itm/1ab989bd-8d78-4ccd-b4f2-b117e4189ff2/sold
 
-- **PSA 10**: 2 sales, newest 2025-08-23 at $119
-- **PSA 9**: 7 sales, newest 2026-11-24 at $80
-- **PSA 8**: 3 sales, newest 2025-11-16 at $30
-- **PSA 7**: 1 sale, newest 2026-11-22 at $41
-- **PSA 5**: 1 sale, newest 2026-11-08 at $22
-- **CGC 10**: 2 sales, newest 2026-11-18 at $173
-- **CGC 9.5**: 2 sales, newest 2026-10-28 at $100
-- **CGC 9**: 6 sales, newest 2026-12-01 at $65
-- **CGC 8.5**: 3 sales, newest 2026-11-23 at $35
-- **CGC 8**: 2 sales, newest 2026-11-19 at $32
-- **BGS 9**: 1 sale, newest 2026-10-28 at $50
-- **BGS 8**: 1 sale, newest 2026-11-16 at $24
-- **Raw**: 1 sale, newest 2026-10-22 at $48
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $22
-- **CGC Authentic**: 1 sale, newest 2026-11-08 at $8
+- **PSA 10**: 17 sales, newest 2026-10-17 at $650
+- **PSA 9**: 20 sales, newest 2026-12-03 at $99
+- **PSA 8**: 16 sales, newest 2026-10-18 at $50
+- **PSA 7**: 7 sales, newest 2026-11-12 at $44
+- **PSA 6**: 2 sales, newest 2026-10-30 at $25
+- **PSA 5**: 2 sales, newest 2026-08-13 at $30
+- **PSA 2**: 1 sale, newest 2026-09-20 at $14
+- **CGC 10**: 3 sales, newest 2026-09-26 at $100
+- **CGC 9**: 4 sales, newest 2026-11-29 at $54
+- **CGC 8.5**: 9 sales, newest 2026-11-08 at $31
+- **CGC 8**: 4 sales, newest 2026-11-29 at $31
+- **CGC 3.5**: 1 sale, newest 2026-11-13 at $31
+- **CGC 5**: 1 sale, newest 2026-10-25 at $13
+- **CGC 5.5**: 2 sales, newest 2026-11-06 at $13
+- **CGC 6**: 2 sales, newest 2026-09-13 at $13
+- **CGC 6.5**: 5 sales, newest 2026-09-27 at $18
+- **CGC 7.5**: 1 sale, newest 2026-03-18 at $26
+- **PSA Authentic**: 1 sale, newest 2026-09-12 at $170
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Lt. Surge's Electabuzz #125 Holo
 `lt-surge-s-electabuzz-japanese-leaders-stadium-125-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
@@ -27179,11 +27182,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-22 at $5,118
 
 ## 2005 Pokémon EX Delta Species Espeon #4 Holo
-`espeon-ex-delta-species-holo-4` · checked 2026-12-06 · eBay
+`espeon-ex-delta-species-holo-4` · checked 2026-12-10 · eBay, https://alt.xyz/itm/e3eff2ff-b303-4a71-9bce-888f7bbee24c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $6,025
-- **PSA 9**: 1 sale, newest 2025-07-30 at $249
-- **PSA 8**: 1 sale, newest 2025-09-07 at $152
+- **PSA 10**: 16 sales, newest 2026-12-03 at $6,553
+- **PSA 9**: 12 sales, newest 2026-12-02 at $890
+- **PSA 8**: 16 sales, newest 2026-11-08 at $640
+- **PSA 7**: 14 sales, newest 2026-11-29 at $386
+- **PSA 6**: 10 sales, newest 2026-09-30 at $146
+- **PSA 5**: 4 sales, newest 2026-12-08 at $118
+- **PSA 4**: 3 sales, newest 2026-12-01 at $153
+- **PSA 2**: 2 sales, newest 2026-10-31 at $128
+- **PSA 1**: 4 sales, newest 2026-07-05 at $124
+- **CGC 10**: 9 sales, newest 2026-11-05 at $1,260
+- **CGC 9**: 16 sales, newest 2026-12-02 at $297
+- **CGC 8.5**: 4 sales, newest 2026-09-19 at $379
+- **CGC 8**: 1 sale, newest 2026-05-17 at $186
+- **BGS 9.5**: 1 sale, newest 2026-02-09 at $425
+- **BGS 9**: 5 sales, newest 2026-11-22 at $554
+- **BGS 8.5**: 3 sales, newest 2026-12-06 at $441
+- **BGS 7**: 1 sale, newest 2026-11-19 at $153
+- **CGC 7.5**: 1 sale, newest 2026-12-07 at $300
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $96
+- **CGC Pristine 10**: 1 sale, newest 2026-06-24 at $3,550
+- **PSA 1.5**: 1 sale, newest 2026-07-01 at $118
+- **PSA 8.5**: 3 sales, newest 2026-10-09 at $900
 
 ## 2005 Pokémon EX Delta Species Espeon #4 Reverse Holo
 `espeon-ex-delta-species-reverse-holo-4` · checked 2026-12-06 · eBay
