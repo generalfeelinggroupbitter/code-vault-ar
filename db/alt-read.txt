@@ -3967,3 +3967,21 @@ dugtrio-japanese-topsun-blue-back-51 | ONEREAD-DONE | 2026-12-10 | replaced 1 sa
 dunsparce-ex-legend-maker-reverse-holo-31 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 46 from Alt; pop 18 grades
 dusclops-ex-crystal-guardians-reverse-holo-17 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 42 from Alt; pop 27 grades
 dusclops-ex-ex-emerald-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 73 from Alt; pop 35 grades
+deoxys-ex-emerald-holo-2 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+deoxys-ex-holon-phantoms-reverse-holo-6 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dewgong-ex-firered-leafgreen-holo-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Holo Dewgong #3 / 2004 Pokemon Ex Fire Red Leaf Green Holo Dewgong #3 / 2004 Pokemon Ex Fire Red Leaf Green Holo Dewgong #3
+dewgong-japanese-mysterious-mountains-holo-25 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+diglett-ex-firered-leafgreen-reverse-holo-61 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+ditto-bulbasaur-ex-delta-species-reverse-holo-36 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2005 Pokemon Ex Delta Species Reverse Holo Ditto #36 / 2005 Pokemon Ex Delta Species Bulbasaur Ditto #36 / 2005 Pokemon Ex Delta Species Reverse Holo Ditto #36
+ditto-charmander-ex-delta-species-reverse-holo-37 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2005 Pokemon Ex Delta Species Reverse Holo Ditto #37 / 2005 Pokemon Ex Delta Species Reverse Holo Ditto #37 / 2005 Pokemon Ex Delta Species Reverse Holo Ditto #37
+ditto-charmander-ex-delta-species-reverse-holo-61 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2005 Pokemon Ex Delta Species Ditto Charmander #61 / 2005 Pokemon Ex Delta Species Reverse Holo Ditto #61 / 2005 Pokemon Ex Delta Species Reverse Holo Ditto #61
+ditto-ex-firered-leafgreen-holo-4 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Holo Ditto #4 / 2004 Pokemon TCG Ex Firered & Leafgreen Ditto Reverse #4 / 2004 Pokemon Ex Fire Red Leaf Green Holo Ditto #4
+ditto-geodude-ex-delta-species-reverse-holo-62 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+ditto-squirtle-ex-delta-species-reverse-holo-40 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2005 Pokemon Ex Delta Species Reverse Foil Ditto #40 / 2005 Pokemon Ex Delta Species Reverse Foil Ditto #40 / 2005 Pokemon Ex Delta Species Reverse Foil Ditto #40
+ditto-squirtle-ex-delta-species-reverse-holo-64 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+doduo-ex-firered-leafgreen-reverse-holo-62 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dragapult-shining-fates-shiny-vault-sv062 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+dragonite-expedition-reverse-holo-9 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+drake-s-stadium-ex-power-keepers-reverse-holo-72 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2007 Pokemon Ex Power Keepers Drake's Stadium #72 / 2007 Pokemon Ex Power Keepers Drake's Stadium #72 / 2007 Pokemon Ex Power Keepers Drake's Stadium #72
+dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
