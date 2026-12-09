@@ -3945,3 +3945,5 @@ ditto-v-shining-fates-shiny-vault-sv118 | ONEREAD-DONE | 2026-12-10 | replaced 4
 dodrio-japanese-vending-series-1-85 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 33 from Alt; pop 21 grades
 doduo-ex-emerald-reverse-holo-45 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 5 from Alt; pop 14 grades
 doduo-japanese-vending-series-1-84 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 43 from Alt; pop 14 grades
+dragonair-ex-delta-species-reverse-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 47 from Alt; pop 28 grades
+dragonair-ex-delta-species-reverse-holo-42 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 60 from Alt; pop 26 grades
