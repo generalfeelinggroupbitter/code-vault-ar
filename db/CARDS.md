@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 137947 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 137956 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29661,17 +29661,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-06-09 at $40
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Blaziken #307 1st Edition Holo
-`blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307` · checked 2026-12-08 · -
+`blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307` · checked 2026-12-09 · https://alt.xyz/itm/4598e29e-da40-434f-8770-77abe4b6f202/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-07 at $499
+- **PSA 10**: 15 sales, newest 2026-12-07 at $500
 - **PSA 9**: 16 sales, newest 2026-11-15 at $93
 - **PSA 8**: 1 sale, newest 2026-12-04 at $35
+- **PSA 7**: 2 sales, newest 2026-12-02 at $31
+- **PSA 6**: 2 sales, newest 2026-10-18 at $81
+- **PSA 5**: 2 sales, newest 2026-09-09 at $26
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Blaziken #307 Holo
-`blaziken-japanese-diamond-pearl-moonlit-pursuit-holo-307` · checked 2026-12-08 · -
+`blaziken-japanese-diamond-pearl-moonlit-pursuit-holo-307` · checked 2026-12-09 · https://alt.xyz/itm/df4c5034-f33c-4f22-96b4-d80e563ff1cf/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-20 at $335
+- **PSA 10**: 10 sales, newest 2026-11-07 at $850
 - **PSA 9**: 10 sales, newest 2026-10-12 at $96
+- **PSA 7**: 4 sales, newest 2026-10-11 at $67
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Cresselia #527 Holo
 `cresselia-japanese-diamond-pearl-moonlit-pursuit-holo-527` · checked 2026-12-08 · -
