@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 140333 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 140404 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60,9 +60,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-13 at $17
 
 ## 1995 Pokémon Japanese Topsun Blue Back Chansey #113
-`chansey-japanese-topsun-blue-back-113` · checked 2026-12-05 · -
+`chansey-japanese-topsun-blue-back-113` · checked 2026-12-09 · https://alt.xyz/itm/4366cf69-bacd-4bc8-a85d-62457302cf76/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $5,109
+- **PSA 10**: 3 sales, newest 2026-12-02 at $5,109
+- **PSA 9**: 3 sales, newest 2026-04-12 at $85
+- **PSA 8**: 6 sales, newest 2026-10-03 at $75
+- **PSA 7**: 2 sales, newest 2026-08-02 at $42
+- **PSA 6**: 1 sale, newest 2026-10-05 at $39
+- **PSA 4**: 1 sale, newest 2026-01-13 at $23
+- **CGC 10**: 1 sale, newest 2026-11-21 at $117
+- **CGC 9**: 1 sale, newest 2026-02-14 at $22
+- **CGC 7.5**: 1 sale, newest 2026-06-09 at $40
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $7
 
 ## 1995 Pokémon Japanese Topsun Blue Back Charizard #6
 `charizard-japanese-topsun-blue-back-6` · checked 2026-12-07 · eBay
@@ -25892,9 +25901,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-01-11 at $700
 
 ## 2005 Pokémon EX Unseen Forces Chansey #20 Reverse Holo
-`chansey-ex-unseen-forces-reverse-holo-20` · checked 2026-12-06 · eBay, Goldin, Heritage
+`chansey-ex-unseen-forces-reverse-holo-20` · checked 2026-12-09 · eBay, Goldin, Heritage, https://alt.xyz/itm/07a5f4e8-791e-4ee5-bb43-9850df0b3b51/sold
 
-- **PSA 9**: 1 sale, newest 2026-01-13 at $149
+- **PSA 10**: 4 sales, newest 2026-11-19 at $13,950
+- **PSA 9**: 15 sales, newest 2026-11-15 at $600
+- **PSA 8**: 9 sales, newest 2026-11-22 at $413
+- **PSA 7**: 3 sales, newest 2026-08-17 at $58
+- **PSA 4**: 1 sale, newest 2026-05-20 at $70
+- **PSA 1**: 2 sales, newest 2026-12-06 at $104
+- **CGC 10**: 12 sales, newest 2026-10-28 at $865
+- **CGC 9**: 3 sales, newest 2026-09-19 at $250
+- **CGC 8**: 1 sale, newest 2026-10-18 at $123
+- **CGC 7**: 1 sale, newest 2026-10-16 at $99
+- **BGS 9.5**: 1 sale, newest 2026-11-26 at $677
+- **BGS 8.5**: 1 sale, newest 2026-01-04 at $33
+- **PSA Authentic**: 1 sale, newest 2026-04-05 at $150
 
 ## 2005 Pokémon EX Unseen Forces Chikorita #51 Reverse Holo
 `chikorita-ex-unseen-forces-reverse-holo-51` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
