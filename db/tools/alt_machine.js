@@ -35,6 +35,7 @@
     [/carddass/, ["vending"], null],                       // Alt: "Bandai Carddass Japanese Green Prism ..." (sometimes no "Vending")
     [/shiny-vault/, ["shiny", "vault"], /#sv\d/],          // Alt: "Hidden Fates Alolan Ninetales Gx #SV53"
     [/bonds-end-of-time/, ["end"], /bonds to the end of time/],
+    [/gold-ur/, ["gold"], null],                            // Alt: "Star Birth Japanese Arceus Vstar #125" (the Gold UR, no "gold")
   ];
   const JP_ONLY = /\b(topsun|top sun|carddass|vending|quick starters?|coro ?coro|neo [1-4]|awakening legends|crossing the ruins|to a new world|darkness and to light)\b/;   // Alt leaves "Japanese" off these
   const want = (id, nm = "") => { const t = id.toLowerCase().split("-"); const nums = t.filter((x) => /^h?\d+$/.test(x)); const num = nums.length ? nums[nums.length - 1].replace(/^(h?)0*(\d)/, "$1$2") : undefined;
@@ -133,7 +134,7 @@
             // 14:05 (owner: "once a card isn't found, the machine haywires"): a card Alt simply doesn't have was taken for "Alt resting"
             // and waited 6 minutes. Now only results with NO Pokemon card at all (football cards, a blank list) count as resting;
             // Pokemon results without this card are a real no-match: log what Alt showed and move on.
-            const junk = (h) => h.length && !h.some(([, nm]) => /pok[eé]mon/i.test(nm || ""));
+            const junk = (h) => h.length && h.filter(([, nm]) => /pok[eé]mon/i.test(nm || "")).length * 2 < h.length;   // 17:15: Alt's "resting" list is mostly sports cards with a stray Pokemon card or two
             for (const w of [60000, 120000]) { if (!junk(allHits)) break; M.blocked = (M.blocked || 0) + 1; M.saw = sees(); M.waitUntil = Date.now() + w; await sleep(w); M.waitUntil = 0; newFrame(); await load(url, (d) => hitsOf(d).length > 0, 25000); await sleep(2500); allHits = hitsOf(frame.contentDocument); } seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
           // 15:45: if EVERY wording came back empty, Alt itself was blank (the 14:41 shift failed 16 cards that were found this morning

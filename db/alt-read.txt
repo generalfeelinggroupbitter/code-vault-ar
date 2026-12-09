@@ -3581,9 +3581,3 @@ arceus-diamond-pearl-black-star-promo-dp50-holo | ONEREAD-DONE | 2026-12-09 | re
 arceus-v-japanese-star-birth-alt-art-112 | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 62 from Alt; pop 24 grades
 arceus-vstar-japanese-star-birth-hyper-rare-120 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 41 from Alt; pop 23 grades
 ariados-aquapolis-holo-h3 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 82 from Alt; pop 33 grades
-aggron-ex-power-keepers-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2025 Bowman Mega Box Prospect Kevin Mcgonigle #BCP-79 / 2003 Pokemon Black Star Promos Ex Series Collector's Tin Holo Meowth #013 / 2023 Panini Prizm Prizms Choice Cherry Blossom Jaylen Clark #166 /20
-aggron-ex-power-keepers-reverse-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
-ampharos-ex-ex-dragon-holo-89 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2025 Bowman Mega Box Prospect Kevin Mcgonigle #BCP-79 / 2003 Pokemon Black Star Promos Ex Series Collector's Tin Holo Meowth #013 / 2023 Panini Prizm Prizms Choice Cherry Blossom Jaylen Clark #166 /20
-ampharos-japanese-wind-from-the-sea-holo-49 | MACHINE-FAIL | 2026-12-09 | thin read (2 sales) on https://alt.xyz/itm/6cc55978-835a-4d85-89dc-355b74853220/sold: not saved
-apricorn-maker-skyridge-reverse-holo-121 | MACHINE-FAIL | 2026-12-09 | thin read (2 sales) on https://alt.xyz/itm/7729a726-799a-44c6-8824-1bc385376637/sold: not saved
-arceus-vstar-japanese-star-birth-gold-ur-125 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2022 Star Pokemon Sword and Shield Birth Japanese Arceus Vstar #125 (x3)

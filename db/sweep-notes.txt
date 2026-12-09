@@ -9,8 +9,8 @@ MINER NOTES. Read once (1 minute), then work. Shift = 115 minutes; stop work at 
 
 3. EVERY 3 MINUTES (sleep 100 max):
    a. cvMachine.status()  then  python3 db/tools/beat.py "<status>"   (STOP NOW -> step 4)
-   b. done 8+: r = await cvMachine.take(8); r.text  -> write exactly to /tmp/batch.txt -> python3 db/tools/save_batch.py
-      NOT PUSHED -> run again.  NOT SAVED -> cvMachine.retake(), take(8) again.  STOP SWITCH -> step 4.
+   b. done 2+: r = await cvMachine.take(2); r.text   (2 at a time: longer texts get damaged when copied)  -> write exactly to /tmp/batch.txt -> python3 db/tools/save_batch.py
+      NOT PUSHED -> run again.  NOT SAVED -> cvMachine.retake(), take(2) again.  STOP SWITCH -> step 4.
    c. left under 10 -> run shift_start.py and its line again.
    d. stuck 5+ min (approval, error) -> push-notify the owner.
 

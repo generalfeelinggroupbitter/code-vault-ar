@@ -3,6 +3,7 @@ try { new (require("vm").Script)("(async () => {\n" + require("fs").readFileSync
 let src = require("fs").readFileSync("db/tools/alt_machine.js", "utf8"); src = src.slice(src.indexOf("  // 9 Dec 01:15"), src.indexOf("  let frame"));
 eval(src.replace(/^\s*const /gm, "var "));
 const T = [
+ ["arceus-vstar-japanese-star-birth-gold-ur-125","2022 Star Pokemon Sword and Shield Birth Japanese Arceus Vstar #125",1],   // 17:15 shift fail list
  ["espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163","2007 Dawn Dash - Dp4 Japanese 1st Edition Espeon",1],
  ["espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163","2007 Pokemon Diamond and Pearl Dawn Dash Japanese Espeon #NoNum",0],   // 9 Dec 15:55: the 17-card check
  ["dark-ampharos-japanese-neo-destiny-holo-181","2001 Pokemon Darknes and To Light Japanese Holo Dark Ampharos #181",1],
