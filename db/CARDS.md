@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 157642 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 157838 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22621,14 +22621,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-03-14 at $700
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dewgong #40/110
-`dewgong-legendary-collection-reverse-holo-40` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`dewgong-legendary-collection-reverse-holo-40` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/2f5a9b62-29da-4fee-8b07-fbae532940b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-14 at $5,000
-- **PSA 8**: 1 sale, newest 2026-05-25 at $214
-- **PSA 7**: 1 sale, newest 2026-10-19 at $445
-- **PSA 1**: 1 sale, newest 2026-11-30 at $180
-- **CGC 9.5**: 1 sale, newest 2026-09-28 at $611
-- **CGC 7.5**: 1 sale, newest 2026-11-30 at $199
+- **PSA 10**: 12 sales, newest 2026-11-26 at $6,661
+- **PSA 9**: 15 sales, newest 2026-11-29 at $481
+- **PSA 8**: 15 sales, newest 2026-11-16 at $345
+- **PSA 7**: 16 sales, newest 2026-11-22 at $260
+- **PSA 6**: 7 sales, newest 2026-11-28 at $244
+- **PSA 5**: 3 sales, newest 2026-10-23 at $395
+- **PSA 4**: 4 sales, newest 2026-11-01 at $132
+- **PSA 1**: 3 sales, newest 2026-11-29 at $180
+- **CGC 10**: 4 sales, newest 2026-10-18 at $3,120
+- **CGC 9.5**: 6 sales, newest 2026-10-21 at $787
+- **CGC 9**: 15 sales, newest 2026-11-17 at $355
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $405
+- **CGC 8**: 2 sales, newest 2026-08-16 at $229
+- **CGC 3**: 1 sale, newest 2025-12-13 at $50
+- **CGC 5**: 1 sale, newest 2026-10-17 at $250
+- **CGC 6**: 1 sale, newest 2026-10-19 at $413
+- **CGC 7.5**: 1 sale, newest 2026-05-31 at $140
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $74
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Drowzee #73/110
 `drowzee-legendary-collection-reverse-holo-73` · checked 2026-12-04 · Fanatics, Heritage, Goldin
@@ -23869,13 +23881,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $5,496
 
 ## 2002 Pokémon Skyridge Holo Dewgong #H6/165
-`dewgong-skyridge-holo-h6` · checked 2026-12-04 · Fanatics, Goldin
+`dewgong-skyridge-holo-h6` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/abbe8e0a-b46b-40af-8bd8-585b33828d6e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $3,240
-- **PSA 9**: 2 sales, newest 2026-11-30 at $630
-- **PSA 5**: 1 sale, newest 2023-12-22 at $29
-- **CGC 9**: 1 sale, newest 2026-06-08 at $336
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,796
+- **PSA 10**: 16 sales, newest 2026-11-29 at $3,240
+- **PSA 9**: 15 sales, newest 2026-11-29 at $630
+- **PSA 8**: 14 sales, newest 2026-12-07 at $433
+- **PSA 7**: 4 sales, newest 2026-10-18 at $608
+- **PSA 6**: 6 sales, newest 2026-10-07 at $325
+- **PSA 5**: 2 sales, newest 2026-10-13 at $400
+- **PSA 4**: 1 sale, newest 2026-06-06 at $222
+- **PSA 3**: 1 sale, newest 2026-02-03 at $125
+- **PSA 1**: 3 sales, newest 2026-08-14 at $169
+- **CGC 10**: 13 sales, newest 2026-12-03 at $660
+- **CGC 9**: 2 sales, newest 2026-06-07 at $336
+- **CGC 8.5**: 1 sale, newest 2026-10-10 at $600
+- **CGC 8**: 1 sale, newest 2026-11-19 at $405
+- **BGS 9.5**: 3 sales, newest 2026-05-20 at $605
+- **BGS 9**: 2 sales, newest 2026-11-22 at $425
+- **BGS 8.5**: 3 sales, newest 2026-10-28 at $535
+- **BGS 8**: 1 sale, newest 2026-10-17 at $646
+- **BGS 5.5**: 1 sale, newest 2026-05-12 at $240
+- **CGC Pristine 10**: 7 sales, newest 2026-09-28 at $7,000
+- **PSA 8.5**: 1 sale, newest 2026-06-14 at $780
 
 ## 2002 Pokémon Skyridge Holo Flareon #H7/165
 `flareon-skyridge-holo-h7` · checked 2026-12-04 · Fanatics, Goldin

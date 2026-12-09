@@ -3929,3 +3929,5 @@ deoxys-vmax-sar-japanese-vstar-universe-222 | ONEREAD-DONE | 2026-12-10 | replac
 deoxys-vstar-sar-japanese-vstar-universe-223 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 110 from Alt; pop 24 grades
 dewgong-japanese-mysterious-mountains-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 52 sales of the last 12 months with 50 from Alt; pop 26 grades
 dewgong-japanese-vending-series-2-87 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 24 from Alt; pop 18 grades
+dewgong-legendary-collection-reverse-holo-40 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 111 from Alt; pop 39 grades
+dewgong-skyridge-holo-h6 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 96 from Alt; pop 34 grades
