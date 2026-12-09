@@ -3775,3 +3775,5 @@ clefable-expedition-reverse-holo-41 | ONEREAD-DONE | 2026-12-09 | replaced 1 sal
 clefairy-expedition-reverse-holo-101 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 40 from Alt; pop 25 grades
 clefairy-japanese-topsun-blue-back-35 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 9 from Alt; pop 9 grades
 cleffa-obsidian-flames-illustration-rare-202 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 144 from Alt; pop 30 grades
+cloyster-expedition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 114 from Alt; pop 34 grades
+combusken-ex-power-keepers-reverse-holo-29 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 31 from Alt; pop 11 grades
