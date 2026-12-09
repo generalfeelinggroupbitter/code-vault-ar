@@ -3927,3 +3927,5 @@ deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ONEREAD-DONE | 
 deoxys-japanese-diamond-pearl-temple-of-anger-holo-444 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 22 from Alt; pop 17 grades
 deoxys-vmax-sar-japanese-vstar-universe-222 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 139 from Alt; pop 25 grades
 deoxys-vstar-sar-japanese-vstar-universe-223 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 110 from Alt; pop 24 grades
+dewgong-japanese-mysterious-mountains-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 52 sales of the last 12 months with 50 from Alt; pop 26 grades
+dewgong-japanese-vending-series-2-87 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 24 from Alt; pop 18 grades

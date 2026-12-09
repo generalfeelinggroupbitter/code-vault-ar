@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 157628 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 157642 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6503,10 +6503,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-08-15 at $479
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Dewgong #87
-`dewgong-japanese-vending-series-2-87` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`dewgong-japanese-vending-series-2-87` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/13ac3743-a09d-4665-94bd-e33cdd8288d3/sold
 
-- **PSA 10**: 8 sales, newest 2026-09-27 at $1,800
-- **CGC 8**: 1 sale, newest 2026-11-02 at $28
+- **PSA 10**: 9 sales, newest 2026-12-06 at $415
+- **PSA 9**: 5 sales, newest 2026-11-30 at $90
+- **CGC 10**: 3 sales, newest 2026-11-19 at $225
+- **CGC 9**: 3 sales, newest 2026-10-20 at $31
+- **CGC 8.5**: 1 sale, newest 2026-09-29 at $21
+- **CGC 8**: 2 sales, newest 2026-11-01 at $28
+- **CGC 7**: 1 sale, newest 2026-12-07 at $22
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $12
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Fearow #22
 `fearow-japanese-vending-series-2-22` · checked 2026-12-04 · Goldin, eBay, eBay (3-year)
@@ -21195,17 +21201,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-02 at $44
 
 ## 2002 Pokémon Japanese Mysterious Mountains Dewgong #025 Holo 1st Edition
-`dewgong-japanese-mysterious-mountains-1st-edition-holo-25` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
+`dewgong-japanese-mysterious-mountains-1st-edition-holo-25` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/28863956-6ecc-4383-ac88-1341985630d5/sold
 
-- **PSA 10**: 24 sales, newest 2026-11-09 at $630
-- **PSA 9**: 18 sales, newest 2026-10-19 at $299
+- **PSA 10**: 16 sales, newest 2026-11-08 at $630
+- **PSA 9**: 15 sales, newest 2026-10-19 at $299
 - **PSA 8**: 2 sales, newest 2026-10-13 at $226
+- **PSA 7**: 1 sale, newest 2026-07-06 at $115
+- **PSA 6**: 2 sales, newest 2026-08-31 at $121
+- **PSA 4**: 1 sale, newest 2026-06-21 at $50
+- **PSA 3**: 2 sales, newest 2026-08-16 at $32
 - **CGC 10**: 1 sale, newest 2026-07-24 at $225
 - **CGC 9**: 2 sales, newest 2026-03-20 at $117
 - **CGC 8.5**: 1 sale, newest 2026-01-12 at $54
 - **BGS 8.5**: 2 sales, newest 2026-11-11 at $105
 - **BGS 8**: 1 sale, newest 2026-03-14 at $80
-- **CGC 5.5**: 1 sale, newest 2026-11-02 at $54
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $54
+- **CGC Authentic**: 3 sales, newest 2026-10-18 at $72
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #043 (Unlimited)
 `gengar-japanese-mysterious-mountains-43` · checked 2026-12-04 · eBay (3-year)
