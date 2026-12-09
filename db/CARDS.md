@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172460 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172748 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23626,10 +23626,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-26 at $438,750
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Golduck #43/110
-`golduck-legendary-collection-reverse-holo-43` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`golduck-legendary-collection-reverse-holo-43` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/11ab308e-3bb8-4b48-8efe-4f1975930d94/sold
 
-- **PSA 8**: 2 sales, newest 2026-05-25 at $281
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $516
+- **PSA 10**: 13 sales, newest 2026-11-15 at $10,500
+- **PSA 9**: 15 sales, newest 2026-12-03 at $750
+- **PSA 8**: 17 sales, newest 2026-11-25 at $510
+- **PSA 7**: 15 sales, newest 2026-12-04 at $425
+- **PSA 6**: 12 sales, newest 2026-12-08 at $355
+- **PSA 5**: 8 sales, newest 2026-11-05 at $256
+- **PSA 4**: 1 sale, newest 2026-06-22 at $210
+- **PSA 2**: 1 sale, newest 2025-12-31 at $60
+- **PSA 1**: 12 sales, newest 2026-10-02 at $275
+- **CGC 10**: 9 sales, newest 2026-11-01 at $3,000
+- **CGC 9.5**: 3 sales, newest 2026-11-29 at $516
+- **CGC 9**: 11 sales, newest 2026-11-22 at $424
+- **CGC 8.5**: 11 sales, newest 2026-11-20 at $400
+- **CGC 8**: 3 sales, newest 2026-11-15 at $365
+- **BGS 9**: 2 sales, newest 2026-10-25 at $930
+- **BGS 8**: 2 sales, newest 2026-07-12 at $250
+- **CGC 5.5**: 1 sale, newest 2026-07-25 at $150
+- **CGC 6**: 1 sale, newest 2026-02-27 at $128
+- **CGC 7.5**: 5 sales, newest 2026-10-31 at $388
+- **SGC 8.5**: 1 sale, newest 2026-01-28 at $125
+- **SGC 9**: 1 sale, newest 2026-02-02 at $159
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Growlithe #45/110
 `growlithe-legendary-collection-reverse-holo-45` · checked 2026-12-04 · Fanatics, Goldin
@@ -25563,12 +25582,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-06 at $600
 
 ## 2003 Pokémon EX Dragon Golem ex #91 Holo
-`golem-ex-ex-dragon-holo-91` · checked 2026-12-05 · -
+`golem-ex-ex-dragon-holo-91` · checked 2026-12-10 · https://alt.xyz/itm/cee25e15-fd2a-4525-8744-a64b81cb1bd4/sold
 
-- **PSA 10**: 2 sales, newest 2025-04-09 at $325
-- **PSA 9**: 1 sale, newest 2025-12-07 at $124
-- **PSA 8**: 1 sale, newest 2025-10-29 at $86
-- **CGC 9**: 1 sale, newest 2026-12-04 at $191
+- **PSA 10**: 17 sales, newest 2026-11-29 at $3,355
+- **PSA 9**: 15 sales, newest 2026-11-29 at $432
+- **PSA 8**: 15 sales, newest 2026-11-27 at $276
+- **PSA 7**: 15 sales, newest 2026-12-07 at $156
+- **PSA 6**: 11 sales, newest 2026-11-08 at $115
+- **PSA 5**: 5 sales, newest 2026-07-14 at $57
+- **PSA 4**: 4 sales, newest 2026-12-04 at $65
+- **PSA 3**: 2 sales, newest 2026-05-06 at $27
+- **PSA 1**: 6 sales, newest 2026-10-29 at $123
+- **CGC 10**: 15 sales, newest 2026-11-21 at $700
+- **CGC 9.5**: 4 sales, newest 2026-11-01 at $420
+- **CGC 9**: 15 sales, newest 2026-12-06 at $299
+- **CGC 8.5**: 5 sales, newest 2026-11-19 at $220
+- **CGC 8**: 3 sales, newest 2026-07-19 at $89
+- **BGS 9.5**: 3 sales, newest 2026-11-04 at $842
+- **BGS 9**: 2 sales, newest 2026-08-29 at $325
+- **BGS 8.5**: 2 sales, newest 2026-08-13 at $125
+- **BGS 8**: 1 sale, newest 2026-10-18 at $232
+- **CGC 2.5**: 1 sale, newest 2026-09-20 at $24
+- **CGC 3.5**: 1 sale, newest 2026-02-26 at $35
+- **CGC 5**: 1 sale, newest 2026-09-11 at $45
+- **CGC 6**: 2 sales, newest 2026-11-29 at $264
+- **CGC 7.5**: 2 sales, newest 2026-03-01 at $59
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $41
+- **CGC Pristine 10**: 1 sale, newest 2026-09-14 at $2,500
+- **SGC 8**: 1 sale, newest 2026-08-01 at $57
 
 ## 2003 Pokémon EX Dragon Kingdra ex #92 Holo
 `kingdra-ex-ex-dragon-holo-92` · checked 2026-12-05 · -

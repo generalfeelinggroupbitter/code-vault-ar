@@ -4184,3 +4184,5 @@ golduck-ex-holon-phantoms-reverse-holo-43 | ONEREAD-DONE | 2026-12-10 | replaced
 golduck-japanese-the-town-on-no-map-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 3 from Alt; pop 9 grades
 golduck-japanese-topsun-green-back-55 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 14 from Alt; pop 22 grades
 golduck-japanese-vending-series-3-55 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 41 from Alt; pop 12 grades
+golduck-legendary-collection-reverse-holo-43 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 143 from Alt; pop 39 grades
+golem-ex-ex-dragon-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 148 from Alt; pop 41 grades
