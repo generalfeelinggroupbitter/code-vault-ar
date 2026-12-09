@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 154860 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 155057 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17576,11 +17576,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-04 at $456
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Tyranitar #248 Holo
-`dark-tyranitar-japanese-neo-destiny-holo-248` · checked 2026-12-05 · -
+`dark-tyranitar-japanese-neo-destiny-holo-248` · checked 2026-12-10 · https://alt.xyz/itm/ad9d7c86-d76d-4c49-a1e3-7f4a29153f28/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-11 at $1,099
-- **PSA 9**: 7 sales, newest 2026-09-04 at $192
-- **PSA 8**: 2 sales, newest 2026-08-16 at $106
+- **PSA 10**: 15 sales, newest 2026-11-29 at $900
+- **PSA 9**: 17 sales, newest 2026-11-18 at $190
+- **PSA 8**: 14 sales, newest 2026-11-23 at $91
+- **PSA 7**: 10 sales, newest 2026-12-06 at $120
+- **PSA 6**: 8 sales, newest 2026-09-08 at $71
+- **PSA 5**: 4 sales, newest 2026-10-13 at $50
+- **PSA 3**: 2 sales, newest 2026-09-29 at $43
+- **PSA 2**: 1 sale, newest 2026-08-31 at $31
+- **PSA 1**: 1 sale, newest 2026-04-22 at $100
+- **BGS 10**: 1 sale, newest 2026-05-31 at $1,535
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $252
+- **BGS 9**: 1 sale, newest 2026-07-27 at $172
+- **BGS 8.5**: 4 sales, newest 2026-07-13 at $66
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Arcanine #59 Holo
 `light-arcanine-japanese-neo-destiny-holo-59` · checked 2026-12-05 · -
@@ -23387,10 +23397,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 4 sales, newest 2026-10-26 at $93
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Tyranitar #11/105 Holo
-`dark-tyranitar-neo-destiny-unlimited-holo-11` · checked 2026-12-04 · Fanatics, Goldin
+`dark-tyranitar-neo-destiny-unlimited-holo-11` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/cc65765f-cc5f-4cb2-bed2-839bb2fa4386/sold
 
-- **PSA 8**: 3 sales, newest 2024-05-03 at $256
-- **CGC 3**: 1 sale, newest 2026-11-30 at $58
+- **PSA 10**: 7 sales, newest 2026-12-01 at $9,300
+- **PSA 9**: 16 sales, newest 2026-10-30 at $1,100
+- **PSA 8**: 18 sales, newest 2026-12-04 at $285
+- **PSA 7**: 15 sales, newest 2026-11-27 at $250
+- **PSA 6**: 16 sales, newest 2026-11-29 at $184
+- **PSA 5**: 6 sales, newest 2026-11-22 at $193
+- **PSA 4**: 2 sales, newest 2026-07-09 at $130
+- **PSA 3**: 1 sale, newest 2026-11-05 at $154
+- **PSA 2**: 5 sales, newest 2026-11-11 at $83
+- **PSA 1**: 9 sales, newest 2026-11-29 at $115
+- **CGC 10**: 6 sales, newest 2026-09-22 at $1,150
+- **CGC 9.5**: 1 sale, newest 2026-11-02 at $628
+- **CGC 9**: 6 sales, newest 2026-12-07 at $241
+- **CGC 8.5**: 5 sales, newest 2026-10-16 at $450
+- **CGC 8**: 7 sales, newest 2026-12-02 at $225
+- **CGC 7**: 4 sales, newest 2026-11-09 at $225
+- **BGS 9**: 1 sale, newest 2026-10-29 at $424
+- **BGS 8.5**: 1 sale, newest 2026-02-14 at $220
+- **BGS 8**: 1 sale, newest 2026-10-29 at $330
+- **BGS 6**: 1 sale, newest 2026-11-09 at $121
+- **BGS 6.5**: 2 sales, newest 2026-08-22 at $210
+- **CGC 3**: 1 sale, newest 2026-11-29 at $58
+- **CGC 5.5**: 2 sales, newest 2026-10-18 at $70
+- **CGC 6**: 1 sale, newest 2026-08-02 at $103
+- **CGC 6.5**: 2 sales, newest 2026-02-26 at $145
+- **CGC 7.5**: 2 sales, newest 2026-11-12 at $360
 
 ## 2002 Pokémon Neo Destiny Unlimited Light Arcanine #12/105 Holo
 `light-arcanine-neo-destiny-unlimited-holo-12` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/0810aaaa-b1e3-4e66-bc2a-3cd8db2cd528/sold
