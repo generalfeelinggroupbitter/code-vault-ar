@@ -4017,3 +4017,5 @@ electrode-legendary-collection-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | rep
 elekid-aquapolis-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 18 grades
 energy-retrieval-legendary-collection-reverse-holo-107 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 83 from Alt; pop 32 grades
 entei-ex-ex-team-magma-vs-team-aqua-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 129 from Alt; pop 44 grades
+entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294 | ONEREAD-DONE | 2026-12-10 | replaced 35 sales of the last 12 months with 8 from Alt; pop 12 grades
+entei-japanese-diamond-pearl-shining-darkness-holo-294 | ONEREAD-DONE | 2026-12-10 | replaced 47 sales of the last 12 months with 52 from Alt; pop 24 grades

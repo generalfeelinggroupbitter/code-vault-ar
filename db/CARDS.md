@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 162255 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 162233 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33218,20 +33218,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-01-06 at $68
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Entei #294 1st Edition Holo
-`entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294` · checked 2026-12-08 · -
+`entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294` · checked 2026-12-10 · https://alt.xyz/itm/f14a63e9-b622-4ed9-b6ec-aae142498e89/sold
 
-- **PSA 10**: 19 sales, newest 2026-10-22 at $1,069
-- **PSA 9**: 14 sales, newest 2026-12-02 at $150
-- **PSA 8**: 2 sales, newest 2026-10-15 at $300
+- **CGC 10**: 2 sales, newest 2026-03-04 at $115
+- **CGC 8**: 1 sale, newest 2026-04-17 at $35
+- **CGC 4**: 2 sales, newest 2026-12-04 at $23
+- **CGC 6**: 2 sales, newest 2026-11-12 at $23
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $14
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Entei #294 Holo
-`entei-japanese-diamond-pearl-shining-darkness-holo-294` · checked 2026-12-08 · -
+`entei-japanese-diamond-pearl-shining-darkness-holo-294` · checked 2026-12-10 · https://alt.xyz/itm/abcba103-b0da-49c2-886d-4a7c91100e53/sold
 
-- **PSA 10**: 22 sales, newest 2026-11-28 at $821
+- **PSA 10**: 15 sales, newest 2026-11-28 at $821
 - **PSA 9**: 15 sales, newest 2026-11-29 at $109
 - **PSA 8**: 1 sale, newest 2026-02-10 at $22
+- **PSA 7**: 4 sales, newest 2026-09-11 at $81
+- **PSA 6**: 2 sales, newest 2026-07-02 at $30
+- **PSA 5**: 2 sales, newest 2026-10-17 at $100
 - **CGC 10**: 6 sales, newest 2026-04-12 at $59
 - **CGC 8.5**: 3 sales, newest 2026-10-03 at $30
+- **CGC 7**: 2 sales, newest 2026-04-30 at $20
+- **CGC 2**: 1 sale, newest 2026-08-23 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $550
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Gallade #333 Holo
 `gallade-japanese-diamond-pearl-shining-darkness-holo-333` · checked 2026-12-08 · -
