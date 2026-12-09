@@ -3416,3 +3416,11 @@ dark-gengar-neo-destiny-unlimited-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 
 dark-porygon2-neo-destiny-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 79 from Alt; pop 30 grades
 dark-feraligatr-neo-destiny-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 83 from Alt; pop 30 grades
 shining-noctowl-neo-destiny-1st-edition-holo-110 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 102 from Alt; pop 36 grades
+marowak-japanese-jungle-105 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 47 from Alt; pop 27 grades
+jolteon-jungle-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 295 from Alt; pop 53 grades
+jigglypuff-japanese-jungle-39 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 79 from Alt; pop 32 grades
+victreebel-jungle-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 123 from Alt; pop 42 grades
+clefable-jungle-unlimited-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 119 from Alt; pop 25 grades
+hitmonlee-fossil-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 12 sales of the last 12 months with 210 from Alt; pop 43 grades
+aerodactyl-fossil-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 206 from Alt; pop 44 grades
+muk-fossil-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 177 from Alt; pop 37 grades
