@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 151114 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 151320 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17252,14 +17252,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-02-04 at $150
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Feraligatr #160 Holo
-`dark-feraligatr-japanese-neo-destiny-holo-160` · checked 2026-12-05 · -
+`dark-feraligatr-japanese-neo-destiny-holo-160` · checked 2026-12-09 · https://alt.xyz/itm/7c38d493-eba4-4ada-afdd-40848c002e6a/sold
 
-- **PSA 10**: 13 sales, newest 2026-10-20 at $850
-- **PSA 9**: 8 sales, newest 2026-10-26 at $138
-- **CGC 10**: 1 sale, newest 2026-04-30 at $150
-- **CGC 9**: 2 sales, newest 2026-06-01 at $67
-- **CGC 8.5**: 1 sale, newest 2026-09-14 at $54
-- **CGC 8**: 1 sale, newest 2026-10-26 at $56
+- **PSA 10**: 23 sales, newest 2026-12-08 at $597
+- **PSA 9**: 15 sales, newest 2026-12-07 at $130
+- **PSA 8**: 16 sales, newest 2026-11-29 at $70
+- **PSA 7**: 5 sales, newest 2026-11-15 at $42
+- **PSA 6**: 10 sales, newest 2026-12-03 at $61
+- **PSA 5**: 1 sale, newest 2026-04-18 at $23
+- **PSA 4**: 1 sale, newest 2026-10-10 at $100
+- **CGC 10**: 8 sales, newest 2026-12-07 at $158
+- **CGC 9.5**: 2 sales, newest 2026-05-13 at $116
+- **CGC 9**: 15 sales, newest 2026-12-01 at $100
+- **CGC 8.5**: 12 sales, newest 2026-11-30 at $50
+- **CGC 8**: 8 sales, newest 2026-11-30 at $55
+- **BGS 9.5**: 3 sales, newest 2026-11-15 at $480
+- **CGC 5.5**: 1 sale, newest 2026-10-25 at $36
+- **CGC 6**: 1 sale, newest 2026-01-04 at $20
+- **CGC 7.5**: 3 sales, newest 2026-11-30 at $26
+- **CGC Pristine 10**: 3 sales, newest 2026-11-08 at $660
+- **SGC 9**: 1 sale, newest 2026-07-26 at $75
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Gengar #94 Holo
 `dark-gengar-japanese-neo-destiny-holo-94` · checked 2026-12-05 · -
@@ -22863,14 +22875,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-12-07 at $407
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Feraligatr #5/105 Holo
-`dark-feraligatr-neo-destiny-unlimited-holo-5` · checked 2026-12-04 · Fanatics, Goldin
+`dark-feraligatr-neo-destiny-unlimited-holo-5` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/20a42839-bad8-4eb0-a577-b9149fd0b2a6/sold
 
-- **PSA 10**: 1 sale, newest 2024-04-14 at $490
-- **PSA 9**: 2 sales, newest 2026-11-18 at $372
-- **PSA 6**: 2 sales, newest 2026-12-03 at $70
-- **PSA 4**: 1 sale, newest 2024-03-08 at $20
-- **BGS 8.5**: 1 sale, newest 2026-11-16 at $192
-- **CGC 5**: 1 sale, newest 2026-11-30 at $31
+- **PSA 10**: 10 sales, newest 2026-11-12 at $4,010
+- **PSA 9**: 14 sales, newest 2026-11-22 at $407
+- **PSA 8**: 15 sales, newest 2026-12-06 at $275
+- **PSA 7**: 16 sales, newest 2026-11-15 at $136
+- **PSA 6**: 10 sales, newest 2026-12-02 at $70
+- **PSA 5**: 4 sales, newest 2026-11-27 at $113
+- **PSA 4**: 4 sales, newest 2026-11-15 at $75
+- **PSA 3**: 1 sale, newest 2026-10-31 at $125
+- **PSA 1**: 6 sales, newest 2026-07-27 at $150
+- **CGC 10**: 3 sales, newest 2026-02-08 at $390
+- **CGC 9.5**: 1 sale, newest 2026-07-19 at $222
+- **CGC 9**: 6 sales, newest 2026-05-05 at $175
+- **CGC 8.5**: 6 sales, newest 2026-11-17 at $181
+- **CGC 8**: 5 sales, newest 2026-11-10 at $169
+- **BGS 8.5**: 2 sales, newest 2026-11-15 at $192
+- **BGS 4**: 1 sale, newest 2026-05-23 at $60
+- **BGS 7.5**: 2 sales, newest 2026-10-16 at $119
+- **CGC 3**: 1 sale, newest 2026-09-20 at $42
+- **CGC 4**: 1 sale, newest 2026-10-18 at $48
+- **CGC 5**: 2 sales, newest 2026-11-29 at $31
+- **CGC 7.5**: 1 sale, newest 2026-12-05 at $105
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $30
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Gengar #6/105 Holo
 `dark-gengar-neo-destiny-unlimited-holo-6` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/ea2a927a-69d3-4989-bed7-68ed3f1fc8ba/sold
