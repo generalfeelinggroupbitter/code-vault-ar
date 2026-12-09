@@ -4005,3 +4005,5 @@ eevee-sv-black-star-promo-200-holo | ONEREAD-DONE | 2026-12-10 | replaced 2 sale
 electabuzz-ex-ex-ruby-sapphire-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 187 from Alt; pop 39 grades
 electabuzz-japanese-topsun-blue-back | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 12 from Alt; pop 8 grades
 electabuzz-japanese-vending-series-2-125 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 87 from Alt; pop 29 grades
+electivire-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 15 from Alt; pop 7 grades
+electivire-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 28 from Alt; pop 11 grades
