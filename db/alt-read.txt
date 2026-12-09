@@ -3886,3 +3886,5 @@ dark-vaporeon-legendary-collection-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | 
 dark-venusaur-japanese-web-1st-edition-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 27 from Alt; pop 21 grades
 dark-venusaur-japanese-web-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 27 from Alt; pop 23 grades
 dark-vileplume-japanese-rocket-45-holo | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 175 from Alt; pop 43 grades
+dark-weezing-japanese-rocket-110-holo | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 168 from Alt; pop 43 grades
+dark-weezing-team-rocket-unlimited-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 229 from Alt; pop 47 grades
