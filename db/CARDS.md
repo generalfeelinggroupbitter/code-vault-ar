@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 165776 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 165777 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33546,20 +33546,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-09-02 at $143
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Feraligatr #191 1st Edition Holo
-`feraligatr-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-191` · checked 2026-12-08 · -
+`feraligatr-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-191` · checked 2026-12-10 · https://alt.xyz/itm/93c9cab0-fe98-4794-b0c0-2e660b5c3ae1/sold
 
 - **PSA 10**: 7 sales, newest 2026-10-11 at $650
-- **PSA 9**: 4 sales, newest 2026-10-19 at $93
+- **PSA 9**: 5 sales, newest 2026-10-19 at $93
+- **PSA 7**: 1 sale, newest 2026-03-28 at $25
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Feraligatr Holo
-`feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-10 · https://alt.xyz/itm/afb8c240-48e6-45fb-b753-e2700f8e022c/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-23 at $625
+- **PSA 10**: 7 sales, newest 2026-08-02 at $673
 - **PSA 9**: 7 sales, newest 2026-10-18 at $150
 - **PSA 8**: 2 sales, newest 2026-10-24 at $68
-- **CGC 10**: 1 sale, newest 2026-04-05 at $60
-- **CGC 9.5**: 1 sale, newest 2026-01-05 at $23
-- **CGC 9**: 2 sales, newest 2026-10-24 at $66
+- **PSA 6**: 2 sales, newest 2026-11-24 at $30
+- **PSA 5**: 1 sale, newest 2026-03-18 at $15
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Garchomp #504 1st Edition Holo
 `garchomp-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-504` · checked 2026-12-08 · -

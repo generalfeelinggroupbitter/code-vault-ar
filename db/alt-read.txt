@@ -4072,3 +4072,5 @@ feraligatr-ex-unseen-forces-reverse-holo-4 | ONEREAD-DONE | 2026-12-10 | replace
 feraligatr-expedition-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 134 from Alt; pop 42 grades
 feraligatr-expedition-reverse-holo-46 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 60 from Alt; pop 28 grades
 feraligatr-expedition-reverse-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 59 from Alt; pop 30 grades
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-191 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 13 from Alt; pop 6 grades
+feraligatr-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-10 | replaced 20 sales of the last 12 months with 19 from Alt; pop 9 grades
