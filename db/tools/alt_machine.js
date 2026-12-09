@@ -107,10 +107,11 @@
             let last = -1, same = 0; for (let k = 0; k < 20 && same < 3; k++) { await sleep(1500); let n = 0; walk(frame.contentDocument, (o) => (o.__typename === "MarketTransaction" || o.__typename === "CardPop" ? (n++, true) : false)); same = n === last ? same + 1 : 0; last = n; }
             return ok ? read(frame.contentDocument) : null; };
           let cands = [], seen = [];   // 9 Dec 01:05: on a no-match, log the names Alt showed, so the matching can be fixed
+          let url = "";   // 13:58: declared here so the junk-results retry can reach it (it threw "url is not defined")
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
           else for (const q of [c.n || c.q, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
-              const url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
+              url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
               if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { for (const w of [60000, 120000, 180000]) { M.blocked = (M.blocked || 0) + 1; M.saw = sees(); M.waitUntil = Date.now() + w; await sleep(w); M.waitUntil = 0; newFrame(); if (await load(url, (d) => hitsOf(d).length > 0, 25000)) break; } } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
             await sleep(2500);   // let every result's name arrive before matching
             let allHits = hitsOf(frame.contentDocument);

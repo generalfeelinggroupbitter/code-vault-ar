@@ -3471,13 +3471,9 @@ magneton-fossil-unlimited-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales
 erika-s-clefable-gym-heroes-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 135 from Alt; pop 35 grades
 lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 130 from Alt; pop 31 grades
 misty-s-tentacruel-gym-heroes-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 150 from Alt; pop 33 grades
-articuno-fossil-unlimited-holo-2 | MACHINE-FAIL | 2026-12-09 | ReferenceError: url is not defined (machine code bug)
-golem-japanese-fossil-76 | MACHINE-FAIL | 2026-12-09 | ReferenceError: url is not defined (machine code bug)
 brock-gym-heroes-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 119 from Alt; pop 32 grades
 misty-s-seadra-gym-heroes-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 143 from Alt; pop 36 grades
-dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-09 | machine error: url is not defined
 dark-charizard-team-rocket-test-print-4-16-spectratech | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
-dark-weezing-team-rocket-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | machine error: url is not defined
 lt-surge-s-magneton-gym-heroes-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 195 from Alt; pop 47 grades
 lt-surge-s-magneton-gym-heroes-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 146 from Alt; pop 26 grades
 rocket-s-scyther-gym-heroes-unlimited-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 204 from Alt; pop 46 grades
