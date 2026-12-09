@@ -3454,3 +3454,7 @@ moltres-ex-sar-japanese-glory-of-team-rocket-124 | ONEREAD-DONE | 2026-12-09 | r
 dark-raichu-team-rocket-unlimited-holo-83 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 244 from Alt; pop 48 grades
 here-comes-team-rocket-japanese-rocket-holo | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 86 from Alt; pop 39 grades
 meowth-ar-japanese-glory-of-team-rocket-109 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 190 from Alt; pop 29 grades
+erika-s-dragonair-gym-heroes-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 169 from Alt; pop 40 grades
+rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 146 from Alt; pop 35 grades
+erika-s-vileplume-gym-heroes-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 130 from Alt; pop 29 grades
+erika-gym-heroes-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 118 from Alt; pop 31 grades

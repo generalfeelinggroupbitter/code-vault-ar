@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 119302 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 119855 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12615,10 +12615,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-26 at $196
 
 ## 2000 Pokémon Gym Heroes 1st Edition Erika #16/132 Holo
-`erika-gym-heroes-1st-edition-holo-16` · checked 2026-12-03 · Fanatics
+`erika-gym-heroes-1st-edition-holo-16` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/4fff5969-c9ff-47b9-931e-9a35895a5e29/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $1,700
-- **PSA 9**: 1 sale, newest 2026-11-23 at $222
+- **PSA 10**: 10 sales, newest 2026-11-21 at $1,700
+- **PSA 9**: 16 sales, newest 2026-12-05 at $260
+- **PSA 8**: 16 sales, newest 2026-11-29 at $159
+- **PSA 7**: 14 sales, newest 2026-11-29 at $87
+- **PSA 6**: 2 sales, newest 2026-07-28 at $85
+- **PSA 5**: 1 sale, newest 2026-11-10 at $45
+- **PSA 4**: 2 sales, newest 2026-06-25 at $60
+- **CGC 10**: 9 sales, newest 2026-07-19 at $559
+- **CGC 9.5**: 1 sale, newest 2026-08-14 at $214
+- **CGC 9**: 15 sales, newest 2026-11-05 at $130
+- **CGC 8.5**: 7 sales, newest 2026-11-23 at $100
+- **CGC 8**: 4 sales, newest 2026-11-10 at $100
+- **CGC 7**: 1 sale, newest 2026-05-03 at $77
+- **BGS 9.5**: 3 sales, newest 2026-08-30 at $200
+- **BGS 9**: 5 sales, newest 2026-09-13 at $159
+- **CGC Authentic**: 2 sales, newest 2026-08-05 at $87
+- **CGC Pristine 10**: 10 sales, newest 2026-11-20 at $1,300
 
 ## 2000 Pokémon Gym Heroes 1st Edition Erika's Clefable #3/132 Holo
 `erika-s-clefable-gym-heroes-1st-edition-holo-3` · checked 2026-12-03 · Fanatics
@@ -12628,17 +12643,58 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $192
 
 ## 2000 Pokémon Gym Heroes 1st Edition Erika's Dragonair #4/132 Holo
-`erika-s-dragonair-gym-heroes-1st-edition-holo-4` · checked 2026-12-03 · Fanatics
+`erika-s-dragonair-gym-heroes-1st-edition-holo-4` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/8c1fd1c3-9cef-4ff7-b6cc-fbef17861f54/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $4,800
-- **PSA 8**: 1 sale, newest 2026-11-30 at $360
-- **CGC 9**: 1 sale, newest 2026-11-23 at $360
+- **PSA 10**: 16 sales, newest 2026-11-26 at $3,960
+- **PSA 9**: 14 sales, newest 2026-11-29 at $610
+- **PSA 8**: 16 sales, newest 2026-11-29 at $360
+- **PSA 7**: 14 sales, newest 2026-11-28 at $231
+- **PSA 6**: 10 sales, newest 2026-11-10 at $178
+- **PSA 5**: 2 sales, newest 2026-06-28 at $96
+- **PSA 4**: 1 sale, newest 2026-10-12 at $199
+- **PSA 3**: 1 sale, newest 2026-06-15 at $150
+- **PSA 2**: 1 sale, newest 2026-03-15 at $143
+- **PSA 1**: 1 sale, newest 2026-08-13 at $90
+- **CGC 10**: 16 sales, newest 2026-11-12 at $1,426
+- **CGC 9.5**: 5 sales, newest 2026-11-15 at $360
+- **CGC 9**: 15 sales, newest 2026-11-22 at $360
+- **CGC 8.5**: 11 sales, newest 2026-09-07 at $250
+- **CGC 8**: 8 sales, newest 2026-10-23 at $250
+- **CGC 7**: 2 sales, newest 2026-02-04 at $135
+- **BGS 9.5**: 8 sales, newest 2026-12-06 at $560
+- **BGS 9**: 12 sales, newest 2026-11-29 at $405
+- **BGS 8.5**: 2 sales, newest 2026-06-21 at $270
+- **BGS 8**: 2 sales, newest 2026-11-04 at $305
+- **BGS 4**: 1 sale, newest 2026-04-23 at $87
+- **CGC 6**: 1 sale, newest 2026-07-19 at $174
+- **CGC 7.5**: 1 sale, newest 2026-05-24 at $223
+- **CGC Pristine 10**: 6 sales, newest 2026-11-01 at $4,200
+- **PSA 8.5**: 1 sale, newest 2026-06-23 at $440
+- **PSA Authentic**: 2 sales, newest 2026-08-15 at $250
 
 ## 2000 Pokémon Gym Heroes 1st Edition Erika's Vileplume #5/132 Holo
-`erika-s-vileplume-gym-heroes-1st-edition-holo-5` · checked 2026-12-03 · Fanatics
+`erika-s-vileplume-gym-heroes-1st-edition-holo-5` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/611cd4cc-d03c-4a39-a560-b5d784f44a57/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $1,980
-- **PSA 9**: 1 sale, newest 2026-11-23 at $264
+- **PSA 10**: 16 sales, newest 2026-11-29 at $2,550
+- **PSA 9**: 16 sales, newest 2026-12-04 at $221
+- **PSA 8**: 16 sales, newest 2026-12-08 at $131
+- **PSA 7**: 14 sales, newest 2026-11-26 at $77
+- **PSA 6**: 2 sales, newest 2026-06-20 at $80
+- **PSA 5**: 2 sales, newest 2026-09-19 at $101
+- **PSA 4**: 2 sales, newest 2026-11-30 at $56
+- **PSA 1**: 1 sale, newest 2026-08-26 at $148
+- **CGC 10**: 16 sales, newest 2026-11-07 at $455
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $215
+- **CGC 9**: 16 sales, newest 2026-11-08 at $156
+- **CGC 8.5**: 3 sales, newest 2026-10-11 at $110
+- **CGC 8**: 2 sales, newest 2026-11-30 at $85
+- **BGS 9.5**: 6 sales, newest 2026-08-02 at $330
+- **BGS 9**: 5 sales, newest 2026-10-16 at $204
+- **BGS 8.5**: 1 sale, newest 2026-06-11 at $150
+- **CGC Authentic**: 2 sales, newest 2026-04-10 at $80
+- **CGC Pristine 10**: 4 sales, newest 2026-11-24 at $2,200
+- **PSA 7.5**: 1 sale, newest 2026-03-20 at $105
+- **PSA Authentic**: 2 sales, newest 2026-03-28 at $255
 
 ## 2000 Pokémon Gym Heroes 1st Edition Lt. Surge #17/132 Holo
 `lt-surge-gym-heroes-1st-edition-holo-17` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/69ceeeb2-6b4e-46e6-9b0b-34cb12a86716/sold
@@ -12693,11 +12749,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-23 at $252
 
 ## 2000 Pokémon Gym Heroes 1st Edition Rocket's Hitmonchan #11/132 Holo
-`rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11` · checked 2026-12-03 · Fanatics
+`rocket-s-hitmonchan-gym-heroes-1st-edition-holo-11` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/4316868a-181b-4b19-a415-ae830888b4b3/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $2,640
-- **PSA 9**: 1 sale, newest 2026-11-23 at $312
-- **CGC 9**: 1 sale, newest 2026-11-23 at $276
+- **PSA 10**: 16 sales, newest 2026-11-29 at $2,640
+- **PSA 9**: 16 sales, newest 2026-11-28 at $310
+- **PSA 8**: 16 sales, newest 2026-11-08 at $227
+- **PSA 7**: 15 sales, newest 2026-12-08 at $125
+- **PSA 6**: 8 sales, newest 2026-11-25 at $110
+- **PSA 5**: 2 sales, newest 2026-09-29 at $110
+- **PSA 4**: 1 sale, newest 2026-11-08 at $45
+- **PSA 3**: 2 sales, newest 2026-02-16 at $61
+- **PSA 1**: 3 sales, newest 2026-10-02 at $190
+- **CGC 10**: 13 sales, newest 2026-12-01 at $761
+- **CGC 9.5**: 3 sales, newest 2026-11-09 at $599
+- **CGC 9**: 16 sales, newest 2026-11-22 at $276
+- **CGC 8.5**: 9 sales, newest 2026-05-12 at $146
+- **CGC 8**: 5 sales, newest 2026-11-04 at $153
+- **CGC 7**: 4 sales, newest 2026-11-30 at $103
+- **BGS 9.5**: 7 sales, newest 2026-11-29 at $530
+- **BGS 9**: 6 sales, newest 2026-09-24 at $228
+- **BGS 8.5**: 2 sales, newest 2026-07-11 at $230
+- **SGC 7**: 1 sale, newest 2026-08-13 at $140
+- **SGC 8**: 1 sale, newest 2026-10-22 at $150
 
 ## 2000 Pokémon Gym Heroes 1st Edition Rocket's Moltres #12/132 Holo
 `rocket-s-moltres-gym-heroes-1st-edition-holo-12` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/e98b0743-f812-462c-a948-c15f337f58ad/sold
