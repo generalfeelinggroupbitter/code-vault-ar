@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172126 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172085 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33839,11 +33839,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-05 at $90
 
 ## 2007 Pokémon Japanese Dawn Dash 1st Edition Glaceon Lv.X Holo
-`glaceon-lv-x-japanese-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
+`glaceon-lv-x-japanese-dawn-dash-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/e0eb1f31-7553-4eb3-9d95-8ebe9e160f3e/sold
 
-- **PSA 10**: 46 sales, newest 2026-11-30 at $1,775
-- **PSA 9**: 22 sales, newest 2026-11-14 at $610
-- **PSA 8**: 17 sales, newest 2026-10-22 at $208
+- **PSA 10**: 17 sales, newest 2026-12-07 at $1,792
+- **PSA 9**: 16 sales, newest 2026-11-14 at $610
+- **PSA 8**: 15 sales, newest 2026-10-22 at $208
+- **PSA 7**: 5 sales, newest 2026-10-30 at $247
+- **PSA 6**: 3 sales, newest 2026-09-30 at $138
+- **PSA 5**: 2 sales, newest 2026-08-09 at $64
 - **CGC 10**: 3 sales, newest 2026-12-06 at $395
 - **CGC 9**: 4 sales, newest 2026-11-01 at $350
 - **CGC 8.5**: 3 sales, newest 2026-12-05 at $210
@@ -33851,6 +33854,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 4 sales, newest 2026-07-29 at $219
 - **BGS 8.5**: 6 sales, newest 2026-12-05 at $201
 - **BGS 8**: 13 sales, newest 2026-10-28 at $350
+- **BGS 4**: 1 sale, newest 2026-11-19 at $50
+- **BGS 7**: 2 sales, newest 2026-07-06 at $60
+- **BGS 7.5**: 2 sales, newest 2026-03-22 at $73
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $23
+- **CGC 5**: 1 sale, newest 2026-11-08 at $100
+- **CGC Pristine 10**: 4 sales, newest 2026-11-22 at $1,475
 
 ## 2007 Pokémon Japanese Diamond & Pearl 1st Edition Palkia Lv.X Holo Promo
 `palkia-lv-x-japanese-dp-1st-edition-holo-promo` · checked 2026-12-07 · -
@@ -33991,17 +34000,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-07-26 at $400
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Glaceon Lv.X Holo
-`glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-08 · -
+`glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-10 · https://alt.xyz/itm/4f2ef4b1-61da-47a6-a075-054cb17903bc/sold
 
-- **PSA 10**: 46 sales, newest 2026-12-03 at $1,741
-- **PSA 9**: 21 sales, newest 2026-12-06 at $456
+- **PSA 10**: 15 sales, newest 2026-12-03 at $1,741
+- **PSA 9**: 16 sales, newest 2026-12-06 at $456
 - **PSA 8**: 4 sales, newest 2026-11-01 at $285
+- **PSA 7**: 1 sale, newest 2026-09-27 at $230
+- **PSA 6**: 4 sales, newest 2026-11-08 at $180
 - **CGC 10**: 3 sales, newest 2026-10-27 at $1,300
 - **CGC 9**: 2 sales, newest 2026-10-28 at $271
 - **BGS 9.5**: 1 sale, newest 2026-10-13 at $1,009
 - **BGS 9**: 5 sales, newest 2026-09-28 at $350
 - **BGS 8.5**: 4 sales, newest 2026-10-12 at $255
 - **BGS 8**: 4 sales, newest 2026-09-17 at $101
+- **BGS 6**: 2 sales, newest 2026-09-17 at $68
+- **BGS Black Label 10**: 1 sale, newest 2026-03-18 at $12,350
+- **CGC 5.5**: 1 sale, newest 2026-08-23 at $48
+- **CGC 6.5**: 1 sale, newest 2026-01-11 at $36
+- **CGC Pristine 10**: 1 sale, newest 2026-04-30 at $500
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Jolteon #162 Holo
 `jolteon-japanese-diamond-pearl-dawn-dash-holo-162` · checked 2026-12-08 · -

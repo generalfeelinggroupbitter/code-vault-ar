@@ -4159,3 +4159,5 @@ glaceon-ex-sar-japanese-terastal-festival-206 | ONEREAD-DONE | 2026-12-10 | repl
 glaceon-gx-hidden-fates-shiny-vault-sv55 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 120 from Alt; pop 31 grades
 glaceon-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 45 sales of the last 12 months with 45 from Alt; pop 16 grades
 glaceon-japanese-diamond-pearl-dawn-dash-holo-161 | ONEREAD-DONE | 2026-12-10 | replaced 24 sales of the last 12 months with 28 from Alt; pop 10 grades
+glaceon-lv-x-japanese-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 118 sales of the last 12 months with 102 from Alt; pop 34 grades
+glaceon-lv-x-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 | replaced 90 sales of the last 12 months with 65 from Alt; pop 31 grades
