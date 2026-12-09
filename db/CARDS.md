@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 168249 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 168490 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36890,16 +36890,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-05-25 at $290
 
 ## 2021 Pokémon Chilling Reign Galarian Articuno V #170/198 Alternate Art
-`galarian-articuno-v-chilling-reign-alt-art-170` · checked 2026-12-06 · -
+`galarian-articuno-v-chilling-reign-alt-art-170` · checked 2026-12-10 · https://alt.xyz/itm/f2c8a14e-012a-454e-9491-a3f83d4fcc54/sold
 
-- **PSA 10**: 7 sales, newest 2025-07-22 at $154
-- **PSA 9**: 2 sales, newest 2024-09-29 at $60
+- **PSA 10**: 23 sales, newest 2026-12-04 at $185
+- **PSA 9**: 16 sales, newest 2026-12-02 at $65
+- **PSA 8**: 13 sales, newest 2026-10-31 at $39
+- **PSA 7**: 1 sale, newest 2026-02-10 at $39
+- **PSA 6**: 1 sale, newest 2026-10-26 at $22
+- **PSA 2**: 1 sale, newest 2026-05-07 at $22
+- **CGC 10**: 16 sales, newest 2026-11-08 at $49
+- **CGC 9.5**: 4 sales, newest 2026-07-23 at $68
+- **CGC 9**: 13 sales, newest 2026-10-29 at $42
+- **CGC 8.5**: 6 sales, newest 2026-10-25 at $36
+- **CGC 8**: 2 sales, newest 2026-05-24 at $62
+- **BGS 9.5**: 3 sales, newest 2026-05-16 at $85
+- **BGS 9**: 2 sales, newest 2026-11-13 at $64
+- **BGS 8.5**: 1 sale, newest 2026-06-20 at $63
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $35
+- **CGC Pristine 10**: 8 sales, newest 2026-10-07 at $250
 
 ## 2021 Pokémon Chilling Reign Galarian Moltres V #177/198 Alternate Art
-`galarian-moltres-v-chilling-reign-alt-art-177` · checked 2026-12-06 · -
+`galarian-moltres-v-chilling-reign-alt-art-177` · checked 2026-12-10 · https://alt.xyz/itm/d3ca86dc-8ed2-4efa-9cf5-2508383f8673/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-02 at $439
-- **PSA 9**: 7 sales, newest 2025-04-26 at $176
+- **PSA 10**: 24 sales, newest 2026-12-09 at $430
+- **PSA 9**: 22 sales, newest 2026-12-06 at $200
+- **PSA 8**: 16 sales, newest 2026-10-18 at $145
+- **PSA 7**: 3 sales, newest 2026-10-11 at $97
+- **PSA 6**: 3 sales, newest 2026-08-31 at $138
+- **PSA 5**: 1 sale, newest 2026-04-25 at $169
+- **PSA 1**: 3 sales, newest 2026-11-07 at $89
+- **CGC 10**: 15 sales, newest 2026-12-06 at $164
+- **CGC 9.5**: 8 sales, newest 2026-10-18 at $150
+- **CGC 9**: 15 sales, newest 2026-11-10 at $710
+- **CGC 8.5**: 5 sales, newest 2026-05-24 at $177
+- **CGC 8**: 1 sale, newest 2026-09-13 at $150
+- **CGC 7**: 2 sales, newest 2026-10-28 at $250
+- **BGS 10**: 1 sale, newest 2026-03-04 at $2,175
+- **BGS 9.5**: 15 sales, newest 2026-12-07 at $186
+- **BGS 9**: 3 sales, newest 2026-06-30 at $215
+- **BGS 8.5**: 1 sale, newest 2026-09-01 at $200
+- **CGC 6**: 1 sale, newest 2026-03-01 at $56
+- **CGC 7.5**: 1 sale, newest 2026-02-01 at $110
+- **CGC Authentic**: 2 sales, newest 2026-07-27 at $150
+- **CGC Pristine 10**: 15 sales, newest 2026-12-02 at $308
+- **SGC 10**: 2 sales, newest 2026-09-20 at $204
 
 ## 2021 Pokémon Chilling Reign Galarian Rapidash V #168/198 Alternate Art
 `galarian-rapidash-v-chilling-reign-alt-art-168` · checked 2026-12-06 · -

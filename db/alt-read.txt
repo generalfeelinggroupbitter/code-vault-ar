@@ -4111,3 +4111,5 @@ forretress-neo-discovery-unlimited-holo-2 | ONEREAD-DONE | 2026-12-10 | replaced
 forretress-skyridge-holo-h8 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 85 from Alt; pop 30 grades
 furret-ar-japanese-battle-partners-110 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 111 from Alt; pop 29 grades
 furret-ex-legend-maker-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 34 from Alt; pop 20 grades
+galarian-articuno-v-chilling-reign-alt-art-170 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 102 from Alt; pop 35 grades
+galarian-moltres-v-chilling-reign-alt-art-177 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 144 from Alt; pop 35 grades
