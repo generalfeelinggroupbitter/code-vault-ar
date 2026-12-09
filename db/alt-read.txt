@@ -4107,3 +4107,5 @@ flygon-ex-holon-phantoms-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 2
 forretress-ex-unseen-forces-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 45 from Alt; pop 22 grades
 forretress-japanese-neo-discovery-holo-205 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 120 from Alt; pop 36 grades
 forretress-japanese-split-earth-1st-edition-holo-75 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 53 from Alt; pop 24 grades
+forretress-neo-discovery-unlimited-holo-2 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 88 from Alt; pop 29 grades
+forretress-skyridge-holo-h8 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 85 from Alt; pop 30 grades

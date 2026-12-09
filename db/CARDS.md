@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 167944 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 168108 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19180,13 +19180,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-03-16 at $275
 
 ## 2001 Pokémon Neo Discovery Unlimited Forretress #2/75 Holo
-`forretress-neo-discovery-unlimited-holo-2` · checked 2026-12-04 · Fanatics, Goldin
+`forretress-neo-discovery-unlimited-holo-2` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/14c739a2-93c0-4aee-8eb3-772a83592bf9/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $630
-- **PSA 8**: 4 sales, newest 2024-02-16 at $20
-- **PSA 6**: 1 sale, newest 2026-11-16 at $31
-- **PSA 5**: 2 sales, newest 2026-11-16 at $110
+- **PSA 10**: 12 sales, newest 2026-11-29 at $630
+- **PSA 9**: 15 sales, newest 2026-12-06 at $73
+- **PSA 8**: 20 sales, newest 2026-12-02 at $51
+- **PSA 7**: 6 sales, newest 2026-07-22 at $40
+- **PSA 6**: 3 sales, newest 2026-11-15 at $31
+- **PSA 5**: 1 sale, newest 2023-12-22 at $12
 - **PSA 4**: 1 sale, newest 2023-05-26 at $8
+- **PSA 3**: 1 sale, newest 2026-08-23 at $21
+- **PSA 2**: 1 sale, newest 2026-06-05 at $22
+- **CGC 10**: 2 sales, newest 2026-05-29 at $160
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $72
+- **CGC 9**: 13 sales, newest 2026-12-09 at $75
+- **CGC 8.5**: 2 sales, newest 2026-08-30 at $25
+- **CGC 8**: 5 sales, newest 2026-10-19 at $40
+- **CGC 7**: 2 sales, newest 2026-08-11 at $19
+- **BGS 9**: 2 sales, newest 2026-12-08 at $43
+- **BGS 8**: 2 sales, newest 2026-11-22 at $33
+- **CGC 5.5**: 2 sales, newest 2026-08-24 at $20
+- **CGC 7.5**: 2 sales, newest 2026-11-01 at $9
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $10
 
 ## 2001 Pokémon Neo Discovery Unlimited Houndoom #4/75 Holo
 `houndoom-neo-discovery-unlimited-holo-4` · checked 2026-12-04 · Fanatics, Goldin
@@ -24593,13 +24608,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-22 at $12,600
 
 ## 2002 Pokémon Skyridge Holo Forretress #H8/165
-`forretress-skyridge-holo-h8` · checked 2026-12-04 · Fanatics, Goldin
+`forretress-skyridge-holo-h8` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/b7c92a25-153f-4215-84aa-51aafb0f0e5d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $3,120
-- **PSA 9**: 2 sales, newest 2026-06-08 at $351
-- **PSA 8**: 2 sales, newest 2026-11-30 at $288
-- **PSA 7**: 1 sale, newest 2023-12-22 at $51
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,464
+- **PSA 10**: 11 sales, newest 2026-11-29 at $3,120
+- **PSA 9**: 16 sales, newest 2026-12-06 at $520
+- **PSA 8**: 15 sales, newest 2026-11-29 at $288
+- **PSA 7**: 6 sales, newest 2026-10-15 at $187
+- **PSA 6**: 2 sales, newest 2026-09-15 at $218
+- **PSA 5**: 2 sales, newest 2026-07-26 at $118
+- **PSA 1**: 1 sale, newest 2026-08-28 at $149
+- **CGC 10**: 5 sales, newest 2026-10-18 at $1,500
+- **CGC 9.5**: 4 sales, newest 2026-09-24 at $399
+- **CGC 9**: 5 sales, newest 2026-11-15 at $218
+- **CGC 8.5**: 2 sales, newest 2026-02-22 at $120
+- **CGC 8**: 1 sale, newest 2026-11-19 at $255
+- **BGS 9.5**: 1 sale, newest 2026-04-28 at $550
+- **BGS 9**: 3 sales, newest 2026-11-21 at $455
+- **BGS 8**: 1 sale, newest 2026-07-17 at $345
+- **CGC 2.5**: 1 sale, newest 2026-09-17 at $139
+- **CGC 5**: 1 sale, newest 2026-10-25 at $101
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $162
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $150
+- **CGC Pristine 10**: 6 sales, newest 2026-11-22 at $1,375
+- **PSA 8.5**: 1 sale, newest 2026-08-01 at $400
 
 ## 2002 Pokémon Skyridge Holo Gengar #H9/165
 `gengar-skyridge-holo-h9` · checked 2026-12-04 · Fanatics, Goldin
