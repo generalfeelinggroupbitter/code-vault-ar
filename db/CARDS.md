@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133827 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133916 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17097,12 +17097,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-07 at $2,250
 
 ## 2001 Pokémon Japanese The Town on No Map Ariados #009 Holo (Unlimited)
-`ariados-japanese-the-town-on-no-map-holo-9` · checked 2026-12-04 · Fanatics Collect
+`ariados-japanese-the-town-on-no-map-holo-9` · checked 2026-12-09 · Fanatics Collect, https://alt.xyz/itm/69effb6b-20f0-4b6c-8168-e5b6ef5938ca/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-12 at $396
-- **CGC 9**: 1 sale, newest 2026-11-09 at $60
+- **PSA 10**: 5 sales, newest 2026-09-12 at $396
+- **PSA 8**: 2 sales, newest 2026-06-15 at $100
+- **PSA 7**: 1 sale, newest 2026-06-30 at $57
+- **PSA 5**: 1 sale, newest 2026-08-17 at $55
+- **CGC 9**: 3 sales, newest 2026-11-09 at $60
 - **CGC 8**: 1 sale, newest 2026-11-08 at $35
 - **CGC 7.5**: 1 sale, newest 2026-11-08 at $25
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $24
 
 ## 2001 Pokémon Japanese The Town on No Map Ariados #009 Holo 1st Edition
 `ariados-japanese-the-town-on-no-map-1st-edition-holo-9` · checked 2026-12-09 · Fanatics Collect, https://alt.xyz/itm/22d738d2-7f86-46cf-b1ce-a6c9cb036063/sold
@@ -27012,13 +27016,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-04 at $275
 
 ## 2006 Pokémon EX Legend Maker Armaldo ex #84 Holo
-`armaldo-ex-ex-legend-maker-holo-84` · checked 2026-12-06 · eBay, Heritage
+`armaldo-ex-ex-legend-maker-holo-84` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/039d5390-081c-4b03-a5c8-6f36f6cb05da/sold
 
-- **PSA 9**: 4 sales, newest 2026-05-31 at $425
-- **PSA 8**: 4 sales, newest 2026-03-29 at $182
-- **PSA 6**: 1 sale, newest 2026-09-19 at $150
+- **PSA 10**: 11 sales, newest 2026-11-12 at $5,584
+- **PSA 9**: 18 sales, newest 2026-11-21 at $635
+- **PSA 8**: 18 sales, newest 2026-11-22 at $192
+- **PSA 7**: 6 sales, newest 2026-11-12 at $275
+- **PSA 6**: 4 sales, newest 2026-09-26 at $110
+- **PSA 5**: 2 sales, newest 2026-10-11 at $91
+- **PSA 4**: 1 sale, newest 2026-04-08 at $100
+- **PSA 3**: 2 sales, newest 2026-10-21 at $75
+- **PSA 1**: 7 sales, newest 2026-11-17 at $75
+- **CGC 10**: 6 sales, newest 2026-10-31 at $660
 - **CGC 9.5**: 1 sale, newest 2022-10-12 at $275
-- **CGC 9**: 1 sale, newest 2026-11-04 at $450
+- **CGC 9**: 6 sales, newest 2026-11-04 at $425
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $170
+- **CGC 8**: 1 sale, newest 2025-12-22 at $119
+- **CGC 7**: 1 sale, newest 2026-11-11 at $56
+- **BGS 8**: 1 sale, newest 2026-09-18 at $191
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $86
+- **CGC Pristine 10**: 2 sales, newest 2026-06-07 at $1,675
 
 ## 2006 Pokémon EX Legend Maker Aron #48 Reverse Holo
 `aron-ex-legend-maker-reverse-holo-48` · checked 2026-12-06 · eBay, Fanatics, Heritage

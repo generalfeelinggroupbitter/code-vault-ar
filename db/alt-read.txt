@@ -3587,3 +3587,5 @@ ampharos-japanese-wind-from-the-sea-holo-49 | ONEREAD-DONE | 2026-12-09 | replac
 apricorn-maker-skyridge-reverse-holo-121 | ONEREAD-DONE | 2026-12-09 | replaced 25 sales of the last 12 months with 2 from Alt
 ariados-ex-unseen-forces-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 47 from Alt; pop 20 grades
 ariados-japanese-the-town-on-no-map-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 48 from Alt; pop 21 grades
+ariados-japanese-the-town-on-no-map-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 15 from Alt; pop 18 grades
+armaldo-ex-ex-legend-maker-holo-84 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 83 from Alt; pop 33 grades
