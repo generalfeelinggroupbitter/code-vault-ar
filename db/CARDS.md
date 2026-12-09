@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 165453 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 165659 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20901,12 +20901,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-08-16 at $72
 
 ## 2002 Pokémon Expedition Holo Feraligatr #12/165
-`feraligatr-expedition-holo-12` · checked 2026-12-04 · Fanatics, Goldin
+`feraligatr-expedition-holo-12` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/f7c5eabf-f193-49cb-97a3-550b7558b7e7/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $46,970
-- **PSA 9**: 1 sale, newest 2023-09-01 at $187
-- **PSA 8**: 2 sales, newest 2026-06-29 at $628
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $420
+- **PSA 10**: 11 sales, newest 2026-11-05 at $36,492
+- **PSA 9**: 17 sales, newest 2026-12-01 at $1,465
+- **PSA 8**: 14 sales, newest 2026-11-29 at $685
+- **PSA 7**: 12 sales, newest 2026-12-05 at $457
+- **PSA 6**: 15 sales, newest 2026-11-25 at $340
+- **PSA 5**: 11 sales, newest 2026-11-17 at $300
+- **PSA 4**: 2 sales, newest 2026-06-01 at $205
+- **PSA 3**: 1 sale, newest 2026-05-25 at $170
+- **PSA 2**: 1 sale, newest 2026-11-14 at $300
+- **PSA 1**: 4 sales, newest 2026-12-03 at $175
+- **CGC 10**: 8 sales, newest 2026-11-22 at $2,010
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $925
+- **CGC 9**: 5 sales, newest 2026-11-23 at $1,127
+- **CGC 8.5**: 8 sales, newest 2026-11-29 at $420
+- **CGC 8**: 5 sales, newest 2026-10-28 at $789
+- **BGS 9.5**: 3 sales, newest 2026-09-20 at $3,850
+- **BGS 9**: 1 sale, newest 2026-05-10 at $720
+- **BGS 8.5**: 2 sales, newest 2026-11-11 at $548
+- **BGS 8**: 1 sale, newest 2025-12-28 at $273
+- **BGS 6**: 1 sale, newest 2026-08-04 at $325
+- **BGS 7.5**: 2 sales, newest 2026-11-05 at $421
+- **CGC 4.5**: 1 sale, newest 2026-07-14 at $125
+- **CGC 5.5**: 2 sales, newest 2026-10-14 at $350
+- **CGC 6.5**: 1 sale, newest 2026-09-17 at $325
+- **CGC 7.5**: 2 sales, newest 2026-11-28 at $406
+- **CGC Authentic**: 1 sale, newest 2026-01-09 at $84
+- **PSA 8.5**: 1 sale, newest 2026-10-12 at $1,610
+- **PSA Authentic**: 2 sales, newest 2026-03-16 at $2,400
 
 ## 2002 Pokémon Expedition Holo Gengar #13/165
 `gengar-expedition-holo-13` · checked 2026-12-04 · Fanatics, Goldin
@@ -28682,11 +28706,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-09 at $3,050
 
 ## 2005 Pokémon EX Unseen Forces Feraligatr #4 Reverse Holo
-`feraligatr-ex-unseen-forces-reverse-holo-4` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`feraligatr-ex-unseen-forces-reverse-holo-4` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/27e56ea9-d6f8-4a1e-9006-13e2e487dec6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $12,600
-- **PSA 8**: 1 sale, newest 2026-04-10 at $350
-- **PSA 1**: 1 sale, newest 2026-11-09 at $132
+- **PSA 10**: 14 sales, newest 2026-11-22 at $12,600
+- **PSA 9**: 13 sales, newest 2026-12-07 at $1,700
+- **PSA 8**: 11 sales, newest 2026-12-08 at $1,056
+- **PSA 7**: 4 sales, newest 2026-12-04 at $750
+- **PSA 6**: 5 sales, newest 2026-10-17 at $666
+- **PSA 4**: 1 sale, newest 2026-04-11 at $83
+- **PSA 3**: 2 sales, newest 2026-10-05 at $220
+- **PSA 2**: 1 sale, newest 2026-08-31 at $115
+- **PSA 1**: 6 sales, newest 2026-11-08 at $132
+- **CGC 10**: 8 sales, newest 2026-10-30 at $1,900
+- **CGC 9**: 6 sales, newest 2026-10-09 at $700
+- **CGC 8.5**: 2 sales, newest 2026-10-08 at $565
+- **CGC 8**: 3 sales, newest 2026-10-14 at $549
+- **BGS 9**: 1 sale, newest 2026-09-04 at $496
+- **CGC 5**: 1 sale, newest 2026-09-26 at $99
+- **CGC 7.5**: 3 sales, newest 2026-11-23 at $281
 
 ## 2005 Pokémon EX Unseen Forces Feraligatr ex #103 Holo
 `feraligatr-ex-ex-unseen-forces-holo-103` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/abf9393a-7a71-4e1e-9fac-673ee83bbc08/sold
