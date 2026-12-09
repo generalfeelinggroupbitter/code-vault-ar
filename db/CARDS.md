@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 155927 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 156114 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6859,10 +6859,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-03-29 at $137
 
 ## 1998 Pokémon Japanese Vending Series 3 Deck Exchange (Extra Rule)
-`deck-exchange-extra-rule-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`deck-exchange-extra-rule-japanese-vending-series-3` · checked 2026-12-10 · eBay, https://alt.xyz/itm/d74abafe-bf5f-4256-8583-75026e6a38ef/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-22 at $204
-- **PSA 9**: 1 sale, newest 2026-05-24 at $60
+- **PSA 10**: 15 sales, newest 2026-12-06 at $325
+- **PSA 9**: 16 sales, newest 2026-11-28 at $57
+- **PSA 8**: 5 sales, newest 2026-09-16 at $41
+- **PSA 7**: 1 sale, newest 2026-07-19 at $18
+- **PSA 6**: 4 sales, newest 2026-11-08 at $25
+- **PSA 5**: 1 sale, newest 2026-07-03 at $35
+- **CGC 10**: 7 sales, newest 2026-12-07 at $103
+- **CGC 9.5**: 1 sale, newest 2026-09-24 at $65
+- **CGC 9**: 5 sales, newest 2026-09-10 at $50
+- **CGC 7**: 1 sale, newest 2026-09-20 at $49
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $30
+- **CGC 5.5**: 1 sale, newest 2026-01-18 at $19
+- **CGC 6.5**: 1 sale, newest 2026-09-11 at $44
+- **CGC 7.5**: 1 sale, newest 2026-06-30 at $35
+- **CGC Pristine 10**: 3 sales, newest 2026-09-27 at $250
 
 ## 1998 Pokémon Japanese Vending Series 3 Dugtrio 3v3 Team Battle (Extra Rule)
 `dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-05 · eBay
@@ -36012,10 +36025,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-08-25 at $55
 
 ## 2022 Pokémon Japanese VSTAR Universe Darkrai VSTAR #228/172 SAR
-`darkrai-vstar-sar-japanese-vstar-universe-228` · checked 2026-12-07 · -
+`darkrai-vstar-sar-japanese-vstar-universe-228` · checked 2026-12-10 · https://alt.xyz/itm/9b605f1a-44db-4431-b34f-0ba976f5f2bc/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $100
-- **PSA 9**: 1 sale, newest 2026-12-03 at $60
+- **PSA 10**: 10 sales, newest 2026-12-07 at $79
+- **PSA 9**: 13 sales, newest 2026-12-03 at $60
+- **PSA 8**: 6 sales, newest 2026-11-13 at $50
+- **PSA 7**: 1 sale, newest 2026-11-08 at $23
+- **PSA 4**: 1 sale, newest 2026-05-07 at $30
+- **CGC 10**: 15 sales, newest 2026-12-02 at $50
+- **CGC 9.5**: 11 sales, newest 2026-11-19 at $50
+- **CGC 9**: 11 sales, newest 2026-11-24 at $31
+- **CGC 8.5**: 3 sales, newest 2026-05-31 at $50
+- **CGC 8**: 1 sale, newest 2026-01-04 at $17
+- **CGC 7**: 1 sale, newest 2026-11-14 at $13
+- **BGS 10**: 11 sales, newest 2026-12-07 at $164
+- **BGS 9.5**: 16 sales, newest 2026-12-01 at $52
+- **BGS Black Label 10**: 10 sales, newest 2026-11-11 at $1,685
+- **CGC 7.5**: 1 sale, newest 2026-07-23 at $31
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $38
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $100
+- **SGC 10**: 2 sales, newest 2026-05-18 at $108
 
 ## 2022 Pokémon Japanese VSTAR Universe Deoxys VMAX #222/172 SAR
 `deoxys-vmax-sar-japanese-vstar-universe-222` · checked 2026-12-07 · -
