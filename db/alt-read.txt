@@ -4121,3 +4121,4 @@ gallade-japanese-diamond-pearl-shining-darkness-holo-333 | ONEREAD-DONE | 2026-1
 garchomp-hidden-fates-shiny-vault-sv40 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 59 from Alt; pop 24 grades
 garchomp-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-504 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 16 from Alt; pop 6 grades
 garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 13 from Alt; pop 6 grades
+garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ONEREAD-DONE | 2026-12-10 | replaced 58 sales of the last 12 months with 51 from Alt; pop 25 grades

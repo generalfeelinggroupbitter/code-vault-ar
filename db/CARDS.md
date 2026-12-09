@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 168858 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 168851 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33738,16 +33738,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-03-01 at $58
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Garchomp Lv.X Holo
-`garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-08 · -
+`garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-10 · https://alt.xyz/itm/00dea3fc-a7e9-46be-a337-a28af9a78bd5/sold
 
-- **PSA 10**: 33 sales, newest 2026-11-29 at $2,130
-- **PSA 9**: 12 sales, newest 2026-12-01 at $475
+- **PSA 10**: 15 sales, newest 2026-11-29 at $2,130
+- **PSA 9**: 14 sales, newest 2026-12-01 at $475
 - **PSA 8**: 7 sales, newest 2026-10-07 at $600
+- **PSA 7**: 3 sales, newest 2026-10-25 at $203
+- **PSA 6**: 1 sale, newest 2026-10-15 at $105
+- **PSA 2**: 1 sale, newest 2026-07-07 at $21
 - **CGC 10**: 2 sales, newest 2026-05-14 at $323
 - **CGC 8.5**: 1 sale, newest 2026-04-09 at $75
 - **BGS 10**: 1 sale, newest 2026-03-29 at $1,580
 - **BGS 9.5**: 1 sale, newest 2026-09-23 at $900
 - **BGS 9**: 1 sale, newest 2026-04-29 at $100
+- **CGC 5**: 1 sale, newest 2026-10-09 at $59
+- **CGC 6**: 1 sale, newest 2026-11-22 at $52
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $32
+- **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $1,230
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Honchkrow Lv.X Holo
 `honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-08 · -
