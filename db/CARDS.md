@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 138822 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 138955 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5909,12 +5909,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-12 at $1,399
 
 ## 1998 Pokémon Japanese Vending Series 1 Bulbasaur #001
-`bulbasaur-japanese-vending-series-1-1` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`bulbasaur-japanese-vending-series-1-1` · checked 2026-12-09 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/88a63b53-8891-4f51-86e2-2234c93adc4e/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-30 at $2,340
-- **PSA 9**: 5 sales, newest 2026-11-16 at $501
-- **CGC 10**: 2 sales, newest 2026-11-01 at $739
-- **CGC 9**: 1 sale, newest 2026-02-20 at $144
+- **PSA 10**: 16 sales, newest 2026-12-07 at $2,275
+- **PSA 9**: 19 sales, newest 2026-12-08 at $450
+- **PSA 8**: 14 sales, newest 2026-12-07 at $226
+- **PSA 7**: 3 sales, newest 2026-11-07 at $400
+- **PSA 6**: 1 sale, newest 2026-11-15 at $176
+- **PSA 4**: 1 sale, newest 2026-01-16 at $40
+- **PSA 3**: 1 sale, newest 2026-05-23 at $72
+- **CGC 10**: 4 sales, newest 2026-11-11 at $900
+- **CGC 9.5**: 1 sale, newest 2026-05-17 at $180
+- **CGC 9**: 2 sales, newest 2026-02-20 at $144
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $98
+- **CGC 8**: 3 sales, newest 2026-07-01 at $64
+- **CGC 7**: 1 sale, newest 2026-05-17 at $106
+- **BGS 9.5**: 1 sale, newest 2026-09-10 at $550
+- **BGS 9**: 1 sale, newest 2026-10-07 at $575
+- **CGC 4**: 1 sale, newest 2026-12-01 at $43
+- **CGC 5**: 1 sale, newest 2026-12-01 at $56
+- **CGC 6.5**: 1 sale, newest 2026-09-05 at $67
+- **CGC 7.5**: 1 sale, newest 2026-08-17 at $90
+- **CGC Pristine 10**: 6 sales, newest 2026-11-18 at $1,850
 
 ## 1998 Pokémon Japanese Vending Series 1 Chansey #113
 `chansey-japanese-vending-series-1-113` · checked 2026-12-04 · Fanatics, Goldin, Heritage, eBay, eBay (3-year)
@@ -26583,11 +26599,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-07-11 at $650
 
 ## 2006 Pokémon EX Crystal Guardians Bulbasaur #46 Reverse Holo
-`bulbasaur-ex-crystal-guardians-reverse-holo-46` · checked 2026-12-08 · eBay
+`bulbasaur-ex-crystal-guardians-reverse-holo-46` · checked 2026-12-09 · eBay, https://alt.xyz/itm/fa5b42c6-7227-4f0e-a59f-e0c4cc1ca176/sold
 
-- **PSA 9**: 1 sale, newest 2025-02-26 at $60
-- **PSA 8**: 1 sale, newest 2026-09-09 at $325
-- **PSA 6**: 1 sale, newest 2026-03-25 at $55
+- **PSA 10**: 9 sales, newest 2026-12-03 at $8,100
+- **PSA 9**: 17 sales, newest 2026-11-17 at $600
+- **PSA 8**: 13 sales, newest 2026-12-03 at $182
+- **PSA 7**: 11 sales, newest 2026-11-25 at $127
+- **PSA 6**: 7 sales, newest 2026-10-11 at $124
+- **PSA 5**: 1 sale, newest 2026-10-11 at $100
+- **PSA 1**: 1 sale, newest 2026-08-25 at $105
+- **CGC 10**: 2 sales, newest 2026-10-06 at $1,400
+- **CGC 9.5**: 2 sales, newest 2026-11-08 at $367
+- **CGC 9**: 4 sales, newest 2026-11-25 at $203
+- **CGC 8.5**: 2 sales, newest 2026-10-26 at $125
+- **CGC 8**: 2 sales, newest 2026-03-26 at $75
+- **CGC 7**: 1 sale, newest 2026-03-16 at $45
+- **CGC 6.5**: 1 sale, newest 2026-03-18 at $32
+- **CGC 7.5**: 2 sales, newest 2026-12-01 at $175
+- **PSA 8.5**: 1 sale, newest 2026-03-06 at $60
 
 ## 2006 Pokémon EX Crystal Guardians Cacnea #47 Reverse Holo
 `cacnea-ex-crystal-guardians-reverse-holo-47` · checked 2026-12-08 · eBay, Fanatics
