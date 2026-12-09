@@ -3761,3 +3761,5 @@ charmeleon-ex-crystal-guardians-reverse-holo-30 | ONEREAD-DONE | 2026-12-09 | re
 charmeleon-ex-dragon-holo-99 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 120 from Alt; pop 37 grades
 charmeleon-ex-power-keepers-reverse-holo-28 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 66 from Alt; pop 29 grades
 charmeleon-japanese-topsun-green-back-5 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 29 from Alt; pop 24 grades
+chikorita-ex-unseen-forces-reverse-holo-51 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 82 from Alt; pop 26 grades
+chinchou-ex-legend-maker-reverse-holo-50 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 47 from Alt; pop 25 grades

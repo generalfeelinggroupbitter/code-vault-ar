@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 145639 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 145763 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26162,10 +26162,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-05 at $150
 
 ## 2005 Pokémon EX Unseen Forces Chikorita #51 Reverse Holo
-`chikorita-ex-unseen-forces-reverse-holo-51` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`chikorita-ex-unseen-forces-reverse-holo-51` · checked 2026-12-09 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/d1e923e4-4fe3-4fe4-a371-a8a6dc3d507a/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-15 at $4,500
-- **PSA 9**: 1 sale, newest 2026-11-16 at $300
+- **PSA 10**: 13 sales, newest 2026-11-02 at $3,100
+- **PSA 9**: 15 sales, newest 2026-11-15 at $300
+- **PSA 8**: 12 sales, newest 2026-11-08 at $98
+- **PSA 7**: 12 sales, newest 2026-10-26 at $92
+- **PSA 6**: 6 sales, newest 2026-10-19 at $99
+- **PSA 5**: 1 sale, newest 2026-10-26 at $55
+- **PSA 1**: 1 sale, newest 2026-09-08 at $80
+- **CGC 10**: 8 sales, newest 2026-10-13 at $405
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $56
+- **CGC 9**: 4 sales, newest 2026-12-06 at $100
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $113
+- **CGC 8**: 1 sale, newest 2026-10-11 at $115
+- **CGC 7**: 2 sales, newest 2026-08-02 at $36
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $36
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $19
+- **CGC Pristine 10**: 3 sales, newest 2026-05-20 at $653
 
 ## 2005 Pokémon EX Unseen Forces Clefable #36 Reverse Holo
 `clefable-ex-unseen-forces-reverse-holo-36` · checked 2026-12-06 · Fanatics
@@ -28383,11 +28397,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-04-04 at $20
 
 ## 2006 Pokémon EX Legend Maker Chinchou #50 Reverse Holo
-`chinchou-ex-legend-maker-reverse-holo-50` · checked 2026-12-06 · eBay, Heritage
+`chinchou-ex-legend-maker-reverse-holo-50` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/d9cd437f-d00b-4117-bc04-3f66484e052b/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-16 at $1,825
-- **PSA 9**: 1 sale, newest 2026-08-28 at $135
-- **CGC 10**: 1 sale, newest 2026-03-16 at $75
+- **PSA 10**: 4 sales, newest 2026-07-16 at $1,825
+- **PSA 9**: 12 sales, newest 2026-11-04 at $315
+- **PSA 8**: 8 sales, newest 2026-09-30 at $72
+- **PSA 7**: 3 sales, newest 2026-10-22 at $65
+- **CGC 10**: 7 sales, newest 2026-11-01 at $300
+- **CGC 9.5**: 1 sale, newest 2026-09-29 at $95
+- **CGC 9**: 6 sales, newest 2026-11-15 at $47
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $58
+- **BGS 9**: 1 sale, newest 2026-09-30 at $120
+- **BGS 8.5**: 1 sale, newest 2026-08-15 at $35
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $25
 - **CGC Pristine 10**: 1 sale, newest 2024-07-31 at $90
 
 ## 2006 Pokémon EX Legend Maker Clamperl #51 Reverse Holo
