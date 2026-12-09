@@ -4070,3 +4070,5 @@ feraligatr-ex-ex-unseen-forces-holo-103 | ONEREAD-DONE | 2026-12-10 | replaced 7
 feraligatr-ex-unseen-forces-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 89 from Alt; pop 29 grades
 feraligatr-ex-unseen-forces-reverse-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 81 from Alt; pop 34 grades
 feraligatr-expedition-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 134 from Alt; pop 42 grades
+feraligatr-expedition-reverse-holo-46 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 60 from Alt; pop 28 grades
+feraligatr-expedition-reverse-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 59 from Alt; pop 30 grades

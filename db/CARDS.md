@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 165659 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 165776 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21305,14 +21305,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-27 at $125
 
 ## 2002 Pokémon Expedition Reverse Holo Feraligatr #46/165
-`feraligatr-expedition-reverse-holo-46` · checked 2026-12-04 · Fanatics
+`feraligatr-expedition-reverse-holo-46` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/79cbe633-0e9c-4920-9017-6d3b0b27cc63/sold
 
-- **BGS 8.5**: 1 sale, newest 2026-11-30 at $108
+- **PSA 10**: 3 sales, newest 2026-10-29 at $7,500
+- **PSA 9**: 15 sales, newest 2026-11-26 at $469
+- **PSA 8**: 12 sales, newest 2026-11-05 at $244
+- **PSA 7**: 8 sales, newest 2026-10-06 at $140
+- **PSA 6**: 5 sales, newest 2026-11-23 at $90
+- **PSA 2**: 1 sale, newest 2026-05-08 at $40
+- **PSA 1**: 5 sales, newest 2026-10-20 at $123
+- **CGC 10**: 5 sales, newest 2026-08-15 at $370
+- **CGC 9.5**: 1 sale, newest 2026-03-03 at $98
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $110
+- **CGC 8**: 2 sales, newest 2026-11-19 at $107
+- **CGC 6**: 1 sale, newest 2026-10-06 at $69
+- **CGC Pristine 10**: 1 sale, newest 2026-10-29 at $5,999
 
 ## 2002 Pokémon Expedition Reverse Holo Feraligatr #47/165
-`feraligatr-expedition-reverse-holo-47` · checked 2026-12-04 · Fanatics, Goldin
+`feraligatr-expedition-reverse-holo-47` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/d816226e-bdc7-4745-94e2-b653fbba1681/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $408
+- **PSA 10**: 3 sales, newest 2026-09-22 at $11,100
+- **PSA 9**: 16 sales, newest 2026-11-29 at $408
+- **PSA 8**: 12 sales, newest 2026-11-28 at $400
+- **PSA 7**: 2 sales, newest 2026-08-09 at $138
+- **PSA 6**: 2 sales, newest 2026-07-08 at $91
+- **PSA 5**: 2 sales, newest 2026-05-25 at $69
+- **PSA 1**: 2 sales, newest 2026-07-29 at $120
+- **CGC 10**: 2 sales, newest 2026-11-22 at $780
+- **CGC 9**: 10 sales, newest 2026-11-19 at $205
+- **CGC 8.5**: 5 sales, newest 2026-11-30 at $269
+- **CGC 8**: 1 sale, newest 2026-09-15 at $125
+- **CGC 7**: 1 sale, newest 2026-01-10 at $46
+- **CGC 1**: 1 sale, newest 2026-10-24 at $75
+- **CGC Pristine 10**: 1 sale, newest 2026-02-08 at $900
 
 ## 2002 Pokémon Expedition Reverse Holo Flaaffy #77/165
 `flaaffy-expedition-reverse-holo-77` · checked 2026-12-04 · Fanatics, Goldin
