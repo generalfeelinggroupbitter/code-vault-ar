@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 139403 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 139513 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -10451,15 +10451,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2025-02-21 at $45,600
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Butterfree #12
-`butterfree-japanese-southern-islands-12` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`butterfree-japanese-southern-islands-12` · checked 2026-12-09 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/b7e443fd-2952-4343-8362-63fef54adfb5/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-26 at $234
-- **PSA 9**: 3 sales, newest 2026-11-17 at $90
-- **PSA 8**: 1 sale, newest 2025-10-31 at $18
-- **PSA 7**: 1 sale, newest 2026-01-12 at $16
-- **PSA 5**: 1 sale, newest 2025-11-29 at $21
-- **CGC 9**: 1 sale, newest 2026-11-02 at $38
-- **CGC Gem Mint 10**: 1 sale, newest 2026-11-30 at $85
+- **PSA 10**: 17 sales, newest 2026-11-26 at $234
+- **PSA 9**: 17 sales, newest 2026-11-17 at $90
+- **PSA 8**: 8 sales, newest 2026-12-01 at $43
+- **PSA 7**: 6 sales, newest 2026-10-11 at $47
+- **PSA 6**: 5 sales, newest 2026-09-29 at $28
+- **PSA 5**: 5 sales, newest 2026-09-14 at $11
+- **CGC 10**: 13 sales, newest 2026-11-30 at $85
+- **CGC 9.5**: 3 sales, newest 2026-11-15 at $21
+- **CGC 9**: 9 sales, newest 2026-11-01 at $38
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $28
+- **CGC 8**: 2 sales, newest 2026-12-01 at $31
+- **BGS 9.5**: 1 sale, newest 2026-02-15 at $85
+- **BGS 8.5**: 1 sale, newest 2026-08-20 at $36
+- **CGC 5**: 2 sales, newest 2026-11-11 at $11
+- **CGC 7.5**: 2 sales, newest 2026-11-27 at $15
+- **CGC Authentic**: 3 sales, newest 2026-07-12 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-05-03 at $324
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Ivysaur #2
 `ivysaur-japanese-southern-islands-2` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
@@ -14195,14 +14205,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-16 at $1,002
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Butterfree #12 Holo
-`butterfree-japanese-neo-discovery-holo-12` · checked 2026-12-05 · -
+`butterfree-japanese-neo-discovery-holo-12` · checked 2026-12-09 · https://alt.xyz/itm/4fa916b4-1590-4aa8-948a-f709cbf021cf/sold
 
-- **PSA 10**: 8 sales, newest 2026-09-19 at $750
-- **PSA 9**: 12 sales, newest 2026-11-29 at $170
-- **PSA 8**: 2 sales, newest 2026-11-26 at $130
-- **PSA 7**: 1 sale, newest 2026-12-03 at $95
+- **PSA 10**: 21 sales, newest 2026-10-21 at $1,100
+- **PSA 9**: 15 sales, newest 2026-11-29 at $170
+- **PSA 8**: 15 sales, newest 2026-11-27 at $100
+- **PSA 7**: 6 sales, newest 2026-12-06 at $61
 - **CGC 10**: 1 sale, newest 2025-01-20 at $79
-- **Raw**: 4 sales, newest 2026-11-29 at $75
+- **BGS 8.5**: 1 sale, newest 2026-11-29 at $34
 - **CGC Pristine 10**: 1 sale, newest 2025-03-24 at $210
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Espeon #196 Holo
