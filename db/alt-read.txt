@@ -3820,3 +3820,4 @@ dark-blastoise-legendary-collection-holo-4 | ONEREAD-DONE | 2026-12-09 | replace
 dark-blastoise-legendary-collection-reverse-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 213 from Alt; pop 47 grades
 dark-celebi-ex-hidden-legends-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 186 from Alt; pop 44 grades
 dark-celebi-ex-hidden-legends-reverse-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 57 from Alt; pop 30 grades
+dark-charizard-japanese-rocket-6-holo | ONEREAD-DONE | 2026-12-09 | replaced 86 sales of the last 12 months with 364 from Alt; pop 56 grades

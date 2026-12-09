@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 148707 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 148985 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -4975,29 +4975,58 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-19 at $1,328
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Charizard #6 Holo
-`dark-charizard-japanese-rocket-6-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`dark-charizard-japanese-rocket-6-holo` · checked 2026-12-09 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/c36e221d-6146-425f-824d-af20be91d8b1/sold
 
-- **PSA 10**: 30 sales, newest 2026-11-30 at $3,480
-- **PSA 9**: 17 sales, newest 2026-12-03 at $630
-- **PSA 8**: 20 sales, newest 2026-12-02 at $290
-- **PSA 7**: 3 sales, newest 2026-11-29 at $149
-- **PSA 6**: 5 sales, newest 2026-11-23 at $180
-- **PSA 5**: 6 sales, newest 2026-12-02 at $165
-- **PSA 4**: 2 sales, newest 2026-11-21 at $102
-- **PSA 3**: 1 sale, newest 2026-12-02 at $113
-- PSA 2: *none found*
-- **PSA 1**: 3 sales, newest 2025-05-23 at $65
-- **CGC 10**: 4 sales, newest 2026-09-23 at $906
-- **CGC 9.5**: 3 sales, newest 2026-07-08 at $750
-- **CGC 9**: 7 sales, newest 2026-11-30 at $300
-- **CGC 8.5**: 1 sale, newest 2026-02-18 at $209
-- **CGC 8**: 2 sales, newest 2026-04-08 at $375
-- **BGS 9.5**: 1 sale, newest 2023-10-25 at $169
-- **BGS 8**: 1 sale, newest 2026-12-02 at $220
-- **Raw**: 9 sales, newest 2026-12-02 at $77
-- **BGS 7.5**: 1 sale, newest 2026-08-04 at $246
-- **CGC 3.5**: 1 sale, newest 2026-12-02 at $120
-- **CGC Pristine 10**: 1 sale, newest 2026-05-14 at $5,000
+- **PSA 10**: 16 sales, newest 2026-12-06 at $3,250
+- **PSA 9**: 23 sales, newest 2026-12-08 at $455
+- **PSA 8**: 20 sales, newest 2026-12-06 at $438
+- **PSA 7**: 17 sales, newest 2026-12-06 at $210
+- **PSA 6**: 18 sales, newest 2026-12-08 at $174
+- **PSA 5**: 17 sales, newest 2026-12-02 at $200
+- **PSA 4**: 16 sales, newest 2026-11-21 at $103
+- **PSA 3**: 15 sales, newest 2026-12-02 at $113
+- **PSA 2**: 16 sales, newest 2026-12-07 at $71
+- **PSA 1**: 16 sales, newest 2026-12-08 at $130
+- **CGC 10**: 18 sales, newest 2026-11-05 at $1,045
+- **CGC 9.5**: 8 sales, newest 2026-10-08 at $572
+- **CGC 9**: 15 sales, newest 2026-11-30 at $300
+- **CGC 8.5**: 15 sales, newest 2026-11-15 at $255
+- **CGC 8**: 16 sales, newest 2026-12-08 at $220
+- **CGC 7**: 10 sales, newest 2026-11-13 at $228
+- **BGS 10**: 1 sale, newest 2026-01-21 at $3,750
+- **BGS 9.5**: 16 sales, newest 2026-10-07 at $1,585
+- **BGS 9**: 12 sales, newest 2026-11-25 at $520
+- **BGS 8.5**: 8 sales, newest 2026-11-10 at $342
+- **BGS 8**: 9 sales, newest 2026-12-02 at $220
+- **BGS 2.5**: 1 sale, newest 2026-06-07 at $62
+- **BGS 3.5**: 1 sale, newest 2025-12-14 at $52
+- **BGS 4.5**: 2 sales, newest 2026-07-31 at $105
+- **BGS 5**: 1 sale, newest 2026-08-23 at $175
+- **BGS 5.5**: 1 sale, newest 2026-08-08 at $153
+- **BGS 6.5**: 3 sales, newest 2026-07-02 at $183
+- **BGS 7.5**: 4 sales, newest 2026-08-30 at $210
+- **BGS Black Label 10**: 1 sale, newest 2026-06-18 at $48,926
+- **CGC 1**: 4 sales, newest 2026-11-10 at $102
+- **CGC 2**: 1 sale, newest 2026-11-17 at $59
+- **CGC 2.5**: 1 sale, newest 2026-04-03 at $85
+- **CGC 3**: 1 sale, newest 2026-11-24 at $50
+- **CGC 3.5**: 2 sales, newest 2026-12-02 at $120
+- **CGC 4**: 3 sales, newest 2026-08-09 at $115
+- **CGC 4.5**: 1 sale, newest 2026-03-04 at $81
+- **CGC 5**: 10 sales, newest 2026-11-04 at $118
+- **CGC 5.5**: 10 sales, newest 2026-12-08 at $165
+- **CGC 6**: 4 sales, newest 2026-11-22 at $133
+- **CGC 6.5**: 6 sales, newest 2026-11-23 at $200
+- **CGC 7.5**: 16 sales, newest 2026-12-06 at $180
+- **CGC Authentic**: 4 sales, newest 2026-11-13 at $120
+- **CGC Pristine 10**: 7 sales, newest 2026-11-08 at $3,200
+- **PSA 1.5**: 2 sales, newest 2026-09-24 at $200
+- **PSA 6.5**: 1 sale, newest 2026-08-06 at $201
+- **SGC 4**: 1 sale, newest 2026-10-25 at $66
+- **SGC 6.5**: 1 sale, newest 2026-01-04 at $99
+- **SGC 7**: 1 sale, newest 2026-03-19 at $145
+- **SGC 8.5**: 2 sales, newest 2026-10-02 at $45
+- **SGC 9**: 2 sales, newest 2026-03-08 at $375
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Charmeleon #5
 `dark-charmeleon-japanese-rocket-5` · checked 2026-12-04 · Goldin, Fanatics Collect
