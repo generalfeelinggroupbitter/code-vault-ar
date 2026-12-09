@@ -23,11 +23,106 @@
  "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
  "sales": [
   {
+   "d": "2026-12-06",
+   "g": "PSA 8",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 8",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 9",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 7",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-03",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 10",
+   "usd": 632,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2025-12-28",
    "g": "PSA 10",
-   "usd": 350.0,
-   "v": "eBay (auction)"
+   "usd": 350,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-09",
+ "sources": [
+  "https://alt.xyz/itm/8064f06c-11b2-46e2-b344-361c8d8b2e23/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   19
+  ],
+  [
+   "PSA 9",
+   29
+  ],
+  [
+   "PSA 8",
+   24
+  ],
+  [
+   "PSA 7",
+   12
+  ],
+  [
+   "PSA 6",
+   15
+  ],
+  [
+   "PSA 5",
+   11
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA Authentic",
+   2
+  ]
+ ]
 }

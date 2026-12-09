@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 140404 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 140439 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -362,9 +362,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 2 sales, newest 2026-11-20 at $14
 
 ## 1995 Pokémon Japanese Topsun Green Back Chansey #113
-`chansey-japanese-topsun-green-back-113` · checked 2026-12-05 · -
+`chansey-japanese-topsun-green-back-113` · checked 2026-12-09 · https://alt.xyz/itm/8064f06c-11b2-46e2-b344-361c8d8b2e23/sold
 
-- **PSA 10**: 1 sale, newest 2025-12-28 at $350
+- **PSA 10**: 2 sales, newest 2026-05-31 at $632
+- **PSA 9**: 2 sales, newest 2026-11-28 at $100
+- **PSA 8**: 5 sales, newest 2026-12-06 at $56
+- **PSA 7**: 1 sale, newest 2026-07-27 at $51
 
 ## 1995 Pokémon Japanese Topsun Green Back Charizard #6
 `charizard-japanese-topsun-green-back-6` · checked 2026-12-05 · -
@@ -5952,11 +5955,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-18 at $1,850
 
 ## 1998 Pokémon Japanese Vending Series 1 Chansey #113
-`chansey-japanese-vending-series-1-113` · checked 2026-12-04 · Fanatics, Goldin, Heritage, eBay, eBay (3-year)
+`chansey-japanese-vending-series-1-113` · checked 2026-12-09 · Fanatics, Goldin, Heritage, eBay, eBay (3-year), https://alt.xyz/itm/849e20bf-e27a-4f2b-a474-2a08ee193d7c/sold
 
-- **PSA 10**: 20 sales, newest 2026-11-30 at $3,600
-- **PSA 9**: 1 sale, newest 2026-10-26 at $999
-- **CGC Pristine 10**: 1 sale, newest 2026-05-14 at $2,375
+- **PSA 10**: 16 sales, newest 2026-11-29 at $3,600
+- **PSA 9**: 14 sales, newest 2026-11-29 at $441
+- **PSA 8**: 8 sales, newest 2026-12-05 at $275
+- **PSA 7**: 3 sales, newest 2026-12-03 at $320
+- **PSA 6**: 2 sales, newest 2026-09-20 at $181
+- **PSA 5**: 1 sale, newest 2026-08-12 at $160
+- **PSA 4**: 2 sales, newest 2026-11-30 at $103
+- **PSA 3**: 1 sale, newest 2026-11-02 at $200
+- **SGC 10**: 1 sale, newest 2026-04-12 at $203
 
 ## 1998 Pokémon Japanese Vending Series 1 Charmander #004
 `charmander-japanese-vending-series-1-4` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
