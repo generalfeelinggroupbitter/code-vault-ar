@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 131786 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 131933 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26710,15 +26710,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-01-11 at $31
 
 ## 2006 Pokémon EX Legend Maker Aggron #2 Holo
-`aggron-ex-legend-maker-holo-2` · checked 2026-12-06 · eBay, Heritage
+`aggron-ex-legend-maker-holo-2` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/aa25336d-f797-4e83-8aa4-e27b685ceeb2/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-13 at $97
-- **PSA 8**: 1 sale, newest 2025-10-02 at $50
+- **PSA 10**: 8 sales, newest 2026-12-03 at $2,760
+- **PSA 9**: 10 sales, newest 2026-11-12 at $329
+- **PSA 8**: 17 sales, newest 2026-11-29 at $66
+- **PSA 7**: 10 sales, newest 2026-10-29 at $66
+- **PSA 6**: 2 sales, newest 2026-12-07 at $23
+- **PSA 5**: 3 sales, newest 2026-12-05 at $11
+- **PSA 1**: 2 sales, newest 2026-09-30 at $40
+- **CGC 10**: 3 sales, newest 2026-10-07 at $550
+- **CGC 9**: 13 sales, newest 2026-10-17 at $72
+- **CGC 8.5**: 3 sales, newest 2026-09-12 at $50
+- **CGC 8**: 4 sales, newest 2026-12-05 at $21
+- **BGS 9**: 3 sales, newest 2026-12-06 at $80
+- **CGC 5**: 1 sale, newest 2026-05-28 at $20
+- **CGC 5.5**: 2 sales, newest 2026-11-22 at $17
+- **CGC 6.5**: 3 sales, newest 2026-09-02 at $28
+- **CGC 7.5**: 1 sale, newest 2025-12-14 at $20
+- **CGC Pristine 10**: 4 sales, newest 2026-07-27 at $497
 
 ## 2006 Pokémon EX Legend Maker Aggron #2 Reverse Holo
-`aggron-ex-legend-maker-reverse-holo-2` · checked 2026-12-06 · eBay, Heritage
+`aggron-ex-legend-maker-reverse-holo-2` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/8a3e991f-9267-4a50-908a-f88988f9b998/sold
 
-- **PSA 8**: 1 sale, newest 2026-03-19 at $100
+- **PSA 10**: 3 sales, newest 2026-10-18 at $13,200
+- **PSA 9**: 12 sales, newest 2026-11-08 at $570
+- **PSA 8**: 16 sales, newest 2026-11-08 at $256
+- **PSA 7**: 1 sale, newest 2026-10-18 at $295
+- **PSA 6**: 5 sales, newest 2026-11-24 at $84
+- **PSA 5**: 3 sales, newest 2026-07-26 at $55
+- **PSA 2**: 1 sale, newest 2026-03-18 at $26
+- **PSA 1**: 1 sale, newest 2026-05-12 at $100
+- **CGC 10**: 6 sales, newest 2026-11-28 at $799
+- **CGC 9.5**: 1 sale, newest 2026-04-07 at $250
+- **CGC 9**: 8 sales, newest 2026-10-11 at $214
+- **CGC 6**: 1 sale, newest 2026-10-25 at $65
+- **CGC 6.5**: 1 sale, newest 2026-08-04 at $32
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $117
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $23
 
 ## 2006 Pokémon EX Legend Maker Arcanine ex #83 Holo
 `arcanine-ex-ex-legend-maker-holo-83` · checked 2026-12-06 · eBay, Heritage
