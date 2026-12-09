@@ -4147,3 +4147,5 @@ gengar-legendary-collection-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replac
 gengar-skyridge-holo-h9 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 237 from Alt; pop 50 grades
 gengar-skyridge-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 83 from Alt; pop 33 grades
 geodude-japanese-vending-series-1-74 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 75 from Alt; pop 29 grades
+giovanni-s-gyarados-japanese-challenge-from-the-darkness-130-holo | ONEREAD-DONE | 2026-12-10 | replaced 49 sales of the last 12 months with 212 from Alt; pop 48 grades
+giovanni-s-machamp-japanese-challenge-from-the-darkness-68-holo | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 183 from Alt; pop 46 grades
