@@ -3569,3 +3569,5 @@ arbok-great-encounters-reverse-holo-33 | ONEREAD-DONE | 2026-12-09 | replaced 15
 arbok-japanese-topsun-green-back-24 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 14 from Alt; pop 9 grades
 arbok-japanese-vending-series-3-24 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 35 from Alt; pop 10 grades
 arcanine-aquapolis-holo-h2 | ONEREAD-DONE | 2026-12-09 | replaced 46 sales of the last 12 months with 112 from Alt; pop 42 grades
+arcanine-aquapolis-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 29 sales of the last 12 months with 25 from Alt; pop 31 grades
+arcanine-ex-ex-legend-maker-holo-83 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 127 from Alt; pop 43 grades

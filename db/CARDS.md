@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 132860 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132976 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19060,20 +19060,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-26 at $66
 
 ## 2002 Pokémon Aquapolis Reverse Holo Arcanine #2/147
-`arcanine-aquapolis-reverse-holo-2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)
+`arcanine-aquapolis-reverse-holo-2` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), https://alt.xyz/itm/54479134-d680-42ef-80ce-c77d2d66e162/sold
 
-- **PSA 10**: 2 sales, newest 2026-08-03 at $1,800
-- **PSA 9**: 3 sales, newest 2026-11-29 at $691
+- **PSA 10**: 1 sale, newest 2024-01-19 at $300
+- **PSA 9**: 5 sales, newest 2026-11-29 at $691
 - **PSA 8**: 5 sales, newest 2026-10-13 at $700
-- **PSA 7**: 2 sales, newest 2026-11-15 at $580
+- **PSA 7**: 3 sales, newest 2026-11-15 at $580
 - **PSA 6**: 1 sale, newest 2026-06-27 at $200
 - **CGC 10**: 3 sales, newest 2025-07-11 at $275
-- **CGC 8.5**: 5 sales, newest 2026-10-20 at $500
+- **CGC 8.5**: 4 sales, newest 2026-09-25 at $450
+- **CGC 7**: 1 sale, newest 2026-08-30 at $106
 - **BGS 9**: 1 sale, newest 2026-10-16 at $1,250
 - **BGS 8.5**: 1 sale, newest 2026-06-19 at $425
-- **Raw**: 8 sales, newest 2026-11-18 at $240
-- **CGC 6.5**: 1 sale, newest 2026-11-23 at $150
-- **CGC Pristine 10**: 2 sales, newest 2026-02-02 at $850
+- **CGC 6**: 1 sale, newest 2026-09-17 at $70
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $150
+- **CGC 7.5**: 1 sale, newest 2026-11-26 at $143
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $5,000
 
 ## 2002 Pokémon Aquapolis Reverse Holo Bellossom #5/165
 `bellossom-aquapolis-reverse-holo-5` · checked 2026-12-04 · Fanatics, Goldin
@@ -26877,15 +26879,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-12 at $23
 
 ## 2006 Pokémon EX Legend Maker Arcanine ex #83 Holo
-`arcanine-ex-ex-legend-maker-holo-83` · checked 2026-12-06 · eBay, Heritage
+`arcanine-ex-ex-legend-maker-holo-83` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/3ea33ade-fdd7-4d98-8079-b76d18c377a7/sold
 
-- **PSA 9**: 2 sales, newest 2026-01-02 at $750
-- **PSA 8**: 1 sale, newest 2025-06-04 at $300
-- **PSA 7**: 5 sales, newest 2026-11-05 at $860
-- **PSA 6**: 2 sales, newest 2026-07-30 at $360
-- **PSA 5**: 1 sale, newest 2025-07-20 at $200
-- **CGC 9**: 2 sales, newest 2026-10-28 at $1,375
+- **PSA 10**: 7 sales, newest 2026-11-19 at $16,200
+- **PSA 9**: 17 sales, newest 2026-11-22 at $1,220
+- **PSA 8**: 16 sales, newest 2026-12-06 at $880
+- **PSA 7**: 15 sales, newest 2026-12-02 at $660
+- **PSA 6**: 17 sales, newest 2026-11-29 at $504
+- **PSA 5**: 7 sales, newest 2026-11-08 at $355
+- **PSA 4**: 5 sales, newest 2026-06-22 at $299
+- **PSA 2**: 3 sales, newest 2026-10-18 at $250
+- **PSA 1**: 10 sales, newest 2026-11-30 at $238
+- **CGC 10**: 6 sales, newest 2026-06-16 at $1,750
+- **CGC 9**: 5 sales, newest 2026-11-01 at $1,050
+- **CGC 8.5**: 2 sales, newest 2026-09-02 at $610
+- **CGC 8**: 5 sales, newest 2026-11-30 at $854
+- **BGS 9.5**: 2 sales, newest 2026-05-31 at $4,300
+- **BGS 9**: 7 sales, newest 2026-12-02 at $999
+- **BGS 5**: 1 sale, newest 2026-11-19 at $322
+- **CGC 4**: 1 sale, newest 2026-03-28 at $203
+- **CGC 5**: 2 sales, newest 2026-12-04 at $250
 - **CGC 6**: 1 sale, newest 2025-10-16 at $240
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $352
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $168
+- **PSA 1.5**: 1 sale, newest 2026-04-05 at $299
+- **PSA 8.5**: 1 sale, newest 2026-10-11 at $3,000
+- **PSA Authentic**: 1 sale, newest 2026-01-04 at $275
 
 ## 2006 Pokémon EX Legend Maker Armaldo ex #84 Holo
 `armaldo-ex-ex-legend-maker-holo-84` · checked 2026-12-06 · eBay, Heritage
