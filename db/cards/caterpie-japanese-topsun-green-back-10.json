@@ -23,11 +23,76 @@
  "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
  "sales": [
   {
+   "d": "2026-11-20",
+   "g": "PSA 4",
+   "usd": 14,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 4",
+   "usd": 13,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-10",
+   "g": "PSA 8",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 10",
+   "usd": 198,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2023-12-07",
    "g": "PSA 10",
    "usd": 226.94,
    "v": "eBay (buy now)"
   }
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-09",
+ "sources": [
+  "https://alt.xyz/itm/17fd3117-b033-486c-9d3a-e3865b6c203e/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   15
+  ],
+  [
+   "PSA 9",
+   24
+  ],
+  [
+   "PSA 8",
+   18
+  ],
+  [
+   "PSA 7",
+   16
+  ],
+  [
+   "PSA 6",
+   9
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   7
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ]
+ ]
 }

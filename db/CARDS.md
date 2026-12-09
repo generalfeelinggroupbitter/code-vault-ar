@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 139957 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 139963 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -346,9 +346,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 2 sales, newest 2026-06-07 at $65
 
 ## 1995 Pokémon Japanese Topsun Green Back Caterpie #10
-`caterpie-japanese-topsun-green-back-10` · checked 2026-12-05 · -
+`caterpie-japanese-topsun-green-back-10` · checked 2026-12-09 · https://alt.xyz/itm/17fd3117-b033-486c-9d3a-e3865b6c203e/sold
 
-- **PSA 10**: 1 sale, newest 2023-12-07 at $227
+- **PSA 10**: 2 sales, newest 2026-01-18 at $198
+- **PSA 8**: 1 sale, newest 2026-04-10 at $16
+- **PSA 4**: 2 sales, newest 2026-11-20 at $14
 
 ## 1995 Pokémon Japanese Topsun Green Back Chansey #113
 `chansey-japanese-topsun-green-back-113` · checked 2026-12-05 · -
@@ -5720,10 +5722,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-22 at $173
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Caterpie #10
-`caterpie-japanese-vending-series-1-10` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`caterpie-japanese-vending-series-1-10` · checked 2026-12-09 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/63d68257-b8c4-4137-b545-05dd89e2bbaa/sold
 
-- **PSA 10**: 18 sales, newest 2026-12-02 at $1,300
-- **PSA 9**: 1 sale, newest 2026-11-18 at $249
+- **CGC 10**: 12 sales, newest 2026-11-08 at $550
+- **CGC 9.5**: 1 sale, newest 2026-10-02 at $150
+- **CGC 9**: 2 sales, newest 2026-07-24 at $71
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $46
+- **CGC 8**: 3 sales, newest 2026-12-06 at $85
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $31
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Dodrio #85
 `dodrio-japanese-vending-series-1-85` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
