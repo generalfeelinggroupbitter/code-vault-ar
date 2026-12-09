@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 131673 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 131786 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5977,15 +5977,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-10 at $221
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Aerodactyl #142
-`aerodactyl-japanese-vending-series-2-142` · checked 2026-12-04 · Goldin, eBay, eBay (3-year)
+`aerodactyl-japanese-vending-series-2-142` · checked 2026-12-09 · Goldin, eBay, eBay (3-year), https://alt.xyz/itm/b65ffb6e-cc4d-48e8-91d4-0c6e67d162b2/sold
 
-- **PSA 10**: 31 sales, newest 2026-11-29 at $760
-- **PSA 9**: 10 sales, newest 2026-11-01 at $325
-- **PSA 8**: 2 sales, newest 2026-11-29 at $165
+- **PSA 10**: 17 sales, newest 2026-12-04 at $775
+- **PSA 9**: 16 sales, newest 2026-11-01 at $325
+- **PSA 8**: 3 sales, newest 2026-11-29 at $165
 - **PSA 7**: 1 sale, newest 2023-06-23 at $44
-- **PSA 6**: 2 sales, newest 2026-11-13 at $105
+- **PSA 6**: 2 sales, newest 2026-07-16 at $81
 - **PSA 5**: 1 sale, newest 2026-12-02 at $51
 - **PSA 2**: 1 sale, newest 2025-04-29 at $75
+- **PSA 1**: 1 sale, newest 2026-12-06 at $144
+- **CGC 10**: 1 sale, newest 2026-07-24 at $130
+- **CGC 9**: 1 sale, newest 2026-01-16 at $30
+- **CGC 7**: 1 sale, newest 2026-05-10 at $12
+- **BGS 9**: 3 sales, newest 2026-06-04 at $108
+- **PSA Authentic**: 1 sale, newest 2026-08-15 at $479
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Dewgong #87
 `dewgong-japanese-vending-series-2-87` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -25590,15 +25596,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-08-20 at $175
 
 ## 2006 Pokémon EX Crystal Guardians Aggron ex #89 Holo
-`aggron-ex-ex-crystal-guardians-holo-89` · checked 2026-12-08 · eBay, Heritage, Fanatics
+`aggron-ex-ex-crystal-guardians-holo-89` · checked 2026-12-09 · eBay, Heritage, Fanatics, https://alt.xyz/itm/e665dacd-44ec-424e-b87f-7d7fa4b8a348/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-12 at $6,999
-- **PSA 9**: 2 sales, newest 2026-11-23 at $588
-- **PSA 8**: 2 sales, newest 2026-12-02 at $275
-- **PSA 7**: 1 sale, newest 2026-03-27 at $100
-- **PSA 5**: 1 sale, newest 2026-08-26 at $71
-- **CGC 10**: 1 sale, newest 2024-03-27 at $244
-- **CGC 9**: 1 sale, newest 2026-05-06 at $174
+- **PSA 10**: 8 sales, newest 2026-10-06 at $15,000
+- **PSA 9**: 15 sales, newest 2026-12-05 at $639
+- **PSA 8**: 16 sales, newest 2026-12-02 at $275
+- **PSA 7**: 10 sales, newest 2026-11-25 at $235
+- **PSA 6**: 10 sales, newest 2026-11-21 at $153
+- **PSA 5**: 5 sales, newest 2026-11-24 at $95
+- **PSA 4**: 3 sales, newest 2026-04-23 at $63
+- **PSA 3**: 1 sale, newest 2026-04-06 at $60
+- **PSA 2**: 1 sale, newest 2026-08-19 at $75
+- **PSA 1**: 12 sales, newest 2026-10-20 at $157
+- **CGC 10**: 10 sales, newest 2026-10-25 at $1,290
+- **CGC 9.5**: 1 sale, newest 2026-01-08 at $168
+- **CGC 9**: 8 sales, newest 2026-10-18 at $325
+- **CGC 8.5**: 7 sales, newest 2026-11-08 at $251
+- **CGC 8**: 2 sales, newest 2026-11-16 at $178
+- **BGS 9.5**: 2 sales, newest 2026-06-21 at $671
+- **BGS 9**: 2 sales, newest 2026-10-06 at $600
+- **BGS 8.5**: 3 sales, newest 2026-10-25 at $198
+- **BGS 8**: 1 sale, newest 2026-01-18 at $155
+- **BGS 5.5**: 1 sale, newest 2026-11-19 at $51
+- **CGC 2**: 1 sale, newest 2026-09-14 at $49
+- **CGC 5.5**: 1 sale, newest 2026-12-05 at $100
+- **CGC 7.5**: 2 sales, newest 2026-10-24 at $225
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $101
 
 ## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
 `alakazam-crystal-guardians-gold-star-99` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, eBay
