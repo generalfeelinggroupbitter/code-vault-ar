@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 166052 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 166189 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21340,10 +21340,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-08 at $900
 
 ## 2002 Pokémon Expedition Reverse Holo Flaaffy #77/165
-`flaaffy-expedition-reverse-holo-77` · checked 2026-12-04 · Fanatics, Goldin
+`flaaffy-expedition-reverse-holo-77` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/b58d8713-4aef-4d08-b388-7e6c9765df47/sold
 
-- **PSA 9**: 1 sale, newest 2024-01-19 at $34
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $324
+- **PSA 10**: 1 sale, newest 2026-10-23 at $7,358
+- **PSA 9**: 10 sales, newest 2026-11-02 at $560
+- **PSA 8**: 6 sales, newest 2026-10-02 at $253
+- **PSA 7**: 1 sale, newest 2026-02-08 at $40
+- **PSA 6**: 2 sales, newest 2026-09-28 at $97
+- **CGC 9.5**: 1 sale, newest 2026-11-29 at $324
+- **CGC 9**: 3 sales, newest 2026-10-15 at $299
+- **CGC 8.5**: 1 sale, newest 2026-11-07 at $235
+- **CGC 8**: 1 sale, newest 2026-04-12 at $25
 
 ## 2002 Pokémon Expedition Reverse Holo Gengar #13/165
 `gengar-expedition-reverse-holo-13` · checked 2026-12-04 · Fanatics, Goldin
@@ -27461,10 +27468,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2.5**: 2 sales, newest 2026-10-13 at $355
 
 ## 2005 Pokémon EX Delta Species Flareon #5 Holo
-`flareon-ex-delta-species-holo-5` · checked 2026-12-06 · eBay
+`flareon-ex-delta-species-holo-5` · checked 2026-12-10 · eBay, https://alt.xyz/itm/4395b8c4-4057-4726-96b0-ec9709828783/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-09 at $564
-- **PSA 8**: 2 sales, newest 2026-07-28 at $200
+- **PSA 10**: 14 sales, newest 2026-11-29 at $6,000
+- **PSA 9**: 18 sales, newest 2026-11-11 at $800
+- **PSA 8**: 15 sales, newest 2026-11-21 at $316
+- **PSA 7**: 14 sales, newest 2026-11-21 at $170
+- **PSA 6**: 3 sales, newest 2026-10-13 at $275
+- **PSA 5**: 3 sales, newest 2026-07-24 at $66
+- **PSA 4**: 2 sales, newest 2026-08-26 at $80
+- **PSA 2**: 2 sales, newest 2026-09-04 at $60
+- **PSA 1**: 6 sales, newest 2026-12-06 at $90
+- **CGC 10**: 9 sales, newest 2026-10-08 at $1,400
+- **CGC 9.5**: 1 sale, newest 2026-04-23 at $516
+- **CGC 9**: 8 sales, newest 2026-11-25 at $220
+- **CGC 8.5**: 4 sales, newest 2026-10-14 at $256
+- **CGC 8**: 1 sale, newest 2026-01-18 at $90
+- **CGC 7**: 1 sale, newest 2026-02-15 at $73
+- **BGS 9.5**: 1 sale, newest 2026-06-18 at $750
+- **BGS 9**: 5 sales, newest 2026-11-22 at $462
+- **BGS 8.5**: 3 sales, newest 2026-10-05 at $329
+- **CGC 2**: 1 sale, newest 2026-01-10 at $16
+- **CGC 5**: 1 sale, newest 2026-10-06 at $60
+- **CGC 6.5**: 1 sale, newest 2026-10-16 at $163
+- **CGC 7.5**: 3 sales, newest 2026-10-06 at $349
+- **PSA 8.5**: 2 sales, newest 2026-11-29 at $345
+- **SGC 9**: 1 sale, newest 2026-10-10 at $500
 
 ## 2005 Pokémon EX Delta Species Flareon #5 Reverse Holo
 `flareon-ex-delta-species-reverse-holo-5` · checked 2026-12-06 · eBay

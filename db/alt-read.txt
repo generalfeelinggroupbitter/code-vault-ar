@@ -4081,3 +4081,5 @@ falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7 | MACHINE-FAIL | 2026-1
 feebas-ex-hidden-legends-reverse-holo-61 | MACHINE-FAIL | 2026-12-10 | no sales on https://alt.xyz/itm/4b486678-381c-45e4-a688-a0964476b98d/sold
 fighting-energy-ex-power-keepers-holo-108 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 29 from Alt; pop 22 grades
 fire-energy-ex-power-keepers-holo-104 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 23 from Alt; pop 23 grades
+flaaffy-expedition-reverse-holo-77 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 25 from Alt; pop 22 grades
+flareon-ex-delta-species-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 116 from Alt; pop 42 grades
