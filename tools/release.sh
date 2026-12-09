@@ -49,5 +49,7 @@ git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -q -m "$M
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01T48sBamyTEyqW14nrhFdKa"
-git pull -q --rebase && git -c push.negotiate=true push -q
+# 9 Dec 18:08: a push can clash with the Miners' saves; retry, and never say RELEASED unless it reached GitHub
+ok=0; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git -c push.negotiate=true push -q origin main && { ok=1; break; }; sleep 4; done
+[ "$ok" = 1 ] || { echo "NOT RELEASED: the push to GitHub failed. Run tools/release.sh again."; exit 1; }
 echo "RELEASED"
