@@ -3957,3 +3957,5 @@ dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180 | 
 dragonite-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-10 | replaced 48 sales of the last 12 months with 43 from Alt; pop 16 grades
 dratini-ex-delta-species-reverse-holo-65 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 54 from Alt; pop 24 grades
 dratini-ex-delta-species-reverse-holo-66 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 32 from Alt; pop 15 grades
+drowzee-ex-delta-species-reverse-holo-67 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 48 from Alt; pop 23 grades
+drowzee-japanese-the-town-on-no-map-1st-edition-40 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 41 from Alt; pop 16 grades
