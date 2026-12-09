@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 160157 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 160293 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26837,12 +26837,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-27 at $46
 
 ## 2005 Pokémon EX Delta Species Eevee #68 Reverse Holo
-`eevee-ex-delta-species-reverse-holo-68` · checked 2026-12-06 · eBay
+`eevee-ex-delta-species-reverse-holo-68` · checked 2026-12-10 · eBay, https://alt.xyz/itm/572d6c70-e681-402d-973d-e3f48875286e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $4,200
-- **PSA 9**: 1 sale, newest 2026-02-05 at $320
-- **PSA 8**: 1 sale, newest 2026-07-01 at $225
-- **PSA 7**: 1 sale, newest 2026-08-15 at $96
+- **PSA 10**: 6 sales, newest 2026-12-03 at $5,386
+- **PSA 9**: 16 sales, newest 2026-11-02 at $960
+- **PSA 8**: 14 sales, newest 2026-11-22 at $340
+- **PSA 7**: 9 sales, newest 2026-11-03 at $390
+- **PSA 6**: 2 sales, newest 2026-11-04 at $168
+- **PSA 5**: 1 sale, newest 2026-10-27 at $215
+- **PSA 4**: 1 sale, newest 2026-10-22 at $99
+- **CGC 10**: 7 sales, newest 2026-10-02 at $1,380
+- **CGC 9**: 4 sales, newest 2026-08-09 at $284
+- **CGC 8.5**: 1 sale, newest 2026-04-29 at $140
+- **CGC 8**: 1 sale, newest 2026-02-12 at $105
+- **BGS 9**: 2 sales, newest 2026-11-22 at $384
+- **BGS 8.5**: 1 sale, newest 2026-11-22 at $255
 
 ## 2005 Pokémon EX Delta Species Eevee #69 Reverse Holo
 `eevee-ex-delta-species-reverse-holo-69` · checked 2026-12-06 · eBay
@@ -30469,12 +30478,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-30 at $2,000
 
 ## 2006 Pokémon EX Legend Maker Dustox ex #86 Holo
-`dustox-ex-ex-legend-maker-holo-86` · checked 2026-12-06 · Fanatics, Heritage, eBay
+`dustox-ex-ex-legend-maker-holo-86` · checked 2026-12-10 · Fanatics, Heritage, eBay, https://alt.xyz/itm/fbea4c05-d78d-4020-b722-5b8c0555cca3/sold
 
-- **PSA 10**: 1 sale, newest 2023-07-19 at $350
-- **PSA 8**: 2 sales, newest 2026-10-31 at $399
-- **PSA 7**: 2 sales, newest 2026-11-17 at $150
-- **CGC 9.5**: 1 sale, newest 2026-09-23 at $204
+- **PSA 10**: 16 sales, newest 2026-11-26 at $3,241
+- **PSA 9**: 13 sales, newest 2026-11-24 at $465
+- **PSA 8**: 13 sales, newest 2026-11-19 at $328
+- **PSA 7**: 7 sales, newest 2026-11-17 at $150
+- **PSA 6**: 2 sales, newest 2026-11-03 at $125
+- **PSA 4**: 1 sale, newest 2026-11-04 at $340
+- **PSA 1**: 1 sale, newest 2026-11-18 at $150
+- **CGC 10**: 11 sales, newest 2026-11-08 at $516
+- **CGC 9.5**: 1 sale, newest 2026-09-23 at $199
+- **CGC 9**: 4 sales, newest 2026-11-01 at $276
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $113
+- **CGC 8**: 1 sale, newest 2026-04-12 at $63
+- **CGC 7**: 1 sale, newest 2026-11-11 at $51
+- **BGS 9.5**: 3 sales, newest 2026-11-10 at $450
+- **BGS 9**: 1 sale, newest 2026-10-18 at $464
+- **BGS 7**: 1 sale, newest 2026-11-19 at $75
+- **CGC 5**: 1 sale, newest 2026-04-30 at $72
+- **CGC 7.5**: 1 sale, newest 2026-09-22 at $145
 
 ## 2006 Pokémon EX Legend Maker Electrode #32 Reverse Holo
 `electrode-ex-legend-maker-reverse-holo-32` · checked 2026-12-06 · eBay
