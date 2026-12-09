@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135270 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135399 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -324,9 +324,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $1,500
 
 ## 1995 Pokémon Japanese Topsun Green Back Beedrill #15
-`beedrill-japanese-topsun-green-back-15` · checked 2026-12-05 · -
+`beedrill-japanese-topsun-green-back-15` · checked 2026-12-09 · https://alt.xyz/itm/d8600ba0-6ca5-415d-b478-6f99cd8dcf06/sold
 
-- **PSA 10**: 1 sale, newest 2026-01-11 at $238
+- **PSA 10**: 4 sales, newest 2026-10-10 at $900
+- **PSA 9**: 1 sale, newest 2026-03-22 at $31
 
 ## 1995 Pokémon Japanese Topsun Green Back Blastoise #9
 `blastoise-japanese-topsun-green-back-9` · checked 2026-12-05 · -
@@ -20977,12 +20978,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-10-04 at $1,100
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Beedrill #20/110
-`beedrill-legendary-collection-reverse-holo-20` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`beedrill-legendary-collection-reverse-holo-20` · checked 2026-12-09 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/c04d4de7-c691-4c7d-abbd-4c1b1b155ab8/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-14 at $2,500
-- **PSA 8**: 1 sale, newest 2026-06-08 at $287
-- **CGC 9**: 1 sale, newest 2026-11-30 at $276
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $4,271
+- **PSA 10**: 16 sales, newest 2026-11-29 at $6,300
+- **PSA 9**: 13 sales, newest 2026-11-19 at $919
+- **PSA 8**: 15 sales, newest 2026-11-22 at $322
+- **PSA 7**: 16 sales, newest 2026-12-02 at $270
+- **PSA 6**: 15 sales, newest 2026-10-22 at $413
+- **PSA 5**: 10 sales, newest 2026-12-06 at $252
+- **PSA 4**: 3 sales, newest 2026-11-01 at $143
+- **PSA 3**: 1 sale, newest 2025-12-15 at $65
+- **PSA 1**: 6 sales, newest 2026-09-29 at $315
+- **CGC 10**: 2 sales, newest 2026-11-29 at $1,600
+- **CGC 9.5**: 2 sales, newest 2026-08-10 at $450
+- **CGC 9**: 5 sales, newest 2026-11-29 at $276
+- **CGC 8.5**: 7 sales, newest 2026-09-22 at $333
+- **CGC 8**: 2 sales, newest 2026-03-12 at $150
+- **BGS 9.5**: 1 sale, newest 2026-03-21 at $775
+- **BGS 9**: 2 sales, newest 2026-09-19 at $608
+- **BGS 8.5**: 2 sales, newest 2026-11-22 at $299
+- **BGS 8**: 2 sales, newest 2026-11-24 at $188
+- **CGC 6**: 1 sale, newest 2026-09-04 at $174
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $355
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $132
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $10,500
+- **PSA 8.5**: 2 sales, newest 2026-11-24 at $511
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Bill #108/110
 `bill-legendary-collection-reverse-holo-108` · checked 2026-12-04 · Fanatics, Goldin

@@ -23,13 +23,37 @@
  "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
  "sales": [
   {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-03-27",
+   "g": "PSA 10",
+   "usd": 295,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 9",
+   "usd": 31,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-01-11",
    "g": "PSA 10",
-   "usd": 237.5,
-   "v": "eBay (auction)"
+   "usd": 222,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-12-31",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-09",
  "story": [
   [
    "Origin",
@@ -42,6 +66,47 @@
   [
    "Set",
    "The first Topsun set covers the Red and Green Pokémon except Mew, who was added late in development. Why Mew is missing is unexplained."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d8600ba0-6ca5-415d-b478-6f99cd8dcf06/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   22
+  ],
+  [
+   "PSA 9",
+   27
+  ],
+  [
+   "PSA 8",
+   21
+  ],
+  [
+   "PSA 7",
+   14
+  ],
+  [
+   "PSA 6",
+   9
+  ],
+  [
+   "PSA 5",
+   8
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 2",
+   1
   ]
  ]
 }

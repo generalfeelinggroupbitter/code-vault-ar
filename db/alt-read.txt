@@ -3617,3 +3617,5 @@ beedrill-ex-delta-species-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales 
 beedrill-ex-delta-species-reverse-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 52 from Alt; pop 27 grades
 beedrill-japanese-mysterious-mountains-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 40 sales of the last 12 months with 39 from Alt; pop 24 grades
 beedrill-japanese-mysterious-mountains-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 16 from Alt; pop 17 grades
+beedrill-japanese-topsun-green-back-15 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 5 from Alt; pop 9 grades
+beedrill-legendary-collection-reverse-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 129 from Alt; pop 35 grades
