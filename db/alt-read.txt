@@ -3547,3 +3547,5 @@ aerodactyl-japanese-vending-series-2-142 | ONEREAD-DONE | 2026-12-09 | replaced 
 aggron-ex-ex-crystal-guardians-holo-89 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 120 from Alt; pop 38 grades
 aggron-ex-legend-maker-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 88 from Alt; pop 28 grades
 aggron-ex-legend-maker-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 61 from Alt; pop 26 grades
+aggron-ex-ruby-sapphire-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 75 from Alt; pop 32 grades
+alakazam-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-09 | replaced 17 sales of the last 12 months with 18 from Alt; pop 10 grades

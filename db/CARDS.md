@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 131933 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 132007 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22368,9 +22368,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-07-18 at $560
 
 ## 2003 Pokémon EX Ruby & Sapphire Aggron #1 Holo
-`aggron-ex-ruby-sapphire-holo-1` · checked 2026-12-05 · -
+`aggron-ex-ruby-sapphire-holo-1` · checked 2026-12-09 · https://alt.xyz/itm/bf4c194a-9a64-4bb6-82d5-8dd6fd773a5d/sold
 
-- **PSA 10**: 5 sales, newest 2026-09-17 at $3,500
+- **PSA 10**: 8 sales, newest 2026-10-29 at $6,180
+- **PSA 9**: 15 sales, newest 2026-09-29 at $265
+- **PSA 8**: 16 sales, newest 2026-11-22 at $130
+- **PSA 7**: 4 sales, newest 2026-10-12 at $104
+- **PSA 6**: 1 sale, newest 2026-09-25 at $22
+- **PSA 5**: 1 sale, newest 2026-05-03 at $32
+- **PSA 4**: 3 sales, newest 2026-10-12 at $32
+- **CGC 10**: 8 sales, newest 2026-12-06 at $399
+- **CGC 9.5**: 2 sales, newest 2026-11-08 at $129
+- **CGC 9**: 5 sales, newest 2026-10-18 at $150
+- **CGC 8.5**: 3 sales, newest 2026-10-13 at $125
+- **CGC 8**: 5 sales, newest 2026-11-22 at $38
+- **CGC 4.5**: 1 sale, newest 2026-10-31 at $42
+- **CGC 7.5**: 3 sales, newest 2026-11-25 at $60
+- **CGC Authentic**: 2 sales, newest 2026-05-31 at $11
+- **SGC 9.5**: 1 sale, newest 2026-11-22 at $150
 
 ## 2003 Pokémon EX Ruby & Sapphire Blaziken #3 Holo
 `blaziken-ex-ruby-sapphire-holo-3` · checked 2026-12-05 · -
@@ -28825,10 +28840,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-02 at $1,695
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam #71 1st Edition Holo
-`alakazam-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
+`alakazam-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-09 · https://alt.xyz/itm/17d1bcf0-48cb-44f1-be10-6caf56fcb141/sold
 
 - **PSA 10**: 9 sales, newest 2026-09-17 at $1,035
-- **PSA 9**: 5 sales, newest 2026-11-05 at $200
+- **PSA 9**: 6 sales, newest 2026-11-05 at $200
 - **PSA 8**: 3 sales, newest 2026-11-01 at $84
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam Holo
