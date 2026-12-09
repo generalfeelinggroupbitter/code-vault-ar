@@ -3494,3 +3494,11 @@ koga-s-ditto-gym-challenge-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-09 | rep
 giovanni-s-gyarados-gym-challenge-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 213 from Alt; pop 48 grades
 misty-s-golduck-gym-challenge-unlimited-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 155 from Alt; pop 43 grades
 lugia-neo-genesis-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 31 sales of the last 12 months with 362 from Alt; pop 59 grades
+pichu-neo-genesis-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-09 | replaced 63 sales of the last 12 months with 226 from Alt; pop 44 grades
+heracross-neo-genesis-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 183 from Alt; pop 46 grades
+lugia-neo-genesis-unlimited-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 21 sales of the last 12 months with 394 from Alt; pop 45 grades
+ampharos-neo-genesis-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 21 sales of the last 12 months with 189 from Alt; pop 41 grades
+typhlosion-neo-genesis-1st-edition-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 193 from Alt; pop 46 grades
+kingdra-neo-genesis-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 174 from Alt; pop 43 grades
+skarmory-neo-genesis-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 181 from Alt; pop 36 grades
+togetic-neo-genesis-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 167 from Alt; pop 42 grades
