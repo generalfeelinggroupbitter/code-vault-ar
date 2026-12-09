@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 173674 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 173881 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28954,9 +28954,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-10 at $2,600
 
 ## 2005 Pokémon EX Emerald Groudon #5 Reverse Holo
-`groudon-ex-emerald-reverse-holo-5` · checked 2026-12-08 · eBay
+`groudon-ex-emerald-reverse-holo-5` · checked 2026-12-10 · eBay, https://alt.xyz/itm/2f3e6941-39fc-49e4-b61d-1065b39e1a7d/sold
 
-- **PSA 9**: 3 sales, newest 2026-03-18 at $750
+- **PSA 10**: 3 sales, newest 2026-12-03 at $21,600
+- **PSA 9**: 16 sales, newest 2026-12-01 at $1,825
+- **PSA 8**: 9 sales, newest 2026-11-11 at $676
+- **PSA 7**: 5 sales, newest 2026-11-25 at $650
+- **PSA 6**: 1 sale, newest 2026-10-19 at $330
+- **PSA 5**: 2 sales, newest 2026-09-06 at $180
+- **PSA 2**: 1 sale, newest 2026-08-10 at $190
+- **PSA 1**: 1 sale, newest 2026-06-28 at $91
+- **CGC 10**: 11 sales, newest 2026-12-06 at $1,170
+- **CGC 9.5**: 1 sale, newest 2026-09-09 at $700
+- **CGC 9**: 2 sales, newest 2026-06-21 at $432
+- **CGC 8.5**: 1 sale, newest 2026-02-12 at $118
+- **CGC 8**: 4 sales, newest 2026-11-29 at $380
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $4,560
+- **BGS 9**: 4 sales, newest 2026-09-22 at $666
+- **CGC Pristine 10**: 3 sales, newest 2026-10-29 at $6,300
 
 ## 2005 Pokémon EX Emerald Grovyle #28 Reverse Holo
 `grovyle-ex-emerald-reverse-holo-28` · checked 2026-12-08 · eBay
@@ -30682,14 +30697,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-01-19 at $25
 
 ## 2006 Pokémon EX Crystal Guardians Groudon ex #93 Holo
-`groudon-ex-ex-crystal-guardians-holo-93` · checked 2026-12-08 · eBay, Heritage, Fanatics
+`groudon-ex-ex-crystal-guardians-holo-93` · checked 2026-12-10 · eBay, Heritage, Fanatics, https://alt.xyz/itm/12e1b1d8-93dd-4534-80d4-d075fafb1509/sold
 
-- **PSA 10**: 1 sale, newest 2024-01-25 at $537
-- **PSA 9**: 1 sale, newest 2024-03-12 at $90
-- **PSA 8**: 2 sales, newest 2026-06-02 at $570
-- **PSA 7**: 1 sale, newest 2025-12-27 at $196
-- **PSA 1**: 1 sale, newest 2026-11-30 at $156
+- **PSA 10**: 9 sales, newest 2026-11-12 at $28,202
+- **PSA 9**: 15 sales, newest 2026-12-04 at $5,000
+- **PSA 8**: 15 sales, newest 2026-11-29 at $810
+- **PSA 7**: 16 sales, newest 2026-11-26 at $450
+- **PSA 6**: 12 sales, newest 2026-12-05 at $292
+- **PSA 5**: 11 sales, newest 2026-11-21 at $275
+- **PSA 4**: 4 sales, newest 2026-11-11 at $217
+- **PSA 3**: 3 sales, newest 2026-10-29 at $210
+- **PSA 2**: 3 sales, newest 2026-04-29 at $95
+- **PSA 1**: 16 sales, newest 2026-11-29 at $156
+- **CGC 10**: 3 sales, newest 2026-09-20 at $1,830
 - **CGC 9.5**: 1 sale, newest 2022-10-12 at $420
+- **CGC 9**: 6 sales, newest 2026-11-01 at $1,050
+- **CGC 8.5**: 6 sales, newest 2026-10-27 at $810
+- **CGC 8**: 5 sales, newest 2026-11-27 at $629
+- **BGS 9.5**: 1 sale, newest 2026-08-02 at $1,494
+- **BGS 9**: 5 sales, newest 2026-11-08 at $1,590
+- **BGS 8.5**: 1 sale, newest 2026-10-02 at $800
+- **BGS 8**: 2 sales, newest 2026-10-25 at $516
+- **BGS 5**: 1 sale, newest 2026-11-19 at $204
+- **BGS 6**: 1 sale, newest 2026-05-26 at $171
+- **BGS 7**: 1 sale, newest 2026-11-19 at $300
+- **CGC 2**: 1 sale, newest 2026-11-08 at $49
+- **CGC 3**: 1 sale, newest 2026-11-04 at $135
+- **CGC 3.5**: 1 sale, newest 2026-04-19 at $35
+- **CGC 4**: 2 sales, newest 2026-12-04 at $134
+- **CGC 5**: 1 sale, newest 2026-09-19 at $125
+- **CGC 5.5**: 1 sale, newest 2026-09-10 at $149
+- **CGC 7.5**: 2 sales, newest 2026-10-26 at $750
+- **Factory Sealed**: 1 sale, newest 2026-11-24 at $80
+- **PSA 3.5**: 1 sale, newest 2026-07-27 at $200
+- **PSA 8.5**: 1 sale, newest 2026-07-26 at $710
+- **SGC 4**: 1 sale, newest 2026-03-30 at $43
+- **SGC 8**: 1 sale, newest 2026-10-05 at $800
 
 ## 2006 Pokémon EX Crystal Guardians Grovyle #19 Reverse Holo
 `grovyle-ex-crystal-guardians-reverse-holo-19` · checked 2026-12-08 · eBay

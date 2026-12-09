@@ -4200,3 +4200,5 @@ grimer-aquapolis-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales 
 grimer-ex-legend-maker-reverse-holo-54 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 59 from Alt; pop 24 grades
 grimmsnarl-v-shining-fates-shiny-vault-sv116 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 56 from Alt; pop 24 grades
 groudon-ex-emerald-reverse-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 61 from Alt; pop 28 grades
+groudon-ex-emerald-reverse-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 65 from Alt; pop 29 grades
+groudon-ex-ex-crystal-guardians-holo-93 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 147 from Alt; pop 45 grades
