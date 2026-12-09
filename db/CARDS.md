@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 136871 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 137148 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19519,12 +19519,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-10 at $538
 
 ## 2002 Pokémon Expedition Holo Blastoise #4/165
-`blastoise-expedition-holo-4` · checked 2026-12-04 · Fanatics, Goldin
+`blastoise-expedition-holo-4` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/e5c8c289-02e7-4f2b-9f48-92393e4a44a1/sold
 
-- **PSA 10**: 4 sales, newest 2026-05-18 at $14,762
-- **PSA 9**: 2 sales, newest 2026-11-30 at $1,830
-- **PSA 8**: 1 sale, newest 2026-11-23 at $854
-- **CGC 8**: 1 sale, newest 2026-11-30 at $840
+- **PSA 10**: 17 sales, newest 2026-11-26 at $25,920
+- **PSA 9**: 15 sales, newest 2026-12-06 at $2,300
+- **PSA 8**: 13 sales, newest 2026-11-22 at $1,200
+- **PSA 7**: 13 sales, newest 2026-11-29 at $900
+- **PSA 6**: 11 sales, newest 2026-11-28 at $610
+- **PSA 5**: 14 sales, newest 2026-11-28 at $625
+- **PSA 4**: 6 sales, newest 2026-07-29 at $208
+- **PSA 3**: 6 sales, newest 2026-11-12 at $300
+- **PSA 2**: 5 sales, newest 2026-10-07 at $325
+- **PSA 1**: 15 sales, newest 2026-10-26 at $350
+- **CGC 10**: 3 sales, newest 2026-02-16 at $2,000
+- **CGC 9.5**: 1 sale, newest 2026-03-12 at $1,100
+- **CGC 9**: 10 sales, newest 2026-12-01 at $1,500
+- **CGC 8.5**: 3 sales, newest 2026-10-31 at $2,849
+- **CGC 8**: 4 sales, newest 2026-11-29 at $1,234
+- **CGC 7**: 3 sales, newest 2026-11-28 at $760
+- **BGS 9.5**: 1 sale, newest 2026-04-19 at $2,450
+- **BGS 9**: 8 sales, newest 2026-11-24 at $1,425
+- **BGS 8.5**: 2 sales, newest 2026-11-01 at $1,325
+- **BGS 8**: 5 sales, newest 2026-09-23 at $808
+- **BGS 5.5**: 1 sale, newest 2026-11-29 at $228
+- **CGC 2**: 2 sales, newest 2026-05-07 at $185
+- **CGC 3.5**: 1 sale, newest 2026-12-02 at $350
+- **CGC 4**: 1 sale, newest 2026-07-19 at $236
+- **CGC 5.5**: 2 sales, newest 2026-10-28 at $600
+- **CGC 6**: 1 sale, newest 2026-10-03 at $699
+- **CGC 7.5**: 3 sales, newest 2026-10-28 at $941
 
 ## 2002 Pokémon Expedition Holo Butterfree #5/165
 `butterfree-expedition-holo-5` · checked 2026-12-04 · Fanatics, Goldin
@@ -26258,16 +26281,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-04 at $15
 
 ## 2006 Pokémon EX Crystal Guardians Blastoise #14 Reverse Holo
-`blastoise-ex-crystal-guardians-reverse-holo-14` · checked 2026-12-08 · eBay, Fanatics, Goldin
+`blastoise-ex-crystal-guardians-reverse-holo-14` · checked 2026-12-09 · eBay, Fanatics, Goldin, https://alt.xyz/itm/1636916f-f78f-423f-a816-0e2f201a30b0/sold
 
-- **PSA 10**: 5 sales, newest 2026-08-17 at $4,400
-- **PSA 8**: 1 sale, newest 2026-06-07 at $305
-- **PSA 7**: 1 sale, newest 2026-01-30 at $150
-- **PSA 6**: 1 sale, newest 2025-11-15 at $66
-- **PSA 5**: 1 sale, newest 2025-11-28 at $53
-- **CGC 10**: 2 sales, newest 2025-07-14 at $450
-- **CGC 9.5**: 1 sale, newest 2026-11-23 at $420
-- **CGC 9**: 1 sale, newest 2026-09-26 at $400
+- **PSA 10**: 17 sales, newest 2026-11-26 at $10,188
+- **PSA 9**: 15 sales, newest 2026-11-24 at $1,625
+- **PSA 8**: 16 sales, newest 2026-11-29 at $405
+- **PSA 7**: 15 sales, newest 2026-11-22 at $405
+- **PSA 6**: 3 sales, newest 2026-10-15 at $375
+- **PSA 5**: 6 sales, newest 2026-10-23 at $300
+- **PSA 4**: 5 sales, newest 2026-10-30 at $172
+- **PSA 3**: 3 sales, newest 2026-11-20 at $350
+- **PSA 2**: 2 sales, newest 2026-11-06 at $150
+- **PSA 1**: 16 sales, newest 2026-10-15 at $104
+- **CGC 10**: 8 sales, newest 2026-11-18 at $1,999
+- **CGC 9.5**: 3 sales, newest 2026-11-22 at $420
+- **CGC 9**: 5 sales, newest 2026-10-03 at $625
+- **CGC 8.5**: 7 sales, newest 2026-11-13 at $460
+- **CGC 8**: 2 sales, newest 2026-12-06 at $324
+- **BGS 9.5**: 3 sales, newest 2026-09-17 at $800
+- **BGS 9**: 2 sales, newest 2026-09-06 at $406
+- **BGS 8.5**: 1 sale, newest 2026-05-09 at $336
+- **BGS 8**: 1 sale, newest 2026-11-29 at $304
+- **CGC Authentic**: 2 sales, newest 2026-09-21 at $45
 
 ## 2006 Pokémon EX Crystal Guardians Blastoise #2 Holo
 `blastoise-ex-crystal-guardians-holo-2` · checked 2026-12-09 · eBay, Alt, Heritage, Fanatics, Goldin, https://alt.xyz/itm/c78885c4-1831-447a-b2a5-60ab6509d5b9/sold

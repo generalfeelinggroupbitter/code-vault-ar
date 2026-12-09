@@ -3635,3 +3635,5 @@ blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo | ONEREAD-DONE | 
 blaine-s-charizard-japanese-challenge-from-the-darkness-6-holo | ONEREAD-DONE | 2026-12-09 | replaced 62 sales of the last 12 months with 339 from Alt; pop 56 grades
 blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo | ONEREAD-DONE | 2026-12-09 | replaced 54 sales of the last 12 months with 217 from Alt; pop 45 grades
 blastoise-ex-crystal-guardians-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 167 from Alt; pop 44 grades
+blastoise-ex-crystal-guardians-reverse-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 126 from Alt; pop 36 grades
+blastoise-expedition-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 164 from Alt; pop 45 grades
