@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 155912 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 155927 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32302,14 +32302,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-09-29 at $183
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Darkrai Lv.X Holo
-`darkrai-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-08 · -
+`darkrai-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-10 · https://alt.xyz/itm/e4ffa996-7902-45af-9abf-6b572b2c9da5/sold
 
-- **PSA 10**: 34 sales, newest 2026-12-03 at $2,100
+- **PSA 10**: 16 sales, newest 2026-12-03 at $2,100
 - **PSA 9**: 13 sales, newest 2026-11-22 at $408
 - **PSA 8**: 7 sales, newest 2026-09-10 at $180
+- **PSA 7**: 1 sale, newest 2026-06-07 at $71
+- **PSA 6**: 1 sale, newest 2026-04-05 at $49
+- **PSA 5**: 1 sale, newest 2026-11-07 at $41
+- **PSA 2**: 2 sales, newest 2026-10-16 at $173
+- **PSA 1**: 1 sale, newest 2026-06-17 at $203
 - **CGC 9**: 1 sale, newest 2026-09-19 at $285
 - **CGC 8.5**: 2 sales, newest 2026-10-11 at $222
 - **CGC 8**: 2 sales, newest 2026-10-25 at $144
+- **CGC 3**: 1 sale, newest 2026-08-02 at $28
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Dialga Lv.X Holo
 `dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-08 · -
@@ -32682,17 +32688,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-02 at $400
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai Lv.X Holo #104
-`darkrai-lv-x-great-encounters-104-holo` · checked 2026-12-08 · -
+`darkrai-lv-x-great-encounters-104-holo` · checked 2026-12-10 · https://alt.xyz/itm/ea87f88d-2481-468c-b9ec-9c1cddd0efac/sold
 
 - **PSA 10**: 11 sales, newest 2026-11-26 at $20,924
-- **PSA 9**: 35 sales, newest 2026-11-17 at $1,665
-- **PSA 8**: 40 sales, newest 2026-12-02 at $1,050
+- **PSA 9**: 16 sales, newest 2026-11-17 at $1,665
+- **PSA 8**: 16 sales, newest 2026-12-02 at $1,050
+- **PSA 7**: 15 sales, newest 2026-11-29 at $450
+- **PSA 6**: 16 sales, newest 2026-12-03 at $222
+- **PSA 5**: 5 sales, newest 2026-11-27 at $150
+- **PSA 4**: 2 sales, newest 2026-06-21 at $59
+- **PSA 3**: 4 sales, newest 2026-10-11 at $225
+- **PSA 1**: 12 sales, newest 2026-11-29 at $123
 - **CGC 10**: 1 sale, newest 2026-03-19 at $1,245
 - **CGC 9**: 4 sales, newest 2026-11-29 at $405
 - **CGC 8.5**: 1 sale, newest 2025-12-31 at $100
 - **CGC 8**: 2 sales, newest 2026-07-13 at $269
+- **CGC 7**: 1 sale, newest 2026-11-22 at $110
 - **BGS 8.5**: 1 sale, newest 2026-03-25 at $160
 - **BGS 8**: 2 sales, newest 2026-03-15 at $134
+- **BGS 7.5**: 1 sale, newest 2026-11-24 at $140
+- **CGC 5**: 1 sale, newest 2025-12-27 at $25
+- **CGC 6**: 4 sales, newest 2026-09-11 at $125
+- **CGC 6.5**: 1 sale, newest 2026-11-09 at $238
+- **CGC 7.5**: 3 sales, newest 2026-10-04 at $283
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $50
+- **PSA 1.5**: 1 sale, newest 2026-09-19 at $600
+- **PSA 7.5**: 1 sale, newest 2026-04-29 at $290
+- **SGC 5**: 1 sale, newest 2026-05-20 at $50
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Dialga #16 Reverse Holo
 `dialga-great-encounters-reverse-holo-16` · checked 2026-12-08 · -
