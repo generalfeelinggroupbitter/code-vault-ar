@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 143326 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 143394 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21553,22 +21553,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-02-22 at $110
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Charizard #3/110
-`charizard-legendary-collection-reverse-holo-3` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`charizard-legendary-collection-reverse-holo-3` · checked 2026-12-09 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/e1c71a34-32c2-455b-b04b-8b2cccc45bf6/sold
 
-- **PSA 10**: 8 sales, newest 2026-10-26 at $463,600
-- **PSA 9**: 5 sales, newest 2026-11-30 at $21,350
+- **PSA 10**: 3 sales, newest 2024-05-18 at $15,000
+- **PSA 9**: 3 sales, newest 2025-08-03 at $6,405
 - **PSA 8**: 4 sales, newest 2025-08-22 at $4,880
-- **PSA 7**: 2 sales, newest 2026-11-09 at $8,540
-- **PSA 5**: 1 sale, newest 2026-02-23 at $2,100
-- **PSA 3**: 2 sales, newest 2026-11-30 at $1,530
-- **CGC 10**: 3 sales, newest 2026-08-10 at $27,451
-- **CGC 9**: 1 sale, newest 2026-11-30 at $7,200
+- **PSA 3**: 1 sale, newest 2024-11-08 at $683
+- **CGC 10**: 2 sales, newest 2025-08-03 at $10,492
 - **CGC 8**: 1 sale, newest 2022-03-05 at $1,200
-- **BGS 9.5**: 1 sale, newest 2026-10-26 at $45,140
-- **BGS 9**: 2 sales, newest 2026-02-16 at $6,201
-- **BGS 8.5**: 1 sale, newest 2026-01-26 at $2,928
-- **PSA 1.5**: 1 sale, newest 2026-11-16 at $1,830
-- **PSA 8.5**: 1 sale, newest 2026-06-01 at $9,773
+- **BGS 9.5**: 1 sale, newest 2026-12-06 at $90,100
+- **BGS 9**: 1 sale, newest 2026-12-02 at $14,544
+- **BGS 8.5**: 3 sales, newest 2026-11-26 at $7,800
+- **BGS 6**: 1 sale, newest 2026-12-03 at $2,160
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Charmander #70/110
 `charmander-legendary-collection-reverse-holo-70` · checked 2026-12-04 · Fanatics, Goldin
@@ -34044,13 +34040,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-04 at $99
 
 ## 2022 Pokémon Japanese Star Birth Charizard V #103/100 Alt Art
-`charizard-v-japanese-star-birth-alt-art-103` · checked 2026-12-07 · -
+`charizard-v-japanese-star-birth-alt-art-103` · checked 2026-12-09 · https://alt.xyz/itm/2b9470a4-f97e-41c3-a608-f07de5859899/sold
 > ⚠️ PSA 10 sale of $2,068 on 2026-01-15 is far from the usual $310 (left out of the price)
 
-- **PSA 10**: 19 sales, newest 2026-12-03 at $239
-- **PSA 9**: 4 sales, newest 2026-05-24 at $176
-- **PSA 8**: 2 sales, newest 2026-05-24 at $164
-- **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $218
+- **PSA 10**: 24 sales, newest 2026-12-07 at $301
+- **PSA 9**: 15 sales, newest 2026-12-05 at $180
+- **PSA 8**: 8 sales, newest 2026-12-01 at $112
+- **PSA 7**: 2 sales, newest 2026-11-14 at $111
+- **PSA 6**: 1 sale, newest 2026-11-22 at $77
+- **PSA 5**: 1 sale, newest 2026-10-12 at $92
+- **PSA 1**: 2 sales, newest 2026-11-05 at $155
+- **CGC 10**: 14 sales, newest 2026-11-20 at $205
+- **CGC 9**: 2 sales, newest 2026-10-25 at $101
+- **CGC 8**: 1 sale, newest 2026-05-10 at $156
+- **BGS 10**: 5 sales, newest 2026-10-29 at $276
+- **BGS 9.5**: 12 sales, newest 2026-09-04 at $134
+- **BGS Black Label 10**: 4 sales, newest 2026-11-23 at $2,600
+- **CGC Authentic**: 1 sale, newest 2026-11-30 at $520
+- **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $218
+- **PSA 8.5**: 1 sale, newest 2026-09-12 at $230
 
 ## 2022 Pokémon Japanese Star Birth Charizard VSTAR #015/100 Holo
 `charizard-vstar-japanese-star-birth-holo-015` · checked 2026-12-07 · -
