@@ -3478,3 +3478,11 @@ misty-s-seadra-gym-heroes-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | repla
 dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-09 | machine error: url is not defined
 dark-charizard-team-rocket-test-print-4-16-spectratech | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search
 dark-weezing-team-rocket-unlimited-holo-14 | MACHINE-FAIL | 2026-12-09 | machine error: url is not defined
+lt-surge-s-magneton-gym-heroes-unlimited-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 195 from Alt; pop 47 grades
+lt-surge-s-magneton-gym-heroes-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 146 from Alt; pop 26 grades
+rocket-s-scyther-gym-heroes-unlimited-holo-13 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 204 from Alt; pop 46 grades
+misty-s-seadra-gym-heroes-unlimited-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 136 from Alt; pop 46 grades
+brock-gym-heroes-unlimited-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 120 from Alt; pop 39 grades
+erika-s-vileplume-gym-heroes-unlimited-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 194 from Alt; pop 47 grades
+blaine-s-arcanine-gym-challenge-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 184 from Alt; pop 43 grades
+koga-s-beedrill-gym-challenge-unlimited-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 161 from Alt; pop 42 grades
