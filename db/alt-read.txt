@@ -3919,3 +3919,5 @@ deoxys-ex-emerald-reverse-holo-2 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales 
 deoxys-ex-ex-emerald-holo-93 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 109 from Alt; pop 33 grades
 deoxys-ex-holon-phantoms-holo-3 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 112 from Alt; pop 33 grades
 deoxys-ex-holon-phantoms-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 104 from Alt; pop 35 grades
+deoxys-ex-holon-phantoms-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 116 from Alt; pop 39 grades
+deoxys-ex-holon-phantoms-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 119 from Alt; pop 34 grades
