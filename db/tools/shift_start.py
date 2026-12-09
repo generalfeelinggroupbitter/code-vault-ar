@@ -15,7 +15,7 @@ if s.returncode: print(s.stdout.strip()); sys.exit(s.returncode)
 mine = int(open("/tmp/shift_start").read().split()[0])
 try: lock = int(open("db/SHIFT_LOCK").read().split()[0])
 except Exception: lock = 0
-if lock and lock != mine and time.time() - lock < 57 * 60:
+if lock and lock != mine and time.time() - lock < 50 * 60:
     print("ANOTHER SHIFT IS ALREADY RUNNING (started %s). Do not open Alt. End now: no tab, no log line, nothing to save." % time.strftime("%H:%M", time.localtime(lock)))
     sys.exit(5)
 open("db/SHIFT_LOCK", "w").write("%d\nThe shift that is running started at this time (shift_start.py). One shift at a time.\n" % mine)
