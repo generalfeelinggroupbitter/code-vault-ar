@@ -4039,3 +4039,5 @@ espeon-japanese-neo-discovery-holo-196 | ONEREAD-DONE | 2026-12-10 | replaced 55
 espeon-japanese-the-town-on-no-map-1st-edition-holo-46 | ONEREAD-DONE | 2026-12-10 | replaced 39 sales of the last 12 months with 58 from Alt; pop 32 grades
 espeon-japanese-the-town-on-no-map-holo-46 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 29 from Alt; pop 26 grades
 espeon-neo-discovery-unlimited-holo-1 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 244 from Alt; pop 47 grades
+eternatus-v-shining-fates-shiny-vault-sv121 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 86 from Alt; pop 33 grades
+exeggcute-aquapolis-reverse-holo-77 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 15 from Alt; pop 19 grades

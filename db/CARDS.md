@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 164369 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 164463 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20387,9 +20387,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-22 at $53
 
 ## 2002 Pokémon Aquapolis Reverse Holo Exeggcute #77/165
-`exeggcute-aquapolis-reverse-holo-77` · checked 2026-12-04 · Fanatics
+`exeggcute-aquapolis-reverse-holo-77` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/f027e7ea-ea4c-4dd2-ba04-63f553360d90/sold
 
-- **CGC 9**: 1 sale, newest 2026-12-02 at $140
+- **PSA 10**: 2 sales, newest 2026-04-17 at $473
+- **PSA 9**: 2 sales, newest 2026-09-25 at $247
+- **PSA 7**: 3 sales, newest 2026-11-12 at $140
+- **PSA 6**: 1 sale, newest 2026-01-01 at $32
+- **CGC 10**: 2 sales, newest 2026-10-11 at $565
+- **CGC 9**: 3 sales, newest 2026-12-02 at $140
+- **CGC 8**: 2 sales, newest 2026-11-26 at $160
 
 ## 2002 Pokémon Aquapolis Reverse Holo Exeggutor #12/165
 `exeggutor-aquapolis-reverse-holo-12` · checked 2026-12-04 · Fanatics
@@ -36766,9 +36772,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-24 at $162
 
 ## 2021 Pokémon Shining Fates Eternatus V #SV121/SV122 Shiny Vault Holo
-`eternatus-v-shining-fates-shiny-vault-sv121` · checked 2026-12-06 · eBay (3-year)
+`eternatus-v-shining-fates-shiny-vault-sv121` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/535145c6-9e33-4824-a91f-38036d770fea/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-24 at $77
+- **PSA 10**: 16 sales, newest 2026-12-07 at $75
+- **PSA 9**: 14 sales, newest 2026-12-05 at $33
+- **PSA 8**: 1 sale, newest 2026-03-16 at $9
+- **CGC 10**: 15 sales, newest 2026-12-02 at $19
+- **CGC 9.5**: 1 sale, newest 2026-03-01 at $12
+- **CGC 9**: 16 sales, newest 2026-11-01 at $11
+- **CGC 8.5**: 4 sales, newest 2026-08-02 at $6
+- **CGC 8**: 1 sale, newest 2026-09-13 at $7
+- **BGS 9.5**: 2 sales, newest 2026-03-26 at $3
+- **CGC Pristine 10**: 16 sales, newest 2026-12-03 at $76
 
 ## 2021 Pokémon Shining Fates Falinks V #SV115/SV122 Shiny Vault Holo
 `falinks-v-shining-fates-shiny-vault-sv115` · checked 2026-12-06 · eBay (3-year)
