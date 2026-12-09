@@ -1,21 +1,22 @@
-MINER NOTES (owner, 9 Dec 12:50). One-minute read. Shift = 55 min: work to 53, never past 57.
-Minutes so far: echo $(( ($(date +%s)-$(cat /tmp/shift_start))/60 ))
+MINER NOTES. Read once (1 minute), then work. Shift = 55 minutes; stop work at minute 53.
 
-START: python3 db/tools/shift_start.py
-  ANOTHER SHIFT IS ALREADY RUNNING -> end now, write nothing.  STOP SWITCH IS ON -> go to END.  WAIT -> sleep 60, run again.
-  Otherwise: open ONE Alt tab (preview_start https://alt.xyz/browse; if asked, request_access scope "site"), wait 5 s,
-  run the printed line in javascript_tool. Then LEAVE THE MACHINE ALONE: never restart or reload it (tested: 10/10 cards, 0 Alt rests).
+1. START: python3 db/tools/shift_start.py
+   "ANOTHER SHIFT IS ALREADY RUNNING" -> end now.  "STOP SWITCH IS ON" -> step 4.  "WAIT" -> sleep 60, run again.
+   Otherwise: open ONE Alt tab (preview_start https://alt.xyz/browse; if asked, request_access scope "site"),
+   wait 5 s, run the printed line in javascript_tool.
 
-LOOP every 3 min (sleep 100 max):
-  cvMachine.status(), then: python3 db/tools/beat.py "<that status text>"  (lets the owner see you; if it says STOP NOW, go to END). "WAITING FOR ALT" is normal: keep looping.
-  done >= 8 -> own call: r = await cvMachine.take(8); r.text -> write it EXACTLY to /tmp/batch.txt (cat > ... <<'EOF') ->
-  python3 db/tools/save_batch.py.  NOT PUSHED -> run again.  NOT SAVED -> cvMachine.retake(), take(8) again.  STOP SWITCH -> END.
-  left < 10 -> run shift_start.py and its line again.
-  Stuck 5+ min on anything else (approval, error) -> push-notify the owner what you wait for.
+2. LEAVE THE MACHINE ALONE. Never restart or reload it. "WAITING FOR ALT" is normal.
 
-END (53 min): cvMachine.stop(); take and save the rest (one call each).
-  Each cvMachine.fail -> line in db/alt-read.txt: <id> | MACHINE-FAIL | <date> | <reason>
-  db/shift-log.txt: <start HH:MM> | <end HH:MM> | <min> | <cards saved> | STOPPED BECAUSE: <reason> | Alt rests: <cvMachine.blocked or 0>
-  git add -A db, commit, push. Do NOT close the Alt tab (closing it can close the browser for the next shift).
+3. EVERY 3 MINUTES (sleep 100 max):
+   a. cvMachine.status()  then  python3 db/tools/beat.py "<status>"   (STOP NOW -> step 4)
+   b. done 8+: r = await cvMachine.take(8); r.text  -> write exactly to /tmp/batch.txt -> python3 db/tools/save_batch.py
+      NOT PUSHED -> run again.  NOT SAVED -> cvMachine.retake(), take(8) again.  STOP SWITCH -> step 4.
+   c. left under 10 -> run shift_start.py and its line again.
+   d. stuck 5+ min (approval, error) -> push-notify the owner.
 
-RULES: never guess a card, never remove a sale, never print a card file or batch, read only on Alt (no bid, buy, sign-in, CAPTCHA).
+4. END: cvMachine.stop(); take and save the rest.
+   Each cvMachine.fail -> db/alt-read.txt:  <id> | MACHINE-FAIL | <date> | <reason>
+   db/shift-log.txt:  <start> | <end> | <min> | <cards saved> | STOPPED BECAUSE: <reason> | Alt rests: <cvMachine.blocked or 0>
+   git add -A db, commit, push. Do NOT close the Alt tab.
+
+RULES: never guess a card, never remove a sale, never print a card file or batch. Only read Alt (no bid, buy, sign-in, CAPTCHA).
