@@ -146,3 +146,5 @@ dratini-ex-delta-species-reverse-holo-65 | PSA 8 | $32 | 2026-01-04 | Alt-report
 drowzee-legendary-collection-reverse-holo-73 | PSA 5 | $50 | 2026-01-16 | Alt-reported eBay (auction) | grade median $219 | OPEN
 duskull-ex-crystal-guardians-reverse-holo-51 | PSA 8 | $18 | 2026-01-23 | Alt-reported eBay (auction) | grade median $88 | OPEN
 duskull-ex-crystal-guardians-reverse-holo-51 | PSA 9 | $36 | 2026-01-05 | Alt-reported eBay (auction) | grade median $150 | OPEN
+eevee-legendary-collection-reverse-holo-74 | CGC 9 | $480 | 2026-02-08 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $2,108 | OPEN
+eevee-legendary-collection-reverse-holo-74 | CGC 9 | $455 | 2026-01-11 | Alt-reported eBay (auction) | grade median $2,108 | OPEN

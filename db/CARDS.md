@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 161060 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 161286 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22773,12 +22773,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-08-05 at $170
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Eevee #74/110
-`eevee-legendary-collection-reverse-holo-74` · checked 2026-12-04 · Fanatics, Goldin
+`eevee-legendary-collection-reverse-holo-74` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/be9e2414-2e5f-4dbd-948d-d8c9753e5cd0/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $6,710
-- **PSA 6**: 1 sale, newest 2023-08-04 at $89
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $1,200
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $22,116
+- **PSA 10**: 7 sales, newest 2026-11-19 at $233,872
+- **PSA 9**: 15 sales, newest 2026-11-23 at $6,000
+- **PSA 8**: 15 sales, newest 2026-12-02 at $2,025
+- **PSA 7**: 15 sales, newest 2026-12-06 at $1,000
+- **PSA 6**: 16 sales, newest 2026-12-06 at $900
+- **PSA 5**: 14 sales, newest 2026-11-14 at $850
+- **PSA 4**: 4 sales, newest 2026-11-01 at $660
+- **PSA 3**: 4 sales, newest 2026-11-19 at $600
+- **PSA 2**: 2 sales, newest 2026-02-27 at $260
+- **PSA 1**: 16 sales, newest 2026-11-15 at $372
+- **CGC 10**: 10 sales, newest 2026-12-03 at $8,280
+- **CGC 9**: 10 sales, newest 2026-11-30 at $1,815
+- **CGC 8.5**: 6 sales, newest 2026-11-29 at $1,200
+- **CGC 8**: 4 sales, newest 2026-11-20 at $1,499
+- **CGC 7**: 4 sales, newest 2026-09-18 at $999
+- **BGS 9.5**: 2 sales, newest 2026-07-22 at $5,605
+- **BGS 9**: 3 sales, newest 2026-08-30 at $2,070
+- **BGS 8.5**: 5 sales, newest 2026-10-25 at $1,650
+- **BGS 8**: 4 sales, newest 2026-09-24 at $2,000
+- **BGS 7.5**: 1 sale, newest 2026-11-09 at $1,660
+- **CGC 4.5**: 3 sales, newest 2026-10-10 at $750
+- **CGC 5**: 1 sale, newest 2026-08-08 at $450
+- **CGC 5.5**: 1 sale, newest 2026-10-05 at $899
+- **CGC 6**: 1 sale, newest 2026-09-25 at $641
+- **CGC 6.5**: 2 sales, newest 2026-08-21 at $675
+- **CGC 7.5**: 2 sales, newest 2026-11-11 at $1,500
+- **CGC Pristine 10**: 1 sale, newest 2026-06-17 at $22,116
+- **PSA 8.5**: 4 sales, newest 2026-11-15 at $1,860
+- **TAG 9**: 1 sale, newest 2026-09-04 at $4,417
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Electrode #22/110
 `electrode-legendary-collection-reverse-holo-22` · checked 2026-12-04 · Fanatics, Heritage, Goldin
@@ -39216,13 +39241,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-05 at $71
 
 ## Pokémon SV Black Star Promo #173 Eevee
-`eevee-sv-black-star-promo-173-holo` · checked 2026-12-07 · -
+`eevee-sv-black-star-promo-173-holo` · checked 2026-12-10 · https://alt.xyz/itm/0ece7a27-af46-4f36-8c37-8325c5432b45/sold
 > ⚠️ PSA 10 sale of $410 on 2026-12-02 is far from the usual $100 (left out of the price)
 > ⚠️ PSA 10 sale of $456 on 2026-11-30 is far from the usual $100 (left out of the price)
 
-- **PSA 10**: 8 sales, newest 2026-12-03 at $95
-- **PSA 9**: 1 sale, newest 2026-12-05 at $65
-- **CGC Pristine 10**: 1 sale, newest 2026-11-30 at $82
+- **PSA 10**: 16 sales, newest 2026-12-08 at $475
+- **PSA 9**: 13 sales, newest 2026-12-06 at $85
+- **PSA 8**: 16 sales, newest 2026-12-04 at $45
+- **PSA 7**: 5 sales, newest 2026-05-22 at $72
+- **PSA 6**: 1 sale, newest 2026-02-21 at $41
+- **Factory Sealed**: 11 sales, newest 2026-12-08 at $80
+- **PSA 7.5**: 1 sale, newest 2026-11-26 at $37
+- **PSA 8.5**: 6 sales, newest 2026-10-04 at $53
 
 ## Pokémon SV Black Star Promo #174 Eevee ex
 `eevee-ex-sv-black-star-promo-174-holo` · checked 2026-12-10 · https://alt.xyz/itm/a72ef38e-bad7-4445-95fb-6fddf7860512/sold
