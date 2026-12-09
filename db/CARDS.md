@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 145938 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 146077 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24011,10 +24011,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $6
 
 ## 2004 Pokémon EX Hidden Legends Claydol #2 Holo
-`claydol-ex-hidden-legends-holo-2` · checked 2026-12-06 · eBay
+`claydol-ex-hidden-legends-holo-2` · checked 2026-12-09 · eBay, https://alt.xyz/itm/0d100257-df9c-4345-a6f0-a72f7d24d2e6/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-20 at $1,675
-- **PSA 9**: 1 sale, newest 2026-05-22 at $80
+- **PSA 10**: 12 sales, newest 2026-11-29 at $1,159
+- **PSA 9**: 16 sales, newest 2026-11-26 at $220
+- **PSA 8**: 8 sales, newest 2026-10-08 at $53
+- **PSA 7**: 5 sales, newest 2026-09-08 at $25
+- **PSA 6**: 3 sales, newest 2026-10-02 at $19
+- **CGC 10**: 7 sales, newest 2026-08-30 at $96
+- **CGC 9.5**: 4 sales, newest 2026-10-04 at $70
+- **CGC 9**: 3 sales, newest 2026-11-07 at $60
+- **CGC 8.5**: 3 sales, newest 2026-07-05 at $19
+- **CGC 8**: 4 sales, newest 2026-11-29 at $20
+- **CGC 7**: 1 sale, newest 2026-02-26 at $8
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $14
+- **CGC 7.5**: 1 sale, newest 2026-12-01 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-10-11 at $1,350
 
 ## 2004 Pokémon EX Hidden Legends Dark Celebi #4 Holo
 `dark-celebi-ex-hidden-legends-holo-4` · checked 2026-12-06 · Alt, Heritage
@@ -31200,9 +31212,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-04 at $30
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Holo
-`claydol-great-encounters-holo-15` · checked 2026-12-07 · -
+`claydol-great-encounters-holo-15` · checked 2026-12-09 · https://alt.xyz/itm/ef9d7166-66e9-4c50-bd3b-0994faff0641/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-25 at $500
+- **PSA 10**: 16 sales, newest 2026-11-25 at $500
+- **PSA 9**: 7 sales, newest 2026-10-21 at $80
+- **PSA 7**: 1 sale, newest 2026-08-23 at $11
+- **CGC 10**: 15 sales, newest 2026-11-21 at $30
+- **CGC 9.5**: 15 sales, newest 2026-11-10 at $18
+- **CGC 9**: 9 sales, newest 2026-12-01 at $7
+- **CGC 8.5**: 3 sales, newest 2026-09-23 at $22
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $10
+- **CGC Pristine 10**: 4 sales, newest 2026-10-05 at $115
+- **PSA Authentic**: 2 sales, newest 2026-05-27 at $300
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Reverse Holo
 `claydol-great-encounters-reverse-holo-15` · checked 2026-12-08 · -
