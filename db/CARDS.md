@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 161864 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 161893 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -427,9 +427,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-02 at $110
 
 ## 1995 Pokémon Japanese Topsun Green Back Electrode #101
-`electrode-japanese-topsun-green-back-101` · checked 2026-12-05 · -
+`electrode-japanese-topsun-green-back-101` · checked 2026-12-10 · https://alt.xyz/itm/59598d8f-5c01-436c-beac-8266fbb1eca2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $312
+- **PSA 10**: 2 sales, newest 2026-11-29 at $312
+- **PSA 9**: 5 sales, newest 2026-10-06 at $65
+- **PSA 8**: 1 sale, newest 2026-09-09 at $41
+- **PSA 7**: 1 sale, newest 2026-10-07 at $40
+- **PSA 5**: 1 sale, newest 2026-09-20 at $22
 
 ## 1995 Pokémon Japanese Topsun Green Back Exeggcute #102
 `exeggcute-japanese-topsun-green-back-102` · checked 2026-12-05 · -
@@ -18056,12 +18060,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-14 at $350
 
 ## 2001 Pokémon Japanese The Town on No Map Electrode #036 Holo (Unlimited)
-`electrode-japanese-the-town-on-no-map-holo-36` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`electrode-japanese-the-town-on-no-map-holo-36` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/efb9d4df-bbe5-4256-9306-7c83c045be01/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-15 at $1,500
-- **PSA 9**: 1 sale, newest 2026-11-10 at $221
-- **CGC 8**: 1 sale, newest 2026-11-02 at $72
+- **PSA 10**: 9 sales, newest 2026-11-02 at $850
+- **PSA 9**: 7 sales, newest 2026-11-10 at $221
+- **PSA 8**: 2 sales, newest 2026-04-30 at $145
+- **CGC 10**: 1 sale, newest 2026-01-25 at $120
+- **CGC 8.5**: 1 sale, newest 2026-05-23 at $88
+- **CGC 8**: 2 sales, newest 2026-12-04 at $79
 - **CGC 7.5**: 1 sale, newest 2026-11-08 at $80
+- **CGC Authentic**: 1 sale, newest 2026-07-02 at $51
 
 ## 2001 Pokémon Japanese The Town on No Map Espeon #046 Holo (Unlimited)
 `espeon-japanese-the-town-on-no-map-holo-46` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
