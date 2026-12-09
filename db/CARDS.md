@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 170939 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 171084 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6234,15 +6234,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-05-30 at $14
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Geodude #74
-`geodude-japanese-vending-series-1-74` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`geodude-japanese-vending-series-1-74` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/71dae4ae-b7f2-4b4b-a121-ae08aba3f88c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $1,325
-- **PSA 9**: 1 sale, newest 2026-04-09 at $60
-- **PSA 8**: 1 sale, newest 2026-10-13 at $86
-- **CGC 10**: 1 sale, newest 2026-10-09 at $150
-- **CGC 9**: 2 sales, newest 2026-12-01 at $55
-- **CGC 6**: 1 sale, newest 2026-10-12 at $17
-- **CGC Authentic**: 1 sale, newest 2026-10-31 at $19
+- **PSA 10**: 6 sales, newest 2026-10-24 at $1,700
+- **PSA 9**: 15 sales, newest 2026-11-27 at $114
+- **PSA 8**: 8 sales, newest 2026-11-02 at $35
+- **PSA 7**: 1 sale, newest 2026-04-05 at $15
+- **PSA 1**: 1 sale, newest 2026-03-11 at $30
+- **CGC 10**: 11 sales, newest 2026-11-05 at $200
+- **CGC 9**: 14 sales, newest 2026-11-30 at $55
+- **CGC 8.5**: 1 sale, newest 2026-11-06 at $20
+- **CGC 7**: 1 sale, newest 2026-07-05 at $19
+- **CGC 4**: 1 sale, newest 2026-12-02 at $18
+- **CGC 5**: 2 sales, newest 2026-12-07 at $26
+- **CGC 5.5**: 2 sales, newest 2026-11-29 at $22
+- **CGC 6**: 3 sales, newest 2026-10-11 at $17
+- **CGC 7.5**: 4 sales, newest 2026-11-22 at $23
+- **CGC Authentic**: 4 sales, newest 2026-10-30 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-08-26 at $211
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Golbat #42
 `golbat-japanese-vending-series-1-42` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -25039,11 +25048,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2023-01-27 at $97
 
 ## 2002 Pokémon Skyridge Reverse Holo Gengar #10/165
-`gengar-skyridge-reverse-holo-10` · checked 2026-12-04 · Fanatics, Goldin
+`gengar-skyridge-reverse-holo-10` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/0aebc14a-7e40-41c7-a050-6428c7dbfdfd/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $17,411
-- **PSA 9**: 2 sales, newest 2026-11-23 at $4,320
-- **PSA 8**: 1 sale, newest 2023-07-28 at $156
+- **PSA 10**: 16 sales, newest 2026-12-03 at $14,588
+- **PSA 9**: 15 sales, newest 2026-11-22 at $6,300
+- **PSA 8**: 17 sales, newest 2026-12-02 at $2,750
+- **PSA 7**: 5 sales, newest 2026-11-05 at $1,560
+- **PSA 6**: 4 sales, newest 2026-11-01 at $1,260
+- **PSA 5**: 4 sales, newest 2026-11-08 at $1,110
+- **PSA 3**: 2 sales, newest 2026-12-06 at $613
+- **PSA 1**: 1 sale, newest 2026-03-09 at $400
+- **CGC 10**: 6 sales, newest 2026-11-15 at $3,360
+- **CGC 9.5**: 2 sales, newest 2026-09-16 at $2,499
+- **CGC 8.5**: 1 sale, newest 2026-10-16 at $3,319
+- **CGC 8**: 1 sale, newest 2026-01-11 at $468
+- **CGC 7**: 1 sale, newest 2026-02-16 at $850
+- **BGS 9**: 4 sales, newest 2026-09-28 at $1,900
+- **BGS 8.5**: 3 sales, newest 2026-11-21 at $1,825
+- **BGS 8**: 1 sale, newest 2026-07-19 at $1,500
+- **CGC 6.5**: 1 sale, newest 2026-11-18 at $1,000
 
 ## 2002 Pokémon Skyridge Reverse Holo Golbat #60/165
 `golbat-skyridge-reverse-holo-60` · checked 2026-12-04 · Fanatics, Goldin
