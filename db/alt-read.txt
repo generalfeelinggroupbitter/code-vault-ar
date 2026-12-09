@@ -3469,3 +3469,7 @@ dark-hypno-team-rocket-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced
 team-rockets-mewtwo-ex-sv-black-star-promo-205-holo | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 112 from Alt; pop 24 grades
 mewtwo-ex-ur-japanese-glory-of-team-rocket-130 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 82 from Alt; pop 23 grades
 nidoking-ex-sar-japanese-glory-of-team-rocket-126 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 83 from Alt; pop 21 grades
+blaine-s-moltres-gym-heroes-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 206 from Alt; pop 43 grades
+lt-surge-s-fearow-gym-heroes-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 137 from Alt; pop 31 grades
+erika-s-dragonair-gym-heroes-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 195 from Alt; pop 48 grades
+misty-gym-heroes-1st-edition-holo-18 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 117 from Alt; pop 33 grades
