@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 133420 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 133532 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18825,13 +18825,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-05-13 at $203
 
 ## 2002 Pokémon Aquapolis Holo Ariados #H3/165
-`ariados-aquapolis-holo-h3` · checked 2026-12-04 · Fanatics, Goldin
+`ariados-aquapolis-holo-h3` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/633fe1eb-66d0-4bb8-96a1-bcf08d7d6d52/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $1,588
-- **PSA 9**: 4 sales, newest 2026-11-30 at $276
-- **PSA 8**: 1 sale, newest 2026-02-09 at $45
-- **PSA 5**: 1 sale, newest 2025-09-26 at $33
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,588
+- **PSA 9**: 17 sales, newest 2026-11-29 at $276
+- **PSA 8**: 16 sales, newest 2026-10-29 at $288
+- **PSA 7**: 8 sales, newest 2026-10-15 at $125
+- **PSA 6**: 4 sales, newest 2026-09-17 at $100
+- **PSA 5**: 3 sales, newest 2026-10-23 at $58
 - **PSA 3**: 1 sale, newest 2023-12-22 at $12
+- **CGC 10**: 6 sales, newest 2026-08-23 at $240
+- **CGC 9.5**: 2 sales, newest 2026-06-28 at $89
+- **CGC 9**: 1 sale, newest 2026-08-23 at $126
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $175
+- **CGC 8**: 1 sale, newest 2026-02-15 at $59
+- **CGC 7**: 2 sales, newest 2026-11-25 at $140
+- **BGS 9.5**: 2 sales, newest 2026-04-12 at $304
+- **BGS 6.5**: 1 sale, newest 2026-08-05 at $103
+- **CGC 6.5**: 1 sale, newest 2026-07-05 at $36
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $228
 
 ## 2002 Pokémon Aquapolis Holo Azumarill #H4/165
 `azumarill-aquapolis-holo-h4` · checked 2026-12-04 · Fanatics, Goldin
@@ -32611,9 +32623,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-08-17 at $77
 
 ## 2022 Pokémon Japanese Star Birth Arceus VSTAR #120/100 Hyper Rare
-`arceus-vstar-japanese-star-birth-hyper-rare-120` · checked 2026-12-07 · -
+`arceus-vstar-japanese-star-birth-hyper-rare-120` · checked 2026-12-09 · https://alt.xyz/itm/18c1e1a8-7259-45e0-947e-e74f6f14ae35/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-04 at $50
+- **PSA 10**: 16 sales, newest 2026-12-04 at $50
+- **PSA 9**: 1 sale, newest 2026-05-02 at $23
+- **PSA 8**: 1 sale, newest 2026-07-31 at $20
+- **CGC 10**: 5 sales, newest 2026-11-11 at $40
+- **CGC 9.5**: 2 sales, newest 2026-06-14 at $18
+- **BGS 10**: 1 sale, newest 2026-06-21 at $135
+- **BGS Authentic**: 1 sale, newest 2026-11-29 at $10
+- **BGS Black Label 10**: 1 sale, newest 2026-04-05 at $405
+- **CGC Pristine 10**: 13 sales, newest 2026-11-01 at $31
 
 ## 2022 Pokémon Japanese Star Birth Arceus VSTAR #125/100 Gold UR
 `arceus-vstar-japanese-star-birth-gold-ur-125` · checked 2026-12-07 · -
