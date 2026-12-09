@@ -3917,3 +3917,5 @@ delcatty-ex-ruby-sapphire-reverse-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 
 delibird-japanese-neo-revelation-holo-225 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 91 from Alt; pop 32 grades
 deoxys-ex-emerald-reverse-holo-2 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 73 from Alt; pop 30 grades
 deoxys-ex-ex-emerald-holo-93 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 109 from Alt; pop 33 grades
+deoxys-ex-holon-phantoms-holo-3 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 112 from Alt; pop 33 grades
+deoxys-ex-holon-phantoms-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 104 from Alt; pop 35 grades
