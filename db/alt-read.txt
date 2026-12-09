@@ -4123,3 +4123,5 @@ garchomp-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-504 | ONERE
 garchomp-japanese-diamond-pearl-secret-of-the-lakes-holo-504 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 13 from Alt; pop 6 grades
 garchomp-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ONEREAD-DONE | 2026-12-10 | replaced 58 sales of the last 12 months with 51 from Alt; pop 25 grades
 gardevoir-ex-delta-species-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 93 from Alt; pop 33 grades
+gardevoir-ex-delta-species-reverse-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 82 from Alt; pop 31 grades
+gardevoir-ex-power-keepers-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 83 from Alt; pop 29 grades

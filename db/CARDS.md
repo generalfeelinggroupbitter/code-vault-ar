@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 168941 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 169102 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27707,10 +27707,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-11 at $55
 
 ## 2005 Pokémon EX Delta Species Gardevoir #6 Reverse Holo
-`gardevoir-ex-delta-species-reverse-holo-6` · checked 2026-12-06 · eBay
+`gardevoir-ex-delta-species-reverse-holo-6` · checked 2026-12-10 · eBay, https://alt.xyz/itm/8ae60c95-6e06-4d2c-8f4c-3ef77d92c0dd/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $6,300
-- **CGC 9.5**: 1 sale, newest 2026-03-15 at $211
+- **PSA 10**: 7 sales, newest 2026-11-01 at $6,300
+- **PSA 9**: 16 sales, newest 2026-10-11 at $1,530
+- **PSA 8**: 13 sales, newest 2026-11-21 at $496
+- **PSA 7**: 10 sales, newest 2026-11-30 at $291
+- **PSA 6**: 4 sales, newest 2026-11-18 at $250
+- **PSA 5**: 1 sale, newest 2026-03-24 at $86
+- **PSA 4**: 3 sales, newest 2026-09-29 at $100
+- **PSA 1**: 6 sales, newest 2026-10-01 at $141
+- **CGC 10**: 6 sales, newest 2026-11-04 at $1,370
+- **CGC 9.5**: 4 sales, newest 2026-11-24 at $800
+- **CGC 9**: 2 sales, newest 2026-10-08 at $450
+- **CGC 8.5**: 1 sale, newest 2026-09-19 at $284
+- **CGC 8**: 1 sale, newest 2026-11-27 at $254
+- **BGS 9**: 2 sales, newest 2026-09-16 at $365
+- **CGC 5.5**: 1 sale, newest 2026-07-12 at $54
+- **CGC 7.5**: 2 sales, newest 2026-07-19 at $198
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $91
+- **CGC Pristine 10**: 1 sale, newest 2026-07-07 at $3,500
 
 ## 2005 Pokémon EX Delta Species Golbat #43 Reverse Holo
 `golbat-ex-delta-species-reverse-holo-43` · checked 2026-12-06 · Fanatics
@@ -33209,10 +33225,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-29 at $3,799
 
 ## 2007 Pokémon EX Power Keepers Gardevoir #9 Holo
-`gardevoir-ex-power-keepers-holo-9` · checked 2026-12-08 · Alt
+`gardevoir-ex-power-keepers-holo-9` · checked 2026-12-10 · Alt, https://alt.xyz/itm/3ccfd04c-7585-434c-979c-f856469c5d7c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $2,595
-- **PSA 9**: 1 sale, newest 2026-05-10 at $113
+- **PSA 10**: 16 sales, newest 2026-11-29 at $2,595
+- **PSA 9**: 16 sales, newest 2026-11-27 at $169
+- **PSA 8**: 13 sales, newest 2026-11-01 at $108
+- **PSA 7**: 7 sales, newest 2026-12-05 at $53
+- **PSA 6**: 2 sales, newest 2026-08-09 at $20
+- **PSA 4**: 1 sale, newest 2026-08-28 at $30
+- **PSA 1**: 2 sales, newest 2026-09-20 at $44
+- **CGC 10**: 5 sales, newest 2026-07-26 at $162
+- **CGC 9.5**: 2 sales, newest 2026-03-19 at $73
+- **CGC 9**: 5 sales, newest 2026-10-04 at $68
+- **CGC 8.5**: 6 sales, newest 2026-11-25 at $63
+- **CGC 8**: 1 sale, newest 2026-01-18 at $28
+- **CGC 6.5**: 3 sales, newest 2026-11-11 at $19
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $110
+- **CGC Pristine 10**: 1 sale, newest 2026-05-17 at $737
+- **SGC 8**: 1 sale, newest 2026-11-07 at $60
 
 ## 2007 Pokémon EX Power Keepers Gardevoir #9 Reverse Holo
 `gardevoir-ex-power-keepers-reverse-holo-9` · checked 2026-12-08 · eBay
