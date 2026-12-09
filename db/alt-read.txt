@@ -3667,3 +3667,5 @@ blaziken-ex-emerald-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt s
 blaziken-ex-holon-phantoms-reverse-holo-20 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2006 Pokemon Ex Holon Phantoms Holo Blaziken #20 / 2006 Pokemon Ex Holon Phantoms Holo Blaziken #20 / 2006 Pokemon Ex Holon Phantoms Blaziken #20
 blissey-japanese-diamond-pearl-secret-of-the-lakes-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
 blissey-japanese-the-town-on-no-map-1st-edition-65 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 23 from Alt; pop 12 grades
+blissey-neo-revelation-unlimited-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 102 from Alt; pop 41 grades
+breloom-ex-emerald-reverse-holo-22 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 10 from Alt; pop 12 grades

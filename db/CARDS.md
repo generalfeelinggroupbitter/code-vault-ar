@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 138223 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 138334 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18679,9 +18679,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-30 at $2,160
 
 ## 2001 Pokémon Neo Revelation Unlimited Blissey #2/64 Holo
-`blissey-neo-revelation-unlimited-holo-2` · checked 2026-12-03 · Fanatics
+`blissey-neo-revelation-unlimited-holo-2` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/6ed06e71-363b-4366-bc50-cb98038ea8f2/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-24 at $185
+- **PSA 9**: 9 sales, newest 2026-10-13 at $784
+- **PSA 8**: 14 sales, newest 2026-11-23 at $138
+- **PSA 7**: 13 sales, newest 2026-11-23 at $185
+- **PSA 6**: 12 sales, newest 2026-09-25 at $42
+- **PSA 5**: 3 sales, newest 2026-09-23 at $60
+- **PSA 4**: 2 sales, newest 2026-09-26 at $39
+- **PSA 3**: 1 sale, newest 2026-10-10 at $53
+- **PSA 1**: 5 sales, newest 2026-11-28 at $120
+- **CGC 10**: 5 sales, newest 2026-10-08 at $650
+- **CGC 9.5**: 1 sale, newest 2025-12-30 at $109
+- **CGC 9**: 6 sales, newest 2026-10-08 at $250
+- **CGC 8.5**: 7 sales, newest 2026-11-28 at $160
+- **CGC 8**: 6 sales, newest 2026-11-16 at $80
+- **CGC 7**: 2 sales, newest 2026-10-10 at $59
+- **BGS 9**: 1 sale, newest 2026-09-20 at $167
+- **BGS 8.5**: 1 sale, newest 2026-02-02 at $55
+- **BGS 6.5**: 1 sale, newest 2026-10-24 at $68
+- **CGC 1**: 1 sale, newest 2026-10-18 at $49
+- **CGC 5**: 2 sales, newest 2026-10-19 at $49
+- **CGC 5.5**: 1 sale, newest 2026-08-07 at $39
+- **CGC 6**: 2 sales, newest 2026-10-27 at $67
+- **CGC 7.5**: 6 sales, newest 2026-10-20 at $80
+- **CGC Authentic**: 1 sale, newest 2026-02-06 at $111
 
 ## 2001 Pokémon Neo Revelation Unlimited Celebi #3/64 Holo
 `celebi-neo-revelation-unlimited-holo-3` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/b78e9256-32c4-4a76-ad06-ebe59e59fb8c/sold
@@ -25265,9 +25287,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-15 at $250
 
 ## 2005 Pokémon EX Emerald Breloom #22 Reverse Holo
-`breloom-ex-emerald-reverse-holo-22` · checked 2026-12-08 · eBay
+`breloom-ex-emerald-reverse-holo-22` · checked 2026-12-09 · eBay, https://alt.xyz/itm/eacd1a29-9685-4a76-a601-b2c167306156/sold
 
 - **PSA 9**: 1 sale, newest 2024-05-01 at $55
+- **CGC 10**: 4 sales, newest 2026-11-19 at $323
+- **CGC 9**: 2 sales, newest 2026-10-18 at $126
+- **CGC 8**: 2 sales, newest 2026-07-08 at $37
+- **CGC 7**: 1 sale, newest 2026-08-30 at $38
+- **BGS 9**: 1 sale, newest 2026-02-22 at $170
 
 ## 2005 Pokémon EX Emerald Cacturne ex #91 Holo
 `cacturne-ex-ex-emerald-holo-91` · checked 2026-12-08 · eBay
