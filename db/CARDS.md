@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 161593 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 161671 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -114,9 +114,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-09-13 at $36
 
 ## 1995 Pokémon Japanese Topsun Blue Back Electabuzz (no number)
-`electabuzz-japanese-topsun-blue-back` · checked 2026-12-05 · -
+`electabuzz-japanese-topsun-blue-back` · checked 2026-12-10 · https://alt.xyz/itm/d47db6a9-7e07-4b01-9a9b-021046b65cae/sold
 
-- **PSA 10**: 1 sale, newest 2024-03-12 at $2,000
+- **PSA 10**: 3 sales, newest 2026-12-05 at $1,936
+- **PSA 9**: 2 sales, newest 2026-10-10 at $191
+- **PSA 8**: 3 sales, newest 2026-09-30 at $79
+- **PSA 7**: 3 sales, newest 2026-10-26 at $40
+- **PSA 6**: 1 sale, newest 2026-11-03 at $49
+- **PSA 5**: 1 sale, newest 2026-03-27 at $30
 
 ## 1995 Pokémon Japanese Topsun Blue Back Exeggcute #102
 `exeggcute-japanese-topsun-blue-back-102` · checked 2026-12-05 · -
@@ -6654,15 +6659,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-02-13 at $13
 
 ## 1998 Pokémon Japanese Vending Series 2 Electabuzz #125
-`electabuzz-japanese-vending-series-2-125` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`electabuzz-japanese-vending-series-2-125` · checked 2026-12-10 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/2a1d2b8c-e4ba-4270-8d79-d35a0a20b37a/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-23 at $930
-- **PSA 9**: 2 sales, newest 2026-04-12 at $70
-- **PSA 8**: 2 sales, newest 2026-11-19 at $76
-- **CGC 10**: 1 sale, newest 2026-11-30 at $432
-- **CGC 9.5**: 1 sale, newest 2026-10-19 at $67
-- **CGC 7.5**: 1 sale, newest 2026-10-19 at $28
-- **CGC Pristine 10**: 1 sale, newest 2026-11-30 at $432
+- **PSA 10**: 16 sales, newest 2026-11-29 at $710
+- **PSA 9**: 15 sales, newest 2026-11-15 at $189
+- **PSA 8**: 16 sales, newest 2026-12-01 at $61
+- **PSA 5**: 1 sale, newest 2026-12-03 at $36
+- **PSA 4**: 1 sale, newest 2026-03-03 at $25
+- **PSA 2**: 1 sale, newest 2026-10-27 at $41
+- **CGC 10**: 5 sales, newest 2026-11-08 at $250
+- **CGC 9.5**: 4 sales, newest 2026-10-18 at $67
+- **CGC 9**: 9 sales, newest 2026-10-21 at $80
+- **CGC 8.5**: 2 sales, newest 2026-06-23 at $49
+- **CGC 8**: 1 sale, newest 2026-11-22 at $29
+- **CGC 7**: 1 sale, newest 2026-08-09 at $16
+- **BGS 9**: 1 sale, newest 2026-04-22 at $60
+- **BGS 8**: 1 sale, newest 2026-07-12 at $58
+- **CGC 2.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 3**: 1 sale, newest 2026-12-07 at $5
+- **CGC 4**: 2 sales, newest 2026-11-29 at $22
+- **CGC 6**: 1 sale, newest 2026-12-06 at $16
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $28
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $24
+- **CGC Pristine 10**: 6 sales, newest 2026-11-29 at $432
 
 ## 1998 Pokémon Japanese Vending Series 2 Grimer #088
 `grimer-japanese-vending-series-2-88` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
