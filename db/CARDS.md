@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172206 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172238 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20630,9 +20630,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-09 at $33
 
 ## 2002 Pokémon Aquapolis Reverse Holo Gloom #49/165
-`gloom-aquapolis-reverse-holo-49` · checked 2026-12-04 · Fanatics
+`gloom-aquapolis-reverse-holo-49` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/0ceedf59-f488-4358-a652-77bed7dfda0b/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-23 at $74
+- **PSA 10**: 1 sale, newest 2026-09-27 at $8,700
+- **PSA 9**: 3 sales, newest 2026-07-12 at $275
+- **PSA 8**: 2 sales, newest 2026-09-30 at $255
+- **PSA 7**: 1 sale, newest 2026-08-22 at $180
+- **PSA 6**: 1 sale, newest 2026-04-26 at $48
+- **CGC 9**: 4 sales, newest 2026-09-28 at $180
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $106
+- **CGC 8**: 1 sale, newest 2026-11-22 at $74
 
 ## 2002 Pokémon Aquapolis Reverse Holo Grimer #79/165
 `grimer-aquapolis-reverse-holo-79` · checked 2026-12-04 · Fanatics
@@ -31185,9 +31192,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-31 at $1,300
 
 ## 2006 Pokémon EX Holon Phantoms Gloom #42 Reverse Holo
-`gloom-ex-holon-phantoms-reverse-holo-42` · checked 2026-12-07 · eBay
+`gloom-ex-holon-phantoms-reverse-holo-42` · checked 2026-12-10 · eBay, https://alt.xyz/itm/6b2a9535-fa4e-48d7-9e2c-932f163f5787/sold
 
-- **PSA 10**: 1 sale, newest 2024-07-07 at $300
+- **PSA 10**: 2 sales, newest 2025-12-10 at $800
+- **PSA 9**: 9 sales, newest 2026-12-07 at $225
+- **PSA 8**: 1 sale, newest 2025-12-26 at $46
+- **CGC 10**: 4 sales, newest 2026-11-19 at $299
+- **CGC 9**: 3 sales, newest 2026-09-13 at $43
+- **CGC 6.5**: 1 sale, newest 2026-03-03 at $35
 
 ## 2006 Pokémon EX Holon Phantoms Golduck #43 Reverse Holo
 `golduck-ex-holon-phantoms-reverse-holo-43` · checked 2026-12-07 · eBay, Fanatics
