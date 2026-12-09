@@ -1,6 +1,11 @@
 let src = require("fs").readFileSync("db/tools/alt_machine.js", "utf8"); src = src.slice(src.indexOf("  // 9 Dec 01:15"), src.indexOf("  let frame"));
 eval(src.replace(/^\s*const /gm, "var "));
 const T = [
+ ["dark-charizard-team-rocket-1st-edition-holo-4","2000 Pokemon Rocket 1st Edition Holo Dark Charizard #4",1],   // 9 Dec 09:31: Alt calls Team Rocket just "Rocket"
+ ["dark-weezing-team-rocket-unlimited-holo-14","2000 Pokemon Rocket Holo Dark Weezing #14",1],
+ ["dark-weezing-team-rocket-unlimited-holo-14","2000 Pokemon Rocket 1st Edition Holo Dark Weezing #14",0],
+ ["mewtwo-ex-ur-japanese-glory-of-team-rocket-130","2025 Pokemon Japanese Glory of Team Rocket Ultra Rare Team Rocket's Mewtwo ex #130",1],
+ ["nidoking-ex-sar-japanese-glory-of-team-rocket-126","2025 Pokemon Japanese Glory of Team Rocket Special Art Rare Team Rocket's Nidoking ex #126",1],
  ["meganium-expedition-reverse-holo-53","2002 Pokemon Expedition Reverse Holo Meganium #53",1],
  ["dragonite-expedition-reverse-holo-9","2002 Pokemon Expedition Reverse Holofoil Dragonite #9",1],
  ["dragonite-expedition-reverse-holo-9","2002 Pokemon Expedition Holo Dragonite #9",0],
