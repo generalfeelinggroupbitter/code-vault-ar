@@ -3655,3 +3655,15 @@ blissey-aquapolis-holo-h6 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the 
 blissey-ex-ex-unseen-forces-holo-101 | ONEREAD-DONE | 2026-12-09 | replaced 27 sales of the last 12 months with 80 from Alt; pop 33 grades
 blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 12 from Alt; pop 4 grades
 blissey-japanese-neo-revelation-holo-242 | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 121 from Alt; pop 34 grades
+aggron-ex-power-keepers-reverse-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+arceus-vstar-japanese-star-birth-gold-ur-125 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+baltoy-ex-power-keepers-reverse-holo-44 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+beedrill-ex-firered-leafgreen-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Beedrill #1 / 2004 Pokemon TCG Ex Firered & Leafgreen Beedrill Reverse #1 / 2004 Pokemon Ex Fire Red and Leaf Green Holo Beedrill #1
+bellossom-japanese-wind-from-the-sea-holo-20 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blastoise-ex-ex-firered-leafgreen-holo-104 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blastoise-japanese-diamond-pearl-shining-darkness-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blaziken-ex-emerald-holo-1 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blaziken-ex-holon-phantoms-reverse-holo-20 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2006 Pokemon Ex Holon Phantoms Holo Blaziken #20 / 2006 Pokemon Ex Holon Phantoms Holo Blaziken #20 / 2006 Pokemon Ex Holon Phantoms Blaziken #20
+blissey-japanese-diamond-pearl-secret-of-the-lakes-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+blissey-japanese-the-town-on-no-map-1st-edition-65 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 23 from Alt; pop 12 grades

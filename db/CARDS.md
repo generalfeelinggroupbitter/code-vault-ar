@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 138203 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 138223 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17279,10 +17279,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-06-25 at $62
 
 ## 2001 Pokémon Japanese The Town on No Map Blissey #065 1st Edition
-`blissey-japanese-the-town-on-no-map-1st-edition-65` · checked 2026-12-04 · Fanatics Collect
+`blissey-japanese-the-town-on-no-map-1st-edition-65` · checked 2026-12-09 · Fanatics Collect, https://alt.xyz/itm/04d0d67d-44e4-4803-aab2-692d904d8621/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $335
-- **PSA 9**: 1 sale, newest 2026-11-20 at $59
+- **PSA 10**: 9 sales, newest 2026-11-20 at $335
+- **PSA 9**: 8 sales, newest 2026-11-20 at $59
+- **PSA 8**: 2 sales, newest 2026-10-11 at $40
+- **PSA 7**: 1 sale, newest 2026-07-06 at $50
+- **CGC 9**: 1 sale, newest 2026-11-07 at $50
+- **CGC 8.5**: 1 sale, newest 2026-05-17 at $32
+- **CGC 8**: 1 sale, newest 2026-02-25 at $11
 
 ## 2001 Pokémon Japanese The Town on No Map Cubone #050 (Unlimited)
 `cubone-japanese-the-town-on-no-map-50` · checked 2026-12-04 · eBay (3-year)
