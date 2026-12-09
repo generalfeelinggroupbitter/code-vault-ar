@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 135828 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 135916 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20585,13 +20585,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-09-29 at $915
 
 ## 2002 Pokémon Japanese Wind from the Sea Bellossom #020 Holo 1st Edition
-`bellossom-japanese-wind-from-the-sea-1st-edition-holo-20` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`bellossom-japanese-wind-from-the-sea-1st-edition-holo-20` · checked 2026-12-09 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/e83b9bac-b85f-41aa-9daf-fde71d483347/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $1,049
-- **PSA 8**: 1 sale, newest 2026-12-02 at $98
-- **PSA 6**: 1 sale, newest 2026-12-02 at $85
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $86
-- **CGC 6.5**: 1 sale, newest 2026-11-02 at $53
+- **PSA 10**: 16 sales, newest 2026-12-01 at $1,049
+- **PSA 9**: 14 sales, newest 2026-10-25 at $214
+- **PSA 8**: 5 sales, newest 2026-12-02 at $98
+- **PSA 7**: 2 sales, newest 2026-09-14 at $100
+- **PSA 6**: 3 sales, newest 2026-12-02 at $85
+- **PSA 5**: 1 sale, newest 2026-03-08 at $40
+- **PSA 2**: 2 sales, newest 2026-07-25 at $105
+- **CGC 10**: 1 sale, newest 2026-09-02 at $167
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $86
+- **CGC 8**: 1 sale, newest 2026-09-23 at $80
+- **BGS 9.5**: 1 sale, newest 2026-02-24 at $200
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $53
+- **CGC Authentic**: 1 sale, newest 2026-03-30 at $52
+- **CGC Pristine 10**: 2 sales, newest 2026-01-26 at $100
 
 ## 2002 Pokémon Japanese Wind from the Sea Entei #027 Holo (Unlimited)
 `entei-japanese-wind-from-the-sea-holo-27` · checked 2026-12-04 · eBay (3-year)
@@ -27357,9 +27366,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-05-09 at $145
 
 ## 2006 Pokémon EX Legend Maker Bellsprout #49 Reverse Holo
-`bellsprout-ex-legend-maker-reverse-holo-49` · checked 2026-12-06 · eBay, Heritage
+`bellsprout-ex-legend-maker-reverse-holo-49` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/ae8c34e9-e3da-4fcb-92c5-b9a6ecd15acd/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2024-06-03 at $110
+- **PSA 10**: 4 sales, newest 2026-10-25 at $7,500
+- **PSA 9**: 8 sales, newest 2026-11-04 at $335
+- **PSA 8**: 8 sales, newest 2026-11-11 at $120
+- **PSA 7**: 3 sales, newest 2026-11-29 at $100
+- **PSA 6**: 2 sales, newest 2026-11-29 at $30
+- **PSA 5**: 1 sale, newest 2026-06-07 at $35
+- **CGC 10**: 5 sales, newest 2026-10-11 at $394
+- **CGC 9.5**: 3 sales, newest 2026-06-21 at $59
+- **CGC 9**: 3 sales, newest 2026-09-06 at $38
+- **BGS 9**: 1 sale, newest 2026-11-25 at $81
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $18
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $17
+- **CGC Pristine 10**: 3 sales, newest 2026-09-07 at $464
 
 ## 2006 Pokémon EX Legend Maker Cascoon #30 Reverse Holo
 `cascoon-ex-legend-maker-reverse-holo-30` · checked 2026-12-06 · eBay, Heritage
