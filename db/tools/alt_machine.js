@@ -84,7 +84,7 @@
     const pp = [...pop].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return name(co, parseFloat(gn)) + ":" + n; });
     return { title: doc.title.replace(/ \| Alt$/, ""), sales: out.size, rows: Object.entries(grp).map(([k, v]) => k + "=" + v.join(",")).concat(pp.length ? ["POP=" + pp.join(",")] : []).join(";") }; };
   M._match = (name, id, n) => matches(name, { id }, want(id, n || ""));   // for testing
-  M.status = () => (M.running ? "RUNNING" : "STOPPED") + " | done " + M.done.length + " | failed " + M.fail.length + " | left " + M.queue.length + (M.now ? " | now " + M.now : "") + (M.fail.length ? " | last fail: " + M.fail[M.fail.length - 1].id + " (" + M.fail[M.fail.length - 1].why + ")" : "");
+  M.status = () => (M.waitUntil > Date.now() ? "WAITING FOR ALT (" + Math.ceil((M.waitUntil - Date.now()) / 60000) + " min, normal: Alt is resting; do NOT restart) | " : "") + (M.running ? "RUNNING" : "STOPPED") + " | done " + M.done.length + " | failed " + M.fail.length + " | left " + M.queue.length + (M.now ? " | now " + M.now : "") + (M.fail.length ? " | last fail: " + M.fail[M.fail.length - 1].id + " (" + M.fail[M.fail.length - 1].why + ")" : "");
   M.stop = () => { M.queue = []; return M.status(); };
   M.retake = () => { M.done.unshift(...(M.last || [])); M.last = []; return M.status(); };   // 9 Dec: a batch that didn't save can be taken again
   M.take = async (n = 10) => { const part = M.done.splice(0, n), json = JSON.stringify(part); M.last = part;
@@ -103,12 +103,12 @@
           else for (const q of [c.n || c.q, c.q, c.q.replace(/ h?\d+$/, "")].filter((x, k, a) => x && a.indexOf(x) === k)) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
               const url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
-              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { for (const w of [60000, 120000, 180000]) { M.blocked = (M.blocked || 0) + 1; await sleep(w); if (await load(url, (d) => hitsOf(d).length > 0, 25000)) break; } } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
+              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { for (const w of [60000, 120000, 180000]) { M.blocked = (M.blocked || 0) + 1; M.waitUntil = Date.now() + w; await sleep(w); M.waitUntil = 0; if (await load(url, (d) => hitsOf(d).length > 0, 25000)) break; } } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
             await sleep(2500);   // let every result's name arrive before matching
             let allHits = hitsOf(frame.contentDocument);
             // 10:55: a resting Alt can also show OTHER results (football cards, the last search's card): none share a word with this card, so wait and search again
             const junk = (h) => h.length && !h.some(([, nm]) => wn.words.some((w) => (nm || "").toLowerCase().includes(w)));
-            for (const w of [60000, 120000, 180000]) { if (!junk(allHits)) break; M.blocked = (M.blocked || 0) + 1; await sleep(w); await load(url, (d) => hitsOf(d).length > 0, 25000); await sleep(2500); allHits = hitsOf(frame.contentDocument); } seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
+            for (const w of [60000, 120000, 180000]) { if (!junk(allHits)) break; M.blocked = (M.blocked || 0) + 1; M.waitUntil = Date.now() + w; await sleep(w); M.waitUntil = 0; await load(url, (d) => hitsOf(d).length > 0, 25000); await sleep(2500); allHits = hitsOf(frame.contentDocument); } seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
           if (!cands.length) { if (!seen.length && !c.again) { c.again = 1; M.queue.push(c); await sleep(30000); continue; }   // Alt showed nothing: it was resting, so try this card again at the end
             M.fail.push({ id: c.id, why: "no exact match in Alt search; Alt showed: " + (seen.join(" / ") || "nothing") }); await sleep(6000); continue; }

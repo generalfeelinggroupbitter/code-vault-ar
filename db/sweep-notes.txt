@@ -19,6 +19,10 @@ END (at 53 minutes):
         Add your line to db/shift-log.txt:  <start HH:MM> | <end HH:MM> | <minutes> | <cards saved> | STOPPED BECAUSE: <reason>
         git add -A db, commit, push, close the tab, end.
 
+ALT RESTS: after many searches Alt shows nothing or wrong cards for a few minutes. The machine waits it out by itself (status says
+WAITING FOR ALT). That is normal: NEVER restart or reload the machine for it, just keep looping. Only if status has not changed for 10+ minutes
+AND it does not say WAITING, run cvMachine.status() once more, then tell the owner in the shift log.
+
 RULES: last 12 months of Alt sales only, 16 newest per grade (the save step does this). Never remove a sale; strays are listed for the owner.
 Never guess a card: no match = MACHINE-FAIL. Never print a card file or a batch text. Read only on Alt: never bid, buy, sign in or pass a CAPTCHA.
 Older notes: db/sweep-notes-archive.txt (do not read them).
