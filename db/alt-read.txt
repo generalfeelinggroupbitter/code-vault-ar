@@ -3653,3 +3653,5 @@ blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307 | ONEREAD-D
 blaziken-japanese-diamond-pearl-moonlit-pursuit-holo-307 | ONEREAD-DONE | 2026-12-09 | replaced 21 sales of the last 12 months with 24 from Alt; pop 8 grades
 blissey-aquapolis-holo-h6 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 85 from Alt; pop 35 grades
 blissey-ex-ex-unseen-forces-holo-101 | ONEREAD-DONE | 2026-12-09 | replaced 27 sales of the last 12 months with 80 from Alt; pop 33 grades
+blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 12 from Alt; pop 4 grades
+blissey-japanese-neo-revelation-holo-242 | ONEREAD-DONE | 2026-12-09 | replaced 18 sales of the last 12 months with 121 from Alt; pop 34 grades

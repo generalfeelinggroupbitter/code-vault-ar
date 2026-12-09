@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 138089 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 138203 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -14388,16 +14388,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-03-12 at $35
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Blissey #242 Holo
-`blissey-japanese-neo-revelation-holo-242` · checked 2026-12-05 · -
+`blissey-japanese-neo-revelation-holo-242` · checked 2026-12-09 · https://alt.xyz/itm/91a9e51f-6219-4c70-a532-a9d71e0d7f4a/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-15 at $579
-- **PSA 9**: 5 sales, newest 2026-11-17 at $113
-- **PSA 8**: 1 sale, newest 2026-10-03 at $58
-- **CGC 10**: 4 sales, newest 2026-05-17 at $250
+- **PSA 10**: 21 sales, newest 2026-11-15 at $579
+- **PSA 9**: 15 sales, newest 2026-11-23 at $119
+- **PSA 8**: 15 sales, newest 2026-11-22 at $37
+- **PSA 7**: 9 sales, newest 2026-10-23 at $51
+- **PSA 6**: 4 sales, newest 2026-10-10 at $43
+- **PSA 3**: 1 sale, newest 2026-05-19 at $21
+- **CGC 10**: 11 sales, newest 2026-11-11 at $175
 - **CGC 9.5**: 1 sale, newest 2026-11-04 at $115
-- **CGC 9**: 4 sales, newest 2026-11-30 at $51
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $65
-- **BGS 9.5**: 1 sale, newest 2026-11-15 at $169
+- **CGC 9**: 8 sales, newest 2026-11-30 at $58
+- **CGC 8.5**: 14 sales, newest 2026-11-11 at $41
+- **CGC 8**: 8 sales, newest 2026-12-03 at $55
+- **CGC 7**: 1 sale, newest 2026-11-22 at $23
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $169
+- **CGC 6**: 1 sale, newest 2026-06-05 at $14
+- **CGC 6.5**: 4 sales, newest 2026-11-02 at $55
+- **CGC 7.5**: 4 sales, newest 2026-12-02 at $25
+- **CGC Authentic**: 7 sales, newest 2026-10-04 at $28
+- **CGC Pristine 10**: 1 sale, newest 2026-09-16 at $416
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Crobat #169 Holo
 `crobat-japanese-neo-revelation-holo-169` · checked 2026-12-05 · -
@@ -29829,9 +29839,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $67
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Blissey #128 1st Edition Holo
-`blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128` · checked 2026-12-07 · -
+`blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128` · checked 2026-12-09 · https://alt.xyz/itm/c09173d4-dac5-47c5-bb94-5540b844aa64/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-23 at $678
+- **PSA 10**: 9 sales, newest 2026-11-01 at $435
+- **PSA 9**: 3 sales, newest 2026-11-01 at $109
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Blissey Holo
 `blissey-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
