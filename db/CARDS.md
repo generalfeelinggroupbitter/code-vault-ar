@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 170412 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 170453 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18808,15 +18808,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-22 at $348
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Gengar #47 Holo
-`gengar-japanese-web-1st-edition-holo-47` · checked 2026-12-05 · -
+`gengar-japanese-web-1st-edition-holo-47` · checked 2026-12-10 · https://alt.xyz/itm/0c2b1e56-99ff-4956-83ac-2f2072a1085b/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-02 at $27,100
-- **PSA 9**: 7 sales, newest 2026-12-01 at $9,101
-- **PSA 8**: 8 sales, newest 2026-10-27 at $12,275
-- **PSA 7**: 3 sales, newest 2026-03-06 at $4,900
+- **PSA 10**: 21 sales, newest 2026-12-02 at $27,100
+- **PSA 9**: 13 sales, newest 2026-12-01 at $9,101
+- **PSA 8**: 7 sales, newest 2026-10-27 at $12,275
+- **PSA 7**: 5 sales, newest 2026-04-02 at $3,750
 - PSA 6: *none found*
 - **PSA 5**: 2 sales, newest 2026-11-21 at $4,030
+- **BGS 10**: 1 sale, newest 2025-12-21 at $7,500
+- **BGS 9.5**: 2 sales, newest 2026-10-24 at $12,500
+- **BGS 8**: 1 sale, newest 2026-01-08 at $3,257
 - **BGS Pristine 10**: 1 sale, newest 2025-04-17 at $6,562
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $44,326
+- **PSA 8.5**: 1 sale, newest 2026-10-04 at $11,000
+- **TAG 10**: 1 sale, newest 2026-10-15 at $30,000
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Machamp #48 Holo
 `machamp-japanese-web-1st-edition-holo-48` · checked 2026-12-05 · -
@@ -18878,14 +18884,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-30 at $285
 
 ## 2001 Pokémon Japanese Web Series Gengar #47 Holo
-`gengar-japanese-web-holo-47` · checked 2026-12-05 · -
+`gengar-japanese-web-holo-47` · checked 2026-12-10 · https://alt.xyz/itm/c85f5ea2-62ec-4788-baf3-6c476d80e1cd/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $23,125
-- **PSA 9**: 1 sale, newest 2023-12-10 at $700
-- **PSA 8**: 5 sales, newest 2026-10-26 at $10,500
-- **PSA 7**: 1 sale, newest 2026-10-15 at $8,875
-- **PSA 6**: 2 sales, newest 2026-07-09 at $5,049
-- **PSA 5**: 1 sale, newest 2025-02-06 at $600
+- **PSA 10**: 18 sales, newest 2026-12-03 at $23,125
+- **PSA 9**: 8 sales, newest 2026-11-18 at $7,600
+- **PSA 8**: 4 sales, newest 2026-09-23 at $8,000
+- **PSA 7**: 1 sale, newest 2026-08-19 at $5,950
+- **PSA 6**: 3 sales, newest 2026-07-09 at $5,599
+- **PSA 5**: 3 sales, newest 2026-10-29 at $5,405
+- **PSA 4**: 1 sale, newest 2026-07-29 at $3,650
 
 ## 2001 Pokémon Japanese Web Series Machamp #48 Holo
 `machamp-japanese-web-holo-48` · checked 2026-12-05 · -

@@ -4141,3 +4141,5 @@ gengar-japanese-mysterious-mountains-1st-edition-43 | ONEREAD-DONE | 2026-12-10 
 gengar-japanese-mysterious-mountains-holo-44 | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 35 from Alt; pop 33 grades
 gengar-japanese-vending-masaki-promo-94-holo | ONEREAD-DONE | 2026-12-10 | replaced 24 sales of the last 12 months with 183 from Alt; pop 44 grades
 gengar-japanese-vstar-universe-holo-048 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 175 from Alt; pop 30 grades
+gengar-japanese-web-1st-edition-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 43 from Alt; pop 29 grades
+gengar-japanese-web-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 32 from Alt; pop 24 grades
