@@ -4172,3 +4172,5 @@ gengar-japanese-mysterious-mountains-43 | MACHINE-FAIL | 2026-12-10 | no exact m
 gengar-japanese-topsun-blue-back-94 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 geodude-ex-legend-maker-reverse-holo-53 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 glalie-ex-emerald-reverse-holo-13 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+glalie-ex-power-keepers-reverse-holo-30 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 9 from Alt; pop 14 grades
+glameow-great-encounters-reverse-holo-68 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 6 from Alt; pop 14 grades

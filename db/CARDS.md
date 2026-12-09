@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 172195 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 172206 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33602,9 +33602,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-11 at $50
 
 ## 2007 Pokémon EX Power Keepers Glalie #30 Reverse Holo
-`glalie-ex-power-keepers-reverse-holo-30` · checked 2026-12-08 · eBay
+`glalie-ex-power-keepers-reverse-holo-30` · checked 2026-12-10 · eBay, https://alt.xyz/itm/a1150485-128e-49bd-8754-ad25c9dd0b17/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-05 at $285
+- **CGC 10**: 5 sales, newest 2026-08-12 at $90
+- **CGC 9.5**: 1 sale, newest 2026-08-10 at $60
+- **CGC 9**: 2 sales, newest 2026-10-20 at $75
+- **CGC 8.5**: 1 sale, newest 2026-03-20 at $34
 
 ## 2007 Pokémon EX Power Keepers Jolteon Gold Star #101 Holo
 `jolteon-gold-star-ex-power-keepers-holo-101` · checked 2026-12-06 · Goldin, eBay, Fanatics, Heritage
@@ -34921,9 +34924,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-15 at $17
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Glameow #68 Reverse Holo
-`glameow-great-encounters-reverse-holo-68` · checked 2026-12-07 · -
+`glameow-great-encounters-reverse-holo-68` · checked 2026-12-10 · https://alt.xyz/itm/d6022856-49cc-4898-99af-54a860e07e18/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-23 at $662
+- **PSA 10**: 3 sales, newest 2026-10-23 at $662
+- **CGC 10**: 1 sale, newest 2026-04-10 at $71
+- **CGC 9.5**: 1 sale, newest 2026-07-06 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-03-09 at $110
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Houndoom #18 Reverse Holo
 `houndoom-great-encounters-reverse-holo-18` · checked 2026-12-08 · -
