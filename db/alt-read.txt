@@ -3838,3 +3838,5 @@ dark-donphan-japanese-neo-destiny-holo-232 | ONEREAD-DONE | 2026-12-09 | replace
 dark-donphan-neo-destiny-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 63 from Alt; pop 31 grades
 dark-dragonair-japanese-rocket-148 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 110 from Alt; pop 32 grades
 dark-dragonair-legendary-collection-reverse-holo-38 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 178 from Alt; pop 46 grades
+dark-dragonite-ex-team-rocket-returns-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 180 from Alt; pop 40 grades
+dark-dragonite-japanese-rocket-149-holo | ONEREAD-DONE | 2026-12-09 | replaced 102 sales of the last 12 months with 295 from Alt; pop 50 grades
