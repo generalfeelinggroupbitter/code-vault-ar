@@ -10,6 +10,12 @@
  "not": [],
  "sales": [
   {
+   "d": "2026-09-09",
+   "g": "CGC 4",
+   "usd": 5000,
+   "v": "Verified private sale"
+  },
+  {
    "d": "2026-03-28",
    "g": "CGC AU",
    "usd": 3500,
@@ -28,7 +34,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-09",
  "why": "vault",
  "certs": {
   "1833556": "TAG 4"

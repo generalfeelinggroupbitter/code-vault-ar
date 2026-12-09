@@ -35,7 +35,7 @@
   }
 
   /* Hand-set prices for one-off cards (owner, 7 Dec 2026). */
-  const HAND_SET = [{ re: /(?=.*disco)(?=.*charizard)(?=.*test print)|6089193004/i, grade: "CGC AU", usd: 23100, note: "Set by the owner: the CGC Pristine 10 sold for $300,000 (Oct 2026) and only 13 copies are graded by CGC in total, so about 1/13 of it: roughly $23,100. An estimate, not a sale. The two older CGC AU sales ($11,250 and $18,500, Mar and Apr 2026) are over 6 months old." }];
+  const HAND_SET = [{ re: /(?=.*venusaur)(?=.*(disco|8-bit))(?=.*test print)|1833556/i, grade: "TAG 4", usd: 5000, note: "Set by the owner (9 Dec 2026): what he paid, $5,000 in a private sale about three months ago (listed as CGC 4). TAG calls the Disco holo pattern \"8-bit\". A CGC 7.5 sold for $3,650 on eBay, 22 Nov 2026." }, { re: /(?=.*disco)(?=.*charizard)(?=.*test print)|6089193004/i, grade: "CGC AU", usd: 23100, note: "Set by the owner: the CGC Pristine 10 sold for $300,000 (Oct 2026) and only 13 copies are graded by CGC in total, so about 1/13 of it: roughly $23,100. An estimate, not a sale. The two older CGC AU sales ($11,250 and $18,500, Mar and Apr 2026) are over 6 months old." }];
   function of(d, upTo) {   // upTo (YYYY-MM-DD): the market as it stood on that day
     if (!d) return null;
     const G = String(d.grader || "").trim(), me = (G + " " + (d.grade || "")).trim().toLowerCase(), my = num(d.grade), ref = upTo ? time(upTo) + DAY : Date.now();

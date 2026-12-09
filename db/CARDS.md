@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 127662 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 127664 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34038,7 +34038,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-06 at $125
 
 ## Venusaur 15/102 "8-Bit" Holo Test Print, Base Set "Ghost Shadowless" (1999)
-`venusaur-8-bit-holo-test-print-15` · checked 2026-12-03 · Goldin, Heritage, eBay
+`venusaur-8-bit-holo-test-print-15` · checked 2026-12-09 · Goldin, Heritage, eBay
 
 - PSA 10: *none found*
 - PSA 9: *none found*
@@ -34046,11 +34046,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - PSA 7: *none found*
 - PSA 6: *none found*
 - PSA 5: *none found*
+- **CGC 4**: 1 sale, newest 2026-09-09 at $5,000
 - **CGC 5.5**: 1 sale, newest 2023-04-21 at $6,562
 - **CGC AU**: 1 sale, newest 2026-03-28 at $3,500
 
 ## Venusaur 15/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
-`venusaur-disco-holo-test-print-15` · checked 2026-12-08 · Alt, eBay (3-year), Goldin, Heritage, https://alt.xyz/itm/94ffe2eb-2ffe-46ca-9401-ad7b6a4af6c5/external
+`venusaur-disco-holo-test-print-15` · checked 2026-12-09 · Alt, eBay (3-year), Goldin, Heritage, https://alt.xyz/itm/94ffe2eb-2ffe-46ca-9401-ad7b6a4af6c5/external
 
 - PSA 10: *none found*
 - PSA 9: *none found*
@@ -34065,6 +34066,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-03-19 at $23,600
 - **CGC 8**: 3 sales, newest 2026-04-28 at $8,999
 - Raw: *none found*
+- **CGC 4**: 1 sale, newest 2026-09-09 at $5,000
 - **CGC 5.5**: 1 sale, newest 2023-04-21 at $6,562
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $3,650
 - **CGC Authentic**: 1 sale, newest 2026-03-28 at $3,500
