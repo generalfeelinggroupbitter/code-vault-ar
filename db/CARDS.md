@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 158069 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 158242 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26509,17 +26509,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-30 at $4,080
 
 ## 2005 Pokémon EX Delta Species Ditto Pikachu #39 Reverse Holo
-`ditto-pikachu-ex-delta-species-reverse-holo-39` · checked 2026-12-06 · eBay
+`ditto-pikachu-ex-delta-species-reverse-holo-39` · checked 2026-12-10 · eBay, https://alt.xyz/itm/ea063fbb-3ea8-44c1-bf2f-9c01cffb3b81/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $11,700
-- **PSA 9**: 1 sale, newest 2025-12-23 at $455
+- **PSA 10**: 9 sales, newest 2026-11-19 at $13,800
+- **PSA 9**: 16 sales, newest 2026-12-03 at $1,800
+- **PSA 8**: 14 sales, newest 2026-11-29 at $918
+- **PSA 7**: 10 sales, newest 2026-11-22 at $511
+- **PSA 6**: 6 sales, newest 2026-11-08 at $519
+- **PSA 5**: 4 sales, newest 2026-11-06 at $333
+- **PSA 4**: 1 sale, newest 2026-08-09 at $159
+- **PSA 1**: 8 sales, newest 2026-10-15 at $531
+- **CGC 10**: 5 sales, newest 2026-09-27 at $3,350
+- **CGC 9.5**: 3 sales, newest 2026-05-31 at $1,050
+- **CGC 9**: 3 sales, newest 2026-10-17 at $1,200
+- **CGC 8.5**: 2 sales, newest 2026-07-20 at $700
+- **CGC 8**: 1 sale, newest 2026-06-07 at $331
+- **CGC 7**: 2 sales, newest 2026-06-11 at $281
+- **BGS 9.5**: 2 sales, newest 2026-09-17 at $5,520
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $350
+- **PSA 8.5**: 1 sale, newest 2026-08-09 at $990
 
 ## 2005 Pokémon EX Delta Species Ditto Pikachu #63 Reverse Holo
-`ditto-pikachu-ex-delta-species-reverse-holo-63` · checked 2026-12-06 · Fanatics, eBay
+`ditto-pikachu-ex-delta-species-reverse-holo-63` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/d7fd839e-567b-4fb7-ae0d-782fdf9ee862/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $16,800
-- **PSA 9**: 1 sale, newest 2026-11-23 at $2,520
-- **PSA 7**: 1 sale, newest 2026-07-09 at $510
+- **PSA 10**: 12 sales, newest 2026-11-15 at $16,800
+- **PSA 9**: 15 sales, newest 2026-12-03 at $1,452
+- **PSA 8**: 16 sales, newest 2026-12-04 at $700
+- **PSA 7**: 14 sales, newest 2026-11-26 at $484
+- **PSA 5**: 4 sales, newest 2026-10-20 at $310
+- **PSA 4**: 1 sale, newest 2026-08-31 at $150
+- **PSA 1**: 5 sales, newest 2026-12-05 at $358
+- **CGC 10**: 4 sales, newest 2026-11-28 at $2,000
+- **CGC 9**: 7 sales, newest 2026-10-25 at $1,300
+- **CGC 8.5**: 5 sales, newest 2026-06-07 at $660
+- **BGS 9.5**: 3 sales, newest 2026-08-30 at $5,280
+- **BGS 8.5**: 1 sale, newest 2026-11-04 at $1,051
+- **BGS 8**: 1 sale, newest 2026-12-02 at $447
+- **CGC 4.5**: 1 sale, newest 2026-11-14 at $250
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $17,400
 
 ## 2005 Pokémon EX Delta Species Ditto Squirtle #40 Reverse Holo
 `ditto-squirtle-ex-delta-species-reverse-holo-40` · checked 2026-12-06 · eBay

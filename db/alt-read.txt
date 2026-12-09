@@ -3939,3 +3939,5 @@ dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-1
 diglett-ex-crystal-guardians-reverse-holo-50 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 52 from Alt; pop 26 grades
 ditto-ex-delta-species-reverse-holo-35 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 69 from Alt; pop 33 grades
 ditto-japanese-vending-series-2-132 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 45 from Alt; pop 27 grades
+ditto-pikachu-ex-delta-species-reverse-holo-39 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 88 from Alt; pop 33 grades
+ditto-pikachu-ex-delta-species-reverse-holo-63 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 90 from Alt; pop 33 grades
