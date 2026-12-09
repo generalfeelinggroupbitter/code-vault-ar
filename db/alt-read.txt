@@ -3787,3 +3787,5 @@ cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo | ONEREAD
 crobat-ex-delta-species-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 106 from Alt; pop 32 grades
 crobat-ex-delta-species-reverse-holo-2 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 52 from Alt; pop 28 grades
 crobat-japanese-mysterious-mountains-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-09 | replaced 14 sales of the last 12 months with 29 from Alt; pop 28 grades
+crobat-japanese-mysterious-mountains-holo-90 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 9 from Alt; pop 24 grades
+crobat-japanese-neo-revelation-holo-169 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 98 from Alt; pop 35 grades
