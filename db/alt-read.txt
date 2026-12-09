@@ -4029,3 +4029,5 @@ erika-s-dragonair-japanese-leaders-stadium-148-holo | ONEREAD-DONE | 2026-12-10 
 erika-s-venusaur-japanese-challenge-from-the-darkness-3-holo | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 267 from Alt; pop 45 grades
 erika-s-vileplume-japanese-leaders-stadium-45-holo | ONEREAD-DONE | 2026-12-10 | replaced 25 sales of the last 12 months with 89 from Alt; pop 30 grades
 espeon-ex-delta-species-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 127 from Alt; pop 37 grades
+espeon-ex-delta-species-reverse-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 127 from Alt; pop 39 grades
+espeon-ex-ex-unseen-forces-holo-102 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 189 from Alt; pop 45 grades
