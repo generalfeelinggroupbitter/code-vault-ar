@@ -4192,3 +4192,5 @@ golem-expedition-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the l
 golem-japanese-split-earth-1st-edition-holo-89 | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 44 from Alt; pop 32 grades
 golem-japanese-split-earth-holo-89 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 14 from Alt; pop 21 grades
 golem-japanese-vending-masaki-promo-76-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 94 from Alt; pop 23 grades
+graveler-ex-legend-maker-reverse-holo-34 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 48 from Alt; pop 22 grades
+graveler-japanese-vending-series-3-75 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 76 from Alt; pop 23 grades
