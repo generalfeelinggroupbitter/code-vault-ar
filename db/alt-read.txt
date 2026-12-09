@@ -3937,3 +3937,5 @@ dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo | ONEREAD-DONE | 2026-12-10
 dialga-lv-x-great-encounters-105-holo | ONEREAD-DONE | 2026-12-10 | replaced 64 sales of the last 12 months with 73 from Alt; pop 31 grades
 dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 28 from Alt; pop 15 grades
 diglett-ex-crystal-guardians-reverse-holo-50 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 52 from Alt; pop 26 grades
+ditto-ex-delta-species-reverse-holo-35 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 69 from Alt; pop 33 grades
+ditto-japanese-vending-series-2-132 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 45 from Alt; pop 27 grades
