@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 149033 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 149230 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5029,10 +5029,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-03-08 at $375
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Charmeleon #5
-`dark-charmeleon-japanese-rocket-5` · checked 2026-12-04 · Goldin, Fanatics Collect
+`dark-charmeleon-japanese-rocket-5` · checked 2026-12-09 · Goldin, Fanatics Collect, https://alt.xyz/itm/87c04a81-ff69-49ac-9e13-515af4e9effd/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-17 at $625
-- **PSA 9**: 1 sale, newest 2026-11-23 at $256
+- **PSA 10**: 16 sales, newest 2026-12-01 at $455
+- **PSA 9**: 16 sales, newest 2026-12-06 at $51
+- **PSA 8**: 16 sales, newest 2026-11-05 at $40
+- **PSA 7**: 10 sales, newest 2026-12-03 at $62
+- **PSA 6**: 5 sales, newest 2026-10-23 at $25
+- **PSA 5**: 1 sale, newest 2026-05-12 at $10
+- **PSA 4**: 1 sale, newest 2026-06-26 at $7
+- **PSA 1**: 1 sale, newest 2026-02-27 at $50
+- **CGC 10**: 8 sales, newest 2026-09-15 at $100
+- **CGC 9.5**: 5 sales, newest 2026-11-22 at $32
+- **CGC 9**: 14 sales, newest 2026-12-01 at $28
+- **CGC 8.5**: 9 sales, newest 2026-11-29 at $26
+- **CGC 8**: 3 sales, newest 2026-10-26 at $8
+- **CGC 7**: 1 sale, newest 2026-09-23 at $18
+- **CGC 6**: 1 sale, newest 2026-10-25 at $19
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $13
+- **CGC Authentic**: 6 sales, newest 2026-10-18 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-09-18 at $400
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Dragonair #148
 `dark-dragonair-japanese-rocket-148` · checked 2026-12-04 · Goldin, Fanatics Collect
@@ -17106,10 +17122,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-08 at $110
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Crobat #169 Holo
-`dark-crobat-japanese-neo-destiny-holo-169` · checked 2026-12-05 · -
+`dark-crobat-japanese-neo-destiny-holo-169` · checked 2026-12-09 · https://alt.xyz/itm/53a9ea00-0b19-4e56-855e-61430ee21eea/sold
 
-- **PSA 10**: 18 sales, newest 2026-09-23 at $525
-- **PSA 9**: 11 sales, newest 2026-11-02 at $104
+- **PSA 10**: 24 sales, newest 2026-11-22 at $344
+- **PSA 9**: 15 sales, newest 2026-12-03 at $70
+- **PSA 8**: 16 sales, newest 2026-11-29 at $43
+- **PSA 7**: 5 sales, newest 2026-06-04 at $29
+- **PSA 6**: 2 sales, newest 2026-10-02 at $35
+- **PSA 5**: 1 sale, newest 2026-03-02 at $25
+- **PSA 4**: 1 sale, newest 2025-12-18 at $35
+- **CGC 10**: 11 sales, newest 2026-11-04 at $230
+- **CGC 9.5**: 3 sales, newest 2026-12-01 at $125
+- **CGC 9**: 12 sales, newest 2026-11-30 at $47
+- **CGC 8.5**: 8 sales, newest 2026-11-13 at $45
+- **CGC 8**: 5 sales, newest 2026-10-30 at $68
+- **BGS 9.5**: 1 sale, newest 2026-04-15 at $225
+- **BGS 9**: 2 sales, newest 2026-07-19 at $38
+- **BGS 8.5**: 5 sales, newest 2026-10-04 at $46
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $29
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $19
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Donphan #232 Holo
 `dark-donphan-japanese-neo-destiny-holo-232` · checked 2026-12-05 · -

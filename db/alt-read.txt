@@ -3830,3 +3830,5 @@ crystal-lugia-aquapolis-holo-149 | MACHINE-FAIL | 2026-12-09 | no exact match in
 crystal-nidoking-aquapolis-holo-150 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2003 Pokemon Aquapolis Holo Nidoking #150 (x3)
 dark-charizard-japanese-web-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 35 from Alt; pop 16 grades
 dark-charizard-japanese-web-holo-42 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 27 from Alt; pop 26 grades
+dark-charmeleon-japanese-rocket-5 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 117 from Alt; pop 37 grades
+dark-crobat-japanese-neo-destiny-holo-169 | ONEREAD-DONE | 2026-12-09 | replaced 20 sales of the last 12 months with 104 from Alt; pop 34 grades
