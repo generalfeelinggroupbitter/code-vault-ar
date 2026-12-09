@@ -126,6 +126,11 @@
             const junk = (h) => h.length && !h.some(([, nm]) => /pok[eé]mon/i.test(nm || ""));
             for (const w of [60000, 120000]) { if (!junk(allHits)) break; M.blocked = (M.blocked || 0) + 1; M.saw = sees(); M.waitUntil = Date.now() + w; await sleep(w); M.waitUntil = 0; newFrame(); await load(url, (d) => hitsOf(d).length > 0, 25000); await sleep(2500); allHits = hitsOf(frame.contentDocument); } seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
+          // 15:45: if EVERY wording came back empty, Alt itself was blank (the 14:41 shift failed 16 cards that were found this morning
+          // with "Alt showed: nothing"). Wait one minute with a fresh frame and try the short wording once more before calling it a miss.
+          if (!cands.length && !seen.length && !c.url) { M.blocked = (M.blocked || 0) + 1; M.saw = sees(); M.waitUntil = Date.now() + 60000; await sleep(60000); M.waitUntil = 0; newFrame();
+            url = "/browse?query=" + encodeURIComponent(short) + "&soldListings=true&sortBy=newest_first";
+            if (await load(url, (d) => hitsOf(d).length > 0, 15000)) { await sleep(2500); const h2 = hitsOf(frame.contentDocument); seen = h2.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = h2.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); } }
           if (!cands.length) {   // 14:05 (owner): no retries at the end of the line; every miss goes on the fail list and the manager works that list once all cards are done
             M.fail.push({ id: c.id, why: "no exact match in Alt search; Alt showed: " + (seen.join(" / ") || "nothing") }); await sleep(6000); continue; }
           let best = null, bestUrl = "", bestName = "";
