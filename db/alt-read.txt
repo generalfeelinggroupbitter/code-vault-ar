@@ -3429,7 +3429,6 @@ muk-japanese-fossil-89-holo | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of t
 raichu-fossil-unlimited-holo-14 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 266 from Alt; pop 52 grades
 gyarados-base-set-2-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 193 from Alt; pop 49 grades
 zapdos-base-set-2-holo-20 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 195 from Alt; pop 35 grades
-mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | MACHINE-FAIL | 2026-12-09 | thin read (4 sales): not saved
 blastoise-base-set-2-holo-2 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed only Base Set (not Base Set 2) Blastoise #2
 mewtwo-base-set-2-holo-10 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 251 from Alt; pop 36 grades
 nidoking-base-set-2-holo-11 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 201 from Alt; pop 37 grades
