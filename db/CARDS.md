@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 168851 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 168941 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27686,11 +27686,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-18 at $84
 
 ## 2005 Pokémon EX Delta Species Gardevoir #6 Holo
-`gardevoir-ex-delta-species-holo-6` · checked 2026-12-06 · eBay
+`gardevoir-ex-delta-species-holo-6` · checked 2026-12-10 · eBay, https://alt.xyz/itm/d46a4bdc-2d9c-46dd-a3d8-cf6501a5128f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $3,120
-- **PSA 9**: 3 sales, newest 2026-02-05 at $130
-- **PSA 7**: 1 sale, newest 2025-09-18 at $95
+- **PSA 10**: 13 sales, newest 2026-12-01 at $2,999
+- **PSA 9**: 16 sales, newest 2026-11-29 at $295
+- **PSA 8**: 16 sales, newest 2026-12-02 at $150
+- **PSA 7**: 7 sales, newest 2026-09-07 at $82
+- **PSA 6**: 5 sales, newest 2026-10-28 at $68
+- **PSA 5**: 3 sales, newest 2026-09-19 at $73
+- **PSA 4**: 3 sales, newest 2026-10-20 at $125
+- **PSA 2**: 1 sale, newest 2026-08-06 at $45
+- **PSA 1**: 1 sale, newest 2026-09-28 at $150
+- **CGC 10**: 8 sales, newest 2026-09-20 at $492
+- **CGC 9**: 10 sales, newest 2026-10-21 at $259
+- **CGC 8.5**: 4 sales, newest 2026-11-11 at $119
+- **CGC 8**: 3 sales, newest 2026-10-04 at $126
+- **BGS 9**: 1 sale, newest 2026-12-03 at $197
+- **BGS 8.5**: 1 sale, newest 2026-12-05 at $145
+- **CGC 6**: 2 sales, newest 2026-09-13 at $62
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $55
 
 ## 2005 Pokémon EX Delta Species Gardevoir #6 Reverse Holo
 `gardevoir-ex-delta-species-reverse-holo-6` · checked 2026-12-06 · eBay
