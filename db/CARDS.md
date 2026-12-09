@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 154034 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 154403 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5502,25 +5502,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-12 at $150
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Slowbro #80 Holo
-`dark-slowbro-japanese-rocket-80-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt
+`dark-slowbro-japanese-rocket-80-holo` · checked 2026-12-10 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/b403106a-e9cd-482e-b324-cf6ed70fb449/sold
 
-- **PSA 10**: 5 sales, newest 2025-01-03 at $183
-- **PSA 9**: 6 sales, newest 2026-12-02 at $200
-- **PSA 8**: 3 sales, newest 2026-12-01 at $115
-- **PSA 7**: 1 sale, newest 2026-11-16 at $41
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 10**: 20 sales, newest 2026-11-23 at $885
+- **PSA 9**: 16 sales, newest 2026-12-04 at $119
+- **PSA 8**: 14 sales, newest 2026-12-01 at $115
+- **PSA 7**: 15 sales, newest 2026-12-03 at $39
+- **PSA 6**: 14 sales, newest 2026-11-19 at $60
+- **PSA 5**: 15 sales, newest 2026-11-23 at $31
+- **PSA 4**: 3 sales, newest 2026-05-09 at $32
+- **PSA 3**: 1 sale, newest 2026-09-20 at $24
 - PSA 2: *none found*
-- **PSA 1**: 1 sale, newest 2026-11-16 at $52
-- **CGC 10**: 1 sale, newest 2026-12-01 at $255
-- **CGC 8.5**: 1 sale, newest 2026-11-29 at $61
+- **PSA 1**: 9 sales, newest 2026-11-15 at $52
+- **CGC 10**: 15 sales, newest 2026-12-01 at $255
+- **CGC 9.5**: 3 sales, newest 2026-01-18 at $55
+- **CGC 9**: 16 sales, newest 2026-11-25 at $87
+- **CGC 8.5**: 16 sales, newest 2026-12-08 at $60
+- **CGC 8**: 16 sales, newest 2026-12-03 at $67
+- **CGC 7**: 3 sales, newest 2026-09-13 at $40
+- **BGS 9.5**: 5 sales, newest 2026-05-31 at $198
+- **BGS 9**: 2 sales, newest 2026-11-13 at $104
+- **BGS 8.5**: 2 sales, newest 2026-05-27 at $40
+- **BGS 8**: 1 sale, newest 2026-02-01 at $37
 - Raw: *none found*
-- **CGC 5.5**: 1 sale, newest 2026-04-13 at $49
-- **CGC 6.5**: 1 sale, newest 2026-12-02 at $26
-- **CGC 7.5**: 1 sale, newest 2026-11-29 at $24
-- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $550
+- **BGS 3**: 1 sale, newest 2025-12-10 at $30
+- **CGC 4.5**: 2 sales, newest 2026-11-18 at $28
+- **CGC 5**: 4 sales, newest 2026-10-29 at $34
+- **CGC 5.5**: 2 sales, newest 2026-04-12 at $49
+- **CGC 6**: 3 sales, newest 2026-11-15 at $50
+- **CGC 6.5**: 5 sales, newest 2026-12-02 at $26
+- **CGC 7.5**: 7 sales, newest 2026-11-29 at $24
+- **CGC Authentic**: 5 sales, newest 2026-11-15 at $17
+- **CGC Pristine 10**: 6 sales, newest 2026-11-19 at $550
+- **SGC 8.5**: 2 sales, newest 2026-08-03 at $60
+- **SGC 9**: 1 sale, newest 2026-06-02 at $67
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Vileplume #45 Holo
 `dark-vileplume-japanese-rocket-45-holo` · checked 2026-12-04 · Goldin, Fanatics Collect, Alt
@@ -22413,11 +22428,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 5 sales, newest 2026-11-05 at $2,025
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Slowbro #8/110
-`dark-slowbro-legendary-collection-reverse-holo-8` · checked 2026-12-04 · Fanatics, Goldin
+`dark-slowbro-legendary-collection-reverse-holo-8` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/422361e7-a91b-443d-8f1b-479be6e87ac7/sold
 
-- **PSA 9**: 1 sale, newest 2026-06-18 at $878
-- **PSA 8**: 1 sale, newest 2026-05-25 at $397
-- **CGC 9**: 1 sale, newest 2026-11-30 at $432
+- **PSA 10**: 15 sales, newest 2026-11-21 at $8,600
+- **PSA 9**: 14 sales, newest 2026-11-30 at $1,650
+- **PSA 8**: 14 sales, newest 2026-12-03 at $850
+- **PSA 7**: 14 sales, newest 2026-11-25 at $640
+- **PSA 6**: 15 sales, newest 2026-12-06 at $357
+- **PSA 5**: 15 sales, newest 2026-12-05 at $365
+- **PSA 3**: 3 sales, newest 2026-09-19 at $160
+- **PSA 2**: 1 sale, newest 2026-07-07 at $98
+- **PSA 1**: 10 sales, newest 2026-12-01 at $350
+- **CGC 10**: 7 sales, newest 2026-11-12 at $1,128
+- **CGC 9.5**: 3 sales, newest 2026-08-11 at $903
+- **CGC 9**: 10 sales, newest 2026-11-30 at $830
+- **CGC 8.5**: 8 sales, newest 2026-12-06 at $635
+- **CGC 8**: 6 sales, newest 2026-10-25 at $780
+- **CGC 7**: 3 sales, newest 2026-09-18 at $359
+- **BGS 9.5**: 1 sale, newest 2026-11-08 at $3,900
+- **BGS 9**: 11 sales, newest 2026-12-02 at $1,225
+- **BGS 8.5**: 5 sales, newest 2026-07-05 at $510
+- **BGS 7.5**: 1 sale, newest 2026-11-12 at $456
+- **CGC 5**: 1 sale, newest 2026-10-18 at $550
+- **CGC 5.5**: 2 sales, newest 2026-11-22 at $300
+- **CGC 6**: 2 sales, newest 2026-10-18 at $372
+- **CGC 6.5**: 1 sale, newest 2026-10-10 at $599
+- **CGC 7.5**: 5 sales, newest 2026-07-11 at $325
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $252
+- **PSA 8.5**: 1 sale, newest 2026-02-21 at $365
+- **PSA Authentic**: 1 sale, newest 2026-01-10 at $610
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Dark Vaporeon #9/110
 `dark-vaporeon-legendary-collection-reverse-holo-9` · checked 2026-12-04 · Fanatics, Heritage, Goldin
