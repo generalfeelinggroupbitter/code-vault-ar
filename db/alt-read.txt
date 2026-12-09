@@ -3446,3 +3446,11 @@ dark-alakazam-team-rocket-unlimited-holo-1 | ONEREAD-DONE | 2026-12-09 | replace
 dark-dragonite-team-rocket-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 314 from Alt; pop 50 grades
 here-comes-team-rocket-team-rocket-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-09 | replaced 6 sales of the last 12 months with 157 from Alt; pop 35 grades
 dark-charizard-team-rocket-unlimited-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 12 sales of the last 12 months with 405 from Alt; pop 58 grades
+dark-raichu-team-rocket-1st-edition-holo-83 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 259 from Alt; pop 48 grades
+team-rockets-nidoking-ex-destined-rivals-special-illustration-rare-233 | ONEREAD-DONE | 2026-12-09 | replaced 35 sales of the last 12 months with 162 from Alt; pop 32 grades
+mewtwo-ex-sar-japanese-glory-of-team-rocket-125 | ONEREAD-DONE | 2026-12-09 | replaced 7 sales of the last 12 months with 115 from Alt; pop 29 grades
+team-rockets-crobat-ex-destined-rivals-special-illustration-rare-234 | ONEREAD-DONE | 2026-12-09 | replaced 26 sales of the last 12 months with 139 from Alt; pop 27 grades
+moltres-ex-sar-japanese-glory-of-team-rocket-124 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 89 from Alt; pop 24 grades
+dark-raichu-team-rocket-unlimited-holo-83 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 244 from Alt; pop 48 grades
+here-comes-team-rocket-japanese-rocket-holo | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 86 from Alt; pop 39 grades
+meowth-ar-japanese-glory-of-team-rocket-109 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 190 from Alt; pop 29 grades
