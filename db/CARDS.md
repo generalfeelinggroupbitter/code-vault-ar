@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 173210 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 173489 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37322,11 +37322,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-18 at $50
 
 ## 2019 Pokémon Hidden Fates Greninja GX #SV56/SV94 Shiny Vault Holo
-`greninja-gx-hidden-fates-shiny-vault-sv56` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`greninja-gx-hidden-fates-shiny-vault-sv56` · checked 2026-12-10 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/e2b0e161-68be-4b65-bc9c-b77f86e2a104/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-16 at $198
-- **PSA 9**: 2 sales, newest 2026-11-16 at $70
-- **CGC Pristine 10**: 1 sale, newest 2026-11-02 at $252
+- **PSA 10**: 18 sales, newest 2026-12-08 at $215
+- **PSA 9**: 15 sales, newest 2026-12-08 at $88
+- **PSA 8**: 11 sales, newest 2026-09-03 at $85
+- **PSA 6**: 1 sale, newest 2026-02-20 at $39
+- **CGC 10**: 15 sales, newest 2026-11-05 at $129
+- **CGC 9.5**: 4 sales, newest 2026-09-03 at $125
+- **CGC 9**: 16 sales, newest 2026-09-20 at $94
+- **CGC 8.5**: 2 sales, newest 2026-11-23 at $46
+- **CGC 8**: 1 sale, newest 2026-06-19 at $75
+- **BGS 10**: 2 sales, newest 2026-09-02 at $420
+- **BGS 9.5**: 7 sales, newest 2026-05-18 at $200
+- **BGS 9**: 1 sale, newest 2026-03-22 at $62
+- **BGS 8**: 1 sale, newest 2026-05-05 at $57
+- **BGS Black Label 10**: 2 sales, newest 2026-06-21 at $6,300
+- **CGC Authentic**: 1 sale, newest 2026-11-19 at $300
+- **CGC Pristine 10**: 15 sales, newest 2026-12-02 at $200
+- **SGC 10**: 1 sale, newest 2026-07-26 at $89
 
 ## 2019 Pokémon Hidden Fates Ho-Oh GX #SV50/SV94 Shiny Vault Holo
 `ho-oh-gx-hidden-fates-shiny-vault-sv50` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
@@ -41099,10 +41113,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-04 at $76
 
 ## Pokémon SV Black Star Promo #132 Greninja ex
-`greninja-ex-sv-black-star-promo-132-holo` · checked 2026-12-07 · -
+`greninja-ex-sv-black-star-promo-132-holo` · checked 2026-12-10 · https://alt.xyz/itm/213ddd74-7bdd-44dc-be8c-400601310545/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-05 at $350
-- **PSA 9**: 2 sales, newest 2026-12-05 at $76
+- **PSA 10**: 16 sales, newest 2026-12-08 at $300
+- **PSA 9**: 15 sales, newest 2026-12-08 at $75
+- **PSA 8**: 16 sales, newest 2026-11-13 at $80
+- **PSA 7**: 9 sales, newest 2026-12-02 at $63
+- **PSA 6**: 5 sales, newest 2026-02-07 at $43
+- **PSA 5**: 1 sale, newest 2026-09-26 at $35
+- **PSA 1**: 1 sale, newest 2026-02-09 at $90
+- **CGC 10**: 15 sales, newest 2026-12-06 at $103
+- **CGC 9.5**: 16 sales, newest 2026-10-21 at $103
+- **CGC 9**: 15 sales, newest 2026-12-02 at $71
+- **CGC 8.5**: 16 sales, newest 2026-10-25 at $70
+- **CGC 8**: 10 sales, newest 2026-11-18 at $55
+- **BGS 9.5**: 7 sales, newest 2026-10-04 at $230
+- **BGS 9**: 5 sales, newest 2026-11-14 at $52
+- **BGS 8.5**: 4 sales, newest 2026-11-29 at $60
+- **BGS 8**: 2 sales, newest 2026-11-06 at $52
+- **BGS 6**: 1 sale, newest 2026-11-07 at $41
+- **BGS 7.5**: 1 sale, newest 2026-11-06 at $45
+- **CGC 7.5**: 3 sales, newest 2026-06-14 at $110
+- **CGC Authentic**: 6 sales, newest 2026-11-24 at $46
+- **CGC Pristine 10**: 15 sales, newest 2026-12-04 at $385
+- **PSA 8.5**: 2 sales, newest 2026-03-17 at $72
 
 ## Pokémon SV Black Star Promo #154 Indeedee
 `indeedee-sv-black-star-promo-154-holo` · checked 2026-12-07 · -

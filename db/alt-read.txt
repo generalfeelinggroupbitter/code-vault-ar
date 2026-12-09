@@ -4194,3 +4194,5 @@ golem-japanese-split-earth-holo-89 | ONEREAD-DONE | 2026-12-10 | replaced 7 sale
 golem-japanese-vending-masaki-promo-76-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 94 from Alt; pop 23 grades
 graveler-ex-legend-maker-reverse-holo-34 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 48 from Alt; pop 22 grades
 graveler-japanese-vending-series-3-75 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 76 from Alt; pop 23 grades
+greninja-ex-sv-black-star-promo-132-holo | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 181 from Alt; pop 34 grades
+greninja-gx-hidden-fates-shiny-vault-sv56 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 110 from Alt; pop 31 grades
