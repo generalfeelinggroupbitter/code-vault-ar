@@ -23,91 +23,145 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-09",
  "sales": [
   {
    "d": "2026-11-27",
    "g": "PSA 10",
-   "usd": 3250.0,
-   "v": "Alt (auction)"
-  },
-  {
-   "d": "2026-11-23",
-   "g": "PSA 10",
-   "usd": 3240.0,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-11-23",
-   "g": "PSA 10",
-   "usd": 3120.0,
-   "v": "Fanatics Collect (auction)"
+   "usd": 3250,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-22",
    "g": "PSA 10",
-   "usd": 3240.0,
-   "v": "Alt (auction)"
+   "usd": 3240,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-11-22",
    "g": "PSA 10",
-   "usd": 3120.0,
-   "v": "Alt (auction)"
+   "usd": 3120,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 910,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-03",
    "g": "PSA 10",
-   "usd": 3651.0,
-   "v": "eBay (auction)"
+   "usd": 3651,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-03",
    "g": "PSA 10",
-   "usd": 3550.0,
-   "v": "eBay (auction)"
+   "usd": 3550,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-10",
    "g": "PSA 10",
-   "usd": 4803.64,
-   "v": "eBay (auction)"
+   "usd": 4804,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 3955,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "CGC 8.5",
+   "usd": 1050,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 8",
+   "usd": 1077,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 4082,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 9",
+   "usd": 1139,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 10",
+   "usd": 3554,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 10",
+   "usd": 3200,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-08-08",
    "g": "PSA 10",
-   "usd": 3018.0,
-   "v": "eBay (auction)"
+   "usd": 3650,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-08-02",
+   "d": "2026-08-08",
    "g": "PSA 10",
-   "usd": 3400.0,
-   "v": "eBay (auction)"
+   "usd": 3018,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-20",
-   "g": "PSA 10",
-   "usd": 3950.0,
-   "v": "eBay (auction)"
+   "d": "2026-06-22",
+   "g": "PSA 9",
+   "usd": 1272,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-08",
+   "d": "2026-06-21",
    "g": "PSA 10",
-   "usd": 2999.0,
-   "v": "eBay (fixed price)"
+   "usd": 4255,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-02",
+   "d": "2026-06-14",
    "g": "PSA 10",
-   "usd": 2500.0,
-   "v": "eBay (fixed price)"
+   "usd": 4118,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-02-22",
+   "d": "2026-06-07",
    "g": "PSA 10",
-   "usd": 1475.0,
-   "v": "eBay (auction)"
+   "usd": 5040,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 9",
+   "usd": 1599,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-04-07",
+   "g": "PSA 9",
+   "usd": 1163,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-07-13",
@@ -174,6 +228,107 @@
   [
    "Set",
    "Pokémon Web came out in Japan on 20 October 2001: 48 cards, the only main expansion of its era, mostly reprints of Expansion Pack, Jungle, Fossil and Rocket Gang cards updated for new rules. It was also the first set with Supporter cards."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fbd1cd1f-ae95-429d-aa98-807a49cfe969/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   187
+  ],
+  [
+   "PSA 9",
+   96
+  ],
+  [
+   "PSA 8",
+   41
+  ],
+  [
+   "PSA 7",
+   6
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "BGS 9.5",
+   5
+  ],
+  [
+   "BGS 9",
+   6
+  ],
+  [
+   "BGS 8.5",
+   5
+  ],
+  [
+   "BGS 8",
+   2
+  ],
+  [
+   "BGS 4.5",
+   1
+  ],
+  [
+   "CGC 10",
+   5
+  ],
+  [
+   "CGC 9",
+   6
+  ],
+  [
+   "CGC 8.5",
+   5
+  ],
+  [
+   "CGC 8",
+   2
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 7",
+   5
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   2
   ]
  ]
 }

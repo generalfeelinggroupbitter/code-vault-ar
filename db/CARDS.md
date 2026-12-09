@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 148100 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 148138 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18001,12 +18001,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-15 at $312
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Dark Blastoise #44 Holo
-`dark-blastoise-japanese-web-1st-edition-holo-44` · checked 2026-12-05 · -
+`dark-blastoise-japanese-web-1st-edition-holo-44` · checked 2026-12-09 · https://alt.xyz/itm/0f62cfa4-ee96-47d7-bb79-fc6cf615bbc4/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $3,400
-- **PSA 9**: 3 sales, newest 2026-11-23 at $1,020
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $810
-- **CGC Pristine 10**: 1 sale, newest 2026-11-02 at $3,240
+- **PSA 10**: 19 sales, newest 2026-12-02 at $3,400
+- **PSA 9**: 12 sales, newest 2026-12-07 at $1,050
+- **PSA 8**: 2 sales, newest 2026-08-16 at $905
+- **PSA 7**: 1 sale, newest 2026-04-13 at $1,000
+- **PSA 6**: 1 sale, newest 2026-06-10 at $700
+- **CGC 10**: 2 sales, newest 2026-02-08 at $675
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $950
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $810
+- **CGC 8**: 1 sale, newest 2026-09-17 at $1,000
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $3,240
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Dark Charizard #42 Holo
 `dark-charizard-japanese-web-1st-edition-holo-42` · checked 2026-12-05 · -
@@ -18067,11 +18073,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-12 at $250
 
 ## 2001 Pokémon Japanese Web Series Dark Blastoise #44 Holo
-`dark-blastoise-japanese-web-holo-44` · checked 2026-12-05 · -
+`dark-blastoise-japanese-web-holo-44` · checked 2026-12-09 · https://alt.xyz/itm/fbd1cd1f-ae95-429d-aa98-807a49cfe969/sold
 
-- **PSA 10**: 19 sales, newest 2026-11-27 at $3,250
-- **PSA 9**: 2 sales, newest 2024-04-14 at $210
-- **PSA 8**: 1 sale, newest 2025-03-17 at $165
+- **PSA 10**: 21 sales, newest 2026-11-27 at $3,250
+- **PSA 9**: 6 sales, newest 2026-08-23 at $1,139
+- **PSA 8**: 3 sales, newest 2026-11-15 at $910
+- **CGC 8.5**: 1 sale, newest 2026-10-08 at $1,050
 
 ## 2001 Pokémon Japanese Web Series Dark Charizard #42 Holo
 `dark-charizard-japanese-web-holo-42` · checked 2026-12-05 · -
