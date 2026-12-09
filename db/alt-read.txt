@@ -3651,3 +3651,5 @@ blaziken-ex-ruby-sapphire-holo-3 | ONEREAD-DONE | 2026-12-09 | replaced 15 sales
 blaziken-great-encounters-holo-1 | ONEREAD-DONE | 2026-12-09 | replaced 69 sales of the last 12 months with 67 from Alt; pop 32 grades
 blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307 | ONEREAD-DONE | 2026-12-09 | replaced 32 sales of the last 12 months with 38 from Alt; pop 15 grades
 blaziken-japanese-diamond-pearl-moonlit-pursuit-holo-307 | ONEREAD-DONE | 2026-12-09 | replaced 21 sales of the last 12 months with 24 from Alt; pop 8 grades
+blissey-aquapolis-holo-h6 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 85 from Alt; pop 35 grades
+blissey-ex-ex-unseen-forces-holo-101 | ONEREAD-DONE | 2026-12-09 | replaced 27 sales of the last 12 months with 80 from Alt; pop 33 grades

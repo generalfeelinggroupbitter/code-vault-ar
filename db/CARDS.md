@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 137956 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 138089 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19038,12 +19038,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $5,040
 
 ## 2002 Pokémon Aquapolis Holo Blissey #H6/165
-`blissey-aquapolis-holo-h6` · checked 2026-12-04 · Fanatics, Goldin
+`blissey-aquapolis-holo-h6` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/ac221ea6-1a2d-488d-8d23-b049a06b50a4/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $5,400
-- **PSA 9**: 1 sale, newest 2026-02-02 at $146
-- **PSA 7**: 1 sale, newest 2023-12-22 at $37
-- **PSA 6**: 1 sale, newest 2023-12-22 at $20
+- **PSA 10**: 17 sales, newest 2026-11-29 at $5,400
+- **PSA 9**: 15 sales, newest 2026-11-18 at $598
+- **PSA 8**: 16 sales, newest 2026-11-23 at $307
+- **PSA 7**: 4 sales, newest 2026-10-11 at $325
+- **PSA 6**: 3 sales, newest 2026-10-04 at $178
+- **PSA 5**: 3 sales, newest 2026-08-07 at $135
+- **PSA 4**: 1 sale, newest 2026-08-09 at $58
+- **PSA 1**: 6 sales, newest 2026-09-23 at $119
+- **CGC 10**: 7 sales, newest 2026-10-17 at $2,000
+- **CGC 9**: 4 sales, newest 2026-11-26 at $222
+- **CGC 8.5**: 2 sales, newest 2026-10-12 at $299
+- **CGC 7**: 2 sales, newest 2026-10-18 at $210
+- **BGS 9**: 3 sales, newest 2026-11-23 at $355
+- **BGS 8.5**: 3 sales, newest 2026-09-28 at $300
+- **CGC 7.5**: 1 sale, newest 2026-11-03 at $160
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $30
 
 ## 2002 Pokémon Aquapolis Holo Crystal Kingdra #148/165
 `crystal-kingdra-aquapolis-holo-148` · checked 2026-12-03 · Fanatics
@@ -25566,19 +25578,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-09-06 at $48
 
 ## 2005 Pokémon EX Unseen Forces Blissey ex #101 Holo
-`blissey-ex-ex-unseen-forces-holo-101` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`blissey-ex-ex-unseen-forces-holo-101` · checked 2026-12-09 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/b2c00612-9b46-4f24-bd8d-7bfba9ff626f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $29,400
-- **PSA 9**: 3 sales, newest 2026-11-23 at $420
+- **PSA 10**: 4 sales, newest 2026-11-29 at $29,400
+- **PSA 9**: 16 sales, newest 2026-11-29 at $616
 - **PSA 8**: 25 sales, newest 2026-11-12 at $583
-- **PSA 7**: 20 sales, newest 2026-10-14 at $300
-- **PSA 6**: 4 sales, newest 2026-04-28 at $90
-- **PSA 5**: 2 sales, newest 2026-11-22 at $200
+- **PSA 7**: 23 sales, newest 2026-12-06 at $193
+- **PSA 6**: 5 sales, newest 2026-08-16 at $95
+- **PSA 5**: 2 sales, newest 2026-04-05 at $67
 - PSA 4: *none found*
 - **PSA 3**: 1 sale, newest 2026-11-21 at $39
 - PSA 2: *none found*
-- **PSA 1**: 1 sale, newest 2026-01-27 at $145
-- **CGC 10**: 1 sale, newest 2026-09-13 at $800
+- **PSA 1**: 5 sales, newest 2026-11-03 at $145
+- **CGC 10**: 10 sales, newest 2026-09-13 at $800
+- **CGC 9.5**: 2 sales, newest 2026-09-07 at $250
+- **CGC 9**: 6 sales, newest 2026-11-14 at $500
+- **CGC 8.5**: 2 sales, newest 2026-05-03 at $126
+- **CGC 8**: 2 sales, newest 2026-09-24 at $199
+- **BGS 9.5**: 1 sale, newest 2026-07-16 at $930
+- **BGS 8.5**: 3 sales, newest 2026-11-19 at $154
+- **CGC 5.5**: 1 sale, newest 2025-12-29 at $35
+- **CGC 6.5**: 2 sales, newest 2026-11-11 at $69
+- **PSA 7.5**: 1 sale, newest 2026-07-17 at $115
 
 ## 2005 Pokémon EX Unseen Forces Celebi ex #117 Holo
 `celebi-ex-ex-unseen-forces-holo-117` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
