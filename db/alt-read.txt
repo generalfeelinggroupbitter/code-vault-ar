@@ -3791,3 +3791,14 @@ crobat-japanese-mysterious-mountains-holo-90 | ONEREAD-DONE | 2026-12-09 | repla
 crobat-japanese-neo-revelation-holo-169 | ONEREAD-DONE | 2026-12-09 | replaced 19 sales of the last 12 months with 98 from Alt; pop 35 grades
 crobat-japanese-split-earth-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-09 | replaced 9 sales of the last 12 months with 48 from Alt; pop 22 grades
 crobat-skyridge-holo-h5 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 79 from Alt; pop 34 grades
+charmander-ex-firered-leafgreen-secret-rare-holo-113 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Charmander #113 (x3)
+clair-s-blastoise-japanese-vs-series-1st-edition-holo-46 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+claydol-great-encounters-reverse-holo-15 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+clefable-ex-ex-firered-leafgreen-holo-106 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 1987 Fleer Isiah Thomas #106 / 2023 Panini Obsidian Electric Etch Contra Dj Moore #16 / 2025 Pokemon TCG Scarlet & Violet White Flare Sawk Master Ball Reverse #049 (looks like Alt resting)
+clefairy-japanese-vending-series-1-35 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+cloyster-ex-firered-leafgreen-reverse-holo-20 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Foil Cloyster #20 / 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Cloyster #20 / 2004 Pokemon Ex Fire Red Leaf Green Reverse Foil Cloyster #20
+combusken-ex-emerald-reverse-holo-25 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
+crystal-celebi-skyridge-holo-145 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2003 Pokemon Skyridge Holo Celebi #145 / 2003 Pokemon Skyridge German Celebi #145 / 2003 Pokemon Skyridge Holo Celebi #145
+crystal-crobat-skyridge-holo-147 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: 2003 Pokemon Skyridge Holo Crobat #147 (x3)
+crystal-golem-skyridge-holo-148 | MACHINE-FAIL | 2026-12-09 | no exact match in Alt search; Alt showed: nothing
