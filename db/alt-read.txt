@@ -3709,3 +3709,5 @@ charizard-ex-crystal-guardians-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 16 
 charizard-ex-crystal-guardians-reverse-holo-4 | ONEREAD-DONE | 2026-12-09 | replaced 8 sales of the last 12 months with 245 from Alt; pop 50 grades
 charizard-ex-dragon-holo-100 | ONEREAD-DONE | 2026-12-09 | replaced 3 sales of the last 12 months with 332 from Alt; pop 57 grades
 charizard-ex-obsidian-flames-full-art-ultra-rare-215 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 167 from Alt; pop 41 grades
+charizard-ex-obsidian-flames-special-illustration-rare-223 | ONEREAD-DONE | 2026-12-09 | replaced 51 sales of the last 12 months with 276 from Alt; pop 36 grades
+charizard-ex-power-keepers-holo-6 | ONEREAD-DONE | 2026-12-09 | replaced 23 sales of the last 12 months with 228 from Alt; pop 47 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 141452 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 141882 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29539,21 +29539,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-12 at $252
 
 ## 2007 Pokémon EX Power Keepers Charizard #6 Holo
-`charizard-ex-power-keepers-holo-6` · checked 2026-12-08 · Heritage, eBay, Fanatics
+`charizard-ex-power-keepers-holo-6` · checked 2026-12-09 · Heritage, eBay, Fanatics, https://alt.xyz/itm/7353c1b1-ae02-48da-8053-71c6f3ff5a79/sold
 
-- **PSA 10**: 4 sales, newest 2026-01-02 at $3,900
-- **PSA 9**: 3 sales, newest 2026-07-14 at $903
-- **PSA 8**: 7 sales, newest 2026-12-04 at $558
-- **PSA 7**: 5 sales, newest 2026-08-16 at $450
-- **PSA 6**: 3 sales, newest 2026-11-16 at $264
-- **PSA 5**: 5 sales, newest 2026-10-19 at $204
-- **PSA 4**: 2 sales, newest 2026-08-11 at $125
-- **PSA 3**: 1 sale, newest 2026-08-26 at $155
-- **CGC 9.5**: 1 sale, newest 2022-11-30 at $504
-- **CGC 9**: 2 sales, newest 2026-12-02 at $610
-- **BGS 8.5**: 2 sales, newest 2024-07-10 at $164
-- **CGC 4**: 1 sale, newest 2026-11-30 at $62
-- **CGC 6**: 1 sale, newest 2026-10-31 at $260
+- **PSA 10**: 16 sales, newest 2026-11-26 at $11,178
+- **PSA 9**: 11 sales, newest 2026-12-02 at $1,575
+- **PSA 8**: 19 sales, newest 2026-12-08 at $630
+- **PSA 7**: 17 sales, newest 2026-12-06 at $350
+- **PSA 6**: 18 sales, newest 2026-12-07 at $215
+- **PSA 5**: 14 sales, newest 2026-12-02 at $230
+- **PSA 4**: 11 sales, newest 2026-11-15 at $65
+- **PSA 3**: 6 sales, newest 2026-11-22 at $96
+- **PSA 2**: 9 sales, newest 2026-11-17 at $105
+- **PSA 1**: 14 sales, newest 2026-11-25 at $225
+- **CGC 10**: 6 sales, newest 2026-11-04 at $4,601
+- **CGC 9.5**: 2 sales, newest 2026-11-14 at $899
+- **CGC 9**: 16 sales, newest 2026-12-05 at $1,000
+- **CGC 8.5**: 11 sales, newest 2026-12-07 at $489
+- **CGC 8**: 9 sales, newest 2026-11-27 at $424
+- **CGC 7**: 6 sales, newest 2026-11-15 at $212
+- **BGS 9.5**: 1 sale, newest 2026-02-05 at $2,000
+- **BGS 9**: 13 sales, newest 2026-11-15 at $950
+- **BGS 8.5**: 3 sales, newest 2026-08-10 at $310
+- **BGS 8**: 2 sales, newest 2026-11-30 at $393
+- **BGS 7**: 3 sales, newest 2026-08-10 at $210
+- **CGC 1.5**: 3 sales, newest 2026-09-20 at $42
+- **CGC 4**: 4 sales, newest 2026-11-29 at $62
+- **CGC 5**: 3 sales, newest 2026-12-05 at $170
+- **CGC 5.5**: 4 sales, newest 2026-10-25 at $150
+- **CGC 6**: 5 sales, newest 2026-11-10 at $203
+- **CGC 7.5**: 6 sales, newest 2026-04-01 at $240
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $120
+- **CGC Pristine 10**: 6 sales, newest 2026-10-24 at $18,000
+- **PSA 8.5**: 1 sale, newest 2026-09-27 at $850
+- **SGC 3**: 1 sale, newest 2026-11-15 at $62
+- **TAG 8.5**: 1 sale, newest 2026-11-05 at $494
 
 ## 2007 Pokémon EX Power Keepers Charizard #6 Reverse Holo
 `charizard-ex-power-keepers-reverse-holo-6` · checked 2026-12-08 · Heritage, eBay, Fanatics
@@ -34522,13 +34541,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-10-07 at $19
 
 ## 2023 Pokémon Obsidian Flames Charizard ex #223 Special Illustration Rare
-`charizard-ex-obsidian-flames-special-illustration-rare-223` · checked 2026-12-06 · Fanatics, eBay (3-year)
+`charizard-ex-obsidian-flames-special-illustration-rare-223` · checked 2026-12-09 · Fanatics, eBay (3-year), https://alt.xyz/itm/9bec3a8b-432a-4e0d-abae-63dd75b072c5/sold
 
-- **PSA 10**: 100 sales, newest 2026-11-29 at $528
-- **PSA 9**: 4 sales, newest 2026-11-26 at $100
-- **PSA 8**: 1 sale, newest 2024-06-26 at $55
-- **CGC 10**: 1 sale, newest 2026-12-04 at $204
-- **CGC 9**: 1 sale, newest 2026-12-04 at $87
+- **PSA 10**: 68 sales, newest 2026-12-08 at $624
+- **PSA 9**: 16 sales, newest 2026-12-08 at $99
+- **PSA 8**: 15 sales, newest 2026-12-08 at $80
+- **PSA 7**: 16 sales, newest 2026-12-07 at $92
+- **PSA 6**: 14 sales, newest 2026-11-28 at $60
+- **PSA 5**: 2 sales, newest 2026-10-23 at $123
+- **PSA 4**: 4 sales, newest 2026-09-19 at $128
+- **PSA 3**: 1 sale, newest 2026-09-24 at $139
+- **PSA 2**: 2 sales, newest 2026-07-28 at $85
+- **PSA 1**: 7 sales, newest 2026-10-08 at $165
+- **CGC 10**: 15 sales, newest 2026-12-01 at $250
+- **CGC 9.5**: 14 sales, newest 2026-12-01 at $130
+- **CGC 9**: 16 sales, newest 2026-12-06 at $88
+- **CGC 8.5**: 15 sales, newest 2026-12-03 at $70
+- **CGC 8**: 15 sales, newest 2026-11-10 at $79
+- **CGC 7**: 1 sale, newest 2026-09-04 at $75
+- **BGS 9.5**: 15 sales, newest 2026-10-13 at $400
+- **BGS 9**: 15 sales, newest 2026-11-19 at $95
+- **BGS 8.5**: 10 sales, newest 2026-11-14 at $110
+- **BGS 7**: 2 sales, newest 2026-08-17 at $77
+- **BGS 7.5**: 1 sale, newest 2026-08-17 at $76
+- **CGC 4.5**: 1 sale, newest 2026-05-10 at $82
+- **CGC 5.5**: 3 sales, newest 2026-03-24 at $84
+- **CGC 6**: 1 sale, newest 2026-04-06 at $81
+- **CGC 7.5**: 1 sale, newest 2026-01-04 at $51
+- **CGC Authentic**: 15 sales, newest 2026-10-11 at $70
+- **CGC Pristine 10**: 14 sales, newest 2026-12-05 at $570
+- **PSA 8.5**: 6 sales, newest 2026-09-13 at $120
+- **SGC 10**: 9 sales, newest 2026-08-03 at $260
+- **SGC 8**: 1 sale, newest 2026-04-04 at $90
+- **SGC 8.5**: 1 sale, newest 2026-11-01 at $80
+- **SGC 9**: 4 sales, newest 2026-04-28 at $140
+- **SGC 9.5**: 11 sales, newest 2026-10-19 at $125
+- **SGC Authentic**: 1 sale, newest 2026-01-13 at $350
 
 ## 2023 Pokémon Obsidian Flames Charizard ex #228 Gold Hyper Rare
 `charizard-ex-obsidian-flames-gold-hyper-rare-228` · checked 2026-12-06 · Fanatics, eBay (3-year)
