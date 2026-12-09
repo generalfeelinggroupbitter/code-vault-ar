@@ -23,3 +23,4 @@
 08:33 | 09:29 | 55 | 16 | STOPPED BECAUSE: 55 minutes up
 09:33 | 09:53 | 19 | 12 | STOPPED BECAUSE: owner stop (stop switch on at ~09:50; 8+4 saved; 3 MACHINE-FAIL; 0 strays)
 10:33 | 10:35 | 0 | 0 | STOPPED BECAUSE: owner stop
+11:33 | 12:18 | 44 | 8 | STOPPED BECAUSE: owner stop (stop switch on ~12:01; Alt throttled all shift; 2 MACHINE-FAIL; 0 strays)
