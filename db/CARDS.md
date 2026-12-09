@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 146580 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 146730 verified sales. Updated 2026-12-09. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24354,10 +24354,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-29 at $820
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Cradily ex #90 Holo
-`cradily-ex-ex-team-magma-vs-team-aqua-holo-90` · checked 2026-12-06 · eBay
+`cradily-ex-ex-team-magma-vs-team-aqua-holo-90` · checked 2026-12-09 · eBay, https://alt.xyz/itm/bb944b4f-83a7-4d01-b68c-18bb18588cef/sold
 
-- **PSA 9**: 2 sales, newest 2025-09-07 at $170
-- **CGC 9.5**: 1 sale, newest 2022-10-12 at $228
+- **PSA 10**: 14 sales, newest 2026-11-12 at $3,840
+- **PSA 9**: 16 sales, newest 2026-11-22 at $408
+- **PSA 8**: 16 sales, newest 2026-11-18 at $253
+- **PSA 7**: 6 sales, newest 2026-09-01 at $75
+- **PSA 6**: 3 sales, newest 2026-10-19 at $175
+- **PSA 4**: 1 sale, newest 2026-08-09 at $75
+- **PSA 2**: 2 sales, newest 2026-06-28 at $40
+- **CGC 10**: 9 sales, newest 2026-07-26 at $264
+- **CGC 9.5**: 2 sales, newest 2026-09-24 at $299
+- **CGC 9**: 2 sales, newest 2026-10-06 at $299
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $192
+- **CGC 8**: 6 sales, newest 2026-12-02 at $135
+- **CGC 7**: 1 sale, newest 2026-08-18 at $100
+- **BGS 9**: 3 sales, newest 2026-11-12 at $284
+- **BGS 8.5**: 1 sale, newest 2026-05-26 at $185
+- **BGS 8**: 1 sale, newest 2026-07-27 at $65
+- **CGC 6.5**: 1 sale, newest 2026-02-27 at $60
+- **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $2,310
+- **PSA 8.5**: 1 sale, newest 2026-02-15 at $70
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Cubone #40 Reverse Holo
 `cubone-ex-team-magma-vs-team-aqua-reverse-holo-40` · checked 2026-12-06 · eBay
@@ -30059,10 +30076,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-09-24 at $100
 
 ## 2007 Pokémon EX Power Keepers Cradily #7 Holo
-`cradily-ex-power-keepers-holo-7` · checked 2026-12-08 · Alt, eBay
+`cradily-ex-power-keepers-holo-7` · checked 2026-12-09 · Alt, eBay, https://alt.xyz/itm/0c660d04-cbea-4e67-a63c-ad0df43d21ae/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $488
-- **PSA 9**: 1 sale, newest 2026-06-17 at $79
+- **PSA 10**: 16 sales, newest 2026-11-29 at $488
+- **PSA 9**: 16 sales, newest 2026-11-05 at $193
+- **PSA 8**: 14 sales, newest 2026-10-29 at $66
+- **PSA 7**: 5 sales, newest 2026-10-21 at $32
+- **CGC 10**: 8 sales, newest 2026-10-10 at $150
+- **CGC 9**: 3 sales, newest 2026-10-13 at $40
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $30
+- **CGC 6.5**: 2 sales, newest 2026-11-04 at $15
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $7
 
 ## 2007 Pokémon EX Power Keepers Delcatty #8 Holo
 `delcatty-ex-power-keepers-holo-8` · checked 2026-12-08 · Alt

@@ -3777,3 +3777,5 @@ clefairy-japanese-topsun-blue-back-35 | ONEREAD-DONE | 2026-12-09 | replaced 0 s
 cleffa-obsidian-flames-illustration-rare-202 | ONEREAD-DONE | 2026-12-09 | replaced 1 sales of the last 12 months with 144 from Alt; pop 30 grades
 cloyster-expedition-holo-8 | ONEREAD-DONE | 2026-12-09 | replaced 4 sales of the last 12 months with 114 from Alt; pop 34 grades
 combusken-ex-power-keepers-reverse-holo-29 | ONEREAD-DONE | 2026-12-09 | replaced 5 sales of the last 12 months with 31 from Alt; pop 11 grades
+cradily-ex-ex-team-magma-vs-team-aqua-holo-90 | ONEREAD-DONE | 2026-12-09 | replaced 0 sales of the last 12 months with 85 from Alt; pop 33 grades
+cradily-ex-power-keepers-holo-7 | ONEREAD-DONE | 2026-12-09 | replaced 2 sales of the last 12 months with 67 from Alt; pop 23 grades
