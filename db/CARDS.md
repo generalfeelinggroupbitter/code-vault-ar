@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 165112 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 165219 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -132,9 +132,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-18 at $39
 
 ## 1995 Pokémon Japanese Topsun Blue Back Fearow #22
-`fearow-japanese-topsun-blue-back-22` · checked 2026-12-05 · -
+`fearow-japanese-topsun-blue-back-22` · checked 2026-12-10 · https://alt.xyz/itm/dfa5be9f-61e9-4f57-8ee8-9f0215643864/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-03 at $64
+- **PSA 10**: 1 sale, newest 2026-08-09 at $671
+- **PSA 9**: 6 sales, newest 2026-12-03 at $64
+- **PSA 8**: 3 sales, newest 2026-12-03 at $30
+- **CGC 9**: 2 sales, newest 2026-09-13 at $70
 
 ## 1995 Pokémon Japanese Topsun Blue Back Flareon #136
 `flareon-japanese-topsun-blue-back-136` · checked 2026-12-05 · -
@@ -20862,13 +20865,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-06 at $3,999
 
 ## 2002 Pokémon Expedition Holo Fearow #11/165
-`fearow-expedition-holo-11` · checked 2026-12-04 · Fanatics, Goldin
+`fearow-expedition-holo-11` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/53f8b713-dfcc-41c3-9f48-aba3880af9a9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $6,100
-- **PSA 9**: 1 sale, newest 2026-04-27 at $226
-- **PSA 8**: 2 sales, newest 2026-11-30 at $192
-- **PSA 4**: 1 sale, newest 2023-12-22 at $15
-- **PSA 1**: 1 sale, newest 2023-06-09 at $16
+- **PSA 10**: 14 sales, newest 2026-11-29 at $6,100
+- **PSA 9**: 14 sales, newest 2026-11-26 at $390
+- **PSA 8**: 17 sales, newest 2026-11-29 at $192
+- **PSA 7**: 14 sales, newest 2026-11-22 at $103
+- **PSA 6**: 8 sales, newest 2026-12-04 at $130
+- **PSA 5**: 1 sale, newest 2026-04-06 at $68
+- **PSA 4**: 2 sales, newest 2026-11-26 at $80
+- **PSA 3**: 2 sales, newest 2026-08-31 at $34
+- **PSA 2**: 1 sale, newest 2026-10-03 at $70
+- **PSA 1**: 4 sales, newest 2026-08-31 at $93
+- **CGC 10**: 4 sales, newest 2026-11-15 at $630
+- **CGC 9.5**: 4 sales, newest 2026-08-09 at $204
+- **CGC 9**: 4 sales, newest 2026-11-06 at $350
+- **CGC 8.5**: 7 sales, newest 2026-10-28 at $163
+- **BGS 9.5**: 1 sale, newest 2026-07-07 at $550
+- **BGS 6.5**: 1 sale, newest 2026-04-09 at $70
+- **CGC 6**: 1 sale, newest 2026-04-19 at $32
+- **CGC 7.5**: 3 sales, newest 2026-11-02 at $134
+- **CGC Authentic**: 2 sales, newest 2026-08-16 at $72
 
 ## 2002 Pokémon Expedition Holo Feraligatr #12/165
 `feraligatr-expedition-holo-12` · checked 2026-12-04 · Fanatics, Goldin
