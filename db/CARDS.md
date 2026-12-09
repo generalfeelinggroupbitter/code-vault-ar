@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 165219 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 165248 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -460,9 +460,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-11-20 at $14
 
 ## 1995 Pokémon Japanese Topsun Green Back Fearow #22
-`fearow-japanese-topsun-green-back-22` · checked 2026-12-05 · -
+`fearow-japanese-topsun-green-back-22` · checked 2026-12-10 · https://alt.xyz/itm/e6f5f967-0bf9-41ef-87cb-95f12736b8f3/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $57
+- **PSA 10**: 4 sales, newest 2026-12-05 at $929
+- **PSA 9**: 2 sales, newest 2026-12-03 at $57
+- **PSA 8**: 2 sales, newest 2026-10-08 at $49
+- **PSA 7**: 2 sales, newest 2026-09-13 at $25
 
 ## 1995 Pokémon Japanese Topsun Green Back Flareon #136
 `flareon-japanese-topsun-green-back-136` · checked 2026-12-05 · -
@@ -6561,10 +6564,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-29 at $12
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Fearow #22
-`fearow-japanese-vending-series-2-22` · checked 2026-12-04 · Goldin, eBay, eBay (3-year)
+`fearow-japanese-vending-series-2-22` · checked 2026-12-10 · Goldin, eBay, eBay (3-year), https://alt.xyz/itm/27ea49a2-8232-4648-bb9b-ba0f7b78d20b/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $979
 - **PSA 7**: 1 sale, newest 2023-06-23 at $11
+- **CGC 10**: 7 sales, newest 2026-10-24 at $199
+- **CGC 9.5**: 1 sale, newest 2026-06-28 at $31
+- **CGC 9**: 1 sale, newest 2026-08-19 at $41
+- **CGC 8.5**: 3 sales, newest 2026-11-23 at $58
+- **CGC 8**: 1 sale, newest 2026-11-22 at $22
+- **CGC 7**: 1 sale, newest 2026-11-30 at $30
+- **CGC 4.5**: 1 sale, newest 2026-12-07 at $19
+- **CGC 5**: 1 sale, newest 2026-08-02 at $7
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $11
+- **CGC 6**: 1 sale, newest 2026-11-07 at $24
+- **CGC Authentic**: 5 sales, newest 2026-08-02 at $8
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Flash
 `flash-japanese-vending-series-2` · checked 2026-12-04 · eBay, eBay (3-year)

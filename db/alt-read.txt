@@ -4064,3 +4064,5 @@ farfetchd-ex-emerald-holo-107 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of 
 fearow-ex-crystal-guardians-reverse-holo-18 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 54 from Alt; pop 24 grades
 fearow-expedition-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 101 from Alt; pop 34 grades
 fearow-japanese-topsun-blue-back-22 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 24 grades
+fearow-japanese-topsun-green-back-22 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 10 from Alt; pop 9 grades
+fearow-japanese-vending-series-2-22 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 23 from Alt; pop 15 grades
