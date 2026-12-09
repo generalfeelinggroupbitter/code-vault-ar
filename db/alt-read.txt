@@ -4054,3 +4054,5 @@ exeggutor-aquapolis-holo-h10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of t
 exeggutor-aquapolis-reverse-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 20 grades
 exeggutor-japanese-southern-islands-103 | ONEREAD-DONE | 2026-12-10 | replaced 19 sales of the last 12 months with 95 from Alt; pop 32 grades
 exeggutor-japanese-topsun-green-back-103 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 8 grades
+exeggutor-japanese-wind-from-the-sea-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 47 from Alt; pop 24 grades
+exeggutor-japanese-wind-from-the-sea-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 21 from Alt; pop 22 grades
