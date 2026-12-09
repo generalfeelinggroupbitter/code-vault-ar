@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 154403 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 154573 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -17555,16 +17555,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-08 at $324
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Typhlosion #157 Holo
-`dark-typhlosion-japanese-neo-destiny-holo-157` · checked 2026-12-05 · -
+`dark-typhlosion-japanese-neo-destiny-holo-157` · checked 2026-12-10 · https://alt.xyz/itm/7e3f6fdd-bdf9-4c83-970e-a9687bded409/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-16 at $690
-- **PSA 9**: 4 sales, newest 2026-11-02 at $132
-- **PSA 8**: 1 sale, newest 2026-04-03 at $55
-- **PSA 7**: 1 sale, newest 2026-05-10 at $69
-- **CGC 10**: 2 sales, newest 2026-05-04 at $186
-- **CGC 9.5**: 2 sales, newest 2026-01-12 at $58
-- **CGC 9**: 1 sale, newest 2026-09-09 at $78
-- **CGC 8**: 2 sales, newest 2026-10-26 at $53
+- **PSA 10**: 12 sales, newest 2026-11-29 at $481
+- **PSA 9**: 17 sales, newest 2026-12-07 at $133
+- **PSA 8**: 14 sales, newest 2026-11-30 at $92
+- **PSA 7**: 11 sales, newest 2026-11-01 at $65
+- **PSA 6**: 3 sales, newest 2026-11-18 at $64
+- **PSA 5**: 1 sale, newest 2026-02-22 at $17
+- **PSA 1**: 1 sale, newest 2026-06-03 at $82
+- **CGC 10**: 13 sales, newest 2026-11-30 at $215
+- **CGC 9.5**: 4 sales, newest 2026-11-30 at $173
+- **CGC 9**: 7 sales, newest 2026-09-23 at $80
+- **CGC 8.5**: 8 sales, newest 2026-12-03 at $110
+- **CGC 8**: 7 sales, newest 2026-10-25 at $53
+- **CGC 7**: 3 sales, newest 2026-11-02 at $20
+- **BGS 9.5**: 1 sale, newest 2026-03-21 at $215
+- **BGS 9**: 1 sale, newest 2026-04-24 at $95
+- **CGC 5.5**: 1 sale, newest 2026-10-31 at $50
+- **CGC Pristine 10**: 1 sale, newest 2026-09-04 at $456
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Tyranitar #248 Holo
 `dark-tyranitar-japanese-neo-destiny-holo-248` · checked 2026-12-05 · -
@@ -25661,9 +25670,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-01 at $18
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Slowking #9 Holo
-`dark-slowking-ex-team-rocket-returns-holo-9` · checked 2026-12-06 · -
+`dark-slowking-ex-team-rocket-returns-holo-9` · checked 2026-12-10 · https://alt.xyz/itm/9c6ac97a-d33f-41d8-abda-ce64dd39dedb/sold
 
-- **PSA 10**: 2 sales, newest 2025-07-13 at $340
+- **PSA 10**: 12 sales, newest 2026-10-18 at $6,900
+- **PSA 9**: 16 sales, newest 2026-11-26 at $341
+- **PSA 8**: 14 sales, newest 2026-11-21 at $183
+- **PSA 7**: 8 sales, newest 2026-11-08 at $203
+- **PSA 6**: 4 sales, newest 2026-10-14 at $77
+- **PSA 1**: 1 sale, newest 2026-10-09 at $135
+- **CGC 10**: 3 sales, newest 2026-10-30 at $1,200
+- **CGC 9.5**: 6 sales, newest 2026-11-20 at $210
+- **CGC 9**: 7 sales, newest 2026-11-01 at $270
+- **CGC 8.5**: 5 sales, newest 2026-10-15 at $209
+- **CGC 8**: 2 sales, newest 2026-01-11 at $63
+- **CGC 7**: 2 sales, newest 2026-11-02 at $249
+- **BGS 9**: 2 sales, newest 2026-06-14 at $249
+- **CGC 6**: 1 sale, newest 2026-10-15 at $58
+- **CGC 6.5**: 1 sale, newest 2026-11-14 at $85
+- **CGC 7.5**: 1 sale, newest 2026-06-14 at $156
+- **CGC Pristine 10**: 2 sales, newest 2026-10-28 at $3,716
 
 ## 2004 Pokémon EX Team Rocket Returns Dark Tyranitar #20 Holo
 `dark-tyranitar-ex-team-rocket-returns-holo-20` · checked 2026-12-05 · -

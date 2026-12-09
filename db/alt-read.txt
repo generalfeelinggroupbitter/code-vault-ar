@@ -3876,3 +3876,5 @@ dark-rapidash-japanese-rocket-78 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales 
 dark-scizor-japanese-neo-destiny-holo-212 | ONEREAD-DONE | 2026-12-10 | replaced 24 sales of the last 12 months with 100 from Alt; pop 33 grades
 dark-slowbro-japanese-rocket-80-holo | ONEREAD-DONE | 2026-12-10 | replaced 16 sales of the last 12 months with 218 from Alt; pop 44 grades
 dark-slowbro-legendary-collection-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 170 from Alt; pop 34 grades
+dark-slowking-ex-team-rocket-returns-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 85 from Alt; pop 31 grades
+dark-typhlosion-japanese-neo-destiny-holo-157 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 102 from Alt; pop 38 grades
