@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 204787 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 204892 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -301,9 +301,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-10-21 at $40
 
 ## 1995 Pokémon Japanese Topsun Blue Back Pikachu #25
-`pikachu-japanese-topsun-blue-back-25` · checked 2026-12-05 · -
+`pikachu-japanese-topsun-blue-back-25` · checked 2026-12-10 · https://alt.xyz/itm/77088ae2-9a3d-42b4-8557-c70fbc2b56cd/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-26 at $4,920
+- **PSA 10**: 4 sales, newest 2026-10-25 at $48,190
+- **PSA 9**: 17 sales, newest 2026-12-07 at $4,850
+- **PSA 8**: 11 sales, newest 2026-11-29 at $1,154
+- **PSA 7**: 8 sales, newest 2026-10-07 at $600
+- **PSA 6**: 6 sales, newest 2026-10-21 at $1,175
+- **PSA 5**: 8 sales, newest 2026-11-08 at $510
+- **PSA 4**: 7 sales, newest 2026-11-22 at $271
+- **PSA 3**: 1 sale, newest 2026-01-10 at $71
+- **PSA 2**: 3 sales, newest 2026-08-23 at $114
+- **PSA 1**: 6 sales, newest 2026-11-04 at $300
+- **CGC 8.5**: 1 sale, newest 2026-02-03 at $465
+- **CGC 8**: 1 sale, newest 2025-12-28 at $186
+- **BGS 8**: 1 sale, newest 2025-12-28 at $218
+- **BGS 7**: 1 sale, newest 2026-04-26 at $139
+- **CGC 4.5**: 1 sale, newest 2026-06-17 at $210
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $350
+- **CGC 6**: 1 sale, newest 2026-08-26 at $260
+- **PSA 8.5**: 1 sale, newest 2026-05-08 at $535
+- **PSA Authentic**: 1 sale, newest 2026-11-01 at $1,159
 
 ## 1995 Pokémon Japanese Topsun Blue Back Poliwrath #62
 `poliwrath-japanese-topsun-blue-back-62` · checked 2026-12-05 · -
@@ -24018,10 +24036,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-15 at $421
 
 ## 2002 Pokémon Japanese Split Earth Pikachu #033 (Unlimited)
-`pikachu-japanese-split-earth-33` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`pikachu-japanese-split-earth-33` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/7821331d-f4d0-42e4-8bc4-08d94e99dd6f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-14 at $2,151
-- **PSA 8**: 1 sale, newest 2026-10-19 at $162
+- **PSA 10**: 16 sales, newest 2026-12-09 at $3,300
+- **PSA 9**: 12 sales, newest 2026-11-21 at $371
+- **PSA 8**: 3 sales, newest 2026-10-18 at $162
+- **PSA 6**: 1 sale, newest 2025-12-17 at $42
+- **CGC 10**: 2 sales, newest 2026-07-06 at $855
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $77
 
 ## 2002 Pokémon Japanese Split Earth Pikachu #033 1st Edition
 `pikachu-japanese-split-earth-1st-edition-33` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)

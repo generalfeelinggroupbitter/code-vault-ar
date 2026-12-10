@@ -4750,3 +4750,5 @@ pikachu-ex-holon-phantoms-reverse-holo-78 | ONEREAD-DONE | 2026-12-10 | replaced
 pikachu-ex-holon-phantoms-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 74 from Alt; pop 29 grades
 pikachu-ex-legend-maker-holo-93 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 106 from Alt; pop 36 grades
 pikachu-ex-power-keepers-reverse-holo-57 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 66 from Alt; pop 28 grades
+pikachu-japanese-split-earth-33 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 35 from Alt; pop 13 grades
+pikachu-japanese-topsun-blue-back-25 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 79 from Alt; pop 39 grades
