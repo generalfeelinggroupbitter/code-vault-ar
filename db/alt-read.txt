@@ -4760,3 +4760,5 @@ pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo | ONEREAD-DONE | 2026-12
 pikachu-world-championships-sv-black-star-promo-190-holo | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 153 from Alt; pop 32 grades
 piloswine-ex-team-rocket-returns-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 60 from Alt; pop 27 grades
 piloswine-japanese-mysterious-mountains-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 43 from Alt; pop 22 grades
+piloswine-skyridge-holo-h22 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 74 from Alt; pop 31 grades
+piloswine-skyridge-reverse-holo-24 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 32 from Alt; pop 17 grades

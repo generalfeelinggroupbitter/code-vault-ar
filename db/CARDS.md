@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 205956 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206054 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27393,11 +27393,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-06-08 at $500
 
 ## 2002 Pokémon Skyridge Holo Piloswine #H22/165
-`piloswine-skyridge-holo-h22` · checked 2026-12-04 · Fanatics, Goldin
+`piloswine-skyridge-holo-h22` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/e3cad744-9853-4fbe-8aa6-01c64833408d/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $1,952
-- **PSA 9**: 1 sale, newest 2026-11-30 at $456
-- **PSA 7**: 1 sale, newest 2023-12-22 at $50
+- **PSA 10**: 17 sales, newest 2026-11-29 at $1,952
+- **PSA 9**: 14 sales, newest 2026-11-29 at $456
+- **PSA 8**: 11 sales, newest 2026-09-18 at $425
+- **PSA 7**: 6 sales, newest 2026-12-06 at $600
+- **PSA 6**: 4 sales, newest 2026-10-19 at $350
+- **PSA 1**: 1 sale, newest 2026-11-15 at $128
+- **CGC 10**: 10 sales, newest 2026-11-05 at $738
+- **CGC 9.5**: 2 sales, newest 2026-09-19 at $460
+- **CGC 9**: 6 sales, newest 2026-11-19 at $313
+- **CGC 8.5**: 1 sale, newest 2026-10-23 at $575
+- **BGS 9.5**: 1 sale, newest 2026-06-28 at $1,253
+- **BGS 9**: 2 sales, newest 2026-11-19 at $400
+- **CGC Pristine 10**: 1 sale, newest 2026-11-11 at $3,250
 
 ## 2002 Pokémon Skyridge Holo Politoed #H23/165
 `politoed-skyridge-holo-h23` · checked 2026-12-04 · Fanatics, Goldin
@@ -27780,10 +27790,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-12-10 at $1,100
 
 ## 2002 Pokémon Skyridge Reverse Holo Piloswine #24/165
-`piloswine-skyridge-reverse-holo-24` · checked 2026-12-04 · Fanatics, Goldin
+`piloswine-skyridge-reverse-holo-24` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/c26166b8-ae06-413f-917e-081892112569/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $1,230
-- **PSA 8**: 1 sale, newest 2026-03-02 at $62
+- **PSA 10**: 4 sales, newest 2026-11-29 at $1,230
+- **PSA 9**: 6 sales, newest 2026-10-09 at $415
+- **PSA 8**: 4 sales, newest 2026-10-02 at $225
+- **PSA 7**: 2 sales, newest 2026-10-10 at $200
+- **PSA 6**: 1 sale, newest 2026-06-10 at $80
+- **CGC 10**: 4 sales, newest 2026-09-20 at $325
+- **CGC 9.5**: 3 sales, newest 2026-11-14 at $202
+- **CGC 9**: 4 sales, newest 2026-10-04 at $200
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $126
+- **BGS 9**: 1 sale, newest 2026-07-20 at $200
+- **CGC Pristine 10**: 1 sale, newest 2026-08-16 at $930
 
 ## 2002 Pokémon Skyridge Reverse Holo Politoed #25/165
 `politoed-skyridge-reverse-holo-25` · checked 2026-12-04 · Fanatics, Goldin
