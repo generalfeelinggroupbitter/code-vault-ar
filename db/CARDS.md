@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182094 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182347 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19448,13 +19448,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-23 at $20,000
 
 ## 2001 Pokémon Neo Discovery 1st Edition Kabutops #6/75 Holo
-`kabutops-neo-discovery-1st-edition-holo-6` · checked 2026-12-04 · Fanatics, Goldin
+`kabutops-neo-discovery-1st-edition-holo-6` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/9c2adbcd-d364-4fb9-bada-6d48c76bb5fe/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $8,700
-- **PSA 9**: 2 sales, newest 2026-06-29 at $580
-- **PSA 6**: 1 sale, newest 2024-06-21 at $92
-- **PSA 5**: 1 sale, newest 2025-06-06 at $92
-- **CGC 7.5**: 1 sale, newest 2026-11-09 at $156
+- **PSA 10**: 16 sales, newest 2026-11-22 at $8,700
+- **PSA 9**: 16 sales, newest 2026-12-05 at $725
+- **PSA 8**: 15 sales, newest 2026-11-28 at $402
+- **PSA 7**: 13 sales, newest 2026-08-20 at $204
+- **PSA 6**: 6 sales, newest 2026-10-03 at $252
+- **PSA 5**: 3 sales, newest 2026-10-01 at $299
+- **PSA 4**: 4 sales, newest 2026-08-15 at $100
+- **PSA 3**: 1 sale, newest 2026-10-05 at $139
+- **CGC 10**: 11 sales, newest 2026-10-15 at $1,549
+- **CGC 9.5**: 2 sales, newest 2026-06-21 at $650
+- **CGC 9**: 5 sales, newest 2026-11-02 at $490
+- **CGC 8.5**: 4 sales, newest 2026-12-07 at $239
+- **CGC 8**: 2 sales, newest 2026-04-26 at $186
+- **BGS 9.5**: 3 sales, newest 2026-10-19 at $8,000
+- **BGS 9**: 8 sales, newest 2026-10-11 at $626
+- **CGC 4**: 1 sale, newest 2026-06-07 at $60
+- **CGC 5.5**: 1 sale, newest 2025-12-14 at $91
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $156
+- **PSA 8.5**: 2 sales, newest 2026-09-22 at $564
 
 ## 2001 Pokémon Neo Discovery 1st Edition Magnemite #7/75 Holo
 `magnemite-neo-discovery-1st-edition-holo-7` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/09a4a6ea-19f6-43ec-86b3-267ae8a67313/sold
@@ -24336,12 +24350,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-19 at $535
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Kabutops #27/110
-`kabutops-legendary-collection-reverse-holo-27` · checked 2026-12-04 · Fanatics, Goldin
+`kabutops-legendary-collection-reverse-holo-27` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/0bbf7b91-556a-428d-b78f-d92db8c812ce/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $11,000
-- **PSA 9**: 1 sale, newest 2026-06-08 at $555
-- **CGC 9**: 1 sale, newest 2026-09-28 at $580
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $8,037
+- **PSA 10**: 16 sales, newest 2026-12-02 at $11,000
+- **PSA 9**: 14 sales, newest 2026-12-06 at $847
+- **PSA 8**: 16 sales, newest 2026-12-02 at $525
+- **PSA 7**: 15 sales, newest 2026-12-04 at $308
+- **PSA 6**: 13 sales, newest 2026-12-01 at $257
+- **PSA 5**: 7 sales, newest 2026-11-27 at $240
+- **PSA 4**: 6 sales, newest 2026-10-01 at $220
+- **PSA 3**: 2 sales, newest 2026-06-14 at $78
+- **PSA 1**: 5 sales, newest 2026-11-21 at $270
+- **CGC 10**: 8 sales, newest 2026-11-22 at $2,760
+- **CGC 9.5**: 3 sales, newest 2026-10-24 at $3,100
+- **CGC 9**: 10 sales, newest 2026-10-11 at $990
+- **CGC 8.5**: 8 sales, newest 2026-12-02 at $425
+- **CGC 8**: 6 sales, newest 2026-10-15 at $500
+- **CGC 7**: 3 sales, newest 2026-11-04 at $650
+- **BGS 9.5**: 3 sales, newest 2026-09-30 at $4,550
+- **BGS 8.5**: 2 sales, newest 2026-11-10 at $581
+- **BGS 8**: 4 sales, newest 2026-10-04 at $540
+- **BGS 5.5**: 1 sale, newest 2026-06-11 at $250
+- **CGC 6**: 1 sale, newest 2026-07-25 at $175
+- **CGC Pristine 10**: 3 sales, newest 2026-06-17 at $8,037
+- **TAG 10**: 1 sale, newest 2026-10-15 at $28,488
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Machoke #51/110
 `machoke-legendary-collection-reverse-holo-51` · checked 2026-12-04 · Fanatics, Heritage, Goldin
