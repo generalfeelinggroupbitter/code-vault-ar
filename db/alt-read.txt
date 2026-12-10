@@ -4450,3 +4450,5 @@ lickilicky-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12
 lickitung-japanese-southern-islands-108 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 95 from Alt; pop 33 grades
 lickitung-japanese-vending-series-1-108 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 29 from Alt; pop 15 grades
 light-arcanine-japanese-neo-destiny-holo-59 | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 141 from Alt; pop 44 grades
+light-arcanine-neo-destiny-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 101 from Alt; pop 33 grades
+light-azumarill-japanese-neo-destiny-holo-184 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 106 from Alt; pop 33 grades

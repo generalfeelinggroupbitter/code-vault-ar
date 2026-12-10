@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 188298 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 188495 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18474,11 +18474,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-02 at $1,776
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Azumarill #184 Holo
-`light-azumarill-japanese-neo-destiny-holo-184` · checked 2026-12-05 · -
+`light-azumarill-japanese-neo-destiny-holo-184` · checked 2026-12-10 · https://alt.xyz/itm/81fc5d54-654a-4369-9365-0a48c228eb74/sold
 
-- **PSA 10**: 7 sales, newest 2026-08-07 at $375
-- **PSA 9**: 1 sale, newest 2026-09-04 at $56
-- **CGC 10**: 1 sale, newest 2026-01-01 at $100
+- **PSA 10**: 13 sales, newest 2026-11-29 at $360
+- **PSA 9**: 14 sales, newest 2026-12-06 at $56
+- **PSA 8**: 12 sales, newest 2026-11-04 at $48
+- **PSA 7**: 1 sale, newest 2026-10-12 at $30
+- **PSA 6**: 3 sales, newest 2026-12-03 at $21
+- **PSA 5**: 1 sale, newest 2026-02-13 at $17
+- **PSA 4**: 1 sale, newest 2026-08-19 at $17
+- **CGC 10**: 12 sales, newest 2026-12-05 at $103
+- **CGC 9.5**: 2 sales, newest 2026-05-29 at $80
+- **CGC 9**: 16 sales, newest 2026-11-30 at $31
+- **CGC 8.5**: 7 sales, newest 2026-11-22 at $37
+- **CGC 8**: 9 sales, newest 2026-11-08 at $31
+- **BGS 9.5**: 2 sales, newest 2026-11-01 at $300
+- **BGS 9**: 2 sales, newest 2026-03-31 at $55
+- **CGC 2**: 1 sale, newest 2026-09-20 at $11
+- **CGC 6.5**: 2 sales, newest 2026-11-03 at $9
+- **CGC 7.5**: 5 sales, newest 2026-11-29 at $26
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-09-18 at $600
+- **PSA 8.5**: 1 sale, newest 2026-12-06 at $88
+- **PSA Authentic**: 1 sale, newest 2026-04-27 at $999
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Dragonite #149 Holo
 `light-dragonite-japanese-neo-destiny-holo-149` · checked 2026-12-05 · -
@@ -25107,10 +25125,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-23 at $504
 
 ## 2002 Pokémon Neo Destiny 1st Edition Light Arcanine #12/105 Holo
-`light-arcanine-neo-destiny-1st-edition-holo-12` · checked 2026-12-04 · Fanatics
+`light-arcanine-neo-destiny-1st-edition-holo-12` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/8bbe6e1a-0cf8-4439-81fb-276154522cc6/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-20 at $2,099
-- **PSA 5**: 1 sale, newest 2026-11-16 at $552
+- **PSA 10**: 11 sales, newest 2026-11-08 at $22,800
+- **PSA 9**: 14 sales, newest 2026-11-22 at $3,167
+- **PSA 8**: 16 sales, newest 2026-12-01 at $1,450
+- **PSA 7**: 8 sales, newest 2026-10-24 at $960
+- **PSA 6**: 6 sales, newest 2026-11-29 at $875
+- **PSA 5**: 7 sales, newest 2026-12-05 at $800
+- **PSA 1**: 1 sale, newest 2026-10-08 at $1,200
+- **CGC 10**: 7 sales, newest 2026-11-04 at $3,605
+- **CGC 9.5**: 3 sales, newest 2026-11-16 at $1,225
+- **CGC 9**: 4 sales, newest 2026-11-16 at $1,625
+- **CGC 8.5**: 9 sales, newest 2026-11-16 at $865
+- **CGC 7**: 1 sale, newest 2026-10-06 at $850
+- **BGS 9.5**: 1 sale, newest 2026-05-16 at $2,327
+- **BGS 9**: 4 sales, newest 2026-09-06 at $1,400
+- **BGS 8**: 3 sales, newest 2026-10-17 at $1,502
+- **CGC 6**: 2 sales, newest 2026-01-23 at $410
+- **CGC 7.5**: 3 sales, newest 2026-11-16 at $800
+- **PSA 8.5**: 1 sale, newest 2026-10-28 at $2,500
 
 ## 2002 Pokémon Neo Destiny 1st Edition Light Azumarill #13/105 Holo
 `light-azumarill-neo-destiny-1st-edition-holo-13` · checked 2026-12-04 · Fanatics, Goldin
