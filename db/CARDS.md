@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 224725 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 224792 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34115,9 +34115,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-09-03 at $163
 
 ## 2005 Pokémon EX Delta Species Snow-cloud Castform #29 Reverse Holo
-`snow-cloud-castform-ex-delta-species-reverse-holo-29` · checked 2026-12-06 · eBay
+`snow-cloud-castform-ex-delta-species-reverse-holo-29` · checked 2026-12-11 · eBay, https://alt.xyz/itm/8cf75a1f-c935-46b6-8c60-9db1d722fde1/sold
 
-- **PSA 10**: 1 sale, newest 2025-11-30 at $400
+- **PSA 10**: 12 sales, newest 2026-11-19 at $2,641
+- **PSA 9**: 15 sales, newest 2026-11-01 at $280
+- **PSA 8**: 5 sales, newest 2026-10-16 at $80
+- **PSA 6**: 2 sales, newest 2026-07-26 at $21
+- **CGC 10**: 9 sales, newest 2026-11-08 at $293
+- **CGC 9.5**: 2 sales, newest 2026-05-24 at $106
+- **CGC 9**: 6 sales, newest 2026-09-07 at $100
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $32
+- **CGC 8**: 2 sales, newest 2026-11-01 at $55
+- **CGC 7.5**: 2 sales, newest 2026-04-26 at $24
 
 ## 2005 Pokémon EX Delta Species Starmie #15 Holo
 `starmie-ex-delta-species-holo-15` · checked 2026-12-06 · eBay
@@ -41875,9 +41884,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $588
 
 ## 2007 Pokémon EX Power Keepers Snorunt #64 Reverse Holo
-`snorunt-ex-power-keepers-reverse-holo-64` · checked 2026-12-08 · Fanatics
+`snorunt-ex-power-keepers-reverse-holo-64` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/e5193cba-a21b-4b3d-b65b-1c6cc733b9a8/sold
 
-- **CGC 9**: 1 sale, newest 2026-12-04 at $60
+- **PSA 9**: 1 sale, newest 2026-03-08 at $65
+- **PSA 8**: 5 sales, newest 2026-10-06 at $100
+- **CGC 10**: 1 sale, newest 2026-10-05 at $294
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $32
+- **CGC 9**: 3 sales, newest 2026-09-11 at $60
+- **CGC 8**: 1 sale, newest 2026-11-29 at $46
 
 ## 2007 Pokémon EX Power Keepers Torchic #67 Reverse Holo
 `torchic-ex-power-keepers-reverse-holo-67` · checked 2026-12-08 · eBay

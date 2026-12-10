@@ -5063,3 +5063,5 @@ snorlax-japanese-topsun-green-back-143 | ONEREAD-DONE | 2026-12-11 | replaced 1 
 snorlax-japanese-vending-series-1-143 | ONEREAD-DONE | 2026-12-11 | replaced 98 sales of the last 12 months with 114 from Alt; pop 19 grades
 snorlax-legendary-collection-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 203 from Alt; pop 44 grades
 snorlax-sv-black-star-promo-051-holo | ONEREAD-DONE | 2026-12-11 | replaced 11 sales of the last 12 months with 295 from Alt; pop 37 grades
+snorunt-ex-power-keepers-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 12 from Alt; pop 23 grades
+snow-cloud-castform-ex-delta-species-reverse-holo-29 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 56 from Alt; pop 23 grades
