@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 198551 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 198632 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25772,12 +25772,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-19 at $470
 
 ## 2002 Pokémon Neo Destiny 1st Edition Miracle Energy #16/105 Holo
-`miracle-energy-neo-destiny-1st-edition-holo-16` · checked 2026-12-04 · Fanatics, Goldin
+`miracle-energy-neo-destiny-1st-edition-holo-16` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/022c04ca-7efb-4e4f-a275-7cf94b9985ca/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-06 at $739
-- **PSA 9**: 1 sale, newest 2026-11-23 at $70
-- **PSA 8**: 1 sale, newest 2026-05-04 at $33
-- **CGC 9**: 1 sale, newest 2026-11-23 at $42
+- **PSA 10**: 16 sales, newest 2026-11-11 at $677
+- **PSA 9**: 13 sales, newest 2026-11-22 at $70
+- **PSA 8**: 11 sales, newest 2026-12-08 at $67
+- **PSA 7**: 1 sale, newest 2026-06-14 at $33
+- **CGC 10**: 2 sales, newest 2026-04-05 at $113
+- **CGC 9**: 2 sales, newest 2026-11-22 at $42
+- **CGC 8.5**: 3 sales, newest 2026-07-23 at $75
+- **BGS 9.5**: 1 sale, newest 2026-10-15 at $250
+- **CGC 7.5**: 1 sale, newest 2026-12-09 at $38
 
 ## 2002 Pokémon Neo Destiny 1st Edition Shining Celebi #106/105 Holo
 `shining-celebi-neo-destiny-1st-edition-holo-106` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/8d0fea63-da83-476e-8c44-0ace6da32dd0/sold
@@ -28812,9 +28817,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-02 at $99
 
 ## 2004 Pokémon EX Hidden Legends Minun #67 Reverse Holo
-`minun-ex-hidden-legends-reverse-holo-67` · checked 2026-12-06 · eBay
+`minun-ex-hidden-legends-reverse-holo-67` · checked 2026-12-10 · eBay, https://alt.xyz/itm/4c5beb79-b628-4062-8fcd-cc6f29316682/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-28 at $827
+- **PSA 9**: 8 sales, newest 2026-11-29 at $1,225
+- **PSA 8**: 7 sales, newest 2026-11-15 at $445
+- **PSA 7**: 3 sales, newest 2026-12-07 at $255
+- **PSA 5**: 1 sale, newest 2026-08-31 at $100
+- **CGC 10**: 8 sales, newest 2026-10-18 at $1,180
+- **CGC 9.5**: 2 sales, newest 2026-07-12 at $372
+- **CGC 9**: 4 sales, newest 2026-09-18 at $359
+- **CGC 8**: 2 sales, newest 2026-04-23 at $90
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $54
 
 ## 2004 Pokémon EX Hidden Legends Ninetales #22 Reverse Holo
 `ninetales-ex-hidden-legends-reverse-holo-22` · checked 2026-12-06 · eBay
