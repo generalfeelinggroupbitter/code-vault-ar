@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228803 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228869 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -862,9 +862,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-01-25 at $20
 
 ## 1995 Pokémon Japanese Topsun Green Back Tangela #114
-`tangela-japanese-topsun-green-back-114` · checked 2026-12-05 · -
+`tangela-japanese-topsun-green-back-114` · checked 2026-12-11 · https://alt.xyz/itm/3449a250-2762-46c8-b7d3-3b7fafb4d135/sold
 
 - **PSA 10**: 1 sale, newest 2026-05-31 at $787
+- **PSA 9**: 3 sales, newest 2026-09-13 at $62
+- **PSA 8**: 1 sale, newest 2026-10-05 at $55
+- **PSA 2**: 1 sale, newest 2026-05-27 at $37
+- **CGC 8**: 1 sale, newest 2026-11-15 at $17
 
 ## 1995 Pokémon Japanese Topsun Green Back Tentacruel #73
 `tentacruel-japanese-topsun-green-back-73` · checked 2026-12-05 · -
@@ -7267,11 +7271,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-11-17 at $270
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Tangela #114
-`tangela-japanese-vending-series-2-114` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`tangela-japanese-vending-series-2-114` · checked 2026-12-11 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/e4b94d2a-7557-4b4b-8ee7-aff1bae6eacf/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-13 at $79
-- **CGC 8**: 1 sale, newest 2026-10-26 at $23
-- **CGC 6.5**: 1 sale, newest 2026-10-26 at $14
+- **PSA 10**: 16 sales, newest 2026-12-01 at $550
+- **PSA 9**: 14 sales, newest 2026-12-06 at $110
+- **PSA 8**: 3 sales, newest 2026-10-13 at $79
+- **PSA 3**: 2 sales, newest 2026-10-27 at $41
+- **CGC 10**: 11 sales, newest 2026-11-03 at $199
+- **CGC 9.5**: 4 sales, newest 2026-12-04 at $90
+- **CGC 9**: 3 sales, newest 2026-10-17 at $61
+- **CGC 8.5**: 1 sale, newest 2026-10-17 at $35
+- **CGC 8**: 2 sales, newest 2026-10-25 at $23
+- **CGC 4.5**: 2 sales, newest 2026-12-01 at $21
+- **CGC 5**: 1 sale, newest 2026-11-30 at $13
+- **CGC 6**: 1 sale, newest 2026-08-02 at $12
+- **CGC 6.5**: 2 sales, newest 2026-11-29 at $21
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $14
 
 ## 1998 Pokémon Japanese Vending Series 2 Articuno #144
 `articuno-japanese-vending-series-2-144` · checked 2026-12-09 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/a2d7a292-76cc-4efb-b137-9cc41a8d7e4a/sold

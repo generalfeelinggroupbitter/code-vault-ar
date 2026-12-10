@@ -5150,3 +5150,5 @@ taillow-ex-delta-species-reverse-holo-86 | ONEREAD-DONE | 2026-12-11 | replaced 
 tangela-aquapolis-reverse-holo-112 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 13 from Alt; pop 17 grades
 tangela-great-encounters-reverse-holo-87 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 7 from Alt; pop 12 grades
 tangela-japanese-topsun-blue-back-114 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 15 from Alt; pop 9 grades
+tangela-japanese-topsun-green-back-114 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 7 from Alt; pop 21 grades
+tangela-japanese-vending-series-2-114 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 63 from Alt; pop 22 grades
