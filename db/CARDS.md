@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 188662 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 188939 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18527,14 +18527,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6.5**: 1 sale, newest 2026-10-29 at $132
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Togetic #176 Holo
-`light-togetic-japanese-neo-destiny-holo-176` · checked 2026-12-05 · -
+`light-togetic-japanese-neo-destiny-holo-176` · checked 2026-12-10 · https://alt.xyz/itm/a0bbd15f-3e49-4fc6-8b19-d341d127273a/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-23 at $780
-- **PSA 9**: 4 sales, newest 2026-08-31 at $150
-- **PSA 8**: 5 sales, newest 2026-10-05 at $91
-- **CGC 10**: 1 sale, newest 2026-05-11 at $204
-- **CGC 9**: 1 sale, newest 2026-06-01 at $72
-- **CGC 8**: 1 sale, newest 2026-07-31 at $75
+- **PSA 10**: 18 sales, newest 2026-11-22 at $780
+- **PSA 9**: 17 sales, newest 2026-11-29 at $98
+- **PSA 8**: 12 sales, newest 2026-12-08 at $63
+- **PSA 7**: 8 sales, newest 2026-11-20 at $40
+- **PSA 6**: 1 sale, newest 2026-01-02 at $35
+- **CGC 10**: 9 sales, newest 2026-10-29 at $205
+- **CGC 9.5**: 2 sales, newest 2026-09-04 at $85
+- **CGC 9**: 16 sales, newest 2026-11-30 at $155
+- **CGC 8.5**: 12 sales, newest 2026-12-01 at $59
+- **CGC 8**: 8 sales, newest 2026-11-29 at $36
+- **CGC 7**: 3 sales, newest 2026-10-25 at $42
+- **BGS 9.5**: 3 sales, newest 2026-09-08 at $105
+- **BGS 9**: 1 sale, newest 2026-04-12 at $55
+- **CGC 5.5**: 2 sales, newest 2026-11-01 at $22
+- **CGC 6**: 1 sale, newest 2026-11-08 at $23
+- **CGC 6.5**: 4 sales, newest 2026-11-08 at $25
+- **CGC 7.5**: 4 sales, newest 2026-11-29 at $31
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-08-03 at $1,150
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Celebi #251 Holo
 `shining-celebi-japanese-neo-destiny-holo-251` · checked 2026-12-05 · -
@@ -25594,12 +25607,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-12-22 at $270
 
 ## 2002 Pokémon Neo Destiny Unlimited Light Dragonite #14/105 Holo
-`light-dragonite-neo-destiny-unlimited-holo-14` · checked 2026-12-04 · Fanatics, Goldin
+`light-dragonite-neo-destiny-unlimited-holo-14` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/cd7e9191-2b56-4d50-8f70-17122a720918/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $6,126
-- **PSA 9**: 2 sales, newest 2026-11-23 at $690
-- **PSA 8**: 2 sales, newest 2023-09-29 at $93
-- **PSA 6**: 1 sale, newest 2026-11-30 at $264
+- **PSA 10**: 7 sales, newest 2026-11-29 at $6,126
+- **PSA 9**: 17 sales, newest 2026-11-22 at $690
+- **PSA 8**: 16 sales, newest 2026-12-07 at $470
+- **PSA 7**: 15 sales, newest 2026-11-29 at $400
+- **PSA 6**: 13 sales, newest 2026-12-08 at $320
+- **PSA 5**: 14 sales, newest 2026-08-10 at $200
+- **PSA 4**: 11 sales, newest 2026-12-04 at $250
+- **PSA 3**: 6 sales, newest 2026-12-08 at $149
+- **PSA 2**: 3 sales, newest 2026-10-15 at $175
+- **PSA 1**: 14 sales, newest 2026-11-15 at $128
+- **CGC 10**: 4 sales, newest 2026-09-20 at $1,325
+- **CGC 9.5**: 1 sale, newest 2026-04-06 at $700
+- **CGC 9**: 10 sales, newest 2026-06-17 at $675
+- **CGC 8.5**: 12 sales, newest 2026-09-17 at $475
+- **CGC 8**: 8 sales, newest 2026-08-29 at $399
+- **CGC 7**: 2 sales, newest 2026-10-02 at $500
+- **BGS 9**: 1 sale, newest 2026-01-21 at $370
+- **BGS 8.5**: 5 sales, newest 2026-11-02 at $700
+- **BGS 8**: 4 sales, newest 2026-11-23 at $599
+- **BGS 6**: 1 sale, newest 2026-04-12 at $170
+- **BGS 6.5**: 2 sales, newest 2026-04-13 at $188
+- **BGS 7**: 1 sale, newest 2026-04-12 at $233
+- **CGC 3**: 1 sale, newest 2026-10-18 at $115
+- **CGC 6.5**: 3 sales, newest 2026-10-15 at $300
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $156
+- **PSA 8.5**: 2 sales, newest 2026-05-17 at $440
 
 ## 2002 Pokémon Neo Destiny Unlimited Shining Celebi #106/105 Holo
 `shining-celebi-neo-destiny-unlimited-holo-106` · checked 2026-12-04 · Fanatics, Goldin
