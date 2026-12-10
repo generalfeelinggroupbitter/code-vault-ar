@@ -4666,3 +4666,5 @@ nidoking-japanese-wind-from-the-sea-holo-88 | ONEREAD-DONE | 2026-12-10 | replac
 nidoqueen-japanese-mysterious-mountains-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 40 from Alt; pop 23 grades
 nidoqueen-japanese-mysterious-mountains-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 16 from Alt; pop 15 grades
 nidoqueen-legendary-collection-reverse-holo-32 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 161 from Alt; pop 39 grades
+nidoqueen-skyridge-holo-h21 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 97 from Alt; pop 34 grades
+nidoran-ex-firered-leafgreen-reverse-holo-70 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 1 from Alt

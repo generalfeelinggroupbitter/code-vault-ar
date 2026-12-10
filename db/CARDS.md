@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 201202 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 201294 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26969,11 +26969,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-06-07 at $1,200
 
 ## 2002 Pokémon Skyridge Holo Nidoqueen #H21/165
-`nidoqueen-skyridge-holo-h21` · checked 2026-12-04 · Fanatics, Goldin
+`nidoqueen-skyridge-holo-h21` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/38acbe89-95d8-4bba-8eee-f60b3dacf1aa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,000
-- **PSA 8**: 1 sale, newest 2026-03-02 at $215
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $2,200
+- **PSA 10**: 12 sales, newest 2026-12-06 at $2,836
+- **PSA 9**: 14 sales, newest 2026-11-26 at $468
+- **PSA 8**: 16 sales, newest 2026-11-13 at $475
+- **PSA 7**: 11 sales, newest 2026-12-06 at $600
+- **PSA 6**: 2 sales, newest 2026-11-16 at $400
+- **PSA 5**: 3 sales, newest 2026-11-16 at $196
+- **PSA 4**: 2 sales, newest 2026-10-22 at $300
+- **PSA 3**: 1 sale, newest 2026-11-09 at $203
+- **PSA 1**: 2 sales, newest 2026-10-05 at $332
+- **CGC 10**: 7 sales, newest 2026-09-23 at $999
+- **CGC 9.5**: 1 sale, newest 2026-08-15 at $500
+- **CGC 9**: 5 sales, newest 2026-11-19 at $504
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $200
+- **CGC 8**: 1 sale, newest 2026-10-06 at $713
+- **BGS 9.5**: 4 sales, newest 2026-10-29 at $915
+- **BGS 9**: 3 sales, newest 2026-11-11 at $262
+- **BGS 8.5**: 1 sale, newest 2026-11-08 at $346
+- **BGS 8**: 1 sale, newest 2026-06-28 at $382
+- **CGC Pristine 10**: 6 sales, newest 2026-09-13 at $2,400
+- **PSA 8.5**: 2 sales, newest 2026-06-08 at $500
 
 ## 2002 Pokémon Skyridge Holo Piloswine #H22/165
 `piloswine-skyridge-holo-h22` · checked 2026-12-04 · Fanatics, Goldin
@@ -28581,10 +28598,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $4,000
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoran #70 Reverse Holo
-`nidoran-ex-firered-leafgreen-reverse-holo-70` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`nidoran-ex-firered-leafgreen-reverse-holo-70` · checked 2026-12-10 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/d044f7df-9cfa-4fe3-8303-116038d71db5/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-02 at $660
-- **PSA 9**: 1 sale, newest 2026-12-04 at $103
+- **BGS 9**: 1 sale, newest 2026-10-10 at $105
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoran #71 Reverse Holo
 `nidoran-ex-firered-leafgreen-reverse-holo-71` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics

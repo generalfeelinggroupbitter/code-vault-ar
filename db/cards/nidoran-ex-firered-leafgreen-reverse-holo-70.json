@@ -10,16 +10,10 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-04",
-   "g": "PSA 9",
-   "usd": 103,
-   "v": "Alt"
-  },
-  {
-   "d": "2026-08-02",
-   "g": "PSA 10",
-   "usd": 660,
-   "v": "eBay"
+   "d": "2026-10-10",
+   "g": "BGS 9",
+   "usd": 105,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "not": [
@@ -43,9 +37,10 @@
   "Alt",
   "Goldin",
   "Heritage",
-  "Fanatics"
+  "Fanatics",
+  "https://alt.xyz/itm/d044f7df-9cfa-4fe3-8303-116038d71db5/sold"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-10",
  "noSales": [],
  "pop": [
   [
