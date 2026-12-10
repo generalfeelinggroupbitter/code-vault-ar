@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 225636 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 225779 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34206,16 +34206,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-04-26 at $24
 
 ## 2005 Pokémon EX Delta Species Starmie #15 Holo
-`starmie-ex-delta-species-holo-15` · checked 2026-12-06 · eBay
+`starmie-ex-delta-species-holo-15` · checked 2026-12-11 · eBay, https://alt.xyz/itm/459ed0ac-43d9-4af8-9672-cba7cfb8e164/sold
 
-- **PSA 10**: 1 sale, newest 2024-03-22 at $229
-- **PSA 9**: 2 sales, newest 2026-03-09 at $100
+- **PSA 10**: 15 sales, newest 2026-11-11 at $1,375
+- **PSA 9**: 13 sales, newest 2026-11-22 at $307
+- **PSA 8**: 13 sales, newest 2026-08-23 at $76
+- **PSA 7**: 8 sales, newest 2026-10-16 at $120
+- **PSA 6**: 2 sales, newest 2026-12-05 at $100
+- **PSA 1**: 2 sales, newest 2026-12-06 at $85
+- **CGC 10**: 9 sales, newest 2026-10-11 at $450
+- **CGC 9.5**: 5 sales, newest 2026-09-27 at $125
+- **CGC 9**: 9 sales, newest 2026-12-02 at $81
+- **CGC 8.5**: 2 sales, newest 2026-10-05 at $50
+- **CGC 7**: 1 sale, newest 2026-07-20 at $48
+- **CGC 6**: 1 sale, newest 2026-02-05 at $21
 
 ## 2005 Pokémon EX Delta Species Starmie #15 Reverse Holo
-`starmie-ex-delta-species-reverse-holo-15` · checked 2026-12-06 · eBay
+`starmie-ex-delta-species-reverse-holo-15` · checked 2026-12-11 · eBay, https://alt.xyz/itm/5afa36b3-f25a-4778-b042-7dc40e73c6d9/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-26 at $4,500
-- **PSA 8**: 2 sales, newest 2026-05-20 at $79
+- **PSA 10**: 11 sales, newest 2026-11-12 at $4,200
+- **PSA 9**: 15 sales, newest 2026-10-18 at $800
+- **PSA 8**: 14 sales, newest 2026-11-29 at $208
+- **PSA 7**: 2 sales, newest 2026-08-16 at $68
+- **PSA 6**: 2 sales, newest 2026-10-11 at $38
+- **PSA 5**: 2 sales, newest 2026-09-22 at $51
+- **PSA 4**: 1 sale, newest 2026-09-27 at $52
+- **PSA 1**: 3 sales, newest 2026-10-22 at $105
+- **CGC 10**: 5 sales, newest 2026-10-16 at $740
+- **CGC 9.5**: 1 sale, newest 2026-01-06 at $125
+- **CGC 9**: 5 sales, newest 2026-11-29 at $156
+- **CGC 8.5**: 1 sale, newest 2026-03-18 at $70
+- **CGC 7**: 1 sale, newest 2026-01-18 at $35
+- **BGS 9**: 2 sales, newest 2026-10-08 at $240
+- **BGS 8.5**: 1 sale, newest 2026-03-08 at $44
+- **CGC 5**: 1 sale, newest 2026-06-03 at $30
+- **CGC Pristine 10**: 3 sales, newest 2026-08-08 at $1,400
 
 ## 2005 Pokémon EX Delta Species Starmie #30 Reverse Holo
 `starmie-ex-delta-species-reverse-holo-30` · checked 2026-12-06 · eBay
