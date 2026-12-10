@@ -4764,3 +4764,5 @@ piloswine-skyridge-holo-h22 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of th
 piloswine-skyridge-reverse-holo-24 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 32 from Alt; pop 17 grades
 pineco-ex-unseen-forces-reverse-holo-66 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 18 grades
 pinsir-ex-hidden-legends-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 71 from Alt; pop 24 grades
+pinsir-ex-legend-maker-reverse-holo-24 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 50 from Alt; pop 23 grades
+pinsir-japanese-topsun-green-back-127 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 14 from Alt; pop 22 grades

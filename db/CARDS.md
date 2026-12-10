@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206149 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206212 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -733,9 +733,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-14 at $2,400
 
 ## 1995 Pokémon Japanese Topsun Green Back Pinsir #127
-`pinsir-japanese-topsun-green-back-127` · checked 2026-12-05 · -
+`pinsir-japanese-topsun-green-back-127` · checked 2026-12-10 · https://alt.xyz/itm/e0c12163-bc8c-41aa-b785-029583729101/sold
 
 - **PSA 10**: 1 sale, newest 2024-10-01 at $152
+- **PSA 9**: 4 sales, newest 2026-10-08 at $100
+- **PSA 8**: 3 sales, newest 2026-10-20 at $75
+- **PSA 7**: 1 sale, newest 2026-12-03 at $27
+- **PSA 5**: 2 sales, newest 2026-11-20 at $30
+- **PSA 1**: 1 sale, newest 2026-01-11 at $39
+- **CGC 9.5**: 1 sale, newest 2026-10-11 at $40
+- **CGC 8.5**: 1 sale, newest 2026-07-16 at $30
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $16
 
 ## 1995 Pokémon Japanese Topsun Green Back Raticate #20
 `raticate-japanese-topsun-green-back-20` · checked 2026-12-05 · -
@@ -37204,9 +37212,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 3 sales, newest 2026-06-01 at $600
 
 ## 2006 Pokémon EX Legend Maker Pinsir #24 Reverse Holo
-`pinsir-ex-legend-maker-reverse-holo-24` · checked 2026-12-06 · Fanatics, Heritage
+`pinsir-ex-legend-maker-reverse-holo-24` · checked 2026-12-10 · Fanatics, Heritage, https://alt.xyz/itm/5f2917f3-edc2-4fd6-83c8-db5bddd03d13/sold
 
-- **CGC 9**: 1 sale, newest 2026-12-02 at $75
+- **PSA 10**: 3 sales, newest 2026-10-15 at $18,750
+- **PSA 9**: 10 sales, newest 2026-11-04 at $370
+- **PSA 8**: 8 sales, newest 2026-10-13 at $300
+- **PSA 7**: 5 sales, newest 2026-08-16 at $42
+- **PSA 6**: 2 sales, newest 2026-12-03 at $83
+- **PSA 5**: 2 sales, newest 2026-06-25 at $21
+- **CGC 10**: 5 sales, newest 2026-10-02 at $405
+- **CGC 9**: 8 sales, newest 2026-12-01 at $75
+- **CGC 8.5**: 3 sales, newest 2026-08-09 at $31
+- **CGC 8**: 1 sale, newest 2026-03-18 at $40
+- **CGC 7**: 1 sale, newest 2026-01-10 at $20
+- **BGS 8.5**: 1 sale, newest 2026-01-29 at $23
+- **CGC 5.5**: 1 sale, newest 2026-06-24 at $10
 
 ## 2006 Pokémon EX Legend Maker Regice #90 Gold Star Holo
 `regice-ex-legend-maker-gold-star-holo-90` · checked 2026-12-07 · eBay, Fanatics, Heritage
