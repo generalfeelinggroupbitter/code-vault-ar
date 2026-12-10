@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182756 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182897 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19051,17 +19051,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $2,760
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Umbreon #91 Holo
-`karen-s-umbreon-japanese-vs-series-1st-edition-holo-91` · checked 2026-12-05 · -
+`karen-s-umbreon-japanese-vs-series-1st-edition-holo-91` · checked 2026-12-10 · https://alt.xyz/itm/ca0869e6-9cbd-4fba-bff3-32f5f58565d6/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-09 at $13,200
-- **PSA 9**: 15 sales, newest 2026-12-03 at $5,200
-- **PSA 8**: 7 sales, newest 2026-12-02 at $3,000
-- **PSA 7**: 7 sales, newest 2026-11-29 at $2,127
-- **PSA 6**: 6 sales, newest 2026-11-29 at $1,676
-- **PSA 5**: 1 sale, newest 2025-12-30 at $960
-- **PSA 4**: 5 sales, newest 2026-11-29 at $1,500
-- **PSA 3**: 1 sale, newest 2025-09-03 at $550
-- **CGC 8**: 1 sale, newest 2026-11-09 at $2,640
+- **PSA 10**: 21 sales, newest 2026-12-06 at $9,677
+- **PSA 9**: 21 sales, newest 2026-12-06 at $4,462
+- **PSA 8**: 16 sales, newest 2026-12-02 at $3,000
+- **PSA 7**: 17 sales, newest 2026-11-29 at $2,127
+- **PSA 6**: 17 sales, newest 2026-11-29 at $1,693
+- **PSA 5**: 16 sales, newest 2026-11-27 at $1,692
+- **PSA 4**: 16 sales, newest 2026-11-29 at $1,500
+- **PSA 3**: 6 sales, newest 2026-10-06 at $2,225
+- **PSA 2**: 5 sales, newest 2026-12-02 at $1,799
+- **PSA 1**: 14 sales, newest 2026-11-22 at $1,125
+- **CGC 10**: 4 sales, newest 2026-10-08 at $7,800
+- **CGC 9.5**: 1 sale, newest 2026-07-19 at $7,500
+- **CGC 9**: 2 sales, newest 2026-02-14 at $2,090
+- **CGC 8.5**: 3 sales, newest 2026-09-27 at $3,693
+- **CGC 8**: 3 sales, newest 2026-11-08 at $2,640
+- **BGS 9.5**: 8 sales, newest 2026-08-20 at $8,000
+- **BGS 9**: 7 sales, newest 2026-08-13 at $5,700
+- **BGS 8.5**: 3 sales, newest 2026-03-18 at $2,000
+- **BGS 8**: 1 sale, newest 2026-07-08 at $2,550
+- **BGS 4**: 1 sale, newest 2026-11-08 at $1,517
+- **BGS 6**: 1 sale, newest 2026-08-20 at $1,764
+- **BGS 7**: 7 sales, newest 2026-12-06 at $2,295
+- **BGS 7.5**: 1 sale, newest 2025-12-28 at $1,176
+- **CGC 4**: 2 sales, newest 2026-10-08 at $1,652
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $1,999
+- **CGC 6**: 1 sale, newest 2026-04-18 at $1,600
+- **CGC 7.5**: 1 sale, newest 2026-04-17 at $2,250
+- **CGC Pristine 10**: 1 sale, newest 2026-03-31 at $13,000
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Lance's Charizard #97 Holo
 `lance-s-charizard-japanese-vs-series-1st-edition-holo-97` · checked 2026-12-05 · -

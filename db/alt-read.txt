@@ -4363,3 +4363,4 @@ kakuna-japanese-vending-series-1-14 | ONEREAD-DONE | 2026-12-10 | replaced 11 sa
 kangaskhan-japanese-topsun-green-back-115 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 6 from Alt; pop 10 grades
 kangaskhan-japanese-vending-series-3-115 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 37 from Alt; pop 12 grades
 karen-s-tyranitar-japanese-vs-series-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 96 from Alt; pop 37 grades
+karen-s-umbreon-japanese-vs-series-1st-edition-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 40 sales of the last 12 months with 181 from Alt; pop 48 grades
