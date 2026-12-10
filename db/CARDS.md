@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 201990 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 202052 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -271,9 +271,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-05-10 at $1,220
 
 ## 1995 Pokémon Japanese Topsun Blue Back Ninetales #38
-`ninetales-japanese-topsun-blue-back-38` · checked 2026-12-05 · -
+`ninetales-japanese-topsun-blue-back-38` · checked 2026-12-10 · https://alt.xyz/itm/44de4b57-52d1-4be3-b39b-8be50c7aca2e/sold
 
-- **PSA 7**: 1 sale, newest 2026-12-03 at $57
+- **PSA 9**: 2 sales, newest 2026-10-31 at $300
+- **PSA 8**: 5 sales, newest 2026-12-08 at $30
+- **PSA 7**: 2 sales, newest 2026-12-03 at $57
+- **PSA 4**: 1 sale, newest 2026-03-28 at $21
 
 ## 1995 Pokémon Japanese Topsun Blue Back Onix #95
 `onix-japanese-topsun-blue-back-95` · checked 2026-12-05 · -
@@ -23089,9 +23092,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-30 at $660
 
 ## 2002 Pokémon Expedition Reverse Holo Ninetales #21/165
-`ninetales-expedition-reverse-holo-21` · checked 2026-12-04 · Fanatics, Goldin
+`ninetales-expedition-reverse-holo-21` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/a554c7ab-182f-470c-a68d-f430c9490857/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $4,920
+- **PSA 10**: 6 sales, newest 2026-11-22 at $4,440
+- **PSA 9**: 12 sales, newest 2026-11-08 at $468
+- **PSA 8**: 12 sales, newest 2026-12-08 at $198
+- **PSA 7**: 6 sales, newest 2026-10-12 at $145
+- **PSA 6**: 1 sale, newest 2026-02-13 at $22
+- **PSA 1**: 1 sale, newest 2026-08-25 at $70
+- **CGC 10**: 1 sale, newest 2026-07-23 at $350
+- **CGC 9.5**: 1 sale, newest 2026-01-28 at $60
+- **CGC 9**: 6 sales, newest 2026-10-12 at $249
+- **CGC 8.5**: 3 sales, newest 2026-11-19 at $81
+- **CGC 7**: 1 sale, newest 2026-09-20 at $90
+- **CGC 5.5**: 2 sales, newest 2026-05-16 at $40
+- **CGC 6**: 1 sale, newest 2025-12-30 at $20
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $60
+- **CGC 7.5**: 1 sale, newest 2026-08-09 at $38
 
 ## 2002 Pokémon Expedition Reverse Holo Pichu #22/165
 `pichu-expedition-reverse-holo-22` · checked 2026-12-04 · Fanatics, Goldin
