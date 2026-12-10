@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 212641 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 212667 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7833,13 +7833,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-04-23 at $51
 
 ## 1998 Pokémon Japanese Vending Series 3 Rhydon #112
-`rhydon-japanese-vending-series-3-112` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`rhydon-japanese-vending-series-3-112` · checked 2026-12-11 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/461c7467-75b4-45e3-8da9-023c4474c038/sold
 
-- **PSA 10**: 18 sales, newest 2026-11-23 at $990
-- **PSA 9**: 3 sales, newest 2026-11-14 at $232
-- **PSA 8**: 4 sales, newest 2026-09-22 at $87
+- **PSA 10**: 19 sales, newest 2026-12-06 at $1,220
+- **PSA 9**: 15 sales, newest 2026-11-18 at $220
+- **PSA 8**: 7 sales, newest 2026-11-28 at $65
 - **PSA 7**: 1 sale, newest 2023-12-29 at $12
-- **CGC 9**: 1 sale, newest 2026-11-16 at $62
+- **PSA 6**: 1 sale, newest 2026-06-06 at $28
+- **PSA 5**: 1 sale, newest 2026-08-05 at $54
+- **PSA 4**: 1 sale, newest 2026-10-27 at $41
+- **PSA 3**: 1 sale, newest 2026-11-30 at $40
+- **PSA 1**: 1 sale, newest 2026-12-06 at $162
 
 ## 1998 Pokémon Japanese Vending Series 3 Scyther #123
 `scyther-japanese-vending-series-3-123` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
@@ -41895,13 +41899,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-27 at $2,102
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Rhyperior Lv.X 1st Edition Holo
-`rhyperior-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo` · checked 2026-12-08 · -
+`rhyperior-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo` · checked 2026-12-11 · https://alt.xyz/itm/7a01de04-f893-4131-8870-6d803d042fa4/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-23 at $876
 - **CGC 10**: 4 sales, newest 2026-11-25 at $209
 - **CGC 9**: 1 sale, newest 2026-02-28 at $44
 - **CGC 8.5**: 2 sales, newest 2026-12-05 at $40
 - **CGC 8**: 2 sales, newest 2026-06-14 at $16
+- **CGC 7**: 1 sale, newest 2026-10-14 at $39
+- **CGC 3**: 1 sale, newest 2026-08-02 at $10
+- **CGC 7.5**: 1 sale, newest 2026-11-05 at $49
+- **CGC Authentic**: 1 sale, newest 2026-01-07 at $25
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $396
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Spiritomb Holo
 `spiritomb-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -

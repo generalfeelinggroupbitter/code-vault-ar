@@ -4901,3 +4901,5 @@ rhydon-ex-emerald-reverse-holo-19 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales
 rhydon-japanese-split-earth-1st-edition-holo-55 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 50 from Alt; pop 21 grades
 rhydon-japanese-split-earth-holo-55 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 25 from Alt; pop 16 grades
 rhydon-japanese-topsun-blue-back-112 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 18 from Alt; pop 21 grades
+rhydon-japanese-vending-series-3-112 | ONEREAD-DONE | 2026-12-11 | replaced 23 sales of the last 12 months with 43 from Alt; pop 14 grades
+rhyperior-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 16 from Alt; pop 13 grades
