@@ -5121,3 +5121,5 @@ swalot-ex-emerald-reverse-holo-40 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales
 swampert-ex-crystal-guardians-reverse-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 94 from Alt; pop 28 grades
 swampert-ex-emerald-holo-11 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 87 from Alt; pop 33 grades
 swampert-ex-emerald-reverse-holo-11 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 43 from Alt; pop 26 grades
+swampert-ex-ex-crystal-guardians-holo-98 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 130 from Alt; pop 40 grades
+swampert-ex-ex-team-magma-vs-team-aqua-holo-95 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 122 from Alt; pop 36 grades
