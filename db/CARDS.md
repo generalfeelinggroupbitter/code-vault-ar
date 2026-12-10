@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228096 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228249 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30751,16 +30751,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-04 at $300
 
 ## 2003 Pokémon EX Ruby & Sapphire Swampert #13 Holo
-`swampert-ex-ruby-sapphire-holo-13` · checked 2026-12-05 · -
+`swampert-ex-ruby-sapphire-holo-13` · checked 2026-12-11 · https://alt.xyz/itm/05c2f8c9-66f8-4472-96b5-20acf5f72349/sold
 
-- **PSA 10**: 2 sales, newest 2026-08-29 at $6,000
-- **PSA 8**: 1 sale, newest 2026-07-26 at $180
+- **PSA 10**: 11 sales, newest 2026-11-15 at $9,300
+- **PSA 9**: 14 sales, newest 2026-12-02 at $850
+- **PSA 8**: 16 sales, newest 2026-11-26 at $252
+- **PSA 7**: 14 sales, newest 2026-11-06 at $270
+- **PSA 6**: 4 sales, newest 2026-10-08 at $190
+- **PSA 5**: 2 sales, newest 2026-09-24 at $45
+- **PSA 3**: 1 sale, newest 2026-11-13 at $80
+- **PSA 1**: 4 sales, newest 2026-11-14 at $120
+- **CGC 10**: 6 sales, newest 2026-11-07 at $860
+- **CGC 9.5**: 3 sales, newest 2026-04-10 at $250
+- **CGC 9**: 14 sales, newest 2026-11-22 at $252
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $153
+- **CGC 8**: 3 sales, newest 2026-11-15 at $63
+- **CGC 7**: 1 sale, newest 2026-05-14 at $88
+- **BGS 9.5**: 1 sale, newest 2026-03-05 at $162
+- **BGS 8.5**: 1 sale, newest 2026-04-28 at $129
+- **CGC 5**: 2 sales, newest 2026-10-12 at $44
+- **CGC 6**: 1 sale, newest 2026-03-16 at $40
+- **CGC 7.5**: 3 sales, newest 2026-10-06 at $199
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-09-01 at $2,999
 
 ## 2003 Pokémon EX Ruby & Sapphire Swampert #23 Reverse Holo
-`swampert-ex-ruby-sapphire-reverse-holo-23` · checked 2026-12-05 · -
+`swampert-ex-ruby-sapphire-reverse-holo-23` · checked 2026-12-11 · https://alt.xyz/itm/950f087f-c85b-48c7-966d-ece09b743514/sold
 
-- **PSA 9**: 1 sale, newest 2026-07-07 at $400
-- **CGC 9**: 1 sale, newest 2025-07-15 at $55
+- **PSA 9**: 7 sales, newest 2026-10-13 at $1,150
+- **PSA 8**: 7 sales, newest 2026-09-25 at $196
+- **PSA 7**: 6 sales, newest 2026-11-22 at $86
+- **PSA 6**: 1 sale, newest 2026-10-30 at $100
+- **PSA 5**: 2 sales, newest 2026-11-12 at $90
+- **CGC 10**: 4 sales, newest 2026-11-14 at $540
+- **CGC 9**: 8 sales, newest 2026-09-18 at $99
+- **CGC 8.5**: 3 sales, newest 2026-12-10 at $160
+- **CGC 8**: 2 sales, newest 2026-06-24 at $30
+- **CGC 6**: 1 sale, newest 2026-11-11 at $39
+- **CGC 6.5**: 1 sale, newest 2026-09-06 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-01-25 at $930
 
 ## 2003 Pokémon EX Ruby & Sapphire Wailord #14 Holo
 `wailord-ex-ruby-sapphire-holo-14` · checked 2026-12-05 · -
