@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 177333 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 177413 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35208,13 +35208,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-09 at $45
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Honchkrow Holo
-`honchkrow-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`honchkrow-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-10 · https://alt.xyz/itm/de17e206-e0db-43ed-98fb-91612c5169e1/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $295
-- **PSA 9**: 1 sale, newest 2026-10-17 at $425
-- **CGC 9**: 2 sales, newest 2026-11-15 at $19
-- **CGC 8**: 1 sale, newest 2026-11-08 at $20
-- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $108
+- **PSA 10**: 9 sales, newest 2026-11-27 at $255
+- **PSA 9**: 2 sales, newest 2026-11-19 at $80
+- **PSA 8**: 1 sale, newest 2026-01-27 at $13
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X 1st Edition Holo
 `lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
@@ -40958,9 +40956,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-11-27 at $18
 
 ## 2025 Pokémon Japanese Battle Partners Hop's Zacian ex #128 SAR
-`hop-s-zacian-ex-sar-japanese-battle-partners-128` · checked 2026-12-07 · -
+`hop-s-zacian-ex-sar-japanese-battle-partners-128` · checked 2026-12-10 · https://alt.xyz/itm/d4c44652-998b-484e-8b43-190736c899f5/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-14 at $65
+- **PSA 10**: 17 sales, newest 2026-11-26 at $52
+- **PSA 9**: 12 sales, newest 2026-10-15 at $21
+- **PSA 8**: 1 sale, newest 2026-06-23 at $16
+- **CGC 10**: 16 sales, newest 2026-11-15 at $19
+- **CGC 9.5**: 2 sales, newest 2026-04-19 at $15
+- **CGC 9**: 7 sales, newest 2026-11-15 at $19
+- **CGC 8.5**: 1 sale, newest 2026-04-06 at $17
+- **CGC 8**: 2 sales, newest 2026-11-01 at $14
+- **BGS 10**: 2 sales, newest 2026-11-22 at $245
+- **BGS 9.5**: 5 sales, newest 2026-09-08 at $21
+- **CGC Pristine 10**: 16 sales, newest 2026-11-15 at $29
 
 ## 2025 Pokémon Japanese Battle Partners Iono's Bellibolt ex #125 SAR
 `iono-s-bellibolt-ex-sar-japanese-battle-partners-125` · checked 2026-12-07 · -

@@ -4267,3 +4267,5 @@ holon-ruins-ex-delta-species-reverse-holo-96 | ONEREAD-DONE | 2026-12-10 | repla
 holon-s-electrode-ex-delta-species-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 49 from Alt; pop 25 grades
 holon-s-magnemite-ex-delta-species-reverse-holo-70 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 43 from Alt; pop 25 grades
 holon-s-voltorb-ex-delta-species-reverse-holo-71 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 36 from Alt; pop 22 grades
+honchkrow-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 12 from Alt; pop 6 grades
+hop-s-zacian-ex-sar-japanese-battle-partners-128 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 79 from Alt; pop 22 grades
