@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 225939 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 226032 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -846,9 +846,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-11-29 at $100
 
 ## 1995 Pokémon Japanese Topsun Green Back Starmie #121
-`starmie-japanese-topsun-green-back-121` · checked 2026-12-05 · -
+`starmie-japanese-topsun-green-back-121` · checked 2026-12-11 · https://alt.xyz/itm/c1e8d9ef-c3f6-4f15-b796-74009ad6f0e0/sold
 
 - **PSA 10**: 1 sale, newest 2025-02-23 at $400
+- **PSA 9**: 3 sales, newest 2026-09-13 at $49
+- **PSA 8**: 4 sales, newest 2026-11-18 at $41
+- **PSA 7**: 2 sales, newest 2026-09-13 at $21
+- **PSA 4**: 1 sale, newest 2026-01-25 at $20
 
 ## 1995 Pokémon Japanese Topsun Green Back Tangela #114
 `tangela-japanese-topsun-green-back-114` · checked 2026-12-05 · -
@@ -29008,13 +29012,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-21 at $810
 
 ## 2002 Pokémon Skyridge Holo Starmie #H28/165
-`starmie-skyridge-holo-h28` · checked 2026-12-04 · Fanatics, Goldin
+`starmie-skyridge-holo-h28` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/2db1f2d3-60b9-48c1-be86-9a7f583f4f38/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-23 at $4,080
-- **PSA 9**: 3 sales, newest 2026-11-30 at $720
-- **PSA 8**: 2 sales, newest 2024-02-02 at $116
-- **PSA 6**: 1 sale, newest 2024-01-19 at $57
+- **PSA 10**: 12 sales, newest 2026-12-06 at $3,551
+- **PSA 9**: 16 sales, newest 2026-12-09 at $1,280
+- **PSA 8**: 18 sales, newest 2026-11-03 at $725
+- **PSA 7**: 10 sales, newest 2026-12-03 at $448
+- **PSA 6**: 4 sales, newest 2026-12-08 at $500
 - **PSA 5**: 1 sale, newest 2023-04-28 at $53
+- **PSA 4**: 1 sale, newest 2026-04-29 at $230
+- **PSA 3**: 1 sale, newest 2026-11-20 at $300
+- **PSA 1**: 2 sales, newest 2026-04-07 at $110
+- **CGC 10**: 6 sales, newest 2026-10-01 at $1,999
+- **CGC 9**: 6 sales, newest 2026-09-27 at $799
+- **CGC 8.5**: 3 sales, newest 2026-11-19 at $610
+- **CGC 8**: 2 sales, newest 2026-05-22 at $502
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $810
+- **BGS 9**: 4 sales, newest 2026-11-19 at $771
+- **BGS 8.5**: 1 sale, newest 2026-08-27 at $610
+- **BGS 8**: 1 sale, newest 2026-05-19 at $371
+- **BGS 5.5**: 1 sale, newest 2026-09-06 at $306
+- **BGS 7**: 1 sale, newest 2026-01-19 at $240
+- **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $3,648
 
 ## 2002 Pokémon Skyridge Holo Steelix #H29/165
 `steelix-skyridge-holo-h29` · checked 2026-12-04 · Fanatics, Goldin

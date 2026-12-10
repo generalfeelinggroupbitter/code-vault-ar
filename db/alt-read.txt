@@ -5089,3 +5089,5 @@ starmie-ex-delta-species-holo-15 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales 
 starmie-ex-delta-species-reverse-holo-15 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 69 from Alt; pop 28 grades
 starmie-ex-delta-species-reverse-holo-30 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 60 from Alt; pop 26 grades
 starmie-japanese-neo-revelation-holo-121 | ONEREAD-DONE | 2026-12-11 | replaced 36 sales of the last 12 months with 137 from Alt; pop 34 grades
+starmie-japanese-topsun-green-back-121 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 10 from Alt; pop 9 grades
+starmie-skyridge-holo-h28 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 90 from Alt; pop 34 grades
