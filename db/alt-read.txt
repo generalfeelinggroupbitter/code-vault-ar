@@ -4400,3 +4400,5 @@ koga-s-ditto-japanese-challenge-from-the-darkness-132-holo | ONEREAD-DONE | 2026
 krabby-japanese-vending-series-2-98 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 16 from Alt; pop 14 grades
 kyogre-ex-emerald-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 93 from Alt; pop 34 grades
 kyogre-ex-emerald-reverse-holo-15 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 64 from Alt; pop 28 grades
+kyogre-ex-ex-hidden-legends-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 128 from Alt; pop 37 grades
+lairon-ex-crystal-guardians-reverse-holo-36 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 31 from Alt; pop 19 grades
