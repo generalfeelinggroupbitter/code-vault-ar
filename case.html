@@ -786,9 +786,22 @@ body { height: 100svh; height: 100dvh; overflow: hidden; }
 .tabbar { bottom: 0 !important; }
 
 input, textarea, select { font-size: 16px !important; }
-/* 10 Dec 14:27 (owner): "Move this 3 black buttons to below the red one" */
-.topacts { flex-direction: column; align-items: center; gap: 6px; } .topacts .blackrow { display: flex; gap: 8px; justify-content: center; } .topacts .holdtop { order: -1; }
-.top { height: calc(86px + env(safe-area-inset-top, 0px) + var(--topdrop)) !important; }
+/* 10 Dec 14:40 (owner): "a shortcuts tab ... people can choose" — one tidy row, Settings always first */
+.top { flex-wrap: wrap; align-content: flex-start; height: calc(128px + env(safe-area-inset-top, 0px) + var(--topdrop)) !important; }
+.top .brand { flex: 1 0 auto; min-height: 56px; align-items: center; }
+.shortbar { flex: 1 0 100%; display: flex; gap: 2px; justify-content: space-between; align-items: flex-start; overflow-x: auto; scrollbar-width: none; padding: 0 12px 6px; box-sizing: border-box; }
+.shortbar::-webkit-scrollbar { display: none; }
+.shortbar .sc { flex: none; display: flex; flex-direction: column; align-items: center; gap: 3px; width: 46px; border: 0; background: none; padding: 0; text-decoration: none; color: #333; cursor: pointer; }
+.shortbar .sc[hidden] { display: none; }
+.shortbar .sc svg { width: 34px; height: 34px; padding: 8px; box-sizing: border-box; border-radius: 50%; background: #f2f2f3; fill: none; stroke: #111; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.shortbar .sc span { font: 600 9px/1.1 Poppins, sans-serif; white-space: nowrap; letter-spacing: -.01em; }
+.shortbar .sc-hold svg { background: #e80012; stroke: #fff; } .shortbar .sc-edit svg { background: #fff; box-shadow: inset 0 0 0 1.5px #d6d7da; stroke: #8a8d93; } .shortbar .sc-edit span { color: #8a8d93; }
+.scsheet { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.4); display: flex; align-items: flex-end; } .scsheet[hidden] { display: none; }
+.scsheet .box { width: 100%; background: #fff; border-radius: 22px 22px 0 0; padding: 18px 18px calc(18px + env(safe-area-inset-bottom)); box-sizing: border-box; }
+.scsheet h3 { margin: 0 0 4px; font: 800 18px Poppins, sans-serif; } .scsheet p { margin: 0 0 12px; color: #6d7178; font: 500 13px Poppins, sans-serif; }
+.scsheet label { display: flex; align-items: center; justify-content: space-between; padding: 11px 2px; border-bottom: 1px solid #f0f0f2; font: 600 15px Poppins, sans-serif; }
+.scsheet label small { color: #8a8d93; font-weight: 500; } .scsheet input { width: 20px; height: 20px; accent-color: #e80012; }
+.scsheet .done { width: 100%; margin-top: 14px; border: 0; border-radius: 99px; padding: 13px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
 </style>
 
 <script>
@@ -801,8 +814,7 @@ window.__fitBrand = function () { const h = document.querySelector(".brand h1");
     <h1>code</h1>
   </div>
   <button class="btn primary" id="addBtn" type="button" hidden>+ Add slab</button>
-  <div class="topacts"><div class="blackrow"><button class="addtop settop" id="tbSettings" type="button" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg></button><button class="addtop" id="addTop" type="button" aria-label="Add a slab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div>
-  <a class="holdtop" id="holdTop" href="index.html?go=hold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.6-2.6 6.5-6.2 6.5-2.4 0-3.9-1-5.2-2.7L4 15.2a1.5 1.5 0 0 1 2.3-1.9L8 15"/></svg>Hold your slab</a></div>
+  <nav class="shortbar" id="shortBar" aria-label="Shortcuts"><button class="sc sc-settings" id="tbSettings" data-sc="settings" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/></svg><span>Settings</span></button><a class="sc sc-hold" id="holdTop" data-sc="hold" href="index.html?go=hold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7.5c0 3.6-2.6 6.5-6.2 6.5-2.4 0-3.9-1-5.2-2.7L4 15.2a1.5 1.5 0 0 1 2.3-1.9L8 15"/></svg><span>Hold AR</span></a><a class="sc sc-base" id="scBase" data-sc="base" href="hub.html#codebase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>Code Base</span></a><a class="sc sc-red" id="scRed" data-sc="red" href="hub.html#red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6l1-7z"/></svg><span>Code Red</span></a><a class="sc sc-vault" id="scVault" data-sc="vault" href="index.html?go=vault"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5V7M15.5 12H17"/></svg><span>Vault</span></a><a class="sc sc-scans" id="scScans" data-sc="scans" href="index.html?go=scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M7 12h10"/></svg><span>Scans</span></a><a class="sc sc-crew" id="scCrew" data-sc="crew" href="hub.html#base/crew"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.4.2 4.3 2 4.9 4.8"/></svg><span>Crew</span></a><a class="sc sc-msgs" id="scMsgs" data-sc="msgs" href="hub.html#base/messages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Messages</span></a><button class="sc sc-edit" id="scEdit" type="button" data-sc="edit" aria-label="Choose shortcuts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Edit</span></button><button id="addTop" type="button" hidden aria-label="Add a slab"></button></nav>
 </header>
 
 <div class="room">
@@ -3920,4 +3932,23 @@ if (!VISIT) (async () => {
     var left = Math.max(0, 3 - (parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0)); b.textContent = left; b.hidden = false; b.classList.toggle("out", !left);
     b.parentNode.setAttribute("aria-label", "Scan, " + left + " free scan" + (left === 1 ? "" : "s") + " left"); } catch (e) {}
 })();</script>
+<div class="scsheet" id="scSheet" hidden><div class="box"><h3>Your shortcuts</h3><p>Pick what shows at the top. Settings is always first.</p><div id="scList"></div><button class="done" id="scDone" type="button">Done</button></div></div>
+<script>
+(() => {   // 10 Dec 14:40 (owner): shortcuts people choose; Settings can't be removed and always comes first
+  const ALL = [["hold", "Hold your AR"], ["base", "Code Base"], ["red", "Code Red"], ["vault", "Vault"], ["scans", "Scans"], ["crew", "Crew"], ["msgs", "Messages"]];
+  const DEF = ["hold", "base", "red", "vault"], KEY = "cv.shortcuts";
+  const get = () => { try { const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) ? v.filter((k) => ALL.some((a) => a[0] === k)) : DEF; } catch (e) { return DEF; } };
+  const bar = document.getElementById("shortBar"), list = document.getElementById("scList"), sh = document.getElementById("scSheet");
+  const apply = () => { const on = get(); bar.querySelectorAll(".sc").forEach((b) => { const k = b.dataset.sc; b.hidden = !(k === "settings" || k === "edit" || on.includes(k)); });
+    const order = ["settings", ...ALL.map((a) => a[0]).filter((k) => on.includes(k)), "edit"]; order.forEach((k) => { const b = bar.querySelector('[data-sc="' + k + '"]'); if (b) bar.append(b); }); };
+  const draw = () => { const on = get(); list.textContent = "";
+    const fix = document.createElement("label"); fix.innerHTML = "<span>Settings</span><small>always on</small>"; list.append(fix);
+    ALL.forEach(([k, name]) => { const l = document.createElement("label"), t = document.createElement("span"), c = document.createElement("input"); t.textContent = name; c.type = "checkbox"; c.checked = on.includes(k); c.dataset.k = k;
+      c.addEventListener("change", () => { const cur = new Set(get()); c.checked ? cur.add(k) : cur.delete(k); try { localStorage.setItem(KEY, JSON.stringify([...cur])); } catch (e) {} apply(); }); l.append(t, c); list.append(l); }); };
+  document.getElementById("scEdit").addEventListener("click", () => { draw(); sh.hidden = false; });
+  document.getElementById("scDone").addEventListener("click", () => { sh.hidden = true; });
+  sh.addEventListener("click", (e) => { if (e.target === sh) sh.hidden = true; });
+  apply();
+})();
+</script>
 </body></html>
