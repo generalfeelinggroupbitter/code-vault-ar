@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 205855 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 205956 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23755,10 +23755,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-06 at $510
 
 ## 2002 Pokémon Japanese Mysterious Mountains Piloswine #034 Holo 1st Edition
-`piloswine-japanese-mysterious-mountains-1st-edition-holo-34` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`piloswine-japanese-mysterious-mountains-1st-edition-holo-34` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/fa1a9420-4402-4ebe-ade3-464208ee3077/sold
 
-- **CGC 6**: 1 sale, newest 2026-11-09 at $59
-- **CGC 6.5**: 1 sale, newest 2026-11-09 at $52
+- **PSA 10**: 16 sales, newest 2026-11-26 at $436
+- **PSA 9**: 12 sales, newest 2026-12-03 at $325
+- **PSA 8**: 3 sales, newest 2026-12-05 at $191
+- **PSA 7**: 2 sales, newest 2026-09-12 at $123
+- **PSA 6**: 2 sales, newest 2026-09-11 at $72
+- **CGC 10**: 3 sales, newest 2026-12-01 at $192
+- **CGC 9**: 3 sales, newest 2026-02-27 at $110
+- **CGC 6**: 1 sale, newest 2026-11-08 at $59
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $52
 
 ## 2002 Pokémon Japanese Mysterious Mountains Snorlax #062 1st Edition
 `snorlax-japanese-mysterious-mountains-1st-edition-62` · checked 2026-12-04 · eBay (3-year)
@@ -30244,9 +30251,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-17 at $1,099
 
 ## 2004 Pokémon EX Team Rocket Returns Piloswine #13 Holo
-`piloswine-ex-team-rocket-returns-holo-13` · checked 2026-12-06 · -
+`piloswine-ex-team-rocket-returns-holo-13` · checked 2026-12-10 · https://alt.xyz/itm/b79fdf7f-a2e1-4e14-8a87-7e8673c90956/sold
 
-- **CGC 9.5**: 1 sale, newest 2023-01-18 at $216
+- **PSA 10**: 9 sales, newest 2026-11-08 at $1,890
+- **PSA 9**: 15 sales, newest 2026-11-26 at $251
+- **PSA 8**: 7 sales, newest 2026-11-01 at $56
+- **PSA 6**: 2 sales, newest 2026-11-13 at $45
+- **PSA 5**: 1 sale, newest 2026-05-09 at $19
+- **CGC 10**: 3 sales, newest 2026-09-27 at $250
+- **CGC 9.5**: 3 sales, newest 2026-04-28 at $58
+- **CGC 9**: 9 sales, newest 2026-12-06 at $56
+- **CGC 8.5**: 2 sales, newest 2026-11-10 at $62
+- **CGC 8**: 3 sales, newest 2026-10-16 at $50
+- **CGC 7**: 1 sale, newest 2026-08-03 at $22
+- **CGC 2**: 1 sale, newest 2026-11-22 at $12
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $55
+- **CGC 6.5**: 1 sale, newest 2026-06-18 at $40
+- **CGC 7.5**: 2 sales, newest 2026-10-31 at $45
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $12
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Articuno ex #96 Holo
 `rockets-articuno-ex-ex-team-rocket-returns-holo-96` · checked 2026-12-06 · -
