@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 202364 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 202458 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21573,12 +21573,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-12 at $342
 
 ## 2002 Pokémon Aquapolis Holo Octillery #H20/165
-`octillery-aquapolis-holo-h20` · checked 2026-12-04 · Fanatics, Goldin
+`octillery-aquapolis-holo-h20` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/2a55c36a-7c0a-4a02-a106-1dab478e2dfd/sold
 
-- **PSA 10**: 1 sale, newest 2023-08-04 at $259
-- **PSA 9**: 2 sales, newest 2026-11-30 at $432
-- **PSA 8**: 2 sales, newest 2025-10-10 at $70
-- **CGC 7**: 1 sale, newest 2026-11-23 at $110
+- **PSA 10**: 17 sales, newest 2026-12-06 at $4,850
+- **PSA 9**: 15 sales, newest 2026-11-30 at $440
+- **PSA 8**: 18 sales, newest 2026-11-25 at $243
+- **PSA 7**: 4 sales, newest 2026-10-17 at $355
+- **PSA 6**: 2 sales, newest 2026-07-04 at $140
+- **PSA 5**: 3 sales, newest 2026-10-23 at $97
+- **PSA 1**: 1 sale, newest 2026-09-01 at $127
+- **CGC 10**: 2 sales, newest 2026-11-22 at $580
+- **CGC 9.5**: 1 sale, newest 2026-08-23 at $210
+- **CGC 9**: 3 sales, newest 2026-09-24 at $325
+- **CGC 8.5**: 1 sale, newest 2026-10-03 at $200
+- **CGC 7**: 1 sale, newest 2026-11-22 at $110
+- **BGS 9.5**: 1 sale, newest 2026-08-16 at $535
+- **BGS 9**: 1 sale, newest 2026-01-13 at $139
+- **BGS 8.5**: 1 sale, newest 2026-11-19 at $218
+- **BGS 8**: 1 sale, newest 2026-10-14 at $225
+- **CGC 6**: 1 sale, newest 2026-10-28 at $130
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $26
 
 ## 2002 Pokémon Aquapolis Holo Scizor #H21/165
 `scizor-aquapolis-holo-h21` · checked 2026-12-04 · Fanatics, Goldin
@@ -36661,9 +36675,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-02 at $781
 
 ## 2006 Pokémon EX Legend Maker Nuzleaf #41 Reverse Holo
-`nuzleaf-ex-legend-maker-reverse-holo-41` · checked 2026-12-06 · eBay, Heritage
+`nuzleaf-ex-legend-maker-reverse-holo-41` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/b583a169-4340-4e1f-801a-01d51c4ebb17/sold
 
-- **CGC 10**: 1 sale, newest 2026-02-28 at $50
+- **PSA 10**: 2 sales, newest 2026-11-08 at $1,890
+- **PSA 9**: 6 sales, newest 2026-11-17 at $300
+- **PSA 8**: 6 sales, newest 2026-10-05 at $178
+- **PSA 7**: 1 sale, newest 2026-11-05 at $25
+- **PSA 6**: 1 sale, newest 2026-03-10 at $25
+- **CGC 10**: 5 sales, newest 2026-11-29 at $179
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $28
+- **CGC 9**: 2 sales, newest 2026-12-06 at $81
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $38
+- **CGC Authentic**: 2 sales, newest 2026-12-02 at $17
 
 ## 2006 Pokémon EX Legend Maker Omanyte #60 Reverse Holo
 `omanyte-ex-legend-maker-reverse-holo-60` · checked 2026-12-06 · eBay, Heritage
