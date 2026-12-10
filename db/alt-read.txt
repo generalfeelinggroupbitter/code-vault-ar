@@ -4935,3 +4935,5 @@ sableye-ex-power-keepers-reverse-holo-22 | ONEREAD-DONE | 2026-12-11 | replaced 
 sableye-stormfront-reverse-holo-48 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 10 from Alt; pop 10 grades
 sabrina-s-alakazam-japanese-challenge-from-the-darkness-65-holo | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 198 from Alt; pop 48 grades
 sabrina-s-espeon-japanese-vs-series-1st-edition-holo-56 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 77 from Alt; pop 31 grades
+sabrina-s-gengar-japanese-challenge-from-the-darkness-94-holo | ONEREAD-DONE | 2026-12-11 | replaced 75 sales of the last 12 months with 384 from Alt; pop 59 grades
+salamence-ex-delta-species-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 132 from Alt; pop 40 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 215900 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 216333 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11474,28 +11474,53 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-28 at $810
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Sabrina's Gengar #94 Holo
-`sabrina-s-gengar-japanese-challenge-from-the-darkness-94-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+`sabrina-s-gengar-japanese-challenge-from-the-darkness-94-holo` · checked 2026-12-11 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/1d2e02ad-2fde-49aa-bb42-5fd04e135d44/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-29 at $5,206
-- **PSA 9**: 28 sales, newest 2026-12-02 at $1,625
-- **PSA 8**: 23 sales, newest 2026-12-02 at $900
-- **PSA 7**: 7 sales, newest 2026-12-01 at $600
-- **PSA 6**: 5 sales, newest 2026-12-02 at $513
-- **PSA 5**: 5 sales, newest 2026-11-30 at $435
-- **PSA 3**: 1 sale, newest 2025-10-21 at $198
-- **PSA 2**: 1 sale, newest 2026-02-20 at $400
-- **PSA 1**: 4 sales, newest 2026-11-29 at $499
-- **CGC 10**: 2 sales, newest 2026-11-29 at $2,300
-- **CGC 9**: 1 sale, newest 2026-11-11 at $1,399
-- **CGC 7**: 2 sales, newest 2026-11-29 at $405
-- **BGS 9.5**: 3 sales, newest 2026-12-01 at $3,400
-- **BGS 8**: 2 sales, newest 2026-12-02 at $571
-- **Raw**: 5 sales, newest 2026-12-01 at $345
-- **CGC 3.5**: 1 sale, newest 2026-12-02 at $300
-- **CGC 4**: 1 sale, newest 2026-12-01 at $380
-- **CGC 6.5**: 1 sale, newest 2026-12-02 at $400
-- **CGC 7.5**: 1 sale, newest 2026-12-02 at $550
+- **PSA 10**: 20 sales, newest 2026-12-06 at $6,110
+- **PSA 9**: 23 sales, newest 2026-12-09 at $1,500
+- **PSA 8**: 24 sales, newest 2026-12-08 at $799
+- **PSA 7**: 18 sales, newest 2026-12-08 at $650
+- **PSA 6**: 18 sales, newest 2026-12-09 at $490
+- **PSA 5**: 14 sales, newest 2026-12-06 at $460
+- **PSA 4**: 16 sales, newest 2026-12-08 at $338
+- **PSA 3**: 16 sales, newest 2026-11-09 at $410
+- **PSA 2**: 15 sales, newest 2026-11-25 at $360
+- **PSA 1**: 17 sales, newest 2026-12-07 at $480
+- **CGC 10**: 15 sales, newest 2026-11-29 at $2,300
+- **CGC 9.5**: 14 sales, newest 2026-11-01 at $1,512
+- **CGC 9**: 16 sales, newest 2026-12-02 at $969
+- **CGC 8.5**: 16 sales, newest 2026-11-18 at $800
+- **CGC 8**: 16 sales, newest 2026-12-08 at $700
+- **CGC 7**: 15 sales, newest 2026-11-29 at $405
+- **BGS 10**: 3 sales, newest 2026-09-27 at $12,600
+- **BGS 9.5**: 14 sales, newest 2026-12-09 at $3,310
+- **BGS 9**: 15 sales, newest 2026-12-06 at $1,150
+- **BGS 8.5**: 15 sales, newest 2026-11-27 at $710
+- **BGS 8**: 12 sales, newest 2026-12-02 at $571
+- **BGS 6**: 1 sale, newest 2026-05-17 at $375
+- **BGS 6.5**: 1 sale, newest 2026-09-05 at $700
+- **BGS 7.5**: 5 sales, newest 2026-12-06 at $512
+- **CGC 1**: 1 sale, newest 2026-06-15 at $369
+- **CGC 2**: 1 sale, newest 2026-10-18 at $350
+- **CGC 3**: 1 sale, newest 2026-11-01 at $353
+- **CGC 3.5**: 4 sales, newest 2026-12-02 at $300
+- **CGC 4**: 3 sales, newest 2026-12-01 at $380
+- **CGC 4.5**: 3 sales, newest 2026-10-23 at $380
+- **CGC 5**: 3 sales, newest 2026-11-04 at $474
+- **CGC 5.5**: 2 sales, newest 2026-02-02 at $210
+- **CGC 6**: 13 sales, newest 2026-12-04 at $425
+- **CGC 6.5**: 7 sales, newest 2026-12-06 at $500
+- **CGC 7.5**: 12 sales, newest 2026-12-08 at $658
+- **CGC Authentic**: 2 sales, newest 2026-08-26 at $1,300
+- **CGC Pristine 10**: 6 sales, newest 2026-10-29 at $8,800
+- **PSA 1.5**: 2 sales, newest 2026-04-08 at $1,001
 - **PSA 3.5**: 1 sale, newest 2025-11-24 at $233
+- **PSA 8.5**: 8 sales, newest 2026-08-28 at $1,097
+- **PSA Authentic**: 3 sales, newest 2026-07-26 at $599
+- **SGC 10**: 2 sales, newest 2026-04-08 at $2,939
+- **SGC 5**: 1 sale, newest 2026-08-27 at $425
+- **SGC 6**: 1 sale, newest 2026-03-15 at $330
+- **SGC 9**: 1 sale, newest 2026-07-03 at $1,275
 
 ## 1999 Pokémon Japanese CoroCoro Comics Promo Grey Star Glossy Ivy Pikachu #025
 `grey-star-ivy-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-05 · -
@@ -33011,14 +33036,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-04-19 at $817
 
 ## 2005 Pokémon EX Delta Species Salamence #14 Holo
-`salamence-ex-delta-species-holo-14` · checked 2026-12-06 · eBay
+`salamence-ex-delta-species-holo-14` · checked 2026-12-11 · eBay, https://alt.xyz/itm/b024e7e0-d6ea-40b5-960e-30d4cb040a11/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $1,590
-- **PSA 9**: 5 sales, newest 2026-11-09 at $420
-- **PSA 8**: 1 sale, newest 2026-07-01 at $210
-- **PSA 7**: 2 sales, newest 2026-11-23 at $89
-- **CGC 9**: 1 sale, newest 2025-09-01 at $85
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $74
+- **PSA 10**: 14 sales, newest 2026-12-03 at $2,461
+- **PSA 9**: 13 sales, newest 2026-11-29 at $494
+- **PSA 8**: 13 sales, newest 2026-12-06 at $290
+- **PSA 7**: 16 sales, newest 2026-11-22 at $89
+- **PSA 6**: 12 sales, newest 2026-11-22 at $95
+- **PSA 5**: 3 sales, newest 2026-10-09 at $98
+- **PSA 4**: 1 sale, newest 2026-04-12 at $32
+- **PSA 3**: 1 sale, newest 2026-05-29 at $30
+- **PSA 1**: 6 sales, newest 2026-11-03 at $80
+- **CGC 10**: 10 sales, newest 2026-12-03 at $510
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $282
+- **CGC 9**: 16 sales, newest 2026-10-19 at $298
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $74
+- **CGC 8**: 5 sales, newest 2026-09-28 at $85
+- **CGC 7**: 1 sale, newest 2026-11-17 at $65
+- **BGS 9**: 3 sales, newest 2026-10-29 at $228
+- **BGS 8.5**: 1 sale, newest 2026-09-20 at $230
+- **CGC 2**: 1 sale, newest 2026-09-14 at $30
+- **CGC 4.5**: 1 sale, newest 2026-11-22 at $25
+- **CGC 5**: 2 sales, newest 2026-11-06 at $95
+- **CGC 5.5**: 1 sale, newest 2026-08-16 at $33
+- **CGC 6**: 3 sales, newest 2026-10-06 at $59
+- **CGC 7.5**: 3 sales, newest 2026-10-15 at $109
+- **CGC Authentic**: 3 sales, newest 2026-11-25 at $17
+- **PSA 8.5**: 1 sale, newest 2026-02-09 at $62
 
 ## 2005 Pokémon EX Delta Species Salamence #14 Reverse Holo
 `salamence-ex-delta-species-reverse-holo-14` · checked 2026-12-06 · eBay
