@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 201294 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 201472 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6472,11 +6472,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-09-08 at $10
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Nidoran♀ #29
-`nidoran-f-japanese-vending-series-1-29` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`nidoran-f-japanese-vending-series-1-29` · checked 2026-12-10 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/1fc2767c-c47b-4aed-968f-458b5727b95b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-17 at $3,049
-- **CGC 10**: 1 sale, newest 2026-11-07 at $200
-- **CGC 8.5**: 2 sales, newest 2026-10-28 at $39
+- **PSA 10**: 2 sales, newest 2026-11-17 at $3,049
+- **PSA 9**: 16 sales, newest 2026-11-17 at $180
+- **PSA 8**: 8 sales, newest 2026-11-29 at $35
+- **PSA 6**: 1 sale, newest 2026-10-13 at $39
+- **PSA 5**: 1 sale, newest 2026-03-03 at $23
+- **PSA 1**: 1 sale, newest 2026-12-02 at $169
+- **CGC 10**: 8 sales, newest 2026-10-17 at $140
+- **CGC 9.5**: 3 sales, newest 2026-08-18 at $11
+- **CGC 9**: 6 sales, newest 2026-11-05 at $71
+- **CGC 8.5**: 7 sales, newest 2026-11-02 at $30
+- **CGC 8**: 3 sales, newest 2026-09-14 at $50
+- **CGC 7**: 1 sale, newest 2026-03-26 at $28
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $18
+- **CGC 6**: 2 sales, newest 2026-11-02 at $18
+- **CGC 7.5**: 2 sales, newest 2026-10-06 at $29
+- **CGC Authentic**: 3 sales, newest 2026-07-19 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-10-06 at $999
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Nidoran♂ #32
 `nidoran-m-japanese-vending-series-1-32` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
@@ -25597,13 +25611,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-17 at $4,942
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Nidoran #83/110
-`nidoran-legendary-collection-reverse-holo-83` · checked 2026-12-04 · Fanatics, Goldin
+`nidoran-legendary-collection-reverse-holo-83` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/cfc919c0-ef33-465e-8c4f-e1b5dcfa1a9f/sold
 
-- **PSA 9**: 1 sale, newest 2026-06-18 at $592
-- **PSA 8**: 2 sales, newest 2026-10-19 at $336
-- **PSA 7**: 1 sale, newest 2026-11-30 at $252
-- **PSA 4**: 1 sale, newest 2026-10-26 at $109
-- **CGC 8**: 1 sale, newest 2026-10-05 at $339
+- **PSA 10**: 16 sales, newest 2026-11-15 at $5,880
+- **PSA 9**: 14 sales, newest 2026-12-03 at $433
+- **PSA 8**: 16 sales, newest 2026-12-09 at $305
+- **PSA 7**: 15 sales, newest 2026-11-29 at $252
+- **PSA 6**: 10 sales, newest 2026-11-01 at $300
+- **PSA 5**: 3 sales, newest 2026-10-24 at $200
+- **PSA 4**: 1 sale, newest 2026-10-25 at $109
+- **PSA 3**: 1 sale, newest 2026-05-27 at $115
+- **PSA 1**: 4 sales, newest 2026-09-08 at $150
+- **CGC 10**: 15 sales, newest 2026-11-22 at $1,140
+- **CGC 9.5**: 2 sales, newest 2026-06-05 at $359
+- **CGC 9**: 7 sales, newest 2026-11-01 at $449
+- **CGC 8.5**: 7 sales, newest 2026-10-28 at $405
+- **CGC 8**: 2 sales, newest 2026-10-04 at $339
+- **CGC 7**: 1 sale, newest 2026-10-15 at $300
+- **BGS 9.5**: 1 sale, newest 2026-06-22 at $1,034
+- **BGS 8.5**: 1 sale, newest 2026-04-19 at $150
+- **BGS 4.5**: 1 sale, newest 2026-08-13 at $112
+- **CGC 4**: 1 sale, newest 2025-12-30 at $42
+- **CGC 4.5**: 1 sale, newest 2026-10-21 at $140
+- **CGC 7.5**: 1 sale, newest 2026-10-02 at $199
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $198
+- **TAG 8**: 1 sale, newest 2026-10-08 at $421
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Nidorino #56/110
 `nidorino-legendary-collection-reverse-holo-56` · checked 2026-12-04 · Fanatics, Heritage, Goldin

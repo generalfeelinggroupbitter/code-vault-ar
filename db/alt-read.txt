@@ -4668,3 +4668,5 @@ nidoqueen-japanese-mysterious-mountains-holo-10 | ONEREAD-DONE | 2026-12-10 | re
 nidoqueen-legendary-collection-reverse-holo-32 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 161 from Alt; pop 39 grades
 nidoqueen-skyridge-holo-h21 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 97 from Alt; pop 34 grades
 nidoran-ex-firered-leafgreen-reverse-holo-70 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 1 from Alt
+nidoran-f-japanese-vending-series-1-29 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 67 from Alt; pop 8 grades
+nidoran-legendary-collection-reverse-holo-83 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 122 from Alt; pop 36 grades
