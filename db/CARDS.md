@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 214659 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 214876 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5852,20 +5852,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $57
 
 ## 1997 Pokémon Japanese Rocket Gang Rocket's Sneak Attack Holo
-`rockets-sneak-attack-japanese-rocket-holo` · checked 2026-12-04 · Alt
+`rockets-sneak-attack-japanese-rocket-holo` · checked 2026-12-11 · Alt, https://alt.xyz/itm/ed31aa3f-f629-4b00-9ece-9d40a2b96e99/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $348
-- PSA 9: *none found*
-- PSA 8: *none found*
-- PSA 7: *none found*
-- PSA 6: *none found*
-- PSA 5: *none found*
+- **PSA 10**: 15 sales, newest 2026-12-03 at $350
+- **PSA 9**: 16 sales, newest 2026-12-08 at $60
+- **PSA 8**: 14 sales, newest 2026-11-23 at $36
+- **PSA 7**: 8 sales, newest 2026-11-17 at $37
+- **PSA 6**: 6 sales, newest 2026-09-18 at $40
+- **PSA 5**: 7 sales, newest 2026-09-06 at $23
 - PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 3**: 1 sale, newest 2026-10-09 at $40
 - PSA 2: *none found*
-- PSA 1: *none found*
+- **PSA 1**: 1 sale, newest 2026-05-31 at $38
+- **CGC 10**: 11 sales, newest 2026-12-08 at $105
+- **CGC 9.5**: 2 sales, newest 2026-02-01 at $23
+- **CGC 9**: 10 sales, newest 2026-11-23 at $30
+- **CGC 8.5**: 2 sales, newest 2026-08-03 at $15
+- **CGC 8**: 7 sales, newest 2026-12-04 at $11
 - **CGC 7**: 1 sale, newest 2026-11-29 at $23
+- **BGS 9.5**: 3 sales, newest 2026-11-15 at $86
+- **BGS 8.5**: 2 sales, newest 2026-11-28 at $21
 - Raw: *none found*
+- **BGS 7**: 1 sale, newest 2026-02-06 at $21
+- **CGC 3.5**: 1 sale, newest 2026-08-09 at $8
+- **CGC 5**: 2 sales, newest 2026-08-09 at $10
+- **CGC 6**: 6 sales, newest 2026-09-20 at $13
+- **CGC 6.5**: 4 sales, newest 2026-10-25 at $16
+- **CGC 7.5**: 4 sales, newest 2026-07-05 at $22
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-12-06 at $265
 
 ## 1998 Pokémon Japanese Bandai Carddass Vending Prism Double Pikachu #3
 `double-pikachu-bandai-carddass-vending-1998-prism-3` · checked 2026-12-05 · -
@@ -31285,10 +31300,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-07-12 at $115
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Sneasel ex #103 Holo
-`rockets-sneasel-ex-ex-team-rocket-returns-holo-103` · checked 2026-12-06 · -
+`rockets-sneasel-ex-ex-team-rocket-returns-holo-103` · checked 2026-12-11 · https://alt.xyz/itm/8c132df5-c934-48ce-8210-60495ba2de2d/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-30 at $840
-- **CGC 10**: 1 sale, newest 2025-12-04 at $366
+- **PSA 10**: 15 sales, newest 2026-11-22 at $6,600
+- **PSA 9**: 16 sales, newest 2026-12-04 at $900
+- **PSA 8**: 16 sales, newest 2026-11-11 at $460
+- **PSA 7**: 6 sales, newest 2026-11-03 at $380
+- **PSA 6**: 3 sales, newest 2026-07-26 at $280
+- **PSA 5**: 7 sales, newest 2026-12-04 at $160
+- **PSA 4**: 2 sales, newest 2026-10-07 at $220
+- **PSA 2**: 4 sales, newest 2026-12-06 at $120
+- **PSA 1**: 1 sale, newest 2026-05-14 at $143
+- **CGC 10**: 12 sales, newest 2026-10-25 at $1,380
+- **CGC 9.5**: 1 sale, newest 2026-04-22 at $410
+- **CGC 9**: 6 sales, newest 2026-11-01 at $516
+- **CGC 8.5**: 1 sale, newest 2026-02-15 at $240
+- **BGS 9.5**: 1 sale, newest 2026-09-08 at $1,580
+- **BGS 9**: 3 sales, newest 2026-10-04 at $1,055
+- **BGS 8**: 1 sale, newest 2026-06-28 at $252
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Snorlax ex #104 Holo
 `rockets-snorlax-ex-ex-team-rocket-returns-holo-104` · checked 2026-12-06 · -
