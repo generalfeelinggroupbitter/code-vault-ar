@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 225779 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 225939 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16755,18 +16755,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-08 at $1,230
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Starmie #121 Holo
-`starmie-japanese-neo-revelation-holo-121` · checked 2026-12-05 · -
+`starmie-japanese-neo-revelation-holo-121` · checked 2026-12-11 · https://alt.xyz/itm/659df6b2-04c5-4c0e-a092-03334dd95323/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-23 at $357
-- **PSA 9**: 4 sales, newest 2026-11-15 at $122
-- **PSA 8**: 1 sale, newest 2026-08-23 at $60
-- **CGC 10**: 8 sales, newest 2026-07-06 at $174
-- **CGC 9.5**: 1 sale, newest 2026-05-07 at $95
-- **CGC 9**: 4 sales, newest 2026-11-29 at $73
-- **CGC 8.5**: 3 sales, newest 2026-11-29 at $50
-- **CGC 8**: 2 sales, newest 2026-11-29 at $52
-- **BGS 9**: 2 sales, newest 2026-11-11 at $51
-- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $360
+- **PSA 10**: 19 sales, newest 2026-12-07 at $410
+- **PSA 9**: 16 sales, newest 2026-12-07 at $115
+- **PSA 8**: 14 sales, newest 2026-12-06 at $64
+- **PSA 7**: 6 sales, newest 2026-10-30 at $60
+- **PSA 6**: 4 sales, newest 2026-10-15 at $45
+- **PSA 5**: 1 sale, newest 2026-04-17 at $28
+- **PSA 4**: 1 sale, newest 2026-02-13 at $18
+- **PSA 1**: 1 sale, newest 2026-10-17 at $100
+- **CGC 10**: 16 sales, newest 2026-12-01 at $285
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $70
+- **CGC 9**: 12 sales, newest 2026-11-30 at $48
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $50
+- **CGC 8**: 7 sales, newest 2026-11-29 at $52
+- **CGC 7**: 2 sales, newest 2026-11-18 at $38
+- **BGS 9.5**: 3 sales, newest 2026-09-21 at $125
+- **BGS 9**: 5 sales, newest 2026-11-11 at $51
+- **BGS 8.5**: 3 sales, newest 2026-10-25 at $76
+- **BGS 6.5**: 1 sale, newest 2026-02-13 at $20
+- **CGC 5**: 1 sale, newest 2026-02-23 at $15
+- **CGC 6**: 1 sale, newest 2026-11-08 at $25
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $25
+- **CGC Authentic**: 3 sales, newest 2026-09-13 at $25
+- **CGC Pristine 10**: 4 sales, newest 2026-08-09 at $360
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Suicune #245 Holo
 `suicune-japanese-neo-revelation-holo-245` · checked 2026-12-05 · -
@@ -34243,9 +34256,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-08 at $1,400
 
 ## 2005 Pokémon EX Delta Species Starmie #30 Reverse Holo
-`starmie-ex-delta-species-reverse-holo-30` · checked 2026-12-06 · eBay
+`starmie-ex-delta-species-reverse-holo-30` · checked 2026-12-11 · eBay, https://alt.xyz/itm/153ab4e9-a078-40cc-8edc-5ba92aa94180/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-04 at $1,425
+- **PSA 10**: 8 sales, newest 2026-12-03 at $4,080
+- **PSA 9**: 15 sales, newest 2026-11-29 at $280
+- **PSA 8**: 9 sales, newest 2026-11-27 at $350
+- **PSA 7**: 1 sale, newest 2026-06-09 at $67
+- **PSA 6**: 1 sale, newest 2026-01-29 at $30
+- **PSA 5**: 1 sale, newest 2026-05-03 at $48
+- **PSA 2**: 1 sale, newest 2026-05-28 at $28
+- **PSA 1**: 1 sale, newest 2026-07-14 at $115
+- **CGC 10**: 7 sales, newest 2026-10-15 at $998
+- **CGC 9.5**: 3 sales, newest 2026-11-01 at $180
+- **CGC 9**: 8 sales, newest 2026-12-06 at $85
+- **CGC 8.5**: 1 sale, newest 2026-04-02 at $50
+- **BGS 8**: 1 sale, newest 2026-01-15 at $30
+- **CGC 6**: 1 sale, newest 2026-03-01 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-01-26 at $540
+- **PSA Authentic**: 1 sale, newest 2026-06-19 at $110
 
 ## 2005 Pokémon EX Delta Species Staryu #84 Reverse Holo
 `staryu-ex-delta-species-reverse-holo-84` · checked 2026-12-06 · Fanatics
