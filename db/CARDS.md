@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 200976 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 201034 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23449,9 +23449,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-02 at $52
 
 ## 2002 Pokémon Japanese Mysterious Mountains Nidoqueen #010 Holo 1st Edition
-`nidoqueen-japanese-mysterious-mountains-1st-edition-holo-10` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`nidoqueen-japanese-mysterious-mountains-1st-edition-holo-10` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/02773608-9330-4b26-80a6-d325144af040/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-11 at $975
+- **PSA 10**: 16 sales, newest 2026-11-25 at $975
+- **PSA 9**: 11 sales, newest 2026-11-01 at $214
+- **PSA 8**: 4 sales, newest 2026-11-29 at $155
+- **PSA 7**: 1 sale, newest 2026-07-14 at $117
+- **PSA 6**: 1 sale, newest 2026-11-01 at $104
+- **PSA 5**: 1 sale, newest 2026-09-27 at $67
+- **PSA 2**: 1 sale, newest 2026-04-12 at $60
+- **CGC 9**: 2 sales, newest 2026-10-08 at $163
+- **BGS 9.5**: 1 sale, newest 2026-01-02 at $258
+- **CGC Authentic**: 1 sale, newest 2026-01-28 at $59
+- **CGC Pristine 10**: 1 sale, newest 2026-06-06 at $510
 
 ## 2002 Pokémon Japanese Mysterious Mountains Piloswine #034 Holo 1st Edition
 `piloswine-japanese-mysterious-mountains-1st-edition-holo-34` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -24084,13 +24094,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-24 at $75,000
 
 ## 2002 Pokémon Japanese Wind from the Sea Nidoking #088 Holo (Crystal type) (Unlimited)
-`nidoking-japanese-wind-from-the-sea-holo-88` · checked 2026-12-04 · Goldin, eBay (3-year)
+`nidoking-japanese-wind-from-the-sea-holo-88` · checked 2026-12-10 · Goldin, eBay (3-year), https://alt.xyz/itm/e1cb3558-c710-46f2-a25b-e829f026b71d/sold
 
-- **PSA 10**: 6 sales, newest 2026-02-22 at $5,000
-- **PSA 9**: 2 sales, newest 2026-08-28 at $3,100
+- **PSA 10**: 10 sales, newest 2026-09-13 at $7,200
+- **PSA 9**: 3 sales, newest 2026-08-28 at $3,100
 - **PSA 8**: 2 sales, newest 2026-12-02 at $2,600
-- **PSA 5**: 1 sale, newest 2026-03-17 at $900
-- **PSA 1**: 1 sale, newest 2026-09-30 at $1,090
+- **PSA 7**: 1 sale, newest 2026-11-14 at $1,394
+- **PSA 6**: 3 sales, newest 2026-07-02 at $1,375
+- **PSA 5**: 3 sales, newest 2026-09-15 at $1,750
+- **PSA 4**: 1 sale, newest 2026-08-23 at $760
+- **PSA 3**: 1 sale, newest 2026-10-05 at $1,200
+- **PSA 1**: 2 sales, newest 2026-11-01 at $866
+- **CGC 8**: 1 sale, newest 2026-10-11 at $1,800
+- **BGS 9.5**: 2 sales, newest 2026-11-29 at $4,200
+- **BGS 8.5**: 1 sale, newest 2026-03-08 at $1,875
+- **CGC 5**: 1 sale, newest 2026-09-09 at $780
 
 ## 2002 Pokémon Japanese Wind from the Sea Nidoking #088 Holo (Crystal type) 1st Edition
 `nidoking-japanese-wind-from-the-sea-1st-edition-holo-88` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/d7e5ff69-2042-446c-b3bf-bbd649f3bb41/sold
