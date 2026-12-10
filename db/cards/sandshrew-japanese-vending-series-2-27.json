@@ -24,46 +24,46 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-09",
+   "d": "2026-11-08",
    "g": "CGC 8.5",
-   "usd": 26.4,
-   "v": "Fanatics Collect (auction)"
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-02",
+   "d": "2026-11-01",
    "g": "CGC 8.5",
-   "usd": 30.0,
-   "v": "Fanatics Collect (auction)"
+   "usd": 23,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-09-18",
-   "g": "PSA 10",
-   "usd": 1125.0,
-   "v": "eBay (auction, 20 bids)"
+   "d": "2026-10-25",
+   "g": "CGC 9",
+   "usd": 24,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-08-31",
-   "g": "PSA 10",
-   "usd": 1625.0,
-   "v": "eBay (auction, 30 bids)"
+   "d": "2026-10-23",
+   "g": "CGC 9.5",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-07-23",
-   "g": "PSA 10",
-   "usd": 1050.0,
-   "v": "eBay (buy now)"
+   "d": "2026-10-06",
+   "g": "CGC 8.5",
+   "usd": 37,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-06-27",
-   "g": "PSA 10",
-   "usd": 900.0,
-   "v": "eBay (buy now)"
+   "d": "2026-09-26",
+   "g": "CGC 9",
+   "usd": 17,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-06-16",
-   "g": "PSA 10",
-   "usd": 750.0,
-   "v": "eBay (buy now)"
+   "d": "2026-06-14",
+   "g": "CGC 8.5",
+   "usd": 20,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2025-08-10",
@@ -76,14 +76,15 @@
  "sources": [
   "Fanatics Collect",
   "eBay",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/59c98c28-f9dc-4568-ad02-993e6b4ddcc8/sold"
  ],
  "searched": [
   "Goldin",
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-11",
  "why": "set",
  "story": [
   [
@@ -96,6 +97,42 @@
   ]
  ],
  "pop": [
+  [
+   "CGC 10",
+   11
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   31
+  ],
+  [
+   "CGC 8.5",
+   8
+  ],
+  [
+   "CGC 8",
+   3
+  ],
+  [
+   "CGC 7.5",
+   1
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   3
+  ],
   [
    "PSA 10",
    44

@@ -4945,3 +4945,5 @@ salamence-japanese-diamond-pearl-shining-darkness-holo-431 | ONEREAD-DONE | 2026
 salamence-stormfront-reverse-holo-24 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 11 from Alt; pop 17 grades
 sandshrew-ex-delta-species-reverse-holo-82 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 35 from Alt; pop 19 grades
 sandshrew-japanese-topsun-blue-back-27 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 10 from Alt; pop 22 grades
+sandshrew-japanese-vending-series-2-27 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 7 from Alt; pop 9 grades
+sandshrew-legendary-collection-reverse-holo-91 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 116 from Alt; pop 35 grades

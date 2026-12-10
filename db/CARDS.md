@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 216785 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 216896 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7139,10 +7139,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-01 at $360
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Sandshrew #27
-`sandshrew-japanese-vending-series-2-27` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`sandshrew-japanese-vending-series-2-27` · checked 2026-12-11 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/59c98c28-f9dc-4568-ad02-993e6b4ddcc8/sold
 
-- **PSA 10**: 6 sales, newest 2026-09-18 at $1,125
-- **CGC 8.5**: 2 sales, newest 2026-11-09 at $26
+- **PSA 10**: 1 sale, newest 2025-08-10 at $528
+- **CGC 9.5**: 1 sale, newest 2026-10-23 at $70
+- **CGC 9**: 2 sales, newest 2026-10-25 at $24
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $17
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Seel #86
 `seel-japanese-vending-series-2-86` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -26724,10 +26726,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-10-15 at $13,933
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Sandshrew #91/110
-`sandshrew-legendary-collection-reverse-holo-91` · checked 2026-12-04 · Fanatics, Goldin
+`sandshrew-legendary-collection-reverse-holo-91` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/1bca2dae-3b12-4c6a-9a15-2615ecc1c960/sold
 
-- **PSA 9**: 2 sales, newest 2026-06-18 at $367
-- **PSA 8**: 3 sales, newest 2026-11-30 at $372
+- **PSA 10**: 15 sales, newest 2026-11-01 at $11,100
+- **PSA 9**: 15 sales, newest 2026-12-04 at $675
+- **PSA 8**: 13 sales, newest 2026-12-08 at $355
+- **PSA 7**: 11 sales, newest 2026-11-21 at $375
+- **PSA 6**: 3 sales, newest 2026-11-21 at $186
+- **PSA 5**: 10 sales, newest 2026-11-01 at $126
+- **PSA 4**: 4 sales, newest 2026-10-15 at $208
+- **PSA 2**: 3 sales, newest 2026-08-28 at $76
+- **PSA 1**: 3 sales, newest 2026-11-14 at $275
+- **CGC 10**: 9 sales, newest 2026-11-24 at $1,500
+- **CGC 9.5**: 2 sales, newest 2026-09-25 at $600
+- **CGC 9**: 7 sales, newest 2026-11-22 at $312
+- **CGC 8.5**: 8 sales, newest 2026-10-01 at $300
+- **CGC 8**: 3 sales, newest 2026-06-11 at $158
+- **CGC 7**: 1 sale, newest 2026-01-18 at $119
+- **BGS 9.5**: 2 sales, newest 2026-10-04 at $3,840
+- **BGS 9**: 1 sale, newest 2026-11-28 at $405
+- **BGS 8.5**: 1 sale, newest 2026-04-05 at $288
+- **BGS 8**: 1 sale, newest 2026-03-22 at $138
+- **CGC 4.5**: 1 sale, newest 2026-10-13 at $130
+- **CGC 6**: 1 sale, newest 2026-12-01 at $185
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $118
+- **PSA 8.5**: 1 sale, newest 2026-02-14 at $175
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Seel #92/110
 `seel-legendary-collection-reverse-holo-92` · checked 2026-12-04 · Fanatics, Goldin
