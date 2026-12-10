@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190850 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190909 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19572,12 +19572,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-10-15 at $30,000
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Machamp #48 Holo
-`machamp-japanese-web-1st-edition-holo-48` · checked 2026-12-05 · -
+`machamp-japanese-web-1st-edition-holo-48` · checked 2026-12-10 · https://alt.xyz/itm/ac92081e-fa79-43c7-bc2f-b285ceeefdbd/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-26 at $1,980
-- **PSA 9**: 2 sales, newest 2025-11-01 at $200
-- **PSA 8**: 1 sale, newest 2025-12-18 at $262
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $252
+- **PSA 10**: 18 sales, newest 2026-12-06 at $1,305
+- **PSA 9**: 12 sales, newest 2026-11-20 at $700
+- **PSA 8**: 5 sales, newest 2026-11-19 at $516
+- **PSA 7**: 2 sales, newest 2026-10-14 at $610
+- **BGS 9.5**: 1 sale, newest 2026-03-20 at $437
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $252
+- **CGC Pristine 10**: 1 sale, newest 2026-02-24 at $800
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Moltres #43 Holo
 `moltres-japanese-web-1st-edition-holo-43` · checked 2026-12-05 · -
@@ -38274,17 +38277,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $198
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Machamp Lv.X #98 Holo
-`machamp-lv-x-stormfront-98-holo` · checked 2026-12-08 · Alt (31-day)
+`machamp-lv-x-stormfront-98-holo` · checked 2026-12-10 · Alt (31-day), https://alt.xyz/itm/1aaff1a2-2848-4351-a6e0-72a14d84c80f/sold
 
 - **PSA 10**: 4 sales, newest 2026-09-27 at $21,000
-- **PSA 9**: 14 sales, newest 2026-11-16 at $736
-- **PSA 8**: 15 sales, newest 2026-10-17 at $999
+- **PSA 9**: 15 sales, newest 2026-12-09 at $545
+- **PSA 8**: 14 sales, newest 2026-10-17 at $999
+- **PSA 7**: 5 sales, newest 2026-11-15 at $150
+- **PSA 6**: 5 sales, newest 2026-09-30 at $180
+- **PSA 5**: 6 sales, newest 2026-10-09 at $148
+- **PSA 3**: 1 sale, newest 2026-02-06 at $38
+- **PSA 1**: 3 sales, newest 2026-11-01 at $200
 - **CGC 9.5**: 1 sale, newest 2026-05-05 at $284
 - **CGC 9**: 7 sales, newest 2026-11-19 at $280
-- **CGC 8.5**: 6 sales, newest 2026-11-02 at $225
+- **CGC 8.5**: 7 sales, newest 2026-12-08 at $204
 - **CGC 8**: 2 sales, newest 2026-02-27 at $60
+- **CGC 7**: 2 sales, newest 2026-07-02 at $45
 - **BGS 9**: 4 sales, newest 2026-09-28 at $500
 - **BGS 8**: 1 sale, newest 2026-09-24 at $168
+- **CGC 3.5**: 1 sale, newest 2026-08-23 at $22
+- **CGC 6**: 1 sale, newest 2026-09-06 at $42
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $113
 - **PSA 8.5**: 1 sale, newest 2026-06-15 at $305
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Raichu Lv.X #99 Holo

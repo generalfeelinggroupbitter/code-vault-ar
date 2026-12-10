@@ -4496,3 +4496,5 @@ machamp-ex-power-keepers-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales 
 machamp-ex-power-keepers-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 42 from Alt; pop 28 grades
 machamp-japanese-mysterious-mountains-1st-edition-holo-53 | ONEREAD-DONE | 2026-12-10 | replaced 58 sales of the last 12 months with 40 from Alt; pop 23 grades
 machamp-japanese-vending-masaki-mail-in-promo-68-holo | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 93 from Alt; pop 22 grades
+machamp-japanese-web-1st-edition-holo-48 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 36 from Alt; pop 20 grades
+machamp-lv-x-stormfront-98-holo | ONEREAD-DONE | 2026-12-10 | replaced 55 sales of the last 12 months with 82 from Alt; pop 31 grades
