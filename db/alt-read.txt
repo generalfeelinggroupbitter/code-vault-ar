@@ -5077,3 +5077,5 @@ spinda-ex-legend-maker-reverse-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 3 
 spiritomb-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 5 from Alt; pop 7 grades
 spoink-ex-emerald-reverse-holo-66 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 12 from Alt; pop 17 grades
 sprigatito-ex-sv-black-star-promo-087-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 97 from Alt; pop 22 grades
+squirtle-ex-crystal-guardians-reverse-holo-63 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 117 from Alt; pop 37 grades
+squirtle-ex-crystal-guardians-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 84 from Alt; pop 33 grades

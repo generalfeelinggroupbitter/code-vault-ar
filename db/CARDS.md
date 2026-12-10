@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 225118 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 225307 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37517,19 +37517,55 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-04 at $24
 
 ## 2006 Pokémon EX Crystal Guardians Squirtle #63 Reverse Holo
-`squirtle-ex-crystal-guardians-reverse-holo-63` · checked 2026-12-08 · eBay, Fanatics
+`squirtle-ex-crystal-guardians-reverse-holo-63` · checked 2026-12-11 · eBay, Fanatics, https://alt.xyz/itm/50b34d0d-32a2-47a1-97d4-3caafa49f0b5/sold
 
-- **PSA 10**: 4 sales, newest 2026-09-28 at $15,000
-- **PSA 9**: 2 sales, newest 2026-01-03 at $141
-- **PSA 8**: 2 sales, newest 2026-11-30 at $288
+- **PSA 10**: 15 sales, newest 2026-12-01 at $7,500
+- **PSA 9**: 16 sales, newest 2026-11-24 at $765
+- **PSA 8**: 17 sales, newest 2026-11-29 at $288
+- **PSA 7**: 16 sales, newest 2026-12-02 at $170
+- **PSA 6**: 6 sales, newest 2026-10-16 at $200
+- **PSA 5**: 2 sales, newest 2026-11-09 at $100
+- **PSA 1**: 3 sales, newest 2026-09-21 at $147
+- **CGC 10**: 10 sales, newest 2026-11-08 at $1,280
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $869
+- **CGC 9**: 12 sales, newest 2026-10-12 at $450
+- **CGC 8.5**: 1 sale, newest 2026-06-03 at $150
+- **CGC 8**: 1 sale, newest 2026-02-01 at $72
+- **BGS 8.5**: 2 sales, newest 2026-11-25 at $280
+- **BGS 3**: 1 sale, newest 2026-11-19 at $44
+- **CGC 5.5**: 2 sales, newest 2026-09-27 at $37
+- **CGC 6**: 1 sale, newest 2026-03-04 at $16
+- **CGC 6.5**: 1 sale, newest 2026-04-20 at $50
+- **CGC Authentic**: 1 sale, newest 2026-07-26 at $32
+- **CGC Pristine 10**: 2 sales, newest 2026-11-05 at $10,800
+- **PSA 7.5**: 1 sale, newest 2026-10-21 at $325
+- **PSA Authentic**: 7 sales, newest 2026-11-22 at $1,440
 
 ## 2006 Pokémon EX Crystal Guardians Squirtle #64 Reverse Holo
-`squirtle-ex-crystal-guardians-reverse-holo-64` · checked 2026-12-08 · Fanatics, eBay
+`squirtle-ex-crystal-guardians-reverse-holo-64` · checked 2026-12-11 · Fanatics, eBay, https://alt.xyz/itm/66f7d2e7-dc8d-4e75-9947-04807b278eb1/sold
 
-- **PSA 10**: 1 sale, newest 2025-03-02 at $81
-- **PSA 8**: 4 sales, newest 2026-11-30 at $456
-- **PSA 5**: 1 sale, newest 2026-10-07 at $210
-- **CGC 9**: 1 sale, newest 2026-06-15 at $182
+- **PSA 10**: 5 sales, newest 2026-11-19 at $12,300
+- **PSA 9**: 14 sales, newest 2026-11-15 at $2,025
+- **PSA 8**: 16 sales, newest 2026-12-03 at $526
+- **PSA 7**: 5 sales, newest 2026-11-09 at $425
+- **PSA 6**: 7 sales, newest 2026-11-05 at $300
+- **PSA 5**: 3 sales, newest 2026-10-07 at $210
+- **PSA 1**: 5 sales, newest 2026-11-01 at $286
+- **CGC 10**: 3 sales, newest 2026-10-21 at $4,950
+- **CGC 9.5**: 2 sales, newest 2026-06-21 at $531
+- **CGC 9**: 5 sales, newest 2026-10-07 at $369
+- **CGC 8.5**: 2 sales, newest 2026-10-02 at $499
+- **CGC 8**: 4 sales, newest 2026-12-10 at $380
+- **CGC 7**: 3 sales, newest 2026-10-23 at $400
+- **BGS 9.5**: 1 sale, newest 2026-11-01 at $2,400
+- **CGC 3.5**: 1 sale, newest 2026-09-15 at $48
+- **CGC 5**: 1 sale, newest 2026-01-02 at $38
+- **CGC 6**: 2 sales, newest 2026-10-06 at $150
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $295
+- **CGC 7.5**: 1 sale, newest 2026-01-02 at $70
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $103
+- **CGC Pristine 10**: 1 sale, newest 2026-07-07 at $5,751
+- **PSA 8.5**: 2 sales, newest 2026-10-05 at $1,900
 
 ## 2006 Pokémon EX Crystal Guardians Swalot #11 Holo
 `swalot-ex-crystal-guardians-holo-11` · checked 2026-12-08 · eBay
