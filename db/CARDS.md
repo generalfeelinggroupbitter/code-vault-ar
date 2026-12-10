@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 222720 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 222820 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30182,9 +30182,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-10-24 at $300
 
 ## 2003 Pokémon EX Ruby & Sapphire Slaking #12 Holo
-`slaking-ex-ruby-sapphire-holo-12` · checked 2026-12-05 · -
+`slaking-ex-ruby-sapphire-holo-12` · checked 2026-12-11 · https://alt.xyz/itm/c70e5ffa-dc11-4d11-a796-4bc2ec0c7be4/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $4,200
+- **PSA 10**: 10 sales, newest 2026-12-03 at $2,160
+- **PSA 9**: 16 sales, newest 2026-11-15 at $275
+- **PSA 8**: 7 sales, newest 2026-09-27 at $55
+- **PSA 7**: 2 sales, newest 2026-09-12 at $25
+- **PSA 6**: 2 sales, newest 2026-10-26 at $46
+- **PSA 5**: 2 sales, newest 2026-09-06 at $28
+- **PSA 4**: 1 sale, newest 2026-08-24 at $28
+- **PSA 3**: 1 sale, newest 2026-08-12 at $27
+- **CGC 10**: 4 sales, newest 2026-05-26 at $145
+- **CGC 9.5**: 3 sales, newest 2026-10-16 at $250
+- **CGC 9**: 5 sales, newest 2026-10-11 at $98
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $56
+- **CGC 8**: 1 sale, newest 2026-03-16 at $41
+- **CGC 7**: 1 sale, newest 2026-09-13 at $22
+- **BGS 9**: 1 sale, newest 2026-09-03 at $84
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $40
+- **CGC 3.5**: 1 sale, newest 2026-10-14 at $10
+- **CGC 4**: 1 sale, newest 2026-06-13 at $7
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $9
+- **CGC 6**: 1 sale, newest 2026-11-19 at $28
+- **CGC 6.5**: 1 sale, newest 2026-04-07 at $14
+- **CGC 7.5**: 3 sales, newest 2026-12-05 at $19
 
 ## 2003 Pokémon EX Ruby & Sapphire Sneasel ex #103 Holo
 `sneasel-ex-ex-ruby-sapphire-holo-103` · checked 2026-12-05 · -
@@ -41543,10 +41564,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-29 at $400
 
 ## 2007 Pokémon EX Power Keepers Slaking #13 Reverse Holo
-`slaking-ex-power-keepers-reverse-holo-13` · checked 2026-12-08 · eBay, Fanatics
+`slaking-ex-power-keepers-reverse-holo-13` · checked 2026-12-11 · eBay, Fanatics, https://alt.xyz/itm/e0448515-6105-4993-afa7-d89a3cf935d5/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-21 at $2,313
-- **CGC 9**: 1 sale, newest 2026-11-19 at $75
+- **PSA 10**: 7 sales, newest 2026-11-21 at $2,313
+- **PSA 9**: 8 sales, newest 2026-09-22 at $199
+- **PSA 8**: 5 sales, newest 2026-09-16 at $56
+- **PSA 6**: 2 sales, newest 2026-09-01 at $40
+- **PSA 5**: 2 sales, newest 2026-08-27 at $25
+- **CGC 10**: 4 sales, newest 2026-11-12 at $300
+- **CGC 9**: 5 sales, newest 2026-11-18 at $75
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $30
+- **CGC 5**: 1 sale, newest 2026-09-27 at $19
 
 ## 2007 Pokémon EX Power Keepers Slakoth #63 Reverse Holo
 `slakoth-ex-power-keepers-reverse-holo-63` · checked 2026-12-08 · eBay

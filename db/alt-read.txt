@@ -5029,3 +5029,5 @@ skarmory-expedition-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of th
 skitty-ex-crystal-guardians-reverse-holo-41 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 28 from Alt; pop 20 grades
 skitty-ex-legend-maker-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 62 from Alt; pop 25 grades
 slaking-ex-power-keepers-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 80 from Alt; pop 28 grades
+slaking-ex-power-keepers-reverse-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 35 from Alt; pop 24 grades
+slaking-ex-ruby-sapphire-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 69 from Alt; pop 32 grades
