@@ -4773,3 +4773,4 @@ poke-ball-ex-unseen-forces-reverse-holo-87 | ONEREAD-DONE | 2026-12-10 | replace
 pokemon-breeder-legendary-collection-reverse-holo-102 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 125 from Alt; pop 34 grades
 pokemon-machine-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 90 from Alt; pop 34 grades
 pokemon-park-aquapolis-reverse-holo-131 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 13 from Alt; pop 21 grades
+politoed-ex-ex-unseen-forces-holo-107 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 77 from Alt; pop 34 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206556 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206629 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33545,11 +33545,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-05 at $16
 
 ## 2005 Pokémon EX Unseen Forces Politoed ex #107 Holo
-`politoed-ex-ex-unseen-forces-holo-107` · checked 2026-12-06 · Fanatics
+`politoed-ex-ex-unseen-forces-holo-107` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/404eeed4-be03-4d0f-be95-09c7d22d82e3/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-09 at $870
-- **PSA 8**: 2 sales, newest 2026-11-09 at $408
-- **PSA 6**: 1 sale, newest 2026-11-09 at $198
+- **PSA 10**: 3 sales, newest 2026-11-12 at $25,876
+- **PSA 9**: 13 sales, newest 2026-11-08 at $870
+- **PSA 8**: 13 sales, newest 2026-11-16 at $355
+- **PSA 7**: 9 sales, newest 2026-10-19 at $490
+- **PSA 6**: 12 sales, newest 2026-11-08 at $198
+- **PSA 5**: 4 sales, newest 2026-08-05 at $150
+- **PSA 2**: 2 sales, newest 2026-11-14 at $103
+- **PSA 1**: 1 sale, newest 2026-10-27 at $225
+- **CGC 10**: 3 sales, newest 2026-09-06 at $1,260
+- **CGC 9.5**: 1 sale, newest 2026-03-18 at $400
+- **CGC 9**: 4 sales, newest 2026-08-31 at $550
+- **CGC 8.5**: 1 sale, newest 2026-01-11 at $200
+- **CGC 8**: 3 sales, newest 2026-10-11 at $336
+- **BGS 9.5**: 2 sales, newest 2026-09-21 at $1,600
+- **BGS 9**: 1 sale, newest 2026-09-12 at $628
+- **BGS 8.5**: 1 sale, newest 2026-04-05 at $192
+- **CGC 6**: 1 sale, newest 2026-02-17 at $80
+- **CGC 6.5**: 1 sale, newest 2026-12-09 at $160
+- **CGC 7.5**: 2 sales, newest 2026-11-29 at $193
 
 ## 2005 Pokémon EX Unseen Forces Poliwrath #11 Holo
 `poliwrath-ex-unseen-forces-holo-11` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
