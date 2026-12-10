@@ -5057,3 +5057,5 @@ smeargle-japanese-neo-discovery-holo-235 | ONEREAD-DONE | 2026-12-11 | replaced 
 smoochum-aquapolis-reverse-holo-61 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 15 grades
 shining-kabutops-japanese-neo-destiny-holo-141 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 52 from Alt; pop 25 grades
 shining-raichu-neo-destiny-1st-edition-holo-111 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 115 from Alt; pop 42 grades
+slowking-ex-unseen-forces-reverse-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 62 from Alt; pop 28 grades
+sneasel-ex-ex-ruby-sapphire-holo-103 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 168 from Alt; pop 43 grades
