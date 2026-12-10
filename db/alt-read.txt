@@ -4959,3 +4959,5 @@ sceptile-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026
 sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 18 from Alt; pop 9 grades
 sceptile-stormfront-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 41 sales of the last 12 months with 56 from Alt; pop 31 grades
 scizor-aquapolis-holo-h21 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 102 from Alt; pop 35 grades
+scizor-ex-ex-unseen-forces-holo-108 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 91 from Alt; pop 37 grades
+scizor-gx-hidden-fates-shiny-vault-sv72 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 78 from Alt; pop 24 grades
