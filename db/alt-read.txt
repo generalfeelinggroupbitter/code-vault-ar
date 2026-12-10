@@ -4396,3 +4396,5 @@ karen-s-rapidash-japanese-vs-series-1st-edition-holo-87 | MACHINE-FAIL | 2026-12
 karen-s-tyranitar-japanese-vs-series-holo-90 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 kingdra-japanese-wind-from-the-sea-holo-42 | MACHINE-FAIL | 2026-12-10 | no sales in the last 12 months on https://alt.xyz/itm/bf6124f0-9cae-4d5e-a146-72037cba97ec/sold
 koffing-ex-delta-species-reverse-holo-72 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+koga-s-ditto-japanese-challenge-from-the-darkness-132-holo | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 164 from Alt; pop 40 grades
+krabby-japanese-vending-series-2-98 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 16 from Alt; pop 14 grades

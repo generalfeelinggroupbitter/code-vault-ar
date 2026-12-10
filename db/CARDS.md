@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 184280 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 184430 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6895,9 +6895,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-11 at $110
 
 ## 1998 Pokémon Japanese Vending Series 2 Krabby #98
-`krabby-japanese-vending-series-2-98` · checked 2026-12-05 · eBay
+`krabby-japanese-vending-series-2-98` · checked 2026-12-10 · eBay, https://alt.xyz/itm/0645dd87-466f-4574-aee2-a1aa4ddd14a4/sold
 
-- **PSA 10**: 3 sales, newest 2026-04-06 at $375
+- **CGC 10**: 2 sales, newest 2026-07-05 at $55
+- **CGC 9**: 3 sales, newest 2026-10-21 at $100
+- **CGC 8**: 3 sales, newest 2026-09-26 at $19
+- **CGC 5**: 2 sales, newest 2026-12-07 at $8
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $22
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-12-04 at $285
 
 ## 1998 Pokémon Japanese Vending Series 2 Machop #066
 `machop-japanese-vending-series-2-66` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -10807,21 +10813,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $219
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Ditto #132 Holo
-`koga-s-ditto-japanese-challenge-from-the-darkness-132-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
+`koga-s-ditto-japanese-challenge-from-the-darkness-132-holo` · checked 2026-12-10 · Fanatics, Heritage, eBay, https://alt.xyz/itm/ff17d578-b603-428c-989f-b654360554f8/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-01 at $800
-- **PSA 9**: 6 sales, newest 2026-12-02 at $117
-- **PSA 8**: 2 sales, newest 2026-11-28 at $65
-- **PSA 7**: 3 sales, newest 2026-11-25 at $20
-- **PSA 6**: 2 sales, newest 2026-12-02 at $56
+- **PSA 10**: 19 sales, newest 2026-12-01 at $850
+- **PSA 9**: 14 sales, newest 2026-12-05 at $125
+- **PSA 8**: 16 sales, newest 2026-12-06 at $126
+- **PSA 7**: 11 sales, newest 2026-11-25 at $20
+- **PSA 6**: 14 sales, newest 2026-12-02 at $56
 - **PSA 5**: 1 sale, newest 2026-03-17 at $35
-- **PSA 4**: 1 sale, newest 2025-06-29 at $23
-- **CGC 9.5**: 1 sale, newest 2026-11-16 at $250
-- **CGC 8.5**: 2 sales, newest 2026-11-09 at $36
-- **CGC 8**: 2 sales, newest 2026-10-25 at $35
-- **CGC 7**: 2 sales, newest 2026-11-16 at $37
-- **CGC 5.5**: 2 sales, newest 2026-11-09 at $30
-- **CGC 6.5**: 1 sale, newest 2026-11-29 at $16
+- **PSA 4**: 2 sales, newest 2026-05-21 at $20
+- **PSA 3**: 2 sales, newest 2026-04-16 at $50
+- **PSA 1**: 3 sales, newest 2026-09-10 at $91
+- **CGC 10**: 12 sales, newest 2026-12-05 at $191
+- **CGC 9.5**: 3 sales, newest 2026-10-31 at $180
+- **CGC 9**: 16 sales, newest 2026-11-08 at $46
+- **CGC 8.5**: 10 sales, newest 2026-11-08 at $36
+- **CGC 8**: 12 sales, newest 2026-11-19 at $70
+- **CGC 7**: 6 sales, newest 2026-11-22 at $37
+- **BGS 9**: 3 sales, newest 2026-05-29 at $67
+- **BGS 8.5**: 1 sale, newest 2026-03-17 at $50
+- **BGS 8**: 1 sale, newest 2026-03-28 at $45
+- **BGS 5.5**: 2 sales, newest 2026-09-28 at $16
+- **CGC 2.5**: 1 sale, newest 2026-08-02 at $11
+- **CGC 3**: 1 sale, newest 2026-07-18 at $14
+- **CGC 4**: 1 sale, newest 2026-08-25 at $28
+- **CGC 5.5**: 3 sales, newest 2026-11-09 at $30
+- **CGC 6**: 2 sales, newest 2026-08-26 at $40
+- **CGC 6.5**: 3 sales, newest 2026-11-29 at $16
+- **CGC 7.5**: 5 sales, newest 2026-11-12 at $25
+- **CGC Authentic**: 2 sales, newest 2026-08-23 at $17
+- **CGC Pristine 10**: 3 sales, newest 2026-11-19 at $688
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Lt. Surge's Raichu #26 Holo
 `lt-surge-s-raichu-japanese-challenge-from-the-darkness-26-holo` · checked 2026-12-04 · Fanatics, eBay
