@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 204188 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 204256 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -686,9 +686,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-06-01 at $699
 
 ## 1995 Pokémon Japanese Topsun Green Back Pidgeotto #17
-`pidgeotto-japanese-topsun-green-back-17` · checked 2026-12-05 · -
+`pidgeotto-japanese-topsun-green-back-17` · checked 2026-12-10 · https://alt.xyz/itm/c2be6117-acfc-45e1-93e9-1c6696501f0e/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-12 at $308
+- **PSA 9**: 1 sale, newest 2026-06-05 at $47
+- **PSA 8**: 4 sales, newest 2026-09-13 at $55
+- **PSA 6**: 1 sale, newest 2026-04-19 at $25
+- **PSA 5**: 1 sale, newest 2026-09-12 at $11
 
 ## 1995 Pokémon Japanese Topsun Green Back Pidgey #16
 `pidgey-japanese-topsun-green-back-16` · checked 2026-12-05 · -
@@ -7619,9 +7622,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-01-11 at $28
 
 ## 1998 Pokémon Japanese Vending Series 3 Pidgeotto #17
-`pidgeotto-japanese-vending-series-3-17` · checked 2026-12-05 · eBay
+`pidgeotto-japanese-vending-series-3-17` · checked 2026-12-10 · eBay, https://alt.xyz/itm/64ca886f-987f-4617-8822-00c0a7b4a903/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-24 at $63
+- **PSA 10**: 17 sales, newest 2026-11-07 at $396
+- **PSA 9**: 14 sales, newest 2026-12-08 at $89
+- **PSA 8**: 1 sale, newest 2026-06-18 at $36
+- **PSA 7**: 2 sales, newest 2026-08-03 at $21
+- **CGC 10**: 9 sales, newest 2026-08-23 at $72
+- **CGC 9.5**: 2 sales, newest 2026-05-07 at $60
+- **CGC 9**: 9 sales, newest 2026-10-21 at $60
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $23
+- **CGC 8**: 1 sale, newest 2026-10-25 at $23
+- **CGC 5**: 1 sale, newest 2026-09-11 at $27
+- **CGC Authentic**: 2 sales, newest 2026-09-18 at $46
+- **CGC Pristine 10**: 3 sales, newest 2026-08-30 at $252
 
 ## 1998 Pokémon Japanese Vending Series 3 Pokémon Machine
 `pokemon-machine-japanese-vending-series-3` · checked 2026-12-05 · Alt, eBay

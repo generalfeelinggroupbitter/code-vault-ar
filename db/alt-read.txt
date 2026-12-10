@@ -4738,3 +4738,5 @@ pichu-expedition-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales 
 pidgeot-expedition-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 115 from Alt; pop 33 grades
 pidgeot-japanese-southern-islands-18 | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 102 from Alt; pop 31 grades
 pidgeot-legendary-collection-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 153 from Alt; pop 44 grades
+pidgeotto-japanese-topsun-green-back-17 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 7 from Alt; pop 10 grades
+pidgeotto-japanese-vending-series-3-17 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 62 from Alt; pop 24 grades
