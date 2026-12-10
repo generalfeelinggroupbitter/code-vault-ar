@@ -575,8 +575,11 @@ input, textarea, select { font-size: 16px !important; }
 .thbox .empty { background: #fff; border-radius: 14px; }
 .thpost { box-shadow: inset 0 0 0 1.5px #ffdfe2; border-top: 4px solid var(--red); border-radius: 18px; padding: 16px; } .thpost .thbody { color: #222; }
 .thpost .thmod, .thpost .thbar { border-top: 1px solid #f1e3e4; padding-top: 10px; }
-.thpics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin: 10px 0; } .thpics.one { grid-template-columns: 1fr; } .thpics img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; background: var(--soft); display: block; }
-.thpics.one img { aspect-ratio: auto; max-height: 420px; object-fit: contain; } .thcom .thpics img { aspect-ratio: 1; }
+.thpics { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; } .thpics img { width: 84px; height: 84px; object-fit: cover; border-radius: 12px; background: var(--soft); display: block; cursor: zoom-in; }
+.thcom .thpics img { width: 64px; height: 64px; }
+#picView { position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,.92); display: flex; align-items: center; justify-content: center; }
+#picView img { max-width: 100vw; max-height: 100vh; object-fit: contain; } #picView button { position: absolute; top: calc(14px + env(safe-area-inset-top)); right: 14px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,255,255,.18); color: #fff; font: 700 18px Poppins, sans-serif; }
+#picView .pvn { position: absolute; bottom: calc(18px + env(safe-area-inset-bottom)); left: 0; right: 0; text-align: center; color: #fff; font: 600 13px Poppins, sans-serif; }
 .picadd { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 2px 0 8px; } .picadd .mini.ghost { background: var(--soft); color: #222; }
 .picadd .pv { position: relative; width: 64px; height: 64px; } .picadd .pv img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; } .picadd .pv button { position: absolute; top: -6px; right: -6px; width: 22px; height: 22px; border-radius: 50%; border: 0; background: #222; color: #fff; font: 700 12px Poppins, sans-serif; line-height: 22px; padding: 0; }
 .comrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-top: 8px; } .comrow .picadd { margin: 0; flex: 1; } .comrow > .mini { flex: none; }
@@ -1116,7 +1119,16 @@ function picPicker(maxN) {   // an "Add photos" button with previews; .get() res
   return box;
 }
 window.addEventListener("cv-no-pics", () => toast("Posted · photos switch on after the next database update"));
-function picsEl(pics) { const g = el("div", "thpics" + (pics.length === 1 ? " one" : "")); pics.forEach((u) => { const im = el("img"); im.src = u; im.alt = "Photo"; im.loading = "lazy"; im.addEventListener("click", () => window.open(u, "_blank")); g.append(im); }); return g; }
+function picsEl(pics) {   // 10 Dec 13:06 (owner): small thumbnails; tap one and it opens big inside the app (swipe or tap the sides for the next)
+  const g = el("div", "thpics"); pics.forEach((u, i) => { const im = el("img"); im.src = u; im.alt = "Photo " + (i + 1); im.loading = "lazy"; im.addEventListener("click", () => openPic(pics, i)); g.append(im); }); return g; }
+function openPic(pics, i) {
+  document.getElementById("picView")?.remove(); const v = el("div"); v.id = "picView"; const im = el("img"), x = el("button", "", "✕"), n = el("div", "pvn"); x.type = "button"; x.setAttribute("aria-label", "Close");
+  const show = () => { im.src = pics[i]; n.textContent = pics.length > 1 ? (i + 1) + " / " + pics.length : ""; }; show();
+  const step = (d) => { if (pics.length < 2) return; i = (i + d + pics.length) % pics.length; show(); };
+  let sx = null; v.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; }, { passive: true }); v.addEventListener("touchend", (e) => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); });
+  v.addEventListener("click", (e) => { if (e.target === x || pics.length < 2) { v.remove(); return; } if (e.target === im) step(e.clientX > innerWidth / 2 ? 1 : -1); else v.remove(); });
+  v.append(im, x, n); document.body.append(v);
+}
 
 async function renderNewThread(main, id, poll, editId) {
   const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
