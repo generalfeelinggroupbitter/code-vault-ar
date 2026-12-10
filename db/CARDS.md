@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 202052 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 202252 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24225,10 +24225,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-05-04 at $1,399
 
 ## 2002 Pokémon Japanese Wind from the Sea Ninetales #023 Holo 1st Edition
-`ninetales-japanese-wind-from-the-sea-1st-edition-holo-23` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`ninetales-japanese-wind-from-the-sea-1st-edition-holo-23` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/db8fa6ed-17ea-4a36-949c-b287b3c64e2c/sold
 
-- **PSA 10**: 18 sales, newest 2026-11-26 at $1,026
-- **CGC 6**: 1 sale, newest 2026-11-09 at $98
+- **PSA 10**: 15 sales, newest 2026-11-26 at $1,026
+- **PSA 9**: 16 sales, newest 2026-12-01 at $400
+- **PSA 8**: 3 sales, newest 2026-09-30 at $400
+- **PSA 7**: 3 sales, newest 2026-11-12 at $300
+- **PSA 3**: 1 sale, newest 2026-04-20 at $59
+- **CGC 9**: 1 sale, newest 2026-09-27 at $214
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $138
+- **BGS 9**: 1 sale, newest 2026-07-12 at $183
+- **BGS 8**: 1 sale, newest 2026-04-25 at $195
 
 ## 2002 Pokémon Japanese Wind from the Sea Scizor #075 Holo (Unlimited)
 `scizor-japanese-wind-from-the-sea-holo-75` · checked 2026-12-04 · eBay (3-year)
@@ -44021,11 +44028,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-06-25 at $25
 
 ## 2023 Pokémon Obsidian Flames Ninetales #199 Illustration Rare
-`ninetales-obsidian-flames-illustration-rare-199` · checked 2026-12-06 · Fanatics
+`ninetales-obsidian-flames-illustration-rare-199` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/cb5e43fd-011c-4a07-ae49-410dd58e9b39/sold
 
-- **PSA 10**: 1 sale, newest 2025-05-28 at $250
-- **PSA 9**: 1 sale, newest 2026-12-01 at $60
-- **CGC 9.5**: 1 sale, newest 2026-12-04 at $50
+- **PSA 10**: 16 sales, newest 2026-12-08 at $380
+- **PSA 9**: 15 sales, newest 2026-12-06 at $34
+- **PSA 8**: 14 sales, newest 2026-12-02 at $25
+- **PSA 7**: 15 sales, newest 2026-11-27 at $40
+- **PSA 6**: 3 sales, newest 2026-11-24 at $30
+- **PSA 5**: 2 sales, newest 2026-08-21 at $28
+- **CGC 10**: 16 sales, newest 2026-12-06 at $70
+- **CGC 9.5**: 15 sales, newest 2026-10-29 at $50
+- **CGC 9**: 15 sales, newest 2026-12-06 at $36
+- **CGC 8.5**: 16 sales, newest 2026-12-04 at $30
+- **CGC 8**: 3 sales, newest 2026-10-30 at $43
+- **CGC 7**: 3 sales, newest 2026-10-25 at $20
+- **BGS 9.5**: 7 sales, newest 2026-10-11 at $121
+- **BGS 9**: 11 sales, newest 2026-10-19 at $55
+- **BGS 8.5**: 1 sale, newest 2026-01-24 at $12
+- **BGS 8**: 3 sales, newest 2026-12-05 at $30
+- **CGC 7.5**: 2 sales, newest 2026-10-04 at $28
+- **CGC Authentic**: 9 sales, newest 2026-12-06 at $110
+- **CGC Pristine 10**: 6 sales, newest 2026-08-29 at $500
+- **PSA 8.5**: 5 sales, newest 2026-10-15 at $30
+- **SGC 10**: 1 sale, newest 2026-03-18 at $160
+- **SGC 8.5**: 1 sale, newest 2026-05-18 at $34
+- **SGC 9.5**: 1 sale, newest 2026-07-11 at $42
 
 ## 2023 Pokémon Obsidian Flames Tyranitar ex #211 Full Art Ultra Rare
 `tyranitar-ex-obsidian-flames-ultra-rare-211` · checked 2026-12-06 · eBay (3-year)
