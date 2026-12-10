@@ -4770,3 +4770,5 @@ pinsir-japanese-vending-series-1-127 | ONEREAD-DONE | 2026-12-10 | replaced 2 sa
 plusle-ex-dragon-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 61 from Alt; pop 32 grades
 poke-ball-ex-crystal-guardians-reverse-holo-82 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 14 from Alt; pop 20 grades
 poke-ball-ex-unseen-forces-reverse-holo-87 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 7 grades
+pokemon-breeder-legendary-collection-reverse-holo-102 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 125 from Alt; pop 34 grades
+pokemon-machine-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 90 from Alt; pop 34 grades

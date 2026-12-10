@@ -261,3 +261,5 @@ pikachu-japanese-vending-series-1-25 | PSA 8 | $77 | 2026-03-08 | Alt-reported e
 pikachu-japanese-vending-series-1-25 | PSA 8 | $25 | 2025-12-20 | Alt-reported eBay (auction) | grade median $316 | OPEN
 pikachu-legendary-collection-reverse-holo-86 | PSA 3 | $301 | 2026-03-20 | Alt-reported eBay (auction) | grade median $1,412 | OPEN
 pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo | PSA 8 | $27 | 2026-11-25 | Alt-reported Alt (auction) | grade median $725 | OPEN
+pokemon-breeder-legendary-collection-reverse-holo-102 | CGC 10 | $198 | 2026-02-19 | Alt-reported Alt (auction) | grade median $975 | OPEN
+pokemon-machine-japanese-vending-series-3 | CGC 9 | $30 | 2025-12-11 | Alt-reported eBay (auction) | grade median $130 | OPEN
