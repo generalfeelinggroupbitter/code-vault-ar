@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 217860 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 218029 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20683,13 +20683,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-17 at $236
 
 ## 2001 Pokémon Neo Discovery 1st Edition Scizor #10/75 Holo
-`scizor-neo-discovery-1st-edition-holo-10` · checked 2026-12-04 · Fanatics, Goldin
+`scizor-neo-discovery-1st-edition-holo-10` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/60d19e26-8a88-4c74-a9c5-24ee69796268/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $45,140
-- **PSA 9**: 4 sales, newest 2026-11-28 at $588
-- **PSA 8**: 4 sales, newest 2025-05-02 at $128
-- **PSA 7**: 1 sale, newest 2026-04-20 at $124
-- **CGC 9**: 1 sale, newest 2026-11-23 at $408
+- **PSA 10**: 16 sales, newest 2026-11-26 at $31,662
+- **PSA 9**: 16 sales, newest 2026-11-27 at $588
+- **PSA 8**: 20 sales, newest 2026-12-07 at $386
+- **PSA 7**: 16 sales, newest 2026-12-09 at $450
+- **PSA 6**: 11 sales, newest 2026-11-14 at $167
+- **PSA 5**: 1 sale, newest 2025-12-21 at $100
+- **PSA 4**: 2 sales, newest 2026-04-26 at $77
+- **PSA 1**: 4 sales, newest 2026-08-18 at $115
+- **CGC 10**: 7 sales, newest 2026-09-24 at $1,596
+- **CGC 9.5**: 3 sales, newest 2026-11-19 at $462
+- **CGC 9**: 12 sales, newest 2026-11-22 at $408
+- **CGC 8.5**: 5 sales, newest 2026-10-19 at $234
+- **CGC 7**: 1 sale, newest 2026-06-15 at $140
+- **BGS 9**: 5 sales, newest 2026-11-06 at $595
+- **CGC 6**: 1 sale, newest 2026-11-09 at $219
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $10,500
+- **PSA 8.5**: 2 sales, newest 2026-05-06 at $490
+- **TAG 10**: 1 sale, newest 2026-11-26 at $4,732
 
 ## 2001 Pokémon Neo Discovery 1st Edition Smeargle #11/75 Holo
 `smeargle-neo-discovery-1st-edition-holo-11` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/4bb5e211-a1a8-4b5a-9dea-950e893d0073/sold
@@ -25076,9 +25089,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-04-25 at $195
 
 ## 2002 Pokémon Japanese Wind from the Sea Scizor #075 Holo (Unlimited)
-`scizor-japanese-wind-from-the-sea-holo-75` · checked 2026-12-04 · eBay (3-year)
+`scizor-japanese-wind-from-the-sea-holo-75` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/931056fb-3476-44b4-8e11-a981dd59b674/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $1,095
+- **PSA 10**: 13 sales, newest 2026-11-30 at $1,010
+- **PSA 9**: 16 sales, newest 2026-12-08 at $311
+- **PSA 8**: 11 sales, newest 2026-11-03 at $230
+- **PSA 7**: 6 sales, newest 2026-10-15 at $250
+- **CGC 10**: 1 sale, newest 2026-04-07 at $380
+- **CGC 9**: 2 sales, newest 2026-11-22 at $300
+- **CGC 8.5**: 2 sales, newest 2026-09-02 at $150
+- **CGC 8**: 1 sale, newest 2026-09-25 at $124
+- **CGC 6**: 1 sale, newest 2026-01-04 at $50
+- **CGC Authentic**: 1 sale, newest 2026-03-30 at $61
+- **CGC Pristine 10**: 4 sales, newest 2026-09-25 at $1,029
 
 ## 2002 Pokémon Japanese Wind from the Sea Scizor #075 Holo 1st Edition
 `scizor-japanese-wind-from-the-sea-1st-edition-holo-75` · checked 2026-12-11 · eBay (3-year), Heritage, https://alt.xyz/itm/8027924a-faed-4a52-b44c-a8ca7e618f03/sold
