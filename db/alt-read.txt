@@ -4398,3 +4398,5 @@ kingdra-japanese-wind-from-the-sea-holo-42 | MACHINE-FAIL | 2026-12-10 | no sale
 koffing-ex-delta-species-reverse-holo-72 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 koga-s-ditto-japanese-challenge-from-the-darkness-132-holo | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 164 from Alt; pop 40 grades
 krabby-japanese-vending-series-2-98 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 16 from Alt; pop 14 grades
+kyogre-ex-emerald-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 93 from Alt; pop 34 grades
+kyogre-ex-emerald-reverse-holo-15 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 64 from Alt; pop 28 grades
