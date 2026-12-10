@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 197451 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 197619 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -256,9 +256,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-01 at $16
 
 ## 1995 Pokémon Japanese Topsun Blue Back Mewtwo #150
-`mewtwo-japanese-topsun-blue-back-150` · checked 2026-12-05 · -
+`mewtwo-japanese-topsun-blue-back-150` · checked 2026-12-10 · https://alt.xyz/itm/d1f62a73-f424-425c-83a8-75bf35a9746c/sold
 
-- **PSA 10**: 1 sale, newest 2021-07-24 at $2,280
+- **PSA 10**: 5 sales, newest 2026-10-18 at $28,200
+- **PSA 9**: 7 sales, newest 2026-09-02 at $1,300
+- **PSA 8**: 10 sales, newest 2026-11-15 at $600
+- **PSA 7**: 7 sales, newest 2026-09-18 at $190
+- **PSA 6**: 10 sales, newest 2026-10-06 at $220
+- **PSA 5**: 7 sales, newest 2026-12-03 at $100
+- **PSA 4**: 3 sales, newest 2026-10-17 at $104
+- **PSA 3**: 4 sales, newest 2026-11-25 at $220
+- **PSA 2**: 3 sales, newest 2026-06-12 at $90
+- **PSA 1**: 1 sale, newest 2026-04-08 at $100
+- **PSA Authentic**: 1 sale, newest 2026-05-10 at $1,220
 
 ## 1995 Pokémon Japanese Topsun Blue Back Ninetales #38
 `ninetales-japanese-topsun-blue-back-38` · checked 2026-12-05 · -
@@ -6635,15 +6645,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $938
 
 ## 1998 Pokémon Japanese Vending Series 1 Mewtwo #150
-`mewtwo-japanese-vending-series-1-150` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`mewtwo-japanese-vending-series-1-150` · checked 2026-12-10 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/f1e62b97-425e-4544-bcce-7c7086a9397f/sold
 
-- **PSA 10**: 20 sales, newest 2026-11-21 at $5,900
-- **PSA 9**: 17 sales, newest 2026-11-14 at $1,200
-- **PSA 8**: 2 sales, newest 2026-02-07 at $81
-- **PSA 6**: 1 sale, newest 2023-07-28 at $23
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $408
-- **CGC 8**: 2 sales, newest 2026-11-25 at $224
+- **PSA 10**: 17 sales, newest 2026-12-06 at $2,325
+- **PSA 9**: 16 sales, newest 2026-12-04 at $433
+- **PSA 8**: 16 sales, newest 2026-12-05 at $275
+- **PSA 7**: 14 sales, newest 2026-12-07 at $202
+- **PSA 6**: 5 sales, newest 2026-12-02 at $135
+- **PSA 5**: 3 sales, newest 2026-10-21 at $176
+- **PSA 4**: 7 sales, newest 2026-12-09 at $85
+- **PSA 3**: 2 sales, newest 2026-10-01 at $140
+- **PSA 1**: 16 sales, newest 2026-12-09 at $100
+- **CGC 10**: 12 sales, newest 2026-08-20 at $660
+- **CGC 9.5**: 4 sales, newest 2026-07-16 at $186
+- **CGC 9**: 12 sales, newest 2026-11-16 at $499
+- **CGC 8.5**: 7 sales, newest 2026-11-09 at $400
+- **CGC 8**: 3 sales, newest 2026-10-29 at $269
+- **BGS 9**: 1 sale, newest 2026-09-29 at $405
+- **BGS 8.5**: 6 sales, newest 2026-10-21 at $455
+- **BGS 8**: 1 sale, newest 2026-06-07 at $174
+- **BGS 7**: 1 sale, newest 2026-08-17 at $275
+- **CGC 3**: 1 sale, newest 2026-10-18 at $98
 - **CGC 4**: 1 sale, newest 2023-09-15 at $16
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $62
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $38
+- **CGC 6.5**: 3 sales, newest 2026-11-23 at $110
+- **CGC 7.5**: 3 sales, newest 2026-11-11 at $163
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $2,880
+- **PSA Authentic**: 2 sales, newest 2026-11-30 at $203
 
 ## 1998 Pokémon Japanese Vending Series 1 Mr. Mime #122
 `mr-mime-japanese-vending-series-1-122` · checked 2026-12-04 · eBay, eBay (3-year)
