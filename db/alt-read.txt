@@ -5055,3 +5055,5 @@ slowpoke-legendary-collection-reverse-holo-93 | ONEREAD-DONE | 2026-12-11 | repl
 smeargle-aquapolis-reverse-holo-109 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 14 from Alt; pop 19 grades
 smeargle-japanese-neo-discovery-holo-235 | ONEREAD-DONE | 2026-12-11 | replaced 14 sales of the last 12 months with 134 from Alt; pop 39 grades
 smoochum-aquapolis-reverse-holo-61 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 15 grades
+shining-kabutops-japanese-neo-destiny-holo-141 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 52 from Alt; pop 25 grades
+shining-raichu-neo-destiny-1st-edition-holo-111 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 115 from Alt; pop 42 grades

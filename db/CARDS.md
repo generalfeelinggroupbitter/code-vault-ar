@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 223839 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 223987 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19468,25 +19468,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-04 at $7,000
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Kabutops #141 Holo
-`shining-kabutops-japanese-neo-destiny-holo-141` · checked 2026-12-07 · -
+`shining-kabutops-japanese-neo-destiny-holo-141` · checked 2026-12-11 · https://alt.xyz/itm/27cdc737-b012-4db2-aa7d-77a56988618d/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-19 at $48,000
-- **PSA 9**: 6 sales, newest 2025-09-01 at $1,200
-- **PSA 8**: 1 sale, newest 2023-07-28 at $374
-- **PSA 7**: 1 sale, newest 2025-05-11 at $360
-- **PSA 6**: 1 sale, newest 2026-05-16 at $700
+- **PSA 10**: 12 sales, newest 2026-12-06 at $32,049
+- **PSA 9**: 14 sales, newest 2026-11-07 at $2,537
+- **PSA 8**: 17 sales, newest 2026-09-05 at $1,000
+- **PSA 7**: 5 sales, newest 2026-08-04 at $800
+- **PSA 6**: 4 sales, newest 2026-11-05 at $660
 - **PSA 5**: 2 sales, newest 2026-05-04 at $350
-- PSA 4: *none found*
-- **PSA 3**: 2 sales, newest 2026-09-06 at $333
-- **PSA 2**: 1 sale, newest 2026-06-08 at $384
+- **PSA 4**: 1 sale, newest 2026-09-24 at $468
+- **PSA 3**: 3 sales, newest 2026-09-21 at $449
+- **PSA 2**: 1 sale, newest 2026-06-07 at $384
 - **PSA 1**: 2 sales, newest 2024-11-22 at $250
 - **CGC 10**: 1 sale, newest 2023-10-09 at $1,290
-- **CGC 9**: 2 sales, newest 2026-03-21 at $1,200
 - **CGC 8.5**: 1 sale, newest 2025-09-08 at $690
 - **CGC 8**: 2 sales, newest 2023-09-25 at $300
 - **BGS 9.5**: 1 sale, newest 2025-05-05 at $1,470
-- **BGS 8.5**: 2 sales, newest 2023-11-27 at $444
-- **CGC 6.5**: 1 sale, newest 2026-11-23 at $528
+- **BGS 9**: 1 sale, newest 2026-08-08 at $1,526
+- **BGS 8.5**: 3 sales, newest 2026-01-27 at $850
+- **BGS 8**: 3 sales, newest 2026-10-25 at $870
+- **BGS 7.5**: 1 sale, newest 2026-07-26 at $915
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Mewtwo #150 Holo
 `shining-mewtwo-japanese-neo-destiny-holo-150` · checked 2026-12-11 · https://alt.xyz/itm/4f74c045-f6ce-43ed-b44e-c3f212bc2c17/sold
@@ -27650,14 +27651,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 3**: 1 sale, newest 2026-10-15 at $324
 
 ## 2002 Pokémon Neo Destiny 1st Edition Shining Raichu #111/105 Holo
-`shining-raichu-neo-destiny-1st-edition-holo-111` · checked 2026-12-04 · Fanatics, Goldin
+`shining-raichu-neo-destiny-1st-edition-holo-111` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/e2fd32b3-3814-4ecb-88eb-260b5d6e1eb5/sold
 
-- **PSA 10**: 3 sales, newest 2026-08-10 at $10,980
-- **PSA 9**: 4 sales, newest 2026-11-30 at $2,562
-- **PSA 8**: 3 sales, newest 2026-06-08 at $1,922
-- **PSA 7**: 1 sale, newest 2024-04-14 at $422
-- **CGC 10**: 2 sales, newest 2026-11-30 at $2,711
+- **PSA 10**: 15 sales, newest 2026-11-26 at $14,400
+- **PSA 9**: 16 sales, newest 2026-11-29 at $2,562
+- **PSA 8**: 18 sales, newest 2026-10-17 at $2,815
+- **PSA 7**: 16 sales, newest 2026-12-07 at $1,604
+- **PSA 6**: 6 sales, newest 2026-11-23 at $1,150
+- **PSA 5**: 5 sales, newest 2026-11-22 at $1,025
+- **PSA 4**: 2 sales, newest 2026-12-01 at $1,100
+- **PSA 3**: 1 sale, newest 2026-04-15 at $530
+- **PSA 2**: 1 sale, newest 2026-09-16 at $400
+- **PSA 1**: 3 sales, newest 2026-10-20 at $850
+- **CGC 10**: 7 sales, newest 2026-11-21 at $3,255
+- **CGC 9**: 3 sales, newest 2026-10-04 at $2,799
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $1,350
+- **CGC 8**: 1 sale, newest 2026-07-29 at $2,000
+- **CGC 7**: 1 sale, newest 2026-09-21 at $1,399
 - **BGS 10**: 1 sale, newest 2022-02-24 at $5,520
+- **BGS 9.5**: 6 sales, newest 2026-11-22 at $4,100
+- **BGS 9**: 6 sales, newest 2026-10-04 at $3,120
+- **BGS 8.5**: 1 sale, newest 2026-05-11 at $2,000
+- **CGC 5.5**: 1 sale, newest 2026-08-12 at $611
+- **CGC 6.5**: 1 sale, newest 2026-11-28 at $1,225
+- **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $19,200
+- **PSA 3.5**: 1 sale, newest 2026-06-08 at $502
+- **PSA 8.5**: 3 sales, newest 2026-10-18 at $2,640
+- **TAG 2**: 1 sale, newest 2026-10-15 at $630
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Crobat #2/105 Holo
 `dark-crobat-neo-destiny-unlimited-holo-2` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/78b16575-8662-4ce5-ad8e-d500768baad5/sold
