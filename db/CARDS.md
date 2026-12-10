@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 208202 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 208243 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22238,9 +22238,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-22 at $58,800
 
 ## 2002 Pokémon Aquapolis Reverse Holo Pupitar #56/165
-`pupitar-aquapolis-reverse-holo-56` · checked 2026-12-04 · Fanatics
+`pupitar-aquapolis-reverse-holo-56` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/e58ceb0c-2159-4250-b46b-f3c1174a46a2/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-23 at $53
+- **PSA 9**: 3 sales, newest 2026-10-04 at $300
+- **PSA 8**: 1 sale, newest 2026-07-10 at $76
+- **PSA 7**: 2 sales, newest 2026-08-08 at $50
+- **PSA 4**: 1 sale, newest 2026-11-16 at $13
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $43
+- **CGC 8.5**: 4 sales, newest 2026-11-16 at $42
+- **CGC 8**: 1 sale, newest 2026-11-22 at $53
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $22
 
 ## 2002 Pokémon Aquapolis Reverse Holo Scyther #57/165
 `scyther-aquapolis-reverse-holo-57` · checked 2026-12-04 · Fanatics
@@ -23520,10 +23527,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-09 at $625
 
 ## 2002 Pokémon Expedition Reverse Holo Pupitar #90/165
-`pupitar-expedition-reverse-holo-90` · checked 2026-12-04 · Fanatics, Goldin
+`pupitar-expedition-reverse-holo-90` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/01e4151f-a25f-4508-a265-161d22623347/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $1,700
-- **PSA 6**: 1 sale, newest 2023-06-23 at $6
+- **PSA 10**: 3 sales, newest 2026-12-01 at $1,700
+- **PSA 9**: 7 sales, newest 2026-11-03 at $455
+- **PSA 8**: 2 sales, newest 2026-10-22 at $213
+- **PSA 6**: 2 sales, newest 2026-10-13 at $36
+- **CGC 10**: 7 sales, newest 2026-09-04 at $45
+- **CGC 9.5**: 1 sale, newest 2026-04-14 at $50
+- **CGC 9**: 6 sales, newest 2026-11-10 at $84
+- **CGC 8.5**: 1 sale, newest 2026-03-25 at $25
+- **CGC 8**: 1 sale, newest 2026-03-22 at $31
 
 ## 2002 Pokémon Expedition Reverse Holo Rapidash #62/165
 `rapidash-expedition-reverse-holo-62` · checked 2026-12-04 · Fanatics
