@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 186317 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 186479 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31263,11 +31263,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-07 at $41
 
 ## 2005 Pokémon EX Unseen Forces Larvitar #61 Reverse Holo
-`larvitar-ex-unseen-forces-reverse-holo-61` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`larvitar-ex-unseen-forces-reverse-holo-61` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/250e5366-2299-48db-9770-0050c3e9efd6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-16 at $5,655
-- **PSA 9**: 1 sale, newest 2026-11-16 at $264
+- **PSA 9**: 1 sale, newest 2026-07-02 at $100
 - **CGC 10**: 1 sale, newest 2026-09-30 at $350
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $101
+- **CGC 9**: 6 sales, newest 2026-09-06 at $77
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $60
+- **CGC 8**: 3 sales, newest 2026-10-25 at $91
+- **CGC 7.5**: 1 sale, newest 2026-09-23 at $50
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-10-22 at $2,520
 
 ## 2005 Pokémon EX Unseen Forces Lugia #29 Holo
 `lugia-ex-unseen-forces-holo-29` · checked 2026-12-05 · Fanatics, Goldin, Heritage, eBay
@@ -32489,14 +32495,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $3,120
 
 ## 2006 Pokémon EX Crystal Guardians Kyogre ex #95 Holo
-`kyogre-ex-ex-crystal-guardians-holo-95` · checked 2026-12-08 · eBay, Heritage, Fanatics
+`kyogre-ex-ex-crystal-guardians-holo-95` · checked 2026-12-10 · eBay, Heritage, Fanatics, https://alt.xyz/itm/0c839289-36be-4570-b3ac-7445e619335c/sold
 
-- **PSA 10**: 2 sales, newest 2026-03-03 at $5,000
-- **PSA 9**: 3 sales, newest 2026-01-03 at $500
-- **PSA 8**: 4 sales, newest 2026-01-03 at $202
-- **PSA 7**: 1 sale, newest 2026-11-30 at $312
-- **CGC 9**: 1 sale, newest 2022-07-21 at $159
-- **CGC 8.5**: 2 sales, newest 2025-01-19 at $61
+- **PSA 10**: 16 sales, newest 2026-12-03 at $11,508
+- **PSA 9**: 18 sales, newest 2026-12-04 at $1,440
+- **PSA 8**: 18 sales, newest 2026-12-07 at $1,325
+- **PSA 7**: 16 sales, newest 2026-12-04 at $495
+- **PSA 6**: 10 sales, newest 2026-12-04 at $375
+- **PSA 5**: 9 sales, newest 2026-11-21 at $200
+- **PSA 4**: 7 sales, newest 2026-12-04 at $160
+- **PSA 3**: 3 sales, newest 2026-08-10 at $150
+- **PSA 2**: 4 sales, newest 2026-10-13 at $180
+- **PSA 1**: 9 sales, newest 2026-12-01 at $160
+- **CGC 10**: 8 sales, newest 2026-11-15 at $1,500
+- **CGC 9**: 9 sales, newest 2026-11-15 at $455
+- **CGC 8.5**: 10 sales, newest 2026-10-27 at $750
+- **CGC 8**: 4 sales, newest 2026-11-17 at $300
+- **BGS 9.5**: 1 sale, newest 2026-12-02 at $1,625
+- **BGS 9**: 3 sales, newest 2026-10-18 at $1,410
+- **BGS 8**: 2 sales, newest 2026-12-06 at $329
+- **BGS 6.5**: 1 sale, newest 2026-10-13 at $650
+- **BGS 7**: 1 sale, newest 2026-07-26 at $167
+- **BGS 7.5**: 1 sale, newest 2026-11-19 at $355
+- **CGC 3.5**: 1 sale, newest 2026-12-05 at $134
+- **CGC 4**: 1 sale, newest 2026-03-24 at $77
+- **CGC 4.5**: 1 sale, newest 2026-05-20 at $60
+- **CGC 7.5**: 2 sales, newest 2026-12-02 at $228
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $110
+- **CGC Pristine 10**: 2 sales, newest 2026-04-22 at $4,150
 
 ## 2006 Pokémon EX Crystal Guardians Lairon #36 Reverse Holo
 `lairon-ex-crystal-guardians-reverse-holo-36` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/0e99a5da-7edf-4c97-a9cf-42e5d75a618f/sold

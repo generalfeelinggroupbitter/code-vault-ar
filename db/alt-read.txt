@@ -4422,3 +4422,5 @@ latias-ex-delta-species-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of
 latias-ex-delta-species-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 107 from Alt; pop 38 grades
 latias-ex-ex-dragon-holo-93 | ONEREAD-DONE | 2026-12-10 | replaced 58 sales of the last 12 months with 227 from Alt; pop 49 grades
 latias-ex-holon-phantoms-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 125 from Alt; pop 34 grades
+kyogre-ex-ex-crystal-guardians-holo-95 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 150 from Alt; pop 39 grades
+larvitar-ex-unseen-forces-reverse-holo-61 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 20 from Alt; pop 16 grades
