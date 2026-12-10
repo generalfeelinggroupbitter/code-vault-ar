@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 181272 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 181320 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6670,15 +6670,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $77
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Jynx #124
-`jynx-japanese-vending-series-2-124` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`jynx-japanese-vending-series-2-124` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/3f93b255-c849-477c-8700-273bac9499a6/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-08 at $1,475
-- **PSA 9**: 4 sales, newest 2026-11-02 at $250
-- **PSA 8**: 1 sale, newest 2026-09-27 at $108
-- **CGC 9**: 1 sale, newest 2026-01-07 at $50
-- **CGC 8.5**: 1 sale, newest 2026-11-17 at $32
-- **CGC 5**: 1 sale, newest 2026-10-26 at $25
-- **CGC 6**: 2 sales, newest 2026-10-26 at $49
+- **PSA 10**: 13 sales, newest 2026-11-22 at $1,025
+- **PSA 9**: 15 sales, newest 2026-11-02 at $250
+- **PSA 8**: 3 sales, newest 2026-09-27 at $108
+- **PSA 4**: 1 sale, newest 2026-07-15 at $26
+- **CGC 10**: 2 sales, newest 2026-11-17 at $260
+- **CGC 9**: 2 sales, newest 2026-09-13 at $42
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $32
+- **CGC 4**: 1 sale, newest 2026-12-01 at $21
+- **CGC 4.5**: 1 sale, newest 2026-12-01 at $18
+- **CGC 5**: 2 sales, newest 2026-11-19 at $47
+- **CGC 6**: 4 sales, newest 2026-12-01 at $26
+- **CGC 7.5**: 2 sales, newest 2026-08-25 at $29
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Lapras #131
 `lapras-japanese-vending-series-2-131` · checked 2026-12-04 · Goldin, eBay, eBay (3-year)
@@ -18745,10 +18750,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-04 at $808
 
 ## 2001 Pokémon Japanese The Town on No Map Jumpluff #013 Holo (Unlimited)
-`jumpluff-japanese-the-town-on-no-map-holo-13` · checked 2026-12-04 · Fanatics Collect
+`jumpluff-japanese-the-town-on-no-map-holo-13` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/86418a0d-3d58-404d-b756-84852a8d502e/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-16 at $89
-- **CGC 7.5**: 1 sale, newest 2026-11-09 at $46
+- **PSA 10**: 10 sales, newest 2026-09-29 at $455
+- **PSA 9**: 1 sale, newest 2026-03-01 at $94
+- **PSA 8**: 1 sale, newest 2026-10-06 at $155
+- **CGC 10**: 2 sales, newest 2026-11-15 at $89
+- **CGC 9**: 1 sale, newest 2026-03-22 at $65
+- **CGC 6**: 1 sale, newest 2026-12-06 at $42
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $46
 
 ## 2001 Pokémon Japanese The Town on No Map Jumpluff #013 Holo 1st Edition
 `jumpluff-japanese-the-town-on-no-map-1st-edition-holo-13` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/5f2f8806-f6de-4ac7-875f-59df22fcd191/sold
