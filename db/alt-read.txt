@@ -4309,3 +4309,15 @@ jirachi-ex-hidden-legends-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales 
 jirachi-ex-team-magma-vs-team-aqua-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 94 from Alt; pop 37 grades
 jolteon-ex-delta-species-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 126 from Alt; pop 39 grades
 jolteon-ex-delta-species-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 114 from Alt; pop 37 grades
+hitmonchan-japanese-topsun-green-back-107 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+houndoom-great-encounters-reverse-holo-18 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+houndoom-japanese-mysterious-mountains-holo-70 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+hypno-ex-firered-leafgreen-reverse-holo-25 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+indeedee-sv-black-star-promo-154-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+infernape-lv-x-diamond-pearl-black-star-promo-10 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2007 Pokemon Diamond and Pearl Black Star Promo Holo Infernape Lv X #DP10 (x3)
+ivysaur-ex-crystal-guardians-reverse-holo-35 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+ivysaur-ex-firered-leafgreen-reverse-holo-35 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+jasmine-s-steelix-japanese-vs-series-1st-edition-holo-32 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+jasmine-s-steelix-japanese-vs-series-holo-32 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 1933 Goudey Dale Alexander #221 / 1912 T202 Hassan Cigarettes Moriarity/Cobb Good Play At Third #68 / 1933 Goudey Wes Ferrell #218 (unrelated baseball cards)
+jigglypuff-japanese-topsun-blue-back-39 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
