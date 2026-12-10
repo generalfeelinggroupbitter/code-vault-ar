@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 224242 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 224725 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27260,14 +27260,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-07-07 at $300
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Snorlax #64/110
-`snorlax-legendary-collection-reverse-holo-64` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`snorlax-legendary-collection-reverse-holo-64` · checked 2026-12-11 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/6789eeae-1bcb-44a7-b6c8-041b0e86724a/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-02 at $4,575
-- **PSA 6**: 1 sale, newest 2026-11-30 at $1,440
-- **PSA 4**: 1 sale, newest 2023-12-22 at $99
-- **CGC 10**: 1 sale, newest 2026-10-26 at $13,420
-- **CGC 9**: 1 sale, newest 2026-09-28 at $10,501
-- **CGC 8.5**: 1 sale, newest 2026-12-02 at $2,688
+- **PSA 10**: 3 sales, newest 2026-11-05 at $272,524
+- **PSA 9**: 15 sales, newest 2026-11-26 at $7,800
+- **PSA 8**: 15 sales, newest 2026-12-09 at $3,300
+- **PSA 7**: 13 sales, newest 2026-12-06 at $1,625
+- **PSA 6**: 13 sales, newest 2026-12-09 at $1,122
+- **PSA 5**: 13 sales, newest 2026-11-27 at $1,050
+- **PSA 4**: 17 sales, newest 2026-11-15 at $1,080
+- **PSA 3**: 9 sales, newest 2026-11-22 at $1,000
+- **PSA 2**: 8 sales, newest 2026-11-07 at $1,033
+- **PSA 1**: 14 sales, newest 2026-12-07 at $920
+- **CGC 10**: 7 sales, newest 2026-11-01 at $20,400
+- **CGC 9.5**: 2 sales, newest 2026-11-05 at $7,250
+- **CGC 9**: 12 sales, newest 2026-11-26 at $3,780
+- **CGC 8.5**: 8 sales, newest 2026-12-02 at $2,688
+- **CGC 8**: 2 sales, newest 2026-11-25 at $2,850
+- **CGC 7**: 1 sale, newest 2026-04-03 at $500
+- **BGS 9.5**: 1 sale, newest 2026-03-28 at $12,000
+- **BGS 9**: 5 sales, newest 2026-10-22 at $5,520
+- **BGS 8.5**: 7 sales, newest 2026-11-26 at $3,961
+- **BGS 8**: 4 sales, newest 2026-10-01 at $4,051
+- **BGS 5.5**: 3 sales, newest 2026-10-05 at $3,128
+- **BGS 6.5**: 1 sale, newest 2026-11-08 at $1,991
+- **BGS 7**: 1 sale, newest 2026-07-26 at $1,009
+- **BGS 7.5**: 1 sale, newest 2026-02-17 at $550
+- **CGC 2**: 1 sale, newest 2026-03-14 at $379
+- **CGC 2.5**: 1 sale, newest 2026-10-12 at $899
+- **CGC 5**: 4 sales, newest 2026-10-07 at $1,999
+- **CGC 5.5**: 2 sales, newest 2026-10-02 at $1,750
+- **CGC 6**: 5 sales, newest 2026-09-23 at $1,199
+- **CGC 6.5**: 4 sales, newest 2026-11-12 at $2,000
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $2,225
+- **CGC Authentic**: 5 sales, newest 2026-11-15 at $1,530
+- **PSA 1.5**: 1 sale, newest 2026-08-12 at $1,688
+- **PSA 6.5**: 1 sale, newest 2026-10-17 at $4,200
+- **PSA 8.5**: 2 sales, newest 2026-09-20 at $10,000
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Squirtle #95/110
 `squirtle-legendary-collection-reverse-holo-95` · checked 2026-12-07 · Fanatics, Heritage, Goldin
@@ -49498,11 +49527,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-13 at $29
 
 ## Pokémon SV Black Star Promo #051 Snorlax
-`snorlax-sv-black-star-promo-051-holo` · checked 2026-12-07 · -
+`snorlax-sv-black-star-promo-051-holo` · checked 2026-12-11 · https://alt.xyz/itm/f9ff2136-45cb-4441-a399-7c50623c5f0d/sold
 > ⚠️ PSA 10 sale of $1,435 on 2026-11-29 is far from the usual $230 (left out of the price)
 
-- **PSA 10**: 9 sales, newest 2026-12-05 at $244
-- **PSA 9**: 1 sale, newest 2026-12-06 at $50
+- **PSA 10**: 13 sales, newest 2026-12-09 at $250
+- **PSA 9**: 16 sales, newest 2026-12-10 at $45
+- **PSA 8**: 16 sales, newest 2026-12-10 at $35
+- **PSA 7**: 15 sales, newest 2026-12-03 at $27
+- **PSA 6**: 16 sales, newest 2026-12-04 at $20
+- **PSA 5**: 10 sales, newest 2026-11-23 at $28
+- **PSA 4**: 9 sales, newest 2026-12-08 at $22
+- **PSA 3**: 5 sales, newest 2026-11-09 at $49
+- **PSA 2**: 2 sales, newest 2026-05-03 at $38
+- **PSA 1**: 1 sale, newest 2026-06-19 at $174
+- **CGC 10**: 14 sales, newest 2026-12-09 at $72
+- **CGC 9.5**: 16 sales, newest 2026-12-06 at $19
+- **CGC 9**: 12 sales, newest 2026-12-05 at $22
+- **CGC 8.5**: 16 sales, newest 2026-12-07 at $10
+- **CGC 8**: 14 sales, newest 2026-11-22 at $19
+- **CGC 7**: 10 sales, newest 2026-11-03 at $19
+- **BGS 9.5**: 3 sales, newest 2026-05-13 at $65
+- **BGS 9**: 11 sales, newest 2026-10-09 at $36
+- **BGS 8.5**: 1 sale, newest 2026-03-07 at $31
+- **CGC 5.5**: 2 sales, newest 2026-07-26 at $16
+- **CGC 6**: 4 sales, newest 2026-07-20 at $25
+- **CGC 6.5**: 4 sales, newest 2026-09-14 at $32
+- **CGC 7.5**: 13 sales, newest 2026-11-11 at $12
+- **CGC Authentic**: 16 sales, newest 2026-12-09 at $51
+- **CGC Pristine 10**: 15 sales, newest 2026-12-09 at $175
+- **Factory Sealed**: 10 sales, newest 2026-12-07 at $35
+- **PSA 8.5**: 6 sales, newest 2026-08-21 at $100
+- **SGC 10**: 15 sales, newest 2026-11-27 at $44
+- **SGC 4**: 2 sales, newest 2026-09-23 at $18
+- **SGC 8**: 1 sale, newest 2026-04-27 at $15
+- **SGC 9**: 2 sales, newest 2026-10-18 at $19
+- **SGC 9.5**: 5 sales, newest 2026-09-16 at $40
 
 ## Pokémon SV Black Star Promo #052 Mewtwo
 `mewtwo-sv-black-star-promo-052-holo` · checked 2026-12-10 · https://alt.xyz/itm/ef362109-0fcb-4e20-96d9-932e4b58fa64/sold
