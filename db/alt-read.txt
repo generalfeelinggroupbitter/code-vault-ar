@@ -4843,3 +4843,5 @@ raikou-ex-ex-team-magma-vs-team-aqua-holo-92 | ONEREAD-DONE | 2026-12-11 | repla
 raikou-japanese-diamond-pearl-shining-darkness-holo-293 | ONEREAD-DONE | 2026-12-11 | replaced 19 sales of the last 12 months with 21 from Alt; pop 10 grades
 raikou-japanese-neo-revelation-holo-243 | ONEREAD-DONE | 2026-12-11 | replaced 38 sales of the last 12 months with 142 from Alt; pop 39 grades
 raikou-japanese-split-earth-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 43 from Alt; pop 30 grades
+raikou-japanese-split-earth-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 22 from Alt; pop 25 grades
+raikou-neo-revelation-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 163 from Alt; pop 39 grades
