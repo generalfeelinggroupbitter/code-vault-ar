@@ -4257,3 +4257,5 @@ ho-oh-ex-ex-unseen-forces-holo-104 | ONEREAD-DONE | 2026-12-10 | replaced 7 sale
 ho-oh-ex-unseen-forces-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 115 from Alt; pop 33 grades
 ho-oh-ex-unseen-forces-reverse-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 85 from Alt; pop 30 grades
 ho-oh-gx-hidden-fates-shiny-vault-sv50 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 110 from Alt; pop 32 grades
+ho-oh-japanese-diamond-pearl-shining-darkness-holo-300 | ONEREAD-DONE | 2026-12-10 | replaced 50 sales of the last 12 months with 46 from Alt; pop 9 grades
+ho-oh-japanese-neo-revelation-holo-250 | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 127 from Alt; pop 39 grades

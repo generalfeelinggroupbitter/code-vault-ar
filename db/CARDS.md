@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 177067 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 177168 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15415,16 +15415,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-10-04 at $80
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Ho-Oh #250 Holo
-`ho-oh-japanese-neo-revelation-holo-250` · checked 2026-12-05 · -
+`ho-oh-japanese-neo-revelation-holo-250` · checked 2026-12-10 · https://alt.xyz/itm/eb2115ff-7076-419b-a132-1cf9551975c2/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-23 at $990
-- **PSA 9**: 8 sales, newest 2026-11-29 at $375
-- **PSA 8**: 3 sales, newest 2026-11-15 at $238
-- **PSA 4**: 1 sale, newest 2026-11-30 at $95
-- **CGC 9**: 3 sales, newest 2026-11-29 at $255
-- **BGS 9.5**: 1 sale, newest 2026-10-26 at $870
+- **PSA 10**: 13 sales, newest 2026-11-22 at $1,525
+- **PSA 9**: 16 sales, newest 2026-12-08 at $293
+- **PSA 8**: 16 sales, newest 2026-12-08 at $1,548
+- **PSA 7**: 13 sales, newest 2026-12-06 at $108
+- **PSA 6**: 10 sales, newest 2026-11-05 at $103
+- **PSA 5**: 4 sales, newest 2026-09-18 at $94
+- **PSA 4**: 2 sales, newest 2026-11-30 at $95
+- **PSA 3**: 4 sales, newest 2026-08-09 at $75
+- **PSA 1**: 3 sales, newest 2026-11-02 at $139
+- **CGC 10**: 5 sales, newest 2026-11-13 at $1,400
+- **CGC 9.5**: 2 sales, newest 2026-08-23 at $400
+- **CGC 9**: 8 sales, newest 2026-11-29 at $255
+- **CGC 8.5**: 7 sales, newest 2026-12-06 at $215
+- **CGC 8**: 5 sales, newest 2026-07-26 at $196
+- **BGS 9.5**: 3 sales, newest 2026-10-25 at $870
+- **BGS 9**: 4 sales, newest 2026-09-24 at $500
+- **BGS 7**: 2 sales, newest 2026-05-01 at $197
+- **BGS 7.5**: 1 sale, newest 2026-11-11 at $154
+- **CGC 4**: 2 sales, newest 2026-11-25 at $42
 - **CGC 5**: 1 sale, newest 2026-11-27 at $56
-- **CGC 6.5**: 1 sale, newest 2026-10-19 at $98
+- **CGC 6.5**: 3 sales, newest 2026-10-18 at $98
+- **CGC 7.5**: 1 sale, newest 2026-07-01 at $53
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $65
+- **CGC Pristine 10**: 1 sale, newest 2026-10-07 at $4,000
+- **PSA Authentic**: 1 sale, newest 2026-06-07 at $2,640
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Houndoom #229 Holo
 `houndoom-japanese-neo-revelation-holo-229` · checked 2026-12-05 · -
@@ -41514,11 +41531,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-08-05 at $250
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Ho-Oh Holo #300
-`ho-oh-japanese-diamond-pearl-shining-darkness-holo-300` · checked 2026-12-08 · -
+`ho-oh-japanese-diamond-pearl-shining-darkness-holo-300` · checked 2026-12-10 · https://alt.xyz/itm/5019a1ad-776b-4928-9c56-bce363376a3d/sold
 
-- **PSA 10**: 20 sales, newest 2026-11-30 at $898
-- **PSA 9**: 23 sales, newest 2026-11-22 at $132
+- **PSA 10**: 16 sales, newest 2026-11-30 at $898
+- **PSA 9**: 15 sales, newest 2026-11-22 at $132
 - **PSA 8**: 7 sales, newest 2026-11-07 at $77
+- **PSA 7**: 1 sale, newest 2026-03-29 at $50
+- **PSA 6**: 3 sales, newest 2026-10-18 at $69
+- **PSA 5**: 1 sale, newest 2026-10-20 at $47
+- **PSA 4**: 1 sale, newest 2026-09-11 at $23
+- **PSA 1**: 2 sales, newest 2026-08-17 at $90
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Raikou Holo #293
 `raikou-japanese-diamond-pearl-shining-darkness-holo-293` · checked 2026-12-08 · -
