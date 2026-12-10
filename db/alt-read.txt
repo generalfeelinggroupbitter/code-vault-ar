@@ -4349,3 +4349,5 @@ kabutops-ex-power-keepers-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales
 kabutops-ex-power-keepers-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 41 from Alt; pop 26 grades
 kabutops-japanese-neo-discovery-holo-141 | ONEREAD-DONE | 2026-12-10 | replaced 40 sales of the last 12 months with 143 from Alt; pop 37 grades
 kabutops-japanese-split-earth-1st-edition-holo-58 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 43 from Alt; pop 27 grades
+kabutops-japanese-split-earth-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 33 from Alt; pop 31 grades
+kabutops-japanese-split-earth-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 12 from Alt; pop 18 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182065 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182094 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22837,16 +22837,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $1,000
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #090 Holo (Crystal type) (Unlimited)
-`kabutops-japanese-split-earth-holo-90` · checked 2026-12-04 · eBay (3-year)
+`kabutops-japanese-split-earth-holo-90` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/7be823b0-054a-4058-85d6-4518e7d0f916/sold
 
-- **PSA 10**: 4 sales, newest 2026-08-20 at $6,300
-- **PSA 8**: 1 sale, newest 2026-04-09 at $1,900
+- **PSA 10**: 6 sales, newest 2026-08-20 at $6,300
+- **PSA 9**: 3 sales, newest 2026-04-12 at $1,600
+- **PSA 4**: 2 sales, newest 2026-09-27 at $588
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $1,400
+- **PSA 1.5**: 1 sale, newest 2025-12-14 at $352
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #090 Holo (Crystal type) 1st Edition
-`kabutops-japanese-split-earth-1st-edition-holo-90` · checked 2026-12-04 · Goldin, eBay (3-year)
+`kabutops-japanese-split-earth-1st-edition-holo-90` · checked 2026-12-10 · Goldin, eBay (3-year), https://alt.xyz/itm/d0306e96-22e2-4455-8497-d000094b449a/sold
 
-- **PSA 10**: 13 sales, newest 2026-10-02 at $9,000
-- **PSA 9**: 2 sales, newest 2026-10-24 at $3,500
+- **PSA 10**: 19 sales, newest 2026-11-15 at $7,200
+- **PSA 9**: 7 sales, newest 2026-10-24 at $3,500
+- **PSA 8**: 2 sales, newest 2026-03-08 at $1,047
+- **PSA 7**: 3 sales, newest 2026-11-20 at $1,309
+- **PSA 6**: 3 sales, newest 2026-11-03 at $1,025
+- **CGC 8.5**: 1 sale, newest 2026-10-19 at $1,500
+- **CGC 4.5**: 1 sale, newest 2026-10-25 at $457
 
 ## 2002 Pokémon Japanese Split Earth Ledian #007 Holo (Unlimited)
 `ledian-japanese-split-earth-holo-7` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
