@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228249 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228263 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -42962,11 +42962,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-28 at $300
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Swampert #310 Holo
-`swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310` · checked 2026-12-08 · -
+`swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310` · checked 2026-12-11 · https://alt.xyz/itm/68341566-f05b-4c18-bb12-add252048157/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-07 at $810
-- **PSA 9**: 1 sale, newest 2026-11-25 at $120
-- **CGC 9**: 1 sale, newest 2025-12-16 at $11
+- **PSA 10**: 9 sales, newest 2026-09-04 at $850
+- **PSA 9**: 6 sales, newest 2026-09-01 at $83
+- **PSA 1**: 1 sale, newest 2026-11-22 at $18
+- **BGS 9**: 3 sales, newest 2026-07-22 at $40
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Umbreon #164 Holo
 `umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164` · checked 2026-12-08 · -
@@ -43824,14 +43825,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-07 at $143
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Swampert #9 Holo
-`swampert-great-encounters-holo-9` · checked 2026-12-08 · -
+`swampert-great-encounters-holo-9` · checked 2026-12-11 · https://alt.xyz/itm/f86887f2-68a2-4fa2-91f8-b342df5895f8/sold
 
-- **PSA 10**: 17 sales, newest 2026-11-22 at $3,840
-- **PSA 9**: 22 sales, newest 2026-10-25 at $252
+- **PSA 10**: 14 sales, newest 2026-11-22 at $3,840
+- **PSA 9**: 15 sales, newest 2026-10-25 at $252
 - **PSA 8**: 10 sales, newest 2026-11-29 at $158
-- **CGC 10**: 7 sales, newest 2026-10-25 at $360
+- **PSA 7**: 3 sales, newest 2026-10-17 at $202
+- **CGC 10**: 8 sales, newest 2026-10-25 at $360
 - **CGC 9**: 6 sales, newest 2026-10-06 at $100
 - **CGC 8**: 1 sale, newest 2026-08-16 at $38
+- **CGC 4**: 1 sale, newest 2026-09-27 at $12
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $9
+- **CGC 7.5**: 1 sale, newest 2026-11-25 at $46
+- **CGC Authentic**: 1 sale, newest 2026-09-01 at $42
 - **CGC Pristine 10**: 3 sales, newest 2026-09-04 at $1,290
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Tangela #87 Reverse Holo

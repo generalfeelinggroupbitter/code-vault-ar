@@ -5138,3 +5138,5 @@ sudowoodo-japanese-wind-from-the-sea-holo-58 | MACHINE-FAIL | 2026-12-11 | no ex
 suicune-shining-fates-shiny-vault-sv022 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 suicune-v-sar-japanese-vstar-universe-215 | MACHINE-FAIL | 2026-12-11 | no sales on https://alt.xyz/itm/35951469-b8a2-4815-a968-4d5b69043821/sold
 swalot-ex-crystal-guardians-holo-11 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+swampert-great-encounters-holo-9 | ONEREAD-DONE | 2026-12-11 | replaced 66 sales of the last 12 months with 64 from Alt; pop 25 grades
+swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 19 from Alt; pop 10 grades
