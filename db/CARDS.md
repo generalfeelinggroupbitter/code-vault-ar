@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182479 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182545 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7234,11 +7234,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $500
 
 ## 1998 Pokémon Japanese Vending Series 3 Kadabra #064
-`kadabra-japanese-vending-series-3-64` · checked 2026-12-05 · Alt, Fanatics, Goldin, eBay
+`kadabra-japanese-vending-series-3-64` · checked 2026-12-10 · Alt, Fanatics, Goldin, eBay, https://alt.xyz/itm/21a1a4cf-5b53-4c59-8c6c-ac0cb9a1105c/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-03 at $660
-- **PSA 9**: 7 sales, newest 2026-12-03 at $180
-- **CGC 9**: 2 sales, newest 2026-11-20 at $80
+- **PSA 10**: 19 sales, newest 2026-12-02 at $830
+- **PSA 9**: 18 sales, newest 2026-12-07 at $300
+- **PSA 8**: 4 sales, newest 2026-12-04 at $99
+- **PSA 7**: 1 sale, newest 2026-08-08 at $76
+- **PSA 5**: 1 sale, newest 2026-04-19 at $25
 
 ## 1998 Pokémon Japanese Vending Series 3 Kingler #99
 `kingler-japanese-vending-series-3-99` · checked 2026-12-05 · eBay
@@ -26048,9 +26050,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $98
 
 ## 2002 Pokémon Skyridge Reverse Holo Kadabra #69/165
-`kadabra-skyridge-reverse-holo-69` · checked 2026-12-04 · Fanatics
+`kadabra-skyridge-reverse-holo-69` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/98dfbc16-2762-495e-b2c8-1709a6a188b6/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-23 at $234
+- **PSA 10**: 2 sales, newest 2026-10-29 at $4,495
+- **PSA 9**: 16 sales, newest 2026-10-10 at $850
+- **PSA 8**: 10 sales, newest 2026-11-30 at $256
+- **PSA 7**: 2 sales, newest 2026-11-15 at $150
+- **PSA 1**: 1 sale, newest 2026-04-25 at $150
+- **CGC 10**: 4 sales, newest 2026-04-19 at $216
+- **CGC 9.5**: 3 sales, newest 2026-10-16 at $465
+- **CGC 9**: 3 sales, newest 2026-11-22 at $234
+- **CGC 8.5**: 4 sales, newest 2026-10-29 at $359
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $74
 
 ## 2002 Pokémon Skyridge Reverse Holo Magikarp #75/165
 `magikarp-skyridge-reverse-holo-75` · checked 2026-12-04 · Fanatics, Goldin

@@ -4355,3 +4355,5 @@ kabutops-legendary-collection-reverse-holo-27 | ONEREAD-DONE | 2026-12-10 | repl
 kabutops-neo-discovery-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 113 from Alt; pop 35 grades
 kabutops-skyridge-holo-h13 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 94 from Alt; pop 32 grades
 kabutops-skyridge-reverse-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 50 from Alt; pop 23 grades
+kadabra-japanese-vending-series-3-64 | ONEREAD-DONE | 2026-12-10 | replaced 16 sales of the last 12 months with 37 from Alt; pop 11 grades
+kadabra-skyridge-reverse-holo-69 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 46 from Alt; pop 22 grades
