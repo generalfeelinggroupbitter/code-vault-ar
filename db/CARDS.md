@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207585 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207675 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33762,14 +33762,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-20 at $41
 
 ## 2005 Pokémon EX Unseen Forces Porygon2 #12 Holo
-`porygon2-ex-unseen-forces-holo-12` · checked 2026-12-06 · eBay, Goldin, Heritage
+`porygon2-ex-unseen-forces-holo-12` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/d501f777-20ac-42cf-9848-512936c47d01/sold
 
-- **PSA 10**: 3 sales, newest 2024-12-05 at $122
+- **PSA 10**: 7 sales, newest 2026-11-29 at $3,050
+- **PSA 9**: 12 sales, newest 2026-10-03 at $383
+- **PSA 8**: 9 sales, newest 2026-10-13 at $150
+- **PSA 7**: 4 sales, newest 2026-11-08 at $25
+- **PSA 6**: 2 sales, newest 2026-12-05 at $29
+- **PSA 1**: 1 sale, newest 2026-08-05 at $35
+- **CGC 10**: 11 sales, newest 2026-11-13 at $460
+- **CGC 9**: 6 sales, newest 2026-10-27 at $100
+- **CGC 8.5**: 5 sales, newest 2026-11-08 at $28
+- **CGC 5.5**: 1 sale, newest 2026-08-24 at $7
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $30
 
 ## 2005 Pokémon EX Unseen Forces Porygon2 #12 Reverse Holo
-`porygon2-ex-unseen-forces-reverse-holo-12` · checked 2026-12-06 · eBay, Goldin, Heritage
+`porygon2-ex-unseen-forces-reverse-holo-12` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/5fae6d2f-421d-4c19-8113-4e8d6f1c0f63/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-10 at $1,000
+- **PSA 10**: 7 sales, newest 2026-11-12 at $5,988
+- **PSA 9**: 10 sales, newest 2026-11-08 at $348
+- **PSA 8**: 3 sales, newest 2026-09-07 at $140
+- **PSA 7**: 3 sales, newest 2026-08-17 at $55
+- **PSA 6**: 2 sales, newest 2026-08-17 at $44
+- **PSA 4**: 1 sale, newest 2026-03-21 at $27
+- **CGC 10**: 3 sales, newest 2026-10-21 at $615
+- **CGC 9**: 2 sales, newest 2026-09-13 at $59
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $62
+- **BGS 9**: 1 sale, newest 2026-07-28 at $75
+- **CGC 6**: 1 sale, newest 2026-11-06 at $95
+- **CGC Pristine 10**: 1 sale, newest 2026-01-31 at $474
 
 ## 2005 Pokémon EX Unseen Forces Quilava #45 Reverse Holo
 `quilava-ex-unseen-forces-reverse-holo-45` · checked 2026-12-06 · Fanatics
