@@ -4712,3 +4712,5 @@ omanyte-japanese-vending-series-3-138 | ONEREAD-DONE | 2026-12-10 | replaced 4 s
 omastar-ex-legend-maker-reverse-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 44 from Alt; pop 27 grades
 omastar-japanese-vending-masaki-promo-139-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 49 from Alt; pop 22 grades
 omastar-skyridge-reverse-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 35 from Alt; pop 22 grades
+onix-aquapolis-reverse-holo-98 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 33 from Alt; pop 23 grades
+onix-ex-unseen-forces-reverse-holo-65 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 66 from Alt; pop 18 grades
