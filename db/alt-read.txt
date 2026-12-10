@@ -5083,3 +5083,5 @@ squirtle-ex-firered-leafgreen-reverse-holo-82 | ONEREAD-DONE | 2026-12-11 | repl
 squirtle-expedition-reverse-holo-131 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 64 from Alt; pop 31 grades
 squirtle-japanese-topsun-blue-back | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 25 from Alt; pop 13 grades
 squirtle-japanese-topsun-green-back-7 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 18 from Alt; pop 12 grades
+squirtle-japanese-vending-series-1-7 | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 78 from Alt; pop 28 grades
+squirtle-legendary-collection-reverse-holo-95 | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 189 from Alt; pop 46 grades
