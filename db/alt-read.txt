@@ -4718,3 +4718,5 @@ onix-japanese-southern-islands-95 | ONEREAD-DONE | 2026-12-10 | replaced 18 sale
 onix-japanese-vending-series-2-95 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 44 from Alt; pop 10 grades
 onix-legendary-collection-reverse-holo-84 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 140 from Alt; pop 39 grades
 oracle-skyridge-reverse-holo-138 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 31 from Alt; pop 19 grades
+ouch-at-the-pokemon-mansion-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 36 from Alt; pop 10 grades
+pachirisu-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 13 from Alt; pop 8 grades

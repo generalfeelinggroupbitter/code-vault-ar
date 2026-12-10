@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 203211 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 203255 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7598,9 +7598,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-06-01 at $1,074
 
 ## 1998 Pokémon Japanese Vending Series 3 Ouch! At the Pokémon Mansion #2
-`ouch-at-the-pokemon-mansion-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`ouch-at-the-pokemon-mansion-japanese-vending-series-3` · checked 2026-12-10 · eBay, https://alt.xyz/itm/7f41b11e-8da6-4f08-b8cd-24cf5149170b/sold
 
-- **PSA 10**: 1 sale, newest 2025-08-10 at $50
+- **PSA 10**: 16 sales, newest 2026-10-28 at $143
+- **PSA 9**: 15 sales, newest 2026-10-29 at $100
+- **PSA 8**: 4 sales, newest 2026-11-02 at $66
+- **PSA 7**: 1 sale, newest 2026-01-04 at $25
+- **PSA 5**: 1 sale, newest 2026-01-11 at $28
 
 ## 1998 Pokémon Japanese Vending Series 3 Pidgeotto #17
 `pidgeotto-japanese-vending-series-3-17` · checked 2026-12-05 · eBay
@@ -38897,11 +38901,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-08-28 at $31
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu Holo
-`pachirisu-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-08 · -
+`pachirisu-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-10 · https://alt.xyz/itm/9616e7b3-2e92-4770-848e-31778e7afe46/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-10 at $503
-- **CGC 10**: 1 sale, newest 2026-11-03 at $145
-- **CGC 9**: 1 sale, newest 2026-03-29 at $14
+- **PSA 10**: 6 sales, newest 2026-11-10 at $503
+- **PSA 9**: 7 sales, newest 2026-10-11 at $72
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Phione #528 Holo
 `phione-japanese-diamond-pearl-dawn-dash-holo-528` · checked 2026-12-08 · -
