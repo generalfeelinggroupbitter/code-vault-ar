@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 184124 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 184154 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -587,9 +587,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-03-19 at $35
 
 ## 1995 Pokémon Japanese Topsun Green Back Koffing #109
-`koffing-japanese-topsun-green-back-109` · checked 2026-12-05 · -
+`koffing-japanese-topsun-green-back-109` · checked 2026-12-10 · https://alt.xyz/itm/eae9ea8d-f0df-4c6d-a91d-49c472aeda30/sold
 
-- **PSA 10**: 1 sale, newest 2025-10-08 at $195
+- **PSA 10**: 3 sales, newest 2026-10-04 at $891
+- **PSA 9**: 3 sales, newest 2026-09-30 at $150
+- **PSA 8**: 1 sale, newest 2026-11-01 at $34
+- **PSA 6**: 1 sale, newest 2026-10-06 at $25
+- **PSA 5**: 1 sale, newest 2026-09-12 at $26
+- **CGC 10**: 1 sale, newest 2026-10-31 at $190
+- **CGC 8.5**: 2 sales, newest 2026-12-02 at $10
+- **CGC 4**: 1 sale, newest 2026-10-25 at $13
 
 ## 1995 Pokémon Japanese Topsun Green Back Meowth #52
 `meowth-japanese-topsun-green-back-52` · checked 2026-12-05 · -
@@ -26904,10 +26911,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-02-01 at $100
 
 ## 2003 Pokémon EX Ruby & Sapphire Kirlia #34 Reverse Holo
-`kirlia-ex-ruby-sapphire-reverse-holo-34` · checked 2026-12-05 · -
+`kirlia-ex-ruby-sapphire-reverse-holo-34` · checked 2026-12-10 · https://alt.xyz/itm/b48afbfe-e8f3-4b97-93cb-c6c044578935/sold
 
-- **PSA 10**: 1 sale, newest 2024-05-09 at $129
+- **PSA 10**: 3 sales, newest 2026-07-31 at $1,500
 - **PSA 9**: 1 sale, newest 2025-11-11 at $130
+- **PSA 8**: 3 sales, newest 2026-11-19 at $70
+- **PSA 7**: 2 sales, newest 2026-11-06 at $50
+- **PSA 5**: 1 sale, newest 2026-03-21 at $16
+- **CGC 9**: 2 sales, newest 2026-11-04 at $66
+- **CGC 8.5**: 6 sales, newest 2026-12-09 at $68
+- **CGC Authentic**: 1 sale, newest 2026-01-26 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-11-26 at $1,824
 
 ## 2003 Pokémon EX Ruby & Sapphire Lapras ex #99 Holo
 `lapras-ex-ex-ruby-sapphire-holo-99` · checked 2026-12-05 · -

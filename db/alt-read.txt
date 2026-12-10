@@ -4381,3 +4381,5 @@ kingler-expedition-reverse-holo-50 | ONEREAD-DONE | 2026-12-10 | replaced 2 sale
 kingler-japanese-vending-series-3-99 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 36 from Alt; pop 18 grades
 kirlia-ex-delta-species-reverse-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 50 from Alt; pop 24 grades
 kirlia-ex-emerald-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 16 from Alt; pop 16 grades
+kirlia-ex-ruby-sapphire-reverse-holo-34 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 18 from Alt; pop 23 grades
+koffing-japanese-topsun-green-back-109 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 12 from Alt; pop 16 grades
