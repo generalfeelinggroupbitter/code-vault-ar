@@ -4630,3 +4630,5 @@ mew-japanese-diamond-pearl-shining-darkness-holo-182 | MACHINE-FAIL | 2026-12-10
 mewtwo-expedition-reverse-holo-56 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 mewtwo-japanese-topsun-green-back-150 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 mightyena-ex-ruby-sapphire-holo-10 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+misdreavus-japanese-neo-revelation-holo-200 | ONEREAD-DONE | 2026-12-10 | replaced 20 sales of the last 12 months with 102 from Alt; pop 36 grades
+misty-s-golduck-japanese-leaders-stadium-55-holo | ONEREAD-DONE | 2026-12-10 | replaced 42 sales of the last 12 months with 149 from Alt; pop 42 grades

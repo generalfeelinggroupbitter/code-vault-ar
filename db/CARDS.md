@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 198826 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 199015 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6093,25 +6093,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $405
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Golduck #55 Holo
-`misty-s-golduck-japanese-leaders-stadium-55-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`misty-s-golduck-japanese-leaders-stadium-55-holo` · checked 2026-12-10 · Alt, Fanatics, eBay, https://alt.xyz/itm/0294ce72-b56d-46a6-acbf-1eda8966af92/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-21 at $899
-- **PSA 9**: 7 sales, newest 2026-11-24 at $111
-- **PSA 8**: 5 sales, newest 2026-11-12 at $68
-- **PSA 6**: 2 sales, newest 2026-11-08 at $36
-- **PSA 5**: 1 sale, newest 2026-11-15 at $61
-- **PSA 3**: 1 sale, newest 2026-11-07 at $14
-- **CGC 10**: 3 sales, newest 2026-11-21 at $194
-- **CGC 9**: 5 sales, newest 2026-11-23 at $78
-- **CGC 8.5**: 2 sales, newest 2026-11-16 at $49
-- **CGC 8**: 6 sales, newest 2026-11-18 at $50
+- **PSA 10**: 14 sales, newest 2026-11-21 at $899
+- **PSA 9**: 13 sales, newest 2026-12-04 at $120
+- **PSA 8**: 16 sales, newest 2026-12-08 at $81
+- **PSA 7**: 16 sales, newest 2026-12-08 at $40
+- **PSA 6**: 7 sales, newest 2026-11-08 at $36
+- **PSA 5**: 6 sales, newest 2026-11-15 at $61
+- **PSA 4**: 3 sales, newest 2026-06-25 at $25
+- **PSA 3**: 2 sales, newest 2026-11-07 at $14
+- **PSA 2**: 1 sale, newest 2026-06-01 at $45
+- **PSA 1**: 1 sale, newest 2026-05-04 at $75
+- **CGC 10**: 6 sales, newest 2026-11-21 at $194
+- **CGC 9.5**: 1 sale, newest 2026-10-14 at $94
+- **CGC 9**: 16 sales, newest 2026-11-23 at $78
+- **CGC 8.5**: 11 sales, newest 2026-11-15 at $49
+- **CGC 8**: 13 sales, newest 2026-11-18 at $50
+- **CGC 7**: 1 sale, newest 2026-06-28 at $30
 - **BGS 9**: 2 sales, newest 2026-11-26 at $81
 - **BGS 8**: 1 sale, newest 2026-11-08 at $95
-- **Raw**: 4 sales, newest 2026-11-28 at $55
-- **CGC 4**: 1 sale, newest 2026-10-25 at $18
-- **CGC 6**: 1 sale, newest 2026-11-08 at $23
-- **CGC 6.5**: 1 sale, newest 2026-11-23 at $25
-- **CGC 7.5**: 1 sale, newest 2026-11-08 at $28
+- **BGS 7**: 1 sale, newest 2026-05-08 at $50
+- **BGS 7.5**: 1 sale, newest 2026-07-29 at $22
+- **CGC 4**: 4 sales, newest 2026-10-25 at $18
+- **CGC 5.5**: 1 sale, newest 2026-07-05 at $20
+- **CGC 6**: 2 sales, newest 2026-11-08 at $23
+- **CGC 6.5**: 2 sales, newest 2026-11-22 at $25
+- **CGC 7.5**: 5 sales, newest 2026-11-08 at $28
+- **CGC Authentic**: 3 sales, newest 2026-04-30 at $23
+- **CGC Pristine 10**: 2 sales, newest 2026-09-14 at $800
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Gyarados #130 Holo
 `misty-s-gyarados-japanese-leaders-stadium-130-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
@@ -15938,14 +15948,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $228
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Misdreavus #200 Holo
-`misdreavus-japanese-neo-revelation-holo-200` · checked 2026-12-05 · -
+`misdreavus-japanese-neo-revelation-holo-200` · checked 2026-12-10 · https://alt.xyz/itm/2cfa0c5f-319f-483f-87f2-b50dc61e37ff/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $376
-- **PSA 9**: 7 sales, newest 2026-11-24 at $105
-- **PSA 8**: 3 sales, newest 2026-11-23 at $70
-- **CGC 10**: 3 sales, newest 2026-05-04 at $108
-- **CGC 9**: 3 sales, newest 2026-10-31 at $81
-- **CGC 8**: 1 sale, newest 2026-11-11 at $61
+- **PSA 10**: 18 sales, newest 2026-11-22 at $376
+- **PSA 9**: 16 sales, newest 2026-11-25 at $94
+- **PSA 8**: 16 sales, newest 2026-12-09 at $100
+- **PSA 7**: 5 sales, newest 2026-11-08 at $37
+- **PSA 6**: 4 sales, newest 2026-09-11 at $19
+- **PSA 5**: 2 sales, newest 2026-11-27 at $45
+- **PSA 4**: 1 sale, newest 2026-07-15 at $20
+- **PSA 2**: 1 sale, newest 2026-04-30 at $26
+- **CGC 10**: 10 sales, newest 2026-10-29 at $41
+- **CGC 9.5**: 1 sale, newest 2026-10-31 at $140
+- **CGC 9**: 13 sales, newest 2026-11-15 at $44
+- **CGC 8.5**: 4 sales, newest 2026-11-28 at $43
+- **CGC 8**: 6 sales, newest 2026-11-11 at $61
+- **CGC 7**: 1 sale, newest 2026-11-28 at $32
+- **BGS 8.5**: 1 sale, newest 2026-06-20 at $56
+- **CGC 5.5**: 1 sale, newest 2026-02-23 at $16
+- **CGC 6.5**: 1 sale, newest 2026-03-01 at $22
+- **CGC 7.5**: 2 sales, newest 2026-11-29 at $44
+- **CGC Authentic**: 1 sale, newest 2026-06-04 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-09-24 at $675
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Porygon2 #233 Holo
 `porygon2-japanese-neo-revelation-holo-233` · checked 2026-12-04 · -
