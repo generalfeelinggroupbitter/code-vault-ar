@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 204628 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 204787 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37055,16 +37055,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-06 at $19
 
 ## 2006 Pokémon EX Legend Maker Pikachu #93 Holo
-`pikachu-ex-legend-maker-holo-93` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`pikachu-ex-legend-maker-holo-93` · checked 2026-12-10 · eBay, Fanatics, Heritage, https://alt.xyz/itm/b2def327-3171-4f9a-8bb3-d3eac3bb6a6f/sold
 
-- **PSA 10**: 2 sales, newest 2025-09-29 at $1,500
-- **PSA 9**: 5 sales, newest 2026-09-26 at $3,500
-- **PSA 8**: 2 sales, newest 2026-11-17 at $1,500
-- **PSA 7**: 3 sales, newest 2026-10-29 at $900
-- **PSA 6**: 1 sale, newest 2026-10-18 at $390
-- **CGC 10**: 1 sale, newest 2025-03-02 at $325
+- **PSA 10**: 12 sales, newest 2026-11-29 at $18,605
+- **PSA 9**: 17 sales, newest 2026-11-29 at $1,230
+- **PSA 8**: 15 sales, newest 2026-12-06 at $1,137
+- **PSA 7**: 14 sales, newest 2026-12-08 at $510
+- **PSA 6**: 10 sales, newest 2026-11-03 at $400
+- **PSA 5**: 2 sales, newest 2026-10-07 at $315
+- **PSA 4**: 1 sale, newest 2026-03-14 at $160
+- **PSA 2**: 2 sales, newest 2026-06-14 at $104
+- **PSA 1**: 2 sales, newest 2026-12-08 at $250
+- **CGC 10**: 5 sales, newest 2026-11-16 at $2,175
 - **CGC 9.5**: 1 sale, newest 2022-07-21 at $1,062
-- **CGC 8.5**: 2 sales, newest 2026-05-27 at $2,625
+- **CGC 9**: 7 sales, newest 2026-11-10 at $1,700
+- **CGC 8.5**: 6 sales, newest 2026-10-12 at $1,250
+- **CGC 8**: 4 sales, newest 2026-09-30 at $750
+- **BGS 9.5**: 1 sale, newest 2026-07-01 at $3,846
+- **BGS 9**: 2 sales, newest 2026-11-29 at $1,050
+- **BGS 8.5**: 1 sale, newest 2026-09-23 at $950
+- **BGS 8**: 1 sale, newest 2026-10-06 at $806
+- **BGS 5.5**: 1 sale, newest 2026-11-19 at $178
+- **CGC 5.5**: 2 sales, newest 2026-07-21 at $171
+- **CGC 6.5**: 1 sale, newest 2026-09-23 at $350
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $103
+- **CGC Pristine 10**: 1 sale, newest 2026-10-29 at $24,600
+- **PSA 8.5**: 1 sale, newest 2026-04-26 at $600
+- **SGC 8.5**: 3 sales, newest 2026-06-01 at $600
 
 ## 2006 Pokémon EX Legend Maker Pinsir #24 Reverse Holo
 `pinsir-ex-legend-maker-reverse-holo-24` · checked 2026-12-06 · Fanatics, Heritage
@@ -38750,11 +38767,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-08 at $160
 
 ## 2007 Pokémon EX Power Keepers Pikachu #57 Reverse Holo
-`pikachu-ex-power-keepers-reverse-holo-57` · checked 2026-12-08 · Goldin, eBay
+`pikachu-ex-power-keepers-reverse-holo-57` · checked 2026-12-10 · Goldin, eBay, https://alt.xyz/itm/b7ec0b62-dcc5-469b-83cd-75de86c52757/sold
 
-- **PSA 10**: 2 sales, newest 2025-12-21 at $2,170
-- **PSA 9**: 1 sale, newest 2026-05-14 at $677
-- **PSA 7**: 1 sale, newest 2026-08-21 at $142
+- **PSA 10**: 12 sales, newest 2026-11-26 at $28,876
+- **PSA 9**: 15 sales, newest 2026-12-05 at $999
+- **PSA 8**: 16 sales, newest 2026-11-11 at $399
+- **PSA 7**: 4 sales, newest 2026-10-06 at $397
+- **PSA 6**: 1 sale, newest 2026-07-15 at $116
+- **PSA 3**: 1 sale, newest 2025-12-26 at $23
+- **PSA 1**: 3 sales, newest 2026-11-14 at $200
+- **CGC 10**: 5 sales, newest 2026-11-03 at $1,275
+- **CGC 9.5**: 1 sale, newest 2026-09-28 at $700
+- **CGC 9**: 2 sales, newest 2026-05-24 at $359
+- **CGC 8.5**: 3 sales, newest 2026-12-09 at $350
+- **BGS 9.5**: 2 sales, newest 2026-11-30 at $1,650
+- **CGC 7.5**: 2 sales, newest 2026-11-18 at $250
 
 ## 2007 Pokémon EX Power Keepers Poochyena #58 Reverse Holo
 `poochyena-ex-power-keepers-reverse-holo-58` · checked 2026-12-08 · eBay
