@@ -3609,6 +3609,9 @@ function renderSettings() {
       if (window.__cvGate && window.__cvGate.logOut) window.__cvGate.logOut();
       closeSet(); if (window.__cvGate) window.__cvGate.showGate("login");
     });
+    const G = window.__cvGate; if (G && G.canFace) {   // 10 Dec 17:00: Face ID log-in on/off
+      const fon = G.faceOn(); box.append(seg("Face ID log-in", [[true, "On"], [false, "Off"]], fon, async (v) => { if (v === G.faceOn()) return;
+        if (v) { try { await G.turnOnFace(); toast("Face ID log-in is on"); } catch (e) { toast("Face ID wasn't turned on"); } } else { G.faceOff(); toast("Face ID log-in is off"); } renderSettings(); })); }
     const del = document.createElement("button"); del.type = "button"; del.className = "acctdel"; del.textContent = "Delete account on this phone";
     del.addEventListener("click", () => { closeSet(); if (window.__cvGate) window.__cvGate.confirmFresh(() => { $("gate").hidden = true; }); });
     box.append(title("Account"), acct, del);
@@ -3750,10 +3753,11 @@ function showGate(mode) {
   const verb = gateMode === "login" ? "Log in" : "Sign up";
   const providers = '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + verb + " with Google</button>";
   if (gateMode === "login") {
-    const face = canFace && store.get(KEY, "");
-    body.innerHTML = tabs + "<h2>The vault's locked.</h2><p>You're the code.</p>" + providers +
-      (face ? '<div class="gor">or</div><button class="gbtn" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" : "");
-    if (face) $("gFace").addEventListener("click", async () => { err(""); try { await faceLogIn(); } catch (e) { err(faceError(e)); } });
+    const face = canFace && store.get(KEY, "");   // 10 Dec 17:00 (owner): Face ID always on the log-in page; set up once after logging in with Google
+    body.innerHTML = tabs + "<h2>The vault's locked.</h2><p>You're the code.</p>" + (canFace ? '<button class="gbtn" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" + '<div class="gor">or</div>' : "") + providers;
+    if (canFace) $("gFace").addEventListener("click", async () => { err("");
+      if (!face) { err("Face ID isn't set up on this phone yet. Log in with Google once, then turn it on in Settings › Face ID log-in."); return; }
+      try { await faceLogIn(); } catch (e) { err(faceError(e)); } });
   } else {
     body.innerHTML = tabs + "<h2>Your grails<br>deserve a vault.</h2>" +
       '<div class="gperks"><span><b>3D</b>Display</span><span><b>AR</b>Hold</span><span><b>$</b>Real comps</span></div>' + providers +
@@ -3907,7 +3911,7 @@ function tourStep(i) {
 }
 
 let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") === "1"; } catch (e) {}
-window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true), confirmFresh, logOut: sbLogOut };
+window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true), confirmFresh, logOut: sbLogOut, canFace, faceOn: () => !!store.get(KEY, ""), turnOnFace: () => turnOnFace(store.get(ME, {}).code || "me"), faceOff: () => { try { localStorage.removeItem(KEY); } catch (e) {} } };
 if (!VISIT) (async () => {
   if (await finishOAuth()) return;
   if (!unlocked && store.get(AUTH, null)) { const a = await sbRefresh(); const me = store.get(ME, {}); if (a && me.code && me.onboarded) { unlock(); return; } }   // still signed in with Google: straight into your vault
