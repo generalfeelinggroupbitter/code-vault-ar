@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 209397 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 209536 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16335,15 +16335,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 6 sales, newest 2026-11-15 at $23
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Raikou #243 Holo
-`raikou-japanese-neo-revelation-holo-243` · checked 2026-12-05 · -
+`raikou-japanese-neo-revelation-holo-243` · checked 2026-12-11 · https://alt.xyz/itm/fd83457e-122f-4e98-9c4e-1fe05bb03ada/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-23 at $644
-- **PSA 9**: 13 sales, newest 2026-12-01 at $230
-- **PSA 8**: 9 sales, newest 2026-12-02 at $86
-- **CGC 10**: 1 sale, newest 2026-06-01 at $210
-- **CGC 9.5**: 1 sale, newest 2026-07-06 at $138
-- **CGC 8.5**: 3 sales, newest 2026-09-24 at $100
-- **CGC 8**: 1 sale, newest 2026-11-09 at $74
+- **PSA 10**: 19 sales, newest 2026-12-07 at $820
+- **PSA 9**: 17 sales, newest 2026-12-01 at $230
+- **PSA 8**: 13 sales, newest 2026-12-02 at $86
+- **PSA 7**: 16 sales, newest 2026-12-03 at $70
+- **PSA 6**: 11 sales, newest 2026-11-22 at $60
+- **PSA 5**: 3 sales, newest 2026-12-03 at $50
+- **PSA 4**: 2 sales, newest 2026-12-07 at $85
+- **PSA 3**: 1 sale, newest 2026-12-08 at $38
+- **PSA 2**: 1 sale, newest 2026-05-19 at $80
+- **PSA 1**: 2 sales, newest 2026-07-23 at $120
+- **CGC 10**: 7 sales, newest 2026-07-26 at $399
+- **CGC 9.5**: 4 sales, newest 2026-07-05 at $138
+- **CGC 9**: 13 sales, newest 2026-11-29 at $102
+- **CGC 8.5**: 15 sales, newest 2026-11-30 at $81
+- **CGC 8**: 5 sales, newest 2026-11-27 at $88
+- **CGC 7**: 3 sales, newest 2026-11-29 at $45
+- **BGS 9**: 2 sales, newest 2026-08-06 at $269
+- **BGS 6.5**: 1 sale, newest 2026-03-24 at $55
+- **CGC 4.5**: 1 sale, newest 2026-10-04 at $45
+- **CGC 5.5**: 1 sale, newest 2026-03-08 at $29
+- **CGC 6**: 2 sales, newest 2026-10-11 at $50
+- **CGC 7.5**: 4 sales, newest 2026-10-16 at $100
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-01-25 at $280
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Shining Gyarados #130 Holo
 `shining-gyarados-japanese-neo-revelation-holo-130` · checked 2026-12-05 · -
@@ -24354,9 +24371,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-04 at $3,000
 
 ## 2002 Pokémon Japanese Split Earth Raikou #039 Holo 1st Edition
-`raikou-japanese-split-earth-1st-edition-holo-39` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`raikou-japanese-split-earth-1st-edition-holo-39` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/de988f5f-acb4-4007-941f-02c9f74607e0/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-02 at $1,770
+- **PSA 10**: 16 sales, newest 2026-11-21 at $1,605
+- **PSA 9**: 13 sales, newest 2026-12-02 at $750
+- **PSA 8**: 4 sales, newest 2026-07-04 at $420
+- **PSA 7**: 1 sale, newest 2026-10-01 at $405
+- **PSA 4**: 1 sale, newest 2026-12-05 at $110
+- **PSA 3**: 1 sale, newest 2026-08-31 at $70
+- **CGC 10**: 1 sale, newest 2026-10-04 at $860
+- **CGC 9.5**: 1 sale, newest 2026-10-07 at $888
+- **CGC 9**: 1 sale, newest 2026-05-25 at $280
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $375
+- **BGS 9.5**: 1 sale, newest 2026-06-18 at $655
+- **CGC 6**: 1 sale, newest 2026-11-04 at $203
 
 ## 2002 Pokémon Japanese Split Earth Rhydon #055 Holo (Unlimited)
 `rhydon-japanese-split-earth-holo-55` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)

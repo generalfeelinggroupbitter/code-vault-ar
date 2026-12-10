@@ -4841,3 +4841,5 @@ raichu-skyridge-holo-h25 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the l
 raichu-v-japanese-star-birth-full-art-106 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 38 from Alt; pop 21 grades
 raikou-ex-ex-team-magma-vs-team-aqua-holo-92 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 148 from Alt; pop 43 grades
 raikou-japanese-diamond-pearl-shining-darkness-holo-293 | ONEREAD-DONE | 2026-12-11 | replaced 19 sales of the last 12 months with 21 from Alt; pop 10 grades
+raikou-japanese-neo-revelation-holo-243 | ONEREAD-DONE | 2026-12-11 | replaced 38 sales of the last 12 months with 142 from Alt; pop 39 grades
+raikou-japanese-split-earth-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 43 from Alt; pop 30 grades
