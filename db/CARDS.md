@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 181394 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 181437 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -557,11 +557,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-03-22 at $300
 
 ## 1995 Pokémon Japanese Topsun Green Back Kabuto #140
-`kabuto-japanese-topsun-green-back-140` · checked 2026-12-05 · -
+`kabuto-japanese-topsun-green-back-140` · checked 2026-12-10 · https://alt.xyz/itm/344e33f0-0bbb-43d0-823e-1a4ad46c02f5/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-23 at $103
-- **PSA 8**: 1 sale, newest 2026-03-09 at $201
+- **PSA 10**: 1 sale, newest 2026-11-01 at $744
+- **PSA 9**: 4 sales, newest 2026-10-05 at $200
+- **PSA 8**: 3 sales, newest 2026-11-20 at $41
+- **PSA 4**: 1 sale, newest 2026-09-03 at $20
 - **CGC 10**: 1 sale, newest 2025-06-23 at $52
+- **CGC 8.5**: 2 sales, newest 2026-08-16 at $6
+- **CGC 8**: 2 sales, newest 2026-11-15 at $20
+- **CGC 5.5**: 1 sale, newest 2026-11-07 at $15
 
 ## 1995 Pokémon Japanese Topsun Green Back Kakuna #14
 `kakuna-japanese-topsun-green-back-14` · checked 2026-12-05 · -
@@ -6842,11 +6847,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-19 at $16
 
 ## 1998 Pokémon Japanese Vending Series 2 Kabuto #140
-`kabuto-japanese-vending-series-2-140` · checked 2026-12-04 · eBay, eBay (3-year)
+`kabuto-japanese-vending-series-2-140` · checked 2026-12-10 · eBay, eBay (3-year), https://alt.xyz/itm/5440c67c-57f2-4da0-8b5f-b49755e280c2/sold
 
-- **PSA 10**: 13 sales, newest 2026-10-04 at $7,755
-- **PSA 9**: 9 sales, newest 2026-10-23 at $1,025
-- **PSA 8**: 1 sale, newest 2025-11-09 at $64
+- **PSA 10**: 15 sales, newest 2026-09-19 at $7,588
+- **PSA 9**: 15 sales, newest 2026-11-15 at $846
+- **PSA 8**: 15 sales, newest 2026-12-08 at $265
+- **PSA 7**: 4 sales, newest 2026-11-01 at $239
+- **PSA 6**: 2 sales, newest 2026-09-12 at $350
+- **PSA 3**: 1 sale, newest 2026-08-05 at $80
+- **PSA 2**: 2 sales, newest 2026-11-28 at $90
 
 ## 1998 Pokémon Japanese Vending Series 2 Koffing #109
 `koffing-japanese-vending-series-2-109` · checked 2026-12-04 · Fanatics, eBay (3-year)
