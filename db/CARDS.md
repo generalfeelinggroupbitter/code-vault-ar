@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 198056 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 198322 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31683,10 +31683,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-07-19 at $65
 
 ## 2005 Pokémon EX Emerald Milotic ex #96 Holo
-`milotic-ex-ex-emerald-holo-96` · checked 2026-12-08 · Fanatics, Heritage
+`milotic-ex-ex-emerald-holo-96` · checked 2026-12-10 · Fanatics, Heritage, https://alt.xyz/itm/656ccc51-cb7a-4d5a-a67d-eb9c49bf834d/sold
 
-- **PSA 8**: 3 sales, newest 2025-07-13 at $491
-- **CGC 10**: 1 sale, newest 2026-11-30 at $4,440
+- **PSA 10**: 5 sales, newest 2026-10-22 at $113,248
+- **PSA 9**: 16 sales, newest 2026-11-19 at $3,750
+- **PSA 8**: 19 sales, newest 2026-12-09 at $807
+- **PSA 7**: 14 sales, newest 2026-12-01 at $725
+- **PSA 6**: 8 sales, newest 2026-11-24 at $525
+- **PSA 5**: 8 sales, newest 2026-11-28 at $649
+- **PSA 4**: 7 sales, newest 2026-09-25 at $297
+- **PSA 3**: 5 sales, newest 2026-11-13 at $400
+- **PSA 2**: 2 sales, newest 2026-10-12 at $180
+- **PSA 1**: 15 sales, newest 2026-11-15 at $186
+- **CGC 10**: 7 sales, newest 2026-11-29 at $4,440
+- **CGC 9.5**: 2 sales, newest 2026-10-31 at $2,200
+- **CGC 9**: 12 sales, newest 2026-11-01 at $1,899
+- **CGC 8.5**: 7 sales, newest 2026-11-15 at $660
+- **CGC 8**: 1 sale, newest 2026-09-25 at $710
+- **BGS 9**: 13 sales, newest 2026-12-09 at $940
+- **BGS 8.5**: 6 sales, newest 2026-11-19 at $942
+- **BGS 8**: 4 sales, newest 2026-11-11 at $680
+- **BGS 7.5**: 1 sale, newest 2026-03-22 at $347
+- **CGC 2.5**: 1 sale, newest 2026-10-25 at $185
+- **CGC 3.5**: 2 sales, newest 2026-06-01 at $760
+- **CGC 5**: 1 sale, newest 2026-11-22 at $234
+- **CGC 5.5**: 2 sales, newest 2026-10-28 at $747
+- **CGC 6.5**: 1 sale, newest 2026-11-25 at $610
+- **PSA 8.5**: 2 sales, newest 2026-11-08 at $1,775
 
 ## 2005 Pokémon EX Emerald Ninetales #38 Reverse Holo
 `ninetales-ex-emerald-reverse-holo-38` · checked 2026-12-08 · eBay
@@ -34925,12 +34948,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4.5**: 1 sale, newest 2026-11-30 at $3,360
 
 ## 2006 Pokémon EX Holon Phantoms Mightyena ex #101 Holo
-`mightyena-ex-ex-holon-phantoms-holo-101` · checked 2026-12-06 · Fanatics, eBay
+`mightyena-ex-ex-holon-phantoms-holo-101` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/108bd9f8-7dd9-40f8-94ed-9a3629c5b881/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-22 at $4,700
-- **PSA 9**: 2 sales, newest 2026-11-25 at $492
-- **PSA 8**: 1 sale, newest 2026-02-05 at $132
-- **PSA 7**: 1 sale, newest 2026-03-18 at $105
+- **PSA 10**: 15 sales, newest 2026-11-29 at $5,376
+- **PSA 9**: 17 sales, newest 2026-11-22 at $492
+- **PSA 8**: 16 sales, newest 2026-12-06 at $326
+- **PSA 7**: 12 sales, newest 2026-10-13 at $280
+- **PSA 6**: 7 sales, newest 2026-08-07 at $80
+- **PSA 5**: 7 sales, newest 2026-11-08 at $79
+- **PSA 4**: 2 sales, newest 2026-06-29 at $75
+- **PSA 3**: 1 sale, newest 2026-11-04 at $77
+- **PSA 2**: 1 sale, newest 2026-07-26 at $50
+- **PSA 1**: 3 sales, newest 2026-10-24 at $120
+- **CGC 10**: 7 sales, newest 2026-09-21 at $400
+- **CGC 9.5**: 2 sales, newest 2026-03-04 at $208
+- **CGC 9**: 6 sales, newest 2026-10-31 at $500
+- **CGC 8.5**: 6 sales, newest 2026-11-18 at $250
+- **CGC 8**: 5 sales, newest 2026-11-26 at $199
+- **CGC 7**: 1 sale, newest 2026-11-23 at $75
+- **BGS 9.5**: 1 sale, newest 2026-10-11 at $1,850
+- **BGS 9**: 1 sale, newest 2026-04-05 at $223
+- **BGS 8**: 1 sale, newest 2026-11-15 at $204
+- **CGC 5**: 1 sale, newest 2026-10-20 at $65
+- **CGC 7.5**: 1 sale, newest 2026-02-09 at $61
+- **PSA 8.5**: 1 sale, newest 2026-05-03 at $184
 
 ## 2006 Pokémon EX Holon Phantoms Mysterious Fossil #92 Reverse Holo
 `mysterious-fossil-ex-holon-phantoms-reverse-holo-92` · checked 2026-12-06 · eBay

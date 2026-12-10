@@ -4607,3 +4607,5 @@ mewtwo-legendary-collection-reverse-holo-29 | ONEREAD-DONE | 2026-12-10 | replac
 mewtwo-lv-x-diamond-pearl-black-star-promo-dp28-holo | ONEREAD-DONE | 2026-12-10 | replaced 59 sales of the last 12 months with 148 from Alt; pop 43 grades
 mewtwo-sv-black-star-promo-052-holo | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 49 from Alt; pop 21 grades
 mightyena-ex-delta-species-reverse-holo-24 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 59 from Alt; pop 27 grades
+mightyena-ex-ex-holon-phantoms-holo-101 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 113 from Alt; pop 37 grades
+milotic-ex-ex-emerald-holo-96 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 158 from Alt; pop 40 grades
