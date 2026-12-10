@@ -4551,3 +4551,5 @@ magmar-japanese-vending-series-3-126 | MACHINE-FAIL | 2026-12-10 | no exact matc
 magnemite-ex-firered-leafgreen-reverse-holo-68 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Foil Magnemite #68 (x2) / 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Magnemite #68
 magnemite-japanese-topsun-blue-back-81 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 magneton-japanese-vending-series-2-82 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+marowak-japanese-vending-series-2-105 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 42 from Alt; pop 22 grades
+marshtomp-ex-crystal-guardians-reverse-holo-38 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 62 from Alt; pop 21 grades
