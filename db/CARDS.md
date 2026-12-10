@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 204256 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 204288 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -293,9 +293,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-15 at $28
 
 ## 1995 Pokémon Japanese Topsun Blue Back Pidgey #16
-`pidgey-japanese-topsun-blue-back-16` · checked 2026-12-05 · -
+`pidgey-japanese-topsun-blue-back-16` · checked 2026-12-10 · https://alt.xyz/itm/2ecffd2d-aaf7-4444-8eca-9eb913ef701c/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-31 at $1,411
+- **PSA 10**: 2 sales, newest 2026-05-31 at $1,411
+- **PSA 9**: 2 sales, newest 2026-05-30 at $80
+- **PSA 8**: 1 sale, newest 2026-11-29 at $45
+- **PSA 6**: 2 sales, newest 2026-10-21 at $40
 
 ## 1995 Pokémon Japanese Topsun Blue Back Pikachu #25
 `pikachu-japanese-topsun-blue-back-25` · checked 2026-12-05 · -
@@ -35798,9 +35801,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-04-14 at $1,175
 
 ## 2006 Pokémon EX Holon Phantoms Pidgey #77 Reverse Holo
-`pidgey-ex-holon-phantoms-reverse-holo-77` · checked 2026-12-06 · eBay
+`pidgey-ex-holon-phantoms-reverse-holo-77` · checked 2026-12-10 · eBay, https://alt.xyz/itm/24fd563a-aec1-4c59-8072-adfb81e70a62/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-20 at $200
+- **PSA 10**: 4 sales, newest 2026-09-16 at $2,126
+- **PSA 9**: 11 sales, newest 2026-10-14 at $500
+- **PSA 7**: 2 sales, newest 2026-09-25 at $46
+- **PSA 6**: 2 sales, newest 2026-11-18 at $23
+- **CGC 10**: 3 sales, newest 2026-12-04 at $231
+- **CGC 9**: 4 sales, newest 2026-06-21 at $54
+- **CGC 8.5**: 1 sale, newest 2026-02-28 at $35
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #104 Gold Star
 `pikachu-ex-holon-phantoms-gold-star-104` · checked 2026-12-06 · Fanatics, Goldin, eBay
