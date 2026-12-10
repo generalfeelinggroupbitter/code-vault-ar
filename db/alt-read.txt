@@ -4377,3 +4377,5 @@ kingdra-japanese-wind-from-the-sea-holo-89 | ONEREAD-DONE | 2026-12-10 | replace
 kingdra-neo-genesis-unlimited-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 202 from Alt; pop 46 grades
 kingler-ex-crystal-guardians-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 61 from Alt; pop 31 grades
 kingler-expedition-holo-15 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 116 from Alt; pop 36 grades
+kingler-expedition-reverse-holo-50 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 39 from Alt; pop 24 grades
+kingler-japanese-vending-series-3-99 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 36 from Alt; pop 18 grades

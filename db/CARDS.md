@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 183993 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 184061 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7261,12 +7261,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-04-19 at $25
 
 ## 1998 Pokémon Japanese Vending Series 3 Kingler #99
-`kingler-japanese-vending-series-3-99` · checked 2026-12-05 · eBay
+`kingler-japanese-vending-series-3-99` · checked 2026-12-10 · eBay, https://alt.xyz/itm/12d259bf-1915-43bb-9b2b-cbc8a1338363/sold
 
-- **PSA 10**: 4 sales, newest 2026-03-06 at $300
-- **PSA 9**: 1 sale, newest 2026-04-05 at $86
-- **CGC 10**: 1 sale, newest 2026-08-19 at $85
+- **PSA 10**: 16 sales, newest 2026-12-06 at $415
+- **PSA 9**: 15 sales, newest 2026-11-22 at $104
+- **PSA 8**: 1 sale, newest 2026-04-18 at $55
+- **PSA 6**: 1 sale, newest 2026-06-18 at $18
+- **CGC 8.5**: 1 sale, newest 2026-02-09 at $14
+- **BGS 9.5**: 1 sale, newest 2026-01-18 at $55
+- **BGS 8**: 1 sale, newest 2026-04-02 at $25
 - **CGC Pristine 10**: 1 sale, newest 2025-10-12 at $100
+- **SGC 10**: 1 sale, newest 2026-11-01 at $137
 
 ## 1998 Pokémon Japanese Vending Series 3 Lose?
 `lose-japanese-vending-series-3` · checked 2026-12-05 · eBay
@@ -22269,13 +22274,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-31 at $69
 
 ## 2002 Pokémon Expedition Reverse Holo Kingler #50/165
-`kingler-expedition-reverse-holo-50` · checked 2026-12-04 · Fanatics, Goldin
+`kingler-expedition-reverse-holo-50` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/629caf3c-4a87-4c92-9b46-ba41397a64b6/sold
 
-- **PSA 9**: 1 sale, newest 2026-07-06 at $77
-- **PSA 8**: 1 sale, newest 2023-12-29 at $20
+- **PSA 10**: 5 sales, newest 2026-11-08 at $2,425
+- **PSA 9**: 14 sales, newest 2026-11-17 at $325
+- **PSA 8**: 3 sales, newest 2026-08-23 at $70
+- **PSA 7**: 2 sales, newest 2026-09-29 at $82
 - **PSA 6**: 1 sale, newest 2024-01-19 at $12
 - **PSA 5**: 2 sales, newest 2023-06-23 at $6
-- **CGC 10**: 1 sale, newest 2026-11-30 at $348
+- **CGC 10**: 6 sales, newest 2026-11-29 at $348
+- **CGC 9**: 4 sales, newest 2026-11-19 at $61
+- **CGC 8.5**: 3 sales, newest 2026-09-20 at $53
+- **CGC 6.5**: 2 sales, newest 2026-11-11 at $40
+- **CGC Pristine 10**: 1 sale, newest 2026-11-18 at $1,525
 
 ## 2002 Pokémon Expedition Reverse Holo Magby #52/165
 `magby-expedition-reverse-holo-52` · checked 2026-12-04 · Fanatics
