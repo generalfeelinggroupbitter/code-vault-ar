@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 204322 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 204443 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32468,10 +32468,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-28 at $1,264
 
 ## 2005 Pokémon EX Emerald Pikachu #60 Reverse Holo
-`pikachu-ex-emerald-reverse-holo-60` · checked 2026-12-08 · eBay
+`pikachu-ex-emerald-reverse-holo-60` · checked 2026-12-10 · eBay, https://alt.xyz/itm/b47526af-18e3-4946-a7fd-96ac8f2c1686/sold
 
-- **PSA 10**: 2 sales, newest 2025-11-02 at $3,122
-- **PSA 9**: 3 sales, newest 2026-01-17 at $500
+- **PSA 10**: 6 sales, newest 2026-11-15 at $78,000
+- **PSA 9**: 13 sales, newest 2026-12-09 at $3,500
+- **PSA 8**: 16 sales, newest 2026-11-24 at $1,205
+- **PSA 7**: 11 sales, newest 2026-11-18 at $580
+- **PSA 6**: 7 sales, newest 2026-10-04 at $440
+- **PSA 5**: 2 sales, newest 2026-10-02 at $500
+- **PSA 1**: 2 sales, newest 2026-10-04 at $375
+- **CGC 10**: 11 sales, newest 2026-11-30 at $2,750
+- **CGC 9.5**: 2 sales, newest 2026-08-16 at $841
+- **CGC 9**: 5 sales, newest 2026-11-22 at $630
+- **CGC 8.5**: 7 sales, newest 2026-11-23 at $787
+- **CGC 8**: 1 sale, newest 2026-10-13 at $900
+- **CGC 7**: 3 sales, newest 2026-11-10 at $250
+- **BGS 9.5**: 4 sales, newest 2026-11-13 at $3,500
+- **BGS 9**: 3 sales, newest 2026-10-19 at $2,750
+- **BGS 8.5**: 2 sales, newest 2026-11-04 at $1,610
+- **CGC 7.5**: 3 sales, newest 2026-11-11 at $600
 
 ## 2005 Pokémon EX Emerald Raichu ex #97 Holo
 `raichu-ex-ex-emerald-holo-97` · checked 2026-12-08 · eBay
@@ -37602,14 +37617,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 9 sales, newest 2026-11-24 at $130
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #DP16 Pikachu Holo
-`pikachu-diamond-pearl-black-star-promo-dp16` · checked 2026-12-08 · -
+`pikachu-diamond-pearl-black-star-promo-dp16` · checked 2026-12-10 · https://alt.xyz/itm/439ea097-cc3a-436c-bf0c-21aa59abcc1a/sold
 
 - **PSA 8**: 4 sales, newest 2026-10-03 at $4,939
-- **PSA 7**: 1 sale, newest 2026-12-04 at $1,200
+- **PSA 7**: 6 sales, newest 2026-12-04 at $1,200
+- **PSA 6**: 3 sales, newest 2026-11-21 at $800
+- **PSA 5**: 2 sales, newest 2026-11-01 at $510
+- **PSA 4**: 3 sales, newest 2026-06-21 at $206
+- **PSA 3**: 3 sales, newest 2026-11-25 at $285
 - **PSA 2**: 1 sale, newest 2026-11-15 at $48
+- **PSA 1**: 2 sales, newest 2026-08-26 at $241
 - **CGC 8.5**: 2 sales, newest 2026-10-24 at $2,025
 - **CGC 8**: 1 sale, newest 2026-10-31 at $1,700
+- **CGC 7**: 1 sale, newest 2026-09-13 at $450
 - **BGS 8.5**: 1 sale, newest 2026-03-10 at $750
+- **CGC 5.5**: 3 sales, newest 2026-11-26 at $450
+- **CGC 6**: 3 sales, newest 2026-09-04 at $116
+- **CGC 7.5**: 3 sales, newest 2026-10-31 at $850
 
 ## 2007 Pokémon Diamond & Pearl Buizel #72 Reverse Holo
 `buizel-diamond-pearl-reverse-holo-72` · checked 2026-12-07 · -
