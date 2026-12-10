@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 218545 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 218611 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7918,29 +7918,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-12-06 at $162
 
 ## 1998 Pokémon Japanese Vending Series 3 Scyther #123
-`scyther-japanese-vending-series-3-123` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`scyther-japanese-vending-series-3-123` · checked 2026-12-11 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/153c1eea-6053-4be7-9d08-8da3a298589c/sold
 > ⚠️ PSA 10 sale of $2,555 on 2026-09-27 is far from the usual $482 (left out of the price)
 
-- **PSA 10**: 75 sales, newest 2026-12-03 at $600
-- **PSA 9**: 6 sales, newest 2025-05-17 at $21
-- **PSA 8**: 1 sale, newest 2026-04-06 at $80
-- **CGC 10**: 1 sale, newest 2026-10-08 at $161
-- **CGC 9.5**: 1 sale, newest 2026-07-24 at $53
-- **CGC 9**: 2 sales, newest 2026-10-25 at $70
-- **CGC 8.5**: 1 sale, newest 2026-07-06 at $26
-- **CGC 8**: 1 sale, newest 2026-08-10 at $22
-- **CGC 7.5**: 1 sale, newest 2026-07-17 at $39
+- **PSA 10**: 53 sales, newest 2026-12-09 at $485
+- **PSA 9**: 20 sales, newest 2026-11-28 at $111
+- **PSA 8**: 3 sales, newest 2026-06-18 at $50
+- **PSA 7**: 1 sale, newest 2026-09-16 at $35
+- **CGC 10**: 7 sales, newest 2026-11-05 at $250
+- **CGC 9.5**: 2 sales, newest 2026-09-27 at $93
+- **CGC 9**: 7 sales, newest 2026-10-20 at $100
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $90
+- **CGC 8**: 3 sales, newest 2026-11-22 at $82
+- **BGS 9**: 1 sale, newest 2026-08-08 at $76
+- **CGC 3.5**: 1 sale, newest 2026-11-29 at $11
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $13
+- **CGC 6**: 1 sale, newest 2026-05-10 at $29
+- **CGC 7.5**: 1 sale, newest 2026-07-16 at $39
+- **CGC Authentic**: 2 sales, newest 2026-11-11 at $285
+- **CGC Pristine 10**: 2 sales, newest 2026-04-05 at $242
 
 ## 1998 Pokémon Japanese Vending Series 3 Seadra #117
-`seadra-japanese-vending-series-3-117` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
+`seadra-japanese-vending-series-3-117` · checked 2026-12-11 · Fanatics, eBay, eBay (3-year), https://alt.xyz/itm/fee39a75-e4ed-44b6-a22b-3281dcc8bfcf/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-02 at $710
-- **PSA 9**: 1 sale, newest 2026-11-01 at $310
-- **PSA 8**: 2 sales, newest 2026-10-13 at $88
-- **CGC 10**: 1 sale, newest 2026-03-06 at $75
-- **CGC 9.5**: 1 sale, newest 2026-07-02 at $98
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $37
-- **CGC 8**: 1 sale, newest 2026-10-26 at $43
+- **PSA 10**: 16 sales, newest 2026-12-05 at $699
+- **PSA 9**: 16 sales, newest 2026-11-01 at $310
+- **PSA 8**: 5 sales, newest 2026-07-30 at $60
+- **PSA 3**: 1 sale, newest 2026-10-27 at $48
+- **CGC 10**: 5 sales, newest 2026-09-27 at $114
+- **CGC 9.5**: 2 sales, newest 2026-07-31 at $100
+- **CGC 9**: 9 sales, newest 2026-08-18 at $42
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $37
+- **CGC 8**: 1 sale, newest 2026-10-25 at $43
+- **CGC 7**: 1 sale, newest 2026-08-02 at $29
+- **BGS 9**: 1 sale, newest 2026-09-03 at $123
+- **CGC 6.5**: 2 sales, newest 2026-10-28 at $24
+- **CGC Pristine 10**: 4 sales, newest 2026-11-24 at $425
 
 ## 1998 Pokémon Japanese Vending Series 3 Slowbro #080
 `slowbro-japanese-vending-series-3-80` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)

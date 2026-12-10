@@ -4971,3 +4971,5 @@ scyther-aquapolis-reverse-holo-57 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales
 scyther-ex-ex-ruby-sapphire-holo-102 | ONEREAD-DONE | 2026-12-11 | replaced 26 sales of the last 12 months with 190 from Alt; pop 45 grades
 scyther-ex-unseen-forces-reverse-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 64 from Alt; pop 23 grades
 scyther-japanese-topsun-blue-back-123 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 23 from Alt; pop 9 grades
+scyther-japanese-vending-series-3-123 | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 65 from Alt; pop 29 grades
+seadra-japanese-vending-series-3-117 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 64 from Alt; pop 26 grades
