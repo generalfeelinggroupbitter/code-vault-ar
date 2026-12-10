@@ -4307,3 +4307,5 @@ jigglypuff-japanese-southern-islands-39 | ONEREAD-DONE | 2026-12-10 | replaced 1
 jirachi-ex-ex-crystal-guardians-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 134 from Alt; pop 42 grades
 jirachi-ex-hidden-legends-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 130 from Alt; pop 37 grades
 jirachi-ex-team-magma-vs-team-aqua-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 94 from Alt; pop 37 grades
+jolteon-ex-delta-species-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 126 from Alt; pop 39 grades
+jolteon-ex-delta-species-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 114 from Alt; pop 37 grades
