@@ -4561,3 +4561,5 @@ medicham-ex-ex-emerald-holo-95 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of
 medicham-ex-hidden-legends-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 48 from Alt; pop 24 grades
 meditite-ex-crystal-guardians-reverse-holo-56 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 56 from Alt; pop 23 grades
 meditite-ex-emerald-reverse-holo-55 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 37 from Alt; pop 22 grades
+meditite-ex-hidden-legends-reverse-holo-65 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 17 from Alt; pop 16 grades
+meganium-ex-ex-unseen-forces-holo-106 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 115 from Alt; pop 40 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 194045 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 194168 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28408,9 +28408,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-12 at $17
 
 ## 2004 Pokémon EX Hidden Legends Meditite #65 Reverse Holo
-`meditite-ex-hidden-legends-reverse-holo-65` · checked 2026-12-06 · Fanatics
+`meditite-ex-hidden-legends-reverse-holo-65` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/69d7ec0c-87f5-422e-b108-e6afa36177d3/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $5,760
+- **PSA 10**: 1 sale, newest 2026-11-29 at $5,760
+- **PSA 9**: 7 sales, newest 2026-10-06 at $350
+- **PSA 8**: 2 sales, newest 2026-12-06 at $50
+- **PSA 5**: 1 sale, newest 2026-08-26 at $6
+- **CGC 10**: 3 sales, newest 2026-06-20 at $100
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $32
+- **CGC 9**: 1 sale, newest 2026-06-02 at $30
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $13
 
 ## 2004 Pokémon EX Hidden Legends Metagross #11 Holo
 `metagross-ex-hidden-legends-holo-11` · checked 2026-12-06 · Alt, eBay
@@ -32067,15 +32074,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-06-11 at $288
 
 ## 2005 Pokémon EX Unseen Forces Meganium ex #106 Holo
-`meganium-ex-ex-unseen-forces-holo-106` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`meganium-ex-ex-unseen-forces-holo-106` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/661f9c72-bb21-473b-b101-cc30a0165803/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $10,200
-- **PSA 9**: 2 sales, newest 2026-11-23 at $564
-- **PSA 8**: 1 sale, newest 2026-03-26 at $300
-- **CGC 9**: 1 sale, newest 2026-02-05 at $200
-- **CGC 8**: 1 sale, newest 2026-11-16 at $210
-- **CGC 4**: 1 sale, newest 2026-11-23 at $60
-- **CGC 6**: 1 sale, newest 2026-11-16 at $84
+- **PSA 10**: 16 sales, newest 2026-11-29 at $10,200
+- **PSA 9**: 16 sales, newest 2026-12-03 at $749
+- **PSA 8**: 16 sales, newest 2026-11-18 at $290
+- **PSA 7**: 9 sales, newest 2026-11-16 at $300
+- **PSA 6**: 9 sales, newest 2026-12-06 at $123
+- **PSA 5**: 5 sales, newest 2026-11-05 at $175
+- **PSA 4**: 4 sales, newest 2026-11-27 at $130
+- **PSA 3**: 3 sales, newest 2026-11-03 at $108
+- **PSA 2**: 2 sales, newest 2026-09-07 at $90
+- **PSA 1**: 9 sales, newest 2026-10-29 at $110
+- **CGC 10**: 4 sales, newest 2026-11-01 at $1,225
+- **CGC 9**: 5 sales, newest 2026-09-21 at $500
+- **CGC 8.5**: 2 sales, newest 2026-04-16 at $199
+- **CGC 8**: 6 sales, newest 2026-11-15 at $210
+- **BGS 9.5**: 1 sale, newest 2026-07-11 at $2,240
+- **BGS 8.5**: 3 sales, newest 2026-12-09 at $341
+- **BGS 7.5**: 1 sale, newest 2026-11-19 at $223
+- **CGC 4**: 1 sale, newest 2026-11-22 at $60
+- **CGC 4.5**: 1 sale, newest 2026-03-05 at $44
+- **CGC 6**: 1 sale, newest 2026-11-15 at $84
+- **CGC 6.5**: 1 sale, newest 2026-05-12 at $75
+- **CGC 7.5**: 1 sale, newest 2025-12-21 at $104
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-06-07 at $5,040
+- **PSA Authentic**: 1 sale, newest 2026-07-16 at $20
 
 ## 2005 Pokémon EX Unseen Forces Miltank #42 Reverse Holo
 `miltank-ex-unseen-forces-reverse-holo-42` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
