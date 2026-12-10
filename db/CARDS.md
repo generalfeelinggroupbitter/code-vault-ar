@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 219045 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 219106 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33377,14 +33377,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-20 at $49
 
 ## 2005 Pokémon EX Delta Species Shelgon #53 Reverse Holo
-`shelgon-ex-delta-species-reverse-holo-53` · checked 2026-12-06 · eBay
+`shelgon-ex-delta-species-reverse-holo-53` · checked 2026-12-11 · eBay, https://alt.xyz/itm/89ba67ae-889f-4bdc-87b7-e4f32707fb23/sold
 
-- **PSA 10**: 1 sale, newest 2024-05-05 at $70
+- **PSA 10**: 11 sales, newest 2026-11-27 at $4,750
+- **PSA 9**: 6 sales, newest 2026-10-27 at $300
+- **PSA 8**: 1 sale, newest 2026-05-06 at $47
+- **CGC 10**: 3 sales, newest 2026-08-27 at $200
+- **CGC 9**: 1 sale, newest 2026-03-04 at $37
+- **CGC 8.5**: 3 sales, newest 2026-09-29 at $50
+- **CGC 8**: 1 sale, newest 2026-06-24 at $40
+- **CGC 7**: 1 sale, newest 2026-06-17 at $43
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $1,050
 
 ## 2005 Pokémon EX Delta Species Shelgon #54 Reverse Holo
-`shelgon-ex-delta-species-reverse-holo-54` · checked 2026-12-06 · eBay
+`shelgon-ex-delta-species-reverse-holo-54` · checked 2026-12-11 · eBay, https://alt.xyz/itm/a942e246-3a9a-44d4-a5ed-eefca424f0ec/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-17 at $730
+- **PSA 10**: 3 sales, newest 2026-08-16 at $1,050
+- **PSA 9**: 8 sales, newest 2026-11-01 at $213
+- **PSA 8**: 4 sales, newest 2026-10-07 at $130
+- **PSA 7**: 1 sale, newest 2026-08-27 at $30
+- **PSA 6**: 1 sale, newest 2026-12-03 at $41
+- **PSA 5**: 2 sales, newest 2026-06-14 at $10
+- **PSA 4**: 1 sale, newest 2026-06-07 at $24
+- **CGC 10**: 3 sales, newest 2026-10-10 at $375
+- **CGC 9.5**: 1 sale, newest 2026-09-25 at $90
+- **CGC 9**: 6 sales, newest 2026-09-18 at $80
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $32
+- **CGC 8**: 1 sale, newest 2026-03-26 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $1,525
 
 ## 2005 Pokémon EX Delta Species Skarmory #55 Reverse Holo
 `skarmory-ex-delta-species-reverse-holo-55` · checked 2026-12-06 · eBay
