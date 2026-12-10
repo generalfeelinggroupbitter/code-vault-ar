@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 208030 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 208202 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19634,9 +19634,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-29 at $2,000
 
 ## 2001 Pokémon Japanese The Town on No Map Psyduck #020 (Unlimited)
-`psyduck-japanese-the-town-on-no-map-20` · checked 2026-12-04 · eBay (3-year)
+`psyduck-japanese-the-town-on-no-map-20` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/4823c655-93f7-4ebb-8b58-a2952e7d4bbd/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-04 at $2,426
+- **PSA 10**: 11 sales, newest 2026-11-04 at $2,426
+- **PSA 9**: 1 sale, newest 2026-10-12 at $573
+- **PSA 8**: 6 sales, newest 2026-12-08 at $302
+- **PSA 7**: 2 sales, newest 2026-11-24 at $219
 
 ## 2001 Pokémon Japanese The Town on No Map Psyduck #020 1st Edition
 `psyduck-japanese-the-town-on-no-map-1st-edition-20` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/f622c947-f878-4f17-9f5b-81fe9a26e79b/sold
@@ -26278,15 +26281,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $7,800
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Psyduck #88/110
-`psyduck-legendary-collection-reverse-holo-88` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`psyduck-legendary-collection-reverse-holo-88` · checked 2026-12-11 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/6e21f35f-3b2d-4659-82e2-1b6589279937/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-19 at $200,000
-- **PSA 9**: 1 sale, newest 2026-11-30 at $4,560
-- **PSA 8**: 2 sales, newest 2026-10-19 at $5,286
-- **PSA 7**: 1 sale, newest 2026-11-30 at $1,950
-- **CGC 9.5**: 1 sale, newest 2026-10-05 at $10,980
+- **PSA 10**: 13 sales, newest 2026-11-19 at $38,400
+- **PSA 9**: 12 sales, newest 2026-11-29 at $4,560
+- **PSA 8**: 16 sales, newest 2026-12-10 at $2,971
+- **PSA 7**: 14 sales, newest 2026-11-29 at $1,950
+- **PSA 6**: 15 sales, newest 2026-11-29 at $1,025
+- **PSA 5**: 9 sales, newest 2026-12-06 at $1,052
+- **PSA 4**: 4 sales, newest 2026-10-11 at $1,165
+- **PSA 3**: 3 sales, newest 2026-05-27 at $343
+- **PSA 2**: 1 sale, newest 2026-11-30 at $1,000
+- **PSA 1**: 11 sales, newest 2026-12-06 at $1,170
+- **CGC 10**: 6 sales, newest 2026-11-22 at $5,280
+- **CGC 9.5**: 2 sales, newest 2026-11-08 at $3,400
+- **CGC 9**: 10 sales, newest 2026-11-13 at $6,799
+- **CGC 8.5**: 8 sales, newest 2026-11-01 at $3,240
+- **CGC 8**: 7 sales, newest 2026-12-05 at $1,800
 - **CGC 7**: 1 sale, newest 2023-08-18 at $97
-- **CGC Pristine 10**: 2 sales, newest 2026-10-12 at $86,620
+- **BGS 9.5**: 2 sales, newest 2026-11-15 at $6,000
+- **BGS 9**: 5 sales, newest 2026-11-05 at $4,386
+- **BGS 8.5**: 2 sales, newest 2026-07-02 at $1,175
+- **BGS 8**: 3 sales, newest 2026-10-24 at $3,050
+- **BGS 7.5**: 1 sale, newest 2026-08-24 at $920
+- **CGC 3.5**: 1 sale, newest 2026-10-19 at $999
+- **CGC 4.5**: 2 sales, newest 2026-07-31 at $525
+- **CGC 5.5**: 1 sale, newest 2026-05-03 at $500
+- **CGC 6**: 3 sales, newest 2026-12-04 at $1,325
+- **CGC 6.5**: 3 sales, newest 2026-11-18 at $1,499
+- **CGC 7.5**: 2 sales, newest 2026-11-03 at $2,750
+- **CGC Authentic**: 2 sales, newest 2026-09-20 at $380
+- **CGC Pristine 10**: 4 sales, newest 2026-10-11 at $86,620
+- **PSA 8.5**: 1 sale, newest 2026-09-27 at $5,640
+- **PSA Authentic**: 2 sales, newest 2026-11-16 at $960
+- **TAG 8.5**: 2 sales, newest 2026-11-19 at $4,800
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Rapidash #60/110
 `rapidash-legendary-collection-reverse-holo-60` · checked 2026-12-04 · Fanatics, Heritage, Goldin

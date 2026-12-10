@@ -268,3 +268,6 @@ poliwrath-japanese-split-earth-holo-52 | PSA 10 | $336 | 2025-12-29 | Alt-report
 porygon2-ex-delta-species-reverse-holo-25 | PSA 6 | $22 | 2026-01-21 | Alt-reported eBay (auction) | grade median $103 | OPEN
 porygon2-ex-unseen-forces-reverse-holo-12 | CGC 10 | $95 | 2026-02-20 | Alt-reported eBay (auction) | grade median $400 | OPEN
 psyduck-aquapolis-reverse-holo-104 | PSA 7 | $725 | 2026-01-24 | Alt-reported eBay (auction) | grade median $2,934 | OPEN
+psyduck-legendary-collection-reverse-holo-88 | PSA 6 | $245 | 2026-02-03 | Alt-reported eBay (best offer) | grade median $1,000 | OPEN
+psyduck-legendary-collection-reverse-holo-88 | PSA 6 | $212 | 2026-01-25 | Alt-reported eBay (auction) | grade median $1,000 | OPEN
+psyduck-legendary-collection-reverse-holo-88 | PSA 5 | $200 | 2026-01-20 | Alt-reported eBay (best offer) | grade median $1,026 | OPEN
