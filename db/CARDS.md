@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 217243 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 217485 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29584,12 +29584,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-05-13 at $130
 
 ## 2003 Pokémon EX Ruby & Sapphire Sceptile #11 Holo
-`sceptile-ex-ruby-sapphire-holo-11` · checked 2026-12-05 · -
+`sceptile-ex-ruby-sapphire-holo-11` · checked 2026-12-11 · https://alt.xyz/itm/e3d4d7e3-b5cb-4cff-bd52-16d06103b99a/sold
 
-- **PSA 9**: 2 sales, newest 2025-11-21 at $285
-- **PSA 8**: 1 sale, newest 2025-10-13 at $108
-- **CGC 8.5**: 1 sale, newest 2024-05-21 at $55
-- **CGC Pristine 10**: 1 sale, newest 2026-05-26 at $3,500
+- **PSA 10**: 7 sales, newest 2026-11-26 at $9,600
+- **PSA 9**: 17 sales, newest 2026-11-04 at $1,650
+- **PSA 8**: 17 sales, newest 2026-12-06 at $359
+- **PSA 7**: 15 sales, newest 2026-11-22 at $250
+- **PSA 6**: 11 sales, newest 2026-12-02 at $99
+- **PSA 5**: 7 sales, newest 2026-11-26 at $69
+- **PSA 4**: 2 sales, newest 2026-01-20 at $42
+- **PSA 1**: 6 sales, newest 2026-12-02 at $110
+- **CGC 10**: 3 sales, newest 2026-10-25 at $2,500
+- **CGC 9.5**: 2 sales, newest 2026-04-05 at $234
+- **CGC 9**: 8 sales, newest 2026-10-21 at $750
+- **CGC 8.5**: 8 sales, newest 2026-10-10 at $250
+- **CGC 8**: 3 sales, newest 2026-11-28 at $185
+- **CGC 7**: 1 sale, newest 2025-12-14 at $53
+- **BGS 9**: 3 sales, newest 2026-05-22 at $225
+- **BGS 8.5**: 2 sales, newest 2026-08-30 at $133
+- **CGC 4**: 1 sale, newest 2026-11-22 at $28
+- **CGC 4.5**: 1 sale, newest 2026-06-22 at $54
+- **CGC 6**: 1 sale, newest 2025-12-31 at $33
+- **CGC 6.5**: 1 sale, newest 2026-04-19 at $24
+- **CGC 7.5**: 3 sales, newest 2026-09-28 at $135
+- **CGC Authentic**: 4 sales, newest 2026-07-26 at $29
+- **CGC Pristine 10**: 3 sales, newest 2026-07-26 at $3,840
+- **PSA 8.5**: 1 sale, newest 2026-01-18 at $370
+- **PSA Authentic**: 6 sales, newest 2026-06-09 at $210
 
 ## 2003 Pokémon EX Ruby & Sapphire Scyther ex #102 Holo
 `scyther-ex-ex-ruby-sapphire-holo-102` · checked 2026-12-07 · -
@@ -30769,9 +30790,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-08-24 at $6,499
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Sceptile ex #93 Holo
-`sceptile-ex-ex-team-magma-vs-team-aqua-holo-93` · checked 2026-12-06 · eBay
+`sceptile-ex-ex-team-magma-vs-team-aqua-holo-93` · checked 2026-12-11 · eBay, https://alt.xyz/itm/ec7174c8-f1e5-4937-9d43-a194c3577aaf/sold
 
+- **PSA 10**: 8 sales, newest 2026-11-15 at $10,500
+- **PSA 9**: 12 sales, newest 2026-11-08 at $1,740
+- **PSA 8**: 16 sales, newest 2026-11-21 at $660
+- **PSA 7**: 8 sales, newest 2026-11-02 at $455
+- **PSA 6**: 9 sales, newest 2026-12-05 at $400
+- **PSA 5**: 5 sales, newest 2026-11-23 at $212
+- **PSA 4**: 3 sales, newest 2026-11-05 at $137
+- **PSA 3**: 3 sales, newest 2026-11-14 at $153
+- **PSA 2**: 1 sale, newest 2026-03-25 at $130
+- **PSA 1**: 7 sales, newest 2026-11-29 at $155
+- **CGC 10**: 5 sales, newest 2026-10-01 at $2,000
 - **CGC 9.5**: 1 sale, newest 2022-07-21 at $600
+- **CGC 9**: 9 sales, newest 2026-10-04 at $1,500
+- **CGC 8.5**: 7 sales, newest 2026-11-08 at $430
+- **CGC 8**: 5 sales, newest 2026-11-01 at $312
+- **BGS 9.5**: 2 sales, newest 2026-08-26 at $1,275
+- **BGS 9**: 4 sales, newest 2026-07-26 at $975
+- **BGS 8.5**: 4 sales, newest 2026-10-17 at $1,050
+- **BGS 7**: 1 sale, newest 2026-10-25 at $393
+- **BGS 7.5**: 1 sale, newest 2026-10-11 at $422
+- **CGC 5.5**: 1 sale, newest 2026-05-10 at $178
+- **CGC 6**: 1 sale, newest 2025-12-30 at $151
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $228
+- **CGC 7.5**: 1 sale, newest 2026-03-17 at $240
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Suicune ex #94 Holo
 `suicune-ex-ex-team-magma-vs-team-aqua-holo-94` · checked 2026-12-06 · eBay
