@@ -4973,3 +4973,5 @@ scyther-ex-unseen-forces-reverse-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 
 scyther-japanese-topsun-blue-back-123 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 23 from Alt; pop 9 grades
 scyther-japanese-vending-series-3-123 | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 65 from Alt; pop 29 grades
 seadra-japanese-vending-series-3-117 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 64 from Alt; pop 26 grades
+seedot-ex-legend-maker-reverse-holo-61 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 34 from Alt; pop 20 grades
+seel-japanese-topsun-blue-back-86 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 13 from Alt; pop 20 grades
