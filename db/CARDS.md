@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 191630 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 191781 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26268,20 +26268,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-27 at $500
 
 ## 2002 Pokémon Skyridge Holo Magcargo #H16/165
-`magcargo-skyridge-holo-h16` · checked 2026-12-04 · Fanatics, Goldin
+`magcargo-skyridge-holo-h16` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/76de6e6d-abcb-4a21-b88e-0775c9f14f9a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $2,760
-- **PSA 9**: 1 sale, newest 2026-11-30 at $480
-- **PSA 8**: 2 sales, newest 2024-01-19 at $87
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,525
+- **PSA 10**: 16 sales, newest 2026-12-06 at $2,550
+- **PSA 9**: 15 sales, newest 2026-11-29 at $480
+- **PSA 8**: 17 sales, newest 2026-11-01 at $384
+- **PSA 7**: 5 sales, newest 2026-09-30 at $350
+- **PSA 5**: 1 sale, newest 2026-03-21 at $167
+- **PSA 1**: 1 sale, newest 2026-07-24 at $230
+- **CGC 10**: 6 sales, newest 2026-10-04 at $900
+- **CGC 9.5**: 1 sale, newest 2026-10-07 at $599
+- **CGC 9**: 1 sale, newest 2026-05-24 at $396
+- **CGC 8.5**: 1 sale, newest 2026-03-13 at $160
+- **BGS 9.5**: 4 sales, newest 2026-11-11 at $910
+- **BGS 9**: 2 sales, newest 2026-11-25 at $599
+- **CGC 7.5**: 1 sale, newest 2026-11-19 at $280
+- **CGC Pristine 10**: 7 sales, newest 2026-07-16 at $1,326
 
 ## 2002 Pokémon Skyridge Holo Magcargo #H17/165
-`magcargo-skyridge-holo-h17` · checked 2026-12-04 · Fanatics, Goldin
+`magcargo-skyridge-holo-h17` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/c921a737-ccfe-4f6c-ad4c-be19fba27172/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $2,520
-- **PSA 9**: 1 sale, newest 2024-01-19 at $135
-- **PSA 7**: 1 sale, newest 2026-03-02 at $124
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,586
+- **PSA 10**: 17 sales, newest 2026-11-22 at $2,520
+- **PSA 9**: 17 sales, newest 2026-12-09 at $900
+- **PSA 8**: 13 sales, newest 2026-11-29 at $485
+- **PSA 7**: 7 sales, newest 2026-09-27 at $264
+- **PSA 6**: 2 sales, newest 2026-11-11 at $253
+- **PSA 2**: 1 sale, newest 2026-09-30 at $100
+- **PSA 1**: 2 sales, newest 2026-05-22 at $75
+- **CGC 10**: 8 sales, newest 2026-11-01 at $740
+- **CGC 9**: 3 sales, newest 2026-07-12 at $362
+- **CGC 8.5**: 1 sale, newest 2026-09-26 at $675
+- **CGC 8**: 1 sale, newest 2026-11-19 at $294
+- **CGC 7**: 1 sale, newest 2026-03-10 at $160
+- **BGS 9.5**: 2 sales, newest 2026-11-30 at $1,200
+- **BGS 9**: 2 sales, newest 2026-11-11 at $510
+- **BGS 8**: 1 sale, newest 2026-06-06 at $252
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $300
+- **CGC Pristine 10**: 5 sales, newest 2026-10-19 at $4,500
 
 ## 2002 Pokémon Skyridge Holo Moltres #H20/165
 `moltres-skyridge-holo-h20` · checked 2026-12-04 · Fanatics, Goldin
