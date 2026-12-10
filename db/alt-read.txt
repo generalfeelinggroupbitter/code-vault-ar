@@ -4690,3 +4690,17 @@ numel-ex-emerald-reverse-holo-57 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales 
 numel-ex-ruby-sapphire-reverse-holo-61 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 17 from Alt; pop 19 grades
 nuzleaf-ex-legend-maker-reverse-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 27 from Alt; pop 22 grades
 octillery-aquapolis-holo-h20 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 71 from Alt; pop 32 grades
+moltres-ex-ex-firered-leafgreen-holo-115 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2023 Topps Pristine Road To UEFA Euro 2024 Hidden Gems Erling Haaland #HG8 / 2026 Panini Instant World Cup Lamine Yamal #79 / 2026 Topps Chrome Disney Tron Tek the Last Iso #TR0N6
+moltres-japanese-mysterious-mountains-1st-edition-holo-19 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+morty-s-gengar-japanese-vs-series-1st-edition-holo-21 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+morty-s-murkrow-japanese-vs-series-holo-25 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+mr-mime-ex-ex-firered-leafgreen-holo-111 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Holo Mr. Mime Ex #111 (x3)
+mr-mime-japanese-vending-series-1-122 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+mudkip-ex-crystal-guardians-reverse-holo-57 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+nidoking-ex-firered-leafgreen-holo-8 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+nidoking-ex-firered-leafgreen-reverse-holo-8 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Nidoking #8 (x2) / 2004 Pokemon Ex Fire Red and Leaf Green Holo Nidoking #8
+nidoran-ex-firered-leafgreen-reverse-holo-71 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+nidorino-ex-firered-leafgreen-reverse-holo-41 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+ninetales-ex-ex-hidden-legends-holo-96 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+ninetales-japanese-wind-from-the-sea-holo-23 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2002 Pokemon Wind From the Sea Japanese 1st Edition Holo Ninetales #23 (x3)
+nuzleaf-ex-hidden-legends-reverse-holo-45 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Nuzleaf #45 (x3)
