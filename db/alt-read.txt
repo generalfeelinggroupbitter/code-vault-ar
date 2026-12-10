@@ -4774,3 +4774,16 @@ pokemon-breeder-legendary-collection-reverse-holo-102 | ONEREAD-DONE | 2026-12-1
 pokemon-machine-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 90 from Alt; pop 34 grades
 pokemon-park-aquapolis-reverse-holo-131 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 13 from Alt; pop 21 grades
 politoed-ex-ex-unseen-forces-holo-107 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 77 from Alt; pop 34 grades
+omanyte-japanese-topsun-green-back-138 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+omastar-japanese-topsun-green-back-139 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+onix-japanese-topsun-blue-back-95 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+pachirisu-japanese-diamond-pearl-dawn-dash-1st-edition-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+persian-ex-firered-leafgreen-reverse-holo-44 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+pidgeot-ex-firered-leafgreen-holo-10 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+pidgeot-ex-firered-leafgreen-reverse-holo-10 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Foil Pidgeot #10 (x3)
+pidgeotto-ex-holon-phantoms-reverse-holo-49 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+pikachu-ex-firered-leafgreen-reverse-holo-74 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Reverse Holo Pikachu #74 (x3)
+pikachu-japanese-split-earth-1st-edition-33 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-topsun-green-back-25 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+pokemon-retransfer-trainer-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
