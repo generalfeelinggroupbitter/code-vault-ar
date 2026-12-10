@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 194430 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 194584 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -610,10 +610,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-10-25 at $13
 
 ## 1995 Pokémon Japanese Topsun Green Back Meowth #52
-`meowth-japanese-topsun-green-back-52` · checked 2026-12-05 · -
+`meowth-japanese-topsun-green-back-52` · checked 2026-12-10 · https://alt.xyz/itm/6348e0b3-fc80-441a-a844-7be3caf4f40e/sold
 
-- **PSA 10**: 2 sales, newest 2025-09-25 at $236
-- **PSA 9**: 1 sale, newest 2026-11-30 at $138
+- **PSA 10**: 4 sales, newest 2026-11-29 at $192
+- **PSA 9**: 9 sales, newest 2026-11-29 at $138
+- **PSA 8**: 2 sales, newest 2026-04-06 at $54
+- **PSA 4**: 1 sale, newest 2026-04-17 at $35
+- **PSA 2**: 2 sales, newest 2026-11-20 at $20
+- **CGC 10**: 1 sale, newest 2026-11-20 at $280
+- **CGC 9**: 3 sales, newest 2026-11-12 at $58
+- **CGC 7**: 3 sales, newest 2026-11-15 at $19
+- **CGC 6**: 1 sale, newest 2026-10-02 at $49
+- **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $427
 
 ## 1995 Pokémon Japanese Topsun Green Back Metapod #11
 `metapod-japanese-topsun-green-back-11` · checked 2026-12-05 · -
@@ -25049,11 +25057,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8.5**: 1 sale, newest 2026-10-29 at $1,525
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Meowth #53/110
-`meowth-legendary-collection-reverse-holo-53` · checked 2026-12-04 · Fanatics, Goldin
+`meowth-legendary-collection-reverse-holo-53` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/060cf083-58c1-47d7-9c8c-d8f3f2d6e24f/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $1,830
-- **PSA 8**: 2 sales, newest 2026-11-30 at $1,110
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $576
+- **PSA 10**: 1 sale, newest 2026-05-31 at $66,000
+- **PSA 9**: 16 sales, newest 2026-12-03 at $3,480
+- **PSA 8**: 14 sales, newest 2026-12-04 at $1,035
+- **PSA 7**: 15 sales, newest 2026-11-15 at $812
+- **PSA 6**: 12 sales, newest 2026-11-01 at $600
+- **PSA 5**: 11 sales, newest 2026-11-18 at $315
+- **PSA 4**: 5 sales, newest 2026-12-04 at $285
+- **PSA 3**: 1 sale, newest 2026-04-05 at $122
+- **PSA 1**: 4 sales, newest 2026-11-01 at $345
+- **CGC 10**: 4 sales, newest 2026-11-29 at $4,560
+- **CGC 9.5**: 2 sales, newest 2026-05-24 at $899
+- **CGC 9**: 11 sales, newest 2026-12-09 at $820
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $576
+- **CGC 8**: 7 sales, newest 2026-12-04 at $621
+- **CGC 7**: 1 sale, newest 2026-03-20 at $150
+- **BGS 9.5**: 2 sales, newest 2026-12-02 at $2,999
+- **BGS 9**: 4 sales, newest 2026-11-30 at $925
+- **BGS 8.5**: 2 sales, newest 2026-11-05 at $1,380
+- **BGS 4**: 1 sale, newest 2026-01-29 at $84
+- **CGC 2**: 1 sale, newest 2026-11-02 at $250
+- **CGC 4**: 1 sale, newest 2026-04-06 at $110
+- **CGC 4.5**: 1 sale, newest 2026-11-10 at $300
+- **CGC 5**: 1 sale, newest 2026-12-08 at $325
+- **CGC 5.5**: 1 sale, newest 2026-11-16 at $375
+- **CGC 6**: 3 sales, newest 2026-12-03 at $399
+- **CGC 7.5**: 2 sales, newest 2026-09-23 at $500
+- **PSA Authentic**: 2 sales, newest 2026-11-22 at $1,650
+- **TAG 8**: 1 sale, newest 2026-10-29 at $1,030
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Metapod #54/110
 `metapod-legendary-collection-reverse-holo-54` · checked 2026-12-04 · Fanatics, Heritage, Goldin
