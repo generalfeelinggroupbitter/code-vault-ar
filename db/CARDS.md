@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 198632 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 198826 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36146,10 +36146,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-03-12 at $52
 
 ## 2006 Pokémon EX Legend Maker Misdreavus #40 Reverse Holo
-`misdreavus-ex-legend-maker-reverse-holo-40` · checked 2026-12-06 · eBay, Heritage
+`misdreavus-ex-legend-maker-reverse-holo-40` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/8a583144-7bad-40e0-ac58-8a97ddc1d7c1/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-01 at $1,668
-- **PSA 8**: 1 sale, newest 2026-06-07 at $57
+- **PSA 10**: 12 sales, newest 2026-10-22 at $12,600
+- **PSA 9**: 9 sales, newest 2026-11-04 at $540
+- **PSA 8**: 4 sales, newest 2026-06-07 at $57
+- **PSA 7**: 1 sale, newest 2026-01-04 at $13
+- **PSA 5**: 1 sale, newest 2025-12-16 at $12
+- **CGC 10**: 12 sales, newest 2026-11-08 at $900
+- **CGC 9**: 3 sales, newest 2026-11-17 at $50
+- **BGS 9.5**: 1 sale, newest 2026-11-01 at $1,100
 
 ## 2006 Pokémon EX Legend Maker Muk #11 Reverse Holo
 `muk-ex-legend-maker-reverse-holo-11` · checked 2026-12-06 · eBay, Heritage
@@ -45211,9 +45217,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-25 at $169
 
 ## Pokémon SV Black Star Promo #013 Miraidon
-`miraidon-sv-black-star-promo-013-holo` · checked 2026-12-07 · -
+`miraidon-sv-black-star-promo-013-holo` · checked 2026-12-10 · https://alt.xyz/itm/2106a383-01a6-4836-b1d7-5cee92024f93/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $105
+- **PSA 10**: 15 sales, newest 2026-12-05 at $94
+- **PSA 9**: 13 sales, newest 2026-12-09 at $29
+- **PSA 8**: 16 sales, newest 2026-11-19 at $17
+- **PSA 7**: 7 sales, newest 2026-11-08 at $10
+- **PSA 6**: 16 sales, newest 2026-11-13 at $19
+- **PSA 5**: 1 sale, newest 2026-08-13 at $14
+- **PSA 4**: 2 sales, newest 2026-04-24 at $20
+- **PSA 3**: 1 sale, newest 2026-08-04 at $11
+- **CGC 10**: 16 sales, newest 2026-11-29 at $30
+- **CGC 9.5**: 13 sales, newest 2026-10-29 at $49
+- **CGC 9**: 16 sales, newest 2026-11-15 at $26
+- **CGC 8.5**: 12 sales, newest 2026-11-11 at $16
+- **CGC 8**: 2 sales, newest 2026-11-05 at $40
+- **CGC 7**: 2 sales, newest 2026-11-22 at $8
+- **BGS 10**: 2 sales, newest 2026-10-03 at $1,600
+- **BGS 9**: 1 sale, newest 2025-12-16 at $33
+- **CGC 6**: 2 sales, newest 2026-11-03 at $6
+- **CGC 7.5**: 4 sales, newest 2026-10-29 at $11
+- **CGC Pristine 10**: 14 sales, newest 2026-12-01 at $175
+- **PSA 8.5**: 1 sale, newest 2026-05-17 at $27
+- **SGC 10**: 1 sale, newest 2026-09-18 at $25
+- **SGC 9.5**: 1 sale, newest 2026-05-03 at $11
 
 ## Pokémon SV Black Star Promo #027 Pikachu
 `pikachu-sv-black-star-promo-027-holo` · checked 2026-12-07 · -

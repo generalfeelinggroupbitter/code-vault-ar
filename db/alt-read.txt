@@ -4615,3 +4615,5 @@ miltank-ex-unseen-forces-reverse-holo-42 | ONEREAD-DONE | 2026-12-10 | replaced 
 mimikyu-sv-black-star-promo-075-holo | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 84 from Alt; pop 22 grades
 minun-ex-hidden-legends-reverse-holo-67 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 36 from Alt; pop 22 grades
 miracle-energy-neo-destiny-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 50 from Alt; pop 26 grades
+miraidon-sv-black-star-promo-013-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 158 from Alt; pop 30 grades
+misdreavus-ex-legend-maker-reverse-holo-40 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 43 from Alt; pop 18 grades
