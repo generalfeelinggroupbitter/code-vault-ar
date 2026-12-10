@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207100 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207212 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6877,12 +6877,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-07-19 at $12
 
 ## 1998 Pokémon Japanese Vending Series 1 Poliwrath #062
-`poliwrath-japanese-vending-series-1-62` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
+`poliwrath-japanese-vending-series-1-62` · checked 2026-12-10 · Fanatics, eBay, eBay (3-year), https://alt.xyz/itm/d67f43ed-bb5b-4809-9827-8511c16bf435/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-25 at $2,938
-- **PSA 9**: 1 sale, newest 2025-08-18 at $80
-- **PSA 8**: 1 sale, newest 2026-11-02 at $312
-- **CGC 9**: 1 sale, newest 2026-11-25 at $270
+- **PSA 10**: 2 sales, newest 2025-08-10 at $350
+- **PSA 9**: 14 sales, newest 2026-12-06 at $850
+- **PSA 8**: 3 sales, newest 2026-08-02 at $37
+- **PSA 7**: 1 sale, newest 2026-02-25 at $25
+- **PSA 6**: 1 sale, newest 2026-11-26 at $60
+- **PSA 5**: 2 sales, newest 2026-02-06 at $16
+- **CGC 10**: 3 sales, newest 2026-11-22 at $276
+- **CGC 9**: 2 sales, newest 2026-05-25 at $27
+- **CGC 8.5**: 2 sales, newest 2026-05-28 at $41
+- **CGC 8**: 1 sale, newest 2026-10-07 at $55
+- **BGS 8**: 1 sale, newest 2026-06-15 at $24
+- **CGC 6.5**: 2 sales, newest 2026-11-30 at $29
+- **CGC 7.5**: 2 sales, newest 2026-11-05 at $60
+- **CGC Pristine 10**: 1 sale, newest 2026-05-20 at $650
 
 ## 1998 Pokémon Japanese Vending Series 1 Snorlax #143
 `snorlax-japanese-vending-series-1-143` · checked 2026-12-04 · Fanatics, Goldin, Heritage, eBay, eBay (3-year)
@@ -20313,12 +20323,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-08-30 at $88
 
 ## 2001 Pokémon Neo Discovery 1st Edition Poliwrath #9/75 Holo
-`poliwrath-neo-discovery-1st-edition-holo-9` · checked 2026-12-04 · Fanatics, Goldin
+`poliwrath-neo-discovery-1st-edition-holo-9` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/03ee6968-3a6f-43b4-8452-8b77122088bb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $3,840
-- **PSA 9**: 2 sales, newest 2026-06-29 at $525
-- **PSA 7**: 1 sale, newest 2023-10-06 at $39
-- **CGC 10**: 1 sale, newest 2023-08-25 at $282
+- **PSA 10**: 16 sales, newest 2026-11-15 at $3,840
+- **PSA 9**: 16 sales, newest 2026-11-21 at $282
+- **PSA 8**: 14 sales, newest 2026-12-06 at $219
+- **PSA 7**: 11 sales, newest 2026-12-02 at $150
+- **PSA 6**: 4 sales, newest 2026-11-15 at $76
+- **PSA 5**: 1 sale, newest 2026-10-19 at $145
+- **PSA 4**: 1 sale, newest 2026-06-10 at $81
+- **PSA 2**: 1 sale, newest 2026-10-23 at $75
+- **CGC 10**: 2 sales, newest 2026-07-01 at $513
+- **CGC 9.5**: 1 sale, newest 2026-03-20 at $185
+- **CGC 9**: 4 sales, newest 2026-08-30 at $194
+- **CGC 8.5**: 16 sales, newest 2026-11-25 at $115
+- **CGC 8**: 3 sales, newest 2026-09-22 at $196
+- **BGS 8.5**: 3 sales, newest 2026-11-11 at $163
+- **CGC 6**: 2 sales, newest 2026-10-24 at $80
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $119
+- **CGC Pristine 10**: 2 sales, newest 2026-09-15 at $6,000
+- **PSA 8.5**: 1 sale, newest 2026-09-17 at $236
 
 ## 2001 Pokémon Neo Discovery 1st Edition Scizor #10/75 Holo
 `scizor-neo-discovery-1st-edition-holo-10` · checked 2026-12-04 · Fanatics, Goldin

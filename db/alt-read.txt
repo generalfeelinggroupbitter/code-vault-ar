@@ -4797,3 +4797,5 @@ poliwrath-ex-unseen-forces-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 3 sale
 poliwrath-japanese-split-earth-1st-edition-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 44 from Alt; pop 27 grades
 poliwrath-japanese-split-earth-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 20 from Alt; pop 17 grades
 poliwrath-japanese-topsun-blue-back-62 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 13 from Alt; pop 9 grades
+poliwrath-japanese-vending-series-1-62 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 34 from Alt; pop 27 grades
+poliwrath-neo-discovery-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 96 from Alt; pop 32 grades
