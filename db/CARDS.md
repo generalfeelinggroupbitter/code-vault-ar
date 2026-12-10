@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 185057 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 185113 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23352,22 +23352,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-05-25 at $2,049
 
 ## 2002 Pokémon Japanese Wind from the Sea Lanturn #045 Holo (Unlimited)
-`lanturn-japanese-wind-from-the-sea-holo-45` · checked 2026-12-04 · eBay (3-year)
+`lanturn-japanese-wind-from-the-sea-holo-45` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/bdbcdab4-e2fc-479c-b889-649bb7b6c535/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-25 at $700
-- **PSA 9**: 2 sales, newest 2026-09-14 at $200
+- **PSA 10**: 12 sales, newest 2026-11-25 at $700
+- **PSA 9**: 6 sales, newest 2026-10-01 at $250
+- **PSA 8**: 1 sale, newest 2026-06-14 at $115
+- **PSA 7**: 2 sales, newest 2026-05-04 at $78
+- **CGC 8**: 3 sales, newest 2026-11-10 at $71
+- **CGC 7**: 1 sale, newest 2026-11-01 at $59
+- **CGC Authentic**: 1 sale, newest 2026-08-17 at $50
 
 ## 2002 Pokémon Japanese Wind from the Sea Lanturn #045 Holo 1st Edition
-`lanturn-japanese-wind-from-the-sea-1st-edition-holo-45` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`lanturn-japanese-wind-from-the-sea-1st-edition-holo-45` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/8cc9b3f4-92a6-4b09-a837-00d09a9e2e86/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-16 at $750
-- **PSA 9**: 2 sales, newest 2026-12-03 at $275
-- **PSA 8**: 2 sales, newest 2026-12-02 at $137
-- **PSA 5**: 1 sale, newest 2026-11-16 at $49
-- **CGC 10**: 1 sale, newest 2026-10-13 at $925
+- **PSA 10**: 15 sales, newest 2026-11-01 at $576
+- **PSA 9**: 12 sales, newest 2026-12-03 at $275
+- **PSA 8**: 7 sales, newest 2026-12-02 at $137
+- **PSA 6**: 1 sale, newest 2026-10-26 at $57
+- **PSA 5**: 1 sale, newest 2026-11-15 at $49
+- **PSA 1**: 1 sale, newest 2026-11-15 at $52
+- **CGC 10**: 1 sale, newest 2026-05-24 at $252
 - **CGC 9.5**: 1 sale, newest 2022-07-13 at $124
-- **CGC 7**: 1 sale, newest 2026-11-02 at $56
-- **CGC 7.5**: 1 sale, newest 2026-11-09 at $54
+- **CGC 9**: 1 sale, newest 2025-12-10 at $65
+- **CGC 8.5**: 3 sales, newest 2026-09-27 at $90
+- **CGC 8**: 3 sales, newest 2026-11-03 at $74
+- **CGC 7**: 1 sale, newest 2026-11-01 at $56
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $54
+- **CGC Pristine 10**: 4 sales, newest 2026-09-04 at $500
 
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) (Unlimited)
 `lugia-japanese-wind-from-the-sea-holo-90` · checked 2026-12-07 · eBay (3-year), Alt
