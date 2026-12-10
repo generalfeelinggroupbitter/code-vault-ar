@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 195754 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 196005 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34609,16 +34609,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-02 at $898
 
 ## 2006 Pokémon EX Holon Phantoms Mew #111 Holo
-`mew-ex-holon-phantoms-holo-111` · checked 2026-12-06 · Fanatics, eBay
+`mew-ex-holon-phantoms-holo-111` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/f3683760-67f9-43ea-a7a9-412e16d6b809/sold
 
-- **PSA 9**: 1 sale, newest 2026-01-22 at $575
-- **PSA 8**: 1 sale, newest 2025-12-11 at $255
-- **PSA 7**: 2 sales, newest 2026-11-30 at $540
-- **PSA 6**: 1 sale, newest 2026-11-30 at $360
-- **CGC 10**: 1 sale, newest 2026-11-30 at $3,720
-- **CGC 9**: 1 sale, newest 2022-08-17 at $129
-- **CGC 8.5**: 1 sale, newest 2026-06-24 at $562
-- **CGC 7.5**: 1 sale, newest 2026-04-15 at $194
+- **PSA 10**: 5 sales, newest 2026-11-01 at $45,600
+- **PSA 9**: 12 sales, newest 2026-12-06 at $5,208
+- **PSA 8**: 13 sales, newest 2026-12-03 at $951
+- **PSA 7**: 13 sales, newest 2026-12-06 at $485
+- **PSA 6**: 11 sales, newest 2026-11-29 at $360
+- **PSA 5**: 6 sales, newest 2026-11-20 at $205
+- **PSA 4**: 2 sales, newest 2026-11-08 at $600
+- **PSA 1**: 2 sales, newest 2026-12-05 at $225
+- **CGC 10**: 9 sales, newest 2026-11-29 at $3,720
+- **CGC 9.5**: 3 sales, newest 2026-10-11 at $3,120
+- **CGC 9**: 10 sales, newest 2026-11-25 at $695
+- **CGC 8.5**: 13 sales, newest 2026-11-19 at $580
+- **CGC 8**: 5 sales, newest 2026-09-23 at $570
+- **CGC 7**: 2 sales, newest 2026-10-02 at $549
+- **BGS 9.5**: 1 sale, newest 2026-11-11 at $3,499
+- **BGS 9**: 5 sales, newest 2026-11-26 at $2,280
+- **BGS 8.5**: 2 sales, newest 2026-11-24 at $690
+- **BGS 8**: 1 sale, newest 2026-11-16 at $630
+- **BGS 5**: 1 sale, newest 2026-11-19 at $120
+- **CGC 5.5**: 1 sale, newest 2026-10-26 at $473
+- **CGC 6.5**: 1 sale, newest 2026-07-29 at $210
+- **CGC 7.5**: 3 sales, newest 2026-10-18 at $649
+- **CGC Authentic**: 2 sales, newest 2026-11-29 at $252
+- **PSA 8.5**: 4 sales, newest 2026-12-03 at $1,375
 
 ## 2006 Pokémon EX Holon Phantoms Mew ex #100 Holo
 `mew-ex-ex-holon-phantoms-holo-100` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/432aec6b-9982-4347-8c98-17db8a54ac38/sold
@@ -35709,17 +35725,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $2,499
 
 ## 2006 Pokémon EX Legend Maker Mew #10 Holo
-`mew-ex-legend-maker-holo-10` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`mew-ex-legend-maker-holo-10` · checked 2026-12-10 · eBay, Fanatics, Heritage, https://alt.xyz/itm/006cd385-d103-49ad-ac5e-0c87dcee9dd1/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-05 at $3,000
-- **PSA 8**: 8 sales, newest 2026-11-08 at $760
-- **PSA 7**: 4 sales, newest 2026-12-02 at $440
-- **PSA 6**: 2 sales, newest 2026-11-05 at $300
-- **PSA 5**: 2 sales, newest 2026-12-04 at $232
-- **PSA 3**: 1 sale, newest 2026-04-18 at $68
-- **PSA 1**: 1 sale, newest 2026-10-10 at $350
-- **CGC 10**: 1 sale, newest 2025-03-24 at $275
-- **CGC 8.5**: 1 sale, newest 2026-06-10 at $264
+- **PSA 10**: 6 sales, newest 2026-11-29 at $33,600
+- **PSA 9**: 15 sales, newest 2026-11-19 at $1,325
+- **PSA 8**: 18 sales, newest 2026-12-02 at $470
+- **PSA 7**: 16 sales, newest 2026-12-02 at $440
+- **PSA 6**: 16 sales, newest 2026-11-12 at $350
+- **PSA 5**: 6 sales, newest 2026-12-04 at $233
+- **PSA 4**: 2 sales, newest 2026-10-03 at $144
+- **PSA 3**: 2 sales, newest 2026-04-18 at $68
+- **PSA 1**: 6 sales, newest 2026-10-17 at $280
+- **CGC 10**: 17 sales, newest 2026-12-08 at $1,999
+- **CGC 9.5**: 3 sales, newest 2026-10-09 at $1,000
+- **CGC 9**: 11 sales, newest 2026-11-05 at $510
+- **CGC 8.5**: 11 sales, newest 2026-10-18 at $288
+- **CGC 8**: 3 sales, newest 2026-10-11 at $350
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $3,850
+- **BGS 9**: 5 sales, newest 2026-11-26 at $550
+- **BGS 8.5**: 1 sale, newest 2026-08-09 at $312
+- **BGS 8**: 3 sales, newest 2026-11-30 at $285
+- **BGS 7.5**: 1 sale, newest 2026-03-29 at $123
+- **CGC 3**: 1 sale, newest 2026-09-06 at $58
+- **CGC 3.5**: 1 sale, newest 2026-10-10 at $17
+- **CGC 4**: 1 sale, newest 2026-07-17 at $105
+- **CGC 5**: 1 sale, newest 2026-03-05 at $90
+- **CGC 6**: 1 sale, newest 2026-02-01 at $74
+- **CGC 6.5**: 2 sales, newest 2026-10-06 at $250
+- **CGC 7.5**: 2 sales, newest 2026-10-20 at $348
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $98
 
 ## 2006 Pokémon EX Legend Maker Mew #10 Reverse Holo
 `mew-ex-legend-maker-reverse-holo-10` · checked 2026-12-06 · eBay, Fanatics, Heritage

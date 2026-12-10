@@ -4587,3 +4587,5 @@ metapod-legendary-collection-reverse-holo-54 | ONEREAD-DONE | 2026-12-10 | repla
 mew-ar-japanese-vstar-universe-183 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 202 from Alt; pop 33 grades
 mew-ex-ex-holon-phantoms-holo-100 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 215 from Alt; pop 50 grades
 mew-ex-ex-legend-maker-holo-88 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 146 from Alt; pop 33 grades
+mew-ex-holon-phantoms-holo-111 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 125 from Alt; pop 39 grades
+mew-ex-legend-maker-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 151 from Alt; pop 40 grades
