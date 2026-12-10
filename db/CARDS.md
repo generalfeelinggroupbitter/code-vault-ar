@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 222820 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 222896 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35691,9 +35691,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-18 at $300
 
 ## 2005 Pokémon EX Unseen Forces Slowbro #13 Reverse Holo
-`slowbro-ex-unseen-forces-reverse-holo-13` · checked 2026-12-06 · Fanatics
+`slowbro-ex-unseen-forces-reverse-holo-13` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/bf9e853c-aafd-4d30-8b61-be303c1f7f26/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,480
+- **PSA 10**: 14 sales, newest 2026-11-29 at $3,720
+- **PSA 9**: 9 sales, newest 2026-11-01 at $780
+- **PSA 8**: 8 sales, newest 2026-11-15 at $455
+- **PSA 7**: 6 sales, newest 2026-12-09 at $191
+- **PSA 6**: 3 sales, newest 2026-07-05 at $60
+- **PSA 4**: 1 sale, newest 2026-10-26 at $130
+- **PSA 1**: 3 sales, newest 2026-11-18 at $118
+- **CGC 10**: 5 sales, newest 2026-10-21 at $1,362
+- **CGC 9.5**: 2 sales, newest 2026-03-09 at $150
+- **CGC 9**: 1 sale, newest 2026-08-19 at $225
+- **CGC 8.5**: 1 sale, newest 2026-05-18 at $100
+- **BGS 9.5**: 1 sale, newest 2026-12-03 at $725
+- **CGC Pristine 10**: 2 sales, newest 2026-01-27 at $664
 
 ## 2005 Pokémon EX Unseen Forces Slowking #14 Holo
 `slowking-ex-unseen-forces-holo-14` · checked 2026-12-06 · Fanatics
@@ -41577,9 +41589,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-09-27 at $19
 
 ## 2007 Pokémon EX Power Keepers Slakoth #63 Reverse Holo
-`slakoth-ex-power-keepers-reverse-holo-63` · checked 2026-12-08 · eBay
+`slakoth-ex-power-keepers-reverse-holo-63` · checked 2026-12-11 · eBay, https://alt.xyz/itm/92823f19-4195-45b3-8764-2e48ef13a0ea/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-03 at $120
+- **PSA 10**: 3 sales, newest 2026-10-31 at $3,850
+- **PSA 9**: 8 sales, newest 2026-09-23 at $200
+- **PSA 8**: 4 sales, newest 2026-11-03 at $110
+- **PSA 6**: 1 sale, newest 2026-09-30 at $43
+- **PSA 1**: 1 sale, newest 2026-02-20 at $50
+- **CGC 10**: 2 sales, newest 2026-02-07 at $75
+- **CGC 9**: 2 sales, newest 2026-04-12 at $37
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $588
 
 ## 2007 Pokémon EX Power Keepers Snorunt #64 Reverse Holo
 `snorunt-ex-power-keepers-reverse-holo-64` · checked 2026-12-08 · Fanatics
