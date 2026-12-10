@@ -5099,3 +5099,5 @@ staryu-skyridge-reverse-holo-103 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales 
 steelix-aquapolis-holo-h23 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 98 from Alt; pop 39 grades
 steelix-ex-ex-unseen-forces-holo-109 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 84 from Alt; pop 36 grades
 steelix-japanese-mysterious-mountains-holo-74 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 40 from Alt; pop 17 grades
+steelix-japanese-neo-genesis-holo-208 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 170 from Alt; pop 41 grades
+steelix-japanese-wind-from-the-sea-1st-edition-holo-73 | ONEREAD-DONE | 2026-12-11 | replaced 20 sales of the last 12 months with 44 from Alt; pop 26 grades
