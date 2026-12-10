@@ -4247,3 +4247,5 @@ hisuian-zoroark-vstar-sar-japanese-vstar-universe-234 | ONEREAD-DONE | 2026-12-1
 hitmonchan-aquapolis-reverse-holo-81 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 16 from Alt; pop 19 grades
 hitmonchan-ex-ex-ruby-sapphire-holo-98 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 168 from Alt; pop 44 grades
 hitmonchan-japanese-topsun-blue-back-107 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 20 from Alt; pop 22 grades
+hitmonchan-japanese-vending-series-2-107 | ONEREAD-DONE | 2026-12-10 | replaced 41 sales of the last 12 months with 42 from Alt; pop 21 grades
+hitmonlee-ex-unseen-forces-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 1 from Alt; pop 4 grades

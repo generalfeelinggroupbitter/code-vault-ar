@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 176455 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 176454 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6646,11 +6646,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-23 at $26
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Hitmonchan #107
-`hitmonchan-japanese-vending-series-2-107` · checked 2026-12-04 · Goldin, eBay, eBay (3-year)
+`hitmonchan-japanese-vending-series-2-107` · checked 2026-12-10 · Goldin, eBay, eBay (3-year), https://alt.xyz/itm/74a1228a-d25c-44c5-bb8e-ba18bf369572/sold
 
-- **PSA 10**: 27 sales, newest 2026-11-27 at $1,125
-- **PSA 9**: 11 sales, newest 2026-10-09 at $380
-- **PSA 8**: 4 sales, newest 2026-10-18 at $132
+- **PSA 10**: 16 sales, newest 2026-11-27 at $1,125
+- **PSA 9**: 17 sales, newest 2026-12-03 at $225
+- **PSA 8**: 4 sales, newest 2026-10-18 at $133
+- **CGC 10**: 1 sale, newest 2026-05-03 at $20
+- **CGC 8**: 1 sale, newest 2026-10-17 at $8
+- **BGS 10**: 1 sale, newest 2026-08-02 at $1,095
+- **BGS 9.5**: 1 sale, newest 2026-04-19 at $133
+- **CGC 6.5**: 1 sale, newest 2026-08-27 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $77
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Jynx #124
 `jynx-japanese-vending-series-2-124` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -29895,11 +29901,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-30 at $1,000
 
 ## 2005 Pokémon EX Unseen Forces Hitmonlee #25 Reverse Holo
-`hitmonlee-ex-unseen-forces-reverse-holo-25` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`hitmonlee-ex-unseen-forces-reverse-holo-25` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/e4486c29-2609-4985-9659-e5e38436afb3/sold
 
-- **PSA 10**: 2 sales, newest 2025-12-19 at $650
-- **PSA 9**: 1 sale, newest 2026-11-23 at $384
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $162
+- **PSA 10**: 1 sale, newest 2023-09-13 at $75
+- **BGS 8.5**: 1 sale, newest 2026-09-18 at $170
 
 ## 2005 Pokémon EX Unseen Forces Hitmontop #26 Reverse Holo
 `hitmontop-ex-unseen-forces-reverse-holo-26` · checked 2026-12-06 · eBay, Goldin, Heritage
