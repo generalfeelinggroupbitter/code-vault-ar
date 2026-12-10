@@ -5047,3 +5047,5 @@ slowking-japanese-southern-islands-tropical-island-holo | ONEREAD-DONE | 2026-12
 slowking-japanese-wind-from-the-sea-1st-edition-52 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 11 from Alt; pop 14 grades
 slowking-japanese-wind-from-the-sea-1st-edition-holo-53 | ONEREAD-DONE | 2026-12-11 | replaced 30 sales of the last 12 months with 57 from Alt; pop 27 grades
 slowking-japanese-wind-from-the-sea-52 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 3 from Alt; pop 10 grades
+slowking-japanese-wind-from-the-sea-holo-53 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 33 from Alt; pop 20 grades
+slowpoke-ex-delta-species-reverse-holo-83 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 61 from Alt; pop 21 grades

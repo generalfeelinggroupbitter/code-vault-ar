@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 223389 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 223476 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25450,9 +25450,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-08 at $55
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowking #053 Holo (Unlimited)
-`slowking-japanese-wind-from-the-sea-holo-53` · checked 2026-12-04 · eBay (3-year)
+`slowking-japanese-wind-from-the-sea-holo-53` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/caae24a0-adfa-45c3-81fd-525270ef715f/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-14 at $4,400
+- **PSA 10**: 11 sales, newest 2026-11-14 at $4,400
+- **PSA 9**: 9 sales, newest 2026-12-01 at $800
+- **PSA 8**: 4 sales, newest 2026-11-27 at $510
+- **PSA 7**: 2 sales, newest 2026-11-20 at $231
+- **PSA 6**: 3 sales, newest 2026-08-12 at $196
+- **PSA 5**: 1 sale, newest 2026-03-04 at $125
+- **CGC 6**: 1 sale, newest 2026-01-04 at $49
+- **CGC 6.5**: 1 sale, newest 2026-05-03 at $115
+- **CGC 7.5**: 1 sale, newest 2026-01-11 at $65
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowking #053 Holo 1st Edition
 `slowking-japanese-wind-from-the-sea-1st-edition-holo-53` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/6633567d-7de6-4bb4-aff4-97b9370eee12/sold
@@ -33945,10 +33953,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-30 at $125
 
 ## 2005 Pokémon EX Delta Species Slowpoke #83 Reverse Holo
-`slowpoke-ex-delta-species-reverse-holo-83` · checked 2026-12-06 · eBay
+`slowpoke-ex-delta-species-reverse-holo-83` · checked 2026-12-11 · eBay, https://alt.xyz/itm/d041492b-26de-4152-8346-9cca67931386/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $5,040
-- **PSA 9**: 1 sale, newest 2025-12-28 at $63
+- **PSA 10**: 15 sales, newest 2026-11-18 at $9,500
+- **PSA 9**: 15 sales, newest 2026-10-19 at $1,131
+- **PSA 8**: 5 sales, newest 2026-10-12 at $500
+- **PSA 7**: 5 sales, newest 2026-09-18 at $60
+- **PSA 4**: 1 sale, newest 2026-07-28 at $37
+- **PSA 1**: 1 sale, newest 2026-07-25 at $125
+- **CGC 10**: 7 sales, newest 2026-10-05 at $750
+- **CGC 9.5**: 1 sale, newest 2026-04-29 at $200
+- **CGC 9**: 6 sales, newest 2026-11-29 at $197
+- **CGC 8.5**: 1 sale, newest 2026-02-21 at $52
+- **CGC 8**: 1 sale, newest 2025-12-28 at $32
+- **CGC 7**: 2 sales, newest 2026-10-12 at $89
+- **BGS 9**: 1 sale, newest 2026-09-03 at $163
 
 ## 2005 Pokémon EX Delta Species Snow-cloud Castform #29 Reverse Holo
 `snow-cloud-castform-ex-delta-species-reverse-holo-29` · checked 2026-12-06 · eBay
