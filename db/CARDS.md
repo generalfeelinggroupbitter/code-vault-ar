@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 188157 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 188298 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6558,12 +6558,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-10 at $82
 
 ## 1998 Pokémon Japanese Vending Series 1 Lickitung #108
-`lickitung-japanese-vending-series-1-108` · checked 2026-12-04 · Fanatics, eBay (3-year)
+`lickitung-japanese-vending-series-1-108` · checked 2026-12-10 · Fanatics, eBay (3-year), https://alt.xyz/itm/2e76a25a-7ed9-46fb-8eeb-d74848f44d26/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-04 at $7,388
-- **PSA 9**: 1 sale, newest 2026-10-25 at $1,100
-- **CGC 10**: 1 sale, newest 2026-11-16 at $132
-- **CGC 5.5**: 2 sales, newest 2026-11-03 at $25
+- **CGC 10**: 7 sales, newest 2026-11-15 at $132
+- **CGC 9.5**: 4 sales, newest 2026-05-04 at $89
+- **CGC 9**: 6 sales, newest 2026-11-11 at $121
+- **CGC 8.5**: 1 sale, newest 2026-01-04 at $30
+- **CGC 8**: 3 sales, newest 2026-11-22 at $36
+- **CGC 3.5**: 1 sale, newest 2026-08-09 at $11
+- **CGC 4.5**: 2 sales, newest 2026-12-07 at $30
+- **CGC 5.5**: 2 sales, newest 2026-11-02 at $25
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $938
 
 ## 1998 Pokémon Japanese Vending Series 1 Mewtwo #150
 `mewtwo-japanese-vending-series-1-150` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
@@ -18441,17 +18447,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 4 sales, newest 2026-07-13 at $66
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Arcanine #59 Holo
-`light-arcanine-japanese-neo-destiny-holo-59` · checked 2026-12-05 · -
+`light-arcanine-japanese-neo-destiny-holo-59` · checked 2026-12-10 · https://alt.xyz/itm/f316c6f7-e7a2-4746-bbd3-af406f1897a0/sold
 
-- **PSA 10**: 10 sales, newest 2026-10-30 at $1,850
-- **PSA 9**: 13 sales, newest 2026-09-30 at $440
-- **PSA 8**: 5 sales, newest 2026-10-14 at $299
-- **PSA 7**: 1 sale, newest 2025-12-09 at $85
-- **CGC 10**: 1 sale, newest 2026-03-02 at $384
-- **CGC 9.5**: 1 sale, newest 2025-06-30 at $84
-- **CGC 9**: 4 sales, newest 2026-09-16 at $250
-- **CGC 8.5**: 2 sales, newest 2026-09-07 at $162
-- **CGC Authentic**: 1 sale, newest 2026-11-16 at $108
+- **PSA 10**: 21 sales, newest 2026-11-29 at $1,560
+- **PSA 9**: 19 sales, newest 2026-12-06 at $362
+- **PSA 8**: 15 sales, newest 2026-12-06 at $299
+- **PSA 7**: 13 sales, newest 2026-10-06 at $200
+- **PSA 6**: 9 sales, newest 2026-11-22 at $264
+- **PSA 5**: 2 sales, newest 2026-10-31 at $130
+- **PSA 4**: 3 sales, newest 2026-09-30 at $87
+- **PSA 3**: 1 sale, newest 2026-02-01 at $51
+- **PSA 1**: 9 sales, newest 2026-10-25 at $120
+- **CGC 10**: 11 sales, newest 2026-11-30 at $480
+- **CGC 9.5**: 3 sales, newest 2026-11-10 at $265
+- **CGC 9**: 17 sales, newest 2026-11-16 at $200
+- **CGC 8.5**: 8 sales, newest 2026-12-06 at $189
+- **CGC 8**: 4 sales, newest 2026-09-04 at $126
+- **CGC 7**: 2 sales, newest 2026-11-08 at $106
+- **BGS 9.5**: 1 sale, newest 2026-11-08 at $630
+- **BGS 9**: 5 sales, newest 2026-10-06 at $375
+- **BGS 8.5**: 2 sales, newest 2026-11-15 at $264
+- **CGC 4.5**: 2 sales, newest 2026-07-01 at $52
+- **CGC 6.5**: 2 sales, newest 2026-11-12 at $85
+- **CGC 7.5**: 4 sales, newest 2026-11-29 at $150
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $108
+- **CGC Pristine 10**: 2 sales, newest 2026-10-02 at $1,776
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Light Azumarill #184 Holo
 `light-azumarill-japanese-neo-destiny-holo-184` · checked 2026-12-05 · -

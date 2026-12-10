@@ -4448,3 +4448,5 @@ ledian-japanese-split-earth-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 3 sale
 ledian-skyridge-holo-h14 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 78 from Alt; pop 31 grades
 lickilicky-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 12 from Alt; pop 5 grades
 lickitung-japanese-southern-islands-108 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 95 from Alt; pop 33 grades
+lickitung-japanese-vending-series-1-108 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 29 from Alt; pop 15 grades
+light-arcanine-japanese-neo-destiny-holo-59 | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 141 from Alt; pop 44 grades
