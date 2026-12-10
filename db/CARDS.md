@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207829 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207935 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22203,10 +22203,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-05-31 at $26
 
 ## 2002 Pokémon Aquapolis Reverse Holo Psyduck #104/165
-`psyduck-aquapolis-reverse-holo-104` · checked 2026-12-04 · Fanatics, Goldin
+`psyduck-aquapolis-reverse-holo-104` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/2ff3689c-7df7-4c2f-abe2-b1d4797628a6/sold
 
-- **PSA 5**: 1 sale, newest 2026-11-30 at $1,380
-- **PSA 4**: 1 sale, newest 2023-12-15 at $15
+- **PSA 9**: 3 sales, newest 2026-08-31 at $6,999
+- **PSA 8**: 9 sales, newest 2026-11-15 at $6,000
+- **PSA 7**: 16 sales, newest 2026-11-08 at $3,255
+- **PSA 6**: 14 sales, newest 2026-12-02 at $1,785
+- **PSA 5**: 9 sales, newest 2026-12-03 at $2,000
+- **PSA 4**: 3 sales, newest 2026-09-12 at $1,400
+- **PSA 2**: 2 sales, newest 2026-12-01 at $665
+- **CGC 10**: 1 sale, newest 2026-03-08 at $4,200
+- **CGC 9**: 2 sales, newest 2026-10-13 at $8,500
+- **CGC 8.5**: 1 sale, newest 2026-07-19 at $2,760
+- **CGC 8**: 1 sale, newest 2026-01-11 at $660
+- **BGS 9**: 1 sale, newest 2026-12-02 at $4,283
+- **BGS 8.5**: 3 sales, newest 2026-11-05 at $2,880
+- **BGS 8**: 2 sales, newest 2026-12-02 at $1,525
+- **BGS 2.5**: 1 sale, newest 2026-09-17 at $645
+- **BGS 7**: 1 sale, newest 2026-02-22 at $877
+- **BGS 7.5**: 1 sale, newest 2026-10-26 at $1,925
+- **CGC 5.5**: 2 sales, newest 2026-12-02 at $899
+- **CGC 7.5**: 1 sale, newest 2026-01-18 at $528
+- **CGC Pristine 10**: 1 sale, newest 2026-10-22 at $58,800
 
 ## 2002 Pokémon Aquapolis Reverse Holo Pupitar #56/165
 `pupitar-aquapolis-reverse-holo-56` · checked 2026-12-04 · Fanatics
@@ -39259,9 +39277,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-01 at $28
 
 ## 2007 Pokémon EX Power Keepers Psychic Energy #107 Holo
-`psychic-energy-ex-power-keepers-holo-107` · checked 2026-12-08 · eBay
+`psychic-energy-ex-power-keepers-holo-107` · checked 2026-12-10 · eBay, https://alt.xyz/itm/f59012a3-4b89-4521-92b9-e54b04953d23/sold
 
-- **CGC 10**: 1 sale, newest 2026-08-04 at $60
+- **PSA 10**: 2 sales, newest 2026-05-05 at $100
+- **PSA 9**: 10 sales, newest 2026-10-05 at $75
+- **PSA 8**: 8 sales, newest 2026-11-05 at $11
+- **PSA 7**: 3 sales, newest 2026-08-13 at $9
+- **PSA 6**: 2 sales, newest 2026-05-18 at $2
+- **PSA 5**: 1 sale, newest 2026-05-13 at $9
+- **CGC 10**: 3 sales, newest 2026-08-04 at $60
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $12
+- **CGC 8**: 2 sales, newest 2026-10-14 at $10
+- **CGC 5.5**: 1 sale, newest 2026-01-18 at $22
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $8
 
 ## 2007 Pokémon EX Power Keepers Raichu #12 Holo
 `raichu-ex-power-keepers-holo-12` · checked 2026-12-08 · eBay

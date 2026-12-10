@@ -4815,3 +4815,5 @@ porygon2-japanese-neo-revelation-holo-233 | ONEREAD-DONE | 2026-12-10 | replaced
 primeape-japanese-southern-islands-57 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 83 from Alt; pop 29 grades
 primeape-japanese-topsun-blue-back-57 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 17 from Alt; pop 10 grades
 probopass-japanese-diamond-pearl-temple-of-anger-holo-350 | ONEREAD-DONE | 2026-12-10 | replaced 19 sales of the last 12 months with 4 from Alt; pop 5 grades
+psychic-energy-ex-power-keepers-holo-107 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 35 from Alt; pop 22 grades
+psyduck-aquapolis-reverse-holo-104 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 73 from Alt; pop 37 grades
