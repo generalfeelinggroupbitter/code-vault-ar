@@ -4573,3 +4573,5 @@ meowth-japanese-topsun-green-back-52 | ONEREAD-DONE | 2026-12-10 | replaced 1 sa
 meowth-legendary-collection-reverse-holo-53 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 136 from Alt; pop 37 grades
 mesprit-japanese-diamond-pearl-secret-of-the-lakes-holo-520 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 13 from Alt; pop 9 grades
 mesprit-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 48 sales of the last 12 months with 37 from Alt; pop 10 grades
+metagross-ex-delta-species-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 94 from Alt; pop 32 grades
+metagross-ex-delta-species-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 91 from Alt; pop 30 grades
