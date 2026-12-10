@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178062 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178119 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18592,10 +18592,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-09 at $306
 
 ## 2001 Pokémon Japanese The Town on No Map Houndoom #019 1st Edition
-`houndoom-japanese-the-town-on-no-map-1st-edition-19` · checked 2026-12-04 · Fanatics Collect
+`houndoom-japanese-the-town-on-no-map-1st-edition-19` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/fbd8d7e4-051e-49f4-b6c6-70e875a42984/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-09 at $91
-- **CGC 8.5**: 1 sale, newest 2026-11-26 at $55
+- **PSA 10**: 15 sales, newest 2026-11-21 at $406
+- **PSA 9**: 8 sales, newest 2026-11-20 at $118
+- **PSA 8**: 4 sales, newest 2026-10-20 at $70
+- **PSA 7**: 1 sale, newest 2026-07-26 at $35
+- **PSA 5**: 1 sale, newest 2026-06-07 at $32
+- **CGC 9**: 1 sale, newest 2026-12-04 at $40
+- **CGC 8.5**: 2 sales, newest 2026-11-26 at $54
 
 ## 2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo (Unlimited)
 `houndoom-japanese-the-town-on-no-map-holo-71` · checked 2026-12-04 · eBay (3-year)
@@ -18605,16 +18610,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $800
 
 ## 2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo 1st Edition
-`houndoom-japanese-the-town-on-no-map-1st-edition-holo-71` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`houndoom-japanese-the-town-on-no-map-1st-edition-holo-71` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/4ba794ff-d550-4bf5-96eb-f1af254f4777/sold
 
-- **PSA 10**: 35 sales, newest 2026-11-26 at $4,920
-- **PSA 9**: 6 sales, newest 2026-11-29 at $1,100
-- **PSA 8**: 2 sales, newest 2026-11-25 at $760
-- **PSA 7**: 1 sale, newest 2026-11-29 at $880
-- **PSA 6**: 1 sale, newest 2026-11-29 at $800
-- **PSA 5**: 1 sale, newest 2026-10-26 at $450
+- **PSA 10**: 23 sales, newest 2026-11-26 at $4,920
+- **PSA 9**: 12 sales, newest 2026-12-05 at $1,118
+- **PSA 8**: 12 sales, newest 2026-12-07 at $1,100
+- **PSA 7**: 6 sales, newest 2026-11-29 at $880
+- **PSA 6**: 2 sales, newest 2026-11-29 at $800
+- **PSA 5**: 3 sales, newest 2026-11-21 at $475
+- **PSA 3**: 1 sale, newest 2026-01-22 at $159
+- **PSA 1**: 3 sales, newest 2026-09-27 at $305
+- **CGC 10**: 1 sale, newest 2026-04-19 at $2,800
+- **CGC 9**: 1 sale, newest 2026-02-26 at $590
 - **CGC 8.5**: 1 sale, newest 2022-05-10 at $104
-- **BGS 9.5**: 1 sale, newest 2026-03-30 at $1,600
+- **CGC 8**: 3 sales, newest 2026-11-17 at $1,000
+- **CGC 7**: 1 sale, newest 2026-04-10 at $256
+- **BGS 9.5**: 2 sales, newest 2026-05-20 at $1,283
+- **CGC 5**: 1 sale, newest 2026-07-20 at $400
+- **CGC 5.5**: 1 sale, newest 2026-01-28 at $204
+- **CGC Pristine 10**: 2 sales, newest 2026-11-14 at $7,500
 
 ## 2001 Pokémon Japanese The Town on No Map Hypno #042 Holo (Unlimited)
 `hypno-japanese-the-town-on-no-map-holo-42` · checked 2026-12-04 · eBay (3-year)
