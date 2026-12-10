@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 185687 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 185804 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29699,10 +29699,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-16 at $1,410
 
 ## 2005 Pokémon EX Delta Species Larvitar #73 Reverse Holo
-`larvitar-ex-delta-species-reverse-holo-73` · checked 2026-12-06 · eBay
+`larvitar-ex-delta-species-reverse-holo-73` · checked 2026-12-10 · eBay, https://alt.xyz/itm/079e8c52-4318-4d82-984a-a29305bb0add/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-26 at $1,500
-- **PSA 8**: 4 sales, newest 2026-08-27 at $136
+- **PSA 10**: 14 sales, newest 2026-11-26 at $7,500
+- **PSA 9**: 13 sales, newest 2026-11-08 at $525
+- **PSA 8**: 16 sales, newest 2026-11-15 at $355
+- **PSA 7**: 8 sales, newest 2026-10-19 at $240
+- **PSA 6**: 4 sales, newest 2026-11-25 at $66
+- **PSA 5**: 2 sales, newest 2026-12-03 at $38
+- **PSA 1**: 1 sale, newest 2026-11-03 at $110
+- **CGC 10**: 4 sales, newest 2026-09-22 at $425
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $216
+- **CGC 9**: 8 sales, newest 2026-10-13 at $145
+- **CGC 8.5**: 4 sales, newest 2026-10-14 at $100
+- **CGC 8**: 1 sale, newest 2026-10-18 at $114
+- **CGC 7**: 2 sales, newest 2026-11-22 at $44
+- **CGC Pristine 10**: 1 sale, newest 2026-10-15 at $3,215
 
 ## 2005 Pokémon EX Delta Species Latias #8 Holo
 `latias-ex-delta-species-holo-8` · checked 2026-12-06 · eBay
@@ -30463,9 +30475,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $4,440
 
 ## 2005 Pokémon EX Emerald Larvitar #52 Reverse Holo
-`larvitar-ex-emerald-reverse-holo-52` · checked 2026-12-08 · eBay
+`larvitar-ex-emerald-reverse-holo-52` · checked 2026-12-10 · eBay, https://alt.xyz/itm/847c7441-245e-4002-8ffb-9323e9318542/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-10 at $100
+- **PSA 10**: 1 sale, newest 2026-09-13 at $7,800
+- **PSA 9**: 10 sales, newest 2026-08-02 at $230
+- **PSA 8**: 13 sales, newest 2026-11-22 at $208
+- **PSA 7**: 3 sales, newest 2026-12-05 at $167
+- **PSA 6**: 3 sales, newest 2026-11-02 at $170
+- **CGC 10**: 6 sales, newest 2026-06-21 at $264
+- **CGC 9**: 2 sales, newest 2026-10-06 at $220
+- **CGC 8.5**: 2 sales, newest 2026-09-21 at $120
+- **CGC 7**: 1 sale, newest 2026-11-11 at $50
+- **CGC 4**: 1 sale, newest 2026-11-22 at $16
+- **CGC 4.5**: 1 sale, newest 2026-04-06 at $30
+- **CGC 5.5**: 1 sale, newest 2026-11-05 at $145
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $13
 
 ## 2005 Pokémon EX Emerald Luvdisc #53 Reverse Holo
 `luvdisc-ex-emerald-reverse-holo-53` · checked 2026-12-08 · Fanatics

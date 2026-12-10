@@ -4416,3 +4416,5 @@ lapras-ex-legend-maker-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 7 s
 lapras-japanese-southern-islands-131 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 99 from Alt; pop 33 grades
 lapras-japanese-vending-series-2-131 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 67 from Alt; pop 27 grades
 lapras-v-shining-fates-shiny-vault-sv110 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 96 from Alt; pop 29 grades
+larvitar-ex-delta-species-reverse-holo-73 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 78 from Alt; pop 25 grades
+larvitar-ex-emerald-reverse-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 45 from Alt; pop 26 grades
