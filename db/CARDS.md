@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 184892 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 184994 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21010,12 +21010,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-09-25 at $3,500
 
 ## 2002 Pokémon Aquapolis Holo Lanturn #H15/165
-`lanturn-aquapolis-holo-h15` · checked 2026-12-04 · Fanatics, Goldin
+`lanturn-aquapolis-holo-h15` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/4ad7b3af-b15d-40fe-8456-d49dd0fdb085/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $4,880
-- **PSA 9**: 2 sales, newest 2026-03-02 at $189
-- **PSA 7**: 1 sale, newest 2023-12-22 at $28
-- **PSA 6**: 1 sale, newest 2023-12-22 at $20
+- **PSA 10**: 14 sales, newest 2026-12-03 at $4,680
+- **PSA 9**: 17 sales, newest 2026-11-27 at $750
+- **PSA 8**: 16 sales, newest 2026-10-27 at $432
+- **PSA 7**: 6 sales, newest 2026-10-11 at $280
+- **PSA 6**: 9 sales, newest 2026-10-25 at $98
+- **PSA 5**: 3 sales, newest 2026-09-28 at $90
+- **PSA 4**: 1 sale, newest 2026-11-22 at $75
+- **PSA 2**: 1 sale, newest 2026-03-20 at $66
+- **PSA 1**: 1 sale, newest 2026-08-31 at $150
+- **CGC 10**: 1 sale, newest 2026-09-30 at $999
+- **CGC 9**: 6 sales, newest 2026-10-27 at $500
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $144
+- **CGC 8**: 3 sales, newest 2026-09-24 at $170
+- **BGS 9**: 2 sales, newest 2026-11-09 at $355
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $260
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $96
+- **CGC Pristine 10**: 1 sale, newest 2026-10-06 at $7,500
 
 ## 2002 Pokémon Aquapolis Holo Magneton #H16/165
 `magneton-aquapolis-holo-h16` · checked 2026-12-04 · Fanatics, Goldin
@@ -34084,11 +34097,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-17 at $445
 
 ## 2006 Pokémon EX Legend Maker Lanturn #19 Reverse Holo
-`lanturn-ex-legend-maker-reverse-holo-19` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`lanturn-ex-legend-maker-reverse-holo-19` · checked 2026-12-10 · eBay, Fanatics, Heritage, https://alt.xyz/itm/73725ed6-4a02-4905-9459-8f1bcbff61ca/sold
 
-- **PSA 7**: 1 sale, newest 2026-06-07 at $56
+- **PSA 10**: 1 sale, newest 2026-11-29 at $68,930
+- **PSA 9**: 2 sales, newest 2026-11-04 at $731
+- **PSA 8**: 1 sale, newest 2026-03-25 at $55
+- **PSA 7**: 7 sales, newest 2026-11-22 at $52
+- **PSA 6**: 1 sale, newest 2026-04-21 at $55
+- **PSA 5**: 2 sales, newest 2026-06-14 at $34
+- **CGC 10**: 1 sale, newest 2026-09-23 at $499
 - **CGC 9.5**: 1 sale, newest 2026-12-04 at $279
-- **CGC 8**: 1 sale, newest 2026-10-05 at $95
+- **CGC 9**: 5 sales, newest 2026-10-26 at $250
+- **CGC 8**: 3 sales, newest 2026-10-05 at $95
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $66
+- **CGC Pristine 10**: 2 sales, newest 2026-09-06 at $2,160
 
 ## 2006 Pokémon EX Legend Maker Lapras #8 Holo
 `lapras-ex-legend-maker-holo-8` · checked 2026-12-06 · eBay, Heritage
