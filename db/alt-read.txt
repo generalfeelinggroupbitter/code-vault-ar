@@ -5049,3 +5049,5 @@ slowking-japanese-wind-from-the-sea-1st-edition-holo-53 | ONEREAD-DONE | 2026-12
 slowking-japanese-wind-from-the-sea-52 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 3 from Alt; pop 10 grades
 slowking-japanese-wind-from-the-sea-holo-53 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 33 from Alt; pop 20 grades
 slowpoke-ex-delta-species-reverse-holo-83 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 61 from Alt; pop 21 grades
+slowpoke-ex-unseen-forces-reverse-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 49 from Alt; pop 22 grades
+slowpoke-japanese-wind-from-the-sea-1st-edition-31 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 39 from Alt; pop 20 grades

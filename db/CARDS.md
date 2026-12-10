@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 223476 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 223561 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25478,9 +25478,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-01-31 at $67
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowpoke #031 1st Edition
-`slowpoke-japanese-wind-from-the-sea-1st-edition-31` · checked 2026-12-04 · eBay (3-year)
+`slowpoke-japanese-wind-from-the-sea-1st-edition-31` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/86de734d-88df-41cf-b3a5-70d5a3e828b0/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-16 at $910
+- **PSA 10**: 15 sales, newest 2026-11-29 at $531
+- **PSA 9**: 13 sales, newest 2026-12-06 at $84
+- **PSA 8**: 2 sales, newest 2026-09-02 at $85
+- **PSA 7**: 2 sales, newest 2026-09-22 at $46
+- **PSA 6**: 1 sale, newest 2026-11-06 at $33
+- **CGC 10**: 1 sale, newest 2026-09-08 at $158
+- **CGC 9.5**: 1 sale, newest 2026-09-16 at $81
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $34
+- **CGC Authentic**: 1 sale, newest 2026-03-01 at $24
+- **CGC Pristine 10**: 2 sales, newest 2026-10-17 at $900
 
 ## 2002 Pokémon Japanese Wind from the Sea Steelix #073 Holo (Unlimited)
 `steelix-japanese-wind-from-the-sea-holo-73` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -35832,10 +35841,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $168
 
 ## 2005 Pokémon EX Unseen Forces Slowpoke #72 Reverse Holo
-`slowpoke-ex-unseen-forces-reverse-holo-72` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`slowpoke-ex-unseen-forces-reverse-holo-72` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/359a5efb-c7ae-45a0-a179-a6edcc95de1e/sold
 
-- **PSA 9**: 1 sale, newest 2026-08-23 at $500
-- **CGC 9**: 1 sale, newest 2026-11-23 at $264
+- **PSA 10**: 3 sales, newest 2026-12-03 at $7,566
+- **PSA 9**: 15 sales, newest 2026-11-08 at $800
+- **PSA 8**: 9 sales, newest 2026-10-18 at $660
+- **PSA 6**: 3 sales, newest 2026-09-06 at $91
+- **PSA 5**: 1 sale, newest 2026-02-19 at $33
+- **CGC 10**: 5 sales, newest 2026-10-15 at $1,475
+- **CGC 9.5**: 2 sales, newest 2026-10-15 at $505
+- **CGC 9**: 2 sales, newest 2026-11-22 at $264
+- **CGC 8.5**: 5 sales, newest 2026-11-03 at $400
+- **CGC 6**: 1 sale, newest 2026-10-09 at $99
+- **CGC 7.5**: 1 sale, newest 2026-06-07 at $65
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $1,342
 
 ## 2005 Pokémon EX Unseen Forces Stantler #32 Reverse Holo
 `stantler-ex-unseen-forces-reverse-holo-32` · checked 2026-12-06 · eBay, Goldin, Heritage
