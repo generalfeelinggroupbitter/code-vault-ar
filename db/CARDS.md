@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 219222 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 219414 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36724,13 +36724,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-10 at $9,100
 
 ## 2006 Pokémon EX Crystal Guardians Shiftry ex #97 Holo
-`shiftry-ex-ex-crystal-guardians-holo-97` · checked 2026-12-08 · eBay, Heritage, Fanatics
+`shiftry-ex-ex-crystal-guardians-holo-97` · checked 2026-12-11 · eBay, Heritage, Fanatics, https://alt.xyz/itm/35b732f1-f9cc-4ae6-86ce-38b96c29df30/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-13 at $1,422
-- **PSA 9**: 2 sales, newest 2026-11-23 at $420
-- **PSA 8**: 2 sales, newest 2026-11-23 at $162
-- **CGC 10**: 1 sale, newest 2024-03-27 at $144
+- **PSA 10**: 15 sales, newest 2026-12-09 at $3,733
+- **PSA 9**: 16 sales, newest 2026-11-25 at $400
+- **PSA 8**: 17 sales, newest 2026-11-22 at $162
+- **PSA 7**: 10 sales, newest 2026-11-25 at $123
+- **PSA 6**: 6 sales, newest 2026-09-19 at $80
+- **PSA 5**: 2 sales, newest 2026-10-15 at $126
+- **PSA 4**: 1 sale, newest 2026-11-14 at $56
+- **PSA 3**: 2 sales, newest 2026-11-15 at $29
+- **PSA 1**: 4 sales, newest 2026-12-03 at $100
+- **CGC 10**: 9 sales, newest 2026-11-01 at $528
 - **CGC 9.5**: 1 sale, newest 2022-11-23 at $124
+- **CGC 9**: 8 sales, newest 2026-09-06 at $108
+- **CGC 8.5**: 1 sale, newest 2026-09-20 at $91
+- **CGC 8**: 3 sales, newest 2026-08-16 at $80
+- **CGC 7**: 2 sales, newest 2026-11-08 at $70
+- **BGS 9**: 2 sales, newest 2026-11-29 at $153
+- **BGS 8.5**: 3 sales, newest 2026-10-04 at $89
+- **BGS 4**: 1 sale, newest 2026-11-19 at $21
+- **BGS 6.5**: 1 sale, newest 2026-10-03 at $39
+- **CGC 2.5**: 1 sale, newest 2026-06-28 at $14
+- **CGC 6**: 1 sale, newest 2026-11-10 at $48
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $34
+- **CGC Authentic**: 1 sale, newest 2026-11-22 at $43
+- **PSA 1.5**: 1 sale, newest 2026-11-10 at $150
 
 ## 2006 Pokémon EX Crystal Guardians Shuppet #40 Reverse Holo
 `shuppet-ex-crystal-guardians-reverse-holo-40` · checked 2026-12-08 · eBay
@@ -41027,14 +41046,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-07-19 at $177
 
 ## 2007 Pokémon EX Power Keepers Shiftry ex #97 Holo
-`shiftry-ex-ex-power-keepers-holo-97` · checked 2026-12-08 · Heritage, eBay, Fanatics
+`shiftry-ex-ex-power-keepers-holo-97` · checked 2026-12-11 · Heritage, eBay, Fanatics, https://alt.xyz/itm/72b95d3e-af4e-419d-9663-46d79776b033/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-23 at $3,360
-- **PSA 9**: 4 sales, newest 2026-11-24 at $286
-- **PSA 6**: 2 sales, newest 2026-11-21 at $79
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $192
-- **CGC 9**: 2 sales, newest 2026-11-29 at $114
-- **CGC 8.5**: 1 sale, newest 2026-10-06 at $100
+- **PSA 10**: 16 sales, newest 2026-11-22 at $3,360
+- **PSA 9**: 17 sales, newest 2026-11-24 at $286
+- **PSA 8**: 15 sales, newest 2026-12-08 at $348
+- **PSA 7**: 10 sales, newest 2026-12-06 at $109
+- **PSA 6**: 7 sales, newest 2026-11-21 at $79
+- **PSA 5**: 2 sales, newest 2026-03-17 at $40
+- **PSA 4**: 1 sale, newest 2026-05-31 at $36
+- **PSA 1**: 4 sales, newest 2026-10-15 at $70
+- **CGC 10**: 7 sales, newest 2026-11-04 at $698
+- **CGC 9.5**: 4 sales, newest 2026-11-29 at $192
+- **CGC 9**: 4 sales, newest 2026-11-29 at $114
+- **CGC 8.5**: 7 sales, newest 2026-10-16 at $75
+- **CGC 8**: 1 sale, newest 2026-01-13 at $70
+- **CGC 7**: 1 sale, newest 2026-09-16 at $49
+- **BGS 9**: 2 sales, newest 2026-04-08 at $80
+- **BGS 8.5**: 1 sale, newest 2026-07-05 at $76
+- **CGC 5**: 1 sale, newest 2026-11-08 at $37
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $53
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $65
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $34
+- **CGC Pristine 10**: 3 sales, newest 2026-11-04 at $2,617
 
 ## 2007 Pokémon EX Power Keepers Skarmory ex #98 Holo
 `skarmory-ex-ex-power-keepers-holo-98` · checked 2026-12-08 · Heritage, Fanatics
