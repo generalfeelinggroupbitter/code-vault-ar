@@ -5035,3 +5035,5 @@ slakoth-ex-power-keepers-reverse-holo-63 | ONEREAD-DONE | 2026-12-11 | replaced 
 slowbro-ex-unseen-forces-reverse-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 56 from Alt; pop 24 grades
 slowbro-japanese-topsun-blue-back-80 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 12 from Alt; pop 9 grades
 slowbro-japanese-topsun-green-back-80 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 18 from Alt; pop 9 grades
+slowbro-japanese-vending-series-3-80 | ONEREAD-DONE | 2026-12-11 | replaced 36 sales of the last 12 months with 49 from Alt; pop 11 grades
+slowbro-japanese-wind-from-the-sea-1st-edition-32 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 23 from Alt; pop 15 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 222925 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 222960 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8003,12 +8003,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-24 at $425
 
 ## 1998 Pokémon Japanese Vending Series 3 Slowbro #080
-`slowbro-japanese-vending-series-3-80` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`slowbro-japanese-vending-series-3-80` · checked 2026-12-11 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/565bb86c-6cbe-4ba9-a74a-31d4f98c61b2/sold
 
-- **PSA 10**: 23 sales, newest 2026-11-23 at $840
-- **PSA 9**: 7 sales, newest 2026-12-01 at $200
-- **PSA 8**: 4 sales, newest 2026-10-13 at $132
-- **CGC 10**: 3 sales, newest 2026-11-09 at $168
+- **PSA 10**: 17 sales, newest 2026-12-06 at $630
+- **PSA 9**: 16 sales, newest 2026-12-06 at $125
+- **PSA 8**: 13 sales, newest 2026-11-22 at $47
+- **PSA 6**: 1 sale, newest 2026-08-15 at $61
+- **PSA 5**: 1 sale, newest 2026-09-20 at $48
+- **PSA 4**: 2 sales, newest 2026-11-19 at $24
 
 ## 1998 Pokémon Japanese Vending Series 3 Staryu #120
 `staryu-japanese-vending-series-3-120` · checked 2026-12-05 · eBay
@@ -25384,9 +25386,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-08 at $1,200
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowbro #032 1st Edition
-`slowbro-japanese-wind-from-the-sea-1st-edition-32` · checked 2026-12-04 · eBay (3-year)
+`slowbro-japanese-wind-from-the-sea-1st-edition-32` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/1bbc9a34-5bf0-4d4f-8113-24e98856ea7f/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-06 at $980
+- **PSA 10**: 5 sales, newest 2026-07-06 at $980
+- **PSA 9**: 5 sales, newest 2026-11-22 at $103
+- **PSA 8**: 3 sales, newest 2026-11-09 at $92
+- **PSA 4**: 2 sales, newest 2026-11-21 at $52
+- **CGC 10**: 3 sales, newest 2026-11-26 at $163
+- **CGC 9**: 1 sale, newest 2026-08-06 at $84
+- **CGC 8.5**: 2 sales, newest 2026-08-04 at $78
+- **BGS 9**: 1 sale, newest 2026-05-12 at $88
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $26
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowking #052 (Unlimited)
 `slowking-japanese-wind-from-the-sea-52` · checked 2026-12-04 · eBay (3-year)
