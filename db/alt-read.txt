@@ -4512,3 +4512,5 @@ magcargo-japanese-mysterious-mountains-1st-edition-holo-56 | ONEREAD-DONE | 2026
 magcargo-japanese-split-earth-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 39 from Alt; pop 24 grades
 magcargo-skyridge-holo-h16 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 76 from Alt; pop 34 grades
 magcargo-skyridge-holo-h17 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 82 from Alt; pop 33 grades
+magikarp-ex-holon-phantoms-reverse-holo-69 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 92 from Alt; pop 32 grades
+magikarp-legendary-collection-reverse-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 158 from Alt; pop 42 grades

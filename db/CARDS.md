@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 191781 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 192025 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24878,12 +24878,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-08 at $118
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Magikarp #52/110
-`magikarp-legendary-collection-reverse-holo-52` · checked 2026-12-04 · Fanatics, Goldin
+`magikarp-legendary-collection-reverse-holo-52` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/ba14e290-c3c9-4435-aeac-ae26d85cd33a/sold
 
-- **PSA 8**: 3 sales, newest 2026-11-30 at $1,470
-- **PSA 7**: 2 sales, newest 2026-11-30 at $660
-- **PSA 5**: 1 sale, newest 2026-11-30 at $528
-- **CGC 10**: 1 sale, newest 2026-10-26 at $19,886
+- **PSA 10**: 5 sales, newest 2026-11-15 at $68,752
+- **PSA 9**: 14 sales, newest 2026-12-07 at $4,935
+- **PSA 8**: 17 sales, newest 2026-12-06 at $1,321
+- **PSA 7**: 15 sales, newest 2026-11-29 at $1,035
+- **PSA 6**: 14 sales, newest 2026-11-19 at $637
+- **PSA 5**: 8 sales, newest 2026-12-06 at $549
+- **PSA 4**: 8 sales, newest 2026-12-06 at $367
+- **PSA 3**: 4 sales, newest 2026-10-04 at $650
+- **PSA 2**: 1 sale, newest 2026-03-16 at $180
+- **PSA 1**: 8 sales, newest 2026-12-06 at $359
+- **CGC 10**: 9 sales, newest 2026-11-22 at $9,600
+- **CGC 9.5**: 1 sale, newest 2026-01-11 at $510
+- **CGC 9**: 15 sales, newest 2026-11-22 at $1,800
+- **CGC 8.5**: 11 sales, newest 2026-11-22 at $840
+- **CGC 8**: 7 sales, newest 2026-11-02 at $2,750
+- **CGC 7**: 1 sale, newest 2026-09-21 at $750
+- **BGS 9**: 5 sales, newest 2026-07-09 at $1,199
+- **BGS 8.5**: 5 sales, newest 2026-11-14 at $1,700
+- **BGS 8**: 1 sale, newest 2026-10-13 at $2,800
+- **BGS 6.5**: 1 sale, newest 2026-03-12 at $265
+- **CGC 4.5**: 2 sales, newest 2026-11-11 at $450
+- **CGC 5.5**: 2 sales, newest 2026-10-02 at $550
+- **CGC 6.5**: 1 sale, newest 2026-02-01 at $250
+- **CGC 7.5**: 1 sale, newest 2026-06-07 at $500
+- **PSA 4.5**: 1 sale, newest 2025-12-26 at $160
+- **PSA 6.5**: 1 sale, newest 2026-09-21 at $825
+- **TAG 8.5**: 1 sale, newest 2026-10-29 at $1,525
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Meowth #53/110
 `meowth-legendary-collection-reverse-holo-53` · checked 2026-12-04 · Fanatics, Goldin
@@ -34013,9 +34036,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-02 at $153
 
 ## 2006 Pokémon EX Holon Phantoms Magikarp #69 Reverse Holo
-`magikarp-ex-holon-phantoms-reverse-holo-69` · checked 2026-12-06 · eBay
+`magikarp-ex-holon-phantoms-reverse-holo-69` · checked 2026-12-10 · eBay, https://alt.xyz/itm/c5071a6a-44c4-4c04-b6f1-49f64218ee93/sold
 
-- **PSA 8**: 1 sale, newest 2025-10-21 at $55
+- **PSA 10**: 2 sales, newest 2026-12-03 at $18,600
+- **PSA 9**: 15 sales, newest 2026-11-29 at $910
+- **PSA 8**: 17 sales, newest 2026-12-09 at $393
+- **PSA 7**: 8 sales, newest 2026-11-23 at $283
+- **PSA 6**: 6 sales, newest 2026-12-06 at $128
+- **PSA 2**: 1 sale, newest 2026-11-24 at $320
+- **PSA 1**: 6 sales, newest 2026-11-24 at $340
+- **CGC 10**: 9 sales, newest 2026-11-01 at $1,880
+- **CGC 9**: 2 sales, newest 2026-05-03 at $132
+- **CGC 8.5**: 6 sales, newest 2026-12-06 at $338
+- **CGC 8**: 1 sale, newest 2026-02-01 at $100
+- **CGC 7**: 2 sales, newest 2026-10-19 at $500
+- **BGS 9.5**: 2 sales, newest 2026-08-28 at $710
+- **BGS 9**: 4 sales, newest 2026-10-17 at $1,975
+- **BGS 8.5**: 1 sale, newest 2026-08-30 at $169
+- **BGS 5.5**: 1 sale, newest 2026-11-19 at $114
+- **CGC 4.5**: 1 sale, newest 2026-09-13 at $25
+- **CGC 7.5**: 3 sales, newest 2026-11-29 at $128
+- **CGC Pristine 10**: 5 sales, newest 2026-11-09 at $13,599
+- **PSA 1.5**: 1 sale, newest 2026-08-12 at $185
 
 ## 2006 Pokémon EX Holon Phantoms Manectric #46 Reverse Holo
 `manectric-ex-holon-phantoms-reverse-holo-46` · checked 2026-12-07 · eBay
