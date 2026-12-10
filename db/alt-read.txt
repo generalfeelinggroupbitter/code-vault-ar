@@ -4789,3 +4789,5 @@ pikachu-japanese-topsun-green-back-25 | MACHINE-FAIL | 2026-12-10 | no exact mat
 pokemon-retransfer-trainer-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 politoed-japanese-neo-discovery-holo-186 | ONEREAD-DONE | 2026-12-10 | replaced 16 sales of the last 12 months with 84 from Alt; pop 37 grades
 politoed-skyridge-holo-h23 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 86 from Alt; pop 32 grades
+politoed-skyridge-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 32 from Alt; pop 23 grades
+poliwag-expedition-reverse-holo-125 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 30 from Alt; pop 20 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206780 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206839 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23375,10 +23375,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-13 at $120
 
 ## 2002 Pokémon Expedition Reverse Holo Poliwag #125/165
-`poliwag-expedition-reverse-holo-125` · checked 2026-12-04 · Fanatics, Goldin
+`poliwag-expedition-reverse-holo-125` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/e3109ea8-09f6-40f3-be67-842cee9f76f2/sold
 
+- **PSA 10**: 3 sales, newest 2026-07-05 at $1,025
+- **PSA 9**: 7 sales, newest 2026-09-30 at $500
+- **PSA 8**: 1 sale, newest 2026-01-04 at $50
 - **PSA 7**: 1 sale, newest 2023-06-23 at $13
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $120
+- **PSA 6**: 2 sales, newest 2026-10-15 at $86
+- **CGC 10**: 5 sales, newest 2026-11-29 at $336
+- **CGC 9.5**: 3 sales, newest 2026-11-29 at $120
+- **CGC 9**: 3 sales, newest 2026-10-11 at $132
+- **CGC 8.5**: 3 sales, newest 2026-12-01 at $100
+- **CGC 8**: 2 sales, newest 2026-07-02 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-04-09 at $625
 
 ## 2002 Pokémon Expedition Reverse Holo Pupitar #90/165
 `pupitar-expedition-reverse-holo-90` · checked 2026-12-04 · Fanatics, Goldin
@@ -27891,9 +27900,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-16 at $930
 
 ## 2002 Pokémon Skyridge Reverse Holo Politoed #25/165
-`politoed-skyridge-reverse-holo-25` · checked 2026-12-04 · Fanatics, Goldin
+`politoed-skyridge-reverse-holo-25` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/bdd1a2c6-00ff-435c-848d-6668d57971d2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,120
+- **PSA 10**: 6 sales, newest 2026-11-29 at $3,120
+- **PSA 9**: 11 sales, newest 2026-10-11 at $750
+- **PSA 8**: 6 sales, newest 2026-10-13 at $400
+- **PSA 7**: 1 sale, newest 2026-01-07 at $75
+- **PSA 6**: 1 sale, newest 2026-09-16 at $149
+- **CGC 10**: 1 sale, newest 2026-03-27 at $200
+- **CGC 9.5**: 1 sale, newest 2026-04-19 at $150
+- **CGC 9**: 2 sales, newest 2026-08-23 at $138
+- **BGS 9**: 2 sales, newest 2026-07-23 at $214
+- **CGC 7.5**: 1 sale, newest 2026-02-08 at $36
 
 ## 2002 Pokémon Skyridge Reverse Holo Raikou #28/165
 `raikou-skyridge-reverse-holo-28` · checked 2026-12-04 · Fanatics, Goldin
