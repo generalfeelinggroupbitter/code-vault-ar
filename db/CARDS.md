@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207827 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207829 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -331,9 +331,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 6 sales, newest 2026-11-29 at $46
 
 ## 1995 Pokémon Japanese Topsun Blue Back Primeape #57
-`primeape-japanese-topsun-blue-back-57` · checked 2026-12-05 · -
+`primeape-japanese-topsun-blue-back-57` · checked 2026-12-10 · https://alt.xyz/itm/0d97c7c5-3433-44ca-a05a-76b2fd7334d9/sold
 
-- **PSA 10**: 1 sale, newest 2024-08-25 at $485
+- **PSA 10**: 5 sales, newest 2026-11-29 at $800
+- **PSA 9**: 3 sales, newest 2026-11-15 at $115
+- **PSA 8**: 6 sales, newest 2026-11-15 at $60
+- **PSA 6**: 2 sales, newest 2026-06-27 at $25
+- **PSA 5**: 2 sales, newest 2026-11-29 at $26
 
 ## 1995 Pokémon Japanese Topsun Blue Back Psyduck #54
 `psyduck-japanese-topsun-blue-back-54` · checked 2026-12-05 · -
@@ -41299,14 +41303,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-15 at $1,375
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Probopass #350 Holo
-`probopass-japanese-diamond-pearl-temple-of-anger-holo-350` · checked 2026-12-08 · -
+`probopass-japanese-diamond-pearl-temple-of-anger-holo-350` · checked 2026-12-10 · https://alt.xyz/itm/1153aba0-0e02-47a5-b8e3-bba3ea1f9a5a/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-31 at $83
-- **PSA 9**: 5 sales, newest 2026-11-19 at $51
-- **CGC 10**: 3 sales, newest 2026-04-10 at $30
-- **CGC 9**: 1 sale, newest 2026-06-07 at $23
-- **CGC 8.5**: 1 sale, newest 2025-12-26 at $10
-- **CGC Pristine 10**: 2 sales, newest 2026-06-02 at $90
+- **PSA 10**: 2 sales, newest 2026-04-12 at $92
+- **PSA 9**: 1 sale, newest 2026-08-09 at $30
+- **PSA 6**: 1 sale, newest 2026-11-29 at $7
 
 ## 2008 Pokémon Japanese DP Promo Drapion Lv.X #123 Holo
 `drapion-lv-x-japanese-dp-promo-holo-123` · checked 2026-12-05 · -
