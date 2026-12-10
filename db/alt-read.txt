@@ -4967,3 +4967,5 @@ scizor-japanese-wind-from-the-sea-holo-75 | ONEREAD-DONE | 2026-12-11 | replaced
 scizor-neo-discovery-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 119 from Alt; pop 32 grades
 scizor-neo-discovery-unlimited-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 142 from Alt; pop 40 grades
 scream-tail-sv-black-star-promo-065-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 98 from Alt; pop 24 grades
+scyther-aquapolis-reverse-holo-57 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 26 grades
+scyther-ex-ex-ruby-sapphire-holo-102 | ONEREAD-DONE | 2026-12-11 | replaced 26 sales of the last 12 months with 190 from Alt; pop 45 grades

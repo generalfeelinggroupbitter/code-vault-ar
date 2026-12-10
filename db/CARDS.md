@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 218263 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 218460 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22599,9 +22599,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-17 at $22
 
 ## 2002 Pokémon Aquapolis Reverse Holo Scyther #57/165
-`scyther-aquapolis-reverse-holo-57` · checked 2026-12-04 · Fanatics
+`scyther-aquapolis-reverse-holo-57` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/02c70331-6a43-49a5-b7b4-a6b8453af293/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-23 at $690
+- **PSA 10**: 2 sales, newest 2026-06-10 at $2,750
+- **PSA 9**: 5 sales, newest 2026-10-08 at $800
+- **PSA 8**: 6 sales, newest 2026-10-07 at $245
+- **PSA 7**: 3 sales, newest 2026-11-25 at $169
+- **PSA 6**: 2 sales, newest 2026-11-19 at $159
+- **PSA 4**: 2 sales, newest 2026-09-21 at $59
+- **PSA 1**: 1 sale, newest 2026-11-18 at $131
+- **CGC 10**: 4 sales, newest 2026-11-22 at $690
+- **CGC 9**: 3 sales, newest 2026-09-26 at $399
+- **CGC 8**: 3 sales, newest 2026-12-09 at $124
+- **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $1,724
 
 ## 2002 Pokémon Aquapolis Reverse Holo Sentret #107/165
 `sentret-aquapolis-reverse-holo-107` · checked 2026-12-04 · Fanatics
@@ -29687,21 +29697,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 6 sales, newest 2026-06-09 at $210
 
 ## 2003 Pokémon EX Ruby & Sapphire Scyther ex #102 Holo
-`scyther-ex-ex-ruby-sapphire-holo-102` · checked 2026-12-07 · -
+`scyther-ex-ex-ruby-sapphire-holo-102` · checked 2026-12-11 · https://alt.xyz/itm/64971a2e-c7c9-41ef-89a5-8995e397a7fa/sold
 > ⚠️ PSA 10 sale of $108,000 on 2026-10-19 is far from the usual $9,300 (left out of the price)
 
-- **PSA 10**: 10 sales, newest 2026-12-02 at $10,999
-- **PSA 9**: 6 sales, newest 2026-10-26 at $1,710
-- **PSA 8**: 3 sales, newest 2026-02-17 at $189
-- **PSA 7**: 2 sales, newest 2026-11-23 at $264
-- **PSA 6**: 7 sales, newest 2026-10-27 at $320
-- **PSA 5**: 3 sales, newest 2025-09-19 at $45
-- **CGC 9**: 1 sale, newest 2026-09-24 at $389
-- **CGC 8.5**: 1 sale, newest 2024-04-17 at $60
-- **CGC 8**: 1 sale, newest 2026-10-12 at $230
-- **CGC 7**: 2 sales, newest 2026-10-20 at $299
-- **CGC 5**: 2 sales, newest 2026-10-20 at $100
-- **CGC 7.5**: 1 sale, newest 2026-11-02 at $186
+- **PSA 10**: 18 sales, newest 2026-12-03 at $8,700
+- **PSA 9**: 19 sales, newest 2026-11-26 at $1,014
+- **PSA 8**: 18 sales, newest 2026-12-09 at $326
+- **PSA 7**: 14 sales, newest 2026-11-29 at $224
+- **PSA 6**: 16 sales, newest 2026-11-09 at $160
+- **PSA 5**: 17 sales, newest 2026-10-28 at $225
+- **PSA 4**: 2 sales, newest 2026-10-05 at $125
+- **PSA 2**: 3 sales, newest 2026-12-08 at $71
+- **PSA 1**: 14 sales, newest 2026-11-26 at $130
+- **CGC 10**: 11 sales, newest 2026-12-08 at $2,450
+- **CGC 9.5**: 4 sales, newest 2026-09-27 at $699
+- **CGC 9**: 16 sales, newest 2026-10-25 at $1,000
+- **CGC 8.5**: 10 sales, newest 2026-11-15 at $280
+- **CGC 8**: 7 sales, newest 2026-11-10 at $350
+- **CGC 7**: 6 sales, newest 2026-10-19 at $299
+- **BGS 9**: 3 sales, newest 2026-12-09 at $645
+- **BGS 8.5**: 5 sales, newest 2026-09-28 at $270
+- **BGS 7.5**: 1 sale, newest 2026-11-15 at $285
+- **CGC 5**: 5 sales, newest 2026-10-20 at $100
+- **CGC 5.5**: 3 sales, newest 2026-11-11 at $91
+- **CGC 6**: 1 sale, newest 2026-09-19 at $102
+- **CGC 7.5**: 4 sales, newest 2026-10-03 at $180
+- **CGC Authentic**: 3 sales, newest 2026-11-01 at $150
+- **PSA 1.5**: 1 sale, newest 2026-12-09 at $150
+- **PSA Authentic**: 3 sales, newest 2026-09-03 at $200
 
 ## 2003 Pokémon EX Ruby & Sapphire Sharpedo #22 Reverse Holo
 `sharpedo-ex-ruby-sapphire-reverse-holo-22` · checked 2026-12-05 · -
