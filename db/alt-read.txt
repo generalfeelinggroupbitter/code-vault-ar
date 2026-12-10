@@ -5009,3 +5009,5 @@ shining-charizard-neo-destiny-1st-edition-holo-107 | ONEREAD-DONE | 2026-12-11 |
 shining-gyarados-japanese-neo-revelation-holo-130 | ONEREAD-DONE | 2026-12-11 | replaced 46 sales of the last 12 months with 110 from Alt; pop 48 grades
 shining-gyarados-neo-revelation-1st-edition-holo-65 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 195 from Alt; pop 45 grades
 shining-gyarados-neo-revelation-unlimited-holo-65 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 322 from Alt; pop 55 grades
+shining-kabutops-neo-destiny-unlimited-holo-108 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 200 from Alt; pop 50 grades
+shining-magikarp-japanese-neo-revelation-holo-129 | ONEREAD-DONE | 2026-12-11 | replaced 34 sales of the last 12 months with 100 from Alt; pop 40 grades
