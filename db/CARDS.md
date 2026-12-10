@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 229717 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 229851 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32286,21 +32286,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-05 at $2,850
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Groudon #9 Reverse Holo
-`team-magmas-groudon-ex-team-magma-vs-team-aqua-reverse-holo-9` · checked 2026-12-06 · eBay
+`team-magmas-groudon-ex-team-magma-vs-team-aqua-reverse-holo-9` · checked 2026-12-11 · eBay, https://alt.xyz/itm/8c3fce88-3796-4242-ae93-84606fe3ed1d/sold
 
-- **PSA 9**: 1 sale, newest 2025-10-31 at $199
+- **PSA 9**: 3 sales, newest 2026-07-10 at $672
+- **PSA 8**: 6 sales, newest 2026-11-13 at $203
+- **PSA 7**: 7 sales, newest 2026-12-02 at $150
+- **PSA 6**: 2 sales, newest 2026-11-05 at $250
+- **PSA 1**: 2 sales, newest 2026-06-08 at $144
+- **CGC 9.5**: 1 sale, newest 2026-04-11 at $325
+- **CGC 9**: 4 sales, newest 2026-06-05 at $250
+- **CGC 8.5**: 4 sales, newest 2026-08-09 at $126
+- **CGC 8**: 1 sale, newest 2026-10-15 at $145
+- **BGS 8.5**: 1 sale, newest 2026-11-06 at $191
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Houndoom #10 Holo
-`team-magmas-houndoom-ex-team-magma-vs-team-aqua-holo-10` · checked 2026-12-06 · eBay
+`team-magmas-houndoom-ex-team-magma-vs-team-aqua-holo-10` · checked 2026-12-11 · eBay, https://alt.xyz/itm/1a80c2ff-8280-4c71-a8a1-4b59fdacaa32/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-08 at $3,750
-- **PSA 9**: 4 sales, newest 2026-10-01 at $3,500
-- **PSA 8**: 1 sale, newest 2025-12-27 at $138
-- **PSA 7**: 1 sale, newest 2026-08-11 at $162
-- **PSA 6**: 2 sales, newest 2026-10-27 at $300
+- **PSA 10**: 12 sales, newest 2026-12-03 at $17,026
+- **PSA 9**: 16 sales, newest 2026-11-22 at $1,275
+- **PSA 8**: 16 sales, newest 2026-11-29 at $375
+- **PSA 7**: 13 sales, newest 2026-11-04 at $279
+- **PSA 6**: 10 sales, newest 2026-11-15 at $188
+- **PSA 5**: 3 sales, newest 2026-11-24 at $142
+- **PSA 4**: 1 sale, newest 2026-10-18 at $128
 - **PSA 1**: 1 sale, newest 2026-11-26 at $340
-- **CGC 9.5**: 1 sale, newest 2023-01-18 at $169
-- **CGC Pristine 10**: 1 sale, newest 2023-09-23 at $600
+- **CGC 10**: 4 sales, newest 2026-09-06 at $1,350
+- **CGC 9.5**: 8 sales, newest 2026-11-19 at $375
+- **CGC 9**: 13 sales, newest 2026-11-21 at $220
+- **CGC 8.5**: 2 sales, newest 2026-10-12 at $275
+- **CGC 8**: 4 sales, newest 2026-11-05 at $276
+- **BGS 9.5**: 1 sale, newest 2026-04-19 at $371
+- **BGS 9**: 3 sales, newest 2026-09-27 at $800
+- **BGS 8**: 1 sale, newest 2026-07-27 at $207
+- **CGC 4.5**: 1 sale, newest 2026-08-09 at $77
+- **CGC 5.5**: 2 sales, newest 2026-10-20 at $103
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $84
+- **CGC Pristine 10**: 3 sales, newest 2026-09-21 at $3,000
+- **PSA 8.5**: 1 sale, newest 2026-07-16 at $505
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Houndoom #10 Reverse Holo
 `team-magmas-houndoom-ex-team-magma-vs-team-aqua-reverse-holo-10` · checked 2026-12-06 · eBay
