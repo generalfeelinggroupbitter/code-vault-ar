@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 209881 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 210036 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32325,9 +32325,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-07 at $32
 
 ## 2005 Pokémon EX Delta Species Rain Castform #26 Reverse Holo
-`rain-castform-ex-delta-species-reverse-holo-26` · checked 2026-12-06 · eBay
+`rain-castform-ex-delta-species-reverse-holo-26` · checked 2026-12-11 · eBay, https://alt.xyz/itm/6147821f-9dcb-4d23-bce4-6142c4c4e973/sold
 
-- **CGC 10**: 1 sale, newest 2026-06-23 at $300
+- **PSA 10**: 7 sales, newest 2026-10-16 at $3,600
+- **PSA 9**: 10 sales, newest 2026-11-16 at $203
+- **PSA 8**: 3 sales, newest 2026-05-15 at $66
+- **PSA 7**: 3 sales, newest 2026-06-04 at $35
+- **PSA 6**: 1 sale, newest 2026-03-25 at $18
+- **CGC 10**: 3 sales, newest 2026-06-23 at $300
+- **CGC 9.5**: 4 sales, newest 2026-07-05 at $76
+- **CGC 9**: 2 sales, newest 2026-04-14 at $50
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $51
+- **CGC 8**: 1 sale, newest 2026-11-23 at $50
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $46
+- **CGC Pristine 10**: 2 sales, newest 2026-04-04 at $300
 
 ## 2005 Pokémon EX Delta Species Ralts #81 Reverse Holo
 `ralts-ex-delta-species-reverse-holo-81` · checked 2026-12-06 · Fanatics, eBay
@@ -44773,9 +44784,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-12-07 at $45
 
 ## 2022 Pokémon Japanese VSTAR Universe Raikou V #218/172 SAR
-`raikou-v-japanese-vstar-universe-218` · checked 2026-12-07 · -
+`raikou-v-japanese-vstar-universe-218` · checked 2026-12-11 · https://alt.xyz/itm/9f60e476-441e-443f-a7a2-7f3213627ecd/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $70
+- **PSA 10**: 13 sales, newest 2026-12-08 at $63
+- **PSA 9**: 16 sales, newest 2026-12-09 at $40
+- **PSA 8**: 6 sales, newest 2026-10-21 at $24
+- **PSA 6**: 1 sale, newest 2026-07-22 at $20
+- **CGC 10**: 15 sales, newest 2026-12-09 at $28
+- **CGC 9.5**: 5 sales, newest 2026-08-26 at $30
+- **CGC 9**: 16 sales, newest 2026-12-02 at $18
+- **CGC 8.5**: 1 sale, newest 2026-03-24 at $33
+- **CGC 8**: 4 sales, newest 2026-03-24 at $55
+- **BGS 10**: 7 sales, newest 2026-09-23 at $83
+- **BGS 9.5**: 12 sales, newest 2026-11-12 at $50
+- **BGS Black Label 10**: 2 sales, newest 2026-08-23 at $1,037
+- **CGC 7.5**: 1 sale, newest 2026-01-18 at $17
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $24
+- **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $79
+- **SGC 8**: 1 sale, newest 2026-12-05 at $9
 
 ## 2022 Pokémon Japanese VSTAR Universe Rayquaza V #107 Holo
 `rayquaza-v-japanese-vstar-universe-holo-107` · checked 2026-12-07 · -
