@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 217507 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 217619 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22172,13 +22172,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-01-11 at $26
 
 ## 2002 Pokémon Aquapolis Holo Scizor #H21/165
-`scizor-aquapolis-holo-h21` · checked 2026-12-04 · Fanatics, Goldin
+`scizor-aquapolis-holo-h21` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/9511f74d-12ae-4c22-8aa2-1be2462c2d02/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $6,710
-- **PSA 9**: 2 sales, newest 2026-11-23 at $990
-- **PSA 8**: 1 sale, newest 2026-09-10 at $490
-- **PSA 6**: 1 sale, newest 2023-02-03 at $28
-- **PSA 5**: 1 sale, newest 2023-12-22 at $17
+- **PSA 10**: 15 sales, newest 2026-11-29 at $6,710
+- **PSA 9**: 12 sales, newest 2026-12-08 at $1,100
+- **PSA 8**: 15 sales, newest 2026-11-27 at $600
+- **PSA 7**: 13 sales, newest 2026-10-21 at $590
+- **PSA 6**: 10 sales, newest 2026-12-09 at $470
+- **PSA 5**: 4 sales, newest 2026-10-10 at $300
+- **PSA 4**: 2 sales, newest 2026-06-23 at $180
+- **PSA 3**: 2 sales, newest 2026-10-14 at $200
+- **PSA 2**: 3 sales, newest 2026-11-05 at $253
+- **PSA 1**: 2 sales, newest 2026-10-01 at $270
+- **CGC 10**: 2 sales, newest 2026-09-22 at $1,325
+- **CGC 9.5**: 3 sales, newest 2026-10-04 at $900
+- **CGC 9**: 4 sales, newest 2026-11-18 at $720
+- **CGC 8.5**: 8 sales, newest 2026-11-15 at $335
+- **BGS 9.5**: 3 sales, newest 2026-11-01 at $2,010
+- **BGS 8.5**: 1 sale, newest 2026-10-04 at $528
+- **BGS 8**: 1 sale, newest 2026-04-08 at $237
+- **CGC 3.5**: 1 sale, newest 2026-10-31 at $214
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $257
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $315
+- **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $6,304
 
 ## 2002 Pokémon Aquapolis Holo Slowking #H22/165
 `slowking-aquapolis-holo-h22` · checked 2026-12-04 · Fanatics, Goldin
@@ -42509,17 +42525,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-25 at $510
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Sceptile #10 Holo
-`sceptile-stormfront-holo-10` · checked 2026-12-08 · -
+`sceptile-stormfront-holo-10` · checked 2026-12-11 · https://alt.xyz/itm/61545a3c-a437-4348-b2e1-97e52c5722fd/sold
 
 - **PSA 9**: 10 sales, newest 2026-12-03 at $522
 - **PSA 8**: 15 sales, newest 2026-11-29 at $262
-- **PSA 7**: 2 sales, newest 2026-11-02 at $150
+- **PSA 7**: 6 sales, newest 2026-12-01 at $200
+- **PSA 6**: 2 sales, newest 2026-07-15 at $23
+- **PSA 5**: 1 sale, newest 2026-11-10 at $70
 - **CGC 9.5**: 1 sale, newest 2026-11-26 at $271
-- **CGC 9**: 1 sale, newest 2026-09-29 at $150
-- **CGC 8.5**: 5 sales, newest 2026-10-23 at $100
-- **CGC 8**: 5 sales, newest 2026-10-23 at $90
+- **CGC 9**: 2 sales, newest 2026-09-29 at $150
+- **CGC 8.5**: 7 sales, newest 2026-10-23 at $100
+- **CGC 8**: 6 sales, newest 2026-10-23 at $90
 - **BGS 9.5**: 1 sale, newest 2026-03-29 at $178
 - **BGS 9**: 1 sale, newest 2026-05-17 at $91
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $31
+- **CGC Authentic**: 3 sales, newest 2026-11-01 at $56
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Alakazam Lv.X #42 Holo
 `alakazam-lv-x-japanese-bonds-end-of-time-holo-42` · checked 2026-12-05 · -

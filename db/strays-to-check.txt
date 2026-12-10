@@ -281,3 +281,5 @@ rayquaza-ex-ex-dragon-holo-97 | BGS 8.5 | $242 | 2026-03-10 | Alt-reported eBay 
 rayquaza-ex-ex-dragon-holo-97 | BGS 9 | $474 | 2025-12-14 | Alt-reported eBay (auction) | grade median $2,067 | OPEN
 salamence-ex-dragon-holo-10 | CGC 8.5 | $31 | 2026-02-18 | Alt-reported eBay (auction) | grade median $230 | OPEN
 salamence-stormfront-reverse-holo-24 | PSA 8 | $37 | 2026-03-18 | Alt-reported eBay (auction) | grade median $169 | OPEN
+sceptile-stormfront-holo-10 | CGC 8 | $16 | 2026-04-12 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $70 | OPEN
+sceptile-stormfront-holo-10 | PSA 8 | $40 | 2026-02-15 | Alt-reported eBay (auction) | grade median $200 | OPEN
