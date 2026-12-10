@@ -5017,3 +5017,5 @@ shining-mewtwo-neo-destiny-unlimited-holo-109 | ONEREAD-DONE | 2026-12-11 | repl
 shining-noctowl-japanese-neo-destiny-holo-164 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 49 from Alt; pop 25 grades
 shining-noctowl-neo-destiny-unlimited-holo-110 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 198 from Alt; pop 52 grades
 shining-raichu-japanese-neo-destiny-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 13 sales of the last 12 months with 62 from Alt; pop 40 grades
+shining-raichu-neo-destiny-unlimited-holo-111 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 227 from Alt; pop 54 grades
+shining-steelix-japanese-neo-destiny-holo-208 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 60 from Alt; pop 37 grades
