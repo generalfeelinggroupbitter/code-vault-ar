@@ -4534,3 +4534,5 @@ makuhita-ex-emerald-reverse-holo-54 | ONEREAD-DONE | 2026-12-10 | replaced 2 sal
 mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278 | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 13 from Alt; pop 7 grades
 manectric-ex-crystal-guardians-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 72 from Alt; pop 28 grades
 manectric-ex-crystal-guardians-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 65 from Alt; pop 27 grades
+manectric-ex-holon-phantoms-reverse-holo-46 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 31 from Alt; pop 19 grades
+manectric-ex-ruby-sapphire-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 99 from Alt; pop 32 grades

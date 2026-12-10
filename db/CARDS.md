@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 193132 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 193252 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27596,12 +27596,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 2**: 1 sale, newest 2026-07-21 at $24
 
 ## 2003 Pokémon EX Ruby & Sapphire Manectric #9 Holo
-`manectric-ex-ruby-sapphire-holo-9` · checked 2026-12-05 · -
+`manectric-ex-ruby-sapphire-holo-9` · checked 2026-12-10 · https://alt.xyz/itm/2653ddde-a387-401c-95dd-b24b0d0bd575/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-15 at $2,095
-- **PSA 8**: 1 sale, newest 2026-08-19 at $70
-- **CGC 10**: 1 sale, newest 2026-05-22 at $100
-- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $1,025
+- **PSA 10**: 16 sales, newest 2026-11-15 at $2,095
+- **PSA 9**: 16 sales, newest 2026-12-02 at $300
+- **PSA 8**: 11 sales, newest 2026-11-29 at $51
+- **PSA 7**: 7 sales, newest 2026-11-28 at $35
+- **PSA 6**: 6 sales, newest 2026-09-29 at $33
+- **PSA 5**: 3 sales, newest 2026-10-12 at $40
+- **CGC 10**: 7 sales, newest 2026-10-07 at $499
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $40
+- **CGC 9**: 16 sales, newest 2026-11-26 at $53
+- **CGC 8.5**: 4 sales, newest 2026-03-16 at $48
+- **CGC 8**: 4 sales, newest 2026-11-15 at $31
+- **BGS 9.5**: 2 sales, newest 2026-09-30 at $159
+- **BGS 9**: 1 sale, newest 2026-08-11 at $61
+- **CGC 3.5**: 1 sale, newest 2026-08-09 at $24
+- **CGC 6**: 1 sale, newest 2026-11-11 at $19
+- **CGC 6.5**: 1 sale, newest 2026-02-22 at $8
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $22
+- **CGC Authentic**: 4 sales, newest 2026-11-21 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $1,025
 
 ## 2003 Pokémon EX Ruby & Sapphire Mewtwo ex #101 Holo
 `mewtwo-ex-ex-ruby-sapphire-holo-101` · checked 2026-12-05 · -
@@ -34218,9 +34233,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-08-12 at $185
 
 ## 2006 Pokémon EX Holon Phantoms Manectric #46 Reverse Holo
-`manectric-ex-holon-phantoms-reverse-holo-46` · checked 2026-12-07 · eBay
+`manectric-ex-holon-phantoms-reverse-holo-46` · checked 2026-12-10 · eBay, https://alt.xyz/itm/6418510a-124b-45f3-8d72-b9c6be012d45/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-04 at $1,500
+- **PSA 10**: 5 sales, newest 2026-11-05 at $2,947
+- **PSA 9**: 4 sales, newest 2026-06-22 at $121
+- **PSA 8**: 3 sales, newest 2026-10-11 at $180
+- **PSA 5**: 1 sale, newest 2026-11-20 at $41
+- **PSA 1**: 1 sale, newest 2026-07-25 at $105
+- **CGC 10**: 4 sales, newest 2026-05-03 at $174
+- **CGC 9**: 2 sales, newest 2026-11-15 at $101
+- **CGC 8.5**: 6 sales, newest 2026-10-29 at $90
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $52
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $23
+- **CGC Pristine 10**: 3 sales, newest 2026-08-02 at $898
 
 ## 2006 Pokémon EX Holon Phantoms Mew #111 Holo
 `mew-ex-holon-phantoms-holo-111` · checked 2026-12-06 · Fanatics, eBay
