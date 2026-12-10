@@ -5146,3 +5146,5 @@ sylveon-gx-hidden-fates-shiny-vault-sv76 | ONEREAD-DONE | 2026-12-11 | replaced 
 sylveon-sv-black-star-promo-172-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 114 from Alt; pop 22 grades
 sylveon-v-japanese-eevee-heroes-alt-art-083 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 60 from Alt; pop 25 grades
 sylveon-vmax-japanese-eevee-heroes-093 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 41 from Alt; pop 23 grades
+taillow-ex-delta-species-reverse-holo-86 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 25 from Alt; pop 16 grades
+tangela-aquapolis-reverse-holo-112 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 13 from Alt; pop 17 grades
