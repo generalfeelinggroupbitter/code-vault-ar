@@ -4839,3 +4839,5 @@ raichu-japanese-vending-series-2-26 | ONEREAD-DONE | 2026-12-11 | replaced 41 sa
 raichu-lv-x-stormfront-holo-99 | ONEREAD-DONE | 2026-12-11 | replaced 96 sales of the last 12 months with 102 from Alt; pop 32 grades
 raichu-skyridge-holo-h25 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 88 from Alt; pop 32 grades
 raichu-v-japanese-star-birth-full-art-106 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 38 from Alt; pop 21 grades
+raikou-ex-ex-team-magma-vs-team-aqua-holo-92 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 148 from Alt; pop 43 grades
+raikou-japanese-diamond-pearl-shining-darkness-holo-293 | ONEREAD-DONE | 2026-12-11 | replaced 19 sales of the last 12 months with 21 from Alt; pop 10 grades

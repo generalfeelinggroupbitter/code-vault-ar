@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 209249 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 209397 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30226,11 +30226,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-03-10 at $1,900
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Raikou ex #92 Holo
-`raikou-ex-ex-team-magma-vs-team-aqua-holo-92` · checked 2026-12-06 · eBay
+`raikou-ex-ex-team-magma-vs-team-aqua-holo-92` · checked 2026-12-11 · eBay, https://alt.xyz/itm/d292ba88-1bef-4cd1-9fbf-f2f80ece97dd/sold
 
-- **PSA 9**: 3 sales, newest 2026-08-31 at $1,200
-- **CGC 8.5**: 1 sale, newest 2026-05-13 at $325
-- **CGC Pristine 10**: 1 sale, newest 2022-11-10 at $960
+- **PSA 10**: 16 sales, newest 2026-11-19 at $14,400
+- **PSA 9**: 16 sales, newest 2026-11-25 at $1,425
+- **PSA 8**: 16 sales, newest 2026-12-09 at $655
+- **PSA 7**: 10 sales, newest 2026-10-09 at $725
+- **PSA 6**: 15 sales, newest 2026-12-08 at $355
+- **PSA 5**: 5 sales, newest 2026-11-24 at $350
+- **PSA 4**: 1 sale, newest 2025-12-23 at $92
+- **PSA 3**: 3 sales, newest 2026-10-05 at $375
+- **PSA 1**: 12 sales, newest 2026-11-21 at $200
+- **CGC 10**: 10 sales, newest 2026-11-26 at $1,740
+- **CGC 9.5**: 3 sales, newest 2026-06-26 at $573
+- **CGC 9**: 12 sales, newest 2026-11-23 at $660
+- **CGC 8.5**: 8 sales, newest 2026-11-05 at $700
+- **CGC 8**: 3 sales, newest 2026-10-17 at $450
+- **BGS 9**: 3 sales, newest 2026-11-22 at $736
+- **BGS 8.5**: 3 sales, newest 2026-10-17 at $900
+- **BGS 8**: 3 sales, newest 2026-09-29 at $550
+- **CGC 4**: 2 sales, newest 2026-05-18 at $123
+- **CGC 4.5**: 1 sale, newest 2026-12-09 at $165
+- **CGC 5**: 1 sale, newest 2026-10-11 at $208
+- **CGC 6**: 1 sale, newest 2026-11-08 at $238
+- **CGC 7.5**: 2 sales, newest 2026-06-15 at $275
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $108
+- **CGC Pristine 10**: 4 sales, newest 2026-08-24 at $6,499
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Sceptile ex #93 Holo
 `sceptile-ex-ex-team-magma-vs-team-aqua-holo-93` · checked 2026-12-06 · eBay
@@ -46903,11 +46924,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-08-17 at $90
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Raikou Holo #293
-`raikou-japanese-diamond-pearl-shining-darkness-holo-293` · checked 2026-12-08 · -
+`raikou-japanese-diamond-pearl-shining-darkness-holo-293` · checked 2026-12-11 · https://alt.xyz/itm/d8b4a279-e57f-424f-946a-095be55040db/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-24 at $750
+- **PSA 10**: 10 sales, newest 2026-12-09 at $660
 - **PSA 9**: 6 sales, newest 2026-11-14 at $165
 - **PSA 8**: 2 sales, newest 2026-11-14 at $81
+- **PSA 5**: 1 sale, newest 2026-12-04 at $36
+- **PSA 1**: 2 sales, newest 2026-12-07 at $100
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Venusaur Holo #003
 `venusaur-japanese-diamond-pearl-shining-darkness-holo-003` · checked 2026-12-08 · -
