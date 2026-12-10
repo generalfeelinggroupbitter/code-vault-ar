@@ -5065,3 +5065,7 @@ snorlax-legendary-collection-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | repla
 snorlax-sv-black-star-promo-051-holo | ONEREAD-DONE | 2026-12-11 | replaced 11 sales of the last 12 months with 295 from Alt; pop 37 grades
 snorunt-ex-power-keepers-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 12 from Alt; pop 23 grades
 snow-cloud-castform-ex-delta-species-reverse-holo-29 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 56 from Alt; pop 23 grades
+sharpedo-ex-ruby-sapphire-reverse-holo-22 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing (earlier run this shift: no sales on https://alt.xyz/itm/6c2a6749-2401-40f3-9fd2-a42808083592/sold)
+snorlax-ex-firered-leafgreen-holo-15 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Snorlax #15 / 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Snorlax #15
+snorlax-ex-firered-leafgreen-reverse-holo-15 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2016 Panini Aficionado Artist's Proof Neymar Jr. #77 / 2023 Trick Or Trade Booster Test Print English Test Print Holo Pikachu #62 / 2022 Topps Stadium Club Chrome UEFA Club Competitions Refractor Phil Foden #47
+snorlax-japanese-mysterious-mountains-1st-edition-62 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2002 Pokemon Mysterious Mountains Japanese Snorlax #062 (x3, no '1st Edition')
