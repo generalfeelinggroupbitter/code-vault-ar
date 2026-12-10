@@ -4609,3 +4609,5 @@ mewtwo-sv-black-star-promo-052-holo | ONEREAD-DONE | 2026-12-10 | replaced 4 sal
 mightyena-ex-delta-species-reverse-holo-24 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 59 from Alt; pop 27 grades
 mightyena-ex-ex-holon-phantoms-holo-101 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 113 from Alt; pop 37 grades
 milotic-ex-ex-emerald-holo-96 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 158 from Alt; pop 40 grades
+milotic-ex-hidden-legends-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 104 from Alt; pop 31 grades
+milotic-ex-hidden-legends-reverse-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 43 from Alt; pop 27 grades

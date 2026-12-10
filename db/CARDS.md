@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 198322 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 198462 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28771,15 +28771,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $2,070
 
 ## 2004 Pokémon EX Hidden Legends Milotic #12 Holo
-`milotic-ex-hidden-legends-holo-12` · checked 2026-12-06 · Alt, eBay
+`milotic-ex-hidden-legends-holo-12` · checked 2026-12-10 · Alt, eBay, https://alt.xyz/itm/fa148122-2e06-4808-a50b-d81000e75e69/sold
 
-- **PSA 10**: 5 sales, newest 2026-07-19 at $2,550
-- **PSA 9**: 2 sales, newest 2026-12-03 at $531
+- **PSA 10**: 11 sales, newest 2026-11-10 at $4,550
+- **PSA 9**: 14 sales, newest 2026-12-03 at $531
+- **PSA 8**: 15 sales, newest 2026-11-26 at $440
+- **PSA 7**: 5 sales, newest 2026-10-06 at $125
+- **PSA 6**: 3 sales, newest 2026-10-15 at $95
+- **PSA 5**: 1 sale, newest 2026-08-17 at $32
+- **PSA 1**: 1 sale, newest 2026-09-28 at $64
+- **CGC 10**: 16 sales, newest 2026-12-04 at $490
+- **CGC 9.5**: 3 sales, newest 2026-06-28 at $148
+- **CGC 9**: 12 sales, newest 2026-10-25 at $252
+- **CGC 8.5**: 5 sales, newest 2026-11-08 at $175
+- **CGC 8**: 4 sales, newest 2026-11-12 at $150
+- **CGC 7**: 1 sale, newest 2026-10-29 at $85
+- **BGS 9.5**: 3 sales, newest 2026-11-26 at $799
+- **BGS 9**: 3 sales, newest 2026-10-18 at $405
+- **CGC 3**: 1 sale, newest 2026-12-01 at $59
+- **CGC 6.5**: 2 sales, newest 2026-12-02 at $31
+- **CGC 7.5**: 2 sales, newest 2026-11-11 at $56
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $43
+- **PSA 8.5**: 2 sales, newest 2026-10-11 at $580
 
 ## 2004 Pokémon EX Hidden Legends Milotic #12 Reverse Holo
-`milotic-ex-hidden-legends-reverse-holo-12` · checked 2026-12-06 · Fanatics, eBay
+`milotic-ex-hidden-legends-reverse-holo-12` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/42ce8190-7367-42b3-99ee-2a03bee55d03/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $564
+- **PSA 10**: 1 sale, newest 2026-11-08 at $25,200
+- **PSA 9**: 11 sales, newest 2026-11-22 at $564
+- **PSA 8**: 4 sales, newest 2026-11-24 at $270
+- **PSA 7**: 5 sales, newest 2026-11-02 at $268
+- **PSA 6**: 1 sale, newest 2026-05-01 at $49
+- **CGC 10**: 4 sales, newest 2026-09-09 at $585
+- **CGC 9.5**: 1 sale, newest 2026-01-04 at $77
+- **CGC 9**: 8 sales, newest 2026-09-30 at $250
+- **CGC 8.5**: 5 sales, newest 2026-10-02 at $220
+- **BGS 9.5**: 1 sale, newest 2026-03-11 at $1,500
+- **BGS 9**: 1 sale, newest 2026-05-23 at $150
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $70
+- **CGC 7.5**: 1 sale, newest 2026-10-02 at $99
 
 ## 2004 Pokémon EX Hidden Legends Minun #67 Reverse Holo
 `minun-ex-hidden-legends-reverse-holo-67` · checked 2026-12-06 · eBay
