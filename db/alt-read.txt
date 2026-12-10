@@ -4224,3 +4224,5 @@ gyarados-japanese-mysterious-mountains-holo-28 | ONEREAD-DONE | 2026-12-10 | rep
 gyarados-legendary-collection-reverse-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 220 from Alt; pop 42 grades
 gyarados-skyridge-holo-h10 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 172 from Alt; pop 47 grades
 gyarados-skyridge-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 76 from Alt; pop 33 grades
+hariyama-ex-delta-species-reverse-holo-44 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 43 from Alt; pop 22 grades
+hariyama-ex-emerald-reverse-holo-31 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 13 from Alt; pop 11 grades

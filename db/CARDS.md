@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 175398 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 175452 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28384,9 +28384,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2023-09-23 at $5,250
 
 ## 2005 Pokémon EX Delta Species Hariyama #44 Reverse Holo
-`hariyama-ex-delta-species-reverse-holo-44` · checked 2026-12-06 · Fanatics
+`hariyama-ex-delta-species-reverse-holo-44` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/8a27c306-7d44-4e1b-abec-83385c487281/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $4,080
+- **PSA 10**: 7 sales, newest 2026-11-05 at $3,600
+- **PSA 9**: 13 sales, newest 2026-11-15 at $405
+- **PSA 8**: 4 sales, newest 2026-10-06 at $100
+- **PSA 7**: 1 sale, newest 2026-02-10 at $20
+- **PSA 1**: 1 sale, newest 2026-09-30 at $128
+- **CGC 10**: 5 sales, newest 2026-08-30 at $203
+- **CGC 9.5**: 3 sales, newest 2026-11-08 at $79
+- **CGC 9**: 4 sales, newest 2026-06-25 at $50
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $66
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $13
+- **CGC Pristine 10**: 3 sales, newest 2026-05-24 at $444
 
 ## 2005 Pokémon EX Delta Species Holon Energy Gl #105 Reverse Holo
 `holon-energy-gl-ex-delta-species-reverse-holo-105` · checked 2026-12-06 · Fanatics
@@ -29188,9 +29198,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-09 at $26
 
 ## 2005 Pokémon EX Emerald Hariyama #31 Reverse Holo
-`hariyama-ex-emerald-reverse-holo-31` · checked 2026-12-08 · eBay
+`hariyama-ex-emerald-reverse-holo-31` · checked 2026-12-10 · eBay, https://alt.xyz/itm/58c9cae1-7906-45cb-8a8f-58c269cb9215/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-13 at $90
+- **CGC 10**: 5 sales, newest 2026-08-23 at $228
+- **CGC 9.5**: 1 sale, newest 2026-03-07 at $50
+- **CGC 9**: 6 sales, newest 2026-11-01 at $89
+- **CGC Authentic**: 1 sale, newest 2026-12-02 at $15
 
 ## 2005 Pokémon EX Emerald Kirlia #33 Reverse Holo
 `kirlia-ex-emerald-reverse-holo-33` · checked 2026-12-08 · eBay
