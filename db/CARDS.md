@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 222305 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 222448 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33803,9 +33803,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $1,525
 
 ## 2005 Pokémon EX Delta Species Skarmory #55 Reverse Holo
-`skarmory-ex-delta-species-reverse-holo-55` · checked 2026-12-06 · eBay
+`skarmory-ex-delta-species-reverse-holo-55` · checked 2026-12-11 · eBay, https://alt.xyz/itm/b6342ce2-e21c-444b-9656-3a43d1545edf/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $2,040
+- **PSA 10**: 10 sales, newest 2026-11-26 at $2,423
+- **PSA 9**: 11 sales, newest 2026-10-08 at $313
+- **PSA 8**: 7 sales, newest 2026-11-15 at $109
+- **PSA 7**: 3 sales, newest 2026-10-23 at $155
+- **PSA 6**: 1 sale, newest 2026-11-23 at $37
+- **PSA 4**: 1 sale, newest 2026-07-01 at $40
+- **CGC 10**: 7 sales, newest 2026-11-30 at $449
+- **CGC 9.5**: 1 sale, newest 2026-03-07 at $100
+- **CGC 9**: 8 sales, newest 2026-11-11 at $110
+- **BGS 9**: 1 sale, newest 2026-01-16 at $80
+- **CGC 5.5**: 2 sales, newest 2026-11-01 at $29
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $31
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $29
 
 ## 2005 Pokémon EX Delta Species Slowking #28 Reverse Holo
 `slowking-ex-delta-species-reverse-holo-28` · checked 2026-12-06 · eBay
@@ -41456,13 +41468,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-04 at $2,617
 
 ## 2007 Pokémon EX Power Keepers Skarmory ex #98 Holo
-`skarmory-ex-ex-power-keepers-holo-98` · checked 2026-12-08 · Heritage, Fanatics
+`skarmory-ex-ex-power-keepers-holo-98` · checked 2026-12-11 · Heritage, Fanatics, https://alt.xyz/itm/7999d899-7ca3-458c-bbaa-593f1c33e528/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-23 at $4,440
-- **PSA 9**: 3 sales, newest 2026-11-23 at $312
-- **CGC 9.5**: 1 sale, newest 2022-10-19 at $109
-- **CGC 9**: 1 sale, newest 2026-11-30 at $162
-- **CGC 6.5**: 1 sale, newest 2026-11-30 at $70
+- **PSA 10**: 17 sales, newest 2026-11-22 at $4,440
+- **PSA 9**: 17 sales, newest 2026-12-07 at $662
+- **PSA 8**: 12 sales, newest 2026-11-23 at $625
+- **PSA 7**: 9 sales, newest 2026-12-06 at $168
+- **PSA 6**: 5 sales, newest 2026-11-21 at $81
+- **PSA 5**: 2 sales, newest 2026-10-07 at $90
+- **PSA 4**: 1 sale, newest 2026-01-28 at $35
+- **PSA 3**: 2 sales, newest 2026-11-15 at $26
+- **PSA 2**: 1 sale, newest 2026-04-12 at $21
+- **PSA 1**: 3 sales, newest 2026-07-13 at $70
+- **CGC 10**: 5 sales, newest 2026-11-11 at $610
+- **CGC 9.5**: 2 sales, newest 2026-10-01 at $295
+- **CGC 9**: 7 sales, newest 2026-11-29 at $162
+- **CGC 8.5**: 5 sales, newest 2026-11-01 at $198
+- **CGC 8**: 4 sales, newest 2026-10-11 at $126
+- **BGS 9.5**: 2 sales, newest 2026-09-20 at $585
+- **BGS 9**: 2 sales, newest 2026-07-05 at $184
+- **CGC 3**: 1 sale, newest 2026-11-22 at $30
+- **CGC 5**: 1 sale, newest 2026-05-06 at $45
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $70
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $1,620
 
 ## 2007 Pokémon EX Power Keepers Slaking #13 Holo
 `slaking-ex-power-keepers-holo-13` · checked 2026-12-08 · Alt, Fanatics
