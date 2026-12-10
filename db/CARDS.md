@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 227628 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 227726 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35375,9 +35375,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-03 at $425
 
 ## 2005 Pokémon EX Emerald Swalot #40 Reverse Holo
-`swalot-ex-emerald-reverse-holo-40` · checked 2026-12-08 · eBay
+`swalot-ex-emerald-reverse-holo-40` · checked 2026-12-11 · eBay, https://alt.xyz/itm/782bc817-0624-43be-a7cd-effbc7fe4b17/sold
 
 - **PSA 9**: 1 sale, newest 2025-09-26 at $60
+- **CGC 10**: 2 sales, newest 2026-06-21 at $192
+- **CGC 9**: 4 sales, newest 2026-04-21 at $50
+- **CGC 8.5**: 2 sales, newest 2026-10-02 at $60
+- **CGC 7**: 1 sale, newest 2026-09-11 at $24
 
 ## 2005 Pokémon EX Emerald Swampert #11 Holo
 `swampert-ex-emerald-holo-11` · checked 2026-12-08 · eBay
@@ -38022,13 +38026,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-27 at $90
 
 ## 2006 Pokémon EX Crystal Guardians Swampert #27 Reverse Holo
-`swampert-ex-crystal-guardians-reverse-holo-27` · checked 2026-12-08 · eBay
+`swampert-ex-crystal-guardians-reverse-holo-27` · checked 2026-12-11 · eBay, https://alt.xyz/itm/2a842bbb-dc4b-448e-b968-2178e3c61c2b/sold
 
-- **PSA 10**: 2 sales, newest 2026-03-12 at $2,500
-- **PSA 9**: 1 sale, newest 2025-10-19 at $225
-- **PSA 8**: 1 sale, newest 2026-05-20 at $108
-- **CGC 10**: 1 sale, newest 2026-05-03 at $300
-- **CGC 8**: 1 sale, newest 2026-06-10 at $84
+- **PSA 10**: 14 sales, newest 2026-10-25 at $9,500
+- **PSA 9**: 16 sales, newest 2026-12-05 at $800
+- **PSA 8**: 16 sales, newest 2026-12-01 at $525
+- **PSA 7**: 9 sales, newest 2026-11-03 at $250
+- **PSA 6**: 6 sales, newest 2026-10-11 at $199
+- **PSA 1**: 12 sales, newest 2026-12-04 at $110
+- **CGC 10**: 6 sales, newest 2026-11-01 at $700
+- **CGC 9.5**: 1 sale, newest 2026-11-30 at $298
+- **CGC 9**: 4 sales, newest 2026-07-19 at $140
+- **CGC 8**: 3 sales, newest 2026-11-08 at $99
+- **CGC 6.5**: 1 sale, newest 2026-03-26 at $20
+- **CGC 7.5**: 3 sales, newest 2026-11-28 at $175
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-01-18 at $817
+- **PSA 8.5**: 1 sale, newest 2026-08-26 at $230
 
 ## 2006 Pokémon EX Crystal Guardians Swampert ex #98 Holo
 `swampert-ex-ex-crystal-guardians-holo-98` · checked 2026-12-08 · eBay, Fanatics

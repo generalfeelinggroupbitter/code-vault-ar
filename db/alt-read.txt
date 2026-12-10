@@ -5117,3 +5117,5 @@ sunkern-ex-unseen-forces-reverse-holo-76 | ONEREAD-DONE | 2026-12-11 | replaced 
 sunkern-skyridge-reverse-holo-106 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 35 from Alt; pop 18 grades
 sunny-castform-ex-delta-species-reverse-holo-31 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 22 grades
 super-scoop-up-ex-delta-species-reverse-holo-100 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 23 from Alt; pop 21 grades
+swalot-ex-emerald-reverse-holo-40 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 9 from Alt; pop 8 grades
+swampert-ex-crystal-guardians-reverse-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 94 from Alt; pop 28 grades
