@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 208772 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 208907 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39395,18 +39395,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-20 at $8
 
 ## 2007 Pokémon EX Power Keepers Raichu #12 Holo
-`raichu-ex-power-keepers-holo-12` · checked 2026-12-08 · eBay
+`raichu-ex-power-keepers-holo-12` · checked 2026-12-11 · eBay, https://alt.xyz/itm/fb23ddb0-6021-4832-aeaa-3173e6947c5e/sold
 
-- **PSA 10**: 2 sales, newest 2025-07-26 at $350
-- **PSA 9**: 2 sales, newest 2026-08-09 at $126
+- **PSA 10**: 17 sales, newest 2026-11-22 at $2,321
+- **PSA 9**: 15 sales, newest 2026-11-05 at $371
+- **PSA 8**: 16 sales, newest 2026-12-07 at $174
+- **PSA 7**: 7 sales, newest 2026-11-17 at $86
+- **PSA 6**: 2 sales, newest 2026-09-29 at $49
+- **PSA 5**: 2 sales, newest 2026-06-11 at $25
+- **PSA 1**: 1 sale, newest 2026-09-11 at $100
+- **CGC 10**: 7 sales, newest 2026-09-22 at $289
+- **CGC 9.5**: 1 sale, newest 2026-08-13 at $300
+- **CGC 9**: 8 sales, newest 2026-11-03 at $200
+- **CGC 8.5**: 3 sales, newest 2026-11-11 at $103
+- **CGC 8**: 4 sales, newest 2026-11-23 at $46
+- **CGC 5.5**: 1 sale, newest 2026-09-11 at $20
+- **CGC 7.5**: 1 sale, newest 2026-11-25 at $60
+- **CGC Pristine 10**: 2 sales, newest 2026-07-26 at $990
 
 ## 2007 Pokémon EX Power Keepers Raichu #12 Reverse Holo
-`raichu-ex-power-keepers-reverse-holo-12` · checked 2026-12-08 · Goldin, eBay
+`raichu-ex-power-keepers-reverse-holo-12` · checked 2026-12-11 · Goldin, eBay, https://alt.xyz/itm/3b84ad84-3a65-4c4c-a392-022ab78ce4ff/sold
 
-- **PSA 10**: 1 sale, newest 2023-05-19 at $114
-- **PSA 9**: 2 sales, newest 2026-09-23 at $500
-- **PSA 8**: 1 sale, newest 2026-03-21 at $110
-- **PSA 7**: 3 sales, newest 2026-09-24 at $115
+- **PSA 10**: 5 sales, newest 2026-11-01 at $8,400
+- **PSA 9**: 16 sales, newest 2026-10-14 at $1,925
+- **PSA 8**: 16 sales, newest 2026-12-08 at $400
+- **PSA 7**: 4 sales, newest 2026-09-24 at $115
+- **PSA 6**: 1 sale, newest 2026-10-18 at $209
+- **PSA 5**: 1 sale, newest 2026-06-01 at $45
+- **PSA 1**: 1 sale, newest 2026-03-25 at $105
+- **CGC 10**: 2 sales, newest 2026-10-04 at $3,000
+- **CGC 9**: 4 sales, newest 2026-10-28 at $305
+- **CGC 8.5**: 1 sale, newest 2026-07-12 at $49
+- **CGC 8**: 1 sale, newest 2026-11-04 at $300
+- **CGC 7**: 1 sale, newest 2026-01-27 at $17
+- **BGS 9**: 1 sale, newest 2026-11-15 at $398
+- **BGS 8.5**: 2 sales, newest 2026-05-14 at $160
+- **CGC 6**: 2 sales, newest 2026-07-15 at $30
+- **PSA 8.5**: 1 sale, newest 2026-04-26 at $153
 
 ## 2007 Pokémon EX Power Keepers Sableye #22 Reverse Holo
 `sableye-ex-power-keepers-reverse-holo-22` · checked 2026-12-08 · eBay

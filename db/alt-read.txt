@@ -4829,3 +4829,5 @@ radiant-charizard-japanese-vstar-universe-holo-015 | ONEREAD-DONE | 2026-12-11 |
 raging-bolt-ex-sar-japanese-terastal-festival-222 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 105 from Alt; pop 24 grades
 raichu-ex-ex-emerald-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 91 from Alt; pop 36 grades
 raichu-ex-holon-phantoms-reverse-holo-51 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 40 from Alt; pop 26 grades
+raichu-ex-power-keepers-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 85 from Alt; pop 31 grades
+raichu-ex-power-keepers-reverse-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 57 from Alt; pop 29 grades
