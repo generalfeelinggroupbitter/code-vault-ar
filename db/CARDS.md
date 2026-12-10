@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 218962 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 219045 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40948,10 +40948,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-25 at $463
 
 ## 2007 Pokémon EX Power Keepers Sharpedo #38 Reverse Holo
-`sharpedo-ex-power-keepers-reverse-holo-38` · checked 2026-12-08 · eBay
+`sharpedo-ex-power-keepers-reverse-holo-38` · checked 2026-12-11 · eBay, https://alt.xyz/itm/33673953-4913-4b4b-90df-2f345d9d3a33/sold
 
 - **PSA 10**: 1 sale, newest 2023-12-11 at $175
-- **PSA 9**: 1 sale, newest 2026-03-08 at $77
+- **PSA 9**: 8 sales, newest 2026-11-02 at $401
+- **PSA 8**: 2 sales, newest 2026-10-27 at $142
+- **PSA 6**: 1 sale, newest 2026-07-20 at $28
+- **PSA 5**: 1 sale, newest 2026-10-02 at $30
+- **CGC 10**: 3 sales, newest 2026-09-28 at $270
+- **CGC 9.5**: 1 sale, newest 2026-08-24 at $100
+- **CGC 8.5**: 1 sale, newest 2026-02-06 at $14
+- **CGC 6**: 1 sale, newest 2026-11-22 at $19
+- **CGC 6.5**: 1 sale, newest 2026-09-27 at $23
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $36
 
 ## 2007 Pokémon EX Power Keepers Shelgon #39 Reverse Holo
 `shelgon-ex-power-keepers-reverse-holo-39` · checked 2026-12-08 · eBay
@@ -45833,9 +45842,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-12-03 at $51
 
 ## 2022 Pokémon Japanese Star Birth Shaymin VSTAR #013/100 Holo
-`shaymin-vstar-japanese-star-birth-holo-013` · checked 2026-12-07 · -
+`shaymin-vstar-japanese-star-birth-holo-013` · checked 2026-12-11 · https://alt.xyz/itm/4470a9ce-8adb-4291-adf7-13535116cae2/sold
 
+- **PSA 10**: 3 sales, newest 2026-06-06 at $15
+- **PSA 9**: 1 sale, newest 2026-07-26 at $9
+- **CGC 10**: 16 sales, newest 2026-11-29 at $7
+- **CGC 9.5**: 1 sale, newest 2026-06-01 at $30
+- **CGC 9**: 4 sales, newest 2026-09-15 at $18
+- **CGC 8.5**: 1 sale, newest 2026-06-24 at $7
+- **CGC 8**: 4 sales, newest 2026-11-02 at $11
+- **BGS 9.5**: 1 sale, newest 2026-02-18 at $25
+- **BGS 9**: 2 sales, newest 2026-11-25 at $1
 - **BGS Black Label 10**: 1 sale, newest 2023-11-03 at $104
+- **CGC Authentic**: 15 sales, newest 2026-08-09 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-13 at $22
 
 ## 2022 Pokémon Japanese Sword & Shield S-P Promo Lugia V #324 (Booster Box Bonus Pack)
 `lugia-v-sp-324-get-challenge-jp` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics
