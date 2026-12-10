@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 200537 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 200804 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -44776,15 +44776,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-22 at $84
 
 ## 2025 Pokémon Japanese Battle Partners N's Reshiram #109 AR
-`n-s-reshiram-ar-japanese-battle-partners-109` · checked 2026-12-07 · -
+`n-s-reshiram-ar-japanese-battle-partners-109` · checked 2026-12-10 · https://alt.xyz/itm/9cd14dc6-a3b1-4ac9-9293-f8e92c920edd/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-26 at $50
-- **CGC Pristine 10**: 1 sale, newest 2026-12-07 at $50
+- **PSA 10**: 16 sales, newest 2026-12-09 at $38
+- **PSA 9**: 12 sales, newest 2026-12-02 at $18
+- **PSA 8**: 7 sales, newest 2026-10-02 at $18
+- **PSA 7**: 6 sales, newest 2026-10-04 at $7
+- **PSA 6**: 6 sales, newest 2026-04-07 at $15
+- **PSA 4**: 1 sale, newest 2026-04-25 at $13
+- **CGC 10**: 15 sales, newest 2026-12-05 at $30
+- **CGC 9.5**: 16 sales, newest 2026-10-18 at $11
+- **CGC 9**: 16 sales, newest 2026-11-29 at $11
+- **CGC 8.5**: 12 sales, newest 2026-08-23 at $15
+- **CGC 8**: 10 sales, newest 2026-09-20 at $14
+- **BGS 10**: 16 sales, newest 2026-09-23 at $55
+- **BGS 9.5**: 15 sales, newest 2026-11-22 at $32
+- **BGS 9**: 6 sales, newest 2026-08-06 at $35
+- **BGS 8.5**: 2 sales, newest 2026-02-01 at $12
+- **BGS 8**: 1 sale, newest 2025-12-17 at $11
+- **BGS Black Label 10**: 8 sales, newest 2026-11-15 at $720
+- **CGC 7.5**: 3 sales, newest 2026-10-02 at $11
+- **CGC Authentic**: 9 sales, newest 2026-11-22 at $7
+- **CGC Pristine 10**: 13 sales, newest 2026-12-05 at $31
 
 ## 2025 Pokémon Japanese Battle Partners N's Zoroark ex #127 SAR
-`n-s-zoroark-ex-sar-japanese-battle-partners-127` · checked 2026-12-07 · -
+`n-s-zoroark-ex-sar-japanese-battle-partners-127` · checked 2026-12-10 · https://alt.xyz/itm/f123609b-9f23-4111-b887-801f5e0761f0/sold
 
-- **PSA 10**: 8 sales, newest 2026-04-23 at $85
+- **PSA 10**: 23 sales, newest 2026-12-08 at $46
+- **PSA 9**: 11 sales, newest 2026-11-29 at $39
+- **PSA 8**: 5 sales, newest 2026-09-02 at $34
+- **PSA 7**: 2 sales, newest 2026-10-23 at $21
+- **CGC 10**: 14 sales, newest 2026-10-11 at $51
+- **CGC 9**: 7 sales, newest 2026-11-18 at $23
+- **CGC 8.5**: 1 sale, newest 2026-01-04 at $25
+- **BGS 10**: 5 sales, newest 2026-05-02 at $140
+- **BGS 9.5**: 3 sales, newest 2026-08-23 at $36
+- **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $31
 
 ## 2025 Pokémon Japanese Battle Partners N's Zoroark ex #131 UR (Incorrect Texture Error)
 `n-s-zoroark-ex-ur-texture-error-japanese-battle-partners-131` · checked 2026-12-07 · -
