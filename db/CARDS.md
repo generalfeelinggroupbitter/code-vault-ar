@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 203375 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 203402 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -285,9 +285,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-03 at $96
 
 ## 1995 Pokémon Japanese Topsun Blue Back Paras #46
-`paras-japanese-topsun-blue-back-46` · checked 2026-12-05 · -
+`paras-japanese-topsun-blue-back-46` · checked 2026-12-10 · https://alt.xyz/itm/ccfde9c7-4db1-4a81-af2c-5da620d1b10e/sold
 
 - **PSA 10**: 1 sale, newest 2024-05-30 at $331
+- **PSA 9**: 2 sales, newest 2026-09-30 at $81
+- **PSA 8**: 1 sale, newest 2026-09-30 at $80
+- **PSA 6**: 1 sale, newest 2026-10-15 at $28
 
 ## 1995 Pokémon Japanese Topsun Blue Back Pidgey #16
 `pidgey-japanese-topsun-blue-back-16` · checked 2026-12-05 · -
@@ -21944,9 +21947,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-10-29 at $78
 
 ## 2002 Pokémon Aquapolis Reverse Holo Parasect #27/165
-`parasect-aquapolis-reverse-holo-27` · checked 2026-12-04 · Fanatics
+`parasect-aquapolis-reverse-holo-27` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/ad75594a-7dda-448c-a2d1-3fa60b0d76c2/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-23 at $52
+- **PSA 9**: 6 sales, newest 2026-11-01 at $312
+- **PSA 8**: 4 sales, newest 2026-10-04 at $112
+- **PSA 7**: 4 sales, newest 2026-10-11 at $50
+- **PSA 6**: 2 sales, newest 2026-11-27 at $50
+- **CGC 9**: 1 sale, newest 2026-11-26 at $121
+- **CGC 8.5**: 1 sale, newest 2026-07-19 at $38
+- **CGC 8**: 3 sales, newest 2026-11-22 at $52
+- **CGC 7**: 1 sale, newest 2026-09-13 at $34
+- **BGS 8.5**: 1 sale, newest 2026-08-25 at $68
+- **CGC 6.5**: 1 sale, newest 2026-11-12 at $31
 
 ## 2002 Pokémon Aquapolis Reverse Holo Pokemon Park #131/165
 `pokemon-park-aquapolis-reverse-holo-131` · checked 2026-12-04 · Fanatics
