@@ -4915,3 +4915,5 @@ rocket-s-wobbuffet-japanese-vs-series-1st-edition-holo-93 | ONEREAD-DONE | 2026-
 rocket-s-zapdos-japanese-challenge-from-the-darkness-145-holo | ONEREAD-DONE | 2026-12-11 | replaced 56 sales of the last 12 months with 201 from Alt; pop 47 grades
 rockets-articuno-ex-ex-team-rocket-returns-holo-96 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 134 from Alt; pop 43 grades
 rockets-entei-ex-ex-team-rocket-returns-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 140 from Alt; pop 45 grades
+rockets-hitmonchan-ex-ex-team-rocket-returns-holo-98 | ONEREAD-DONE | 2026-12-11 | replaced 33 sales of the last 12 months with 115 from Alt; pop 40 grades
+rockets-mewtwo-ex-ex-team-rocket-returns-holo-99 | ONEREAD-DONE | 2026-12-11 | replaced 23 sales of the last 12 months with 191 from Alt; pop 51 grades
