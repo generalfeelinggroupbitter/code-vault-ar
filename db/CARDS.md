@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 208907 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 209046 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22917,14 +22917,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-03-09 at $160
 
 ## 2002 Pokémon Expedition Holo Raichu #25/165
-`raichu-expedition-holo-25` · checked 2026-12-04 · Fanatics, Goldin
+`raichu-expedition-holo-25` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/05b78577-2ea5-4115-8f44-3728926dbb26/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $14,030
-- **PSA 9**: 2 sales, newest 2026-09-10 at $1,069
-- **PSA 8**: 2 sales, newest 2026-11-30 at $600
-- **PSA 7**: 1 sale, newest 2023-12-22 at $45
-- **PSA 5**: 2 sales, newest 2023-05-05 at $37
-- **CGC 7.5**: 1 sale, newest 2024-10-11 at $94
+- **PSA 10**: 10 sales, newest 2026-11-29 at $14,030
+- **PSA 9**: 16 sales, newest 2026-11-30 at $1,275
+- **PSA 8**: 16 sales, newest 2026-12-05 at $840
+- **PSA 7**: 16 sales, newest 2026-12-03 at $412
+- **PSA 6**: 9 sales, newest 2026-09-02 at $218
+- **PSA 5**: 11 sales, newest 2026-11-25 at $190
+- **PSA 4**: 4 sales, newest 2026-10-14 at $170
+- **PSA 3**: 2 sales, newest 2026-09-24 at $100
+- **PSA 2**: 3 sales, newest 2026-11-05 at $142
+- **PSA 1**: 8 sales, newest 2026-12-04 at $144
+- **CGC 10**: 4 sales, newest 2026-11-02 at $1,650
+- **CGC 9.5**: 1 sale, newest 2026-03-17 at $525
+- **CGC 9**: 11 sales, newest 2026-09-19 at $569
+- **CGC 8.5**: 8 sales, newest 2026-11-21 at $499
+- **CGC 8**: 7 sales, newest 2026-10-28 at $560
+- **CGC 7**: 1 sale, newest 2026-11-01 at $384
+- **BGS 9.5**: 6 sales, newest 2026-10-25 at $2,800
+- **BGS 9**: 1 sale, newest 2026-09-13 at $752
+- **BGS 8.5**: 2 sales, newest 2026-06-02 at $308
+- **CGC 5**: 1 sale, newest 2026-11-10 at $215
+- **CGC 6**: 1 sale, newest 2026-11-16 at $269
+- **CGC 6.5**: 2 sales, newest 2026-07-19 at $106
+- **CGC 7.5**: 3 sales, newest 2026-12-07 at $450
+- **CGC Pristine 10**: 1 sale, newest 2026-09-07 at $8,950
+- **PSA 8.5**: 2 sales, newest 2026-08-03 at $763
 
 ## 2002 Pokémon Expedition Holo Rapidash #26/165
 `rapidash-expedition-holo-26` · checked 2026-12-04 · Fanatics, Goldin
@@ -40118,15 +40137,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-06 at $60
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Raichu Holo
-`raichu-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`raichu-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-11 · https://alt.xyz/itm/b4e2ba6d-e1c3-42b5-bfc3-2aa4c3df7cd2/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-02 at $1,200
+- **PSA 10**: 11 sales, newest 2026-11-02 at $1,200
 - **PSA 9**: 4 sales, newest 2026-09-27 at $91
 - **PSA 8**: 2 sales, newest 2026-08-11 at $46
 - **CGC 10**: 5 sales, newest 2026-11-28 at $196
 - **CGC 9**: 1 sale, newest 2025-12-21 at $24
+- **CGC 7**: 1 sale, newest 2026-07-13 at $26
 - **BGS 10**: 1 sale, newest 2026-09-30 at $537
-- **BGS 8**: 1 sale, newest 2026-11-13 at $55
+- **CGC 4**: 2 sales, newest 2026-10-25 at $13
+- **CGC 6.5**: 1 sale, newest 2026-08-16 at $18
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Typhlosion Holo
 `typhlosion-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -

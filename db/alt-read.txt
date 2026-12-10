@@ -4831,3 +4831,5 @@ raichu-ex-ex-emerald-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of t
 raichu-ex-holon-phantoms-reverse-holo-51 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 40 from Alt; pop 26 grades
 raichu-ex-power-keepers-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 85 from Alt; pop 31 grades
 raichu-ex-power-keepers-reverse-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 57 from Alt; pop 29 grades
+raichu-expedition-holo-25 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 141 from Alt; pop 38 grades
+raichu-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-11 | replaced 26 sales of the last 12 months with 28 from Alt; pop 25 grades
