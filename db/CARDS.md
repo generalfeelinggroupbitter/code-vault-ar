@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 226589 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 226743 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22625,14 +22625,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-14 at $221
 
 ## 2002 Pokémon Aquapolis Holo Sudowoodo #H24/165
-`sudowoodo-aquapolis-holo-h24` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`sudowoodo-aquapolis-holo-h24` · checked 2026-12-11 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/ecb1dd95-06a9-4c26-8be2-e6432d6fc278/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $1,080
-- **PSA 8**: 2 sales, newest 2026-08-04 at $406
-- **PSA 7**: 1 sale, newest 2023-12-22 at $37
-- **CGC 10**: 1 sale, newest 2026-05-11 at $732
+- **PSA 10**: 13 sales, newest 2026-11-22 at $30,000
+- **PSA 9**: 14 sales, newest 2026-11-30 at $911
+- **PSA 8**: 16 sales, newest 2026-11-27 at $400
+- **PSA 7**: 13 sales, newest 2026-12-08 at $380
+- **PSA 6**: 9 sales, newest 2026-11-16 at $300
+- **PSA 5**: 2 sales, newest 2026-02-19 at $79
+- **PSA 3**: 1 sale, newest 2025-12-21 at $31
+- **PSA 1**: 5 sales, newest 2026-11-22 at $134
+- **CGC 10**: 4 sales, newest 2026-09-21 at $1,425
 - **CGC 9.5**: 1 sale, newest 2022-10-19 at $204
-- **CGC Authentic**: 1 sale, newest 2026-11-23 at $108
+- **CGC 9**: 3 sales, newest 2026-10-14 at $799
+- **CGC 8.5**: 1 sale, newest 2026-10-31 at $599
+- **BGS 9**: 2 sales, newest 2026-10-14 at $700
+- **BGS 8**: 1 sale, newest 2026-03-15 at $215
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $123
+- **CGC Authentic**: 1 sale, newest 2026-11-22 at $108
 
 ## 2002 Pokémon Aquapolis Holo Suicune #H25/165
 `suicune-aquapolis-holo-h25` · checked 2026-12-04 · Fanatics, Goldin
@@ -29107,12 +29117,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $3,648
 
 ## 2002 Pokémon Skyridge Holo Steelix #H29/165
-`steelix-skyridge-holo-h29` · checked 2026-12-04 · Fanatics, Goldin
+`steelix-skyridge-holo-h29` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/b66f43d8-f70b-4173-9878-94c0ffef21ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $4,200
-- **PSA 9**: 1 sale, newest 2023-07-21 at $174
-- **PSA 6**: 1 sale, newest 2024-05-03 at $112
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,808
+- **PSA 10**: 15 sales, newest 2026-12-04 at $4,350
+- **PSA 9**: 15 sales, newest 2026-11-26 at $751
+- **PSA 8**: 10 sales, newest 2026-10-25 at $855
+- **PSA 7**: 5 sales, newest 2026-12-05 at $584
+- **PSA 6**: 2 sales, newest 2026-12-02 at $400
+- **PSA 5**: 1 sale, newest 2026-03-21 at $223
+- **PSA 1**: 1 sale, newest 2025-12-28 at $115
+- **CGC 10**: 9 sales, newest 2026-10-04 at $2,500
+- **CGC 9.5**: 2 sales, newest 2026-10-28 at $898
+- **CGC 9**: 3 sales, newest 2026-10-06 at $799
+- **CGC 8.5**: 3 sales, newest 2026-09-18 at $500
+- **BGS 9.5**: 1 sale, newest 2026-11-11 at $1,250
+- **BGS 9**: 2 sales, newest 2026-12-03 at $630
+- **BGS 8**: 1 sale, newest 2026-01-26 at $228
+- **CGC 5**: 1 sale, newest 2026-11-04 at $306
+- **CGC Pristine 10**: 8 sales, newest 2026-11-26 at $3,373
+- **PSA 8.5**: 1 sale, newest 2026-06-07 at $630
 
 ## 2002 Pokémon Skyridge Holo Umbreon #H30/165
 `umbreon-skyridge-holo-h30` · checked 2026-12-04 · Fanatics, Heritage, Goldin
