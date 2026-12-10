@@ -4853,3 +4853,4 @@ ralts-ex-delta-species-reverse-holo-81 | ONEREAD-DONE | 2026-12-11 | replaced 2 
 rapidash-ex-delta-species-reverse-holo-52 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 53 from Alt; pop 23 grades
 rapidash-expedition-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 114 from Alt; pop 36 grades
 rapidash-expedition-reverse-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 52 from Alt; pop 28 grades
+rapidash-japanese-vending-series-1-78 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 42 from Alt; pop 22 grades
