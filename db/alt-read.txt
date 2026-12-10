@@ -4337,3 +4337,5 @@ jumpluff-japanese-neo-revelation-holo-189 | ONEREAD-DONE | 2026-12-10 | replaced
 jumpluff-japanese-the-town-on-no-map-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 47 from Alt; pop 23 grades
 jumpluff-japanese-the-town-on-no-map-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 17 from Alt; pop 16 grades
 jynx-japanese-vending-series-2-124 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 48 from Alt; pop 22 grades
+kabuto-ex-legend-maker-reverse-holo-36 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 55 from Alt; pop 19 grades
+kabuto-ex-power-keepers-reverse-holo-51 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 21 from Alt; pop 21 grades

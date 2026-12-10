@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 181320 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 181394 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33485,10 +33485,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-12 at $387
 
 ## 2006 Pokémon EX Legend Maker Kabuto #36 Reverse Holo
-`kabuto-ex-legend-maker-reverse-holo-36` · checked 2026-12-06 · eBay, Heritage
+`kabuto-ex-legend-maker-reverse-holo-36` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/f43e160e-b1bb-4cab-9dc1-2da8bfbfa6b2/sold
 
-- **PSA 10**: 1 sale, newest 2025-05-10 at $120
-- **PSA 9**: 1 sale, newest 2026-08-19 at $720
+- **PSA 10**: 7 sales, newest 2026-10-15 at $15,098
+- **PSA 9**: 12 sales, newest 2026-11-04 at $390
+- **PSA 8**: 9 sales, newest 2026-11-29 at $120
+- **PSA 7**: 7 sales, newest 2026-09-21 at $129
+- **CGC 10**: 7 sales, newest 2026-10-06 at $750
+- **CGC 9.5**: 1 sale, newest 2025-12-26 at $50
+- **CGC 9**: 4 sales, newest 2026-11-25 at $104
+- **CGC 8.5**: 2 sales, newest 2026-08-26 at $100
+- **CGC 7.5**: 2 sales, newest 2026-10-15 at $109
+- **CGC Pristine 10**: 5 sales, newest 2026-10-29 at $3,529
 
 ## 2006 Pokémon EX Legend Maker Kabutops #7 Holo
 `kabutops-ex-legend-maker-holo-7` · checked 2026-12-06 · Alt, Fanatics, Heritage, eBay
@@ -35101,9 +35109,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-05-29 at $2,900
 
 ## 2007 Pokémon EX Power Keepers Kabuto #51 Reverse Holo
-`kabuto-ex-power-keepers-reverse-holo-51` · checked 2026-12-08 · eBay
+`kabuto-ex-power-keepers-reverse-holo-51` · checked 2026-12-10 · eBay, https://alt.xyz/itm/531ed2c2-60a2-4311-b928-e1dfb31a2e23/sold
 
-- **CGC 10**: 1 sale, newest 2026-03-03 at $100
+- **PSA 10**: 1 sale, newest 2026-09-29 at $5,000
+- **PSA 9**: 7 sales, newest 2026-11-04 at $305
+- **PSA 8**: 3 sales, newest 2026-06-14 at $88
+- **PSA 7**: 3 sales, newest 2026-10-17 at $90
+- **PSA 3**: 1 sale, newest 2026-05-24 at $11
+- **CGC 10**: 2 sales, newest 2026-07-12 at $98
+- **CGC 9**: 1 sale, newest 2025-12-16 at $43
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $23
+- **CGC 7**: 1 sale, newest 2026-04-29 at $20
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $12
 
 ## 2007 Pokémon EX Power Keepers Kabutops #10 Holo
 `kabutops-ex-power-keepers-holo-10` · checked 2026-12-08 · Alt, Fanatics
