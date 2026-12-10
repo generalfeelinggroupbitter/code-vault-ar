@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 218029 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 218263 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21018,12 +21018,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 2 sales, newest 2026-06-21 at $39
 
 ## 2001 Pokémon Neo Discovery Unlimited Scizor #10/75 Holo
-`scizor-neo-discovery-unlimited-holo-10` · checked 2026-12-04 · Fanatics, Goldin
+`scizor-neo-discovery-unlimited-holo-10` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/305f395b-45f2-486b-a154-a014b8d7f2ad/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-30 at $138
-- **PSA 7**: 2 sales, newest 2026-11-16 at $89
-- **PSA 6**: 5 sales, newest 2026-11-23 at $45
-- **PSA 3**: 1 sale, newest 2026-11-16 at $33
+- **PSA 10**: 1 sale, newest 2026-10-18 at $13,200
+- **PSA 9**: 14 sales, newest 2026-11-28 at $300
+- **PSA 8**: 17 sales, newest 2026-11-30 at $160
+- **PSA 7**: 17 sales, newest 2026-12-03 at $78
+- **PSA 6**: 19 sales, newest 2026-11-22 at $45
+- **PSA 5**: 10 sales, newest 2026-10-01 at $26
+- **PSA 4**: 2 sales, newest 2026-03-18 at $25
+- **PSA 3**: 3 sales, newest 2026-11-15 at $33
+- **PSA 1**: 5 sales, newest 2026-09-30 at $102
+- **CGC 10**: 5 sales, newest 2026-10-05 at $800
+- **CGC 9.5**: 2 sales, newest 2026-03-13 at $150
+- **CGC 9**: 11 sales, newest 2026-12-02 at $144
+- **CGC 8.5**: 13 sales, newest 2026-12-03 at $230
+- **CGC 8**: 6 sales, newest 2026-03-28 at $80
+- **CGC 7**: 2 sales, newest 2026-12-02 at $61
+- **BGS 9.5**: 3 sales, newest 2026-10-11 at $1,440
+- **BGS 9**: 1 sale, newest 2026-05-25 at $140
+- **BGS 8.5**: 3 sales, newest 2026-11-08 at $90
+- **BGS 8**: 1 sale, newest 2026-07-26 at $80
+- **CGC 3**: 1 sale, newest 2026-10-18 at $37
+- **CGC 4.5**: 1 sale, newest 2026-11-01 at $30
+- **CGC 5.5**: 2 sales, newest 2026-06-03 at $28
+- **CGC 6**: 2 sales, newest 2026-05-03 at $60
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $40
+- **CGC 7.5**: 2 sales, newest 2026-07-06 at $75
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $67
 
 ## 2001 Pokémon Neo Discovery Unlimited Tyranitar #12/75 Holo
 `tyranitar-neo-discovery-unlimited-holo-12` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/26f96216-168e-4b22-9d68-2689b6d194ad/sold
@@ -48540,9 +48562,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 6 sales, newest 2026-11-29 at $25
 
 ## Pokémon SV Black Star Promo #065 Scream Tail
-`scream-tail-sv-black-star-promo-065-holo` · checked 2026-12-07 · -
+`scream-tail-sv-black-star-promo-065-holo` · checked 2026-12-11 · https://alt.xyz/itm/2e7a94e3-b612-49d6-93ab-f388197e0755/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-24 at $270
+- **PSA 10**: 14 sales, newest 2026-12-02 at $112
+- **PSA 9**: 15 sales, newest 2026-11-19 at $16
+- **PSA 8**: 16 sales, newest 2026-12-07 at $15
+- **PSA 7**: 5 sales, newest 2026-11-13 at $15
+- **PSA 5**: 1 sale, newest 2026-01-12 at $3
+- **PSA 4**: 2 sales, newest 2026-09-23 at $11
+- **CGC 10**: 16 sales, newest 2026-11-19 at $12
+- **CGC 9.5**: 3 sales, newest 2026-11-09 at $6
+- **CGC 9**: 16 sales, newest 2026-11-12 at $23
+- **CGC 8.5**: 1 sale, newest 2026-11-06 at $10
+- **BGS 9.5**: 1 sale, newest 2026-05-25 at $40
+- **BGS 9**: 1 sale, newest 2026-07-17 at $13
+- **CGC 5.5**: 2 sales, newest 2026-11-29 at $7
+- **CGC Authentic**: 2 sales, newest 2026-07-26 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $45
 
 ## Pokémon SV Black Star Promo #066 Iron Bundle
 `iron-bundle-sv-black-star-promo-066-holo` · checked 2026-12-10 · https://alt.xyz/itm/5383fb44-d5ee-4185-beb2-08a10b978e71/sold
