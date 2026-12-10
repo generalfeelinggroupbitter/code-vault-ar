@@ -4325,3 +4325,5 @@ jolteon-ex-ex-delta-species-holo-109 | ONEREAD-DONE | 2026-12-10 | replaced 8 sa
 jolteon-ex-sar-japanese-terastal-festival-209 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 149 from Alt; pop 31 grades
 jolteon-ex-unseen-forces-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 83 from Alt; pop 31 grades
 jolteon-ex-unseen-forces-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 81 from Alt; pop 29 grades
+jolteon-gold-star-ex-power-keepers-holo-101 | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 202 from Alt; pop 52 grades
+jolteon-japanese-diamond-pearl-dawn-dash-holo-162 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 6 from Alt; pop 5 grades
