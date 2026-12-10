@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 199015 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 199233 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6124,53 +6124,68 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-14 at $800
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Gyarados #130 Holo
-`misty-s-gyarados-japanese-leaders-stadium-130-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+`misty-s-gyarados-japanese-leaders-stadium-130-holo` · checked 2026-12-10 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/49efdc37-3ee1-42e9-a5ff-232aeb218648/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-30 at $1,158
-- **PSA 9**: 15 sales, newest 2026-11-30 at $200
-- **PSA 8**: 13 sales, newest 2026-11-29 at $98
-- **PSA 7**: 3 sales, newest 2026-11-30 at $77
-- **PSA 6**: 3 sales, newest 2026-03-23 at $50
-- **PSA 5**: 2 sales, newest 2026-11-25 at $41
-- **PSA 4**: 2 sales, newest 2026-11-27 at $50
-- **PSA 3**: 1 sale, newest 2026-11-16 at $51
-- **PSA 1**: 1 sale, newest 2026-11-14 at $49
-- **CGC 10**: 3 sales, newest 2026-10-30 at $648
-- **CGC 9**: 3 sales, newest 2026-11-09 at $150
-- **CGC 8.5**: 5 sales, newest 2026-11-10 at $70
-- **CGC 8**: 5 sales, newest 2026-11-21 at $45
-- **CGC 7**: 2 sales, newest 2026-12-02 at $47
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,034
+- **PSA 9**: 17 sales, newest 2026-11-30 at $200
+- **PSA 8**: 15 sales, newest 2026-12-07 at $91
+- **PSA 7**: 18 sales, newest 2026-11-30 at $77
+- **PSA 6**: 17 sales, newest 2026-12-04 at $47
+- **PSA 5**: 12 sales, newest 2026-11-25 at $41
+- **PSA 4**: 7 sales, newest 2026-11-27 at $50
+- **PSA 3**: 3 sales, newest 2026-11-16 at $51
+- **PSA 2**: 1 sale, newest 2026-04-08 at $35
+- **PSA 1**: 8 sales, newest 2026-11-14 at $49
+- **CGC 10**: 12 sales, newest 2026-12-06 at $300
+- **CGC 9**: 16 sales, newest 2026-12-09 at $150
+- **CGC 8.5**: 16 sales, newest 2026-11-10 at $70
+- **CGC 8**: 14 sales, newest 2026-12-09 at $118
+- **CGC 7**: 6 sales, newest 2026-12-02 at $47
+- **BGS 9.5**: 1 sale, newest 2026-03-23 at $500
 - **BGS 9**: 2 sales, newest 2026-11-30 at $200
 - **BGS 8.5**: 1 sale, newest 2026-11-18 at $94
-- **BGS 8**: 1 sale, newest 2026-11-11 at $61
-- **Raw**: 16 sales, newest 2026-12-01 at $92
+- **BGS 8**: 2 sales, newest 2026-11-11 at $61
+- **BGS 7**: 1 sale, newest 2026-04-12 at $66
 - **CGC 1.5**: 1 sale, newest 2026-11-08 at $24
 - **CGC 2**: 1 sale, newest 2026-11-13 at $23
 - **CGC 3.5**: 1 sale, newest 2026-11-08 at $30
-- **CGC 5.5**: 1 sale, newest 2026-10-30 at $42
+- **CGC 5**: 3 sales, newest 2026-09-28 at $40
+- **CGC 5.5**: 2 sales, newest 2026-10-30 at $42
 - **CGC 6**: 1 sale, newest 2026-10-26 at $50
-- **SGC 8**: 1 sale, newest 2026-10-30 at $80
+- **CGC 6.5**: 4 sales, newest 2026-09-13 at $35
+- **CGC 7.5**: 5 sales, newest 2026-10-09 at $57
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $25
+- **PSA 8.5**: 1 sale, newest 2026-10-12 at $180
+- **PSA Authentic**: 1 sale, newest 2026-10-25 at $24,400
+- **SGC 8**: 3 sales, newest 2026-10-30 at $80
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Seadra #117 Holo
-`misty-s-seadra-japanese-leaders-stadium-117-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`misty-s-seadra-japanese-leaders-stadium-117-holo` · checked 2026-12-10 · Alt, Fanatics, eBay, https://alt.xyz/itm/308cc6e1-8b22-47bc-8fe3-1611cd64816e/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $540
-- **PSA 9**: 12 sales, newest 2026-12-02 at $119
-- **PSA 8**: 9 sales, newest 2026-12-02 at $56
-- **PSA 7**: 6 sales, newest 2026-11-12 at $27
-- **CGC 10**: 2 sales, newest 2024-01-23 at $48
-- **CGC 9.5**: 2 sales, newest 2026-11-18 at $87
-- **CGC 9**: 5 sales, newest 2026-11-22 at $72
-- **CGC 8.5**: 5 sales, newest 2026-11-18 at $56
-- **CGC 8**: 6 sales, newest 2026-11-20 at $30
-- **CGC 7**: 1 sale, newest 2024-01-11 at $16
-- **BGS 9**: 1 sale, newest 2025-10-27 at $30
-- **BGS 8.5**: 1 sale, newest 2026-07-18 at $42
-- **Raw**: 1 sale, newest 2026-11-20 at $52
+- **PSA 10**: 17 sales, newest 2026-11-29 at $540
+- **PSA 9**: 19 sales, newest 2026-12-09 at $106
+- **PSA 8**: 19 sales, newest 2026-12-02 at $56
+- **PSA 7**: 11 sales, newest 2026-11-12 at $27
+- **PSA 6**: 5 sales, newest 2026-10-29 at $120
+- **PSA 5**: 4 sales, newest 2026-10-12 at $17
+- **PSA 4**: 1 sale, newest 2026-04-07 at $15
+- **PSA 3**: 1 sale, newest 2026-08-13 at $17
+- **PSA 2**: 1 sale, newest 2026-08-07 at $21
+- **PSA 1**: 2 sales, newest 2026-07-31 at $48
+- **CGC 10**: 9 sales, newest 2026-10-13 at $173
+- **CGC 9.5**: 7 sales, newest 2026-11-18 at $87
+- **CGC 9**: 17 sales, newest 2026-11-22 at $72
+- **CGC 8.5**: 15 sales, newest 2026-11-18 at $56
+- **CGC 8**: 12 sales, newest 2026-11-20 at $30
+- **CGC 7**: 4 sales, newest 2026-10-01 at $18
+- **BGS 9**: 2 sales, newest 2026-07-02 at $43
+- **BGS 8.5**: 1 sale, newest 2025-12-27 at $71
+- **BGS 6.5**: 1 sale, newest 2026-01-10 at $26
 - **BGS 7**: 1 sale, newest 2026-11-08 at $35
 - **CGC 6**: 1 sale, newest 2024-01-13 at $8
-- **CGC 6.5**: 1 sale, newest 2026-11-01 at $25
-- **CGC 7.5**: 3 sales, newest 2026-11-29 at $26
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $25
+- **CGC 7.5**: 6 sales, newest 2026-11-29 at $26
+- **CGC Authentic**: 3 sales, newest 2026-09-13 at $18
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Tears
 `misty-s-tears-japanese-leaders-stadium` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay

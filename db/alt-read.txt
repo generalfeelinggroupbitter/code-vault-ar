@@ -4632,3 +4632,5 @@ mewtwo-japanese-topsun-green-back-150 | MACHINE-FAIL | 2026-12-10 | no exact mat
 mightyena-ex-ruby-sapphire-holo-10 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 misdreavus-japanese-neo-revelation-holo-200 | ONEREAD-DONE | 2026-12-10 | replaced 20 sales of the last 12 months with 102 from Alt; pop 36 grades
 misty-s-golduck-japanese-leaders-stadium-55-holo | ONEREAD-DONE | 2026-12-10 | replaced 42 sales of the last 12 months with 149 from Alt; pop 42 grades
+misty-s-gyarados-japanese-leaders-stadium-130-holo | ONEREAD-DONE | 2026-12-10 | replaced 84 sales of the last 12 months with 202 from Alt; pop 49 grades
+misty-s-seadra-japanese-leaders-stadium-117-holo | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 146 from Alt; pop 40 grades
