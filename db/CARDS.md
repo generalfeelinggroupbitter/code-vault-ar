@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 175900 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 175907 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35975,17 +35975,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-22 at $34
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Heatran Lv.X #97 Holo
-`heatran-lv-x-stormfront-holo-97` · checked 2026-12-08 · -
+`heatran-lv-x-stormfront-holo-97` · checked 2026-12-10 · https://alt.xyz/itm/f1fbb838-df81-4239-8c18-bef8055042f9/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-02 at $18,000
-- **PSA 9**: 22 sales, newest 2026-11-29 at $420
+- **PSA 10**: 6 sales, newest 2026-12-02 at $18,000
+- **PSA 9**: 14 sales, newest 2026-11-29 at $420
 - **PSA 8**: 16 sales, newest 2026-12-07 at $300
+- **PSA 7**: 4 sales, newest 2026-11-28 at $145
+- **PSA 6**: 2 sales, newest 2026-11-15 at $62
 - **PSA 4**: 1 sale, newest 2026-08-03 at $59
+- **PSA 2**: 1 sale, newest 2026-10-12 at $76
+- **PSA 1**: 2 sales, newest 2026-11-10 at $62
 - **CGC 9**: 3 sales, newest 2026-11-19 at $167
 - **CGC 8.5**: 4 sales, newest 2026-09-04 at $120
 - **CGC 8**: 5 sales, newest 2026-07-18 at $90
 - **BGS 8.5**: 1 sale, newest 2026-04-25 at $95
 - **BGS 8**: 1 sale, newest 2026-11-19 at $71
+- **CGC 6.5**: 2 sales, newest 2026-09-27 at $169
+- **CGC 7.5**: 1 sale, newest 2026-02-27 at $50
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $198
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Machamp Lv.X #98 Holo
 `machamp-lv-x-stormfront-98-holo` · checked 2026-12-08 · Alt (31-day)
@@ -36423,9 +36430,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-09 at $432
 
 ## 2008 Pokémon Japanese Stormfront Heatran Lv.X #15 1st Edition Holo
-`heatran-lv-x-japanese-stormfront-1st-edition-holo-15` · checked 2026-12-07 · -
+`heatran-lv-x-japanese-stormfront-1st-edition-holo-15` · checked 2026-12-10 · https://alt.xyz/itm/6f0beff6-4337-43f3-aa87-50a4c57fb0c5/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-06 at $666
+- **PSA 10**: 17 sales, newest 2026-12-06 at $666
 - **PSA 9**: 6 sales, newest 2026-11-30 at $58
 
 ## 2008 Pokémon POP Series 7 Ampharos #1 Holo
