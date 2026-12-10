@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 183050 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 183221 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32831,18 +32831,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-03-25 at $250
 
 ## 2006 Pokémon EX Holon Phantoms Kingdra #10 Holo
-`kingdra-ex-holon-phantoms-holo-10` · checked 2026-12-07 · eBay
+`kingdra-ex-holon-phantoms-holo-10` · checked 2026-12-10 · eBay, https://alt.xyz/itm/005c30a0-ce6e-42ec-9700-0d06e02f93e6/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-23 at $3,500
-- **PSA 9**: 2 sales, newest 2026-02-27 at $175
-- **PSA 8**: 1 sale, newest 2026-08-16 at $125
-- **PSA 7**: 1 sale, newest 2026-02-04 at $55
+- **PSA 10**: 14 sales, newest 2026-11-18 at $2,281
+- **PSA 9**: 17 sales, newest 2026-11-30 at $355
+- **PSA 8**: 16 sales, newest 2026-12-09 at $217
+- **PSA 7**: 10 sales, newest 2026-11-29 at $40
+- **PSA 6**: 3 sales, newest 2026-10-20 at $130
+- **PSA 5**: 6 sales, newest 2026-09-17 at $47
+- **PSA 4**: 1 sale, newest 2026-11-28 at $56
+- **PSA 2**: 2 sales, newest 2026-10-01 at $30
+- **PSA 1**: 3 sales, newest 2026-09-25 at $118
+- **CGC 10**: 7 sales, newest 2026-09-28 at $680
+- **CGC 9.5**: 2 sales, newest 2026-03-23 at $95
+- **CGC 9**: 13 sales, newest 2026-11-03 at $275
+- **CGC 8.5**: 5 sales, newest 2026-10-29 at $110
+- **CGC 8**: 5 sales, newest 2026-11-16 at $51
+- **CGC 7**: 1 sale, newest 2026-10-03 at $95
+- **BGS 9**: 1 sale, newest 2026-11-22 at $204
+- **CGC 6.5**: 1 sale, newest 2026-10-23 at $60
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $52
 
 ## 2006 Pokémon EX Holon Phantoms Kingdra #10 Reverse Holo
-`kingdra-ex-holon-phantoms-reverse-holo-10` · checked 2026-12-07 · eBay
+`kingdra-ex-holon-phantoms-reverse-holo-10` · checked 2026-12-10 · eBay, https://alt.xyz/itm/7fc534c4-9512-437a-b1a0-dd01b8d00792/sold
 
-- **PSA 8**: 1 sale, newest 2025-10-25 at $99
-- **PSA 6**: 1 sale, newest 2026-01-27 at $70
+- **PSA 10**: 4 sales, newest 2026-11-08 at $9,300
+- **PSA 9**: 12 sales, newest 2026-12-03 at $660
+- **PSA 8**: 13 sales, newest 2026-10-12 at $750
+- **PSA 7**: 7 sales, newest 2026-12-03 at $138
+- **PSA 6**: 3 sales, newest 2026-10-29 at $444
+- **PSA 5**: 3 sales, newest 2026-10-10 at $164
+- **PSA 3**: 1 sale, newest 2026-06-22 at $130
+- **PSA 2**: 2 sales, newest 2026-10-16 at $95
+- **PSA 1**: 5 sales, newest 2026-09-16 at $75
+- **CGC 10**: 6 sales, newest 2026-10-18 at $1,090
+- **CGC 9.5**: 2 sales, newest 2026-10-23 at $522
+- **CGC 9**: 5 sales, newest 2026-11-22 at $465
+- **CGC 8.5**: 1 sale, newest 2026-02-09 at $82
+- **CGC 8**: 2 sales, newest 2026-10-03 at $187
+- **BGS 9**: 1 sale, newest 2026-07-12 at $143
+- **CGC 6**: 2 sales, newest 2026-12-03 at $125
+- **CGC Authentic**: 1 sale, newest 2025-12-28 at $30
 
 ## 2006 Pokémon EX Holon Phantoms Latias #11 Holo
 `latias-ex-holon-phantoms-holo-11` · checked 2026-12-07 · eBay

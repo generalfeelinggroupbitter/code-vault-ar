@@ -4365,3 +4365,5 @@ kangaskhan-japanese-vending-series-3-115 | ONEREAD-DONE | 2026-12-10 | replaced 
 karen-s-tyranitar-japanese-vs-series-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 96 from Alt; pop 37 grades
 karen-s-umbreon-japanese-vs-series-1st-edition-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 40 sales of the last 12 months with 181 from Alt; pop 48 grades
 kingdra-ex-ex-dragon-holo-92 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 155 from Alt; pop 40 grades
+kingdra-ex-holon-phantoms-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 107 from Alt; pop 33 grades
+kingdra-ex-holon-phantoms-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 69 from Alt; pop 31 grades
