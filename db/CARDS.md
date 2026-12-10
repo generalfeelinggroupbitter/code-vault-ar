@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 177835 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178062 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15143,18 +15143,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-15 at $123
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndoom #229 Holo
-`houndoom-japanese-neo-discovery-holo-229` · checked 2026-12-05 · -
+`houndoom-japanese-neo-discovery-holo-229` · checked 2026-12-10 · https://alt.xyz/itm/90e5688e-0343-4109-a950-8142ed76e537/sold
 
-- **PSA 10**: 23 sales, newest 2026-12-03 at $623
-- **PSA 9**: 16 sales, newest 2026-11-22 at $140
-- **PSA 8**: 3 sales, newest 2026-11-15 at $134
-- **CGC 10**: 1 sale, newest 2026-11-18 at $189
-- **CGC 9.5**: 1 sale, newest 2026-06-01 at $91
-- **CGC 9**: 4 sales, newest 2026-11-03 at $115
-- **CGC 8.5**: 2 sales, newest 2026-12-03 at $69
-- **CGC 8**: 2 sales, newest 2026-11-23 at $75
-- **CGC 7**: 1 sale, newest 2026-11-16 at $50
-- **Raw**: 1 sale, newest 2026-11-22 at $57
+- **PSA 10**: 21 sales, newest 2026-12-08 at $655
+- **PSA 9**: 18 sales, newest 2026-12-08 at $95
+- **PSA 8**: 13 sales, newest 2026-12-07 at $88
+- **PSA 7**: 2 sales, newest 2026-08-16 at $53
+- **PSA 6**: 9 sales, newest 2026-10-07 at $55
+- **PSA 5**: 4 sales, newest 2026-12-07 at $50
+- **PSA 3**: 2 sales, newest 2026-08-03 at $20
+- **PSA 2**: 1 sale, newest 2026-08-09 at $31
+- **PSA 1**: 1 sale, newest 2026-09-17 at $119
+- **CGC 10**: 14 sales, newest 2026-11-30 at $250
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $91
+- **CGC 9**: 17 sales, newest 2026-11-02 at $115
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $80
+- **CGC 8**: 12 sales, newest 2026-11-23 at $75
+- **CGC 7**: 6 sales, newest 2026-11-16 at $50
+- **BGS 9.5**: 1 sale, newest 2026-05-03 at $178
+- **BGS 9**: 3 sales, newest 2026-05-12 at $125
+- **BGS 8.5**: 1 sale, newest 2026-06-01 at $65
+- **CGC 4.5**: 1 sale, newest 2026-10-31 at $20
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $24
+- **CGC 6.5**: 4 sales, newest 2026-11-08 at $46
+- **CGC 7.5**: 6 sales, newest 2026-10-25 at $41
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-11-18 at $700
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndour #228 Holo
 `houndour-japanese-neo-discovery-holo-228` · checked 2026-12-05 · -
@@ -15460,14 +15474,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-06-07 at $2,640
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Houndoom #229 Holo
-`houndoom-japanese-neo-revelation-holo-229` · checked 2026-12-05 · -
+`houndoom-japanese-neo-revelation-holo-229` · checked 2026-12-10 · https://alt.xyz/itm/4b62da07-b3f0-47d5-a256-7f26d320f274/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-09 at $1,500
-- **PSA 9**: 17 sales, newest 2026-12-03 at $340
-- **PSA 8**: 8 sales, newest 2026-10-09 at $280
-- **CGC 9**: 1 sale, newest 2026-04-22 at $126
-- **CGC 8**: 1 sale, newest 2021-03-25 at $65
-- **BGS 9**: 1 sale, newest 2026-12-02 at $189
+- **PSA 10**: 17 sales, newest 2026-11-12 at $2,125
+- **PSA 9**: 18 sales, newest 2026-12-03 at $340
+- **PSA 8**: 19 sales, newest 2026-12-06 at $256
+- **PSA 7**: 16 sales, newest 2026-11-22 at $190
+- **PSA 6**: 15 sales, newest 2026-12-03 at $185
+- **PSA 5**: 9 sales, newest 2026-11-08 at $150
+- **PSA 2**: 1 sale, newest 2026-05-23 at $94
+- **PSA 1**: 2 sales, newest 2026-07-06 at $150
+- **CGC 10**: 10 sales, newest 2026-11-13 at $785
+- **CGC 9.5**: 2 sales, newest 2026-09-13 at $375
+- **CGC 9**: 12 sales, newest 2026-11-29 at $270
+- **CGC 8.5**: 11 sales, newest 2026-12-01 at $225
+- **CGC 8**: 8 sales, newest 2026-09-27 at $118
+- **CGC 7**: 1 sale, newest 2025-12-26 at $46
+- **BGS 9.5**: 5 sales, newest 2026-09-06 at $465
+- **BGS 9**: 3 sales, newest 2026-12-02 at $189
+- **BGS 8.5**: 2 sales, newest 2026-10-18 at $250
+- **BGS 8**: 1 sale, newest 2026-10-11 at $225
+- **CGC 5**: 1 sale, newest 2026-10-18 at $91
+- **CGC 6**: 1 sale, newest 2026-10-25 at $86
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $120
+- **CGC 7.5**: 4 sales, newest 2026-10-31 at $200
+- **CGC Pristine 10**: 1 sale, newest 2026-10-29 at $3,324
+- **PSA 3.5**: 1 sale, newest 2026-07-15 at $103
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Jumpluff #189 Holo
 `jumpluff-japanese-neo-revelation-holo-189` · checked 2026-12-05 · -

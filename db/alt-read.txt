@@ -4275,3 +4275,5 @@ houndoom-aquapolis-holo-h11 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of th
 houndoom-ex-unseen-forces-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 68 from Alt; pop 29 grades
 houndoom-ex-unseen-forces-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 71 from Alt; pop 28 grades
 houndoom-japanese-mysterious-mountains-1st-edition-holo-70 | ONEREAD-DONE | 2026-12-10 | replaced 56 sales of the last 12 months with 60 from Alt; pop 25 grades
+houndoom-japanese-neo-discovery-holo-229 | ONEREAD-DONE | 2026-12-10 | replaced 43 sales of the last 12 months with 144 from Alt; pop 43 grades
+houndoom-japanese-neo-revelation-holo-229 | ONEREAD-DONE | 2026-12-10 | replaced 25 sales of the last 12 months with 151 from Alt; pop 45 grades
