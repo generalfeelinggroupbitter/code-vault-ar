@@ -4420,3 +4420,5 @@ larvitar-ex-delta-species-reverse-holo-73 | ONEREAD-DONE | 2026-12-10 | replaced
 larvitar-ex-emerald-reverse-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 45 from Alt; pop 26 grades
 latias-ex-delta-species-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 129 from Alt; pop 34 grades
 latias-ex-delta-species-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 107 from Alt; pop 38 grades
+latias-ex-ex-dragon-holo-93 | ONEREAD-DONE | 2026-12-10 | replaced 58 sales of the last 12 months with 227 from Alt; pop 49 grades
+latias-ex-holon-phantoms-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 125 from Alt; pop 34 grades
