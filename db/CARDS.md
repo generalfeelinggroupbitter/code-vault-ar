@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190344 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190313 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23560,25 +23560,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 5**: 1 sale, newest 2026-05-17 at $4,750
 
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) 1st Edition
-`lugia-japanese-wind-from-the-sea-1st-edition-holo-90` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
+`lugia-japanese-wind-from-the-sea-1st-edition-holo-90` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt, https://alt.xyz/itm/48a43264-253b-497f-b5f0-5de2977296de/sold
 
-- **PSA 10**: 67 sales, newest 2026-11-23 at $48,000
+- **PSA 10**: 59 sales, newest 2026-11-22 at $48,000
 - **PSA 9**: 26 sales, newest 2026-11-10 at $13,100
-- **PSA 8**: 18 sales, newest 2026-11-01 at $11,400
-- PSA 7: *none found*
+- **PSA 8**: 17 sales, newest 2026-11-01 at $11,400
+- **PSA 7**: 2 sales, newest 2026-08-06 at $8,111
 - PSA 6: *none found*
 - PSA 5: *none found*
-- **PSA 4**: 4 sales, newest 2026-11-15 at $3,550
-- PSA 3: *none found*
+- **PSA 4**: 6 sales, newest 2026-11-15 at $3,550
+- **PSA 3**: 1 sale, newest 2026-11-09 at $3,750
 - **PSA 2**: 2 sales, newest 2026-04-08 at $6,888
-- PSA 1: *none found*
-- **CGC 9.5**: 1 sale, newest 2026-08-22 at $27,000
+- **PSA 1**: 1 sale, newest 2026-09-13 at $2,010
 - **CGC 8**: 1 sale, newest 2026-03-15 at $6,300
 - **BGS 9.5**: 2 sales, newest 2025-11-17 at $5,000
 - **BGS 9**: 1 sale, newest 2026-10-12 at $14,100
 - **BGS 8.5**: 1 sale, newest 2025-11-30 at $4,050
 - **BGS 8**: 1 sale, newest 2024-07-01 at $1,375
 - **BGS 6.5**: 1 sale, newest 2024-04-16 at $975
+- **CGC Pristine 10**: 1 sale, newest 2026-09-24 at $75,000
 
 ## 2002 Pokémon Japanese Wind from the Sea Nidoking #088 Holo (Crystal type) (Unlimited)
 `nidoking-japanese-wind-from-the-sea-holo-88` · checked 2026-12-04 · Goldin, eBay (3-year)
@@ -37355,11 +37355,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-09-06 at $42
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Lugia #299 Holo
-`lugia-japanese-diamond-pearl-shining-darkness-holo-299` · checked 2026-12-08 · -
+`lugia-japanese-diamond-pearl-shining-darkness-holo-299` · checked 2026-12-10 · https://alt.xyz/itm/9280bedc-b454-475d-94e1-de494942152f/sold
 
-- **PSA 10**: 37 sales, newest 2026-11-24 at $2,400
-- **PSA 9**: 37 sales, newest 2026-12-03 at $360
+- **PSA 10**: 16 sales, newest 2026-11-24 at $2,400
+- **PSA 9**: 16 sales, newest 2026-12-03 at $360
 - **PSA 8**: 11 sales, newest 2026-11-22 at $357
+- **PSA 7**: 7 sales, newest 2026-11-07 at $191
+- **PSA 6**: 3 sales, newest 2026-12-09 at $132
+- **PSA 5**: 1 sale, newest 2026-03-15 at $52
+- **PSA 4**: 1 sale, newest 2026-04-11 at $34
+- **PSA 1**: 2 sales, newest 2026-08-07 at $160
 - **BGS 9.5**: 1 sale, newest 2026-05-25 at $610
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Mew #182 1st Edition Holo

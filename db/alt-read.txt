@@ -4480,3 +4480,5 @@ ludicolo-japanese-diamond-pearl-shining-darkness-holo-322 | ONEREAD-DONE | 2026-
 lugia-ex-ex-unseen-forces-holo-105 | ONEREAD-DONE | 2026-12-10 | replaced 35 sales of the last 12 months with 185 from Alt; pop 49 grades
 lugia-ex-unseen-forces-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 123 from Alt; pop 32 grades
 lugia-ex-unseen-forces-reverse-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 130 from Alt; pop 38 grades
+lugia-japanese-diamond-pearl-shining-darkness-holo-299 | ONEREAD-DONE | 2026-12-10 | replaced 86 sales of the last 12 months with 58 from Alt; pop 17 grades
+lugia-japanese-wind-from-the-sea-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 50 sales of the last 12 months with 47 from Alt; pop 38 grades
