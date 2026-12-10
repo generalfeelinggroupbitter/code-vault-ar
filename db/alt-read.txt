@@ -4482,3 +4482,5 @@ lugia-ex-unseen-forces-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of
 lugia-ex-unseen-forces-reverse-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 130 from Alt; pop 38 grades
 lugia-japanese-diamond-pearl-shining-darkness-holo-299 | ONEREAD-DONE | 2026-12-10 | replaced 86 sales of the last 12 months with 58 from Alt; pop 17 grades
 lugia-japanese-wind-from-the-sea-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 50 sales of the last 12 months with 47 from Alt; pop 38 grades
+lugia-japanese-wind-from-the-sea-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 27 from Alt; pop 39 grades
+lum-berry-ex-ruby-sapphire-reverse-holo-84 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 12 from Alt; pop 17 grades

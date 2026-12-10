@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190313 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190334 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23544,20 +23544,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-04 at $500
 
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) (Unlimited)
-`lugia-japanese-wind-from-the-sea-holo-90` · checked 2026-12-07 · eBay (3-year), Alt
+`lugia-japanese-wind-from-the-sea-holo-90` · checked 2026-12-10 · eBay (3-year), Alt, https://alt.xyz/itm/6055c8ef-0c7b-4847-ab65-bdb0b5de4a7c/sold
 
-- **PSA 10**: 10 sales, newest 2026-10-29 at $69,000
-- **PSA 9**: 3 sales, newest 2026-11-10 at $13,100
+- **PSA 10**: 15 sales, newest 2026-10-29 at $69,000
+- **PSA 9**: 2 sales, newest 2026-01-21 at $7,000
 - **PSA 8**: 2 sales, newest 2026-08-21 at $10,500
 - **PSA 7**: 1 sale, newest 2026-07-06 at $9,500
 - **PSA 6**: 1 sale, newest 2026-07-22 at $6,800
-- **PSA 5**: 1 sale, newest 2026-10-15 at $5,800
+- **PSA 5**: 3 sales, newest 2026-10-15 at $5,800
 - **PSA 4**: 1 sale, newest 2026-01-23 at $2,499
-- **PSA 3**: 1 sale, newest 2026-09-01 at $3,000
+- **PSA 3**: 3 sales, newest 2026-09-27 at $2,640
 - **PSA 2**: 2 sales, newest 2026-01-14 at $1,700
-- **PSA 1**: 1 sale, newest 2026-01-26 at $1,700
+- **PSA 1**: 1 sale, newest 2026-01-27 at $1,700
 - **BGS 9.5**: 3 sales, newest 2026-11-08 at $20,400
-- **BGS 5**: 1 sale, newest 2026-05-17 at $4,750
+- **BGS 3**: 1 sale, newest 2026-06-16 at $3,333
+- **CGC 2.5**: 1 sale, newest 2026-11-04 at $2,800
+- **CGC 7.5**: 1 sale, newest 2026-05-03 at $6,600
 
 ## 2002 Pokémon Japanese Wind from the Sea Lugia #090 Holo (Crystal type) 1st Edition
 `lugia-japanese-wind-from-the-sea-1st-edition-holo-90` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt, https://alt.xyz/itm/48a43264-253b-497f-b5f0-5de2977296de/sold
@@ -27313,9 +27315,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-08-13 at $300
 
 ## 2003 Pokémon EX Ruby & Sapphire Lum Berry #84 Reverse Holo
-`lum-berry-ex-ruby-sapphire-reverse-holo-84` · checked 2026-12-05 · -
+`lum-berry-ex-ruby-sapphire-reverse-holo-84` · checked 2026-12-10 · https://alt.xyz/itm/f0f8d582-89e7-4187-b5e2-dea159620820/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-21 at $162
+- **PSA 10**: 2 sales, newest 2026-06-21 at $162
+- **PSA 9**: 1 sale, newest 2026-05-12 at $27
+- **PSA 8**: 1 sale, newest 2026-10-16 at $27
+- **CGC 10**: 1 sale, newest 2026-10-07 at $100
+- **CGC 9**: 3 sales, newest 2026-10-25 at $20
+- **CGC 6**: 2 sales, newest 2026-02-17 at $7
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-05-24 at $52
 
 ## 2003 Pokémon EX Ruby & Sapphire Magmar ex #100 Holo
 `magmar-ex-ex-ruby-sapphire-holo-100` · checked 2026-12-05 · -
