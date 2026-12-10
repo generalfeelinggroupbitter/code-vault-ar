@@ -2146,11 +2146,11 @@ function renderPlans(main) {
     same.forEach((x) => ul.append(el("li", "", x)));
     if (more.length) { ul.append(el("li", "pkey", below ? "Extra with " + p.name : "")); more.forEach((x) => ul.append(el("li", "hl", x))); }
     c.append(ul);
-    const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "unlimited" ? "Go Unlimited" : "Choose Plus"); b.type = "button";
+    const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "unlimited" ? "Try 3 days free" : "Choose Plus"); b.type = "button";
     if (p.id === cur.id || p.id === "free") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
     c.append(b); box.append(c);
   });
-  main.append(box, el("div", "plannote", CVPlans.LAUNCH_NOTE));
+  main.append(box, el("div", "plannote", CVPlans.TRIAL_NOTE + " " + CVPlans.LAUNCH_NOTE));   // owner, 10 Dec 16:53-16:54: 3 days of Unlimited free, then it switches to paid Unlimited
 }
 
 /* ---------- routing ---------- */
