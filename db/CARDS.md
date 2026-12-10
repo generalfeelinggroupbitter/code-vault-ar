@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 201472 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 201530 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -661,9 +661,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-03-01 at $17
 
 ## 1995 Pokémon Japanese Topsun Green Back Nidorina #30
-`nidorina-japanese-topsun-green-back-30` · checked 2026-12-05 · -
+`nidorina-japanese-topsun-green-back-30` · checked 2026-12-10 · https://alt.xyz/itm/45de63d1-2d94-418c-a3e0-7b08cd28c1f9/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-12 at $280
+- **PSA 10**: 4 sales, newest 2026-12-05 at $929
+- **PSA 9**: 3 sales, newest 2026-09-13 at $126
+- **PSA 8**: 1 sale, newest 2026-03-08 at $16
+- **PSA 5**: 1 sale, newest 2026-09-20 at $22
+- **PSA 4**: 1 sale, newest 2026-11-20 at $14
 
 ## 1995 Pokémon Japanese Topsun Green Back Omanyte #138
 `omanyte-japanese-topsun-green-back-138` · checked 2026-12-05 · -
@@ -6493,12 +6497,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-06 at $999
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Nidoran♂ #32
-`nidoran-m-japanese-vending-series-1-32` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`nidoran-m-japanese-vending-series-1-32` · checked 2026-12-10 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/66c5e2e6-c99d-42e2-8c9e-ece2136eeafe/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-18 at $1,160
-- **CGC 5.5**: 1 sale, newest 2026-10-19 at $18
-- **CGC 6**: 1 sale, newest 2026-10-19 at $17
-- **CGC 7.5**: 1 sale, newest 2026-10-06 at $29
+- **PSA 10**: 15 sales, newest 2026-11-21 at $385
+- **PSA 9**: 14 sales, newest 2026-12-04 at $91
+- **PSA 8**: 7 sales, newest 2026-09-19 at $46
+- **PSA 7**: 1 sale, newest 2026-04-05 at $14
+- **PSA 6**: 2 sales, newest 2026-10-27 at $40
+- **PSA 4**: 2 sales, newest 2026-05-15 at $24
+- **CGC 10**: 2 sales, newest 2026-11-06 at $200
+- **CGC 9**: 7 sales, newest 2026-11-12 at $41
+- **CGC 8**: 1 sale, newest 2026-11-22 at $21
+- **CGC 7**: 1 sale, newest 2026-11-22 at $25
+- **CGC 3.5**: 1 sale, newest 2026-11-30 at $9
+- **CGC 4**: 1 sale, newest 2026-11-30 at $6
+- **CGC 4.5**: 3 sales, newest 2026-12-01 at $23
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Parasect #47
 `parasect-japanese-vending-series-1-47` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)

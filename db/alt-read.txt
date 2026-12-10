@@ -4670,3 +4670,5 @@ nidoqueen-skyridge-holo-h21 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of th
 nidoran-ex-firered-leafgreen-reverse-holo-70 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 1 from Alt
 nidoran-f-japanese-vending-series-1-29 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 67 from Alt; pop 8 grades
 nidoran-legendary-collection-reverse-holo-83 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 122 from Alt; pop 36 grades
+nidoran-m-japanese-vending-series-1-32 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 57 from Alt; pop 28 grades
+nidorina-japanese-topsun-green-back-30 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 9 from Alt; pop 10 grades
