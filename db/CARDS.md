@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 193955 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 194045 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31251,10 +31251,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-26 at $65
 
 ## 2005 Pokémon EX Emerald Meditite #55 Reverse Holo
-`meditite-ex-emerald-reverse-holo-55` · checked 2026-12-08 · eBay
+`meditite-ex-emerald-reverse-holo-55` · checked 2026-12-10 · eBay, https://alt.xyz/itm/050cd235-82e0-4948-9a55-ff2990520a08/sold
 
-- **PSA 10**: 1 sale, newest 2025-08-17 at $249
-- **PSA 9**: 1 sale, newest 2026-03-22 at $88
+- **PSA 10**: 3 sales, newest 2026-11-22 at $3,720
+- **PSA 9**: 12 sales, newest 2026-11-22 at $214
+- **PSA 8**: 3 sales, newest 2026-11-25 at $125
+- **PSA 6**: 1 sale, newest 2026-10-09 at $40
+- **CGC 10**: 9 sales, newest 2026-11-08 at $280
+- **CGC 9**: 3 sales, newest 2026-04-22 at $40
+- **CGC 8.5**: 2 sales, newest 2026-08-06 at $40
+- **CGC 8**: 1 sale, newest 2026-10-18 at $30
+- **BGS 9**: 1 sale, newest 2025-12-28 at $24
+- **CGC 7.5**: 1 sale, newest 2026-04-06 at $25
+- **CGC Authentic**: 2 sales, newest 2026-07-19 at $65
 
 ## 2005 Pokémon EX Emerald Milotic ex #96 Holo
 `milotic-ex-ex-emerald-holo-96` · checked 2026-12-08 · Fanatics, Heritage
@@ -33452,11 +33461,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-02 at $15
 
 ## 2006 Pokémon EX Crystal Guardians Meditite #56 Reverse Holo
-`meditite-ex-crystal-guardians-reverse-holo-56` · checked 2026-12-08 · eBay
+`meditite-ex-crystal-guardians-reverse-holo-56` · checked 2026-12-10 · eBay, https://alt.xyz/itm/80155781-9041-4a24-b0a0-4f6ea02d4d6c/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-17 at $114
-- **PSA 9**: 1 sale, newest 2026-09-28 at $122
-- **CGC 10**: 1 sale, newest 2026-06-24 at $565
+- **PSA 10**: 10 sales, newest 2026-11-04 at $2,142
+- **PSA 9**: 16 sales, newest 2026-11-19 at $203
+- **PSA 8**: 6 sales, newest 2026-12-08 at $57
+- **PSA 7**: 2 sales, newest 2026-10-01 at $60
+- **PSA 6**: 2 sales, newest 2026-07-21 at $20
+- **PSA 5**: 1 sale, newest 2026-08-14 at $17
+- **CGC 10**: 9 sales, newest 2026-10-02 at $275
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $30
+- **CGC 9**: 2 sales, newest 2026-08-02 at $42
+- **CGC 8.5**: 2 sales, newest 2026-04-26 at $14
+- **CGC 8**: 2 sales, newest 2026-10-18 at $66
+- **CGC 6**: 1 sale, newest 2026-09-06 at $13
+- **CGC 7.5**: 2 sales, newest 2026-10-04 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-06-24 at $565
 
 ## 2006 Pokémon EX Crystal Guardians Mudkip #57 Reverse Holo
 `mudkip-ex-crystal-guardians-reverse-holo-57` · checked 2026-12-08 · Alt, eBay
