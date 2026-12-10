@@ -5003,3 +5003,5 @@ shiftry-ex-hidden-legends-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales
 shiftry-ex-hidden-legends-reverse-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 26 from Alt; pop 18 grades
 shiftry-ex-legend-maker-reverse-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 54 from Alt; pop 24 grades
 shining-celebi-japanese-neo-destiny-holo-251 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 8 from Alt; pop 13 grades
+shining-celebi-neo-destiny-unlimited-holo-106 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 223 from Alt; pop 53 grades
+shining-charizard-japanese-neo-destiny-holo-6 | ONEREAD-DONE | 2026-12-11 | replaced 26 sales of the last 12 months with 91 from Alt; pop 35 grades
