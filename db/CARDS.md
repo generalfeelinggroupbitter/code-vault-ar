@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 180341 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 180502 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30511,15 +30511,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-04 at $400
 
 ## 2005 Pokémon EX Unseen Forces Jolteon #8 Holo
-`jolteon-ex-unseen-forces-holo-8` · checked 2026-12-06 · Fanatics
+`jolteon-ex-unseen-forces-holo-8` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/7fc071e1-229a-4eff-84ca-bfc1ea641b3c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $3,120
+- **PSA 10**: 13 sales, newest 2026-11-29 at $1,807
+- **PSA 9**: 14 sales, newest 2026-11-12 at $400
+- **PSA 8**: 16 sales, newest 2026-12-05 at $105
+- **PSA 7**: 5 sales, newest 2026-10-18 at $142
+- **PSA 6**: 3 sales, newest 2026-11-01 at $118
+- **PSA 5**: 1 sale, newest 2026-07-25 at $30
+- **PSA 3**: 1 sale, newest 2026-05-17 at $21
+- **CGC 10**: 3 sales, newest 2026-11-05 at $828
+- **CGC 9.5**: 3 sales, newest 2026-10-05 at $475
+- **CGC 9**: 10 sales, newest 2026-10-06 at $199
+- **CGC 8.5**: 5 sales, newest 2026-10-04 at $140
+- **CGC 8**: 2 sales, newest 2026-09-04 at $134
+- **BGS 9.5**: 1 sale, newest 2026-09-26 at $338
+- **CGC 7.5**: 4 sales, newest 2026-09-03 at $65
+- **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $1,320
 
 ## 2005 Pokémon EX Unseen Forces Jolteon #8 Reverse Holo
-`jolteon-ex-unseen-forces-reverse-holo-8` · checked 2026-12-06 · eBay, Goldin, Heritage
+`jolteon-ex-unseen-forces-reverse-holo-8` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/bc312af6-8755-412d-843e-02a3cf1a6560/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-15 at $2,000
-- **PSA 9**: 1 sale, newest 2026-04-13 at $499
+- **PSA 10**: 10 sales, newest 2026-11-26 at $8,100
+- **PSA 9**: 16 sales, newest 2026-11-18 at $950
+- **PSA 8**: 15 sales, newest 2026-11-19 at $446
+- **PSA 7**: 5 sales, newest 2026-10-18 at $295
+- **PSA 6**: 3 sales, newest 2026-10-23 at $203
+- **PSA 4**: 1 sale, newest 2026-10-01 at $125
+- **PSA 2**: 2 sales, newest 2026-04-19 at $57
+- **PSA 1**: 4 sales, newest 2026-11-08 at $77
+- **CGC 10**: 3 sales, newest 2026-12-06 at $1,300
+- **CGC 9**: 5 sales, newest 2026-10-26 at $500
+- **CGC 8**: 3 sales, newest 2026-10-31 at $450
+- **BGS 9.5**: 2 sales, newest 2026-08-02 at $345
+- **BGS 8.5**: 1 sale, newest 2026-07-26 at $130
+- **BGS 7**: 1 sale, newest 2026-08-16 at $100
+- **CGC 5**: 1 sale, newest 2026-07-22 at $60
+- **CGC 5.5**: 1 sale, newest 2026-05-21 at $80
+- **CGC 6**: 2 sales, newest 2026-10-02 at $120
+- **CGC 6.5**: 3 sales, newest 2026-10-20 at $149
+- **CGC 7.5**: 1 sale, newest 2026-03-28 at $1,125
+- **PSA 8.5**: 2 sales, newest 2026-06-16 at $375
 
 ## 2005 Pokémon EX Unseen Forces Lanturn #40 Reverse Holo
 `lanturn-ex-unseen-forces-reverse-holo-40` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay

@@ -4323,3 +4323,5 @@ jasmine-s-steelix-japanese-vs-series-holo-32 | MACHINE-FAIL | 2026-12-10 | no ex
 jigglypuff-japanese-topsun-blue-back-39 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 jolteon-ex-ex-delta-species-holo-109 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 142 from Alt; pop 39 grades
 jolteon-ex-sar-japanese-terastal-festival-209 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 149 from Alt; pop 31 grades
+jolteon-ex-unseen-forces-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 83 from Alt; pop 31 grades
+jolteon-ex-unseen-forces-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 81 from Alt; pop 29 grades
