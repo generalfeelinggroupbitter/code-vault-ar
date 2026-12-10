@@ -26,67 +26,85 @@
    "d": "2026-12-02",
    "g": "PSA 9",
    "usd": 12000,
-   "v": "eBay (buy now, via Alt)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-26",
    "g": "PSA 10",
    "usd": 19800,
-   "v": "Alt (auction, 33 bids)"
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-11-02",
    "g": "PSA 5",
    "usd": 2225,
-   "v": "eBay (auction, 22 bids)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-22",
    "g": "PSA 1",
    "usd": 1675,
-   "v": "Alt sold data (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-14",
+   "d": "2026-09-13",
    "g": "PSA 9",
    "usd": 4320,
-   "v": "Fanatics Collect (auction)"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-09-14",
+   "d": "2026-09-13",
    "g": "PSA 10",
    "usd": 15600,
-   "v": "Fanatics Collect (auction)"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-09-10",
    "g": "PSA 8",
    "usd": 8200,
-   "v": "Alt sold data (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "PSA 7",
+   "usd": 2500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-29",
+   "g": "PSA 10",
+   "usd": 14250,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-04-25",
    "g": "PSA 10",
    "usd": 15000,
-   "v": "Buy now (Alt recent transactions)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-05",
    "g": "BGS 8.5",
    "usd": 2600,
-   "v": "eBay (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-17",
+   "d": "2026-03-16",
    "g": "PSA 3",
    "usd": 786,
-   "v": "Fanatics Collect (buy now)"
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-01-19",
+   "d": "2026-01-18",
    "g": "PSA 10",
    "usd": 8700,
-   "v": "Fanatics Collect (auction)"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "PSA 10",
+   "usd": 9000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2025-12-06",
@@ -232,7 +250,103 @@
   ],
   [
    "PSA 8",
-   23
+   24
+  ],
+  [
+   "PSA 7",
+   21
+  ],
+  [
+   "PSA 6",
+   19
+  ],
+  [
+   "PSA 5",
+   13
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   6
+  ],
+  [
+   "PSA 2",
+   3
+  ],
+  [
+   "PSA 1",
+   6
+  ],
+  [
+   "PSA Authentic",
+   1
+  ],
+  [
+   "BGS 9.5",
+   1
+  ],
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "BGS 8.5",
+   2
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "BGS 7",
+   1
+  ],
+  [
+   "BGS 5.5",
+   1
+  ],
+  [
+   "BGS 5",
+   1
+  ],
+  [
+   "BGS 4",
+   1
+  ],
+  [
+   "BGS 3.5",
+   1
+  ],
+  [
+   "CGC 10",
+   2
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5",
+   3
   ]
  ],
  "note": "Unlimited (no 1st Edition mark) Crystal-type Ho-Oh, secret rare 091/088 from Japanese Split Earth (e-Card series 4). The 1st Edition copy is a different card with its own file. Rows whose title did not say 1st Edition or Unlimited were left out. The PSA 9 at $12,000 (eBay buy now, 2 Dec 2026) is far above the $4,320 PSA 9 of Sep 2026; kept as a real sale but treat with care. Pop from the Alt item page, 4 Dec 2026 (PSA 10: 62, PSA 9: 51, PSA 8: 23). Heritage archive prices were hidden behind sign-in, so Heritage is not counted as searched.",
@@ -240,7 +354,8 @@
   "Alt",
   "eBay (3-year)",
   "Goldin",
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "https://alt.xyz/itm/c08ebe9d-acb7-459b-a1d4-9389eccb422a/sold"
  ],
  "searched": [
   "Alt",
@@ -249,7 +364,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-10",
  "why": "scan",
  "noSales": [
   "PSA 2",

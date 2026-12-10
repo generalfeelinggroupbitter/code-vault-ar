@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 177168 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 177174 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22467,16 +22467,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-08-09 at $1,614
 
 ## 2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo (Crystal type, Unlimited)
-`ho-oh-japanese-split-earth-holo-91` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Fanatics Collect
+`ho-oh-japanese-split-earth-holo-91` · checked 2026-12-10 · Alt, eBay (3-year), Goldin, Fanatics Collect, https://alt.xyz/itm/c08ebe9d-acb7-459b-a1d4-9389eccb422a/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-26 at $19,800
+- **PSA 10**: 13 sales, newest 2026-11-26 at $19,800
 - **PSA 9**: 5 sales, newest 2026-12-02 at $12,000
 - **PSA 8**: 2 sales, newest 2026-09-10 at $8,200
-- PSA 7: *none found*
+- **PSA 7**: 1 sale, newest 2026-06-29 at $2,500
 - **PSA 6**: 1 sale, newest 2024-03-31 at $514
 - **PSA 5**: 1 sale, newest 2026-11-02 at $2,225
 - **PSA 4**: 1 sale, newest 2025-11-10 at $650
-- **PSA 3**: 1 sale, newest 2026-03-17 at $786
+- **PSA 3**: 1 sale, newest 2026-03-16 at $786
 - PSA 2: *none found*
 - **PSA 1**: 1 sale, newest 2026-10-22 at $1,675
 - **CGC 9**: 1 sale, newest 2025-09-22 at $1,860
@@ -22489,14 +22489,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-09-15 at $597
 
 ## 2002 Pokémon Japanese Split Earth Ho-Oh #091 Holo 1st Edition (Crystal type)
-`ho-oh-japanese-split-earth-1st-edition-holo-91` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Fanatics Collect, Heritage
+`ho-oh-japanese-split-earth-1st-edition-holo-91` · checked 2026-12-10 · Alt, eBay (3-year), Goldin, Fanatics Collect, Heritage, https://alt.xyz/itm/9ef97878-ba07-447e-a624-402de54f22b2/sold
 
-- **PSA 10**: 32 sales, newest 2026-11-26 at $17,434
-- **PSA 9**: 7 sales, newest 2026-10-17 at $5,750
-- **PSA 8**: 8 sales, newest 2026-08-15 at $3,300
-- **PSA 7**: 1 sale, newest 2024-08-05 at $960
-- **PSA 6**: 5 sales, newest 2026-11-07 at $2,650
-- **PSA 5**: 1 sale, newest 2025-01-25 at $400
+- **PSA 10**: 28 sales, newest 2026-11-26 at $17,434
+- **PSA 9**: 9 sales, newest 2026-10-11 at $5,237
+- **PSA 8**: 9 sales, newest 2026-08-15 at $3,300
+- **PSA 7**: 3 sales, newest 2026-09-01 at $3,300
+- **PSA 6**: 6 sales, newest 2026-11-07 at $2,650
+- **PSA 5**: 2 sales, newest 2026-07-19 at $2,400
 - **PSA 4**: 2 sales, newest 2026-10-24 at $2,019
 - **PSA 3**: 1 sale, newest 2026-07-28 at $1,700
 - **PSA 2**: 1 sale, newest 2025-05-24 at $500
@@ -22504,16 +22504,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2024-06-17 at $1,500
 - **CGC 9**: 1 sale, newest 2024-06-10 at $810
 - **CGC 7**: 1 sale, newest 2025-08-03 at $519
-- **BGS 9.5**: 2 sales, newest 2026-12-03 at $7,000
+- **BGS 9.5**: 3 sales, newest 2026-12-03 at $7,000
 - **BGS 9**: 1 sale, newest 2024-11-04 at $1,080
-- **BGS 8.5**: 1 sale, newest 2024-01-07 at $756
+- **BGS 8.5**: 3 sales, newest 2026-08-05 at $2,600
 - **BGS 8**: 1 sale, newest 2024-11-18 at $750
-- **Raw**: 5 sales, newest 2026-11-17 at $1,300
+- **Raw**: 3 sales, newest 2025-10-22 at $1,550
 - **BGS 6**: 1 sale, newest 2024-09-25 at $450
 - **CGC 6**: 1 sale, newest 2025-05-26 at $630
 - **CGC 6.5**: 2 sales, newest 2025-06-26 at $700
 - **CGC Gem Mint 10**: 1 sale, newest 2025-05-05 at $1,740
-- **SGC 6**: 1 sale, newest 2026-04-09 at $1,250
 
 ## 2002 Pokémon Japanese Split Earth Jolteon #037 Holo 1st Edition
 `jolteon-japanese-split-earth-1st-edition-holo-37` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
