@@ -4883,3 +4883,5 @@ rayquaza-ex-ex-dragon-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 16 sales of
 rayquaza-ex-holon-phantoms-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 64 sales of the last 12 months with 192 from Alt; pop 48 grades
 rayquaza-ex-holon-phantoms-reverse-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 143 from Alt; pop 45 grades
 rayquaza-ex-holon-phantoms-reverse-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 127 from Alt; pop 39 grades
+rayquaza-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-442 | ONEREAD-DONE | 2026-12-11 | replaced 90 sales of the last 12 months with 63 from Alt; pop 17 grades
+rayquaza-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-11 | replaced 77 sales of the last 12 months with 63 from Alt; pop 27 grades
