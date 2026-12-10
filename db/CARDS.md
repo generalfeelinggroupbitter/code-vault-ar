@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190783 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190850 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6259,17 +6259,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-06 at $13
 
 ## 1998 Pokémon Japanese Vending Mail-In Masaki Promo Machamp #68 Holo
-`machamp-japanese-vending-masaki-mail-in-promo-68-holo` · checked 2026-12-07 · Alt
+`machamp-japanese-vending-masaki-mail-in-promo-68-holo` · checked 2026-12-10 · Alt, https://alt.xyz/itm/97d31c35-af44-4ea4-a612-82469995d161/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $51,300
-- **PSA 9**: 2 sales, newest 2026-11-29 at $2,308
-- **PSA 8**: 1 sale, newest 2024-03-13 at $199
-- PSA 7: *none found*
-- **PSA 6**: 1 sale, newest 2026-12-02 at $700
-- **PSA 5**: 1 sale, newest 2026-11-22 at $560
-- **PSA 4**: 1 sale, newest 2026-11-22 at $360
-- **PSA 3**: 1 sale, newest 2026-11-29 at $355
+- **PSA 10**: 4 sales, newest 2026-11-19 at $51,300
+- **PSA 9**: 14 sales, newest 2026-11-29 at $2,308
+- **PSA 8**: 17 sales, newest 2026-11-01 at $1,725
+- **PSA 7**: 16 sales, newest 2026-11-22 at $730
+- **PSA 6**: 15 sales, newest 2026-12-02 at $700
+- **PSA 5**: 7 sales, newest 2026-12-06 at $556
+- **PSA 4**: 5 sales, newest 2026-12-06 at $600
+- **PSA 3**: 5 sales, newest 2026-11-29 at $355
+- **PSA 2**: 1 sale, newest 2026-02-22 at $204
 - **PSA 1**: 1 sale, newest 2026-11-22 at $173
+- **BGS 9**: 5 sales, newest 2026-11-05 at $1,931
+- **BGS 8.5**: 1 sale, newest 2026-11-24 at $556
+- **BGS 7**: 1 sale, newest 2026-08-30 at $850
+- **BGS 7.5**: 2 sales, newest 2026-04-08 at $600
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Caterpie #10
 `caterpie-japanese-vending-series-1-10` · checked 2026-12-09 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/63d68257-b8c4-4137-b545-05dd89e2bbaa/sold
@@ -22920,15 +22925,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-09 at $72
 
 ## 2002 Pokémon Japanese Mysterious Mountains Machamp #053 Holo 1st Edition
-`machamp-japanese-mysterious-mountains-1st-edition-holo-53` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
+`machamp-japanese-mysterious-mountains-1st-edition-holo-53` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/44690f29-97b6-417d-8866-eaa3cfd4926d/sold
 
-- **PSA 10**: 37 sales, newest 2026-11-22 at $900
+- **PSA 10**: 13 sales, newest 2026-11-22 at $900
 - **PSA 9**: 12 sales, newest 2026-11-27 at $352
 - **PSA 8**: 2 sales, newest 2026-10-08 at $332
+- **PSA 7**: 1 sale, newest 2026-04-25 at $160
+- **PSA 6**: 1 sale, newest 2026-08-17 at $170
+- **PSA 4**: 1 sale, newest 2026-12-02 at $91
+- **PSA 3**: 1 sale, newest 2026-05-23 at $111
 - **CGC 10**: 1 sale, newest 2026-01-25 at $186
 - **CGC 9.5**: 1 sale, newest 2026-04-21 at $200
-- **CGC 8**: 4 sales, newest 2026-11-05 at $192
-- **CGC 7.5**: 1 sale, newest 2026-11-09 at $98
+- **CGC 8**: 4 sales, newest 2026-11-04 at $192
+- **BGS 7.5**: 1 sale, newest 2026-07-30 at $101
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $98
+- **CGC Authentic**: 1 sale, newest 2026-04-03 at $49
 
 ## 2002 Pokémon Japanese Mysterious Mountains Magcargo #056 Holo (Unlimited)
 `magcargo-japanese-mysterious-mountains-holo-56` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
