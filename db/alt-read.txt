@@ -4854,3 +4854,18 @@ rapidash-ex-delta-species-reverse-holo-52 | ONEREAD-DONE | 2026-12-11 | replaced
 rapidash-expedition-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 114 from Alt; pop 36 grades
 rapidash-expedition-reverse-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 52 from Alt; pop 28 grades
 rapidash-japanese-vending-series-1-78 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 42 from Alt; pop 22 grades
+poliwrath-ex-firered-leafgreen-holo-11 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Poliwrath #11 / 2004 Pokemon Ex Fire Red and Leaf Green Holo Poliwrath #11
+poliwrath-japanese-neo-discovery-holo-62 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+poochyena-ex-delta-species-reverse-holo-79 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+prize-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+pryce-s-sneasel-japanese-vs-series-1st-edition-holo-43 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2001 Pokemon Vs 1st Edition Japanese Pryce's Sneasel Holo R #43
+psyduck-japanese-topsun-blue-back-54 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+puzzle-of-pokemon-tower-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+raichu-ex-firered-leafgreen-holo-12 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+raichu-ex-firered-leafgreen-reverse-holo-12 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed (resting junk): 1999 Pokemon Game Holo Magneton #9 / 2025 One Piece Promo Illustration Box Volume 3 Roronoa Zoro #OP07-113 / 2023 Donruss Optic Rated Rookie CJ Stroud #244
+raichu-ex-holon-phantoms-reverse-holo-15 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed (resting junk): 1999 Pokemon Game Holo Magneton #9 / 2025 One Piece Promo Illustration Box Volume 3 Roronoa Zoro #OP07-113 / 2023 Donruss Optic Rated Rookie CJ Stroud #244
+raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+raichu-japanese-neo-genesis-holo-26 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+rainbow-energy-japanese-rocket-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+ralts-ex-ruby-sapphire-reverse-holo-68 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed (resting junk): 1999 Pokemon Game Holo Magneton #9 / 2025 One Piece Promo Illustration Box Volume 3 Roronoa Zoro #OP07-113 / 2023 Donruss Optic Rated Rookie CJ Stroud #244
