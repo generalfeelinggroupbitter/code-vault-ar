@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182591 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182661 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -579,9 +579,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-02-23 at $23
 
 ## 1995 Pokémon Japanese Topsun Green Back Kangaskhan #115
-`kangaskhan-japanese-topsun-green-back-115` · checked 2026-12-05 · -
+`kangaskhan-japanese-topsun-green-back-115` · checked 2026-12-10 · https://alt.xyz/itm/1c5ff64e-28bc-454f-8691-c646e652f6a5/sold
 
 - **PSA 10**: 1 sale, newest 2024-01-21 at $116
+- **PSA 9**: 4 sales, newest 2026-09-13 at $82
+- **PSA 7**: 1 sale, newest 2026-10-02 at $32
+- **PSA 3**: 1 sale, newest 2026-03-19 at $35
 
 ## 1995 Pokémon Japanese Topsun Green Back Koffing #109
 `koffing-japanese-topsun-green-back-109` · checked 2026-12-05 · -
@@ -6320,12 +6323,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-10-04 at $40
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Kakuna #14
-`kakuna-japanese-vending-series-1-14` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`kakuna-japanese-vending-series-1-14` · checked 2026-12-10 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/d4e99f15-adaa-45e0-bbfb-387c76314c75/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-11 at $1,888
-- **PSA 8**: 1 sale, newest 2026-11-09 at $48
-- **CGC 8.5**: 3 sales, newest 2026-11-02 at $31
-- **CGC 8**: 2 sales, newest 2026-11-09 at $17
+- **PSA 10**: 10 sales, newest 2026-10-26 at $1,164
+- **PSA 9**: 15 sales, newest 2026-10-31 at $120
+- **PSA 8**: 15 sales, newest 2026-11-08 at $48
+- **PSA 6**: 2 sales, newest 2026-08-04 at $13
+- **PSA 3**: 1 sale, newest 2026-10-27 at $24
+- **PSA 1**: 1 sale, newest 2026-10-27 at $107
+- **CGC 10**: 7 sales, newest 2026-10-06 at $100
+- **CGC 9.5**: 2 sales, newest 2026-08-11 at $50
+- **CGC 9**: 7 sales, newest 2026-11-12 at $42
+- **CGC 8.5**: 5 sales, newest 2026-12-04 at $28
+- **CGC 8**: 3 sales, newest 2026-11-08 at $17
+- **CGC 3**: 1 sale, newest 2026-11-30 at $6
+- **CGC 4.5**: 2 sales, newest 2026-11-30 at $7
+- **CGC 6.5**: 1 sale, newest 2026-12-01 at $17
+- **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $206
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Metapod #11
 `metapod-japanese-vending-series-1-11` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
