@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 203631 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 203695 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32362,10 +32362,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-12-02 at $15
 
 ## 2005 Pokémon EX Emerald Pichu #59 Reverse Holo
-`pichu-ex-emerald-reverse-holo-59` · checked 2026-12-08 · eBay
+`pichu-ex-emerald-reverse-holo-59` · checked 2026-12-10 · eBay, https://alt.xyz/itm/7916d4e6-12f5-424d-82b6-822be746db04/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-18 at $550
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $720
+- **PSA 10**: 4 sales, newest 2026-10-18 at $38,400
+- **PSA 9**: 16 sales, newest 2026-12-06 at $911
+- **PSA 8**: 6 sales, newest 2026-11-14 at $292
+- **PSA 7**: 9 sales, newest 2026-11-25 at $197
+- **PSA 6**: 3 sales, newest 2026-10-18 at $145
+- **PSA 5**: 1 sale, newest 2026-11-13 at $255
+- **CGC 10**: 2 sales, newest 2026-07-04 at $570
+- **CGC 9.5**: 4 sales, newest 2026-11-29 at $720
+- **CGC 9**: 4 sales, newest 2026-05-19 at $275
+- **CGC 8.5**: 5 sales, newest 2026-11-15 at $198
+- **CGC 8**: 1 sale, newest 2026-05-03 at $156
+- **BGS 9**: 2 sales, newest 2026-11-26 at $500
+- **BGS 8.5**: 1 sale, newest 2026-11-24 at $203
+- **BGS 8**: 1 sale, newest 2026-11-25 at $206
+- **CGC 5**: 1 sale, newest 2026-10-02 at $100
+- **CGC Pristine 10**: 2 sales, newest 2025-12-18 at $590
+- **PSA 8.5**: 2 sales, newest 2026-10-28 at $1,264
 
 ## 2005 Pokémon EX Emerald Pikachu #60 Reverse Holo
 `pikachu-ex-emerald-reverse-holo-60` · checked 2026-12-08 · eBay
@@ -38937,10 +38952,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 7 sales, newest 2026-10-11 at $72
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Phione #528 Holo
-`phione-japanese-diamond-pearl-dawn-dash-holo-528` · checked 2026-12-08 · -
+`phione-japanese-diamond-pearl-dawn-dash-holo-528` · checked 2026-12-10 · https://alt.xyz/itm/84819fa0-7d8a-425c-b2a1-29592a1d82ec/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-21 at $400
+- **PSA 10**: 7 sales, newest 2026-11-21 at $400
 - **PSA 9**: 1 sale, newest 2026-10-31 at $54
+- **PSA 6**: 1 sale, newest 2026-12-09 at $14
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Sceptile #304 Holo
 `sceptile-japanese-diamond-pearl-dawn-dash-holo-304` · checked 2026-12-08 · -
