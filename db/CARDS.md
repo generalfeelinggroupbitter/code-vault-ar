@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190517 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190670 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28066,10 +28066,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-03-05 at $300
 
 ## 2004 Pokémon EX Hidden Legends Machamp #9 Holo
-`machamp-ex-hidden-legends-holo-9` · checked 2026-12-06 · eBay
+`machamp-ex-hidden-legends-holo-9` · checked 2026-12-10 · eBay, https://alt.xyz/itm/87889dae-7375-415f-aa8e-927ae46e3dde/sold
 
-- **PSA 10**: 2 sales, newest 2026-08-17 at $1,600
-- **PSA 9**: 2 sales, newest 2026-10-01 at $460
+- **PSA 10**: 13 sales, newest 2026-10-22 at $5,040
+- **PSA 9**: 16 sales, newest 2026-11-11 at $641
+- **PSA 8**: 9 sales, newest 2026-10-19 at $238
+- **PSA 7**: 3 sales, newest 2026-10-06 at $90
+- **PSA 5**: 2 sales, newest 2026-10-09 at $33
+- **PSA 4**: 2 sales, newest 2026-05-21 at $35
+- **PSA 1**: 1 sale, newest 2025-12-30 at $45
+- **CGC 10**: 4 sales, newest 2026-03-22 at $120
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $53
+- **CGC 9**: 12 sales, newest 2026-11-22 at $156
+- **CGC 8.5**: 2 sales, newest 2026-05-07 at $45
+- **CGC 1**: 1 sale, newest 2026-10-19 at $50
+- **CGC 6**: 1 sale, newest 2026-05-03 at $14
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $26
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $35
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $46
+- **CGC Pristine 10**: 2 sales, newest 2026-03-15 at $500
 
 ## 2004 Pokémon EX Hidden Legends Medicham #10 Holo
 `medicham-ex-hidden-legends-holo-10` · checked 2026-12-06 · eBay
@@ -34856,10 +34871,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $669
 
 ## 2006 Pokémon EX Legend Maker Machamp #9 Holo
-`machamp-ex-legend-maker-holo-9` · checked 2026-12-06 · eBay, Heritage
+`machamp-ex-legend-maker-holo-9` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/fe1650ef-0948-4489-ad74-d013426b773d/sold
 
-- **PSA 10**: 1 sale, newest 2026-04-23 at $535
-- **PSA 8**: 1 sale, newest 2026-10-14 at $128
+- **PSA 10**: 13 sales, newest 2026-11-12 at $1,608
+- **PSA 9**: 15 sales, newest 2026-12-02 at $218
+- **PSA 8**: 16 sales, newest 2026-12-09 at $136
+- **PSA 7**: 4 sales, newest 2026-10-13 at $65
+- **PSA 3**: 2 sales, newest 2026-10-29 at $51
+- **CGC 10**: 11 sales, newest 2026-09-29 at $249
+- **CGC 9.5**: 2 sales, newest 2026-09-27 at $100
+- **CGC 9**: 10 sales, newest 2026-10-18 at $70
+- **CGC 8.5**: 4 sales, newest 2026-10-01 at $119
+- **CGC 8**: 1 sale, newest 2026-10-09 at $40
+- **CGC 7**: 2 sales, newest 2026-09-13 at $30
+- **CGC 3.5**: 1 sale, newest 2026-06-14 at $17
+- **CGC 6**: 1 sale, newest 2026-11-07 at $28
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-12-28 at $243
 
 ## 2006 Pokémon EX Legend Maker Machop #57 Reverse Holo
 `machop-ex-legend-maker-reverse-holo-57` · checked 2026-12-06 · eBay
