@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190950 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 191134 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24794,13 +24794,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-10-15 at $28,488
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Machoke #51/110
-`machoke-legendary-collection-reverse-holo-51` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`machoke-legendary-collection-reverse-holo-51` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/a6ce8861-62bc-4768-b573-c30cb268233a/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-14 at $3,750
-- **PSA 8**: 2 sales, newest 2026-12-01 at $425
-- **CGC 9**: 1 sale, newest 2026-09-28 at $398
-- **BGS 7.5**: 1 sale, newest 2026-11-09 at $221
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $5,795
+- **PSA 10**: 9 sales, newest 2026-11-29 at $4,950
+- **PSA 9**: 16 sales, newest 2026-12-09 at $535
+- **PSA 8**: 15 sales, newest 2026-12-01 at $425
+- **PSA 7**: 14 sales, newest 2026-12-05 at $345
+- **PSA 6**: 11 sales, newest 2026-11-16 at $186
+- **PSA 5**: 7 sales, newest 2026-11-04 at $240
+- **PSA 4**: 9 sales, newest 2026-10-22 at $204
+- **PSA 2**: 2 sales, newest 2026-06-23 at $189
+- **PSA 1**: 3 sales, newest 2026-10-01 at $297
+- **CGC 10**: 9 sales, newest 2026-10-25 at $1,260
+- **CGC 9.5**: 6 sales, newest 2026-10-28 at $555
+- **CGC 9**: 14 sales, newest 2026-12-06 at $289
+- **CGC 8.5**: 7 sales, newest 2026-09-28 at $299
+- **CGC 8**: 7 sales, newest 2026-10-25 at $420
+- **CGC 7**: 2 sales, newest 2026-09-27 at $188
+- **BGS 8.5**: 2 sales, newest 2026-06-14 at $179
+- **BGS 8**: 1 sale, newest 2026-08-09 at $186
+- **CGC 4.5**: 1 sale, newest 2026-10-23 at $200
+- **CGC 5.5**: 1 sale, newest 2026-10-29 at $219
+- **CGC 6**: 2 sales, newest 2026-05-16 at $110
+- **CGC Pristine 10**: 1 sale, newest 2026-06-17 at $5,795
+- **PSA 8.5**: 1 sale, newest 2026-02-05 at $123
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Machop #79/110
 `machop-legendary-collection-reverse-holo-79` · checked 2026-12-04 · Fanatics, Heritage, Goldin
@@ -34912,10 +34929,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-28 at $243
 
 ## 2006 Pokémon EX Legend Maker Machop #57 Reverse Holo
-`machop-ex-legend-maker-reverse-holo-57` · checked 2026-12-06 · eBay
+`machop-ex-legend-maker-reverse-holo-57` · checked 2026-12-10 · eBay, https://alt.xyz/itm/153f176b-705e-44ce-82b8-62e0e26192e3/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-14 at $660
-- **PSA 8**: 1 sale, newest 2026-06-07 at $73
+- **PSA 10**: 1 sale, newest 2026-08-31 at $2,000
+- **PSA 9**: 13 sales, newest 2026-11-07 at $475
+- **PSA 8**: 10 sales, newest 2026-11-15 at $154
+- **PSA 7**: 2 sales, newest 2026-03-19 at $40
+- **PSA 6**: 3 sales, newest 2026-11-18 at $52
+- **PSA 5**: 1 sale, newest 2026-06-20 at $35
+- **PSA 4**: 1 sale, newest 2026-08-16 at $23
+- **CGC 10**: 6 sales, newest 2026-11-01 at $350
+- **CGC 9.5**: 3 sales, newest 2026-11-22 at $121
+- **CGC 9**: 5 sales, newest 2026-11-15 at $103
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $60
+- **CGC 8**: 3 sales, newest 2026-10-17 at $73
+- **BGS 8.5**: 1 sale, newest 2026-11-25 at $68
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $24
+- **CGC Pristine 10**: 1 sale, newest 2026-03-09 at $750
 
 ## 2006 Pokémon EX Legend Maker Magby #58 Reverse Holo
 `magby-ex-legend-maker-reverse-holo-58` · checked 2026-12-06 · eBay, Heritage

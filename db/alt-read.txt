@@ -4500,3 +4500,5 @@ machamp-japanese-web-1st-edition-holo-48 | ONEREAD-DONE | 2026-12-10 | replaced 
 machamp-lv-x-stormfront-98-holo | ONEREAD-DONE | 2026-12-10 | replaced 55 sales of the last 12 months with 82 from Alt; pop 31 grades
 machoke-ex-power-keepers-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 27 from Alt; pop 20 grades
 machoke-japanese-vending-series-3-67 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 27 from Alt; pop 20 grades
+machoke-legendary-collection-reverse-holo-51 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 140 from Alt; pop 34 grades
+machop-ex-legend-maker-reverse-holo-57 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 52 from Alt; pop 24 grades
