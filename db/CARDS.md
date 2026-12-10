@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 217782 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 217860 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16125,16 +16125,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $475
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Scizor #212 Holo
-`scizor-japanese-neo-discovery-holo-212` · checked 2026-12-05 · -
+`scizor-japanese-neo-discovery-holo-212` · checked 2026-12-11 · https://alt.xyz/itm/9a9561f4-53de-4c40-8b1b-02cd47f354ae/sold
 
-- **PSA 10**: 7 sales, newest 2026-06-21 at $650
-- **PSA 9**: 4 sales, newest 2026-11-27 at $81
-- **PSA 8**: 1 sale, newest 2026-10-17 at $139
-- **CGC 10**: 1 sale, newest 2026-10-26 at $110
+- **PSA 10**: 16 sales, newest 2026-12-06 at $810
+- **PSA 9**: 15 sales, newest 2026-11-27 at $81
+- **PSA 8**: 14 sales, newest 2026-11-26 at $105
+- **PSA 7**: 7 sales, newest 2026-11-12 at $1,690
+- **PSA 6**: 1 sale, newest 2026-03-28 at $25
+- **PSA 5**: 1 sale, newest 2026-06-22 at $21
+- **PSA 4**: 2 sales, newest 2026-11-18 at $30
+- **PSA 3**: 1 sale, newest 2026-10-13 at $21
+- **CGC 10**: 6 sales, newest 2026-11-11 at $155
 - **CGC 9.5**: 1 sale, newest 2025-06-02 at $62
-- **CGC 9**: 5 sales, newest 2026-11-29 at $78
-- **CGC 8.5**: 4 sales, newest 2026-12-03 at $40
-- **CGC 8**: 1 sale, newest 2026-12-01 at $42
+- **CGC 9**: 16 sales, newest 2026-12-04 at $110
+- **CGC 8.5**: 12 sales, newest 2026-12-03 at $40
+- **CGC 8**: 5 sales, newest 2026-12-01 at $42
+- **CGC 7**: 1 sale, newest 2026-02-20 at $16
+- **BGS 9**: 2 sales, newest 2026-09-10 at $103
+- **BGS 8.5**: 2 sales, newest 2026-09-03 at $51
+- **CGC 4.5**: 1 sale, newest 2026-07-15 at $22
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $25
+- **CGC 7.5**: 3 sales, newest 2026-11-29 at $27
+- **CGC Authentic**: 3 sales, newest 2026-10-20 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $338
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Smeargle #235 Holo
 `smeargle-japanese-neo-discovery-holo-235` · checked 2026-12-05 · -
@@ -25068,10 +25081,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-22 at $1,095
 
 ## 2002 Pokémon Japanese Wind from the Sea Scizor #075 Holo 1st Edition
-`scizor-japanese-wind-from-the-sea-1st-edition-holo-75` · checked 2026-12-04 · eBay (3-year), Heritage
+`scizor-japanese-wind-from-the-sea-1st-edition-holo-75` · checked 2026-12-11 · eBay (3-year), Heritage, https://alt.xyz/itm/8027924a-faed-4a52-b44c-a8ca7e618f03/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-21 at $1,125
-- **CGC 10**: 1 sale, newest 2026-09-25 at $1,029
+- **PSA 10**: 2 sales, newest 2023-11-30 at $124
+- **BGS 9.5**: 1 sale, newest 2025-12-19 at $300
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowbro #032 (Unlimited)
 `slowbro-japanese-wind-from-the-sea-32` · checked 2026-12-04 · eBay (3-year)

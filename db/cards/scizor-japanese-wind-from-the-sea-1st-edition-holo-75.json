@@ -22,82 +22,10 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-21",
-   "g": "PSA 10",
-   "usd": 1125.0,
-   "v": "eBay (auction, 24 bids)"
-  },
-  {
-   "d": "2026-10-26",
-   "g": "PSA 10",
-   "usd": 1900.0,
-   "v": "eBay (auction, 3 bids)"
-  },
-  {
-   "d": "2026-10-11",
-   "g": "PSA 10",
-   "usd": 1850.0,
-   "v": "eBay (auction, 35 bids)"
-  },
-  {
-   "d": "2026-10-09",
-   "g": "PSA 10",
-   "usd": 1799.99,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-09-26",
-   "g": "PSA 10",
-   "usd": 1221.0,
-   "v": "eBay (auction, 32 bids)"
-  },
-  {
-   "d": "2026-09-25",
-   "g": "CGC 10",
-   "usd": 1028.99,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-09-24",
-   "g": "PSA 10",
-   "usd": 1299.99,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-09-06",
-   "g": "PSA 10",
-   "usd": 1400.0,
-   "v": "eBay (auction, 32 bids)"
-  },
-  {
-   "d": "2026-08-23",
-   "g": "PSA 10",
-   "usd": 1200.0,
-   "v": "eBay (auction, 21 bids)"
-  },
-  {
-   "d": "2026-07-07",
-   "g": "PSA 10",
-   "usd": 1175.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-06-22",
-   "g": "PSA 10",
-   "usd": 1250.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-04-21",
-   "g": "PSA 10",
-   "usd": 1125.0,
-   "v": "eBay (auction, 32 bids)"
-  },
-  {
-   "d": "2026-04-10",
-   "g": "PSA 10",
-   "usd": 900.0,
-   "v": "eBay (buy now)"
+   "d": "2025-12-19",
+   "g": "BGS 9.5",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2023-11-30",
@@ -116,7 +44,8 @@
  "note": "Japanese Wind from the Sea (e-Card), card 075/087. The Unlimited copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
   "eBay (3-year)",
-  "Heritage"
+  "Heritage",
+  "https://alt.xyz/itm/8027924a-faed-4a52-b44c-a8ca7e618f03/sold"
  ],
  "searched": [
   "eBay",
@@ -124,7 +53,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-11",
  "why": "set",
  "story": [
   [
@@ -141,6 +70,26 @@
   ]
  ],
  "pop": [
+  [
+   "BGS 9.5",
+   7
+  ],
+  [
+   "BGS 9",
+   6
+  ],
+  [
+   "BGS 8.5",
+   2
+  ],
+  [
+   "BGS 8",
+   2
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
   [
    "PSA 1",
    1
