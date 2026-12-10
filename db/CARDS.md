@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 222586 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 222720 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39708,9 +39708,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-18 at $17
 
 ## 2006 Pokémon EX Legend Maker Skitty #64 Reverse Holo
-`skitty-ex-legend-maker-reverse-holo-64` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`skitty-ex-legend-maker-reverse-holo-64` · checked 2026-12-11 · eBay, Fanatics, Heritage, https://alt.xyz/itm/3822c90b-9cb8-466d-93fc-64cba69abc26/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-03 at $213
+- **PSA 10**: 4 sales, newest 2026-09-27 at $7,200
+- **PSA 9**: 14 sales, newest 2026-11-05 at $520
+- **PSA 8**: 12 sales, newest 2026-11-27 at $172
+- **PSA 7**: 5 sales, newest 2026-10-22 at $162
+- **CGC 10**: 9 sales, newest 2026-11-04 at $515
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $433
+- **CGC 9**: 6 sales, newest 2026-11-15 at $144
+- **CGC 8.5**: 3 sales, newest 2026-10-01 at $100
+- **CGC 8**: 2 sales, newest 2026-03-18 at $35
+- **BGS 8**: 1 sale, newest 2026-10-23 at $110
+- **CGC 5**: 1 sale, newest 2026-05-17 at $23
+- **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $2,237
+- **PSA 8.5**: 1 sale, newest 2026-11-01 at $396
 
 ## 2006 Pokémon EX Legend Maker Solrock #25 Reverse Holo
 `solrock-ex-legend-maker-reverse-holo-25` · checked 2026-12-06 · eBay, Heritage
@@ -41516,10 +41528,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $1,620
 
 ## 2007 Pokémon EX Power Keepers Slaking #13 Holo
-`slaking-ex-power-keepers-holo-13` · checked 2026-12-08 · Alt, Fanatics
+`slaking-ex-power-keepers-holo-13` · checked 2026-12-11 · Alt, Fanatics, https://alt.xyz/itm/e8f160b0-373e-489c-a9a8-efeca0eeb25e/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $732
-- **CGC 10**: 1 sale, newest 2026-03-19 at $59
+- **PSA 10**: 16 sales, newest 2026-11-29 at $824
+- **PSA 9**: 16 sales, newest 2026-10-24 at $191
+- **PSA 8**: 14 sales, newest 2026-11-05 at $86
+- **PSA 7**: 2 sales, newest 2026-10-28 at $66
+- **CGC 10**: 11 sales, newest 2026-10-31 at $115
+- **CGC 9.5**: 2 sales, newest 2026-09-07 at $60
+- **CGC 9**: 12 sales, newest 2026-11-15 at $26
+- **CGC 8.5**: 3 sales, newest 2026-09-18 at $15
+- **CGC 8**: 1 sale, newest 2026-10-15 at $23
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-08-29 at $400
 
 ## 2007 Pokémon EX Power Keepers Slaking #13 Reverse Holo
 `slaking-ex-power-keepers-reverse-holo-13` · checked 2026-12-08 · eBay, Fanatics
