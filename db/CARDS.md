@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 176527 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 176646 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15103,15 +15103,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-07-19 at $26
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Hitmontop #237 Holo
-`hitmontop-japanese-neo-discovery-holo-237` · checked 2026-12-05 · -
+`hitmontop-japanese-neo-discovery-holo-237` · checked 2026-12-10 · https://alt.xyz/itm/b59a99b1-786c-4f01-b0e2-f5e764df6623/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-13 at $316
-- **PSA 9**: 3 sales, newest 2026-10-03 at $100
-- **PSA 8**: 4 sales, newest 2026-11-25 at $46
-- **CGC 10**: 3 sales, newest 2026-07-27 at $113
-- **CGC 9.5**: 1 sale, newest 2026-10-07 at $127
-- **CGC 9**: 2 sales, newest 2026-11-30 at $43
-- **CGC 8.5**: 2 sales, newest 2026-11-29 at $38
+- **PSA 10**: 17 sales, newest 2026-12-08 at $248
+- **PSA 9**: 15 sales, newest 2026-12-07 at $55
+- **PSA 8**: 13 sales, newest 2026-11-25 at $46
+- **PSA 7**: 1 sale, newest 2026-05-09 at $30
+- **PSA 6**: 2 sales, newest 2026-05-29 at $30
+- **PSA 5**: 1 sale, newest 2026-03-26 at $16
+- **CGC 10**: 8 sales, newest 2026-11-23 at $152
+- **CGC 9.5**: 5 sales, newest 2026-10-07 at $127
+- **CGC 9**: 16 sales, newest 2026-12-01 at $71
+- **CGC 8.5**: 11 sales, newest 2026-12-01 at $62
+- **CGC 8**: 5 sales, newest 2026-11-08 at $31
+- **BGS 9**: 1 sale, newest 2026-09-03 at $36
+- **CGC 4**: 1 sale, newest 2026-11-29 at $16
+- **CGC 4.5**: 1 sale, newest 2026-11-08 at $11
+- **CGC 5**: 1 sale, newest 2026-11-15 at $14
+- **CGC 6**: 1 sale, newest 2026-10-25 at $13
+- **CGC 6.5**: 2 sales, newest 2026-10-25 at $16
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $20
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $24
+- **CGC Pristine 10**: 1 sale, newest 2026-02-15 at $123
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndoom #229 Holo
 `houndoom-japanese-neo-discovery-holo-229` · checked 2026-12-05 · -
@@ -29925,10 +29938,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-09-18 at $170
 
 ## 2005 Pokémon EX Unseen Forces Hitmontop #26 Reverse Holo
-`hitmontop-ex-unseen-forces-reverse-holo-26` · checked 2026-12-06 · eBay, Goldin, Heritage
+`hitmontop-ex-unseen-forces-reverse-holo-26` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/f9aa9c46-cf5d-4e92-9031-85d787941141/sold
 
-- **PSA 10**: 2 sales, newest 2026-03-22 at $2,375
-- **PSA 9**: 2 sales, newest 2026-02-28 at $122
+- **PSA 10**: 5 sales, newest 2026-11-08 at $7,101
+- **PSA 9**: 16 sales, newest 2026-11-23 at $386
+- **PSA 8**: 7 sales, newest 2026-12-02 at $300
+- **PSA 7**: 8 sales, newest 2026-10-18 at $146
 
 ## 2005 Pokémon EX Unseen Forces Ho-Oh #27 Holo
 `ho-oh-ex-unseen-forces-holo-27` · checked 2026-12-07 · eBay, Goldin, Heritage

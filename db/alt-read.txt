@@ -4251,3 +4251,5 @@ hitmonchan-japanese-vending-series-2-107 | ONEREAD-DONE | 2026-12-10 | replaced 
 hitmonlee-ex-unseen-forces-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 1 from Alt; pop 4 grades
 hitmonlee-expedition-reverse-holo-81 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 45 from Alt; pop 27 grades
 hitmonlee-japanese-vending-series-2-106 | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 47 from Alt; pop 25 grades
+hitmontop-ex-unseen-forces-reverse-holo-26 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 35 from Alt; pop 12 grades
+hitmontop-japanese-neo-discovery-holo-237 | ONEREAD-DONE | 2026-12-10 | replaced 16 sales of the last 12 months with 103 from Alt; pop 39 grades
