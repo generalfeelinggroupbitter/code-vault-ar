@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 193252 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 193321 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21525,9 +21525,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-22 at $110
 
 ## 2002 Pokémon Aquapolis Reverse Holo Mankey #92/165
-`mankey-aquapolis-reverse-holo-92` · checked 2026-12-04 · Fanatics
+`mankey-aquapolis-reverse-holo-92` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/8ccfb07e-5b22-43d2-a880-720c27faa6a1/sold
 
-- **CGC 6.5**: 1 sale, newest 2026-11-23 at $82
+- **PSA 10**: 3 sales, newest 2026-09-27 at $6,300
+- **PSA 9**: 2 sales, newest 2026-10-25 at $530
+- **PSA 8**: 3 sales, newest 2026-04-26 at $255
+- **PSA 7**: 2 sales, newest 2026-07-28 at $108
+- **CGC 10**: 1 sale, newest 2026-10-29 at $1,136
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $70
+- **CGC 9**: 1 sale, newest 2026-03-01 at $79
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $126
+- **CGC 8**: 2 sales, newest 2026-11-26 at $134
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $82
 
 ## 2002 Pokémon Aquapolis Reverse Holo Ninetales #25/165
 `ninetales-aquapolis-reverse-holo-25` · checked 2026-12-04 · Fanatics
@@ -30399,9 +30408,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-02 at $500
 
 ## 2005 Pokémon EX Delta Species Marill #76 Reverse Holo
-`marill-ex-delta-species-reverse-holo-76` · checked 2026-12-06 · eBay
+`marill-ex-delta-species-reverse-holo-76` · checked 2026-12-10 · eBay, https://alt.xyz/itm/ffab9309-f1e5-430a-b035-efb1dc8f4e1c/sold
 
-- **PSA 8**: 1 sale, newest 2026-06-07 at $87
+- **PSA 10**: 10 sales, newest 2026-11-04 at $5,350
+- **PSA 9**: 9 sales, newest 2026-10-14 at $570
+- **PSA 8**: 15 sales, newest 2026-10-15 at $297
+- **PSA 7**: 3 sales, newest 2026-10-09 at $92
+- **CGC 10**: 3 sales, newest 2026-10-12 at $595
+- **CGC 9.5**: 2 sales, newest 2026-09-06 at $62
+- **CGC 9**: 3 sales, newest 2026-04-03 at $40
+- **CGC 8.5**: 4 sales, newest 2026-11-25 at $60
+- **CGC 8**: 1 sale, newest 2026-10-20 at $75
+- **CGC 7**: 2 sales, newest 2026-06-25 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-03-11 at $375
 
 ## 2005 Pokémon EX Delta Species Marowak #10 Holo
 `marowak-ex-delta-species-holo-10` · checked 2026-12-06 · eBay
