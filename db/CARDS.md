@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178515 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178590 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15171,13 +15171,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-18 at $700
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Houndour #228 Holo
-`houndour-japanese-neo-discovery-holo-228` · checked 2026-12-05 · -
+`houndour-japanese-neo-discovery-holo-228` · checked 2026-12-10 · https://alt.xyz/itm/a93276e0-95df-4be9-a6bd-b7f12c6710f2/sold
 
-- **PSA 10**: 4 sales, newest 2026-09-21 at $600
-- **PSA 9**: 8 sales, newest 2026-10-26 at $174
-- **PSA 8**: 2 sales, newest 2026-10-05 at $84
-- **CGC 10**: 4 sales, newest 2026-07-27 at $198
-- **CGC 9**: 3 sales, newest 2026-11-30 at $95
+- **PSA 10**: 15 sales, newest 2026-11-17 at $800
+- **PSA 9**: 13 sales, newest 2026-11-27 at $175
+- **PSA 8**: 13 sales, newest 2026-11-21 at $115
+- **PSA 7**: 5 sales, newest 2026-11-01 at $60
+- **PSA 6**: 6 sales, newest 2026-06-18 at $51
+- **PSA 5**: 2 sales, newest 2026-08-16 at $28
+- **PSA 4**: 1 sale, newest 2026-08-13 at $40
+- **BGS 10**: 1 sale, newest 2026-01-26 at $650
+- **BGS 9.5**: 2 sales, newest 2026-05-03 at $158
+- **BGS 9**: 1 sale, newest 2026-03-15 at $55
+- **BGS 8.5**: 3 sales, newest 2026-09-03 at $36
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Kabutops #141 Holo
 `kabutops-japanese-neo-discovery-holo-141` · checked 2026-12-05 · -
@@ -33085,12 +33091,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-07-27 at $3,850
 
 ## 2006 Pokémon EX Legend Maker Huntail #18 Reverse Holo
-`huntail-ex-legend-maker-reverse-holo-18` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`huntail-ex-legend-maker-reverse-holo-18` · checked 2026-12-10 · eBay, Fanatics, Heritage, https://alt.xyz/itm/17949b71-d981-4f78-81fe-bb8e3b82baf7/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-07 at $1,025
-- **PSA 9**: 1 sale, newest 2026-07-09 at $305
-- **CGC 8**: 1 sale, newest 2026-10-23 at $70
-- **CGC 7.5**: 1 sale, newest 2026-11-20 at $60
+- **PSA 10**: 4 sales, newest 2026-11-01 at $4,320
+- **PSA 9**: 10 sales, newest 2026-12-02 at $249
+- **PSA 8**: 3 sales, newest 2026-11-08 at $168
+- **PSA 7**: 3 sales, newest 2026-10-10 at $75
+- **PSA 6**: 1 sale, newest 2026-02-22 at $29
+- **PSA 5**: 2 sales, newest 2026-12-05 at $100
+- **PSA 1**: 1 sale, newest 2026-10-13 at $107
+- **CGC 10**: 1 sale, newest 2026-09-03 at $250
+- **CGC 9.5**: 2 sales, newest 2026-01-14 at $36
+- **CGC 9**: 2 sales, newest 2026-09-14 at $50
+- **CGC 8.5**: 1 sale, newest 2026-08-09 at $23
+- **CGC 8**: 1 sale, newest 2026-10-22 at $70
+- **BGS 8**: 1 sale, newest 2026-04-15 at $21
+- **CGC 5**: 1 sale, newest 2026-11-25 at $22
+- **CGC 6**: 1 sale, newest 2026-11-08 at $26
+- **CGC 7.5**: 2 sales, newest 2026-11-19 at $60
+- **CGC Pristine 10**: 2 sales, newest 2026-08-12 at $387
 
 ## 2006 Pokémon EX Legend Maker Kabuto #36 Reverse Holo
 `kabuto-ex-legend-maker-reverse-holo-36` · checked 2026-12-06 · eBay, Heritage

@@ -4283,3 +4283,5 @@ houndoom-japanese-the-town-on-no-map-holo-71 | ONEREAD-DONE | 2026-12-10 | repla
 houndoom-neo-discovery-unlimited-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 169 from Alt; pop 48 grades
 houndoom-neo-revelation-unlimited-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 185 from Alt; pop 46 grades
 houndour-expedition-reverse-holo-113 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 20 grades
+houndour-japanese-neo-discovery-holo-228 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 62 from Alt; pop 21 grades
+huntail-ex-legend-maker-reverse-holo-18 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 38 from Alt; pop 25 grades
