@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 194584 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 194575 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37976,10 +37976,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-09-26 at $39
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Mesprit #520 Holo
-`mesprit-japanese-diamond-pearl-secret-of-the-lakes-holo-520` · checked 2026-12-08 · -
+`mesprit-japanese-diamond-pearl-secret-of-the-lakes-holo-520` · checked 2026-12-10 · https://alt.xyz/itm/2aec13b5-5013-4186-a663-7422043c3c15/sold
 
 - **PSA 10**: 4 sales, newest 2026-11-13 at $610
 - **PSA 9**: 7 sales, newest 2026-11-02 at $75
+- **PSA 8**: 1 sale, newest 2026-10-25 at $66
+- **PSA 7**: 1 sale, newest 2026-11-07 at $29
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Raichu #27 1st Edition Holo
 `raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27` · checked 2026-12-08 · -
@@ -44437,14 +44439,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-08-23 at $80
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Mesprit Lv.X 1st Edition Holo
-`mesprit-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo` · checked 2026-12-08 · -
+`mesprit-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/1b7591d7-9860-4f72-800e-cbcb2a123c6d/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-29 at $680
-- **PSA 9**: 21 sales, newest 2026-10-30 at $200
+- **PSA 9**: 15 sales, newest 2026-10-30 at $200
 - **PSA 8**: 3 sales, newest 2026-10-08 at $200
-- **CGC 10**: 3 sales, newest 2026-06-15 at $160
-- **CGC 9**: 3 sales, newest 2026-02-21 at $50
-- **CGC Pristine 10**: 2 sales, newest 2026-10-14 at $1,100
+- **PSA 7**: 2 sales, newest 2026-08-05 at $69
+- **PSA 6**: 1 sale, newest 2026-10-04 at $61
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Uxie Lv.X Holo
 `uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
