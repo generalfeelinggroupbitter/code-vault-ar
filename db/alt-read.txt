@@ -4506,3 +4506,5 @@ machop-japanese-vending-series-2-66 | ONEREAD-DONE | 2026-12-10 | replaced 39 sa
 machop-legendary-collection-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 123 from Alt; pop 36 grades
 magby-ex-legend-maker-reverse-holo-58 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 76 from Alt; pop 27 grades
 magby-expedition-holo-17 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 102 from Alt; pop 33 grades
+magby-expedition-reverse-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 47 from Alt; pop 22 grades
+magcargo-ex-ex-dragon-holo-95 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 130 from Alt; pop 36 grades

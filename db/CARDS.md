@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 191386 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 191562 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22530,9 +22530,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-18 at $1,525
 
 ## 2002 Pokémon Expedition Reverse Holo Magby #52/165
-`magby-expedition-reverse-holo-52` · checked 2026-12-04 · Fanatics
+`magby-expedition-reverse-holo-52` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/09c84d76-597d-44b3-ae3c-d7e7f972e335/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $144
+- **PSA 9**: 12 sales, newest 2026-11-29 at $192
+- **PSA 8**: 10 sales, newest 2026-10-06 at $149
+- **PSA 7**: 1 sale, newest 2026-10-03 at $60
+- **PSA 6**: 1 sale, newest 2025-12-19 at $25
+- **CGC 9.5**: 5 sales, newest 2026-11-29 at $144
+- **CGC 9**: 8 sales, newest 2026-11-19 at $79
+- **CGC 8.5**: 5 sales, newest 2026-10-14 at $175
+- **CGC 8**: 2 sales, newest 2026-09-20 at $49
+- **CGC 7.5**: 3 sales, newest 2026-06-21 at $48
 
 ## 2002 Pokémon Expedition Reverse Holo Meganium #53/165
 `meganium-expedition-reverse-holo-53` · checked 2026-12-04 · Fanatics
@@ -27055,12 +27063,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-07-30 at $62
 
 ## 2003 Pokémon EX Dragon Magcargo ex #95 Holo
-`magcargo-ex-ex-dragon-holo-95` · checked 2026-12-05 · -
+`magcargo-ex-ex-dragon-holo-95` · checked 2026-12-10 · https://alt.xyz/itm/d03a3741-0866-49c4-a0a5-df037e5bec53/sold
 
-- **PSA 10**: 1 sale, newest 2025-12-07 at $535
-- **PSA 9**: 1 sale, newest 2025-10-11 at $94
-- **PSA 8**: 1 sale, newest 2025-09-22 at $89
-- **CGC 9.5**: 1 sale, newest 2024-05-01 at $85
+- **PSA 10**: 16 sales, newest 2026-11-29 at $3,660
+- **PSA 9**: 17 sales, newest 2026-12-01 at $338
+- **PSA 8**: 16 sales, newest 2026-11-15 at $305
+- **PSA 7**: 16 sales, newest 2026-12-06 at $120
+- **PSA 6**: 9 sales, newest 2026-10-10 at $128
+- **PSA 5**: 4 sales, newest 2026-11-14 at $61
+- **PSA 4**: 1 sale, newest 2026-02-19 at $25
+- **PSA 3**: 3 sales, newest 2026-09-23 at $70
+- **PSA 1**: 4 sales, newest 2026-12-04 at $53
+- **CGC 10**: 14 sales, newest 2026-11-26 at $563
+- **CGC 9.5**: 5 sales, newest 2026-10-25 at $353
+- **CGC 9**: 5 sales, newest 2026-10-01 at $199
+- **CGC 8.5**: 5 sales, newest 2026-11-01 at $144
+- **CGC 8**: 3 sales, newest 2026-11-02 at $153
+- **CGC 7**: 2 sales, newest 2026-10-18 at $79
+- **BGS 9.5**: 1 sale, newest 2026-02-26 at $200
+- **BGS 9**: 3 sales, newest 2026-10-07 at $350
+- **CGC 6**: 1 sale, newest 2026-08-09 at $32
+- **CGC 6.5**: 3 sales, newest 2026-06-26 at $60
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $93
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $6,300
+- **SGC 9**: 1 sale, newest 2026-10-11 at $350
 
 ## 2003 Pokémon EX Dragon Mareep #64 Reverse Holo
 `mareep-ex-dragon-reverse-holo-64` · checked 2026-12-05 · eBay, Fanatics
