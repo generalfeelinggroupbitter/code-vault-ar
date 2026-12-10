@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178893 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 179055 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7181,9 +7181,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-02 at $640
 
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s Nasty Plot
-`imakunis-nasty-plot-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`imakunis-nasty-plot-japanese-vending-series-3` · checked 2026-12-10 · eBay, https://alt.xyz/itm/efba9b5a-2da9-4517-9593-4f9bb75ceb80/sold
 
-- **PSA 10**: 6 sales, newest 2026-04-26 at $550
+- **PSA 10**: 19 sales, newest 2026-12-04 at $575
+- **PSA 9**: 16 sales, newest 2026-11-29 at $151
+- **PSA 8**: 8 sales, newest 2026-11-18 at $100
+- **PSA 7**: 5 sales, newest 2026-10-28 at $115
+- **PSA 6**: 11 sales, newest 2026-11-22 at $80
+- **PSA 4**: 1 sale, newest 2026-11-21 at $57
+- **PSA 3**: 1 sale, newest 2026-07-11 at $36
+- **PSA 1**: 1 sale, newest 2026-08-27 at $128
+- **CGC 10**: 6 sales, newest 2026-11-08 at $275
+- **CGC 9**: 9 sales, newest 2026-11-08 at $150
+- **CGC 8.5**: 2 sales, newest 2026-05-17 at $77
+- **CGC 8**: 2 sales, newest 2026-08-22 at $100
+- **BGS 10**: 1 sale, newest 2026-03-08 at $360
+- **BGS 9**: 1 sale, newest 2026-10-06 at $108
+- **BGS 8**: 1 sale, newest 2026-03-21 at $44
+- **BGS 5.5**: 3 sales, newest 2026-11-06 at $45
+- **CGC 2.5**: 1 sale, newest 2026-07-09 at $40
+- **CGC 5**: 1 sale, newest 2026-07-12 at $55
+- **CGC 6.5**: 1 sale, newest 2026-08-10 at $66
+- **CGC Pristine 10**: 6 sales, newest 2026-09-02 at $380
+- **SGC 9**: 1 sale, newest 2026-02-08 at $26
 
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s PC
 `imakunis-pc-japanese-vending-series-3` · checked 2026-12-05 · Alt, eBay
@@ -41255,9 +41275,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-15 at $29
 
 ## 2025 Pokémon Japanese Battle Partners Iono's Bellibolt ex #125 SAR
-`iono-s-bellibolt-ex-sar-japanese-battle-partners-125` · checked 2026-12-07 · -
+`iono-s-bellibolt-ex-sar-japanese-battle-partners-125` · checked 2026-12-10 · https://alt.xyz/itm/3ed9b035-d797-4910-a3ae-558142b21433/sold
 
-- **PSA 10**: 2 sales, newest 2026-06-23 at $242
+- **PSA 10**: 17 sales, newest 2026-12-07 at $73
+- **PSA 9**: 9 sales, newest 2026-12-02 at $11
+- **PSA 7**: 1 sale, newest 2025-12-17 at $30
+- **CGC 10**: 12 sales, newest 2026-08-07 at $21
+- **CGC 9.5**: 3 sales, newest 2026-09-27 at $28
+- **CGC 9**: 3 sales, newest 2026-09-06 at $41
+- **BGS 10**: 3 sales, newest 2026-07-09 at $164
+- **BGS 9.5**: 8 sales, newest 2026-11-23 at $14
+- **BGS 9**: 1 sale, newest 2026-05-31 at $45
+- **CGC Pristine 10**: 16 sales, newest 2026-10-25 at $55
 
 ## 2025 Pokémon Japanese Battle Partners Lillie's Clefairy ex #126 SAR
 `lillie-s-clefairy-ex-sar-japanese-battle-partners-126` · checked 2026-12-07 · -
