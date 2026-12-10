@@ -4793,3 +4793,5 @@ politoed-skyridge-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales
 poliwag-expedition-reverse-holo-125 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 30 from Alt; pop 20 grades
 poliwag-japanese-vending-series-1-60 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 87 from Alt; pop 25 grades
 poliwhirl-japanese-vending-series-1-61 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 63 from Alt; pop 23 grades
+poliwrath-ex-unseen-forces-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 68 from Alt; pop 27 grades
+poliwrath-japanese-split-earth-1st-edition-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 44 from Alt; pop 27 grades

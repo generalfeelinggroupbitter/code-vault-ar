@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206972 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207076 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24170,9 +24170,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-30 at $1,050
 
 ## 2002 Pokémon Japanese Split Earth Poliwrath #052 Holo 1st Edition
-`poliwrath-japanese-split-earth-1st-edition-holo-52` · checked 2026-12-04 · eBay (3-year)
+`poliwrath-japanese-split-earth-1st-edition-holo-52` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/32107d70-7116-420c-a1d9-0c517e51689d/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-13 at $1,700
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,350
+- **PSA 9**: 15 sales, newest 2026-11-27 at $925
+- **PSA 8**: 3 sales, newest 2026-11-14 at $400
+- **PSA 7**: 3 sales, newest 2026-11-17 at $264
+- **PSA 6**: 3 sales, newest 2026-09-24 at $269
+- **PSA 1**: 1 sale, newest 2026-10-23 at $400
+- **CGC 9**: 1 sale, newest 2026-07-26 at $255
+- **BGS 9.5**: 1 sale, newest 2026-03-22 at $500
+- **BGS 8.5**: 1 sale, newest 2026-09-06 at $290
 
 ## 2002 Pokémon Japanese Split Earth Raichu #035 Holo (Unlimited)
 `raichu-japanese-split-earth-holo-35` · checked 2026-12-04 · eBay (3-year), Heritage
@@ -33636,11 +33644,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-29 at $193
 
 ## 2005 Pokémon EX Unseen Forces Poliwrath #11 Holo
-`poliwrath-ex-unseen-forces-holo-11` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`poliwrath-ex-unseen-forces-holo-11` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/378ac3cd-0364-41fc-9a1b-bf6742953f03/sold
 
-- **PSA 10**: 2 sales, newest 2025-12-28 at $1,500
-- **PSA 8**: 1 sale, newest 2026-03-14 at $61
-- **CGC 9**: 1 sale, newest 2026-11-16 at $126
+- **PSA 10**: 9 sales, newest 2026-10-18 at $5,040
+- **PSA 9**: 16 sales, newest 2026-12-04 at $250
+- **PSA 8**: 14 sales, newest 2026-10-28 at $266
+- **PSA 7**: 3 sales, newest 2026-06-14 at $44
+- **PSA 1**: 1 sale, newest 2026-07-26 at $56
+- **CGC 10**: 4 sales, newest 2026-05-23 at $400
+- **CGC 9.5**: 3 sales, newest 2026-06-21 at $130
+- **CGC 9**: 9 sales, newest 2026-11-15 at $126
+- **CGC 8.5**: 4 sales, newest 2026-10-10 at $100
+- **CGC 8**: 3 sales, newest 2026-10-23 at $80
+- **CGC 7.5**: 3 sales, newest 2026-11-20 at $41
 
 ## 2005 Pokémon EX Unseen Forces Porygon2 #12 Holo
 `porygon2-ex-unseen-forces-holo-12` · checked 2026-12-06 · eBay, Goldin, Heritage
