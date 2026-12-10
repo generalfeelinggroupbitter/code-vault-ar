@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 197313 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 197451 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -38179,11 +38179,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-06-03 at $75
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Mewtwo #181 Holo
-`mewtwo-japanese-diamond-pearl-moonlit-pursuit-holo-181` · checked 2026-12-08 · -
+`mewtwo-japanese-diamond-pearl-moonlit-pursuit-holo-181` · checked 2026-12-10 · https://alt.xyz/itm/0b3cf3c1-f5d5-4034-9fd5-c2f3ca22a51a/sold
 
-- **PSA 10**: 19 sales, newest 2026-11-13 at $1,463
+- **PSA 10**: 15 sales, newest 2026-11-05 at $2,010
 - **PSA 9**: 11 sales, newest 2026-12-06 at $189
-- **PSA 8**: 3 sales, newest 2026-09-29 at $149
+- **PSA 8**: 4 sales, newest 2026-09-29 at $149
+- **PSA 7**: 2 sales, newest 2026-03-15 at $31
+- **PSA 6**: 3 sales, newest 2026-08-18 at $55
+- **BGS 10**: 1 sale, newest 2026-09-17 at $1,775
+- **BGS 8.5**: 1 sale, newest 2025-12-21 at $40
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Porygon-Z #167 Holo
 `porygon-z-japanese-diamond-pearl-moonlit-pursuit-holo-167` · checked 2026-12-08 · -
@@ -41249,15 +41253,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-08-03 at $32
 
 ## 2019 Pokémon Hidden Fates Mewtwo GX #SV59/SV94 Shiny Vault Holo
-`mewtwo-gx-hidden-fates-shiny-vault-sv59` · checked 2026-12-06 · eBay (3-year), Alt, Fanatics sales history
+`mewtwo-gx-hidden-fates-shiny-vault-sv59` · checked 2026-12-10 · eBay (3-year), Alt, Fanatics sales history, https://alt.xyz/itm/e6139d39-4d89-45dd-8dd1-ba02e27a9464/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-24 at $319
-- **PSA 9**: 1 sale, newest 2024-08-24 at $51
-- **PSA 8**: 1 sale, newest 2026-06-16 at $145
-- **CGC 10**: 1 sale, newest 2026-11-02 at $126
-- **CGC 8**: 2 sales, newest 2026-11-02 at $86
-- **BGS 9.5**: 1 sale, newest 2026-12-06 at $221
-- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $285
+- **PSA 10**: 18 sales, newest 2026-12-09 at $299
+- **PSA 9**: 17 sales, newest 2026-12-09 at $113
+- **PSA 8**: 15 sales, newest 2026-11-30 at $100
+- **PSA 7**: 1 sale, newest 2026-05-15 at $85
+- **PSA 1**: 4 sales, newest 2026-07-24 at $120
+- **CGC 10**: 14 sales, newest 2026-12-06 at $145
+- **CGC 9.5**: 6 sales, newest 2026-11-08 at $101
+- **CGC 9**: 15 sales, newest 2026-12-02 at $111
+- **CGC 8.5**: 2 sales, newest 2026-09-15 at $108
+- **CGC 8**: 5 sales, newest 2026-11-01 at $86
+- **BGS 10**: 10 sales, newest 2026-09-08 at $430
+- **BGS 9.5**: 16 sales, newest 2026-12-06 at $221
+- **BGS 9**: 4 sales, newest 2026-04-07 at $105
+- **BGS Black Label 10**: 6 sales, newest 2026-12-07 at $5,960
+- **CGC 7.5**: 2 sales, newest 2026-11-23 at $99
+- **CGC Pristine 10**: 15 sales, newest 2026-12-08 at $300
 
 ## 2019 Pokémon Hidden Fates Noivern GX #SV78/SV94 Shiny Vault Holo
 `noivern-gx-hidden-fates-shiny-vault-sv78` · checked 2026-12-06 · eBay (3-year)
