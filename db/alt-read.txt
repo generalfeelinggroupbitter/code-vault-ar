@@ -4383,3 +4383,5 @@ kirlia-ex-delta-species-reverse-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 2
 kirlia-ex-emerald-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 16 from Alt; pop 16 grades
 kirlia-ex-ruby-sapphire-reverse-holo-34 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 18 from Alt; pop 23 grades
 koffing-japanese-topsun-green-back-109 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 12 from Alt; pop 16 grades
+koffing-japanese-vending-series-2-109 | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 34 from Alt; pop 11 grades
+koga-s-beedrill-japanese-challenge-from-the-darkness-15-holo | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 138 from Alt; pop 44 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 184154 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 184280 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6884,14 +6884,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 2 sales, newest 2026-11-28 at $90
 
 ## 1998 Pokémon Japanese Vending Series 2 Koffing #109
-`koffing-japanese-vending-series-2-109` · checked 2026-12-04 · Fanatics, eBay (3-year)
+`koffing-japanese-vending-series-2-109` · checked 2026-12-10 · Fanatics, eBay (3-year), https://alt.xyz/itm/7b8d1951-c905-42e6-90d2-ced6f1b9910d/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-29 at $885
-- **PSA 9**: 4 sales, newest 2026-10-23 at $375
-- **PSA 8**: 4 sales, newest 2026-11-04 at $150
-- **PSA 6**: 1 sale, newest 2026-10-19 at $67
-- **CGC 8**: 2 sales, newest 2026-11-24 at $61
-- **CGC 7.5**: 1 sale, newest 2026-10-26 at $31
+- **PSA 10**: 11 sales, newest 2026-11-29 at $885
+- **PSA 9**: 16 sales, newest 2026-12-08 at $200
+- **PSA 8**: 3 sales, newest 2026-12-06 at $85
+- **PSA 6**: 1 sale, newest 2026-10-18 at $67
+- **PSA 5**: 1 sale, newest 2026-09-30 at $57
+- **PSA 1**: 1 sale, newest 2026-12-04 at $160
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $110
 
 ## 1998 Pokémon Japanese Vending Series 2 Krabby #98
 `krabby-japanese-vending-series-2-98` · checked 2026-12-05 · eBay
@@ -10783,18 +10784,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-04-18 at $40
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Beedrill #15 Holo
-`koga-s-beedrill-japanese-challenge-from-the-darkness-15-holo` · checked 2026-12-04 · Fanatics, eBay
+`koga-s-beedrill-japanese-challenge-from-the-darkness-15-holo` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/d70b0b22-f1ee-48bc-a0a6-48c521f92822/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $468
-- **PSA 9**: 5 sales, newest 2026-11-29 at $67
-- **PSA 8**: 2 sales, newest 2026-10-17 at $50
-- **PSA 6**: 1 sale, newest 2026-11-29 at $30
-- **CGC 10**: 1 sale, newest 2026-10-18 at $140
-- **CGC 9**: 1 sale, newest 2026-10-23 at $83
-- **CGC 8.5**: 2 sales, newest 2026-11-29 at $41
-- **CGC 8**: 1 sale, newest 2026-11-09 at $31
-- **CGC 6**: 1 sale, newest 2026-10-17 at $17
-- **CGC 7.5**: 2 sales, newest 2026-11-16 at $20
+- **PSA 10**: 17 sales, newest 2026-12-07 at $290
+- **PSA 9**: 16 sales, newest 2026-12-06 at $115
+- **PSA 8**: 16 sales, newest 2026-12-08 at $60
+- **PSA 7**: 12 sales, newest 2026-12-03 at $29
+- **PSA 6**: 9 sales, newest 2026-12-04 at $25
+- **PSA 5**: 4 sales, newest 2026-08-13 at $20
+- **PSA 4**: 1 sale, newest 2026-11-08 at $17
+- **CGC 10**: 12 sales, newest 2026-12-04 at $75
+- **CGC 9.5**: 2 sales, newest 2026-10-14 at $90
+- **CGC 9**: 15 sales, newest 2026-11-02 at $30
+- **CGC 8.5**: 8 sales, newest 2026-12-04 at $55
+- **CGC 8**: 5 sales, newest 2026-11-22 at $43
+- **CGC 7**: 5 sales, newest 2026-11-29 at $11
+- **BGS 9.5**: 1 sale, newest 2026-05-11 at $150
+- **CGC 6**: 3 sales, newest 2026-10-25 at $18
+- **CGC 6.5**: 1 sale, newest 2026-04-19 at $17
+- **CGC 7.5**: 6 sales, newest 2026-11-15 at $20
+- **CGC Authentic**: 3 sales, newest 2026-03-29 at $14
+- **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $219
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Koga's Ditto #132 Holo
 `koga-s-ditto-japanese-challenge-from-the-darkness-132-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
