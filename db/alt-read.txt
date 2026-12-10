@@ -4374,3 +4374,4 @@ kingdra-japanese-neo-revelation-holo-230 | ONEREAD-DONE | 2026-12-10 | replaced 
 kingdra-japanese-wind-from-the-sea-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 58 from Alt; pop 24 grades
 kingdra-japanese-wind-from-the-sea-1st-edition-holo-89 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 35 from Alt; pop 27 grades
 kingdra-japanese-wind-from-the-sea-holo-89 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 20 from Alt; pop 32 grades
+kingdra-neo-genesis-unlimited-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 202 from Alt; pop 46 grades

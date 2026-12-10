@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 183620 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 183820 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16476,14 +16476,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-08 at $325
 
 ## 2000 Pokémon Neo Genesis Unlimited Kingdra #8/111 Holo
-`kingdra-neo-genesis-unlimited-holo-8` · checked 2026-12-04 · Fanatics, Goldin
+`kingdra-neo-genesis-unlimited-holo-8` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/193f4aa7-0369-454f-8fff-dad3d4140810/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $138
-- **PSA 8**: 5 sales, newest 2024-05-17 at $20
-- **PSA 7**: 2 sales, newest 2023-05-19 at $13
-- **PSA 6**: 3 sales, newest 2023-05-12 at $19
-- **PSA 5**: 2 sales, newest 2026-03-02 at $31
+- **PSA 10**: 5 sales, newest 2026-10-04 at $6,300
+- **PSA 9**: 16 sales, newest 2026-12-07 at $166
+- **PSA 8**: 20 sales, newest 2026-11-29 at $71
+- **PSA 7**: 17 sales, newest 2026-11-29 at $21
+- **PSA 6**: 18 sales, newest 2026-12-09 at $27
+- **PSA 5**: 15 sales, newest 2026-11-10 at $26
+- **PSA 4**: 9 sales, newest 2026-12-05 at $15
+- **PSA 3**: 1 sale, newest 2026-01-27 at $12
+- **PSA 2**: 2 sales, newest 2026-10-30 at $15
+- **PSA 1**: 5 sales, newest 2026-11-26 at $47
+- **CGC 10**: 12 sales, newest 2026-10-18 at $264
+- **CGC 9.5**: 1 sale, newest 2026-09-01 at $109
+- **CGC 9**: 16 sales, newest 2026-11-19 at $94
+- **CGC 8.5**: 16 sales, newest 2026-12-03 at $59
+- **CGC 8**: 15 sales, newest 2026-12-09 at $55
+- **CGC 7**: 4 sales, newest 2026-11-03 at $27
+- **BGS 9.5**: 1 sale, newest 2026-02-14 at $200
+- **BGS 9**: 2 sales, newest 2026-10-02 at $165
+- **BGS 8.5**: 5 sales, newest 2026-11-22 at $40
+- **BGS 8**: 1 sale, newest 2026-01-24 at $25
+- **CGC 4.5**: 4 sales, newest 2026-11-10 at $28
+- **CGC 5**: 2 sales, newest 2026-11-11 at $16
+- **CGC 5.5**: 6 sales, newest 2026-11-19 at $22
+- **CGC 6**: 2 sales, newest 2026-04-16 at $25
+- **CGC 6.5**: 3 sales, newest 2026-11-15 at $30
+- **CGC 7.5**: 9 sales, newest 2026-11-08 at $40
+- **CGC Authentic**: 4 sales, newest 2026-08-16 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $634
 - **PSA 8.5**: 1 sale, newest 2023-07-28 at $32
+- **PSA Authentic**: 1 sale, newest 2026-01-30 at $120
+- **SGC 8.5**: 1 sale, newest 2026-10-22 at $40
 
 ## 2000 Pokémon Neo Genesis Unlimited Lugia #9/111 Holo
 `lugia-neo-genesis-unlimited-holo-9` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/7f8297a2-e5a7-435b-b0f2-8aaf8f2c928a/sold
