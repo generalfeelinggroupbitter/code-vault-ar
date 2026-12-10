@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178760 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178823 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27146,9 +27146,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-04-12 at $702
 
 ## 2004 Pokémon EX Hidden Legends Igglybuff #37 Reverse Holo
-`igglybuff-ex-hidden-legends-reverse-holo-37` · checked 2026-12-06 · eBay
+`igglybuff-ex-hidden-legends-reverse-holo-37` · checked 2026-12-10 · eBay, https://alt.xyz/itm/df0675b0-a949-4846-a49b-ce8ec2bffca5/sold
 
-- **PSA 9**: 1 sale, newest 2026-05-10 at $122
+- **PSA 10**: 1 sale, newest 2026-10-25 at $4,920
+- **PSA 9**: 6 sales, newest 2026-10-12 at $350
+- **PSA 8**: 3 sales, newest 2026-04-26 at $35
+- **PSA 7**: 2 sales, newest 2026-12-03 at $108
+- **CGC 10**: 5 sales, newest 2026-09-03 at $96
+- **CGC 9**: 2 sales, newest 2026-11-22 at $51
+- **CGC 8.5**: 3 sales, newest 2026-09-19 at $47
+- **BGS 7**: 1 sale, newest 2026-10-19 at $27
 
 ## 2004 Pokémon EX Hidden Legends Jirachi #8 Holo
 `jirachi-ex-hidden-legends-holo-8` · checked 2026-12-06 · Fanatics, eBay
@@ -31481,9 +31488,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-05-26 at $84
 
 ## 2006 Pokémon EX Crystal Guardians Igglybuff #21 Reverse Holo
-`igglybuff-ex-crystal-guardians-reverse-holo-21` · checked 2026-12-08 · eBay
+`igglybuff-ex-crystal-guardians-reverse-holo-21` · checked 2026-12-10 · eBay, https://alt.xyz/itm/5cfcc448-c052-4919-bb7a-16954c8117ab/sold
 
-- **PSA 9**: 1 sale, newest 2026-04-04 at $200
+- **PSA 10**: 4 sales, newest 2026-07-11 at $2,500
+- **PSA 9**: 10 sales, newest 2026-11-25 at $565
+- **PSA 8**: 9 sales, newest 2026-11-14 at $249
+- **PSA 7**: 6 sales, newest 2026-10-16 at $200
+- **PSA 6**: 2 sales, newest 2026-11-04 at $81
+- **PSA 5**: 2 sales, newest 2026-03-24 at $26
+- **CGC 10**: 3 sales, newest 2026-10-29 at $383
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $53
+- **CGC 9**: 2 sales, newest 2026-09-30 at $95
+- **CGC 8**: 1 sale, newest 2026-02-21 at $15
+- **BGS 8**: 1 sale, newest 2026-11-19 at $51
+- **CGC Authentic**: 1 sale, newest 2026-09-16 at $144
 
 ## 2006 Pokémon EX Crystal Guardians Ivysaur #35 Reverse Holo
 `ivysaur-ex-crystal-guardians-reverse-holo-35` · checked 2026-12-08 · eBay

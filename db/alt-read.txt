@@ -4291,3 +4291,5 @@ hypno-japanese-the-town-on-no-map-holo-42 | ONEREAD-DONE | 2026-12-10 | replaced
 hypno-japanese-topsun-blue-back-97 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 21 from Alt; pop 25 grades
 hypno-japanese-vending-series-3-97 | ONEREAD-DONE | 2026-12-10 | replaced 24 sales of the last 12 months with 27 from Alt; pop 7 grades
 ice-rider-calyrex-vmax-chilling-reign-alt-art-203 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 72 from Alt; pop 27 grades
+igglybuff-ex-crystal-guardians-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 42 from Alt; pop 23 grades
+igglybuff-ex-hidden-legends-reverse-holo-37 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 16 grades
