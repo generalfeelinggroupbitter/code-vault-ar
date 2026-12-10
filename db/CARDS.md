@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207675 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207827 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12065,14 +12065,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-21 at $119
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Primeape #57
-`primeape-japanese-southern-islands-57` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`primeape-japanese-southern-islands-57` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/a15034b9-6aa4-4afb-b557-fe61e682c650/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $395
-- **PSA 9**: 5 sales, newest 2026-11-19 at $41
-- **PSA 5**: 1 sale, newest 2026-11-09 at $22
-- **CGC 7**: 1 sale, newest 2026-11-23 at $14
-- **CGC 5**: 1 sale, newest 2026-11-30 at $13
-- **CGC Gem Mint 10**: 1 sale, newest 2026-11-15 at $50
+- **PSA 10**: 14 sales, newest 2026-11-22 at $395
+- **PSA 9**: 16 sales, newest 2026-11-19 at $41
+- **PSA 8**: 9 sales, newest 2026-11-28 at $50
+- **PSA 7**: 1 sale, newest 2026-10-11 at $30
+- **PSA 6**: 3 sales, newest 2026-10-16 at $28
+- **PSA 5**: 1 sale, newest 2026-11-08 at $22
+- **CGC 10**: 15 sales, newest 2026-11-14 at $50
+- **CGC 9.5**: 1 sale, newest 2026-11-15 at $20
+- **CGC 9**: 10 sales, newest 2026-11-07 at $26
+- **CGC 8.5**: 3 sales, newest 2026-08-02 at $7
+- **CGC 8**: 3 sales, newest 2026-07-26 at $12
+- **CGC 7**: 2 sales, newest 2026-11-22 at $14
+- **BGS 9.5**: 1 sale, newest 2026-03-31 at $100
+- **BGS 8.5**: 1 sale, newest 2026-04-23 at $19
+- **CGC 5**: 1 sale, newest 2026-11-29 at $13
+- **CGC 6**: 1 sale, newest 2026-09-04 at $19
+- **CGC 6.5**: 1 sale, newest 2026-03-16 at $10
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-11-01 at $234
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Slowking #199 Holo
 `slowking-japanese-southern-islands-tropical-island-holo` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics, Goldin, Heritage
@@ -16295,16 +16308,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-24 at $675
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Porygon2 #233 Holo
-`porygon2-japanese-neo-revelation-holo-233` · checked 2026-12-04 · -
+`porygon2-japanese-neo-revelation-holo-233` · checked 2026-12-10 · https://alt.xyz/itm/f3223cfb-5bd8-4699-9e06-53f301a606a0/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $355
-- **PSA 9**: 4 sales, newest 2026-11-15 at $54
-- **PSA 8**: 2 sales, newest 2026-11-24 at $75
-- **CGC 10**: 3 sales, newest 2026-10-11 at $120
-- **CGC 9.5**: 2 sales, newest 2026-06-18 at $85
-- **CGC 9**: 1 sale, newest 2026-07-06 at $59
-- **CGC 8.5**: 1 sale, newest 2026-10-14 at $55
-- **CGC 8**: 2 sales, newest 2026-06-29 at $50
+- **PSA 10**: 16 sales, newest 2026-11-29 at $355
+- **PSA 9**: 15 sales, newest 2026-11-15 at $54
+- **PSA 8**: 9 sales, newest 2026-11-24 at $75
+- **PSA 7**: 4 sales, newest 2026-09-24 at $54
+- **PSA 6**: 3 sales, newest 2026-07-31 at $33
+- **PSA 5**: 1 sale, newest 2026-08-02 at $11
+- **PSA 4**: 1 sale, newest 2026-07-10 at $21
+- **CGC 10**: 9 sales, newest 2026-11-07 at $190
+- **CGC 9.5**: 2 sales, newest 2026-10-31 at $100
+- **CGC 9**: 13 sales, newest 2026-11-30 at $36
+- **CGC 8.5**: 7 sales, newest 2026-10-14 at $55
+- **CGC 8**: 4 sales, newest 2026-10-25 at $40
+- **CGC 7**: 2 sales, newest 2026-11-13 at $25
+- **BGS 9**: 2 sales, newest 2026-09-21 at $125
+- **CGC 5.5**: 2 sales, newest 2026-11-01 at $19
+- **CGC 6**: 1 sale, newest 2026-11-08 at $16
+- **CGC 7.5**: 6 sales, newest 2026-12-07 at $13
+- **CGC Authentic**: 6 sales, newest 2026-11-15 at $23
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Raikou #243 Holo
 `raikou-japanese-neo-revelation-holo-243` · checked 2026-12-05 · -

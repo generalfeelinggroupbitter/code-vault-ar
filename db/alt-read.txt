@@ -4811,3 +4811,5 @@ porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ONEREAD
 porygon2-ex-delta-species-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 52 from Alt; pop 20 grades
 porygon2-ex-unseen-forces-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 56 from Alt; pop 25 grades
 porygon2-ex-unseen-forces-reverse-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 35 from Alt; pop 22 grades
+porygon2-japanese-neo-revelation-holo-233 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 102 from Alt; pop 34 grades
+primeape-japanese-southern-islands-57 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 83 from Alt; pop 29 grades
