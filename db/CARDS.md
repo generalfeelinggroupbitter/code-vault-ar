@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 177256 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 177333 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28644,14 +28644,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-02 at $50
 
 ## 2005 Pokémon EX Delta Species Holon's Magnemite #70 Reverse Holo
-`holon-s-magnemite-ex-delta-species-reverse-holo-70` · checked 2026-12-06 · eBay
+`holon-s-magnemite-ex-delta-species-reverse-holo-70` · checked 2026-12-10 · eBay, https://alt.xyz/itm/594bba91-1c10-41fe-834a-c1f1864e90a6/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-17 at $899
+- **PSA 10**: 9 sales, newest 2026-10-25 at $2,070
+- **PSA 9**: 10 sales, newest 2026-10-02 at $269
+- **PSA 8**: 8 sales, newest 2026-10-02 at $125
+- **PSA 5**: 1 sale, newest 2026-03-07 at $20
+- **CGC 10**: 5 sales, newest 2026-09-29 at $240
+- **CGC 9.5**: 1 sale, newest 2026-03-18 at $47
+- **CGC 9**: 4 sales, newest 2026-11-12 at $51
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $63
+- **CGC Pristine 10**: 3 sales, newest 2026-07-30 at $550
 
 ## 2005 Pokémon EX Delta Species Holon'S Voltorb #71 Reverse Holo
-`holon-s-voltorb-ex-delta-species-reverse-holo-71` · checked 2026-12-06 · Fanatics
+`holon-s-voltorb-ex-delta-species-reverse-holo-71` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/52318057-8d79-4193-8448-5ddfe1e38b7e/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $103
+- **PSA 10**: 2 sales, newest 2026-09-20 at $2,280
+- **PSA 9**: 10 sales, newest 2026-10-04 at $222
+- **PSA 8**: 3 sales, newest 2026-10-29 at $200
+- **PSA 7**: 2 sales, newest 2026-08-23 at $39
+- **PSA 5**: 1 sale, newest 2026-10-24 at $60
+- **CGC 10**: 4 sales, newest 2026-11-29 at $231
+- **CGC 9.5**: 5 sales, newest 2026-11-29 at $103
+- **CGC 9**: 3 sales, newest 2026-08-30 at $75
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $47
+- **CGC 8**: 1 sale, newest 2026-03-31 at $40
+- **CGC 3.5**: 1 sale, newest 2026-06-12 at $2
+- **CGC 6.5**: 1 sale, newest 2026-11-07 at $28
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $105
+- **CGC Pristine 10**: 1 sale, newest 2026-01-02 at $238
 
 ## 2005 Pokémon EX Delta Species Illumise #45 Reverse Holo
 `illumise-ex-delta-species-reverse-holo-45` · checked 2026-12-06 · Fanatics

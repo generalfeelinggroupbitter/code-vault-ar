@@ -4265,3 +4265,5 @@ holon-energy-gl-ex-delta-species-reverse-holo-105 | ONEREAD-DONE | 2026-12-10 | 
 holon-research-tower-ex-delta-species-reverse-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 16 from Alt; pop 16 grades
 holon-ruins-ex-delta-species-reverse-holo-96 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 15 grades
 holon-s-electrode-ex-delta-species-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 49 from Alt; pop 25 grades
+holon-s-magnemite-ex-delta-species-reverse-holo-70 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 43 from Alt; pop 25 grades
+holon-s-voltorb-ex-delta-species-reverse-holo-71 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 36 from Alt; pop 22 grades
