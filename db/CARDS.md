@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 181929 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182065 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15258,15 +15258,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-09-03 at $36
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Kabutops #141 Holo
-`kabutops-japanese-neo-discovery-holo-141` · checked 2026-12-05 · -
+`kabutops-japanese-neo-discovery-holo-141` · checked 2026-12-10 · https://alt.xyz/itm/b5349df4-a076-4e75-af91-78799fa1e492/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-29 at $690
-- **PSA 9**: 11 sales, newest 2026-09-30 at $125
-- **PSA 8**: 6 sales, newest 2026-10-22 at $86
-- **CGC 10**: 6 sales, newest 2026-11-13 at $340
-- **CGC 9.5**: 1 sale, newest 2025-04-01 at $59
-- **CGC 9**: 7 sales, newest 2026-12-01 at $76
-- **CGC 8.5**: 2 sales, newest 2026-09-30 at $80
+- **PSA 10**: 18 sales, newest 2026-12-02 at $660
+- **PSA 9**: 16 sales, newest 2026-12-08 at $2,750
+- **PSA 8**: 18 sales, newest 2026-11-17 at $63
+- **PSA 7**: 15 sales, newest 2026-12-08 at $53
+- **PSA 6**: 10 sales, newest 2026-11-20 at $37
+- **PSA 5**: 5 sales, newest 2026-09-09 at $55
+- **PSA 4**: 3 sales, newest 2026-11-27 at $20
+- **PSA 1**: 2 sales, newest 2026-10-15 at $105
+- **CGC 10**: 12 sales, newest 2026-11-13 at $340
+- **CGC 9.5**: 2 sales, newest 2026-02-12 at $81
+- **CGC 9**: 15 sales, newest 2026-12-01 at $76
+- **CGC 8.5**: 9 sales, newest 2026-11-15 at $26
+- **CGC 8**: 4 sales, newest 2026-11-22 at $47
+- **CGC 7**: 2 sales, newest 2026-09-20 at $57
+- **BGS 10**: 1 sale, newest 2026-05-10 at $787
+- **BGS 9**: 5 sales, newest 2026-11-08 at $137
+- **BGS 8.5**: 5 sales, newest 2026-10-11 at $99
+- **BGS 7.5**: 2 sales, newest 2026-03-26 at $60
+- **CGC 6**: 1 sale, newest 2026-11-08 at $26
+- **CGC 7.5**: 3 sales, newest 2026-11-05 at $50
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $32
+- **CGC Pristine 10**: 1 sale, newest 2026-08-15 at $700
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Magnemite #81 Holo
 `magnemite-japanese-neo-discovery-holo-81` · checked 2026-12-05 · -
@@ -22805,12 +22820,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-07-23 at $490
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #058 Holo 1st Edition
-`kabutops-japanese-split-earth-1st-edition-holo-58` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
+`kabutops-japanese-split-earth-1st-edition-holo-58` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/8b090e09-3513-413b-a928-a1a9971cedbb/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $760
-- **PSA 9**: 3 sales, newest 2026-12-02 at $315
-- **PSA 8**: 1 sale, newest 2026-09-07 at $115
-- **CGC 6**: 1 sale, newest 2026-11-09 at $79
+- **PSA 10**: 15 sales, newest 2026-11-21 at $760
+- **PSA 9**: 12 sales, newest 2026-12-02 at $315
+- **PSA 8**: 4 sales, newest 2026-10-03 at $130
+- **PSA 6**: 1 sale, newest 2026-10-10 at $150
+- **CGC 10**: 1 sale, newest 2026-07-21 at $217
+- **CGC 9.5**: 1 sale, newest 2026-01-18 at $132
+- **CGC 9**: 2 sales, newest 2026-06-03 at $215
+- **CGC 8**: 2 sales, newest 2026-04-05 at $74
+- **CGC 7**: 1 sale, newest 2026-01-04 at $46
+- **BGS 9**: 1 sale, newest 2026-08-02 at $156
+- **CGC 6**: 1 sale, newest 2026-11-08 at $79
+- **CGC Authentic**: 1 sale, newest 2026-08-12 at $60
 - **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $1,000
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #090 Holo (Crystal type) (Unlimited)
