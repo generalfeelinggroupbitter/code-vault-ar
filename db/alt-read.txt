@@ -4993,3 +4993,5 @@ sharpedo-ex-power-keepers-reverse-holo-38 | ONEREAD-DONE | 2026-12-11 | replaced
 shaymin-vstar-japanese-star-birth-holo-013 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 64 from Alt; pop 30 grades
 shelgon-ex-delta-species-reverse-holo-53 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 29 from Alt; pop 22 grades
 shelgon-ex-delta-species-reverse-holo-54 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 21 grades
+shelgon-ex-power-keepers-reverse-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 19 grades
+shellder-expedition-reverse-holo-129 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 35 from Alt; pop 21 grades

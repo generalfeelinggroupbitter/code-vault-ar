@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 219106 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 219161 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23997,9 +23997,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-04-26 at $22
 
 ## 2002 Pokémon Expedition Reverse Holo Shellder #129/165
-`shellder-expedition-reverse-holo-129` · checked 2026-12-04 · Fanatics
+`shellder-expedition-reverse-holo-129` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/3bb0b729-52e5-44ef-9e27-00c61c1f4be8/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $118
+- **PSA 10**: 1 sale, newest 2026-10-18 at $4,050
+- **PSA 9**: 4 sales, newest 2026-06-22 at $275
+- **PSA 8**: 9 sales, newest 2026-11-14 at $142
+- **PSA 7**: 1 sale, newest 2026-08-03 at $57
+- **PSA 6**: 2 sales, newest 2026-08-15 at $45
+- **PSA 5**: 1 sale, newest 2026-09-20 at $42
+- **PSA 4**: 1 sale, newest 2026-05-18 at $30
+- **CGC 10**: 4 sales, newest 2026-10-26 at $50
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $16
+- **CGC 9**: 6 sales, newest 2026-10-31 at $27
+- **CGC 8.5**: 1 sale, newest 2026-02-03 at $10
+- **CGC 6.5**: 1 sale, newest 2026-08-03 at $9
+- **CGC Pristine 10**: 3 sales, newest 2026-10-26 at $143
 
 ## 2002 Pokémon Expedition Reverse Holo Squirtle #131/165
 `squirtle-expedition-reverse-holo-131` · checked 2026-12-04 · Fanatics, Goldin
@@ -40983,9 +40995,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $36
 
 ## 2007 Pokémon EX Power Keepers Shelgon #39 Reverse Holo
-`shelgon-ex-power-keepers-reverse-holo-39` · checked 2026-12-08 · eBay
+`shelgon-ex-power-keepers-reverse-holo-39` · checked 2026-12-11 · eBay, https://alt.xyz/itm/302d03fe-d680-4dd1-bdc0-ef4548dd0e7a/sold
 
-- **PSA 9**: 1 sale, newest 2026-05-10 at $80
+- **PSA 10**: 4 sales, newest 2026-11-01 at $4,440
+- **PSA 9**: 3 sales, newest 2026-05-10 at $96
+- **PSA 8**: 2 sales, newest 2026-10-03 at $80
+- **CGC 10**: 2 sales, newest 2026-09-30 at $250
+- **CGC 9.5**: 3 sales, newest 2026-05-18 at $35
+- **CGC 9**: 2 sales, newest 2026-04-03 at $28
+- **CGC 8**: 2 sales, newest 2026-06-28 at $20
+- **CGC 5.5**: 1 sale, newest 2026-09-27 at $18
+- **CGC Authentic**: 3 sales, newest 2026-07-19 at $177
 
 ## 2007 Pokémon EX Power Keepers Shiftry ex #97 Holo
 `shiftry-ex-ex-power-keepers-holo-97` · checked 2026-12-08 · Heritage, eBay, Fanatics
