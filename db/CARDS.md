@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190670 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190783 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36516,14 +36516,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $12
 
 ## 2007 Pokémon EX Power Keepers Machamp #11 Holo
-`machamp-ex-power-keepers-holo-11` · checked 2026-12-08 · Alt, Fanatics
+`machamp-ex-power-keepers-holo-11` · checked 2026-12-10 · Alt, Fanatics, https://alt.xyz/itm/8c22b80f-c247-4f69-ae42-484ad7c1149d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $4,200
+- **PSA 10**: 15 sales, newest 2026-11-29 at $4,200
+- **PSA 9**: 14 sales, newest 2026-11-05 at $188
+- **PSA 8**: 14 sales, newest 2026-12-08 at $125
+- **PSA 7**: 2 sales, newest 2026-11-19 at $51
+- **PSA 5**: 1 sale, newest 2026-06-07 at $20
+- **CGC 10**: 9 sales, newest 2026-12-07 at $400
+- **CGC 9**: 5 sales, newest 2026-10-21 at $90
+- **CGC 8.5**: 3 sales, newest 2026-12-04 at $58
+- **CGC 8**: 1 sale, newest 2026-03-01 at $24
+- **CGC 7**: 1 sale, newest 2026-01-26 at $19
+- **BGS 9**: 2 sales, newest 2026-06-21 at $43
+- **CGC 4**: 1 sale, newest 2026-03-15 at $4
+- **CGC 5.5**: 1 sale, newest 2026-11-10 at $20
+- **CGC 6.5**: 2 sales, newest 2026-11-29 at $13
+- **CGC 7.5**: 2 sales, newest 2026-09-12 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-11-04 at $1,599
 
 ## 2007 Pokémon EX Power Keepers Machamp #11 Reverse Holo
-`machamp-ex-power-keepers-reverse-holo-11` · checked 2026-12-08 · eBay
+`machamp-ex-power-keepers-reverse-holo-11` · checked 2026-12-10 · eBay, https://alt.xyz/itm/ddfe7f52-8791-4f8a-8d8b-d6303b5c336c/sold
 
-- **PSA 10**: 1 sale, newest 2026-01-05 at $790
+- **PSA 10**: 3 sales, newest 2026-11-22 at $5,880
+- **PSA 9**: 10 sales, newest 2026-10-31 at $625
+- **PSA 8**: 7 sales, newest 2026-10-29 at $260
+- **PSA 7**: 2 sales, newest 2026-06-21 at $38
+- **PSA 6**: 2 sales, newest 2026-11-19 at $36
+- **PSA 4**: 1 sale, newest 2026-10-17 at $31
+- **PSA 2**: 1 sale, newest 2026-05-07 at $20
+- **PSA 1**: 1 sale, newest 2026-01-27 at $80
+- **CGC 10**: 6 sales, newest 2026-12-08 at $800
+- **CGC 9.5**: 1 sale, newest 2026-11-09 at $147
+- **CGC 9**: 2 sales, newest 2026-05-03 at $48
+- **CGC 8.5**: 1 sale, newest 2026-03-08 at $26
+- **CGC 8**: 1 sale, newest 2026-11-08 at $79
+- **BGS 9**: 1 sale, newest 2026-10-18 at $232
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $24
+- **CGC Pristine 10**: 2 sales, newest 2026-07-12 at $1,080
 
 ## 2007 Pokémon EX Power Keepers Machoke #33 Reverse Holo
 `machoke-ex-power-keepers-reverse-holo-33` · checked 2026-12-08 · eBay

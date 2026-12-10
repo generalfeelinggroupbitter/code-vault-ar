@@ -4492,3 +4492,5 @@ lycanroc-gx-hidden-fates-shiny-vault-sv66 | ONEREAD-DONE | 2026-12-10 | replaced
 lycanroc-gx-hidden-fates-shiny-vault-sv67 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 75 from Alt; pop 27 grades
 machamp-ex-hidden-legends-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 74 from Alt; pop 29 grades
 machamp-ex-legend-maker-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 84 from Alt; pop 29 grades
+machamp-ex-power-keepers-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 75 from Alt; pop 28 grades
+machamp-ex-power-keepers-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 42 from Alt; pop 28 grades
