@@ -4478,3 +4478,5 @@ lucario-gx-hidden-fates-shiny-vault-sv64 | MACHINE-FAIL | 2026-12-10 | no exact 
 lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 ludicolo-japanese-diamond-pearl-shining-darkness-holo-322 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 6 from Alt; pop 5 grades
 lugia-ex-ex-unseen-forces-holo-105 | ONEREAD-DONE | 2026-12-10 | replaced 35 sales of the last 12 months with 185 from Alt; pop 49 grades
+lugia-ex-unseen-forces-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 123 from Alt; pop 32 grades
+lugia-ex-unseen-forces-reverse-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 130 from Alt; pop 38 grades
