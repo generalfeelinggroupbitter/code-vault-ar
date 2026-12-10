@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 222896 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 222925 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -404,10 +404,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-15 at $20
 
 ## 1995 Pokémon Japanese Topsun Blue Back Slowbro #80
-`slowbro-japanese-topsun-blue-back-80` · checked 2026-12-05 · -
+`slowbro-japanese-topsun-blue-back-80` · checked 2026-12-11 · https://alt.xyz/itm/99423b90-a0ac-4629-9c73-3bc0f23f3135/sold
 
-- **PSA 10**: 1 sale, newest 2023-12-12 at $590
-- **PSA 8**: 1 sale, newest 2024-04-12 at $115
+- **PSA 10**: 2 sales, newest 2026-08-09 at $5,795
+- **PSA 9**: 4 sales, newest 2026-06-29 at $103
+- **PSA 8**: 2 sales, newest 2026-10-24 at $70
+- **PSA 6**: 4 sales, newest 2026-11-30 at $38
+- **PSA 4**: 2 sales, newest 2026-11-20 at $22
 
 ## 1995 Pokémon Japanese Topsun Blue Back Squirtle (no number)
 `squirtle-japanese-topsun-blue-back` · checked 2026-12-05 · -
@@ -803,9 +806,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-01 at $11
 
 ## 1995 Pokémon Japanese Topsun Green Back Slowbro #80
-`slowbro-japanese-topsun-green-back-80` · checked 2026-12-05 · -
+`slowbro-japanese-topsun-green-back-80` · checked 2026-12-11 · https://alt.xyz/itm/652133d1-8027-4bc1-909c-b04b33529e08/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-03 at $51
+- **PSA 10**: 5 sales, newest 2026-11-18 at $610
+- **PSA 9**: 3 sales, newest 2026-10-29 at $150
+- **PSA 8**: 4 sales, newest 2026-12-03 at $51
+- **PSA 6**: 4 sales, newest 2026-12-09 at $47
+- **PSA 5**: 1 sale, newest 2026-03-29 at $20
+- **PSA 4**: 1 sale, newest 2026-11-15 at $19
 
 ## 1995 Pokémon Japanese Topsun Green Back Snorlax #143
 `snorlax-japanese-topsun-green-back-143` · checked 2026-12-05 · -
