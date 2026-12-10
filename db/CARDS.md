@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 174148 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 174216 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29016,9 +29016,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-29 at $6,300
 
 ## 2005 Pokémon EX Emerald Grovyle #28 Reverse Holo
-`grovyle-ex-emerald-reverse-holo-28` · checked 2026-12-08 · eBay
+`grovyle-ex-emerald-reverse-holo-28` · checked 2026-12-10 · eBay, https://alt.xyz/itm/ef8eee61-043a-4982-884b-671257be5273/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-21 at $142
+- **PSA 10**: 4 sales, newest 2026-10-25 at $5,400
+- **PSA 9**: 5 sales, newest 2026-09-13 at $710
+- **PSA 8**: 2 sales, newest 2026-11-01 at $325
+- **PSA 6**: 1 sale, newest 2026-01-24 at $34
+- **CGC 10**: 2 sales, newest 2026-09-08 at $399
+- **CGC 9**: 3 sales, newest 2026-10-01 at $250
+- **CGC 8.5**: 1 sale, newest 2026-06-29 at $124
+- **BGS 9**: 1 sale, newest 2026-11-22 at $264
+- **CGC Authentic**: 4 sales, newest 2026-11-15 at $42
 
 ## 2005 Pokémon EX Emerald Grumpig #29 Reverse Holo
 `grumpig-ex-emerald-reverse-holo-29` · checked 2026-12-08 · eBay
@@ -30777,10 +30785,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-10-05 at $800
 
 ## 2006 Pokémon EX Crystal Guardians Grovyle #19 Reverse Holo
-`grovyle-ex-crystal-guardians-reverse-holo-19` · checked 2026-12-08 · eBay
+`grovyle-ex-crystal-guardians-reverse-holo-19` · checked 2026-12-10 · eBay, https://alt.xyz/itm/8b4c6c83-d73a-4aa7-a51d-6eab3fe3bbf2/sold
 
-- **PSA 9**: 2 sales, newest 2025-07-17 at $63
-- **PSA 5**: 1 sale, newest 2026-04-25 at $65
+- **PSA 10**: 5 sales, newest 2026-11-15 at $4,800
+- **PSA 9**: 16 sales, newest 2026-10-01 at $500
+- **PSA 8**: 9 sales, newest 2026-10-18 at $410
+- **PSA 7**: 4 sales, newest 2026-11-02 at $200
+- **PSA 6**: 2 sales, newest 2026-05-07 at $32
+- **PSA 5**: 3 sales, newest 2026-10-22 at $61
+- **CGC 10**: 1 sale, newest 2026-07-01 at $300
+- **CGC 9**: 4 sales, newest 2026-12-02 at $144
+- **CGC 8.5**: 1 sale, newest 2026-09-04 at $128
+- **CGC 8**: 1 sale, newest 2026-05-24 at $41
+- **CGC 4**: 1 sale, newest 2026-03-24 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-09-11 at $1,300
 
 ## 2006 Pokémon EX Crystal Guardians Gulpin #33 Reverse Holo
 `gulpin-ex-crystal-guardians-reverse-holo-33` · checked 2026-12-08 · eBay
