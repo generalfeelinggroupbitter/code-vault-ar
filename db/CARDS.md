@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228869 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228920 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43891,14 +43891,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-25 at $225
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Tangrowth #10 Holo
-`tangrowth-great-encounters-holo-10` · checked 2026-12-08 · -
+`tangrowth-great-encounters-holo-10` · checked 2026-12-11 · https://alt.xyz/itm/9c2b94fe-1c8d-4daf-a8bf-aca940d2b133/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-22 at $1,080
+- **PSA 10**: 16 sales, newest 2026-12-03 at $1,680
 - **PSA 9**: 10 sales, newest 2026-11-12 at $106
 - **PSA 8**: 2 sales, newest 2026-05-12 at $20
+- **PSA 7**: 1 sale, newest 2025-12-31 at $17
 - **CGC 10**: 10 sales, newest 2026-10-03 at $78
 - **CGC 9**: 2 sales, newest 2026-10-06 at $40
 - **CGC 8**: 3 sales, newest 2026-09-14 at $19
+- **CGC 6.5**: 1 sale, newest 2026-02-16 at $2
 - **CGC Pristine 10**: 5 sales, newest 2026-11-07 at $720
 
 ## 2008 Pokémon Diamond & Pearl Japanese Moonlit Pursuit Dawn Dash Special Pack #105DPP Palkia Lv.X Holo
@@ -46272,9 +46274,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-05-27 at $165
 
 ## 2019 Pokémon Hidden Fates Tapu Bulu GX #SV91/SV94 Shiny Vault Holo
-`tapu-bulu-gx-hidden-fates-shiny-vault-sv91` · checked 2026-12-06 · eBay (3-year)
+`tapu-bulu-gx-hidden-fates-shiny-vault-sv91` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/c4b4bcd6-17a2-4a2f-ad04-e52857a68855/sold
 
-- **PSA 10**: 1 sale, newest 2025-06-06 at $50
+- **PSA 10**: 15 sales, newest 2026-11-22 at $100
+- **PSA 9**: 15 sales, newest 2026-11-09 at $15
+- **PSA 8**: 7 sales, newest 2026-11-20 at $21
+- **CGC 10**: 3 sales, newest 2026-12-03 at $45
+- **CGC 9.5**: 1 sale, newest 2026-08-06 at $19
+- **CGC 9**: 6 sales, newest 2026-05-24 at $24
+- **BGS 10**: 1 sale, newest 2026-03-10 at $141
+- **BGS 9.5**: 1 sale, newest 2026-05-14 at $26
 
 ## 2019 Pokémon Hidden Fates Umbreon GX #SV69/SV94 Shiny Vault Holo
 `umbreon-gx-hidden-fates-shiny-vault-sv69` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
