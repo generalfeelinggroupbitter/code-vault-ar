@@ -4869,3 +4869,5 @@ raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | MACHINE-
 raichu-japanese-neo-genesis-holo-26 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 rainbow-energy-japanese-rocket-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 ralts-ex-ruby-sapphire-reverse-holo-68 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed (resting junk): 1999 Pokemon Game Holo Magneton #9 / 2025 One Piece Promo Illustration Box Volume 3 Roronoa Zoro #OP07-113 / 2023 Donruss Optic Rated Rookie CJ Stroud #244
+rapidash-legendary-collection-reverse-holo-60 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 152 from Alt; pop 39 grades
+rare-candy-ex-holon-phantoms-reverse-holo-90 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 10 from Alt; pop 17 grades
