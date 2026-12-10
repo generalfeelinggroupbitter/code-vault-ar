@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 187555 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 187644 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36551,14 +36551,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-10 at $180
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon Lv.X Holo
-`leafeon-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-08 · -
+`leafeon-lv-x-japanese-diamond-pearl-dawn-dash-holo` · checked 2026-12-10 · https://alt.xyz/itm/e95df061-cc03-4e8a-854d-53ce3fcdc182/sold
 
-- **PSA 10**: 33 sales, newest 2026-11-23 at $2,180
-- **PSA 9**: 24 sales, newest 2026-12-01 at $797
+- **PSA 10**: 16 sales, newest 2026-11-23 at $2,180
+- **PSA 9**: 15 sales, newest 2026-12-01 at $797
 - **PSA 8**: 7 sales, newest 2026-11-17 at $240
-- **CGC 10**: 4 sales, newest 2026-10-20 at $1,325
+- **PSA 7**: 5 sales, newest 2026-10-18 at $193
+- **PSA 6**: 2 sales, newest 2026-06-25 at $238
+- **CGC 10**: 5 sales, newest 2026-10-20 at $1,325
 - **CGC 9**: 2 sales, newest 2026-02-17 at $115
 - **CGC 8**: 2 sales, newest 2026-10-21 at $248
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $3,720
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu 1st Edition Holo
 `pachirisu-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
@@ -43717,9 +43720,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-01-25 at $19
 
 ## Pokémon SV Black Star Promo #170 Leafeon
-`leafeon-sv-black-star-promo-170-holo` · checked 2026-12-07 · -
+`leafeon-sv-black-star-promo-170-holo` · checked 2026-12-10 · https://alt.xyz/itm/aae00533-862e-458c-8cf2-aec15a7a542a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $65
+- **PSA 10**: 15 sales, newest 2026-12-03 at $76
+- **PSA 9**: 16 sales, newest 2026-12-04 at $20
+- **PSA 8**: 10 sales, newest 2026-11-29 at $11
+- **PSA 7**: 2 sales, newest 2026-10-29 at $15
+- **PSA 5**: 2 sales, newest 2026-05-19 at $14
+- **CGC 10**: 16 sales, newest 2026-12-04 at $19
+- **CGC 9.5**: 3 sales, newest 2026-11-22 at $7
+- **CGC 9**: 12 sales, newest 2026-11-15 at $8
+- **CGC 8.5**: 6 sales, newest 2026-10-02 at $10
+- **CGC 8**: 1 sale, newest 2026-09-07 at $20
+- **BGS 10**: 2 sales, newest 2026-10-10 at $149
+- **BGS 9.5**: 2 sales, newest 2026-11-16 at $16
+- **CGC 7.5**: 3 sales, newest 2026-07-07 at $8
+- **CGC Authentic**: 3 sales, newest 2026-09-18 at $15
+- **CGC Pristine 10**: 14 sales, newest 2026-12-04 at $75
 
 ## Pokémon SV Black Star Promo #172 Sylveon
 `sylveon-sv-black-star-promo-172-holo` · checked 2026-12-07 · -
