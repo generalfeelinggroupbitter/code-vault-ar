@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 184061 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 184124 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29503,10 +29503,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 4 sales, newest 2026-06-14 at $53
 
 ## 2005 Pokémon EX Delta Species Kirlia #47 Reverse Holo
-`kirlia-ex-delta-species-reverse-holo-47` · checked 2026-12-06 · eBay
+`kirlia-ex-delta-species-reverse-holo-47` · checked 2026-12-10 · eBay, https://alt.xyz/itm/190ca7ba-52e8-43fc-a40f-5c7b979e699c/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-28 at $133
-- **CGC 9**: 1 sale, newest 2026-11-21 at $100
+- **PSA 10**: 12 sales, newest 2026-10-19 at $3,600
+- **PSA 9**: 10 sales, newest 2026-11-15 at $203
+- **PSA 8**: 5 sales, newest 2026-12-03 at $150
+- **PSA 7**: 2 sales, newest 2026-10-04 at $115
+- **PSA 5**: 1 sale, newest 2026-03-10 at $17
+- **PSA 1**: 1 sale, newest 2026-07-16 at $130
+- **CGC 10**: 10 sales, newest 2026-11-15 at $461
+- **CGC 9.5**: 2 sales, newest 2026-09-28 at $100
+- **CGC 9**: 4 sales, newest 2026-11-20 at $100
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $85
+- **CGC Authentic**: 1 sale, newest 2026-10-19 at $120
+- **PSA Authentic**: 1 sale, newest 2026-03-28 at $750
 
 ## 2005 Pokémon EX Delta Species Koffing #72 Reverse Holo
 `koffing-ex-delta-species-reverse-holo-72` · checked 2026-12-06 · eBay
@@ -30235,9 +30245,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-12-02 at $15
 
 ## 2005 Pokémon EX Emerald Kirlia #33 Reverse Holo
-`kirlia-ex-emerald-reverse-holo-33` · checked 2026-12-08 · eBay
+`kirlia-ex-emerald-reverse-holo-33` · checked 2026-12-10 · eBay, https://alt.xyz/itm/08e36c09-b025-4fd8-9492-2009ed07128a/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-05 at $80
+- **PSA 9**: 3 sales, newest 2026-09-02 at $155
+- **PSA 8**: 3 sales, newest 2026-10-11 at $1,000
+- **PSA 7**: 1 sale, newest 2026-09-28 at $120
+- **PSA 6**: 2 sales, newest 2026-10-09 at $80
+- **CGC 10**: 1 sale, newest 2026-02-08 at $97
+- **CGC 9**: 2 sales, newest 2026-07-12 at $86
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $150
+- **CGC 8**: 1 sale, newest 2026-08-09 at $43
+- **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $460
+- **PSA Authentic**: 1 sale, newest 2026-05-30 at $144
 
 ## 2005 Pokémon EX Emerald Kyogre #15 Reverse Holo
 `kyogre-ex-emerald-reverse-holo-15` · checked 2026-12-08 · eBay, Heritage

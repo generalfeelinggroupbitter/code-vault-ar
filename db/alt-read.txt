@@ -4379,3 +4379,5 @@ kingler-ex-crystal-guardians-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | repla
 kingler-expedition-holo-15 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 116 from Alt; pop 36 grades
 kingler-expedition-reverse-holo-50 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 39 from Alt; pop 24 grades
 kingler-japanese-vending-series-3-99 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 36 from Alt; pop 18 grades
+kirlia-ex-delta-species-reverse-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 50 from Alt; pop 24 grades
+kirlia-ex-emerald-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 16 from Alt; pop 16 grades
