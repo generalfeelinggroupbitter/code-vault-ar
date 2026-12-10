@@ -4648,3 +4648,5 @@ morty-s-murkrow-japanese-vs-series-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-
 morty-s-ninetales-japanese-vs-series-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-10 | replaced 25 sales of the last 12 months with 58 from Alt; pop 23 grades
 mr-mime-japanese-the-town-on-no-map-1st-edition-43 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 42 from Alt; pop 15 grades
 mudkip-ex-crystal-guardians-reverse-holo-58 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 74 from Alt; pop 29 grades
+muk-aquapolis-holo-h17 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 75 from Alt; pop 35 grades
+muk-ex-ex-dragon-holo-96 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 138 from Alt; pop 37 grades
