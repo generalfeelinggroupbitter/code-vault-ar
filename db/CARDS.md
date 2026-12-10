@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 177174 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 177200 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28598,14 +28598,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-05-24 at $444
 
 ## 2005 Pokémon EX Delta Species Holon Energy Gl #105 Reverse Holo
-`holon-energy-gl-ex-delta-species-reverse-holo-105` · checked 2026-12-06 · Fanatics
+`holon-energy-gl-ex-delta-species-reverse-holo-105` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/ed3818be-58d7-41b9-a638-ea7c2282f14f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-12 at $346
+- **PSA 10**: 2 sales, newest 2026-11-11 at $346
+- **PSA 9**: 1 sale, newest 2026-04-06 at $40
+- **PSA 8**: 5 sales, newest 2026-09-30 at $40
+- **CGC 10**: 1 sale, newest 2026-03-15 at $22
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $14
+- **CGC Authentic**: 2 sales, newest 2026-01-26 at $9
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $189
 
 ## 2005 Pokémon EX Delta Species Holon Research Tower #94 Reverse Holo
-`holon-research-tower-ex-delta-species-reverse-holo-94` · checked 2026-12-06 · Fanatics
+`holon-research-tower-ex-delta-species-reverse-holo-94` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/2ed78f1f-4b6c-4bda-89c3-a489e32d738c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $1,080
+- **PSA 10**: 5 sales, newest 2026-11-15 at $1,080
+- **PSA 9**: 1 sale, newest 2026-04-20 at $91
+- **PSA 8**: 1 sale, newest 2026-06-19 at $40
+- **PSA 7**: 2 sales, newest 2026-10-18 at $70
+- **PSA 6**: 1 sale, newest 2026-07-01 at $10
+- **PSA 4**: 2 sales, newest 2026-10-02 at $17
+- **CGC 10**: 1 sale, newest 2026-08-18 at $250
+- **CGC 9**: 3 sales, newest 2026-05-31 at $19
 
 ## 2005 Pokémon EX Delta Species Holon Ruins #96 Reverse Holo
 `holon-ruins-ex-delta-species-reverse-holo-96` · checked 2026-12-06 · eBay
