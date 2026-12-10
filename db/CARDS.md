@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 187300 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 187390 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33539,10 +33539,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-27 at $1,500
 
 ## 2006 Pokémon EX Holon Phantoms Latios #22 Reverse Holo
-`latios-ex-holon-phantoms-reverse-holo-22` · checked 2026-12-07 · Fanatics
+`latios-ex-holon-phantoms-reverse-holo-22` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/04a56a25-c7bf-4973-b0ac-62cab171447f/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $516
-- **CGC 10**: 1 sale, newest 2026-11-23 at $1,170
+- **PSA 10**: 9 sales, newest 2026-11-15 at $14,400
+- **PSA 9**: 14 sales, newest 2026-11-03 at $885
+- **PSA 8**: 15 sales, newest 2026-11-30 at $701
+- **PSA 7**: 13 sales, newest 2026-11-29 at $400
+- **PSA 6**: 6 sales, newest 2026-12-07 at $300
+- **PSA 5**: 3 sales, newest 2026-10-12 at $300
+- **PSA 4**: 1 sale, newest 2026-07-26 at $69
+- **PSA 1**: 4 sales, newest 2026-11-16 at $135
+- **CGC 10**: 8 sales, newest 2026-11-22 at $1,170
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $1,507
+- **CGC 9**: 6 sales, newest 2026-09-22 at $499
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $372
+- **CGC 8**: 1 sale, newest 2025-12-26 at $56
+- **BGS 9.5**: 1 sale, newest 2026-10-04 at $6,100
+- **BGS 9**: 1 sale, newest 2026-05-31 at $455
+- **CGC 6**: 2 sales, newest 2026-02-01 at $58
+- **CGC 7.5**: 1 sale, newest 2026-12-02 at $153
 
 ## 2006 Pokémon EX Holon Phantoms Magikarp #69 Reverse Holo
 `magikarp-ex-holon-phantoms-reverse-holo-69` · checked 2026-12-06 · eBay
@@ -37425,14 +37440,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-11-11 at $33
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Latios #23 Reverse Holo
-`latios-great-encounters-reverse-holo-23` · checked 2026-12-08 · -
+`latios-great-encounters-reverse-holo-23` · checked 2026-12-10 · https://alt.xyz/itm/5d9a6943-69ed-4f43-867a-75237de1a9e5/sold
 
 - **PSA 10**: 7 sales, newest 2026-11-15 at $3,840
 - **PSA 9**: 5 sales, newest 2026-11-28 at $405
 - **PSA 8**: 7 sales, newest 2026-10-15 at $300
+- **PSA 7**: 1 sale, newest 2026-11-13 at $330
 - **CGC 10**: 1 sale, newest 2026-02-20 at $250
 - **CGC 9**: 2 sales, newest 2026-09-17 at $128
-- **CGC 8.5**: 4 sales, newest 2026-12-06 at $103
+- **CGC 8.5**: 3 sales, newest 2026-09-27 at $70
+- **CGC 7.5**: 1 sale, newest 2026-12-01 at $40
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Palkia #26 Reverse Holo (Burger King Collection 2009)
 `palkia-great-encounters-burger-king-reverse-holo-26` · checked 2026-12-07 · -
