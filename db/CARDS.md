@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 202764 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 202841 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12012,12 +12012,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-21 at $1,000
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Omastar #139 Holo
-`omastar-japanese-vending-masaki-promo-139-holo` · checked 2026-12-04 · Alt
+`omastar-japanese-vending-masaki-promo-139-holo` · checked 2026-12-10 · Alt, https://alt.xyz/itm/0ff6e762-31db-4285-93a6-2dedf82c2dba/sold
 
-- **PSA 10**: 1 sale, newest 2021-07-25 at $1,320
-- **PSA 9**: 1 sale, newest 2026-11-22 at $3,840
-- **PSA 5**: 3 sales, newest 2026-11-28 at $710
+- **PSA 10**: 7 sales, newest 2026-10-22 at $45,600
+- **PSA 9**: 11 sales, newest 2026-11-22 at $3,840
+- **PSA 8**: 3 sales, newest 2026-12-09 at $1,380
+- **PSA 7**: 16 sales, newest 2026-12-06 at $1,750
+- **PSA 6**: 5 sales, newest 2026-11-19 at $720
+- **PSA 5**: 6 sales, newest 2026-11-28 at $710
 - **PSA 1**: 1 sale, newest 2026-11-29 at $480
+- **BGS 8.5**: 1 sale, newest 2026-09-27 at $1,267
 
 ## 1999 Pokémon Japanese Yamabuki City Gym Deck Sabrina's Alakazam #65 Holo
 `sabrina-s-alakazam-japanese-yamabuki-city-gym-deck-65-holo` · checked 2026-12-04 · eBay
@@ -27523,10 +27527,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-13 at $932
 
 ## 2002 Pokémon Skyridge Reverse Holo Omastar #23/165
-`omastar-skyridge-reverse-holo-23` · checked 2026-12-04 · Fanatics, Goldin
+`omastar-skyridge-reverse-holo-23` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/824606d1-1d92-4d9e-8c60-ad8c2b78a5d3/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-02 at $69
-- **CGC Authentic**: 1 sale, newest 2026-11-30 at $79
+- **PSA 10**: 3 sales, newest 2026-10-29 at $1,860
+- **PSA 9**: 8 sales, newest 2026-11-26 at $222
+- **PSA 8**: 5 sales, newest 2026-11-15 at $146
+- **PSA 7**: 3 sales, newest 2026-06-22 at $80
+- **PSA 6**: 3 sales, newest 2026-10-22 at $81
+- **CGC 10**: 1 sale, newest 2026-04-19 at $222
+- **CGC 9**: 3 sales, newest 2026-11-14 at $134
+- **CGC 8.5**: 3 sales, newest 2026-10-29 at $189
+- **BGS 9.5**: 1 sale, newest 2026-11-30 at $349
+- **BGS 9**: 2 sales, newest 2026-09-14 at $190
+- **CGC Authentic**: 1 sale, newest 2026-11-29 at $79
+- **CGC Pristine 10**: 2 sales, newest 2026-09-22 at $950
 
 ## 2002 Pokémon Skyridge Reverse Holo Oracle #138/165
 `oracle-skyridge-reverse-holo-138` · checked 2026-12-04 · Fanatics
