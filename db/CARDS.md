@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178590 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178648 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18652,15 +18652,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-23 at $165
 
 ## 2001 Pokémon Japanese The Town on No Map Hypno #042 Holo 1st Edition
-`hypno-japanese-the-town-on-no-map-1st-edition-holo-42` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`hypno-japanese-the-town-on-no-map-1st-edition-holo-42` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/9022ef05-376a-4eab-a4d2-ad9eb8fde70c/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-01 at $838
-- **PSA 9**: 2 sales, newest 2026-11-19 at $350
-- **CGC 9**: 1 sale, newest 2022-05-10 at $204
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $186
+- **PSA 10**: 15 sales, newest 2026-12-01 at $838
+- **PSA 9**: 14 sales, newest 2026-11-19 at $350
+- **PSA 8**: 8 sales, newest 2026-09-10 at $255
+- **PSA 7**: 1 sale, newest 2026-02-26 at $80
+- **PSA 6**: 2 sales, newest 2026-06-29 at $50
+- **PSA 5**: 1 sale, newest 2026-10-24 at $153
+- **CGC 10**: 3 sales, newest 2026-12-04 at $258
+- **CGC 9**: 2 sales, newest 2026-11-03 at $233
+- **CGC 8.5**: 2 sales, newest 2026-12-08 at $200
+- **BGS 9**: 1 sale, newest 2026-10-25 at $186
 - **BGS 8.5**: 1 sale, newest 2026-12-02 at $161
-- **CGC 6.5**: 2 sales, newest 2026-11-09 at $82
-- **CGC 7.5**: 1 sale, newest 2026-11-02 at $89
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $82
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $89
+- **CGC Authentic**: 1 sale, newest 2026-05-26 at $55
+- **CGC Pristine 10**: 2 sales, newest 2026-03-04 at $808
 
 ## 2001 Pokémon Japanese The Town on No Map Jumpluff #013 Holo (Unlimited)
 `jumpluff-japanese-the-town-on-no-map-holo-13` · checked 2026-12-04 · Fanatics Collect
@@ -25735,9 +25743,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-13 at $2,190
 
 ## 2002 Pokémon Skyridge Reverse Holo Hyper Potion #127/165
-`hyper-potion-skyridge-reverse-holo-127` · checked 2026-12-04 · Fanatics
+`hyper-potion-skyridge-reverse-holo-127` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/8714f4ae-1fdf-47c2-8921-3aa5ad3c4832/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-25 at $81
+- **PSA 10**: 3 sales, newest 2026-11-19 at $1,823
+- **PSA 9**: 3 sales, newest 2026-10-09 at $138
+- **PSA 8**: 2 sales, newest 2026-11-24 at $81
+- **PSA 7**: 2 sales, newest 2026-09-26 at $20
+- **CGC 10**: 1 sale, newest 2026-09-20 at $199
+- **CGC 9**: 2 sales, newest 2026-08-23 at $25
+- **CGC 8.5**: 3 sales, newest 2026-05-23 at $11
+- **BGS 9**: 2 sales, newest 2026-11-03 at $26
 
 ## 2002 Pokémon Skyridge Reverse Holo Igglybuff #67/165
 `igglybuff-skyridge-reverse-holo-67` · checked 2026-12-04 · Fanatics

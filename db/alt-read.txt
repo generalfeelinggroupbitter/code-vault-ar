@@ -4285,3 +4285,5 @@ houndoom-neo-revelation-unlimited-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 
 houndour-expedition-reverse-holo-113 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 20 grades
 houndour-japanese-neo-discovery-holo-228 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 62 from Alt; pop 21 grades
 huntail-ex-legend-maker-reverse-holo-18 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 38 from Alt; pop 25 grades
+hyper-potion-skyridge-reverse-holo-127 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 18 from Alt; pop 17 grades
+hypno-japanese-the-town-on-no-map-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 55 from Alt; pop 27 grades
