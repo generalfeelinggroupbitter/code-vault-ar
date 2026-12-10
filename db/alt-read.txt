@@ -4524,3 +4524,5 @@ magnemite-japanese-neo-discovery-holo-81 | ONEREAD-DONE | 2026-12-10 | replaced 
 magnemite-japanese-vending-series-2-81 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 26 from Alt; pop 21 grades
 magnemite-neo-discovery-unlimited-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 96 from Alt; pop 35 grades
 magneton-aquapolis-holo-h16 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 77 from Alt; pop 35 grades
+magneton-japanese-neo-revelation-holo-82 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 111 from Alt; pop 32 grades
+magneton-japanese-the-town-on-no-map-1st-edition-holo-74 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 51 from Alt; pop 25 grades

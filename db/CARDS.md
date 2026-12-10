@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 192674 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 192821 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15816,13 +15816,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-10 at $550
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Magneton #82 Holo
-`magneton-japanese-neo-revelation-holo-82` · checked 2026-12-05 · -
+`magneton-japanese-neo-revelation-holo-82` · checked 2026-12-10 · https://alt.xyz/itm/71023157-74af-4800-bc23-849f325ae0e3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-02 at $290
-- **PSA 9**: 7 sales, newest 2026-10-13 at $90
-- **CGC 10**: 1 sale, newest 2026-06-01 at $106
-- **CGC 9**: 1 sale, newest 2025-05-11 at $60
-- **CGC Pristine 10**: 2 sales, newest 2026-10-26 at $228
+- **PSA 10**: 17 sales, newest 2026-12-02 at $290
+- **PSA 9**: 17 sales, newest 2026-12-06 at $68
+- **PSA 8**: 16 sales, newest 2026-11-23 at $50
+- **PSA 7**: 2 sales, newest 2026-05-27 at $30
+- **PSA 6**: 3 sales, newest 2026-11-25 at $25
+- **PSA 5**: 1 sale, newest 2026-10-23 at $22
+- **CGC 10**: 7 sales, newest 2026-11-13 at $180
+- **CGC 9.5**: 5 sales, newest 2026-07-05 at $49
+- **CGC 9**: 15 sales, newest 2026-12-01 at $81
+- **CGC 8.5**: 8 sales, newest 2026-10-31 at $28
+- **CGC 8**: 6 sales, newest 2026-09-30 at $36
+- **CGC 7**: 4 sales, newest 2026-11-30 at $22
+- **BGS 9**: 2 sales, newest 2026-09-10 at $61
+- **CGC 4.5**: 2 sales, newest 2026-10-07 at $10
+- **CGC 6**: 1 sale, newest 2026-10-30 at $14
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $20
+- **CGC 7.5**: 5 sales, newest 2026-11-15 at $20
+- **CGC Authentic**: 2 sales, newest 2026-02-08 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $228
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Misdreavus #200 Holo
 `misdreavus-japanese-neo-revelation-holo-200` · checked 2026-12-05 · -
@@ -19070,11 +19084,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-12 at $40
 
 ## 2001 Pokémon Japanese The Town on No Map Magneton #074 Holo 1st Edition
-`magneton-japanese-the-town-on-no-map-1st-edition-holo-74` · checked 2026-12-04 · Fanatics Collect
+`magneton-japanese-the-town-on-no-map-1st-edition-holo-74` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/a663fd61-12ca-4af1-b751-5b75e9920f58/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $74
-- **CGC 8**: 2 sales, newest 2026-11-09 at $49
-- **CGC 7.5**: 1 sale, newest 2026-11-02 at $48
+- **PSA 10**: 16 sales, newest 2026-12-07 at $435
+- **PSA 9**: 10 sales, newest 2026-10-27 at $250
+- **PSA 8**: 5 sales, newest 2026-10-06 at $105
+- **PSA 7**: 1 sale, newest 2026-10-19 at $149
+- **PSA 6**: 1 sale, newest 2026-05-20 at $59
+- **PSA 3**: 1 sale, newest 2026-11-15 at $24
+- **CGC 10**: 2 sales, newest 2026-11-15 at $183
+- **CGC 9**: 2 sales, newest 2026-11-29 at $110
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $74
+- **CGC 8**: 3 sales, newest 2026-11-08 at $49
+- **BGS 8.5**: 1 sale, newest 2026-01-24 at $42
+- **CGC 5.5**: 1 sale, newest 2025-12-10 at $30
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $48
+- **CGC Authentic**: 2 sales, newest 2026-08-13 at $44
 
 ## 2001 Pokémon Japanese The Town on No Map Mr. Mime #043 1st Edition
 `mr-mime-japanese-the-town-on-no-map-1st-edition-43` · checked 2026-12-04 · Fanatics Collect
