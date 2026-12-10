@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 205135 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 205392 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46321,9 +46321,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-05-03 at $11
 
 ## Pokémon SV Black Star Promo #027 Pikachu
-`pikachu-sv-black-star-promo-027-holo` · checked 2026-12-07 · -
+`pikachu-sv-black-star-promo-027-holo` · checked 2026-12-10 · https://alt.xyz/itm/b45e28a7-9c67-411c-846c-e5e8ecb688d0/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $148
+- **PSA 10**: 13 sales, newest 2026-12-05 at $1,324
+- **PSA 9**: 14 sales, newest 2026-12-06 at $100
+- **PSA 8**: 16 sales, newest 2026-12-07 at $150
+- **PSA 7**: 3 sales, newest 2026-09-13 at $84
+- **BGS 9.5**: 4 sales, newest 2026-04-09 at $60
+- **BGS 9**: 3 sales, newest 2026-11-22 at $27
+- **BGS 8.5**: 3 sales, newest 2026-09-12 at $75
+- **Factory Sealed**: 11 sales, newest 2026-12-01 at $125
+- **PSA 8.5**: 3 sales, newest 2026-04-04 at $99
 
 ## Pokémon SV Black Star Promo #044 Charmander
 `charmander-sv-black-star-promo-044-holo` · checked 2026-12-09 · https://alt.xyz/itm/2ddd44e6-301b-4338-8451-96f98258619c/sold
@@ -46487,10 +46495,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-02 at $63
 
 ## Pokémon SV Black Star Promo #088 Pikachu
-`pikachu-sv-black-star-promo-088-holo` · checked 2026-12-07 · -
+`pikachu-sv-black-star-promo-088-holo` · checked 2026-12-10 · https://alt.xyz/itm/635e9c6b-4cf5-4d81-9be3-3fdf2a2baefc/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $200
-- **PSA 9**: 2 sales, newest 2026-12-06 at $52
+- **PSA 10**: 16 sales, newest 2026-12-09 at $199
+- **PSA 9**: 16 sales, newest 2026-12-09 at $62
+- **PSA 8**: 16 sales, newest 2026-11-25 at $30
+- **PSA 7**: 11 sales, newest 2026-10-07 at $36
+- **PSA 6**: 3 sales, newest 2026-10-16 at $20
+- **PSA 5**: 1 sale, newest 2026-11-20 at $15
+- **PSA 4**: 1 sale, newest 2026-06-07 at $19
+- **CGC 10**: 14 sales, newest 2026-12-03 at $77
+- **CGC 9.5**: 16 sales, newest 2026-11-29 at $18
+- **CGC 9**: 16 sales, newest 2026-11-29 at $24
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $12
+- **CGC 8**: 13 sales, newest 2026-10-04 at $25
+- **CGC 7**: 1 sale, newest 2026-04-26 at $18
+- **BGS 9.5**: 2 sales, newest 2026-08-25 at $86
+- **BGS 9**: 5 sales, newest 2026-11-17 at $33
+- **BGS 8.5**: 4 sales, newest 2026-08-26 at $30
+- **CGC 6**: 1 sale, newest 2026-04-26 at $17
+- **CGC 7.5**: 3 sales, newest 2026-08-29 at $12
+- **CGC Authentic**: 16 sales, newest 2026-12-08 at $15
+- **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $103
+- **Factory Sealed**: 2 sales, newest 2026-10-21 at $67
+- **PSA 8.5**: 7 sales, newest 2026-09-07 at $42
 
 ## Pokémon SV Black Star Promo #098 Iron Thorns
 `iron-thorns-sv-black-star-promo-098-holo` · checked 2026-12-10 · https://alt.xyz/itm/3960b1b0-a772-4c6c-b4a5-85d4a7d0fb3d/sold

@@ -4754,3 +4754,5 @@ pikachu-japanese-split-earth-33 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales o
 pikachu-japanese-topsun-blue-back-25 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 79 from Alt; pop 39 grades
 pikachu-japanese-vending-series-1-25 | ONEREAD-DONE | 2026-12-10 | replaced 25 sales of the last 12 months with 82 from Alt; pop 33 grades
 pikachu-legendary-collection-reverse-holo-86 | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 213 from Alt; pop 46 grades
+pikachu-sv-black-star-promo-027-holo | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 70 from Alt; pop 23 grades
+pikachu-sv-black-star-promo-088-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 196 from Alt; pop 30 grades
