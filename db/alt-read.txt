@@ -5107,3 +5107,5 @@ sudowoodo-aquapolis-reverse-holo-36 | ONEREAD-DONE | 2026-12-11 | replaced 1 sal
 sudowoodo-ex-unseen-forces-reverse-holo-15 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 43 from Alt; pop 22 grades
 suicune-aquapolis-holo-h25 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 133 from Alt; pop 44 grades
 suicune-ex-ex-team-magma-vs-team-aqua-holo-94 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 180 from Alt; pop 45 grades
+suicune-japanese-neo-revelation-holo-245 | ONEREAD-DONE | 2026-12-11 | replaced 38 sales of the last 12 months with 150 from Alt; pop 44 grades
+suicune-japanese-the-town-on-no-map-1st-edition-30 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 34 from Alt; pop 20 grades

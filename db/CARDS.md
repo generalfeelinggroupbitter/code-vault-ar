@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 227112 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 227257 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16827,13 +16827,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-08-09 at $360
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Suicune #245 Holo
-`suicune-japanese-neo-revelation-holo-245` · checked 2026-12-05 · -
+`suicune-japanese-neo-revelation-holo-245` · checked 2026-12-11 · https://alt.xyz/itm/7d17dc57-241e-423b-8b5f-adfb216e29fc/sold
 
-- **PSA 10**: 13 sales, newest 2026-08-16 at $1,450
-- **PSA 9**: 24 sales, newest 2026-12-02 at $223
-- **PSA 8**: 5 sales, newest 2026-09-06 at $135
-- **CGC 9**: 2 sales, newest 2024-10-01 at $65
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $200
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,375
+- **PSA 9**: 16 sales, newest 2026-12-08 at $300
+- **PSA 8**: 14 sales, newest 2026-12-01 at $150
+- **PSA 7**: 16 sales, newest 2026-12-03 at $110
+- **PSA 6**: 9 sales, newest 2026-12-07 at $140
+- **PSA 5**: 8 sales, newest 2026-12-02 at $35
+- **PSA 4**: 2 sales, newest 2026-11-30 at $60
+- **PSA 2**: 2 sales, newest 2026-12-07 at $85
+- **PSA 1**: 3 sales, newest 2026-11-14 at $135
+- **CGC 10**: 7 sales, newest 2026-11-24 at $400
+- **CGC 9.5**: 4 sales, newest 2026-07-05 at $168
+- **CGC 9**: 18 sales, newest 2026-10-21 at $130
+- **CGC 8.5**: 9 sales, newest 2026-10-03 at $200
+- **CGC 8**: 6 sales, newest 2026-12-10 at $110
+- **CGC 7**: 4 sales, newest 2026-11-27 at $40
+- **BGS 10**: 1 sale, newest 2026-06-21 at $2,535
+- **BGS 9.5**: 2 sales, newest 2026-03-04 at $553
+- **BGS 9**: 5 sales, newest 2026-10-31 at $158
+- **BGS 8.5**: 3 sales, newest 2026-06-04 at $110
+- **CGC 6**: 1 sale, newest 2026-11-08 at $37
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $59
+- **CGC 7.5**: 5 sales, newest 2026-11-08 at $43
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $59
+- **CGC Pristine 10**: 3 sales, newest 2026-07-12 at $1,320
 
 ## 2000 Pokémon Neo Genesis 1st Edition Ampharos #1/111 Holo
 `ampharos-neo-genesis-1st-edition-holo-1` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/9973ab31-bc3c-4c67-be95-04cd538a4bc7/sold
@@ -20110,9 +20129,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-04 at $1,525
 
 ## 2001 Pokémon Japanese The Town on No Map Suicune #030 1st Edition
-`suicune-japanese-the-town-on-no-map-1st-edition-30` · checked 2026-12-04 · Fanatics Collect
+`suicune-japanese-the-town-on-no-map-1st-edition-30` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/c43c06cf-a780-4b83-b350-bf35b2f1b842/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-02 at $50
+- **PSA 10**: 16 sales, newest 2026-11-20 at $410
+- **PSA 9**: 10 sales, newest 2026-11-26 at $108
+- **PSA 7**: 4 sales, newest 2026-11-02 at $50
+- **CGC 9**: 1 sale, newest 2026-02-26 at $42
+- **CGC 7**: 1 sale, newest 2026-11-01 at $25
+- **CGC 7.5**: 1 sale, newest 2025-12-24 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-01-01 at $103
 
 ## 2001 Pokémon Japanese The Town on No Map Suicune #031 Holo (Unlimited)
 `suicune-japanese-the-town-on-no-map-holo-31` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
