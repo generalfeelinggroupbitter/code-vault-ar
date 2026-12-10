@@ -4402,3 +4402,5 @@ kyogre-ex-emerald-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the l
 kyogre-ex-emerald-reverse-holo-15 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 64 from Alt; pop 28 grades
 kyogre-ex-ex-hidden-legends-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 128 from Alt; pop 37 grades
 lairon-ex-crystal-guardians-reverse-holo-36 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 31 from Alt; pop 19 grades
+lairon-ex-legend-maker-reverse-holo-38 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 38 from Alt; pop 21 grades
+lance-s-charizard-japanese-vs-series-1st-edition-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 119 from Alt; pop 40 grades

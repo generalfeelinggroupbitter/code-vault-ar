@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 184741 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 184892 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19169,12 +19169,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-31 at $13,000
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Lance's Charizard #97 Holo
-`lance-s-charizard-japanese-vs-series-1st-edition-holo-97` · checked 2026-12-05 · -
+`lance-s-charizard-japanese-vs-series-1st-edition-holo-97` · checked 2026-12-10 · https://alt.xyz/itm/ac14380b-68d9-4799-9cf7-90ca8a79dbfd/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-19 at $5,000
-- **PSA 9**: 6 sales, newest 2025-08-29 at $400
-- **PSA 8**: 2 sales, newest 2024-09-19 at $120
-- **PSA 7**: 3 sales, newest 2026-08-25 at $700
+- **PSA 10**: 17 sales, newest 2026-12-08 at $4,800
+- **PSA 9**: 22 sales, newest 2026-11-29 at $1,680
+- **PSA 8**: 15 sales, newest 2026-12-09 at $889
+- **PSA 7**: 14 sales, newest 2026-11-28 at $675
+- **PSA 6**: 9 sales, newest 2026-12-06 at $477
+- **PSA 5**: 12 sales, newest 2026-11-23 at $600
+- **PSA 4**: 5 sales, newest 2026-11-14 at $355
+- **PSA 3**: 1 sale, newest 2026-11-08 at $350
+- **PSA 2**: 5 sales, newest 2026-10-04 at $240
+- **PSA 1**: 4 sales, newest 2026-10-18 at $360
+- **CGC 10**: 4 sales, newest 2026-08-14 at $1,375
+- **CGC 9**: 1 sale, newest 2026-08-11 at $1,000
+- **CGC 8.5**: 2 sales, newest 2026-10-29 at $898
+- **CGC 8**: 3 sales, newest 2026-11-03 at $750
+- **BGS 9.5**: 2 sales, newest 2026-11-19 at $2,425
+- **BGS 9**: 1 sale, newest 2026-03-29 at $710
+- **BGS 8.5**: 1 sale, newest 2026-10-13 at $860
+- **BGS 8**: 1 sale, newest 2026-11-15 at $828
+- **BGS 5.5**: 1 sale, newest 2026-06-08 at $375
+- **BGS 7.5**: 1 sale, newest 2026-09-09 at $675
+- **CGC 4.5**: 1 sale, newest 2026-12-08 at $310
+- **CGC 5.5**: 1 sale, newest 2026-07-09 at $525
+- **CGC 6.5**: 1 sale, newest 2026-08-03 at $500
+- **CGC 7.5**: 1 sale, newest 2026-11-03 at $590
+- **CGC Authentic**: 2 sales, newest 2026-11-16 at $250
+- **PSA Authentic**: 4 sales, newest 2026-09-11 at $375
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Gengar #21 Holo
 `morty-s-gengar-japanese-vs-series-1st-edition-holo-21` · checked 2026-12-05 · -
@@ -34048,10 +34070,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-01 at $1,200
 
 ## 2006 Pokémon EX Legend Maker Lairon #38 Reverse Holo
-`lairon-ex-legend-maker-reverse-holo-38` · checked 2026-12-06 · eBay, Heritage
+`lairon-ex-legend-maker-reverse-holo-38` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/ad1c4a9f-72cd-4ec8-9306-e5e3c887cfe6/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $4,000
-- **PSA 9**: 2 sales, newest 2026-06-07 at $150
+- **PSA 10**: 7 sales, newest 2026-10-29 at $2,750
+- **PSA 9**: 10 sales, newest 2026-12-03 at $265
+- **PSA 8**: 2 sales, newest 2026-05-22 at $80
+- **PSA 7**: 1 sale, newest 2026-05-04 at $35
+- **CGC 10**: 4 sales, newest 2026-04-07 at $100
+- **CGC 9**: 6 sales, newest 2026-11-29 at $59
+- **CGC 8.5**: 3 sales, newest 2026-10-08 at $65
+- **CGC 6**: 1 sale, newest 2026-03-01 at $19
+- **CGC Authentic**: 2 sales, newest 2026-10-18 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-03-17 at $445
 
 ## 2006 Pokémon EX Legend Maker Lanturn #19 Reverse Holo
 `lanturn-ex-legend-maker-reverse-holo-19` · checked 2026-12-06 · eBay, Fanatics, Heritage
