@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 227328 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 227531 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21844,10 +21844,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 1**: 1 sale, newest 2026-10-15 at $750
 
 ## 2001 Pokémon Neo Revelation 1st Edition Suicune #14/64 Holo
-`suicune-neo-revelation-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
+`suicune-neo-revelation-1st-edition-holo-14` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/8c001208-b03a-48db-93d9-baa315722b47/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $96,000
-- **PSA 9**: 2 sales, newest 2026-11-30 at $2,160
+- **PSA 10**: 10 sales, newest 2026-11-22 at $96,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $2,160
+- **PSA 8**: 14 sales, newest 2026-12-08 at $910
+- **PSA 7**: 14 sales, newest 2026-12-02 at $625
+- **PSA 6**: 16 sales, newest 2026-11-01 at $540
+- **PSA 5**: 8 sales, newest 2026-12-06 at $425
+- **PSA 4**: 2 sales, newest 2026-11-11 at $370
+- **PSA 1**: 3 sales, newest 2026-06-21 at $270
+- **CGC 10**: 10 sales, newest 2026-12-06 at $3,540
+- **CGC 9.5**: 3 sales, newest 2026-09-10 at $1,625
+- **CGC 9**: 12 sales, newest 2026-11-12 at $1,400
+- **CGC 8.5**: 12 sales, newest 2026-11-08 at $810
+- **CGC 8**: 5 sales, newest 2026-09-10 at $900
+- **CGC 7**: 1 sale, newest 2026-11-01 at $393
+- **BGS 9.5**: 4 sales, newest 2026-10-11 at $8,100
+- **BGS 9**: 10 sales, newest 2026-09-08 at $1,000
+- **BGS 8.5**: 8 sales, newest 2026-11-22 at $1,300
+- **BGS 8**: 4 sales, newest 2026-10-26 at $810
+- **BGS 7**: 1 sale, newest 2026-11-22 at $420
+- **BGS 7.5**: 1 sale, newest 2026-08-31 at $650
+- **BGS Authentic**: 1 sale, newest 2026-06-24 at $158
+- **CGC 4.5**: 1 sale, newest 2026-09-22 at $309
+- **CGC 5**: 1 sale, newest 2026-11-25 at $400
+- **CGC Pristine 10**: 3 sales, newest 2026-09-13 at $34,000
 
 ## 2001 Pokémon Neo Revelation Unlimited Blissey #2/64 Holo
 `blissey-neo-revelation-unlimited-holo-2` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/6ed06e71-363b-4366-bc50-cb98038ea8f2/sold
@@ -36439,10 +36461,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2022-07-15 at $972
 
 ## 2005 Pokémon EX Unseen Forces Sunflora #16 Reverse Holo
-`sunflora-ex-unseen-forces-reverse-holo-16` · checked 2026-12-06 · Fanatics
+`sunflora-ex-unseen-forces-reverse-holo-16` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/31c2900e-7ac5-449e-926a-18fe82166a12/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $2,520
-- **PSA 9**: 1 sale, newest 2026-11-23 at $180
+- **PSA 10**: 5 sales, newest 2026-11-15 at $2,520
+- **PSA 9**: 11 sales, newest 2026-11-22 at $180
+- **PSA 8**: 7 sales, newest 2026-10-22 at $140
+- **PSA 7**: 4 sales, newest 2026-08-17 at $31
+- **PSA 6**: 1 sale, newest 2026-10-21 at $42
+- **PSA 4**: 1 sale, newest 2026-06-14 at $17
+- **PSA 1**: 1 sale, newest 2026-11-08 at $85
+- **CGC 10**: 7 sales, newest 2026-07-19 at $150
+- **CGC 9.5**: 1 sale, newest 2026-02-27 at $43
+- **CGC 9**: 4 sales, newest 2026-06-21 at $50
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $46
+- **CGC 6.5**: 1 sale, newest 2026-01-16 at $12
+- **CGC 7.5**: 1 sale, newest 2026-07-31 at $40
+- **CGC Authentic**: 1 sale, newest 2026-10-03 at $17
 
 ## 2005 Pokémon EX Unseen Forces Sunkern #76 Reverse Holo
 `sunkern-ex-unseen-forces-reverse-holo-76` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
