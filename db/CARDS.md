@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206212 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206312 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6828,10 +6828,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-07-12 at $72
 
 ## 1998 Pokémon Japanese Vending Series 1 Pinsir #127
-`pinsir-japanese-vending-series-1-127` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`pinsir-japanese-vending-series-1-127` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/aa898793-62ff-4af8-9fbd-42b7be682ffc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $6,750
-- **CGC 8.5**: 1 sale, newest 2026-10-19 at $32
+- **PSA 10**: 7 sales, newest 2026-11-05 at $1,750
+- **PSA 9**: 16 sales, newest 2026-12-04 at $235
+- **PSA 8**: 5 sales, newest 2026-11-08 at $42
+- **PSA 7**: 2 sales, newest 2026-12-02 at $51
+- **CGC 10**: 2 sales, newest 2026-11-16 at $399
+- **CGC 9.5**: 2 sales, newest 2026-09-22 at $85
+- **CGC 9**: 3 sales, newest 2026-08-30 at $75
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $32
+- **CGC 8**: 1 sale, newest 2026-04-19 at $14
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $16
+- **CGC 6**: 1 sale, newest 2026-07-05 at $14
+- **CGC 6.5**: 1 sale, newest 2026-04-21 at $20
 
 ## 1998 Pokémon Japanese Vending Series 1 Poliwhirl #061
 `poliwhirl-japanese-vending-series-1-61` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
@@ -28308,10 +28318,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-15 at $900
 
 ## 2003 Pokémon EX Dragon Plusle #8 Holo
-`plusle-ex-dragon-holo-8` · checked 2026-12-05 · -
+`plusle-ex-dragon-holo-8` · checked 2026-12-10 · https://alt.xyz/itm/1d98ac96-cc1f-4fa0-920c-ddf526357cdc/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-12 at $2,500
-- **PSA 7**: 1 sale, newest 2025-10-13 at $50
+- **PSA 10**: 10 sales, newest 2026-11-19 at $5,280
+- **PSA 9**: 14 sales, newest 2026-11-01 at $870
+- **PSA 8**: 8 sales, newest 2026-11-15 at $288
+- **PSA 7**: 2 sales, newest 2026-11-13 at $185
+- **PSA 5**: 1 sale, newest 2026-09-27 at $100
+- **CGC 10**: 14 sales, newest 2026-10-25 at $598
+- **CGC 9.5**: 1 sale, newest 2026-01-22 at $95
+- **CGC 9**: 2 sales, newest 2025-12-16 at $72
+- **CGC 8.5**: 4 sales, newest 2026-09-13 at $114
+- **BGS 8.5**: 1 sale, newest 2026-08-15 at $257
+- **BGS 7**: 1 sale, newest 2026-07-08 at $80
+- **CGC 6.5**: 1 sale, newest 2026-11-24 at $51
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $37
+- **CGC Pristine 10**: 2 sales, newest 2026-07-12 at $1,149
 
 ## 2003 Pokémon EX Dragon Rayquaza ex #97 Holo
 `rayquaza-ex-ex-dragon-holo-97` · checked 2026-12-05 · -
