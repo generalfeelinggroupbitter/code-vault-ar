@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228263 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228449 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34630,11 +34630,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-24 at $18
 
 ## 2005 Pokémon EX Delta Species Swellow #32 Reverse Holo
-`swellow-ex-delta-species-reverse-holo-32` · checked 2026-12-06 · eBay
+`swellow-ex-delta-species-reverse-holo-32` · checked 2026-12-11 · eBay, https://alt.xyz/itm/95f2e74d-63fe-4778-a738-bd9701a62b91/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $168
-- **PSA 8**: 1 sale, newest 2026-04-26 at $81
-- **CGC 9**: 1 sale, newest 2026-11-30 at $118
+- **PSA 10**: 14 sales, newest 2026-11-15 at $3,720
+- **PSA 9**: 16 sales, newest 2026-11-22 at $168
+- **PSA 8**: 7 sales, newest 2026-11-10 at $175
+- **PSA 6**: 1 sale, newest 2026-04-20 at $20
+- **PSA 1**: 1 sale, newest 2026-10-15 at $66
+- **CGC 10**: 5 sales, newest 2026-12-08 at $400
+- **CGC 9.5**: 1 sale, newest 2026-03-26 at $40
+- **CGC 9**: 3 sales, newest 2026-11-29 at $118
+- **CGC 8.5**: 3 sales, newest 2026-10-06 at $56
+- **CGC 7**: 1 sale, newest 2026-10-03 at $33
+- **BGS 9**: 1 sale, newest 2026-02-02 at $24
 
 ## 2005 Pokémon EX Delta Species Taillow #86 Reverse Holo
 `taillow-ex-delta-species-reverse-holo-86` · checked 2026-12-06 · Fanatics
@@ -48869,10 +48877,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-30 at $85
 
 ## 2024 Pokémon Japanese Terastal Festival ex Sylveon ex #212 SAR
-`sylveon-ex-sar-japanese-terastal-festival-212` · checked 2026-12-07 · -
+`sylveon-ex-sar-japanese-terastal-festival-212` · checked 2026-12-11 · https://alt.xyz/itm/99d1fde2-ddd5-4e71-a63a-77b8264e1dd6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-14 at $205
-- **BGS 9.5**: 1 sale, newest 2026-12-05 at $85
+- **PSA 10**: 15 sales, newest 2026-12-10 at $138
+- **PSA 9**: 15 sales, newest 2026-12-08 at $77
+- **PSA 8**: 9 sales, newest 2026-11-22 at $50
+- **PSA 7**: 4 sales, newest 2026-10-08 at $100
+- **PSA 6**: 2 sales, newest 2026-08-05 at $86
+- **PSA 5**: 1 sale, newest 2026-03-04 at $55
+- **CGC 10**: 15 sales, newest 2026-11-28 at $148
+- **CGC 9.5**: 6 sales, newest 2026-10-13 at $105
+- **CGC 9**: 14 sales, newest 2026-11-29 at $50
+- **CGC 8.5**: 3 sales, newest 2026-06-03 at $99
+- **CGC 7**: 1 sale, newest 2026-09-23 at $60
+- **BGS 10**: 16 sales, newest 2026-12-04 at $215
+- **BGS 9.5**: 14 sales, newest 2026-12-07 at $104
+- **BGS 9**: 3 sales, newest 2026-04-19 at $98
+- **BGS Black Label 10**: 5 sales, newest 2026-10-18 at $3,000
+- **CGC 7.5**: 1 sale, newest 2026-01-01 at $105
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $60
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $177
 - **SGC 10**: 1 sale, newest 2025-05-16 at $153
 
 ## 2024 Pokémon Japanese Terastal Festival ex Umbreon ex #217 SAR
