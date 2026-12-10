@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 189955 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190104 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31559,23 +31559,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-23 at $300
 
 ## 2005 Pokémon EX Unseen Forces Lugia ex #105 Holo
-`lugia-ex-ex-unseen-forces-holo-105` · checked 2026-12-07 · Fanatics, Goldin, Heritage, eBay
+`lugia-ex-ex-unseen-forces-holo-105` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/541bb190-20e3-4a0b-81b9-ca91b5c4c02f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $99,000
-- **PSA 9**: 5 sales, newest 2026-11-30 at $8,400
-- **PSA 8**: 8 sales, newest 2026-11-09 at $3,360
-- **PSA 7**: 1 sale, newest 2026-11-16 at $2,190
-- **PSA 6**: 7 sales, newest 2026-10-28 at $3,500
-- **PSA 5**: 2 sales, newest 2026-11-16 at $1,400
-- **PSA 4**: 13 sales, newest 2026-10-18 at $1,700
-- **PSA 3**: 4 sales, newest 2026-10-20 at $1,150
-- **PSA 2**: 3 sales, newest 2025-08-09 at $340
-- **PSA 1**: 6 sales, newest 2026-11-25 at $610
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $1,770
-- **CGC 8**: 1 sale, newest 2026-11-11 at $3,100
-- **BGS 9**: 1 sale, newest 2026-11-23 at $3,600
-- **CGC 1**: 1 sale, newest 2026-11-23 at $222
-- **CGC 6.5**: 1 sale, newest 2026-04-21 at $1,200
+- **PSA 10**: 17 sales, newest 2026-12-03 at $102,293
+- **PSA 9**: 16 sales, newest 2026-12-05 at $6,400
+- **PSA 8**: 16 sales, newest 2026-12-08 at $4,350
+- **PSA 7**: 11 sales, newest 2026-12-06 at $5,325
+- **PSA 6**: 20 sales, newest 2026-12-05 at $2,225
+- **PSA 5**: 11 sales, newest 2026-11-26 at $1,700
+- **PSA 4**: 14 sales, newest 2026-10-18 at $1,700
+- **PSA 3**: 6 sales, newest 2026-10-20 at $1,150
+- **PSA 2**: 11 sales, newest 2026-09-26 at $750
+- **PSA 1**: 19 sales, newest 2026-12-03 at $700
+- **CGC 10**: 9 sales, newest 2026-12-03 at $7,020
+- **CGC 9.5**: 1 sale, newest 2026-11-25 at $3,550
+- **CGC 9**: 3 sales, newest 2026-09-04 at $4,283
+- **CGC 8.5**: 10 sales, newest 2026-11-15 at $1,770
+- **CGC 8**: 4 sales, newest 2026-11-11 at $3,100
+- **CGC 7**: 1 sale, newest 2026-08-18 at $1,663
+- **BGS 9.5**: 3 sales, newest 2026-10-04 at $15,600
+- **BGS 9**: 4 sales, newest 2026-12-05 at $4,400
+- **BGS 8.5**: 12 sales, newest 2026-12-05 at $2,606
+- **BGS 8**: 2 sales, newest 2026-06-15 at $1,550
+- **BGS 4**: 1 sale, newest 2026-06-04 at $537
+- **BGS 7.5**: 1 sale, newest 2026-02-05 at $845
+- **CGC 1**: 1 sale, newest 2026-11-22 at $222
+- **CGC 4**: 1 sale, newest 2026-10-06 at $999
+- **CGC 4.5**: 1 sale, newest 2026-11-17 at $1,125
+- **CGC 5.5**: 1 sale, newest 2026-11-08 at $1,245
+- **CGC 6**: 3 sales, newest 2026-11-03 at $1,550
+- **CGC 6.5**: 3 sales, newest 2026-10-02 at $1,999
+- **CGC 7.5**: 2 sales, newest 2026-06-21 at $1,300
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $42,000
+- **PSA 8.5**: 1 sale, newest 2026-11-19 at $3,390
+- **PSA Authentic**: 1 sale, newest 2026-01-04 at $427
 
 ## 2005 Pokémon EX Unseen Forces Magcargo #41 Reverse Holo
 `magcargo-ex-unseen-forces-reverse-holo-41` · checked 2026-12-06 · Fanatics
@@ -37297,9 +37314,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-08-14 at $18
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Ludicolo #322 Holo
-`ludicolo-japanese-diamond-pearl-shining-darkness-holo-322` · checked 2026-12-08 · -
+`ludicolo-japanese-diamond-pearl-shining-darkness-holo-322` · checked 2026-12-10 · https://alt.xyz/itm/0d1a8da7-e235-4a0e-b708-688cdbc9f632/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-12 at $295
+- **PSA 10**: 3 sales, newest 2026-10-04 at $222
 - **PSA 9**: 1 sale, newest 2026-10-15 at $39
 - **PSA 8**: 2 sales, newest 2026-09-06 at $42
 

@@ -4476,3 +4476,5 @@ lose-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in A
 loudred-ex-hidden-legends-reverse-holo-39 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Loudred #39 (x3, no 'reverse')
 lucario-gx-hidden-fates-shiny-vault-sv64 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+ludicolo-japanese-diamond-pearl-shining-darkness-holo-322 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 6 from Alt; pop 5 grades
+lugia-ex-ex-unseen-forces-holo-105 | ONEREAD-DONE | 2026-12-10 | replaced 35 sales of the last 12 months with 185 from Alt; pop 49 grades
