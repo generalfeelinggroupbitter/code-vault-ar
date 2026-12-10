@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 193846 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 193955 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28392,9 +28392,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-15 at $500
 
 ## 2004 Pokémon EX Hidden Legends Medicham #10 Holo
-`medicham-ex-hidden-legends-holo-10` · checked 2026-12-06 · eBay
+`medicham-ex-hidden-legends-holo-10` · checked 2026-12-10 · eBay, https://alt.xyz/itm/e40e25bf-319e-43f9-9023-f328c950aa9b/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-21 at $250
+- **PSA 10**: 7 sales, newest 2026-12-03 at $2,400
+- **PSA 9**: 10 sales, newest 2026-11-10 at $250
+- **PSA 8**: 8 sales, newest 2026-10-10 at $75
+- **PSA 7**: 5 sales, newest 2026-09-06 at $46
+- **PSA 5**: 2 sales, newest 2026-12-05 at $12
+- **CGC 10**: 4 sales, newest 2026-10-01 at $275
+- **CGC 9.5**: 5 sales, newest 2026-07-19 at $41
+- **CGC 9**: 3 sales, newest 2026-12-09 at $59
+- **CGC 8**: 1 sale, newest 2026-08-30 at $19
+- **CGC 7**: 1 sale, newest 2026-09-13 at $18
+- **CGC 6.5**: 1 sale, newest 2026-02-08 at $14
+- **CGC 7.5**: 1 sale, newest 2026-11-12 at $17
 
 ## 2004 Pokémon EX Hidden Legends Meditite #65 Reverse Holo
 `meditite-ex-hidden-legends-reverse-holo-65` · checked 2026-12-06 · Fanatics
@@ -31222,10 +31233,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-30 at $2,200
 
 ## 2005 Pokémon EX Emerald Medicham ex #95 Holo
-`medicham-ex-ex-emerald-holo-95` · checked 2026-12-08 · Heritage
+`medicham-ex-ex-emerald-holo-95` · checked 2026-12-10 · Heritage, https://alt.xyz/itm/2a246935-a7e7-4b65-bcc1-f37bd077be65/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-14 at $2,375
-- **CGC 10**: 1 sale, newest 2026-03-24 at $300
+- **PSA 10**: 9 sales, newest 2026-11-12 at $6,334
+- **PSA 9**: 16 sales, newest 2026-11-22 at $348
+- **PSA 8**: 11 sales, newest 2026-11-18 at $260
+- **PSA 7**: 4 sales, newest 2026-11-26 at $160
+- **PSA 6**: 3 sales, newest 2026-09-01 at $103
+- **PSA 5**: 2 sales, newest 2026-05-11 at $54
+- **CGC 10**: 9 sales, newest 2026-11-29 at $431
+- **CGC 9**: 3 sales, newest 2026-11-15 at $126
+- **CGC 8.5**: 2 sales, newest 2026-04-05 at $65
+- **CGC 8**: 1 sale, newest 2026-04-12 at $79
+- **BGS 9.5**: 1 sale, newest 2026-09-27 at $742
+- **BGS 9**: 2 sales, newest 2026-11-08 at $588
+- **CGC 5.5**: 2 sales, newest 2026-10-11 at $54
+- **CGC 7.5**: 1 sale, newest 2026-02-26 at $65
 
 ## 2005 Pokémon EX Emerald Meditite #55 Reverse Holo
 `meditite-ex-emerald-reverse-holo-55` · checked 2026-12-08 · eBay
