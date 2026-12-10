@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 215387 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 215466 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36169,12 +36169,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-14 at $1,000
 
 ## 2006 Pokémon EX Crystal Guardians Sableye #10 Holo
-`sableye-ex-crystal-guardians-holo-10` · checked 2026-12-08 · eBay
+`sableye-ex-crystal-guardians-holo-10` · checked 2026-12-11 · eBay, https://alt.xyz/itm/43fa3244-4b64-45c3-85d9-96b8a989421a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $3,500
-- **PSA 9**: 4 sales, newest 2026-09-30 at $400
-- **PSA 8**: 4 sales, newest 2026-11-19 at $185
-- **CGC 8**: 1 sale, newest 2026-09-30 at $120
+- **PSA 10**: 16 sales, newest 2026-11-01 at $4,680
+- **PSA 9**: 16 sales, newest 2026-11-22 at $488
+- **PSA 8**: 16 sales, newest 2026-11-27 at $93
+- **PSA 7**: 7 sales, newest 2026-12-08 at $60
+- **PSA 6**: 2 sales, newest 2026-11-21 at $39
+- **PSA 5**: 3 sales, newest 2026-11-04 at $130
+- **CGC 10**: 9 sales, newest 2026-11-12 at $600
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $340
+- **CGC 9**: 3 sales, newest 2026-09-29 at $150
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $175
+- **CGC 8**: 3 sales, newest 2026-06-07 at $95
+- **CGC 7**: 1 sale, newest 2026-04-12 at $22
+- **BGS 9**: 1 sale, newest 2025-12-28 at $55
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $13
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $33
+- **CGC Authentic**: 2 sales, newest 2026-08-16 at $29
+- **CGC Pristine 10**: 5 sales, newest 2026-08-09 at $1,650
 
 ## 2006 Pokémon EX Crystal Guardians Sableye #10 Reverse Holo
 `sableye-ex-crystal-guardians-reverse-holo-10` · checked 2026-12-08 · eBay
@@ -47833,10 +47846,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-05-26 at $24
 
 ## Pokémon Japanese Diamond & Pearl Moonlit Pursuit Rotom Holo #518
-`rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518` · checked 2026-12-08 · -
+`rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518` · checked 2026-12-11 · https://alt.xyz/itm/6c7794be-532a-4907-b640-41798adef7b9/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-03 at $405
-- **CGC 8**: 1 sale, newest 2026-12-06 at $16
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-09-23 at $200
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Aggron Holo
 `aggron-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-09 · https://alt.xyz/itm/eb64da7a-1ec4-415b-afa6-1cf2928b6772/sold

@@ -4927,3 +4927,5 @@ rockets-snorlax-ex-ex-team-rocket-returns-holo-104 | ONEREAD-DONE | 2026-12-11 |
 rockets-suicune-ex-ex-team-rocket-returns-holo-105 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 146 from Alt; pop 44 grades
 rockets-zapdos-ex-ex-team-rocket-returns-holo-106 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 134 from Alt; pop 41 grades
 roselia-ex-legend-maker-reverse-holo-42 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 45 from Alt; pop 25 grades
+rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 3 from Alt; pop 12 grades
+sableye-ex-crystal-guardians-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 87 from Alt; pop 30 grades
