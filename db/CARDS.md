@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178685 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178760 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6949,13 +6949,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-08-23 at $140
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Hypno #97
-`hypno-japanese-vending-series-3-97` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
+`hypno-japanese-vending-series-3-97` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/23709573-bbd5-477f-8f47-4c7094eb220d/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-02 at $1,404
-- **PSA 9**: 8 sales, newest 2026-11-01 at $305
-- **PSA 8**: 1 sale, newest 2026-10-03 at $116
-- **CGC 10**: 2 sales, newest 2026-10-14 at $300
-- **CGC 6.5**: 1 sale, newest 2026-10-19 at $31
+- **PSA 10**: 12 sales, newest 2026-12-06 at $910
+- **PSA 9**: 14 sales, newest 2026-11-27 at $183
+- **PSA 8**: 1 sale, newest 2025-12-21 at $21
+- **PSA 4**: 1 sale, newest 2026-02-13 at $45
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Kangaskhan #115
 `kangaskhan-japanese-vending-series-3-115` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
@@ -38596,10 +38595,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-11-20 at $57
 
 ## 2021 Pokémon Chilling Reign Ice Rider Calyrex VMAX #203/198 Alternate Art
-`ice-rider-calyrex-vmax-chilling-reign-alt-art-203` · checked 2026-12-06 · -
+`ice-rider-calyrex-vmax-chilling-reign-alt-art-203` · checked 2026-12-10 · https://alt.xyz/itm/4dd3807a-f0a9-41e6-afb2-db64ff626c8a/sold
 
-- **PSA 10**: 2 sales, newest 2024-09-15 at $62
-- **PSA 9**: 1 sale, newest 2024-10-03 at $82
+- **PSA 10**: 18 sales, newest 2026-12-04 at $80
+- **PSA 9**: 15 sales, newest 2026-12-04 at $50
+- **PSA 8**: 4 sales, newest 2026-11-08 at $23
+- **PSA 7**: 1 sale, newest 2026-08-25 at $35
+- **PSA 3**: 1 sale, newest 2026-01-23 at $7
+- **CGC 10**: 15 sales, newest 2026-11-26 at $36
+- **CGC 9.5**: 1 sale, newest 2026-05-08 at $34
+- **CGC 9**: 3 sales, newest 2026-09-17 at $54
+- **CGC 8.5**: 2 sales, newest 2026-07-19 at $13
+- **CGC 8**: 3 sales, newest 2026-08-16 at $20
+- **BGS 10**: 1 sale, newest 2026-09-17 at $128
+- **BGS 9.5**: 1 sale, newest 2026-05-19 at $41
+- **BGS 9**: 1 sale, newest 2026-04-16 at $42
+- **BGS 8.5**: 1 sale, newest 2026-01-03 at $37
+- **CGC Pristine 10**: 8 sales, newest 2026-11-22 at $35
 
 ## 2021 Pokémon Chilling Reign Shadow Rider Calyrex VMAX #205/198 Alternate Art
 `shadow-rider-calyrex-vmax-chilling-reign-alt-art-205` · checked 2026-12-06 · -
