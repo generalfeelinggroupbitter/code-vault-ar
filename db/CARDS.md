@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 185113 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 185383 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27001,14 +27001,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-26 at $1,824
 
 ## 2003 Pokémon EX Ruby & Sapphire Lapras ex #99 Holo
-`lapras-ex-ex-ruby-sapphire-holo-99` · checked 2026-12-05 · -
+`lapras-ex-ex-ruby-sapphire-holo-99` · checked 2026-12-10 · https://alt.xyz/itm/c2b66fbb-9389-4da6-8f83-bc44cb16d224/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-14 at $8,125
-- **PSA 9**: 1 sale, newest 2024-08-22 at $165
-- **PSA 8**: 3 sales, newest 2025-10-10 at $100
-- **PSA 7**: 1 sale, newest 2026-12-03 at $300
-- **CGC 10**: 1 sale, newest 2024-07-03 at $250
-- **CGC 7.5**: 1 sale, newest 2026-11-30 at $174
+- **PSA 10**: 11 sales, newest 2026-11-08 at $12,600
+- **PSA 9**: 17 sales, newest 2026-11-28 at $1,325
+- **PSA 8**: 18 sales, newest 2026-12-03 at $301
+- **PSA 7**: 15 sales, newest 2026-12-04 at $330
+- **PSA 6**: 16 sales, newest 2026-11-18 at $350
+- **PSA 5**: 14 sales, newest 2026-10-20 at $121
+- **PSA 4**: 4 sales, newest 2026-11-28 at $97
+- **PSA 3**: 1 sale, newest 2025-12-11 at $20
+- **PSA 2**: 2 sales, newest 2026-09-16 at $58
+- **PSA 1**: 15 sales, newest 2026-10-31 at $150
+- **CGC 10**: 8 sales, newest 2026-10-25 at $2,760
+- **CGC 9.5**: 5 sales, newest 2026-09-22 at $440
+- **CGC 9**: 16 sales, newest 2026-11-15 at $799
+- **CGC 8.5**: 16 sales, newest 2026-12-04 at $223
+- **CGC 8**: 10 sales, newest 2026-11-11 at $253
+- **CGC 7**: 5 sales, newest 2026-12-09 at $250
+- **BGS 9.5**: 3 sales, newest 2026-04-17 at $499
+- **BGS 9**: 5 sales, newest 2026-11-14 at $850
+- **BGS 8.5**: 3 sales, newest 2026-08-17 at $285
+- **BGS 8**: 2 sales, newest 2026-12-06 at $168
+- **BGS 7.5**: 1 sale, newest 2026-11-22 at $230
+- **CGC 4**: 1 sale, newest 2026-10-18 at $74
+- **CGC 5**: 2 sales, newest 2026-10-16 at $107
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $62
+- **CGC 6**: 1 sale, newest 2026-12-08 at $135
+- **CGC 6.5**: 3 sales, newest 2026-11-09 at $229
+- **CGC 7.5**: 5 sales, newest 2026-11-29 at $174
+- **PSA 8.5**: 3 sales, newest 2026-08-13 at $300
 
 ## 2003 Pokémon EX Ruby & Sapphire Lum Berry #84 Reverse Holo
 `lum-berry-ex-ruby-sapphire-reverse-holo-84` · checked 2026-12-05 · -
@@ -34132,11 +34154,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-06 at $2,160
 
 ## 2006 Pokémon EX Legend Maker Lapras #8 Holo
-`lapras-ex-legend-maker-holo-8` · checked 2026-12-06 · eBay, Heritage
+`lapras-ex-legend-maker-holo-8` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/c5d038a1-f5b8-411f-ad79-17c947a7f660/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-02 at $275
-- **PSA 6**: 1 sale, newest 2026-10-17 at $69
-- **CGC 10**: 1 sale, newest 2026-03-07 at $102
+- **PSA 10**: 16 sales, newest 2026-12-01 at $2,025
+- **PSA 9**: 14 sales, newest 2026-11-17 at $270
+- **PSA 8**: 15 sales, newest 2026-11-08 at $131
+- **PSA 7**: 3 sales, newest 2026-10-05 at $75
+- **PSA 6**: 3 sales, newest 2026-10-17 at $69
+- **PSA 5**: 2 sales, newest 2026-09-02 at $36
+- **PSA 4**: 1 sale, newest 2026-05-02 at $40
+- **CGC 10**: 4 sales, newest 2026-07-12 at $240
+- **CGC 9.5**: 3 sales, newest 2026-10-06 at $250
+- **CGC 9**: 4 sales, newest 2026-11-04 at $200
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $54
+- **CGC 8**: 3 sales, newest 2026-10-08 at $60
+- **BGS 8.5**: 1 sale, newest 2025-12-11 at $29
+- **CGC 6**: 1 sale, newest 2026-09-27 at $29
+- **CGC 7.5**: 2 sales, newest 2026-11-19 at $34
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $20
+- **PSA 8.5**: 2 sales, newest 2026-10-22 at $250
+- **TAG 9**: 1 sale, newest 2025-12-11 at $26
 
 ## 2006 Pokémon EX Legend Maker Lapras #8 Reverse Holo
 `lapras-ex-legend-maker-reverse-holo-8` · checked 2026-12-06 · eBay, Heritage
