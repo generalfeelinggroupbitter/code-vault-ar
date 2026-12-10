@@ -4617,3 +4617,16 @@ minun-ex-hidden-legends-reverse-holo-67 | ONEREAD-DONE | 2026-12-10 | replaced 1
 miracle-energy-neo-destiny-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 50 from Alt; pop 26 grades
 miraidon-sv-black-star-promo-013-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 158 from Alt; pop 30 grades
 misdreavus-ex-legend-maker-reverse-holo-40 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 43 from Alt; pop 18 grades
+marowak-ex-firered-leafgreen-holo-7 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+marowak-ex-firered-leafgreen-reverse-holo-7 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Marowak #7 / 2004 Pokemon TCG Ex Firered & Leafgreen German Marowak Reverse #7 / 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Marowak #7
+marshtomp-ex-crystal-guardians-reverse-holo-24 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+meganium-ex-unseen-forces-holo-9 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+meganium-japanese-neo-genesis-holo-154 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 1999 Pokemon Neo Premium File Japanese Holo Meganium #154 / 1999 Pokemon Neo Premium File Japanese Holo Meganium #154 / 2000 Pokemon Neo Japanese Holo Meganium #154
+meowth-ex-firered-leafgreen-reverse-holo-69 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Meowth #69 (x3)
+metagross-ex-hidden-legends-reverse-holo-11 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+metang-ex-delta-species-reverse-holo-49 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+mew-ex-sv-black-star-promo-053-holo | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+mewtwo-expedition-reverse-holo-56 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+mewtwo-japanese-topsun-green-back-150 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+mightyena-ex-ruby-sapphire-holo-10 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
