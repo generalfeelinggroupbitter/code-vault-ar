@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 187644 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 187819 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40271,9 +40271,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-10-28 at $190
 
 ## 2021 Pokémon Japanese Eevee Heroes Leafeon V #071/069 Alt Art
-`leafeon-v-japanese-eevee-heroes-alt-art-071` · checked 2026-12-07 · -
+`leafeon-v-japanese-eevee-heroes-alt-art-071` · checked 2026-12-10 · https://alt.xyz/itm/15875dad-a111-4793-a355-0d056622bd12/sold
 
-- **PSA 10**: 3 sales, newest 2025-02-06 at $140
+- **PSA 10**: 16 sales, newest 2026-12-07 at $190
+- **PSA 9**: 14 sales, newest 2026-11-29 at $81
+- **PSA 5**: 1 sale, newest 2026-03-06 at $37
+- **CGC 10**: 12 sales, newest 2026-11-01 at $77
+- **CGC 9**: 3 sales, newest 2026-11-10 at $58
+- **BGS 9.5**: 3 sales, newest 2026-11-01 at $85
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $70
+- **CGC Pristine 10**: 10 sales, newest 2026-12-03 at $357
 
 ## 2021 Pokémon Japanese Eevee Heroes Sylveon V #083/069 Alt Art
 `sylveon-v-japanese-eevee-heroes-alt-art-083` · checked 2026-12-07 · -
@@ -41183,9 +41190,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $75
 
 ## 2022 Pokémon Japanese VSTAR Universe Leafeon VSTAR #210/172 SAR
-`leafeon-vstar-sar-japanese-vstar-universe-210` · checked 2026-12-07 · -
+`leafeon-vstar-sar-japanese-vstar-universe-210` · checked 2026-12-10 · https://alt.xyz/itm/2c833a8e-8f28-4f3b-8111-7dce84cb6d08/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-05 at $60
+- **PSA 10**: 13 sales, newest 2026-12-07 at $125
+- **PSA 9**: 15 sales, newest 2026-12-07 at $50
+- **PSA 8**: 3 sales, newest 2026-09-27 at $47
+- **PSA 7**: 2 sales, newest 2026-11-15 at $45
+- **PSA 6**: 1 sale, newest 2026-10-25 at $41
+- **CGC 10**: 15 sales, newest 2026-12-07 at $40
+- **CGC 9.5**: 2 sales, newest 2026-09-17 at $40
+- **CGC 9**: 6 sales, newest 2026-10-08 at $55
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $30
+- **BGS 10**: 15 sales, newest 2026-11-07 at $112
+- **BGS 9.5**: 15 sales, newest 2026-11-30 at $36
+- **BGS Black Label 10**: 9 sales, newest 2026-10-30 at $1,500
+- **CGC Authentic**: 2 sales, newest 2026-07-21 at $44
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $60
+- **SGC 10**: 1 sale, newest 2026-04-29 at $200
 
 ## 2022 Pokémon Japanese VSTAR Universe Lucario VSTAR #226/172 SAR
 `lucario-vstar-sar-japanese-vstar-universe-226` · checked 2026-12-07 · -
