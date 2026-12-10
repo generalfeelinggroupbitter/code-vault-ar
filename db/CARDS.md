@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 195081 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 195408 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25106,12 +25106,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8**: 1 sale, newest 2026-10-29 at $1,030
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Metapod #54/110
-`metapod-legendary-collection-reverse-holo-54` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`metapod-legendary-collection-reverse-holo-54` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/5a8f0f78-9b08-44d9-9d2c-a76f081cb2d9/sold
 
-- **PSA 10**: 1 sale, newest 2022-11-10 at $408
-- **PSA 8**: 2 sales, newest 2026-10-19 at $477
-- **PSA 7**: 1 sale, newest 2026-11-30 at $192
-- **CGC 9**: 1 sale, newest 2026-09-28 at $287
+- **PSA 10**: 17 sales, newest 2026-12-03 at $9,300
+- **PSA 9**: 13 sales, newest 2026-11-22 at $670
+- **PSA 8**: 15 sales, newest 2026-11-29 at $425
+- **PSA 7**: 14 sales, newest 2026-11-29 at $192
+- **PSA 6**: 12 sales, newest 2026-11-28 at $124
+- **PSA 5**: 5 sales, newest 2026-11-04 at $135
+- **PSA 4**: 2 sales, newest 2026-10-05 at $121
+- **PSA 3**: 3 sales, newest 2026-11-21 at $157
+- **PSA 1**: 1 sale, newest 2026-10-12 at $233
+- **CGC 10**: 8 sales, newest 2026-10-22 at $1,686
+- **CGC 9.5**: 4 sales, newest 2026-10-16 at $440
+- **CGC 9**: 7 sales, newest 2026-11-22 at $252
+- **CGC 8.5**: 9 sales, newest 2026-12-08 at $250
+- **CGC 8**: 5 sales, newest 2026-11-17 at $250
+- **BGS 9**: 3 sales, newest 2026-11-07 at $585
+- **BGS 8**: 1 sale, newest 2026-07-26 at $240
+- **CGC 6**: 1 sale, newest 2026-04-24 at $85
+- **CGC 6.5**: 1 sale, newest 2026-07-21 at $104
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $154
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $98
+- **CGC Pristine 10**: 1 sale, newest 2026-12-02 at $4,750
+- **PSA 6.5**: 1 sale, newest 2025-12-27 at $52
+- **PSA 8.5**: 3 sales, newest 2026-08-30 at $218
+- **SGC 4**: 1 sale, newest 2026-01-30 at $48
+- **TAG 10**: 1 sale, newest 2026-11-12 at $4,859
+- **TAG 5**: 1 sale, newest 2026-04-23 at $62
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Mewtwo #29/110
 `mewtwo-legendary-collection-reverse-holo-29` · checked 2026-12-04 · Fanatics, Goldin
@@ -42455,10 +42477,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-07 at $60
 
 ## 2022 Pokémon Japanese VSTAR Universe Mew #183/172 AR
-`mew-ar-japanese-vstar-universe-183` · checked 2026-12-07 · -
+`mew-ar-japanese-vstar-universe-183` · checked 2026-12-10 · https://alt.xyz/itm/24564b5d-76a3-4e3b-a78f-4b0a36e6e9d0/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $110
-- **CGC 10**: 1 sale, newest 2026-12-03 at $103
+- **PSA 10**: 12 sales, newest 2026-12-08 at $115
+- **PSA 9**: 13 sales, newest 2026-12-04 at $30
+- **PSA 8**: 13 sales, newest 2026-10-24 at $37
+- **PSA 7**: 2 sales, newest 2026-11-01 at $25
+- **PSA 6**: 3 sales, newest 2026-08-02 at $41
+- **CGC 10**: 16 sales, newest 2026-12-06 at $58
+- **CGC 9.5**: 11 sales, newest 2026-08-02 at $40
+- **CGC 9**: 16 sales, newest 2026-12-07 at $32
+- **CGC 8.5**: 16 sales, newest 2026-10-25 at $20
+- **CGC 8**: 16 sales, newest 2026-11-24 at $25
+- **BGS 10**: 16 sales, newest 2026-11-11 at $200
+- **BGS 9.5**: 16 sales, newest 2026-11-26 at $60
+- **BGS 9**: 3 sales, newest 2026-08-23 at $5
+- **BGS Black Label 10**: 14 sales, newest 2026-11-29 at $1,710
+- **CGC 5.5**: 2 sales, newest 2026-10-11 at $22
+- **CGC 7.5**: 6 sales, newest 2026-10-18 at $14
+- **CGC Authentic**: 7 sales, newest 2026-10-18 at $29
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $50
+- **SGC 10**: 3 sales, newest 2026-11-08 at $46
+- **TAG 10**: 1 sale, newest 2025-12-11 at $54
 
 ## 2022 Pokémon Japanese VSTAR Universe Radiant Charizard #015 Holo
 `radiant-charizard-japanese-vstar-universe-holo-015` · checked 2026-12-07 · -
