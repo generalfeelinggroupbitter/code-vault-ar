@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207428 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207528 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6615,16 +6615,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-13 at $450
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Porygon #137
-`porygon-japanese-vending-series-1-137` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
+`porygon-japanese-vending-series-1-137` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/90329d8a-c655-4cd5-8761-0910ae7167e4/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-02 at $870
-- **PSA 9**: 1 sale, newest 2023-03-17 at $25
-- **PSA 8**: 7 sales, newest 2026-10-12 at $82
-- **PSA 4**: 1 sale, newest 2023-08-25 at $6
-- **CGC 9**: 1 sale, newest 2026-05-21 at $81
-- **CGC 8.5**: 2 sales, newest 2026-10-28 at $38
-- **CGC 5**: 1 sale, newest 2026-10-26 at $14
-- **CGC Pristine 10**: 1 sale, newest 2024-10-13 at $60
+- **PSA 10**: 16 sales, newest 2026-12-04 at $973
+- **PSA 9**: 17 sales, newest 2026-12-07 at $220
+- **PSA 8**: 16 sales, newest 2026-11-13 at $100
+- **PSA 7**: 1 sale, newest 2026-08-29 at $45
+- **PSA 6**: 2 sales, newest 2026-10-18 at $51
+- **PSA 5**: 1 sale, newest 2026-03-11 at $15
+- **PSA 4**: 2 sales, newest 2026-10-13 at $43
+- **PSA 1**: 2 sales, newest 2026-11-21 at $170
+- **CGC 10**: 6 sales, newest 2026-10-27 at $280
+- **CGC 9**: 5 sales, newest 2026-11-11 at $66
+- **CGC 8.5**: 6 sales, newest 2026-11-06 at $25
+- **CGC 8**: 3 sales, newest 2026-11-22 at $41
+- **CGC 4**: 1 sale, newest 2026-12-01 at $30
+- **CGC 5**: 1 sale, newest 2026-10-25 at $14
+- **CGC 6**: 1 sale, newest 2026-08-23 at $14
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $26
+- **CGC 7.5**: 3 sales, newest 2026-11-22 at $23
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-12-06 at $520
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Rapidash #78
 `rapidash-japanese-vending-series-1-78` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
@@ -28949,9 +28960,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-03 at $450
 
 ## 2003 Pokémon EX Ruby & Sapphire Poochyena #64 Reverse Holo
-`poochyena-ex-ruby-sapphire-reverse-holo-64` · checked 2026-12-05 · -
+`poochyena-ex-ruby-sapphire-reverse-holo-64` · checked 2026-12-10 · https://alt.xyz/itm/83b50f81-45c1-44c8-ae5f-d7284cb15867/sold
 
 - **PSA 10**: 1 sale, newest 2025-09-22 at $115
+- **PSA 9**: 6 sales, newest 2026-10-05 at $220
+- **PSA 8**: 6 sales, newest 2026-09-28 at $45
+- **PSA 6**: 2 sales, newest 2026-11-26 at $24
+- **PSA 5**: 2 sales, newest 2026-10-17 at $35
+- **PSA 4**: 1 sale, newest 2026-06-13 at $30
+- **CGC 10**: 3 sales, newest 2026-11-20 at $200
+- **CGC 9.5**: 2 sales, newest 2026-08-16 at $50
+- **CGC 9**: 5 sales, newest 2026-08-09 at $25
+- **CGC 8**: 4 sales, newest 2026-10-15 at $28
+- **CGC 6**: 1 sale, newest 2026-07-02 at $10
+- **CGC Authentic**: 1 sale, newest 2026-10-09 at $15
 
 ## 2003 Pokémon EX Ruby & Sapphire Ralts #68 Reverse Holo
 `ralts-ex-ruby-sapphire-reverse-holo-68` · checked 2026-12-05 · -

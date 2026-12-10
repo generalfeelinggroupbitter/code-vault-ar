@@ -4803,3 +4803,5 @@ poliwrath-skyridge-holo-h24 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of th
 ponyta-ex-delta-species-reverse-holo-78 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 29 from Alt; pop 23 grades
 ponyta-japanese-vending-series-3-77 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 87 from Alt; pop 27 grades
 poochyena-ex-power-keepers-reverse-holo-58 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 19 from Alt; pop 14 grades
+poochyena-ex-ruby-sapphire-reverse-holo-64 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 33 from Alt; pop 22 grades
+porygon-japanese-vending-series-1-137 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 84 from Alt; pop 26 grades
