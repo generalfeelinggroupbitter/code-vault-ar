@@ -4722,3 +4722,5 @@ ouch-at-the-pokemon-mansion-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-1
 pachirisu-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 13 from Alt; pop 8 grades
 palafin-ex-sar-japanese-terastal-festival-207 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 99 from Alt; pop 26 grades
 palkia-diamond-pearl-black-star-promo-dp27-holo | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 43 from Alt; pop 31 grades
+palkia-lv-x-great-encounters-106-holo | ONEREAD-DONE | 2026-12-10 | replaced 68 sales of the last 12 months with 72 from Alt; pop 30 grades
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 46 from Alt; pop 25 grades
