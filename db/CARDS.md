@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 225011 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 225118 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34959,9 +34959,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-24 at $279
 
 ## 2005 Pokémon EX Emerald Spoink #66 Reverse Holo
-`spoink-ex-emerald-reverse-holo-66` · checked 2026-12-08 · eBay
+`spoink-ex-emerald-reverse-holo-66` · checked 2026-12-11 · eBay, https://alt.xyz/itm/f5614813-7edd-47e7-8bc2-0734c1c1a787/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-13 at $108
+- **PSA 9**: 4 sales, newest 2026-10-28 at $305
+- **PSA 1**: 1 sale, newest 2026-04-27 at $77
+- **CGC 10**: 1 sale, newest 2026-08-09 at $336
+- **CGC 9**: 4 sales, newest 2026-11-03 at $160
+- **CGC 8.5**: 1 sale, newest 2026-06-29 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-03-03 at $425
 
 ## 2005 Pokémon EX Emerald Swalot #40 Reverse Holo
 `swalot-ex-emerald-reverse-holo-40` · checked 2026-12-08 · eBay
@@ -49770,9 +49775,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-01-27 at $490
 
 ## Pokémon SV Black Star Promo #087 Sprigatito ex
-`sprigatito-ex-sv-black-star-promo-087-holo` · checked 2026-12-07 · -
+`sprigatito-ex-sv-black-star-promo-087-holo` · checked 2026-12-11 · https://alt.xyz/itm/701e163e-f223-430a-b0d0-151600b997b7/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-02 at $63
+- **PSA 10**: 15 sales, newest 2026-09-20 at $85
+- **PSA 9**: 8 sales, newest 2026-08-24 at $25
+- **PSA 8**: 1 sale, newest 2026-03-22 at $10
+- **PSA 5**: 1 sale, newest 2025-12-12 at $8
+- **CGC 10**: 13 sales, newest 2026-12-01 at $63
+- **CGC 9.5**: 15 sales, newest 2026-11-20 at $5
+- **CGC 9**: 14 sales, newest 2026-12-04 at $15
+- **CGC 8.5**: 16 sales, newest 2026-12-04 at $6
+- **CGC 8**: 9 sales, newest 2026-10-31 at $4
+- **CGC 6**: 1 sale, newest 2026-10-28 at $10
+- **CGC Authentic**: 2 sales, newest 2026-06-25 at $5
+- **CGC Pristine 10**: 2 sales, newest 2026-11-28 at $60
 
 ## Pokémon SV Black Star Promo #088 Pikachu
 `pikachu-sv-black-star-promo-088-holo` · checked 2026-12-10 · https://alt.xyz/itm/635e9c6b-4cf5-4d81-9be3-3fdf2a2baefc/sold
