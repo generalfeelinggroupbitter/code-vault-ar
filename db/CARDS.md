@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 226804 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 227112 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22645,13 +22645,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-22 at $108
 
 ## 2002 Pokémon Aquapolis Holo Suicune #H25/165
-`suicune-aquapolis-holo-h25` · checked 2026-12-04 · Fanatics, Goldin
+`suicune-aquapolis-holo-h25` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/107ca683-dac9-4f3b-9ce8-e6aee0507c0e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $12,200
-- **PSA 9**: 2 sales, newest 2023-09-08 at $192
-- **PSA 8**: 2 sales, newest 2026-09-10 at $963
-- **PSA 6**: 1 sale, newest 2023-12-22 at $68
-- **CGC 9.5**: 1 sale, newest 2024-10-04 at $332
+- **PSA 10**: 16 sales, newest 2026-11-29 at $12,200
+- **PSA 9**: 18 sales, newest 2026-12-09 at $1,801
+- **PSA 8**: 15 sales, newest 2026-11-22 at $1,625
+- **PSA 7**: 14 sales, newest 2026-10-26 at $778
+- **PSA 6**: 13 sales, newest 2026-11-27 at $455
+- **PSA 5**: 5 sales, newest 2026-10-29 at $450
+- **PSA 4**: 3 sales, newest 2026-10-22 at $360
+- **PSA 1**: 10 sales, newest 2026-10-22 at $250
+- **CGC 10**: 2 sales, newest 2026-12-08 at $2,650
+- **CGC 9.5**: 4 sales, newest 2026-11-29 at $1,050
+- **CGC 8.5**: 4 sales, newest 2026-12-01 at $800
+- **CGC 8**: 3 sales, newest 2026-10-07 at $955
+- **CGC 7**: 1 sale, newest 2026-02-10 at $230
+- **BGS 9.5**: 6 sales, newest 2026-11-01 at $4,550
+- **BGS 9**: 6 sales, newest 2026-10-26 at $2,300
+- **BGS 8.5**: 3 sales, newest 2026-10-28 at $1,301
+- **BGS 8**: 1 sale, newest 2026-10-07 at $770
+- **BGS 6.5**: 1 sale, newest 2026-07-01 at $231
+- **BGS 7**: 3 sales, newest 2026-06-11 at $468
+- **BGS Authentic**: 1 sale, newest 2026-08-28 at $550
+- **CGC 3**: 1 sale, newest 2026-04-05 at $144
+- **CGC 3.5**: 1 sale, newest 2026-10-28 at $250
+- **CGC 4**: 1 sale, newest 2026-11-03 at $199
+- **CGC 7.5**: 4 sales, newest 2026-11-15 at $395
+- **PSA Authentic**: 1 sale, newest 2026-10-21 at $240
 
 ## 2002 Pokémon Aquapolis Holo Tentacruel #H26/165
 `tentacruel-aquapolis-holo-h26` · checked 2026-12-04 · Fanatics, Goldin
@@ -31853,11 +31873,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-17 at $240
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Suicune ex #94 Holo
-`suicune-ex-ex-team-magma-vs-team-aqua-holo-94` · checked 2026-12-06 · eBay
+`suicune-ex-ex-team-magma-vs-team-aqua-holo-94` · checked 2026-12-11 · eBay, https://alt.xyz/itm/ed2d6d13-38c9-4528-9f85-00877d936e62/sold
 
-- **PSA 10**: 1 sale, newest 2025-10-04 at $1,200
-- **PSA 9**: 1 sale, newest 2026-07-08 at $1,625
+- **PSA 10**: 13 sales, newest 2026-11-22 at $84,000
+- **PSA 9**: 12 sales, newest 2026-11-29 at $3,050
+- **PSA 8**: 16 sales, newest 2026-12-09 at $1,250
+- **PSA 7**: 14 sales, newest 2026-12-09 at $725
+- **PSA 6**: 16 sales, newest 2026-12-03 at $688
+- **PSA 5**: 12 sales, newest 2026-11-24 at $500
+- **PSA 4**: 7 sales, newest 2026-10-11 at $396
+- **PSA 3**: 2 sales, newest 2026-11-15 at $210
+- **PSA 2**: 2 sales, newest 2026-03-26 at $160
+- **PSA 1**: 13 sales, newest 2026-10-17 at $275
+- **CGC 10**: 6 sales, newest 2026-10-29 at $4,904
 - **CGC 9.5**: 1 sale, newest 2022-10-12 at $900
+- **CGC 9**: 16 sales, newest 2026-11-15 at $2,091
+- **CGC 8.5**: 5 sales, newest 2026-10-25 at $1,530
+- **CGC 8**: 5 sales, newest 2026-11-01 at $1,350
+- **BGS 9.5**: 10 sales, newest 2026-11-15 at $3,120
+- **BGS 9**: 9 sales, newest 2026-11-15 at $1,440
+- **BGS 8.5**: 5 sales, newest 2026-09-18 at $1,200
+- **BGS 7.5**: 1 sale, newest 2026-10-26 at $1,082
+- **CGC 5**: 2 sales, newest 2026-10-26 at $500
+- **CGC 5.5**: 1 sale, newest 2026-04-04 at $304
+- **CGC 6**: 2 sales, newest 2026-10-16 at $1,867
+- **CGC 6.5**: 3 sales, newest 2026-12-02 at $435
+- **CGC 7.5**: 3 sales, newest 2026-11-28 at $500
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $150
+- **CGC Pristine 10**: 2 sales, newest 2026-09-20 at $31,200
+- **PSA 1.5**: 1 sale, newest 2026-11-15 at $209
+- **PSA 8.5**: 1 sale, newest 2026-11-01 at $5,300
+- **PSA Authentic**: 1 sale, newest 2026-07-30 at $98
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Swampert ex #95 Holo
 `swampert-ex-ex-team-magma-vs-team-aqua-holo-95` · checked 2026-12-06 · eBay

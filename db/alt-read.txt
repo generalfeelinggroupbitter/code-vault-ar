@@ -5105,3 +5105,5 @@ steelix-skyridge-holo-h29 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the 
 sudowoodo-aquapolis-holo-h24 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 85 from Alt; pop 35 grades
 sudowoodo-aquapolis-reverse-holo-36 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 19 from Alt; pop 20 grades
 sudowoodo-ex-unseen-forces-reverse-holo-15 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 43 from Alt; pop 22 grades
+suicune-aquapolis-holo-h25 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 133 from Alt; pop 44 grades
+suicune-ex-ex-team-magma-vs-team-aqua-holo-94 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 180 from Alt; pop 45 grades
