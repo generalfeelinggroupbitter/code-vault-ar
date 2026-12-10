@@ -4678,3 +4678,5 @@ nidorino-legendary-collection-reverse-holo-56 | ONEREAD-DONE | 2026-12-10 | repl
 ninetales-aquapolis-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 21 from Alt; pop 30 grades
 ninetales-ex-emerald-reverse-holo-38 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 42 from Alt; pop 28 grades
 ninetales-ex-hidden-legends-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 7 from Alt; pop 16 grades
+ninetales-ex-power-keepers-reverse-holo-19 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 73 from Alt; pop 31 grades
+ninetales-expedition-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 93 from Alt; pop 34 grades
