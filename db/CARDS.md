@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 192025 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 192249 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26654,10 +26654,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-08 at $74
 
 ## 2002 Pokémon Skyridge Reverse Holo Magikarp #75/165
-`magikarp-skyridge-reverse-holo-75` · checked 2026-12-04 · Fanatics, Goldin
+`magikarp-skyridge-reverse-holo-75` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/ab3c3752-edc0-4b57-a002-9c94caa63204/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-23 at $1,350
-- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $2,303
+- **PSA 10**: 8 sales, newest 2026-11-24 at $12,500
+- **PSA 9**: 10 sales, newest 2026-10-11 at $2,190
+- **PSA 8**: 9 sales, newest 2026-11-02 at $1,425
+- **PSA 7**: 3 sales, newest 2026-09-14 at $637
+- **PSA 6**: 1 sale, newest 2026-11-14 at $485
+- **PSA 5**: 1 sale, newest 2026-05-01 at $267
+- **PSA 4**: 1 sale, newest 2026-10-29 at $749
+- **PSA 3**: 1 sale, newest 2026-09-14 at $358
+- **CGC 10**: 4 sales, newest 2026-11-22 at $1,350
+- **CGC 9**: 4 sales, newest 2026-10-16 at $815
+- **BGS 9**: 1 sale, newest 2026-11-24 at $869
+- **BGS 8.5**: 1 sale, newest 2026-11-25 at $699
+- **CGC 1.5**: 2 sales, newest 2026-12-04 at $220
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $2,303
 
 ## 2002 Pokémon Skyridge Reverse Holo Murkrow #79/165
 `murkrow-skyridge-reverse-holo-79` · checked 2026-12-04 · Fanatics
@@ -27479,17 +27491,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-24 at $52
 
 ## 2003 Pokémon EX Ruby & Sapphire Magmar ex #100 Holo
-`magmar-ex-ex-ruby-sapphire-holo-100` · checked 2026-12-05 · -
+`magmar-ex-ex-ruby-sapphire-holo-100` · checked 2026-12-10 · https://alt.xyz/itm/e34771d0-630f-48aa-a327-98fb4d1a9c33/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-16 at $3,600
-- **PSA 9**: 3 sales, newest 2026-11-23 at $528
-- **PSA 8**: 4 sales, newest 2026-10-07 at $229
-- **CGC 10**: 1 sale, newest 2026-09-24 at $376
-- **CGC 9**: 2 sales, newest 2026-11-16 at $230
-- **CGC 8.5**: 1 sale, newest 2026-04-24 at $75
-- **CGC 5**: 1 sale, newest 2026-10-26 at $50
-- **CGC 6.5**: 1 sale, newest 2026-11-30 at $56
-- **CGC 7.5**: 2 sales, newest 2026-10-19 at $120
+- **PSA 10**: 19 sales, newest 2026-11-25 at $4,300
+- **PSA 9**: 14 sales, newest 2026-12-06 at $475
+- **PSA 8**: 14 sales, newest 2026-12-07 at $260
+- **PSA 7**: 16 sales, newest 2026-12-03 at $138
+- **PSA 6**: 14 sales, newest 2026-11-29 at $56
+- **PSA 5**: 9 sales, newest 2026-12-03 at $90
+- **PSA 4**: 3 sales, newest 2026-11-14 at $76
+- **PSA 3**: 1 sale, newest 2026-11-05 at $61
+- **PSA 2**: 4 sales, newest 2026-09-16 at $30
+- **PSA 1**: 11 sales, newest 2026-11-01 at $86
+- **CGC 10**: 13 sales, newest 2026-11-21 at $700
+- **CGC 9.5**: 4 sales, newest 2026-04-14 at $165
+- **CGC 9**: 16 sales, newest 2026-11-15 at $230
+- **CGC 8.5**: 16 sales, newest 2026-10-06 at $275
+- **CGC 8**: 7 sales, newest 2026-06-30 at $62
+- **CGC 7**: 2 sales, newest 2026-07-01 at $100
+- **BGS 9.5**: 1 sale, newest 2026-09-20 at $498
+- **BGS 9**: 2 sales, newest 2026-10-18 at $1,063
+- **BGS 8.5**: 5 sales, newest 2026-10-09 at $375
+- **BGS 8**: 2 sales, newest 2026-10-14 at $230
+- **CGC 3**: 1 sale, newest 2026-11-22 at $26
+- **CGC 4**: 1 sale, newest 2026-05-24 at $29
+- **CGC 5**: 2 sales, newest 2026-11-30 at $55
+- **CGC 5.5**: 2 sales, newest 2026-10-08 at $45
+- **CGC 6**: 2 sales, newest 2026-12-03 at $50
+- **CGC 6.5**: 8 sales, newest 2026-11-29 at $56
+- **CGC 7.5**: 4 sales, newest 2026-10-18 at $120
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $54
+- **CGC Pristine 10**: 1 sale, newest 2026-05-31 at $2,679
+- **PSA 1.5**: 1 sale, newest 2026-07-14 at $75
+- **PSA 8.5**: 1 sale, newest 2026-11-26 at $317
+- **PSA Authentic**: 3 sales, newest 2026-10-21 at $128
+- **SGC 2**: 1 sale, newest 2026-07-21 at $24
 
 ## 2003 Pokémon EX Ruby & Sapphire Manectric #9 Holo
 `manectric-ex-ruby-sapphire-holo-9` · checked 2026-12-05 · -
