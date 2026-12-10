@@ -5166,3 +5166,5 @@ team-aquas-manectric-ex-team-magma-vs-team-aqua-holo-4 | ONEREAD-DONE | 2026-12-
 team-aquas-sharpedo-ex-team-magma-vs-team-aqua-holo-5 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 26 from Alt; pop 21 grades
 team-aquas-walrein-ex-team-magma-vs-team-aqua-holo-6 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 109 from Alt; pop 36 grades
 team-magmas-aggron-ex-team-magma-vs-team-aqua-holo-7 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 10 from Alt; pop 9 grades
+team-magmas-claydol-ex-team-magma-vs-team-aqua-holo-8 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 81 from Alt; pop 25 grades
+team-magmas-groudon-ex-team-magma-vs-team-aqua-holo-9 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 39 from Alt; pop 14 grades
