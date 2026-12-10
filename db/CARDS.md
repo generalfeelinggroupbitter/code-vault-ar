@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182897 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 183050 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26481,12 +26481,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-08-01 at $57
 
 ## 2003 Pokémon EX Dragon Kingdra ex #92 Holo
-`kingdra-ex-ex-dragon-holo-92` · checked 2026-12-05 · -
+`kingdra-ex-ex-dragon-holo-92` · checked 2026-12-10 · https://alt.xyz/itm/0ff0ce10-cb4e-4581-9283-942f57d52b24/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-14 at $3,000
-- **PSA 8**: 1 sale, newest 2025-11-27 at $125
-- **CGC 9.5**: 1 sale, newest 2024-07-03 at $77
-- **CGC 7**: 1 sale, newest 2026-12-05 at $110
+- **PSA 10**: 17 sales, newest 2026-11-29 at $4,087
+- **PSA 9**: 15 sales, newest 2026-11-29 at $540
+- **PSA 8**: 16 sales, newest 2026-11-26 at $451
+- **PSA 7**: 15 sales, newest 2026-11-17 at $285
+- **PSA 6**: 10 sales, newest 2026-10-29 at $192
+- **PSA 5**: 7 sales, newest 2026-09-14 at $73
+- **PSA 4**: 3 sales, newest 2026-08-29 at $85
+- **PSA 3**: 1 sale, newest 2026-10-05 at $90
+- **PSA 2**: 2 sales, newest 2026-09-21 at $50
+- **PSA 1**: 4 sales, newest 2026-10-26 at $110
+- **CGC 10**: 16 sales, newest 2026-12-03 at $908
+- **CGC 9.5**: 7 sales, newest 2026-11-08 at $565
+- **CGC 9**: 13 sales, newest 2026-11-04 at $261
+- **CGC 8.5**: 7 sales, newest 2026-10-16 at $333
+- **CGC 8**: 4 sales, newest 2026-09-18 at $150
+- **CGC 7**: 4 sales, newest 2026-12-04 at $110
+- **BGS 9.5**: 3 sales, newest 2026-06-01 at $390
+- **BGS 9**: 2 sales, newest 2026-10-11 at $500
+- **BGS 8**: 2 sales, newest 2026-07-25 at $150
+- **BGS 7.5**: 1 sale, newest 2026-08-26 at $82
+- **CGC 4**: 1 sale, newest 2026-08-09 at $43
+- **CGC 5**: 1 sale, newest 2026-11-01 at $58
+- **CGC 7.5**: 2 sales, newest 2026-05-17 at $67
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $29
+- **CGC Pristine 10**: 2 sales, newest 2026-09-23 at $3,716
+- **PSA 8.5**: 1 sale, newest 2026-05-10 at $170
 
 ## 2003 Pokémon EX Dragon Latias ex #93 Holo
 `latias-ex-ex-dragon-holo-93` · checked 2026-12-05 · -
