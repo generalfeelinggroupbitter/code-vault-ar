@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 181814 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 181929 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35199,18 +35199,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-29 at $12
 
 ## 2007 Pokémon EX Power Keepers Kabutops #10 Holo
-`kabutops-ex-power-keepers-holo-10` · checked 2026-12-08 · Alt, Fanatics
+`kabutops-ex-power-keepers-holo-10` · checked 2026-12-10 · Alt, Fanatics, https://alt.xyz/itm/d67f5c9f-338e-4909-b874-bcbc989426e1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $1,403
-- **PSA 9**: 3 sales, newest 2026-12-01 at $200
-- **PSA 8**: 1 sale, newest 2026-05-22 at $114
+- **PSA 10**: 15 sales, newest 2026-11-29 at $1,403
+- **PSA 9**: 17 sales, newest 2026-11-30 at $200
+- **PSA 8**: 15 sales, newest 2026-11-19 at $110
+- **PSA 6**: 1 sale, newest 2026-02-08 at $22
+- **PSA 5**: 3 sales, newest 2026-05-18 at $20
+- **CGC 10**: 12 sales, newest 2026-08-26 at $140
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $186
+- **CGC 9**: 1 sale, newest 2026-07-27 at $75
+- **CGC 8.5**: 3 sales, newest 2026-10-02 at $40
+- **CGC 8**: 5 sales, newest 2026-09-14 at $40
+- **BGS 9.5**: 1 sale, newest 2026-07-21 at $150
+- **CGC 5.5**: 2 sales, newest 2026-05-03 at $14
+- **CGC 7.5**: 2 sales, newest 2026-08-23 at $20
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $1,020
 
 ## 2007 Pokémon EX Power Keepers Kabutops #10 Reverse Holo
-`kabutops-ex-power-keepers-reverse-holo-10` · checked 2026-12-08 · eBay
+`kabutops-ex-power-keepers-reverse-holo-10` · checked 2026-12-10 · eBay, https://alt.xyz/itm/2e7ecb62-ab05-4c1a-818a-b78fda229dc3/sold
 
-- **PSA 10**: 1 sale, newest 2024-04-20 at $140
-- **PSA 9**: 2 sales, newest 2026-10-08 at $750
-- **PSA 7**: 1 sale, newest 2026-09-03 at $64
+- **PSA 10**: 2 sales, newest 2026-08-26 at $3,750
+- **PSA 9**: 11 sales, newest 2026-11-11 at $405
+- **PSA 8**: 8 sales, newest 2026-10-25 at $370
+- **PSA 7**: 2 sales, newest 2026-09-03 at $64
+- **PSA 6**: 2 sales, newest 2026-11-19 at $71
+- **PSA 5**: 1 sale, newest 2026-03-18 at $23
+- **PSA 3**: 2 sales, newest 2026-05-24 at $45
+- **PSA 1**: 1 sale, newest 2026-06-10 at $100
+- **CGC 9.5**: 2 sales, newest 2026-07-12 at $65
+- **CGC 9**: 2 sales, newest 2026-08-17 at $60
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $128
+- **CGC 8**: 2 sales, newest 2026-11-25 at $62
+- **CGC 5**: 2 sales, newest 2026-10-25 at $69
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $32
+- **CGC Pristine 10**: 1 sale, newest 2026-09-03 at $1,530
+- **SGC 8.5**: 1 sale, newest 2026-10-26 at $101
 
 ## 2007 Pokémon EX Power Keepers Lanturn #15 Reverse Holo
 `lanturn-ex-power-keepers-reverse-holo-15` · checked 2026-12-08 · eBay

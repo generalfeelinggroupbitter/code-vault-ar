@@ -4345,3 +4345,5 @@ kabuto-legendary-collection-reverse-holo-48 | ONEREAD-DONE | 2026-12-10 | replac
 kabutops-ex-holon-phantoms-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 107 from Alt; pop 36 grades
 kabutops-ex-legend-maker-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 84 from Alt; pop 30 grades
 kabutops-ex-legend-maker-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 68 from Alt; pop 34 grades
+kabutops-ex-power-keepers-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 81 from Alt; pop 30 grades
+kabutops-ex-power-keepers-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 41 from Alt; pop 26 grades
