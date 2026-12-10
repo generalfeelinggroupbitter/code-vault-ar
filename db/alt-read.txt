@@ -5095,3 +5095,5 @@ staryu-ex-delta-species-reverse-holo-84 | ONEREAD-DONE | 2026-12-11 | replaced 1
 staryu-ex-delta-species-reverse-holo-85 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 25 from Alt; pop 19 grades
 staryu-japanese-topsun-blue-back-120 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 4 from Alt; pop 21 grades
 staryu-japanese-vending-series-3-120 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 85 from Alt; pop 25 grades
+staryu-skyridge-reverse-holo-103 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 31 from Alt; pop 22 grades
+steelix-aquapolis-holo-h23 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 98 from Alt; pop 39 grades
