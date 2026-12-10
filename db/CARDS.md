@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178119 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178307 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -18603,11 +18603,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-26 at $54
 
 ## 2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo (Unlimited)
-`houndoom-japanese-the-town-on-no-map-holo-71` · checked 2026-12-04 · eBay (3-year)
+`houndoom-japanese-the-town-on-no-map-holo-71` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/d2a481fb-96cf-4429-86d3-3edfe3e27ef3/sold
 
-- **PSA 10**: 5 sales, newest 2026-07-30 at $5,600
-- **PSA 9**: 2 sales, newest 2026-05-24 at $1,800
+- **PSA 10**: 13 sales, newest 2026-10-18 at $10,200
+- **PSA 9**: 5 sales, newest 2026-10-18 at $2,010
+- **PSA 8**: 4 sales, newest 2026-12-05 at $740
+- **PSA 7**: 1 sale, newest 2026-09-30 at $999
+- **PSA 1**: 1 sale, newest 2026-01-25 at $255
+- **CGC 8**: 2 sales, newest 2026-02-01 at $252
+- **BGS 7**: 2 sales, newest 2026-01-19 at $183
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $288
+- **CGC 6.5**: 1 sale, newest 2026-03-08 at $200
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $800
+- **CGC Pristine 10**: 2 sales, newest 2026-09-24 at $7,692
 
 ## 2001 Pokémon Japanese The Town on No Map Houndoom #071 Holo 1st Edition
 `houndoom-japanese-the-town-on-no-map-1st-edition-holo-71` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/4ba794ff-d550-4bf5-96eb-f1af254f4777/sold
@@ -19543,16 +19551,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-24 at $10
 
 ## 2001 Pokémon Neo Discovery Unlimited Houndoom #4/75 Holo
-`houndoom-neo-discovery-unlimited-holo-4` · checked 2026-12-04 · Fanatics, Goldin
+`houndoom-neo-discovery-unlimited-holo-4` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/158c733c-364c-4265-94c2-0af90a3a761d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $9,600
-- **PSA 9**: 1 sale, newest 2023-05-05 at $84
-- **PSA 8**: 2 sales, newest 2023-10-06 at $21
-- **PSA 7**: 1 sale, newest 2026-11-16 at $134
-- **PSA 6**: 3 sales, newest 2026-11-16 at $67
-- **PSA 5**: 3 sales, newest 2026-11-16 at $60
-- **PSA 3**: 1 sale, newest 2026-02-23 at $33
-- **PSA 2**: 1 sale, newest 2023-05-19 at $6
+- **PSA 10**: 5 sales, newest 2026-11-15 at $9,600
+- **PSA 9**: 14 sales, newest 2026-11-03 at $875
+- **PSA 8**: 17 sales, newest 2026-12-07 at $260
+- **PSA 7**: 15 sales, newest 2026-11-22 at $147
+- **PSA 6**: 18 sales, newest 2026-12-07 at $99
+- **PSA 5**: 17 sales, newest 2026-12-08 at $100
+- **PSA 4**: 4 sales, newest 2026-11-04 at $78
+- **PSA 3**: 3 sales, newest 2026-12-02 at $55
+- **PSA 2**: 2 sales, newest 2026-10-23 at $50
+- **PSA 1**: 3 sales, newest 2026-08-22 at $90
+- **CGC 10**: 2 sales, newest 2026-10-14 at $1,700
+- **CGC 9.5**: 3 sales, newest 2026-09-29 at $325
+- **CGC 9**: 15 sales, newest 2026-12-06 at $299
+- **CGC 8.5**: 11 sales, newest 2026-12-08 at $135
+- **CGC 8**: 9 sales, newest 2026-12-02 at $64
+- **CGC 7**: 1 sale, newest 2026-11-22 at $71
+- **BGS 9**: 3 sales, newest 2026-06-15 at $190
+- **BGS 8.5**: 6 sales, newest 2026-10-31 at $199
+- **BGS 4.5**: 1 sale, newest 2026-06-11 at $40
+- **BGS 5.5**: 1 sale, newest 2026-03-25 at $50
+- **BGS 6**: 1 sale, newest 2026-10-02 at $50
+- **BGS 7**: 2 sales, newest 2026-09-17 at $48
+- **CGC 3**: 1 sale, newest 2026-10-18 at $30
+- **CGC 3.5**: 1 sale, newest 2026-06-01 at $24
+- **CGC 4**: 1 sale, newest 2026-05-17 at $37
+- **CGC 4.5**: 2 sales, newest 2026-07-23 at $53
+- **CGC 5**: 2 sales, newest 2026-09-14 at $23
+- **CGC 6**: 6 sales, newest 2026-10-25 at $65
+- **CGC 6.5**: 1 sale, newest 2026-09-23 at $147
+- **CGC 7.5**: 5 sales, newest 2026-10-04 at $70
+- **CGC Authentic**: 3 sales, newest 2026-09-27 at $35
+- **SGC 9.5**: 1 sale, newest 2026-08-17 at $180
 
 ## 2001 Pokémon Neo Discovery Unlimited Kabutops #6/75 Holo
 `kabutops-neo-discovery-unlimited-holo-6` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/194dae81-fb5a-4fdd-a8d8-ea0bb03d4c66/sold

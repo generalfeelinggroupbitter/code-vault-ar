@@ -4279,3 +4279,5 @@ houndoom-japanese-neo-discovery-holo-229 | ONEREAD-DONE | 2026-12-10 | replaced 
 houndoom-japanese-neo-revelation-holo-229 | ONEREAD-DONE | 2026-12-10 | replaced 25 sales of the last 12 months with 151 from Alt; pop 45 grades
 houndoom-japanese-the-town-on-no-map-1st-edition-19 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 32 from Alt; pop 14 grades
 houndoom-japanese-the-town-on-no-map-1st-edition-holo-71 | ONEREAD-DONE | 2026-12-10 | replaced 39 sales of the last 12 months with 66 from Alt; pop 34 grades
+houndoom-japanese-the-town-on-no-map-holo-71 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 32 from Alt; pop 27 grades
+houndoom-neo-discovery-unlimited-holo-4 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 169 from Alt; pop 48 grades
