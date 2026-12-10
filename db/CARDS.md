@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 205392 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 205855 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46482,12 +46482,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-06-13 at $62
 
 ## Pokémon SV Black Star Promo #085 Pikachu with Grey Felt Hat
-`pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo` · checked 2026-12-07 · -
+`pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo` · checked 2026-12-10 · https://alt.xyz/itm/28bfe0ab-d955-400a-9654-69974898ba0e/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $1,984
-- **PSA 9**: 1 sale, newest 2026-12-03 at $799
-- **CGC 10**: 1 sale, newest 2026-11-23 at $3,000
-- **BGS 9.5**: 1 sale, newest 2026-11-23 at $930
+- **PSA 10**: 16 sales, newest 2026-12-09 at $2,219
+- **PSA 9**: 14 sales, newest 2026-12-09 at $825
+- **PSA 8**: 13 sales, newest 2026-12-09 at $748
+- **PSA 7**: 15 sales, newest 2026-12-09 at $750
+- **PSA 6**: 15 sales, newest 2026-12-05 at $622
+- **PSA 5**: 16 sales, newest 2026-11-08 at $624
+- **PSA 4**: 6 sales, newest 2026-10-17 at $630
+- **PSA 3**: 2 sales, newest 2026-05-15 at $700
+- **PSA 1**: 7 sales, newest 2026-11-06 at $1,008
+- **CGC 10**: 15 sales, newest 2026-12-08 at $920
+- **CGC 9.5**: 15 sales, newest 2026-12-06 at $760
+- **CGC 9**: 14 sales, newest 2026-12-03 at $640
+- **CGC 8.5**: 14 sales, newest 2026-12-09 at $635
+- **CGC 8**: 16 sales, newest 2026-11-29 at $600
+- **CGC 7**: 6 sales, newest 2026-09-20 at $670
+- **BGS 10**: 14 sales, newest 2026-11-15 at $5,520
+- **BGS 9.5**: 16 sales, newest 2026-11-24 at $1,400
+- **BGS 9**: 12 sales, newest 2026-12-09 at $760
+- **BGS 8.5**: 12 sales, newest 2026-12-09 at $750
+- **BGS 8**: 1 sale, newest 2026-11-05 at $690
+- **BGS Black Label 10**: 1 sale, newest 2026-10-22 at $150,000
+- **CGC 6.5**: 3 sales, newest 2026-07-19 at $660
+- **CGC 7.5**: 13 sales, newest 2026-09-27 at $750
+- **CGC Authentic**: 10 sales, newest 2026-11-15 at $660
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $2,129
+- **Factory Sealed**: 10 sales, newest 2026-11-14 at $845
+- **PSA 8.5**: 4 sales, newest 2026-10-12 at $900
+- **PSA Authentic**: 11 sales, newest 2026-08-20 at $1,725
+- **SGC 10**: 7 sales, newest 2026-10-31 at $1,302
+- **SGC 9**: 2 sales, newest 2026-10-08 at $590
+- **SGC 9.5**: 2 sales, newest 2026-01-27 at $490
 
 ## Pokémon SV Black Star Promo #087 Sprigatito ex
 `sprigatito-ex-sv-black-star-promo-087-holo` · checked 2026-12-07 · -
@@ -46782,9 +46809,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-02 at $80
 
 ## Pokémon SV Black Star Promo #190 Pikachu World Championships
-`pikachu-world-championships-sv-black-star-promo-190-holo` · checked 2026-12-07 · -
+`pikachu-world-championships-sv-black-star-promo-190-holo` · checked 2026-12-10 · https://alt.xyz/itm/f8609188-ae33-4cfc-b339-3f15dd60f79d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-25 at $150
+- **PSA 10**: 16 sales, newest 2026-12-07 at $159
+- **PSA 9**: 16 sales, newest 2026-12-09 at $30
+- **PSA 8**: 14 sales, newest 2026-12-06 at $30
+- **PSA 7**: 4 sales, newest 2026-09-28 at $15
+- **PSA 6**: 2 sales, newest 2026-05-07 at $15
+- **PSA 5**: 1 sale, newest 2026-04-01 at $6
+- **CGC 10**: 15 sales, newest 2026-12-07 at $30
+- **CGC 9.5**: 16 sales, newest 2026-12-08 at $15
+- **CGC 9**: 14 sales, newest 2026-12-06 at $14
+- **CGC 8.5**: 16 sales, newest 2026-12-08 at $12
+- **CGC 8**: 7 sales, newest 2026-11-24 at $10
+- **BGS 9.5**: 2 sales, newest 2026-09-27 at $29
+- **BGS 9**: 3 sales, newest 2026-10-26 at $17
+- **BGS 8.5**: 1 sale, newest 2026-08-23 at $26
+- **CGC 6.5**: 4 sales, newest 2026-09-06 at $7
+- **CGC 7.5**: 2 sales, newest 2026-09-29 at $5
+- **CGC Authentic**: 4 sales, newest 2026-09-06 at $20
+- **CGC Pristine 10**: 14 sales, newest 2026-11-27 at $95
+- **Factory Sealed**: 1 sale, newest 2026-08-14 at $59
+- **PSA 8.5**: 1 sale, newest 2026-12-01 at $33
 
 ## Pokémon SV Black Star Promo #191 Sprigatito
 `sprigatito-sv-black-star-promo-191-holo` · checked 2026-12-07 · -

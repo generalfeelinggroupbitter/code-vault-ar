@@ -4756,3 +4756,5 @@ pikachu-japanese-vending-series-1-25 | ONEREAD-DONE | 2026-12-10 | replaced 25 s
 pikachu-legendary-collection-reverse-holo-86 | ONEREAD-DONE | 2026-12-10 | replaced 27 sales of the last 12 months with 213 from Alt; pop 46 grades
 pikachu-sv-black-star-promo-027-holo | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 70 from Alt; pop 23 grades
 pikachu-sv-black-star-promo-088-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 196 from Alt; pop 30 grades
+pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 317 from Alt; pop 44 grades
+pikachu-world-championships-sv-black-star-promo-190-holo | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 153 from Alt; pop 32 grades
