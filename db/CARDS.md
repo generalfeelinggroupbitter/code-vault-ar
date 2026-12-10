@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 203800 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 203961 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22629,12 +22629,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-12 at $65
 
 ## 2002 Pokémon Expedition Holo Pidgeot #23/165
-`pidgeot-expedition-holo-23` · checked 2026-12-04 · Fanatics, Goldin
+`pidgeot-expedition-holo-23` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/efcfee76-6290-40b6-a993-9157f36093b1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $8,235
-- **PSA 9**: 2 sales, newest 2026-04-27 at $397
-- **PSA 8**: 2 sales, newest 2026-11-30 at $300
-- **PSA 6**: 1 sale, newest 2023-06-16 at $8
+- **PSA 10**: 14 sales, newest 2026-11-29 at $13,800
+- **PSA 9**: 16 sales, newest 2026-12-06 at $677
+- **PSA 8**: 15 sales, newest 2026-12-07 at $345
+- **PSA 7**: 13 sales, newest 2026-11-15 at $285
+- **PSA 6**: 8 sales, newest 2026-11-07 at $280
+- **PSA 5**: 4 sales, newest 2026-11-23 at $230
+- **PSA 4**: 2 sales, newest 2026-10-12 at $115
+- **PSA 3**: 1 sale, newest 2026-09-07 at $100
+- **PSA 2**: 2 sales, newest 2026-10-13 at $138
+- **PSA 1**: 5 sales, newest 2026-10-19 at $185
+- **CGC 10**: 3 sales, newest 2026-09-06 at $690
+- **CGC 9.5**: 2 sales, newest 2026-08-16 at $523
+- **CGC 9**: 14 sales, newest 2026-10-02 at $395
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $198
+- **CGC 8**: 2 sales, newest 2026-11-21 at $160
+- **CGC 7**: 1 sale, newest 2026-09-13 at $126
+- **BGS 9.5**: 4 sales, newest 2026-11-04 at $1,025
+- **BGS 9**: 3 sales, newest 2026-09-13 at $385
+- **CGC 7.5**: 4 sales, newest 2026-10-28 at $231
+- **PSA 8.5**: 1 sale, newest 2026-03-09 at $160
 
 ## 2002 Pokémon Expedition Holo Raichu #25/165
 `raichu-expedition-holo-25` · checked 2026-12-04 · Fanatics, Goldin
@@ -23215,11 +23231,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-09 at $38
 
 ## 2002 Pokémon Expedition Reverse Holo Pichu #22/165
-`pichu-expedition-reverse-holo-22` · checked 2026-12-04 · Fanatics, Goldin
+`pichu-expedition-reverse-holo-22` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/3f19d6d7-c06d-4c74-9c6a-dca8d675ca72/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $10,370
-- **PSA 6**: 1 sale, newest 2023-09-08 at $16
-- **CGC 9**: 1 sale, newest 2026-11-30 at $540
+- **PSA 10**: 6 sales, newest 2026-11-29 at $10,370
+- **PSA 9**: 10 sales, newest 2026-10-07 at $1,200
+- **PSA 8**: 14 sales, newest 2026-10-14 at $575
+- **PSA 6**: 5 sales, newest 2026-11-22 at $248
+- **PSA 5**: 1 sale, newest 2026-10-22 at $118
+- **PSA 1**: 1 sale, newest 2026-09-18 at $125
+- **CGC 10**: 2 sales, newest 2026-11-02 at $1,499
+- **CGC 9.5**: 4 sales, newest 2026-11-19 at $455
+- **CGC 9**: 5 sales, newest 2026-11-29 at $540
+- **CGC 8.5**: 1 sale, newest 2026-03-30 at $80
+- **CGC 8**: 2 sales, newest 2026-11-19 at $96
+- **BGS 8.5**: 2 sales, newest 2026-10-18 at $482
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $120
 
 ## 2002 Pokémon Expedition Reverse Holo Poliwag #125/165
 `poliwag-expedition-reverse-holo-125` · checked 2026-12-04 · Fanatics, Goldin
