@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 208243 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 208350 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33888,9 +33888,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-31 at $474
 
 ## 2005 Pokémon EX Unseen Forces Quilava #45 Reverse Holo
-`quilava-ex-unseen-forces-reverse-holo-45` · checked 2026-12-06 · Fanatics
+`quilava-ex-unseen-forces-reverse-holo-45` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/b269fada-a01d-42fa-93d3-4ac8bea352b8/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-30 at $77
+- **PSA 10**: 1 sale, newest 2026-10-25 at $8,400
+- **PSA 9**: 10 sales, newest 2026-11-29 at $390
+- **PSA 8**: 7 sales, newest 2026-12-01 at $141
+- **PSA 7**: 10 sales, newest 2026-12-07 at $110
+- **PSA 6**: 3 sales, newest 2026-09-06 at $63
+- **PSA 5**: 1 sale, newest 2026-01-19 at $21
+- **PSA 4**: 1 sale, newest 2026-06-03 at $45
+- **CGC 10**: 5 sales, newest 2026-09-28 at $580
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $234
+- **CGC 9**: 3 sales, newest 2026-04-05 at $108
+- **CGC 8.5**: 1 sale, newest 2026-01-31 at $42
+- **CGC 6.5**: 1 sale, newest 2026-01-10 at $20
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $32
 
 ## 2005 Pokémon EX Unseen Forces Raikou #114 Gold Star Holo
 `raikou-ex-unseen-forces-gold-star-holo-114` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -43000,9 +43012,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-09-13 at $79
 
 ## 2019 Pokémon Hidden Fates Quagsire #SV10/SV94 Shiny Vault Holo
-`quagsire-hidden-fates-shiny-vault-sv10` · checked 2026-12-06 · eBay (3-year)
+`quagsire-hidden-fates-shiny-vault-sv10` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/69a23e08-80bf-4b6e-b7ec-6ee71acd56ec/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-18 at $65
+- **PSA 10**: 15 sales, newest 2026-12-09 at $150
+- **PSA 9**: 16 sales, newest 2026-12-07 at $47
+- **CGC 10**: 11 sales, newest 2026-09-10 at $40
+- **CGC 9**: 4 sales, newest 2026-09-06 at $22
+- **CGC 8.5**: 1 sale, newest 2026-01-04 at $8
+- **CGC 8**: 1 sale, newest 2026-07-01 at $20
+- **BGS 10**: 1 sale, newest 2026-06-19 at $150
+- **BGS 9.5**: 3 sales, newest 2026-10-22 at $49
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $12
+- **CGC Pristine 10**: 11 sales, newest 2026-11-30 at $104
 
 ## 2019 Pokémon Hidden Fates Reshiram GX #SV51/SV94 Shiny Vault Holo
 `reshiram-gx-hidden-fates-shiny-vault-sv51` · checked 2026-12-06 · eBay (3-year), Fanatics sales history

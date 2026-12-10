@@ -4823,3 +4823,5 @@ psyduck-japanese-the-town-on-no-map-20 | ONEREAD-DONE | 2026-12-11 | replaced 6 
 psyduck-legendary-collection-reverse-holo-88 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 167 from Alt; pop 42 grades
 pupitar-aquapolis-reverse-holo-56 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 14 from Alt; pop 23 grades
 pupitar-expedition-reverse-holo-90 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 29 from Alt; pop 19 grades
+quagsire-hidden-fates-shiny-vault-sv10 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 63 from Alt; pop 23 grades
+quilava-ex-unseen-forces-reverse-holo-45 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 45 from Alt; pop 26 grades
