@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 204443 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 204628 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35851,16 +35851,54 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $16,920
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #78 Reverse Holo
-`pikachu-ex-holon-phantoms-reverse-holo-78` · checked 2026-12-06 · Fanatics, eBay
+`pikachu-ex-holon-phantoms-reverse-holo-78` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/79b388ae-add0-431f-84a6-87e032b9021e/sold
 
-- **PSA 10**: 1 sale, newest 2024-02-02 at $320
-- **PSA 9**: 1 sale, newest 2026-03-15 at $475
-- **PSA 7**: 1 sale, newest 2026-11-30 at $468
+- **PSA 10**: 9 sales, newest 2026-12-03 at $39,900
+- **PSA 9**: 13 sales, newest 2026-12-04 at $2,125
+- **PSA 8**: 15 sales, newest 2026-12-06 at $1,104
+- **PSA 7**: 16 sales, newest 2026-11-29 at $468
+- **PSA 6**: 5 sales, newest 2026-10-09 at $699
+- **PSA 5**: 7 sales, newest 2026-11-18 at $300
+- **PSA 3**: 2 sales, newest 2026-03-22 at $50
+- **PSA 1**: 6 sales, newest 2026-09-21 at $125
+- **CGC 10**: 7 sales, newest 2026-10-18 at $4,560
+- **CGC 9.5**: 1 sale, newest 2026-11-05 at $1,261
+- **CGC 9**: 8 sales, newest 2026-11-08 at $930
+- **CGC 8.5**: 9 sales, newest 2026-11-28 at $600
+- **CGC 8**: 4 sales, newest 2026-11-19 at $303
+- **BGS 9.5**: 1 sale, newest 2026-11-05 at $4,680
+- **BGS 9**: 1 sale, newest 2026-04-02 at $480
+- **BGS 8**: 1 sale, newest 2026-09-27 at $355
+- **BGS 7**: 1 sale, newest 2026-10-19 at $787
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $168
+- **CGC 6**: 1 sale, newest 2026-01-24 at $25
+- **CGC 6.5**: 3 sales, newest 2026-11-11 at $375
+- **CGC Authentic**: 1 sale, newest 2026-11-22 at $203
+- **SGC 6**: 1 sale, newest 2026-10-17 at $213
+- **SGC 8**: 1 sale, newest 2026-09-09 at $161
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #79 Reverse Holo
-`pikachu-ex-holon-phantoms-reverse-holo-79` · checked 2026-12-06 · eBay
+`pikachu-ex-holon-phantoms-reverse-holo-79` · checked 2026-12-10 · eBay, https://alt.xyz/itm/c8e06f2f-fe5a-4454-9725-d11def88b34f/sold
 
-- **PSA 7**: 1 sale, newest 2025-10-26 at $114
+- **PSA 10**: 3 sales, newest 2026-10-22 at $108,000
+- **PSA 9**: 13 sales, newest 2026-11-23 at $2,225
+- **PSA 8**: 13 sales, newest 2026-11-28 at $970
+- **PSA 7**: 10 sales, newest 2026-12-02 at $750
+- **PSA 6**: 5 sales, newest 2026-10-09 at $500
+- **PSA 5**: 7 sales, newest 2026-11-15 at $222
+- **PSA 4**: 1 sale, newest 2026-09-03 at $141
+- **PSA 2**: 1 sale, newest 2026-12-05 at $140
+- **PSA 1**: 1 sale, newest 2026-11-16 at $200
+- **CGC 10**: 10 sales, newest 2026-10-27 at $2,850
+- **CGC 9**: 1 sale, newest 2026-06-07 at $539
+- **CGC 8.5**: 2 sales, newest 2026-04-05 at $288
+- **CGC 7**: 1 sale, newest 2026-10-02 at $285
+- **BGS 9.5**: 1 sale, newest 2026-11-17 at $1,535
+- **BGS 9**: 1 sale, newest 2026-11-22 at $1,519
+- **BGS 8.5**: 1 sale, newest 2026-08-30 at $407
+- **CGC 5.5**: 2 sales, newest 2026-10-30 at $225
+- **CGC Pristine 10**: 1 sale, newest 2026-09-26 at $24,000
+- **PSA 8.5**: 1 sale, newest 2026-09-19 at $878
 
 ## 2006 Pokémon EX Holon Phantoms Psyduck #81 Reverse Holo
 `psyduck-ex-holon-phantoms-reverse-holo-81` · checked 2026-12-06 · Fanatics, eBay

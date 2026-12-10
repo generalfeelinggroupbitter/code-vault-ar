@@ -4746,3 +4746,5 @@ pidgey-japanese-topsun-green-back-16 | ONEREAD-DONE | 2026-12-10 | replaced 1 sa
 pidgey-japanese-vending-series-1-16 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 34 from Alt; pop 14 grades
 pikachu-diamond-pearl-black-star-promo-dp16 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 38 from Alt; pop 28 grades
 pikachu-ex-emerald-reverse-holo-60 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 94 from Alt; pop 33 grades
+pikachu-ex-holon-phantoms-reverse-holo-78 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 113 from Alt; pop 34 grades
+pikachu-ex-holon-phantoms-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 74 from Alt; pop 29 grades
