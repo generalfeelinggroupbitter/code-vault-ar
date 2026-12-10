@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 218460 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 218545 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -369,9 +369,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-02-10 at $30
 
 ## 1995 Pokémon Japanese Topsun Blue Back Scyther #123
-`scyther-japanese-topsun-blue-back-123` · checked 2026-12-05 · -
+`scyther-japanese-topsun-blue-back-123` · checked 2026-12-11 · https://alt.xyz/itm/7195b446-2795-4e0b-a853-9ebc924331d4/sold
 
-- **PSA 8**: 1 sale, newest 2024-11-28 at $72
+- **PSA 10**: 3 sales, newest 2026-08-30 at $1,136
+- **PSA 9**: 6 sales, newest 2026-10-31 at $400
+- **PSA 8**: 9 sales, newest 2026-11-30 at $90
+- **PSA 7**: 3 sales, newest 2026-10-09 at $132
+- **PSA 6**: 1 sale, newest 2026-10-12 at $45
+- **PSA 5**: 1 sale, newest 2026-01-02 at $36
+- **PSA 1**: 1 sale, newest 2026-06-22 at $55
 
 ## 1995 Pokémon Japanese Topsun Blue Back Seaking #119
 `seaking-japanese-topsun-blue-back-119` · checked 2026-12-05 · -
@@ -35145,9 +35151,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-23 at $28
 
 ## 2005 Pokémon EX Unseen Forces Scyther #46 Reverse Holo
-`scyther-ex-unseen-forces-reverse-holo-46` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`scyther-ex-unseen-forces-reverse-holo-46` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/44565e78-bd25-425b-ba99-0a078ad325b9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $5,295
+- **PSA 10**: 5 sales, newest 2026-11-30 at $5,295
+- **PSA 9**: 16 sales, newest 2026-12-06 at $866
+- **PSA 8**: 16 sales, newest 2026-12-07 at $385
+- **PSA 7**: 8 sales, newest 2026-10-22 at $264
+- **PSA 6**: 5 sales, newest 2026-08-11 at $140
+- **PSA 5**: 2 sales, newest 2026-08-08 at $115
+- **PSA 4**: 2 sales, newest 2026-10-11 at $80
+- **PSA 1**: 1 sale, newest 2026-05-02 at $180
+- **CGC 10**: 2 sales, newest 2026-11-01 at $730
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $91
+- **CGC 9**: 3 sales, newest 2026-09-28 at $225
+- **CGC 8.5**: 1 sale, newest 2026-05-17 at $180
+- **CGC 8**: 2 sales, newest 2026-10-18 at $300
 
 ## 2005 Pokémon EX Unseen Forces Slowbro #13 Reverse Holo
 `slowbro-ex-unseen-forces-reverse-holo-13` · checked 2026-12-06 · Fanatics

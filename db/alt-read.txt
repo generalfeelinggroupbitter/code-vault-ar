@@ -4969,3 +4969,5 @@ scizor-neo-discovery-unlimited-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 5 
 scream-tail-sv-black-star-promo-065-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 98 from Alt; pop 24 grades
 scyther-aquapolis-reverse-holo-57 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 26 grades
 scyther-ex-ex-ruby-sapphire-holo-102 | ONEREAD-DONE | 2026-12-11 | replaced 26 sales of the last 12 months with 190 from Alt; pop 45 grades
+scyther-ex-unseen-forces-reverse-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 64 from Alt; pop 23 grades
+scyther-japanese-topsun-blue-back-123 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 23 from Alt; pop 9 grades
