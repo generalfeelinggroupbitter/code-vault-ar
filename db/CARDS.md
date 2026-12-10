@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 196516 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 196600 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11544,26 +11544,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-03 at $18
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Mew #151 Holo
-`mew-japanese-southern-islands-151-holo` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics, Goldin, Heritage
+`mew-japanese-southern-islands-151-holo` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, Goldin, Heritage, https://alt.xyz/itm/5f39f60b-55ed-407a-9445-1a12f06bb057/sold
 
-- **PSA 10**: 21 sales, newest 2026-11-26 at $13,988
-- **PSA 9**: 17 sales, newest 2026-11-30 at $1,290
-- **PSA 8**: 16 sales, newest 2026-12-02 at $385
-- **PSA 7**: 17 sales, newest 2026-11-26 at $305
-- **PSA 6**: 12 sales, newest 2026-11-19 at $345
-- **PSA 5**: 6 sales, newest 2026-10-16 at $240
-- **PSA 4**: 4 sales, newest 2026-11-19 at $171
-- PSA 3: *none found*
-- PSA 2: *none found*
-- **PSA 1**: 14 sales, newest 2026-10-16 at $330
-- **CGC 8.5**: 3 sales, newest 2026-11-30 at $240
-- **BGS 8**: 1 sale, newest 2026-11-22 at $608
-- **Raw**: 3 sales, newest 2026-12-01 at $55
-- **BGS 7.5**: 1 sale, newest 2026-11-02 at $234
-- **CGC 5**: 1 sale, newest 2026-11-23 at $106
+- **PSA 10**: 20 sales, newest 2026-11-26 at $13,988
+- **PSA 9**: 21 sales, newest 2026-12-07 at $1,101
+- **PSA 8**: 15 sales, newest 2026-12-08 at $345
+- **PSA 7**: 18 sales, newest 2026-12-09 at $280
+- **PSA 6**: 16 sales, newest 2026-12-07 at $193
+- **PSA 5**: 12 sales, newest 2026-12-09 at $170
+- **PSA 4**: 11 sales, newest 2026-11-19 at $171
+- **PSA 3**: 4 sales, newest 2026-10-16 at $200
+- **PSA 2**: 5 sales, newest 2026-09-26 at $125
+- **PSA 1**: 14 sales, newest 2026-12-06 at $150
+- **CGC 10**: 1 sale, newest 2026-10-25 at $3,480
+- **CGC 9**: 10 sales, newest 2026-11-08 at $456
+- **CGC 8.5**: 14 sales, newest 2026-11-29 at $240
+- **CGC 8**: 11 sales, newest 2026-10-28 at $600
+- **CGC 7**: 3 sales, newest 2026-11-15 at $198
+- **BGS 9.5**: 4 sales, newest 2026-09-27 at $7,930
+- **BGS 9**: 2 sales, newest 2026-10-08 at $1,480
+- **BGS 8.5**: 7 sales, newest 2026-11-06 at $436
+- **BGS 8**: 5 sales, newest 2026-11-22 at $608
+- **BGS 4**: 1 sale, newest 2026-07-29 at $123
+- **BGS 6.5**: 1 sale, newest 2026-11-01 at $265
+- **BGS 7.5**: 4 sales, newest 2026-11-01 at $234
+- **CGC 3**: 1 sale, newest 2026-10-21 at $200
+- **CGC 4**: 2 sales, newest 2026-08-16 at $79
+- **CGC 5**: 1 sale, newest 2026-11-22 at $106
+- **CGC 5.5**: 2 sales, newest 2026-09-13 at $110
 - **CGC 6**: 2 sales, newest 2026-12-02 at $226
-- **CGC 6.5**: 1 sale, newest 2026-11-22 at $156
+- **CGC 6.5**: 5 sales, newest 2026-11-22 at $156
+- **CGC 7.5**: 4 sales, newest 2026-08-09 at $204
+- **CGC Authentic**: 1 sale, newest 2026-07-26 at $86
+- **CGC Pristine 10**: 1 sale, newest 2026-11-13 at $8,767
 - **PSA 6.5**: 1 sale, newest 2026-09-23 at $256
+- **PSA 7.5**: 1 sale, newest 2026-10-11 at $500
+- **PSA Authentic**: 1 sale, newest 2026-10-11 at $900
+- **SGC 8.5**: 1 sale, newest 2026-05-23 at $425
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Onix #95
 `onix-japanese-southern-islands-95` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
@@ -38419,11 +38436,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-05-25 at $610
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Mew #182 1st Edition Holo
-`mew-japanese-diamond-pearl-shining-darkness-1st-edition-holo-182` · checked 2026-12-08 · -
+`mew-japanese-diamond-pearl-shining-darkness-1st-edition-holo-182` · checked 2026-12-10 · https://alt.xyz/itm/60b7efd6-9ea6-45f8-98a7-01a189853a27/sold
 
-- **PSA 10**: 27 sales, newest 2026-12-06 at $3,001
-- **PSA 9**: 28 sales, newest 2026-12-06 at $577
+- **PSA 10**: 13 sales, newest 2026-12-06 at $3,001
+- **PSA 9**: 16 sales, newest 2026-12-06 at $577
 - **PSA 8**: 2 sales, newest 2026-11-26 at $189
+- **PSA 7**: 3 sales, newest 2026-11-05 at $176
+- **PSA 6**: 2 sales, newest 2026-12-02 at $170
+- **PSA 4**: 1 sale, newest 2026-03-11 at $69
+- **PSA 3**: 1 sale, newest 2026-09-19 at $56
+- **PSA 1**: 1 sale, newest 2026-08-04 at $200
 - **BGS 9.5**: 1 sale, newest 2026-03-02 at $850
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Mew #182 Holo

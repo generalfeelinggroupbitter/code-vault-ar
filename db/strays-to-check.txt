@@ -236,3 +236,4 @@ mew-ar-japanese-vstar-universe-183 | SGC 10 | $5 | 2026-07-05 | Alt-reported PWC
 mew-ex-legend-maker-holo-10 | PSA 5 | $31 | 2025-12-14 | Alt-reported eBay (auction) | grade median $168 | OPEN
 mew-expedition-holo-19 | PSA 10 | $480 | 2026-03-28 | Alt-reported eBay (best offer) | grade median $148,446 | OPEN
 mew-expedition-holo-19 | PSA 8.5 | $988 | 2026-02-18 | Alt-reported eBay (auction) | grade median $6,074 | OPEN
+mew-japanese-southern-islands-151-holo | CGC 6.5 | $32 | 2025-12-18 | Alt-reported eBay (auction) | grade median $156 | OPEN
