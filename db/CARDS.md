@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 215605 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 215633 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40431,9 +40431,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-04-26 at $153
 
 ## 2007 Pokémon EX Power Keepers Sableye #22 Reverse Holo
-`sableye-ex-power-keepers-reverse-holo-22` · checked 2026-12-08 · eBay
+`sableye-ex-power-keepers-reverse-holo-22` · checked 2026-12-11 · eBay, https://alt.xyz/itm/56a52c81-c8b0-4e70-8e8c-aecd16226a54/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-04 at $1,000
+- **PSA 10**: 2 sales, newest 2026-10-15 at $12,863
+- **PSA 9**: 10 sales, newest 2026-11-18 at $455
+- **PSA 8**: 5 sales, newest 2026-11-22 at $151
+- **PSA 7**: 2 sales, newest 2026-06-14 at $25
+- **PSA 1**: 1 sale, newest 2026-08-16 at $130
+- **CGC 10**: 1 sale, newest 2026-02-26 at $225
+- **CGC 9.5**: 1 sale, newest 2025-12-14 at $32
+- **CGC 9**: 2 sales, newest 2026-09-27 at $150
+- **CGC 8.5**: 3 sales, newest 2026-12-04 at $59
+- **CGC 7**: 1 sale, newest 2026-05-19 at $26
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $1,320
 
 ## 2007 Pokémon EX Power Keepers Salamence ex #96 Holo
 `salamence-ex-ex-power-keepers-holo-96` · checked 2026-12-08 · Heritage, Fanatics
@@ -42197,13 +42207,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-01 at $86
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Sableye #48 Reverse Holo
-`sableye-stormfront-reverse-holo-48` · checked 2026-12-08 · -
+`sableye-stormfront-reverse-holo-48` · checked 2026-12-11 · https://alt.xyz/itm/02450b0b-4c52-40a7-8b93-a901049c163e/sold
 
 - **PSA 9**: 2 sales, newest 2026-11-19 at $967
 - **PSA 8**: 3 sales, newest 2026-11-07 at $100
+- **PSA 7**: 2 sales, newest 2026-11-22 at $63
 - **CGC 10**: 1 sale, newest 2026-09-14 at $78
 - **CGC 9**: 2 sales, newest 2026-10-11 at $106
-- **CGC 8.5**: 1 sale, newest 2026-10-18 at $70
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Salamence #24 Reverse Holo
 `salamence-stormfront-reverse-holo-24` · checked 2026-12-08 · -
