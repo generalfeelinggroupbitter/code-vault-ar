@@ -4218,3 +4218,5 @@ grimer-japanese-vending-series-2-88 | ONEREAD-DONE | 2026-12-10 | replaced 15 sa
 growlithe-skyridge-reverse-holo-62 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 38 from Alt; pop 21 grades
 grumpig-ex-emerald-reverse-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 10 from Alt; pop 10 grades
 gyarados-ex-holon-phantoms-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 195 from Alt; pop 43 grades
+gyarados-ex-holon-phantoms-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 164 from Alt; pop 37 grades
+gyarados-japanese-mysterious-mountains-1st-edition-holo-28 | ONEREAD-DONE | 2026-12-10 | replaced 64 sales of the last 12 months with 60 from Alt; pop 34 grades

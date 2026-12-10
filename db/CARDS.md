@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 174774 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 174931 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22112,17 +22112,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-27 at $400
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gyarados #028 Holo 1st Edition
-`gyarados-japanese-mysterious-mountains-1st-edition-holo-28` · checked 2026-12-08 · Fanatics Collect, eBay (3-year)
+`gyarados-japanese-mysterious-mountains-1st-edition-holo-28` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/7c05a0c4-ac3c-4790-a55c-40df5df35097/sold
 
-- **PSA 10**: 37 sales, newest 2026-12-06 at $6,190
+- **PSA 10**: 14 sales, newest 2026-12-06 at $6,190
 - **PSA 9**: 14 sales, newest 2026-11-24 at $2,176
 - **PSA 8**: 7 sales, newest 2026-11-29 at $1,140
+- **PSA 7**: 8 sales, newest 2026-11-16 at $1,050
+- **PSA 6**: 4 sales, newest 2026-02-28 at $475
+- **PSA 5**: 1 sale, newest 2026-10-25 at $732
 - **PSA 4**: 2 sales, newest 2026-11-26 at $532
+- **PSA 1**: 3 sales, newest 2026-08-28 at $749
 - **CGC 9.5**: 1 sale, newest 2025-12-09 at $931
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $870
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $870
 - **CGC 8**: 1 sale, newest 2026-08-29 at $818
 - **BGS 9**: 1 sale, newest 2026-08-23 at $1,285
 - **BGS 8**: 1 sale, newest 2026-10-29 at $930
+- **BGS 7.5**: 2 sales, newest 2026-07-15 at $635
+- **CGC 5**: 1 sale, newest 2026-01-09 at $300
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo (Unlimited)
 `houndoom-japanese-mysterious-mountains-holo-70` · checked 2026-12-08 · eBay (3-year)
@@ -31591,10 +31597,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-05-29 at $240
 
 ## 2006 Pokémon EX Holon Phantoms Gyarados #8 Reverse Holo
-`gyarados-ex-holon-phantoms-reverse-holo-8` · checked 2026-12-07 · Fanatics, eBay
+`gyarados-ex-holon-phantoms-reverse-holo-8` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/00ab6ab5-2f00-46db-aff9-09ff591a4016/sold
 
-- **PSA 8**: 1 sale, newest 2026-02-09 at $740
-- **PSA 7**: 2 sales, newest 2026-11-30 at $1,170
+- **PSA 10**: 9 sales, newest 2026-11-01 at $26,400
+- **PSA 9**: 12 sales, newest 2026-12-06 at $3,550
+- **PSA 8**: 16 sales, newest 2026-12-08 at $1,760
+- **PSA 7**: 12 sales, newest 2026-12-07 at $1,075
+- **PSA 6**: 13 sales, newest 2026-12-06 at $600
+- **PSA 5**: 6 sales, newest 2026-12-08 at $500
+- **PSA 4**: 2 sales, newest 2026-10-12 at $500
+- **PSA 3**: 6 sales, newest 2026-12-06 at $273
+- **PSA 2**: 4 sales, newest 2026-11-01 at $320
+- **PSA 1**: 15 sales, newest 2026-12-08 at $400
+- **CGC 10**: 12 sales, newest 2026-11-01 at $5,400
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $2,500
+- **CGC 9**: 10 sales, newest 2026-11-22 at $2,025
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $1,440
+- **CGC 8**: 7 sales, newest 2026-10-07 at $1,500
+- **CGC 7**: 1 sale, newest 2026-05-17 at $500
+- **BGS 9.5**: 3 sales, newest 2026-11-27 at $5,200
+- **BGS 9**: 12 sales, newest 2026-11-25 at $3,383
+- **BGS 8.5**: 4 sales, newest 2026-12-06 at $1,029
+- **BGS 7**: 1 sale, newest 2026-09-06 at $559
+- **CGC 3**: 1 sale, newest 2026-02-14 at $122
+- **CGC 4.5**: 1 sale, newest 2026-08-30 at $222
+- **CGC 5.5**: 3 sales, newest 2026-11-15 at $492
+- **CGC 6**: 3 sales, newest 2026-11-17 at $500
+- **CGC 6.5**: 4 sales, newest 2026-11-12 at $360
+- **CGC 7.5**: 1 sale, newest 2026-10-13 at $985
+- **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $13,420
+- **PSA 8.5**: 1 sale, newest 2026-08-31 at $1,370
 
 ## 2006 Pokémon EX Holon Phantoms Horsea #66 Reverse Holo
 `horsea-ex-holon-phantoms-reverse-holo-66` · checked 2026-12-06 · eBay
