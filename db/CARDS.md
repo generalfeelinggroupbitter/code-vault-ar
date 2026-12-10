@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 219161 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 219222 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -393,9 +393,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-03-20 at $32
 
 ## 1995 Pokémon Japanese Topsun Blue Back Shellder #90
-`shellder-japanese-topsun-blue-back-90` · checked 2026-12-05 · -
+`shellder-japanese-topsun-blue-back-90` · checked 2026-12-11 · https://alt.xyz/itm/251b34df-9d00-4ff5-892e-2793462ba758/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-04 at $92
+- **PSA 10**: 1 sale, newest 2026-08-09 at $1,037
+- **PSA 9**: 3 sales, newest 2026-12-04 at $92
+- **PSA 8**: 6 sales, newest 2026-10-24 at $28
+- **PSA 7**: 1 sale, newest 2026-11-09 at $37
+- **CGC 10**: 3 sales, newest 2026-09-20 at $427
+- **CGC 8.5**: 2 sales, newest 2026-10-12 at $69
+- **CGC 7**: 1 sale, newest 2026-11-15 at $20
 
 ## 1995 Pokémon Japanese Topsun Blue Back Slowbro #80
 `slowbro-japanese-topsun-blue-back-80` · checked 2026-12-05 · -
@@ -7189,11 +7195,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-05 at $126
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Shellder #90
-`shellder-japanese-vending-series-2-90` · checked 2026-12-04 · eBay, eBay (3-year)
+`shellder-japanese-vending-series-2-90` · checked 2026-12-11 · eBay, eBay (3-year), https://alt.xyz/itm/477d44d6-a8e7-42f8-9c95-caeb968e60fe/sold
 
-- **PSA 10**: 10 sales, newest 2026-10-01 at $1,200
-- **PSA 9**: 2 sales, newest 2026-10-18 at $242
-- **PSA 8**: 5 sales, newest 2026-11-29 at $86
+- **PSA 10**: 16 sales, newest 2026-11-07 at $1,186
+- **PSA 9**: 16 sales, newest 2026-12-07 at $149
+- **PSA 8**: 6 sales, newest 2026-11-29 at $86
+- **PSA 4**: 2 sales, newest 2026-10-27 at $35
+- **CGC 10**: 5 sales, newest 2026-11-16 at $249
+- **CGC 9**: 2 sales, newest 2026-09-13 at $93
+- **CGC 8**: 1 sale, newest 2026-11-22 at $52
+- **CGC 4**: 1 sale, newest 2026-08-02 at $8
+- **CGC 4.5**: 1 sale, newest 2026-12-07 at $17
+- **CGC 5**: 2 sales, newest 2026-12-01 at $32
+- **CGC 5.5**: 2 sales, newest 2026-12-01 at $27
+- **CGC 6**: 2 sales, newest 2026-12-07 at $23
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $30
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $13
+- **CGC Pristine 10**: 3 sales, newest 2026-09-30 at $675
+- **SGC 10**: 1 sale, newest 2026-11-17 at $270
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Tangela #114
 `tangela-japanese-vending-series-2-114` · checked 2026-12-04 · eBay (3-year), Fanatics Collect

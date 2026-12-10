@@ -4995,3 +4995,5 @@ shelgon-ex-delta-species-reverse-holo-53 | ONEREAD-DONE | 2026-12-11 | replaced 
 shelgon-ex-delta-species-reverse-holo-54 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 21 grades
 shelgon-ex-power-keepers-reverse-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 19 grades
 shellder-expedition-reverse-holo-129 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 35 from Alt; pop 21 grades
+shellder-japanese-topsun-blue-back-90 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 17 from Alt; pop 22 grades
+shellder-japanese-vending-series-2-90 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 62 from Alt; pop 25 grades
