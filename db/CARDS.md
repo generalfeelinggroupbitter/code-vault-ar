@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 218817 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 218836 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22653,9 +22653,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $1,724
 
 ## 2002 Pokémon Aquapolis Reverse Holo Sentret #107/165
-`sentret-aquapolis-reverse-holo-107` · checked 2026-12-04 · Fanatics
+`sentret-aquapolis-reverse-holo-107` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/226e735a-bb77-4ec7-acfe-66f98a098fb8/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $62
+- **PSA 10**: 2 sales, newest 2026-09-20 at $3,840
+- **PSA 9**: 5 sales, newest 2026-10-02 at $302
+- **PSA 8**: 3 sales, newest 2026-12-01 at $120
+- **CGC 10**: 1 sale, newest 2026-02-22 at $96
+- **CGC 9**: 3 sales, newest 2026-10-08 at $250
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $62
+- **CGC 8**: 3 sales, newest 2026-10-29 at $90
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $46
 
 ## 2002 Pokémon Aquapolis Reverse Holo Slowking #34/165
 `slowking-aquapolis-reverse-holo-34` · checked 2026-12-04 · Fanatics
