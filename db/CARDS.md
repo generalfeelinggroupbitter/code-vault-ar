@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 229489 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 229604 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32208,16 +32208,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2022-11-10 at $264
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Aqua's Walrein #6 Holo
-`team-aquas-walrein-ex-team-magma-vs-team-aqua-holo-6` · checked 2026-12-06 · eBay
+`team-aquas-walrein-ex-team-magma-vs-team-aqua-holo-6` · checked 2026-12-11 · eBay, https://alt.xyz/itm/37976dad-5a3f-49e8-a81b-47b7864235db/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-09 at $191
-- **CGC 9.5**: 1 sale, newest 2023-01-18 at $109
+- **PSA 10**: 10 sales, newest 2026-12-03 at $1,680
+- **PSA 9**: 15 sales, newest 2026-11-12 at $197
+- **PSA 8**: 15 sales, newest 2026-11-01 at $152
+- **PSA 7**: 6 sales, newest 2026-11-18 at $50
+- **PSA 6**: 5 sales, newest 2026-09-26 at $22
+- **PSA 5**: 1 sale, newest 2026-04-20 at $30
+- **PSA 3**: 3 sales, newest 2026-12-07 at $25
+- **PSA 1**: 1 sale, newest 2026-12-06 at $47
+- **CGC 10**: 6 sales, newest 2026-10-14 at $350
+- **CGC 9.5**: 5 sales, newest 2026-12-08 at $88
+- **CGC 9**: 14 sales, newest 2026-10-11 at $53
+- **CGC 8.5**: 2 sales, newest 2026-11-18 at $61
+- **CGC 8**: 5 sales, newest 2026-10-26 at $39
+- **BGS 9.5**: 1 sale, newest 2026-10-11 at $384
+- **BGS 9**: 1 sale, newest 2026-03-15 at $47
+- **CGC 2**: 2 sales, newest 2026-10-13 at $13
+- **CGC 3**: 1 sale, newest 2026-06-12 at $19
+- **CGC 3.5**: 2 sales, newest 2026-09-11 at $10
+- **CGC 5**: 1 sale, newest 2026-07-11 at $15
+- **CGC 5.5**: 3 sales, newest 2026-10-11 at $17
+- **CGC 6**: 2 sales, newest 2026-11-22 at $23
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $20
+- **CGC 7.5**: 3 sales, newest 2026-10-04 at $37
+- **CGC Authentic**: 4 sales, newest 2026-11-29 at $7
+- **PSA 8.5**: 1 sale, newest 2026-11-07 at $108
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Aggron #7 Holo
-`team-magmas-aggron-ex-team-magma-vs-team-aqua-holo-7` · checked 2026-12-06 · eBay
+`team-magmas-aggron-ex-team-magma-vs-team-aqua-holo-7` · checked 2026-12-11 · eBay, https://alt.xyz/itm/fbbc7500-f502-4b93-8710-ad3ca4ef0e42/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-20 at $65
-- **CGC 9**: 1 sale, newest 2026-11-30 at $106
+- **PSA 10**: 1 sale, newest 2026-04-24 at $1,650
+- **PSA 9**: 4 sales, newest 2026-12-08 at $135
+- **PSA 8**: 2 sales, newest 2026-08-17 at $59
+- **PSA 7**: 2 sales, newest 2026-04-11 at $40
+- **PSA 1**: 1 sale, newest 2026-06-22 at $50
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Claydol #33 Reverse Holo
 `team-magmas-claydol-ex-team-magma-vs-team-aqua-reverse-holo-33` · checked 2026-12-06 · eBay
