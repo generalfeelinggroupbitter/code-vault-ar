@@ -4684,3 +4684,5 @@ ninetales-expedition-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 1 sa
 ninetales-japanese-topsun-blue-back-38 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 10 from Alt; pop 10 grades
 ninetales-japanese-wind-from-the-sea-1st-edition-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 19 sales of the last 12 months with 42 from Alt; pop 25 grades
 ninetales-obsidian-flames-illustration-rare-199 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 179 from Alt; pop 34 grades
+noivern-gx-hidden-fates-shiny-vault-sv78 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 52 from Alt; pop 25 grades
+numel-ex-crystal-guardians-reverse-holo-59 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 42 from Alt; pop 29 grades
