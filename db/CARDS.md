@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228668 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228747 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46755,17 +46755,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-12-03 at $357
 
 ## 2021 Pokémon Japanese Eevee Heroes Sylveon V #083/069 Alt Art
-`sylveon-v-japanese-eevee-heroes-alt-art-083` · checked 2026-12-07 · -
+`sylveon-v-japanese-eevee-heroes-alt-art-083` · checked 2026-12-11 · https://alt.xyz/itm/0d7b4e32-ea73-42bc-bce0-c016262a2ce2/sold
 
-- **PSA 10**: 36 sales, newest 2026-12-04 at $171
-- **PSA 9**: 1 sale, newest 2024-07-21 at $65
-- **CGC 9**: 1 sale, newest 2026-01-30 at $90
+- **PSA 10**: 40 sales, newest 2026-12-06 at $215
+- **PSA 9**: 17 sales, newest 2026-11-19 at $87
+- **PSA 8**: 3 sales, newest 2026-09-16 at $79
+- **CGC 10**: 11 sales, newest 2026-12-06 at $130
+- **CGC 9**: 3 sales, newest 2026-11-10 at $62
+- **CGC 8.5**: 1 sale, newest 2026-03-01 at $79
+- **BGS 10**: 1 sale, newest 2026-02-19 at $235
+- **BGS 9.5**: 2 sales, newest 2026-10-31 at $167
+- **BGS 9**: 1 sale, newest 2025-12-31 at $82
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $65
+- **CGC Pristine 10**: 8 sales, newest 2026-06-26 at $700
 
 ## 2021 Pokémon Japanese Eevee Heroes Sylveon VMAX #093/069 HR
-`sylveon-vmax-japanese-eevee-heroes-093` · checked 2026-12-07 · -
+`sylveon-vmax-japanese-eevee-heroes-093` · checked 2026-12-11 · https://alt.xyz/itm/b3023b46-60bc-4eb1-b958-182d0ee5da68/sold
 
-- **PSA 10**: 35 sales, newest 2026-11-20 at $1,155
-- **PSA 9**: 5 sales, newest 2025-12-18 at $460
+- **PSA 10**: 40 sales, newest 2026-11-29 at $1,177
+- **PSA 9**: 10 sales, newest 2026-11-04 at $450
+- **CGC 10**: 3 sales, newest 2026-03-06 at $980
+- **BGS 10**: 7 sales, newest 2026-11-08 at $860
+- **BGS 9.5**: 1 sale, newest 2026-03-11 at $825
+- **BGS Black Label 10**: 1 sale, newest 2026-04-12 at $7,200
+- **CGC Pristine 10**: 7 sales, newest 2026-08-17 at $1,300
 
 ## 2021 Pokémon Japanese Eevee Heroes Umbreon V #085/069 Alt Art
 `umbreon-v-japanese-eevee-heroes-alt-art-085` · checked 2026-12-07 · -

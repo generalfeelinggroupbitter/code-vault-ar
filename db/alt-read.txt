@@ -5144,3 +5144,5 @@ swellow-ex-delta-species-reverse-holo-32 | ONEREAD-DONE | 2026-12-11 | replaced 
 sylveon-ex-sar-japanese-terastal-festival-212 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 139 from Alt; pop 31 grades
 sylveon-gx-hidden-fates-shiny-vault-sv76 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 111 from Alt; pop 31 grades
 sylveon-sv-black-star-promo-172-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 114 from Alt; pop 22 grades
+sylveon-v-japanese-eevee-heroes-alt-art-083 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 60 from Alt; pop 25 grades
+sylveon-vmax-japanese-eevee-heroes-093 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 41 from Alt; pop 23 grades
