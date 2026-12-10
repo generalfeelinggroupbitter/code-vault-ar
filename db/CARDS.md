@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 194980 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 195016 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28491,10 +28491,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $13
 
 ## 2004 Pokémon EX Hidden Legends Metagross #11 Holo
-`metagross-ex-hidden-legends-holo-11` · checked 2026-12-06 · Alt, eBay
+`metagross-ex-hidden-legends-holo-11` · checked 2026-12-10 · Alt, eBay, https://alt.xyz/itm/f5b0b799-1930-434d-aefa-c51c3424073a/sold
 
-- **PSA 10**: 3 sales, newest 2026-07-20 at $1,300
+- **PSA 10**: 1 sale, newest 2024-01-17 at $183
+- **PSA 9**: 10 sales, newest 2026-12-03 at $405
+- **PSA 8**: 7 sales, newest 2026-12-06 at $154
 - **PSA 7**: 1 sale, newest 2026-12-04 at $70
+- **PSA 6**: 2 sales, newest 2026-05-31 at $54
+- **CGC 10**: 8 sales, newest 2026-09-25 at $449
+- **CGC 9.5**: 1 sale, newest 2026-10-15 at $209
+- **CGC 9**: 3 sales, newest 2026-10-02 at $150
+- **CGC 8.5**: 1 sale, newest 2026-02-22 at $41
+- **CGC 8**: 1 sale, newest 2026-07-05 at $46
+- **CGC 7**: 1 sale, newest 2026-10-19 at $72
+- **BGS 9**: 2 sales, newest 2026-10-18 at $219
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $10
 
 ## 2004 Pokémon EX Hidden Legends Metagross #11 Reverse Holo
 `metagross-ex-hidden-legends-reverse-holo-11` · checked 2026-12-06 · eBay
@@ -39322,9 +39333,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 7 sales, newest 2026-11-19 at $130
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Metagross #434 Holo
-`metagross-japanese-diamond-pearl-temple-of-anger-holo-434` · checked 2026-12-08 · -
+`metagross-japanese-diamond-pearl-temple-of-anger-holo-434` · checked 2026-12-10 · https://alt.xyz/itm/42391572-b516-4d31-8f69-a641dec45275/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-13 at $660
+- **PSA 10**: 4 sales, newest 2026-10-13 at $660
+- **PSA 8**: 1 sale, newest 2026-04-24 at $52
+- **PSA 7**: 1 sale, newest 2026-08-16 at $18
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Porygon-Z Lv.X 1st Edition Holo
 `porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
