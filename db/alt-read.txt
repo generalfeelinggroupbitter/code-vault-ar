@@ -4327,3 +4327,5 @@ jolteon-ex-unseen-forces-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales o
 jolteon-ex-unseen-forces-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 81 from Alt; pop 29 grades
 jolteon-gold-star-ex-power-keepers-holo-101 | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 202 from Alt; pop 52 grades
 jolteon-japanese-diamond-pearl-dawn-dash-holo-162 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 6 from Alt; pop 5 grades
+jolteon-japanese-split-earth-1st-edition-holo-37 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 41 from Alt; pop 27 grades
+jolteon-skyridge-holo-h12 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 107 from Alt; pop 37 grades

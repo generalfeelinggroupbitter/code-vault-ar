@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 180676 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 180816 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22745,9 +22745,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Gem Mint 10**: 1 sale, newest 2025-05-05 at $1,740
 
 ## 2002 Pokémon Japanese Split Earth Jolteon #037 Holo 1st Edition
-`jolteon-japanese-split-earth-1st-edition-holo-37` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`jolteon-japanese-split-earth-1st-edition-holo-37` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/8061ffe7-2d28-4b7d-8d63-d37cc7c9f1df/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-22 at $2,000
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,375
+- **PSA 9**: 10 sales, newest 2026-11-22 at $495
+- **PSA 8**: 5 sales, newest 2026-10-09 at $320
+- **PSA 6**: 1 sale, newest 2026-07-26 at $123
+- **CGC 10**: 2 sales, newest 2026-10-18 at $911
+- **CGC 9**: 2 sales, newest 2026-10-03 at $250
+- **CGC 8**: 1 sale, newest 2026-11-04 at $255
+- **BGS 8.5**: 1 sale, newest 2026-06-06 at $150
+- **CGC 4.5**: 1 sale, newest 2026-07-18 at $107
+- **CGC 7.5**: 1 sale, newest 2026-05-10 at $135
+- **PSA Authentic**: 1 sale, newest 2026-07-23 at $490
 
 ## 2002 Pokémon Japanese Split Earth Kabutops #058 Holo 1st Edition
 `kabutops-japanese-split-earth-1st-edition-holo-58` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
@@ -25532,13 +25542,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 6 sales, newest 2026-10-15 at $5,880
 
 ## 2002 Pokémon Skyridge Holo Jolteon #H12/165
-`jolteon-skyridge-holo-h12` · checked 2026-12-04 · Fanatics, Goldin
+`jolteon-skyridge-holo-h12` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/8523a527-52ee-496b-b3fd-3fc45b5b2ca5/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $4,880
-- **PSA 9**: 1 sale, newest 2026-03-02 at $637
-- **PSA 8**: 1 sale, newest 2026-11-16 at $156
-- **PSA 6**: 1 sale, newest 2024-02-02 at $94
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $2,566
+- **PSA 10**: 18 sales, newest 2026-12-06 at $3,827
+- **PSA 9**: 16 sales, newest 2026-12-03 at $886
+- **PSA 8**: 15 sales, newest 2026-11-29 at $810
+- **PSA 7**: 8 sales, newest 2026-11-09 at $800
+- **PSA 6**: 4 sales, newest 2026-10-28 at $412
+- **PSA 5**: 2 sales, newest 2026-10-22 at $386
+- **PSA 4**: 2 sales, newest 2026-02-21 at $285
+- **PSA 3**: 2 sales, newest 2026-12-05 at $300
+- **PSA 2**: 2 sales, newest 2026-07-15 at $250
+- **PSA 1**: 5 sales, newest 2026-11-21 at $475
+- **CGC 10**: 9 sales, newest 2026-10-01 at $1,999
+- **CGC 9**: 6 sales, newest 2026-10-11 at $990
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $576
+- **CGC 8**: 1 sale, newest 2026-11-10 at $452
+- **CGC 7**: 1 sale, newest 2026-11-19 at $455
+- **BGS 9.5**: 1 sale, newest 2026-11-11 at $940
+- **BGS 9**: 2 sales, newest 2026-12-06 at $585
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $566
+- **CGC 5.5**: 3 sales, newest 2026-12-05 at $400
+- **CGC 7.5**: 2 sales, newest 2026-08-05 at $365
+- **CGC Pristine 10**: 7 sales, newest 2026-11-05 at $4,556
 
 ## 2002 Pokémon Skyridge Holo Kabutops #H13/165
 `kabutops-skyridge-holo-h13` · checked 2026-12-04 · Fanatics, Goldin
