@@ -5158,3 +5158,5 @@ tauros-ex-crystal-guardians-reverse-holo-12 | ONEREAD-DONE | 2026-12-11 | replac
 tauros-expedition-reverse-holo-133 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 24 grades
 tauros-japanese-vending-series-3-128 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 86 from Alt; pop 32 grades
 tauros-legendary-collection-reverse-holo-65 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 111 from Alt; pop 35 grades
+team-aquas-cacturne-ex-team-magma-vs-team-aqua-holo-1 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 71 from Alt; pop 25 grades
+team-aquas-cacturne-ex-team-magma-vs-team-aqua-reverse-holo-1 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 16 from Alt; pop 20 grades
