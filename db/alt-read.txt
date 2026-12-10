@@ -4385,3 +4385,14 @@ kirlia-ex-ruby-sapphire-reverse-holo-34 | ONEREAD-DONE | 2026-12-10 | replaced 0
 koffing-japanese-topsun-green-back-109 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 12 from Alt; pop 16 grades
 koffing-japanese-vending-series-2-109 | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 34 from Alt; pop 11 grades
 koga-s-beedrill-japanese-challenge-from-the-darkness-15-holo | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 138 from Alt; pop 44 grades
+jolteon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-162 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+jolteon-japanese-topsun-green-back-135 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+kabuto-japanese-topsun-blue-back-140 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+kabutops-ex-holon-phantoms-reverse-holo-9 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+kadabra-japanese-topsun-blue-back-64 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+kangaskhan-ex-firered-leafgreen-holo-6 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+kangaskhan-ex-firered-leafgreen-reverse-holo-6 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Kangaskhan #6 / 2004 Pokemon Ex Fire Red and Leaf Green Holo Kangaskhan #6 / 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Kangaskhan #6
+karen-s-rapidash-japanese-vs-series-1st-edition-holo-87 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+karen-s-tyranitar-japanese-vs-series-holo-90 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+kingdra-japanese-wind-from-the-sea-holo-42 | MACHINE-FAIL | 2026-12-10 | no sales in the last 12 months on https://alt.xyz/itm/bf6124f0-9cae-4d5e-a146-72037cba97ec/sold
+koffing-ex-delta-species-reverse-holo-72 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
