@@ -4428,3 +4428,5 @@ latias-ex-holon-phantoms-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales 
 latias-ex-holon-phantoms-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 82 from Alt; pop 35 grades
 latias-ex-holon-phantoms-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 63 from Alt; pop 32 grades
 latios-ex-delta-species-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 130 from Alt; pop 37 grades
+latios-ex-delta-species-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 117 from Alt; pop 37 grades
+latios-ex-ex-dragon-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 227 from Alt; pop 46 grades

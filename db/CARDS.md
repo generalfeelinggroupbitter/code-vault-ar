@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 186781 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 187117 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26749,12 +26749,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-10-08 at $2,292
 
 ## 2003 Pokémon EX Dragon Latios ex #94 Holo
-`latios-ex-ex-dragon-holo-94` · checked 2026-12-05 · -
+`latios-ex-ex-dragon-holo-94` · checked 2026-12-10 · https://alt.xyz/itm/533b7665-3341-47da-b10a-80e134d8ac2d/sold
 
-- **PSA 10**: 1 sale, newest 2026-01-29 at $5,000
-- **PSA 8**: 1 sale, newest 2026-02-19 at $400
-- **PSA 7**: 2 sales, newest 2026-12-04 at $1,300
-- **CGC 5**: 1 sale, newest 2026-12-02 at $156
+- **PSA 10**: 13 sales, newest 2026-11-19 at $26,404
+- **PSA 9**: 14 sales, newest 2026-12-06 at $1,575
+- **PSA 8**: 16 sales, newest 2026-12-08 at $1,100
+- **PSA 7**: 16 sales, newest 2026-12-07 at $721
+- **PSA 6**: 14 sales, newest 2026-11-15 at $443
+- **PSA 5**: 15 sales, newest 2026-12-03 at $425
+- **PSA 4**: 8 sales, newest 2026-12-02 at $300
+- **PSA 3**: 5 sales, newest 2026-09-11 at $190
+- **PSA 2**: 11 sales, newest 2026-11-22 at $215
+- **PSA 1**: 15 sales, newest 2026-11-11 at $275
+- **CGC 10**: 15 sales, newest 2026-11-02 at $3,050
+- **CGC 9.5**: 4 sales, newest 2026-11-14 at $1,099
+- **CGC 9**: 15 sales, newest 2026-11-29 at $690
+- **CGC 8.5**: 14 sales, newest 2026-11-05 at $785
+- **CGC 8**: 5 sales, newest 2026-10-20 at $800
+- **CGC 7**: 7 sales, newest 2026-10-18 at $510
+- **BGS 9.5**: 2 sales, newest 2026-10-25 at $2,640
+- **BGS 9**: 5 sales, newest 2026-11-15 at $1,111
+- **BGS 8.5**: 3 sales, newest 2026-10-19 at $2,241
+- **BGS 4.5**: 1 sale, newest 2026-08-30 at $207
+- **BGS 5**: 2 sales, newest 2026-12-06 at $219
+- **BGS 7**: 1 sale, newest 2026-01-29 at $163
+- **CGC 1.5**: 1 sale, newest 2026-10-14 at $250
+- **CGC 2**: 1 sale, newest 2026-10-05 at $99
+- **CGC 3.5**: 1 sale, newest 2026-10-05 at $200
+- **CGC 4.5**: 1 sale, newest 2026-10-06 at $300
+- **CGC 5**: 2 sales, newest 2026-12-02 at $156
+- **CGC 5.5**: 1 sale, newest 2026-11-10 at $299
+- **CGC 6**: 1 sale, newest 2026-08-23 at $273
+- **CGC 6.5**: 2 sales, newest 2026-12-08 at $350
+- **CGC 7.5**: 4 sales, newest 2026-11-07 at $530
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $3,000
+- **CGC Pristine 10**: 9 sales, newest 2026-11-15 at $9,900
+- **PSA 8.5**: 1 sale, newest 2026-07-08 at $669
+- **PSA Authentic**: 2 sales, newest 2026-07-30 at $62
 
 ## 2003 Pokémon EX Dragon Magcargo ex #95 Holo
 `magcargo-ex-ex-dragon-holo-95` · checked 2026-12-05 · -
@@ -29822,12 +29853,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $49
 
 ## 2005 Pokémon EX Delta Species Latios #9 Reverse Holo
-`latios-ex-delta-species-reverse-holo-9` · checked 2026-12-06 · eBay
+`latios-ex-delta-species-reverse-holo-9` · checked 2026-12-10 · eBay, https://alt.xyz/itm/5ec42395-4a1d-4132-a825-f9d6573bbaf0/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $7,500
-- **PSA 9**: 2 sales, newest 2026-02-25 at $750
-- **PSA 5**: 1 sale, newest 2026-11-30 at $252
-- **CGC 10**: 1 sale, newest 2026-11-02 at $1,800
+- **PSA 10**: 13 sales, newest 2026-11-25 at $11,000
+- **PSA 9**: 15 sales, newest 2026-11-21 at $1,206
+- **PSA 8**: 16 sales, newest 2026-11-28 at $863
+- **PSA 7**: 15 sales, newest 2026-12-07 at $500
+- **PSA 6**: 3 sales, newest 2026-11-16 at $550
+- **PSA 5**: 5 sales, newest 2026-11-29 at $252
+- **PSA 4**: 2 sales, newest 2026-11-09 at $350
+- **PSA 3**: 1 sale, newest 2026-10-11 at $200
+- **PSA 2**: 1 sale, newest 2026-09-29 at $230
+- **PSA 1**: 13 sales, newest 2026-12-08 at $260
+- **CGC 10**: 11 sales, newest 2026-11-04 at $1,880
+- **CGC 9.5**: 1 sale, newest 2026-11-24 at $939
+- **CGC 9**: 5 sales, newest 2026-10-12 at $1,000
+- **CGC 8.5**: 5 sales, newest 2026-11-17 at $610
+- **CGC 7**: 1 sale, newest 2026-11-22 at $405
+- **BGS 9**: 5 sales, newest 2026-09-30 at $990
+- **BGS 8.5**: 3 sales, newest 2026-11-08 at $590
+- **CGC 2.5**: 2 sales, newest 2026-11-09 at $160
+- **CGC 5**: 1 sale, newest 2026-02-22 at $58
 
 ## 2005 Pokémon EX Delta Species Magnemite #74 Reverse Holo
 `magnemite-ex-delta-species-reverse-holo-74` · checked 2026-12-06 · eBay
