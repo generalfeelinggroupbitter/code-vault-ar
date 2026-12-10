@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 200493 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 200537 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27240,9 +27240,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $2,303
 
 ## 2002 Pokémon Skyridge Reverse Holo Murkrow #79/165
-`murkrow-skyridge-reverse-holo-79` · checked 2026-12-04 · Fanatics
+`murkrow-skyridge-reverse-holo-79` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/85f86720-4394-47a6-81af-34262ef269ca/sold
 
-- **BGS 9**: 1 sale, newest 2026-11-26 at $250
+- **PSA 10**: 8 sales, newest 2026-11-19 at $2,340
+- **PSA 9**: 6 sales, newest 2026-12-03 at $510
+- **PSA 8**: 10 sales, newest 2026-12-09 at $175
+- **PSA 7**: 1 sale, newest 2026-02-15 at $54
+- **CGC 9.5**: 1 sale, newest 2026-08-23 at $144
+- **CGC 9**: 4 sales, newest 2026-08-23 at $98
+- **CGC 8.5**: 1 sale, newest 2026-10-20 at $299
+- **CGC 8**: 1 sale, newest 2026-10-16 at $203
+- **BGS 9**: 4 sales, newest 2026-11-25 at $250
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $31
 
 ## 2002 Pokémon Skyridge Reverse Holo Natu #80/165
 `natu-skyridge-reverse-holo-80` · checked 2026-12-04 · Fanatics, Goldin
@@ -34234,9 +34243,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-09-12 at $158
 
 ## 2006 Pokémon EX Crystal Guardians Mysterious Shard #81 Reverse Holo
-`mysterious-shard-ex-crystal-guardians-reverse-holo-81` · checked 2026-12-08 · eBay
+`mysterious-shard-ex-crystal-guardians-reverse-holo-81` · checked 2026-12-10 · eBay, https://alt.xyz/itm/79f941b0-1b84-4665-83d5-5c1d6f12d408/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-09-16 at $8,500
+- **PSA 9**: 1 sale, newest 2026-10-01 at $300
+- **PSA 8**: 1 sale, newest 2026-05-07 at $11
+- **PSA 7**: 2 sales, newest 2026-05-08 at $40
+- **CGC 9.5**: 2 sales, newest 2026-09-20 at $20
+- **CGC 9**: 1 sale, newest 2026-09-06 at $13
+- **CGC 5**: 1 sale, newest 2026-07-12 at $8
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $11
 
 ## 2006 Pokémon EX Crystal Guardians Numel #59 Reverse Holo
 `numel-ex-crystal-guardians-reverse-holo-59` · checked 2026-12-08 · eBay

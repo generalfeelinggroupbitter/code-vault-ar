@@ -4654,3 +4654,5 @@ muk-ex-legend-maker-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 2 sal
 muk-japanese-the-town-on-no-map-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 53 from Alt; pop 25 grades
 muk-japanese-the-town-on-no-map-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 20 from Alt; pop 20 grades
 muk-legendary-collection-reverse-holo-16 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 129 from Alt; pop 36 grades
+murkrow-skyridge-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 37 from Alt; pop 19 grades
+mysterious-shard-ex-crystal-guardians-reverse-holo-81 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 9 from Alt; pop 18 grades
