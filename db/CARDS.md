@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 186595 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 186781 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29796,12 +29796,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-03-30 at $250
 
 ## 2005 Pokémon EX Delta Species Latios #9 Holo
-`latios-ex-delta-species-holo-9` · checked 2026-12-06 · eBay
+`latios-ex-delta-species-holo-9` · checked 2026-12-10 · eBay, https://alt.xyz/itm/6961410a-3413-4e39-b3f6-a318aba13b79/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-02 at $5,280
-- **PSA 9**: 1 sale, newest 2026-03-19 at $345
-- **PSA 8**: 2 sales, newest 2026-09-23 at $345
-- **PSA 7**: 2 sales, newest 2026-03-22 at $150
+- **PSA 10**: 16 sales, newest 2026-12-06 at $4,628
+- **PSA 9**: 13 sales, newest 2026-12-07 at $710
+- **PSA 8**: 15 sales, newest 2026-12-07 at $495
+- **PSA 7**: 17 sales, newest 2026-12-09 at $250
+- **PSA 6**: 10 sales, newest 2026-12-08 at $281
+- **PSA 5**: 7 sales, newest 2026-11-04 at $265
+- **PSA 4**: 2 sales, newest 2026-11-06 at $246
+- **PSA 3**: 2 sales, newest 2026-11-03 at $179
+- **PSA 2**: 2 sales, newest 2026-10-29 at $153
+- **PSA 1**: 7 sales, newest 2026-10-23 at $144
+- **CGC 10**: 3 sales, newest 2026-05-24 at $588
+- **CGC 9.5**: 1 sale, newest 2026-10-14 at $900
+- **CGC 9**: 11 sales, newest 2026-10-07 at $625
+- **CGC 8.5**: 9 sales, newest 2026-11-18 at $333
+- **CGC 8**: 8 sales, newest 2026-12-02 at $183
+- **BGS 9**: 3 sales, newest 2026-11-15 at $371
+- **BGS 8.5**: 1 sale, newest 2026-11-15 at $667
+- **BGS 7.5**: 1 sale, newest 2026-01-18 at $64
+- **CGC 4**: 1 sale, newest 2026-11-15 at $49
+- **CGC 5**: 1 sale, newest 2026-02-09 at $150
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $72
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $49
 
 ## 2005 Pokémon EX Delta Species Latios #9 Reverse Holo
 `latios-ex-delta-species-reverse-holo-9` · checked 2026-12-06 · eBay
@@ -33405,9 +33423,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-28 at $208
 
 ## 2006 Pokémon EX Holon Phantoms Latias #21 Reverse Holo
-`latias-ex-holon-phantoms-reverse-holo-21` · checked 2026-12-07 · eBay
+`latias-ex-holon-phantoms-reverse-holo-21` · checked 2026-12-10 · eBay, https://alt.xyz/itm/7cc975f3-3696-465a-88a2-fcbdab8e63b8/sold
 
-- **PSA 8**: 1 sale, newest 2026-01-30 at $150
+- **PSA 10**: 3 sales, newest 2026-11-08 at $34,200
+- **PSA 9**: 9 sales, newest 2026-12-03 at $1,386
+- **PSA 8**: 16 sales, newest 2026-11-01 at $1,400
+- **PSA 7**: 7 sales, newest 2026-10-11 at $515
+- **PSA 6**: 5 sales, newest 2026-11-16 at $265
+- **PSA 5**: 2 sales, newest 2026-11-08 at $267
+- **PSA 1**: 4 sales, newest 2026-10-04 at $200
+- **CGC 10**: 2 sales, newest 2026-10-01 at $3,676
+- **CGC 9**: 5 sales, newest 2026-11-22 at $391
+- **CGC 8.5**: 1 sale, newest 2026-03-08 at $103
+- **CGC 8**: 3 sales, newest 2026-10-08 at $350
+- **BGS 9.5**: 1 sale, newest 2026-09-07 at $1,087
+- **BGS 9**: 1 sale, newest 2026-07-31 at $255
+- **CGC 5**: 1 sale, newest 2026-10-08 at $90
+- **CGC 7.5**: 1 sale, newest 2026-02-01 at $94
+- **CGC Authentic**: 2 sales, newest 2026-11-22 at $79
 
 ## 2006 Pokémon EX Holon Phantoms Latios #12 Holo
 `latios-ex-holon-phantoms-holo-12` · checked 2026-12-07 · eBay

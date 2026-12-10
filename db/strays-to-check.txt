@@ -202,3 +202,4 @@ kirlia-ex-delta-species-reverse-holo-47 | PSA 9 | $32 | 2026-01-18 | Alt-reporte
 kirlia-ex-delta-species-reverse-holo-47 | PSA 9 | $32 | 2026-01-05 | Alt-reported eBay (auction) | grade median $150 | OPEN
 lanturn-ex-unseen-forces-reverse-holo-40 | CGC 9 | $14 | 2026-01-30 | Alt-reported eBay (auction) | grade median $58 | OPEN
 latias-ex-holon-phantoms-holo-21 | CGC 8.5 | $31 | 2026-03-15 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $150 | OPEN
+latias-ex-holon-phantoms-reverse-holo-21 | CGC 8 | $80 | 2026-02-25 | Alt-reported eBay (auction) | grade median $350 | OPEN
