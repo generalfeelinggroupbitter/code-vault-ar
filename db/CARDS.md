@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 220799 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 221017 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19457,27 +19457,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-23 at $528
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Mewtwo #150 Holo
-`shining-mewtwo-japanese-neo-destiny-holo-150` · checked 2026-12-07 · -
+`shining-mewtwo-japanese-neo-destiny-holo-150` · checked 2026-12-11 · https://alt.xyz/itm/4f74c045-f6ce-43ed-b44e-c3f212bc2c17/sold
 
-- **PSA 10**: 6 sales, newest 2026-06-18 at $62,220
-- **PSA 9**: 25 sales, newest 2026-11-15 at $8,600
-- **PSA 8**: 10 sales, newest 2026-10-19 at $4,000
-- **PSA 7**: 5 sales, newest 2026-09-16 at $3,250
-- **PSA 6**: 3 sales, newest 2026-08-06 at $2,250
-- **PSA 5**: 3 sales, newest 2026-06-04 at $1,625
-- **PSA 4**: 3 sales, newest 2025-05-04 at $456
-- **PSA 3**: 1 sale, newest 2025-06-09 at $375
+- **PSA 10**: 10 sales, newest 2026-10-22 at $240,000
+- **PSA 9**: 28 sales, newest 2026-11-15 at $8,600
+- **PSA 8**: 19 sales, newest 2026-11-15 at $3,600
+- **PSA 7**: 7 sales, newest 2026-09-16 at $3,250
+- **PSA 6**: 8 sales, newest 2026-12-02 at $2,125
+- **PSA 5**: 5 sales, newest 2026-12-06 at $1,725
+- **PSA 4**: 6 sales, newest 2026-05-12 at $930
+- **PSA 3**: 4 sales, newest 2026-11-24 at $1,400
 - PSA 2: *none found*
-- **PSA 1**: 2 sales, newest 2026-05-08 at $1,500
+- **PSA 1**: 4 sales, newest 2026-12-07 at $1,150
 - **CGC 10**: 1 sale, newest 2025-04-14 at $3,240
 - **CGC 9.5**: 1 sale, newest 2024-07-01 at $1,440
-- **CGC 8.5**: 3 sales, newest 2025-12-29 at $1,800
+- **CGC 8.5**: 2 sales, newest 2025-06-04 at $938
 - **CGC 7**: 1 sale, newest 2024-06-10 at $396
-- **BGS 9.5**: 3 sales, newest 2026-10-05 at $35,400
-- **BGS 9**: 2 sales, newest 2026-09-13 at $5,700
-- **BGS 8.5**: 1 sale, newest 2026-10-05 at $4,320
+- **BGS 9.5**: 6 sales, newest 2026-10-04 at $35,400
+- **BGS 9**: 4 sales, newest 2026-10-29 at $7,000
+- **BGS 8.5**: 4 sales, newest 2026-10-04 at $4,320
 - **BGS 8**: 2 sales, newest 2026-10-01 at $2,348
 - **CGC 4.5**: 1 sale, newest 2024-04-08 at $216
+- **PSA Authentic**: 3 sales, newest 2026-11-08 at $7,100
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Noctowl #164 Holo
 `shining-noctowl-japanese-neo-destiny-holo-164` · checked 2026-12-05 · -
@@ -21617,10 +21618,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 4**: 1 sale, newest 2026-10-15 at $1,463
 
 ## 2001 Pokémon Neo Revelation 1st Edition Shining Magikarp #66/64 Holo
-`shining-magikarp-neo-revelation-1st-edition-holo-66` · checked 2026-12-03 · Fanatics
+`shining-magikarp-neo-revelation-1st-edition-holo-66` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/e872cd5f-dfad-4e19-847b-bac9e4b59e98/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $4,560
-- **PSA 8.5**: 1 sale, newest 2026-11-23 at $2,190
+- **PSA 10**: 16 sales, newest 2026-11-19 at $53,400
+- **PSA 9**: 14 sales, newest 2026-12-05 at $3,383
+- **PSA 8**: 15 sales, newest 2026-12-01 at $2,500
+- **PSA 7**: 16 sales, newest 2026-12-08 at $1,170
+- **PSA 6**: 14 sales, newest 2026-11-29 at $886
+- **PSA 5**: 6 sales, newest 2026-11-23 at $1,150
+- **PSA 4**: 2 sales, newest 2026-08-04 at $710
+- **PSA 3**: 3 sales, newest 2026-11-11 at $1,000
+- **PSA 1**: 7 sales, newest 2026-12-03 at $710
+- **CGC 10**: 6 sales, newest 2026-11-08 at $7,800
+- **CGC 9.5**: 2 sales, newest 2026-04-18 at $2,025
+- **CGC 9**: 13 sales, newest 2026-11-19 at $2,800
+- **CGC 8.5**: 7 sales, newest 2026-12-02 at $1,800
+- **CGC 8**: 4 sales, newest 2026-08-21 at $1,499
+- **CGC 7**: 3 sales, newest 2026-03-01 at $820
+- **BGS 9.5**: 6 sales, newest 2026-12-03 at $5,993
+- **BGS 9**: 13 sales, newest 2026-11-17 at $4,150
+- **BGS 8.5**: 10 sales, newest 2026-12-02 at $1,505
+- **BGS 8**: 2 sales, newest 2026-11-25 at $1,154
+- **BGS 7**: 1 sale, newest 2026-10-11 at $1,275
+- **CGC 4**: 1 sale, newest 2026-05-10 at $750
+- **CGC 5.5**: 1 sale, newest 2026-11-23 at $890
+- **CGC 6**: 1 sale, newest 2026-11-10 at $860
+- **CGC 7.5**: 3 sales, newest 2026-10-10 at $1,499
+- **PSA 6.5**: 1 sale, newest 2026-06-01 at $740
+- **PSA 7.5**: 1 sale, newest 2026-10-04 at $2,500
+- **PSA 8.5**: 8 sales, newest 2026-11-26 at $2,220
+- **TAG 1**: 1 sale, newest 2026-10-15 at $750
 
 ## 2001 Pokémon Neo Revelation 1st Edition Suicune #14/64 Holo
 `suicune-neo-revelation-1st-edition-holo-14` · checked 2026-12-03 · Fanatics
