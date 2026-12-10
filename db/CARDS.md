@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178648 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178685 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -196,9 +196,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-03-03 at $30
 
 ## 1995 Pokémon Japanese Topsun Blue Back Hypno #97
-`hypno-japanese-topsun-blue-back-97` · checked 2026-12-05 · -
+`hypno-japanese-topsun-blue-back-97` · checked 2026-12-10 · https://alt.xyz/itm/de2ac2a2-6523-4b4b-85fe-a3805cdbb613/sold
 
-- **PSA 10**: 1 sale, newest 2024-08-25 at $300
+- **PSA 10**: 6 sales, newest 2026-11-29 at $3,782
+- **PSA 9**: 7 sales, newest 2026-11-01 at $162
+- **PSA 8**: 3 sales, newest 2026-11-28 at $60
+- **PSA 7**: 1 sale, newest 2026-06-23 at $50
+- **PSA 4**: 1 sale, newest 2025-12-25 at $10
+- **PSA 2**: 1 sale, newest 2026-06-03 at $37
+- **CGC 9**: 3 sales, newest 2026-11-22 at $50
 
 ## 1995 Pokémon Japanese Topsun Blue Back Jigglypuff #39
 `jigglypuff-japanese-topsun-blue-back-39` · checked 2026-12-05 · -
@@ -18645,11 +18651,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-14 at $7,500
 
 ## 2001 Pokémon Japanese The Town on No Map Hypno #042 Holo (Unlimited)
-`hypno-japanese-the-town-on-no-map-holo-42` · checked 2026-12-04 · eBay (3-year)
+`hypno-japanese-the-town-on-no-map-holo-42` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/ad8edfdd-20b9-436a-8231-c84a96925508/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $1,775
-- **PSA 9**: 3 sales, newest 2026-11-29 at $520
-- **PSA 8**: 1 sale, newest 2026-11-23 at $165
+- **PSA 10**: 6 sales, newest 2026-11-01 at $1,775
+- **PSA 9**: 9 sales, newest 2026-11-29 at $520
+- **PSA 8**: 5 sales, newest 2026-11-23 at $165
+- **PSA 7**: 1 sale, newest 2026-05-08 at $68
+- **PSA 6**: 2 sales, newest 2026-03-20 at $80
 
 ## 2001 Pokémon Japanese The Town on No Map Hypno #042 Holo 1st Edition
 `hypno-japanese-the-town-on-no-map-1st-edition-holo-42` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/9022ef05-376a-4eab-a4d2-ad9eb8fde70c/sold
