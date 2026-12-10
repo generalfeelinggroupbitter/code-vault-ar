@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 215213 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 215387 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31388,12 +31388,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-02-26 at $65
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Zapdos ex #106 Holo
-`rockets-zapdos-ex-ex-team-rocket-returns-holo-106` · checked 2026-12-06 · -
+`rockets-zapdos-ex-ex-team-rocket-returns-holo-106` · checked 2026-12-11 · https://alt.xyz/itm/2862f756-229e-4fc3-be01-20e5c7da81a0/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-06 at $5,000
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,380
-- **PSA 8**: 3 sales, newest 2026-01-11 at $475
-- **CGC 8**: 1 sale, newest 2026-06-24 at $525
+- **PSA 10**: 16 sales, newest 2026-12-03 at $14,400
+- **PSA 9**: 15 sales, newest 2026-11-29 at $1,380
+- **PSA 8**: 16 sales, newest 2026-12-03 at $1,140
+- **PSA 7**: 7 sales, newest 2026-11-11 at $1,136
+- **PSA 6**: 13 sales, newest 2026-11-14 at $650
+- **PSA 5**: 5 sales, newest 2026-05-22 at $275
+- **PSA 4**: 2 sales, newest 2026-12-08 at $250
+- **PSA 3**: 2 sales, newest 2026-07-19 at $336
+- **PSA 2**: 4 sales, newest 2026-04-15 at $204
+- **PSA 1**: 11 sales, newest 2026-12-02 at $350
+- **CGC 10**: 8 sales, newest 2026-11-02 at $2,247
+- **CGC 9**: 6 sales, newest 2026-10-01 at $1,750
+- **CGC 8.5**: 8 sales, newest 2026-11-01 at $840
+- **CGC 8**: 3 sales, newest 2026-11-10 at $787
+- **BGS 9**: 2 sales, newest 2026-12-09 at $1,000
+- **BGS 8.5**: 5 sales, newest 2026-09-24 at $950
+- **BGS 7.5**: 1 sale, newest 2026-06-21 at $468
+- **CGC 3**: 1 sale, newest 2026-08-10 at $30
+- **CGC 4.5**: 1 sale, newest 2026-05-10 at $300
+- **CGC 5.5**: 1 sale, newest 2026-09-14 at $450
+- **CGC 7.5**: 1 sale, newest 2026-11-02 at $850
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $174
+- **CGC Pristine 10**: 2 sales, newest 2026-09-23 at $12,000
+- **PSA 1.5**: 1 sale, newest 2026-09-30 at $600
+- **PSA 8.5**: 3 sales, newest 2026-09-09 at $1,190
 
 ## 2004 Pokémon EX Team Rocket Returns Torchic Gold Star #108
 `torchic-team-rocket-returns-gold-star-108` · checked 2026-12-07 · eBay (3-year)
@@ -38644,9 +38665,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 1.5**: 1 sale, newest 2023-12-12 at $198
 
 ## 2006 Pokémon EX Legend Maker Roselia #42 Reverse Holo
-`roselia-ex-legend-maker-reverse-holo-42` · checked 2026-12-06 · eBay, Heritage
+`roselia-ex-legend-maker-reverse-holo-42` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/3a9b52d6-c7ad-4044-a453-b36de4521f23/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-19 at $52
+- **PSA 10**: 9 sales, newest 2026-12-03 at $2,861
+- **PSA 9**: 15 sales, newest 2026-11-22 at $178
+- **PSA 8**: 2 sales, newest 2026-09-15 at $75
+- **PSA 7**: 2 sales, newest 2026-10-19 at $82
+- **PSA 5**: 1 sale, newest 2026-11-06 at $17
+- **CGC 10**: 6 sales, newest 2026-10-11 at $381
+- **CGC 9.5**: 2 sales, newest 2026-11-15 at $100
+- **CGC 9**: 2 sales, newest 2026-06-25 at $65
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $74
+- **CGC 8**: 1 sale, newest 2026-10-25 at $49
+- **CGC 7.5**: 1 sale, newest 2026-01-10 at $17
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $23
 
 ## 2006 Pokémon EX Legend Maker Sealeo #43 Reverse Holo
 `sealeo-ex-legend-maker-reverse-holo-43` · checked 2026-12-06 · Fanatics, Heritage, eBay

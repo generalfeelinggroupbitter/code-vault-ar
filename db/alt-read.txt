@@ -4925,3 +4925,5 @@ rockets-sneak-attack-japanese-rocket-holo | ONEREAD-DONE | 2026-12-11 | replaced
 rockets-sneasel-ex-ex-team-rocket-returns-holo-103 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 92 from Alt; pop 38 grades
 rockets-snorlax-ex-ex-team-rocket-returns-holo-104 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 199 from Alt; pop 51 grades
 rockets-suicune-ex-ex-team-rocket-returns-holo-105 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 146 from Alt; pop 44 grades
+rockets-zapdos-ex-ex-team-rocket-returns-holo-106 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 134 from Alt; pop 41 grades
+roselia-ex-legend-maker-reverse-holo-42 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 45 from Alt; pop 25 grades
