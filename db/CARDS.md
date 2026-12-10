@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 210589 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 210674 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6659,13 +6659,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-14 at $180
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Rattata #19
-`rattata-japanese-vending-series-1-19` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`rattata-japanese-vending-series-1-19` · checked 2026-12-11 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/801ae1f5-9396-4eba-acdb-629bd21dccb4/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-04 at $999
-- **PSA 9**: 1 sale, newest 2026-10-06 at $350
-- **PSA 8**: 1 sale, newest 2026-10-18 at $104
-- **CGC 10**: 1 sale, newest 2026-10-06 at $122
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $23
+- **CGC 10**: 10 sales, newest 2026-11-20 at $120
+- **CGC 9**: 5 sales, newest 2026-11-22 at $42
+- **CGC 8.5**: 6 sales, newest 2026-12-06 at $83
+- **CGC 8**: 1 sale, newest 2026-11-22 at $32
+- **CGC 7**: 1 sale, newest 2026-11-22 at $23
+- **CGC 4**: 2 sales, newest 2026-11-30 at $19
+- **CGC 5**: 1 sale, newest 2026-12-07 at $13
+- **CGC 5.5**: 2 sales, newest 2026-08-23 at $11
+- **CGC 6**: 2 sales, newest 2026-12-01 at $34
+- **CGC 7.5**: 2 sales, newest 2026-07-05 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-09-21 at $200
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Weedle #13
 `weedle-japanese-vending-series-1-13` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
@@ -41963,16 +41969,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-12 at $780
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP47 Rayquaza C Lv.X Holo
-`rayquaza-c-lv-x-diamond-pearl-black-star-promo-dp47-holo` · checked 2026-12-08 · -
+`rayquaza-c-lv-x-diamond-pearl-black-star-promo-dp47-holo` · checked 2026-12-11 · https://alt.xyz/itm/79277eb4-1734-4a8c-94a5-f70b577cd421/sold
 
 - **PSA 9**: 8 sales, newest 2026-10-29 at $11,700
-- **PSA 8**: 27 sales, newest 2026-12-06 at $1,559
-- **PSA 7**: 51 sales, newest 2026-11-29 at $650
+- **PSA 8**: 12 sales, newest 2026-12-06 at $1,997
+- **PSA 7**: 15 sales, newest 2026-12-09 at $653
+- **PSA 6**: 15 sales, newest 2026-12-06 at $337
+- **PSA 5**: 14 sales, newest 2026-12-03 at $185
+- **PSA 4**: 16 sales, newest 2026-10-02 at $250
+- **PSA 3**: 11 sales, newest 2026-11-23 at $100
+- **PSA 2**: 15 sales, newest 2026-12-07 at $130
+- **PSA 1**: 13 sales, newest 2026-12-03 at $107
 - **CGC 9**: 2 sales, newest 2026-11-19 at $1,026
 - **CGC 8.5**: 8 sales, newest 2026-11-19 at $606
 - **CGC 8**: 11 sales, newest 2026-11-23 at $530
+- **CGC 7**: 4 sales, newest 2026-12-07 at $299
 - **BGS 9**: 1 sale, newest 2026-02-06 at $1,650
 - **BGS 8.5**: 1 sale, newest 2026-05-14 at $750
+- **BGS 7**: 2 sales, newest 2026-12-04 at $345
+- **BGS 7.5**: 1 sale, newest 2026-06-26 at $650
+- **CGC 3**: 3 sales, newest 2026-06-15 at $90
+- **CGC 4**: 1 sale, newest 2026-06-13 at $75
+- **CGC 4.5**: 2 sales, newest 2026-06-15 at $128
+- **CGC 6**: 2 sales, newest 2026-12-10 at $199
+- **CGC 6.5**: 2 sales, newest 2026-07-21 at $300
+- **CGC 7.5**: 6 sales, newest 2026-12-04 at $315
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $126
+- **PSA 1.5**: 1 sale, newest 2026-04-07 at $230
+- **PSA 3.5**: 1 sale, newest 2026-10-14 at $420
 - **PSA 8.5**: 1 sale, newest 2026-10-25 at $4,200
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP49 Dialga Holo
