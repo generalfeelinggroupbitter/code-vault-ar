@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 177764 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 177835 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22295,13 +22295,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-09-13 at $750
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo 1st Edition
-`houndoom-japanese-mysterious-mountains-1st-edition-holo-70` · checked 2026-12-08 · Fanatics Collect, eBay (3-year), Heritage
+`houndoom-japanese-mysterious-mountains-1st-edition-holo-70` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/170cb99c-968e-4462-868d-8c41b791f02b/sold
 
-- **PSA 10**: 23 sales, newest 2026-11-06 at $3,875
-- **PSA 9**: 18 sales, newest 2026-11-30 at $870
+- **PSA 10**: 16 sales, newest 2026-11-06 at $3,875
+- **PSA 9**: 16 sales, newest 2026-12-06 at $910
 - **PSA 8**: 11 sales, newest 2026-11-27 at $565
-- **CGC 10**: 3 sales, newest 2026-03-17 at $1,000
+- **PSA 7**: 5 sales, newest 2026-11-04 at $550
+- **PSA 6**: 2 sales, newest 2026-06-14 at $325
+- **PSA 5**: 1 sale, newest 2026-12-07 at $273
+- **PSA 1**: 3 sales, newest 2026-10-12 at $425
+- **CGC 10**: 4 sales, newest 2026-03-17 at $1,000
 - **CGC 9.5**: 1 sale, newest 2026-05-31 at $1,000
+- **CGC 7.5**: 1 sale, newest 2026-01-11 at $192
 
 ## 2002 Pokémon Japanese Mysterious Mountains Machamp #053 Holo (Unlimited)
 `machamp-japanese-mysterious-mountains-holo-53` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -30140,10 +30145,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-21 at $122
 
 ## 2005 Pokémon EX Unseen Forces Houndoom #7 Reverse Holo
-`houndoom-ex-unseen-forces-reverse-holo-7` · checked 2026-12-06 · Fanatics
+`houndoom-ex-unseen-forces-reverse-holo-7` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/2d00c5db-05f6-4594-8c95-e6517b4236fe/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-09 at $372
-- **PSA 7**: 2 sales, newest 2026-11-30 at $126
+- **PSA 10**: 5 sales, newest 2026-11-29 at $18,821
+- **PSA 9**: 14 sales, newest 2026-11-17 at $610
+- **PSA 8**: 15 sales, newest 2026-11-08 at $372
+- **PSA 7**: 7 sales, newest 2026-11-29 at $202
+- **PSA 6**: 4 sales, newest 2026-11-19 at $103
+- **PSA 1**: 2 sales, newest 2026-11-01 at $170
+- **CGC 10**: 7 sales, newest 2026-10-25 at $1,230
+- **CGC 9.5**: 4 sales, newest 2026-10-15 at $605
+- **CGC 9**: 3 sales, newest 2026-06-21 at $150
+- **CGC 8.5**: 3 sales, newest 2026-11-13 at $255
+- **CGC 8**: 2 sales, newest 2026-10-11 at $200
+- **BGS 9.5**: 1 sale, newest 2026-11-26 at $607
+- **BGS 8.5**: 1 sale, newest 2026-07-05 at $130
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $65
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $1,950
+- **PSA Authentic**: 1 sale, newest 2026-09-04 at $400
 
 ## 2005 Pokémon EX Unseen Forces Jolteon #8 Holo
 `jolteon-ex-unseen-forces-holo-8` · checked 2026-12-06 · Fanatics
