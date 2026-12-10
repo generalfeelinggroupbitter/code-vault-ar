@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 194751 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 194980 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28503,11 +28503,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-02-14 at $67
 
 ## 2004 Pokémon EX Hidden Legends Metagross ex ex #95 Holo
-`metagross-ex-ex-hidden-legends-holo-95` · checked 2026-12-06 · Heritage, eBay
+`metagross-ex-ex-hidden-legends-holo-95` · checked 2026-12-10 · Heritage, eBay, https://alt.xyz/itm/ddf85565-0ff2-4a67-b5ed-62b0cc0a8f20/sold
 
-- **PSA 10**: 4 sales, newest 2026-09-22 at $7,400
-- **PSA 9**: 2 sales, newest 2026-02-17 at $290
-- **PSA 8**: 1 sale, newest 2023-05-24 at $52
+- **PSA 10**: 16 sales, newest 2026-12-09 at $4,399
+- **PSA 9**: 16 sales, newest 2026-12-09 at $770
+- **PSA 8**: 14 sales, newest 2026-11-27 at $393
+- **PSA 7**: 9 sales, newest 2026-12-07 at $161
+- **PSA 6**: 6 sales, newest 2026-09-11 at $165
+- **PSA 5**: 6 sales, newest 2026-11-28 at $250
+- **PSA 1**: 4 sales, newest 2026-07-08 at $120
+- **CGC 10**: 11 sales, newest 2026-11-18 at $1,000
+- **CGC 9.5**: 2 sales, newest 2026-11-03 at $550
+- **CGC 9**: 5 sales, newest 2026-10-10 at $436
+- **CGC 8.5**: 5 sales, newest 2026-11-01 at $252
+- **CGC 8**: 2 sales, newest 2026-11-11 at $307
+- **BGS 9**: 2 sales, newest 2026-08-20 at $278
+- **BGS 7.5**: 1 sale, newest 2026-10-27 at $215
+- **CGC 3.5**: 1 sale, newest 2026-10-25 at $47
+- **CGC 6**: 2 sales, newest 2026-09-01 at $149
+- **CGC 6.5**: 1 sale, newest 2025-12-14 at $65
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $312
+- **CGC Authentic**: 2 sales, newest 2026-10-18 at $44
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $2,070
 
 ## 2004 Pokémon EX Hidden Legends Milotic #12 Holo
 `milotic-ex-hidden-legends-holo-12` · checked 2026-12-06 · Alt, eBay
@@ -37283,14 +37300,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $480
 
 ## 2007 Pokémon EX Power Keepers Metagross ex #95 Holo
-`metagross-ex-ex-power-keepers-holo-95` · checked 2026-12-08 · Heritage, eBay, Fanatics
+`metagross-ex-ex-power-keepers-holo-95` · checked 2026-12-10 · Heritage, eBay, Fanatics, https://alt.xyz/itm/aa9da09f-ef95-47d7-ad0f-b3a0aa418a9a/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-16 at $5,400
-- **PSA 9**: 7 sales, newest 2026-11-30 at $492
-- **PSA 8**: 1 sale, newest 2026-03-01 at $154
-- **PSA 7**: 1 sale, newest 2026-10-25 at $425
-- **PSA 5**: 1 sale, newest 2025-11-11 at $72
-- **CGC 9.5**: 1 sale, newest 2022-11-23 at $129
+- **PSA 10**: 18 sales, newest 2026-11-15 at $5,400
+- **PSA 9**: 14 sales, newest 2026-11-29 at $492
+- **PSA 8**: 16 sales, newest 2026-11-23 at $480
+- **PSA 7**: 16 sales, newest 2026-10-25 at $450
+- **PSA 6**: 11 sales, newest 2026-11-25 at $139
+- **PSA 5**: 7 sales, newest 2026-11-14 at $111
+- **PSA 2**: 2 sales, newest 2026-10-08 at $140
+- **PSA 1**: 13 sales, newest 2026-12-05 at $160
+- **CGC 10**: 5 sales, newest 2026-11-15 at $1,260
+- **CGC 9.5**: 3 sales, newest 2026-05-01 at $535
+- **CGC 9**: 7 sales, newest 2026-10-29 at $404
+- **CGC 8.5**: 10 sales, newest 2026-12-02 at $280
+- **CGC 8**: 3 sales, newest 2026-09-27 at $168
+- **CGC 7**: 3 sales, newest 2026-11-08 at $148
+- **BGS 9**: 2 sales, newest 2026-09-25 at $400
+- **BGS 8.5**: 3 sales, newest 2026-10-30 at $790
+- **BGS 7.5**: 2 sales, newest 2026-12-08 at $143
+- **CGC 2**: 1 sale, newest 2026-11-19 at $60
+- **CGC 4**: 1 sale, newest 2026-11-26 at $70
+- **CGC 5.5**: 1 sale, newest 2026-10-10 at $83
+- **CGC 6**: 1 sale, newest 2026-11-08 at $123
+- **CGC 7.5**: 2 sales, newest 2026-11-23 at $176
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $60
+- **CGC Pristine 10**: 1 sale, newest 2026-07-19 at $3,960
+- **PSA 8.5**: 1 sale, newest 2026-06-11 at $325
+- **PSA Authentic**: 1 sale, newest 2025-12-21 at $810
 
 ## 2007 Pokémon EX Power Keepers Metang #35 Reverse Holo
 `metang-ex-power-keepers-reverse-holo-35` · checked 2026-12-08 · eBay
