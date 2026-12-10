@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 212600 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 212641 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -345,9 +345,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-12-18 at $134
 
 ## 1995 Pokémon Japanese Topsun Blue Back Rhydon #112
-`rhydon-japanese-topsun-blue-back-112` · checked 2026-12-05 · -
+`rhydon-japanese-topsun-blue-back-112` · checked 2026-12-11 · https://alt.xyz/itm/476de934-543b-4144-b58a-0efe52c546e3/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $84
+- **PSA 10**: 1 sale, newest 2026-08-09 at $1,129
+- **PSA 9**: 6 sales, newest 2026-12-03 at $84
+- **PSA 7**: 3 sales, newest 2026-11-17 at $50
+- **PSA 6**: 1 sale, newest 2026-07-01 at $22
+- **PSA 5**: 1 sale, newest 2026-09-18 at $28
+- **PSA 4**: 1 sale, newest 2026-11-13 at $50
+- **CGC 10**: 2 sales, newest 2026-11-08 at $1,500
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $46
+- **CGC 8**: 2 sales, newest 2026-10-12 at $49
 
 ## 1995 Pokémon Japanese Topsun Blue Back Sandshrew #27
 `sandshrew-japanese-topsun-blue-back-27` · checked 2026-12-05 · -
@@ -24472,9 +24480,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-04 at $203
 
 ## 2002 Pokémon Japanese Split Earth Rhydon #055 Holo (Unlimited)
-`rhydon-japanese-split-earth-holo-55` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`rhydon-japanese-split-earth-holo-55` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/b3947816-ddb9-4dce-996d-3fa4f1e68d0e/sold
 
-- **CGC 7.5**: 1 sale, newest 2026-11-09 at $101
+- **PSA 10**: 13 sales, newest 2026-10-15 at $1,081
+- **PSA 9**: 6 sales, newest 2026-10-28 at $274
+- **PSA 8**: 3 sales, newest 2026-10-04 at $131
+- **PSA 4**: 1 sale, newest 2026-12-03 at $91
+- **CGC 4.5**: 1 sale, newest 2026-04-14 at $35
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $101
 
 ## 2002 Pokémon Japanese Split Earth Rhydon #055 Holo 1st Edition
 `rhydon-japanese-split-earth-1st-edition-holo-55` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/308af58d-b8c2-4c93-829a-7592ef784824/sold
