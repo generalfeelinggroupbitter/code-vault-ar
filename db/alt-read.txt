@@ -4460,3 +4460,5 @@ lileep-ex-legend-maker-reverse-holo-56 | ONEREAD-DONE | 2026-12-10 | replaced 1 
 lillie-s-clefairy-ex-sar-japanese-battle-partners-126 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 102 from Alt; pop 25 grades
 lotad-ex-crystal-guardians-reverse-holo-55 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 50 from Alt; pop 26 grades
 loudred-ex-crystal-guardians-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 17 from Alt; pop 20 grades
+lt-surge-s-electabuzz-japanese-leaders-stadium-125-holo | ONEREAD-DONE | 2026-12-10 | replaced 43 sales of the last 12 months with 151 from Alt; pop 39 grades
+lt-surge-s-fearow-japanese-leaders-stadium-22-holo | ONEREAD-DONE | 2026-12-10 | replaced 43 sales of the last 12 months with 158 from Alt; pop 45 grades

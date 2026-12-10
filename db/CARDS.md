@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 189146 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 189369 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5971,42 +5971,62 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-12 at $170
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Lt. Surge's Electabuzz #125 Holo
-`lt-surge-s-electabuzz-japanese-leaders-stadium-125-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`lt-surge-s-electabuzz-japanese-leaders-stadium-125-holo` · checked 2026-12-10 · Alt, Fanatics, eBay, https://alt.xyz/itm/6620573d-eb73-4171-8bf5-d36861684e44/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-13 at $330
-- **PSA 9**: 9 sales, newest 2026-12-02 at $87
-- **PSA 8**: 1 sale, newest 2026-11-20 at $55
-- **PSA 7**: 4 sales, newest 2026-12-02 at $34
-- **PSA 6**: 1 sale, newest 2026-11-09 at $27
-- **PSA 5**: 1 sale, newest 2026-07-31 at $25
-- **PSA 3**: 1 sale, newest 2026-10-20 at $20
-- **CGC 10**: 2 sales, newest 2026-11-19 at $56
-- **CGC 9**: 5 sales, newest 2026-11-30 at $56
-- **CGC 8.5**: 3 sales, newest 2026-12-01 at $47
-- **CGC 8**: 7 sales, newest 2026-12-01 at $45
-- **CGC 7**: 2 sales, newest 2026-11-09 at $24
-- **CGC 4**: 1 sale, newest 2026-10-25 at $25
-- **CGC 7.5**: 2 sales, newest 2026-11-29 at $17
+- **PSA 10**: 16 sales, newest 2026-11-13 at $330
+- **PSA 9**: 16 sales, newest 2026-12-06 at $159
+- **PSA 8**: 13 sales, newest 2026-11-20 at $55
+- **PSA 7**: 10 sales, newest 2026-12-02 at $34
+- **PSA 6**: 8 sales, newest 2026-11-09 at $27
+- **PSA 5**: 3 sales, newest 2026-09-06 at $15
+- **PSA 4**: 3 sales, newest 2026-08-02 at $12
+- **PSA 3**: 2 sales, newest 2026-10-20 at $20
+- **PSA 2**: 2 sales, newest 2026-08-03 at $33
+- **PSA 1**: 1 sale, newest 2026-09-23 at $100
+- **CGC 10**: 9 sales, newest 2026-12-04 at $99
+- **CGC 9.5**: 3 sales, newest 2026-09-17 at $78
+- **CGC 9**: 16 sales, newest 2026-12-09 at $75
+- **CGC 8.5**: 9 sales, newest 2026-12-04 at $50
+- **CGC 8**: 13 sales, newest 2026-12-01 at $45
+- **CGC 7**: 5 sales, newest 2026-11-08 at $24
+- **BGS 9.5**: 1 sale, newest 2026-03-02 at $119
+- **BGS 8**: 2 sales, newest 2026-01-22 at $49
+- **CGC 4**: 2 sales, newest 2026-10-25 at $25
+- **CGC 5.5**: 5 sales, newest 2026-07-05 at $12
+- **CGC 6.5**: 1 sale, newest 2026-03-15 at $13
+- **CGC 7.5**: 7 sales, newest 2026-11-29 at $17
+- **CGC Authentic**: 3 sales, newest 2026-09-20 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-11-09 at $900
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Lt. Surge's Fearow #22 Holo
-`lt-surge-s-fearow-japanese-leaders-stadium-22-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+`lt-surge-s-fearow-japanese-leaders-stadium-22-holo` · checked 2026-12-10 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/85c4bea5-3b0c-4c3d-b115-a164c8110505/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $474
-- **PSA 9**: 9 sales, newest 2026-11-30 at $77
-- **PSA 8**: 5 sales, newest 2026-12-02 at $37
-- **PSA 7**: 1 sale, newest 2026-10-14 at $40
-- **PSA 6**: 3 sales, newest 2026-11-03 at $40
-- **PSA 5**: 2 sales, newest 2026-11-01 at $28
-- **CGC 10**: 3 sales, newest 2026-11-30 at $61
-- **CGC 9**: 1 sale, newest 2026-11-16 at $47
-- **CGC 8.5**: 4 sales, newest 2026-11-29 at $45
-- **CGC 8**: 5 sales, newest 2026-11-17 at $56
-- **BGS 9**: 1 sale, newest 2026-11-04 at $62
-- **Raw**: 3 sales, newest 2026-11-23 at $55
-- **BGS 7**: 1 sale, newest 2026-07-26 at $41
-- **CGC 4.5**: 1 sale, newest 2026-11-26 at $9
-- **CGC 6**: 1 sale, newest 2026-11-29 at $17
-- **CGC 7.5**: 2 sales, newest 2026-11-22 at $25
+- **PSA 10**: 16 sales, newest 2026-12-06 at $690
+- **PSA 9**: 15 sales, newest 2026-11-30 at $77
+- **PSA 8**: 13 sales, newest 2026-12-04 at $60
+- **PSA 7**: 13 sales, newest 2026-10-14 at $40
+- **PSA 6**: 11 sales, newest 2026-12-03 at $45
+- **PSA 5**: 4 sales, newest 2026-11-01 at $28
+- **PSA 4**: 4 sales, newest 2026-09-19 at $20
+- **PSA 3**: 1 sale, newest 2026-01-27 at $27
+- **PSA 1**: 1 sale, newest 2026-04-29 at $34
+- **CGC 10**: 9 sales, newest 2026-11-30 at $61
+- **CGC 9.5**: 2 sales, newest 2026-05-13 at $95
+- **CGC 9**: 16 sales, newest 2026-11-15 at $47
+- **CGC 8.5**: 13 sales, newest 2026-11-29 at $45
+- **CGC 8**: 15 sales, newest 2026-11-17 at $56
+- **CGC 7**: 1 sale, newest 2026-09-06 at $19
+- **BGS 9.5**: 1 sale, newest 2025-12-16 at $75
+- **BGS 9**: 2 sales, newest 2026-11-04 at $62
+- **BGS 8.5**: 1 sale, newest 2026-07-26 at $82
+- **CGC 3**: 1 sale, newest 2026-08-16 at $19
+- **CGC 4**: 1 sale, newest 2026-07-30 at $17
+- **CGC 4.5**: 2 sales, newest 2026-11-26 at $9
+- **CGC 6**: 4 sales, newest 2026-11-29 at $17
+- **CGC 6.5**: 2 sales, newest 2026-07-26 at $19
+- **CGC 7.5**: 5 sales, newest 2026-11-22 at $25
+- **CGC Authentic**: 3 sales, newest 2026-03-29 at $32
+- **CGC Pristine 10**: 4 sales, newest 2026-10-06 at $525
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Lt. Surge's Magneton #82 Holo
 `lt-surge-s-magneton-japanese-leaders-stadium-82-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
