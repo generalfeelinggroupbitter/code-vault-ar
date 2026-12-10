@@ -4540,3 +4540,4 @@ mankey-aquapolis-reverse-holo-92 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales 
 marill-ex-delta-species-reverse-holo-76 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 53 from Alt; pop 20 grades
 marill-japanese-southern-islands-183 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 129 from Alt; pop 41 grades
 marowak-ex-delta-species-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 68 from Alt; pop 35 grades
+marowak-ex-delta-species-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 81 from Alt; pop 29 grades
