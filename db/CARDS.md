@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 177413 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 177548 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7142,12 +7142,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-05 at $655
 
 ## 1998 Pokémon Japanese Vending Series 3 Horsea #116
-`horsea-japanese-vending-series-3-116` · checked 2026-12-04 · Fanatics, eBay
+`horsea-japanese-vending-series-3-116` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/4e07cc8a-838f-413f-bd03-3c58691caf46/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-16 at $552
-- **CGC 9**: 6 sales, newest 2026-11-24 at $42
-- **CGC 8**: 1 sale, newest 2026-11-09 at $22
-- **CGC 7.5**: 2 sales, newest 2026-11-09 at $19
+- **PSA 10**: 16 sales, newest 2026-11-28 at $450
+- **PSA 9**: 16 sales, newest 2026-10-25 at $197
+- **PSA 8**: 7 sales, newest 2026-12-03 at $40
+- **PSA 7**: 2 sales, newest 2026-10-18 at $80
+- **PSA 6**: 2 sales, newest 2026-10-13 at $70
+- **PSA 5**: 1 sale, newest 2026-04-19 at $25
+- **PSA 3**: 1 sale, newest 2026-10-27 at $31
+- **CGC 10**: 13 sales, newest 2026-10-20 at $150
+- **CGC 9.5**: 5 sales, newest 2026-09-22 at $50
+- **CGC 9**: 14 sales, newest 2026-11-24 at $42
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $24
+- **CGC 8**: 5 sales, newest 2026-11-08 at $22
+- **BGS 9**: 2 sales, newest 2026-09-03 at $103
+- **BGS 8.5**: 2 sales, newest 2026-10-11 at $35
+- **CGC 3.5**: 1 sale, newest 2026-12-01 at $30
+- **CGC 5.5**: 1 sale, newest 2026-12-06 at $23
+- **CGC 6.5**: 2 sales, newest 2026-11-02 at $25
+- **CGC 7.5**: 4 sales, newest 2026-12-07 at $26
+- **CGC Authentic**: 2 sales, newest 2026-07-19 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-08-17 at $215
 
 ## 1998 Pokémon Japanese Vending Series 3 Horsea of the Seafoam Islands #4
 `horsea-of-the-seafoam-islands-japanese-vending-series-3-4` · checked 2026-12-05 · eBay
@@ -32016,9 +32032,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-31 at $1,370
 
 ## 2006 Pokémon EX Holon Phantoms Horsea #66 Reverse Holo
-`horsea-ex-holon-phantoms-reverse-holo-66` · checked 2026-12-06 · eBay
+`horsea-ex-holon-phantoms-reverse-holo-66` · checked 2026-12-10 · eBay, https://alt.xyz/itm/47209f46-a4e2-4090-9109-9b5f7af0eca6/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $3,500
+- **PSA 10**: 10 sales, newest 2026-11-29 at $3,500
+- **PSA 9**: 8 sales, newest 2026-11-15 at $312
+- **PSA 8**: 5 sales, newest 2026-12-07 at $108
+- **PSA 7**: 6 sales, newest 2026-11-15 at $107
+- **PSA 5**: 1 sale, newest 2026-02-08 at $29
+- **CGC 10**: 6 sales, newest 2026-10-07 at $300
+- **CGC 9.5**: 1 sale, newest 2026-10-21 at $182
+- **CGC 9**: 4 sales, newest 2026-11-08 at $96
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $64
+- **BGS 9**: 1 sale, newest 2026-10-25 at $130
+- **CGC 7.5**: 2 sales, newest 2026-10-17 at $38
+- **CGC Authentic**: 1 sale, newest 2026-11-30 at $22
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $1,825
 
 ## 2006 Pokémon EX Holon Phantoms Kabutops #9 Holo
 `kabutops-ex-holon-phantoms-holo-9` · checked 2026-12-07 · Fanatics, eBay
