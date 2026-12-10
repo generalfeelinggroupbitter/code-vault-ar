@@ -4851,3 +4851,5 @@ raikou-v-japanese-vstar-universe-218 | ONEREAD-DONE | 2026-12-11 | replaced 1 sa
 rain-castform-ex-delta-species-reverse-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 39 from Alt; pop 22 grades
 ralts-ex-delta-species-reverse-holo-81 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 61 from Alt; pop 25 grades
 rapidash-ex-delta-species-reverse-holo-52 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 53 from Alt; pop 23 grades
+rapidash-expedition-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 114 from Alt; pop 36 grades
+rapidash-expedition-reverse-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 52 from Alt; pop 28 grades
