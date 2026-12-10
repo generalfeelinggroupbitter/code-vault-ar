@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 199401 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 199484 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7073,11 +7073,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-06 at $630
 
 ## 1998 Pokémon Japanese Vending Series 2 Moltres #146
-`moltres-japanese-vending-series-2-146` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
+`moltres-japanese-vending-series-2-146` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/191f2a9e-f668-4f85-bdad-063298e3a8dd/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-25 at $2,900
-- **PSA 9**: 5 sales, newest 2026-05-10 at $214
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $80
+- **PSA 10**: 17 sales, newest 2026-11-05 at $6,600
+- **PSA 9**: 17 sales, newest 2026-12-09 at $915
+- **PSA 8**: 16 sales, newest 2026-11-29 at $575
+- **PSA 7**: 7 sales, newest 2026-12-08 at $400
+- **PSA 6**: 3 sales, newest 2026-08-18 at $350
+- **PSA 4**: 2 sales, newest 2026-07-18 at $130
+- **PSA 3**: 3 sales, newest 2026-06-28 at $116
+- **PSA 2**: 3 sales, newest 2026-10-04 at $138
+- **PSA 1**: 6 sales, newest 2026-12-01 at $56
 
 ## 1998 Pokémon Japanese Vending Series 2 Omanyte #138
 `omanyte-japanese-vending-series-2-138` · checked 2026-12-05 · eBay
@@ -19766,11 +19772,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-24 at $800
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Moltres #43 Holo
-`moltres-japanese-web-1st-edition-holo-43` · checked 2026-12-05 · -
+`moltres-japanese-web-1st-edition-holo-43` · checked 2026-12-10 · https://alt.xyz/itm/931388b0-5a4a-4e50-a883-249a6e218db2/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-24 at $2,027
-- **PSA 9**: 1 sale, newest 2025-09-21 at $188
-- **PSA 8**: 1 sale, newest 2026-11-30 at $372
+- **PSA 10**: 16 sales, newest 2026-11-19 at $1,800
+- **PSA 9**: 7 sales, newest 2026-11-19 at $690
+- **PSA 8**: 2 sales, newest 2026-11-30 at $372
+- **CGC 10**: 2 sales, newest 2026-05-09 at $1,000
+- **BGS 10**: 1 sale, newest 2026-10-18 at $3,000
+- **BGS 9**: 2 sales, newest 2026-07-18 at $560
+- **BGS 8**: 1 sale, newest 2026-10-28 at $385
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Zapdos #46 Holo
 `zapdos-japanese-web-1st-edition-holo-46` · checked 2026-12-05 · -
