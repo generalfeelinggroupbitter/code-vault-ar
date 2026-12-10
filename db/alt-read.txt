@@ -4226,3 +4226,5 @@ gyarados-skyridge-holo-h10 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of th
 gyarados-skyridge-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 76 from Alt; pop 33 grades
 hariyama-ex-delta-species-reverse-holo-44 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 43 from Alt; pop 22 grades
 hariyama-ex-emerald-reverse-holo-31 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 13 from Alt; pop 11 grades
+hariyama-ex-ruby-sapphire-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 77 from Alt; pop 28 grades
+haunter-ex-legend-maker-reverse-holo-35 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 86 from Alt; pop 33 grades

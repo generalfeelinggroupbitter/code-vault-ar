@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 175452 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 175610 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26071,9 +26071,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-25 at $6,655
 
 ## 2003 Pokémon EX Ruby & Sapphire Hariyama #8 Holo
-`hariyama-ex-ruby-sapphire-holo-8` · checked 2026-12-05 · -
+`hariyama-ex-ruby-sapphire-holo-8` · checked 2026-12-10 · https://alt.xyz/itm/adb5a0e6-9caa-4911-b265-e15fccee45b6/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $1,850
+- **PSA 10**: 10 sales, newest 2026-12-01 at $1,850
+- **PSA 9**: 16 sales, newest 2026-10-25 at $132
+- **PSA 8**: 6 sales, newest 2026-10-08 at $70
+- **PSA 7**: 5 sales, newest 2026-09-21 at $32
+- **PSA 6**: 4 sales, newest 2026-10-03 at $34
+- **PSA 5**: 1 sale, newest 2026-06-28 at $20
+- **PSA 4**: 1 sale, newest 2026-05-02 at $21
+- **CGC 10**: 8 sales, newest 2026-10-30 at $280
+- **CGC 9.5**: 1 sale, newest 2026-06-11 at $50
+- **CGC 9**: 8 sales, newest 2026-10-11 at $38
+- **CGC 8.5**: 3 sales, newest 2026-08-10 at $35
+- **CGC 7**: 3 sales, newest 2026-09-22 at $29
+- **CGC 4.5**: 1 sale, newest 2026-11-18 at $20
+- **CGC 6**: 2 sales, newest 2026-11-11 at $16
+- **CGC 6.5**: 2 sales, newest 2026-10-30 at $20
+- **CGC 7.5**: 4 sales, newest 2026-10-05 at $34
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $8
 
 ## 2003 Pokémon EX Ruby & Sapphire Hitmonchan ex #98 Holo
 `hitmonchan-ex-ex-ruby-sapphire-holo-98` · checked 2026-12-05 · -
@@ -32569,13 +32585,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-05-09 at $170
 
 ## 2006 Pokémon EX Legend Maker Haunter #35 Reverse Holo
-`haunter-ex-legend-maker-reverse-holo-35` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`haunter-ex-legend-maker-reverse-holo-35` · checked 2026-12-10 · eBay, Fanatics, Heritage, https://alt.xyz/itm/b672b560-0ae5-4feb-83ab-71f851e6e935/sold
 
-- **PSA 9**: 1 sale, newest 2024-06-03 at $114
-- **PSA 8**: 1 sale, newest 2026-11-22 at $750
-- **PSA 7**: 1 sale, newest 2026-03-18 at $360
+- **PSA 10**: 5 sales, newest 2026-10-22 at $15,600
+- **PSA 9**: 12 sales, newest 2026-11-04 at $2,225
+- **PSA 8**: 15 sales, newest 2026-12-08 at $724
+- **PSA 7**: 8 sales, newest 2026-11-22 at $650
+- **PSA 6**: 11 sales, newest 2026-11-26 at $360
+- **PSA 4**: 3 sales, newest 2026-10-01 at $300
+- **PSA 3**: 1 sale, newest 2026-07-19 at $103
+- **CGC 10**: 3 sales, newest 2026-11-15 at $1,450
+- **CGC 9.5**: 2 sales, newest 2026-06-06 at $611
+- **CGC 9**: 4 sales, newest 2026-12-06 at $600
+- **CGC 8.5**: 3 sales, newest 2026-10-15 at $725
+- **CGC 8**: 1 sale, newest 2026-10-05 at $699
+- **CGC 7**: 2 sales, newest 2026-11-08 at $305
+- **BGS 9.5**: 4 sales, newest 2026-09-28 at $2,500
+- **BGS 9**: 1 sale, newest 2026-12-07 at $610
 - **CGC 4**: 1 sale, newest 2026-11-03 at $89
-- **CGC 7.5**: 1 sale, newest 2026-12-04 at $222
+- **CGC 4.5**: 1 sale, newest 2026-12-02 at $215
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $250
+- **CGC 7.5**: 2 sales, newest 2026-12-04 at $222
+- **CGC Pristine 10**: 7 sales, newest 2026-07-27 at $3,850
 
 ## 2006 Pokémon EX Legend Maker Huntail #18 Reverse Holo
 `huntail-ex-legend-maker-reverse-holo-18` · checked 2026-12-06 · eBay, Fanatics, Heritage
