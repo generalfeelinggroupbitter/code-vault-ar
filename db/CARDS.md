@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 216896 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 216968 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -773,9 +773,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-01-01 at $28
 
 ## 1995 Pokémon Japanese Topsun Green Back Sandslash #28
-`sandslash-japanese-topsun-green-back-28` · checked 2026-12-05 · -
+`sandslash-japanese-topsun-green-back-28` · checked 2026-12-11 · https://alt.xyz/itm/7aa99e26-99ae-4d4e-94aa-d20004c149f4/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-31 at $898
+- **PSA 10**: 2 sales, newest 2026-03-28 at $250
+- **PSA 9**: 3 sales, newest 2026-12-04 at $125
+- **PSA 8**: 2 sales, newest 2026-04-24 at $38
+- **PSA 7**: 1 sale, newest 2026-08-16 at $26
+- **PSA 6**: 1 sale, newest 2026-09-18 at $35
+- **PSA 5**: 3 sales, newest 2026-11-20 at $14
+- **PSA 4**: 1 sale, newest 2026-09-20 at $13
+- **CGC 10**: 2 sales, newest 2026-10-08 at $175
+- **CGC 8.5**: 1 sale, newest 2026-09-07 at $15
+- **CGC 7.5**: 2 sales, newest 2026-11-22 at $13
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $11
 
 ## 1995 Pokémon Japanese Topsun Green Back Slowbro #80
 `slowbro-japanese-topsun-green-back-80` · checked 2026-12-05 · -
@@ -33142,10 +33152,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-13 at $49
 
 ## 2005 Pokémon EX Delta Species Sandslash #27 Reverse Holo
-`sandslash-ex-delta-species-reverse-holo-27` · checked 2026-12-06 · eBay
+`sandslash-ex-delta-species-reverse-holo-27` · checked 2026-12-11 · eBay, https://alt.xyz/itm/4ab8b5bf-7ae3-4e61-8f09-e3824038582a/sold
 
-- **PSA 9**: 1 sale, newest 2025-08-31 at $86
-- **PSA 8**: 1 sale, newest 2026-05-30 at $92
+- **PSA 10**: 7 sales, newest 2026-11-18 at $2,201
+- **PSA 9**: 16 sales, newest 2026-10-25 at $510
+- **PSA 8**: 12 sales, newest 2026-11-05 at $242
+- **PSA 7**: 1 sale, newest 2026-08-03 at $65
+- **PSA 6**: 1 sale, newest 2026-05-10 at $26
+- **PSA 1**: 1 sale, newest 2026-04-29 at $41
+- **CGC 10**: 4 sales, newest 2026-06-14 at $170
+- **CGC 9.5**: 1 sale, newest 2026-03-19 at $62
+- **CGC 9**: 4 sales, newest 2026-10-06 at $150
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $114
+- **BGS 9**: 2 sales, newest 2026-08-27 at $160
+- **CGC 5**: 1 sale, newest 2026-08-02 at $28
+- **CGC 6**: 1 sale, newest 2026-04-28 at $25
+- **CGC 7.5**: 1 sale, newest 2026-11-13 at $45
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $49
 
 ## 2005 Pokémon EX Delta Species Shelgon #53 Reverse Holo
 `shelgon-ex-delta-species-reverse-holo-53` · checked 2026-12-06 · eBay
