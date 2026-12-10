@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 174338 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 174413 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7053,17 +7053,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-08-16 at $12
 
 ## 1998 Pokémon Japanese Vending Series 3 Growlithe #058
-`growlithe-japanese-vending-series-3-58` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
+`growlithe-japanese-vending-series-3-58` · checked 2026-12-10 · Fanatics, eBay, eBay (3-year), https://alt.xyz/itm/e410798f-9100-4a14-b71b-cfc249679a09/sold
 
-- **PSA 10**: 59 sales, newest 2026-11-29 at $1,100
-- **PSA 9**: 31 sales, newest 2026-11-26 at $316
-- **PSA 8**: 11 sales, newest 2026-10-17 at $230
-- **PSA 7**: 1 sale, newest 2026-11-16 at $130
-- **PSA 5**: 1 sale, newest 2026-11-08 at $82
-- **CGC 10**: 1 sale, newest 2026-05-15 at $300
-- **CGC 9.5**: 3 sales, newest 2026-10-12 at $216
-- **BGS 9.5**: 1 sale, newest 2026-07-25 at $280
-- **CGC 6.5**: 1 sale, newest 2026-11-09 at $70
+- **PSA 10**: 18 sales, newest 2026-12-06 at $745
+- **PSA 9**: 16 sales, newest 2026-11-26 at $316
+- **PSA 8**: 8 sales, newest 2026-10-17 at $230
+- **PSA 7**: 4 sales, newest 2026-11-16 at $130
+- **CGC 10**: 15 sales, newest 2026-11-09 at $428
+- **CGC 9.5**: 3 sales, newest 2026-10-11 at $216
+- **CGC 9**: 14 sales, newest 2026-10-31 at $300
+- **CGC 8.5**: 4 sales, newest 2026-08-23 at $94
+- **CGC 7**: 1 sale, newest 2026-07-26 at $53
+- **CGC 4**: 1 sale, newest 2026-11-30 at $54
+- **CGC 5**: 2 sales, newest 2026-10-01 at $45
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $43
+- **CGC 6**: 1 sale, newest 2026-07-26 at $44
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $70
+- **CGC 7.5**: 1 sale, newest 2026-02-13 at $65
+- **CGC Authentic**: 3 sales, newest 2026-07-19 at $48
+- **CGC Pristine 10**: 8 sales, newest 2026-11-03 at $1,450
 
 ## 1998 Pokémon Japanese Vending Series 3 Haunter #093
 `haunter-japanese-vending-series-3-93` · checked 2026-12-05 · Fanatics, Goldin, eBay, eBay (3-year)
@@ -23720,12 +23728,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-02-02 at $159
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Growlithe #45/110
-`growlithe-legendary-collection-reverse-holo-45` · checked 2026-12-04 · Fanatics, Goldin
+`growlithe-legendary-collection-reverse-holo-45` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/90d4ce37-fe7d-4d37-9ccf-1935ceb783ee/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,020
-- **PSA 8**: 2 sales, newest 2026-10-19 at $1,037
-- **PSA 7**: 2 sales, newest 2026-11-30 at $324
-- **BGS 8.5**: 1 sale, newest 2026-11-30 at $444
+- **PSA 10**: 8 sales, newest 2026-11-12 at $17,321
+- **PSA 9**: 15 sales, newest 2026-11-29 at $1,020
+- **PSA 8**: 15 sales, newest 2026-12-02 at $433
+- **PSA 7**: 17 sales, newest 2026-11-29 at $324
+- **PSA 6**: 14 sales, newest 2026-11-21 at $365
+- **PSA 5**: 6 sales, newest 2026-10-15 at $400
+- **PSA 4**: 1 sale, newest 2026-10-19 at $230
+- **PSA 3**: 1 sale, newest 2026-09-19 at $148
+- **PSA 1**: 6 sales, newest 2026-10-19 at $350
+- **BGS 9.5**: 1 sale, newest 2026-11-01 at $1,650
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $444
+- **PSA 1.5**: 1 sale, newest 2026-05-24 at $178
+- **PSA 8.5**: 1 sale, newest 2026-07-29 at $800
+- **TAG 10**: 1 sale, newest 2026-10-15 at $13,669
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Gyarados #12/110
 `gyarados-legendary-collection-reverse-holo-12` · checked 2026-12-04 · Fanatics, Goldin
