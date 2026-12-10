@@ -4361,3 +4361,5 @@ kakuna-ex-delta-species-reverse-holo-46 | ONEREAD-DONE | 2026-12-10 | replaced 1
 kakuna-japanese-topsun-green-back-14 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 15 from Alt; pop 8 grades
 kakuna-japanese-vending-series-1-14 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 75 from Alt; pop 27 grades
 kangaskhan-japanese-topsun-green-back-115 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 6 from Alt; pop 10 grades
+kangaskhan-japanese-vending-series-3-115 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 37 from Alt; pop 12 grades
+karen-s-tyranitar-japanese-vs-series-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 96 from Alt; pop 37 grades

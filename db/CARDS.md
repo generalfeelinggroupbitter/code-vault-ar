@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182661 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182756 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6995,15 +6995,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-02-13 at $45
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Kangaskhan #115
-`kangaskhan-japanese-vending-series-3-115` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
+`kangaskhan-japanese-vending-series-3-115` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/7fa6573f-4e06-4c52-83ec-400c88c8e648/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-02 at $710
-- **PSA 9**: 2 sales, newest 2026-11-02 at $234
-- **PSA 8**: 1 sale, newest 2026-11-22 at $90
-- **CGC 10**: 1 sale, newest 2026-03-31 at $110
-- **CGC 9**: 1 sale, newest 2026-10-26 at $49
+- **PSA 10**: 17 sales, newest 2026-12-07 at $727
+- **PSA 9**: 17 sales, newest 2026-11-15 at $110
+- **PSA 8**: 3 sales, newest 2026-11-22 at $90
+- **PSA 7**: 1 sale, newest 2026-10-17 at $69
+- **PSA 1**: 1 sale, newest 2026-10-06 at $100
 - **BGS 10 Black Label**: 1 sale, newest 2025-05-04 at $2,074
-- **CGC 5**: 1 sale, newest 2026-10-26 at $17
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Sandslash #28
 `sandslash-japanese-vending-series-3-28` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -19029,14 +19028,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2025-06-04 at $55
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Tyranitar #90 Holo
-`karen-s-tyranitar-japanese-vs-series-1st-edition-holo-90` · checked 2026-12-05 · -
+`karen-s-tyranitar-japanese-vs-series-1st-edition-holo-90` · checked 2026-12-10 · https://alt.xyz/itm/84ac59ce-fab2-4287-a6fa-e0dba8878a29/sold
 
-- **PSA 10**: 20 sales, newest 2026-12-03 at $2,340
-- **PSA 9**: 8 sales, newest 2026-12-02 at $650
-- **PSA 8**: 3 sales, newest 2025-11-28 at $165
-- **PSA 7**: 2 sales, newest 2026-11-01 at $326
-- **PSA 6**: 1 sale, newest 2026-07-18 at $166
-- **PSA 2**: 1 sale, newest 2026-04-29 at $300
+- **PSA 10**: 21 sales, newest 2026-12-08 at $2,000
+- **PSA 9**: 19 sales, newest 2026-12-01 at $650
+- **PSA 8**: 18 sales, newest 2026-11-24 at $399
+- **PSA 7**: 13 sales, newest 2026-11-12 at $380
+- **PSA 6**: 3 sales, newest 2026-07-22 at $200
+- **PSA 5**: 5 sales, newest 2026-11-11 at $233
+- **PSA 2**: 2 sales, newest 2026-10-09 at $450
+- **CGC 10**: 2 sales, newest 2026-11-01 at $1,170
+- **CGC 9**: 3 sales, newest 2026-08-02 at $590
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $405
+- **CGC 8**: 2 sales, newest 2026-11-01 at $500
+- **CGC 7**: 3 sales, newest 2026-11-18 at $300
+- **BGS 10**: 2 sales, newest 2026-08-23 at $3,840
+- **BGS 9.5**: 6 sales, newest 2026-10-30 at $910
+- **BGS 9**: 1 sale, newest 2026-05-02 at $450
+- **BGS 8.5**: 2 sales, newest 2026-09-22 at $350
+- **BGS 6.5**: 1 sale, newest 2026-11-15 at $194
+- **CGC 4.5**: 1 sale, newest 2026-05-01 at $150
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $2,760
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Umbreon #91 Holo
 `karen-s-umbreon-japanese-vs-series-1st-edition-holo-91` · checked 2026-12-05 · -
