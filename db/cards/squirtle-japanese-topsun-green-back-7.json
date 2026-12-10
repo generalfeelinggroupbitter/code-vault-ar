@@ -20,15 +20,170 @@
   "eBay",
   "Fanatics"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-11",
  "why": "set",
  "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate.",
  "sales": [
   {
-   "d": "2026-11-23",
+   "d": "2026-12-04",
+   "g": "PSA 6",
+   "usd": 64,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 5",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 6",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
    "g": "PSA 8",
-   "usd": 110.4,
-   "v": "Fanatics (auction, incl. buyer's premium)"
+   "usd": 110,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 7",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 7",
+   "usd": 108,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 8",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 8",
+   "usd": 108,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 280,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-13",
+   "g": "PSA 5",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-11",
+   "g": "PSA 9",
+   "usd": 245,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-19",
+   "g": "PSA 7",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 7",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-23",
+   "g": "PSA 9",
+   "usd": 341,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-18",
+   "g": "PSA 9",
+   "usd": 174,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-22",
+   "g": "PSA 6",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 9",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
   }
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c25d8db7-af23-4fbb-adf1-bf08bc263e4a/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   23
+  ],
+  [
+   "PSA 9",
+   62
+  ],
+  [
+   "PSA 8",
+   48
+  ],
+  [
+   "PSA 7",
+   41
+  ],
+  [
+   "PSA 6",
+   31
+  ],
+  [
+   "PSA 5",
+   28
+  ],
+  [
+   "PSA 4",
+   21
+  ],
+  [
+   "PSA 3",
+   8
+  ],
+  [
+   "PSA 2",
+   6
+  ],
+  [
+   "PSA 1",
+   3
+  ],
+  [
+   "PSA Authentic",
+   1
+  ],
+  [
+   "BGS 9.5",
+   1
+  ]
  ]
 }

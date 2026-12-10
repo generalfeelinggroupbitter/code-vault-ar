@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 225369 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 225411 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -413,9 +413,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 2 sales, newest 2026-11-20 at $22
 
 ## 1995 Pokémon Japanese Topsun Blue Back Squirtle (no number)
-`squirtle-japanese-topsun-blue-back` · checked 2026-12-05 · -
+`squirtle-japanese-topsun-blue-back` · checked 2026-12-11 · https://alt.xyz/itm/99a4bd92-5765-4f0a-9d24-818518011194/sold
 
-- **PSA 8**: 1 sale, newest 2025-07-24 at $155
+- **PSA 10**: 4 sales, newest 2026-11-01 at $9,600
+- **PSA 9**: 8 sales, newest 2026-12-06 at $597
+- **PSA 8**: 5 sales, newest 2026-11-01 at $234
+- **PSA 7**: 1 sale, newest 2026-10-07 at $280
+- **PSA 6**: 2 sales, newest 2026-08-15 at $110
+- **PSA 5**: 2 sales, newest 2026-06-15 at $71
+- **PSA 3**: 1 sale, newest 2026-08-17 at $48
+- **PSA 1**: 2 sales, newest 2026-10-09 at $99
+- **BGS 8.5**: 1 sale, newest 2026-06-21 at $139
 
 ## 1995 Pokémon Japanese Topsun Blue Back Starmie #121
 `starmie-japanese-topsun-blue-back-121` · checked 2026-12-05 · -
@@ -829,9 +837,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-13 at $115
 
 ## 1995 Pokémon Japanese Topsun Green Back Squirtle #7
-`squirtle-japanese-topsun-green-back-7` · checked 2026-12-05 · -
+`squirtle-japanese-topsun-green-back-7` · checked 2026-12-11 · https://alt.xyz/itm/c25d8db7-af23-4fbb-adf1-bf08bc263e4a/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-23 at $110
+- **PSA 9**: 5 sales, newest 2026-09-24 at $280
+- **PSA 8**: 4 sales, newest 2026-11-22 at $110
+- **PSA 7**: 4 sales, newest 2026-11-16 at $80
+- **PSA 6**: 3 sales, newest 2026-12-04 at $64
+- **PSA 5**: 2 sales, newest 2026-11-29 at $100
 
 ## 1995 Pokémon Japanese Topsun Green Back Starmie #121
 `starmie-japanese-topsun-green-back-121` · checked 2026-12-05 · -

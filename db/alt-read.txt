@@ -5081,3 +5081,5 @@ squirtle-ex-crystal-guardians-reverse-holo-63 | ONEREAD-DONE | 2026-12-11 | repl
 squirtle-ex-crystal-guardians-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 84 from Alt; pop 33 grades
 squirtle-ex-firered-leafgreen-reverse-holo-82 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 1 from Alt
 squirtle-expedition-reverse-holo-131 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 64 from Alt; pop 31 grades
+squirtle-japanese-topsun-blue-back | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 25 from Alt; pop 13 grades
+squirtle-japanese-topsun-green-back-7 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 18 from Alt; pop 12 grades
