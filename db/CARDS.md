@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228782 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228803 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -439,9 +439,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-01-08 at $13
 
 ## 1995 Pokémon Japanese Topsun Blue Back Tangela #114
-`tangela-japanese-topsun-blue-back-114` · checked 2026-12-05 · -
+`tangela-japanese-topsun-blue-back-114` · checked 2026-12-11 · https://alt.xyz/itm/b59e1ac3-581a-416b-9f63-4a2751568d11/sold
 
-- **PSA 8**: 1 sale, newest 2024-03-07 at $60
+- **PSA 9**: 4 sales, newest 2026-11-01 at $300
+- **PSA 8**: 2 sales, newest 2026-11-17 at $70
+- **PSA 6**: 5 sales, newest 2026-10-04 at $20
+- **PSA 4**: 4 sales, newest 2026-11-20 at $16
+- **PSA 3**: 1 sale, newest 2025-12-29 at $9
 
 ## 1995 Pokémon Japanese Topsun Blue Back Venusaur #3
 `venusaur-japanese-topsun-blue-back-3` · checked 2026-12-05 · -
@@ -43864,9 +43868,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-04 at $1,290
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Tangela #87 Reverse Holo
-`tangela-great-encounters-reverse-holo-87` · checked 2026-12-07 · -
+`tangela-great-encounters-reverse-holo-87` · checked 2026-12-11 · https://alt.xyz/itm/2eb62e2b-2e9f-4c53-bfe1-967c97798ed1/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $170
+- **PSA 9**: 3 sales, newest 2026-12-03 at $170
+- **CGC 10**: 1 sale, newest 2025-12-21 at $17
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-08-25 at $225
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Tangrowth #10 Holo
 `tangrowth-great-encounters-holo-10` · checked 2026-12-08 · -
