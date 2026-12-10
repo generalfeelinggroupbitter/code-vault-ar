@@ -4708,3 +4708,5 @@ octillery-ex-unseen-forces-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 3 sale
 oddish-aquapolis-reverse-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 15 from Alt; pop 18 grades
 omanyte-ex-legend-maker-reverse-holo-60 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 94 from Alt; pop 33 grades
 omanyte-japanese-vending-series-2-138 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 51 from Alt; pop 25 grades
+omanyte-japanese-vending-series-3-138 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 51 from Alt; pop 25 grades
+omastar-ex-legend-maker-reverse-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 44 from Alt; pop 27 grades
