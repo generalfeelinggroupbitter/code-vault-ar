@@ -5013,3 +5013,5 @@ shining-kabutops-neo-destiny-unlimited-holo-108 | ONEREAD-DONE | 2026-12-11 | re
 shining-magikarp-japanese-neo-revelation-holo-129 | ONEREAD-DONE | 2026-12-11 | replaced 34 sales of the last 12 months with 100 from Alt; pop 40 grades
 shining-magikarp-neo-revelation-1st-edition-holo-66 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 177 from Alt; pop 49 grades
 shining-mewtwo-japanese-neo-destiny-holo-150 | ONEREAD-DONE | 2026-12-11 | replaced 34 sales of the last 12 months with 77 from Alt; pop 26 grades
+shining-mewtwo-neo-destiny-unlimited-holo-109 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 256 from Alt; pop 53 grades
+shining-noctowl-japanese-neo-destiny-holo-164 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 49 from Alt; pop 25 grades
