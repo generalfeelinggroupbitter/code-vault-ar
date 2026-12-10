@@ -5125,3 +5125,16 @@ swampert-ex-ex-crystal-guardians-holo-98 | ONEREAD-DONE | 2026-12-11 | replaced 
 swampert-ex-ex-team-magma-vs-team-aqua-holo-95 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 122 from Alt; pop 36 grades
 swampert-ex-ruby-sapphire-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 115 from Alt; pop 38 grades
 swampert-ex-ruby-sapphire-reverse-holo-23 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 42 from Alt; pop 25 grades
+spearow-ex-firered-leafgreen-reverse-holo-81 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Spearow #81 (x3)
+sprigatito-sv-black-star-promo-191-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+squirtle-ex-firered-leafgreen-reverse-holo-83 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+stantler-ex-unseen-forces-reverse-holo-32 | MACHINE-FAIL | 2026-12-11 | no sales on https://alt.xyz/itm/3f55f955-d2ad-4021-a6be-bd212c843d6e/sold
+starmie-japanese-split-earth-holo-45 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+starmie-japanese-topsun-blue-back-121 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Part 2 Green Starmie #121 / 1995 Pokemon Topsun Blue Backs Golbat #42
+steelix-japanese-wind-from-the-sea-holo-73 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+steves-beldum-sv-black-star-promo-207-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2025 Pokemon Black Star Promos Steven Rival Battle Deck Steven's Beldum #207 (x3)
+sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+sudowoodo-japanese-wind-from-the-sea-holo-58 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+suicune-shining-fates-shiny-vault-sv022 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+suicune-v-sar-japanese-vstar-universe-215 | MACHINE-FAIL | 2026-12-11 | no sales on https://alt.xyz/itm/35951469-b8a2-4815-a968-4d5b69043821/sold
+swalot-ex-crystal-guardians-holo-11 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
