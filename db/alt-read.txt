@@ -4634,3 +4634,5 @@ misdreavus-japanese-neo-revelation-holo-200 | ONEREAD-DONE | 2026-12-10 | replac
 misty-s-golduck-japanese-leaders-stadium-55-holo | ONEREAD-DONE | 2026-12-10 | replaced 42 sales of the last 12 months with 149 from Alt; pop 42 grades
 misty-s-gyarados-japanese-leaders-stadium-130-holo | ONEREAD-DONE | 2026-12-10 | replaced 84 sales of the last 12 months with 202 from Alt; pop 49 grades
 misty-s-seadra-japanese-leaders-stadium-117-holo | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 146 from Alt; pop 40 grades
+misty-s-tears-japanese-leaders-stadium | ONEREAD-DONE | 2026-12-10 | replaced 19 sales of the last 12 months with 5 from Alt
+misty-s-tentacruel-japanese-leaders-stadium-73-holo | ONEREAD-DONE | 2026-12-10 | replaced 37 sales of the last 12 months with 183 from Alt; pop 39 grades

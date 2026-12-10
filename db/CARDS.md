@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 199233 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 199365 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6188,39 +6188,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-09-13 at $18
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Tears
-`misty-s-tears-japanese-leaders-stadium` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
+`misty-s-tears-japanese-leaders-stadium` · checked 2026-12-10 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/f2534b3f-6470-43cf-bc09-2dd51a869ebe/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $1,098
-- **PSA 9**: 5 sales, newest 2026-12-02 at $275
-- **PSA 8**: 2 sales, newest 2026-12-01 at $150
-- **PSA 5**: 1 sale, newest 2026-12-01 at $70
-- **CGC 10**: 2 sales, newest 2026-12-02 at $405
-- **CGC 9**: 1 sale, newest 2026-11-29 at $98
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $120
-- **CGC 7**: 1 sale, newest 2026-11-26 at $81
-- **CGC 5**: 1 sale, newest 2026-11-09 at $46
-- **CGC 5.5**: 2 sales, newest 2026-11-15 at $69
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $52
-- **CGC Authentic**: 1 sale, newest 2026-11-16 at $41
+- **PSA 10**: 1 sale, newest 2025-08-08 at $719
+- **SGC 7**: 1 sale, newest 2026-10-18 at $101
+- **SGC 8**: 2 sales, newest 2026-05-10 at $105
+- **SGC 8.5**: 1 sale, newest 2026-04-03 at $118
+- **SGC 9**: 1 sale, newest 2026-03-08 at $200
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Tentacruel #73 Holo
-`misty-s-tentacruel-japanese-leaders-stadium-73-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`misty-s-tentacruel-japanese-leaders-stadium-73-holo` · checked 2026-12-10 · Alt, Fanatics, eBay, https://alt.xyz/itm/0d57d21f-8546-47d6-90f2-9f76d7fc1805/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-14 at $291
-- **PSA 9**: 8 sales, newest 2026-11-29 at $79
-- **PSA 8**: 4 sales, newest 2026-11-22 at $57
-- **PSA 7**: 1 sale, newest 2026-11-29 at $33
-- **PSA 6**: 1 sale, newest 2026-11-26 at $20
-- **PSA 4**: 1 sale, newest 2026-11-19 at $10
-- **CGC 10**: 1 sale, newest 2026-11-21 at $72
-- **CGC 9**: 2 sales, newest 2026-12-01 at $75
-- **CGC 8.5**: 6 sales, newest 2026-11-23 at $49
-- **CGC 8**: 2 sales, newest 2026-11-30 at $24
-- **CGC 7**: 1 sale, newest 2026-11-09 at $23
-- **CGC 6.5**: 2 sales, newest 2026-11-08 at $14
-- **CGC 7.5**: 5 sales, newest 2026-12-01 at $33
-- **CGC Authentic**: 1 sale, newest 2026-11-28 at $9
-- **CGC Pristine 10**: 1 sale, newest 2026-11-16 at $225
+- **PSA 10**: 15 sales, newest 2026-12-06 at $495
+- **PSA 9**: 17 sales, newest 2026-12-04 at $65
+- **PSA 8**: 16 sales, newest 2026-11-22 at $57
+- **PSA 7**: 16 sales, newest 2026-11-29 at $33
+- **PSA 6**: 11 sales, newest 2026-11-26 at $20
+- **PSA 5**: 5 sales, newest 2026-10-24 at $122
+- **PSA 4**: 7 sales, newest 2026-12-06 at $20
+- **PSA 3**: 4 sales, newest 2026-10-24 at $35
+- **PSA 1**: 6 sales, newest 2026-10-25 at $55
+- **CGC 10**: 12 sales, newest 2026-12-04 at $71
+- **CGC 9.5**: 2 sales, newest 2026-10-15 at $123
+- **CGC 9**: 9 sales, newest 2026-12-08 at $65
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $49
+- **CGC 8**: 7 sales, newest 2026-11-29 at $24
+- **CGC 7**: 4 sales, newest 2026-11-08 at $23
+- **BGS 9**: 2 sales, newest 2026-08-09 at $32
+- **BGS 8.5**: 4 sales, newest 2026-06-25 at $28
+- **BGS 8**: 2 sales, newest 2026-04-23 at $16
+- **BGS 7.5**: 3 sales, newest 2026-05-26 at $45
+- **CGC 6**: 1 sale, newest 2026-05-24 at $47
+- **CGC 6.5**: 5 sales, newest 2026-11-08 at $14
+- **CGC 7.5**: 10 sales, newest 2026-12-01 at $33
+- **CGC Authentic**: 7 sales, newest 2026-11-27 at $9
+- **CGC Pristine 10**: 4 sales, newest 2026-11-18 at $900
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Rocket's Hitmonchan #107 Holo
 `rocket-s-hitmonchan-japanese-leaders-stadium-107-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
