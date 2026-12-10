@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 209128 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 209249 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27751,11 +27751,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-23 at $1,300
 
 ## 2002 Pokémon Skyridge Holo Raichu #H25/165
-`raichu-skyridge-holo-h25` · checked 2026-12-04 · Fanatics, Goldin
+`raichu-skyridge-holo-h25` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/a8fe5a08-76c1-4395-b911-bc019b88e973/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $8,700
-- **PSA 8**: 1 sale, newest 2026-03-02 at $317
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $3,306
+- **PSA 10**: 16 sales, newest 2026-12-03 at $6,900
+- **PSA 9**: 15 sales, newest 2026-11-26 at $1,122
+- **PSA 8**: 13 sales, newest 2026-11-19 at $598
+- **PSA 7**: 7 sales, newest 2026-11-29 at $445
+- **PSA 6**: 7 sales, newest 2026-11-17 at $475
+- **PSA 5**: 1 sale, newest 2026-12-02 at $400
+- **PSA 3**: 1 sale, newest 2026-04-25 at $175
+- **PSA 2**: 1 sale, newest 2026-11-02 at $194
+- **PSA 1**: 1 sale, newest 2026-11-04 at $205
+- **CGC 10**: 7 sales, newest 2026-12-09 at $1,300
+- **CGC 9.5**: 1 sale, newest 2026-01-19 at $340
+- **CGC 9**: 2 sales, newest 2026-09-25 at $799
+- **CGC 8.5**: 4 sales, newest 2026-10-08 at $795
+- **CGC 8**: 1 sale, newest 2026-07-08 at $523
+- **BGS 9.5**: 1 sale, newest 2026-11-11 at $1,575
+- **BGS 9**: 3 sales, newest 2026-11-22 at $696
+- **BGS 8.5**: 2 sales, newest 2026-05-06 at $650
+- **BGS 8**: 1 sale, newest 2026-08-03 at $518
+- **CGC 7.5**: 1 sale, newest 2026-11-19 at $400
+- **CGC Pristine 10**: 4 sales, newest 2026-10-29 at $6,256
 
 ## 2002 Pokémon Skyridge Holo Raikou #H26/165
 `raikou-skyridge-holo-h26` · checked 2026-12-04 · Fanatics, Goldin
@@ -44278,9 +44295,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $99
 
 ## 2022 Pokémon Japanese Star Birth Raichu V #106/100 Full Art
-`raichu-v-japanese-star-birth-full-art-106` · checked 2026-12-07 · -
+`raichu-v-japanese-star-birth-full-art-106` · checked 2026-12-11 · https://alt.xyz/itm/05dd5aaa-6829-449a-9b7e-e9979e0b84df/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $51
+- **PSA 10**: 11 sales, newest 2026-09-11 at $65
+- **PSA 9**: 2 sales, newest 2026-10-20 at $50
+- **CGC 10**: 8 sales, newest 2026-11-15 at $16
+- **CGC 9**: 1 sale, newest 2026-08-01 at $15
+- **BGS 9.5**: 3 sales, newest 2026-10-18 at $24
+- **CGC Pristine 10**: 13 sales, newest 2026-12-03 at $51
 
 ## 2022 Pokémon Japanese Star Birth Shaymin VSTAR #013/100 Holo
 `shaymin-vstar-japanese-star-birth-holo-013` · checked 2026-12-07 · -
