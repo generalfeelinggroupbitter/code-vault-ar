@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 200917 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 200976 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19297,12 +19297,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-29 at $2,000
 
 ## 2001 Pokémon Japanese The Town on No Map Nidoking #049 Holo 1st Edition
-`nidoking-japanese-the-town-on-no-map-1st-edition-holo-49` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`nidoking-japanese-the-town-on-no-map-1st-edition-holo-49` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/e8bea9f7-5c0d-4048-9d1b-03e3ddc89054/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $1,140
-- **CGC 10**: 1 sale, newest 2026-10-29 at $2,000
-- **CGC 6.5**: 2 sales, newest 2026-11-09 at $49
-- **CGC Pristine 10**: 1 sale, newest 2026-04-30 at $750
+- **PSA 10**: 15 sales, newest 2026-11-26 at $873
+- **PSA 9**: 13 sales, newest 2026-11-05 at $288
+- **PSA 8**: 2 sales, newest 2026-04-29 at $120
+- **PSA 7**: 2 sales, newest 2026-04-17 at $80
+- **PSA 6**: 1 sale, newest 2026-07-14 at $120
+- **CGC 10**: 4 sales, newest 2026-10-21 at $590
+- **CGC 9.5**: 1 sale, newest 2026-09-08 at $239
+- **CGC 9**: 2 sales, newest 2026-10-11 at $186
+- **CGC 8**: 1 sale, newest 2026-02-06 at $75
+- **BGS 9.5**: 1 sale, newest 2026-03-16 at $282
+- **BGS 8.5**: 2 sales, newest 2026-08-30 at $133
+- **CGC 6**: 1 sale, newest 2026-01-04 at $47
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $49
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $86
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $34
+- **CGC Pristine 10**: 5 sales, newest 2026-10-29 at $2,000
 
 ## 2001 Pokémon Japanese The Town on No Map Psyduck #020 (Unlimited)
 `psyduck-japanese-the-town-on-no-map-20` · checked 2026-12-04 · eBay (3-year)
@@ -24081,21 +24093,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-30 at $1,090
 
 ## 2002 Pokémon Japanese Wind from the Sea Nidoking #088 Holo (Crystal type) 1st Edition
-`nidoking-japanese-wind-from-the-sea-1st-edition-holo-88` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
+`nidoking-japanese-wind-from-the-sea-1st-edition-holo-88` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/d7e5ff69-2042-446c-b3bf-bbd649f3bb41/sold
 
-- **PSA 10**: 26 sales, newest 2026-10-12 at $8,601
-- **PSA 9**: 10 sales, newest 2026-10-16 at $4,000
-- **PSA 8**: 4 sales, newest 2026-09-07 at $2,500
-- **PSA 7**: 1 sale, newest 2026-08-02 at $1,500
+- **PSA 10**: 31 sales, newest 2026-11-19 at $9,338
+- **PSA 9**: 9 sales, newest 2026-10-16 at $4,000
+- **PSA 8**: 5 sales, newest 2026-09-07 at $2,500
+- **PSA 7**: 4 sales, newest 2026-08-02 at $1,500
 - **PSA 6**: 1 sale, newest 2026-09-03 at $1,275
 - **PSA 1**: 1 sale, newest 2026-09-14 at $1,000
 - **CGC 10**: 1 sale, newest 2025-07-16 at $1,600
 - **CGC 9.5**: 1 sale, newest 2025-08-03 at $1,330
-- **CGC 8**: 1 sale, newest 2026-11-16 at $1,230
+- **CGC 8**: 1 sale, newest 2026-11-15 at $1,230
 - **BGS 10**: 1 sale, newest 2025-09-12 at $3,200
-- **BGS 9.5**: 2 sales, newest 2026-02-16 at $2,300
+- **BGS 9.5**: 4 sales, newest 2026-04-02 at $2,311
 - **BGS 9**: 3 sales, newest 2026-10-07 at $2,400
-- **BGS 8**: 2 sales, newest 2026-10-20 at $1,925
+- **BGS 8**: 4 sales, newest 2026-10-20 at $1,925
 
 ## 2002 Pokémon Japanese Wind from the Sea Ninetales #023 Holo (Unlimited)
 `ninetales-japanese-wind-from-the-sea-holo-23` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
