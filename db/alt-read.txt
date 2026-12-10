@@ -4726,3 +4726,5 @@ palkia-lv-x-great-encounters-106-holo | ONEREAD-DONE | 2026-12-10 | replaced 68 
 palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 46 from Alt; pop 25 grades
 paras-japanese-topsun-blue-back-46 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 4 from Alt; pop 8 grades
 parasect-aquapolis-reverse-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 24 from Alt; pop 19 grades
+parasect-japanese-vending-series-1-47 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 77 from Alt; pop 24 grades
+pecharunt-sv-black-star-promo-129-holo | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 125 from Alt; pop 26 grades

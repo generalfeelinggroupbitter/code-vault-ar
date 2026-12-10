@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 203402 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 203591 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6520,13 +6520,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 3 sales, newest 2026-12-01 at $23
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Parasect #47
-`parasect-japanese-vending-series-1-47` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`parasect-japanese-vending-series-1-47` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/8fdba986-be6b-4dd9-b2b5-163becdb79fe/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-26 at $750
-- **CGC 10**: 1 sale, newest 2026-10-08 at $88
-- **CGC 9**: 3 sales, newest 2026-11-16 at $34
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $24
-- **CGC 8**: 3 sales, newest 2026-11-02 at $18
+- **PSA 10**: 18 sales, newest 2026-11-19 at $400
+- **PSA 9**: 16 sales, newest 2026-11-26 at $90
+- **PSA 8**: 7 sales, newest 2026-08-05 at $50
+- **PSA 2**: 2 sales, newest 2026-10-27 at $20
+- **CGC 10**: 11 sales, newest 2026-12-07 at $57
+- **CGC 9.5**: 1 sale, newest 2026-10-14 at $30
+- **CGC 9**: 9 sales, newest 2026-11-29 at $19
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $33
+- **CGC 8**: 5 sales, newest 2026-11-01 at $18
+- **CGC 4.5**: 1 sale, newest 2026-08-09 at $8
+- **CGC 5**: 1 sale, newest 2026-11-29 at $9
+- **CGC 7.5**: 1 sale, newest 2026-03-31 at $7
+- **CGC Authentic**: 2 sales, newest 2026-07-19 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-08-07 at $118
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Pidgey #16
 `pidgey-japanese-vending-series-1-16` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -46207,9 +46216,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-15 at $32
 
 ## Pokémon SV Black Star Promo #129 Pecharunt
-`pecharunt-sv-black-star-promo-129-holo` · checked 2026-12-07 · -
+`pecharunt-sv-black-star-promo-129-holo` · checked 2026-12-10 · https://alt.xyz/itm/f2555625-52da-4717-8ec7-33bb1d96f932/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $57
+- **PSA 10**: 16 sales, newest 2026-12-04 at $33
+- **PSA 9**: 16 sales, newest 2026-12-07 at $13
+- **PSA 8**: 16 sales, newest 2026-12-09 at $13
+- **PSA 7**: 6 sales, newest 2026-10-24 at $12
+- **PSA 6**: 4 sales, newest 2026-12-04 at $12
+- **PSA 5**: 1 sale, newest 2026-11-06 at $24
+- **CGC 10**: 16 sales, newest 2026-11-24 at $23
+- **CGC 9.5**: 5 sales, newest 2026-11-15 at $8
+- **CGC 9**: 16 sales, newest 2026-11-10 at $10
+- **CGC 8.5**: 8 sales, newest 2026-11-18 at $11
+- **BGS 9.5**: 1 sale, newest 2026-10-01 at $22
+- **BGS 9**: 2 sales, newest 2026-11-30 at $5
+- **CGC 5**: 1 sale, newest 2026-10-25 at $7
+- **CGC 7.5**: 1 sale, newest 2026-08-01 at $15
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $6
+- **CGC Pristine 10**: 13 sales, newest 2026-11-29 at $25
+- **SGC 10**: 1 sale, newest 2026-06-04 at $6
+- **SGC 9.5**: 1 sale, newest 2026-11-08 at $4
 
 ## Pokémon SV Black Star Promo #131 Kingdra ex
 `kingdra-ex-sv-black-star-promo-131-holo` · checked 2026-12-10 · https://alt.xyz/itm/bb358dfe-398d-43b7-84dc-f1bd5dddab0c/sold
