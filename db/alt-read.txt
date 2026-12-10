@@ -5097,3 +5097,5 @@ staryu-japanese-topsun-blue-back-120 | ONEREAD-DONE | 2026-12-11 | replaced 0 sa
 staryu-japanese-vending-series-3-120 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 85 from Alt; pop 25 grades
 staryu-skyridge-reverse-holo-103 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 31 from Alt; pop 22 grades
 steelix-aquapolis-holo-h23 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 98 from Alt; pop 39 grades
+steelix-ex-ex-unseen-forces-holo-109 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 84 from Alt; pop 36 grades
+steelix-japanese-mysterious-mountains-holo-74 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 40 from Alt; pop 17 grades

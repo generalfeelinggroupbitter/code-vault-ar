@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 226285 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 226401 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24805,10 +24805,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-11-14 at $2,075
 
 ## 2002 Pokémon Japanese Mysterious Mountains Steelix #074 Holo (Unlimited)
-`steelix-japanese-mysterious-mountains-holo-74` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`steelix-japanese-mysterious-mountains-holo-74` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/ddd27170-1913-4a31-99b8-e0be6662f765/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $2,000
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $174
+- **PSA 10**: 16 sales, newest 2026-10-22 at $1,075
+- **PSA 9**: 10 sales, newest 2026-11-01 at $307
+- **PSA 8**: 8 sales, newest 2026-11-28 at $228
+- **PSA 7**: 1 sale, newest 2026-02-24 at $90
+- **PSA 6**: 2 sales, newest 2026-09-14 at $155
+- **PSA 3**: 1 sale, newest 2026-12-08 at $60
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $174
+- **BGS 7.5**: 1 sale, newest 2026-08-30 at $145
 
 ## 2002 Pokémon Japanese Mysterious Mountains Xatu #047 Holo (Unlimited)
 `xatu-japanese-mysterious-mountains-holo-47` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -36228,11 +36234,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2023-09-13 at $55
 
 ## 2005 Pokémon EX Unseen Forces Steelix ex #109 Holo
-`steelix-ex-ex-unseen-forces-holo-109` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`steelix-ex-ex-unseen-forces-holo-109` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/c6c0e16b-6e31-4623-b83d-0b7a2cbb111a/sold
 
-- **PSA 9**: 1 sale, newest 2025-05-30 at $600
-- **PSA 8**: 5 sales, newest 2026-03-20 at $350
-- **CGC 4**: 1 sale, newest 2026-11-12 at $169
+- **PSA 10**: 2 sales, newest 2026-08-06 at $15,000
+- **PSA 9**: 17 sales, newest 2026-11-01 at $3,960
+- **PSA 8**: 15 sales, newest 2026-12-09 at $785
+- **PSA 7**: 4 sales, newest 2026-10-31 at $800
+- **PSA 6**: 5 sales, newest 2026-12-09 at $285
+- **PSA 5**: 4 sales, newest 2026-10-10 at $217
+- **PSA 4**: 2 sales, newest 2026-08-02 at $184
+- **PSA 2**: 2 sales, newest 2026-12-04 at $123
+- **PSA 1**: 3 sales, newest 2026-08-23 at $218
+- **CGC 10**: 3 sales, newest 2026-10-01 at $1,850
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $444
+- **CGC 9**: 6 sales, newest 2026-08-23 at $432
+- **CGC 8.5**: 6 sales, newest 2026-12-04 at $410
+- **CGC 8**: 2 sales, newest 2026-10-18 at $513
+- **BGS 9**: 6 sales, newest 2026-11-15 at $601
+- **BGS 8.5**: 1 sale, newest 2026-06-28 at $294
+- **BGS 4**: 1 sale, newest 2026-08-16 at $92
+- **CGC 4**: 1 sale, newest 2026-11-11 at $169
+- **CGC 5.5**: 2 sales, newest 2026-08-08 at $145
+- **CGC 6.5**: 1 sale, newest 2026-06-21 at $11
+- **CGC 7.5**: 1 sale, newest 2026-02-01 at $148
 
 ## 2005 Pokémon EX Unseen Forces Sudowoodo #15 Reverse Holo
 `sudowoodo-ex-unseen-forces-reverse-holo-15` · checked 2026-12-06 · eBay, Goldin, Heritage
