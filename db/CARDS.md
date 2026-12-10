@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 212128 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 212256 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33389,10 +33389,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-03-18 at $120
 
 ## 2005 Pokémon EX Emerald Registeel ex #100 Holo
-`registeel-ex-ex-emerald-holo-100` · checked 2026-12-08 · eBay
+`registeel-ex-ex-emerald-holo-100` · checked 2026-12-11 · eBay, https://alt.xyz/itm/975e931c-e804-47e5-93f8-8bc7a1fec245/sold
 
-- **PSA 8**: 3 sales, newest 2026-01-22 at $190
-- **CGC 9.5**: 1 sale, newest 2026-10-10 at $600
+- **PSA 10**: 5 sales, newest 2026-11-12 at $13,320
+- **PSA 9**: 16 sales, newest 2026-12-03 at $641
+- **PSA 8**: 17 sales, newest 2026-12-02 at $450
+- **PSA 7**: 4 sales, newest 2026-12-05 at $370
+- **PSA 6**: 4 sales, newest 2026-08-17 at $170
+- **PSA 5**: 3 sales, newest 2026-07-26 at $90
+- **PSA 4**: 2 sales, newest 2026-06-11 at $100
+- **PSA 2**: 1 sale, newest 2026-03-03 at $68
+- **PSA 1**: 2 sales, newest 2026-03-12 at $150
+- **CGC 10**: 3 sales, newest 2026-03-30 at $675
+- **CGC 9.5**: 3 sales, newest 2026-10-26 at $576
+- **CGC 9**: 5 sales, newest 2026-09-30 at $399
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $300
+- **CGC 8**: 1 sale, newest 2026-11-29 at $182
+- **BGS 9**: 3 sales, newest 2026-10-09 at $548
+- **BGS 8.5**: 1 sale, newest 2026-10-22 at $356
+- **CGC 4**: 1 sale, newest 2026-04-26 at $58
+- **CGC 5**: 1 sale, newest 2026-11-15 at $67
+- **CGC 7.5**: 1 sale, newest 2026-04-18 at $89
+- **CGC Authentic**: 3 sales, newest 2026-10-26 at $80
 
 ## 2005 Pokémon EX Emerald Rhydon #19 Reverse Holo
 `rhydon-ex-emerald-reverse-holo-19` · checked 2026-12-08 · eBay
@@ -37005,11 +37023,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-06-28 at $41
 
 ## 2006 Pokémon EX Holon Phantoms Regirock #28 Reverse Holo
-`regirock-ex-holon-phantoms-reverse-holo-28` · checked 2026-12-07 · eBay
+`regirock-ex-holon-phantoms-reverse-holo-28` · checked 2026-12-11 · eBay, https://alt.xyz/itm/c4a1aca6-7814-496d-a8f0-d3070bc2eed1/sold
 
-- **PSA 10**: 1 sale, newest 2024-09-26 at $125
-- **PSA 9**: 1 sale, newest 2026-04-02 at $228
-- **PSA 7**: 1 sale, newest 2026-05-20 at $71
+- **PSA 10**: 5 sales, newest 2026-07-22 at $1,050
+- **PSA 9**: 16 sales, newest 2026-12-03 at $324
+- **PSA 8**: 3 sales, newest 2026-11-18 at $221
+- **PSA 7**: 7 sales, newest 2026-12-07 at $91
+- **PSA 6**: 1 sale, newest 2026-09-03 at $81
+- **PSA 2**: 1 sale, newest 2026-08-21 at $12
+- **PSA 1**: 7 sales, newest 2026-12-04 at $71
+- **CGC 10**: 4 sales, newest 2026-08-09 at $300
+- **CGC 9.5**: 1 sale, newest 2026-03-02 at $78
+- **CGC 9**: 4 sales, newest 2026-09-04 at $175
+- **CGC 8.5**: 2 sales, newest 2026-11-10 at $91
+- **CGC 8**: 1 sale, newest 2026-01-08 at $26
+- **CGC 7**: 2 sales, newest 2026-10-06 at $55
+- **BGS 9.5**: 1 sale, newest 2026-09-30 at $1,301
 
 ## 2006 Pokémon EX Holon Phantoms Registeel #29 Reverse Holo
 `registeel-ex-holon-phantoms-reverse-holo-29` · checked 2026-12-07 · eBay
