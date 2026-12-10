@@ -4249,3 +4249,5 @@ hitmonchan-ex-ex-ruby-sapphire-holo-98 | ONEREAD-DONE | 2026-12-10 | replaced 17
 hitmonchan-japanese-topsun-blue-back-107 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 20 from Alt; pop 22 grades
 hitmonchan-japanese-vending-series-2-107 | ONEREAD-DONE | 2026-12-10 | replaced 41 sales of the last 12 months with 42 from Alt; pop 21 grades
 hitmonlee-ex-unseen-forces-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 1 from Alt; pop 4 grades
+hitmonlee-expedition-reverse-holo-81 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 45 from Alt; pop 27 grades
+hitmonlee-japanese-vending-series-2-106 | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 47 from Alt; pop 25 grades

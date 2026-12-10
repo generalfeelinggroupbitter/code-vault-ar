@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 176454 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 176527 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6812,12 +6812,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-07-12 at $12
 
 ## 1998 Pokémon Japanese Vending Series 2 Hitmonlee #106
-`hitmonlee-japanese-vending-series-2-106` · checked 2026-12-04 · Heritage, eBay, eBay (3-year)
+`hitmonlee-japanese-vending-series-2-106` · checked 2026-12-10 · Heritage, eBay, eBay (3-year), https://alt.xyz/itm/ac82c61d-9df8-489c-a991-52df0f2c97e3/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-02 at $3,125
-- **PSA 9**: 5 sales, newest 2026-11-02 at $300
-- **PSA 8**: 2 sales, newest 2026-07-05 at $115
-- **CGC 10**: 1 sale, newest 2026-05-14 at $150
+- **PSA 10**: 15 sales, newest 2026-10-11 at $1,750
+- **PSA 9**: 13 sales, newest 2026-11-04 at $351
+- **PSA 8**: 5 sales, newest 2026-12-06 at $96
+- **CGC 10**: 4 sales, newest 2026-10-22 at $386
+- **CGC 9.5**: 1 sale, newest 2026-02-03 at $50
+- **CGC 9**: 3 sales, newest 2026-10-20 at $150
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $59
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $11
+- **CGC 5.5**: 2 sales, newest 2026-12-02 at $26
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $16
 
 ## 1998 Pokémon Japanese Vending Series 2 Kabuto #140
 `kabuto-japanese-vending-series-2-140` · checked 2026-12-04 · eBay, eBay (3-year)
@@ -21798,9 +21804,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-19 at $125
 
 ## 2002 Pokémon Expedition Reverse Holo Hitmonlee #81/165
-`hitmonlee-expedition-reverse-holo-81` · checked 2026-12-04 · Fanatics
+`hitmonlee-expedition-reverse-holo-81` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/49b85814-3659-4421-87d8-b6c69a6ccd82/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-30 at $432
+- **PSA 10**: 4 sales, newest 2026-09-20 at $1,925
+- **PSA 9**: 11 sales, newest 2026-11-26 at $204
+- **PSA 8**: 10 sales, newest 2026-11-23 at $180
+- **PSA 7**: 1 sale, newest 2026-08-16 at $80
+- **PSA 5**: 1 sale, newest 2026-08-27 at $50
+- **PSA 3**: 1 sale, newest 2026-10-05 at $24
+- **PSA 1**: 3 sales, newest 2026-10-28 at $120
+- **CGC 10**: 3 sales, newest 2026-11-29 at $432
+- **CGC 9.5**: 2 sales, newest 2026-05-28 at $67
+- **CGC 9**: 5 sales, newest 2026-10-06 at $150
+- **CGC 8.5**: 1 sale, newest 2026-04-27 at $50
+- **CGC 8**: 2 sales, newest 2026-07-15 at $40
+- **CGC 7.5**: 1 sale, newest 2026-09-15 at $40
 
 ## 2002 Pokémon Expedition Reverse Holo Houndour #113/165
 `houndour-expedition-reverse-holo-113` · checked 2026-12-04 · Fanatics
