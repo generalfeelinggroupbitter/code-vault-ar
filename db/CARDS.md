@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 227257 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 227328 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20140,14 +20140,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-01 at $103
 
 ## 2001 Pokémon Japanese The Town on No Map Suicune #031 Holo (Unlimited)
-`suicune-japanese-the-town-on-no-map-holo-31` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`suicune-japanese-the-town-on-no-map-holo-31` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/1652525d-0712-4acc-be0c-c8b132a41e3d/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-09 at $3,840
+- **PSA 10**: 11 sales, newest 2026-11-19 at $2,980
+- **PSA 9**: 10 sales, newest 2026-11-28 at $610
+- **PSA 8**: 3 sales, newest 2026-10-11 at $450
+- **PSA 6**: 1 sale, newest 2026-11-24 at $237
+- **PSA 5**: 2 sales, newest 2026-06-30 at $200
+- **CGC 10**: 1 sale, newest 2026-04-29 at $485
+- **BGS 8.5**: 1 sale, newest 2026-08-21 at $300
 
 ## 2001 Pokémon Japanese The Town on No Map Suicune #031 Holo 1st Edition
-`suicune-japanese-the-town-on-no-map-1st-edition-holo-31` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`suicune-japanese-the-town-on-no-map-1st-edition-holo-31` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/00a9467d-b808-4d6c-8e9f-811705a71888/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-24 at $2,500
+- **PSA 10**: 16 sales, newest 2026-12-07 at $2,338
+- **PSA 9**: 16 sales, newest 2026-11-30 at $700
+- **PSA 8**: 13 sales, newest 2026-11-01 at $395
+- **PSA 7**: 5 sales, newest 2026-10-25 at $399
+- **PSA 4**: 1 sale, newest 2026-12-02 at $133
+- **PSA 2**: 2 sales, newest 2026-10-03 at $114
+- **CGC 10**: 1 sale, newest 2026-07-05 at $500
+- **CGC 9**: 3 sales, newest 2026-10-30 at $450
+- **CGC 8.5**: 1 sale, newest 2026-08-18 at $303
+- **BGS 9.5**: 1 sale, newest 2026-06-25 at $700
+- **CGC 5.5**: 1 sale, newest 2026-12-03 at $128
+- **CGC 6**: 1 sale, newest 2026-10-19 at $177
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $74
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $2,900
 
 ## 2001 Pokémon Japanese The Town on No Map Togetic #062 Holo (Unlimited)
 `togetic-japanese-the-town-on-no-map-holo-62` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
