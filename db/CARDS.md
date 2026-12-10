@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 179141 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 179236 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -542,9 +542,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-02-26 at $200
 
 ## 1995 Pokémon Japanese Topsun Green Back Ivysaur #2
-`ivysaur-japanese-topsun-green-back-2` · checked 2026-12-05 · -
+`ivysaur-japanese-topsun-green-back-2` · checked 2026-12-10 · https://alt.xyz/itm/a4acf1e2-8314-4306-91b7-c8c1b94d5277/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $1,000
+- **PSA 10**: 4 sales, newest 2026-11-30 at $530
+- **PSA 9**: 3 sales, newest 2026-11-15 at $199
+- **PSA 8**: 2 sales, newest 2026-12-01 at $73
+- **PSA 7**: 2 sales, newest 2026-11-05 at $38
+- **PSA 6**: 2 sales, newest 2026-11-20 at $39
+- **PSA 3**: 1 sale, newest 2026-11-05 at $24
 
 ## 1995 Pokémon Japanese Topsun Green Back Jolteon #135
 `jolteon-japanese-topsun-green-back-135` · checked 2026-12-05 · -
@@ -11290,12 +11295,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-03 at $324
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Ivysaur #2
-`ivysaur-japanese-southern-islands-2` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`ivysaur-japanese-southern-islands-2` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/a3dca196-4d4f-4560-9837-be0cedb5b494/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-21 at $432
-- **PSA 9**: 3 sales, newest 2026-11-13 at $115
-- **CGC 8**: 1 sale, newest 2026-11-15 at $40
-- **CGC 6.5**: 1 sale, newest 2026-11-19 at $30
+- **PSA 10**: 18 sales, newest 2026-12-06 at $495
+- **PSA 9**: 15 sales, newest 2026-11-13 at $115
+- **PSA 8**: 12 sales, newest 2026-12-06 at $66
+- **PSA 7**: 5 sales, newest 2026-11-30 at $55
+- **PSA 6**: 3 sales, newest 2026-11-10 at $68
+- **PSA 5**: 1 sale, newest 2026-08-04 at $31
+- **PSA 3**: 1 sale, newest 2026-04-09 at $32
+- **CGC 10**: 8 sales, newest 2026-11-22 at $166
+- **CGC 9.5**: 2 sales, newest 2026-11-10 at $41
+- **CGC 9**: 9 sales, newest 2026-11-19 at $32
+- **CGC 8.5**: 2 sales, newest 2026-08-30 at $17
+- **CGC 8**: 5 sales, newest 2026-11-14 at $40
+- **BGS 9**: 2 sales, newest 2026-04-23 at $48
+- **BGS 7**: 1 sale, newest 2026-08-11 at $22
+- **CGC 4.5**: 2 sales, newest 2026-09-04 at $24
+- **CGC 5**: 2 sales, newest 2026-11-11 at $28
+- **CGC 5.5**: 1 sale, newest 2026-07-05 at $14
+- **CGC 6.5**: 3 sales, newest 2026-11-19 at $30
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $23
+- **CGC Authentic**: 2 sales, newest 2026-05-17 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-10-11 at $400
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Jigglypuff #39
 `jigglypuff-japanese-southern-islands-39` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics

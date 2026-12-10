@@ -4299,3 +4299,5 @@ imakunis-nasty-plot-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-10 | repl
 iono-s-bellibolt-ex-sar-japanese-battle-partners-125 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 72 from Alt; pop 22 grades
 iron-bundle-sv-black-star-promo-066-holo | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 51 from Alt; pop 18 grades
 iron-thorns-sv-black-star-promo-098-holo | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 40 from Alt; pop 18 grades
+ivysaur-japanese-southern-islands-2 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 95 from Alt; pop 30 grades
+ivysaur-japanese-topsun-green-back-2 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 14 from Alt; pop 11 grades
