@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 179627 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 179840 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27241,10 +27241,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2026-10-19 at $27
 
 ## 2004 Pokémon EX Hidden Legends Jirachi #8 Holo
-`jirachi-ex-hidden-legends-holo-8` · checked 2026-12-06 · Fanatics, eBay
+`jirachi-ex-hidden-legends-holo-8` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/1a416cca-9a61-420d-b278-5e6de414db40/sold
 
-- **PSA 10**: 5 sales, newest 2026-09-29 at $8,800
-- **PSA 9**: 4 sales, newest 2026-11-30 at $408
+- **PSA 10**: 18 sales, newest 2026-11-22 at $3,650
+- **PSA 9**: 15 sales, newest 2026-11-29 at $408
+- **PSA 8**: 14 sales, newest 2026-12-02 at $250
+- **PSA 7**: 13 sales, newest 2026-11-08 at $100
+- **PSA 6**: 10 sales, newest 2026-10-16 at $123
+- **PSA 5**: 5 sales, newest 2026-10-27 at $185
+- **PSA 4**: 4 sales, newest 2026-10-12 at $70
+- **PSA 3**: 1 sale, newest 2026-11-22 at $31
+- **PSA 1**: 1 sale, newest 2026-10-05 at $113
+- **CGC 10**: 9 sales, newest 2026-11-11 at $899
+- **CGC 9.5**: 1 sale, newest 2026-08-07 at $150
+- **CGC 9**: 9 sales, newest 2026-10-01 at $175
+- **CGC 8.5**: 15 sales, newest 2026-12-02 at $87
+- **CGC 8**: 3 sales, newest 2026-11-22 at $90
+- **CGC 7**: 1 sale, newest 2026-11-10 at $46
+- **BGS 9**: 1 sale, newest 2026-06-13 at $130
+- **CGC 5.5**: 2 sales, newest 2026-11-11 at $33
+- **CGC 6**: 1 sale, newest 2026-05-12 at $35
+- **CGC 6.5**: 3 sales, newest 2026-10-02 at $29
+- **CGC 7.5**: 1 sale, newest 2026-11-25 at $67
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $36
+- **PSA 1.5**: 1 sale, newest 2026-05-24 at $61
 
 ## 2004 Pokémon EX Hidden Legends Kyogre ex ex #94 Holo
 `kyogre-ex-ex-hidden-legends-holo-94` · checked 2026-12-06 · eBay
@@ -27536,11 +27556,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-05-13 at $49
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Jirachi #97 Holo
-`jirachi-ex-team-magma-vs-team-aqua-holo-97` · checked 2026-12-06 · eBay
+`jirachi-ex-team-magma-vs-team-aqua-holo-97` · checked 2026-12-10 · eBay, https://alt.xyz/itm/c6e3ad79-c5c2-4e79-b8df-d381c50ae1d0/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-17 at $10,525
-- **PSA 9**: 3 sales, newest 2026-11-30 at $750
-- **CGC Pristine 10**: 1 sale, newest 2022-11-10 at $384
+- **PSA 10**: 16 sales, newest 2026-11-15 at $7,200
+- **PSA 9**: 14 sales, newest 2026-11-29 at $750
+- **PSA 8**: 15 sales, newest 2026-12-03 at $384
+- **PSA 7**: 3 sales, newest 2026-10-18 at $600
+- **PSA 6**: 6 sales, newest 2026-10-28 at $298
+- **PSA 5**: 2 sales, newest 2026-08-20 at $122
+- **PSA 4**: 1 sale, newest 2026-08-28 at $123
+- **PSA 3**: 1 sale, newest 2026-10-02 at $125
+- **PSA 1**: 1 sale, newest 2026-08-07 at $145
+- **CGC 10**: 6 sales, newest 2026-11-22 at $760
+- **CGC 9.5**: 3 sales, newest 2026-11-19 at $785
+- **CGC 9**: 8 sales, newest 2026-11-17 at $650
+- **CGC 8.5**: 5 sales, newest 2026-08-29 at $270
+- **CGC 8**: 1 sale, newest 2026-10-13 at $249
+- **CGC 7**: 1 sale, newest 2025-12-16 at $48
+- **BGS 9.5**: 1 sale, newest 2026-10-28 at $1,350
+- **BGS 9**: 1 sale, newest 2026-03-16 at $250
+- **BGS 8.5**: 1 sale, newest 2026-09-02 at $164
+- **CGC 3.5**: 1 sale, newest 2026-10-25 at $105
+- **CGC 6.5**: 1 sale, newest 2026-02-08 at $74
+- **CGC 7.5**: 2 sales, newest 2026-11-22 at $144
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $72
+- **CGC Pristine 10**: 3 sales, newest 2026-03-10 at $1,900
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Raikou ex #92 Holo
 `raikou-ex-ex-team-magma-vs-team-aqua-holo-92` · checked 2026-12-06 · eBay

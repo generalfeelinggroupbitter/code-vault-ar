@@ -4305,3 +4305,5 @@ ivysaur-legendary-collection-reverse-holo-47 | ONEREAD-DONE | 2026-12-10 | repla
 jigglypuff-ex-team-magma-vs-team-aqua-reverse-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 37 from Alt; pop 20 grades
 jigglypuff-japanese-southern-islands-39 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 85 from Alt; pop 27 grades
 jirachi-ex-ex-crystal-guardians-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 134 from Alt; pop 42 grades
+jirachi-ex-hidden-legends-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 130 from Alt; pop 37 grades
+jirachi-ex-team-magma-vs-team-aqua-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 94 from Alt; pop 37 grades
