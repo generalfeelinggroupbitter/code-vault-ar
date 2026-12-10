@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 218836 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 218962 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39196,9 +39196,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-01 at $19
 
 ## 2006 Pokémon EX Legend Maker Sentret #62 Reverse Holo
-`sentret-ex-legend-maker-reverse-holo-62` · checked 2026-12-06 · eBay, Heritage
+`sentret-ex-legend-maker-reverse-holo-62` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/51823199-04c1-4dc2-bee8-2f404cbf080c/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-16 at $775
+- **PSA 10**: 2 sales, newest 2026-04-19 at $1,250
+- **PSA 9**: 6 sales, newest 2026-11-04 at $365
+- **PSA 8**: 11 sales, newest 2026-11-12 at $125
+- **PSA 7**: 2 sales, newest 2026-09-08 at $36
+- **PSA 6**: 3 sales, newest 2026-10-10 at $45
+- **PSA 5**: 2 sales, newest 2026-10-14 at $35
+- **CGC 10**: 5 sales, newest 2026-11-29 at $348
+- **CGC 9.5**: 7 sales, newest 2026-07-03 at $40
+- **CGC 9**: 4 sales, newest 2026-05-31 at $52
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $49
+- **CGC 8**: 2 sales, newest 2026-06-25 at $45
+- **CGC 5.5**: 1 sale, newest 2026-11-11 at $22
+- **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $243
 
 ## 2006 Pokémon EX Legend Maker Shiftry #12 Reverse Holo
 `shiftry-ex-legend-maker-reverse-holo-12` · checked 2026-12-06 · eBay, Heritage
@@ -44935,10 +44947,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-22 at $35
 
 ## 2021 Pokémon Chilling Reign Shadow Rider Calyrex VMAX #205/198 Alternate Art
-`shadow-rider-calyrex-vmax-chilling-reign-alt-art-205` · checked 2026-12-06 · -
+`shadow-rider-calyrex-vmax-chilling-reign-alt-art-205` · checked 2026-12-11 · https://alt.xyz/itm/1753937f-f05a-417a-97b1-6f9379dbddbd/sold
 
-- **PSA 10**: 4 sales, newest 2026-04-03 at $130
-- **PSA 9**: 1 sale, newest 2024-10-03 at $70
+- **PSA 10**: 19 sales, newest 2026-11-30 at $111
+- **PSA 9**: 16 sales, newest 2026-11-27 at $80
+- **PSA 8**: 3 sales, newest 2026-08-27 at $50
+- **CGC 10**: 16 sales, newest 2026-12-02 at $75
+- **CGC 9.5**: 3 sales, newest 2026-08-29 at $50
+- **CGC 9**: 9 sales, newest 2026-09-06 at $44
+- **CGC 8.5**: 1 sale, newest 2026-03-05 at $47
+- **BGS 10**: 5 sales, newest 2026-07-26 at $138
+- **BGS 9.5**: 2 sales, newest 2026-06-30 at $70
+- **CGC Pristine 10**: 11 sales, newest 2026-11-01 at $89
 
 ## 2021 Pokémon Chilling Reign Tornadus V #185/198 Alternate Art
 `tornadus-v-chilling-reign-alt-art-185` · checked 2026-12-06 · -

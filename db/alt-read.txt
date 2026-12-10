@@ -4987,3 +4987,5 @@ rocket-s-wobbuffet-japanese-vs-series-holo-93 | MACHINE-FAIL | 2026-12-11 | no s
 seaking-japanese-topsun-blue-back-119 | MACHINE-FAIL | 2026-12-11 | TypeError: Cannot read properties of null (reading 'getElementById') (frame unreadable during an Alt rest)
 sealeo-ex-legend-maker-reverse-holo-43 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 sentret-aquapolis-reverse-holo-107 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 20 from Alt; pop 19 grades
+sentret-ex-legend-maker-reverse-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 47 from Alt; pop 24 grades
+shadow-rider-calyrex-vmax-chilling-reign-alt-art-205 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 81 from Alt; pop 31 grades
