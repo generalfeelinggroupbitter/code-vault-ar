@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 196858 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 197313 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22224,13 +22224,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2026-11-15 at $4,650
 
 ## 2002 Pokémon Expedition Holo Mewtwo #20/165
-`mewtwo-expedition-holo-20` · checked 2026-12-04 · Fanatics, Goldin
+`mewtwo-expedition-holo-20` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/47ec6cb3-4205-43c1-a744-38179e47ecb7/sold
 
-- **PSA 10**: 3 sales, newest 2026-06-01 at $37,820
-- **PSA 9**: 1 sale, newest 2026-04-27 at $3,050
-- **PSA 8**: 1 sale, newest 2026-03-23 at $2,580
-- **PSA 5**: 1 sale, newest 2026-11-30 at $456
-- **PSA 3**: 2 sales, newest 2026-11-23 at $228
+- **PSA 10**: 17 sales, newest 2026-12-03 at $99,048
+- **PSA 9**: 16 sales, newest 2026-12-03 at $5,000
+- **PSA 8**: 14 sales, newest 2026-12-03 at $1,500
+- **PSA 7**: 13 sales, newest 2026-12-04 at $1,169
+- **PSA 6**: 14 sales, newest 2026-11-12 at $1,100
+- **PSA 5**: 14 sales, newest 2026-10-14 at $774
+- **PSA 4**: 2 sales, newest 2026-04-23 at $315
+- **PSA 3**: 7 sales, newest 2026-11-22 at $228
+- **PSA 2**: 2 sales, newest 2026-08-09 at $252
+- **PSA 1**: 15 sales, newest 2026-11-11 at $650
+- **CGC 10**: 9 sales, newest 2026-11-12 at $9,035
+- **CGC 9.5**: 3 sales, newest 2026-11-16 at $2,033
+- **CGC 9**: 5 sales, newest 2026-10-21 at $2,113
+- **CGC 8.5**: 12 sales, newest 2026-12-08 at $1,500
+- **CGC 8**: 7 sales, newest 2026-12-08 at $1,300
+- **CGC 7**: 3 sales, newest 2026-12-08 at $1,099
+- **BGS 9.5**: 14 sales, newest 2026-11-20 at $7,000
+- **BGS 9**: 13 sales, newest 2026-12-09 at $1,825
+- **BGS 8.5**: 5 sales, newest 2026-08-13 at $1,343
+- **BGS 8**: 2 sales, newest 2026-11-03 at $1,175
+- **BGS 4.5**: 1 sale, newest 2026-03-27 at $300
+- **BGS 7**: 1 sale, newest 2026-04-05 at $420
+- **BGS 7.5**: 1 sale, newest 2026-10-29 at $950
+- **CGC 2.5**: 1 sale, newest 2026-09-04 at $235
+- **CGC 3**: 1 sale, newest 2025-12-14 at $132
+- **CGC 4**: 2 sales, newest 2026-10-14 at $475
+- **CGC 4.5**: 3 sales, newest 2026-10-14 at $499
+- **CGC 5**: 1 sale, newest 2026-11-18 at $550
+- **CGC 5.5**: 2 sales, newest 2026-10-02 at $565
+- **CGC 6**: 3 sales, newest 2026-11-12 at $770
+- **CGC 6.5**: 1 sale, newest 2026-04-19 at $456
+- **CGC 7.5**: 2 sales, newest 2026-10-28 at $820
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $86
+- **CGC Pristine 10**: 1 sale, newest 2026-10-01 at $96,421
+- **PSA 8.5**: 3 sales, newest 2026-11-16 at $3,000
+- **PSA Authentic**: 1 sale, newest 2026-03-05 at $400
+- **SGC 7.5**: 1 sale, newest 2026-08-28 at $750
 
 ## 2002 Pokémon Expedition Holo Ninetales #21/165
 `ninetales-expedition-holo-21` · checked 2026-12-04 · Fanatics, Goldin
@@ -27831,17 +27863,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $1,025
 
 ## 2003 Pokémon EX Ruby & Sapphire Mewtwo ex #101 Holo
-`mewtwo-ex-ex-ruby-sapphire-holo-101` · checked 2026-12-05 · -
+`mewtwo-ex-ex-ruby-sapphire-holo-101` · checked 2026-12-10 · https://alt.xyz/itm/5a68f0ad-7272-4352-9bcb-d1b1a15aac10/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $48,000
-- **PSA 9**: 5 sales, newest 2026-11-16 at $4,320
-- **PSA 8**: 9 sales, newest 2026-11-16 at $1,230
-- **PSA 7**: 3 sales, newest 2026-12-03 at $837
-- **PSA 6**: 2 sales, newest 2026-11-02 at $810
-- **PSA 5**: 2 sales, newest 2026-11-30 at $432
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $930
-- **CGC 8**: 2 sales, newest 2026-11-02 at $1,080
-- **CGC 4**: 1 sale, newest 2026-11-23 at $252
+- **PSA 10**: 11 sales, newest 2026-11-15 at $48,000
+- **PSA 9**: 17 sales, newest 2026-12-09 at $3,450
+- **PSA 8**: 20 sales, newest 2026-12-09 at $1,300
+- **PSA 7**: 15 sales, newest 2026-12-10 at $1,099
+- **PSA 6**: 14 sales, newest 2026-12-06 at $650
+- **PSA 5**: 13 sales, newest 2026-12-02 at $425
+- **PSA 4**: 16 sales, newest 2026-11-28 at $300
+- **PSA 3**: 16 sales, newest 2026-11-14 at $275
+- **PSA 2**: 10 sales, newest 2026-11-15 at $164
+- **PSA 1**: 16 sales, newest 2026-11-24 at $250
+- **CGC 10**: 9 sales, newest 2026-11-22 at $5,750
+- **CGC 9.5**: 2 sales, newest 2026-06-21 at $1,725
+- **CGC 9**: 15 sales, newest 2026-11-04 at $1,730
+- **CGC 8.5**: 14 sales, newest 2026-12-04 at $800
+- **CGC 8**: 14 sales, newest 2026-11-01 at $1,080
+- **CGC 7**: 2 sales, newest 2026-10-14 at $1,250
+- **BGS 10**: 1 sale, newest 2026-09-04 at $63,529
+- **BGS 9**: 12 sales, newest 2026-10-13 at $2,499
+- **BGS 8.5**: 5 sales, newest 2026-11-16 at $1,325
+- **BGS 8**: 6 sales, newest 2026-11-17 at $1,233
+- **BGS 5.5**: 1 sale, newest 2026-09-10 at $270
+- **BGS 6.5**: 1 sale, newest 2026-04-19 at $255
+- **BGS 7**: 3 sales, newest 2026-11-29 at $734
+- **BGS 7.5**: 3 sales, newest 2026-11-09 at $700
+- **CGC 2**: 1 sale, newest 2026-10-18 at $168
+- **CGC 2.5**: 1 sale, newest 2026-04-08 at $60
+- **CGC 3**: 1 sale, newest 2026-08-30 at $84
+- **CGC 3.5**: 1 sale, newest 2026-01-10 at $110
+- **CGC 4**: 2 sales, newest 2026-10-17 at $350
+- **CGC 4.5**: 4 sales, newest 2026-11-07 at $298
+- **CGC 5**: 2 sales, newest 2026-11-11 at $305
+- **CGC 5.5**: 3 sales, newest 2026-11-07 at $340
+- **CGC 6**: 2 sales, newest 2026-09-26 at $390
+- **CGC 6.5**: 2 sales, newest 2026-11-17 at $550
+- **CGC 7.5**: 10 sales, newest 2026-12-01 at $788
+- **CGC Authentic**: 2 sales, newest 2026-11-29 at $252
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $26,096
+- **PSA 4.5**: 2 sales, newest 2026-06-08 at $399
+- **PSA 8.5**: 1 sale, newest 2026-02-11 at $650
+- **PSA Authentic**: 3 sales, newest 2026-09-27 at $1,250
+- **SGC 6**: 1 sale, newest 2026-06-19 at $332
 
 ## 2003 Pokémon EX Ruby & Sapphire Mightyena #10 Holo
 `mightyena-ex-ruby-sapphire-holo-10` · checked 2026-12-05 · -

@@ -4597,3 +4597,5 @@ mew-japanese-diamond-pearl-shining-darkness-1st-edition-holo-182 | ONEREAD-DONE 
 mew-japanese-southern-islands-151-holo | ONEREAD-DONE | 2026-12-10 | replaced 106 sales of the last 12 months with 208 from Alt; pop 46 grades
 mewtwo-ex-delta-species-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 159 from Alt; pop 42 grades
 mewtwo-ex-delta-species-reverse-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 33 sales of the last 12 months with 140 from Alt; pop 41 grades
+mewtwo-ex-ex-ruby-sapphire-holo-101 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 267 from Alt; pop 49 grades
+mewtwo-expedition-holo-20 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 211 from Alt; pop 46 grades
