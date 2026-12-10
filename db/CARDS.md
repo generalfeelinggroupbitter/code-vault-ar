@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 191134 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 191213 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6958,15 +6958,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-04 at $285
 
 ## 1998 Pokémon Japanese Vending Series 2 Machop #066
-`machop-japanese-vending-series-2-66` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`machop-japanese-vending-series-2-66` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/2081485a-b684-4490-ab6d-711a0d17d24e/sold
 
-- **PSA 10**: 18 sales, newest 2026-11-14 at $1,500
-- **PSA 9**: 13 sales, newest 2026-11-30 at $250
-- **PSA 8**: 4 sales, newest 2026-10-09 at $333
-- **PSA 7**: 1 sale, newest 2026-07-22 at $100
-- **CGC 9**: 1 sale, newest 2026-08-16 at $240
-- **CGC 4.5**: 1 sale, newest 2026-10-19 at $34
-- **CGC 7.5**: 1 sale, newest 2026-06-30 at $95
+- **SGC 10**: 1 sale, newest 2026-04-19 at $48
 
 ## 1998 Pokémon Japanese Vending Series 2 Marowak #105
 `marowak-japanese-vending-series-2-105` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
@@ -24820,13 +24814,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-05 at $123
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Machop #79/110
-`machop-legendary-collection-reverse-holo-79` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`machop-legendary-collection-reverse-holo-79` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/80185708-d0c0-4af9-88ba-4ce2fd6c755a/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-14 at $2,625
-- **PSA 9**: 2 sales, newest 2026-10-19 at $1,952
-- **PSA 8**: 1 sale, newest 2026-06-08 at $336
-- **CGC 9**: 1 sale, newest 2026-09-28 at $576
-- **CGC 5.5**: 1 sale, newest 2026-11-30 at $138
+- **PSA 10**: 8 sales, newest 2026-11-01 at $13,200
+- **PSA 9**: 16 sales, newest 2026-12-08 at $891
+- **PSA 8**: 15 sales, newest 2026-12-03 at $560
+- **PSA 7**: 16 sales, newest 2026-11-25 at $292
+- **PSA 6**: 8 sales, newest 2026-11-01 at $204
+- **PSA 5**: 6 sales, newest 2026-11-14 at $153
+- **PSA 4**: 2 sales, newest 2026-09-17 at $119
+- **PSA 3**: 1 sale, newest 2026-07-05 at $103
+- **PSA 2**: 1 sale, newest 2026-04-06 at $120
+- **PSA 1**: 5 sales, newest 2026-11-15 at $120
+- **CGC 10**: 10 sales, newest 2026-10-29 at $1,804
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $1,080
+- **CGC 9**: 14 sales, newest 2026-10-05 at $690
+- **CGC 8.5**: 5 sales, newest 2026-11-01 at $620
+- **CGC 8**: 5 sales, newest 2026-09-22 at $255
+- **CGC 7**: 1 sale, newest 2026-10-25 at $300
+- **BGS 9**: 4 sales, newest 2026-12-03 at $675
+- **BGS 8.5**: 1 sale, newest 2026-10-15 at $719
+- **BGS Authentic**: 1 sale, newest 2026-03-25 at $65
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $138
+- **CGC 6.5**: 1 sale, newest 2026-03-21 at $110
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $118
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Magikarp #52/110
 `magikarp-legendary-collection-reverse-holo-52` · checked 2026-12-04 · Fanatics, Goldin

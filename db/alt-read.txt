@@ -4502,3 +4502,5 @@ machoke-ex-power-keepers-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 
 machoke-japanese-vending-series-3-67 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 27 from Alt; pop 20 grades
 machoke-legendary-collection-reverse-holo-51 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 140 from Alt; pop 34 grades
 machop-ex-legend-maker-reverse-holo-57 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 52 from Alt; pop 24 grades
+machop-japanese-vending-series-2-66 | ONEREAD-DONE | 2026-12-10 | replaced 39 sales of the last 12 months with 1 from Alt
+machop-legendary-collection-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 123 from Alt; pop 36 grades
