@@ -4664,3 +4664,5 @@ nidoking-japanese-the-town-on-no-map-1st-edition-holo-49 | ONEREAD-DONE | 2026-1
 nidoking-japanese-wind-from-the-sea-1st-edition-holo-88 | ONEREAD-DONE | 2026-12-10 | replaced 31 sales of the last 12 months with 43 from Alt; pop 36 grades
 nidoking-japanese-wind-from-the-sea-holo-88 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 27 from Alt; pop 30 grades
 nidoqueen-japanese-mysterious-mountains-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 40 from Alt; pop 23 grades
+nidoqueen-japanese-mysterious-mountains-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 16 from Alt; pop 15 grades
+nidoqueen-legendary-collection-reverse-holo-32 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 161 from Alt; pop 39 grades

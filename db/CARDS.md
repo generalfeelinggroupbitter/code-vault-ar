@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 201034 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 201202 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23442,11 +23442,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-09 at $1,350
 
 ## 2002 Pokémon Japanese Mysterious Mountains Nidoqueen #010 Holo (Unlimited)
-`nidoqueen-japanese-mysterious-mountains-holo-10` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`nidoqueen-japanese-mysterious-mountains-holo-10` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/3442076d-d843-46fb-9c94-a653b67ceecb/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-02 at $89
-- **CGC 5.5**: 1 sale, newest 2026-11-02 at $43
-- **CGC 6**: 1 sale, newest 2026-11-02 at $52
+- **PSA 10**: 3 sales, newest 2026-05-19 at $1,125
+- **PSA 9**: 7 sales, newest 2026-09-22 at $312
+- **PSA 6**: 1 sale, newest 2026-04-29 at $95
+- **PSA 1**: 1 sale, newest 2026-11-08 at $65
+- **CGC 9**: 1 sale, newest 2026-01-11 at $74
+- **CGC 8**: 1 sale, newest 2026-11-01 at $89
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $43
+- **CGC 6**: 1 sale, newest 2026-11-01 at $52
 
 ## 2002 Pokémon Japanese Mysterious Mountains Nidoqueen #010 Holo 1st Edition
 `nidoqueen-japanese-mysterious-mountains-1st-edition-holo-10` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/02773608-9330-4b26-80a6-d325144af040/sold
@@ -25562,18 +25567,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-12-29 at $160
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Nidoqueen #32/110
-`nidoqueen-legendary-collection-reverse-holo-32` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`nidoqueen-legendary-collection-reverse-holo-32` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/7740060e-1996-4f86-b279-232f1e70a79e/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-14 at $3,250
-- **PSA 9**: 1 sale, newest 2023-09-15 at $111
-- **PSA 8**: 1 sale, newest 2026-10-19 at $814
-- **PSA 7**: 1 sale, newest 2024-12-27 at $89
-- **CGC 9.5**: 1 sale, newest 2022-11-30 at $240
-- **CGC 9**: 1 sale, newest 2026-09-28 at $488
-- **CGC 8.5**: 1 sale, newest 2022-05-31 at $75
-- **CGC 8**: 1 sale, newest 2026-11-30 at $264
-- **BGS 8**: 1 sale, newest 2026-11-09 at $257
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $4,942
+- **PSA 10**: 15 sales, newest 2026-11-08 at $9,300
+- **PSA 9**: 17 sales, newest 2026-11-29 at $695
+- **PSA 8**: 16 sales, newest 2026-11-28 at $551
+- **PSA 7**: 16 sales, newest 2026-11-22 at $252
+- **PSA 6**: 10 sales, newest 2026-12-05 at $275
+- **PSA 5**: 3 sales, newest 2026-11-01 at $156
+- **PSA 4**: 4 sales, newest 2026-10-06 at $225
+- **PSA 3**: 5 sales, newest 2026-11-22 at $118
+- **PSA 2**: 2 sales, newest 2026-10-07 at $102
+- **PSA 1**: 10 sales, newest 2026-11-26 at $155
+- **CGC 10**: 11 sales, newest 2026-10-29 at $1,861
+- **CGC 9.5**: 7 sales, newest 2026-10-19 at $1,300
+- **CGC 9**: 14 sales, newest 2026-11-30 at $449
+- **CGC 8.5**: 6 sales, newest 2026-09-17 at $375
+- **CGC 8**: 4 sales, newest 2026-11-29 at $264
+- **CGC 7**: 5 sales, newest 2026-10-15 at $450
+- **BGS 9.5**: 2 sales, newest 2026-04-05 at $506
+- **BGS 9**: 5 sales, newest 2026-11-22 at $464
+- **BGS 8.5**: 2 sales, newest 2026-11-09 at $471
+- **BGS 8**: 1 sale, newest 2026-04-24 at $270
+- **CGC 3**: 1 sale, newest 2026-03-06 at $57
+- **CGC 6**: 1 sale, newest 2026-05-31 at $110
+- **CGC 6.5**: 1 sale, newest 2026-05-25 at $135
+- **CGC 7.5**: 5 sales, newest 2026-11-01 at $252
+- **CGC Authentic**: 2 sales, newest 2026-10-07 at $170
+- **CGC Pristine 10**: 1 sale, newest 2026-06-17 at $4,942
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Nidoran #83/110
 `nidoran-legendary-collection-reverse-holo-83` · checked 2026-12-04 · Fanatics, Goldin
