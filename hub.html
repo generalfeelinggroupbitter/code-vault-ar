@@ -579,6 +579,8 @@ input, textarea, select { font-size: 16px !important; }
 .thpics.one img { aspect-ratio: auto; max-height: 420px; object-fit: contain; } .thcom .thpics img { aspect-ratio: 1; }
 .picadd { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 2px 0 8px; } .picadd .mini.ghost { background: var(--soft); color: #222; }
 .picadd .pv { position: relative; width: 64px; height: 64px; } .picadd .pv img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; } .picadd .pv button { position: absolute; top: -6px; right: -6px; width: 22px; height: 22px; border-radius: 50%; border: 0; background: #222; color: #fff; font: 700 12px Poppins, sans-serif; line-height: 22px; padding: 0; }
+.comrow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-top: 8px; } .comrow .picadd { margin: 0; flex: 1; } .comrow > .mini { flex: none; }
+.picadd .mini.ghost { box-shadow: none; }
 .thcam { margin-left: 6px; font-size: 12px; color: var(--muted); }
 .thcoms { background: #fff3f4; box-shadow: inset 0 0 0 1.5px #ffdfe2; border-radius: 22px; padding: 12px; margin: 10px 0 30px; }
 .thcoms .sec { margin-top: 0; } .thcoms .thcom { background: #fff; border-left: 3px solid #ffc2c8; border-radius: 12px; box-shadow: 0 1px 2px rgba(232,0,18,.06); }
@@ -1081,7 +1083,7 @@ async function renderThread(main, id, tid) {
     main.append(r); });
   if (!cs.length) main.append(el("div", "empty", "No comments yet."));
   if (!member) { main.append(el("div", "rhint", "Join this base to comment.")); return; }
-  const f = el("form", "thform"), ta = el("textarea"); ta.placeholder = "Add a comment"; ta.maxLength = 1000; ta.rows = 3; const cpk = picPicker(2); const sb = el("button", "mini", "Comment"); sb.type = "submit"; f.append(ta, cpk, sb); main.append(f);
+  const f = el("form", "thform"), ta = el("textarea"); ta.placeholder = "Add a comment"; ta.maxLength = 1000; ta.rows = 3; const cpk = picPicker(2); const sb = el("button", "mini", "Comment"); sb.type = "submit"; const crow = el("div", "comrow"); crow.append(cpk, sb); f.append(ta, crow); main.append(f);   // 10 Dec 13:06: photos and Comment on one row
   f.addEventListener("submit", async (e) => { e.preventDefault(); let text = ta.value.trim(); if (!text && !cpk.count()) return; if (!text) text = "📷"; if (!me) { toast("Pick your Code Name first"); go("me"); return; }
     sb.disabled = true; let c = null;
     const pics = await cpk.get().catch((er) => { liveErr(er); return null; }); if (!pics) { sb.disabled = false; return; }
