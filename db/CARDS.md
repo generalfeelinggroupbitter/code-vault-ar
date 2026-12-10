@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206312 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206335 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33495,9 +33495,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $13
 
 ## 2005 Pokémon EX Unseen Forces Poké Ball #87 Reverse Holo
-`poke-ball-ex-unseen-forces-reverse-holo-87` · checked 2026-12-06 · eBay, Goldin, Heritage
+`poke-ball-ex-unseen-forces-reverse-holo-87` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/0f4096af-e320-4bcb-bcd0-becf3b5233a9/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $3,650
+- **PSA 9**: 5 sales, newest 2026-08-17 at $45
+- **PSA 8**: 2 sales, newest 2026-11-29 at $16
+- **PSA 7**: 3 sales, newest 2026-10-18 at $70
+- **PSA 6**: 1 sale, newest 2026-10-05 at $16
 
 ## 2005 Pokémon EX Unseen Forces Politoed ex #107 Holo
 `politoed-ex-ex-unseen-forces-holo-107` · checked 2026-12-06 · Fanatics
@@ -34930,9 +34933,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-26 at $26
 
 ## 2006 Pokémon EX Crystal Guardians Poke Ball #82 Reverse Holo
-`poke-ball-ex-crystal-guardians-reverse-holo-82` · checked 2026-12-08 · eBay
+`poke-ball-ex-crystal-guardians-reverse-holo-82` · checked 2026-12-10 · eBay, https://alt.xyz/itm/dcaafd09-0b99-47ca-99ef-38dd8843f4a0/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-04-22 at $300
+- **PSA 9**: 4 sales, newest 2026-10-01 at $90
+- **PSA 8**: 1 sale, newest 2026-08-11 at $31
+- **CGC 10**: 3 sales, newest 2026-11-12 at $190
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $24
+- **CGC 9**: 2 sales, newest 2026-09-27 at $19
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-09-14 at $1,000
 
 ## 2006 Pokémon EX Crystal Guardians Sableye #10 Holo
 `sableye-ex-crystal-guardians-holo-10` · checked 2026-12-08 · eBay
