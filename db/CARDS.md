@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 195065 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 195081 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -624,9 +624,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $427
 
 ## 1995 Pokémon Japanese Topsun Green Back Metapod #11
-`metapod-japanese-topsun-green-back-11` · checked 2026-12-05 · -
+`metapod-japanese-topsun-green-back-11` · checked 2026-12-10 · https://alt.xyz/itm/6d573b33-85c9-4146-bba7-b881b77155e0/sold
 
-- **PSA 10**: 1 sale, newest 2024-05-29 at $280
+- **PSA 10**: 6 sales, newest 2026-10-18 at $759
+- **PSA 9**: 4 sales, newest 2026-10-16 at $100
+- **PSA 8**: 1 sale, newest 2026-09-13 at $31
+- **PSA 7**: 2 sales, newest 2026-10-06 at $30
+- **PSA 5**: 1 sale, newest 2026-09-22 at $14
+- **CGC 5**: 1 sale, newest 2026-11-22 at $7
 
 ## 1995 Pokémon Japanese Topsun Green Back Mewtwo #150
 `mewtwo-japanese-topsun-green-back-150` · checked 2026-12-05 · -
@@ -6403,12 +6408,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $206
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Metapod #11
-`metapod-japanese-vending-series-1-11` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`metapod-japanese-vending-series-1-11` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/9918be95-ca31-4974-a7c9-9f980dddd9c3/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-09 at $1,410
 - **PSA 9**: 1 sale, newest 2025-11-13 at $75
-- **PSA 8**: 1 sale, newest 2026-10-20 at $79
-- **CGC 8**: 1 sale, newest 2026-10-08 at $38
+- **CGC 10**: 2 sales, newest 2026-09-24 at $199
+- **CGC 9**: 4 sales, newest 2026-09-11 at $64
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $87
+- **CGC 8**: 3 sales, newest 2026-10-08 at $38
+- **CGC 5**: 1 sale, newest 2026-11-29 at $20
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $31
+- **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $750
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Moon Stone
 `moon-stone-japanese-vending-series-1` · checked 2026-12-04 · eBay (3-year)

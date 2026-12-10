@@ -4581,3 +4581,5 @@ metagross-ex-hidden-legends-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 3 sal
 metagross-japanese-diamond-pearl-temple-of-anger-holo-434 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 6 from Alt; pop 5 grades
 metang-ex-power-keepers-reverse-holo-35 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 23 from Alt; pop 22 grades
 metapod-expedition-reverse-holo-87 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 27 from Alt; pop 21 grades
+metapod-japanese-topsun-green-back-11 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 14 from Alt; pop 21 grades
+metapod-japanese-vending-series-1-11 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 13 from Alt; pop 13 grades
