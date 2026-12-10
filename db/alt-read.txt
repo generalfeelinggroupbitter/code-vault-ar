@@ -4686,3 +4686,5 @@ ninetales-japanese-wind-from-the-sea-1st-edition-holo-23 | ONEREAD-DONE | 2026-1
 ninetales-obsidian-flames-illustration-rare-199 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 179 from Alt; pop 34 grades
 noivern-gx-hidden-fates-shiny-vault-sv78 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 52 from Alt; pop 25 grades
 numel-ex-crystal-guardians-reverse-holo-59 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 42 from Alt; pop 29 grades
+numel-ex-emerald-reverse-holo-57 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 5 from Alt; pop 10 grades
+numel-ex-ruby-sapphire-reverse-holo-61 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 17 from Alt; pop 19 grades

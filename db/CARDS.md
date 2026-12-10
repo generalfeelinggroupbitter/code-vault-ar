@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 202346 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 202364 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28416,10 +28416,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-14 at $55
 
 ## 2003 Pokémon EX Ruby & Sapphire Numel #61 Reverse Holo
-`numel-ex-ruby-sapphire-reverse-holo-61` · checked 2026-12-05 · -
+`numel-ex-ruby-sapphire-reverse-holo-61` · checked 2026-12-10 · https://alt.xyz/itm/e3edd6f3-4b79-4531-84c2-e2a59a0371d4/sold
 
 - **PSA 9**: 1 sale, newest 2026-01-15 at $100
-- **CGC Pristine 10**: 1 sale, newest 2026-02-27 at $80
+- **PSA 8**: 5 sales, newest 2026-08-27 at $53
+- **PSA 7**: 2 sales, newest 2026-10-18 at $38
+- **CGC 10**: 4 sales, newest 2026-10-25 at $101
+- **CGC 8.5**: 1 sale, newest 2026-08-09 at $12
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-07-03 at $450
 
 ## 2003 Pokémon EX Ruby & Sapphire Poochyena #64 Reverse Holo
 `poochyena-ex-ruby-sapphire-reverse-holo-64` · checked 2026-12-05 · -
@@ -32207,10 +32212,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $1,651
 
 ## 2005 Pokémon EX Emerald Numel #57 Reverse Holo
-`numel-ex-emerald-reverse-holo-57` · checked 2026-12-08 · eBay
+`numel-ex-emerald-reverse-holo-57` · checked 2026-12-10 · eBay, https://alt.xyz/itm/a818c456-fc0c-461b-b014-47ae7b047241/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-13 at $68
-- **CGC 9**: 1 sale, newest 2026-11-30 at $79
+- **CGC 10**: 1 sale, newest 2026-06-21 at $228
+- **CGC 9**: 3 sales, newest 2026-11-29 at $79
+- **CGC Authentic**: 1 sale, newest 2026-12-02 at $15
 
 ## 2005 Pokémon EX Emerald Pichu #59 Reverse Holo
 `pichu-ex-emerald-reverse-holo-59` · checked 2026-12-08 · eBay
