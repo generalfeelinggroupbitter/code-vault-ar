@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 216333 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 216521 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29089,11 +29089,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-04 at $4,500
 
 ## 2003 Pokémon EX Dragon Salamence #10 Holo
-`salamence-ex-dragon-holo-10` · checked 2026-12-05 · -
+`salamence-ex-dragon-holo-10` · checked 2026-12-11 · https://alt.xyz/itm/5e757499-075c-4fff-8731-e1981ec9e800/sold
 
-- **PSA 10**: 1 sale, newest 2023-03-31 at $334
-- **PSA 9**: 5 sales, newest 2026-09-12 at $510
-- **PSA 8**: 2 sales, newest 2026-04-26 at $114
+- **PSA 10**: 11 sales, newest 2026-11-26 at $4,860
+- **PSA 9**: 15 sales, newest 2026-12-06 at $550
+- **PSA 8**: 14 sales, newest 2026-12-06 at $368
+- **PSA 7**: 6 sales, newest 2026-11-24 at $208
+- **PSA 6**: 2 sales, newest 2026-04-19 at $55
+- **PSA 5**: 1 sale, newest 2026-08-01 at $145
+- **PSA 1**: 6 sales, newest 2026-11-09 at $115
+- **CGC 10**: 10 sales, newest 2026-11-29 at $528
+- **CGC 9.5**: 2 sales, newest 2026-11-07 at $725
+- **CGC 9**: 9 sales, newest 2026-11-07 at $500
+- **CGC 8.5**: 10 sales, newest 2026-10-30 at $284
+- **BGS 9.5**: 3 sales, newest 2026-11-15 at $1,530
+- **BGS 8.5**: 1 sale, newest 2026-06-19 at $165
+- **CGC 6**: 1 sale, newest 2026-02-22 at $23
+- **CGC Authentic**: 1 sale, newest 2026-05-15 at $55
 
 ## 2003 Pokémon EX Dragon Vibrava #46 Reverse Foil
 `vibrava-ex-dragon-reverse-holo-46` · checked 2026-12-05 · -
@@ -33065,11 +33077,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-09 at $62
 
 ## 2005 Pokémon EX Delta Species Salamence #14 Reverse Holo
-`salamence-ex-delta-species-reverse-holo-14` · checked 2026-12-06 · eBay
+`salamence-ex-delta-species-reverse-holo-14` · checked 2026-12-11 · eBay, https://alt.xyz/itm/0fdac1c1-6ade-4810-9d87-30e8cae58262/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-05 at $5,249
-- **PSA 8**: 1 sale, newest 2026-08-14 at $412
-- **PSA 7**: 2 sales, newest 2026-11-05 at $365
+- **PSA 10**: 15 sales, newest 2026-11-28 at $10,000
+- **PSA 9**: 16 sales, newest 2026-12-09 at $851
+- **PSA 8**: 16 sales, newest 2026-10-17 at $900
+- **PSA 7**: 10 sales, newest 2026-11-11 at $345
+- **PSA 6**: 5 sales, newest 2026-11-30 at $260
+- **PSA 5**: 5 sales, newest 2026-11-21 at $129
+- **PSA 4**: 2 sales, newest 2026-08-16 at $58
+- **PSA 2**: 2 sales, newest 2026-12-08 at $57
+- **PSA 1**: 8 sales, newest 2026-11-13 at $135
+- **CGC 10**: 8 sales, newest 2026-11-04 at $1,580
+- **CGC 9.5**: 1 sale, newest 2026-03-08 at $252
+- **CGC 9**: 7 sales, newest 2026-11-13 at $675
+- **CGC 8.5**: 3 sales, newest 2026-12-02 at $208
+- **CGC 8**: 2 sales, newest 2026-10-14 at $399
+- **BGS 9.5**: 2 sales, newest 2026-05-03 at $641
+- **BGS 9**: 2 sales, newest 2026-10-02 at $900
+- **CGC 5.5**: 1 sale, newest 2026-04-28 at $22
+- **CGC 6.5**: 1 sale, newest 2026-08-24 at $150
+- **CGC Authentic**: 2 sales, newest 2026-11-29 at $72
 
 ## 2005 Pokémon EX Delta Species Sandshrew #82 Reverse Holo
 `sandshrew-ex-delta-species-reverse-holo-82` · checked 2026-12-06 · Fanatics
