@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 199677 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 199820 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6464,9 +6464,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $750
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Moon Stone
-`moon-stone-japanese-vending-series-1` · checked 2026-12-04 · eBay (3-year)
+`moon-stone-japanese-vending-series-1` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/8405ac44-fed0-4086-a8ab-bd5e1a100f35/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $255
+- **PSA 10**: 15 sales, newest 2026-10-26 at $1,200
+- **PSA 9**: 5 sales, newest 2026-11-16 at $255
+- **PSA 8**: 4 sales, newest 2026-10-06 at $18
+- **PSA 5**: 1 sale, newest 2026-09-08 at $10
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Nidoran♀ #29
 `nidoran-f-japanese-vending-series-1-29` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
@@ -26798,11 +26801,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-19 at $4,500
 
 ## 2002 Pokémon Skyridge Holo Moltres #H20/165
-`moltres-skyridge-holo-h20` · checked 2026-12-04 · Fanatics, Goldin
+`moltres-skyridge-holo-h20` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/ca9c6682-51d0-417d-81b5-b9a86e0b229b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $8,700
-- **PSA 9**: 1 sale, newest 2026-03-02 at $1,037
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $7,259
+- **PSA 10**: 17 sales, newest 2026-11-29 at $9,298
+- **PSA 9**: 13 sales, newest 2026-11-26 at $1,680
+- **PSA 8**: 16 sales, newest 2026-12-03 at $931
+- **PSA 7**: 10 sales, newest 2026-11-16 at $890
+- **PSA 6**: 3 sales, newest 2026-11-09 at $1,068
+- **PSA 5**: 6 sales, newest 2026-09-22 at $620
+- **PSA 4**: 1 sale, newest 2026-11-01 at $576
+- **PSA 3**: 1 sale, newest 2026-06-07 at $375
+- **PSA 2**: 1 sale, newest 2026-11-01 at $280
+- **PSA 1**: 4 sales, newest 2026-10-13 at $365
+- **CGC 10**: 11 sales, newest 2026-12-09 at $2,099
+- **CGC 9.5**: 1 sale, newest 2026-08-16 at $910
+- **CGC 9**: 5 sales, newest 2026-09-24 at $1,322
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $1,230
+- **CGC 8**: 2 sales, newest 2026-11-15 at $1,328
+- **BGS 9.5**: 4 sales, newest 2026-11-01 at $2,701
+- **BGS 9**: 7 sales, newest 2026-11-30 at $1,225
+- **BGS 8.5**: 4 sales, newest 2026-11-26 at $721
+- **CGC 4**: 1 sale, newest 2026-08-05 at $375
+- **CGC 7.5**: 3 sales, newest 2026-11-28 at $449
+- **CGC Pristine 10**: 10 sales, newest 2026-11-08 at $7,200
+- **PSA 8.5**: 2 sales, newest 2026-06-07 at $1,200
 
 ## 2002 Pokémon Skyridge Holo Nidoqueen #H21/165
 `nidoqueen-skyridge-holo-h21` · checked 2026-12-04 · Fanatics, Goldin

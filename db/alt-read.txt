@@ -4642,3 +4642,5 @@ moltres-japanese-vending-series-2-146 | ONEREAD-DONE | 2026-12-10 | replaced 10 
 moltres-japanese-web-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 29 from Alt; pop 20 grades
 moltres-japanese-web-holo-43 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 30 from Alt; pop 20 grades
 moltres-legendary-collection-reverse-holo-30 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 170 from Alt; pop 42 grades
+moltres-skyridge-holo-h20 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 123 from Alt; pop 39 grades
+moon-stone-japanese-vending-series-1 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 25 from Alt; pop 8 grades
