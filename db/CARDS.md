@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 179055 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 179141 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -42099,9 +42099,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-24 at $270
 
 ## Pokémon SV Black Star Promo #066 Iron Bundle
-`iron-bundle-sv-black-star-promo-066-holo` · checked 2026-12-07 · -
+`iron-bundle-sv-black-star-promo-066-holo` · checked 2026-12-10 · https://alt.xyz/itm/5383fb44-d5ee-4185-beb2-08a10b978e71/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $90
+- **PSA 10**: 16 sales, newest 2026-12-07 at $250
+- **PSA 9**: 16 sales, newest 2026-12-05 at $43
+- **PSA 8**: 2 sales, newest 2026-03-29 at $24
+- **PSA 5**: 1 sale, newest 2026-10-09 at $7
+- **PSA 4**: 1 sale, newest 2026-04-09 at $11
+- **CGC 10**: 9 sales, newest 2026-10-26 at $56
+- **CGC 9.5**: 1 sale, newest 2026-03-15 at $24
+- **CGC 9**: 2 sales, newest 2026-11-11 at $18
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $22
+- **CGC 8**: 1 sale, newest 2026-10-11 at $25
+- **CGC 5.5**: 1 sale, newest 2026-11-09 at $9
 
 ## Pokémon SV Black Star Promo #074 Charizard ex
 `charizard-ex-sv-black-star-promo-074-holo` · checked 2026-12-07 · -
@@ -42134,10 +42144,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $52
 
 ## Pokémon SV Black Star Promo #098 Iron Thorns
-`iron-thorns-sv-black-star-promo-098-holo` · checked 2026-12-07 · -
+`iron-thorns-sv-black-star-promo-098-holo` · checked 2026-12-10 · https://alt.xyz/itm/3960b1b0-a772-4c6c-b4a5-85d4a7d0fb3d/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $165
-- **SGC 9**: 1 sale, newest 2026-11-19 at $81
+- **PSA 10**: 16 sales, newest 2026-12-03 at $525
+- **PSA 9**: 15 sales, newest 2026-12-06 at $25
+- **PSA 8**: 4 sales, newest 2026-11-26 at $25
+- **PSA 6**: 1 sale, newest 2026-04-13 at $29
+- **CGC 10**: 2 sales, newest 2026-10-25 at $200
+- **CGC 8**: 1 sale, newest 2026-05-19 at $30
+- **BGS 9**: 1 sale, newest 2026-11-15 at $32
 
 ## Pokémon SV Black Star Promo #129 Pecharunt
 `pecharunt-sv-black-star-promo-129-holo` · checked 2026-12-07 · -
