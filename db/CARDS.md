@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 183221 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 183469 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28263,9 +28263,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-08 at $14
 
 ## 2004 Pokémon EX Team Rocket Returns Kingdra #12 Holo
-`kingdra-ex-team-rocket-returns-holo-12` · checked 2026-12-06 · -
+`kingdra-ex-team-rocket-returns-holo-12` · checked 2026-12-10 · https://alt.xyz/itm/a18d0635-2572-48b4-ba69-d1558928da37/sold
 
-- **PSA 9**: 2 sales, newest 2026-04-04 at $150
+- **PSA 10**: 3 sales, newest 2026-11-08 at $2,880
+- **PSA 9**: 12 sales, newest 2026-11-26 at $400
+- **PSA 8**: 16 sales, newest 2026-11-11 at $270
+- **PSA 7**: 3 sales, newest 2026-10-03 at $59
+- **CGC 10**: 3 sales, newest 2026-10-08 at $342
+- **CGC 9.5**: 5 sales, newest 2026-11-19 at $100
+- **CGC 9**: 8 sales, newest 2026-11-20 at $103
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $67
+- **CGC 8**: 1 sale, newest 2026-11-03 at $82
+- **CGC 7**: 1 sale, newest 2026-06-24 at $23
+- **BGS 8**: 2 sales, newest 2026-11-08 at $62
+- **CGC 5**: 1 sale, newest 2026-09-06 at $38
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $37
+- **CGC 7.5**: 2 sales, newest 2026-10-30 at $50
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-03-17 at $1,099
 
 ## 2004 Pokémon EX Team Rocket Returns Piloswine #13 Holo
 `piloswine-ex-team-rocket-returns-holo-13` · checked 2026-12-06 · -
@@ -42833,10 +42848,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-02 at $57
 
 ## Pokémon SV Black Star Promo #131 Kingdra ex
-`kingdra-ex-sv-black-star-promo-131-holo` · checked 2026-12-07 · -
+`kingdra-ex-sv-black-star-promo-131-holo` · checked 2026-12-10 · https://alt.xyz/itm/bb358dfe-398d-43b7-84dc-f1bd5dddab0c/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $245
-- **PSA 9**: 2 sales, newest 2026-12-04 at $76
+- **PSA 10**: 13 sales, newest 2026-12-09 at $260
+- **PSA 9**: 16 sales, newest 2026-12-09 at $70
+- **PSA 8**: 15 sales, newest 2026-12-07 at $60
+- **PSA 7**: 11 sales, newest 2026-11-26 at $77
+- **PSA 6**: 4 sales, newest 2026-08-09 at $64
+- **PSA 3**: 1 sale, newest 2026-06-11 at $89
+- **CGC 10**: 12 sales, newest 2026-12-06 at $91
+- **CGC 9.5**: 16 sales, newest 2026-11-23 at $90
+- **CGC 9**: 16 sales, newest 2026-12-06 at $75
+- **CGC 8.5**: 16 sales, newest 2026-11-15 at $49
+- **CGC 8**: 14 sales, newest 2026-07-05 at $77
+- **CGC 7**: 3 sales, newest 2026-08-02 at $36
+- **BGS 10**: 1 sale, newest 2026-12-08 at $850
+- **BGS 9.5**: 10 sales, newest 2026-12-07 at $127
+- **BGS 9**: 6 sales, newest 2026-10-08 at $67
+- **CGC 5.5**: 1 sale, newest 2026-09-14 at $40
+- **CGC 7.5**: 11 sales, newest 2026-09-13 at $54
+- **CGC Authentic**: 9 sales, newest 2026-11-24 at $43
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $255
+- **SGC 10**: 1 sale, newest 2026-04-15 at $269
 
 ## Pokémon SV Black Star Promo #132 Greninja ex
 `greninja-ex-sv-black-star-promo-132-holo` · checked 2026-12-10 · https://alt.xyz/itm/213ddd74-7bdd-44dc-be8c-400601310545/sold
