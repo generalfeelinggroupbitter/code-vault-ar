@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 215633 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 215900 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11439,14 +11439,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-05-04 at $115
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Sabrina's Alakazam #65 Holo
-`sabrina-s-alakazam-japanese-challenge-from-the-darkness-65-holo` · checked 2026-12-04 · Fanatics, Heritage, eBay
+`sabrina-s-alakazam-japanese-challenge-from-the-darkness-65-holo` · checked 2026-12-11 · Fanatics, Heritage, eBay, https://alt.xyz/itm/7f453eae-61b6-4ccd-9146-1453a8063e8e/sold
 
-- **PSA 10**: 2 sales, newest 2025-11-05 at $289
-- **PSA 9**: 3 sales, newest 2025-12-08 at $65
-- **PSA 8**: 2 sales, newest 2026-04-04 at $51
-- **PSA 7**: 1 sale, newest 2025-07-20 at $20
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $50
-- **CGC 7.5**: 2 sales, newest 2026-11-16 at $25
+- **PSA 10**: 17 sales, newest 2026-12-07 at $800
+- **PSA 9**: 19 sales, newest 2026-12-08 at $140
+- **PSA 8**: 14 sales, newest 2026-12-01 at $90
+- **PSA 7**: 15 sales, newest 2026-12-07 at $37
+- **PSA 6**: 16 sales, newest 2026-11-15 at $47
+- **PSA 5**: 13 sales, newest 2026-10-17 at $37
+- **PSA 4**: 6 sales, newest 2026-11-28 at $38
+- **PSA 3**: 1 sale, newest 2026-04-17 at $28
+- **PSA 2**: 1 sale, newest 2026-11-08 at $25
+- **PSA 1**: 6 sales, newest 2026-10-05 at $73
+- **CGC 10**: 16 sales, newest 2026-11-30 at $250
+- **CGC 9.5**: 3 sales, newest 2026-11-18 at $119
+- **CGC 9**: 15 sales, newest 2026-11-06 at $104
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $39
+- **CGC 8**: 9 sales, newest 2026-12-05 at $45
+- **CGC 7**: 5 sales, newest 2026-10-12 at $25
+- **BGS 10**: 1 sale, newest 2026-09-29 at $4,000
+- **BGS 9.5**: 1 sale, newest 2026-04-06 at $190
+- **BGS 9**: 2 sales, newest 2026-11-12 at $91
+- **BGS 8.5**: 2 sales, newest 2026-04-20 at $65
+- **BGS 8**: 1 sale, newest 2026-07-25 at $30
+- **BGS 3.5**: 1 sale, newest 2026-09-30 at $30
+- **BGS Authentic**: 1 sale, newest 2026-04-30 at $131
+- **CGC 2.5**: 1 sale, newest 2026-09-04 at $23
+- **CGC 4.5**: 1 sale, newest 2026-02-12 at $10
+- **CGC 5**: 2 sales, newest 2026-10-07 at $27
+- **CGC 5.5**: 2 sales, newest 2026-10-17 at $20
+- **CGC 6.5**: 2 sales, newest 2026-11-15 at $19
+- **CGC 7.5**: 10 sales, newest 2026-11-15 at $25
+- **CGC Authentic**: 2 sales, newest 2026-10-26 at $31
+- **CGC Pristine 10**: 3 sales, newest 2026-10-28 at $810
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Sabrina's Gengar #94 Holo
 `sabrina-s-gengar-japanese-challenge-from-the-darkness-94-holo` · checked 2026-12-04 · Alt, Fanatics, Heritage, eBay
@@ -20216,10 +20241,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-09 at $427
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Sabrina's Espeon #56 Holo
-`sabrina-s-espeon-japanese-vs-series-1st-edition-holo-56` · checked 2026-12-05 · -
+`sabrina-s-espeon-japanese-vs-series-1st-edition-holo-56` · checked 2026-12-11 · https://alt.xyz/itm/0c3fa9a5-6a8a-4f9e-a4e4-882d0a0eb766/sold
 
-- **PSA 10**: 14 sales, newest 2026-09-03 at $1,500
-- **PSA 9**: 1 sale, newest 2024-06-18 at $51
+- **PSA 10**: 27 sales, newest 2026-11-29 at $1,168
+- **PSA 9**: 17 sales, newest 2026-11-15 at $324
+- **PSA 8**: 15 sales, newest 2026-11-27 at $200
+- **PSA 6**: 2 sales, newest 2026-10-11 at $196
+- **PSA 5**: 1 sale, newest 2026-10-11 at $168
+- **PSA 1**: 2 sales, newest 2026-06-21 at $219
+- **CGC 10**: 5 sales, newest 2026-10-09 at $404
+- **CGC 9.5**: 1 sale, newest 2026-01-15 at $200
+- **CGC 9**: 7 sales, newest 2026-11-06 at $218
+- **CGC 8.5**: 3 sales, newest 2026-10-29 at $245
+- **CGC 8**: 2 sales, newest 2026-09-06 at $162
+- **CGC 7**: 1 sale, newest 2026-05-10 at $168
+- **BGS 9**: 2 sales, newest 2026-02-16 at $202
+- **CGC 6**: 2 sales, newest 2026-11-29 at $130
+- **CGC Pristine 10**: 2 sales, newest 2026-03-16 at $750
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Will's Espeon #76 Holo
 `will-s-espeon-japanese-vs-series-1st-edition-holo-76` · checked 2026-12-05 · -
