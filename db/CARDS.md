@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 196352 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 196516 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22744,19 +22744,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-22 at $21
 
 ## 2002 Pokémon Expedition Reverse Holo Mew #19/165
-`mew-expedition-reverse-holo-19` · checked 2026-12-04 · Fanatics, Goldin
+`mew-expedition-reverse-holo-19` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/0d237bd3-c10c-4cd5-ab51-9a8561bc30db/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-10 at $10,370
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,470
-- **PSA 8**: 1 sale, newest 2026-04-27 at $287
-- **PSA 4**: 1 sale, newest 2023-12-29 at $17
+- **PSA 10**: 2 sales, newest 2026-10-04 at $29,400
+- **PSA 9**: 14 sales, newest 2026-11-29 at $1,911
+- **PSA 8**: 16 sales, newest 2026-12-07 at $775
+- **PSA 7**: 14 sales, newest 2026-12-08 at $390
+- **PSA 6**: 8 sales, newest 2026-11-17 at $406
+- **PSA 5**: 5 sales, newest 2026-07-10 at $225
+- **PSA 4**: 2 sales, newest 2026-08-22 at $140
+- **PSA 1**: 2 sales, newest 2026-04-07 at $276
+- **CGC 10**: 5 sales, newest 2026-07-13 at $1,799
+- **CGC 9.5**: 7 sales, newest 2026-05-27 at $625
+- **CGC 9**: 9 sales, newest 2026-11-29 at $902
+- **CGC 8.5**: 4 sales, newest 2026-08-16 at $495
+- **CGC 8**: 2 sales, newest 2026-11-14 at $465
+- **CGC 7**: 1 sale, newest 2026-12-01 at $900
+- **BGS 9**: 2 sales, newest 2026-11-25 at $1,100
+- **CGC 6**: 2 sales, newest 2026-05-07 at $180
+- **CGC 7.5**: 1 sale, newest 2026-11-19 at $357
 
 ## 2002 Pokémon Expedition Reverse Holo Mew #55/165
-`mew-expedition-reverse-holo-55` · checked 2026-12-04 · Fanatics, Goldin
+`mew-expedition-reverse-holo-55` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/0ef15986-8d10-4d75-8a85-a3e5c07d96a8/sold
 
-- **PSA 8**: 1 sale, newest 2026-04-27 at $325
-- **PSA 7**: 1 sale, newest 2024-08-30 at $59
-- **CGC 9**: 1 sale, newest 2026-11-30 at $810
+- **PSA 9**: 10 sales, newest 2026-11-19 at $2,220
+- **PSA 8**: 15 sales, newest 2026-12-06 at $760
+- **PSA 7**: 12 sales, newest 2026-12-09 at $600
+- **PSA 6**: 5 sales, newest 2026-11-05 at $370
+- **PSA 5**: 2 sales, newest 2026-12-08 at $224
+- **PSA 3**: 2 sales, newest 2026-12-05 at $299
+- **PSA 2**: 2 sales, newest 2026-06-30 at $250
+- **PSA 1**: 6 sales, newest 2026-11-25 at $223
+- **CGC 10**: 3 sales, newest 2026-11-20 at $2,500
+- **CGC 9**: 8 sales, newest 2026-11-29 at $810
+- **CGC 8.5**: 3 sales, newest 2026-09-30 at $550
+- **CGC 8**: 2 sales, newest 2026-09-08 at $400
+- **BGS 8**: 1 sale, newest 2025-12-20 at $160
+- **CGC 6**: 1 sale, newest 2026-10-28 at $440
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $252
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $108
 
 ## 2002 Pokémon Expedition Reverse Holo Mewtwo #56/165
 `mewtwo-expedition-reverse-holo-56` · checked 2026-12-04 · Fanatics, Goldin

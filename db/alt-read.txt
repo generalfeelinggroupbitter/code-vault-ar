@@ -4591,3 +4591,5 @@ mew-ex-holon-phantoms-holo-111 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of
 mew-ex-legend-maker-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 151 from Alt; pop 40 grades
 mew-ex-legend-maker-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 144 from Alt; pop 42 grades
 mew-expedition-holo-19 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 227 from Alt; pop 44 grades
+mew-expedition-reverse-holo-19 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 95 from Alt; pop 33 grades
+mew-expedition-reverse-holo-55 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 74 from Alt; pop 35 grades
