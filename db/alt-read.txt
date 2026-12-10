@@ -5113,3 +5113,5 @@ suicune-japanese-the-town-on-no-map-1st-edition-holo-31 | ONEREAD-DONE | 2026-12
 suicune-japanese-the-town-on-no-map-holo-31 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 29 from Alt; pop 26 grades
 suicune-neo-revelation-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 160 from Alt; pop 40 grades
 sunflora-ex-unseen-forces-reverse-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 48 from Alt; pop 22 grades
+sunkern-ex-unseen-forces-reverse-holo-76 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 13 from Alt; pop 7 grades
+sunkern-skyridge-reverse-holo-106 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 35 from Alt; pop 18 grades

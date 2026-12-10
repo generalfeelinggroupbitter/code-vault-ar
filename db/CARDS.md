@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 227531 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 227575 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29628,10 +29628,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-19 at $145
 
 ## 2002 Pokémon Skyridge Reverse Holo Sunkern #106/165
-`sunkern-skyridge-reverse-holo-106` · checked 2026-12-04 · Fanatics, Goldin
+`sunkern-skyridge-reverse-holo-106` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/d6db5f66-6188-4b91-9f10-87c580daec9a/sold
 
-- **PSA 9**: 1 sale, newest 2026-07-06 at $107
-- **CGC 9**: 1 sale, newest 2026-11-30 at $118
+- **PSA 10**: 7 sales, newest 2026-10-29 at $1,860
+- **PSA 9**: 10 sales, newest 2026-11-15 at $182
+- **PSA 8**: 5 sales, newest 2026-12-04 at $49
+- **CGC 10**: 3 sales, newest 2026-11-20 at $300
+- **CGC 9.5**: 2 sales, newest 2026-10-16 at $169
+- **CGC 9**: 3 sales, newest 2026-11-29 at $118
+- **BGS 9**: 2 sales, newest 2026-11-03 at $130
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $92
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $44
+- **CGC Pristine 10**: 1 sale, newest 2026-09-19 at $800
 
 ## 2002 Pokémon Skyridge Reverse Holo Umbreon #32/165
 `umbreon-skyridge-reverse-holo-32` · checked 2026-12-04 · Fanatics, Goldin
@@ -36479,10 +36487,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-03 at $17
 
 ## 2005 Pokémon EX Unseen Forces Sunkern #76 Reverse Holo
-`sunkern-ex-unseen-forces-reverse-holo-76` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`sunkern-ex-unseen-forces-reverse-holo-76` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/c5eb7ba3-df64-4592-a85b-654a71a66f4f/sold
 
-- **PSA 10**: 1 sale, newest 2025-12-23 at $400
-- **CGC 9**: 1 sale, newest 2026-11-13 at $64
+- **CGC 10**: 2 sales, newest 2026-06-28 at $98
+- **CGC 9.5**: 2 sales, newest 2026-07-01 at $51
+- **CGC 9**: 7 sales, newest 2026-08-02 at $60
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $38
+- **CGC 8**: 1 sale, newest 2026-06-07 at $34
 
 ## 2005 Pokémon EX Unseen Forces Teddiursa #77 Reverse Holo
 `teddiursa-ex-unseen-forces-reverse-holo-77` · checked 2026-12-06 · Fanatics
