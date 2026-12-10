@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 226032 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 226076 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34295,14 +34295,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-06-19 at $110
 
 ## 2005 Pokémon EX Delta Species Staryu #84 Reverse Holo
-`staryu-ex-delta-species-reverse-holo-84` · checked 2026-12-06 · Fanatics
+`staryu-ex-delta-species-reverse-holo-84` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/d206874e-0b0a-4919-b7a0-56f80ec75092/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-30 at $132
+- **PSA 10**: 2 sales, newest 2026-07-26 at $660
+- **PSA 9**: 1 sale, newest 2026-11-08 at $300
+- **PSA 8**: 1 sale, newest 2026-10-08 at $500
+- **CGC 10**: 5 sales, newest 2026-10-16 at $399
+- **CGC 9.5**: 1 sale, newest 2026-02-13 at $24
+- **CGC 9**: 6 sales, newest 2026-11-29 at $132
+- **CGC 8.5**: 3 sales, newest 2026-09-13 at $32
+- **CGC 8**: 1 sale, newest 2026-10-04 at $43
+- **CGC 5.5**: 1 sale, newest 2026-05-30 at $20
 
 ## 2005 Pokémon EX Delta Species Staryu #85 Reverse Holo
-`staryu-ex-delta-species-reverse-holo-85` · checked 2026-12-06 · eBay
+`staryu-ex-delta-species-reverse-holo-85` · checked 2026-12-11 · eBay, https://alt.xyz/itm/9669e445-67c7-4836-8e8d-e7724b7e964a/sold
 
-- **PSA 8**: 1 sale, newest 2026-02-14 at $56
+- **PSA 10**: 2 sales, newest 2026-09-09 at $3,550
+- **PSA 9**: 4 sales, newest 2026-10-16 at $720
+- **PSA 8**: 2 sales, newest 2026-10-03 at $139
+- **PSA 7**: 1 sale, newest 2026-05-07 at $40
+- **CGC 10**: 2 sales, newest 2026-06-10 at $98
+- **CGC 9.5**: 2 sales, newest 2026-10-01 at $120
+- **CGC 9**: 9 sales, newest 2026-05-31 at $34
+- **CGC 8**: 1 sale, newest 2026-11-29 at $26
+- **CGC 6.5**: 2 sales, newest 2026-09-13 at $13
 
 ## 2005 Pokémon EX Delta Species Sunny Castform #31 Reverse Holo
 `sunny-castform-ex-delta-species-reverse-holo-31` · checked 2026-12-06 · Fanatics
