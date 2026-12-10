@@ -4817,3 +4817,5 @@ primeape-japanese-topsun-blue-back-57 | ONEREAD-DONE | 2026-12-10 | replaced 0 s
 probopass-japanese-diamond-pearl-temple-of-anger-holo-350 | ONEREAD-DONE | 2026-12-10 | replaced 19 sales of the last 12 months with 4 from Alt; pop 5 grades
 psychic-energy-ex-power-keepers-holo-107 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 35 from Alt; pop 22 grades
 psyduck-aquapolis-reverse-holo-104 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 73 from Alt; pop 37 grades
+psyduck-ex-holon-phantoms-reverse-holo-81 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 77 from Alt; pop 32 grades
+psyduck-japanese-the-town-on-no-map-1st-edition-20 | ONEREAD-DONE | 2026-12-10 | replaced 33 sales of the last 12 months with 53 from Alt; pop 27 grades

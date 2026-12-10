@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207935 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 208030 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19639,10 +19639,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-04 at $2,426
 
 ## 2001 Pokémon Japanese The Town on No Map Psyduck #020 1st Edition
-`psyduck-japanese-the-town-on-no-map-1st-edition-20` · checked 2026-12-04 · eBay (3-year)
+`psyduck-japanese-the-town-on-no-map-1st-edition-20` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/f622c947-f878-4f17-9f5b-81fe9a26e79b/sold
 
-- **PSA 10**: 31 sales, newest 2026-11-27 at $2,000
-- **CGC 10**: 2 sales, newest 2026-09-04 at $1,525
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,627
+- **PSA 9**: 15 sales, newest 2026-11-05 at $600
+- **PSA 8**: 9 sales, newest 2026-11-18 at $321
+- **PSA 7**: 1 sale, newest 2026-10-24 at $240
+- **PSA 6**: 4 sales, newest 2026-12-08 at $209
+- **PSA 4**: 2 sales, newest 2026-08-06 at $129
+- **CGC 10**: 1 sale, newest 2026-10-18 at $870
+- **CGC 9**: 3 sales, newest 2026-05-10 at $213
+- **BGS 9**: 1 sale, newest 2026-04-24 at $471
+- **CGC Pristine 10**: 2 sales, newest 2026-09-04 at $1,525
 
 ## 2001 Pokémon Japanese The Town on No Map Suicune #030 1st Edition
 `suicune-japanese-the-town-on-no-map-1st-edition-30` · checked 2026-12-04 · Fanatics Collect
@@ -36371,10 +36379,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-19 at $878
 
 ## 2006 Pokémon EX Holon Phantoms Psyduck #81 Reverse Holo
-`psyduck-ex-holon-phantoms-reverse-holo-81` · checked 2026-12-06 · Fanatics, eBay
+`psyduck-ex-holon-phantoms-reverse-holo-81` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/67c3197f-b55f-4d15-805f-90636278b036/sold
 
-- **PSA 9**: 1 sale, newest 2025-12-23 at $353
-- **PSA 7**: 1 sale, newest 2026-11-23 at $630
+- **PSA 10**: 9 sales, newest 2026-11-19 at $21,100
+- **PSA 9**: 12 sales, newest 2026-11-25 at $3,200
+- **PSA 8**: 15 sales, newest 2026-11-08 at $1,875
+- **PSA 7**: 7 sales, newest 2026-11-22 at $630
+- **PSA 6**: 6 sales, newest 2026-11-18 at $355
+- **PSA 4**: 3 sales, newest 2026-08-09 at $220
+- **PSA 2**: 4 sales, newest 2026-09-30 at $220
+- **PSA 1**: 1 sale, newest 2026-10-06 at $550
+- **CGC 10**: 6 sales, newest 2026-09-19 at $1,858
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $1,620
+- **CGC 9**: 4 sales, newest 2026-07-14 at $625
+- **CGC 8**: 1 sale, newest 2026-09-26 at $713
+- **BGS 9**: 1 sale, newest 2026-12-03 at $1,026
+- **BGS 6.5**: 1 sale, newest 2026-11-19 at $260
+- **CGC 6.5**: 2 sales, newest 2026-11-25 at $495
+- **CGC 7.5**: 1 sale, newest 2026-10-20 at $650
+- **CGC Pristine 10**: 2 sales, newest 2026-03-29 at $4,705
+- **PSA Authentic**: 1 sale, newest 2026-01-03 at $150
 
 ## 2006 Pokémon EX Holon Phantoms Raichu #15 Reverse Holo
 `raichu-ex-holon-phantoms-reverse-holo-15` · checked 2026-12-07 · eBay
