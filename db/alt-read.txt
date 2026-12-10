@@ -4236,3 +4236,10 @@ heatran-lv-x-japanese-stormfront-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-10
 heatran-lv-x-stormfront-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 59 sales of the last 12 months with 63 from Alt; pop 29 grades
 heracross-ex-hidden-legends-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 79 from Alt; pop 25 grades
 heracross-japanese-neo-genesis-holo-214 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 177 from Alt; pop 41 grades
+glalie-ex-hidden-legends-reverse-holo-34 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+gulpin-ex-crystal-guardians-reverse-holo-33 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+gyarados-ex-ex-firered-leafgreen-holo-109 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Gyarados Ex #109 / 2004 Pokemon Ex Fire Red and Leaf Green Holo Gyarados Ex #109 / 2004 Pokemon Ex Fire Red and Leaf Green Holo Gyarados Ex #109
+gyarados-japanese-topsun-blue-back-130 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+gyarados-japanese-topsun-green-back-130 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 1997 (Only One Pokemon) Original Series Japanese (Green Back) 2nd Print Gyarados #130 / 1997 (Only One Pokemon) Original Series Japanese (Green Back) 2nd Print Gyarados #130 / 1997 (Only One Pokemon) Original Series Japanese (Green Back) 2nd Print Gyarados #130
+haunter-ex-firered-leafgreen-reverse-holo-34 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Reverse Foil Haunter #34 / 2004 Pokemon Ex Fire Red and Leaf Green Reverse Foil Haunter #34 / 2004 Pokemon Ex Fire Red and Leaf Green Reverse Foil Haunter #34
+haunter-japanese-topsun-green-back-93 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
