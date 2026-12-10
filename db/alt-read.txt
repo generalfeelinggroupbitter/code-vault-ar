@@ -4212,3 +4212,5 @@ growlithe-japanese-the-town-on-no-map-1st-edition-14 | ONEREAD-DONE | 2026-12-10
 growlithe-japanese-topsun-green-back-58 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 22 grades
 growlithe-japanese-vending-series-3-58 | ONEREAD-DONE | 2026-12-10 | replaced 105 sales of the last 12 months with 97 from Alt; pop 24 grades
 growlithe-legendary-collection-reverse-holo-45 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 88 from Alt; pop 19 grades
+golbat-japanese-vending-series-1-42 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 69 from Alt; pop 30 grades
+goldeen-japanese-topsun-blue-back-118 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 12 from Alt; pop 9 grades
