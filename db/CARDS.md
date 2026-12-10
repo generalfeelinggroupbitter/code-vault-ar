@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 202536 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 202674 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7119,10 +7119,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 6 sales, newest 2026-12-01 at $56
 
 ## 1998 Pokémon Japanese Vending Series 2 Omanyte #138
-`omanyte-japanese-vending-series-2-138` · checked 2026-12-05 · eBay
+`omanyte-japanese-vending-series-2-138` · checked 2026-12-10 · eBay, https://alt.xyz/itm/6317dd3a-5784-4557-a8ed-953d81b8e873/sold
 
-- **PSA 10**: 3 sales, newest 2026-04-06 at $1,400
-- **PSA 9**: 1 sale, newest 2026-04-03 at $199
+- **PSA 10**: 16 sales, newest 2026-12-07 at $1,800
+- **PSA 9**: 16 sales, newest 2026-12-04 at $256
+- **PSA 8**: 2 sales, newest 2026-11-07 at $350
+- **PSA 7**: 1 sale, newest 2026-11-14 at $151
+- **PSA 5**: 1 sale, newest 2026-11-04 at $187
+- **CGC 10**: 3 sales, newest 2026-10-27 at $499
+- **CGC 9.5**: 2 sales, newest 2026-10-03 at $144
+- **CGC 9**: 2 sales, newest 2026-11-08 at $230
+- **CGC 8.5**: 1 sale, newest 2026-04-19 at $101
+- **CGC 3.5**: 1 sale, newest 2026-12-01 at $30
+- **CGC 4.5**: 1 sale, newest 2026-12-01 at $49
+- **CGC 5.5**: 1 sale, newest 2026-12-01 at $47
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $46
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-11-24 at $1,500
 
 ## 1998 Pokémon Japanese Vending Series 2 Onix #095
 `onix-japanese-vending-series-2-95` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
@@ -36705,11 +36718,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-02 at $17
 
 ## 2006 Pokémon EX Legend Maker Omanyte #60 Reverse Holo
-`omanyte-ex-legend-maker-reverse-holo-60` · checked 2026-12-06 · eBay, Heritage
+`omanyte-ex-legend-maker-reverse-holo-60` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/d0d16615-fb05-4b7b-a6e8-78567c9beedc/sold
 
-- **PSA 8**: 1 sale, newest 2026-03-03 at $200
-- **PSA 7**: 1 sale, newest 2026-11-08 at $372
-- **PSA 6**: 1 sale, newest 2026-03-03 at $115
+- **PSA 10**: 2 sales, newest 2026-10-11 at $43,200
+- **PSA 9**: 8 sales, newest 2026-11-22 at $981
+- **PSA 8**: 15 sales, newest 2026-11-24 at $285
+- **PSA 7**: 16 sales, newest 2026-12-06 at $217
+- **PSA 6**: 12 sales, newest 2026-10-31 at $328
+- **PSA 5**: 1 sale, newest 2026-11-05 at $116
+- **PSA 1**: 3 sales, newest 2026-11-11 at $249
+- **CGC 10**: 8 sales, newest 2026-11-21 at $1,200
+- **CGC 9.5**: 4 sales, newest 2026-08-09 at $439
+- **CGC 9**: 10 sales, newest 2026-10-29 at $700
+- **CGC 8.5**: 5 sales, newest 2026-11-12 at $181
+- **CGC 7**: 1 sale, newest 2026-02-25 at $88
+- **BGS 9.5**: 1 sale, newest 2026-12-01 at $1,106
+- **CGC 7.5**: 3 sales, newest 2026-04-12 at $94
+- **CGC Authentic**: 2 sales, newest 2026-05-05 at $120
+- **CGC Pristine 10**: 1 sale, newest 2026-09-02 at $4,200
+- **PSA Authentic**: 1 sale, newest 2026-02-09 at $599
+- **SGC 6**: 1 sale, newest 2026-09-04 at $60
 
 ## 2006 Pokémon EX Legend Maker Omastar #23 Reverse Holo
 `omastar-ex-legend-maker-reverse-holo-23` · checked 2026-12-06 · eBay, Heritage

@@ -4706,3 +4706,5 @@ ninetales-japanese-wind-from-the-sea-holo-23 | MACHINE-FAIL | 2026-12-10 | no ex
 nuzleaf-ex-hidden-legends-reverse-holo-45 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Nuzleaf #45 (x3)
 octillery-ex-unseen-forces-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 67 from Alt; pop 24 grades
 oddish-aquapolis-reverse-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 15 from Alt; pop 18 grades
+omanyte-ex-legend-maker-reverse-holo-60 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 94 from Alt; pop 33 grades
+omanyte-japanese-vending-series-2-138 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 51 from Alt; pop 25 grades
