@@ -4333,3 +4333,5 @@ jolteon-skyridge-reverse-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales 
 jolteon-sv-black-star-promo-169-holo | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 168 from Alt; pop 29 grades
 jolteon-v-japanese-eevee-heroes-alt-art-079 | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 67 from Alt; pop 25 grades
 jumpluff-ex-team-rocket-returns-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 71 from Alt; pop 27 grades
+jumpluff-japanese-neo-revelation-holo-189 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 91 from Alt; pop 36 grades
+jumpluff-japanese-the-town-on-no-map-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 47 from Alt; pop 23 grades
