@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 174490 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 174582 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6781,14 +6781,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-29 at $432
 
 ## 1998 Pokémon Japanese Vending Series 2 Grimer #088
-`grimer-japanese-vending-series-2-88` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
+`grimer-japanese-vending-series-2-88` · checked 2026-12-10 · Fanatics, eBay, eBay (3-year), https://alt.xyz/itm/232df27a-bf68-41af-b66e-3c4ec24ee860/sold
 
-- **PSA 10**: 8 sales, newest 2026-10-26 at $840
-- **PSA 9**: 3 sales, newest 2026-11-19 at $120
-- **CGC 10**: 1 sale, newest 2026-10-08 at $135
-- **CGC 9**: 1 sale, newest 2026-10-06 at $56
-- **CGC 5.5**: 1 sale, newest 2026-10-19 at $16
-- **CGC 6**: 1 sale, newest 2026-10-12 at $31
+- **PSA 10**: 16 sales, newest 2026-10-25 at $840
+- **PSA 9**: 16 sales, newest 2026-11-25 at $150
+- **PSA 8**: 6 sales, newest 2026-11-15 at $75
+- **PSA 6**: 1 sale, newest 2026-10-27 at $52
+- **CGC 10**: 9 sales, newest 2026-10-13 at $190
+- **CGC 9**: 9 sales, newest 2026-10-20 at $100
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $34
+- **CGC 8**: 1 sale, newest 2026-11-22 at $36
+- **CGC 7**: 2 sales, newest 2026-11-22 at $36
+- **CGC 3.5**: 1 sale, newest 2026-11-19 at $20
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $16
+- **CGC 6**: 4 sales, newest 2026-11-19 at $26
+- **CGC Authentic**: 3 sales, newest 2026-07-12 at $12
 
 ## 1998 Pokémon Japanese Vending Series 2 Hitmonlee #106
 `hitmonlee-japanese-vending-series-2-106` · checked 2026-12-04 · Heritage, eBay, eBay (3-year)
@@ -25308,9 +25315,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-22 at $350
 
 ## 2002 Pokémon Skyridge Reverse Holo Growlithe #62/165
-`growlithe-skyridge-reverse-holo-62` · checked 2026-12-04 · Fanatics
+`growlithe-skyridge-reverse-holo-62` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/75f4dfdd-585a-4393-8ab5-3487ceeb4008/sold
 
-- **CGC 4.5**: 1 sale, newest 2026-11-30 at $81
+- **PSA 10**: 10 sales, newest 2026-10-29 at $2,746
+- **PSA 9**: 9 sales, newest 2026-10-06 at $617
+- **PSA 8**: 2 sales, newest 2026-11-15 at $192
+- **PSA 7**: 2 sales, newest 2026-08-17 at $213
+- **CGC 10**: 5 sales, newest 2026-12-06 at $383
+- **CGC 9.5**: 3 sales, newest 2026-11-29 at $283
+- **CGC 9**: 2 sales, newest 2026-09-25 at $450
+- **BGS 9**: 2 sales, newest 2026-11-21 at $178
+- **BGS 8.5**: 1 sale, newest 2026-11-08 at $126
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $81
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $94
 
 ## 2002 Pokémon Skyridge Reverse Holo Gyarados #11/165
 `gyarados-skyridge-reverse-holo-11` · checked 2026-12-04 · Fanatics, Goldin
