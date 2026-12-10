@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 197955 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 198056 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30969,10 +30969,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-02-14 at $329
 
 ## 2005 Pokémon EX Delta Species Mightyena #24 Reverse Holo
-`mightyena-ex-delta-species-reverse-holo-24` · checked 2026-12-06 · eBay
+`mightyena-ex-delta-species-reverse-holo-24` · checked 2026-12-10 · eBay, https://alt.xyz/itm/28ac9d30-a18a-4350-ac61-14bcc64b40d1/sold
 
-- **PSA 10**: 2 sales, newest 2026-06-26 at $1,350
-- **CGC 9**: 1 sale, newest 2026-11-24 at $185
+- **PSA 10**: 13 sales, newest 2026-12-04 at $5,500
+- **PSA 9**: 16 sales, newest 2026-10-11 at $528
+- **PSA 8**: 9 sales, newest 2026-11-04 at $215
+- **PSA 7**: 3 sales, newest 2026-11-29 at $58
+- **PSA 6**: 2 sales, newest 2026-06-27 at $45
+- **PSA 1**: 1 sale, newest 2026-10-16 at $135
+- **CGC 10**: 4 sales, newest 2026-09-07 at $399
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $215
+- **CGC 9**: 3 sales, newest 2026-11-24 at $185
+- **CGC 8**: 4 sales, newest 2026-11-15 at $78
+- **CGC 6.5**: 1 sale, newest 2026-09-06 at $24
 
 ## 2005 Pokémon EX Delta Species Ponyta #78 Reverse Holo
 `ponyta-ex-delta-species-reverse-holo-78` · checked 2026-12-06 · eBay
@@ -45177,10 +45186,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $50
 
 ## Pokémon SV Black Star Promo #052 Mewtwo
-`mewtwo-sv-black-star-promo-052-holo` · checked 2026-12-07 · -
+`mewtwo-sv-black-star-promo-052-holo` · checked 2026-12-10 · https://alt.xyz/itm/ef362109-0fcb-4e20-96d9-932e4b58fa64/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $450
-- **PSA 9**: 2 sales, newest 2026-12-06 at $63
+- **PSA 10**: 6 sales, newest 2026-11-27 at $436
+- **PSA 9**: 1 sale, newest 2025-12-10 at $65
+- **BGS 9.5**: 10 sales, newest 2026-12-01 at $130
+- **BGS 9**: 15 sales, newest 2026-11-16 at $125
+- **BGS 8.5**: 5 sales, newest 2026-11-03 at $40
+- **BGS 7**: 1 sale, newest 2026-09-26 at $40
+- **Factory Sealed**: 11 sales, newest 2026-12-08 at $50
 
 ## Pokémon SV Black Star Promo #053 Mew ex
 `mew-ex-sv-black-star-promo-053-holo` · checked 2026-12-07 · -
