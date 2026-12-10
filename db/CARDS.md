@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 216742 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 216785 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -358,9 +358,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-12 at $49
 
 ## 1995 Pokémon Japanese Topsun Blue Back Sandshrew #27
-`sandshrew-japanese-topsun-blue-back-27` · checked 2026-12-05 · -
+`sandshrew-japanese-topsun-blue-back-27` · checked 2026-12-11 · https://alt.xyz/itm/fe141384-7ece-4828-be74-37219dce1f59/sold
 
 - **PSA 10**: 1 sale, newest 2024-05-30 at $500
+- **PSA 9**: 3 sales, newest 2026-09-27 at $100
+- **PSA 8**: 1 sale, newest 2026-10-24 at $46
+- **PSA 6**: 1 sale, newest 2026-05-17 at $20
+- **PSA 4**: 1 sale, newest 2026-09-18 at $35
+- **CGC 9**: 3 sales, newest 2026-11-22 at $47
+- **CGC 8.5**: 1 sale, newest 2026-02-10 at $30
 
 ## 1995 Pokémon Japanese Topsun Blue Back Scyther #123
 `scyther-japanese-topsun-blue-back-123` · checked 2026-12-05 · -
@@ -33100,9 +33106,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-29 at $72
 
 ## 2005 Pokémon EX Delta Species Sandshrew #82 Reverse Holo
-`sandshrew-ex-delta-species-reverse-holo-82` · checked 2026-12-06 · Fanatics
+`sandshrew-ex-delta-species-reverse-holo-82` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/1b2d5d05-c21a-4f50-8dcd-65f5a51f03fc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $5,040
+- **PSA 10**: 7 sales, newest 2026-11-15 at $5,040
+- **PSA 9**: 8 sales, newest 2026-11-19 at $400
+- **PSA 8**: 6 sales, newest 2026-11-20 at $149
+- **PSA 6**: 1 sale, newest 2026-05-17 at $51
+- **CGC 10**: 3 sales, newest 2026-08-21 at $275
+- **CGC 9.5**: 3 sales, newest 2026-09-06 at $128
+- **CGC 9**: 4 sales, newest 2026-06-16 at $100
+- **CGC 8.5**: 2 sales, newest 2026-02-19 at $40
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $49
 
 ## 2005 Pokémon EX Delta Species Sandslash #27 Reverse Holo
 `sandslash-ex-delta-species-reverse-holo-27` · checked 2026-12-06 · eBay
