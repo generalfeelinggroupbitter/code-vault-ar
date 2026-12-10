@@ -4704,3 +4704,5 @@ nidorino-ex-firered-leafgreen-reverse-holo-41 | MACHINE-FAIL | 2026-12-10 | no e
 ninetales-ex-ex-hidden-legends-holo-96 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 ninetales-japanese-wind-from-the-sea-holo-23 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2002 Pokemon Wind From the Sea Japanese 1st Edition Holo Ninetales #23 (x3)
 nuzleaf-ex-hidden-legends-reverse-holo-45 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Nuzleaf #45 (x3)
+octillery-ex-unseen-forces-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 67 from Alt; pop 24 grades
+oddish-aquapolis-reverse-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 15 from Alt; pop 18 grades

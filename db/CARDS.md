@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 202458 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 202536 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21865,9 +21865,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-22 at $126
 
 ## 2002 Pokémon Aquapolis Reverse Holo Oddish #97/165
-`oddish-aquapolis-reverse-holo-97` · checked 2026-12-04 · Fanatics
+`oddish-aquapolis-reverse-holo-97` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/e1e7b812-0515-48d2-b081-2e44de6ab865/sold
 
-- **CGC 7**: 1 sale, newest 2026-11-28 at $60
+- **PSA 10**: 1 sale, newest 2026-10-29 at $5,160
+- **PSA 9**: 3 sales, newest 2026-12-04 at $390
+- **PSA 8**: 2 sales, newest 2026-10-15 at $144
+- **PSA 7**: 1 sale, newest 2026-08-05 at $60
+- **CGC 10**: 1 sale, newest 2026-07-26 at $252
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $54
+- **CGC 9**: 2 sales, newest 2026-10-11 at $162
+- **CGC 8.5**: 1 sale, newest 2026-03-01 at $26
+- **CGC 8**: 2 sales, newest 2026-11-26 at $163
+- **CGC 7**: 1 sale, newest 2026-11-27 at $60
 
 ## 2002 Pokémon Aquapolis Reverse Holo Onix #98/165
 `onix-aquapolis-reverse-holo-98` · checked 2026-12-04 · Fanatics
@@ -33067,10 +33076,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-23 at $474
 
 ## 2005 Pokémon EX Unseen Forces Octillery #10 Holo
-`octillery-ex-unseen-forces-holo-10` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`octillery-ex-unseen-forces-holo-10` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/eb845b24-d771-4508-add2-0fd3b7e874c7/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $900
-- **PSA 9**: 2 sales, newest 2026-11-16 at $150
+- **PSA 10**: 5 sales, newest 2026-11-15 at $900
+- **PSA 9**: 12 sales, newest 2026-11-26 at $127
+- **PSA 8**: 12 sales, newest 2026-12-06 at $190
+- **PSA 7**: 6 sales, newest 2026-10-14 at $40
+- **PSA 6**: 16 sales, newest 2026-11-07 at $31
+- **CGC 10**: 7 sales, newest 2026-10-18 at $200
+- **CGC 9.5**: 1 sale, newest 2026-10-07 at $92
+- **CGC 9**: 7 sales, newest 2026-09-14 at $48
+- **CGC 8.5**: 1 sale, newest 2026-09-06 at $37
 
 ## 2005 Pokémon EX Unseen Forces Onix #65 Reverse Holo
 `onix-ex-unseen-forces-reverse-holo-65` · checked 2026-12-06 · Fanatics
