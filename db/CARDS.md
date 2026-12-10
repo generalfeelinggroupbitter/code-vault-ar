@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 209715 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 209881 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27831,14 +27831,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-29 at $6,256
 
 ## 2002 Pokémon Skyridge Holo Raikou #H26/165
-`raikou-skyridge-holo-h26` · checked 2026-12-04 · Fanatics, Goldin
+`raikou-skyridge-holo-h26` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/ac4abc8b-8c4c-4dc8-ab0e-6fa1423ab889/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $7,320
-- **PSA 9**: 3 sales, newest 2024-02-16 at $305
-- **PSA 3**: 1 sale, newest 2023-02-03 at $44
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $990
+- **PSA 10**: 16 sales, newest 2026-12-02 at $6,999
+- **PSA 9**: 19 sales, newest 2026-11-26 at $1,963
+- **PSA 8**: 14 sales, newest 2026-11-17 at $1,525
+- **PSA 7**: 5 sales, newest 2026-11-29 at $720
+- **PSA 6**: 9 sales, newest 2026-11-29 at $578
+- **PSA 5**: 1 sale, newest 2026-10-11 at $662
+- **PSA 4**: 1 sale, newest 2026-08-16 at $276
+- **PSA 3**: 3 sales, newest 2026-07-10 at $261
+- **PSA 2**: 2 sales, newest 2026-07-16 at $186
+- **PSA 1**: 7 sales, newest 2026-08-23 at $300
+- **CGC 10**: 15 sales, newest 2026-12-03 at $1,860
+- **CGC 9**: 6 sales, newest 2026-10-03 at $1,600
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $990
+- **CGC 8**: 4 sales, newest 2026-11-28 at $760
 - **BGS 10**: 1 sale, newest 2022-02-24 at $2,190
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $3,791
+- **BGS 9.5**: 3 sales, newest 2026-10-22 at $4,050
+- **BGS 9**: 3 sales, newest 2026-11-19 at $1,375
+- **BGS 8.5**: 3 sales, newest 2026-11-06 at $1,525
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $580
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $408
+- **CGC Pristine 10**: 3 sales, newest 2026-10-29 at $6,000
+- **PSA 8.5**: 1 sale, newest 2026-05-21 at $810
 
 ## 2002 Pokémon Skyridge Holo Starmie #H28/165
 `starmie-skyridge-holo-h28` · checked 2026-12-04 · Fanatics, Goldin
@@ -28219,10 +28235,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-08 at $36
 
 ## 2002 Pokémon Skyridge Reverse Holo Raikou #28/165
-`raikou-skyridge-reverse-holo-28` · checked 2026-12-04 · Fanatics, Goldin
+`raikou-skyridge-reverse-holo-28` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/16ea530b-dd24-4984-9e4e-e0a8e9a04b2a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $3,720
-- **PSA 9**: 1 sale, newest 2026-04-06 at $348
+- **PSA 10**: 13 sales, newest 2026-12-01 at $2,180
+- **PSA 9**: 15 sales, newest 2026-10-14 at $1,100
+- **PSA 8**: 3 sales, newest 2026-11-19 at $374
+- **PSA 7**: 4 sales, newest 2026-12-08 at $650
+- **PSA 6**: 1 sale, newest 2026-07-23 at $127
+- **PSA 5**: 1 sale, newest 2026-06-14 at $150
+- **PSA 4**: 1 sale, newest 2026-01-17 at $45
+- **PSA 1**: 2 sales, newest 2026-08-30 at $82
+- **CGC 10**: 8 sales, newest 2026-11-15 at $680
+- **CGC 9**: 3 sales, newest 2026-11-30 at $449
+- **CGC 8.5**: 1 sale, newest 2026-03-08 at $156
+- **CGC 8**: 1 sale, newest 2026-11-14 at $282
+- **BGS 9**: 2 sales, newest 2026-12-04 at $304
+- **BGS 8.5**: 1 sale, newest 2026-11-26 at $268
+- **CGC Pristine 10**: 1 sale, newest 2026-11-13 at $2,969
 
 ## 2002 Pokémon Skyridge Reverse Holo Staryu #103/165
 `staryu-skyridge-reverse-holo-103` · checked 2026-12-04 · Fanatics, Goldin

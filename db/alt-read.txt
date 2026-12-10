@@ -4845,3 +4845,5 @@ raikou-japanese-neo-revelation-holo-243 | ONEREAD-DONE | 2026-12-11 | replaced 3
 raikou-japanese-split-earth-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 43 from Alt; pop 30 grades
 raikou-japanese-split-earth-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 22 from Alt; pop 25 grades
 raikou-neo-revelation-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 163 from Alt; pop 39 grades
+raikou-skyridge-holo-h26 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 116 from Alt; pop 44 grades
+raikou-skyridge-reverse-holo-28 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 57 from Alt; pop 27 grades
