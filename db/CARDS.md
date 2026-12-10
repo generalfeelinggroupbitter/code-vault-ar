@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 199484 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 199677 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19844,10 +19844,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-08-07 at $846
 
 ## 2001 Pokémon Japanese Web Series Moltres #43 Holo
-`moltres-japanese-web-holo-43` · checked 2026-12-05 · -
+`moltres-japanese-web-holo-43` · checked 2026-12-10 · https://alt.xyz/itm/d23715a7-a4c9-4761-81cf-751dfd3921b5/sold
 
-- **PSA 10**: 6 sales, newest 2026-09-09 at $1,359
-- **PSA 9**: 2 sales, newest 2026-10-22 at $698
+- **PSA 10**: 20 sales, newest 2026-11-19 at $1,800
+- **PSA 9**: 6 sales, newest 2026-11-19 at $690
+- **PSA 8**: 2 sales, newest 2026-11-30 at $372
+- **CGC 10**: 2 sales, newest 2026-05-09 at $1,000
+- **BGS 10**: 1 sale, newest 2026-10-18 at $3,000
+- **BGS 9**: 2 sales, newest 2026-07-18 at $560
+- **BGS 8**: 1 sale, newest 2026-10-28 at $385
 
 ## 2001 Pokémon Japanese Web Series Zapdos #46 Holo
 `zapdos-japanese-web-holo-46` · checked 2026-12-05 · -
@@ -25368,11 +25373,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-11-19 at $7,919
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Moltres #30/110
-`moltres-legendary-collection-reverse-holo-30` · checked 2026-12-04 · Fanatics, Goldin
+`moltres-legendary-collection-reverse-holo-30` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/73eb8834-c6d4-475c-b17a-2c209b756e35/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $2,100
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $456
-- **BGS 9**: 1 sale, newest 2026-05-25 at $763
+- **PSA 10**: 16 sales, newest 2026-12-03 at $31,416
+- **PSA 9**: 15 sales, newest 2026-11-29 at $2,100
+- **PSA 8**: 16 sales, newest 2026-12-06 at $872
+- **PSA 7**: 15 sales, newest 2026-11-16 at $1,000
+- **PSA 6**: 16 sales, newest 2026-11-19 at $528
+- **PSA 5**: 7 sales, newest 2026-12-09 at $429
+- **PSA 4**: 4 sales, newest 2026-10-06 at $476
+- **PSA 3**: 5 sales, newest 2026-10-28 at $420
+- **PSA 2**: 4 sales, newest 2026-06-14 at $239
+- **PSA 1**: 16 sales, newest 2026-11-27 at $350
+- **CGC 10**: 5 sales, newest 2026-09-27 at $11,522
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $1,260
+- **CGC 9**: 5 sales, newest 2026-09-21 at $1,530
+- **CGC 8.5**: 13 sales, newest 2026-12-02 at $456
+- **CGC 8**: 5 sales, newest 2026-09-18 at $629
+- **CGC 7**: 2 sales, newest 2026-10-18 at $790
+- **BGS 9.5**: 3 sales, newest 2026-05-10 at $1,875
+- **BGS 9**: 6 sales, newest 2026-11-24 at $1,245
+- **BGS 8.5**: 2 sales, newest 2026-09-25 at $1,137
+- **CGC 4.5**: 2 sales, newest 2026-09-20 at $264
+- **CGC 5.5**: 3 sales, newest 2026-07-27 at $299
+- **CGC 6**: 2 sales, newest 2026-09-15 at $428
+- **CGC 6.5**: 2 sales, newest 2026-10-05 at $599
+- **CGC 7.5**: 1 sale, newest 2026-03-02 at $260
+- **CGC Authentic**: 1 sale, newest 2026-03-28 at $1,125
+- **CGC Pristine 10**: 2 sales, newest 2026-10-04 at $33,600
+- **PSA 8.5**: 1 sale, newest 2026-02-23 at $500
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Muk #16/110
 `muk-legendary-collection-reverse-holo-16` · checked 2026-12-04 · Fanatics, Heritage, Goldin
