@@ -385,7 +385,9 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .rchips { display: flex; flex-wrap: wrap; gap: 6px; } .rchips span { background: var(--soft); border-radius: 99px; padding: 5px 10px; font: 600 12px Poppins, sans-serif; color: #3d4046; }
 #sheetIn { position: relative; } .shx { position: absolute; top: 12px; right: 12px; z-index: 3; width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--soft); color: var(--ink); font: 800 14px Poppins, sans-serif; cursor: pointer; }
 .setrow { display: flex; align-items: center; gap: 8px; width: 100%; border: 0; background: var(--soft); border-radius: 16px; padding: 14px 16px; margin: 0 0 10px; cursor: pointer; text-align: left; font: 600 14px Poppins, sans-serif; color: var(--ink); }
-.setrow.planrow { background: #fff3f4; } .setrow.planrow span::before { content: "⭐ "; }
+.setrow.planrow { background: #fff3f4; } .setrow.coderow span::before { content: "🎟️ "; }
+.redeem { margin: 18px 0 4px; padding: 16px; border-radius: 18px; background: #fff; box-shadow: inset 0 0 0 1.5px #ececef; } .redeem h3 { margin: 0 0 4px; font: 700 16px Poppins, sans-serif; } .redeem p { margin: 0 0 10px; color: var(--muted); font: 500 13px Poppins, sans-serif; }
+.redeem .rr { display: flex; gap: 8px; } .redeem input { flex: 1; min-width: 0; border: 1.5px solid #dcdde0; border-radius: 12px; padding: 11px 12px; font: 700 15px Poppins, sans-serif; text-transform: uppercase; letter-spacing: .04em; } .redeem .msg { margin-top: 8px; font: 600 13px Poppins, sans-serif; } .redeem .msg.ok { color: #1f8a4c; } .redeem .msg.bad { color: #c0142b; } .setrow.planrow span::before { content: "⭐ "; }
 .plans { display: grid; gap: 12px; margin-top: 10px; }
 /* owner, 9 Dec 18:17: "looks a bit corny": calm cards, no shine, no emoji, no stars */
 .plan { position: relative; background: #f6f6f7; border-radius: 18px; padding: 18px 16px 16px; box-shadow: inset 0 0 0 1px #e6e6e8; }
@@ -629,6 +631,7 @@ async function applySocial(publish) {   // pull the shared side from Supabase in
   INDEX = CVSocial.index(); BASES = CVSocial.bases();
   store.set("crew", CVSocial.crew()); store.set("requests", CVSocial.requests()); store.set("sent", CVSocial.sent()); store.set("following", CVSocial.crew()); store.set("bases", CVSocial.myBaseIds());
   BASES.forEach((b) => { store.set("bpic." + b.id, b.pic || ""); if (b.theme) store.set("bgym." + b.id, b.theme); });
+  CVSocial.myPlan().catch(() => null);   // a plan unlocked with a code follows the account to any phone
   if (publish) CVSocial.autoPublish();   // your card and shared vault (private vaults are still shared with your crew; the page decides who sees them)
   CVSocial.notifyCheck();
   return true;
@@ -2076,6 +2079,8 @@ function renderMe(main) {
   main.append(el("h2", "", me.code ? "@" + me.code : "Pick your Code Name"));
   { const pr = el("button", "setrow planrow"); pr.type = "button"; pr.append(el("span", "", "Subscription plans"), el("b", "", CVPlans.plan().name), el("i", "", "›"));   // owner, 9 Dec 17:31: make it clear Code Name is where you subscribe
     pr.addEventListener("click", () => go("me/plans")); main.append(pr); }
+  { const rr = el("button", "setrow coderow"); rr.type = "button"; rr.append(el("span", "", "Redeem a code"), el("i", "", "›"));   // owner, 10 Dec 16:54: creators get Unlimited with a code
+    rr.addEventListener("click", () => { go("me/plans"); setTimeout(() => { const i = document.getElementById("codeIn"); if (i) { i.scrollIntoView({ block: "center" }); i.focus(); } }, 350); }); main.append(rr); }
   const f1 = el("label", "field"), w = el("div", "cnwrap"), cn = el("input"), hint = el("div", "hint");
   cn.value = me.code; cn.placeholder = "yourname"; cn.autocapitalize = "off"; cn.spellcheck = false; cn.maxLength = 20;
   w.append(el("i", "", "@"), cn); f1.append(el("span", "", "Code Name"), w, hint);
@@ -2128,12 +2133,25 @@ function renderMe(main) {
 }
 
 /* ---------- Code Name › Subscription plans (owner, 9 Dec 2026 17:37) ---------- */
+function redeemBox() {   // owner, 10 Dec 16:54: "a redeem code area so that I can give out codes to creators so they can have the unlimited plan"
+  const b = el("div", "redeem"); b.id = "redeem"; b.append(el("h3", "", "Redeem a code"), el("p", "", "Got a code from Code Vault? Enter it to unlock your plan."));
+  const r = el("form", "rr"), i = el("input"); i.id = "codeIn"; i.placeholder = "e.g. CREATOR-ABCD"; i.autocomplete = "off"; i.autocapitalize = "characters"; i.maxLength = 32;
+  const go_ = el("button", "mini", "Redeem"); go_.type = "submit"; r.append(i, go_); const m = el("div", "msg"); b.append(r, m);
+  r.addEventListener("submit", async (e) => { e.preventDefault(); const c = i.value.trim(); if (!c) { m.className = "msg bad"; m.textContent = "Type your code first"; return; }
+    if (!live()) { m.className = "msg bad"; m.textContent = "Sign in first to redeem a code"; return; }
+    go_.disabled = true; m.className = "msg"; m.textContent = "Checking…";
+    try { const res = await CVSocial.redeem(c); const p = CVPlans.PLANS.find((x) => x.id === (res && res.plan)); const d = res && res.until ? new Date(res.until).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "";
+      toast("🎉 " + (p ? p.name : "Plan") + " unlocked" + (d ? " until " + d : "")); render(); }
+    catch (er) { let t = ""; try { t = JSON.parse(er.message).message; } catch (x) { t = ""; } m.className = "msg bad"; m.textContent = t || "That code didn't work"; go_.disabled = false; } });
+  return b;
+}
 function renderPlans(main) {
   const back = el("button", "piclink", "‹ Code Name"); back.type = "button"; back.addEventListener("click", () => go("me")); main.append(back);
   main.append(el("h2", "", "Subscription plans"));
   main.append(el("div", "plantag", "Crack the hidden code."));   // owner, 9 Dec 18:01
   const cur = CVPlans.plan(), own = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
-  main.append(el("div", "hint", own ? "You're the owner: no limits." : "You're on the " + cur.name + " plan"));   // owner, 9 Dec 17:56: just say which plan
+  const till = CVPlans.until();
+  main.append(el("div", "hint", own ? "You're the owner: no limits." : "You're on the " + cur.name + " plan" + (till && cur.id !== "free" ? " until " + till.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "")));   // owner, 9 Dec 17:56: just say which plan
   const box = el("div", "plans");
   [...CVPlans.PLANS].sort((a, b) => b.price - a.price).forEach((p) => {   // the best-value plan sits on top
     const c = el("div", "plan p-" + p.id + (p.tag ? " best" : "") + (p.id === cur.id ? " cur" : "")); c.dataset.plan = p.id;
@@ -2150,7 +2168,7 @@ function renderPlans(main) {
     if (p.id === cur.id || p.id === "free") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
     c.append(b); box.append(c);
   });
-  main.append(box, el("div", "plannote", CVPlans.TRIAL_NOTE + " " + CVPlans.LAUNCH_NOTE));   // owner, 10 Dec 16:53-16:54: 3 days of Unlimited free, then it switches to paid Unlimited
+  main.append(box, redeemBox(), el("div", "plannote", CVPlans.TRIAL_NOTE + " " + CVPlans.LAUNCH_NOTE));   // owner, 10 Dec 16:53-16:54: 3 days of Unlimited free, then it switches to paid Unlimited
 }
 
 /* ---------- routing ---------- */

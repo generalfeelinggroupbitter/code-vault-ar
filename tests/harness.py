@@ -111,6 +111,17 @@ class FakeSupabase:
             code = next((p["code"] for p in self.db["people"] if p["user_id"] == me), "")
             if not self._member(hit[0]["base_id"], me): self.db["base_members"].append({"base_id": hit[0]["base_id"], "user_id": me, "code": code})
             return route.fulfill(status=200, body=json.dumps(hit[0]["base_id"]))
+        if t == "rpc/redeem_code":   # mirrors supabase section 12
+            c = re.sub("[^A-Z0-9-]", "", json.loads(req.post_data)["p_code"].upper()); codes = self.db.setdefault("promo_codes", []); red = self.db.setdefault("code_redemptions", [])
+            hit = next((x for x in codes if x["code"] == c and x.get("active", True)), None)
+            if not hit: return route.fulfill(status=400, body=json.dumps({"message": "That code isn't valid"}))
+            if any(r["code"] == c and r["user_id"] == me for r in red): return route.fulfill(status=400, body=json.dumps({"message": "You've already used this code"}))
+            if sum(1 for r in red if r["code"] == c) >= hit.get("max_uses", 1): return route.fulfill(status=400, body=json.dumps({"message": "This code has been used up"}))
+            import datetime as _d; until = (_d.datetime.utcnow() + _d.timedelta(days=hit.get("days", 30))).isoformat() + "Z"
+            red.append({"code": c, "user_id": me, "plan": hit["plan"], "until": until}); return route.fulfill(status=200, body=json.dumps({"plan": hit["plan"], "until": until}))
+        if t == "rpc/my_plan":
+            red = [r for r in self.db.setdefault("code_redemptions", []) if r["user_id"] == me]
+            return route.fulfill(status=200, body=json.dumps({"plan": red[-1]["plan"], "until": red[-1]["until"]} if red else None))
         if t.startswith("rpc/"): return route.fulfill(status=200, body="null")
         rows = self.db.setdefault(t, [])
         if t in ("profiles", "slabs", "posts"):

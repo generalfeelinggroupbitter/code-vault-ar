@@ -334,3 +334,48 @@ alter table public.base_threads add constraint base_threads_pics_ok check (jsonb
 alter table public.thread_comments drop constraint if exists thread_comments_pics_ok;
 alter table public.thread_comments add constraint thread_comments_pics_ok check (jsonb_typeof(pics) = 'array' and jsonb_array_length(pics) <= 2 and not jsonb_path_exists(pics, '$[*] ? (!(@ like_regex "^https://[a-z0-9]+\\.supabase\\.co/storage/v1/object/public/gallery/"))'));
 notify pgrst, 'reload schema';
+
+-- 12. Redeem codes (owner, 10 Dec 2026 16:54): codes he gives creators unlock a plan (e.g. Unlimited) for some days.
+-- Codes are hidden from users (no select policy); the app can only try one with redeem_code(), which checks it on the server.
+create table if not exists public.promo_codes (
+  code text primary key check (code ~ '^[A-Z0-9-]{4,32}$'),
+  plan text not null check (plan in ('plus', 'unlimited')),
+  days int not null default 30 check (days between 1 and 3650),
+  max_uses int not null default 1 check (max_uses between 1 and 100000),
+  note text not null default '',
+  active boolean not null default true,
+  created_at timestamptz not null default now()
+);
+create table if not exists public.code_redemptions (
+  code text not null references public.promo_codes(code) on delete cascade,
+  user_id uuid not null references auth.users(id) on delete cascade,
+  plan text not null,
+  until timestamptz not null,
+  redeemed_at timestamptz not null default now(),
+  primary key (code, user_id)
+);
+alter table public.promo_codes enable row level security;
+alter table public.code_redemptions enable row level security;
+drop policy if exists "own redemptions" on public.code_redemptions;
+create policy "own redemptions" on public.code_redemptions for select using (user_id = auth.uid());
+
+create or replace function public.redeem_code(p_code text) returns json language plpgsql security definer set search_path = public as $$
+declare c public.promo_codes; n int; u timestamptz; k text := regexp_replace(upper(coalesce(p_code, '')), '[^A-Z0-9-]', '', 'g');
+begin
+  if auth.uid() is null then raise exception 'Sign in first to redeem a code'; end if;
+  select * into c from public.promo_codes where code = k and active for update;
+  if not found then raise exception 'That code isn''t valid'; end if;
+  if exists (select 1 from public.code_redemptions where code = k and user_id = auth.uid()) then raise exception 'You''ve already used this code'; end if;
+  select count(*) into n from public.code_redemptions where code = k;
+  if n >= c.max_uses then raise exception 'This code has been used up'; end if;
+  u := now() + make_interval(days => c.days);
+  insert into public.code_redemptions (code, user_id, plan, until) values (k, auth.uid(), c.plan, u);
+  return json_build_object('plan', c.plan, 'until', u);
+end $$;
+create or replace function public.my_plan() returns json language sql stable security definer set search_path = public as $$
+  select json_build_object('plan', plan, 'until', until) from public.code_redemptions
+  where user_id = auth.uid() and until > now() order by (plan = 'unlimited') desc, until desc limit 1;
+$$;
+revoke all on function public.redeem_code(text) from public, anon; grant execute on function public.redeem_code(text) to authenticated;
+revoke all on function public.my_plan() from public, anon; grant execute on function public.my_plan() to authenticated;
+notify pgrst, 'reload schema';

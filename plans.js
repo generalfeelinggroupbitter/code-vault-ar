@@ -11,10 +11,12 @@
       perks: ["Unlimited scans, scan every slab you see", "Add all your slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join as many public bases as you like", "Start your own public base", "Start at Gold in every base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
   ];
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
-  const tier = () => { const t = get("cv.plan", "free"); return PLANS.some((p) => p.id === t) ? t : "free"; };
+  const tier = () => { const t = get("cv.plan", "free"), u = get("cv.planUntil", ""); if (u && Date.parse(u) < Date.now()) return "free";   // a redeemed code ends on its date
+    return PLANS.some((p) => p.id === t) ? t : "free"; };
+  const until = () => { const u = get("cv.planUntil", ""); return u && Date.parse(u) > Date.now() ? new Date(u) : null; };
   const plan = () => PLANS.find((p) => p.id === tier());
   const floorOf = (t) => ({ plus: 20, unlimited: 50 })[t] || 0;   // badge points a plan starts you at: Plus = 🥈 Silver (20), Unlimited = 🥇 Gold (50)
   const price = (p) => (p.price ? "$" + (p.price % 1 ? p.price.toFixed(2) : p.price) : "$0");
-  window.CVPlans = { PLANS, tier, plan, price, floorOf, PLANS_URL: "hub.html#me/plans",
+  window.CVPlans = { PLANS, tier, until, plan, price, floorOf, PLANS_URL: "hub.html#me/plans",
     TRIAL_NOTE: "Unlimited starts with 3 days free. After that it renews at $9.99 a month unless you cancel before the trial ends.", LAUNCH_NOTE: "Subscriptions open when Code Vault launches on the App Store and Google Play. You'll pay through your Apple or Google account, and you can manage or cancel any time here." };
 })();

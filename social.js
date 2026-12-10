@@ -101,6 +101,10 @@
   async function updateBase(id, patch) { await rest("bases?id=eq." + q(id), { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify(patch) }); }
   async function join(id, myCode) { await rest("base_members", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ base_id: id, user_id: S.uid, code: myCode || "" }) }); if (!S.members.some((m) => m.base_id === id && m.user_id === S.uid)) S.members.push({ base_id: id, user_id: S.uid, code: myCode }); }
   async function leave(id) { await rest("base_members?base_id=eq." + q(id) + "&user_id=eq." + S.uid, { method: "DELETE" }); S.members = S.members.filter((m) => !(m.base_id === id && m.user_id === S.uid)); }
+  // 10 Dec 16:54 (owner): redeem codes for creators; the code is checked on the server (supabase section 12), never in the app
+  async function redeem(code) { const r = await rest("rpc/redeem_code", { method: "POST", body: JSON.stringify({ p_code: code }) }); if (r && r.plan) savePlan(r); return r; }
+  async function myPlan() { const r = await rest("rpc/my_plan", { method: "POST", body: "{}" }).catch(() => null); if (r && r.plan) savePlan(r); return r; }
+  function savePlan(r) { try { localStorage.setItem("cv.plan", r.plan); localStorage.setItem("cv.planUntil", r.until || ""); } catch (e) {} }
   async function joinKey(k) { const id = await rest("rpc/join_with_key", { method: "POST", body: JSON.stringify({ k }) }); return id || null; }
   async function say(id, text, myCode) { const r = await rest("base_messages", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ base_id: id, user_id: S.uid, code: myCode, text }) }); const m = r && r[0]; if (m) (S.msgs[id] = S.msgs[id] || []).push(m); return m; }
   async function newMessages(id, afterId) {
@@ -238,6 +242,6 @@
     setInterval(tick, 20000);
   }
 
-  window.CVSocial = { S, load, upPic, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
+  window.CVSocial = { S, load, upPic, redeem, myPlan, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
     publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf, threads, newThread, comment, vote, pollVote, editThread, deleteThread, editComment, deleteComment, setRole, removeMember, ban, unban, bans };
 })();
