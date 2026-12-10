@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 181672 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 181814 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33546,21 +33546,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-29 at $3,529
 
 ## 2006 Pokémon EX Legend Maker Kabutops #7 Holo
-`kabutops-ex-legend-maker-holo-7` · checked 2026-12-06 · Alt, Fanatics, Heritage, eBay
+`kabutops-ex-legend-maker-holo-7` · checked 2026-12-10 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/b044728a-4cb0-4b96-af96-3018e49f059f/sold
 
-- **PSA 10**: 1 sale, newest 2023-11-29 at $300
-- **PSA 9**: 1 sale, newest 2026-08-23 at $200
-- **PSA 8**: 2 sales, newest 2026-11-21 at $102
-- **PSA 7**: 1 sale, newest 2026-08-11 at $80
-- **PSA 1**: 2 sales, newest 2026-12-05 at $58
-- **CGC 10**: 1 sale, newest 2025-04-17 at $110
+- **PSA 10**: 10 sales, newest 2026-11-29 at $4,200
+- **PSA 9**: 16 sales, newest 2026-11-21 at $294
+- **PSA 8**: 16 sales, newest 2026-12-07 at $90
+- **PSA 7**: 6 sales, newest 2026-11-10 at $65
+- **PSA 6**: 2 sales, newest 2026-09-06 at $50
+- **PSA 5**: 1 sale, newest 2026-07-08 at $24
+- **PSA 4**: 1 sale, newest 2026-10-12 at $35
+- **PSA 1**: 3 sales, newest 2026-12-04 at $58
+- **CGC 10**: 11 sales, newest 2026-10-02 at $500
+- **CGC 9.5**: 2 sales, newest 2026-10-01 at $199
+- **CGC 9**: 3 sales, newest 2026-10-08 at $125
+- **CGC 8.5**: 4 sales, newest 2026-09-13 at $62
+- **CGC 8**: 2 sales, newest 2026-05-31 at $55
+- **BGS 8.5**: 1 sale, newest 2026-10-21 at $250
+- **BGS 8**: 1 sale, newest 2026-01-29 at $35
+- **CGC 5.5**: 2 sales, newest 2026-05-14 at $26
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $48
+- **CGC Authentic**: 2 sales, newest 2026-07-02 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-05-17 at $860
 
 ## 2006 Pokémon EX Legend Maker Kabutops #7 Reverse Holo
-`kabutops-ex-legend-maker-reverse-holo-7` · checked 2026-12-06 · Alt, Heritage, eBay
+`kabutops-ex-legend-maker-reverse-holo-7` · checked 2026-12-10 · Alt, Heritage, eBay, https://alt.xyz/itm/54864194-b399-4d1a-a457-616fc6946aff/sold
 
-- **PSA 8**: 2 sales, newest 2026-06-07 at $204
-- **PSA 7**: 1 sale, newest 2026-10-09 at $90
-- **PSA 6**: 1 sale, newest 2026-12-04 at $115
+- **PSA 10**: 3 sales, newest 2026-11-01 at $18,188
+- **PSA 9**: 16 sales, newest 2026-11-19 at $1,007
+- **PSA 8**: 16 sales, newest 2026-11-01 at $324
+- **PSA 7**: 6 sales, newest 2026-12-07 at $210
+- **PSA 6**: 2 sales, newest 2026-12-04 at $115
+- **PSA 5**: 1 sale, newest 2026-06-29 at $40
+- **PSA 4**: 1 sale, newest 2026-05-07 at $100
+- **PSA 1**: 4 sales, newest 2026-10-01 at $137
+- **CGC 10**: 3 sales, newest 2026-04-12 at $960
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $600
+- **CGC 9**: 2 sales, newest 2026-11-29 at $334
+- **CGC 7**: 2 sales, newest 2026-11-08 at $86
+- **BGS 9**: 1 sale, newest 2026-04-30 at $475
+- **CGC 5**: 1 sale, newest 2025-12-14 at $18
+- **CGC 5.5**: 1 sale, newest 2026-05-03 at $30
+- **CGC 6**: 1 sale, newest 2026-08-09 at $23
+- **CGC 7.5**: 2 sales, newest 2026-10-15 at $200
+- **CGC Pristine 10**: 2 sales, newest 2026-09-20 at $7,500
+- **PSA Authentic**: 1 sale, newest 2026-01-01 at $1,200
 
 ## 2006 Pokémon EX Legend Maker Lairon #38 Reverse Holo
 `lairon-ex-legend-maker-reverse-holo-38` · checked 2026-12-06 · eBay, Heritage

@@ -4343,3 +4343,5 @@ kabuto-japanese-topsun-green-back-140 | ONEREAD-DONE | 2026-12-10 | replaced 2 s
 kabuto-japanese-vending-series-2-140 | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 53 from Alt; pop 11 grades
 kabuto-legendary-collection-reverse-holo-48 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 137 from Alt; pop 35 grades
 kabutops-ex-holon-phantoms-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 107 from Alt; pop 36 grades
+kabutops-ex-legend-maker-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 84 from Alt; pop 30 grades
+kabutops-ex-legend-maker-reverse-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 68 from Alt; pop 34 grades
