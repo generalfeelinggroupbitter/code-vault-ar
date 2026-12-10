@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 198462 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 198551 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32575,9 +32575,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-07-16 at $20
 
 ## 2005 Pokémon EX Unseen Forces Miltank #42 Reverse Holo
-`miltank-ex-unseen-forces-reverse-holo-42` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`miltank-ex-unseen-forces-reverse-holo-42` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/91aba912-5b16-45c8-bac4-bf1e2b5bc56a/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $504
+- **CGC 10**: 4 sales, newest 2026-11-15 at $750
+- **CGC 9.5**: 3 sales, newest 2026-07-04 at $350
+- **CGC 9**: 3 sales, newest 2026-10-25 at $180
+- **CGC 8**: 1 sale, newest 2026-04-29 at $45
+- **CGC 6.5**: 1 sale, newest 2026-05-17 at $41
+- **CGC 7.5**: 1 sale, newest 2026-06-21 at $100
+- **CGC Authentic**: 1 sale, newest 2026-07-05 at $305
+- **CGC Pristine 10**: 1 sale, newest 2025-12-23 at $474
 
 ## 2005 Pokémon EX Unseen Forces Octillery #10 Holo
 `octillery-ex-unseen-forces-holo-10` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -45332,9 +45339,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-24 at $50
 
 ## Pokémon SV Black Star Promo #075 Mimikyu
-`mimikyu-sv-black-star-promo-075-holo` · checked 2026-12-07 · -
+`mimikyu-sv-black-star-promo-075-holo` · checked 2026-12-10 · https://alt.xyz/itm/02d170a7-ad86-41a9-9674-e768d1b4c82c/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-06 at $170
+- **PSA 10**: 16 sales, newest 2026-12-09 at $350
+- **PSA 9**: 15 sales, newest 2026-12-06 at $65
+- **PSA 8**: 15 sales, newest 2026-12-06 at $50
+- **PSA 7**: 2 sales, newest 2026-09-18 at $47
+- **PSA 6**: 1 sale, newest 2026-07-25 at $31
+- **PSA 5**: 1 sale, newest 2025-12-21 at $25
+- **CGC 10**: 1 sale, newest 2026-06-11 at $179
+- **BGS 9.5**: 9 sales, newest 2026-10-29 at $53
+- **BGS 9**: 6 sales, newest 2026-10-06 at $31
+- **BGS 8.5**: 1 sale, newest 2026-05-03 at $20
+- **BGS 5**: 1 sale, newest 2026-03-15 at $17
+- **Factory Sealed**: 14 sales, newest 2026-12-08 at $97
+- **PSA 8.5**: 2 sales, newest 2026-06-13 at $62
 
 ## Pokémon SV Black Star Promo #085 Pikachu with Grey Felt Hat
 `pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo` · checked 2026-12-07 · -
