@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 188073 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 188157 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11556,13 +11556,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $610
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Lickitung #108
-`lickitung-japanese-southern-islands-108` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`lickitung-japanese-southern-islands-108` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/b770610e-a7d1-4691-8148-ed612d678269/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-22 at $554
-- **PSA 9**: 1 sale, newest 2026-11-28 at $80
-- **PSA 8**: 1 sale, newest 2024-03-30 at $15
-- **CGC 9**: 1 sale, newest 2026-11-23 at $22
-- **CGC Gem Mint 10**: 1 sale, newest 2026-11-02 at $58
+- **PSA 10**: 15 sales, newest 2026-11-22 at $554
+- **PSA 9**: 15 sales, newest 2026-11-28 at $80
+- **PSA 8**: 16 sales, newest 2026-10-19 at $55
+- **PSA 7**: 3 sales, newest 2026-11-24 at $40
+- **PSA 6**: 2 sales, newest 2026-07-26 at $34
+- **PSA 5**: 1 sale, newest 2026-06-21 at $40
+- **CGC 10**: 12 sales, newest 2026-12-04 at $52
+- **CGC 9.5**: 2 sales, newest 2026-11-01 at $30
+- **CGC 9**: 12 sales, newest 2026-11-29 at $23
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $28
+- **CGC 8**: 3 sales, newest 2026-10-06 at $35
+- **BGS 8**: 1 sale, newest 2026-04-23 at $17
+- **CGC 6**: 2 sales, newest 2026-10-20 at $11
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $19
+- **CGC Pristine 10**: 4 sales, newest 2026-12-01 at $265
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Marill #183 Holo
 `marill-japanese-southern-islands-183` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
@@ -37056,10 +37066,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-12-05 at $29
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Lickilicky Holo
-`lickilicky-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-08 · -
+`lickilicky-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-10 · https://alt.xyz/itm/ee413b0d-7859-4f46-8f28-2f6e0bd8a305/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-17 at $912
-- **PSA 9**: 2 sales, newest 2026-09-08 at $46
+- **PSA 10**: 6 sales, newest 2026-10-16 at $1,500
+- **PSA 9**: 3 sales, newest 2026-12-07 at $81
+- **PSA 8**: 2 sales, newest 2026-11-10 at $38
+- **PSA 5**: 1 sale, newest 2026-08-14 at $18
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Ludicolo #322 Holo
 `ludicolo-japanese-diamond-pearl-shining-darkness-holo-322` · checked 2026-12-08 · -

@@ -14,22 +14,28 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-17",
-   "g": "PSA 10",
-   "usd": 912.0,
-   "v": "eBay"
+   "d": "2026-12-07",
+   "g": "PSA 9",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 8",
+   "usd": 38,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-16",
    "g": "PSA 10",
-   "usd": 1500.0,
-   "v": "eBay"
+   "usd": 1500,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-14",
    "g": "PSA 10",
    "usd": 1014,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-08",
@@ -38,10 +44,28 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-09-08",
+   "g": "PSA 9",
+   "usd": 46,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-09-02",
    "g": "PSA 10",
    "usd": 550,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-14",
+   "g": "PSA 5",
+   "usd": 18,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 8",
+   "usd": 31,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-08-06",
@@ -50,27 +74,45 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-05-17",
-   "g": "PSA 10",
-   "usd": 252,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-09-08",
-   "g": "PSA 9",
-   "usd": 46,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-06-03",
    "g": "PSA 9",
    "usd": 38,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 10",
+   "usd": 252,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08"
+ "sources": [
+  "https://alt.xyz/itm/ee413b0d-7859-4f46-8f28-2f6e0bd8a305/sold"
+ ],
+ "asOf": "2026-12-10",
+ "pop": [
+  [
+   "PSA 10",
+   27
+  ],
+  [
+   "PSA 9",
+   25
+  ],
+  [
+   "PSA 8",
+   9
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 5",
+   2
+  ]
+ ]
 }

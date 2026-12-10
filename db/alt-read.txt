@@ -4446,3 +4446,5 @@ lechonk-obsidian-flames-illustration-rare-209 | ONEREAD-DONE | 2026-12-10 | repl
 ledian-japanese-split-earth-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 52 from Alt; pop 25 grades
 ledian-japanese-split-earth-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 22 from Alt; pop 17 grades
 ledian-skyridge-holo-h14 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 78 from Alt; pop 31 grades
+lickilicky-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 12 from Alt; pop 5 grades
+lickitung-japanese-southern-islands-108 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 95 from Alt; pop 33 grades
