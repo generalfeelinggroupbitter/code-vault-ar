@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 223698 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 223839 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16223,13 +16223,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $338
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Smeargle #235 Holo
-`smeargle-japanese-neo-discovery-holo-235` · checked 2026-12-05 · -
+`smeargle-japanese-neo-discovery-holo-235` · checked 2026-12-11 · https://alt.xyz/itm/2093e79c-382c-4c7b-937e-3b81d57c33b3/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-03 at $537
-- **PSA 9**: 2 sales, newest 2026-12-03 at $200
-- **CGC 10**: 2 sales, newest 2026-05-04 at $108
-- **CGC 9**: 1 sale, newest 2026-09-07 at $53
-- **CGC Pristine 10**: 1 sale, newest 2026-04-27 at $360
+- **PSA 10**: 15 sales, newest 2026-12-03 at $537
+- **PSA 9**: 16 sales, newest 2026-12-03 at $200
+- **PSA 8**: 14 sales, newest 2026-11-23 at $41
+- **PSA 7**: 5 sales, newest 2026-12-03 at $45
+- **PSA 6**: 7 sales, newest 2026-12-09 at $33
+- **PSA 4**: 2 sales, newest 2026-04-15 at $17
+- **CGC 10**: 12 sales, newest 2026-11-15 at $225
+- **CGC 9.5**: 4 sales, newest 2026-11-23 at $87
+- **CGC 9**: 16 sales, newest 2026-11-23 at $67
+- **CGC 8.5**: 15 sales, newest 2026-11-24 at $60
+- **CGC 8**: 6 sales, newest 2026-12-01 at $41
+- **CGC 7**: 4 sales, newest 2026-11-08 at $23
+- **BGS 8.5**: 1 sale, newest 2026-09-27 at $35
+- **BGS 8**: 1 sale, newest 2025-12-16 at $16
+- **BGS 6.5**: 1 sale, newest 2026-02-06 at $30
+- **CGC 5.5**: 2 sales, newest 2026-11-29 at $16
+- **CGC 6**: 1 sale, newest 2026-11-30 at $7
+- **CGC 6.5**: 4 sales, newest 2026-11-23 at $23
+- **CGC 7.5**: 5 sales, newest 2026-11-03 at $28
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-04-26 at $360
+- **SGC 6**: 1 sale, newest 2026-08-23 at $19
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Tyranitar #248 Holo
 `tyranitar-japanese-neo-discovery-holo-248` · checked 2026-12-05 · -
@@ -22879,9 +22896,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-03-01 at $17
 
 ## 2002 Pokémon Aquapolis Reverse Holo Smoochum #61/165
-`smoochum-aquapolis-reverse-holo-61` · checked 2026-12-04 · Fanatics
+`smoochum-aquapolis-reverse-holo-61` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/94c51afc-01ef-4be5-856c-5ced21ac2816/sold
 
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $50
+- **PSA 10**: 1 sale, newest 2026-02-12 at $1,000
+- **PSA 9**: 3 sales, newest 2026-12-06 at $220
+- **PSA 8**: 1 sale, newest 2026-06-20 at $125
+- **PSA 7**: 1 sale, newest 2026-08-31 at $30
+- **PSA 5**: 1 sale, newest 2026-04-26 at $49
+- **CGC 10**: 3 sales, newest 2026-10-16 at $600
+- **CGC 9**: 4 sales, newest 2026-11-26 at $212
+- **CGC 8.5**: 2 sales, newest 2026-08-16 at $230
+- **CGC 8**: 4 sales, newest 2026-10-15 at $50
+- **CGC 7.5**: 2 sales, newest 2026-11-22 at $50
 
 ## 2002 Pokémon Aquapolis Reverse Holo Sudowoodo #36/165
 `sudowoodo-aquapolis-reverse-holo-36` · checked 2026-12-04 · Fanatics
