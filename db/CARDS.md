@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 204288 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 204322 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -697,9 +697,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-09-12 at $11
 
 ## 1995 Pokémon Japanese Topsun Green Back Pidgey #16
-`pidgey-japanese-topsun-green-back-16` · checked 2026-12-05 · -
+`pidgey-japanese-topsun-green-back-16` · checked 2026-12-10 · https://alt.xyz/itm/11f723a5-a830-4a65-95d2-71a340a1a03e/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-12 at $309
+- **PSA 10**: 1 sale, newest 2026-01-11 at $216
+- **PSA 9**: 3 sales, newest 2026-09-29 at $87
+- **PSA 8**: 1 sale, newest 2026-01-18 at $19
+- **PSA 6**: 1 sale, newest 2026-05-08 at $15
+- **PSA 4**: 1 sale, newest 2026-09-05 at $15
+- **CGC 10**: 2 sales, newest 2026-12-02 at $40
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $10
+- **CGC 7.5**: 2 sales, newest 2026-12-09 at $5
 
 ## 1995 Pokémon Japanese Topsun Green Back Pikachu #25
 `pikachu-japanese-topsun-green-back-25` · checked 2026-12-05 · -
@@ -6544,14 +6551,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-07 at $118
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Pidgey #16
-`pidgey-japanese-vending-series-1-16` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`pidgey-japanese-vending-series-1-16` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/2eb0a9ab-a801-413d-ac5b-ced5311db678/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $800
-- **PSA 9**: 3 sales, newest 2026-10-05 at $285
-- **PSA 8**: 2 sales, newest 2026-09-18 at $76
-- **CGC 9.5**: 1 sale, newest 2026-10-18 at $225
-- **CGC 8**: 1 sale, newest 2026-10-30 at $65
-- **CGC 6**: 1 sale, newest 2026-10-12 at $23
+- **CGC 10**: 10 sales, newest 2026-09-15 at $143
+- **CGC 9**: 9 sales, newest 2026-11-14 at $45
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $86
+- **CGC 8**: 2 sales, newest 2026-10-30 at $65
+- **CGC 7**: 1 sale, newest 2026-07-05 at $22
+- **CGC 4.5**: 2 sales, newest 2026-12-01 at $20
+- **CGC 5.5**: 1 sale, newest 2026-12-01 at $23
+- **CGC 6**: 5 sales, newest 2026-12-07 at $17
+- **CGC 7.5**: 1 sale, newest 2026-05-29 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $299
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Poliwag #60
 `poliwag-japanese-vending-series-1-60` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
