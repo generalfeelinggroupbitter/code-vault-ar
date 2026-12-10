@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 193321 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 193506 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11642,14 +11642,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-01 at $265
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Marill #183 Holo
-`marill-japanese-southern-islands-183` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`marill-japanese-southern-islands-183` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/1c252b81-720b-4eb0-aa46-1d767da9fdb8/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $15,600
-- **PSA 9**: 7 sales, newest 2026-11-29 at $230
-- **PSA 8**: 1 sale, newest 2025-02-24 at $30
-- **CGC 9**: 2 sales, newest 2026-11-09 at $67
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $79
-- **CGC 6.5**: 1 sale, newest 2026-11-24 at $27
+- **PSA 10**: 7 sales, newest 2026-11-01 at $15,600
+- **PSA 9**: 18 sales, newest 2026-11-29 at $230
+- **PSA 8**: 16 sales, newest 2026-12-07 at $92
+- **PSA 7**: 15 sales, newest 2026-11-17 at $70
+- **PSA 6**: 9 sales, newest 2026-10-08 at $90
+- **PSA 5**: 4 sales, newest 2026-10-30 at $49
+- **PSA 3**: 1 sale, newest 2026-04-18 at $26
+- **PSA 1**: 1 sale, newest 2026-10-25 at $96
+- **CGC 10**: 2 sales, newest 2026-10-18 at $663
+- **CGC 9.5**: 6 sales, newest 2026-10-29 at $131
+- **CGC 9**: 15 sales, newest 2026-11-24 at $131
+- **CGC 8.5**: 12 sales, newest 2026-11-29 at $79
+- **CGC 8**: 7 sales, newest 2026-11-05 at $79
+- **CGC 7**: 2 sales, newest 2026-10-15 at $43
+- **BGS 8.5**: 3 sales, newest 2026-11-08 at $152
+- **BGS 8**: 2 sales, newest 2026-08-26 at $70
+- **BGS 5.5**: 1 sale, newest 2026-11-08 at $51
+- **CGC 6**: 1 sale, newest 2025-12-26 at $25
+- **CGC 6.5**: 3 sales, newest 2026-11-24 at $27
+- **CGC 7.5**: 2 sales, newest 2026-11-10 at $72
+- **PSA 6.5**: 1 sale, newest 2026-05-01 at $47
+- **PSA 8.5**: 3 sales, newest 2026-09-20 at $110
+- **PSA Authentic**: 1 sale, newest 2026-04-21 at $119
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Primeape #57
 `primeape-japanese-southern-islands-57` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
@@ -30423,10 +30440,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-11 at $375
 
 ## 2005 Pokémon EX Delta Species Marowak #10 Holo
-`marowak-ex-delta-species-holo-10` · checked 2026-12-06 · eBay
+`marowak-ex-delta-species-holo-10` · checked 2026-12-10 · eBay, https://alt.xyz/itm/eeb95176-b531-4a4f-870f-001ad095a60b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $1,830
-- **PSA 9**: 1 sale, newest 2026-01-18 at $100
+- **PSA 10**: 11 sales, newest 2026-11-08 at $1,830
+- **PSA 9**: 14 sales, newest 2026-11-07 at $414
+- **PSA 8**: 9 sales, newest 2026-10-19 at $375
+- **PSA 7**: 5 sales, newest 2026-10-15 at $150
+- **PSA 6**: 3 sales, newest 2026-09-28 at $55
+- **PSA 5**: 1 sale, newest 2026-06-21 at $46
+- **PSA 4**: 2 sales, newest 2026-11-03 at $61
+- **CGC 10**: 9 sales, newest 2026-12-07 at $425
+- **CGC 9.5**: 2 sales, newest 2026-08-13 at $96
+- **CGC 9**: 4 sales, newest 2026-12-02 at $153
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $62
+- **CGC 8**: 3 sales, newest 2026-10-30 at $100
+- **BGS 8.5**: 1 sale, newest 2026-11-26 at $94
+- **CGC 2**: 1 sale, newest 2026-08-23 at $16
+- **CGC 6**: 1 sale, newest 2026-08-11 at $23
 
 ## 2005 Pokémon EX Delta Species Marowak #10 Reverse Holo
 `marowak-ex-delta-species-reverse-holo-10` · checked 2026-12-06 · eBay
