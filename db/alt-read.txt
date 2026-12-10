@@ -4353,3 +4353,5 @@ kabutops-japanese-split-earth-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-10 | 
 kabutops-japanese-split-earth-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 12 from Alt; pop 18 grades
 kabutops-legendary-collection-reverse-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 147 from Alt; pop 39 grades
 kabutops-neo-discovery-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 113 from Alt; pop 35 grades
+kabutops-skyridge-holo-h13 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 94 from Alt; pop 32 grades
+kabutops-skyridge-reverse-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 50 from Alt; pop 23 grades

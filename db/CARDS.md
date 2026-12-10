@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182347 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182479 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25693,13 +25693,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-11-05 at $4,556
 
 ## 2002 Pokémon Skyridge Holo Kabutops #H13/165
-`kabutops-skyridge-holo-h13` · checked 2026-12-04 · Fanatics, Goldin
+`kabutops-skyridge-holo-h13` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/9837857d-7001-4544-8a25-fa278d4525d9/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-30 at $2,806
-- **PSA 9**: 1 sale, newest 2026-06-08 at $622
+- **PSA 10**: 15 sales, newest 2026-11-29 at $3,240
+- **PSA 9**: 16 sales, newest 2026-11-26 at $583
+- **PSA 8**: 16 sales, newest 2026-11-29 at $466
+- **PSA 7**: 2 sales, newest 2026-10-19 at $532
+- **PSA 6**: 3 sales, newest 2026-11-04 at $450
 - **PSA 5**: 1 sale, newest 2023-02-03 at $49
 - **PSA 4**: 1 sale, newest 2023-12-08 at $46
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,832
+- **PSA 2**: 2 sales, newest 2026-01-26 at $136
+- **PSA 1**: 1 sale, newest 2026-01-25 at $140
+- **CGC 10**: 11 sales, newest 2026-11-12 at $880
+- **CGC 9.5**: 2 sales, newest 2026-11-01 at $760
+- **CGC 9**: 9 sales, newest 2026-11-24 at $455
+- **CGC 8**: 1 sale, newest 2026-11-15 at $355
+- **BGS 9.5**: 5 sales, newest 2026-11-11 at $1,009
+- **BGS 9**: 2 sales, newest 2026-12-01 at $549
+- **BGS 8**: 1 sale, newest 2026-11-22 at $386
+- **CGC 7.5**: 2 sales, newest 2026-03-09 at $209
+- **CGC Pristine 10**: 6 sales, newest 2026-12-06 at $1,894
 
 ## 2002 Pokémon Skyridge Holo Ledian #H14/165
 `ledian-skyridge-holo-h14` · checked 2026-12-04 · Fanatics, Goldin
@@ -26018,10 +26031,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $1,830
 
 ## 2002 Pokémon Skyridge Reverse Holo Kabutops #14/165
-`kabutops-skyridge-reverse-holo-14` · checked 2026-12-04 · Fanatics, Goldin
+`kabutops-skyridge-reverse-holo-14` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/65b7267b-bdca-4fe8-80a1-a2e86be3adad/sold
 
-- **PSA 10**: 2 sales, newest 2026-06-01 at $1,244
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $98
+- **PSA 10**: 16 sales, newest 2026-11-22 at $2,076
+- **PSA 9**: 13 sales, newest 2026-12-02 at $404
+- **PSA 8**: 3 sales, newest 2026-10-04 at $239
+- **PSA 7**: 2 sales, newest 2026-11-15 at $158
+- **PSA 6**: 1 sale, newest 2026-08-15 at $153
+- **CGC 10**: 1 sale, newest 2026-01-29 at $110
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $115
+- **CGC 9**: 5 sales, newest 2026-12-05 at $333
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $120
+- **CGC 8**: 1 sale, newest 2026-01-10 at $48
+- **BGS 9**: 3 sales, newest 2026-11-21 at $203
+- **CGC 6.5**: 1 sale, newest 2026-10-09 at $165
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $98
 
 ## 2002 Pokémon Skyridge Reverse Holo Kadabra #69/165
 `kadabra-skyridge-reverse-holo-69` · checked 2026-12-04 · Fanatics
