@@ -4736,3 +4736,5 @@ pichu-ex-holon-phantoms-reverse-holo-76 | ONEREAD-DONE | 2026-12-10 | replaced 0
 pichu-ex-power-keepers-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 59 from Alt; pop 26 grades
 pichu-expedition-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 53 from Alt; pop 31 grades
 pidgeot-expedition-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 115 from Alt; pop 33 grades
+pidgeot-japanese-southern-islands-18 | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 102 from Alt; pop 31 grades
+pidgeot-legendary-collection-reverse-holo-33 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 153 from Alt; pop 44 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 203961 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 204188 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11771,16 +11771,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-05-09 at $20
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Pidgeot #18
-`pidgeot-japanese-southern-islands-18` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`pidgeot-japanese-southern-islands-18` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/a00a3e27-cb50-49d4-bfa5-6dd4f5f5d818/sold
 
-- **PSA 10**: 17 sales, newest 2026-12-03 at $273
-- **PSA 9**: 2 sales, newest 2026-11-10 at $90
-- **PSA 8**: 1 sale, newest 2025-11-25 at $30
-- **PSA 5**: 1 sale, newest 2025-06-19 at $14
-- **CGC 9**: 3 sales, newest 2026-11-09 at $25
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $14
-- **CGC 7**: 1 sale, newest 2026-10-25 at $15
-- **CGC 5.5**: 2 sales, newest 2026-11-19 at $19
+- **PSA 10**: 19 sales, newest 2026-12-07 at $295
+- **PSA 9**: 16 sales, newest 2026-11-10 at $90
+- **PSA 8**: 12 sales, newest 2026-10-13 at $61
+- **PSA 7**: 5 sales, newest 2026-09-29 at $33
+- **PSA 6**: 8 sales, newest 2026-10-04 at $37
+- **PSA 5**: 4 sales, newest 2026-10-04 at $40
+- **CGC 10**: 5 sales, newest 2026-09-22 at $81
+- **CGC 9.5**: 3 sales, newest 2026-12-07 at $25
+- **CGC 9**: 16 sales, newest 2026-11-08 at $31
+- **CGC 8.5**: 5 sales, newest 2026-11-22 at $14
+- **CGC 8**: 3 sales, newest 2026-12-05 at $28
+- **CGC 7**: 1 sale, newest 2026-10-24 at $15
+- **BGS 9.5**: 1 sale, newest 2026-08-30 at $89
+- **BGS 9**: 1 sale, newest 2026-04-23 at $28
+- **CGC 5.5**: 4 sales, newest 2026-11-19 at $19
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $40
+- **CGC Pristine 10**: 3 sales, newest 2026-08-16 at $240
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Raticate #20
 `raticate-japanese-southern-islands-20` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
@@ -25901,12 +25910,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-04 at $500
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Pidgeot #33/110
-`pidgeot-legendary-collection-reverse-holo-33` · checked 2026-12-04 · Fanatics, Goldin
+`pidgeot-legendary-collection-reverse-holo-33` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/b4d03873-a9d2-4d4e-b6ba-50a71c9693ad/sold
 
-- **PSA 9**: 1 sale, newest 2026-01-12 at $189
-- **PSA 8**: 3 sales, newest 2026-10-26 at $831
-- **CGC 8**: 1 sale, newest 2026-09-28 at $227
-- **BGS 9.5**: 1 sale, newest 2026-11-30 at $1,050
+- **PSA 10**: 10 sales, newest 2026-11-22 at $13,800
+- **PSA 9**: 15 sales, newest 2026-12-04 at $800
+- **PSA 8**: 16 sales, newest 2026-12-09 at $689
+- **PSA 7**: 12 sales, newest 2026-12-05 at $300
+- **PSA 6**: 15 sales, newest 2026-12-06 at $320
+- **PSA 5**: 9 sales, newest 2026-11-16 at $159
+- **PSA 4**: 4 sales, newest 2026-10-15 at $327
+- **PSA 3**: 2 sales, newest 2026-11-23 at $200
+- **PSA 2**: 2 sales, newest 2026-10-07 at $225
+- **PSA 1**: 4 sales, newest 2026-11-19 at $210
+- **CGC 10**: 5 sales, newest 2026-10-18 at $3,480
+- **CGC 9.5**: 6 sales, newest 2026-11-05 at $636
+- **CGC 9**: 14 sales, newest 2026-11-14 at $460
+- **CGC 8.5**: 6 sales, newest 2026-06-05 at $299
+- **CGC 8**: 6 sales, newest 2026-12-09 at $265
+- **CGC 7**: 6 sales, newest 2026-11-16 at $299
+- **BGS 9.5**: 7 sales, newest 2026-11-08 at $1,470
+- **BGS 9**: 1 sale, newest 2026-12-02 at $599
+- **BGS 8**: 1 sale, newest 2026-09-29 at $650
+- **BGS 6.5**: 1 sale, newest 2026-05-31 at $225
+- **CGC 5**: 2 sales, newest 2026-11-22 at $126
+- **CGC 6.5**: 3 sales, newest 2026-11-30 at $148
+- **CGC 7.5**: 2 sales, newest 2026-09-16 at $183
+- **CGC Pristine 10**: 2 sales, newest 2026-09-25 at $17,500
+- **PSA 2.5**: 1 sale, newest 2026-02-11 at $70
+- **PSA 6.5**: 1 sale, newest 2026-09-28 at $500
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Pikachu #86/110
 `pikachu-legendary-collection-reverse-holo-86` · checked 2026-12-04 · Fanatics, Heritage, Goldin
