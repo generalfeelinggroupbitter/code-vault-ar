@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 194168 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 194316 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22119,13 +22119,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $7,800
 
 ## 2002 Pokémon Expedition Holo Meganium #18/165
-`meganium-expedition-holo-18` · checked 2026-12-04 · Fanatics, Goldin
+`meganium-expedition-holo-18` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/6a25dbb4-1e02-4054-ad5c-64b1d88d00bc/sold
 
-- **PSA 10**: 1 sale, newest 2023-07-21 at $604
-- **PSA 9**: 1 sale, newest 2026-04-27 at $287
-- **PSA 8**: 1 sale, newest 2023-07-28 at $46
-- **PSA 7**: 1 sale, newest 2023-12-22 at $37
-- **CGC 9**: 1 sale, newest 2026-11-30 at $288
+- **PSA 10**: 15 sales, newest 2026-11-28 at $15,200
+- **PSA 9**: 15 sales, newest 2026-11-29 at $537
+- **PSA 8**: 14 sales, newest 2026-12-06 at $315
+- **PSA 7**: 17 sales, newest 2026-09-29 at $345
+- **PSA 6**: 4 sales, newest 2026-11-28 at $118
+- **PSA 5**: 5 sales, newest 2026-10-04 at $158
+- **PSA 3**: 3 sales, newest 2026-11-05 at $67
+- **PSA 2**: 2 sales, newest 2026-04-11 at $44
+- **PSA 1**: 1 sale, newest 2025-12-14 at $41
+- **CGC 10**: 1 sale, newest 2026-03-01 at $550
+- **CGC 9**: 4 sales, newest 2026-11-29 at $288
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $203
+- **CGC 8**: 4 sales, newest 2026-11-15 at $128
+- **CGC 7**: 2 sales, newest 2026-11-29 at $160
+- **BGS 9**: 5 sales, newest 2026-09-04 at $400
+- **BGS 8.5**: 1 sale, newest 2026-04-25 at $230
+- **BGS 8**: 2 sales, newest 2026-11-30 at $151
+- **CGC 4.5**: 1 sale, newest 2026-03-26 at $54
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $86
+- **CGC Authentic**: 1 sale, newest 2026-07-27 at $69
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $11,100
 
 ## 2002 Pokémon Expedition Holo Mew #19/165
 `mew-expedition-holo-19` · checked 2026-12-04 · Fanatics, Goldin
@@ -32069,9 +32085,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-12 at $65
 
 ## 2005 Pokémon EX Unseen Forces Meganium #9 Reverse Holo
-`meganium-ex-unseen-forces-reverse-holo-9` · checked 2026-12-06 · eBay, Goldin, Heritage
+`meganium-ex-unseen-forces-reverse-holo-9` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/863ed7a4-dc01-40ec-a625-61a5a9aa36c0/sold
 
-- **PSA 10**: 1 sale, newest 2024-06-11 at $288
+- **PSA 10**: 8 sales, newest 2026-11-05 at $5,216
+- **PSA 9**: 14 sales, newest 2026-11-14 at $610
+- **PSA 8**: 5 sales, newest 2026-11-01 at $276
+- **PSA 7**: 3 sales, newest 2026-12-07 at $100
+- **PSA 6**: 3 sales, newest 2026-10-20 at $125
+- **PSA 1**: 1 sale, newest 2026-09-13 at $150
+- **CGC 10**: 5 sales, newest 2026-09-13 at $356
+- **CGC 9**: 6 sales, newest 2026-11-29 at $81
+- **CGC 8.5**: 2 sales, newest 2026-08-31 at $95
+- **CGC 7.5**: 1 sale, newest 2026-11-06 at $257
 
 ## 2005 Pokémon EX Unseen Forces Meganium ex #106 Holo
 `meganium-ex-ex-unseen-forces-holo-106` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/661f9c72-bb21-473b-b101-cc30a0165803/sold
