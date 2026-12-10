@@ -4216,3 +4216,5 @@ golbat-japanese-vending-series-1-42 | ONEREAD-DONE | 2026-12-10 | replaced 4 sal
 goldeen-japanese-topsun-blue-back-118 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 12 from Alt; pop 9 grades
 grimer-japanese-vending-series-2-88 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 70 from Alt; pop 27 grades
 growlithe-skyridge-reverse-holo-62 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 38 from Alt; pop 21 grades
+grumpig-ex-emerald-reverse-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 10 from Alt; pop 10 grades
+gyarados-ex-holon-phantoms-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 12 sales of the last 12 months with 195 from Alt; pop 43 grades
