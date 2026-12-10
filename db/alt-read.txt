@@ -4732,3 +4732,5 @@ persian-ex-holon-phantoms-reverse-holo-48 | ONEREAD-DONE | 2026-12-10 | replaced
 phione-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 10 from Alt; pop 5 grades
 phione-japanese-diamond-pearl-dawn-dash-holo-528 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 9 from Alt; pop 6 grades
 pichu-ex-emerald-reverse-holo-59 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 64 from Alt; pop 28 grades
+pichu-ex-holon-phantoms-reverse-holo-76 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 50 from Alt; pop 31 grades
+pichu-ex-power-keepers-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 59 from Alt; pop 26 grades
