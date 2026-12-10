@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 223070 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 223197 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22848,9 +22848,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $46
 
 ## 2002 Pokémon Aquapolis Reverse Holo Slowking #34/165
-`slowking-aquapolis-reverse-holo-34` · checked 2026-12-04 · Fanatics
+`slowking-aquapolis-reverse-holo-34` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/924e72e0-6da3-4909-a161-5dad99f4ba9e/sold
 
-- **CGC 6**: 1 sale, newest 2026-11-23 at $110
+- **PSA 10**: 5 sales, newest 2026-09-20 at $15,000
+- **PSA 9**: 11 sales, newest 2026-11-01 at $1,410
+- **PSA 8**: 4 sales, newest 2026-09-28 at $350
+- **PSA 7**: 5 sales, newest 2026-10-06 at $300
+- **CGC 9**: 1 sale, newest 2026-10-06 at $375
+- **CGC 8.5**: 3 sales, newest 2026-10-20 at $400
+- **CGC 8**: 1 sale, newest 2026-11-26 at $225
+- **BGS 8.5**: 1 sale, newest 2026-11-10 at $221
+- **CGC 6**: 3 sales, newest 2026-11-22 at $110
+- **CGC 7.5**: 2 sales, newest 2026-09-30 at $199
 
 ## 2002 Pokémon Aquapolis Reverse Holo Smeargle #109/165
 `smeargle-aquapolis-reverse-holo-109` · checked 2026-12-04 · Fanatics
@@ -33895,13 +33904,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $29
 
 ## 2005 Pokémon EX Delta Species Slowking #28 Reverse Holo
-`slowking-ex-delta-species-reverse-holo-28` · checked 2026-12-06 · eBay
+`slowking-ex-delta-species-reverse-holo-28` · checked 2026-12-11 · eBay, https://alt.xyz/itm/8697a3ea-8fd3-4f89-b5d6-dd5cfb2fe6b3/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $7,200
-- **PSA 8**: 3 sales, newest 2026-03-13 at $115
-- **PSA 7**: 1 sale, newest 2026-07-26 at $170
-- **CGC 9**: 1 sale, newest 2026-11-23 at $300
-- **CGC 5.5**: 1 sale, newest 2026-11-24 at $99
+- **PSA 10**: 16 sales, newest 2026-12-09 at $7,200
+- **PSA 9**: 15 sales, newest 2026-11-25 at $1,045
+- **PSA 8**: 16 sales, newest 2026-12-08 at $311
+- **PSA 7**: 13 sales, newest 2026-10-22 at $389
+- **PSA 6**: 2 sales, newest 2026-10-10 at $150
+- **PSA 5**: 3 sales, newest 2026-10-30 at $93
+- **PSA 1**: 4 sales, newest 2026-11-01 at $150
+- **CGC 10**: 10 sales, newest 2026-11-01 at $990
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $355
+- **CGC 9**: 11 sales, newest 2026-11-28 at $400
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $256
+- **CGC 8**: 2 sales, newest 2026-06-28 at $79
+- **BGS 9**: 1 sale, newest 2025-12-20 at $95
+- **BGS 8.5**: 1 sale, newest 2026-11-24 at $462
+- **CGC 5**: 1 sale, newest 2026-11-23 at $90
+- **CGC 5.5**: 1 sale, newest 2026-11-23 at $99
+- **PSA Authentic**: 1 sale, newest 2026-03-30 at $125
 
 ## 2005 Pokémon EX Delta Species Slowpoke #83 Reverse Holo
 `slowpoke-ex-delta-species-reverse-holo-83` · checked 2026-12-06 · eBay
