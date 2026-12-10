@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 218654 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 218817 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7166,10 +7166,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 4 sales, newest 2026-11-08 at $17
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Seel #86
-`seel-japanese-vending-series-2-86` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`seel-japanese-vending-series-2-86` · checked 2026-12-11 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/7d6d1499-24e2-4e87-951b-82f31f39ea59/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-01 at $751
-- **PSA 9**: 1 sale, newest 2026-12-03 at $91
+- **PSA 10**: 15 sales, newest 2026-12-01 at $751
+- **PSA 9**: 16 sales, newest 2026-12-08 at $91
+- **PSA 8**: 3 sales, newest 2026-06-15 at $55
+- **PSA 7**: 1 sale, newest 2026-06-21 at $26
+- **PSA 6**: 1 sale, newest 2026-02-01 at $14
+- **PSA 5**: 1 sale, newest 2026-01-11 at $12
+- **PSA 4**: 1 sale, newest 2026-08-05 at $21
+- **PSA 2**: 1 sale, newest 2026-10-27 at $26
+- **PSA 1**: 1 sale, newest 2026-11-08 at $159
+- **CGC 10**: 5 sales, newest 2026-10-03 at $110
+- **CGC 9**: 7 sales, newest 2026-11-22 at $31
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $22
+- **CGC 4**: 1 sale, newest 2026-11-19 at $13
+- **CGC 4.5**: 1 sale, newest 2026-11-19 at $26
+- **CGC 5**: 1 sale, newest 2026-11-19 at $29
+- **CGC 6**: 2 sales, newest 2026-11-29 at $12
+- **CGC 6.5**: 1 sale, newest 2026-11-19 at $36
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-07-05 at $126
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Shellder #90
 `shellder-japanese-vending-series-2-90` · checked 2026-12-04 · eBay, eBay (3-year)
@@ -26870,11 +26887,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-14 at $175
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Seel #92/110
-`seel-legendary-collection-reverse-holo-92` · checked 2026-12-04 · Fanatics, Goldin
+`seel-legendary-collection-reverse-holo-92` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/b86ce4a1-f4c5-446c-8a8e-bde4afa8642a/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $634
-- **PSA 8**: 1 sale, newest 2026-11-30 at $312
-- **CGC 9**: 1 sale, newest 2026-09-28 at $337
+- **PSA 10**: 10 sales, newest 2026-10-25 at $17,400
+- **PSA 9**: 13 sales, newest 2026-11-29 at $634
+- **PSA 8**: 16 sales, newest 2026-11-29 at $312
+- **PSA 7**: 12 sales, newest 2026-11-29 at $234
+- **PSA 6**: 14 sales, newest 2026-10-29 at $298
+- **PSA 5**: 2 sales, newest 2026-11-01 at $198
+- **PSA 3**: 3 sales, newest 2026-10-15 at $222
+- **PSA 1**: 1 sale, newest 2026-12-03 at $200
+- **CGC 10**: 15 sales, newest 2026-11-22 at $1,050
+- **CGC 9.5**: 1 sale, newest 2026-05-21 at $268
+- **CGC 9**: 7 sales, newest 2026-09-27 at $399
+- **CGC 8.5**: 3 sales, newest 2026-10-28 at $449
+- **CGC 8**: 2 sales, newest 2026-09-25 at $250
+- **BGS 9.5**: 1 sale, newest 2026-04-19 at $630
+- **BGS 9**: 4 sales, newest 2026-11-08 at $500
+- **BGS 8.5**: 1 sale, newest 2026-03-22 at $168
+- **BGS 8**: 1 sale, newest 2026-04-29 at $240
+- **CGC 4.5**: 1 sale, newest 2026-10-13 at $139
+- **CGC 6.5**: 2 sales, newest 2026-07-14 at $140
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $126
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $82
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Slowpoke #93/110
 `slowpoke-legendary-collection-reverse-holo-93` · checked 2026-12-04 · Fanatics, Heritage, Goldin
