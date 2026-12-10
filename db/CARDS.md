@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 224972 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 225011 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40095,10 +40095,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $3,120
 
 ## 2006 Pokémon EX Legend Maker Spinda #26 Reverse Holo
-`spinda-ex-legend-maker-reverse-holo-26` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`spinda-ex-legend-maker-reverse-holo-26` · checked 2026-12-11 · eBay, Fanatics, Heritage, https://alt.xyz/itm/1e1c4430-08d2-4973-be94-3c0da07485cf/sold
 
-- **PSA 8**: 2 sales, newest 2026-03-20 at $120
-- **PSA 7**: 1 sale, newest 2026-12-03 at $124
+- **PSA 9**: 11 sales, newest 2026-12-06 at $354
+- **PSA 8**: 8 sales, newest 2026-10-14 at $440
+- **PSA 7**: 5 sales, newest 2026-12-03 at $124
+- **PSA 4**: 2 sales, newest 2026-10-16 at $80
+- **PSA 1**: 1 sale, newest 2026-09-22 at $150
+- **CGC 10**: 4 sales, newest 2026-10-15 at $899
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $55
+- **CGC 9**: 7 sales, newest 2026-12-05 at $180
+- **CGC 7**: 1 sale, newest 2026-03-08 at $25
+- **CGC 6**: 1 sale, newest 2026-06-20 at $40
 
 ## 2006 Pokémon EX Legend Maker Tentacool #66 Reverse Holo
 `tentacool-ex-legend-maker-reverse-holo-66` · checked 2026-12-06 · eBay, Heritage
@@ -43777,11 +43785,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $396
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Spiritomb Holo
-`spiritomb-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
+`spiritomb-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/c2bc99f8-c8f3-4880-986d-0376470d32f3/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-17 at $477
-- **CGC 9**: 1 sale, newest 2026-10-18 at $16
-- **CGC 8**: 2 sales, newest 2026-10-25 at $17
+- **PSA 10**: 1 sale, newest 2026-04-04 at $250
+- **PSA 9**: 2 sales, newest 2026-05-11 at $15
+- **PSA 8**: 2 sales, newest 2026-12-09 at $36
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Yanmega Holo
 `yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -

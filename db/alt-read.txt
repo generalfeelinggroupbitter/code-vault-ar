@@ -5073,3 +5073,5 @@ solrock-ex-legend-maker-reverse-holo-25 | ONEREAD-DONE | 2026-12-11 | replaced 3
 spearow-ex-crystal-guardians-reverse-holo-61 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 41 from Alt; pop 24 grades
 spearow-japanese-vending-series-2-21 | ONEREAD-DONE | 2026-12-11 | replaced 13 sales of the last 12 months with 65 from Alt; pop 28 grades
 spheal-ex-legend-maker-reverse-holo-65 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 43 from Alt; pop 23 grades
+spinda-ex-legend-maker-reverse-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 41 from Alt; pop 23 grades
+spiritomb-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 5 from Alt; pop 7 grades
