@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 209046 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 209109 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24324,15 +24324,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-09-06 at $290
 
 ## 2002 Pokémon Japanese Split Earth Raichu #035 Holo (Unlimited)
-`raichu-japanese-split-earth-holo-35` · checked 2026-12-04 · eBay (3-year), Heritage
+`raichu-japanese-split-earth-holo-35` · checked 2026-12-11 · eBay (3-year), Heritage, https://alt.xyz/itm/abb36218-59b7-4dff-86c4-ca1d23e538d2/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $4,500
-- **CGC 10**: 1 sale, newest 2023-09-24 at $219
+- **PSA 10**: 8 sales, newest 2026-10-02 at $2,100
+- **PSA 9**: 6 sales, newest 2026-11-05 at $530
+- **PSA 8**: 1 sale, newest 2026-01-11 at $83
+- **CGC 10**: 2 sales, newest 2026-10-22 at $750
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $106
 
 ## 2002 Pokémon Japanese Split Earth Raichu #035 Holo 1st Edition
-`raichu-japanese-split-earth-1st-edition-holo-35` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`raichu-japanese-split-earth-1st-edition-holo-35` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/cc15f2c3-fba3-4970-bb2c-360ef3735813/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $1,980
+- **PSA 10**: 16 sales, newest 2026-11-03 at $1,425
+- **PSA 9**: 14 sales, newest 2026-11-09 at $455
+- **PSA 8**: 5 sales, newest 2026-11-05 at $1,000
+- **PSA 7**: 2 sales, newest 2026-04-18 at $155
+- **PSA 6**: 2 sales, newest 2026-11-20 at $125
+- **CGC 10**: 5 sales, newest 2026-10-16 at $435
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $267
+- **CGC 8.5**: 2 sales, newest 2026-08-31 at $178
+- **CGC 8**: 1 sale, newest 2026-09-25 at $250
+- **CGC 7**: 1 sale, newest 2026-10-12 at $142
+- **CGC 7.5**: 1 sale, newest 2026-05-10 at $118
 
 ## 2002 Pokémon Japanese Split Earth Raikou #039 Holo (Unlimited)
 `raikou-japanese-split-earth-holo-39` · checked 2026-12-04 · eBay (3-year)
