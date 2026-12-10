@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 187819 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 187981 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23100,10 +23100,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-09 at $58
 
 ## 2002 Pokémon Japanese Split Earth Ledian #007 Holo 1st Edition
-`ledian-japanese-split-earth-1st-edition-holo-7` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`ledian-japanese-split-earth-1st-edition-holo-7` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/cd87fcf4-9a7b-4e72-b38f-400ae9ac44e6/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-02 at $84
-- **CGC 6.5**: 1 sale, newest 2026-11-09 at $58
+- **PSA 10**: 16 sales, newest 2026-12-03 at $540
+- **PSA 9**: 12 sales, newest 2026-11-28 at $167
+- **PSA 8**: 1 sale, newest 2026-07-22 at $100
+- **PSA 7**: 8 sales, newest 2026-11-19 at $145
+- **PSA 5**: 1 sale, newest 2026-07-12 at $59
+- **PSA 1**: 1 sale, newest 2026-05-17 at $81
+- **CGC 10**: 3 sales, newest 2026-10-04 at $169
+- **CGC 9.5**: 2 sales, newest 2026-03-22 at $85
+- **CGC 9**: 2 sales, newest 2026-10-31 at $150
+- **CGC 8.5**: 1 sale, newest 2026-11-04 at $128
+- **CGC 8**: 1 sale, newest 2026-11-01 at $84
+- **CGC 7**: 1 sale, newest 2026-11-10 at $80
+- **BGS 9.5**: 2 sales, newest 2026-10-25 at $227
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $58
 
 ## 2002 Pokémon Japanese Split Earth Magcargo #020 Holo 1st Edition
 `magcargo-japanese-split-earth-1st-edition-holo-20` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -41761,9 +41773,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-06-27 at $51
 
 ## 2023 Pokémon Obsidian Flames Lechonk #209 Illustration Rare
-`lechonk-obsidian-flames-illustration-rare-209` · checked 2026-12-06 · Fanatics
+`lechonk-obsidian-flames-illustration-rare-209` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/17edadfa-da9f-4249-8675-6d54bcee3d88/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-27 at $85
+- **PSA 10**: 16 sales, newest 2026-12-04 at $270
+- **PSA 9**: 14 sales, newest 2026-12-05 at $35
+- **PSA 8**: 15 sales, newest 2026-12-03 at $9
+- **PSA 7**: 9 sales, newest 2026-09-25 at $25
+- **PSA 6**: 6 sales, newest 2026-11-06 at $44
+- **PSA 5**: 1 sale, newest 2026-05-31 at $13
+- **CGC 10**: 12 sales, newest 2026-11-27 at $85
+- **CGC 9.5**: 6 sales, newest 2026-11-22 at $13
+- **CGC 9**: 16 sales, newest 2026-11-21 at $15
+- **CGC 8.5**: 6 sales, newest 2026-11-25 at $19
+- **CGC 8**: 1 sale, newest 2026-10-18 at $12
+- **BGS 9**: 3 sales, newest 2026-11-24 at $8
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-07-19 at $216
+- **PSA 8.5**: 1 sale, newest 2026-06-11 at $29
+- **SGC 9**: 2 sales, newest 2026-10-04 at $55
+- **SGC 9.5**: 1 sale, newest 2026-06-25 at $25
 
 ## 2023 Pokémon Obsidian Flames Ninetales #199 Illustration Rare
 `ninetales-obsidian-flames-illustration-rare-199` · checked 2026-12-06 · Fanatics

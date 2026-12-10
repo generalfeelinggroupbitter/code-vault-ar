@@ -4442,3 +4442,5 @@ leafeon-lv-x-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 |
 leafeon-sv-black-star-promo-170-holo | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 107 from Alt; pop 26 grades
 leafeon-v-japanese-eevee-heroes-alt-art-071 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 57 from Alt; pop 28 grades
 leafeon-vstar-sar-japanese-vstar-universe-210 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 119 from Alt; pop 24 grades
+lechonk-obsidian-flames-illustration-rare-209 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 113 from Alt; pop 28 grades
+ledian-japanese-split-earth-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 52 from Alt; pop 25 grades
