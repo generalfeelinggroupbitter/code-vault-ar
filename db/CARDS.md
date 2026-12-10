@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 183608 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 183620 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23197,12 +23197,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-01-28 at $55
 
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #089 Holo (Crystal type) (Unlimited)
-`kingdra-japanese-wind-from-the-sea-holo-89` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`kingdra-japanese-wind-from-the-sea-holo-89` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/87ef8e6a-922c-4402-ac94-13f30a611f17/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-14 at $9,900
-- **PSA 9**: 2 sales, newest 2026-08-06 at $1,900
-- **PSA 7**: 1 sale, newest 2026-08-12 at $900
-- **CGC 10**: 1 sale, newest 2026-11-30 at $6,900
+- **PSA 10**: 10 sales, newest 2026-11-14 at $9,900
+- **PSA 9**: 3 sales, newest 2026-08-06 at $1,900
+- **PSA 7**: 4 sales, newest 2026-10-07 at $850
+- **PSA 6**: 1 sale, newest 2026-03-06 at $381
+- **PSA 3**: 1 sale, newest 2026-06-01 at $350
+- **PSA 2**: 2 sales, newest 2026-10-20 at $550
+- **BGS 9**: 1 sale, newest 2025-12-26 at $820
 - **CGC Pristine 10**: 1 sale, newest 2026-11-29 at $6,900
 
 ## 2002 Pokémon Japanese Wind from the Sea Kingdra #089 Holo (Crystal type) 1st Edition

@@ -4373,3 +4373,4 @@ kingdra-japanese-diamond-pearl-temple-of-anger-holo-134 | ONEREAD-DONE | 2026-12
 kingdra-japanese-neo-revelation-holo-230 | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 110 from Alt; pop 35 grades
 kingdra-japanese-wind-from-the-sea-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-10 | replaced 22 sales of the last 12 months with 58 from Alt; pop 24 grades
 kingdra-japanese-wind-from-the-sea-1st-edition-holo-89 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 35 from Alt; pop 27 grades
+kingdra-japanese-wind-from-the-sea-holo-89 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 20 from Alt; pop 32 grades
