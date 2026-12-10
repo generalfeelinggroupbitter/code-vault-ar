@@ -4301,3 +4301,5 @@ iron-bundle-sv-black-star-promo-066-holo | ONEREAD-DONE | 2026-12-10 | replaced 
 iron-thorns-sv-black-star-promo-098-holo | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 40 from Alt; pop 18 grades
 ivysaur-japanese-southern-islands-2 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 95 from Alt; pop 30 grades
 ivysaur-japanese-topsun-green-back-2 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 14 from Alt; pop 11 grades
+ivysaur-legendary-collection-reverse-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 165 from Alt; pop 43 grades
+jigglypuff-ex-team-magma-vs-team-aqua-reverse-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 37 from Alt; pop 20 grades
