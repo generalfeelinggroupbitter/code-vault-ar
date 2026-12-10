@@ -4658,3 +4658,5 @@ murkrow-skyridge-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales 
 mysterious-shard-ex-crystal-guardians-reverse-holo-81 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 9 from Alt; pop 18 grades
 n-s-reshiram-ar-japanese-battle-partners-109 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 190 from Alt; pop 30 grades
 n-s-zoroark-ex-sar-japanese-battle-partners-127 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 80 from Alt; pop 20 grades
+natu-skyridge-reverse-holo-80 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 39 from Alt; pop 18 grades
+nidoking-aquapolis-holo-h18 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 81 from Alt; pop 36 grades

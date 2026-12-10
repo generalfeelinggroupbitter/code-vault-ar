@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 200804 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 200917 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21492,10 +21492,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-17 at $1,329
 
 ## 2002 Pokémon Aquapolis Holo Nidoking #H18/165
-`nidoking-aquapolis-holo-h18` · checked 2026-12-04 · Fanatics, Goldin
+`nidoking-aquapolis-holo-h18` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/c852cdfb-f4f8-4786-bcb7-2052e9610af5/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $3,600
-- **PSA 9**: 1 sale, newest 2026-03-02 at $756
+- **PSA 10**: 17 sales, newest 2026-11-29 at $3,840
+- **PSA 9**: 14 sales, newest 2026-12-06 at $786
+- **PSA 8**: 15 sales, newest 2026-12-03 at $600
+- **PSA 7**: 8 sales, newest 2026-10-17 at $365
+- **PSA 6**: 2 sales, newest 2026-06-25 at $132
+- **PSA 5**: 4 sales, newest 2026-03-18 at $125
+- **PSA 1**: 6 sales, newest 2026-11-03 at $140
+- **CGC 10**: 1 sale, newest 2026-12-03 at $600
+- **CGC 9**: 5 sales, newest 2026-09-25 at $499
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $390
+- **BGS 9.5**: 1 sale, newest 2026-08-13 at $610
+- **BGS 9**: 4 sales, newest 2026-09-20 at $616
+- **BGS 8**: 1 sale, newest 2026-09-27 at $305
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $184
+- **PSA 8.5**: 1 sale, newest 2026-06-12 at $342
 
 ## 2002 Pokémon Aquapolis Holo Octillery #H20/165
 `octillery-aquapolis-holo-h20` · checked 2026-12-04 · Fanatics, Goldin
@@ -27254,10 +27267,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-08 at $31
 
 ## 2002 Pokémon Skyridge Reverse Holo Natu #80/165
-`natu-skyridge-reverse-holo-80` · checked 2026-12-04 · Fanatics, Goldin
+`natu-skyridge-reverse-holo-80` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/f9846d30-ef1b-4ea8-a378-fbc4997265a3/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $50
-- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $702
+- **PSA 10**: 4 sales, newest 2026-11-19 at $3,413
+- **PSA 9**: 10 sales, newest 2026-10-12 at $450
+- **PSA 8**: 10 sales, newest 2026-12-06 at $115
+- **CGC 10**: 1 sale, newest 2026-02-08 at $89
+- **CGC 9.5**: 1 sale, newest 2026-04-19 at $67
+- **CGC 9**: 4 sales, newest 2026-12-05 at $81
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $50
+- **BGS 9**: 3 sales, newest 2026-11-03 at $183
+- **CGC Pristine 10**: 3 sales, newest 2026-09-13 at $932
 
 ## 2002 Pokémon Skyridge Reverse Holo Omastar #23/165
 `omastar-skyridge-reverse-holo-23` · checked 2026-12-04 · Fanatics, Goldin
