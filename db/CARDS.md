@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206544 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206556 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22075,9 +22075,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-12 at $31
 
 ## 2002 Pokémon Aquapolis Reverse Holo Pokemon Park #131/165
-`pokemon-park-aquapolis-reverse-holo-131` · checked 2026-12-04 · Fanatics
+`pokemon-park-aquapolis-reverse-holo-131` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/ea337285-c7d9-4c5e-99cf-0f87e3366303/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-23 at $86
+- **PSA 9**: 2 sales, newest 2026-08-23 at $600
+- **PSA 8**: 1 sale, newest 2026-01-30 at $79
+- **PSA 7**: 3 sales, newest 2026-05-21 at $216
+- **PSA 6**: 2 sales, newest 2026-10-22 at $180
+- **CGC 9**: 1 sale, newest 2025-12-28 at $37
+- **CGC 8.5**: 1 sale, newest 2026-11-26 at $128
+- **CGC 8**: 1 sale, newest 2026-11-22 at $86
+- **CGC 7.5**: 2 sales, newest 2026-05-31 at $26
 
 ## 2002 Pokémon Aquapolis Reverse Holo Psyduck #104/165
 `psyduck-aquapolis-reverse-holo-104` · checked 2026-12-04 · Fanatics, Goldin
