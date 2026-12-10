@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 176879 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 177067 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29972,11 +29972,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $6,135
 
 ## 2005 Pokémon EX Unseen Forces Ho-Oh #27 Reverse Holo
-`ho-oh-ex-unseen-forces-reverse-holo-27` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`ho-oh-ex-unseen-forces-reverse-holo-27` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/7c9040ac-11be-413f-80c0-155abae430f9/sold
 
-- **PSA 9**: 1 sale, newest 2025-12-01 at $500
-- **PSA 8**: 2 sales, newest 2026-04-06 at $300
-- **CGC 6**: 1 sale, newest 2026-11-23 at $98
+- **PSA 10**: 16 sales, newest 2026-11-29 at $7,625
+- **PSA 9**: 16 sales, newest 2026-12-03 at $1,216
+- **PSA 8**: 16 sales, newest 2026-11-30 at $850
+- **PSA 7**: 3 sales, newest 2026-11-01 at $465
+- **PSA 6**: 4 sales, newest 2026-08-30 at $188
+- **PSA 4**: 2 sales, newest 2026-06-29 at $67
+- **PSA 1**: 4 sales, newest 2026-11-23 at $225
+- **CGC 10**: 7 sales, newest 2026-11-19 at $1,560
+- **CGC 9.5**: 1 sale, newest 2026-10-13 at $1,400
+- **CGC 9**: 8 sales, newest 2026-10-18 at $1,000
+- **CGC 8.5**: 1 sale, newest 2026-09-12 at $299
+- **CGC 8**: 1 sale, newest 2026-10-02 at $300
+- **BGS 9**: 4 sales, newest 2026-09-30 at $800
+- **CGC 5.5**: 1 sale, newest 2026-12-06 at $125
+- **CGC 6**: 1 sale, newest 2026-11-22 at $98
+- **CGC Pristine 10**: 1 sale, newest 2026-05-17 at $3,720
+- **PSA 8.5**: 1 sale, newest 2026-09-20 at $600
 
 ## 2005 Pokémon EX Unseen Forces Ho-Oh ex #104 Holo
 `ho-oh-ex-ex-unseen-forces-holo-104` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/617e5423-70be-460b-9c8d-20a4c7e3bc0b/sold
@@ -37950,12 +37964,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-07-26 at $89
 
 ## 2019 Pokémon Hidden Fates Ho-Oh GX #SV50/SV94 Shiny Vault Holo
-`ho-oh-gx-hidden-fates-shiny-vault-sv50` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`ho-oh-gx-hidden-fates-shiny-vault-sv50` · checked 2026-12-10 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/e746194b-a0a0-4a82-9dca-06822437af6c/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-26 at $147
-- **PSA 9**: 2 sales, newest 2026-11-26 at $60
-- **CGC 10**: 1 sale, newest 2026-10-30 at $50
-- **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $108
+- **PSA 10**: 20 sales, newest 2026-12-05 at $130
+- **PSA 9**: 17 sales, newest 2026-12-09 at $48
+- **PSA 8**: 14 sales, newest 2026-12-03 at $27
+- **CGC 10**: 16 sales, newest 2026-12-03 at $48
+- **CGC 9.5**: 2 sales, newest 2026-08-16 at $50
+- **CGC 9**: 12 sales, newest 2026-11-01 at $30
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $25
+- **CGC 8**: 3 sales, newest 2026-12-01 at $31
+- **BGS 10**: 8 sales, newest 2026-11-03 at $795
+- **BGS 9.5**: 3 sales, newest 2026-11-15 at $36
+- **BGS 9**: 2 sales, newest 2026-02-02 at $38
+- **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $155
 
 ## 2019 Pokémon Hidden Fates Leafeon GX #SV46/SV94 Shiny Vault Holo
 `leafeon-gx-hidden-fates-shiny-vault-sv46` · checked 2026-12-06 · eBay (3-year), Fanatics sales history

@@ -4255,3 +4255,5 @@ hitmontop-ex-unseen-forces-reverse-holo-26 | ONEREAD-DONE | 2026-12-10 | replace
 hitmontop-japanese-neo-discovery-holo-237 | ONEREAD-DONE | 2026-12-10 | replaced 16 sales of the last 12 months with 103 from Alt; pop 39 grades
 ho-oh-ex-ex-unseen-forces-holo-104 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 136 from Alt; pop 45 grades
 ho-oh-ex-unseen-forces-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 115 from Alt; pop 33 grades
+ho-oh-ex-unseen-forces-reverse-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 85 from Alt; pop 30 grades
+ho-oh-gx-hidden-fates-shiny-vault-sv50 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 110 from Alt; pop 32 grades
