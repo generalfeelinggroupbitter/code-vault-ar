@@ -4518,3 +4518,5 @@ magikarp-skyridge-reverse-holo-75 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales
 magmar-ex-ex-ruby-sapphire-holo-100 | ONEREAD-DONE | 2026-12-10 | replaced 21 sales of the last 12 months with 199 from Alt; pop 40 grades
 magmar-ex-legend-maker-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 73 from Alt; pop 27 grades
 magmortar-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 34 from Alt; pop 7 grades
+magnemite-ex-delta-species-reverse-holo-74 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 20 grades
+magnemite-ex-legend-maker-reverse-holo-59 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 74 from Alt; pop 21 grades

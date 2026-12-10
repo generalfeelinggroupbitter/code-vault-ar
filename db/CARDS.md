@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 192350 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 192449 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30289,9 +30289,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-02-22 at $58
 
 ## 2005 Pokémon EX Delta Species Magnemite #74 Reverse Holo
-`magnemite-ex-delta-species-reverse-holo-74` · checked 2026-12-06 · eBay
+`magnemite-ex-delta-species-reverse-holo-74` · checked 2026-12-10 · eBay, https://alt.xyz/itm/f161086e-4c46-44af-a143-57daf45d7297/sold
 
-- **PSA 9**: 1 sale, newest 2026-06-25 at $110
+- **PSA 10**: 3 sales, newest 2026-08-16 at $790
+- **PSA 9**: 8 sales, newest 2026-11-24 at $199
+- **PSA 8**: 4 sales, newest 2026-10-07 at $112
+- **PSA 6**: 1 sale, newest 2026-03-29 at $11
+- **CGC 10**: 5 sales, newest 2026-06-14 at $113
+- **CGC 9.5**: 1 sale, newest 2026-03-19 at $45
+- **CGC 9**: 1 sale, newest 2026-10-18 at $123
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $43
+- **CGC 8**: 1 sale, newest 2026-09-20 at $25
+- **CGC 7**: 1 sale, newest 2026-09-27 at $20
 
 ## 2005 Pokémon EX Delta Species Makuhita #75 Reverse Holo
 `makuhita-ex-delta-species-reverse-holo-75` · checked 2026-12-06 · Fanatics
@@ -35156,11 +35165,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $1,175
 
 ## 2006 Pokémon EX Legend Maker Magnemite #59 Reverse Holo
-`magnemite-ex-legend-maker-reverse-holo-59` · checked 2026-12-06 · eBay, Heritage
+`magnemite-ex-legend-maker-reverse-holo-59` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/0be18ebd-ec76-44d9-b940-66ed226c6309/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-06 at $200
-- **PSA 9**: 1 sale, newest 2026-08-27 at $203
-- **CGC 10**: 1 sale, newest 2026-10-25 at $2,499
+- **PSA 10**: 4 sales, newest 2026-10-27 at $2,225
+- **PSA 9**: 15 sales, newest 2026-12-06 at $206
+- **PSA 8**: 13 sales, newest 2026-10-27 at $165
+- **PSA 7**: 4 sales, newest 2026-11-10 at $58
+- **PSA 6**: 4 sales, newest 2026-10-22 at $45
+- **PSA 5**: 1 sale, newest 2026-10-18 at $35
+- **CGC 10**: 12 sales, newest 2026-11-29 at $260
+- **CGC 9.5**: 5 sales, newest 2026-12-08 at $96
+- **CGC 9**: 5 sales, newest 2026-07-19 at $46
+- **CGC 8.5**: 5 sales, newest 2026-08-09 at $20
+- **CGC 5.5**: 1 sale, newest 2026-08-25 at $21
+- **CGC 6**: 1 sale, newest 2026-09-13 at $24
+- **CGC 7.5**: 1 sale, newest 2026-11-02 at $39
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $2,499
 
 ## 2006 Pokémon EX Legend Maker Mew #10 Holo
 `mew-ex-legend-maker-holo-10` · checked 2026-12-06 · eBay, Fanatics, Heritage
