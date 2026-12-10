@@ -4887,3 +4887,5 @@ rayquaza-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-442 | O
 rayquaza-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-11 | replaced 77 sales of the last 12 months with 63 from Alt; pop 27 grades
 rayquaza-v-japanese-vstar-universe-holo-107 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 111 from Alt; pop 23 grades
 regice-ex-ex-emerald-holo-98 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 72 from Alt; pop 32 grades
+regice-ex-ex-hidden-legends-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 100 from Alt; pop 37 grades
+regice-ex-holon-phantoms-reverse-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 54 from Alt; pop 22 grades
