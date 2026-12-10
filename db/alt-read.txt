@@ -4762,3 +4762,5 @@ piloswine-ex-team-rocket-returns-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 
 piloswine-japanese-mysterious-mountains-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 43 from Alt; pop 22 grades
 piloswine-skyridge-holo-h22 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 74 from Alt; pop 31 grades
 piloswine-skyridge-reverse-holo-24 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 32 from Alt; pop 17 grades
+pineco-ex-unseen-forces-reverse-holo-66 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 18 grades
+pinsir-ex-hidden-legends-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 71 from Alt; pop 24 grades

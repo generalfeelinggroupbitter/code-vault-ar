@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206054 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206149 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29600,10 +29600,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-17 at $130
 
 ## 2004 Pokémon EX Hidden Legends Pinsir #13 Holo
-`pinsir-ex-hidden-legends-holo-13` · checked 2026-12-06 · eBay
+`pinsir-ex-hidden-legends-holo-13` · checked 2026-12-10 · eBay, https://alt.xyz/itm/0ff276ad-95a9-4538-92ef-08032822a140/sold
 
-- **PSA 10**: 3 sales, newest 2026-04-10 at $1,250
-- **PSA 9**: 1 sale, newest 2026-04-01 at $150
+- **PSA 10**: 11 sales, newest 2026-11-08 at $1,920
+- **PSA 9**: 16 sales, newest 2026-12-06 at $138
+- **PSA 8**: 12 sales, newest 2026-11-03 at $50
+- **PSA 7**: 2 sales, newest 2026-10-18 at $47
+- **PSA 6**: 3 sales, newest 2026-10-22 at $41
+- **CGC 10**: 9 sales, newest 2026-10-14 at $430
+- **CGC 9.5**: 1 sale, newest 2026-07-19 at $35
+- **CGC 9**: 8 sales, newest 2026-11-27 at $75
+- **CGC 8.5**: 3 sales, newest 2026-09-16 at $50
+- **CGC 8**: 2 sales, newest 2026-06-28 at $22
+- **CGC 7**: 3 sales, newest 2026-11-22 at $23
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-04-17 at $810
 
 ## 2004 Pokémon EX Hidden Legends Regice ex ex #97 Holo
 `regice-ex-ex-hidden-legends-holo-97` · checked 2026-12-06 · Alt, Fanatics, eBay
@@ -33440,9 +33451,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-09-04 at $53
 
 ## 2005 Pokémon EX Unseen Forces Pineco #66 Reverse Holo
-`pineco-ex-unseen-forces-reverse-holo-66` · checked 2026-12-06 · eBay, Goldin, Heritage
+`pineco-ex-unseen-forces-reverse-holo-66` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/05be949b-b7cf-4ee7-97e7-b7dcb1387d6a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $1,525
+- **PSA 10**: 8 sales, newest 2026-11-19 at $7,650
+- **PSA 9**: 4 sales, newest 2026-12-06 at $103
+- **PSA 8**: 2 sales, newest 2026-10-18 at $91
+- **PSA 7**: 2 sales, newest 2026-08-17 at $13
+- **PSA 5**: 1 sale, newest 2026-08-17 at $13
+- **CGC 10**: 3 sales, newest 2026-06-21 at $82
+- **CGC 9.5**: 3 sales, newest 2026-12-01 at $115
+- **CGC 9**: 3 sales, newest 2026-10-14 at $45
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $41
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $13
 
 ## 2005 Pokémon EX Unseen Forces Poké Ball #87 Reverse Holo
 `poke-ball-ex-unseen-forces-reverse-holo-87` · checked 2026-12-06 · eBay, Goldin, Heritage
