@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 210954 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 211104 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33268,21 +33268,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-07-11 at $196
 
 ## 2005 Pokémon EX Emerald Rayquaza #9 Holo
-`rayquaza-ex-emerald-holo-9` · checked 2026-12-08 · eBay
+`rayquaza-ex-emerald-holo-9` · checked 2026-12-11 · eBay, https://alt.xyz/itm/de5b418e-af99-47df-97f7-e229621b1cb8/sold
 
-- **PSA 10**: 1 sale, newest 2024-05-05 at $355
-- **PSA 9**: 2 sales, newest 2025-09-12 at $325
-- **PSA 8**: 4 sales, newest 2026-03-26 at $349
-- **PSA 6**: 1 sale, newest 2026-06-09 at $212
-- **PSA 5**: 1 sale, newest 2025-11-24 at $61
-- **PSA 3**: 1 sale, newest 2025-10-15 at $75
-- **CGC 8**: 1 sale, newest 2026-05-13 at $499
+- **PSA 10**: 15 sales, newest 2026-12-04 at $26,100
+- **PSA 9**: 18 sales, newest 2026-11-26 at $1,500
+- **PSA 8**: 16 sales, newest 2026-11-26 at $700
+- **PSA 7**: 16 sales, newest 2026-12-08 at $545
+- **PSA 6**: 16 sales, newest 2026-11-16 at $449
+- **PSA 5**: 7 sales, newest 2026-11-29 at $276
+- **PSA 4**: 2 sales, newest 2026-11-06 at $214
+- **PSA 3**: 2 sales, newest 2026-04-24 at $120
+- **PSA 1**: 7 sales, newest 2026-12-04 at $200
+- **CGC 10**: 13 sales, newest 2026-12-03 at $2,756
+- **CGC 9.5**: 3 sales, newest 2026-11-20 at $810
+- **CGC 9**: 12 sales, newest 2026-09-29 at $949
+- **CGC 8.5**: 11 sales, newest 2026-11-16 at $755
+- **CGC 8**: 2 sales, newest 2026-10-27 at $750
+- **CGC 7**: 5 sales, newest 2026-11-11 at $317
+- **BGS 9.5**: 1 sale, newest 2026-06-29 at $3,500
+- **BGS 9**: 2 sales, newest 2026-12-09 at $636
+- **CGC 3.5**: 1 sale, newest 2026-01-04 at $22
+- **CGC 4.5**: 1 sale, newest 2026-10-18 at $118
+- **CGC Authentic**: 3 sales, newest 2026-10-18 at $174
+- **TAG**: 1 sale, newest 2026-04-09 at $160
 
 ## 2005 Pokémon EX Emerald Rayquaza #9 Reverse Holo
-`rayquaza-ex-emerald-reverse-holo-9` · checked 2026-12-08 · eBay
+`rayquaza-ex-emerald-reverse-holo-9` · checked 2026-12-11 · eBay, https://alt.xyz/itm/6e75d9fa-98de-4e24-8bfb-15db753e57d8/sold
 
-- **PSA 8**: 2 sales, newest 2026-05-31 at $3,230
-- **PSA 7**: 2 sales, newest 2026-01-19 at $900
+- **PSA 7**: 1 sale, newest 2025-11-09 at $910
+- **PSA 6**: 10 sales, newest 2026-12-09 at $1,350
 
 ## 2005 Pokémon EX Emerald Regice ex #98 Holo
 `regice-ex-ex-emerald-holo-98` · checked 2026-12-08 · eBay
