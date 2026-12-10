@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190334 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190372 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34835,9 +34835,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-09 at $22
 
 ## 2006 Pokémon EX Legend Maker Lunatone #20 Reverse Holo
-`lunatone-ex-legend-maker-reverse-holo-20` · checked 2026-12-06 · eBay, Heritage
+`lunatone-ex-legend-maker-reverse-holo-20` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/05b92071-ade9-413e-a9a5-74c4a651424a/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-19 at $1,300
+- **PSA 10**: 5 sales, newest 2026-08-19 at $1,300
+- **PSA 9**: 8 sales, newest 2026-11-20 at $200
+- **PSA 8**: 6 sales, newest 2026-10-25 at $100
+- **PSA 7**: 4 sales, newest 2026-10-07 at $65
+- **PSA 5**: 1 sale, newest 2026-10-02 at $32
+- **PSA 4**: 1 sale, newest 2026-10-21 at $50
+- **CGC 10**: 4 sales, newest 2026-03-29 at $407
+- **CGC 9.5**: 1 sale, newest 2025-12-26 at $47
+- **CGC 9**: 2 sales, newest 2026-07-05 at $58
+- **CGC 8.5**: 3 sales, newest 2026-08-09 at $31
+- **CGC 3**: 1 sale, newest 2026-11-05 at $14
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $669
 
 ## 2006 Pokémon EX Legend Maker Machamp #9 Holo
 `machamp-ex-legend-maker-holo-9` · checked 2026-12-06 · eBay, Heritage
@@ -37200,7 +37212,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-01-10 at $51
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lumineon #515 1st Edition Holo
-`lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515` · checked 2026-12-08 · -
+`lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515` · checked 2026-12-10 · https://alt.xyz/itm/fdb3deaf-65c1-4cc1-84ca-daa1a4429ed0/sold
 
 - **PSA 10**: 3 sales, newest 2026-10-26 at $300
 
