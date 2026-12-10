@@ -4234,3 +4234,5 @@ haunter-legendary-collection-reverse-holo-46 | ONEREAD-DONE | 2026-12-10 | repla
 haunter-skyridge-reverse-holo-63 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 43 from Alt; pop 27 grades
 heatran-lv-x-japanese-stormfront-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-10 | replaced 19 sales of the last 12 months with 22 from Alt; pop 7 grades
 heatran-lv-x-stormfront-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 59 sales of the last 12 months with 63 from Alt; pop 29 grades
+heracross-ex-hidden-legends-holo-7 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 79 from Alt; pop 25 grades
+heracross-japanese-neo-genesis-holo-214 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 177 from Alt; pop 41 grades

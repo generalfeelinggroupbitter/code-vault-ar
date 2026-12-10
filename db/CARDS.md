@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 175907 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 176156 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -10943,14 +10943,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-02-26 at $170
 
 ## 1999 Pokémon Japanese Neo Genesis Heracross #214 Holo
-`heracross-japanese-neo-genesis-holo-214` · checked 2026-12-04 · -
+`heracross-japanese-neo-genesis-holo-214` · checked 2026-12-10 · https://alt.xyz/itm/e30e0127-a941-4e80-bdf1-0f1ce53cf35b/sold
 
-- **PSA 10**: 5 sales, newest 2026-04-04 at $625
-- **PSA 9**: 3 sales, newest 2026-11-30 at $77
-- **PSA 8**: 2 sales, newest 2026-11-27 at $66
-- **CGC 8.5**: 1 sale, newest 2023-12-27 at $35
-- **BGS 8.5**: 1 sale, newest 2026-12-02 at $81
-- **CGC 7.5**: 1 sale, newest 2026-11-28 at $40
+- **PSA 10**: 18 sales, newest 2026-11-19 at $570
+- **PSA 9**: 16 sales, newest 2026-12-03 at $99
+- **PSA 8**: 14 sales, newest 2026-11-27 at $66
+- **PSA 7**: 7 sales, newest 2026-12-05 at $29
+- **PSA 6**: 15 sales, newest 2026-10-25 at $21
+- **PSA 5**: 2 sales, newest 2026-08-10 at $23
+- **PSA 1**: 2 sales, newest 2026-10-10 at $40
+- **CGC 10**: 11 sales, newest 2026-11-30 at $255
+- **CGC 9.5**: 7 sales, newest 2026-10-16 at $85
+- **CGC 9**: 16 sales, newest 2026-11-29 at $60
+- **CGC 8.5**: 14 sales, newest 2026-12-01 at $45
+- **CGC 8**: 16 sales, newest 2026-11-29 at $37
+- **CGC 7**: 7 sales, newest 2026-11-29 at $19
+- **BGS 9.5**: 1 sale, newest 2026-10-27 at $175
+- **BGS 9**: 3 sales, newest 2026-09-03 at $43
+- **BGS 8.5**: 4 sales, newest 2026-12-02 at $81
+- **BGS 8**: 2 sales, newest 2026-09-23 at $32
+- **CGC 5**: 2 sales, newest 2026-07-05 at $19
+- **CGC 5.5**: 2 sales, newest 2026-11-08 at $14
+- **CGC 6**: 3 sales, newest 2026-11-08 at $16
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $20
+- **CGC 7.5**: 14 sales, newest 2026-11-30 at $26
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $24
+- **CGC Pristine 10**: 3 sales, newest 2026-11-01 at $408
 
 ## 1999 Pokémon Japanese Neo Genesis Kingdra #230 Holo
 `kingdra-japanese-neo-genesis-holo-230` · checked 2026-12-09 · https://alt.xyz/itm/373f90ab-dc50-4677-8c4d-aa8e2581fe68/sold
@@ -26837,9 +26855,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-07-23 at $25
 
 ## 2004 Pokémon EX Hidden Legends Heracross #7 Holo
-`heracross-ex-hidden-legends-holo-7` · checked 2026-12-06 · Fanatics, eBay
+`heracross-ex-hidden-legends-holo-7` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/29d1cc73-77d9-422c-8bf1-5fb7b247173a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $3,240
+- **PSA 10**: 10 sales, newest 2026-11-29 at $3,240
+- **PSA 9**: 15 sales, newest 2026-11-01 at $315
+- **PSA 8**: 8 sales, newest 2026-12-06 at $61
+- **PSA 7**: 6 sales, newest 2026-11-19 at $33
+- **PSA 6**: 2 sales, newest 2026-11-29 at $49
+- **PSA 5**: 2 sales, newest 2026-10-21 at $55
+- **PSA 4**: 1 sale, newest 2026-01-18 at $16
+- **CGC 10**: 6 sales, newest 2026-11-10 at $350
+- **CGC 9.5**: 2 sales, newest 2026-03-23 at $47
+- **CGC 9**: 12 sales, newest 2026-11-27 at $68
+- **CGC 8.5**: 6 sales, newest 2026-10-18 at $54
+- **CGC 8**: 1 sale, newest 2026-05-03 at $52
+- **CGC 7**: 2 sales, newest 2026-11-11 at $32
+- **CGC Authentic**: 4 sales, newest 2026-11-01 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-04-12 at $702
 
 ## 2004 Pokémon EX Hidden Legends Igglybuff #37 Reverse Holo
 `igglybuff-ex-hidden-legends-reverse-holo-37` · checked 2026-12-06 · eBay
