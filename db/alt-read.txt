@@ -4714,3 +4714,5 @@ omastar-japanese-vending-masaki-promo-139-holo | ONEREAD-DONE | 2026-12-10 | rep
 omastar-skyridge-reverse-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 35 from Alt; pop 22 grades
 onix-aquapolis-reverse-holo-98 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 33 from Alt; pop 23 grades
 onix-ex-unseen-forces-reverse-holo-65 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 66 from Alt; pop 18 grades
+onix-japanese-southern-islands-95 | ONEREAD-DONE | 2026-12-10 | replaced 18 sales of the last 12 months with 99 from Alt; pop 34 grades
+onix-japanese-vending-series-2-95 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 44 from Alt; pop 10 grades

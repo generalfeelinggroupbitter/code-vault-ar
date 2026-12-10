@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 202936 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 203048 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7138,15 +7138,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-24 at $1,500
 
 ## 1998 Pokémon Japanese Vending Series 2 Onix #095
-`onix-japanese-vending-series-2-95` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`onix-japanese-vending-series-2-95` · checked 2026-12-10 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/d11394be-e1ca-4303-ad73-2cf1bcbbea7f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-16 at $6,300
-- **PSA 9**: 5 sales, newest 2026-10-17 at $1,200
-- **PSA 8**: 1 sale, newest 2026-02-24 at $90
+- **PSA 10**: 12 sales, newest 2026-11-19 at $7,200
+- **PSA 9**: 17 sales, newest 2026-12-09 at $339
+- **PSA 8**: 15 sales, newest 2026-11-15 at $122
+- **PSA 7**: 1 sale, newest 2026-08-21 at $46
+- **PSA 6**: 1 sale, newest 2026-07-16 at $71
 - **PSA 5**: 1 sale, newest 2024-03-29 at $12
-- **CGC 5.5**: 1 sale, newest 2026-10-19 at $44
-- **CGC 6.5**: 1 sale, newest 2026-10-26 at $43
-- **CGC 7.5**: 1 sale, newest 2026-11-18 at $40
 
 ## 1998 Pokémon Japanese Vending Series 2 Spearow #021
 `spearow-japanese-vending-series-2-21` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
@@ -11730,14 +11729,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-05-23 at $425
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Onix #95
-`onix-japanese-southern-islands-95` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`onix-japanese-southern-islands-95` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/43ade735-048e-4857-963e-46cb03534d2e/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-01 at $282
-- **PSA 9**: 5 sales, newest 2026-03-20 at $75
-- **PSA 8**: 1 sale, newest 2026-05-09 at $140
-- **PSA 7**: 1 sale, newest 2026-12-03 at $68
-- **CGC 9**: 1 sale, newest 2026-11-09 at $35
-- **CGC 7**: 1 sale, newest 2026-11-23 at $20
+- **PSA 10**: 17 sales, newest 2026-12-01 at $282
+- **PSA 9**: 15 sales, newest 2026-12-08 at $70
+- **PSA 8**: 6 sales, newest 2026-09-27 at $60
+- **PSA 7**: 4 sales, newest 2026-12-03 at $68
+- **PSA 6**: 7 sales, newest 2026-11-22 at $20
+- **PSA 5**: 2 sales, newest 2026-05-25 at $21
+- **PSA 4**: 1 sale, newest 2026-06-15 at $25
+- **PSA 3**: 1 sale, newest 2026-09-13 at $28
+- **CGC 10**: 10 sales, newest 2026-12-07 at $110
+- **CGC 9.5**: 1 sale, newest 2026-07-26 at $60
+- **CGC 9**: 12 sales, newest 2026-12-06 at $45
+- **CGC 8.5**: 6 sales, newest 2026-10-25 at $29
+- **CGC 8**: 3 sales, newest 2026-11-16 at $35
+- **CGC 7**: 2 sales, newest 2026-11-22 at $20
+- **BGS 9**: 1 sale, newest 2026-08-30 at $62
+- **BGS 8.5**: 1 sale, newest 2026-08-20 at $32
+- **CGC 3.5**: 1 sale, newest 2026-11-03 at $45
+- **CGC 5.5**: 2 sales, newest 2026-11-11 at $16
+- **CGC 6**: 3 sales, newest 2026-09-04 at $28
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $14
+- **CGC Pristine 10**: 4 sales, newest 2026-10-01 at $224
+- **SGC 8**: 1 sale, newest 2026-05-09 at $20
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Pidgeot #18
 `pidgeot-japanese-southern-islands-18` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
