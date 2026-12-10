@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 220031 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 220540 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21572,10 +21572,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 5 sales, newest 2026-11-09 at $1,625
 
 ## 2001 Pokémon Neo Revelation 1st Edition Shining Gyarados #65/64 Holo
-`shining-gyarados-neo-revelation-1st-edition-holo-65` · checked 2026-12-03 · Fanatics
+`shining-gyarados-neo-revelation-1st-edition-holo-65` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/5a5fc643-b898-4e7c-a58e-5714dbe3c73a/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-01 at $9,200
-- **BGS 8**: 1 sale, newest 2026-11-25 at $2,500
+- **PSA 10**: 15 sales, newest 2026-11-26 at $102,000
+- **PSA 9**: 13 sales, newest 2026-12-03 at $11,701
+- **PSA 8**: 13 sales, newest 2026-12-07 at $5,200
+- **PSA 7**: 15 sales, newest 2026-11-16 at $4,000
+- **PSA 6**: 16 sales, newest 2026-12-09 at $1,986
+- **PSA 5**: 11 sales, newest 2026-12-04 at $2,100
+- **PSA 4**: 8 sales, newest 2026-11-24 at $2,500
+- **PSA 3**: 3 sales, newest 2026-07-15 at $1,500
+- **PSA 2**: 4 sales, newest 2026-11-13 at $1,300
+- **PSA 1**: 9 sales, newest 2026-11-29 at $976
+- **CGC 10**: 4 sales, newest 2026-09-22 at $25,000
+- **CGC 9.5**: 4 sales, newest 2026-11-22 at $3,428
+- **CGC 9**: 5 sales, newest 2026-11-18 at $4,250
+- **CGC 8.5**: 12 sales, newest 2026-12-03 at $4,550
+- **CGC 8**: 5 sales, newest 2026-09-21 at $3,061
+- **CGC 7**: 1 sale, newest 2026-03-23 at $1,725
+- **BGS 9.5**: 5 sales, newest 2026-12-03 at $13,380
+- **BGS 9**: 13 sales, newest 2026-11-18 at $6,100
+- **BGS 8.5**: 9 sales, newest 2026-10-07 at $4,799
+- **BGS 8**: 8 sales, newest 2026-11-08 at $2,400
+- **BGS 2.5**: 1 sale, newest 2026-12-08 at $1,800
+- **BGS 6**: 3 sales, newest 2026-05-05 at $1,800
+- **BGS 7**: 1 sale, newest 2026-03-18 at $1,425
+- **BGS 7.5**: 3 sales, newest 2026-11-07 at $1,616
+- **CGC 3.5**: 1 sale, newest 2026-09-25 at $1,499
+- **CGC 5.5**: 1 sale, newest 2026-10-07 at $2,199
+- **CGC 6**: 1 sale, newest 2026-10-06 at $2,599
+- **CGC 6.5**: 3 sales, newest 2026-04-05 at $1,200
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $2,652
+- **CGC Authentic**: 1 sale, newest 2026-10-24 at $2,500
+- **PSA 1.5**: 1 sale, newest 2026-07-18 at $2,000
+- **PSA 8.5**: 2 sales, newest 2026-08-02 at $4,963
+- **SGC 9**: 2 sales, newest 2026-03-29 at $3,960
+- **TAG 4**: 1 sale, newest 2026-10-15 at $1,463
 
 ## 2001 Pokémon Neo Revelation 1st Edition Shining Magikarp #66/64 Holo
 `shining-magikarp-neo-revelation-1st-edition-holo-66` · checked 2026-12-03 · Fanatics
@@ -21792,12 +21824,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-05 at $330
 
 ## 2001 Pokémon Neo Revelation Unlimited Shining Gyarados #65/64 Holo
-`shining-gyarados-neo-revelation-unlimited-holo-65` · checked 2026-12-03 · Fanatics
+`shining-gyarados-neo-revelation-unlimited-holo-65` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/284c6874-299e-4e5f-8148-3edd416bd798/sold
 
-- **PSA 5**: 2 sales, newest 2026-11-30 at $750
-- **CGC 9**: 1 sale, newest 2026-11-30 at $1,830
-- **BGS 8.5**: 1 sale, newest 2026-11-23 at $1,080
-- **CGC 1**: 1 sale, newest 2026-11-23 at $372
+- **PSA 10**: 8 sales, newest 2026-11-15 at $33,600
+- **PSA 9**: 16 sales, newest 2026-12-10 at $2,500
+- **PSA 8**: 14 sales, newest 2026-12-09 at $2,000
+- **PSA 7**: 15 sales, newest 2026-12-04 at $1,400
+- **PSA 6**: 14 sales, newest 2026-12-06 at $1,000
+- **PSA 5**: 12 sales, newest 2026-12-05 at $639
+- **PSA 4**: 15 sales, newest 2026-12-08 at $700
+- **PSA 3**: 14 sales, newest 2026-12-03 at $535
+- **PSA 2**: 15 sales, newest 2026-12-07 at $625
+- **PSA 1**: 15 sales, newest 2026-12-06 at $600
+- **CGC 10**: 7 sales, newest 2026-11-19 at $4,500
+- **CGC 9.5**: 4 sales, newest 2026-09-05 at $2,849
+- **CGC 9**: 15 sales, newest 2026-11-29 at $1,830
+- **CGC 8.5**: 11 sales, newest 2026-11-25 at $1,375
+- **CGC 8**: 12 sales, newest 2026-10-13 at $1,550
+- **CGC 7**: 11 sales, newest 2026-12-05 at $999
+- **BGS 9.5**: 8 sales, newest 2026-12-03 at $6,401
+- **BGS 9**: 14 sales, newest 2026-11-01 at $1,680
+- **BGS 8.5**: 15 sales, newest 2026-11-22 at $1,080
+- **BGS 8**: 16 sales, newest 2026-11-20 at $1,425
+- **BGS 2**: 1 sale, newest 2026-09-13 at $445
+- **BGS 3.5**: 1 sale, newest 2026-03-04 at $423
+- **BGS 4**: 5 sales, newest 2026-10-31 at $630
+- **BGS 5.5**: 1 sale, newest 2026-06-01 at $737
+- **BGS 6.5**: 2 sales, newest 2026-09-22 at $1,000
+- **BGS 7**: 3 sales, newest 2026-05-20 at $1,200
+- **BGS 7.5**: 6 sales, newest 2026-10-08 at $1,560
+- **CGC 1**: 1 sale, newest 2026-11-22 at $372
+- **CGC 1.5**: 1 sale, newest 2026-11-18 at $325
+- **CGC 2.5**: 4 sales, newest 2026-10-07 at $499
+- **CGC 3**: 1 sale, newest 2026-10-12 at $525
+- **CGC 3.5**: 1 sale, newest 2026-07-26 at $460
+- **CGC 4**: 6 sales, newest 2026-10-19 at $600
+- **CGC 4.5**: 3 sales, newest 2026-12-02 at $650
+- **CGC 5**: 4 sales, newest 2026-11-30 at $750
+- **CGC 5.5**: 7 sales, newest 2026-11-26 at $725
+- **CGC 6**: 5 sales, newest 2026-10-18 at $750
+- **CGC 6.5**: 3 sales, newest 2026-09-05 at $949
+- **CGC 7.5**: 8 sales, newest 2026-09-24 at $1,341
+- **CGC Authentic**: 1 sale, newest 2026-01-04 at $348
+- **PSA 1.5**: 1 sale, newest 2026-10-29 at $630
+- **PSA 7.5**: 1 sale, newest 2026-12-02 at $1,427
+- **PSA 8.5**: 5 sales, newest 2026-10-04 at $2,850
 
 ## 2001 Pokémon Neo Revelation Unlimited Shining Magikarp #66/64 Holo
 `shining-magikarp-neo-revelation-unlimited-holo-66` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/ce46ec93-7249-4f75-8ef4-dafca53c4ae6/sold
