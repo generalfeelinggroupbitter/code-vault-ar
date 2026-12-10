@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 212518 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 212600 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24477,10 +24477,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $101
 
 ## 2002 Pokémon Japanese Split Earth Rhydon #055 Holo 1st Edition
-`rhydon-japanese-split-earth-1st-edition-holo-55` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`rhydon-japanese-split-earth-1st-edition-holo-55` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/308af58d-b8c2-4c93-829a-7592ef784824/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $540
-- **PSA 8**: 1 sale, newest 2026-11-30 at $132
+- **PSA 10**: 16 sales, newest 2026-11-15 at $540
+- **PSA 9**: 16 sales, newest 2026-11-14 at $264
+- **PSA 8**: 6 sales, newest 2026-11-29 at $132
+- **PSA 7**: 1 sale, newest 2026-04-17 at $85
+- **PSA 6**: 2 sales, newest 2026-10-11 at $111
+- **PSA 5**: 1 sale, newest 2026-06-21 at $76
+- **PSA 3**: 1 sale, newest 2026-11-09 at $47
+- **CGC 10**: 1 sale, newest 2026-07-21 at $228
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $150
+- **CGC 8.5**: 1 sale, newest 2026-03-12 at $50
+- **CGC 7**: 1 sale, newest 2026-11-06 at $75
+- **BGS 9**: 2 sales, newest 2026-05-01 at $175
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $1,740
 
 ## 2002 Pokémon Japanese Split Earth Starmie #045 Holo (Unlimited)
 `starmie-japanese-split-earth-holo-45` · checked 2026-12-04 · eBay (3-year), Heritage
@@ -33433,9 +33444,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-10-26 at $80
 
 ## 2005 Pokémon EX Emerald Rhydon #19 Reverse Holo
-`rhydon-ex-emerald-reverse-holo-19` · checked 2026-12-08 · eBay
+`rhydon-ex-emerald-reverse-holo-19` · checked 2026-12-11 · eBay, https://alt.xyz/itm/ddea6181-2c13-4ee8-92de-9d6e3189f4e0/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-21 at $300
+- **PSA 10**: 4 sales, newest 2026-11-11 at $8,218
+- **PSA 9**: 16 sales, newest 2026-11-29 at $360
+- **PSA 8**: 5 sales, newest 2026-11-26 at $260
+- **PSA 6**: 1 sale, newest 2026-11-22 at $66
+- **CGC 10**: 1 sale, newest 2026-08-23 at $312
+- **CGC 9**: 3 sales, newest 2026-10-30 at $170
+- **CGC 8.5**: 1 sale, newest 2026-11-19 at $106
+- **CGC 6.5**: 1 sale, newest 2026-10-24 at $99
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $42
+- **CGC Pristine 10**: 1 sale, newest 2026-03-11 at $450
+- **PSA Authentic**: 1 sale, newest 2026-04-08 at $150
 
 ## 2005 Pokémon EX Emerald Sceptile #10 Holo
 `sceptile-ex-emerald-holo-10` · checked 2026-12-08 · eBay
