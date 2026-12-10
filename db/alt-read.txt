@@ -4228,3 +4228,5 @@ hariyama-ex-delta-species-reverse-holo-44 | ONEREAD-DONE | 2026-12-10 | replaced
 hariyama-ex-emerald-reverse-holo-31 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 13 from Alt; pop 11 grades
 hariyama-ex-ruby-sapphire-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 77 from Alt; pop 28 grades
 haunter-ex-legend-maker-reverse-holo-35 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 86 from Alt; pop 33 grades
+haunter-expedition-reverse-holo-80 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 43 from Alt; pop 29 grades
+haunter-japanese-vending-series-3-93 | ONEREAD-DONE | 2026-12-10 | replaced 35 sales of the last 12 months with 89 from Alt; pop 28 grades
