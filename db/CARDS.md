@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 192249 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 192350 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35137,11 +35137,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $1,980
 
 ## 2006 Pokémon EX Legend Maker Magmar #21 Reverse Holo
-`magmar-ex-legend-maker-reverse-holo-21` · checked 2026-12-06 · eBay, Heritage
+`magmar-ex-legend-maker-reverse-holo-21` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/149cdb51-4827-4175-a5f6-4a10bae87aef/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-21 at $6,867
-- **CGC 8**: 1 sale, newest 2026-10-05 at $189
+- **PSA 10**: 15 sales, newest 2026-12-03 at $8,788
+- **PSA 9**: 16 sales, newest 2026-11-09 at $544
+- **PSA 8**: 15 sales, newest 2026-11-16 at $357
+- **PSA 7**: 4 sales, newest 2026-11-09 at $255
+- **PSA 6**: 3 sales, newest 2026-09-28 at $125
+- **PSA 4**: 1 sale, newest 2026-03-15 at $25
+- **PSA 1**: 2 sales, newest 2026-07-05 at $51
+- **CGC 10**: 3 sales, newest 2026-09-26 at $850
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $515
+- **CGC 9**: 4 sales, newest 2026-10-29 at $285
+- **CGC 8.5**: 4 sales, newest 2026-10-17 at $349
+- **CGC 8**: 2 sales, newest 2026-10-05 at $189
 - **CGC 7**: 1 sale, newest 2026-09-01 at $130
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $123
+- **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $1,175
 
 ## 2006 Pokémon EX Legend Maker Magnemite #59 Reverse Holo
 `magnemite-ex-legend-maker-reverse-holo-59` · checked 2026-12-06 · eBay, Heritage
@@ -44045,9 +44057,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-02-24 at $30
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Magmortar Lv.X Holo
-`magmortar-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-07 · -
+`magmortar-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-10 · https://alt.xyz/itm/ef56f777-6670-484c-a738-d5fd39e69665/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-12 at $1,327
+- **PSA 10**: 16 sales, newest 2026-12-03 at $692
+- **PSA 9**: 12 sales, newest 2026-11-15 at $206
+- **PSA 8**: 4 sales, newest 2026-10-28 at $162
+- **PSA 7**: 1 sale, newest 2026-07-08 at $90
+- **PSA 6**: 1 sale, newest 2026-09-04 at $46
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Tyranitar 1st Edition Holo
 `tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
