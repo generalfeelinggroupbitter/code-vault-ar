@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 219414 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 219510 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30754,14 +30754,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-23 at $222
 
 ## 2004 Pokémon EX Hidden Legends Shiftry #14 Holo
-`shiftry-ex-hidden-legends-holo-14` · checked 2026-12-06 · eBay
+`shiftry-ex-hidden-legends-holo-14` · checked 2026-12-11 · eBay, https://alt.xyz/itm/c6d1b36d-6b0c-42d9-8eea-264c84efc01b/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-17 at $1,300
+- **PSA 10**: 15 sales, newest 2026-11-01 at $3,415
+- **PSA 9**: 16 sales, newest 2026-12-06 at $152
+- **PSA 8**: 8 sales, newest 2026-10-05 at $60
+- **PSA 7**: 7 sales, newest 2026-11-01 at $16
+- **PSA 6**: 1 sale, newest 2026-05-22 at $14
+- **CGC 10**: 11 sales, newest 2026-11-19 at $299
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $150
+- **CGC 9**: 2 sales, newest 2026-07-03 at $36
+- **CGC 8.5**: 5 sales, newest 2026-10-25 at $28
+- **CGC 8**: 1 sale, newest 2026-08-12 at $30
+- **CGC 7**: 1 sale, newest 2026-09-09 at $15
+- **BGS 9.5**: 1 sale, newest 2026-01-26 at $133
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $16
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $16
+- **CGC 7.5**: 1 sale, newest 2026-01-18 at $12
+- **CGC Authentic**: 1 sale, newest 2026-05-30 at $90
+- **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $1,380
 
 ## 2004 Pokémon EX Hidden Legends Shiftry #14 Reverse Holo
-`shiftry-ex-hidden-legends-reverse-holo-14` · checked 2026-12-06 · eBay
+`shiftry-ex-hidden-legends-reverse-holo-14` · checked 2026-12-11 · eBay, https://alt.xyz/itm/03c0db59-4a4e-48ba-a9a3-c2c29de81adb/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-28 at $60
+- **PSA 10**: 2 sales, newest 2026-11-19 at $4,348
+- **PSA 9**: 4 sales, newest 2026-10-22 at $299
+- **PSA 8**: 7 sales, newest 2026-10-28 at $385
+- **PSA 7**: 1 sale, newest 2026-07-31 at $50
+- **PSA 6**: 3 sales, newest 2026-12-02 at $32
+- **CGC 10**: 4 sales, newest 2026-11-04 at $290
+- **CGC 9.5**: 1 sale, newest 2025-12-26 at $47
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $32
+- **CGC 8**: 1 sale, newest 2026-11-29 at $38
+- **CGC 7**: 1 sale, newest 2026-11-11 at $20
+- **CGC 6.5**: 1 sale, newest 2026-10-12 at $22
 
 ## 2004 Pokémon EX Hidden Legends Vileplume ex ex #100 Holo
 `vileplume-ex-ex-hidden-legends-holo-100` · checked 2026-12-06 · Fanatics, eBay

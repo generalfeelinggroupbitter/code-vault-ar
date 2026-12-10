@@ -4999,3 +4999,5 @@ shellder-japanese-topsun-blue-back-90 | ONEREAD-DONE | 2026-12-11 | replaced 1 s
 shellder-japanese-vending-series-2-90 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 62 from Alt; pop 25 grades
 shiftry-ex-ex-crystal-guardians-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 105 from Alt; pop 40 grades
 shiftry-ex-ex-power-keepers-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 14 sales of the last 12 months with 104 from Alt; pop 35 grades
+shiftry-ex-hidden-legends-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 72 from Alt; pop 25 grades
+shiftry-ex-hidden-legends-reverse-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 26 from Alt; pop 18 grades
