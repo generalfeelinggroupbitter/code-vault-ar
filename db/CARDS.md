@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 195016 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 195065 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22696,10 +22696,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-06 at $74
 
 ## 2002 Pokémon Expedition Reverse Holo Metapod #87/165
-`metapod-expedition-reverse-holo-87` · checked 2026-12-04 · Fanatics, Goldin
+`metapod-expedition-reverse-holo-87` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/4eb6872a-5500-47b7-af38-021423f22b32/sold
 
+- **PSA 9**: 6 sales, newest 2026-11-04 at $262
+- **PSA 8**: 7 sales, newest 2026-06-20 at $75
 - **PSA 7**: 1 sale, newest 2023-05-19 at $16
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $115
+- **PSA 4**: 1 sale, newest 2025-12-29 at $18
+- **CGC 9.5**: 2 sales, newest 2026-11-29 at $115
+- **CGC 9**: 5 sales, newest 2026-10-15 at $89
+- **CGC 8.5**: 3 sales, newest 2026-11-18 at $38
+- **CGC 8**: 1 sale, newest 2026-07-26 at $66
+- **BGS 8.5**: 1 sale, newest 2026-01-22 at $36
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $21
 
 ## 2002 Pokémon Expedition Reverse Holo Mew #19/165
 `mew-expedition-reverse-holo-19` · checked 2026-12-04 · Fanatics, Goldin
@@ -37341,9 +37349,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-12-21 at $810
 
 ## 2007 Pokémon EX Power Keepers Metang #35 Reverse Holo
-`metang-ex-power-keepers-reverse-holo-35` · checked 2026-12-08 · eBay
+`metang-ex-power-keepers-reverse-holo-35` · checked 2026-12-10 · eBay, https://alt.xyz/itm/886dd1b7-c2cf-4137-9f7b-e66e4bc659fd/sold
 
-- **PSA 10**: 1 sale, newest 2024-04-21 at $112
+- **PSA 10**: 2 sales, newest 2026-04-26 at $1,470
+- **PSA 9**: 6 sales, newest 2026-11-01 at $500
+- **PSA 8**: 5 sales, newest 2026-10-26 at $148
+- **PSA 7**: 1 sale, newest 2026-11-22 at $61
+- **PSA 5**: 1 sale, newest 2026-04-23 at $11
+- **CGC 10**: 2 sales, newest 2026-06-14 at $150
+- **CGC 9**: 3 sales, newest 2026-10-12 at $125
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $37
+- **CGC 8**: 1 sale, newest 2026-10-25 at $48
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $24
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $870
 
 ## 2007 Pokémon EX Power Keepers Ninetales #19 Reverse Holo
 `ninetales-ex-power-keepers-reverse-holo-19` · checked 2026-12-08 · eBay, Fanatics
