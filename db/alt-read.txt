@@ -4919,3 +4919,5 @@ rockets-hitmonchan-ex-ex-team-rocket-returns-holo-98 | ONEREAD-DONE | 2026-12-11
 rockets-mewtwo-ex-ex-team-rocket-returns-holo-99 | ONEREAD-DONE | 2026-12-11 | replaced 23 sales of the last 12 months with 191 from Alt; pop 51 grades
 rockets-moltres-ex-ex-team-rocket-returns-holo-100 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 129 from Alt; pop 44 grades
 rockets-persian-ex-ex-unseen-forces-holo-116 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 122 from Alt; pop 37 grades
+rockets-scizor-ex-ex-team-rocket-returns-holo-101 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 134 from Alt; pop 39 grades
+rockets-scyther-ex-ex-team-rocket-returns-holo-102 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 118 from Alt; pop 39 grades

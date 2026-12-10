@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 214411 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 214659 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31234,16 +31234,55 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-06 at $590
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Scizor ex #101 Holo
-`rockets-scizor-ex-ex-team-rocket-returns-holo-101` · checked 2026-12-06 · -
+`rockets-scizor-ex-ex-team-rocket-returns-holo-101` · checked 2026-12-11 · https://alt.xyz/itm/2e0f65d7-baf3-4a0a-8914-2b3f6e3d7c38/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $1,920
-- **PSA 4**: 1 sale, newest 2026-11-30 at $396
+- **PSA 10**: 16 sales, newest 2026-11-22 at $12,600
+- **PSA 9**: 14 sales, newest 2026-11-23 at $1,525
+- **PSA 8**: 15 sales, newest 2026-11-30 at $1,025
+- **PSA 7**: 14 sales, newest 2026-12-08 at $710
+- **PSA 6**: 15 sales, newest 2026-11-02 at $1,000
+- **PSA 5**: 7 sales, newest 2026-11-01 at $445
+- **PSA 4**: 2 sales, newest 2026-11-29 at $396
+- **PSA 1**: 4 sales, newest 2026-10-11 at $300
+- **CGC 10**: 10 sales, newest 2026-12-04 at $1,750
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $850
+- **CGC 9**: 9 sales, newest 2026-11-03 at $1,300
+- **CGC 8.5**: 3 sales, newest 2026-09-29 at $750
+- **CGC 8**: 7 sales, newest 2026-12-07 at $765
+- **BGS 9.5**: 3 sales, newest 2026-09-10 at $1,738
+- **BGS 9**: 2 sales, newest 2026-11-19 at $899
+- **BGS 8.5**: 1 sale, newest 2026-06-28 at $564
+- **BGS 7**: 2 sales, newest 2026-10-29 at $436
+- **CGC 4.5**: 1 sale, newest 2025-12-18 at $350
+- **CGC 6**: 1 sale, newest 2026-08-08 at $350
+- **CGC 6.5**: 2 sales, newest 2026-12-09 at $650
+- **CGC 7.5**: 3 sales, newest 2026-10-05 at $899
 - **CGC Pristine 10**: 1 sale, newest 2026-06-19 at $5,000
+- **PSA 8.5**: 1 sale, newest 2026-05-12 at $872
+- **SGC 7**: 1 sale, newest 2026-01-28 at $370
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Scyther ex #102 Holo
-`rockets-scyther-ex-ex-team-rocket-returns-holo-102` · checked 2026-12-06 · -
+`rockets-scyther-ex-ex-team-rocket-returns-holo-102` · checked 2026-12-11 · https://alt.xyz/itm/76ce3f7f-02b4-4037-9fea-42772c8c025d/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $1,440
+- **PSA 10**: 14 sales, newest 2026-12-03 at $12,600
+- **PSA 9**: 16 sales, newest 2026-12-05 at $1,650
+- **PSA 8**: 16 sales, newest 2026-12-08 at $911
+- **PSA 7**: 11 sales, newest 2026-12-06 at $705
+- **PSA 6**: 13 sales, newest 2026-11-03 at $617
+- **PSA 5**: 9 sales, newest 2026-09-28 at $485
+- **PSA 4**: 3 sales, newest 2026-05-09 at $198
+- **PSA 3**: 4 sales, newest 2026-11-22 at $203
+- **PSA 2**: 2 sales, newest 2026-11-19 at $300
+- **PSA 1**: 3 sales, newest 2026-11-14 at $280
+- **CGC 10**: 11 sales, newest 2026-12-04 at $1,699
+- **CGC 9.5**: 1 sale, newest 2026-09-15 at $800
+- **CGC 9**: 5 sales, newest 2026-07-25 at $600
+- **CGC 8.5**: 1 sale, newest 2026-09-02 at $650
+- **BGS 9**: 3 sales, newest 2026-11-26 at $567
+- **BGS 8.5**: 2 sales, newest 2026-06-28 at $456
+- **CGC 2**: 1 sale, newest 2026-10-04 at $132
+- **CGC 5.5**: 1 sale, newest 2026-09-28 at $428
+- **CGC Authentic**: 3 sales, newest 2026-07-12 at $115
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Sneasel ex #103 Holo
 `rockets-sneasel-ex-ex-team-rocket-returns-holo-103` · checked 2026-12-06 · -
