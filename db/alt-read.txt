@@ -5115,3 +5115,5 @@ suicune-neo-revelation-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-11 | replace
 sunflora-ex-unseen-forces-reverse-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 48 from Alt; pop 22 grades
 sunkern-ex-unseen-forces-reverse-holo-76 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 13 from Alt; pop 7 grades
 sunkern-skyridge-reverse-holo-106 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 35 from Alt; pop 18 grades
+sunny-castform-ex-delta-species-reverse-holo-31 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 22 grades
+super-scoop-up-ex-delta-species-reverse-holo-100 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 23 from Alt; pop 21 grades

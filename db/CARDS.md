@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 227575 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 227628 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34553,14 +34553,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-09-13 at $13
 
 ## 2005 Pokémon EX Delta Species Sunny Castform #31 Reverse Holo
-`sunny-castform-ex-delta-species-reverse-holo-31` · checked 2026-12-06 · Fanatics
+`sunny-castform-ex-delta-species-reverse-holo-31` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/8a5f7507-4c3b-4ac9-8bb0-e802649e7a77/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $234
+- **PSA 10**: 4 sales, newest 2026-11-18 at $2,550
+- **PSA 9**: 8 sales, newest 2026-11-29 at $234
+- **PSA 8**: 4 sales, newest 2026-07-12 at $89
+- **PSA 7**: 2 sales, newest 2026-10-24 at $80
+- **PSA 6**: 1 sale, newest 2026-06-19 at $28
+- **PSA 4**: 1 sale, newest 2026-03-18 at $23
+- **CGC 10**: 2 sales, newest 2026-06-23 at $200
+- **CGC 9.5**: 1 sale, newest 2026-02-20 at $35
+- **CGC 9**: 5 sales, newest 2026-10-22 at $150
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $55
+- **CGC 8**: 1 sale, newest 2026-05-07 at $35
+- **CGC 7**: 1 sale, newest 2026-12-02 at $50
+- **CGC 5**: 1 sale, newest 2026-11-29 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-02-01 at $324
 
 ## 2005 Pokémon EX Delta Species Super Scoop Up #100 Reverse Holo
-`super-scoop-up-ex-delta-species-reverse-holo-100` · checked 2026-12-06 · Fanatics
+`super-scoop-up-ex-delta-species-reverse-holo-100` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/23bca7d2-7ef5-4283-9d0f-fb5e0dc69724/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $600
+- **PSA 10**: 9 sales, newest 2026-11-29 at $1,375
+- **PSA 9**: 5 sales, newest 2026-12-07 at $42
+- **PSA 8**: 2 sales, newest 2026-05-24 at $16
+- **CGC 10**: 2 sales, newest 2026-06-14 at $35
+- **CGC 9**: 1 sale, newest 2026-09-06 at $13
+- **CGC 8.5**: 1 sale, newest 2026-07-26 at $15
+- **CGC 5**: 2 sales, newest 2026-08-19 at $10
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $18
 
 ## 2005 Pokémon EX Delta Species Swellow #32 Reverse Holo
 `swellow-ex-delta-species-reverse-holo-32` · checked 2026-12-06 · eBay
