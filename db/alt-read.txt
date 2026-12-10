@@ -4941,3 +4941,5 @@ salamence-ex-delta-species-reverse-holo-14 | ONEREAD-DONE | 2026-12-11 | replace
 salamence-ex-dragon-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 89 from Alt; pop 34 grades
 salamence-ex-ex-power-keepers-holo-96 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 155 from Alt; pop 39 grades
 salamence-ex-sar-japanese-battle-partners-129 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 75 from Alt; pop 24 grades
+salamence-japanese-diamond-pearl-shining-darkness-holo-431 | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 30 from Alt; pop 8 grades
+salamence-stormfront-reverse-holo-24 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 11 from Alt; pop 17 grades

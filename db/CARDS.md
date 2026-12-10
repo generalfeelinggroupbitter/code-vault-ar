@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 216734 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 216742 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41451,11 +41451,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-05 at $720
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Salamence #431 Holo
-`salamence-japanese-diamond-pearl-shining-darkness-holo-431` · checked 2026-12-08 · -
+`salamence-japanese-diamond-pearl-shining-darkness-holo-431` · checked 2026-12-11 · https://alt.xyz/itm/a3f0fedd-2cac-4578-a866-13ed17ed921b/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-17 at $1,002
-- **PSA 9**: 9 sales, newest 2026-11-13 at $180
+- **PSA 10**: 14 sales, newest 2026-12-07 at $780
+- **PSA 9**: 10 sales, newest 2026-11-13 at $180
 - **PSA 8**: 3 sales, newest 2026-10-10 at $75
+- **PSA 6**: 2 sales, newest 2026-10-19 at $49
+- **PSA 1**: 1 sale, newest 2026-02-01 at $20
 
 ## 2007 Pokémon Japanese Moonlit Pursuit 1st Edition Garchomp Lv.X Holo
 `garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo` · checked 2026-12-08 · -
@@ -42344,12 +42346,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-10-11 at $106
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Salamence #24 Reverse Holo
-`salamence-stormfront-reverse-holo-24` · checked 2026-12-08 · -
+`salamence-stormfront-reverse-holo-24` · checked 2026-12-11 · https://alt.xyz/itm/1e121ec3-83b6-40e6-8b5e-604fabeca020/sold
 
 - **PSA 8**: 3 sales, newest 2026-12-02 at $169
 - **PSA 7**: 1 sale, newest 2026-08-22 at $25
+- **PSA 6**: 1 sale, newest 2026-10-18 at $23
 - **CGC 9**: 3 sales, newest 2026-09-24 at $100
 - **CGC 8.5**: 1 sale, newest 2026-04-19 at $50
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $35
 - **PSA 8.5**: 1 sale, newest 2026-10-25 at $510
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Sceptile #10 Holo

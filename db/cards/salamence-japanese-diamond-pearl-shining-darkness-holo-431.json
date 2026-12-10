@@ -14,22 +14,22 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-14",
+   "d": "2026-12-07",
    "g": "PSA 10",
-   "usd": 1275.0,
-   "v": "eBay"
+   "usd": 780,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-12",
+   "d": "2026-11-17",
    "g": "PSA 10",
-   "usd": 1250.0,
-   "v": "eBay"
+   "usd": 1002,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-13",
    "g": "PSA 9",
    "usd": 180,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-29",
@@ -42,6 +42,30 @@
    "g": "PSA 9",
    "usd": 144,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 6",
+   "usd": 49,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 1275,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 1250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 8",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-09",
@@ -59,6 +83,60 @@
    "d": "2026-09-25",
    "g": "PSA 9",
    "usd": 169,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "PSA 10",
+   "usd": 480,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 8",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-21",
+   "g": "PSA 9",
+   "usd": 89,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 10",
+   "usd": 449,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-13",
+   "g": "PSA 10",
+   "usd": 560,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "PSA 10",
+   "usd": 1383,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-30",
+   "g": "PSA 10",
+   "usd": 643,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 6",
+   "usd": 21,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "PSA 10",
+   "usd": 650,
    "v": "Alt-reported eBay (best offer)"
   },
   {
@@ -80,45 +158,15 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-11-17",
+   "d": "2026-03-17",
    "g": "PSA 10",
-   "usd": 1002,
-   "v": "Alt-reported eBay (auction)"
+   "usd": 299,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-09-05",
-   "g": "PSA 10",
-   "usd": 480,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-08-16",
-   "g": "PSA 10",
-   "usd": 449,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-08-13",
-   "g": "PSA 10",
-   "usd": 560,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-08-08",
-   "g": "PSA 10",
-   "usd": 1383,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-06-30",
-   "g": "PSA 10",
-   "usd": 643,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-05-24",
-   "g": "PSA 10",
-   "usd": 650,
+   "d": "2026-03-16",
+   "g": "PSA 8",
+   "usd": 30,
    "v": "Alt-reported eBay (best offer)"
   },
   {
@@ -137,30 +185,54 @@
    "d": "2026-02-19",
    "g": "PSA 10",
    "usd": 142,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-10-10",
-   "g": "PSA 8",
-   "usd": 75,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-08-28",
-   "g": "PSA 8",
-   "usd": 51,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-16",
-   "g": "PSA 8",
-   "usd": 30,
+   "d": "2026-02-01",
+   "g": "PSA 1",
+   "usd": 20,
    "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08"
+ "sources": [
+  "https://alt.xyz/itm/a3f0fedd-2cac-4578-a866-13ed17ed921b/sold"
+ ],
+ "asOf": "2026-12-11",
+ "pop": [
+  [
+   "PSA 10",
+   64
+  ],
+  [
+   "PSA 9",
+   70
+  ],
+  [
+   "PSA 8",
+   21
+  ],
+  [
+   "PSA 7",
+   6
+  ],
+  [
+   "PSA 6",
+   3
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   2
+  ]
+ ]
 }
