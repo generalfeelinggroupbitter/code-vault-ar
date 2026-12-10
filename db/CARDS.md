@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 193000 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 193132 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33233,15 +33233,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-27 at $55
 
 ## 2006 Pokémon EX Crystal Guardians Manectric #8 Holo
-`manectric-ex-crystal-guardians-holo-8` · checked 2026-12-08 · eBay
+`manectric-ex-crystal-guardians-holo-8` · checked 2026-12-10 · eBay, https://alt.xyz/itm/689c46fa-260c-4108-8fd7-1767ed04a5d3/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-19 at $100
+- **PSA 10**: 14 sales, newest 2026-11-29 at $1,140
+- **PSA 9**: 16 sales, newest 2026-10-10 at $220
+- **PSA 8**: 16 sales, newest 2026-12-07 at $115
+- **PSA 7**: 7 sales, newest 2026-12-09 at $45
+- **PSA 6**: 1 sale, newest 2026-06-06 at $30
+- **PSA 3**: 1 sale, newest 2026-11-15 at $14
+- **PSA 1**: 1 sale, newest 2026-11-28 at $80
+- **CGC 10**: 3 sales, newest 2026-09-13 at $126
+- **CGC 9.5**: 1 sale, newest 2026-04-09 at $43
+- **CGC 9**: 4 sales, newest 2026-10-03 at $65
+- **CGC 8.5**: 2 sales, newest 2026-11-10 at $22
+- **CGC 8**: 2 sales, newest 2026-10-19 at $40
+- **CGC 6**: 1 sale, newest 2026-03-01 at $12
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $18
 
 ## 2006 Pokémon EX Crystal Guardians Manectric #8 Reverse Holo
-`manectric-ex-crystal-guardians-reverse-holo-8` · checked 2026-12-08 · eBay, Fanatics
+`manectric-ex-crystal-guardians-reverse-holo-8` · checked 2026-12-10 · eBay, Fanatics, https://alt.xyz/itm/3de05cad-8464-46ec-b42e-9a5b962328a2/sold
 
-- **PSA 9**: 3 sales, newest 2026-03-30 at $170
-- **PSA 7**: 1 sale, newest 2026-11-27 at $71
+- **PSA 10**: 12 sales, newest 2026-11-08 at $3,360
+- **PSA 9**: 14 sales, newest 2026-12-07 at $260
+- **PSA 8**: 10 sales, newest 2026-10-21 at $395
+- **PSA 7**: 4 sales, newest 2026-11-27 at $71
+- **PSA 6**: 1 sale, newest 2026-05-20 at $20
+- **PSA 3**: 1 sale, newest 2026-01-19 at $14
+- **PSA 1**: 1 sale, newest 2026-08-03 at $110
+- **CGC 10**: 8 sales, newest 2026-10-01 at $600
+- **CGC 9.5**: 2 sales, newest 2026-09-30 at $189
+- **CGC 9**: 2 sales, newest 2026-11-01 at $195
+- **CGC 8.5**: 1 sale, newest 2026-08-25 at $40
+- **CGC 8**: 3 sales, newest 2026-10-03 at $59
+- **BGS 8.5**: 1 sale, newest 2026-10-28 at $115
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $13
+- **CGC 7.5**: 2 sales, newest 2026-11-22 at $26
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-01-09 at $400
 
 ## 2006 Pokémon EX Crystal Guardians Marshtomp #24 Reverse Holo
 `marshtomp-ex-crystal-guardians-reverse-holo-24` · checked 2026-12-08 · eBay
