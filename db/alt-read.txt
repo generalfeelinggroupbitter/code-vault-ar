@@ -4303,3 +4303,5 @@ ivysaur-japanese-southern-islands-2 | ONEREAD-DONE | 2026-12-10 | replaced 13 sa
 ivysaur-japanese-topsun-green-back-2 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 14 from Alt; pop 11 grades
 ivysaur-legendary-collection-reverse-holo-47 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 165 from Alt; pop 43 grades
 jigglypuff-ex-team-magma-vs-team-aqua-reverse-holo-41 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 37 from Alt; pop 20 grades
+jigglypuff-japanese-southern-islands-39 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 85 from Alt; pop 27 grades
+jirachi-ex-ex-crystal-guardians-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 134 from Alt; pop 42 grades
