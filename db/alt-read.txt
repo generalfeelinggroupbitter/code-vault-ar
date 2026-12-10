@@ -4504,3 +4504,5 @@ machoke-legendary-collection-reverse-holo-51 | ONEREAD-DONE | 2026-12-10 | repla
 machop-ex-legend-maker-reverse-holo-57 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 52 from Alt; pop 24 grades
 machop-japanese-vending-series-2-66 | ONEREAD-DONE | 2026-12-10 | replaced 39 sales of the last 12 months with 1 from Alt
 machop-legendary-collection-reverse-holo-79 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 123 from Alt; pop 36 grades
+magby-ex-legend-maker-reverse-holo-58 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 76 from Alt; pop 27 grades
+magby-expedition-holo-17 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 102 from Alt; pop 33 grades

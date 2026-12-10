@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 191213 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 191386 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21995,12 +21995,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $6,344
 
 ## 2002 Pokémon Expedition Holo Magby #17/165
-`magby-expedition-holo-17` · checked 2026-12-04 · Fanatics, Goldin
+`magby-expedition-holo-17` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/13c41475-9ae0-4b19-87a6-bada331b320a/sold
 
-- **PSA 9**: 2 sales, newest 2026-04-27 at $281
-- **PSA 8**: 3 sales, newest 2026-11-30 at $264
-- **PSA 6**: 1 sale, newest 2023-12-22 at $20
-- **CGC 10**: 1 sale, newest 2023-08-25 at $242
+- **PSA 10**: 11 sales, newest 2026-10-25 at $30,600
+- **PSA 9**: 16 sales, newest 2026-12-01 at $650
+- **PSA 8**: 16 sales, newest 2026-12-03 at $320
+- **PSA 7**: 8 sales, newest 2026-11-19 at $241
+- **PSA 6**: 15 sales, newest 2026-11-15 at $133
+- **PSA 5**: 2 sales, newest 2026-11-18 at $105
+- **PSA 1**: 1 sale, newest 2025-12-10 at $34
+- **CGC 10**: 6 sales, newest 2026-11-22 at $2,000
+- **CGC 9**: 5 sales, newest 2026-09-20 at $300
+- **CGC 8.5**: 10 sales, newest 2026-11-16 at $184
+- **CGC 8**: 5 sales, newest 2026-11-15 at $164
+- **CGC 7**: 1 sale, newest 2026-05-24 at $75
+- **BGS 9.5**: 1 sale, newest 2026-03-04 at $490
+- **BGS 9**: 2 sales, newest 2026-11-23 at $350
+- **CGC 5**: 1 sale, newest 2026-11-08 at $95
+- **CGC 6**: 1 sale, newest 2026-07-09 at $59
+- **CGC 7.5**: 2 sales, newest 2026-08-27 at $145
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $7,800
 
 ## 2002 Pokémon Expedition Holo Meganium #18/165
 `meganium-expedition-holo-18` · checked 2026-12-04 · Fanatics, Goldin
@@ -34959,10 +34973,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-09 at $750
 
 ## 2006 Pokémon EX Legend Maker Magby #58 Reverse Holo
-`magby-ex-legend-maker-reverse-holo-58` · checked 2026-12-06 · eBay, Heritage
+`magby-ex-legend-maker-reverse-holo-58` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/893c5316-9006-432c-a3d7-d38e160fbc38/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-28 at $76
-- **PSA 8**: 1 sale, newest 2026-05-23 at $86
+- **PSA 10**: 10 sales, newest 2026-12-03 at $10,200
+- **PSA 9**: 8 sales, newest 2026-12-08 at $425
+- **PSA 8**: 11 sales, newest 2026-12-08 at $181
+- **PSA 7**: 6 sales, newest 2026-11-19 at $81
+- **PSA 5**: 2 sales, newest 2026-04-04 at $17
+- **PSA 1**: 1 sale, newest 2026-06-19 at $100
+- **CGC 10**: 8 sales, newest 2026-11-04 at $550
+- **CGC 9.5**: 2 sales, newest 2026-08-04 at $70
+- **CGC 9**: 16 sales, newest 2026-11-17 at $135
+- **CGC 8.5**: 3 sales, newest 2026-10-12 at $100
+- **CGC 8**: 1 sale, newest 2026-05-31 at $52
+- **CGC 7**: 1 sale, newest 2026-10-11 at $50
+- **CGC 3**: 1 sale, newest 2026-10-25 at $24
+- **CGC 4**: 1 sale, newest 2026-09-06 at $19
+- **CGC 7.5**: 1 sale, newest 2026-02-20 at $22
+- **CGC Authentic**: 1 sale, newest 2026-09-16 at $130
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $1,980
 
 ## 2006 Pokémon EX Legend Maker Magmar #21 Reverse Holo
 `magmar-ex-legend-maker-reverse-holo-21` · checked 2026-12-06 · eBay, Heritage
