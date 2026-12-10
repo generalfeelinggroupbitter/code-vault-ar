@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178307 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178515 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20212,12 +20212,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $504
 
 ## 2001 Pokémon Neo Revelation Unlimited Houndoom #8/64 Holo
-`houndoom-neo-revelation-unlimited-holo-8` · checked 2026-12-03 · Fanatics
+`houndoom-neo-revelation-unlimited-holo-8` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/bb83dd57-0815-41f4-8401-0c86f7e087b3/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-23 at $468
-- **PSA 6**: 1 sale, newest 2026-11-30 at $240
-- **CGC 3.5**: 1 sale, newest 2026-11-25 at $199
-- **CGC 7.5**: 1 sale, newest 2026-11-30 at $300
+- **PSA 10**: 4 sales, newest 2026-10-25 at $50,400
+- **PSA 9**: 14 sales, newest 2026-11-29 at $4,850
+- **PSA 8**: 14 sales, newest 2026-12-07 at $724
+- **PSA 7**: 16 sales, newest 2026-11-24 at $425
+- **PSA 6**: 14 sales, newest 2026-12-07 at $350
+- **PSA 5**: 13 sales, newest 2026-12-04 at $300
+- **PSA 4**: 9 sales, newest 2026-11-01 at $275
+- **PSA 3**: 4 sales, newest 2026-10-14 at $220
+- **PSA 2**: 4 sales, newest 2026-12-06 at $100
+- **PSA 1**: 9 sales, newest 2026-10-10 at $247
+- **CGC 10**: 5 sales, newest 2026-11-19 at $2,203
+- **CGC 9.5**: 2 sales, newest 2026-08-10 at $1,650
+- **CGC 9**: 16 sales, newest 2026-12-02 at $813
+- **CGC 8.5**: 6 sales, newest 2026-10-31 at $1,000
+- **CGC 8**: 7 sales, newest 2026-11-06 at $480
+- **CGC 7**: 4 sales, newest 2026-10-28 at $400
+- **BGS 9.5**: 1 sale, newest 2026-04-12 at $2,495
+- **BGS 9**: 4 sales, newest 2026-09-04 at $1,020
+- **BGS 8.5**: 9 sales, newest 2026-11-15 at $348
+- **BGS 8**: 3 sales, newest 2026-07-09 at $400
+- **BGS 3.5**: 1 sale, newest 2026-08-02 at $150
+- **BGS 6**: 1 sale, newest 2026-05-30 at $174
+- **BGS 7.5**: 2 sales, newest 2026-10-06 at $900
+- **CGC 3.5**: 2 sales, newest 2026-11-24 at $199
+- **CGC 4**: 3 sales, newest 2026-10-30 at $200
+- **CGC 5**: 4 sales, newest 2026-12-06 at $242
+- **CGC 6.5**: 1 sale, newest 2026-10-23 at $570
+- **CGC 7.5**: 7 sales, newest 2026-12-07 at $360
+- **PSA 7.5**: 1 sale, newest 2026-03-17 at $427
+- **PSA 8.5**: 2 sales, newest 2026-10-14 at $2,000
+- **PSA Authentic**: 1 sale, newest 2026-09-24 at $875
+- **SGC 10**: 1 sale, newest 2026-05-10 at $774
+- **SGC 3**: 1 sale, newest 2026-05-13 at $190
 
 ## 2001 Pokémon Neo Revelation Unlimited Misdreavus #11/64 Holo
 `misdreavus-neo-revelation-unlimited-holo-11` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/86c566c7-5767-43fb-aecc-2dadc36f55da/sold
@@ -21965,9 +21994,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-15 at $40
 
 ## 2002 Pokémon Expedition Reverse Holo Houndour #113/165
-`houndour-expedition-reverse-holo-113` · checked 2026-12-04 · Fanatics
+`houndour-expedition-reverse-holo-113` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/53911024-28bb-457c-a78b-0f1a0478db90/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-30 at $1,110
+- **PSA 10**: 2 sales, newest 2026-11-22 at $2,760
+- **PSA 9**: 10 sales, newest 2026-11-25 at $243
+- **PSA 8**: 3 sales, newest 2026-10-13 at $300
+- **PSA 7**: 1 sale, newest 2026-08-22 at $68
+- **PSA 1**: 1 sale, newest 2026-08-21 at $95
+- **CGC 10**: 6 sales, newest 2026-11-29 at $1,110
+- **CGC 9**: 3 sales, newest 2026-08-09 at $67
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $37
+- **CGC 8**: 1 sale, newest 2026-10-31 at $69
 
 ## 2002 Pokémon Expedition Reverse Holo Kingler #50/165
 `kingler-expedition-reverse-holo-50` · checked 2026-12-04 · Fanatics, Goldin
