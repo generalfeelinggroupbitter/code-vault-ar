@@ -4208,3 +4208,5 @@ grovyle-ex-crystal-guardians-reverse-holo-19 | ONEREAD-DONE | 2026-12-10 | repla
 grovyle-ex-emerald-reverse-holo-28 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 20 grades
 growlithe-aquapolis-reverse-holo-80 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 22 grades
 growlithe-ex-legend-maker-reverse-holo-55 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 85 from Alt; pop 28 grades
+growlithe-japanese-the-town-on-no-map-1st-edition-14 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 19 from Alt; pop 15 grades
+growlithe-japanese-topsun-green-back-58 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 22 grades

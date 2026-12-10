@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 174310 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 174338 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -498,9 +498,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-01 at $10
 
 ## 1995 Pokémon Japanese Topsun Green Back Growlithe #58
-`growlithe-japanese-topsun-green-back-58` · checked 2026-12-05 · -
+`growlithe-japanese-topsun-green-back-58` · checked 2026-12-10 · https://alt.xyz/itm/d3f9845f-487e-4f34-b40d-393d086de7a2/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-28 at $370
+- **PSA 10**: 4 sales, newest 2026-10-09 at $1,026
+- **PSA 9**: 2 sales, newest 2026-10-05 at $264
+- **PSA 6**: 1 sale, newest 2026-10-05 at $41
+- **PSA 5**: 3 sales, newest 2026-11-20 at $31
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $25
 
 ## 1995 Pokémon Japanese Topsun Green Back Gyarados #130
 `gyarados-japanese-topsun-green-back-130` · checked 2026-12-05 · -
@@ -18417,9 +18421,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $1,799
 
 ## 2001 Pokémon Japanese The Town on No Map Growlithe #014 1st Edition
-`growlithe-japanese-the-town-on-no-map-1st-edition-14` · checked 2026-12-04 · Fanatics Collect
+`growlithe-japanese-the-town-on-no-map-1st-edition-14` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/74c1efa8-4a02-4c5b-a796-904a4fabb99a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-02 at $299
+- **PSA 10**: 10 sales, newest 2026-11-22 at $280
+- **PSA 9**: 4 sales, newest 2026-11-20 at $123
+- **PSA 8**: 3 sales, newest 2026-09-29 at $42
+- **PSA 7**: 1 sale, newest 2026-09-28 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-10-09 at $306
 
 ## 2001 Pokémon Japanese The Town on No Map Houndoom #019 1st Edition
 `houndoom-japanese-the-town-on-no-map-1st-edition-19` · checked 2026-12-04 · Fanatics Collect
