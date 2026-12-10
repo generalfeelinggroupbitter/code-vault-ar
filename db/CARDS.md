@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207533 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207585 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32059,10 +32059,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-07-17 at $900
 
 ## 2005 Pokémon EX Delta Species Porygon2 #25 Reverse Holo
-`porygon2-ex-delta-species-reverse-holo-25` · checked 2026-12-06 · eBay
+`porygon2-ex-delta-species-reverse-holo-25` · checked 2026-12-10 · eBay, https://alt.xyz/itm/a41dea3f-1213-4bd1-bbd4-dd06460fbe20/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $2,010
-- **CGC 10**: 1 sale, newest 2026-11-16 at $288
+- **PSA 10**: 13 sales, newest 2026-11-15 at $2,010
+- **PSA 9**: 15 sales, newest 2026-11-22 at $223
+- **PSA 8**: 2 sales, newest 2026-11-03 at $153
+- **PSA 7**: 2 sales, newest 2026-04-28 at $40
+- **PSA 6**: 4 sales, newest 2026-12-04 at $83
+- **CGC 10**: 4 sales, newest 2026-11-15 at $288
+- **CGC 9.5**: 1 sale, newest 2026-10-10 at $275
+- **CGC 9**: 7 sales, newest 2026-06-19 at $89
+- **CGC 8.5**: 2 sales, newest 2026-06-23 at $53
+- **CGC 8**: 1 sale, newest 2026-04-18 at $40
+- **CGC 7.5**: 1 sale, newest 2026-05-07 at $32
 
 ## 2005 Pokémon EX Delta Species Rain Castform #26 Reverse Holo
 `rain-castform-ex-delta-species-reverse-holo-26` · checked 2026-12-06 · eBay
@@ -41224,15 +41233,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-08-16 at $18
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Porygon-Z Lv.X 1st Edition Holo
-`porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
+`porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/3317de4a-918c-493c-bb67-63fe79b511d0/sold
 
-- **PSA 10**: 21 sales, newest 2026-11-19 at $652
+- **PSA 10**: 17 sales, newest 2026-11-19 at $652
 - **PSA 9**: 13 sales, newest 2026-11-11 at $332
 - **PSA 8**: 4 sales, newest 2026-10-10 at $150
+- **PSA 7**: 1 sale, newest 2026-06-22 at $46
+- **PSA 5**: 2 sales, newest 2026-10-05 at $50
 - **CGC 10**: 6 sales, newest 2026-11-16 at $178
 - **CGC 9**: 2 sales, newest 2026-09-28 at $69
 - **CGC 8.5**: 1 sale, newest 2026-11-25 at $55
 - **CGC 8**: 1 sale, newest 2026-08-30 at $37
+- **CGC 3**: 1 sale, newest 2026-08-02 at $14
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $31
+- **CGC 7.5**: 1 sale, newest 2026-07-05 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-03-09 at $295
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Porygon-Z Lv.X Holo
 `porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-07 · -

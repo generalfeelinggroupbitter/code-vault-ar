@@ -4807,3 +4807,5 @@ poochyena-ex-ruby-sapphire-reverse-holo-64 | ONEREAD-DONE | 2026-12-10 | replace
 porygon-japanese-vending-series-1-137 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 84 from Alt; pop 26 grades
 porygon-z-great-encounters-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 53 sales of the last 12 months with 53 from Alt; pop 24 grades
 porygon-z-japanese-diamond-pearl-moonlit-pursuit-holo-167 | ONEREAD-DONE | 2026-12-10 | replaced 16 sales of the last 12 months with 21 from Alt; pop 23 grades
+porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 49 from Alt; pop 24 grades
+porygon2-ex-delta-species-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 52 from Alt; pop 20 grades
