@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 224878 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 224972 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7431,15 +7431,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2024-03-29 at $12
 
 ## 1998 Pokémon Japanese Vending Series 2 Spearow #021
-`spearow-japanese-vending-series-2-21` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`spearow-japanese-vending-series-2-21` · checked 2026-12-11 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/06d5a27f-fc9e-4ea5-bc49-fb43ea8da7a8/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-18 at $1,400
-- **PSA 9**: 3 sales, newest 2026-10-06 at $125
-- **PSA 3**: 1 sale, newest 2023-07-21 at $6
-- **CGC 10**: 1 sale, newest 2026-11-16 at $98
-- **CGC 9.5**: 1 sale, newest 2026-10-21 at $60
-- **CGC 9**: 1 sale, newest 2026-10-26 at $30
-- **CGC 7.5**: 1 sale, newest 2026-10-19 at $18
+- **PSA 10**: 12 sales, newest 2026-10-18 at $960
+- **PSA 9**: 14 sales, newest 2026-11-26 at $126
+- **PSA 8**: 5 sales, newest 2026-10-06 at $40
+- **PSA 5**: 2 sales, newest 2026-03-02 at $15
+- **PSA 3**: 2 sales, newest 2026-08-03 at $12
+- **CGC 10**: 7 sales, newest 2026-11-15 at $98
+- **CGC 9.5**: 2 sales, newest 2026-10-20 at $60
+- **CGC 9**: 5 sales, newest 2026-10-26 at $52
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $25
+- **CGC 8**: 2 sales, newest 2026-10-23 at $40
+- **CGC 7**: 1 sale, newest 2026-08-02 at $11
+- **BGS 9.5**: 1 sale, newest 2026-08-22 at $140
+- **CGC 4**: 1 sale, newest 2026-12-07 at $5
+- **CGC 4.5**: 1 sale, newest 2026-12-06 at $14
+- **CGC 5**: 2 sales, newest 2026-12-07 at $23
+- **CGC 7.5**: 3 sales, newest 2026-10-18 at $18
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-11-03 at $700
 
 ## 1998 Pokémon Japanese Vending Series 2 Venomoth #49
 `venomoth-japanese-vending-series-2-49` · checked 2026-12-05 · eBay
@@ -40067,9 +40078,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-24 at $750
 
 ## 2006 Pokémon EX Legend Maker Spheal #65 Reverse Holo
-`spheal-ex-legend-maker-reverse-holo-65` · checked 2026-12-06 · Fanatics, Heritage
+`spheal-ex-legend-maker-reverse-holo-65` · checked 2026-12-11 · Fanatics, Heritage, https://alt.xyz/itm/738eebb6-4e02-4cee-84ca-abf02a22d1c9/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-10-31 at $159
+- **PSA 9**: 13 sales, newest 2026-12-05 at $258
+- **PSA 8**: 4 sales, newest 2026-10-11 at $175
+- **PSA 7**: 3 sales, newest 2026-10-01 at $125
+- **PSA 6**: 4 sales, newest 2026-11-01 at $30
+- **CGC 10**: 1 sale, newest 2026-01-24 at $70
+- **CGC 9.5**: 2 sales, newest 2026-11-15 at $180
+- **CGC 9**: 9 sales, newest 2026-07-05 at $80
+- **CGC 8.5**: 2 sales, newest 2026-12-03 at $61
+- **CGC 8**: 1 sale, newest 2026-10-25 at $125
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $28
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $48
+- **CGC Authentic**: 1 sale, newest 2026-07-26 at $28
+- **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $3,120
 
 ## 2006 Pokémon EX Legend Maker Spinda #26 Reverse Holo
 `spinda-ex-legend-maker-reverse-holo-26` · checked 2026-12-06 · eBay, Fanatics, Heritage
