@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 214168 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 214411 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31204,9 +31204,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-11-18 at $2,080
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Moltres ex #100 Holo
-`rockets-moltres-ex-ex-team-rocket-returns-holo-100` · checked 2026-12-06 · -
+`rockets-moltres-ex-ex-team-rocket-returns-holo-100` · checked 2026-12-11 · https://alt.xyz/itm/81ee84d6-1caa-49be-ad19-36820bb665e0/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-05-13 at $438
+- **PSA 10**: 14 sales, newest 2026-12-03 at $14,400
+- **PSA 9**: 15 sales, newest 2026-11-26 at $2,125
+- **PSA 8**: 15 sales, newest 2026-11-18 at $912
+- **PSA 7**: 14 sales, newest 2026-11-08 at $1,032
+- **PSA 6**: 13 sales, newest 2026-11-12 at $601
+- **PSA 5**: 3 sales, newest 2026-11-25 at $378
+- **PSA 4**: 2 sales, newest 2026-10-18 at $396
+- **PSA 3**: 4 sales, newest 2026-11-01 at $154
+- **PSA 2**: 2 sales, newest 2026-12-02 at $379
+- **PSA 1**: 2 sales, newest 2026-11-15 at $223
+- **CGC 10**: 9 sales, newest 2026-11-01 at $3,720
+- **CGC 9**: 2 sales, newest 2026-09-19 at $1,044
+- **CGC 8.5**: 7 sales, newest 2026-10-11 at $1,000
+- **CGC 8**: 3 sales, newest 2026-11-30 at $725
+- **BGS 10**: 2 sales, newest 2026-03-22 at $9,100
+- **BGS 9.5**: 7 sales, newest 2026-11-08 at $2,900
+- **BGS 9**: 4 sales, newest 2026-11-26 at $810
+- **BGS 8.5**: 1 sale, newest 2026-09-06 at $500
+- **BGS 8**: 2 sales, newest 2026-11-15 at $960
+- **BGS 7**: 1 sale, newest 2026-08-18 at $500
+- **CGC 2.5**: 1 sale, newest 2026-04-12 at $51
+- **CGC 3**: 2 sales, newest 2026-10-03 at $250
+- **CGC 4**: 1 sale, newest 2026-11-15 at $317
+- **CGC 6**: 1 sale, newest 2026-08-18 at $375
+- **CGC 6.5**: 1 sale, newest 2026-07-18 at $654
+- **CGC 7.5**: 1 sale, newest 2026-10-06 at $590
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Scizor ex #101 Holo
 `rockets-scizor-ex-ex-team-rocket-returns-holo-101` · checked 2026-12-06 · -
@@ -34590,14 +34615,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-09 at $3,120
 
 ## 2005 Pokémon EX Unseen Forces Rocket's Persian ex #116 Holo
-`rockets-persian-ex-ex-unseen-forces-holo-116` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`rockets-persian-ex-ex-unseen-forces-holo-116` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/0996e5c1-942e-40a9-9e1b-1a53744156f7/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-10 at $10,000
-- **PSA 9**: 4 sales, newest 2026-11-30 at $840
-- **PSA 8**: 1 sale, newest 2026-11-16 at $324
-- **PSA 7**: 1 sale, newest 2026-11-09 at $204
-- **CGC 9.5**: 1 sale, newest 2026-11-16 at $384
-- **BGS 9**: 1 sale, newest 2026-11-23 at $324
+- **PSA 10**: 11 sales, newest 2026-11-19 at $25,792
+- **PSA 9**: 16 sales, newest 2026-11-29 at $840
+- **PSA 8**: 16 sales, newest 2026-12-06 at $292
+- **PSA 7**: 14 sales, newest 2026-12-06 at $220
+- **PSA 6**: 10 sales, newest 2026-11-23 at $173
+- **PSA 5**: 4 sales, newest 2026-11-22 at $219
+- **PSA 4**: 3 sales, newest 2026-11-29 at $55
+- **PSA 3**: 1 sale, newest 2026-08-05 at $115
+- **PSA 2**: 1 sale, newest 2026-04-09 at $130
+- **PSA 1**: 2 sales, newest 2026-09-19 at $220
+- **CGC 10**: 3 sales, newest 2026-09-06 at $990
+- **CGC 9.5**: 5 sales, newest 2026-11-15 at $384
+- **CGC 9**: 10 sales, newest 2026-11-21 at $405
+- **CGC 8.5**: 7 sales, newest 2026-12-04 at $248
+- **CGC 8**: 2 sales, newest 2026-12-08 at $200
+- **BGS 9**: 6 sales, newest 2026-11-22 at $473
+- **BGS 8.5**: 1 sale, newest 2026-05-16 at $147
+- **CGC 3.5**: 1 sale, newest 2026-12-07 at $90
+- **CGC 4.5**: 1 sale, newest 2026-12-06 at $90
+- **CGC 5.5**: 2 sales, newest 2026-10-21 at $80
+- **CGC 6.5**: 1 sale, newest 2026-04-29 at $110
+- **CGC 7.5**: 2 sales, newest 2026-07-01 at $180
+- **CGC Authentic**: 2 sales, newest 2026-02-26 at $347
+- **PSA Authentic**: 3 sales, newest 2026-04-10 at $75
 
 ## 2005 Pokémon EX Unseen Forces Scizor ex #108 Holo
 `scizor-ex-ex-unseen-forces-holo-108` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
