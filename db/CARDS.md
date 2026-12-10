@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 212829 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 213184 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6325,27 +6325,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-09-13 at $12
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Rocket's Moltres #146 Holo
-`rocket-s-moltres-japanese-leaders-stadium-146-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`rocket-s-moltres-japanese-leaders-stadium-146-holo` · checked 2026-12-11 · Alt, Fanatics, eBay, https://alt.xyz/itm/08484a01-74af-405d-a102-4c52e2f9071d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $690
-- **PSA 9**: 11 sales, newest 2026-11-29 at $132
-- **PSA 8**: 6 sales, newest 2026-11-27 at $62
-- **PSA 7**: 1 sale, newest 2025-10-04 at $43
-- **PSA 6**: 2 sales, newest 2026-11-27 at $30
-- **PSA 5**: 3 sales, newest 2026-11-27 at $42
-- **PSA 4**: 1 sale, newest 2026-11-27 at $33
-- **PSA 3**: 1 sale, newest 2026-11-16 at $20
-- **PSA 1**: 1 sale, newest 2025-06-19 at $50
-- **CGC 9.5**: 1 sale, newest 2026-11-18 at $144
-- **CGC 9**: 2 sales, newest 2026-12-02 at $100
-- **CGC 8.5**: 5 sales, newest 2026-11-25 at $58
-- **CGC 8**: 3 sales, newest 2026-11-19 at $61
-- **BGS 9**: 2 sales, newest 2026-11-22 at $78
-- **BGS 8.5**: 2 sales, newest 2026-12-01 at $66
-- **Raw**: 3 sales, newest 2026-11-23 at $74
-- **CGC 5.5**: 2 sales, newest 2026-11-25 at $39
-- **CGC 6**: 2 sales, newest 2026-11-09 at $23
-- **CGC 7.5**: 1 sale, newest 2026-11-29 at $40
+- **PSA 10**: 16 sales, newest 2026-12-07 at $701
+- **PSA 9**: 14 sales, newest 2026-12-05 at $95
+- **PSA 8**: 14 sales, newest 2026-12-06 at $121
+- **PSA 7**: 13 sales, newest 2026-10-17 at $53
+- **PSA 6**: 15 sales, newest 2026-12-06 at $76
+- **PSA 5**: 15 sales, newest 2026-11-27 at $42
+- **PSA 4**: 5 sales, newest 2026-11-27 at $33
+- **PSA 3**: 3 sales, newest 2026-11-16 at $20
+- **PSA 1**: 8 sales, newest 2026-10-26 at $49
+- **CGC 10**: 16 sales, newest 2026-10-25 at $252
+- **CGC 9.5**: 2 sales, newest 2026-11-18 at $144
+- **CGC 9**: 16 sales, newest 2026-12-09 at $135
+- **CGC 8.5**: 15 sales, newest 2026-11-25 at $58
+- **CGC 8**: 10 sales, newest 2026-11-19 at $61
+- **CGC 7**: 2 sales, newest 2026-04-26 at $47
+- **BGS 9.5**: 1 sale, newest 2026-04-08 at $530
+- **BGS 9**: 5 sales, newest 2026-11-22 at $78
+- **BGS 8.5**: 4 sales, newest 2026-12-01 at $66
+- **BGS 8**: 2 sales, newest 2026-10-06 at $43
+- **BGS 7**: 1 sale, newest 2026-05-09 at $39
+- **CGC 3.5**: 1 sale, newest 2026-08-09 at $8
+- **CGC 5.5**: 3 sales, newest 2026-11-25 at $39
+- **CGC 6**: 5 sales, newest 2026-11-08 at $29
+- **CGC 6.5**: 2 sales, newest 2026-10-30 at $20
+- **CGC 7.5**: 4 sales, newest 2026-11-29 at $40
+- **CGC Authentic**: 3 sales, newest 2026-09-27 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $1,500
+- **PSA 8.5**: 1 sale, newest 2026-07-01 at $124
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Rocket's Scyther #123 Holo
 `rocket-s-scyther-japanese-leaders-stadium-123-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
@@ -11325,26 +11334,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 8 sales, newest 2026-09-13 at $12
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Rocket's Mewtwo #150 Holo
-`rocket-s-mewtwo-japanese-challenge-from-the-darkness-150-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`rocket-s-mewtwo-japanese-challenge-from-the-darkness-150-holo` · checked 2026-12-11 · Alt, Fanatics, eBay, https://alt.xyz/itm/b2569298-3028-4b44-81ac-5c7e8ae5abd0/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $2,070
-- **PSA 9**: 11 sales, newest 2026-12-01 at $380
-- **PSA 8**: 7 sales, newest 2026-11-30 at $171
-- **PSA 6**: 4 sales, newest 2026-12-02 at $147
-- **PSA 5**: 3 sales, newest 2026-11-27 at $68
-- **PSA 4**: 2 sales, newest 2025-08-15 at $35
-- **PSA 3**: 1 sale, newest 2026-11-27 at $53
-- **PSA 2**: 2 sales, newest 2026-11-28 at $66
-- **PSA 1**: 1 sale, newest 2026-01-14 at $80
-- **CGC 9**: 3 sales, newest 2026-11-30 at $235
-- **CGC 8.5**: 2 sales, newest 2026-11-29 at $123
-- **CGC 8**: 1 sale, newest 2026-11-22 at $171
-- **CGC 7**: 1 sale, newest 2026-11-18 at $100
+- **PSA 10**: 15 sales, newest 2026-11-29 at $2,070
+- **PSA 9**: 18 sales, newest 2026-12-06 at $387
+- **PSA 8**: 16 sales, newest 2026-12-08 at $180
+- **PSA 7**: 14 sales, newest 2026-12-06 at $103
+- **PSA 6**: 13 sales, newest 2026-12-06 at $93
+- **PSA 5**: 16 sales, newest 2026-12-05 at $60
+- **PSA 4**: 15 sales, newest 2026-11-03 at $77
+- **PSA 3**: 6 sales, newest 2026-11-27 at $53
+- **PSA 2**: 4 sales, newest 2026-12-09 at $70
+- **PSA 1**: 16 sales, newest 2026-10-11 at $150
+- **CGC 10**: 15 sales, newest 2026-10-25 at $431
+- **CGC 9.5**: 4 sales, newest 2026-09-12 at $379
+- **CGC 9**: 15 sales, newest 2026-12-09 at $144
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $123
+- **CGC 8**: 12 sales, newest 2026-11-22 at $171
+- **CGC 7**: 6 sales, newest 2026-11-18 at $100
 - **BGS 10**: 1 sale, newest 2026-12-02 at $4,900
-- **Raw**: 17 sales, newest 2026-12-01 at $60
-- **CGC 5.5**: 1 sale, newest 2026-11-23 at $36
-- **CGC 6**: 1 sale, newest 2026-11-02 at $65
-- **CGC 7.5**: 2 sales, newest 2026-11-30 at $109
+- **BGS 9.5**: 9 sales, newest 2026-08-21 at $875
+- **BGS 9**: 7 sales, newest 2026-10-03 at $250
+- **BGS 8.5**: 8 sales, newest 2026-11-18 at $158
+- **BGS 8**: 2 sales, newest 2026-11-11 at $101
+- **BGS 4**: 1 sale, newest 2026-09-23 at $66
+- **BGS 6**: 1 sale, newest 2026-07-12 at $138
+- **BGS 7.5**: 1 sale, newest 2026-01-18 at $66
+- **BGS Authentic**: 1 sale, newest 2026-08-24 at $827
+- **CGC 3.5**: 2 sales, newest 2026-10-25 at $38
+- **CGC 4**: 1 sale, newest 2026-10-23 at $65
+- **CGC 5**: 5 sales, newest 2026-10-15 at $65
+- **CGC 5.5**: 4 sales, newest 2026-11-22 at $36
+- **CGC 6**: 3 sales, newest 2026-11-01 at $65
+- **CGC 6.5**: 2 sales, newest 2026-10-04 at $65
+- **CGC 7.5**: 11 sales, newest 2026-11-30 at $109
+- **CGC Authentic**: 6 sales, newest 2026-09-27 at $62
+- **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $1,625
+- **PSA 1.5**: 1 sale, newest 2026-08-30 at $173
+- **PSA Authentic**: 2 sales, newest 2026-07-19 at $233
+- **SGC 6**: 2 sales, newest 2026-08-07 at $80
+- **SGC 8.5**: 1 sale, newest 2026-09-22 at $120
+- **SGC 9**: 1 sale, newest 2026-09-02 at $275
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Rocket's Zapdos #145 Holo
 `rocket-s-zapdos-japanese-challenge-from-the-darkness-145-holo` · checked 2026-12-04 · Alt, Fanatics, eBay

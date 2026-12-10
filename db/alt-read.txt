@@ -4905,3 +4905,5 @@ rhydon-japanese-vending-series-3-112 | ONEREAD-DONE | 2026-12-11 | replaced 23 s
 rhyperior-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 16 from Alt; pop 13 grades
 rocket-s-entei-japanese-vs-series-1st-edition-holo-95 | ONEREAD-DONE | 2026-12-11 | replaced 28 sales of the last 12 months with 79 from Alt; pop 36 grades
 rocket-s-hitmonchan-japanese-leaders-stadium-107-holo | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 158 from Alt; pop 42 grades
+rocket-s-mewtwo-japanese-challenge-from-the-darkness-150-holo | ONEREAD-DONE | 2026-12-11 | replaced 59 sales of the last 12 months with 268 from Alt; pop 50 grades
+rocket-s-moltres-japanese-leaders-stadium-146-holo | ONEREAD-DONE | 2026-12-11 | replaced 48 sales of the last 12 months with 194 from Alt; pop 49 grades
