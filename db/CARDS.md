@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 211712 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 211892 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33330,10 +33330,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 10 sales, newest 2026-12-09 at $1,350
 
 ## 2005 Pokémon EX Emerald Regice ex #98 Holo
-`regice-ex-ex-emerald-holo-98` · checked 2026-12-08 · eBay
+`regice-ex-ex-emerald-holo-98` · checked 2026-12-11 · eBay, https://alt.xyz/itm/3359db7f-6a7d-428b-9ec3-331a537923f8/sold
 
-- **PSA 9**: 1 sale, newest 2026-04-29 at $488
-- **PSA 8**: 3 sales, newest 2026-01-27 at $187
+- **PSA 10**: 5 sales, newest 2026-11-01 at $12,000
+- **PSA 9**: 16 sales, newest 2026-12-09 at $466
+- **PSA 8**: 18 sales, newest 2026-12-02 at $500
+- **PSA 7**: 8 sales, newest 2026-12-04 at $238
+- **PSA 6**: 2 sales, newest 2026-08-17 at $170
+- **PSA 5**: 4 sales, newest 2026-08-30 at $131
+- **PSA 4**: 1 sale, newest 2026-09-03 at $169
+- **PSA 3**: 1 sale, newest 2026-06-20 at $225
+- **PSA 1**: 1 sale, newest 2026-06-04 at $160
+- **CGC 10**: 2 sales, newest 2026-05-01 at $900
+- **CGC 9.5**: 2 sales, newest 2026-04-29 at $377
+- **CGC 9**: 7 sales, newest 2026-08-23 at $288
+- **CGC 8.5**: 2 sales, newest 2026-09-30 at $299
+- **CGC 8**: 1 sale, newest 2026-11-01 at $204
+- **BGS 9**: 1 sale, newest 2026-10-09 at $729
+- **BGS 8.5**: 1 sale, newest 2026-11-29 at $330
+- **CGC 5.5**: 1 sale, newest 2026-01-04 at $130
+- **PSA 1.5**: 1 sale, newest 2026-03-18 at $120
 
 ## 2005 Pokémon EX Emerald Registeel ex #100 Holo
 `registeel-ex-ex-emerald-holo-100` · checked 2026-12-08 · eBay
@@ -45080,9 +45096,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-12-05 at $9
 
 ## 2022 Pokémon Japanese VSTAR Universe Rayquaza V #107 Holo
-`rayquaza-v-japanese-vstar-universe-holo-107` · checked 2026-12-07 · -
+`rayquaza-v-japanese-vstar-universe-holo-107` · checked 2026-12-11 · https://alt.xyz/itm/998a374b-37ec-4a21-b47d-086c0faf1dd0/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-04 at $55
+- **PSA 10**: 16 sales, newest 2026-12-09 at $62
+- **PSA 9**: 8 sales, newest 2026-12-08 at $54
+- **PSA 8**: 2 sales, newest 2026-03-31 at $6
+- **PSA 6**: 1 sale, newest 2026-01-09 at $9
+- **PSA 5**: 1 sale, newest 2026-01-09 at $8
+- **CGC 10**: 14 sales, newest 2026-12-05 at $5
+- **CGC 9.5**: 16 sales, newest 2026-10-27 at $7
+- **CGC 9**: 15 sales, newest 2026-11-22 at $10
+- **CGC 8.5**: 11 sales, newest 2026-11-26 at $10
+- **CGC 8**: 10 sales, newest 2026-10-29 at $12
+- **CGC 7**: 1 sale, newest 2026-06-18 at $13
+- **BGS 9**: 2 sales, newest 2026-02-28 at $14
+- **CGC Pristine 10**: 14 sales, newest 2026-12-08 at $19
 
 ## 2022 Pokémon Japanese VSTAR Universe Suicune V #215/172 SAR
 `suicune-v-sar-japanese-vstar-universe-215` · checked 2026-12-07 · -
