@@ -4652,3 +4652,5 @@ muk-aquapolis-holo-h17 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the las
 muk-ex-ex-dragon-holo-96 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 138 from Alt; pop 37 grades
 muk-ex-legend-maker-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 56 from Alt; pop 23 grades
 muk-japanese-the-town-on-no-map-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 53 from Alt; pop 25 grades
+muk-japanese-the-town-on-no-map-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 20 from Alt; pop 20 grades
+muk-legendary-collection-reverse-holo-16 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 129 from Alt; pop 36 grades

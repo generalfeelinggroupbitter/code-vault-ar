@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 200352 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 200493 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19272,9 +19272,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-29 at $120
 
 ## 2001 Pokémon Japanese The Town on No Map Muk #005 Holo (Unlimited)
-`muk-japanese-the-town-on-no-map-holo-5` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`muk-japanese-the-town-on-no-map-holo-5` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/00804f29-24e9-47bf-a919-9c3c5e8252af/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $900
+- **PSA 10**: 11 sales, newest 2026-11-29 at $900
+- **PSA 9**: 2 sales, newest 2026-10-06 at $270
+- **PSA 8**: 2 sales, newest 2026-05-08 at $245
+- **PSA 7**: 1 sale, newest 2026-03-10 at $89
+- **CGC 9**: 2 sales, newest 2026-08-24 at $153
+- **CGC 7**: 2 sales, newest 2026-12-08 at $225
 
 ## 2001 Pokémon Japanese The Town on No Map Muk #005 Holo 1st Edition
 `muk-japanese-the-town-on-no-map-1st-edition-holo-5` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/3e7e7928-1332-45ff-a623-bca2028a933b/sold
@@ -25462,13 +25467,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-02-23 at $500
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Muk #16/110
-`muk-legendary-collection-reverse-holo-16` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`muk-legendary-collection-reverse-holo-16` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/236c2a86-40bb-4f5b-95f5-15fdff441125/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-14 at $2,500
-- **PSA 9**: 1 sale, newest 2026-06-18 at $805
-- **PSA 8**: 1 sale, newest 2026-10-19 at $671
-- **CGC 3**: 1 sale, newest 2026-11-30 at $132
-- **PSA 1.5**: 1 sale, newest 2026-11-16 at $201
+- **PSA 10**: 10 sales, newest 2026-11-22 at $6,300
+- **PSA 9**: 15 sales, newest 2026-11-11 at $760
+- **PSA 8**: 15 sales, newest 2026-11-26 at $499
+- **PSA 7**: 15 sales, newest 2026-11-28 at $325
+- **PSA 6**: 8 sales, newest 2026-12-08 at $209
+- **PSA 5**: 8 sales, newest 2026-12-07 at $325
+- **PSA 4**: 2 sales, newest 2026-11-01 at $126
+- **PSA 3**: 1 sale, newest 2026-10-16 at $213
+- **PSA 1**: 3 sales, newest 2026-05-10 at $195
+- **CGC 10**: 5 sales, newest 2026-11-05 at $1,626
+- **CGC 9.5**: 2 sales, newest 2026-09-15 at $450
+- **CGC 9**: 6 sales, newest 2026-09-06 at $338
+- **CGC 8.5**: 11 sales, newest 2026-11-19 at $318
+- **CGC 8**: 4 sales, newest 2026-11-19 at $268
+- **CGC 7**: 2 sales, newest 2026-11-30 at $144
+- **BGS 9**: 7 sales, newest 2026-11-22 at $405
+- **BGS 8.5**: 6 sales, newest 2026-12-06 at $399
+- **CGC 3**: 1 sale, newest 2026-11-29 at $132
+- **CGC 5**: 1 sale, newest 2026-08-22 at $115
+- **CGC 6.5**: 1 sale, newest 2026-03-14 at $141
+- **CGC 7.5**: 3 sales, newest 2026-12-06 at $420
+- **CGC Authentic**: 2 sales, newest 2026-06-10 at $150
+- **PSA 1.5**: 1 sale, newest 2026-11-15 at $201
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Mysterious Fossil #109/110
 `mysterious-fossil-legendary-collection-reverse-holo-109` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/ca2b5a9d-3ac6-4449-a4fe-97f883a01c62/sold
