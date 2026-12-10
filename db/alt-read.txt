@@ -4412,3 +4412,5 @@ lanturn-japanese-wind-from-the-sea-1st-edition-holo-45 | ONEREAD-DONE | 2026-12-
 lanturn-japanese-wind-from-the-sea-holo-45 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 26 from Alt; pop 17 grades
 lapras-ex-ex-ruby-sapphire-holo-99 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 197 from Alt; pop 47 grades
 lapras-ex-legend-maker-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 80 from Alt; pop 31 grades
+lapras-ex-legend-maker-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 87 from Alt; pop 30 grades
+lapras-japanese-southern-islands-131 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 99 from Alt; pop 33 grades

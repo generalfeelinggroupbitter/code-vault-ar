@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 185383 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 185547 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -11522,14 +11522,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $203
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Lapras #131
-`lapras-japanese-southern-islands-131` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`lapras-japanese-southern-islands-131` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/18d5c958-941d-4a1e-81ae-672e10262497/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-22 at $787
-- **PSA 9**: 4 sales, newest 2026-11-28 at $120
-- **PSA 8**: 1 sale, newest 2026-11-09 at $56
-- **CGC 3.5**: 1 sale, newest 2026-11-30 at $14
-- **CGC 5**: 1 sale, newest 2026-10-25 at $17
-- **CGC Gem Mint 10**: 1 sale, newest 2026-11-02 at $89
+- **PSA 10**: 17 sales, newest 2026-11-22 at $787
+- **PSA 9**: 17 sales, newest 2026-11-28 at $120
+- **PSA 8**: 16 sales, newest 2026-11-08 at $56
+- **PSA 7**: 2 sales, newest 2026-06-02 at $40
+- **PSA 6**: 6 sales, newest 2026-10-24 at $60
+- **PSA 5**: 1 sale, newest 2026-04-02 at $37
+- **PSA 4**: 2 sales, newest 2026-08-03 at $42
+- **CGC 10**: 10 sales, newest 2026-11-01 at $89
+- **CGC 9.5**: 4 sales, newest 2026-11-29 at $62
+- **CGC 9**: 8 sales, newest 2026-11-01 at $28
+- **CGC 8.5**: 5 sales, newest 2026-11-22 at $32
+- **CGC 8**: 3 sales, newest 2026-10-16 at $51
+- **CGC 7**: 1 sale, newest 2025-12-29 at $10
+- **BGS 9**: 1 sale, newest 2026-04-23 at $36
+- **CGC 3.5**: 1 sale, newest 2026-11-29 at $14
+- **CGC 5**: 1 sale, newest 2026-10-24 at $17
+- **CGC 6.5**: 1 sale, newest 2026-09-04 at $23
+- **CGC 7.5**: 2 sales, newest 2026-04-05 at $13
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $610
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Lickitung #108
 `lickitung-japanese-southern-islands-108` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
@@ -34176,12 +34189,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2025-12-11 at $26
 
 ## 2006 Pokémon EX Legend Maker Lapras #8 Reverse Holo
-`lapras-ex-legend-maker-reverse-holo-8` · checked 2026-12-06 · eBay, Heritage
+`lapras-ex-legend-maker-reverse-holo-8` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/836be62d-8389-42a6-91d5-145bf44cf1aa/sold
 
-- **PSA 10**: 5 sales, newest 2026-09-25 at $3,000
-- **PSA 9**: 1 sale, newest 2026-09-28 at $666
-- **PSA 8**: 2 sales, newest 2026-06-08 at $195
-- **PSA 7**: 2 sales, newest 2026-10-16 at $232
+- **PSA 10**: 15 sales, newest 2026-11-06 at $6,000
+- **PSA 9**: 12 sales, newest 2026-12-03 at $878
+- **PSA 8**: 16 sales, newest 2026-12-06 at $281
+- **PSA 7**: 8 sales, newest 2026-10-16 at $233
+- **PSA 6**: 3 sales, newest 2026-10-05 at $115
+- **PSA 4**: 1 sale, newest 2026-10-07 at $65
+- **PSA 1**: 2 sales, newest 2026-11-02 at $120
+- **CGC 10**: 9 sales, newest 2026-10-09 at $1,227
+- **CGC 9.5**: 2 sales, newest 2026-07-19 at $208
+- **CGC 9**: 8 sales, newest 2026-10-11 at $528
+- **CGC 8.5**: 5 sales, newest 2026-11-28 at $180
+- **CGC 8**: 2 sales, newest 2026-05-24 at $103
+- **CGC 7**: 1 sale, newest 2026-11-22 at $58
+- **BGS 9.5**: 1 sale, newest 2026-02-01 at $156
+- **CGC 5.5**: 1 sale, newest 2026-11-16 at $80
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $87
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $43
+- **CGC Pristine 10**: 1 sale, newest 2026-05-31 at $1,380
 
 ## 2006 Pokémon EX Legend Maker Lileep #56 Reverse Holo
 `lileep-ex-legend-maker-reverse-holo-56` · checked 2026-12-06 · eBay, Heritage
