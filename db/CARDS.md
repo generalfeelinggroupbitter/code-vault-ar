@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 193781 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 193846 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33411,9 +33411,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-27 at $54
 
 ## 2006 Pokémon EX Crystal Guardians Medicham #25 Reverse Holo
-`medicham-ex-crystal-guardians-reverse-holo-25` · checked 2026-12-08 · eBay
+`medicham-ex-crystal-guardians-reverse-holo-25` · checked 2026-12-10 · eBay, https://alt.xyz/itm/b86d1904-75ca-452b-8c15-a986a1fc2746/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-13 at $152
+- **PSA 10**: 2 sales, newest 2026-07-11 at $2,800
+- **PSA 9**: 13 sales, newest 2026-11-04 at $400
+- **PSA 8**: 12 sales, newest 2026-10-17 at $140
+- **PSA 7**: 2 sales, newest 2026-10-16 at $125
+- **PSA 1**: 1 sale, newest 2026-06-25 at $40
+- **CGC 10**: 2 sales, newest 2026-10-30 at $500
+- **CGC 9.5**: 1 sale, newest 2026-03-23 at $45
+- **CGC 9**: 6 sales, newest 2026-11-29 at $59
+- **CGC 8.5**: 1 sale, newest 2026-03-07 at $23
+- **BGS 8.5**: 1 sale, newest 2026-12-06 at $88
+- **BGS 8**: 1 sale, newest 2026-11-13 at $57
+- **CGC 6.5**: 1 sale, newest 2026-09-02 at $31
+- **CGC 7.5**: 1 sale, newest 2026-10-07 at $50
+- **CGC Authentic**: 2 sales, newest 2026-12-02 at $15
 
 ## 2006 Pokémon EX Crystal Guardians Meditite #56 Reverse Holo
 `meditite-ex-crystal-guardians-reverse-holo-56` · checked 2026-12-08 · eBay
@@ -37075,9 +37088,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-04-11 at $600
 
 ## 2007 Pokémon EX Power Keepers Mawile #17 Reverse Holo
-`mawile-ex-power-keepers-reverse-holo-17` · checked 2026-12-08 · eBay
+`mawile-ex-power-keepers-reverse-holo-17` · checked 2026-12-10 · eBay, https://alt.xyz/itm/1a28b144-c50a-4bdf-8706-b91e7b06fcee/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-24 at $850
+- **PSA 10**: 3 sales, newest 2026-11-01 at $5,160
+- **PSA 9**: 2 sales, newest 2026-03-08 at $65
+- **PSA 8**: 2 sales, newest 2026-09-06 at $33
+- **PSA 7**: 2 sales, newest 2026-07-13 at $18
+- **CGC 10**: 1 sale, newest 2026-03-02 at $44
+- **CGC 9**: 5 sales, newest 2026-10-07 at $100
+- **CGC 8.5**: 3 sales, newest 2026-11-13 at $60
+- **CGC 6**: 1 sale, newest 2026-09-27 at $16
+- **CGC 7.5**: 1 sale, newest 2026-07-05 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $480
 
 ## 2007 Pokémon EX Power Keepers Metagross ex #95 Holo
 `metagross-ex-ex-power-keepers-holo-95` · checked 2026-12-08 · Heritage, eBay, Fanatics

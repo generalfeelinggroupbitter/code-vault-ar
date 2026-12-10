@@ -4555,3 +4555,5 @@ marowak-japanese-vending-series-2-105 | ONEREAD-DONE | 2026-12-10 | replaced 10 
 marshtomp-ex-crystal-guardians-reverse-holo-38 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 62 from Alt; pop 21 grades
 mawile-ex-crystal-guardians-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 65 from Alt; pop 30 grades
 mawile-ex-crystal-guardians-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 45 from Alt; pop 27 grades
+mawile-ex-power-keepers-reverse-holo-17 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 21 from Alt; pop 20 grades
+medicham-ex-crystal-guardians-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 45 from Alt; pop 27 grades
