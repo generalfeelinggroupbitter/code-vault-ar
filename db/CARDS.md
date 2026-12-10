@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 212397 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 212518 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37076,9 +37076,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-19 at $81
 
 ## 2006 Pokémon EX Holon Phantoms Relicanth #30 Reverse Holo
-`relicanth-ex-holon-phantoms-reverse-holo-30` · checked 2026-12-07 · eBay
+`relicanth-ex-holon-phantoms-reverse-holo-30` · checked 2026-12-11 · eBay, https://alt.xyz/itm/dacf10e2-6201-4512-ba7b-46a50c401150/sold
 
-- **PSA 10**: 1 sale, newest 2026-04-25 at $1,500
+- **PSA 10**: 3 sales, newest 2026-09-05 at $4,950
+- **PSA 9**: 9 sales, newest 2026-10-06 at $275
+- **PSA 7**: 3 sales, newest 2026-11-23 at $58
+- **PSA 6**: 1 sale, newest 2026-10-28 at $125
+- **CGC 10**: 2 sales, newest 2026-05-03 at $174
+- **CGC 9**: 3 sales, newest 2026-09-30 at $75
+- **CGC 8.5**: 4 sales, newest 2026-11-11 at $60
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $22
+- **CGC Pristine 10**: 2 sales, newest 2026-07-21 at $500
 
 ## 2006 Pokémon EX Holon Phantoms Sableye #31 Reverse Holo
 `sableye-ex-holon-phantoms-reverse-holo-31` · checked 2026-12-07 · eBay
@@ -43659,11 +43667,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-11-30 at $104
 
 ## 2019 Pokémon Hidden Fates Reshiram GX #SV51/SV94 Shiny Vault Holo
-`reshiram-gx-hidden-fates-shiny-vault-sv51` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`reshiram-gx-hidden-fates-shiny-vault-sv51` · checked 2026-12-11 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/115cfa26-25f3-4a7e-b59d-0ae07a3041e7/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $177
-- **CGC 10**: 1 sale, newest 2026-10-19 at $56
-- **CGC Pristine 10**: 3 sales, newest 2026-11-21 at $98
+- **PSA 10**: 14 sales, newest 2026-12-09 at $140
+- **PSA 9**: 16 sales, newest 2026-12-10 at $52
+- **PSA 8**: 14 sales, newest 2026-12-08 at $31
+- **PSA 3**: 1 sale, newest 2026-11-18 at $25
+- **CGC 10**: 15 sales, newest 2026-11-26 at $66
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $31
+- **CGC 9**: 9 sales, newest 2026-12-05 at $43
+- **CGC 8**: 2 sales, newest 2026-09-06 at $40
+- **BGS 10**: 5 sales, newest 2026-12-04 at $318
+- **BGS 9.5**: 4 sales, newest 2026-06-10 at $76
+- **BGS 8.5**: 1 sale, newest 2026-03-23 at $70
+- **CGC 5**: 1 sale, newest 2026-04-26 at $34
+- **CGC Pristine 10**: 16 sales, newest 2026-11-21 at $98
 
 ## 2019 Pokémon Hidden Fates Scizor GX #SV72/SV94 Shiny Vault Holo
 `scizor-gx-hidden-fates-shiny-vault-sv72` · checked 2026-12-06 · eBay (3-year), Fanatics sales history

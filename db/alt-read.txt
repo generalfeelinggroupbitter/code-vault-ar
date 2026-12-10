@@ -4895,3 +4895,5 @@ regirock-ex-holon-phantoms-reverse-holo-28 | ONEREAD-DONE | 2026-12-11 | replace
 registeel-ex-ex-emerald-holo-100 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 78 from Alt; pop 32 grades
 registeel-ex-ex-hidden-legends-holo-99 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 99 from Alt; pop 37 grades
 registeel-ex-holon-phantoms-reverse-holo-29 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 47 from Alt; pop 24 grades
+relicanth-ex-holon-phantoms-reverse-holo-30 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 28 from Alt; pop 25 grades
+reshiram-gx-hidden-fates-shiny-vault-sv51 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 99 from Alt; pop 31 grades
