@@ -4889,3 +4889,5 @@ rayquaza-v-japanese-vstar-universe-holo-107 | ONEREAD-DONE | 2026-12-11 | replac
 regice-ex-ex-emerald-holo-98 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 72 from Alt; pop 32 grades
 regice-ex-ex-hidden-legends-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 100 from Alt; pop 37 grades
 regice-ex-holon-phantoms-reverse-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 54 from Alt; pop 22 grades
+regigigas-lv-x-stormfront-100-holo | ONEREAD-DONE | 2026-12-11 | replaced 60 sales of the last 12 months with 70 from Alt; pop 34 grades
+regirock-ex-ex-hidden-legends-holo-98 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 94 from Alt; pop 35 grades

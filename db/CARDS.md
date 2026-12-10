@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 212036 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 212128 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30220,13 +30220,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-06-21 at $2,336
 
 ## 2004 Pokémon EX Hidden Legends Regirock ex ex #98 Holo
-`regirock-ex-ex-hidden-legends-holo-98` · checked 2026-12-06 · Alt, Fanatics, eBay
+`regirock-ex-ex-hidden-legends-holo-98` · checked 2026-12-11 · Alt, Fanatics, eBay, https://alt.xyz/itm/397b0737-a096-4cc5-b521-6484545d2c2b/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-04 at $2,125
-- **PSA 9**: 4 sales, newest 2026-11-23 at $492
-- **PSA 8**: 1 sale, newest 2026-09-24 at $350
-- **PSA 7**: 2 sales, newest 2026-09-28 at $168
-- **PSA 1**: 1 sale, newest 2026-07-26 at $195
+- **PSA 10**: 15 sales, newest 2026-12-04 at $2,125
+- **PSA 9**: 14 sales, newest 2026-11-29 at $475
+- **PSA 8**: 16 sales, newest 2026-12-03 at $277
+- **PSA 7**: 11 sales, newest 2026-12-09 at $201
+- **PSA 6**: 5 sales, newest 2026-10-16 at $184
+- **PSA 5**: 2 sales, newest 2026-03-17 at $50
+- **PSA 3**: 1 sale, newest 2026-02-18 at $75
+- **PSA 1**: 2 sales, newest 2026-07-25 at $195
+- **CGC 10**: 8 sales, newest 2026-11-01 at $810
+- **CGC 9**: 6 sales, newest 2026-11-01 at $276
+- **CGC 8.5**: 2 sales, newest 2026-05-02 at $169
+- **CGC 8**: 1 sale, newest 2026-12-02 at $114
+- **BGS 9.5**: 2 sales, newest 2026-12-06 at $968
+- **CGC 2**: 1 sale, newest 2026-01-30 at $80
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $55
+- **CGC 6**: 1 sale, newest 2026-01-07 at $100
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $79
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $1,825
+- **PSA 8.5**: 1 sale, newest 2026-10-19 at $786
+- **SGC 6**: 1 sale, newest 2026-02-12 at $110
+- **SGC 9.5**: 3 sales, newest 2026-12-05 at $153
 
 ## 2004 Pokémon EX Hidden Legends Registeel ex ex #99 Holo
 `registeel-ex-ex-hidden-legends-holo-99` · checked 2026-12-06 · Alt, Fanatics, eBay
@@ -41640,19 +41656,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-07 at $325
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Regigigas Lv.X Holo #100
-`regigigas-lv-x-stormfront-100-holo` · checked 2026-12-08 · -
+`regigigas-lv-x-stormfront-100-holo` · checked 2026-12-11 · https://alt.xyz/itm/4bdbdc41-f409-4d67-ba9f-ca0e026efda1/sold
 
 - PSA 10: *none found*
-- **PSA 9**: 13 sales, newest 2026-11-29 at $1,495
-- **PSA 8**: 32 sales, newest 2026-12-02 at $335
-- **PSA 7**: 1 sale, newest 2026-10-18 at $300
-- **PSA 6**: 2 sales, newest 2026-09-21 at $167
-- PSA 5: *none found*
+- **PSA 9**: 15 sales, newest 2026-11-29 at $1,495
+- **PSA 8**: 14 sales, newest 2026-12-02 at $335
+- **PSA 7**: 13 sales, newest 2026-11-24 at $166
+- **PSA 6**: 8 sales, newest 2026-11-29 at $78
+- **PSA 5**: 1 sale, newest 2026-08-20 at $125
+- **PSA 1**: 2 sales, newest 2026-10-29 at $150
 - **CGC 9**: 5 sales, newest 2026-11-29 at $204
 - **CGC 8.5**: 3 sales, newest 2026-08-04 at $104
-- **CGC 8**: 2 sales, newest 2026-12-06 at $98
+- **CGC 8**: 1 sale, newest 2026-11-15 at $101
 - **BGS 8.5**: 1 sale, newest 2026-04-23 at $130
 - **BGS 8**: 1 sale, newest 2026-04-21 at $120
+- **CGC 3.5**: 1 sale, newest 2026-11-08 at $33
+- **CGC 5.5**: 1 sale, newest 2026-05-12 at $21
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $70
+- **CGC 7.5**: 1 sale, newest 2026-03-07 at $45
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $86
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Sableye #48 Reverse Holo
 `sableye-stormfront-reverse-holo-48` · checked 2026-12-08 · -
