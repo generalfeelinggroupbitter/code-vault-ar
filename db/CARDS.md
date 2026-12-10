@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190379 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190517 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40067,15 +40067,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-02 at $168
 
 ## 2019 Pokémon Hidden Fates Lycanroc GX #SV66/SV94 Shiny Vault Holo
-`lycanroc-gx-hidden-fates-shiny-vault-sv66` · checked 2026-12-06 · Fanatics sales history
+`lycanroc-gx-hidden-fates-shiny-vault-sv66` · checked 2026-12-10 · Fanatics sales history, https://alt.xyz/itm/fb2500a9-19f8-426d-a4cc-48a28c6be3a2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $75
-- **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $50
+- **PSA 10**: 14 sales, newest 2026-12-07 at $98
+- **PSA 9**: 15 sales, newest 2026-12-07 at $22
+- **PSA 8**: 3 sales, newest 2026-07-08 at $22
+- **CGC 10**: 16 sales, newest 2026-12-09 at $70
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $14
+- **CGC 9**: 4 sales, newest 2026-11-10 at $13
+- **CGC 8.5**: 4 sales, newest 2026-11-13 at $20
+- **BGS 10**: 1 sale, newest 2026-01-02 at $100
+- **CGC Pristine 10**: 9 sales, newest 2026-11-22 at $50
 
 ## 2019 Pokémon Hidden Fates Lycanroc GX #SV67/SV94 Shiny Vault Holo
-`lycanroc-gx-hidden-fates-shiny-vault-sv67` · checked 2026-12-06 · eBay (3-year)
+`lycanroc-gx-hidden-fates-shiny-vault-sv67` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/7213d440-ce1d-4d05-8385-38d1508f4e4a/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-28 at $70
+- **PSA 10**: 17 sales, newest 2026-12-08 at $110
+- **PSA 9**: 15 sales, newest 2026-12-03 at $17
+- **PSA 8**: 6 sales, newest 2026-07-08 at $16
+- **CGC 10**: 13 sales, newest 2026-12-01 at $15
+- **CGC 9.5**: 1 sale, newest 2026-11-15 at $10
+- **CGC 9**: 7 sales, newest 2026-10-28 at $24
+- **CGC 8.5**: 1 sale, newest 2026-02-10 at $9
+- **CGC 8**: 1 sale, newest 2026-07-09 at $8
+- **BGS 9.5**: 1 sale, newest 2026-11-06 at $37
+- **BGS 8.5**: 1 sale, newest 2026-04-18 at $11
+- **CGC Pristine 10**: 12 sales, newest 2026-12-05 at $125
+- **SGC 10**: 1 sale, newest 2026-08-03 at $32
 
 ## 2019 Pokémon Hidden Fates Mewtwo GX #SV59/SV94 Shiny Vault Holo
 `mewtwo-gx-hidden-fates-shiny-vault-sv59` · checked 2026-12-06 · eBay (3-year), Alt, Fanatics sales history

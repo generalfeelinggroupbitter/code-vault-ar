@@ -4488,3 +4488,5 @@ lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515 | ONERE
 lunatone-ex-legend-maker-reverse-holo-20 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 39 from Alt; pop 25 grades
 luvdisc-ex-emerald-reverse-holo-53 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 10 from Alt; pop 11 grades
 luxray-japanese-diamond-pearl-temple-of-anger-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 4 from Alt; pop 5 grades
+lycanroc-gx-hidden-fates-shiny-vault-sv66 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 67 from Alt; pop 22 grades
+lycanroc-gx-hidden-fates-shiny-vault-sv67 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 75 from Alt; pop 27 grades
