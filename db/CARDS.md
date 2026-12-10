@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 208350 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 208647 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -44527,9 +44527,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2025-12-11 at $54
 
 ## 2022 Pokémon Japanese VSTAR Universe Radiant Charizard #015 Holo
-`radiant-charizard-japanese-vstar-universe-holo-015` · checked 2026-12-07 · -
+`radiant-charizard-japanese-vstar-universe-holo-015` · checked 2026-12-11 · https://alt.xyz/itm/746ea48b-57b8-4b30-9b3c-b80ed5ff1886/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $60
+- **PSA 10**: 16 sales, newest 2026-12-09 at $56
+- **PSA 9**: 13 sales, newest 2026-11-24 at $35
+- **PSA 8**: 4 sales, newest 2026-11-08 at $20
+- **PSA 7**: 5 sales, newest 2026-08-15 at $16
+- **PSA 6**: 1 sale, newest 2026-08-19 at $19
+- **PSA 5**: 2 sales, newest 2026-02-01 at $26
+- **PSA 1**: 1 sale, newest 2026-10-11 at $24
+- **CGC 10**: 16 sales, newest 2026-12-09 at $17
+- **CGC 9.5**: 16 sales, newest 2026-12-05 at $12
+- **CGC 9**: 16 sales, newest 2026-12-01 at $18
+- **CGC 8.5**: 16 sales, newest 2026-11-23 at $19
+- **CGC 8**: 16 sales, newest 2026-11-23 at $14
+- **BGS 10**: 8 sales, newest 2026-10-08 at $200
+- **BGS 9.5**: 15 sales, newest 2026-11-22 at $33
+- **BGS 9**: 6 sales, newest 2026-11-05 at $14
+- **CGC 5**: 1 sale, newest 2026-10-22 at $20
+- **CGC 5.5**: 4 sales, newest 2026-08-02 at $6
+- **CGC 6**: 3 sales, newest 2026-10-14 at $9
+- **CGC 6.5**: 1 sale, newest 2026-08-01 at $21
+- **CGC 7.5**: 5 sales, newest 2026-07-25 at $8
+- **CGC Authentic**: 16 sales, newest 2026-11-22 at $8
+- **CGC Pristine 10**: 13 sales, newest 2026-12-07 at $45
 
 ## 2022 Pokémon Japanese VSTAR Universe Raikou V #218/172 SAR
 `raikou-v-japanese-vstar-universe-218` · checked 2026-12-07 · -
@@ -45610,9 +45631,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $50
 
 ## 2024 Pokémon Japanese Terastal Festival ex Raging Bolt ex #222 SAR
-`raging-bolt-ex-sar-japanese-terastal-festival-222` · checked 2026-12-07 · -
+`raging-bolt-ex-sar-japanese-terastal-festival-222` · checked 2026-12-11 · https://alt.xyz/itm/316a9f6e-2da5-456e-ad80-638c6f0a0b35/sold
 
-- **PSA 10**: 2 sales, newest 2026-08-19 at $86
+- **PSA 10**: 17 sales, newest 2026-12-08 at $17
+- **PSA 9**: 14 sales, newest 2026-11-30 at $20
+- **PSA 8**: 5 sales, newest 2026-08-15 at $6
+- **PSA 7**: 2 sales, newest 2026-01-08 at $15
+- **CGC 10**: 14 sales, newest 2026-12-04 at $19
+- **CGC 9.5**: 8 sales, newest 2026-10-03 at $17
+- **CGC 9**: 16 sales, newest 2026-12-02 at $10
+- **CGC 8**: 4 sales, newest 2026-11-01 at $14
+- **BGS 10**: 2 sales, newest 2026-09-08 at $100
+- **BGS 9.5**: 9 sales, newest 2026-12-04 at $12
+- **BGS 9**: 1 sale, newest 2026-06-29 at $18
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $42
 
 ## 2024 Pokémon Japanese Terastal Festival ex Roaring Moon ex #218 SAR
 `roaring-moon-ex-sar-japanese-terastal-festival-218` · checked 2026-12-07 · -

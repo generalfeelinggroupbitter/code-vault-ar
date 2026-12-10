@@ -4825,3 +4825,5 @@ pupitar-aquapolis-reverse-holo-56 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales
 pupitar-expedition-reverse-holo-90 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 29 from Alt; pop 19 grades
 quagsire-hidden-fates-shiny-vault-sv10 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 63 from Alt; pop 23 grades
 quilava-ex-unseen-forces-reverse-holo-45 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 45 from Alt; pop 26 grades
+radiant-charizard-japanese-vstar-universe-holo-015 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 194 from Alt; pop 38 grades
+raging-bolt-ex-sar-japanese-terastal-festival-222 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 105 from Alt; pop 24 grades
