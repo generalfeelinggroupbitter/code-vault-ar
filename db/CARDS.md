@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 192940 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 192959 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30371,10 +30371,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-09-27 at $20
 
 ## 2005 Pokémon EX Delta Species Makuhita #75 Reverse Holo
-`makuhita-ex-delta-species-reverse-holo-75` · checked 2026-12-06 · Fanatics
+`makuhita-ex-delta-species-reverse-holo-75` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/567fedd4-16a8-47ab-80c4-ac1e5e22ab33/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-16 at $91
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $65
+- **PSA 10**: 4 sales, newest 2026-09-04 at $1,200
+- **PSA 9**: 3 sales, newest 2026-10-03 at $278
+- **PSA 8**: 4 sales, newest 2026-10-25 at $239
+- **PSA 7**: 2 sales, newest 2026-05-16 at $50
+- **CGC 10**: 2 sales, newest 2026-09-28 at $385
+- **CGC 9**: 5 sales, newest 2026-11-15 at $91
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $65
+- **CGC Authentic**: 1 sale, newest 2026-11-22 at $23
+- **CGC Pristine 10**: 1 sale, newest 2026-08-02 at $500
 
 ## 2005 Pokémon EX Delta Species Marill #76 Reverse Holo
 `marill-ex-delta-species-reverse-holo-76` · checked 2026-12-06 · eBay
@@ -38893,10 +38900,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-06-21 at $34
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Magnezone Lv.X Holo
-`magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-08 · -
+`magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-10 · https://alt.xyz/itm/06948be6-2ffe-4a88-a09e-29daec26f397/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-15 at $1,125
-- **CGC 9**: 1 sale, newest 2026-12-06 at $38
+- **CGC 5.5**: 1 sale, newest 2026-08-23 at $12
+- **CGC 6.5**: 1 sale, newest 2026-05-13 at $15
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $8
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Mamoswine #278 1st Edition Holo
 `mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278` · checked 2026-12-08 · -
