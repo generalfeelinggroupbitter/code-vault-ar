@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 182545 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 182591 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -569,9 +569,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-07 at $15
 
 ## 1995 Pokémon Japanese Topsun Green Back Kakuna #14
-`kakuna-japanese-topsun-green-back-14` · checked 2026-12-05 · -
+`kakuna-japanese-topsun-green-back-14` · checked 2026-12-10 · https://alt.xyz/itm/45332487-5777-40b2-af8f-beb4aefdb227/sold
 
-- **PSA 10**: 1 sale, newest 2024-07-10 at $281
+- **PSA 10**: 2 sales, newest 2026-11-29 at $372
+- **PSA 9**: 4 sales, newest 2026-10-10 at $130
+- **PSA 8**: 2 sales, newest 2026-09-20 at $18
+- **PSA 7**: 5 sales, newest 2026-08-16 at $16
+- **PSA 5**: 2 sales, newest 2026-11-20 at $21
+- **PSA 3**: 1 sale, newest 2026-02-23 at $23
 
 ## 1995 Pokémon Japanese Topsun Green Back Kangaskhan #115
 `kangaskhan-japanese-topsun-green-back-115` · checked 2026-12-05 · -
@@ -29309,9 +29314,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $89
 
 ## 2005 Pokémon EX Delta Species Kakuna #46 Reverse Holo
-`kakuna-ex-delta-species-reverse-holo-46` · checked 2026-12-06 · Fanatics
+`kakuna-ex-delta-species-reverse-holo-46` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/3b80933e-f023-4615-b5e8-42cf88d38b10/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $103
+- **PSA 10**: 8 sales, newest 2026-10-25 at $3,960
+- **PSA 9**: 3 sales, newest 2026-06-21 at $98
+- **PSA 8**: 2 sales, newest 2026-07-23 at $75
+- **PSA 7**: 1 sale, newest 2026-09-06 at $26
+- **CGC 10**: 7 sales, newest 2026-09-28 at $400
+- **CGC 9.5**: 6 sales, newest 2026-11-29 at $103
+- **CGC 9**: 1 sale, newest 2025-12-21 at $22
+- **CGC 8.5**: 4 sales, newest 2026-06-14 at $53
 
 ## 2005 Pokémon EX Delta Species Kirlia #47 Reverse Holo
 `kirlia-ex-delta-species-reverse-holo-47` · checked 2026-12-06 · eBay
