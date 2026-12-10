@@ -4456,3 +4456,5 @@ light-azumarill-neo-destiny-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-10 | re
 light-dragonite-japanese-neo-destiny-holo-149 | ONEREAD-DONE | 2026-12-10 | replaced 52 sales of the last 12 months with 157 from Alt; pop 43 grades
 light-dragonite-neo-destiny-unlimited-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 172 from Alt; pop 46 grades
 light-togetic-japanese-neo-destiny-holo-176 | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 122 from Alt; pop 37 grades
+lileep-ex-legend-maker-reverse-holo-56 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 47 from Alt; pop 21 grades
+lillie-s-clefairy-ex-sar-japanese-battle-partners-126 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 102 from Alt; pop 25 grades
