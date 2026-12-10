@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228920 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228998 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24532,9 +24532,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-12-08 at $141
 
 ## 2002 Pokémon Expedition Reverse Holo Tauros #133/165
-`tauros-expedition-reverse-holo-133` · checked 2026-12-04 · Fanatics
+`tauros-expedition-reverse-holo-133` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/11bdc767-43df-4f58-8883-3cc43e2c60a7/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $60
+- **PSA 9**: 8 sales, newest 2026-11-18 at $351
+- **PSA 8**: 6 sales, newest 2026-10-25 at $287
+- **PSA 7**: 1 sale, newest 2026-09-16 at $70
+- **PSA 4**: 2 sales, newest 2026-11-01 at $41
+- **PSA 1**: 3 sales, newest 2026-09-11 at $120
+- **CGC 10**: 4 sales, newest 2026-11-08 at $405
+- **CGC 9**: 2 sales, newest 2026-09-27 at $199
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $60
+- **CGC 8**: 1 sale, newest 2026-03-08 at $47
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $22
 
 ## 2002 Pokémon Expedition Reverse Holo Venusaur #67/165
 `venusaur-expedition-reverse-holo-67` · checked 2026-12-04 · Fanatics, Goldin
@@ -38179,9 +38188,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-12-07 at $130
 
 ## 2006 Pokémon EX Crystal Guardians Tauros #12 Reverse Holo
-`tauros-ex-crystal-guardians-reverse-holo-12` · checked 2026-12-08 · eBay
+`tauros-ex-crystal-guardians-reverse-holo-12` · checked 2026-12-11 · eBay, https://alt.xyz/itm/73a20162-9fc6-40ff-a6dd-d724beccf978/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-10-07 at $65
+- **PSA 10**: 1 sale, newest 2026-10-26 at $10,201
+- **PSA 9**: 15 sales, newest 2026-10-24 at $449
+- **PSA 8**: 10 sales, newest 2026-10-05 at $110
+- **PSA 7**: 3 sales, newest 2026-11-29 at $66
+- **PSA 6**: 3 sales, newest 2026-10-13 at $63
+- **PSA 5**: 1 sale, newest 2026-04-18 at $17
+- **CGC 10**: 3 sales, newest 2026-10-29 at $414
+- **CGC 9**: 5 sales, newest 2026-09-30 at $100
+- **CGC 8.5**: 3 sales, newest 2026-10-19 at $100
+- **CGC 8**: 2 sales, newest 2026-10-01 at $40
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $40
 
 ## 2006 Pokémon EX Crystal Guardians Torchic #65 Reverse Holo
 `torchic-ex-crystal-guardians-reverse-holo-65` · checked 2026-12-08 · eBay, Fanatics

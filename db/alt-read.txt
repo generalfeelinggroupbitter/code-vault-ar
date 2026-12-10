@@ -5154,3 +5154,5 @@ tangela-japanese-topsun-green-back-114 | ONEREAD-DONE | 2026-12-11 | replaced 1 
 tangela-japanese-vending-series-2-114 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 63 from Alt; pop 22 grades
 tangrowth-great-encounters-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 50 from Alt; pop 20 grades
 tapu-bulu-gx-hidden-fates-shiny-vault-sv91 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 48 from Alt; pop 22 grades
+tauros-ex-crystal-guardians-reverse-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 47 from Alt; pop 23 grades
+tauros-expedition-reverse-holo-133 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 24 grades
