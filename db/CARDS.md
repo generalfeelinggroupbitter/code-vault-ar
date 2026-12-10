@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207334 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207428 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7768,12 +7768,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-24 at $53
 
 ## 1998 Pokémon Japanese Vending Series 3 Ponyta #077
-`ponyta-japanese-vending-series-3-77` · checked 2026-12-04 · Fanatics, Goldin, eBay
+`ponyta-japanese-vending-series-3-77` · checked 2026-12-10 · Fanatics, Goldin, eBay, https://alt.xyz/itm/124efb08-ad8f-45f6-9283-effb9d02ecc9/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-16 at $252
-- **PSA 9**: 1 sale, newest 2023-02-17 at $18
-- **CGC 10**: 1 sale, newest 2026-11-09 at $94
-- **CGC 9**: 1 sale, newest 2026-10-21 at $49
+- **PSA 10**: 17 sales, newest 2026-12-04 at $295
+- **PSA 9**: 17 sales, newest 2026-11-08 at $89
+- **PSA 8**: 5 sales, newest 2026-10-13 at $60
+- **PSA 7**: 6 sales, newest 2026-11-26 at $40
+- **PSA 6**: 3 sales, newest 2026-10-28 at $28
+- **PSA 2**: 1 sale, newest 2026-10-27 at $41
+- **CGC 10**: 15 sales, newest 2026-11-08 at $94
+- **CGC 9.5**: 1 sale, newest 2026-03-26 at $29
+- **CGC 9**: 10 sales, newest 2026-10-28 at $67
+- **CGC 8.5**: 1 sale, newest 2026-08-16 at $24
+- **CGC 8**: 2 sales, newest 2026-09-11 at $29
+- **CGC 7**: 1 sale, newest 2026-11-07 at $28
+- **CGC 4.5**: 1 sale, newest 2026-11-30 at $21
+- **CGC 5**: 1 sale, newest 2026-08-02 at $7
+- **CGC 5.5**: 1 sale, newest 2026-12-01 at $30
+- **CGC Authentic**: 5 sales, newest 2026-08-02 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-09-30 at $300
 
 ## 1998 Pokémon Japanese Vending Series 3 Prize Battle (Extra Rule)
 `prize-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-05 · eBay
@@ -39156,9 +39169,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-18 at $250
 
 ## 2007 Pokémon EX Power Keepers Poochyena #58 Reverse Holo
-`poochyena-ex-power-keepers-reverse-holo-58` · checked 2026-12-08 · eBay
+`poochyena-ex-power-keepers-reverse-holo-58` · checked 2026-12-10 · eBay, https://alt.xyz/itm/e11837f4-e738-4e6c-99b9-9f5b4100271c/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-04 at $810
+- **PSA 10**: 4 sales, newest 2026-11-01 at $5,640
+- **PSA 9**: 3 sales, newest 2026-09-03 at $119
+- **PSA 8**: 3 sales, newest 2026-09-29 at $80
+- **CGC 10**: 3 sales, newest 2026-07-15 at $120
+- **CGC 9**: 4 sales, newest 2026-12-02 at $58
+- **CGC 4.5**: 1 sale, newest 2026-09-20 at $11
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $28
 
 ## 2007 Pokémon EX Power Keepers Psychic Energy #107 Holo
 `psychic-energy-ex-power-keepers-holo-107` · checked 2026-12-08 · eBay

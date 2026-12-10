@@ -4801,3 +4801,5 @@ poliwrath-japanese-vending-series-1-62 | ONEREAD-DONE | 2026-12-10 | replaced 15
 poliwrath-neo-discovery-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 96 from Alt; pop 32 grades
 poliwrath-skyridge-holo-h24 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 98 from Alt; pop 36 grades
 ponyta-ex-delta-species-reverse-holo-78 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 29 from Alt; pop 23 grades
+ponyta-japanese-vending-series-3-77 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 87 from Alt; pop 27 grades
+poochyena-ex-power-keepers-reverse-holo-58 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 19 from Alt; pop 14 grades
