@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 224206 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 224242 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -816,9 +816,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-11-15 at $19
 
 ## 1995 Pokémon Japanese Topsun Green Back Snorlax #143
-`snorlax-japanese-topsun-green-back-143` · checked 2026-12-05 · -
+`snorlax-japanese-topsun-green-back-143` · checked 2026-12-11 · https://alt.xyz/itm/78147ae1-a394-45d4-b071-0dd75b04864e/sold
 
-- **PSA 6**: 1 sale, newest 2026-11-30 at $79
+- **PSA 10**: 3 sales, newest 2026-12-04 at $5,500
+- **PSA 9**: 4 sales, newest 2026-03-22 at $138
+- **PSA 8**: 4 sales, newest 2026-10-04 at $348
+- **PSA 7**: 2 sales, newest 2026-10-06 at $400
+- **PSA 6**: 4 sales, newest 2026-11-29 at $79
+- **PSA 4**: 1 sale, newest 2026-09-10 at $90
+- **CGC 10**: 1 sale, newest 2026-01-08 at $1,000
+- **CGC 5**: 1 sale, newest 2026-11-27 at $105
+- **CGC 6.5**: 1 sale, newest 2026-11-13 at $115
 
 ## 1995 Pokémon Japanese Topsun Green Back Squirtle #7
 `squirtle-japanese-topsun-green-back-7` · checked 2026-12-05 · -
@@ -7019,18 +7027,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-20 at $650
 
 ## 1998 Pokémon Japanese Vending Series 1 Snorlax #143
-`snorlax-japanese-vending-series-1-143` · checked 2026-12-04 · Fanatics, Goldin, Heritage, eBay, eBay (3-year)
+`snorlax-japanese-vending-series-1-143` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, eBay (3-year), https://alt.xyz/itm/24f74c03-6a4d-4e0e-a3b0-42505d495667/sold
 
-- **PSA 10**: 38 sales, newest 2026-12-02 at $7,250
-- **PSA 9**: 39 sales, newest 2026-12-02 at $1,400
-- **PSA 8**: 9 sales, newest 2026-11-21 at $1,050
-- **PSA 7**: 1 sale, newest 2026-04-10 at $365
-- **PSA 6**: 2 sales, newest 2026-03-07 at $282
-- **CGC 10**: 5 sales, newest 2026-11-02 at $1,740
-- **CGC 9**: 2 sales, newest 2026-10-10 at $1,200
-- **CGC 8**: 1 sale, newest 2026-05-05 at $400
+- **PSA 10**: 15 sales, newest 2026-12-02 at $7,250
+- **PSA 9**: 17 sales, newest 2026-12-02 at $1,400
+- **PSA 8**: 16 sales, newest 2026-12-06 at $810
+- **PSA 7**: 16 sales, newest 2026-11-23 at $530
+- **PSA 6**: 16 sales, newest 2026-11-19 at $447
+- **PSA 5**: 6 sales, newest 2026-09-22 at $350
+- **PSA 4**: 9 sales, newest 2026-12-09 at $290
+- **PSA 3**: 4 sales, newest 2026-11-30 at $214
+- **PSA 2**: 2 sales, newest 2026-08-22 at $250
+- **PSA 1**: 16 sales, newest 2026-11-18 at $248
 - **BGS 10 Pristine**: 1 sale, newest 2025-01-25 at $355
-- **CGC Pristine 10**: 4 sales, newest 2026-08-02 at $5,990
 
 ## 1998 Pokémon Japanese Vending Series 1 Squirtle #007
 `squirtle-japanese-vending-series-1-7` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
