@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 227726 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 227850 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35384,18 +35384,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-09-11 at $24
 
 ## 2005 Pokémon EX Emerald Swampert #11 Holo
-`swampert-ex-emerald-holo-11` · checked 2026-12-08 · eBay
+`swampert-ex-emerald-holo-11` · checked 2026-12-11 · eBay, https://alt.xyz/itm/1a179ea7-3d6c-4512-9c82-353e9c0c73a6/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-14 at $2,375
-- **PSA 9**: 2 sales, newest 2026-05-22 at $399
-- **PSA 8**: 1 sale, newest 2025-09-25 at $69
-- **BGS 8.5**: 1 sale, newest 2026-11-30 at $74
+- **PSA 10**: 14 sales, newest 2026-11-22 at $4,200
+- **PSA 9**: 17 sales, newest 2026-12-06 at $390
+- **PSA 8**: 16 sales, newest 2026-12-06 at $73
+- **PSA 7**: 5 sales, newest 2026-11-21 at $50
+- **PSA 6**: 1 sale, newest 2026-09-19 at $73
+- **PSA 5**: 2 sales, newest 2026-05-04 at $50
+- **PSA 1**: 1 sale, newest 2026-10-17 at $130
+- **CGC 10**: 5 sales, newest 2026-10-03 at $650
+- **CGC 9.5**: 1 sale, newest 2026-03-24 at $125
+- **CGC 9**: 12 sales, newest 2026-10-21 at $220
+- **CGC 8.5**: 6 sales, newest 2026-11-29 at $69
+- **CGC 8**: 2 sales, newest 2026-11-29 at $64
+- **BGS 8.5**: 3 sales, newest 2026-11-29 at $74
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $29
+- **CGC Pristine 10**: 3 sales, newest 2026-09-22 at $1,749
 
 ## 2005 Pokémon EX Emerald Swampert #11 Reverse Holo
-`swampert-ex-emerald-reverse-holo-11` · checked 2026-12-08 · eBay
+`swampert-ex-emerald-reverse-holo-11` · checked 2026-12-11 · eBay, https://alt.xyz/itm/3bb02c60-9105-4950-8246-5abbecbbe57d/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-03 at $930
-- **PSA 8**: 1 sale, newest 2026-01-17 at $138
+- **PSA 10**: 1 sale, newest 2026-11-19 at $17,412
+- **PSA 9**: 7 sales, newest 2026-12-03 at $930
+- **PSA 8**: 16 sales, newest 2026-11-26 at $1,500
+- **PSA 7**: 3 sales, newest 2026-12-04 at $350
+- **PSA 4**: 2 sales, newest 2026-12-04 at $180
+- **PSA 1**: 1 sale, newest 2026-04-15 at $130
+- **CGC 10**: 4 sales, newest 2026-11-16 at $1,400
+- **CGC 9.5**: 2 sales, newest 2026-10-19 at $750
+- **CGC 9**: 4 sales, newest 2026-10-04 at $499
+- **CGC 8.5**: 2 sales, newest 2026-01-17 at $110
+- **BGS 9**: 1 sale, newest 2026-06-22 at $457
 
 ## 2005 Pokémon EX Emerald Zigzagoon #74 Reverse Holo
 `zigzagoon-ex-emerald-reverse-holo-74` · checked 2026-12-08 · eBay
