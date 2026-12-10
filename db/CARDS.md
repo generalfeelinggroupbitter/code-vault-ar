@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 219510 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 219566 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19383,16 +19383,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-03 at $1,150
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Celebi #251 Holo
-`shining-celebi-japanese-neo-destiny-holo-251` · checked 2026-12-05 · -
+`shining-celebi-japanese-neo-destiny-holo-251` · checked 2026-12-11 · https://alt.xyz/itm/8d1be954-85da-4f41-89d4-7454c739675c/sold
 
 - **PSA 10**: 3 sales, newest 2025-10-31 at $5,244
-- **PSA 9**: 6 sales, newest 2026-02-16 at $1,581
-- **PSA 8**: 5 sales, newest 2026-09-10 at $1,400
+- **PSA 9**: 5 sales, newest 2025-09-23 at $1,550
+- **PSA 8**: 4 sales, newest 2025-04-07 at $444
 - **PSA 7**: 2 sales, newest 2025-07-14 at $475
-- **PSA 6**: 2 sales, newest 2026-03-02 at $658
+- **PSA 6**: 1 sale, newest 2023-01-23 at $222
 - **CGC 9.5**: 1 sale, newest 2022-12-26 at $1,530
-- **CGC 8.5**: 2 sales, newest 2026-06-01 at $1,290
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $960
+- **CGC 9**: 2 sales, newest 2026-11-10 at $2,000
+- **CGC 8.5**: 3 sales, newest 2026-11-13 at $1,500
+- **CGC 8**: 1 sale, newest 2026-12-02 at $831
+- **CGC 6**: 1 sale, newest 2026-10-30 at $790
+- **CGC 7.5**: 2 sales, newest 2026-11-22 at $960
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Shining Charizard #6 Holo
 `shining-charizard-japanese-neo-destiny-holo-6` · checked 2026-12-07 · -
@@ -39309,10 +39312,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $243
 
 ## 2006 Pokémon EX Legend Maker Shiftry #12 Reverse Holo
-`shiftry-ex-legend-maker-reverse-holo-12` · checked 2026-12-06 · eBay, Heritage
+`shiftry-ex-legend-maker-reverse-holo-12` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/a1359f2b-af99-475e-b1ae-c992931a2bd2/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-06 at $750
-- **PSA 9**: 1 sale, newest 2026-09-21 at $190
+- **PSA 10**: 5 sales, newest 2026-07-23 at $2,000
+- **PSA 9**: 16 sales, newest 2026-11-30 at $271
+- **PSA 8**: 16 sales, newest 2026-11-05 at $265
+- **PSA 7**: 2 sales, newest 2026-03-18 at $40
+- **PSA 6**: 1 sale, newest 2026-05-07 at $41
+- **PSA 5**: 1 sale, newest 2026-05-17 at $24
+- **PSA 1**: 1 sale, newest 2026-10-15 at $100
+- **CGC 10**: 4 sales, newest 2026-11-04 at $413
+- **CGC 9.5**: 2 sales, newest 2026-06-11 at $115
+- **CGC 9**: 3 sales, newest 2026-10-11 at $120
+- **CGC 8.5**: 2 sales, newest 2026-08-09 at $31
+- **BGS 8.5**: 1 sale, newest 2026-08-26 at $24
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $17
 
 ## 2006 Pokémon EX Legend Maker Skitty #64 Reverse Holo
 `skitty-ex-legend-maker-reverse-holo-64` · checked 2026-12-06 · eBay, Fanatics, Heritage
