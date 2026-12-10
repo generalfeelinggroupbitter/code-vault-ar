@@ -4452,3 +4452,5 @@ lickitung-japanese-vending-series-1-108 | ONEREAD-DONE | 2026-12-10 | replaced 6
 light-arcanine-japanese-neo-destiny-holo-59 | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 141 from Alt; pop 44 grades
 light-arcanine-neo-destiny-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 101 from Alt; pop 33 grades
 light-azumarill-japanese-neo-destiny-holo-184 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 106 from Alt; pop 33 grades
+light-azumarill-neo-destiny-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 70 from Alt; pop 23 grades
+light-dragonite-japanese-neo-destiny-holo-149 | ONEREAD-DONE | 2026-12-10 | replaced 52 sales of the last 12 months with 157 from Alt; pop 43 grades
