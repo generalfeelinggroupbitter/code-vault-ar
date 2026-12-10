@@ -4406,3 +4406,5 @@ lairon-ex-legend-maker-reverse-holo-38 | ONEREAD-DONE | 2026-12-10 | replaced 3 
 lance-s-charizard-japanese-vs-series-1st-edition-holo-97 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 119 from Alt; pop 40 grades
 lanturn-aquapolis-holo-h15 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 82 from Alt; pop 32 grades
 lanturn-ex-legend-maker-reverse-holo-19 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 27 from Alt; pop 25 grades
+lanturn-ex-power-keepers-reverse-holo-15 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 24 from Alt; pop 23 grades
+lanturn-ex-unseen-forces-reverse-holo-40 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 42 from Alt; pop 20 grades

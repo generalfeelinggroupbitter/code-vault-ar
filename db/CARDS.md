@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 184994 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 185057 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31105,10 +31105,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-06-16 at $375
 
 ## 2005 Pokémon EX Unseen Forces Lanturn #40 Reverse Holo
-`lanturn-ex-unseen-forces-reverse-holo-40` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`lanturn-ex-unseen-forces-reverse-holo-40` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/588222dc-7dd4-4718-b2f0-7152e95fcb1e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $5,500
-- **PSA 7**: 1 sale, newest 2026-11-30 at $86
+- **PSA 10**: 7 sales, newest 2026-11-12 at $4,039
+- **PSA 9**: 8 sales, newest 2026-11-08 at $485
+- **PSA 8**: 9 sales, newest 2026-11-15 at $105
+- **PSA 7**: 3 sales, newest 2026-11-29 at $86
+- **PSA 6**: 1 sale, newest 2026-09-06 at $37
+- **PSA 1**: 1 sale, newest 2026-10-05 at $115
+- **CGC 10**: 8 sales, newest 2026-10-03 at $270
+- **CGC 9**: 3 sales, newest 2026-10-18 at $125
+- **CGC 8.5**: 1 sale, newest 2025-12-18 at $25
+- **CGC 8**: 1 sale, newest 2026-10-07 at $41
 
 ## 2005 Pokémon EX Unseen Forces Larvitar #61 Reverse Holo
 `larvitar-ex-unseen-forces-reverse-holo-61` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -35746,9 +35754,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-10-26 at $101
 
 ## 2007 Pokémon EX Power Keepers Lanturn #15 Reverse Holo
-`lanturn-ex-power-keepers-reverse-holo-15` · checked 2026-12-08 · eBay
+`lanturn-ex-power-keepers-reverse-holo-15` · checked 2026-12-10 · eBay, https://alt.xyz/itm/3be5e6a1-2578-4b9b-9ae2-78ce0d3b5798/sold
 
-- **PSA 10**: 2 sales, newest 2025-05-26 at $120
+- **PSA 10**: 4 sales, newest 2026-10-08 at $6,737
+- **PSA 9**: 3 sales, newest 2026-09-07 at $100
+- **PSA 8**: 5 sales, newest 2026-10-03 at $60
+- **PSA 7**: 2 sales, newest 2026-10-17 at $95
+- **PSA 6**: 1 sale, newest 2026-02-22 at $29
+- **CGC 10**: 2 sales, newest 2026-11-15 at $150
+- **CGC 9**: 4 sales, newest 2026-10-26 at $81
+- **CGC 8.5**: 1 sale, newest 2026-10-22 at $65
+- **CGC 8**: 1 sale, newest 2026-03-18 at $20
+- **CGC 6.5**: 1 sale, newest 2026-09-27 at $19
+- **CGC 7.5**: 1 sale, newest 2026-10-17 at $59
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $12
 
 ## 2007 Pokémon EX Power Keepers Machamp #11 Holo
 `machamp-ex-power-keepers-holo-11` · checked 2026-12-08 · Alt, Fanatics
