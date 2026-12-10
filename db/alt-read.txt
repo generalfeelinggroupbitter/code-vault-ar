@@ -5079,3 +5079,5 @@ spoink-ex-emerald-reverse-holo-66 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales
 sprigatito-ex-sv-black-star-promo-087-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 97 from Alt; pop 22 grades
 squirtle-ex-crystal-guardians-reverse-holo-63 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 117 from Alt; pop 37 grades
 squirtle-ex-crystal-guardians-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 84 from Alt; pop 33 grades
+squirtle-ex-firered-leafgreen-reverse-holo-82 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 1 from Alt
+squirtle-expedition-reverse-holo-131 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 64 from Alt; pop 31 grades

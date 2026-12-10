@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 225307 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 225369 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24281,11 +24281,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-26 at $143
 
 ## 2002 Pokémon Expedition Reverse Holo Squirtle #131/165
-`squirtle-expedition-reverse-holo-131` · checked 2026-12-04 · Fanatics, Goldin
+`squirtle-expedition-reverse-holo-131` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/c3407303-e1eb-4e5f-b3d1-c2252f7c8fdb/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,020
-- **PSA 8**: 1 sale, newest 2024-01-12 at $40
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $1,110
+- **PSA 10**: 3 sales, newest 2026-10-25 at $25,200
+- **PSA 9**: 6 sales, newest 2026-11-29 at $1,524
+- **PSA 8**: 16 sales, newest 2026-12-10 at $599
+- **PSA 7**: 14 sales, newest 2026-12-07 at $520
+- **PSA 6**: 3 sales, newest 2026-10-03 at $365
+- **PSA 5**: 1 sale, newest 2026-03-31 at $92
+- **PSA 1**: 2 sales, newest 2026-10-28 at $500
+- **CGC 10**: 2 sales, newest 2026-11-01 at $4,560
+- **CGC 9.5**: 2 sales, newest 2026-11-29 at $1,110
+- **CGC 9**: 3 sales, newest 2026-11-19 at $560
+- **CGC 8.5**: 2 sales, newest 2026-11-26 at $450
+- **CGC 8**: 3 sales, newest 2026-12-02 at $699
+- **CGC 7**: 1 sale, newest 2026-10-20 at $499
+- **BGS 9**: 1 sale, newest 2026-02-07 at $152
+- **CGC 2.5**: 2 sales, newest 2026-11-07 at $150
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $138
+- **CGC 7.5**: 1 sale, newest 2026-09-28 at $449
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $10,800
+- **Factory Sealed**: 1 sale, newest 2026-12-08 at $141
 
 ## 2002 Pokémon Expedition Reverse Holo Tauros #133/165
 `tauros-expedition-reverse-holo-133` · checked 2026-12-04 · Fanatics
@@ -30767,9 +30783,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $3,500
 
 ## 2004 Pokémon EX FireRed & LeafGreen Squirtle #82 Reverse Holo
-`squirtle-ex-firered-leafgreen-reverse-holo-82` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
+`squirtle-ex-firered-leafgreen-reverse-holo-82` · checked 2026-12-11 · Fanatics, eBay, Alt, Goldin, Heritage, https://alt.xyz/itm/4dc10b66-c73e-407b-a190-597822c30670/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-26 at $2,520
+- **BGS 8.5**: 1 sale, newest 2026-11-24 at $338
 
 ## 2004 Pokémon EX FireRed & LeafGreen Squirtle #83 Reverse Holo
 `squirtle-ex-firered-leafgreen-reverse-holo-83` · checked 2026-12-08 · eBay, Fanatics, Alt, Goldin, Heritage

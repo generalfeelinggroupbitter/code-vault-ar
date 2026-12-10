@@ -10,10 +10,10 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 2520,
-   "v": "Fanatics Collect"
+   "d": "2026-11-24",
+   "g": "BGS 8.5",
+   "usd": 338,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "not": [
@@ -37,9 +37,10 @@
   "eBay",
   "Alt",
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "https://alt.xyz/itm/4dc10b66-c73e-407b-a190-597822c30670/sold"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-11",
  "noSales": [],
  "pop": [
   [
