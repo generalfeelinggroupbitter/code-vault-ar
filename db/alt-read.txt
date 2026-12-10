@@ -5037,3 +5037,5 @@ slowbro-japanese-topsun-blue-back-80 | ONEREAD-DONE | 2026-12-11 | replaced 0 sa
 slowbro-japanese-topsun-green-back-80 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 18 from Alt; pop 9 grades
 slowbro-japanese-vending-series-3-80 | ONEREAD-DONE | 2026-12-11 | replaced 36 sales of the last 12 months with 49 from Alt; pop 11 grades
 slowbro-japanese-wind-from-the-sea-1st-edition-32 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 23 from Alt; pop 15 grades
+slowbro-japanese-wind-from-the-sea-32 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 6 from Alt; pop 14 grades
+slowking-aquapolis-holo-h22 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 112 from Alt; pop 38 grades

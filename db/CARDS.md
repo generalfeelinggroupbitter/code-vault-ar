@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 222960 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 223070 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22449,12 +22449,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $6,304
 
 ## 2002 Pokémon Aquapolis Holo Slowking #H22/165
-`slowking-aquapolis-holo-h22` · checked 2026-12-04 · Fanatics, Goldin
+`slowking-aquapolis-holo-h22` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/8a1a570a-187c-4598-bdc2-4d6c85016a7f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $22,265
-- **PSA 8**: 3 sales, newest 2026-09-10 at $977
-- **PSA 7**: 1 sale, newest 2026-11-30 at $780
-- **PSA 6**: 1 sale, newest 2026-11-30 at $396
+- **PSA 10**: 14 sales, newest 2026-11-29 at $22,265
+- **PSA 9**: 11 sales, newest 2026-12-09 at $2,351
+- **PSA 8**: 15 sales, newest 2026-12-07 at $1,800
+- **PSA 7**: 13 sales, newest 2026-11-29 at $780
+- **PSA 6**: 10 sales, newest 2026-12-03 at $462
+- **PSA 5**: 6 sales, newest 2026-10-05 at $350
+- **PSA 4**: 3 sales, newest 2026-11-16 at $395
+- **PSA 3**: 1 sale, newest 2026-11-23 at $235
+- **PSA 1**: 6 sales, newest 2026-12-02 at $250
+- **CGC 10**: 6 sales, newest 2026-11-15 at $4,550
+- **CGC 9**: 3 sales, newest 2026-10-18 at $2,100
+- **CGC 8.5**: 1 sale, newest 2026-11-04 at $927
+- **CGC 8**: 1 sale, newest 2026-10-11 at $1,250
+- **CGC 7**: 1 sale, newest 2026-10-04 at $504
+- **BGS 9.5**: 6 sales, newest 2026-11-08 at $2,370
+- **BGS 9**: 5 sales, newest 2026-11-08 at $960
+- **BGS 8.5**: 4 sales, newest 2026-09-11 at $784
+- **BGS 8**: 1 sale, newest 2025-12-16 at $179
+- **CGC 6**: 1 sale, newest 2026-10-25 at $312
+- **CGC 6.5**: 1 sale, newest 2026-11-18 at $400
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $1,290
+- **PSA 8.5**: 1 sale, newest 2026-03-10 at $524
 
 ## 2002 Pokémon Aquapolis Holo Steelix #H23/165
 `steelix-aquapolis-holo-h23` · checked 2026-12-04 · Fanatics, Goldin
@@ -25381,9 +25399,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-12-19 at $300
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowbro #032 (Unlimited)
-`slowbro-japanese-wind-from-the-sea-32` · checked 2026-12-04 · eBay (3-year)
+`slowbro-japanese-wind-from-the-sea-32` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/1d0bca3f-b240-4d90-9a84-8abb865fb6ab/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-08 at $1,200
+- **PSA 9**: 3 sales, newest 2026-08-15 at $218
+- **PSA 8**: 1 sale, newest 2026-10-13 at $200
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowbro #032 1st Edition
 `slowbro-japanese-wind-from-the-sea-1st-edition-32` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/1bbc9a34-5bf0-4d4f-8113-24e98856ea7f/sold

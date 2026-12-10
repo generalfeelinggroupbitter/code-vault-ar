@@ -24,22 +24,47 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-08",
-   "g": "PSA 10",
-   "usd": 1200.0,
-   "v": "eBay (buy now)"
+   "d": "2026-10-13",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-05-09",
+   "d": "2026-10-08",
    "g": "PSA 10",
-   "usd": 1250.0,
-   "v": "eBay (buy now)"
+   "usd": 1200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 9",
+   "usd": 218,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-23",
+   "g": "PSA 9",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-02",
+   "g": "PSA 9",
+   "usd": 208,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-26",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "noSales": [],
  "note": "Japanese Wind from the Sea (e-Card), card 032/087. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/1d0bca3f-b240-4d90-9a84-8abb865fb6ab/sold"
  ],
  "searched": [
   "eBay",
@@ -47,7 +72,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-11",
  "why": "set",
  "story": [
   [
@@ -61,7 +86,19 @@
  ],
  "pop": [
   [
-   "PSA 3",
+   "PSA 10",
+   17
+  ],
+  [
+   "PSA 9",
+   13
+  ],
+  [
+   "PSA 8",
+   10
+  ],
+  [
+   "PSA 6",
    1
   ],
   [
@@ -69,20 +106,40 @@
    1
   ],
   [
-   "PSA 6",
+   "PSA 3",
    1
   ],
   [
-   "PSA 8",
-   10
+   "BGS 9",
+   1
   ],
   [
-   "PSA 9",
-   13
+   "CGC 9.5",
+   1
   ],
   [
-   "PSA 10",
-   17
+   "CGC 9",
+   3
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 4",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   1
   ]
  ]
 }
