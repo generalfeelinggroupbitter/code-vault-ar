@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 186479 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 186595 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33364,16 +33364,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $5,640
 
 ## 2006 Pokémon EX Holon Phantoms Latias #11 Reverse Holo
-`latias-ex-holon-phantoms-reverse-holo-11` · checked 2026-12-07 · Fanatics, eBay
+`latias-ex-holon-phantoms-reverse-holo-11` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/9e7a74a6-39cb-450c-b7d0-144bb13affb7/sold
 
-- **PSA 10**: 1 sale, newest 2025-10-27 at $6,550
-- **PSA 9**: 1 sale, newest 2026-02-05 at $660
-- **CGC 9**: 1 sale, newest 2026-11-23 at $372
+- **PSA 10**: 2 sales, newest 2026-10-04 at $60,000
+- **PSA 9**: 15 sales, newest 2026-12-05 at $1,500
+- **PSA 8**: 11 sales, newest 2026-10-09 at $860
+- **PSA 7**: 14 sales, newest 2026-12-07 at $365
+- **PSA 6**: 7 sales, newest 2026-11-22 at $320
+- **PSA 5**: 2 sales, newest 2026-11-20 at $170
+- **PSA 4**: 2 sales, newest 2026-05-03 at $80
+- **PSA 3**: 1 sale, newest 2026-10-11 at $200
+- **PSA 1**: 3 sales, newest 2026-06-07 at $86
+- **CGC 10**: 4 sales, newest 2026-11-09 at $2,125
+- **CGC 9**: 9 sales, newest 2026-11-22 at $372
+- **CGC 8.5**: 5 sales, newest 2026-09-29 at $399
+- **CGC 8**: 1 sale, newest 2026-11-28 at $490
+- **BGS 9.5**: 1 sale, newest 2026-06-18 at $1,171
+- **BGS 9**: 1 sale, newest 2026-05-31 at $490
+- **BGS 8.5**: 1 sale, newest 2026-12-08 at $350
+- **BGS 6**: 1 sale, newest 2026-01-29 at $62
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $70
+- **CGC Pristine 10**: 1 sale, newest 2026-05-21 at $10,009
+- **PSA 8.5**: 1 sale, newest 2026-01-10 at $293
 
 ## 2006 Pokémon EX Holon Phantoms Latias #21 Holo
-`latias-ex-holon-phantoms-holo-21` · checked 2026-12-06 · eBay
+`latias-ex-holon-phantoms-holo-21` · checked 2026-12-10 · eBay, https://alt.xyz/itm/dab1444f-7b85-4ef8-8b78-63c85764324b/sold
 
-- **PSA 9**: 1 sale, newest 2025-12-14 at $155
+- **PSA 10**: 2 sales, newest 2026-10-11 at $28,200
+- **PSA 9**: 9 sales, newest 2026-11-21 at $255
+- **PSA 8**: 8 sales, newest 2026-10-05 at $350
+- **PSA 7**: 4 sales, newest 2026-10-19 at $195
+- **PSA 6**: 3 sales, newest 2026-08-27 at $55
+- **PSA 5**: 1 sale, newest 2026-11-17 at $60
+- **PSA 4**: 1 sale, newest 2026-10-15 at $66
+- **PSA 3**: 1 sale, newest 2026-10-25 at $49
+- **CGC 8.5**: 3 sales, newest 2026-11-12 at $355
+- **CGC 5**: 1 sale, newest 2026-11-11 at $27
+- **CGC 6**: 2 sales, newest 2026-10-21 at $59
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $72
+- **PSA 8.5**: 1 sale, newest 2026-06-28 at $208
 
 ## 2006 Pokémon EX Holon Phantoms Latias #21 Reverse Holo
 `latias-ex-holon-phantoms-reverse-holo-21` · checked 2026-12-07 · eBay
