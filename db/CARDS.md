@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 216968 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 217088 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7440,13 +7440,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10 Black Label**: 1 sale, newest 2025-05-04 at $2,074
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Sandslash #28
-`sandslash-japanese-vending-series-3-28` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`sandslash-japanese-vending-series-3-28` · checked 2026-12-11 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/0483827a-fee7-4076-b301-98d85b2a5968/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $575
-- **PSA 8**: 1 sale, newest 2026-10-30 at $80
-- **CGC 10**: 1 sale, newest 2026-10-19 at $108
-- **CGC 9**: 3 sales, newest 2026-11-26 at $63
-- **CGC 8.5**: 1 sale, newest 2026-11-24 at $39
+- **PSA 10**: 16 sales, newest 2026-12-03 at $575
+- **PSA 9**: 14 sales, newest 2026-11-15 at $58
+- **PSA 8**: 14 sales, newest 2026-10-30 at $67
+- **PSA 6**: 1 sale, newest 2026-11-08 at $19
+- **PSA 5**: 3 sales, newest 2026-10-13 at $46
+- **BGS 9**: 1 sale, newest 2026-07-27 at $57
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Venonat #48
 `venonat-japanese-vending-series-3-48` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
@@ -33990,10 +33991,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-08 at $150
 
 ## 2005 Pokémon EX Emerald Sceptile #10 Holo
-`sceptile-ex-emerald-holo-10` · checked 2026-12-08 · eBay
+`sceptile-ex-emerald-holo-10` · checked 2026-12-11 · eBay, https://alt.xyz/itm/beeb3dac-12c0-41d4-8735-59e3cfbcdf05/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-28 at $500
-- **PSA 9**: 1 sale, newest 2025-10-16 at $89
+- **PSA 10**: 13 sales, newest 2026-11-22 at $2,640
+- **PSA 9**: 17 sales, newest 2026-12-04 at $292
+- **PSA 8**: 10 sales, newest 2026-11-07 at $249
+- **PSA 7**: 5 sales, newest 2026-11-21 at $200
+- **PSA 6**: 3 sales, newest 2026-11-08 at $140
+- **PSA 1**: 1 sale, newest 2026-10-05 at $130
+- **CGC 10**: 12 sales, newest 2026-10-02 at $325
+- **CGC 9**: 5 sales, newest 2026-10-18 at $110
+- **CGC 8.5**: 6 sales, newest 2026-10-05 at $80
+- **CGC 8**: 1 sale, newest 2026-08-02 at $44
+- **CGC 7**: 2 sales, newest 2026-11-08 at $56
+- **CGC 6.5**: 3 sales, newest 2026-11-22 at $31
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $95
+- **CGC Pristine 10**: 2 sales, newest 2026-05-03 at $1,800
 
 ## 2005 Pokémon EX Emerald Sceptile #10 Reverse Holo
 `sceptile-ex-emerald-reverse-holo-10` · checked 2026-12-08 · eBay

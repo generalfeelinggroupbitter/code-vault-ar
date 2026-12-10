@@ -4949,3 +4949,5 @@ sandshrew-japanese-vending-series-2-27 | ONEREAD-DONE | 2026-12-11 | replaced 7 
 sandshrew-legendary-collection-reverse-holo-91 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 116 from Alt; pop 35 grades
 sandslash-ex-delta-species-reverse-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 56 from Alt; pop 26 grades
 sandslash-japanese-topsun-green-back-28 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 18 from Alt; pop 19 grades
+sandslash-japanese-vending-series-3-28 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 49 from Alt; pop 8 grades
+sceptile-ex-emerald-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 79 from Alt; pop 26 grades
