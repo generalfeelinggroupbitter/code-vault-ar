@@ -4414,3 +4414,5 @@ lapras-ex-ex-ruby-sapphire-holo-99 | ONEREAD-DONE | 2026-12-10 | replaced 3 sale
 lapras-ex-legend-maker-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 80 from Alt; pop 31 grades
 lapras-ex-legend-maker-reverse-holo-8 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 87 from Alt; pop 30 grades
 lapras-japanese-southern-islands-131 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 99 from Alt; pop 33 grades
+lapras-japanese-vending-series-2-131 | ONEREAD-DONE | 2026-12-10 | replaced 17 sales of the last 12 months with 67 from Alt; pop 27 grades
+lapras-v-shining-fates-shiny-vault-sv110 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 96 from Alt; pop 29 grades

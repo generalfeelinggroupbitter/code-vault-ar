@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 185547 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 185687 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6717,11 +6717,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-08-25 at $29
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Lapras #131
-`lapras-japanese-vending-series-2-131` · checked 2026-12-04 · Goldin, eBay, eBay (3-year)
+`lapras-japanese-vending-series-2-131` · checked 2026-12-10 · Goldin, eBay, eBay (3-year), https://alt.xyz/itm/ef513882-adb4-4caf-a059-2562b1acdbde/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-17 at $1,225
-- **PSA 9**: 2 sales, newest 2026-10-08 at $360
-- **PSA 8**: 4 sales, newest 2026-10-24 at $150
+- **PSA 10**: 15 sales, newest 2026-12-03 at $1,050
+- **PSA 9**: 16 sales, newest 2026-11-24 at $170
+- **PSA 8**: 7 sales, newest 2026-10-14 at $162
+- **PSA 7**: 1 sale, newest 2026-07-28 at $32
+- **PSA 6**: 2 sales, newest 2026-10-22 at $68
+- **CGC 10**: 6 sales, newest 2026-09-14 at $220
+- **CGC 9.5**: 3 sales, newest 2026-06-14 at $60
+- **CGC 9**: 8 sales, newest 2026-10-21 at $150
+- **CGC 8.5**: 1 sale, newest 2026-10-01 at $70
+- **BGS 9.5**: 1 sale, newest 2026-01-22 at $63
+- **CGC 4.5**: 1 sale, newest 2026-12-07 at $30
+- **CGC 5**: 3 sales, newest 2026-12-06 at $24
+- **CGC 5.5**: 1 sale, newest 2026-12-06 at $24
+- **CGC Pristine 10**: 4 sales, newest 2026-04-05 at $222
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Magnemite #81
 `magnemite-japanese-vending-series-2-81` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -40205,9 +40216,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-08-22 at $22
 
 ## 2021 Pokémon Shining Fates Lapras V #SV110/SV122 Shiny Vault Holo
-`lapras-v-shining-fates-shiny-vault-sv110` · checked 2026-12-06 · eBay (3-year)
+`lapras-v-shining-fates-shiny-vault-sv110` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/e6ed299a-056e-4764-86fe-4e37f168f410/sold
 
-- **PSA 10**: 6 sales, newest 2026-08-15 at $75
+- **PSA 10**: 16 sales, newest 2026-12-07 at $90
+- **PSA 9**: 16 sales, newest 2026-12-08 at $15
+- **PSA 8**: 4 sales, newest 2026-07-22 at $20
+- **PSA 7**: 1 sale, newest 2026-05-05 at $12
+- **PSA 6**: 1 sale, newest 2026-09-03 at $16
+- **CGC 10**: 15 sales, newest 2026-12-06 at $18
+- **CGC 9.5**: 7 sales, newest 2026-10-16 at $35
+- **CGC 9**: 16 sales, newest 2026-11-29 at $10
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $8
+- **CGC 8**: 1 sale, newest 2025-12-21 at $18
+- **CGC 7.5**: 1 sale, newest 2026-04-25 at $7
+- **CGC Pristine 10**: 13 sales, newest 2026-08-30 at $53
+- **SGC 10**: 2 sales, newest 2026-07-20 at $4
+- **SGC 9.5**: 1 sale, newest 2026-10-25 at $14
 
 ## 2021 Pokémon Shining Fates Suicune #SV022/SV122 Shiny Vault Holo
 `suicune-shining-fates-shiny-vault-sv022` · checked 2026-12-06 · eBay (3-year)
