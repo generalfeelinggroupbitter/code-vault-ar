@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 194365 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 194430 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -240,9 +240,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-02-26 at $240
 
 ## 1995 Pokémon Japanese Topsun Blue Back Meowth #52
-`meowth-japanese-topsun-blue-back-52` · checked 2026-12-05 · -
+`meowth-japanese-topsun-blue-back-52` · checked 2026-12-10 · https://alt.xyz/itm/7db840b9-f1dd-452b-be9a-814b14febb56/sold
 
-- **PSA 9**: 1 sale, newest 2025-08-10 at $91
+- **PSA 10**: 1 sale, newest 2026-03-22 at $2,750
+- **PSA 9**: 10 sales, newest 2026-09-19 at $399
+- **PSA 8**: 4 sales, newest 2026-11-01 at $134
+- **PSA 6**: 3 sales, newest 2026-12-06 at $165
+- **CGC 9.5**: 1 sale, newest 2026-01-02 at $68
+- **CGC 9**: 1 sale, newest 2026-11-19 at $200
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $28
+- **CGC 8**: 1 sale, newest 2026-11-03 at $77
+- **CGC 7**: 2 sales, newest 2026-10-18 at $52
+- **CGC 4**: 1 sale, newest 2025-12-12 at $16
+- **CGC 5**: 1 sale, newest 2026-01-30 at $20
+- **CGC Authentic**: 1 sale, newest 2026-10-01 at $16
 
 ## 1995 Pokémon Japanese Topsun Blue Back Mewtwo #150
 `mewtwo-japanese-topsun-blue-back-150` · checked 2026-12-05 · -
@@ -30529,10 +30540,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-21 at $1,530
 
 ## 2005 Pokémon EX Delta Species Meowth #77 Reverse Holo
-`meowth-ex-delta-species-reverse-holo-77` · checked 2026-12-06 · Fanatics
+`meowth-ex-delta-species-reverse-holo-77` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/13c6a397-e3bf-43d8-93a3-bfe449685793/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $3,720
-- **CGC 7.5**: 1 sale, newest 2026-11-30 at $56
+- **PSA 10**: 16 sales, newest 2026-12-04 at $14,600
+- **PSA 9**: 13 sales, newest 2026-10-10 at $900
+- **PSA 8**: 10 sales, newest 2026-11-25 at $500
+- **PSA 7**: 1 sale, newest 2026-05-24 at $78
+- **PSA 6**: 1 sale, newest 2026-07-28 at $120
 
 ## 2005 Pokémon EX Delta Species Metagross #11 Holo
 `metagross-ex-delta-species-holo-11` · checked 2026-12-06 · eBay

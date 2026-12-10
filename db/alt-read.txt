@@ -4567,3 +4567,5 @@ meganium-ex-unseen-forces-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 
 meganium-expedition-holo-18 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 103 from Alt; pop 36 grades
 meganium-expedition-reverse-holo-53 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 44 from Alt; pop 25 grades
 meganium-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-10 | replaced 14 sales of the last 12 months with 20 from Alt; pop 11 grades
+meowth-ex-delta-species-reverse-holo-77 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 41 from Alt; pop 11 grades
+meowth-japanese-topsun-blue-back-52 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 26 from Alt; pop 23 grades
