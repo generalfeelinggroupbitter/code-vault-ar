@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 180059 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 180341 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29073,15 +29073,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-10 at $5,655
 
 ## 2005 Pokémon EX Delta Species Jolteon ex #109 Holo
-`jolteon-ex-ex-delta-species-holo-109` · checked 2026-12-06 · eBay
+`jolteon-ex-ex-delta-species-holo-109` · checked 2026-12-10 · eBay, https://alt.xyz/itm/93a4d4ed-965f-419d-9675-52b265a395c5/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $11,400
-- **PSA 9**: 3 sales, newest 2026-11-23 at $900
-- **PSA 8**: 2 sales, newest 2026-11-30 at $576
-- **PSA 7**: 2 sales, newest 2025-11-04 at $175
-- **PSA 6**: 1 sale, newest 2026-11-30 at $210
-- **CGC 9**: 1 sale, newest 2026-11-16 at $396
-- **CGC 6.5**: 1 sale, newest 2026-11-23 at $186
+- **PSA 10**: 12 sales, newest 2026-11-29 at $11,400
+- **PSA 9**: 15 sales, newest 2026-12-03 at $1,340
+- **PSA 8**: 16 sales, newest 2026-12-08 at $650
+- **PSA 7**: 14 sales, newest 2026-11-26 at $105
+- **PSA 6**: 12 sales, newest 2026-12-08 at $300
+- **PSA 5**: 13 sales, newest 2026-10-24 at $220
+- **PSA 4**: 3 sales, newest 2026-08-14 at $170
+- **PSA 2**: 5 sales, newest 2026-06-19 at $115
+- **PSA 1**: 4 sales, newest 2026-10-25 at $325
+- **CGC 10**: 12 sales, newest 2026-12-01 at $930
+- **CGC 9**: 13 sales, newest 2026-11-23 at $400
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $347
+- **CGC 8**: 4 sales, newest 2026-11-08 at $285
+- **BGS 9**: 1 sale, newest 2026-09-20 at $700
+- **BGS 8.5**: 3 sales, newest 2026-10-04 at $585
+- **BGS 8**: 2 sales, newest 2026-11-15 at $225
+- **CGC 5**: 2 sales, newest 2026-10-11 at $150
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $162
+- **CGC 6**: 1 sale, newest 2026-10-22 at $200
+- **CGC 6.5**: 2 sales, newest 2026-11-22 at $186
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $171
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $89
 
 ## 2005 Pokémon EX Delta Species Kakuna #46 Reverse Holo
 `kakuna-ex-delta-species-reverse-holo-46` · checked 2026-12-06 · Fanatics
@@ -40952,9 +40967,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $83
 
 ## 2024 Pokémon Japanese Terastal Festival ex Jolteon ex #209 SAR
-`jolteon-ex-sar-japanese-terastal-festival-209` · checked 2026-12-07 · -
+`jolteon-ex-sar-japanese-terastal-festival-209` · checked 2026-12-10 · https://alt.xyz/itm/b8951c76-d97e-4c4b-ae56-fe69f8d7a11f/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-10 at $121
+- **PSA 10**: 16 sales, newest 2026-12-09 at $80
+- **PSA 9**: 15 sales, newest 2026-12-06 at $39
+- **PSA 8**: 11 sales, newest 2026-10-11 at $25
+- **PSA 5**: 2 sales, newest 2026-09-13 at $39
+- **CGC 10**: 13 sales, newest 2026-12-07 at $40
+- **CGC 9.5**: 12 sales, newest 2026-10-04 at $36
+- **CGC 9**: 16 sales, newest 2026-11-03 at $12
+- **CGC 8.5**: 6 sales, newest 2026-11-02 at $21
+- **CGC 8**: 2 sales, newest 2026-10-25 at $18
+- **CGC 7**: 1 sale, newest 2026-05-01 at $39
+- **BGS 10**: 14 sales, newest 2026-11-01 at $90
+- **BGS 9.5**: 16 sales, newest 2026-12-02 at $57
+- **BGS 9**: 3 sales, newest 2026-11-10 at $40
+- **BGS Black Label 10**: 3 sales, newest 2026-10-25 at $3,000
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $17
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $35
+- **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $108
 
 ## 2024 Pokémon Japanese Terastal Festival ex Leafeon ex #200 SAR
 `leafeon-ex-sar-japanese-terastal-festival-200` · checked 2026-12-07 · -

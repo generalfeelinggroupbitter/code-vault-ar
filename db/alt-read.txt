@@ -4321,3 +4321,5 @@ ivysaur-ex-firered-leafgreen-reverse-holo-35 | MACHINE-FAIL | 2026-12-10 | no ex
 jasmine-s-steelix-japanese-vs-series-1st-edition-holo-32 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 jasmine-s-steelix-japanese-vs-series-holo-32 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 1933 Goudey Dale Alexander #221 / 1912 T202 Hassan Cigarettes Moriarity/Cobb Good Play At Third #68 / 1933 Goudey Wes Ferrell #218 (unrelated baseball cards)
 jigglypuff-japanese-topsun-blue-back-39 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+jolteon-ex-ex-delta-species-holo-109 | ONEREAD-DONE | 2026-12-10 | replaced 8 sales of the last 12 months with 142 from Alt; pop 39 grades
+jolteon-ex-sar-japanese-terastal-festival-209 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 149 from Alt; pop 31 grades
