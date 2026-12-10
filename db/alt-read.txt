@@ -4881,3 +4881,5 @@ rayquaza-ex-emerald-holo-9 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the
 rayquaza-ex-emerald-reverse-holo-9 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 10 from Alt; pop 40 grades
 rayquaza-ex-ex-dragon-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 16 sales of the last 12 months with 272 from Alt; pop 52 grades
 rayquaza-ex-holon-phantoms-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 64 sales of the last 12 months with 192 from Alt; pop 48 grades
+rayquaza-ex-holon-phantoms-reverse-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 143 from Alt; pop 45 grades
+rayquaza-ex-holon-phantoms-reverse-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 127 from Alt; pop 39 grades
