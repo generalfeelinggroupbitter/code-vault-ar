@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 223197 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 223273 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35767,9 +35767,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-01-27 at $664
 
 ## 2005 Pokémon EX Unseen Forces Slowking #14 Holo
-`slowking-ex-unseen-forces-holo-14` · checked 2026-12-06 · Fanatics
+`slowking-ex-unseen-forces-holo-14` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/c88385e2-dab6-4868-891d-7a4c895be6aa/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-23 at $720
+- **PSA 10**: 5 sales, newest 2026-11-01 at $8,700
+- **PSA 9**: 16 sales, newest 2026-11-08 at $522
+- **PSA 8**: 16 sales, newest 2026-10-29 at $500
+- **PSA 7**: 3 sales, newest 2026-11-22 at $154
+- **PSA 6**: 6 sales, newest 2026-10-05 at $51
+- **PSA 5**: 5 sales, newest 2026-09-13 at $44
+- **PSA 4**: 1 sale, newest 2026-09-07 at $26
+- **PSA 1**: 1 sale, newest 2026-11-16 at $110
+- **CGC 10**: 7 sales, newest 2026-11-22 at $720
+- **CGC 9.5**: 1 sale, newest 2026-08-13 at $185
+- **CGC 9**: 7 sales, newest 2026-11-03 at $300
+- **CGC 8.5**: 4 sales, newest 2026-10-09 at $126
+- **BGS 9**: 2 sales, newest 2026-11-13 at $350
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $143
 
 ## 2005 Pokémon EX Unseen Forces Slowking #14 Reverse Holo
 `slowking-ex-unseen-forces-reverse-holo-14` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -42946,14 +42959,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $1,260
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Slowking #28 Reverse Holo
-`slowking-great-encounters-reverse-holo-28` · checked 2026-12-08 · -
+`slowking-great-encounters-reverse-holo-28` · checked 2026-12-11 · https://alt.xyz/itm/d1b6fe52-5064-4ae3-ba00-035266307c3e/sold
 
 - **PSA 10**: 5 sales, newest 2026-11-19 at $7,200
 - **PSA 9**: 7 sales, newest 2026-11-14 at $353
 - **PSA 8**: 2 sales, newest 2026-10-30 at $200
+- **PSA 7**: 2 sales, newest 2026-04-26 at $32
+- **PSA 6**: 1 sale, newest 2026-07-23 at $35
 - **CGC 10**: 3 sales, newest 2026-08-12 at $450
 - **CGC 9.5**: 2 sales, newest 2026-10-06 at $60
-- **CGC 9**: 6 sales, newest 2026-12-06 at $115
+- **CGC 9**: 5 sales, newest 2026-11-28 at $80
 - **CGC 8.5**: 1 sale, newest 2026-04-30 at $13
 - **CGC 8**: 1 sale, newest 2026-11-10 at $23
 - **CGC Pristine 10**: 1 sale, newest 2026-01-07 at $143
