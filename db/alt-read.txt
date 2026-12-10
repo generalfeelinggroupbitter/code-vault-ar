@@ -4955,3 +4955,5 @@ sceptile-ex-emerald-reverse-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 1 sal
 sceptile-ex-ex-crystal-guardians-holo-96 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 104 from Alt; pop 37 grades
 sceptile-ex-ex-team-magma-vs-team-aqua-holo-93 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 114 from Alt; pop 38 grades
 sceptile-ex-ruby-sapphire-holo-11 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 129 from Alt; pop 40 grades
+sceptile-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 9 grades
+sceptile-japanese-diamond-pearl-dawn-dash-holo-304 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 18 from Alt; pop 9 grades
