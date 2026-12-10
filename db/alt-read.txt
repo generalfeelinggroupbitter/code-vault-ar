@@ -4434,3 +4434,5 @@ latios-ex-holon-phantoms-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales 
 latios-ex-holon-phantoms-reverse-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 69 from Alt; pop 33 grades
 latios-ex-holon-phantoms-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 91 from Alt; pop 33 grades
 latios-great-encounters-reverse-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 26 sales of the last 12 months with 27 from Alt; pop 17 grades
+leafeon-ex-sar-japanese-terastal-festival-200 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 144 from Alt; pop 31 grades
+leafeon-gx-hidden-fates-shiny-vault-sv46 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 106 from Alt; pop 35 grades
