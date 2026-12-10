@@ -4464,3 +4464,5 @@ lt-surge-s-electabuzz-japanese-leaders-stadium-125-holo | ONEREAD-DONE | 2026-12
 lt-surge-s-fearow-japanese-leaders-stadium-22-holo | ONEREAD-DONE | 2026-12-10 | replaced 43 sales of the last 12 months with 158 from Alt; pop 45 grades
 lt-surge-s-magneton-japanese-leaders-stadium-82-holo | ONEREAD-DONE | 2026-12-10 | replaced 36 sales of the last 12 months with 143 from Alt; pop 39 grades
 lt-surge-s-raichu-japanese-challenge-from-the-darkness-26-holo | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 175 from Alt; pop 46 grades
+lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 81 from Alt; pop 15 grades
+lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 20 sales of the last 12 months with 21 from Alt; pop 9 grades

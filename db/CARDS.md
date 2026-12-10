@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 189648 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 189729 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35437,9 +35437,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-12-05 at $500
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #DP12 Lucario Lv.X Holo
-`lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo` · checked 2026-12-07 · Alt (31-day)
+`lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo` · checked 2026-12-10 · Alt (31-day), https://alt.xyz/itm/d0b4ff12-db06-4cc4-83a6-8d4404e51d27/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-17 at $1,000
+- **PSA 9**: 8 sales, newest 2026-10-29 at $8,700
+- **PSA 8**: 16 sales, newest 2026-12-09 at $566
+- **PSA 7**: 12 sales, newest 2026-12-01 at $759
+- **PSA 6**: 14 sales, newest 2026-12-03 at $153
+- **PSA 5**: 12 sales, newest 2026-11-30 at $150
+- **PSA 4**: 7 sales, newest 2026-10-07 at $123
+- **PSA 3**: 2 sales, newest 2026-11-28 at $104
+- **PSA 2**: 1 sale, newest 2026-06-13 at $80
+- **PSA 1**: 9 sales, newest 2026-11-24 at $130
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #DP16 Pikachu Holo
 `pikachu-diamond-pearl-black-star-promo-dp16` · checked 2026-12-08 · -
@@ -37087,11 +37095,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-01-27 at $13
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X 1st Edition Holo
-`lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
+`lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/b984d9d2-cb1b-47d2-b830-225d43446b1a/sold
 
 - **PSA 10**: 15 sales, newest 2026-11-23 at $2,100
 - **PSA 9**: 2 sales, newest 2026-11-29 at $304
 - **PSA 8**: 3 sales, newest 2026-10-28 at $270
+- **PSA 7**: 1 sale, newest 2026-10-31 at $37
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X Holo
 `lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
