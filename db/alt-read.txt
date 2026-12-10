@@ -4799,3 +4799,5 @@ poliwrath-japanese-split-earth-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 9 
 poliwrath-japanese-topsun-blue-back-62 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 13 from Alt; pop 9 grades
 poliwrath-japanese-vending-series-1-62 | ONEREAD-DONE | 2026-12-10 | replaced 15 sales of the last 12 months with 34 from Alt; pop 27 grades
 poliwrath-neo-discovery-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 96 from Alt; pop 32 grades
+poliwrath-skyridge-holo-h24 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 98 from Alt; pop 36 grades
+ponyta-ex-delta-species-reverse-holo-78 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 29 from Alt; pop 23 grades

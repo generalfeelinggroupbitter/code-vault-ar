@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207212 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207334 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27573,10 +27573,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-07-26 at $3,900
 
 ## 2002 Pokémon Skyridge Holo Poliwrath #H24/165
-`poliwrath-skyridge-holo-h24` · checked 2026-12-04 · Fanatics, Goldin
+`poliwrath-skyridge-holo-h24` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/adbe8bcd-2ce0-492f-807a-4a3f23212eaf/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $4,270
-- **PSA 9**: 1 sale, newest 2023-08-04 at $199
+- **PSA 10**: 16 sales, newest 2026-11-29 at $5,160
+- **PSA 9**: 17 sales, newest 2026-12-10 at $1,631
+- **PSA 8**: 16 sales, newest 2026-11-25 at $860
+- **PSA 7**: 6 sales, newest 2026-11-01 at $860
+- **PSA 6**: 4 sales, newest 2026-10-28 at $725
+- **PSA 5**: 3 sales, newest 2026-10-25 at $690
+- **PSA 3**: 1 sale, newest 2026-05-28 at $330
+- **PSA 2**: 1 sale, newest 2026-02-25 at $108
+- **PSA 1**: 2 sales, newest 2026-08-05 at $415
+- **CGC 10**: 8 sales, newest 2026-10-29 at $1,899
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $825
+- **CGC 9**: 1 sale, newest 2026-04-26 at $1,255
+- **CGC 8.5**: 4 sales, newest 2026-09-15 at $800
+- **CGC 8**: 1 sale, newest 2026-08-03 at $720
+- **BGS 10**: 2 sales, newest 2026-11-22 at $20,400
+- **BGS 9.5**: 1 sale, newest 2026-04-18 at $1,125
+- **BGS 9**: 5 sales, newest 2026-11-19 at $847
+- **BGS 8.5**: 3 sales, newest 2026-12-06 at $770
+- **BGS 8**: 1 sale, newest 2026-11-22 at $735
+- **BGS 4.5**: 1 sale, newest 2026-06-27 at $600
+- **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $4,661
+- **PSA 8.5**: 2 sales, newest 2026-09-23 at $1,300
 
 ## 2002 Pokémon Skyridge Holo Raichu #H25/165
 `raichu-skyridge-holo-h25` · checked 2026-12-04 · Fanatics, Goldin
@@ -31983,9 +32003,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-06 at $24
 
 ## 2005 Pokémon EX Delta Species Ponyta #78 Reverse Holo
-`ponyta-ex-delta-species-reverse-holo-78` · checked 2026-12-06 · eBay
+`ponyta-ex-delta-species-reverse-holo-78` · checked 2026-12-10 · eBay, https://alt.xyz/itm/93094cc0-3cae-4784-9d60-6b7328e72379/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-07 at $270
+- **PSA 10**: 4 sales, newest 2026-10-25 at $5,400
+- **PSA 9**: 8 sales, newest 2026-11-23 at $301
+- **PSA 8**: 3 sales, newest 2026-12-04 at $66
+- **PSA 7**: 1 sale, newest 2026-03-11 at $23
+- **PSA 6**: 1 sale, newest 2026-11-21 at $18
+- **CGC 10**: 2 sales, newest 2026-09-29 at $209
+- **CGC 9.5**: 2 sales, newest 2026-10-06 at $495
+- **CGC 9**: 4 sales, newest 2026-10-18 at $123
+- **CGC 8.5**: 1 sale, newest 2026-05-14 at $29
+- **CGC 8**: 2 sales, newest 2026-09-13 at $25
+- **CGC 6.5**: 1 sale, newest 2026-11-03 at $20
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $52
 
 ## 2005 Pokémon EX Delta Species Poochyena #79 Reverse Holo
 `poochyena-ex-delta-species-reverse-holo-79` · checked 2026-12-06 · eBay
