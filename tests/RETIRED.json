@@ -60,5 +60,6 @@
  "078_plans_vault_and_ar_wording.py": "Merged into 092_free_scans_and_plans (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 092.",
  "062_pages_open_from_phone_copy.py": "Merged into 093_app_speed_and_updates (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 093.",
  "069_update_keeps_phone_copy.py": "Merged into 093_app_speed_and_updates (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 093.",
- "080_new_version_loads_at_once.py": "Merged into 093_app_speed_and_updates (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 093."
+ "080_new_version_loads_at_once.py": "Merged into 093_app_speed_and_updates (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 093.",
+ "098_black_buttons_under_hold.py": "Required the vendor-list button at the top of the display case. Owner, chat 10 Dec 2026 14:32: 'Remove vendor list from there'; approved retiring 098 (AskUserQuestion). Replaced by 099."
 }
