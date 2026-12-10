@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 192449 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 192507 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6776,13 +6776,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-04-05 at $222
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Magnemite #81
-`magnemite-japanese-vending-series-2-81` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`magnemite-japanese-vending-series-2-81` · checked 2026-12-10 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/883a93c0-6974-4b77-82a1-3cc50340dc69/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-03 at $920
-- **PSA 9**: 2 sales, newest 2026-04-21 at $59
-- **CGC 10**: 1 sale, newest 2026-04-06 at $470
-- **CGC 9**: 2 sales, newest 2026-11-11 at $75
-- **CGC 5**: 1 sale, newest 2026-10-19 at $16
+- **PSA 10**: 2 sales, newest 2026-01-27 at $355
+- **PSA 9**: 6 sales, newest 2026-11-08 at $850
+- **PSA 8**: 2 sales, newest 2026-08-02 at $23
+- **CGC 10**: 2 sales, newest 2026-11-15 at $355
+- **CGC 9**: 4 sales, newest 2026-10-08 at $58
+- **CGC 8.5**: 6 sales, newest 2026-09-27 at $35
+- **CGC 7**: 2 sales, newest 2026-11-22 at $13
+- **CGC 5.5**: 1 sale, newest 2026-11-30 at $19
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $17
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Magneton #82
 `magneton-japanese-vending-series-2-82` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -15444,14 +15448,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-15 at $700
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Magnemite #81 Holo
-`magnemite-japanese-neo-discovery-holo-81` · checked 2026-12-05 · -
+`magnemite-japanese-neo-discovery-holo-81` · checked 2026-12-10 · https://alt.xyz/itm/df91ec31-0bfd-497b-8345-2b2f49ac54c2/sold
 
-- **PSA 10**: 3 sales, newest 2026-07-05 at $300
-- **PSA 9**: 2 sales, newest 2026-09-22 at $70
-- **PSA 8**: 1 sale, newest 2026-11-15 at $35
-- **CGC 10**: 3 sales, newest 2026-11-29 at $93
-- **CGC 8.5**: 2 sales, newest 2026-11-29 at $27
-- **CGC 8**: 1 sale, newest 2026-11-20 at $35
+- **PSA 10**: 17 sales, newest 2026-11-14 at $300
+- **PSA 9**: 12 sales, newest 2026-11-07 at $75
+- **PSA 8**: 8 sales, newest 2026-11-23 at $50
+- **PSA 7**: 1 sale, newest 2026-09-20 at $27
+- **PSA 4**: 1 sale, newest 2026-08-02 at $13
+- **CGC 10**: 5 sales, newest 2026-11-29 at $93
+- **CGC 9**: 4 sales, newest 2026-10-12 at $49
+- **CGC 8.5**: 5 sales, newest 2026-11-30 at $27
+- **CGC 8**: 2 sales, newest 2026-11-20 at $35
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-01-17 at $150
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Politoed #186 Holo
 `politoed-japanese-neo-discovery-holo-186` · checked 2026-12-05 · -

@@ -4520,3 +4520,5 @@ magmar-ex-legend-maker-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 3 
 magmortar-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 34 from Alt; pop 7 grades
 magnemite-ex-delta-species-reverse-holo-74 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 28 from Alt; pop 20 grades
 magnemite-ex-legend-maker-reverse-holo-59 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 74 from Alt; pop 21 grades
+magnemite-japanese-neo-discovery-holo-81 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 55 from Alt; pop 29 grades
+magnemite-japanese-vending-series-2-81 | ONEREAD-DONE | 2026-12-10 | replaced 13 sales of the last 12 months with 26 from Alt; pop 21 grades
