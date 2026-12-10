@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 200246 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 200352 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19277,9 +19277,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-30 at $900
 
 ## 2001 Pokémon Japanese The Town on No Map Muk #005 Holo 1st Edition
-`muk-japanese-the-town-on-no-map-1st-edition-holo-5` · checked 2026-12-04 · eBay (3-year)
+`muk-japanese-the-town-on-no-map-1st-edition-holo-5` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/3e7e7928-1332-45ff-a623-bca2028a933b/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-29 at $2,000
+- **PSA 10**: 15 sales, newest 2026-11-28 at $599
+- **PSA 9**: 16 sales, newest 2026-12-04 at $345
+- **PSA 8**: 4 sales, newest 2026-11-24 at $240
+- **PSA 7**: 1 sale, newest 2026-03-24 at $99
+- **PSA 1**: 1 sale, newest 2026-11-16 at $150
+- **CGC 10**: 2 sales, newest 2026-03-11 at $300
+- **CGC 9.5**: 3 sales, newest 2026-10-31 at $280
+- **CGC 9**: 5 sales, newest 2026-11-11 at $222
+- **CGC 8.5**: 1 sale, newest 2026-07-31 at $50
+- **CGC Authentic**: 1 sale, newest 2026-06-02 at $51
+- **CGC Pristine 10**: 4 sales, newest 2026-10-29 at $2,000
 
 ## 2001 Pokémon Japanese The Town on No Map Nidoking #049 Holo 1st Edition
 `nidoking-japanese-the-town-on-no-map-1st-edition-holo-49` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
@@ -36351,9 +36361,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-01 at $1,100
 
 ## 2006 Pokémon EX Legend Maker Muk #11 Reverse Holo
-`muk-ex-legend-maker-reverse-holo-11` · checked 2026-12-06 · eBay, Heritage
+`muk-ex-legend-maker-reverse-holo-11` · checked 2026-12-10 · eBay, Heritage, https://alt.xyz/itm/9c0fb4d2-b3cf-4bf7-ae40-2238db817fb5/sold
 
-- **PSA 9**: 2 sales, newest 2026-08-23 at $175
+- **PSA 10**: 5 sales, newest 2026-09-17 at $7,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $210
+- **PSA 8**: 11 sales, newest 2026-10-22 at $175
+- **PSA 7**: 2 sales, newest 2026-08-03 at $50
+- **PSA 6**: 1 sale, newest 2026-10-08 at $65
+- **CGC 10**: 8 sales, newest 2026-09-23 at $350
+- **CGC 9.5**: 3 sales, newest 2026-09-20 at $156
+- **CGC 9**: 3 sales, newest 2026-11-15 at $103
+- **CGC 8.5**: 2 sales, newest 2026-02-22 at $19
+- **BGS 9.5**: 1 sale, newest 2026-05-24 at $178
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $17
+- **CGC Pristine 10**: 3 sales, newest 2026-09-02 at $781
 
 ## 2006 Pokémon EX Legend Maker Nuzleaf #41 Reverse Holo
 `nuzleaf-ex-legend-maker-reverse-holo-41` · checked 2026-12-06 · eBay, Heritage

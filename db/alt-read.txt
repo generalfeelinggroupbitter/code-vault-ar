@@ -4650,3 +4650,5 @@ mr-mime-japanese-the-town-on-no-map-1st-edition-43 | ONEREAD-DONE | 2026-12-10 |
 mudkip-ex-crystal-guardians-reverse-holo-58 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 74 from Alt; pop 29 grades
 muk-aquapolis-holo-h17 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 75 from Alt; pop 35 grades
 muk-ex-ex-dragon-holo-96 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 138 from Alt; pop 37 grades
+muk-ex-legend-maker-reverse-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 56 from Alt; pop 23 grades
+muk-japanese-the-town-on-no-map-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 53 from Alt; pop 25 grades
