@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207528 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207533 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39705,7 +39705,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2025-12-21 at $40
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Porygon-Z #167 Holo
-`porygon-z-japanese-diamond-pearl-moonlit-pursuit-holo-167` · checked 2026-12-08 · -
+`porygon-z-japanese-diamond-pearl-moonlit-pursuit-holo-167` · checked 2026-12-10 · https://alt.xyz/itm/c1430baa-41e0-47a3-9cfc-0adbf7b8002c/sold
 
 - **PSA 10**: 3 sales, newest 2026-10-19 at $371
 - **PSA 9**: 5 sales, newest 2026-12-03 at $71
@@ -39715,6 +39715,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-11-15 at $22
 - **CGC 8**: 1 sale, newest 2026-11-22 at $20
 - **BGS 9.5**: 1 sale, newest 2026-04-06 at $35
+- **CGC 7.5**: 1 sale, newest 2026-05-07 at $22
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-08-28 at $300
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Swampert #310 Holo
 `swampert-japanese-diamond-pearl-moonlit-pursuit-holo-310` · checked 2026-12-08 · -
@@ -40542,15 +40545,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $54
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Porygon-Z #6 Holo
-`porygon-z-great-encounters-holo-6` · checked 2026-12-08 · -
+`porygon-z-great-encounters-holo-6` · checked 2026-12-10 · https://alt.xyz/itm/cc95d754-149b-4e7b-ac2a-53343e8edf19/sold
 
-- **PSA 10**: 20 sales, newest 2026-12-06 at $1,680
-- **PSA 9**: 19 sales, newest 2026-11-15 at $325
+- **PSA 10**: 14 sales, newest 2026-11-26 at $1,550
+- **PSA 9**: 15 sales, newest 2026-11-15 at $325
 - **PSA 8**: 6 sales, newest 2026-10-31 at $140
+- **PSA 7**: 1 sale, newest 2026-09-29 at $45
+- **PSA 3**: 1 sale, newest 2026-05-08 at $20
 - **CGC 10**: 4 sales, newest 2026-07-17 at $150
 - **CGC 9**: 2 sales, newest 2026-11-22 at $41
 - **CGC 8.5**: 1 sale, newest 2026-06-07 at $29
 - **CGC 8**: 1 sale, newest 2026-12-04 at $43
+- **CGC 5**: 2 sales, newest 2026-08-07 at $13
+- **CGC 6**: 1 sale, newest 2026-10-04 at $19
+- **CGC 7.5**: 1 sale, newest 2026-12-07 at $20
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $1,260
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Slowking #28 Reverse Holo
 `slowking-great-encounters-reverse-holo-28` · checked 2026-12-08 · -
