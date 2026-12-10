@@ -5069,3 +5069,5 @@ sharpedo-ex-ruby-sapphire-reverse-holo-22 | MACHINE-FAIL | 2026-12-11 | no exact
 snorlax-ex-firered-leafgreen-holo-15 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Snorlax #15 / 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Snorlax #15
 snorlax-ex-firered-leafgreen-reverse-holo-15 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2016 Panini Aficionado Artist's Proof Neymar Jr. #77 / 2023 Trick Or Trade Booster Test Print English Test Print Holo Pikachu #62 / 2022 Topps Stadium Club Chrome UEFA Club Competitions Refractor Phil Foden #47
 snorlax-japanese-mysterious-mountains-1st-edition-62 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2002 Pokemon Mysterious Mountains Japanese Snorlax #062 (x3, no '1st Edition')
+solrock-ex-legend-maker-reverse-holo-25 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 49 from Alt; pop 25 grades
+spearow-ex-crystal-guardians-reverse-holo-61 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 41 from Alt; pop 24 grades

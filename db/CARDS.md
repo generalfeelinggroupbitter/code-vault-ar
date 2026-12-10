@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 224792 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 224878 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37486,9 +37486,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-12-29 at $19
 
 ## 2006 Pokémon EX Crystal Guardians Spearow #61 Reverse Holo
-`spearow-ex-crystal-guardians-reverse-holo-61` · checked 2026-12-08 · eBay
+`spearow-ex-crystal-guardians-reverse-holo-61` · checked 2026-12-11 · eBay, https://alt.xyz/itm/fc84bbd8-8402-4f7e-ba68-f392f020f9ae/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-19 at $131
+- **PSA 10**: 4 sales, newest 2026-09-04 at $1,074
+- **PSA 9**: 14 sales, newest 2026-10-10 at $225
+- **PSA 8**: 6 sales, newest 2026-10-13 at $80
+- **PSA 7**: 1 sale, newest 2026-09-27 at $40
+- **PSA 6**: 4 sales, newest 2026-11-19 at $26
+- **PSA 4**: 2 sales, newest 2026-06-11 at $13
+- **CGC 10**: 4 sales, newest 2026-11-16 at $255
+- **CGC 9.5**: 1 sale, newest 2026-04-19 at $25
+- **CGC 9**: 3 sales, newest 2026-10-07 at $50
+- **CGC 8.5**: 1 sale, newest 2026-03-02 at $25
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $24
 
 ## 2006 Pokémon EX Crystal Guardians Squirtle #63 Reverse Holo
 `squirtle-ex-crystal-guardians-reverse-holo-63` · checked 2026-12-08 · eBay, Fanatics
@@ -40040,11 +40050,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-01 at $396
 
 ## 2006 Pokémon EX Legend Maker Solrock #25 Reverse Holo
-`solrock-ex-legend-maker-reverse-holo-25` · checked 2026-12-06 · eBay, Heritage
+`solrock-ex-legend-maker-reverse-holo-25` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/35ab7b35-8581-4420-9665-13bda04227c2/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-26 at $1,505
-- **PSA 9**: 1 sale, newest 2026-03-31 at $93
-- **PSA 8**: 1 sale, newest 2026-11-21 at $80
+- **PSA 10**: 6 sales, newest 2026-10-04 at $5,600
+- **PSA 9**: 13 sales, newest 2026-11-09 at $632
+- **PSA 8**: 8 sales, newest 2026-11-10 at $96
+- **PSA 7**: 3 sales, newest 2026-11-21 at $80
+- **PSA 5**: 1 sale, newest 2026-08-20 at $19
+- **PSA 4**: 1 sale, newest 2026-06-25 at $23
+- **CGC 10**: 9 sales, newest 2026-11-21 at $203
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $49
+- **CGC 9**: 4 sales, newest 2026-09-21 at $100
+- **CGC 8.5**: 1 sale, newest 2026-06-21 at $50
+- **CGC 8**: 1 sale, newest 2026-08-23 at $20
+- **CGC 5**: 1 sale, newest 2026-11-22 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-05-24 at $750
 
 ## 2006 Pokémon EX Legend Maker Spheal #65 Reverse Holo
 `spheal-ex-legend-maker-reverse-holo-65` · checked 2026-12-06 · Fanatics, Heritage
