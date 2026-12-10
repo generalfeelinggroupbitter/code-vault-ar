@@ -110,13 +110,22 @@
   }
   // threads (owner, 9 Dec 2026): Reddit-style posts in a base, with comments and upvotes
   async function threads(id) {
-    const [t, c, v, pv] = await Promise.all([rest("base_threads?select=id,base_id,code,title,body,at,kind,options&base_id=eq." + q(id) + "&order=at.desc&limit=200"),
-      rest("thread_comments?select=id,thread_id,code,text,at&base_id=eq." + q(id) + "&order=at.asc&limit=2000"), rest("thread_votes?select=thread_id,code&base_id=eq." + q(id) + "&limit=5000"),
+    // 10 Dec: photos in threads (the pics column comes with section 11 of run-next.sql; until it's there, threads load without photos)
+    const withPics = (path, cols) => rest(path.replace("SEL", cols + ",pics")).catch(() => rest(path.replace("SEL", cols)));
+    const [t, c, v, pv] = await Promise.all([withPics("base_threads?select=SEL&base_id=eq." + q(id) + "&order=at.desc&limit=200", "id,base_id,code,title,body,at,kind,options"),
+      withPics("thread_comments?select=SEL&base_id=eq." + q(id) + "&order=at.asc&limit=2000", "id,thread_id,code,text,at"), rest("thread_votes?select=thread_id,code&base_id=eq." + q(id) + "&limit=5000"),
       rest("poll_votes?select=thread_id,code,choice&base_id=eq." + q(id) + "&limit=5000").catch(() => [])]);
     return { threads: t || [], comments: c || [], votes: v || [], polls: pv || [] };
   }
-  async function newThread(id, title, body, myCode, options) { const row = { base_id: id, user_id: S.uid, code: myCode, title, body }; if (options && options.length) { row.kind = "poll"; row.options = options; }
-    const r = await rest("base_threads", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify(row) }); return r && r[0]; }
+  async function upPic(blob) {   // 10 Dec (owner: "not as high res so the files wouldn't be too big"): photos are shrunk on the phone before upload
+    const a = await session(); if (!a || !blob) return ""; const path = S.uid + "/threads/" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7) + ".jpg";
+    const r = await fetch(SB.url + "/storage/v1/object/gallery/" + path, { method: "POST", headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token, "Content-Type": "image/jpeg" }, body: blob });
+    if (!r.ok) throw new Error("photo upload failed (" + r.status + ")"); return SB.url + "/storage/v1/object/public/gallery/" + path;
+  }
+  async function newThread(id, title, body, myCode, options, pics) { const row = { base_id: id, user_id: S.uid, code: myCode, title, body }; if (options && options.length) { row.kind = "poll"; row.options = options; } if (pics && pics.length) row.pics = pics;
+    const post = (x) => rest("base_threads", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify(x) });
+    const r = await post(row).catch((e) => { if (row.pics && /pics/i.test(String(e && e.message))) { delete row.pics; noPics(); return post(row); } throw e; }); return r && r[0]; }
+  function noPics() { try { window.dispatchEvent(new CustomEvent("cv-no-pics")); } catch (e) {} }   // before section 11 is run, posts still go up, without photos
   // moderation (owner, 9 Dec 2026)
   async function editThread(tid, title, body) { await rest("base_threads?id=eq." + tid, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ title, body, edited_at: new Date().toISOString() }) }); }
   async function deleteThread(tid) { await rest("base_threads?id=eq." + tid, { method: "DELETE" }); }
@@ -132,7 +141,9 @@
     await rest("poll_votes?thread_id=eq." + threadId + "&user_id=eq." + S.uid, { method: "DELETE" });
     await rest("poll_votes", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ base_id: id, thread_id: threadId, user_id: S.uid, code: myCode, choice }) });
   }
-  async function comment(id, threadId, text, myCode) { const r = await rest("thread_comments", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ base_id: id, thread_id: threadId, user_id: S.uid, code: myCode, text }) }); return r && r[0]; }
+  async function comment(id, threadId, text, myCode, pics) { const row = { base_id: id, thread_id: threadId, user_id: S.uid, code: myCode, text }; if (pics && pics.length) row.pics = pics;
+    const post = (x) => rest("thread_comments", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify(x) });
+    const r = await post(row).catch((e) => { if (row.pics && /pics/i.test(String(e && e.message))) { delete row.pics; noPics(); return post(row); } throw e; }); return r && r[0]; }
   async function vote(id, threadId, myCode, on) {
     if (on) await rest("thread_votes", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ base_id: id, thread_id: threadId, user_id: S.uid, code: myCode }) });
     else await rest("thread_votes?thread_id=eq." + threadId + "&user_id=eq." + S.uid, { method: "DELETE" });
@@ -227,6 +238,6 @@
     setInterval(tick, 20000);
   }
 
-  window.CVSocial = { S, load, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
+  window.CVSocial = { S, load, upPic, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
     publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf, threads, newThread, comment, vote, pollVote, editThread, deleteThread, editComment, deleteComment, setRole, removeMember, ban, unban, bans };
 })();

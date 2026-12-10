@@ -575,6 +575,11 @@ input, textarea, select { font-size: 16px !important; }
 .thbox .empty { background: #fff; border-radius: 14px; }
 .thpost { box-shadow: inset 0 0 0 1.5px #ffdfe2; border-top: 4px solid var(--red); border-radius: 18px; padding: 16px; } .thpost .thbody { color: #222; }
 .thpost .thmod, .thpost .thbar { border-top: 1px solid #f1e3e4; padding-top: 10px; }
+.thpics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin: 10px 0; } .thpics.one { grid-template-columns: 1fr; } .thpics img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; background: var(--soft); display: block; }
+.thpics.one img { aspect-ratio: auto; max-height: 420px; object-fit: contain; } .thcom .thpics img { aspect-ratio: 1; }
+.picadd { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 2px 0 8px; } .picadd .mini.ghost { background: var(--soft); color: #222; }
+.picadd .pv { position: relative; width: 64px; height: 64px; } .picadd .pv img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; } .picadd .pv button { position: absolute; top: -6px; right: -6px; width: 22px; height: 22px; border-radius: 50%; border: 0; background: #222; color: #fff; font: 700 12px Poppins, sans-serif; line-height: 22px; padding: 0; }
+.thcam { margin-left: 6px; font-size: 12px; color: var(--muted); }
 .thcoms { background: #fff3f4; box-shadow: inset 0 0 0 1.5px #ffdfe2; border-radius: 22px; padding: 12px; margin: 10px 0 30px; }
 .thcoms .sec { margin-top: 0; } .thcoms .thcom { background: #fff; border-left: 3px solid #ffc2c8; border-radius: 12px; box-shadow: 0 1px 2px rgba(232,0,18,.06); }
 .thcoms .empty { background: #fff; border-radius: 14px; } .thcoms .thform { margin: 10px 0 0; } .thcoms .thform textarea { background: #fff; box-shadow: inset 0 0 0 1.5px #ffdfe2; }
@@ -991,6 +996,7 @@ function threadCard(b, id, d, t, member, pinned, redraw) {
   if (pinned) tx.append(el("span", "thpin", "📌 Topic of the day"));
   tx.append(el("b", "", (t.kind === "poll" ? "📊 " : "") + t.title));
   if (t.body) tx.append(el("span", "thprev", t.body.replace(/\s+/g, " ").slice(0, 160)));
+  if (t.pics && t.pics.length) tx.append(el("span", "thcam", "📷 " + t.pics.length + (t.pics.length === 1 ? " photo" : " photos")));
   const meta = el("small", "thmeta thchips"), who = el("span", "who"); who.append("@" + t.code + " ", tierChip(d, t.code)); meta.append(who, el("span", "", when(t.at)), el("span", "", "💬 " + nC));
   if (t.kind === "poll") { const n_ = d.polls.filter((v) => v.thread_id === t.id).length; meta.append(el("span", "", "📊 " + n_ + (n_ === 1 ? " vote" : " votes"))); }
   tx.append(meta);
@@ -1036,6 +1042,7 @@ async function renderThread(main, id, tid) {
   card.append(el("h2", "", (t.kind === "poll" ? "📊 " : "") + t.title));
   const by = el("small", "thmeta"); const who = el("b", "", "@" + t.code); who.addEventListener("click", () => go("@" + t.code)); by.append(who, " ", tierChip(d, t.code), " · " + when(t.at)); card.append(by);
   if (t.body) card.append(el("p", "thbody", t.body));
+  if (t.pics && t.pics.length) card.append(picsEl(t.pics));
   if (t.kind === "poll") {
     const votes = d.polls.filter((v) => v.thread_id === t.id), total = votes.length, mine = votes.find((v) => v.code === me), pl = el("div", "poll");
     (t.options || []).forEach((o, i) => { const n = votes.filter((v) => v.choice === i).length, pct = total ? Math.round((100 * n) / total) : 0;
@@ -1064,7 +1071,7 @@ async function renderThread(main, id, tid) {
   card.append(bar); main.append(card);
   const cs = d.comments.filter((c) => c.thread_id === t.id), page = main; main = el("div", "thcoms"); page.append(main);
   main.append(el("div", "sec", "Comments · " + cs.length));
-  cs.forEach((c) => { const r = el("div", "thcom"); const n = el("b", "", "@" + c.code); n.addEventListener("click", () => go("@" + c.code)); const h_ = el("small", "thmeta"); h_.append(n, " ", tierChip(d, c.code), " · " + when(c.at) + (c.edited_at ? " · edited" : "")); const ptx = el("p", "", c.text); r.append(h_, ptx);
+  cs.forEach((c) => { const r = el("div", "thcom"); const n = el("b", "", "@" + c.code); n.addEventListener("click", () => go("@" + c.code)); const h_ = el("small", "thmeta"); h_.append(n, " ", tierChip(d, c.code), " · " + when(c.at) + (c.edited_at ? " · edited" : "")); const ptx = el("p", "", c.text === "📷" && c.pics && c.pics.length ? "" : c.text); r.append(h_, ptx); if (c.pics && c.pics.length) r.append(picsEl(c.pics));
     if (c.code === me || mod) { const cb = el("div", "thcmod");
       if (c.code === me) { const e1 = el("button", "", "Edit"); e1.type = "button"; e1.addEventListener("click", () => { const ta2 = el("textarea"); ta2.value = c.text; ta2.maxLength = 1000; ta2.rows = 3; const sv2 = el("button", "mini", "Save"); sv2.type = "button";
           sv2.addEventListener("click", async () => { const v = ta2.value.trim(); if (!v) return; if (live()) { const ok = await CVSocial.editComment(c.id, v).then(() => true, (er) => { liveErr(er); return false; }); if (!ok) return; } c.text = v; c.edited_at = new Date().toISOString(); if (!live()) thSave(id, d); render(); });
@@ -1074,13 +1081,41 @@ async function renderThread(main, id, tid) {
     main.append(r); });
   if (!cs.length) main.append(el("div", "empty", "No comments yet."));
   if (!member) { main.append(el("div", "rhint", "Join this base to comment.")); return; }
-  const f = el("form", "thform"), ta = el("textarea"); ta.placeholder = "Add a comment"; ta.maxLength = 1000; ta.rows = 3; const sb = el("button", "mini", "Comment"); sb.type = "submit"; f.append(ta, sb); main.append(f);
-  f.addEventListener("submit", async (e) => { e.preventDefault(); const text = ta.value.trim(); if (!text) return; if (!me) { toast("Pick your Code Name first"); go("me"); return; }
+  const f = el("form", "thform"), ta = el("textarea"); ta.placeholder = "Add a comment"; ta.maxLength = 1000; ta.rows = 3; const cpk = picPicker(2); const sb = el("button", "mini", "Comment"); sb.type = "submit"; f.append(ta, cpk, sb); main.append(f);
+  f.addEventListener("submit", async (e) => { e.preventDefault(); let text = ta.value.trim(); if (!text && !cpk.count()) return; if (!text) text = "📷"; if (!me) { toast("Pick your Code Name first"); go("me"); return; }
     sb.disabled = true; let c = null;
-    if (live()) c = await CVSocial.comment(id, t.id, text, me).catch((er) => { liveErr(er); return null; });
-    else { c = { id: Date.now(), thread_id: t.id, code: me, text, at: new Date().toISOString() }; d.comments.push(c); thSave(id, d); }
+    const pics = await cpk.get().catch((er) => { liveErr(er); return null; }); if (!pics) { sb.disabled = false; return; }
+    if (live()) c = await CVSocial.comment(id, t.id, text, me, pics).catch((er) => { liveErr(er); return null; });
+    else { c = { id: Date.now(), thread_id: t.id, code: me, text, at: new Date().toISOString(), pics }; d.comments.push(c); thSave(id, d); }
+    if (c && !c.pics) c.pics = pics;
     if (live() && c) d.comments.push(c); sb.disabled = false; if (c) { toast("Comment posted · +2 points"); render(); } });
 }
+/* ---------- photos in threads (owner, 10 Dec 2026 12:30): smaller copies, so files stay small ---------- */
+const PIC_MAX = 1280, PIC_Q = 0.72;   // longest side in pixels and JPEG quality: about 100-250 KB a photo
+async function shrinkPic(file, max = PIC_MAX) {
+  const url = URL.createObjectURL(file);
+  try { const i = await new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = url; });
+    const k = Math.min(1, max / Math.max(i.naturalWidth, i.naturalHeight)), c = document.createElement("canvas"); c.width = Math.round(i.naturalWidth * k); c.height = Math.round(i.naturalHeight * k);
+    c.getContext("2d").drawImage(i, 0, 0, c.width, c.height); return await new Promise((ok) => c.toBlob(ok, "image/jpeg", PIC_Q)); } finally { URL.revokeObjectURL(url); }
+}
+function picPicker(maxN) {   // an "Add photos" button with previews; .get() resolves to the photo links (uploaded when live)
+  const box = el("div", "picadd"), inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.multiple = true; inp.hidden = true;
+  const btn = el("button", "mini ghost", "📷 Add photos"); btn.type = "button"; btn.addEventListener("click", () => inp.click());
+  let blobs = [];
+  const draw = () => { box.querySelectorAll(".pv").forEach((x) => x.remove()); blobs.forEach((b, i) => { const pv = el("div", "pv"), im = el("img"); im.src = URL.createObjectURL(b); const x = el("button", "", "✕"); x.type = "button"; x.setAttribute("aria-label", "Remove photo");
+    x.addEventListener("click", () => { blobs.splice(i, 1); draw(); }); pv.append(im, x); box.insertBefore(pv, btn); }); btn.hidden = blobs.length >= maxN; };
+  inp.addEventListener("change", async () => { const fs = [...inp.files].slice(0, maxN - blobs.length); inp.value = ""; btn.disabled = true; btn.textContent = "Preparing…";
+    for (const f of fs) { try { const b = await shrinkPic(f); if (b) blobs.push(b); } catch (e) { toast("Couldn't read that photo"); } }
+    btn.disabled = false; btn.textContent = "📷 Add photos"; draw(); });
+  box.append(btn, inp);
+  box.count = () => blobs.length; box.clear = () => { blobs = []; draw(); };
+  box.get = async () => { if (!blobs.length) return []; if (live()) return Promise.all(blobs.map((b) => CVSocial.upPic(b)));
+    return Promise.all(blobs.map((b) => shrinkPic(b, 720).then((s2) => new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(s2); })))); };
+  return box;
+}
+window.addEventListener("cv-no-pics", () => toast("Posted · photos switch on after the next database update"));
+function picsEl(pics) { const g = el("div", "thpics" + (pics.length === 1 ? " one" : "")); pics.forEach((u) => { const im = el("img"); im.src = u; im.alt = "Photo"; im.loading = "lazy"; im.addEventListener("click", () => window.open(u, "_blank")); g.append(im); }); return g; }
+
 async function renderNewThread(main, id, poll, editId) {
   const b = baseOf(id); if (!b) { main.append(el("div", "empty", "That base doesn't exist.")); return; }
   const back = el("button", "back", "← " + b.name); back.type = "button"; back.addEventListener("click", () => go("b/" + id)); main.append(back);
@@ -1096,14 +1131,16 @@ async function renderNewThread(main, id, poll, editId) {
   const f = el("form", "thform"), ti = el("input"); ti.placeholder = poll ? "Your question" : "Title"; ti.maxLength = 120; f.append(ti);
   const ta = el("textarea"); ta.placeholder = poll ? "A few words about it (optional)" : "What do you want to talk about?"; ta.maxLength = 2000; ta.rows = 5; f.append(ta);
   const opts = []; if (poll) { for (let i = 0; i < 4; i++) { const o = el("input"); o.placeholder = "Answer " + (i + 1) + (i > 1 ? " (optional)" : ""); o.maxLength = 60; opts.push(o); f.append(o); } }
+  const pk = picPicker(4); f.append(pk);
   const sb = el("button", "mini", poll ? "Start poll" : "Post thread"); sb.type = "submit"; f.append(sb); main.append(f);
   f.addEventListener("submit", async (e) => { e.preventDefault(); const me = myProfile().code; if (!me) { toast("Pick your Code Name first"); go("me"); return; }
     const title = ti.value.trim(), body = ta.value.trim(), options = opts.map((o) => o.value.trim()).filter(Boolean);
     if (!title) { toast(poll ? "Write your question" : "Give it a title"); return; } if (poll && options.length < 2) { toast("A poll needs at least 2 answers"); return; }
     sb.disabled = true; const d = await threadsOf(id); let t = null;
-    if (live()) t = await CVSocial.newThread(id, title, body, me, poll ? options : null).catch((er) => { liveErr(er); return null; });
-    else { t = { id: Date.now(), base_id: id, code: me, title, body, at: new Date().toISOString(), kind: poll ? "poll" : "post", options: poll ? options : [] }; d.threads.unshift(t); thSave(id, d); }
-    if (live() && t) { t.kind = t.kind || (poll ? "poll" : "post"); t.options = t.options || (poll ? options : []); d.threads.unshift(t); }
+    const pics = await pk.get().catch((er) => { liveErr(er); return null; }); if (!pics) { sb.disabled = false; return; }
+    if (live()) t = await CVSocial.newThread(id, title, body, me, poll ? options : null, pics).catch((er) => { liveErr(er); return null; });
+    else { t = { id: Date.now(), base_id: id, code: me, title, body, at: new Date().toISOString(), kind: poll ? "poll" : "post", options: poll ? options : [], pics }; d.threads.unshift(t); thSave(id, d); }
+    if (live() && t) { t.kind = t.kind || (poll ? "poll" : "post"); t.options = t.options || (poll ? options : []); t.pics = t.pics || pics; d.threads.unshift(t); }
     sb.disabled = false; if (t) { toast(poll ? "Poll started" : "Thread posted · +5 points"); go("b/" + id + "/t/" + t.id); } });
 }
 async function renderMembers(main, id) {   // owner, 9 Dec 2026: the members live on their own page, with badges

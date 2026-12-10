@@ -324,3 +324,13 @@ begin
   return b;
 end $$;
 notify pgrst, 'reload schema';
+
+-- 11. Photos in threads and comments (owner, 10 Dec 2026 12:30). Photos are shrunk on the phone (1280 px, JPEG ~0.72) and stored in the gallery bucket
+-- under the poster's own folder; a thread holds up to 4 photo links, a comment up to 2, and only links to our own gallery are allowed.
+alter table public.base_threads add column if not exists pics jsonb not null default '[]'::jsonb;
+alter table public.thread_comments add column if not exists pics jsonb not null default '[]'::jsonb;
+alter table public.base_threads drop constraint if exists base_threads_pics_ok;
+alter table public.base_threads add constraint base_threads_pics_ok check (jsonb_typeof(pics) = 'array' and jsonb_array_length(pics) <= 4 and not jsonb_path_exists(pics, '$[*] ? (!(@ like_regex "^https://[a-z0-9]+\\.supabase\\.co/storage/v1/object/public/gallery/"))'));
+alter table public.thread_comments drop constraint if exists thread_comments_pics_ok;
+alter table public.thread_comments add constraint thread_comments_pics_ok check (jsonb_typeof(pics) = 'array' and jsonb_array_length(pics) <= 2 and not jsonb_path_exists(pics, '$[*] ? (!(@ like_regex "^https://[a-z0-9]+\\.supabase\\.co/storage/v1/object/public/gallery/"))'));
+notify pgrst, 'reload schema';
