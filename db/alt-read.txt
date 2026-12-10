@@ -4911,3 +4911,5 @@ rocket-s-raikou-japanese-vs-series-1st-edition-holo-94 | ONEREAD-DONE | 2026-12-
 rocket-s-scyther-japanese-leaders-stadium-123-holo | ONEREAD-DONE | 2026-12-11 | replaced 43 sales of the last 12 months with 159 from Alt; pop 46 grades
 rocket-s-suicune-japanese-vs-series-1st-edition-holo-96 | ONEREAD-DONE | 2026-12-11 | replaced 43 sales of the last 12 months with 97 from Alt; pop 34 grades
 rocket-s-tyranitar-japanese-vs-series-1st-edition-holo-142 | ONEREAD-DONE | 2026-12-11 | replaced 44 sales of the last 12 months with 107 from Alt; pop 41 grades
+rocket-s-wobbuffet-japanese-vs-series-1st-edition-holo-93 | ONEREAD-DONE | 2026-12-11 | replaced 29 sales of the last 12 months with 63 from Alt; pop 30 grades
+rocket-s-zapdos-japanese-challenge-from-the-darkness-145-holo | ONEREAD-DONE | 2026-12-11 | replaced 56 sales of the last 12 months with 201 from Alt; pop 47 grades
