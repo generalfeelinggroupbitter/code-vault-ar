@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228449 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 228668 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46213,11 +46213,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-11-25 at $179
 
 ## 2019 Pokémon Hidden Fates Sylveon GX #SV76/SV94 Shiny Vault Holo
-`sylveon-gx-hidden-fates-shiny-vault-sv76` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`sylveon-gx-hidden-fates-shiny-vault-sv76` · checked 2026-12-11 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/f45ef69a-2409-4062-8165-1ca337233da8/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-13 at $329
-- **PSA 8**: 1 sale, newest 2026-06-25 at $180
-- **CGC 10**: 2 sales, newest 2026-11-09 at $225
+- **PSA 10**: 19 sales, newest 2026-12-07 at $360
+- **PSA 9**: 16 sales, newest 2026-12-08 at $180
+- **PSA 8**: 15 sales, newest 2026-10-19 at $180
+- **PSA 7**: 1 sale, newest 2026-09-15 at $114
+- **CGC 10**: 16 sales, newest 2026-12-08 at $170
+- **CGC 9.5**: 3 sales, newest 2026-09-19 at $139
+- **CGC 9**: 10 sales, newest 2026-10-11 at $162
+- **CGC 8.5**: 3 sales, newest 2026-08-16 at $130
+- **CGC 8**: 1 sale, newest 2026-03-05 at $120
+- **BGS 10**: 1 sale, newest 2026-08-02 at $375
+- **BGS 9.5**: 11 sales, newest 2026-10-11 at $243
+- **BGS 9**: 2 sales, newest 2026-11-11 at $170
+- **BGS Black Label 10**: 1 sale, newest 2026-08-09 at $6,100
+- **CGC 6**: 1 sale, newest 2026-04-19 at $106
+- **CGC 6.5**: 1 sale, newest 2026-09-22 at $10
+- **CGC Pristine 10**: 12 sales, newest 2026-12-06 at $330
+- **SGC 6**: 1 sale, newest 2026-10-18 at $127
+- **SGC 9**: 1 sale, newest 2026-05-27 at $165
 
 ## 2019 Pokémon Hidden Fates Tapu Bulu GX #SV91/SV94 Shiny Vault Holo
 `tapu-bulu-gx-hidden-fates-shiny-vault-sv91` · checked 2026-12-06 · eBay (3-year)
@@ -50623,9 +50638,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-04 at $75
 
 ## Pokémon SV Black Star Promo #172 Sylveon
-`sylveon-sv-black-star-promo-172-holo` · checked 2026-12-07 · -
+`sylveon-sv-black-star-promo-172-holo` · checked 2026-12-11 · https://alt.xyz/itm/0df8d19c-0c1c-4a23-aeb2-ee896df0b8b4/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $71
+- **PSA 10**: 16 sales, newest 2026-12-09 at $100
+- **PSA 9**: 14 sales, newest 2026-12-06 at $13
+- **PSA 8**: 12 sales, newest 2026-10-28 at $22
+- **PSA 6**: 1 sale, newest 2026-06-03 at $8
+- **CGC 10**: 16 sales, newest 2026-12-07 at $7
+- **CGC 9.5**: 6 sales, newest 2026-11-10 at $11
+- **CGC 9**: 16 sales, newest 2026-11-29 at $6
+- **CGC 8.5**: 4 sales, newest 2026-11-29 at $2
+- **CGC 8**: 4 sales, newest 2026-11-15 at $11
+- **BGS 9.5**: 2 sales, newest 2026-11-01 at $16
+- **CGC 7.5**: 2 sales, newest 2026-11-29 at $2
+- **CGC Authentic**: 5 sales, newest 2026-11-02 at $9
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $65
 
 ## Pokémon SV Black Star Promo #173 Eevee
 `eevee-sv-black-star-promo-173-holo` · checked 2026-12-10 · https://alt.xyz/itm/0ece7a27-af46-4f36-8c37-8325c5432b45/sold
