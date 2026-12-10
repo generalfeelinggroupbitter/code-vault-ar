@@ -4795,3 +4795,5 @@ poliwag-japanese-vending-series-1-60 | ONEREAD-DONE | 2026-12-10 | replaced 10 s
 poliwhirl-japanese-vending-series-1-61 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 63 from Alt; pop 23 grades
 poliwrath-ex-unseen-forces-holo-11 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 68 from Alt; pop 27 grades
 poliwrath-japanese-split-earth-1st-edition-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 44 from Alt; pop 27 grades
+poliwrath-japanese-split-earth-holo-52 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 20 from Alt; pop 17 grades
+poliwrath-japanese-topsun-blue-back-62 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 13 from Alt; pop 9 grades

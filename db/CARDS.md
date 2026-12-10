@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 207076 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 207100 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -324,9 +324,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-01 at $1,159
 
 ## 1995 Pokémon Japanese Topsun Blue Back Poliwrath #62
-`poliwrath-japanese-topsun-blue-back-62` · checked 2026-12-05 · -
+`poliwrath-japanese-topsun-blue-back-62` · checked 2026-12-10 · https://alt.xyz/itm/4957e2dc-aad3-4385-a176-8f7dd45b5f42/sold
 
-- **PSA 10**: 1 sale, newest 2025-10-13 at $425
+- **PSA 10**: 4 sales, newest 2026-11-08 at $1,110
+- **PSA 9**: 4 sales, newest 2026-10-07 at $173
+- **PSA 8**: 6 sales, newest 2026-11-29 at $46
 
 ## 1995 Pokémon Japanese Topsun Blue Back Primeape #57
 `primeape-japanese-topsun-blue-back-57` · checked 2026-12-05 · -
@@ -24164,10 +24166,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-26 at $113
 
 ## 2002 Pokémon Japanese Split Earth Poliwrath #052 Holo (Unlimited)
-`poliwrath-japanese-split-earth-holo-52` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`poliwrath-japanese-split-earth-holo-52` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/8b9c92ea-eafd-4023-96a7-25a28bd7cb18/sold
 
-- **PSA 10**: 8 sales, newest 2026-10-04 at $3,000
-- **PSA 9**: 1 sale, newest 2026-10-30 at $1,050
+- **PSA 10**: 15 sales, newest 2026-10-04 at $3,000
+- **PSA 9**: 3 sales, newest 2026-10-30 at $1,050
+- **PSA 8**: 1 sale, newest 2026-05-31 at $381
+- **CGC 8**: 1 sale, newest 2026-04-21 at $180
 
 ## 2002 Pokémon Japanese Split Earth Poliwrath #052 Holo 1st Edition
 `poliwrath-japanese-split-earth-1st-edition-holo-52` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/32107d70-7116-420c-a1d9-0c517e51689d/sold

@@ -25,63 +25,130 @@
   {
    "d": "2026-10-30",
    "g": "PSA 9",
-   "usd": 1050.0,
-   "v": "Fanatics Collect (buy now)"
+   "usd": 1050,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-10-04",
    "g": "PSA 10",
-   "usd": 3000.0,
-   "v": "eBay (buy now)"
+   "usd": 3000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-01",
    "g": "PSA 10",
-   "usd": 3000.0,
-   "v": "eBay (buy now)"
+   "usd": 3000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 893,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-01",
+   "g": "PSA 10",
+   "usd": 1750,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-13",
+   "g": "PSA 9",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "PSA 10",
+   "usd": 1301,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-06-10",
    "g": "PSA 10",
-   "usd": 2340.0,
-   "v": "eBay (auction, 33 bids)"
+   "usd": 2340,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 8",
+   "usd": 381,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-13",
    "g": "PSA 10",
-   "usd": 2500.0,
-   "v": "eBay (auction, 1 bids)"
+   "usd": 2500,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-06",
    "g": "PSA 10",
-   "usd": 2070.0,
-   "v": "eBay (auction, 55 bids)"
+   "usd": 2070,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-01",
    "g": "PSA 10",
-   "usd": 2200.0,
-   "v": "eBay (buy now)"
+   "usd": 2200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "CGC 8",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-12",
    "g": "PSA 10",
-   "usd": 2300.0,
-   "v": "eBay (buy now)"
+   "usd": 2300,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-03-31",
    "g": "PSA 10",
-   "usd": 2100.0,
-   "v": "eBay (buy now)"
+   "usd": 2100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-16",
+   "g": "PSA 10",
+   "usd": 1050,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-12-29",
+   "g": "PSA 10",
+   "usd": 336,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "noSales": [],
  "note": "Japanese Split Earth (e-Card), card 052/088. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
   "Fanatics Collect",
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/8b9c92ea-eafd-4023-96a7-25a28bd7cb18/sold"
  ],
  "searched": [
   "eBay",
@@ -89,7 +156,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-10",
  "why": "set",
  "story": [
   [
@@ -103,7 +170,27 @@
  ],
  "pop": [
   [
-   "PSA 2",
+   "PSA 10",
+   64
+  ],
+  [
+   "PSA 9",
+   44
+  ],
+  [
+   "PSA 8",
+   17
+  ],
+  [
+   "PSA 7",
+   8
+  ],
+  [
+   "PSA 6",
+   4
+  ],
+  [
+   "PSA 5",
    1
   ],
   [
@@ -111,28 +198,44 @@
    1
   ],
   [
-   "PSA 5",
+   "PSA 2",
    1
   ],
   [
-   "PSA 6",
+   "BGS 9.5",
+   2
+  ],
+  [
+   "BGS 9",
+   1
+  ],
+  [
+   "CGC 10",
+   2
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC 8",
    4
   ],
   [
-   "PSA 7",
-   8
+   "CGC 7",
+   2
   ],
   [
-   "PSA 8",
-   17
+   "CGC 4",
+   1
   ],
   [
-   "PSA 9",
-   44
-  ],
-  [
-   "PSA 10",
-   64
+   "CGC Pristine 10",
+   1
   ]
  ]
 }
