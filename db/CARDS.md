@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 191562 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 191630 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22974,8 +22974,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-09 at $89
 
 ## 2002 Pokémon Japanese Mysterious Mountains Magcargo #056 Holo 1st Edition
-`magcargo-japanese-mysterious-mountains-1st-edition-holo-56` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`magcargo-japanese-mysterious-mountains-1st-edition-holo-56` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/526f2c77-dc91-48b4-b68b-767743e6d949/sold
 
+- **PSA 10**: 15 sales, newest 2026-11-12 at $546
+- **PSA 9**: 10 sales, newest 2026-11-05 at $250
+- **PSA 8**: 2 sales, newest 2026-03-08 at $85
+- **CGC 10**: 2 sales, newest 2026-08-14 at $200
+- **CGC 8.5**: 1 sale, newest 2026-06-21 at $84
+- **BGS 9.5**: 1 sale, newest 2026-01-13 at $90
 - **CGC 6**: 1 sale, newest 2026-11-06 at $100
 
 ## 2002 Pokémon Japanese Mysterious Mountains Moltres #019 Holo (Unlimited)
@@ -23283,9 +23289,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $58
 
 ## 2002 Pokémon Japanese Split Earth Magcargo #020 Holo 1st Edition
-`magcargo-japanese-split-earth-1st-edition-holo-20` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`magcargo-japanese-split-earth-1st-edition-holo-20` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/81269b71-f7d4-4c0d-b896-0f2091a27ab6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $528
+- **PSA 10**: 16 sales, newest 2026-11-16 at $1,200
+- **PSA 9**: 7 sales, newest 2026-11-23 at $200
+- **PSA 8**: 2 sales, newest 2026-11-14 at $153
+- **PSA 6**: 2 sales, newest 2026-04-01 at $60
+- **CGC 10**: 2 sales, newest 2026-08-15 at $190
+- **CGC 9**: 4 sales, newest 2026-06-25 at $100
+- **CGC 8**: 2 sales, newest 2026-07-25 at $65
+- **BGS 10**: 1 sale, newest 2025-12-18 at $264
+- **CGC 6.5**: 1 sale, newest 2026-04-06 at $46
+- **CGC 7.5**: 1 sale, newest 2026-06-07 at $70
+- **CGC Pristine 10**: 1 sale, newest 2025-12-15 at $421
 
 ## 2002 Pokémon Japanese Split Earth Pikachu #033 (Unlimited)
 `pikachu-japanese-split-earth-33` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
