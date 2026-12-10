@@ -257,3 +257,6 @@ pichu-ex-power-keepers-reverse-holo-21 | PSA 8 | $45 | 2025-12-27 | Alt-reported
 pikachu-ex-holon-phantoms-reverse-holo-78 | PSA 5 | $41 | 2025-12-17 | Alt-reported eBay (auction) | grade median $180 | OPEN
 pikachu-ex-power-keepers-reverse-holo-57 | PSA 8 | $57 | 2026-08-10 | Alt-reported eBay (auction) | grade median $374 | OPEN
 pikachu-ex-power-keepers-reverse-holo-57 | PSA 7 | $32 | 2025-12-17 | Alt-reported eBay (best offer) | grade median $150 | OPEN
+pikachu-japanese-vending-series-1-25 | PSA 8 | $77 | 2026-03-08 | Alt-reported eBay (auction) | grade median $316 | OPEN
+pikachu-japanese-vending-series-1-25 | PSA 8 | $25 | 2025-12-20 | Alt-reported eBay (auction) | grade median $316 | OPEN
+pikachu-legendary-collection-reverse-holo-86 | PSA 3 | $301 | 2026-03-20 | Alt-reported eBay (auction) | grade median $1,412 | OPEN
