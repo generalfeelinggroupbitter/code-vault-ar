@@ -16,6 +16,48 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-15",
+   "g": "CGC 8",
+   "usd": 241,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "CGC Authentic",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "CGC 9",
+   "usd": 299,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "CGC 9",
+   "usd": 77,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-25",
+   "g": "CGC 8",
+   "usd": 240,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "CGC 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-12-14",
+   "g": "CGC 10",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2025-04-24",
    "g": "PSA 9",
    "usd": 109.99,
@@ -25,9 +67,10 @@
  "noSales": [],
  "note": "English card, EX Hidden Legends 2004.",
  "sources": [
-  "eBay"
+  "eBay",
+  "https://alt.xyz/itm/0cc0156d-7805-421b-bad4-3ce522c70aeb/sold"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-10",
  "lang": "en",
  "nonHolo": false,
  "searched": [
@@ -38,6 +81,70 @@
   "eBay"
  ],
  "pop": [
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "BGS 7",
+   1
+  ],
+  [
+   "CGC 10",
+   6
+  ],
+  [
+   "CGC 9.5",
+   4
+  ],
+  [
+   "CGC 9",
+   23
+  ],
+  [
+   "CGC 8.5",
+   7
+  ],
+  [
+   "CGC 8",
+   9
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC 3",
+   1
+  ],
+  [
+   "CGC Authentic",
+   2
+  ],
   [
    "PSA 10",
    5

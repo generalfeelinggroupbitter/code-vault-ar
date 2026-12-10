@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 201782 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 201831 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -29224,9 +29224,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $54
 
 ## 2004 Pokémon EX Hidden Legends Ninetales #22 Reverse Holo
-`ninetales-ex-hidden-legends-reverse-holo-22` · checked 2026-12-06 · eBay
+`ninetales-ex-hidden-legends-reverse-holo-22` · checked 2026-12-10 · eBay, https://alt.xyz/itm/0cc0156d-7805-421b-bad4-3ce522c70aeb/sold
 
 - **PSA 9**: 1 sale, newest 2025-04-24 at $110
+- **CGC 10**: 2 sales, newest 2026-03-08 at $200
+- **CGC 9**: 2 sales, newest 2026-10-02 at $299
+- **CGC 8**: 2 sales, newest 2026-10-15 at $241
+- **CGC Authentic**: 1 sale, newest 2026-10-12 at $150
 
 ## 2004 Pokémon EX Hidden Legends Ninetales ex ex #96 Holo
 `ninetales-ex-ex-hidden-legends-holo-96` · checked 2026-12-06 · Fanatics, Heritage, eBay
@@ -32149,9 +32153,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-08 at $1,775
 
 ## 2005 Pokémon EX Emerald Ninetales #38 Reverse Holo
-`ninetales-ex-emerald-reverse-holo-38` · checked 2026-12-08 · eBay
+`ninetales-ex-emerald-reverse-holo-38` · checked 2026-12-10 · eBay, https://alt.xyz/itm/ef90a382-05d9-4276-9a37-90f048121576/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-14 at $1,181
+- **PSA 10**: 2 sales, newest 2026-11-01 at $12,000
+- **PSA 9**: 14 sales, newest 2026-11-01 at $960
+- **PSA 8**: 9 sales, newest 2026-11-25 at $350
+- **PSA 7**: 2 sales, newest 2026-09-11 at $255
+- **PSA 5**: 1 sale, newest 2026-06-29 at $130
+- **CGC 10**: 6 sales, newest 2026-12-03 at $1,000
+- **CGC 9.5**: 1 sale, newest 2026-09-29 at $800
+- **CGC 9**: 3 sales, newest 2026-08-23 at $240
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $499
+- **CGC 8**: 1 sale, newest 2026-12-03 at $225
+- **BGS 9**: 2 sales, newest 2026-11-30 at $307
+- **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $1,651
 
 ## 2005 Pokémon EX Emerald Numel #57 Reverse Holo
 `numel-ex-emerald-reverse-holo-57` · checked 2026-12-08 · eBay
