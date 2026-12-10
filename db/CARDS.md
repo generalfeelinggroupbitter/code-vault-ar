@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 187981 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 188073 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23093,11 +23093,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-10-25 at $457
 
 ## 2002 Pokémon Japanese Split Earth Ledian #007 Holo (Unlimited)
-`ledian-japanese-split-earth-holo-7` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`ledian-japanese-split-earth-holo-7` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/c9495d57-1165-430f-82ec-fb68a2d71d72/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-16 at $74
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $86
-- **CGC 6.5**: 1 sale, newest 2026-11-09 at $58
+- **PSA 10**: 7 sales, newest 2026-10-08 at $1,148
+- **PSA 9**: 2 sales, newest 2026-07-16 at $150
+- **PSA 8**: 3 sales, newest 2026-08-16 at $94
+- **PSA 7**: 1 sale, newest 2026-11-15 at $74
+- **PSA 6**: 1 sale, newest 2026-02-02 at $32
+- **CGC 10**: 2 sales, newest 2026-03-27 at $170
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $86
+- **CGC 8**: 3 sales, newest 2026-08-02 at $67
+- **BGS 9.5**: 1 sale, newest 2026-09-06 at $138
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $58
 
 ## 2002 Pokémon Japanese Split Earth Ledian #007 Holo 1st Edition
 `ledian-japanese-split-earth-1st-edition-holo-7` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/cd87fcf4-9a7b-4e72-b38f-400ae9ac44e6/sold
@@ -25982,11 +25989,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-06 at $1,894
 
 ## 2002 Pokémon Skyridge Holo Ledian #H14/165
-`ledian-skyridge-holo-h14` · checked 2026-12-04 · Fanatics, Goldin
+`ledian-skyridge-holo-h14` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/03402574-e293-4470-930f-23ca3e87969e/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-28 at $10,492
-- **PSA 9**: 3 sales, newest 2026-11-30 at $456
-- **CGC 9**: 1 sale, newest 2026-06-08 at $305
+- **PSA 10**: 15 sales, newest 2026-12-06 at $2,550
+- **PSA 9**: 15 sales, newest 2026-11-29 at $456
+- **PSA 8**: 12 sales, newest 2026-12-07 at $339
+- **PSA 7**: 6 sales, newest 2026-12-03 at $224
+- **PSA 6**: 2 sales, newest 2026-10-13 at $297
+- **PSA 4**: 1 sale, newest 2026-09-20 at $118
+- **PSA 3**: 1 sale, newest 2026-08-24 at $150
+- **PSA 1**: 2 sales, newest 2026-11-01 at $50
+- **CGC 10**: 6 sales, newest 2026-09-25 at $750
+- **CGC 9**: 6 sales, newest 2026-11-28 at $340
+- **CGC 8.5**: 2 sales, newest 2026-10-28 at $595
+- **BGS 9.5**: 3 sales, newest 2026-11-11 at $830
+- **CGC 6.5**: 1 sale, newest 2026-11-19 at $181
+- **CGC Pristine 10**: 6 sales, newest 2026-12-07 at $1,394
+- **PSA 8.5**: 1 sale, newest 2026-07-27 at $500
 
 ## 2002 Pokémon Skyridge Holo Magcargo #H16/165
 `magcargo-skyridge-holo-h16` · checked 2026-12-04 · Fanatics, Goldin
