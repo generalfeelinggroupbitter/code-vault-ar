@@ -4835,3 +4835,5 @@ raichu-expedition-holo-25 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the 
 raichu-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-11 | replaced 26 sales of the last 12 months with 28 from Alt; pop 25 grades
 raichu-japanese-split-earth-1st-edition-holo-35 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 50 from Alt; pop 22 grades
 raichu-japanese-split-earth-holo-35 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 17 from Alt; pop 19 grades
+raichu-japanese-vending-series-2-26 | ONEREAD-DONE | 2026-12-11 | replaced 41 sales of the last 12 months with 54 from Alt; pop 15 grades
+raichu-lv-x-stormfront-holo-99 | ONEREAD-DONE | 2026-12-11 | replaced 96 sales of the last 12 months with 102 from Alt; pop 32 grades
