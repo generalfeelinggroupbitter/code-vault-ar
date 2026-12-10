@@ -4728,3 +4728,5 @@ paras-japanese-topsun-blue-back-46 | ONEREAD-DONE | 2026-12-10 | replaced 0 sale
 parasect-aquapolis-reverse-holo-27 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 24 from Alt; pop 19 grades
 parasect-japanese-vending-series-1-47 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 77 from Alt; pop 24 grades
 pecharunt-sv-black-star-promo-129-holo | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 125 from Alt; pop 26 grades
+persian-ex-holon-phantoms-reverse-holo-48 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 40 from Alt; pop 29 grades
+phione-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 10 from Alt; pop 5 grades

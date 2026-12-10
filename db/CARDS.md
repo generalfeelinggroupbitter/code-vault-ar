@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 203591 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 203631 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35676,9 +35676,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-09-12 at $400
 
 ## 2006 Pokémon EX Holon Phantoms Persian #48 Reverse Holo
-`persian-ex-holon-phantoms-reverse-holo-48` · checked 2026-12-07 · eBay
+`persian-ex-holon-phantoms-reverse-holo-48` · checked 2026-12-10 · eBay, https://alt.xyz/itm/04685141-ea55-4bc6-a814-c1dff567b8a2/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $8,000
+- **PSA 10**: 5 sales, newest 2026-11-26 at $7,800
+- **PSA 9**: 14 sales, newest 2026-11-15 at $528
+- **PSA 8**: 4 sales, newest 2026-09-28 at $210
+- **PSA 7**: 1 sale, newest 2026-09-13 at $100
+- **CGC 10**: 7 sales, newest 2026-11-15 at $336
+- **CGC 9.5**: 2 sales, newest 2026-10-28 at $882
+- **CGC 9**: 1 sale, newest 2026-10-04 at $198
+- **CGC 8**: 4 sales, newest 2026-09-27 at $130
+- **BGS 8.5**: 1 sale, newest 2026-10-07 at $175
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $13
 
 ## 2006 Pokémon EX Holon Phantoms Pichu #76 Reverse Holo
 `pichu-ex-holon-phantoms-reverse-holo-76` · checked 2026-12-06 · eBay
@@ -45870,10 +45879,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-06-09 at $38
 
 ## Pokémon Japanese Diamond & Pearl Dawn Dash Phione 1st Edition Holo
-`phione-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
+`phione-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/513ef303-079f-4b21-ac50-18c30d9a653b/sold
 
 - **PSA 10**: 6 sales, newest 2026-10-02 at $260
 - **PSA 9**: 3 sales, newest 2026-09-28 at $48
+- **PSA 7**: 1 sale, newest 2026-05-26 at $24
 
 ## Pokémon Japanese Diamond & Pearl Moonlit Pursuit Rotom Holo #518
 `rotom-japanese-diamond-pearl-moonlit-pursuit-holo-518` · checked 2026-12-08 · -
