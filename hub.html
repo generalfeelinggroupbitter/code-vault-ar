@@ -631,7 +631,6 @@ async function applySocial(publish) {   // pull the shared side from Supabase in
   INDEX = CVSocial.index(); BASES = CVSocial.bases();
   store.set("crew", CVSocial.crew()); store.set("requests", CVSocial.requests()); store.set("sent", CVSocial.sent()); store.set("following", CVSocial.crew()); store.set("bases", CVSocial.myBaseIds());
   BASES.forEach((b) => { store.set("bpic." + b.id, b.pic || ""); if (b.theme) store.set("bgym." + b.id, b.theme); });
-  CVSocial.myPlan().catch(() => null);   // a plan unlocked with a code follows the account to any phone
   if (publish) CVSocial.autoPublish();   // your card and shared vault (private vaults are still shared with your crew; the page decides who sees them)
   CVSocial.notifyCheck();
   return true;
@@ -2079,8 +2078,6 @@ function renderMe(main) {
   main.append(el("h2", "", me.code ? "@" + me.code : "Pick your Code Name"));
   { const pr = el("button", "setrow planrow"); pr.type = "button"; pr.append(el("span", "", "Subscription plans"), el("b", "", CVPlans.plan().name), el("i", "", "›"));   // owner, 9 Dec 17:31: make it clear Code Name is where you subscribe
     pr.addEventListener("click", () => go("me/plans")); main.append(pr); }
-  { const rr = el("button", "setrow coderow"); rr.type = "button"; rr.append(el("span", "", "Redeem a code"), el("i", "", "›"));   // owner, 10 Dec 16:54: creators get Unlimited with a code
-    rr.addEventListener("click", () => { go("me/plans"); setTimeout(() => { const i = document.getElementById("codeIn"); if (i) { i.scrollIntoView({ block: "center" }); i.focus(); } }, 350); }); main.append(rr); }
   const f1 = el("label", "field"), w = el("div", "cnwrap"), cn = el("input"), hint = el("div", "hint");
   cn.value = me.code; cn.placeholder = "yourname"; cn.autocapitalize = "off"; cn.spellcheck = false; cn.maxLength = 20;
   w.append(el("i", "", "@"), cn); f1.append(el("span", "", "Code Name"), w, hint);
@@ -2133,18 +2130,6 @@ function renderMe(main) {
 }
 
 /* ---------- Code Name › Subscription plans (owner, 9 Dec 2026 17:37) ---------- */
-function redeemBox() {   // owner, 10 Dec 16:54: "a redeem code area so that I can give out codes to creators so they can have the unlimited plan"
-  const b = el("div", "redeem"); b.id = "redeem"; b.append(el("h3", "", "Redeem a code"), el("p", "", "Got a code from Code Vault? Enter it to unlock your plan."));
-  const r = el("form", "rr"), i = el("input"); i.id = "codeIn"; i.placeholder = "e.g. CREATOR-ABCD"; i.autocomplete = "off"; i.autocapitalize = "characters"; i.maxLength = 32;
-  const go_ = el("button", "mini", "Redeem"); go_.type = "submit"; r.append(i, go_); const m = el("div", "msg"); b.append(r, m);
-  r.addEventListener("submit", async (e) => { e.preventDefault(); const c = i.value.trim(); if (!c) { m.className = "msg bad"; m.textContent = "Type your code first"; return; }
-    if (!live()) { m.className = "msg bad"; m.textContent = "Sign in first to redeem a code"; return; }
-    go_.disabled = true; m.className = "msg"; m.textContent = "Checking…";
-    try { const res = await CVSocial.redeem(c); const p = CVPlans.PLANS.find((x) => x.id === (res && res.plan)); const d = res && res.until ? new Date(res.until).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "";
-      toast("🎉 " + (p ? p.name : "Plan") + " unlocked" + (d ? " until " + d : "")); render(); }
-    catch (er) { let t = ""; try { t = JSON.parse(er.message).message; } catch (x) { t = ""; } m.className = "msg bad"; m.textContent = t || "That code didn't work"; go_.disabled = false; } });
-  return b;
-}
 function renderPlans(main) {
   const back = el("button", "piclink", "‹ Code Name"); back.type = "button"; back.addEventListener("click", () => go("me")); main.append(back);
   main.append(el("h2", "", "Subscription plans"));
@@ -2164,11 +2149,11 @@ function renderPlans(main) {
     same.forEach((x) => ul.append(el("li", "", x)));
     if (more.length) { ul.append(el("li", "pkey", below ? "Extra with " + p.name : "")); more.forEach((x) => ul.append(el("li", "hl", x))); }
     c.append(ul);
-    const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "unlimited" ? "Try 3 days free" : "Choose Plus"); b.type = "button";
+    const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "unlimited" ? "Go Unlimited" : "Choose Plus"); b.type = "button";
     if (p.id === cur.id || p.id === "free") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
     c.append(b); box.append(c);
   });
-  main.append(box, redeemBox(), el("div", "plannote", CVPlans.TRIAL_NOTE + " " + CVPlans.LAUNCH_NOTE));   // owner, 10 Dec 16:53-16:54: 3 days of Unlimited free, then it switches to paid Unlimited
+  main.append(box, el("div", "plannote", CVPlans.LAUNCH_NOTE));   // 10 Dec 17:06 (owner): the free trial and creator codes come from Apple and Google at launch, not the app
 }
 
 /* ---------- routing ---------- */
