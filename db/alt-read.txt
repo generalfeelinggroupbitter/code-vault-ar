@@ -5103,3 +5103,5 @@ steelix-japanese-neo-genesis-holo-208 | ONEREAD-DONE | 2026-12-11 | replaced 6 s
 steelix-japanese-wind-from-the-sea-1st-edition-holo-73 | ONEREAD-DONE | 2026-12-11 | replaced 20 sales of the last 12 months with 44 from Alt; pop 26 grades
 steelix-skyridge-holo-h29 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 78 from Alt; pop 34 grades
 sudowoodo-aquapolis-holo-h24 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 85 from Alt; pop 35 grades
+sudowoodo-aquapolis-reverse-holo-36 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 19 from Alt; pop 20 grades
+sudowoodo-ex-unseen-forces-reverse-holo-15 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 43 from Alt; pop 22 grades

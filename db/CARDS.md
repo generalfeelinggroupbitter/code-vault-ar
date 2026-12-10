@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 226743 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 226804 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23040,9 +23040,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-22 at $50
 
 ## 2002 Pokémon Aquapolis Reverse Holo Sudowoodo #36/165
-`sudowoodo-aquapolis-reverse-holo-36` · checked 2026-12-04 · Fanatics
+`sudowoodo-aquapolis-reverse-holo-36` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/f9b3a204-a350-4d41-843a-36c19d34fea3/sold
 
-- **CGC 6**: 1 sale, newest 2026-11-23 at $53
+- **PSA 9**: 4 sales, newest 2026-10-02 at $450
+- **PSA 8**: 3 sales, newest 2026-11-01 at $252
+- **PSA 7**: 2 sales, newest 2026-10-14 at $100
+- **PSA 6**: 3 sales, newest 2026-09-15 at $56
+- **CGC 8.5**: 2 sales, newest 2026-11-26 at $154
+- **CGC 8**: 1 sale, newest 2026-07-19 at $62
+- **CGC 7**: 1 sale, newest 2026-10-04 at $86
+- **BGS 8**: 1 sale, newest 2026-09-18 at $50
+- **CGC 6**: 1 sale, newest 2026-11-22 at $53
+- **PSA 8.5**: 1 sale, newest 2026-03-09 at $120
 
 ## 2002 Pokémon Aquapolis Reverse Holo Tangela #112/165
 `tangela-aquapolis-reverse-holo-112` · checked 2026-12-04 · Fanatics, Goldin
@@ -36312,9 +36321,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-01 at $148
 
 ## 2005 Pokémon EX Unseen Forces Sudowoodo #15 Reverse Holo
-`sudowoodo-ex-unseen-forces-reverse-holo-15` · checked 2026-12-06 · eBay, Goldin, Heritage
+`sudowoodo-ex-unseen-forces-reverse-holo-15` · checked 2026-12-11 · eBay, Goldin, Heritage, https://alt.xyz/itm/23925b8f-6d2a-4761-a91c-e3fe9b8b47ac/sold
 
-- **PSA 10**: 1 sale, newest 2024-08-28 at $124
+- **PSA 10**: 7 sales, newest 2026-11-02 at $5,150
+- **PSA 9**: 11 sales, newest 2026-11-08 at $535
+- **PSA 8**: 6 sales, newest 2026-09-09 at $221
+- **PSA 7**: 6 sales, newest 2026-10-26 at $218
+- **PSA 6**: 1 sale, newest 2026-08-17 at $52
+- **CGC 10**: 5 sales, newest 2026-12-06 at $475
+- **CGC 9.5**: 3 sales, newest 2026-02-22 at $118
+- **CGC 9**: 3 sales, newest 2026-10-18 at $210
+- **CGC 8.5**: 1 sale, newest 2026-09-24 at $190
+- **CGC 3**: 1 sale, newest 2026-08-02 at $18
 
 ## 2005 Pokémon EX Unseen Forces Suicune #115 Gold Star Holo
 `suicune-ex-unseen-forces-gold-star-holo-115` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
