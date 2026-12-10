@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 223360 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 223389 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25433,9 +25433,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-08 at $26
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowking #052 (Unlimited)
-`slowking-japanese-wind-from-the-sea-52` · checked 2026-12-04 · eBay (3-year)
+`slowking-japanese-wind-from-the-sea-52` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/c8deb6f5-022f-46a7-b862-a90952292303/sold
 
 - **PSA 10**: 1 sale, newest 2026-04-26 at $970
+- **PSA 9**: 1 sale, newest 2026-11-27 at $314
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $17
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowking #052 1st Edition
 `slowking-japanese-wind-from-the-sea-1st-edition-52` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/1fa6737d-7573-45d3-9463-db51cd31df48/sold
@@ -25453,11 +25455,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-14 at $4,400
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowking #053 Holo 1st Edition
-`slowking-japanese-wind-from-the-sea-1st-edition-holo-53` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`slowking-japanese-wind-from-the-sea-1st-edition-holo-53` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/6633567d-7de6-4bb4-aff4-97b9370eee12/sold
 
-- **PSA 10**: 27 sales, newest 2026-11-30 at $2,760
-- **PSA 9**: 2 sales, newest 2026-10-29 at $1,225
-- **BGS 8.5**: 1 sale, newest 2026-11-30 at $276
+- **PSA 10**: 15 sales, newest 2026-11-29 at $2,760
+- **PSA 9**: 14 sales, newest 2026-11-19 at $780
+- **PSA 8**: 8 sales, newest 2026-10-20 at $750
+- **PSA 7**: 5 sales, newest 2026-12-02 at $335
+- **PSA 6**: 5 sales, newest 2026-12-09 at $255
+- **PSA 5**: 1 sale, newest 2026-10-30 at $275
+- **CGC 9**: 3 sales, newest 2026-03-20 at $200
+- **CGC 7**: 1 sale, newest 2026-01-21 at $90
+- **BGS 9.5**: 2 sales, newest 2026-07-02 at $1,206
+- **BGS 8.5**: 1 sale, newest 2026-11-29 at $276
+- **CGC Authentic**: 2 sales, newest 2026-01-31 at $67
 
 ## 2002 Pokémon Japanese Wind from the Sea Slowpoke #031 1st Edition
 `slowpoke-japanese-wind-from-the-sea-1st-edition-31` · checked 2026-12-04 · eBay (3-year)
