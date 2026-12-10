@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 174931 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 175165 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22102,14 +22102,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-11-22 at $4,051
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gyarados #028 Holo (Unlimited)
-`gyarados-japanese-mysterious-mountains-holo-28` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`gyarados-japanese-mysterious-mountains-holo-28` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/b18af313-f47f-4b4a-b505-c13eeed03d13/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-04 at $10,000
-- **PSA 8**: 2 sales, newest 2026-11-30 at $1,140
-- **PSA 7**: 1 sale, newest 2026-10-10 at $1,150
+- **PSA 10**: 10 sales, newest 2026-11-05 at $9,800
+- **PSA 9**: 4 sales, newest 2026-12-03 at $1,625
+- **PSA 8**: 3 sales, newest 2026-10-04 at $946
+- **PSA 7**: 2 sales, newest 2026-10-10 at $1,150
+- **PSA 6**: 2 sales, newest 2026-07-12 at $560
+- **PSA 5**: 1 sale, newest 2026-03-08 at $397
+- **PSA 2**: 1 sale, newest 2026-05-20 at $295
 - **BGS 10**: 1 sale, newest 2025-08-31 at $2,750
 - **BGS 3**: 1 sale, newest 2026-10-07 at $345
 - **CGC 4**: 1 sale, newest 2026-11-27 at $400
+- **CGC 6**: 1 sale, newest 2026-11-06 at $854
+- **CGC 6.5**: 1 sale, newest 2026-06-08 at $650
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gyarados #028 Holo 1st Edition
 `gyarados-japanese-mysterious-mountains-1st-edition-holo-28` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/7c05a0c4-ac3c-4790-a55c-40df5df35097/sold
@@ -23777,13 +23783,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-10-15 at $13,669
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Gyarados #12/110
-`gyarados-legendary-collection-reverse-holo-12` · checked 2026-12-04 · Fanatics, Goldin
+`gyarados-legendary-collection-reverse-holo-12` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/121464d9-34b1-4c65-b4c0-dda16a7142f2/sold
 
-- **PSA 8**: 1 sale, newest 2026-05-25 at $1,098
-- **PSA 7**: 1 sale, newest 2026-11-30 at $1,470
-- **PSA 4**: 1 sale, newest 2023-09-08 at $73
-- **CGC 10**: 1 sale, newest 2025-10-19 at $2,562
-- **CGC 9.5**: 1 sale, newest 2026-09-28 at $13,752
+- **PSA 10**: 5 sales, newest 2026-11-12 at $120,257
+- **PSA 9**: 12 sales, newest 2026-11-26 at $7,200
+- **PSA 8**: 12 sales, newest 2026-12-07 at $2,200
+- **PSA 7**: 13 sales, newest 2026-12-08 at $1,300
+- **PSA 6**: 16 sales, newest 2026-12-09 at $950
+- **PSA 5**: 16 sales, newest 2026-12-04 at $590
+- **PSA 4**: 8 sales, newest 2026-11-30 at $575
+- **PSA 3**: 5 sales, newest 2026-11-12 at $558
+- **PSA 2**: 5 sales, newest 2026-10-08 at $450
+- **PSA 1**: 15 sales, newest 2026-11-28 at $400
+- **CGC 10**: 5 sales, newest 2026-11-05 at $13,101
+- **CGC 9.5**: 1 sale, newest 2026-09-27 at $13,752
+- **CGC 9**: 16 sales, newest 2026-12-07 at $4,300
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $1,500
+- **CGC 8**: 14 sales, newest 2026-11-17 at $1,500
+- **CGC 7**: 5 sales, newest 2026-09-20 at $999
+- **BGS 9.5**: 3 sales, newest 2026-10-11 at $27,000
+- **BGS 9**: 15 sales, newest 2026-11-10 at $5,433
+- **BGS 8.5**: 8 sales, newest 2026-11-05 at $2,040
+- **BGS 8**: 5 sales, newest 2026-08-26 at $911
+- **BGS 4.5**: 1 sale, newest 2026-11-16 at $407
+- **BGS 7.5**: 2 sales, newest 2026-03-22 at $598
+- **CGC 3.5**: 1 sale, newest 2025-12-27 at $143
+- **CGC 4**: 3 sales, newest 2026-10-01 at $594
+- **CGC 4.5**: 1 sale, newest 2026-09-06 at $474
+- **CGC 5.5**: 1 sale, newest 2026-07-22 at $600
+- **CGC 6**: 8 sales, newest 2026-11-29 at $560
+- **CGC 6.5**: 1 sale, newest 2026-09-29 at $978
+- **CGC 7.5**: 4 sales, newest 2026-11-16 at $989
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $900
+- **PSA 1.5**: 2 sales, newest 2026-06-03 at $650
+- **TAG 9**: 2 sales, newest 2026-11-12 at $8,604
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Haunter #46/110
 `haunter-legendary-collection-reverse-holo-46` · checked 2026-12-04 · Fanatics, Goldin
