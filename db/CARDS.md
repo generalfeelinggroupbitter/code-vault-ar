@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 194316 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 194365 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22661,9 +22661,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-06-21 at $48
 
 ## 2002 Pokémon Expedition Reverse Holo Meganium #53/165
-`meganium-expedition-reverse-holo-53` · checked 2026-12-04 · Fanatics
+`meganium-expedition-reverse-holo-53` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/cdb3db7e-3926-45cd-a918-0b524af9dd07/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-30 at $126
+- **PSA 10**: 2 sales, newest 2026-10-11 at $10,800
+- **PSA 9**: 10 sales, newest 2026-11-26 at $286
+- **PSA 8**: 10 sales, newest 2026-10-25 at $200
+- **PSA 7**: 3 sales, newest 2026-10-09 at $100
+- **PSA 6**: 6 sales, newest 2026-10-19 at $90
+- **PSA 1**: 2 sales, newest 2026-10-28 at $90
+- **CGC 10**: 2 sales, newest 2026-03-03 at $112
+- **CGC 9**: 3 sales, newest 2026-11-29 at $126
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $74
+- **CGC 7.5**: 1 sale, newest 2026-09-11 at $41
+- **CGC Pristine 10**: 3 sales, newest 2026-11-04 at $3,684
+- **PSA 8.5**: 1 sale, newest 2026-09-06 at $74
 
 ## 2002 Pokémon Expedition Reverse Holo Metapod #87/165
 `metapod-expedition-reverse-holo-87` · checked 2026-12-04 · Fanatics, Goldin
@@ -37908,10 +37919,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-26 at $300
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Meganium Holo
-`meganium-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`meganium-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-10 · https://alt.xyz/itm/be363333-4ac1-4502-925f-3de569a3ec06/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-01 at $465
+- **PSA 10**: 11 sales, newest 2026-10-31 at $461
 - **PSA 9**: 4 sales, newest 2026-08-15 at $75
+- **PSA 8**: 2 sales, newest 2026-11-29 at $41
+- **PSA 7**: 1 sale, newest 2026-01-14 at $15
+- **PSA 6**: 1 sale, newest 2026-09-24 at $11
+- **BGS 8.5**: 1 sale, newest 2026-09-26 at $39
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Mesprit #520 Holo
 `mesprit-japanese-diamond-pearl-secret-of-the-lakes-holo-520` · checked 2026-12-08 · -
