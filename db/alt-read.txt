@@ -5043,3 +5043,5 @@ slowking-aquapolis-reverse-holo-34 | ONEREAD-DONE | 2026-12-11 | replaced 1 sale
 slowking-ex-delta-species-reverse-holo-28 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 100 from Alt; pop 29 grades
 slowking-ex-unseen-forces-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 75 from Alt; pop 27 grades
 slowking-great-encounters-reverse-holo-28 | ONEREAD-DONE | 2026-12-11 | replaced 28 sales of the last 12 months with 30 from Alt; pop 18 grades
+slowking-japanese-southern-islands-tropical-island-holo | ONEREAD-DONE | 2026-12-11 | replaced 66 sales of the last 12 months with 143 from Alt; pop 37 grades
+slowking-japanese-wind-from-the-sea-1st-edition-52 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 11 from Alt; pop 14 grades
