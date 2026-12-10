@@ -4603,3 +4603,5 @@ mewtwo-gx-hidden-fates-shiny-vault-sv59 | ONEREAD-DONE | 2026-12-10 | replaced 1
 mewtwo-japanese-diamond-pearl-moonlit-pursuit-holo-181 | ONEREAD-DONE | 2026-12-10 | replaced 33 sales of the last 12 months with 37 from Alt; pop 16 grades
 mewtwo-japanese-topsun-blue-back-150 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 57 from Alt; pop 13 grades
 mewtwo-japanese-vending-series-1-150 | ONEREAD-DONE | 2026-12-10 | replaced 37 sales of the last 12 months with 148 from Alt; pop 40 grades
+mewtwo-legendary-collection-reverse-holo-29 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 252 from Alt; pop 52 grades
+mewtwo-lv-x-diamond-pearl-black-star-promo-dp28-holo | ONEREAD-DONE | 2026-12-10 | replaced 59 sales of the last 12 months with 148 from Alt; pop 43 grades

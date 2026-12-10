@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 197619 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 197955 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25265,14 +25265,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 5**: 1 sale, newest 2026-04-23 at $62
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Mewtwo #29/110
-`mewtwo-legendary-collection-reverse-holo-29` · checked 2026-12-04 · Fanatics, Goldin
+`mewtwo-legendary-collection-reverse-holo-29` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/a1cc76db-73d9-4cfe-9bb8-0070d81983bb/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $200,080
-- **PSA 9**: 1 sale, newest 2026-11-30 at $11,895
-- **PSA 8**: 1 sale, newest 2023-10-27 at $307
-- **PSA 7**: 1 sale, newest 2026-07-06 at $1,403
-- **BGS 8.5**: 1 sale, newest 2026-06-15 at $1,842
-- **CGC 2**: 1 sale, newest 2026-11-30 at $576
+- **PSA 10**: 14 sales, newest 2026-11-29 at $91,500
+- **PSA 9**: 16 sales, newest 2026-12-09 at $11,900
+- **PSA 8**: 15 sales, newest 2026-12-06 at $4,000
+- **PSA 7**: 13 sales, newest 2026-12-06 at $2,499
+- **PSA 6**: 16 sales, newest 2026-12-06 at $1,700
+- **PSA 5**: 15 sales, newest 2026-12-09 at $1,500
+- **PSA 4**: 16 sales, newest 2026-12-08 at $885
+- **PSA 3**: 14 sales, newest 2026-11-18 at $857
+- **PSA 2**: 14 sales, newest 2026-12-06 at $660
+- **PSA 1**: 12 sales, newest 2026-12-05 at $745
+- **CGC 10**: 14 sales, newest 2026-12-08 at $10,600
+- **CGC 9.5**: 3 sales, newest 2026-07-30 at $5,000
+- **CGC 9**: 14 sales, newest 2026-12-01 at $3,700
+- **CGC 8.5**: 10 sales, newest 2026-11-08 at $2,326
+- **CGC 8**: 4 sales, newest 2026-07-07 at $1,700
+- **CGC 7**: 2 sales, newest 2026-11-11 at $2,500
+- **BGS 9.5**: 4 sales, newest 2026-11-08 at $12,000
+- **BGS 9**: 6 sales, newest 2026-12-09 at $4,051
+- **BGS 8.5**: 13 sales, newest 2026-12-03 at $2,600
+- **BGS 8**: 3 sales, newest 2026-08-26 at $1,850
+- **BGS 6**: 1 sale, newest 2026-08-02 at $900
+- **BGS 6.5**: 3 sales, newest 2026-11-15 at $1,375
+- **BGS 7.5**: 2 sales, newest 2026-11-15 at $1,290
+- **CGC 1**: 1 sale, newest 2026-05-04 at $550
+- **CGC 1.5**: 1 sale, newest 2026-01-17 at $299
+- **CGC 2**: 2 sales, newest 2026-11-29 at $576
+- **CGC 3.5**: 1 sale, newest 2026-09-30 at $1,241
+- **CGC 4.5**: 2 sales, newest 2026-05-08 at $548
+- **CGC 5**: 4 sales, newest 2026-10-22 at $1,189
+- **CGC 5.5**: 1 sale, newest 2026-11-23 at $1,200
+- **CGC 6**: 3 sales, newest 2026-10-26 at $1,600
+- **CGC 6.5**: 1 sale, newest 2026-04-20 at $620
+- **CGC 7.5**: 1 sale, newest 2026-11-17 at $2,251
+- **CGC Pristine 10**: 1 sale, newest 2026-10-04 at $114,000
+- **PSA 1.5**: 2 sales, newest 2026-10-11 at $1,200
+- **PSA 8.5**: 5 sales, newest 2026-09-23 at $15,000
+- **PSA Authentic**: 1 sale, newest 2026-05-13 at $309
+- **SGC 5**: 2 sales, newest 2026-05-24 at $500
+- **TAG 9**: 1 sale, newest 2026-11-19 at $7,919
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Moltres #30/110
 `moltres-legendary-collection-reverse-holo-30` · checked 2026-12-04 · Fanatics, Goldin
@@ -38805,18 +38838,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 4 sales, newest 2026-10-15 at $100
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo DP28 Mewtwo Lv.X Holo
-`mewtwo-lv-x-diamond-pearl-black-star-promo-dp28-holo` · checked 2026-12-07 · -
+`mewtwo-lv-x-diamond-pearl-black-star-promo-dp28-holo` · checked 2026-12-10 · https://alt.xyz/itm/dd05398a-0d3a-4a5f-8bed-8a9ca4996704/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-18 at $204,000
 - **PSA 9**: 4 sales, newest 2026-09-13 at $6,900
-- **PSA 8**: 29 sales, newest 2026-10-19 at $4,500
-- **PSA 7**: 1 sale, newest 2026-10-26 at $685
+- **PSA 8**: 13 sales, newest 2026-12-08 at $2,000
+- **PSA 7**: 14 sales, newest 2026-11-15 at $680
+- **PSA 6**: 11 sales, newest 2026-12-08 at $450
+- **PSA 5**: 15 sales, newest 2026-11-15 at $183
+- **PSA 4**: 15 sales, newest 2026-10-28 at $143
+- **PSA 3**: 8 sales, newest 2026-12-03 at $51
+- **PSA 2**: 3 sales, newest 2026-10-03 at $200
+- **PSA 1**: 15 sales, newest 2026-12-06 at $123
 - **CGC 10**: 2 sales, newest 2026-11-12 at $31,200
 - **CGC 9**: 2 sales, newest 2026-09-26 at $3,457
 - **CGC 8.5**: 6 sales, newest 2026-09-11 at $599
-- **CGC 8**: 8 sales, newest 2026-10-29 at $545
+- **CGC 8**: 7 sales, newest 2026-10-29 at $545
+- **CGC 7**: 1 sale, newest 2026-03-03 at $100
 - **BGS 9**: 1 sale, newest 2026-05-13 at $383
 - **BGS 8**: 5 sales, newest 2026-09-21 at $321
+- **BGS 7**: 1 sale, newest 2026-08-10 at $75
+- **BGS 7.5**: 1 sale, newest 2026-11-11 at $244
+- **CGC 1**: 1 sale, newest 2026-06-08 at $85
+- **CGC 3**: 1 sale, newest 2026-05-27 at $45
+- **CGC 4**: 2 sales, newest 2026-09-28 at $100
+- **CGC 4.5**: 1 sale, newest 2026-06-21 at $75
+- **CGC 5**: 1 sale, newest 2026-10-01 at $99
+- **CGC 5.5**: 2 sales, newest 2026-11-08 at $250
+- **CGC 6**: 2 sales, newest 2026-11-12 at $405
+- **CGC 6.5**: 2 sales, newest 2026-02-22 at $69
+- **CGC 7.5**: 6 sales, newest 2026-11-15 at $255
+- **CGC Authentic**: 4 sales, newest 2026-12-02 at $90
+- **PSA 6.5**: 1 sale, newest 2026-10-15 at $751
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Arbok #33 Reverse Holo
 `arbok-great-encounters-reverse-holo-33` · checked 2026-12-09 · https://alt.xyz/itm/ddba9f9f-09e8-4949-b3f9-79918e0c7512/sold
