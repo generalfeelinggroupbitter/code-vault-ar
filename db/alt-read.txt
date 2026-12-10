@@ -5156,3 +5156,5 @@ tangrowth-great-encounters-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 47 sal
 tapu-bulu-gx-hidden-fates-shiny-vault-sv91 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 48 from Alt; pop 22 grades
 tauros-ex-crystal-guardians-reverse-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 47 from Alt; pop 23 grades
 tauros-expedition-reverse-holo-133 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 33 from Alt; pop 24 grades
+tauros-japanese-vending-series-3-128 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 86 from Alt; pop 32 grades
+tauros-legendary-collection-reverse-holo-65 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 111 from Alt; pop 35 grades

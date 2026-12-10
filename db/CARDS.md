@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 228998 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 229175 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8104,17 +8104,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-20 at $265
 
 ## 1998 Pokémon Japanese Vending Series 3 Tauros #128
-`tauros-japanese-vending-series-3-128` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`tauros-japanese-vending-series-3-128` · checked 2026-12-11 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/b94bc03f-c571-44c3-a35e-2d013971c743/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-23 at $444
-- **PSA 9**: 3 sales, newest 2026-10-14 at $280
-- **PSA 8**: 3 sales, newest 2026-11-09 at $80
-- **CGC 10**: 1 sale, newest 2025-10-19 at $81
-- **CGC 9.5**: 1 sale, newest 2026-11-08 at $150
-- **CGC 9**: 1 sale, newest 2026-11-24 at $89
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $31
-- **CGC Authentic**: 1 sale, newest 2026-11-08 at $18
-- **CGC Pristine 10**: 1 sale, newest 2026-02-24 at $165
+- **PSA 10**: 15 sales, newest 2026-11-27 at $510
+- **PSA 9**: 16 sales, newest 2026-12-09 at $83
+- **PSA 8**: 6 sales, newest 2026-11-26 at $62
+- **PSA 7**: 1 sale, newest 2026-10-29 at $67
+- **PSA 6**: 1 sale, newest 2026-11-15 at $40
+- **PSA 5**: 2 sales, newest 2026-07-09 at $16
+- **PSA 3**: 1 sale, newest 2026-08-05 at $18
+- **PSA 2**: 1 sale, newest 2026-09-08 at $40
+- **CGC 10**: 17 sales, newest 2026-11-28 at $210
+- **CGC 9.5**: 2 sales, newest 2026-07-05 at $38
+- **CGC 9**: 9 sales, newest 2026-11-24 at $89
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $31
+- **CGC 8**: 1 sale, newest 2026-08-26 at $41
+- **BGS 9.5**: 1 sale, newest 2026-04-09 at $145
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $10
+- **CGC 4.5**: 1 sale, newest 2026-12-07 at $13
+- **CGC 5**: 1 sale, newest 2026-12-01 at $29
+- **CGC 6**: 1 sale, newest 2026-02-20 at $15
+- **CGC 7.5**: 1 sale, newest 2026-11-12 at $41
+- **CGC Authentic**: 1 sale, newest 2026-11-07 at $18
+- **CGC Pristine 10**: 7 sales, newest 2026-10-17 at $570
 
 ## 1998 Pokémon Japanese Vending Series 3 The Last Cave Cerulean! #5
 `the-last-cave-cerulean-japanese-vending-series-3` · checked 2026-12-05 · eBay
@@ -27611,11 +27623,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-11-12 at $2,160
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Tauros #65/110
-`tauros-legendary-collection-reverse-holo-65` · checked 2026-12-04 · Fanatics, Goldin
+`tauros-legendary-collection-reverse-holo-65` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/b9920d57-6988-4e37-9dac-d00e5b4271a2/sold
 
-- **PSA 9**: 1 sale, newest 2026-01-12 at $293
-- **PSA 8**: 1 sale, newest 2026-10-19 at $494
-- **PSA 3**: 1 sale, newest 2026-11-30 at $249
+- **PSA 10**: 4 sales, newest 2026-08-06 at $14,500
+- **PSA 9**: 16 sales, newest 2026-11-02 at $1,613
+- **PSA 8**: 15 sales, newest 2026-12-03 at $570
+- **PSA 7**: 16 sales, newest 2026-11-12 at $276
+- **PSA 6**: 10 sales, newest 2026-11-22 at $174
+- **PSA 5**: 3 sales, newest 2026-10-15 at $365
+- **PSA 4**: 5 sales, newest 2026-11-08 at $181
+- **PSA 3**: 3 sales, newest 2026-11-30 at $249
+- **PSA 2**: 3 sales, newest 2026-10-10 at $175
+- **PSA 1**: 5 sales, newest 2026-10-01 at $238
+- **CGC 10**: 1 sale, newest 2026-09-07 at $2,125
+- **CGC 9.5**: 4 sales, newest 2026-09-18 at $999
+- **CGC 9**: 6 sales, newest 2026-10-11 at $870
+- **CGC 8.5**: 5 sales, newest 2026-11-10 at $320
+- **BGS 9.5**: 2 sales, newest 2026-11-19 at $2,419
+- **BGS 9**: 3 sales, newest 2026-10-08 at $1,326
+- **BGS 8.5**: 2 sales, newest 2026-04-30 at $300
+- **CGC 3.5**: 3 sales, newest 2026-11-12 at $85
+- **CGC 6**: 1 sale, newest 2026-10-01 at $325
+- **CGC 7.5**: 2 sales, newest 2026-06-13 at $150
+- **PSA 8.5**: 2 sales, newest 2026-10-21 at $1,525
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Tentacool #96/110
 `tentacool-legendary-collection-reverse-holo-96` · checked 2026-12-04 · Fanatics, Heritage, Goldin
