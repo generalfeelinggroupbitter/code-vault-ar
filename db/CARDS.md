@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 216521 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 216734 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40556,16 +40556,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $1,320
 
 ## 2007 Pokémon EX Power Keepers Salamence ex #96 Holo
-`salamence-ex-ex-power-keepers-holo-96` · checked 2026-12-08 · Heritage, Fanatics
+`salamence-ex-ex-power-keepers-holo-96` · checked 2026-12-11 · Heritage, Fanatics, https://alt.xyz/itm/784755fe-a326-411e-aa84-e324924f7ee6/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-17 at $711
-- **PSA 9**: 3 sales, newest 2026-11-30 at $840
-- **PSA 8**: 5 sales, newest 2026-11-30 at $444
-- **PSA 4**: 1 sale, newest 2026-03-27 at $66
-- **CGC 10**: 2 sales, newest 2026-11-16 at $1,230
-- **CGC 9**: 2 sales, newest 2025-03-13 at $148
-- **CGC 8**: 1 sale, newest 2022-08-17 at $109
-- **CGC 7.5**: 1 sale, newest 2026-10-04 at $300
+- **PSA 10**: 16 sales, newest 2026-11-08 at $8,100
+- **PSA 9**: 15 sales, newest 2026-12-03 at $794
+- **PSA 8**: 17 sales, newest 2026-11-29 at $444
+- **PSA 7**: 15 sales, newest 2026-12-07 at $331
+- **PSA 6**: 16 sales, newest 2026-12-04 at $355
+- **PSA 5**: 7 sales, newest 2026-08-28 at $123
+- **PSA 4**: 7 sales, newest 2026-11-05 at $127
+- **PSA 3**: 4 sales, newest 2026-10-02 at $70
+- **PSA 2**: 2 sales, newest 2026-10-07 at $250
+- **PSA 1**: 15 sales, newest 2026-11-26 at $93
+- **CGC 10**: 8 sales, newest 2026-11-15 at $1,230
+- **CGC 9.5**: 1 sale, newest 2026-04-06 at $359
+- **CGC 9**: 11 sales, newest 2026-09-28 at $318
+- **CGC 8.5**: 7 sales, newest 2026-10-12 at $555
+- **CGC 8**: 5 sales, newest 2026-11-15 at $216
+- **BGS 9**: 5 sales, newest 2026-11-01 at $1,560
+- **BGS 8.5**: 1 sale, newest 2026-06-03 at $238
+- **BGS 7**: 1 sale, newest 2026-12-06 at $228
+- **CGC 3.5**: 1 sale, newest 2026-11-22 at $53
+- **CGC 4.5**: 1 sale, newest 2026-10-15 at $100
+- **CGC 5.5**: 1 sale, newest 2026-04-07 at $145
+- **CGC 6.5**: 1 sale, newest 2026-12-09 at $160
+- **CGC 7.5**: 2 sales, newest 2026-11-23 at $282
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $48
+- **CGC Pristine 10**: 1 sale, newest 2026-05-17 at $4,920
+- **PSA 8.5**: 1 sale, newest 2026-09-25 at $463
 
 ## 2007 Pokémon EX Power Keepers Sharpedo #38 Reverse Holo
 `sharpedo-ex-power-keepers-reverse-holo-38` · checked 2026-12-08 · eBay
@@ -47448,9 +47466,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-02-16 at $1,099
 
 ## 2025 Pokémon Japanese Battle Partners Salamence ex #129 SAR
-`salamence-ex-sar-japanese-battle-partners-129` · checked 2026-12-07 · -
+`salamence-ex-sar-japanese-battle-partners-129` · checked 2026-12-11 · https://alt.xyz/itm/04719a15-c12c-436a-892c-17ef6edd0b97/sold
 
-- **PSA 10**: 24 sales, newest 2026-12-06 at $100
+- **PSA 10**: 35 sales, newest 2026-12-08 at $47
+- **PSA 9**: 16 sales, newest 2026-11-01 at $37
+- **PSA 8**: 2 sales, newest 2026-08-04 at $28
+- **CGC 10**: 16 sales, newest 2026-11-15 at $40
+- **CGC 9**: 7 sales, newest 2026-11-10 at $13
+- **CGC 8.5**: 1 sale, newest 2026-04-17 at $27
+- **CGC 8**: 1 sale, newest 2026-01-16 at $15
+- **BGS 9.5**: 2 sales, newest 2026-05-11 at $59
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $22
+- **CGC Pristine 10**: 13 sales, newest 2026-11-21 at $32
 
 ## 2025 Pokémon Japanese Battle Partners Volcanion ex #124 SAR
 `volcanion-ex-sar-japanese-battle-partners-124` · checked 2026-12-07 · -
