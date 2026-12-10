@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 199365 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 199401 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -649,9 +649,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-08-16 at $79
 
 ## 1995 Pokémon Japanese Topsun Green Back Moltres #146
-`moltres-japanese-topsun-green-back-146` · checked 2026-12-05 · -
+`moltres-japanese-topsun-green-back-146` · checked 2026-12-10 · https://alt.xyz/itm/351784e9-5744-49da-927f-66f71bd9299c/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-28 at $330
+- **PSA 10**: 3 sales, newest 2026-09-21 at $674
+- **PSA 9**: 10 sales, newest 2026-12-06 at $141
+- **PSA 8**: 2 sales, newest 2026-09-07 at $63
+- **PSA 5**: 2 sales, newest 2026-06-23 at $32
+- **CGC 10**: 2 sales, newest 2026-10-20 at $250
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $31
+- **CGC 8**: 1 sale, newest 2026-02-23 at $26
+- **CGC 7**: 1 sale, newest 2026-03-01 at $17
 
 ## 1995 Pokémon Japanese Topsun Green Back Nidorina #30
 `nidorina-japanese-topsun-green-back-30` · checked 2026-12-05 · -
@@ -23320,9 +23327,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-06 at $100
 
 ## 2002 Pokémon Japanese Mysterious Mountains Moltres #019 Holo (Unlimited)
-`moltres-japanese-mysterious-mountains-holo-19` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`moltres-japanese-mysterious-mountains-holo-19` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/4ed8544d-79fa-4810-8796-a042fbb43770/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $312
+- **PSA 10**: 5 sales, newest 2026-09-13 at $2,000
+- **PSA 9**: 5 sales, newest 2026-09-21 at $555
+- **PSA 8**: 6 sales, newest 2026-11-29 at $312
 
 ## 2002 Pokémon Japanese Mysterious Mountains Moltres #019 Holo 1st Edition
 `moltres-japanese-mysterious-mountains-1st-edition-holo-19` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)

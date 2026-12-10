@@ -4636,3 +4636,5 @@ misty-s-gyarados-japanese-leaders-stadium-130-holo | ONEREAD-DONE | 2026-12-10 |
 misty-s-seadra-japanese-leaders-stadium-117-holo | ONEREAD-DONE | 2026-12-10 | replaced 46 sales of the last 12 months with 146 from Alt; pop 40 grades
 misty-s-tears-japanese-leaders-stadium | ONEREAD-DONE | 2026-12-10 | replaced 19 sales of the last 12 months with 5 from Alt
 misty-s-tentacruel-japanese-leaders-stadium-73-holo | ONEREAD-DONE | 2026-12-10 | replaced 37 sales of the last 12 months with 183 from Alt; pop 39 grades
+moltres-japanese-mysterious-mountains-holo-19 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 16 from Alt; pop 21 grades
+moltres-japanese-topsun-green-back-146 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 21 from Alt; pop 26 grades
