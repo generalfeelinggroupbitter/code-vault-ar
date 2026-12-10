@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 213647 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 213918 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31083,18 +31083,63 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-03 at $12
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Articuno ex #96 Holo
-`rockets-articuno-ex-ex-team-rocket-returns-holo-96` · checked 2026-12-06 · -
+`rockets-articuno-ex-ex-team-rocket-returns-holo-96` · checked 2026-12-11 · https://alt.xyz/itm/bad20ff6-fb88-4288-9430-85d930dd239c/sold
 
-- **PSA 10**: 1 sale, newest 2024-03-10 at $1,065
-- **PSA 9**: 1 sale, newest 2024-01-30 at $282
-- **CGC 10**: 1 sale, newest 2026-05-14 at $1,875
-- **CGC 7.5**: 1 sale, newest 2026-05-06 at $475
+- **PSA 10**: 14 sales, newest 2026-11-19 at $19,276
+- **PSA 9**: 16 sales, newest 2026-12-02 at $1,723
+- **PSA 8**: 16 sales, newest 2026-12-06 at $1,100
+- **PSA 7**: 15 sales, newest 2026-11-26 at $662
+- **PSA 6**: 9 sales, newest 2026-11-30 at $775
+- **PSA 5**: 5 sales, newest 2026-11-01 at $385
+- **PSA 4**: 2 sales, newest 2026-09-15 at $290
+- **PSA 3**: 1 sale, newest 2026-10-25 at $350
+- **PSA 2**: 5 sales, newest 2026-12-02 at $300
+- **PSA 1**: 5 sales, newest 2026-12-03 at $348
+- **CGC 10**: 13 sales, newest 2026-11-01 at $3,480
+- **CGC 9.5**: 1 sale, newest 2026-08-26 at $952
+- **CGC 9**: 6 sales, newest 2026-11-18 at $999
+- **CGC 8.5**: 3 sales, newest 2026-10-07 at $1,234
+- **CGC 8**: 3 sales, newest 2026-11-30 at $590
+- **CGC 7**: 1 sale, newest 2026-08-23 at $499
+- **BGS 9.5**: 2 sales, newest 2026-02-22 at $1,285
+- **BGS 9**: 4 sales, newest 2026-09-29 at $1,127
+- **BGS 8.5**: 3 sales, newest 2026-10-02 at $1,056
+- **BGS 8**: 2 sales, newest 2026-11-12 at $690
+- **BGS 4**: 1 sale, newest 2026-10-18 at $300
+- **CGC 6**: 1 sale, newest 2026-06-01 at $829
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $380
+- **CGC 7.5**: 3 sales, newest 2026-10-27 at $689
+- **CGC Pristine 10**: 1 sale, newest 2026-09-10 at $8,000
+- **PSA 8.5**: 1 sale, newest 2026-09-09 at $988
+- **PSA Authentic**: 1 sale, newest 2026-02-26 at $58
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Entei ex #97 Holo
-`rockets-entei-ex-ex-team-rocket-returns-holo-97` · checked 2026-12-06 · -
+`rockets-entei-ex-ex-team-rocket-returns-holo-97` · checked 2026-12-11 · https://alt.xyz/itm/de4193ae-9344-4a02-b897-807dddce0532/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $2,130
-- **PSA 8**: 1 sale, newest 2025-06-17 at $500
+- **PSA 10**: 16 sales, newest 2026-11-19 at $22,830
+- **PSA 9**: 15 sales, newest 2026-11-22 at $2,130
+- **PSA 8**: 15 sales, newest 2026-11-18 at $951
+- **PSA 7**: 14 sales, newest 2026-11-08 at $790
+- **PSA 6**: 8 sales, newest 2026-10-11 at $790
+- **PSA 5**: 4 sales, newest 2026-11-29 at $315
+- **PSA 4**: 3 sales, newest 2026-10-06 at $500
+- **PSA 3**: 3 sales, newest 2026-11-24 at $285
+- **PSA 2**: 1 sale, newest 2026-04-22 at $271
+- **PSA 1**: 6 sales, newest 2026-12-02 at $297
+- **CGC 10**: 10 sales, newest 2026-11-19 at $3,050
+- **CGC 9.5**: 5 sales, newest 2026-10-25 at $1,350
+- **CGC 9**: 6 sales, newest 2026-11-01 at $1,530
+- **CGC 8.5**: 11 sales, newest 2026-11-28 at $661
+- **CGC 7**: 1 sale, newest 2026-02-10 at $375
+- **BGS 9.5**: 5 sales, newest 2026-11-08 at $2,520
+- **BGS 9**: 6 sales, newest 2026-11-13 at $1,769
+- **BGS 8.5**: 6 sales, newest 2026-12-06 at $943
+- **BGS 7.5**: 1 sale, newest 2026-10-08 at $823
+- **CGC 3.5**: 1 sale, newest 2026-10-06 at $299
+- **CGC 4**: 1 sale, newest 2026-10-21 at $399
+- **CGC 5.5**: 1 sale, newest 2026-10-17 at $500
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $7,601
+- **PSA 8.5**: 1 sale, newest 2026-07-19 at $911
 
 ## 2004 Pokémon EX Team Rocket Returns Rocket's Hitmonchan ex #98 Holo
 `rockets-hitmonchan-ex-ex-team-rocket-returns-holo-98` · checked 2026-12-06 · -

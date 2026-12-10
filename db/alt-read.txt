@@ -4913,3 +4913,5 @@ rocket-s-suicune-japanese-vs-series-1st-edition-holo-96 | ONEREAD-DONE | 2026-12
 rocket-s-tyranitar-japanese-vs-series-1st-edition-holo-142 | ONEREAD-DONE | 2026-12-11 | replaced 44 sales of the last 12 months with 107 from Alt; pop 41 grades
 rocket-s-wobbuffet-japanese-vs-series-1st-edition-holo-93 | ONEREAD-DONE | 2026-12-11 | replaced 29 sales of the last 12 months with 63 from Alt; pop 30 grades
 rocket-s-zapdos-japanese-challenge-from-the-darkness-145-holo | ONEREAD-DONE | 2026-12-11 | replaced 56 sales of the last 12 months with 201 from Alt; pop 47 grades
+rockets-articuno-ex-ex-team-rocket-returns-holo-96 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 134 from Alt; pop 43 grades
+rockets-entei-ex-ex-team-rocket-returns-holo-97 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 140 from Alt; pop 45 grades
