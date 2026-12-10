@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 178823 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 178893 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25762,9 +25762,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-11-03 at $26
 
 ## 2002 Pokémon Skyridge Reverse Holo Igglybuff #67/165
-`igglybuff-skyridge-reverse-holo-67` · checked 2026-12-04 · Fanatics
+`igglybuff-skyridge-reverse-holo-67` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/5d92c190-2e07-4890-93a0-e68eed0b388a/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $138
+- **PSA 10**: 1 sale, newest 2026-05-24 at $5,100
+- **PSA 9**: 8 sales, newest 2026-11-15 at $468
+- **PSA 8**: 12 sales, newest 2026-11-15 at $280
+- **PSA 7**: 2 sales, newest 2026-10-15 at $295
+- **CGC 10**: 2 sales, newest 2026-09-22 at $800
+- **CGC 9**: 3 sales, newest 2026-10-29 at $399
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $138
+- **BGS 9**: 1 sale, newest 2026-05-03 at $350
+- **CGC 6.5**: 1 sale, newest 2026-08-30 at $84
 
 ## 2002 Pokémon Skyridge Reverse Holo Jolteon #13/165
 `jolteon-skyridge-reverse-holo-13` · checked 2026-12-04 · Fanatics, Goldin
@@ -28866,9 +28874,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-02 at $238
 
 ## 2005 Pokémon EX Delta Species Illumise #45 Reverse Holo
-`illumise-ex-delta-species-reverse-holo-45` · checked 2026-12-06 · Fanatics
+`illumise-ex-delta-species-reverse-holo-45` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/5deda448-9871-4ab0-8169-86b70bca1913/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-09 at $54
+- **PSA 10**: 15 sales, newest 2026-11-23 at $1,613
+- **PSA 9**: 3 sales, newest 2026-10-09 at $293
+- **PSA 8**: 6 sales, newest 2026-08-25 at $35
+- **PSA 7**: 2 sales, newest 2026-10-21 at $70
+- **CGC 10**: 6 sales, newest 2026-10-19 at $290
+- **CGC 9.5**: 1 sale, newest 2026-02-20 at $32
+- **CGC 9**: 3 sales, newest 2026-11-08 at $54
+- **CGC 6**: 1 sale, newest 2026-01-18 at $8
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $24
+- **CGC Pristine 10**: 1 sale, newest 2026-06-24 at $359
 
 ## 2005 Pokémon EX Delta Species Jolteon #7 Holo
 `jolteon-ex-delta-species-holo-7` · checked 2026-12-06 · eBay

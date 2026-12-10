@@ -4293,3 +4293,5 @@ hypno-japanese-vending-series-3-97 | ONEREAD-DONE | 2026-12-10 | replaced 24 sal
 ice-rider-calyrex-vmax-chilling-reign-alt-art-203 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 72 from Alt; pop 27 grades
 igglybuff-ex-crystal-guardians-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 42 from Alt; pop 23 grades
 igglybuff-ex-hidden-legends-reverse-holo-37 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 23 from Alt; pop 16 grades
+igglybuff-skyridge-reverse-holo-67 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 33 from Alt; pop 22 grades
+illumise-ex-delta-species-reverse-holo-45 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 39 from Alt; pop 21 grades
