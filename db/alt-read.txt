@@ -4369,3 +4369,5 @@ kingdra-ex-holon-phantoms-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales
 kingdra-ex-holon-phantoms-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 69 from Alt; pop 31 grades
 kingdra-ex-sv-black-star-promo-131-holo | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 191 from Alt; pop 32 grades
 kingdra-ex-team-rocket-returns-holo-12 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 64 from Alt; pop 29 grades
+kingdra-japanese-diamond-pearl-temple-of-anger-holo-134 | ONEREAD-DONE | 2026-12-10 | replaced 7 sales of the last 12 months with 6 from Alt; pop 6 grades
+kingdra-japanese-neo-revelation-holo-230 | ONEREAD-DONE | 2026-12-10 | replaced 28 sales of the last 12 months with 110 from Alt; pop 35 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 183469 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 183550 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15639,14 +15639,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-03 at $269
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Kingdra #230 Holo
-`kingdra-japanese-neo-revelation-holo-230` · checked 2026-12-05 · -
+`kingdra-japanese-neo-revelation-holo-230` · checked 2026-12-10 · https://alt.xyz/itm/074844bd-d02e-4dee-9dd9-4679a67ca4c5/sold
 
-- **PSA 10**: 16 sales, newest 2026-09-08 at $520
-- **PSA 9**: 18 sales, newest 2026-11-22 at $150
-- **CGC 10**: 4 sales, newest 2026-12-02 at $153
-- **CGC 9.5**: 1 sale, newest 2025-06-09 at $59
-- **CGC 9**: 2 sales, newest 2026-08-31 at $75
-- **CGC 8.5**: 1 sale, newest 2026-06-29 at $54
+- **PSA 10**: 25 sales, newest 2026-11-14 at $598
+- **PSA 9**: 16 sales, newest 2026-12-01 at $131
+- **PSA 8**: 16 sales, newest 2026-11-29 at $75
+- **PSA 7**: 4 sales, newest 2026-12-03 at $55
+- **PSA 6**: 4 sales, newest 2026-11-15 at $31
+- **PSA 5**: 1 sale, newest 2026-04-03 at $25
+- **PSA 4**: 1 sale, newest 2026-11-08 at $30
+- **PSA 1**: 2 sales, newest 2026-11-12 at $99
+- **CGC 10**: 12 sales, newest 2026-12-06 at $163
+- **CGC 9.5**: 2 sales, newest 2026-02-17 at $52
+- **CGC 9**: 11 sales, newest 2026-11-30 at $45
+- **CGC 8.5**: 8 sales, newest 2026-12-08 at $61
+- **CGC 8**: 4 sales, newest 2026-11-25 at $42
+- **BGS 10**: 1 sale, newest 2026-09-12 at $1,300
+- **BGS 9.5**: 1 sale, newest 2026-04-25 at $208
+- **BGS 9**: 2 sales, newest 2026-12-03 at $66
+- **BGS 5.5**: 1 sale, newest 2026-08-07 at $12
+- **BGS 7.5**: 1 sale, newest 2026-11-11 at $27
+- **BGS Authentic**: 1 sale, newest 2026-05-21 at $25
+- **CGC 5**: 1 sale, newest 2026-05-11 at $23
+- **CGC 6.5**: 3 sales, newest 2026-11-22 at $20
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $34
+- **CGC Authentic**: 3 sales, newest 2026-03-29 at $44
+- **CGC Pristine 10**: 2 sales, newest 2026-09-10 at $550
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Magneton #82 Holo
 `magneton-japanese-neo-revelation-holo-82` · checked 2026-12-05 · -
@@ -42650,9 +42668,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $516
 
 ## Pokémon Japanese Diamond & Pearl Temple Of Anger Kingdra Holo #134
-`kingdra-japanese-diamond-pearl-temple-of-anger-holo-134` · checked 2026-12-08 · -
+`kingdra-japanese-diamond-pearl-temple-of-anger-holo-134` · checked 2026-12-10 · https://alt.xyz/itm/b8d43a25-dde5-45e8-95f4-701c63dd6f45/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-12 at $500
+- **PSA 10**: 5 sales, newest 2026-09-30 at $500
 - **PSA 9**: 1 sale, newest 2026-08-06 at $72
 
 ## Pokémon SV Black Star Promo #011 Arcanine
