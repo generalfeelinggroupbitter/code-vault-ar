@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 210036 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 210146 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32341,16 +32341,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-04 at $300
 
 ## 2005 Pokémon EX Delta Species Ralts #81 Reverse Holo
-`ralts-ex-delta-species-reverse-holo-81` · checked 2026-12-06 · Fanatics, eBay
+`ralts-ex-delta-species-reverse-holo-81` · checked 2026-12-11 · Fanatics, eBay, https://alt.xyz/itm/e6081cd1-ea6b-44d4-84b6-2d80f441dec4/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $6,600
-- **PSA 7**: 1 sale, newest 2026-08-02 at $51
+- **PSA 10**: 7 sales, newest 2026-11-15 at $6,600
+- **PSA 9**: 4 sales, newest 2026-09-14 at $190
+- **PSA 8**: 14 sales, newest 2026-10-20 at $213
+- **PSA 7**: 8 sales, newest 2026-10-03 at $50
+- **PSA 6**: 1 sale, newest 2026-03-19 at $30
+- **PSA 1**: 1 sale, newest 2026-07-16 at $130
+- **CGC 10**: 8 sales, newest 2026-12-01 at $400
+- **CGC 9.5**: 1 sale, newest 2026-05-24 at $40
+- **CGC 9**: 8 sales, newest 2026-10-19 at $109
+- **CGC 8.5**: 4 sales, newest 2026-10-18 at $54
+- **CGC 8**: 2 sales, newest 2026-08-27 at $29
+- **BGS 9**: 1 sale, newest 2026-09-22 at $160
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $29
 
 ## 2005 Pokémon EX Delta Species Rapidash #52 Reverse Holo
-`rapidash-ex-delta-species-reverse-holo-52` · checked 2026-12-06 · eBay
+`rapidash-ex-delta-species-reverse-holo-52` · checked 2026-12-11 · eBay, https://alt.xyz/itm/624c92e2-981b-414b-b56e-d13e8335599e/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-11 at $73
-- **CGC 10**: 1 sale, newest 2026-11-16 at $300
+- **PSA 10**: 13 sales, newest 2026-12-03 at $4,000
+- **PSA 9**: 10 sales, newest 2026-12-09 at $384
+- **PSA 8**: 7 sales, newest 2026-11-10 at $185
+- **PSA 7**: 3 sales, newest 2026-10-01 at $80
+- **PSA 6**: 1 sale, newest 2026-11-21 at $50
+- **PSA 1**: 1 sale, newest 2026-12-04 at $74
+- **CGC 10**: 8 sales, newest 2026-11-15 at $300
+- **CGC 9.5**: 1 sale, newest 2026-04-11 at $140
+- **CGC 9**: 4 sales, newest 2026-08-29 at $95
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $114
+- **CGC 8**: 2 sales, newest 2026-09-06 at $46
 
 ## 2005 Pokémon EX Delta Species Rayquaza #13 Holo
 `rayquaza-ex-delta-species-holo-13` · checked 2026-12-06 · eBay

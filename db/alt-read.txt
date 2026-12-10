@@ -4849,3 +4849,5 @@ raikou-skyridge-holo-h26 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the l
 raikou-skyridge-reverse-holo-28 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 57 from Alt; pop 27 grades
 raikou-v-japanese-vstar-universe-218 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 118 from Alt; pop 26 grades
 rain-castform-ex-delta-species-reverse-holo-26 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 39 from Alt; pop 22 grades
+ralts-ex-delta-species-reverse-holo-81 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 61 from Alt; pop 25 grades
+rapidash-ex-delta-species-reverse-holo-52 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 53 from Alt; pop 23 grades
