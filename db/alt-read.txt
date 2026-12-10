@@ -4202,3 +4202,5 @@ grimmsnarl-v-shining-fates-shiny-vault-sv116 | ONEREAD-DONE | 2026-12-10 | repla
 groudon-ex-emerald-reverse-holo-14 | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 61 from Alt; pop 28 grades
 groudon-ex-emerald-reverse-holo-5 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 65 from Alt; pop 29 grades
 groudon-ex-ex-crystal-guardians-holo-93 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 147 from Alt; pop 45 grades
+groudon-ex-ex-hidden-legends-holo-93 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 121 from Alt; pop 37 grades
+groudon-ex-hidden-legends-holo-102 | ONEREAD-DONE | 2026-12-10 | replaced 9 sales of the last 12 months with 161 from Alt; pop 30 grades

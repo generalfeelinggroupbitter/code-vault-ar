@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 173881 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 174148 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26551,17 +26551,59 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-03-28 at $70
 
 ## 2004 Pokémon EX Hidden Legends Groudon #102 Holo
-`groudon-ex-hidden-legends-holo-102` · checked 2026-12-06 · Fanatics, eBay
+`groudon-ex-hidden-legends-holo-102` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/8add6ebe-a1cb-4218-a268-d568af40ba83/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-23 at $3,120
-- **PSA 9**: 4 sales, newest 2026-05-25 at $350
+- **PSA 10**: 20 sales, newest 2026-11-22 at $3,720
+- **PSA 9**: 15 sales, newest 2026-12-07 at $600
+- **PSA 8**: 14 sales, newest 2026-12-06 at $385
+- **PSA 7**: 9 sales, newest 2026-10-27 at $240
+- **PSA 6**: 5 sales, newest 2026-07-05 at $70
+- **PSA 5**: 2 sales, newest 2026-08-16 at $62
+- **PSA 4**: 1 sale, newest 2026-11-05 at $76
+- **PSA 2**: 2 sales, newest 2026-02-25 at $75
+- **PSA 1**: 2 sales, newest 2026-10-22 at $150
+- **CGC 10**: 15 sales, newest 2026-12-03 at $550
+- **CGC 9.5**: 15 sales, newest 2026-09-27 at $312
+- **CGC 9**: 16 sales, newest 2026-11-19 at $340
+- **CGC 8.5**: 16 sales, newest 2026-11-06 at $252
+- **CGC 8**: 3 sales, newest 2026-10-08 at $150
+- **BGS 9.5**: 1 sale, newest 2025-12-25 at $500
+- **BGS 9**: 3 sales, newest 2026-11-08 at $350
+- **BGS 8.5**: 2 sales, newest 2026-11-25 at $398
+- **CGC 5.5**: 2 sales, newest 2026-11-02 at $95
+- **CGC 7.5**: 4 sales, newest 2026-11-06 at $115
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $52
+- **CGC Pristine 10**: 16 sales, newest 2026-11-17 at $2,025
+- **PSA 8.5**: 1 sale, newest 2026-10-19 at $510
 
 ## 2004 Pokémon EX Hidden Legends Groudon ex ex #93 Holo
-`groudon-ex-ex-hidden-legends-holo-93` · checked 2026-12-06 · Alt, Fanatics, eBay
+`groudon-ex-ex-hidden-legends-holo-93` · checked 2026-12-10 · Alt, Fanatics, eBay, https://alt.xyz/itm/363b8563-feaf-4dbd-a1a8-12a4f9f5f731/sold
 
-- **PSA 10**: 3 sales, newest 2026-03-01 at $3,500
-- **PSA 9**: 3 sales, newest 2026-11-30 at $1,230
-- **PSA 8**: 2 sales, newest 2026-12-04 at $1,050
+- **PSA 10**: 16 sales, newest 2026-11-19 at $5,640
+- **PSA 9**: 16 sales, newest 2026-12-07 at $2,300
+- **PSA 8**: 16 sales, newest 2026-12-04 at $1,050
+- **PSA 7**: 16 sales, newest 2026-12-01 at $500
+- **PSA 6**: 2 sales, newest 2026-07-25 at $160
+- **PSA 5**: 2 sales, newest 2026-10-06 at $350
+- **PSA 4**: 2 sales, newest 2026-11-27 at $220
+- **PSA 2**: 2 sales, newest 2026-11-14 at $105
+- **PSA 1**: 6 sales, newest 2026-11-08 at $103
+- **CGC 10**: 9 sales, newest 2026-10-12 at $3,999
+- **CGC 9.5**: 3 sales, newest 2026-09-18 at $899
+- **CGC 9**: 7 sales, newest 2026-10-01 at $599
+- **CGC 8.5**: 6 sales, newest 2026-11-22 at $450
+- **CGC 7**: 2 sales, newest 2026-11-27 at $220
+- **BGS 10**: 1 sale, newest 2026-03-22 at $6,600
+- **BGS 9.5**: 1 sale, newest 2026-02-20 at $700
+- **BGS 9**: 3 sales, newest 2026-11-27 at $1,800
+- **CGC 4.5**: 2 sales, newest 2026-12-04 at $111
+- **CGC 5**: 1 sale, newest 2025-12-14 at $42
+- **CGC 6.5**: 1 sale, newest 2026-02-20 at $155
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $276
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $180
+- **CGC Pristine 10**: 4 sales, newest 2026-11-22 at $9,600
+- **PSA 1.5**: 1 sale, newest 2026-07-04 at $150
+- **PSA Authentic**: 1 sale, newest 2026-07-23 at $25
 
 ## 2004 Pokémon EX Hidden Legends Heracross #7 Holo
 `heracross-ex-hidden-legends-holo-7` · checked 2026-12-06 · Fanatics, eBay
