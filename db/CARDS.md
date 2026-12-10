@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 196600 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 196858 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30783,28 +30783,64 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-09 at $360
 
 ## 2005 Pokémon EX Delta Species Mewtwo #12 Holo
-`mewtwo-ex-delta-species-holo-12` · checked 2026-12-06 · eBay
+`mewtwo-ex-delta-species-holo-12` · checked 2026-12-10 · eBay, https://alt.xyz/itm/434dd2a7-fff4-47ce-87e1-51611b916836/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $15,000
-- **PSA 9**: 3 sales, newest 2026-11-18 at $3,125
-- **PSA 7**: 2 sales, newest 2026-11-09 at $825
-- **CGC 6**: 1 sale, newest 2026-11-16 at $276
-- **PSA 8.5**: 1 sale, newest 2026-11-09 at $1,050
+- **PSA 10**: 13 sales, newest 2026-12-03 at $10,975
+- **PSA 9**: 15 sales, newest 2026-12-09 at $3,750
+- **PSA 8**: 14 sales, newest 2026-12-07 at $760
+- **PSA 7**: 16 sales, newest 2026-11-28 at $556
+- **PSA 6**: 14 sales, newest 2026-12-01 at $385
+- **PSA 5**: 6 sales, newest 2026-11-18 at $370
+- **PSA 4**: 5 sales, newest 2026-11-01 at $240
+- **PSA 3**: 2 sales, newest 2026-11-09 at $200
+- **PSA 2**: 4 sales, newest 2026-11-10 at $155
+- **PSA 1**: 15 sales, newest 2026-11-16 at $290
+- **CGC 10**: 6 sales, newest 2026-10-15 at $5,300
+- **CGC 9.5**: 7 sales, newest 2026-11-19 at $1,074
+- **CGC 9**: 11 sales, newest 2026-11-22 at $720
+- **CGC 8.5**: 6 sales, newest 2026-12-09 at $500
+- **CGC 8**: 2 sales, newest 2026-10-14 at $750
+- **CGC 7**: 2 sales, newest 2026-11-23 at $540
+- **BGS 9.5**: 1 sale, newest 2026-10-12 at $4,052
+- **BGS 9**: 4 sales, newest 2026-11-24 at $1,300
+- **BGS 8.5**: 1 sale, newest 2026-12-06 at $640
+- **BGS 8**: 2 sales, newest 2026-12-08 at $625
+- **BGS 2.5**: 1 sale, newest 2026-09-15 at $143
+- **BGS 6**: 1 sale, newest 2026-11-19 at $335
+- **CGC 3.5**: 1 sale, newest 2026-06-30 at $71
+- **CGC 4**: 2 sales, newest 2026-07-09 at $130
+- **CGC 6**: 2 sales, newest 2026-11-19 at $400
+- **CGC 6.5**: 1 sale, newest 2026-04-01 at $225
+- **CGC Authentic**: 2 sales, newest 2026-10-01 at $105
+- **PSA 8.5**: 4 sales, newest 2026-12-01 at $1,326
+- **SGC 8**: 1 sale, newest 2026-10-14 at $630
 
 ## 2005 Pokémon EX Delta Species Mewtwo #12 Reverse Holo
-`mewtwo-ex-delta-species-reverse-holo-12` · checked 2026-12-07 · eBay
+`mewtwo-ex-delta-species-reverse-holo-12` · checked 2026-12-10 · eBay, https://alt.xyz/itm/e1506bed-fc3d-4260-9ad2-1fb607eb438f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $28,200
-- **PSA 9**: 2 sales, newest 2026-11-22 at $3,050
-- **PSA 8**: 5 sales, newest 2026-11-08 at $2,025
-- **PSA 7**: 5 sales, newest 2026-08-30 at $805
-- **PSA 6**: 18 sales, newest 2026-11-30 at $801
-- **PSA 5**: 1 sale, newest 2026-10-27 at $775
-- **PSA 4**: 1 sale, newest 2026-06-22 at $275
-- **PSA 3**: 4 sales, newest 2026-10-27 at $500
-- **PSA 2**: 2 sales, newest 2026-10-14 at $350
-- **PSA 1**: 2 sales, newest 2026-11-30 at $105
-- **CGC 8.5**: 1 sale, newest 2026-02-22 at $500
+- **PSA 10**: 8 sales, newest 2026-11-19 at $28,200
+- **PSA 9**: 15 sales, newest 2026-11-22 at $3,050
+- **PSA 8**: 15 sales, newest 2026-11-25 at $1,800
+- **PSA 7**: 16 sales, newest 2026-11-07 at $1,325
+- **PSA 6**: 21 sales, newest 2026-11-30 at $801
+- **PSA 5**: 8 sales, newest 2026-10-27 at $775
+- **PSA 4**: 12 sales, newest 2026-11-29 at $380
+- **PSA 3**: 6 sales, newest 2026-12-05 at $282
+- **PSA 1**: 15 sales, newest 2026-11-26 at $345
+- **CGC 10**: 1 sale, newest 2026-08-01 at $3,150
+- **CGC 9**: 4 sales, newest 2026-11-22 at $1,008
+- **CGC 8.5**: 6 sales, newest 2026-09-30 at $1,499
+- **CGC 8**: 6 sales, newest 2026-11-17 at $1,399
+- **BGS 9.5**: 4 sales, newest 2026-11-15 at $3,960
+- **BGS 9**: 2 sales, newest 2026-10-18 at $3,550
+- **BGS 8.5**: 1 sale, newest 2026-07-17 at $1,000
+- **CGC 4.5**: 1 sale, newest 2026-12-09 at $300
+- **CGC 5**: 1 sale, newest 2026-09-20 at $396
+- **CGC 6**: 1 sale, newest 2026-03-05 at $250
+- **CGC 6.5**: 2 sales, newest 2026-11-11 at $750
+- **CGC 7.5**: 3 sales, newest 2026-10-28 at $1,499
+- **CGC Authentic**: 1 sale, newest 2026-11-04 at $150
+- **SGC 9**: 1 sale, newest 2026-02-14 at $329
 
 ## 2005 Pokémon EX Delta Species Mightyena #24 Reverse Holo
 `mightyena-ex-delta-species-reverse-holo-24` · checked 2026-12-06 · eBay

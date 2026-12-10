@@ -237,3 +237,4 @@ mew-ex-legend-maker-holo-10 | PSA 5 | $31 | 2025-12-14 | Alt-reported eBay (auct
 mew-expedition-holo-19 | PSA 10 | $480 | 2026-03-28 | Alt-reported eBay (best offer) | grade median $148,446 | OPEN
 mew-expedition-holo-19 | PSA 8.5 | $988 | 2026-02-18 | Alt-reported eBay (auction) | grade median $6,074 | OPEN
 mew-japanese-southern-islands-151-holo | CGC 6.5 | $32 | 2025-12-18 | Alt-reported eBay (auction) | grade median $156 | OPEN
+mewtwo-ex-delta-species-reverse-holo-12 | CGC 8 | $263 | 2026-01-25 | Alt-reported eBay (auction) | grade median $1,200 | OPEN
