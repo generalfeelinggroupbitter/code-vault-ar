@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 192959 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 193000 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31126,10 +31126,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-25 at $31
 
 ## 2005 Pokémon EX Emerald Makuhita #54 Reverse Holo
-`makuhita-ex-emerald-reverse-holo-54` · checked 2026-12-08 · eBay
+`makuhita-ex-emerald-reverse-holo-54` · checked 2026-12-10 · eBay, https://alt.xyz/itm/ad643a77-7aac-4c9b-a4d9-c6b080ab84e9/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-19 at $96
-- **CGC 8**: 1 sale, newest 2026-11-30 at $77
+- **PSA 10**: 3 sales, newest 2026-10-29 at $6,900
+- **PSA 9**: 14 sales, newest 2026-12-03 at $298
+- **PSA 8**: 10 sales, newest 2026-12-02 at $85
+- **PSA 7**: 1 sale, newest 2026-06-26 at $38
+- **CGC 10**: 4 sales, newest 2026-09-12 at $165
+- **CGC 9**: 8 sales, newest 2026-11-01 at $86
+- **CGC 8.5**: 1 sale, newest 2026-06-19 at $38
+- **CGC 8**: 3 sales, newest 2026-11-29 at $77
+- **BGS 9**: 1 sale, newest 2026-09-16 at $62
+- **CGC 7.5**: 1 sale, newest 2026-06-07 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-09-30 at $2,200
 
 ## 2005 Pokémon EX Emerald Medicham ex #95 Holo
 `medicham-ex-ex-emerald-holo-95` · checked 2026-12-08 · Heritage
@@ -38907,12 +38916,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $8
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Mamoswine #278 1st Edition Holo
-`mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278` · checked 2026-12-08 · -
+`mamoswine-japanese-diamond-pearl-temple-of-anger-1st-edition-holo-278` · checked 2026-12-10 · https://alt.xyz/itm/0b1c2221-6b2e-4756-8b8e-b90070715a1a/sold
 
 - **PSA 10**: 6 sales, newest 2026-10-29 at $190
 - **PSA 9**: 7 sales, newest 2026-11-19 at $130
-- **CGC 10**: 2 sales, newest 2026-11-03 at $59
-- **CGC Pristine 10**: 3 sales, newest 2026-05-04 at $66
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Metagross #434 Holo
 `metagross-japanese-diamond-pearl-temple-of-anger-holo-434` · checked 2026-12-08 · -
