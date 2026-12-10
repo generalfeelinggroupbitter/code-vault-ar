@@ -4553,3 +4553,5 @@ magnemite-japanese-topsun-blue-back-81 | MACHINE-FAIL | 2026-12-10 | no exact ma
 magneton-japanese-vending-series-2-82 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 marowak-japanese-vending-series-2-105 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 42 from Alt; pop 22 grades
 marshtomp-ex-crystal-guardians-reverse-holo-38 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 62 from Alt; pop 21 grades
+mawile-ex-crystal-guardians-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 65 from Alt; pop 30 grades
+mawile-ex-crystal-guardians-reverse-holo-9 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 45 from Alt; pop 27 grades

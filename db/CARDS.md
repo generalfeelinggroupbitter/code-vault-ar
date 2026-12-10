@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 193674 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 193781 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33376,15 +33376,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-27 at $3,500
 
 ## 2006 Pokémon EX Crystal Guardians Mawile #9 Holo
-`mawile-ex-crystal-guardians-holo-9` · checked 2026-12-08 · eBay
+`mawile-ex-crystal-guardians-holo-9` · checked 2026-12-10 · eBay, https://alt.xyz/itm/5a580d79-6992-4d2f-af0d-ed710b2bce12/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-29 at $1,299
+- **PSA 10**: 14 sales, newest 2026-11-15 at $750
+- **PSA 9**: 16 sales, newest 2026-11-08 at $163
+- **PSA 8**: 16 sales, newest 2026-11-20 at $53
+- **PSA 7**: 4 sales, newest 2026-11-26 at $28
+- **PSA 6**: 2 sales, newest 2026-10-08 at $25
+- **PSA 1**: 1 sale, newest 2026-10-21 at $84
+- **CGC 9.5**: 2 sales, newest 2026-09-13 at $31
+- **CGC 9**: 7 sales, newest 2026-11-01 at $51
+- **CGC 8**: 1 sale, newest 2026-09-06 at $20
+- **CGC 7**: 1 sale, newest 2026-07-11 at $23
+- **CGC Pristine 10**: 3 sales, newest 2026-09-19 at $350
 
 ## 2006 Pokémon EX Crystal Guardians Mawile #9 Reverse Holo
-`mawile-ex-crystal-guardians-reverse-holo-9` · checked 2026-12-08 · eBay
+`mawile-ex-crystal-guardians-reverse-holo-9` · checked 2026-12-10 · eBay, https://alt.xyz/itm/2a1cbc88-b8e0-4732-a20f-2bf588d4f854/sold
 
+- **PSA 10**: 3 sales, newest 2026-09-13 at $12,000
+- **PSA 9**: 8 sales, newest 2026-12-07 at $500
+- **PSA 8**: 9 sales, newest 2026-11-19 at $130
+- **PSA 7**: 2 sales, newest 2026-10-06 at $75
+- **PSA 6**: 1 sale, newest 2026-09-27 at $50
 - **PSA 5**: 1 sale, newest 2026-10-28 at $66
-- **CGC 10**: 1 sale, newest 2026-03-03 at $120
+- **PSA 4**: 1 sale, newest 2026-05-07 at $28
+- **PSA 1**: 1 sale, newest 2026-07-16 at $100
+- **CGC 10**: 5 sales, newest 2026-10-18 at $818
+- **CGC 9.5**: 2 sales, newest 2026-10-10 at $180
+- **CGC 9**: 5 sales, newest 2026-10-07 at $109
+- **CGC 8.5**: 1 sale, newest 2026-04-27 at $57
+- **CGC 8**: 2 sales, newest 2026-05-03 at $17
+- **CGC 7**: 2 sales, newest 2026-09-14 at $29
+- **CGC 7.5**: 1 sale, newest 2026-09-10 at $40
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $54
 
 ## 2006 Pokémon EX Crystal Guardians Medicham #25 Reverse Holo
 `medicham-ex-crystal-guardians-reverse-holo-25` · checked 2026-12-08 · eBay
