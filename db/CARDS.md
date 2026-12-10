@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 203255 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 203371 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39620,13 +39620,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 2 sales, newest 2026-10-31 at $860
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo #DP27 Palkia Holo
-`palkia-diamond-pearl-black-star-promo-dp27-holo` · checked 2026-12-07 · -
+`palkia-diamond-pearl-black-star-promo-dp27-holo` · checked 2026-12-10 · https://alt.xyz/itm/ece6fb07-9f81-4a06-90d2-b1f1b717bd01/sold
 
 - **PSA 9**: 7 sales, newest 2026-12-03 at $810
-- **PSA 8**: 8 sales, newest 2026-11-01 at $310
+- **PSA 8**: 10 sales, newest 2026-11-01 at $310
+- **PSA 7**: 5 sales, newest 2026-11-30 at $108
+- **PSA 6**: 5 sales, newest 2026-10-20 at $115
+- **PSA 5**: 1 sale, newest 2026-06-19 at $60
+- **PSA 3**: 1 sale, newest 2026-01-19 at $12
 - **CGC 9**: 2 sales, newest 2026-09-24 at $175
 - **CGC 8.5**: 2 sales, newest 2026-11-23 at $103
 - **CGC 8**: 4 sales, newest 2026-10-15 at $100
+- **CGC 4.5**: 1 sale, newest 2026-10-11 at $12
+- **CGC 5.5**: 1 sale, newest 2026-04-17 at $16
+- **CGC 6**: 1 sale, newest 2026-09-12 at $22
+- **CGC 7.5**: 1 sale, newest 2026-12-02 at $59
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $8
+- **PSA 5.5**: 1 sale, newest 2026-03-26 at $16
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo DP28 Mewtwo Lv.X Holo
 `mewtwo-lv-x-diamond-pearl-black-star-promo-dp28-holo` · checked 2026-12-10 · https://alt.xyz/itm/dd05398a-0d3a-4a5f-8bed-8a9ca4996704/sold
@@ -44728,9 +44738,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $94
 
 ## 2024 Pokémon Japanese Terastal Festival ex Palafin ex #207 SAR
-`palafin-ex-sar-japanese-terastal-festival-207` · checked 2026-12-07 · -
+`palafin-ex-sar-japanese-terastal-festival-207` · checked 2026-12-10 · https://alt.xyz/itm/063fe405-813e-47b7-a399-6383da29996f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $63
+- **PSA 10**: 15 sales, newest 2026-12-09 at $33
+- **PSA 9**: 16 sales, newest 2026-12-09 at $16
+- **PSA 8**: 7 sales, newest 2026-10-22 at $10
+- **PSA 6**: 1 sale, newest 2025-12-12 at $10
+- **PSA 5**: 1 sale, newest 2026-01-16 at $8
+- **CGC 10**: 13 sales, newest 2026-12-06 at $14
+- **CGC 9.5**: 2 sales, newest 2026-04-17 at $23
+- **CGC 9**: 10 sales, newest 2026-08-17 at $10
+- **CGC 8.5**: 2 sales, newest 2026-07-21 at $12
+- **CGC 8**: 1 sale, newest 2026-01-23 at $9
+- **BGS 10**: 6 sales, newest 2026-11-18 at $79
+- **BGS 9.5**: 8 sales, newest 2026-11-09 at $12
+- **BGS Black Label 10**: 1 sale, newest 2025-12-25 at $750
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $13
+- **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $50
 
 ## 2024 Pokémon Japanese Terastal Festival ex Raging Bolt ex #222 SAR
 `raging-bolt-ex-sar-japanese-terastal-festival-222` · checked 2026-12-07 · -

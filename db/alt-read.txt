@@ -4720,3 +4720,5 @@ onix-legendary-collection-reverse-holo-84 | ONEREAD-DONE | 2026-12-10 | replaced
 oracle-skyridge-reverse-holo-138 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 31 from Alt; pop 19 grades
 ouch-at-the-pokemon-mansion-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 36 from Alt; pop 10 grades
 pachirisu-japanese-diamond-pearl-dawn-dash-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 13 from Alt; pop 8 grades
+palafin-ex-sar-japanese-terastal-festival-207 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 99 from Alt; pop 26 grades
+palkia-diamond-pearl-black-star-promo-dp27-holo | ONEREAD-DONE | 2026-12-10 | replaced 23 sales of the last 12 months with 43 from Alt; pop 31 grades
