@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 226076 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 226162 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -431,9 +431,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-08-10 at $51
 
 ## 1995 Pokémon Japanese Topsun Blue Back Staryu #120
-`staryu-japanese-topsun-blue-back-120` · checked 2026-12-05 · -
+`staryu-japanese-topsun-blue-back-120` · checked 2026-12-11 · https://alt.xyz/itm/4018c68f-d427-4729-b549-118b18b48a7d/sold
 
 - **PSA 9**: 1 sale, newest 2024-12-20 at $150
+- **PSA 8**: 2 sales, newest 2026-11-01 at $71
+- **PSA 6**: 1 sale, newest 2026-05-24 at $16
+- **PSA 5**: 1 sale, newest 2026-01-08 at $13
 
 ## 1995 Pokémon Japanese Topsun Blue Back Tangela #114
 `tangela-japanese-topsun-blue-back-114` · checked 2026-12-05 · -
@@ -8061,10 +8064,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 2 sales, newest 2026-11-19 at $24
 
 ## 1998 Pokémon Japanese Vending Series 3 Staryu #120
-`staryu-japanese-vending-series-3-120` · checked 2026-12-05 · eBay
+`staryu-japanese-vending-series-3-120` · checked 2026-12-11 · eBay, https://alt.xyz/itm/991aef69-0d29-496c-a425-26d28ccd1753/sold
 
-- **PSA 10**: 3 sales, newest 2026-04-12 at $353
-- **CGC 10**: 1 sale, newest 2026-03-15 at $95
+- **PSA 10**: 16 sales, newest 2026-12-06 at $369
+- **PSA 9**: 13 sales, newest 2026-11-15 at $68
+- **PSA 8**: 2 sales, newest 2026-07-19 at $37
+- **PSA 7**: 3 sales, newest 2026-11-30 at $100
+- **PSA 6**: 2 sales, newest 2026-10-13 at $31
+- **PSA 5**: 1 sale, newest 2026-08-05 at $37
+- **CGC 10**: 14 sales, newest 2026-12-04 at $45
+- **CGC 9.5**: 7 sales, newest 2026-10-11 at $42
+- **CGC 9**: 8 sales, newest 2026-11-22 at $24
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $28
+- **CGC 8**: 4 sales, newest 2026-11-22 at $18
+- **CGC 4.5**: 1 sale, newest 2026-11-19 at $16
+- **CGC 6**: 1 sale, newest 2026-11-19 at $22
+- **CGC 6.5**: 1 sale, newest 2026-11-10 at $24
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $31
+- **CGC Authentic**: 5 sales, newest 2026-09-21 at $19
+- **CGC Pristine 10**: 3 sales, newest 2026-08-20 at $265
 
 ## 1998 Pokémon Japanese Vending Series 3 Tauros #128
 `tauros-japanese-vending-series-3-128` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
