@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 176156 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 176284 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20776,9 +20776,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-26 at $91
 
 ## 2002 Pokémon Aquapolis Reverse Holo Hitmonchan #81/165
-`hitmonchan-aquapolis-reverse-holo-81` · checked 2026-12-04 · Fanatics
+`hitmonchan-aquapolis-reverse-holo-81` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/5f7af62e-b923-4b7b-8489-9b2e2cdc7500/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-23 at $110
+- **PSA 9**: 2 sales, newest 2026-11-26 at $342
+- **PSA 8**: 3 sales, newest 2026-04-26 at $200
+- **PSA 7**: 3 sales, newest 2026-11-19 at $120
+- **PSA 6**: 2 sales, newest 2026-08-16 at $76
+- **PSA 4**: 1 sale, newest 2026-08-30 at $54
+- **CGC 9.5**: 1 sale, newest 2026-11-11 at $400
+- **CGC 9**: 1 sale, newest 2026-10-23 at $399
+- **CGC 8.5**: 1 sale, newest 2026-07-19 at $55
+- **CGC 8**: 2 sales, newest 2026-11-22 at $110
 
 ## 2002 Pokémon Aquapolis Reverse Holo Mankey #92/165
 `mankey-aquapolis-reverse-holo-92` · checked 2026-12-04 · Fanatics
@@ -39268,9 +39276,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-09-01 at $10
 
 ## 2022 Pokémon Japanese VSTAR Universe Hisuian Zoroark VSTAR #234/172 SAR
-`hisuian-zoroark-vstar-sar-japanese-vstar-universe-234` · checked 2026-12-07 · -
+`hisuian-zoroark-vstar-sar-japanese-vstar-universe-234` · checked 2026-12-10 · https://alt.xyz/itm/2efc45a4-33f3-40e0-a691-368654ef9236/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $83
+- **PSA 10**: 15 sales, newest 2026-12-07 at $56
+- **PSA 9**: 16 sales, newest 2026-11-23 at $33
+- **PSA 8**: 1 sale, newest 2026-06-14 at $25
+- **PSA 7**: 2 sales, newest 2026-05-08 at $28
+- **PSA 6**: 1 sale, newest 2026-03-05 at $19
+- **CGC 10**: 13 sales, newest 2026-12-06 at $21
+- **CGC 9.5**: 4 sales, newest 2026-09-11 at $28
+- **CGC 9**: 8 sales, newest 2026-10-25 at $16
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $24
+- **CGC 8**: 1 sale, newest 2026-04-19 at $16
+- **BGS 10**: 13 sales, newest 2026-11-15 at $49
+- **BGS 9.5**: 11 sales, newest 2026-11-13 at $31
+- **BGS 9**: 1 sale, newest 2026-07-28 at $29
+- **BGS Black Label 10**: 2 sales, newest 2026-11-08 at $485
+- **CGC 6.5**: 1 sale, newest 2026-09-06 at $17
+- **CGC 7.5**: 3 sales, newest 2026-09-20 at $17
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $14
+- **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $75
 
 ## 2022 Pokémon Japanese VSTAR Universe Leafeon VSTAR #210/172 SAR
 `leafeon-vstar-sar-japanese-vstar-universe-210` · checked 2026-12-07 · -
