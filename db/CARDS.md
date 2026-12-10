@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 190372 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 190379 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30829,10 +30829,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-08 at $13
 
 ## 2005 Pokémon EX Emerald Luvdisc #53 Reverse Holo
-`luvdisc-ex-emerald-reverse-holo-53` · checked 2026-12-08 · Fanatics
+`luvdisc-ex-emerald-reverse-holo-53` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/50ec88eb-fcbc-45e1-93a9-d1b9516f0963/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-09 at $400
-- **CGC 8**: 1 sale, newest 2026-11-30 at $53
+- **CGC 10**: 3 sales, newest 2026-10-09 at $400
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $44
+- **CGC 9**: 2 sales, newest 2026-04-26 at $56
+- **CGC 8.5**: 1 sale, newest 2026-01-20 at $35
+- **CGC 8**: 2 sales, newest 2026-11-29 at $53
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $31
 
 ## 2005 Pokémon EX Emerald Makuhita #54 Reverse Holo
 `makuhita-ex-emerald-reverse-holo-54` · checked 2026-12-08 · eBay
@@ -38465,9 +38469,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-03-19 at $223
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Luxray Holo
-`luxray-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-08 · -
+`luxray-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-10 · https://alt.xyz/itm/c98cc3f0-db86-4ef1-8a59-ba62a5c778b3/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-27 at $650
+- **PSA 10**: 3 sales, newest 2026-10-14 at $798
+- **PSA 9**: 1 sale, newest 2026-07-07 at $30
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Magnezone Lv.X 1st Edition Holo
 `magnezone-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -

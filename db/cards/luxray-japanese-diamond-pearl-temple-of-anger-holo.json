@@ -14,21 +14,15 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-27",
-   "g": "PSA 10",
-   "usd": 650.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-10-14",
-   "g": "PSA 10",
-   "usd": 571.0,
-   "v": "eBay"
-  },
-  {
    "d": "2026-10-14",
    "g": "PSA 10",
    "usd": 798,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-07",
+   "g": "PSA 9",
+   "usd": 30,
    "v": "Alt-reported eBay (best offer)"
   },
   {
@@ -41,12 +35,36 @@
    "d": "2026-03-25",
    "g": "PSA 10",
    "usd": 198,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08"
+ "sources": [
+  "https://alt.xyz/itm/c98cc3f0-db86-4ef1-8a59-ba62a5c778b3/sold"
+ ],
+ "asOf": "2026-12-10",
+ "pop": [
+  [
+   "PSA 10",
+   24
+  ],
+  [
+   "PSA 9",
+   24
+  ],
+  [
+   "PSA 8",
+   8
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   3
+  ]
+ ]
 }

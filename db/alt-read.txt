@@ -4486,3 +4486,5 @@ lugia-japanese-wind-from-the-sea-holo-90 | ONEREAD-DONE | 2026-12-10 | replaced 
 lum-berry-ex-ruby-sapphire-reverse-holo-84 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 12 from Alt; pop 17 grades
 lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 3 from Alt; pop 4 grades
 lunatone-ex-legend-maker-reverse-holo-20 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 39 from Alt; pop 25 grades
+luvdisc-ex-emerald-reverse-holo-53 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 10 from Alt; pop 11 grades
+luxray-japanese-diamond-pearl-temple-of-anger-holo | ONEREAD-DONE | 2026-12-10 | replaced 5 sales of the last 12 months with 4 from Alt; pop 5 grades
