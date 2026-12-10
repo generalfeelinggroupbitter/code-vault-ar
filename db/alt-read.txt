@@ -4436,3 +4436,5 @@ latios-ex-holon-phantoms-reverse-holo-22 | ONEREAD-DONE | 2026-12-10 | replaced 
 latios-great-encounters-reverse-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 26 sales of the last 12 months with 27 from Alt; pop 17 grades
 leafeon-ex-sar-japanese-terastal-festival-200 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 144 from Alt; pop 31 grades
 leafeon-gx-hidden-fates-shiny-vault-sv46 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 106 from Alt; pop 35 grades
+leafeon-japanese-diamond-pearl-dawn-dash-holo-158 | ONEREAD-DONE | 2026-12-10 | replaced 33 sales of the last 12 months with 32 from Alt; pop 8 grades
+leafeon-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 134 sales of the last 12 months with 57 from Alt; pop 18 grades
