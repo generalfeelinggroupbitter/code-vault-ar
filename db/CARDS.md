@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 210500 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 210589 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -752,9 +752,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-15 at $16
 
 ## 1995 Pokémon Japanese Topsun Green Back Raticate #20
-`raticate-japanese-topsun-green-back-20` · checked 2026-12-05 · -
+`raticate-japanese-topsun-green-back-20` · checked 2026-12-11 · https://alt.xyz/itm/c70e2984-10bb-4b04-88cc-c0dd5231ce31/sold
 
-- **PSA 10**: 1 sale, newest 2024-08-25 at $383
+- **PSA 10**: 2 sales, newest 2026-01-11 at $186
+- **PSA 9**: 6 sales, newest 2026-11-17 at $95
+- **PSA 8**: 1 sale, newest 2026-01-01 at $28
 
 ## 1995 Pokémon Japanese Topsun Green Back Sandslash #28
 `sandslash-japanese-topsun-green-back-28` · checked 2026-12-05 · -
@@ -11960,17 +11962,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-16 at $240
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Raticate #20
-`raticate-japanese-southern-islands-20` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`raticate-japanese-southern-islands-20` · checked 2026-12-11 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/37340c30-5050-4d24-805d-107c43bc350e/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-30 at $265
-- **PSA 9**: 5 sales, newest 2026-11-28 at $138
-- **PSA 6**: 1 sale, newest 2025-08-29 at $11
+- **PSA 10**: 15 sales, newest 2026-11-30 at $265
+- **PSA 9**: 16 sales, newest 2026-12-03 at $77
+- **PSA 8**: 8 sales, newest 2026-09-24 at $24
+- **PSA 7**: 6 sales, newest 2026-10-11 at $34
+- **PSA 6**: 8 sales, newest 2026-11-22 at $13
+- **PSA 5**: 3 sales, newest 2026-05-30 at $24
 - **PSA 4**: 1 sale, newest 2025-08-10 at $14
-- **CGC 9**: 1 sale, newest 2026-11-02 at $35
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $25
-- **CGC 8**: 2 sales, newest 2026-11-23 at $17
-- **CGC 7**: 3 sales, newest 2026-11-19 at $20
-- **CGC 6.5**: 1 sale, newest 2026-11-30 at $22
+- **PSA 2**: 1 sale, newest 2026-09-24 at $17
+- **PSA 1**: 1 sale, newest 2026-09-21 at $100
+- **CGC 10**: 5 sales, newest 2026-10-12 at $68
+- **CGC 9.5**: 5 sales, newest 2026-11-08 at $25
+- **CGC 9**: 7 sales, newest 2026-11-01 at $35
+- **CGC 8.5**: 9 sales, newest 2026-11-22 at $21
+- **CGC 8**: 4 sales, newest 2026-11-22 at $17
+- **CGC 7**: 7 sales, newest 2026-11-19 at $20
+- **BGS 9.5**: 1 sale, newest 2026-03-23 at $75
+- **BGS 8.5**: 1 sale, newest 2026-04-23 at $22
+- **CGC 4.5**: 1 sale, newest 2026-09-04 at $13
+- **CGC 5.5**: 1 sale, newest 2026-11-11 at $18
+- **CGC 6.5**: 2 sales, newest 2026-11-29 at $22
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $13
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-10-01 at $134
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Togepi #175 Holo
 `togepi-japanese-southern-islands-175` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
