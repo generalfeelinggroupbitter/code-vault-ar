@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 189906 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 189955 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32851,9 +32851,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-28 at $2,000
 
 ## 2006 Pokémon EX Crystal Guardians Ludicolo #6 Reverse Holo
-`ludicolo-ex-crystal-guardians-reverse-holo-6` · checked 2026-12-08 · eBay
+`ludicolo-ex-crystal-guardians-reverse-holo-6` · checked 2026-12-10 · eBay, https://alt.xyz/itm/27eb80c0-b0c6-4aaa-82cd-b19596398052/sold
 
-- **PSA 8**: 1 sale, newest 2025-10-11 at $72
+- **PSA 10**: 3 sales, newest 2026-11-01 at $5,400
+- **PSA 9**: 9 sales, newest 2026-12-02 at $480
+- **PSA 8**: 5 sales, newest 2026-10-04 at $300
+- **PSA 7**: 10 sales, newest 2026-11-25 at $100
+- **PSA 6**: 3 sales, newest 2026-10-07 at $125
+- **PSA 5**: 1 sale, newest 2026-06-16 at $35
+- **PSA 3**: 1 sale, newest 2026-03-15 at $17
+- **PSA 1**: 1 sale, newest 2026-08-23 at $208
+- **CGC 10**: 4 sales, newest 2026-10-19 at $550
+- **CGC 9.5**: 1 sale, newest 2026-05-24 at $186
+- **CGC 9**: 4 sales, newest 2026-10-19 at $154
+- **CGC 8.5**: 2 sales, newest 2026-11-25 at $120
+- **CGC 7**: 1 sale, newest 2026-07-19 at $22
+- **BGS 8.5**: 1 sale, newest 2026-06-15 at $100
+- **CGC 5**: 1 sale, newest 2026-06-28 at $24
+- **CGC 6**: 1 sale, newest 2026-07-15 at $45
+- **CGC 6.5**: 1 sale, newest 2026-07-11 at $45
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $55
 
 ## 2006 Pokémon EX Crystal Guardians Manectric #8 Holo
 `manectric-ex-crystal-guardians-holo-8` · checked 2026-12-08 · eBay

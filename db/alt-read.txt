@@ -4468,3 +4468,4 @@ lucario-lv-x-diamond-pearl-black-star-promo-dp12-holo | ONEREAD-DONE | 2026-12-1
 lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-10 | replaced 20 sales of the last 12 months with 21 from Alt; pop 9 grades
 lucario-vstar-sar-japanese-vstar-universe-226 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 106 from Alt; pop 28 grades
 ludicolo-ex-crystal-guardians-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 74 from Alt; pop 34 grades
+ludicolo-ex-crystal-guardians-reverse-holo-6 | ONEREAD-DONE | 2026-12-10 | replaced 0 sales of the last 12 months with 49 from Alt; pop 30 grades
