@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 199820 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 199922 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19555,21 +19555,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-03-23 at $222
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Murkrow #25 Holo
-`morty-s-murkrow-japanese-vs-series-1st-edition-holo-25` · checked 2026-12-05 · -
+`morty-s-murkrow-japanese-vs-series-1st-edition-holo-25` · checked 2026-12-10 · https://alt.xyz/itm/9669d3cc-ee1a-4e3f-b75d-6d47fa01b912/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $960
-- **CGC 10**: 1 sale, newest 2026-11-24 at $450
-- **CGC 9**: 1 sale, newest 2026-11-23 at $216
+- **PSA 10**: 17 sales, newest 2026-11-29 at $960
+- **PSA 9**: 16 sales, newest 2026-11-16 at $325
+- **PSA 8**: 11 sales, newest 2026-11-28 at $158
+- **PSA 7**: 5 sales, newest 2026-10-25 at $236
+- **PSA 6**: 3 sales, newest 2026-10-09 at $91
+- **PSA 1**: 1 sale, newest 2026-10-28 at $250
+- **CGC 10**: 5 sales, newest 2026-11-24 at $450
+- **CGC 9.5**: 2 sales, newest 2026-10-19 at $325
+- **CGC 9**: 2 sales, newest 2026-11-22 at $216
+- **CGC 8.5**: 2 sales, newest 2026-09-09 at $225
+- **CGC 8**: 1 sale, newest 2026-01-04 at $52
+- **CGC 7**: 2 sales, newest 2026-11-08 at $82
+- **BGS 9.5**: 1 sale, newest 2026-05-08 at $600
+- **BGS 9**: 1 sale, newest 2026-09-26 at $298
+- **CGC 2.5**: 1 sale, newest 2026-11-15 at $41
+- **CGC 6**: 1 sale, newest 2026-09-08 at $103
+- **CGC 6.5**: 1 sale, newest 2026-06-06 at $70
+- **CGC 7.5**: 3 sales, newest 2026-10-19 at $128
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Ninetales #20 Holo
-`morty-s-ninetales-japanese-vs-series-1st-edition-holo-20` · checked 2026-12-05 · -
+`morty-s-ninetales-japanese-vs-series-1st-edition-holo-20` · checked 2026-12-10 · https://alt.xyz/itm/5f110bad-77f1-46ce-ab5a-e7e89123a467/sold
 
-- **PSA 10**: 22 sales, newest 2026-11-09 at $600
-- **PSA 9**: 11 sales, newest 2026-10-04 at $160
-- **PSA 8**: 3 sales, newest 2026-09-27 at $100
-- **PSA 7**: 1 sale, newest 2026-09-27 at $56
-- **PSA 6**: 1 sale, newest 2026-08-16 at $64
+- **PSA 10**: 27 sales, newest 2026-11-09 at $600
+- **PSA 9**: 19 sales, newest 2026-12-09 at $173
+- **PSA 8**: 6 sales, newest 2026-09-27 at $100
+- **PSA 7**: 3 sales, newest 2026-10-13 at $60
+- **PSA 6**: 1 sale, newest 2026-08-16 at $65
 - **PSA 4**: 1 sale, newest 2026-10-11 at $51
+- **CGC 10**: 2 sales, newest 2026-07-26 at $126
+- **CGC 9**: 8 sales, newest 2026-11-20 at $160
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $110
+- **BGS 9**: 1 sale, newest 2026-11-30 at $104
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $372
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Pryce's Sneasel #43 Holo
 `pryce-s-sneasel-japanese-vs-series-1st-edition-holo-43` · checked 2026-12-05 · -
