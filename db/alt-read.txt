@@ -5021,3 +5021,5 @@ shining-raichu-neo-destiny-unlimited-holo-111 | ONEREAD-DONE | 2026-12-11 | repl
 shining-steelix-japanese-neo-destiny-holo-208 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 60 from Alt; pop 37 grades
 shining-steelix-neo-destiny-unlimited-holo-112 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 204 from Alt; pop 49 grades
 shining-tyranitar-japanese-neo-destiny-holo-248 | ONEREAD-DONE | 2026-12-11 | replaced 21 sales of the last 12 months with 60 from Alt; pop 26 grades
+shining-tyranitar-neo-destiny-unlimited-holo-113 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 232 from Alt; pop 54 grades
+shuppet-ex-crystal-guardians-reverse-holo-40 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 34 from Alt; pop 19 grades

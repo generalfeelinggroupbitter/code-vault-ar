@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 222047 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 222305 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28103,17 +28103,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-10-29 at $2,854
 
 ## 2002 Pokémon Neo Destiny Unlimited Shining Tyranitar #113/105 Holo
-`shining-tyranitar-neo-destiny-unlimited-holo-113` · checked 2026-12-04 · Fanatics, Goldin
+`shining-tyranitar-neo-destiny-unlimited-holo-113` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/796921aa-9442-407f-a969-13e0d0e1cedb/sold
 
-- **PSA 10**: 1 sale, newest 2025-10-19 at $4,026
-- **PSA 9**: 4 sales, newest 2026-11-23 at $1,980
-- **PSA 8**: 1 sale, newest 2026-10-12 at $1,862
-- **PSA 7**: 3 sales, newest 2026-06-08 at $1,068
-- **PSA 6**: 1 sale, newest 2024-02-18 at $215
-- **PSA 5**: 2 sales, newest 2026-06-08 at $641
-- **PSA 3**: 1 sale, newest 2023-06-16 at $108
-- **BGS 9**: 1 sale, newest 2026-11-30 at $1,470
-- **BGS 8**: 1 sale, newest 2026-08-24 at $1,220
+- **PSA 10**: 16 sales, newest 2026-11-17 at $11,199
+- **PSA 9**: 15 sales, newest 2026-12-03 at $2,182
+- **PSA 8**: 15 sales, newest 2026-12-02 at $1,699
+- **PSA 7**: 17 sales, newest 2026-11-27 at $1,025
+- **PSA 6**: 14 sales, newest 2026-12-07 at $910
+- **PSA 5**: 13 sales, newest 2026-11-29 at $716
+- **PSA 4**: 15 sales, newest 2026-12-09 at $630
+- **PSA 3**: 15 sales, newest 2026-12-05 at $436
+- **PSA 2**: 14 sales, newest 2026-11-01 at $565
+- **PSA 1**: 15 sales, newest 2026-10-13 at $600
+- **CGC 10**: 7 sales, newest 2026-11-08 at $2,700
+- **CGC 9.5**: 3 sales, newest 2026-11-15 at $2,500
+- **CGC 9**: 9 sales, newest 2026-12-03 at $1,425
+- **CGC 8.5**: 9 sales, newest 2026-11-25 at $1,450
+- **CGC 8**: 7 sales, newest 2026-11-08 at $1,230
+- **CGC 7**: 1 sale, newest 2026-10-25 at $1,200
+- **BGS 9.5**: 3 sales, newest 2026-11-15 at $4,080
+- **BGS 9**: 5 sales, newest 2026-11-29 at $1,470
+- **BGS 8.5**: 9 sales, newest 2026-10-18 at $1,800
+- **BGS 8**: 7 sales, newest 2026-11-15 at $1,384
+- **BGS 5.5**: 1 sale, newest 2026-06-16 at $753
+- **BGS 7.5**: 1 sale, newest 2026-10-15 at $1,367
+- **CGC 2.5**: 1 sale, newest 2026-10-31 at $495
+- **CGC 3**: 3 sales, newest 2026-09-08 at $600
+- **CGC 3.5**: 2 sales, newest 2026-10-25 at $408
+- **CGC 4**: 1 sale, newest 2026-09-13 at $515
+- **CGC 4.5**: 2 sales, newest 2026-10-13 at $650
+- **CGC 5**: 3 sales, newest 2026-12-06 at $480
+- **CGC 5.5**: 4 sales, newest 2026-10-14 at $850
+- **CGC 6.5**: 1 sale, newest 2026-02-15 at $500
+- **CGC 7.5**: 5 sales, newest 2026-08-12 at $975
+- **PSA 2.5**: 1 sale, newest 2026-10-11 at $483
+- **PSA 8.5**: 6 sales, newest 2026-10-09 at $2,400
 
 ## 2002 Pokémon Skyridge Holo Alakazam #H1/H32
 `alakazam-skyridge-holo-h1` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/bcfda4a2-1ec2-49c4-9822-4ac0d639b93d/sold
@@ -37093,9 +37117,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-11-10 at $150
 
 ## 2006 Pokémon EX Crystal Guardians Shuppet #40 Reverse Holo
-`shuppet-ex-crystal-guardians-reverse-holo-40` · checked 2026-12-08 · eBay
+`shuppet-ex-crystal-guardians-reverse-holo-40` · checked 2026-12-11 · eBay, https://alt.xyz/itm/9c44976c-3c98-4509-8c75-4a0b5efa8fa2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $3,250
+- **PSA 10**: 6 sales, newest 2026-11-08 at $2,640
+- **PSA 9**: 10 sales, newest 2026-10-15 at $575
+- **PSA 8**: 4 sales, newest 2026-11-26 at $137
+- **PSA 6**: 1 sale, newest 2026-03-20 at $12
+- **CGC 10**: 3 sales, newest 2026-06-15 at $150
+- **CGC 9.5**: 2 sales, newest 2026-03-02 at $40
+- **CGC 9**: 2 sales, newest 2026-11-29 at $43
+- **CGC 8.5**: 1 sale, newest 2026-02-06 at $26
+- **CGC 8**: 1 sale, newest 2026-10-14 at $40
+- **CGC Pristine 10**: 4 sales, newest 2026-10-22 at $1,099
 
 ## 2006 Pokémon EX Crystal Guardians Skitty #41 Reverse Holo
 `skitty-ex-crystal-guardians-reverse-holo-41` · checked 2026-12-08 · Heritage, eBay
