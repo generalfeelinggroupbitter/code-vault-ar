@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 213184 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 213351 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6357,23 +6357,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-01 at $124
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Rocket's Scyther #123 Holo
-`rocket-s-scyther-japanese-leaders-stadium-123-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`rocket-s-scyther-japanese-leaders-stadium-123-holo` · checked 2026-12-11 · Alt, Fanatics, eBay, https://alt.xyz/itm/63eae8c0-8c15-4297-b724-d1f8a0709969/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-28 at $850
-- **PSA 9**: 16 sales, newest 2026-11-29 at $132
-- **PSA 8**: 4 sales, newest 2026-12-01 at $108
-- **PSA 7**: 2 sales, newest 2026-11-21 at $60
-- **PSA 6**: 1 sale, newest 2026-11-23 at $44
-- **PSA 4**: 1 sale, newest 2025-06-12 at $16
-- **PSA 1**: 1 sale, newest 2026-11-28 at $120
-- **CGC 9**: 2 sales, newest 2026-11-29 at $103
-- **CGC 8.5**: 4 sales, newest 2026-11-23 at $67
-- **CGC 8**: 2 sales, newest 2026-11-29 at $56
-- **CGC 7**: 1 sale, newest 2026-11-08 at $35
-- **Raw**: 6 sales, newest 2026-11-30 at $70
+- **PSA 10**: 15 sales, newest 2026-11-28 at $850
+- **PSA 9**: 18 sales, newest 2026-11-29 at $160
+- **PSA 8**: 14 sales, newest 2026-12-01 at $108
+- **PSA 7**: 16 sales, newest 2026-11-21 at $60
+- **PSA 6**: 16 sales, newest 2026-12-03 at $32
+- **PSA 5**: 3 sales, newest 2026-11-02 at $43
+- **PSA 4**: 3 sales, newest 2026-08-06 at $19
+- **PSA 3**: 3 sales, newest 2026-06-25 at $55
+- **PSA 1**: 4 sales, newest 2026-11-28 at $120
+- **CGC 10**: 7 sales, newest 2026-10-19 at $350
+- **CGC 9.5**: 1 sale, newest 2026-12-07 at $122
+- **CGC 9**: 12 sales, newest 2026-11-29 at $103
+- **CGC 8.5**: 9 sales, newest 2026-12-05 at $68
+- **CGC 8**: 8 sales, newest 2026-11-29 at $56
+- **CGC 7**: 4 sales, newest 2026-11-08 at $35
+- **BGS 10**: 1 sale, newest 2026-11-07 at $974
+- **BGS 9.5**: 1 sale, newest 2026-03-10 at $327
+- **BGS 9**: 1 sale, newest 2026-01-06 at $65
+- **BGS 4**: 1 sale, newest 2026-08-30 at $40
 - **BGS 7.5**: 2 sales, newest 2026-12-01 at $34
-- **CGC 6**: 1 sale, newest 2026-11-19 at $25
-- **CGC 7.5**: 2 sales, newest 2026-11-08 at $37
+- **CGC 4.5**: 2 sales, newest 2026-09-27 at $19
+- **CGC 5**: 2 sales, newest 2026-04-12 at $19
+- **CGC 5.5**: 3 sales, newest 2026-10-25 at $37
+- **CGC 6**: 3 sales, newest 2026-11-19 at $25
+- **CGC 6.5**: 4 sales, newest 2026-11-01 at $26
+- **CGC 7.5**: 8 sales, newest 2026-11-08 at $37
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $42
+- **CGC Pristine 10**: 2 sales, newest 2026-09-15 at $2,000
+- **SGC 8**: 1 sale, newest 2026-04-15 at $38
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) The Rocket's Trap Holo
 `the-rocket-s-trap-japanese-leaders-stadium-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
@@ -20083,18 +20097,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-26 at $1,466
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Raikou #94 Holo
-`rocket-s-raikou-japanese-vs-series-1st-edition-holo-94` · checked 2026-12-05 · -
+`rocket-s-raikou-japanese-vs-series-1st-edition-holo-94` · checked 2026-12-11 · https://alt.xyz/itm/e1710021-afe9-4529-98f5-0c1710162944/sold
 
 - **PSA 10**: 21 sales, newest 2026-12-03 at $1,376
-- **PSA 9**: 19 sales, newest 2026-11-30 at $408
-- **PSA 8**: 3 sales, newest 2026-11-02 at $425
-- **PSA 7**: 4 sales, newest 2026-10-13 at $345
-- **PSA 6**: 2 sales, newest 2026-09-24 at $248
-- **PSA 5**: 3 sales, newest 2026-08-12 at $152
-- **PSA 2**: 1 sale, newest 2026-08-15 at $95
-- **CGC 8**: 1 sale, newest 2025-06-09 at $72
-- **CGC 5.5**: 1 sale, newest 2026-10-05 at $156
-- **CGC 7.5**: 1 sale, newest 2026-01-12 at $98
+- **PSA 9**: 26 sales, newest 2026-11-29 at $408
+- **PSA 8**: 17 sales, newest 2026-12-01 at $250
+- **PSA 7**: 5 sales, newest 2026-10-13 at $345
+- **PSA 6**: 6 sales, newest 2026-11-14 at $270
+- **PSA 5**: 5 sales, newest 2026-11-13 at $144
+- **PSA 4**: 2 sales, newest 2026-07-18 at $120
+- **PSA 2**: 2 sales, newest 2026-08-15 at $95
+- **PSA 1**: 1 sale, newest 2026-11-27 at $123
+- **CGC 10**: 2 sales, newest 2026-10-03 at $500
+- **CGC 9**: 1 sale, newest 2026-09-13 at $379
+- **CGC 8.5**: 2 sales, newest 2026-10-21 at $350
+- **CGC 8**: 7 sales, newest 2026-11-04 at $325
+- **BGS 9.5**: 1 sale, newest 2026-04-05 at $677
+- **CGC 5.5**: 1 sale, newest 2026-10-04 at $156
+- **CGC 7.5**: 3 sales, newest 2026-09-19 at $190
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $89
+- **CGC Pristine 10**: 4 sales, newest 2026-08-27 at $870
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Suicune #96 Holo
 `rocket-s-suicune-japanese-vs-series-1st-edition-holo-96` · checked 2026-12-05 · -
