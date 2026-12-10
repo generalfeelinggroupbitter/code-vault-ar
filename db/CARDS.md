@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 180816 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 181033 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25876,10 +25876,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-08-30 at $84
 
 ## 2002 Pokémon Skyridge Reverse Holo Jolteon #13/165
-`jolteon-skyridge-reverse-holo-13` · checked 2026-12-04 · Fanatics, Goldin
+`jolteon-skyridge-reverse-holo-13` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/89015de2-7ee0-477b-82a4-44a93b97451e/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-23 at $456
-- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $1,830
+- **PSA 10**: 12 sales, newest 2026-11-21 at $4,000
+- **PSA 9**: 12 sales, newest 2026-11-22 at $456
+- **PSA 8**: 8 sales, newest 2026-11-15 at $274
+- **PSA 7**: 2 sales, newest 2026-07-07 at $161
+- **PSA 1**: 1 sale, newest 2026-04-05 at $150
+- **CGC 10**: 2 sales, newest 2026-10-01 at $1,000
+- **CGC 9**: 4 sales, newest 2026-10-18 at $635
+- **CGC 8.5**: 5 sales, newest 2026-11-02 at $527
+- **CGC 8**: 2 sales, newest 2026-11-16 at $189
+- **BGS 9**: 3 sales, newest 2026-12-03 at $450
+- **BGS 8**: 2 sales, newest 2026-11-22 at $157
+- **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $1,830
 
 ## 2002 Pokémon Skyridge Reverse Holo Kabutops #14/165
 `kabutops-skyridge-reverse-holo-14` · checked 2026-12-04 · Fanatics, Goldin
@@ -42531,9 +42541,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-30 at $96
 
 ## Pokémon SV Black Star Promo #169 Jolteon
-`jolteon-sv-black-star-promo-169-holo` · checked 2026-12-07 · -
+`jolteon-sv-black-star-promo-169-holo` · checked 2026-12-10 · https://alt.xyz/itm/e63767b9-0aa2-4f69-9765-6d852f487cc8/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $110
+- **PSA 10**: 16 sales, newest 2026-12-09 at $130
+- **PSA 9**: 15 sales, newest 2026-12-03 at $17
+- **PSA 8**: 16 sales, newest 2026-12-06 at $12
+- **PSA 7**: 5 sales, newest 2026-09-28 at $6
+- **PSA 3**: 1 sale, newest 2026-04-13 at $20
+- **PSA 2**: 1 sale, newest 2026-04-13 at $20
+- **CGC 10**: 13 sales, newest 2026-12-08 at $11
+- **CGC 9.5**: 16 sales, newest 2026-11-14 at $10
+- **CGC 9**: 16 sales, newest 2026-11-29 at $10
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $6
+- **CGC 8**: 14 sales, newest 2026-12-07 at $8
+- **CGC 7**: 5 sales, newest 2026-10-05 at $10
+- **BGS 9.5**: 1 sale, newest 2026-06-12 at $11
+- **BGS 9**: 1 sale, newest 2025-12-18 at $8
+- **CGC 6**: 2 sales, newest 2026-10-05 at $9
+- **CGC 7.5**: 4 sales, newest 2026-11-19 at $20
+- **CGC Authentic**: 9 sales, newest 2026-09-02 at $4
+- **CGC Pristine 10**: 15 sales, newest 2026-12-08 at $80
+- **PSA 8.5**: 3 sales, newest 2026-01-25 at $19
 
 ## Pokémon SV Black Star Promo #170 Leafeon
 `leafeon-sv-black-star-promo-170-holo` · checked 2026-12-07 · -
