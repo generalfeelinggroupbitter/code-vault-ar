@@ -4263,3 +4263,5 @@ ho-oh-japanese-split-earth-1st-edition-holo-91 | ONEREAD-DONE | 2026-12-10 | rep
 ho-oh-japanese-split-earth-holo-91 | ONEREAD-DONE | 2026-12-10 | replaced 11 sales of the last 12 months with 14 from Alt; pop 27 grades
 holon-energy-gl-ex-delta-species-reverse-holo-105 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 13 from Alt; pop 23 grades
 holon-research-tower-ex-delta-species-reverse-holo-94 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 16 from Alt; pop 16 grades
+holon-ruins-ex-delta-species-reverse-holo-96 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 11 from Alt; pop 15 grades
+holon-s-electrode-ex-delta-species-reverse-holo-21 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 49 from Alt; pop 25 grades
