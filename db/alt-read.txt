@@ -4541,3 +4541,13 @@ marill-ex-delta-species-reverse-holo-76 | ONEREAD-DONE | 2026-12-10 | replaced 1
 marill-japanese-southern-islands-183 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 129 from Alt; pop 41 grades
 marowak-ex-delta-species-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 68 from Alt; pop 35 grades
 marowak-ex-delta-species-reverse-holo-10 | ONEREAD-DONE | 2026-12-10 | replaced 6 sales of the last 12 months with 81 from Alt; pop 29 grades
+machamp-japanese-mysterious-mountains-holo-53 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2002 Pokemon Mysterious Mountains Japanese 1st Edition Holo Machamp #53 (x3, only the 1st Edition)
+machamp-japanese-web-holo-48 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+machop-japanese-topsun-blue-back-66 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+magcargo-ex-unseen-forces-reverse-holo-41 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+magcargo-japanese-mysterious-mountains-holo-56 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2002 Pokemon Mysterious Mountainsjapanese Holo Magcargo #56 / 2002 Pokemon Mysterious Mountains Japanese 1st Edition Holo Magcargo #56 / 2002 Pokemon Mysterious Mountainsjapanese Holo Magcargo #56
+magikarp-japanese-topsun-blue-back-129 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+magmar-japanese-vending-series-3-126 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+magnemite-ex-firered-leafgreen-reverse-holo-68 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red Leaf Green Reverse Foil Magnemite #68 (x2) / 2004 Pokemon Ex Fire Red Leaf Green Reverse Holo Magnemite #68
+magnemite-japanese-topsun-blue-back-81 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+magneton-japanese-vending-series-2-82 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
