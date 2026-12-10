@@ -4674,3 +4674,5 @@ nidoran-m-japanese-vending-series-1-32 | ONEREAD-DONE | 2026-12-10 | replaced 7 
 nidorina-japanese-topsun-green-back-30 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 9 from Alt; pop 10 grades
 nidorina-japanese-vending-series-3-30 | ONEREAD-DONE | 2026-12-10 | replaced 10 sales of the last 12 months with 58 from Alt; pop 22 grades
 nidorino-japanese-vending-series-3-33 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 65 from Alt; pop 23 grades
+nidorino-legendary-collection-reverse-holo-56 | ONEREAD-DONE | 2026-12-10 | replaced 4 sales of the last 12 months with 127 from Alt; pop 36 grades
+ninetales-aquapolis-reverse-holo-25 | ONEREAD-DONE | 2026-12-10 | replaced 1 sales of the last 12 months with 21 from Alt; pop 30 grades

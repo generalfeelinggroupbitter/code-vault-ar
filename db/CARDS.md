@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 201639 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 201782 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21836,9 +21836,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-22 at $82
 
 ## 2002 Pokémon Aquapolis Reverse Holo Ninetales #25/165
-`ninetales-aquapolis-reverse-holo-25` · checked 2026-12-04 · Fanatics
+`ninetales-aquapolis-reverse-holo-25` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/fb4ca72f-c88c-4bb5-b605-e47f9ce2415c/sold
 
-- **CGC 7**: 1 sale, newest 2026-11-23 at $126
+- **PSA 9**: 2 sales, newest 2026-10-04 at $775
+- **PSA 8**: 7 sales, newest 2026-10-21 at $500
+- **PSA 7**: 4 sales, newest 2026-11-15 at $425
+- **PSA 6**: 3 sales, newest 2026-10-20 at $146
+- **PSA 2**: 1 sale, newest 2026-06-28 at $32
+- **CGC 8.5**: 1 sale, newest 2026-10-13 at $225
+- **CGC 8**: 2 sales, newest 2026-11-26 at $113
+- **CGC 7**: 1 sale, newest 2026-11-22 at $126
 
 ## 2002 Pokémon Aquapolis Reverse Holo Oddish #97/165
 `oddish-aquapolis-reverse-holo-97` · checked 2026-12-04 · Fanatics
@@ -25671,13 +25678,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8**: 1 sale, newest 2026-10-08 at $421
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Nidorino #56/110
-`nidorino-legendary-collection-reverse-holo-56` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`nidorino-legendary-collection-reverse-holo-56` · checked 2026-12-10 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/1e371c0e-639b-445f-8e25-0a3df705b49e/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-14 at $2,500
-- **PSA 9**: 1 sale, newest 2026-06-18 at $549
-- **PSA 8**: 1 sale, newest 2023-12-22 at $37
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $2,868
-- **PSA 8.5**: 1 sale, newest 2026-11-30 at $276
+- **PSA 10**: 11 sales, newest 2026-10-29 at $10,296
+- **PSA 9**: 13 sales, newest 2026-11-20 at $685
+- **PSA 8**: 17 sales, newest 2026-12-08 at $400
+- **PSA 7**: 16 sales, newest 2026-11-01 at $300
+- **PSA 6**: 7 sales, newest 2026-10-25 at $288
+- **PSA 5**: 13 sales, newest 2026-11-07 at $300
+- **PSA 2**: 2 sales, newest 2026-11-12 at $209
+- **PSA 1**: 5 sales, newest 2026-11-14 at $200
+- **CGC 10**: 10 sales, newest 2026-12-07 at $1,569
+- **CGC 9.5**: 1 sale, newest 2026-10-24 at $1,500
+- **CGC 9**: 7 sales, newest 2026-11-22 at $252
+- **CGC 8.5**: 6 sales, newest 2026-11-13 at $223
+- **CGC 8**: 2 sales, newest 2026-11-10 at $330
+- **CGC 7**: 2 sales, newest 2026-10-04 at $245
+- **BGS 9**: 4 sales, newest 2026-11-24 at $499
+- **BGS 8**: 1 sale, newest 2026-03-14 at $120
+- **CGC 7.5**: 3 sales, newest 2026-10-03 at $150
+- **CGC Authentic**: 1 sale, newest 2026-10-12 at $98
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $7,200
+- **PSA 8.5**: 3 sales, newest 2026-11-29 at $276
+- **SGC 5**: 1 sale, newest 2026-05-12 at $66
+- **SGC 9**: 1 sale, newest 2026-04-30 at $230
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Onix #84/110
 `onix-legendary-collection-reverse-holo-84` · checked 2026-12-04 · Fanatics, Heritage, Goldin
