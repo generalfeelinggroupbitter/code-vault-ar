@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 189369 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 189648 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6029,24 +6029,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-06 at $525
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Lt. Surge's Magneton #82 Holo
-`lt-surge-s-magneton-japanese-leaders-stadium-82-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`lt-surge-s-magneton-japanese-leaders-stadium-82-holo` · checked 2026-12-10 · Alt, Fanatics, eBay, https://alt.xyz/itm/83d1bfba-d52e-4150-9ba5-8cec966eece1/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-13 at $413
-- **PSA 9**: 11 sales, newest 2026-12-01 at $90
-- **PSA 8**: 2 sales, newest 2026-12-02 at $35
-- **PSA 7**: 1 sale, newest 2026-11-26 at $20
-- **PSA 2**: 1 sale, newest 2026-11-25 at $30
+- **PSA 10**: 16 sales, newest 2026-11-16 at $415
+- **PSA 9**: 18 sales, newest 2026-12-01 at $90
+- **PSA 8**: 16 sales, newest 2026-12-02 at $35
+- **PSA 7**: 15 sales, newest 2026-11-26 at $20
+- **PSA 6**: 5 sales, newest 2026-10-23 at $50
+- **PSA 5**: 5 sales, newest 2026-08-22 at $18
+- **PSA 4**: 2 sales, newest 2026-08-20 at $18
+- **PSA 3**: 7 sales, newest 2026-10-28 at $12
+- **PSA 2**: 3 sales, newest 2026-11-25 at $30
+- **PSA 1**: 3 sales, newest 2026-04-30 at $34
 - **CGC 10**: 3 sales, newest 2026-11-24 at $173
-- **CGC 9.5**: 1 sale, newest 2026-11-06 at $87
-- **CGC 9**: 4 sales, newest 2026-11-30 at $28
-- **CGC 8.5**: 5 sales, newest 2026-11-23 at $36
-- **CGC 8**: 2 sales, newest 2026-11-23 at $25
-- **CGC 7**: 1 sale, newest 2026-11-25 at $31
+- **CGC 9.5**: 2 sales, newest 2026-11-06 at $87
+- **CGC 9**: 13 sales, newest 2026-12-09 at $70
+- **CGC 8.5**: 12 sales, newest 2026-11-22 at $38
+- **CGC 8**: 7 sales, newest 2026-11-22 at $25
+- **CGC 7**: 5 sales, newest 2026-11-25 at $31
 - **BGS 9.5**: 1 sale, newest 2026-11-08 at $107
 - **BGS 9**: 1 sale, newest 2026-11-22 at $42
-- **Raw**: 1 sale, newest 2026-10-15 at $47
+- **BGS 8.5**: 1 sale, newest 2026-01-29 at $54
+- **BGS Authentic**: 1 sale, newest 2026-05-26 at $43
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $10
+- **CGC 5**: 2 sales, newest 2026-08-09 at $16
 - **CGC 6**: 1 sale, newest 2026-11-29 at $12
-- **CGC 6.5**: 2 sales, newest 2026-11-30 at $16
+- **CGC 6.5**: 4 sales, newest 2026-11-29 at $16
+- **CGC 7.5**: 2 sales, newest 2026-08-15 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $405
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Misty's Golduck #55 Holo
 `misty-s-golduck-japanese-leaders-stadium-55-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
@@ -10882,11 +10892,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-19 at $688
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Lt. Surge's Raichu #26 Holo
-`lt-surge-s-raichu-japanese-challenge-from-the-darkness-26-holo` · checked 2026-12-04 · Fanatics, eBay
+`lt-surge-s-raichu-japanese-challenge-from-the-darkness-26-holo` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/134f8680-d080-4493-ad22-31812b1af469/sold
 
-- **PSA 10**: 2 sales, newest 2025-12-10 at $175
-- **PSA 9**: 1 sale, newest 2026-01-30 at $80
-- **CGC 8.5**: 1 sale, newest 2026-12-02 at $38
+- **PSA 10**: 14 sales, newest 2026-12-05 at $600
+- **PSA 9**: 16 sales, newest 2026-12-06 at $152
+- **PSA 8**: 16 sales, newest 2026-12-06 at $50
+- **PSA 7**: 16 sales, newest 2026-12-05 at $60
+- **PSA 6**: 14 sales, newest 2026-11-08 at $30
+- **PSA 5**: 8 sales, newest 2026-11-07 at $28
+- **PSA 4**: 4 sales, newest 2026-11-03 at $29
+- **PSA 3**: 1 sale, newest 2026-04-04 at $20
+- **PSA 1**: 2 sales, newest 2026-10-25 at $41
+- **CGC 10**: 13 sales, newest 2026-12-01 at $129
+- **CGC 9.5**: 4 sales, newest 2026-11-06 at $69
+- **CGC 9**: 15 sales, newest 2026-12-06 at $69
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $38
+- **CGC 8**: 12 sales, newest 2026-11-15 at $35
+- **CGC 7**: 2 sales, newest 2026-09-28 at $25
+- **BGS 10**: 2 sales, newest 2026-07-19 at $780
+- **BGS 9.5**: 1 sale, newest 2026-03-09 at $260
+- **BGS 9**: 1 sale, newest 2026-11-05 at $65
+- **BGS 8.5**: 1 sale, newest 2026-11-28 at $36
+- **CGC 6**: 2 sales, newest 2026-11-14 at $20
+- **CGC 6.5**: 3 sales, newest 2026-12-03 at $54
+- **CGC 7.5**: 5 sales, newest 2026-11-29 at $28
+- **CGC Authentic**: 8 sales, newest 2026-09-13 at $12
 
 ## 1999 Pokémon Japanese Challenge from the Darkness (Gym 2) Rocket's Mewtwo #150 Holo
 `rocket-s-mewtwo-japanese-challenge-from-the-darkness-150-holo` · checked 2026-12-04 · Alt, Fanatics, eBay

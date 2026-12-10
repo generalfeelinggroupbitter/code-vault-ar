@@ -4462,3 +4462,5 @@ lotad-ex-crystal-guardians-reverse-holo-55 | ONEREAD-DONE | 2026-12-10 | replace
 loudred-ex-crystal-guardians-holo-23 | ONEREAD-DONE | 2026-12-10 | replaced 2 sales of the last 12 months with 17 from Alt; pop 20 grades
 lt-surge-s-electabuzz-japanese-leaders-stadium-125-holo | ONEREAD-DONE | 2026-12-10 | replaced 43 sales of the last 12 months with 151 from Alt; pop 39 grades
 lt-surge-s-fearow-japanese-leaders-stadium-22-holo | ONEREAD-DONE | 2026-12-10 | replaced 43 sales of the last 12 months with 158 from Alt; pop 45 grades
+lt-surge-s-magneton-japanese-leaders-stadium-82-holo | ONEREAD-DONE | 2026-12-10 | replaced 36 sales of the last 12 months with 143 from Alt; pop 39 grades
+lt-surge-s-raichu-japanese-challenge-from-the-darkness-26-holo | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 175 from Alt; pop 46 grades
