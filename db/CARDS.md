@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 206629 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 206780 verified sales. Updated 2026-12-10. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -15820,15 +15820,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-17 at $150
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Politoed #186 Holo
-`politoed-japanese-neo-discovery-holo-186` · checked 2026-12-05 · -
+`politoed-japanese-neo-discovery-holo-186` · checked 2026-12-10 · https://alt.xyz/itm/7111bdc5-805c-43c9-a9df-3ff1b9b51083/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-26 at $1,000
-- **PSA 9**: 6 sales, newest 2026-11-23 at $103
-- **PSA 8**: 1 sale, newest 2026-10-26 at $77
-- **CGC 9.5**: 1 sale, newest 2025-10-24 at $84
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $65
-- **CGC 8**: 2 sales, newest 2026-12-01 at $66
-- **Raw**: 2 sales, newest 2026-12-03 at $60
+- **PSA 10**: 19 sales, newest 2026-11-26 at $1,000
+- **PSA 9**: 16 sales, newest 2026-12-02 at $145
+- **PSA 8**: 14 sales, newest 2026-11-22 at $108
+- **PSA 7**: 3 sales, newest 2026-05-03 at $43
+- **PSA 6**: 1 sale, newest 2026-02-22 at $30
+- **PSA 5**: 2 sales, newest 2026-10-20 at $89
+- **PSA 4**: 1 sale, newest 2026-03-01 at $16
+- **CGC 10**: 4 sales, newest 2026-11-14 at $283
+- **CGC 9.5**: 3 sales, newest 2026-07-06 at $131
+- **CGC 9**: 6 sales, newest 2026-11-19 at $140
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $65
+- **CGC 8**: 5 sales, newest 2026-12-01 at $66
+- **BGS 9**: 1 sale, newest 2026-02-23 at $115
+- **BGS 8.5**: 1 sale, newest 2026-01-26 at $86
+- **BGS 8**: 1 sale, newest 2026-02-23 at $40
+- **BGS 6.5**: 1 sale, newest 2026-02-15 at $24
+- **BGS 7.5**: 1 sale, newest 2026-04-10 at $55
+- **CGC 5**: 1 sale, newest 2026-06-01 at $24
+- **CGC 6.5**: 2 sales, newest 2026-10-25 at $43
+- **CGC 7.5**: 2 sales, newest 2026-11-03 at $68
+- **CGC Authentic**: 2 sales, newest 2026-03-29 at $23
+- **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $1,500
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Poliwrath #062 Holo
 `poliwrath-japanese-neo-discovery-holo-62` · checked 2026-12-05 · -
@@ -27470,12 +27485,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-11 at $3,250
 
 ## 2002 Pokémon Skyridge Holo Politoed #H23/165
-`politoed-skyridge-holo-h23` · checked 2026-12-04 · Fanatics, Goldin
+`politoed-skyridge-holo-h23` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/28939a49-da7b-464b-94a8-a8d2fbaad047/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $1,050
-- **PSA 4**: 1 sale, newest 2023-05-05 at $37
-- **BGS 9.5**: 1 sale, newest 2022-02-24 at $360
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $2,751
+- **PSA 10**: 16 sales, newest 2026-12-08 at $4,200
+- **PSA 9**: 15 sales, newest 2026-12-06 at $1,393
+- **PSA 8**: 15 sales, newest 2026-12-01 at $1,005
+- **PSA 7**: 2 sales, newest 2026-08-22 at $400
+- **PSA 6**: 3 sales, newest 2026-09-30 at $600
+- **PSA 4**: 2 sales, newest 2026-09-19 at $400
+- **PSA 3**: 2 sales, newest 2026-10-14 at $327
+- **PSA 1**: 1 sale, newest 2026-11-05 at $252
+- **CGC 10**: 14 sales, newest 2026-11-30 at $1,224
+- **CGC 9**: 3 sales, newest 2026-11-15 at $500
+- **BGS 9.5**: 5 sales, newest 2026-11-11 at $1,358
+- **BGS 9**: 2 sales, newest 2026-11-08 at $810
+- **BGS 8.5**: 2 sales, newest 2026-08-12 at $825
+- **CGC 7.5**: 3 sales, newest 2026-12-03 at $475
+- **CGC Pristine 10**: 4 sales, newest 2026-07-26 at $3,900
 
 ## 2002 Pokémon Skyridge Holo Poliwrath #H24/165
 `poliwrath-skyridge-holo-h24` · checked 2026-12-04 · Fanatics, Goldin

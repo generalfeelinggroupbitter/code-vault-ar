@@ -4787,3 +4787,5 @@ pikachu-ex-firered-leafgreen-reverse-holo-74 | MACHINE-FAIL | 2026-12-10 | no ex
 pikachu-japanese-split-earth-1st-edition-33 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 pikachu-japanese-topsun-green-back-25 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
 pokemon-retransfer-trainer-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-10 | no exact match in Alt search; Alt showed: nothing
+politoed-japanese-neo-discovery-holo-186 | ONEREAD-DONE | 2026-12-10 | replaced 16 sales of the last 12 months with 84 from Alt; pop 37 grades
+politoed-skyridge-holo-h23 | ONEREAD-DONE | 2026-12-10 | replaced 3 sales of the last 12 months with 86 from Alt; pop 32 grades
