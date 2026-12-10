@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 208647 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 208772 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32946,10 +32946,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-11 at $600
 
 ## 2005 Pokémon EX Emerald Raichu ex #97 Holo
-`raichu-ex-ex-emerald-holo-97` · checked 2026-12-08 · eBay
+`raichu-ex-ex-emerald-holo-97` · checked 2026-12-11 · eBay, https://alt.xyz/itm/aba81ffd-215f-4d58-a057-b0cdabd338cb/sold
 
-- **PSA 9**: 2 sales, newest 2026-05-10 at $465
-- **PSA 8**: 3 sales, newest 2026-12-02 at $400
+- **PSA 10**: 8 sales, newest 2026-11-12 at $26,400
+- **PSA 9**: 15 sales, newest 2026-12-03 at $952
+- **PSA 8**: 16 sales, newest 2026-12-02 at $477
+- **PSA 7**: 14 sales, newest 2026-11-28 at $332
+- **PSA 6**: 5 sales, newest 2026-09-09 at $292
+- **PSA 5**: 2 sales, newest 2026-08-09 at $150
+- **PSA 4**: 1 sale, newest 2026-10-08 at $245
+- **PSA 3**: 2 sales, newest 2026-10-13 at $148
+- **PSA 1**: 4 sales, newest 2026-11-12 at $91
+- **CGC 10**: 3 sales, newest 2026-11-08 at $2,130
+- **CGC 9**: 10 sales, newest 2026-11-18 at $455
+- **CGC 8.5**: 3 sales, newest 2026-09-30 at $399
+- **CGC 8**: 1 sale, newest 2026-03-24 at $225
+- **CGC 7**: 2 sales, newest 2026-07-29 at $180
+- **BGS 9**: 2 sales, newest 2026-09-02 at $472
+- **BGS 8.5**: 1 sale, newest 2026-09-06 at $225
+- **CGC 6**: 2 sales, newest 2026-09-17 at $175
+- **CGC 7.5**: 1 sale, newest 2026-07-11 at $196
 
 ## 2005 Pokémon EX Emerald Rayquaza #9 Holo
 `rayquaza-ex-emerald-holo-9` · checked 2026-12-08 · eBay
@@ -36460,10 +36476,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-03-01 at $599
 
 ## 2006 Pokémon EX Holon Phantoms Raichu #51 Reverse Holo
-`raichu-ex-holon-phantoms-reverse-holo-51` · checked 2026-12-06 · eBay, Fanatics
+`raichu-ex-holon-phantoms-reverse-holo-51` · checked 2026-12-11 · eBay, Fanatics, https://alt.xyz/itm/27034116-59e3-45ae-a1be-82b690c70780/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-18 at $2,000
-- **CGC 8**: 1 sale, newest 2026-11-23 at $126
+- **PSA 10**: 2 sales, newest 2026-03-05 at $5,000
+- **PSA 9**: 8 sales, newest 2026-11-11 at $1,500
+- **PSA 8**: 7 sales, newest 2026-11-22 at $700
+- **PSA 7**: 4 sales, newest 2026-11-22 at $173
+- **PSA 6**: 2 sales, newest 2026-10-06 at $300
+- **PSA 1**: 5 sales, newest 2026-11-03 at $153
+- **CGC 10**: 7 sales, newest 2026-10-15 at $2,062
+- **CGC 9**: 2 sales, newest 2026-09-09 at $180
+- **CGC 8**: 1 sale, newest 2026-11-22 at $126
+- **CGC 5**: 1 sale, newest 2026-01-13 at $13
+- **CGC 6**: 1 sale, newest 2026-10-23 at $90
 
 ## 2006 Pokémon EX Holon Phantoms Rare Candy #90 Reverse Holo
 `rare-candy-ex-holon-phantoms-reverse-holo-90` · checked 2026-12-06 · eBay
