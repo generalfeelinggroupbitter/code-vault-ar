@@ -1,0 +1,19 @@
+{
+	"appId": "com.generalfeeling.codevault",
+	"appName": "code",
+	"webDir": "www",
+	"server": {
+		"url": "https://generalfeelinggroupbitter.github.io/code-vault-ar/case.html",
+		"allowNavigation": [
+			"generalfeelinggroupbitter.github.io",
+			"*.supabase.co",
+			"crackthehiddencode.com"
+		]
+	},
+	"ios": {
+		"contentInset": "never",
+		"limitsNavigationsToAppBoundDomains": false,
+		"backgroundColor": "#ffffff"
+	},
+	"packageClassList": []
+}
