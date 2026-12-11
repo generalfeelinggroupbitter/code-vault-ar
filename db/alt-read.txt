@@ -5529,3 +5529,5 @@ ivy-pikachu-corocoro-comics-promo-glossy-025 | ONEREAD-DONE | 2026-12-11 | repla
 flareon-brilliant-stars-tg01 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 163 from Alt; pop 29 grades
 fukuoka-pikachu-special-box-promo-center-289 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 227 from Alt; pop 30 grades
 garchomp-c-lv-x-diamond-pearl-black-star-promo-dp46-fall-tins-holo | ONEREAD-DONE | 2026-12-11 | replaced 43 sales of the last 12 months with 110 from Alt; pop 36 grades
+garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo | ONEREAD-DONE | 2026-12-11 | replaced 106 sales of the last 12 months with 67 from Alt; pop 24 grades
+garchomp-lv-x-japanese-official-book-promo-58 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 39 from Alt; pop 22 grades

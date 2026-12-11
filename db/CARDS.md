@@ -45768,16 +45768,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-02-01 at $20
 
 ## 2007 Pokémon Japanese Moonlit Pursuit 1st Edition Garchomp Lv.X Holo
-`garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo` · checked 2026-12-08 · -
+`garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo` · checked 2026-12-11 · https://alt.xyz/itm/4fe2a9c3-a08c-4e6b-90f2-3d3bc01f6b74/sold
 
-- **PSA 10**: 46 sales, newest 2026-12-06 at $2,425
-- **PSA 9**: 33 sales, newest 2026-12-01 at $381
+- **PSA 10**: 16 sales, newest 2026-12-09 at $2,251
+- **PSA 9**: 16 sales, newest 2026-12-01 at $381
 - **PSA 8**: 9 sales, newest 2026-09-22 at $150
+- **PSA 7**: 2 sales, newest 2026-07-21 at $68
+- **PSA 4**: 1 sale, newest 2026-10-04 at $163
 - **CGC 10**: 8 sales, newest 2026-11-29 at $760
 - **CGC 9.5**: 1 sale, newest 2026-12-06 at $132
 - **CGC 9**: 3 sales, newest 2026-09-25 at $189
 - **CGC 8.5**: 4 sales, newest 2026-11-13 at $100
 - **CGC 8**: 2 sales, newest 2026-11-15 at $94
+- **CGC 5.5**: 2 sales, newest 2026-12-07 at $100
+- **CGC 7.5**: 2 sales, newest 2026-10-02 at $56
+- **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $4,920
 
 ## 2007 Pokémon Japanese Moonlit Pursuit Garchomp Lv.X Holo
 `garchomp-lv-x-japanese-moonlit-pursuit-holo` · checked 2026-12-08 · -
@@ -45792,9 +45797,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-04-29 at $100
 
 ## 2007 Pokémon Japanese Official Book Promo Garchomp Lv.X #58 Holo
-`garchomp-lv-x-japanese-official-book-promo-58` · checked 2026-12-05 · -
+`garchomp-lv-x-japanese-official-book-promo-58` · checked 2026-12-11 · https://alt.xyz/itm/b658ea3c-0ec4-432c-a471-fad522d285db/sold
 
-- **PSA 10**: 1 sale, newest 2024-10-20 at $135
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,096
+- **PSA 9**: 7 sales, newest 2026-12-06 at $215
+- **PSA 8**: 3 sales, newest 2026-06-08 at $200
+- **PSA 7**: 2 sales, newest 2026-09-10 at $160
+- **PSA 6**: 2 sales, newest 2026-06-29 at $114
+- **CGC 10**: 1 sale, newest 2026-10-07 at $1,275
+- **CGC 9**: 2 sales, newest 2026-10-25 at $228
+- **CGC 8.5**: 2 sales, newest 2026-03-30 at $99
+- **CGC 5**: 1 sale, newest 2026-08-16 at $85
+- **CGC 6.5**: 1 sale, newest 2026-02-03 at $50
+- **CGC Pristine 10**: 3 sales, newest 2026-08-02 at $1,375
 
 ## 2007 Pokémon Japanese Official Visual Book Promo Porygon-Z Lv.X
 `porygon-z-lv-x-japanese-official-visual-book-promo` · checked 2026-12-05 · -
