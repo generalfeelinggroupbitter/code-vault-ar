@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 260638 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 260686 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41340,9 +41340,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-03 at $184
 
 ## 2006 Pokémon EX Holon Phantoms Mysterious Fossil #92 Reverse Holo
-`mysterious-fossil-ex-holon-phantoms-reverse-holo-92` · checked 2026-12-06 · eBay
+`mysterious-fossil-ex-holon-phantoms-reverse-holo-92` · checked 2026-12-12 · eBay, https://alt.xyz/itm/8635113c-9476-4772-a5a6-c6b5834d334f/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-12 at $400
+- **PSA 9**: 1 sale, newest 2026-03-18 at $75
+- **PSA 8**: 1 sale, newest 2026-10-18 at $25
+- **PSA 7**: 1 sale, newest 2026-11-15 at $20
 
 ## 2006 Pokémon EX Holon Phantoms Persian #48 Reverse Holo
 `persian-ex-holon-phantoms-reverse-holo-48` · checked 2026-12-10 · eBay, https://alt.xyz/itm/04685141-ea55-4bc6-a814-c1dff567b8a2/sold
@@ -51104,9 +51107,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-15 at $188
 
 ## 2022 Pokémon Japanese Lost Abyss Aerodactyl VSTAR #118/100 Hyper Rare
-`aerodactyl-vstar-japanese-lost-abyss-hyper-rare-118` · checked 2026-12-07 · -
+`aerodactyl-vstar-japanese-lost-abyss-hyper-rare-118` · checked 2026-12-12 · https://alt.xyz/itm/09cc67cb-a118-46a4-96c5-b8c070e84182/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $56
+- **PSA 10**: 16 sales, newest 2026-11-29 at $56
+- **PSA 9**: 1 sale, newest 2026-01-11 at $23
+- **PSA 8**: 1 sale, newest 2026-04-26 at $16
+- **PSA 6**: 2 sales, newest 2026-08-19 at $15
+- **CGC 10**: 5 sales, newest 2026-11-02 at $17
+- **CGC 9**: 6 sales, newest 2026-11-15 at $8
+- **CGC 8.5**: 3 sales, newest 2026-09-27 at $10
+- **CGC 8**: 1 sale, newest 2026-05-10 at $11
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $35
+- **CGC Pristine 10**: 9 sales, newest 2026-11-15 at $30
 
 ## 2022 Pokémon Japanese Lost Abyss Giratina V #111/100 Alt Art
 `giratina-v-japanese-lost-abyss-alt-art-111` · checked 2026-12-07 · -
