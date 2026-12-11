@@ -5493,3 +5493,5 @@ cubone-japanese-base-expansion-pack-1st-edition-23 | ONEREAD-DONE | 2026-12-11 |
 cyndaquil-japanese-hgss-campaign-promo-holo-6 | ONEREAD-DONE | 2026-12-11 | replaced 61 sales of the last 12 months with 21 from Alt; pop 11 grades
 cynthias-garchomp-ex-destined-rivals-special-illustration-rare-232 | ONEREAD-DONE | 2026-12-11 | replaced 53 sales of the last 12 months with 208 from Alt; pop 35 grades
 darkrai-vstar-crown-zenith-gg50 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 157 from Alt; pop 32 grades
+deoxys-vmax-crown-zenith-gg45 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 25 from Alt; pop 9 grades
+deoxys-vstar-crown-zenith-gg46 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 119 from Alt; pop 31 grades

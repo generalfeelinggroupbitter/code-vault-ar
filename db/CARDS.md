@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 248520 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 248663 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50668,14 +50668,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-09-07 at $85
 
 ## 2023 Pokémon Crown Zenith Deoxys VMAX #GG45 Galarian Gallery
-`deoxys-vmax-crown-zenith-gg45` · checked 2026-12-06 · Goldin, Heritage
+`deoxys-vmax-crown-zenith-gg45` · checked 2026-12-11 · Goldin, Heritage, https://alt.xyz/itm/0f8655a4-1532-4d02-a887-e93630eb978e/sold
 
+- **BGS 10**: 6 sales, newest 2026-12-06 at $475
+- **BGS 9.5**: 15 sales, newest 2026-11-27 at $49
+- **BGS 9**: 2 sales, newest 2026-09-18 at $30
+- **BGS Black Label 10**: 2 sales, newest 2026-12-07 at $4,300
 - **CGC Pristine 10**: 1 sale, newest 2025-04-16 at $229
 
 ## 2023 Pokémon Crown Zenith Deoxys VSTAR #GG46 Galarian Gallery
-`deoxys-vstar-crown-zenith-gg46` · checked 2026-12-06 · Goldin, Heritage
+`deoxys-vstar-crown-zenith-gg46` · checked 2026-12-11 · Goldin, Heritage, https://alt.xyz/itm/16ba06dc-d5ea-4750-8220-2534b86d41e6/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-13 at $275
+- **PSA 10**: 15 sales, newest 2026-12-09 at $193
+- **PSA 9**: 14 sales, newest 2026-12-09 at $31
+- **PSA 8**: 13 sales, newest 2026-12-08 at $43
+- **PSA 7**: 5 sales, newest 2026-05-27 at $45
+- **CGC 10**: 13 sales, newest 2026-11-29 at $82
+- **CGC 9.5**: 11 sales, newest 2026-11-08 at $34
+- **CGC 9**: 16 sales, newest 2026-12-08 at $40
+- **CGC 8.5**: 1 sale, newest 2026-05-01 at $39
+- **CGC 8**: 2 sales, newest 2026-10-04 at $87
+- **BGS 10**: 1 sale, newest 2026-07-27 at $365
+- **BGS 9.5**: 6 sales, newest 2026-11-14 at $150
+- **BGS 9**: 3 sales, newest 2026-04-05 at $45
+- **BGS 8.5**: 1 sale, newest 2026-05-03 at $30
+- **CGC Pristine 10**: 16 sales, newest 2026-11-15 at $138
+- **PSA 8.5**: 1 sale, newest 2025-12-29 at $20
+- **TAG 10**: 1 sale, newest 2025-12-11 at $49
 
 ## 2023 Pokémon Crown Zenith Ditto #GG22 Galarian Gallery
 `ditto-crown-zenith-gg22` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage

@@ -16,6 +16,156 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-07",
+   "g": "BGS Black Label 10",
+   "usd": 4300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "BGS 10",
+   "usd": 475,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "BGS 9.5",
+   "usd": 49,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "BGS 9.5",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "BGS 9.5",
+   "usd": 85,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "BGS 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "BGS 9.5",
+   "usd": 63,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "BGS 10",
+   "usd": 650,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "BGS 9",
+   "usd": 30,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "BGS 9.5",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-29",
+   "g": "BGS 9.5",
+   "usd": 78,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-08",
+   "g": "BGS 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-09",
+   "g": "BGS 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-07",
+   "g": "BGS 9.5",
+   "usd": 115,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-27",
+   "g": "BGS Black Label 10",
+   "usd": 3524,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-13",
+   "g": "BGS 9.5",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "BGS 9.5",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-15",
+   "g": "BGS 9.5",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "BGS 9.5",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "BGS 9.5",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-22",
+   "g": "BGS 9.5",
+   "usd": 95,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-13",
+   "g": "BGS 10",
+   "usd": 235,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-11",
+   "g": "BGS 9.5",
+   "usd": 78,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-18",
+   "g": "BGS 9",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-26",
+   "g": "BGS 9.5",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2025-04-16",
    "g": "CGC Pristine 10",
    "usd": 229,
@@ -26,7 +176,8 @@
  "note": "Galarian Gallery card.",
  "sources": [
   "Goldin",
-  "Heritage"
+  "Heritage",
+  "https://alt.xyz/itm/0f8655a4-1532-4d02-a887-e93630eb978e/sold"
  ],
  "lang": "en",
  "nonHolo": false,
@@ -34,7 +185,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-06",
+ "asOf": "2026-12-11",
  "story": [
   [
    "Origin",
@@ -43,6 +194,44 @@
   [
    "Desirability",
    "Akira Komayama's bright, almost Lisa Frank-style art shows Defense Forme Deoxys with a Gigantamax Orbeetle hovering above. One writer reads the UFO-like Orbeetle as a nod to Deoxys's alien nature. Komayama has drawn TCG cards since Call of Legends."
+  ]
+ ],
+ "pop": [
+  [
+   "BGS 10",
+   73
+  ],
+  [
+   "BGS 9.5",
+   314
+  ],
+  [
+   "BGS 9",
+   69
+  ],
+  [
+   "BGS 8.5",
+   9
+  ],
+  [
+   "BGS 8",
+   4
+  ],
+  [
+   "BGS 7",
+   1
+  ],
+  [
+   "BGS 6.5",
+   1
+  ],
+  [
+   "BGS 5.5",
+   1
+  ],
+  [
+   "BGS Black Label 10",
+   13
   ]
  ]
 }
