@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239256 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239325 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6839,12 +6839,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-21 at $200
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Weedle #13
-`weedle-japanese-vending-series-1-13` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
+`weedle-japanese-vending-series-1-13` · checked 2026-12-11 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/86da5389-6ad5-43be-a907-ca4ade6540c8/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-17 at $1,453
-- **CGC 9**: 1 sale, newest 2026-10-21 at $65
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $29
-- **CGC 5**: 1 sale, newest 2026-10-12 at $18
+- **PSA 10**: 16 sales, newest 2026-12-06 at $600
+- **PSA 9**: 16 sales, newest 2026-11-28 at $139
+- **PSA 8**: 7 sales, newest 2026-10-30 at $55
+- **PSA 6**: 1 sale, newest 2026-10-13 at $51
+- **PSA 5**: 1 sale, newest 2026-11-24 at $23
+- **PSA 4**: 1 sale, newest 2026-03-03 at $20
+- **CGC 10**: 7 sales, newest 2026-08-31 at $105
+- **CGC 9.5**: 1 sale, newest 2026-10-17 at $125
+- **CGC 9**: 5 sales, newest 2026-11-01 at $51
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $29
+- **CGC 8**: 2 sales, newest 2026-11-22 at $52
+- **CGC 3**: 1 sale, newest 2026-12-03 at $18
+- **CGC 4.5**: 1 sale, newest 2026-08-23 at $10
+- **CGC 5**: 2 sales, newest 2026-10-11 at $18
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $45
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Wigglytuff #40
 `wigglytuff-japanese-vending-series-1-40` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
@@ -42321,9 +42332,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-22 at $260
 
 ## 2006 Pokémon EX Legend Maker Weepinbell #47 Reverse Holo
-`weepinbell-ex-legend-maker-reverse-holo-47` · checked 2026-12-06 · Fanatics, Heritage
+`weepinbell-ex-legend-maker-reverse-holo-47` · checked 2026-12-11 · Fanatics, Heritage, https://alt.xyz/itm/ef158bc4-5e45-43f3-a08a-097fa29bf443/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-03 at $236
+- **PSA 10**: 1 sale, newest 2026-01-31 at $900
+- **PSA 9**: 5 sales, newest 2026-11-05 at $267
+- **PSA 8**: 4 sales, newest 2026-10-03 at $95
+- **PSA 7**: 2 sales, newest 2026-10-02 at $40
+- **PSA 6**: 1 sale, newest 2026-05-21 at $23
+- **CGC 9.5**: 1 sale, newest 2026-11-15 at $73
+- **CGC 9**: 1 sale, newest 2025-12-21 at $24
+- **CGC 8.5**: 4 sales, newest 2026-09-06 at $35
+- **CGC 8**: 1 sale, newest 2026-09-06 at $28
 
 ## 2006 Pokémon EX Legend Maker Wobbuffet #28 Reverse Holo
 `wobbuffet-ex-legend-maker-reverse-holo-28` · checked 2026-12-06 · eBay
