@@ -21,7 +21,7 @@ h1 { margin: 12px 0 2px; font: 800 30px/1.1 Poppins, sans-serif; letter-spacing:
 .card h2 { margin: 0 0 8px; font: 800 13px Poppins, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .pcts { display: flex; gap: 6px; flex-wrap: wrap; } .pcts button { padding: 7px 12px; border: 0; border-radius: 99px; background: var(--soft); font: 700 13px Poppins, sans-serif; } .pcts button[aria-pressed=true] { background: #111; color: #fff; }
 .link { border: 0; background: none; color: var(--red); font: 700 12px Poppins, sans-serif; padding: 6px 0 0; text-decoration: underline; }
-.adds { display: grid; grid-template-columns: 1fr 1fr; } .adds #scanGo { grid-column: 1 / -1; background: #fff; color: #111; box-shadow: inset 0 0 0 2px #111; } .adds {  gap: 10px; margin: 0 0 14px; } .adds button { padding: 14px 10px; border: 0; border-radius: 16px; background: var(--red); color: #fff; font: 800 14px Poppins, sans-serif; } .adds button.alt { background: #111; }
+.adds { display: grid; grid-template-columns: repeat(3, 1fr); } .adds #scanGo { background: #fff; color: #111; box-shadow: inset 0 0 0 2px #111; } .adds button { font-size: 14px !important; line-height: 1.2; min-height: 54px; }   /* 12 Dec (owner): the three add buttons side by side, same size */ .adds {  gap: 10px; margin: 0 0 14px; } .adds button { padding: 14px 10px; border: 0; border-radius: 16px; background: var(--red); color: #fff; font: 800 14px Poppins, sans-serif; } .adds button.alt { background: #111; }
 .row { display: grid; grid-template-columns: 64px 1fr; gap: 12px; } .row img, .ph { width: 64px; height: 90px; object-fit: contain; border-radius: 8px; background: var(--soft); display: grid; place-items: center; color: #aaa; font-size: 11px; }
 .nm { font: 800 15px/1.25 Poppins, sans-serif; } .gr { color: var(--red); font: 800 12px Poppins, sans-serif; } .mut { color: var(--muted); font-size: 12px; }
 .mk { margin-top: 6px; font: 700 13px Poppins, sans-serif; } .mk b { font-size: 16px; }
@@ -50,7 +50,7 @@ td { padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top
   <h1>Vendor list</h1>
   <p class="sub">Add slabs, set your vendor percentage, and see the invoice total.</p>
   <div class="card"><h2>Vendor price for every card</h2><div class="pcts" id="defPcts"></div><div class="mut" style="margin-top:6px">Each card uses this % of market unless you pick another % on that card.</div><button class="link" id="resetAll" type="button">Use this % on every card</button></div>
-  <div class="adds"><button id="fromVault" type="button">＋ From my vault</button><button class="alt" id="upload" type="button">⬆ Upload a slab</button><button class="alt" id="scanGo" type="button">▣ Scan a slab</button></div>
+  <div class="adds"><button id="fromVault" type="button">From my vault</button><button class="alt" id="upload" type="button">Upload a slab</button><button class="alt" id="scanGo" type="button">Scan a slab</button></div>
   <div id="rows"></div>
   <div class="card inv" id="inv"></div>
 </div>
@@ -110,11 +110,11 @@ const idb = () => new Promise((res) => { try { const r = indexedDB.open("codevau
 $("fromVault").onclick = async () => {
   const h = el("h3", "", "Add from my vault"), list = el("div"); open([h, list]); list.append(el("div", "empty", "Loading…"));
   let mine = await idb(), own = []; try { if (false) { const hid = JSON.parse(localStorage.getItem("cvar.hidden") || "[]"); own = (await (await fetch("slabs.json", { cache: "no-cache" })).json()).filter((x) => !x.grail && !hid.includes(x.id)); } } catch (e) {}
-  const all = [...own.map((x) => ({ id: "app-" + x.id, name: x.name, info: x.info || {}, src: x.front })), ...mine.map((x) => ({ id: "app-" + x.id, name: x.name, info: x.info || {}, src: x.front ? URL.createObjectURL(x.front) : "" }))];
+  const all = [...own.map((x) => ({ id: "app-" + x.id, name: x.name, info: x.info || {}, src: x.front })), ...mine.map((x) => ({ id: "app-" + x.id, name: x.name, info: x.info || {}, src: x.front ? URL.createObjectURL(x.front) : "", blob: x.front }))];
   list.textContent = ""; if (!all.length) { list.append(el("div", "empty", "No slabs in your vault yet.")); return; }
   all.forEach((x) => { const b = el("button", "pick"), im = el("img"); if (x.src) im.src = x.src; const t = el("div"); t.append(el("div", "nm", x.name || "Slab"), el("div", "gr", ((x.info.grader || "") + " " + (x.info.grade || "")).trim()));
     const add = el("b", "", L.has(x.id) ? "✓ Added" : "＋ Add"); add.style.marginLeft = "auto"; b.append(im, t, add); b.type = "button";
-    b.onclick = async () => { if (L.has(x.id)) return; const photo = await L.thumb(x.src); L.add({ id: x.id, name: x.name, grader: x.info.grader, grade: x.info.grade, cert: x.info.cert, photo, sales: x.info.sales, pop: x.info.pop }); add.textContent = "✓ Added"; draw(); }; list.append(b); });
+    b.onclick = async () => { if (L.has(x.id)) return; const photo = (await L.thumb(x.src)) || (await L.thumb(x.blob)); L.add({ id: x.id, name: x.name, grader: x.info.grader, grade: x.info.grade, cert: x.info.cert, photo, sales: x.info.sales, pop: x.info.pop }); add.textContent = "✓ Added"; draw(); }; list.append(b); });
 };
 let dbIdx = null;
 const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim().replace(/\bIII\b/g, "3").replace(/\bII\b/g, "2").replace(/\bIV\b/g, "4") + " ";

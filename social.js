@@ -40,7 +40,7 @@
     // 12 Dec 2026 (owner still saw the last account's crew): this phone's copy of crew, requests, bases and chats belongs to one account.
     // A different account clears it; the real lists come back from the server just below.
     try { const own = localStorage.getItem("cv.social.owner"); if (own !== S.uid) Object.keys(localStorage).filter((k) => k.indexOf("cv.social.") === 0 && k !== "cv.social.me").forEach((k) => localStorage.removeItem(k)); localStorage.setItem("cv.social.owner", S.uid); } catch (e) {}
-    myPlan();   // 11 Dec 2026: the plan always comes from the server (codes, Creator), never only from this phone
+    await Promise.race([myPlan(), new Promise((r) => setTimeout(r, 4000))]);   // 11 Dec 2026: the plan always comes from the server; 12 Dec (owner couldn't see Creator): waited for, so the page shows it the first time
     try {
       const [people, follows, bases, members, keys, dms] = await Promise.all([
         rest("people?select=user_id,code,pic,bio,ig,dm,allows,visibility,slabs,thumbs,updated_at&limit=2000"),

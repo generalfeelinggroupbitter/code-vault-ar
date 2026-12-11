@@ -5,7 +5,9 @@
   const write = (a) => { try { localStorage.setItem(K, JSON.stringify(a)); return true; } catch (e) { return false; } };
   const slim = (sales) => (sales || []).filter((x) => x && x.usd > 0 && !x.x).sort((a, b) => String(b.d).localeCompare(String(a.d))).slice(0, 40).map((x) => ({ d: x.d, usd: x.usd, g: x.g, v: x.v }));
   const thumb = (src, h) => new Promise((res) => {
-    if (!src) return res(""); h = h || 240; const i = new Image(); i.crossOrigin = "anonymous";
+    if (!src) return res("");
+    if (typeof Blob !== "undefined" && src instanceof Blob) {   // 12 Dec: a saved photo itself (the iPhone app can't always open its link)
+      const fr = new FileReader(); fr.onload = () => thumb(fr.result, h).then(res); fr.onerror = () => res(""); fr.readAsDataURL(src); return; } h = h || 240; const i = new Image(); i.crossOrigin = "anonymous";
     i.onload = () => { try { const s = Math.min(1, h / i.naturalHeight), c = document.createElement("canvas"); c.width = Math.round(i.naturalWidth * s); c.height = Math.round(i.naturalHeight * s); c.getContext("2d").drawImage(i, 0, 0, c.width, c.height); res(c.toDataURL("image/jpeg", 0.8)); } catch (e) { res(typeof src === "string" && !/^blob:/.test(src) ? src : ""); } };
     i.onerror = () => res(""); i.src = src;
   });

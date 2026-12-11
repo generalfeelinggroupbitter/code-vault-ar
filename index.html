@@ -260,6 +260,8 @@ body.fitting .info, body.fitting .co, body.fitting #link { display: none; }
 .vgrid.compact .vt small { grid-area: s; -webkit-line-clamp: 1; font-size: 11px; }
 .vgrid.compact .vt .vrow { grid-area: val; margin: 0; } .vgrid.compact .vt .val { font-size: 14px; }
 .vgrid.compact .vt .rm { grid-area: rm; margin: 0; padding: 2px 0; }
+.vgrid.compact .vt .ph .gr { left: 2px; bottom: 2px; font-size: 7px; line-height: 1; padding: 2px 4px; white-space: nowrap; border-radius: 4px; }   /* 12 Dec (owner): the PSA badge was covering the card */
+.vgrid.compact .vt .vacts { grid-area: rm; display: flex; gap: 12px; justify-content: flex-end; } .vgrid.compact .vt .vacts .rm { margin: 0; padding: 2px 0; } .vgrid.compact .vt .vlbtn { color: var(--red); }
 .vt.active { border-color: rgba(232,0,18,.7); box-shadow: 0 0 22px rgba(232,0,18,.16); }
 .vt.grail { border-color: rgba(232,0,18,.3); background: linear-gradient(170deg, rgba(232,0,18,.12), rgba(255,255,255,.015)); }
 .vt.add { place-content: center; justify-items: center; text-align: center; min-height: 240px; border: 1.5px dashed rgba(255,255,255,.22); background: none; color: var(--muted); font-weight: 700; }
@@ -663,7 +665,7 @@ input, textarea, select { font-size: 16px !important; }
 <section class="vault" id="vault" hidden role="dialog" aria-label="Vault">
   <div class="vhead"><span class="eb" id="vEyebrow">Code Vault</span><button class="vx" id="vClose" type="button" aria-label="Close">✕</button><h2 id="vTitle">Vault</h2>
     <div class="vstat" id="vStat"><i id="vStatK">Vault value</i><b id="vStatV">—</b><small id="vStatS"></small></div></div>
-  <div class="vtabs" role="tablist"><button id="vtMine" type="button" role="tab">My Vault</button><button class="g" id="vtGrail" type="button" role="tab">Grail Trials</button><button id="vtScans" type="button" role="tab">Scans</button></div>
+  <div class="vtabs" role="tablist"><button id="vtMine" type="button" role="tab">My Vault</button><button class="g" id="vtGrail" type="button" role="tab">Grail Trials</button><button id="vtScans" type="button" role="tab">Scans</button><button id="vtList" type="button" role="tab">Vendor list</button></div>
   <div class="vgrid" id="vGrid"></div>
 </section>
 <section class="vshow" id="vShow" hidden role="dialog" aria-label="Slab">
@@ -1322,7 +1324,7 @@ function renderList() {
   const grid = $("vGrid"); if (!grid) return; grid.textContent = "";
   const mine = slabs.filter((s) => !s.grail), grails = slabs.filter((s) => s.grail), g = vaultTab === "grail";
   $("vtMine").setAttribute("aria-selected", String(vaultTab === "mine")); $("vtGrail").setAttribute("aria-selected", String(g)); $("vtScans").setAttribute("aria-selected", String(vaultTab === "scans"));
-  const hist = histAll(); $("vtScans").textContent = "Scans · " + hist.length; $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grails · " + grails.length;
+  const hist = histAll(); $("vtScans").textContent = "Scans · " + hist.length; $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grails · " + grails.length; $("vtList").textContent = "Vendor list" + (window.CVList && CVList.count() ? " · " + CVList.count() : "");
   grid.classList.toggle("compact", vaultTab === "scans" && !vaultPick);
   if (vaultTab === "scans" && !vaultPick) { renderScans(grid, hist); return; }
   $("vEyebrow").textContent = vaultPick ? "Scan & Check" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
@@ -1367,6 +1369,7 @@ function renderList() {
   if (!g) { const ad = el("button", "vt add"); ad.type = "button"; ad.append(el("span", "", "+"), el("div", "", "Add a slab")); ad.addEventListener("click", () => openAdd()); grid.append(ad); }
 }
 $("vtMine").addEventListener("click", () => { vaultTab = "mine"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
+$("vtList").addEventListener("click", () => { location.href = "list.html"; });   // 12 Dec (owner): the vault opens your vendor list too
 $("vtScans").addEventListener("click", () => { vaultTab = "scans"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
 function renderScans(grid, hist) {
   $("vStatK").textContent = "Scan history"; $("vStatV").textContent = hist.length ? String(hist.length) : "—";
@@ -1382,6 +1385,12 @@ function renderScans(grid, hist) {
     const rm = el("button", "rm", "Remove"); rm.type = "button";
     rm.addEventListener("click", (x) => { x.stopPropagation(); try { localStorage.setItem(HIST, JSON.stringify(histAll().filter((y) => y.key !== e.key))); } catch (y) {} renderList(); });
     t.append(rm);
+    if (window.CVList) {   // 12 Dec (owner): a scan goes on the vendor list with its photo and comps
+      const lid = e.cert ? "cert-" + e.cert : "hist-" + e.key, la = el("button", "rm vlbtn", CVList.has(lid) ? "✓ Listed" : "＋ List"); la.type = "button";
+      la.addEventListener("click", (x) => { x.stopPropagation(); if (CVList.has(lid)) { location.href = "list.html"; return; }
+        const d = e.info || {}, r = CVList.add({ id: lid, name: e.name || "Scanned slab", grader: e.grader || d.grader, grade: e.grade || d.grade, cert: e.cert, photo: e.thumb || "", sales: d.sales, pop: d.pop });
+        la.textContent = "✓ Listed"; toast(r === "full" ? "Phone storage is full" : "Added to your vendor list"); renderList(); });
+      const ac = el("div", "vacts"); rm.remove(); ac.append(la, rm); t.append(ac); }
     const open = () => openShowcase({ id: "hist-" + e.key, name: e.name || "Scanned slab", builtin: true, hist: true, front: e.thumb, back: e.thumb, info: e.info });
     t.addEventListener("click", open); t.addEventListener("keydown", (x) => { if (x.key === "Enter" || x.key === " ") { x.preventDefault(); open(); } });
     grid.append(t);
@@ -1427,7 +1436,8 @@ $("realUp").addEventListener("click", () => { location.href = "list.html?upload=
 $("realList").addEventListener("click", async () => {
   const s = listSlab(), b = $("realList"); if (!window.CVList) return; if (!s) { toast("Scan a slab first, then tap Add"); return; } if (window.CVList.has(s.id)) { location.href = "list.html"; return; }
   b.disabled = true; b.textContent = "Adding…"; for (let i = 0; i < 8 && s.info && s.info.pending; i++) await new Promise((r) => setTimeout(r, 400));   // let the comps arrive first
-  const d = s.info || {}, photo = await window.CVList.thumb(s.builtin && !s.front ? "" : urlOf(s, "front"));
+  const d = s.info || {}; let photo = await window.CVList.thumb(s.builtin && !s.front ? "" : urlOf(s, "front"));
+  if (!photo) { const c = String(d.cert || s.cert || "").replace(/\D/g, ""), h = histAll().find((x) => (c && x.cert === c) || x.name === s.name); if (h && h.thumb) photo = h.thumb; }   // 12 Dec (owner): the scan's own photo
   const r = window.CVList.add({ id: s.id, name: s.name, grader: d.grader, grade: d.grade, cert: d.cert || s.cert, photo, sales: d.sales, pop: d.pop });
   syncListBtn(); toast(r === "full" ? "Phone storage is full" : "Added to your vendor list"); try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
 });
