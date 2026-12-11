@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 252982 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 253094 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46496,28 +46496,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-09-01 at $96
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Leafeon LV.X #99 Holo
-`leafeon-lv-x-majestic-dawn-99` · checked 2026-12-08 · Alt (31-day), eBay (90-day)
+`leafeon-lv-x-majestic-dawn-99` · checked 2026-12-11 · Alt (31-day), eBay (90-day), https://alt.xyz/itm/f2052092-af70-446a-addc-3bc27a0dac9e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $528,000
-- **PSA 9**: 16 sales, newest 2026-11-15 at $7,500
-- **PSA 8**: 43 sales, newest 2026-11-29 at $1,722
-- **PSA 7**: 18 sales, newest 2026-11-29 at $731
-- **PSA 6**: 20 sales, newest 2026-12-04 at $535
-- **PSA 5**: 17 sales, newest 2026-11-15 at $710
-- **PSA 4**: 7 sales, newest 2026-10-29 at $1,025
-- **PSA 3**: 1 sale, newest 2026-09-18 at $365
-- **PSA 1**: 3 sales, newest 2026-10-08 at $2,000
+- **PSA 10**: 1 sale, newest 2026-10-11 at $528,000
+- **PSA 9**: 15 sales, newest 2026-11-15 at $7,500
+- **PSA 8**: 16 sales, newest 2026-12-09 at $1,247
+- **PSA 7**: 16 sales, newest 2026-12-10 at $800
+- **PSA 6**: 14 sales, newest 2026-12-04 at $535
+- **PSA 5**: 15 sales, newest 2026-11-15 at $710
+- **PSA 4**: 11 sales, newest 2026-11-08 at $456
+- **PSA 3**: 6 sales, newest 2026-11-08 at $348
+- **PSA 1**: 6 sales, newest 2026-11-08 at $264
 - **CGC 10**: 2 sales, newest 2026-10-18 at $24,600
+- **CGC 9.5**: 1 sale, newest 2026-10-01 at $18,500
 - **CGC 9**: 3 sales, newest 2026-08-22 at $1,800
 - **CGC 8.5**: 1 sale, newest 2026-05-12 at $1,150
-- **CGC 8**: 4 sales, newest 2026-11-22 at $765
-- **CGC 7**: 4 sales, newest 2026-11-14 at $1,499
+- **CGC 8**: 3 sales, newest 2026-11-22 at $765
+- **CGC 7**: 5 sales, newest 2026-11-14 at $1,424
 - **BGS 9**: 1 sale, newest 2026-08-16 at $2,800
 - **BGS 8.5**: 6 sales, newest 2026-11-12 at $1,740
 - **BGS 8**: 1 sale, newest 2026-08-20 at $800
-- **CGC 5**: 1 sale, newest 2026-11-29 at $799
-- **CGC 5.5**: 1 sale, newest 2026-11-14 at $899
-- **CGC 7.5**: 3 sales, newest 2026-12-06 at $999
+- **CGC 4.5**: 1 sale, newest 2026-11-19 at $236
+- **CGC 5**: 2 sales, newest 2026-11-29 at $650
+- **CGC 5.5**: 1 sale, newest 2026-09-13 at $499
+- **CGC 6.5**: 3 sales, newest 2026-11-29 at $420
+- **CGC 7.5**: 5 sales, newest 2026-09-22 at $999
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $276
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Mewtwo Reverse Holo
 `mewtwo-majestic-dawn-reverse-holo` · checked 2026-12-08 · -
@@ -51181,9 +51185,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-29 at $30
 
 ## 2023 Pokémon Crown Zenith Lapras #GG05 Galarian Gallery
-`lapras-crown-zenith-gg05` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`lapras-crown-zenith-gg05` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/aa5b1555-cd5b-4735-a96c-a3950b1be9d6/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-19 at $58
+- **PSA 10**: 16 sales, newest 2026-12-09 at $350
+- **PSA 9**: 15 sales, newest 2026-12-08 at $32
+- **PSA 8**: 16 sales, newest 2026-11-13 at $16
+- **PSA 7**: 10 sales, newest 2026-11-13 at $21
+- **PSA 6**: 5 sales, newest 2026-06-27 at $21
+- **CGC 10**: 15 sales, newest 2026-12-06 at $36
+- **CGC 9.5**: 15 sales, newest 2026-11-08 at $22
+- **CGC 9**: 15 sales, newest 2026-12-06 at $14
+- **CGC 8.5**: 3 sales, newest 2026-07-09 at $14
+- **CGC 8**: 2 sales, newest 2026-06-07 at $24
+- **BGS 9.5**: 1 sale, newest 2026-07-27 at $64
+- **BGS 9**: 2 sales, newest 2026-06-21 at $30
+- **CGC 5.5**: 1 sale, newest 2026-11-05 at $19
+- **CGC 6.5**: 1 sale, newest 2026-12-01 at $8
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $13
+- **CGC Pristine 10**: 7 sales, newest 2026-11-17 at $230
+- **PSA 8.5**: 2 sales, newest 2026-10-12 at $25
+- **SGC 10**: 1 sale, newest 2026-08-27 at $75
+- **SGC 9**: 1 sale, newest 2026-01-18 at $23
 
 ## 2023 Pokémon Crown Zenith Latias #GG20 Galarian Gallery
 `latias-crown-zenith-gg20` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
