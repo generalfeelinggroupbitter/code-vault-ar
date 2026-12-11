@@ -5271,3 +5271,5 @@ vaporeon-sv-black-star-promo-168-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 s
 vaporeon-v-japanese-eevee-heroes-alt-art-075 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 52 from Alt; pop 24 grades
 venomoth-japanese-vending-series-2-49 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 60 from Alt; pop 27 grades
 venonat-japanese-vending-series-3-48 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 43 from Alt; pop 17 grades
+venusaur-ex-crystal-guardians-reverse-holo-28 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 115 from Alt; pop 35 grades
+venusaur-expedition-reverse-holo-67 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 74 from Alt; pop 34 grades
