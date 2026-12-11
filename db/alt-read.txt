@@ -5257,3 +5257,5 @@ uxie-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-519 | ONEREAD-D
 vaporeon-ex-delta-species-holo-18 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 117 from Alt; pop 38 grades
 vaporeon-ex-delta-species-reverse-holo-18 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 115 from Alt; pop 35 grades
 vaporeon-ex-ex-delta-species-holo-110 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 140 from Alt; pop 36 grades
+vaporeon-ex-sar-japanese-terastal-festival-205 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 136 from Alt; pop 31 grades
+vaporeon-ex-unseen-forces-holo-19 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 86 from Alt; pop 33 grades

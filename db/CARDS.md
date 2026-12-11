@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 235857 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 236072 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37632,11 +37632,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-22 at $528
 
 ## 2005 Pokémon EX Unseen Forces Vaporeon #19 Holo
-`vaporeon-ex-unseen-forces-holo-19` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`vaporeon-ex-unseen-forces-holo-19` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/3ceb3f6d-289c-4b97-b406-324ebf2f7f70/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $3,360
-- **PSA 9**: 2 sales, newest 2026-11-23 at $372
-- **PSA 8**: 1 sale, newest 2025-09-03 at $100
+- **PSA 10**: 7 sales, newest 2026-11-15 at $3,360
+- **PSA 9**: 16 sales, newest 2026-11-22 at $425
+- **PSA 8**: 17 sales, newest 2026-12-05 at $256
+- **PSA 7**: 8 sales, newest 2026-12-07 at $132
+- **PSA 6**: 1 sale, newest 2026-03-17 at $50
+- **PSA 5**: 2 sales, newest 2026-09-24 at $70
+- **PSA 1**: 3 sales, newest 2026-07-13 at $67
+- **CGC 10**: 2 sales, newest 2026-10-23 at $1,250
+- **CGC 9.5**: 3 sales, newest 2026-10-08 at $450
+- **CGC 9**: 5 sales, newest 2026-11-13 at $201
+- **CGC 8.5**: 3 sales, newest 2026-09-04 at $125
+- **CGC 8**: 4 sales, newest 2026-10-20 at $405
+- **CGC 7**: 5 sales, newest 2026-11-23 at $96
+- **BGS 9.5**: 3 sales, newest 2026-09-25 at $575
+- **BGS 9**: 2 sales, newest 2026-05-21 at $190
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $32
+- **CGC 7.5**: 2 sales, newest 2026-05-01 at $75
+- **CGC Pristine 10**: 2 sales, newest 2026-09-25 at $4,500
+- **PSA 8.5**: 1 sale, newest 2026-10-10 at $550
 
 ## 2005 Pokémon EX Unseen Forces Vaporeon #19 Reverse Holo
 `vaporeon-ex-unseen-forces-reverse-holo-19` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -50137,9 +50153,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-03-30 at $310
 
 ## 2024 Pokémon Japanese Terastal Festival ex Vaporeon ex #205 SAR
-`vaporeon-ex-sar-japanese-terastal-festival-205` · checked 2026-12-07 · -
+`vaporeon-ex-sar-japanese-terastal-festival-205` · checked 2026-12-11 · https://alt.xyz/itm/8dac3c43-8f47-4d25-91c9-736445daaa1c/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $77
+- **PSA 10**: 17 sales, newest 2026-12-10 at $100
+- **PSA 9**: 15 sales, newest 2026-12-04 at $52
+- **PSA 8**: 10 sales, newest 2026-12-09 at $13
+- **PSA 7**: 1 sale, newest 2026-03-28 at $40
+- **CGC 10**: 14 sales, newest 2026-12-08 at $70
+- **CGC 9.5**: 8 sales, newest 2026-07-14 at $52
+- **CGC 9**: 16 sales, newest 2026-11-25 at $60
+- **CGC 8.5**: 4 sales, newest 2026-10-20 at $42
+- **CGC 8**: 2 sales, newest 2026-04-05 at $30
+- **BGS 10**: 15 sales, newest 2026-11-15 at $150
+- **BGS 9.5**: 13 sales, newest 2026-12-02 at $53
+- **BGS 9**: 4 sales, newest 2026-10-30 at $29
+- **BGS Black Label 10**: 1 sale, newest 2026-03-18 at $2,340
+- **CGC 6.5**: 1 sale, newest 2026-01-11 at $46
+- **CGC Authentic**: 2 sales, newest 2026-02-06 at $50
+- **CGC Pristine 10**: 13 sales, newest 2026-12-01 at $72
+- **TAG**: 1 sale, newest 2026-07-02 at $126
 
 ## 2024 Pokémon Japanese Wild Force Cinccino #83 AR
 `cinccino-ar-japanese-wild-force-83` · checked 2026-12-07 · -
