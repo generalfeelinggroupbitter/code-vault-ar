@@ -6072,3 +6072,5 @@ bulbasaur-ex-firered-leafgreen-reverse-holo-54 | ONEREAD-DONE | 2026-12-12 | rep
 chansey-ex-ex-ruby-sapphire-holo-96 | ONEREAD-DONE | 2026-12-12 | replaced 37 sales of the last 12 months with 180 from Alt; pop 39 grades
 charizard-ex-ex-firered-leafgreen-holo-105 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 250 from Alt; pop 55 grades
 charizard-ex-obsidian-flames-double-rare-125 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 57 from Alt; pop 17 grades
+charizard-ex-obsidian-flames-gold-hyper-rare-228 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 227 from Alt; pop 39 grades
+charizard-ex-sv-black-star-promo-074-holo | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 186 from Alt; pop 32 grades

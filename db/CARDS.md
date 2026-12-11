@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 263453 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 263857 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53182,11 +53182,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC Authentic**: 1 sale, newest 2026-01-13 at $350
 
 ## 2023 Pokémon Obsidian Flames Charizard ex #228 Gold Hyper Rare
-`charizard-ex-obsidian-flames-gold-hyper-rare-228` · checked 2026-12-06 · Fanatics, eBay (3-year)
+`charizard-ex-obsidian-flames-gold-hyper-rare-228` · checked 2026-12-12 · Fanatics, eBay (3-year), https://alt.xyz/itm/11ecdbda-d66b-4296-a913-543b543fbc68/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-26 at $240
-- **PSA 9**: 4 sales, newest 2026-12-05 at $67
-- **PSA 8**: 1 sale, newest 2026-11-14 at $95
+- **PSA 10**: 16 sales, newest 2026-12-10 at $270
+- **PSA 9**: 15 sales, newest 2026-12-10 at $50
+- **PSA 8**: 13 sales, newest 2026-12-09 at $58
+- **PSA 7**: 14 sales, newest 2026-11-29 at $46
+- **PSA 6**: 2 sales, newest 2026-09-20 at $45
+- **PSA 5**: 1 sale, newest 2026-04-29 at $28
+- **PSA 4**: 3 sales, newest 2026-10-15 at $24
+- **PSA 3**: 1 sale, newest 2026-04-25 at $43
+- **PSA 1**: 6 sales, newest 2026-10-10 at $150
+- **CGC 10**: 16 sales, newest 2026-12-07 at $108
+- **CGC 9.5**: 16 sales, newest 2026-12-04 at $120
+- **CGC 9**: 14 sales, newest 2026-12-06 at $41
+- **CGC 8.5**: 15 sales, newest 2026-12-11 at $36
+- **CGC 8**: 7 sales, newest 2026-11-22 at $22
+- **BGS 9.5**: 15 sales, newest 2026-12-07 at $425
+- **BGS 9**: 15 sales, newest 2026-12-08 at $110
+- **BGS 8.5**: 7 sales, newest 2026-08-12 at $27
+- **BGS 8**: 1 sale, newest 2026-06-05 at $30
+- **BGS Authentic**: 1 sale, newest 2026-08-15 at $50
+- **CGC 3**: 1 sale, newest 2026-11-26 at $23
+- **CGC 6.5**: 1 sale, newest 2026-04-05 at $22
+- **CGC 7.5**: 4 sales, newest 2026-11-04 at $49
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $25
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $360
+- **Factory Sealed**: 1 sale, newest 2026-12-05 at $25
+- **PSA 8.5**: 1 sale, newest 2026-01-17 at $57
+- **SGC 10**: 13 sales, newest 2026-08-31 at $90
+- **SGC 8.5**: 2 sales, newest 2026-05-13 at $34
+- **SGC 9**: 8 sales, newest 2026-12-01 at $43
+- **SGC 9.5**: 5 sales, newest 2026-08-16 at $35
 
 ## 2023 Pokémon Obsidian Flames Cleffa #202 Illustration Rare
 `cleffa-obsidian-flames-illustration-rare-202` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/eb3df358-97d1-4e24-82ad-c88fe592abc9/sold
@@ -55759,10 +55786,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-09 at $9
 
 ## Pokémon SV Black Star Promo #074 Charizard ex
-`charizard-ex-sv-black-star-promo-074-holo` · checked 2026-12-07 · -
+`charizard-ex-sv-black-star-promo-074-holo` · checked 2026-12-12 · https://alt.xyz/itm/ca25c78f-d3ab-4d59-8117-8aceb9e1c265/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $140
-- **PSA 9**: 1 sale, newest 2026-11-24 at $50
+- **PSA 10**: 14 sales, newest 2026-12-09 at $170
+- **PSA 9**: 13 sales, newest 2026-12-09 at $35
+- **PSA 8**: 16 sales, newest 2026-12-08 at $70
+- **PSA 7**: 13 sales, newest 2026-11-25 at $17
+- **PSA 6**: 11 sales, newest 2026-10-16 at $27
+- **PSA 5**: 3 sales, newest 2026-09-10 at $18
+- **PSA 4**: 1 sale, newest 2026-02-08 at $18
+- **CGC 10**: 15 sales, newest 2026-12-09 at $75
+- **CGC 9.5**: 15 sales, newest 2026-12-01 at $60
+- **CGC 9**: 16 sales, newest 2026-12-01 at $33
+- **CGC 8.5**: 15 sales, newest 2026-12-08 at $25
+- **CGC 8**: 16 sales, newest 2026-11-30 at $27
+- **CGC 7**: 1 sale, newest 2026-09-20 at $17
+- **BGS 9.5**: 1 sale, newest 2026-10-29 at $112
+- **BGS 9**: 4 sales, newest 2026-11-08 at $24
+- **BGS 8**: 1 sale, newest 2026-04-20 at $20
+- **CGC 7.5**: 6 sales, newest 2026-09-07 at $8
+- **CGC Authentic**: 9 sales, newest 2026-10-25 at $13
+- **CGC Pristine 10**: 10 sales, newest 2026-12-05 at $251
+- **PSA 8.5**: 1 sale, newest 2026-08-02 at $19
+- **SGC 10**: 2 sales, newest 2026-04-13 at $95
+- **SGC 9.5**: 3 sales, newest 2026-08-16 at $21
 
 ## Pokémon SV Black Star Promo #075 Mimikyu
 `mimikyu-sv-black-star-promo-075-holo` · checked 2026-12-10 · https://alt.xyz/itm/02d170a7-ad86-41a9-9674-e768d1b4c82c/sold
