@@ -3741,11 +3741,18 @@ async function sbLogOut() {
   const a = store.get(AUTH, null); try { localStorage.removeItem(AUTH); } catch (e) {}
   if (SB && a) try { await fetch(SB.url + "/auth/v1/logout", { method: "POST", headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token } }); } catch (e) {}
 }
+// 12 Dec 2026 (owner: Creator and scans didn't work after a Face ID log-in): Face ID proves it's you on this phone, but the app also needs
+// your Google login with the server. If that has gone, Face ID no longer lets you in on its own: you log in with Google once more.
+async function faceSession() {
+  if (!SB) return true; const a = await sbRefresh(); if (a) return true;
+  err("Your log-in has expired. Log in with Google once more, then Face ID works again."); return false;
+}
 async function faceLogIn() {
   const id = store.get(KEY, "");
   if (!canFace || !id) throw Object.assign(new Error(""), { name: "NotAllowedError" });
-  if (NATIVE) { try { await natFace(); } catch (e) { throw Object.assign(new Error(""), { name: "NotAllowedError" }); } done(); return; }
+  if (NATIVE) { try { await natFace(); } catch (e) { throw Object.assign(new Error(""), { name: "NotAllowedError" }); } if (!(await faceSession())) return; done(); return; }
   await navigator.credentials.get({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), allowCredentials: [{ type: "public-key", id: unb64(id) }], userVerification: "required", timeout: 60000 } });
+  if (!(await faceSession())) return;
   done();
 }
 async function turnOnFace(code) {
