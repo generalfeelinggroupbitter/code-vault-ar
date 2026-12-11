@@ -5439,3 +5439,5 @@ regice-ex-legend-maker-gold-star-holo-90 | ONEREAD-DONE | 2026-12-11 | replaced 
 20th-anniversary-pikachu-sm-promo-center-224 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 81 from Alt; pop 33 grades
 alakazam-ex-scarlet-violet-151-special-illustration-rare-201 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 205 from Alt; pop 38 grades
 alakazam-japanese-base-expansion-pack-1st-edition-holo-116 | ONEREAD-DONE | 2026-12-11 | replaced 23 sales of the last 12 months with 73 from Alt; pop 30 grades
+ampharos-japanese-base-expansion-pack-1st-edition-holo-115 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 48 from Alt; pop 24 grades
+arbok-japanese-base-expansion-pack-1st-edition-holo-99 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 78 from Alt; pop 25 grades

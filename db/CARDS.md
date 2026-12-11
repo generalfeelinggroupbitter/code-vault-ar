@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 245340 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 245462 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19341,15 +19341,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $2,168
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Ampharos #115 Holo 1st Edition
-`ampharos-japanese-base-expansion-pack-1st-edition-holo-115` · checked 2026-12-04 · eBay (3-year), Heritage
+`ampharos-japanese-base-expansion-pack-1st-edition-holo-115` · checked 2026-12-11 · eBay (3-year), Heritage, https://alt.xyz/itm/44c9ff80-ec06-41d3-a88a-16d530855576/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $2,247
+- **PSA 10**: 16 sales, newest 2026-12-01 at $2,247
+- **PSA 9**: 13 sales, newest 2026-11-29 at $338
+- **PSA 8**: 11 sales, newest 2026-12-09 at $209
+- **PSA 7**: 1 sale, newest 2026-09-28 at $194
+- **CGC 10**: 1 sale, newest 2026-09-25 at $483
 - **CGC 9**: 1 sale, newest 2021-09-07 at $126
+- **CGC 8.5**: 3 sales, newest 2026-11-12 at $184
+- **CGC 8**: 1 sale, newest 2026-11-01 at $101
+- **CGC 6**: 1 sale, newest 2026-11-01 at $50
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $65
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Arbok #099 Holo 1st Edition
-`arbok-japanese-base-expansion-pack-1st-edition-holo-99` · checked 2026-12-04 · Fanatics Collect
+`arbok-japanese-base-expansion-pack-1st-edition-holo-99` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/5bb0e35b-63cc-4860-929e-9bbf12f8def8/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $456
+- **PSA 10**: 15 sales, newest 2026-12-07 at $662
+- **PSA 9**: 16 sales, newest 2026-11-10 at $299
+- **PSA 8**: 13 sales, newest 2026-11-28 at $155
+- **PSA 7**: 3 sales, newest 2026-10-10 at $140
+- **PSA 6**: 3 sales, newest 2026-08-15 at $113
+- **PSA 5**: 2 sales, newest 2026-03-15 at $28
+- **PSA 4**: 2 sales, newest 2026-12-02 at $142
+- **PSA 3**: 1 sale, newest 2026-07-15 at $70
+- **CGC 10**: 2 sales, newest 2026-11-04 at $338
+- **CGC 9**: 6 sales, newest 2026-10-30 at $180
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $86
+- **CGC 8**: 5 sales, newest 2026-11-09 at $45
+- **CGC 7**: 1 sale, newest 2026-02-15 at $35
+- **CGC 6.5**: 3 sales, newest 2026-11-08 at $31
+- **CGC Authentic**: 1 sale, newest 2026-08-31 at $43
+- **CGC Pristine 10**: 1 sale, newest 2026-07-01 at $1,700
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Blastoise #076 1st Edition
 `blastoise-japanese-base-expansion-pack-1st-edition-76` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
