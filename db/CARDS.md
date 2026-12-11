@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239890 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240081 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16658,16 +16658,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $720
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Wobbuffet #202 Holo
-`wobbuffet-japanese-neo-discovery-holo-202` · checked 2026-12-05 · -
+`wobbuffet-japanese-neo-discovery-holo-202` · checked 2026-12-11 · https://alt.xyz/itm/5cd6c948-4a9a-4b84-a8ae-3c633fcfcef3/sold
 
-- **PSA 10**: 19 sales, newest 2026-10-25 at $584
-- **PSA 9**: 10 sales, newest 2026-11-15 at $132
-- **PSA 8**: 3 sales, newest 2026-11-28 at $55
-- **CGC 10**: 5 sales, newest 2026-10-29 at $139
-- **CGC 9.5**: 1 sale, newest 2025-06-02 at $52
-- **CGC 9**: 2 sales, newest 2026-11-29 at $73
+- **PSA 10**: 24 sales, newest 2026-12-08 at $760
+- **PSA 9**: 14 sales, newest 2026-12-02 at $100
+- **PSA 8**: 14 sales, newest 2026-12-08 at $65
+- **PSA 7**: 6 sales, newest 2026-12-08 at $39
+- **PSA 6**: 4 sales, newest 2026-10-22 at $27
+- **PSA 3**: 1 sale, newest 2026-10-06 at $35
+- **PSA 1**: 1 sale, newest 2026-06-23 at $70
+- **CGC 10**: 12 sales, newest 2026-10-29 at $139
+- **CGC 9.5**: 2 sales, newest 2026-05-29 at $103
+- **CGC 9**: 15 sales, newest 2026-11-30 at $36
+- **CGC 8.5**: 11 sales, newest 2026-11-30 at $15
+- **CGC 8**: 5 sales, newest 2026-11-27 at $40
+- **CGC 7**: 3 sales, newest 2026-11-11 at $16
+- **BGS 9.5**: 3 sales, newest 2026-09-23 at $300
+- **BGS 9**: 2 sales, newest 2026-12-05 at $75
 - **BGS 8**: 1 sale, newest 2026-11-08 at $54
-- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $350
+- **BGS 6.5**: 1 sale, newest 2026-06-09 at $35
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $24
+- **CGC 6**: 1 sale, newest 2026-06-28 at $22
+- **CGC 6.5**: 3 sales, newest 2026-11-03 at $25
+- **CGC 7.5**: 6 sales, newest 2026-12-06 at $31
+- **CGC Authentic**: 3 sales, newest 2026-06-14 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $350
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Yanma #193 Holo
 `yanma-japanese-neo-discovery-holo-193` · checked 2026-12-05 · -
@@ -21442,12 +21457,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-24 at $150
 
 ## 2001 Pokémon Neo Discovery 1st Edition Wobbuffet #16/75 Holo
-`wobbuffet-neo-discovery-1st-edition-holo-16` · checked 2026-12-04 · Fanatics, Goldin
+`wobbuffet-neo-discovery-1st-edition-holo-16` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/557f5491-e0a8-4519-b2f3-f0c5cb5bcb67/sold
 
-- **PSA 9**: 3 sales, newest 2026-06-29 at $223
-- **PSA 8**: 3 sales, newest 2026-11-30 at $252
-- **CGC 10**: 2 sales, newest 2026-11-23 at $660
-- **BGS 8.5**: 1 sale, newest 2026-03-30 at $96
+- **PSA 10**: 12 sales, newest 2026-11-08 at $34,200
+- **PSA 9**: 11 sales, newest 2026-12-06 at $810
+- **PSA 8**: 16 sales, newest 2026-11-29 at $252
+- **PSA 7**: 10 sales, newest 2026-12-06 at $139
+- **PSA 6**: 1 sale, newest 2026-10-03 at $124
+- **PSA 5**: 4 sales, newest 2026-09-12 at $150
+- **PSA 4**: 1 sale, newest 2026-06-10 at $81
+- **CGC 10**: 15 sales, newest 2026-12-06 at $840
+- **CGC 9.5**: 2 sales, newest 2026-01-24 at $190
+- **CGC 9**: 8 sales, newest 2026-10-28 at $400
+- **CGC 8.5**: 10 sales, newest 2026-09-27 at $175
+- **CGC 8**: 3 sales, newest 2026-10-07 at $180
+- **CGC 7**: 1 sale, newest 2026-05-03 at $101
+- **BGS 9.5**: 1 sale, newest 2026-11-26 at $1,153
+- **BGS 9**: 5 sales, newest 2026-11-19 at $410
+- **BGS 8.5**: 2 sales, newest 2026-04-23 at $120
+- **CGC 5.5**: 1 sale, newest 2026-12-09 at $21
+- **CGC 7.5**: 1 sale, newest 2026-08-26 at $99
+- **CGC Pristine 10**: 1 sale, newest 2026-06-07 at $3,035
+- **PSA 8.5**: 2 sales, newest 2026-10-02 at $500
 
 ## 2001 Pokémon Neo Discovery 1st Edition Yanma #17/75 Holo
 `yanma-neo-discovery-1st-edition-holo-17` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/44797f87-2f88-4a37-880f-34bece9471c4/sold

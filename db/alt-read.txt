@@ -5333,3 +5333,5 @@ wigglytuff-japanese-topsun-green-back-40 | ONEREAD-DONE | 2026-12-11 | replaced 
 wigglytuff-japanese-vending-series-1-40 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 22 from Alt; pop 9 grades
 will-s-espeon-japanese-vs-series-1st-edition-holo-76 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 60 from Alt; pop 27 grades
 wobbuffet-ex-legend-maker-reverse-holo-28 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 43 from Alt; pop 26 grades
+wobbuffet-japanese-neo-discovery-holo-202 | ONEREAD-DONE | 2026-12-11 | replaced 32 sales of the last 12 months with 125 from Alt; pop 39 grades
+wobbuffet-neo-discovery-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 103 from Alt; pop 30 grades
