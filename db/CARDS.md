@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240817 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240952 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31780,10 +31780,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-24 at $500
 
 ## 2003 Pokémon EX Ruby & Sapphire Zigzagoon #79 Reverse Holo
-`zigzagoon-ex-ruby-sapphire-reverse-holo-79` · checked 2026-12-05 · -
+`zigzagoon-ex-ruby-sapphire-reverse-holo-79` · checked 2026-12-11 · https://alt.xyz/itm/b5dd0a98-d428-4b70-bcbf-2849a8ce66d8/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-12 at $150
-- **CGC 10**: 1 sale, newest 2026-11-30 at $120
+- **PSA 9**: 3 sales, newest 2026-10-11 at $1,000
+- **PSA 8**: 5 sales, newest 2026-10-12 at $160
+- **CGC 10**: 2 sales, newest 2026-11-29 at $120
+- **CGC 9**: 4 sales, newest 2026-10-15 at $112
+- **CGC 8.5**: 3 sales, newest 2026-08-09 at $22
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Holo
 `charizard-skyridge-crystal-holo-146` · checked 2026-12-04 · eBay (3-year), Fanatics, Goldin
@@ -52810,9 +52813,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-05 at $110
 
 ## Pokémon SV Black Star Promo #189 N's Zorua
-`zorua-sv-black-star-promo-189-holo` · checked 2026-12-07 · -
+`zorua-sv-black-star-promo-189-holo` · checked 2026-12-11 · https://alt.xyz/itm/6b68541e-7ae0-4434-81f5-b98092209f2a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $80
+- **PSA 10**: 15 sales, newest 2026-12-04 at $70
+- **PSA 9**: 16 sales, newest 2026-12-10 at $19
+- **PSA 8**: 16 sales, newest 2026-12-04 at $2
+- **PSA 7**: 2 sales, newest 2026-11-06 at $12
+- **PSA 6**: 1 sale, newest 2026-06-07 at $15
+- **CGC 10**: 15 sales, newest 2026-11-29 at $17
+- **CGC 9.5**: 16 sales, newest 2026-11-25 at $14
+- **CGC 9**: 15 sales, newest 2026-11-21 at $10
+- **CGC 8.5**: 4 sales, newest 2026-11-11 at $7
+- **CGC 8**: 3 sales, newest 2026-11-10 at $10
+- **BGS 9.5**: 2 sales, newest 2025-12-15 at $35
+- **BGS 9**: 1 sale, newest 2026-11-25 at $7
+- **CGC Authentic**: 1 sale, newest 2026-09-23 at $20
+- **CGC Pristine 10**: 16 sales, newest 2026-10-24 at $71
 
 ## Pokémon SV Black Star Promo #190 Pikachu World Championships
 `pikachu-world-championships-sv-black-star-promo-190-holo` · checked 2026-12-10 · https://alt.xyz/itm/f8609188-ae33-4cfc-b339-3f15dd60f79d/sold

@@ -5351,3 +5351,5 @@ zapdos-japanese-web-1st-edition-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 7
 zapdos-japanese-web-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 26 from Alt; pop 15 grades
 zeraora-v-chilling-reign-alt-art-166 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 96 from Alt; pop 32 grades
 zigzagoon-ex-emerald-reverse-holo-74 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 34 from Alt; pop 20 grades
+zigzagoon-ex-ruby-sapphire-reverse-holo-79 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 17 from Alt; pop 15 grades
+zorua-sv-black-star-promo-189-holo | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 123 from Alt; pop 24 grades
