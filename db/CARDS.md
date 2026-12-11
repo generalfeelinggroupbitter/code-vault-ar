@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 249919 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 250129 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49286,10 +49286,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-09-13 at $408
 
 ## 2021 Pokémon Evolving Skies Espeon V #180/203 Alternate Art
-`espeon-v-evolving-skies-alt-art-180` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
+`espeon-v-evolving-skies-alt-art-180` · checked 2026-12-11 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year), https://alt.xyz/itm/40634acb-2986-43d1-ac37-f8dcbb0a5755/sold
 
-- **PSA 10**: 23 sales, newest 2026-10-30 at $500
-- **PSA 9**: 45 sales, newest 2026-12-03 at $210
+- **PSA 10**: 21 sales, newest 2026-12-10 at $420
+- **PSA 9**: 44 sales, newest 2026-12-08 at $200
+- **PSA 8**: 16 sales, newest 2026-11-15 at $178
+- **PSA 7**: 6 sales, newest 2026-08-11 at $130
+- **PSA 6**: 4 sales, newest 2026-05-25 at $135
+- **PSA 5**: 1 sale, newest 2026-03-05 at $130
+- **PSA 4**: 1 sale, newest 2026-05-21 at $130
+- **PSA 3**: 1 sale, newest 2026-08-23 at $199
+- **CGC 10**: 15 sales, newest 2026-11-27 at $240
+- **CGC 9.5**: 8 sales, newest 2026-11-08 at $186
+- **CGC 9**: 16 sales, newest 2026-12-06 at $162
+- **CGC 8.5**: 3 sales, newest 2026-09-13 at $210
+- **CGC 8**: 3 sales, newest 2026-04-26 at $150
+- **CGC 7**: 1 sale, newest 2026-03-01 at $115
+- **BGS 10**: 1 sale, newest 2026-11-08 at $596
+- **BGS 9.5**: 11 sales, newest 2026-11-13 at $199
+- **BGS 9**: 2 sales, newest 2026-08-03 at $211
+- **BGS 8.5**: 1 sale, newest 2026-01-25 at $163
+- **BGS 7.5**: 1 sale, newest 2026-02-03 at $143
+- **CGC 4.5**: 1 sale, newest 2026-04-26 at $132
+- **CGC Authentic**: 2 sales, newest 2026-05-10 at $210
+- **CGC Pristine 10**: 11 sales, newest 2026-11-13 at $579
+- **SGC 9.5**: 1 sale, newest 2026-04-17 at $165
 
 ## 2021 Pokémon Evolving Skies Glaceon VMAX #209/203 Alternate Art
 `glaceon-vmax-evolving-skies-alt-art-209` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
@@ -49354,17 +49375,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-11-24 at $710
 
 ## 2021 Pokémon Fusion Strike Espeon VMAX #270/264 Alternate Art
-`espeon-vmax-fusion-strike-alt-art-270` · checked 2026-12-06 · eBay (3-year)
+`espeon-vmax-fusion-strike-alt-art-270` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/ea753906-70ef-4dfd-a46f-646a2e91c471/sold
 
-- **PSA 10**: 24 sales, newest 2026-12-03 at $585
-- **PSA 9**: 21 sales, newest 2026-09-21 at $350
-- **PSA 8**: 38 sales, newest 2026-10-14 at $275
-- **CGC 10**: 13 sales, newest 2026-12-05 at $258
-- **CGC 9.5**: 7 sales, newest 2026-12-04 at $247
-- **CGC 9**: 6 sales, newest 2026-11-19 at $264
-- **CGC 8**: 1 sale, newest 2025-12-02 at $208
-- **BGS Pristine 10**: 1 sale, newest 2026-11-26 at $850
-- **CGC Pristine 10**: 9 sales, newest 2026-12-05 at $600
+- **PSA 10**: 29 sales, newest 2026-12-09 at $510
+- **PSA 9**: 22 sales, newest 2026-12-07 at $265
+- **PSA 8**: 41 sales, newest 2026-11-28 at $270
+- **PSA 7**: 3 sales, newest 2026-10-20 at $225
+- **PSA 6**: 4 sales, newest 2026-10-09 at $191
+- **PSA 2**: 2 sales, newest 2026-06-17 at $220
+- **PSA 1**: 2 sales, newest 2026-06-07 at $350
+- **CGC 10**: 23 sales, newest 2026-12-07 at $400
+- **CGC 9.5**: 8 sales, newest 2026-12-04 at $247
+- **CGC 9**: 21 sales, newest 2026-11-19 at $264
+- **CGC 8.5**: 3 sales, newest 2026-11-10 at $233
+- **CGC 8**: 3 sales, newest 2026-07-19 at $252
+- **BGS 10**: 12 sales, newest 2026-11-26 at $850
+- **BGS 9.5**: 15 sales, newest 2026-10-18 at $400
+- **BGS 9**: 8 sales, newest 2026-09-21 at $300
+- **BGS Black Label 10**: 1 sale, newest 2026-06-21 at $16,800
+- **CGC 7.5**: 2 sales, newest 2026-06-28 at $276
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $276
+- **CGC Pristine 10**: 22 sales, newest 2026-12-05 at $600
+- **SGC 10**: 3 sales, newest 2026-11-05 at $336
+- **SGC 8.5**: 1 sale, newest 2026-08-31 at $289
 
 ## 2021 Pokémon Fusion Strike Gengar VMAX #271/264 Alternate Art
 `gengar-vmax-fusion-strike-alt-art-271` · checked 2026-12-06 · eBay (3-year)
