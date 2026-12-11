@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 245087 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 245340 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19323,14 +19323,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-16 at $4,680
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Alakazam #116 Holo 1st Edition
-`alakazam-japanese-base-expansion-pack-1st-edition-holo-116` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`alakazam-japanese-base-expansion-pack-1st-edition-holo-116` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/b9b8dcb4-9d9d-40c6-aac1-dab2a05ac868/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-30 at $1,600
-- **PSA 9**: 1 sale, newest 2026-09-25 at $600
-- **PSA 8**: 3 sales, newest 2026-09-24 at $500
-- **PSA 7**: 2 sales, newest 2026-09-26 at $219
-- **CGC 10**: 1 sale, newest 2026-11-26 at $900
-- **CGC 7.5**: 1 sale, newest 2026-11-19 at $180
+- **PSA 10**: 14 sales, newest 2026-12-07 at $2,000
+- **PSA 9**: 16 sales, newest 2026-11-10 at $750
+- **PSA 8**: 14 sales, newest 2026-09-24 at $500
+- **PSA 7**: 6 sales, newest 2026-10-29 at $195
+- **PSA 6**: 2 sales, newest 2026-08-30 at $95
+- **PSA 5**: 3 sales, newest 2026-09-10 at $168
+- **CGC 10**: 2 sales, newest 2026-11-26 at $900
+- **CGC 9.5**: 1 sale, newest 2026-09-10 at $600
+- **CGC 9**: 2 sales, newest 2026-10-24 at $499
+- **CGC 8.5**: 5 sales, newest 2026-08-23 at $325
+- **CGC 8**: 2 sales, newest 2026-08-30 at $170
+- **BGS 9.5**: 1 sale, newest 2026-06-20 at $875
+- **CGC 7.5**: 3 sales, newest 2026-12-05 at $165
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $2,168
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Ampharos #115 Holo 1st Edition
 `ampharos-japanese-base-expansion-pack-1st-edition-holo-115` · checked 2026-12-04 · eBay (3-year), Heritage
@@ -51063,10 +51071,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-04 at $110
 
 ## 2023 Pokémon Scarlet & Violet 151 Alakazam ex #201/165 Special Illustration Rare
-`alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-06 · Alt sold, Fanatics sales history, eBay sold
+`alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-11 · Alt sold, Fanatics sales history, eBay sold, https://alt.xyz/itm/e0630372-4772-4131-b83c-a785d86fd7d5/sold
 
-- **PSA 10**: 28 sales, newest 2025-08-12 at $200
-- **PSA 9**: 2 sales, newest 2026-12-05 at $64
+- **PSA 10**: 44 sales, newest 2026-12-10 at $380
+- **PSA 9**: 13 sales, newest 2026-12-10 at $68
+- **PSA 8**: 15 sales, newest 2026-12-09 at $53
+- **PSA 7**: 16 sales, newest 2026-12-05 at $45
+- **PSA 6**: 5 sales, newest 2026-12-03 at $41
+- **PSA 4**: 1 sale, newest 2026-07-24 at $56
+- **CGC 10**: 16 sales, newest 2026-12-07 at $76
+- **CGC 9.5**: 16 sales, newest 2026-11-29 at $62
+- **CGC 9**: 15 sales, newest 2026-12-06 at $44
+- **CGC 8.5**: 16 sales, newest 2026-11-16 at $37
+- **CGC 8**: 10 sales, newest 2026-11-18 at $50
+- **BGS 9.5**: 13 sales, newest 2026-10-03 at $179
+- **BGS 9**: 14 sales, newest 2026-12-09 at $46
+- **BGS 8.5**: 4 sales, newest 2026-11-07 at $42
+- **CGC 6**: 1 sale, newest 2026-06-07 at $70
+- **CGC Authentic**: 5 sales, newest 2026-06-28 at $52
+- **CGC Pristine 10**: 15 sales, newest 2026-12-09 at $260
+- **PSA 8.5**: 6 sales, newest 2026-11-25 at $60
+- **SGC 10**: 1 sale, newest 2025-12-17 at $140
+- **SGC 9.5**: 7 sales, newest 2026-10-16 at $80
 
 ## 2023 Pokémon Scarlet & Violet 151 Blastoise ex #200/165 Special Illustration Rare
 `blastoise-ex-scarlet-violet-151-special-illustration-rare-200` · checked 2026-12-06 · Alt sold, eBay sold research
