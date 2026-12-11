@@ -6133,3 +6133,5 @@ dragapult-shining-fates-shiny-vault-sv062 | MACHINE-FAIL | 2026-12-12 | no exact
 dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 erika-s-clefable-japanese-leaders-stadium-36-holo | ONEREAD-DONE | 2026-12-12 | replaced 27 sales of the last 12 months with 146 from Alt; pop 44 grades
 espeon-aquapolis-holo-h9 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 136 from Alt; pop 40 grades
+falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 19 sales of the last 12 months with 79 from Alt; pop 32 grades
+gengar-ex-ex-firered-leafgreen-holo-108 | ONEREAD-DONE | 2026-12-12 | replaced 16 sales of the last 12 months with 293 from Alt; pop 53 grades

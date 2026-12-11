@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 267709 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268046 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21188,13 +21188,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-14 at $250
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Falkner's Skarmory #7 Holo
-`falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7` · checked 2026-12-05 · -
+`falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7` · checked 2026-12-12 · https://alt.xyz/itm/c1fd909f-bf08-4732-be95-d14ab78cbc81/sold
 
-- **PSA 10**: 20 sales, newest 2026-10-17 at $1,750
-- **PSA 9**: 10 sales, newest 2026-10-21 at $341
-- **PSA 8**: 2 sales, newest 2026-08-01 at $200
-- **PSA 7**: 1 sale, newest 2026-03-01 at $94
-- **PSA 6**: 1 sale, newest 2026-02-24 at $70
+- **PSA 10**: 26 sales, newest 2026-12-07 at $950
+- **PSA 9**: 19 sales, newest 2026-12-09 at $318
+- **PSA 8**: 11 sales, newest 2026-11-20 at $287
+- **PSA 7**: 2 sales, newest 2026-10-25 at $143
+- **PSA 6**: 3 sales, newest 2026-10-11 at $106
+- **PSA 5**: 3 sales, newest 2026-10-18 at $109
+- **PSA 4**: 1 sale, newest 2026-10-08 at $71
+- **PSA 1**: 2 sales, newest 2026-10-26 at $160
+- **CGC 10**: 5 sales, newest 2026-08-23 at $200
+- **CGC 9**: 6 sales, newest 2026-10-15 at $299
+- **CGC 8.5**: 6 sales, newest 2026-12-02 at $138
+- **CGC 8**: 4 sales, newest 2026-11-29 at $156
+- **CGC 5**: 1 sale, newest 2026-11-25 at $113
+- **CGC 5.5**: 1 sale, newest 2026-05-10 at $58
+- **CGC 7.5**: 1 sale, newest 2026-04-03 at $125
+- **CGC Authentic**: 2 sales, newest 2026-06-19 at $105
+- **PSA 8.5**: 1 sale, newest 2026-01-19 at $170
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Jasmine's Steelix #32 Holo
 `jasmine-s-steelix-japanese-vs-series-1st-edition-holo-32` · checked 2026-12-05 · -
@@ -32992,14 +33004,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-09 at $234
 
 ## 2004 Pokémon EX FireRed & LeafGreen Gengar ex #108 Holo
-`gengar-ex-ex-firered-leafgreen-holo-108` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
+`gengar-ex-ex-firered-leafgreen-holo-108` · checked 2026-12-12 · eBay, Heritage, Alt, Goldin, Fanatics, https://alt.xyz/itm/3d2d929c-7ad0-4f20-b751-30130051f9a0/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $135,100
-- **PSA 9**: 1 sale, newest 2025-07-12 at $2,700
-- **PSA 8**: 3 sales, newest 2026-12-03 at $4,450
-- **PSA 7**: 4 sales, newest 2026-05-28 at $2,570
-- **PSA 6**: 7 sales, newest 2026-09-09 at $2,450
-- **PSA 5**: 5 sales, newest 2026-08-28 at $1,625
+- **PSA 10**: 14 sales, newest 2026-12-03 at $60,695
+- **PSA 9**: 14 sales, newest 2026-12-09 at $6,300
+- **PSA 8**: 16 sales, newest 2026-12-10 at $5,200
+- **PSA 7**: 15 sales, newest 2026-12-08 at $2,700
+- **PSA 6**: 17 sales, newest 2026-12-07 at $2,247
+- **PSA 5**: 18 sales, newest 2026-12-10 at $1,525
+- **PSA 4**: 13 sales, newest 2026-12-05 at $1,500
+- **PSA 3**: 16 sales, newest 2026-12-06 at $1,037
+- **PSA 2**: 15 sales, newest 2026-11-14 at $1,200
+- **PSA 1**: 13 sales, newest 2026-12-03 at $1,300
+- **CGC 10**: 13 sales, newest 2026-11-22 at $11,100
+- **CGC 9.5**: 1 sale, newest 2026-06-07 at $3,840
+- **CGC 9**: 14 sales, newest 2026-08-31 at $4,250
+- **CGC 8.5**: 5 sales, newest 2026-09-28 at $4,950
+- **CGC 8**: 10 sales, newest 2026-11-08 at $2,935
+- **CGC 7**: 1 sale, newest 2026-11-28 at $2,125
+- **BGS 9.5**: 14 sales, newest 2026-11-15 at $7,200
+- **BGS 9**: 14 sales, newest 2026-12-09 at $4,700
+- **BGS 8.5**: 13 sales, newest 2026-11-07 at $5,105
+- **BGS 8**: 5 sales, newest 2026-11-23 at $3,740
+- **BGS 3.5**: 1 sale, newest 2026-10-21 at $1,190
+- **BGS 4.5**: 1 sale, newest 2026-05-08 at $1,200
+- **BGS 6.5**: 2 sales, newest 2026-10-18 at $2,709
+- **BGS 7**: 2 sales, newest 2026-11-10 at $2,225
+- **BGS 7.5**: 7 sales, newest 2026-10-21 at $4,450
+- **CGC 1**: 3 sales, newest 2026-12-05 at $600
+- **CGC 2.5**: 1 sale, newest 2026-01-04 at $311
+- **CGC 3**: 2 sales, newest 2026-07-23 at $640
+- **CGC 3.5**: 1 sale, newest 2026-03-02 at $343
+- **CGC 4**: 2 sales, newest 2026-11-17 at $1,300
+- **CGC 4.5**: 1 sale, newest 2026-09-13 at $990
+- **CGC 5**: 3 sales, newest 2026-09-18 at $1,699
+- **CGC 5.5**: 6 sales, newest 2026-10-24 at $3,050
+- **CGC 6**: 1 sale, newest 2026-09-11 at $1,999
+- **CGC 6.5**: 3 sales, newest 2026-09-08 at $1,995
+- **CGC 7.5**: 4 sales, newest 2026-09-24 at $2,999
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $348
+- **PSA 2.5**: 2 sales, newest 2026-10-02 at $1,500
+- **PSA 7.5**: 1 sale, newest 2026-09-18 at $4,000
+- **PSA 8.5**: 3 sales, newest 2026-10-05 at $9,500
+- **PSA Authentic**: 9 sales, newest 2026-11-18 at $3,827
+- **SGC 7.5**: 1 sale, newest 2026-09-04 at $2,100
 
 ## 2004 Pokémon EX FireRed & LeafGreen Gyarados ex #109 Holo
 `gyarados-ex-ex-firered-leafgreen-holo-109` · checked 2026-12-08 · eBay, Goldin, Heritage, Alt, Fanatics
