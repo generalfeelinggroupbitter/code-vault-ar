@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 243482 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 243770 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40347,18 +40347,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-28 at $1,188
 
 ## 2006 Pokémon EX Holon Phantoms Gyarados #102 Gold Star
-`gyarados-ex-holon-phantoms-gold-star-102` · checked 2026-12-06 · Fanatics, eBay
+`gyarados-ex-holon-phantoms-gold-star-102` · checked 2026-12-11 · Fanatics, eBay, https://alt.xyz/itm/3e7d53e1-7b14-49e2-b076-4e2eaeb63f18/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $24,600
-- **PSA 8**: 2 sales, newest 2026-11-23 at $11,100
-- **PSA 7**: 1 sale, newest 2026-02-18 at $4,150
-- **PSA 6**: 1 sale, newest 2026-11-30 at $5,760
-- **PSA 5**: 2 sales, newest 2026-11-30 at $4,320
-- **PSA 3**: 1 sale, newest 2026-11-30 at $2,190
-- **PSA 2**: 1 sale, newest 2026-11-30 at $2,100
-- **BGS 7.5**: 1 sale, newest 2026-11-30 at $6,900
-- **CGC 6**: 2 sales, newest 2026-11-25 at $3,600
-- **CGC 7.5**: 1 sale, newest 2022-06-12 at $504
+- **PSA 10**: 4 sales, newest 2026-10-31 at $450,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $24,600
+- **PSA 8**: 16 sales, newest 2026-11-26 at $11,941
+- **PSA 7**: 15 sales, newest 2026-12-06 at $6,222
+- **PSA 6**: 15 sales, newest 2026-12-06 at $6,806
+- **PSA 5**: 16 sales, newest 2026-11-29 at $4,320
+- **PSA 4**: 14 sales, newest 2026-12-03 at $3,031
+- **PSA 3**: 11 sales, newest 2026-12-09 at $2,975
+- **PSA 2**: 15 sales, newest 2026-11-29 at $2,100
+- **PSA 1**: 13 sales, newest 2026-12-07 at $3,500
+- **CGC 10**: 2 sales, newest 2026-08-23 at $34,800
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $50,050
+- **CGC 9**: 3 sales, newest 2026-10-25 at $18,600
+- **CGC 8**: 1 sale, newest 2026-08-30 at $5,900
+- **CGC 7**: 1 sale, newest 2026-06-08 at $3,550
+- **BGS 9.5**: 2 sales, newest 2026-10-25 at $66,000
+- **BGS 9**: 7 sales, newest 2026-11-23 at $9,900
+- **BGS 8.5**: 13 sales, newest 2026-11-19 at $11,423
+- **BGS 8**: 13 sales, newest 2026-12-03 at $6,960
+- **BGS 5**: 1 sale, newest 2026-01-03 at $1,550
+- **BGS 5.5**: 2 sales, newest 2026-08-09 at $2,681
+- **BGS 6**: 1 sale, newest 2026-09-17 at $4,800
+- **BGS 6.5**: 1 sale, newest 2026-08-13 at $3,935
+- **BGS 7**: 7 sales, newest 2026-11-08 at $5,600
+- **BGS 7.5**: 3 sales, newest 2026-11-29 at $6,900
+- **CGC 2.5**: 1 sale, newest 2026-10-30 at $3,450
+- **CGC 3.5**: 1 sale, newest 2026-10-03 at $4,999
+- **CGC 4**: 2 sales, newest 2026-03-10 at $1,799
+- **CGC 4.5**: 2 sales, newest 2026-08-29 at $3,150
+- **CGC 5**: 3 sales, newest 2026-11-25 at $3,400
+- **CGC 5.5**: 2 sales, newest 2026-05-14 at $2,500
+- **CGC 6**: 4 sales, newest 2026-11-22 at $3,600
+- **CGC 6.5**: 8 sales, newest 2026-11-22 at $5,999
+- **CGC 7.5**: 3 sales, newest 2026-10-22 at $8,430
+- **Factory Sealed**: 1 sale, newest 2026-09-14 at $2,250
+- **PSA 1.5**: 2 sales, newest 2026-11-25 at $2,176
+- **PSA 7.5**: 1 sale, newest 2026-12-07 at $6,100
 
 ## 2006 Pokémon EX Holon Phantoms Gyarados #8 Holo
 `gyarados-ex-holon-phantoms-holo-8` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/ece0c50f-8399-4c4e-bb59-3616a1183c14/sold
@@ -51921,9 +51948,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $50
 
 ## 2025 Pokémon Japanese Black Bolt Haxorus #152 AR
-`haxorus-ar-japanese-black-bolt-152` · checked 2026-12-07 · -
+`haxorus-ar-japanese-black-bolt-152` · checked 2026-12-11 · https://alt.xyz/itm/b6f7b5c0-8f1f-4722-a81d-be74e3223d2b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $60
+- **PSA 10**: 14 sales, newest 2026-12-09 at $50
+- **PSA 9**: 10 sales, newest 2026-06-03 at $23
+- **PSA 8**: 3 sales, newest 2026-05-16 at $25
+- **PSA 6**: 1 sale, newest 2026-04-04 at $18
+- **CGC 10**: 16 sales, newest 2026-11-03 at $43
+- **CGC 9.5**: 2 sales, newest 2026-03-22 at $8
+- **CGC 9**: 9 sales, newest 2026-10-04 at $9
+- **CGC 8.5**: 4 sales, newest 2026-05-27 at $11
+- **BGS 10**: 3 sales, newest 2026-11-08 at $225
+- **BGS 9.5**: 1 sale, newest 2026-09-23 at $15
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $45
 
 ## 2025 Pokémon Japanese Black Bolt Kyurem ex #168 SAR
 `kyurem-ex-sar-japanese-black-bolt-168` · checked 2026-12-07 · -

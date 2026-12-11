@@ -5413,3 +5413,5 @@ blastoise-bandai-carddass-vending-1996-red-prism-9 | ONEREAD-DONE | 2026-12-11 |
 braixen-chr-japanese-incandescent-arcana-069 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 98 from Alt; pop 29 grades
 charizard-japanese-intense-fight-in-the-destroyed-sky-92-holo | ONEREAD-DONE | 2026-12-11 | replaced 78 sales of the last 12 months with 106 from Alt; pop 41 grades
 chien-pao-ex-paldea-evolved-special-illustration-rare-261 | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 86 from Alt; pop 25 grades
+gyarados-ex-holon-phantoms-gold-star-102 | ONEREAD-DONE | 2026-12-11 | replaced 11 sales of the last 12 months with 223 from Alt; pop 55 grades
+haxorus-ar-japanese-black-bolt-152 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 78 from Alt; pop 21 grades
