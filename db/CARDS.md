@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 242347 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 242508 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34034,13 +34034,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2024-03-10 at $280
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo Unlimited
-`latias-japanese-clash-of-the-blue-sky-gold-star-065` · checked 2026-12-05 · -
+`latias-japanese-clash-of-the-blue-sky-gold-star-065` · checked 2026-12-11 · https://alt.xyz/itm/3bbc18c9-0dcb-4ba4-b8d5-b61679358ba8/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-10 at $23,187
-- **PSA 9**: 2 sales, newest 2026-11-16 at $7,500
-- **PSA 6**: 1 sale, newest 2026-10-21 at $3,854
-- **PSA 4**: 2 sales, newest 2026-11-23 at $1,830
-- **PSA 1**: 1 sale, newest 2026-09-26 at $1,650
+- **PSA 10**: 8 sales, newest 2026-10-22 at $63,452
+- **PSA 9**: 8 sales, newest 2026-11-15 at $7,500
+- **PSA 8**: 5 sales, newest 2026-09-13 at $5,749
+- **PSA 7**: 7 sales, newest 2026-10-25 at $3,240
+- **PSA 6**: 2 sales, newest 2026-11-04 at $3,800
+- **PSA 4**: 4 sales, newest 2026-11-22 at $1,830
+- **PSA 3**: 1 sale, newest 2026-04-09 at $1,092
+- **PSA 2**: 2 sales, newest 2026-11-19 at $1,920
+- **PSA 1**: 2 sales, newest 2026-09-27 at $1,700
+- **CGC 9**: 1 sale, newest 2026-10-23 at $6,200
+- **BGS 9.5**: 1 sale, newest 2026-11-12 at $10,000
+- **BGS 6**: 2 sales, newest 2026-08-27 at $2,150
+- **CGC 3.5**: 1 sale, newest 2026-05-20 at $876
+- **CGC 4**: 1 sale, newest 2026-11-08 at $1,700
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latios #066 Holo 1st Edition
 `latios-japanese-clash-of-the-blue-sky-gold-star-1st-edition-066` · checked 2026-12-05 · -
@@ -52100,12 +52109,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $50
 
 ## 2025 Pokémon Journey Together Hop's Zacian ex #186 Special Illustration Rare
-`hops-zacian-ex-journey-together-special-illustration-rare-186` · checked 2026-12-07 · -
+`hops-zacian-ex-journey-together-special-illustration-rare-186` · checked 2026-12-11 · https://alt.xyz/itm/30c059bb-3cbb-41f4-9d3a-0a690f529725/sold
 
-- **PSA 10**: 28 sales, newest 2026-01-08 at $96
-- **PSA 9**: 1 sale, newest 2025-06-06 at $52
-- **CGC 10**: 2 sales, newest 2026-06-15 at $66
-- **CGC Pristine 10**: 1 sale, newest 2025-06-12 at $230
+- **PSA 10**: 36 sales, newest 2026-12-08 at $88
+- **PSA 9**: 17 sales, newest 2026-12-08 at $20
+- **PSA 8**: 16 sales, newest 2026-11-15 at $30
+- **PSA 7**: 4 sales, newest 2026-10-16 at $15
+- **PSA 6**: 1 sale, newest 2026-06-16 at $25
+- **CGC 10**: 17 sales, newest 2026-11-20 at $60
+- **CGC 9.5**: 10 sales, newest 2026-10-18 at $41
+- **CGC 9**: 14 sales, newest 2026-11-18 at $21
+- **CGC 8.5**: 7 sales, newest 2026-10-08 at $11
+- **CGC 8**: 1 sale, newest 2026-11-15 at $17
+- **BGS 9.5**: 5 sales, newest 2026-11-29 at $32
+- **BGS 9**: 5 sales, newest 2026-08-30 at $23
+- **BGS 8.5**: 2 sales, newest 2026-11-23 at $16
+- **BGS 8**: 1 sale, newest 2026-04-20 at $20
+- **CGC 7.5**: 3 sales, newest 2026-11-10 at $17
+- **CGC Pristine 10**: 15 sales, newest 2026-11-22 at $55
+- **TAG 10**: 1 sale, newest 2026-07-23 at $116
 
 ## 2025 Pokémon Journey Together Iono's Bellibolt ex #183 Special Illustration Rare
 `ionos-bellibolt-ex-journey-together-special-illustration-rare-183` · checked 2026-12-07 · -
