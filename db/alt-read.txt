@@ -5188,3 +5188,5 @@ togepi-japanese-southern-islands-175 | ONEREAD-DONE | 2026-12-11 | replaced 17 s
 togetic-aquapolis-reverse-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 26 grades
 togetic-japanese-the-town-on-no-map-1st-edition-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 46 from Alt; pop 27 grades
 togetic-japanese-the-town-on-no-map-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 17 from Alt; pop 24 grades
+torchic-ex-crystal-guardians-reverse-holo-65 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 107 from Alt; pop 28 grades
+torchic-ex-crystal-guardians-reverse-holo-66 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 51 from Alt; pop 26 grades
