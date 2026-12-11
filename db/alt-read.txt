@@ -5407,3 +5407,5 @@ aipom-paradox-rift-illustration-rare-211 | ONEREAD-DONE | 2026-12-11 | replaced 
 altaria-ex-sar-japanese-future-flash-90 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 51 from Alt; pop 22 grades
 arceus-lv-x-platinum-arceus-96-holo | ONEREAD-DONE | 2026-12-11 | replaced 102 sales of the last 12 months with 95 from Alt; pop 36 grades
 articuno-bandai-carddass-vending-1997-prism-144 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 102 from Alt; pop 31 grades
+beedrill-v-astral-radiance-alt-art-161 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 114 from Alt; pop 33 grades
+birthday-pikachu-wizards-black-star-promo-24-holo | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 231 from Alt; pop 44 grades

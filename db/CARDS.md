@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 242835 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 243155 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19243,22 +19243,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-04-09 at $210
 
 ## 2000 Pokémon Wizards Black Star Promo #24 _____'s Birthday Pikachu Holo
-`birthday-pikachu-wizards-black-star-promo-24-holo` · checked 2026-12-07 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
+`birthday-pikachu-wizards-black-star-promo-24-holo` · checked 2026-12-11 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/0e3d116a-00ae-47d4-9fbf-917829387139/sold
 
-- **PSA 10**: 1 sale, newest 2024-04-14 at $1,814
-- **PSA 9**: 4 sales, newest 2026-01-12 at $598
-- **PSA 8**: 9 sales, newest 2026-08-17 at $354
-- **PSA 7**: 12 sales, newest 2026-08-17 at $276
-- **PSA 6**: 4 sales, newest 2026-06-26 at $290
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 10**: 14 sales, newest 2026-12-09 at $160
+- **PSA 9**: 18 sales, newest 2026-12-09 at $52
+- **PSA 8**: 22 sales, newest 2026-12-01 at $52
+- **PSA 7**: 22 sales, newest 2026-10-21 at $60
+- **PSA 6**: 15 sales, newest 2026-08-17 at $60
+- **PSA 5**: 4 sales, newest 2026-10-20 at $30
+- **PSA 4**: 1 sale, newest 2026-05-11 at $40
+- **PSA 3**: 1 sale, newest 2026-05-27 at $33
 - PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 9**: 1 sale, newest 2025-01-20 at $55
-- **CGC 8.5**: 3 sales, newest 2026-12-02 at $275
-- **Raw**: 10 sales, newest 2026-12-01 at $248
-- **CGC 7.5**: 1 sale, newest 2026-12-01 at $300
+- **PSA 1**: 4 sales, newest 2026-10-30 at $160
+- **CGC 10**: 14 sales, newest 2026-12-08 at $50
+- **CGC 9.5**: 16 sales, newest 2026-11-22 at $20
+- **CGC 9**: 16 sales, newest 2026-12-09 at $45
+- **CGC 8.5**: 16 sales, newest 2026-11-30 at $27
+- **CGC 8**: 16 sales, newest 2026-11-29 at $26
+- **CGC 7**: 2 sales, newest 2026-11-08 at $20
+- **BGS 9.5**: 8 sales, newest 2026-11-05 at $70
+- **BGS 9**: 4 sales, newest 2026-06-13 at $80
+- **BGS 8.5**: 3 sales, newest 2026-01-25 at $22
+- **BGS 8**: 1 sale, newest 2026-02-01 at $23
+- **Raw**: 6 sales, newest 2025-09-08 at $175
+- **CGC 5.5**: 1 sale, newest 2026-02-07 at $20
+- **CGC 7.5**: 9 sales, newest 2026-11-16 at $16
+- **CGC Authentic**: 11 sales, newest 2026-11-14 at $30
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $105
+- **PSA 8.5**: 1 sale, newest 2026-03-24 at $52
+- **PSA Authentic**: 9 sales, newest 2026-12-08 at $108
+- **SGC 10**: 4 sales, newest 2026-09-27 at $62
+- **SGC 9**: 2 sales, newest 2026-03-19 at $40
+- **SGC 9.5**: 4 sales, newest 2026-06-21 at $60
 
 ## 2000 Pokémon Wizards Black Star Promo #9 Mew Holo (Pokémon League)
 `mew-wizards-black-star-promo-9-holo` · checked 2026-12-07 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
@@ -49211,10 +49227,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-10-29 at $255
 
 ## 2022 Pokémon Astral Radiance Beedrill V #161/189 Alternate Art
-`beedrill-v-astral-radiance-alt-art-161` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
+`beedrill-v-astral-radiance-alt-art-161` · checked 2026-12-11 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results), https://alt.xyz/itm/40f94a52-4cca-44ad-bdc8-5df06bbb3e35/sold
 
-- **PSA 10**: 20 sales, newest 2026-12-03 at $175
-- **PSA 9**: 3 sales, newest 2026-03-02 at $50
+- **PSA 10**: 29 sales, newest 2026-12-04 at $199
+- **PSA 9**: 17 sales, newest 2026-12-07 at $47
+- **PSA 8**: 16 sales, newest 2026-11-14 at $43
+- **PSA 5**: 1 sale, newest 2026-02-10 at $24
+- **PSA 1**: 1 sale, newest 2026-06-22 at $160
+- **CGC 10**: 15 sales, newest 2026-12-07 at $85
+- **CGC 9.5**: 3 sales, newest 2026-09-17 at $78
+- **CGC 9**: 14 sales, newest 2026-10-24 at $70
+- **CGC 8.5**: 4 sales, newest 2026-06-25 at $50
+- **CGC 8**: 1 sale, newest 2026-02-18 at $35
+- **CGC 7**: 2 sales, newest 2026-06-17 at $65
+- **BGS 10**: 1 sale, newest 2026-05-27 at $500
+- **BGS 9.5**: 6 sales, newest 2026-08-28 at $100
+- **CGC 6**: 2 sales, newest 2026-02-14 at $35
+- **CGC 7.5**: 1 sale, newest 2026-09-16 at $42
+- **CGC Pristine 10**: 15 sales, newest 2026-11-18 at $128
+- **SGC 10**: 2 sales, newest 2026-05-23 at $71
 
 ## 2022 Pokémon Astral Radiance Machamp V #172/189 Alternate Art
 `machamp-v-astral-radiance-alt-art-172` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
