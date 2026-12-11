@@ -367,12 +367,16 @@
  "why": "set",
  "story": [
   [
-   "Pokédex",
-   "Red and Blue say Slowpoke is incredibly slow and dopey and takes five seconds to feel pain when attacked."
+   "Artist",
+   "Miki Tanaka drew this Common Slowpoke. The English Fossil print misspells her name as 'Miki Takano'."
+  ],
+  [
+   "Card",
+   "Spacing Out can heal a damage counter, and Scavenge pulls a Trainer back from the discard pile."
   ],
   [
    "Set",
-   "From the Japanese Fossil set, where the card number #79 is Slowpoke's Pokédex number."
+   "From Mystery of the Fossils, Japan's 48-card third expansion of June 1997."
   ]
  ],
  "pop": [

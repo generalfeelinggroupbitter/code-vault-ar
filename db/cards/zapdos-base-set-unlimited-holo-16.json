@@ -2554,12 +2554,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "Zapdos is level 50 in Red and Blue and takes some work to catch, since it knows Drill Peck and Thunderbolt."
-  ],
-  [
    "Card",
    "Unlimited print with a drop shadow, after 1st Edition and Shadowless."
+  ],
+  [
+   "Artist",
+   "Ken Sugimori's art. Thunder does 60 but Zapdos hits itself for 30 on tails."
+  ],
+  [
+   "Wording",
+   "Legendary Collection reworded Thunderbolt to say the attack 'does nothing' if you don't discard the Energy."
   ]
  ],
  "foil": {

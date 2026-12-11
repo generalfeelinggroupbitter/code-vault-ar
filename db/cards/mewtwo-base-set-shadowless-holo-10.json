@@ -1971,12 +1971,20 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "The first Pokédex says Mewtwo was created through gene splicing and is a clone of Mew."
+   "Artist",
+   "Ken Sugimori drew the Base Set Mewtwo, holo 10/102, with 60 HP and a retreat cost of three."
+  ],
+  [
+   "Card",
+   "Psychic does 10 plus 10 more for each Energy on the Defending Pokémon, so it punishes big, loaded attackers."
   ],
   [
    "Set",
    "A Shadowless Base Set holo: no drop shadow beside the art box, an early print feature."
+  ],
+  [
+   "Release",
+   "English Base Set arrived January 9, 1999, more than two years after Japan's Expansion Pack."
   ]
  ],
  "foil": {
