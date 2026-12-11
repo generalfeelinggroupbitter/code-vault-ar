@@ -5509,3 +5509,5 @@ erikas-invitation-scarlet-violet-151-special-illustration-rare-203 | ONEREAD-DON
 espeon-japanese-reviving-legends-1st-edition-holo-24 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 50 from Alt; pop 18 grades
 espeon-v-evolving-skies-alt-art-180 | ONEREAD-DONE | 2026-12-11 | replaced 28 sales of the last 12 months with 131 from Alt; pop 38 grades
 espeon-vmax-fusion-strike-alt-art-270 | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 154 from Alt; pop 40 grades
+ethans-ho-oh-ex-destined-rivals-special-illustration-rare-230 | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 179 from Alt; pop 31 grades
+exeggutor-master-ball-reverse-japanese-151-103 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 31 from Alt; pop 17 grades
