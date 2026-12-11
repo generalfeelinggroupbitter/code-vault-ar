@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 243155 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 243386 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1014,9 +1014,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-03 at $1,075
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Blastoise #9
-`blastoise-bandai-carddass-vending-1996-red-prism-9` · checked 2026-12-05 · -
+`blastoise-bandai-carddass-vending-1996-red-prism-9` · checked 2026-12-11 · https://alt.xyz/itm/896bd581-cdb3-481a-a4d6-498be2cc39e7/sold
 
-- **PSA 9**: 1 sale, newest 2024-10-08 at $200
+- **PSA 10**: 16 sales, newest 2026-11-22 at $13,000
+- **PSA 9**: 17 sales, newest 2026-12-06 at $1,397
+- **PSA 8**: 16 sales, newest 2026-12-09 at $410
+- **PSA 7**: 15 sales, newest 2026-12-04 at $321
+- **PSA 6**: 16 sales, newest 2026-12-08 at $230
+- **PSA 5**: 6 sales, newest 2026-11-22 at $256
+- **PSA 4**: 3 sales, newest 2026-10-18 at $260
+- **PSA 1**: 1 sale, newest 2026-05-29 at $220
+- **CGC 10**: 12 sales, newest 2026-11-23 at $1,701
+- **CGC 9**: 6 sales, newest 2026-10-11 at $960
+- **CGC 8.5**: 2 sales, newest 2026-07-07 at $225
+- **CGC 8**: 7 sales, newest 2026-11-16 at $430
+- **CGC 7**: 2 sales, newest 2026-08-27 at $97
+- **BGS 10**: 1 sale, newest 2026-08-09 at $8,100
+- **BGS 9**: 2 sales, newest 2026-11-30 at $827
+- **BGS 8.5**: 1 sale, newest 2026-03-19 at $225
+- **BGS 7.5**: 1 sale, newest 2026-10-04 at $300
+- **CGC 5.5**: 1 sale, newest 2026-01-15 at $31
+- **CGC 6.5**: 4 sales, newest 2026-12-05 at $180
+- **CGC 7.5**: 5 sales, newest 2026-12-06 at $96
+- **CGC Pristine 10**: 1 sale, newest 2026-03-28 at $5,250
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Charizard #6
 `charizard-bandai-carddass-vending-1996-red-prism-6` · checked 2026-12-05 · -
@@ -49373,9 +49393,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $100
 
 ## 2022 Pokémon Japanese Incandescent Arcana Braixen #069/068 Character Rare
-`braixen-chr-japanese-incandescent-arcana-069` · checked 2026-12-07 · -
+`braixen-chr-japanese-incandescent-arcana-069` · checked 2026-12-11 · https://alt.xyz/itm/5f4ddc87-6992-49fd-9387-3e886fd902e6/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $54
+- **PSA 10**: 14 sales, newest 2026-12-05 at $36
+- **PSA 9**: 14 sales, newest 2026-11-16 at $35
+- **PSA 8**: 2 sales, newest 2026-05-23 at $12
+- **CGC 10**: 16 sales, newest 2026-11-25 at $15
+- **CGC 9.5**: 5 sales, newest 2026-07-13 at $16
+- **CGC 9**: 9 sales, newest 2026-09-22 at $6
+- **CGC 8.5**: 3 sales, newest 2026-05-12 at $5
+- **CGC 7**: 1 sale, newest 2025-12-21 at $10
+- **BGS 10**: 6 sales, newest 2026-10-06 at $33
+- **BGS 9.5**: 6 sales, newest 2026-10-08 at $19
+- **BGS 8.5**: 1 sale, newest 2026-07-27 at $11
+- **BGS Black Label 10**: 3 sales, newest 2026-09-29 at $1,300
+- **CGC 6**: 1 sale, newest 2026-07-16 at $2
+- **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $17
+- **PSA Authentic**: 1 sale, newest 2026-01-04 at $204
 
 ## 2022 Pokémon Japanese Incandescent Arcana Gardevoir #072/068 Character Rare
 `gardevoir-chr-japanese-incandescent-arcana-072` · checked 2026-12-07 · -

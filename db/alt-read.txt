@@ -5409,3 +5409,5 @@ arceus-lv-x-platinum-arceus-96-holo | ONEREAD-DONE | 2026-12-11 | replaced 102 s
 articuno-bandai-carddass-vending-1997-prism-144 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 102 from Alt; pop 31 grades
 beedrill-v-astral-radiance-alt-art-161 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 114 from Alt; pop 33 grades
 birthday-pikachu-wizards-black-star-promo-24-holo | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 231 from Alt; pop 44 grades
+blastoise-bandai-carddass-vending-1996-red-prism-9 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 134 from Alt; pop 36 grades
+braixen-chr-japanese-incandescent-arcana-069 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 98 from Alt; pop 29 grades
