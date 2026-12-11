@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268867 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268882 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -226,10 +226,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-11-22 at $50
 
 ## 1995 Pokémon Japanese Topsun Blue Back Jigglypuff #39
-`jigglypuff-japanese-topsun-blue-back-39` · checked 2026-12-05 · -
+`jigglypuff-japanese-topsun-blue-back-39` · checked 2026-12-12 · https://alt.xyz/itm/2740123b-782e-4f18-952b-9dc9634325eb/sold
 
-- **PSA 10**: 1 sale, newest 2024-05-29 at $485
-- **PSA 9**: 1 sale, newest 2025-07-12 at $70
+- **PSA 10**: 2 sales, newest 2026-11-08 at $3,240
+- **PSA 9**: 9 sales, newest 2026-11-15 at $183
+- **PSA 8**: 1 sale, newest 2026-09-22 at $155
+- **PSA 6**: 2 sales, newest 2026-10-18 at $65
+- **PSA 5**: 1 sale, newest 2026-09-30 at $15
+- **PSA 3**: 1 sale, newest 2026-11-09 at $39
 
 ## 1995 Pokémon Japanese Topsun Blue Back Kabuto #140
 `kabuto-japanese-topsun-blue-back-140` · checked 2026-12-05 · -
@@ -46401,10 +46405,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-27 at $65
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Jolteon #162 Holo
-`jolteon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-162` · checked 2026-12-08 · -
+`jolteon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-162` · checked 2026-12-12 · https://alt.xyz/itm/0e62b10e-78d2-4bba-9014-b73ef98adb60/sold
 
 - **PSA 10**: 7 sales, newest 2026-10-08 at $350
 - **PSA 9**: 10 sales, newest 2026-10-28 at $87
+- **PSA 7**: 1 sale, newest 2026-09-27 at $26
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Espeon #163 Holo
 `espeon-japanese-diamond-pearl-dawn-dash-holo-163` · checked 2026-12-10 · https://alt.xyz/itm/f4b3f259-068a-44ee-a1f8-b5380b8f2a10/sold
