@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 251866 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 252208 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50891,16 +50891,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-03 at $50
 
 ## 2022 Pokémon Lost Origin Giratina V #186/196 Alternate Art
-`giratina-v-lost-origin-alt-art-186` · checked 2026-12-06 · eBay (3-year), Alt, Heritage, Fanatics Collect, Goldin
+`giratina-v-lost-origin-alt-art-186` · checked 2026-12-11 · eBay (3-year), Alt, Heritage, Fanatics Collect, Goldin, https://alt.xyz/itm/ac204398-f049-449b-8aaf-15f8cb0b0ede/sold
 
-- **PSA 10**: 78 sales, newest 2026-12-03 at $2,625
-- **PSA 9**: 36 sales, newest 2026-11-30 at $750
-- **PSA 8**: 1 sale, newest 2026-11-16 at $564
-- **CGC 10**: 1 sale, newest 2026-11-02 at $900
-- **CGC 9**: 1 sale, newest 2026-11-02 at $552
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $492
-- **BGS 9.5**: 1 sale, newest 2026-11-22 at $1,450
-- **BGS 9**: 1 sale, newest 2026-11-16 at $870
+- **PSA 10**: 69 sales, newest 2026-12-09 at $2,640
+- **PSA 9**: 34 sales, newest 2026-12-09 at $810
+- **PSA 8**: 15 sales, newest 2026-12-05 at $630
+- **PSA 7**: 15 sales, newest 2026-11-04 at $521
+- **PSA 6**: 5 sales, newest 2026-08-29 at $500
+- **PSA 5**: 3 sales, newest 2026-12-01 at $447
+- **PSA 4**: 3 sales, newest 2026-06-07 at $450
+- **PSA 3**: 1 sale, newest 2026-09-11 at $350
+- **PSA 1**: 6 sales, newest 2026-11-02 at $750
+- **CGC 10**: 14 sales, newest 2026-12-05 at $1,119
+- **CGC 9.5**: 15 sales, newest 2026-11-12 at $612
+- **CGC 9**: 14 sales, newest 2026-11-30 at $800
+- **CGC 8.5**: 9 sales, newest 2026-12-06 at $700
+- **CGC 8**: 9 sales, newest 2026-11-11 at $627
+- **CGC 7**: 1 sale, newest 2026-06-05 at $671
+- **BGS 10**: 12 sales, newest 2026-11-01 at $3,400
+- **BGS 9.5**: 15 sales, newest 2026-11-22 at $1,450
+- **BGS 9**: 13 sales, newest 2026-11-15 at $870
+- **BGS 8.5**: 8 sales, newest 2026-07-12 at $819
+- **BGS 8**: 4 sales, newest 2026-11-07 at $656
+- **BGS 7.5**: 1 sale, newest 2026-07-23 at $800
+- **BGS Black Label 10**: 2 sales, newest 2026-11-29 at $195,200
+- **CGC 4.5**: 2 sales, newest 2026-11-08 at $347
+- **CGC 6.5**: 1 sale, newest 2026-01-27 at $500
+- **CGC Authentic**: 2 sales, newest 2026-11-22 at $660
+- **CGC Pristine 10**: 13 sales, newest 2026-11-30 at $3,321
+- **PSA 8.5**: 1 sale, newest 2026-04-29 at $640
+- **PSA Authentic**: 1 sale, newest 2026-03-23 at $2,000
+- **SGC 10**: 3 sales, newest 2026-08-09 at $2,100
+- **SGC 9**: 1 sale, newest 2026-06-10 at $105
+- **SGC 9.5**: 2 sales, newest 2026-08-16 at $740
 
 ## 2022 Pokémon Silver Tempest Lugia V #186/195 Alternate Art
 `lugia-v-silver-tempest-alt-art-186` · checked 2026-12-06 · eBay (3-year), Alt (90 days, first page), Fanatics Collect, Heritage archive, Goldin (page 1)
@@ -51022,15 +51045,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-02-05 at $30
 
 ## 2023 Pokémon Crown Zenith Giratina VSTAR #GG69 Galarian Gallery
-`giratina-vstar-crown-zenith-gg69` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay (3-year)
+`giratina-vstar-crown-zenith-gg69` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, eBay (3-year), https://alt.xyz/itm/6d11a8e5-d6c1-489e-ae0a-d3d05f6b049b/sold
 
-- **PSA 10**: 17 sales, newest 2026-12-06 at $410
-- **PSA 9**: 11 sales, newest 2026-12-02 at $240
-- **PSA 6**: 1 sale, newest 2026-11-24 at $210
-- **CGC 10**: 1 sale, newest 2026-11-20 at $285
-- **CGC 9**: 1 sale, newest 2026-07-29 at $234
-- **CGC 8.5**: 1 sale, newest 2026-08-19 at $375
+- **PSA 10**: 16 sales, newest 2026-12-10 at $450
+- **PSA 9**: 16 sales, newest 2026-12-07 at $240
+- **PSA 8**: 16 sales, newest 2026-12-06 at $153
+- **PSA 7**: 5 sales, newest 2026-08-28 at $265
+- **PSA 6**: 3 sales, newest 2026-11-24 at $225
+- **PSA 4**: 4 sales, newest 2026-08-21 at $220
+- **PSA 1**: 1 sale, newest 2026-05-28 at $200
+- **CGC 10**: 16 sales, newest 2026-12-08 at $243
+- **CGC 9.5**: 14 sales, newest 2026-09-13 at $290
+- **CGC 9**: 16 sales, newest 2026-11-30 at $200
+- **CGC 8.5**: 11 sales, newest 2026-12-02 at $260
+- **CGC 8**: 1 sale, newest 2026-03-29 at $198
+- **CGC 7**: 1 sale, newest 2026-08-23 at $222
+- **BGS 10**: 14 sales, newest 2026-10-13 at $1,000
+- **BGS 9.5**: 16 sales, newest 2026-10-22 at $265
+- **BGS 9**: 9 sales, newest 2026-07-23 at $238
+- **BGS 8.5**: 2 sales, newest 2026-07-30 at $335
+- **BGS Black Label 10**: 8 sales, newest 2026-10-09 at $8,155
 - **BGS Pristine 10**: 1 sale, newest 2024-05-17 at $244
+- **CGC 1**: 1 sale, newest 2026-06-07 at $225
+- **CGC 5**: 1 sale, newest 2026-03-22 at $144
+- **CGC 7.5**: 2 sales, newest 2026-11-28 at $180
+- **CGC Authentic**: 3 sales, newest 2026-11-27 at $425
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $630
+- **SGC 10**: 5 sales, newest 2026-07-24 at $550
+- **SGC 9**: 1 sale, newest 2026-03-01 at $156
+- **SGC 9.5**: 2 sales, newest 2026-08-01 at $282
 
 ## 2023 Pokémon Crown Zenith Keldeo #GG07 Galarian Gallery
 `keldeo-crown-zenith-gg07` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
