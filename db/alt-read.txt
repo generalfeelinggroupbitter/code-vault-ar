@@ -6082,3 +6082,5 @@ claydol-great-encounters-reverse-holo-15 | ONEREAD-DONE | 2026-12-12 | replaced 
 clefable-ex-ex-firered-leafgreen-holo-106 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 117 from Alt; pop 38 grades
 clefairy-japanese-vending-series-1-35 | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 53 from Alt; pop 25 grades
 cloyster-ex-firered-leafgreen-reverse-holo-20 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 40 from Alt; pop 24 grades
+cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ONEREAD-DONE | 2026-12-12 | replaced 41 sales of the last 12 months with 38 from Alt; pop 23 grades
+crystal-celebi-skyridge-holo-145 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 129 from Alt; pop 51 grades
