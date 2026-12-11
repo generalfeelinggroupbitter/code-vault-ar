@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 262582 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 262682 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32279,9 +32279,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 7.5**: 1 sale, newest 2025-12-18 at $127
 
 ## 2004 Pokémon EX FireRed & LeafGreen Beedrill #1 Holo
-`beedrill-ex-firered-leafgreen-holo-1` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
+`beedrill-ex-firered-leafgreen-holo-1` · checked 2026-12-12 · Fanatics, eBay, Alt, Goldin, Heritage, https://alt.xyz/itm/6397d7f0-dbca-43c2-96a6-07c6d2d7cff7/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $150
+- **PSA 10**: 10 sales, newest 2026-10-29 at $1,650
+- **PSA 9**: 16 sales, newest 2026-11-26 at $173
+- **PSA 8**: 16 sales, newest 2026-12-09 at $80
+- **PSA 7**: 8 sales, newest 2026-11-15 at $55
+- **PSA 6**: 8 sales, newest 2026-11-01 at $22
+- **PSA 1**: 1 sale, newest 2026-05-31 at $45
+- **CGC 10**: 9 sales, newest 2026-11-07 at $275
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $38
+- **CGC 9**: 2 sales, newest 2026-10-08 at $125
+- **CGC 8.5**: 5 sales, newest 2026-11-08 at $24
+- **CGC 8**: 6 sales, newest 2026-11-22 at $37
+- **CGC 7**: 1 sale, newest 2026-08-09 at $37
+- **CGC 5.5**: 1 sale, newest 2026-08-04 at $21
+- **CGC 6.5**: 2 sales, newest 2026-09-05 at $18
+- **CGC 7.5**: 3 sales, newest 2026-11-29 at $22
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $19
+- **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $990
 
 ## 2004 Pokémon EX FireRed & LeafGreen Blastoise ex #104 Holo
 `blastoise-ex-ex-firered-leafgreen-holo-104` · checked 2026-12-08 · eBay, Fanatics, Alt, Goldin, Heritage
@@ -47323,16 +47339,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 2 sales, newest 2026-09-15 at $31
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf Lv.X 1st Edition Holo
-`azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-08 · -
+`azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-12 · https://alt.xyz/itm/bb679bb6-c47a-49b4-9afb-1c8d534c92af/sold
 
-- **PSA 10**: 19 sales, newest 2026-10-25 at $780
-- **PSA 9**: 17 sales, newest 2026-12-06 at $119
+- **PSA 10**: 16 sales, newest 2026-10-25 at $780
+- **PSA 9**: 15 sales, newest 2026-12-06 at $119
 - **PSA 8**: 10 sales, newest 2026-11-09 at $78
+- **PSA 7**: 2 sales, newest 2026-04-26 at $29
+- **PSA 6**: 1 sale, newest 2026-05-18 at $30
+- **PSA 5**: 2 sales, newest 2026-08-05 at $60
 - **CGC 10**: 2 sales, newest 2026-09-29 at $250
 - **CGC 9.5**: 1 sale, newest 2026-07-13 at $60
 - **CGC 9**: 1 sale, newest 2026-01-20 at $55
-- **CGC 8.5**: 1 sale, newest 2026-03-29 at $25
-- **CGC 8**: 1 sale, newest 2026-01-11 at $14
+- **CGC 8.5**: 2 sales, newest 2026-09-21 at $43
+- **CGC 8**: 2 sales, newest 2026-03-24 at $35
+- **CGC 4**: 2 sales, newest 2026-09-15 at $31
+- **CGC 6.5**: 1 sale, newest 2026-12-06 at $31
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf Lv.X Holo
 `azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-09 · https://alt.xyz/itm/59d553b6-9925-4a1d-95d6-a516e8b8c26b/sold
