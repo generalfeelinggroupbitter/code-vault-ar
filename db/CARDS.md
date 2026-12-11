@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 250478 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 250805 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3435,22 +3435,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-10-29 at $2,812
 
 ## 1996 Pokémon Japanese CoroCoro Comics Promo Ivy Pikachu #025 Glossy
-`ivy-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-07 · -
+`ivy-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-11 · https://alt.xyz/itm/d3b82d11-134c-475e-9f4e-ff1a33dab910/sold
 
-- **PSA 10**: 1 sale, newest 2026-04-03 at $60,000
-- **PSA 9**: 1 sale, newest 2026-01-31 at $22,750
-- **PSA 8**: 3 sales, newest 2026-11-02 at $40,800
-- **PSA 7**: 7 sales, newest 2026-10-26 at $7,930
-- **PSA 6**: 5 sales, newest 2026-09-28 at $3,120
-- **PSA 5**: 6 sales, newest 2026-08-05 at $5,000
-- **PSA 4**: 7 sales, newest 2026-10-22 at $1,175
-- **PSA 3**: 5 sales, newest 2026-11-09 at $1,300
-- **PSA 2**: 3 sales, newest 2026-08-31 at $1,200
-- **PSA 1**: 7 sales, newest 2026-11-29 at $355
-- **CGC 7**: 1 sale, newest 2025-04-28 at $204
-- **CGC 5**: 1 sale, newest 2026-10-12 at $2,452
-- **CGC 7.5**: 1 sale, newest 2026-04-20 at $4,560
-- **PSA 9 (OC)**: 3 sales, newest 2026-11-09 at $78,000
+- **PSA 9**: 1 sale, newest 2026-01-30 at $22,750
+- **PSA 8**: 6 sales, newest 2026-12-06 at $21,600
+- **PSA 7**: 20 sales, newest 2026-12-09 at $4,257
+- **PSA 6**: 15 sales, newest 2026-12-03 at $1,968
+- **PSA 5**: 16 sales, newest 2026-12-03 at $907
+- **PSA 4**: 17 sales, newest 2026-09-24 at $1,650
+- **PSA 3**: 15 sales, newest 2026-09-03 at $2,100
+- **PSA 2**: 16 sales, newest 2026-08-30 at $1,200
+- **PSA 1**: 19 sales, newest 2026-11-07 at $500
+- **CGC 9**: 2 sales, newest 2026-11-15 at $23,400
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $12,416
+- **CGC 7**: 7 sales, newest 2026-11-08 at $1,800
+- **BGS 8.5**: 1 sale, newest 2025-12-31 at $5,000
+- **CGC 1**: 2 sales, newest 2026-09-04 at $1,012
+- **CGC 2.5**: 4 sales, newest 2026-10-19 at $670
+- **CGC 3**: 9 sales, newest 2026-12-01 at $400
+- **CGC 3.5**: 5 sales, newest 2026-10-18 at $810
+- **CGC 4**: 9 sales, newest 2026-10-18 at $792
+- **CGC 4.5**: 8 sales, newest 2026-12-05 at $312
+- **CGC 5**: 14 sales, newest 2026-12-05 at $480
+- **CGC 5.5**: 7 sales, newest 2026-09-20 at $1,851
+- **CGC 6**: 12 sales, newest 2026-11-08 at $2,400
+- **CGC 6.5**: 1 sale, newest 2025-12-31 at $1,000
+- **CGC 7.5**: 4 sales, newest 2026-10-01 at $23,966
+- **CGC Authentic**: 4 sales, newest 2026-07-18 at $1,802
+- **PSA 1.5**: 1 sale, newest 2025-12-23 at $1,000
 
 ## 1996 Pokémon Japanese CoroCoro Comics Promo Jigglypuff #039 Glossy
 `jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-07 · -
@@ -50022,9 +50034,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-10-20 at $25
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Flareon #TG01
-`flareon-brilliant-stars-tg01` · checked 2026-12-06 · Goldin
+`flareon-brilliant-stars-tg01` · checked 2026-12-11 · Goldin, https://alt.xyz/itm/d3a4eff0-5b69-47f0-90dd-cc839a6b2b22/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-08-31 at $222
+- **PSA 10**: 15 sales, newest 2026-12-09 at $630
+- **PSA 9**: 16 sales, newest 2026-12-10 at $35
+- **PSA 8**: 15 sales, newest 2026-11-29 at $15
+- **PSA 7**: 15 sales, newest 2026-10-30 at $12
+- **PSA 6**: 2 sales, newest 2026-04-08 at $7
+- **CGC 10**: 15 sales, newest 2026-12-07 at $70
+- **CGC 9.5**: 16 sales, newest 2026-11-30 at $19
+- **CGC 9**: 16 sales, newest 2026-11-14 at $27
+- **CGC 8.5**: 14 sales, newest 2026-12-09 at $16
+- **CGC 8**: 4 sales, newest 2026-09-30 at $25
+- **CGC 7**: 2 sales, newest 2026-10-07 at $25
+- **BGS 9.5**: 3 sales, newest 2026-05-07 at $70
+- **BGS 9**: 3 sales, newest 2026-11-12 at $31
+- **BGS 8.5**: 1 sale, newest 2026-02-08 at $14
+- **BGS 8**: 1 sale, newest 2026-07-05 at $20
+- **CGC 6**: 2 sales, newest 2026-11-17 at $10
+- **CGC 6.5**: 2 sales, newest 2026-05-27 at $10
+- **CGC 7.5**: 4 sales, newest 2026-10-31 at $23
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $16
+- **CGC Pristine 10**: 13 sales, newest 2026-11-17 at $438
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Mimikyu V #TG16
 `mimikyu-v-brilliant-stars-tg16` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
