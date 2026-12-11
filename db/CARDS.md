@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 235497 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 235613 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35455,11 +35455,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 2 sales, newest 2026-12-03 at $2,820
 
 ## 2005 Pokémon EX Delta Species Vaporeon #18 Holo
-`vaporeon-ex-delta-species-holo-18` · checked 2026-12-06 · eBay
+`vaporeon-ex-delta-species-holo-18` · checked 2026-12-11 · eBay, https://alt.xyz/itm/2a0ef9ac-f075-45de-936d-f90ca395a7c2/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $2,310
-- **PSA 9**: 2 sales, newest 2026-11-23 at $372
-- **PSA 7**: 2 sales, newest 2026-09-10 at $126
+- **PSA 10**: 16 sales, newest 2026-12-03 at $2,340
+- **PSA 9**: 17 sales, newest 2026-12-03 at $454
+- **PSA 8**: 15 sales, newest 2026-12-02 at $243
+- **PSA 7**: 10 sales, newest 2026-11-29 at $227
+- **PSA 6**: 9 sales, newest 2026-10-13 at $240
+- **PSA 5**: 3 sales, newest 2026-10-12 at $125
+- **PSA 4**: 1 sale, newest 2026-06-20 at $170
+- **PSA 3**: 3 sales, newest 2026-10-01 at $39
+- **PSA 2**: 1 sale, newest 2026-09-18 at $120
+- **PSA 1**: 4 sales, newest 2026-11-04 at $136
+- **CGC 10**: 7 sales, newest 2026-11-04 at $1,025
+- **CGC 9.5**: 5 sales, newest 2026-10-11 at $425
+- **CGC 9**: 8 sales, newest 2026-09-30 at $299
+- **CGC 8.5**: 4 sales, newest 2026-11-14 at $231
+- **CGC 8**: 8 sales, newest 2026-11-14 at $250
+- **BGS 9**: 3 sales, newest 2026-09-26 at $1,000
+- **BGS 8.5**: 2 sales, newest 2026-10-04 at $250
+- **CGC 7.5**: 3 sales, newest 2026-11-11 at $153
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $946
 
 ## 2005 Pokémon EX Delta Species Vaporeon #18 Reverse Holo
 `vaporeon-ex-delta-species-reverse-holo-18` · checked 2026-12-06 · eBay
@@ -44236,10 +44252,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-12-11 at $53
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Uxie #519 1st Edition Holo
-`uxie-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-519` · checked 2026-12-08 · -
+`uxie-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-519` · checked 2026-12-11 · https://alt.xyz/itm/03ffb84d-488b-451d-bf6c-5a953cf419e6/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $575
-- **CGC 9**: 1 sale, newest 2026-08-01 at $35
+- **PSA 10**: 3 sales, newest 2026-11-04 at $575
+- **PSA 9**: 3 sales, newest 2026-07-28 at $89
+- **PSA 8**: 2 sales, newest 2026-03-02 at $27
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Ampharos #209 1st Edition Holo
 `ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209` · checked 2026-12-09 · https://alt.xyz/itm/0f4702d1-6456-4a75-89d7-b49e6d82215c/sold
