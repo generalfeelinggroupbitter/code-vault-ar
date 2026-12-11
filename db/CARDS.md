@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 241519 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 241691 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47329,15 +47329,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-29 at $55
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #91 Absol Holo
-`absol-heartgold-soulsilver-triumphant-91-holo` · checked 2026-12-07 · -
+`absol-heartgold-soulsilver-triumphant-91-holo` · checked 2026-12-11 · https://alt.xyz/itm/7894b4f3-511c-4b33-91f8-a1fe3900bc29/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $5,040
-- **PSA 9**: 11 sales, newest 2026-12-05 at $660
-- **PSA 8**: 9 sales, newest 2026-12-06 at $405
-- **CGC 10**: 1 sale, newest 2026-11-19 at $1,321
-- **CGC 8.5**: 2 sales, newest 2026-11-13 at $450
-- **CGC 8**: 1 sale, newest 2026-11-11 at $300
-- **BGS 9**: 1 sale, newest 2026-11-24 at $820
+- **PSA 10**: 14 sales, newest 2026-11-29 at $5,040
+- **PSA 9**: 14 sales, newest 2026-12-05 at $660
+- **PSA 8**: 14 sales, newest 2026-12-06 at $405
+- **PSA 7**: 14 sales, newest 2026-11-28 at $269
+- **PSA 6**: 15 sales, newest 2026-10-29 at $213
+- **PSA 5**: 1 sale, newest 2026-01-22 at $36
+- **PSA 4**: 1 sale, newest 2026-01-27 at $36
+- **PSA 3**: 1 sale, newest 2026-01-21 at $28
+- **PSA 1**: 2 sales, newest 2026-08-18 at $270
+- **CGC 10**: 12 sales, newest 2026-11-19 at $1,321
+- **CGC 9.5**: 3 sales, newest 2026-08-28 at $650
+- **CGC 9**: 16 sales, newest 2026-10-30 at $486
+- **CGC 8.5**: 8 sales, newest 2026-11-13 at $450
+- **CGC 8**: 4 sales, newest 2026-11-11 at $300
+- **BGS 9.5**: 3 sales, newest 2026-09-30 at $1,250
+- **BGS 9**: 6 sales, newest 2026-11-24 at $820
+- **BGS 8.5**: 2 sales, newest 2026-08-20 at $325
+- **CGC Authentic**: 3 sales, newest 2026-07-05 at $174
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #92 Celebi Holo
 `celebi-heartgold-soulsilver-triumphant-92-holo` · checked 2026-12-07 · -
@@ -51230,9 +51241,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-01-27 at $850
 
 ## 2024 Pokémon Temporal Forces Gouging Fire ex #204 Special Illustration Rare
-`gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-07 · -
+`gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-11 · https://alt.xyz/itm/c94390bf-8e10-4f8f-b24f-39d37f0de328/sold
 
-- **PSA 10**: 38 sales, newest 2026-12-04 at $130
+- **PSA 10**: 39 sales, newest 2026-12-07 at $140
+- **PSA 9**: 16 sales, newest 2026-12-01 at $50
+- **PSA 8**: 14 sales, newest 2026-10-31 at $31
+- **PSA 4**: 1 sale, newest 2026-02-07 at $18
+- **CGC 10**: 15 sales, newest 2026-11-26 at $52
+- **CGC 9.5**: 5 sales, newest 2026-11-21 at $35
+- **CGC 9**: 7 sales, newest 2026-09-06 at $36
+- **CGC 8**: 1 sale, newest 2026-02-08 at $22
+- **BGS 10**: 1 sale, newest 2026-01-06 at $250
+- **BGS 9.5**: 1 sale, newest 2026-06-04 at $125
+- **BGS 9**: 4 sales, newest 2026-08-28 at $60
+- **CGC Pristine 10**: 4 sales, newest 2026-08-16 at $115
 
 ## 2024 Pokémon Temporal Forces Iron Crown ex #206 Special Illustration Rare
 `iron-crown-ex-temporal-forces-special-illustration-rare-206` · checked 2026-12-07 · -
