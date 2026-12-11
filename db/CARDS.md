@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 252794 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 252899 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19592,9 +19592,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-08 at $1,999
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Kingler #111 Holo 1st Edition
-`kingler-japanese-base-expansion-pack-1st-edition-holo-111` · checked 2026-12-04 · Fanatics Collect
+`kingler-japanese-base-expansion-pack-1st-edition-holo-111` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/cc4ce0f8-9c04-4505-b526-432b9618104a/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-23 at $162
+- **BGS 8.5**: 1 sale, newest 2026-10-11 at $24
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Machamp #121 Holo 1st Edition
 `machamp-japanese-base-expansion-pack-1st-edition-holo-121` · checked 2026-12-04 · Fanatics Collect
@@ -51144,9 +51144,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-08-01 at $282
 
 ## 2023 Pokémon Crown Zenith Keldeo #GG07 Galarian Gallery
-`keldeo-crown-zenith-gg07` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`keldeo-crown-zenith-gg07` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/feb16b98-a614-4d87-a2a0-8669d54861e1/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-19 at $80
+- **PSA 10**: 14 sales, newest 2026-12-07 at $250
+- **PSA 9**: 13 sales, newest 2026-12-05 at $50
+- **PSA 8**: 16 sales, newest 2026-12-02 at $38
+- **PSA 7**: 2 sales, newest 2026-06-04 at $21
+- **PSA 6**: 1 sale, newest 2026-01-11 at $11
+- **CGC 10**: 15 sales, newest 2026-11-16 at $52
+- **CGC 9.5**: 13 sales, newest 2026-09-20 at $14
+- **CGC 9**: 16 sales, newest 2026-11-18 at $35
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $12
+- **CGC 8**: 1 sale, newest 2026-06-20 at $18
+- **BGS 9.5**: 1 sale, newest 2026-03-19 at $16
+- **CGC 5.5**: 1 sale, newest 2026-06-07 at $10
+- **CGC Authentic**: 3 sales, newest 2026-11-22 at $13
+- **CGC Pristine 10**: 7 sales, newest 2026-11-01 at $199
+- **PSA 8.5**: 1 sale, newest 2026-10-29 at $30
 
 ## 2023 Pokémon Crown Zenith Lapras #GG05 Galarian Gallery
 `lapras-crown-zenith-gg05` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage

@@ -5549,3 +5549,5 @@ ho-oh-pop-series-5-holo-1 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the
 horsea-of-the-seafoam-islands-japanese-vending-series-3-4 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 6 from Alt; pop 12 grades
 imakunis-corner-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 62 from Alt; pop 27 grades
 kanazawa-pikachu-swsh-promo-center-144 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 153 from Alt; pop 37 grades
+keldeo-crown-zenith-gg07 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 106 from Alt; pop 28 grades
+kingler-japanese-base-expansion-pack-1st-edition-holo-111 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 1 from Alt; pop 2 grades
