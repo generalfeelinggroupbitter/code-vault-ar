@@ -24,7 +24,7 @@
     const stack = [fiberRoot(doc)]; while (stack.length) { const f = stack.pop(); if (!f) continue; scan(f.memoizedProps, 0); let s = f.memoizedState, i = 0; while (s && i < 30) { scan(s.memoizedState, 0); s = s.next; i++; } if (f.child) stack.push(f.child); if (f.sibling) stack.push(f.sibling); } };
   // 9 Dec 01:15: matching rebuilt so every set can be read (e-series H numbers, Gold Star, promos, SAR, Lv.X, Japanese sets...).
   // A result matches when it has the card's number, its edition/variant flags, and EVERY meaningful word of the card id (Pokemon name and set words).
-  const OPT = new Set(["holo", "reverse", "unlimited", "1st", "edition", "japanese", "the", "of", "s", "d", "f", "m", "series", "rare", "illustration", "sar", "ar", "ur", "sr", "chr", "rr", "art", "alt", "special", "secret", "hyper", "ultra", "full", "back", "no", "rarity", "shadowless", "glossy", "center", "wizards", "and", "from", "on", "symbol", "test", "print", "version", "foil", "nonholo", "non", "card", "cosmos", "swirl", "regular", "diamond", "pearl", "ssr"]);   // 11 Dec: Alt never writes "SSR" (Shiny Star V Charizard V #307)
+  const OPT = new Set(["holo", "reverse", "unlimited", "1st", "edition", "japanese", "the", "of", "s", "d", "f", "m", "series", "rare", "illustration", "sar", "ar", "ur", "sr", "chr", "rr", "art", "alt", "special", "secret", "hyper", "ultra", "full", "jp", "sp", "back", "no", "rarity", "shadowless", "glossy", "center", "wizards", "and", "from", "on", "symbol", "test", "print", "version", "foil", "nonholo", "non", "card", "cosmos", "swirl", "regular", "diamond", "pearl", "ssr"]);   // 11 Dec: Alt never writes "SSR" (Shiny Star V Charizard V #307)
   // 9 Dec 11:00 (owner): THE TRANSLATION LIST. Where Alt names a set differently from us, the set's words are swapped for what Alt calls it.
   // Checked in the browser against Alt's own search results for the 139 biggest sets still to read.
   const SETMAP = [
@@ -40,20 +40,40 @@
     [/ho-oh/, ["ho", "oh"], /\bho ?oh\b/],                 // Alt: "Hooh Legend #111"
     [/top-half|bottom-half/, ["top", "bottom", "half"], null], // Alt leaves the half off; the number tells them apart (111 top, 112 bottom)
     [/ivy-pikachu/, ["ivy"], null],                          // Alt: "Corocoro Comics Promo Japanese Glossy Pikachu #25" (Ivy Pikachu)
+    // 12 Dec 01:10 (owner: "stop the miners and correct all the names"): from the 325-card fail list
+    [/firered-leafgreen/, ["firered", "leafgreen"], /\bfire ?red (and |& )?leaf ?green\b/],   // Alt: "Ex Fire Red and Leaf Green", "Firered & Leafgreen"
+    [/double-rare|gold-hyper-rare/, ["double", "gold"], null],  // Alt: "Obsidian Flames Charizard Ex #125" / "Hyper Rare Charizard Ex #228"
+    [/japanese-dp-/, ["dp"], null],                          // Alt: "Shining Darkness Japanese 1st Edition Holo Charizard #006"
+    [/^crystal-.*-(skyridge|aquapolis)-/, ["crystal"], null], // Alt: "Skyridge Holo Crobat #147" (the Crystal card; the number tells it apart)
+    [/^ditto-[a-z]+-ex-delta-species/, [], null],            // handled in want(): Alt often leaves the second Pokemon off ("Reverse Holo Ditto #36")
+    [/^dark-.*-japanese-rocket-/, ["dark"], null],           // Alt: "Team Rocket Japanese Raticate #20" (Dark Raticate)
+    [/leaders-stadium/, ["leaders", "stadium"], /\b(gym|leaders stadium)\b/],   // Alt: "1998 Pokemon Gym Japanese Holo Erika's Clefable #036"
+    [/topsun-green-back/, ["topsun", "green", "back"], /\b(topsun green|green backs?)\b/],   // Alt: "Original Series Japanese (Green Back) 2nd Print"
+    [/terastal-festival/, ["festival"], /\bterastal fest/], // Alt: "Terastal Fest Ex Japanese"
+    [/^steves-/, ["steves"], /\bstevens?\b/],              // Alt: "Steven's Beldum"
+    [/japanese-base-expansion-pack/, ["base", "expansion", "pack"], /\b(expedition|base expansion pack)\b/],   // Alt: "Expedition Japanese 1st Edition"
+    [/eevee-heroes/, ["eevee", "promo"], /\bheroes\b/],
+    [/^steves-.*sv-black-star-promo/, ["sv"], null],          // Alt: "2025 Pokemon Black Star Promos Steven Rival Battle Deck Steven's Beldum #207"             // Alt: "Japanese Heroes Eeveelution Set Espeon Vmax"
+    [/^giveaway-/, ["giveaway"], null],                      // Alt: "Legend Promo Pokemon Center Shopping Pikachu #079"
+    [/hgss-campaign/, ["hgss", "campaign"], /\bheartgold and soulsilver\b/],   // Alt: "Legend Promos Heartgold and Soulsilver ... #008LP"
+    [/texture-error/, ["error"], /\btexture\b/],           // Alt: "Ultra Rare Incorrect Texture N's Zoroark Ex #131"
+    [/cracked-ice/, ["cracked", "ice"], null],               // Alt: "Ex Hidden Legends Holo Regirock Ex #98"
   ];
-  const JP_ONLY = /\b(topsun|top sun|carddass|vending|quick starters?|coro ?coro|neo [1-4]|awakening legends|crossing the ruins|to a new world|darkness and to light)\b/;   // Alt leaves "Japanese" off these
+  const JP_ONLY = /\b(topsun|top sun|carddass|vending|quick starters?|coro ?coro|neo [1-4]|awakening legends|crossing the ruins|to a new world|darkness and to light|legend promos?)\b/;   // Alt leaves "Japanese" off these
   const want = (id, nm = "") => { const t = id.toLowerCase().split("-"); const nums = t.filter((x) => /^h?\d+$/.test(x)); const num = nums.length ? nums[nums.length - 1].replace(/^(h?)0*(\d)/, "$1$2") : undefined;
     let words = t.filter((x) => !/^h?\d+$/.test(x) && !OPT.has(x) && x.length > 1); const sets = [];
     for (const [re, drop, alt] of SETMAP) if (re.test(id)) { words = words.filter((w) => !drop.includes(w)); if (alt) sets.push(alt); }
+    const vend = /vending-series-\d+$/.test(id);   // 12 Dec: "vending-series-3" is the series, not the card number
+    const dit = id.match(/^ditto-([a-z]+)-ex-delta-species/); if (dit) words = words.filter((w) => w !== dit[1]);
     const ser = id.match(/pop-series-(\d+)/); if (ser) sets.push(new RegExp("\\bseries " + ser[1] + "\\b"));   // POP Series 7 is not Series 8
-    return { num, words, sets, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese|corocoro/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
+    return { num: vend ? undefined : num, words, sets, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese|corocoro|-jp$|-jp-/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
   const ALIAS = { base: /\b(base|game|basic|expansion pack)\b/, set: /\b(set|game|basic|expansion pack)\b/, rocket: /\brocket/, team: /\b(team|rocket)/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, pop: /\b(pop|organized play)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
-  const matches = (name, card, wn) => { const n = " " + name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['\u2019]/g, "").replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/[^a-z0-9#]+/g, " ") + " ";
+  const matches = (name, card, wn) => { const n = " " + name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['\u2019]/g, "").replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/([a-z])japanese\b/g, "$1 japanese").replace(/[^a-z0-9#]+/g, " ") + " ";
     if (wn.num && /#/.test(n) && !/#nonum\b/.test(n)) {   // 15:55: Alt writes "#NoNum" for cards it has no number for
- const m = wn.num.match(/^(h?)(\d+)$/); if (!new RegExp("#" + m[1] + "0*" + m[2] + "[a-z]*\\b").test(n)) return false; }
+ const m = wn.num.match(/^(h?)(\d+)$/); if (!new RegExp("#" + (/promo/.test(card.id) ? "[a-z]*" : "") + m[1] + "0*" + m[2] + "[a-z]*\\b").test(n)) return false; }
     for (const w of wn.words) { const re = ALIAS[w] || new RegExp("\\b" + w + "s?\\b"); if (!re.test(n)) return false; }
     for (const re of wn.sets || []) if (!re.test(n)) return false;
-    if (wn.first !== /1st edition/.test(n)) return false;
+    if (wn.first !== /1st edition/.test(n) && !/vs-series/.test(card.id)) return false;   // 12 Dec: Japanese VS was only ever 1st Edition
     if (wn.shadowless !== /shadowless/.test(n)) return false;
     if (wn.japanese !== /japanese/.test(n) && !(wn.japanese && JP_ONLY.test(n))) return false;
     if (wn.norarity !== /no rarity/.test(n)) return false;
@@ -61,8 +81,8 @@
     if (wn.holo && !wn.reverse && !wn.japanese && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos|legend)\b/.test(n)) return false;
     const id = card.id.toLowerCase();
     for (const w of ["italian", "german", "french", "spanish", "portuguese", "korean", "chinese", "dutch", "polish", "grey stamp", "gray stamp", "thin stamp", "error", "no symbol", "staff", "prerelease", "w stamp", "promo", "base set 2", "legendary collection", "1st edition r", "holo r "])
-      if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-")) && !(w === "promo" && /southern-islands|corocoro|vending|topsun/.test(id))) return false;
-    if (/ r #/.test(n) && !/-r-/.test(id)) return false;
+      if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-")) && !(w === "promo" && /southern-islands|corocoro|vending|topsun|-sp-|get-challenge/.test(id))) return false;
+    if (/ r #/.test(n) && !/-r-/.test(id) && !/vs-series/.test(id)) return false;
     if (/base-set-2/.test(id) && !/base set 2|base 2/.test(n)) return false;
     return true; };
   // 9 Dec 13:10 (owner: "a final fix"): the reading frame can break (the 12:49 shift waited 15+ min while Alt answered this same

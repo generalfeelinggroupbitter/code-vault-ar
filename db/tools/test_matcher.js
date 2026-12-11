@@ -3,6 +3,20 @@ try { new (require("vm").Script)("(async () => {\n" + require("fs").readFileSync
 let src = require("fs").readFileSync("db/tools/alt_machine.js", "utf8"); src = src.slice(src.indexOf("  // 9 Dec 01:15"), src.indexOf("  let frame"));
 eval(src.replace(/^\s*const /gm, "var "));
 const T = [
+ ["charizard-ex-ex-firered-leafgreen-holo-105","2004 Pokemon Ex Fire Red and Leaf Green Holo Charizard Ex #105",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["charizard-ex-ex-firered-leafgreen-holo-105","2004 Pokemon Ex Fire Red and Leaf Green Holo Charizard Ex #106",0],   // 12 Dec 01:10: owner "correct all the names"
+ ["crystal-crobat-skyridge-holo-147","2003 Pokemon Skyridge Holo Crobat #147",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["ditto-bulbasaur-ex-delta-species-reverse-holo-36","2005 Pokemon Ex Delta Species Reverse Holo Ditto #36",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["ditto-bulbasaur-ex-delta-species-reverse-holo-36","2005 Pokemon Ex Delta Species Holo Ditto #36",0],   // 12 Dec 01:10: owner "correct all the names"
+ ["rocket-s-entei-japanese-vs-series-holo-95","2001 Pokemon Vs Japanese 1st Edition Holo Rocket's Entei #095",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["infernape-lv-x-diamond-pearl-black-star-promo-10","2007 Pokemon Diamond and Pearl Black Star Promo Holo Infernape Lv X #DP10",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["infernape-lv-x-diamond-pearl-black-star-promo-10","2007 Pokemon Diamond and Pearl Black Star Promo Holo Infernape Lv X #DP11",0],   // 12 Dec 01:10: owner "correct all the names"
+ ["the-last-cave-cerulean-japanese-vending-series-3","1998 Pokemon Vending Series 3 Japanese the Last Cave Cerulean #5",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["lugia-v-sp-324-get-challenge-jp","2022 Pokemon Promo Lugia Get Challenge Japanese Lugia V #324/S-P",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["steves-beldum-sv-black-star-promo-207-holo","2025 Pokemon Black Star Promos Steven Rival Battle Deck Steven's Beldum #207",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p","2021 Pokemon Sword and Shield Japanese Heroes Eeveelution Set Espeon Vmax #189",1],   // 12 Dec 01:10: owner "correct all the names"
+ ["mew-japanese-base-expansion-pack-1st-edition-87","2001 Pokemon Expedition Japanese Holo Mew #87",0],   // 12 Dec 01:10: owner "correct all the names"
+ ["blaziken-ex-holon-phantoms-reverse-holo-20","2006 Pokemon Ex Holon Phantoms Holo Blaziken #20",0],   // 12 Dec 01:10: owner "correct all the names"
  ["charizard-v-japanese-shiny-star-v-ssr-307","2020 Pokemon Sword and Shield Shiny Star V Japanese Charizard V #307",1],   // 11 Dec: name-test clean-up
  ["ho-oh-legend-heartgold-soulsilver-111-top-half-holo","2010 Pokemon Heartgold Soulsilver Hooh Legend #111",1],
  ["ho-oh-legend-heartgold-soulsilver-111-top-half-holo","2010 Heartgold & Soulsilver Spanish Top Half Ho-Oh Legend #111",0],
