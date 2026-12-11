@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 257654 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 257917 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48779,9 +48779,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Authentic**: 1 sale, newest 2026-06-20 at $3,850
 
 ## 2016 Pokémon Japanese XY Promo Center Skytree Cracked Ice Holo Rayquaza #232
-`skytree-cracked-ice-rayquaza-promo-center-232` · checked 2026-12-07 · -
+`skytree-cracked-ice-rayquaza-promo-center-232` · checked 2026-12-11 · https://alt.xyz/itm/7475da9e-eb7c-4b93-95c0-df66d9c1faa8/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $2,800
+- **PSA 10**: 14 sales, newest 2026-12-08 at $1,750
+- **PSA 9**: 16 sales, newest 2026-12-08 at $684
+- **PSA 8**: 14 sales, newest 2026-12-06 at $370
+- **PSA 7**: 5 sales, newest 2026-11-11 at $451
+- **PSA 6**: 8 sales, newest 2026-11-27 at $370
+- **PSA 5**: 4 sales, newest 2026-12-04 at $340
+- **PSA 4**: 1 sale, newest 2026-10-04 at $153
+- **PSA 1**: 3 sales, newest 2026-08-16 at $405
+- **CGC 10**: 5 sales, newest 2026-10-26 at $1,700
+- **CGC 9**: 4 sales, newest 2026-11-08 at $410
+- **CGC 8**: 1 sale, newest 2026-10-25 at $528
+- **CGC 6.5**: 2 sales, newest 2026-03-25 at $262
+- **CGC Pristine 10**: 3 sales, newest 2026-10-07 at $3,750
 
 ## 2017 Pokémon Japanese SM Promo Center Tohoku Reopening Tohoku's Pikachu #88
 `tohoku-reopening-pikachu-promo-center-88` · checked 2026-12-07 · -
@@ -49359,9 +49371,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-30 at $70
 
 ## 2019 Pokémon Japanese S-P Promo Center Shibuya Opening Shibuya's Pikachu #002 Holo
-`shibuya-pikachu-promo-center-2` · checked 2026-12-07 · -
+`shibuya-pikachu-promo-center-2` · checked 2026-12-11 · https://alt.xyz/itm/88a0210b-b905-4d7f-95c2-43de714b849e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-28 at $750
+- **PSA 10**: 16 sales, newest 2026-12-10 at $860
+- **PSA 9**: 16 sales, newest 2026-12-10 at $158
+- **PSA 8**: 15 sales, newest 2026-12-10 at $111
+- **PSA 7**: 15 sales, newest 2026-11-08 at $89
+- **PSA 6**: 13 sales, newest 2026-12-08 at $86
+- **PSA 5**: 5 sales, newest 2026-11-18 at $53
+- **PSA 4**: 7 sales, newest 2026-10-04 at $120
+- **PSA 3**: 2 sales, newest 2026-12-08 at $69
+- **PSA 2**: 3 sales, newest 2026-10-11 at $81
+- **PSA 1**: 16 sales, newest 2026-12-07 at $100
+- **CGC 10**: 14 sales, newest 2026-12-10 at $210
+- **CGC 9.5**: 7 sales, newest 2026-11-15 at $138
+- **CGC 9**: 15 sales, newest 2026-11-30 at $210
+- **CGC 8.5**: 3 sales, newest 2026-08-03 at $154
+- **CGC 8**: 10 sales, newest 2026-11-15 at $87
+- **CGC 7**: 4 sales, newest 2026-11-26 at $100
+- **BGS 9.5**: 4 sales, newest 2026-11-07 at $450
+- **BGS 9**: 5 sales, newest 2026-10-09 at $296
+- **BGS 8.5**: 1 sale, newest 2026-03-28 at $110
+- **BGS 6**: 1 sale, newest 2026-10-27 at $130
+- **CGC 4.5**: 1 sale, newest 2026-06-21 at $80
+- **CGC 5.5**: 2 sales, newest 2026-10-15 at $60
+- **CGC 7.5**: 3 sales, newest 2026-11-15 at $65
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $138
+- **CGC Pristine 10**: 5 sales, newest 2026-09-19 at $677
 
 ## 2019 Pokémon Japanese SM Promo Center Osaka DX Pretend Comedian Pikachu #407
 `osaka-dx-pretend-comedian-pikachu-promo-center-407` · checked 2026-12-11 · https://alt.xyz/itm/cabff90a-288f-4433-af70-e521cac32ced/sold

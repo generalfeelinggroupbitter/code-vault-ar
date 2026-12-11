@@ -5650,3 +5650,5 @@ rhyperior-lv-x-japanese-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-11
 sabrina-s-alakazam-japanese-yamabuki-city-gym-deck-65-holo | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 38 from Alt; pop 26 grades
 salamence-lv-x-platinum-arceus-98-holo | ONEREAD-DONE | 2026-12-11 | replaced 95 sales of the last 12 months with 114 from Alt; pop 36 grades
 sapporo-pikachu-sm-promo-center-5 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 60 from Alt; pop 29 grades
+shibuya-pikachu-promo-center-2 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 185 from Alt; pop 42 grades
+skytree-cracked-ice-rayquaza-promo-center-232 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 80 from Alt; pop 34 grades
