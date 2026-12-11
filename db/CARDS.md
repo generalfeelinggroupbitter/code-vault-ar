@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238618 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238746 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -42201,15 +42201,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-03 at $540
 
 ## 2006 Pokémon EX Legend Maker Wailord #14 Holo
-`wailord-ex-legend-maker-holo-14` · checked 2026-12-06 · eBay
+`wailord-ex-legend-maker-holo-14` · checked 2026-12-11 · eBay, https://alt.xyz/itm/6de21a44-517e-49a8-8a1e-340da4c61820/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-23 at $125
+- **PSA 10**: 5 sales, newest 2026-11-10 at $6,600
+- **PSA 9**: 15 sales, newest 2026-11-04 at $495
+- **PSA 8**: 16 sales, newest 2026-11-22 at $103
+- **PSA 7**: 6 sales, newest 2026-10-08 at $65
+- **PSA 6**: 4 sales, newest 2026-10-08 at $60
+- **PSA 1**: 2 sales, newest 2026-11-20 at $57
+- **CGC 10**: 2 sales, newest 2026-09-04 at $280
+- **CGC 9.5**: 2 sales, newest 2026-03-25 at $75
+- **CGC 9**: 12 sales, newest 2026-10-11 at $103
+- **CGC 8.5**: 3 sales, newest 2026-11-20 at $140
+- **CGC 8**: 1 sale, newest 2026-07-09 at $59
+- **BGS 9**: 1 sale, newest 2026-01-08 at $56
+- **CGC 5.5**: 2 sales, newest 2026-12-06 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $3,000
 
 ## 2006 Pokémon EX Legend Maker Wailord #14 Reverse Holo
-`wailord-ex-legend-maker-reverse-holo-14` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`wailord-ex-legend-maker-reverse-holo-14` · checked 2026-12-11 · eBay, Fanatics, Heritage, https://alt.xyz/itm/9fadadd5-6903-4f48-8080-da7e3df554f5/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-27 at $1,800
-- **PSA 6**: 1 sale, newest 2026-11-22 at $138
+- **PSA 10**: 4 sales, newest 2026-10-22 at $20,400
+- **PSA 9**: 17 sales, newest 2026-11-22 at $1,350
+- **PSA 8**: 11 sales, newest 2026-12-04 at $238
+- **PSA 7**: 10 sales, newest 2026-08-15 at $130
+- **PSA 6**: 2 sales, newest 2026-11-22 at $138
+- **PSA 1**: 4 sales, newest 2026-11-26 at $134
+- **CGC 10**: 4 sales, newest 2026-06-21 at $900
+- **CGC 9**: 2 sales, newest 2026-12-06 at $180
+- **CGC 8.5**: 2 sales, newest 2026-10-30 at $365
+- **BGS 9.5**: 2 sales, newest 2026-11-08 at $869
+- **BGS 9**: 1 sale, newest 2026-11-04 at $915
+- **BGS Authentic**: 1 sale, newest 2026-08-26 at $26
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $52
 
 ## 2006 Pokémon EX Legend Maker Walrein ex #89 Holo
 `walrein-ex-ex-legend-maker-holo-89` · checked 2026-12-06 · eBay, Fanatics, Heritage
