@@ -5375,3 +5375,18 @@ darkrai-majestic-dawn-holo-3 | ONEREAD-DONE | 2026-12-11 | replaced 26 sales of 
 garchomp-mysterious-treasures-9-holo | ONEREAD-DONE | 2026-12-11 | replaced 96 sales of the last 12 months with 74 from Alt; pop 28 grades
 aerodactyl-v-japanese-lost-abyss-alt-art-106 | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 86 from Alt; pop 28 grades
 alolan-exeggutor-ex-sar-japanese-paradise-dragona-89 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 65 from Alt; pop 22 grades
+weepinbell-ex-firered-leafgreen-reverse-holo-51 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Reverse Holo Weepinbell #51
+weezing-ex-delta-species-reverse-holo-33 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+weezing-japanese-vending-series-3-110 | MACHINE-FAIL | 2026-12-11 | no sales on https://alt.xyz/itm/5d68ee14-5f92-4c64-bf31-6b6f4899f42c/sold
+wigglytuff-ex-ex-hidden-legends-holo-101 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+wooper-ex-unseen-forces-reverse-holo-79 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+wooper-japanese-the-town-on-no-map-1st-edition-27 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 1990 Skybox Michael Jordan #41 / 1988 Fleer All-Star Michael Jordan #120 / 1991 Upper Deck Award Winner Hologram Michael Jordan #AW4
+xatu-japanese-mysterious-mountains-1st-edition-holo-47 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2002 Pokemon Mysterious Mountains Unlimited Japanese Xatu #47
+zapdos-ex-ex-firered-leafgreen-holo-116 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Zapdos Ex #116
+zapdos-japanese-topsun-green-back-145 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+charizard-ex-fa-shiny-japanese-shiny-treasure-331 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+garchomp-ex-sar-japanese-raging-surf-85 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+blastoise-pop-series-3-holo-1 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+charizard-v-japanese-shiny-star-v-ssr-307 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2020 Pokemon Sword and Shield Shiny Star V Japanese Charizard V #307
+combusken-pop-series-4-holo-6 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+gallade-4-lv-x-japanese-half-deck-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
