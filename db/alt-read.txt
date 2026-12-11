@@ -5491,3 +5491,5 @@ cool-porygon-wizards-black-star-promo-15-holo | ONEREAD-DONE | 2026-12-11 | repl
 >>>>>>> 9c4fe684 (Full check 2026-12-11 18:15: 2 cards (machine, pop))
 cubone-japanese-base-expansion-pack-1st-edition-23 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 26 from Alt; pop 15 grades
 cyndaquil-japanese-hgss-campaign-promo-holo-6 | ONEREAD-DONE | 2026-12-11 | replaced 61 sales of the last 12 months with 21 from Alt; pop 11 grades
+cynthias-garchomp-ex-destined-rivals-special-illustration-rare-232 | ONEREAD-DONE | 2026-12-11 | replaced 53 sales of the last 12 months with 208 from Alt; pop 35 grades
+darkrai-vstar-crown-zenith-gg50 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 157 from Alt; pop 32 grades

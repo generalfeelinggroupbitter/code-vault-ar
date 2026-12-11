@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 248210 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 248520 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50641,10 +50641,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 5 sales, newest 2026-09-22 at $150
 
 ## 2023 Pokémon Crown Zenith Darkrai VSTAR #GG50 Galarian Gallery
-`darkrai-vstar-crown-zenith-gg50` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`darkrai-vstar-crown-zenith-gg50` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/a2d1616d-7902-4b92-9c41-9e7a2d28c6d1/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-19 at $70
-- **CGC 9**: 1 sale, newest 2026-11-19 at $70
+- **PSA 10**: 15 sales, newest 2026-12-08 at $205
+- **PSA 9**: 15 sales, newest 2026-12-09 at $70
+- **PSA 8**: 16 sales, newest 2026-12-08 at $70
+- **PSA 7**: 2 sales, newest 2026-07-26 at $41
+- **PSA 6**: 1 sale, newest 2026-02-13 at $35
+- **PSA 5**: 1 sale, newest 2026-09-07 at $35
+- **CGC 10**: 15 sales, newest 2026-12-08 at $103
+- **CGC 9.5**: 14 sales, newest 2026-11-24 at $75
+- **CGC 9**: 16 sales, newest 2026-12-05 at $85
+- **CGC 8.5**: 9 sales, newest 2026-11-08 at $52
+- **CGC 8**: 4 sales, newest 2026-10-10 at $100
+- **BGS 10**: 4 sales, newest 2026-07-31 at $485
+- **BGS 9.5**: 7 sales, newest 2026-09-09 at $104
+- **BGS 9**: 7 sales, newest 2026-10-11 at $67
+- **BGS 8.5**: 2 sales, newest 2026-07-21 at $90
+- **BGS 8**: 1 sale, newest 2026-04-08 at $60
+- **CGC 5.5**: 1 sale, newest 2026-04-05 at $29
+- **CGC 6.5**: 2 sales, newest 2026-11-11 at $41
+- **CGC 7.5**: 1 sale, newest 2026-04-24 at $47
+- **CGC Pristine 10**: 16 sales, newest 2026-11-28 at $188
+- **SGC 10**: 4 sales, newest 2026-10-06 at $103
+- **SGC 8**: 1 sale, newest 2026-05-22 at $49
+- **SGC 9.5**: 3 sales, newest 2026-09-07 at $85
 
 ## 2023 Pokémon Crown Zenith Deoxys VMAX #GG45 Galarian Gallery
 `deoxys-vmax-crown-zenith-gg45` · checked 2026-12-06 · Goldin, Heritage
@@ -52357,12 +52378,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $40
 
 ## 2025 Pokémon Destined Rivals Cynthia's Garchomp ex #232 Special Illustration Rare
-`cynthias-garchomp-ex-destined-rivals-special-illustration-rare-232` · checked 2026-12-07 · -
+`cynthias-garchomp-ex-destined-rivals-special-illustration-rare-232` · checked 2026-12-11 · https://alt.xyz/itm/1946f2fd-68bc-4ffa-873c-79bd2ffd1d4f/sold
 
-- **PSA 10**: 68 sales, newest 2026-12-06 at $305
-- **PSA 9**: 20 sales, newest 2026-12-06 at $140
-- **CGC 10**: 2 sales, newest 2026-12-04 at $206
-- **CGC 9**: 1 sale, newest 2026-11-30 at $115
+- **PSA 10**: 54 sales, newest 2026-12-09 at $338
+- **PSA 9**: 16 sales, newest 2026-12-09 at $160
+- **PSA 8**: 16 sales, newest 2026-12-05 at $155
+- **PSA 7**: 15 sales, newest 2026-10-22 at $148
+- **PSA 6**: 5 sales, newest 2026-12-01 at $113
+- **CGC 10**: 16 sales, newest 2026-12-06 at $164
+- **CGC 9.5**: 16 sales, newest 2026-11-11 at $126
+- **CGC 9**: 16 sales, newest 2026-11-29 at $115
+- **CGC 8.5**: 10 sales, newest 2026-10-18 at $136
+- **CGC 8**: 7 sales, newest 2026-11-11 at $108
+- **CGC 7**: 2 sales, newest 2026-04-26 at $150
+- **BGS 10**: 15 sales, newest 2026-12-08 at $450
+- **BGS 9.5**: 15 sales, newest 2026-11-14 at $240
+- **BGS 9**: 15 sales, newest 2026-11-15 at $105
+- **BGS 8.5**: 1 sale, newest 2026-05-22 at $180
+- **BGS Black Label 10**: 6 sales, newest 2026-10-05 at $9,500
+- **CGC 6**: 1 sale, newest 2026-04-12 at $144
+- **CGC Authentic**: 3 sales, newest 2026-11-15 at $162
+- **CGC Pristine 10**: 16 sales, newest 2026-11-15 at $348
+- **TAG**: 1 sale, newest 2026-04-09 at $180
 
 ## 2025 Pokémon Destined Rivals Ethan's Adventure #236 Special Illustration Rare
 `ethans-adventure-destined-rivals-special-illustration-rare-236` · checked 2026-12-07 · -
