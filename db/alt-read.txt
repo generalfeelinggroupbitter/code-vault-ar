@@ -5475,3 +5475,5 @@ charizard-ex-scarlet-violet-151-special-illustration-rare-199 | ONEREAD-DONE | 2
 charizard-japanese-base-expansion-pack-1st-edition-holo-103 | ONEREAD-DONE | 2026-12-11 | replaced 36 sales of the last 12 months with 95 from Alt; pop 39 grades
 charizard-japanese-vmax-climax-holo-017 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 176 from Alt; pop 32 grades
 charizard-v-brilliant-stars-154 | ONEREAD-DONE | 2026-12-11 | replaced 80 sales of the last 12 months with 204 from Alt; pop 43 grades
+charmander-ar-japanese-151-168 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 227 from Alt; pop 34 grades
+cherry-blossom-afro-pikachu-sm-promo-center-211 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 75 from Alt; pop 34 grades

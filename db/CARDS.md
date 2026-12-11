@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 247576 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 247876 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48264,9 +48264,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-10-21 at $510
 
 ## 2018 Pokémon Japanese SM Promo Center Tokyo DX Opening Cherry Blossom Afro Pikachu #211
-`cherry-blossom-afro-pikachu-sm-promo-center-211` · checked 2026-12-07 · -
+`cherry-blossom-afro-pikachu-sm-promo-center-211` · checked 2026-12-11 · https://alt.xyz/itm/98c5b402-ee80-4924-bbca-cabfd472f714/sold
 
-- **CGC 7.5**: 1 sale, newest 2026-03-04 at $209
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,492
+- **PSA 9**: 16 sales, newest 2026-12-08 at $540
+- **PSA 8**: 12 sales, newest 2026-12-06 at $405
+- **PSA 7**: 2 sales, newest 2026-11-16 at $500
+- **PSA 6**: 2 sales, newest 2026-08-19 at $463
+- **PSA 5**: 1 sale, newest 2026-06-06 at $334
+- **PSA 1**: 2 sales, newest 2026-09-08 at $260
+- **CGC 10**: 3 sales, newest 2026-11-14 at $750
+- **CGC 9.5**: 2 sales, newest 2026-07-18 at $485
+- **CGC 9**: 2 sales, newest 2026-10-17 at $411
+- **CGC 8.5**: 1 sale, newest 2026-01-20 at $239
+- **CGC 8**: 1 sale, newest 2026-01-18 at $168
+- **CGC 7**: 1 sale, newest 2026-11-12 at $255
+- **BGS 9.5**: 1 sale, newest 2026-10-11 at $997
+- **BGS 9**: 2 sales, newest 2026-07-21 at $709
+- **CGC 5.5**: 2 sales, newest 2026-11-26 at $360
+- **CGC 6.5**: 2 sales, newest 2026-02-26 at $320
+- **CGC 7.5**: 2 sales, newest 2026-03-04 at $209
+- **CGC Authentic**: 1 sale, newest 2026-02-21 at $180
+- **CGC Pristine 10**: 5 sales, newest 2026-10-11 at $2,912
 
 ## 2018 Pokémon Japanese SM Promo Center Tokyo DX Opening Gentlemanly Pikachu #210
 `gentlemanly-pikachu-sm-promo-center-210` · checked 2026-12-07 · -
@@ -50783,9 +50802,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-05 at $228
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Charmander #168/165 AR
-`charmander-ar-japanese-151-168` · checked 2026-12-07 · -
+`charmander-ar-japanese-151-168` · checked 2026-12-11 · https://alt.xyz/itm/7f5fb998-6211-447a-bf0d-0917749c34c7/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $64
+- **PSA 10**: 14 sales, newest 2026-12-09 at $106
+- **PSA 9**: 16 sales, newest 2026-12-09 at $28
+- **PSA 8**: 16 sales, newest 2026-12-05 at $24
+- **PSA 7**: 8 sales, newest 2026-08-24 at $39
+- **PSA 6**: 6 sales, newest 2026-04-24 at $19
+- **PSA 5**: 5 sales, newest 2026-09-24 at $21
+- **PSA 3**: 1 sale, newest 2026-01-13 at $16
+- **CGC 10**: 16 sales, newest 2026-12-08 at $55
+- **CGC 9.5**: 16 sales, newest 2026-12-06 at $16
+- **CGC 9**: 15 sales, newest 2026-12-10 at $24
+- **CGC 8.5**: 16 sales, newest 2026-11-15 at $12
+- **CGC 8**: 15 sales, newest 2026-11-24 at $25
+- **CGC 7**: 7 sales, newest 2026-11-04 at $20
+- **BGS 10**: 12 sales, newest 2026-10-25 at $165
+- **BGS 9.5**: 16 sales, newest 2026-11-16 at $18
+- **BGS 9**: 3 sales, newest 2026-12-06 at $36
+- **BGS 4**: 1 sale, newest 2026-05-02 at $22
+- **BGS Black Label 10**: 2 sales, newest 2026-06-11 at $4,494
+- **CGC 5**: 1 sale, newest 2026-12-06 at $11
+- **CGC 6**: 2 sales, newest 2026-12-06 at $11
+- **CGC 6.5**: 1 sale, newest 2026-11-21 at $20
+- **CGC 7.5**: 5 sales, newest 2026-11-24 at $29
+- **CGC Authentic**: 13 sales, newest 2026-10-25 at $24
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $82
+- **SGC 10**: 3 sales, newest 2026-10-16 at $50
+- **SGC 9.5**: 1 sale, newest 2026-05-18 at $32
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Exeggutor #103 Master Ball Reverse Holo
 `exeggutor-master-ball-reverse-japanese-151-103` · checked 2026-12-07 · -
