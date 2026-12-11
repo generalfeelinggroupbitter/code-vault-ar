@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 243386 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 243482 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46660,17 +46660,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 5 sales, newest 2026-12-04 at $203
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Charizard #92 Holo
-`charizard-japanese-intense-fight-in-the-destroyed-sky-92-holo` · checked 2026-12-07 · -
+`charizard-japanese-intense-fight-in-the-destroyed-sky-92-holo` · checked 2026-12-11 · https://alt.xyz/itm/ec8df5fd-e5e9-4efa-a741-a19e3ad856d6/sold
 
-- **PSA 10**: 31 sales, newest 2026-10-18 at $9,300
-- **PSA 9**: 27 sales, newest 2026-12-06 at $865
-- **PSA 8**: 14 sales, newest 2026-11-21 at $625
+- **PSA 10**: 15 sales, newest 2026-10-18 at $9,300
+- **PSA 9**: 16 sales, newest 2026-12-06 at $865
+- **PSA 8**: 15 sales, newest 2026-11-21 at $625
+- **PSA 7**: 6 sales, newest 2026-08-29 at $580
+- **PSA 6**: 9 sales, newest 2026-12-06 at $384
+- **PSA 5**: 11 sales, newest 2026-11-11 at $166
+- **PSA 4**: 3 sales, newest 2026-10-01 at $265
+- **PSA 3**: 2 sales, newest 2026-05-04 at $190
+- **PSA 2**: 3 sales, newest 2026-07-08 at $144
+- **PSA 1**: 5 sales, newest 2026-08-16 at $206
 - **CGC 9.5**: 1 sale, newest 2026-08-30 at $633
-- **CGC 9**: 2 sales, newest 2026-11-01 at $750
+- **CGC 9**: 3 sales, newest 2026-11-01 at $750
 - **CGC 8**: 1 sale, newest 2025-12-14 at $139
 - **BGS 9.5**: 1 sale, newest 2026-10-18 at $1,391
 - **BGS 9**: 1 sale, newest 2026-10-20 at $937
 - **BGS 8**: 1 sale, newest 2026-09-30 at $416
+- **BGS 6.5**: 1 sale, newest 2026-11-11 at $296
+- **CGC 3**: 1 sale, newest 2026-05-31 at $96
+- **CGC 5**: 1 sale, newest 2026-05-07 at $215
+- **CGC 6**: 3 sales, newest 2026-12-09 at $275
+- **CGC Authentic**: 1 sale, newest 2026-02-22 at $1,184
+- **PSA 1.5**: 1 sale, newest 2026-09-29 at $999
+- **PSA Authentic**: 6 sales, newest 2026-12-03 at $1,500
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Charmeleon #91 1st Edition Holo
 `charmeleon-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-91` · checked 2026-12-08 · -
@@ -50671,9 +50685,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-05-30 at $12
 
 ## 2023 Pokémon Paldea Evolved Chien-Pao ex #261 Special Illustration Rare
-`chien-pao-ex-paldea-evolved-special-illustration-rare-261` · checked 2026-12-07 · -
+`chien-pao-ex-paldea-evolved-special-illustration-rare-261` · checked 2026-12-11 · https://alt.xyz/itm/33acd0a9-5287-489b-b2c2-28b7dad849f2/sold
 
-- **PSA 10**: 41 sales, newest 2026-11-27 at $105
+- **PSA 10**: 39 sales, newest 2026-12-10 at $104
+- **PSA 9**: 13 sales, newest 2026-12-09 at $50
+- **PSA 8**: 7 sales, newest 2026-11-20 at $40
+- **PSA 7**: 1 sale, newest 2026-02-01 at $10
+- **CGC 10**: 15 sales, newest 2026-10-18 at $30
+- **CGC 9.5**: 4 sales, newest 2026-06-28 at $34
+- **CGC 9**: 16 sales, newest 2026-12-06 at $18
+- **CGC 8.5**: 2 sales, newest 2026-07-20 at $17
+- **CGC 8**: 1 sale, newest 2025-12-13 at $10
+- **BGS 9.5**: 4 sales, newest 2026-10-06 at $32
+- **BGS 9**: 1 sale, newest 2026-09-04 at $17
+- **CGC Pristine 10**: 6 sales, newest 2026-11-08 at $118
 
 ## 2023 Pokémon Paldea Evolved Iono #269 Special Illustration Rare
 `iono-paldea-evolved-special-illustration-rare-269` · checked 2026-12-07 · -
