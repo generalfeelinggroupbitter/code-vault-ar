@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 241903 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 241958 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -38388,19 +38388,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-06 at $1,675
 
 ## 2005 Pokémon POP Series 2 Celebi ex #17 Holo
-`celebi-ex-pop-series-2-holo-17` · checked 2026-12-05 · -
+`celebi-ex-pop-series-2-holo-17` · checked 2026-12-11 · https://alt.xyz/itm/a30429ff-d40c-4b70-8466-efbd34e7b1c1/sold
 > ⚠️ PSA 8 sale of $2,905 on 2026-12-03 is far from the usual $718 (left out of the price)
 > ⚠️ PSA 8 sale of $3,050 on 2026-11-12 is far from the usual $718 (left out of the price)
 
-- **PSA 10**: 5 sales, newest 2026-11-23 at $90,000
-- **PSA 9**: 13 sales, newest 2026-11-30 at $3,360
-- **PSA 8**: 24 sales, newest 2026-12-03 at $718
-- **PSA 7**: 14 sales, newest 2026-12-01 at $415
-- **PSA 6**: 10 sales, newest 2026-11-19 at $400
-- **PSA 5**: 11 sales, newest 2026-11-28 at $170
-- **PSA 4**: 5 sales, newest 2026-12-02 at $106
-- **PSA 2**: 1 sale, newest 2026-07-16 at $64
-- **PSA 1**: 4 sales, newest 2026-09-29 at $142
+- **PSA 10**: 7 sales, newest 2026-09-26 at $7,000
+- **PSA 9**: 16 sales, newest 2026-09-09 at $255
+- **PSA 8**: 18 sales, newest 2026-08-09 at $450
+- **PSA 7**: 5 sales, newest 2026-10-03 at $299
+- **PSA 6**: 2 sales, newest 2025-11-16 at $97
+- **PSA 5**: 4 sales, newest 2025-11-28 at $59
+- **PSA 4**: 1 sale, newest 2025-12-07 at $65
+- **PSA 3**: 1 sale, newest 2026-09-12 at $39
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $120
+- **BGS 9**: 1 sale, newest 2026-06-14 at $565
+- **BGS 8.5**: 1 sale, newest 2026-09-20 at $831
+- **BGS 8**: 3 sales, newest 2026-10-29 at $1,000
+- **BGS 7.5**: 1 sale, newest 2026-01-02 at $60
+- **BGS Authentic**: 1 sale, newest 2026-09-10 at $400
+- **CGC 7.5**: 1 sale, newest 2026-03-04 at $50
 
 ## 2005 Pokémon POP Series 2 Entei #1 Holo
 `entei-pop-series-2-holo-1` · checked 2026-12-07 · -
@@ -51096,9 +51102,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-07-02 at $126
 
 ## 2024 Pokémon Japanese Wild Force Cinccino #83 AR
-`cinccino-ar-japanese-wild-force-83` · checked 2026-12-07 · -
+`cinccino-ar-japanese-wild-force-83` · checked 2026-12-11 · https://alt.xyz/itm/11e1d78d-e355-42dc-855f-3f9bc801ce5e/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $65
+- **PSA 10**: 16 sales, newest 2026-12-03 at $65
+- **PSA 9**: 8 sales, newest 2026-10-06 at $12
+- **PSA 8**: 1 sale, newest 2026-09-17 at $15
+- **PSA 6**: 2 sales, newest 2026-07-02 at $14
+- **CGC 10**: 16 sales, newest 2026-11-29 at $13
+- **CGC 9.5**: 4 sales, newest 2026-08-18 at $29
+- **CGC 9**: 12 sales, newest 2026-11-29 at $11
+- **CGC 8.5**: 1 sale, newest 2026-02-25 at $9
+- **CGC 7**: 1 sale, newest 2026-02-08 at $7
+- **CGC 7.5**: 1 sale, newest 2026-01-21 at $5
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $7
+- **CGC Pristine 10**: 15 sales, newest 2026-11-06 at $20
 
 ## 2024 Pokémon Japanese Wild Force Gastly #80 AR
 `gastly-ar-japanese-wild-force-80` · checked 2026-12-07 · -
