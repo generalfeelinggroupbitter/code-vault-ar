@@ -5603,3 +5603,5 @@ mimikyu-vmax-brilliant-stars-tg17 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales
 misty-s-tears-japanese-hanada-city-gym-deck | ONEREAD-DONE | 2026-12-11 | replaced 22 sales of the last 12 months with 150 from Alt; pop 14 grades
 ninetales-japanese-base-expansion-pack-1st-edition-holo-104 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 1 from Alt; pop 5 grades
 octillery-brilliant-stars-tg03 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 107 from Alt; pop 28 grades
+omanyte-ar-japanese-151-180 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 36 from Alt; pop 9 grades
+ooyamas-pikachu-japanese-vending-series-3-25 | ONEREAD-DONE | 2026-12-11 | replaced 120 sales of the last 12 months with 226 from Alt; pop 47 grades

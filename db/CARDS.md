@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 255734 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 255875 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8157,20 +8157,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-24 at $1,500
 
 ## 1998 Pokémon Japanese Vending Series 3 Ooyama's Pikachu #025
-`ooyamas-pikachu-japanese-vending-series-3-25` · checked 2026-12-04 · Alt, Fanatics, Goldin, Heritage, eBay, eBay (3-year)
+`ooyamas-pikachu-japanese-vending-series-3-25` · checked 2026-12-11 · Alt, Fanatics, Goldin, Heritage, eBay, eBay (3-year), https://alt.xyz/itm/8480a990-5238-4c67-bca0-56fcd13a7105/sold
 
-- **PSA 10**: 33 sales, newest 2026-12-02 at $5,500
-- **PSA 9**: 44 sales, newest 2026-11-02 at $2,425
-- **PSA 8**: 33 sales, newest 2026-12-03 at $1,488
-- **PSA 7**: 2 sales, newest 2026-04-17 at $1,500
-- **PSA 6**: 1 sale, newest 2026-03-08 at $751
-- **CGC 10**: 1 sale, newest 2026-08-10 at $3,965
-- **BGS 9.5**: 1 sale, newest 2026-09-19 at $6,875
-- **BGS 9**: 1 sale, newest 2026-11-02 at $1,740
+- **PSA 10**: 14 sales, newest 2026-12-05 at $5,700
+- **PSA 9**: 14 sales, newest 2026-12-09 at $2,076
+- **PSA 8**: 16 sales, newest 2026-12-03 at $1,488
+- **PSA 7**: 16 sales, newest 2026-11-25 at $949
+- **PSA 6**: 15 sales, newest 2026-12-06 at $1,094
+- **PSA 5**: 14 sales, newest 2026-12-06 at $690
+- **PSA 4**: 15 sales, newest 2026-12-09 at $645
+- **PSA 3**: 9 sales, newest 2026-12-06 at $540
+- **PSA 2**: 11 sales, newest 2026-12-06 at $504
+- **PSA 1**: 14 sales, newest 2026-12-06 at $960
+- **CGC 10**: 13 sales, newest 2026-11-15 at $2,275
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $2,152
+- **CGC 9**: 11 sales, newest 2026-11-02 at $1,350
+- **CGC 8.5**: 2 sales, newest 2026-08-20 at $1,225
+- **CGC 8**: 13 sales, newest 2026-12-03 at $1,050
+- **CGC 7**: 2 sales, newest 2026-08-30 at $1,350
+- **BGS 10**: 2 sales, newest 2026-06-02 at $12,000
+- **BGS 9.5**: 13 sales, newest 2026-11-08 at $2,375
+- **BGS 9**: 8 sales, newest 2026-11-01 at $1,740
+- **BGS 8.5**: 2 sales, newest 2026-07-15 at $1,525
+- **BGS Authentic**: 1 sale, newest 2026-10-10 at $40
 - **CGC 3.5**: 1 sale, newest 2026-07-13 at $820
-- **CGC 5.5**: 1 sale, newest 2026-11-02 at $960
-- **CGC 6.5**: 1 sale, newest 2026-05-13 at $844
-- **CGC 7.5**: 1 sale, newest 2026-06-01 at $1,074
+- **CGC 5.5**: 2 sales, newest 2026-11-21 at $649
+- **CGC 6**: 1 sale, newest 2026-09-19 at $1,150
+- **CGC 6.5**: 3 sales, newest 2026-12-05 at $707
+- **CGC 7.5**: 1 sale, newest 2026-05-31 at $1,074
+- **CGC Pristine 10**: 11 sales, newest 2026-11-29 at $4,801
+- **PSA Authentic**: 1 sale, newest 2026-08-01 at $1,125
 
 ## 1998 Pokémon Japanese Vending Series 3 Ouch! At the Pokémon Mansion #2
 `ouch-at-the-pokemon-mansion-japanese-vending-series-3` · checked 2026-12-10 · eBay, https://alt.xyz/itm/7f41b11e-8da6-4f08-b8cd-24cf5149170b/sold
@@ -51814,9 +51830,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-06-01 at $21
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Omanyte #180/165 AR
-`omanyte-ar-japanese-151-180` · checked 2026-12-07 · -
+`omanyte-ar-japanese-151-180` · checked 2026-12-11 · https://alt.xyz/itm/c9920178-7fcd-4d64-b3a7-d266c74ad7c1/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $53
+- **PSA 10**: 14 sales, newest 2026-12-07 at $45
+- **PSA 9**: 16 sales, newest 2026-12-09 at $14
+- **PSA 6**: 3 sales, newest 2026-04-16 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-11-26 at $24
+- **SGC 10**: 1 sale, newest 2026-04-19 at $30
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Persian #053 Poke Ball Reverse Holo
 `persian-poke-ball-reverse-japanese-151-053` · checked 2026-12-07 · -
