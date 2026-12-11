@@ -2799,7 +2799,7 @@ const relicMat = new THREE.ShaderMaterial({
       float ph = mod(t * 0.35, 1.6) * 2.6 - 1.6;
       float sweep = smoothstep(0.22, 0.0, abs(p.x * 0.8 + p.y * 0.6 - ph)) * (1.0 - face) * front;
       float s2 = pow(max(dot(N, normalize(L1 + V)), 0.0), 14.0);
-      outc += vec3(1.0, 0.85, 0.85) * (sweep * 0.32 + s2 * 0.18);
+      // 11 Dec 14:15 (owner): sheen taken off again
       gl_FragColor = vec4(outc, 1.0);
     }`,
 });
