@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 246561 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 246924 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40095,31 +40095,61 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-06 at $1,500
 
 ## 2006 Pokémon EX Dragon Frontiers Charizard Gold Star #100/101
-`charizard-dragon-frontiers-gold-star-100` · checked 2026-12-05 · eBay (3-year)
+`charizard-dragon-frontiers-gold-star-100` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/6be60900-e70d-478c-a271-d3d78f7b2028/sold
 
-- **PSA 10**: 13 sales, newest 2026-09-19 at $475,000
-- **PSA 9**: 11 sales, newest 2026-11-23 at $40,800
-- **PSA 8**: 11 sales, newest 2026-11-30 at $16,200
-- **PSA 7**: 4 sales, newest 2026-11-20 at $12,800
-- **PSA 6**: 4 sales, newest 2026-11-24 at $9,000
-- **PSA 5**: 7 sales, newest 2026-11-29 at $6,000
-- **PSA 4**: 5 sales, newest 2026-12-03 at $4,200
-- **PSA 3**: 4 sales, newest 2026-11-30 at $5,500
-- **PSA 2**: 2 sales, newest 2026-11-08 at $5,000
-- **PSA 1**: 11 sales, newest 2026-12-03 at $3,400
-- **CGC 10**: 1 sale, newest 2023-09-23 at $8,750
-- **BGS 9**: 1 sale, newest 2026-11-23 at $18,600
-- **BGS 8**: 3 sales, newest 2026-11-16 at $9,600
-- **BGS 2.5**: 1 sale, newest 2022-11-23 at $420
-- **BGS 3**: 1 sale, newest 2026-11-30 at $3,360
-- **BGS 6**: 1 sale, newest 2026-11-23 at $5,760
-- **BGS 7**: 1 sale, newest 2026-12-01 at $9,400
-- **BGS 7.5**: 1 sale, newest 2026-11-30 at $8,700
-- **CGC 4.5**: 2 sales, newest 2026-10-24 at $6,600
-- **CGC 7.5**: 1 sale, newest 2022-06-11 at $1,680
-- **PSA 1.5**: 1 sale, newest 2026-10-20 at $6,000
-- **PSA 6.5**: 1 sale, newest 2026-11-21 at $9,900
-- **PSA 8.5**: 1 sale, newest 2026-11-01 at $25,659
+- **PSA 10**: 25 sales, newest 2026-11-29 at $296,188
+- **PSA 9**: 18 sales, newest 2026-12-05 at $38,000
+- **PSA 8**: 16 sales, newest 2026-11-29 at $16,200
+- **PSA 7**: 16 sales, newest 2026-12-06 at $12,600
+- **PSA 6**: 15 sales, newest 2026-11-29 at $6,710
+- **PSA 5**: 17 sales, newest 2026-12-10 at $6,000
+- **PSA 4**: 15 sales, newest 2026-12-10 at $4,080
+- **PSA 3**: 14 sales, newest 2026-11-30 at $5,500
+- **PSA 2**: 16 sales, newest 2026-11-15 at $4,201
+- **PSA 1**: 15 sales, newest 2026-12-07 at $3,400
+- **CGC 10**: 6 sales, newest 2026-10-08 at $99,000
+- **CGC 9**: 1 sale, newest 2026-11-29 at $10,370
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $20,600
+- **CGC 8**: 2 sales, newest 2026-05-17 at $10,200
+- **CGC 7**: 6 sales, newest 2026-10-22 at $12,120
+- **BGS 9.5**: 3 sales, newest 2026-10-15 at $103,417
+- **BGS 9**: 14 sales, newest 2026-12-09 at $13,200
+- **BGS 8.5**: 10 sales, newest 2026-11-29 at $7,320
+- **BGS 8**: 16 sales, newest 2026-11-15 at $10,200
+- **BGS 2.5**: 2 sales, newest 2026-11-26 at $3,360
+- **BGS 3**: 2 sales, newest 2026-11-29 at $3,360
+- **BGS 3.5**: 2 sales, newest 2026-09-26 at $5,000
+- **BGS 4**: 1 sale, newest 2026-03-22 at $3,000
+- **BGS 4.5**: 2 sales, newest 2026-09-22 at $5,558
+- **BGS 5**: 3 sales, newest 2026-05-06 at $4,300
+- **BGS 5.5**: 5 sales, newest 2026-11-28 at $8,069
+- **BGS 6**: 5 sales, newest 2026-11-22 at $5,760
+- **BGS 6.5**: 4 sales, newest 2026-10-25 at $8,540
+- **BGS 7**: 8 sales, newest 2026-12-01 at $9,400
+- **BGS 7.5**: 10 sales, newest 2026-11-29 at $8,700
+- **BGS Authentic**: 4 sales, newest 2026-10-11 at $8,600
+- **CGC 1**: 4 sales, newest 2026-12-06 at $2,151
+- **CGC 1.5**: 1 sale, newest 2026-04-26 at $2,070
+- **CGC 2**: 2 sales, newest 2026-11-15 at $4,150
+- **CGC 2.5**: 2 sales, newest 2026-04-12 at $2,075
+- **CGC 3**: 7 sales, newest 2026-12-03 at $3,509
+- **CGC 3.5**: 5 sales, newest 2026-09-16 at $3,575
+- **CGC 4**: 3 sales, newest 2026-05-05 at $2,500
+- **CGC 4.5**: 7 sales, newest 2026-10-24 at $6,600
+- **CGC 5**: 11 sales, newest 2026-12-06 at $6,000
+- **CGC 5.5**: 3 sales, newest 2026-11-27 at $6,350
+- **CGC 6**: 2 sales, newest 2026-10-03 at $7,500
+- **CGC 7.5**: 6 sales, newest 2026-11-08 at $9,300
+- **PSA 1.5**: 12 sales, newest 2026-11-15 at $3,781
+- **PSA 2.5**: 1 sale, newest 2026-10-29 at $4,650
+- **PSA 4.5**: 1 sale, newest 2026-10-25 at $8,700
+- **PSA 6.5**: 2 sales, newest 2026-11-21 at $9,900
+- **PSA 8.5**: 4 sales, newest 2026-11-05 at $19,200
+- **PSA Authentic**: 2 sales, newest 2026-10-25 at $11,590
+- **SGC 1**: 1 sale, newest 2026-08-30 at $3,120
+- **SGC 4**: 1 sale, newest 2026-01-18 at $2,760
+- **SGC 9.5**: 1 sale, newest 2026-02-15 at $17,360
+- **TAG 1**: 1 sale, newest 2026-10-29 at $3,960
 
 ## 2006 Pokémon EX Dragon Frontiers Milotic δ #5 Reverse Foil
 `milotic-dragon-frontiers-reverse-foil-5` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics Collect
@@ -51854,11 +51884,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-06 at $53
 
 ## 2024 Pokémon Paldean Fates Charizard ex #234 Special Illustration Rare
-`charizard-ex-paldean-fates-special-illustration-rare-234` · checked 2026-12-06 · eBay (3-year)
+`charizard-ex-paldean-fates-special-illustration-rare-234` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/331eda2d-727d-43b0-9956-16020b8c6dab/sold
 
-- **PSA 10**: 54 sales, newest 2026-08-16 at $950
-- **PSA 9**: 41 sales, newest 2026-05-03 at $333
-- **PSA 8**: 25 sales, newest 2026-11-02 at $196
+- **PSA 10**: 22 sales, newest 2026-12-10 at $618
+- **PSA 9**: 18 sales, newest 2026-12-10 at $225
+- **PSA 8**: 14 sales, newest 2026-11-28 at $175
+- **PSA 7**: 16 sales, newest 2026-12-07 at $191
+- **PSA 6**: 7 sales, newest 2026-12-01 at $177
+- **PSA 5**: 2 sales, newest 2026-10-20 at $197
+- **PSA 3**: 3 sales, newest 2026-10-26 at $175
+- **PSA 1**: 4 sales, newest 2026-11-22 at $195
+- **CGC 10**: 15 sales, newest 2026-12-07 at $296
+- **CGC 9.5**: 16 sales, newest 2026-11-29 at $220
+- **CGC 9**: 13 sales, newest 2026-12-05 at $220
+- **CGC 8.5**: 9 sales, newest 2026-10-26 at $279
+- **CGC 8**: 3 sales, newest 2026-09-13 at $210
+- **BGS 10**: 4 sales, newest 2026-09-30 at $2,065
+- **BGS 9.5**: 15 sales, newest 2026-10-04 at $355
+- **BGS 9**: 14 sales, newest 2026-12-03 at $210
+- **BGS 8.5**: 4 sales, newest 2026-12-03 at $211
+- **CGC 5**: 1 sale, newest 2026-04-11 at $199
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $186
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $240
+- **CGC Pristine 10**: 16 sales, newest 2026-12-03 at $551
+- **PSA 8.5**: 2 sales, newest 2026-05-31 at $285
+- **PSA Authentic**: 1 sale, newest 2026-02-16 at $185
+- **SGC 10**: 9 sales, newest 2026-11-18 at $295
+- **SGC 9**: 1 sale, newest 2026-03-28 at $250
+- **SGC 9.5**: 1 sale, newest 2026-11-01 at $242
+- **TAG**: 1 sale, newest 2026-04-09 at $252
 
 ## 2024 Pokémon Paldean Fates Mew ex #232 Special Illustration Rare
 `mew-ex-paldean-fates-special-illustration-rare-232` · checked 2026-12-06 · eBay (3-year)

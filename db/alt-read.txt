@@ -5469,3 +5469,5 @@ buck-s-training-legends-awakened-prerelease-staff-130 | ONEREAD-DONE | 2026-12-1
 bulbasaur-ar-japanese-151-166 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 193 from Alt; pop 36 grades
 bulbasaur-ar-japanese-mega-brave-64 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 200 from Alt; pop 30 grades
 charizard-celebrations-classic-collection-holo-4 | ONEREAD-DONE | 2026-12-11 | replaced 120 sales of the last 12 months with 228 from Alt; pop 46 grades
+charizard-dragon-frontiers-gold-star-100 | ONEREAD-DONE | 2026-12-11 | replaced 65 sales of the last 12 months with 332 from Alt; pop 57 grades
+charizard-ex-paldean-fates-special-illustration-rare-234 | ONEREAD-DONE | 2026-12-11 | replaced 111 sales of the last 12 months with 207 from Alt; pop 38 grades
