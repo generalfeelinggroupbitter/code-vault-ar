@@ -6,7 +6,11 @@
 import json, os, re, sys
 n = int(sys.argv[1]) if len(sys.argv) > 1 else 50
 log = open("db/alt-read.txt").read().split("RESTART MARKER 2026-12-08 13:20", 1)[-1]
-done = {l.split(" | ")[0] for l in log.splitlines() if "ONEREAD-DONE" in l or "MACHINE-FAIL" in l}
+done = set()
+for l in log.splitlines():   # 11 Dec: a 'MACHINE-RETRY' line (written after the manager fixes a name) puts a failed card back in the queue
+    cid = l.split(" | ")[0]
+    if "ONEREAD-DONE" in l or "MACHINE-FAIL" in l: done.add(cid)
+    elif "MACHINE-RETRY" in l: done.discard(cid)
 ids = [l.split(" | ")[0].strip() for l in open("db/first-sets-queue.txt").read().splitlines()[1:] if l.strip()]
 ids += sorted(f[:-5] for f in os.listdir("db/cards") if f.endswith(".json") and f[:-5] not in ids)
 out = []

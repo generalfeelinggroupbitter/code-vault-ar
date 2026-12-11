@@ -5481,3 +5481,6 @@ charizard-japanese-base-expansion-pack-1st-edition-71 | ONEREAD-DONE | 2026-12-1
 charmeleon-stormfront-secret-rare-holo | ONEREAD-DONE | 2026-12-11 | replaced 104 sales of the last 12 months with 109 from Alt; pop 32 grades
 chikorita-japanese-hgss-campaign-promo-holo-5 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 7 from Alt; pop 10 grades
 clefable-japanese-base-expansion-pack-1st-edition-holo-125 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 77 from Alt; pop 23 grades
+charizard-v-japanese-shiny-star-v-ssr-307 | MACHINE-RETRY | 2026-12-11 | manager fixed the name match (name-test clean-up); read again
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | MACHINE-RETRY | 2026-12-11 | manager fixed the name match (name-test clean-up); read again
+ivy-pikachu-corocoro-comics-promo-glossy-025 | MACHINE-RETRY | 2026-12-11 | manager fixed the name match (name-test clean-up); read again

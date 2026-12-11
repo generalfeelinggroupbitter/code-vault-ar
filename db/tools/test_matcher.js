@@ -3,6 +3,13 @@ try { new (require("vm").Script)("(async () => {\n" + require("fs").readFileSync
 let src = require("fs").readFileSync("db/tools/alt_machine.js", "utf8"); src = src.slice(src.indexOf("  // 9 Dec 01:15"), src.indexOf("  let frame"));
 eval(src.replace(/^\s*const /gm, "var "));
 const T = [
+ ["charizard-v-japanese-shiny-star-v-ssr-307","2020 Pokemon Sword and Shield Shiny Star V Japanese Charizard V #307",1],   // 11 Dec: name-test clean-up
+ ["ho-oh-legend-heartgold-soulsilver-111-top-half-holo","2010 Pokemon Heartgold Soulsilver Hooh Legend #111",1],
+ ["ho-oh-legend-heartgold-soulsilver-111-top-half-holo","2010 Heartgold & Soulsilver Spanish Top Half Ho-Oh Legend #111",0],
+ ["ho-oh-legend-heartgold-soulsilver-111-top-half-holo","2010 Pokemon Heartgold Soulsilver Hooh Legend #112",0],
+ ["ivy-pikachu-corocoro-comics-promo-glossy-025","1996 Pokemon Corocoro Comics Promo Japanese Glossy Pikachu #25",1],
+ ["carnivine-pop-series-8-reverse-holo-7","2008 Pokemon Pop Series 8 Carnivine-Holo #7",0],
+ ["chimchar-pop-series-6-holo-14","2007 Pokemon Organized Play Series 6 Chimchar #14B",0],
  ["arceus-vstar-japanese-star-birth-gold-ur-125","2022 Star Pokemon Sword and Shield Birth Japanese Arceus Vstar #125",1],   // 17:15 shift fail list
  ["espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163","2007 Dawn Dash - Dp4 Japanese 1st Edition Espeon",1],
  ["espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163","2007 Pokemon Diamond and Pearl Dawn Dash Japanese Espeon #NoNum",0],   // 9 Dec 15:55: the 17-card check
