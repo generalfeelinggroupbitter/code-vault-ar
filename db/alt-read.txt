@@ -5255,3 +5255,5 @@ ursaring-ex-unseen-forces-holo-18 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales
 ursaring-japanese-neo-discovery-holo-217 | ONEREAD-DONE | 2026-12-11 | replaced 39 sales of the last 12 months with 126 from Alt; pop 35 grades
 uxie-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-519 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 8 from Alt; pop 5 grades
 vaporeon-ex-delta-species-holo-18 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 117 from Alt; pop 38 grades
+vaporeon-ex-delta-species-reverse-holo-18 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 115 from Alt; pop 35 grades
+vaporeon-ex-ex-delta-species-holo-110 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 140 from Alt; pop 36 grades
