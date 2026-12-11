@@ -3688,12 +3688,12 @@ function viaProvider(who) {
       const i = u.indexOf("#"), qi = u.indexOf("?"), frag = i >= 0 ? u.slice(i) : qi >= 0 ? "#" + u.slice(qi + 1) : "";
       history.replaceState(null, "", location.pathname + location.search + frag); finishOAuth();
     });
-    cap.nativePromise("Browser", "open", { url: SB.url + "/auth/v1/authorize?provider=" + who + "&redirect_to=" + encodeURIComponent("codevault://auth"), presentationStyle: "popover" })
-      .catch(() => { location.href = SB.url + "/auth/v1/authorize?provider=" + who + "&redirect_to=" + encodeURIComponent(location.origin + location.pathname); });
+    cap.nativePromise("Browser", "open", { url: SB.url + "/auth/v1/authorize?provider=" + who + "&prompt=select_account&redirect_to=" + encodeURIComponent("codevault://auth"), presentationStyle: "popover" })
+      .catch(() => { location.href = SB.url + "/auth/v1/authorize?provider=" + who + "&prompt=select_account&redirect_to=" + encodeURIComponent(location.origin + location.pathname); });
     return;
   }
   const back = location.origin + location.pathname;
-  location.href = SB.url + "/auth/v1/authorize?provider=" + who + "&redirect_to=" + encodeURIComponent(back);
+  location.href = SB.url + "/auth/v1/authorize?provider=" + who + "&prompt=select_account&redirect_to=" + encodeURIComponent(back);
 }
 async function sbUser(token) {
   const r = await fetch(SB.url + "/auth/v1/user", { headers: { apikey: SB.key, Authorization: "Bearer " + token } });
@@ -3850,7 +3850,14 @@ function onboard(step) {
     };
     code.addEventListener("input", check); check();
     code.addEventListener("keydown", (e) => { if (e.key === "Enter" && check()) next.click(); });
-    next.addEventListener("click", () => { if (!check()) return; save({ code: code.value }); go(nextOf()); });
+    next.addEventListener("click", async () => { if (!check()) return;
+      // 12 Dec 2026 (owner: "no two users can have the same username"): ask the server too, not just the list on this phone
+      next.disabled = true; const was = next.textContent; next.textContent = "Checking…";
+      try { const a = window.cvSession ? await window.cvSession() : null;
+        if (a && SB) { const r = await fetch(SB.url + "/rest/v1/people?select=user_id&code=eq." + encodeURIComponent(code.value), { headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token } });
+          const rows = r.ok ? await r.json() : []; const mine = a.uid || (() => { try { return JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return ""; } })();
+          if (rows.length && rows[0].user_id !== mine) { taken.push(code.value); check(); next.textContent = was; return; } } } catch (e) {}
+      next.textContent = was; next.disabled = false; save({ code: code.value }); go(nextOf()); });
   } else if (step === "likes") {
     h.textContent = "What do you collect?"; p.textContent = "Pick as many as you like. We'll use it to find your people.";
     const likes = [...(me.likes || [])], favs = [...(me.favs || [])], gr = [...(me.graders || [])];
