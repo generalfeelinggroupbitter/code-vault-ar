@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 232334 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 232582 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35086,12 +35086,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-06 at $1,150
 
 ## 2005 Pokémon EX Delta Species Tyranitar #16 Reverse Holo
-`tyranitar-ex-delta-species-reverse-holo-16` · checked 2026-12-06 · eBay
+`tyranitar-ex-delta-species-reverse-holo-16` · checked 2026-12-11 · eBay, https://alt.xyz/itm/e2c72ea2-e216-46fb-9d10-67ebf268b17e/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-09 at $1,530
-- **PSA 8**: 3 sales, newest 2026-05-03 at $540
-- **PSA 7**: 3 sales, newest 2026-04-30 at $400
-- **PSA 1**: 1 sale, newest 2026-11-16 at $132
+- **PSA 10**: 16 sales, newest 2026-12-03 at $12,810
+- **PSA 9**: 16 sales, newest 2026-11-08 at $2,500
+- **PSA 8**: 10 sales, newest 2026-12-02 at $1,150
+- **PSA 7**: 16 sales, newest 2026-10-24 at $875
+- **PSA 6**: 8 sales, newest 2026-11-06 at $750
+- **PSA 5**: 4 sales, newest 2026-10-03 at $325
+- **PSA 4**: 4 sales, newest 2026-11-20 at $199
+- **PSA 3**: 4 sales, newest 2026-10-12 at $270
+- **PSA 2**: 4 sales, newest 2026-10-29 at $120
+- **PSA 1**: 14 sales, newest 2026-12-09 at $178
+- **CGC 10**: 4 sales, newest 2026-03-22 at $1,050
+- **CGC 9.5**: 1 sale, newest 2026-03-19 at $618
+- **CGC 9**: 13 sales, newest 2026-11-27 at $698
+- **CGC 8.5**: 3 sales, newest 2026-06-07 at $450
+- **CGC 8**: 2 sales, newest 2026-12-03 at $473
+- **CGC 7**: 2 sales, newest 2026-10-21 at $420
+- **BGS 9.5**: 3 sales, newest 2026-09-14 at $1,700
+- **BGS 9**: 2 sales, newest 2026-08-12 at $880
+- **BGS 8.5**: 1 sale, newest 2026-02-08 at $293
+- **BGS 7.5**: 1 sale, newest 2026-10-23 at $909
+- **CGC 3**: 1 sale, newest 2026-06-14 at $210
+- **CGC 4**: 3 sales, newest 2026-09-15 at $233
+- **CGC 5**: 1 sale, newest 2026-12-08 at $160
+- **CGC 6**: 1 sale, newest 2026-04-10 at $237
+- **CGC 7.5**: 1 sale, newest 2026-08-20 at $359
+- **CGC Authentic**: 5 sales, newest 2026-09-20 at $186
+- **CGC Pristine 10**: 1 sale, newest 2026-02-15 at $3,550
+- **PSA 8.5**: 2 sales, newest 2026-09-27 at $900
 
 ## 2005 Pokémon EX Delta Species Umbreon #17 Holo
 `umbreon-ex-delta-species-holo-17` · checked 2026-12-06 · eBay
@@ -37122,18 +37146,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-12-01 at $469
 
 ## 2005 Pokémon EX Unseen Forces Tyranitar ex #111 Holo
-`tyranitar-ex-ex-unseen-forces-holo-111` · checked 2026-12-07 · Fanatics, Goldin, Heritage, eBay
+`tyranitar-ex-ex-unseen-forces-holo-111` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/1c96e85e-9808-4b11-9d0d-3676ec2c60d5/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-20 at $46,800
-- **PSA 9**: 4 sales, newest 2026-11-30 at $3,240
-- **PSA 8**: 2 sales, newest 2026-11-16 at $1,320
-- **PSA 7**: 8 sales, newest 2026-10-08 at $2,300
-- **PSA 6**: 4 sales, newest 2026-06-19 at $290
-- **PSA 5**: 3 sales, newest 2026-06-21 at $230
-- **PSA 4**: 2 sales, newest 2026-04-29 at $200
-- **PSA 3**: 1 sale, newest 2025-09-15 at $125
+- **PSA 10**: 14 sales, newest 2026-11-19 at $46,800
+- **PSA 9**: 17 sales, newest 2026-11-29 at $3,240
+- **PSA 8**: 15 sales, newest 2026-12-09 at $1,425
+- **PSA 7**: 19 sales, newest 2026-10-12 at $2,650
+- **PSA 6**: 12 sales, newest 2026-11-11 at $520
+- **PSA 5**: 7 sales, newest 2026-10-31 at $1,221
+- **PSA 4**: 7 sales, newest 2026-11-26 at $275
+- **PSA 3**: 2 sales, newest 2026-06-06 at $188
 - **PSA 2**: 2 sales, newest 2026-11-04 at $365
-- **PSA 1**: 1 sale, newest 2026-01-18 at $140
+- **PSA 1**: 14 sales, newest 2026-11-22 at $148
+- **CGC 10**: 7 sales, newest 2026-10-25 at $6,900
+- **CGC 9.5**: 1 sale, newest 2026-03-05 at $1,188
+- **CGC 9**: 4 sales, newest 2026-09-29 at $2,000
+- **CGC 8.5**: 2 sales, newest 2026-03-05 at $600
+- **CGC 8**: 4 sales, newest 2026-11-01 at $990
+- **BGS 9.5**: 1 sale, newest 2026-03-05 at $2,475
+- **BGS 9**: 1 sale, newest 2026-10-04 at $2,130
+- **BGS 8**: 3 sales, newest 2026-10-08 at $1,139
+- **BGS 3.5**: 1 sale, newest 2026-11-19 at $277
+- **BGS 7.5**: 1 sale, newest 2026-11-01 at $960
+- **CGC 1.5**: 1 sale, newest 2026-12-07 at $134
+- **CGC 5**: 1 sale, newest 2026-09-23 at $333
+- **CGC 5.5**: 1 sale, newest 2026-06-10 at $925
+- **CGC 6**: 1 sale, newest 2026-11-08 at $493
+- **CGC 7.5**: 1 sale, newest 2026-04-22 at $400
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $12,642
+- **PSA 8.5**: 3 sales, newest 2026-12-09 at $1,672
+- **PSA Authentic**: 3 sales, newest 2026-11-29 at $2,318
 
 ## 2005 Pokémon EX Unseen Forces Tyrogue #33 Reverse Holo
 `tyrogue-ex-unseen-forces-reverse-holo-33` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay

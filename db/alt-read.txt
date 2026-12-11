@@ -5208,3 +5208,5 @@ typhlosion-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026
 typhlosion-japanese-neo-genesis-holo-157 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 2 from Alt; pop 2 grades
 tyranitar-aquapolis-holo-h28 | ONEREAD-DONE | 2026-12-11 | replaced 20 sales of the last 12 months with 166 from Alt; pop 49 grades
 tyranitar-ex-delta-species-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 120 from Alt; pop 37 grades
+tyranitar-ex-delta-species-reverse-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 141 from Alt; pop 39 grades
+tyranitar-ex-ex-unseen-forces-holo-111 | ONEREAD-DONE | 2026-12-11 | replaced 15 sales of the last 12 months with 130 from Alt; pop 40 grades
