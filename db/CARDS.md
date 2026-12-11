@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 262172 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 262413 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52472,10 +52472,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-05-18 at $17
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Charizard ex #201/165 SAR
-`charizard-ex-sar-japanese-151-201` · checked 2026-12-07 · -
+`charizard-ex-sar-japanese-151-201` · checked 2026-12-12 · https://alt.xyz/itm/45d3d5ca-8a52-4457-88dc-b2ed0b4fbace/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $573
-- **CGC 8.5**: 1 sale, newest 2026-12-05 at $228
+- **PSA 10**: 13 sales, newest 2026-12-11 at $470
+- **PSA 9**: 16 sales, newest 2026-12-07 at $340
+- **PSA 8**: 16 sales, newest 2026-11-22 at $204
+- **PSA 7**: 7 sales, newest 2026-11-17 at $200
+- **PSA 2**: 1 sale, newest 2026-11-25 at $166
+- **CGC 10**: 14 sales, newest 2026-12-04 at $320
+- **CGC 9.5**: 6 sales, newest 2026-11-02 at $277
+- **CGC 9**: 10 sales, newest 2026-10-11 at $363
+- **CGC 8.5**: 5 sales, newest 2026-12-04 at $228
+- **BGS 10**: 9 sales, newest 2026-12-06 at $610
+- **BGS 9.5**: 15 sales, newest 2026-12-01 at $400
+- **BGS 9**: 7 sales, newest 2026-12-06 at $198
+- **BGS Authentic**: 1 sale, newest 2026-09-11 at $8
+- **BGS Black Label 10**: 1 sale, newest 2025-12-25 at $7,000
+- **CGC 7.5**: 1 sale, newest 2026-03-31 at $299
+- **CGC Authentic**: 3 sales, newest 2026-09-13 at $252
+- **CGC Pristine 10**: 14 sales, newest 2026-11-29 at $420
+- **SGC 10**: 2 sales, newest 2026-06-30 at $310
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Charmander #168/165 AR
 `charmander-ar-japanese-151-168` · checked 2026-12-11 · https://alt.xyz/itm/7f5fb998-6211-447a-bf0d-0917749c34c7/sold
@@ -52758,9 +52774,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $91
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #134 SAR
-`charizard-ex-sar-japanese-ruler-of-the-black-flame-134` · checked 2026-12-07 · -
+`charizard-ex-sar-japanese-ruler-of-the-black-flame-134` · checked 2026-12-12 · https://alt.xyz/itm/b84d7878-611e-4b85-92a0-79ee1d5195d5/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-01 at $350
+- **PSA 10**: 22 sales, newest 2026-12-09 at $260
+- **PSA 9**: 16 sales, newest 2026-12-10 at $93
+- **PSA 8**: 3 sales, newest 2026-10-30 at $95
+- **PSA 4**: 1 sale, newest 2026-06-20 at $63
+- **CGC 10**: 16 sales, newest 2026-11-09 at $153
+- **CGC 9.5**: 4 sales, newest 2026-12-03 at $135
+- **CGC 9**: 1 sale, newest 2026-03-22 at $98
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $105
+- **BGS 10**: 8 sales, newest 2026-10-29 at $348
+- **BGS 9.5**: 16 sales, newest 2026-12-07 at $153
+- **BGS Black Label 10**: 2 sales, newest 2026-11-12 at $16,200
+- **CGC 5**: 1 sale, newest 2026-05-10 at $118
+- **CGC 6**: 1 sale, newest 2026-04-26 at $120
+- **CGC 6.5**: 1 sale, newest 2026-03-22 at $71
+- **CGC Authentic**: 1 sale, newest 2026-01-26 at $100
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $204
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Charizard ex #139 UR Gold
 `charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139` · checked 2026-12-07 · -
