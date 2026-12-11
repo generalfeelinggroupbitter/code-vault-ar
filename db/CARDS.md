@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 230581 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 230582 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43194,14 +43194,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-02 at $44
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Togekiss #204 Holo
-`togekiss-japanese-diamond-pearl-dawn-dash-holo-204` · checked 2026-12-08 · -
+`togekiss-japanese-diamond-pearl-dawn-dash-holo-204` · checked 2026-12-11 · https://alt.xyz/itm/9d183b29-2075-437b-903e-66742fc6d224/sold
 
 - **PSA 10**: 5 sales, newest 2026-09-20 at $372
 - **PSA 9**: 7 sales, newest 2026-12-04 at $72
 - **PSA 8**: 1 sale, newest 2026-08-03 at $17
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Togekiss 1st Edition Holo
-`togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
+`togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-11 · https://alt.xyz/itm/1de4c434-4337-42d8-8cde-1ca64ee50eab/sold
 
 - **PSA 10**: 12 sales, newest 2026-10-09 at $635
 - **PSA 9**: 8 sales, newest 2026-11-27 at $135
@@ -43209,6 +43209,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-15 at $45
 - **CGC 8.5**: 1 sale, newest 2026-10-09 at $10
 - **BGS 9**: 1 sale, newest 2026-12-05 at $36
+- **CGC Pristine 10**: 1 sale, newest 2025-12-16 at $69
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit 1st Edition Umbreon #164 Holo
 `umbreon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-164` · checked 2026-12-08 · -

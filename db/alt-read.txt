@@ -5182,3 +5182,5 @@ tentacruel-japanese-topsun-green-back-73 | ONEREAD-DONE | 2026-12-11 | replaced 
 tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 40 from Alt; pop 13 grades
 tentacruel-japanese-wind-from-the-sea-holo-30 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 31 from Alt; pop 20 grades
 the-rocket-s-trap-japanese-leaders-stadium-holo | ONEREAD-DONE | 2026-12-11 | replaced 43 sales of the last 12 months with 122 from Alt; pop 41 grades
+togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-11 | replaced 28 sales of the last 12 months with 29 from Alt; pop 21 grades
+togekiss-japanese-diamond-pearl-dawn-dash-holo-204 | ONEREAD-DONE | 2026-12-11 | replaced 13 sales of the last 12 months with 13 from Alt; pop 5 grades
