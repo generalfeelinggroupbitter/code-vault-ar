@@ -5642,3 +5642,5 @@ ramos-select-la-liga-2023-white-sparkle-183 | MACHINE-FAIL | 2026-12-11 | no exa
 rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 rayquaza-dragon-selection-1st-edition-011-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2012 Pokemon Black and White Expansion Pack Dragon Selection Japanese 1st Edition Rayquaza #011
 rayquaza-ex-bw-promo-145-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+rayquaza-ex-deoxys-gold-star-107 | ONEREAD-DONE | 2026-12-11 | replaced 77 sales of the last 12 months with 229 from Alt; pop 53 grades
+rayquaza-v-evolving-skies-alt-art-194 | ONEREAD-DONE | 2026-12-11 | replaced 29 sales of the last 12 months with 174 from Alt; pop 39 grades

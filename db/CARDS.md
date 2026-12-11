@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 257027 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 257324 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36498,29 +36498,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-09 at $150
 
 ## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
-`rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-05 · Alt, Fanatics Collect, Goldin, Heritage, eBay (3-year)
+`rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-11 · Alt, Fanatics Collect, Goldin, Heritage, eBay (3-year), https://alt.xyz/itm/215ff076-e2bb-43be-b5de-305af16b8d60/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $1,689,700
-- **PSA 9**: 3 sales, newest 2026-11-29 at $122,000
-- **PSA 8**: 6 sales, newest 2026-11-29 at $43,921
-- **PSA 7**: 6 sales, newest 2026-11-15 at $43,000
-- **PSA 6**: 6 sales, newest 2026-11-25 at $11,000
-- **PSA 5**: 9 sales, newest 2026-11-22 at $24,000
-- **PSA 4**: 7 sales, newest 2026-11-30 at $13,800
-- **PSA 3**: 6 sales, newest 2026-12-02 at $13,465
-- **PSA 2**: 5 sales, newest 2026-11-30 at $8,700
-- **PSA 1**: 16 sales, newest 2026-11-29 at $8,475
-- **CGC 8.5**: 1 sale, newest 2022-06-11 at $3,120
+- **PSA 10**: 2 sales, newest 2026-07-09 at $682,500
+- **PSA 9**: 16 sales, newest 2026-11-29 at $122,000
+- **PSA 8**: 13 sales, newest 2026-11-29 at $43,921
+- **PSA 7**: 13 sales, newest 2026-11-15 at $43,000
+- **PSA 6**: 14 sales, newest 2026-11-15 at $22,200
+- **PSA 5**: 15 sales, newest 2026-12-03 at $17,694
+- **PSA 4**: 17 sales, newest 2026-12-10 at $18,000
+- **PSA 3**: 15 sales, newest 2026-12-06 at $11,322
+- **PSA 2**: 16 sales, newest 2026-11-29 at $8,700
+- **PSA 1**: 11 sales, newest 2026-12-09 at $8,966
+- **CGC 10**: 5 sales, newest 2026-09-24 at $243,540
+- **CGC 9**: 1 sale, newest 2026-03-02 at $29,500
+- **CGC 8.5**: 4 sales, newest 2026-04-27 at $18,000
+- **CGC 7**: 1 sale, newest 2026-11-09 at $27,000
 - **BGS 9.5**: 1 sale, newest 2023-06-08 at $9,360
-- **BGS 9**: 1 sale, newest 2026-11-29 at $47,308
-- **BGS 8.5**: 6 sales, newest 2026-11-29 at $24,400
-- **BGS 8**: 1 sale, newest 2026-11-23 at $27,600
-- **Raw**: 1 sale, newest 2026-11-29 at $6,101
-- **BGS 5.5**: 1 sale, newest 2026-11-30 at $11,100
-- **BGS 6.5**: 1 sale, newest 2026-10-26 at $21,000
-- **CGC 2**: 1 sale, newest 2026-11-30 at $6,000
-- **CGC 3.5**: 1 sale, newest 2026-10-26 at $12,000
-- **PSA 1.5**: 2 sales, newest 2026-11-29 at $12,000
+- **BGS 9**: 7 sales, newest 2026-11-29 at $47,308
+- **BGS 8.5**: 16 sales, newest 2026-12-07 at $29,326
+- **BGS 8**: 8 sales, newest 2026-11-22 at $27,600
+- **BGS 2.5**: 1 sale, newest 2026-11-08 at $9,059
+- **BGS 3.5**: 1 sale, newest 2026-04-09 at $6,660
+- **BGS 4**: 1 sale, newest 2026-07-03 at $12,000
+- **BGS 4.5**: 1 sale, newest 2026-02-15 at $6,700
+- **BGS 5.5**: 3 sales, newest 2026-11-29 at $11,100
+- **BGS 6**: 3 sales, newest 2026-09-11 at $30,000
+- **BGS 6.5**: 2 sales, newest 2026-10-25 at $21,000
+- **BGS 7**: 6 sales, newest 2026-08-24 at $21,250
+- **BGS 7.5**: 10 sales, newest 2026-11-26 at $22,200
+- **BGS Authentic**: 1 sale, newest 2026-04-08 at $5,500
+- **CGC 2**: 2 sales, newest 2026-11-29 at $6,000
+- **CGC 2.5**: 2 sales, newest 2026-10-04 at $15,200
+- **CGC 3**: 8 sales, newest 2026-11-04 at $10,357
+- **CGC 3.5**: 3 sales, newest 2026-10-25 at $12,000
+- **CGC 4**: 1 sale, newest 2026-10-02 at $17,500
+- **CGC 5**: 1 sale, newest 2026-08-24 at $17,500
+- **CGC 6**: 1 sale, newest 2026-12-10 at $10,099
+- **CGC Authentic**: 3 sales, newest 2026-06-07 at $2,640
+- **CGC Pristine 10**: 1 sale, newest 2026-08-28 at $1,020,000
+- **PSA 1.5**: 6 sales, newest 2026-11-29 at $12,000
+- **PSA 7.5**: 1 sale, newest 2026-07-07 at $40,000
+- **PSA 8.5**: 1 sale, newest 2026-08-27 at $78,718
+- **PSA Authentic**: 1 sale, newest 2026-07-05 at $26,441
 
 ## 2005 Pokémon EX Emerald Altaria ex #90 Holo
 `altaria-ex-ex-emerald-holo-90` · checked 2026-12-09 · eBay, https://alt.xyz/itm/00aab6b3-80f1-4ecb-8bec-439247ed2e46/sold
@@ -49798,11 +49818,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-06-12 at $400
 
 ## 2021 Pokémon Evolving Skies Rayquaza V #194/203 Alternate Art
-`rayquaza-v-evolving-skies-alt-art-194` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive)
+`rayquaza-v-evolving-skies-alt-art-194` · checked 2026-12-11 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), https://alt.xyz/itm/96389f1e-67f8-480d-84c8-31bdc5a96945/sold
 
-- **PSA 10**: 46 sales, newest 2026-11-30 at $900
-- **PSA 9**: 40 sales, newest 2026-12-03 at $370
-- **BGS 9.5**: 1 sale, newest 2026-12-02 at $650
+- **PSA 10**: 54 sales, newest 2026-12-09 at $1,087
+- **PSA 9**: 34 sales, newest 2026-12-09 at $450
+- **PSA 8**: 15 sales, newest 2026-11-29 at $315
+- **PSA 7**: 6 sales, newest 2026-11-25 at $360
+- **PSA 6**: 1 sale, newest 2026-06-25 at $426
+- **PSA 5**: 1 sale, newest 2026-07-14 at $257
+- **PSA 4**: 1 sale, newest 2026-09-02 at $340
+- **PSA 3**: 1 sale, newest 2026-12-06 at $205
+- **PSA 1**: 4 sales, newest 2026-11-06 at $300
+- **CGC 10**: 14 sales, newest 2026-11-19 at $420
+- **CGC 9.5**: 9 sales, newest 2026-10-28 at $853
+- **CGC 9**: 16 sales, newest 2026-11-20 at $421
+- **CGC 8.5**: 11 sales, newest 2026-11-29 at $288
+- **CGC 8**: 1 sale, newest 2026-02-22 at $210
+- **BGS 10**: 9 sales, newest 2026-10-29 at $1,525
+- **BGS 9.5**: 15 sales, newest 2026-12-02 at $650
+- **BGS 9**: 7 sales, newest 2026-12-06 at $434
+- **BGS 8.5**: 2 sales, newest 2026-11-11 at $330
+- **BGS 8**: 1 sale, newest 2026-01-18 at $200
+- **BGS 7.5**: 1 sale, newest 2026-07-15 at $356
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $312
+- **CGC 6**: 1 sale, newest 2026-05-06 at $275
+- **CGC 6.5**: 2 sales, newest 2026-08-20 at $399
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $288
+- **CGC Pristine 10**: 15 sales, newest 2026-11-18 at $1,126
+- **PSA 8.5**: 1 sale, newest 2026-12-03 at $346
+- **SGC 10**: 3 sales, newest 2026-08-09 at $650
+- **SGC 9**: 1 sale, newest 2026-07-09 at $435
+- **SGC 9.5**: 2 sales, newest 2026-06-14 at $456
 
 ## 2021 Pokémon Evolving Skies Rayquaza VMAX #218/203 Alternate Art
 `rayquaza-vmax-evolving-skies-alt-art-218` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
