@@ -47,3 +47,19 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     }
 
 }
+
+// 11 Dec 2026: iOS 27 stops apps at launch that don't use scenes ("UIApplicationEvaluateRuntimeIssueForNoSceneLifecycleAdoption").
+// This scene delegate lets iOS open the app in a scene; the Main storyboard (Capacitor's web view) is loaded into it by iOS.
+class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+    var window: UIWindow?
+
+    func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+        for ctx in URLContexts {
+            _ = ApplicationDelegateProxy.shared.application(UIApplication.shared, open: ctx.url, options: [:])
+        }
+    }
+
+    func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
+        _ = ApplicationDelegateProxy.shared.application(UIApplication.shared, continue: userActivity, restorationHandler: { _ in })
+    }
+}
