@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 231085 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 231306 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47003,9 +47003,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-11-01 at $89
 
 ## 2021 Pokémon Chilling Reign Tornadus V #185/198 Alternate Art
-`tornadus-v-chilling-reign-alt-art-185` · checked 2026-12-06 · -
+`tornadus-v-chilling-reign-alt-art-185` · checked 2026-12-11 · https://alt.xyz/itm/bb53da63-8d5e-4182-b37f-b7154990243b/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-09 at $89
+- **PSA 10**: 17 sales, newest 2026-12-10 at $100
+- **PSA 9**: 15 sales, newest 2026-11-13 at $38
+- **PSA 8**: 5 sales, newest 2026-08-27 at $19
+- **PSA 7**: 1 sale, newest 2026-10-15 at $28
+- **CGC 10**: 12 sales, newest 2026-10-28 at $28
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $25
+- **CGC 9**: 12 sales, newest 2026-11-20 at $80
+- **CGC 8.5**: 1 sale, newest 2026-02-05 at $21
+- **CGC 8**: 2 sales, newest 2026-11-01 at $20
+- **BGS 10**: 1 sale, newest 2026-07-31 at $163
+- **BGS 9.5**: 1 sale, newest 2026-04-21 at $16
+- **BGS 9**: 1 sale, newest 2026-08-15 at $30
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $19
+- **CGC Pristine 10**: 5 sales, newest 2026-05-17 at $113
 
 ## 2021 Pokémon Chilling Reign Zeraora V #166/198 Alternate Art
 `zeraora-v-chilling-reign-alt-art-166` · checked 2026-12-06 · -
@@ -51314,9 +51327,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-03 at $80
 
 ## Pokémon SV Black Star Promo #210 Tornadus
-`tornadus-sv-black-star-promo-210-holo` · checked 2026-12-07 · -
+`tornadus-sv-black-star-promo-210-holo` · checked 2026-12-11 · https://alt.xyz/itm/69a6896b-ecec-4ca7-b9b5-8585ebe988a8/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $475
+- **PSA 10**: 15 sales, newest 2026-11-21 at $50
+- **PSA 9**: 16 sales, newest 2026-12-02 at $15
+- **PSA 8**: 15 sales, newest 2026-12-05 at $14
+- **PSA 7**: 7 sales, newest 2026-11-16 at $5
+- **PSA 6**: 3 sales, newest 2026-06-14 at $10
+- **CGC 10**: 16 sales, newest 2026-12-06 at $16
+- **CGC 9.5**: 15 sales, newest 2026-11-18 at $2
+- **CGC 9**: 16 sales, newest 2026-11-08 at $11
+- **CGC 8.5**: 11 sales, newest 2026-10-16 at $14
+- **CGC 8**: 3 sales, newest 2026-10-11 at $8
+- **CGC 7**: 1 sale, newest 2026-01-28 at $12
+- **BGS 9.5**: 2 sales, newest 2026-11-08 at $29
+- **BGS 9**: 1 sale, newest 2026-01-22 at $15
+- **BGS 8.5**: 1 sale, newest 2026-05-25 at $9
+- **BGS 8**: 2 sales, newest 2026-04-30 at $10
+- **CGC 6**: 1 sale, newest 2026-11-15 at $7
+- **CGC 7.5**: 5 sales, newest 2026-10-25 at $6
+- **CGC Authentic**: 8 sales, newest 2026-10-25 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $31
 
 ## Pokémon SV Black Star Promo #213 Feraligatr
 `feraligatr-sv-black-star-promo-213-holo` · checked 2026-12-10 · https://alt.xyz/itm/be19eb26-7c3c-4d51-ac50-bcc89787256b/sold
