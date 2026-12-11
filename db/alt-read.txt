@@ -5415,3 +5415,5 @@ charizard-japanese-intense-fight-in-the-destroyed-sky-92-holo | ONEREAD-DONE | 2
 chien-pao-ex-paldea-evolved-special-illustration-rare-261 | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 86 from Alt; pop 25 grades
 gyarados-ex-holon-phantoms-gold-star-102 | ONEREAD-DONE | 2026-12-11 | replaced 11 sales of the last 12 months with 223 from Alt; pop 55 grades
 haxorus-ar-japanese-black-bolt-152 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 78 from Alt; pop 21 grades
+alakazam-japanese-miracle-crystal-gold-star-033 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 39 from Alt; pop 34 grades
+blissey-heartgold-soulsilver-holo-106 | ONEREAD-DONE | 2026-12-11 | replaced 94 sales of the last 12 months with 126 from Alt; pop 30 grades
