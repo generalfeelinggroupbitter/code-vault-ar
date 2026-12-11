@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 265416 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 265753 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23372,11 +23372,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-13 at $880
 
 ## 2002 Pokémon Aquapolis Holo Crystal Nidoking #150/165
-`crystal-nidoking-aquapolis-holo-150` · checked 2026-12-03 · Fanatics
+`crystal-nidoking-aquapolis-holo-150` · checked 2026-12-12 · Fanatics, https://alt.xyz/itm/af001ea5-ffa0-443b-a0fa-27ff562068ef/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $3,480
-- **PSA 8**: 1 sale, newest 2026-11-30 at $2,370
-- **PSA 2**: 1 sale, newest 2026-11-23 at $520
+- **PSA 10**: 16 sales, newest 2026-12-03 at $29,044
+- **PSA 9**: 16 sales, newest 2026-12-09 at $3,500
+- **PSA 8**: 15 sales, newest 2026-12-07 at $2,850
+- **PSA 7**: 14 sales, newest 2026-12-07 at $2,100
+- **PSA 6**: 13 sales, newest 2026-12-06 at $1,300
+- **PSA 5**: 11 sales, newest 2026-11-28 at $1,300
+- **PSA 4**: 14 sales, newest 2026-11-29 at $810
+- **PSA 3**: 11 sales, newest 2026-10-28 at $685
+- **PSA 2**: 14 sales, newest 2026-11-23 at $520
+- **PSA 1**: 16 sales, newest 2026-11-27 at $650
+- **CGC 9**: 2 sales, newest 2026-11-20 at $2,607
+- **CGC 8.5**: 4 sales, newest 2026-12-11 at $2,200
+- **CGC 8**: 2 sales, newest 2026-11-29 at $1,775
+- **BGS 9.5**: 6 sales, newest 2026-11-13 at $4,199
+- **BGS 9**: 15 sales, newest 2026-12-03 at $2,340
+- **BGS 8.5**: 10 sales, newest 2026-11-06 at $3,675
+- **BGS 8**: 6 sales, newest 2026-10-17 at $2,700
+- **BGS 5**: 1 sale, newest 2026-06-07 at $719
+- **BGS 6.5**: 1 sale, newest 2026-04-18 at $771
+- **BGS 7.5**: 1 sale, newest 2026-05-17 at $1,499
+- **CGC 3.5**: 1 sale, newest 2026-12-02 at $860
+- **CGC 4**: 1 sale, newest 2026-11-15 at $800
+- **CGC 4.5**: 1 sale, newest 2026-10-07 at $999
+- **CGC 5**: 2 sales, newest 2026-11-07 at $950
+- **CGC 5.5**: 1 sale, newest 2026-10-02 at $1,234
+- **CGC 6**: 2 sales, newest 2026-11-10 at $1,300
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $1,300
+- **CGC 7.5**: 1 sale, newest 2026-11-28 at $1,525
+- **PSA 1.5**: 1 sale, newest 2026-01-15 at $550
 
 ## 2002 Pokémon Aquapolis Holo Electrode #H7/165
 `electrode-aquapolis-holo-h7` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/f4a74429-ffee-4ba5-b661-73315bd6bd7e/sold
@@ -27178,9 +27204,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 5**: 1 sale, newest 2026-04-23 at $16
 
 ## 2002 Pokémon Legendary Collection Holo Dark Dragonite #5/110
-`dark-dragonite-legendary-collection-holo-5` · checked 2026-12-03 · Fanatics
+`dark-dragonite-legendary-collection-holo-5` · checked 2026-12-12 · Fanatics, https://alt.xyz/itm/bf1afce0-2caa-4ed6-bc2a-2e373603bd28/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-02 at $500
+- **PSA 10**: 4 sales, newest 2026-10-25 at $51,240
+- **PSA 9**: 10 sales, newest 2026-11-26 at $960
+- **PSA 8**: 14 sales, newest 2026-12-06 at $382
+- **PSA 7**: 15 sales, newest 2026-11-23 at $198
+- **PSA 6**: 10 sales, newest 2026-11-05 at $145
+- **PSA 5**: 8 sales, newest 2026-10-10 at $150
+- **PSA 4**: 10 sales, newest 2026-11-04 at $100
+- **PSA 3**: 5 sales, newest 2026-10-10 at $85
+- **PSA 2**: 1 sale, newest 2026-10-14 at $80
+- **PSA 1**: 13 sales, newest 2026-11-08 at $103
+- **CGC 10**: 11 sales, newest 2026-10-24 at $4,605
+- **CGC 9**: 9 sales, newest 2026-10-09 at $500
+- **CGC 8.5**: 12 sales, newest 2026-11-04 at $462
+- **CGC 7**: 2 sales, newest 2026-10-11 at $210
+- **BGS 9.5**: 2 sales, newest 2026-08-24 at $5,000
+- **BGS 9**: 1 sale, newest 2026-04-05 at $305
+- **BGS 8.5**: 6 sales, newest 2026-11-03 at $300
+- **BGS 8**: 1 sale, newest 2026-03-03 at $188
+- **BGS 7.5**: 1 sale, newest 2026-05-26 at $170
+- **CGC 6**: 2 sales, newest 2026-11-26 at $119
+- **CGC 6.5**: 1 sale, newest 2026-04-02 at $100
+- **CGC 7.5**: 2 sales, newest 2026-07-10 at $150
+- **PSA 8.5**: 2 sales, newest 2026-06-28 at $251
 
 ## 2002 Pokémon Legendary Collection Holo Dark Persian #6/110
 `dark-persian-legendary-collection-holo-6` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/18661118-9d75-49b9-916e-9342d120a5ad/sold
