@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269197 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269248 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33225,9 +33225,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-15 at $350
 
 ## 2004 Pokémon EX FireRed & LeafGreen Krabby #66 Reverse Holo
-`krabby-ex-firered-leafgreen-reverse-holo-66` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`krabby-ex-firered-leafgreen-reverse-holo-66` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/4e74633f-f4d3-401e-8160-26bb5c816d55/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-23 at $112
+- **PSA 10**: 3 sales, newest 2026-10-11 at $2,190
+- **PSA 9**: 7 sales, newest 2026-10-13 at $250
+- **PSA 8**: 7 sales, newest 2026-11-08 at $64
+- **PSA 7**: 3 sales, newest 2026-09-22 at $61
+- **PSA 6**: 1 sale, newest 2026-06-19 at $19
+- **PSA 2**: 1 sale, newest 2026-07-03 at $36
+- **CGC 10**: 11 sales, newest 2026-11-22 at $192
+- **CGC 9.5**: 1 sale, newest 2026-01-30 at $13
+- **CGC 9**: 2 sales, newest 2026-09-22 at $40
+- **CGC 8.5**: 1 sale, newest 2026-09-07 at $26
+- **CGC 8**: 2 sales, newest 2026-11-07 at $33
+- **CGC 7**: 1 sale, newest 2026-07-12 at $12
+- **BGS 9**: 1 sale, newest 2026-09-03 at $26
+- **CGC 7.5**: 3 sales, newest 2026-10-22 at $35
+- **CGC Pristine 10**: 1 sale, newest 2026-01-25 at $85
 
 ## 2004 Pokémon EX FireRed & LeafGreen Magnemite #68 Reverse Holo
 `magnemite-ex-firered-leafgreen-reverse-holo-68` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -46578,12 +46592,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-11 at $59
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon 1st Edition Holo
-`leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
+`leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-12 · https://alt.xyz/itm/e09c5134-9ec0-4026-89e2-f36ce9583284/sold
 
-- **PSA 10**: 31 sales, newest 2026-11-29 at $360
-- **PSA 9**: 14 sales, newest 2026-09-27 at $124
-- **PSA 8**: 4 sales, newest 2026-09-13 at $42
-- **BGS 8.5**: 2 sales, newest 2026-04-11 at $40
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,800
+- **PSA 9**: 14 sales, newest 2026-11-22 at $500
+- **PSA 8**: 10 sales, newest 2026-11-01 at $252
+- **PSA 7**: 4 sales, newest 2026-10-27 at $238
+- **PSA 6**: 4 sales, newest 2026-09-26 at $99
+- **PSA 5**: 2 sales, newest 2026-12-09 at $78
+- **PSA 1**: 2 sales, newest 2026-01-18 at $52
+- **BGS 9.5**: 2 sales, newest 2026-09-16 at $880
+- **BGS 8**: 1 sale, newest 2026-07-03 at $86
+- **BGS Black Label 10**: 2 sales, newest 2026-10-25 at $12,505
+- **PSA 8.5**: 1 sale, newest 2026-05-10 at $180
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon Lv.X 1st Edition Holo
 `leafeon-lv-x-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/e09c5134-9ec0-4026-89e2-f36ce9583284/sold

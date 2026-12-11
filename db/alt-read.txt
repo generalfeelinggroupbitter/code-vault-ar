@@ -6159,3 +6159,5 @@ kadabra-japanese-topsun-blue-back-64 | ONEREAD-DONE | 2026-12-12 | replaced 0 sa
 kangaskhan-ex-firered-leafgreen-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 68 from Alt; pop 29 grades
 kangaskhan-ex-firered-leafgreen-reverse-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 73 from Alt; pop 23 grades
 karen-s-rapidash-japanese-vs-series-1st-edition-holo-87 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 72 from Alt; pop 20 grades
+krabby-ex-firered-leafgreen-reverse-holo-66 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 44 from Alt; pop 25 grades
+leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 51 sales of the last 12 months with 58 from Alt; pop 18 grades
