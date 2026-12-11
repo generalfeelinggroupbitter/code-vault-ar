@@ -5593,3 +5593,5 @@ mew-crown-zenith-gg10 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last
 mew-ex-sar-japanese-151-205 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 101 from Alt; pop 29 grades
 mew-vmax-fusion-strike-alt-art-269 | ONEREAD-DONE | 2026-12-11 | replaced 50 sales of the last 12 months with 137 from Alt; pop 41 grades
 mewtwo-ar-japanese-151-183 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 218 from Alt; pop 30 grades
+mewtwo-japanese-base-expansion-pack-1st-edition-holo-118 | ONEREAD-DONE | 2026-12-11 | replaced 59 sales of the last 12 months with 90 from Alt; pop 35 grades
+mewtwo-japanese-gift-box-mew-gold-star-002 | ONEREAD-DONE | 2026-12-11 | replaced 22 sales of the last 12 months with 180 from Alt; pop 47 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 254780 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 254969 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19693,12 +19693,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-19 at $3,750
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mewtwo #118 Holo 1st Edition
-`mewtwo-japanese-base-expansion-pack-1st-edition-holo-118` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`mewtwo-japanese-base-expansion-pack-1st-edition-holo-118` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/2263093d-060c-4dc7-8932-b0498bb5f5b1/sold
 
-- **PSA 10**: 56 sales, newest 2026-11-29 at $3,250
-- **PSA 9**: 1 sale, newest 2026-10-30 at $2,228
-- **PSA 5**: 1 sale, newest 2026-11-16 at $360
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $630
+- **PSA 10**: 16 sales, newest 2026-12-06 at $3,850
+- **PSA 9**: 16 sales, newest 2026-12-01 at $1,375
+- **PSA 8**: 16 sales, newest 2026-11-01 at $815
+- **PSA 7**: 10 sales, newest 2026-08-09 at $600
+- **PSA 6**: 7 sales, newest 2026-08-25 at $345
+- **PSA 5**: 3 sales, newest 2026-11-15 at $360
+- **PSA 4**: 1 sale, newest 2026-09-10 at $333
+- **PSA 1**: 4 sales, newest 2026-11-06 at $540
+- **CGC 10**: 2 sales, newest 2026-11-23 at $2,125
+- **CGC 9**: 1 sale, newest 2026-08-02 at $784
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $630
+- **BGS 10**: 1 sale, newest 2026-09-20 at $6,600
+- **BGS 9.5**: 6 sales, newest 2026-10-01 at $1,525
+- **CGC 6.5**: 1 sale, newest 2026-09-27 at $335
+- **PSA 8.5**: 1 sale, newest 2026-04-02 at $825
+- **PSA Authentic**: 1 sale, newest 2026-10-04 at $1,410
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Ninetales #104 Holo 1st Edition
 `ninetales-japanese-base-expansion-pack-1st-edition-holo-104` · checked 2026-12-04 · Fanatics Collect
@@ -38625,18 +38637,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-02 at $220
 
 ## 2005 Pokémon Japanese Gift Box Mew Gold Star Mewtwo #002 Holo Unlimited
-`mewtwo-japanese-gift-box-mew-gold-star-002` · checked 2026-12-05 · -
+`mewtwo-japanese-gift-box-mew-gold-star-002` · checked 2026-12-11 · https://alt.xyz/itm/5f4912ec-c3f5-49df-b31f-c782d84d4872/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $33,000
-- **PSA 9**: 3 sales, newest 2026-09-19 at $6,600
-- **PSA 8**: 2 sales, newest 2026-05-17 at $3,152
-- **PSA 7**: 3 sales, newest 2026-11-16 at $2,760
-- **PSA 6**: 5 sales, newest 2026-11-18 at $2,099
-- **PSA 5**: 1 sale, newest 2026-11-09 at $1,710
-- **PSA 4**: 2 sales, newest 2026-11-16 at $1,410
-- **PSA 3**: 3 sales, newest 2026-02-25 at $600
-- **PSA 2**: 2 sales, newest 2026-02-19 at $600
-- **PSA 1**: 2 sales, newest 2026-04-02 at $735
+- **PSA 10**: 16 sales, newest 2026-11-29 at $40,260
+- **PSA 9**: 16 sales, newest 2026-11-12 at $7,903
+- **PSA 8**: 16 sales, newest 2026-12-10 at $4,800
+- **PSA 7**: 16 sales, newest 2026-12-07 at $2,800
+- **PSA 6**: 17 sales, newest 2026-11-24 at $2,499
+- **PSA 5**: 14 sales, newest 2026-11-16 at $2,180
+- **PSA 4**: 15 sales, newest 2026-11-19 at $1,400
+- **PSA 3**: 14 sales, newest 2026-12-02 at $1,540
+- **PSA 2**: 15 sales, newest 2026-11-28 at $1,030
+- **PSA 1**: 15 sales, newest 2026-11-29 at $1,000
+- **CGC 10**: 1 sale, newest 2026-11-30 at $40,000
+- **CGC 8**: 2 sales, newest 2026-12-01 at $2,000
+- **CGC 7**: 1 sale, newest 2026-06-30 at $1,900
+- **BGS 9**: 3 sales, newest 2026-12-08 at $7,250
+- **BGS 8.5**: 2 sales, newest 2026-10-22 at $4,350
+- **BGS 8**: 4 sales, newest 2026-12-06 at $2,040
+- **BGS 6.5**: 1 sale, newest 2026-10-11 at $1,890
+- **BGS 7**: 4 sales, newest 2026-09-06 at $1,952
+- **BGS 7.5**: 1 sale, newest 2026-10-04 at $2,782
+- **BGS Authentic**: 2 sales, newest 2026-11-22 at $1,025
+- **CGC 3.5**: 1 sale, newest 2026-09-18 at $950
+- **CGC 4.5**: 1 sale, newest 2026-06-12 at $980
+- **CGC 5**: 1 sale, newest 2026-12-06 at $1,225
+- **CGC 5.5**: 4 sales, newest 2026-08-20 at $1,475
+- **PSA 2.5**: 1 sale, newest 2026-11-29 at $1,450
+- **PSA Authentic**: 1 sale, newest 2026-10-18 at $2,666
 
 ## 2005 Pokémon Japanese Gift Box Mew Gold Star Pikachu #001 Holo Unlimited
 `pikachu-japanese-gift-box-mew-gold-star-001` · checked 2026-12-05 · -
