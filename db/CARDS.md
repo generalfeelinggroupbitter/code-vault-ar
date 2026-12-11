@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 266967 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 267106 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32904,9 +32904,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-10-11 at $77
 
 ## 2004 Pokémon EX FireRed & LeafGreen Ditto #4 Holo
-`ditto-ex-firered-leafgreen-holo-4` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`ditto-ex-firered-leafgreen-holo-4` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/da54232b-60b4-4032-8706-09f1e08da064/sold
 
-- **PSA 9**: 1 sale, newest 2025-08-02 at $51
+- **PSA 10**: 4 sales, newest 2026-11-12 at $9,440
+- **PSA 9**: 15 sales, newest 2026-11-26 at $427
+- **PSA 8**: 5 sales, newest 2026-10-17 at $325
+- **PSA 7**: 5 sales, newest 2026-09-19 at $69
+- **PSA 6**: 2 sales, newest 2026-08-20 at $110
+- **PSA 4**: 1 sale, newest 2026-05-24 at $50
+- **CGC 10**: 7 sales, newest 2026-11-04 at $1,525
+- **CGC 9.5**: 5 sales, newest 2026-09-23 at $355
+- **CGC 9**: 5 sales, newest 2026-10-15 at $225
+- **CGC 8.5**: 3 sales, newest 2026-11-11 at $270
+- **CGC 8**: 3 sales, newest 2026-07-09 at $60
+- **CGC 7**: 1 sale, newest 2026-08-09 at $86
+- **BGS 9**: 1 sale, newest 2025-12-28 at $69
+- **CGC 4**: 1 sale, newest 2026-10-04 at $49
+- **CGC 7.5**: 2 sales, newest 2026-12-09 at $77
+- **CGC Authentic**: 1 sale, newest 2026-01-29 at $110
+- **PSA Authentic**: 1 sale, newest 2026-06-09 at $180
 
 ## 2004 Pokémon EX FireRed & LeafGreen Doduo #62 Reverse Holo
 `doduo-ex-firered-leafgreen-reverse-holo-62` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -35457,9 +35473,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-29 at $264
 
 ## 2005 Pokémon EX Delta Species Ditto Charmander #61 Reverse Holo
-`ditto-charmander-ex-delta-species-reverse-holo-61` · checked 2026-12-06 · eBay
+`ditto-charmander-ex-delta-species-reverse-holo-61` · checked 2026-12-12 · eBay, https://alt.xyz/itm/2428e76b-ccfe-4268-8ebb-b7e9f0525922/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $5,520
+- **PSA 10**: 11 sales, newest 2026-11-15 at $6,300
+- **PSA 9**: 15 sales, newest 2026-12-10 at $974
+- **PSA 8**: 14 sales, newest 2026-12-08 at $467
+- **PSA 7**: 10 sales, newest 2026-11-29 at $349
+- **PSA 6**: 3 sales, newest 2026-10-18 at $367
+- **PSA 5**: 2 sales, newest 2026-10-26 at $330
+- **PSA 1**: 5 sales, newest 2026-10-11 at $350
+- **CGC 10**: 2 sales, newest 2026-09-18 at $1,850
+- **CGC 9.5**: 2 sales, newest 2026-05-20 at $449
+- **CGC 9**: 3 sales, newest 2026-11-28 at $749
+- **CGC 8.5**: 8 sales, newest 2026-11-01 at $366
+- **CGC 8**: 1 sale, newest 2026-09-06 at $360
+- **BGS 9**: 2 sales, newest 2026-10-26 at $915
+- **BGS 8.5**: 1 sale, newest 2026-11-07 at $432
+- **BGS 7.5**: 1 sale, newest 2026-08-09 at $162
+- **CGC 6.5**: 1 sale, newest 2026-08-04 at $250
 
 ## 2005 Pokémon EX Delta Species Ditto Geodude #62 Reverse Holo
 `ditto-geodude-ex-delta-species-reverse-holo-62` · checked 2026-12-06 · eBay
