@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268486 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268572 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -668,9 +668,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2025-07-07 at $150
 
 ## 1995 Pokémon Japanese Topsun Green Back Haunter #93
-`haunter-japanese-topsun-green-back-93` · checked 2026-12-05 · -
+`haunter-japanese-topsun-green-back-93` · checked 2026-12-12 · https://alt.xyz/itm/1636d1c1-368b-43e0-8e27-cc664b3f1764/sold
 
-- **PSA 9**: 1 sale, newest 2026-04-27 at $219
+- **PSA 10**: 1 sale, newest 2026-03-24 at $403
+- **PSA 9**: 5 sales, newest 2026-11-21 at $500
+- **PSA 8**: 2 sales, newest 2026-04-17 at $85
+- **PSA 7**: 1 sale, newest 2026-04-20 at $38
+- **PSA 5**: 2 sales, newest 2026-11-20 at $38
+- **PSA 3**: 1 sale, newest 2026-09-30 at $60
+- **PSA 1**: 1 sale, newest 2026-10-26 at $81
 
 ## 1995 Pokémon Japanese Topsun Green Back Hitmonchan #107
 `hitmonchan-japanese-topsun-green-back-107` · checked 2026-12-05 · -
@@ -33087,10 +33093,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-12-03 at $1,400
 
 ## 2004 Pokémon EX FireRed & LeafGreen Haunter #34 Reverse Holo
-`haunter-ex-firered-leafgreen-reverse-holo-34` · checked 2026-12-08 · eBay, Fanatics, Alt, Goldin, Heritage
+`haunter-ex-firered-leafgreen-reverse-holo-34` · checked 2026-12-12 · eBay, Fanatics, Alt, Goldin, Heritage, https://alt.xyz/itm/f0d05cac-2167-492a-8cf3-f2fded6c29c7/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-24 at $15,000
-- **CGC 6**: 1 sale, newest 2026-11-03 at $89
+- **PSA 10**: 4 sales, newest 2026-11-09 at $7,250
+- **PSA 9**: 15 sales, newest 2026-11-22 at $800
+- **PSA 8**: 16 sales, newest 2026-12-07 at $470
+- **PSA 7**: 6 sales, newest 2026-12-08 at $225
+- **PSA 6**: 3 sales, newest 2026-08-30 at $121
+- **PSA 1**: 2 sales, newest 2026-11-22 at $240
+- **CGC 10**: 4 sales, newest 2026-04-17 at $599
+- **CGC 9.5**: 5 sales, newest 2026-09-23 at $550
+- **CGC 9**: 6 sales, newest 2026-10-19 at $600
+- **CGC 8.5**: 5 sales, newest 2026-11-03 at $423
+- **CGC 8**: 1 sale, newest 2026-05-10 at $170
+- **CGC 7**: 3 sales, newest 2026-12-11 at $225
+- **BGS 9.5**: 1 sale, newest 2026-06-07 at $810
+- **CGC 6**: 2 sales, newest 2026-11-21 at $90
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $103
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $6,012
+- **PSA 8.5**: 1 sale, newest 2026-11-26 at $300
 
 ## 2004 Pokémon EX FireRed & LeafGreen Hypno #25 Reverse Holo
 `hypno-ex-firered-leafgreen-reverse-holo-25` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics

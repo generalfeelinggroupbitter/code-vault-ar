@@ -6141,3 +6141,5 @@ geodude-ex-legend-maker-reverse-holo-53 | ONEREAD-DONE | 2026-12-12 | replaced 1
 gulpin-ex-crystal-guardians-reverse-holo-33 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 32 from Alt; pop 21 grades
 gyarados-ex-ex-firered-leafgreen-holo-109 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 182 from Alt; pop 43 grades
 gyarados-japanese-topsun-blue-back-130 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 27 from Alt; pop 14 grades
+haunter-ex-firered-leafgreen-reverse-holo-34 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 77 from Alt; pop 29 grades
+haunter-japanese-topsun-green-back-93 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 13 from Alt; pop 10 grades
