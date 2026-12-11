@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 251648 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 251714 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48482,9 +48482,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-11 at $2,912
 
 ## 2018 Pokémon Japanese SM Promo Center Tokyo DX Opening Gentlemanly Pikachu #210
-`gentlemanly-pikachu-sm-promo-center-210` · checked 2026-12-07 · -
+`gentlemanly-pikachu-sm-promo-center-210` · checked 2026-12-11 · https://alt.xyz/itm/d3003afc-cfc0-4327-84f5-3e8103915bd4/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $750
+- **PSA 10**: 15 sales, newest 2026-12-03 at $1,680
+- **PSA 9**: 16 sales, newest 2026-12-09 at $875
+- **PSA 8**: 4 sales, newest 2026-12-06 at $308
+- **PSA 7**: 3 sales, newest 2026-10-14 at $368
+- **PSA 5**: 1 sale, newest 2026-04-30 at $299
+- **PSA 4**: 1 sale, newest 2026-10-30 at $299
+- **PSA 1**: 3 sales, newest 2026-10-05 at $224
+- **CGC 10**: 4 sales, newest 2026-10-11 at $810
+- **CGC 9.5**: 1 sale, newest 2026-02-25 at $642
+- **CGC 8**: 3 sales, newest 2026-06-14 at $550
+- **CGC Pristine 10**: 3 sales, newest 2026-05-29 at $2,500
+- **PSA Authentic**: 1 sale, newest 2026-10-19 at $3,000
 
 ## 2018 Pokémon Japanese Sun & Moon Promo Center 20th Anniversary Pikachu #224
 `20th-anniversary-pikachu-sm-promo-center-224` · checked 2026-12-11 · https://alt.xyz/itm/a5b44258-9e55-4011-81c7-fe2087451f23/sold
@@ -51243,9 +51254,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-04 at $65
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Geodude #074 Poke Ball Reverse Holo
-`geodude-poke-ball-reverse-japanese-151-074` · checked 2026-12-07 · -
+`geodude-poke-ball-reverse-japanese-151-074` · checked 2026-12-11 · https://alt.xyz/itm/20776b3f-c9f5-493d-98da-6453f125b50f/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $51
+- **PSA 9**: 2 sales, newest 2026-08-18 at $11
+- **CGC 10**: 4 sales, newest 2026-10-07 at $21
+- **CGC 9**: 2 sales, newest 2026-11-02 at $9
+- **CGC Pristine 10**: 5 sales, newest 2026-11-22 at $14
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Goldeen #118 Master Ball Reverse Holo
 `goldeen-master-ball-reverse-japanese-151-118` · checked 2026-12-07 · -
