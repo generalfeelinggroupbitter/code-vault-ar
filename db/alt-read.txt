@@ -6106,3 +6106,12 @@ darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo | ONEREAD-DONE | 2026-12-1
 darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 43 sales of the last 12 months with 45 from Alt; pop 24 grades
 deck-battle-extra-rule-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 74 from Alt; pop 23 grades
 deoxys-ex-emerald-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 117 from Alt; pop 33 grades
+baltoy-ex-power-keepers-reverse-holo-44 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+bellossom-japanese-wind-from-the-sea-holo-20 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2002 Pokemon Wind From the Sea Japanese 1st Edition Holo Bellossom #20 (x3)
+blastoise-japanese-diamond-pearl-shining-darkness-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+camerupt-ex-crystal-guardians-holo-3 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+carvanha-ex-ruby-sapphire-reverse-holo-51 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+celebi-japanese-neo-genesis-holo-251 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2000 Pokemon Neo 3 Awakening Legends Japanese Holo Celebi #251 / 2000 Pokemon Neo 3 Japanese Holo Celebi #251 / 2000 Pokemon Neo Premium File 3 Japanese Holo Celebi #251
+charizard-skyridge-crystal-holo-146 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2025 Pokemon Mega Dream Ex High Class Expansion Japanese Mega Attack Rare Mega Gengar Ex #230 / 2025 Panini Prizm Rookie Variation RJ Harvey #410 / 2024 Optic Downtown Dick Butkus #9
+charizard-skyridge-crystal-reverse-holo-146 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+combusken-ex-emerald-reverse-holo-25 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
