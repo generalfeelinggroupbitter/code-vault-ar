@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 255629 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 255734 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19733,10 +19733,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-04 at $1,410
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Ninetales #104 Holo 1st Edition
-`ninetales-japanese-base-expansion-pack-1st-edition-holo-104` · checked 2026-12-04 · Fanatics Collect
+`ninetales-japanese-base-expansion-pack-1st-edition-holo-104` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/affd1b79-df78-436a-b188-33495b696174/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $960
-- **PSA 8**: 1 sale, newest 2026-11-30 at $138
+- **BGS 8**: 1 sale, newest 2026-08-14 at $70
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Pichu #114 Holo 1st Edition
 `pichu-japanese-base-expansion-pack-1st-edition-holo-114` · checked 2026-12-04 · eBay (3-year)
@@ -50453,9 +50452,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 3 sales, newest 2026-06-09 at $75
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Octillery #TG03
-`octillery-brilliant-stars-tg03` · checked 2026-12-06 · Goldin
+`octillery-brilliant-stars-tg03` · checked 2026-12-11 · Goldin, https://alt.xyz/itm/d5805212-94b0-40d0-b20f-03999af716b6/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-08-24 at $63
+- **PSA 10**: 16 sales, newest 2026-11-30 at $225
+- **PSA 9**: 15 sales, newest 2026-11-22 at $17
+- **PSA 8**: 16 sales, newest 2026-11-22 at $18
+- **PSA 7**: 2 sales, newest 2026-06-14 at $14
+- **PSA 6**: 3 sales, newest 2026-10-08 at $15
+- **CGC 10**: 14 sales, newest 2026-10-18 at $20
+- **CGC 9.5**: 8 sales, newest 2026-10-12 at $29
+- **CGC 9**: 16 sales, newest 2026-11-29 at $12
+- **CGC 8.5**: 4 sales, newest 2026-09-27 at $3
+- **CGC 8**: 2 sales, newest 2026-11-14 at $8
+- **CGC 7**: 2 sales, newest 2026-10-05 at $13
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $10
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $7
+- **CGC Pristine 10**: 6 sales, newest 2026-10-24 at $82
+- **PSA 8.5**: 1 sale, newest 2026-09-17 at $40
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Sylveon V #TG14
 `sylveon-v-brilliant-stars-tg14` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
