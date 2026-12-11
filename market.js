@@ -314,5 +314,28 @@
     box.append(w); return w;
   }
 
-  window.CVMarket = { of, confidence, confBar, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 31, RECENT_DAYS: 31 };
+  // 11 Dec 13:54 (owner): an "i" by the price opens the market rule, written for users
+  const RULE = [
+    ["Sold prices only", "We only use what slabs actually sold for: auctions, buy-it-now and accepted offers. Asking prices don't count."],
+    ["The last month matters most", "The Pokémon market moves fast, so the price comes from the last 5 sales of this exact grade in the last month, with the newest counting most."],
+    ["Just one recent sale", "If only one sold this month, that sale is the price."],
+    ["Matching grades", "A PSA 9, a BGS 9.5 and a CGC 10 sell for about the same, so a recent sale of one helps price the others."],
+    ["No sale this month", "We estimate from the grades just above and below that did sell, using how far apart those grades usually sell (from our database)."],
+    ["Nothing recent nearby", "We use the latest sale of this grade or the grade beside it. These show as an Estimate, not Market."],
+    ["Where sales come from", "eBay, Fanatics, Goldin, Heritage and more, collected over the last 12 months."],
+  ];
+  function ruleSheet() {
+    document.getElementById("cvRule")?.remove();
+    const w = document.createElement("div"); w.id = "cvRule"; w.setAttribute("role", "dialog"); w.setAttribute("aria-label", "How we price a slab");
+    w.style.cssText = "position:fixed;inset:0;z-index:9998;background:rgba(0,0,0,.45);display:flex;align-items:flex-end";
+    const b = document.createElement("div"); b.style.cssText = "width:100%;max-height:82vh;overflow:auto;background:#fff;color:#111;border-radius:22px 22px 0 0;padding:20px 20px calc(18px + env(safe-area-inset-bottom));box-sizing:border-box;font:500 14px/1.5 Poppins,sans-serif";
+    b.innerHTML = '<h3 style="margin:0 0 4px;font:800 19px Poppins,sans-serif">How we price a slab</h3><p style="margin:0 0 12px;color:#6d7178">Same card, same grade, real sales.</p>' +
+      RULE.map(([h, t], i) => '<div style="display:flex;gap:10px;padding:9px 0;border-top:1px solid #f0f0f2"><b style="flex:none;width:22px;height:22px;border-radius:50%;background:#e80012;color:#fff;font:700 12px/22px Poppins,sans-serif;text-align:center">' + (i + 1) + '</b><div><b style="font-weight:700">' + h + "</b><br>" + t + "</div></div>").join("") +
+      '<button type="button" style="width:100%;margin-top:12px;border:0;border-radius:99px;padding:13px;background:#111;color:#fff;font:800 15px Poppins,sans-serif">Got it</button>';
+    w.append(b); w.addEventListener("click", (e) => { if (e.target === w || e.target.tagName === "BUTTON") w.remove(); }); document.body.append(w);
+  }
+  function ruleBtn() { const i = document.createElement("button"); i.type = "button"; i.className = "cvrulei"; i.textContent = "i"; i.setAttribute("aria-label", "How we price a slab");
+    i.style.cssText = "margin-left:6px;width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;background:none;color:inherit;font:700 11px/15px Georgia,serif;padding:0;vertical-align:middle;opacity:.75;cursor:pointer";
+    i.addEventListener("click", (e) => { e.stopPropagation(); ruleSheet(); }); return i; }
+  window.CVMarket = { of, ruleSheet, ruleBtn, confidence, confBar, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 31, RECENT_DAYS: 31 };
 })();

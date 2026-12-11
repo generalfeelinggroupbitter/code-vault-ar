@@ -2264,7 +2264,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   const top = el("div", "v2top");
   if (view === "sales" && last) { top.append(el("span", "v2chip", shortG(last.g)), el("span", "v2cap", "Last sale")); L.append(top, el("div", "v2big", money(last.usd)), el("div", "v2meta", sd(last.d) + "  ·  " + site(last.v))); }
   else { const vh = view === "market" && isScanView() && mk && mk.m && window.CVMarket ? window.CVMarket.vendorHead(mk.m) : null;   // vendor switch on: the price to show a client
-    top.append(el("span", "v2chip", myG), el("span", "v2cap", vh ? vh.cap : mk && (mk.cap || (/^✓? ?Market/.test(mk.label || "") ? "Market" : "")) || "Estimate"));
+    top.append(el("span", "v2chip", myG), el("span", "v2cap", vh ? vh.cap : mk && (mk.cap || (/^✓? ?Market/.test(mk.label || "") ? "Market" : "")) || "Estimate")); if (window.CVMarket && CVMarket.ruleBtn) top.append(CVMarket.ruleBtn());   // 11 Dec: "i" opens how we price a slab
     L.append(top, el("div", "v2big", vh ? vh.big : mk ? mk.text : est ? money(est.v) : data.pending ? "Checking…" : "—"),
       el("div", "v2meta", vh ? vh.meta : mk ? (mk.meta || mk.sub || "") : est ? "from nearby grades" : data.pending ? "new card · checked tonight" : "no sales yet")); }
   hd.append(L, x); info.append(hd, el("div", "v2name", s.name || "")); { const fw = s.foil && s.foil.front && s.foil.front.why; if (fw) { const fl = el("div", "v2meta", "Holo pattern: " + fw); fl.style.cssText = "margin-top:6px;font-size:12px;opacity:.75"; info.append(fl); } }

@@ -854,7 +854,7 @@ window.__fitBrand = function () { const h = document.querySelector(".brand h1");
     <button class="dk" id="swirlBtn" hidden type="button" aria-pressed="false" aria-label="Place swirl" data-tip="Swirl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12m-1.5 0a1.5 1.5 0 1 0 3 0a3.5 3.5 0 1 0-7 0a5.5 5.5 0 1 0 11 0a7.5 7.5 0 1 0-15 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
     <div class="wheel" id="wheel" aria-label="Your slabs">
     <div class="wheel-items" id="wheelItems"></div>
-    <button class="pokeball r3d" id="ballBtn" type="button" aria-expanded="false" aria-label="Open your slabs">
+    <button class="pokeball r3d vaultball" id="ballBtn" type="button" aria-expanded="false" aria-label="Open your slabs">
       <canvas class="relic" id="relic" width="160" height="160"></canvas><span class="pb-count" id="ballCount"></span>
     </button>
     <div class="wheel-tip" id="wheelTip" hidden></div>
@@ -2591,7 +2591,7 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
     L.append(top, el("div", "v2big", cvMoney(last.usd)), el("div", "v2meta", sd(last.d) + "  ·  " + site(last.v)));
   } else {                          // Market: the worked-out value
     const vh = null;   // no vendor price on the display (owner, 8 Dec 2026: vendor price only in Scan & Check)
-    top.append(el("span", "v2chip", myG), el("span", "v2cap", vh ? vh.cap : est && est.last5 ? "Market" : "Estimate"));
+    top.append(el("span", "v2chip", myG), el("span", "v2cap", vh ? vh.cap : est && est.last5 ? "Market" : "Estimate")); if (window.CVMarket && CVMarket.ruleBtn) top.append(CVMarket.ruleBtn());   // 11 Dec: "i" opens how we price a slab
     L.append(top, el("div", "v2big", vh ? vh.big : est ? est.t : "—"), el("div", "v2meta", vh ? vh.meta : est && est.m ? est.m.meta : est && est.br ? est.sub : ""));
   }
   hd.append(L, x); cvDrawer.append(hd);
@@ -2766,14 +2766,27 @@ const relicMat = new THREE.ShaderMaterial({
       return best; }
     void main(){
       vec3 p = normalize(vP), N = normalize(vN);
-      // classic Poké Ball: glossy red top, white bottom, black band and ring, white button
-      float band = smoothstep(0.085, 0.07, abs(p.y));
-      float bd = length(p.xy), front = step(0.0, p.z);
-      float ring = front * smoothstep(0.32, 0.30, bd);
-      float btn = front * smoothstep(0.21, 0.19, bd);
-      vec3 col = p.y > 0.0 ? vec3(0.86, 0.08, 0.10) : vec3(0.94, 0.94, 0.95);
-      col = mix(col, vec3(0.04), max(band, ring));
-      col = mix(col, vec3(0.97), btn);
+      // the Vault Ball (owner, 11 Dec 2026: "not very similar, but people will know I'm throwing" one): our own design.
+      // A tilted split, crimson top over a gunmetal base, a thin gold seam, and a hexagon vault dial instead of a round button.
+      float ca = 0.94, sa = 0.34;                                   // about a 20 degree tilt
+      vec2 r2 = vec2(p.x * ca + p.y * sa, -p.x * sa + p.y * ca);
+      float front = step(0.0, p.z);
+      vec2 q = abs(r2); float hx = max(q.x * 0.866 + q.y * 0.5, q.y);   // hexagon distance on the front
+      float seam = smoothstep(0.05, 0.035, abs(r2.y)) * (1.0 - front * smoothstep(0.30, 0.28, hx));
+      float rimH = front * smoothstep(0.30, 0.28, hx) * smoothstep(0.215, 0.235, hx);
+      float face = front * smoothstep(0.225, 0.205, hx);
+      float core = front * smoothstep(0.085, 0.06, length(r2));
+      float ang = atan(r2.y, r2.x), ticks = front * step(0.13, length(r2)) * step(length(r2), 0.18) * step(0.82, cos(ang * 6.0));
+      float grain = fbm(p * 9.0 + vec3(0.0, 0.0, 3.0));
+      vec3 top = vec3(0.74, 0.05, 0.11) * (0.92 + 0.16 * grain);
+      vec3 base = vec3(0.15, 0.16, 0.19) * (0.85 + 0.3 * fbm(vec3(p.x * 40.0, p.y * 2.0, p.z * 40.0)));   // brushed metal
+      vec3 gold = vec3(0.96, 0.74, 0.34);
+      vec3 col = r2.y > 0.0 ? top : base;
+      col = mix(col, gold, max(seam, rimH));
+      col = mix(col, vec3(0.07, 0.07, 0.09), face);
+      col = mix(col, gold * 0.9, ticks * face);
+      col = mix(col, vec3(1.0, 0.86, 0.55), core);
+      float btn = core;
       vec3 V = normalize(cameraPosition - vW);
       vec3 L1 = normalize(vec3(-0.6, 0.8, 0.7)), L2 = normalize(vec3(0.9, -0.2, -0.4));
       float d1 = max(dot(N, L1), 0.0), d2 = max(dot(N, L2), 0.0);
@@ -2805,15 +2818,15 @@ function setWheel(open) {
 }
 $("ballBtn").addEventListener("click", () => setWheel(!wheelOpen));
 $("wheelScrim").addEventListener("click", () => setWheel(false));
-const WHEEL_MAX = 30;
+const WHEEL_MAX = 60;   // one row; past about 15 the cards overlap more and more
 let wLift = null;
 function renderWheel() {
   const host = $("wheelItems"); host.textContent = ""; wLift = null; $("wheelTip").hidden = true;
   const list = allSlabs().slice(0, WHEEL_MAX), items = list;   // the app adds slabs through Scan & Check, so no add slot here
   $("ballCount").textContent = String(list.length); $("ballCount").hidden = !list.length;
-  // a fanned stack rising from the ball, centred on the case; up to 15 a row on phones, the cards overlap when there are many
+  // a fanned stack rising from the ball, centred on the case, in ONE row; the cards overlap when there are many
   const sr = stage.getBoundingClientRect(), br = $("ballBtn").getBoundingClientRect(), dx = (sr.left + sr.width / 2) - (br.left + br.width / 2);
-  const cell = 74, perRow = Math.min(items.length, narrow() ? 15 : 30), nRows = Math.ceil(items.length / perRow), rowH = 112;
+  const cell = 74, perRow = Math.max(1, items.length), nRows = 1, rowH = 112;   // 11 Dec 13:53 (owner): one condensed row, never a second row; slide a finger along to pick
   const avail = Math.max(120, sr.width - 40), step = Math.min(cell, perRow > 1 ? (avail - 62) / (perRow - 1) : cell), stacked = step < cell - 2;
   $("wheel").classList.toggle("stacked", stacked);
   const t = $("wheelTip"); t.style.bottom = (96 + (nRows - 1) * rowH + 110) + "px"; t.style.left = "calc(50% + " + dx + "px)";
