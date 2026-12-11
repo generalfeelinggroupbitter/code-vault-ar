@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 266648 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 266793 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32872,9 +32872,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-03-01 at $13
 
 ## 2004 Pokémon EX FireRed & LeafGreen Dewgong #3 Holo
-`dewgong-ex-firered-leafgreen-holo-3` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`dewgong-ex-firered-leafgreen-holo-3` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/3de51bc0-6bd8-47ec-a95a-5d20c4f0b8f1/sold
 
-- **PSA 9**: 1 sale, newest 2026-01-30 at $77
+- **PSA 10**: 5 sales, newest 2026-11-08 at $1,890
+- **PSA 9**: 8 sales, newest 2026-11-26 at $206
+- **PSA 8**: 14 sales, newest 2026-11-08 at $91
+- **PSA 7**: 2 sales, newest 2026-12-04 at $41
+- **PSA 6**: 3 sales, newest 2026-08-30 at $31
+- **CGC 10**: 4 sales, newest 2026-10-28 at $513
+- **CGC 9.5**: 2 sales, newest 2026-06-14 at $86
+- **CGC 9**: 9 sales, newest 2026-12-02 at $85
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $35
+- **CGC 5**: 1 sale, newest 2026-03-17 at $30
+- **CGC 7.5**: 1 sale, newest 2026-03-26 at $26
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $1,350
 
 ## 2004 Pokémon EX FireRed & LeafGreen Diglett #61 Reverse Holo
 `diglett-ex-firered-leafgreen-reverse-holo-61` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -41434,10 +41446,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-09-28 at $93
 
 ## 2006 Pokémon EX Holon Phantoms Deoxys #6 Reverse Holo
-`deoxys-ex-holon-phantoms-reverse-holo-6` · checked 2026-12-07 · Fanatics, eBay
+`deoxys-ex-holon-phantoms-reverse-holo-6` · checked 2026-12-12 · Fanatics, eBay, https://alt.xyz/itm/ba0cf79c-38a0-4450-a379-2fc5fcd4e926/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $24,600
-- **PSA 9**: 1 sale, newest 2026-01-07 at $300
+- **PSA 10**: 8 sales, newest 2026-11-26 at $31,200
+- **PSA 9**: 14 sales, newest 2026-12-07 at $1,353
+- **PSA 8**: 14 sales, newest 2026-12-03 at $708
+- **PSA 7**: 5 sales, newest 2026-10-17 at $764
+- **PSA 6**: 7 sales, newest 2026-12-02 at $168
+- **PSA 5**: 3 sales, newest 2026-03-21 at $170
+- **PSA 1**: 11 sales, newest 2026-10-25 at $158
+- **CGC 10**: 12 sales, newest 2026-11-19 at $2,030
+- **CGC 9.5**: 5 sales, newest 2026-11-30 at $741
+- **CGC 9**: 8 sales, newest 2026-12-04 at $820
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $106
+- **CGC 8**: 3 sales, newest 2026-11-15 at $450
+- **BGS 9**: 2 sales, newest 2026-06-16 at $600
+- **BGS 7.5**: 1 sale, newest 2026-11-28 at $241
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $200
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $143
 
 ## 2006 Pokémon EX Holon Phantoms Exeggcute #65 Reverse Holo
 `exeggcute-ex-holon-phantoms-reverse-holo-65` · checked 2026-12-06 · Fanatics, eBay

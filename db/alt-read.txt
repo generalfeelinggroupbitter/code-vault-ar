@@ -6115,3 +6115,5 @@ celebi-japanese-neo-genesis-holo-251 | MACHINE-FAIL | 2026-12-12 | no exact matc
 charizard-skyridge-crystal-holo-146 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2025 Pokemon Mega Dream Ex High Class Expansion Japanese Mega Attack Rare Mega Gengar Ex #230 / 2025 Panini Prizm Rookie Variation RJ Harvey #410 / 2024 Optic Downtown Dick Butkus #9
 charizard-skyridge-crystal-reverse-holo-146 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 combusken-ex-emerald-reverse-holo-25 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+deoxys-ex-holon-phantoms-reverse-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 96 from Alt; pop 33 grades
+dewgong-ex-firered-leafgreen-holo-3 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 52 from Alt; pop 26 grades
