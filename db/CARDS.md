@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 242050 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 242183 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49296,11 +49296,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-04 at $95
 
 ## 2022 Pokémon Japanese Lost Abyss Aerodactyl V #106/100 Alt Art
-`aerodactyl-v-japanese-lost-abyss-alt-art-106` · checked 2026-12-07 · -
+`aerodactyl-v-japanese-lost-abyss-alt-art-106` · checked 2026-12-11 · https://alt.xyz/itm/745961d3-ea38-4451-89b7-34d64a8e6d66/sold
 
-- **PSA 10**: 21 sales, newest 2026-12-04 at $157
-- **PSA 9**: 5 sales, newest 2026-08-07 at $132
-- **BGS 9.5**: 1 sale, newest 2026-09-23 at $89
+- **PSA 10**: 24 sales, newest 2026-12-06 at $196
+- **PSA 9**: 16 sales, newest 2026-12-06 at $115
+- **PSA 8**: 2 sales, newest 2026-09-20 at $92
+- **PSA 7**: 2 sales, newest 2026-10-01 at $79
+- **CGC 10**: 16 sales, newest 2026-11-19 at $200
+- **CGC 8.5**: 5 sales, newest 2026-12-10 at $72
+- **BGS 10**: 6 sales, newest 2026-11-01 at $163
+- **BGS 9.5**: 7 sales, newest 2026-10-25 at $108
+- **CGC 7.5**: 2 sales, newest 2026-08-01 at $55
+- **CGC Pristine 10**: 15 sales, newest 2026-11-15 at $188
 
 ## 2022 Pokémon Japanese Lost Abyss Aerodactyl VSTAR #118/100 Hyper Rare
 `aerodactyl-vstar-japanese-lost-abyss-hyper-rare-118` · checked 2026-12-07 · -
@@ -50720,9 +50727,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-24 at $70
 
 ## 2024 Pokémon Japanese Paradise Dragona Alolan Exeggutor ex #89 SAR
-`alolan-exeggutor-ex-sar-japanese-paradise-dragona-89` · checked 2026-12-07 · -
+`alolan-exeggutor-ex-sar-japanese-paradise-dragona-89` · checked 2026-12-11 · https://alt.xyz/itm/81be3639-6776-4bd5-b69e-337159a90b71/sold
 
-- **PSA 10**: 6 sales, newest 2025-09-30 at $58
+- **PSA 10**: 21 sales, newest 2026-12-07 at $24
+- **PSA 9**: 5 sales, newest 2026-08-25 at $17
+- **PSA 8**: 1 sale, newest 2026-04-01 at $18
+- **CGC 10**: 15 sales, newest 2026-12-07 at $18
+- **CGC 9.5**: 1 sale, newest 2026-02-15 at $22
+- **CGC 9**: 5 sales, newest 2026-10-18 at $15
+- **BGS 10**: 1 sale, newest 2026-10-09 at $48
+- **BGS 9.5**: 3 sales, newest 2026-09-21 at $26
+- **BGS 9**: 1 sale, newest 2026-06-13 at $14
+- **BGS Black Label 10**: 1 sale, newest 2026-08-16 at $3,550
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-12-02 at $27
 
 ## 2024 Pokémon Japanese Paradise Dragona Black Kyurem ex #77 Full Art
 `black-kyurem-ex-fa-japanese-paradise-dragona-77` · checked 2026-12-07 · -
