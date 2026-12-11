@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238220 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238281 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8193,10 +8193,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-08-25 at $72
 
 ## 1998 Pokémon Japanese Vending Series 3 Violence Safari Zone! #3
-`violence-safari-zone-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`violence-safari-zone-japanese-vending-series-3` · checked 2026-12-11 · eBay, https://alt.xyz/itm/661f62aa-1a3b-4320-aa32-43be23d4a4f6/sold
 
-- **PSA 10**: 1 sale, newest 2024-10-24 at $51
-- **CGC Pristine 10**: 1 sale, newest 2025-08-25 at $80
+- **PSA 10**: 16 sales, newest 2026-11-19 at $139
+- **PSA 9**: 6 sales, newest 2026-11-19 at $50
+- **PSA 8**: 2 sales, newest 2026-09-16 at $27
+- **PSA 3**: 1 sale, newest 2026-05-15 at $30
+- **CGC 10**: 2 sales, newest 2026-10-08 at $90
+- **CGC 9**: 1 sale, newest 2026-02-01 at $16
+- **CGC 8**: 1 sale, newest 2026-05-26 at $34
+- **CGC Pristine 10**: 5 sales, newest 2026-08-08 at $42
 
 ## 1998 Pokémon Japanese Vending Series 3 Vulpix #37
 `vulpix-japanese-vending-series-3-37` · checked 2026-12-05 · eBay
@@ -35739,9 +35745,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-30 at $186
 
 ## 2005 Pokémon EX Delta Species Volbeat #56 Reverse Holo
-`volbeat-ex-delta-species-reverse-holo-56` · checked 2026-12-06 · eBay
+`volbeat-ex-delta-species-reverse-holo-56` · checked 2026-12-11 · eBay, https://alt.xyz/itm/fd5f1e99-965d-49eb-a041-7f8271449294/sold
 
-- **PSA 8**: 1 sale, newest 2026-08-31 at $85
+- **PSA 10**: 7 sales, newest 2026-10-13 at $4,000
+- **PSA 9**: 5 sales, newest 2026-10-09 at $293
+- **PSA 8**: 9 sales, newest 2026-11-04 at $118
+- **PSA 7**: 1 sale, newest 2026-05-07 at $25
+- **CGC 10**: 5 sales, newest 2026-08-27 at $150
+- **CGC 8.5**: 2 sales, newest 2026-05-31 at $14
+- **CGC 6**: 1 sale, newest 2026-09-13 at $13
 
 ## 2005 Pokémon EX Delta Species Weezing #33 Reverse Holo
 `weezing-ex-delta-species-reverse-holo-33` · checked 2026-12-06 · Fanatics
