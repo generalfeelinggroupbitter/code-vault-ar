@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239788 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239890 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20911,9 +20911,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-16 at $750
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Will's Espeon #76 Holo
-`will-s-espeon-japanese-vs-series-1st-edition-holo-76` · checked 2026-12-05 · -
+`will-s-espeon-japanese-vs-series-1st-edition-holo-76` · checked 2026-12-11 · https://alt.xyz/itm/d29f91ca-7a17-4d90-b59a-4f97c1f50695/sold
 
-- **PSA 10**: 1 sale, newest 2024-11-16 at $128
+- **PSA 10**: 16 sales, newest 2026-12-05 at $1,000
+- **PSA 9**: 15 sales, newest 2026-12-01 at $333
+- **PSA 8**: 6 sales, newest 2026-11-17 at $230
+- **PSA 7**: 2 sales, newest 2026-11-12 at $151
+- **PSA 5**: 1 sale, newest 2026-07-18 at $143
+- **PSA 4**: 1 sale, newest 2026-10-29 at $150
+- **PSA 1**: 1 sale, newest 2026-05-25 at $200
+- **CGC 10**: 5 sales, newest 2026-11-15 at $550
+- **CGC 9.5**: 1 sale, newest 2025-12-16 at $66
+- **CGC 9**: 7 sales, newest 2026-11-02 at $235
+- **CGC 8.5**: 1 sale, newest 2026-01-02 at $121
+- **BGS 9.5**: 2 sales, newest 2026-05-17 at $350
+- **BGS 8.5**: 1 sale, newest 2026-04-10 at $51
+- **CGC 7.5**: 1 sale, newest 2026-01-14 at $71
+- **CGC Pristine 10**: 1 sale, newest 2026-03-05 at $725
 
 ## 2001 Pokémon Japanese VS Series Jasmine's Steelix #32 Holo
 `jasmine-s-steelix-japanese-vs-series-holo-32` · checked 2026-12-05 · -
@@ -42433,9 +42447,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-09-06 at $28
 
 ## 2006 Pokémon EX Legend Maker Wobbuffet #28 Reverse Holo
-`wobbuffet-ex-legend-maker-reverse-holo-28` · checked 2026-12-06 · eBay
+`wobbuffet-ex-legend-maker-reverse-holo-28` · checked 2026-12-11 · eBay, https://alt.xyz/itm/b17f9bf0-c406-4a7a-af94-ded4a92459b2/sold
 
-- **PSA 8**: 1 sale, newest 2026-06-28 at $85
+- **PSA 10**: 1 sale, newest 2026-10-11 at $43,200
+- **PSA 9**: 4 sales, newest 2026-11-20 at $800
+- **PSA 8**: 14 sales, newest 2026-09-15 at $162
+- **PSA 7**: 2 sales, newest 2026-04-30 at $35
+- **PSA 6**: 5 sales, newest 2026-10-03 at $65
+- **PSA 4**: 1 sale, newest 2026-04-30 at $29
+- **PSA 2**: 1 sale, newest 2026-10-10 at $40
+- **CGC 10**: 5 sales, newest 2026-12-03 at $877
+- **CGC 9.5**: 1 sale, newest 2026-06-21 at $74
+- **CGC 9**: 3 sales, newest 2026-10-10 at $180
+- **CGC 8.5**: 4 sales, newest 2026-12-08 at $126
+- **CGC 7.5**: 1 sale, newest 2026-10-31 at $115
+- **CGC Pristine 10**: 1 sale, newest 2026-02-24 at $777
 
 ## 2006 Pokémon EX Legend Maker Wurmple #70 Reverse Holo
 `wurmple-ex-legend-maker-reverse-holo-70` · checked 2026-12-06 · eBay, Heritage
