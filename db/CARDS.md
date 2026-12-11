@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 257917 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 258262 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51900,12 +51900,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-20 at $290
 
 ## 2023 Pokémon Crown Zenith Suicune V #GG38 Galarian Gallery
-`suicune-v-crown-zenith-gg38` · checked 2026-12-06 · Alt (90-day), Fanatics Collect, Goldin, Heritage
+`suicune-v-crown-zenith-gg38` · checked 2026-12-11 · Alt (90-day), Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/2ee5c63b-c33f-450a-bd04-3560f9551c3d/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $210
-- **CGC 10**: 3 sales, newest 2026-12-05 at $61
-- **BGS 9.5**: 1 sale, newest 2024-05-17 at $54
-- **CGC Pristine 10**: 2 sales, newest 2025-04-02 at $189
+- **PSA 10**: 16 sales, newest 2026-12-11 at $190
+- **PSA 9**: 14 sales, newest 2026-12-10 at $53
+- **PSA 8**: 15 sales, newest 2026-12-06 at $60
+- **PSA 7**: 4 sales, newest 2026-11-16 at $45
+- **PSA 6**: 3 sales, newest 2026-06-30 at $67
+- **PSA 5**: 1 sale, newest 2026-06-30 at $67
+- **CGC 10**: 13 sales, newest 2026-12-06 at $73
+- **CGC 9.5**: 16 sales, newest 2026-11-26 at $95
+- **CGC 9**: 15 sales, newest 2026-12-04 at $50
+- **CGC 8.5**: 10 sales, newest 2026-10-30 at $39
+- **CGC 8**: 4 sales, newest 2026-06-21 at $67
+- **BGS 10**: 2 sales, newest 2026-01-25 at $260
+- **BGS 9.5**: 8 sales, newest 2026-11-01 at $66
+- **BGS 9**: 3 sales, newest 2026-02-14 at $32
+- **CGC 6.5**: 1 sale, newest 2026-04-05 at $40
+- **CGC Pristine 10**: 17 sales, newest 2026-11-19 at $170
 
 ## 2023 Pokémon Japanese Ancient Roar Morpeko #76 AR
 `morpeko-ar-japanese-ancient-roar-76` · checked 2026-12-11 · https://alt.xyz/itm/ec21e31b-adce-417b-b14a-d31d61823112/sold
@@ -52189,9 +52201,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 6 sales, newest 2026-12-08 at $17
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Squirtle #170/165 AR
-`squirtle-ar-japanese-151-170` · checked 2026-12-07 · -
+`squirtle-ar-japanese-151-170` · checked 2026-12-11 · https://alt.xyz/itm/54a42485-0ef6-4885-9005-8a73efbe2732/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-07 at $67
+- **PSA 10**: 13 sales, newest 2026-12-09 at $66
+- **PSA 9**: 12 sales, newest 2026-12-06 at $20
+- **PSA 8**: 16 sales, newest 2026-12-04 at $24
+- **PSA 7**: 3 sales, newest 2026-12-02 at $50
+- **PSA 6**: 3 sales, newest 2026-04-29 at $21
+- **PSA 5**: 1 sale, newest 2026-06-24 at $19
+- **CGC 10**: 14 sales, newest 2026-11-30 at $50
+- **CGC 9.5**: 16 sales, newest 2026-12-10 at $25
+- **CGC 9**: 15 sales, newest 2026-12-06 at $16
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $13
+- **CGC 8**: 13 sales, newest 2026-11-25 at $22
+- **CGC 7**: 4 sales, newest 2026-08-31 at $14
+- **BGS 10**: 12 sales, newest 2026-11-09 at $89
+- **BGS 9.5**: 16 sales, newest 2026-11-01 at $71
+- **BGS 9**: 5 sales, newest 2026-10-07 at $25
+- **BGS Black Label 10**: 11 sales, newest 2026-08-16 at $1,290
+- **CGC 5.5**: 2 sales, newest 2026-08-23 at $11
+- **CGC 6**: 3 sales, newest 2026-10-30 at $18
+- **CGC 7.5**: 14 sales, newest 2026-11-29 at $11
+- **CGC Authentic**: 4 sales, newest 2026-11-15 at $14
+- **CGC Pristine 10**: 14 sales, newest 2026-12-09 at $80
+- **PSA Authentic**: 1 sale, newest 2025-12-14 at $192
+- **SGC 10**: 2 sales, newest 2026-07-10 at $31
+- **SGC 9.5**: 1 sale, newest 2026-03-26 at $59
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Venusaur ex #200/165 SAR
 `venusaur-ex-sar-japanese-151-200` · checked 2026-12-07 · -

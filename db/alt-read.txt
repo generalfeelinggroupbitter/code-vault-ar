@@ -5652,3 +5652,5 @@ salamence-lv-x-platinum-arceus-98-holo | ONEREAD-DONE | 2026-12-11 | replaced 95
 sapporo-pikachu-sm-promo-center-5 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 60 from Alt; pop 29 grades
 shibuya-pikachu-promo-center-2 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 185 from Alt; pop 42 grades
 skytree-cracked-ice-rayquaza-promo-center-232 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 80 from Alt; pop 34 grades
+squirtle-ar-japanese-151-170 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 211 from Alt; pop 32 grades
+suicune-v-crown-zenith-gg38 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 139 from Alt; pop 35 grades
