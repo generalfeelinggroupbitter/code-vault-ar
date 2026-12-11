@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 234909 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 235073 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30084,10 +30084,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-19 at $800
 
 ## 2002 Pokémon Skyridge Reverse Holo Umbreon #32/165
-`umbreon-skyridge-reverse-holo-32` · checked 2026-12-04 · Fanatics, Goldin
+`umbreon-skyridge-reverse-holo-32` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/d805536d-9150-49c7-a3df-5d2e6f8cc417/sold
 
-- **PSA 8**: 1 sale, newest 2026-03-02 at $610
-- **CGC 7**: 1 sale, newest 2026-11-23 at $660
+- **PSA 10**: 13 sales, newest 2026-11-01 at $14,400
+- **PSA 9**: 15 sales, newest 2026-12-06 at $3,100
+- **PSA 8**: 13 sales, newest 2026-11-30 at $1,875
+- **PSA 7**: 15 sales, newest 2026-11-12 at $1,350
+- **PSA 6**: 10 sales, newest 2026-11-01 at $1,808
+- **PSA 5**: 3 sales, newest 2026-07-12 at $401
+- **PSA 3**: 1 sale, newest 2026-12-07 at $265
+- **PSA 2**: 3 sales, newest 2026-08-06 at $459
+- **PSA 1**: 7 sales, newest 2026-10-07 at $1,000
+- **CGC 9**: 4 sales, newest 2026-10-16 at $1,847
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $1,650
+- **CGC 8**: 3 sales, newest 2026-11-01 at $1,050
+- **CGC 7**: 1 sale, newest 2026-11-22 at $660
+- **BGS 9.5**: 1 sale, newest 2026-02-23 at $650
+- **BGS 9**: 2 sales, newest 2026-10-17 at $3,500
+- **BGS 8.5**: 3 sales, newest 2026-10-26 at $2,100
+- **BGS 8**: 5 sales, newest 2026-08-05 at $1,153
+- **BGS 7.5**: 1 sale, newest 2026-07-18 at $660
+- **CGC 6.5**: 1 sale, newest 2026-09-04 at $845
+- **CGC 7.5**: 3 sales, newest 2026-10-08 at $1,099
 
 ## 2002 Pokémon Skyridge Reverse Holo Zubat #118/165
 `zubat-skyridge-reverse-holo-118` · checked 2026-12-04 · Fanatics, Goldin
@@ -47805,10 +47823,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-08-17 at $1,300
 
 ## 2021 Pokémon Japanese Eevee Heroes Umbreon V #085/069 Alt Art
-`umbreon-v-japanese-eevee-heroes-alt-art-085` · checked 2026-12-07 · -
+`umbreon-v-japanese-eevee-heroes-alt-art-085` · checked 2026-12-11 · https://alt.xyz/itm/c032d4a6-caec-4e53-acf2-53c3b11effcb/sold
 
-- **PSA 10**: 26 sales, newest 2026-11-01 at $472
-- **PSA 9**: 4 sales, newest 2026-12-03 at $152
+- **PSA 10**: 23 sales, newest 2026-12-09 at $390
+- **PSA 9**: 17 sales, newest 2026-12-03 at $152
+- **PSA 8**: 1 sale, newest 2026-07-05 at $159
+- **PSA 7**: 2 sales, newest 2026-11-24 at $123
+- **PSA 6**: 1 sale, newest 2026-10-10 at $158
+- **CGC 10**: 11 sales, newest 2026-11-27 at $350
+- **CGC 9.5**: 2 sales, newest 2026-07-19 at $180
+- **CGC 9**: 3 sales, newest 2026-11-10 at $133
+- **CGC 8**: 1 sale, newest 2026-08-28 at $200
+- **BGS 10**: 5 sales, newest 2026-11-27 at $491
+- **BGS 9.5**: 9 sales, newest 2026-10-31 at $407
+- **BGS 9**: 1 sale, newest 2026-09-01 at $188
+- **CGC 5**: 1 sale, newest 2026-10-30 at $125
+- **CGC Pristine 10**: 12 sales, newest 2026-12-03 at $499
+- **TAG**: 1 sale, newest 2026-05-21 at $492
 
 ## 2021 Pokémon Japanese Eevee Heroes Umbreon VMAX #048/069 RRR
 `umbreon-vmax-japanese-eevee-heroes-holo-048` · checked 2026-12-07 · -
