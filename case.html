@@ -3858,15 +3858,19 @@ function onboard(step) {
 }
 
 /* ---------- Tour: a click-through guide to the main screen (once, or again from Settings) ---------- */
-const TOUR = [
-  { sel: "#stage", title: "This is your vault", text: "Your slab on display, with its value, sales and pop around it. Drag to spin it, pinch to zoom, and tap it to hide or show the info.", pad: -60 },
-  { sel: "#holdTop", title: "Hold your slab", text: "Opens the camera so you can hold your slab in your hand in AR." },
-  { sel: "#addTop", title: "Add a slab", text: "Snap a photo of a slab and it goes straight into your vault." },
-  { sel: "#ballBtn", title: "Switch slabs", text: "Tap the Poké Ball to pick which slab is on display." },
-  { sel: '.tabbar a[href="hub.html"]', title: "Code Base", text: "Your room: walk over to friends and tap them to see their slabs. Bases, crew and messages live here too." },
-  { sel: "#tbSettings", title: "Settings", text: "Backdrop, holo shine, glare, spin speed and more." },
-  { sel: ".tabbar .scan", title: "Scan for comps", text: "Point at any slab to see what it last sold for, same card, same grade." },
+const TOUR = [   // 11 Dec 13:44 (owner): the guide covers everything on the main screen as it is now
+  { sel: "#stage", title: "This is your vault", text: "Your slab on display, with its value, sales, history and pop around it. Drag to spin it, pinch to zoom, tap it to hide or show the info, and tap a pointer for more.", pad: -60 },
+  { sel: "#scToggle", sc: false, title: "Your shortcuts", text: "Tap this button to open your shortcuts, and tap again to tuck them away." },
+  { sel: "#tbSettings", sc: true, title: "Settings", text: "Always first. Backdrop, holo shine, glare, spin speed, Face ID log-in, and this guide again." },
+  { sel: "#holdTop", sc: true, title: "Hold your AR", text: "Opens the camera so you can hold your slab in your hand." },
+  { sel: "#scAdd", sc: true, title: "Add a slab", text: "Choose your slab scans. We read the label and find its comps; the button turns red when it's ready." },
+  { sel: "#scEdit", sc: true, title: "Pick your shortcuts", text: "Choose what shows here: Code Base, Code Red, Vault, Scans, Crew, Messages and more." },
+  { sel: "#ballBtn", sc: false, title: "Switch slabs", text: "Tap the Poké Ball to pick which slab is on display." },
+  { sel: '.tabbar a[href="hub.html"]', title: "Code Base", text: "Your room and bases: walk over to friends to see their slabs, post threads with photos, and chat with your crew." },
+  { sel: "#tbRed", title: "Code Red", text: "Did you know? facts, picks and what's hot in the hobby." },
+  { sel: ".tabbar .scan", title: "Scan & Check", text: "Point at any slab to see what it last sold for, same card, same grade. You get 3 free scans." },
   { sel: "#tbVault", title: "Your Vault", text: "Every slab you own in one list." },
+  { sel: "#noSuchStep", title: "Code Name", text: "In Code Base, Code Name is your profile: your @name, who can see your vault, and Subscription plans for more scans and slabs." },
 ];
 let tourAt = -1, tourEls = null;
 function startTour(force) {
@@ -3886,9 +3890,11 @@ function endTour() {
   try { localStorage.setItem("cv.tour.done", "1"); } catch (e) {}
   afterTour();
 }
-function afterTour() { if (!window.__cvCurrent && !VISIT) $("addPrompt").hidden = false; }   // a new vault: add slabs now, or later from the + button
+function afterTour() { if (!window.__cvCurrent && !VISIT) $("addPrompt").hidden = false; }   // a new vault: add slabs now, or later from the Add slab shortcut
 function tourStep(i) {
-  tourAt = i; const s = TOUR[i], t = document.querySelector(s.sel), { ring, card, shade } = tourEls;
+  tourAt = i; const s = TOUR[i], { ring, card, shade } = tourEls;
+  if (s.sc != null) { const top = document.querySelector(".top"), tg = document.getElementById("scToggle"); if (top) top.classList.toggle("scopen", s.sc); if (tg) tg.setAttribute("aria-expanded", String(s.sc)); }   // open or close the shortcuts for the steps about them
+  const t = document.querySelector(s.sel);
   let r = t ? t.getBoundingClientRect() : null;
   if (r && (r.width === 0 || r.height === 0)) r = null;
   const pad = s.pad != null ? s.pad : 6;
