@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 264827 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 265081 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30147,15 +30147,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $1,290
 
 ## 2002 Pokémon Skyridge Holo Crystal Kabutops #150/165
-`crystal-kabutops-skyridge-holo-150` · checked 2026-12-04 · Fanatics, Goldin
+`crystal-kabutops-skyridge-holo-150` · checked 2026-12-12 · Fanatics, Goldin, https://alt.xyz/itm/dae85492-5a56-4b38-88af-95962c64473c/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $11,100
-- **PSA 9**: 6 sales, newest 2026-11-30 at $3,050
-- **PSA 7**: 1 sale, newest 2023-12-22 at $282
-- **PSA 6**: 1 sale, newest 2023-05-05 at $98
-- **PSA 5**: 1 sale, newest 2024-01-19 at $167
-- **BGS 9.5**: 1 sale, newest 2026-06-08 at $1,861
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $5,496
+- **PSA 10**: 17 sales, newest 2026-12-02 at $10,800
+- **PSA 9**: 19 sales, newest 2026-12-09 at $3,900
+- **PSA 8**: 16 sales, newest 2026-11-29 at $2,305
+- **PSA 7**: 11 sales, newest 2026-11-16 at $1,899
+- **PSA 6**: 12 sales, newest 2026-11-08 at $1,375
+- **PSA 5**: 12 sales, newest 2026-10-07 at $987
+- **PSA 4**: 4 sales, newest 2026-11-15 at $870
+- **PSA 3**: 4 sales, newest 2026-07-26 at $720
+- **PSA 2**: 2 sales, newest 2026-05-14 at $675
+- **PSA 1**: 10 sales, newest 2026-11-09 at $1,000
+- **CGC 10**: 6 sales, newest 2026-12-03 at $2,820
+- **CGC 9.5**: 2 sales, newest 2026-08-31 at $2,328
+- **CGC 9**: 2 sales, newest 2026-09-20 at $2,100
+- **CGC 8.5**: 4 sales, newest 2026-10-29 at $1,682
+- **CGC 7**: 1 sale, newest 2026-08-06 at $1,325
+- **BGS 9.5**: 10 sales, newest 2026-10-21 at $6,279
+- **BGS 9**: 6 sales, newest 2026-11-27 at $1,583
+- **BGS 8.5**: 2 sales, newest 2026-05-19 at $1,515
+- **BGS 8**: 7 sales, newest 2026-11-04 at $1,500
+- **BGS 5.5**: 1 sale, newest 2026-03-07 at $552
+- **BGS 7.5**: 2 sales, newest 2026-09-27 at $1,200
+- **CGC 1**: 1 sale, newest 2026-10-22 at $405
+- **CGC 3.5**: 1 sale, newest 2026-10-18 at $576
+- **CGC 4**: 1 sale, newest 2026-11-10 at $880
+- **CGC 5**: 2 sales, newest 2026-10-19 at $1,075
+- **CGC 5.5**: 1 sale, newest 2026-08-20 at $999
+- **CGC 6.5**: 1 sale, newest 2026-08-30 at $1,125
+- **CGC 7.5**: 2 sales, newest 2026-11-28 at $1,380
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $1,110
+- **CGC Pristine 10**: 5 sales, newest 2026-09-08 at $7,000
+- **PSA 4.5**: 1 sale, newest 2026-07-09 at $740
+- **PSA 8.5**: 1 sale, newest 2026-08-03 at $1,950
+- **TAG 3**: 1 sale, newest 2026-10-15 at $666
 
 ## 2002 Pokémon Skyridge Holo Dewgong #H6/165
 `dewgong-skyridge-holo-h6` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/abbe8e0a-b46b-40af-8bd8-585b33828d6e/sold
@@ -30773,11 +30799,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-10 at $1,039
 
 ## 2002 Pokémon Skyridge Reverse Holo Crystal Ho-Oh #149/165
-`crystal-ho-oh-skyridge-reverse-holo-149` · checked 2026-12-04 · Fanatics, Goldin
+`crystal-ho-oh-skyridge-reverse-holo-149` · checked 2026-12-12 · Fanatics, Goldin, https://alt.xyz/itm/ea633344-f082-48dd-9245-c9565077338e/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $1,290
-- **PSA 7**: 1 sale, newest 2026-11-16 at $317
-- **PSA 4**: 1 sale, newest 2023-01-27 at $97
+- **PSA 10**: 12 sales, newest 2026-11-19 at $9,312
+- **PSA 9**: 16 sales, newest 2026-12-07 at $1,300
+- **PSA 8**: 14 sales, newest 2026-11-22 at $930
+- **PSA 7**: 9 sales, newest 2026-12-07 at $1,640
+- **PSA 6**: 4 sales, newest 2026-07-28 at $675
+- **PSA 5**: 9 sales, newest 2026-11-08 at $1,200
+- **PSA 4**: 5 sales, newest 2026-11-29 at $432
+- **PSA 3**: 3 sales, newest 2026-10-15 at $491
+- **PSA 2**: 1 sale, newest 2026-12-04 at $454
+- **PSA 1**: 4 sales, newest 2026-11-01 at $390
+- **CGC 10**: 3 sales, newest 2026-11-19 at $2,240
+- **CGC 9.5**: 1 sale, newest 2026-04-19 at $930
+- **CGC 9**: 5 sales, newest 2026-11-19 at $1,040
+- **CGC 7**: 1 sale, newest 2026-02-08 at $400
+- **BGS 9**: 4 sales, newest 2026-12-02 at $1,007
+- **BGS 8.5**: 2 sales, newest 2026-07-21 at $925
+- **BGS 2**: 1 sale, newest 2026-06-20 at $455
+- **BGS 7**: 1 sale, newest 2026-06-30 at $558
+- **BGS 7.5**: 2 sales, newest 2026-08-13 at $797
+- **CGC 2.5**: 2 sales, newest 2026-11-28 at $345
+- **CGC 3**: 1 sale, newest 2026-08-30 at $348
+- **CGC 4**: 2 sales, newest 2026-10-18 at $324
+- **CGC 7.5**: 2 sales, newest 2026-09-28 at $854
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $240
+- **PSA 8.5**: 2 sales, newest 2026-09-23 at $1,250
 
 ## 2002 Pokémon Skyridge Reverse Holo Gengar #10/165
 `gengar-skyridge-reverse-holo-10` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/0aebc14a-7e40-41c7-a050-6428c7dbfdfd/sold
