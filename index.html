@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="icons/code3-apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icons/code3-icon-192.png">
 <meta name="theme-color" content="#ffffff">
-<script>(function(){try{if(localStorage.getItem("cv.owner")===null)localStorage.setItem("cv.owner","0");var m=location.search.match(/[?&]owner=([A-Za-z0-9_-]{8,})/);if(m&&window.crypto&&crypto.subtle){crypto.subtle.digest("SHA-256",new TextEncoder().encode(m[1])).then(function(b){var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");var u=location.pathname+location.search.replace(/[?&]owner=[^&]*/,"").replace(/^&/,"?");if(h==="c1b9e342b26c01c4e3fd10faf4c5f0f83558d2de5572a9458f17cce9647317e5"){localStorage.setItem("cv.owner","1");location.replace(u);}});}}catch(e){}})();   /* the owner's phone is unlocked only with the owner's private link; everyone else is a normal member */   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */
+<script>try{localStorage.removeItem("cv.owner")}catch(e){}   /* 11 Dec 2026 (owner): owner mode removed; the Creator plan (a code checked on the server) gives unlimited instead */   /* the owner's phone is unlocked only with the owner's private link; everyone else is a normal member */   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */
 /* the app opens on the display case; the case's home button comes back here with ?home */
 if (!location.search) location.replace("case.html");   // the display case is the app's home screen
 if (/[?&]go=(hold|scan|vault|add)/.test(location.search)) document.documentElement.classList.add("direct");   // from the case's buttons: skip the old start page</script>
@@ -715,8 +715,8 @@ catch (e) { BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", front: "s
 // Codebase / Code Red: ?vault=<Code Name> shows someone else's slabs (their story becomes the first History pointer); your own vault and order are left alone
 const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_.]/g, "");
 const GO = new URLSearchParams(location.search).get("go") || "";   // the display case's tab bar: vault, scan, hold
-const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
-if (!VISIT && !OWNER) BUILTIN = BUILTIN.filter((x) => x.grail);
+const OWNER = (() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })();   // Unlimited or Creator plan: no scan limit (owner mode removed 11 Dec 2026)
+if (!VISIT) BUILTIN = BUILTIN.filter((x) => x.grail);
 let dbBusy = 0;   // while the comps database is being checked, a slab without comps says "Checking…"
 const syncBuiltin = (async () => {   // the comps database is the source of truth: built-in slabs pick up the newest verified sales the Miner has added
   dbBusy++;

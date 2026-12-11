@@ -523,3 +523,15 @@ do $$ declare t text; begin
     execute format('create trigger cv_check_post before insert or update on public.%I for each row execute function public.cv_check_post()', t);
   end loop;
 end $$;
+
+-- 15. Creator plan (owner, 11 Dec 2026 20:02: "Creator version with all unlimited, redeemable by code"; 20:03: "owner version is not needed anymore").
+-- A Creator code unlocks everything Unlimited has, plus the Creator badge, checked on the server like every other code.
+alter table public.promo_codes drop constraint if exists promo_codes_plan_check;
+alter table public.promo_codes add constraint promo_codes_plan_check check (plan in ('plus', 'unlimited', 'creator'));
+create or replace function public.my_plan() returns json language sql stable security definer set search_path = public as $$
+  select json_build_object('plan', plan, 'until', until) from public.code_redemptions
+  where user_id = auth.uid() and until > now() order by (plan = 'creator') desc, (plan = 'unlimited') desc, until desc limit 1;
+$$;
+revoke all on function public.my_plan() from public, anon; grant execute on function public.my_plan() to authenticated;
+-- the owner's own Creator code was added by hand in the SQL editor (codes never go in this public file)
+notify pgrst, 'reload schema';

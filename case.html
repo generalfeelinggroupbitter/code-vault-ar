@@ -4,7 +4,7 @@
 </style><script>addEventListener("scroll", function () { if (scrollY) scrollTo(0, 0); }, { passive: true });</script>
 
 <title>code</title>
-<script>(function(){try{if(localStorage.getItem("cv.owner")===null)localStorage.setItem("cv.owner","0");var m=location.search.match(/[?&]owner=([A-Za-z0-9_-]{8,})/);if(m&&window.crypto&&crypto.subtle){crypto.subtle.digest("SHA-256",new TextEncoder().encode(m[1])).then(function(b){var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");var u=location.pathname+location.search.replace(/[?&]owner=[^&]*/,"").replace(/^&/,"?");if(h==="c1b9e342b26c01c4e3fd10faf4c5f0f83558d2de5572a9458f17cce9647317e5"){localStorage.setItem("cv.owner","1");location.replace(u);}});}}catch(e){}})();   /* the owner's phone is unlocked only with the owner's private link; everyone else is a normal member */   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */</script>
+<script>try{localStorage.removeItem("cv.owner")}catch(e){}   /* 11 Dec 2026 (owner): owner mode removed; the Creator plan (a code checked on the server) gives unlimited instead */   /* the owner's phone is unlocked only with the owner's private link; everyone else is a normal member */   /* this phone's vault: the owner's phone shows the app's vault (slabs.json); anyone else starts with an empty case of their own */</script>
 <meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="code">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="icons/code3-apple-touch-icon.png"><link rel="icon" type="image/png" href="icons/code3-icon-192.png">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -3503,7 +3503,7 @@ async function connect() {
   try {
     const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_.]/g, "");   // Codebase / Code Red: someone else's case
     const visitor = VISIT ? await (async () => { try { const r = await fetch("social/" + VISIT + ".json", { cache: "no-cache" }); if (r.ok) return await r.json(); } catch (e) {} try { if (window.CVSocial) { await CVSocial.load(); const sc = await CVSocial.showcaseOf(VISIT); if (sc) return { code: VISIT, slabs: sc }; } } catch (e) {} return null; })() : null;   // a friend's shared vault
-    const OWNER = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
+    const OWNER = false;   // owner mode removed 11 Dec 2026
     const HID = (() => { try { return JSON.parse(localStorage.getItem("cvar.hidden") || "[]"); } catch (e) { return []; } })();
     const list0 = !visitor && !OWNER ? [] : visitor ? visitor.slabs.map((x) => ({ ...x, grail: false, info: { ...(x.info || {}), story: x.story ? [["“" + x.story.title + "”", x.story.text], ...((x.info || {}).story || [])] : (x.info || {}).story } })) : await (await fetch("slabs.json", { cache: "no-cache" })).json();
     const list = visitor ? list0 : list0.filter((x) => !HID.includes(x.id));   // slabs removed from the vault on this phone
@@ -3558,7 +3558,7 @@ if (VISIT) $("tbVault").href = "index.html?go=vault&vault=" + VISIT;
 // a red dot on Code Base when a base you're in has new messages (beta: sample chats; live: real ones, plus a phone notification)
 if (false) fetch("social/bases.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {   // replaced by the live message dot in social.js
   const get = (k, d) => { try { const v = localStorage.getItem("cv.social." + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
-  const me = (get("me", {}) || {}).code || "", joined = get("bases", localStorage.getItem("cv.owner") === "1" ? ["test-print-society"] : []);
+  const me = (get("me", {}) || {}).code || "", joined = get("bases", []);
   const n = (j.bases || []).filter((b) => joined.includes(b.id) && get("notify." + b.id, true) !== null).reduce((t, b) => t + (b.chat || []).filter((m) => m.from !== me && m.at > get("read." + b.id, "")).length, 0);
   const t = document.querySelector('.tabbar a[href="hub.html"]'); if (n && t) { t.classList.add("has"); t.setAttribute("aria-label", "Code Base, " + n + " new messages"); }
 }).catch(() => {});
@@ -3578,7 +3578,6 @@ function opt(label, icon, onClick, pressed) {
   if (pressed != null) b.setAttribute("aria-pressed", String(pressed));
   b.addEventListener("click", onClick); return b;
 }
-const OWNER_HASH = "c1b9e342b26c01c4e3fd10faf4c5f0f83558d2de5572a9458f17cce9647317e5";
 function seg(label, choices, value, onPick) {
   const row = document.createElement("div"); row.className = "lrow";
   const b = document.createElement("b"); b.textContent = label;
@@ -3624,20 +3623,6 @@ function renderSettings() {
     const del = document.createElement("button"); del.type = "button"; del.className = "acctdel"; del.textContent = "Delete account on this phone";
     del.addEventListener("click", () => { closeSet(); if (window.__cvGate) window.__cvGate.confirmFresh(() => { $("gate").hidden = true; }); });
     box.append(title("Account"), acct, del);
-    const own = localStorage.getItem("cv.owner") === "1", oc = document.createElement("div"); oc.className = "ownbox";   // the owner's private code: unlocks the app's slabs and unlimited scans on this phone
-    if (own) oc.innerHTML = '<span>✓ Owner phone · unlimited scans</span>';
-    else { oc.innerHTML = '<button type="button" class="ownpaste">📋 Paste owner code</button><input type="text" placeholder="or type it" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" class="owngo">Unlock</button>';
-      const tryCode = async (v) => {
-        v = String(v || "").trim(); if (!v) return;
-        const h = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(v)))).map((x) => x.toString(16).padStart(2, "0")).join("");
-        if (h === OWNER_HASH) { localStorage.setItem("cv.owner", "1"); location.reload(); } else { oc.querySelector("input").value = ""; oc.querySelector("input").placeholder = "That code isn't right"; }
-      };
-      oc.querySelector(".ownpaste").addEventListener("click", async () => {   // copy the code anywhere, then one tap here: no typing
-        try { await tryCode(await navigator.clipboard.readText()); } catch (e) { oc.querySelector("input").placeholder = "Couldn't paste. Type it instead"; }
-      });
-      oc.querySelector(".owngo").addEventListener("click", () => tryCode(oc.querySelector("input").value));
-      oc.querySelector("input").addEventListener("keydown", (e) => { if (e.key === "Enter") tryCode(oc.querySelector("input").value); }); }
-    box.append(oc);
   }
 }
 const closeSet = () => { $("setSheet").hidden = true; };
@@ -3741,11 +3726,11 @@ async function turnOnFace(code) {
 async function wipePhone() {
   try { localStorage.clear(); sessionStorage.clear(); } catch (e) {}
   await new Promise((res) => { try { const r = indexedDB.deleteDatabase("codevault-ar"); r.onsuccess = r.onerror = r.onblocked = () => res(); setTimeout(res, 1500); } catch (e) { res(); } });
-  try { localStorage.setItem("cv.owner", "0"); } catch (e) {}
+  try { localStorage.removeItem("cv.owner"); } catch (e) {}
   location.replace("case.html");
 }
 function confirmFresh(back) {
-  const me = store.get(ME, {}), owner = localStorage.getItem("cv.owner") === "1", body = $("gateBody");
+  const me = store.get(ME, {}), owner = false, body = $("gateBody");
   err(""); $("gate").hidden = false; $("gate").classList.remove("ob");
   body.innerHTML = "<h2>Start a new account?</h2><p>This phone has <b></b>. Starting fresh deletes that account's vault, scans, bases and settings from this phone. It can't be undone.</p>" +
     (owner ? '<p class="gwarn">This is your owner phone. Your app\'s slabs come back any time by opening your private owner link.</p>' : "") +
@@ -3949,7 +3934,7 @@ if (!VISIT) (async () => {
   var d = document.createElement("div"); d.textContent = m; d.style.cssText = "position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 96px);z-index:99;background:rgba(17,17,17,.9);color:#fff;font:600 13.5px/1.4 Poppins,sans-serif;padding:12px 14px;border-radius:14px;text-align:center";
   var show = function () { document.body.append(d); setTimeout(function () { d.remove(); }, 4200); }; if (document.body) show(); else document.addEventListener("DOMContentLoaded", show); })();</script>
 <script>(function () {   // beta: free scans left, as a little badge on the Scan tab (the owner's phone has no limit)
-  try { if (localStorage.getItem("cv.owner") === "1") return; var b = document.getElementById("scanLeft"); if (!b) return;
+  try { if ((() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })()) return; var b = document.getElementById("scanLeft"); if (!b) return;
     var left = Math.max(0, 3 - (parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0)); b.textContent = left; b.hidden = false; b.classList.toggle("out", !left);
     b.parentNode.setAttribute("aria-label", "Scan, " + left + " free scan" + (left === 1 ? "" : "s") + " left"); } catch (e) {}
 })();</script>

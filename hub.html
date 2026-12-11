@@ -688,7 +688,7 @@ const gradeOf = (s) => { const i = s.info || {}; return ((i.grader || "") + " " 
 // my side, saved on this phone for the beta (the live version keeps it in your account)
 const myProfile = () => store.get("me", { code: "", display: "", bio: "", visibility: "public", color: "#e80012" });
 try { if (!store.get("pubDefault1", false)) { store.set("pubDefault1", true); const m0 = store.get("me", null); if (m0 && !m0.visChosen && m0.visibility !== "public") store.set("me", { ...m0, visibility: "public" }); } } catch (e) {}   // vaults are public unless you choose Private
-const OWN = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();   // the owner's phone keeps the sample crew; everyone else starts empty
+const OWN = false;   // owner mode removed 11 Dec 2026   // the owner's phone keeps the sample crew; everyone else starts empty
 const myCrew = () => store.get("crew", OWN ? ME.crew : []);
 const myRequests = () => store.get("requests", OWN ? ME.requests : []);
 const mySent = () => store.get("sent", []);
@@ -772,7 +772,7 @@ function friendButtons(code) {
 
 /* ---------- Code Base: Bases (themed clubs, public or private with a key) and your Crew ---------- */
 let BASES = [];
-const myBaseIds = () => store.get("bases", localStorage.getItem("cv.owner") === "1" ? ME.bases || [] : []);   // new members start in no base
+const myBaseIds = () => store.get("bases", []);   // new members start in no base
 const madeBases = () => (SOC ? BASES.filter((b) => b.mine) : store.get("made", []));
 const allBases = () => (SOC ? BASES : [...BASES, ...madeBases()]);
 const baseOf = (id) => allBases().find((b) => b.id === id);
@@ -2175,11 +2175,11 @@ function renderPlans(main) {
   const back = el("button", "piclink", "‹ Code Name"); back.type = "button"; back.addEventListener("click", () => go("me")); main.append(back);
   main.append(el("h2", "", "Subscription plans"));
   main.append(el("div", "plantag", "Crack the hidden code."));   // owner, 9 Dec 18:01
-  const cur = CVPlans.plan(), own = (() => { try { return localStorage.getItem("cv.owner") === "1"; } catch (e) { return false; } })();
+  const cur = CVPlans.plan(), own = false;
   const till = CVPlans.until();
-  main.append(el("div", "hint", own ? "You're the owner: no limits." : "You're on the " + cur.name + " plan" + (till && cur.id !== "free" ? " until " + till.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "")));   // owner, 9 Dec 17:56: just say which plan
+  main.append(el("div", "hint", cur.id === "creator" ? "You're a Creator: everything is unlimited" + (till ? " until " + till.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "") + "." : "You're on the " + cur.name + " plan" + (till && cur.id !== "free" ? " until " + till.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "")));   // owner, 9 Dec 17:56: just say which plan
   const box = el("div", "plans");
-  [...CVPlans.PLANS].sort((a, b) => b.price - a.price).forEach((p) => {   // the best-value plan sits on top
+  [...CVPlans.PLANS].filter((p) => !p.hidden || p.id === cur.id).sort((a, b) => b.price - a.price).forEach((p) => {   // the best-value plan sits on top
     const c = el("div", "plan p-" + p.id + (p.tag ? " best" : "") + (p.id === cur.id ? " cur" : "")); c.dataset.plan = p.id;
     if (p.tag) c.append(el("div", "ptag", p.tag));
     c.append(el("h3", "", p.name)); const pp = el("div", "pprice", CVPlans.price(p)); if (p.per) pp.append(el("small", "", " / " + p.per)); c.append(pp);
@@ -2229,7 +2229,7 @@ Promise.all([
   fetch("social/me.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (ME = j)).catch(() => {}),
   fetch("social/bases.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => (BASES = j.bases || [])).catch(() => {}),
   fetch("slabs.json", { cache: "no-cache" }).then((r) => r.json()).then(async (j) => {
-    let own = false; try { own = localStorage.getItem("cv.owner") === "1"; } catch (e) {}
+    let own = false;
     const added = await new Promise((res) => { try { const r = indexedDB.open("codevault-ar", 1); r.onupgradeneeded = () => r.result.createObjectStore("slabs", { keyPath: "id" });
       r.onsuccess = () => { try { const q = r.result.transaction("slabs", "readonly").objectStore("slabs").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); } catch (e) { res([]); } }; r.onerror = () => res([]); } catch (e) { res([]); } });
     MINE = [...(own ? j.filter((s) => !s.grail && !JSON.parse(localStorage.getItem("cvar.hidden") || "[]").includes(s.id)) : []), ...added.map((x) => ({ id: x.id, name: x.name || "My slab", front: x.front ? URL.createObjectURL(x.front) : "", frontBlob: x.front instanceof Blob ? x.front : null, backBlob: x.back instanceof Blob ? x.back : null, sig: String((x.front && x.front.size) || "") + "-" + String((x.back && x.back.size) || ""), info: x.info || {} }))];

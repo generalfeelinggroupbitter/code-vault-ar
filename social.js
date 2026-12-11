@@ -204,7 +204,7 @@
       const me = jget("cv.social.me", {}); if (!S.on || !me.code) return;
       await publishMe(me, { allows: jget("cv.social.dmallow", []) });
       const list = [];
-      if (localStorage.getItem("cv.owner") === "1") try {   // the owner's built-in slabs
+      if (false) try {   // (owner mode removed 11 Dec 2026)
         const hid = jget("cvar.hidden", []), j = await (await fetch("slabs.json", { cache: "no-cache" })).json();
         j.filter((x) => !x.grail && !hid.includes(x.id)).forEach((x) => { const i = x.info || {}; list.push({ id: x.id, name: x.name, sub: x.sub || "", grader: i.grader, grade: i.grade, cert: i.cert, front: x.front, back: x.back, sig: "app", foil: x.foil }); });
       } catch (e) {}
