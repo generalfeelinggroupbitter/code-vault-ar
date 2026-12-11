@@ -5429,3 +5429,5 @@ dialga-lv-x-japanese-dp-constructed-standard-deck-522-1st-edition-holo | ONEREAD
 entei-ex-unseen-forces-gold-star-holo-113 | ONEREAD-DONE | 2026-12-11 | replaced 22 sales of the last 12 months with 222 from Alt; pop 49 grades
 espeon-pop-series-5-gold-star-16 | ONEREAD-DONE | 2026-12-11 | replaced 57 sales of the last 12 months with 117 from Alt; pop 46 grades
 groudon-ex-delta-species-gold-star-111 | ONEREAD-DONE | 2026-12-11 | replaced 35 sales of the last 12 months with 189 from Alt; pop 53 grades
+mew-v-japanese-fusion-arts-alt-art-106 | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 57 from Alt; pop 22 grades
+morpeko-ar-japanese-ancient-roar-76 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 94 from Alt; pop 26 grades

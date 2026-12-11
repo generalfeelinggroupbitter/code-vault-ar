@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 244489 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 244615 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49194,10 +49194,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-10-26 at $185
 
 ## 2021 Pokémon Japanese Fusion Arts Mew V #106/100 SR Alt Art
-`mew-v-japanese-fusion-arts-alt-art-106` · checked 2026-12-07 · -
+`mew-v-japanese-fusion-arts-alt-art-106` · checked 2026-12-11 · https://alt.xyz/itm/4e0f11d4-2168-44a9-a46e-6fc83d62800e/sold
 
-- **PSA 10**: 34 sales, newest 2026-10-30 at $350
-- **PSA 9**: 4 sales, newest 2026-04-27 at $115
+- **PSA 10**: 29 sales, newest 2026-12-06 at $205
+- **PSA 9**: 16 sales, newest 2026-12-08 at $97
+- **CGC 10**: 7 sales, newest 2026-11-18 at $154
+- **CGC 9**: 2 sales, newest 2026-09-26 at $120
+- **BGS 10**: 3 sales, newest 2026-06-03 at $424
+- **BGS 9.5**: 3 sales, newest 2026-09-04 at $131
+- **CGC Pristine 10**: 11 sales, newest 2026-12-08 at $150
 
 ## 2021 Pokémon Japanese Fusion Arts Mew VMAX #040/100 RRR
 `mew-vmax-japanese-fusion-arts-holo-040` · checked 2026-12-07 · -
@@ -50383,9 +50388,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-04-02 at $189
 
 ## 2023 Pokémon Japanese Ancient Roar Morpeko #76 AR
-`morpeko-ar-japanese-ancient-roar-76` · checked 2026-12-07 · -
+`morpeko-ar-japanese-ancient-roar-76` · checked 2026-12-11 · https://alt.xyz/itm/ec21e31b-adce-417b-b14a-d31d61823112/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $59
+- **PSA 10**: 16 sales, newest 2026-11-23 at $59
+- **PSA 9**: 15 sales, newest 2026-12-04 at $25
+- **PSA 8**: 4 sales, newest 2026-10-31 at $16
+- **CGC 10**: 15 sales, newest 2026-11-04 at $28
+- **CGC 9.5**: 2 sales, newest 2026-10-19 at $21
+- **CGC 9**: 12 sales, newest 2026-11-01 at $4
+- **CGC 8.5**: 5 sales, newest 2026-11-01 at $11
+- **CGC 8**: 4 sales, newest 2026-11-29 at $8
+- **CGC 7**: 1 sale, newest 2026-07-12 at $11
+- **BGS 10**: 1 sale, newest 2026-04-12 at $85
+- **BGS 9.5**: 1 sale, newest 2026-03-08 at $21
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $28
 
 ## 2023 Pokémon Japanese Ancient Roar Professor Sada's Vitality #91 SAR
 `professor-sada-vitality-sar-japanese-ancient-roar-91` · checked 2026-12-07 · -
