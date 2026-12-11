@@ -5295,3 +5295,5 @@ violence-safari-zone-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-11 | rep
 volbeat-ex-delta-species-reverse-holo-56 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 30 from Alt; pop 21 grades
 volcanion-ex-sar-japanese-battle-partners-124 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 59 from Alt; pop 20 grades
 voltorb-ex-legend-maker-reverse-holo-68 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 57 from Alt; pop 25 grades
+voltorb-japanese-topsun-blue-back-100 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 5 from Alt; pop 9 grades
+voltorb-japanese-vending-series-2-100 | ONEREAD-DONE | 2026-12-11 | replaced 33 sales of the last 12 months with 84 from Alt; pop 26 grades

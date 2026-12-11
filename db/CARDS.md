@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238395 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238451 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -462,9 +462,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-05-27 at $2,000
 
 ## 1995 Pokémon Japanese Topsun Blue Back Voltorb #100
-`voltorb-japanese-topsun-blue-back-100` · checked 2026-12-05 · -
+`voltorb-japanese-topsun-blue-back-100` · checked 2026-12-11 · https://alt.xyz/itm/25e7208f-2776-4dc4-968d-d1c98e611e75/sold
 
-- **PSA 10**: 1 sale, newest 2025-10-09 at $212
+- **PSA 10**: 3 sales, newest 2026-08-09 at $1,130
+- **PSA 7**: 1 sale, newest 2026-03-15 at $19
+- **PSA 6**: 1 sale, newest 2026-05-24 at $16
+- **PSA 4**: 1 sale, newest 2026-10-24 at $31
 
 ## 1995 Pokémon Japanese Topsun Blue Back Zapdos #145
 `zapdos-japanese-topsun-blue-back-145` · checked 2026-12-05 · -
@@ -7556,14 +7559,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-06-06 at $219
 
 ## 1998 Pokémon Japanese Vending Series 2 Voltorb #100
-`voltorb-japanese-vending-series-2-100` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
+`voltorb-japanese-vending-series-2-100` · checked 2026-12-11 · Fanatics, eBay, eBay (3-year), https://alt.xyz/itm/995a3045-eaa0-4292-83cf-d72aaa722c15/sold
 
-- **PSA 10**: 18 sales, newest 2026-11-23 at $750
-- **PSA 9**: 6 sales, newest 2026-11-10 at $235
-- **PSA 8**: 7 sales, newest 2026-11-01 at $122
-- **CGC 10**: 1 sale, newest 2026-10-22 at $1,000
-- **CGC 9.5**: 1 sale, newest 2026-10-06 at $129
-- **CGC 7.5**: 1 sale, newest 2026-10-26 at $32
+- **PSA 10**: 17 sales, newest 2026-11-22 at $750
+- **PSA 9**: 16 sales, newest 2026-12-03 at $190
+- **PSA 8**: 13 sales, newest 2026-12-04 at $110
+- **PSA 5**: 1 sale, newest 2026-09-20 at $22
+- **PSA 3**: 1 sale, newest 2026-05-03 at $25
+- **PSA 2**: 1 sale, newest 2026-10-27 at $31
+- **PSA 1**: 1 sale, newest 2026-12-06 at $144
+- **CGC 10**: 14 sales, newest 2026-11-17 at $295
+- **CGC 9.5**: 4 sales, newest 2026-11-12 at $125
+- **CGC 9**: 4 sales, newest 2026-10-17 at $118
+- **CGC 8.5**: 3 sales, newest 2026-08-26 at $70
+- **CGC 8**: 1 sale, newest 2026-09-29 at $79
+- **CGC 4**: 2 sales, newest 2026-12-07 at $13
+- **CGC 5**: 3 sales, newest 2026-12-06 at $15
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $32
+- **CGC Pristine 10**: 2 sales, newest 2026-10-22 at $1,000
 
 ## 1998 Pokémon Japanese Vending Series 2 Zapdos #145
 `zapdos-japanese-vending-series-2-145` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
