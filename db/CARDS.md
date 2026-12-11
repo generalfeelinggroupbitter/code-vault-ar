@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239034 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239153 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32504,9 +32504,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-09-06 at $30
 
 ## 2004 Pokémon EX Hidden Legends Walrein #15 Holo
-`walrein-ex-hidden-legends-holo-15` · checked 2026-12-06 · eBay
+`walrein-ex-hidden-legends-holo-15` · checked 2026-12-11 · eBay, https://alt.xyz/itm/a74261af-365c-4c2d-9f72-8c7169beec98/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $2,500
+- **PSA 10**: 16 sales, newest 2026-12-07 at $1,575
+- **PSA 9**: 16 sales, newest 2026-10-24 at $260
+- **PSA 8**: 4 sales, newest 2026-07-20 at $35
+- **PSA 7**: 2 sales, newest 2026-08-05 at $30
+- **PSA 6**: 1 sale, newest 2026-12-03 at $37
+- **PSA 5**: 1 sale, newest 2026-05-22 at $14
+- **CGC 10**: 4 sales, newest 2026-06-20 at $100
+- **CGC 9.5**: 4 sales, newest 2026-07-05 at $41
+- **CGC 9**: 5 sales, newest 2026-10-16 at $125
+- **CGC 8.5**: 4 sales, newest 2026-09-18 at $40
+- **CGC 8**: 1 sale, newest 2026-11-11 at $32
+- **BGS 9**: 1 sale, newest 2026-04-12 at $30
+- **BGS 8**: 2 sales, newest 2026-10-19 at $39
 
 ## 2004 Pokémon EX Hidden Legends Wigglytuff ex ex #101 Holo
 `wigglytuff-ex-ex-hidden-legends-holo-101` · checked 2026-12-06 · Fanatics, eBay
@@ -39533,9 +39545,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-02 at $415
 
 ## 2006 Pokémon EX Crystal Guardians Wartortle #43 Reverse Holo
-`wartortle-ex-crystal-guardians-reverse-holo-43` · checked 2026-12-08 · eBay
+`wartortle-ex-crystal-guardians-reverse-holo-43` · checked 2026-12-11 · eBay, https://alt.xyz/itm/31aee577-f508-4c4d-9222-2241f7a12e19/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-01 at $465
+- **PSA 10**: 7 sales, newest 2026-10-25 at $3,720
+- **PSA 9**: 16 sales, newest 2026-11-08 at $711
+- **PSA 8**: 16 sales, newest 2026-12-07 at $228
+- **PSA 7**: 4 sales, newest 2026-12-06 at $199
+- **PSA 6**: 1 sale, newest 2026-05-20 at $47
+- **PSA 1**: 4 sales, newest 2026-11-09 at $110
+- **CGC 9**: 6 sales, newest 2026-11-25 at $143
+- **CGC 8.5**: 4 sales, newest 2026-10-28 at $400
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $86
+- **CGC 7.5**: 1 sale, newest 2026-10-06 at $99
 
 ## 2006 Pokémon EX Crystal Guardians Whismur #69 Reverse Holo
 `whismur-ex-crystal-guardians-reverse-holo-69` · checked 2026-12-08 · eBay, Fanatics
