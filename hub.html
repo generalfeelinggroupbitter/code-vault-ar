@@ -2182,7 +2182,7 @@ function renderPlans(main) {
   { const fmt = (d) => d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });   // 12 Dec (owner: "am I on free or creator?"): one clear box
     const yb = el("div", "yourplan p-" + cur.id); yb.append(el("small", "", "Your plan"), el("b", "", cur.name), el("span", "", cur.id === "creator" ? "Unlimited everything, free" + (till ? " until " + fmt(till) : "") : cur.id === "free" ? "Upgrade below for unlimited scans and slabs" : till ? "Until " + fmt(till) : "Renews monthly")); main.append(yb); }
   { let pc = {}; try { pc = JSON.parse(localStorage.getItem("cv.planCheck") || "{}"); } catch (e) {} const me2 = myProfile();   // 12 Dec (owner: "I can't see Creator"): which account the server checked, and its answer
-    main.append(el("div", "hint planchk small", "Signed in as " + (me2.code ? "@" + me2.code : "?") + (me2.email ? " · " + me2.email : "") + " · account " + String(pc.uid || "?").slice(0, 8) + " · server plan: " + (pc.plan || (localStorage.getItem("cv.auth") ? "not checked yet" : "not logged in to the server: log out, then log in with Google")))); }
+    if (false) main.append(el("div", "hint planchk small", "Signed in as " + (me2.code ? "@" + me2.code : "?") + (me2.email ? " · " + me2.email : "") + " · account " + String(pc.uid || "?").slice(0, 8) + " · server plan: " + (pc.plan || (localStorage.getItem("cv.auth") ? "not checked yet" : "not logged in to the server: log out, then log in with Google")))); }
   const box = el("div", "plans");
   [...CVPlans.PLANS].sort((a, b) => b.price - a.price).forEach((p) => {   // the best-value plan sits on top
     const c = el("div", "plan p-" + p.id + (p.tag ? " best" : "") + (p.id === cur.id ? " cur" : "")); c.dataset.plan = p.id;
