@@ -1026,5 +1026,19 @@
   "eBay"
  ],
  "sources": [],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "story": [
+  [
+   "Print",
+   "Rare Holo LV.X numbered 97/99 in English (043/090 in Japan), illustrated by Shizurow. Its Level-Down Poké-Power can shuffle an opponent's LV.X card back into their deck."
+  ],
+  [
+   "Mechanic",
+   "LV.X cards debuted in Diamond & Pearl. Arceus was the last English set to include them as in-set cards, so this Gengar is from the format's final chapter."
+  ],
+  [
+   "Design",
+   "LV.X art uses 3D renders that look like they burst out of the card, with a holo border like Pokémon-ex, and a gold Level Up box."
+  ]
+ ]
 }

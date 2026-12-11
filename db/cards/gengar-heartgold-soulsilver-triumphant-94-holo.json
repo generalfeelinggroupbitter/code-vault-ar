@@ -206,5 +206,19 @@
    "v": "Alt-reported Alt (auction)"
   }
  ],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "story": [
+  [
+   "Print",
+   "A Stage 2 Pokémon Prime with 130 HP, illustrated by Takashi Yamaguchi and tagged as part of the Lost Link subset, which sits in the English set beyond the Japanese list."
+  ],
+  [
+   "Set",
+   "Triumphant's English run has 103 cards against 81 in Japan, because it includes the Japanese set plus the Lost Link subset."
+  ],
+  [
+   "Quirk",
+   "Fun typo: Psyduck and Weepinbell in this set misprint 'Flip' as 'Filp', and it was never corrected."
+  ]
+ ]
 }

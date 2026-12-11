@@ -165,5 +165,19 @@
    "usd": 100,
    "v": "Alt-reported eBay (buy now)"
   }
+ ],
+ "story": [
+  [
+   "Origin",
+   "Gengar is card 006/017 in the Arceus Lv.X Deck: Lightning & Psychic, a 17-card Japanese deck released 8 July 2009, the same day as Advent of Arceus."
+  ],
+  [
+   "Card",
+   "Bulbapedia lists this as a regular Gengar rather than the Lv.X, matching English Arceus 17/99. So the Lv.X in this deck is Arceus, not Gengar."
+  ],
+  [
+   "Deck",
+   "The deck's Pokémon include Gastly, Haunter, Gengar, Electrike and Manectric, plus Arceus and Arceus Lv.X. A ghost family tree in a box."
+  ]
  ]
 }

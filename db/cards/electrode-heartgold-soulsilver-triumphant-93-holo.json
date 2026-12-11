@@ -122,5 +122,19 @@
    "v": "Alt-reported Alt (auction)"
   }
  ],
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "story": [
+  [
+   "Print",
+   "Rare Holo Prime numbered 93/102, art by Hideaki Hakozaki. Its Japanese twin is 027/080 in Clash at the Summit."
+  ],
+  [
+   "Mechanic",
+   "Energymite only works once Electrode is Knocked Out, then lets you attach Energy from the top 7 cards of your deck. A tidy last gasp."
+  ],
+  [
+   "Trivia",
+   "Its Gigashock attack first appeared on Fossil Raichu."
+  ]
+ ]
 }
