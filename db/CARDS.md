@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 236991 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 237072 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -448,11 +448,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2025-12-29 at $9
 
 ## 1995 Pokémon Japanese Topsun Blue Back Venusaur #3
-`venusaur-japanese-topsun-blue-back-3` · checked 2026-12-05 · -
+`venusaur-japanese-topsun-blue-back-3` · checked 2026-12-11 · https://alt.xyz/itm/5ddf45fd-1dd5-438f-9744-7ab8ffb791b9/sold
 
-- **PSA 9**: 1 sale, newest 2025-08-16 at $202
-- **PSA 8**: 1 sale, newest 2026-06-01 at $110
-- **PSA 5**: 1 sale, newest 2026-09-14 at $77
+- **PSA 10**: 4 sales, newest 2026-11-19 at $3,840
+- **PSA 9**: 13 sales, newest 2026-11-27 at $1,300
+- **PSA 8**: 5 sales, newest 2026-11-05 at $308
+- **PSA 7**: 11 sales, newest 2026-12-06 at $915
+- **PSA 6**: 2 sales, newest 2026-08-23 at $154
+- **PSA 5**: 3 sales, newest 2026-12-05 at $66
+- **PSA 4**: 2 sales, newest 2026-11-29 at $49
+- **PSA 2**: 1 sale, newest 2026-05-15 at $114
+- **CGC 8.5**: 3 sales, newest 2026-09-06 at $140
+- **BGS 9**: 2 sales, newest 2026-05-27 at $2,000
 
 ## 1995 Pokémon Japanese Topsun Blue Back Voltorb #100
 `voltorb-japanese-topsun-blue-back-100` · checked 2026-12-05 · -
@@ -889,12 +896,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-07-27 at $21
 
 ## 1995 Pokémon Japanese Topsun Green Back Venusaur #3
-`venusaur-japanese-topsun-green-back-3` · checked 2026-12-05 · -
+`venusaur-japanese-topsun-green-back-3` · checked 2026-12-11 · https://alt.xyz/itm/018dd616-de91-4289-9551-4f432bb83355/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $4,080
-- **PSA 9**: 1 sale, newest 2026-06-01 at $264
-- **PSA 8**: 1 sale, newest 2026-11-02 at $110
-- **BGS 8.5**: 2 sales, newest 2026-11-23 at $55
+- **PSA 10**: 4 sales, newest 2026-11-08 at $4,080
+- **PSA 9**: 15 sales, newest 2026-11-19 at $450
+- **PSA 8**: 4 sales, newest 2026-11-01 at $110
+- **PSA 7**: 3 sales, newest 2026-10-08 at $125
+- **PSA 6**: 3 sales, newest 2026-12-01 at $86
+- **PSA 5**: 3 sales, newest 2026-11-23 at $75
+- **PSA 3**: 1 sale, newest 2026-11-05 at $33
+- **PSA 2**: 2 sales, newest 2026-11-05 at $27
+- **CGC 10**: 2 sales, newest 2026-10-06 at $750
+- **CGC 9**: 1 sale, newest 2026-09-16 at $286
+- **BGS 8.5**: 4 sales, newest 2026-11-22 at $55
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $56
+- **CGC Authentic**: 2 sales, newest 2026-10-15 at $60
 
 ## 1995 Pokémon Japanese Topsun Green Back Weepinbell #70
 `weepinbell-japanese-topsun-green-back-70` · checked 2026-12-05 · -
