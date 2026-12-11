@@ -733,12 +733,20 @@
  "why": "set",
  "story": [
   [
-   "Anime",
-   "In the anime, Team Rocket's Meowth taught himself to talk and walk upright, hoping to impress a Meowth named Meowzie. She was not impressed, though the episode is a fan favourite."
+   "Artist",
+   "Mitsuhiro Arita painted this Meowth. Its one attack, Pay Day, does 10 damage and draws a card on heads."
+  ],
+  [
+   "Quirk",
+   "The Japanese card spells part of the Pay Day attack name in hiragana, while the games use katakana."
   ],
   [
    "Set",
    "A common Pokémon from the Japanese Jungle set, 1997. The English version of this Meowth turned up in 1999."
+  ],
+  [
+   "Collector note",
+   "The same art came back in Base Set 2 and Legendary Collection, and as a gold-border promo packed in Pokémon Rolls boxes for a short time in December 1999."
   ]
  ],
  "pop": [

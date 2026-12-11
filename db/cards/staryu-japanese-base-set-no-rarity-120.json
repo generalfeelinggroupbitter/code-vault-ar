@@ -675,12 +675,16 @@
  "why": "set",
  "story": [
   [
-   "Fun fact",
-   "The Pokédex says Staryu can regrow any limb it loses."
+   "Artist",
+   "Keiji Kinebuchi illustrated Staryu. Bulbapedia notes the Japanese Expansion Pack art differs slightly from the English Base Set version."
+  ],
+  [
+   "Card",
+   "Its one attack, Slap, does 20 for a single Water Energy. The Japanese name is ひらてうち."
   ],
   [
    "Set",
-   "A no-rarity print from the 1996 Japanese Base Set."
+   "Japan's Base Set, also called Expansion Pack, launched on 20 October 1996 with 102 cards, three years before the English set. The earliest print has no rarity symbol."
   ]
  ],
  "foil": {

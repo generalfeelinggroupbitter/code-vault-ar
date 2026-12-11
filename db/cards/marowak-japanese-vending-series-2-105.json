@@ -295,16 +295,20 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "The Pokédex says Marowak throws its bone like a boomerang."
+   "Artist",
+   "Sumiyoshi Kizuki illustrated this 60 HP Uncommon Marowak."
+  ],
+  [
+   "Card",
+   "It works with Bone counters: Bone Search places one, and Bone Club spends it for 50 damage with a coin flip to Paralyze."
+  ],
+  [
+   "Quirk",
+   "The card says level 25, though Cubone doesn't evolve into Marowak until level 28 in the games."
   ],
   [
    "Set",
-   "Vending Series 2, sold from vending machines in Japan."
-  ],
-  [
-   "Japan",
-   "Marowak is Garagara (ガラガラ) in Japan."
+   "Series 2 (Red) reached vending machines on 17 June 1998: 36 glossy cards, three per peel-apart sheet."
   ]
  ],
  "pop": [

@@ -377,12 +377,20 @@
  "why": "set",
  "story": [
   [
-   "Fun fact",
-   "In the games, PlusPower stands in for items like X Attack, which power a Pokémon up for one battle."
+   "Artist",
+   "Keiji Kinebuchi drew the original PlusPower, which debuted in the Japanese Expansion Pack."
   ],
   [
    "Card",
    "Attach it to your Active Pokémon and its attack deals 10 extra damage that turn. Cheap, handy, and gone at the end of the turn."
+  ],
+  [
+   "Quirk",
+   "The original wording also boosted damage done to your own Pokémon. An erratum in Leaders' Stadium fixed that, and international releases used the fixed text."
+  ],
+  [
+   "Collector note",
+   "This is the no-rarity first print: Japan skipped the 1st Edition stamp, and its earliest Base Set cards have a blank corner where the rarity mark sits."
   ]
  ],
  "foil": {

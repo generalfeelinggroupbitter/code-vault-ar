@@ -200,8 +200,12 @@
  "why": "set",
  "story": [
   [
-   "Anime",
-   "In the anime trainers recall their Pokémon into Poké Balls constantly. Scoop Up brings that move to the card game, picking up a Pokémon and all its attached cards."
+   "Artist",
+   "Keiji Kinebuchi illustrated Scoop Up. In Japanese it is called ポケモン回収, 'Pokémon Recovery'."
+  ],
+  [
+   "Card",
+   "It returns only the Basic Pokémon card to your hand. Every other card attached, evolutions included, goes to the discard pile, so the rescue has a cost."
   ],
   [
    "Set",
