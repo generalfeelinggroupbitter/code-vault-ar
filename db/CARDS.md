@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 245766 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 246123 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50601,9 +50601,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-26 at $55
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Blastoise ex #202/165 SAR
-`blastoise-ex-sar-japanese-151-202` · checked 2026-12-07 · -
+`blastoise-ex-sar-japanese-151-202` · checked 2026-12-11 · https://alt.xyz/itm/fdfda6cb-6dbc-4897-9f16-8dd2e43bf17b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $159
+- **PSA 10**: 13 sales, newest 2026-12-09 at $175
+- **PSA 9**: 13 sales, newest 2026-12-07 at $100
+- **PSA 8**: 9 sales, newest 2026-12-04 at $80
+- **PSA 7**: 2 sales, newest 2026-04-22 at $100
+- **PSA 6**: 1 sale, newest 2026-03-06 at $33
+- **PSA 5**: 1 sale, newest 2026-11-23 at $41
+- **PSA 4**: 1 sale, newest 2026-11-08 at $69
+- **PSA 3**: 3 sales, newest 2026-05-02 at $80
+- **CGC 10**: 16 sales, newest 2026-11-27 at $138
+- **CGC 9.5**: 7 sales, newest 2026-11-07 at $83
+- **CGC 9**: 13 sales, newest 2026-11-10 at $73
+- **CGC 8.5**: 2 sales, newest 2026-03-08 at $98
+- **CGC 8**: 2 sales, newest 2026-11-07 at $78
+- **CGC 7**: 1 sale, newest 2026-03-21 at $119
+- **BGS 10**: 6 sales, newest 2026-07-26 at $408
+- **BGS 9.5**: 16 sales, newest 2026-12-02 at $168
+- **BGS 9**: 7 sales, newest 2026-11-08 at $90
+- **BGS Black Label 10**: 1 sale, newest 2025-12-25 at $3,049
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $67
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $207
+- **PSA Authentic**: 2 sales, newest 2026-01-17 at $750
+- **SGC 10**: 1 sale, newest 2026-03-07 at $95
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Bulbasaur #166/165 AR
 `bulbasaur-ar-japanese-151-166` · checked 2026-12-07 · -
@@ -51144,12 +51165,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 7 sales, newest 2026-10-16 at $80
 
 ## 2023 Pokémon Scarlet & Violet 151 Blastoise ex #200/165 Special Illustration Rare
-`blastoise-ex-scarlet-violet-151-special-illustration-rare-200` · checked 2026-12-06 · Alt sold, eBay sold research
+`blastoise-ex-scarlet-violet-151-special-illustration-rare-200` · checked 2026-12-11 · Alt sold, eBay sold research, https://alt.xyz/itm/a880037e-f6a2-417e-964a-47deb0f5e9cd/sold
 
-- **PSA 10**: 27 sales, newest 2025-08-09 at $300
-- **PSA 9**: 2 sales, newest 2026-12-05 at $125
-- **PSA 7**: 1 sale, newest 2026-12-05 at $79
-- **BGS 9.5**: 1 sale, newest 2025-06-16 at $220
+- **PSA 10**: 41 sales, newest 2026-12-09 at $450
+- **PSA 9**: 17 sales, newest 2026-12-10 at $159
+- **PSA 8**: 15 sales, newest 2026-12-10 at $90
+- **PSA 7**: 16 sales, newest 2026-12-05 at $79
+- **PSA 6**: 5 sales, newest 2026-10-23 at $81
+- **PSA 5**: 2 sales, newest 2026-11-06 at $72
+- **PSA 4**: 1 sale, newest 2026-01-20 at $36
+- **PSA 2**: 1 sale, newest 2026-02-12 at $43
+- **PSA 1**: 1 sale, newest 2026-02-08 at $150
+- **CGC 10**: 15 sales, newest 2026-12-07 at $166
+- **CGC 9.5**: 16 sales, newest 2026-12-03 at $100
+- **CGC 9**: 14 sales, newest 2026-12-01 at $105
+- **CGC 8.5**: 15 sales, newest 2026-11-11 at $80
+- **CGC 8**: 2 sales, newest 2026-08-30 at $103
+- **BGS 10**: 3 sales, newest 2026-07-05 at $1,350
+- **BGS 9.5**: 16 sales, newest 2026-12-02 at $167
+- **BGS 9**: 15 sales, newest 2026-11-29 at $84
+- **BGS 8.5**: 8 sales, newest 2026-12-06 at $86
+- **BGS 8**: 1 sale, newest 2025-12-21 at $51
+- **BGS Black Label 10**: 1 sale, newest 2026-08-09 at $13,424
+- **CGC 5.5**: 1 sale, newest 2026-05-22 at $70
+- **CGC 7.5**: 1 sale, newest 2026-05-27 at $115
+- **CGC Authentic**: 9 sales, newest 2026-11-22 at $101
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $710
+- **PSA 8.5**: 8 sales, newest 2026-10-30 at $110
+- **SGC 10**: 12 sales, newest 2026-10-18 at $5
+- **SGC 8.5**: 1 sale, newest 2026-10-18 at $108
+- **SGC 9**: 1 sale, newest 2026-01-30 at $80
+- **SGC 9.5**: 2 sales, newest 2026-06-08 at $150
 
 ## 2023 Pokémon Scarlet & Violet 151 Charizard ex #199/165 Special Illustration Rare
 `charizard-ex-scarlet-violet-151-special-illustration-rare-199` · checked 2026-12-06 · Fanatics sales history, eBay sold research, Goldin sold

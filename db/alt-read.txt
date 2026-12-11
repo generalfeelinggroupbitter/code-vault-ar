@@ -5445,3 +5445,5 @@ arceus-lv-x-japanese-lightning-psychic-deck | ONEREAD-DONE | 2026-12-11 | replac
 arceus-vstar-crown-zenith-gg70 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 183 from Alt; pop 38 grades
 arvens-mabosstiff-ex-destined-rivals-special-illustration-rare-235 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 114 from Alt; pop 23 grades
 battle-charizard-ex-xy-promo-center-75 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 13 from Alt; pop 16 grades
+blastoise-ex-sar-japanese-151-202 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 134 from Alt; pop 31 grades
+blastoise-ex-scarlet-violet-151-special-illustration-rare-200 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 227 from Alt; pop 35 grades
