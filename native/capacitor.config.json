@@ -3,12 +3,13 @@
   "appName": "code",
   "webDir": "www",
   "server": {
-    "url": "https://generalfeelinggroupbitter.github.io/code-vault-ar/case.html",
+    "url": "https://generalfeelinggroupbitter.github.io/code-vault-ar",
     "allowNavigation": [
       "generalfeelinggroupbitter.github.io",
       "*.supabase.co",
       "crackthehiddencode.com"
-    ]
+    ],
+    "appStartPath": "case.html"
   },
   "ios": {
     "contentInset": "never",
