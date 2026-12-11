@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 244079 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 244075 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -38591,26 +38591,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $101
 
 ## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
-`alakazam-crystal-guardians-gold-star-99` · checked 2026-12-04 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, eBay
+`alakazam-crystal-guardians-gold-star-99` · checked 2026-12-11 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, eBay, https://alt.xyz/itm/420a0b2a-135d-451d-8a45-90d386893fc5/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-30 at $106,003
-- **PSA 9**: 26 sales, newest 2026-11-23 at $8,400
-- **PSA 8**: 12 sales, newest 2026-12-01 at $4,700
-- **PSA 7**: 6 sales, newest 2026-11-16 at $4,440
-- **PSA 6**: 6 sales, newest 2026-12-02 at $2,480
-- **PSA 5**: 6 sales, newest 2026-12-01 at $3,125
-- **CGC 10**: 2 sales, newest 2026-11-30 at $8,540
-- **CGC 9**: 1 sale, newest 2026-11-11 at $5,600
-- **CGC 8.5**: 1 sale, newest 2022-06-11 at $630
-- **CGC 8**: 2 sales, newest 2022-10-19 at $396
-- **BGS 9.5**: 4 sales, newest 2026-11-09 at $10,800
-- **BGS 9**: 3 sales, newest 2026-11-19 at $5,600
-- **BGS 8.5**: 2 sales, newest 2026-10-26 at $4,320
-- **Raw**: 1 sale, newest 2026-12-01 at $1,019
-- **CGC 3**: 1 sale, newest 2026-11-02 at $1,770
-- **CGC 7.5**: 1 sale, newest 2026-10-18 at $4,801
-- **PSA 1.5**: 1 sale, newest 2026-11-30 at $920
-- **PSA 8.5**: 2 sales, newest 2026-11-08 at $7,901
+- **PSA 10**: 16 sales, newest 2026-11-29 at $106,003
+- **PSA 9**: 20 sales, newest 2026-11-22 at $8,400
+- **PSA 8**: 9 sales, newest 2026-12-06 at $4,800
+- **PSA 7**: 10 sales, newest 2026-12-06 at $3,400
+- **PSA 6**: 15 sales, newest 2026-12-09 at $2,974
+- **PSA 5**: 17 sales, newest 2026-12-10 at $2,000
+- **PSA 4**: 13 sales, newest 2026-11-26 at $1,625
+- **PSA 3**: 15 sales, newest 2026-09-26 at $2,500
+- **PSA 2**: 12 sales, newest 2026-11-10 at $1,248
+- **PSA 1**: 12 sales, newest 2026-12-07 at $1,100
+- **CGC 10**: 2 sales, newest 2026-11-16 at $10,550
+- **CGC 9**: 3 sales, newest 2026-11-11 at $5,600
+- **CGC 8.5**: 4 sales, newest 2026-08-16 at $3,609
+- **CGC 8**: 4 sales, newest 2026-12-06 at $3,000
+- **CGC 7**: 2 sales, newest 2026-08-22 at $2,150
+- **BGS 9.5**: 5 sales, newest 2026-11-08 at $10,800
+- **BGS 9**: 6 sales, newest 2026-11-19 at $5,600
+- **BGS 8.5**: 11 sales, newest 2026-10-25 at $5,600
+- **BGS 8**: 3 sales, newest 2026-08-30 at $3,120
+- **BGS 5**: 2 sales, newest 2026-09-07 at $1,601
+- **BGS 7**: 2 sales, newest 2026-06-23 at $1,299
+- **BGS 7.5**: 4 sales, newest 2026-08-20 at $2,160
+- **CGC 2.5**: 2 sales, newest 2026-11-23 at $927
+- **CGC 3**: 2 sales, newest 2026-11-01 at $1,770
+- **CGC 3.5**: 1 sale, newest 2026-09-29 at $1,400
+- **CGC 4**: 2 sales, newest 2026-10-04 at $1,775
+- **CGC 4.5**: 5 sales, newest 2026-12-03 at $1,440
+- **CGC 5**: 3 sales, newest 2026-09-06 at $1,614
+- **CGC 5.5**: 4 sales, newest 2026-10-30 at $2,125
+- **CGC 6**: 1 sale, newest 2026-09-16 at $1,652
+- **CGC 6.5**: 1 sale, newest 2026-08-15 at $1,615
+- **CGC 7.5**: 4 sales, newest 2026-10-26 at $4,000
+- **CGC Authentic**: 2 sales, newest 2026-05-09 at $900
+- **CGC Pristine 10**: 1 sale, newest 2026-06-07 at $25,800
+- **PSA 1.5**: 3 sales, newest 2026-12-07 at $1,425
+- **PSA 8.5**: 5 sales, newest 2026-11-08 at $7,901
+- **PSA Authentic**: 2 sales, newest 2026-09-27 at $4,287
 
 ## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
 `alakazam-ex-crystal-guardians-gold-star-99` · checked 2026-12-06 · Heritage
@@ -47354,25 +47373,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-06-02 at $57
 
 ## 2009 Pokémon Platinum Supreme Victors Charizard G Lv.X Holo #143
-`charizard-g-lv-x-platinum-supreme-victors-143-holo` · checked 2026-12-08 · -
+`charizard-g-lv-x-platinum-supreme-victors-143-holo` · checked 2026-12-11 · https://alt.xyz/itm/b1cbc840-3082-4b39-b0e6-616695a25b7c/sold
 
-- **PSA 10**: 32 sales, newest 2026-12-06 at $49,667
-- **PSA 9**: 119 sales, newest 2026-12-06 at $1,890
-- **PSA 8**: 99 sales, newest 2026-12-05 at $800
-- **PSA 7**: 8 sales, newest 2026-10-26 at $1,200
-- **PSA 6**: 9 sales, newest 2026-10-26 at $525
-- **PSA 5**: 3 sales, newest 2026-10-26 at $425
-- **PSA 3**: 2 sales, newest 2026-10-11 at $300
-- **PSA 1**: 5 sales, newest 2026-11-06 at $290
+- **PSA 10**: 16 sales, newest 2026-12-06 at $49,667
+- **PSA 9**: 14 sales, newest 2026-12-06 at $1,890
+- **PSA 8**: 13 sales, newest 2026-12-09 at $710
+- **PSA 7**: 14 sales, newest 2026-12-07 at $610
+- **PSA 6**: 16 sales, newest 2026-12-04 at $540
+- **PSA 5**: 15 sales, newest 2026-12-06 at $306
+- **PSA 4**: 8 sales, newest 2026-12-09 at $275
+- **PSA 3**: 7 sales, newest 2026-10-18 at $312
+- **PSA 2**: 5 sales, newest 2026-11-14 at $138
+- **PSA 1**: 15 sales, newest 2026-11-25 at $297
 - **CGC 10**: 2 sales, newest 2026-05-15 at $4,249
 - **CGC 9**: 13 sales, newest 2026-11-20 at $1,045
-- **CGC 8.5**: 27 sales, newest 2026-11-30 at $570
+- **CGC 8.5**: 14 sales, newest 2026-12-08 at $679
 - **CGC 8**: 14 sales, newest 2026-11-04 at $850
+- **CGC 7**: 2 sales, newest 2026-11-27 at $374
 - **BGS 9.5**: 3 sales, newest 2026-10-04 at $10,100
 - **BGS 9**: 10 sales, newest 2026-12-06 at $1,302
-- **BGS 8.5**: 7 sales, newest 2026-10-27 at $730
+- **BGS 8.5**: 6 sales, newest 2026-10-27 at $730
 - **BGS 8**: 2 sales, newest 2026-09-24 at $801
+- **BGS 7.5**: 3 sales, newest 2026-12-04 at $390
+- **CGC 1.5**: 2 sales, newest 2026-02-22 at $34
+- **CGC 3**: 1 sale, newest 2025-12-27 at $80
+- **CGC 3.5**: 1 sale, newest 2026-10-13 at $140
+- **CGC 4.5**: 1 sale, newest 2026-01-14 at $90
+- **CGC 5.5**: 2 sales, newest 2026-11-04 at $450
+- **CGC 6**: 2 sales, newest 2026-06-11 at $205
+- **CGC 6.5**: 2 sales, newest 2026-10-25 at $492
+- **CGC 7.5**: 9 sales, newest 2026-11-29 at $480
 - **PSA 8.5**: 1 sale, newest 2026-02-26 at $362
+- **SGC 8**: 1 sale, newest 2026-09-20 at $399
 
 ## 2009 Pokémon Platinum Supreme Victors Garchomp C Lv.X Holo #145
 `garchomp-c-lv-x-platinum-supreme-victors-145-holo` · checked 2026-12-08 · -
