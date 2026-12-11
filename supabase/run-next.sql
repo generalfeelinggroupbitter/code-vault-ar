@@ -409,3 +409,117 @@ begin
 end $$;
 revoke all on function public.delete_my_account() from public, anon;
 grant execute on function public.delete_my_account() to authenticated;
+
+-- 14. Community filter and app-wide bans (owner, 11 Dec 2026: "a filter when people are being nasty: racism, sexism ... we can ban them").
+-- The app checks posts before sending (modfilter.js); this is the same check on the server, so a changed app can't get around it.
+-- Each word's pattern lets every letter repeat (n+i+g+g+e+r+), so stretched spellings are caught but shorter real words (Niger, con) aren't.
+create table if not exists public.banned_words (w text primary key, p text not null);
+insert into public.banned_words (w, p) values
+  ('nigger', '(^| )n+i+g+g+e+r+( |$)'),
+  ('nigga', '(^| )n+i+g+g+a+( |$)'),
+  ('niggah', '(^| )n+i+g+g+a+h+( |$)'),
+  ('nigguh', '(^| )n+i+g+g+u+h+( |$)'),
+  ('chink', '(^| )c+h+i+n+k+( |$)'),
+  ('chinky', '(^| )c+h+i+n+k+y+( |$)'),
+  ('gook', '(^| )g+o+o+k+( |$)'),
+  ('spic', '(^| )s+p+i+c+( |$)'),
+  ('spick', '(^| )s+p+i+c+k+( |$)'),
+  ('wetback', '(^| )w+e+t+b+a+c+k+( |$)'),
+  ('beaner', '(^| )b+e+a+n+e+r+( |$)'),
+  ('kike', '(^| )k+i+k+e+( |$)'),
+  ('kyke', '(^| )k+y+k+e+( |$)'),
+  ('paki', '(^| )p+a+k+i+( |$)'),
+  ('raghead', '(^| )r+a+g+h+e+a+d+( |$)'),
+  ('towelhead', '(^| )t+o+w+e+l+h+e+a+d+( |$)'),
+  ('sandnigger', '(^| )s+a+n+d+n+i+g+g+e+r+( |$)'),
+  ('jigaboo', '(^| )j+i+g+a+b+o+o+( |$)'),
+  ('porchmonkey', '(^| )p+o+r+c+h+m+o+n+k+e+y+( |$)'),
+  ('junglebunny', '(^| )j+u+n+g+l+e+b+u+n+n+y+( |$)'),
+  ('zipperhead', '(^| )z+i+p+p+e+r+h+e+a+d+( |$)'),
+  ('slanteye', '(^| )s+l+a+n+t+e+y+e+( |$)'),
+  ('golliwog', '(^| )g+o+l+l+i+w+o+g+( |$)'),
+  ('wog', '(^| )w+o+g+( |$)'),
+  ('darkie', '(^| )d+a+r+k+i+e+( |$)'),
+  ('sambo', '(^| )s+a+m+b+o+( |$)'),
+  ('pickaninny', '(^| )p+i+c+k+a+n+i+n+n+y+( |$)'),
+  ('redskin', '(^| )r+e+d+s+k+i+n+( |$)'),
+  ('injun', '(^| )i+n+j+u+n+( |$)'),
+  ('gyppo', '(^| )g+y+p+p+o+( |$)'),
+  ('chingchong', '(^| )c+h+i+n+g+c+h+o+n+g+( |$)'),
+  ('keling', '(^| )k+e+l+i+n+g+( |$)'),
+  ('ching chong', '(^| )c+h+i+n+g+ +c+h+o+n+g+( |$)'),
+  ('faggot', '(^| )f+a+g+g+o+t+( |$)'),
+  ('fag', '(^| )f+a+g+( |$)'),
+  ('fagot', '(^| )f+a+g+o+t+( |$)'),
+  ('dyke', '(^| )d+y+k+e+( |$)'),
+  ('tranny', '(^| )t+r+a+n+n+y+( |$)'),
+  ('shemale', '(^| )s+h+e+m+a+l+e+( |$)'),
+  ('trannie', '(^| )t+r+a+n+n+i+e+( |$)'),
+  ('poofter', '(^| )p+o+o+f+t+e+r+( |$)'),
+  ('batty boy', '(^| )b+a+t+t+y+ +b+o+y+( |$)'),
+  ('battyboy', '(^| )b+a+t+t+y+b+o+y+( |$)'),
+  ('cunt', '(^| )c+u+n+t+( |$)'),
+  ('whore', '(^| )w+h+o+r+e+( |$)'),
+  ('slut', '(^| )s+l+u+t+( |$)'),
+  ('skank', '(^| )s+k+a+n+k+( |$)'),
+  ('make me a sandwich', '(^| )m+a+k+e+ +m+e+ +a+ +s+a+n+d+w+i+c+h+( |$)'),
+  ('get back in the kitchen', '(^| )g+e+t+ +b+a+c+k+ +i+n+ +t+h+e+ +k+i+t+c+h+e+n+( |$)'),
+  ('send nudes', '(^| )s+e+n+d+ +n+u+d+e+s+( |$)'),
+  ('rape you', '(^| )r+a+p+e+ +y+o+u+( |$)'),
+  ('i will rape', '(^| )i+ +w+i+l+l+ +r+a+p+e+( |$)'),
+  ('retard', '(^| )r+e+t+a+r+d+( |$)'),
+  ('retarded', '(^| )r+e+t+a+r+d+e+d+( |$)'),
+  ('spastic', '(^| )s+p+a+s+t+i+c+( |$)'),
+  ('spaz', '(^| )s+p+a+z+( |$)'),
+  ('mongoloid', '(^| )m+o+n+g+o+l+o+i+d+( |$)'),
+  ('heil hitler', '(^| )h+e+i+l+ +h+i+t+l+e+r+( |$)'),
+  ('sieg heil', '(^| )s+i+e+g+ +h+e+i+l+( |$)'),
+  ('white power', '(^| )w+h+i+t+e+ +p+o+w+e+r+( |$)'),
+  ('gas the jews', '(^| )g+a+s+ +t+h+e+ +j+e+w+s+( |$)'),
+  ('kill yourself', '(^| )k+i+l+l+ +y+o+u+r+s+e+l+f+( |$)'),
+  ('kys', '(^| )k+y+s+( |$)'),
+  ('go die', '(^| )g+o+ +d+i+e+( |$)'),
+  ('hope you die', '(^| )h+o+p+e+ +y+o+u+ +d+i+e+( |$)'),
+  ('i will kill you', '(^| )i+ +w+i+l+l+ +k+i+l+l+ +y+o+u+( |$)'),
+  ('neck yourself', '(^| )n+e+c+k+ +y+o+u+r+s+e+l+f+( |$)'),
+  ('hang yourself', '(^| )h+a+n+g+ +y+o+u+r+s+e+l+f+( |$)')
+on conflict (w) do update set p = excluded.p;
+alter table public.banned_words enable row level security;   -- no policies: nobody reads or changes the list through the app
+
+-- People banned from all of Code Base. The owner bans someone in the Supabase dashboard (Table editor › app_bans › insert their user_id,
+-- found in the people table by their Code Name), usually after reading the reports table.
+-- A banned person can still open their own vault, but can't post, chat, message, or change their profile or bases.
+create table if not exists public.app_bans (
+  user_id uuid primary key references auth.users on delete cascade,
+  reason text not null default '',
+  at timestamptz not null default now()
+);
+alter table public.app_bans enable row level security;
+drop policy if exists "see your own ban" on public.app_bans;
+create policy "see your own ban" on public.app_bans for select to authenticated using (user_id = auth.uid());
+grant select on public.app_bans to authenticated;
+
+-- lower case, l33t letters undone, dots inside words dropped, letters only; then single letters spaced out ("f a g") joined up
+create or replace function public.cv_clean(t text) returns text language sql immutable as $$
+  select btrim(regexp_replace(regexp_replace(translate(lower(coalesce(t, '')), '01345789@$', 'oieastbgas'), '([a-z])[.*_~-]+(?=[a-z])', '\1', 'g'), '[^a-z]+', ' ', 'g'))
+$$;
+
+create or replace function public.cv_check_post() returns trigger language plpgsql security definer set search_path = public as $$
+declare j jsonb := to_jsonb(new); s text;
+begin
+  if exists (select 1 from public.app_bans b where b.user_id = auth.uid()) then
+    raise exception 'CV_BANNED: this account is banned from posting' using errcode = '42501';
+  end if;
+  s := public.cv_clean(concat_ws(' ', j->>'text', j->>'title', j->>'body', j->>'bio', j->>'name', j->>'about', j->>'code', j->>'place'));
+  if exists (select 1 from public.banned_words b where s ~ b.p or regexp_replace(s, ' (?=[a-z]( |$))', '', 'g') ~ b.p) then
+    raise exception 'CV_ABUSE: that breaks the community rules' using errcode = '23514';
+  end if;
+  return new;
+end $$;
+
+do $$ declare t text; begin
+  foreach t in array array['base_messages', 'base_threads', 'thread_comments', 'dms', 'people', 'bases', 'posts'] loop
+    execute format('drop trigger if exists cv_check_post on public.%I', t);
+    execute format('create trigger cv_check_post before insert or update on public.%I for each row execute function public.cv_check_post()', t);
+  end loop;
+end $$;

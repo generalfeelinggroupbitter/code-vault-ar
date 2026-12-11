@@ -19,6 +19,12 @@
   const uidOf = (a) => a.uid || (() => { try { return JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return null; } })();
   async function rest(path, opt) {
     const a = await session(); if (!a) throw new Error("signed out");
+    // 11 Dec 2026 (owner): the community filter. Anything typed that goes to a shared table is checked before it is sent.
+    if (opt && (opt.method === "POST" || opt.method === "PATCH") && /^(base_messages|base_threads|thread_comments|dms|people|bases|posts)\b/.test(path) && window.CVMod && opt.body) {
+      let b = {}; try { b = JSON.parse(opt.body); } catch (e) {}
+      const txt = ["text", "title", "body", "bio", "name", "about", "code", "caption", "place"].map((k) => (b && typeof b[k] === "string" ? b[k] : "")).join(" \n ");
+      if (window.CVMod.bad(txt)) { const e = new Error(window.CVMod.MSG); e.abuse = true; throw e; }
+    }
     const o = opt || {}, r = await fetch(SB.url + "/rest/v1/" + path, { ...o, headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token, "Content-Type": "application/json", ...(o.headers || {}) } });
     if (!r.ok) { const t = await r.text().catch(() => ""); const e = new Error(t || ("HTTP " + r.status)); e.status = r.status; throw e; }
     const t = await r.text(); return t ? JSON.parse(t) : null;

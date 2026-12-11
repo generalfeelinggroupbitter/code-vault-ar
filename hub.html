@@ -598,7 +598,7 @@ input, textarea, select { font-size: 16px !important; }
 .thcmod .reportbtn { background: none; border: 0; font-size: 12px; padding: 2px 0; }
 .legal { text-align: center; font-size: 12px; color: #9aa0ab; margin: 6px 0 24px; } .legal a { color: #8a8f99; }
 </style>
-<script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
+<script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
 <body>
 <header class="top">
@@ -631,7 +631,7 @@ try { localStorage.setItem("cvar.beta", "1"); } catch (e) {}   // opening the hu
 let INDEX = [], ME = { crew: [], requests: [], following: [] }, MINE = [];
 let SOC = false;   // signed in and the shared tables are set up: bases, crew, chats and messages are shared between accounts
 const live = () => SOC && window.CVSocial;
-const liveErr = (e) => { console.warn(e); toast("Couldn't save that. Check your connection"); };
+const liveErr = (e) => { console.warn(e); toast(e && (e.abuse || /CV_ABUSE/.test(String(e.message))) ? (window.CVMod ? CVMod.MSG : "That breaks Code Base's rules, so it wasn't posted.") : e && /CV_BANNED/.test(String(e.message)) ? "Your account can't post in Code Base." : "Couldn't save that. Check your connection"); };
 async function applySocial(publish) {   // pull the shared side from Supabase into the shapes the page already uses
   if (!window.CVSocial) return false;
   const S = await CVSocial.load(); SOC = CVSocial.on(); if (!SOC) return false;
@@ -1709,7 +1709,7 @@ function renderDM(main, code) {
   const bar = el("form", "chbar"), inp = el("input"), send = el("button", "", "Send"); send.type = "submit"; inp.placeholder = "Message @" + code; inp.maxLength = 500; inp.autocomplete = "off";
   bar.append(inp, send); main.append(bar);
   bar.addEventListener("submit", (e) => { e.preventDefault(); const text = inp.value.trim(); if (!text) return; if (!myProfile().code) { toast("Pick your Code Name first"); go("me"); return; }
-    if (live()) { send.disabled = true; CVSocial.dm(code, text).then(render).catch((e2) => { send.disabled = false; if (/row-level|policy|42501/i.test(String(e2.message))) toast("@" + code + " isn't taking messages from you"); else liveErr(e2); }); return; }
+    if (live()) { send.disabled = true; CVSocial.dm(code, text).then(render).catch((e2) => { send.disabled = false; if (e2 && e2.abuse) liveErr(e2); else if (/row-level|policy|42501/i.test(String(e2.message))) toast("@" + code + " isn't taking messages from you"); else liveErr(e2); }); return; }
     store.set("dm." + code, [...store.get("dm." + code, []), { text, at: new Date().toISOString() }]); render(); });
   if (live()) { const tick = setInterval(async () => { if (!list.isConnected) { clearInterval(tick); return; } if (document.hidden) return; try { if (await CVSocial.newDms()) render(); } catch (e) {} }, 5000); }
   requestAnimationFrame(() => window.scrollTo(0, document.body.scrollHeight));
