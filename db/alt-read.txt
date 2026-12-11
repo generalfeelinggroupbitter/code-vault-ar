@@ -6094,3 +6094,5 @@ crystal-kingdra-aquapolis-holo-148 | ONEREAD-DONE | 2026-12-12 | replaced 1 sale
 crystal-lugia-aquapolis-holo-149 | ONEREAD-DONE | 2026-12-12 | replaced 106 sales of the last 12 months with 260 from Alt; pop 56 grades
 crystal-nidoking-aquapolis-holo-150 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 199 from Alt; pop 51 grades
 dark-dragonite-legendary-collection-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 142 from Alt; pop 41 grades
+dark-electrode-japanese-rocket-101 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 27 from Alt; pop 17 grades
+dark-gengar-japanese-neo-destiny-holo-94 | ONEREAD-DONE | 2026-12-12 | replaced 69 sales of the last 12 months with 139 from Alt; pop 28 grades

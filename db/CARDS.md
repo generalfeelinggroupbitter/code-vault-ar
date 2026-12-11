@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 265753 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 265849 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5597,9 +5597,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-08-03 at $65
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Electrode #101
-`dark-electrode-japanese-rocket-101` · checked 2026-12-04 · Fanatics Collect
+`dark-electrode-japanese-rocket-101` · checked 2026-12-12 · Fanatics Collect, https://alt.xyz/itm/f6557e07-6ad7-4120-b409-f58f56656bf0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $144
+- **CGC 10**: 5 sales, newest 2026-11-06 at $20
+- **CGC 9.5**: 3 sales, newest 2026-09-26 at $14
+- **CGC 9**: 6 sales, newest 2026-09-13 at $12
+- **CGC 8.5**: 3 sales, newest 2026-09-22 at $22
+- **CGC 8**: 3 sales, newest 2026-09-27 at $14
+- **CGC 7**: 1 sale, newest 2026-08-02 at $13
+- **CGC 6**: 1 sale, newest 2026-02-11 at $2
+- **CGC Authentic**: 5 sales, newest 2026-12-06 at $6
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Flareon #136
 `dark-flareon-japanese-rocket-136` · checked 2026-12-09 · Goldin, Fanatics Collect, https://alt.xyz/itm/37809ba9-e67b-4f2a-875d-7f8a9d99d0fb/sold
@@ -20063,21 +20070,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-07-26 at $75
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Gengar #94 Holo
-`dark-gengar-japanese-neo-destiny-holo-94` · checked 2026-12-05 · -
+`dark-gengar-japanese-neo-destiny-holo-94` · checked 2026-12-12 · https://alt.xyz/itm/538ff912-c337-4f20-b998-e92aa3e7c29e/sold
 
-- **PSA 10**: 20 sales, newest 2026-11-22 at $3,800
-- **PSA 9**: 22 sales, newest 2026-12-03 at $680
-- **PSA 8**: 13 sales, newest 2026-11-20 at $382
-- **PSA 7**: 9 sales, newest 2026-10-26 at $288
-- **PSA 5**: 1 sale, newest 2026-11-22 at $203
-- **PSA 4**: 1 sale, newest 2026-11-05 at $220
-- **PSA 1**: 1 sale, newest 2026-11-11 at $305
-- **CGC 9**: 6 sales, newest 2026-11-30 at $408
-- **CGC 8.5**: 4 sales, newest 2026-11-23 at $312
-- **CGC 8**: 1 sale, newest 2026-07-31 at $420
-- **CGC 7**: 3 sales, newest 2026-07-03 at $351
-- **BGS 9.5**: 1 sale, newest 2026-10-26 at $1,586
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $324
+- **PSA 10**: 20 sales, newest 2026-12-10 at $3,600
+- **PSA 9**: 18 sales, newest 2026-12-08 at $635
+- **PSA 8**: 18 sales, newest 2026-12-08 at $550
+- **PSA 7**: 17 sales, newest 2026-12-06 at $315
+- **PSA 6**: 14 sales, newest 2026-12-07 at $265
+- **PSA 5**: 15 sales, newest 2026-12-04 at $298
+- **PSA 4**: 5 sales, newest 2026-11-05 at $220
+- **PSA 3**: 1 sale, newest 2026-04-08 at $183
+- **PSA 2**: 4 sales, newest 2026-11-05 at $206
+- **PSA 1**: 14 sales, newest 2026-11-11 at $305
+- **CGC 9**: 2 sales, newest 2026-07-09 at $396
+- **CGC 8.5**: 1 sale, newest 2025-10-07 at $190
+- **BGS 9.5**: 7 sales, newest 2026-11-15 at $1,310
+- **BGS 9**: 5 sales, newest 2026-10-25 at $760
+- **BGS 8.5**: 6 sales, newest 2026-12-01 at $425
+- **BGS 8**: 1 sale, newest 2026-07-12 at $550
+- **BGS 6.5**: 1 sale, newest 2026-01-04 at $130
+- **BGS 7**: 1 sale, newest 2026-11-08 at $203
+- **BGS 7.5**: 2 sales, newest 2026-07-04 at $434
+- **BGS Black Label 10**: 1 sale, newest 2026-11-29 at $43,920
 
 ## 2001 Pokémon Japanese Neo 4 (Darkness, and to Light) Dark Houndoom #229 Holo
 `dark-houndoom-japanese-neo-destiny-holo-229` · checked 2026-12-10 · https://alt.xyz/itm/b9b59210-34fd-41f8-addc-8b254f088f2f/sold
