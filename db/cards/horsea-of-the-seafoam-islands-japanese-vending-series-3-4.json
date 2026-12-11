@@ -25,33 +25,52 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-05-06",
-   "g": "PSA 10",
-   "usd": 140,
-   "v": "eBay (buy now)"
+   "d": "2026-12-07",
+   "g": "CGC 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-22",
-   "g": "PSA 10",
-   "usd": 110.5,
-   "v": "eBay (auction, 23 bids)"
+   "d": "2026-08-23",
+   "g": "CGC Pristine 10",
+   "usd": 84,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2025-12-15",
-   "g": "PSA 10",
-   "usd": 85,
-   "v": "eBay (buy now)"
+   "d": "2026-07-05",
+   "g": "CGC Pristine 10",
+   "usd": 48,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "CGC 9",
+   "usd": 23,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "CGC 10",
+   "usd": 32,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-04",
+   "g": "CGC 10",
+   "usd": 35,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "noSales": [],
  "note": "Japanese Vending Series 3 (1998), regular finish.",
  "sources": [
-  "eBay"
+  "eBay",
+  "https://alt.xyz/itm/f39308db-7aa6-44a4-89f5-64eaee6f55af/sold"
  ],
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-11",
  "why": "set",
  "story": [
   [
@@ -68,6 +87,54 @@
   ]
  ],
  "pop": [
+  [
+   "CGC 10",
+   74
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   47
+  ],
+  [
+   "CGC 8.5",
+   9
+  ],
+  [
+   "CGC 8",
+   7
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   3
+  ],
+  [
+   "CGC 4.5",
+   2
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   22
+  ],
   [
    "PSA 10",
    221

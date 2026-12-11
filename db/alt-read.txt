@@ -5545,3 +5545,5 @@ glaceon-vmax-evolving-skies-alt-art-209 | ONEREAD-DONE | 2026-12-11 | replaced 3
 goldeen-master-ball-reverse-japanese-151-118 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 29 from Alt; pop 13 grades
 hiroshima-pikachu-special-box-promo-center-261 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 199 from Alt; pop 32 grades
 ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 68 from Alt; pop 35 grades
+ho-oh-pop-series-5-holo-1 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 4 from Alt; pop 11 grades
+horsea-of-the-seafoam-islands-japanese-vending-series-3-4 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 6 from Alt; pop 12 grades

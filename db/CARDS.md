@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 252599 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 252589 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7962,9 +7962,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-17 at $215
 
 ## 1998 Pokémon Japanese Vending Series 3 Horsea of the Seafoam Islands #4
-`horsea-of-the-seafoam-islands-japanese-vending-series-3-4` · checked 2026-12-05 · eBay
+`horsea-of-the-seafoam-islands-japanese-vending-series-3-4` · checked 2026-12-11 · eBay, https://alt.xyz/itm/f39308db-7aa6-44a4-89f5-64eaee6f55af/sold
 
-- **PSA 10**: 3 sales, newest 2026-05-06 at $140
+- **CGC 10**: 3 sales, newest 2026-12-07 at $67
+- **CGC 9**: 1 sale, newest 2026-05-10 at $23
+- **CGC Pristine 10**: 2 sales, newest 2026-08-23 at $84
 
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s Corner
 `imakunis-corner-japanese-vending-series-3` · checked 2026-12-04 · Alt, eBay
@@ -45892,11 +45894,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3.5**: 1 sale, newest 2026-02-23 at $4,000
 
 ## 2007 Pokémon POP Series 5 Ho-Oh #1 Holo
-`ho-oh-pop-series-5-holo-1` · checked 2026-12-05 · -
+`ho-oh-pop-series-5-holo-1` · checked 2026-12-11 · https://alt.xyz/itm/89d060d2-a101-4a1d-ae15-50fa56acf881/sold
 
-- **PSA 8**: 4 sales, newest 2026-07-21 at $162
-- **PSA 7**: 13 sales, newest 2026-10-31 at $336
-- **PSA 6**: 3 sales, newest 2026-10-04 at $150
+- **PSA 8**: 3 sales, newest 2025-10-14 at $99
+- **CGC 8**: 1 sale, newest 2026-10-13 at $100
+- **CGC 7.5**: 1 sale, newest 2026-04-04 at $19
+- **CGC Authentic**: 2 sales, newest 2026-04-12 at $6
 
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
 `lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics, Goldin, Heritage
