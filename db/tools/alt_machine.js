@@ -57,7 +57,10 @@
     [/^giveaway-/, ["giveaway"], null],                      // Alt: "Legend Promo Pokemon Center Shopping Pikachu #079"
     [/hgss-campaign/, ["hgss", "campaign"], /\bheartgold and soulsilver\b/],   // Alt: "Legend Promos Heartgold and Soulsilver ... #008LP"
     [/texture-error/, ["error"], /\btexture\b/],           // Alt: "Ultra Rare Incorrect Texture N's Zoroark Ex #131"
-    [/cracked-ice/, ["cracked", "ice"], null],               // Alt: "Ex Hidden Legends Holo Regirock Ex #98"
+    [/cracked-ice/, ["cracked", "ice"], null],
+    [/tohoku-poke-center-grand-opening/, ["poke", "grand", "opening"], /\btohoku\b/],   // Alt: "Black and White Promo Tohoku Pokemon Center Pikachu #120"
+    [/yokohama-reopening/, ["reopening"], /\byokohama\b/],   // Alt: "Pokemon Center Yokohama Yokohama's Pikachu #283SM"
+    [/mask-of-change/, ["mask", "change"], /\b(transformation mask|mask of change)\b/],   // Alt: "Transformation Mask Japanese Art Rare Holo Tatsugiri"               // Alt: "Ex Hidden Legends Holo Regirock Ex #98"
   ];
   const JP_ONLY = /\b(topsun|top sun|carddass|vending|quick starters?|coro ?coro|neo [1-4]|awakening legends|crossing the ruins|to a new world|darkness and to light|legend promos?)\b/;   // Alt leaves "Japanese" off these
   const want = (id, nm = "") => { const t = id.toLowerCase().split("-"); const nums = t.filter((x) => /^h?\d+$/.test(x)); const num = nums.length ? nums[nums.length - 1].replace(/^(h?)0*(\d)/, "$1$2") : undefined;
@@ -66,7 +69,7 @@
     const vend = /vending-series-\d+$/.test(id);   // 12 Dec: "vending-series-3" is the series, not the card number
     const dit = id.match(/^ditto-([a-z]+)-ex-delta-species/); if (dit) words = words.filter((w) => w !== dit[1]);
     const ser = id.match(/pop-series-(\d+)/); if (ser) sets.push(new RegExp("\\bseries " + ser[1] + "\\b"));   // POP Series 7 is not Series 8
-    return { num: vend ? undefined : num, words, sets, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese|corocoro|-jp$|-jp-/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
+    return { num: vend ? undefined : num, words, sets, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese|corocoro|-jp$|-jp-|tohoku|yokohama|promo-center|poke-center/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
   const ALIAS = { base: /\b(base|game|basic|expansion pack)\b/, set: /\b(set|game|basic|expansion pack)\b/, rocket: /\brocket/, team: /\b(team|rocket)/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, pop: /\b(pop|organized play)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
   const matches = (name, card, wn) => { const n = " " + name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['\u2019]/g, "").replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/([a-z])japanese\b/g, "$1 japanese").replace(/[^a-z0-9#]+/g, " ") + " ";
     if (wn.num && /#/.test(n) && !/#nonum\b/.test(n)) {   // 15:55: Alt writes "#NoNum" for cards it has no number for
@@ -78,10 +81,10 @@
     if (wn.japanese !== /japanese/.test(n) && !(wn.japanese && JP_ONLY.test(n))) return false;
     if (wn.norarity !== /no rarity/.test(n)) return false;
     if (wn.reverse !== /reverse/.test(n)) return false;
-    if (wn.holo && !wn.reverse && !wn.japanese && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos|legend)\b/.test(n)) return false;
+    if (wn.holo && !wn.reverse && !wn.japanese && !/holo/.test(n) && !/\b(sar|ar|ex|gx|v|vmax|vstar|gold star|lv x|shining|secret|full art|illustration|promo|promos|legend|theme deck)\b/.test(n)) return false;
     const id = card.id.toLowerCase();
     for (const w of ["italian", "german", "french", "spanish", "portuguese", "korean", "chinese", "dutch", "polish", "grey stamp", "gray stamp", "thin stamp", "error", "no symbol", "staff", "prerelease", "w stamp", "promo", "base set 2", "legendary collection", "1st edition r", "holo r "])
-      if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-")) && !(w === "promo" && /southern-islands|corocoro|vending|topsun|-sp-|get-challenge/.test(id))) return false;
+      if (n.includes(" " + w + " ") && !id.includes(w.replace(/ /g, "-")) && !(w === "promo" && /southern-islands|corocoro|vending|topsun|-sp-|get-challenge|center/.test(id))) return false;
     if (/ r #/.test(n) && !/-r-/.test(id) && !/vs-series/.test(id)) return false;
     if (/base-set-2/.test(id) && !/base set 2|base 2/.test(n)) return false;
     return true; };

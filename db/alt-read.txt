@@ -6038,3 +6038,25 @@ raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67 | MACHINE-RE
 ramos-select-la-liga-2023-white-sparkle-183 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing (checked by hand 01:25: Alt has these sets, e.g. Camerupt Crystal Guardians #3, Gengar Topsun Blue Back #94; the empty page was Alt resting), read again with the fixed names
 rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing (checked by hand 01:25: Alt has these sets, e.g. Camerupt Crystal Guardians #3, Gengar Topsun Blue Back #94; the empty page was Alt resting), read again with the fixed names
 rayquaza-ex-bw-promo-145-jp | MACHINE-RETRY | 2026-12-12 | Alt showed nothing (checked by hand 01:25: Alt has these sets, e.g. Camerupt Crystal Guardians #3, Gengar Topsun Blue Back #94; the empty page was Alt resting), read again with the fixed names
+skarmory-japanese-base-expansion-pack-1st-edition-holo-128 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+tatsugiri-ar-japanese-mask-of-change-112 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+tohoku-poke-center-grand-opening-pikachu-120 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+totodile-japanese-hgss-campaign-promo-holo-7 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+typhlosion-japanese-base-expansion-pack-1st-edition-holo-106 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+tyranitar-japanese-base-expansion-pack-1st-edition-holo-127 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+umbreon-undaunted-nightfall-theme-deck-holo-10 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+vileplume-japanese-base-expansion-pack-1st-edition-holo-100 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+yokohama-reopening-pikachu-promo-center-283 | MACHINE-RETRY | 2026-12-12 | manager fixed the name match (owner 01:03: correct all the names); read again
+riolu-crown-zenith-gg26 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+snorlax-lv-x-japanese-dominos-pizza-promo-holo-127 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+suicune-hgss-promo-hgss21-holo | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+surfing-pikachu-mt-fuji-stamp-rally-promo-025 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+torterra-lv-x-japanese-space-time-creation-1st-edition-promo | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+tyranitar-japanese-base-expansion-pack-1st-edition-95 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+black-kyurem-ex-fa-japanese-paradise-dragona-77 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+charizard-bandai-carddass-vending-1996-red-prism-6 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+charizard-ex-sar-japanese-shiny-treasure-349 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+charizard-japanese-base-expansion-pack-71 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
+tohoku-pack-holo-jirachi-promo-center-89 | Alt only lists a Tohoku Booster Pack Jirachi #08, not #89 | ALT-SKIP | 2026-12-12
+articuno-bandai-carddass-vending-1996-green-prism-144 | Alt only lists 'Prism Articuno #144' with no colour, can't tell if it is the green prism | ALT-SKIP | 2026-12-12
