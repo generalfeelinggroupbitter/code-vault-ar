@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 262958 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 263160 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31652,18 +31652,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-05-16 at $85
 
 ## 2003 Pokémon EX Ruby & Sapphire Chansey ex #96 Holo
-`chansey-ex-ex-ruby-sapphire-holo-96` · checked 2026-12-05 · -
+`chansey-ex-ex-ruby-sapphire-holo-96` · checked 2026-12-12 · https://alt.xyz/itm/b6c927ec-eb5a-40fd-8770-17bec36ed275/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-23 at $12,000
-- **PSA 9**: 6 sales, newest 2026-11-30 at $630
-- **PSA 8**: 4 sales, newest 2026-11-02 at $336
-- **PSA 7**: 1 sale, newest 2026-11-09 at $156
-- **PSA 6**: 25 sales, newest 2026-11-08 at $126
-- **PSA 5**: 12 sales, newest 2026-10-27 at $150
-- **PSA 1**: 1 sale, newest 2026-11-02 at $72
-- **CGC 9.5**: 1 sale, newest 2026-11-16 at $312
-- **CGC 8.5**: 5 sales, newest 2026-12-02 at $125
-- **CGC 8**: 2 sales, newest 2026-11-16 at $138
+- **PSA 10**: 14 sales, newest 2026-11-22 at $12,000
+- **PSA 9**: 13 sales, newest 2026-12-06 at $540
+- **PSA 8**: 17 sales, newest 2026-12-09 at $283
+- **PSA 7**: 16 sales, newest 2026-12-01 at $150
+- **PSA 6**: 29 sales, newest 2026-12-02 at $76
+- **PSA 5**: 13 sales, newest 2026-10-26 at $116
+- **PSA 4**: 1 sale, newest 2026-02-14 at $30
+- **PSA 3**: 4 sales, newest 2026-12-07 at $34
+- **PSA 1**: 14 sales, newest 2026-11-18 at $63
+- **CGC 10**: 11 sales, newest 2026-11-16 at $738
+- **CGC 9.5**: 6 sales, newest 2026-11-15 at $312
+- **CGC 9**: 15 sales, newest 2026-11-16 at $280
+- **CGC 8.5**: 16 sales, newest 2026-11-12 at $198
+- **CGC 8**: 12 sales, newest 2026-11-15 at $138
+- **CGC 7**: 3 sales, newest 2026-09-13 at $52
+- **BGS 9.5**: 1 sale, newest 2026-05-05 at $290
+- **BGS 9**: 1 sale, newest 2026-03-29 at $280
+- **BGS 8.5**: 1 sale, newest 2026-07-21 at $150
+- **BGS 8**: 3 sales, newest 2026-07-17 at $89
+- **BGS 6**: 1 sale, newest 2026-10-08 at $125
+- **CGC 6**: 3 sales, newest 2026-09-14 at $51
+- **CGC 6.5**: 1 sale, newest 2026-01-08 at $40
+- **CGC 7.5**: 5 sales, newest 2026-12-08 at $100
+- **PSA 4.5**: 2 sales, newest 2026-06-02 at $240
+- **PSA 8.5**: 2 sales, newest 2026-10-31 at $1,000
+- **PSA Authentic**: 1 sale, newest 2026-05-20 at $160
 
 ## 2003 Pokémon EX Ruby & Sapphire Delcatty #5 Holo
 `delcatty-ex-ruby-sapphire-holo-5` · checked 2026-12-10 · https://alt.xyz/itm/be63c87b-a65c-4461-bc33-61e88b27d993/sold
@@ -32337,9 +32353,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 2**: 1 sale, newest 2026-03-06 at $150
 
 ## 2004 Pokémon EX FireRed & LeafGreen Bulbasaur #54 Reverse Holo
-`bulbasaur-ex-firered-leafgreen-reverse-holo-54` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`bulbasaur-ex-firered-leafgreen-reverse-holo-54` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/04d90053-e1b8-4a08-a0e9-ee38eab4b262/sold
 
-- **PSA 9**: 1 sale, newest 2025-07-19 at $208
+- **PSA 9**: 17 sales, newest 2026-11-11 at $1,525
+- **PSA 8**: 15 sales, newest 2026-12-03 at $710
+- **PSA 7**: 4 sales, newest 2026-10-26 at $859
+- **PSA 6**: 4 sales, newest 2026-10-04 at $180
+- **PSA 5**: 1 sale, newest 2026-10-07 at $150
+- **CGC 10**: 9 sales, newest 2026-09-09 at $902
+- **CGC 9.5**: 1 sale, newest 2026-11-15 at $372
+- **CGC 9**: 2 sales, newest 2026-07-12 at $288
+- **CGC 8.5**: 1 sale, newest 2026-08-24 at $248
+- **CGC 8**: 2 sales, newest 2026-12-04 at $450
+- **CGC 3.5**: 1 sale, newest 2026-09-16 at $50
+- **CGC 5.5**: 1 sale, newest 2026-10-06 at $89
+- **CGC 7.5**: 1 sale, newest 2026-09-16 at $200
+- **CGC Pristine 10**: 1 sale, newest 2026-09-02 at $3,383
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charizard ex #105 Holo
 `charizard-ex-ex-firered-leafgreen-holo-105` · checked 2026-12-08 · eBay, Goldin, Heritage, Alt, Fanatics
