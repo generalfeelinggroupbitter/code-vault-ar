@@ -26,7 +26,12 @@ env:
 
 jobs:
   build:
-    runs-on: macos-26   # 11 Dec: macos-15/latest queues full, macos-14 retired
+    # 11 Dec (owner: "I want it soon"): try two Mac pools at once; whichever gets a Mac first uploads.
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-26, macos-15]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     defaults:
       run:
@@ -75,7 +80,7 @@ jobs:
           set_key() { $B -c "Delete :$1" "$P" 2>/dev/null || true; $B -c "Add :$1 $2 $3" "$P"; }
           set_key CFBundleDisplayName string "code"   # owner, 11 Dec 16:06: the name under the icon is just "code", like the logo
           set_key CFBundleShortVersionString string "1.0.0"
-          set_key CFBundleVersion string "${{ github.run_number }}"
+          set_key CFBundleVersion string "${{ github.run_number }}${{ strategy.job-index }}"
           set_key NSCameraUsageDescription string "Code Vault uses the camera to scan your slab labels and to show your slabs in AR."
           set_key NSPhotoLibraryUsageDescription string "Code Vault lets you pick photos of your slabs and add photos to your posts."
           set_key NSPhotoLibraryAddUsageDescription string "Code Vault can save pictures of your slabs to your photos."
