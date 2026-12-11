@@ -37,6 +37,7 @@
   async function load() {
     const a = await session(); if (!a) { S.on = false; return S; }
     S.uid = uidOf(a);
+    myPlan();   // 11 Dec 2026: the plan always comes from the server (codes, Creator), never only from this phone
     try {
       const [people, follows, bases, members, keys, dms] = await Promise.all([
         rest("people?select=user_id,code,pic,bio,ig,dm,allows,visibility,slabs,thumbs,updated_at&limit=2000"),
@@ -89,7 +90,7 @@
   // ---- writes (each one reloads the bit it changed)
   async function publishMe(me, extra) {   // your public card: Code Name, picture, bio, Instagram, who can message you
     if (!S.on || !me || !me.code) return;
-    const row = { user_id: S.uid, code: me.code, pic: me.pic || me.gpic || "", bio: (me.bio || "").slice(0, 300), ig: (me.ig || "").slice(0, 60), dm: ["everyone", "crew", "allow", "nobody"].includes(me.dm) ? me.dm : "crew",
+    const row = { user_id: S.uid, code: me.code, pic: me.pic || me.gpic || "", bio: (me.bio || "").slice(0, 300), ig: (me.ig || "").slice(0, 60), dm: ["everyone", "crew", "allow", "nobody"].includes(me.dm) ? me.dm : "everyone",
       allows: extra.allows || [], visibility: me.visibility || "public", updated_at: new Date().toISOString() };
     const h = JSON.stringify(row).length + ":" + JSON.stringify({ ...row, updated_at: 0 }).split("").reduce((x, c) => (x * 31 + c.charCodeAt(0)) | 0, 0);
     if (jget("cv.soc.pub", "") === h) return;
@@ -109,7 +110,7 @@
   async function leave(id) { await rest("base_members?base_id=eq." + q(id) + "&user_id=eq." + S.uid, { method: "DELETE" }); S.members = S.members.filter((m) => !(m.base_id === id && m.user_id === S.uid)); }
   // 10 Dec 16:54 (owner): redeem codes for creators; the code is checked on the server (supabase section 12), never in the app
   async function redeem(code) { const r = await rest("rpc/redeem_code", { method: "POST", body: JSON.stringify({ p_code: code }) }); if (r && r.plan) savePlan(r); return r; }
-  async function myPlan() { const r = await rest("rpc/my_plan", { method: "POST", body: "{}" }).catch(() => null); if (r && r.plan) savePlan(r); return r; }
+  async function myPlan() { let ok = true; const r = await rest("rpc/my_plan", { method: "POST", body: "{}" }).catch(() => { ok = false; return null; }); if (r && r.plan) savePlan(r); else if (ok) savePlan({ plan: "free", until: "" }); return r; }   // the server decides: a plan set only on this phone doesn't count
   function savePlan(r) { try { localStorage.setItem("cv.plan", r.plan); localStorage.setItem("cv.planUntil", r.until || ""); } catch (e) {} }
   async function joinKey(k) { const id = await rest("rpc/join_with_key", { method: "POST", body: JSON.stringify({ k }) }); return id || null; }
   async function say(id, text, myCode) { const r = await rest("base_messages", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ base_id: id, user_id: S.uid, code: myCode, text }) }); const m = r && r[0]; if (m) (S.msgs[id] = S.msgs[id] || []).push(m); return m; }

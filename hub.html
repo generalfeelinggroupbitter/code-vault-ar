@@ -697,7 +697,7 @@ const myFollowing = () => store.get("following", OWN ? ME.following : []);
    everyone · crew (all friends) · allow (only friends they pick) · nobody */
 const DM_OPTS = [["everyone", "Everyone"], ["crew", "My crew"], ["allow", "Only people I pick"], ["nobody", "No one"]];
 const myDmAllow = () => store.get("dmallow", []);
-const canMessage = (p) => { const r = p.dm || "allow"; return r === "everyone" || (r === "crew" && (p.live && window.CVSocial ? CVSocial.followsMe(p.code) : inCrew(p.code))) || (r === "allow" && (p.allows || []).includes(myProfile().code)); };
+const canMessage = (p) => { const r = p.dm || "everyone"; return r === "everyone" || (r === "crew" && (p.live && window.CVSocial ? CVSocial.followsMe(p.code) : inCrew(p.code))) || (r === "allow" && (p.allows || []).includes(myProfile().code)); };
 const dmWhy = (p) => ({ crew: "Only @" + p.code + "'s crew can message them.", allow: "@" + p.code + " only takes messages from people they pick.", nobody: "@" + p.code + " isn't taking messages." })[p.dm || "allow"] || "";
 const inCrew = (code) => myCrew().includes(code);
 const canSee = (p) => p.visibility !== "private" || inCrew(p.code) || (window.CVSocial && CVSocial.on() && CVSocial.followsMe(p.code) && CVSocial.iFollow(p.code));   // only a vault set to Private is hidden, and never from friends   // friends (your Crew) can always see each other, private or not
@@ -1648,7 +1648,7 @@ function roomView(main, people, canWalk, wallSlabs, gym, featured, links) {
       btn("🗂", "My vault", () => (location.href = "index.html?go=vault&back=base"));
       btn("📸", "My gallery", () => { card.hidden = true; openGallery(myProfile().code, true); });
       if (p.ig) btn("📷", "@" + igHandle(p.ig), () => window.open("https://instagram.com/" + encodeURIComponent(igHandle(p.ig)), "_blank", "noopener"));
-      if ((p.dm || "allow") === "everyone") btn("✉️", "Message me", () => go("base/messages"));   // only when anyone can message you
+      if ((p.dm || "everyone") === "everyone") btn("✉️", "Message me", () => go("base/messages"));   // only when anyone can message you
       btn("✏️", "Edit profile", () => go("me"));
       card.append(acts); return;
     }
@@ -1698,7 +1698,7 @@ function renderMessages(main) {
 }
 function renderDM(main, code) {
   const p = INDEX.find((x) => x.code === code); if (!p) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
-  if (!canMessage(p)) { const r = p.dm || "allow"; toast("@" + code + (r === "crew" ? " only takes messages from people in their crew. Add them to your crew first." : " isn't taking messages from you yet. They choose who can message them.")); go("@" + code); return; }
+  if (!canMessage(p)) { const r = p.dm || "everyone"; toast("@" + code + (r === "crew" ? " only takes messages from people in their crew. Add them to your crew first." : " isn't taking messages from you yet. They choose who can message them.")); go("@" + code); return; }
   document.body.classList.add("chatting"); if (live()) { CVSocial.markDmRead(code); CVSocial.notifyCheck(); }
   const head = el("div", "chhead"), back = el("button", "back", "←"); back.type = "button"; back.addEventListener("click", () => (history.length > 1 ? history.back() : go("base/messages")));
   const t = el("div", "tx"); t.append(el("b", "", "@" + code), el("small", "", inCrew(code) ? "In your crew" : "Not in your crew")); head.append(back, avatar(p, 40), t); main.append(head);
@@ -1754,9 +1754,9 @@ function createBase() {
   const f3 = el("div", "field"), sg = el("div", "seg"); sg.style.gridTemplateColumns = "1fr 1fr"; let vis = "public";
   [["public", "Public"], ["private", "Private · key"]].forEach(([k, t]) => { const b = el("button", "", t); b.type = "button"; b.setAttribute("aria-pressed", String(k === vis)); b.addEventListener("click", () => { vis = k; [...sg.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b))); }); sg.append(b); });
   f3.append(el("span", "", "Who can join"), sg);
-  let pic = ""; const f0 = el("div", "field"), pb = el("button", "mini ghost", "📷 Add a picture"); pb.type = "button";
-  pb.addEventListener("click", () => choosePic((url) => { pic = url; pb.textContent = "✓ Picture added"; }));
-  f0.append(el("span", "", "Picture (optional)"), pb);
+  let pic = ""; const f0 = el("div", "field"), pb = el("button", "mini ghost", "📷 Upload base profile photo"); pb.type = "button";
+  pb.addEventListener("click", () => choosePic((url) => { pic = url; pb.textContent = "✓ Base profile photo added"; }));
+  f0.append(el("span", "", "Base profile photo (optional)"), pb);
   const go2 = el("button", "big wide", "Create base"); go2.type = "button";
   go2.addEventListener("click", () => {
     const name = nm.value.trim(); if (name.length < 3) { toast("Give it a name"); return; }
@@ -2130,7 +2130,7 @@ function renderMe(main) {
   const expl = el("div", "hint"); expl.style.color = "var(--muted)"; expl.textContent = EXPL[vis];
   f4.append(seg, expl); main.append(f4); foldSetting(f4, "Who can see your vault", () => (vis === "public" ? "Public" : "Private"), !!me.code);
   const f5 = el("div", "field"); f5.append(el("span", "", "Who can message you"));
-  let dm = me.dm || "allow"; const seg2 = el("div", "seg"); seg2.style.gridTemplateColumns = "1fr 1fr";
+  let dm = me.dm || "everyone"; const seg2 = el("div", "seg"); seg2.style.gridTemplateColumns = "1fr 1fr";
   const picks = el("div", "dmpicks");
   const drawPicks = () => {
     picks.textContent = ""; if (dm !== "allow") return;
