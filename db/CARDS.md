@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 258456 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 258633 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49956,10 +49956,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-09-28 at $1,249
 
 ## 2021 Pokémon Evolving Skies Sylveon V #184/203 Alternate Art
-`sylveon-v-evolving-skies-alt-art-184` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
+`sylveon-v-evolving-skies-alt-art-184` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year), https://alt.xyz/itm/2777c77a-1e44-4517-b7b1-275342814ee0/sold
 
-- **PSA 10**: 25 sales, newest 2026-06-17 at $460
-- **PSA 9**: 45 sales, newest 2026-11-18 at $161
+- **PSA 10**: 33 sales, newest 2026-12-11 at $300
+- **PSA 9**: 44 sales, newest 2026-12-09 at $160
+- **PSA 8**: 16 sales, newest 2026-11-17 at $108
+- **PSA 7**: 1 sale, newest 2026-11-15 at $87
+- **PSA 1**: 1 sale, newest 2026-01-21 at $150
+- **CGC 10**: 16 sales, newest 2026-11-29 at $180
+- **CGC 9.5**: 12 sales, newest 2026-10-23 at $191
+- **CGC 9**: 16 sales, newest 2026-12-04 at $549
+- **CGC 8.5**: 5 sales, newest 2026-11-10 at $132
+- **CGC 8**: 1 sale, newest 2026-10-05 at $127
+- **BGS 10**: 1 sale, newest 2026-07-19 at $750
+- **BGS 9.5**: 6 sales, newest 2026-08-20 at $172
+- **BGS 9**: 1 sale, newest 2026-06-13 at $133
+- **BGS 8.5**: 1 sale, newest 2026-03-17 at $128
+- **BGS 7.5**: 1 sale, newest 2026-02-02 at $112
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $110
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $380
+- **SGC 10**: 1 sale, newest 2026-09-30 at $25
+- **SGC 9**: 1 sale, newest 2026-01-11 at $101
+- **SGC 9.5**: 1 sale, newest 2025-12-23 at $145
 
 ## 2021 Pokémon Evolving Skies Sylveon VMAX #212/203 Alternate Art
 `sylveon-vmax-evolving-skies-alt-art-212` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
@@ -50755,9 +50773,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-06-12 at $105
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Sylveon VMAX #TG15
-`sylveon-vmax-brilliant-stars-tg15` · checked 2026-12-06 · Heritage, eBay
+`sylveon-vmax-brilliant-stars-tg15` · checked 2026-12-11 · Heritage, eBay, https://alt.xyz/itm/fa73ff6a-ce31-4ac5-8829-93e2fef0bf1b/sold
 
-- **PSA 10**: 2 sales, newest 2026-03-13 at $305
+- **PSA 10**: 1 sale, newest 2025-04-02 at $124
+- **CGC 10**: 16 sales, newest 2026-11-15 at $70
+- **CGC 9.5**: 10 sales, newest 2026-08-10 at $60
+- **CGC 9**: 16 sales, newest 2026-11-08 at $46
+- **CGC 8.5**: 3 sales, newest 2026-11-15 at $41
+- **CGC 8**: 1 sale, newest 2026-10-04 at $43
+- **BGS 10**: 4 sales, newest 2026-07-11 at $230
+- **BGS 9.5**: 1 sale, newest 2026-06-25 at $101
+- **BGS 8.5**: 1 sale, newest 2026-03-18 at $60
+- **CGC 4.5**: 1 sale, newest 2026-09-06 at $31
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $40
+- **CGC Authentic**: 1 sale, newest 2026-01-06 at $150
+- **CGC Pristine 10**: 15 sales, newest 2026-11-08 at $160
+- **SGC 10**: 2 sales, newest 2026-06-23 at $84
+- **SGC 8**: 1 sale, newest 2026-09-22 at $55
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Umbreon V #TG22
 `umbreon-v-brilliant-stars-tg22` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
