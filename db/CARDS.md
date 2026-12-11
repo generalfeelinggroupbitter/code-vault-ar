@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 261081 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 261414 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39312,17 +39312,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $725
 
 ## 2006 Pokémon EX Crystal Guardians Celebi Gold Star #100
-`celebi-ex-crystal-guardians-gold-star-100` · checked 2026-12-06 · eBay, Alt, Heritage, Fanatics
+`celebi-ex-crystal-guardians-gold-star-100` · checked 2026-12-12 · eBay, Alt, Heritage, Fanatics, https://alt.xyz/itm/5265d459-83a4-424c-b974-58be340f03eb/sold
 
-- **PSA 10**: 2 sales, newest 2025-10-31 at $14,000
-- **PSA 9**: 1 sale, newest 2022-09-07 at $840
-- **PSA 8**: 1 sale, newest 2025-08-12 at $1,726
-- **PSA 7**: 2 sales, newest 2025-10-08 at $1,700
-- **PSA 6**: 2 sales, newest 2026-01-23 at $1,100
-- **PSA 5**: 1 sale, newest 2026-06-09 at $1,500
-- **PSA 2**: 1 sale, newest 2026-12-04 at $1,101
-- **CGC 9**: 1 sale, newest 2022-06-11 at $492
-- **BGS 9**: 1 sale, newest 2026-12-03 at $10,000
+- **PSA 10**: 9 sales, newest 2026-12-03 at $59,016
+- **PSA 9**: 14 sales, newest 2026-11-29 at $10,500
+- **PSA 8**: 15 sales, newest 2026-12-09 at $3,501
+- **PSA 7**: 15 sales, newest 2026-12-09 at $5,800
+- **PSA 6**: 16 sales, newest 2026-12-02 at $2,900
+- **PSA 5**: 13 sales, newest 2026-12-03 at $2,075
+- **PSA 4**: 15 sales, newest 2026-12-08 at $3,050
+- **PSA 3**: 15 sales, newest 2026-12-06 at $1,050
+- **PSA 2**: 16 sales, newest 2026-12-10 at $710
+- **PSA 1**: 14 sales, newest 2026-11-26 at $1,050
+- **CGC 10**: 4 sales, newest 2026-10-29 at $12,000
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $6,600
+- **CGC 9**: 4 sales, newest 2026-08-28 at $3,999
+- **CGC 8.5**: 2 sales, newest 2026-11-20 at $3,337
+- **CGC 8**: 1 sale, newest 2026-07-25 at $2,450
+- **CGC 7**: 1 sale, newest 2026-01-15 at $1,199
+- **BGS 9.5**: 2 sales, newest 2026-09-13 at $22,556
+- **BGS 9**: 12 sales, newest 2026-12-03 at $10,000
+- **BGS 8.5**: 6 sales, newest 2026-07-27 at $2,882
+- **BGS 8**: 4 sales, newest 2026-09-27 at $2,425
+- **BGS 3.5**: 1 sale, newest 2026-05-27 at $660
+- **BGS 5.5**: 1 sale, newest 2026-08-31 at $1,999
+- **BGS 6.5**: 1 sale, newest 2026-09-04 at $2,100
+- **BGS 7.5**: 3 sales, newest 2026-09-16 at $2,493
+- **CGC 3.5**: 1 sale, newest 2026-08-12 at $975
+- **CGC 4**: 1 sale, newest 2026-05-17 at $780
+- **CGC 4.5**: 3 sales, newest 2026-12-09 at $1,699
+- **CGC 5**: 2 sales, newest 2026-09-26 at $1,709
+- **CGC 5.5**: 1 sale, newest 2026-09-23 at $1,899
+- **CGC 6**: 3 sales, newest 2026-11-01 at $1,710
+- **CGC 6.5**: 3 sales, newest 2026-09-29 at $2,499
+- **CGC 7.5**: 3 sales, newest 2026-09-18 at $2,500
+- **CGC Pristine 10**: 5 sales, newest 2026-11-12 at $48,262
+- **PSA 1.5**: 1 sale, newest 2026-09-15 at $1,945
+- **PSA 8.5**: 1 sale, newest 2026-03-01 at $2,225
 
 ## 2006 Pokémon EX Crystal Guardians Charizard #4 Holo
 `charizard-ex-crystal-guardians-holo-4` · checked 2026-12-09 · eBay, Alt, Heritage, Fanatics, https://alt.xyz/itm/f76c3d71-f7aa-4401-b450-054c9c01b1a4/sold
@@ -48350,15 +48376,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-07-05 at $174
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #92 Celebi Holo
-`celebi-heartgold-soulsilver-triumphant-92-holo` · checked 2026-12-07 · -
+`celebi-heartgold-soulsilver-triumphant-92-holo` · checked 2026-12-12 · https://alt.xyz/itm/1c27886a-87f8-4aea-9268-83138efb7445/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $7,300
-- **PSA 9**: 15 sales, newest 2026-12-06 at $2,200
-- **PSA 8**: 10 sales, newest 2026-12-01 at $513
-- **CGC 9.5**: 1 sale, newest 2026-11-01 at $780
-- **CGC 9**: 1 sale, newest 2026-11-02 at $500
-- **CGC 8.5**: 3 sales, newest 2026-11-29 at $305
-- **CGC 8**: 2 sales, newest 2026-12-02 at $159
+- **PSA 10**: 14 sales, newest 2026-12-03 at $7,540
+- **PSA 9**: 13 sales, newest 2026-12-09 at $2,150
+- **PSA 8**: 16 sales, newest 2026-12-10 at $487
+- **PSA 7**: 15 sales, newest 2026-11-18 at $445
+- **PSA 6**: 14 sales, newest 2026-11-24 at $188
+- **PSA 5**: 11 sales, newest 2026-12-10 at $112
+- **PSA 4**: 1 sale, newest 2026-04-27 at $42
+- **PSA 3**: 1 sale, newest 2026-06-09 at $150
+- **PSA 2**: 3 sales, newest 2026-07-22 at $56
+- **PSA 1**: 5 sales, newest 2026-12-01 at $155
+- **CGC 10**: 9 sales, newest 2026-10-24 at $3,080
+- **CGC 9.5**: 9 sales, newest 2026-11-01 at $780
+- **CGC 9**: 9 sales, newest 2026-11-02 at $500
+- **CGC 8.5**: 13 sales, newest 2026-11-29 at $305
+- **CGC 8**: 5 sales, newest 2026-12-02 at $159
+- **CGC 7**: 3 sales, newest 2026-11-22 at $168
+- **BGS 9.5**: 4 sales, newest 2026-08-02 at $760
+- **BGS 9**: 6 sales, newest 2026-09-30 at $685
+- **BGS 8**: 4 sales, newest 2026-10-04 at $400
+- **CGC 3.5**: 1 sale, newest 2026-07-01 at $90
+- **CGC 5**: 1 sale, newest 2026-11-08 at $59
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $126
+- **CGC 7.5**: 4 sales, newest 2026-09-17 at $185
+- **CGC Authentic**: 5 sales, newest 2026-08-02 at $37
+- **PSA 8.5**: 2 sales, newest 2026-03-22 at $150
+- **PSA Authentic**: 2 sales, newest 2026-10-09 at $200
+- **SGC 9**: 1 sale, newest 2026-01-06 at $115
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #93 Electrode Holo
 `electrode-heartgold-soulsilver-triumphant-93-holo` · checked 2026-12-07 · -

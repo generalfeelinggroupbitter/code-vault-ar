@@ -5682,3 +5682,5 @@ alakazam-ex-crystal-guardians-gold-star-99 | ONEREAD-DONE | 2026-12-12 | replace
 alakazam-japanese-miracle-crystal-gold-star-1st-edition-033 | ONEREAD-DONE | 2026-12-12 | replaced 9 sales of the last 12 months with 52 from Alt; pop 34 grades
 blastoise-bandai-carddass-vending-1996-green-prism-9 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 39 from Alt; pop 25 grades
 blaziken-pop-series-1-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 109 from Alt; pop 25 grades
+celebi-ex-crystal-guardians-gold-star-100 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 201 from Alt; pop 55 grades
+celebi-heartgold-soulsilver-triumphant-92-holo | ONEREAD-DONE | 2026-12-12 | replaced 36 sales of the last 12 months with 172 from Alt; pop 38 grades
