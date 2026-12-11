@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239539 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239621 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25054,11 +25054,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-04 at $250
 
 ## 2002 Pokémon Expedition Reverse Holo Weezing #32/165
-`weezing-expedition-reverse-holo-32` · checked 2026-12-04 · Fanatics, Goldin
+`weezing-expedition-reverse-holo-32` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/3a6617b7-7ade-4f88-8740-87b13bc86f0a/sold
 
-- **PSA 8**: 1 sale, newest 2023-02-03 at $11
-- **PSA 6**: 1 sale, newest 2023-05-19 at $11
-- **CGC 10**: 1 sale, newest 2026-11-30 at $456
+- **PSA 10**: 11 sales, newest 2026-09-21 at $2,500
+- **PSA 9**: 14 sales, newest 2026-12-06 at $183
+- **PSA 8**: 2 sales, newest 2026-03-28 at $50
+- **PSA 7**: 5 sales, newest 2026-08-16 at $69
+- **PSA 6**: 3 sales, newest 2026-09-20 at $55
+- **PSA 3**: 1 sale, newest 2026-11-09 at $34
+- **CGC 10**: 4 sales, newest 2026-11-29 at $456
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $34
+- **CGC 9**: 3 sales, newest 2026-09-28 at $115
+- **CGC 8.5**: 2 sales, newest 2026-11-19 at $66
+- **CGC 8**: 1 sale, newest 2026-04-30 at $38
+- **BGS 8.5**: 1 sale, newest 2026-03-17 at $41
+- **CGC Pristine 10**: 2 sales, newest 2026-09-09 at $1,025
 
 ## 2002 Pokémon Japanese e-Card Promo Charizard #014/P Holo
 `charizard-e-card-promo-014-p-jp` · checked 2026-12-03 · Alt, Fanatics, Heritage, eBay
@@ -39628,10 +39638,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-06 at $99
 
 ## 2006 Pokémon EX Crystal Guardians Whismur #69 Reverse Holo
-`whismur-ex-crystal-guardians-reverse-holo-69` · checked 2026-12-08 · eBay, Fanatics
+`whismur-ex-crystal-guardians-reverse-holo-69` · checked 2026-12-11 · eBay, Fanatics, https://alt.xyz/itm/1ae54ebf-109b-47d4-8b96-2da987470192/sold
 
-- **PSA 10**: 1 sale, newest 2026-08-06 at $2,600
-- **CGC 10**: 1 sale, newest 2026-11-30 at $192
+- **PSA 10**: 8 sales, newest 2026-11-22 at $1,560
+- **PSA 9**: 14 sales, newest 2026-10-18 at $215
+- **PSA 8**: 5 sales, newest 2026-11-25 at $140
+- **PSA 7**: 2 sales, newest 2026-10-23 at $55
+- **PSA 6**: 1 sale, newest 2026-10-19 at $40
+- **CGC 10**: 6 sales, newest 2026-11-29 at $192
+- **CGC 9.5**: 1 sale, newest 2026-04-06 at $35
 
 ## 2006 Pokémon EX Crystal Guardians Wigglytuff #13 Holo
 `wigglytuff-ex-crystal-guardians-holo-13` · checked 2026-12-08 · Fanatics, eBay
