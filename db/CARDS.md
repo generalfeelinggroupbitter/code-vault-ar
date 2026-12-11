@@ -1,15 +1,31 @@
 # Code Vault comps database
 
-3053 cards, 247280 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 247576 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
 ## -
-`charizard-japanese-vmax-climax-holo-017` · checked 2026-12-07 · -
+`charizard-japanese-vmax-climax-holo-017` · checked 2026-12-11 · https://alt.xyz/itm/a49d78cf-9ac9-4a74-a28b-5169f0efd519/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-04 at $56
-- **CGC 10**: 1 sale, newest 2022-05-24 at $159
+- **PSA 10**: 15 sales, newest 2026-12-10 at $63
+- **PSA 9**: 15 sales, newest 2026-12-07 at $40
+- **PSA 8**: 6 sales, newest 2026-11-22 at $18
+- **PSA 7**: 2 sales, newest 2026-07-22 at $10
+- **PSA 6**: 2 sales, newest 2026-10-22 at $19
+- **CGC 10**: 13 sales, newest 2026-12-06 at $35
+- **CGC 9.5**: 16 sales, newest 2026-12-07 at $23
+- **CGC 9**: 16 sales, newest 2026-12-09 at $16
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $7
+- **CGC 8**: 16 sales, newest 2026-12-05 at $10
+- **BGS 10**: 8 sales, newest 2026-11-09 at $52
+- **BGS 9.5**: 15 sales, newest 2026-12-05 at $14
+- **BGS 9**: 1 sale, newest 2026-07-04 at $26
+- **BGS Black Label 10**: 4 sales, newest 2026-10-15 at $566
 - **CGC 10 Pristine**: 1 sale, newest 2022-04-12 at $222
+- **CGC 7.5**: 4 sales, newest 2026-10-11 at $16
+- **CGC Authentic**: 8 sales, newest 2026-09-02 at $15
+- **CGC Pristine 10**: 13 sales, newest 2026-12-09 at $22
+- **SGC 10**: 7 sales, newest 2026-11-29 at $10
 
 ## -
 `mew-vmax-japanese-fusion-arts-hyper-118` · checked 2026-12-07 · -
@@ -49717,15 +49733,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2025-02-17 at $89
 
 ## 2022 Pokémon Brilliant Stars Charizard V #154 Alternate Art
-`charizard-v-brilliant-stars-154` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
+`charizard-v-brilliant-stars-154` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, eBay, https://alt.xyz/itm/5c6f32ee-7bc2-46ac-9d4e-ea0208134ef4/sold
 
-- **PSA 10**: 30 sales, newest 2026-11-27 at $670
-- **PSA 9**: 48 sales, newest 2026-11-29 at $250
-- **PSA 8**: 31 sales, newest 2026-11-23 at $206
-- **CGC 10**: 5 sales, newest 2026-10-10 at $410
-- **CGC 9.5**: 1 sale, newest 2026-07-06 at $435
-- **CGC 9**: 3 sales, newest 2026-11-26 at $218
-- **CGC Pristine 10**: 2 sales, newest 2026-12-02 at $900
+- **PSA 10**: 20 sales, newest 2026-12-09 at $685
+- **PSA 9**: 31 sales, newest 2026-12-10 at $240
+- **PSA 8**: 25 sales, newest 2026-12-08 at $203
+- **PSA 7**: 14 sales, newest 2026-10-31 at $219
+- **PSA 6**: 5 sales, newest 2026-10-20 at $136
+- **PSA 5**: 2 sales, newest 2026-09-24 at $248
+- **PSA 4**: 1 sale, newest 2026-02-20 at $89
+- **PSA 3**: 2 sales, newest 2026-07-04 at $173
+- **PSA 1**: 5 sales, newest 2026-11-25 at $170
+- **CGC 10**: 15 sales, newest 2026-12-07 at $340
+- **CGC 9.5**: 12 sales, newest 2026-12-04 at $234
+- **CGC 9**: 16 sales, newest 2026-12-06 at $192
+- **CGC 8.5**: 15 sales, newest 2026-10-11 at $220
+- **CGC 8**: 6 sales, newest 2026-09-27 at $216
+- **CGC 7**: 1 sale, newest 2026-11-08 at $144
+- **BGS 10**: 2 sales, newest 2026-07-30 at $2,000
+- **BGS 9.5**: 16 sales, newest 2026-11-17 at $380
+- **BGS 9**: 9 sales, newest 2026-08-16 at $300
+- **BGS 8.5**: 6 sales, newest 2026-10-20 at $220
+- **BGS 8**: 3 sales, newest 2026-10-26 at $174
+- **BGS 3.5**: 1 sale, newest 2026-12-01 at $120
+- **BGS Black Label 10**: 2 sales, newest 2026-09-23 at $25,100
+- **CGC 5.5**: 1 sale, newest 2026-04-01 at $206
+- **CGC 6**: 1 sale, newest 2026-10-04 at $192
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $210
+- **CGC Authentic**: 7 sales, newest 2026-10-11 at $234
+- **CGC Pristine 10**: 15 sales, newest 2026-12-04 at $720
+- **SGC 10**: 6 sales, newest 2026-10-25 at $335
+- **SGC 9**: 1 sale, newest 2026-03-19 at $208
+- **SGC 9.5**: 2 sales, newest 2026-04-16 at $326
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Eevee #TG11
 `eevee-brilliant-stars-tg11` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
