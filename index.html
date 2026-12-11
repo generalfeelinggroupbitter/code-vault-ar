@@ -1105,8 +1105,17 @@ const urls = new Map(), masks = new Map();
 const urlOf = (s, side) => {
   if (s.builtin) return s[side];
   const b = s[side]; if (!b) return null; const k = s.id + ":" + side;
-  if (!urls.has(k)) urls.set(k, URL.createObjectURL(b)); return urls.get(k);
+  if (!urls.has(k)) { const u = URL.createObjectURL(b); urls.set(k, u); blobOfUrl.set(u, b); } return urls.get(k);
 };
+// 11 Dec 2026 (iPhone app): WebKit inside an app sometimes can't open a blob: link to a photo kept in the phone's storage, so the
+// picture showed a broken "?". When a picture fails, read the photo itself and show it as a data link instead (same photo, always opens).
+const blobOfUrl = new Map();
+document.addEventListener("error", (e) => {
+  const im = e.target; if (!im || im.tagName !== "IMG" || !/^blob:/.test(im.src) || im.dataset.cvRetry) return;
+  const b = blobOfUrl.get(im.src); if (!b) return; im.dataset.cvRetry = "1";
+  (b.arrayBuffer ? b.arrayBuffer() : Promise.reject()).then((buf) => new Promise((res) => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.readAsDataURL(new Blob([buf], { type: b.type || "image/jpeg" })); }))
+    .then((d) => { for (const [k, u] of urls) if (u === im.src) urls.set(k, d); im.src = d; }).catch(() => {});
+}, true);
 function applyFoil(mat, f, key) {
   const u = mat.uniforms;
   if (!f) { u.holo.value = 0; u.useMask.value = 0; u.mask.value = whiteTex; u.hmode.value = 1; return; }
@@ -2962,7 +2971,7 @@ $("snapBtn").addEventListener("click", async () => {
   }
   renderer.render(scene, cam3); g.drawImage(canvas, 0, 0);
   g.font = 14 * kk + "px Poppins, sans-serif"; g.fillStyle = "rgba(255,255,255,.85)"; g.textAlign = "right"; g.fillText("CODE VAULT", cw - 18 * kk, 30 * kk);
-  const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.92)); if (!blob) return;
+  const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.85)); if (!blob) return;   // 11 Dec: a smaller photo shares faster in the iPhone app
   snapSheet(blob);
 });
 function snapSheet(blob) {   // after a snap: post it to your gallery (with where you are), share it, or save it

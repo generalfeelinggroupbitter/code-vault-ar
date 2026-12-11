@@ -3637,7 +3637,10 @@ $("setClose").addEventListener("click", closeSet);
    Beta: Apple and Google connect for real when Code accounts go live (Supabase); until then the account stays on this phone. */
 const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 const ME = "cv.social.me", KEY = "cv.passkey";
-const canFace = !!(window.PublicKeyCredential && navigator.credentials && window.isSecureContext);
+const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+// 11 Dec 2026: inside the iPhone app, website Face ID (passkeys) is blocked, so the app uses the iPhone's own Face ID (NativeBiometric plugin)
+const natFace = () => window.Capacitor.nativePromise("NativeBiometric", "verifyIdentity", { reason: "Log in to Code", title: "Log in to Code", subtitle: "", description: "", useFallback: true });
+const canFace = NATIVE || !!(window.PublicKeyCredential && navigator.credentials && window.isSecureContext);
 const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const unb64 = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
 const FACE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1M15 9.5v1M12 9.5v3.5h-1M9.5 15.5c1.4 1.2 3.6 1.2 5 0"/></svg>';
@@ -3652,6 +3655,15 @@ function unlock() { try { sessionStorage.setItem("cv.unlocked", "1"); } catch (e
 function done() {   // into the vault: finish the welcome first if it was left half-way
   const me = store.get(ME, {}); if (window.CVSync) setTimeout(() => window.CVSync.push(), 800);
   if (!me.code || !me.onboarded) { onboard(); return; }
+  // 11 Dec 2026 (owner): in the app, after logging in, offer Face ID once: "Use Face ID next time?"
+  let asked = true; try { asked = localStorage.getItem("cv.faceAsked") === "1"; } catch (e) {}
+  if (NATIVE && !store.get(KEY, "") && !asked) {
+    try { localStorage.setItem("cv.faceAsked", "1"); } catch (e) {}
+    const body = $("gateBody"); $("gate").hidden = false; body.innerHTML = '<h2>Use Face ID next time?</h2><p>Open Code with a glance instead of logging in.</p><button class="gbtn" id="gFaceYes" type="button">' + FACE + 'Use Face ID</button><button class="gbtn alt" id="gFaceNo" type="button">Not now</button>';
+    $("gFaceYes").addEventListener("click", async () => { try { await turnOnFace(me.code); } catch (e) {} unlock(); startTour(); });
+    $("gFaceNo").addEventListener("click", () => { unlock(); startTour(); });
+    return;
+  }
   unlock(); startTour();
 }
 function faceError(e) {
@@ -3733,10 +3745,12 @@ async function sbLogOut() {
 async function faceLogIn() {
   const id = store.get(KEY, "");
   if (!canFace || !id) throw Object.assign(new Error(""), { name: "NotAllowedError" });
+  if (NATIVE) { try { await natFace(); } catch (e) { throw Object.assign(new Error(""), { name: "NotAllowedError" }); } done(); return; }
   await navigator.credentials.get({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), allowCredentials: [{ type: "public-key", id: unb64(id) }], userVerification: "required", timeout: 60000 } });
   done();
 }
 async function turnOnFace(code) {
+  if (NATIVE) { await natFace(); store.set(KEY, "native"); return; }   // the app: Face ID checks it's you, the session stays on this phone
   const cred = await navigator.credentials.create({ publicKey: {
     challenge: crypto.getRandomValues(new Uint8Array(32)), rp: { name: "Code" },
     user: { id: crypto.getRandomValues(new Uint8Array(16)), name: "@" + code, displayName: "@" + code },
