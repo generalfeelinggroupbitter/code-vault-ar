@@ -5285,3 +5285,5 @@ victreebel-ex-legend-maker-reverse-holo-13 | ONEREAD-DONE | 2026-12-11 | replace
 victreebel-japanese-wind-from-the-sea-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 48 from Alt; pop 24 grades
 victreebel-japanese-wind-from-the-sea-holo-11 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 6 from Alt; pop 13 grades
 vileplume-aquapolis-holo-h31 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 77 from Alt; pop 34 grades
+vileplume-ex-ex-hidden-legends-holo-100 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 103 from Alt; pop 37 grades
+vileplume-ex-holon-phantoms-holo-17 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 75 from Alt; pop 30 grades

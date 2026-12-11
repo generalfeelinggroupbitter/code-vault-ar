@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 237832 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238007 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32383,10 +32383,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-12 at $22
 
 ## 2004 Pokémon EX Hidden Legends Vileplume ex ex #100 Holo
-`vileplume-ex-ex-hidden-legends-holo-100` · checked 2026-12-06 · Fanatics, eBay
+`vileplume-ex-ex-hidden-legends-holo-100` · checked 2026-12-11 · Fanatics, eBay, https://alt.xyz/itm/e4896d40-769a-43e4-99f6-b682a897ab00/sold
 
-- **PSA 10**: 2 sales, newest 2026-04-03 at $2,650
-- **PSA 9**: 1 sale, newest 2026-11-23 at $408
+- **PSA 10**: 17 sales, newest 2026-11-25 at $3,750
+- **PSA 9**: 16 sales, newest 2026-11-22 at $408
+- **PSA 8**: 15 sales, newest 2026-11-27 at $213
+- **PSA 7**: 3 sales, newest 2026-10-31 at $257
+- **PSA 6**: 2 sales, newest 2026-11-15 at $101
+- **PSA 5**: 2 sales, newest 2026-10-23 at $120
+- **PSA 4**: 2 sales, newest 2026-07-15 at $50
+- **PSA 3**: 1 sale, newest 2026-04-16 at $56
+- **PSA 1**: 3 sales, newest 2026-10-25 at $225
+- **CGC 10**: 11 sales, newest 2026-09-29 at $618
+- **CGC 9**: 4 sales, newest 2026-09-29 at $250
+- **CGC 8.5**: 2 sales, newest 2026-10-16 at $250
+- **CGC 8**: 1 sale, newest 2026-11-03 at $156
+- **CGC 7**: 1 sale, newest 2026-04-05 at $55
+- **BGS 9.5**: 2 sales, newest 2026-04-08 at $299
+- **BGS 9**: 2 sales, newest 2026-11-01 at $288
+- **CGC 6**: 3 sales, newest 2026-07-19 at $46
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $56
+- **CGC 7.5**: 2 sales, newest 2026-10-01 at $98
+- **CGC Pristine 10**: 14 sales, newest 2026-11-18 at $1,475
 
 ## 2004 Pokémon EX Hidden Legends Vulpix #81 Reverse Holo
 `vulpix-ex-hidden-legends-reverse-holo-81` · checked 2026-12-06 · eBay
@@ -40662,9 +40680,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-03 at $8
 
 ## 2006 Pokémon EX Holon Phantoms Vileplume #17 Holo
-`vileplume-ex-holon-phantoms-holo-17` · checked 2026-12-07 · Fanatics
+`vileplume-ex-holon-phantoms-holo-17` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/a90056dc-629b-42ae-ae2e-07271f5868f4/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $103
+- **PSA 10**: 8 sales, newest 2026-12-09 at $750
+- **PSA 9**: 16 sales, newest 2026-11-29 at $201
+- **PSA 8**: 16 sales, newest 2026-09-01 at $80
+- **PSA 7**: 3 sales, newest 2026-09-02 at $49
+- **PSA 6**: 2 sales, newest 2026-09-10 at $30
+- **PSA 4**: 1 sale, newest 2026-05-26 at $20
+- **PSA 1**: 1 sale, newest 2026-07-05 at $26
+- **CGC 10**: 10 sales, newest 2026-11-19 at $240
+- **CGC 9.5**: 2 sales, newest 2026-11-20 at $86
+- **CGC 9**: 6 sales, newest 2026-11-19 at $38
+- **CGC 8.5**: 4 sales, newest 2026-08-12 at $35
+- **CGC 8**: 1 sale, newest 2026-07-05 at $29
+- **BGS 8.5**: 2 sales, newest 2026-06-18 at $43
+- **BGS 7**: 1 sale, newest 2026-11-19 at $23
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $16
 
 ## 2006 Pokémon EX Holon Phantoms Vileplume #17 Reverse Holo
 `vileplume-ex-holon-phantoms-reverse-holo-17` · checked 2026-12-07 · eBay
