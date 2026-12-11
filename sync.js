@@ -9,16 +9,8 @@
   const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
   const jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
-  async function session() {
-    const a = jget(AUTH, null); if (!a || !a.refresh_token) return null;
-    if (a.expires_at && a.expires_at * 1000 > Date.now() + 60000) return a;
-    try {
-      const r = await fetch(SB.url + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: SB.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: a.refresh_token }) });
-      if (!r.ok) { if (r.status === 400 || r.status === 401) localStorage.removeItem(AUTH); return null; }
-      const j = await r.json(); const n = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || Math.floor(Date.now() / 1000) + (j.expires_in || 3600), uid: (j.user && j.user.id) || a.uid };
-      jset(AUTH, n); return n;
-    } catch (e) { return null; }
-  }
+  async function session() { return window.cvSession ? window.cvSession() : null; }   // 12 Dec: one shared login renewal (config.js)
+
   const uidOf = (a) => a.uid || (() => { try { return JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return null; } })();
   const H = (a, extra) => ({ apikey: SB.key, Authorization: "Bearer " + a.access_token, ...(extra || {}) });
   const rest = (a, path, opt) => fetch(SB.url + "/rest/v1/" + path, { ...(opt || {}), headers: H(a, (opt || {}).headers) });

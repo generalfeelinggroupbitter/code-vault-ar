@@ -19,3 +19,28 @@ window.CV_SUPABASE = {
     return f.call(this, u, o);
   };
 })();
+
+// 12 Dec 2026 (owner: "Remember me still logs me out every time I swipe away", and Creator not showing):
+// three parts of the app each renewed your login at the same moment with the same one-time refresh key. The server only accepts it once,
+// so the others failed and one of them threw your login away. Now there is ONE renewal, shared by every part of the app, and a login is
+// only dropped if the server refuses the very key still saved on this phone.
+(function () {
+  const SB = window.CV_SUPABASE, AUTH = "cv.auth"; let busy = null;
+  const get = () => { try { return JSON.parse(localStorage.getItem(AUTH) || "null"); } catch (e) { return null; } };
+  window.cvSession = function () {
+    const a = get(); if (!SB || !a || !a.refresh_token) return Promise.resolve(null);
+    if (a.expires_at && a.expires_at * 1000 > Date.now() + 60000) return Promise.resolve(a);
+    if (busy) return busy;
+    busy = (async () => {
+      try {
+        const r = await fetch(SB.url + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: SB.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: a.refresh_token }) });
+        if (!r.ok) { const now = get(); if (now && now.refresh_token !== a.refresh_token) return now;   // renewed elsewhere meanwhile: use that
+          if (r.status === 400 || r.status === 401) { try { localStorage.removeItem(AUTH); } catch (e) {} } return null; }
+        const j = await r.json(); const n = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || Math.floor(Date.now() / 1000) + (j.expires_in || 3600), uid: (j.user && j.user.id) || a.uid };
+        try { localStorage.setItem(AUTH, JSON.stringify(n)); } catch (e) {} return n;
+      } catch (e) { return a; }   // offline: keep what we have
+      finally { setTimeout(() => { busy = null; }, 0); }
+    })();
+    return busy;
+  };
+})();

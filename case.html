@@ -3699,15 +3699,7 @@ async function sbUser(token) {
   const r = await fetch(SB.url + "/auth/v1/user", { headers: { apikey: SB.key, Authorization: "Bearer " + token } });
   if (!r.ok) throw new Error("user " + r.status); return r.json();
 }
-async function sbRefresh() {   // keep you signed in: swap the refresh token for a fresh session
-  const a = store.get(AUTH, null); if (!SB || !a || !a.refresh_token) return null;
-  if (a.expires_at && a.expires_at * 1000 > Date.now() + 60000) return a;
-  try {
-    const r = await fetch(SB.url + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: SB.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: a.refresh_token }) });
-    if (!r.ok) { localStorage.removeItem(AUTH); return null; }
-    const j = await r.json(); const n = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || Math.floor(Date.now() / 1000) + (j.expires_in || 3600) }; store.set(AUTH, n); return n;
-  } catch (e) { return a; }   // offline: keep what we have
-}
+async function sbRefresh() { return window.cvSession ? window.cvSession() : null; }   // keep you signed in (12 Dec: one shared renewal, config.js)
 async function finishOAuth() {   // back from Google: the session arrives in the address after #
   const h = new URLSearchParams(location.hash.slice(1)), q = new URLSearchParams(location.search);
   const bad = h.get("error_description") || q.get("error_description");
@@ -3957,6 +3949,7 @@ function tourStep(i) {
 
 let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") === "1"; } catch (e) {}
 window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true), confirmFresh, logOut: sbLogOut, canFace, faceOn: () => !!store.get(KEY, ""), turnOnFace: () => turnOnFace(store.get(ME, {}).code || "me"), faceOff: () => { try { localStorage.removeItem(KEY); } catch (e) {} } };
+if (!VISIT && window.CVSocial && CVSocial.myPlan) CVSocial.myPlan().catch(() => {});   // 12 Dec (owner): your plan (Creator) is checked every time the app opens, not only in Code Base
 if (!VISIT) (async () => {
   if (await finishOAuth()) return;
   // 12 Dec 2026 (owner: "I can't log out"): Log out in Code Base only went back here, and the saved Google session signed you straight

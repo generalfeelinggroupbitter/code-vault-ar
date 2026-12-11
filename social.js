@@ -6,16 +6,8 @@
   const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
   const jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
-  async function session() {   // same sign-in the rest of the app uses, refreshed when it's about to expire
-    const a = jget("cv.auth", null); if (!a || !a.refresh_token) return null;
-    if (a.expires_at && a.expires_at * 1000 > Date.now() + 60000) return a;
-    try {
-      const r = await fetch(SB.url + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: SB.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: a.refresh_token }) });
-      if (!r.ok) return null; const j = await r.json();
-      const n = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || Math.floor(Date.now() / 1000) + (j.expires_in || 3600), uid: (j.user && j.user.id) || a.uid };
-      jset("cv.auth", n); return n;
-    } catch (e) { return null; }
-  }
+  async function session() { return window.cvSession ? window.cvSession() : null; }   // 12 Dec: one shared login renewal (config.js)
+
   const uidOf = (a) => a.uid || (() => { try { return JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return null; } })();
   async function rest(path, opt) {
     const a = await session(); if (!a) throw new Error("signed out");
@@ -257,5 +249,5 @@
   async function report(kind, target, code, reason, text) { await rest("reports", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ kind, target: String(target || ""), about_code: code || null, reason, excerpt: String(text || "").slice(0, 300) }) }); }
   async function deleteMe() { await rest("rpc/delete_my_account", { method: "POST", body: "{}" }); }
   window.CVSocial = { S, load, upPic, redeem, myPlan, report, deleteMe, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
-    publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf, threads, newThread, comment, vote, pollVote, editThread, deleteThread, editComment, deleteComment, setRole, removeMember, ban, unban, bans };
+    myPlan: () => session().then((a) => { if (!a) return null; S.uid = S.uid || uidOf(a); return myPlan(); }), publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf, threads, newThread, comment, vote, pollVote, editThread, deleteThread, editComment, deleteComment, setRole, removeMember, ban, unban, bans };
 })();
