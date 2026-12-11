@@ -6078,3 +6078,5 @@ charizard-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-
 charizard-japanese-dp-shining-darkness-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 73 sales of the last 12 months with 72 from Alt; pop 36 grades
 charmander-ex-firered-leafgreen-secret-rare-holo-113 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 120 from Alt; pop 34 grades
 clair-s-blastoise-japanese-vs-series-1st-edition-holo-46 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 68 from Alt; pop 34 grades
+claydol-great-encounters-reverse-holo-15 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 19 from Alt; pop 16 grades
+clefable-ex-ex-firered-leafgreen-holo-106 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 117 from Alt; pop 38 grades

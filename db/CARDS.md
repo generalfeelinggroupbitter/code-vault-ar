@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 264020 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 264139 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32454,11 +32454,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-27 at $1,225
 
 ## 2004 Pokémon EX FireRed & LeafGreen Clefable ex #106 Holo
-`clefable-ex-ex-firered-leafgreen-holo-106` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
+`clefable-ex-ex-firered-leafgreen-holo-106` · checked 2026-12-12 · eBay, Heritage, Alt, Goldin, Fanatics, https://alt.xyz/itm/4011584f-6a66-41c1-83d4-da4cb1736907/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-13 at $495
-- **PSA 8**: 2 sales, newest 2025-09-28 at $69
-- **CGC 9.5**: 1 sale, newest 2024-05-01 at $154
+- **PSA 10**: 17 sales, newest 2026-11-26 at $4,920
+- **PSA 9**: 16 sales, newest 2026-11-26 at $512
+- **PSA 8**: 18 sales, newest 2026-11-22 at $450
+- **PSA 7**: 12 sales, newest 2026-11-08 at $300
+- **PSA 6**: 5 sales, newest 2026-08-24 at $250
+- **PSA 5**: 1 sale, newest 2026-01-25 at $55
+- **PSA 4**: 3 sales, newest 2026-11-17 at $64
+- **PSA 2**: 1 sale, newest 2026-03-14 at $35
+- **PSA 1**: 7 sales, newest 2026-11-26 at $160
+- **CGC 10**: 11 sales, newest 2026-09-29 at $799
+- **CGC 9.5**: 4 sales, newest 2026-11-04 at $615
+- **CGC 9**: 5 sales, newest 2026-10-08 at $325
+- **CGC 8.5**: 3 sales, newest 2026-11-15 at $186
+- **CGC 8**: 1 sale, newest 2026-10-03 at $225
+- **CGC 7**: 2 sales, newest 2026-08-07 at $75
+- **BGS 9.5**: 1 sale, newest 2026-03-28 at $850
+- **BGS 9**: 2 sales, newest 2026-10-15 at $870
+- **BGS 8.5**: 3 sales, newest 2026-11-19 at $162
+- **BGS 7**: 1 sale, newest 2026-01-28 at $57
+- **CGC 2.5**: 2 sales, newest 2026-11-29 at $31
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $153
+- **CGC Authentic**: 2 sales, newest 2026-03-01 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $2,060
+- **PSA 8.5**: 2 sales, newest 2026-08-21 at $245
 
 ## 2004 Pokémon EX FireRed & LeafGreen Cloyster #20 Reverse Holo
 `cloyster-ex-firered-leafgreen-reverse-holo-20` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -46615,13 +46636,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-05-27 at $300
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Reverse Holo
-`claydol-great-encounters-reverse-holo-15` · checked 2026-12-08 · -
+`claydol-great-encounters-reverse-holo-15` · checked 2026-12-12 · https://alt.xyz/itm/5518dbbe-b797-4784-951f-3041ec226a46/sold
 
 - **PSA 10**: 10 sales, newest 2026-10-15 at $1,525
 - **PSA 9**: 1 sale, newest 2026-10-29 at $223
 - **CGC 10**: 2 sales, newest 2026-10-02 at $69
 - **CGC 9**: 3 sales, newest 2026-10-04 at $13
 - **CGC 8**: 1 sale, newest 2026-09-13 at $13
+- **CGC Authentic**: 2 sales, newest 2026-10-26 at $19
 - **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $99
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai #3 Holo
