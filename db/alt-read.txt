@@ -5303,3 +5303,5 @@ vulpix-japanese-vending-series-3-37 | ONEREAD-DONE | 2026-12-11 | replaced 3 sal
 wailmer-ex-legend-maker-reverse-holo-69 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 81 from Alt; pop 29 grades
 wailord-ex-legend-maker-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 73 from Alt; pop 27 grades
 wailord-ex-legend-maker-reverse-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 60 from Alt; pop 25 grades
+wailord-ex-ruby-sapphire-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 86 from Alt; pop 33 grades
+wailord-ex-ruby-sapphire-reverse-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 32 from Alt; pop 28 grades

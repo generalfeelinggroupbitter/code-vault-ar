@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238746 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238861 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31506,16 +31506,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-25 at $930
 
 ## 2003 Pokémon EX Ruby & Sapphire Wailord #14 Holo
-`wailord-ex-ruby-sapphire-holo-14` · checked 2026-12-05 · -
+`wailord-ex-ruby-sapphire-holo-14` · checked 2026-12-11 · https://alt.xyz/itm/4cd83733-1eca-49a5-9833-019801f27be9/sold
 
-- **PSA 10**: 1 sale, newest 2025-11-20 at $350
-- **PSA 7**: 1 sale, newest 2026-12-04 at $82
+- **PSA 10**: 9 sales, newest 2026-11-19 at $6,900
+- **PSA 9**: 15 sales, newest 2026-11-05 at $389
+- **PSA 8**: 15 sales, newest 2026-11-29 at $121
+- **PSA 7**: 5 sales, newest 2026-12-04 at $82
+- **PSA 6**: 3 sales, newest 2026-11-16 at $42
+- **PSA 3**: 1 sale, newest 2026-11-26 at $28
+- **PSA 1**: 1 sale, newest 2026-11-24 at $25
+- **CGC 10**: 3 sales, newest 2026-04-05 at $156
+- **CGC 9**: 8 sales, newest 2026-11-04 at $369
+- **CGC 8.5**: 7 sales, newest 2026-12-06 at $65
+- **CGC 8**: 4 sales, newest 2026-06-12 at $32
+- **CGC 5.5**: 1 sale, newest 2026-04-01 at $20
+- **CGC 6**: 3 sales, newest 2026-11-11 at $21
+- **CGC 6.5**: 1 sale, newest 2026-02-24 at $20
+- **CGC 7.5**: 2 sales, newest 2026-11-11 at $43
+- **CGC Authentic**: 5 sales, newest 2026-11-29 at $19
+- **CGC Pristine 10**: 4 sales, newest 2026-04-05 at $810
 
 ## 2003 Pokémon EX Ruby & Sapphire Wailord #14 Reverse Holo
-`wailord-ex-ruby-sapphire-reverse-holo-14` · checked 2026-12-05 · -
+`wailord-ex-ruby-sapphire-reverse-holo-14` · checked 2026-12-11 · https://alt.xyz/itm/8eb43db7-093d-42f1-804c-d1d223aacf36/sold
 
-- **CGC 9**: 1 sale, newest 2026-05-17 at $65
-- **CGC 8**: 1 sale, newest 2026-11-30 at $65
+- **PSA 9**: 6 sales, newest 2026-12-06 at $189
+- **PSA 8**: 3 sales, newest 2026-10-29 at $45
+- **PSA 7**: 1 sale, newest 2026-04-21 at $30
+- **PSA 6**: 1 sale, newest 2026-03-11 at $18
+- **CGC 10**: 2 sales, newest 2026-08-16 at $228
+- **CGC 9.5**: 2 sales, newest 2026-10-22 at $199
+- **CGC 9**: 7 sales, newest 2026-07-12 at $49
+- **CGC 8.5**: 5 sales, newest 2026-11-15 at $44
+- **CGC 8**: 1 sale, newest 2026-11-29 at $65
+- **CGC Authentic**: 2 sales, newest 2026-10-07 at $27
+- **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $1,250
 
 ## 2003 Pokémon EX Ruby & Sapphire Weezing #24 Reverse Holo
 `weezing-ex-ruby-sapphire-reverse-holo-24` · checked 2026-12-05 · -
