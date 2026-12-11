@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238007 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238165 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12592,13 +12592,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $206
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Vileplume #45 Holo
-`vileplume-japanese-southern-islands-45` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`vileplume-japanese-southern-islands-45` · checked 2026-12-11 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/1c8702e7-3fe8-4fd0-800e-7172071dd787/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $1,440
-- **PSA 9**: 4 sales, newest 2026-12-02 at $100
-- **CGC 9**: 1 sale, newest 2026-11-02 at $70
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $58
-- **CGC 7.5**: 2 sales, newest 2026-11-23 at $46
+- **PSA 10**: 16 sales, newest 2026-11-15 at $1,440
+- **PSA 9**: 16 sales, newest 2026-12-02 at $100
+- **PSA 8**: 15 sales, newest 2026-12-08 at $86
+- **PSA 7**: 14 sales, newest 2026-12-09 at $45
+- **PSA 6**: 2 sales, newest 2026-10-09 at $35
+- **PSA 5**: 3 sales, newest 2026-06-21 at $31
+- **PSA 4**: 1 sale, newest 2026-06-30 at $40
+- **PSA 1**: 2 sales, newest 2026-12-06 at $144
+- **CGC 10**: 7 sales, newest 2026-11-16 at $280
+- **CGC 9.5**: 2 sales, newest 2026-11-01 at $91
+- **CGC 9**: 14 sales, newest 2026-11-02 at $70
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $58
+- **CGC 8**: 3 sales, newest 2026-11-25 at $37
+- **CGC 7**: 1 sale, newest 2026-04-26 at $16
+- **BGS 8.5**: 3 sales, newest 2026-11-22 at $33
+- **BGS 8**: 3 sales, newest 2026-10-06 at $50
+- **BGS 5.5**: 1 sale, newest 2026-09-13 at $21
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $18
+- **CGC 7.5**: 4 sales, newest 2026-11-22 at $46
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $14
+- **PSA Authentic**: 1 sale, newest 2026-03-08 at $140
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Wartortle #8
 `wartortle-japanese-southern-islands-8` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
@@ -40699,9 +40715,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-08 at $16
 
 ## 2006 Pokémon EX Holon Phantoms Vileplume #17 Reverse Holo
-`vileplume-ex-holon-phantoms-reverse-holo-17` · checked 2026-12-07 · eBay
+`vileplume-ex-holon-phantoms-reverse-holo-17` · checked 2026-12-11 · eBay, https://alt.xyz/itm/0a9ae84f-d706-4d2c-94fe-9f4b54d78919/sold
 
-- **PSA 9**: 2 sales, newest 2026-01-02 at $180
+- **PSA 10**: 5 sales, newest 2026-10-06 at $7,999
+- **PSA 9**: 12 sales, newest 2026-12-04 at $440
+- **PSA 8**: 8 sales, newest 2026-11-12 at $213
+- **PSA 7**: 3 sales, newest 2026-10-22 at $150
+- **PSA 5**: 1 sale, newest 2026-11-19 at $41
+- **PSA 1**: 1 sale, newest 2026-09-02 at $100
+- **CGC 10**: 1 sale, newest 2026-01-24 at $174
+- **CGC 9.5**: 2 sales, newest 2026-06-03 at $250
+- **CGC 9**: 2 sales, newest 2026-06-21 at $77
+- **CGC 8.5**: 3 sales, newest 2026-11-06 at $210
+- **CGC 6.5**: 4 sales, newest 2026-12-07 at $100
+- **CGC Pristine 10**: 1 sale, newest 2025-12-28 at $468
+- **PSA Authentic**: 1 sale, newest 2026-04-15 at $180
 
 ## 2006 Pokémon EX Holon Phantoms Zangoose #34 Reverse Holo
 `zangoose-ex-holon-phantoms-reverse-holo-34` · checked 2026-12-07 · Fanatics, eBay
