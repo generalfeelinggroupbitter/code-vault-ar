@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 261414 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 261506 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43586,18 +43586,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-06-09 at $1,079
 
 ## 2006 Pokémon Japanese Miracle Crystal Gold Star Celebi #004 Holo 1st Edition
-`celebi-japanese-miracle-crystal-gold-star-1st-edition-004` · checked 2026-12-05 · -
+`celebi-japanese-miracle-crystal-gold-star-1st-edition-004` · checked 2026-12-12 · https://alt.xyz/itm/e1cd7d5e-0564-4102-8bac-165c9ecd1363/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-20 at $18,500
-- **PSA 9**: 3 sales, newest 2026-07-23 at $3,383
-- **PSA 6**: 1 sale, newest 2026-11-01 at $2,410
-- **PSA 5**: 1 sale, newest 2026-08-04 at $1,400
+- **PSA 10**: 17 sales, newest 2026-11-05 at $23,626
+- **PSA 9**: 14 sales, newest 2026-12-05 at $3,250
+- **PSA 8**: 2 sales, newest 2026-07-23 at $1,888
+- **PSA 7**: 4 sales, newest 2026-09-06 at $1,749
+- **PSA 6**: 4 sales, newest 2026-11-01 at $2,025
+- **PSA 5**: 3 sales, newest 2026-08-04 at $1,400
+- **PSA 4**: 2 sales, newest 2026-11-27 at $1,575
+- **PSA 3**: 1 sale, newest 2026-11-04 at $1,050
+- **PSA 1**: 1 sale, newest 2026-04-20 at $690
+- **CGC 10**: 1 sale, newest 2026-01-04 at $3,050
+- **BGS 9.5**: 1 sale, newest 2026-04-12 at $4,371
+- **BGS 9**: 1 sale, newest 2026-11-24 at $2,375
+- **BGS 8.5**: 2 sales, newest 2026-12-06 at $2,425
+- **BGS 8**: 3 sales, newest 2026-05-17 at $1,825
+- **CGC 4.5**: 2 sales, newest 2026-04-19 at $750
+- **CGC 6**: 1 sale, newest 2026-09-01 at $1,187
+- **PSA Authentic**: 1 sale, newest 2026-07-31 at $5,900
 
 ## 2006 Pokémon Japanese Miracle Crystal Gold Star Celebi #004 Holo Unlimited
-`celebi-japanese-miracle-crystal-gold-star-004` · checked 2026-12-05 · -
+`celebi-japanese-miracle-crystal-gold-star-004` · checked 2026-12-12 · https://alt.xyz/itm/f8542d8c-dd43-4669-86cf-9b78c465df61/sold
 
+- **PSA 10**: 3 sales, newest 2026-10-15 at $54,769
+- **PSA 9**: 9 sales, newest 2026-10-13 at $5,500
+- **PSA 8**: 5 sales, newest 2026-10-31 at $3,510
+- **PSA 7**: 4 sales, newest 2026-11-01 at $1,710
+- **PSA 6**: 1 sale, newest 2026-10-11 at $1,800
+- **PSA 5**: 3 sales, newest 2026-11-04 at $1,300
+- **PSA 4**: 4 sales, newest 2026-09-28 at $1,350
+- **PSA 3**: 4 sales, newest 2026-09-17 at $990
 - **PSA 2**: 1 sale, newest 2025-06-05 at $265
-- **PSA 1**: 3 sales, newest 2026-01-30 at $450
+- **PSA 1**: 6 sales, newest 2026-09-15 at $1,300
+- **BGS 9**: 1 sale, newest 2026-08-30 at $2,340
+- **BGS 7**: 1 sale, newest 2026-09-20 at $1,545
+- **PSA Authentic**: 1 sale, newest 2026-09-20 at $3,300
+- **TAG 4**: 1 sale, newest 2026-10-15 at $1,315
 
 ## 2006 Pokémon Japanese Space-Time Creation 1st Edition Torterra Lv.X Promo
 `torterra-lv-x-japanese-space-time-creation-1st-edition-promo` · checked 2026-12-05 · -
