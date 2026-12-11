@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 253591 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 253625 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19597,9 +19597,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-11 at $24
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Machamp #121 Holo 1st Edition
-`machamp-japanese-base-expansion-pack-1st-edition-holo-121` · checked 2026-12-04 · Fanatics Collect
+`machamp-japanese-base-expansion-pack-1st-edition-holo-121` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/f2a7b01f-1844-4d44-833e-ef40857d9f3f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $930
+- **BGS 9**: 1 sale, newest 2026-11-08 at $154
+- **BGS 7.5**: 1 sale, newest 2026-12-10 at $131
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Magikarp #012 1st Edition
 `magikarp-japanese-base-expansion-pack-1st-edition-12` · checked 2026-12-04 · Fanatics Collect, Heritage
@@ -47764,15 +47765,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-29 at $105
 
 ## 2009 Pokémon Platinum Rising Rivals Luxray GL Lv.X Holo #109
-`luxray-gl-lv-x-platinum-rising-rivals-109-holo` · checked 2026-12-07 · -
+`luxray-gl-lv-x-platinum-rising-rivals-109-holo` · checked 2026-12-11 · https://alt.xyz/itm/88a2adb5-92a8-4800-bdeb-efd2345ade91/sold
 
-- **PSA 9**: 8 sales, newest 2026-11-07 at $1,176
-- **PSA 8**: 8 sales, newest 2026-11-19 at $492
-- **PSA 7**: 5 sales, newest 2026-10-08 at $730
-- **PSA 6**: 2 sales, newest 2026-10-13 at $255
-- **PSA 5**: 1 sale, newest 2026-05-02 at $89
-- **PSA 4**: 2 sales, newest 2026-08-27 at $100
-- **CGC 8**: 1 sale, newest 2026-11-15 at $178
+- **PSA 10**: 2 sales, newest 2026-11-04 at $13,700
+- **PSA 9**: 10 sales, newest 2026-11-07 at $1,176
+- **PSA 8**: 14 sales, newest 2026-11-19 at $492
+- **PSA 7**: 8 sales, newest 2026-12-03 at $290
+- **PSA 6**: 4 sales, newest 2026-10-13 at $255
+- **PSA 5**: 3 sales, newest 2026-08-03 at $95
+- **PSA 4**: 5 sales, newest 2026-11-05 at $166
+- **PSA 3**: 2 sales, newest 2026-11-08 at $230
+- **CGC 9**: 1 sale, newest 2026-05-13 at $449
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $492
+- **CGC 8**: 4 sales, newest 2026-11-15 at $178
+- **CGC 6**: 1 sale, newest 2026-11-15 at $106
+- **CGC 7.5**: 3 sales, newest 2026-11-15 at $138
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $38
 
 ## 2009 Pokémon Platinum Shaymin Lv.X Holo #126
 `shaymin-lv-x-platinum-126-holo` · checked 2026-12-07 · -
