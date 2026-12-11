@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238165 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238220 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26393,18 +26393,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-17 at $49
 
 ## 2002 Pokémon Japanese Wind from the Sea Vileplume #004 Holo (Unlimited)
-`vileplume-japanese-wind-from-the-sea-holo-4` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`vileplume-japanese-wind-from-the-sea-holo-4` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/0679b0c1-7c03-483c-b8d7-1bb9e8766bdc/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $101
-- **CGC 6**: 1 sale, newest 2026-11-09 at $44
+- **PSA 10**: 16 sales, newest 2026-11-15 at $528
+- **PSA 9**: 14 sales, newest 2026-11-30 at $198
+- **PSA 8**: 7 sales, newest 2026-11-29 at $101
+- **PSA 7**: 4 sales, newest 2026-10-16 at $139
+- **PSA 6**: 2 sales, newest 2026-06-30 at $56
+- **CGC 8**: 1 sale, newest 2026-08-30 at $59
+- **CGC 7**: 1 sale, newest 2026-12-04 at $56
+- **CGC 6**: 1 sale, newest 2026-11-08 at $44
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $89
 
 ## 2002 Pokémon Japanese Wind from the Sea Vileplume #004 Holo 1st Edition
-`vileplume-japanese-wind-from-the-sea-1st-edition-holo-4` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`vileplume-japanese-wind-from-the-sea-1st-edition-holo-4` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/660032a8-2ef9-459b-bf38-2f390a97b787/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $528
-- **CGC 10**: 2 sales, newest 2026-12-03 at $235
-- **CGC 7**: 1 sale, newest 2026-11-09 at $44
-- **CGC 5**: 1 sale, newest 2026-11-09 at $25
+- **CGC 10**: 3 sales, newest 2026-12-03 at $235
+- **CGC 8.5**: 1 sale, newest 2026-08-30 at $100
+- **CGC 8**: 2 sales, newest 2026-11-01 at $58
+- **CGC 7**: 1 sale, newest 2026-11-08 at $44
+- **BGS 10**: 1 sale, newest 2026-07-12 at $429
+- **BGS 9.5**: 1 sale, newest 2026-06-10 at $248
+- **BGS 9**: 1 sale, newest 2026-10-25 at $250
+- **CGC 5**: 1 sale, newest 2026-11-08 at $25
+- **CGC 7.5**: 3 sales, newest 2026-05-30 at $72
+- **CGC Authentic**: 2 sales, newest 2026-06-28 at $43
 
 ## 2002 Pokémon Legendary Collection Holo Dark Blastoise #4/110
 `dark-blastoise-legendary-collection-holo-4` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/ab8cc584-a242-448b-8013-ec49157c921b/sold

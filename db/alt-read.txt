@@ -5289,3 +5289,5 @@ vileplume-ex-ex-hidden-legends-holo-100 | ONEREAD-DONE | 2026-12-11 | replaced 2
 vileplume-ex-holon-phantoms-holo-17 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 75 from Alt; pop 30 grades
 vileplume-ex-holon-phantoms-reverse-holo-17 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 43 from Alt; pop 26 grades
 vileplume-japanese-southern-islands-45 | ONEREAD-DONE | 2026-12-11 | replaced 11 sales of the last 12 months with 127 from Alt; pop 36 grades
+vileplume-japanese-wind-from-the-sea-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 16 from Alt; pop 19 grades
+vileplume-japanese-wind-from-the-sea-holo-4 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 47 from Alt; pop 18 grades
