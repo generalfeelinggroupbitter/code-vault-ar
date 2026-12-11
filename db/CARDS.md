@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 241691 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 241740 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48932,9 +48932,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $55
 
 ## 2021 Pokémon Japanese VMAX Climax Acerola's Premonition #255/184 Full Art
-`acerolas-premonition-japanese-vmax-climax-full-art-255` · checked 2026-12-07 · -
+`acerolas-premonition-japanese-vmax-climax-full-art-255` · checked 2026-12-11 · https://alt.xyz/itm/50c6478e-ab21-4041-9f65-3b0173511b5c/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $60
+- **PSA 10**: 16 sales, newest 2026-12-03 at $60
+- **PSA 9**: 14 sales, newest 2026-09-21 at $100
+- **PSA 8**: 4 sales, newest 2026-08-14 at $10
+- **CGC 10**: 6 sales, newest 2026-11-26 at $20
+- **CGC 8.5**: 1 sale, newest 2026-08-30 at $8
+- **BGS 10**: 1 sale, newest 2026-03-29 at $98
+- **BGS 9.5**: 1 sale, newest 2026-01-07 at $26
+- **CGC Pristine 10**: 4 sales, newest 2026-09-23 at $34
 
 ## 2021 Pokémon Japanese VMAX Climax Charizard CHR #187/184
 `charizard-chr-japanese-vmax-climax-187` · checked 2026-12-07 · -
@@ -52283,10 +52290,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-05 at $400
 
 ## Pokémon Japanese Diamond & Pearl Space-Time Creation Infernape Holo
-`infernape-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`infernape-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-11 · https://alt.xyz/itm/a4dcce73-b72e-446d-81b1-7d558a24f005/sold
 
 - **PSA 10**: 12 sales, newest 2026-12-03 at $469
-- **PSA 9**: 12 sales, newest 2026-11-21 at $113
+- **PSA 9**: 13 sales, newest 2026-12-09 at $49
+- **PSA 7**: 1 sale, newest 2026-09-27 at $26
+- **PSA 2**: 1 sale, newest 2026-03-06 at $14
 
 ## Pokémon Japanese Diamond & Pearl Temple Of Anger Deoxys Holo #444
 `deoxys-japanese-diamond-pearl-temple-of-anger-holo-444` · checked 2026-12-10 · https://alt.xyz/itm/7aa3dd42-544e-4635-85c8-93b918230681/sold
