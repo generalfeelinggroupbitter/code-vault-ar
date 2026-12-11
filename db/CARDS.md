@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 257324 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 257511 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49851,11 +49851,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-06-14 at $456
 
 ## 2021 Pokémon Evolving Skies Rayquaza VMAX #218/203 Alternate Art
-`rayquaza-vmax-evolving-skies-alt-art-218` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
+`rayquaza-vmax-evolving-skies-alt-art-218` · checked 2026-12-11 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year), https://alt.xyz/itm/8368d87d-c4cd-4ad0-921e-60a696920689/sold
 
-- **PSA 10**: 34 sales, newest 2026-10-21 at $2,062
-- **PSA 9**: 45 sales, newest 2026-11-19 at $930
-- **CGC 10**: 2 sales, newest 2026-12-04 at $1,103
+- **PSA 10**: 43 sales, newest 2026-12-10 at $1,690
+- **PSA 9**: 41 sales, newest 2026-12-11 at $940
+- **PSA 8**: 15 sales, newest 2026-11-21 at $729
+- **PSA 7**: 5 sales, newest 2026-12-08 at $725
+- **PSA 6**: 2 sales, newest 2026-07-11 at $750
+- **PSA 5**: 1 sale, newest 2026-04-01 at $450
+- **PSA 4**: 1 sale, newest 2026-10-26 at $950
+- **PSA 3**: 2 sales, newest 2026-05-03 at $442
+- **PSA 2**: 1 sale, newest 2026-11-08 at $500
+- **PSA 1**: 7 sales, newest 2026-10-15 at $530
+- **CGC 10**: 13 sales, newest 2026-12-04 at $1,103
+- **CGC 9.5**: 12 sales, newest 2026-11-05 at $990
+- **CGC 9**: 16 sales, newest 2026-11-22 at $806
+- **CGC 8.5**: 5 sales, newest 2026-10-27 at $998
+- **CGC 8**: 3 sales, newest 2026-09-13 at $900
+- **BGS 10**: 15 sales, newest 2026-11-26 at $2,580
+- **BGS 9.5**: 15 sales, newest 2026-11-19 at $943
+- **BGS 9**: 8 sales, newest 2026-11-25 at $706
+- **BGS 8.5**: 3 sales, newest 2026-06-21 at $931
+- **BGS Black Label 10**: 9 sales, newest 2026-09-06 at $32,400
+- **CGC 5**: 2 sales, newest 2026-11-22 at $564
+- **CGC 6**: 3 sales, newest 2026-10-28 at $999
+- **CGC 6.5**: 1 sale, newest 2026-04-12 at $480
+- **CGC Authentic**: 2 sales, newest 2026-08-30 at $870
+- **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $2,000
+- **PSA 8.5**: 1 sale, newest 2026-09-27 at $750
+- **SGC 10**: 2 sales, newest 2026-10-04 at $1,525
+- **SGC 9.5**: 2 sales, newest 2026-09-28 at $1,249
 
 ## 2021 Pokémon Evolving Skies Sylveon V #184/203 Alternate Art
 `sylveon-v-evolving-skies-alt-art-184` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
@@ -49985,10 +50010,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-11-06 at $75
 
 ## 2021 Pokémon Japanese Blue Sky Stream Rayquaza V #075/067 Full Art
-`rayquaza-v-japanese-blue-sky-stream-full-art-075` · checked 2026-12-07 · -
+`rayquaza-v-japanese-blue-sky-stream-full-art-075` · checked 2026-12-11 · https://alt.xyz/itm/0c5a0b99-f02c-4ffb-823b-b3b0ab9c752e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $123
-- **PSA 9**: 1 sale, newest 2026-04-17 at $60
+- **PSA 10**: 17 sales, newest 2026-12-08 at $100
+- **PSA 9**: 1 sale, newest 2026-09-04 at $76
+- **CGC 10**: 2 sales, newest 2026-03-28 at $180
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $32
+- **CGC 9**: 1 sale, newest 2026-05-10 at $90
+- **BGS 9.5**: 1 sale, newest 2026-06-07 at $57
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $90
 
 ## 2021 Pokémon Japanese Blue Sky Stream Rayquaza V #076/067 Alt Art
 `rayquaza-v-japanese-blue-sky-stream-alt-art-076` · checked 2026-12-07 · -

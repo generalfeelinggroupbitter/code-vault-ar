@@ -5644,3 +5644,5 @@ rayquaza-dragon-selection-1st-edition-011-jp | MACHINE-FAIL | 2026-12-11 | no ex
 rayquaza-ex-bw-promo-145-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 rayquaza-ex-deoxys-gold-star-107 | ONEREAD-DONE | 2026-12-11 | replaced 77 sales of the last 12 months with 229 from Alt; pop 53 grades
 rayquaza-v-evolving-skies-alt-art-194 | ONEREAD-DONE | 2026-12-11 | replaced 29 sales of the last 12 months with 174 from Alt; pop 39 grades
+rayquaza-v-japanese-blue-sky-stream-full-art-075 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 25 from Alt; pop 17 grades
+rayquaza-vmax-evolving-skies-alt-art-218 | ONEREAD-DONE | 2026-12-11 | replaced 25 sales of the last 12 months with 190 from Alt; pop 42 grades
