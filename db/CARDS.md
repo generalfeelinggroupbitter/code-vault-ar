@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 249104 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 249317 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48093,11 +48093,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-29 at $150
 
 ## 2010 Pokémon HeartGold & SoulSilver Unleashed #94 Entei & Suicune LEGEND (top half) Holo
-`entei-suicune-legend-heartgold-soulsilver-unleashed-94-holo` · checked 2026-12-07 · -
+`entei-suicune-legend-heartgold-soulsilver-unleashed-94-holo` · checked 2026-12-11 · https://alt.xyz/itm/3bdb8bd8-26fb-48a7-9c18-41656c1df3b2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-18 at $4,966
-- **PSA 9**: 3 sales, newest 2026-11-15 at $930
-- **PSA 8**: 1 sale, newest 2026-12-03 at $338
+- **PSA 10**: 7 sales, newest 2026-11-18 at $4,966
+- **PSA 9**: 13 sales, newest 2026-11-15 at $930
+- **PSA 8**: 11 sales, newest 2026-12-08 at $400
+- **PSA 7**: 10 sales, newest 2026-08-22 at $161
+- **PSA 6**: 9 sales, newest 2026-10-22 at $280
+- **PSA 5**: 4 sales, newest 2026-06-17 at $111
+- **PSA 3**: 1 sale, newest 2026-08-23 at $91
+- **PSA 1**: 3 sales, newest 2026-11-01 at $132
+- **CGC 9.5**: 1 sale, newest 2026-03-12 at $315
+- **CGC 9**: 3 sales, newest 2026-09-20 at $372
+- **CGC 8.5**: 2 sales, newest 2026-03-16 at $199
+- **CGC 8**: 6 sales, newest 2026-10-29 at $168
+- **CGC 5.5**: 1 sale, newest 2026-11-11 at $61
+- **CGC 6.5**: 2 sales, newest 2026-08-09 at $59
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $171
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $150
 
 ## 2010 Pokémon HeartGold & SoulSilver Unleashed #95 Entei & Suicune LEGEND (bottom half) Holo
 `entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo` · checked 2026-12-07 · -
@@ -50768,9 +50781,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-21 at $85
 
 ## 2023 Pokémon Crown Zenith Entei V #GG36 Galarian Gallery
-`entei-v-crown-zenith-gg36` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`entei-v-crown-zenith-gg36` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/a65dc5e1-a6f4-4467-bac1-2feb4d59213c/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-19 at $80
+- **PSA 10**: 14 sales, newest 2026-12-10 at $201
+- **PSA 9**: 13 sales, newest 2026-12-09 at $60
+- **PSA 8**: 13 sales, newest 2026-12-01 at $42
+- **PSA 7**: 4 sales, newest 2026-10-31 at $30
+- **PSA 6**: 3 sales, newest 2026-10-17 at $37
+- **PSA 1**: 1 sale, newest 2026-07-09 at $80
+- **CGC 10**: 14 sales, newest 2026-12-06 at $56
+- **CGC 9.5**: 16 sales, newest 2026-11-01 at $36
+- **CGC 9**: 15 sales, newest 2026-12-06 at $34
+- **CGC 8.5**: 9 sales, newest 2026-11-18 at $36
+- **CGC 8**: 2 sales, newest 2026-08-05 at $38
+- **BGS 10**: 3 sales, newest 2026-05-17 at $276
+- **BGS 9.5**: 5 sales, newest 2026-05-21 at $100
+- **BGS 9**: 8 sales, newest 2026-11-24 at $43
+- **CGC Authentic**: 2 sales, newest 2026-11-24 at $49
+- **CGC Pristine 10**: 14 sales, newest 2026-12-07 at $150
+- **SGC 10**: 7 sales, newest 2026-10-24 at $64
+- **SGC 9**: 1 sale, newest 2026-03-22 at $38
+- **SGC 9.5**: 1 sale, newest 2026-02-05 at $30
 
 ## 2023 Pokémon Crown Zenith Giratina VSTAR #GG69 Galarian Gallery
 `giratina-vstar-crown-zenith-gg69` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay (3-year)

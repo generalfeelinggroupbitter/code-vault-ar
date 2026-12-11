@@ -5501,3 +5501,5 @@ dragonite-v-evolving-skies-alt-art-192 | ONEREAD-DONE | 2026-12-11 | replaced 3 
 drapion-lv-x-japanese-dp-promo-holo-123 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 20 from Alt; pop 8 grades
 dusknoir-japanese-collection-pack-holo-7 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 50 from Alt; pop 16 grades
 eevee-brilliant-stars-tg11 | ONEREAD-DONE | 2026-12-11 | replaced 26 sales of the last 12 months with 173 from Alt; pop 33 grades
+entei-suicune-legend-heartgold-soulsilver-unleashed-94-holo | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 75 from Alt; pop 36 grades
+entei-v-crown-zenith-gg36 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 145 from Alt; pop 35 grades
