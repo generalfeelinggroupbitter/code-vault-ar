@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 244275 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 244489 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34881,21 +34881,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-06-07 at $28
 
 ## 2005 Pokémon EX Delta Species Groudon #111 Gold Star
-`groudon-ex-delta-species-gold-star-111` · checked 2026-12-07 · eBay
+`groudon-ex-delta-species-gold-star-111` · checked 2026-12-11 · eBay, https://alt.xyz/itm/9b703920-8336-4332-9a01-b6e8be390570/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $114,000
-- **PSA 9**: 5 sales, newest 2026-11-23 at $8,100
-- **PSA 8**: 2 sales, newest 2026-11-16 at $5,160
-- **PSA 7**: 3 sales, newest 2026-11-16 at $3,840
-- **PSA 6**: 9 sales, newest 2026-11-30 at $2,850
-- **PSA 5**: 1 sale, newest 2026-01-15 at $1,500
-- **PSA 4**: 5 sales, newest 2026-09-22 at $2,300
-- **PSA 3**: 3 sales, newest 2026-10-20 at $2,325
-- **PSA 2**: 17 sales, newest 2026-11-13 at $2,025
-- **PSA 1**: 3 sales, newest 2026-11-04 at $1,780
-- **CGC 10**: 1 sale, newest 2026-05-14 at $5,500
-- **CGC 8.5**: 1 sale, newest 2025-07-21 at $2,150
+- **PSA 10**: 6 sales, newest 2026-11-12 at $86,933
+- **PSA 9**: 19 sales, newest 2026-11-22 at $8,100
+- **PSA 8**: 15 sales, newest 2026-11-24 at $5,200
+- **PSA 7**: 15 sales, newest 2026-11-27 at $3,450
+- **PSA 6**: 17 sales, newest 2026-12-06 at $2,600
+- **PSA 5**: 14 sales, newest 2026-12-09 at $2,225
+- **PSA 4**: 18 sales, newest 2026-12-09 at $2,500
+- **PSA 3**: 11 sales, newest 2026-11-29 at $1,725
+- **PSA 2**: 19 sales, newest 2026-11-13 at $2,025
+- **PSA 1**: 16 sales, newest 2026-12-10 at $1,376
+- **CGC 10**: 6 sales, newest 2026-10-04 at $20,000
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $6,900
+- **CGC 9**: 2 sales, newest 2026-10-09 at $10,000
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $4,560
+- **BGS 9.5**: 6 sales, newest 2026-11-11 at $9,100
+- **BGS 9**: 7 sales, newest 2026-12-02 at $4,250
+- **BGS 8.5**: 4 sales, newest 2026-11-25 at $8,686
+- **BGS 8**: 2 sales, newest 2026-10-14 at $5,100
+- **BGS 3.5**: 1 sale, newest 2026-04-05 at $893
+- **BGS 4**: 1 sale, newest 2026-04-12 at $1,140
+- **BGS 6**: 2 sales, newest 2026-04-20 at $1,300
+- **CGC 2.5**: 1 sale, newest 2026-11-10 at $1,650
+- **CGC 3.5**: 1 sale, newest 2026-05-04 at $1,079
+- **CGC 4.5**: 1 sale, newest 2026-11-04 at $1,575
+- **CGC 5**: 1 sale, newest 2026-09-09 at $2,075
+- **CGC 5.5**: 3 sales, newest 2026-11-06 at $2,750
+- **CGC 6**: 2 sales, newest 2026-11-05 at $2,850
+- **CGC 6.5**: 1 sale, newest 2026-03-04 at $1,500
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $3,999
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $750
 - **CGC Pristine 10**: 1 sale, newest 2023-09-23 at $5,250
+- **PSA 1.5**: 1 sale, newest 2026-05-05 at $1,350
+- **PSA 2.5**: 1 sale, newest 2026-03-05 at $1,250
+- **PSA 3.5**: 1 sale, newest 2026-10-28 at $2,550
+- **PSA 4.5**: 1 sale, newest 2026-10-27 at $4,500
+- **PSA 8.5**: 3 sales, newest 2026-11-30 at $5,101
+- **TAG 1.5**: 1 sale, newest 2026-10-15 at $1,740
 
 ## 2005 Pokémon EX Delta Species Hariyama #44 Reverse Holo
 `hariyama-ex-delta-species-reverse-holo-44` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/8a27c306-7d44-4e1b-abec-83385c487281/sold
@@ -45593,21 +45617,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-23 at $1,080
 
 ## 2007 Pokémon POP Series 5 Espeon Gold Star #16
-`espeon-pop-series-5-gold-star-16` · checked 2026-12-05 · eBay (3-year)
+`espeon-pop-series-5-gold-star-16` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/1163d478-4d5b-402d-b572-968b3dccce70/sold
 > ⚠️ PSA 1 sells above PSA 2 ($9,000 vs $5,500): check those sales are this card and grade
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $360,000
-- **PSA 9**: 7 sales, newest 2026-11-30 at $27,600
-- **PSA 8**: 6 sales, newest 2026-10-26 at $25,200
-- **PSA 7**: 3 sales, newest 2026-11-22 at $14,600
-- **PSA 6**: 5 sales, newest 2026-08-22 at $11,750
-- **PSA 5**: 4 sales, newest 2026-11-16 at $10,800
-- **PSA 4**: 7 sales, newest 2026-10-03 at $13,500
-- **PSA 3**: 6 sales, newest 2026-12-02 at $8,799
+- **PSA 10**: 8 sales, newest 2026-11-29 at $189,100
+- **PSA 9**: 14 sales, newest 2026-12-03 at $28,200
+- **PSA 8**: 10 sales, newest 2026-10-25 at $25,200
+- **PSA 7**: 10 sales, newest 2026-12-06 at $13,200
+- **PSA 6**: 7 sales, newest 2026-12-05 at $13,100
+- **PSA 5**: 8 sales, newest 2026-12-06 at $10,900
+- **PSA 4**: 12 sales, newest 2026-12-05 at $13,499
+- **PSA 3**: 8 sales, newest 2026-12-08 at $7,608
 - **PSA 2**: 7 sales, newest 2026-10-25 at $10,500
-- **PSA 1**: 10 sales, newest 2026-11-14 at $7,550
+- **PSA 1**: 13 sales, newest 2026-11-13 at $7,550
+- **CGC 10**: 1 sale, newest 2026-10-04 at $100,098
+- **CGC 9**: 1 sale, newest 2026-01-06 at $7,600
+- **CGC 8**: 3 sales, newest 2026-04-11 at $10,500
 - **CGC 7**: 1 sale, newest 2022-03-05 at $1,440
+- **BGS 10**: 1 sale, newest 2026-11-01 at $384,000
+- **BGS 9**: 2 sales, newest 2026-11-22 at $18,000
+- **BGS 8.5**: 4 sales, newest 2026-11-19 at $12,300
+- **BGS 5**: 2 sales, newest 2026-08-20 at $8,500
+- **BGS 6**: 2 sales, newest 2026-05-25 at $5,800
+- **BGS 6.5**: 1 sale, newest 2026-08-16 at $7,001
 - **BGS 7.5**: 1 sale, newest 2022-03-04 at $2,040
+- **CGC 4.5**: 1 sale, newest 2026-09-26 at $8,999
+- **CGC 5**: 1 sale, newest 2026-09-27 at $9,500
+- **CGC 6.5**: 1 sale, newest 2026-10-31 at $9,100
 - **PSA 3.5**: 1 sale, newest 2026-02-23 at $4,000
 
 ## 2007 Pokémon POP Series 5 Ho-Oh #1 Holo
