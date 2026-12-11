@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 244075 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 244275 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37155,16 +37155,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $103
 
 ## 2005 Pokémon EX Unseen Forces Entei #113 Gold Star Holo
-`entei-ex-unseen-forces-gold-star-holo-113` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`entei-ex-unseen-forces-gold-star-holo-113` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/285b6262-0d18-433a-8ab2-eff681ed1496/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-16 at $14,400
-- **PSA 9**: 11 sales, newest 2026-11-30 at $3,000
-- **PSA 8**: 9 sales, newest 2026-11-23 at $1,950
-- **PSA 7**: 2 sales, newest 2026-11-30 at $1,530
-- **CGC 10**: 2 sales, newest 2026-11-16 at $2,880
-- **CGC 9.5**: 1 sale, newest 2022-11-18 at $420
-- **BGS 9.5**: 1 sale, newest 2026-11-09 at $3,720
-- **CGC 7.5**: 1 sale, newest 2025-07-31 at $670
+- **PSA 10**: 16 sales, newest 2026-12-06 at $12,695
+- **PSA 9**: 17 sales, newest 2026-12-09 at $3,350
+- **PSA 8**: 18 sales, newest 2026-12-08 at $2,425
+- **PSA 7**: 16 sales, newest 2026-11-29 at $1,530
+- **PSA 6**: 13 sales, newest 2026-12-09 at $1,491
+- **PSA 5**: 12 sales, newest 2026-11-05 at $1,950
+- **PSA 4**: 7 sales, newest 2026-11-08 at $1,285
+- **PSA 3**: 6 sales, newest 2026-10-17 at $1,351
+- **PSA 2**: 3 sales, newest 2026-09-05 at $1,009
+- **PSA 1**: 14 sales, newest 2026-11-23 at $1,075
+- **CGC 10**: 13 sales, newest 2026-12-01 at $3,000
+- **CGC 9.5**: 8 sales, newest 2026-12-06 at $2,210
+- **CGC 9**: 15 sales, newest 2026-12-06 at $2,025
+- **CGC 8.5**: 9 sales, newest 2026-12-06 at $1,710
+- **CGC 8**: 5 sales, newest 2026-11-28 at $1,550
+- **CGC 7**: 1 sale, newest 2026-03-22 at $750
+- **BGS 9.5**: 15 sales, newest 2026-11-12 at $4,469
+- **BGS 9**: 14 sales, newest 2026-11-02 at $4,350
+- **BGS 8.5**: 8 sales, newest 2026-12-08 at $1,800
+- **BGS 8**: 4 sales, newest 2026-10-22 at $2,396
+- **BGS 3.5**: 1 sale, newest 2026-07-09 at $900
+- **BGS 6.5**: 1 sale, newest 2026-04-26 at $780
+- **BGS 7.5**: 2 sales, newest 2026-08-31 at $1,400
+- **CGC 4**: 2 sales, newest 2026-11-19 at $1,000
+- **CGC 6**: 1 sale, newest 2026-11-15 at $1,343
+- **CGC 6.5**: 1 sale, newest 2026-07-28 at $1,000
+- **CGC 7.5**: 3 sales, newest 2026-08-31 at $1,399
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $630
+- **CGC Pristine 10**: 4 sales, newest 2026-11-08 at $11,400
+- **PSA 8.5**: 4 sales, newest 2026-10-18 at $4,200
 
 ## 2005 Pokémon EX Unseen Forces Espeon ex #102 Holo
 `espeon-ex-ex-unseen-forces-holo-102` · checked 2026-12-10 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/7937a211-8ab3-4822-bb60-72e622a37fcc/sold
@@ -44731,7 +44753,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-05 at $150
 
 ## 2007 Pokémon Japanese Diamond & Pearl Constructed Standard Deck Dialga Lv.X #522 1st Edition Holo
-`dialga-lv-x-japanese-dp-constructed-standard-deck-522-1st-edition-holo` · checked 2026-12-08 · -
+`dialga-lv-x-japanese-dp-constructed-standard-deck-522-1st-edition-holo` · checked 2026-12-11 · https://alt.xyz/itm/de4870db-678c-403e-9eb2-7f383b854c82/sold
 
 - **PSA 10**: 6 sales, newest 2026-10-03 at $950
 - **PSA 9**: 5 sales, newest 2026-10-03 at $63
