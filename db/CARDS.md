@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 232072 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 232334 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22853,18 +22853,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-09-15 at $65
 
 ## 2002 Pokémon Aquapolis Holo Tyranitar #H28/165
-`tyranitar-aquapolis-holo-h28` · checked 2026-12-07 · Fanatics, Goldin
+`tyranitar-aquapolis-holo-h28` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/c98d5f8b-ec55-4d8e-b89d-3c25c38ccfbf/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $39,040
-- **PSA 9**: 1 sale, newest 2026-11-30 at $3,960
-- **PSA 8**: 2 sales, newest 2026-06-29 at $2,349
-- **PSA 7**: 1 sale, newest 2026-11-02 at $1,952
-- **PSA 6**: 22 sales, newest 2026-11-01 at $1,196
-- **PSA 5**: 1 sale, newest 2023-12-22 at $88
-- **PSA 4**: 1 sale, newest 2025-09-26 at $207
-- **PSA 3**: 1 sale, newest 2023-12-22 at $73
-- **BGS 9**: 1 sale, newest 2025-08-22 at $915
-- **BGS 8.5**: 1 sale, newest 2026-11-30 at $1,220
+- **PSA 10**: 16 sales, newest 2026-11-26 at $26,400
+- **PSA 9**: 13 sales, newest 2026-12-09 at $3,000
+- **PSA 8**: 15 sales, newest 2026-12-06 at $2,176
+- **PSA 7**: 16 sales, newest 2026-12-06 at $1,350
+- **PSA 6**: 25 sales, newest 2026-11-08 at $990
+- **PSA 5**: 8 sales, newest 2026-11-15 at $760
+- **PSA 4**: 11 sales, newest 2026-12-03 at $797
+- **PSA 3**: 2 sales, newest 2026-04-15 at $350
+- **PSA 2**: 2 sales, newest 2026-07-26 at $318
+- **PSA 1**: 12 sales, newest 2026-12-06 at $272
+- **CGC 10**: 3 sales, newest 2026-11-05 at $6,902
+- **CGC 9.5**: 1 sale, newest 2026-01-11 at $930
+- **CGC 9**: 3 sales, newest 2026-11-09 at $2,550
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $1,860
+- **CGC 8**: 4 sales, newest 2026-10-08 at $2,299
+- **CGC 7**: 3 sales, newest 2026-10-11 at $1,399
+- **BGS 9.5**: 4 sales, newest 2026-11-11 at $4,827
+- **BGS 9**: 5 sales, newest 2026-05-30 at $2,000
+- **BGS 8.5**: 11 sales, newest 2026-11-29 at $1,766
+- **BGS 8**: 1 sale, newest 2026-11-01 at $1,848
+- **BGS 4.5**: 1 sale, newest 2026-04-24 at $470
+- **BGS 5.5**: 1 sale, newest 2026-10-17 at $925
+- **BGS 7**: 1 sale, newest 2026-02-25 at $586
+- **CGC 3**: 1 sale, newest 2026-11-04 at $550
+- **CGC 3.5**: 2 sales, newest 2026-10-25 at $420
+- **CGC 4**: 1 sale, newest 2026-11-01 at $650
+- **CGC 4.5**: 1 sale, newest 2026-10-10 at $799
+- **CGC 5**: 1 sale, newest 2026-09-27 at $899
+- **CGC 5.5**: 2 sales, newest 2026-10-18 at $780
+- **CGC 6**: 2 sales, newest 2026-12-04 at $580
+- **CGC 6.5**: 2 sales, newest 2026-10-02 at $1,199
+- **CGC 7.5**: 2 sales, newest 2026-11-28 at $910
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $228
+- **CGC Pristine 10**: 4 sales, newest 2026-11-05 at $40,222
 
 ## 2002 Pokémon Aquapolis Holo Umbreon #H29/165
 `umbreon-aquapolis-holo-h29` · checked 2026-12-07 · Fanatics, Heritage, Goldin
@@ -35035,12 +35059,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-07-26 at $222
 
 ## 2005 Pokémon EX Delta Species Tyranitar #16 Holo
-`tyranitar-ex-delta-species-holo-16` · checked 2026-12-06 · eBay
+`tyranitar-ex-delta-species-holo-16` · checked 2026-12-11 · eBay, https://alt.xyz/itm/8afb7441-bcee-4e8f-963e-1652105d6e84/sold
 
-- **PSA 10**: 2 sales, newest 2024-11-10 at $315
-- **PSA 8**: 2 sales, newest 2026-07-17 at $240
-- **PSA 7**: 1 sale, newest 2026-05-17 at $162
-- **CGC 3.5**: 1 sale, newest 2026-11-23 at $65
+- **PSA 10**: 15 sales, newest 2026-12-06 at $5,520
+- **PSA 9**: 11 sales, newest 2026-11-20 at $835
+- **PSA 8**: 12 sales, newest 2026-12-04 at $635
+- **PSA 7**: 16 sales, newest 2026-12-05 at $150
+- **PSA 6**: 10 sales, newest 2026-12-09 at $209
+- **PSA 5**: 4 sales, newest 2026-09-06 at $86
+- **PSA 4**: 4 sales, newest 2026-11-18 at $90
+- **PSA 3**: 1 sale, newest 2026-04-28 at $75
+- **PSA 2**: 2 sales, newest 2026-07-05 at $118
+- **PSA 1**: 11 sales, newest 2026-11-21 at $129
+- **CGC 10**: 7 sales, newest 2026-10-02 at $1,000
+- **CGC 9.5**: 2 sales, newest 2026-05-27 at $400
+- **CGC 9**: 3 sales, newest 2026-09-24 at $399
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $211
+- **CGC 8**: 5 sales, newest 2026-12-01 at $225
+- **BGS 9.5**: 2 sales, newest 2026-11-23 at $760
+- **BGS 9**: 4 sales, newest 2026-11-15 at $348
+- **BGS 8.5**: 2 sales, newest 2026-11-15 at $222
+- **CGC 3.5**: 1 sale, newest 2026-11-22 at $65
+- **CGC 5.5**: 1 sale, newest 2026-09-10 at $169
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $86
+- **CGC 7.5**: 2 sales, newest 2026-07-12 at $118
+- **CGC Authentic**: 1 sale, newest 2026-10-06 at $1,150
 
 ## 2005 Pokémon EX Delta Species Tyranitar #16 Reverse Holo
 `tyranitar-ex-delta-species-reverse-holo-16` · checked 2026-12-06 · eBay
