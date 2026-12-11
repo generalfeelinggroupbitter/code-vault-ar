@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268572 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268582 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -679,9 +679,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-26 at $81
 
 ## 1995 Pokémon Japanese Topsun Green Back Hitmonchan #107
-`hitmonchan-japanese-topsun-green-back-107` · checked 2026-12-05 · -
+`hitmonchan-japanese-topsun-green-back-107` · checked 2026-12-12 · https://alt.xyz/itm/4c1dbacd-5d5b-49d8-ba15-59cd4b8cc77a/sold
 
-- **PSA 10**: 1 sale, newest 2024-02-26 at $200
+- **PSA 10**: 3 sales, newest 2026-05-31 at $630
+- **PSA 9**: 4 sales, newest 2026-10-31 at $126
+- **PSA 6**: 1 sale, newest 2026-01-24 at $10
+- **PSA 5**: 1 sale, newest 2026-11-05 at $17
 
 ## 1995 Pokémon Japanese Topsun Green Back Ivysaur #2
 `ivysaur-japanese-topsun-green-back-2` · checked 2026-12-10 · https://alt.xyz/itm/a4acf1e2-8314-4306-91b7-c8c1b94d5277/sold
@@ -47493,12 +47496,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-09 at $110
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Houndoom #18 Reverse Holo
-`houndoom-great-encounters-reverse-holo-18` · checked 2026-12-08 · -
+`houndoom-great-encounters-reverse-holo-18` · checked 2026-12-12 · https://alt.xyz/itm/4bf8904d-5ff6-454b-a54c-697b9cf700fa/sold
 
 - **PSA 10**: 9 sales, newest 2026-11-22 at $2,220
 - **PSA 9**: 6 sales, newest 2026-10-07 at $800
 - **PSA 8**: 2 sales, newest 2026-10-04 at $53
-- **PSA 6**: 1 sale, newest 2026-10-09 at $44
+- **PSA 6**: 2 sales, newest 2026-12-10 at $200
+- **PSA 5**: 1 sale, newest 2026-10-24 at $110
 - **CGC 10**: 1 sale, newest 2026-03-07 at $135
 - **CGC 9**: 3 sales, newest 2026-09-10 at $100
 - **CGC 8.5**: 3 sales, newest 2026-11-11 at $33

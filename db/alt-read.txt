@@ -6143,3 +6143,5 @@ gyarados-ex-ex-firered-leafgreen-holo-109 | ONEREAD-DONE | 2026-12-12 | replaced
 gyarados-japanese-topsun-blue-back-130 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 27 from Alt; pop 14 grades
 haunter-ex-firered-leafgreen-reverse-holo-34 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 77 from Alt; pop 29 grades
 haunter-japanese-topsun-green-back-93 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 13 from Alt; pop 10 grades
+hitmonchan-japanese-topsun-green-back-107 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 8 from Alt; pop 9 grades
+houndoom-great-encounters-reverse-holo-18 | ONEREAD-DONE | 2026-12-12 | replaced 25 sales of the last 12 months with 27 from Alt; pop 18 grades
