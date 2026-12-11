@@ -5335,3 +5335,5 @@ will-s-espeon-japanese-vs-series-1st-edition-holo-76 | ONEREAD-DONE | 2026-12-11
 wobbuffet-ex-legend-maker-reverse-holo-28 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 43 from Alt; pop 26 grades
 wobbuffet-japanese-neo-discovery-holo-202 | ONEREAD-DONE | 2026-12-11 | replaced 32 sales of the last 12 months with 125 from Alt; pop 39 grades
 wobbuffet-neo-discovery-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 103 from Alt; pop 30 grades
+wurmple-ex-legend-maker-reverse-holo-70 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 57 from Alt; pop 27 grades
+xatu-japanese-mysterious-mountains-holo-47 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 44 from Alt; pop 27 grades

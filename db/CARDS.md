@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240081 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240180 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25541,9 +25541,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-08-30 at $145
 
 ## 2002 Pokémon Japanese Mysterious Mountains Xatu #047 Holo (Unlimited)
-`xatu-japanese-mysterious-mountains-holo-47` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`xatu-japanese-mysterious-mountains-holo-47` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/b4a66638-5886-4a7d-ac78-01dfe7a05ccb/sold
 
-- **CGC 7**: 1 sale, newest 2026-11-02 at $50
+- **PSA 10**: 15 sales, newest 2026-12-06 at $570
+- **PSA 9**: 10 sales, newest 2026-12-04 at $500
+- **PSA 8**: 3 sales, newest 2026-09-10 at $151
+- **PSA 7**: 1 sale, newest 2026-06-05 at $93
+- **PSA 5**: 1 sale, newest 2026-11-23 at $63
+- **PSA 3**: 3 sales, newest 2026-11-15 at $30
+- **CGC 10**: 1 sale, newest 2026-06-14 at $305
+- **CGC 9.5**: 1 sale, newest 2025-12-18 at $100
+- **CGC 9**: 2 sales, newest 2026-08-31 at $136
+- **CGC 8.5**: 1 sale, newest 2026-04-11 at $50
+- **CGC 8**: 2 sales, newest 2026-11-08 at $50
+- **BGS 8.5**: 1 sale, newest 2026-05-17 at $61
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $40
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $49
+- **CGC Authentic**: 1 sale, newest 2026-08-13 at $45
 
 ## 2002 Pokémon Japanese Mysterious Mountains Xatu #047 Holo 1st Edition
 `xatu-japanese-mysterious-mountains-1st-edition-holo-47` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -42495,9 +42509,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-24 at $777
 
 ## 2006 Pokémon EX Legend Maker Wurmple #70 Reverse Holo
-`wurmple-ex-legend-maker-reverse-holo-70` · checked 2026-12-06 · eBay, Heritage
+`wurmple-ex-legend-maker-reverse-holo-70` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/b85ce091-5473-4f5a-8a16-0c40a52cff53/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-19 at $51
+- **PSA 10**: 5 sales, newest 2026-11-29 at $2,010
+- **PSA 9**: 9 sales, newest 2026-11-15 at $133
+- **PSA 8**: 6 sales, newest 2026-11-25 at $79
+- **PSA 7**: 5 sales, newest 2026-10-14 at $75
+- **PSA 6**: 7 sales, newest 2026-10-22 at $45
+- **PSA 4**: 1 sale, newest 2026-02-13 at $20
+- **PSA 1**: 1 sale, newest 2026-11-15 at $40
+- **CGC 10**: 5 sales, newest 2026-11-22 at $172
+- **CGC 9.5**: 5 sales, newest 2026-10-11 at $183
+- **CGC 9**: 9 sales, newest 2026-11-29 at $56
+- **CGC 8.5**: 2 sales, newest 2026-11-05 at $50
+- **CGC 8**: 1 sale, newest 2026-06-27 at $35
+- **CGC 7.5**: 1 sale, newest 2026-01-18 at $12
 
 ## 2006 Pokémon Japanese Black Star Promo Lucario Lv.X #4
 `lucario-lv-x-japanese-black-star-promo-4` · checked 2026-12-05 · -
